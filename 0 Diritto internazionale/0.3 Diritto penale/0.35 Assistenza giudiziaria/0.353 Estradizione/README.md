@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 36](https://img.shields.io/badge/Atti-36-A3261F)
+![Atti: 37](https://img.shields.io/badge/Atti-37-A3261F)
 
 ## Settori
 
@@ -25,6 +25,7 @@
 | [0.353.928.9](0.353.928.9%20Scambio%20di%20note%20concernente%20l%27applicazione%20con%20la%20Costa%20d%27Avorio%20del%20trattato%20concluso%20con%E2%80%A6%20%281988%29.md) | Scambio di note del 24 maggio/6 giugno 1988 concernente l'applicazione tra la Svizzera e la Costa d'Avorio del trattato del 9 luglio 1869 concluso tra la Svizzera e la Francia per la reciproca estradizione dei delinquenti |  | 1960-08-07 | 1960-08-07 ([RU 1988 1297](https://fedlex.data.admin.ch/eli/oc/1988/1297_1297_1297)) |
 | [0.353.932.3](0.353.932.3%20Convenzione%20con%20il%20Salvador%20per%20l%27estradizione%20reciproca%20dei%20delinquenti%20%281883%29.md) | Convenzione del 30 ottobre 1883 tra la Svizzera e il Salvador per l'estradizione reciproca dei delinquenti |  | 1885-07-01 | 1885-07-01 ([RU 7 694](https://fedlex.data.admin.ch/eli/oc/7/694_637_694)) |
 | [0.353.932.7](0.353.932.7%20Accordo%20provvisorio%20con%20la%20Repubblica%20dell%27Equatore%20su%20l%27estradizione%20dei%20delinquenti%E2%80%A6%20%281888%29.md) | Accordo provvisorio del 22 giugno 1888 tra la Svizzera e la Repubblica dell'Equatore su l'estradizione dei delinquenti e l'esecuzione delle commissioni rogatorie |  | 1889-10-21 | 1889-10-21 ([RU 11 219](https://fedlex.data.admin.ch/eli/oc/11/219_201_219)) |
+| [0.353.933.6](0.353.933.6%20Trattato%20d%27estradizione%20con%20gli%20Stati%20Uniti%20d%27America%20%281990%29.md) | Trattato d'estradizione del 14 novembre 1990 fra la Confederazione Svizzera e gli Stati Uniti d'America |  | 1997-09-10 | 1997-09-10 ([RU 1997 2763](https://fedlex.data.admin.ch/eli/oc/1997/2763_2763_2763)) |
 | [0.353.934.3](0.353.934.3%20Scambio%20di%20lettere-31%20gennaio%201974%20concernente%20l%27applicazione%20con%20le%20Figi%20del%20trattato%E2%80%A6%20%281974%29.md) | Scambio di lettere del 14 luglio 1972/31 gennaio 1974 concernente l'applicazione tra la Svizzera e le Figi del trattato anglo-svizzero d'estradizione del 26 novembre 1880 |  | 1970-10-10 | 1970-10-10 ([RU 1974 604](https://fedlex.data.admin.ch/eli/oc/1974/603_604_604)) |
 | [0.353.936.72](0.353.936.72%20Scambio%20di%20note%20concernente%20l%27applicazione%20del%20Trattato%20d%27estradizione%20anglo-svizzero%20ai%E2%80%A6%20%281909%29.md) | Scambio di note del 17/23 agosto 1909 concernente l'applicazione del Trattato d'estradizione anglo-svizzero ai Protettorati britannici in Africa |  | 1909-08-23 | 1909-08-23 ([RU 12 127](https://fedlex.data.admin.ch/eli/oc/12/126_137_127)) |
 | [0.353.936.74](0.353.936.74%20Scambio%20di%20note-19%20settembre%201929%20concernente%20l%27applicazione%20del%20Trattato%20d%27estradizione%E2%80%A6%20%281929%29.md) | Scambio di note del 30 novembre 1927/19 settembre 1929 concernente l'applicazione del Trattato d'estradizione anglo-svizzero ai mandati britannici |  | 1929-09-19 | 1929-09-19 ([RU 45 607](https://fedlex.data.admin.ch/eli/oc/45/619_645_607)) |
