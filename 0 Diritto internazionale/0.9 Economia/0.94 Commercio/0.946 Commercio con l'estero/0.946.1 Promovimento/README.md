@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [0.946.113.49](0.946.113.49%20Accordo%20di%20riassicurazione%20reciproca%20fra%20l%27Ufficio%20della%20garanzia%20dei%20rischi%E2%80%A6%20%28con%20appendici%20e%20allegati%29.md) | Accordo del 3 dicembre 2001 di riassicurazione reciproca fra l'Ufficio della garanzia dei rischi delle esportazioni, Kirchenweg 8, 8032 Zürich, (di seguito «GRE»), che agisce per conto della Confederazione Svizzera, e la Compagnie Française d'Assurance pour le Commerce Extérieur,12, cours Michelet, 92065 Paris La Défense, (di seguito «Coface»), che agisce per conto dello Stato Francese a (con appendici e allegati) |  | 2002-05-21 | 2002-05-21 ([RU 2003 1069](https://fedlex.data.admin.ch/eli/oc/2003/188)) |
 | [0.946.114.36](0.946.114.36%20Accordo%20con%20l%27Iran%20concernente%20l%27assicurazione%20dei%20crediti%20svizzeri%20con%20la%20garanzia%20federale%E2%80%A6%20%281966%29.md) | Accordo del 20 marzo 1966 tra la Svizzera e l'Iran concernente l'assicurazione dei crediti svizzeri con la garanzia federale dei rischi delle esportazioni |  | 1967-06-19 | 1967-06-19 ([RU 1966 649](https://fedlex.data.admin.ch/eli/oc/1966/629_653_649)) |
 | [0.946.114.54](0.946.114.54%20Accordo%20di%20riassicurazione%20reciproca%20fra%20l%27Ufficio%20della%20garanzia%20dei%20rischi%E2%80%A6%20%28con%20appendici%20e%20allegati%29.md) | Accordo del 5 novembre 2002 di riassicurazione reciproca fra l'Ufficio della garanzia dei rischi delle esportazioni Kirchenweg 8, CH-8032 Zurigo (di seguito GRE), che agisce per la Confederazione Svizzera, e l'Istituto per i Servizi Assicurativi del Commercio Estero, Piazza Poli 37/42, I-00187 Roma, (di seguito SACE), ente di diritto pubblico istituito con decreto legislativo n. 143 del 31 marzo 1998, valevole nella sua versione modificata e completata (con appendici e allegati) |  | 2003-05-21 | 2003-05-21 ([RU 2003 3435](https://fedlex.data.admin.ch/eli/oc/2003/488)) |
+| [0.946.117.14](0.946.117.14%20Accordo%20di%20riassicurazione%20reciproca%20fra%20l%27Ufficio%20della%20garanzia%20dei%20rischi%E2%80%A6%20%28con%20appendice%20e%20all.%29.md) | Accordo	del 18 novembre 2003 di riassicurazione reciproca fra l'Ufficio della garanzia dei rischi delle esportazioni, Kirchenweg 8, 8032 Zurigo (di seguito GRE), che agisce per la Confederazione Svizzera, e la EKN - Exportkreditnämden, Casella postale 3064, SE-103 61 Stoccolma (di seguito EKN), che agisce per il Governo svedese (con appendice e all.) |  | 2004-05-25 | 2004-05-25 ([RU 2005 423](https://fedlex.data.admin.ch/eli/oc/2005/51)) |
