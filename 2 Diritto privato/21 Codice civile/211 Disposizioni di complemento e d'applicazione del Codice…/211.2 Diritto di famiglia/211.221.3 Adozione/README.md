@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [211.221.31](211.221.31%20Legge%20federale%20relativa%20alla%20Convenzione%20dell%27Aia%20sull%27adozione%20e%20a%20provvedimenti%E2%80%A6%20%28LF-CAA%29.md) | Legge federale del 22 giugno 2001 relativa alla Convenzione dell'Aia sull'adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali (LF-CAA) | LF-CAA | 2003-01-01 | 2003-01-01 ([RU 2002 3988](https://fedlex.data.admin.ch/eli/oc/2002/639)) |
+| [211.221.312.3](211.221.312.3%20Ordinanza%20sugli%20emolumenti%20in%20materia%20d%27adozione%20internazionale.md) | Ordinanza del 29 novembre 2002 sugli emolumenti in materia d'adozione internazionale |  | 2003-01-01 | 2003-01-01 ([RU 2002 4158](https://fedlex.data.admin.ch/eli/oc/2002/670)) |
