@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.632.31](0.632.31%20Convenzione%20istitutiva%20dell%27Associazione%20europea%20di%20libero%20scambio%20%28AELS%29.md) | Convenzione del 4 gennaio 1960 istitutiva dell'Associazione europea di libero scambio (AELS) (con allegati, Alto finale e Dichiarazioni) |  | 1960-05-03 | 2004-11-05 ([RU 2005 1639](https://fedlex.data.admin.ch/eli/oc/2005/262)) |
+| [0.632.312.451.1](0.632.312.451.1%20Accordo%20aggiuntivo%20con%20la%20Repubblica%20del%20Cile%20relativo%20al%20commercio%20di%20prodotti%20agricoli%20%28con%20all.%29.md) | Accordo aggiuntivo del 26 giugno 2003 tra la Confederazione Svizzera e la Repubblica del Cile relativo al commercio di prodotti agricoli (con all.) |  | 2004-12-01 | 2004-12-01 ([RU 2005 787](https://fedlex.data.admin.ch/eli/oc/2005/98)) |
 | [0.632.312.911](0.632.312.911%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20la%20Repubblica%E2%80%A6%20%28con%20Prot.%20d%27intesa%20e%20all.%29.md) | Accordo di libero scambio del 21 giugno 2001 tra gli Stati dell'AELS e la Repubblica di Croazia (con Prot. d'intesa e all.) |  | 2002-09-01 | 2002-09-01 ([RU 2003 1424](https://fedlex.data.admin.ch/eli/oc/2003/235)) |
 | [0.632.314.451](0.632.314.451%20Adesione%20dell%27Islanda%20alla%20Convenzione%20istitutiva%20dell%27Associazione%20europea%20di%20libero%20scambio%20%281969%29.md) | Adesione dell'Islanda del 4 dicembre 1969 alla Convenzione istitutiva dell'Associazione europea di libero scambio |  | 1970-03-01 | 1970-03-01 ([RU 1970 251](https://fedlex.data.admin.ch/eli/oc/1970/243_247_251)) |
 | [0.632.314.452](0.632.314.452%20Accordo%20con%20l%27Islanda%20sullo%20scambio%20di%20prodotti%20agricoli%2C%20pesci%20e%20altri%20prodotti%20del%20mare%20%281981%29.md) | Accordo del 26 novembre 1981 tra la Svizzera e l'Islanda sullo scambio di prodotti agricoli, pesci e altri prodotti del mare |  | 1982-07-21 | 1982-07-21 ([RU 1982 1490](https://fedlex.data.admin.ch/eli/oc/1982/1490_1490_1490)) |
