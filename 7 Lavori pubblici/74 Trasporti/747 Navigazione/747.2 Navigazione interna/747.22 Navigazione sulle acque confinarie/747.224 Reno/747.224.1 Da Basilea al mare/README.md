@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [747.224.111](747.224.111%20Regolamento%20di%20polizia%20per%20la%20navigazione%20sul%20Reno.md) | Regolamento di polizia per la navigazione sul Reno del 1<sup>o</sup> dicembre 1993 |  | 1995-01-01 | 2003-04-01 ([RU 2002 3071](https://fedlex.data.admin.ch/eli/oc/2002/445)) |
 | [747.224.111.2](747.224.111.2%20Regolamento%20di%20polizia%20per%20la%20navigazione%20sul%20Reno.md) | Regolamento di polizia per la navigazione sul Reno |  | 1995-10-01 | 2003-01-01 ([RU 2002 4057](https://fedlex.data.admin.ch/eli/oc/2002/647)) |
 | [747.224.112](747.224.112%20Prescrizioni%20concernenti%20il%20colore%20e%20l%27intensit%C3%A0%20luminosa%20dei%20fuochi%20di%20bordo%2C%20come%20anche%E2%80%A6.md) | Prescrizioni del 31 maggio 1990 concernenti il colore e l'intensità luminosa dei fuochi di bordo, come anche l'ammissione di fanali di segnalazione per la navigazione sul Reno |  | 1991-01-01 | 2001-10-01 ([RU 2001 449](https://fedlex.data.admin.ch/eli/oc/2001/86)) |
 | [747.224.121](747.224.121%20Regolamento%20concernente%20il%20rilascio%20delle%20patenti%20del%20Reno%20%28Regolamento%20delle%20patenti%20del%20Reno%29.md) | Regolamento del 28 novembre 1996 concernente il rilascio delle patenti del Reno (Regolamento delle patenti del Reno) |  | 1998-01-01 | 2002-10-01 ([RU 2002 370](https://fedlex.data.admin.ch/eli/oc/2002/85)) |
