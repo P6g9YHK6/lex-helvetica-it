@@ -1,0 +1,11 @@
+# 📂 RS 0.979: Istituzioni di Bretton Woods
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [0.979.1](0.979.1%20Statuto%20del%20Fondo%20monetario%20internazionale%20%28con%20All.%29.md) | Statuto del Fondo monetario internazionale, del 22 luglio 1944 (con All.) |  | 1992-05-29 | 2004-09-14 ([RU 2005 2109](https://fedlex.data.admin.ch/eli/oc/2005/340)) |
