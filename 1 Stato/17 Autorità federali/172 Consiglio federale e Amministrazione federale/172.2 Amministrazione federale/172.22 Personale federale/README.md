@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Settori
 
@@ -28,3 +28,4 @@
 | [172.221.106.2](172.221.106.2%20Regolamento%20degli%20impiegati%20del%20settore%20dei%20PF%20%28RI%20del%20settore%20dei%20PF%29.md) | Regolamento degli impiegati del settore dei PF del 13 dicembre 1999 (RI del settore dei PF) |  | 2000-01-01 | 2000-01-01 ([RU 2000 457](https://fedlex.data.admin.ch/eli/oc/2000/94)) |
 | [172.221.109](172.221.109%20Ordinanza%20concernente%20il%20versamento%20di%20un%20assegno%20unico%20al%20personale%20dell%27Amministrazione%20generale%E2%80%A6.md) | Ordinanza dell' 11 dicembre 2000 concernente il versamento di un assegno unico al personale dell'Amministrazione generale della Confederazione nel 2001 |  | 2001-01-01 | 2001-01-01 ([RU 2000 2960](https://fedlex.data.admin.ch/eli/oc/2000/530)) |
 | [172.221.111.1](172.221.111.1%20Ordinanza%20sulla%20classificazione%20delle%20funzioni.md) | Ordinanza del 15 dicembre 1988 sulla classificazione delle funzioni |  | 1989-01-01 | 2000-01-01 ([RU 2000 419](https://fedlex.data.admin.ch/eli/oc/2000/93)) |
+| [172.221.185](172.221.185%20Regolamento%20dell%27istanza%20paritetica%20di%20ricorso%20conformemente%20all%27ordinamento%20dei%20funzionari.md) | Regolamento del 3 febbraio 1997 dell'istanza paritetica di ricorso conformemente all'ordinamento dei funzionari |  | 1997-01-01 | 2001-01-01 ([RU 2001 123](https://fedlex.data.admin.ch/eli/oc/2001/24)) |
