@@ -2,8 +2,8 @@
 sr: "331"
 title: "Ordinanza del 1° dicembre 1999 sul casellario giudiziale informatizzato"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/495"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/495/20040101/it"
-version_date: "2004-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/495/20040401/it"
+version_date: "2004-04-01"
 type: "Ordinanza del Consiglio federale"
 adopted: "1999-12-01"
 in_force_since: "2000-01-01"
@@ -40,25 +40,26 @@ ordina:
 
 Il casellario serve al sostegno delle autorità federali e cantonali nell’adempimento dei compiti seguenti:
 
-- a. espletamento di procedimenti penali cantonali e federali, in particolare anche di procedimenti penali amministrativi, procedimenti della giustizia militare e della Corte penale federale;
+- a.[^art_2-1] espletamento di procedimenti penali cantonali e federali, in particolare anche di procedimenti penali amministrativi, procedimenti della giustizia militare e procedimenti del Tribunale penale federale;
 - b. espletamento di procedure internazionali in materia di assistenza giudiziaria e d’estradizione;
 - c. esecuzione delle pene e delle misure, in particolare modifica o revoca delle misure e pianificazione dell’esecuzione;
 - d. esecuzione di controlli di sicurezza civili e militari;
-- e. pronuncia o revoca delle misure d’allontanamento nei confronti di stranieri ai sensi della legge federale del 26 marzo 1931[^art_2-1] concernente la dimora e il domicilio degli stranieri nonché delle altre misure d’espulsione e d’allontanamento dal territorio svizzero, in particolare di espulsioni pronunciate da un giudice e misure d’allontanamento d’ordine politico;
-- f. esame della dignità ad ottenere asilo ai sensi della legge del 28 giugno 1998[^art_2-2] sull’asilo;
+- e. pronuncia o revoca delle misure d’allontanamento nei confronti di stranieri ai sensi della legge federale del 26 marzo 1931[^art_2-2] concernente la dimora e il domicilio degli stranieri nonché delle altre misure d’espulsione e d’allontanamento dal territorio svizzero, in particolare di espulsioni pronunciate da un giudice e misure d’allontanamento d’ordine politico;
+- f. esame della dignità ad ottenere asilo ai sensi della legge del 28 giugno 1998[^art_2-3] sull’asilo;
 - g. espletamento di procedure di naturalizzazione;
-- h. rilascio e revoca di licenze di condurre e licenze per allievo conducente ai sensi della legge federale del 19 dicembre 1958[^art_2-3] sulla circolazione stradale;
+- h. rilascio e revoca di licenze di condurre e licenze per allievo conducente ai sensi della legge federale del 19 dicembre 1958[^art_2-4] sulla circolazione stradale;
 - i. esecuzione della protezione consolare;
-- j. trattamento di dati statistici ai sensi della legge del 9 ottobre 1992[^art_2-4] sulla statistica federale;
+- j. trattamento di dati statistici ai sensi della legge del 9 ottobre 1992[^art_2-5] sulla statistica federale;
 - k. pronuncia o revoca di misure tutorie o di misure di privazione della libertà a fini assistenziali;
-- l.[^art_2-5] esame delle condizioni d’ammissione e d’esclusione nel quadro della legge federale del 6 ottobre 1995[^art_2-6] sul servizio civile sostitutivo.
+- l.[^art_2-6] esame delle condizioni d’ammissione e d’esclusione nel quadro della legge federale del 6 ottobre 1995[^art_2-7] sul servizio civile sostitutivo.
 
-[^art_2-1]: RS 142.20 
-[^art_2-2]: RS 142.31 
-[^art_2-3]: RS 741.01 
-[^art_2-4]: RS 431.01 
-[^art_2-5]: Introdotta dal n. 1 dell'all. all'O del 5 dic. 2003 sulla procedura d’ammissione al servizio civile (RS 824.016).   
-[^art_2-6]: RS 824.0 
+[^art_2-1]: Nuovo testo giusta il n. 7 dell’all. all’O del 26 set. 2003 sui rapporti di lavoro del personale del Tribunale penale federale, in vigore dal 1° apr. 2004 (RS 172.220.117). 
+[^art_2-2]: RS 142.20 
+[^art_2-3]: RS 142.31 
+[^art_2-4]: RS 741.01 
+[^art_2-5]: RS 431.01 
+[^art_2-6]: Introdotta dal n. 1 dell'all. all'O del 5 dic. 2003 sulla procedura d’ammissione al servizio civile (RS 824.016).   
+[^art_2-7]: RS 824.0 
 
 ### Art. 3 Autorità partecipanti <a id="art-3"></a>
 
@@ -72,22 +73,21 @@ Il casellario serve al sostegno delle autorità federali e cantonali nell’adem
 
 <sup>2</sup> Le seguenti autorità non collegate al casellario notificano all’Ufficio federale o al servizio di coordinamento cantonale competente condanne o decisioni successive per l’iscrizione nel casellario:
 
-- a. le autorità di cui al capoverso 1 lettere b-d, se non sono collegate al casellario;
-- b. la Corte penale federale;
-- c. le autorità amministrative federali.
+- a. le autorità di cui al capoverso 1 lettere b–d, se non sono collegate al casellario;
+- b.[^art_3-1] il Tribunale penale federale; c. le autorità amministrative federali.
 
 <sup>3</sup> Le seguenti autorità possono consultare direttamente (online) i dati per l’adempimento dei loro compiti legali:
 
-- a.[^art_3-1] le autorità di cui al capoverso 1 e il Servizio INTERPOL dell’Ufficio federale di polizia;
+- a.[^art_3-2] le autorità di cui al capoverso 1 e il Servizio INTERPOL dell’Ufficio federale di polizia;
 - b. il Ministero pubblico della Confederazione;
-- c.[^art_3-2] l’Ufficio federale di polizia nell’ambito di indagini della polizia giudiziaria nonché per la pronuncia o la revoca delle misure di allontanamento;
+- c.[^art_3-3] l’Ufficio federale di polizia nell’ambito di indagini della polizia giudiziaria nonché per la pronuncia o la revoca delle misure di allontanamento;
 - d. il Gruppo del personale dell’esercito, per compiti concernenti esclusioni, promozioni e mutazioni;
 - e. l’Ufficio federale dei rifugiati;
-- f. l’Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione [^art_3-3];
+- f. l’Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione [^art_3-4];
 - g. le autorità cantonali di polizia degli stranieri;
 - h. le autorità cantonali competenti in materia di circolazione stradale;
-- i. le autorità federali competenti per l’esecuzione dei controlli di sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 1997[^art_3-4] sulle misure per la salvaguardia della sicurezza interna;
-- j.[^art_3-5] l’organo d’esecuzione del servizio civile.
+- i. le autorità federali competenti per l’esecuzione dei controlli di sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 1997[^art_3-5] sulle misure per la salvaguardia della sicurezza interna;
+- j.[^art_3-6] l’organo d’esecuzione del servizio civile.
 
 <sup>4</sup> Le autorità seguenti non collegate al casellario possono, per l’adempimento dei loro compiti legali, chiedere un estratto del casellario presso l’Ufficio federale o il servizio di coordinamento cantonale:
 
@@ -98,14 +98,15 @@ Il casellario serve al sostegno delle autorità federali e cantonali nell’adem
 - e. le autorità cantonali competenti per l’esecuzione dei controlli di sicurezza relativi alle persone;
 - f. le autorità federali e cantonali competenti in materia di grazia;
 - g. le autorità cantonali competenti per la procedura di naturalizzazione;
-- h.[^art_3-6] il servizio della Confederazione competente dell’esecuzione della sezione 5 della legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna.
+- h.[^art_3-7] il servizio della Confederazione competente dell’esecuzione della sezione 5 della legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna.
 
-[^art_3-1]: Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2964).  
-[^art_3-2]: Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2964). 
-[^art_3-3]: La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del 15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato tenuto conto in tutto il presente testo. 
-[^art_3-4]: RS 120 
-[^art_3-5]: Introdotta dal n. 1 dell'all. all'O del 5 dic. 2003 sulla procedura d’ammissione al servizio civile (RS 824.016).   
-[^art_3-6]: Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2000 2964). 
+[^art_3-1]: Nuovo testo giusta il n. 7 dell’all. all’O del 26 set. 2003 sui rapporti di lavoro del personale del Tribunale penale federale, in vigore dal 1° apr. 2004 (RS 172.220.117). 
+[^art_3-2]: Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2964).  
+[^art_3-3]: Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2964). 
+[^art_3-4]: La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del 15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato tenuto conto in tutto il presente testo. 
+[^art_3-5]: RS 120 
+[^art_3-6]: Introdotta dal n. 1 dell'all. all'O del 5 dic. 2003 sulla procedura d’ammissione al servizio civile (RS 824.016).   
+[^art_3-7]: Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2000 2964). 
 
 ### Art. 4 Alta vigilanza e coordinamento da parte dell’Ufficio federale <a id="art-4"></a>
 
@@ -321,13 +322,14 @@ Le autorità cantonali competenti iscrivono nel casellario le comunicazioni del 
 
 ### Art. 20 Obbligo di comunicazione delle autorità federali e straniere <a id="art-20"></a>
 
-<sup>1</sup> La Corte penale federale e le autorità amministrative della Confederazione trasmettono le loro comunicazioni all’Ufficio federale per iscrizione nel casellario.
+<sup>1</sup> Il Tribunale penale federale e le autorità amministrative della Confederazione trasmettono le loro comunicazioni all’Ufficio federale per iscrizione nel casellario.[^art_20-1]
 
 <sup>2</sup> I tribunali militari trasmettono le loro comunicazioni agli uffici competenti della giustizia militare per iscrizione nel casellario. L’Ufficio dell’uditore in capo disciplina i particolari.
 
-<sup>3</sup> Le comunicazioni di condanne pronunciate all’estero contro cittadini svizzeri sono trasmesse per iscrizione all’Ufficio federale a norma della Convenzione europea di assistenza giudiziaria in materia penale del 20 aprile 1959[^art_20-1] e dei trattati internazionali vigenti.
+<sup>3</sup> Le comunicazioni di condanne pronunciate all’estero contro cittadini svizzeri sono trasmesse per iscrizione all’Ufficio federale a norma della Convenzione europea di assistenza giudiziaria in materia penale del 20 aprile 1959[^art_20-2] e dei trattati internazionali vigenti.
 
-[^art_20-1]: RS 0.351.1 
+[^art_20-1]: Nuovo testo giusta il n. 7 dell’all. all’O del 26 set. 2003 sui rapporti di lavoro del personale del Tribunale penale federale, in vigore dal 1° apr. 2004 (RS 172.220.117). 
+[^art_20-2]: RS 0.351.1 
 
 ### Art. 21 Controllo delle comunicazioni <a id="art-21"></a>
 
@@ -441,15 +443,15 @@ Abrogata
 
 ### EP A A A A A A A A A A Cantoni GP A A A E E E E E E E Nuovo testo giusta il n. 1 dell'all. all'O del 5 dic. 2003 sulla procedura d’ammissione al servizio civile (RS 824.016). OESC A A A A A A A A A – DPIO A A A A A A A A A A IMES A A A A A A A A A –
 
-### UFR A A A A A A A A A A POLFED GrPE A A A A A A A A A A
+### UFR A A A A A A A A A A POLFEDGrPE A A A A A A A A A A
 
 ### A A A A A A A A A A MPC A A A A A A A A A A
 
-### GM A A A E E E E E E E IMES- NAZ A A A A A A A A A A Confederazione UFP- IP A A A A A A A A A A UFG- CG A E E A A E E E E E Indirizzo, domicilio sconosciuto, Cognome, cognome di nascita, procedimento penale pendente Luogo, Paese e data di nascita Luogo d’origine, nazionalità Numero d’identità (numero Menzione di un’eventuale Menzione di un’eventuale sistematico progressivo)
+### GM A A A E E E E E E E IMES- NAZ A A A A A A A A A A Confederazione UFP- IP A A A A A A A A A A UFG- CG A E E E E E E E A A Indirizzo, domicilio sconosciuto, Cognome, cognome di nascita, procedimento penale pendente Luogo, Paese e data di nascita Luogo d’origine, nazionalità Numero d’identità (numero Menzione di un’eventuale Menzione di un’eventuale sistematico progressivo)
 
 #### Art. 35 Entrata in vigore <a id="art-35"></a>
 
-La presente ordinanza entra in vigore il 1° gennaio 2000. Allegato<sup>29</sup>  (art. 17 cpv. 2)
+La presente ordinanza entra in vigore il 1° gennaio 2000. Allegato<sup>32</sup>  (art. 17 cpv. 2)
 
 ## Diritto di trattamento dei dati memorizzati nel casellario
 
@@ -490,9 +492,9 @@ DPIO
 |---|---|---|---|---|---|
 | – | –  –  –  –  – |
 
-IMES
+IMES A
 
-| A | A  A | A  A | A | A | A |
+| A | A | A  A | A | A | A |
 |---|---|---|---|---|---|
 | – | –  –  –  –  – |
 
@@ -503,10 +505,10 @@ UFR
 
 –
 
-POLFED GrPE A
+POLFEDGrPE A
 
-| A | A  A | A  A | A  A | A | A | A |
-|---|---|---|---|---|---|---|
+| A | A  A | A  A  A  A | A | A | A |
+|---|---|---|---|---|---|
 | – | – | – |
 | A | A  A | A  A | A  A  A  A  A | A | A | A |
 
@@ -514,8 +516,9 @@ POLFED GrPE A
 
 MPC
 
-| A | A  A | A  A | A  A  A  A  A | A | A | A |
-|---|---|---|---|---|---|---|
+| A | A | A |
+|---|---|---|
+| A | A | A  A | A | A  A | A | A | A |
 
 –
 
@@ -527,9 +530,9 @@ GM
 
 –
 
-IMES- NAZ
+IMES- NAZ A
 
-| A | A  A | A  A | A | A | A |
+| A | A | A  A | A | A | A |
 |---|---|---|---|---|---|
 | – | –  –  –  –  – |
 
@@ -540,22 +543,20 @@ Confederazione UFP-
 
 –
 
-UFG- CG
+UFG- CG A  A  A
 
-| E | A | A | A  A  A  A  A | A | E | E |
-|---|---|---|---|---|---|---|
-| Statuto soggiorno dello straniero E | E  E |
+| E | A | Statuto soggiorno dello straniero E  A | E  E | A  A | A | E | E |
+|---|---|---|---|---|---|---|---|
 | domanda pendente al casellario | Data sentenza, notifica, autorità | Data sentenza di prima istanza, |
 | annotazione di trattamento | Numero sentenza (numero |
 | Menzione di un’eventuale | Menzione di un’eventuale |
 
 autorità di prima istanza sistematico progressivo) Data dell’informazione
 
-- 2. Dati personali falsi Numero di riferimento Nome del campo dei dati Autorità richiedente giudiziale straniero Numero d’identità Data di mutazione Cognome, nome Informatizzato Data di nascita 4. Condanne Imputazione giudicante
+- 2. Dati personali falsi Numero di riferimento Nome del campo dei dati Autorità richiedente giudiziale straniero Data di mutazione Numero d’identità Cognome, nome Informatizzato Data di nascita 4. Condanne Imputazione giudicante
 
-| PS | A | A | A | A | A | A  A  A  A  A | A | A | A |
-|---|---|---|---|---|---|---|---|---|---|
-| A | A |
+| PS | A  A  A | A | A | A | A  A  A  A  A  A | A | A | A |
+|---|---|---|---|---|---|---|---|---|
 
 –
 
@@ -563,8 +564,7 @@ SCC A A
 
 | E | E | E | E  E  E | E  E  E  E  E  E | E | E |
 |---|---|---|---|---|---|---|
-| EP | A | A | A | A | A | A  A  A | A | A | A |
-| A | A  A  A |
+| EP | A  A  A | A | A | A | A  A  A  A  A  A | A | A | A |
 
 – Cantoni GP A A
 
@@ -599,10 +599,10 @@ UFR
 
 –
 
-POLFED GrPE
+POLFEDGrPE A
 
-| A  A  A | A | A | A | A  A  A  A  A  A | A | A | A |
-|---|---|---|---|---|---|---|---|
+| A  A  A | A | A | A  A  A  A  A  A | A | A | A |
+|---|---|---|---|---|---|---|
 
 –
 
@@ -613,8 +613,9 @@ POLFED GrPE
 
 MPC
 
-| A  A  A | A | A | A | A  A  A  A  A  A | A | A | A |
-|---|---|---|---|---|---|---|---|
+| A | A  A | A |
+|---|---|---|
+| A  A  A | A | A | A  A | A | A | A | A |
 
 –
 
@@ -625,8 +626,9 @@ GM A
 
 IMES- NAZ
 
-| A  A  A | A | A | A | A  A  A  A  A  A | A | A | A |
-|---|---|---|---|---|---|---|---|
+| A | A  A | A |
+|---|---|---|
+| A  A  A | A | A | A  A | A | A | A | A |
 
 –
 
@@ -639,11 +641,11 @@ Confederazione UFP-
 
 UFG- CG
 
-| E | E | E  E | E | E | E | E | A |
-|---|---|---|---|---|---|---|---|
-| E  E | E | E  Ammontare e valuta delle multe E  E | E |
+| E  E  E | E | E  E  E | E  Ammontare e valuta delle multe E  E  E  E  E | E | E | A |
+|---|---|---|---|---|---|---|
+| Tipo e durata della pena accesso- | Regole relative alla misura della |
 
-Tipo e durata della pena accessore, parzialmente complementare Regole relative alla misura della Sentenza iniziale, complementa- Menzione di eventuali norme di Durata del carcere preventivo Tipo, durata pena principale ria, con o senza sospensione
+re, parzialmente complementare Sentenza iniziale, complementa- Menzione di eventuali norme di Durata del carcere preventivo Tipo, durata pena principale ria, con o senza sospensione
 
 | In presenza, in contumacia, | Durata del periodo di prova | Numero decisione (numero |
 |---|---|---|
@@ -651,9 +653,9 @@ Tipo e durata della pena accessore, parzialmente complementare Regole relative a
 
 - 5. Decisioni successive Numero di riferimento Tipo e forma del reato Cantone d’esecuzione Casellario giudiziale <sup>Nome del campo dei dati</sup> Tasso alcolemico decreto d’accusa (data o periodo) condizionale condotta Misura pena 17
 
-| PS | A | A  A  A  A | A  A | A | A  A  A |
+| PS | A | A  A  A  A  A | A  A | A | A  A  A |
 |---|---|---|---|---|---|
-| A | E  E | E  E |
+| E  E | E  E |
 
 SCC
 
@@ -680,25 +682,24 @@ DPIO
 
 IMES
 
-| A | A  A  A  A  A | A  A | A | A  A  A | E | E |
+| A | A  A  A  A  A | A  A | A | A  A  A | E  E | E  E |
 |---|---|---|---|---|---|---|
-| E | E |
 
 UFR
 
 | A | A  A  A  A  A | A  A | A | A  A  A | E  E | E  E |
 |---|---|---|---|---|---|---|
 
-POLFED GrPE
+POLFEDGrPE
 
 | A | A  A  A  A  A | A  A | A | A  A  A |
 |---|---|---|---|---|
 | –  – | –  – |
 | A | A  A  A  A  A | A  A | A | A  A  A | A  A | A  A |
 
-MPC
+MPC A
 
-| A | A  A  A  A  A | A  A | A | A  A  A | A  A | A  A |
+| A | A  A  A  A  A | A  A | A | A  A  A | A  A | A |
 |---|---|---|---|---|---|---|
 
 GM
@@ -706,9 +707,9 @@ GM
 | E | E  E  E  E  E | E  E | E | E  E  E | E  E | E  E |
 |---|---|---|---|---|---|---|
 
-IMES- NAZ
+IMES- NAZ A
 
-| A | A  A  A  A  A | A  A | A | A  A  A | A  A | A  A |
+| A | A  A  A  A  A | A  A | A | A  A  A | A  A | A |
 |---|---|---|---|---|---|---|
 
 - 6. Richiesta di casellario giudiziale straniero Confederazione UFP-
@@ -718,9 +719,8 @@ IMES- NAZ
 
 UFG- CG
 
-| E | E | E  E | E | E  E | E |
-|---|---|---|---|---|---|
-| E  E  E  E | E | E | E  E |
+| E | E  E  E  E  E | E  E | E | E  E  E | E  E | E  E |
+|---|---|---|---|---|---|---|
 | Durata del periodo di prova, del | Menzione di eventuali norme di |
 
 Espulsione giudiziaria eseguita, Pena eseguita, non eseguita Autorità straniera richiesta Data della decisione, della Menzione di un’eventuale Autorità richiedente, data Pena successiva secondo Data della liberazione Motivo della richiesta Nome del campo dei dati Autorità giudicante l’articolo 100<sup>ter</sup> CP Durata computata Tipo di decisione Informatizzato non eseguita detenzione patronato condotta notifica Misura Grazia Divisione della protezione delle informazioni e delle opere / controllo di sicurezza personale Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione - Nazionalità Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione Ufficio federale di giustizia – Casellario giudiziale Autorità cantonali preposte all’esecuzione penale Ministero pubblico della Confederazione Uffici cantonali di circolazione stradale Organo d’esecuzione del servizio civile Servizio di coordinamento cantonale Autorità cantonali di giustizia penale Ufficio federale di polizia - Interpol Gruppo del personale dell’esercito Polizia cantonale degli stranieri Ufficio federale dei rifugiati Giustizia militare Polizia federale Casellario giudiziale Abbreviazioni: IMES-NAZ POLFED UFG-CG UFP-IP OESC IMES DPIO GrPE MPC UFR SCC UCS GM GP  EP PS
