@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [632.10](632.10%20Legge%20sulla%20tariffa%20delle%20dogane%20%28LTD%29.md) | Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD) | LTD | 1988-01-01 | 2001-07-01 ([RU 2001 1539](https://fedlex.data.admin.ch/eli/oc/2001/227)) |
+| [632.10](632.10%20Legge%20sulla%20tariffa%20delle%20dogane%20%28LTD%29.md) | Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD) | LTD | 1988-01-01 | 2002-01-01 ([RU 2001 2091](https://fedlex.data.admin.ch/eli/oc/2001/305)) |
 | [632.104](632.104%20Ordinanza%20sull%27entrata%20in%20vigore%20delle%20aliquote%20di%20dazio%20della%20tariffa%20generale%20convenute%E2%80%A6.md) | Ordinanza del 7 dicembre 1998 sull'entrata in vigore delle aliquote di dazio della tariffa generale convenute nell'ambito dell'Accordo OMC |  | 1999-01-01 | 2000-01-01 ([RU 1999 3551](https://fedlex.data.admin.ch/eli/oc/1999/505)) |
 | [632.110.411](632.110.411%20Ordinanza%20concernente%20le%20aliquote%20di%20dazio%20del%20formaggio%20proveniente%20dalla%20Comunit%C3%A0%20europea.md) | Ordinanza del 17 giugno 1996 concernente le aliquote di dazio del formaggio proveniente dalla Comunità europea |  | 1996-07-01 | 2001-01-01 ([RU 2000 2588](https://fedlex.data.admin.ch/eli/oc/2000/411)) |
 | [632.111.722](632.111.722%20Ordinanza%20concernente%20il%20calcolo%20degli%20elementi%20mobili%20applicabili%20all%27importazione%20di%20prodotti%E2%80%A6.md) | Ordinanza del 18 ottobre 1995 concernente il calcolo degli elementi mobili applicabili all'importazione di prodotti agricoli trasformati |  | 1995-11-01 | 2000-01-01 ([RU 1999 3579](https://fedlex.data.admin.ch/eli/oc/1999/507)) |
