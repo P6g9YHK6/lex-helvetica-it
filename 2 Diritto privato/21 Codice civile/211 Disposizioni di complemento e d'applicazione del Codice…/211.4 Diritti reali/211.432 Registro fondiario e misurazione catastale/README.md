@@ -8,6 +8,6 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [211.432.1](211.432.1%20Regolamento%20per%20il%20registro%20fondiario%20%28RRF%29%20%281910%29.md) | Regolamento del 22 febbraio 1910 per il registro fondiario (RRF) | RRF | 1912-01-01 | 2004-02-01 ([RU 2004 433](https://fedlex.data.admin.ch/eli/oc/2004/29)) |
+| [211.432.1](211.432.1%20Regolamento%20per%20il%20registro%20fondiario%20%28RRF%29%20%281910%29.md) | Regolamento del 22 febbraio 1910 per il registro fondiario (RRF) | RRF | 1912-01-01 | 2004-07-01 ([RU 2004 2669](https://fedlex.data.admin.ch/eli/oc/2004/321)) |
 | [211.432.2](211.432.2%20Ordinanza%20concernente%20la%20misurazione%20ufficiale%20%28OMU%29.md) | Ordinanza del 18 novembre 1992 concernente la misurazione ufficiale (OMU) | OMU | 1993-01-01 | 2003-04-01 ([RU 2003 507](https://fedlex.data.admin.ch/eli/oc/2003/111)) |
 | [211.432.21](211.432.21%20Ordinanza%20tecnica%20del%20DDPS%20sulla%20misurazione%20ufficiale%20%28OTEMU%29%20%281994%29.md) | Ordinanza tecnica del DDPS del 10 giugno 1994 sulla misurazione ufficiale (OTEMU) | OTEMU | 1994-07-01 | 2003-04-01 ([RU 2003 514](https://fedlex.data.admin.ch/eli/oc/2003/112)) |
