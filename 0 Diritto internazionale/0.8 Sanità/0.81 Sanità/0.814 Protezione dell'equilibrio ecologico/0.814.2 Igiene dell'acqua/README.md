@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -18,3 +18,4 @@
 | [0.814.285](0.814.285%20Convenzione%20con%20l%27Italia%20concernente%20la%20protezione%20delle%20acque%20italo-svizzere%20dall%27inquinamento%20%281972%29.md) | Convenzione del 20 aprile 1972 tra la Svizzera e l'Italia concernente la protezione delle acque italo-svizzere dall'inquinamento |  | 1973-08-07 | 1973-08-07 ([RU 1973 1399](https://fedlex.data.admin.ch/eli/oc/1973/1399_1399_1399)) |
 | [0.814.285.1](0.814.285.1%20Accordo%20con%20il%20Governo%20italiano%20per%20iniziative%20comuni%20a%20difesa%20dall%27inquinamento%20delle%20acque%20%281985%29.md) | Accordo del 13 novembre 1985 tra il Consiglio federale svizzero e il Governo italiano per iniziative comuni a difesa dall'inquinamento delle acque |  | 1990-12-26 | 1990-12-26 ([RU 1991 237](https://fedlex.data.admin.ch/eli/oc/1991/237_237_237)) |
 | [0.814.287](0.814.287%20Convenzione%20sulla%20prevenzione%20dell%27inquinamento%20marino%20causato%20dallo%20scarico%20di%20rifiuti%20ed%20altre%E2%80%A6%20%281972%29.md) | Convenzione del 29 dicembre 1972 sulla prevenzione dell'inquinamento marino causato dallo scarico di rifiuti ed altre materie (con Allegati e Memorandum) |  | 1979-08-30 | 1994-02-20 ([RU 2005 73](https://fedlex.data.admin.ch/eli/oc/2005/14)) |
+| [0.814.293](0.814.293%20Convenzione%20per%20la%20protezione%20dell%27ambiente%20marino%20dell%27Atlantico%20del%20Nord-Est%20%28con%20all.%20e%20app.%29.md) | Convenzione del 22 settembre 1992 per la protezione dell'ambiente marino dell'Atlantico del Nord-Est (con all. e app.) |  | 1998-03-25 | 1998-03-25 ([RU 2005 193](https://fedlex.data.admin.ch/eli/oc/2005/35)) |
