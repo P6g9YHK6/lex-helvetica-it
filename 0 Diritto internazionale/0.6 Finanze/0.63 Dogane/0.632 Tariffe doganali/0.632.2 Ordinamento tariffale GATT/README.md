@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 42](https://img.shields.io/badge/Atti-42-A3261F)
+![Atti: 43](https://img.shields.io/badge/Atti-43-A3261F)
 
 ## Atti
 
@@ -33,6 +33,7 @@
 | [0.632.291.721](0.632.291.721%20Convenzione%20tariffale%20con%20il%20Benelux%20%281959%29.md) | Convenzione tariffale del 21 aprile 1959 con il Benelux |  | 1960-01-01 | 1960-01-01 ([RU 1959 1967](https://fedlex.data.admin.ch/eli/oc/1959/1891_1954_1967)) |
 | [0.632.291.722](0.632.291.722%20Scambio%20di%20lettere%20concernente%20l%27abolizione%20del%20dazio%20d%27importazione%20nel%20Benelux%20di%20talune%E2%80%A6%20%281958%29.md) | Scambio di lettere del 14 novembre 1958 concernente l'abolizione del dazio d'importazione nel Benelux di talune macchine svizzere |  | 1960-01-01 | 1960-01-01 ([RU 1959 1981](https://fedlex.data.admin.ch/eli/oc/1959/1904_1966_1981)) |
 | [0.632.292.321](0.632.292.321%20Scambi%20di%20lettere%20con%20il%20Canada%20concernente%20l%27esportazione%20di%20formaggio%20%281979%29.md) | Scambi di lettere del 10/11 luglio 1979 tra la Svizzera e il Canada concernente l'esportazione di formaggio |  | 1979-07-11 | 1979-07-11 ([RU 1979 2611](https://fedlex.data.admin.ch/eli/oc/1979/2604_2611_2611)) |
+| [0.632.292.631](0.632.292.631%20Memorandum%20d%27accordo%20tra%20i%20Governi%20della%20Svizzera%20e%20della%20Colombia%20%28con%20All.%29.md) | Memorandum d'accordo del 27 novembre 1979 tra i Governi della Svizzera e della Colombia (con All.) |  | 1980-01-01 | 1980-01-01 ([RU 1980 1558](https://fedlex.data.admin.ch/eli/oc/1980/1558_1558_1558)) |
 | [0.632.293.141](0.632.293.141%20Protocollo%20concernente%20i%20dazi%20doganali%20con%20il%20Regno%20di%20Danimarca%20%281959%29.md) | Protocollo del 28 febbraio 1959 concernente i dazi doganali tra la Confederazione Svizzera e il Regno di Danimarca |  | 1960-01-01 | 1960-01-01 ([RU 1959 1806](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.293.141.1](0.632.293.141.1%20Elenco%20delle%20concessioni%20che%20il%20Governo%20danese%20fa%20al%20Governo%20Svizzero%20%28con%20Scambio%20di%20lettere%29.md) | Elenco delle concessioni che il Governo danese fa al Governo Svizzero (con Scambio di lettere) |  | 1958-10-31 | 1958-10-31 ([RU 1959 1984](https://fedlex.data.admin.ch/eli/oc/1959/1907_1969_1984)) |
 | [0.632.293.321](0.632.293.321%20Scambio%20di%20lettere%20con%20la%20Spagna%20%281962%29.md) | Scambio di lettere del 29 ottobre 1962 tra la Svizzera e la Spagna |  | 1963-08-28 | 1963-08-28 ([RU 1963 774](https://fedlex.data.admin.ch/eli/oc/1963/752_746_774)) |
