@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -12,5 +12,6 @@
 | [172.041.1](172.041.1%20Ordinanza%20generale%20sugli%20emolumenti%20%28OgeEm%29.md) | Ordinanza generale sugli emolumenti dell' 8 settembre 2004 (OgeEm) | OgeEm | 2005-01-01 | 2005-01-01 ([RU 2004 4471](https://fedlex.data.admin.ch/eli/oc/2004/677)) |
 | [172.041.12](172.041.12%20Ordinanza%20della%20Cancelleria%20federale%20concernente%20gli%20emolumenti%20per%20la%20consegna%20di%20dati%20giuridici.md) | Ordinanza del 24 giugno 1999 della Cancelleria federale concernente gli emolumenti per la consegna di dati giuridici |  | 1999-07-01 | 1999-07-01 ([RU 1999 1699](https://fedlex.data.admin.ch/eli/oc/1999/260)) |
 | [172.041.15](172.041.15%20Ordinanza%20del%20DFI%20sugli%20emolumenti%20dell%27Archivio%20federale%20%28Ordinanza%20sugli%20emolumenti%20ARF%2C%20OE%20ARF%29.md) | Ordinanza del DFI del 1° dicembre 1999 sugli emolumenti dell'Archivio federale (Ordinanza sugli emolumenti ARF) | OE ARF | 2000-01-01 | 2000-01-01 ([RU 1999 3476](https://fedlex.data.admin.ch/eli/oc/1999/489)) |
+| [172.041.17](172.041.17%20Ordinanza%20sugli%20emolumenti%20del%20Controllo%20federale%20delle%20finanze%20%28Ordinanza%20sugli%20emolumenti%20del%20CDF%29.md) | Ordinanza del 19 gennaio 2005 sugli emolumenti del Controllo federale delle finanze (Ordinanza sugli emolumenti del CDF) |  | 2005-03-01 | 2005-03-01 ([RU 2005 717](https://fedlex.data.admin.ch/eli/oc/2005/84)) |
 | [172.042.110](172.042.110%20Ordinanza%20sugli%20emolumenti%20in%20materia%20di%20stato%20civile%20%28OESC%29.md) | Ordinanza del 27 ottobre 1999 sugli emolumenti in materia di stato civile (OESC) | OESC | 2000-01-01 | 2004-07-01 ([RU 2004 2903](https://fedlex.data.admin.ch/eli/oc/2004/360)) |
 | [172.048.191](172.048.191%20Ordinanza%20sulle%20tasse%20per%20le%20installazioni%20e%20gli%20apparecchi%20tecnici%20%28OT-LSIT%29.md) | Ordinanza del 30 aprile 1999 sulle tasse per le installazioni e gli apparecchi tecnici (OT-LSIT) | OT-LSIT | 1999-07-01 | 2002-05-01 ([RU 2002 853](https://fedlex.data.admin.ch/eli/oc/2002/150)) |
