@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [741.41](741.41%20Ordinanza%20concernente%20le%20esigenze%20tecniche%20per%20i%20veicoli%20stradali%20%28OETV%29.md) | Ordinanza del 19 giugno 1995 concernente le esigenze tecniche per i veicoli stradali (OETV) | OETV | 1995-10-01 | 2000-10-01 ([RU 2000 2290](https://fedlex.data.admin.ch/eli/oc/2000/362)) |
 | [741.412](741.412%20Ordinanza%20concernente%20le%20esigenze%20tecniche%20per%20gli%20autoveicoli%20di%20trasporto%20e%20i%20loro%20rimorchi%20%28OETV%201%29.md) | Ordinanza del 19 giugno 1995 concernente le esigenze tecniche per gli autoveicoli di trasporto e i loro rimorchi (OETV 1) | OETV 1 | 1995-10-01 | 2000-10-15 ([RU 2000 2389](https://fedlex.data.admin.ch/eli/oc/2000/381)) |
+| [741.413](741.413%20Ordinanza%20concernente%20le%20esigenze%20tecniche%20per%20i%20trattori%20agricoli%20e%20i%20loro%20rimorchi%20%28OETV%202%29%20%281995%29.md) | Ordinanza del 19 giugno 1995 concernente le esigenze tecniche per i trattori agricoli e i loro rimorchi (OETV 2) | OETV 2 | 1995-10-01 | 2000-10-15 ([RU 2000 2398](https://fedlex.data.admin.ch/eli/oc/2000/382)) |
 | [741.435.4](741.435.4%20Ordinanza%20sull%27emissione%20di%20gas%20di%20scarico%20dei%20ciclomotori%20%28OEA%204%29.md) | Ordinanza del 22 ottobre 1986 sull'emissione di gas di scarico dei ciclomotori (OEA 4) | OEA 4 | 1986-11-15 | 1998-01-01 ([RU 1998 1796](https://fedlex.data.admin.ch/eli/oc/1998/1796_1796_1796)) |
