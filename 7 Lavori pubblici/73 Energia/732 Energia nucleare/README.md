@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [732.014](732.014%20Ordinanza%20sul%20Fondo%20di%20smaltimento%20delle%20scorie%20radioattive%20prodotte%20dalle%20centrali%20nucleari%E2%80%A6.md) | Ordinanza del 6 marzo 2000 sul Fondo di smaltimento delle scorie radioattive prodotte dalle centrali nucleari (Ordinanza sul Fondo di smaltimento, OFSma) | OFSma | 2000-04-01 | 2001-01-01 ([RU 2000 1027](https://fedlex.data.admin.ch/eli/oc/2000/159)) |
+| [732.44](732.44%20Legge%20federale%20sulla%20responsabilit%C3%A0%20civile%20in%20materia%20nucleare%20%28LRCN%29%20%281983%29.md) | Legge federale del 18 marzo 1983 sulla responsabilità civile in materia nucleare (LRCN) | LRCN | 1984-01-01 | 2001-01-01 ([RU 2000 2355](https://fedlex.data.admin.ch/eli/oc/2000/374)) |
 | [732.441](732.441%20Ordinanza%20sulla%20responsabilit%C3%A0%20civile%20in%20materia%20nucleare%20%28ORCN%29%20%281983%29.md) | Ordinanza del 5 dicembre 1983 sulla responsabilità civile in materia nucleare (ORCN) | ORCN | 1984-01-01 | 2000-04-01 ([RU 2000 1033](https://fedlex.data.admin.ch/eli/oc/2000/160)) |
 | [732.91](732.91%20Ordinanza%20sulle%20convenzioni%20aggiuntive%20all%27Accordo%20di%20garanzia%20conchiuso%20conformemente%20al%20Trattato%E2%80%A6.md) | Ordinanza del 23 agosto 1978 sulle convenzioni aggiuntive all'Accordo di garanzia conchiuso conformemente al Trattato di non proliferazione |  | 1978-10-01 | 1978-10-01 ([RU 1978 1698](https://fedlex.data.admin.ch/eli/oc/1978/1698_1698_1698)) |
