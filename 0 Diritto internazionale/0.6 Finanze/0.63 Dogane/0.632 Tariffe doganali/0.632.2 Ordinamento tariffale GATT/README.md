@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 51](https://img.shields.io/badge/Atti-51-A3261F)
+![Atti: 52](https://img.shields.io/badge/Atti-52-A3261F)
 
 ## Atti
 
@@ -54,6 +54,7 @@
 | [0.632.294.541](0.632.294.541%20Protocollo%20concernente%20l%27entrata%20in%20vigore%20delle%20nuove%20concessioni%20tariffali%E2%80%A6%20%28con%20Scambio%20di%20lettere%29.md) | Protocollo del 22 novembre 1958 concernente l'entrata in vigore delle nuove concessioni tariffali e l'abrogazione dell'aggiunta del 14 luglio 1950 al trattato di commercio del 27 gennaio 1923 tra la Svizzera e l'Italia (con Scambio di lettere) |  | 1960-01-01 | 1960-01-01 ([RU 1959 2044](https://fedlex.data.admin.ch/eli/oc/1959/1958_2022_2044)) |
 | [0.632.294.542](0.632.294.542%20Protocollo%20concernente%20l%27importazione%20di%20legname%20e%20prodotti%20forestali%20dalla%20Svizzera%20in%20Italia%20%281958%29.md) | Protocollo del 22 novembre 1958 concernente l'importazione di legname e prodotti forestali dalla Svizzera in Italia |  | 1960-01-01 | 1960-01-01 ([RU 1959 1806](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.294.543](0.632.294.543%20Scambio%20di%20lettere%20con%20l%27Italia%20concernente%20il%20trattamento%20doganale%20di%20alcune%20merci%20%281958%29.md) | Scambio di lettere del 22 novembre 1958 tra la Svizzera e l'Italia concernente il trattamento doganale di alcune merci |  | 1958-11-22 | 1958-11-22 ([RU 1959 2049](https://fedlex.data.admin.ch/eli/oc/1959/1962_2026_2049)) |
+| [0.632.295.631](0.632.295.631%20Scambio%20di%20lettere%20con%20il%20Messico%20concernente%20le%20relazioni%20commerciali%20%28con%20All.%29.md) | Scambio di lettere del 15 dicembre 1981 tra la Svizzera e il Messico concernente le relazioni commerciali (con All.) |  | 1982-08-07 | 1982-08-07 ([RU 1983 231](https://fedlex.data.admin.ch/eli/oc/1983/231_231_231)) |
 | [0.632.295.981](0.632.295.981%20Protocollo%20concernente%20le%20concessioni%20tariffali%20svizzero-norvegesi%20%281959%29.md) | Protocollo del 6 marzo 1959 concernente le concessioni tariffali svizzero-norvegesi |  | 1960-01-01 | 1960-01-01 ([RU 1959 1806](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.295.981.1](0.632.295.981.1%20Elenco%20delle%20concessioni%20accordate%20dalla%20Norvegia%20alla%20Svizzera%20%281959%29.md) | Elenco delle concessioni accordate dalla Norvegia alla Svizzera |  | 1960-01-01 | 1960-01-01 ([RU 1959 2058](https://fedlex.data.admin.ch/eli/oc/1959/1972_2034_2058)) |
 | [0.632.296.141](0.632.296.141%20Risultati%20delle%20trattative%20bilaterali%20tra%20le%20Delegazioni%20svizzera%20e%20neozelandese%2C%20nel%20quadro%E2%80%A6%20%28con%20All.%29.md) | Risultati delle trattative del 10 luglio 1979 bilaterali tra le Delegazioni svizzera e neozelandese, nel quadro dei Negoziati commerciali multilaterali (con All.) |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
