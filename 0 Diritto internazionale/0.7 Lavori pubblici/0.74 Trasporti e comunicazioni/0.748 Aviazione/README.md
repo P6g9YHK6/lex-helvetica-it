@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 136](https://img.shields.io/badge/Atti-136-A3261F)
+![Atti: 137](https://img.shields.io/badge/Atti-137-A3261F)
 
 ## Atti
 
@@ -68,6 +68,7 @@
 | [0.748.127.194.58](0.748.127.194.58%20Accordo%20con%20il%20Governo%20della%20Giamaica%20concernente%20i%20trasporti%20aerei%20regolari%20%281974%29.md) | Accordo del 7 novembre 1974 tra la Confederazione Svizzera e il Governo della Giamaica concernente i trasporti aerei regolari |  | 1976-05-03 | 1976-05-03 ([RU 1976 1466](https://fedlex.data.admin.ch/eli/oc/1976/1466_1466_1466)) |
 | [0.748.127.194.70](0.748.127.194.70%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Kazakistan%20concernente%20il%20traffico%20aereo%20di%20linea%20%281993%29.md) | Accordo del 5 agosto 1993 tra il Consiglio federale svizzero e il Governo della Repubblica del Kazakistan concernente il traffico aereo di linea (con allegato) |  | 1997-08-12 | 1997-08-12 ([RU 2001 1584](https://fedlex.data.admin.ch/eli/oc/2001/234)) |
 | [0.748.127.194.87](0.748.127.194.87%20Accordo%20con%20la%20Repubblica%20di%20Lettonia%20concernente%20il%20traffico%20aereo%20di%20linea%20%281993%29.md) | Accordo del 21 maggio 1993 tra la Confederazione Svizzera e la Repubblica di Lettonia concernente il traffico aereo di linea (con allegato) |  | 1997-04-16 | 1997-04-16 ([RU 2001 1915](https://fedlex.data.admin.ch/eli/oc/2001/294)) |
+| [0.748.127.194.89](0.748.127.194.89%20Accordo%20concernente%20i%20trasporti%20aerei%20con%20il%20Governo%20della%20Repubblica%20del%20Libano%20%28con%20all.%29.md) | Accordo del 10 giugno 2003 concernente i trasporti aerei tra il Consiglio federale svizzero e il Governo della Repubblica del Libano (con all.) |  | 2004-12-22 | 2004-12-22 ([RU 2005 1649](https://fedlex.data.admin.ch/eli/oc/2005/265)) |
 | [0.748.127.194.94](0.748.127.194.94%20Accordo%20con%20la%20Repubblica%20di%20Liberia%20concernente%20l%27allestimento%20e%20l%27esercizio%20dei%20servizi%20aerei%E2%80%A6%20%281961%29.md) | Accordo del 31 agosto 1961 tra la Confederazione Svizzera e la Repubblica di Liberia concernente l'allestimento e l'esercizio dei servizi aerei tra i loro singoli territori e oltre |  | 1963-07-25 | 1963-07-25 ([RU 1963 427](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.195.16](0.748.127.195.16%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Lituania%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo dell' 8 luglio 1994 tra il Consiglio federale svizzero e il Governo della Repubblica di Lituania concernente il traffico aereo di linea (con all.) |  | 2001-06-05 | 2001-06-05 ([RU 2006 3843](https://fedlex.data.admin.ch/eli/oc/2006/573)) |
 | [0.748.127.195.18](0.748.127.195.18%20Accordo%20concernente%20i%20servizi%20aerei%20con%20il%20Granducato%20del%20Lussemburgo%20%281951%29.md) | Accordo del 9 aprile 1951 concernente i servizi aerei tra la Svizzera e il Granducato del Lussemburgo |  | 1953-02-27 | 1953-02-27 ([RU 1953 1275](https://fedlex.data.admin.ch/eli/oc/1953/1207_1233_1275)) |
