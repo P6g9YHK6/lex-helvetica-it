@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [412.101.220.01](412.101.220.01%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Specialista%20in%20fotografia.md) | Ordinanza sulla formazione professionale di base Specialista in fotografia |  | 2005-01-01 | 2005-01-01 ([RU 2005 13](https://fedlex.data.admin.ch/eli/oc/2005/5)) |
 | [412.101.220.02](412.101.220.02%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Assistente%20del%20commercio%20al%20dettaglio.md) | Ordinanza sulla formazione professionale di base Assistente del commercio al dettaglio |  | 2005-01-01 | 2005-01-01 ([RU 2005 719](https://fedlex.data.admin.ch/eli/oc/2005/85)) |
 | [412.101.220.03](412.101.220.03%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Impiegata%20del%20commercio%20al%20dettaglio-Impiegato%E2%80%A6.md) | Ordinanza sulla formazione professionale di base Impiegata del commercio al dettaglio/ Impiegato del commercio al dettaglio |  | 2005-01-01 | 2005-01-01 ([RU 2005 721](https://fedlex.data.admin.ch/eli/oc/2005/86)) |
+| [412.101.220.04](412.101.220.04%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Impiegata%20d%E2%80%99albergo-Impiegato%20d%E2%80%99albergo.md) | Ordinanza sulla formazione professionale di base Impiegata d’albergo/Impiegato d’albergo |  | 2005-01-01 | 2005-01-01 ([RU 2005 1031](https://fedlex.data.admin.ch/eli/oc/2005/125)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale.md) | Ordinanza del 30 novembre 1998 sulla maturità professionale |  | 1999-01-01 | 2005-01-01 ([RU 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
 | [412.104.7](412.104.7%20Ordinanza%20concernente%20l%27Istituto%20pedagogico%20svizzero%20di%20formazione%20professionale.md) | Ordinanza del 7 settembre 1983 concernente l'Istituto pedagogico svizzero di formazione professionale |  | 1983-10-01 | 2001-04-01 ([RU 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
 | [412.106.0](412.106.0%20Ordinanza%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20delle%20scuole%20specializzate%20superiori%E2%80%A6.md) | Ordinanza del 15 marzo 2001 concernente le esigenze minime per il riconoscimento delle scuole specializzate superiori di tecnica |  | 2001-04-01 | 2001-04-01 ([RU 2001 1167](https://fedlex.data.admin.ch/eli/oc/2001/171)) |
