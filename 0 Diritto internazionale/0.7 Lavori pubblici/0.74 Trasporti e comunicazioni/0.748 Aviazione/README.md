@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 112](https://img.shields.io/badge/Atti-112-A3261F)
+![Atti: 113](https://img.shields.io/badge/Atti-113-A3261F)
 
 ## Atti
 
@@ -48,6 +48,7 @@
 | [0.748.127.193.72](0.748.127.193.72%20Accordo%20provvisorio%20concernente%20le%20aviolinee%20con%20la%20Grecia%20%281948%29.md) | Accordo provvisorio del 26 maggio 1948 concernente le aviolinee tra la Svizzera e la Grecia |  | 1948-05-26 | 1948-05-26 ([RU 1949 525](https://fedlex.data.admin.ch/eli/oc/1949/521_523_525)) |
 | [0.748.127.193.76](0.748.127.193.76%20Accordo%20con%20la%20Repubblica%20di%20Guatemala%20concernente%20i%20trasporti%20aerei%20regolari%20internazionali%20%281974%29.md) | Accordo del 27 febbraio 1974 tra la Confederazione Svizzera e la Repubblica di Guatemala concernente i trasporti aerei regolari internazionali |  | 1975-04-08 | 1975-04-08 ([RU 1975 565](https://fedlex.data.admin.ch/eli/oc/1975/565_565_565)) |
 | [0.748.127.193.81](0.748.127.193.81%20Accordo%20con%20la%20Repubblica%20di%20Guinea%20concernente%20i%20trasporti%20aerei%20%281963%29.md) | Accordo del 1<sup>o</sup> febbraio 1963 tra la Confederazione Svizzera e la Repubblica di Guinea concernente i trasporti aerei |  | 1964-01-18 | 1964-01-18 ([RU 1963 1176](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
+| [0.748.127.194.23](0.748.127.194.23%20Accordo%20con%20il%20Governo%20della%20Repubblica%20dell%27India%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 2 maggio 2001 tra il Consiglio federale svizzero e il Governo della Repubblica dell'India concernente il traffico aereo di linea (con all.) |  | 2002-01-11 | 2002-01-11 ([RU 2005 59](https://fedlex.data.admin.ch/eli/oc/2005/13)) |
 | [0.748.127.194.32](0.748.127.194.32%20Accordo%20concernente%20i%20servizi%20aerei%20con%20il%20Regno%20dell%27Iraq%20%281952%29.md) | Accordo del 31 marzo 1952 concernente i servizi aerei tra la Svizzera e il Regno dell'Iraq |  | 1956-06-30 | 1962-04-01 ([RU 1953 1275](https://fedlex.data.admin.ch/eli/oc/1953/1207_1233_1275)) |
 | [0.748.127.194.41](0.748.127.194.41%20Accordo%20provvisorio%20concernente%20le%20aviolinee%20con%20l%27Irlanda%20%281948%29.md) | Accordo provvisorio del 6 maggio 1948 concernente le aviolinee tra la Svizzera e l'Irlanda |  | 1948-05-06 | 1957-11-07 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.194.49](0.748.127.194.49%20Accordo%20concernente%20i%20servizi%20aerei%20con%20Israele%20%281952%29.md) | Accordo del 19 novembre 1952 concernente i servizi aerei tra la Svizzera e Israele |  | 1955-05-13 | 1970-10-23 ([RU 1955 983](https://fedlex.data.admin.ch/eli/oc/1955/950_975_983)) |
