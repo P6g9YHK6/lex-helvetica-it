@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 60](https://img.shields.io/badge/Atti-60-A3261F)
+![Atti: 61](https://img.shields.io/badge/Atti-61-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.748.125.194.54](0.748.125.194.54%20Accordo%20con%20la%20Repubblica%20Italiana%20concernente%20il%20coordinamento%20delle%20operazioni%20di%20ricerca%E2%80%A6%20%281986%29.md) | Accordo del 27 ottobre 1986 tra la Confederazione Svizzera e la Repubblica Italiana concernente il coordinamento delle operazioni di ricerca e soccorso di aeromobili |  | 1994-07-01 | 1994-07-01 ([RU 1995 3170](https://fedlex.data.admin.ch/eli/oc/1995/3170_3170_3170)) |
+| [0.748.125.194.541](0.748.125.194.541%20Protocollo%20addizionale%20all%27Accordo%20con%20la%20Repubblica%20Italiana%20concernente%20il%20coordinamento%20delle%E2%80%A6%20%281986%29.md) | Protocollo addizionale del 27 ottobre 1986 all'Accordo tra la Confederazione Svizzera e la Repubblica Italiana concernente il coordinamento delle operazioni di ricerca e soccorso di aeromobili |  | 1994-07-01 | 1994-07-01 ([RU 1995 3176](https://fedlex.data.admin.ch/eli/oc/1995/3176_3176_3176)) |
 | [0.748.126.191.36](0.748.126.191.36%20Convenzione%20con%20la%20Repubblica%20federale%20di%20Germania%20sulle%E2%80%A6%20%28con%20Protocollo%20finale%20e%20lettere%29.md) | Convenzione del 29 aprile 1965 fra la Confederazione Svizzera e la Repubblica federale di Germania sulle facilitazioni nelle operazioni di salvataggio e di rimpatrio mediante aeromobili (con Protocollo finale e lettere) |  | 1968-08-03 | 1968-08-03 ([RU 1968 929](https://fedlex.data.admin.ch/eli/oc/1968/973_1013_929)) |
 | [0.748.127.191.14](0.748.127.191.14%20Accordo%20con%20il%20Regno%20d%27Afganistan%20concernente%20i%20servizi%20aerei%20%281961%29.md) | Accordo del 27 settembre 1961 tra la Confederazione Svizzera e il Regno d'Afganistan concernente i servizi aerei |  | 1963-08-25 | 1963-08-25 ([RU 1963 427](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.191.27](0.748.127.191.27%20Accordo%20con%20l%27Algeria%20concernente%20i%20trasporti%20aerei%20regolari%20%281963%29.md) | Accordo del 18 giugno 1963 tra la Svizzera e l'Algeria concernente i trasporti aerei regolari |  | 1967-06-13 | 1967-06-13 ([RU 1967 1095](https://fedlex.data.admin.ch/eli/oc/1967/1061_1101_1095)) |
