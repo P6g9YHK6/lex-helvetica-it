@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.632.31](0.632.31%20Convenzione%20istitutiva%20dell%27Associazione%20europea%20di%20libero%20scambio%20%28AELS%29.md) | Convenzione del 4 gennaio 1960 istitutiva dell'Associazione europea di libero scambio (AELS) (con allegati, Alto finale e Dichiarazioni) |  | 1960-05-03 | 2004-11-05 ([RU 2005 1639](https://fedlex.data.admin.ch/eli/oc/2005/262)) |
+| [0.632.312.451](0.632.312.451%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20la%20Repubblica%20del%20Cile%20%282003%29.md) | Accordo di libero scambio del 26 giugno 2003 tra gli Stati dell'AELS e la Repubblica del Cile (con allegati) |  | 2004-12-01 | 2004-12-01 ([RU 2005 789](https://fedlex.data.admin.ch/eli/oc/2005/99)) |
 | [0.632.312.451.1](0.632.312.451.1%20Accordo%20aggiuntivo%20con%20la%20Repubblica%20del%20Cile%20relativo%20al%20commercio%20di%20prodotti%20agricoli%20%28con%20all.%29.md) | Accordo aggiuntivo del 26 giugno 2003 tra la Confederazione Svizzera e la Repubblica del Cile relativo al commercio di prodotti agricoli (con all.) |  | 2004-12-01 | 2004-12-01 ([RU 2005 787](https://fedlex.data.admin.ch/eli/oc/2005/98)) |
 | [0.632.312.911](0.632.312.911%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20la%20Repubblica%E2%80%A6%20%28con%20Prot.%20d%27intesa%20e%20all.%29.md) | Accordo di libero scambio del 21 giugno 2001 tra gli Stati dell'AELS e la Repubblica di Croazia (con Prot. d'intesa e all.) |  | 2002-09-01 | 2002-09-01 ([RU 2003 1424](https://fedlex.data.admin.ch/eli/oc/2003/235)) |
 | [0.632.314.451](0.632.314.451%20Adesione%20dell%27Islanda%20alla%20Convenzione%20istitutiva%20dell%27Associazione%20europea%20di%20libero%20scambio%20%281969%29.md) | Adesione dell'Islanda del 4 dicembre 1969 alla Convenzione istitutiva dell'Associazione europea di libero scambio |  | 1970-03-01 | 1970-03-01 ([RU 1970 251](https://fedlex.data.admin.ch/eli/oc/1970/243_247_251)) |
