@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [A3.3](A3.3%20Procedura%20AMMINISTRATIVA%2C%20Civile%20e%20Penale/) | Procedura AMMINISTRATIVA, Civile e Penale | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="A3.3%20Procedura%20AMMINISTRATIVA%2C%20Civile%20e%20Penale/3.3.2.1.1%20Concordato%20relativo%20all%E2%80%99%20esenzione%20dall%E2%80%99%20obbligo%20di%20prestar%20cauzione%20per%20le%20spese%20processuali.md">3.3.2.1.1</a> Concordato relativo all’ esenzione dall’ obbligo di prestar cauzione per le spese processuali<br>📄 <a href="A3.3%20Procedura%20AMMINISTRATIVA%2C%20Civile%20e%20Penale/3.3.3.4.1%20Decreto%20legislativo%20che%20regola%20la%20prescrizione%20in%20materia%20di%20contravvenzioni.md">3.3.3.4.1</a> Decreto legislativo che regola la prescrizione in materia di contravvenzioni</details> |
+| [A3.4](A3.4%20Procedura%20Davanti%20ALL%27AUTORIT%C3%80%20Giudiziaria/) | Procedura Davanti ALL'AUTORITÀ Giudiziaria | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="A3.4%20Procedura%20Davanti%20ALL%27AUTORIT%C3%80%20Giudiziaria/3.4.1.1.3%20Decreto%20esecutivo%20concernente%20l%E2%80%99%20organizzazione%20e%20la%20procedura%20per%20le%20cause%20promosse%20contro%E2%80%A6.md">3.4.1.1.3</a> Decreto esecutivo concernente l’ organizzazione e la procedura per le cause promosse contro le decisioni dell’ assicurazione militare</details> |
