@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [213](213%20Diritto%20di%20famiglia/) | Diritto di famiglia | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="213%20Diritto%20di%20famiglia/213.410%20Regolamento%20concernente%20il%20collocamento%20dei%20minorenni%20in%20vista%20d%E2%80%99adozione.md">213.410</a> Regolamento concernente il collocamento dei minorenni in vista d’adozione</details> |
+| [215](215%20Diritti%20reali/) | Diritti reali | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="215%20Diritti%20reali/215.100%20Decreto%20legislativo%20che%20completa%20gli%20artt.%2019%20e%2022%20LAC%20in%20riguardo%20agli%20atti%20pubblici%20stesi%20dai%E2%80%A6.md">215.100</a> Decreto legislativo che completa gli artt. 19 e 22 LAC in riguardo agli atti pubblici stesi dai segretari comunali</details> |
