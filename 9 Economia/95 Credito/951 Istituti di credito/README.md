@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Settori
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [951.1](951.1%20Banca%20nazionale%20svizzera/) | Banca nazionale svizzera | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="951.1%20Banca%20nazionale%20svizzera/951.11%20Legge%20federale%20sulla%20Banca%20nazionale%20%28LBN%29.md">951.11</a> Legge federale del 23 dicembre 1953 sulla Banca nazionale (LBN)</details> |
 | [951.3](951.3%20Investimenti%20collettivi%20di%20capitale/) | Investimenti collettivi di capitale | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="951.3%20Investimenti%20collettivi%20di%20capitale/951.31%20Legge%20federale%20sui%20fondi%20d%27investimento%20%28LFI%29.md">951.31</a> Legge federale del 18 marzo 1994 sui fondi d&#x27;investimento (LFI)<br>📄 <a href="951.3%20Investimenti%20collettivi%20di%20capitale/951.311%20Ordinanza%20sui%20fondi%20d%27investimento%20%28OFI%29.md">951.311</a> Ordinanza del 19 ottobre 1994 sui fondi d&#x27;investimento (OFI)<br>📄 <a href="951.3%20Investimenti%20collettivi%20di%20capitale/951.311.1%20Ordinanza%20della%20CFB%20sui%20fondi%20d%27investimento%20%28OFI-CFB%29.md">951.311.1</a> Ordinanza della CFB del 24 gennaio 2001 sui fondi d&#x27;investimento (OFI-CFB)</details> |
-| [951.9](951.9%20Misure%20per%20una%20equilibrata%20evoluzione%20congiunturale/) | Misure per una equilibrata evoluzione congiunturale | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="951.9%20Misure%20per%20una%20equilibrata%20evoluzione%20congiunturale/951.931.1%20Ordinanza%20sulla%20determinazione%20delle%20zone%20di%20rilancio%20economico.md">951.931.1</a> Ordinanza del 30 giugno 1997 sulla determinazione delle zone di rilancio economico</details> |
+| [951.9](951.9%20Misure%20per%20una%20equilibrata%20evoluzione%20congiunturale/) | Misure per una equilibrata evoluzione congiunturale | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="951.9%20Misure%20per%20una%20equilibrata%20evoluzione%20congiunturale/951.93%20Decreto%20federale%20in%20favore%20delle%20zone%20di%20rilancio%20economico.md">951.93</a> Decreto federale in favore delle zone di rilancio economico<br>📄 <a href="951.9%20Misure%20per%20una%20equilibrata%20evoluzione%20congiunturale/951.931.1%20Ordinanza%20sulla%20determinazione%20delle%20zone%20di%20rilancio%20economico.md">951.931.1</a> Ordinanza del 30 giugno 1997 sulla determinazione delle zone di rilancio economico</details> |
