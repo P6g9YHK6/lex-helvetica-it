@@ -2,14 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 201](https://img.shields.io/badge/Atti-201-A3261F)
+![Atti: 202](https://img.shields.io/badge/Atti-202-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [0.11](0.11%20Diritto%20dei%20trattati/) | Diritto dei trattati | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.11%20Diritto%20dei%20trattati/0.111%20Convenzione%20di%20Vienna%20sul%20diritto%20dei%20trattati%20%28con.%20All.%29.md">0.111</a> Convenzione di Vienna del 23 maggio 1969 sul diritto dei trattati (con. All.)</details> |
-| [0.13](0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/) | Confederazione, Cantoni e Stati finitimi | <details><summary>35 atti, mostra il contenuto</summary>📂 <a href="0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/0.131%20Cooperazione%20transfrontaliera/">0.131</a> Cooperazione transfrontaliera (2)<br>📂 <a href="0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/0.132%20Territorio/">0.132</a> Territorio (33)</details> |
+| [0.13](0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/) | Confederazione, Cantoni e Stati finitimi | <details><summary>36 atti, mostra il contenuto</summary>📂 <a href="0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/0.131%20Cooperazione%20transfrontaliera/">0.131</a> Cooperazione transfrontaliera (3)<br>📂 <a href="0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/0.132%20Territorio/">0.132</a> Territorio (33)</details> |
 | [0.14](0.14%20Cittadinanza/) | Cittadinanza. Domicilio e dimora | <details><summary>86 atti, mostra il contenuto</summary>📂 <a href="0.14%20Cittadinanza/0.141%20Cittadinanza/">0.141</a> Cittadinanza (2)<br>📂 <a href="0.14%20Cittadinanza/0.142%20Migrazione/">0.142</a> Migrazione (84)</details> |
 | [0.17](0.17%20Legalizzazioni/) | Legalizzazioni. Responsabilità dello Stato. Appalti pubblici | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="0.17%20Legalizzazioni/0.172.031.63%20Trattato%20con%20l%27Austria%20Ungheria%20concernente%20la%20legalizzazione%20di%20atti%20pubblici%20%28con%20Annesso%29.md">0.172.031.63</a> Trattato del 21 agosto 1916 fra la Svizzera e l&#x27;Austria Ungheria concernente la legalizzazione di atti pubblici (con Annesso)<br>📄 <a href="0.17%20Legalizzazioni/0.175.031.63%20Trattato%20con%20la%20Repubblica%20d%27Austria%20sulla%20reciprocit%C3%A0%20nel%20campo%20della%20responsabilit%C3%A0%20dello%E2%80%A6%20%281979%29.md">0.175.031.63</a> Trattato del 23 maggio 1979 tra la Confederazione Svizzera e la Repubblica d&#x27;Austria sulla reciprocità nel campo della responsabilità dello Stato</details> |
 | [0.18](0.18%20Stato%20e%20Chiesa/) | Stato e Chiesa | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.18%20Stato%20e%20Chiesa/0.181.2%20Convenzione%20con%20la%20Santa%20Sede%20concernente%20la%20separazione%20dell%27Amministrazione%20Apostolica%E2%80%A6%20%281968%29.md">0.181.2</a> Convenzione del 24 luglio 1968 tra il Consiglio federale svizzero e la Santa Sede concernente la separazione dell&#x27;Amministrazione Apostolica del Ticino dalla Diocesi di Basilea e la sua trasformazione in Diocesi</details> |
