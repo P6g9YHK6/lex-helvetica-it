@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [320.060](320.060%20Concordato%20sull%27arbitrato.md) | Concordato sull'arbitrato |  | 1975-05-01 | 1975-05-01 |
 | [320.067](320.067%20Concordato%20sull%27assistenza%20giudiziaria%20in%20materia%20civile.md) | Concordato sull'assistenza giudiziaria in materia civile |  | 1978-07-18 | 1978-07-18 |
 | [320.070](320.070%20Ordinanza%20sulle%20spese%20di%20procedura%20e%20sulle%20indennit%C3%A0%20delle%20procedure%20giudiziarie%20civili.md) | Ordinanza sulle spese di procedura e sulle indennità delle procedure giudiziarie civili |  | 1999-10-05 | 1999-10-05 |
+| [320.075](320.075%20Tariffa%20delle%20procedure%20giudiziarie%20civili.md) | Tariffa delle procedure giudiziarie civili |  | 2002-08-13 | 2002-08-13 |
 | [320.100](320.100%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20contro%20la%20concorrenza%20sleale%20%28OLCSI%29.md) | Ordinanza d'esecuzione della legge federale contro la concorrenza sleale | OLCSI | 1999-10-05 | 1999-10-05 |
 | [320.200](320.200%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sui%20cartelli%20e%20le%20organizzazioni%20analoghe.md) | Ordinanza d'esecuzione della legge federale del 20 dicembre 1962 sui cartelli e le organizzazioni analoghe |  | 1964-05-26 | 1964-05-26 |
 | [320.300](320.300%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sui%20fondi%20d%27investimento.md) | Ordinanza d'esecuzione della legge federale sui fondi d'investimento |  | 1968-05-30 | 1968-05-30 |
