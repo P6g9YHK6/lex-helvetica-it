@@ -2,20 +2,20 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [172.220](172.220%20Rapporto%20di%20lavoro/) | Rapporto di lavoro | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="172.220%20Rapporto%20di%20lavoro/172.220.1%20Legge%20sul%20personale%20federale%20%28LPers%29.md">172.220.1</a> Legge del 24 marzo 2000 sul personale federale (LPers)<br>📄 <a href="172.220%20Rapporto%20di%20lavoro/172.220.11%20Ordinanza%20quadro%20relativa%20alla%20legge%20sul%20personale%20federale%20%28Ordinanza%20quadro%20LPers%29.md">172.220.11</a> Ordinanza quadro del 20 dicembre 2000 relativa alla legge sul personale federale (Ordinanza quadro LPers)<br>📄 <a href="172.220%20Rapporto%20di%20lavoro/172.220.112%20Ordinanza%20concernente%20l%27entrata%20in%20vigore%20della%20legge%20sul%20personale%20federale%20per%20le%20FFS%E2%80%A6.md">172.220.112</a> Ordinanza del 20 dicembre 2000 concernente l&#x27;entrata in vigore della legge sul personale federale per le FFS e il mantenimento in vigore di taluni atti legislativi (Ordinanza concernente l&#x27;entrata in vigore della LPers per le FFS)</details> |
-| [172.222](172.222%20Casse%20d%27assicurazione/) | Casse d'assicurazione | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="172.222%20Casse%20d%27assicurazione/172.222.1%20Ordinanza%20concernente%20la%20Cassa%20pensioni%20della%20Confederazione%20%28Statuti%20della%20CPC%29.md">172.222.1</a> Ordinanza del 24 agosto 1994 concernente la Cassa pensioni della Confederazione (Statuti della CPC)<br>📄 <a href="172.222%20Casse%20d%27assicurazione/172.222.11%20Ordinanza%20concernente%20l%27applicazione%20degli%20Statuti%20della%20Cassa%20pensioni%E2%80%A6%20%28Ordinanza%20CPC%29.md">172.222.11</a> Ordinanza del 21 dicembre 1994 concernente l&#x27;applicazione degli Statuti della Cassa pensioni della Confederazione (Ordinanza CPC)</details> |
+| [172.222](172.222%20Casse%20d%27assicurazione/) | Casse d'assicurazione | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="172.222%20Casse%20d%27assicurazione/172.222.0%20Legge%20federale%20sulla%20Cassa%20pensioni%20della%20Confederazione%20%28Legge%20sulla%20CPC%29.md">172.222.0</a> Legge federale del 23 giugno 2000 sulla Cassa pensioni della Confederazione (Legge sulla CPC)<br>📄 <a href="172.222%20Casse%20d%27assicurazione/172.222.1%20Ordinanza%20concernente%20la%20Cassa%20pensioni%20della%20Confederazione%20%28Statuti%20della%20CPC%29.md">172.222.1</a> Ordinanza del 24 agosto 1994 concernente la Cassa pensioni della Confederazione (Statuti della CPC)<br>📄 <a href="172.222%20Casse%20d%27assicurazione/172.222.11%20Ordinanza%20concernente%20l%27applicazione%20degli%20Statuti%20della%20Cassa%20pensioni%E2%80%A6%20%28Ordinanza%20CPC%29.md">172.222.11</a> Ordinanza del 21 dicembre 1994 concernente l&#x27;applicazione degli Statuti della Cassa pensioni della Confederazione (Ordinanza CPC)</details> |
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.221.10](172.221.10%20Legge%20federale%20sull%27ordinamento%20dei%20funzionari%20%28Ordinamento%20dei%20funzionari%2C%20OF%29.md) | Legge federale del 30 giugno 1927 sull'ordinamento dei funzionari (Ordinamento dei funzionari, OF) | OF | 1928-01-01 | 2001-02-01 ([RU 2001 114](https://fedlex.data.admin.ch/eli/oc/2001/21)) |
+| [172.221.10](172.221.10%20Legge%20federale%20sull%27ordinamento%20dei%20funzionari%20%28Ordinamento%20dei%20funzionari%2C%20OF%29.md) | Legge federale del 30 giugno 1927 sull'ordinamento dei funzionari (Ordinamento dei funzionari, OF) | OF | 1928-01-01 | 2001-03-01 ([RU 2001 707](https://fedlex.data.admin.ch/eli/oc/2001/107)) |
 | [172.221.101](172.221.101%20Regolamento%20dei%20funzionari%20%281%29%20%28RF%201%29.md) | Regolamento dei funzionari (1) del 10 novembre 1959 (RF 1) | RF 1 | 1959-12-01 | 2001-01-01 ([RU 1973 135](https://fedlex.data.admin.ch/eli/oc/1973/133_133_135)) |
 | [172.221.102.1](172.221.102.1%20Regolamento%20dei%20funzionari%202%20%28RF%202%29.md) | Regolamento dei funzionari 2 del 15 marzo 1993 (RF 2) | RF 2 | 1993-04-01 | 2001-01-01 ([RU 2000 2954](https://fedlex.data.admin.ch/eli/oc/2000/526)) |
 | [172.221.103](172.221.103%20Regolamento%20dei%20funzionari%20%283%29%20%28RF%203%29.md) | Regolamento dei funzionari (3) del 29 dicembre 1964 (RF 3) | RF 3 | 1965-04-01 | 2001-01-01 ([RU 2000 2955](https://fedlex.data.admin.ch/eli/oc/2000/527)) |
