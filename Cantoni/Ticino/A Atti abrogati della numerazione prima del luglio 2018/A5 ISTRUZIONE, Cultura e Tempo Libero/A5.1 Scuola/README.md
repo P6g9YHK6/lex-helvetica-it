@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [5.1.4.3.1](5.1.4.3.1%20Regolamento%20concernente%20il%20finanziamento%20dei%20corsi%20di%20aggiornamento%20dei%20docenti.md) | Regolamento concernente il finanziamento dei corsi di aggiornamento dei docenti |  | 2003-12-12 | 2003-12-12 |
 | [5.1.4.3.5](5.1.4.3.5%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20d%27%20insegnamento%20specializzato.md) | Regolamento concernente il riconoscimento dei diplomi d' insegnamento specializzato |  | 1999-01-01 | 1999-01-01 |
 | [5.1.5.3](5.1.5.3%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20delle%20scuole%20universitarie%20per%20i%20docenti%E2%80%A6.md) | Regolamento concernente il riconoscimento dei diplomi delle scuole universitarie per i docenti e le docenti del settore prescolastico e del settore elementare |  | 1999-08-01 | 1999-08-01 |
+| [5.1.7.3](5.1.7.3%20Regolamento%20concernente%20i%20comprensori%20di%20frequenza%20dei%20licei%20cantonali.md) | Regolamento concernente i comprensori di frequenza dei licei cantonali |  | 2004-09-01 | 2004-09-01 |
 | [5.1.7.3.1](5.1.7.3.1%20Regolamento%20concernente%20il%20riconoscimento%20degli%20attestati%20liceali%20di%20maturit%C3%A0%20%28RRM%29.md) | Regolamento concernente il riconoscimento degli attestati liceali di maturità | RRM | 1995-08-01 | 2004-04-01 |
 | [5.1.7.3.2](5.1.7.3.2%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20d%27insegnamento%20per%20i%20licei.md) | Regolamento concernente il riconoscimento dei diplomi d'insegnamento per i licei |  | 1998-08-01 | 1998-08-01 |
 | [5.1.8.1](5.1.8.1%20Convenzione%20intercantonale%20sui%20contributi%20dei%20Cantoni%20alle%20spese%E2%80%A6%20%28Convenzione%20sulle%20tasse%20scolastiche%29.md) | Convenzione intercantonale sui contributi dei Cantoni alle spese per l’insegnamento professionale | Convenzione sulle tasse scolastiche | 2002-08-01 | 2002-08-01 |
