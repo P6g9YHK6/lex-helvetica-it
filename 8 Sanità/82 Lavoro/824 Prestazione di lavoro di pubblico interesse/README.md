@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [824.0](824.0%20Legge%20federale%20sul%20servizio%20civile%20sostitutivo%20%28Legge%20sul%20servizio%20civile%2C%20LSC%29.md) | Legge federale del 6 ottobre 1995 sul servizio civile sostitutivo (Legge sul servizio civile, LSC) | LSC | 1996-10-01 | 2000-09-01 ([RU 2000 1891](https://fedlex.data.admin.ch/eli/oc/2000/293)) |
 | [824.10](824.10%20Ordinanza%20concernente%20impieghi%20del%20servizio%20civile%20per%20far%20fronte%20a%20situazioni%20di%20emergenza%20nel%E2%80%A6.md) | Ordinanza del 23 giugno 1999 concernente impieghi del servizio civile per far fronte a situazioni di emergenza nel settore dell'asilo |  | 1999-06-24 | 1999-06-24 ([RU 1999 2129](https://fedlex.data.admin.ch/eli/oc/1999/331)) |
