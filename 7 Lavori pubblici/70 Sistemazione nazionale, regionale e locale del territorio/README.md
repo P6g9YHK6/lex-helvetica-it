@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [704](704%20Legge%20federale%20sui%20percorsi%20pedonali%20e%20i%20sentieri%20%28LPS%29.md) | Legge federale del 4 ottobre 1985 sui percorsi pedonali e i sentieri (LPS) | LPS | 1987-01-01 | 1996-02-01 ([RU 1996 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214)) |
 | [704.5](704.5%20Ordinanza%20che%20designa%20le%20organizzazioni%20specializzate%20in%20materia%20di%20percorsi%20pedonali%20e%20di%20sentieri%E2%80%A6.md) | Ordinanza del 16 aprile 1993 che designa le organizzazioni specializzate in materia di percorsi pedonali e di sentieri legittimate a ricorrere |  | 1993-07-01 | 1993-07-01 ([RU 1993 1702](https://fedlex.data.admin.ch/eli/oc/1993/1702_1702_1702)) |
