@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [0.741.319.349](0.741.319.349%20Scambio%20di%20note%20concernente%20il%20risarcimento%20reciproco%20dei%20danni%20sub%C3%ACti%20da%20cittadini%E2%80%A6%20%28con%20memorandum%29.md) | Scambio di note del 16 ottobre 1958 concernente il risarcimento reciproco dei danni subìti da cittadini svizzeri o francesi in incidenti cagionati da autoveicoli (con memorandum) |  | 1958-07-01 | 1958-07-01 ([RU 1958 1091](https://fedlex.data.admin.ch/eli/oc/1958/1045_1087_1091)) |
 | [0.741.531.917.2](0.741.531.917.2%20Scambio%20di%20note%20con%20il%20Belgio%20sul%20reciproco%20riconoscimento%20delle%20licenze%20di%20condurre%20%281971%29.md) | Scambio di note del 1<sup>o</sup> luglio 1971 tra la Confederazione Svizzera e il Belgio sul reciproco riconoscimento delle licenze di condurre |  | 1971-07-01 | 1971-07-01 ([RU 1972 697](https://fedlex.data.admin.ch/eli/oc/1972/765_773_697)) |
 | [0.741.531.941.8](0.741.531.941.8%20Scambio%20di%20note%20sul%20riconoscimento%20reciproco%2C%20da%20parte%20della%20Svizzera%20e%20dell%27Ungheria%2C%20delle%E2%80%A6%20%281971%29.md) | Scambio di note del 10 settembre 1971 sul riconoscimento reciproco, da parte della Svizzera e dell'Ungheria, delle licenze di condurre nazionali |  | 1971-09-30 | 1971-09-30 ([RU 1972 699](https://fedlex.data.admin.ch/eli/oc/1972/767_775_699)) |
+| [0.741.531.951.8](0.741.531.951.8%20Accordo%20tra%20il%20Ministero%20dei%20Trasporti%20e%20dell%27Energia%20del%20Gran%20Ducato%20di%20Lussemburgo%E2%80%A6%20%281973%29.md) | Accordo del 15 febbraio 1973 tra il Ministero dei Trasporti e dell'Energia del Gran Ducato di Lussemburgo e il Dipartimento federale svizzero di giustizia e polizia in merito al reciproco riconoscimento delle licenze nazionali di condurre |  | 1973-03-01 | 1973-03-01 ([RU 1973 638](https://fedlex.data.admin.ch/eli/oc/1973/638_638_638)) |
 | [0.741.531.971.4](0.741.531.971.4%20Scambio%20di%20lettere%20con%20la%20Svezia%20concernente%20la%20rinuncia%20al%20permesso%20internazionale%20di%20condurre%E2%80%A6%20%281958%29.md) | Scambio di lettere del 30 aprile 1958 tra la Svizzera e la Svezia concernente la rinuncia al permesso internazionale di condurre e al certificato internazionale per automobili |  | 1958-06-01 | 1958-06-01 ([RU 1972 703](https://fedlex.data.admin.ch/eli/oc/1972/771_779_703)) |
 | [0.741.583.913.6](0.741.583.913.6%20Accordo%20con%20la%20Germania%20inteso%20a%20sopprimere%20le%20difficolt%C3%A0%20derivanti%20dall%27imposizione%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 20 giugno 1928 tra la Svizzera e la Germania inteso a sopprimere le difficoltà derivanti dall'imposizione e dalla circolazione degli autoveicoli (con Protocollo) |  | 1928-07-15 | 1928-07-15 ([RU 13 562](https://fedlex.data.admin.ch/eli/oc/13/596_600_562)) |
 | [0.741.583.917.2](0.741.583.917.2%20Accordo%20tra%20il%20Governo%20Svizzero%20e%20il%20Governo%20Belga%20concernente%20il%20regime%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Accordo del 30 agosto 1935 tra il Governo Svizzero e il Governo Belga concernente il regime fiscale degli autoveicoli (con Protocollo finale) |  | 1935-10-01 | 1935-10-01 ([RU 13 557](https://fedlex.data.admin.ch/eli/oc/13/594_610_557)) |
