@@ -3,8 +3,8 @@ sr: "273"
 title: "Legge del 4 dicembre 1947 di procedura civile federale"
 short: "PC"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421/20010101/it"
-version_date: "2001-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421/20010201/it"
+version_date: "2001-02-01"
 type: "Legge federale"
 adopted: "1947-12-04"
 in_force_since: "1948-07-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Legge di procedura civile federale
 
-del 4 dicembre 1947  (Stato 5  dicembre 2000)
+del 4 dicembre 1947  (Stato 23  gennaio 2001)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -443,13 +443,15 @@ Il giudice delegato prende le misure idonee ad assicurare le prove in pericolo d
 <sup>1</sup> Possono rifiutare di deporre:
 
 - a. la persona interrogata su fatti la cui rivelazione esporrebbe a procedimento penale, a grave disonore o a un danno pecuniario immediato se stessa, il suo coniuge, i suoi parenti o affini in linea diretta e in secondo grado della linea collaterale, i suoi genitori adottivi od il suo figlio adottivo;
-- b. le persone menzionate nell’articolo 321 numero 1 del Codice penale svizzero[^art_42-1], se si tratta di fatti che, secondo quest’articolo, concernono il segreto professionale, salvo che l’interessato abbia dato il suo consenso alla rivelazione del segreto.
+- a.<sup>bis 15</sup> le persone nei confronti delle quali, secondo l’articolo 27<sup>bis</sup> del Codice penale[^art_42-1], non possono essere inflitte pene né presi provvedimenti processuali qualora rifiutino di testimoniare;
+- b. le persone menzionate nell’articolo 321 numero 1 del Codice penale svizzero[^art_42-2], se si tratta di fatti che, secondo quest’articolo, concernono il segreto professionale, salvo che l’interessato abbia dato il suo consenso alla rivelazione del segreto.
 
 <sup>2</sup> Il giudice può dispensare il testimonio dalla rivelazione di altri segreti professionali, come pure di un segreto d’affari quando, anche tenuto conto delle misure precauzionali dell’articolo 38, l’interesse del testimonio a mantenere il segreto supera l’interesse della parte a rivelarlo.
 
 <sup>3</sup> Per quanto concerne l’obbligo dei funzionari di deporre su fatti di cui hanno avuto notizia nell’esercizio delle loro funzioni, sono applicabili le disposizioni restrittive del diritto amministrativo federale o cantonale.
 
 [^art_42-1]: RS 311.0
+[^art_42-2]: RS 311.0
 
 #### Citazione
 
@@ -639,7 +641,7 @@ Il perito ha diritto al rimborso delle sue spese, come pure ad un onorario secon
 
 <sup>1</sup> Se lo reputa opportuno in base al risultato dell’interrogatorio delle parti, il giudice può obbligare una di esse, sotto comminatoria di pena, a ripetere le sue dichiarazioni su fatti determinati.
 
-<sup>2</sup> Prima di procedere al nuovo interrogatorio, egli deve esortare la parte a dire la verità ed ammonirla sulle sanzioni che l’articolo 306 del Codice penale svizzero[^art_64-1] prevede per la falsa dichiarazione in giudizio.
+<sup>2</sup> Prima di procedere al nuovo interrogatorio, egli deve esortare la parte a dire la verità ed ammonirla sulle sanzioni che l’articolo 306 del Co-dice penale svizzero[^art_64-1] prevede per la falsa dichiarazione in giudizio.
 
 [^art_64-1]: RS 311.0
 
@@ -876,6 +878,8 @@ L’articolo 139 della legge federale del 16 dicembre 1943[^art_86-1] sull’org
 
 [^art_87-1]: [RU II 75, III 182 art. 2 n. 10, 28 127 art. 227 cpv. 1 n. 5; CS 3 499 art. 165]
 
-Data dell’entrata in vigore: 1° luglio 194829
+<sup>15</sup> Introdotta dal n. I 2 della LF del 23 giu. 2000 concernente l’adeguamento della legislazione federale alla garanzia del segreto redazionale in vigore dal 1° feb. 2001(RU 2001 118 120; FF 1999 6784).
 
-<sup>29</sup> DCF del 1° mag. 1948 (RU 1948 439).
+Data dell’entrata in vigore: 1° luglio 194831
+
+<sup>31</sup> DCF del 1° mag. 1948 (RU 1948 439).
