@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [GR](Grigioni/) | Grigioni | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="Grigioni/2%20Diritto%20civile%2C%20esecuzione/">2</a> Diritto civile, esecuzione (1)<br>📂 <a href="Grigioni/3%20Rimedi%20giuridici/">3</a> Rimedi giuridici (1)<br>📂 <a href="Grigioni/8%20Pianificazione%2C%20costruzioni%2C%20economia%20idrica%2C%20protezione%E2%80%A6/">8</a> Pianificazione, costruzioni, economia idrica, protezione delle acque, protezione dell&#x27;ambiente, assicurazione fabbricati e dei danni causati dalla natura, stime, trasporti (1)</details> |
+| [GR](Grigioni/) | Grigioni | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="Grigioni/2%20Diritto%20civile%2C%20esecuzione/">2</a> Diritto civile, esecuzione (1)<br>📂 <a href="Grigioni/3%20Rimedi%20giuridici/">3</a> Rimedi giuridici (1)<br>📂 <a href="Grigioni/7%20Finanze%2C%20regalie/">7</a> Finanze, regalie (1)<br>📂 <a href="Grigioni/8%20Pianificazione%2C%20costruzioni%2C%20economia%20idrica%2C%20protezione%E2%80%A6/">8</a> Pianificazione, costruzioni, economia idrica, protezione delle acque, protezione dell&#x27;ambiente, assicurazione fabbricati e dei danni causati dalla natura, stime, trasporti (1)</details> |
 | [TI](Ticino/) | Ticino | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="Ticino/1%20Stato/">1</a> Stato - Popolo - Autorità (1)<br>📂 <a href="Ticino/7%20Edilizia/">7</a> Edilizia - Beni Pubblici - Energia - Trasporti (1)<br>📂 <a href="Ticino/A%20Atti%20abrogati%20della%20numerazione%20prima%20del%20luglio%202018/">A</a> Atti abrogati della numerazione prima del luglio 2018 (2)</details> |
