@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.672.916.311](0.672.916.311%20Accordo%20con%20l%27Austria%20circa%20le%20modalit%C3%A0%20di%20sgravio%20per%20dividendi%2C%20interessi%20e%20diritti%20di%20licenza%20%281974%29.md) | Accordo del 5/6 dicembre 1974 tra la Svizzera e l'Austria circa le modalità di sgravio per dividendi, interessi e diritti di licenza |  | 1975-02-03 | 1975-02-03 ([RU 1975 164](https://fedlex.data.admin.ch/eli/oc/1975/164_164_164)) |
 | [0.672.916.32](0.672.916.32%20Convenzione%20con%20la%20Repubblica%20d%27Austria%20intesa%20a%20evitare%20la%20doppia%20imposizione%20in%20materia%E2%80%A6%20%281974%29.md) | Convenzione del 30 gennaio 1974 tra la Confederazione Svizzera e la Repubblica d'Austria intesa a evitare la doppia imposizione in materia di imposte sulle successioni |  | 1974-12-04 | 1974-12-04 ([RU 1974 2083](https://fedlex.data.admin.ch/eli/oc/1974/2083_2083_2083)) |
 | [0.672.917.25](0.672.917.25%20Scambio%20di%20note%20con%20il%20Governo%20belga%20concernente%20l%27imposizione%20delle%20imprese%20di%20navigazione%E2%80%A6%20%281959%29.md) | Scambio di note del 29 giugno 1959 tra il Consiglio federale svizzero e il Governo belga concernente l'imposizione delle imprese di navigazione marittima o aerea in Svizzera e nel Congo belga |  | 1959-06-29 | 1959-06-29 ([RU 1959 619](https://fedlex.data.admin.ch/eli/oc/1959/617_639_619)) |
 | [0.672.919.85](0.672.919.85%20Scambio%20di%20note%20tra%20il%20Governo%20svizzero%20e%20il%20Governo%20brasiliano%20concernente%20l%27imposizione%20delle%E2%80%A6%20%281956%29.md) | Scambio di note del 22 giugno 1956 tra il Governo svizzero e il Governo brasiliano concernente l'imposizione delle imprese di navigazione marittima e aerea |  | 1956-06-22 | 1956-06-22 ([RU 1956 1097](https://fedlex.data.admin.ch/eli/oc/1956/1007_1087_1097)) |
