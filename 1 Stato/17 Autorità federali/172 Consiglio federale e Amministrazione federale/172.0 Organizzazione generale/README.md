@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [172.01](172.01%20Organizzazione%20dell%27Amministrazione%20federale/) | Organizzazione dell'Amministrazione federale | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="172.01%20Organizzazione%20dell%27Amministrazione%20federale/172.010.59%20Ordinanza%20concernente%20la%20protezione%20delle%20applicazioni%20e%20dei%20sistemi%20informatici%E2%80%A6%20%281991%29.md">172.010.59</a> Ordinanza del 10 giugno 1991 concernente la protezione delle applicazioni e dei sistemi informatici nell&#x27;Amministrazione federale</details> |
+| [172.01](172.01%20Organizzazione%20dell%27Amministrazione%20federale/) | Organizzazione dell'Amministrazione federale | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="172.01%20Organizzazione%20dell%27Amministrazione%20federale/172.010.21%20Ordinanza%20sulla%20gestione%20immobiliare%20e%20la%20logistica%20della%20Confederazione%20%28OILC%29%20%281998%29.md">172.010.21</a> Ordinanza del 14 dicembre 1998 sulla gestione immobiliare e la logistica della Confederazione (OILC)<br>📄 <a href="172.01%20Organizzazione%20dell%27Amministrazione%20federale/172.010.59%20Ordinanza%20concernente%20la%20protezione%20delle%20applicazioni%20e%20dei%20sistemi%20informatici%E2%80%A6%20%281991%29.md">172.010.59</a> Ordinanza del 10 giugno 1991 concernente la protezione delle applicazioni e dei sistemi informatici nell&#x27;Amministrazione federale</details> |
