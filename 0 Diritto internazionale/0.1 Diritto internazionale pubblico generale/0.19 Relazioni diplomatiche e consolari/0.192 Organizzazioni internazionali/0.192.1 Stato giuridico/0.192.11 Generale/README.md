@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.192.110.3](0.192.110.3%20Accordo%20generale%20concernente%20i%20privilegi%20e%20le%20immunit%C3%A0%20del%20Consiglio%20d%27Europa%20%281949%29.md) | Accordo generale del 2 settembre 1949 concernente i privilegi e le immunità del Consiglio d'Europa |  | 1965-11-29 | 2003-11-28 ([RU 2004 1125](https://fedlex.data.admin.ch/eli/oc/2004/128)) |
 | [0.192.110.35](0.192.110.35%20Quinto%20Protocollo%20addizionale%20all%27Accordo%20generale%20su%20i%20Privilegi%20e%20le%20Immunit%C3%A0%20del%20Consiglio%E2%80%A6%20%281990%29.md) | Quinto Protocollo addizionale del 18 giugno 1990 all'Accordo generale su i Privilegi e le Immunità del Consiglio d'Europa |  | 1994-04-01 | 2001-09-10 ([RU 2001 2892](https://fedlex.data.admin.ch/eli/oc/2001/432)) |
 | [0.192.110.36](0.192.110.36%20Sesto%20Protocollo%20addizionale%20all%27Accordo%20generale%20concernente%20i%20privilegi%20e%20le%20immunit%C3%A0%E2%80%A6%20%281996%29.md) | Sesto Protocollo addizionale del 5 marzo 1996 all'Accordo generale concernente i privilegi e le immunità del Consiglio d'Europa |  | 1998-11-01 | 2003-07-28 ([RU 2003 2416](https://fedlex.data.admin.ch/eli/oc/2003/348)) |
 | [0.192.110.923.2](0.192.110.923.2%20Protocollo%20sui%20privilegi%20e%20sulle%20immunit%C3%A0%20dell%27organizzazione%20europea%20dei%20brevetti%20%28Protocollo%E2%80%A6%20%281973%29.md) | Protocollo del 5 ottobre 1973 sui privilegi e sulle immunità dell'organizzazione europea dei brevetti (Protocollo sui privilegi e sulle immunità) |  | 1977-10-07 | 1977-10-07 ([RU 1977 1835](https://fedlex.data.admin.ch/eli/oc/1977/1834_1834_1835)) |
