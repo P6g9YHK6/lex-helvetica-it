@@ -2,12 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 44](https://img.shields.io/badge/Atti-44-A3261F)
+![Atti: 45](https://img.shields.io/badge/Atti-45-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [172.0](172.0%20Organizzazione%20generale/) | Organizzazione generale. Procedura amministrativa. Tasse e spese. Regolamenti per l'amministrazione. Legislazione | <details><summary>18 atti, mostra il contenuto</summary>📂 <a href="172.0%20Organizzazione%20generale/172.01%20Organizzazione%20dell%27Amministrazione%20federale/">172.01</a> Organizzazione dell&#x27;Amministrazione federale (8)<br>📂 <a href="172.0%20Organizzazione%20generale/172.02%20Procedura%20amministrativa/">172.02</a> Procedura amministrativa (1)<br>📂 <a href="172.0%20Organizzazione%20generale/172.04%20Tasse%20e%20spese%20riscosse%20secondo%20il%20diritto%20federale/">172.04</a> Tasse e spese riscosse secondo il diritto federale (5)<br>📂 <a href="172.0%20Organizzazione%20generale/172.05%20Regolamenti%20per%20l%27Amministrazione%20federale/">172.05</a> Regolamenti per l&#x27;Amministrazione federale (4)</details> |
-| [172.2](172.2%20Amministrazione%20federale/) | Amministrazione federale | <details><summary>25 atti, mostra il contenuto</summary>📂 <a href="172.2%20Amministrazione%20federale/172.21%20Cancelleria%20federale%20e%20Dipartimenti%20federali/">172.21</a> Cancelleria federale e Dipartimenti federali (10)<br>📂 <a href="172.2%20Amministrazione%20federale/172.22%20Personale%20federale/">172.22</a> Personale federale (15)</details> |
+| [172.2](172.2%20Amministrazione%20federale/) | Amministrazione federale | <details><summary>26 atti, mostra il contenuto</summary>📂 <a href="172.2%20Amministrazione%20federale/172.21%20Cancelleria%20federale%20e%20Dipartimenti%20federali/">172.21</a> Cancelleria federale e Dipartimenti federali (11)<br>📂 <a href="172.2%20Amministrazione%20federale/172.22%20Personale%20federale/">172.22</a> Personale federale (15)</details> |
 | [172.3](172.3%20Commissioni%20extraparlamentari/) | Commissioni extraparlamentari | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="172.3%20Commissioni%20extraparlamentari/172.31%20Ordinanza%20sulle%20commissioni%20extraparlamentari%2C%20nonch%C3%A9%20gli%20organi%E2%80%A6%20%28Ordinanza%20sulle%20commissioni%29.md">172.31</a> Ordinanza del 3 giugno 1996 sulle commissioni extraparlamentari, nonché gli organi di direzione e i rappresentanti della Confederazione (Ordinanza sulle commissioni)</details> |
