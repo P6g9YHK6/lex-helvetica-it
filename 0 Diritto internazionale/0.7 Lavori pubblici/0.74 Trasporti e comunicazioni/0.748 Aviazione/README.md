@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 40](https://img.shields.io/badge/Atti-40-A3261F)
+![Atti: 41](https://img.shields.io/badge/Atti-41-A3261F)
 
 ## Atti
 
@@ -38,6 +38,7 @@
 | [0.748.127.196.36](0.748.127.196.36%20Accordo%20provvisorio%20concernente%20le%20aviolinee%20con%20i%20Paesi%20Bassi%20%281949%29.md) | Accordo provvisorio del 7 marzo 1949 concernente le aviolinee tra la Svizzera e i Paesi Bassi |  | 1949-03-07 | 1962-11-01 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.196.49](0.748.127.196.49%20Accordo%20con%20il%20Governo%20della%20Repubblica%20popolare%20di%20Polonia%20concernente%20i%20trasporti%20aerei%20%281961%29.md) | Accordo del 18 maggio 1961 tra il Consiglio federale svizzero e il Governo della Repubblica popolare di Polonia concernente i trasporti aerei |  | 1963-05-13 | 1970-07-27 ([RU 1963 427](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.196.54](0.748.127.196.54%20Accordo%20provvisorio%20concernente%20i%20trasporti%20aerei%20con%20il%20Portogallo%20%28con%20Scambio%20di%20note%29.md) | Accordo provvisorio del 9 dicembre 1946 concernente i trasporti aerei fra la Svizzera e il Portogallo (con Scambio di note) |  | 1946-12-09 | 1975-08-30 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
+| [0.748.127.196.81](0.748.127.196.81%20Accordo%20con%20la%20Repubblica%20del%20Senegal%20concernente%20i%20trasporti%20aerei%20%281963%29.md) | Accordo del 23 gennaio 1963 tra la Confederazione Svizzera e la Repubblica del Senegal concernente i trasporti aerei |  | 1964-09-07 | 1983-10-12 ([RU 1963 1176](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
 | [0.748.127.196.98](0.748.127.196.98%20Accordo%20con%20la%20Repubblica%20del%20Sudan%20concernente%20i%20trasporti%20aerei%20tra%20i%20loro%20territori%E2%80%A6%20%281963%29.md) | Accordo del 18 febbraio 1963 tra la Confederazione Svizzera e la Repubblica del Sudan concernente i trasporti aerei tra i loro territori rispettivi e oltre |  | 1964-09-21 | 1983-04-04 ([RU 1963 1176](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
 | [0.748.127.197.49](0.748.127.197.49%20Accordo%20con%20la%20Repubblica%20Togolese%20concernente%20i%20trasporti%20aerei%20%28con%20all.%29.md) | Accordo del 3 dicembre 1980 tra la Confederazione Svizzera e la Repubblica Togolese concernente i trasporti aerei (con all.) |  | 1983-04-12 | 1983-04-12 ([RU 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
 | [0.748.127.197.54](0.748.127.197.54%20Accordo%20con%20Trinit%C3%A0%20e%20Tobago%20concernente%20i%20trasporti%20aerei%20%281971%29.md) | Accordo del 15 dicembre 1971 tra la Confederazione Svizzera e Trinità e Tobago concernente i trasporti aerei |  | 1974-01-14 | 1974-01-14 ([RU 1974 417](https://fedlex.data.admin.ch/eli/oc/1974/417_417_417)) |
