@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [946.20](946.20%20Ordinamento%20generale/) | Ordinamento generale | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="946.20%20Ordinamento%20generale/946.202.1%20Ordinanza%20sull%27esportazione%2C%20l%27importazione%20e%20il%20transito%20dei%20beni%20utilizzabili%20a%20fini%20civili%E2%80%A6.md">946.202.1</a> Ordinanza del 25 giugno 1997 sull&#x27;esportazione, l&#x27;importazione e il transito dei beni utilizzabili a fini civili e militari e dei beni militari speciali (Ordinanza sul controllo dei beni a duplice impiego, OBDI) <br>📄 <a href="946.20%20Ordinamento%20generale/946.208%20Ordinanza%20su%20provvedimenti%20nei%20confronti%20della%20Libia.md">946.208</a> Ordinanza del 12 gennaio 1994 su provvedimenti nei confronti della Libia<br>📄 <a href="946.20%20Ordinamento%20generale/946.209%20Ordinanza%20che%20istituisce%20misure%20nei%20confronti%20della%20Sierra%20Leone.md">946.209</a> Ordinanza dell&#x27;8 dicembre 1997 che istituisce misure nei confronti  della Sierra Leone</details> |
+| [946.20](946.20%20Ordinamento%20generale/) | Ordinamento generale | <details><summary>4 atti, mostra il contenuto</summary>📄 <a href="946.20%20Ordinamento%20generale/946.202.1%20Ordinanza%20sull%27esportazione%2C%20l%27importazione%20e%20il%20transito%20dei%20beni%20utilizzabili%20a%20fini%20civili%E2%80%A6.md">946.202.1</a> Ordinanza del 25 giugno 1997 sull&#x27;esportazione, l&#x27;importazione e il transito dei beni utilizzabili a fini civili e militari e dei beni militari speciali (Ordinanza sul controllo dei beni a duplice impiego, OBDI) <br>📄 <a href="946.20%20Ordinamento%20generale/946.203%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20dei%20Taliban%20%28Afghanistan%29.md">946.203</a> Ordinanza che istituisce provvedimenti nei confronti dei Taliban (Afghanistan)<br>📄 <a href="946.20%20Ordinamento%20generale/946.208%20Ordinanza%20su%20provvedimenti%20nei%20confronti%20della%20Libia.md">946.208</a> Ordinanza del 12 gennaio 1994 su provvedimenti nei confronti della Libia<br>📄 <a href="946.20%20Ordinamento%20generale/946.209%20Ordinanza%20che%20istituisce%20misure%20nei%20confronti%20della%20Sierra%20Leone.md">946.209</a> Ordinanza dell&#x27;8 dicembre 1997 che istituisce misure nei confronti  della Sierra Leone</details> |
