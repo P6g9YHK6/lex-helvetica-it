@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
+![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
 
 ## Atti
 
@@ -32,6 +32,7 @@
 | [0.822.725.22](0.822.725.22%20Accordo%20europeo%20modificato%20relativo%20alle%20prestazioni%20lavorative%20degli%20equipaggi%20dei%20veicoli%E2%80%A6%20%28AETR%29.md) | Accordo europeo del 1° luglio 1970 modificato relativo alle prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti internazionali su strada (AETR) (con allegato) | AETR | 2000-10-04 | 2000-10-04 ([RU 2003 1765](https://fedlex.data.admin.ch/eli/oc/2003/268)) |
 | [0.822.725.4](0.822.725.4%20Convenzione%20n.%20154%20concernente%20la%20promozione%20della%20negoziazione%20collettiva%20%281981%29.md) | Convenzione n. 154 del 19 giugno 1981 concernente la promozione della negoziazione collettiva |  | 1984-11-16 | 2005-02-16 ([RU 2005 1777](https://fedlex.data.admin.ch/eli/oc/2005/292)) |
 | [0.822.725.9](0.822.725.9%20Convenzione%20n.%20159%20concernente%20la%20riabilitazione%20professionale%20e%20l%27impiego%20delle%20persone%E2%80%A6%20%281983%29.md) | Convenzione n. 159 del 20 giugno 1983 concernente la riabilitazione professionale e l'impiego delle persone andicappate |  | 1986-06-20 | 2002-04-09 ([RU 2002 2757](https://fedlex.data.admin.ch/eli/oc/2002/404)) |
+| [0.822.726.0](0.822.726.0%20Convenzione%20n.%20160%20concernente%20le%20statistiche%20del%20lavoro%20%281985%29.md) | Convenzione n. 160 del 25 giugno 1985 concernente le statistiche del lavoro |  | 1988-05-07 | 2005-03-24 ([RU 2005 2243](https://fedlex.data.admin.ch/eli/oc/2005/378)) |
 | [0.822.726.2](0.822.726.2%20Convenzione%20n.%20162%20relativa%20alla%20sicurezza%20nell%27utilizzazione%20dell%27amianto%20%281986%29.md) | Convenzione n. 162 del 24 giugno 1986 relativa alla sicurezza nell'utilizzazione dell'amianto |  | 1993-06-16 | 2004-11-12 ([RU 2005 1779](https://fedlex.data.admin.ch/eli/oc/2005/293)) |
 | [0.822.727.3](0.822.727.3%20Convenzione%20n.%20173%20concernente%20la%20protezione%20dei%20crediti%20dei%20lavoratori%20in%20caso%20d%27insolvenza%E2%80%A6%20%281992%29.md) | Convenzione n. 173 del 25 giugno 1992 concernente la protezione dei crediti dei lavoratori in caso d'insolvenza del loro datore di lavoro |  | 1996-06-16 | 2001-09-27 ([RU 2002 456](https://fedlex.data.admin.ch/eli/oc/2002/103)) |
 | [0.822.728.2](0.822.728.2%20Convenzione%20n.%20182%20concernente%20il%20divieto%20delle%20forme%20pi%C3%B9%20manifeste%20di%20sfruttamento%E2%80%A6%20%281999%29.md) | Convenzione n. 182 del 17 giugno 1999 concernente il divieto delle forme più manifeste di sfruttamento del fanciullo sul lavoro e l'azione immediata volta alla loro abolizione |  | 2001-06-28 | 2004-09-01 ([RU 2005 1781](https://fedlex.data.admin.ch/eli/oc/2005/294)) |
