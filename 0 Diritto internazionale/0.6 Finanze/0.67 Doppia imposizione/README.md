@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.672.916.311](0.672.916.311%20Accordo%20con%20l%27Austria%20circa%20le%20modalit%C3%A0%20di%20sgravio%20per%20dividendi%2C%20interessi%20e%20diritti%20di%20licenza%20%281974%29.md) | Accordo del 5/6 dicembre 1974 tra la Svizzera e l'Austria circa le modalità di sgravio per dividendi, interessi e diritti di licenza |  | 1975-02-03 | 1975-02-03 ([RU 1975 164](https://fedlex.data.admin.ch/eli/oc/1975/164_164_164)) |
 | [0.672.916.32](0.672.916.32%20Convenzione%20con%20la%20Repubblica%20d%27Austria%20intesa%20a%20evitare%20la%20doppia%20imposizione%20in%20materia%E2%80%A6%20%281974%29.md) | Convenzione del 30 gennaio 1974 tra la Confederazione Svizzera e la Repubblica d'Austria intesa a evitare la doppia imposizione in materia di imposte sulle successioni |  | 1974-12-04 | 1974-12-04 ([RU 1974 2083](https://fedlex.data.admin.ch/eli/oc/1974/2083_2083_2083)) |
+| [0.672.917.21](0.672.917.21%20Convenzione%20con%20il%20Regno%20del%20Belgio%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%20d%27imposte%E2%80%A6%20%281978%29.md) | Convenzione del 28 agosto 1978 tra la Confederazione Svizzera e il Regno del Belgio per evitare le doppie imposizioni in materia d'imposte sul reddito e sul patrimonio |  | 1980-09-26 | 1980-09-26 ([RU 1980 1456](https://fedlex.data.admin.ch/eli/oc/1980/1456_1456_1456)) |
 | [0.672.917.25](0.672.917.25%20Scambio%20di%20note%20con%20il%20Governo%20belga%20concernente%20l%27imposizione%20delle%20imprese%20di%20navigazione%E2%80%A6%20%281959%29.md) | Scambio di note del 29 giugno 1959 tra il Consiglio federale svizzero e il Governo belga concernente l'imposizione delle imprese di navigazione marittima o aerea in Svizzera e nel Congo belga |  | 1959-06-29 | 1959-06-29 ([RU 1959 619](https://fedlex.data.admin.ch/eli/oc/1959/617_639_619)) |
 | [0.672.919.85](0.672.919.85%20Scambio%20di%20note%20tra%20il%20Governo%20svizzero%20e%20il%20Governo%20brasiliano%20concernente%20l%27imposizione%20delle%E2%80%A6%20%281956%29.md) | Scambio di note del 22 giugno 1956 tra il Governo svizzero e il Governo brasiliano concernente l'imposizione delle imprese di navigazione marittima e aerea |  | 1956-06-22 | 1956-06-22 ([RU 1956 1097](https://fedlex.data.admin.ch/eli/oc/1956/1007_1087_1097)) |
 | [0.672.931.411](0.672.931.411%20Scambio%20di%20lettere%20con%20il%20Governo%20danese%20concernente%20l%27estensione%20alle%20Isole%20Fero%C3%AB%E2%80%A6%20%281978%29.md) | Scambio di lettere del 20 marzo 1978 tra il Consiglio federale svizzero e il Governo danese concernente l'estensione alle Isole Feroë della Convenzione del 23 novembre 1973 tra la Svizzera e la Danimarca intesa ad evitare la doppia imposizione in materia di imposte sul reddito e sulla sostanza |  | 1978-03-20 | 1978-03-20 ([RU 1978 457](https://fedlex.data.admin.ch/eli/oc/1978/457_457_457)) |
