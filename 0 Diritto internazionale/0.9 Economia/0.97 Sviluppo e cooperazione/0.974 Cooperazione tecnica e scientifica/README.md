@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Settori
 
@@ -17,6 +17,7 @@
 |---|---|---|---|---|
 | [0.974.19](0.974.19%20Statuti%20della%20segreteria%20internazionale%20del%20servizio%20volontario%20%28ISVS%29.md) | Statuti della segreteria internazionale del servizio volontario (ISVS), del 19 febbraio 1965 |  | 1968-06-01 | 1968-06-01 ([RU 1972 148](https://fedlex.data.admin.ch/eli/oc/1972/144_148_148)) |
 | [0.974.219.8](0.974.219.8%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20Federativa%20del%20Brasile%20%281968%29.md) | Accordo di cooperazione tecnica e scientifica del 26 aprile 1968 tra la Confederazione svizzera e la Repubblica Federativa del Brasile |  | 1969-08-26 | 1969-08-26 ([RU 1969 1099](https://fedlex.data.admin.ch/eli/oc/1969/1077_1101_1099)) |
+| [0.974.224.5](0.974.224.5%20Accordo%20quadro%20di%20cooperazione%20scientifica%20e%20tecnica%20con%20la%20Repubblica%20del%20Cile%20%281968%29.md) | Accordo quadro di cooperazione scientifica e tecnica del 5 dicembre 1968 tra la Confederazione Svizzera e la Repubblica del Cile |  | 1969-10-02 | 1969-10-02 ([RU 1969 1109](https://fedlex.data.admin.ch/eli/oc/1969/1087_1111_1109)) |
 | [0.974.242.3](0.974.242.3%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20il%20Governo%20dell%27India%20%281966%29.md) | Accordo di cooperazione tecnica e scientifica del 27 settembre 1966 tra la Confederazione Svizzera e il Governo dell'India |  | 1966-09-27 | 1966-09-27 ([RU 1966 1555](https://fedlex.data.admin.ch/eli/oc/1966/1517_1567_1555)) |
 | [0.974.262.3](0.974.262.3%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20islamica%20del%20Pakistan%20%281966%29.md) | Accordo di cooperazione tecnica e scientifica del 24 novembre 1966 tra la Confederazione Svizzera e la Repubblica islamica del Pakistan |  | 1967-05-25 | 1967-05-25 ([RU 1967 1155](https://fedlex.data.admin.ch/eli/oc/1967/1121_1161_1155)) |
 | [0.974.264.1](0.974.264.1%20Accordo%20di%20cooperazione%20tecnica%20con%20il%20Governo%20della%20Repubblica%20del%20Per%C3%B9%20%281964%29.md) | Accordo di cooperazione tecnica del 9 settembre 1964 tra il Consiglio federale svizzero e il Governo della Repubblica del Perù |  | 1964-10-31 | 1964-10-31 ([RU 1965 991](https://fedlex.data.admin.ch/eli/oc/1965/992_1004_991)) |
