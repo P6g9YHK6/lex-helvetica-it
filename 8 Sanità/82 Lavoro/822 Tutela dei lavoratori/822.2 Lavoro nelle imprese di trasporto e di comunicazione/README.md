@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [822.22](822.22%20Legge%20federale%20che%20autorizza%20il%20Consiglio%20federale%20ad%20accettare%20emendamenti%20all%27Accordo%20europeo%E2%80%A6%20%281999%29.md) | Legge federale dell' 8 ottobre 1999 che autorizza il Consiglio federale ad accettare emendamenti all'Accordo europeo del 1° luglio 1970 relativo alle prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti internazionali su strada (AETR) e al suo allegato |  | 2001-02-01 | 2001-02-01 ([RU 2001 136](https://fedlex.data.admin.ch/eli/oc/2001/30)) |
 | [822.222](822.222%20Ordinanza%20sulla%20durata%20del%20lavoro%20e%20del%20riposo%20dei%20conducenti%20professionali%20di%20veicoli%20leggeri%E2%80%A6%20%28OLR%202%29.md) | Ordinanza del 6 maggio 1981 sulla durata del lavoro e del riposo dei conducenti professionali di veicoli leggeri per il trasporto di persone e di automobili pesanti (OLR 2) | OLR 2 | 1981-09-01 | 2000-01-01 ([RU 2000 243](https://fedlex.data.admin.ch/eli/oc/2000/44)) |
