@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 59](https://img.shields.io/badge/Atti-59-A3261F)
+![Atti: 60](https://img.shields.io/badge/Atti-60-A3261F)
 
 ## Atti
 
@@ -55,6 +55,7 @@
 | [0.631.253.224.1](0.631.253.224.1%20Accordo%20sul%20trattamento%20doganale%20e%20fiscale%20del%20gasolio%20adoperato%20come%20provvisione%20di%20bordo%20nella%E2%80%A6%20%281952%29.md) | Accordo del 16 maggio 1952 sul trattamento doganale e fiscale del gasolio adoperato come provvisione di bordo nella navigazione sul Reno |  | 1954-01-28 | 1975-02-15 ([RU 1975 474](https://fedlex.data.admin.ch/eli/oc/1975/474_474_474)) |
 | [0.631.253.225](0.631.253.225%20Accordo%20con%20l%27Italia%20relativo%20all%27istituzione%20di%20un%20controllo%20sui%20battelli%20in%20navigazione%20sui%E2%80%A6%20%28Verbano%29.md) | Accordo del 3 aprile 1980 tra la Svizzera e l'Italia relativo all'istituzione di un controllo sui battelli in navigazione sui laghi di Lugano (Ceresio) e Maggiore (Verbano) |  | 1980-08-03 | 1980-08-03 ([RU 1980 1067](https://fedlex.data.admin.ch/eli/oc/1980/1067_1067_1067)) |
 | [0.631.254.163](0.631.254.163%20Accordo%20con%20la%20Repubblica%20d%27Austria%20concernente%20le%20formalit%C3%A0%20doganali%20applicabili%20al%20traffico%E2%80%A6%20%281976%29.md) | Accordo del 13 aprile 1976 tra il Consiglio federale svizzero e la Repubblica d'Austria concernente le formalità doganali applicabili al traffico aereo di alianti e palloni liberi che varcano il confine |  | 1976-09-28 | 1976-09-28 ([RU 1976 1850](https://fedlex.data.admin.ch/eli/oc/1976/1850_1850_1850)) |
+| [0.631.256.913.61](0.631.256.913.61%20Convenzione%20con%20la%20Germania%20sul%20traffico%20di%20confine%20e%20di%20transito%20%28con%20Protocollo%20finale%E2%80%A6%20%281958%29.md) | Convenzione del 5 febbraio 1958 tra la Svizzera e la Germania sul traffico di confine e di transito (con Protocollo finale e Scambio di lettere) |  | 1961-01-01 | 1981-06-01 ([RU 1960 1638](https://fedlex.data.admin.ch/eli/oc/1960/1578_1638_1638)) |
 | [0.631.256.913.631](0.631.256.913.631%20Scambio%20di%20lettere%20sulla%20modifica%20dell%27Accordo%20con%20il%20Governo%20della%20Repubblica%20federale%E2%80%A6%20%281975%29.md) | Scambio di lettere del 22 dicembre 1975 sulla modifica dell'Accordo del 21 maggio 1970 tra il Consiglio federale svizzero e il Governo della Repubblica federale di Germania concernente il passaggio delle persone nel piccolo traffico di confine |  | 1976-08-22 | 1976-08-22 ([RU 1976 1732](https://fedlex.data.admin.ch/eli/oc/1976/1732_1732_1732)) |
 | [0.631.256.916.31](0.631.256.916.31%20Convenzione%20con%20l%27Austria%20relativa%20al%20traffico%20di%20confine%20%281947%29.md) | Convenzione del 30 aprile 1947 tra la Svizzera e l'Austria relativa al traffico di confine |  | 1948-02-25 | 1948-02-25 ([RU 1948 153](https://fedlex.data.admin.ch/eli/oc/1948/193_181_153)) |
 | [0.631.256.916.33](0.631.256.916.33%20Accordo%20con%20la%20Repubblica%20Austriaca%20concernente%20il%20passaggio%20delle%20persone%20nel%20piccolo%20traffico%E2%80%A6%20%281973%29.md) | Accordo del 13 giugno 1973 tra la Confederazione Svizzera e la Repubblica Austriaca concernente il passaggio delle persone nel piccolo traffico di confine |  | 1974-04-12 | 1974-04-12 ([RU 1974 693](https://fedlex.data.admin.ch/eli/oc/1974/693_693_693)) |
