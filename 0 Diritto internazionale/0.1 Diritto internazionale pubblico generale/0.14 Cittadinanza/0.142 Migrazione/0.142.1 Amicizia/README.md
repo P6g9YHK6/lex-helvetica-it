@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 131](https://img.shields.io/badge/Atti-131-A3261F)
+![Atti: 133](https://img.shields.io/badge/Atti-133-A3261F)
 
 ## Settori
 
@@ -46,6 +46,8 @@
 | [0.142.111.722](0.142.111.722%20Convenzione%20conchiusa%20il%2016%20febbraio%201923%20con%20il%20Belgio%20per%20regolare%20la%20situazione%E2%80%A6%20%281923%29.md) | Convenzione conchiusa il 16 febbraio 1923 fra la Svizzera e il Belgio per regolare la situazione della Svizzera nel Congo belga |  | 1923-09-20 | 1923-09-20 ([RU 39 318](https://fedlex.data.admin.ch/eli/oc/39/308_316_318)) |
 | [0.142.111.723](0.142.111.723%20Scambio%20di%20lettere%20con%20il%20Belgio%20relativo%20al%20permesso%20di%20domicilio%20accordato%20ai%20cittadini%E2%80%A6%20%281935%29.md) | Scambio di lettere del 30 marzo 1935 tra la Svizzera e il Belgio relativo al permesso di domicilio accordato ai cittadini dei due Stati dopo 5 anni di residenza regolare e ininterrotta sul territorio dell'altro Stato |  | 1935-03-30 | 1935-03-30 ([RU 1983 1080](https://fedlex.data.admin.ch/eli/oc/1983/1080_1080_1080)) |
 | [0.142.111.727](0.142.111.727%20Accordo%20con%20il%20Belgio%20sull%27ammissione%20di%20stagisti%20%281935%29.md) | Accordo del 30 marzo 1935 tra la Svizzera e il Belgio sull'ammissione di stagisti |  | 1935-03-30 | 1935-03-30 ([RU 1985 1640](https://fedlex.data.admin.ch/eli/oc/1985/1640_1640_1640)) |
+| [0.142.112.142](0.142.112.142%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Bulgaria%20concernente%20la%20soppressione%20reciproca%E2%80%A6%20%282003%29.md) | Accordo del 30 ottobre 2003 tra il Consiglio federale svizzero e il Governo della Repubblica di Bulgaria concernente la soppressione reciproca dell'obbligo del visto (con allegato) |  | 2003-11-29 | 2003-11-29 ([RU 2004 757](https://fedlex.data.admin.ch/eli/oc/2004/78)) |
+| [0.142.112.142.1](0.142.112.142.1%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20di%20Bulgaria%E2%80%A6%20%281994%29.md) | Accordo del 18 luglio 1994 tra il Governo della Confederazione Svizzera e il Governo della Repubblica di Bulgaria sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico, di servizio o speciale |  | 1994-09-01 | 2003-11-29 ([RU 2004 757](https://fedlex.data.admin.ch/eli/oc/2004/78)) |
 | [0.142.112.147](0.142.112.147%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20di%20Bulgaria%E2%80%A6%20%281995%29.md) | Accordo del 5 aprile 1995 tra il Governo della Confederazione Svizzera e il Governo della Repubblica di Bulgaria relativo allo scambio di tirocinanti |  | 1995-07-10 | 2002-01-07 ([RU 2003 2500](https://fedlex.data.admin.ch/eli/oc/2003/376)) |
 | [0.142.112.452](0.142.112.452%20Scambio%20di%20lettere%20con%20il%20Cile%20concernente%20la%20soppressione%20reciproca%20dei%20visti%20%281948%29.md) | Scambio di lettere del 17 novembre 1948 tra la Svizzera e il Cile concernente la soppressione reciproca dei visti |  | 1949-01-01 | 1990-07-01 ([RU 1990 903](https://fedlex.data.admin.ch/eli/oc/1990/903_903_903)) |
 | [0.142.112.491](0.142.112.491%20Trattato%20di%20amicizia%20con%20la%20Repubblica%20della%20Cina%20%281918%29.md) | Trattato di amicizia del 13 giugno 1918 fra la Svizzera e la Repubblica della Cina |  | 1919-10-08 | 1919-10-08 ([RU 37 73](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
