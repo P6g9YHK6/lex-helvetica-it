@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [510.30](510.30%20Decreto%20federale%20concernente%20l%E2%80%99amministrazione%20dell%E2%80%99esercito%20%28DAE%29.md) | Decreto federale concernente l’amministrazione dell’esercito (DAE) | DAE | 1950-01-01 | 2003-01-01 ([RU 2002 3641](https://fedlex.data.admin.ch/eli/oc/2002/552)) |
 | [510.301](510.301%20Ordinanza%20concernente%20l%27amministrazione%20dell%27esercito%20%28OAE%29.md) | Ordinanza del 29 novembre 1995 concernente l'amministrazione dell'esercito (OAE) | OAE | 1996-01-01 | 2002-01-01 ([RU 2001 2706](https://fedlex.data.admin.ch/eli/oc/2001/402)) |
 | [510.301.1](510.301.1%20Ordinanza%20del%20DDPS%20concernente%20l%27amministrazione%20dell%27esercito%20%28OAE-DDPS%29.md) | Ordinanza del DDPS del 12 dicembre 1995 concernente l'amministrazione dell'esercito (OAE-DDPS) | OAE-DDPS | 1996-01-01 | 2002-01-01 ([RU 2001 2708](https://fedlex.data.admin.ch/eli/oc/2001/403)) |
 | [510.32](510.32%20Ordinanza%20concernente%20i%20poteri%20di%20polizia%20dell%27esercito%20%28OPPE%29.md) | Ordinanza del 26 ottobre 1994 concernente i poteri di polizia dell'esercito (OPPE) | OPPE | 1995-01-01 | 1999-05-01 ([RU 1999 1511](https://fedlex.data.admin.ch/eli/oc/1999/225)) |
