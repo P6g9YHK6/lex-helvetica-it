@@ -2,14 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 65](https://img.shields.io/badge/Atti-65-A3261F)
+![Atti: 66](https://img.shields.io/badge/Atti-66-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [1](1%20Stato/) | Stato - Popolo - Autorità | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="1%20Stato/17%20Organizzazione%20del%20Cantone/">17</a> Organizzazione del Cantone (2)<br>📂 <a href="1%20Stato/18%20Comuni%2C%20patriziati/">18</a> Comuni, patriziati (1)<br>📂 <a href="1%20Stato/19%20Chiese/">19</a> Chiese (3)</details> |
-| [2](2%20Diritto%20Civile/) | Diritto Civile | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="2%20Diritto%20Civile/28%20Esecuzione%20e%20fallimento/">28</a> Esecuzione e fallimento (1)</details> |
+| [2](2%20Diritto%20Civile/) | Diritto Civile | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="2%20Diritto%20Civile/21%20Disposizioni%20di%20esecuzione%20del%20Codice%20civile/">21</a> Disposizioni di esecuzione del Codice civile (1)<br>📂 <a href="2%20Diritto%20Civile/28%20Esecuzione%20e%20fallimento/">28</a> Esecuzione e fallimento (1)</details> |
 | [3](3%20Diritto%20Penale/) | Diritto Penale | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="3%20Diritto%20Penale/34%20Esecuzione%20penale/">34</a> Esecuzione penale (4)<br>📂 <a href="3%20Diritto%20Penale/35%20Trasporti%20di%20polizia/">35</a> Trasporti di polizia (1)</details> |
 | [4](4%20Scuola/) | Scuola - Cultura - Sport - Natura | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="4%20Scuola/44%20Cultura/">44</a> Cultura (3)</details> |
 | [6](6%20Finanze/) | Finanze | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="6%20Finanze/67%20Concordati%20e%20accordi%20fiscali/">67</a> Concordati e accordi fiscali (4)</details> |
