@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
+![Atti: 35](https://img.shields.io/badge/Atti-35-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.192.120.1](0.192.120.1%20Accordo%20sui%20privilegi%20e%20le%20immunit%C3%A0%20dell%27Organizzazione%20delle%20Nazioni%20Unite%20conchiuso%20l%2711%E2%80%A6%20%281946%29.md) | Accordo sui privilegi e le immunità dell'Organizzazione delle Nazioni Unite conchiuso l'11 giugno/1<sup>o</sup> luglio 1946 tra il Consiglio federale svizzero e il Segretario generale dell'Organizzazione delle Nazioni Unite |  | 1946-07-01 | 1987-01-20 ([RU 1956 1153](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
 | [0.192.120.11](0.192.120.11%20Scambio%20di%20lettere%20con%20l%27Organizzazione%20delle%20Nazioni%20Unite%20sui%20privilegi%20e%20le%20immunit%C3%A0%E2%80%A6%20%281946%29.md) | Scambio di lettere del 22 ottobre e 4 novembre 1946 tra la Svizzera e l'Organizzazione delle Nazioni Unite sui privilegi e le immunità di questa Organizzazione in Svizzera |  | 1946-11-04 | 1946-11-04 ([RU 1956 1153](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
 | [0.192.120.178](0.192.120.178%20Accordo%20conchiuso%20con%20il%20Segretario%20generale%20dell%27Organizzazione%20delle%20Nazioni%20Unite%20concernente%E2%80%A6%20%281956%29.md) | Accordo del 9 luglio 1956 conchiuso tra il Consiglio federale svizzero e il Segretario generale dell'Organizzazione delle Nazioni Unite concernente i servizi di radiocomunicazioni dell'Ufficio europeo delle Nazioni Unite |  | 1956-07-09 | 1956-07-09 ([RU 1956 1287](https://fedlex.data.admin.ch/eli/oc/1956/1193_1273_1287)) |
 | [0.192.120.241](0.192.120.241%20Scambio%20di%20lettere%20tra%20il%20Dipartimento%20politico%20federale%20e%20l%27Organizzazione%20delle%20Nazioni%20Unite%E2%80%A6%20%281969%29.md) | Scambio di lettere del 30 gennaio/25 febbraio 1969 tra il Dipartimento politico federale e l'Organizzazione delle Nazioni Unite per l'educazione, le scienze e la cultura su i privilegi e le immunità dell'UNESCO in Svizzera |  | 1969-01-01 | 1969-01-01 ([RU 1983 549](https://fedlex.data.admin.ch/eli/oc/1983/549_549_549)) |
