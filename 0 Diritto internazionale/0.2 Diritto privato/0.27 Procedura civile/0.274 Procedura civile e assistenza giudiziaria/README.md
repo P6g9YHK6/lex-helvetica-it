@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.274.132](0.274.132%20Convenzione%20sull%27assunzione%20all%27estero%20delle%20prove%20in%20materia%20civile%20o%20commerciale%20%281970%29.md) | Convenzione del 18 marzo 1970 sull'assunzione all'estero delle prove in materia civile o commerciale |  | 1995-01-01 | 2001-06-01 ([RU 2001 1928](https://fedlex.data.admin.ch/eli/oc/2001/296)) |
 | [0.274.161](0.274.161%20Convenzione%20europea%20nel%20campo%20dell%27informazione%20sul%20diritto%20estero%20%281968%29.md) | Convenzione europea del 7 giugno 1968 nel campo dell'informazione sul diritto estero |  | 1970-11-20 | 1992-12-15 ([RU 2004 3661](https://fedlex.data.admin.ch/eli/oc/2004/500)) |
 | [0.274.181.362](0.274.181.362%20Dichiarazione%20con%20la%20Germania%20per%20la%20semplificazione%20delle%20relazioni%20in%20materia%20d%27assistenza%E2%80%A6%20%281910%29.md) | Dichiarazione del 30 aprile 1910 fra la Svizzera e la Germania per la semplificazione delle relazioni in materia d'assistenza giudiziaria |  | 1910-06-01 | 1910-06-01 ([RU 26 160](https://fedlex.data.admin.ch/eli/oc/26/164_160_160)) |
 | [0.274.181.364](0.274.181.364%20Dichiarazione%20con%20l%27Impero%20Germanico%20circa%20la%20corrispondenza%20diretta%20fra%20le%20autorit%C3%A0%E2%80%A6%20%281899%29.md) | Dichiarazione dell'8/28 novembre 1899 fra la Svizzera e l'Impero Germanico circa la corrispondenza diretta fra le autorità amministrative dei due Paesi negli affari concernenti la proprietà industriale |  | 1900-01-01 | 1900-01-01 ([RU 17 609](https://fedlex.data.admin.ch/eli/oc/17/619_568_609)) |
