@@ -8,6 +8,6 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [916.01](916.01%20Ordinanza%20concernente%20l%27importazione%20di%20prodotti%20agricoli%20%28Ordinanza%20sulle%20importazioni%20agricole%E2%80%A6%20%281998%29.md) | Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr) | OIAgr | 1999-01-01 | 2002-01-01 ([RU 2001 2091](https://fedlex.data.admin.ch/eli/oc/2001/305)) |
+| [916.01](916.01%20Ordinanza%20concernente%20l%27importazione%20di%20prodotti%20agricoli%20%28Ordinanza%20sulle%20importazioni%20agricole%E2%80%A6%20%281998%29.md) | Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr) | OIAgr | 1999-01-01 | 2002-03-01 ([RU 2002 328](https://fedlex.data.admin.ch/eli/oc/2002/72)) |
 | [916.013](916.013%20Ordinanza%20sugli%20aiuti%20finanziari%20concessi%20per%20le%20indennit%C3%A0%20versate%20in%20virt%C3%B9%20della%20legge%E2%80%A6.md) | Ordinanza del 6 dicembre 1994 sugli aiuti finanziari concessi per le indennità versate in virtù della legge sull'agricoltura (Ordinanza sulle indennità nell'agricoltura) |  | 1995-01-01 | 2001-07-01 ([RU 2001 1191](https://fedlex.data.admin.ch/eli/oc/2001/174)) |
 | [916.052](916.052%20Manuale%20delle%20materie%20ausiliarie%20dell%27agricoltura.md) | Manuale delle materie ausiliarie dell'agricoltura del 5 febbraio 1955 |  | 1955-02-15 | 2000-02-01 ([RU 2000 513](https://fedlex.data.admin.ch/eli/oc/2000/97)) |
