@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
+| [80](80%20Sanit%C3%A0/) | Sanità | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="80%20Sanit%C3%A0/805%20Servizi%20medici/">805</a> Servizi medici (1)</details> |
 | [81](81%20Ospedali%2C%20professioni%20sanitarie/) | Ospedali, professioni sanitarie | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="81%20Ospedali%2C%20professioni%20sanitarie/811%20Stabilimenti%20ospedalieri/">811</a> Stabilimenti ospedalieri (4)<br>📂 <a href="81%20Ospedali%2C%20professioni%20sanitarie/813%20Professioni%20sanitarie/">813</a> Professioni sanitarie (2)</details> |
 | [82](82%20Misure%20sanitarie/) | Misure sanitarie | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="82%20Misure%20sanitarie/821%20Lotta%20contro%20le%20malattie/">821</a> Lotta contro le malattie (1)<br>📂 <a href="82%20Misure%20sanitarie/824%20Derrate%20alimentari%20e%20oggetti%20d%E2%80%99uso/">824</a> Derrate alimentari e oggetti d’uso (1)<br>📂 <a href="82%20Misure%20sanitarie/826%20Rifiuti%20di%20origine%20animale/">826</a> Rifiuti di origine animale (1)</details> |
 | [83](83%20Protezione%20dell%27ambiente/) | Protezione dell'ambiente | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="83%20Protezione%20dell%27ambiente/832%20Rifiuti/">832</a> Rifiuti (1)<br>📂 <a href="83%20Protezione%20dell%27ambiente/833%20Protezione%20delle%20acque/">833</a> Protezione delle acque (2)<br>📂 <a href="83%20Protezione%20dell%27ambiente/835%20Protezione%20dagli%20incendi/">835</a> Protezione dagli incendi (1)<br>📂 <a href="83%20Protezione%20dell%27ambiente/836%20Sostanze%20pericolose/">836</a> Sostanze pericolose (1)</details> |
