@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [961](961%20Assicurazione%20privata/) | Assicurazione privata | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="961%20Assicurazione%20privata/961.01%20Legge%20federale%20sulla%20sorveglianza%20degli%20istituti%20d%27assicurazione%20privati%20%28Legge%20sulla%20sorveglianza%E2%80%A6%20%281978%29.md">961.01</a> Legge federale del 23 giugno 1978 sulla sorveglianza degli istituti d&#x27;assicurazione privati (Legge sulla sorveglianza degli assicuratori, LSA)</details> |
+| [961](961%20Assicurazione%20privata/) | Assicurazione privata | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="961%20Assicurazione%20privata/961.01%20Legge%20federale%20sulla%20sorveglianza%20degli%20istituti%20d%27assicurazione%20privati%20%28Legge%20sulla%20sorveglianza%E2%80%A6%20%281978%29.md">961.01</a> Legge federale del 23 giugno 1978 sulla sorveglianza degli istituti d&#x27;assicurazione privati (Legge sulla sorveglianza degli assicuratori, LSA)<br>📄 <a href="961%20Assicurazione%20privata/961.711%20Ordinanza%20sull%27assicurazione%20diretta%20diversa%20dall%27assicurazione%20sulla%20vita%20%28Ordinanza%E2%80%A6.md">961.711</a> Ordinanza dell&#x27;8 settembre 1993 sull&#x27;assicurazione diretta diversa dall&#x27;assicurazione sulla vita (Ordinanza sull&#x27;assicurazione contro i danni, OADa)</details> |
