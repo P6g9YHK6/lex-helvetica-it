@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [832.20](832.20%20Legge%20federale%20sull%27assicurazione%20contro%20gli%20infortuni%20%28LAINF%29.md) | Legge federale del 20 marzo 1981 sull'assicurazione contro gli infortuni (LAINF) | LAINF | 1984-01-01 | 2001-01-01 ([RU 2000 2760](https://fedlex.data.admin.ch/eli/oc/2000/464)) |
 | [832.202](832.202%20Ordinanza%20sull%27assicurazione%20contro%20gli%20infortuni%20%28OAINF%29.md) | Ordinanza del 20 dicembre 1982 sull'assicurazione contro gli infortuni (OAINF) | OAINF | 1984-01-01 | 2000-01-01 ([RU 1998 2588](https://fedlex.data.admin.ch/eli/oc/1998/2588_2588_2588)) |
 | [832.205.12](832.205.12%20Ordinanza%20sulla%20consegna%20di%20mezzi%20ausiliari%20da%20parte%20dell%27assicurazione%20contro%20gli%20infortuni%20%28OMAINF%29.md) | Ordinanza del 18 ottobre 1984 sulla consegna di mezzi ausiliari da parte dell'assicurazione contro gli infortuni (OMAINF) | OMAINF | 1984-01-01 | 1984-01-01 ([RU 1984 1227](https://fedlex.data.admin.ch/eli/oc/1984/1227_1227_1227)) |
 | [832.206.2](832.206.2%20Ordinanza%20sulle%20tariffe%20degli%20stabilimenti%20e%20delle%20case%20di%20cura%20nell%27assicurazione%20contro%E2%80%A6.md) | Ordinanza del 17 settembre 1986 sulle tariffe degli stabilimenti e delle case di cura nell'assicurazione contro gli infortuni |  | 1986-01-01 | 1986-01-01 ([RU 1986 1525](https://fedlex.data.admin.ch/eli/oc/1986/1525_1525_1525)) |
