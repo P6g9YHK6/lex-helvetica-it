@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [941.411](941.411%20Ordinanza%20sugli%20esplosivi%20%281980%29.md) | Ordinanza del 26 marzo 1980 sugli esplosivi |  | 1980-06-01 | 2000-01-01 ([RU 2000 291](https://fedlex.data.admin.ch/eli/oc/2000/57)) |
+| [941.411](941.411%20Ordinanza%20sugli%20esplosivi%20%28OEspl%29.md) | Ordinanza del 27 novembre 2000 sugli esplosivi (OEspl) | OEspl | 2001-02-01 | 2001-02-01 ([RU 2001 334](https://fedlex.data.admin.ch/eli/oc/2001/78)) |
