@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 44](https://img.shields.io/badge/Atti-44-A3261F)
+![Atti: 45](https://img.shields.io/badge/Atti-45-A3261F)
 
 ## Atti
 
@@ -36,6 +36,7 @@
 | [0.748.127.195.58](0.748.127.195.58%20Accordo%20con%20la%20Repubblica%20Islamica%20di%20Mauritania%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20All.%29.md) | Accordo del 13 marzo 1979 tra la Confederazione Svizzera e la Repubblica Islamica di Mauritania concernente il traffico aereo di linea (con All.) |  | 1980-04-10 | 1980-04-10 ([RU 1980 613](https://fedlex.data.admin.ch/eli/oc/1980/613_613_613)) |
 | [0.748.127.195.94](0.748.127.195.94%20Accordo%20con%20la%20Repubblica%20federale%20di%20Nigeria%20concernente%20i%20servizi%20aerei%20%28con%20All.%29.md) | Accordo del 12 settembre 1980 tra la Confederazione Svizzera e la Repubblica federale di Nigeria concernente i servizi aerei (con All.) |  | 1981-11-19 | 1981-11-19 ([RU 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
 | [0.748.127.196.27](0.748.127.196.27%20Accordo%20concernente%20i%20servizi%20aerei%20con%20la%20Repubblica%20di%20Panama%20%281964%29.md) | Accordo del 21 aprile 1964 concernente i servizi aerei tra la Confederazione Svizzera e la Repubblica di Panama |  | 1966-03-29 | 1966-03-29 ([RU 1966 735](https://fedlex.data.admin.ch/eli/oc/1966/715_743_735)) |
+| [0.748.127.196.32](0.748.127.196.32%20Accordo%20con%20la%20Repubblica%20del%20Paraguay%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20All.%29.md) | Accordo del 5 giugno 1985 tra la Confederazione Svizzera e la Repubblica del Paraguay concernente il traffico aereo di linea (con All.) |  | 1987-11-06 | 1987-11-06 ([RU 1987 1626](https://fedlex.data.admin.ch/eli/oc/1987/1626_1626_1626)) |
 | [0.748.127.196.36](0.748.127.196.36%20Accordo%20provvisorio%20concernente%20le%20aviolinee%20con%20i%20Paesi%20Bassi%20%281949%29.md) | Accordo provvisorio del 7 marzo 1949 concernente le aviolinee tra la Svizzera e i Paesi Bassi |  | 1949-03-07 | 1962-11-01 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.196.49](0.748.127.196.49%20Accordo%20con%20il%20Governo%20della%20Repubblica%20popolare%20di%20Polonia%20concernente%20i%20trasporti%20aerei%20%281961%29.md) | Accordo del 18 maggio 1961 tra il Consiglio federale svizzero e il Governo della Repubblica popolare di Polonia concernente i trasporti aerei |  | 1963-05-13 | 1970-07-27 ([RU 1963 427](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.196.54](0.748.127.196.54%20Accordo%20provvisorio%20concernente%20i%20trasporti%20aerei%20con%20il%20Portogallo%20%28con%20Scambio%20di%20note%29.md) | Accordo provvisorio del 9 dicembre 1946 concernente i trasporti aerei fra la Svizzera e il Portogallo (con Scambio di note) |  | 1946-12-09 | 1975-08-30 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
