@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.632.401.01](0.632.401.01%20Protocollo%20aggiuntivo%20all%27accordo%20con%20la%20Comunit%C3%A0%20economica%E2%80%A6%20%28con%20Protocollo%20n.%206%20e%20dichiarazione%29.md) | Protocollo aggiuntivo del 12 luglio 1989 all'accordo tra la Confederazione Svizzera e la Comunità economica europea relativo all'eliminazione e alla prevenzione delle restrizioni quantitative all'esportazione e misure di effetto equivalente (con Protocollo n. 6 e dichiarazione) |  | 1990-07-04 | 1990-07-04 ([RU 1990 1343](https://fedlex.data.admin.ch/eli/oc/1990/1343_1343_1343)) |
 | [0.632.401.1](0.632.401.1%20Protocollo%20n.%201%20concernente%20il%20regime%20applicabile%20a%20taluni%20prodotti%20%281972%29.md) | Protocollo n. 1 del 22 luglio 1972 concernente il regime applicabile a taluni prodotti |  | 1973-01-01 | 1982-01-01 ([RU 1982 1493](https://fedlex.data.admin.ch/eli/oc/1982/1493_1493_1493)) |
 | [0.632.401.21](0.632.401.21%20Accordo%20in%20forma%20di%20scambio%20di%20lettere%20tra%20la%20Comunit%C3%A0%20economica%20europea%20e%20la%20Confederazione%E2%80%A6%20%281985%29.md) | Accordo del 18 novembre 1985 in forma di scambio di lettere tra la Comunità economica europea e la Confederazione Svizzera relativo al regime degli scambi concernente le zuppe, le salse e i condimenti |  | 1986-01-01 | 1986-01-01 ([RU 1986 108](https://fedlex.data.admin.ch/eli/oc/1986/108_108_108)) |
 | [0.632.401.6](0.632.401.6%20Accordo%20addizionale%20sulla%20validit%C3%A0%20per%20il%20Principato%20di%20Liechtenstein%20dell%27Accordo%E2%80%A6%20%281972%29.md) | Accordo addizionale del 22 luglio 1972 sulla validità per il Principato di Liechtenstein dell'Accordo tra la Comunità economica europea e la Confederazione Svizzera del 22 luglio 1972 |  | 1973-01-01 | 1975-05-29 ([RU 1975 1441](https://fedlex.data.admin.ch/eli/oc/1975/1441_1441_1441)) |
