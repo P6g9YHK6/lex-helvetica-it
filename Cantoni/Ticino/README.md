@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 96](https://img.shields.io/badge/Atti-96-A3261F)
+![Atti: 97](https://img.shields.io/badge/Atti-97-A3261F)
 
 ## Settori
 
@@ -12,7 +12,7 @@
 | [2](2%20Diritto%20Civile/) | Diritto Civile | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="2%20Diritto%20Civile/21%20Disposizioni%20di%20esecuzione%20del%20Codice%20civile/">21</a> Disposizioni di esecuzione del Codice civile (2)<br>📂 <a href="2%20Diritto%20Civile/28%20Esecuzione%20e%20fallimento/">28</a> Esecuzione e fallimento (1)</details> |
 | [3](3%20Diritto%20Penale/) | Diritto Penale | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="3%20Diritto%20Penale/34%20Esecuzione%20penale/">34</a> Esecuzione penale (4)<br>📂 <a href="3%20Diritto%20Penale/35%20Trasporti%20di%20polizia/">35</a> Trasporti di polizia (1)</details> |
 | [4](4%20Scuola/) | Scuola - Cultura - Sport - Natura | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="4%20Scuola/44%20Cultura/">44</a> Cultura (3)</details> |
-| [6](6%20Finanze/) | Finanze | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="6%20Finanze/64%20Imposte/">64</a> Imposte (1)<br>📂 <a href="6%20Finanze/67%20Concordati%20e%20accordi%20fiscali/">67</a> Concordati e accordi fiscali (4)</details> |
+| [6](6%20Finanze/) | Finanze | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="6%20Finanze/64%20Imposte/">64</a> Imposte (2)<br>📂 <a href="6%20Finanze/67%20Concordati%20e%20accordi%20fiscali/">67</a> Concordati e accordi fiscali (4)</details> |
 | [7](7%20Edilizia/) | Edilizia - Beni Pubblici - Energia - Trasporti | <details><summary>10 atti, mostra il contenuto</summary>📂 <a href="7%20Edilizia/70%20Sviluppo%20territoriale%20e%20diritto%20edilizio/">70</a> Sviluppo territoriale e diritto edilizio (5)<br>📂 <a href="7%20Edilizia/72%20Beni%20pubblici/">72</a> Beni pubblici (3)<br>📂 <a href="7%20Edilizia/77%20Trasporto%20su%20funi/">77</a> Trasporto su funi (1)<br>📂 <a href="7%20Edilizia/79%20Trasporto%20in%20condotta/">79</a> Trasporto in condotta (1)</details> |
 | [8](8%20Sanit%C3%A0/) | Sanità - Ambiente - Lavoro - Sicurezza Sociale | <details><summary>8 atti, mostra il contenuto</summary>📂 <a href="8%20Sanit%C3%A0/81%20Ospedali%2C%20professioni%20sanitarie/">81</a> Ospedali, professioni sanitarie (3)<br>📂 <a href="8%20Sanit%C3%A0/83%20Protezione%20dell%27ambiente/">83</a> Protezione dell&#x27;ambiente (1)<br>📂 <a href="8%20Sanit%C3%A0/84%20Lavoro/">84</a> Lavoro (1)<br>📂 <a href="8%20Sanit%C3%A0/85%20Assicurazioni%20sociali/">85</a> Assicurazioni sociali (1)<br>📂 <a href="8%20Sanit%C3%A0/86%20Abitazione/">86</a> Abitazione (2)</details> |
 | [9](9%20Economia/) | Economia | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="9%20Economia/91%20Agricoltura/">91</a> Agricoltura (1)<br>📂 <a href="9%20Economia/94%20Turismo%2C%20commercio/">94</a> Turismo, commercio (1)<br>📂 <a href="9%20Economia/95%20Professioni/">95</a> Professioni (1)</details> |
