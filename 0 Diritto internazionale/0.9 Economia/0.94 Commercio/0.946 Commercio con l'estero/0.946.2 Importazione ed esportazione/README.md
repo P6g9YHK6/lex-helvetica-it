@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 106](https://img.shields.io/badge/Atti-106-A3261F)
+![Atti: 107](https://img.shields.io/badge/Atti-107-A3261F)
 
 ## Atti
 
@@ -97,6 +97,7 @@
 | [0.946.297.142](0.946.297.142%20Accordo%20con%20il%20Regno%20di%20Svezia%20concernente%20gli%20scambi%20commerciali%20%281951%29.md) | Accordo del 20 giugno 1951 tra la Svizzera e il Regno di Svezia concernente gli scambi commerciali |  | 1951-06-01 | 1951-06-01 ([RU 1951 635](https://fedlex.data.admin.ch/eli/oc/1951/621_619_635)) |
 | [0.946.297.271](0.946.297.271%20Accordo%20di%20commercio%20e%20cooperazione%20con%20la%20Repubblica%20Araba%20Siriana%20%281976%29.md) | Accordo di commercio e cooperazione del 29 novembre 1976 tra la Confederazione Svizzera e la Repubblica Araba Siriana |  | 1977-09-30 | 1977-09-30 ([RU 1977 1889](https://fedlex.data.admin.ch/eli/oc/1977/1890_1889_1889)) |
 | [0.946.297.361](0.946.297.361%20Accordo%20di%20commercio%2C%20di%20protezione%20degli%20investimenti%20e%20di%20cooperazione%20tecnica%20con%E2%80%A6%20%281967%29.md) | Accordo di commercio, di protezione degli investimenti e di cooperazione tecnica del 21 febbraio 1967 fra la Confederazione Svizzera e la Repubblica del Ciad |  | 1967-10-31 | 1967-10-31 ([RU 1968 9](https://fedlex.data.admin.ch/eli/oc/1968/9_9_9)) |
+| [0.946.297.412](0.946.297.412%20Accordo%20concernente%20gli%20scambi%20economici%20con%20la%20Repubblica%20socialista%20Cecoslovacca%20%28con%20Protocollo%29.md) | Accordo del 7 maggio 1971 concernente gli scambi economici tra la Confederazione Svizzera e la Repubblica socialista Cecoslovacca (con Protocollo) |  | 1971-07-01 | 2003-12-31 ([RU 2004 2445](https://fedlex.data.admin.ch/eli/oc/2004/293)) |
 | [0.946.297.491](0.946.297.491%20Accordo%20concernente%20il%20commercio%2C%20la%20protezione%20degli%20investimenti%20e%20la%20cooperazione%20tecnica%20con%E2%80%A6%20%281964%29.md) | Accordo del 17 gennaio 1964 concernente il commercio, la protezione degli investimenti e la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica Togolese |  | 1966-08-09 | 1966-08-09 ([RU 1966 1431](https://fedlex.data.admin.ch/eli/oc/1966/1393_1443_1431)) |
 | [0.946.297.581](0.946.297.581%20Accordo%20commerciale%20con%20la%20Repubblica%20Tunisina%20%28con%20Elenchi%29.md) | Accordo commerciale del 23 dicembre 1976 tra la Confederazione Svizzera e la Repubblica Tunisina (con Elenchi) |  | 1977-04-26 | 1977-04-26 ([RU 1977 1261](https://fedlex.data.admin.ch/eli/oc/1977/1261_1261_1261)) |
 | [0.946.297.581.1](0.946.297.581.1%20Protocollo%20all%27Accordo%20commerciale%20con%20la%20Repubblica%20Tunisina%2C%20inteso%20al%20trasferimento%20delle%E2%80%A6%20%281963%29.md) | Protocollo del 15 novembre 1963 all'Accordo commerciale tra la Confederazione Svizzera e la Repubblica Tunisina, inteso al trasferimento delle prestazioni di assicurazioni e riassicurazioni |  | 1963-11-15 | 1963-11-15 ([RU 1963 1113](https://fedlex.data.admin.ch/eli/oc/1963/1068_1073_1113)) |
