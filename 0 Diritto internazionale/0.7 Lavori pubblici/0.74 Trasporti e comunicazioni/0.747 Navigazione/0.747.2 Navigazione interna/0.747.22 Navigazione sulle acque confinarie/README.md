@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [0.747.224](0.747.224%20Reno/) | Reno | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="0.747.224%20Reno/0.747.224.0%20In%20generale/">0.747.224.0</a> In generale (1)<br>📂 <a href="0.747.224%20Reno/0.747.224.3%20Da%20Basilea%20al%20Lago%20di%20Costanza/">0.747.224.3</a> Da Basilea al Lago di Costanza (2)</details> |
+| [0.747.224](0.747.224%20Reno/) | Reno | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="0.747.224%20Reno/0.747.224.0%20In%20generale/">0.747.224.0</a> In generale (2)<br>📂 <a href="0.747.224%20Reno/0.747.224.3%20Da%20Basilea%20al%20Lago%20di%20Costanza/">0.747.224.3</a> Da Basilea al Lago di Costanza (2)</details> |
