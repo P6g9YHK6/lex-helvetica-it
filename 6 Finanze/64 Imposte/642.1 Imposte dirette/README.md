@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [642.11](642.11%20Legge%20federale%20sull%27imposta%20federale%20diretta%20%28LIFD%29.md) | Legge federale del 14 dicembre 1990 sull'imposta federale diretta (LIFD) | LIFD | 1995-01-01 | 2000-01-01 ([RU 2000 324](https://fedlex.data.admin.ch/eli/oc/2000/63)) |
 | [642.113](642.113%20Ordinanza%20concernente%20l%27apertura%20d%27inventario%20della%20successione%20ai%20fini%20dell%27imposta%20federale%E2%80%A6%20%28Oinv%29.md) | Ordinanza del 16 novembre 1994 concernente l'apertura d'inventario della successione ai fini dell'imposta federale diretta (Oinv) | Oinv | 1995-01-01 | 1995-01-01 ([RU 1994 2997](https://fedlex.data.admin.ch/eli/oc/1994/2997_2997_2997)) |
 | [642.116.1](642.116.1%20Ordinanza%20concernente%20i%20provvedimenti%20per%20l%27utilizzazione%20razionale%20dell%27energia%20e%20per%20l%27impiego%E2%80%A6.md) | Ordinanza del 24 agosto 1992 concernente i provvedimenti per l'utilizzazione razionale dell'energia e per l'impiego di energie rinnovabili |  | 1995-01-01 | 1995-01-01 ([RU 1992 1793](https://fedlex.data.admin.ch/eli/oc/1992/1795_1795_1793)) |
 | [642.118](642.118%20Ordinanza%20su%20deleghe%20di%20competenza%20al%20Dipartimento%20delle%20finanze%20per%20quanto%20concerne%20l%27imposta%E2%80%A6.md) | Ordinanza del 18 dicembre 1991 su deleghe di competenza al Dipartimento delle finanze per quanto concerne l'imposta federale diretta |  | 1995-01-01 | 1995-01-01 ([RU 1992 468](https://fedlex.data.admin.ch/eli/oc/1992/468_468_468)) |
