@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [142](142%20Migrazione/) | Migrazione | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="142%20Migrazione/142.2%20Stranieri/">142.2</a> Stranieri (1)<br>📂 <a href="142%20Migrazione/142.3%20Rifugiati/">142.3</a> Rifugiati (3)</details> |
+| [142](142%20Migrazione/) | Migrazione | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="142%20Migrazione/142.2%20Stranieri/">142.2</a> Stranieri (1)<br>📂 <a href="142%20Migrazione/142.3%20Rifugiati/">142.3</a> Rifugiati (4)</details> |
