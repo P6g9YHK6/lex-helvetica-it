@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
+![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [0.632.211.2](0.632.211.2%20Elenco%20della%20Confederazione%20Svizzera%20%281958%29.md) | Elenco della Confederazione Svizzera |  | 1960-01-01 | 1960-01-01 ([RU 1959 1889](https://fedlex.data.admin.ch/eli/oc/1959/1823_1885_1889)) |
 | [0.632.22](0.632.22%20Atto%20finale%20che%20stabilisce%20l%27autenticit%C3%A0%20dei%20risultati%20della%20Conferenza%20per%20i%20negoziati%E2%80%A6%20%281967%29.md) | Atto finale del 30 giugno 1967 che stabilisce l'autenticità dei risultati della Conferenza per i negoziati commerciali 1964-67, tenuta sotto gli auspici delle Parti contraenti l'Accordo generale su le tariffe doganali ed il commercio |  | 1967-06-30 | 1967-06-30 ([RU 1967 1761](https://fedlex.data.admin.ch/eli/oc/1967/1719_1767_1761)) |
 | [0.632.221](0.632.221%20Protocollo%20di%20Ginevra%20%281967%29%20allegato%20all%27Accordo%20generale%20su%20le%20tariffe%E2%80%A6%20%28con%20Elenco%20LIX-Svizzera%29.md) | Protocollo di Ginevra (1967) allegato all'Accordo generale su le tariffe doganali e il commercio, del 30 giugno 1967 (con Elenco LIX-Svizzera) |  | 1968-01-01 | 1969-01-01 ([RU 1967 1759](https://fedlex.data.admin.ch/eli/oc/1967/1717_1765_1759)) |
+| [0.632.222](0.632.222%20Accordo%20concernente%20precipuamente%20i%20prodotti%20chimici%2C%20addizionale%20al%20Protocollo%20di%20Ginevra%E2%80%A6%20%281967%29.md) | Accordo del 30 giugno 1967 concernente precipuamente i prodotti chimici, addizionale al Protocollo di Ginevra (1967) allegato all'Accordo generale su le tariffe doganali ed il commercio |  | 1969-01-01 | 1969-01-01 ([RU 1967 1759](https://fedlex.data.admin.ch/eli/oc/1967/1717_1765_1759)) |
 | [0.632.223](0.632.223%20Accordo%20concernente%20l%27entrata%20in%20vigore%20dell%27articolo%20VI%20dell%27Accordo%20generale%20su%20le%20tariffe%E2%80%A6%20%281967%29.md) | Accordo del 30 giugno 1967 concernente l'entrata in vigore dell'articolo VI dell'Accordo generale su le tariffe doganali ed il commercio |  | 1968-07-01 | 1968-07-01 ([RU 1967 1759](https://fedlex.data.admin.ch/eli/oc/1967/1717_1765_1759)) |
 | [0.632.290.11](0.632.290.11%20Accordo%20di%20compensazione%20con%20la%20Comunit%C3%A0%20Economica%20Europea%20giusta%20il%20comma%206%20dell%27articolo%20XXIV%E2%80%A6%20%281961%29.md) | Accordo di compensazione del 2 giugno 1961 tra la Confederazione Svizzera e la Comunità Economica Europea giusta il comma 6 dell'articolo XXIV del GATT |  | 1961-06-02 | 1962-06-26 ([RU 1962 1769](https://fedlex.data.admin.ch/eli/oc/1962/1685_1743_1769)) |
 | [0.632.290.12](0.632.290.12%20Accordo%20tariffale%20con%20la%20Comunit%C3%A0%20Economica%20Europea%20%281962%29.md) | Accordo tariffale del 26 giugno 1962 con la Comunità Economica Europea |  | 1963-01-01 | 1963-01-01 ([RU 1962 1719](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
