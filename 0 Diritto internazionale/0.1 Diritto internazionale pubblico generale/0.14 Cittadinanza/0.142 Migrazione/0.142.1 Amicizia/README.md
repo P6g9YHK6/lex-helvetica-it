@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 93](https://img.shields.io/badge/Atti-93-A3261F)
+![Atti: 94](https://img.shields.io/badge/Atti-94-A3261F)
 
 ## Settori
 
@@ -85,6 +85,7 @@
 | [0.142.115.772](0.142.115.772%20Scambio%20di%20note%20con%20la%20Namibia%20concernente%20la%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%E2%80%A6%20%281995%29.md) | Scambio di note del 13 agosto/18 settembre 1995 tra la Svizzera e la Namibia concernente la soppressione reciproca dell'obbligo del visto per i titolari di passaporti diplomatici, di servizio o speciali |  | 1995-10-18 | 1995-10-18 ([RU 1995 5035](https://fedlex.data.admin.ch/eli/oc/1995/5035_5035_5035)) |
 | [0.142.115.987](0.142.115.987%20Accordo%20con%20la%20Norvegia%20sullo%20scambio%20di%20stagisti%20%281986%29.md) | Accordo del 14 agosto 1986 tra la Svizzera e la Norvegia sullo scambio di stagisti |  | 1986-08-14 | 1986-08-14 ([RU 1986 2242](https://fedlex.data.admin.ch/eli/oc/1986/2242_2242_2242)) |
 | [0.142.116.147](0.142.116.147%20Accordo%20con%20la%20Nuova%20Zelanda%20sullo%20scambio%20di%20stagisti%20%281984%29.md) | Accordo del 28 giugno 1984 tra la Svizzera e la Nuova Zelanda sullo scambio di stagisti |  | 1984-05-01 | 1984-05-01 ([RU 1985 1642](https://fedlex.data.admin.ch/eli/oc/1985/1642_1642_1642)) |
+| [0.142.116.211](0.142.116.211%20Scambio%20di%20note%20con%20il%20Governo%20della%20Repubblica%20dell%27Uzbekistan%20concernente%20la%20libert%C3%A0%E2%80%A6%20%281996%29.md) | Scambio di note del 31 ottobre 1996 tra il Consiglio federale svizzero e il Governo della Repubblica dell'Uzbekistan concernente la libertà di viaggio |  | 1996-12-14 | 1996-12-14 ([RU 1997 925](https://fedlex.data.admin.ch/eli/oc/1997/925_925_925)) |
 | [0.142.116.363](0.142.116.363%20Dichiarazione%20con%20il%20Regno%20dei%20Paesi%20Bassi%20concernente%20l%27avviso%20reciproco%20dell%27ammissione%E2%80%A6%20%281909%29.md) | Dichiarazione del 25 marzo/17 aprile 1909 fra la Confederazione Svizzera e il Regno dei Paesi Bassi concernente l'avviso reciproco dell'ammissione degli alienati d'uno dei due Stati negli asili dell'altro Stato e della loro uscita da questi istituti |  | 1909-04-17 | 1909-04-17 ([RU 25 414](https://fedlex.data.admin.ch/eli/oc/25/414_475_414)) |
 | [0.142.116.364](0.142.116.364%20Scambio%20di%20note%20con%20i%20Paesi%20Bassi%20relativo%20al%20permesso%20di%20domicilio%20accordato%20ai%20cittadini%E2%80%A6%20%281935%29.md) | Scambio di note del 16 febbraio 1935 tra la Svizzera e i Paesi Bassi relativo al permesso di domicilio accordato ai cittadini di due Stati con cinque anni di residenza regolare e ininterrotta sul territorio dell'altro Stato |  | 1935-02-16 | 1935-02-16 ([RU 1983 1086](https://fedlex.data.admin.ch/eli/oc/1983/1086_1086_1086)) |
 | [0.142.116.367](0.142.116.367%20Accordo%20con%20i%20Paesi%20Bassi%20sullo%20scambio%20di%20stagisti%20%281952%29.md) | Accordo del 20 novembre 1952 tra la Svizzera e i Paesi Bassi sullo scambio di stagisti |  | 1952-11-20 | 1952-11-20 ([RU 1985 1248](https://fedlex.data.admin.ch/eli/oc/1985/1248_1248_1248)) |
