@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [813.255](813.255%20Statuto%20dell%E2%80%99Ordine%20dei%20medici%20del%20Cantone%20Ticino.md) | Statuto dell’Ordine dei medici del Cantone Ticino |  | 2003-07-01 | 2003-07-01 |
 | [813.350](813.350%20Regolamento%20sui%20medici%20delegati.md) | Regolamento sui medici delegati |  | 2002-03-15 | 2002-03-15 |
 | [813.455](813.455%20Statuto%20dell%E2%80%99Ordine%20dei%20farmacisti%20del%20Cantone%20Ticino.md) | Statuto dell’Ordine dei farmacisti del Cantone Ticino |  | 2002-03-15 | 2002-03-15 |
 | [813.555](813.555%20Statuti%20dell%E2%80%99Ordine%20dei%20veterinari%20del%20Cantone%20Ticino%20--%20813.755.md) | Statuti dell’Ordine dei veterinari del Cantone Ticino --> 813.755 |  | 2002-03-15 | 2002-03-15 |
