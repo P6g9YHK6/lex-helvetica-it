@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
+![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
 
 ## Atti
 
@@ -31,6 +31,7 @@
 | [0.132.454.2](0.132.454.2%20Convenzione%20con%20il%20Regno%20d%27Italia%20per%20la%20determinazione%20del%20confine%20italo-svizzero%20nel%20tratto%E2%80%A6%20%281941%29.md) | Convenzione del 24 luglio 1941 tra la Confederazione Svizzera e il Regno d'Italia per la determinazione del confine italo-svizzero nel tratto compreso fra Cima Garibaldi o Run Do ed il M. Dolent |  | 1942-09-23 | 1942-09-23 ([RU 58 1041](https://fedlex.data.admin.ch/eli/oc/58/995_997_1041)) |
 | [0.132.454.21](0.132.454.21%20Convenzione%20con%20la%20Repubblica%20Italiana%20concernente%20una%20modifica%20di%20confine%20nella%E2%80%A6%20%28con%20Protocollo%20add.%29.md) | Convenzione del 25 novembre 1952 tra la Confederazione Svizzera e la Repubblica Italiana concernente una modifica di confine nella Valle di Lei (con Protocollo add.) |  | 1955-04-23 | 1963-06-26 ([RU 1955 630](https://fedlex.data.admin.ch/eli/oc/1955/606_624_630)) |
 | [0.132.454.22](0.132.454.22%20Convenzione%20con%20la%20Repubblica%20Italiana%20concernente%20la%20rettifica%E2%80%A6%20%28con%20Descrizione%20del%20tracciato%29.md) | Convenzione del 5 aprile 1951 tra la Confederazione Svizzera e la Repubblica Italiana concernente la rettifica di confine lungo la Roggia Molinara, fra i comuni di Chiasso e Como (con Descrizione del tracciato) |  | 1953-04-18 | 1953-04-18 ([RU 1953 413](https://fedlex.data.admin.ch/eli/oc/1953/401_401_413)) |
+| [0.132.454.221](0.132.454.221%20Convenzione%20con%20la%20Repubblica%20Italiana%20concernente%20una%20rettifica%E2%80%A6%20%28con%20Descrizione%20del%20tracciato%29.md) | Convenzione del 23 giugno 1972 tra la Confederazione Svizzera e la Repubblica Italiana concernente una rettifica del confine lungo il torrente Breggia (con Descrizione del tracciato) |  | 1976-10-05 | 1976-10-05 ([RU 1976 2017](https://fedlex.data.admin.ch/eli/oc/1976/2017_2017_2017)) |
 | [0.132.454.23](0.132.454.23%20Convenzione%20con%20la%20Repubblica%20Italiana%20concernente%20una%20rettifica%20della%20frontiera%20al%20varco%E2%80%A6%20%281951%29.md) | Convenzione del 5 aprile 1951 tra la Confederazione Svizzera e la Repubblica Italiana concernente una rettifica della frontiera al varco stradale di Ponte Chiasso |  | 1953-04-18 | 1953-04-18 ([RU 1953 413](https://fedlex.data.admin.ch/eli/oc/1953/401_401_413)) |
 | [0.132.454.27](0.132.454.27%20Convenzione%20con%20la%20Repubblica%20Italiana%20concernente%20una%20modifica%20del%20confine%20nello%20stretto%E2%80%A6%20%281961%29.md) | Convenzione del 16 maggio 1961 tra la Confederazione Svizzera e la Repubblica Italiana concernente una modifica del confine nello stretto di Lavena e sulla Tresa |  | 1963-06-17 | 1963-06-17 ([RU 1963 534](https://fedlex.data.admin.ch/eli/oc/1963/521_518_534)) |
 | [0.132.454.29](0.132.454.29%20Convenzione%20con%20la%20Repubblica%20Italiana%20concernente%20la%20rettifica%20di%20confine%20al%20Passo%20Cornera%E2%80%A6%20%281952%29.md) | Convenzione del 4 luglio 1952 tra la Confederazione Svizzera e la Repubblica Italiana concernente la rettifica di confine al Passo Cornera o Kriegalppass |  | 1954-12-17 | 1954-12-17 ([RU 1955 567](https://fedlex.data.admin.ch/eli/oc/1955/537_555_567)) |
