@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [732](732%20Energia%20nucleare/) | Energia nucleare | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="732%20Energia%20nucleare/732.91%20Ordinanza%20sulle%20convenzioni%20aggiuntive%20all%27Accordo%20di%20garanzia%20conchiuso%20conformemente%20al%20Trattato%E2%80%A6.md">732.91</a> Ordinanza del 23 agosto 1978 sulle convenzioni aggiuntive all&#x27;Accordo di garanzia conchiuso conformemente al Trattato di non proliferazione</details> |
+| [732](732%20Energia%20nucleare/) | Energia nucleare | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="732%20Energia%20nucleare/732.32%20Ordinanza%20concernente%20l%27organizzazione%20di%20intervento%20in%20caso%20di%20aumento%20della%20radioattivit%C3%A0%20%28OROIR%29.md">732.32</a> Ordinanza del 26 giugno 1991 concernente l&#x27;organizzazione di intervento in caso di aumento della radioattività (OROIR)<br>📄 <a href="732%20Energia%20nucleare/732.91%20Ordinanza%20sulle%20convenzioni%20aggiuntive%20all%27Accordo%20di%20garanzia%20conchiuso%20conformemente%20al%20Trattato%E2%80%A6.md">732.91</a> Ordinanza del 23 agosto 1978 sulle convenzioni aggiuntive all&#x27;Accordo di garanzia conchiuso conformemente al Trattato di non proliferazione</details> |
+| [734](734%20Impianti%20elettrici/) | Impianti elettrici | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="734%20Impianti%20elettrici/734.27%20Ordinanza%20concernente%20gli%20impianti%20elettrici%20a%20bassa%20tensione%20%28Ordinanza%20sugli%20impianti%20a%20bassa%E2%80%A6.md">734.27</a> Ordinanza del 6 settembre 1989 concernente gli impianti elettrici a bassa tensione (Ordinanza sugli impianti a bassa tensione, OIBT)</details> |
