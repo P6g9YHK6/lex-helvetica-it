@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [442](442%20Musei/) | Musei | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="442%20Musei/442.110%20Regolamento%20di%20applicazione%20del%20decreto%20legislativo%20concernente%20la%20conservazione%20dei%20musei%20storici%E2%80%A6.md">442.110</a> Regolamento di applicazione del decreto legislativo concernente la conservazione dei musei storici ed archeologici e del decreto legislativo per la tutela dei ritrovamenti archeologici</details> |
-| [445](445%20Beni%20culturali/) | Beni culturali | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="445%20Beni%20culturali/445.150%20Decreto%20esecutivo%20circa%20zona%20di%20protezione%20dei%20castelli%20e%20delle%20mura%20di%20Bellinzona.md">445.150</a> Decreto esecutivo circa zona di protezione dei castelli e delle mura di Bellinzona<br>📄 <a href="445%20Beni%20culturali/445.160%20Decreto%20esecutivo%20circa%20la%20zona%20di%20protezione%20dei%20castelli%20e%20delle%20mura%20di%20Bellinzona.md">445.160</a> Decreto esecutivo circa la zona di protezione dei castelli e delle mura di Bellinzona</details> |
+| [442](442%20Musei/) | Musei | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="442%20Musei/442.100%20Decreto%20legislativo%20concernente%20la%20conservazione%20dei%20musei%20storici%20e%20archeologici.md">442.100</a> Decreto legislativo concernente la conservazione dei musei storici e archeologici<br>📄 <a href="442%20Musei/442.110%20Regolamento%20di%20applicazione%20del%20decreto%20legislativo%20concernente%20la%20conservazione%20dei%20musei%20storici%E2%80%A6.md">442.110</a> Regolamento di applicazione del decreto legislativo concernente la conservazione dei musei storici ed archeologici e del decreto legislativo per la tutela dei ritrovamenti archeologici</details> |
+| [445](445%20Beni%20culturali/) | Beni culturali | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="445%20Beni%20culturali/445.100%20Legge%20sulla%20protezione%20dei%20beni%20culturali.md">445.100</a> Legge sulla protezione dei beni culturali<br>📄 <a href="445%20Beni%20culturali/445.150%20Decreto%20esecutivo%20circa%20zona%20di%20protezione%20dei%20castelli%20e%20delle%20mura%20di%20Bellinzona.md">445.150</a> Decreto esecutivo circa zona di protezione dei castelli e delle mura di Bellinzona<br>📄 <a href="445%20Beni%20culturali/445.160%20Decreto%20esecutivo%20circa%20la%20zona%20di%20protezione%20dei%20castelli%20e%20delle%20mura%20di%20Bellinzona.md">445.160</a> Decreto esecutivo circa la zona di protezione dei castelli e delle mura di Bellinzona</details> |
