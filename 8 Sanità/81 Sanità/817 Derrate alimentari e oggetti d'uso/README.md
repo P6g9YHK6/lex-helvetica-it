@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -17,6 +17,7 @@
 | [817.022.361](817.022.361%20Ordinanza%20del%20DFI%20concernente%20le%20procedure%20e%20i%20trattamenti%20enologici%20ammessi.md) | Ordinanza del DFI del 27 marzo 2002 concernente le procedure e i trattamenti enologici ammessi |  | 2002-05-01 | 2002-05-01 ([RU 2002 665](https://fedlex.data.admin.ch/eli/oc/2002/132)) |
 | [817.04](817.04%20Ordinanza%20sugli%20oggetti%20d%27uso%20%28OUso%29.md) | Ordinanza del 1° marzo 1995 sugli oggetti d'uso (OUso) | OUso | 1995-07-01 | 2002-05-01 ([RU 2002 669](https://fedlex.data.admin.ch/eli/oc/2002/133)) |
 | [817.042.1](817.042.1%20Ordinanza%20del%20DFI%20sui%20cosmetici%20%28OCos%29.md) | Ordinanza del DFI del 26 giugno 1995 sui cosmetici (OCos) | OCos | 1995-07-01 | 2002-05-01 ([RU 2002 791](https://fedlex.data.admin.ch/eli/oc/2002/146)) |
+| [817.045.1](817.045.1%20Ordinanza%20del%20DFI%20concernente%20i%20generatori%20aerosol%20%28OAero%29.md) | Ordinanza del DFI del 26 giugno 1995 concernente i generatori aerosol (OAero) | OAero | 1995-07-01 | 2002-05-01 ([RU 2002 836](https://fedlex.data.admin.ch/eli/oc/2002/147)) |
 | [817.051](817.051%20Ordinanza%20sui%20requisiti%20igienici%20e%20microbiologici%20delle%20derrate%E2%80%A6%20%28Ordinanza%20sui%20requisiti%20igienici%2C%20ORI%29.md) | Ordinanza sui requisiti igienici e microbiologici delle derrate alimentari, degli oggetti d’uso, dei locali, degli impianti e del personale (Ordinanza sui requisiti igienici, ORI) | ORI | 1995-07-01 | 2000-07-01 ([RU 2000 1764](https://fedlex.data.admin.ch/eli/oc/2000/267)) |
 | [817.190](817.190%20Ordinanza%20sull%27igiene%20delle%20carni%20%28OIgC%29.md) | Ordinanza del 1° marzo 1995 sull'igiene delle carni (OIgC) | OIgC | 1995-07-01 | 2001-04-15 ([RU 2001 1337](https://fedlex.data.admin.ch/eli/oc/2001/184)) |
 | [817.41](817.41%20Ordinanza%20su%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20derrate%20alimentari%20e%20oggetti%E2%80%A6%20%28OITEDerr%29.md) | Ordinanza del 1° marzo 1995 su l'importazione, il transito e l'esportazione di derrate alimentari e oggetti d'uso (OITEDerr) | OITEDerr | 1995-07-01 | 2002-05-01 ([RU 2002 675](https://fedlex.data.admin.ch/eli/oc/2002/134)) |
