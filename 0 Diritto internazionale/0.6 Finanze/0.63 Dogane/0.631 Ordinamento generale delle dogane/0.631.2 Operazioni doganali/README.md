@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 113](https://img.shields.io/badge/Atti-113-A3261F)
+![Atti: 114](https://img.shields.io/badge/Atti-114-A3261F)
 
 ## Atti
 
@@ -24,6 +24,7 @@
 | [0.631.244.52](0.631.244.52%20Convenzione%20internazionale%20per%20facilitare%20l%27importazione%20di%20campioni%20commerciali%20e%20di%20materiale%E2%80%A6%20%281952%29.md) | Convenzione internazionale del 7 novembre 1952 per facilitare l'importazione di campioni commerciali e di materiale pubblicitario |  | 1955-11-20 | 2004-06-07 ([RU 2004 3905](https://fedlex.data.admin.ch/eli/oc/2004/547)) |
 | [0.631.244.551](0.631.244.551%20Protocollo%20aggiuntivo%20all%27Accordo%20per%20l%27importazione%20temporanea%20in%20franchigia%20doganale%2C%20come%E2%80%A6%20%281982%29.md) | Protocollo aggiuntivo del 29 settembre 1982 all'Accordo per l'importazione temporanea in franchigia doganale, come prestito gratuito e a scopi diagnostici o terapeutici, di materiale medico-chirurgico e di laboratorio, destinato agli istituti sanitari |  | 1985-01-01 | 1985-01-01 ([RU 1985 1038](https://fedlex.data.admin.ch/eli/oc/1985/1038_1038_1038)) |
 | [0.631.244.57](0.631.244.57%20Convenzione%20doganale%20concernente%20libretti%20A.T.A.%20per%20l%27ammissione%20temporanea%20delle%20merci%E2%80%A6%20%28con%20All.%29.md) | Convenzione doganale del 6 dicembre 1961 concernente libretti A.T.A. per l'ammissione temporanea delle merci (Convenzione A.T.A.) (con All.) |  | 1963-07-30 | 2002-12-18 ([RU 2003 2428](https://fedlex.data.admin.ch/eli/oc/2003/351)) |
+| [0.631.250.111](0.631.250.111%20Convenzione%20doganale%20concernente%20le%20casse%20mobili%20%28con%20alllegati%20e%20protocollo%20di%20firma%29.md) | Convenzione doganale del 18 maggio 1956 concernente le casse mobili (con alllegati e protocollo di firma) |  | 1960-10-05 | 2004-06-11 ([RU 1960 1081](https://fedlex.data.admin.ch/eli/oc/1960/1037_1085_1081)) |
 | [0.631.250.112](0.631.250.112%20Convenzione%20doganale%20concernente%20i%20contenitori%2C%201972%20%28con%20alllegati%20e%20protocollo%20di%20firma%29.md) | Convenzione doganale del 2 dicembre 1972 concernente i contenitori, 1972 (con alllegati e protocollo di firma) |  | 1977-04-12 | 2004-06-09 ([RU 2004 3909](https://fedlex.data.admin.ch/eli/oc/2004/549)) |
 | [0.631.251.4](0.631.251.4%20Convenzione%20doganale%20concernente%20l%27importazione%20temporanea%20dei%20veicoli%E2%80%A6%20%28con%20Atto%20finale%20e%20allegati%29.md) | Convenzione doganale del 4 giugno 1954 concernente l'importazione temporanea dei veicoli stradali privati (con Atto finale e allegati) |  | 1957-12-15 | 1958-06-05 ([RU 2004 3669](https://fedlex.data.admin.ch/eli/oc/2004/503)) |
 | [0.631.251.7](0.631.251.7%20Convenzione%20doganale%20concernente%20l%27importazione%20temporanea%2C%20per%20uso%E2%80%A6%20%28con%20All.%20e%20Protocollo%20di%20firma%29.md) | Convenzione doganale del 18 maggio 1956 concernente l'importazione temporanea, per uso privato, di imbarcazioni da diporto e di aeromobili (con All. e Protocollo di firma) |  | 1960-10-05 | 1960-10-25 ([RU 2004 3671](https://fedlex.data.admin.ch/eli/oc/2004/504)) |
