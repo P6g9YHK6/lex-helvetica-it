@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
@@ -17,6 +17,7 @@
 | [0.631.252.934.95](0.631.252.934.95%20Convenzione%20con%20la%20Francia%20concernente%20gli%20uffici%20a%20controlli%20nazionali%20abbinati%20e%20i%20controlli%E2%80%A6%20%281960%29.md) | Convenzione del 28 settembre 1960 tra la Confederazione Svizzera e la Francia concernente gli uffici a controlli nazionali abbinati e i controlli in corso di viaggio (con Protocollo finale e Scambio di lettere) |  | 1961-07-08 | 1961-07-08 ([RU 1961 589](https://fedlex.data.admin.ch/eli/oc/1961/567_573_589)) |
 | [0.631.252.945.43](0.631.252.945.43%20Convenzione%20con%20l%27Italia%20pel%20servizio%20daziario%20nelle%20stazioni%20internazionali%20di%20Chiasso%20e%20Luino%20%281882%29.md) | Convenzione del 15 dicembre 1882 tra la Svizzera e l'Italia pel servizio daziario nelle stazioni internazionali di Chiasso e Luino |  | 1883-07-09 | 1925-03-18 ([RU 41 214](https://fedlex.data.admin.ch/eli/oc/41/215_219_214)) |
 | [0.631.252.945.44](0.631.252.945.44%20Convenzione%20con%20l%27Italia%20che%20regola%20il%20servizio%20delle%20dogane%20sulla%20linea%20del%20Sempione%20fra%20Briga%E2%80%A6%20%281906%29.md) | Convenzione del 24 marzo 1906 tra la Svizzera e l'Italia che regola il servizio delle dogane sulla linea del Sempione fra Briga e Domodossola |  | 1906-05-25 | 1927-09-14 ([RU 43 363](https://fedlex.data.admin.ch/eli/oc/43/353_369_363)) |
+| [0.631.252.945.460](0.631.252.945.460%20Convenzione%20con%20la%20Repubblica%20Italiana%20relativa%20agli%20uffici%20a%20controlli%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Convenzione dell'11 marzo 1961 tra la Confederazione Svizzera e la Repubblica Italiana relativa agli uffici a controlli nazionali abbinati e al controllo in corso di viaggio (con Protocollo finale) |  | 1963-07-10 | 1963-07-10 ([RU 1961 589](https://fedlex.data.admin.ch/eli/oc/1961/567_573_589)) |
 | [0.631.256.916.31](0.631.256.916.31%20Convenzione%20con%20l%27Austria%20relativa%20al%20traffico%20di%20confine%20%281947%29.md) | Convenzione del 30 aprile 1947 tra la Svizzera e l'Austria relativa al traffico di confine |  | 1948-02-25 | 1948-02-25 ([RU 1948 153](https://fedlex.data.admin.ch/eli/oc/1948/193_181_153)) |
 | [0.631.256.934.91](0.631.256.934.91%20Accordo%20con%20la%20Francia%20concernente%20il%20traffico%20di%20confine%20%281946%29.md) | Accordo del 1<sup>o</sup> agosto 1946 tra la Svizzera e la Francia concernente il traffico di confine |  | 1946-09-01 | 1946-09-01 ([RU 63 450](https://fedlex.data.admin.ch/eli/oc/63/446_448_450)) |
 | [0.631.256.934.95](0.631.256.934.95%20Compromesso%20d%27arbitrato%20con%20la%20Francia%2C%20per%20regolare%20la%20questione%20delle%20zone%20franche%20dell%27Alta%E2%80%A6%20%281924%29.md) | Compromesso d'arbitrato fra la Svizzera e la Francia, del 30 ottobre 1924, per regolare la questione delle zone franche dell'Alta Savoia e del Paese di Gex |  | 1928-03-21 | 1928-03-21 ([RU 44 33](https://fedlex.data.admin.ch/eli/oc/44/33_37_33)) |
