@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -15,3 +15,4 @@
 | [0.742.140.334.95](0.742.140.334.95%20Convenzione%20con%20la%20Francia%20per%20la%20costruzione%20di%20una%20ferrovia%20da%20Besanzone%20a%20Locle%20passando%E2%80%A6%20%281881%29.md) | Convenzione del 14 giugno 1881 tra la Svizzera e la Francia per la costruzione di una ferrovia da Besanzone a Locle passando per Morteau e il Col-des-Roches |  | 1882-06-12 | 1882-06-12 ([RU 6 541](https://fedlex.data.admin.ch/eli/oc/6/541_470_541)) |
 | [0.742.140.334.96](0.742.140.334.96%20Accordo%20con%20la%20Repubblica%20Francese%20concernente%20l%27elettrificazione%20di%20certe%20linee%20ferroviarie%E2%80%A6%20%281954%29.md) | Accordo dell'11 maggio 1954 tra la Confederazione Svizzera e la Repubblica Francese concernente l'elettrificazione di certe linee ferroviarie francesi che danno accesso alla Svizzera |  | 1954-10-22 | 1954-10-22 ([RU 1954 1043](https://fedlex.data.admin.ch/eli/oc/1954/1121_1147_1043)) |
 | [0.742.140.345.41](0.742.140.345.41%20Convenzione%20con%20l%27Italia%20concernente%20una%20ferrovia%20elettrica%20a%20scartamento%20ridotto%20da%20Locarno%E2%80%A6%20%281918%29.md) | Convenzione del 12 novembre 1918 tra la Svizzera e l'Italia concernente una ferrovia elettrica a scartamento ridotto da Locarno a Domodossola |  | 1924-05-03 | 1924-05-03 ([RU 40 271](https://fedlex.data.admin.ch/eli/oc/40/277_267_271)) |
+| [0.742.140.345.42](0.742.140.345.42%20Accordo%20con%20la%20Repubblica%20Italiana%20concernente%20il%20finanziamento%20dei%20lavori%20di%20sviluppo%E2%80%A6%20%281955%29.md) | Accordo del 23 luglio 1955 tra la Confederazione Svizzera e la Repubblica Italiana concernente il finanziamento dei lavori di sviluppo e di elettrificazione di alcune linee di accesso alla Svizzera delle Ferrovie italiane dello Stato |  | 1957-03-05 | 1957-03-05 ([RU 1957 207](https://fedlex.data.admin.ch/eli/oc/1957/193_197_207)) |
