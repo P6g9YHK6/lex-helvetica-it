@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Settori
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [0.72](0.72%20Lavori%20pubblici/) | Lavori pubblici | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.72%20Lavori%20pubblici/0.721%20Polizia%20delle%20acque%20ed%20economia%20idrica/">0.721</a> Polizia delle acque ed economia idrica (1)</details> |
 | [0.74](0.74%20Trasporti%20e%20comunicazioni/) | Trasporti e comunicazioni | <details><summary>8 atti, mostra il contenuto</summary>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.742%20Ferrovie/">0.742</a> Ferrovie (6)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.747%20Navigazione/">0.747</a> Navigazione (2)</details> |
+| [0.78](0.78%20Poste%20e%20telecomunicazioni/) | Poste e telecomunicazioni | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.78%20Poste%20e%20telecomunicazioni/0.784%20Telecomunicazioni/">0.784</a> Telecomunicazioni (1)</details> |
