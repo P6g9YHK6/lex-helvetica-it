@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 65](https://img.shields.io/badge/Atti-65-A3261F)
+![Atti: 66](https://img.shields.io/badge/Atti-66-A3261F)
 
 ## Settori
 
@@ -26,6 +26,7 @@
 | [0.142.111.631.7](0.142.111.631.7%20Dichiarazione%20con%20l%27Austria-Ungheria%20sulla%20riaccettazione%20di%20gi%C3%A0%20prima%20attinenti%20%281887%29.md) | Dichiarazione del 21/28 ottobre 1887 tra la Svizzera e l'Austria-Ungheria sulla riaccettazione di già prima attinenti |  | 1887-10-28 | 1887-10-28 ([RU 10 303](https://fedlex.data.admin.ch/eli/oc/10/303_266_303)) |
 | [0.142.111.631.8](0.142.111.631.8%20Dichiarazione%20con%20l%27Austria%20circa%20il%20diritto%20reciproco%20di%20rimpatrio%20sulla%20linea%20ferroviaria%20St.%E2%80%A6%20%281911%29.md) | Dichiarazione del 15 marzo 1911 fra la Svizzera e l'Austria circa il diritto reciproco di rimpatrio sulla linea ferroviaria St. Margrethen-Bregenz |  | 1911-03-15 | 1911-03-15 ([RU 27 193](https://fedlex.data.admin.ch/eli/oc/27/135_123_193)) |
 | [0.142.111.636](0.142.111.636%20Convenzione%20provvisoria%20con%20la%20Repubblica%20d%27Austria%20concernente%20l%27attivit%C3%A0%20professionale%E2%80%A6%20%281947%29.md) | Convenzione provvisoria del 30 aprile 1947 tra la Confederazione Svizzera e la Repubblica d'Austria concernente l'attività professionale dei viaggiatori di commercio e il trattamento doganale dei campioni di merci |  | 1948-02-25 | 1948-02-25 ([RU 1948 178](https://fedlex.data.admin.ch/eli/oc/1948/216_204_178)) |
+| [0.142.111.637](0.142.111.637%20Accordo%20con%20la%20Repubblica%20d%27Austria%20concernente%20lo%20scambio%20di%20praticanti%20%28%C2%ABstagiaires%C2%BB%29.md) | Accordo del 19 marzo 1956 tra la Confederazione Svizzera e la Repubblica d'Austria concernente lo scambio di praticanti («stagiaires») |  | 1956-05-15 | 1979-01-01 ([RU 1979 156](https://fedlex.data.admin.ch/eli/oc/1979/156_156_156)) |
 | [0.142.111.638](0.142.111.638%20Accordo%20con%20il%20Governo%20federale%20austriaco%20concernente%20la%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%281950%29.md) | Accordo del 14 settembre 1950 tra il Consiglio federale svizzero e il Governo federale austriaco concernente la soppressione reciproca dell'obbligo del visto |  | 1950-09-14 | 1950-09-14 ([RU 1951 660](https://fedlex.data.admin.ch/eli/oc/1951/644_642_660)) |
 | [0.142.111.638.1](0.142.111.638.1%20Accordo%20con%20la%20Repubblica%20d%27Austria%20concernente%20misure%20speciali%20in%20relazione%20con%20la%20soppressione%E2%80%A6%20%281950%29.md) | Accordo del 14 settembre 1950 tra la Confederazione Svizzera e la Repubblica d'Austria concernente misure speciali in relazione con la soppressione dell'obbligo del visto |  | 1951-05-04 | 1951-05-04 ([RU 1951 662](https://fedlex.data.admin.ch/eli/oc/1951/645_643_662)) |
 | [0.142.111.638.3](0.142.111.638.3%20Scambio%20di%20lettere%20con%20l%27Austria%20concernente%20la%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%281957%29.md) | Scambio di lettere del 1° giugno 1957 tra la Svizzera e l'Austria concernente la soppressione reciproca dell'obbligo del passaporto per il passaggio del confine |  | 1957-06-15 | 1957-06-15 ([RU 1995 5029](https://fedlex.data.admin.ch/eli/oc/1995/5029_5029_5029)) |
