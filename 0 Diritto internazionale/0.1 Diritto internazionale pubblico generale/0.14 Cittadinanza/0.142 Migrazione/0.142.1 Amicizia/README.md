@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 120](https://img.shields.io/badge/Atti-120-A3261F)
+![Atti: 121](https://img.shields.io/badge/Atti-121-A3261F)
 
 ## Settori
 
@@ -41,6 +41,7 @@
 | [0.142.111.638.1](0.142.111.638.1%20Accordo%20con%20la%20Repubblica%20d%27Austria%20concernente%20misure%20speciali%20in%20relazione%20con%20la%20soppressione%E2%80%A6%20%281950%29.md) | Accordo del 14 settembre 1950 tra la Confederazione Svizzera e la Repubblica d'Austria concernente misure speciali in relazione con la soppressione dell'obbligo del visto |  | 1951-05-04 | 1951-05-04 ([RU 1951 662](https://fedlex.data.admin.ch/eli/oc/1951/645_643_662)) |
 | [0.142.111.638.3](0.142.111.638.3%20Scambio%20di%20lettere%20con%20l%27Austria%20concernente%20la%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%281957%29.md) | Scambio di lettere del 1° giugno 1957 tra la Svizzera e l'Austria concernente la soppressione reciproca dell'obbligo del passaporto per il passaggio del confine |  | 1957-06-15 | 1957-06-15 ([RU 1995 5029](https://fedlex.data.admin.ch/eli/oc/1995/5029_5029_5029)) |
 | [0.142.111.638.31](0.142.111.638.31%20Scambio%20di%20lettere%20che%20completa%20l%27Accordo%20con%20l%27Austria%20concernente%20la%20soppressione%20reciproca%E2%80%A6%20%281959%29.md) | Scambio di lettere del 2/10 gennaio 1959 che completa  l'Accordo del 1° giugno 1957 tra la Svizzera e l'Austria concernente la soppressione reciproca dell'obbligo del passaporto per il passaggio del confine |  | 1959-06-01 | 1959-06-01 ([RU 1995 5033](https://fedlex.data.admin.ch/eli/oc/1995/5033_5033_5033)) |
+| [0.142.111.639](0.142.111.639%20Accordo%20tra%20il%20Consiglio%20federale%20svizzero%2C%20il%20Governo%20federale%20austriaco%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 3 luglio 2000 tra il Consiglio federale svizzero, il Governo federale austriaco e il Principato del Liechtenstein sull'ammissione di persone in situazione irregolare (Accordo sulla riammissione) (con Protocollo) |  | 2001-01-01 | 2001-01-01 ([RU 2003 2587](https://fedlex.data.admin.ch/eli/oc/2003/399)) |
 | [0.142.111.721](0.142.111.721%20Trattato%20di%20domicilio%20con%20il%20Belgio%20%281887%29.md) | Trattato di domicilio del 4 giugno 1887 tra la Svizzera e il Belgio |  | 1888-06-07 | 1888-06-07 ([RU 10 594](https://fedlex.data.admin.ch/eli/oc/10/594_540_594)) |
 | [0.142.111.722](0.142.111.722%20Convenzione%20conchiusa%20il%2016%20febbraio%201923%20con%20il%20Belgio%20per%20regolare%20la%20situazione%E2%80%A6%20%281923%29.md) | Convenzione conchiusa il 16 febbraio 1923 fra la Svizzera e il Belgio per regolare la situazione della Svizzera nel Congo belga |  | 1923-09-20 | 1923-09-20 ([RU 39 318](https://fedlex.data.admin.ch/eli/oc/39/308_316_318)) |
 | [0.142.111.723](0.142.111.723%20Scambio%20di%20lettere%20con%20il%20Belgio%20relativo%20al%20permesso%20di%20domicilio%20accordato%20ai%20cittadini%E2%80%A6%20%281935%29.md) | Scambio di lettere del 30 marzo 1935 tra la Svizzera e il Belgio relativo al permesso di domicilio accordato ai cittadini dei due Stati dopo 5 anni di residenza regolare e ininterrotta sul territorio dell'altro Stato |  | 1935-03-30 | 1935-03-30 ([RU 1983 1080](https://fedlex.data.admin.ch/eli/oc/1983/1080_1080_1080)) |
