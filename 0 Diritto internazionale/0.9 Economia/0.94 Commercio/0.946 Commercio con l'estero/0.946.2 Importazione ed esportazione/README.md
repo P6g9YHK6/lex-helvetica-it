@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 84](https://img.shields.io/badge/Atti-84-A3261F)
+![Atti: 85](https://img.shields.io/badge/Atti-85-A3261F)
 
 ## Atti
 
@@ -56,6 +56,7 @@
 | [0.946.294.541](0.946.294.541%20Trattato%20di%20commercio%20con%20l%27Italia%20%281923%29.md) | Trattato di commercio del 27 gennaio 1923 fra la Svizzera e l'Italia |  | 1923-02-20 | 1983-12-31 ([RU 1984 167](https://fedlex.data.admin.ch/eli/oc/1984/167_167_167)) |
 | [0.946.294.541.1](0.946.294.541.1%20Protocollo%20addizionale%20al%20Trattato%20di%20commercio%20conchiuso%20con%20l%27Italia%20il%2027%20gennaio%201923%20%281933%29.md) | Protocollo addizionale del 30 dicembre 1933 al Trattato di commercio conchiuso tra la Svizzera e l'Italia il 27 gennaio 1923 |  | 1934-01-26 | 1934-01-26 ([RU 50 691](https://fedlex.data.admin.ch/eli/oc/50/611_631_691)) |
 | [0.946.294.541.4](0.946.294.541.4%20Accordo%20sull%27esportazione%20di%20vini%20italiani%20in%20Svizzera%20%281961%29.md) | Accordo del 25 aprile 1961 sull'esportazione di vini italiani in Svizzera |  | 1962-03-01 | 1990-08-14 ([RU 1990 1305](https://fedlex.data.admin.ch/eli/oc/1990/1305_1305_1305)) |
+| [0.946.294.541.40](0.946.294.541.40%20Sesto%20Protocollo%20addizionale%20all%27Accordo%20italo-svizzero%20sull%27esportazione%20di%20vini%20italiani%E2%80%A6%20%281990%29.md) | Sesto Protocollo addizionale del 28 giugno 1990 all'Accordo italo-svizzero del 25 aprile 1961 sull'esportazione di vini italiani in Svizzera |  | 1990-08-14 | 1990-08-14 ([RU 1990 1305](https://fedlex.data.admin.ch/eli/oc/1990/1305_1305_1305)) |
 | [0.946.294.541.41](0.946.294.541.41%20Convenzione%20con%20l%27Italia%20relativa%20al%20moscato%20naturale%20d%27Asti%20%281969%29.md) | Convenzione del 17 luglio 1969 fra la Svizzera e l'Italia relativa al moscato naturale d'Asti |  | 1970-04-10 | 1970-04-10 ([RU 1970 470](https://fedlex.data.admin.ch/eli/oc/1970/470_470_470)) |
 | [0.946.294.541.42](0.946.294.541.42%20Convenzione%20con%20l%27Italia%20relativa%20ad%20alcuni%20vini%20della%20Valtellina%20%281969%29.md) | Convenzione del 17 luglio 1969 fra la Svizzera e l'Italia relativa ad alcuni vini della Valtellina |  | 1970-04-10 | 1970-04-10 ([RU 1970 472](https://fedlex.data.admin.ch/eli/oc/1970/472_472_472)) |
 | [0.946.294.542](0.946.294.542%20Accordo%20commerciale%20con%20l%27Italia%20%28con%20Protocollo%20di%20firma%29.md) | Accordo commerciale del 21 ottobre 1950 tra la Svizzera e l'Italia (con Protocollo di firma) |  | 1950-11-01 | 1950-11-01 ([RU 1950 1175](https://fedlex.data.admin.ch/eli/oc/1950/1169_1201_1175)) |
