@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Settori
 
@@ -13,5 +13,5 @@
 | [0.3](0.3%20Diritto%20penale/) | Diritto penale - Assistenza giudiziaria | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.3%20Diritto%20penale/0.35%20Assistenza%20giudiziaria/">0.35</a> Assistenza giudiziaria. Estradizione (1)</details> |
 | [0.6](0.6%20Finanze/) | Finanze | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.6%20Finanze/0.63%20Dogane/">0.63</a> Dogane (1)</details> |
 | [0.7](0.7%20Lavori%20pubblici/) | Lavori pubblici - Energie - Trasporti e comunicazioni | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="0.7%20Lavori%20pubblici/0.74%20Trasporti%20e%20comunicazioni/">0.74</a> Trasporti e comunicazioni (6)</details> |
-| [0.8](0.8%20Sanit%C3%A0/) | Sanità - Lavoro - Sicurezza sociale | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="0.8%20Sanit%C3%A0/0.81%20Sanit%C3%A0/">0.81</a> Sanità (2)<br>📂 <a href="0.8%20Sanit%C3%A0/0.85%20Assistenza/">0.85</a> Assistenza (1)</details> |
+| [0.8](0.8%20Sanit%C3%A0/) | Sanità - Lavoro - Sicurezza sociale | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="0.8%20Sanit%C3%A0/0.81%20Sanit%C3%A0/">0.81</a> Sanità (3)<br>📂 <a href="0.8%20Sanit%C3%A0/0.85%20Assistenza/">0.85</a> Assistenza (1)</details> |
 | [0.9](0.9%20Economia/) | Economia - Cooperazione tecnica | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="0.9%20Economia/0.92%20Foreste/">0.92</a> Foreste. Caccia. Pesca (2)</details> |
