@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 76](https://img.shields.io/badge/Atti-76-A3261F)
+![Atti: 77](https://img.shields.io/badge/Atti-77-A3261F)
 
 ## Atti
 
@@ -35,6 +35,7 @@
 | [0.831.109.314.1](0.831.109.314.1%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Regno%20di%20Danimarca%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 5 gennaio 1983 tra la Confederazione Svizzera e il Regno di Danimarca (con Protocollo finale) |  | 1983-12-01 | 1997-12-01 ([RU 1983 1552](https://fedlex.data.admin.ch/eli/oc/1983/1552_1552_1552)) |
 | [0.831.109.314.111](0.831.109.314.111%20Primo%20Accordo%20aggiuntivo%20alla%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Regno%20di%20Danimarca%20%281985%29.md) | Primo Accordo aggiuntivo del 18 settembre 1985 alla Convenzione di sicurezza sociale tra la Confederazione Svizzera e il Regno di Danimarca del 5 gennaio 1983 |  | 1986-10-01 | 1997-12-01 ([RU 1986 1502](https://fedlex.data.admin.ch/eli/oc/1986/1502_1502_1502)) |
 | [0.831.109.314.112](0.831.109.314.112%20Secondo%20Accordo%20aggiuntivo%20alla%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Regno%20di%20Danimarca%20%281996%29.md) | Secondo Accordo aggiuntivo dell'11 aprile 1996 alla Convenzione di sicurezza sociale tra la Confederazione Svizzera e il Regno di Danimarca del 5 gennaio 1983 |  | 1997-12-01 | 1997-12-01 ([RU 2000 2592](https://fedlex.data.admin.ch/eli/oc/2000/413)) |
+| [0.831.109.314.12](0.831.109.314.12%20Accordo%20amministrativo%20concernente%20l%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20con%E2%80%A6%20%28con%20All.%29.md) | Accordo amministrativo del 10 novembre 1983 concernente l'applicazione della Convenzione di sicurezza sociale del 5 gennaio 1983 tra la Confederazione Svizzera e il Regno di Danimarca (con All.) |  | 1983-12-01 | 1998-03-16 ([RU 2000 2602](https://fedlex.data.admin.ch/eli/oc/2000/415)) |
 | [0.831.109.332.1](0.831.109.332.1%20Convenzione%20con%20la%20Spagna%20sulla%20sicurezza%20sociale%20%28con%20Protocollo%20finale%20e%20Scambio%20di%20lettere%29%20%281959%29.md) | Convenzione del 21 settembre 1959 tra la Confederazione Svizzera e la Spagna sulla sicurezza sociale (con Protocollo finale e Scambio di lettere) |  | 1960-07-01 | 1970-09-01 ([RU 1960 817](https://fedlex.data.admin.ch/eli/oc/1960/793_833_817)) |
 | [0.831.109.332.2](0.831.109.332.2%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Spagna%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 13 ottobre 1969 fra la Confederazione Svizzera e la Spagna (con Protocollo finale) |  | 1970-09-01 | 1983-11-01 ([RU 1970 951](https://fedlex.data.admin.ch/eli/oc/1970/951_951_951)) |
 | [0.831.109.332.21](0.831.109.332.21%20Accordo%20amministrativo%20sull%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Spagna%E2%80%A6%20%281990%29.md) | Accordo amministrativo del 19 aprile 1990 sull'applicazione della Convenzione di sicurezza sociale tra la Confederazione Svizzera e la Spagna del 13 ottobre 1969 nel tenore modificato dall'Accordo aggiuntivo dell'11 giugno 1982 |  | 1990-08-01 | 1990-08-01 ([RU 1990 1273](https://fedlex.data.admin.ch/eli/oc/1990/1273_1273_1273)) |
