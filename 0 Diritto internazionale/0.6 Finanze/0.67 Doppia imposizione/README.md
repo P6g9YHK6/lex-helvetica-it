@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
+![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
 
 ## Atti
 
@@ -40,4 +40,5 @@
 | [0.672.971.411](0.672.971.411%20Accordo%20con%20il%20Regno%20di%20Svezia%20concernente%20l%27esecuzione%20degli%20articoli%2010%20e%2011%20della%20Convenzione%E2%80%A6%20%281993%29.md) | Accordo del 17 agosto 1993 tra la Confederazione Svizzera e il Regno di Svezia concernente l'esecuzione degli articoli 10 e 11 della Convenzione del 7 maggio 1965 intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito e sulla sostanza |  | 1993-10-01 | 1993-10-01 ([RU 1994 74](https://fedlex.data.admin.ch/eli/oc/1994/74_74_74)) |
 | [0.672.971.42](0.672.971.42%20Convenzione%20con%20il%20Regno%20di%20Svezia%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%20d%27imposte%20sulle%E2%80%A6%20%281979%29.md) | Convenzione del 7 febbraio 1979 tra la Confederazione Svizzera e il Regno di Svezia per evitare le doppie imposizioni in materia d'imposte sulle successioni |  | 1985-11-11 | 1985-11-11 ([RU 1985 1786](https://fedlex.data.admin.ch/eli/oc/1985/1786_1786_1786)) |
 | [0.672.975.41](0.672.975.41%20Convenzione%20con%20Trinidad%20e%20Tobago%20intesa%20a%20evitare%20la%20doppia%20imposizione%20nel%20campo%20delle%20imposte%E2%80%A6%20%281973%29.md) | Convenzione del 1<sup>o</sup> febbraio 1973 tra la Svizzera e Trinidad e Tobago intesa a evitare la doppia imposizione nel campo delle imposte sul reddito |  | 1974-03-20 | 1974-03-20 ([RU 1974 922](https://fedlex.data.admin.ch/eli/oc/1974/921_922_922)) |
+| [0.672.975.81](0.672.975.81%20Convenzione%20con%20la%20Repubblica%20tunisina%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%20di%20imposte%E2%80%A6%20%281994%29.md) | Convenzione del 10 febbraio 1994 tra la Confederazione Svizzera e la Repubblica tunisina per evitare le doppie imposizioni in materia di imposte sul reddito |  | 1995-04-28 | 1995-04-28 ([RU 1995 3026](https://fedlex.data.admin.ch/eli/oc/1995/3026_3026_3026)) |
 | [0.672.978.55](0.672.978.55%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Venezuelana%20per%20evitare%20la%20doppia%20imposizione%20in%20materia%E2%80%A6%20%281985%29.md) | Accordo del 7 novembre 1985 tra il Consiglio federale svizzero e il Governo della Repubblica Venezuelana per evitare la doppia imposizione in materia di trasporti aerei |  | 1986-03-17 | 1986-03-17 ([RU 1986 800](https://fedlex.data.admin.ch/eli/oc/1986/800_800_800)) |
