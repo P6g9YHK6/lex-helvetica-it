@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -25,4 +25,5 @@
 | [0.631.256.934.952](0.631.256.934.952%20Lodo%20concernente%20l%27importazione%20in%20Svizzera%20dei%20prodotti%20delle%20zone%20franche%20dell%27Alta%20Savoia%E2%80%A6%20%281933%29.md) | Lodo del 1<sup>o</sup> dicembre 1933 concernente l'importazione in Svizzera dei prodotti delle zone franche dell'Alta Savoia e del Paese di Gex |  | 1933-12-01 | 1962-03-23 ([RU 1962 418](https://fedlex.data.admin.ch/eli/oc/1962/402_408_418)) |
 | [0.631.256.934.953.1](0.631.256.934.953.1%20Scambio%20di%20note%20con%20la%20Francia%20concernente%20i%20contingenti%20agricoli%20delle%20zone%20dell%27Alta%20Savoia%E2%80%A6%20%281950%29.md) | Scambio di note del 22/31 marzo 1950 tra la Svizzera e la Francia concernente i contingenti agricoli delle zone dell'Alta Savoia e del Paese di Gex |  | 1950-03-31 | 1950-03-31 ([RU 1950 393](https://fedlex.data.admin.ch/eli/oc/1950/386_402_393)) |
 | [0.631.256.934.99](0.631.256.934.99%20Convenzione%20con%20la%20Francia%20sui%20rapporti%20di%20vicinato%20e%20la%20vigilanza%20delle%20foreste%20limitrofe%20%28con%E2%80%A6%20%281938%29.md) | Convenzione del 31 gennaio 1938 tra la Svizzera e la Francia sui rapporti di vicinato e la vigilanza delle foreste limitrofe (con Protocollo di firma e Scambio di note) |  | 1938-06-01 | 1963-08-28 ([RU 1963 1115](https://fedlex.data.admin.ch/eli/oc/1963/1070_1075_1115)) |
+| [0.631.256.934.991](0.631.256.934.991%20Protocollo%20addizionale%20alla%20Convenzione%20con%20la%20Francia%20sui%20rapporti%20di%20vicinato%20e%20la%20vigilanza%E2%80%A6%20%281963%29.md) | Protocollo addizionale del 26 aprile 1963 alla Convenzione tra la Svizzera e la Francia sui rapporti di vicinato e la vigilanza delle foreste limitrofe |  | 1963-10-16 | 1963-10-16 ([RU 1963 907](https://fedlex.data.admin.ch/eli/oc/1963/879_871_907)) |
 | [0.631.256.945.41](0.631.256.945.41%20Convenzione%20con%20l%27Italia%20per%20il%20traffico%20di%20frontiera%20ed%20il%20pascolo%20%28con%20All.%2C%20Scambio%E2%80%A6%20%281953%29.md) | Convenzione tra la Svizzera e l'Italia del 2 luglio 1953 per il traffico di frontiera ed il pascolo (con All., Scambio di lettere e Processo verbale) |  | 1956-02-17 | 1956-02-17 ([RU 1956 579](https://fedlex.data.admin.ch/eli/oc/1956/531_575_579)) |
