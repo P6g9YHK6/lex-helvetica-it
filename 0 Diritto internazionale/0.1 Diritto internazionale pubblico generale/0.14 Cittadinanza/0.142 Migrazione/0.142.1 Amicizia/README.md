@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 62](https://img.shields.io/badge/Atti-62-A3261F)
+![Atti: 63](https://img.shields.io/badge/Atti-63-A3261F)
 
 ## Settori
 
@@ -58,6 +58,7 @@
 | [0.142.114.451](0.142.114.451%20Applicazione%20all%27Islanda%20del%20trattato%20di%20amicizia%2C%20di%20commercio%20e%20di%20domicilio%20con%20la%20Danimarca%20%281963%29.md) | Applicazione all'Islanda del trattato di amicizia, di commercio e di domicilio con la Danimarca, del 3/5 aprile 1963 |  | 1963-04-18 | 1963-04-18 ([RU 1963 292](https://fedlex.data.admin.ch/eli/oc/1963/278_274_292)) |
 | [0.142.114.546](0.142.114.546%20Scambio%20di%20note%20per%20il%20riconoscimento%20reciproco%20in%20Svizzera%20e%20in%20Italia%20di%20certi%20diplomi%E2%80%A6%20%281926%29.md) | Scambio di note del 27/31 maggio 1926 per il riconoscimento reciproco in Svizzera e in Italia di certi diplomi di capomastro |  | 1926-05-31 | 1926-05-31 ([RU 43 121](https://fedlex.data.admin.ch/eli/oc/43/117_125_121)) |
 | [0.142.114.547](0.142.114.547%20Accordo%20con%20l%27Italia%20concernente%20l%27esercizio%20delle%20professioni%20di%20ingegnere%20e%20d%27architetto%20%281934%29.md) | Accordo del 5 maggio 1934 fra la Svizzera e l'Italia concernente l'esercizio delle professioni di ingegnere e d'architetto |  | 1938-01-11 | 1938-01-11 ([RU 54 23](https://fedlex.data.admin.ch/eli/oc/54/31_31_23)) |
+| [0.142.114.548](0.142.114.548%20Accordo%20con%20l%27Italia%20relativo%20all%27emigrazione%20dei%20lavoratori%20italiani%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Accordo del 10 agosto 1964 fra la Svizzera e l'Italia relativo all'emigrazione dei lavoratori italiani in Svizzera (con Protocollo finale) |  | 1965-04-22 | 1965-04-22 ([RU 1965 399](https://fedlex.data.admin.ch/eli/oc/1965/397_405_399)) |
 | [0.142.114.631](0.142.114.631%20Trattato%20di%20domicilio%20e%20di%20commercio%20con%20il%20Giappone%20%28con%20Protocollo%20verbale%20di%20firma%29.md) | Trattato di domicilio e di commercio del 21 giugno 1911 fra la Svizzera e il Giappone (con Protocollo verbale di firma) |  | 1911-12-21 | 1911-12-21 ([RU 28 63](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
 | [0.142.114.891](0.142.114.891%20Scambio%20di%20note%20concernente%20il%20riconoscimento%20del%20Libano%20%281945%29.md) | Scambio di note del 3 dicembre 1945 concernente il riconoscimento del Libano |  | 1945-12-03 | 1945-12-03 ([RU 62 602](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
 | [0.142.114.941](0.142.114.941%20Trattato%20di%20amicizia%20e%20di%20commercio%20con%20la%20Repubblica%20di%20Liberia%20%281963%29.md) | Trattato di amicizia e di commercio del 23 luglio 1963 tra la Confederazione Svizzera e la Repubblica di Liberia |  | 1964-09-22 | 1964-09-22 ([RU 1965 383](https://fedlex.data.admin.ch/eli/oc/1965/381_389_383)) |
