@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -11,4 +11,5 @@
 | [822.110](822.110%20Regolamento%20cantonale%20sugli%20stupefacenti%20%28RCStup%29.md) | Regolamento cantonale sugli stupefacenti | RCStup | 2004-01-01 | 2004-01-01 |
 | [822.150](822.150%20Decreto%20esecutivo%20sulle%20tasse%20per%20il%20rilascio%20delle%20autorizzazioni%20e%20l%E2%80%99esecuzione%20di%20controlli%E2%80%A6.md) | Decreto esecutivo sulle tasse per il rilascio delle autorizzazioni e l’esecuzione di controlli in materia di stupefacenti |  | 2002-03-15 | 2002-03-15 |
 | [822.200](822.200%20Legge%20sulla%20coltivazione%20della%20canapa%20e%20sulla%20vendita%20al%20dettaglio%20dei%20suoi%20prodotti%20%28Lcan%29.md) | Legge sulla coltivazione della canapa e sulla vendita al dettaglio dei suoi prodotti | Lcan | 2004-02-01 | 2004-02-01 |
+| [822.210](822.210%20Regolamento%20sulla%20coltivazione%20della%20canapa%20e%20sulla%20vendita%20al%20dettaglio%20dei%20suoi%20prodotti%20%28Rcan%29.md) | Regolamento sulla coltivazione della canapa e sulla vendita al dettaglio dei suoi prodotti | Rcan | 2004-02-20 | 2004-02-20 |
 | [822.310](822.310%20Regolamento%20concernente%20il%20trattamento%20dei%20tossicomani%20con%E2%80%A6%20%28Regolamento%20sulle%20terapie%20sostitutive%29.md) | Regolamento concernente il trattamento dei tossicomani con stupefacenti | Regolamento sulle terapie sostitutive | 2002-03-15 | 2002-03-15 |
