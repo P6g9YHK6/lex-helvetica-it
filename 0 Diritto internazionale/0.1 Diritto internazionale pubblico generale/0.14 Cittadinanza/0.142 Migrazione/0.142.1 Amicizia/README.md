@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 142](https://img.shields.io/badge/Atti-142-A3261F)
+![Atti: 143](https://img.shields.io/badge/Atti-143-A3261F)
 
 ## Settori
 
@@ -138,6 +138,7 @@
 | [0.142.116.632.1](0.142.116.632.1%20Accordo%20con%20il%20Governo%20della%20Romania%20concernente%20la%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%282003%29.md) | Accordo del 15 dicembre 2003 tra il Consiglio federale svizzero e il Governo della Romania concernente la soppressione reciproca dell'obbligo del visto (con allegato) |  | 2004-02-22 | 2004-02-22 ([RU 2004 3653](https://fedlex.data.admin.ch/eli/oc/2004/498)) |
 | [0.142.116.637](0.142.116.637%20Accordo%20con%20il%20Governo%20della%20Romania%20relativo%20allo%20scambio%20di%20tirocinanti%20%281999%29.md) | Accordo del 25 novembre 1999 tra il Consiglio federale svizzero e il Governo della Romania relativo allo scambio di tirocinanti |  | 2000-07-25 | 2000-07-25 ([RU 2004 571](https://fedlex.data.admin.ch/eli/oc/2004/41)) |
 | [0.142.116.657](0.142.116.657%20Accordo%20fra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Federazione%20di%20Russia%E2%80%A6%20%281993%29.md) | Accordo del 2 settembre 1993 fra il Governo della Confederazione Svizzera e il Governo della Federazione di Russia relativo allo scambio di tirocinanti |  | 1993-09-02 | 1993-09-02 ([RU 1993 2900](https://fedlex.data.admin.ch/eli/oc/1993/2900_2900_2900)) |
+| [0.142.116.859](0.142.116.859%20Verbale%20dell%27incontro%20sulla%20migrazione%20tenutosi%20tra%20i%20rappresentanti%20della%20Svizzera%E2%80%A6%20%282004%29.md) | Verbale del 28 ottobre 2004 dell'incontro sulla migrazione tenutosi tra i rappresentanti della Svizzera e della Sierra Leone dal 26 al 28 ottobre 2004 a Freetown |  | 2004-10-28 | 2004-10-28 ([RU 2006 1153](https://fedlex.data.admin.ch/eli/oc/2006/207)) |
 | [0.142.116.902](0.142.116.902%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Slovacca%20concernente%20la%20soppressione%20reciproca%E2%80%A6%20%281998%29.md) | Accordo del 2 giugno 1998 tra il Consiglio federale svizzero e il Governo della Repubblica Slovacca concernente la soppressione reciproca dell'obbligo del visto |  | 1998-07-02 | 1998-07-02 ([RU 2002 1146](https://fedlex.data.admin.ch/eli/oc/2002/189)) |
 | [0.142.116.907](0.142.116.907%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Slovacca%20relativo%20allo%20scambio%20di%20tirocinanti%20%281995%29.md) | Accordo dell'8 dicembre 1995 tra il Consiglio federale svizzero e il Governo della Repubblica Slovacca relativo allo scambio di tirocinanti |  | 1996-02-06 | 2000-09-18 ([RU 2004 665](https://fedlex.data.admin.ch/eli/oc/2004/62)) |
 | [0.142.116.912](0.142.116.912%20Scambio%20di%20note%20con%20la%20Slovenia%20concernente%20la%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%20%281992%29.md) | Scambio di note del 3/5 agosto 1992 tra la Svizzera e la Slovenia concernente la soppressione reciproca dell'obbligo del visto |  | 1992-09-04 | 1992-09-04 ([RU 1992 2006](https://fedlex.data.admin.ch/eli/oc/1992/2006_2006_2006)) |
