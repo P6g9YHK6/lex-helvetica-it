@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [0.721.1](0.721.1%20Correzione%20dei%20corsi%20d%27acqua/) | Correzione dei corsi d'acqua | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.721.1%20Correzione%20dei%20corsi%20d%27acqua/0.721.191.631%20Trattato%20con%20l%27Austria-Ungheria%20per%20l%27addrizzamento%20del%20Reno%20dalla%20foce%20dell%27Ill%20al%20lago%E2%80%A6%20%28con%20All.%29.md">0.721.191.631</a> Trattato del 30 dicembre 1892 fra la Svizzera e l&#x27;Austria-Ungheria per l&#x27;addrizzamento del Reno dalla foce dell&#x27;Ill al lago di Costanza (con All.)</details> |
+| [0.721.8](0.721.8%20Forze%20idriche/) | Forze idriche | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.721.8%20Forze%20idriche/0.721.809.349.2%20Convenzione%20colla%20Francia%20per%20l%27utilizzazione%20della%20forza%20idraulica%20del%20Rodano%20tra%20l%27impianto%E2%80%A6%20%281913%29.md">0.721.809.349.2</a> Convenzione del 4 ottobre 1913 colla Francia per l&#x27;utilizzazione della forza idraulica del Rodano tra l&#x27;impianto progettato di La Plaine e un punto ancora da determinarsi superiormente al ponte di Pougny-Chancy</details> |
