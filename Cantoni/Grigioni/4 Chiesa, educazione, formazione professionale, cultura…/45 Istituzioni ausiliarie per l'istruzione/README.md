@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [450.200](450.200%20Legge%20sui%20contributi%20di%20formazione%20%28Legge%20sulle%20borse%20di%20studio%2C%20LCBor%29.md) | Legge sui contributi di formazione | Legge sulle borse di studio, LCBor | 1966-03-27 | 1966-03-27 |
+| [450.210](450.210%20Ordinanza%20d%27esecuzione%20della%20legge%20cantonale%20sui%20prestiti%20e%20le%20borse%20di%20studio.md) | Ordinanza d'esecuzione della legge cantonale sui prestiti e le borse di studio |  | 1992-10-01 | 1992-10-01 |
