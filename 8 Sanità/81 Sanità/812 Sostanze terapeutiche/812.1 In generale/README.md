@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [812.121](812.121%20Legge%20federale%20sugli%20stupefacenti%20e%20sulle%20sostanze%20psicotrope%20%28Legge%20sugli%20stupefacenti%2C%20LStup%29.md) | Legge federale del 3 ottobre 1951 sugli stupefacenti e sulle sostanze psicotrope (Legge sugli stupefacenti, LStup) | LStup | 1952-06-01 | 2002-01-01 ([RU 2001 2790](https://fedlex.data.admin.ch/eli/oc/2001/422)) |
 | [812.121.1](812.121.1%20Ordinanza%20sugli%20stupefacenti%20e%20le%20sostanze%20psicotrope%20%28Ordinanza%20sugli%20stupefacenti%2C%20O%20Stup%29.md) | Ordinanza del 29 maggio 1996 sugli stupefacenti e le sostanze psicotrope (Ordinanza sugli stupefacenti, O Stup) | O Stup | 1996-07-01 | 2002-01-01 ([RU 2001 3133](https://fedlex.data.admin.ch/eli/oc/2001/470)) |
+| [812.121.2](812.121.2%20Ordinanza%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20sugli%20stupefacenti%20e%20le%20sostanze%E2%80%A6.md) | Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 12 dicembre 1996 sugli stupefacenti e le sostanze psicotrope (Ordinanza di Swissmedic sugli stupefacenti, OStup-Swissmedic) | OStup-Swissmedic | 1997-02-01 | 2002-01-01 ([RU 2001 3146](https://fedlex.data.admin.ch/eli/oc/2001/471)) |
