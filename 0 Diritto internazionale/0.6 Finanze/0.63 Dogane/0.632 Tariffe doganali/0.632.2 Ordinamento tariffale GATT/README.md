@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 55](https://img.shields.io/badge/Atti-55-A3261F)
+![Atti: 56](https://img.shields.io/badge/Atti-56-A3261F)
 
 ## Atti
 
@@ -28,6 +28,7 @@
 | [0.632.231.7](0.632.231.7%20Memorandum%20dell%27Accordo%20concernente%20le%20notificazioni%2C%20le%20consultazioni%2C%20la%20composizione%E2%80%A6%20%28con%20All.%29.md) | Memorandum dell'Accordo concernente le notificazioni, le consultazioni, la composizione di controversie e la vigilanza (con All.) |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.8](0.632.231.8%20Accordo%20relativo%20agli%20scambi%20di%20aeromobili%20civili%20%28con%20All.%29.md) | Accordo del 12 aprile 1979 relativo agli scambi di aeromobili civili (con All.) |  | 1985-01-01 | 1985-01-01 ([RU 1979 2614](https://fedlex.data.admin.ch/eli/oc/1979/2607_2614_2614)) |
 | [0.632.232](0.632.232%20Scambi%20di%20lettere%20%28Lista%20LIX-Svizzera%29.md) | Scambi di lettere del 20 febbraio 1981 (Lista LIX-Svizzera) |  | 1981-02-20 | 1981-02-20 ([RU 1981 366](https://fedlex.data.admin.ch/eli/oc/1981/366_366_366)) |
+| [0.632.251](0.632.251%20Accordo%20concernente%20il%20commercio%20internazionale%20di%20tessili%20%28con%20All.%29.md) | Accordo del 20 dicembre 1973 concernente il commercio internazionale di tessili (con All.) |  | 1974-01-01 | 1994-07-15 ([AS 1982 2024](https://fedlex.data.admin.ch/eli/oc/1982/2024__)) |
 | [0.632.290.11](0.632.290.11%20Accordo%20di%20compensazione%20con%20la%20Comunit%C3%A0%20Economica%20Europea%20giusta%20il%20comma%206%20dell%27articolo%20XXIV%E2%80%A6%20%281961%29.md) | Accordo di compensazione del 2 giugno 1961 tra la Confederazione Svizzera e la Comunità Economica Europea giusta il comma 6 dell'articolo XXIV del GATT |  | 1961-06-02 | 1962-06-26 ([RU 1962 1769](https://fedlex.data.admin.ch/eli/oc/1962/1685_1743_1769)) |
 | [0.632.290.12](0.632.290.12%20Accordo%20tariffale%20con%20la%20Comunit%C3%A0%20Economica%20Europea%20%281962%29.md) | Accordo tariffale del 26 giugno 1962 con la Comunità Economica Europea |  | 1963-01-01 | 1963-01-01 ([RU 1962 1719](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
 | [0.632.290.13](0.632.290.13%20Accordo%20con%20la%20Comunit%C3%A0%20economica%20europea%20nonch%C3%A8%20i%20suoi%20Stati%20membri%20concernente%20i%20prodotti%E2%80%A6%20%281967%29.md) | Accordo del 30 giugno 1967 fra la Confederazione Svizzera e la Comunità economica europea nonchè i suoi Stati membri concernente i prodotti orologieri |  | 1968-01-01 | 1968-01-01 ([RU 1967 1759](https://fedlex.data.admin.ch/eli/oc/1967/1717_1765_1759)) |
