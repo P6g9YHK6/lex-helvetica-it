@@ -2,14 +2,16 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [9.3.1.1](9.3.1.1%20Decreto%20legislativo%20sulla%20protezione%20delle%20bellezze%20naturali%20e%20del%20paesaggio.md) | Decreto legislativo sulla protezione delle bellezze naturali e del paesaggio |  | 2002-03-01 | 2002-03-01 |
 | [9.3.1.1.1](9.3.1.1.1%20Regolamento%20d%E2%80%99%20applicazione%20del%20decreto%20legislativo%2016%20gennaio%201940%20sulla%20protezione%20delle%20bellezze%E2%80%A6.md) | Regolamento d’ applicazione del decreto legislativo 16 gennaio 1940 sulla protezione delle bellezze naturali e del paesaggio |  | 1995-01-01 | 1995-01-01 |
 | [9.3.1.6](9.3.1.6%20Decreto%20legislativo%20per%20la%20partecipazione%20dello%20Stato%20all%E2%80%99acquisto%20delle%20Isole%20di%20Brissago%E2%80%A6.md) | Decreto legislativo per la partecipazione dello Stato all’acquisto delle Isole di Brissago e la costituzione del Parco botanico del Cantone Ticino |  | 1949-11-04 | 1949-11-04 |
+| [9.3.1.7](9.3.1.7%20Legge%20cantonale%20sulla%20protezione%20della%20natura.md) | Legge cantonale sulla protezione della natura |  | 2002-03-01 | 2002-03-01 |
 | [9.3.2.10](9.3.2.10%20Zone%20di%20protezione%20dei%20monumenti%20storici.md) | Zone di protezione dei monumenti storici |  | 1990-05-16 | 1990-05-16 |
 | [9.3.2.11](9.3.2.11%20Zone%20di%20protezione%20dei%20monumenti%20storici.md) | Zone di protezione dei monumenti storici |  | 1990-05-16 | 1990-05-16 |
 | [9.3.2.12](9.3.2.12%20Zone%20di%20protezione%20dei%20monumenti%20storici.md) | Zone di protezione dei monumenti storici |  | 1990-05-16 | 1990-05-16 |
