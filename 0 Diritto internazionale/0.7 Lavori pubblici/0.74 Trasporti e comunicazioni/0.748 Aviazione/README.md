@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -28,4 +28,5 @@
 | [0.748.127.196.49](0.748.127.196.49%20Accordo%20con%20il%20Governo%20della%20Repubblica%20popolare%20di%20Polonia%20concernente%20i%20trasporti%20aerei%20%281961%29.md) | Accordo del 18 maggio 1961 tra il Consiglio federale svizzero e il Governo della Repubblica popolare di Polonia concernente i trasporti aerei |  | 1963-05-13 | 1970-07-27 ([RU 1963 427](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.197.58](0.748.127.197.58%20Accordo%20con%20la%20Tunisia%20concernente%20i%20trasporti%20aerei%20%281960%29.md) | Accordo del 21 maggio 1960 tra la Svizzera e la Tunisia concernente i trasporti aerei |  | 1962-11-22 | 1962-11-22 ([RU 1961 919](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
 | [0.748.131.934.91](0.748.131.934.91%20Convenzione%20con%20la%20Francia%20concernente%20la%20sistemazione%20dell%27aeroporto%20di%20Ginevra-Cointrin%E2%80%A6%20%281956%29.md) | Convenzione del 25 aprile 1956 tra la Svizzera e la Francia concernente la sistemazione dell'aeroporto di Ginevra-Cointrin e l'istituzione di uffici per i servizi nazionali coordinati di controllo a Ferney-Voltaire e a Ginevra-Cointrin |  | 1958-03-06 | 1962-09-04 ([RU 1958 139](https://fedlex.data.admin.ch/eli/oc/1958/127_133_139)) |
+| [0.748.131.934.92](0.748.131.934.92%20Convenzione%20franco-svizzera%20relativa%20alla%20costruzione%20e%20all%27esercizio%20dell%27aeroporto%E2%80%A6%20%281949%29.md) | Convenzione franco-svizzera del 4 luglio 1949 relativa alla costruzione e all'esercizio dell'aeroporto di Basilea-Mulhouse, a Blotzheim |  | 1950-11-25 | 1971-02-25 ([RU 1950 1311](https://fedlex.data.admin.ch/eli/oc/1950/1297_1333_1311)) |
 | [0.748.131.934.923](0.748.131.934.923%20Scambio%20di%20note%20concernente%20le%20tasse%20sulla%20cifra%20d%27affari%20nella%20costruzione%20ed%20attrezzatura%E2%80%A6%20%281965%29.md) | Scambio di note del 15 maggio 1965 concernente le tasse sulla cifra d'affari nella costruzione ed attrezzatura dell'aeroporto di Basilea-Mullhouse a Blotzheim |  | 1965-05-15 | 1965-05-15 ([RU 1965 780](https://fedlex.data.admin.ch/eli/oc/1965/779_784_780)) |
