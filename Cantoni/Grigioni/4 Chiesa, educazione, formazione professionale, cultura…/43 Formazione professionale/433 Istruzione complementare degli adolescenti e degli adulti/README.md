@@ -1,0 +1,11 @@
+# 📂 GR 433: Istruzione complementare degli adolescenti e degli adulti
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [433.100](433.100%20Legge%20concernente%20l%27incremento%20dell%27istruzione%20complementare%E2%80%A6%20%28Legge%20sull%27istruzione%20complementare%29.md) | Legge concernente l'incremento dell'istruzione complementare degli adolescenti e degli adulti nel Cantone dei Grigioni | Legge sull'istruzione complementare | 1976-07-01 | 1976-07-01 |
