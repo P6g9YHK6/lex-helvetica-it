@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -12,4 +12,5 @@
 | [173.170](173.170%20Regolamento%20sul%20personale%20ausiliario%20dello%20Stato%20%28RPASt%29.md) | Regolamento sul personale ausiliario dello Stato | RPASt | 1999-01-01 | 1999-01-01 |
 | [173.180](173.180%20Regolamento%20concernente%20la%20formazione%20permanente%20degli%20impiegati.md) | Regolamento concernente la formazione permanente degli impiegati |  | 2003-05-02 | 2003-05-02 |
 | [173.210](173.210%20Regolamento%20concernente%20l%E2%80%99assegnazione%20e%20l%E2%80%99%20uso%20di%20appartamenti%20di%20servizio%20nell%E2%80%99amministrazione%E2%80%A6.md) | Regolamento concernente l’assegnazione e l’ uso di appartamenti di servizio nell’amministrazione cantonale |  | 2003-10-17 | 2003-10-17 |
+| [173.300](173.300%20Legge%20sugli%20stipendi%20degli%20impiegati%20dello%20Stato%20e%20dei%20docenti%20%28LStip%29.md) | Legge sugli stipendi degli impiegati dello Stato e dei docenti | LStip | 2005-02-11 | 2005-02-11 |
 | [173.550](173.550%20Regolamento%20sull%E2%80%99assicurazione%20del%20personale%20dello%20Stato%20e%20dei%20docenti%20contro%20gli%20infortuni.md) | Regolamento sull’assicurazione del personale dello Stato e dei docenti contro gli infortuni |  | 1996-01-01 | 1996-01-01 |
