@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -14,4 +14,5 @@
 | [520.12](520.12%20Ordinanza%20concernente%20il%20preallarme%2C%20l%27allarme%20e%20la%20diffusione%E2%80%A6%20%28Ordinanza%20sull%27allarme%2C%20OAll%29.md) | Ordinanza del 5 dicembre 2003 concernente il preallarme, l'allarme e la diffusione di istruzioni di comportamento presso la popolazione (Ordinanza sull'allarme, OAll) | OAll | 2004-01-01 | 2004-01-01 ([RU 2003 5165](https://fedlex.data.admin.ch/eli/oc/2003/760)) |
 | [520.14](520.14%20Ordinanza%20sugli%20interventi%20di%20pubblica%20utilit%C3%A0%20della%20protezione%20civile%20%28OIPU%29.md) | Ordinanza del 5 dicembre 2003 sugli interventi di pubblica utilità della protezione civile (OIPU) | OIPU | 2004-01-01 | 2004-01-01 ([RU 2003 5175](https://fedlex.data.admin.ch/eli/oc/2003/761)) |
 | [520.15](520.15%20Ordinanza%20sull%E2%80%99apprezzamento%20medico%20delle%20persone%20soggette%20all%E2%80%99obbligo%20di%20prestare%20servizio%E2%80%A6%20%28OAMP%29.md) | Ordinanza sull’apprezzamento medico delle persone soggette all’obbligo di prestare servizio di protezione civile (OAMP) | OAMP | 2004-01-01 | 2004-01-01 ([RU 2003 5179](https://fedlex.data.admin.ch/eli/oc/2003/762)) |
+| [520.16](520.16%20Ordinanza%20concernente%20il%20coordinamento%20dei%20trasporti%20in%20caso%20di%20sinistro%20%28OCTS%29.md) | Ordinanza del 1° settembre 2004 concernente il coordinamento dei trasporti in caso di sinistro (OCTS) | OCTS | 2004-10-01 | 2004-10-01 ([RU 2004 4163](https://fedlex.data.admin.ch/eli/oc/2004/622)) |
 | [523.51](523.51%20Ordinanza%20dell%27Ufficio%20federale%20della%20protezione%20della%20popolazione%20sull%27istruzione%20del%20personale%E2%80%A6.md) | Ordinanza dell'Ufficio federale della protezione della popolazione del 12 dicembre 2002 sull'istruzione del personale insegnante |  | 2003-01-01 | 2004-01-01 ([RU 2003 5187](https://fedlex.data.admin.ch/eli/oc/2003/763)) |
