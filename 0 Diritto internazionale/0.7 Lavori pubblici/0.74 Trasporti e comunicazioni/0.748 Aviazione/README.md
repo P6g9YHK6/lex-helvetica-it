@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
+![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
 
 ## Atti
 
@@ -41,3 +41,4 @@
 | [0.748.131.934.92](0.748.131.934.92%20Convenzione%20franco-svizzera%20relativa%20alla%20costruzione%20e%20all%27esercizio%20dell%27aeroporto%E2%80%A6%20%281949%29.md) | Convenzione franco-svizzera del 4 luglio 1949 relativa alla costruzione e all'esercizio dell'aeroporto di Basilea-Mulhouse, a Blotzheim |  | 1950-11-25 | 1971-02-25 ([RU 1950 1311](https://fedlex.data.admin.ch/eli/oc/1950/1297_1333_1311)) |
 | [0.748.131.934.923](0.748.131.934.923%20Scambio%20di%20note%20concernente%20le%20tasse%20sulla%20cifra%20d%27affari%20nella%20costruzione%20ed%20attrezzatura%E2%80%A6%20%281965%29.md) | Scambio di note del 15 maggio 1965 concernente le tasse sulla cifra d'affari nella costruzione ed attrezzatura dell'aeroporto di Basilea-Mullhouse a Blotzheim |  | 1965-05-15 | 1965-05-15 ([RU 1965 780](https://fedlex.data.admin.ch/eli/oc/1965/779_784_780)) |
 | [0.748.213.11](0.748.213.11%20Accordo%20multilaterale%20concernente%20i%20certificati%20di%20navigabilit%C3%A0%20degli%20aeromobili%20importati%20%281960%29.md) | Accordo multilaterale del 22 aprile 1960 concernente i certificati di navigabilità degli aeromobili importati |  | 1961-10-20 | 1972-06-01 ([RU 1961 948](https://fedlex.data.admin.ch/eli/oc/1961/911_928_948)) |
+| [0.748.213.193.36](0.748.213.193.36%20Accordo%20con%20gli%20Stati%20Uniti%20d%27America%20concernente%20i%20certificati%20di%20navigabilit%C3%A0%20degli%20aeromobili%E2%80%A6%20%281961%29.md) | Accordo del 13 ottobre 1961 tra la Svizzera e gli Stati Uniti d'America concernente i certificati di navigabilità degli aeromobili importati |  | 1962-11-21 | 1977-01-07 ([RU 1962 1693](https://fedlex.data.admin.ch/eli/oc/1962/1613_1671_1693)) |
