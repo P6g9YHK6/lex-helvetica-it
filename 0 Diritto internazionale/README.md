@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 281](https://img.shields.io/badge/Atti-281-A3261F)
+![Atti: 282](https://img.shields.io/badge/Atti-282-A3261F)
 
 ## Settori
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | [0.1](0.1%20Diritto%20internazionale%20pubblico%20generale/) | Diritto internazionale pubblico generale | <details><summary>109 atti, mostra il contenuto</summary>📂 <a href="0.1%20Diritto%20internazionale%20pubblico%20generale/0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/">0.13</a> Confederazione, Cantoni e Stati finitimi (15)<br>📂 <a href="0.1%20Diritto%20internazionale%20pubblico%20generale/0.14%20Cittadinanza/">0.14</a> Cittadinanza. Domicilio e dimora (55)<br>📂 <a href="0.1%20Diritto%20internazionale%20pubblico%20generale/0.19%20Relazioni%20diplomatiche%20e%20consolari/">0.19</a> Relazioni diplomatiche e consolari. Missioni speciali. Organizzazioni internazionali. Componimento dei conflitti. Riconduzione di accordi (39)</details> |
 | [0.2](0.2%20Diritto%20privato/) | Diritto privato - Procedura civile - Esecuzione | <details><summary>20 atti, mostra il contenuto</summary>📂 <a href="0.2%20Diritto%20privato/0.21%20Diritto%20delle%20persone%2C%20di%20famiglia%20e%20successorio/">0.21</a> Diritto delle persone, di famiglia e successorio. Diritti reali (5)<br>📂 <a href="0.2%20Diritto%20privato/0.22%20Diritto%20delle%20obbligazioni/">0.22</a> Diritto delle obbligazioni (2)<br>📂 <a href="0.2%20Diritto%20privato/0.23%20Propriet%C3%A0%20intellettuale/">0.23</a> Proprietà intellettuale (3)<br>📂 <a href="0.2%20Diritto%20privato/0.27%20Procedura%20civile/">0.27</a> Procedura civile (10)</details> |
-| [0.3](0.3%20Diritto%20penale/) | Diritto penale - Assistenza giudiziaria | <details><summary>10 atti, mostra il contenuto</summary>📂 <a href="0.3%20Diritto%20penale/0.35%20Assistenza%20giudiziaria/">0.35</a> Assistenza giudiziaria. Estradizione (10)</details> |
+| [0.3](0.3%20Diritto%20penale/) | Diritto penale - Assistenza giudiziaria | <details><summary>11 atti, mostra il contenuto</summary>📂 <a href="0.3%20Diritto%20penale/0.35%20Assistenza%20giudiziaria/">0.35</a> Assistenza giudiziaria. Estradizione (11)</details> |
 | [0.4](0.4%20Scuola/) | Scuola - Scienza - Cultura | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="0.4%20Scuola/0.41%20Scuola/">0.41</a> Scuola (1)<br>📂 <a href="0.4%20Scuola/0.42%20Scienza%20e%20ricerca/">0.42</a> Scienza e ricerca (1)</details> |
 | [0.5](0.5%20Guerra%20e%20neutralit%C3%A0/) | Guerra e neutralità | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="0.5%20Guerra%20e%20neutralit%C3%A0/0.51%20Difesa%20militare/">0.51</a> Difesa militare (4)</details> |
 | [0.6](0.6%20Finanze/) | Finanze | <details><summary>15 atti, mostra il contenuto</summary>📂 <a href="0.6%20Finanze/0.63%20Dogane/">0.63</a> Dogane (12)<br>📂 <a href="0.6%20Finanze/0.64%20Imposte/">0.64</a> Imposte (1)<br>📂 <a href="0.6%20Finanze/0.67%20Doppia%20imposizione/">0.67</a> Doppia imposizione (2)</details> |
