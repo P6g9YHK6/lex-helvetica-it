@@ -2,7 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [172.222](172.222%20Casse%20d%27assicurazione/) | Casse d'assicurazione | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="172.222%20Casse%20d%27assicurazione/172.222.1%20Ordinanza%20concernente%20la%20Cassa%20pensioni%20della%20Confederazione%20%28Statuti%20della%20CPC%29.md">172.222.1</a> Ordinanza del 24 agosto 1994 concernente la Cassa pensioni della Confederazione (Statuti della CPC)</details> |
 
 ## Atti
 
