@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [0.193.412.63](0.193.412.63%20Trattato%20di%20conciliazione%2C%20di%20regolamento%20giudiziario%20e%20di%20arbitrato%20con%20la%20Colombia%20%281927%29.md) | Trattato di conciliazione, di regolamento giudiziario e di arbitrato del 20 agosto 1927 tra la Svizzera e la Colombia |  | 1930-12-29 | 1930-12-29 ([RU 47 2](https://fedlex.data.admin.ch/eli/oc/47/2_2_2)) |
 | [0.193.413.14](0.193.413.14%20Trattato%20di%20conciliazione%20con%20la%20Danimarca%20%281924%29.md) | Trattato di conciliazione del 6 giugno 1924 fra la Svizzera e la Danimarca |  | 1925-05-18 | 1925-05-18 ([RU 41 282](https://fedlex.data.admin.ch/eli/oc/41/300_304_282)) |
 | [0.193.413.32](0.193.413.32%20Trattato%20di%20conciliazione%20e%20di%20regolamento%20giudiziario%20con%20la%20Spagna%20%281926%29.md) | Trattato di conciliazione e di regolamento giudiziario del 20 aprile 1926 tra la Svizzera e la Spagna |  | 1927-01-29 | 1927-01-29 ([RU 43 60](https://fedlex.data.admin.ch/eli/oc/43/56_61_60)) |
+| [0.193.413.36](0.193.413.36%20Trattato%20d%27arbitrato%20e%20di%20conciliazione%20con%20gli%20Stati%20Uniti%20d%27America%20%281931%29.md) | Trattato d'arbitrato e di conciliazione del 16 febbraio 1931 tra la Svizzera e gli Stati Uniti d'America |  | 1932-05-23 | 1932-05-23 ([RU 48 316](https://fedlex.data.admin.ch/eli/oc/48/290_298_316)) |
 | [0.193.413.45](0.193.413.45%20Trattato%20di%20conciliazione%20e%20di%20regolamento%20giudiziario%20con%20la%20Finlandia%20%281927%29.md) | Trattato di conciliazione e di regolamento giudiziario del 16 novembre 1927 tra la Svizzera e la Finlandia |  | 1928-06-11 | 1928-06-11 ([RU 44 412](https://fedlex.data.admin.ch/eli/oc/44/398_418_412)) |
 | [0.193.413.72](0.193.413.72%20Trattato%20di%20conciliazione%20e%20di%20regolamento%20giudiziario%20con%20la%20Grecia%20%281925%29.md) | Trattato di conciliazione e di regolamento giudiziario del 21 settembre 1925 fra la Svizzera e la Grecia |  | 1929-02-28 | 1929-02-28 ([RU 45 58](https://fedlex.data.admin.ch/eli/oc/45/58_60_58)) |
 | [0.193.414.54](0.193.414.54%20Trattato%20di%20conciliazione%20e%20regolamento%20giudiziario%20con%20l%27Italia%20%281924%29.md) | Trattato di conciliazione e regolamento giudiziario del 20 settembre 1924 tra la Svizzera e l'Italia |  | 1925-01-29 | 1925-01-29 ([RU 41 181](https://fedlex.data.admin.ch/eli/oc/41/179_183_181)) |
