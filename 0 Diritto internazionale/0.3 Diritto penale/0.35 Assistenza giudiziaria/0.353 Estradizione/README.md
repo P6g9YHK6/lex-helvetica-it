@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 35](https://img.shields.io/badge/Atti-35-A3261F)
+![Atti: 36](https://img.shields.io/badge/Atti-36-A3261F)
 
 ## Settori
 
@@ -41,6 +41,7 @@
 | [0.353.962.3](0.353.962.3%20Scambio%20di%20note-28%20novembre%201955%20con%20il%20Pakistan%20concernente%20il%20mantenimento%20in%20vigore%E2%80%A6%20%281955%29.md) | Scambio di note dell'11 dicembre 1954/28 novembre 1955 tra la Svizzera e il Pakistan concernente il mantenimento in vigore del trattato anglo-svizzero d'estradizione del 26 novembre 1880 |  | 1955-11-28 | 1955-11-28 ([RU 1955 1176](https://fedlex.data.admin.ch/eli/oc/1955/1146_1168_1176)) |
 | [0.353.963.0](0.353.963.0%20Scambio%20di%20lettere%20e%2025%20febbraio%201977%20per%20l%27applicazione%2C%20con%20la%20Papuasia-Nuova%20Guinea%E2%80%A6%20%281977%29.md) | Scambio di lettere del 22 settembre 1976 e 25 febbraio 1977 per l'applicazione, tra la Svizzera e la Papuasia-Nuova Guinea, del trattato d'estradizione con la Gran Bretagna, del 26 novembre 1880, completato con le convenzioni addizionali del 29 giugno 1904 e del 19 dicembre 1934 |  | 1975-09-16 | 1975-09-16 ([RU 1977 749](https://fedlex.data.admin.ch/eli/oc/1977/749_749_749)) |
 | [0.353.963.2](0.353.963.2%20Trattato%20d%27estradizione%20con%20la%20Repubblica%20del%20Paraguay%20%281906%29.md) | Trattato d'estradizione del 30 giugno 1906 tra la Svizzera e la Repubblica del Paraguay |  | 1907-10-26 | 1907-10-26 ([RU 23 718](https://fedlex.data.admin.ch/eli/oc/23/751_676_718)) |
+| [0.353.964.5](0.353.964.5%20Trattato%20d%27estradizione%20con%20la%20Repubblica%20delle%20Filippine%20%281989%29.md) | Trattato d'estradizione del 19 ottobre 1989 tra la Confederazione Svizzera e la Repubblica delle Filippine |  | 1997-02-23 | 1997-02-23 ([RU 1997 1312](https://fedlex.data.admin.ch/eli/oc/1997/1312_1312_1312)) |
 | [0.353.966.7](0.353.966.7%20Scambio%20di%20note%20concernente%20l%27applicazione%2C%20con%20la%20Repubblica%20rwandese%2C%20del%20Trattato%20con%E2%80%A6%20%281971%29.md) | Scambio di note del 22 / 30 giugno 1971 concernente l'applicazione, fra la Svizzera e la Repubblica rwandese, del Trattato del 13 maggio 1874 tra la Svizzera e il Belgio per la reciproca estradizione dei delinquenti, modificato dalla Convenzione dell'11 settembre 1882 |  | 1971-06-30 | 1971-06-30 ([RU 1971 1818](https://fedlex.data.admin.ch/eli/oc/1971/1813_1818_1818)) |
 | [0.353.967.4](0.353.967.4%20Nota%20del%20Ministero%20degli%20affari%20esteri%20delle%20Isole%20Salomon%20concernente%20l%27applicazione%20alle%20Isole%E2%80%A6%20%281993%29.md) | Nota del Ministero degli affari esteri delle Isole Salomon del 6 dicembre 1993 concernente l'applicazione alle Isole Salomon del Trattato d'estradizione del 1880 tra la Svizzera e la Gran-Bretagna |  | 1993-12-06 | 1993-12-06 ([RU 1994 232](https://fedlex.data.admin.ch/eli/oc/1994/232_232_232)) |
 | [0.353.968.3](0.353.968.3%20Nota%20della%20Repubblica%20delle%20Seychelles%20concernente%20l%27applicazione%20alle%20Seychelles%20del%20Trattato%E2%80%A6%20%281993%29.md) | Nota della Repubblica delle Seychelles del 20 aprile 1993 concernente l'applicazione alle Seychelles del Trattato d'estradizione del 26 novembre 1880 tra la Svizzera e la Gran-Bretagna |  | 1993-04-20 | 1993-04-20 ([RU 1993 1884](https://fedlex.data.admin.ch/eli/oc/1993/1884_1884_1884)) |
