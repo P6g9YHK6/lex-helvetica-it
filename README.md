@@ -94,7 +94,7 @@ Gli atti pubblicati ma non ancora in vigore attendono come pull request in [lex-
 
 | Atti | Cronologia dal | Atti modificatori |
 |---|---|---|
-| 330+ | 1875 | 320+ |
+| 330+ | 1875 | 330+ |
 
 ## Licenza e responsabilità
 
@@ -115,4 +115,4 @@ Fa parte di [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), che cont
 | [7](7%20Lavori%20pubblici/) | Lavori pubblici - Energia - Trasporti e comunicazioni | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="7%20Lavori%20pubblici/72%20Lavori%20pubblici/">72</a> Lavori pubblici (3)<br>📂 <a href="7%20Lavori%20pubblici/74%20Trasporti/">74</a> Trasporti (2)</details> |
 | [8](8%20Sanit%C3%A0/) | Sanità - Lavoro - Sicurezza sociale | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="8%20Sanit%C3%A0/83%20Assicurazione%20sociale/">83</a> Assicurazione sociale (2)</details> |
 | [9](9%20Economia/) | Economia - Cooperazione tecnica | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="9%20Economia/97%20Cooperazione%20economica%20e%20tecnica%20internazionale/">97</a> Cooperazione economica e tecnica internazionale (1)</details> |
-| [Cantoni](Cantoni/) | Cantoni | <details><summary>28 atti, mostra il contenuto</summary>📂 <a href="Cantoni/Grigioni/">Grigioni</a> Grigioni (8)<br>📂 <a href="Cantoni/Ticino/">Ticino</a> Ticino (20)</details> |
+| [Cantoni](Cantoni/) | Cantoni | <details><summary>29 atti, mostra il contenuto</summary>📂 <a href="Cantoni/Grigioni/">Grigioni</a> Grigioni (9)<br>📂 <a href="Cantoni/Ticino/">Ticino</a> Ticino (20)</details> |
