@@ -2,7 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [432.2](432.2%20Biblioteche/) | Biblioteche | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="432.2%20Biblioteche/432.211%20Ordinanza%20sulla%20Biblioteca%20nazionale%20svizzera%20%28Ordinanza%20sulla%20Biblioteca%20nazionale%2C%20OBNS%29.md">432.211</a> Ordinanza del 14 gennaio 1998 sulla Biblioteca nazionale svizzera (Ordinanza sulla Biblioteca nazionale, OBNS)</details> |
 
 ## Atti
 
