@@ -94,7 +94,7 @@ Gli atti pubblicati ma non ancora in vigore attendono come pull request in [lex-
 
 | Atti | Cronologia dal | Atti modificatori |
 |---|---|---|
-| 7 | 1875 | 7 |
+| 8 | 1875 | 8 |
 
 ## Licenza e responsabilità
 
@@ -106,5 +106,5 @@ Fa parte di [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), che cont
 
 | RS | Settore | Atti |
 |---|---|---|
-| [0](0%20Diritto%20internazionale/) | Diritto internazionale | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="0%20Diritto%20internazionale/0.1%20Diritto%20internazionale%20pubblico%20generale/">0.1</a> Diritto internazionale pubblico generale (3)<br>📂 <a href="0%20Diritto%20internazionale/0.6%20Finanze/">0.6</a> Finanze (1)<br>📂 <a href="0%20Diritto%20internazionale/0.8%20Sanit%C3%A0/">0.8</a> Sanità - Lavoro - Sicurezza sociale (1)</details> |
+| [0](0%20Diritto%20internazionale/) | Diritto internazionale | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="0%20Diritto%20internazionale/0.1%20Diritto%20internazionale%20pubblico%20generale/">0.1</a> Diritto internazionale pubblico generale (4)<br>📂 <a href="0%20Diritto%20internazionale/0.6%20Finanze/">0.6</a> Finanze (1)<br>📂 <a href="0%20Diritto%20internazionale/0.8%20Sanit%C3%A0/">0.8</a> Sanità - Lavoro - Sicurezza sociale (1)</details> |
 | [1](1%20Stato/) | Stato - Popolo - Autorità | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="1%20Stato/11%20Stemma/">11</a> Stemma. Sede della Confederazione. Festa nazionale (2)</details> |
