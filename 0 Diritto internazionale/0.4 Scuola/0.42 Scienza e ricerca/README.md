@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
+| [0.423](0.423%20Cooperazione%20scientifica%20europea/) | Cooperazione scientifica europea | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.423%20Cooperazione%20scientifica%20europea/0.423.11%20Accordo%20d%27esecuzione%20concernente%20lo%20scambio%20d%27informazioni%20tecniche%20sulla%20ricerca%20e%20lo%20sviluppo%E2%80%A6%20%281976%29.md">0.423.11</a> Accordo d&#x27;esecuzione del 20 maggio 1976 concernente lo scambio d&#x27;informazioni tecniche sulla ricerca e lo sviluppo in tema di sicurezza dei reattori</details> |
 | [0.424](0.424%20Ricerche%20nucleari/) | Ricerche nucleari | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.424%20Ricerche%20nucleari/0.424.091.1%20Protocollo%20finanziario%20Allegato%20alla%20Convenzione%20per%20l%27istituzione%20di%20un%27Organizzazione%20europea%E2%80%A6%20%281953%29.md">0.424.091.1</a> Protocollo finanziario del 1&lt;sup&gt;o&lt;/sup&gt; luglio 1953 Allegato alla Convenzione per l&#x27;istituzione di un&#x27;Organizzazione europea per le Ricerche nucleari</details> |
