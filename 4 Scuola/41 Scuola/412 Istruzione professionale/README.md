@@ -2,11 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [412.10](412.10%20Legge%20federale%20sulla%20formazione%20professionale%20%28LFPr%29.md) | Legge federale del 19 aprile 1978 sulla formazione professionale (LFPr) | LFPr | 1980-01-01 | 1999-01-01 ([RU 1999 2374](https://fedlex.data.admin.ch/eli/oc/1999/363)) |
+| [412.101](412.101%20Ordinanza%20sulla%20formazione%20professionale%20%28OFP%2C%20OFPr%29.md) | Ordinanza del 7 novembre 1979 sulla formazione professionale (OFP) | OFPr | 1980-01-01 | 2001-04-01 ([RU 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale.md) | Ordinanza del 30 novembre 1998 sulla maturità professionale |  | 1999-01-01 | 1999-01-01 ([RU 1999 1367](https://fedlex.data.admin.ch/eli/oc/1999/194)) |
+| [412.104.7](412.104.7%20Ordinanza%20concernente%20l%27Istituto%20pedagogico%20svizzero%20di%20formazione%20professionale.md) | Ordinanza del 7 settembre 1983 concernente l'Istituto pedagogico svizzero di formazione professionale |  | 1983-10-01 | 2001-04-01 ([RU 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
