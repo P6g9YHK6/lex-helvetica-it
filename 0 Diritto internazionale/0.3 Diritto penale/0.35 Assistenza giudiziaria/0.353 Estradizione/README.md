@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 39](https://img.shields.io/badge/Atti-39-A3261F)
+![Atti: 40](https://img.shields.io/badge/Atti-40-A3261F)
 
 ## Settori
 
@@ -28,6 +28,7 @@
 | [0.353.932.7](0.353.932.7%20Accordo%20provvisorio%20con%20la%20Repubblica%20dell%27Equatore%20su%20l%27estradizione%20dei%20delinquenti%E2%80%A6%20%281888%29.md) | Accordo provvisorio del 22 giugno 1888 tra la Svizzera e la Repubblica dell'Equatore su l'estradizione dei delinquenti e l'esecuzione delle commissioni rogatorie |  | 1889-10-21 | 1889-10-21 ([RU 11 219](https://fedlex.data.admin.ch/eli/oc/11/219_201_219)) |
 | [0.353.933.6](0.353.933.6%20Trattato%20d%27estradizione%20con%20gli%20Stati%20Uniti%20d%27America%20%281990%29.md) | Trattato d'estradizione del 14 novembre 1990 fra la Confederazione Svizzera e gli Stati Uniti d'America |  | 1997-09-10 | 1997-09-10 ([RU 1997 2763](https://fedlex.data.admin.ch/eli/oc/1997/2763_2763_2763)) |
 | [0.353.934.3](0.353.934.3%20Scambio%20di%20lettere-31%20gennaio%201974%20concernente%20l%27applicazione%20con%20le%20Figi%20del%20trattato%E2%80%A6%20%281974%29.md) | Scambio di lettere del 14 luglio 1972/31 gennaio 1974 concernente l'applicazione tra la Svizzera e le Figi del trattato anglo-svizzero d'estradizione del 26 novembre 1880 |  | 1970-10-10 | 1970-10-10 ([RU 1974 604](https://fedlex.data.admin.ch/eli/oc/1974/603_604_604)) |
+| [0.353.936.7](0.353.936.7%20Trattato%20d%27estradizione%20con%20la%20Gran%20Bretagna%20%281880%29.md) | Trattato d'estradizione del 26 novembre 1880 tra la Svizzera e la Gran Bretagna |  | 1881-05-30 | 2003-05-13 ([RU 2011 3679](https://fedlex.data.admin.ch/eli/oc/2011/516)) |
 | [0.353.936.71](0.353.936.71%20Convenzione%20addizionale%20al%20trattato%20d%27estradizione%20con%20la%20Gran%20Bretagna%20%281934%29.md) | Convenzione addizionale del 19 dicembre 1934 al trattato d'estradizione fra la Svizzera e la Gran Bretagna |  | 1935-09-07 | 2003-05-13 ([RU 2011 3679](https://fedlex.data.admin.ch/eli/oc/2011/516)) |
 | [0.353.936.72](0.353.936.72%20Scambio%20di%20note%20concernente%20l%27applicazione%20del%20Trattato%20d%27estradizione%20anglo-svizzero%20ai%E2%80%A6%20%281909%29.md) | Scambio di note del 17/23 agosto 1909 concernente l'applicazione del Trattato d'estradizione anglo-svizzero ai Protettorati britannici in Africa |  | 1909-08-23 | 1909-08-23 ([RU 12 127](https://fedlex.data.admin.ch/eli/oc/12/126_137_127)) |
 | [0.353.936.74](0.353.936.74%20Scambio%20di%20note-19%20settembre%201929%20concernente%20l%27applicazione%20del%20Trattato%20d%27estradizione%E2%80%A6%20%281929%29.md) | Scambio di note del 30 novembre 1927/19 settembre 1929 concernente l'applicazione del Trattato d'estradizione anglo-svizzero ai mandati britannici |  | 1929-09-19 | 1929-09-19 ([RU 45 607](https://fedlex.data.admin.ch/eli/oc/45/619_645_607)) |
