@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 84](https://img.shields.io/badge/Atti-84-A3261F)
+![Atti: 85](https://img.shields.io/badge/Atti-85-A3261F)
 
 ## Atti
 
@@ -50,6 +50,7 @@
 | [0.748.127.195.19](0.748.127.195.19%20Accordo%20con%20Macao%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 5 settembre 1995 tra la Confederazione Svizzera e Macao concernente il traffico aereo di linea (con all.) |  | 1997-04-21 | 1997-04-21 ([RU 2005 2631](https://fedlex.data.admin.ch/eli/oc/2005/457)) |
 | [0.748.127.195.27](0.748.127.195.27%20Accordo%20concernente%20i%20trasporti%20aerei%20con%20la%20Malesia%20%281968%29.md) | Accordo del 6 settembre 1968 concernente i trasporti aerei fra la Svizzera e la Malesia |  | 1970-03-04 | 1997-03-15 ([RU 1970 536](https://fedlex.data.admin.ch/eli/oc/1970/536_536_536)) |
 | [0.748.127.195.41](0.748.127.195.41%20Accordo%20con%20la%20Repubblica%20del%20Mali%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20All.%29.md) | Accordo del 27 giugno 1981 tra la Confederazione Svizzera e la Repubblica del Mali concernente il traffico aereo di linea (con All.) |  | 1989-10-04 | 1989-10-04 ([RU 1987 1626](https://fedlex.data.admin.ch/eli/oc/1987/1626_1626_1626)) |
+| [0.748.127.195.45](0.748.127.195.45%20Accordo%20con%20la%20Repubblica%20di%20Malta%20concernente%20i%20trasporti%20aerei%20regolari%20%281977%29.md) | Accordo del 4 ottobre 1977 tra la Confederazione Svizzera e la Repubblica di Malta concernente i trasporti aerei regolari (con Allegato) |  | 1978-12-28 | 1997-05-08 ([RU 1978 2034](https://fedlex.data.admin.ch/eli/oc/1978/2034_2034_2034)) |
 | [0.748.127.195.492](0.748.127.195.492%20Accordo%20con%20il%20Marocco%20concernente%20i%20trasporti%20aerei%20non%20regolari%20%281962%29.md) | Accordo del 5 luglio 1962 tra la Svizzera e il Marocco concernente i trasporti aerei non regolari |  | 1964-03-19 | 1964-03-19 ([RU 1963 427](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.195.58](0.748.127.195.58%20Accordo%20con%20la%20Repubblica%20Islamica%20di%20Mauritania%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20All.%29.md) | Accordo del 13 marzo 1979 tra la Confederazione Svizzera e la Repubblica Islamica di Mauritania concernente il traffico aereo di linea (con All.) |  | 1980-04-10 | 1980-04-10 ([RU 1980 613](https://fedlex.data.admin.ch/eli/oc/1980/613_613_613)) |
 | [0.748.127.195.94](0.748.127.195.94%20Accordo%20con%20la%20Repubblica%20federale%20di%20Nigeria%20concernente%20i%20servizi%20aerei%20%28con%20All.%29.md) | Accordo del 12 settembre 1980 tra la Confederazione Svizzera e la Repubblica federale di Nigeria concernente i servizi aerei (con All.) |  | 1981-11-19 | 1981-11-19 ([RU 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
