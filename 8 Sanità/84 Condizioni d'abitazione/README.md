@@ -1,0 +1,11 @@
+# 📂 RS 84: Condizioni d'abitazione
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [843](843%20Legge%20federale%20che%20promuove%20la%20costruzione%20d%27abitazioni%20e%20l%27accesso%20alla%20loro%20propriet%C3%A0%20%28LCAP%29.md) | Legge federale del 4 ottobre 1974 che promuove la costruzione d'abitazioni e l'accesso alla loro proprietà (LCAP) | LCAP | 1975-01-01 | 2000-03-15 ([RU 2000 618](https://fedlex.data.admin.ch/eli/oc/2000/106)) |
