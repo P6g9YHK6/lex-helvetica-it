@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [512.271](512.271%20Ordinanza%20sul%20servizio%20di%20volo%20militare%20%28OSVM%29.md) | Ordinanza del 19 novembre 2003 sul servizio di volo militare (OSVM) | OSVM | 2004-01-01 | 2005-01-01 ([RU 2004 5043](https://fedlex.data.admin.ch/eli/oc/2004/773)) |
 | [512.271.1](512.271.1%20Ordinanza%20del%20DDPS%20concernente%20i%20membri%20del%20servizio%20di%20volo%20militare%20%28OMSVM%29.md) | Ordinanza del DDPS del 4 dicembre 2003 concernente i membri del servizio di volo militare (OMSVM) | OMSVM | 2004-01-01 | 2005-01-01 ([RU 2004 5045](https://fedlex.data.admin.ch/eli/oc/2004/774)) |
 | [512.271.5](512.271.5%20Ordinanza%20del%20DDPS%20concernente%20l%27Istituto%20di%20medicina%20aeronautica%20%28OIMA%29.md) | Ordinanza del DDPS del 15 novembre 2001 concernente l'Istituto di medicina aeronautica (OIMA) | OIMA | 2002-01-01 | 2002-01-01 ([RU 2001 2748](https://fedlex.data.admin.ch/eli/oc/2001/418)) |
+| [512.272](512.272%20Ordinanza%20sulla%20Commissione%20di%20vigilanza%20per%20l%27istruzione%20aeronautica%20dei%20candidati%20all%27attivit%C3%A0%E2%80%A6.md) | Ordinanza del 26 gennaio 2005 sulla Commissione di vigilanza per l'istruzione aeronautica dei candidati all'attività di pilota militare, pilota di professione, istruttore di volo ed esploratore paracadutista |  | 2005-02-15 | 2005-02-15 ([RU 2005 723](https://fedlex.data.admin.ch/eli/oc/2005/87)) |
