@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [0.814.283](0.814.283%20Convenzione%20sulla%20protezione%20delle%20acque%20del%20lago%20di%20Costanza%20dall%27inquinamento%20%281960%29.md) | Convenzione del 27 ottobre 1960 sulla protezione delle acque del lago di Costanza dall'inquinamento |  | 1961-11-10 | 1961-11-10 ([RU 1961 943](https://fedlex.data.admin.ch/eli/oc/1961/905_923_943)) |
 | [0.814.284.6](0.814.284.6%20Accordo%20concernente%20la%20protezione%20del%20Reno%20dall%27inquinamento%20dovuto%20ai%20cloruri%20%28con%20All.%29.md) | Accordo del 3 dicembre 1976 concernente la protezione del Reno dall'inquinamento dovuto ai cloruri (con All.) |  | 1985-07-05 | 1985-07-05 ([RU 1979 91](https://fedlex.data.admin.ch/eli/oc/1979/91_91_91)) |
 | [0.814.284.61](0.814.284.61%20Scambio%20di%20lettere%20con%20la%20Francia%20modificante%20l%27Accordo%20per%20la%20protezione%20del%20Reno%E2%80%A6%20%281983%29.md) | Scambio di lettere del 29 aprile/13 maggio 1983 tra la Svizzera e la Francia modificante l'Accordo per la protezione del Reno dall'inquinamento dovuto ai cloruri |  | 1985-07-05 | 1985-07-05 ([RU 1985 1056](https://fedlex.data.admin.ch/eli/oc/1985/1056_1056_1056)) |
+| [0.814.284.62](0.814.284.62%20Protocollo%20aggiuntivo%20all%27Accordo%20concernente%20la%20protezione%20dei%20Reno%20dall%27inquinamento%E2%80%A6%20%28con%20all.%29.md) | Protocollo aggiuntivo del 25 settembre 1991 all'Accordo del 3 dicembre 1976 concernente la protezione dei Reno dall'inquinamento dovuto ai cloruri (con all.) |  | 1994-11-01 | 1994-11-01 ([RU 1994 2276](https://fedlex.data.admin.ch/eli/oc/1994/2276_2276_2276)) |
 | [0.814.285](0.814.285%20Convenzione%20con%20l%27Italia%20concernente%20la%20protezione%20delle%20acque%20italo-svizzere%20dall%27inquinamento%20%281972%29.md) | Convenzione del 20 aprile 1972 tra la Svizzera e l'Italia concernente la protezione delle acque italo-svizzere dall'inquinamento |  | 1973-08-07 | 1973-08-07 ([RU 1973 1399](https://fedlex.data.admin.ch/eli/oc/1973/1399_1399_1399)) |
 | [0.814.285.1](0.814.285.1%20Accordo%20con%20il%20Governo%20italiano%20per%20iniziative%20comuni%20a%20difesa%20dall%27inquinamento%20delle%20acque%20%281985%29.md) | Accordo del 13 novembre 1985 tra il Consiglio federale svizzero e il Governo italiano per iniziative comuni a difesa dall'inquinamento delle acque |  | 1990-12-26 | 1990-12-26 ([RU 1991 237](https://fedlex.data.admin.ch/eli/oc/1991/237_237_237)) |
 | [0.814.287](0.814.287%20Convenzione%20sulla%20prevenzione%20dell%27inquinamento%20marino%20causato%20dallo%20scarico%20di%20rifiuti%20ed%20altre%E2%80%A6%20%281972%29.md) | Convenzione del 29 dicembre 1972 sulla prevenzione dell'inquinamento marino causato dallo scarico di rifiuti ed altre materie (con Allegati e Memorandum) |  | 1979-08-30 | 1994-02-20 ([RU 2005 73](https://fedlex.data.admin.ch/eli/oc/2005/14)) |
