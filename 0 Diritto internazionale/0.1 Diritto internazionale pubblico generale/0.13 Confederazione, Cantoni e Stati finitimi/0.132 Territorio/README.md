@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -17,6 +17,7 @@
 | [0.132.136.52](0.132.136.52%20Convenzione%20con%20il%20Reich%20germanico%20concernente%20lo%20spostamento%20del%20confine%20tra%20il%20Cantone%E2%80%A6%20%281938%29.md) | Convenzione del 21 settembre 1938 tra la Svizzera e il Reich germanico concernente lo spostamento del confine tra il Cantone di Turgovia e il circondario della città di Costanza |  | 1939-06-13 | 1939-06-13 ([RU 55 424](https://fedlex.data.admin.ch/eli/oc/55/462_470_424)) |
 | [0.132.349.11](0.132.349.11%20Convenzione%20con%20la%20Francia%20per%20la%20determinazione%20dei%20confini%20tra%20il%20Mont%20Dolent%20e%20il%20lago%E2%80%A6%20%28con%20All.%29.md) | Convenzione del 10 giugno 1891 fra la Svizzera e la Francia per la determinazione dei confini tra il Mont Dolent e il lago di Ginevra (con All.) |  | 1902-11-22 | 1902-11-22 ([RU 19 423](https://fedlex.data.admin.ch/eli/oc/19/439_411_423)) |
 | [0.132.349.14](0.132.349.14%20Convenzione%20con%20la%20Francia%20concernente%20la%20determinazione%20del%20confine%20nel%20Lago%20Lemano%20%281953%29.md) | Convenzione del 25 febbraio 1953 tra la Svizzera e la Francia concernente la determinazione del confine nel Lago Lemano |  | 1957-09-10 | 1957-09-10 ([RU 1957 889](https://fedlex.data.admin.ch/eli/oc/1957/855_865_889)) |
+| [0.132.349.17](0.132.349.17%20Convenzione%20con%20la%20Francia%20concernente%20una%20rettificazione%20del%20confine%20sulla%20Hermance%20%281959%29.md) | Convenzione del 3 dicembre 1959 tra la Svizzera e la Francia concernente una rettificazione del confine sulla Hermance |  | 1960-12-01 | 1960-12-01 ([RU 1960 1547](https://fedlex.data.admin.ch/eli/oc/1960/1490_1546_1547)) |
 | [0.132.349.34](0.132.349.34%20Convenzione%20con%20la%20Francia%20concernente%20varie%20modificazioni%20del%20confine%20%281953%29.md) | Convenzione del 25 febbraio 1953 tra la Svizzera e la Francia concernente varie modificazioni del confine |  | 1957-09-10 | 1957-09-10 ([RU 1957 889](https://fedlex.data.admin.ch/eli/oc/1957/855_865_889)) |
 | [0.132.454.1](0.132.454.1%20Scambio%20di%20note%20e%205%20agosto%201937%20concernente%20la%20determinazione%20del%20confine%20italo-svizzero%E2%80%A6%20%281936%29.md) | Scambio di note del 10 dicembre 1936 e 5 agosto 1937 concernente la determinazione del confine italo-svizzero tra il Piz Lad e il Run Do o Cima Garibaldi |  | 1942-09-23 | 1942-09-23 ([RU 1969 1323](https://fedlex.data.admin.ch/eli/oc/1969/1308_1320_1323)) |
 | [0.132.454.2](0.132.454.2%20Convenzione%20con%20il%20Regno%20d%27Italia%20per%20la%20determinazione%20del%20confine%20italo-svizzero%20nel%20tratto%E2%80%A6%20%281941%29.md) | Convenzione del 24 luglio 1941 tra la Confederazione Svizzera e il Regno d'Italia per la determinazione del confine italo-svizzero nel tratto compreso fra Cima Garibaldi o Run Do ed il M. Dolent |  | 1942-09-23 | 1942-09-23 ([RU 58 1041](https://fedlex.data.admin.ch/eli/oc/58/995_997_1041)) |
