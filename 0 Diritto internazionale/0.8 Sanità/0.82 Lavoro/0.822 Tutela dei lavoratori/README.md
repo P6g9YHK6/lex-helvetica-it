@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -24,6 +24,7 @@
 | [0.822.724.1](0.822.724.1%20Convenzione%20n.%20141%20concernente%20le%20organizzazioni%20dei%20lavoratori%20agricoli%20e%20la%20loro%20funzione%E2%80%A6%20%281975%29.md) | Convenzione n. 141 del 23 giugno 1975 concernente le organizzazioni dei lavoratori agricoli e la loro funzione nello sviluppo economico e sociale |  | 1978-05-23 | 2004-11-30 ([RU 2005 1769](https://fedlex.data.admin.ch/eli/oc/2005/288)) |
 | [0.822.724.2](0.822.724.2%20Convenzione%20n.%20142%20concernente%20la%20funzione%20dell%27orientamento%20e%20della%20formazione%20professionali%E2%80%A6%20%281975%29.md) | Convenzione n. 142 del 23 giugno 1975 concernente la funzione dell'orientamento e della formazione professionali nella valorizzazione delle risorse umane |  | 1978-05-23 | 2004-12-09 ([RU 2005 1771](https://fedlex.data.admin.ch/eli/oc/2005/289)) |
 | [0.822.724.4](0.822.724.4%20Convenzione%20n.%20144%20concernente%20le%20consultazioni%20tripartite%20destinate%20a%20promuovere%20l%27attuazione%E2%80%A6%20%281976%29.md) | Convenzione n. 144 del 21 giugno 1976 concernente le consultazioni tripartite destinate a promuovere l'attuazione di norme internazionali del lavoro |  | 2001-06-28 | 2001-06-28 ([RU 2003 1620](https://fedlex.data.admin.ch/eli/oc/2003/253)) |
+| [0.822.725.1](0.822.725.1%20Convenzione%20n.%20151%20concernente%20la%20protezione%20del%20diritto%20d%27associazione%20e%20le%20procedure%E2%80%A6%20%281978%29.md) | Convenzione n. 151 del 27 giugno 1978 concernente la protezione del diritto d'associazione e le procedure di determinazione delle condizioni d'impiego nella funzione pubblica |  | 1982-03-03 | 2004-12-30 ([RU 2005 1775](https://fedlex.data.admin.ch/eli/oc/2005/291)) |
 | [0.822.725.22](0.822.725.22%20Accordo%20europeo%20modificato%20relativo%20alle%20prestazioni%20lavorative%20degli%20equipaggi%20dei%20veicoli%E2%80%A6%20%28AETR%29.md) | Accordo europeo del 1° luglio 1970 modificato relativo alle prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti internazionali su strada (AETR) (con allegato) | AETR | 2000-10-04 | 2000-10-04 ([RU 2003 1765](https://fedlex.data.admin.ch/eli/oc/2003/268)) |
 | [0.822.725.9](0.822.725.9%20Convenzione%20n.%20159%20concernente%20la%20riabilitazione%20professionale%20e%20l%27impiego%20delle%20persone%E2%80%A6%20%281983%29.md) | Convenzione n. 159 del 20 giugno 1983 concernente la riabilitazione professionale e l'impiego delle persone andicappate |  | 1986-06-20 | 2002-04-09 ([RU 2002 2757](https://fedlex.data.admin.ch/eli/oc/2002/404)) |
 | [0.822.726.2](0.822.726.2%20Convenzione%20n.%20162%20relativa%20alla%20sicurezza%20nell%27utilizzazione%20dell%27amianto%20%281986%29.md) | Convenzione n. 162 del 24 giugno 1986 relativa alla sicurezza nell'utilizzazione dell'amianto |  | 1993-06-16 | 2004-11-12 ([RU 2005 1779](https://fedlex.data.admin.ch/eli/oc/2005/293)) |
