@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [1](1%20Norme%20fondamentali%2C%20cittadinanza%2C%20organizzazione/) | Norme fondamentali, cittadinanza, organizzazione | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="1%20Norme%20fondamentali%2C%20cittadinanza%2C%20organizzazione/17%20Organizzazione%20del%20Cantone/">17</a> Organizzazione del Cantone (1)</details> |
+| [1](1%20Norme%20fondamentali%2C%20cittadinanza%2C%20organizzazione/) | Norme fondamentali, cittadinanza, organizzazione | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="1%20Norme%20fondamentali%2C%20cittadinanza%2C%20organizzazione/17%20Organizzazione%20del%20Cantone/">17</a> Organizzazione del Cantone (3)</details> |
 | [2](2%20Diritto%20civile%2C%20esecuzione/) | Diritto civile, esecuzione | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="2%20Diritto%20civile%2C%20esecuzione/21%20Diritto%20civile/">21</a> Diritto civile (1)</details> |
 | [3](3%20Rimedi%20giuridici/) | Rimedi giuridici | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="3%20Rimedi%20giuridici/32%20Giustizia%20civile/">32</a> Giustizia civile (1)</details> |
 | [4](4%20Chiesa%2C%20educazione%2C%20formazione%20professionale%2C%20cultura%E2%80%A6/) | Chiesa, educazione, formazione professionale, cultura, protezione della natura | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="4%20Chiesa%2C%20educazione%2C%20formazione%20professionale%2C%20cultura%E2%80%A6/41%20Chiesa/">41</a> Chiesa (1)<br>📂 <a href="4%20Chiesa%2C%20educazione%2C%20formazione%20professionale%2C%20cultura%E2%80%A6/42%20Educazione/">42</a> Educazione (1)</details> |
