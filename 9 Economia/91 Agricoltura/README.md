@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [916](916%20Produzione%20agricola/) | Produzione agricola | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="916%20Produzione%20agricola/916.0%20Disposizioni%20generali/">916.0</a> Disposizioni generali (1)<br>📂 <a href="916%20Produzione%20agricola/916.1%20Produzione%20vegetale/">916.1</a> Produzione vegetale (2)<br>📂 <a href="916%20Produzione%20agricola/916.4%20Lotta%20contro%20le%20epizoozie/">916.4</a> Lotta contro le epizoozie (1)</details> |
+| [916](916%20Produzione%20agricola/) | Produzione agricola | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="916%20Produzione%20agricola/916.0%20Disposizioni%20generali/">916.0</a> Disposizioni generali (1)<br>📂 <a href="916%20Produzione%20agricola/916.1%20Produzione%20vegetale/">916.1</a> Produzione vegetale (2)<br>📂 <a href="916%20Produzione%20agricola/916.3%20Produzione%20animale/">916.3</a> Produzione animale (1)<br>📂 <a href="916%20Produzione%20agricola/916.4%20Lotta%20contro%20le%20epizoozie/">916.4</a> Lotta contro le epizoozie (1)</details> |
 | [919](919%20Esecuzione%20della%20legge%20sull%27agricoltura/) | Esecuzione della legge sull'agricoltura | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="919%20Esecuzione%20della%20legge%20sull%27agricoltura/919.118%20Ordinanza%20concernente%20l%27analisi%20della%20sostenibilit%C3%A0%20in%20agricoltura.md">919.118</a> Ordinanza del 7 dicembre 1998 concernente l&#x27;analisi della sostenibilità in agricoltura</details> |
