@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Settori
 
@@ -11,4 +11,4 @@
 | [52](52%20Protezione%20civile/) | Protezione civile | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="52%20Protezione%20civile/520.250%20Decreto%20esecutivo%20concernente%20il%20servizio%20sanitario%20coordinato.md">520.250</a> Decreto esecutivo concernente il servizio sanitario coordinato</details> |
 | [55](55%20Ordine%20pubblico/) | Ordine pubblico | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="55%20Ordine%20pubblico/550.410%20Regolamento%20della%20legge%20sulle%20prestazioni%20private%20di%20sicurezza%20e%20investigazione%20%28RLPPS%29.md">550.410</a> Regolamento della legge sulle prestazioni private di sicurezza e investigazione<br>📄 <a href="55%20Ordine%20pubblico/550.500%20Legge%20sull%E2%80%99esercizio%20della%20prostituzione%20%28LProst%29.md">550.500</a> Legge sull’esercizio della prostituzione</details> |
 | [56](56%20Polizia/) | Polizia | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="56%20Polizia/561%20Organizzazione%20e%20compiti/">561</a> Organizzazione e compiti (3)</details> |
-| [57](57%20Armi%2C%20esplosivi%2C%20piazze%20di%20tiro/) | Armi, esplosivi, piazze di tiro | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="57%20Armi%2C%20esplosivi%2C%20piazze%20di%20tiro/571%20Armi/">571</a> Armi (2)<br>📂 <a href="57%20Armi%2C%20esplosivi%2C%20piazze%20di%20tiro/573%20Piazze%20di%20tiro/">573</a> Piazze di tiro (1)</details> |
+| [57](57%20Armi%2C%20esplosivi%2C%20piazze%20di%20tiro/) | Armi, esplosivi, piazze di tiro | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="57%20Armi%2C%20esplosivi%2C%20piazze%20di%20tiro/571%20Armi/">571</a> Armi (2)<br>📂 <a href="57%20Armi%2C%20esplosivi%2C%20piazze%20di%20tiro/572%20Esplosivi/">572</a> Esplosivi (1)<br>📂 <a href="57%20Armi%2C%20esplosivi%2C%20piazze%20di%20tiro/573%20Piazze%20di%20tiro/">573</a> Piazze di tiro (1)</details> |
