@@ -1,26 +1,27 @@
 ---
 sr: "122"
-title: "Ordinanza concernente le misure contro il gruppo «Al-Qaïda» e organizzazioni associate"
+title: "Ordinanza del 7 novembre 2001 che vieta il gruppo «Al-Qaïda» e le organizzazioni associate"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20011108/it"
-version_date: "2001-11-08"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20020502/it"
+version_date: "2002-05-02"
 type: "Ordinanza del Consiglio federale"
 adopted: "2001-11-07"
 in_force_since: "2001-11-08"
 source_format: "pdf-a"
 ---
 
-# Ordinanza concernente le misure contro il gruppo «Al-Qaïda» e organizzazioni associate
+# Ordinanza che vieta il gruppo «Al-Qaïda» e le organizzazioni associate[^preamble-1]
 
-del 7 novembre 2001  (Stato 18  dicembre 2001)
+del 7 novembre 2001 (Stato 9  luglio 2002)
 
 Il Consiglio federale svizzero,
 
-in base agli articoli 184 capoverso 3 e 185 capoverso 3 della Costituzione federale[^preamble-1],
+in base agli articoli 184 capoverso 3 e 185 capoverso 3 della Costituzione federale[^preamble-2],
 
 ordina:
 
-[^preamble-1]: RS 101
+[^preamble-1]: Nuovo testo giusta il n. II dell'O del 1° mag. 2002 (RU 2002 1646).
+[^preamble-2]: RS 101
 
 ## Art. 1 Divieto del gruppo <a id="art-1"></a>
 
