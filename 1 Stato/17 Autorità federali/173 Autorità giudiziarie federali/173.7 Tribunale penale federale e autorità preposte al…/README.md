@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -12,4 +12,5 @@
 | [173.710](173.710%20Regolamento%20del%20Tribunale%20penale%20federale.md) | Regolamento dell' 11 febbraio 2004 del Tribunale penale federale |  | 2004-04-01 | 2004-04-01 ([RU 2004 1575](https://fedlex.data.admin.ch/eli/oc/2004/187)) |
 | [173.711.2](173.711.2%20Ordinanza%20dell%E2%80%99Assemblea%20federale%20concernente%20i%20rapporti%20di%20lavoro%E2%80%A6%20%28Ordinanza%20sui%20giudici%29.md) | Ordinanza dell’Assemblea federale concernente i rapporti di lavoro e la retribuzione dei giudici del Tribunale penale federale (Ordinanza sui giudici) |  | 2003-08-01 | 2003-08-01 ([RU 2003 2159](https://fedlex.data.admin.ch/eli/oc/2003/315)) |
 | [173.711.31](173.711.31%20Regolamento%20sulle%20spese%20ripetibili%20nelle%20procedure%20davanti%20al%20Tribunale%20penale%20federale.md) | Regolamento dell' 11 febbraio 2004 sulle spese ripetibili nelle procedure davanti al Tribunale penale federale |  | 2004-04-01 | 2004-04-01 ([RU 2004 1581](https://fedlex.data.admin.ch/eli/oc/2004/188)) |
+| [173.711.32](173.711.32%20Regolamento%20sulle%20tasse%20di%20giustizia%20del%20Tribunale%20penale%20federale.md) | Regolamento dell' 11 febbraio 2004 sulle tasse di giustizia del Tribunale penale federale |  | 2004-04-01 | 2004-04-01 ([RU 2004 1585](https://fedlex.data.admin.ch/eli/oc/2004/189)) |
 | [173.72](173.72%20Legge%20federale%20sulle%20sedi%20del%20Tribunale%20penale%20federale%20e%20del%20Tribunale%20amministrativo%20federale.md) | Legge federale del 21 giugno 2002 sulle sedi del Tribunale penale federale e del Tribunale amministrativo federale |  | 2003-08-01 | 2003-08-01 ([RU 2003 2131](https://fedlex.data.admin.ch/eli/oc/2003/313)) |
