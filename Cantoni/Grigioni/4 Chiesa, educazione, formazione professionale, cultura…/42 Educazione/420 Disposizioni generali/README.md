@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [420.150](420.150%20Ordinanza%20sulla%20registrazione%20di%20istituti%20di%20formazione%20del%20Cantone%20dei%20Grigioni.md) | Ordinanza sulla registrazione di istituti di formazione del Cantone dei Grigioni |  | 2003-01-01 | 2003-01-01 |
 | [420.200](420.200%20Ordinanza%20sui%20pensionati%20delle%20scuole%20cantonali.md) | Ordinanza sui pensionati delle scuole cantonali |  | 2000-08-01 | 2000-08-01 |
 | [420.510](420.510%20Ordinanza%20concernente%20l%27accoglienza%20di%20bambini%20di%20quattro%20anni%20nelle%20scuole%20dell%27infanzia.md) | Ordinanza concernente l'accoglienza di bambini di quattro anni nelle scuole dell'infanzia |  | 2000-08-01 | 2000-08-01 |
 | [420.520](420.520%20Eleggibilit%C3%A0%20delle%20educatrici%20di%20scuola%20dell%27infanzia.md) | Eleggibilità delle educatrici di scuola dell'infanzia |  | 1994-03-08 | 1994-03-08 |
