@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.101](0.101%20Convenzione%20per%20la%20salvaguardia%20dei%20diritti%20dell%27uomo%20e%20delle%20libert%C3%A0%20fondamentali%20%28CEDU%29.md) | Convenzione del 4 novembre 1950 per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali (CEDU) | CEDU | 1974-11-28 | 1999-04-01 ([RU 2002 1143](https://fedlex.data.admin.ch/eli/oc/2002/188)) |
 | [0.101.2](0.101.2%20Regolamento%20della%20Corte%20europea%20dei%20diritti%20dell%27uomo%20%281998%29.md) | Regolamento della Corte europea dei diritti dell'uomo del 4 novembre 1998 |  | 1998-11-01 | 1998-11-01 ([RU 2000 25](https://fedlex.data.admin.ch/eli/oc/2000/10)) |
 | [0.101.3](0.101.3%20Accordo%20europeo%20concernente%20le%20persone%20partecipanti%20alle%20procedure%20davanti%20alla%20Corte%20europea%E2%80%A6%20%281996%29.md) | Accordo europeo del 5 marzo 1996 concernente le persone partecipanti alle procedure davanti alla Corte europea dei diritti dell'uomo |  | 1999-01-01 | 1999-01-01 ([RU 2000 1664](https://fedlex.data.admin.ch/eli/oc/2000/255)) |
 | [0.108](0.108%20Convenzione%20sull%27eliminazione%20di%20ogni%20forma%20di%20discriminazione%20nei%20confronti%20della%20donna%20%281979%29.md) | Convenzione del 18 dicembre 1979 sull'eliminazione di ogni forma di discriminazione nei confronti della donna |  | 1997-04-26 | 1997-04-26 ([RU 1999 1579](https://fedlex.data.admin.ch/eli/oc/1999/239)) |
