@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -19,3 +19,4 @@
 | [414.133.2](414.133.2%20Ordinanza%20sul%20dottorato%20conferito%20dal%20Politecnico%20federale%20di%20Losanna%20%28Ordinanza%20sul%20dottorato%20del%20PFL%29.md) | Ordinanza del 26 gennaio 1998 sul dottorato conferito dal Politecnico federale di Losanna (Ordinanza sul dottorato del PFL) |  | 1998-02-01 | 2005-01-01 ([RU 2004 4335](https://fedlex.data.admin.ch/eli/oc/2004/653)) |
 | [414.134.2](414.134.2%20Ordinanza%20sulla%20postformazione%20presso%20il%20Politecnico%20di%20Losanna%20%281999%29.md) | Ordinanza del 13 dicembre 1999 sulla postformazione presso il Politecnico di Losanna |  | 2000-01-01 | 2005-01-01 ([RU 2004 4335](https://fedlex.data.admin.ch/eli/oc/2004/653)) |
 | [414.135.1](414.135.1%20Ordinanza%20generale%20sulle%20verifiche%20delle%20prestazioni%20al%20Politecnico%20federale%20di%20Zurigo%20%28Ordinanza%E2%80%A6%20%282002%29.md) | Ordinanza generale del 10 settembre 2002 sulle verifiche delle prestazioni al Politecnico federale di Zurigo (Ordinanza sulle verifiche delle prestazioni al PFZ) |  | 2002-10-01 | 2002-10-01 ([RU 2003 3069](https://fedlex.data.admin.ch/eli/oc/2003/421)) |
+| [414.138.1](414.138.1%20Regolamento%20disciplinare%20del%20Politecnico%20federale%20di%20Zurigo%20%28Regolamento%20disciplinare%20del%20PF%E2%80%A6%20%282004%29.md) | Regolamento disciplinare del 2 novembre 2004 del Politecnico federale di Zurigo (Regolamento disciplinare del PF di Zurigo) |  | 2005-01-01 | 2005-01-01 ([RU 2004 5287](https://fedlex.data.admin.ch/eli/oc/2004/813)) |
