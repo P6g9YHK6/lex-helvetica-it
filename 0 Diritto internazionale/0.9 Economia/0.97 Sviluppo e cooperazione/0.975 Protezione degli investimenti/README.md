@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 43](https://img.shields.io/badge/Atti-43-A3261F)
+![Atti: 44](https://img.shields.io/badge/Atti-44-A3261F)
 
 ## Atti
 
@@ -24,6 +24,7 @@
 | [0.975.248.1](0.975.248.1%20Accordo%20con%20la%20Repubblica%20democratica%20popolare%20del%20Laos%20concernente%20la%20promozione%E2%80%A6%20%281996%29.md) | Accordo del 4 dicembre 1996 tra la Confederazione Svizzera e la Repubblica democratica popolare del Laos concernente la promozione e la protezione reciproche degli investimenti |  | 1996-12-04 | 1996-12-04 ([RU 1999 643](https://fedlex.data.admin.ch/eli/oc/1999/95)) |
 | [0.975.248.7](0.975.248.7%20Accordo%20con%20la%20Repubblica%20di%20Lettonia%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281992%29.md) | Accordo del 22 dicembre 1992 tra la Confederazione Svizzera e la Repubblica di Lettonia concernente la promozione e la protezione reciproche degli investimenti |  | 1993-04-16 | 1993-04-16 ([RU 1999 2155](https://fedlex.data.admin.ch/eli/oc/1999/336)) |
 | [0.975.251.6](0.975.251.6%20Accordo%20con%20la%20Repubblica%20di%20Lituania%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281992%29.md) | Accordo del 23 dicembre 1992 tra la Confederazione Svizzera e la Repubblica di Lituania concernente la promozione e la protezione reciproche degli investimenti |  | 1993-05-13 | 1993-05-13 ([RU 1999 1867](https://fedlex.data.admin.ch/eli/oc/1999/308)) |
+| [0.975.252.0](0.975.252.0%20Accordo%20con%20il%20Governo%20macedone%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281996%29.md) | Accordo del 26 settembre 1996 tra il Consiglio federale svizzero e il Governo macedone concernente la promozione e la protezione reciproche degli investimenti |  | 1997-05-06 | 1997-05-06 ([RU 1999 649](https://fedlex.data.admin.ch/eli/oc/1999/96)) |
 | [0.975.252.31](0.975.252.31%20Protocollo%20d%27applicazione%20dell%27accodo%20concernente%20il%20commercio%2C%20la%20protezione%20degli%20investimenti%E2%80%A6%20%281968%29.md) | Protocollo d'applicazione dell'accodo del 17 marzo 1964 concernente il commercio, la protezione degli investimenti e la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica Malgascia, riguardo alla cooperazione tecnica, dell'11 dicembre 1968 |  | 1971-06-30 | 1971-06-30 ([RU 1971 1197](https://fedlex.data.admin.ch/eli/oc/1971/1197_1197_1197)) |
 | [0.975.252.7](0.975.252.7%20Convenzione%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%28con%20Scambio%20di%20lettere%29.md) | Convenzione del 1<sup>o</sup> marzo 1978 tra il Governo della Confederazione Svizzera e il Governo della Malaysia concernente il promovimento e la protezione reciproca degli investimenti (con Scambio di lettere) |  | 1978-06-09 | 1978-06-09 ([RU 1978 1183](https://fedlex.data.admin.ch/eli/oc/1978/1183_1183_1183)) |
 | [0.975.254.1](0.975.254.1%20Accordo%20con%20la%20Repubblica%20del%20Mali%20concernente%20il%20promovimento%20e%20la%20protezione%20reciproca%E2%80%A6%20%281978%29.md) | Accordo dell'8 marzo 1978 tra la Confederazione Svizzera e la Repubblica del Mali concernente il promovimento e la protezione reciproca degli investimenti |  | 1978-12-08 | 1978-12-08 ([RU 1979 222](https://fedlex.data.admin.ch/eli/oc/1979/222_222_222)) |
