@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -27,6 +27,7 @@
 | [0.672.948.95](0.672.948.95%20Scambio%20di%20note%20con%20il%20Libano%20concernente%20l%27imposizione%20delle%20imprese%20di%20navigazione%20marittima%E2%80%A6%20%281957%29.md) | Scambio di note del 26 giugno/11 settembre 1957 tra la Svizzera e il Libano concernente l'imposizione delle imprese di navigazione marittima o aerea |  | 1957-09-11 | 1957-09-11 ([RU 1957 871](https://fedlex.data.admin.ch/eli/oc/1957/840_846_871)) |
 | [0.672.952.71](0.672.952.71%20Convenzione%20con%20il%20Governo%20della%20Malaysia%20intesa%20ad%20evitare%20la%20doppia%20imposizione%20nel%20campo%E2%80%A6%20%281974%29.md) | Convenzione del 30 dicembre 1974 tra il Consiglio federale svizzero e il Governo della Malaysia intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito |  | 1976-01-08 | 1976-01-08 ([RU 1976 559](https://fedlex.data.admin.ch/eli/oc/1976/558_559_559)) |
 | [0.672.959.82](0.672.959.82%20Convenzione%20con%20il%20Regno%20di%20Norvegia%20intesa%20a%20evitare%20i%20casi%20di%20doppia%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Convenzione del 7 dicembre 1956 tra la Confederazione Svizzera e il Regno di Norvegia intesa a evitare i casi di doppia imposizione in materia di imposte sulle successioni (con Protocollo finale) |  | 1957-07-03 | 1957-07-03 ([RU 1957 733](https://fedlex.data.admin.ch/eli/oc/1957/707_713_733)) |
+| [0.672.961.41](0.672.961.41%20Convenzione%20con%20la%20Nuova%20Zelanda%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%E2%80%A6%20%28con%20Protocollo%29.md) | Convenzione del 6 giugno 1980 tra la Confederazione Svizzera e la Nuova Zelanda per evitare le doppie imposizioni in materia di imposte sul reddito (con Protocollo) |  | 1981-11-21 | 1981-11-21 ([RU 1981 1812](https://fedlex.data.admin.ch/eli/oc/1981/1812_1812_1812)) |
 | [0.672.963.62](0.672.963.62%20Convenzione%20con%20il%20Regno%20dei%20Paesi%20Bassi%20intesa%20a%20evitare%20i%20casi%20di%20doppia%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Convenzione del 12 novembre 1951 tra la Confederazione Svizzera e il Regno dei Paesi Bassi intesa a evitare i casi di doppia imposizione in materia di imposte sulle successioni (con Protocollo finale) |  | 1952-01-09 | 1952-01-09 ([RU 1952 181](https://fedlex.data.admin.ch/eli/oc/1952/177_177_181)) |
 | [0.672.964.95](0.672.964.95%20Scambio%20di%20note%20con%20la%20Polonia%20concernente%20l%27imposizione%20delle%20imprese%20di%20navigazione%20marittima%E2%80%A6%20%281961%29.md) | Scambio di note del 13 giugno 1961 tra la Svizzera e la Polonia concernente l'imposizione delle imprese di navigazione marittima o aerea |  | 1961-06-13 | 1961-06-13 ([RU 1961 586](https://fedlex.data.admin.ch/eli/oc/1961/564_570_586)) |
 | [0.672.965.41](0.672.965.41%20Convenzione%20con%20il%20Portogallo%20intesa%20ad%20evitare%20la%20doppia%20imposizione%20nel%20campo%E2%80%A6%20%28con%20Protocollo%20add.%29.md) | Convenzione del 26 settembre 1974 tra la Confederazione Svizzera e il Portogallo intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito e sulla sostanza (con Protocollo add.) |  | 1975-12-17 | 1975-12-17 ([RU 1975 2457](https://fedlex.data.admin.ch/eli/oc/1975/2457_2457_2457)) |
