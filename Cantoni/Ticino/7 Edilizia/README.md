@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
+![Atti: 35](https://img.shields.io/badge/Atti-35-A3261F)
 
 ## Settori
 
@@ -15,5 +15,5 @@
 | [75](75%20Mobilit%C3%A0/) | Mobilità | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="75%20Mobilit%C3%A0/751%20Organizzazione%20dei%20trasporti/">751</a> Organizzazione dei trasporti (2)<br>📂 <a href="75%20Mobilit%C3%A0/752%20Trasporti%20pubblici/">752</a> Trasporti pubblici (1)</details> |
 | [76](76%20Circolazione%20stradale/) | Circolazione stradale | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="76%20Circolazione%20stradale/760.500%20Legge%20sulle%20imposte%20e%20tasse%20di%20circolazione%20dei%20veicoli%20a%20motore.md">760.500</a> Legge sulle imposte e tasse di circolazione dei veicoli a motore</details> |
 | [77](77%20Trasporto%20su%20funi/) | Trasporto su funi | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="77%20Trasporto%20su%20funi/770.200%20Concordato%20concernente%20gli%20impianti%20di%20trasporto%20a%20fune%20e%20le%20sciovie%20esonerati%20dalla%20concessione%E2%80%A6.md">770.200</a> Concordato concernente gli impianti di trasporto a fune e le sciovie esonerati dalla concessione federale</details> |
-| [78](78%20Navigazione/) | Navigazione | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="78%20Navigazione/781%20Navigazione%20interna/">781</a> Navigazione interna (1)</details> |
+| [78](78%20Navigazione/) | Navigazione | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="78%20Navigazione/781%20Navigazione%20interna/">781</a> Navigazione interna (2)</details> |
 | [79](79%20Trasporto%20in%20condotta/) | Trasporto in condotta | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="79%20Trasporto%20in%20condotta/790.150%20Decreto%20esecutivo%20sugli%20impianti%20di%20trasporto%20in%20condotta%20di%20combustibili%20e%20carburanti%20liquidi%E2%80%A6%20%28RLITC%29.md">790.150</a> Decreto esecutivo sugli impianti di trasporto in condotta di combustibili e carburanti liquidi e gassosi</details> |
