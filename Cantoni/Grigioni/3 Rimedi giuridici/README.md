@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [32](32%20Giustizia%20civile/) | Giustizia civile | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="32%20Giustizia%20civile/320.200%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sui%20cartelli%20e%20le%20organizzazioni%20analoghe.md">320.200</a> Ordinanza d&#x27;esecuzione della legge federale del 20 dicembre 1962 sui cartelli e le organizzazioni analoghe<br>📄 <a href="32%20Giustizia%20civile/320.400%20Concordato%20relativo%20all%27esenzione%20dall%27obbligo%20di%20prestar%20cauzione%20per%20le%20spese%20processuali.md">320.400</a> Concordato relativo all&#x27;esenzione dall&#x27;obbligo di prestar cauzione per le spese processuali</details> |
+| [32](32%20Giustizia%20civile/) | Giustizia civile | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="32%20Giustizia%20civile/320.200%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sui%20cartelli%20e%20le%20organizzazioni%20analoghe.md">320.200</a> Ordinanza d&#x27;esecuzione della legge federale del 20 dicembre 1962 sui cartelli e le organizzazioni analoghe<br>📄 <a href="32%20Giustizia%20civile/320.300%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sui%20fondi%20d%27investimento.md">320.300</a> Ordinanza d&#x27;esecuzione della legge federale sui fondi d&#x27;investimento<br>📄 <a href="32%20Giustizia%20civile/320.400%20Concordato%20relativo%20all%27esenzione%20dall%27obbligo%20di%20prestar%20cauzione%20per%20le%20spese%20processuali.md">320.400</a> Concordato relativo all&#x27;esenzione dall&#x27;obbligo di prestar cauzione per le spese processuali</details> |
