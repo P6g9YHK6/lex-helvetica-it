@@ -101,7 +101,7 @@ Gli atti pubblicati ma non ancora in vigore attendono come pull request in [lex-
 
 | Atti | Cronologia dal | Atti modificatori |
 |---|---|---|
-| 93 | 1875 | 93 |
+| 94 | 1875 | 94 |
 
 ## Licenza e responsabilità
 
@@ -119,4 +119,4 @@ Fa parte di [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), che cont
 | [4](4%20Scuola/) | Scuola - Scienza - Cultura | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="4%20Scuola/41%20Scuola/">41</a> Scuola (3)</details> |
 | [5](5%20Difesa%20nazionale%20in%20generale/) | Difesa nazionale in generale | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="5%20Difesa%20nazionale%20in%20generale/51%20Difesa%20militare/">51</a> Difesa militare (1)</details> |
 | [7](7%20Lavori%20pubblici/) | Lavori pubblici - Energia - Trasporti e comunicazioni | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="7%20Lavori%20pubblici/72%20Lavori%20pubblici/">72</a> Lavori pubblici (1)<br>📂 <a href="7%20Lavori%20pubblici/74%20Trasporti/">74</a> Trasporti (1)</details> |
-| [Cantoni](Cantoni/) | Cantoni | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="Cantoni/Grigioni/">Grigioni</a>  (2)<br>📂 <a href="Cantoni/Ticino/">Ticino</a>  (2)</details> |
+| [Cantoni](Cantoni/) | Cantoni | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="Cantoni/Grigioni/">Grigioni</a>  (3)<br>📂 <a href="Cantoni/Ticino/">Ticino</a>  (2)</details> |
