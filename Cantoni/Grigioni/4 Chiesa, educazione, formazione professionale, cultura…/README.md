@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Settori
 
@@ -13,4 +13,4 @@
 | [43](43%20Formazione%20professionale/) | Formazione professionale | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="43%20Formazione%20professionale/430%20Formazione%20professionale%20generale/">430</a> Formazione professionale generale (4)<br>📂 <a href="43%20Formazione%20professionale/433%20Istruzione%20complementare%20degli%20adolescenti%20e%20degli%20adulti/">433</a> Istruzione complementare degli adolescenti e degli adulti (2)</details> |
 | [45](45%20Istituzioni%20ausiliarie%20per%20l%27istruzione/) | Istituzioni ausiliarie per l'istruzione | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="45%20Istituzioni%20ausiliarie%20per%20l%27istruzione/450.200%20Legge%20sui%20contributi%20di%20formazione%20%28Legge%20sulle%20borse%20di%20studio%2C%20LCBor%29.md">450.200</a> Legge sui contributi di formazione</details> |
 | [47](47%20Ginnastica%20e%20sport/) | Ginnastica e sport | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="47%20Ginnastica%20e%20sport/470.100%20Ordinanza%20concernente%20la%20promozione%20dell%27educazione%20fisica.md">470.100</a> Ordinanza concernente la promozione dell&#x27;educazione fisica</details> |
-| [49](49%20Cultura%2C%20protezione%20della%20natura/) | Cultura, protezione della natura | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="49%20Cultura%2C%20protezione%20della%20natura/496%20Protezione%20della%20natura%20e%20del%20patrimonio%20culturale/">496</a> Protezione della natura e del patrimonio culturale (3)<br>📂 <a href="49%20Cultura%2C%20protezione%20della%20natura/497%20Protezione%20degli%20animali/">497</a> Protezione degli animali (1)<br>📂 <a href="49%20Cultura%2C%20protezione%20della%20natura/498%20Protezione%20della%20flora/">498</a> Protezione della flora (1)</details> |
+| [49](49%20Cultura%2C%20protezione%20della%20natura/) | Cultura, protezione della natura | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="49%20Cultura%2C%20protezione%20della%20natura/491%20Musei/">491</a> Musei (1)<br>📂 <a href="49%20Cultura%2C%20protezione%20della%20natura/496%20Protezione%20della%20natura%20e%20del%20patrimonio%20culturale/">496</a> Protezione della natura e del patrimonio culturale (3)<br>📂 <a href="49%20Cultura%2C%20protezione%20della%20natura/497%20Protezione%20degli%20animali/">497</a> Protezione degli animali (1)<br>📂 <a href="49%20Cultura%2C%20protezione%20della%20natura/498%20Protezione%20della%20flora/">498</a> Protezione della flora (1)</details> |
