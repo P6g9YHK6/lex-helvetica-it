@@ -3,28 +3,26 @@ sr: "272"
 title: "Legge federale del 24 marzo 2000 sul foro in materia civile (Legge sul foro, LForo)"
 short: "LForo"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/374"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2000/374/20010101/it"
-version_date: "2001-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2000/374/20040701/it"
+version_date: "2004-07-01"
 type: "Legge federale"
 adopted: "2000-03-24"
 in_force_since: "2001-01-01"
 source_format: "pdf-a"
 ---
 
-# Legge federale sul foro in materia civile
+# Legge federale sul foro in materia civile 
 
 ## (Legge sul foro; LForo)
 
-del 24 marzo 2000 (Stato 3  ottobre 2000)
+del 24 marzo 2000 (Stato 1° giugno 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 30 e 122 della Costituzione federale[^legge_sul_foro_lforo-1]; visto il messaggio del Consiglio federale del 18 novembre 1998[^legge_sul_foro_lforo-2],
+visti gli articoli 30 e 122 della Costituzione federale[^legge_sul_foro_lforo-1], visto il messaggio del Consiglio federale del 18 novembre 1998[^legge_sul_foro_lforo-2], decreta:
 
-decreta:
-
-[^legge_sul_foro_lforo-1]: RS 101
-[^legge_sul_foro_lforo-2]: FF 1999 2427
+[^legge_sul_foro_lforo-1]: RS 101 
+[^legge_sul_foro_lforo-2]: FF 1999 2427 
 
 ## Capitolo 1: Oggetto e campo d’applicazione
 
@@ -38,7 +36,7 @@ decreta:
 - b. secondo la legge federale dell’11 aprile 1889[^art_1-1] sull’esecuzione e sul fallimento;
 - c. in materia di navigazione interna, marittima e aerea.
 
-[^art_1-1]: RS 281.1
+[^art_1-1]: RS 281.1 
 
 ## Capitolo 2: Norme generali in materia di foro
 
@@ -59,7 +57,7 @@ decreta:
 
 <sup>2</sup> Il domicilio si determina secondo il Codice civile[^art_3-1] (CC). L’articolo 24 CC non è tuttavia applicabile.
 
-[^art_3-1]: RS 210
+[^art_3-1]: RS 210 
 
 ### Art. 4 Luogo di dimora <a id="art-4"></a>
 
@@ -108,7 +106,7 @@ Per l’azione di chiamata in causa o l’azione di garanzia, segnatamente in co
 
 Salvo che la legge disponga altrimenti, in materia di volontaria giurisdizione è competente il giudice del domicilio o della sede del richiedente.
 
-## Capitolo 3: Fori speciali Sezione 1: Diritto delle persone
+## Capitolo 3: Fori speciali Sezione 1: Diritto delle persone 
 
 ### Art. 12 Protezione della personalità e dei dati <a id="art-12"></a>
 
@@ -119,7 +117,7 @@ Il giudice del domicilio o della sede di una delle parti è competente per:
 - c. le azioni di protezione del nome e di contestazione del cambiamento di nome;
 - d. le azioni e istanze secondo l’articolo 15 della legge federale del 19 giugno 1992[^art_12-1] sulla protezione dei dati.
 
-[^art_12-1]: RS 235.1
+[^art_12-1]: RS 235.1 
 
 ### Art. 13 Dichiarazione di scomparsa <a id="art-13"></a>
 
@@ -161,7 +159,7 @@ Il foro del domicilio di una parte è imperativo per:
 
 <sup>2</sup> Per le misure in relazione alla devoluzione dell’eredità è competente l’autorità dell’ultimo domicilio dell’ereditando; se la morte non è avvenuta nel luogo di domicilio, l’autorità del luogo del decesso ne avvisa quella del domicilio e prende le misure necessarie per la conservazione dei beni che si trovano nella sua circoscrizione.
 
-[^art_18-1]: RS 211.412.11
+[^art_18-1]: RS 211.412.11 
 
 ## Sezione 4: Diritti reali
 
@@ -215,7 +213,7 @@ Per le azioni in materia di diritti reali mobiliari o di possesso di cose mobili
 
 <sup>3</sup> In caso di trasferimento temporaneo del lavoratore, oltre al giudice di cui ai capoversi 1 e 2 è competente anche il giudice del luogo di destinazione, per quanto l’azione riguardi pretese sorte in tale periodo.
 
-[^art_24-1]: RS 823.11
+[^art_24-1]: RS 823.11 
 
 ## Sezione 6: Azioni da atto illecito
 
@@ -229,7 +227,7 @@ Per le azioni da atto illecito è competente il giudice del domicilio o della se
 
 <sup>2</sup> Se l’azione è diretta contro l’Ufficio nazionale di assicurazione (art. 74 della LF del 19 dic. 1958[^art_26-1] sulla circolazione stradale, LCStr) o contro il Fondo nazionale di garanzia (art. 76 LCStr), oltre al giudice di cui al capoverso 1 è competente anche il giudice del luogo di una delle loro succursali.
 
-[^art_26-1]: RS 741.01
+[^art_26-1]: RS 741.01 
 
 ### Art. 27 Danni da incidenti rilevanti <a id="art-27"></a>
 
@@ -244,6 +242,13 @@ In materia di danni da incidenti rilevanti è imperativo il foro del luogo dell�
 ### Art. 29 Diritto societario <a id="art-29"></a>
 
 Per le azioni di responsabilità in materia di diritto societario è competente il giudice del domicilio o della sede del convenuto o il giudice della sede della società.
+
+### Art. 29a[^art_29a-1] Fusioni, scissioni, trasformazioni e trasferimenti di patrimonio <a id="art-29a"></a>
+
+Per le azioni fondate sulla legge del 3 ottobre 2003[^art_29a-2] sulla fusione è competente il giudice della sede di uno dei soggetti giuridici partecipanti.
+
+[^art_29a-1]: Introdotto dal n. 3 dell’all. alla L del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RS 221.301). 
+[^art_29a-2]: RS 221.301 
 
 ### Art. 30 Ammortamento di titoli di credito e divieto di pagamento <a id="art-30"></a>
 
@@ -287,7 +292,7 @@ Per l’emanazione di misure cautelari è imperativo il foro competente per la c
 
 <sup>2</sup> Il giudice successivamente adito può disporre la rimessione della causa al giudice preventivamente adito, se questi vi acconsente.
 
-## Capitolo 7: Riconoscimento ed esecuzione delle decisioni giudiziarie
+## Capitolo 7: Riconoscimento ed esecuzione delle decisioni giudiziarie 
 
 ### Art. 37 <a id="art-37"></a>
 
@@ -311,253 +316,472 @@ La validità di una proroga di foro si determina in base al diritto previgente s
 
 ## Diritto vigente: abrogazione e modifica
 
-1\. Legge federale sull’organizzazione giudiziaria[^diritto_vigente_abrogazione_e_modifica-1]
+## 1. Legge federale sull’organizzazione giudiziaria[^1_legge_federale_sull_organizzazione_giu-1]
 
-Ingresso ...
+Ingresso
 
-Art. 41 cpv. 2 ...
+…
 
-2\. Codice civile[^diritto_vigente_abrogazione_e_modifica-2]
+Art. 41 cpv. 2
 
-Ingresso ...
+…
 
-Art. 28b, 28f cpv. 2, 28l cpv. 2 e 35 cpv. 2 Abrogati
+[^1_legge_federale_sull_organizzazione_giu-1]: RS 173.110. Le modificazioni qui appresso sono inserite nella LF menzionata. 
 
-Art. 135 cpv. 1 ...
+## 2. Codice civile[^2_codice_civile13-1]
 
-Art. 180, 186 Abrogati
+Ingresso
 
-Art. 190 marginale ...
+…
 
-Art. 190 cpv. 2 Abrogato
+Art. 28b, 28f cpv. 2, 28l cpv. 2 e 35 cpv. 2
 
-Art. 194 Abrogato
+Abrogati
 
-Art. 220 cpv. 3 ...
+Art. 135 cpv. 1
 
-Art. 253 Abrogato Art. 279 marginale ...
+…
 
-Art. 279 cpv. 2 e 3 Abrogati
+Art. 180 e 186
 
-Art. 538 marginale ...
+Abrogati
 
-Art. 538  cpv. 2 Abrogato
+Art. 190 marginale e cpv. 2
+
+…
+
+<sup>2</sup> Abrogato
+
+Art. 194
+
+Abrogato Art. 220 cpv. 3
+
+…
+
+Art. 253
+
+Abrogato
+
+Art. 279 marginale come cpv. 2 e 3
+
+…
+
+<sup>2</sup> e <sup>3</sup> Abrogati
+
+Art. 538 marginale e cpv. 2
+
+…
+
+<sup>2</sup> Abrogato
 
 Art. 551 cpv. 1 e 3
 
-<sup>1</sup> …
+…
 
 <sup>3</sup> Abrogato
 
-Art. 712l cpv. 2 ...
+Art. 712l cpv. 2
 
-3\. Legge federale del 4 ottobre 1991[^diritto_vigente_abrogazione_e_modifica-3] sul diritto fondiario rurale
+…
 
-Ingresso ...
+[^2_codice_civile13-1]: RS 210. Le modificazioni qui appresso sono inserite nel Codice menzionato. 
 
-Art. 82 Abrogato
+## 3. Legge federale del 4 ottobre 1991[^3_legge_federale_del_4_ottobre_199114_su-1] sul diritto fondiario rurale
 
-4\. Legge federale del 16 dicembre 1983[^diritto_vigente_abrogazione_e_modifica-4] sull’acquisto di fondi da parte di persone all’estero
+Ingresso
 
-Ingresso ...
+…
 
-Art. 27 cpv. 1 frase introduttiva ...
+Art. 82
 
-5\. Codice delle obbligazioni[^diritto_vigente_abrogazione_e_modifica-5]
+Abrogato
+
+[^3_legge_federale_del_4_ottobre_199114_su-1]: RS 211.412.11. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+
+## 4. Legge federale del 16 dicembre 1983[^4_legge_federale_del_16_dicembre_198315_-1] sull’acquisto di fondi da parte
+
+[^4_legge_federale_del_16_dicembre_198315_-1]: RS 211.412.41. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+
+## di persone all’estero
+
+Ingresso
+
+... Art. 27 cpv. 1 frase introduttiva
+
+…
+
+## 5. Codice delle obbligazioni[^5_codice_delle_obbligazioni16-1]
 
 Art. 40g
 
-Abrogato Art. 92 cpv. 2 ...
+Abrogato
 
-Art. 226l, 274b, 343 cpv. 1 Abrogati
+Art. 92 cpv. 2
 
-Art. 361 Stralciare il rinvio all’articolo 343 capoverso 1 (elezione di foro)
+…
 
-Art. 642 cpv. 3, 761, 782 cpv. 3, 837 cpv. 3 Abrogati
+Art. 226l, 274b, 343 cpv. 1
 
-Art. 981 marginale ...
+Abrogati
 
-Art. 981   cpv. 2 Abrogato
+Art. 361
 
-Art. 1072 cpv. 1 ...
+Stralciare il rinvio all’articolo 343 capoverso 1 (elezione di foro)
 
-Art. 1165 cpv. 4 Abrogato
+Art. 642 cpv. 3, 761, 782 cpv. 3, 837 cpv. 3
 
-6\. Legge federale del 28 marzo 1905[^diritto_vigente_abrogazione_e_modifica-6] sulla responsabilità delle imprese di strade ferrate e di piroscafi, e della Posta svizzera
+Abrogati
 
-Art. 19 Abrogato
+Art. 981 marginale e cpv. 2
 
-7\. Legge federale del 4 ottobre 1985[^diritto_vigente_abrogazione_e_modifica-7] sull’affitto agricolo
+…
 
-Ingresso ...
+<sup>2</sup> Abrogato
 
-Art. 48 titolo ...
+Art. 1072 cpv. 1
 
-Art. 48  cpv. 2 Abrogato 8. Legge federale del 2 aprile 1908[^diritto_vigente_abrogazione_e_modifica-8] sul contratto d’assicurazione
+…
 
-Ingresso ...
+Art. 1165 cpv. 4
 
-Art. 46a ...
+Abrogato
 
-9\. Legge federale del 9 ottobre 1992[^diritto_vigente_abrogazione_e_modifica-9] sul diritto d’autore e sui diritti di protezione affini
+[^5_codice_delle_obbligazioni16-1]: RS 220. Le modificazioni qui appresso sono inserite nel Codice menzionato. 
 
-Ingresso ...
+## 6. Legge federale del 28 marzo 1905[^6_legge_federale_del_28_marzo_190517_sul-1] sulla responsabilità delle imprese
 
-Art. 64 titolo ...
+[^6_legge_federale_del_28_marzo_190517_sul-1]: RS 221.112.742 
 
-Art. 64 cpv. 1 e 2 Abrogati
+## di strade ferrate e di piroscafi, e della Posta svizzera
 
-Art. 65 cpv. 3 Abrogato
+Art. 19
 
-10\. Legge federale del 28 agosto 1992[^diritto_vigente_abrogazione_e_modifica-10] sulla protezione dei marchie delle indicazioni di provenienza
+Abrogato
 
-Ingresso ...
+## 7. Legge federale del 4 ottobre 1985[^7_legge_federale_del_4_ottobre_198518_su-1] sull’affitto agricolo
 
-Art. 58 titolo ...
+Ingresso
 
-Art. 58 cpv. 1 e 2 Abrogati
+…
 
-Art. 59 cpv. 3 Abrogato 11. Legge federale del 25 giugno 1954[^diritto_vigente_abrogazione_e_modifica-11] sui brevetti d’invenzione
+Art. 48 titolo e cpv. 2
 
-Ingresso ...
+…
 
-Art. 75, 78, 86 cpv. 3 Abrogati
+<sup>2</sup> Abrogato
 
-12\. Legge federale del 20 marzo 1975[^diritto_vigente_abrogazione_e_modifica-12] sulla protezione delle novità vegetali
+[^7_legge_federale_del_4_ottobre_198518_su-1]: RS 221.213.2. Le modificazioni qui appresso sono inserite nella LF menzionata. 
 
-Ingresso ...
+## 8. Legge federale del 2 aprile 1908[^8_legge_federale_del_2_aprile_190819_sul-1] sul contratto d’assicurazione
 
-Art. 41 e 47 Abrogati
+Ingresso
 
-13\. Legge federale del 19 giugno 1992[^diritto_vigente_abrogazione_e_modifica-13] sulla protezione dei dati
+…
 
-Ingresso ...
+Art. 46a
 
-Art. 15 cpv. 4 ...
+…
 
-14\. Legge federale del 19 dicembre 1986[^diritto_vigente_abrogazione_e_modifica-14] contro la concorrenza sleale
+[^8_legge_federale_del_2_aprile_190819_sul-1]: RS 221.229.1. Le modificazioni qui appresso sono inserite nella LF menzionata. 
 
-Ingresso ...
+## 9. Legge federale del 9 ottobre 1992[^9_legge_federale_del_9_ottobre_199220_su-1] sul diritto d’autore e sui diritti di
 
-Art. 12 titolo ...
+[^9_legge_federale_del_9_ottobre_199220_su-1]: RS 231.1. Le modificazioni qui appresso sono inserite nella LF menzionata. 
 
-Art. 12 cpv. 1 Abrogato 15. Legge federale del 6 ottobre 1995[^diritto_vigente_abrogazione_e_modifica-15] sui cartelli e altre limitazioni della concorrenza
+## protezione affini
 
-Ingresso ...
+Ingresso
 
-Art. 14 cpv. 2 Abrogato
+…
 
-16\. Legge del 18 marzo 1983[^diritto_vigente_abrogazione_e_modifica-16] sulla responsabilità civile in materia nucleare
+Art. 64 titolo come cpv. 1 e 2
 
-Ingresso ...
+…
 
-Art. 24 Abrogato
+<sup>1</sup> e <sup>2</sup> Abrogati Art. 65 cpv. 3
 
-17\. Legge federale del 19 dicembre 1958[^diritto_vigente_abrogazione_e_modifica-17] sulla circolazione stradale
+Abrogato
 
-Ingresso ...
+## 10. Legge federale del 28 agosto 1992[^10_legge_federale_del_28_agosto_199221_s-1] sulla protezione dei marchi e
 
-Art. 84 Abrogato
+[^10_legge_federale_del_28_agosto_199221_s-1]: RS 232.11. Le modificazioni qui appresso sono inserite nella LF menzionata. 
 
-18\. Legge federale del 20 dicembre 1957[^diritto_vigente_abrogazione_e_modifica-18] sulle ferrovie
+## delle indicazioni di provenienza
 
-Ingresso ...
+Ingresso
 
-Art. 4 Abrogato
+…
 
-Art. 95 cpv. 1 prima parte del periodo ... 19. Legge federale del 5 ottobre 1990[^diritto_vigente_abrogazione_e_modifica-19] sui binari di raccordo ferroviario
+Art. 58 titolo come cpv. 1 e 2
 
-Ingresso ...
+…
 
-Art. 21 cpv. 4 ...
+<sup>1</sup> e <sup>2</sup> Abrogati
 
-20\. Legge federale del 29 marzo 1950[^diritto_vigente_abrogazione_e_modifica-20] sulle imprese filoviarie
+Art. 59 cpv. 3
 
-Ingresso ...
+Abrogato
 
-Art. 15 cpv. 3 Abrogato
+## 11. Legge federale del 25 giugno 1954[^11_legge_federale_del_25_giugno_195422_s-1] sui brevetti d’invenzione
 
-21\. Legge federale del 4 ottobre 1963[^diritto_vigente_abrogazione_e_modifica-21] sugli impianti di trasporto in condotta di combustibili e carburanti liquidi o gassosi
+Ingresso
 
-Ingresso ...
+…
 
-Art. 40 Abrogato
+Art. 75, 78, 86 cpv. 3
 
-22\. Legge federale del 30 aprile 1997[^diritto_vigente_abrogazione_e_modifica-22] sull’organizzazione dell’azienda delle poste della Confederazione
+Abrogati
 
-Ingresso ...
+[^11_legge_federale_del_25_giugno_195422_s-1]: RS 232.14. Le modificazioni qui appresso sono inserite nella LF menzionata. 
 
-Titolo prima dell’art. 16 ...
+## 12. Legge federale del 20 marzo 1975[^12_legge_federale_del_20_marzo_197523_su-1] sulla protezione delle
 
-Art. 16 titolo Abrogato Art. 17 Abrogato
+[^12_legge_federale_del_20_marzo_197523_su-1]: RS 232.16. Le modificazioni qui appresso sono inserite nella LF menzionata. 
 
-23\. Legge del 30 aprile 1997[^diritto_vigente_abrogazione_e_modifica-23] sulle poste
+## novità vegetali
 
-Ingresso ...
+Ingresso
 
-Art. 17 cpv. 2 Abrogato
+…
 
-24\. Legge federale del 30 aprile 1997[^diritto_vigente_abrogazione_e_modifica-24] sull’organizzazione dell’azienda delle telecomunicazioni della Confederazione
+Art. 41 e 47
 
-Ingresso ...
+Abrogati
 
-Art. 19 cpv. 2 e 3 Abrogati
+## 13. Legge federale del 19 giugno 1992[^13_legge_federale_del_19_giugno_199224_s-1] sulla protezione dei dati
 
-25\. Legge federale del 6 ottobre 1989[^diritto_vigente_abrogazione_e_modifica-25] sul collocamento e il personale a prestito
+Ingresso
 
-Ingresso ...
+…
 
-Titolo prima dell’art. 10 ...
+Art. 15 cpv. 4
 
-Art. 10 cpv. 1 Abrogato
+…
 
-Titolo prima dell’art. 23 ...
+[^13_legge_federale_del_19_giugno_199224_s-1]: RS 235.1. Le modificazioni qui appresso sono inserite nella LF menzionata. 
 
-Art. 23 cpv. 1 Abrogato 26. Legge federale del 4 ottobre 1930[^diritto_vigente_abrogazione_e_modifica-26] sui viaggiatori di commercio
+## 14. Legge federale del 19 dicembre 1986[^14_legge_federale_del_19_dicembre_198625-1] contro la concorrenza sleale
 
-Ingresso ...
+Ingresso
 
-Art. 11 Abrogato
+…
 
-27\. Legge federale del 18 marzo 1994[^diritto_vigente_abrogazione_e_modifica-27] sui fondi d’investimento
+Art. 12 titolo
 
-Ingresso ...
+…
 
-Capitolo 9 (art. 68) Abrogato
+Art. 12 cpv. 1
 
-28\. Legge federale del 23 giugno 1978[^diritto_vigente_abrogazione_e_modifica-28] sulla sorveglianza degli istituti d’assicurazione privati
+Abrogato
 
-Ingresso ...
+[^14_legge_federale_del_19_dicembre_198625-1]: RS 241. Le modificazioni qui appresso sono inserite nella LF menzionata. 
 
-Titolo prima dell’art. 26 ...
+## 15. Legge federale del 6 ottobre 1995[^15_legge_federale_del_6_ottobre_199526_s-1] sui cartelli e altre limitazioni
 
-Art. 28 e 29 Abrogati
+[^15_legge_federale_del_6_ottobre_199526_s-1]: RS 251. Le modificazioni qui appresso sono inserite nella LF menzionata. 
 
-[^diritto_vigente_abrogazione_e_modifica-1]: RS 173.110. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-2]: RS 210. Le modificazioni qui appresso sono inserite nel Codice menzionato.
-[^diritto_vigente_abrogazione_e_modifica-3]: RS 211.412.11 Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-4]: RS 211.412.41. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-5]: RS 220. Le modificazioni qui appresso sono inserite nel Codice menzionato.
-[^diritto_vigente_abrogazione_e_modifica-6]: RS 221.112.742
-[^diritto_vigente_abrogazione_e_modifica-7]: RS 221.213.2. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-8]: RS 221.229.1. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-9]: RS 231.1. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-10]: RS 232.11. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-11]: RS 232.14. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-12]: RS 232.16. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-13]: RS 235.1. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-14]: RS 241. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-15]: RS 251. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-16]: RS 732.44. Le modificazioni qui appresso sono inserite nella LF menzionata
-[^diritto_vigente_abrogazione_e_modifica-17]: RS 741.01. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-18]: RS 742.101. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-19]: RS 742.141.5. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-20]: RS 744.21. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-21]: RS 746.1. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-22]: RS 783.1. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-23]: RS 783.0. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-24]: RS 784.11. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-25]: RS 823.11. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-26]: RS 943.1. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-27]: RS 951.31. Le modificazioni qui appresso sono inserite nella LF menzionata.
-[^diritto_vigente_abrogazione_e_modifica-28]: RS 961.01. Le modificazioni qui appresso sono inserite nella LF menzionata.
+## della concorrenza
+
+Ingresso
+
+…
+
+Art. 14 cpv. 2
+
+Abrogato
+
+## 16. Legge del 18 marzo 1983[^16_legge_del_18_marzo_198327_sulla_respo-1] sulla responsabilità civile in
+
+[^16_legge_del_18_marzo_198327_sulla_respo-1]: RS 732.44. Le modificazioni qui appresso sono inserite nella LF menzionata 
+
+## materia nucleare
+
+Ingresso
+
+... Art. 24
+
+Abrogato
+
+## 17. Legge federale del 19 dicembre 1958[^17_legge_federale_del_19_dicembre_195828-1] sulla circolazione stradale
+
+Ingresso
+
+…
+
+Art. 84
+
+Abrogato
+
+[^17_legge_federale_del_19_dicembre_195828-1]: RS 741.01. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+
+## 18. Legge federale del 20 dicembre 1957[^18_legge_federale_del_20_dicembre_195729-1] sulle ferrovie
+
+Ingresso
+
+…
+
+Art. 4
+
+Abrogato
+
+Art. 95 cpv. 1 prima parte del periodo
+
+…
+
+[^18_legge_federale_del_20_dicembre_195729-1]: RS 742.101. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+
+## 19. Legge federale del 5 ottobre 1990[^19_legge_federale_del_5_ottobre_199030_s-1] sui binari di raccordo
+
+[^19_legge_federale_del_5_ottobre_199030_s-1]: RS 742.141.5. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+
+## ferroviario
+
+Ingresso
+
+…
+
+Art. 21 cpv. 4
+
+…
+
+## 20. Legge federale del 29 marzo 1950[^20_legge_federale_del_29_marzo_195031_su-1] sulle imprese filoviarie
+
+Ingresso
+
+…
+
+Art. 15 cpv. 3
+
+Abrogato
+
+[^20_legge_federale_del_29_marzo_195031_su-1]: RS 744.21. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+
+## 21. Legge federale del 4 ottobre 1963[^21_legge_federale_del_4_ottobre_196332_s-1] sugli impianti di trasporto in
+
+[^21_legge_federale_del_4_ottobre_196332_s-1]: RS 746.1. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+
+## condotta di combustibili e carburanti liquidi o gassosi
+
+Ingresso
+
+…
+
+Art. 40
+
+Abrogato
+
+## 22. Legge federale del 30 aprile 1997[^22_legge_federale_del_30_aprile_199733_s-1] sull’organizzazione dell’azienda
+
+[^22_legge_federale_del_30_aprile_199733_s-1]: RS 783.1. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+
+## delle poste della Confederazione
+
+Ingresso
+
+…
+
+Titolo prima dell’art. 16
+
+…
+
+Art. 16 titolo
+
+Abrogato
+
+Art. 17
+
+Abrogato
+
+## 23. Legge del 30 aprile 1997[^23_legge_del_30_aprile_199734_sulle_post-1] sulle poste
+
+Ingresso
+
+…
+
+Art. 17 cpv. 2
+
+Abrogato
+
+[^23_legge_del_30_aprile_199734_sulle_post-1]: RS 783.0. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+
+## 24. Legge federale del 30 aprile 1997[^24_legge_federale_del_30_aprile_199735_s-1] sull’organizzazione dell’azienda
+
+[^24_legge_federale_del_30_aprile_199735_s-1]: RS 784.11. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+
+## delle telecomunicazioni della Confederazione
+
+Ingresso
+
+…
+
+Art. 19 cpv. 2 e 3
+
+Abrogati
+
+## 25. Legge federale del 6 ottobre 1989[^25_legge_federale_del_6_ottobre_198936_s-1] sul collocamento e il personale a
+
+[^25_legge_federale_del_6_ottobre_198936_s-1]: RS 823.11. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+
+## prestito
+
+Ingresso
+
+…
+
+Titolo prima dell’art. 10
+
+…
+
+Art. 10 cpv. 1
+
+Abrogato
+
+Titolo prima dell’art. 23
+
+…
+
+Art. 23 cpv. 1
+
+Abrogato
+
+## 26. Legge federale del 4 ottobre 1930[^26_legge_federale_del_4_ottobre_193037_s-1] sui viaggiatori di commercio
+
+Ingresso
+
+…
+
+Art. 11
+
+Abrogato
+
+[^26_legge_federale_del_4_ottobre_193037_s-1]: [CS 10 216; RU 2002 2325 all. n. 26. RU 2002 3080 art. 20]. 
+
+## 27. Legge federale del 18 marzo 1994[^27_legge_federale_del_18_marzo_199438_su-1] sui fondi d’investimento
+
+Ingresso
+
+…
+
+Capitolo 9 (art. 68)
+
+Abrogato
+
+[^27_legge_federale_del_18_marzo_199438_su-1]: RS 951.31. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+
+## 28. Legge federale del 23 giugno 1978[^28_legge_federale_del_23_giugno_197839_s-1] sulla sorveglianza degli
+
+[^28_legge_federale_del_23_giugno_197839_s-1]: RS 961.01. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+
+## istituti d’assicurazione privati
+
+Ingresso
+
+…
+
+Titolo prima dell’art. 26
+
+…
+
+Art. 28 e 29
+
+Abrogati
