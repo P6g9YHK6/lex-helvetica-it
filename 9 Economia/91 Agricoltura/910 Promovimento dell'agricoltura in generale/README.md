@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [910.124](910.124%20Ordinanza%20del%20DEFR%20sulle%20esigenze%20minime%20relative%20al%20controllo%20delle%20denominazioni%20di%20origine%E2%80%A6.md) | Ordinanza del DEFR dell' 11 giugno 1999 sulle esigenze minime relative al controllo delle denominazioni di origine e delle indicazioni geografiche protette (Ordinanza sul controllo delle DOP e delle IGP |  | 1999-07-01 | 1999-07-01 ([RU 1999 2214](https://fedlex.data.admin.ch/eli/oc/1999/350)) |
 | [910.13](910.13%20Ordinanza%20concernente%20i%20pagamenti%20diretti%20all%27agricoltura%20%28Ordinanza%20sui%20pagamenti%20diretti%2C%20OPD%29.md) | Ordinanza del 7 dicembre 1998 concernente i pagamenti diretti all'agricoltura (Ordinanza sui pagamenti diretti, OPD) | OPD | 1999-01-01 | 2001-01-01 ([RU 2001 232](https://fedlex.data.admin.ch/eli/oc/2001/48)) |
 | [910.132.4](910.132.4%20Ordinanza%20del%20DFE%20concernente%20i%20sistemi%20di%20stabulazione%20particolarmente%20rispettosi%E2%80%A6%20%28Ordinanza%20SSRA%29.md) | Ordinanza del DFE del 7 dicembre 1998 concernente i sistemi di stabulazione particolarmente rispettosi degli animali (Ordinanza SSRA) | SSRA | 1999-01-01 | 2001-01-01 ([RU 2001 237](https://fedlex.data.admin.ch/eli/oc/2001/49)) |
+| [910.132.5](910.132.5%20Ordinanza%20del%20DFE%20concernente%20l%27uscita%20regolare%20all%27aperto%20degli%20animali%20da%20reddito%20%28Ordinanza%20URA%29.md) | Ordinanza del DFE del 7 dicembre 1998 concernente l'uscita regolare all'aperto degli animali da reddito (Ordinanza URA) | URA | 1999-01-01 | 2001-01-01 ([RU 2001 242](https://fedlex.data.admin.ch/eli/oc/2001/50)) |
 | [910.133](910.133%20Ordinanza%20concernente%20i%20contributi%20d%27estivazione%20%28Ordinanza%20sui%20contributi%20d%27estivazione%2C%20OCEst%29.md) | Ordinanza del 29 marzo 2000 concernente i contributi d'estivazione (Ordinanza sui contributi d'estivazione, OCEst) | OCEst | 2000-05-01 | 2000-05-01 ([RU 2000 1105](https://fedlex.data.admin.ch/eli/oc/2000/175)) |
 | [910.133.2](910.133.2%20Ordinanza%20dell%27UFAG%20concernente%20la%20gestione%20di%20aziende%20d%27estivazione.md) | Ordinanza dell'UFAG del 29 marzo 2000 concernente la gestione di aziende d'estivazione |  | 2000-05-01 | 2000-05-01 ([RU 2000 1113](https://fedlex.data.admin.ch/eli/oc/2000/176)) |
 | [910.17](910.17%20Ordinanza%20concernente%20i%20contributi%20di%20superficie%20e%20di%20trasformazione%20nella%20campicoltura%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 7 dicembre 1998 concernente i contributi di superficie e di trasformazione nella campicoltura (Ordinanza sui contributi nella campicoltura, OCCamp) | OCCamp | 1999-01-01 | 2000-01-01 ([RU 2000 380](https://fedlex.data.admin.ch/eli/oc/2000/74)) |
