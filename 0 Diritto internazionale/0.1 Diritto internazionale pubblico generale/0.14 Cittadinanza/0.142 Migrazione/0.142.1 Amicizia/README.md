@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 141](https://img.shields.io/badge/Atti-141-A3261F)
+![Atti: 142](https://img.shields.io/badge/Atti-142-A3261F)
 
 ## Settori
 
@@ -150,5 +150,6 @@
 | [0.142.117.632](0.142.117.632%20Convenzione%20di%20domicilio%20con%20la%20Turchia%20%28con%20protocollo%20di%20firma%29.md) | Convenzione di domicilio del 13 dicembre 1930 tra la Svizzera e la Turchia (con protocollo di firma) |  | 1932-04-16 | 1932-04-16 ([RU 48 236](https://fedlex.data.admin.ch/eli/oc/48/216_216_236)) |
 | [0.142.117.635](0.142.117.635%20Scambio%20di%20lettere%20con%20la%20Turchia%20concernente%20la%20soppressione%20reciproca%20del%20visto%20%281954%29.md) | Scambio di lettere dell'11 giugno 1954 tra la Svizzera e la Turchia concernente la soppressione reciproca del visto |  | 1954-07-11 | 1992-04-21 ([RU 1992 918](https://fedlex.data.admin.ch/eli/oc/1992/918_918_918)) |
 | [0.142.117.672](0.142.117.672%20Accordo%20con%20il%20Gabinetto%20dei%20ministri%20dell%27Ucraina%20sulla%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%282003%29.md) | Accordo dell' 11 luglio 2003 tra il Consiglio federale svizzero e il Gabinetto dei ministri dell'Ucraina sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico, di servizio o speciale |  | 2004-01-01 | 2004-01-01 ([RU 2004 2417](https://fedlex.data.admin.ch/eli/oc/2004/280)) |
+| [0.142.117.679](0.142.117.679%20Accordo%20con%20il%20Gabinetto%20dei%20Ministeri%20di%20Ucraina%20concernente%20la%20riammissione%20di%20persone%E2%80%A6%20%28con%20all.%29.md) | Accordo dell' 11 luglio 2003 tra il Consiglio federale svizzero e il Gabinetto dei Ministeri di Ucraina concernente la riammissione di persone senza dimora autorizzata (con all.) |  | 2004-10-01 | 2004-10-01 ([RU 2005 93](https://fedlex.data.admin.ch/eli/oc/2005/20)) |
 | [0.142.117.855](0.142.117.855%20Scambio%20di%20lettere%20con%20il%20Venezuela%20concernente%20la%20soppressione%20reciproca%20del%20visto%20per%20titolari%E2%80%A6%20%281988%29.md) | Scambio di lettere del 14 settembre 1988 tra la Svizzera e il Venezuela concernente la soppressione reciproca del visto per titolari di passaporti diplomatici, di servizio o speciali |  | 1988-10-14 | 1988-10-14 ([RU 1988 2241](https://fedlex.data.admin.ch/eli/oc/1988/2241_2241_2241)) |
 | [0.142.118.189](0.142.118.189%20Accordo%20con%20il%20Governo%20della%20Repubblica%20federale%20di%20Jugoslavia%20sul%20rimpatrio%E2%80%A6%20%28con%20prot.%20e%20allegati%29.md) | Accordo del 3 luglio 1997 tra il Consiglio federale svizzero e il Governo della Repubblica federale di Jugoslavia sul rimpatrio e la riaccettazione di cittadini svizzeri e jugoslavi soggiacenti all'obbligo di partenza (con prot. e allegati) |  | 2004-04-29 | 2004-04-29 ([RU 2004 3579](https://fedlex.data.admin.ch/eli/oc/2004/487)) |
