@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
@@ -22,6 +22,7 @@
 | [172.220.111.7](172.220.111.7%20Ordinanza%20sul%20personale%20dei%20servizi%20di%20pulizia.md) | Ordinanza sul personale dei servizi di pulizia |  | 2002-01-01 | 2002-01-01 ([RU 2001 3256](https://fedlex.data.admin.ch/eli/oc/2001/486)) |
 | [172.220.111.8](172.220.111.8%20Ordinanza%20concernente%20il%20versamento%20di%20un%20assegno%20unico%20al%20personale%20dell%27Amministrazione%20federale%E2%80%A6.md) | Ordinanza del 7 dicembre 2001 concernente il versamento di un assegno unico al personale dell'Amministrazione federale nel 2002 |  | 2002-01-01 | 2002-01-01 ([RU 2002 58](https://fedlex.data.admin.ch/eli/oc/2002/11)) |
 | [172.220.112](172.220.112%20Ordinanza%20concernente%20l%27entrata%20in%20vigore%20della%20legge%20sul%20personale%20federale%20per%20le%20FFS%E2%80%A6.md) | Ordinanza del 20 dicembre 2000 concernente l'entrata in vigore della legge sul personale federale per le FFS e il mantenimento in vigore di taluni atti legislativi (Ordinanza concernente l'entrata in vigore della LPers per le FFS) |  | 2001-01-01 | 2001-01-01 ([RU 2001 917](https://fedlex.data.admin.ch/eli/oc/2001/125)) |
+| [172.220.113.11](172.220.113.11%20Ordinanza%20sul%20personale%20scientifico%20del%20Politecnico%20federale%20di%20Zurigo.md) | Ordinanza del 4 dicembre 2001 sul personale scientifico del Politecnico federale di Zurigo |  | 2002-01-01 | 2002-01-01 ([RU 2002 564](https://fedlex.data.admin.ch/eli/oc/2002/125)) |
 | [172.220.114](172.220.114%20Ordinanza%20sul%20personale%20del%20Tribunale%20federale%20%28OPersTF%29.md) | Ordinanza del 27 agosto 2001 sul personale del Tribunale federale (OPersTF) | OPersTF | 2002-01-01 | 2002-01-01 ([RU 2001 3258](https://fedlex.data.admin.ch/eli/oc/2001/487)) |
 | [172.220.115](172.220.115%20Ordinanza%20sul%20personale%20del%20Tribunale%20federale%20delle%20assicurazioni%20%28OPersTFA%29.md) | Ordinanza sul personale del Tribunale federale delle assicurazioni del 23 ottobre 2001 (OPersTFA) | OPersTFA | 2002-01-01 | 2002-01-01 ([RU 2001 3287](https://fedlex.data.admin.ch/eli/oc/2001/488)) |
 | [172.220.116](172.220.116%20Ordinanza%20concernente%20l%27entrata%20in%20vigore%20della%20legge%20sul%20personale%20federale%20per%20la%20Posta%E2%80%A6.md) | Ordinanza del 21 novembre 2001 concernente l'entrata in vigore della legge sul personale federale per la Posta e il mantenimento in vigore di taluni atti legislativi (Ordinanza sull'entrata in vigore della LPers per la Posta) |  | 2002-01-01 | 2002-01-01 ([RU 2001 3292](https://fedlex.data.admin.ch/eli/oc/2001/489)) |
