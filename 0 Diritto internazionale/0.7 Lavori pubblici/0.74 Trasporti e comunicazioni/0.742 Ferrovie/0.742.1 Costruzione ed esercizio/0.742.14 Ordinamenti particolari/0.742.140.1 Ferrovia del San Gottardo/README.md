@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
@@ -15,3 +15,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.742.140.13](0.742.140.13%20Convenzione%20con%20l%27Italia%20pel%20servizio%20di%20polizia%20nelle%20stazioni%20internazionali%20della%20ferrovia%E2%80%A6%20%281881%29.md) | Convenzione del 16 febbraio 1881 tra la Svizzera e l'Italia pel servizio di polizia nelle stazioni internazionali della ferrovia del Gottardo |  | 1882-08-01 | 1882-08-01 ([RU 5 779](https://fedlex.data.admin.ch/eli/oc/5/577_522_779)) |
+| [0.742.140.131](0.742.140.131%20Dichiarazione-12%20gennaio%201885%20con%20l%27Italia%20sul%20servizio%20di%20polizia%20nelle%20stazioni%20internazionali%E2%80%A6%20%281884%29.md) | Dichiarazione dell'11 novembre 1884/12 gennaio 1885 fra la Svizzera e l'Italia sul servizio di polizia nelle stazioni internazionali della ferrovia del Gottardo a Chiasso e a Luino |  | 1885-02-14 | 1885-02-14 ([RU 8 65](https://fedlex.data.admin.ch/eli/oc/8/65_63_65)) |
