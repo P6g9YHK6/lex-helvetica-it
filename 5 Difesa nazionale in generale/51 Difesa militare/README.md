@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [510](510%20Organizzazione%20e%20amministrazione%20militare/) | Organizzazione e amministrazione militare | <details><summary>7 atti, mostra il contenuto</summary>📂 <a href="510%20Organizzazione%20e%20amministrazione%20militare/510.2%20Dipartimento%20della%20difesa%2C%20della%20protezione%E2%80%A6/">510.2</a> Dipartimento della difesa, della protezione della popolazione e dello sport. Comando dell&#x27;esercito e comandanti di truppe (2)<br>📂 <a href="510%20Organizzazione%20e%20amministrazione%20militare/510.3%20Amministrazione%20dell%27esercito/">510.3</a> Amministrazione dell&#x27;esercito (1)<br>📂 <a href="510%20Organizzazione%20e%20amministrazione%20militare/510.4%20Amministrazione%20militare/">510.4</a> Amministrazione militare (3)<br>📂 <a href="510%20Organizzazione%20e%20amministrazione%20militare/510.6%20Geoinformazione/">510.6</a> Geoinformazione (1)</details> |
+| [510](510%20Organizzazione%20e%20amministrazione%20militare/) | Organizzazione e amministrazione militare | <details><summary>8 atti, mostra il contenuto</summary>📂 <a href="510%20Organizzazione%20e%20amministrazione%20militare/510.1%20Organizzazione%20militare/">510.1</a> Organizzazione militare (1)<br>📂 <a href="510%20Organizzazione%20e%20amministrazione%20militare/510.2%20Dipartimento%20della%20difesa%2C%20della%20protezione%E2%80%A6/">510.2</a> Dipartimento della difesa, della protezione della popolazione e dello sport. Comando dell&#x27;esercito e comandanti di truppe (2)<br>📂 <a href="510%20Organizzazione%20e%20amministrazione%20militare/510.3%20Amministrazione%20dell%27esercito/">510.3</a> Amministrazione dell&#x27;esercito (1)<br>📂 <a href="510%20Organizzazione%20e%20amministrazione%20militare/510.4%20Amministrazione%20militare/">510.4</a> Amministrazione militare (3)<br>📂 <a href="510%20Organizzazione%20e%20amministrazione%20militare/510.6%20Geoinformazione/">510.6</a> Geoinformazione (1)</details> |
 | [511](511%20Obbligo%20militare/) | Obbligo militare | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="511%20Obbligo%20militare/511.2%20Controlli/">511.2</a> Controlli (1)</details> |
 | [512](512%20Istruzione%20militare/) | Istruzione militare | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="512%20Istruzione%20militare/512.2%20Durata%20dell%27obbligo/">512.2</a> Durata dell&#x27;obbligo. Mutazioni (2)<br>📂 <a href="512%20Istruzione%20militare/512.3%20Attivit%C3%A0%20fuori%20del%20servizio/">512.3</a> Attività fuori del servizio (3)</details> |
 | [513](513%20Organizzazione%20dell%27esercito/) | Organizzazione dell'esercito | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="513%20Organizzazione%20dell%27esercito/513.5%20Servizio%20della%20Croce%20Rossa/">513.5</a> Servizio della Croce Rossa (2)<br>📂 <a href="513%20Organizzazione%20dell%27esercito/513.7%20Impiego%20della%20truppa%20nell%27ambito%20civile/">513.7</a> Impiego della truppa nell&#x27;ambito civile (3)</details> |
