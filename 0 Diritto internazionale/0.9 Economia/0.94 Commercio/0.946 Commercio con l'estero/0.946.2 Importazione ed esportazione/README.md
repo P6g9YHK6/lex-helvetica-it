@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 50](https://img.shields.io/badge/Atti-50-A3261F)
+![Atti: 51](https://img.shields.io/badge/Atti-51-A3261F)
 
 ## Atti
 
@@ -37,6 +37,7 @@
 | [0.946.293.941](0.946.293.941%20Accordo%20commerciale%20provvisorio%20con%20la%20Repubblica%20di%20Haiti%20%281936%29.md) | Accordo commerciale provvisorio del 23 dicembre 1936 tra la Svizzera e la Repubblica di Haiti |  | 1936-12-23 | 1936-12-23 ([RU 53 84](https://fedlex.data.admin.ch/eli/oc/53/80_80_84)) |
 | [0.946.294.271](0.946.294.271%20Accordo%20commerciale%20con%20la%20Repubblica%20d%27Indonesia%20%28con%20Protocollo%20e%20Scambi%20di%20lettere%29.md) | Accordo commerciale del 30 dicembre 1954 tra la Svizzera e la Repubblica d'Indonesia (con Protocollo e Scambi di lettere) |  | 1955-01-01 | 1955-01-01 ([RU 1955 65](https://fedlex.data.admin.ch/eli/oc/1955/64_64_65)) |
 | [0.946.294.361](0.946.294.361%20Accordo%20provvisorio%20con%20la%20Persia%20concernente%20il%20domicilio%20e%20il%20commercio%20%281928%29.md) | Accordo provvisorio del 28 agosto 1928 tra la Svizzera e la Persia concernente il domicilio e il commercio |  | 1928-08-28 | 1928-08-28 ([RU 44 743](https://fedlex.data.admin.ch/eli/oc/44/704_755_743)) |
+| [0.946.294.362](0.946.294.362%20Scambio%20di%20lettere%20concernente%20i%20rapporti%20economici%20con%20l%27Iran%20%281964%29.md) | Scambio di lettere del 1<sup>o</sup> febbraio 1964 concernente i rapporti economici con l'Iran |  | 1964-02-01 | 1964-02-01 ([RU 1964 87](https://fedlex.data.admin.ch/eli/oc/1964/91_87_87)) |
 | [0.946.294.411](0.946.294.411%20Scambio%20di%20note%20tra%20il%20Governo%20irlandese%20e%20il%20Governo%20Svizzero%20circa%20la%20conclusione%20di%20un%E2%80%A6%20%281951%29.md) | Scambio di note del 26 dicembre 1951 tra il Governo irlandese e il Governo Svizzero circa la conclusione di un accordo commerciale |  | 1951-12-26 | 1951-12-26 ([RU 1951 1409](https://fedlex.data.admin.ch/eli/oc/1951/1367_1376_1409)) |
 | [0.946.294.491](0.946.294.491%20Protocollo%20con%20lo%20Stato%20d%27Israele%20concernente%20gli%20scambi%20commerciali%20fra%20i%20due%20Paesi%20%281956%29.md) | Protocollo del 14 settembre 1956 fra la Confederazione Svizzera e lo Stato d'Israele concernente gli scambi commerciali fra i due Paesi |  | 1956-10-15 | 1956-10-15 ([RU 1956 1295](https://fedlex.data.admin.ch/eli/oc/1956/1199_1281_1295)) |
 | [0.946.294.491.1](0.946.294.491.1%20Scambio%20di%20lettere%20con%20lo%20Stato%20d%27Israele%20concernente%20i%20commerci%20fra%20i%20due%20Paesi%20%281957%29.md) | Scambio di lettere del 28 marzo 1957 tra la Confederazione Svizzera e lo Stato d'Israele concernente i commerci fra i due Paesi |  | 1956-10-15 | 1956-10-15 ([RU 1959 302](https://fedlex.data.admin.ch/eli/oc/1959/311_325_302)) |
