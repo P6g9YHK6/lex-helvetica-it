@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -23,3 +23,4 @@
 | [0.946.297.631](0.946.297.631%20Convenzione%20di%20commercio%20con%20la%20Turchia%20%28con%20Protocollo%20di%20firma%29.md) | Convenzione di commercio del 13 dicembre 1930 tra la Svizzera e la Turchia (con Protocollo di firma) |  | 1932-05-12 | 1932-05-12 ([RU 48 222](https://fedlex.data.admin.ch/eli/oc/48/202_202_222)) |
 | [0.946.297.725](0.946.297.725%20Accordo%20commerciale%20con%20l%27Estonia%20%28con%20Protocollo%20finale%29.md) | Accordo commerciale del 14 ottobre 1925 tra la Svizzera e l'Estonia (con Protocollo finale) |  | 1926-05-31 | 1926-05-31 ([RU 42 270](https://fedlex.data.admin.ch/eli/oc/42/256_276_270)) |
 | [0.946.297.726](0.946.297.726%20Convenzione%20commerciale%20con%20la%20Lettonia%20%28con%20Protocollo%20finale%29.md) | Convenzione commerciale del 4 dicembre 1924 tra la Svizzera e la Lettonia (con Protocollo finale) |  | 1925-05-02 | 1925-05-02 ([RU 41 293](https://fedlex.data.admin.ch/eli/oc/41/311_315_293)) |
+| [0.946.297.761](0.946.297.761%20Accordo%20commerciale%20con%20la%20Repubblica%20Orientale%20dell%27Uruguay%20%28con%20Protocollo%20add.%29.md) | Accordo commerciale del 4 marzo 1938 tra la Confederazione Svizzera e la Repubblica Orientale dell'Uruguay (con Protocollo add.) |  | 1941-10-21 | 1941-10-21 ([RU 57 1199](https://fedlex.data.admin.ch/eli/oc/57/1135_1171_1199)) |
