@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Settori
 
@@ -12,5 +12,5 @@
 | [13](13%20Rapporti%20con%20l%27estero/) | Rapporti con l'estero | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="13%20Rapporti%20con%20l%27estero/130.100%20Decreto%20legislativo%20concernente%20lo%20stanziamento%20di%20un%20credito%20quadro%20per%20la%20cooperazione%E2%80%A6.md">130.100</a> Decreto legislativo concernente lo stanziamento di un credito quadro per la cooperazione transfrontaliera</details> |
 | [16](16%20Autorit%C3%A0%20-%20norme%20comuni/) | Autorità: norme comuni | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="16%20Autorit%C3%A0%20-%20norme%20comuni/161%20Pubblicazioni%20ufficiali/">161</a> Pubblicazioni ufficiali (1)</details> |
 | [17](17%20Organizzazione%20del%20Cantone/) | Organizzazione del Cantone | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="17%20Organizzazione%20del%20Cantone/172%20Consiglio%20di%20Stato/">172</a> Consiglio di Stato (1)<br>📂 <a href="17%20Organizzazione%20del%20Cantone/175%20Emolumenti/">175</a> Emolumenti (1)<br>📂 <a href="17%20Organizzazione%20del%20Cantone/177%20Tribunali/">177</a> Tribunali (2)</details> |
-| [18](18%20Comuni%2C%20patriziati/) | Comuni, patriziati | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="18%20Comuni%2C%20patriziati/183%20Cooperazione%20intercomunale/">183</a> Cooperazione intercomunale (1)</details> |
+| [18](18%20Comuni%2C%20patriziati/) | Comuni, patriziati | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="18%20Comuni%2C%20patriziati/183%20Cooperazione%20intercomunale/">183</a> Cooperazione intercomunale (1)<br>📂 <a href="18%20Comuni%2C%20patriziati/188%20Patriziati/">188</a> Patriziati (1)</details> |
 | [19](19%20Chiese/) | Chiese | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="19%20Chiese/191%20Chiesa%20cattolica/">191</a> Chiesa cattolica (2)<br>📂 <a href="19%20Chiese/192%20Chiesa%20evangelica%20riformata/">192</a> Chiesa evangelica riformata (1)</details> |
