@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 138](https://img.shields.io/badge/Atti-138-A3261F)
+![Atti: 139](https://img.shields.io/badge/Atti-139-A3261F)
 
 ## Settori
 
@@ -111,6 +111,7 @@
 | [0.142.115.202](0.142.115.202%20Accordo%20con%20il%20Governo%20macedone%20sulla%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%20per%20titolari%E2%80%A6%20%281998%29.md) | Accordo del 16 aprile 1998 tra il Consiglio federale svizzero e il Governo macedone sulla soppressione reciproca dell'obbligo del visto per titolari di un passaporto diplomatico, di servizio o speciale |  | 1998-07-22 | 1998-07-22 ([RU 2000 1805](https://fedlex.data.admin.ch/eli/oc/2000/277)) |
 | [0.142.115.632](0.142.115.632%20Scambio%20di%20note-20%20gennaio%201994%20con%20il%20Messico%20sulla%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%281994%29.md) | Scambio di note del 16 dicembre 1993/20 gennaio 1994 fra la Svizzera e il Messico sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico, ufficiale o di servizio |  | 1994-02-01 | 1994-02-01 ([RU 2001 2436](https://fedlex.data.admin.ch/eli/oc/2001/352)) |
 | [0.142.115.652](0.142.115.652%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20di%20Moldova%E2%80%A6%20%282003%29.md) | Accordo del 6 novembre 2003 tra il Governo della Confederazione Svizzera e il Governo della Repubblica di Moldova sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico o di servizio |  | 2004-02-07 | 2004-02-07 ([RU 2004 3697](https://fedlex.data.admin.ch/eli/oc/2004/513)) |
+| [0.142.115.659](0.142.115.659%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Moldova%20concernente%20la%20riammissione%20di%20persone%20senza%E2%80%A6%20%282003%29.md) | Accordo del 6 novembre 2003 tra il Consiglio federale svizzero e il Governo della Repubblica di Moldova concernente la riammissione di persone senza dimora autorizzata |  | 2004-06-01 | 2004-06-01 ([RU 2004 2783](https://fedlex.data.admin.ch/eli/oc/2004/344)) |
 | [0.142.115.677](0.142.115.677%20Accordo%20con%20il%20Governo%20di%20S.A.S.%20il%20Principe%20di%20Monaco%20relativo%20allo%20scambio%20di%20tirocinanti%20%281996%29.md) | Accordo del 25 marzo 1996 tra il Consiglio federale svizzero e il Governo di S.A.S. il Principe di Monaco relativo allo scambio di tirocinanti |  | 1996-03-25 | 1996-03-25 ([RU 1996 1236](https://fedlex.data.admin.ch/eli/oc/1996/1236_1236_1236)) |
 | [0.142.115.772](0.142.115.772%20Scambio%20di%20note%20con%20la%20Namibia%20concernente%20la%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%E2%80%A6%20%281995%29.md) | Scambio di note del 13 agosto/18 settembre 1995 tra la Svizzera e la Namibia concernente la soppressione reciproca dell'obbligo del visto per i titolari di passaporti diplomatici, di servizio o speciali |  | 1995-10-18 | 1995-10-18 ([RU 1995 5035](https://fedlex.data.admin.ch/eli/oc/1995/5035_5035_5035)) |
 | [0.142.115.981](0.142.115.981%20Trattato%20concernente%20lo%20Spitzberg%20%28Norvegia%29%20%28con%20Annesso%29.md) | Trattato del 9 febbraio 1920 concernente lo Spitzberg (Norvegia) (con Annesso) |  | 1925-06-30 | 2001-01-26 ([RU 2001 264](https://fedlex.data.admin.ch/eli/oc/2001/54)) |
