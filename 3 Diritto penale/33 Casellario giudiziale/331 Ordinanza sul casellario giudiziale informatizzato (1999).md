@@ -2,8 +2,8 @@
 sr: "331"
 title: "Ordinanza del 1° dicembre 1999 sul casellario giudiziale informatizzato"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/495"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/495/20000101/it"
-version_date: "2000-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/495/20010101/it"
+version_date: "2001-01-01"
 type: "Ordinanza del Consiglio federale"
 adopted: "1999-12-01"
 in_force_since: "2000-01-01"
@@ -12,29 +12,33 @@ source_format: "pdf-a"
 
 # Ordinanza sul casellario giudiziale informatizzato
 
-del 1° dicembre 1999 (Stato 28  dicembre 1999)
+del 1° dicembre 1999 (Stato 28  dicembre 2000)
 
-Il Consiglio federale svizzero, visti gli articoli 360<sup>bis</sup> capoverso 6 e 397<sup>bis</sup> capoverso 1 lettera h del Codice penale[^preamble-1] (CP), ordina:
+Il Consiglio federale svizzero, visti gli articoli 360<sup>bis</sup> capoverso 6 e 397<sup>bis</sup> capoverso 1 lettera h del Codice penale[^preamble-1] (CP),
+
+ordina:
 
 [^preamble-1]: RS 311.0
 
 ## Sezione 1: Disposizioni generali
 
-Oggetto
+### Art. 1 Oggetto <a id="art-1"></a>
 
-### Art. 1 <a id="art-1"></a>
+<sup>1</sup> Il servizio competente dell’Ufficio federale di giustizia (Ufficio federale) tiene in collaborazione con altre autorità federali e con i Cantoni un casellario giudiziale informatizzato (casellario).[^art_1-1]
 
-<sup>1</sup> Il servizio competente dell’Ufficio federale di polizia (Ufficio federale) tiene in collaborazione con altre autorità federali e con i Cantoni un casellario giudiziale informatizzato (casellario).
+<sup>2</sup> Nel casellario sono tenuti dati concernenti:
 
-<sup>2</sup> Nel casellario sono tenuti dati concernenti: a. le persone condannate, comprese le sentenze penali nel territorio della Confederazione;
-
+- a. le persone condannate, comprese le sentenze penali nel territorio della Confederazione;
 - b. gli Svizzeri condannati, comprese le sentenze penali all’estero;
 - c. le richieste di autorità giudiziarie penali di estratti del casellario giudiziale nell’ambito di procedimenti penali pendenti in Svizzera per crimini o delitti.
 
+[^art_1-1]: Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2964).
+
 ### Art. 2 Scopo <a id="art-2"></a>
 
-Il casellario serve al sostegno delle autorità federali e cantonali nell’adempimento dei compiti seguenti: a. espletamento di procedimenti penali cantonali e federali, in particolare anche di procedimenti penali amministrativi, procedimenti della giustizia militare e della Corte penale federale;
+Il casellario serve al sostegno delle autorità federali e cantonali nell’adempimento dei compiti seguenti:
 
+- a. espletamento di procedimenti penali cantonali e federali, in particolare anche di procedimenti penali amministrativi, procedimenti della giustizia militare e della Corte penale federale;
 - b. espletamento di procedure internazionali in materia di assistenza giudiziaria e d’estradizione;
 - c. esecuzione delle pene e delle misure, in particolare modifica o revoca delle misure e pianificazione dell’esecuzione;
 - d. esecuzione di controlli di sicurezza civili e militari;
@@ -53,38 +57,46 @@ Il casellario serve al sostegno delle autorità federali e cantonali nell’adem
 
 ### Art. 3 Autorità partecipanti <a id="art-3"></a>
 
-<sup>1</sup> Le autorità seguenti possono iscrivere direttamente (online) nel casellario condanne o decisioni successive: a. il servizio dell’Ufficio federale competente per la tenuta del casellario;
+<sup>1</sup> Le autorità seguenti possono iscrivere direttamente (online) nel casellario condanne o decisioni successive:
 
+- a. il servizio dell’Ufficio federale competente per la tenuta del casellario;
 - b. le autorità della giustizia penale;
 - c. le autorità della giustizia militare;
 - d. le autorità preposte all’esecuzione penale;
 - e. i servizi di coordinamento cantonali.
 
-<sup>2</sup> Le seguenti autorità non collegate al casellario notificano all’Ufficio federale o al servizio di coordinamento cantonale competente condanne o decisioni successive per l’iscrizione nel casellario: a. le autorità di cui al capoverso 1 lettere b-d, se non sono collegate al casellario;
+<sup>2</sup> Le seguenti autorità non collegate al casellario notificano all’Ufficio federale o al servizio di coordinamento cantonale competente condanne o decisioni successive per l’iscrizione nel casellario:
 
+- a. le autorità di cui al capoverso 1 lettere b-d, se non sono collegate al casellario;
 - b. la Corte penale federale;
 - c. le autorità amministrative federali.
 
-<sup>3</sup> Le seguenti autorità possono consultare direttamente (online) i dati per l’adempimento dei loro compiti legali: a. le autorità di cui al capoverso 1 e il Servizio INTERPOL dell’Ufficio federale;
+<sup>3</sup> Le seguenti autorità possono consultare direttamente (online) i dati per l’adempimento dei loro compiti legali:
 
-- b. il Ministero pubblico della Confederazione;
-- c. la Polizia federale nell’ambito di indagini della polizia giudiziaria; d. il Gruppo del personale dell’esercito, per compiti concernenti esclusioni, promozioni e mutazioni;
+- a.[^art_3-1] le autorità di cui al capoverso 1 e il Servizio INTERPOL dell’Ufficio federale di polizia;
+- b. il Ministero pubblico della Confederazione; c.[^art_3-2] l’Ufficio federale di polizia nell’ambito di indagini della polizia giudiziaria nonché per la pronuncia o la revoca delle misure di allontanamento;
+- d. il Gruppo del personale dell’esercito, per compiti concernenti esclusioni, promozioni e mutazioni;
 - e. l’Ufficio federale dei rifugiati;
 - f. l’Ufficio federale degli stranieri;
 - g. le autorità cantonali di polizia degli stranieri;
 - h. le autorità cantonali competenti in materia di circolazione stradale;
-- i. le autorità federali competenti per l’esecuzione dei controlli di sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 1997[^art_3-1] sulle misure per la salvaguardia della sicurezza interna.
+- i. le autorità federali competenti per l’esecuzione dei controlli di sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 1997[^art_3-3] sulle misure per la salvaguardia della sicurezza interna.
 
-<sup>4</sup> Le autorità seguenti non collegate al casellario possono, per l’adempimento dei loro compiti legali, chiedere un estratto del casellario presso l’Ufficio federale o il servizio di coordinamento cantonale: a. le autorità di cui ai capoversi 1 a 3 che non sono collegate al casellario;
+<sup>4</sup> Le autorità seguenti non collegate al casellario possono, per l’adempimento dei loro compiti legali, chiedere un estratto del casellario presso l’Ufficio federale o il servizio di coordinamento cantonale:
 
+- a. le autorità di cui ai capoversi 1 a 3 che non sono collegate al casellario;
 - b. il servizio dell’Ufficio federale competente per l’assistenza giudiziaria internazionale;
 - c. le autorità tutorie cantonali e comunali;
 - d. le autorità cantonali competenti per la privazione della libertà personale a fini assistenziali;
 - e. le autorità cantonali competenti per l’esecuzione dei controlli di sicurezza relativi alle persone;
 - f. le autorità federali e cantonali competenti in materia di grazia;
-- g. le autorità cantonali competenti per la procedura di naturalizzazione.
+- g. le autorità cantonali competenti per la procedura di naturalizzazione;
+- h.[^art_3-4] il servizio della Confederazione competente dell’esecuzione della sezione 5 della legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna.
 
-[^art_3-1]: RS 120
+[^art_3-1]: Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2964).
+[^art_3-2]: Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2964).
+[^art_3-3]: RS 120
+[^art_3-4]: Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2000 2964).
 
 ### Art. 4 Alta vigilanza e coordinamento da parte dell’Ufficio federale <a id="art-4"></a>
 
@@ -102,8 +114,9 @@ Il casellario serve al sostegno delle autorità federali e cantonali nell’adem
 
 ### Art. 6 Compiti dei Servizi di coordinamento cantonali <a id="art-6"></a>
 
-<sup>1</sup> I servizi di coordinamento cantonali: a. richiamano periodicamente le sentenze con periodo di prova secondo gli articoli 41 numero 4, 49 numero 4 e 96 numero 4 CP nonché articoli 32 numero 4 e 34 numero 4 del Codice penale militare[^art_6-1] (CPM); predispongono decisioni sulla cancellazione e le registrano; per gli altri periodi di prova impartiti da un’autorità della Confederazione, questi compiti sono garantiti dall’Ufficio federale;
+<sup>1</sup> I servizi di coordinamento cantonali:
 
+- a. richiamano periodicamente le sentenze con periodo di prova secondo gli articoli 41 numero 4, 49 numero 4 e 96 numero 4 CP nonché articoli 32 numero 4 e 34 numero 4 del Codice penale militare[^art_6-1] (CPM); predispongono decisioni sulla cancellazione e le registrano; per gli altri periodi di prova impartiti da un’autorità della Confederazione, questi compiti sono garantiti dall’Ufficio federale;
 - b. iscrivono le sentenze e le decisioni successive delle autorità cantonali non collegate al casellario (art. 3 cpv. 2);
 - c. allestiscono estratti del casellario per le autorità cantonali non collegate (art. 3 cpv. 4);
 - d. assolvono i compiti di un servizio di riferimento per l’Ufficio federale per quanto concerne l’osservanza della presente ordinanza e delle relative istruzioni.
@@ -131,16 +144,19 @@ Nel casellario sono registrate tutte le operazioni effettuate da una persona.
 
 ### Art. 9 Iscrizioni e mutazioni <a id="art-9"></a>
 
-Nel casellario sono iscritti: a. le condanne per crimini o delitti pronunciate dai tribunali civili o militari, senza riguardo alla gravità della pena inflitta;
+Nel casellario sono iscritti:
 
+- a. le condanne per crimini o delitti pronunciate dai tribunali civili o militari, senza riguardo alla gravità della pena inflitta;
 - b. le condanne per contravvenzioni previste dal CP o da altre leggi federali quando sia stata pronunciata la pena dell’arresto;
 - c. le condanne a una multa superiore a 500 franchi per contravvenzioni al CP o ad altre leggi federali, laddove l’autorità giudicante è autorizzata o obbligata a pronunciare, in caso di nuovo reato, una multa di un determinato ammontare minimo o, oltre alla multa, una pena di arresto o di detenzione;
 - d. le comunicazioni provenienti dall’estero circa condanne ivi pronunciate e sottoposte all’obbligo dell’iscrizione a norma del CP e della presente ordinanza;
-- e. il fatto che una condanna è stata pronunciata con il beneficio condizionale della pena o con un periodo di prova per la cancellazione della multa (art. 41, 49 e 96 CP nonché art. 32 e 34 CPM [^art_9-1]);
-- f. i fatti che rendono necessaria la modifica di iscrizioni: 1. la cancellazione della sentenza (art. 41, 49, 80, 94, 95, 96 e 99 CP nonché art. 32, 34 e 59 CPM); nel caso dell’articolo 49 numero 4 CP anche l’eventuale rifiuto di cancellazione,
+- e. il fatto che una condanna è stata pronunciata con il beneficio condizionale della pena o con un periodo di prova per la cancellazione della multa (art. 41, 49 e 96 CP nonché art. 32 e 34 CPM[^art_9-1]);
+- f. i fatti che rendono necessaria la modifica di iscrizioni:
+- 1. la cancellazione della sentenza (art. 41, 49, 80, 94, 95, 96 e 99 CP nonché art. 32, 34 e 59 CPM); nel caso dell’articolo 49 numero 4 CP anche l’eventuale rifiuto di cancellazione,
 - 2. la revoca o il rifiuto della revoca della sospensione condizionale della pena, l’ammonimento e la protrazione del periodo di prova (art. 41 e 96 CP nonché art. 32 CPM),
-- 3. la reintegrazione nella capacità ad esercitare una carica o un ufficio, nell’esercizio della potestà dei genitori o della tutela, come anche la revoca dell’interdizione di esercitare una professione, un’industria o un commercio (art. 77-79 CP e art. 58 CPM);
-- g. i fatti che concernono l’esecuzione delle pene o misure: 1. le decisioni dell’autorità giudicante secondo gli articoli 42 numero 5, 43 numeri 3 e 5, 44 numeri 3 e 5, 45 numeri 3 e 6, 93 e 100<sup>ter</sup> numeri 3 e 4 CP,
+- 3. la reintegrazione nella capacità ad esercitare una carica o un ufficio, nell’esercizio della potestà dei genitori o della tutela, come anche la revoca dell’interdizione di esercitare una professione, un’industria o un commercio (art. 77–79 CP e art. 58 CPM);
+- g. i fatti che concernono l’esecuzione delle pene o misure:
+- 1. le decisioni dell’autorità giudicante secondo gli articoli 42 numero 5, 43 numeri 3 e 5, 44 numeri 3 e 5, 45 numeri 3 e 6, 93 e 100<sup>ter</sup> numeri 3 e 4 CP,
 - 2. le decisioni delle autorità competenti o esecutive secondo gli articoli 38, 42 numero 4, 43 numero 4, 44 numero 4, 45 numeri 2-4, 94, 94<sup>bis</sup>, 95 numeri 4 e 5 e 100<sup>ter</sup> numeri 1 e 2 CP nonché giusta l’articolo 31 CPM,
 - 3. la grazia e l’amnistia;
 - h. le richieste di autorità giudiziarie penali di estratti del casellario giudiziale nell’ambito di procedimenti penali pendenti in Svizzera per crimini o delitti.
@@ -163,8 +179,9 @@ Nel casellario sono iscritti: a. le condanne per crimini o delitti pronunciate d
 
 ### Art. 12 Iscrizioni escluse <a id="art-12"></a>
 
-Nel casellario non sono iscritte: a. le condanne per le quali si è rinunciato a infliggere una pena o si è esentato dalla medesima;
+Nel casellario non sono iscritte:
 
+- a. le condanne per le quali si è rinunciato a infliggere una pena o si è esentato dalla medesima;
 - b. le misure e le pene disciplinari inflitte ai fanciulli;
 - c. le multe inflitte per contravvenzioni; sono fatti salvi gli articoli 9 lettera c e 10 capoverso 2;
 - d. la commutazione delle multe in arresto;
@@ -184,8 +201,9 @@ Nel casellario non sono iscritte: a. le condanne per le quali si è rinunciato a
 
 ### Art. 14 Eliminazione delle iscrizioni <a id="art-14"></a>
 
-Sono eliminate dal casellario le iscrizioni sulle seguenti persone, condanne o procedimenti penali pendenti: a. le persone la cui morte è comunicata da un’autorità;
+Sono eliminate dal casellario le iscrizioni sulle seguenti persone, condanne o procedimenti penali pendenti:
 
+- a. le persone la cui morte è comunicata da un’autorità;
 - b. le persone che hanno compiuto gli 80 anni;
 - c. le condanne a una pena privativa della libertà non superiore a tre mesi o a una multa: un anno dopo la cancellazione secondo gli articoli 80 e 99 CP o l’articolo 59 CPM[^art_14-1];
 - d. le condanne a una pena privativa della libertà condizionalmente sospesa: cinque anni dopo il periodo di prova per pene non superiori a tre mesi; dieci anni dopo tale periodo per pene di oltre tre fino a diciotto mesi, se l’iscrizione è stata cancellata in base agli articoli 41 numero 4 o 96 CP o all’articolo 32 numero 4 CPM;
@@ -206,8 +224,9 @@ Sono eliminate dal casellario le iscrizioni sulle seguenti persone, condanne o p
 
 ### Art. 16 Dati <a id="art-16"></a>
 
-<sup>1</sup> I dati personali sono i seguenti: a. numero d’identità (numero sistematico progressivo);
+<sup>1</sup> I dati personali sono i seguenti:
 
+- a. numero d’identità (numero sistematico progressivo);
 - b. cognome, cognome di nascita, nome;
 - c. data, luogo e Paese di nascita;
 - d. sesso;
@@ -222,38 +241,42 @@ Sono eliminate dal casellario le iscrizioni sulle seguenti persone, condanne o p
 - m. statuto di soggiorno dello straniero;
 - n. data di mutazione.
 
-<sup>2</sup> I dati concernenti le false identità sono i seguenti: a. cognome, nome;
+<sup>2</sup> I dati concernenti le false identità sono i seguenti:
 
+- a. cognome, nome;
 - b. data di nascita.
 
-<sup>3</sup> I dati sulle richieste di autorità giudiziarie penali di estratti del casellario nell’ambito di procedimenti penali pendenti in Svizzera sono i seguenti: a. numero d’identità;
+<sup>3</sup> I dati sulle richieste di autorità giudiziarie penali di estratti del casellario nell’ambito di procedimenti penali pendenti in Svizzera sono i seguenti:
 
+- a. numero d’identità;
 - b. data dell’informazione;
 - c. autorità richiedente;
 - d. numero di riferimento usato dall’autorità richiedente;
 - e. imputazione.
 
-<sup>4</sup> I dati sulle condanne sono i seguenti: a. numero della sentenza (numero sistematico progressivo);
+<sup>4</sup> I dati sulle condanne sono i seguenti:
 
+- a. numero della sentenza (numero sistematico progressivo);
 - b. data della sentenza, della notifica e autorità giudicante;
 - c. data della sentenza di prima istanza e autorità di prima istanza;
 - d. numero di riferimento usato dall’autorità giudicante;
-- e. Cantone d’esecuzione;
-- f. in contradittorio, in contumacia, decreto d’accusa;
+- e. Cantone d’esecuzione; f. in contradittorio, in contumacia, decreto d’accusa;
 - g. sentenza iniziale, complementare, parzialmente complementare;
 - h. tipo e forma del reato;
 - i. tasso alcolemico;
 - j. data della perpetrazione (data o periodo)
 - k. tipo e durata della pena principale;
-- l. ammontare e valuta delle multe; m. durata del periodo di prova;
+- l. ammontare e valuta delle multe;
+- m. durata del periodo di prova;
 - n. misura;
 - o. durata in giorni del carcere preventivo computato;
 - p. menzione di un’eventuale norma di condotta;
 - q. tipo e durata della pena accessoria, con o senza sospensione condizionale;
 - r. regole relative alla misura della pena.
 
-<sup>5</sup> I dati sulle decisioni successive che costituiscono parte integrante dei dati sulle condanne sono i seguenti: a. numero della decisione (numero sistematico progressivo);
+<sup>5</sup> I dati sulle decisioni successive che costituiscono parte integrante dei dati sulle condanne sono i seguenti:
 
+- a. numero della decisione (numero sistematico progressivo);
 - b. data della decisione, della notifica;
 - c. autorità giudicante;
 - d. tipo di decisione;
@@ -267,8 +290,9 @@ Sono eliminate dal casellario le iscrizioni sulle seguenti persone, condanne o p
 - l. grazia;
 - m. pena successiva secondo l’articolo 100<sup>ter</sup> CP.
 
-<sup>6</sup> I dati concernenti richieste a casellari giudiziali stranieri sono i seguenti: a. motivo della richiesta;
+<sup>6</sup> I dati concernenti richieste a casellari giudiziali stranieri sono i seguenti:
 
+- a. motivo della richiesta;
 - b. menzione di un’eventuale detenzione;
 - c. autorità richiedente e data della richiesta;
 - d. autorità straniera richiesta.
@@ -315,7 +339,9 @@ Se ha dubbi circa l’esattezza delle indicazioni o se queste sono incomplete, l
 
 ### Art. 23 Obbligo d’informazione degli uffici di stato civile e del controllo <a id="art-23"></a>
 
-degli abitanti Gli uffici di stato civile e del controllo degli abitanti sono tenuti a fornire gratuitamente informazioni alle autorità abilitate al trattamento dei dati nel casellario per stabilire i dati personali da trattare.
+degli abitanti
+
+Gli uffici di stato civile e del controllo degli abitanti sono tenuti a fornire gratuitamente informazioni alle autorità abilitate al trattamento dei dati nel casellario per stabilire i dati personali da trattare.
 
 ## Sezione 5: Estratti del casellario
 
@@ -401,144 +427,280 @@ Art. 123 cpv. 1 lett. c
 
 Abrogata
 
-Entrata in vigore
-
 [^art_34-1]: RS 741.51
 
-### Art. 35 <a id="art-35"></a>
+### PS A A A A A A A A A – –
 
-La presente ordinanza entra in vigore il 1° gennaio 2000.
+### SCC M M M M M M M A A A –
+
+### EP A A A A A A A A A A – Cantoni GP M M M M M M M A A A –
+
+### DPIO A A A A A A A A A A –
+
+### UFDS A A A A A A A A A – –
+
+### UFR A A A A A A A A A A –
+
+### GrPE A A A A A A A A A A –
+
+### PF A A A A A A A A A A –
+
+### MPC A A A A A A A A A A –
+
+#### Art. 35 Entrata in vigore <a id="art-35"></a>
+
+La presente ordinanza entra in vigore il 1° gennaio 2000. Allegato<sup>25</sup> (art. 17, cpv. 2)
 
 ## Diritto di trattamento dei dati memorizzati nel casellario
 
-A  = consultazione M = iscrizione (prima iscrizione o mutazione)
+15
 
-| Nome del campo dei dati | Confederazione | Cantoni |
+| PS | A | A A | A A | A | A | A |
+|---|---|---|---|---|---|---|
+
+– – – – –
+
+SCC
+
+| M | M M | M M M M | M | M |
+|---|---|---|---|---|
+| A | A | A | A |
+| EP | M M |
+| A | A A | A A A A A | A | A | A |
+
+Cantoni
+
+| GP | M | M M | M M M M | M | M |
+|---|---|---|---|---|---|
+| A | A | A | A |
+
+DPIO
+
+| A | A A | A A | A | A | A |
+|---|---|---|---|---|---|
+
+– – – – –
+
+UFDS
+
+| A | A A | A A | A | A | A |
+|---|---|---|---|---|---|
+
+– – – – –
+
+UFR
+
+| A | A A | A A | A A A A A | A | A | A |
+|---|---|---|---|---|---|---|
+
+GrPE
+
+| A | A A | A A A A A | A | A | A |
+|---|---|---|---|---|---|
+| – | – |
+| PF | A | A A | A A | A A A A A | A | A | A |
+
+MPC
+
+| A | A A | A A | A A A A A | A | A | A |
+|---|---|---|---|---|---|---|
+
+GM
+
+| M M | M M M M | M | M |
+|---|---|---|---|
+| A | A A | A | A |
+
+UFDS- CITT
+
+| A | A A | A A | A | A | A |
+|---|---|---|---|---|---|
+
+– – – – –
+
+Confederazione <sup>UFP-</sup>
+
+| IP | A | A A | A A | A A A A A | A | A | A |
+|---|---|---|---|---|---|---|---|
+
+UFG- CG
+
+| M | M M | M | M |
+|---|---|---|---|
+| A | A | A A A A A | A |
+
+nell'ambito di procedimenti penali
+
+- 3. Richieste di autorità giudiziarie Menzione di un’eventuale domanda Statuto soggiorno dello straniero penali di estratti del casellario pendente al casellario giudiziale Data sentenza, notifica, autorità Data sentenza di prima istanza, Numero sentenza (numero sistematico progressivo) autorità di prima istanza Data dell’informazione
+- 2. Dati personali falsi pendenti in Svizzera Nome del campo dei dati Autorità richiedente Numero riferimento Data di mutazione Numero d’identità Cognome, nome Data di nascita Informatizzato 4. Condanne Imputazione giudicante straniero
+
+| PS | A A A | A | A | A | A A A A A A | A | A | A |
+|---|---|---|---|---|---|---|---|---|
+
+–
+
+SCC
+
+| M | M | M | M M M | M M M M M M | M | M |
+|---|---|---|---|---|---|---|
+| A | A |
+
+EP
+
+| A A A | A | A | A | A A A A A A | A | A | A |
+|---|---|---|---|---|---|---|---|
+
+–
+
+Cantoni
+
+| GP | M | M | M | M M M | M M M M M M | M | M |
+|---|---|---|---|---|---|---|---|
+| A | A |
+
+DPIO
+
+| A A A | A | A | A | A A A A A A | A | A | A |
+|---|---|---|---|---|---|---|---|
+
+–
+
+UFDS
+
+| A A A | A | A | A | A A A A A A | A | A | A |
+|---|---|---|---|---|---|---|---|
+
+–
+
+UFR
+
+| A A A | A | A | A | A A A A A A | A | A | A |
+|---|---|---|---|---|---|---|---|
+
+–
+
+GrPE
+
+| A A A | A | A | A | A A A A A A | A | A | A |
+|---|---|---|---|---|---|---|---|
+
+–
+
+| PF | A A A | A | A | A | A A A A A A | A | A | A |
+|---|---|---|---|---|---|---|---|---|
+
+–
+
+MPC
+
+| A A A | A | A | A | A A A A A A | A | A | A |
+|---|---|---|---|---|---|---|---|
+
+–
+
+GM
+
+| M M M | M | M M M | M M M M M M | M | M | A |
+|---|---|---|---|---|---|---|
+
+UFDS- CITT
+
+| A A A | A | A | A | A A A A A A | A | A | A |
+|---|---|---|---|---|---|---|---|
+
+–
+
+Confederazione <sup>UFP-</sup>
+
+| IP | A A A | A | A | A | A A A A A A | A | A | A |
+|---|---|---|---|---|---|---|---|---|
+
+–
+
+UFG- CG
+
+| M M M | M | M M M | M M M M M M | M | M | A |
+|---|---|---|---|---|---|---|
+
+accessoria, con o senza sospensione In presenza, in contumacia, decreto Sentenza iniziale, complementare, Ammontare e valuta delle multe Durata del carcere preventivo Menzione di eventuali norme parzialmente complementare Tipo, durata pena principale Durata del periodo di prova Numero decisione (numero Regole relative alla misura
+
+| Data della perpetrazione | Tipo e durata della pena | sistematico progressivo) |
 |---|---|---|
-| UFP- | UFP- | UFDS- | GM | MPC | PF | GrPE | UFR | UFDS | DPIO | GP | EP | SCC | PS | UCS |
-| CG | IP | CITT |
-| Data di mutazione | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 
-2\. Dati personali falsi
+- 5. Decisioni successive Numero di riferimento Tipo e forma del reato Cantone d’esecuzione Casellario giudiziale <sup>Nome del campo dei dati</sup> Tasso alcolemico (data o periodo) condizionale di condotta della pena d’accusa Misura 17
 
-| Cognome, nome | M | A | A | M | A | A | A | A | A | A | M | M | M | A | A |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Data di nascita | M | A | A | M | A | A | A | A | A | A | M | M | M | A | A |
+PS M M M M
 
-3\. Richieste di autorità giudiziarie penali di estratti del casellario nell'ambito di procedimenti penali pendenti in Svizzera
+| A A A A A A | A A | A | A A A |
+|---|---|---|---|
 
-| Numero d’identità | A | A | – | A | A | A | A | A | – | – | A | A | A | – | – |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Data dell’informazione | A | A | – | M | A | A | A | A | – | – | M | A | M | – | – |
-| Autorità richiedente | A | A | – | M | A | A | A | A | – | – | M | A | M | – | – |
-| Numero riferimento | A | A | – | M | A | A | A | A | – | – | M | A | M | – | – |
-| Imputazione | A | A | – | M | A | A | A | A | – | – | M | A | M | – | – |
+SCC
 
-4\. Condanne
+| M M M M M M | M M | M | M M M | M M M M |
+|---|---|---|---|---|
+| EP | M M M M M M | M M | M | M | M | M M M M |
 
-| Numero sentenza (numero | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+A
 
-sistematico progressivo)
+Cantoni
 
-| Data sentenza, notifica, autorità | M | A | A | M | A | A | A | A | A | A | M | A | M | A | A |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| GP | M M M M M M | M M | M | M | M | M M M M |
+|---|---|---|---|---|---|---|
 
-giudicante
+A
 
-| Data sentenza di prima istanza, | M | A | A | M | A | A | A | A | A | A | M | A | M | A | A |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+DPIO
 
-autorità di prima istanza
+| A A A A A A | A A | A | A A A | A A A A |
+|---|---|---|---|---|
 
-| Numero di riferimento | M | A | A | M | A | A | A | A | A | A | M | A | M | A | A |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Cantone d’esecuzione | M | A | A | M | A | A | A | A | A | A | A | A | A | A | A |
-| In presenza, in contumacia, decreto | M | A | A | M | A | A | A | A | A | A | M | A | M | A | A |
+UFDS M M M M
 
-d’accusa
+| A A A A A A | A A | A | A A A |
+|---|---|---|---|
 
-| Nome del campo dei dati | Confederazione | Cantoni |
+UFR M M M M
+
+| A A A A A A | A A | A | A A A |
+|---|---|---|---|
+
+GrPE
+
+| A A A A A A | A A | A | A A A |
+|---|---|---|---|
+
+– – – –
+
+| PF | A A A A A A | A A | A | A A A | A A A A |
+|---|---|---|---|---|---|
+
+MPC
+
+| A A A A A A | A A | A | A A A | A A A A |
+|---|---|---|---|---|
+
+GM
+
+| M M M M M M | M M | M | M M M | M M M M |
+|---|---|---|---|---|
+
+UFDS- CITT
+
+| A A A A A A | A A | A | A A A | A A A A |
+|---|---|---|---|---|
+| Confederazione | UFP- |
+| IP | A A A A A A | A A | A | A A A | A A A A |
+
+UFG- CG
+
+| M M M M M M | M M | M | M M M | M M M M |
+|---|---|---|---|---|
+
+Menzione di un’eventuale detenzione
+
+- 6. Richieste al casellario giudiziale Data della decisione, della notifica Espulsione giudiziaria eseguita, Menzione di eventuali norme Durata del periodo di prova, Pena eseguita, non eseguita Autorità straniera richiesta Autorità richiedente, data Pena successiva giusta Data della liberazione Motivo della richiesta Nome del campo dei dati Autorità giudicante l’articolo 100<sup>ter</sup> CP Durata computata Tipo di decisione Informatizzato del patronato non eseguita di condotta straniero Misura Grazia Divisione della protezione delle informazioni e delle opere/ controlli di sicurezza relativi alle persone Autorità cantonali preposte all’esecuzione penale Ufficio federale di giustizia Casellario giudiziale Ufficio federale degli stranieri Cittadinanza Ministero pubblico della Confederazione Autorità cantonali della giustizia penale Uffici cantonali di circolazione stradale Servizio di coordinamento cantonale Ufficio federale di polizia Interpol Gruppo del personale dell’esercito Polizia cantonale degli stranieri Ufficio federale degli stranieri Ufficio federale dei rifugiati Giustizia militare Polizia federale Casellario giudiziale Abbreviazioni: UFDS-CITT UFG-CG UFP-IP UFDS DPIO MPC GrPE
+
+| UFR | SCC | UCS |
 |---|---|---|
-| UFP- | UFP- | UFDS- | GM | MPC | PF | GrPE | UFR | UFDS | DPIO | GP | EP | SCC | PS | UCS |
-| CG | IP | CITT |
-| Sentenza iniziale, complementare, | M | A | A | M | A | A | A | A | A | A | M | A | M | A | A |
 
-parzialmente complementare
-
-| Tipo e forma del reato | M | A | A | M | A | A | A | A | A | A | M | A | M | A | A |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Tasso alcolemico | M | – | – | M | – | – | – | – | – | – | M | – | M | – | – |
-| Data della perpetrazione | M | A | A | M | A | A | A | A | A | A | M | A | M | A | A |
-
-(data o periodo)
-
-| Tipo, durata pena principale | M | A | A | M | A | A | A | A | A | A | M | A | M | A | A |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Ammontare e valuta delle multe | M | A | A | M | A | A | A | A | A | A | M | A | M | A | A |
-| Durata del periodo di prova | M | A | A | M | A | A | A | A | A | A | M | A | M | A | A |
-| Misura | M | A | A | M | A | A | A | A | A | A | M | A | M | A | A |
-| Durata del carcere preventivo | M | A | A | M | A | A | A | A | A | A | M | A | M | A | A |
-| Menzione di eventuali norme | M | A | A | M | A | A | A | A | A | A | M | A | M | A | A |
-
-di condotta
-
-| Tipo e durata della pena | M | A | A | M | A | A | A | A | A | A | M | A | M | A | A |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-
-accessoria, con o senza sospensione condizionale
-
-| Regole relative alla misura | M | A | A | M | A | A | A | A | A | A | M | A | M | A | A |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-
-della pena
-
-5\. Decisioni successive
-
-| Numero decisione (numero | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-
-sistematico progressivo)
-
-| Data della decisione, della notifica | M | A | A | M | A | A | A | A | A | A | M | M | M | A | A |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Autorità giudicante | M | A | A | M | A | A | A | A | A | A | M | M | M | A | A |
-| Tipo di decisione | M | A | A | M | A | A | A | A | A | A | M | M | M | A | A |
-| Data della liberazione | M | A | A | M | A | A | A | A | A | A | M | M | M | A | A |
-| Nome del campo dei dati | Confederazione | Cantoni |
-| UFP- | UFP- | UFDS- | GM | MPC | PF | GrPE | UFR | UFDS | DPIO | GP | EP | SCC | PS | UCS |
-| CG | IP | CITT |
-| Pena eseguita, non eseguita | M | A | A | M | A | A | A | A | A | A | M | M | M | A | A |
-| Espulsione giudiziaria eseguita, | M | A | A | M | A | A | A | A | A | A | M | M | M | A | A |
-
-non eseguita
-
-| Misura | M | A | A | M | A | A | A | A | A | A | M | M | M | A | A |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Durata del periodo di prova, | M | A | A | M | A | A | A | A | A | A | M | M | M | A | A |
-
-del patronato
-
-| Menzione di eventuali norme | M | A | A | M | A | A | A | A | A | A | M | M | M | A | A |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-
-di condotta
-
-| Durata computata | M | A | A | M | A | A | A | A | A | A | M | M | M | A | A |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Grazia | M | A | A | M | A | A | A | A | A | A | A | A | M | A | A |
-| Pena successiva giusta | M | A | A | M | A | A | A | A | A | A | M | M | M | A | A |
-
-l’articolo 100<sup>ter</sup> CP
-
-6\. Richieste al casellario giudiziale straniero
-
-| Motivo della richiesta | M | A | A | M | A | A | – | M | M | A | M | M | M | M | – |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Menzione di un’eventuale detenzione | M | A | A | M | A | A | – | M | M | A | M | M | M | M | – |
-| Autorità richiedente, data | M | A | A | M | A | A | – | M | M | A | M | M | M | M | – |
-| Autorità straniera richiesta | M | A | A | M | A | A | – | M | M | A | M | M | M | M | – |
-
-Abbreviazioni:
-
-UFP-CG Ufficio federale di polizia Casellario giudiziale UFP-IP Ufficio federale di polizia Interpol UFDS-CITT Ufficio federale degli stranieri Cittadinanza GM Giustizia militare MPC Ministero pubblico della Confederazione PF Polizia federale GrPE Gruppo del personale dell’esercito UFR Ufficio federale dei rifugiati UFDS Ufficio federale degli stranieri DPIO Divisione della protezione delle informazioni e delle opere/ controlli di sicurezza relativi alle persone GP Autorità cantonali della giustizia penale EP Autorità cantonali preposte all’esecuzione penale SCC Servizio di coordinamento cantonale PS Polizia cantonale degli stranieri UCS Uffici cantonali di circolazione stradale
+GM GP EP PF PS
