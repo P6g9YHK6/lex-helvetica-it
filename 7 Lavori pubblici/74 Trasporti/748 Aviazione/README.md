@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Atti
 
@@ -29,4 +29,5 @@
 | [748.216.1](748.216.1%20Ordinanza%20dell%27UFAC%20sui%20contrassegni%20degli%20aeromobili%20%28OCA%29.md) | Ordinanza dell'UFAC del 6 settembre 1984 sui contrassegni degli aeromobili (OCA) | OCA | 1984-11-01 | 2000-11-01 ([RU 2000 2488](https://fedlex.data.admin.ch/eli/oc/2000/396)) |
 | [748.222.1](748.222.1%20Ordinanza%20del%20DATEC%20concernente%20le%20licenze%20del%20personale%20aeronavigante%20che%20non%20sono%20disciplinate%E2%80%A6%20%281975%29.md) | Ordinanza del DATEC del 25 marzo 1975 concernente le licenze del personale aeronavigante che non sono disciplinate o armonizzate a livello europeo |  | 1975-05-01 | 2000-05-01 ([RU 2000 1435](https://fedlex.data.admin.ch/eli/oc/2000/225)) |
 | [748.222.2](748.222.2%20Ordinanza%20del%20DATEC%20concernente%20le%20licenze%20JAR-FCL%20per%20piloti%20d%27aeroplano%20e%20d%27elicottero%20%28OJAR-FCL%29.md) | Ordinanza del DATEC del 14 aprile 1999 concernente le licenze JAR-FCL per piloti d'aeroplano e d'elicottero (OJAR-FCL) | OJAR-FCL | 1999-05-01 | 2000-01-01 ([RU 2000 23](https://fedlex.data.admin.ch/eli/oc/2000/8)) |
+| [748.222.4](748.222.4%20Ordinanza%20del%20DATEC%20sulla%20certificazione%20di%20simulatori%20di%20volo%20che%20non%20sono%20disciplinati%E2%80%A6%20%28OJAR-FSTD%29.md) | Ordinanza del DATEC del 30 aprile 2003 sulla certificazione di simulatori di volo che non sono disciplinati dal regolamento (UE) n. 1178/2011 (OJAR-FSTD) | OJAR-FSTD | 2003-05-15 | 2003-05-15 ([RU 2003 1139](https://fedlex.data.admin.ch/eli/oc/2003/194)) |
 | [748.941](748.941%20Ordinanza%20del%20DATEC%20sulle%20categorie%20speciali%20di%20aeromobili%20%28OACS%29%20%281994%29.md) | Ordinanza del DATEC del 24 novembre 1994 sulle categorie speciali di aeromobili (OACS) | OACS | 1995-01-01 | 2001-06-01 ([RU 2001 1392](https://fedlex.data.admin.ch/eli/oc/2001/195)) |
