@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [732.013](732.013%20Ordinanza%20concernente%20il%20fondo%20per%20lo%20spegnimento%20di%20impianti%20nucleari%20%28Ordinanza%20concernente%E2%80%A6.md) | Ordinanza del 5 dicembre 1983 concernente il fondo per lo spegnimento di impianti nucleari (Ordinanza concernente il fondo di spegnimento, OFSpe) | OFSpe | 1984-01-01 | 2001-01-01 ([RU 2001 78](https://fedlex.data.admin.ch/eli/oc/2001/14)) |
 | [732.014](732.014%20Ordinanza%20sul%20Fondo%20di%20smaltimento%20delle%20scorie%20radioattive%20prodotte%20dalle%20centrali%20nucleari%E2%80%A6.md) | Ordinanza del 6 marzo 2000 sul Fondo di smaltimento delle scorie radioattive prodotte dalle centrali nucleari (Ordinanza sul Fondo di smaltimento, OFSma) | OFSma | 2000-04-01 | 2001-01-01 ([RU 2000 1027](https://fedlex.data.admin.ch/eli/oc/2000/159)) |
 | [732.44](732.44%20Legge%20federale%20sulla%20responsabilit%C3%A0%20civile%20in%20materia%20nucleare%20%28LRCN%29.md) | Legge federale del 18 marzo 1983 sulla responsabilità civile in materia nucleare (LRCN) | LRCN | 1984-01-01 | 2001-01-01 ([RU 2000 2355](https://fedlex.data.admin.ch/eli/oc/2000/374)) |
 | [732.441](732.441%20Ordinanza%20sulla%20responsabilit%C3%A0%20civile%20in%20materia%20nucleare%20%28ORCN%29.md) | Ordinanza del 5 dicembre 1983 sulla responsabilità civile in materia nucleare (ORCN) | ORCN | 1984-01-01 | 2000-04-01 ([RU 2000 1033](https://fedlex.data.admin.ch/eli/oc/2000/160)) |
