@@ -8,6 +8,6 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [823.11](823.11%20Legge%20federale%20sul%20collocamento%20e%20il%20personale%20a%20prestito%20%28Legge%20sul%20collocamento%2C%20LC%29.md) | Legge federale del 6 ottobre 1989 sul collocamento e il personale a prestito (Legge sul collocamento, LC) | LC | 1991-07-01 | 2001-01-01 ([RU 2000 2355](https://fedlex.data.admin.ch/eli/oc/2000/374)) |
+| [823.11](823.11%20Legge%20federale%20sul%20collocamento%20e%20il%20personale%20a%20prestito%20%28Legge%20sul%20collocamento%2C%20LC%29.md) | Legge federale del 6 ottobre 1989 sul collocamento e il personale a prestito (Legge sul collocamento, LC) | LC | 1991-07-01 | 2002-12-01 ([RU 2002 3666](https://fedlex.data.admin.ch/eli/oc/2002/560)) |
 | [823.111](823.111%20Ordinanza%20sul%20collocamento%20e%20il%20personale%20a%20prestito%20%28Ordinanza%20sul%20collocamento%2C%20OC%29.md) | Ordinanza del 16 gennaio 1991 sul collocamento e il personale a prestito (Ordinanza sul collocamento, OC) | OC | 1991-07-01 | 2001-01-01 ([RU 2000 2903](https://fedlex.data.admin.ch/eli/oc/2000/505)) |
 | [823.114](823.114%20Ordinanza%20sul%20sistema%20d%27informazione%20in%20materia%20di%20servizio%20di%20collocamento%20e%20di%20statistica%E2%80%A6%20%28O-COLSTA%29.md) | Ordinanza del 14 dicembre 1992 sul sistema d'informazione in materia di servizio di collocamento e di statistica del mercato del lavoro (O-COLSTA) | O-COLSTA | 1993-01-01 | 2000-04-01 ([RU 2000 1227](https://fedlex.data.admin.ch/eli/oc/2000/198)) |
