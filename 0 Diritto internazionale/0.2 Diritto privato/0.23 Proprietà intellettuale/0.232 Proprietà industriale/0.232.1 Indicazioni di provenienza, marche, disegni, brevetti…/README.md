@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [0.232.11](0.232.11%20Indicazioni%20di%20provenienza%2C%20marche/) | Indicazioni di provenienza, marche | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.232.11%20Indicazioni%20di%20provenienza%2C%20marche/0.232.112.936.7%20Dichiarazione%20con%20la%20Gran%20Bretagna%20sulla%20protezione%20reciproca%20delle%20marche%20di%20fabbrica%E2%80%A6%20%281880%29.md">0.232.112.936.7</a> Dichiarazione del 6 novembre 1880 tra la Svizzera e la Gran Bretagna sulla protezione reciproca delle marche di fabbrica e di commercio</details> |
+| [0.232.14](0.232.14%20Brevetti%20d%27invenzione/) | Brevetti d'invenzione | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.232.14%20Brevetti%20d%27invenzione/0.232.149.136%20Convenzione%20con%20la%20Germania%20riguardante%20la%20reciproca%20protezione%20dei%20brevetti%2C%20disegni%2C%20modelli%E2%80%A6%20%281892%29.md">0.232.149.136</a> Convenzione del 13 aprile 1892 fra la Svizzera e la Germania riguardante la reciproca protezione dei brevetti, disegni, modelli e marchi</details> |
