@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [0.748.127.191.27](0.748.127.191.27%20Accordo%20con%20l%27Algeria%20concernente%20i%20trasporti%20aerei%20regolari%20%281963%29.md) | Accordo del 18 giugno 1963 tra la Svizzera e l'Algeria concernente i trasporti aerei regolari |  | 1967-06-13 | 1967-06-13 ([RU 1967 1095](https://fedlex.data.admin.ch/eli/oc/1967/1061_1101_1095)) |
 | [0.748.127.191.63](0.748.127.191.63%20Accordo%20concernente%20le%20aviolinee%20con%20l%27Austria%20%281949%29.md) | Accordo del 19 dicembre 1949 concernente le aviolinee tra la Svizzera e l'Austria |  | 1949-12-19 | 1949-12-19 ([RU 1950 40](https://fedlex.data.admin.ch/eli/oc/1950/40_40_40)) |
 | [0.748.127.191.72](0.748.127.191.72%20Accordo%20con%20il%20Belgio%20concernente%20i%20trasporti%20aerei%20%281960%29.md) | Accordo del 24 marzo 1960 tra la Svizzera e il Belgio concernente i trasporti aerei |  | 1961-11-27 | 1961-11-27 ([RU 1961 1115](https://fedlex.data.admin.ch/eli/oc/1961/1067_1089_1115)) |
+| [0.748.127.191.74](0.748.127.191.74%20Accordo%20con%20la%20Repubblica%20del%20Dahomey%20concernente%20i%20trasporti%20aerei%20regolari%20%281975%29.md) | Accordo del 6 novembre 1975 tra la Confederazione Svizzera e la Repubblica del Dahomey concernente i trasporti aerei regolari |  | 1976-11-12 | 1976-11-12 ([RU 1976 2745](https://fedlex.data.admin.ch/eli/oc/1976/2745_2745_2745)) |
 | [0.748.127.192.18](0.748.127.192.18%20Accordo%20con%20la%20Repubblica%20del%20Burundi%20concernente%20i%20trasporti%20aerei%20regolari%20%281974%29.md) | Accordo del 10 gennaio 1974 tra la Confederazione Svizzera e la Repubblica del Burundi concernente i trasporti aerei regolari |  | 1975-05-29 | 1975-05-29 ([RU 1975 1311](https://fedlex.data.admin.ch/eli/oc/1975/1311_1311_1311)) |
 | [0.748.127.192.36](0.748.127.192.36%20Accordo%20con%20la%20Repubblica%20Centro%20Africana%20concernente%20i%20trasporti%20aerei%20regolari%20%281973%29.md) | Accordo del 9 marzo 1973 tra la Confederazione Svizzera e la Repubblica Centro Africana concernente i trasporti aerei regolari |  | 1976-07-20 | 1976-07-20 ([RU 1975 565](https://fedlex.data.admin.ch/eli/oc/1975/565_565_565)) |
 | [0.748.127.192.63](0.748.127.192.63%20Accordo%20con%20la%20Repubblica%20di%20Colombia%20concernente%20i%20trasporti%20aerei%20regolari%20%281971%29.md) | Accordo del 29 novembre 1971 fra la Confederazione Svizzera e la Repubblica di Colombia concernente i trasporti aerei regolari |  | 1974-11-21 | 1974-11-21 ([RU 1974 2236](https://fedlex.data.admin.ch/eli/oc/1974/2236_2236_2236)) |
