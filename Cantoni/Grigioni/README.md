@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Settori
 
@@ -15,4 +15,4 @@
 | [5](5%20Igiene%2C%20lavoro%2C%20diritto%20sociale/) | Igiene, lavoro, diritto sociale | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="5%20Igiene%2C%20lavoro%2C%20diritto%20sociale/50%20Sanit%C3%A0/">50</a> Sanità (2)</details> |
 | [7](7%20Finanze%2C%20regalie/) | Finanze, regalie | <details><summary>7 atti, mostra il contenuto</summary>📂 <a href="7%20Finanze%2C%20regalie/72%20Imposte/">72</a> Imposte (5)<br>📂 <a href="7%20Finanze%2C%20regalie/76%20Regalia%20della%20pesca/">76</a> Regalia della pesca (2)</details> |
 | [8](8%20Pianificazione%2C%20costruzioni%2C%20economia%20idrica%2C%20protezione%E2%80%A6/) | Pianificazione, costruzioni, economia idrica, protezione delle acque, protezione dell'ambiente, assicurazione fabbricati e dei danni causati dalla natura, stime, trasporti | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="8%20Pianificazione%2C%20costruzioni%2C%20economia%20idrica%2C%20protezione%E2%80%A6/80%20Pianificazione%2C%20costruzioni/">80</a> Pianificazione, costruzioni (1)</details> |
-| [9](9%20Economia%20pubblica/) | Economia pubblica | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="9%20Economia%20pubblica/93%20Incremento%20economico%2C%20commercio%2C%20industria%2C%20artigianato/">93</a> Incremento economico, commercio, industria, artigianato (1)</details> |
+| [9](9%20Economia%20pubblica/) | Economia pubblica | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="9%20Economia%20pubblica/91%20Agricoltura/">91</a> Agricoltura (1)<br>📂 <a href="9%20Economia%20pubblica/93%20Incremento%20economico%2C%20commercio%2C%20industria%2C%20artigianato/">93</a> Incremento economico, commercio, industria, artigianato (1)</details> |
