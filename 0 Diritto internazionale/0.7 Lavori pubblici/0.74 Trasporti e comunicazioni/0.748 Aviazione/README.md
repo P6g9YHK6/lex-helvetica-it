@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 117](https://img.shields.io/badge/Atti-117-A3261F)
+![Atti: 118](https://img.shields.io/badge/Atti-118-A3261F)
 
 ## Atti
 
@@ -76,6 +76,7 @@
 | [0.748.127.195.98](0.748.127.195.98%20Accordo%20concernente%20i%20servizi%20aerei%20con%20la%20Norvegia%20%281954%29.md) | Accordo del 30 dicembre 1954 concernente i servizi aerei tra la Svizzera e la Norvegia |  | 1957-04-04 | 1997-02-12 ([RU 1957 443](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.127.196.16](0.748.127.196.16%20Accordo%20con%20il%20Sultanato%20di%20Oman%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20All.%29.md) | Accordo del 27 settembre 1986 tra la Confederazione Svizzera e il Sultanato di Oman concernente il traffico aereo di linea (con All.) |  | 1993-02-04 | 1993-02-04 ([RU 1993 1930](https://fedlex.data.admin.ch/eli/oc/1993/1930_1930_1930)) |
 | [0.748.127.196.21](0.748.127.196.21%20Accordo%20con%20la%20Repubblica%20dell%27Uzbekistan%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 14 luglio 1994 tra la Confederazione Svizzera e la Repubblica dell'Uzbekistan concernente il traffico aereo di linea (con all.) |  | 1997-04-11 | 1997-04-11 ([RU 2002 525](https://fedlex.data.admin.ch/eli/oc/2002/119)) |
+| [0.748.127.196.23](0.748.127.196.23%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Islamica%20del%20Pakistan%20concernente%20il%20traffico%20aereo%E2%80%A6%20%282001%29.md) | Accordo del 10 marzo 2001 tra il Consiglio federale svizzero e il Governo della Repubblica Islamica del Pakistan concernente il traffico aereo di linea (con allegato) |  | 2002-11-11 | 2002-11-11 ([RU 2003 3318](https://fedlex.data.admin.ch/eli/oc/2003/463)) |
 | [0.748.127.196.27](0.748.127.196.27%20Accordo%20concernente%20i%20servizi%20aerei%20con%20la%20Repubblica%20di%20Panama%20%281964%29.md) | Accordo del 21 aprile 1964 concernente i servizi aerei tra la Confederazione Svizzera e la Repubblica di Panama |  | 1966-03-29 | 1966-03-29 ([RU 1966 735](https://fedlex.data.admin.ch/eli/oc/1966/715_743_735)) |
 | [0.748.127.196.32](0.748.127.196.32%20Accordo%20con%20la%20Repubblica%20del%20Paraguay%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20All.%29.md) | Accordo del 5 giugno 1985 tra la Confederazione Svizzera e la Repubblica del Paraguay concernente il traffico aereo di linea (con All.) |  | 1987-11-06 | 1987-11-06 ([RU 1987 1626](https://fedlex.data.admin.ch/eli/oc/1987/1626_1626_1626)) |
 | [0.748.127.196.36](0.748.127.196.36%20Accordo%20provvisorio%20concernente%20le%20aviolinee%20con%20i%20Paesi%20Bassi%20%281949%29.md) | Accordo provvisorio del 7 marzo 1949 concernente le aviolinee tra la Svizzera e i Paesi Bassi |  | 1949-03-07 | 1962-11-01 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
