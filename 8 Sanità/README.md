@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Settori
 
@@ -10,5 +10,5 @@
 |---|---|---|
 | [81](81%20Sanit%C3%A0/) | Sanità | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="81%20Sanit%C3%A0/818%20Lotta%20contro%20le%20malattie/">818</a> Lotta contro le malattie (1)</details> |
 | [82](82%20Lavoro/) | Lavoro | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="82%20Lavoro/821%20Contratto%20di%20lavoro/">821</a> Contratto di lavoro (1)</details> |
-| [83](83%20Assicurazione%20sociale/) | Assicurazione sociale | <details><summary>8 atti, mostra il contenuto</summary>📂 <a href="83%20Assicurazione%20sociale/831%20Assicurazione%20per%20la%20vecchiaia%2C%20i%20superstiti%20e%20l%27invalidit%C3%A0/">831</a> Assicurazione per la vecchiaia, i superstiti e l&#x27;invalidità (1)<br>📂 <a href="83%20Assicurazione%20sociale/832%20Assicurazione%20contro%20le%20malattie%20e%20gli%20infortuni/">832</a> Assicurazione contro le malattie e gli infortuni (7)</details> |
+| [83](83%20Assicurazione%20sociale/) | Assicurazione sociale | <details><summary>9 atti, mostra il contenuto</summary>📂 <a href="83%20Assicurazione%20sociale/831%20Assicurazione%20per%20la%20vecchiaia%2C%20i%20superstiti%20e%20l%27invalidit%C3%A0/">831</a> Assicurazione per la vecchiaia, i superstiti e l&#x27;invalidità (2)<br>📂 <a href="83%20Assicurazione%20sociale/832%20Assicurazione%20contro%20le%20malattie%20e%20gli%20infortuni/">832</a> Assicurazione contro le malattie e gli infortuni (7)</details> |
 | [85](85%20Assistenza/) | Assistenza | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="85%20Assistenza/857%20Consultori%20di%20gravidanza/">857</a> Consultori di gravidanza (1)</details> |
