@@ -3,8 +3,8 @@ sr: "700"
 title: "Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT)"
 short: "LPT"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20000901/it"
-version_date: "2000-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20030601/it"
+version_date: "2003-06-01"
 type: "Legge federale"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,11 +15,11 @@ source_format: "pdf-a"
 
 ## (Legge sulla pianificazione del territorio, LPT)[^legge_sulla_pianificazione_del_territori-1]
 
-del 22 giugno 1979 (Stato 22  agosto 2000)
+del 22 giugno 1979  (Stato 13  maggio 2003)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 22<sup>quater</sup>e 34<sup>sexies</sup> della Costituzione federale[^legge_sulla_pianificazione_del_territori-2];[^legge_sulla_pianificazione_del_territori-3] visto il messaggio del Consiglio federale del 27 febbraio 1978[^legge_sulla_pianificazione_del_territori-4],
+visti gli articoli 22<sup>quater</sup> e 34<sup>sexies</sup> della Costituzione federale[^legge_sulla_pianificazione_del_territori-2];[^legge_sulla_pianificazione_del_territori-3] visto il messaggio del Consiglio federale del 27 febbraio 1978[^legge_sulla_pianificazione_del_territori-4],
 
 decreta:
 
@@ -238,7 +238,7 @@ Edifici e impianti conformi alla zona agricola
 
 Divieto d’utilizzazione
 
-Edifici e impianti che non sono più utilizzati in conformità alla zona di destinazione e non possono essere destinati ad altro uso secondo gli articoli 24-24d non possono più essere utilizzati. Il divieto d’utilizzazione decade non appena essi possono essere utilizzati in modo conforme alla zona.
+Edifici e impianti che non sono più utilizzati in conformità alla zona di destinazione e non possono essere destinati ad altro uso secondo gli articoli 24–24d non possono più essere utilizzati. Il divieto d’utilizzazione decade non appena essi possono essere utilizzati in modo conforme alla zona.
 
 [^art_16b-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046; FF 1996 III 457).
 
@@ -395,11 +395,10 @@ Competenze cantonali
 
 <sup>1bis</sup> Essi stabiliscono i termini per le procedure necessarie a erigere, trasformare, mutare di destinazione edifici e impianti e ne disciplinano gli effetti.[^art_25-1]
 
-<sup>2</sup> Per tutti i progetti edilizi fuori delle zone edificabili, l’autorità cantonale competente decide se siano conformi alla zona o se un’eccezione possa essere autorizzata.
-
-<sup>17</sup>
+<sup>2</sup> Per tutti i progetti edilizi fuori delle zone edificabili, l’autorità cantonale competente decide se siano conformi alla zona o se un’eccezione possa essere autorizzata.[^art_25-2]
 
 [^art_25-1]: Introdotto dal n. I della LF del 6 ott. 1995 (RU 1996 965; FF 1994 III 971). Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046; FF 1996 III 457).
+[^art_25-2]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046; FF 1996 III 457).
 
 ### Art. 25a[^art_25a-1] <a id="art-25a"></a>
 
@@ -442,13 +441,7 @@ Zone di pianificazione
 
 ### Art. 28[^art_28-1] <a id="art-28"></a>
 
-Partecipazione alle spese d’elaborazione dei piani direttori
-
-<sup>1</sup> La Confederazione sussidia, nei limiti dei crediti stanziati, fino al 30 per cento le spese per i piani direttori.
-
-<sup>2</sup> L’Assemblea federale stanzia i mezzi finanziari mediante un credito d’impegno pluriennale.
-
-[^art_28-1]: Nuovo testo giusta il n. 14 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1).
+[^art_28-1]: Abrogato dal n. I della LF del 13 dic. 2002 (RU 2003 1021; FF 2002 6208).
 
 ### Art. 29 <a id="art-29"></a>
 
@@ -472,11 +465,11 @@ I Cantoni istituiscono un ufficio per la pianificazione del territorio.
 
 ### Art. 32 <a id="art-32"></a>
 
-Ufficio federale per lo sviluppo territoriale[^art_32-1]
+Ufficio federale dello sviluppo territoriale[^art_32-1]
 
-L’Ufficio federale per lo sviluppo territoriale è il servizio competente della Confederazione.
+L’Ufficio federale dello sviluppo territoriale è il servizio competente della Confederazione.
 
-[^art_32-1]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modificazione è stato tenuto conto in tutto il presente testo.
+[^art_32-1]: Nuova denominazione giusta il DCF non pubblicato del 17 mag. 2000. Di detta modificazione è stato tenuto conto in tutto il presente testo.
 
 ## Titolo quinto: Protezione giuridica
 
@@ -501,7 +494,7 @@ Diritto cantonale
 
 Diritto federale
 
-<sup>1</sup> Il ricorso di diritto amministrativo al Tribunale federale è ammesso contro le decisioni cantonali di ultima istanza concernenti indennità per restrizioni della proprietà (art. 5), conformità alla destinazione della zona di edifici o impianti fuori della zona edificabile nonché autorizzazioni ai sensi degli articoli 24-24d.[^art_34-1]
+<sup>1</sup> Il ricorso di diritto amministrativo al Tribunale federale è ammesso contro le decisioni cantonali di ultima istanza concernenti indennità per restrizioni della proprietà (art. 5), conformità alla destinazione della zona di edifici o impianti fuori della zona edificabile nonché autorizzazioni ai sensi degli articoli 24–24d.[^art_34-1]
 
 <sup>2</sup> Cantoni e Comuni sono legittimati a ricorrere.
 
