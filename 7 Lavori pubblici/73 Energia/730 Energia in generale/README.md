@@ -2,11 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [730.01](730.01%20Ordinanza%20sull%27energia%20%28OEn%29%20%281998%29.md) | Ordinanza sull'energia del 7 dicembre 1998 (OEn) | OEn | 1999-01-01 | 2004-07-01 ([RU 2004 3011](https://fedlex.data.admin.ch/eli/oc/2004/385)) |
+| [730.011.1](730.011.1%20Ordinanza%20del%20DATEC%20concernente%20le%20indicazioni%20dell%27etichetta%20Energia%20per%20le%20nuove%20automobili%20%28OEEA%29%20%282004%29.md) | Ordinanza del DATEC dell' 8 settembre 2004 concernente le indicazioni dell'etichetta Energia per le nuove automobili (OEEA) | OEEA | 2004-10-01 | 2004-10-01 ([RU 2004 4269](https://fedlex.data.admin.ch/eli/oc/2004/641)) |
 | [730.012.1](730.012.1%20Ordinanza%20sulla%20procedura%20di%20omologazione%20energetica%20per%20scaldacqua%2C%20serbatoi%20di%20accumulo%20dell%27acqua%E2%80%A6.md) | Ordinanza del 15 aprile 2003 sulla procedura di omologazione energetica per scaldacqua, serbatoi di accumulo dell'acqua calda e accumulatori di calore |  | 2003-05-01 | 2003-05-01 ([RU 2003 769](https://fedlex.data.admin.ch/eli/oc/2003/148)) |
