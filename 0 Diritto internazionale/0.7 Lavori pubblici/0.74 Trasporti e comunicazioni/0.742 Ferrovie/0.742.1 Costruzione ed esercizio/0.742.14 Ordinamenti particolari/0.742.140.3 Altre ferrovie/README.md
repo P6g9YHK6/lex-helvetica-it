@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [0.742.140.313.64](0.742.140.313.64%20Trattato%20con%20il%20Granducato%20di%20Baden%20per%20la%20congiunzione%20delle%20rispettive%20ferrovie%20presso%E2%80%A6%20%281875%29.md) | Trattato del 21 maggio 1875 tra la Svizzera e il Granducato di Baden per la congiunzione delle rispettive ferrovie presso Sciaffusa e presso Stühlingen |  | 1875-12-28 | 1985-10-07 ([RU 1985 1618](https://fedlex.data.admin.ch/eli/oc/1985/1618_1618_1618)) |
 | [0.742.140.313.67](0.742.140.313.67%20Accordo%20riguardante%20le%20linee%20ferroviarie%20germaniche%20su%20territorio%20svizzero%20%281953%29.md) | Accordo del 25 agosto 1953 riguardante le linee ferroviarie germaniche su territorio svizzero |  | 1953-09-01 | 1953-09-01 ([RU 1973 907](https://fedlex.data.admin.ch/eli/oc/1973/907_907_907)) |
 | [0.742.140.313.68](0.742.140.313.68%20Accordo%20concernente%20le%20ferrovie%20svizzere%20su%20territorio%20germanico%20%281967%29.md) | Accordo del 25 aprile 1967 concernente le ferrovie svizzere su territorio germanico |  | 1967-05-01 | 1967-05-01 ([RU 1989 1159](https://fedlex.data.admin.ch/eli/oc/1989/1159_1159_1159)) |
+| [0.742.140.313.69](0.742.140.313.69%20Accordo%20tra%20il%20Capo%20del%20Dipartimento%20federale%20dei%20trasporti%2C%20delle%20comunicazioni%20e%20delle%20energie%E2%80%A6%20%28NFTA%29.md) | Accordo del 6 settembre 1996 tra il Capo del Dipartimento federale dei trasporti, delle comunicazioni e delle energie e il Ministro dei trasporti della Repubblica federale di Germania sulla garanzia della capacità delle linee d'accesso nord alla nuova ferrovia transalpina (NFTA) |  | 1998-06-02 | 1998-06-02 ([RU 2000 1830](https://fedlex.data.admin.ch/eli/oc/2000/279)) |
 | [0.742.140.316.32](0.742.140.316.32%20Accordo%20con%20la%20Repubblica%20d%27Austria%20concernente%20il%20finanziamento%20della%20sistemazione%E2%80%A6%20%28Buchs-Salzburg%29.md) | Accordo del 22 luglio 1957 tra la Confederazione Svizzera e la Repubblica d'Austria concernente il finanziamento della sistemazione della linea dell'Arlberg (Buchs-Salzburg) |  | 1957-10-21 | 1957-10-21 ([RU 1957 929](https://fedlex.data.admin.ch/eli/oc/1957/895_905_929)) |
 | [0.742.140.316.321](0.742.140.316.321%20Convenzione%20tra%20le%20Ferrovie%20federali%20svizzere%20e%20le%20Ferrovie%20federali%20austriache%E2%80%A6%20%28Buchs-Salzburg%29.md) | Convenzione del 22 luglio 1957 tra le Ferrovie federali svizzere e le Ferrovie federali austriache concernente la sistemazione della linea dell'Arlberg (Buchs-Salzburg) |  | 1957-10-21 | 1957-10-21 ([RU 1957 935](https://fedlex.data.admin.ch/eli/oc/1957/900_911_935)) |
 | [0.742.140.334.91](0.742.140.334.91%20Convenzione%20con%20la%20Francia%20per%20determinare%20le%20condizioni%20di%20costruzione%E2%80%A6%20%28Dipartimento%20dell%27Alta%20Savoia%29.md) | Convenzione del 16 dicembre 1908 fra la Svizzera e la Francia per determinare le condizioni di costruzione e d'esercizio di una strada ferrata tra Martigny (Canton Vallese) e Chamonix (Dipartimento dell'Alta Savoia) |  | 1909-11-12 | 1909-11-12 ([RU 25 770](https://fedlex.data.admin.ch/eli/oc/25/777_831_770)) |
