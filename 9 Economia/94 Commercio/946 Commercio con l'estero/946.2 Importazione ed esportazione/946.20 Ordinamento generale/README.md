@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -13,5 +13,6 @@
 | [946.203](946.203%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20dei%20Taliban%20%28Afghanistan%29.md) | Ordinanza che istituisce provvedimenti nei confronti dei Taliban (Afghanistan) | Afghanistan | 2000-10-03 | 2001-04-12 ([RU 2001 1353](https://fedlex.data.admin.ch/eli/oc/2001/186)) |
 | [946.207](946.207%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20federale%20di%20Jugoslavia.md) | Ordinanza che istituisce provvedimenti nei confronti della Repubblica federale di Jugoslavia |  | 1999-07-16 | 2000-11-28 ([RU 2001 110](https://fedlex.data.admin.ch/eli/oc/2001/19)) |
 | [946.208](946.208%20Ordinanza%20su%20provvedimenti%20nei%20confronti%20della%20Libia.md) | Ordinanza del 12 gennaio 1994 su provvedimenti nei confronti della Libia |  | 1994-01-13 | 1999-04-08 ([RU 1999 1544](https://fedlex.data.admin.ch/eli/oc/1999/233)) |
+| [946.208.1](946.208.1%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Liberia.md) | Ordinanza del 27 giugno 2001 che istituisce provvedimenti nei confronti della Liberia |  | 2001-06-28 | 2001-06-28 ([RU 2001 1686](https://fedlex.data.admin.ch/eli/oc/2001/262)) |
 | [946.208.2](946.208.2%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20del%20Myanmar.md) | Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti del Myanmar |  | 2000-10-03 | 2000-10-03 ([RU 2000 2648](https://fedlex.data.admin.ch/eli/oc/2000/430)) |
 | [946.209](946.209%20Ordinanza%20che%20istituisce%20misure%20nei%20confronti%20della%20Sierra%20Leone.md) | Ordinanza dell'8 dicembre 1997 che istituisce misure nei confronti  della Sierra Leone |  | 1997-12-16 | 2000-09-01 ([RU 2000 2120](https://fedlex.data.admin.ch/eli/oc/2000/323)) |
