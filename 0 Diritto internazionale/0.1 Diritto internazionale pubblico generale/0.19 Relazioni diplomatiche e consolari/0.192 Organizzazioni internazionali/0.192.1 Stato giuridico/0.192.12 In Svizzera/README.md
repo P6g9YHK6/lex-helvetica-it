@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
+![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
 
 ## Atti
 
@@ -33,6 +33,7 @@
 | [0.192.122.52](0.192.122.52%20Accordo%20con%20l%27Organizzazione%20internazionale%20della%20Protezione%20Civile%20per%20determinare%20lo%20Statuto%E2%80%A6%20%281976%29.md) | Accordo del 10 marzo 1976 tra il Consiglio federale svizzero e l'Organizzazione internazionale della Protezione Civile per determinare lo Statuto giuridico di questa organizzazione in Svizzera |  | 1976-03-16 | 1976-03-16 ([RU 1977 1571](https://fedlex.data.admin.ch/eli/oc/1977/1571_1571_1571)) |
 | [0.192.122.632.3](0.192.122.632.3%20Accordo%20con%20l%27Associazione%20europea%20di%20libero%20scambio%20per%20determinare%20lo%20statuto%20giuridico%E2%80%A6%20%281961%29.md) | Accordo del 10 agosto 1961 tra il Consiglio federale svizzero e l'Associazione europea di libero scambio per determinare lo statuto giuridico di questa Associazione in Svizzera |  | 1961-08-10 | 1961-08-10 ([RU 1961 779](https://fedlex.data.admin.ch/eli/oc/1961/749_763_779)) |
 | [0.192.122.632.31](0.192.122.632.31%20Scambio%20di%20lettere%20con%20l%27Associazione%20europea%20di%20libero%20scambio%20concernente%20lo%20statuto%20fiscale%E2%80%A6%20%281961%29.md) | Scambio di lettere del 10 agosto 1961 tra la Svizzera e l'Associazione europea di libero scambio concernente lo statuto fiscale dei funzionari svizzeri al servizio di questa Associazione |  | 1961-08-10 | 1961-08-10 ([RU 1992 2382](https://fedlex.data.admin.ch/eli/oc/1992/2382_2382_2382)) |
+| [0.192.122.931](0.192.122.931%20Accordo%20con%20l%27Associazione%20dei%20Paesi%20Esportatori%20di%20Minerali%20di%20Ferro%20per%20determinare%20lo%20statuto%E2%80%A6%20%281976%29.md) | Accordo del 9 dicembre 1976 tra il Consiglio federale svizzero e l'Associazione dei Paesi Esportatori di Minerali di Ferro per determinare lo statuto giuridico di questa associazione in Svizzera |  | 1976-12-28 | 1976-12-28 ([RU 1977 1580](https://fedlex.data.admin.ch/eli/oc/1977/1580_1580_1580)) |
 | [0.192.122.935](0.192.122.935%20Scambio%20di%20lettere%20concernente%20lo%20statuto%20giuridico%20in%20Svizzera%20del%20Comitato%20intergovernativo%E2%80%A6%20%281954%29.md) | Scambio di lettere del 7 apr./3 maggio 1954 concernente lo statuto giuridico in Svizzera del Comitato intergovernativo per le migrazioni europee |  | 1954-05-03 | 1954-05-03 ([RU 1956 1153](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
 | [0.192.122.971](0.192.122.971%20Convenzione%20concernente%20la%20Banca%20dei%20regolamenti%20internazionali%20%28con%20carta%20costitutiva%20e%20statuto%E2%80%A6%20%281930%29.md) | Convenzione del 20 gennaio 1930 concernente la Banca dei regolamenti internazionali (con carta costitutiva e statuto della Banca) |  | 1930-02-26 | 1969-12-10 ([RU 1970 464](https://fedlex.data.admin.ch/eli/oc/1970/463_464_464)) |
 | [0.192.122.974](0.192.122.974%20Accordo%20sullo%20statuto%20giuridico%20in%20Svizzera%20della%20Banca%20europea%20d%27investimento%20%281972%29.md) | Accordo del 24 marzo 1972 sullo statuto giuridico in Svizzera della Banca europea d'investimento |  | 1971-08-01 | 1974-07-01 ([RU 1972 2600](https://fedlex.data.admin.ch/eli/oc/1972/2764_2820_2600)) |
