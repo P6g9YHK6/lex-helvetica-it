@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -19,3 +19,4 @@
 | [0.453](0.453%20Convenzione%20sul%20commercio%20internazionale%20delle%20specie%20di%20fauna%20e%20di%20flora%20selvatiche%E2%80%A6%20%28con%20All.%201-4%29.md) | Convenzione del 3 marzo 1973 sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione (con All. 1-4) |  | 1975-07-01 | 2000-07-19 ([RU 2001 1978](https://fedlex.data.admin.ch/eli/oc/2001/302)) |
 | [0.455](0.455%20Convenzione%20per%20la%20conservazione%20della%20vita%20selvatica%20e%20dei%20suoi%20biotopi%20in%20Europa%20%28con%20All.%29.md) | Convenzione del 19 settembre 1979 per la conservazione della vita selvatica e dei suoi biotopi in Europa (con All.) |  | 1982-06-01 | 1999-03-06 ([RU 2008 3257](https://fedlex.data.admin.ch/eli/oc/2008/439)) |
 | [0.456](0.456%20Convenzione%20europea%20per%20la%20protezione%20degli%20animali%20da%20compagnia%20%281987%29.md) | Convenzione europea del 13 novembre 1987 per la protezione degli animali da compagnia |  | 1994-06-01 | 2002-02-25 ([RU 2002 3504](https://fedlex.data.admin.ch/eli/oc/2002/524)) |
+| [0.457](0.457%20Convenzione%20europea%20sulla%20protezione%20degli%20animali%20vertebrati%20usati%20a%20fini%20sperimentali%20o%20ad%E2%80%A6%20%281986%29.md) | Convenzione europea del 18 marzo 1986 sulla protezione degli animali vertebrati usati a fini sperimentali o ad altri fini scientifici |  | 1994-06-01 | 2004-08-04 ([RU 2004 5001](https://fedlex.data.admin.ch/eli/oc/2004/760)) |
