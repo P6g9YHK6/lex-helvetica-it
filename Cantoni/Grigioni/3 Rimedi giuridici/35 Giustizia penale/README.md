@@ -2,16 +2,19 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [350.035](350.035%20Concordato%20sull%27assistenza%20giudiziaria%20e%20la%20cooperazione%20intercantonale%20in%20materia%20penale.md) | Concordato sull'assistenza giudiziaria e la cooperazione intercantonale in materia penale |  | 1996-08-06 | 1996-08-06 |
+| [350.050](350.050%20Ordinanza%20sull%27organizzazione%20e%20la%20gestione%20della%20Procura%20pubblica.md) | Ordinanza sull'organizzazione e la gestione della Procura pubblica |  | 1998-10-27 | 1998-10-27 |
 | [350.070](350.070%20Ordinanza%20sulla%20cooperazione%20di%20medici%20al%20procedimento%20penale%20e%20sull%27accertamento%20delle%20cause%E2%80%A6.md) | Ordinanza sulla cooperazione di medici al procedimento penale e sull'accertamento delle cause di decessi fuori dell'ordinario |  | 1975-01-01 | 1975-01-01 |
+| [350.100](350.100%20Ordinanza%20concernente%20la%20riscossione%20di%20multe%20regolamentari%20sul%20posto.md) | Ordinanza concernente la riscossione di multe regolamentari sul posto |  | 1998-10-27 | 1998-10-27 |
 | [350.140](350.140%20Ordinanza%20sui%20certificati%20di%20buona%20condotta.md) | Ordinanza sui certificati di buona condotta |  | 1992-09-01 | 1992-09-01 |
 | [350.320](350.320%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sugli%20esplosivi.md) | Ordinanza d'esecuzione della legge federale sugli esplosivi del 25 marzo 1977 | OE del Gran Consiglio della legge sugli esplosivi | 1995-02-28 | 1995-02-28 |
+| [350.325](350.325%20Ordinanza%20d%27esecuzione%20del%20diritto%20federale%20sugli%20esplosivi.md) | Ordinanza d'esecuzione del diritto federale sugli esplosivi | Ordinanza cantonale sugli esplosivi, OCEspl | 1998-10-27 | 1998-10-27 |
 | [350.330](350.330%20Ordinanza%20sul%20deposito%20di%20armi%2C%20esplosivi%20e%20mezzi%20di%20accensione.md) | Ordinanza sul deposito di armi, esplosivi e mezzi di accensione |  | 1983-03-24 | 1983-03-24 |
 | [350.400](350.400%20Concordato%20dei%20Cantoni%20della%20Svizzera%20orientale%20sull%27esecuzione%20delle%20pene%20e%20delle%20misure.md) | Concordato del 29 ottobre 2004 dei Cantoni della Svizzera orientale sull'esecuzione delle pene e delle misure |  | 1989-01-01 | 1989-01-01 |
 | [350.410](350.410%20Disposizioni%20esecutive%20della%20convenzione%20dei%20Cantoni%20della%20Svizzera%20orientale%20concernente%E2%80%A6.md) | Disposizioni esecutive della convenzione dei Cantoni della Svizzera orientale concernente l'esecuzione delle pene e delle misure privative della libertà personale |  | 1995-11-17 | 1995-11-17 |
