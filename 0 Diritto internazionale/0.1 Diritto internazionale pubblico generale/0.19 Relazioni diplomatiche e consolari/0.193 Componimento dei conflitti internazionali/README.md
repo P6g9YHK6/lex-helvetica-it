@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -23,3 +23,4 @@
 | [0.193.416.54](0.193.416.54%20Trattato%20di%20conciliazione%2C%20di%20regolamento%20giudiziario%20e%20d%27arbitrato%20con%20il%20Portogallo%20%281928%29.md) | Trattato del 17 ottobre 1928 di conciliazione, di regolamento giudiziario e d'arbitrato tra la Svizzera e il Portogallo |  | 1929-11-09 | 1929-11-09 ([RU 45 494](https://fedlex.data.admin.ch/eli/oc/45/506_532_494)) |
 | [0.193.416.63](0.193.416.63%20Trattato%20di%20conciliazione%2C%20di%20regolamento%20giudiziario%20e%20d%27arbitrato%20obbligatori%20con%20la%20Rumenia%20%281926%29.md) | Trattato del 3 febbraio 1926 di conciliazione, di regolamento giudiziario e d'arbitrato obbligatori tra la Svizzera e la Rumenia |  | 1926-08-27 | 1926-08-27 ([RU 42 400](https://fedlex.data.admin.ch/eli/oc/42/521_550_400)) |
 | [0.193.417.141](0.193.417.141%20Trattato%20di%20conciliazione%20con%20la%20Svezia%20%281924%29.md) | Trattato di conciliazione del 2 giugno 1924 tra la Svizzera e la Svezia |  | 1925-02-14 | 1925-02-14 ([RU 41 207](https://fedlex.data.admin.ch/eli/oc/41/207_211_207)) |
+| [0.193.417.41](0.193.417.41%20Trattato%20di%20conciliazione%2C%20di%20regolamento%20giudiziario%20e%20di%20arbitrato%20con%20la%20Cecoslovacchia%20%281929%29.md) | Trattato di conciliazione, di regolamento giudiziario e di arbitrato del 20 settembre 1929 tra la Svizzera e la Cecoslovacchia |  | 1930-06-07 | 1930-06-07 ([RU 46 320](https://fedlex.data.admin.ch/eli/oc/46/310_314_320)) |
