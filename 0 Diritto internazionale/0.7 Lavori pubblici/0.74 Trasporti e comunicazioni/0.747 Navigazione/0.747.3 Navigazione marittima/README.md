@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -18,4 +18,5 @@
 | [0.747.341.2](0.747.341.2%20Convenzione%20internazionale%20del%201978%20sugli%20standard%20di%20addestramento%2C%20abilitazione%20e%20tenuta%E2%80%A6%20%281978%29.md) | Convenzione internazionale del 1978 sugli standard di addestramento, abilitazione e tenuta della guardia per i marittimi, del 7 luglio 1978 (con allegato) |  | 1988-03-15 | 2004-10-28 ([RU 2005 1303](https://fedlex.data.admin.ch/eli/oc/2005/195)) |
 | [0.747.356.1](0.747.356.1%20Convenzione%20d%27Atene%20del%201974%20relativa%20al%20trasporto%20per%20mare%20di%20passeggeri%20e%20dei%20loro%20bagagli%20%281974%29.md) | Convenzione d'Atene del 1974 relativa al trasporto per mare di passeggeri e dei loro bagagli, del 13 dicembre 1974 |  | 1988-03-14 | 2004-09-03 ([RU 2005 1307](https://fedlex.data.admin.ch/eli/oc/2005/196)) |
 | [0.747.363.321](0.747.363.321%20Convenzione%20sul%20regolamento%20internazionale%20del%201972%20per%20prevenire%20gli%20abbordi%20in%20mare%20%28con%20R%20e%20All.%29.md) | Convenzione del 20 ottobre 1972 sul regolamento internazionale del 1972 per prevenire gli abbordi in mare (con R e All.) |  | 1977-07-15 | 2004-10-28 ([RU 2005 1311](https://fedlex.data.admin.ch/eli/oc/2005/198)) |
+| [0.747.363.4](0.747.363.4%20Convenzione%20internazionale%20del%201989%20sull%27assistenza%20%281989%29.md) | Convenzione internazionale del 1989 sull'assistenza, del 28 aprile  1989 |  | 1996-07-14 | 2004-11-16 ([RU 2005 1317](https://fedlex.data.admin.ch/eli/oc/2005/201)) |
 | [0.747.396.54](0.747.396.54%20Accordo%20con%20il%20Portogallo%20concernente%20il%20trattamento%20delle%20imprese%20di%20navigazione%20%281958%29.md) | Accordo del 10 maggio 1958 tra la Svizzera e il Portogallo concernente il trattamento delle imprese di navigazione |  | 1958-07-30 | 1958-07-30 ([RU 1958 785](https://fedlex.data.admin.ch/eli/oc/1958/751_781_785)) |
