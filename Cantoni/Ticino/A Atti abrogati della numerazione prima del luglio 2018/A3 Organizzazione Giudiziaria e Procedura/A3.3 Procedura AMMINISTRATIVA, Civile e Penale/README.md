@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [3.3.2.1.1](3.3.2.1.1%20Concordato%20relativo%20all%E2%80%99%20esenzione%20dall%E2%80%99%20obbligo%20di%20prestar%20cauzione%20per%20le%20spese%20processuali.md) | Concordato relativo all’ esenzione dall’ obbligo di prestar cauzione per le spese processuali |  | 1903-11-20 | 1903-11-20 |
 | [3.3.3.4.1](3.3.3.4.1%20Decreto%20legislativo%20che%20regola%20la%20prescrizione%20in%20materia%20di%20contravvenzioni.md) | Decreto legislativo che regola la prescrizione in materia di contravvenzioni |  | 1947-08-05 | 1947-08-05 |
+| [3.3.4.1](3.3.4.1%20Legge%20che%20disciplina%20la%20scadenza%20dei%20termini%20di%20diritto%20cantonale.md) | Legge che disciplina la scadenza dei termini di diritto cantonale |  | 1965-01-26 | 1965-01-26 |
