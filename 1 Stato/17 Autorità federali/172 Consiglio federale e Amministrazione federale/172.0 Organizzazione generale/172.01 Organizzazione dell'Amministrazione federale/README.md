@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -11,4 +11,5 @@
 | [172.010.1](172.010.1%20Ordinanza%20sull%27organizzazione%20del%20Governo%20e%20dell%27Amministrazione%20%28OLOGA%29.md) | Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA) | OLOGA | 1999-01-01 | 1999-07-01 ([RU 1999 2179](https://fedlex.data.admin.ch/eli/oc/1999/344)) |
 | [172.010.21](172.010.21%20Ordinanza%20sulla%20gestione%20immobiliare%20e%20la%20logistica%20della%20Confederazione%20%28OILC%29.md) | Ordinanza del 14 dicembre 1998 sulla gestione immobiliare e la logistica della Confederazione (OILC) | OILC | 1999-01-01 | 1999-01-01 ([RU 1999 1167](https://fedlex.data.admin.ch/eli/oc/1999/154)) |
 | [172.010.59](172.010.59%20Ordinanza%20concernente%20la%20protezione%20delle%20applicazioni%20e%20dei%20sistemi%20informatici%E2%80%A6.md) | Ordinanza del 10 giugno 1991 concernente la protezione delle applicazioni e dei sistemi informatici nell'Amministrazione federale |  | 1991-06-15 | 1999-01-01 ([RU 1999 704](https://fedlex.data.admin.ch/eli/oc/1999/104)) |
+| [172.015](172.015%20Ordinanza%20sulla%20classificazione%20e%20il%20trattamento%20delle%20informazioni%20nel%20settore%20civile%E2%80%A6.md) | Ordinanza del 10 dicembre 1990 sulla classificazione e il trattamento delle informazioni nel settore civile dell'amministrazione |  | 1991-01-01 | 1999-10-01 ([RU 1999 2424](https://fedlex.data.admin.ch/eli/oc/1999/371)) |
 | [172.018](172.018%20Ordinanza%20sull%27attuazione%20di%20programmi%20e%20progetti%20ecologici%20d%27importanza%20globale%20nei%20Paesi%E2%80%A6.md) | Ordinanza del 14 agosto 1991 sull'attuazione di programmi e progetti ecologici d'importanza globale nei Paesi in sviluppo |  | 1991-08-15 | 1999-07-01 ([RU 2000 187](https://fedlex.data.admin.ch/eli/oc/2000/34)) |
