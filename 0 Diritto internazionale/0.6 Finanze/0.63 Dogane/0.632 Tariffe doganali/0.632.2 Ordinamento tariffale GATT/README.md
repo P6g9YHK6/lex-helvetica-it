@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 43](https://img.shields.io/badge/Atti-43-A3261F)
+![Atti: 44](https://img.shields.io/badge/Atti-44-A3261F)
 
 ## Atti
 
@@ -42,6 +42,7 @@
 | [0.632.293.361.2](0.632.293.361.2%20Elenco%20delle%20concessioni%20consentite%20dagli%20Stati%20Uniti%20d%27America%20alla%20Confederazione%20Svizzera%20%281961%29.md) | Elenco delle concessioni consentite dagli Stati Uniti d'America alla Confederazione Svizzera |  | 1963-01-01 | 1963-01-01 ([RU 1962 1727](https://fedlex.data.admin.ch/eli/oc/1962/1647_1705_1727)) |
 | [0.632.293.362](0.632.293.362%20Accordo%20con%20gli%20Stati%20Uniti%20concernente%20il%20formaggio%20%28con%20All.%29.md) | Accordo del 12 aprile 1979 fra la Svizzera e gli Stati Uniti concernente il formaggio (con All.) |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.293.362.1](0.632.293.362.1%20Scambio%20di%20lettere%20con%20gli%20Stati%20Uniti%20d%27America%20%281979%29.md) | Scambio di lettere del 12 aprile 1979 tra la Svizzera e gli Stati Uniti d'America |  | 1979-04-12 | 1979-04-12 ([RU 1979 2604](https://fedlex.data.admin.ch/eli/oc/1979/2599_2604_2604)) |
+| [0.632.293.363](0.632.293.363%20Scambio%20di%20lettere%20con%20gli%20Stati%20Uniti%20in%20merito%20a%20talune%20riduzioni%20tariffali%20addizionali%20%281979%29.md) | Scambio di lettere del 18/21 dicembre 1979 con gli Stati Uniti in merito a talune riduzioni tariffali addizionali |  | 1980-01-01 | 1980-01-01 ([RU 1980 1558](https://fedlex.data.admin.ch/eli/oc/1980/1558_1558_1558)) |
 | [0.632.293.451](0.632.293.451%20Aggiunta%20all%27accordo%20commerciale%20con%20la%20Finlandia%20%281958%29.md) | Aggiunta del 14 novembre 1958 all'accordo commerciale del 24 giugno 1927 tra la Svizzera e la Finlandia |  | 1960-01-01 | 1960-01-01 ([RU 1959 1806](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.293.451.1](0.632.293.451.1%20Elenco%20delle%20concessioni%20che%20la%20Finlandia%20fa%20alla%20Svizzera%20%281958%29.md) | Elenco delle concessioni che la Finlandia fa alla Svizzera |  | 1960-01-01 | 1960-01-01 ([RU 1959 1989](https://fedlex.data.admin.ch/eli/oc/1959/1912_1974_1989)) |
 | [0.632.293.671](0.632.293.671%20Elenco%20delle%20concessioni%20che%20il%20Regno%20Unito%20accorda%20alla%20Svizzera%20%28con%20Scambio%20di%20lettere%29.md) | Elenco delle concessioni che il Regno Unito accorda alla Svizzera (con Scambio di lettere) |  | 1959-03-09 | 1959-03-09 ([RU 1959 1806](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
