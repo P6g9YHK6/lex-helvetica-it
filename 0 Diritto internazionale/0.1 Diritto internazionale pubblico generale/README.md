@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Settori
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [0.13](0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/) | Confederazione, Cantoni e Stati finitimi | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/0.132%20Territorio/">0.132</a> Territorio (2)</details> |
 | [0.14](0.14%20Cittadinanza/) | Cittadinanza. Domicilio e dimora | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="0.14%20Cittadinanza/0.142%20Migrazione/">0.142</a> Migrazione (3)</details> |
+| [0.19](0.19%20Relazioni%20diplomatiche%20e%20consolari/) | Relazioni diplomatiche e consolari. Missioni speciali. Organizzazioni internazionali. Componimento dei conflitti. Riconduzione di accordi | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.19%20Relazioni%20diplomatiche%20e%20consolari/0.191%20Relazioni%20diplomatiche%20e%20consolari/">0.191</a> Relazioni diplomatiche e consolari. Missioni speciali (1)</details> |
