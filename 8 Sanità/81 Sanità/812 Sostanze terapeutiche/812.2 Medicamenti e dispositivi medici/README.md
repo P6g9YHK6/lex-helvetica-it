@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -17,5 +17,6 @@
 | [812.212.5](812.212.5%20Ordinanza%20sulla%20pubblicit%C3%A0%20dei%20medicamenti%20%28OPuM%29.md) | Ordinanza del 17 ottobre 2001 sulla pubblicità dei medicamenti (OPuM) | OPuM | 2002-01-01 | 2002-01-01 ([RU 2001 3477](https://fedlex.data.admin.ch/eli/oc/2001/519)) |
 | [812.213](812.213%20Ordinanza%20relativa%20ai%20dispositivi%20medici%20%28ODmed%29%20%282001%29.md) | Ordinanza del 17 ottobre 2001 relativa ai dispositivi medici (ODmed) | ODmed | 2002-01-01 | 2002-01-01 ([RU 2001 3487](https://fedlex.data.admin.ch/eli/oc/2001/520)) |
 | [812.214.11](812.214.11%20Ordinanza%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20concernente%20l%27emanazione%E2%80%A6.md) | Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee |  | 2002-01-01 | 2002-01-01 ([RU 2001 3008](https://fedlex.data.admin.ch/eli/oc/2001/443)) |
+| [812.214.2](812.214.2%20Ordinanza%20sulle%20sperimentazioni%20cliniche%20con%20agenti%20terapeutici%20%28OClin%29.md) | Ordinanza del 17 ottobre 2001 sulle sperimentazioni cliniche con agenti terapeutici (OClin) | OClin | 2002-01-01 | 2002-01-01 ([RU 2001 3511](https://fedlex.data.admin.ch/eli/oc/2001/521)) |
 | [812.215.4](812.215.4%20Ordinanza%20sul%20personale%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20%282001%29.md) | Ordinanza del 28 settembre 2001 sul personale dell'Istituto svizzero per gli agenti terapeutici |  | 2002-01-01 | 2002-01-01 ([RU 2001 3010](https://fedlex.data.admin.ch/eli/oc/2001/444)) |
 | [812.216](812.216%20Ordinanza%20concernente%20l%27organizzazione%20dell%27Istituto%20svizzero%20degli%20agenti%20terapeutici.md) | Ordinanza del 28 settembre 2001 concernente l'organizzazione dell'Istituto svizzero degli agenti terapeutici |  | 2002-01-01 | 2002-01-01 ([RU 2001 3025](https://fedlex.data.admin.ch/eli/oc/2001/445)) |
