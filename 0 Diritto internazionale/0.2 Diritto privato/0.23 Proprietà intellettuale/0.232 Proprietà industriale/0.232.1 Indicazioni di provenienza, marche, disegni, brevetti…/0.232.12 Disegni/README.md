@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -11,3 +11,4 @@
 | [0.232.121.13](0.232.121.13%20Protocollo%20di%20Ginevra%20relativo%20all%27Accordo%20dell%27Aia%20per%20il%20deposito%20internazionale%E2%80%A6%20%28con%20all.%29.md) | Protocollo di Ginevra del 29 agosto 1975 relativo all'Accordo dell'Aia per il deposito internazionale dei disegni e modelli industriali (con all.) |  | 1979-04-01 | 1984-08-01 ([RU 1979 607](https://fedlex.data.admin.ch/eli/oc/1979/607_607_607)) |
 | [0.232.121.2](0.232.121.2%20Accordo%20dell%27Aja%20concernente%20il%20deposito%20internazionale%20dei%20disegni%20o%20modelli%20industriali%E2%80%A6%20%281960%29.md) | Accordo dell'Aja concernente il deposito internazionale dei disegni o modelli industriali riveduto all'Aja il 28 novembre 1960 |  | 1984-08-01 | 2003-06-27 ([RU 2003 3533](https://fedlex.data.admin.ch/eli/oc/2003/505)) |
 | [0.232.121.3](0.232.121.3%20Accordo%20di%20Locarno%20istitutivo%20di%20una%20classificazione%20internazionale%20per%20i%20disegni%20e%20modelli%E2%80%A6%20%281968%29.md) | Accordo di Locarno dell'8 ottobre 1968 istitutivo di una classificazione internazionale per i disegni e modelli industriali |  | 1971-04-27 | 2003-08-06 ([RU 2003 3425](https://fedlex.data.admin.ch/eli/oc/2003/483)) |
+| [0.232.121.41](0.232.121.41%20Regolamento%20d%27esecuzione%20dell%27Atto%20di%20Ginevra%20relativo%20all%27Accordo%20dell%27Aja%E2%80%A6%20%28con%20dichiarazioni%20comuni%29.md) | Regolamento d'esecuzione del 2 luglio 1999 dell'Atto di Ginevra relativo all'Accordo dell'Aja concernente la registrazione internazionale dei disegni e modelli industriali e dichiarazioni comuni della Conferenza diplomatica (con dichiarazioni comuni) |  | 2003-12-23 | 2003-12-23 ([RU 2004 839](https://fedlex.data.admin.ch/eli/oc/2004/97)) |
