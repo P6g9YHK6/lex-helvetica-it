@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [935.400](935.400%20Ordinanza%20sui%20film.md) | Ordinanza sui film |  | 2000-06-01 | 2000-06-01 |
 | [935.480](935.480%20Accordo%20intercantonale%20concernente%20l%27organizzazione%20in%20comune%20di%20lotterie.md) | Accordo intercantonale concernente l'organizzazione in comune di lotterie |  | 1937-07-01 | 1937-07-01 |
 | [935.600](935.600%20Legge%20sugli%20apparecchi%20automatici%20da%20gioco%20e%20sugli%20esercizi%20da%20gioco.md) | Legge sugli apparecchi automatici da gioco e sugli esercizi da gioco |  | 2001-01-01 | 2001-01-01 |
+| [935.610](935.610%20Disposizioni%20esecutive%20relative%20alla%20legge%20sugli%20apparecchi%20automatici%20da%20gioco%20e%20sugli%20esercizi%E2%80%A6.md) | Disposizioni esecutive relative alla legge sugli apparecchi automatici da gioco e sugli esercizi da gioco |  | 2005-01-01 | 2005-01-01 |
