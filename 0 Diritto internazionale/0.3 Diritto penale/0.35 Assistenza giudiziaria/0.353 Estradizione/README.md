@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [0.353.3](0.353.3%20Convenzione%20europea%20per%20la%20repressione%20del%20terrorismo%20%281977%29.md) | Convenzione europea del 27 gennaio 1977 per la repressione del terrorismo |  | 1983-08-20 | 1983-08-20 ([RU 1983 1041](https://fedlex.data.admin.ch/eli/oc/1983/1041_1041_1041)) |
 | [0.353.915.8](0.353.915.8%20Trattato%20d%27estradizione%20con%20l%27Australia%20%281988%29.md) | Trattato d'estradizione del 22 luglio 1988 tra la Svizzera e l'Australia |  | 1991-01-01 | 1991-01-01 ([RU 1990 1648](https://fedlex.data.admin.ch/eli/oc/1990/1648_1648_1648)) |
 | [0.353.916.31](0.353.916.31%20Accordo%20con%20la%20Repubblica%20d%27Austria%20che%20completa%20la%20Convenzione%20europea%20di%20estradizione%20e%20ne%E2%80%A6%20%281972%29.md) | Accordo del 13 giugno 1972 tra la Confederazione Svizzera e la Repubblica d'Austria che completa la Convenzione europea di estradizione del 13 dicembre 1957 e ne agevola l'applicazione |  | 1974-12-14 | 1974-12-14 ([RU 1974 1996](https://fedlex.data.admin.ch/eli/oc/1974/1996_1996_1996)) |
+| [0.353.916.5](0.353.916.5%20Scambio%20di%20note%20con%20le%20Bahamas%20concernente%20l%27applicazione%20alle%20Bahamas%20del%20trattato%E2%80%A6%20%281992%29.md) | Scambio di note del 9/14 settembre 1992 tra la Svizzera e le Bahamas concernente l'applicazione alle Bahamas del trattato d'estradizione del 26 novembre 1880 tra la Svizzera e la Gran-Bretagna |  | 1992-09-14 | 1992-09-14 ([RU 1992 1846](https://fedlex.data.admin.ch/eli/oc/1992/1846_1846_1846)) |
 | [0.353.917.2](0.353.917.2%20Trattato%20con%20il%20Belgio%20per%20la%20reciproca%20estradizione%20dei%20delinquenti%20%281874%29.md) | Trattato del 13 maggio 1874 tra la Svizzera e il Belgio per la reciproca estradizione dei delinquenti |  | 1874-07-20 | 1984-11-01 ([RU 1984 1231](https://fedlex.data.admin.ch/eli/oc/1984/1231_1231_1231)) |
 | [0.353.917.21](0.353.917.21%20Scambio%20di%20note%20concernente%20l%27applicazione%20del%20Trattato%20belga-svizzero%20di%20estradizione%20al%20Congo%E2%80%A6%20%281938%29.md) | Scambio di note del 13/14 maggio 1938 concernente l'applicazione del Trattato belga-svizzero di estradizione al Congo belga e ai territori di Ruanda Urundi |  | 1938-08-13 | 1938-08-13 ([RU 54 391](https://fedlex.data.admin.ch/eli/oc/54/378_378_391)) |
 | [0.353.928.9](0.353.928.9%20Scambio%20di%20note%20concernente%20l%27applicazione%20con%20la%20Costa%20d%27Avorio%20del%20trattato%20concluso%20con%E2%80%A6%20%281988%29.md) | Scambio di note del 24 maggio/6 giugno 1988 concernente l'applicazione tra la Svizzera e la Costa d'Avorio del trattato del 9 luglio 1869 concluso tra la Svizzera e la Francia per la reciproca estradizione dei delinquenti |  | 1960-08-07 | 1960-08-07 ([RU 1988 1297](https://fedlex.data.admin.ch/eli/oc/1988/1297_1297_1297)) |
