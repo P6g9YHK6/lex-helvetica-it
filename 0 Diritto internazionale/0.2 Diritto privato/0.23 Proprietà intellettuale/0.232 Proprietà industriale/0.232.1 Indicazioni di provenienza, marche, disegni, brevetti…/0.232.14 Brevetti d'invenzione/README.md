@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.232.141.1](0.232.141.1%20Trattato%20di%20cooperazione%20in%20materia%20di%20brevetti%20%28PCT%29.md) | Trattato di cooperazione del 19 giugno 1970 in materia di brevetti (PCT) | PCT | 1978-01-24 | 2002-04-01 ([RU 2005 1507](https://fedlex.data.admin.ch/eli/oc/2005/228)) |
+| [0.232.142.2](0.232.142.2%20Convenzione%20sulla%20concessione%20di%20brevetti%20europei%20%28Convenzione%20sul%20brevetto%20europeo%29.md) | Convenzione del 5 ottobre 1973 sulla concessione di brevetti europei (Convenzione sul brevetto europeo) |  | 1977-10-07 | 2003-01-24 ([RU 2003 2229](https://fedlex.data.admin.ch/eli/oc/2003/331)) |
 | [0.232.142.21](0.232.142.21%20Regolamento%20di%20esecuzione%20della%20convenzione%20sulla%20concessione%20di%20brevetti%20europei%20%281973%29.md) | Regolamento di esecuzione del 5 ottobre 1973 della convenzione sulla concessione di brevetti europei |  | 1977-10-07 | 2002-01-02 ([RU 2007 3847](https://fedlex.data.admin.ch/eli/oc/2007/501)) |
 | [0.232.142.22](0.232.142.22%20Protocollo%20relativo%20alla%20competenza%20giurisdizionale%20e%20al%20riconoscimento%E2%80%A6%20%28Protocollo%20sul%20riconoscimento%29.md) | Protocollo del 5 ottobre 1973 relativo alla competenza giurisdizionale e al riconoscimento di decisioni vertenti sul diritto all'ottenimento del brevetto europeo (Protocollo sul riconoscimento) |  | 1977-10-07 | 1977-10-07 ([RU 1977 1832](https://fedlex.data.admin.ch/eli/oc/1977/1831_1831_1832)) |
 | [0.232.145.11](0.232.145.11%20Regolamento%20d%27esecuzione%20del%20Trattato%20di%20Budapest%20sul%20riconoscimento%20internazionale%20del%20deposito%E2%80%A6%20%281977%29.md) | Regolamento d'esecuzione del 28 aprile 1977 del Trattato di Budapest sul riconoscimento internazionale del deposito dei microrganismi ai fini della procedura in materia di brevetti |  | 1981-01-31 | 2002-10-02 ([RU 2004 1297](https://fedlex.data.admin.ch/eli/oc/2004/153)) |
