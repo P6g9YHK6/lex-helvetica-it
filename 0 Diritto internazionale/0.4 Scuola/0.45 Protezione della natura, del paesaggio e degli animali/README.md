@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.451.1](0.451.1%20Convenzione%20delle%20Nazioni%20Unite%20sulla%20lotta%20contro%20la%20desertificazione%20nei%20Paesi%20gravemente%E2%80%A6%20%281994%29.md) | Convenzione delle Nazioni Unite del 17 giugno 1994 sulla lotta contro la desertificazione nei Paesi gravemente colpiti dalla siccità e/o dalla desertificazione, in particolare in Africa (con Allegati) |  | 1996-12-26 | 1996-12-26 ([RU 2003 788](https://fedlex.data.admin.ch/eli/oc/2003/153)) |
+| [0.451.41](0.451.41%20Convenzione%20per%20la%20protezione%20del%20patrimonio%20mondiale%20culturale%20e%20naturale%20%281972%29.md) | Convenzione del 23 novembre 1972 per la protezione del patrimonio mondiale culturale e naturale |  | 1975-12-17 | 2004-06-09 ([RU 2004 3899](https://fedlex.data.admin.ch/eli/oc/2004/545)) |
 | [0.451.43](0.451.43%20Convenzione%20sulla%20diversit%C3%A0%20biologica%20%28con%20All.%29.md) | Convenzione del 5 giugno 1992 sulla diversità biologica (con All.) |  | 1995-02-19 | 2003-07-23 ([RU 2003 3787](https://fedlex.data.admin.ch/eli/oc/2003/545)) |
 | [0.451.431](0.451.431%20Protocollo%20di%20Cartagena%20sulla%20biosicurezza%20relativo%20alla%20Convenzione%20sulla%20diversit%C3%A0%E2%80%A6%20%28con%20all.%29.md) | Protocollo di Cartagena del 29 gennaio 2000 sulla biosicurezza relativo alla Convenzione sulla diversità biologica (con all.) |  | 2003-09-11 | 2003-12-09 ([RU 2004 3713](https://fedlex.data.admin.ch/eli/oc/2004/518)) |
 | [0.451.45](0.451.45%20Convenzione%20sulle%20zone%20umide%20d%27importanza%20internazionale%20segnatamente%20come%20habitat%20degli%20uccelli%E2%80%A6%20%281971%29.md) | Convenzione del 2 febbraio 1971 sulle zone umide d'importanza internazionale segnatamente come habitat degli uccelli acquatici e palustri |  | 1976-05-16 | 2004-03-19 ([RU 2004 3243](https://fedlex.data.admin.ch/eli/oc/2004/418)) |
