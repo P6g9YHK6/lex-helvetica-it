@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [747.224.111.2](747.224.111.2%20Regolamento%20di%20polizia%20per%20la%20navigazione%20sul%20Reno.md) | Regolamento di polizia per la navigazione sul Reno |  | 1995-10-01 | 2002-01-01 ([RU 2001 3389](https://fedlex.data.admin.ch/eli/oc/2001/509)) |
+| [747.224.111.2](747.224.111.2%20Regolamento%20di%20polizia%20per%20la%20navigazione%20sul%20Reno.md) | Regolamento di polizia per la navigazione sul Reno |  | 1995-10-01 | 2002-04-01 ([RU 2002 366](https://fedlex.data.admin.ch/eli/oc/2002/82)) |
 | [747.224.112](747.224.112%20Prescrizioni%20concernenti%20il%20colore%20e%20l%27intensit%C3%A0%20luminosa%20dei%20fuochi%20di%20bordo%2C%20come%20anche%E2%80%A6.md) | Prescrizioni del 31 maggio 1990 concernenti il colore e l'intensità luminosa dei fuochi di bordo, come anche l'ammissione di fanali di segnalazione per la navigazione sul Reno |  | 1991-01-01 | 2001-10-01 ([RU 2001 449](https://fedlex.data.admin.ch/eli/oc/2001/86)) |
 | [747.224.121](747.224.121%20Regolamento%20concernente%20il%20rilascio%20delle%20patenti%20del%20Reno%20%28Regolamento%20delle%20patenti%20del%20Reno%29%20%281996%29.md) | Regolamento del 28 novembre 1996 concernente il rilascio delle patenti del Reno (Regolamento delle patenti del Reno) |  | 1998-01-01 | 2002-04-01 ([RU 2001 2431](https://fedlex.data.admin.ch/eli/oc/2001/348)) |
 | [747.224.122](747.224.122%20Regolamento%20concernente%20il%20pilotaggio%20sul%20Reno%20tra%20Basilea%20e%20Mannheim-Ludwigshafen.md) | Regolamento del 24 aprile 1968 concernente il pilotaggio sul Reno tra Basilea e Mannheim-Ludwigshafen |  | 1968-10-01 | 1968-10-01 ([RU 1968 1216](https://fedlex.data.admin.ch/eli/oc/1968/1254_1301_1216)) |
