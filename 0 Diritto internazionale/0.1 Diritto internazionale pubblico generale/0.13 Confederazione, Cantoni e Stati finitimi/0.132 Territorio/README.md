@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -16,3 +16,4 @@
 | [0.132.136.511](0.132.136.511%20Dichiarazione%20scambiata%20con%20il%20Granducato%20di%20Baden%20relativamente%20ai%20fabbricati%20eretti%20alla%E2%80%A6%20%281893%29.md) | Dichiarazione dell'8 dicembre 1893 scambiata tra la Svizzera e il Granducato di Baden relativamente ai fabbricati eretti alla frontiera dei due Stati a Kreuzlingen |  | 1893-12-08 | 1893-12-08 ([RU 14 85](https://fedlex.data.admin.ch/eli/oc/14/82_73_85)) |
 | [0.132.136.52](0.132.136.52%20Convenzione%20con%20il%20Reich%20germanico%20concernente%20lo%20spostamento%20del%20confine%20tra%20il%20Cantone%E2%80%A6%20%281938%29.md) | Convenzione del 21 settembre 1938 tra la Svizzera e il Reich germanico concernente lo spostamento del confine tra il Cantone di Turgovia e il circondario della città di Costanza |  | 1939-06-13 | 1939-06-13 ([RU 55 424](https://fedlex.data.admin.ch/eli/oc/55/462_470_424)) |
 | [0.132.349.11](0.132.349.11%20Convenzione%20con%20la%20Francia%20per%20la%20determinazione%20dei%20confini%20tra%20il%20Mont%20Dolent%20e%20il%20lago%E2%80%A6%20%28con%20All.%29.md) | Convenzione del 10 giugno 1891 fra la Svizzera e la Francia per la determinazione dei confini tra il Mont Dolent e il lago di Ginevra (con All.) |  | 1902-11-22 | 1902-11-22 ([RU 19 423](https://fedlex.data.admin.ch/eli/oc/19/439_411_423)) |
+| [0.132.454.1](0.132.454.1%20Scambio%20di%20note%20e%205%20agosto%201937%20concernente%20la%20determinazione%20del%20confine%20italo-svizzero%E2%80%A6%20%281936%29.md) | Scambio di note del 10 dicembre 1936 e 5 agosto 1937 concernente la determinazione del confine italo-svizzero tra il Piz Lad e il Run Do o Cima Garibaldi |  | 1942-09-23 | 1942-09-23 ([RU 1969 1323](https://fedlex.data.admin.ch/eli/oc/1969/1308_1320_1323)) |
