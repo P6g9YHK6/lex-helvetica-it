@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Settori
 
@@ -15,6 +15,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.974.10](0.974.10%20Accordo%20con%20l%27Organizzazione%20delle%20Nazioni%20Unite%20per%20l%27alimentazione%20e%20l%27agricoltura%20concernente%E2%80%A6%20%281973%29.md) | Accordo del 29 ottobre 1973 tra il Consiglio federale svizzero e l'Organizzazione delle Nazioni Unite per l'alimentazione e l'agricoltura concernente la loro cooperazione nell'assistenza ai Paesi in via di sviluppo |  | 1973-10-29 | 1973-10-29 ([RU 1974 185](https://fedlex.data.admin.ch/eli/oc/1974/185_185_185)) |
 | [0.974.19](0.974.19%20Statuti%20della%20segreteria%20internazionale%20del%20servizio%20volontario%20%28ISVS%29.md) | Statuti della segreteria internazionale del servizio volontario (ISVS), del 19 febbraio 1965 |  | 1968-06-01 | 1968-06-01 ([RU 1972 148](https://fedlex.data.admin.ch/eli/oc/1972/144_148_148)) |
 | [0.974.219.8](0.974.219.8%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20Federativa%20del%20Brasile%20%281968%29.md) | Accordo di cooperazione tecnica e scientifica del 26 aprile 1968 tra la Confederazione svizzera e la Repubblica Federativa del Brasile |  | 1969-08-26 | 1969-08-26 ([RU 1969 1099](https://fedlex.data.admin.ch/eli/oc/1969/1077_1101_1099)) |
 | [0.974.224.5](0.974.224.5%20Accordo%20quadro%20di%20cooperazione%20scientifica%20e%20tecnica%20con%20la%20Repubblica%20del%20Cile%20%281968%29.md) | Accordo quadro di cooperazione scientifica e tecnica del 5 dicembre 1968 tra la Confederazione Svizzera e la Repubblica del Cile |  | 1969-10-02 | 1969-10-02 ([RU 1969 1109](https://fedlex.data.admin.ch/eli/oc/1969/1087_1111_1109)) |
