@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.192.120.11](0.192.120.11%20Scambio%20di%20lettere%20con%20l%27Organizzazione%20delle%20Nazioni%20Unite%20sui%20privilegi%20e%20le%20immunit%C3%A0%E2%80%A6%20%281946%29.md) | Scambio di lettere del 22 ottobre e 4 novembre 1946 tra la Svizzera e l'Organizzazione delle Nazioni Unite sui privilegi e le immunità di questa Organizzazione in Svizzera |  | 1946-11-04 | 1946-11-04 ([RU 1956 1153](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
+| [0.192.120.178](0.192.120.178%20Accordo%20conchiuso%20con%20il%20Segretario%20generale%20dell%27Organizzazione%20delle%20Nazioni%20Unite%20concernente%E2%80%A6%20%281956%29.md) | Accordo del 9 luglio 1956 conchiuso tra il Consiglio federale svizzero e il Segretario generale dell'Organizzazione delle Nazioni Unite concernente i servizi di radiocomunicazioni dell'Ufficio europeo delle Nazioni Unite |  | 1956-07-09 | 1956-07-09 ([RU 1956 1287](https://fedlex.data.admin.ch/eli/oc/1956/1193_1273_1287)) |
 | [0.192.120.242](0.192.120.242%20Accordo%20con%20l%27Organizzazione%20meteorologica%20mondiale%20per%20determinare%20lo%20statuto%20di%20questa%E2%80%A6%20%281955%29.md) | Accordo del 10 marzo 1955 tra il Consiglio federale svizzero e l'Organizzazione meteorologica mondiale per determinare lo statuto di questa organizzazione in Svizzera |  | 1951-12-20 | 1951-12-20 ([RU 1956 1155](https://fedlex.data.admin.ch/eli/oc/1956/1063_1143_1155)) |
 | [0.192.120.242.1](0.192.120.242.1%20Convenzione%20di%20esecuzione%20dell%27accordo%20conchiuso%20con%20l%27Organizzazione%20meteorologica%20mondiale%E2%80%A6%20%281955%29.md) | Convenzione di esecuzione del 10 marzo 1955 dell'accordo conchiuso tra il Consiglio federale svizzero e l'Organizzazione meteorologica mondiale per determinare lo statuto giuridico di questa organizzazione in Svizzera |  | 1955-03-10 | 1955-03-10 ([RU 1956 1162](https://fedlex.data.admin.ch/eli/oc/1956/1070_1150_1162)) |
 | [0.192.120.242.2](0.192.120.242.2%20Scambio%20di%20lettere%20con%20l%27Organizzazione%20Meteorologica%20Mondiale%20sullo%20statuto%20giuridico%20di%20questa%E2%80%A6%20%281955%29.md) | Scambio di lettere del 10 marzo 1955 tra la Svizzera e l'Organizzazione Meteorologica Mondiale sullo statuto giuridico di questa Organizzazione in Svizzera |  | 1955-03-10 | 1955-03-10 ([RU 1956 1153](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
