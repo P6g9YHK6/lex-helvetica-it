@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [181.110](181.110%20Regolamento%20di%20applicazione%20della%20legge%20organica%20comunale%20%28RALOC%29.md) | Regolamento di applicazione della legge organica comunale | RALOC | 2000-01-01 | 2000-01-01 |
 | [181.200](181.200%20Legge%20sulla%20municipalizzazione%20dei%20servizi%20pubblici.md) | Legge sulla municipalizzazione dei servizi pubblici |  | 2001-05-01 | 2001-05-01 |
+| [181.310](181.310%20Regolamento%20sulla%20formazione%20professionale%20di%20base%20e%20continua%20per%20il%20settore%20degli%20enti%20locali.md) | Regolamento sulla formazione professionale di base e continua per il settore degli enti locali |  | 2002-07-12 | 2002-07-12 |
