@@ -2,7 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [0.351.2](0.351.2%20Convenzione%20europea%20nel%20campo%20dell%27informazione%20sul%20diritto%E2%80%A6/) | Convenzione europea nel campo dell'informazione sul diritto estero | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.351.2%20Convenzione%20europea%20nel%20campo%20dell%27informazione%20sul%20diritto%E2%80%A6/0.351.21%20Protocollo%20addizionale%20alla%20Convenzione%20europea%20nel%20campo%20dell%27informazione%20sul%20diritto%20estero%20%281978%29.md">0.351.21</a> Protocollo addizionale del 15 marzo 1978 alla Convenzione europea nel campo dell&#x27;informazione sul diritto estero</details> |
 
 ## Atti
 
