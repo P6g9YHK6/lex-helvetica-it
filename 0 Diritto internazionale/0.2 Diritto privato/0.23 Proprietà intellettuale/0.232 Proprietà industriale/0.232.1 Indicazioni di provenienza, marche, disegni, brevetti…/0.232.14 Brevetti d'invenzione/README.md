@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [0.232.142.22](0.232.142.22%20Protocollo%20relativo%20alla%20competenza%20giurisdizionale%20e%20al%20riconoscimento%E2%80%A6%20%28Protocollo%20sul%20riconoscimento%29.md) | Protocollo del 5 ottobre 1973 relativo alla competenza giurisdizionale e al riconoscimento di decisioni vertenti sul diritto all'ottenimento del brevetto europeo (Protocollo sul riconoscimento) |  | 1977-10-07 | 1977-10-07 ([RU 1977 1832](https://fedlex.data.admin.ch/eli/oc/1977/1831_1831_1832)) |
 | [0.232.149.136](0.232.149.136%20Convenzione%20con%20la%20Germania%20riguardante%20la%20reciproca%20protezione%20dei%20brevetti%2C%20disegni%2C%20modelli%E2%80%A6%20%281892%29.md) | Convenzione del 13 aprile 1892 fra la Svizzera e la Germania riguardante la reciproca protezione dei brevetti, disegni, modelli e marchi |  | 1894-08-16 | 1894-08-16 ([RU 14 389](https://fedlex.data.admin.ch/eli/oc/14/375_335_389)) |
+| [0.232.149.281](0.232.149.281%20Scambio%20di%20lettere%20con%20la%20Repubblica%20di%20Corea%20su%20la%20garanzia%20e%20la%20protezione%20reciproche%E2%80%A6%20%281977%29.md) | Scambio di lettere del 12 dicembre 1977 fra la Svizzera e la Repubblica di Corea su la garanzia e la protezione reciproche dei diritti dei brevetti d'invenzione e dei marchi |  | 1977-12-12 | 1977-12-12 ([RU 1977 2431](https://fedlex.data.admin.ch/eli/oc/1977/2431_2431_2431)) |
