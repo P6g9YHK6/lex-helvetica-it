@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.975.223.4](0.975.223.4%20Accordo%20con%20la%20Repubblica%20di%20Capo%20Verde%20concernente%20la%20promozione%20e%20la%20tutela%20reciproche%E2%80%A6%20%281991%29.md) | Accordo del 28 ottobre 1991 tra la Confederazione Svizzera e la Repubblica di Capo Verde concernente la promozione e la tutela reciproche degli investimenti |  | 1992-05-06 | 1992-05-06 ([RU 1993 1253](https://fedlex.data.admin.ch/eli/oc/1993/1253_1253_1253)) |
 | [0.975.241.8](0.975.241.8%20Accordo%20con%20la%20Repubblica%20Popolare%20Ungherese%20concernente%20la%20promozione%20e%20la%20reciproca%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 5 ottobre 1988 tra la Confederazione Svizzera e la Repubblica Popolare Ungherese concernente la promozione e la reciproca protezione degli investimenti (con Protocollo) |  | 1989-05-16 | 1989-05-16 ([RU 1989 1376](https://fedlex.data.admin.ch/eli/oc/1989/1376_1376_1376)) |
 | [0.975.245.8](0.975.245.8%20Accordo%20con%20il%20Governo%20della%20Giamaica%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281990%29.md) | Accordo dell' 11 dicembre 1990 tra la Confederazione Svizzera e il Governo della Giamaica concernente la promozione e la protezione reciproche degli investimenti |  | 1991-11-21 | 1991-11-21 ([RU 1999 2142](https://fedlex.data.admin.ch/eli/oc/1999/334)) |
 | [0.975.252.31](0.975.252.31%20Protocollo%20d%27applicazione%20dell%27accodo%20concernente%20il%20commercio%2C%20la%20protezione%20degli%20investimenti%E2%80%A6%20%281968%29.md) | Protocollo d'applicazione dell'accodo del 17 marzo 1964 concernente il commercio, la protezione degli investimenti e la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica Malgascia, riguardo alla cooperazione tecnica, dell'11 dicembre 1968 |  | 1971-06-30 | 1971-06-30 ([RU 1971 1197](https://fedlex.data.admin.ch/eli/oc/1971/1197_1197_1197)) |
