@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [177.100](177.100%20Legge%20organica%20giudiziaria%20civile%20e%20penale%20%28LOG%29.md) | Legge organica giudiziaria civile e penale | LOG | 2005-02-11 | 2005-02-11 |
 | [177.110](177.110%20Regolamento%20delle%20Giudicature%20di%20pace.md) | Regolamento delle Giudicature di pace |  | 2003-11-21 | 2003-11-21 |
 | [177.120](177.120%20Regolamento%20delle%20Preture.md) | Regolamento delle Preture |  | 2004-04-05 | 2004-04-05 |
 | [177.130](177.130%20Regolamento%20del%20Tribunale%20d%E2%80%99appello%20%28RTA%29.md) | Regolamento del Tribunale d’appello | RTA | 1966-08-01 | 1966-08-01 |
