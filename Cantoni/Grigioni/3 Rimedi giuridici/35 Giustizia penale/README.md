@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [350.100](350.100%20Ordinanza%20concernente%20la%20riscossione%20di%20multe%20regolamentari%20sul%20posto.md) | Ordinanza concernente la riscossione di multe regolamentari sul posto |  | 1998-10-27 | 1998-10-27 |
 | [350.140](350.140%20Ordinanza%20sui%20certificati%20di%20buona%20condotta.md) | Ordinanza sui certificati di buona condotta |  | 1992-09-01 | 1992-09-01 |
 | [350.200](350.200%20Ordinanza%20sulle%20spese%20della%20procedura%20penale.md) | Ordinanza sulle spese della procedura penale |  | 2001-01-01 | 2001-01-01 |
+| [350.230](350.230%20Ordinanza%20sulle%20tasse%20e%20indennit%C3%A0%20delle%20persone%20cooperanti%20alla%20procedura%20penale%20e%20la%20contabilit%C3%A0%E2%80%A6.md) | Ordinanza sulle tasse e indennità delle persone cooperanti alla procedura penale e la contabilità della procedura penale |  | 2002-08-13 | 2002-08-13 |
 | [350.320](350.320%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sugli%20esplosivi.md) | Ordinanza d'esecuzione della legge federale sugli esplosivi del 25 marzo 1977 | OE del Gran Consiglio della legge sugli esplosivi | 1995-02-28 | 1995-02-28 |
 | [350.325](350.325%20Ordinanza%20d%27esecuzione%20del%20diritto%20federale%20sugli%20esplosivi.md) | Ordinanza d'esecuzione del diritto federale sugli esplosivi | Ordinanza cantonale sugli esplosivi, OCEspl | 1998-10-27 | 1998-10-27 |
 | [350.330](350.330%20Ordinanza%20sul%20deposito%20di%20armi%2C%20esplosivi%20e%20mezzi%20di%20accensione.md) | Ordinanza sul deposito di armi, esplosivi e mezzi di accensione |  | 1983-03-24 | 1983-03-24 |
