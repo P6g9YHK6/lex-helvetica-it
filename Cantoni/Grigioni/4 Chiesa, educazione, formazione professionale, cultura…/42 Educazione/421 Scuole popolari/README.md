@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -17,6 +17,7 @@
 | [421.150](421.150%20Adesione%20del%20Cantone%20dei%20Grigioni%20al%20concordato%20sulla%20coordinazione%20scolastica.md) | Adesione del Cantone dei Grigioni al concordato sulla coordinazione scolastica |  | 1972-10-02 | 1972-10-02 |
 | [421.160](421.160%20Concordato%20sulla%20coordinazione%20scolastica.md) | Concordato sulla coordinazione scolastica |  | 1971-06-09 | 1971-06-09 |
 | [421.180](421.180%20Ordinanza%20sulla%20promozione%20nelle%20scuole%20popolari%20del%20Cantone%20dei%20Grigioni.md) | Ordinanza sulla promozione nelle scuole popolari del Cantone dei Grigioni | Ordinanza sulla promozione | 2001-08-01 | 2001-08-01 |
+| [421.200](421.200%20Ordinanza%20sulla%20procedura%20di%20passaggio%20alla%20scuola%20popolare%20di%20grado%E2%80%A6%20%28Ordinanza%20sul%20passaggio%29.md) | Ordinanza sulla procedura di passaggio alla scuola popolare di grado superiore | Ordinanza sul passaggio | 2004-10-15 | 2004-10-15 |
 | [421.210](421.210%20Ordinanza%20sulle%20scuole%20secondarie%20di%20valle%20con%20possibile%20preistruzione%20liceale.md) | Ordinanza sulle scuole secondarie di valle con possibile preistruzione liceale |  | 1999-08-01 | 1999-08-01 |
 | [421.300](421.300%20Ordinanza%20sul%20sovvenzionamento%20di%20edifici%20e%20impianti%20sportivi%E2%80%A6%20%28Ordinanza%20sulle%20costruzioni%20scolastiche%29.md) | Ordinanza sul sovvenzionamento di edifici e impianti sportivi scolastici | Ordinanza sulle costruzioni scolastiche | 2004-04-01 | 2004-04-01 |
 | [421.350](421.350%20Ordinanza%20sul%20perfezionamento%20e%20l%27aggiornamento%20permanente%20del%20personale%20insegnante%20della%20scuola%E2%80%A6.md) | Ordinanza sul perfezionamento e l'aggiornamento permanente del personale insegnante della scuola popolare e della scuola dell'infanzia |  | 2001-08-01 | 2001-08-01 |
