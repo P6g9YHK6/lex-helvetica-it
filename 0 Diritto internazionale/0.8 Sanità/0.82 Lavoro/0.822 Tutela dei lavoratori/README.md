@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.822.712.1](0.822.712.1%20Convenzione%20n.%2011%20concernente%20il%20diritto%20d%27associazione%20e%20di%20coalizione%20dei%20lavoratori%20agricoli%20%281921%29.md) | Convenzione n. 11 del 12 novembre 1921 concernente il diritto d'associazione e di coalizione dei lavoratori agricoli |  | 1940-05-23 | 2004-08-27 ([RU 2005 1765](https://fedlex.data.admin.ch/eli/oc/2005/286)) |
 | [0.822.713.6](0.822.713.6%20Convenzione%20n.%2026%20concernente%20l%27introduzione%20di%20metodi%20per%20la%20fissazione%20dei%20salari%20minimi%20%281928%29.md) | Convenzione n. 26 del 16 giugno 1928 concernente l'introduzione di metodi per la fissazione dei salari minimi |  | 1948-05-08 | 2002-01-14 ([RU 2002 475](https://fedlex.data.admin.ch/eli/oc/2002/113)) |
 | [0.822.713.9](0.822.713.9%20Convenzione%20n.%2029%20concernente%20il%20lavoro%20forzato%20od%20obbligatorio%20%281930%29.md) | Convenzione n. 29 del 28 giugno 1930 concernente il lavoro forzato od obbligatorio |  | 1941-05-23 | 2002-07-02 ([RU 2002 2915](https://fedlex.data.admin.ch/eli/oc/2002/426)) |
 | [0.822.719.0](0.822.719.0%20Convenzione%20n.%2080%20per%20la%20revisione%20parziale%20delle%20convenzioni%20adottate%20dalla%20Conferenza%20generale%E2%80%A6%20%281946%29.md) | Convenzione n. 80 del 9 ottobre 1946 per la revisione parziale delle convenzioni adottate dalla Conferenza generale dell'Organizzazione internazionale del Lavoro nelle sue prime ventotto sessioni, allo scopo di garantire l'esercizio futuro di determinate funzioni di cancelleria affidate da dette convenzioni al Segretario generale della Società delle Nazioni e di portarvi gli emendamenti complementari necessari in seguito allo scioglimento della Società delle Nazioni ed all'emendamento della Costituzione |  | 1947-05-28 | 2004-06-12 ([RU 2004 2845](https://fedlex.data.admin.ch/eli/oc/2004/348)) |
