@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [732.014.1](732.014.1%20Regolamento%20del%20DATEC%20concernente%20il%20Fondo%20per%20lo%20smaltimento%20delle%20scorie%20radioattive%20prodotte%E2%80%A6.md) | Regolamento del DATEC del 15 ottobre 2001 concernente il Fondo per lo smaltimento delle scorie radioattive prodotte dalle centrali nucleari |  | 2001-01-01 | 2004-01-01 ([RU 2004 645](https://fedlex.data.admin.ch/eli/oc/2004/55)) |
 | [732.1](732.1%20Legge%20federale%20sull%27energia%20nucleare%20%28LENu%29.md) | Legge federale del 21 marzo 2003 sull'energia nucleare (LENu) | LENu | 2005-01-01 | 2005-02-01 ([RU 2004 4719](https://fedlex.data.admin.ch/eli/oc/2004/723)) |
 | [732.11](732.11%20Ordinanza%20sulle%20definizioni%20e%20le%20autorizzazioni%20nel%20campo%E2%80%A6%20%28Ordinanza%20sull%27energia%20nucleare%2C%20OENu%29%20%281984%29.md) | Ordinanza del 18 gennaio 1984 sulle definizioni e le autorizzazioni nel campo dell'energia nucleare (Ordinanza sull'energia nucleare, OENu) | OENu | 1984-03-01 | 2002-03-01 ([RU 1996 2234](https://fedlex.data.admin.ch/eli/oc/1996/2234_2234_2234)) |
+| [732.12](732.12%20Ordinanza%20sull%27applicazione%20delle%20garanzie%20%282004%29.md) | Ordinanza del 18 agosto 2004 sull'applicazione delle garanzie |  | 2005-02-01 | 2005-02-01 ([RU 2005 267](https://fedlex.data.admin.ch/eli/oc/2005/41)) |
 | [732.33](732.33%20Ordinanza%20sulla%20protezione%20d%27emergenza%20in%20prossimit%C3%A0%20degli%20impianti%20nucleari%20%281983%29.md) | Ordinanza del 28 novembre 1983 sulla protezione d'emergenza in prossimità degli impianti nucleari |  | 1984-01-01 | 2004-01-01 ([RU 2003 5165](https://fedlex.data.admin.ch/eli/oc/2003/760)) |
 | [732.44](732.44%20Legge%20federale%20sulla%20responsabilit%C3%A0%20civile%20in%20materia%20nucleare%20%28LRCN%29%20%281983%29.md) | Legge federale del 18 marzo 1983 sulla responsabilità civile in materia nucleare (LRCN) | LRCN | 1984-01-01 | 2005-02-01 ([RU 2004 4719](https://fedlex.data.admin.ch/eli/oc/2004/723)) |
 | [732.441](732.441%20Ordinanza%20sulla%20responsabilit%C3%A0%20civile%20in%20materia%20nucleare%20%28ORCN%29%20%281983%29.md) | Ordinanza del 5 dicembre 1983 sulla responsabilità civile in materia nucleare (ORCN) | ORCN | 1984-01-01 | 2004-01-01 ([RU 2003 2478](https://fedlex.data.admin.ch/eli/oc/2003/367)) |
