@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [430.010](430.010%20Ordinanza%20d%27esecuzione%20della%20legge%20cantonale%20sulla%20formazione%20professionale.md) | Ordinanza d'esecuzione della legge cantonale sulla formazione professionale |  | 2000-03-27 | 2000-03-27 |
 | [430.020](430.020%20Ordinanza%20sulle%20tasse%20per%20l%27Ufficio%20della%20formazione%20professionale.md) | Ordinanza sulle tasse per l'Ufficio della formazione professionale |  | 1998-10-27 | 1998-10-27 |
 | [430.025](430.025%20Istruzioni%20concernenti%20la%20gestione%20scolastica%20delle%20istituzioni%20della%20formazione%20professionale%20nel%E2%80%A6.md) | Istruzioni concernenti la gestione scolastica delle istituzioni della formazione professionale nel Cantone dei Grigioni |  | 1998-10-27 | 1998-10-27 |
 | [430.450](430.450%20Ordinanza%20sull%27erogazione%20di%20sussidi%20a%20case%20dell%27apprendista%20e%20a%20pensionati%20d%27istituzioni%E2%80%A6.md) | Ordinanza sull'erogazione di sussidi a case dell'apprendista e a pensionati d'istituzioni di pretirocinio nel Cantone dei Grigioni |  | 1998-10-27 | 1998-10-27 |
