@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Settori
 
@@ -10,5 +10,5 @@
 |---|---|---|
 | [13](13%20Cittadinanza%2C%20domicilio/) | Cittadinanza, domicilio | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="13%20Cittadinanza%2C%20domicilio/130.200%20Legge%20sul%20domicilio%20degli%20Svizzeri.md">130.200</a> Legge sul domicilio degli Svizzeri</details> |
 | [15](15%20Diritti%20politici/) | Diritti politici | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="15%20Diritti%20politici/150.300%20Ordinanza%20sull%27elezione%20dei%20consiglieri%20nazionali.md">150.300</a> Ordinanza sull&#x27;elezione dei consiglieri nazionali</details> |
-| [17](17%20Organizzazione%20del%20Cantone/) | Organizzazione del Cantone | <details><summary>7 atti, mostra il contenuto</summary>📂 <a href="17%20Organizzazione%20del%20Cantone/170%20Autorit%C3%A0%20politiche%20e%20collaboratori/">170</a> Autorità politiche e collaboratori (5)<br>📂 <a href="17%20Organizzazione%20del%20Cantone/173%20Autorit%C3%A0%20giudiziare/">173</a> Autorità giudiziare (1)<br>📂 <a href="17%20Organizzazione%20del%20Cantone/175%20Regioni%20e%20comuni/">175</a> Regioni e comuni (1)</details> |
+| [17](17%20Organizzazione%20del%20Cantone/) | Organizzazione del Cantone | <details><summary>8 atti, mostra il contenuto</summary>📂 <a href="17%20Organizzazione%20del%20Cantone/170%20Autorit%C3%A0%20politiche%20e%20collaboratori/">170</a> Autorità politiche e collaboratori (5)<br>📂 <a href="17%20Organizzazione%20del%20Cantone/173%20Autorit%C3%A0%20giudiziare/">173</a> Autorità giudiziare (2)<br>📂 <a href="17%20Organizzazione%20del%20Cantone/175%20Regioni%20e%20comuni/">175</a> Regioni e comuni (1)</details> |
 | [18](18%20Pubblicazione%20degli%20atti%20normativi/) | Pubblicazione degli atti normativi | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="18%20Pubblicazione%20degli%20atti%20normativi/180.100%20Legge%20cantonale%20sulle%20collezioni%20delle%20leggi%20e%20sul%20Foglio%20ufficiale.md">180.100</a> Legge cantonale sulle collezioni delle leggi e sul Foglio ufficiale</details> |
