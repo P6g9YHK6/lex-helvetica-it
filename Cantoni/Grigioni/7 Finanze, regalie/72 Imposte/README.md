@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -23,6 +23,7 @@
 | [720.310](720.310%20Accordo%20di%20reciprocit%C3%A0%20fra%20il%20Consiglio%20di%20Stato%20del%20Cantone%20di%20Argovia%20e%20il%20Governo%20del%20Cantone%E2%80%A6.md) | Accordo di reciprocità fra il Consiglio di Stato del Cantone di Argovia e il Governo del Cantone dei Grigioni circa l'esenzione dalle imposte sulle successioni e sulle donazioni |  | 1999-01-01 | 1999-01-01 |
 | [720.350](720.350%20Legge%20sul%20conguaglio%20finanziario%20intercomunale%20%28LCF%29.md) | Legge sul conguaglio finanziario intercomunale | LCF | 1999-02-07 | 1999-02-07 |
 | [720.360](720.360%20Ordinanza%20d%27esecuzione%20della%20legge%20sul%20conguaglio%20finanziario%20intercomunale%20%28OEdLCF%29.md) | Ordinanza d'esecuzione della legge sul conguaglio finanziario intercomunale | OEdLCF | 1999-06-13 | 1999-06-13 |
+| [720.370](720.370%20Disposizioni%20di%20attuazione%20della%20legge%20sul%20conguaglio%20finanziario%20intercomunale%20%28Disp.%20LCF%29.md) | Disposizioni di attuazione della legge sul conguaglio finanziario intercomunale | Disp. LCF | 2004-03-01 | 2004-03-01 |
 | [720.400](720.400%20Legge%20sull%27assoggettamento%20delle%20persone%20giuridiche%20a%20un%27imposta%20di%20culto.md) | Legge sull'assoggettamento delle persone giuridiche a un'imposta di culto |  | 2004-01-01 | 2004-01-01 |
 | [720.430](720.430%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sull%27imposta%20preventiva.md) | Ordinanza d'esecuzione della legge federale sull'imposta preventiva |  | 2001-01-01 | 2001-01-01 |
 | [720.550](720.550%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sull%27imposta%20federale%20diretta.md) | Ordinanza d'esecuzione della legge federale sull'imposta federale diretta |  | 2001-01-01 | 2001-01-01 |
