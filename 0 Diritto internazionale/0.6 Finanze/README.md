@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Settori
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [0.63](0.63%20Dogane/) | Dogane | <details><summary>12 atti, mostra il contenuto</summary>📂 <a href="0.63%20Dogane/0.631%20Ordinamento%20generale%20delle%20dogane/">0.631</a> Ordinamento generale delle dogane (12)</details> |
 | [0.64](0.64%20Imposte/) | Imposte | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.64%20Imposte/0.642%20Imposte%20dirette/">0.642</a> Imposte dirette (1)</details> |
+| [0.67](0.67%20Doppia%20imposizione/) | Doppia imposizione | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.67%20Doppia%20imposizione/0.672.963.62%20Convenzione%20con%20il%20Regno%20dei%20Paesi%20Bassi%20intesa%20a%20evitare%20i%20casi%20di%20doppia%E2%80%A6%20%28con%20Protocollo%20finale%29.md">0.672.963.62</a> Convenzione del 12 novembre 1951 tra la Confederazione Svizzera e il Regno dei Paesi Bassi intesa a evitare i casi di doppia imposizione in materia di imposte sulle successioni (con Protocollo finale)</details> |
