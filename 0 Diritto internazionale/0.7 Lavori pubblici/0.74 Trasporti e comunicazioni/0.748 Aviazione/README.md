@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -18,6 +18,7 @@
 | [0.748.127.194.541](0.748.127.194.541%20Accordo%20concernente%20i%20servizi%20aerei%20con%20l%27Italia%20%281956%29.md) | Accordo del 4 giugno 1956 concernente i servizi aerei tra la Svizzera e l'Italia |  | 1958-05-31 | 1958-05-31 ([RU 1957 443](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.127.194.94](0.748.127.194.94%20Accordo%20con%20la%20Repubblica%20di%20Liberia%20concernente%20l%27allestimento%20e%20l%27esercizio%20dei%20servizi%20aerei%E2%80%A6%20%281961%29.md) | Accordo del 31 agosto 1961 tra la Confederazione Svizzera e la Repubblica di Liberia concernente l'allestimento e l'esercizio dei servizi aerei tra i loro singoli territori e oltre |  | 1963-07-25 | 1963-07-25 ([RU 1963 427](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.195.18](0.748.127.195.18%20Accordo%20concernente%20i%20servizi%20aerei%20con%20il%20Granducato%20del%20Lussemburgo%20%281951%29.md) | Accordo del 9 aprile 1951 concernente i servizi aerei tra la Svizzera e il Granducato del Lussemburgo |  | 1953-02-27 | 1953-02-27 ([RU 1953 1275](https://fedlex.data.admin.ch/eli/oc/1953/1207_1233_1275)) |
+| [0.748.127.195.492](0.748.127.195.492%20Accordo%20con%20il%20Marocco%20concernente%20i%20trasporti%20aerei%20non%20regolari%20%281962%29.md) | Accordo del 5 luglio 1962 tra la Svizzera e il Marocco concernente i trasporti aerei non regolari |  | 1964-03-19 | 1964-03-19 ([RU 1963 427](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.196.36](0.748.127.196.36%20Accordo%20provvisorio%20concernente%20le%20aviolinee%20con%20i%20Paesi%20Bassi%20%281949%29.md) | Accordo provvisorio del 7 marzo 1949 concernente le aviolinee tra la Svizzera e i Paesi Bassi |  | 1949-03-07 | 1962-11-01 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.197.58](0.748.127.197.58%20Accordo%20con%20la%20Tunisia%20concernente%20i%20trasporti%20aerei%20%281960%29.md) | Accordo del 21 maggio 1960 tra la Svizzera e la Tunisia concernente i trasporti aerei |  | 1962-11-22 | 1962-11-22 ([RU 1961 919](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
 | [0.748.131.934.91](0.748.131.934.91%20Convenzione%20con%20la%20Francia%20concernente%20la%20sistemazione%20dell%27aeroporto%20di%20Ginevra-Cointrin%E2%80%A6%20%281956%29.md) | Convenzione del 25 aprile 1956 tra la Svizzera e la Francia concernente la sistemazione dell'aeroporto di Ginevra-Cointrin e l'istituzione di uffici per i servizi nazionali coordinati di controllo a Ferney-Voltaire e a Ginevra-Cointrin |  | 1958-03-06 | 1962-09-04 ([RU 1958 139](https://fedlex.data.admin.ch/eli/oc/1958/127_133_139)) |
