@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [0.193.411.36](0.193.411.36%20Trattato%20d%27arbitrato%20e%20di%20conciliazione%20con%20lo%20Stato%20germanico%20%28con%20Protocollo%20finale%29.md) | Trattato del 3 dicembre 1921 d'arbitrato e di conciliazione tra la Confederazione Svizzera e lo Stato germanico (con Protocollo finale) |  | 1922-05-26 | 1922-05-26 ([RU 38 347](https://fedlex.data.admin.ch/eli/oc/38/344_350_347)) |
 | [0.193.411.98](0.193.411.98%20Trattato%20per%20il%20regolamento%20giudiziario%20delle%20controversie%20che%20sorgessero%20con%20la%20Repubblica%E2%80%A6%20%281924%29.md) | Trattato del 23 giugno 1924 per il regolamento giudiziario delle controversie che sorgessero fra la Confederazione Svizzera e la Repubblica degli Stati Uniti del Brasile |  | 1925-04-07 | 1925-04-07 ([RU 41 267](https://fedlex.data.admin.ch/eli/oc/41/285_289_267)) |
+| [0.193.413.14](0.193.413.14%20Trattato%20di%20conciliazione%20con%20la%20Danimarca%20%281924%29.md) | Trattato di conciliazione del 6 giugno 1924 fra la Svizzera e la Danimarca |  | 1925-05-18 | 1925-05-18 ([RU 41 282](https://fedlex.data.admin.ch/eli/oc/41/300_304_282)) |
 | [0.193.414.54](0.193.414.54%20Trattato%20di%20conciliazione%20e%20regolamento%20giudiziario%20con%20l%27Italia%20%281924%29.md) | Trattato di conciliazione e regolamento giudiziario del 20 settembre 1924 tra la Svizzera e l'Italia |  | 1925-01-29 | 1925-01-29 ([RU 41 181](https://fedlex.data.admin.ch/eli/oc/41/179_183_181)) |
 | [0.193.417.141](0.193.417.141%20Trattato%20di%20conciliazione%20con%20la%20Svezia%20%281924%29.md) | Trattato di conciliazione del 2 giugno 1924 tra la Svizzera e la Svezia |  | 1925-02-14 | 1925-02-14 ([RU 41 207](https://fedlex.data.admin.ch/eli/oc/41/207_211_207)) |
