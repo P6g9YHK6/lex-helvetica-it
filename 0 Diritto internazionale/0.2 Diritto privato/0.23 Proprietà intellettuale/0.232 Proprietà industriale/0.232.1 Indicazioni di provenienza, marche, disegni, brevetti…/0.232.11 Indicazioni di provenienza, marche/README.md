@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -17,6 +17,7 @@
 | [0.232.111.197.41](0.232.111.197.41%20Trattato%20con%20la%20Repubblica%20Socialista%20Cecoslovacca%20sulla%20protezione%20delle%E2%80%A6%20%28con%20Protocollo%20e%20All.%29.md) | Trattato del 16 novembre 1973 tra la Confederazione Svizzera e la Repubblica Socialista Cecoslovacca sulla protezione delle indicazioni di provenienza, delle denominazioni d'origine e di altre denominazioni geografiche (con Protocollo e All.) |  | 1976-01-14 | 1976-01-14 ([RU 1975 1657](https://fedlex.data.admin.ch/eli/oc/1975/1657_1657_1657)) |
 | [0.232.112.2](0.232.112.2%20Accordo%20di%20Madrid%20per%20la%20registrazione%20internazionale%20dei%20marchi%20di%20fabbrica%20o%20di%20commercio%E2%80%A6%20%281957%29.md) | Accordo di Madrid per la registrazione internazionale dei marchi di fabbrica o di commercio, riveduto a Nizza il 15 giugno 1957 |  | 1966-12-15 | 1988-04-01 ([RU 1962 1019](https://fedlex.data.admin.ch/eli/oc/1962/984_1018_1019)) |
 | [0.232.112.21](0.232.112.21%20Regolamento%20di%20esecuzione%20comune%20all%27Accordo%20di%20Madrid%20per%20la%20registrazione%E2%80%A6%20%28con%20Tabella%20e%20Istruzioni%29%20%281996%29.md) | Regolamento di esecuzione comune del 18 gennaio 1996 all'Accordo di Madrid per la registrazione internazionale dei marchi ed al Protocollo relativo a tale Accordo (con Tabella e Istruzioni) |  | 1996-04-01 | 2002-04-01 ([RU 2004 5131](https://fedlex.data.admin.ch/eli/oc/2004/795)) |
+| [0.232.112.3](0.232.112.3%20Accordo%20di%20Madrid%20per%20la%20registrazione%20internazionale%20dei%20marchi%20riveduto%20a%20Stoccolma%20il%2014%E2%80%A6%20%281967%29.md) | Accordo di Madrid per la registrazione internazionale dei marchi riveduto a Stoccolma il 14 luglio 1967 |  | 1970-09-19 | 2003-08-07 ([RU 2003 3887](https://fedlex.data.admin.ch/eli/oc/2003/566)) |
 | [0.232.112.7](0.232.112.7%20Accordo%20di%20Nizza%20sulla%20classificazione%20internazionale%20dei%20prodotti%20e%20dei%20servizi%20ai%20quali%20si%E2%80%A6%20%281957%29.md) | Accordo di Nizza del 15 giugno 1957 sulla classificazione internazionale dei prodotti e dei servizi ai quali si applicano i marchi di fabbrica o di commercio |  | 1962-08-20 | 1983-01-01 ([RU 1962 1019](https://fedlex.data.admin.ch/eli/oc/1962/984_1018_1019)) |
 | [0.232.112.8](0.232.112.8%20Accordo%20di%20Nizza%20sulla%20classificazione%20internazionale%20dei%20prodotti%20e%20dei%20servizi%20ai%20quali%20si%E2%80%A6%20%281967%29.md) | Accordo di Nizza sulla classificazione internazionale dei prodotti e dei servizi ai quali si applicano i marchi di fabbrica o di commercio, riveduto a Stoccolma il 14 luglio 1967 |  | 1970-05-04 | 2003-06-25 ([RU 2003 3422](https://fedlex.data.admin.ch/eli/oc/2003/481)) |
 | [0.232.112.9](0.232.112.9%20Accordo%20di%20Nizza%20sulla%20classificazione%20internazionale%20dei%20prodotti%20e%20dei%20servizi%20ai%20fini%E2%80%A6%20%281977%29.md) | Accordo di Nizza sulla classificazione internazionale dei prodotti e dei servizi ai fini della registrazione dei marchi, riveduto a Ginevra il 13 maggio 1977 |  | 1986-04-22 | 2003-06-27 ([RU 2003 3423](https://fedlex.data.admin.ch/eli/oc/2003/482)) |
