@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 86](https://img.shields.io/badge/Atti-86-A3261F)
+![Atti: 87](https://img.shields.io/badge/Atti-87-A3261F)
 
 ## Atti
 
@@ -22,6 +22,7 @@
 | [0.946.291.541](0.946.291.541%20Accordo%20di%20commercio%20e%20di%20pagamenti%20con%20la%20Repubblica%20Argentina%20%281957%29.md) | Accordo di commercio e di pagamenti del 25 novembre 1957 fra la Confederazione Svizzera e la Repubblica Argentina |  | 1957-11-26 | 1957-11-26 ([RU 1958 42](https://fedlex.data.admin.ch/eli/oc/1958/38_38_42)) |
 | [0.946.291.631](0.946.291.631%20Accordo%20con%20la%20Repubblica%20d%27Austria%20concernente%20gli%20scambi%20commerciali%20e%20il%20servizio%E2%80%A6%20%281954%29.md) | Accordo del 15 settembre 1954 tra la Confederazione Svizzera e la Repubblica d'Austria concernente gli scambi commerciali e il servizio dei pagamenti |  | 1954-09-15 | 1954-09-15 ([RU 1954 901](https://fedlex.data.admin.ch/eli/oc/1954/981_1005_901)) |
 | [0.946.291.721](0.946.291.721%20Trattato%20di%20commercio%20con%20l%27Unione%20economica%20belgo-lussemburghese%20%28con%20Proc.%20verb.%20di%20firma%29.md) | Trattato di commercio del 26 agosto 1929 tra la Svizzera e l'Unione economica belgo-lussemburghese (con Proc. verb. di firma) |  | 1930-07-15 | 1947-12-21 |
+| [0.946.291.722](0.946.291.722%20Accordo%20commerciale%20tra%20la%20Confederazione%20Svizzera%2C%20da%20una%20parte%2C%20il%20Regno%20dei%20Paesi%20Bassi%E2%80%A6%20%281957%29.md) | Accordo commerciale del 21 giugno 1957 tra la Confederazione Svizzera, da una parte, il Regno dei Paesi Bassi e l'Unione economica belgo-lussemburghese, dall'altra |  | 1957-04-01 | 1993-04-01 ([RU 1992 2070](https://fedlex.data.admin.ch/eli/oc/1992/2070_2070_2070)) |
 | [0.946.291.741](0.946.291.741%20Accordo%20di%20commercio%2C%20protezione%20degli%20investimenti%20e%20cooperazione%20tecnica%20con%20la%20Repubblica%E2%80%A6%20%281966%29.md) | Accordo del 20 aprile 1966 di commercio, protezione degli investimenti e cooperazione tecnica tra la Confederazione Svizzera e la Repubblica del Dahomey |  | 1973-10-06 | 1973-10-06 ([RU 1973 1540](https://fedlex.data.admin.ch/eli/oc/1973/1540_1540_1540)) |
 | [0.946.291.981](0.946.291.981%20Accordo%20commerciale%20provvisorio%20con%20il%20Brasile%20%281936%29.md) | Accordo commerciale provvisorio del 24 luglio 1936 tra la Svizzera e il Brasile |  | 1936-08-01 | 1936-08-01 ([RU 52 683](https://fedlex.data.admin.ch/eli/oc/52/647_671_683)) |
 | [0.946.292.161](0.946.292.161%20Accordo%20concernente%20il%20commercio%2C%20la%20protezione%20degli%20investimenti%20e%20la%20cooperazione%20tecnica%20con%E2%80%A6%20%281969%29.md) | Accordo del 6 maggio 1969 concernente il commercio, la protezione degli investimenti e la cooperazione tecnica tra la Confederazione svizzera e la Repubblica dell'Alto-Volta |  | 1969-09-15 | 1969-09-15 ([RU 1969 1082](https://fedlex.data.admin.ch/eli/oc/1969/1060_1084_1082)) |
