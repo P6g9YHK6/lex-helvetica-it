@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Settori
 
@@ -10,6 +10,7 @@
 |---|---|---|
 | [0.974.238.11](0.974.238.11%20Acc/) | Acc. di cooperazione tecnica con la Guinea | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.974.238.11%20Acc/0.974.238.111%20Protocollo%20concernente%20la%20cooperazione%20tecnica%20con%20la%20Repubblica%20di%20Guinea%20%281964%29.md">0.974.238.111</a> Protocollo del 31 ottobre 1964 concernente la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica di Guinea</details> |
 | [0.974.268.1](0.974.268.1%20Acc/) | Acc. di cooperazione tecnica con il Senegal | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.974.268.1%20Acc/0.974.268.11%20Protocollo%2016%20agosto%201962%20concernente%20la%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%E2%80%A6%20%281962%29.md">0.974.268.11</a> Protocollo 16 agosto 1962 concernente la cooperazione tecnica e scientifica tra la Confederazione Svizzera e la Repubblica del Senegal</details> |
+| [0.974.273.6](0.974.273.6%20Acc/) | Acc. di cooperazione tecnica con il Ciad | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.974.273.6%20Acc/0.974.273.61%20Protocollo%20d%27applicazione%20dell%27Accordo%20di%20commercio%2C%20di%20protezione%20degli%20investimenti%E2%80%A6%20%281977%29.md">0.974.273.61</a> Protocollo d&#x27;applicazione del 25 luglio 1977 dell&#x27;Accordo di commercio, di protezione degli investimenti e di cooperazione tecnica fra la Confederazione Svizzera e la Repubblica del Ciad concluso il 21 febbraio 1967 e concernente la cooperazione tecnica</details> |
 
 ## Atti
 
