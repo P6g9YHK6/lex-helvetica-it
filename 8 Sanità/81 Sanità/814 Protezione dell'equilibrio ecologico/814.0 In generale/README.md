@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [814.01](814.01%20Legge%20federale%20sulla%20protezione%20dell%27ambiente%20%28Legge%20sulla%20protezione%20dell%27ambiente%2C%20LPAmb%29.md) | Legge federale del 7 ottobre 1983 sulla protezione dell'ambiente (Legge sulla protezione dell'ambiente, LPAmb) | LPAmb | 1985-01-01 | 2002-01-01 ([RU 2001 2790](https://fedlex.data.admin.ch/eli/oc/2001/422)) |
+| [814.01](814.01%20Legge%20federale%20sulla%20protezione%20dell%27ambiente%20%28Legge%20sulla%20protezione%20dell%27ambiente%2C%20LPAmb%29.md) | Legge federale del 7 ottobre 1983 sulla protezione dell'ambiente (Legge sulla protezione dell'ambiente, LPAmb) | LPAmb | 1985-01-01 | 2004-01-01 ([RU 2003 4061](https://fedlex.data.admin.ch/eli/oc/2003/597)) |
 | [814.011](814.011%20Ordinanza%20concernente%20l%27esame%20dell%27impatto%20sull%27ambiente%20%28OEIA%29.md) | Ordinanza del 19 ottobre 1988 concernente l'esame dell'impatto sull'ambiente (OEIA) | OEIA | 1989-01-01 | 2000-03-01 ([RU 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
 | [814.012](814.012%20Ordinanza%20sulla%20protezione%20contro%20gli%20incidenti%20rilevanti%20%28OPIR%29.md) | Ordinanza del 27 febbraio 1991 sulla protezione contro gli incidenti rilevanti (OPIR) | OPIR | 1991-04-01 | 2000-03-01 ([RU 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
 | [814.013](814.013%20Ordinanza%20sulle%20sostanze%20pericolose%20per%20l%27ambiente%20%28Ordinanza%20sulle%20sostanze%2C%20Osost%29.md) | Ordinanza del 9 giugno 1986 sulle sostanze pericolose per l'ambiente (Ordinanza sulle sostanze, Osost) | Osost | 1986-09-01 | 2003-07-01 ([RU 2003 1345](https://fedlex.data.admin.ch/eli/oc/2003/230)) |
