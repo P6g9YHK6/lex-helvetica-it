@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -17,4 +17,5 @@
 | [0.732.321.361](0.732.321.361%20Scambio%20di%20note%20con%20la%20Repubblica%20federale%20di%20Germania%20concernente%20l%27applicazione%E2%80%A6%20%281986%29.md) | Scambio di note del 25 luglio 1986 tra la Svizzera e la Repubblica federale di Germania concernente l'applicazione della Convenzione del 31 maggio 1978/15 febbraio 1980/25 luglio 1986 sulla radioprotezione in caso di emergenza |  | 1988-03-25 | 1988-03-25 ([RU 1988 781](https://fedlex.data.admin.ch/eli/oc/1988/781_781_781)) |
 | [0.732.441.36](0.732.441.36%20Accordo%20con%20la%20Repubblica%20federale%20di%20Germania%20sulla%20responsabilit%C3%A0%20civile%20in%20materia%20nucleare%20%281986%29.md) | Accordo del 22 ottobre 1986 tra la Confederazione Svizzera e la Repubblica federale di Germania sulla responsabilità civile in materia nucleare |  | 1988-09-21 | 1988-09-21 ([RU 1988 1610](https://fedlex.data.admin.ch/eli/oc/1988/1610_1610_1610)) |
 | [0.732.915.8](0.732.915.8%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%28con%20All.%20e%20Scambio%20di%20lettere%29.md) | Accordo del 28 gennaio 1986 tra il Governo della Confederazione Svizzera e il Governo dell'Australia concernente l'impiego pacifico dell'energia nucleare (con All. e Scambio di lettere) |  | 1988-07-27 | 1988-07-27 ([RU 1988 1385](https://fedlex.data.admin.ch/eli/oc/1988/1385_1385_1385)) |
+| [0.732.923.2](0.732.923.2%20Accordo%20di%20cooperazione%20con%20il%20Governo%20del%20Canada%20concernente%20gli%20usi%E2%80%A6%20%28con%20All.%20e%20Scambi%20di%20lettere%29.md) | Accordo di cooperazione del 22 dicembre 1987 tra il Consiglio federale svizzero e il Governo del Canada concernente gli usi pacifici dell'energia nucleare (con All. e Scambi di lettere) |  | 1989-06-13 | 1989-06-13 ([RU 1989 1547](https://fedlex.data.admin.ch/eli/oc/1989/1547_1547_1547)) |
 | [0.732.924.9](0.732.924.9%20Accordo%20di%20cooperazione%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%28con%20All.%29.md) | Accordo del 12 novembre 1986 di cooperazione tra il Governo della Confederazione Svizzera e il Governo della Repubblica popolare di Cina per l'impiego pacifico dell'energia nucleare (con All.) |  | 1988-08-15 | 1988-08-15 ([RU 1988 1385](https://fedlex.data.admin.ch/eli/oc/1988/1385_1385_1385)) |
