@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -16,6 +16,7 @@
 | [0.632.401.2](0.632.401.2%20Protocollo%20n.%202%20riguardante%20taluni%20prodotti%20agricoli%20trasformati%20%281972%29.md) | Protocollo n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli trasformati |  | 1973-01-01 | 2000-10-25 ([RU 2001 853](https://fedlex.data.admin.ch/eli/oc/2001/120)) |
 | [0.632.401.21](0.632.401.21%20Accordo%20in%20forma%20di%20scambio%20di%20lettere%20tra%20la%20Comunit%C3%A0%20economica%20europea%20e%20la%20Confederazione%E2%80%A6%20%281985%29.md) | Accordo del 18 novembre 1985 in forma di scambio di lettere tra la Comunità economica europea e la Confederazione Svizzera relativo al regime degli scambi concernente le zuppe, le salse e i condimenti |  | 1986-01-01 | 1986-01-01 ([RU 1986 108](https://fedlex.data.admin.ch/eli/oc/1986/108_108_108)) |
 | [0.632.401.22](0.632.401.22%20Accordo%20in%20forma%20di%20scambio%20di%20lettere%20tra%20la%20Confederazione%20Svizzera%2C%20da%20una%E2%80%A6%20%28con%20verbale%20concordato%29.md) | Accordo in forma di scambio di lettere del 17 marzo 2000 tra la Confederazione Svizzera, da una parte, e la Comunità europea dall'altra, riguardante il Protocollo n. 2 dell'Accordo tra la Confederazione Svizzera e la Comunità economica europea (con verbale concordato) |  | 2001-01-01 | 2004-01-01 ([RU 2004 3787](https://fedlex.data.admin.ch/eli/oc/2004/526)) |
+| [0.632.401.31](0.632.401.31%20Decisione%20n.%201-2004%20del%20Comitato%20misto%20Svizzera%20-%20UE%20che%20modifica%20il%20Protocollo%203%20dell%27Accordo%E2%80%A6%20%282004%29.md) | Decisione n. 1/2004 del Comitato misto Svizzera - UE del 28 aprile 2004 che modifica il Protocollo 3 dell'Accordo relativo alla definizione della nozione di «prodotti originari» e ai metodi di cooperazione amministrativa |  | 2004-04-28 | 2004-04-28 ([RU 2005 3597](https://fedlex.data.admin.ch/eli/oc/2005/526)) |
 | [0.632.401.4](0.632.401.4%20Protocollo%20n.%204%20relativo%20a%20talune%20disposizioni%20particolari%20concernenti%20l%27Irlanda%20%281972%29.md) | Protocollo n. 4 relativo a talune disposizioni particolari concernenti l'Irlanda |  | 1973-01-01 | 2000-10-25 ([RU 1975 1437](https://fedlex.data.admin.ch/eli/oc/1975/1437_1437_1437)) |
 | [0.632.401.5](0.632.401.5%20Protocollo%20n.%205%20concernente%20il%20regime%20applicabile%20dalla%20Svizzera%20all%27importazione%20di%20certi%E2%80%A6%20%281972%29.md) | Protocollo n. 5 concernente il regime applicabile dalla Svizzera all'importazione di certi prodotti assoggettati al regime inteso a costituire delle scorte obbligatorie |  | 1973-01-01 | 2000-10-25 ([RU 2001 853](https://fedlex.data.admin.ch/eli/oc/2001/120)) |
 | [0.632.401.6](0.632.401.6%20Accordo%20addizionale%20sulla%20validit%C3%A0%20per%20il%20Principato%20di%20Liechtenstein%20dell%27Accordo%E2%80%A6%20%281972%29.md) | Accordo addizionale del 22 luglio 1972 sulla validità per il Principato di Liechtenstein dell'Accordo tra la Comunità economica europea e la Confederazione Svizzera del 22 luglio 1972 |  | 1973-01-01 | 1975-05-29 ([RU 1975 1441](https://fedlex.data.admin.ch/eli/oc/1975/1441_1441_1441)) |
