@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.351.1](0.351.1%20Convenzione%20europea%20di%20assistenza%20giudiziaria%20in%20materia%20penale%20%281959%29.md) | Convenzione europea di assistenza giudiziaria in materia penale, del 20 aprile 1959 |  | 1967-03-20 | 2002-09-12 ([RU 2003 636](https://fedlex.data.admin.ch/eli/oc/2003/129)) |
+| [0.351.5](0.351.5%20Convenzione%20sulla%20prevenzione%20e%20la%20repressione%20dei%20reati%20contro%20le%20persone%20che%20godono%20di%20una%E2%80%A6%20%281973%29.md) | Convenzione del 14 dicembre 1973 sulla prevenzione e la repressione dei reati contro le persone che godono di una protezione internazionale, ivi compresi gli agenti diplomatici |  | 1985-04-04 | 2004-03-05 ([RU 2004 2985](https://fedlex.data.admin.ch/eli/oc/2004/376)) |
 | [0.351.913.61](0.351.913.61%20Accordo%20con%20la%20Repubblica%20federale%20di%20Germania%20che%20completa%20la%20Convenzione%E2%80%A6%20%28con%20Osservazione%20e%20Elenco%29.md) | Accordo del 13 novembre 1969 tra la Confederazione Svizzera e la Repubblica federale di Germania che completa la Convenzione europea di assistenza giudiziaria in materia penale del 20 aprile 1959 e ne agevola l'applicazione (con Osservazione e Elenco) |  | 1977-01-01 | 2002-03-01 ([RU 2003 1022](https://fedlex.data.admin.ch/eli/oc/2003/182)) |
 | [0.351.915.8](0.351.915.8%20Trattato%20con%20l%27Australia%20sull%27assistenza%20giudiziaria%20in%20materia%20penale%20%281991%29.md) | Trattato del 25 novembre 1991 tra la Svizzera e l'Australia sull'assistenza giudiziaria in materia penale |  | 1994-07-31 | 1994-07-31 ([RU 1994 849](https://fedlex.data.admin.ch/eli/oc/1994/849_849_849)) |
 | [0.351.916.32](0.351.916.32%20Accordo%20con%20la%20Repubblica%20d%27Austria%20che%20completa%20la%20Convenzione%20europea%20di%20assistenza%E2%80%A6%20%28con%20Elenco%29.md) | Accordo del 13 giugno 1972 tra la Confederazione Svizzera e la Repubblica d'Austria che completa la Convenzione europea di assistenza giudiziaria in materia penale del 20 aprile 1959 e ne agevola l'applicazione (con Elenco) |  | 1974-12-14 | 2001-09-01 ([RU 2001 2611](https://fedlex.data.admin.ch/eli/oc/2001/393)) |
