@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [443](443%20Cinematografia/) | Cinematografia | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="443%20Cinematografia/443.1%20Legge%20federale%20sulla%20produzione%20e%20la%20cultura%20cinematografiche%20%28Legge%20sul%20cinema%2C%20LCin%29.md">443.1</a> Legge federale del 14 dicembre 2001 sulla produzione e la cultura cinematografiche (Legge sul cinema, LCin)</details> |
+| [443](443%20Cinematografia/) | Cinematografia | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="443%20Cinematografia/443.1%20Legge%20federale%20sulla%20produzione%20e%20la%20cultura%20cinematografiche%20%28Legge%20sul%20cinema%2C%20LCin%29.md">443.1</a> Legge federale del 14 dicembre 2001 sulla produzione e la cultura cinematografiche (Legge sul cinema, LCin)<br>📄 <a href="443%20Cinematografia/443.11%20Ordinanza%20sulla%20cinematografia%20%28OCin%29.md">443.11</a> Ordinanza del 3 luglio 2002 sulla cinematografia (OCin)</details> |
 | [446](446%20Attivit%C3%A0%20giovanili%20extrascolastiche/) | Attività giovanili extrascolastiche | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="446%20Attivit%C3%A0%20giovanili%20extrascolastiche/446.11%20Ordinanza%20per%20la%20promozione%20delle%20attivit%C3%A0%20giovanili%E2%80%A6%20%28Ordinanza%20sulle%20attivit%C3%A0%20giovanili%2C%20OAG%29.md">446.11</a> Ordinanza del 10 dicembre 1990 per la promozione delle attività giovanili extrascolastiche (Ordinanza sulle attività giovanili, OAG)</details> |
 
 ## Atti
