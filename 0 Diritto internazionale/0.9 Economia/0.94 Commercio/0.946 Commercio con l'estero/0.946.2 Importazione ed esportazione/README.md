@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 36](https://img.shields.io/badge/Atti-36-A3261F)
+![Atti: 37](https://img.shields.io/badge/Atti-37-A3261F)
 
 ## Atti
 
@@ -18,6 +18,7 @@
 | [0.946.291.721](0.946.291.721%20Trattato%20di%20commercio%20con%20l%27Unione%20economica%20belgo-lussemburghese%20%28con%20Proc.%20verb.%20di%20firma%29.md) | Trattato di commercio del 26 agosto 1929 tra la Svizzera e l'Unione economica belgo-lussemburghese (con Proc. verb. di firma) |  | 1930-07-15 | 1947-12-21 |
 | [0.946.291.981](0.946.291.981%20Accordo%20commerciale%20provvisorio%20con%20il%20Brasile%20%281936%29.md) | Accordo commerciale provvisorio del 24 luglio 1936 tra la Svizzera e il Brasile |  | 1936-08-01 | 1936-08-01 ([RU 52 683](https://fedlex.data.admin.ch/eli/oc/52/647_671_683)) |
 | [0.946.292.451](0.946.292.451%20Trattato%20di%20commercio%20con%20il%20Chile%20%281897%29.md) | Trattato di commercio del 31 ottobre 1897 tra la Svizzera e il Chile |  | 1899-01-31 | 1899-01-31 ([RU 17 55](https://fedlex.data.admin.ch/eli/oc/17/70_51_55)) |
+| [0.946.292.451.1](0.946.292.451.1%20Accordo%20commerciale%20complementare%20con%20il%20Cile%20%28con%20Scambio%20di%20lettere%29.md) | Accordo commerciale complementare del 17 giugno 1955 tra la Svizzera e il Cile (con Scambio di lettere) |  | 1955-07-01 | 1955-07-01 ([RU 1955 713](https://fedlex.data.admin.ch/eli/oc/1955/687_705_713)) |
 | [0.946.293.211](0.946.293.211%20Accordo%20commerciale%20provvisorio%20con%20l%27Egitto%20%281930%29.md) | Accordo commerciale provvisorio del 19 aprile 1930 tra la Svizzera e l'Egitto |  | 1930-04-19 | 1930-04-19 ([RU 46 327](https://fedlex.data.admin.ch/eli/oc/46/317_321_327)) |
 | [0.946.293.212](0.946.293.212%20Accordo%20concernente%20i%20pagamenti%20con%20l%27Egitto%20%28con%20All.%29.md) | Accordo del 6 aprile 1950 concernente i pagamenti tra la Svizzera e l'Egitto (con All.) |  | 1950-04-01 | 1954-06-02 ([RU 1954 577](https://fedlex.data.admin.ch/eli/oc/1954/671_685_577)) |
 | [0.946.293.212.1](0.946.293.212.1%20Protocollo%20dell%27Accordo%20concernente%20i%20pagamenti%20con%20l%27Egitto%20%281951%29.md) | Protocollo del 26 dicembre 1951 dell'Accordo del 6 aprile 1950 concernente i pagamenti tra la Svizzera e l'Egitto |  | 1952-01-01 | 1952-01-01 ([RU 1951 1406](https://fedlex.data.admin.ch/eli/oc/1951/1364_1373_1406)) |
