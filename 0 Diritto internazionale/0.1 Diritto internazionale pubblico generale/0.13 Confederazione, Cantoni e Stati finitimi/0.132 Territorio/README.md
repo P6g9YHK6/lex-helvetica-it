@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.132.136.1](0.132.136.1%20Trattato%20con%20il%20Governo%20granducale%20badese%20circa%20lo%20spostamento%20del%20confine%20presso%20Leopoldsh%C3%B6he%20%281906%29.md) | Trattato del 21 dicembre 1906 fra il Consiglio federale svizzero e il Governo granducale badese circa lo spostamento del confine presso Leopoldshöhe |  | 1908-08-23 | 1908-08-23 ([RU 24 783](https://fedlex.data.admin.ch/eli/oc/24/793_807_783)) |
 | [0.132.136.5](0.132.136.5%20Convenzione%20con%20il%20Granducato%20di%20Baden%20per%20la%20regolarizzazione%20di%20confine%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Convenzione del 28 aprile 1878 tra la Svizzera e il Granducato di Baden per la regolarizzazione di confine presso Costanza (con Protocollo finale) |  | 1879-08-14 | 1879-08-14 ([RU 4 285](https://fedlex.data.admin.ch/eli/oc/4/285_249_285)) |
 | [0.132.136.51](0.132.136.51%20Convenzione%20con%20l%27Impero%20Germanico%20per%20la%20regolarizzazione%20di%20confine%20presso%20Costanza%20%281879%29.md) | Convenzione del 24 giugno 1879 tra la Svizzera e l'Impero Germanico per la regolarizzazione di confine presso Costanza |  | 1879-08-14 | 1879-08-14 ([RU 4 282](https://fedlex.data.admin.ch/eli/oc/4/282_246_282)) |
 | [0.132.136.511](0.132.136.511%20Dichiarazione%20scambiata%20con%20il%20Granducato%20di%20Baden%20relativamente%20ai%20fabbricati%20eretti%20alla%E2%80%A6%20%281893%29.md) | Dichiarazione dell'8 dicembre 1893 scambiata tra la Svizzera e il Granducato di Baden relativamente ai fabbricati eretti alla frontiera dei due Stati a Kreuzlingen |  | 1893-12-08 | 1893-12-08 ([RU 14 85](https://fedlex.data.admin.ch/eli/oc/14/82_73_85)) |
