@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -26,6 +26,7 @@
 | [0.748.127.196.27](0.748.127.196.27%20Accordo%20concernente%20i%20servizi%20aerei%20con%20la%20Repubblica%20di%20Panama%20%281964%29.md) | Accordo del 21 aprile 1964 concernente i servizi aerei tra la Confederazione Svizzera e la Repubblica di Panama |  | 1966-03-29 | 1966-03-29 ([RU 1966 735](https://fedlex.data.admin.ch/eli/oc/1966/715_743_735)) |
 | [0.748.127.196.36](0.748.127.196.36%20Accordo%20provvisorio%20concernente%20le%20aviolinee%20con%20i%20Paesi%20Bassi%20%281949%29.md) | Accordo provvisorio del 7 marzo 1949 concernente le aviolinee tra la Svizzera e i Paesi Bassi |  | 1949-03-07 | 1962-11-01 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.196.49](0.748.127.196.49%20Accordo%20con%20il%20Governo%20della%20Repubblica%20popolare%20di%20Polonia%20concernente%20i%20trasporti%20aerei%20%281961%29.md) | Accordo del 18 maggio 1961 tra il Consiglio federale svizzero e il Governo della Repubblica popolare di Polonia concernente i trasporti aerei |  | 1963-05-13 | 1970-07-27 ([RU 1963 427](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
+| [0.748.127.197.54](0.748.127.197.54%20Accordo%20con%20Trinit%C3%A0%20e%20Tobago%20concernente%20i%20trasporti%20aerei%20%281971%29.md) | Accordo del 15 dicembre 1971 tra la Confederazione Svizzera e Trinità e Tobago concernente i trasporti aerei |  | 1974-01-14 | 1974-01-14 ([RU 1974 417](https://fedlex.data.admin.ch/eli/oc/1974/417_417_417)) |
 | [0.748.127.197.58](0.748.127.197.58%20Accordo%20con%20la%20Tunisia%20concernente%20i%20trasporti%20aerei%20%281960%29.md) | Accordo del 21 maggio 1960 tra la Svizzera e la Tunisia concernente i trasporti aerei |  | 1962-11-22 | 1962-11-22 ([RU 1961 919](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
 | [0.748.131.934.91](0.748.131.934.91%20Convenzione%20con%20la%20Francia%20concernente%20la%20sistemazione%20dell%27aeroporto%20di%20Ginevra-Cointrin%E2%80%A6%20%281956%29.md) | Convenzione del 25 aprile 1956 tra la Svizzera e la Francia concernente la sistemazione dell'aeroporto di Ginevra-Cointrin e l'istituzione di uffici per i servizi nazionali coordinati di controllo a Ferney-Voltaire e a Ginevra-Cointrin |  | 1958-03-06 | 1962-09-04 ([RU 1958 139](https://fedlex.data.admin.ch/eli/oc/1958/127_133_139)) |
 | [0.748.131.934.92](0.748.131.934.92%20Convenzione%20franco-svizzera%20relativa%20alla%20costruzione%20e%20all%27esercizio%20dell%27aeroporto%E2%80%A6%20%281949%29.md) | Convenzione franco-svizzera del 4 luglio 1949 relativa alla costruzione e all'esercizio dell'aeroporto di Basilea-Mulhouse, a Blotzheim |  | 1950-11-25 | 1971-02-25 ([RU 1950 1311](https://fedlex.data.admin.ch/eli/oc/1950/1297_1333_1311)) |
