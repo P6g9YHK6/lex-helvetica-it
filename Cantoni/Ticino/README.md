@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Settori
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [1](1%20Stato/) | Stato - Popolo - Autorità | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="1%20Stato/19%20Chiese/">19</a> Chiese (1)</details> |
 | [7](7%20Edilizia/) | Edilizia - Beni Pubblici - Energia - Trasporti | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="7%20Edilizia/72%20Beni%20pubblici/">72</a> Beni pubblici (1)</details> |
-| [A](A%20Atti%20abrogati%20della%20numerazione%20prima%20del%20luglio%202018/) | Atti abrogati della numerazione prima del luglio 2018 | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="A%20Atti%20abrogati%20della%20numerazione%20prima%20del%20luglio%202018/A11%20COMMERCIO%2C%20INDUSTRIA%2C%20Arti%20e%20MESTIERI%2C%20Sviluppo%20Economico/">A11</a> COMMERCIO, INDUSTRIA, Arti e MESTIERI, Sviluppo Economico (1)<br>📂 <a href="A%20Atti%20abrogati%20della%20numerazione%20prima%20del%20luglio%202018/A3%20Organizzazione%20Giudiziaria%20e%20Procedura/">A3</a> Organizzazione Giudiziaria e Procedura (1)</details> |
+| [A](A%20Atti%20abrogati%20della%20numerazione%20prima%20del%20luglio%202018/) | Atti abrogati della numerazione prima del luglio 2018 | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="A%20Atti%20abrogati%20della%20numerazione%20prima%20del%20luglio%202018/A11%20COMMERCIO%2C%20INDUSTRIA%2C%20Arti%20e%20MESTIERI%2C%20Sviluppo%20Economico/">A11</a> COMMERCIO, INDUSTRIA, Arti e MESTIERI, Sviluppo Economico (1)<br>📂 <a href="A%20Atti%20abrogati%20della%20numerazione%20prima%20del%20luglio%202018/A3%20Organizzazione%20Giudiziaria%20e%20Procedura/">A3</a> Organizzazione Giudiziaria e Procedura (1)<br>📂 <a href="A%20Atti%20abrogati%20della%20numerazione%20prima%20del%20luglio%202018/A8%20Economia%20Rurale%20e%20FORESTALE%2C%20Caccia%20e%20Pesca/">A8</a> Economia Rurale e FORESTALE, Caccia e Pesca (1)</details> |
