@@ -15,7 +15,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.221.10](172.221.10%20Legge%20federale%20sull%27ordinamento%20dei%20funzionari%20%28Ordinamento%20dei%20funzionari%2C%20OF%29.md) | Legge federale del 30 giugno 1927 sull'ordinamento dei funzionari (Ordinamento dei funzionari, OF) | OF | 1928-01-01 | 2001-03-01 ([RU 2001 707](https://fedlex.data.admin.ch/eli/oc/2001/107)) |
+| [172.221.10](172.221.10%20Legge%20federale%20sull%27ordinamento%20dei%20funzionari%20%28Ordinamento%20dei%20funzionari%2C%20OF%29.md) | Legge federale del 30 giugno 1927 sull'ordinamento dei funzionari (Ordinamento dei funzionari, OF) | OF | 1928-01-01 | 2002-01-01 ([RU 2001 2197](https://fedlex.data.admin.ch/eli/oc/2001/318)) |
 | [172.221.102.1](172.221.102.1%20Regolamento%20dei%20funzionari%202%20%28RF%202%29.md) | Regolamento dei funzionari 2 del 15 marzo 1993 (RF 2) | RF 2 | 1993-04-01 | 2001-01-01 ([RU 2000 2954](https://fedlex.data.admin.ch/eli/oc/2000/526)) |
 | [172.221.104.4](172.221.104.4%20Ordinanza%20sull%27impiego%20di%20personale%20in%20azioni%20di%20preservazione%20della%20pace%20e%20di%20buoni%20uffici.md) | Ordinanza del 24 aprile 1996 sull'impiego di personale in azioni di preservazione della pace e di buoni uffici |  | 1996-05-01 | 2001-02-01 ([RU 2001 121](https://fedlex.data.admin.ch/eli/oc/2001/23)) |
 | [172.221.185](172.221.185%20Regolamento%20dell%27istanza%20paritetica%20di%20ricorso%20conformemente%20all%27ordinamento%20dei%20funzionari.md) | Regolamento del 3 febbraio 1997 dell'istanza paritetica di ricorso conformemente all'ordinamento dei funzionari |  | 1997-01-01 | 2001-01-01 ([RU 2001 123](https://fedlex.data.admin.ch/eli/oc/2001/24)) |
