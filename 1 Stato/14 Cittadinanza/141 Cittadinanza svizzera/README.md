@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [141.0](141.0%20Legge%20federale%20su%20l%27acquisto%20e%20la%20perdita%20della%20cittadinanza%20svizzera%20%28Legge%20sulla%20cittadinanza%2C%20LCit%29.md) | Legge federale del 29 settembre 1952 su l'acquisto e la perdita della cittadinanza svizzera (Legge sulla cittadinanza, LCit) | LCit | 1953-01-01 | 2003-02-01 ([RU 2003 187](https://fedlex.data.admin.ch/eli/oc/2003/24)) |
+| [141.21](141.21%20Ordinanza%20sulle%20tasse%20riscosse%20in%20applicazione%20della%20legge%20sulla%20cittadinanza.md) | Ordinanza del 2 dicembre 1996 sulle tasse riscosse in applicazione della legge sulla cittadinanza |  | 1997-01-01 | 2004-01-01 ([RU 2003 4329](https://fedlex.data.admin.ch/eli/oc/2003/646)) |
