@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 87](https://img.shields.io/badge/Atti-87-A3261F)
+![Atti: 88](https://img.shields.io/badge/Atti-88-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.631.242.012](0.631.242.012%20Convenzione%20doganale%20relativa%20all%27importazione%20temporanea%20di%20materiale%20pedagogico%20%28con%20All.%29.md) | Convenzione doganale dell'8 giugno 1970 relativa all'importazione temporanea di materiale pedagogico (con All.) |  | 1974-02-14 | 1991-10-01 ([RU 1991 2214](https://fedlex.data.admin.ch/eli/oc/1991/2214_2214_2214)) |
 | [0.631.242.031](0.631.242.031%20Decisione%20n.%201-95%20del%20Comitato%20congiunto%20concernente%20gli%20inviti%20alla%20Repubblica%E2%80%A6%20%28con%20Lettere%29.md) | Decisione n. 1/95 del Comitato congiunto del 26 ottobre 1995 concernente gli inviti alla Repubblica di Polonia, alla Repubblica di Ungheria, alla Repubblica Ceca ed alla Repubblica Slovacca ad aderire alla Convenzione del 20 maggio 1987 relativa alla semplificazione delle formalità negli scambi di merci (con Lettere) |  | 1996-01-01 | 1996-01-01 ([RU 1996 1053](https://fedlex.data.admin.ch/eli/oc/1996/1053_1053_1053)) |
+| [0.631.242.041](0.631.242.041%20Decisione%20n.%201-95%20del%20Comitato%20congiunto%20concernente%20gli%20inviti%20alla%20Repubblica%E2%80%A6%20%28con%20lettere%29.md) | Decisione n. 1/95 del Comitato congiunto del 26 ottobre 1995 concernente gli inviti alla Repubblica di Polonia, alla Repubblica di Ungheria, alla Repubblica ceca ed alla Repubblica Slovacca ad aderire alla Convenzione del 20  maggio 1987 relativa ad un regime comune di transito (con lettere) |  | 1996-01-01 | 1996-01-01 ([RU 1996 1064](https://fedlex.data.admin.ch/eli/oc/1996/1064_1064_1064)) |
 | [0.631.242.044](0.631.242.044%20Decisione%20n.%204-9%20della%20Commissione%20mista%20che%20fissa%20misure%20transitorie%20per%20l%27applicazione%E2%80%A6%20%281994%29.md) | Decisione n. 4/9 della Commissione mista dell'8 dicembre 1994 che fissa misure transitorie per l'applicazione della Convenzione del 20 maggio 1987 relativa ad un regime comune di transito |  | 1995-01-01 | 1995-01-01 ([RU 1995 527](https://fedlex.data.admin.ch/eli/oc/1995/527_527_527)) |
 | [0.631.242.349](0.631.242.349%20Convenzione%20per%20il%20controllo%20della%20circolazione%20delle%20bevande%20con%20la%20Francia%20%281877%29.md) | Convenzione del 10 agosto 1877 per il controllo della circolazione delle bevande tra la Svizzera e la Francia |  | 1878-04-10 | 1878-04-10 ([RU 3 395](https://fedlex.data.admin.ch/eli/oc/3/395_377_395)) |
 | [0.631.242.349.1](0.631.242.349.1%20Dichiarazione%20addizionale%20alla%20Convenzione%20sul%20controllo%20della%20circolazione%20delle%20bevande%20con%E2%80%A6%20%281897%29.md) | Dichiarazione addizionale del 30 luglio/18 agosto 1897 alla Convenzione del 10 agosto 1877 sul controllo della circolazione delle bevande fra la Svizzera e la Francia |  | 1897-08-18 | 1897-08-18 ([RU 16 219](https://fedlex.data.admin.ch/eli/oc/16/219_211_219)) |
