@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 46](https://img.shields.io/badge/Atti-46-A3261F)
+![Atti: 47](https://img.shields.io/badge/Atti-47-A3261F)
 
 ## Atti
 
@@ -18,6 +18,7 @@
 | [0.632.231](0.632.231%20Protocollo%20di%20Ginevra%20%281979%29%20allegato%20all%27Accordo%20generale%20sulle%20tariffe%E2%80%A6%20%28con%20Lista%20LIX-Svizzera%29.md) | Protocollo di Ginevra (1979) allegato all'Accordo generale sulle tariffe doganali ed il commercio, del 30 giugno 1979 (con Lista LIX-Svizzera) |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.1](0.632.231.1%20Accordo%20concernente%20l%27interpretazione%20e%20l%27applicazione%20degli%20articoli%20VI%2C%20XVI%20e%20XXIII%E2%80%A6%20%28con%20All.%29.md) | Accordo del 12 aprile 1979 concernente l'interpretazione e l'applicazione degli articoli VI, XVI e XXIII dell'Accordo generale sulle tariffe doganali ed il commercio (con All.) |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.2](0.632.231.2%20Accordo%20relativo%20all%27applicazione%20dell%27articolo%20VI%20dell%27Accordo%20generale%20sulle%20tariffe%20doganali%E2%80%A6%20%281979%29.md) | Accordo del 12 aprile 1979 relativo all'applicazione dell'articolo VI dell'Accordo generale sulle tariffe doganali e il commercio |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
+| [0.632.231.3](0.632.231.3%20Accordo%20relativo%20all%27applicazione%20dell%27articolo%20VII%20dell%27Accordo%20generale%20sulle%20tariffe%E2%80%A6%20%28con%20All.%29.md) | Accordo del 12 aprile 1979 relativo all'applicazione dell'articolo VII dell'Accordo generale sulle tariffe doganali e il commercio (con All.) |  | 1981-01-01 | 1981-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.41](0.632.231.41%20Accordo%20sugli%20ostacoli%20tecnici%20agli%20scambi%20%28con%20All.%29.md) | Accordo del 12 aprile 1979 sugli ostacoli tecnici agli scambi (con All.) |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.43](0.632.231.43%20Accordo%20relativo%20alle%20procedure%20in%20materia%20di%20licenze%20d%27importazione%20%281979%29.md) | Accordo del 12 aprile 1979 relativo alle procedure in materia di licenze d'importazione |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.44](0.632.231.44%20Dichiarazione%20concernente%20le%20misure%20commerciali%20per%20proteggere%20la%20bilancia%20dei%20pagamenti%20%281979%29.md) | Dichiarazione concernente le misure commerciali per proteggere la bilancia dei pagamenti |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
