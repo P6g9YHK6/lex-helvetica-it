@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 53](https://img.shields.io/badge/Atti-53-A3261F)
+![Atti: 54](https://img.shields.io/badge/Atti-54-A3261F)
 
 ## Settori
 
@@ -20,6 +20,7 @@
 | [0.142.111.361](0.142.111.361%20Trattato%20di%20domicilio%20con%20l%27Impero%20Germanico%20%281909%29.md) | Trattato di domicilio del 13 novembre 1909 tra la Confederazione Svizzera e l'Impero Germanico |  | 1911-10-01 | 1911-10-01 ([RU 27 703](https://fedlex.data.admin.ch/eli/oc/27/681_677_703)) |
 | [0.142.111.361.1](0.142.111.361.1%20Dichiarazione%20relativa%20alla%20riaccettazione%20delle%20persone%20sprovviste%20di%20carte%20di%20legittimazione%20%281916%29.md) | Dichiarazione del 15 ottobre 1916 relativa alla riaccettazione delle persone sprovviste di carte di legittimazione |  | 1916-11-01 | 1916-11-01 ([RU 32 468](https://fedlex.data.admin.ch/eli/oc/32/462_466_468)) |
 | [0.142.111.363](0.142.111.363%20Trattato%20con%20l%27Impero%20Germanico%20che%20regola%20alcuni%20rapporti%20giuridici%20dei%20cittadini%20di%20ciascuna%E2%80%A6%20%281910%29.md) | Trattato del 31 ottobre 1910 fra la Confederazione Svizzera e l'Impero Germanico che regola alcuni rapporti giuridici dei cittadini di ciascuna delle parti contraenti nel territorio dell'altra parte |  | 1911-10-01 | 1911-10-01 ([RU 27 713](https://fedlex.data.admin.ch/eli/oc/27/692_688_713)) |
+| [0.142.111.369](0.142.111.369%20Accordo%20con%20il%20Governo%20della%20Repubblica%20federale%20di%20Germania%20concernente%20la%20riaccettazione%E2%80%A6%20%281954%29.md) | Accordo del 25 ottobre 1954 tra il Consiglio federale svizzero e il Governo della Repubblica federale di Germania concernente la riaccettazione di persone al confine |  | 1955-01-01 | 1955-01-01 ([RU 1955 25](https://fedlex.data.admin.ch/eli/oc/1955/25_25_25)) |
 | [0.142.111.631.7](0.142.111.631.7%20Dichiarazione%20con%20l%27Austria-Ungheria%20sulla%20riaccettazione%20di%20gi%C3%A0%20prima%20attinenti%20%281887%29.md) | Dichiarazione del 21/28 ottobre 1887 tra la Svizzera e l'Austria-Ungheria sulla riaccettazione di già prima attinenti |  | 1887-10-28 | 1887-10-28 ([RU 10 303](https://fedlex.data.admin.ch/eli/oc/10/303_266_303)) |
 | [0.142.111.631.8](0.142.111.631.8%20Dichiarazione%20con%20l%27Austria%20circa%20il%20diritto%20reciproco%20di%20rimpatrio%20sulla%20linea%20ferroviaria%20St.%E2%80%A6%20%281911%29.md) | Dichiarazione del 15 marzo 1911 fra la Svizzera e l'Austria circa il diritto reciproco di rimpatrio sulla linea ferroviaria St. Margrethen-Bregenz |  | 1911-03-15 | 1911-03-15 ([RU 27 193](https://fedlex.data.admin.ch/eli/oc/27/135_123_193)) |
 | [0.142.111.636](0.142.111.636%20Convenzione%20provvisoria%20con%20la%20Repubblica%20d%27Austria%20concernente%20l%27attivit%C3%A0%20professionale%E2%80%A6%20%281947%29.md) | Convenzione provvisoria del 30 aprile 1947 tra la Confederazione Svizzera e la Repubblica d'Austria concernente l'attività professionale dei viaggiatori di commercio e il trattamento doganale dei campioni di merci |  | 1948-02-25 | 1948-02-25 ([RU 1948 178](https://fedlex.data.admin.ch/eli/oc/1948/216_204_178)) |
