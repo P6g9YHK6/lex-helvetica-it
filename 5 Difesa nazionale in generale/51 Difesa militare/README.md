@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 78](https://img.shields.io/badge/Atti-78-A3261F)
+![Atti: 77](https://img.shields.io/badge/Atti-77-A3261F)
 
 ## Settori
 
@@ -15,4 +15,3 @@
 | [514](514%20Equipaggiamento%20militare/) | Equipaggiamento militare | <details><summary>12 atti, mostra il contenuto</summary>📂 <a href="514%20Equipaggiamento%20militare/514.1%20Armamento/">514.1</a> Armamento. Equipaggiamento personale. Ispezione (2)<br>📂 <a href="514%20Equipaggiamento%20militare/514.2%20Materiale%20dell%27esercito/">514.2</a> Materiale dell&#x27;esercito (1)<br>📂 <a href="514%20Equipaggiamento%20militare/514.4%20Animali/">514.4</a> Animali (2)<br>📂 <a href="514%20Equipaggiamento%20militare/514.5%20Materiale%20da%20guerra%2C%20armi%20e%20munizioni/">514.5</a> Materiale da guerra, armi e munizioni (7)</details> |
 | [515](515%20Proibizione%20di%20alcune%20armi/) | Proibizione di alcune armi | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="515%20Proibizione%20di%20alcune%20armi/515.08%20Legge%20federale%20sul%20sostegno%20al%20disarmo%20e%20alla%20non%20proliferazione%20delle%20armi%20chimiche.md">515.08</a> Legge federale del 21 marzo 2003 sul sostegno al disarmo e alla non proliferazione delle armi chimiche</details> |
 | [518](518%20Protezione%20delle%20vittime%20della%20guerra/) | Protezione delle vittime della guerra | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="518%20Protezione%20delle%20vittime%20della%20guerra/518.0%20Decreto%20del%20Consiglio%20federale%20concernente%20l%27applicazione%20nell%27esercito%20delle%20Convenzioni%20di%20Ginevra.md">518.0</a> Decreto del Consiglio federale del 29 agosto 1952 concernente l&#x27;applicazione nell&#x27;esercito delle Convenzioni di Ginevra<br>📄 <a href="518%20Protezione%20delle%20vittime%20della%20guerra/518.52%20Decreto%20federale%20che%20approva%20i%20Protocolli%20aggiuntivi%20alle%20Convenzioni%20di%20Ginevra.md">518.52</a> Decreto federale del 9 ottobre 1981 che approva i Protocolli aggiuntivi alle Convenzioni di Ginevra</details> |
-| [519](519%20Impiego%20dell%27esercito/) | Impiego dell'esercito | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="519%20Impiego%20dell%27esercito/519.2%20Ordinanza%20concernente%20la%20dispensa%20e%20il%20congedo%20dal%20servizio%20d%27appoggio%20e%20dal%20servizio%20attivo%20%28ODCA%29.md">519.2</a> Ordinanza del 18 ottobre 1995 concernente la dispensa e il congedo dal servizio d&#x27;appoggio e dal servizio attivo (ODCA)</details> |
