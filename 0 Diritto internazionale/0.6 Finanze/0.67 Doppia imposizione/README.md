@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 66](https://img.shields.io/badge/Atti-66-A3261F)
+![Atti: 67](https://img.shields.io/badge/Atti-67-A3261F)
 
 ## Atti
 
@@ -46,6 +46,7 @@
 | [0.672.945.81](0.672.945.81%20Convenzione%20con%20la%20Giamaica%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%20di%20imposte%E2%80%A6%20%28con%20Protocollo%29.md) | Convenzione del 6 dicembre 1994 tra la Confederazione Svizzera e la Giamaica per evitare le doppie imposizioni in materia di imposte sul reddito (con Protocollo) |  | 1995-12-27 | 1995-12-27 ([RU 1996 922](https://fedlex.data.admin.ch/eli/oc/1996/922_922_922)) |
 | [0.672.947.01](0.672.947.01%20Convenzione%20con%20la%20Repubblica%20del%20Kazakistan%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%E2%80%A6%20%28con%20prot.%29.md) | Convenzione del 21 ottobre 1999 tra il Consiglio federale svizzero e la Repubblica del Kazakistan per evitare le doppie imposizioni in materia d'imposte sul reddito e sul patrimonio (con prot.) |  | 2000-11-24 | 2000-11-24 ([RU 2002 3091](https://fedlex.data.admin.ch/eli/oc/2002/455)) |
 | [0.672.947.25](0.672.947.25%20Scambio%20di%20note%20con%20il%20Kenya%20concernente%20l%27imposizione%20delle%20imprese%20di%20navigazione%20aerea%20%281973%29.md) | Scambio di note del 26 febbraio/30 ottobre 1973 tra la Svizzera e il Kenya concernente l'imposizione delle imprese di navigazione aerea |  | 1973-10-30 | 1973-10-30 ([RU 1974 1044](https://fedlex.data.admin.ch/eli/oc/1974/1043_1044_1044)) |
+| [0.672.947.41](0.672.947.41%20Convenzione%20con%20la%20Repubblica%20del%20Kirghizistan%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%E2%80%A6%20%28con%20Prot.%29.md) | Convenzione del 26 gennaio 2001 tra la Confederazione Svizzera e la Repubblica del Kirghizistan per evitare le doppie imposizioni in materia d'imposte sul reddito e sul patrimonio (con Prot.) |  | 2002-06-05 | 2002-06-05 ([RU 2003 3267](https://fedlex.data.admin.ch/eli/oc/2003/452)) |
 | [0.672.947.61](0.672.947.61%20Convenzione%20con%20lo%20Stato%20del%20Kuwait%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%20d%E2%80%99imposte%E2%80%A6%20%281999%29.md) | Convenzione tra la Confederazione Svizzera e lo Stato del Kuwait per evitare le doppie imposizioni in materia d’imposte sul reddito e sul patrimonio |  | 2000-05-31 | 2000-05-31 ([RU 2001 2656](https://fedlex.data.admin.ch/eli/oc/2001/396)) |
 | [0.672.948.95](0.672.948.95%20Scambio%20di%20note%20con%20il%20Libano%20concernente%20l%27imposizione%20delle%20imprese%20di%20navigazione%20marittima%E2%80%A6%20%281957%29.md) | Scambio di note del 26 giugno/11 settembre 1957 tra la Svizzera e il Libano concernente l'imposizione delle imprese di navigazione marittima o aerea |  | 1957-09-11 | 1957-09-11 ([RU 1957 871](https://fedlex.data.admin.ch/eli/oc/1957/840_846_871)) |
 | [0.672.952.01](0.672.952.01%20Convenzione%20con%20il%20Governo%20della%20Macedonia%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%E2%80%A6%20%28con%20prot.%29.md) | Convenzione del 14 aprile 2000 tra il Consiglio federale svizzero e il Governo della Macedonia per evitare le doppie imposizioni in materia d'imposte sul reddito e sul patrimonio (con prot.) |  | 2000-12-27 | 2000-12-27 ([RU 2001 2678](https://fedlex.data.admin.ch/eli/oc/2001/398)) |
