@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.921.11](0.921.11%20Accordo%20internazionale%201994%20sui%20legni%20tropicali%20%28con%20All.%29.md) | Accordo internazionale 1994 del 26 gennaio 1994 sui legni tropicali (con All.) |  | 1997-01-01 | 2001-01-01 ([RU 2003 2452](https://fedlex.data.admin.ch/eli/oc/2003/358)) |
+| [0.921.11](0.921.11%20Accordo%20internazionale%201994%20sui%20legni%20tropicali%20%28con%20All.%29.md) | Accordo internazionale 1994 del 26 gennaio 1994 sui legni tropicali (con All.) |  | 1997-01-01 | 2004-01-01 ([RU 2004 3297](https://fedlex.data.admin.ch/eli/oc/2004/425)) |
