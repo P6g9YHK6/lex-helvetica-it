@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [41](41%20Scuola/) | Scuola | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="41%20Scuola/411%20Scuola%20primaria/">411</a> Scuola primaria (1)<br>📂 <a href="41%20Scuola/414%20Scuola%20universitaria/">414</a> Scuola universitaria (3)</details> |
-| [45](45%20Protezione%20della%20natura%2C%20del%20paesaggio%20e%20degli%20animali/) | Protezione della natura, del paesaggio e degli animali | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="45%20Protezione%20della%20natura%2C%20del%20paesaggio%20e%20degli%20animali/451.41%20Decreto%20federale%20che%20approva%20due%20convenzioni%20dell%27UNESCO%20in%20materia%20di%20protezione%20del%20patrimonio%E2%80%A6.md">451.41</a> Decreto federale del 19 giugno 1975 che approva due convenzioni dell&#x27;UNESCO in materia di protezione del patrimonio culturale e naturale e di conservazione delle zone umide</details> |
+| [45](45%20Protezione%20della%20natura%2C%20del%20paesaggio%20e%20degli%20animali/) | Protezione della natura, del paesaggio e degli animali | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="45%20Protezione%20della%20natura%2C%20del%20paesaggio%20e%20degli%20animali/451.41%20Decreto%20federale%20che%20approva%20due%20convenzioni%20dell%27UNESCO%20in%20materia%20di%20protezione%20del%20patrimonio%E2%80%A6.md">451.41</a> Decreto federale del 19 giugno 1975 che approva due convenzioni dell&#x27;UNESCO in materia di protezione del patrimonio culturale e naturale e di conservazione delle zone umide<br>📄 <a href="45%20Protezione%20della%20natura%2C%20del%20paesaggio%20e%20degli%20animali/451.46%20Decreto%20federale%20di%2014%20dicembre%201994%20relativo%20alla%20Convenzione%20sulla%20conservazione%20delle%20specie%E2%80%A6.md">451.46</a> Decreto federale di 14 dicembre 1994 relativo alla Convenzione sulla conservazione delle specie migratrici della fauna selvatica</details> |
