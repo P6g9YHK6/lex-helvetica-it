@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 44](https://img.shields.io/badge/Atti-44-A3261F)
+![Atti: 45](https://img.shields.io/badge/Atti-45-A3261F)
 
 ## Atti
 
@@ -28,6 +28,7 @@
 | [0.946.293.231](0.946.293.231%20Accordo%20commerciale%20con%20la%20Repubblica%20del%20Salvador%20%281954%29.md) | Accordo commerciale dell'11 febbraio 1954 tra la Confederazione Svizzera e la Repubblica del Salvador |  | 1954-07-15 | 1954-07-15 ([RU 1954 579](https://fedlex.data.admin.ch/eli/oc/1954/673_687_579)) |
 | [0.946.293.272](0.946.293.272%20Accordo%20commerciale%20con%20la%20Repubblica%20dell%27Equatore%20%28con%20Scambio%20di%20lettere%29.md) | Accordo commerciale dell'8 ottobre 1957 tra la Confederazione Svizzera e la Repubblica dell'Equatore (con Scambio di lettere) |  | 1958-09-19 | 1958-09-19 ([RU 1959 196](https://fedlex.data.admin.ch/eli/oc/1959/186_193_196)) |
 | [0.946.293.491](0.946.293.491%20Convenzione%20commerciale%20franco-svizzera%20%28con%20dichiarazione%29.md) | Convenzione commerciale franco-svizzera del 31 marzo 1937 (con dichiarazione) |  | 1937-04-15 | 1937-04-15 ([RU 14 451](https://fedlex.data.admin.ch/eli/oc/14/421_464_451)) |
+| [0.946.293.721](0.946.293.721%20Convenzione%20provvisoria%20di%20commercio%20con%20la%20Grecia%20%28con%20Protocollo%20add.%29.md) | Convenzione provvisoria di commercio del 29 novembre 1926 tra la Svizzera e la Grecia (con Protocollo add.) |  | 1926-11-30 | 1960-01-01 ([RU 1961 15](https://fedlex.data.admin.ch/eli/oc/1961/15_15_15)) |
 | [0.946.293.721.1](0.946.293.721.1%20Scambio%20di%20note%20con%20la%20Grecia%20concernente%20la%20Convenzione%20provvisoria%20di%20commercio%20%281947%29.md) | Scambio di note del 1<sup>o</sup> aprile 1947 tra la Svizzera e la Grecia concernente la Convenzione provvisoria di commercio del 29 novembre 1926 |  | 1947-04-01 | 1947-04-01 ([RU 63 374](https://fedlex.data.admin.ch/eli/oc/63/367_371_374)) |
 | [0.946.293.761](0.946.293.761%20Accordo%20commerciale%20con%20la%20Repubblica%20di%20Guatemala%20%281955%29.md) | Accordo commerciale del 1<sup>o</sup> aprile 1955 tra la Confederazione Svizzera e la Repubblica di Guatemala |  | 1955-04-11 | 1955-04-11 ([RU 1955 415](https://fedlex.data.admin.ch/eli/oc/1955/393_407_415)) |
 | [0.946.293.941](0.946.293.941%20Accordo%20commerciale%20provvisorio%20con%20la%20Repubblica%20di%20Haiti%20%281936%29.md) | Accordo commerciale provvisorio del 23 dicembre 1936 tra la Svizzera e la Repubblica di Haiti |  | 1936-12-23 | 1936-12-23 ([RU 53 84](https://fedlex.data.admin.ch/eli/oc/53/80_80_84)) |
