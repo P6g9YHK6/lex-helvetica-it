@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -17,5 +17,6 @@
 | [0.353.936.77](0.353.936.77%20Scambio%20di%20note%20concernente%20l%27applicazione%20del%20Trattato%20d%27estradizione%20anglo-svizzero%20ai%E2%80%A6%20%281937%29.md) | Scambio di note del 15 febbraio/16 marzo 1937 concernente l'applicazione del Trattato d'estradizione anglo-svizzero ai Protettorati dello Zanzibar e delle Isole britanniche Salomone |  | 1937-03-16 | 1937-03-16 ([RU 53 179](https://fedlex.data.admin.ch/eli/oc/53/179_179_)) |
 | [0.353.962.3](0.353.962.3%20Scambio%20di%20note-28%20novembre%201955%20con%20il%20Pakistan%20concernente%20il%20mantenimento%20in%20vigore%E2%80%A6%20%281955%29.md) | Scambio di note dell'11 dicembre 1954/28 novembre 1955 tra la Svizzera e il Pakistan concernente il mantenimento in vigore del trattato anglo-svizzero d'estradizione del 26 novembre 1880 |  | 1955-11-28 | 1955-11-28 ([RU 1955 1176](https://fedlex.data.admin.ch/eli/oc/1955/1146_1168_1176)) |
 | [0.353.963.2](0.353.963.2%20Trattato%20d%27estradizione%20con%20la%20Repubblica%20del%20Paraguay%20%281906%29.md) | Trattato d'estradizione del 30 giugno 1906 tra la Svizzera e la Repubblica del Paraguay |  | 1907-10-26 | 1907-10-26 ([RU 23 718](https://fedlex.data.admin.ch/eli/oc/23/751_676_718)) |
+| [0.353.973.2](0.353.973.2%20Scambio%20di%20note%20con%20la%20Tanzania%20concernente%20il%20mantenimento%20in%20vigore%20del%20trattato%E2%80%A6%20%281967%29.md) | Scambio di note del 25 agosto / 28 settembre 1967 tra la Svizzera e la Tanzania concernente il mantenimento in vigore del trattato anglo-svizzero d'estradizione del 26 novembre 1880 |  | 1963-12-09 | 1963-12-09 ([RU 1968 171](https://fedlex.data.admin.ch/eli/oc/1968/163_169_171)) |
 | [0.353.977.6](0.353.977.6%20Trattato%20d%27estradizione%20con%20la%20Repubblica%20dell%27Uruguay%20%281923%29.md) | Trattato d'estradizione del 27 febbraio 1923 fra la Svizzera e la Repubblica dell'Uruguay |  | 1927-07-15 | 1927-07-15 ([RU 43 132](https://fedlex.data.admin.ch/eli/oc/43/127_135_132)) |
 | [0.353.981.8](0.353.981.8%20Trattato%20d%27estradizione%20con%20la%20Serbia%20%28Jugoslavia%29%20%28con%20Nota%20svizzera%29.md) | Trattato d'estradizione del 28 novembre 1887 tra la Svizzera e la Serbia (Jugoslavia) (con Nota svizzera) |  | 1888-07-05 | 1888-07-05 ([RU 10 677](https://fedlex.data.admin.ch/eli/oc/10/677_619_677)) |
