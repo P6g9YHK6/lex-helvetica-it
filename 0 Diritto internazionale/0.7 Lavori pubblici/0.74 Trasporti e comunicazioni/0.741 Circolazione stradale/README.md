@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 52](https://img.shields.io/badge/Atti-52-A3261F)
+![Atti: 53](https://img.shields.io/badge/Atti-53-A3261F)
 
 ## Atti
 
@@ -54,6 +54,7 @@
 | [0.741.619.565](0.741.619.565%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Moldavia%20relativo%20ai%20trasporti%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 26 maggio 1998 tra il Consiglio federale svizzero e il Governo della Repubblica di Moldavia relativo ai trasporti transfrontalieri su strada di persone e merci (con Protocollo) |  | 1998-10-21 | 1998-10-21 ([RU 2002 1105](https://fedlex.data.admin.ch/eli/oc/2002/179)) |
 | [0.741.619.598](0.741.619.598%20Accordo%20con%20il%20Governo%20del%20Regno%20di%20Norvegia%20concernente%20il%20traffico%20transfrontaliero%20di%20persone%E2%80%A6%20%281998%29.md) | Accordo del 26 maggio 1998 tra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e di merci su strada |  | 1998-07-29 | 1998-07-29 ([RU 2001 2490](https://fedlex.data.admin.ch/eli/oc/2001/368)) |
 | [0.741.619.636](0.741.619.636%20Accordo%20con%20il%20Governo%20dei%20Paesi%20Bassi%20concernente%20il%20trasporto%20professionale%20di%20persone%20con%E2%80%A6%20%281952%29.md) | Accordo del 20 maggio 1952 tra il Consiglio federale svizzero e il Governo dei Paesi Bassi concernente il trasporto professionale di persone con autoveicoli nel traffico internazionale |  | 1952-06-15 | 1952-06-15 ([RU 1952 607](https://fedlex.data.admin.ch/eli/oc/1952/583_603_607)) |
+| [0.741.619.654](0.741.619.654%20Accordo%20con%20il%20Governo%20della%20Repubblica%20portoghese%20concernente%20i%20trasporti%20internazionali%E2%80%A6%20%281973%29.md) | Accordo del 28 giugno 1973 tra il Consiglio federale svizzero e il Governo della Repubblica portoghese concernente i trasporti internazionali di persone e di merci su strada |  | 1974-01-01 | 1999-07-05 ([RU 2004 3461](https://fedlex.data.admin.ch/eli/oc/2004/464)) |
 | [0.741.619.663](0.741.619.663%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Socialista%20di%20Romania%20concernente%20i%20trasporti%E2%80%A6%20%281977%29.md) | Accordo del 2 settembre 1977 tra il Consiglio federale svizzero e il Governo della Repubblica Socialista di Romania concernente i trasporti internazionali su strada |  | 1978-03-30 | 1978-03-30 ([RU 1978 343](https://fedlex.data.admin.ch/eli/oc/1978/343_343_343)) |
 | [0.741.619.690](0.741.619.690%20Accordo%20con%20il%20Governo%20della%20Repubblica%20slovacca%20concernente%20i%20trasporti%20transfrontalieri%E2%80%A6%20%281997%29.md) | Accordo del 13 novembre 1997 tra il Consiglio federale svizzero e il Governo della Repubblica slovacca concernente i trasporti transfrontalieri di persone e di merci su strada |  | 1998-01-26 | 1998-01-26 ([RU 2000 2072](https://fedlex.data.admin.ch/eli/oc/2000/314)) |
 | [0.741.619.714](0.741.619.714%20Accordo%20con%20il%20Governo%20del%20Regno%20di%20Svezia%20concernente%20i%20trasporti%20internazionali%20su%20strada%20%281973%29.md) | Accordo del 12 dicembre 1973 tra il Consiglio federale svizzero e il Governo del Regno di Svezia concernente i trasporti internazionali su strada |  | 1974-04-22 | 1974-04-22 ([RU 1974 1014](https://fedlex.data.admin.ch/eli/oc/1974/1014_1014_1014)) |
