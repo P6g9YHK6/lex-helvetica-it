@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [611.0](611.0%20Legge%20federale%20sulle%20finanze%20della%20Confederazione%20%28LFC%29.md) | Legge federale del 6 ottobre 1989 sulle finanze della Confederazione (LFC) | LFC | 1990-07-01 | 2003-04-01 ([RU 2003 535](https://fedlex.data.admin.ch/eli/oc/2003/114)) |
+| [611.0](611.0%20Legge%20federale%20sulle%20finanze%20della%20Confederazione%20%28LFC%29.md) | Legge federale del 6 ottobre 1989 sulle finanze della Confederazione (LFC) | LFC | 1990-07-01 | 2003-12-01 ([RU 2003 3543](https://fedlex.data.admin.ch/eli/oc/2003/510)) |
 | [611.01](611.01%20Ordinanza%20sulle%20finanze%20della%20Confederazione%20%28OFC%29.md) | Ordinanza dell'11 giugno 1990 sulle finanze della Confederazione (OFC) | OFC | 1990-07-01 | 2003-04-01 ([RU 2003 537](https://fedlex.data.admin.ch/eli/oc/2003/115)) |
 | [611.010](611.010%20Legge%20federale%20a%20sostegno%20di%20provvedimenti%20per%20migliorare%20le%20finanze%20federali.md) | Legge federale del 4 ottobre 1974 a sostegno di provvedimenti per migliorare le finanze federali |  | 1975-01-01 | 2002-01-01 ([RU 2001 3292](https://fedlex.data.admin.ch/eli/oc/2001/489)) |
 | [611.014](611.014%20Ordinanza%20sulla%20riscossione%20di%20tasse%20e%20emolumenti%20da%20parte%20della%20Commissione%20federale%20delle%20banche%E2%80%A6.md) | Ordinanza del 2 dicembre 1996 sulla riscossione di tasse e emolumenti da parte della Commissione federale delle banche (Ordinanza sugli emolumenti della CFB, Oem-CFB) | Oem-CFB | 1997-02-01 | 2003-11-01 ([RU 2003 3701](https://fedlex.data.admin.ch/eli/oc/2003/526)) |
