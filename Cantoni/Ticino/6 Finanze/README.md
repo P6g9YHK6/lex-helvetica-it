@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [64](64%20Imposte/) | Imposte | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="64%20Imposte/641%20Imposte%20comunali/">641</a> Imposte comunali (1)<br>📂 <a href="64%20Imposte/642%20Imposte%20federali/">642</a> Imposte federali (1)<br>📂 <a href="64%20Imposte/643%20Imposte%20di%20culto/">643</a> Imposte di culto (2)</details> |
+| [64](64%20Imposte/) | Imposte | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="64%20Imposte/641%20Imposte%20comunali/">641</a> Imposte comunali (2)<br>📂 <a href="64%20Imposte/642%20Imposte%20federali/">642</a> Imposte federali (1)<br>📂 <a href="64%20Imposte/643%20Imposte%20di%20culto/">643</a> Imposte di culto (2)</details> |
 | [67](67%20Concordati%20e%20accordi%20fiscali/) | Concordati e accordi fiscali | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="67%20Concordati%20e%20accordi%20fiscali/671%20Concordati/">671</a> Concordati (1)<br>📂 <a href="67%20Concordati%20e%20accordi%20fiscali/672%20Accordi%20di%20reciprocit%C3%A0/">672</a> Accordi di reciprocità (3)</details> |
