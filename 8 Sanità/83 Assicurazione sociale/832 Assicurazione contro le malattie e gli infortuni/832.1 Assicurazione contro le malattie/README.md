@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -18,4 +18,5 @@
 | [832.112.4](832.112.4%20Ordinanza%20concernente%20i%20sussidi%20della%20Confederazione%20per%20la%20riduzione%20dei%20premi%E2%80%A6%20%28ORPM%29%20%281995%29.md) | Ordinanza del 12 aprile 1995 concernente i sussidi della Confederazione per la riduzione dei premi nell'assicurazione malattie (ORPM) | ORPM | 1996-01-01 | 2003-01-01 ([RU 2002 3913](https://fedlex.data.admin.ch/eli/oc/2002/606)) |
 | [832.112.5](832.112.5%20Ordinanza%20sulla%20riduzione%20dei%20premi%20nell%E2%80%99assicurazione%20malattie%20per%20beneficiari%20di%20rendite%E2%80%A6%20%28ORPMUE%29.md) | Ordinanza del 3 luglio 2001 sulla riduzione dei premi nell’assicurazione malattie per beneficiari di rendite residenti in uno Stato membro dell’Unione europea, in Islanda, in Norvegia o nel Regno Unito (ORPMUE) | ORPMUE | 2002-06-01 | 2002-06-01 ([RU 2002 929](https://fedlex.data.admin.ch/eli/oc/2002/164)) |
 | [832.112.51](832.112.51%20Ordinanza%20del%20DFI%20concernente%20gli%20indici%20del%20livello%20dei%20prezzi%20ed%20i%20premi%20minimi%202002%E2%80%A6%20%282002-493%29.md) | Ordinanza del DFI del 4 settembre 2002 concernente gli indici del livello dei prezzi ed i premi minimi 2002 per il diritto alla riduzione dei premi nella Comunità europea, in Islanda e in Norvegia |  | 2002-06-01 | 2002-06-01 ([RU 2002 3325](https://fedlex.data.admin.ch/eli/oc/2002/493)) |
+| [832.112.51](832.112.51%20Ordinanza%20del%20DFI%20concernente%20gli%20indici%20del%20livello%20dei%20prezzi%20ed%20i%20premi%20minimi%202003%E2%80%A6%20%282003-9%29.md) | Ordinanza del DFI del 16 dicembre 2002 concernente gli indici del livello dei prezzi ed i premi minimi 2003 per il diritto alla riduzione dei premi nella Comunità europea, in Islanda e in Norvegia |  | 2003-01-01 | 2003-01-01 ([RU 2003 125](https://fedlex.data.admin.ch/eli/oc/2003/9)) |
 | [832.14](832.14%20Legge%20federale%20sull%27adeguamento%20dei%20contributi%20cantonali%20per%20le%20cure%20stazionarie%20all%27interno%E2%80%A6.md) | Legge federale del 21 giugno 2002 sull'adeguamento dei contributi cantonali per le cure stazionarie all'interno dei Cantoni in base alla legge federale sull'assicurazione malattie |  | 2002-01-01 | 2002-01-01 ([RU 2002 1643](https://fedlex.data.admin.ch/eli/oc/2002/254)) |
