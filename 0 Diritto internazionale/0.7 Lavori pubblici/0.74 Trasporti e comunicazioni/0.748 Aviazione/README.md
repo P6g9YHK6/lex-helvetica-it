@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 72](https://img.shields.io/badge/Atti-72-A3261F)
+![Atti: 73](https://img.shields.io/badge/Atti-73-A3261F)
 
 ## Atti
 
@@ -60,6 +60,7 @@
 | [0.748.127.197.54](0.748.127.197.54%20Accordo%20con%20Trinit%C3%A0%20e%20Tobago%20concernente%20i%20trasporti%20aerei%20%281971%29.md) | Accordo del 15 dicembre 1971 tra la Confederazione Svizzera e Trinità e Tobago concernente i trasporti aerei |  | 1974-01-14 | 1974-01-14 ([RU 1974 417](https://fedlex.data.admin.ch/eli/oc/1974/417_417_417)) |
 | [0.748.127.197.58](0.748.127.197.58%20Accordo%20con%20la%20Tunisia%20concernente%20i%20trasporti%20aerei%20%281960%29.md) | Accordo del 21 maggio 1960 tra la Svizzera e la Tunisia concernente i trasporti aerei |  | 1962-11-22 | 1962-11-22 ([RU 1961 919](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
 | [0.748.127.197.85](0.748.127.197.85%20Accordo%20con%20la%20Repubblica%20del%20Venezuela%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20All.%29.md) | Accordo del 9 agosto 1991 tra la Confederazione Svizzera e la Repubblica del Venezuela concernente il traffico aereo di linea (con All.) |  | 1993-03-10 | 1993-03-10 ([RU 1993 1512](https://fedlex.data.admin.ch/eli/oc/1993/1512_1512_1512)) |
+| [0.748.127.197.89](0.748.127.197.89%20Accordo%20con%20la%20Repubblica%20Socialista%20del%20Vi%C3%AAtnam%20concernente%20i%20trasporti%20aerei%20%28con%20All.%29.md) | Accordo del 6 dicembre 1979 tra la Confederazione Svizzera e la Repubblica Socialista del Viêtnam concernente i trasporti aerei (con All.) |  | 1981-11-20 | 1997-02-13 ([RU 2002 3540](https://fedlex.data.admin.ch/eli/oc/2002/529)) |
 | [0.748.127.198.27](0.748.127.198.27%20Accordo%20con%20la%20Repubblica%20dello%20Zimbabwe%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20All.%29.md) | Accordo del 22 febbraio 1990 tra la Confederazione Svizzera e la Repubblica dello Zimbabwe concernente il traffico aereo di linea (con All.) |  | 1993-09-03 | 1993-09-03 ([RU 1993 1512](https://fedlex.data.admin.ch/eli/oc/1993/1512_1512_1512)) |
 | [0.748.131.916.31](0.748.131.916.31%20Accordo%20con%20la%20Repubblica%20d%27Austria%20concernente%20gli%20effetti%20dell%27esercizio%20degli%20aerodromi%E2%80%A6%20%281991%29.md) | Accordo del 23 luglio 1991 tra la Confederazione Svizzera e la Repubblica d'Austria concernente gli effetti dell'esercizio degli aerodromi situati in prossimità del confine sul territorio nazionale dell'altra Parte contraente |  | 1992-02-01 | 1992-02-01 ([RU 1992 979](https://fedlex.data.admin.ch/eli/oc/1992/979_979_979)) |
 | [0.748.131.916.313](0.748.131.916.313%20Convenzione%20tra%20il%20Dipartimento%20federale%20dei%20trasporti%2C%20delle%20comunicazioni%20e%20delle%20energie%E2%80%A6%20%281992%29.md) | Convenzione del 19 marzo 1992 tra il Dipartimento federale dei trasporti, delle comunicazioni e delle energie e il ministro federale dell'economia pubblica e dei trasporti della Repubblica d'Austria per l'esecuzione dell'Accordo tra la Confederazione Svizzera e la Repubblica d'Austria concernente gli effetti dell'esercizio degli aerodromi situati in prossimità del confine |  | 1992-02-01 | 1992-03-19 ([RU 1992 1712](https://fedlex.data.admin.ch/eli/oc/1992/1712_1712_1712)) |
