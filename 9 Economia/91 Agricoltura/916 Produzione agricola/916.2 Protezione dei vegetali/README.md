@@ -8,6 +8,6 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [916.20](916.20%20Ordinanza%20sulla%20protezione%20dei%20vegetali%20%28OPV%29.md) | Ordinanza del 28 febbraio 2001 sulla protezione dei vegetali (OPV) | OPV | 2001-07-01 | 2003-04-01 ([RU 2003 548](https://fedlex.data.admin.ch/eli/oc/2003/118)) |
+| [916.20](916.20%20Ordinanza%20sulla%20protezione%20dei%20vegetali%20%28OPV%29.md) | Ordinanza del 28 febbraio 2001 sulla protezione dei vegetali (OPV) | OPV | 2001-07-01 | 2003-07-01 ([RU 2003 1858](https://fedlex.data.admin.ch/eli/oc/2003/278)) |
 | [916.205.1](916.205.1%20Ordinanza%20del%20DFE%20sui%20vegetali%20vietati.md) | Ordinanza del DFE sui vegetali vietati |  | 2002-05-01 | 2002-05-01 ([RU 2002 1098](https://fedlex.data.admin.ch/eli/oc/2002/176)) |
 | [916.225](916.225%20Ordinanza%20del%20DFE%20concernente%20i%20contributi%20federali%20alle%20indennit%C3%A0%20corrisposte%20in%20seguito%E2%80%A6.md) | Ordinanza del DFE concernente i contributi federali alle indennità corrisposte in seguito all'applicazione di provvedimenti fitosanitari ufficiali nell'interno del Paese |  | 2001-02-01 | 2001-02-01 ([RU 2001 454](https://fedlex.data.admin.ch/eli/oc/2001/90)) |
