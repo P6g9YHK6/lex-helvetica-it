@@ -2,17 +2,17 @@
 sr: "122"
 title: "Ordinanza del 7 novembre 2001 che vieta il gruppo «Al-Qaïda» e le organizzazioni associate"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20020502/it"
-version_date: "2002-05-02"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20040101/it"
+version_date: "2004-01-01"
 type: "Ordinanza del Consiglio federale"
 adopted: "2001-11-07"
 in_force_since: "2001-11-08"
 source_format: "pdf-a"
 ---
 
-# Ordinanza che vieta il gruppo «Al-Qaïda» e le organizzazioni associate[^preamble-1]
+# Ordinanza che vieta il gruppo «Al-Qaïda» e le organizzazioni associate[^preamble-1] 
 
-del 7 novembre 2001 (Stato 9  luglio 2002)
+del 7 novembre 2001 (Stato 22  dicembre 2003)
 
 Il Consiglio federale svizzero,
 
@@ -20,8 +20,8 @@ in base agli articoli 184 capoverso 3 e 185 capoverso 3 della Costituzione feder
 
 ordina:
 
-[^preamble-1]: Nuovo testo giusta il n. II dell'O del 1° mag. 2002 (RU 2002 1646).
-[^preamble-2]: RS 101
+[^preamble-1]: Nuovo testo giusta il n. II dell’O del 1° mag. 2002 (RU 2002 1646). 
+[^preamble-2]: RS 101 
 
 ## Art. 1 Divieto del gruppo <a id="art-1"></a>
 
@@ -35,13 +35,13 @@ ordina:
 
 <sup>2</sup> È punibile anche chi commette il reato all’estero, se è arrestato in Svizzera e non è estradato. È applicabile l’articolo 6 comma 2 del Codice penale[^art_2-1].
 
-[^art_2-1]: RS 311.0
+[^art_2-1]: RS 311.0 
 
 ## Art. 3 Confisca di valori patrimoniali <a id="art-3"></a>
 
 Sono applicabili le disposizioni generali del Codice penale[^art_3-1], segnatamente l’articolo 59 comma 3 e 4.
 
-[^art_3-1]: RS 311.0
+[^art_3-1]: RS 311.0 
 
 ## Art. 4 Comunicazione delle decisioni <a id="art-4"></a>
 
@@ -49,4 +49,8 @@ Le autorità competenti comunicano senza indugio e gratuitamente al Ministero pu
 
 ## Art. 5 Entrata in vigore e durata di validità <a id="art-5"></a>
 
-La presente ordinanza entra in vigore l’8 novembre 2001 ed è valida fino al 31 dicembre 2003.
+<sup>1</sup> La presente ordinanza entra in vigore l’8 novembre 2001 ed è valida fino al 31 dicembre 2003.
+
+<sup>2</sup> La validità della presente ordinanza è prorogata fino al 31 dicembre 2005.[^art_5-1]
+
+[^art_5-1]: Introdotto dal n. I dell'O del 5 dic. 2003 (RU 2003 4485). 
