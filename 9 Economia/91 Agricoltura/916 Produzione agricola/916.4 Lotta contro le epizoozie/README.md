@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [916.40](916.40%20Legge%20sulle%20epizoozie%20%28LFE%29.md) | Legge del 1<sup>o</sup> luglio 1966 sulle epizoozie (LFE) | LFE | 1967-01-01 | 2002-01-01 ([RU 2001 2790](https://fedlex.data.admin.ch/eli/oc/2001/422)) |
 | [916.401](916.401%20Ordinanza%20sulle%20epizoozie%20%28OFE%29.md) | Ordinanza del 27 giugno 1995 sulle epizoozie (OFE) | OFE | 1995-09-01 | 2001-04-15 ([RU 2001 1337](https://fedlex.data.admin.ch/eli/oc/2001/184)) |
 | [916.404](916.404%20Ordinanza%20concernente%20la%20banca%20dati%20sul%20traffico%20di%20animali%20%281999%29.md) | Ordinanza del 18 agosto 1999 concernente la banca dati sul traffico di animali |  | 1999-10-01 | 2001-04-15 ([RU 2001 1349](https://fedlex.data.admin.ch/eli/oc/2001/185)) |
 | [916.404.2](916.404.2%20Ordinanza%20sugli%20emolumenti%20per%20il%20traffico%20di%20animali%20%282001%29.md) | Ordinanza del 28 marzo 2001 sugli emolumenti per il traffico di animali |  | 2001-04-15 | 2001-04-15 ([RU 2001 1349](https://fedlex.data.admin.ch/eli/oc/2001/185)) |
