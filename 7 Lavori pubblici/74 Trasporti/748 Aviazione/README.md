@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
@@ -11,6 +11,8 @@
 | [748.0](748.0%20Legge%20federale%20sulla%20navigazione%20aerea%20%28LNA%29.md) | Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA) | LNA | 1950-06-15 | 2000-01-01 ([RU 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
 | [748.01](748.01%20Ordinanza%20sulla%20navigazione%20aerea%20%28ONA%29.md) | Ordinanza del 14 novembre 1973 sulla navigazione aerea (ONA) | ONA | 1974-01-01 | 2000-01-01 ([RU 2000 291](https://fedlex.data.admin.ch/eli/oc/2000/57)) |
 | [748.111.1](748.111.1%20Ordinanza%20concernente%20la%20salvaguardia%20della%20sovranit%C3%A0%20sullo%20spazio%20aereo%20%28OSS%29%20%281984%29.md) | Ordinanza del 17 ottobre 1984 concernente la salvaguardia della sovranità sullo spazio aereo (OSS) | OSS | 1984-11-01 | 2001-01-01 ([RU 2001 509](https://fedlex.data.admin.ch/eli/oc/2001/102)) |
+| [748.111.11](748.111.11%20Ordinanza%20concernente%20la%20salvaguardia%20della%20sovranit%C3%A0%20sullo%20spazio%20aereo%20in%20caso%20di%20navigazione%E2%80%A6.md) | Ordinanza dell'8 novembre 1989 concernente la salvaguardia della sovranità sullo spazio aereo in caso di navigazione aerea non limitata |  | 1989-12-01 | 2001-01-01 ([RU 2001 511](https://fedlex.data.admin.ch/eli/oc/2001/103)) |
+| [748.121.11](748.121.11%20Ordinanza%20del%20DATEC%20concernente%20le%20norme%20di%20circolazione%20per%20aeromobili%20%28ONCA%29%20%281981%29.md) | Ordinanza del DATEC del 4 maggio 1981 concernente le norme di circolazione per aeromobili (ONCA) | ONCA | 1981-09-01 | 2001-01-01 ([RU 2001 511](https://fedlex.data.admin.ch/eli/oc/2001/103)) |
 | [748.127.2](748.127.2%20Ordinanza%20del%20DATEC%20concernente%20il%20personale%20di%20manutenzione%20d%27aeromobili%20%28OPMA%29.md) | Ordinanza del DATEC del 25 agosto 2000 concernente il personale di manutenzione d'aeromobili (OPMA) | OPMA | 2000-10-01 | 2000-10-01 ([RU 2000 2412](https://fedlex.data.admin.ch/eli/oc/2000/385)) |
 | [748.127.23](748.127.23%20Ordinanza%20sugli%20istituti%20di%20formazione%20per%20il%20personale%20di%20manutenzione%20d%27aeromobili%20%28OJAR-147%29.md) | Ordinanza del 25 agosto 2000 sugli istituti di formazione per il personale di manutenzione d'aeromobili (OJAR-147) | OJAR-147 | 2000-10-01 | 2000-10-01 ([RU 2000 2424](https://fedlex.data.admin.ch/eli/oc/2000/386)) |
 | [748.127.3](748.127.3%20Ordinanza%201%20concernente%20le%20imprese%20di%20manutenzione%20d%27aeromobili%20%28OJAR-145%29.md) | Ordinanza 1 del 20 ottobre 1995 concernente le imprese di manutenzione d'aeromobili (OJAR-145) | OJAR-145 | 1996-01-01 | 2000-10-01 ([RU 2000 2407](https://fedlex.data.admin.ch/eli/oc/2000/384)) |
