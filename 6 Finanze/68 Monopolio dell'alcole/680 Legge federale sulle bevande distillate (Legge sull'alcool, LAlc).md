@@ -3,8 +3,8 @@ sr: "680"
 title: "Legge federale del 21 giugno 1932 sulle bevande distillate (Legge sull'alcool, LAlc)"
 short: "LAlc"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20031201/it"
-version_date: "2003-12-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20040201/it"
+version_date: "2004-02-01"
 type: "Legge federale"
 adopted: "1932-06-21"
 in_force_since: "1933-01-01"
@@ -15,33 +15,35 @@ source_format: "pdf-a"
 
 ## (Legge sull’alcool)
 
-del 21 giugno 1932 (Stato 14  ottobre 2003)
+del 21 giugno 1932 (Stato 27  gennaio 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-in esecuzione dell’articolo 32<sup>bis</sup> della Costituzione federale[^legge_sull_alcool-1]; visto il messaggio del Consiglio federale del 1° giugno 1931,
+visto l’articolo 32<sup>bis</sup> della Costituzione federale[^legge_sull_alcool-1];[^legge_sull_alcool-2] visto il messaggio del Consiglio federale del 1° giugno 1931,
 
 decreta:
 
-[^legge_sull_alcool-1]: RS 101 
+[^legge_sull_alcool-1]: [RS 1 3; RU 1985 1025, 1996 1490]. Questa disposizione corrisponde agli articoli 105 e 131 cpv. 1 lett. b e cpv. 3 della Costituzione federale del 18 aprile 1999 (RS 101). 
+[^legge_sull_alcool-2]: Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° feb. 2004 (RU 2004 455 456; FF 2003 1950). 
 
 ## Capo primo: Disposizioni generali
 
 ### Art. 1 <a id="art-1"></a>
 
-La fabbricazione, la rettificazione, l’importazione, l’esportazione, il I. Dominio d’applicazione transito, la vendita e l’imposizione fiscale delle bevande distillate sono retti dalla presente legge. Ove questa non disponga altrimenti, sono riservate la legislazione sulle dogane e quella sul commercio delle derrate alimentari e degli oggetti d’uso e consumo.
+I. Dominio La fabbricazione, la rettificazione, l’importazione, l’esportazione, il d’applicazione transito, la vendita e l’imposizione fiscale delle bevande distillate sono retti dalla presente legge. Ove questa non disponga altrimenti, sono riservate la legislazione sulle dogane e quella sul commercio delle derrate alimentari e degli oggetti d’uso e consumo.
 
 ### Art. 2 <a id="art-2"></a>
 
-<sup>1</sup> È bevanda distillata nel senso della presente legge l’alcool etilico in II. Definizione tutte le sue forme, qualunque ne sia il modo di fabbricazione.
+II. Definizione [^art_2-1] È bevanda distillata nel senso della presente legge l’alcool etilico in tutte le sue forme, qualunque ne sia il modo di fabbricazione.
 
-<sup>2</sup> Salva la restrizione prevista nel capoverso 3, i prodotti alcoolici ottenuti esclusivamente mediante fermentazione non sono sottoposti alle disposizioni della presente legge, in quanto il loro tenore alcoolico non superi il 15 per cento del volume.[^art_2-1]
+<sup>2</sup> Salva la restrizione prevista nel capoverso 3, i prodotti alcoolici ottenuti esclusivamente mediante fermentazione non sono sottoposti alle disposizioni della presente legge, in quanto il loro tenore alcoolico non superi il 15 per cento del volume.[^art_2-2]
 
 <sup>3</sup> Le disposizioni della presente legge si applicano anche ai prodotti che contengono un’aggiunta d’alcool.
 
 <sup>4</sup> Il Consiglio federale sottoporrà, mediante ordinanza, alla presente legge qualsiasi altra specie di alcool potabile e atto a sostituire l’alcool etilico.
 
-[^art_2-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 (RU 1997 379 1999 1730; FF 1996 I 329). 
+[^art_2-1]: [RS 1 3; RU 1985 1025, 1996 1490]. Questa disposizione corrisponde agli articoli 105 e 131 cpv. 1 lett. b e cpv. 3 della Costituzione federale del 18 aprile 1999 (RS 101). 
+[^art_2-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 (RU 1997 379 1999 1730; FF 1996 I 329). 
 
 ## Capo secondo: Produzione indigena
 
@@ -195,11 +197,7 @@ La fabbricazione, la rettificazione, l’importazione, l’esportazione, il I. D
 
 #### 5. Concessioni che non prevedono il diritto di presa in consegna
 
-##### a. Distilleria di specialità[^a_distilleria_di_specialità-1]
-
-[^a_distilleria_di_specialità-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
-
-###### Art. 12 <a id="art-12"></a>
+##### Art. 12 <a id="art-12"></a>
 
 <sup>1</sup> Il diritto di distillare specialità non è limitato né quanto alla quantità della produzione, né quanto alla provenienza delle materie prime.
 
@@ -237,20 +235,14 @@ La fabbricazione, la rettificazione, l’importazione, l’esportazione, il I. D
 
 <sup>2</sup> L’esercente d’una distilleria domestica, il cui raccolto sia stato decimato dalla grandine o da altre intemperie, può ottenere dalla Regìa, per la durata di un anno, la concessione di distillare prodotti propri e materie prime fornite da terzi, senza perdere con ciò il diritto al fabbisogno esente da imposta, previsto nell’articolo 16.
 
-<sup>3</sup> …[^art_14-2]
-
-<sup>4</sup> …[^art_14-3]
-
 <sup>5</sup> Gli apparecchi e gli accessori suddetti non possono, di regola, essere trasferiti a terzi se non unitamente all’azienda agricola alla quale appartengono (dominio della distilleria). Se questo dominio viene ad essere frazionato, la distilleria non può più essere esercitata che sulla parcella sulla quale si trovava prima del frazionamento.
 
 <sup>6</sup> Senza l’autorizzazione della Regìa, gli apparecchi per distillare o i loro accessori non possono essere né sostituiti né trasformati a scopo di aumentarne la capacità di produzione, né trasferiti a terzi, se questo trasferimento non è in relazione con quello del dominio della distilleria. Nell’autorizzazione può essere prescritto il modo in cui la sostituzione o la trasformazione deve essere fatta.
 
-<sup>7</sup> …[^art_14-4]
+<sup>7</sup> …[^art_14-2]
 
 [^art_14-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
-[^art_14-2]: Abrogato dall’art. 12 cpv. 3 della LF del 23 giu. 1944 su la concessione delle distillerie domestiche (RS 680.1). 
-[^art_14-3]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
-[^art_14-4]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
+[^art_14-2]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
 
 #### 2. Vigilanza
 
@@ -323,7 +315,7 @@ Per il fabbisogno della propria economia domestica e della propria azienda agric
 - a. dall’esercente della distilleria data in concessione, secondo l’articolo 12;
 - b. dall’esercente della distilleria domestica, secondo l’articolo 18 capoverso 2, o dal committente, secondo l’articolo 19.
 
-<sup>3</sup> Il Consiglio federale può prevedere che le aziende che presentano le garanzie necessarie siano autorizzate ad esercitare le loro attività concernenti le bevande distillate in sospensione di tasse in un deposito fiscale.<sup>31</sup>
+<sup>3</sup> Il Consiglio federale può prevedere che le aziende che presentano le garanzie necessarie siano autorizzate ad esercitare le loro attività concernenti le bevande distillate in sospensione di tasse in un deposito fiscale.<sup>32</sup>
 
 #### 2. Base dell’imposizione
 
@@ -337,7 +329,7 @@ Per il fabbisogno della propria economia domestica e della propria azienda agric
 
 #### 3. Aliquota dell’imposta
 
-##### 31 Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1997 (RU 1997 379 389; FF 1996 I 329).
+##### 32 Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1997 (RU 1997 379 389; FF 1996 I 329).
 
 ###### Art. 22[^art_22-1] <a id="art-22"></a>
 
@@ -377,21 +369,23 @@ Per il fabbisogno della propria economia domestica e della propria azienda agric
 - b. le specialità di vino, i vini dolci e le mistelle, con un tenore alcoolico massimo del 22 per cento del volume;
 - c. i vermut e gli altri vini di uve fresche, aromatizzati con piante od altre sostanze, con un tenore alcoolico massimo del 22 per cento del volume.
 
+<sup>2bis</sup> L’imposta è aumentata del 300 per cento per le bevande distillate edulcorate, con un tenore alcolico inferiore a 15 per cento del volume, contenenti almeno 50 grammi di zucchero al litro, espresso in zucchero invertito, o un’edulcorazione corrispondente e messe in commercio mescolate e pronte al consumo in bottiglie o altri contenitori.<sup>35</sup>
+
 <sup>3</sup> Il Consiglio federale regola l’assoggettamento all’imposta come pure il rimborso o il computo dell’onere fiscale che conformemente alla presente legge è stato percepito sulle materie prime impiegate.
 
-[^art_23-1]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 (RU 1997 379 1999 1730; FF 1996 I 329). 
+[^art_23-1]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 (RU 1997 379, 1999 1730; FF 1996 I 329). 
 
 ### VI. ...
 
-#### Art. 24<sup>34</sup> <a id="art-24"></a>
+#### Art. 24<sup>36</sup> <a id="art-24"></a>
 
 ### VII. Apparecchi per distillare privi di concessione
 
-#### Art. 25<sup>35</sup> <a id="art-25"></a>
+#### Art. 25<sup>37</sup> <a id="art-25"></a>
 
 La Regìa federale degli alcool può ordinare che gli apparecchi per distillare non aventi più diritto ad una concessione siano modificati in modo da escluderne un’utilizzazione abusiva.
 
-#### Art. 26<sup>36</sup> <a id="art-26"></a>
+#### Art. 26<sup>38</sup> <a id="art-26"></a>
 
 ## Capo terzo: Importazione, esportazione e transito
 
@@ -411,6 +405,8 @@ La Regìa federale degli alcool può ordinare che gli apparecchi per distillare 
 
 ##### a. Bevande distillate destinate all’uso come bevande o generi voluttuari.
 
+###### 35 Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° feb. 2004 (RU 2004 455 456; FF 2003 1950). 36 Abrogato dal n. 4 dell’all. della LF del 29 apr. 1998 sull’agricoltura (RS 910.1). 37 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 38 Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329).
+
 ###### Art. 28[^art_28-1] <a id="art-28"></a>
 
 Le bevande distillate destinate all’uso come bevande o generi voluttuari possono essere importate dietro pagamento di una tassa di monopolio che è pari all’imposta sulle acquaviti di specialità.
@@ -418,8 +414,6 @@ Le bevande distillate destinate all’uso come bevande o generi voluttuari posso
 [^art_28-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 (RU 1997 379 1999 1730; FF 1996 I 329). 
 
 ##### b. Prodotti alcoolici
-
-###### 34 Abrogato dal n. 4 dell’all. della LF del 29 apr. 1998 sull’agricoltura (RS 910.1). 35 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 36 Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329).
 
 ###### Art. 29[^art_29-1] <a id="art-29"></a>
 
@@ -429,15 +423,21 @@ I generi alimentari contenenti alcool sono imposti all’aliquota del pro-dotto 
 
 ##### c. ...
 
-###### Art. 30<sup>40</sup> <a id="art-30"></a>
+###### Art. 30[^art_30-1] <a id="art-30"></a>
+
+[^art_30-1]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
 
 ##### d. Prodotti alcoolici impropri al consumo come bevande o generi voluttuari
 
-###### Art. 31<sup>41</sup> <a id="art-31"></a>
+###### Art. 31[^art_31-1] <a id="art-31"></a>
 
 Gli alcool come pure i prodotti alcoolici impropri al consumo come bevande o generi voluttuari sono esenti da tasse di monopolio. Ad essi sono applicabili, per analogia, i disposti concernenti la licenza e le prescrizioni di controllo degli articoli 37 e 38.
 
-###### Art. 32–33<sup>42</sup> <a id="art-32"></a> <a id="art-33"></a>
+[^art_31-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
+
+###### Art. 32–33[^art_32-1] <a id="art-32"></a> <a id="art-33"></a>
+
+[^art_32-1]: Abrogati dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
 
 #### 2.[^2_riscossione_delle_tasse-1] Riscossione delle tasse
 
@@ -456,15 +456,11 @@ Gli alcool come pure i prodotti alcoolici impropri al consumo come bevande o gen
 
 ### III. Dazi
 
-#### 40 Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 41 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 42 Abrogati dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329).
-
-##### Art. 35 <a id="art-35"></a>
+#### Art. 35 <a id="art-35"></a>
 
 <sup>1</sup> Per l’importazione delle bevande distillate, dei prodotti contenenti alcool o fabbricati con alcool nonché delle materie prime distillabili, si devono pagare, oltre le tasse previste dalla presente legge, i dazi d’entrata previsti dalla legislazione doganale.
 
-<sup>2</sup> Per le bevande distillate che importa essa medesima, la Regìa paga i dazi ordinari all’Amministrazione delle dogane. Il Consiglio federale può sostituirli con una aliquota complessiva per quintale metrico, peso lordo, da fissare ogni cinque anni.[^art_35-1]
-
-[^art_35-1]: Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950 (RU 1950 I 72 80). 
+<sup>2</sup> Per le bevande distillate che importa essa medesima, la Regìa paga i dazi ordinari all’Amministrazione delle dogane. Il Consiglio federale può sostituirli con una aliquota complessiva per quintale metrico, peso lordo, da fissare ogni cinque anni.<sup>48</sup>
 
 ### IV. Esportazione e transito
 
@@ -486,7 +482,9 @@ Gli alcool come pure i prodotti alcoolici impropri al consumo come bevande o gen
 
 ### 1. Condizioni
 
-#### Art. 37[^art_37-1] <a id="art-37"></a>
+#### 48 Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950 (RU 1950 I 72 80).
+
+##### Art. 37[^art_37-1] <a id="art-37"></a>
 
 <sup>1</sup> La Regìa federale degli alcool vende le bevande distillate. Essa fissa le quantità minime come pure le condizioni di pagamento e di fornitura.
 
@@ -752,7 +750,7 @@ I proventi delle tasse annuali per i permessi federali di commercio al minuto so
 
 #### Art. 48[^art_48-1] <a id="art-48"></a>
 
-[^art_48-1]: Abrogato(i) dal n. II 4 della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391; FF 1976 III 1). 
+[^art_48-1]: Abrogato dal n. II 4 della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391; FF 1976 III 1). 
 
 ### II. Ricorso amministrativo
 
@@ -760,7 +758,7 @@ I proventi delle tasse annuali per i permessi federali di commercio al minuto so
 
 <sup>1</sup> Le decisioni della Regìa federale degli alcool contro le quali non è ammesso il ricorso di diritto amministrativo sono impugnabili presso il Dipartimento federale delle finanze.[^art_49-2]
 
-<sup>2</sup> Le decisioni penali prese dall’Amministrazione delle dogane in virtù dell’articolo 59 capoverso 3 sono impugnabili secondo la procedura di ricorso prevista dalla legge federale sulle dogane[^art_49-3] (art. 109). Per altro, contro le decisioni prese dagli organi doganali in applicazione della presente legge è ammissibile il ricorso alla Regìa federale degli alcool.
+<sup>2</sup> Le decisioni penali prese dall’Amministrazione delle dogane in virtù dell’articolo 59 capoverso 3 sono impugnabili secondo la procedura di ricorso prevista dalla legge federale del 1° ottobre 1925[^art_49-3] sulle dogane (art. 109). Per altro, contro le decisioni prese dagli organi doganali in applicazione della presente legge è ammissibile il ricorso alla Regìa federale degli alcool.
 
 [^art_49-1]: Nuovo testo giusta il n. II 4 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° mag. 1978 (RU 1978 391 419; FF 1976 III 1). 
 [^art_49-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
@@ -768,11 +766,11 @@ I proventi delle tasse annuali per i permessi federali di commercio al minuto so
 
 #### Art. 50–51[^art_50-1] <a id="art-50"></a> <a id="art-51"></a>
 
-[^art_50-1]: Abrogato(i) dal n. II 4 della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391; FF 1976 III 1). 
+[^art_50-1]: Abrogati dal n. II 4 della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391; FF 1976 III 1). 
 
-## Capo ottavo: Disposizioni penali[^capo_ottavo_disposizioni_penali84-1]
+## Capo ottavo: Disposizioni penali[^capo_ottavo_disposizioni_penali86-1]
 
-[^capo_ottavo_disposizioni_penali84-1]: Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0). 
+[^capo_ottavo_disposizioni_penali86-1]: Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0). 
 
 ### A. Infrazioni
 
@@ -787,9 +785,7 @@ I proventi delle tasse annuali per i permessi federali di commercio al minuto so
 - a. fabbrica, rettifica, importa o immette in commercio bevande distillate,
 - b. utilizza bevande distillate o prodotti di queste per usi contrari alle prescrizioni,
 - c. si procura illecitamente una concessione, una licenza, un permesso o un’autorizzazione di distillare,
-- d. viola in altro modo le prerogative della Confederazione
-
-è punito, in quanto non si applichi l’articolo 14 della legge federale sul diritto penale amministrativo[^art_52-2], con la detenzione fino a sei mesi o con una multa fino a 20 000 franchi o fino al quintuplo della perdita fiscale subita, se tale quintuplo supera 20 000 franchi.
+- d. viola in altro modo le prerogative della Confederazione è punito, in quanto non si applichi l’articolo 14 della legge federale del 22 marzo 1974[^art_52-2]  sul diritto penale amministrativo, con la detenzione fino a sei mesi o con una multa fino a 20 000 franchi o fino al quintuplo della perdita fiscale subita, se tale quintuplo supera 20 000 franchi.
 
 <sup>2</sup> Se l’infrazione è commessa per mestiere o per abitudine, il massimo della multa è aumentato della metà. Con la multa, può essere cumulata la detenzione.
 
@@ -820,7 +816,7 @@ Chiunque, intenzionalmente o per negligenza,
 
 <sup>2</sup> Chiunque, intenzionalmente o per negligenza, compromette la riscossione di una tassa, ovvero tenta di procacciare a sé o a un terzo un altro profitto fiscale indebito, segnatamente mediante registrazioni inesatte, omettendo le registrazioni o le notificazioni prescritte o mediante false informazioni è punito con la multa fino al triplo della tassa compromessa.[^art_54-4]
 
-<sup>3</sup> I capoversi 1 e 2 si applicano soltanto in quanto non s’applichi l’articolo 14 della legge federale sul diritto penale amministrativo[^art_54-5].
+<sup>3</sup> I capoversi 1 e 2 si applicano soltanto in quanto non s’applichi l’articolo 14 della legge federale del 22 marzo 1974[^art_54-5] sul diritto penale amministrativo.
 
 [^art_54-1]: Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0). 
 [^art_54-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
@@ -888,7 +884,7 @@ Chiunque acquista, riceve in dono, in pegno o comunque in consegna, occulta, aiu
 
 ##### Art. 59[^art_59-1] <a id="art-59"></a>
 
-<sup>1</sup> La legge federale sul diritto penale amministrativo[^art_59-2] è applicabile in quanto gli articoli 60 a 63 non vi deroghino.
+<sup>1</sup> La legge federale del 22 marzo 1974[^art_59-2] sul diritto penale amministrativo è applicabile in quanto gli articoli 60 a 63 non vi deroghino.
 
 <sup>2</sup> Riservato l’articolo 57 capoverso 3, la Regìa è l’autorità amministrativa incaricata del procedimento e del giudizio; al riguardo, essa agisce come servizio dell’amministrazione federale[^art_59-3].
 
@@ -902,7 +898,7 @@ Chiunque acquista, riceve in dono, in pegno o comunque in consegna, occulta, aiu
 
 ##### Art. 60[^art_60-1] <a id="art-60"></a>
 
-La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2 della legge federale sul diritto penale amministrativo[^art_60-2] è parimente applicabile alle infrazioni previste negli articoli 52, 53, 55 e 56.
+La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2 della legge federale del 22 marzo 1974[^art_60-2] sul diritto penale amministrativo è parimente applicabile alle infrazioni previste negli articoli 52, 53, 55 e 56.
 
 [^art_60-1]: Nuovo testo giusta il n 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0). 
 [^art_60-2]: RS 313.0 
@@ -911,11 +907,11 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 [^art_61-1]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
 
-### C. Perdita fiscale; esclusione dal diritto
+### C. Perdita fiscale; esclusione dal diritto ai contributi
 
 #### Art. 62[^art_62-1] <a id="art-62"></a>
 
-<sup>1</sup> Al pagamento dell’indennità per perdita fiscale subita dalla Regìa federale degli alcool per effetto di un’infrazione sono applicabili per analogia i disposti della legge federale sul diritto penale amministrativo[^art_62-2] concernenti l’obbligo di pagamento o restituzione (art. 12, 13 e 63).
+<sup>1</sup> Al pagamento dell’indennità per perdita fiscale subita dalla Regìa federale degli alcool per effetto di un’infrazione sono applicabili per analogia i disposti della legge federale del 22 marzo 1974[^art_62-2] sul diritto penale amministrativo concernenti l’obbligo di pagamento o restituzione (art. 12, 13 e 63).
 
 <sup>2</sup> La perdita fiscale è fatta valere dalla Regìa federale degli alcool mediante decisione secondo la procedura amministrativa. La perdita che non può essere determinata con precisione viene fissata mediante stima.[^art_62-3]
 
@@ -1008,7 +1004,7 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 ### I. Autorità amministrative
 
-#### 1. Consiglio federale e Dipartimento delle finanze121
+#### 1. Consiglio
 
 ##### Art. 70 <a id="art-70"></a>
 
@@ -1036,14 +1032,11 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 <sup>6</sup> La Regìa istituisce degli uffici locali di vigilanza che controllano le distillerie sottoposte a concessione e sorvegliano le distillerie domestiche, prendono consegna o coadiuvano alla consegna delle bevande distillate, determinano e riscuotono le imposte sulle specialità. Il Consiglio federale delimita le competenze e la responsabilità di questi uffici e fissa l’indennità alla quale hanno diritto per l’esercizio delle loro funzioni. Queste spese sono a carico della Regìa.
 
-<sup>7</sup> …[^art_71-6]
-
 [^art_71-1]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
 [^art_71-2]: RS 172.221.10. Vedi ora la L del 24 mar. 2000 sul personale federale (RS 172.220.1). 
 [^art_71-3]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
 [^art_71-4]: Nuovo testo giusta il n. II 8 dell’all. alla L sul Parlamento del 13 dic. 2002, in vigore dal 1° dic. 2003 (RS 171.10). 
 [^art_71-5]: Abrogato dal n. III cpv. 2 lett. a della LF del 21 dic. 1966 che modifica quella sul servizio delle poste (RS 783.0 in fine, disp. fin. mod. 21 dic. 1966). 
-[^art_71-6]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
 
 #### 3. ...
 
@@ -1116,8 +1109,10 @@ A contare dall’entrata in vigore della presente legge, è abrogata la legge fe
 
 Il Consiglio federale fissa il giorno dell’entrata in vigore della presente legge. Esso emana le disposizioni esecutive necessarie.
 
+<sup>25</sup> Abrogato dall’art. 12 cpv. 3 della LF del 23 giu. 1944 su la concessione delle distillerie domestiche (RS 680.1). 
+
 zione della legge
 
-Data dell’entrata in vigore: 1° gennaio 1933138
+Data dell’entrata in vigore: 1° gennaio 1933140
 
-<sup>138</sup> Art. 160 del RE del 19 dic. 1932 [CS 6 892] 
+<sup>140</sup> Art. 160 del RE del 19 dic. 1932 [CS 6 892] 
