@@ -1,0 +1,11 @@
+# 📂 RS 0.277: Sentenze arbitrali
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [0.277.12](0.277.12%20Convenzione%20concernente%20il%20riconoscimento%20e%20l%27esecuzione%20delle%20sentenze%20arbitrali%20estere%20%281958%29.md) | Convenzione del 10 giugno 1958 concernente il riconoscimento e l'esecuzione delle sentenze arbitrali estere |  | 1965-08-30 | 2004-06-08 ([RU 2004 3889](https://fedlex.data.admin.ch/eli/oc/2004/542)) |
