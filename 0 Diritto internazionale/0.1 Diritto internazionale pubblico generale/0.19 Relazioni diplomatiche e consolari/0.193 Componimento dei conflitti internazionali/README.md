@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
+![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
 
 ## Atti
 
@@ -34,6 +34,7 @@
 | [0.193.415.89](0.193.415.89%20Trattato%20di%20conciliazione%2C%20regolamento%20giudiziario%20ed%20arbitrato%20con%20la%20Repubblica%20del%20Niger%20%281963%29.md) | Trattato di conciliazione, regolamento giudiziario ed arbitrato del 2 agosto 1963 tra la Confederazione Svizzera e la Repubblica del Niger |  | 1967-12-15 | 1967-12-15 ([RU 1966 1575](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
 | [0.193.415.98](0.193.415.98%20Trattato%20di%20conciliazione%20con%20la%20Norvegia%20%281925%29.md) | Trattato di conciliazione del 21 agosto 1925 tra la Svizzera e la Norvegia |  | 1926-07-08 | 1926-07-08 ([RU 42 296](https://fedlex.data.admin.ch/eli/oc/42/280_300_296)) |
 | [0.193.416.36](0.193.416.36%20Trattato%20di%20conciliazione%20con%20i%20Paesi%20Bassi%20%281925%29.md) | Trattato di conciliazione del 12 dicembre 1925 tra la Svizzera e i Paesi Bassi |  | 1927-06-11 | 1927-06-11 ([RU 43 152](https://fedlex.data.admin.ch/eli/oc/43/146_154_152)) |
+| [0.193.416.49](0.193.416.49%20Trattato%20di%20conciliazione%20e%20d%27arbitrato%20con%20la%20Repubblica%20di%20Polonia%20%281993%29.md) | Trattato di conciliazione e d'arbitrato del 20 gennaio 1993 tra la Confederazione Svizzera e la Repubblica di Polonia |  | 1994-03-09 | 1994-03-09 ([RU 1994 1044](https://fedlex.data.admin.ch/eli/oc/1994/1044_1044_1044)) |
 | [0.193.416.54](0.193.416.54%20Trattato%20di%20conciliazione%2C%20di%20regolamento%20giudiziario%20e%20d%27arbitrato%20con%20il%20Portogallo%20%281928%29.md) | Trattato del 17 ottobre 1928 di conciliazione, di regolamento giudiziario e d'arbitrato tra la Svizzera e il Portogallo |  | 1929-11-09 | 1929-11-09 ([RU 45 494](https://fedlex.data.admin.ch/eli/oc/45/506_532_494)) |
 | [0.193.416.63](0.193.416.63%20Trattato%20di%20conciliazione%2C%20di%20regolamento%20giudiziario%20e%20d%27arbitrato%20obbligatori%20con%20la%20Rumenia%20%281926%29.md) | Trattato del 3 febbraio 1926 di conciliazione, di regolamento giudiziario e d'arbitrato obbligatori tra la Svizzera e la Rumenia |  | 1926-08-27 | 1926-08-27 ([RU 42 400](https://fedlex.data.admin.ch/eli/oc/42/521_550_400)) |
 | [0.193.417.141](0.193.417.141%20Trattato%20di%20conciliazione%20con%20la%20Svezia%20%281924%29.md) | Trattato di conciliazione del 2 giugno 1924 tra la Svizzera e la Svezia |  | 1925-02-14 | 1925-02-14 ([RU 41 207](https://fedlex.data.admin.ch/eli/oc/41/207_211_207)) |
