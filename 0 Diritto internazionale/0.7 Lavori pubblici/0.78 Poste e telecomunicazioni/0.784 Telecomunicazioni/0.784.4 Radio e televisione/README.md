@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Settori
 
@@ -22,3 +22,5 @@
 | [0.784.403.367](0.784.403.367%20Scambio%20di%20lettere%20con%20la%20Gran%20Bretagna%20concernente%20il%20rilascio%20di%20licenze%20ai%20radioamatori%20%281967%29.md) | Scambio di lettere del 27/29 giugno 1967 tra la Svizzera e la Gran Bretagna concernente il rilascio di licenze ai radioamatori |  | 1967-06-29 | 1967-06-29 ([RU 1991 1349](https://fedlex.data.admin.ch/eli/oc/1991/1349_1349_1349)) |
 | [0.784.403.372](0.784.403.372%20Scambio%20di%20lettere%20con%20la%20Grecia%20concernenti%20i%20radioamatori%20%281994%29.md) | Scambio di lettere del 10 giugno/13 luglio 1994 fra la Svizzera e la Grecia concernenti i radioamatori |  | 1994-08-27 | 1994-08-27 ([RU 1995 4837](https://fedlex.data.admin.ch/eli/oc/1995/4837_4837_4837)) |
 | [0.784.403.745](0.784.403.745%20Scambio%20di%20lettere%20con%20la%20Thailandia%20concernente%20i%20radioamatori%20%281993%29.md) | Scambio di lettere del 19 luglio/26 ottobre 1993 tra la Svizzera e la Thailandia concernente i radioamatori |  | 1993-12-10 | 1993-12-10 ([RU 1994 131](https://fedlex.data.admin.ch/eli/oc/1994/131_131_131)) |
+| [0.784.405](0.784.405%20Convenzione%20europea%20sulla%20televisione%20transfrontaliera%20%28con%20All.%29.md) | Convenzione europea del 5 maggio 1989 sulla televisione transfrontaliera (con All.) |  | 1989-05-05 | 2002-03-01 ([RU 2002 3130](https://fedlex.data.admin.ch/eli/oc/2002/464)) |
+| [0.784.405.1](0.784.405.1%20Protocollo%20di%20emendamento%20della%20Convenzione%20europea%20sulla%20televisione%20transfrontaliera%20%281998%29.md) | Protocollo del 1° ottobre 1998 di emendamento della Convenzione europea sulla televisione transfrontaliera |  | 2002-03-01 | 2002-03-01 ([RU 2002 3130](https://fedlex.data.admin.ch/eli/oc/2002/464)) |
