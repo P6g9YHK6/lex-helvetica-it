@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 73](https://img.shields.io/badge/Atti-73-A3261F)
+![Atti: 74](https://img.shields.io/badge/Atti-74-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.741.11](0.741.11%20Convenzione%20internazionale%20per%20la%20circolazione%20degli%20autoveicoli%20%28con%20All.%29.md) | Convenzione internazionale del 24 aprile 1926 per la circolazione degli autoveicoli (con All.) |  | 1931-10-21 | 1931-10-21 ([RU 46 752](https://fedlex.data.admin.ch/eli/oc/46/720_741_752)) |
+| [0.741.201](0.741.201%20Accordo%20europeo%20completante%20la%20Convenzione%20sulla%20segnaletica%20stradale%20aperta%20alla%20firma%E2%80%A6%20%28con%20All.%29.md) | Accordo europeo del 1<sup>o</sup> maggio 1971 completante la Convenzione sulla segnaletica stradale aperta alla firma a Vienna l'8 novembre 1968 (con All.) |  | 1992-12-11 | 2004-06-15 ([RU 2004 3989](https://fedlex.data.admin.ch/eli/oc/2004/575)) |
 | [0.741.21](0.741.21%20Convenzione%20su%20l%27unificazione%20della%20segnalazione%20stradale%20%28con%20All.%29.md) | Convenzione del 30 marzo 1931 su l'unificazione della segnalazione stradale (con All.) |  | 1935-04-19 | 1935-04-19 ([RU 50 1535](https://fedlex.data.admin.ch/eli/oc/50/1098_1130_1535)) |
 | [0.741.31](0.741.31%20Convenzione%20sulla%20legge%20applicabile%20in%20materia%20di%20incidenti%20della%20circolazione%20stradale%20%281971%29.md) | Convenzione del 4 maggio 1971 sulla legge applicabile in materia di incidenti della circolazione stradale |  | 1987-01-02 | 2003-10-23 ([RU 2004 617](https://fedlex.data.admin.ch/eli/oc/2004/47)) |
 | [0.741.319.136](0.741.319.136%20Accordo%20con%20la%20Repubblica%20federale%20di%20Germania%20concernente%20la%20copertura%20dei%20danni%20in%20caso%E2%80%A6%20%281969%29.md) | Accordo del 30 maggio 1969 tra la Confederazione Svizzera e la Repubblica federale di Germania concernente la copertura dei danni in caso di infortunio della circolazione |  | 1971-07-22 | 1971-07-22 ([RU 1971 1142](https://fedlex.data.admin.ch/eli/oc/1971/1142_1142_1142)) |
