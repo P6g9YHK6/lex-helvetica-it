@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
+| [831](831%20Assicurazione%20per%20la%20vecchiaia%2C%20i%20superstiti%20e%20l%27invalidit%C3%A0/) | Assicurazione per la vecchiaia, i superstiti e l'invalidità | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="831%20Assicurazione%20per%20la%20vecchiaia%2C%20i%20superstiti%20e%20l%27invalidit%C3%A0/831.4%20Previdenza%20professionale%20per%20la%20vecchiaia%2C%20i%20superstiti%E2%80%A6/">831.4</a> Previdenza professionale per la vecchiaia, i superstiti e l&#x27;invalidità (1)</details> |
 | [832](832%20Assicurazione%20contro%20le%20malattie%20e%20gli%20infortuni/) | Assicurazione contro le malattie e gli infortuni | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="832%20Assicurazione%20contro%20le%20malattie%20e%20gli%20infortuni/832.2%20Assicurazione%20contro%20gli%20infortuni/">832.2</a> Assicurazione contro gli infortuni (2)<br>📂 <a href="832%20Assicurazione%20contro%20le%20malattie%20e%20gli%20infortuni/832.3%20Prevenzione%20degli%20infortuni%20e%20delle%20malattie%20professionali/">832.3</a> Prevenzione degli infortuni e delle malattie professionali (4)</details> |
