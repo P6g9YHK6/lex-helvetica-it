@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.353.916.31](0.353.916.31%20Accordo%20con%20la%20Repubblica%20d%27Austria%20che%20completa%20la%20Convenzione%20europea%20di%20estradizione%20e%20ne%E2%80%A6%20%281972%29.md) | Accordo del 13 giugno 1972 tra la Confederazione Svizzera e la Repubblica d'Austria che completa la Convenzione europea di estradizione del 13 dicembre 1957 e ne agevola l'applicazione |  | 1974-12-14 | 1974-12-14 ([RU 1974 1996](https://fedlex.data.admin.ch/eli/oc/1974/1996_1996_1996)) |
 | [0.353.917.21](0.353.917.21%20Scambio%20di%20note%20concernente%20l%27applicazione%20del%20Trattato%20belga-svizzero%20di%20estradizione%20al%20Congo%E2%80%A6%20%281938%29.md) | Scambio di note del 13/14 maggio 1938 concernente l'applicazione del Trattato belga-svizzero di estradizione al Congo belga e ai territori di Ruanda Urundi |  | 1938-08-13 | 1938-08-13 ([RU 54 391](https://fedlex.data.admin.ch/eli/oc/54/378_378_391)) |
 | [0.353.928.9](0.353.928.9%20Scambio%20di%20note%20concernente%20l%27applicazione%20con%20la%20Costa%20d%27Avorio%20del%20trattato%20concluso%20con%E2%80%A6%20%281988%29.md) | Scambio di note del 24 maggio/6 giugno 1988 concernente l'applicazione tra la Svizzera e la Costa d'Avorio del trattato del 9 luglio 1869 concluso tra la Svizzera e la Francia per la reciproca estradizione dei delinquenti |  | 1960-08-07 | 1960-08-07 ([RU 1988 1297](https://fedlex.data.admin.ch/eli/oc/1988/1297_1297_1297)) |
 | [0.353.932.3](0.353.932.3%20Convenzione%20con%20il%20Salvador%20per%20l%27estradizione%20reciproca%20dei%20delinquenti%20%281883%29.md) | Convenzione del 30 ottobre 1883 tra la Svizzera e il Salvador per l'estradizione reciproca dei delinquenti |  | 1885-07-01 | 1885-07-01 ([RU 7 694](https://fedlex.data.admin.ch/eli/oc/7/694_637_694)) |
