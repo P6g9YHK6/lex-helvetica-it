@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
+![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.831.109.136.11](0.831.109.136.11%20Convenzione%20completiva%20sulle%20assicurazioni%20sociali%20con%20la%20Repubblica%20federale%20di%20Germania%20%281962%29.md) | Convenzione completiva del 24 dicembre 1962 sulle assicurazioni sociali tra la Confederazione Svizzera e la Repubblica federale di Germania |  | 1963-11-17 | 1963-11-17 ([RU 1963 975](https://fedlex.data.admin.ch/eli/oc/1963/947_939_975)) |
+| [0.831.109.136.22](0.831.109.136.22%20Accordo%20amministrativo%20sull%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%E2%80%A6%20%281979%29.md) | Accordo amministrativo del 28 marzo 1979 sull'applicazione della Convenzione di sicurezza sociale del 9 dicembre 1977 tra la Repubblica federale di Germania, il Principato del Liechtenstein, la Repubblica d'Austria e la Confederazione Svizzera |  | 1980-11-01 | 1980-11-01 ([RU 1980 1625](https://fedlex.data.admin.ch/eli/oc/1980/1625_1625_1625)) |
 | [0.831.109.172.1](0.831.109.172.1%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Regno%20del%20Belgio%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 24 settembre 1975 tra la Confederazione Svizzera e il Regno del Belgio (con Protocollo finale) |  | 1977-05-01 | 1977-05-01 ([RU 1977 709](https://fedlex.data.admin.ch/eli/oc/1977/709_709_709)) |
 | [0.831.109.172.12](0.831.109.172.12%20Accordo%20amministrativo%20sull%27applicazione%20della%20Convenzione%20di%20sicurezza%20socialeconclusa%20con%E2%80%A6%20%281978%29.md) | Accordo amministrativo del 30 novembre 1978 sull'applicazione della Convenzione di sicurezza sociale conclusa tra la Confederazione Svizzera e il Regno del Belgio il 24 settembre 1975 |  | 1977-05-01 | 1977-05-01 ([RU 1979 721](https://fedlex.data.admin.ch/eli/oc/1979/721_721_721)) |
 | [0.831.109.332.1](0.831.109.332.1%20Convenzione%20con%20la%20Spagna%20sulla%20sicurezza%20sociale%20%28con%20Protocollo%20finale%20e%20Scambio%20di%20lettere%29%20%281959%29.md) | Convenzione del 21 settembre 1959 tra la Confederazione Svizzera e la Spagna sulla sicurezza sociale (con Protocollo finale e Scambio di lettere) |  | 1960-07-01 | 1970-09-01 ([RU 1960 817](https://fedlex.data.admin.ch/eli/oc/1960/793_833_817)) |
