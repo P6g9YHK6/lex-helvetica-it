@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [120.1](120.1%20Ordinanza%20concernente%20l%27estensione%20degli%20obblighi%20di%20informazione%20e%20del%20diritto%20di%20comunicazione%E2%80%A6.md) | Ordinanza del 7 novembre 2001 concernente l'estensione degli obblighi di informazione e del diritto di comunicazione di autorità, servizi e organizzazioni a tutela della sicurezza interna ed esterna |  | 2001-11-08 | 2001-11-08 ([RU 2001 3039](https://fedlex.data.admin.ch/eli/oc/2001/451)) |
 | [120.2](120.2%20Ordinanza%20sulle%20misure%20per%20la%20salvaguardia%20della%20sicurezza%20interna%20%28OMSI%29.md) | Ordinanza del 27 giugno 2001 sulle misure per la salvaguardia della sicurezza interna (OMSI) | OMSI | 2001-08-01 | 2001-08-01 ([RU 2001 1829](https://fedlex.data.admin.ch/eli/oc/2001/284)) |
 | [120.3](120.3%20Ordinanza%20sul%20sistema%20per%20il%20trattamento%20dei%20dati%20relativi%20alla%20protezione%20dello%20Stato%20%28Ordinanza%20ISIS%29.md) | Ordinanza del 1° dicembre 1999 sul sistema per il trattamento dei dati relativi alla protezione dello Stato (Ordinanza ISIS) |  | 2000-01-01 | 2000-09-01 ([RU 2000 2027](https://fedlex.data.admin.ch/eli/oc/2000/302)) |
 | [120.4](120.4%20Ordinanza%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP%29.md) | Ordinanza del 20 gennaio 1999 sui controlli di sicurezza relativi alle persone (OCSP) | OCSP | 1999-02-01 | 1999-02-01 ([RU 1999 655](https://fedlex.data.admin.ch/eli/oc/1999/97)) |
