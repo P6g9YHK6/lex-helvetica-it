@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [0.274.181.362](0.274.181.362%20Dichiarazione%20con%20la%20Germania%20per%20la%20semplificazione%20delle%20relazioni%20in%20materia%20d%27assistenza%E2%80%A6%20%281910%29.md) | Dichiarazione del 30 aprile 1910 fra la Svizzera e la Germania per la semplificazione delle relazioni in materia d'assistenza giudiziaria |  | 1910-06-01 | 1910-06-01 ([RU 26 160](https://fedlex.data.admin.ch/eli/oc/26/164_160_160)) |
 | [0.274.181.364](0.274.181.364%20Dichiarazione%20con%20l%27Impero%20Germanico%20circa%20la%20corrispondenza%20diretta%20fra%20le%20autorit%C3%A0%E2%80%A6%20%281899%29.md) | Dichiarazione dell'8/28 novembre 1899 fra la Svizzera e l'Impero Germanico circa la corrispondenza diretta fra le autorità amministrative dei due Paesi negli affari concernenti la proprietà industriale |  | 1900-01-01 | 1900-01-01 ([RU 17 609](https://fedlex.data.admin.ch/eli/oc/17/619_568_609)) |
 | [0.274.181.368](0.274.181.368%20Scambio%20di%20note%20con%20la%20Germania%20concernente%20la%20dichiarazione%20di%20esecutivit%C3%A0%20delle%20decisioni%E2%80%A6%20%281929%29.md) | Scambio di note del 24 dicembre 1929 fra la Svizzera e la Germania concernente la dichiarazione di esecutività delle decisioni giudiziarie relative alle spese |  | 1930-01-01 | 1930-01-01 ([RU 45 614](https://fedlex.data.admin.ch/eli/oc/45/627_653_614)) |
+| [0.274.181.651](0.274.181.651%20Scambio%20di%20lettere%20relativo%20all%27applicazione%2C%20con%20le%20Bahama%2C%20della%20Convenzione%20conchiusa%20il%203%E2%80%A6%20%281977%29.md) | Scambio di lettere del 3 marzo/3 maggio 1977 relativo all'applicazione, tra la Svizzera e le Bahama, della Convenzione conchiusa il 3 dicembre 1937 tra la Svizzera e la Gran Bretagna in materia di procedura civile |  | 1977-05-03 | 1977-05-03 ([RU 1977 905](https://fedlex.data.admin.ch/eli/oc/1977/905_905_905)) |
 | [0.274.181.721](0.274.181.721%20Dichiarazione%20con%20il%20Belgio%20circa%20la%20trasmissione%20diretta%20degli%20atti%20giudiziari%2C%20ecc%20%281900%29.md) | Dichiarazione del 29 novembre 1900 fra la Svizzera e il Belgio circa la trasmissione diretta degli atti giudiziari, ecc. |  | 1900-11-29 | 1900-11-29 ([RU 18 289](https://fedlex.data.admin.ch/eli/oc/18/295_271_289)) |
 | [0.274.181.722](0.274.181.722%20Convenzione%20con%20il%20Belgio%20su%20l%27assistenza%20giudiziaria%20davanti%20ai%20tribunali%20%28Beneficio%20del%20povero%29.md) | Convenzione del 9 settembre 1886 tra la Svizzera e il Belgio su l'assistenza giudiziaria davanti ai tribunali (Beneficio del povero) |  | 1886-12-30 | 1886-12-30 ([RU 9 386](https://fedlex.data.admin.ch/eli/oc/9/386_336_386)) |
 | [0.274.183.431](0.274.183.431%20Scambio%20di%20lettere%20e%2027%20marzo%201972%20concernente%20l%27applicazione%20con%20le%20Figi%2C%20della%20Convenzione%E2%80%A6%20%281972%29.md) | Scambio di lettere del 20 ottobre 1971 e 27 marzo 1972 concernente l'applicazione fra la Svizzera e le Figi, della Convenzione del 3 dicembre 1937 conchiusa tra la Svizzera e la Gran Bretagna in materia di procedura civile |  | 1970-10-10 | 1970-10-10 ([RU 1972 727](https://fedlex.data.admin.ch/eli/oc/1972/795_803_727)) |
