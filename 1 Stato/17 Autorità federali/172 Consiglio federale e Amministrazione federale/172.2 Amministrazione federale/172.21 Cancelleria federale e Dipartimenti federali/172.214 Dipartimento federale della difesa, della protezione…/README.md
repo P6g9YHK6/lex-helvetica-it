@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.214.1](172.214.1%20Ordinanza%20sull%27organizzazione%20del%20Dipartimento%20federale%20della%20difesa%20della%20protezione%E2%80%A6%20%28OOrg-DDPS%29.md) | Ordinanza del 13 dicembre 1999 sull'organizzazione del Dipartimento federale della difesa della protezione della popolazione e dello sport (OOrg-DDPS) | Org-DDPS | 2000-01-01 | 2000-01-01 ([RU 2000 330](https://fedlex.data.admin.ch/eli/oc/2000/66)) |
+| [172.214.1](172.214.1%20Ordinanza%20sull%27organizzazione%20del%20Dipartimento%20federale%20della%20difesa%20della%20protezione%E2%80%A6%20%28OOrg-DDPS%29.md) | Ordinanza del 13 dicembre 1999 sull'organizzazione del Dipartimento federale della difesa della protezione della popolazione e dello sport (OOrg-DDPS) | Org-DDPS | 2000-01-01 | 2001-01-01 ([RU 2001 124](https://fedlex.data.admin.ch/eli/oc/2001/25)) |
 | [172.214.3](172.214.3%20Ordinanza%20concernente%20la%20soppressione%20dell%27Ufficio%20centrale%20della%20difesa.md) | Ordinanza del 25 novembre 1998 concernente la soppressione dell'Ufficio centrale della difesa |  | 1999-01-01 | 1999-01-01 ([RU 1999 915](https://fedlex.data.admin.ch/eli/oc/1999/136)) |
