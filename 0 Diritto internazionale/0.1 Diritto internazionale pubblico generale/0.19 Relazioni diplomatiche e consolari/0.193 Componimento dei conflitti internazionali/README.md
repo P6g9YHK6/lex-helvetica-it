@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
+![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.193.311](0.193.311%20Trattato%20di%20rinunzia%20alla%20guerra%20%281928%29.md) | Trattato del 27 agosto 1928 di rinunzia alla guerra |  | 1929-12-02 | 1988-12-01 ([RU 1988 2014](https://fedlex.data.admin.ch/eli/oc/1988/2014_2014_2014)) |
 | [0.193.411.36](0.193.411.36%20Trattato%20d%27arbitrato%20e%20di%20conciliazione%20con%20lo%20Stato%20germanico%20%28con%20Protocollo%20finale%29.md) | Trattato del 3 dicembre 1921 d'arbitrato e di conciliazione tra la Confederazione Svizzera e lo Stato germanico (con Protocollo finale) |  | 1922-05-26 | 1922-05-26 ([RU 38 347](https://fedlex.data.admin.ch/eli/oc/38/344_350_347)) |
 | [0.193.411.63](0.193.411.63%20Trattato%20di%20conciliazione%20con%20l%27Austria%20%28con%20Protocollo%20finale%29.md) | Trattato di conciliazione dell'11 ottobre 1924 tra la Svizzera e l'Austria (con Protocollo finale) |  | 1927-05-01 | 1927-05-01 ([RU 41 261](https://fedlex.data.admin.ch/eli/oc/41/279_283_261)) |
 | [0.193.411.72](0.193.411.72%20Trattato%20di%20conciliazione%2C%20di%20regolamento%20giudiziario%20e%20di%20arbitrato%20con%20il%20Belgio%20%281927%29.md) | Trattato di conciliazione, di regolamento giudiziario e di arbitrato del 5 febbraio 1927 tra la Svizzera e il Belgio |  | 1927-11-12 | 1927-11-12 ([RU 43 516](https://fedlex.data.admin.ch/eli/oc/43/500_520_516)) |
