@@ -2,7 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [0.142.114.541](0.142.114.541%20Trattato%20di%20domicilio%20e%20consolare%20del%2022%20luglio%201868%E2%80%A6/) | Trattato di domicilio e consolare del 22 luglio 1868 tra la Svizzera e l'Italia (con Dichiarazione) | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.142.114.541%20Trattato%20di%20domicilio%20e%20consolare%20del%2022%20luglio%201868%E2%80%A6/0.142.114.541.2%20Dichiarazione%20con%20l%27Italia%20per%20prolungare%20la%20durata%20della%20Convenzione%20sulla%20propriet%C3%A0%20letteraria%E2%80%A6%20%281879%29.md">0.142.114.541.2</a> Dichiarazione del 28 gennaio 1879 tra la Svizzera e l&#x27;Italia per prolungare la durata della Convenzione sulla proprietà letteraria e artistica e del Trattato di domicilio e consolare, stati conchiusi tra i due paesi il 22 luglio 1868</details> |
 
 ## Atti
 
