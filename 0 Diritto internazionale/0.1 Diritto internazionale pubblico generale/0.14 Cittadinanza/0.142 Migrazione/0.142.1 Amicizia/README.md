@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 82](https://img.shields.io/badge/Atti-82-A3261F)
+![Atti: 83](https://img.shields.io/badge/Atti-83-A3261F)
 
 ## Settori
 
@@ -67,6 +67,7 @@
 | [0.142.114.362](0.142.114.362%20Convenzione%20di%20domicilio%20con%20l%27Impero%20di%20Persia%20%28Iran%29%20%28con%20All.%29.md) | Convenzione di domicilio del 25 aprile 1934 tra la Confederazione Svizzera e l'Impero di Persia (Iran) (con All.) |  | 1935-07-02 | 1935-07-02 ([RU 51 511](https://fedlex.data.admin.ch/eli/oc/51/415_427_511)) |
 | [0.142.114.417](0.142.114.417%20Accordo%20con%20l%27Irlanda%20sullo%20scambio%20di%20stagisti%20%281949%29.md) | Accordo del 14 marzo 1949 tra la Svizzera e l'Irlanda sullo scambio di stagisti |  | 1949-03-14 | 1949-03-14 ([RU 1985 1242](https://fedlex.data.admin.ch/eli/oc/1985/1242_1242_1242)) |
 | [0.142.114.451](0.142.114.451%20Applicazione%20all%27Islanda%20del%20trattato%20di%20amicizia%2C%20di%20commercio%20e%20di%20domicilio%20con%20la%20Danimarca%20%281963%29.md) | Applicazione all'Islanda del trattato di amicizia, di commercio e di domicilio con la Danimarca, del 3/5 aprile 1963 |  | 1963-04-18 | 1963-04-18 ([RU 1963 292](https://fedlex.data.admin.ch/eli/oc/1963/278_274_292)) |
+| [0.142.114.544](0.142.114.544%20Convenzione%20relativa%20allo%20scambio%20di%20tirocinanti%20con%20l%27Italia%20%281991%29.md) | Convenzione del 23 ottobre 1991 relativa allo scambio di tirocinanti fra la Svizzera e l'Italia |  | 1993-03-23 | 1993-03-23 ([RU 1993 1724](https://fedlex.data.admin.ch/eli/oc/1993/1724_1724_1724)) |
 | [0.142.114.546](0.142.114.546%20Scambio%20di%20note%20per%20il%20riconoscimento%20reciproco%20in%20Svizzera%20e%20in%20Italia%20di%20certi%20diplomi%E2%80%A6%20%281926%29.md) | Scambio di note del 27/31 maggio 1926 per il riconoscimento reciproco in Svizzera e in Italia di certi diplomi di capomastro |  | 1926-05-31 | 1926-05-31 ([RU 43 121](https://fedlex.data.admin.ch/eli/oc/43/117_125_121)) |
 | [0.142.114.547](0.142.114.547%20Accordo%20con%20l%27Italia%20concernente%20l%27esercizio%20delle%20professioni%20di%20ingegnere%20e%20d%27architetto%20%281934%29.md) | Accordo del 5 maggio 1934 fra la Svizzera e l'Italia concernente l'esercizio delle professioni di ingegnere e d'architetto |  | 1938-01-11 | 1938-01-11 ([RU 54 23](https://fedlex.data.admin.ch/eli/oc/54/31_31_23)) |
 | [0.142.114.548](0.142.114.548%20Accordo%20con%20l%27Italia%20relativo%20all%27emigrazione%20dei%20lavoratori%20italiani%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Accordo del 10 agosto 1964 fra la Svizzera e l'Italia relativo all'emigrazione dei lavoratori italiani in Svizzera (con Protocollo finale) |  | 1965-04-22 | 1965-04-22 ([RU 1965 399](https://fedlex.data.admin.ch/eli/oc/1965/397_405_399)) |
