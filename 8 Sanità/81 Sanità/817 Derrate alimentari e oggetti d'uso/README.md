@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -17,4 +17,5 @@
 | [817.042.1](817.042.1%20Ordinanza%20sui%20cosmetici%20%28OCos%29.md) | Ordinanza sui cosmetici (OCos) | OCos | 1995-07-01 | 2000-03-01 ([RU 2000 572](https://fedlex.data.admin.ch/eli/oc/2000/100)) |
 | [817.051](817.051%20Ordinanza%20sui%20requisiti%20igienici%20e%20microbiologici%20delle%20derrate%E2%80%A6%20%28Ordinanza%20sui%20requisiti%20igienici%2C%20ORI%29.md) | Ordinanza sui requisiti igienici e microbiologici delle derrate alimentari, degli oggetti d’uso, dei locali, degli impianti e del personale (Ordinanza sui requisiti igienici, ORI) | ORI | 1995-07-01 | 2000-07-01 ([RU 2000 1764](https://fedlex.data.admin.ch/eli/oc/2000/267)) |
 | [817.190](817.190%20Ordinanza%20sull%27igiene%20delle%20carni%20%28OIgC%29.md) | Ordinanza del 1° marzo 1995 sull'igiene delle carni (OIgC) | OIgC | 1995-07-01 | 2001-04-15 ([RU 2001 1337](https://fedlex.data.admin.ch/eli/oc/2001/184)) |
+| [817.41](817.41%20Ordinanza%20su%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20derrate%20alimentari%20e%20oggetti%E2%80%A6%20%28OITEDerr%29.md) | Ordinanza del 1° marzo 1995 su l'importazione, il transito e l'esportazione di derrate alimentari e oggetti d'uso (OITEDerr) | OITEDerr | 1995-07-01 | 2002-05-01 ([RU 2002 675](https://fedlex.data.admin.ch/eli/oc/2002/134)) |
 | [817.451](817.451%20Ordinanza%20concernente%20il%20controllo%20autonomo%20delle%20derrate%20alimentari%20dell%27esercito%20e%20la%20sua%20verifica.md) | Ordinanza del 22 gennaio 1998 concernente il controllo autonomo delle derrate alimentari dell'esercito e la sua verifica |  | 1998-02-01 | 1998-02-01 ([RU 1998 748](https://fedlex.data.admin.ch/eli/oc/1998/748_748_748)) |
