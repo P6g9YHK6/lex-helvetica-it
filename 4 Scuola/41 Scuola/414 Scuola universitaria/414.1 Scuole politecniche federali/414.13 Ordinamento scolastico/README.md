@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [414.131.1](414.131.1%20Ordinanza%20concernente%20l%27Accademia%20militare%20presso%20il%20Politecnico%20federale%20di%20Zurigo%20%28OACMIL%29.md) | Ordinanza del 24 settembre 2004 concernente l'Accademia militare presso il Politecnico federale di Zurigo (OACMIL) | OACMIL | 2004-10-01 | 2004-10-01 ([RU 2004 4319](https://fedlex.data.admin.ch/eli/oc/2004/651)) |
 | [414.131.51](414.131.51%20Ordinanza%20concernente%20l%27ammissione%20ai%20cicli%20di%20studi%20non%20articolati%20del%20Politecnico%20federale%E2%80%A6.md) | Ordinanza del 24 marzo 1998 concernente l'ammissione ai cicli di studi non articolati del Politecnico federale di Zurigo (Ordinanza di ammissione ai cicli di studi non articolati del PFZ) |  | 1998-04-01 | 2003-01-01 ([RU 2000 2193](https://fedlex.data.admin.ch/eli/oc/2000/340)) |
 | [414.131.52](414.131.52%20Ordinanza%20sull%27ammissione%20al%20Politecnico%20federale%20di%20Zurigo%20%28Ordinanza%20sull%27ammissione%20al%20PFZ%29.md) | Ordinanza del 10 settembre 2002 sull'ammissione al Politecnico federale di Zurigo (Ordinanza sull'ammissione al PFZ) |  | 2003-01-01 | 2003-01-01 ([RU 2003 3053](https://fedlex.data.admin.ch/eli/oc/2003/419)) |
 | [414.131.7](414.131.7%20Ordinanza%20sulle%20tasse%20riscosse%20nel%20settore%20dei%20Politecnici%E2%80%A6%20%28Ordinanza%20sulle%20tasse%20nel%20settore%20dei%20PF%29.md) | Ordinanza sulle tasse riscosse nel settore dei Politecnici federali (Ordinanza sulle tasse nel settore dei PF) |  | 1995-10-01 | 2004-09-01 ([RU 2004 3423](https://fedlex.data.admin.ch/eli/oc/2004/447)) |
