@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [510.301](510.301%20Ordinanza%20concernente%20l%27amministrazione%20dell%27esercito%20%28OAE%29.md) | Ordinanza del 29 novembre 1995 concernente l'amministrazione dell'esercito (OAE) | OAE | 1996-01-01 | 2001-01-01 ([RU 2000 2976](https://fedlex.data.admin.ch/eli/oc/2000/535)) |
+| [510.301](510.301%20Ordinanza%20concernente%20l%27amministrazione%20dell%27esercito%20%28OAE%29.md) | Ordinanza del 29 novembre 1995 concernente l'amministrazione dell'esercito (OAE) | OAE | 1996-01-01 | 2002-01-01 ([RU 2001 2706](https://fedlex.data.admin.ch/eli/oc/2001/402)) |
 | [510.301.1](510.301.1%20Ordinanza%20del%20DDPS%20concernente%20l%27amministrazione%20dell%27esercito%20%28OAE-DDPS%29.md) | Ordinanza del DDPS del 12 dicembre 1995 concernente l'amministrazione dell'esercito (OAE-DDPS) | OAE-DDPS | 1996-01-01 | 2001-01-01 ([RU 2000 2978](https://fedlex.data.admin.ch/eli/oc/2000/536)) |
 | [510.32](510.32%20Ordinanza%20concernente%20i%20poteri%20di%20polizia%20dell%27esercito%20%28OPPE%29.md) | Ordinanza del 26 ottobre 1994 concernente i poteri di polizia dell'esercito (OPPE) | OPPE | 1995-01-01 | 1999-05-01 ([RU 1999 1511](https://fedlex.data.admin.ch/eli/oc/1999/225)) |
 | [510.35](510.35%20Ordinanza%20concernente%20le%20misure%20da%20prendere%20da%20parte%20dell%27esercito%20contro%20le%20epidemie%20e%20le%20epizoozie.md) | Ordinanza del 25 ottobre 1955 concernente le misure da prendere da parte dell'esercito contro le epidemie e le epizoozie |  | 1955-11-15 | 1990-01-01 ([RU 1990 3](https://fedlex.data.admin.ch/eli/oc/1990/3_3_3)) |
