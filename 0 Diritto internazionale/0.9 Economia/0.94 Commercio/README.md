@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 155](https://img.shields.io/badge/Atti-155-A3261F)
+![Atti: 154](https://img.shields.io/badge/Atti-154-A3261F)
 
 ## Settori
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [0.941](0.941%20Moneta/) | Moneta. Pesi e misure. Metalli preziosi | <details><summary>12 atti, mostra il contenuto</summary>📂 <a href="0.941%20Moneta/0.941.1%20Moneta/">0.941.1</a> Moneta (2)<br>📂 <a href="0.941%20Moneta/0.941.2%20Pesi%20e%20misure/">0.941.2</a> Pesi e misure (3)<br>📂 <a href="0.941%20Moneta/0.941.3%20Metalli%20preziosi/">0.941.3</a> Metalli preziosi (7)</details> |
 | [0.945](0.945%20Promovimento%20del%20commercio/) | Promovimento del commercio | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="0.945%20Promovimento%20del%20commercio/0.945.11%20Convenzione%20concernente%20le%20esposizioni%20internazionali%20%28con%20Protocollo%20e%20Protocollo%20di%20firma%29.md">0.945.11</a> Convenzione del 22 novembre 1928 concernente le esposizioni internazionali (con Protocollo e Protocollo di firma)<br>📄 <a href="0.945%20Promovimento%20del%20commercio/0.945.113%20Protocollo%20d%27emendamento%20della%20Convenzione%20firmata%20a%20Parigi%20il%2022%20novembre%201928%E2%80%A6%20%28con%20appendice%29.md">0.945.113</a> Protocollo del 30 novembre 1972 d&#x27;emendamento della Convenzione firmata a Parigi il 22 novembre 1928 concernente le esposizioni internazionali (con appendice)</details> |
-| [0.946](0.946%20Commercio%20con%20l%27estero/) | Commercio con l'estero | <details><summary>141 atti, mostra il contenuto</summary>📂 <a href="0.946%20Commercio%20con%20l%27estero/0.946.1%20Promovimento/">0.946.1</a> Promovimento (10)<br>📂 <a href="0.946%20Commercio%20con%20l%27estero/0.946.2%20Importazione%20ed%20esportazione/">0.946.2</a> Importazione ed esportazione. Servizio dei pagamenti (126)<br>📂 <a href="0.946%20Commercio%20con%20l%27estero/0.946.3%20Norme%20di%20origine%20preferenziali/">0.946.3</a> Norme di origine preferenziali (2)<br>📂 <a href="0.946%20Commercio%20con%20l%27estero/0.946.5%20Accordi%20non%20tariffali%20GATT/">0.946.5</a> Accordi non tariffali GATT (3)</details> |
+| [0.946](0.946%20Commercio%20con%20l%27estero/) | Commercio con l'estero | <details><summary>140 atti, mostra il contenuto</summary>📂 <a href="0.946%20Commercio%20con%20l%27estero/0.946.1%20Promovimento/">0.946.1</a> Promovimento (10)<br>📂 <a href="0.946%20Commercio%20con%20l%27estero/0.946.2%20Importazione%20ed%20esportazione/">0.946.2</a> Importazione ed esportazione. Servizio dei pagamenti (125)<br>📂 <a href="0.946%20Commercio%20con%20l%27estero/0.946.3%20Norme%20di%20origine%20preferenziali/">0.946.3</a> Norme di origine preferenziali (2)<br>📂 <a href="0.946%20Commercio%20con%20l%27estero/0.946.5%20Accordi%20non%20tariffali%20GATT/">0.946.5</a> Accordi non tariffali GATT (3)</details> |
