@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Settori
 
@@ -28,3 +28,4 @@
 | [0.974.263.2](0.974.263.2%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%E2%80%A6%20%281971%29.md) | Accordo di cooperazione tecnica e scientifica del 20 maggio 1971 tra il Governo della Confederazione Svizzera e la Repubblica del Paraguay |  | 1971-11-06 | 1971-11-06 ([RU 1971 1653](https://fedlex.data.admin.ch/eli/oc/1971/1653_1653_1653)) |
 | [0.974.264.1](0.974.264.1%20Accordo%20di%20cooperazione%20tecnica%20con%20il%20Governo%20della%20Repubblica%20del%20Per%C3%B9%20%281964%29.md) | Accordo di cooperazione tecnica del 9 settembre 1964 tra il Consiglio federale svizzero e il Governo della Repubblica del Perù |  | 1964-10-31 | 1964-10-31 ([RU 1965 991](https://fedlex.data.admin.ch/eli/oc/1965/992_1004_991)) |
 | [0.974.273.2](0.974.273.2%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20Unita%20di%20Tanzania%20%281966%29.md) | Accordo di cooperazione tecnica e scientifica del 21 ottobre 1966 tra la Confederazione Svizzera e la Repubblica Unita di Tanzania |  | 1966-10-21 | 1966-10-21 ([RU 1967 1189](https://fedlex.data.admin.ch/eli/oc/1967/1155_1195_1189)) |
+| [0.974.275.8](0.974.275.8%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20tunisina%20%281972%29.md) | Accordo di cooperazione tecnica e scientifica del 27 ottobre 1972 tra la Confederazione Svizzera e la Repubblica tunisina |  | 1973-09-11 | 1973-09-11 ([RU 1973 1722](https://fedlex.data.admin.ch/eli/oc/1973/1722_1722_1722)) |
