@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -21,3 +21,4 @@
 | [817.451](817.451%20Ordinanza%20concernente%20il%20controllo%20autonomo%20delle%20derrate%20alimentari%20dell%27esercito%20e%20la%20sua%20verifica.md) | Ordinanza del 22 gennaio 1998 concernente il controllo autonomo delle derrate alimentari dell'esercito e la sua verifica |  | 1998-02-01 | 1998-02-01 ([RU 1998 748](https://fedlex.data.admin.ch/eli/oc/1998/748_748_748)) |
 | [817.49](817.49%20Ordinanza%20del%20DFI%20sui%20requisiti%20per%20micologi%20provvisti%20di%20attestato%20%28Ordinanza%20sui%20micologi%2C%20OCfung%29.md) | Ordinanza del DFI del 26 giugno 1995 sui requisiti per micologi provvisti di attestato (Ordinanza sui micologi) | OCfung | 1995-07-01 | 2002-05-01 ([RU 2002 677](https://fedlex.data.admin.ch/eli/oc/2002/135)) |
 | [817.51](817.51%20Ordinanza%20concernente%20gli%20emolumenti%20per%20il%20controllo%20delle%20derrate%20alimentari%20%28OEDerr%29.md) | Ordinanza del 1° marzo 1995 concernente gli emolumenti per il controllo delle derrate alimentari (OEDerr) | OEDerr | 1995-07-01 | 2002-05-01 ([RU 2002 679](https://fedlex.data.admin.ch/eli/oc/2002/136)) |
+| [817.92](817.92%20Ordinanza%20sul%20diploma%20federale%20di%20chimico%20delle%20derrate%20alimentari.md) | Ordinanza del 17 aprile 1991 sul diploma federale di chimico delle derrate alimentari |  | 1991-05-15 | 2002-05-01 ([RU 2002 681](https://fedlex.data.admin.ch/eli/oc/2002/137)) |
