@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.822.713.6](0.822.713.6%20Convenzione%20n.%2026%20concernente%20l%27introduzione%20di%20metodi%20per%20la%20fissazione%20dei%20salari%20minimi%20%281928%29.md) | Convenzione n. 26 del 16 giugno 1928 concernente l'introduzione di metodi per la fissazione dei salari minimi |  | 1948-05-08 | 2002-01-14 ([RU 2002 475](https://fedlex.data.admin.ch/eli/oc/2002/113)) |
 | [0.822.713.9](0.822.713.9%20Convenzione%20n.%2029%20concernente%20il%20lavoro%20forzato%20od%20obbligatorio%20%281930%29.md) | Convenzione n. 29 del 28 giugno 1930 concernente il lavoro forzato od obbligatorio |  | 1941-05-23 | 2002-07-02 ([RU 2002 2915](https://fedlex.data.admin.ch/eli/oc/2002/426)) |
+| [0.822.719.0](0.822.719.0%20Convenzione%20n.%2080%20per%20la%20revisione%20parziale%20delle%20convenzioni%20adottate%20dalla%20Conferenza%20generale%E2%80%A6%20%281946%29.md) | Convenzione n. 80 del 9 ottobre 1946 per la revisione parziale delle convenzioni adottate dalla Conferenza generale dell'Organizzazione internazionale del Lavoro nelle sue prime ventotto sessioni, allo scopo di garantire l'esercizio futuro di determinate funzioni di cancelleria affidate da dette convenzioni al Segretario generale della Società delle Nazioni e di portarvi gli emendamenti complementari necessari in seguito allo scioglimento della Società delle Nazioni ed all'emendamento della Costituzione |  | 1947-05-28 | 2004-06-12 ([RU 2004 2845](https://fedlex.data.admin.ch/eli/oc/2004/348)) |
 | [0.822.719.9](0.822.719.9%20Convenzione%20n.%2098%20concernente%20l%27applicazione%20dei%20principi%20del%20diritto%20sindacale%E2%80%A6%20%281949%29.md) | Convenzione n. 98 del 1° luglio 1949 concernente l'applicazione dei principi del diritto sindacale e di negoziazione collettiva |  | 2000-08-17 | 2000-08-17 ([RU 2001 1360](https://fedlex.data.admin.ch/eli/oc/2001/188)) |
 | [0.822.721.6](0.822.721.6%20Convenzione%20n.%20116%20per%20la%20revisione%20parziale%20delle%20convenzioni%20adottate%20dalla%20Conferenza%E2%80%A6%20%281961%29.md) | Convenzione n. 116 del 26 giugno 1961 per la revisione parziale delle convenzioni adottate dalla Conferenza generale dell'Organizzazione internazionale del lavoro nelle sue prime trentadue sessioni ed intesa ad unificare i disposti concernenti i rapporti d'applicazione compilati dal Consiglio d'amministrazione dell'Ufficio internazionale del lavoro |  | 1962-11-05 | 2002-01-25 ([RU 2002 476](https://fedlex.data.admin.ch/eli/oc/2002/114)) |
 | [0.822.723.8](0.822.723.8%20Convenzione%20n.%20138%20concernente%20l%27et%C3%A0%20minima%20di%20ammissione%20all%27impiego%20%281973%29.md) | Convenzione n. 138 del 26 giugno 1973 concernente l'età minima di ammissione all'impiego |  | 2000-08-17 | 2000-08-17 ([RU 2001 1427](https://fedlex.data.admin.ch/eli/oc/2001/204)) |
