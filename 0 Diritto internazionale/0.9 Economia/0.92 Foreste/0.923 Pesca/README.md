@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.923.21](0.923.21%20Accordo%20con%20il%20Governo%20della%20Repubblica%20francese%20sulla%20pesca%20nel%20Lago%20Lemano%20%28con%20All.%29.md) | Accordo del 20 novembre 1980 tra il Consiglio federale svizzero e il Governo della Repubblica francese sulla pesca nel Lago Lemano (con All.) |  | 1980-09-01 | 2001-05-07 ([RU 2003 501](https://fedlex.data.admin.ch/eli/oc/2003/109)) |
 | [0.923.211](0.923.211%20Regolamento%20d%27applicazione%20dell%27Accordo%20con%20il%20Governo%20della%20Repubblica%20francese%20concernente%E2%80%A6%20%28con%20All.%29%20%282000%29.md) | Regolamento d'applicazione del 7 dicembre 2000 dell'Accordo tra il Consiglio federale svizzero e il Governo della Repubblica francese concernente la pesca nel lago Lemano (con All.) |  | 2001-01-01 | 2001-01-01 ([RU 2003 477](https://fedlex.data.admin.ch/eli/oc/2003/107)) |
 | [0.923.212](0.923.212%20Scambio%20di%20note%20concernente%20l%27Accordo%20con%20il%20Governo%20della%20Repubblica%20francese%20sulla%20pesca%20nel%E2%80%A6%20%282000%29.md) | Scambio di note del 19/28 dicembre 2000 concernente l'Accordo tra il Consiglio federale svizzero e il Governo della Repubblica francese sulla pesca nel Lago Lemano |  | 2001-05-07 | 2001-05-07 ([RU 2003 499](https://fedlex.data.admin.ch/eli/oc/2003/108)) |
 | [0.923.22](0.923.22%20Accordo%20con%20il%20Governo%20della%20Repubblica%20francese%20concernente%20l%27esercizio%20della%20pesca%E2%80%A6%20%28con%20All.%29.md) | Accordo del 22 luglio 1991 fra il Consiglio federale svizzero e il Governo della Repubblica francese concernente l'esercizio della pesca e la protezione dell'ambiente acquatico nella parte del Doubs che forma confine fra i due Stati (con All.) |  | 1993-07-01 | 1993-07-01 ([RU 1993 2445](https://fedlex.data.admin.ch/eli/oc/1993/2445_2445_2445)) |
