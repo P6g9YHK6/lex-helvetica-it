@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [0.946](0.946%20Commercio%20con%20l%27estero/) | Commercio con l'estero | <details><summary>7 atti, mostra il contenuto</summary>📂 <a href="0.946%20Commercio%20con%20l%27estero/0.946.2%20Importazione%20ed%20esportazione/">0.946.2</a> Importazione ed esportazione. Servizio dei pagamenti (7)</details> |
+| [0.946](0.946%20Commercio%20con%20l%27estero/) | Commercio con l'estero | <details><summary>8 atti, mostra il contenuto</summary>📂 <a href="0.946%20Commercio%20con%20l%27estero/0.946.2%20Importazione%20ed%20esportazione/">0.946.2</a> Importazione ed esportazione. Servizio dei pagamenti (8)</details> |
