@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [172.010.1](172.010.1%20Ordinanza%20sull%27organizzazione%20del%20Governo%20e%20dell%27Amministrazione%20%28OLOGA%29.md) | Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA) | OLOGA | 1999-01-01 | 1999-07-01 ([RU 1999 2179](https://fedlex.data.admin.ch/eli/oc/1999/344)) |
+| [172.010.14](172.010.14%20Ordinanza%20concernente%20termini%20ordinatori%20per%20l%27esame%20delle%20domande%20nelle%20procedure%20di%20prima%20istanza%E2%80%A6.md) | Ordinanza del 17 novembre 1999 concernente termini ordinatori per l'esame delle domande nelle procedure di prima istanza del diritto dell'economia |  | 2000-01-01 | 2000-01-01 ([RU 1999 3472](https://fedlex.data.admin.ch/eli/oc/1999/488)) |
 | [172.010.21](172.010.21%20Ordinanza%20sulla%20gestione%20immobiliare%20e%20la%20logistica%20della%20Confederazione%20%28OILC%29.md) | Ordinanza del 14 dicembre 1998 sulla gestione immobiliare e la logistica della Confederazione (OILC) | OILC | 1999-01-01 | 1999-01-01 ([RU 1999 1167](https://fedlex.data.admin.ch/eli/oc/1999/154)) |
 | [172.010.59](172.010.59%20Ordinanza%20concernente%20la%20protezione%20delle%20applicazioni%20e%20dei%20sistemi%20informatici%E2%80%A6.md) | Ordinanza del 10 giugno 1991 concernente la protezione delle applicazioni e dei sistemi informatici nell'Amministrazione federale |  | 1991-06-15 | 1999-01-01 ([RU 1999 704](https://fedlex.data.admin.ch/eli/oc/1999/104)) |
 | [172.015](172.015%20Ordinanza%20sulla%20classificazione%20e%20il%20trattamento%20delle%20informazioni%20nel%20settore%20civile%E2%80%A6.md) | Ordinanza del 10 dicembre 1990 sulla classificazione e il trattamento delle informazioni nel settore civile dell'amministrazione |  | 1991-01-01 | 1999-10-01 ([RU 1999 2424](https://fedlex.data.admin.ch/eli/oc/1999/371)) |
