@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 113](https://img.shields.io/badge/Atti-113-A3261F)
+![Atti: 114](https://img.shields.io/badge/Atti-114-A3261F)
 
 ## Settori
 
@@ -71,6 +71,7 @@
 | [0.142.113.495](0.142.113.495%20Accordo%20relativo%20all%27immigrazione%20e%20al%20domicilio%20in%20Francia%20di%20agricoltori%20svizzeri%20%281946%29.md) | Accordo del 1<sup>o</sup> agosto 1946 relativo all'immigrazione e al domicilio in Francia di agricoltori svizzeri |  | 1946-08-01 | 1946-08-01 ([RU 63 443](https://fedlex.data.admin.ch/eli/oc/63/439_441_443)) |
 | [0.142.113.497](0.142.113.497%20Accordo%20su%20l%27ammissione%20di%20praticanti%20%28%C2%ABstagiaires%C2%BB%29%20in%20Francia%20e%20in%20Svizzera%20%281946%29.md) | Accordo del 1<sup>o</sup> agosto 1946 su l'ammissione di praticanti («stagiaires») in Francia e in Svizzera |  | 1946-08-01 | 1946-08-01 ([RU 63 446](https://fedlex.data.admin.ch/eli/oc/63/442_444_446)) |
 | [0.142.113.498](0.142.113.498%20Accordo%20con%20la%20Francia%20sui%20lavoratori%20frontalieri%20%281958%29.md) | Accordo del 15 aprile 1958 tra la Svizzera e la Francia sui lavoratori frontalieri |  | 1958-04-15 | 1958-04-15 ([RU 1986 446](https://fedlex.data.admin.ch/eli/oc/1986/446_446_446)) |
+| [0.142.113.499](0.142.113.499%20Accordo%20con%20il%20Governo%20della%20Repubblica%20francese%20sulla%20riammissione%20delle%E2%80%A6%20%28con%20protocolo%20e%20allegati%29.md) | Accordo del 28 ottobre 1998 tra il Consiglio federale svizzero e il Governo della Repubblica francese sulla riammissione delle persone in situazione irregolare (con protocolo e allegati) |  | 2000-03-01 | 2000-03-01 ([RU 2003 2600](https://fedlex.data.admin.ch/eli/oc/2003/400)) |
 | [0.142.113.721](0.142.113.721%20Convenzione%20di%20domicilio%20e%20di%20protezione%20giuridica%20con%20la%20Grecia%20%281927%29.md) | Convenzione di domicilio e di protezione giuridica del 1<sup>o</sup> dicembre 1927 tra la Svizzera e la Grecia |  | 1928-11-30 | 1928-11-30 ([RU 44 854](https://fedlex.data.admin.ch/eli/oc/44/808_866_854)) |
 | [0.142.113.722](0.142.113.722%20Scambio%20di%20lettere%20con%20la%20Grecia%20concernente%20il%20trattamento%20amministrativo%20dei%20rispettivi%E2%80%A6%20%281992%29.md) | Scambio di lettere del 12 marzo 1992 tra la Svizzera e la Grecia concernente il trattamento amministrativo dei rispettivi cittadini dopo una dimora regolare e ininterrotta di cinque anni |  | 1992-07-01 | 1992-07-01 ([RU 1992 1550](https://fedlex.data.admin.ch/eli/oc/1992/1550_1550_1550)) |
 | [0.142.114.182](0.142.114.182%20Scambio%20di%20note%20con%20l%27Ungheria%20concernente%20la%20soppressione%20reciproca%20del%20visto%20%281990%29.md) | Scambio di note del 7 agosto 1990 tra la Svizzera e l'Ungheria concernente la soppressione reciproca del visto |  | 1990-08-22 | 1997-06-19 ([RU 2003 626](https://fedlex.data.admin.ch/eli/oc/2003/126)) |
