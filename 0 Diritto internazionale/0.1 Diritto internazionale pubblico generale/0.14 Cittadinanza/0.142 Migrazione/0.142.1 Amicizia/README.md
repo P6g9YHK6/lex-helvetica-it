@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 43](https://img.shields.io/badge/Atti-43-A3261F)
+![Atti: 44](https://img.shields.io/badge/Atti-44-A3261F)
 
 ## Settori
 
@@ -22,6 +22,7 @@
 | [0.142.111.363](0.142.111.363%20Trattato%20con%20l%27Impero%20Germanico%20che%20regola%20alcuni%20rapporti%20giuridici%20dei%20cittadini%20di%20ciascuna%E2%80%A6%20%281910%29.md) | Trattato del 31 ottobre 1910 fra la Confederazione Svizzera e l'Impero Germanico che regola alcuni rapporti giuridici dei cittadini di ciascuna delle parti contraenti nel territorio dell'altra parte |  | 1911-10-01 | 1911-10-01 ([RU 27 713](https://fedlex.data.admin.ch/eli/oc/27/692_688_713)) |
 | [0.142.111.631.7](0.142.111.631.7%20Dichiarazione%20con%20l%27Austria-Ungheria%20sulla%20riaccettazione%20di%20gi%C3%A0%20prima%20attinenti%20%281887%29.md) | Dichiarazione del 21/28 ottobre 1887 tra la Svizzera e l'Austria-Ungheria sulla riaccettazione di già prima attinenti |  | 1887-10-28 | 1887-10-28 ([RU 10 303](https://fedlex.data.admin.ch/eli/oc/10/303_266_303)) |
 | [0.142.111.631.8](0.142.111.631.8%20Dichiarazione%20con%20l%27Austria%20circa%20il%20diritto%20reciproco%20di%20rimpatrio%20sulla%20linea%20ferroviaria%20St.%E2%80%A6%20%281911%29.md) | Dichiarazione del 15 marzo 1911 fra la Svizzera e l'Austria circa il diritto reciproco di rimpatrio sulla linea ferroviaria St. Margrethen-Bregenz |  | 1911-03-15 | 1911-03-15 ([RU 27 193](https://fedlex.data.admin.ch/eli/oc/27/135_123_193)) |
+| [0.142.111.636](0.142.111.636%20Convenzione%20provvisoria%20con%20la%20Repubblica%20d%27Austria%20concernente%20l%27attivit%C3%A0%20professionale%E2%80%A6%20%281947%29.md) | Convenzione provvisoria del 30 aprile 1947 tra la Confederazione Svizzera e la Repubblica d'Austria concernente l'attività professionale dei viaggiatori di commercio e il trattamento doganale dei campioni di merci |  | 1948-02-25 | 1948-02-25 ([RU 1948 178](https://fedlex.data.admin.ch/eli/oc/1948/216_204_178)) |
 | [0.142.111.721](0.142.111.721%20Trattato%20di%20domicilio%20con%20il%20Belgio%20%281887%29.md) | Trattato di domicilio del 4 giugno 1887 tra la Svizzera e il Belgio |  | 1888-06-07 | 1888-06-07 ([RU 10 594](https://fedlex.data.admin.ch/eli/oc/10/594_540_594)) |
 | [0.142.111.722](0.142.111.722%20Convenzione%20conchiusa%20il%2016%20febbraio%201923%20con%20il%20Belgio%20per%20regolare%20la%20situazione%E2%80%A6%20%281923%29.md) | Convenzione conchiusa il 16 febbraio 1923 fra la Svizzera e il Belgio per regolare la situazione della Svizzera nel Congo belga |  | 1923-09-20 | 1923-09-20 ([RU 39 318](https://fedlex.data.admin.ch/eli/oc/39/308_316_318)) |
 | [0.142.111.723](0.142.111.723%20Scambio%20di%20lettere%20con%20il%20Belgio%20relativo%20al%20permesso%20di%20domicilio%20accordato%20ai%20cittadini%E2%80%A6%20%281935%29.md) | Scambio di lettere del 30 marzo 1935 tra la Svizzera e il Belgio relativo al permesso di domicilio accordato ai cittadini dei due Stati dopo 5 anni di residenza regolare e ininterrotta sul territorio dell'altro Stato |  | 1935-03-30 | 1935-03-30 ([RU 1983 1080](https://fedlex.data.admin.ch/eli/oc/1983/1080_1080_1080)) |
