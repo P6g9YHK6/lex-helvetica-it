@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [734.24](734.24%20Ordinanza%20sull%27Ispettorato%20federale%20degli%20impianti%20a%20corrente%20forte%20%28Ordinanza%20ESTI%29.md) | Ordinanza del 7 dicembre 1992 sull'Ispettorato federale degli impianti a corrente forte (Ordinanza ESTI) |  | 1993-01-01 | 2000-03-01 ([RU 2000 762](https://fedlex.data.admin.ch/eli/oc/2000/127)) |
 | [734.25](734.25%20Ordinanza%20sulla%20procedura%20d%27approvazione%20dei%20piani%20di%20impianti%20elettrici%20%28OPIE%29.md) | Ordinanza del 2 febbraio 2000 sulla procedura d'approvazione dei piani di impianti elettrici (OPIE) | OPIE | 2000-03-01 | 2000-03-01 ([RU 2000 734](https://fedlex.data.admin.ch/eli/oc/2000/123)) |
 | [734.26](734.26%20Ordinanza%20sui%20prodotti%20elettrici%20a%20bassa%20tensione%20%28OPBT%29%20%281997%29.md) | Ordinanza del 9 aprile 1997 sui prodotti elettrici a bassa tensione (OPBT) | OPBT | 1997-05-01 | 2000-03-01 ([RU 2000 734](https://fedlex.data.admin.ch/eli/oc/2000/123)) |
+| [734.272.3](734.272.3%20Ordinanza%20sull%27esame%20per%20elettricisti%20di%20fabbrica%20e%20per%20installatori%20di%20impianti%20speciali%20a%20bassa%E2%80%A6%20%281989%29.md) | Ordinanza del 22 settembre 1989 sull'esame per elettricisti di fabbrica e per installatori di impianti speciali a bassa tensione |  | 1989-10-01 | 2000-07-01 ([RU 2000 1759](https://fedlex.data.admin.ch/eli/oc/2000/265)) |
 | [734.42](734.42%20Ordinanza%20sulle%20installazioni%20elettriche%20delle%20ferrovie%20%28OIEF%29.md) | Ordinanza del 5 dicembre 1994 sulle installazioni elettriche delle ferrovie (OIEF) | OIEF | 1995-01-01 | 2000-03-01 ([RU 2000 741](https://fedlex.data.admin.ch/eli/oc/2000/124)) |
 | [734.5](734.5%20Ordinanza%20sulla%20compatibilit%C3%A0%20elettromagnetica%20%28OCEM%29%20%281997%29.md) | Ordinanza del 9 aprile 1997 sulla compatibilità elettromagnetica (OCEM) | OCEM | 1997-05-01 | 2000-03-01 ([RU 2000 762](https://fedlex.data.admin.ch/eli/oc/2000/127)) |
 | [734.6](734.6%20Ordinanza%20sugli%20apparecchi%20e%20i%20sistemi%20di%20protezione%20utilizzati%20in%20ambienti%20esplosivi%20%28OASAE%29%20%281998%29.md) | Ordinanza del 2 marzo 1998 sugli apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi (OASAE) | OASAE | 1998-04-01 | 2000-03-01 ([RU 2000 762](https://fedlex.data.admin.ch/eli/oc/2000/127)) |
