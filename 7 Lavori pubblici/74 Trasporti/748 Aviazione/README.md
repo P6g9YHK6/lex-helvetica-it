@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [748.128](748.128%20Ordinanza%20concernente%20la%20delimitazione%20del%20traffico%20di%20linea%20dagli%20altri%20tipi%20di%20traffico%20aereo%E2%80%A6.md) | Ordinanza dell'11 agosto 1993 concernente la delimitazione del traffico di linea dagli altri tipi di traffico aereo commerciale |  | 1993-09-01 | 1993-09-01 ([RU 1993 2417](https://fedlex.data.admin.ch/eli/oc/1993/2417_2417_2417)) |
+| [748.134.4](748.134.4%20Accordo-14%20gennaio%201998%20tra%20la%20Confederazione%20Svizzera%2C%20rappresentata%E2%80%A6%20%28Accordo%20di%20cooperazione%29.md) | Accordo del 25 novembre 1997/14 gennaio 1998 tra la Confederazione Svizzera, rappresentata dal Consiglio federale, e i Cantoni Basilea Città e Basilea Campagna, rappresentati dal rispettivo Consiglio di Stato, riguardo alla cooperazione in materia di salvaguardia degli interessi svizzeri nell'aeroporto binazionale di Basilea-Mulhouse (Accordo di cooperazione) |  | 1998-01-14 | 1998-01-14 ([RU 1998 2302](https://fedlex.data.admin.ch/eli/oc/1998/2302_2302_2302)) |
