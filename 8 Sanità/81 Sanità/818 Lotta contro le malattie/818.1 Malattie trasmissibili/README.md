@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [818.111.3](818.111.3%20Ordinanza%20concernente%20il%20controllo%20degli%20espianti.md) | Ordinanza del 26 giugno 1996 concernente il controllo degli espianti |  | 1996-08-01 | 2002-01-01 ([RU 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
 | [818.123.1](818.123.1%20Ordinanza%20concernente%20i%20laboratori%20di%20microbiologia%20e%20sierologia.md) | Ordinanza del 26 giugno 1996 concernente i laboratori di microbiologia e sierologia |  | 1996-08-01 | 2004-01-01 ([RU 2003 4835](https://fedlex.data.admin.ch/eli/oc/2003/706)) |
 | [818.125.1](818.125.1%20Ordinanza%20concernente%20il%20Servizio%20sanitario%20di%20confine.md) | Ordinanza del 17 giugno 1974 concernente il Servizio sanitario di confine |  | 1974-07-01 | 2004-01-01 ([RU 2003 4837](https://fedlex.data.admin.ch/eli/oc/2003/707)) |
+| [818.125.12](818.125.12%20Ordinanza%20del%20DFI%20per%20impedire%20l%27introduzione%20di%20malattie%20infettive%20emergenti.md) | Ordinanza del DFI del 15 dicembre 2003 per impedire l'introduzione di malattie infettive emergenti |  | 2004-01-01 | 2004-01-01 ([RU 2003 4839](https://fedlex.data.admin.ch/eli/oc/2003/708)) |
 | [818.138.2](818.138.2%20Ordinanza%20concernente%20la%20disinfezione%20e%20la%20disinfestazione.md) | Ordinanza del 4 novembre 1981 concernente la disinfezione e la disinfestazione |  | 1982-01-01 | 2002-05-01 ([RU 2002 573](https://fedlex.data.admin.ch/eli/oc/2002/131)) |
 | [818.141.1](818.141.1%20Ordinanza%20concernente%20la%20dichiarazione%20delle%20malattie%20trasmissibili%E2%80%A6%20%28Ordinanza%20sulla%20dichiarazione%29.md) | Ordinanza del 13 gennaio 1999 concernente la dichiarazione delle malattie trasmissibili dell'uomo (Ordinanza sulla dichiarazione) |  | 1999-03-01 | 2002-01-01 ([RU 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
 | [818.141.11](818.141.11%20Ordinanza%20concernente%20le%20dichiarazioni%20di%20medici%20e%20laboratori.md) | Ordinanza concernente le dichiarazioni di medici e laboratori |  | 1999-03-01 | 2002-07-01 ([RU 2002 1625](https://fedlex.data.admin.ch/eli/oc/2002/250)) |
