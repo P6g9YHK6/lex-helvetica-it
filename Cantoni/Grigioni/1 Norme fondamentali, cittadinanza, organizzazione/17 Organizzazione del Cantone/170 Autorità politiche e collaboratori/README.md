@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -17,4 +17,5 @@
 | [170.395](170.395%20Disposizioni%20esecutive%20dell%27ordinanza%20del%20Gran%20Consiglio%20in%20data%2022%20novembre%201961%20sulle%20pensioni%E2%80%A6.md) | Disposizioni esecutive dell'ordinanza del Gran Consiglio in data 22 novembre 1961 sulle pensioni degli ex-consiglieri di Stato |  | 1962-01-01 | 1962-01-01 |
 | [170.420](170.420%20Ordinanza%20per%20i%20collaboratori%20a%20titolo%20accessorio%20del%20Cantone%20dei%20Grigioni.md) | Ordinanza per i collaboratori a titolo accessorio del Cantone dei Grigioni |  | 1992-01-01 | 1992-01-01 |
 | [170.480](170.480%20Regolamento%20concernente%20il%20fondo%20per%20i%20rischi%20non%20assicurati%20degli%20esercizi%20amministrativi%E2%80%A6.md) | Regolamento concernente il fondo per i rischi non assicurati degli esercizi amministrativi e scolastici cantonali e dei Servizi psichiatrici dei Grigioni |  | 1999-10-26 | 1999-10-26 |
+| [170.500](170.500%20Ordinanza%20sull%27informatica%20nell%27Amministrazione%20cantonale%20%28OInf%29.md) | Ordinanza sull'informatica nell'Amministrazione cantonale | OInf | 2001-07-01 | 2001-07-01 |
 | [170.600](170.600%20Ordinanza%20sul%20diritto%20di%20firma%20per%20decisioni%20e%20decisioni%20su%20gravame%20nei%20Dipartimenti%20e%20negli%20uffici.md) | Ordinanza sul diritto di firma per decisioni e decisioni su gravame nei Dipartimenti e negli uffici |  | 1995-03-01 | 1995-03-01 |
