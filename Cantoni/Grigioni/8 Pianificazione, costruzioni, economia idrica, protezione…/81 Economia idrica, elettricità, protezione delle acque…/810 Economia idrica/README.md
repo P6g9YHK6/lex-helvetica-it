@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [810.100](810.100%20Legge%20sui%20diritti%20d%27acqua%20del%20Cantone%20dei%20Grigioni%20%28LGDA%29.md) | Legge sui diritti d'acqua del Cantone dei Grigioni | LGDA | 1999-02-07 | 1999-02-07 |
 | [810.110](810.110%20Ordinanza%20relativa%20alla%20legge%20sui%20diritti%20d%27acqua%20del%20Cantone%20dei%20Grigioni%20%28OGDA%29.md) | Ordinanza relativa alla legge sui diritti d'acqua del Cantone dei Grigioni | OGDA | 1995-07-01 | 1995-07-01 |
+| [810.115](810.115%20Ordinanza%20concernente%20l%27imposta%20sugli%20impianti%20idraulici%20e%20sulle%20stazioni%20di%20pompaggio%20%28OIIISP%29.md) | Ordinanza concernente l'imposta sugli impianti idraulici e sulle stazioni di pompaggio | OIIISP | 2001-09-04 | 2001-09-04 |
 | [810.120](810.120%20Regolamento%20sull%27assicurazione.md) | Regolamento sull'assicurazione |  | 1995-07-01 | 1995-07-01 |
 | [810.200](810.200%20Ordinanza%20di%20esecuzione%20della%20legge%20federale%20sulla%20utilizzazione%20delle%20forze%20idrauliche.md) | Ordinanza di esecuzione della legge federale del 22 dicembre 1916 sulla utilizzazione delle forze idrauliche |  | 1969-01-01 | 1969-01-01 |
