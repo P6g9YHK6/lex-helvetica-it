@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [170.010](170.010%20Legge%20sull%27incompatibilit%C3%A0%20di%20funzioni%20ufficiali%20nel%20Cantone%20dei%20Grigioni.md) | Legge sull'incompatibilità di funzioni ufficiali nel Cantone dei Grigioni | Legge sull'incompatibilità | 2000-03-12 | 2000-03-12 |
+| [170.325](170.325%20Decreto%20concernente%20l%27assegnazione%20dei%20settori%20specifici%20ai%20dipartimenti.md) | Decreto concernente l'assegnazione dei settori specifici ai dipartimenti |  | 2005-01-01 | 2005-01-01 |
 | [170.340](170.340%20Ordinanza%20sulla%20delega%20di%20competenze%20del%20Governo%20ai%20dipartimenti%20e%20ai%20servizi.md) | Ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi |  | 1998-10-27 | 1998-10-27 |
 | [170.360](170.360%20Ordinanza%20sulle%20tasse%20della%20Cancelleria%20di%20Stato.md) | Ordinanza sulle tasse della Cancelleria di Stato |  | 1998-07-01 | 1998-07-01 |
 | [170.380](170.380%20Legge%20sugli%20stipendi%20e%20la%20previdenza%20professionale%20dei%20Consiglieri%20di%20Stato%20%28LSPC%29.md) | Legge sugli stipendi e la previdenza professionale dei Consiglieri di Stato | LSPC | 1994-09-29 | 1994-09-29 |
