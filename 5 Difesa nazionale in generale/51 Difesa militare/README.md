@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [513](513%20Organizzazione%20dell%27esercito/) | Organizzazione dell'esercito | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="513%20Organizzazione%20dell%27esercito/513.5%20Servizio%20della%20Croce%20Rossa/">513.5</a> Servizio della Croce Rossa (1)</details> |
-| [518](518%20Protezione%20delle%20vittime%20della%20guerra/) | Protezione delle vittime della guerra | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="518%20Protezione%20delle%20vittime%20della%20guerra/518.0%20Decreto%20del%20Consiglio%20federale%20concernente%20l%27applicazione%20nell%27esercito%20delle%20Convenzioni%20di%20Ginevra.md">518.0</a> Decreto del Consiglio federale del 29 agosto 1952 concernente l&#x27;applicazione nell&#x27;esercito delle Convenzioni di Ginevra</details> |
+| [518](518%20Protezione%20delle%20vittime%20della%20guerra/) | Protezione delle vittime della guerra | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="518%20Protezione%20delle%20vittime%20della%20guerra/518.0%20Decreto%20del%20Consiglio%20federale%20concernente%20l%27applicazione%20nell%27esercito%20delle%20Convenzioni%20di%20Ginevra.md">518.0</a> Decreto del Consiglio federale del 29 agosto 1952 concernente l&#x27;applicazione nell&#x27;esercito delle Convenzioni di Ginevra<br>📄 <a href="518%20Protezione%20delle%20vittime%20della%20guerra/518.52%20Decreto%20federale%20che%20approva%20i%20Protocolli%20aggiuntivi%20alle%20Convenzioni%20di%20Ginevra.md">518.52</a> Decreto federale del 9 ottobre 1981 che approva i Protocolli aggiuntivi alle Convenzioni di Ginevra</details> |
