@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [0.742.1](0.742.1%20Costruzione%20ed%20esercizio/) | Costruzione ed esercizio | <details><summary>24 atti, mostra il contenuto</summary>📂 <a href="0.742.1%20Costruzione%20ed%20esercizio/0.742.10%20Ordinamenti%20generali/">0.742.10</a> Ordinamenti generali (1)<br>📂 <a href="0.742.1%20Costruzione%20ed%20esercizio/0.742.14%20Ordinamenti%20particolari/">0.742.14</a> Ordinamenti particolari (23)</details> |
+| [0.742.1](0.742.1%20Costruzione%20ed%20esercizio/) | Costruzione ed esercizio | <details><summary>25 atti, mostra il contenuto</summary>📂 <a href="0.742.1%20Costruzione%20ed%20esercizio/0.742.10%20Ordinamenti%20generali/">0.742.10</a> Ordinamenti generali (1)<br>📂 <a href="0.742.1%20Costruzione%20ed%20esercizio/0.742.14%20Ordinamenti%20particolari/">0.742.14</a> Ordinamenti particolari (24)</details> |
