@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [831.20](831.20%20Legge%20federale%20su%20l%E2%80%99assicurazione%20per%20l%E2%80%99invalidit%C3%A0%20%28LAI%29.md) | Legge federale su l’assicurazione per l’invalidità (LAI) | LAI | 1959-10-15 | 2003-01-01 ([RU 2002 3371](https://fedlex.data.admin.ch/eli/oc/2002/510)) |
+| [831.20](831.20%20Legge%20federale%20su%20l%E2%80%99assicurazione%20per%20l%E2%80%99invalidit%C3%A0%20%28LAI%29.md) | Legge federale su l’assicurazione per l’invalidità (LAI) | LAI | 1959-10-15 | 2004-01-01 ([RU 2003 3837](https://fedlex.data.admin.ch/eli/oc/2003/560)) |
 | [831.201](831.201%20Ordinanza%20sull%27assicurazione%20per%20l%27invalidit%C3%A0%20%28OAI%29.md) | Ordinanza del 17 gennaio 1961 sull'assicurazione per l'invalidità (OAI) | OAI | 1961-01-01 | 2003-08-01 ([RU 2003 2181](https://fedlex.data.admin.ch/eli/oc/2003/321)) |
 | [831.201.813](831.201.813%20Ordinanza%20sulla%20promozione%20dell%27aiuto%20agli%20invalidi.md) | Ordinanza del 22 dicembre 2000 sulla promozione dell'aiuto agli invalidi |  | 2001-01-01 | 2003-05-01 ([RU 2003 729](https://fedlex.data.admin.ch/eli/oc/2003/140)) |
 | [831.232.21](831.232.21%20Ordinanza%20sulle%20infermit%C3%A0%20congenite%20%28OIC%29.md) | Ordinanza del 9 dicembre 1985 sulle infermità congenite (OIC) | OIC | 1986-01-01 | 2003-01-01 ([RU 2002 4232](https://fedlex.data.admin.ch/eli/oc/2002/690)) |
