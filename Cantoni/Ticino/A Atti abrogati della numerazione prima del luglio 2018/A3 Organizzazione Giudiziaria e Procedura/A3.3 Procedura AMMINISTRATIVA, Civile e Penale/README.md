@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [3.3.2.1.1](3.3.2.1.1%20Concordato%20relativo%20all%E2%80%99%20esenzione%20dall%E2%80%99%20obbligo%20di%20prestar%20cauzione%20per%20le%20spese%20processuali.md) | Concordato relativo all’ esenzione dall’ obbligo di prestar cauzione per le spese processuali |  | 1903-11-20 | 1903-11-20 |
+| [3.3.3.4.1](3.3.3.4.1%20Decreto%20legislativo%20che%20regola%20la%20prescrizione%20in%20materia%20di%20contravvenzioni.md) | Decreto legislativo che regola la prescrizione in materia di contravvenzioni |  | 1947-08-05 | 1947-08-05 |
