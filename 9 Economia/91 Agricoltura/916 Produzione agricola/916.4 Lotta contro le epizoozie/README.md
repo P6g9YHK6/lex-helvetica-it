@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,5 +14,4 @@
 | [916.404.2](916.404.2%20Ordinanza%20sugli%20emolumenti%20per%20il%20traffico%20di%20animali%20%282001%29.md) | Ordinanza del 28 marzo 2001 sugli emolumenti per il traffico di animali |  | 2001-04-15 | 2001-04-15 ([RU 2001 1349](https://fedlex.data.admin.ch/eli/oc/2001/185)) |
 | [916.441.22](916.441.22%20Ordinanza%20concernente%20l%27eliminazione%20dei%20rifiuti%20di%20origine%20animale%20%28OERA%29%20%281993%29.md) | Ordinanza del 3 febbraio 1993 concernente l'eliminazione dei rifiuti di origine animale (OERA) | OERA | 1993-03-01 | 2001-04-15 ([RU 2001 1337](https://fedlex.data.admin.ch/eli/oc/2001/184)) |
 | [916.443.11](916.443.11%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20e%20prodotti%20animali%20%28OITE%29%20%281988%29.md) | Ordinanza del 20 aprile 1988 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali (OITE) | OITE | 1988-06-01 | 2002-01-01 ([RU 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
-| [916.443.47](916.443.47%20Ordinanza%20dell%27UFV%20%281-01%29%20concernente%20misure%20temporanee%20al%20confine%20per%20combattere%20l%27afta%20epizootica.md) | Ordinanza dell'UFV (1/01) del 28 marzo 2001 concernente misure temporanee al confine per combattere l'afta epizootica |  | 2001-04-02 | 2001-08-26 ([RU 2001 2739](https://fedlex.data.admin.ch/eli/oc/2001/414)) |
 | [916.472](916.472%20Ordinanza%20sulle%20tasse%20dell%27Ufficio%20federale%20della%20sicurezza%E2%80%A6%20%28Ordinanza%20sulle%20tasse%20dell%27USAV%29.md) | Ordinanza del 30 ottobre 1985 sulle tasse dell'Ufficio federale della sicurezza alimentare e di veterinaria (Ordinanza sulle tasse dell'USAV) |  | 1986-01-01 | 2002-01-01 ([RU 2001 2091](https://fedlex.data.admin.ch/eli/oc/2001/305)) |
