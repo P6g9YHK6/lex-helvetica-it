@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 38](https://img.shields.io/badge/Atti-38-A3261F)
+![Atti: 39](https://img.shields.io/badge/Atti-39-A3261F)
 
 ## Settori
 
@@ -15,3 +15,4 @@
 | [14](14%20Cittadinanza/) | Cittadinanza. Domicilio. Dimora | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="14%20Cittadinanza/142%20Migrazione/">142</a> Migrazione (5)<br>📂 <a href="14%20Cittadinanza/143%20Documenti%20d%27identit%C3%A0/">143</a> Documenti d&#x27;identità (1)</details> |
 | [15](15%20Diritti%20fondamentali/) | Diritti fondamentali | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="15%20Diritti%20fondamentali/151%20Uguaglianza%20giuridica/">151</a> Uguaglianza giuridica (2)<br>📂 <a href="15%20Diritti%20fondamentali/152%20Libert%C3%A0%20d%27opinione%20e%20d%27informazione/">152</a> Libertà d&#x27;opinione e d&#x27;informazione (3)</details> |
 | [17](17%20Autorit%C3%A0%20federali/) | Autorità federali | <details><summary>21 atti, mostra il contenuto</summary>📂 <a href="17%20Autorit%C3%A0%20federali/172%20Consiglio%20federale%20e%20Amministrazione%20federale/">172</a> Consiglio federale e Amministrazione federale (18)<br>📂 <a href="17%20Autorit%C3%A0%20federali/173%20Autorit%C3%A0%20giudiziarie%20federali/">173</a> Autorità giudiziarie federali (3)</details> |
+| [19](19%20Affari%20esteri/) | Affari esteri | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="19%20Affari%20esteri/191%20Relazioni%20diplomatiche%20e%20consolari/">191</a> Relazioni diplomatiche e consolari (1)</details> |
