@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [424.31](424.31%20Ordinanza%20sull%27organizzazione%20dell%27Istituto%20Paul%20Scherrer%20%28Ordinanza%20sull%27organizzazione%20dell%27IPS%29.md) | Ordinanza del 17 settembre 1998 sull'organizzazione dell'Istituto Paul Scherrer (Ordinanza sull'organizzazione dell'IPS) |  | 1998-10-01 | 1998-10-01 ([RU 1999 863](https://fedlex.data.admin.ch/eli/oc/1999/122)) |
+| [424.31](424.31%20Ordinanza%20sull%27organizzazione%20dell%27Istituto%20Paul%20Scherrer%20%28Ordinanza%20sull%27organizzazione%20dell%27IPS%29.md) | Ordinanza del 17 settembre 1998 sull'organizzazione dell'Istituto Paul Scherrer (Ordinanza sull'organizzazione dell'IPS) |  | 1998-10-01 | 2002-01-01 |
