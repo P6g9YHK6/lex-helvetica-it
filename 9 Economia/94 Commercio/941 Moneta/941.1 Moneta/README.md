@@ -2,14 +2,15 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [941.10](941.10%20Legge%20federale%20sull%27unit%C3%A0%20monetaria%20e%20i%20mezzi%20di%20pagamento%20%28LUMP%29.md) | Legge federale del 22 dicembre 1999 sull'unità monetaria e i mezzi di pagamento (LUMP) | LUMP | 2000-05-01 | 2000-05-01 ([RU 2000 1144](https://fedlex.data.admin.ch/eli/oc/2000/186)) |
-| [941.101](941.101%20Ordinanza%20sulle%20monete%20%28OMon%29.md) | Ordinanza del 12 aprile 2000 sulle monete (OMon) | OMon | 2000-05-01 | 2000-05-01 ([RU 2000 1203](https://fedlex.data.admin.ch/eli/oc/2000/194)) |
+| [941.101](941.101%20Ordinanza%20sulle%20monete%20%28OMon%29.md) | Ordinanza del 12 aprile 2000 sulle monete (OMon) | OMon | 2000-05-01 | 2004-01-01 ([RU 2003 4401](https://fedlex.data.admin.ch/eli/oc/2003/659)) |
 | [941.102](941.102%20Ordinanza%20sull%27impiego%20dell%27utile%20della%20vendita%20di%20prodotti%E2%80%A6%20%28Ordinanza%20sull%27utile%20di%20coniatura%29.md) | Ordinanza del 16 marzo 2001 sull'impiego dell'utile della vendita di prodotti numismatici di «swissmint» (Ordinanza sull'utile di coniatura) |  | 2001-04-01 | 2001-04-01 ([RU 2001 1026](https://fedlex.data.admin.ch/eli/oc/2001/149)) |
+| [941.103.2](941.103.2%20Ordinanza%20sulla%20messa%20fuori%20corso%20di%20monete%20circolanti.md) | Ordinanza del 26 novembre 2003 sulla messa fuori corso di monete circolanti |  | 2004-01-01 | 2004-01-01 ([RU 2003 4401](https://fedlex.data.admin.ch/eli/oc/2003/659)) |
 | [941.15](941.15%20Decreto%20federale%20che%20approva%20l%27adesione%20della%20Svizzera%20agli%20Accordi%20generali%20di%20credito%20del%20Fondo%E2%80%A6.md) | Decreto federale del 14 dicembre 1983 che approva l'adesione della Svizzera agli Accordi generali di credito del Fondo monetario internazionale |  | 1983-12-14 | 1983-12-14 ([RU 1984 845](https://fedlex.data.admin.ch/eli/oc/1984/845_845_845)) |
 | [941.151.4](941.151.4%20Decreto%20federale%20sulla%20proroga%20della%20partecipazione%20della%20Svizzera%20agli%20Accordi%20generali%20di%20credito%E2%80%A6.md) | Decreto federale del 17 giugno 2003 sulla proroga della partecipazione della Svizzera agli Accordi generali di credito del Fondo monetario internazionale |  | 2003-12-26 | 2003-12-26 ([RU 2004 1037](https://fedlex.data.admin.ch/eli/oc/2004/112)) |
