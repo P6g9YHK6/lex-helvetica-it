@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 106](https://img.shields.io/badge/Atti-106-A3261F)
+![Atti: 107](https://img.shields.io/badge/Atti-107-A3261F)
 
 ## Atti
 
@@ -82,6 +82,7 @@
 | [0.748.127.196.98](0.748.127.196.98%20Accordo%20con%20la%20Repubblica%20del%20Sudan%20concernente%20i%20trasporti%20aerei%20tra%20i%20loro%20territori%E2%80%A6%20%281963%29.md) | Accordo del 18 febbraio 1963 tra la Confederazione Svizzera e la Repubblica del Sudan concernente i trasporti aerei tra i loro territori rispettivi e oltre |  | 1964-09-21 | 1983-04-04 ([RU 1963 1176](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
 | [0.748.127.197.14](0.748.127.197.14%20Accordo%20concernente%20i%20servizi%20aerei%20con%20la%20Svezia%20%28con%20all.%29.md) | Accordo del 18 ottobre 1950 concernente i servizi aerei tra la Svizzera e la Svezia (con all.) |  | 1951-05-16 | 1997-02-12 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.197.43](0.748.127.197.43%20Accordo%20con%20la%20Repubblica%20Ceca%20concernente%20il%20traffico%20aereo%20%28con%20all.%29.md) | Accordo del 17 luglio 1996 tra la Confederazione svizzera e la Repubblica Ceca concernente il traffico aereo (con all.) |  | 1997-04-04 | 1997-04-04 ([RU 2000 2267](https://fedlex.data.admin.ch/eli/oc/2000/359)) |
+| [0.748.127.197.45](0.748.127.197.45%20Accordo%20con%20il%20Governo%20del%20Regno%20di%20Tailandia%20concernente%20i%20servizi%20aerei%20tra%20ed%20oltre%E2%80%A6%20%28con%20all.%29.md) | Accordo del 22 novembre 1984 tra il Consiglio federale svizzero e il Governo del Regno di Tailandia concernente i servizi aerei tra ed oltre i loro territori (con all.) |  | 1987-11-12 | 2000-11-22 ([RU 1987 1626](https://fedlex.data.admin.ch/eli/oc/1987/1626_1626_1626)) |
 | [0.748.127.197.49](0.748.127.197.49%20Accordo%20con%20la%20Repubblica%20Togolese%20concernente%20i%20trasporti%20aerei%20%28con%20all.%29.md) | Accordo del 3 dicembre 1980 tra la Confederazione Svizzera e la Repubblica Togolese concernente i trasporti aerei (con all.) |  | 1983-04-12 | 1983-04-12 ([RU 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
 | [0.748.127.197.54](0.748.127.197.54%20Accordo%20con%20Trinit%C3%A0%20e%20Tobago%20concernente%20i%20trasporti%20aerei%20%281971%29.md) | Accordo del 15 dicembre 1971 tra la Confederazione Svizzera e Trinità e Tobago concernente i trasporti aerei |  | 1974-01-14 | 1974-01-14 ([RU 1974 417](https://fedlex.data.admin.ch/eli/oc/1974/417_417_417)) |
 | [0.748.127.197.58](0.748.127.197.58%20Accordo%20con%20la%20Tunisia%20concernente%20i%20trasporti%20aerei%20%281960%29.md) | Accordo del 21 maggio 1960 tra la Svizzera e la Tunisia concernente i trasporti aerei |  | 1962-11-22 | 1962-11-22 ([RU 1961 919](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
