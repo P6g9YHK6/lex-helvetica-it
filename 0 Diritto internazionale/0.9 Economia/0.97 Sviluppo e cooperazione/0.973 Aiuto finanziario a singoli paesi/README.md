@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -16,3 +16,4 @@
 | [0.973.276.321](0.973.276.321%20Accordo%20con%20la%20Repubblica%20Turca%20per%20lo%20stanziamento%20di%20un%20credito%20di%207%20milioni%20di%20franchi%E2%80%A6%20%281965%29.md) | Accordo del 5 febbraio 1965 tra la Confederazione Svizzera e la Repubblica Turca per lo stanziamento di un credito di 7 milioni di franchi svizzeri alla Turchia |  | 1965-02-26 | 1965-02-26 ([RU 1965 211](https://fedlex.data.admin.ch/eli/oc/1965/211_211_211)) |
 | [0.973.276.321.1](0.973.276.321.1%20Protocollo%20concernente%20l%27applicazione%20dell%27accordo%20con%20la%20Repubblica%20turca%E2%80%A6%20%28con%20all.%29.md) | Protocollo del 5 febbraio 1965 concernente l'applicazione dell'accordo tra la Confederazione Svizzera e la Repubblica turca per lo stanziamento di un credito di 7 milioni di franchi svizzeri alla Turchia (con all.) |  | 1965-02-26 | 1965-02-26 ([RU 1965 214](https://fedlex.data.admin.ch/eli/oc/1965/214_214_214)) |
 | [0.973.276.322](0.973.276.322%20Accordo%20con%20la%20Repubblica%20turca%20concernente%20la%20concessione%20di%20un%20mutuo%20di%204%20milioni%20di%20franchi%E2%80%A6%20%281965%29.md) | Accordo del 5 febbraio 1965 fra la Confederazione Svizzera e la Repubblica turca concernente la concessione di un mutuo di 4 milioni di franchi svizzeri alla Turchia |  | 1965-02-26 | 1965-02-26 ([RU 1965 218](https://fedlex.data.admin.ch/eli/oc/1965/218_218_218)) |
+| [0.973.276.323](0.973.276.323%20Accordo%20con%20la%20Repubblica%20di%20Turchia%20sulla%20concessione%20di%20un%20credito%20di%207%20milioni%20di%20franchi%E2%80%A6%20%281965%29.md) | Accordo del 3 dicembre 1965 tra la Confederazione Svizzera e la Repubblica di Turchia sulla concessione di un credito di 7 milioni di franchi svizzeri alla Turchia |  | 1966-01-29 | 1966-01-29 ([RU 1966 421](https://fedlex.data.admin.ch/eli/oc/1966/405_421_421)) |
