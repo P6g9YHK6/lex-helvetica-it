@@ -2,10 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [178.100](178.100%20Legge%20di%20procedura%20per%20le%20cause%20davanti%20al%20Tribunale%20cantonale%20delle%20assicurazioni%20%28Lptca%29.md) | Legge di procedura per le cause davanti al Tribunale cantonale delle assicurazioni | Lptca | 2002-07-30 | 2002-07-30 |
 | [178.110](178.110%20Regolamento%20concernente%20l%E2%80%99organizzazione%20e%20la%20procedura%20del%20Tribunale%20arbitrale%20in%20materia%E2%80%A6.md) | Regolamento concernente l’organizzazione e la procedura del Tribunale arbitrale in materia di assicurazione contro le malattie e gli infortuni |  | 1998-03-24 | 1998-03-24 |
+| [178.300](178.300%20Legge%20sull%E2%80%99assistenza%20giudiziaria%20e%20sul%20patrocinio%20d%E2%80%99ufficio%20%28LAG%29.md) | Legge sull’assistenza giudiziaria e sul patrocinio d’ufficio | LAG | 2002-07-30 | 2002-07-30 |
