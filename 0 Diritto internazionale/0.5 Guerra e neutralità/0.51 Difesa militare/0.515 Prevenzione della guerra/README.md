@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
+![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [0.515.01](0.515.01%20Accordo%20sulla%20proibizione%20degli%20esperimenti%20con%20armi%20nucleari%20nell%27atmosfera%2C%20nello%20spazio%E2%80%A6%20%281963%29.md) | Accordo del 5 agosto 1963 sulla proibizione degli esperimenti con armi nucleari nell'atmosfera, nello spazio e sott'acqua |  | 1964-01-16 | 2004-12-21 ([RU 2005 1205](https://fedlex.data.admin.ch/eli/oc/2005/167)) |
 | [0.515.03](0.515.03%20Trattato%20di%20non%20proliferazione%20nucleare%20%281968%29.md) | Trattato del 1<sup>o</sup> luglio 1968 di non proliferazione nucleare |  | 1977-03-09 | 2003-07-10 ([RU 2003 3791](https://fedlex.data.admin.ch/eli/oc/2003/546)) |
 | [0.515.031](0.515.031%20Accordo%20con%20l%27Agenzia%20internazionale%20dell%27energia%20nucleare%20concernente%20l%27applicazione%E2%80%A6%20%281978%29.md) | Accordo del 6 settembre 1978 tra la Confederazione svizzera e l'Agenzia internazionale dell'energia nucleare concernente l'applicazione di garanzia nell'ambito del Trattato di non proliferazione delle armi nucleari |  | 1978-09-06 | 1978-09-06 ([RU 1978 1720](https://fedlex.data.admin.ch/eli/oc/1978/1720_1720_1720)) |
+| [0.515.031.1](0.515.031.1%20Protocollo%20aggiuntivo%20all%27Accordo%20con%20l%27Agenzia%20internazionale%20dell%27energia%20nucleare%20concernente%E2%80%A6%20%282000%29.md) | Protocollo aggiuntivo del 16 giugno 2000 all'Accordo tra la Confederazione Svizzera e l'Agenzia internazionale dell'energia nucleare concernente l'applicazione di garanzie nell'ambito del Trattato di non proliferazione delle armi nucleari (con allegati) |  | 2005-02-01 | 2005-02-01 ([RU 2005 1461](https://fedlex.data.admin.ch/eli/oc/2005/221)) |
 | [0.515.04](0.515.04%20Trattato%20che%20vieta%20di%20collocare%20armi%20nucleari%20e%20altre%20armi%20di%20distruzione%20di%20massa%20sul%20fondo%E2%80%A6%20%281971%29.md) | Trattato dell'11 febbraio 1971 che vieta di collocare armi nucleari e altre armi di distruzione di massa sul fondo dei mari e degli oceani come anche nel loro sottosuolo |  | 1976-05-04 | 2004-12-22 ([RU 2005 1207](https://fedlex.data.admin.ch/eli/oc/2005/168)) |
 | [0.515.06](0.515.06%20Convenzione%20sul%20divieto%20dell%27uso%20di%20tecnica%20di%20modifica%20dell%27ambiente%E2%80%A6%20%28con%20All.%20e%20Acc.%20interpretativi%29.md) | Convenzione del 10 dicembre 1976 sul divieto dell'uso di tecnica di modifica dell'ambiente a fini militari e ad ogni altro scopo ostile (con All. e Acc. interpretativi) |  | 1988-08-05 | 2004-02-20 ([RU 2004 2989](https://fedlex.data.admin.ch/eli/oc/2004/377)) |
 | [0.515.07](0.515.07%20Convenzione%20che%20vieta%20la%20messa%20a%20punto%2C%20la%20fabbricazione%20e%20lo%20stoccaggio%20delle%20armi%E2%80%A6%20%281972%29.md) | Convenzione del 10 aprile 1972 che vieta la messa a punto, la fabbricazione e lo stoccaggio delle armi batteriologiche (biologiche) o a tossine e che disciplina la loro distruzione |  | 1976-05-04 | 2004-01-23 ([RU 2004 1381](https://fedlex.data.admin.ch/eli/oc/2004/170)) |
