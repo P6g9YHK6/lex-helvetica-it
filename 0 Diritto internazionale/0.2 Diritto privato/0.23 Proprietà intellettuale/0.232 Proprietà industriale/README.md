@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [0.232.1](0.232.1%20Indicazioni%20di%20provenienza%2C%20marche%2C%20disegni%2C%20brevetti%E2%80%A6/) | Indicazioni di provenienza, marche, disegni, brevetti d'invenzione, protezione delle novità vegetali | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="0.232.1%20Indicazioni%20di%20provenienza%2C%20marche%2C%20disegni%2C%20brevetti%E2%80%A6/0.232.11%20Indicazioni%20di%20provenienza%2C%20marche/">0.232.11</a> Indicazioni di provenienza, marche (1)<br>📂 <a href="0.232.1%20Indicazioni%20di%20provenienza%2C%20marche%2C%20disegni%2C%20brevetti%E2%80%A6/0.232.14%20Brevetti%20d%27invenzione/">0.232.14</a> Brevetti d&#x27;invenzione (1)</details> |
+| [0.232.1](0.232.1%20Indicazioni%20di%20provenienza%2C%20marche%2C%20disegni%2C%20brevetti%E2%80%A6/) | Indicazioni di provenienza, marche, disegni, brevetti d'invenzione, protezione delle novità vegetali | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="0.232.1%20Indicazioni%20di%20provenienza%2C%20marche%2C%20disegni%2C%20brevetti%E2%80%A6/0.232.11%20Indicazioni%20di%20provenienza%2C%20marche/">0.232.11</a> Indicazioni di provenienza, marche (2)<br>📂 <a href="0.232.1%20Indicazioni%20di%20provenienza%2C%20marche%2C%20disegni%2C%20brevetti%E2%80%A6/0.232.14%20Brevetti%20d%27invenzione/">0.232.14</a> Brevetti d&#x27;invenzione (1)</details> |
