@@ -2,12 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [55](55%20Ordine%20pubblico/) | Ordine pubblico | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="55%20Ordine%20pubblico/550.410%20Regolamento%20di%20applicazione%20della%20legge%208%20novembre%201976%20sulle%20attivit%C3%A0%20private%E2%80%A6%20%28RLPPS%29.md">550.410</a> Regolamento di applicazione della legge 8 novembre 1976 sulle attività private di investigazione e sorveglianza</details> |
-| [56](56%20Polizia/) | Polizia | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="56%20Polizia/561%20Organizzazione%20e%20compiti/">561</a> Organizzazione e compiti (1)</details> |
+| [55](55%20Ordine%20pubblico/) | Ordine pubblico | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="55%20Ordine%20pubblico/550.410%20Regolamento%20di%20applicazione%20della%20legge%208%20novembre%201976%20sulle%20attivit%C3%A0%20private%E2%80%A6%20%28RLPPS%29.md">550.410</a> Regolamento di applicazione della legge 8 novembre 1976 sulle attività private di investigazione e sorveglianza<br>📄 <a href="55%20Ordine%20pubblico/550.500%20Legge%20sull%E2%80%99%20esercizio%20della%20prostituzione%20%28LProst%29.md">550.500</a> Legge sull’ esercizio della prostituzione</details> |
+| [56](56%20Polizia/) | Polizia | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="56%20Polizia/561%20Organizzazione%20e%20compiti/">561</a> Organizzazione e compiti (2)</details> |
 | [57](57%20Armi%2C%20esplosivi%2C%20piazze%20di%20tiro/) | Armi, esplosivi, piazze di tiro | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="57%20Armi%2C%20esplosivi%2C%20piazze%20di%20tiro/571%20Armi/">571</a> Armi (2)<br>📂 <a href="57%20Armi%2C%20esplosivi%2C%20piazze%20di%20tiro/573%20Piazze%20di%20tiro/">573</a> Piazze di tiro (1)</details> |
