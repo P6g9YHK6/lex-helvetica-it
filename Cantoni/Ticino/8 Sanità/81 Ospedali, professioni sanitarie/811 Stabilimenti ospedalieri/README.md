@@ -1,0 +1,11 @@
+# 📂 TI 811: Stabilimenti ospedalieri
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [811.200](811.200%20Decreto%20legislativo%20concernente%20l%E2%80%99%20istituzione%20e%20l%E2%80%99%20esercizio%20di%20un%20%E2%80%9CIstituto%20cantonale%20di%20anatomia%E2%80%A6.md) | Decreto legislativo concernente l’ istituzione e l’ esercizio di un “Istituto cantonale di anatomia patologica” a Locarno |  | 1958-08-26 | 1958-08-26 |
