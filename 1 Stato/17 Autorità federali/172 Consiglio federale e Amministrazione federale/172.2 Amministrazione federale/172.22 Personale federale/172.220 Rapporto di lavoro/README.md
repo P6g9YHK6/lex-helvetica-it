@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
+![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
 
 ## Atti
 
@@ -22,6 +22,7 @@
 | [172.220.111.343.2](172.220.111.343.2%20Ordinanza%20del%20DFI%20sulla%20valutazione%20delle%20funzioni%20speciali%20nel%20DFI%20%28Ordinanza%20del%20DFI%E2%80%A6.md) | Ordinanza del DFI del 28 marzo 2002 sulla valutazione delle funzioni speciali nel DFI (Ordinanza del DFI sulla valutazione delle funzioni) |  | 2002-04-01 | 2003-07-01 ([RU 2003 2128](https://fedlex.data.admin.ch/eli/oc/2003/312)) |
 | [172.220.111.343.3](172.220.111.343.3%20Ordinanza%20del%20DFAE%20concernente%20l%27ordinanza%20sul%20personale%20federale%20%28O-OPers-DFAE%29.md) | Ordinanza del DFAE del 20 settembre 2002 concernente l'ordinanza sul personale federale (O-OPers-DFAE) | O-OPers-DFAE | 2002-10-01 | 2003-07-01 ([RU 2003 1019](https://fedlex.data.admin.ch/eli/oc/2003/179)) |
 | [172.220.111.4](172.220.111.4%20Ordinanza%20concernente%20la%20protezione%20dei%20dati%20personali%20nell%27Amministrazione%20federale.md) | Ordinanza del 3 luglio 2001 concernente la protezione dei dati personali nell'Amministrazione federale |  | 2002-01-01 | 2002-01-01 ([RU 2001 2251](https://fedlex.data.admin.ch/eli/oc/2001/320)) |
+| [172.220.111.5](172.220.111.5%20Ordinanza%20sulla%20gestione%20dei%20posti%20di%20lavoro%20e%20del%20personale%20nell%27ambito%20di%20programmi%20di%20sgravio%E2%80%A6.md) | Ordinanza del 10 giugno 2004 sulla gestione dei posti di lavoro e del personale nell'ambito di programmi di sgravio e di riorganizzazioni |  | 2004-07-01 | 2004-07-01 ([RU 2004 3193](https://fedlex.data.admin.ch/eli/oc/2004/408)) |
 | [172.220.111.6](172.220.111.6%20Ordinanza%20sui%20collaboratori%20nominati%20per%20la%20durata%E2%80%A6%20%28Ordinanza%20sulla%20durata%20della%20funzione%29.md) | Ordinanza del 17 ottobre 2001 sui collaboratori nominati per la durata della funzione (Ordinanza sulla durata della funzione) |  | 2002-01-01 | 2003-11-01 ([RU 2003 3669](https://fedlex.data.admin.ch/eli/oc/2003/518)) |
 | [172.220.111.7](172.220.111.7%20Ordinanza%20sul%20personale%20dei%20servizi%20di%20pulizia.md) | Ordinanza sul personale dei servizi di pulizia |  | 2002-01-01 | 2002-01-01 ([RU 2001 3256](https://fedlex.data.admin.ch/eli/oc/2001/486)) |
 | [172.220.111.71](172.220.111.71%20Ordinanza%20del%20DFF%20sulla%20valutazione%20del%20personale%20e%20sullo%E2%80%A6%20%28Ordinanza%20DFF%20sul%20personale%20di%20pulizia%29.md) | Ordinanza del DFF sulla valutazione del personale e sullo stipendio del personale dei servizi di pulizia (Ordinanza DFF sul personale di pulizia) |  | 2002-07-01 | 2002-07-01 ([RU 2002 1760](https://fedlex.data.admin.ch/eli/oc/2002/265)) |
