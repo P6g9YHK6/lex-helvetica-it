@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [130.200](130.200%20Legge%20sul%20domicilio%20degli%20Svizzeri.md) | Legge sul domicilio degli Svizzeri |  | 1985-01-01 | 1985-01-01 |
+| [130.500](130.500%20Ordinanza%20d%27esecuzione%20dell%27ordinanza%20del%20Consiglio%20Federale%20concernente%20l%27atto%20d%27origine.md) | Ordinanza d'esecuzione dell'ordinanza del Consiglio Federale del 22 dicembre 1980 concernente l'atto d'origine |  | 2003-09-02 | 2003-09-02 |
