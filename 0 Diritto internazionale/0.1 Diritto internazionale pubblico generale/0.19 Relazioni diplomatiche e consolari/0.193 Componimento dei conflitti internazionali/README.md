@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
 
 ## Atti
 
@@ -25,6 +25,7 @@
 | [0.193.413.67](0.193.413.67%20Trattato%20di%20conciliazione%20ed%20arbitrato%20con%20il%20Regno%20Unito%20di%20Gran%E2%80%A6%20%28con%20All.%20e%20Scambio%20di%20lett.%29.md) | Trattato di conciliazione ed arbitrato del 7 luglio 1965 tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna ed Irlanda del Nord (con All. e Scambio di lett.) |  | 1967-02-09 | 1967-02-09 ([RU 1966 1575](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
 | [0.193.413.671](0.193.413.671%20Scambio%20di%20lettere%20con%20il%20Regno%20Unito%20di%20Gran%20Bretagna%20ed%20Irlanda%20del%20Nord%20circa%20l%27applicazione%E2%80%A6%20%281970%29.md) | Scambio di lettere del 21/28 agosto 1970  tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna ed Irlanda del Nord circa l'applicazione, al Baliaggio di Guernesey e all'Isola di Man, del trattato di conciliazione, regolamento giudiziario ed arbitrato del 7 luglio 1965 |  | 1970-08-28 | 1970-08-28 ([RU 1970 1083](https://fedlex.data.admin.ch/eli/oc/1970/1087_1083_1083)) |
 | [0.193.413.72](0.193.413.72%20Trattato%20di%20conciliazione%20e%20di%20regolamento%20giudiziario%20con%20la%20Grecia%20%281925%29.md) | Trattato di conciliazione e di regolamento giudiziario del 21 settembre 1925 fra la Svizzera e la Grecia |  | 1929-02-28 | 1929-02-28 ([RU 45 58](https://fedlex.data.admin.ch/eli/oc/45/58_60_58)) |
+| [0.193.414.18](0.193.414.18%20Trattato%20d%27arbitrato%20e%20di%20conciliazione%20con%20la%20Repubblica%20d%27Ungheria%20%281992%29.md) | Trattato d'arbitrato e di conciliazione del 17 dicembre 1992 tra la Confederazione Svizzera e la Repubblica d'Ungheria |  | 1995-04-24 | 1995-04-24 ([RU 1994 1044](https://fedlex.data.admin.ch/eli/oc/1994/1044_1044_1044)) |
 | [0.193.414.49](0.193.414.49%20Trattato%20di%20conciliazione%20ed%20arbitrato%20con%20Israele%20%281965%29.md) | Trattato di conciliazione ed arbitrato del 2 agosto 1965 tra la Svizzera e Israele |  | 1966-12-14 | 1966-12-14 ([RU 1966 1575](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
 | [0.193.414.54](0.193.414.54%20Trattato%20di%20conciliazione%20e%20regolamento%20giudiziario%20con%20l%27Italia%20%281924%29.md) | Trattato di conciliazione e regolamento giudiziario del 20 settembre 1924 tra la Svizzera e l'Italia |  | 1925-01-29 | 1925-01-29 ([RU 41 181](https://fedlex.data.admin.ch/eli/oc/41/179_183_181)) |
 | [0.193.414.63](0.193.414.63%20Trattato%20con%20il%20Giappone%20per%20risolvere%20in%20via%20giudiziaria%20le%20controversie%20che%20sorgessero%E2%80%A6%20%281924%29.md) | Trattato del 26 dicembre 1924 fra la Svizzera e il Giappone per risolvere in via giudiziaria le controversie che sorgessero fra i due Paesi |  | 1925-12-19 | 1925-12-19 ([RU 42 24](https://fedlex.data.admin.ch/eli/oc/42/26_26_24)) |
