@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [833.140](833.140%20Decreto%20esecutivo%20relativo%20all%E2%80%99allestimento%20del%20catasto%20dei%20piccoli%20serbatoi%20e%20dei%20serbatoi%20di%20media%E2%80%A6.md) | Decreto esecutivo relativo all’allestimento del catasto dei piccoli serbatoi e dei serbatoi di media grandezza che servono al deposito di idrocarburi o altri liquidi nocivi alle acque ed alla loro revisione |  | 2002-03-15 | 2002-03-15 |
 | [833.150](833.150%20Regolamento%20sull%E2%80%99organizzazione%20dei%20preparativi%2C%20dell%E2%80%99allarme%20e%20dell%E2%80%99intervento%20in%20caso%20di%20incidente%E2%80%A6.md) | Regolamento sull’organizzazione dei preparativi, dell’allarme e dell’intervento in caso di incidente chimico e per il conteggio delle spese degli interventi dello Stato |  | 1995-06-09 | 1995-06-09 |
 | [833.200](833.200%20Decreto%20legislativo%20concernente%20le%20tasse%20in%20materia%20di%20protezione%20delle%20acque.md) | Decreto legislativo concernente le tasse in materia di protezione delle acque |  | 1998-01-01 | 1998-01-01 |
+| [833.210](833.210%20Decreto%20esecutivo%20concernente%20le%20tasse%20e%20il%20recupero%20spese%20in%20materia%20di%20protezione%20delle%20acque.md) | Decreto esecutivo concernente le tasse e il recupero spese in materia di protezione delle acque |  | 2002-06-14 | 2002-06-14 |
