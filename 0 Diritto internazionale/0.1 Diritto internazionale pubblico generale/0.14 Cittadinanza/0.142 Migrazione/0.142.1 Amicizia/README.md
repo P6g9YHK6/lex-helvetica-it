@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 96](https://img.shields.io/badge/Atti-96-A3261F)
+![Atti: 97](https://img.shields.io/badge/Atti-97-A3261F)
 
 ## Settori
 
@@ -102,6 +102,7 @@
 | [0.142.116.912](0.142.116.912%20Scambio%20di%20note%20con%20la%20Slovenia%20concernente%20la%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%20%281992%29.md) | Scambio di note del 3/5 agosto 1992 tra la Svizzera e la Slovenia concernente la soppressione reciproca dell'obbligo del visto |  | 1992-09-04 | 1992-09-04 ([RU 1992 2006](https://fedlex.data.admin.ch/eli/oc/1992/2006_2006_2006)) |
 | [0.142.117.147](0.142.117.147%20Accordo%20con%20la%20Svezia%20sull%27ammissione%20di%20stagisti%20%281948%29.md) | Accordo del 16 marzo 1948 tra la Svizzera e la Svezia sull'ammissione di stagisti |  | 1948-03-16 | 1948-03-16 ([RU 1985 1251](https://fedlex.data.admin.ch/eli/oc/1985/1251_1251_1251)) |
 | [0.142.117.271](0.142.117.271%20Scambio%20di%20note%20concernente%20il%20riconoscimento%20della%20Siria%20%281945%29.md) | Scambio di note del 3 dicembre 1945 concernente il riconoscimento della Siria |  | 1945-12-03 | 1945-12-03 ([RU 62 602](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
+| [0.142.117.437](0.142.117.437%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Ceca%20relativo%20allo%20scambio%20di%20tirocinanti%20%281997%29.md) | Accordo del 19 maggio 1997 tra il Consiglio federale svizzero e il Governo della Repubblica Ceca relativo allo scambio di tirocinanti |  | 1997-06-06 | 1997-06-06 ([RU 2000 2038](https://fedlex.data.admin.ch/eli/oc/2000/307)) |
 | [0.142.117.452](0.142.117.452%20Scambio%20di%20lettere%20con%20la%20Tailandia%20concernente%20la%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%E2%80%A6%20%281990%29.md) | Scambio di lettere del 30 luglio 1990 tra la Svizzera e la Tailandia concernente la soppressione reciproca dell'obbligo del visto per i titolari di passaporti diplomatici, di servizio o speciali |  | 1990-08-29 | 1990-08-29 ([RU 1991 1892](https://fedlex.data.admin.ch/eli/oc/1991/1892_1892_1892)) |
 | [0.142.117.631](0.142.117.631%20Trattato%20d%27amicizia%20con%20la%20Turchia%20%281925%29.md) | Trattato d'amicizia del 19 settembre 1925 tra la Svizzera e la Turchia |  | 1927-04-23 | 1927-04-23 ([RU 43 102](https://fedlex.data.admin.ch/eli/oc/43/98_106_102)) |
 | [0.142.117.632](0.142.117.632%20Convenzione%20di%20domicilio%20con%20la%20Turchia%20%28con%20protocollo%20di%20firma%29.md) | Convenzione di domicilio del 13 dicembre 1930 tra la Svizzera e la Turchia (con protocollo di firma) |  | 1932-04-16 | 1932-04-16 ([RU 48 236](https://fedlex.data.admin.ch/eli/oc/48/216_216_236)) |
