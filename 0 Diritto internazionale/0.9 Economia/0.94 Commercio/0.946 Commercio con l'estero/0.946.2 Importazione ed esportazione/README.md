@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 66](https://img.shields.io/badge/Atti-66-A3261F)
+![Atti: 67](https://img.shields.io/badge/Atti-67-A3261F)
 
 ## Atti
 
@@ -49,6 +49,7 @@
 | [0.946.294.491.1](0.946.294.491.1%20Scambio%20di%20lettere%20con%20lo%20Stato%20d%27Israele%20concernente%20i%20commerci%20fra%20i%20due%20Paesi%20%281957%29.md) | Scambio di lettere del 28 marzo 1957 tra la Confederazione Svizzera e lo Stato d'Israele concernente i commerci fra i due Paesi |  | 1956-10-15 | 1956-10-15 ([RU 1959 302](https://fedlex.data.admin.ch/eli/oc/1959/311_325_302)) |
 | [0.946.294.541.1](0.946.294.541.1%20Protocollo%20addizionale%20al%20Trattato%20di%20commercio%20conchiuso%20con%20l%27Italia%20il%2027%20gennaio%201923%20%281933%29.md) | Protocollo addizionale del 30 dicembre 1933 al Trattato di commercio conchiuso tra la Svizzera e l'Italia il 27 gennaio 1923 |  | 1934-01-26 | 1934-01-26 ([RU 50 691](https://fedlex.data.admin.ch/eli/oc/50/611_631_691)) |
 | [0.946.294.541.41](0.946.294.541.41%20Convenzione%20con%20l%27Italia%20relativa%20al%20moscato%20naturale%20d%27Asti%20%281969%29.md) | Convenzione del 17 luglio 1969 fra la Svizzera e l'Italia relativa al moscato naturale d'Asti |  | 1970-04-10 | 1970-04-10 ([RU 1970 470](https://fedlex.data.admin.ch/eli/oc/1970/470_470_470)) |
+| [0.946.294.541.42](0.946.294.541.42%20Convenzione%20con%20l%27Italia%20relativa%20ad%20alcuni%20vini%20della%20Valtellina%20%281969%29.md) | Convenzione del 17 luglio 1969 fra la Svizzera e l'Italia relativa ad alcuni vini della Valtellina |  | 1970-04-10 | 1970-04-10 ([RU 1970 472](https://fedlex.data.admin.ch/eli/oc/1970/472_472_472)) |
 | [0.946.294.542](0.946.294.542%20Accordo%20commerciale%20con%20l%27Italia%20%28con%20Protocollo%20di%20firma%29.md) | Accordo commerciale del 21 ottobre 1950 tra la Svizzera e l'Italia (con Protocollo di firma) |  | 1950-11-01 | 1950-11-01 ([RU 1950 1175](https://fedlex.data.admin.ch/eli/oc/1950/1169_1201_1175)) |
 | [0.946.294.542.1](0.946.294.542.1%20Scambio%20di%20lettere%20con%20l%27Italia%20concernente%20l%27aumento%20del%20contingente%20dei%20vini%20della%20Valtellina%20%281969%29.md) | Scambio di lettere del 18 luglio 1969 tra la Svizzera e l'Italia concernente l'aumento del contingente dei vini della Valtellina |  | 1968-11-01 | 1968-11-01 ([RU 1970 475](https://fedlex.data.admin.ch/eli/oc/1970/475_475_475)) |
 | [0.946.294.545](0.946.294.545%20Accordo%20con%20la%20Repubblica%20Italiana%20concernente%20il%20regolamento%20dei%20rapporti%20d%27assicurazione%E2%80%A6%20%281947%29.md) | Accordo del 9 luglio 1947 tra la Confederazione Svizzera e la Repubblica Italiana concernente il regolamento dei rapporti d'assicurazione e di riassicurazione tra i due Paesi |  | 1947-07-09 | 1947-07-09 ([RU 63 822](https://fedlex.data.admin.ch/eli/oc/63/816_822_822)) |
