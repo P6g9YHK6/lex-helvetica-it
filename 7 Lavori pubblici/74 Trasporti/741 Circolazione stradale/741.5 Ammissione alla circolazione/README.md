@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [741.51](741.51%20Ordinanza%20sull%27ammissione%20alla%20circolazione%20di%20persone%20e%20veicoli%20%28Ordinanza%20sull%27ammissione%20alla%E2%80%A6.md) | Ordinanza del 27 ottobre 1976 sull'ammissione alla circolazione di persone e veicoli (Ordinanza sull'ammissione alla circolazione, OAC) | OAC | 1977-01-01 | 2000-01-01 ([RU 1999 3509](https://fedlex.data.admin.ch/eli/oc/1999/495)) |
-| [741.511](741.511%20Ordinanza%20concernente%20l%27approvazione%20del%20tipo%20di%20veicoli%20stradali%20%28OATV%29.md) | Ordinanza del 19 giugno 1995 concernente l'approvazione del tipo di veicoli stradali (OATV) | OATV | 1995-10-01 | 2000-01-01 ([RU 2000 243](https://fedlex.data.admin.ch/eli/oc/2000/44)) |
+| [741.511](741.511%20Ordinanza%20concernente%20l%27approvazione%20del%20tipo%20di%20veicoli%20stradali%20%28OATV%29.md) | Ordinanza del 19 giugno 1995 concernente l'approvazione del tipo di veicoli stradali (OATV) | OATV | 1995-10-01 | 2000-10-01 ([RU 2000 2291](https://fedlex.data.admin.ch/eli/oc/2000/363)) |
