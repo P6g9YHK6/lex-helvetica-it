@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [916.0](916.0%20Disposizioni%20generali/) | Disposizioni generali | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="916.0%20Disposizioni%20generali/916.01%20Ordinanza%20concernente%20l%27importazione%20di%20prodotti%20agricoli%20%28Ordinanza%20sulle%20importazioni%20agricole%E2%80%A6.md">916.01</a> Ordinanza del 7 dicembre 1998 concernente l&#x27;importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)</details> |
 | [916.1](916.1%20Produzione%20vegetale/) | Produzione vegetale | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="916.1%20Produzione%20vegetale/916.11%20Coltura%20dei%20campi/">916.11</a> Coltura dei campi (1)</details> |
+| [916.4](916.4%20Lotta%20contro%20le%20epizoozie/) | Lotta contro le epizoozie | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="916.4%20Lotta%20contro%20le%20epizoozie/916.401%20Ordinanza%20sulle%20epizoozie%20%28OFE%29.md">916.401</a> Ordinanza del 27 giugno 1995 sulle epizoozie (OFE)</details> |
