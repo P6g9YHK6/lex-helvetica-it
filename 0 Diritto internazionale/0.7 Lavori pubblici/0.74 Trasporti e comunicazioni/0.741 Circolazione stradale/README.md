@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.741.11](0.741.11%20Convenzione%20internazionale%20per%20la%20circolazione%20degli%20autoveicoli%20%28con%20All.%29.md) | Convenzione internazionale del 24 aprile 1926 per la circolazione degli autoveicoli (con All.) |  | 1931-10-21 | 1931-10-21 ([RU 46 752](https://fedlex.data.admin.ch/eli/oc/46/720_741_752)) |
 | [0.741.21](0.741.21%20Convenzione%20su%20l%27unificazione%20della%20segnalazione%20stradale%20%28con%20All.%29.md) | Convenzione del 30 marzo 1931 su l'unificazione della segnalazione stradale (con All.) |  | 1935-04-19 | 1935-04-19 ([RU 50 1535](https://fedlex.data.admin.ch/eli/oc/50/1098_1130_1535)) |
+| [0.741.319.136](0.741.319.136%20Accordo%20con%20la%20Repubblica%20federale%20di%20Germania%20concernente%20la%20copertura%20dei%20danni%20in%20caso%E2%80%A6%20%281969%29.md) | Accordo del 30 maggio 1969 tra la Confederazione Svizzera e la Repubblica federale di Germania concernente la copertura dei danni in caso di infortunio della circolazione |  | 1971-07-22 | 1971-07-22 ([RU 1971 1142](https://fedlex.data.admin.ch/eli/oc/1971/1142_1142_1142)) |
 | [0.741.319.349](0.741.319.349%20Scambio%20di%20note%20concernente%20il%20risarcimento%20reciproco%20dei%20danni%20sub%C3%ACti%20da%20cittadini%E2%80%A6%20%28con%20memorandum%29.md) | Scambio di note del 16 ottobre 1958 concernente il risarcimento reciproco dei danni subìti da cittadini svizzeri o francesi in incidenti cagionati da autoveicoli (con memorandum) |  | 1958-07-01 | 1958-07-01 ([RU 1958 1091](https://fedlex.data.admin.ch/eli/oc/1958/1045_1087_1091)) |
 | [0.741.531.917.2](0.741.531.917.2%20Scambio%20di%20note%20con%20il%20Belgio%20sul%20reciproco%20riconoscimento%20delle%20licenze%20di%20condurre%20%281971%29.md) | Scambio di note del 1<sup>o</sup> luglio 1971 tra la Confederazione Svizzera e il Belgio sul reciproco riconoscimento delle licenze di condurre |  | 1971-07-01 | 1971-07-01 ([RU 1972 697](https://fedlex.data.admin.ch/eli/oc/1972/765_773_697)) |
 | [0.741.531.971.4](0.741.531.971.4%20Scambio%20di%20lettere%20con%20la%20Svezia%20concernente%20la%20rinuncia%20al%20permesso%20internazionale%20di%20condurre%E2%80%A6%20%281958%29.md) | Scambio di lettere del 30 aprile 1958 tra la Svizzera e la Svezia concernente la rinuncia al permesso internazionale di condurre e al certificato internazionale per automobili |  | 1958-06-01 | 1958-06-01 ([RU 1972 703](https://fedlex.data.admin.ch/eli/oc/1972/771_779_703)) |
