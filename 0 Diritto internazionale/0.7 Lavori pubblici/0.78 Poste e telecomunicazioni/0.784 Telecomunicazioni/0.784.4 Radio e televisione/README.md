@@ -2,7 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [0.784.409.514](0.784.409.514%20Scambio%20di%20note%20con%20il%20Liechtenstein%20nell%27ambito%E2%80%A6/) | Scambio di note con il Liechtenstein nell'ambito della radiotelevisione | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.784.409.514%20Scambio%20di%20note%20con%20il%20Liechtenstein%20nell%27ambito%E2%80%A6/0.784.409.514.1%20Scambio%20di%20note%20con%20il%20Governo%20del%20Principato%20del%20Liechtenstein%20relativo%20all%27applicazione%20delle%E2%80%A6%20%281999%29.md">0.784.409.514.1</a> Scambio di note del 15 marzo 1999 tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein relativo all&#x27;applicazione delle normative in materia di pubblicità e sponsorizzazione nel settore radiotelevisivo</details> |
 
 ## Atti
 
