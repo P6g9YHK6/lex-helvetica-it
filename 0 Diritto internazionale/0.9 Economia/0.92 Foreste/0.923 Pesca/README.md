@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.923.211](0.923.211%20Regolamento%20d%27applicazione%20dell%27Accordo%20con%20il%20Governo%20della%20Repubblica%20francese%20concernente%E2%80%A6%20%28con%20All.%29.md) | Regolamento d'applicazione del 7 dicembre 2000 dell'Accordo tra il Consiglio federale svizzero e il Governo della Repubblica francese concernente la pesca nel lago Lemano (con All.) |  | 2001-01-01 | 2001-01-01 ([RU 2003 477](https://fedlex.data.admin.ch/eli/oc/2003/107)) |
 | [0.923.22](0.923.22%20Accordo%20con%20il%20Governo%20della%20Repubblica%20francese%20concernente%20l%27esercizio%20della%20pesca%E2%80%A6%20%28con%20All.%29.md) | Accordo del 22 luglio 1991 fra il Consiglio federale svizzero e il Governo della Repubblica francese concernente l'esercizio della pesca e la protezione dell'ambiente acquatico nella parte del Doubs che forma confine fra i due Stati (con All.) |  | 1993-07-01 | 1993-07-01 ([RU 1993 2445](https://fedlex.data.admin.ch/eli/oc/1993/2445_2445_2445)) |
 | [0.923.220.1](0.923.220.1%20Scambio%20di%20note%20con%20la%20Francia%20in%20merito%20all%27interpretazione%20dell%27articolo%206%20dell%27Accordo%E2%80%A6%20%281995%29.md) | Scambio di note del 30 dicembre 1995 fra la Svizzera e la Francia in merito all'interpretazione dell'articolo 6 dell'Accordo del 29 luglio 1991 concernente l'esercizio della pesca e la protezione dell'ambiente acquatico nella parte del Doubs che forma confine fra i due Stati |  | 1996-01-01 | 1996-01-01 ([RU 1996 884](https://fedlex.data.admin.ch/eli/oc/1996/884_884_884)) |
 | [0.923.31](0.923.31%20Convenzione%20che%20stabilisce%20disposizioni%20uniformi%20per%20la%20pesca%20nel%20Lago%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Convenzione del 5 luglio 1893 che stabilisce disposizioni uniformi per la pesca nel Lago di Costanza (con Protocollo finale) |  | 1893-12-22 | 1967-10-01 ([RU 1967 1280](https://fedlex.data.admin.ch/eli/oc/1967/1246_1287_1280)) |
