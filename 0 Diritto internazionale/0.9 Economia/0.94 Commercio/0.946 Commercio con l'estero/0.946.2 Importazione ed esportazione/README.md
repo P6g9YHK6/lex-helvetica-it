@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
+![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
 
 ## Atti
 
@@ -20,6 +20,7 @@
 | [0.946.293.211](0.946.293.211%20Accordo%20commerciale%20provvisorio%20con%20l%27Egitto%20%281930%29.md) | Accordo commerciale provvisorio del 19 aprile 1930 tra la Svizzera e l'Egitto |  | 1930-04-19 | 1930-04-19 ([RU 46 327](https://fedlex.data.admin.ch/eli/oc/46/317_321_327)) |
 | [0.946.293.212](0.946.293.212%20Accordo%20concernente%20i%20pagamenti%20con%20l%27Egitto%20%28con%20All.%29.md) | Accordo del 6 aprile 1950 concernente i pagamenti tra la Svizzera e l'Egitto (con All.) |  | 1950-04-01 | 1954-06-02 ([RU 1954 577](https://fedlex.data.admin.ch/eli/oc/1954/671_685_577)) |
 | [0.946.293.212.1](0.946.293.212.1%20Protocollo%20dell%27Accordo%20concernente%20i%20pagamenti%20con%20l%27Egitto%20%281951%29.md) | Protocollo del 26 dicembre 1951 dell'Accordo del 6 aprile 1950 concernente i pagamenti tra la Svizzera e l'Egitto |  | 1952-01-01 | 1952-01-01 ([RU 1951 1406](https://fedlex.data.admin.ch/eli/oc/1951/1364_1373_1406)) |
+| [0.946.293.212.2](0.946.293.212.2%20Protocollo%20addizionale%20all%27Accordo%20concernente%20i%20pagamenti%20e%20al%E2%80%A6%20%28con%20Processo%20verbale%20di%20firma%29.md) | Protocollo addizionale del 19 agosto/8 settembre 1954 all'Accordo del 6 aprile 1950 concernente i pagamenti e al Protocollo del 26 dicembre 1951 tra il Governo svizzero e il Governo egiziano (con Processo verbale di firma) |  | 1954-09-08 | 1954-09-08 ([RU 1954 905](https://fedlex.data.admin.ch/eli/oc/1954/985_1009_905)) |
 | [0.946.293.231](0.946.293.231%20Accordo%20commerciale%20con%20la%20Repubblica%20del%20Salvador%20%281954%29.md) | Accordo commerciale dell'11 febbraio 1954 tra la Confederazione Svizzera e la Repubblica del Salvador |  | 1954-07-15 | 1954-07-15 ([RU 1954 579](https://fedlex.data.admin.ch/eli/oc/1954/673_687_579)) |
 | [0.946.293.491](0.946.293.491%20Convenzione%20commerciale%20franco-svizzera%20%28con%20dichiarazione%29.md) | Convenzione commerciale franco-svizzera del 31 marzo 1937 (con dichiarazione) |  | 1937-04-15 | 1937-04-15 ([RU 14 451](https://fedlex.data.admin.ch/eli/oc/14/421_464_451)) |
 | [0.946.293.721.1](0.946.293.721.1%20Scambio%20di%20note%20con%20la%20Grecia%20concernente%20la%20Convenzione%20provvisoria%20di%20commercio%20%281947%29.md) | Scambio di note del 1<sup>o</sup> aprile 1947 tra la Svizzera e la Grecia concernente la Convenzione provvisoria di commercio del 29 novembre 1926 |  | 1947-04-01 | 1947-04-01 ([RU 63 374](https://fedlex.data.admin.ch/eli/oc/63/367_371_374)) |
