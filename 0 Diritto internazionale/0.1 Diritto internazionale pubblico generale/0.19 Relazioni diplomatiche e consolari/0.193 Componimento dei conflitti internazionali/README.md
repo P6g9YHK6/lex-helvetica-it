@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Atti
 
@@ -19,6 +19,7 @@
 | [0.193.413.36](0.193.413.36%20Trattato%20d%27arbitrato%20e%20di%20conciliazione%20con%20gli%20Stati%20Uniti%20d%27America%20%281931%29.md) | Trattato d'arbitrato e di conciliazione del 16 febbraio 1931 tra la Svizzera e gli Stati Uniti d'America |  | 1932-05-23 | 1932-05-23 ([RU 48 316](https://fedlex.data.admin.ch/eli/oc/48/290_298_316)) |
 | [0.193.413.45](0.193.413.45%20Trattato%20di%20conciliazione%20e%20di%20regolamento%20giudiziario%20con%20la%20Finlandia%20%281927%29.md) | Trattato di conciliazione e di regolamento giudiziario del 16 novembre 1927 tra la Svizzera e la Finlandia |  | 1928-06-11 | 1928-06-11 ([RU 44 412](https://fedlex.data.admin.ch/eli/oc/44/398_418_412)) |
 | [0.193.413.49](0.193.413.49%20Trattato%20di%20conciliazione%20e%20di%20arbitrato%20obbligatori%20con%20la%20Francia%20%281925%29.md) | Trattato di conciliazione e di arbitrato obbligatori del 6 aprile 1925 fra la Svizzera e la Francia |  | 1934-03-23 | 1934-03-23 ([RU 50 314](https://fedlex.data.admin.ch/eli/oc/50/266_275_314)) |
+| [0.193.413.67](0.193.413.67%20Trattato%20di%20conciliazione%20ed%20arbitrato%20con%20il%20Regno%20Unito%20di%20Gran%E2%80%A6%20%28con%20All.%20e%20Scambio%20di%20lett.%29.md) | Trattato di conciliazione ed arbitrato del 7 luglio 1965 tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna ed Irlanda del Nord (con All. e Scambio di lett.) |  | 1967-02-09 | 1967-02-09 ([RU 1966 1575](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
 | [0.193.413.72](0.193.413.72%20Trattato%20di%20conciliazione%20e%20di%20regolamento%20giudiziario%20con%20la%20Grecia%20%281925%29.md) | Trattato di conciliazione e di regolamento giudiziario del 21 settembre 1925 fra la Svizzera e la Grecia |  | 1929-02-28 | 1929-02-28 ([RU 45 58](https://fedlex.data.admin.ch/eli/oc/45/58_60_58)) |
 | [0.193.414.49](0.193.414.49%20Trattato%20di%20conciliazione%20ed%20arbitrato%20con%20Israele%20%281965%29.md) | Trattato di conciliazione ed arbitrato del 2 agosto 1965 tra la Svizzera e Israele |  | 1966-12-14 | 1966-12-14 ([RU 1966 1575](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
 | [0.193.414.54](0.193.414.54%20Trattato%20di%20conciliazione%20e%20regolamento%20giudiziario%20con%20l%27Italia%20%281924%29.md) | Trattato di conciliazione e regolamento giudiziario del 20 settembre 1924 tra la Svizzera e l'Italia |  | 1925-01-29 | 1925-01-29 ([RU 41 181](https://fedlex.data.admin.ch/eli/oc/41/179_183_181)) |
