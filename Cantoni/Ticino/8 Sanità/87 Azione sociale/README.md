@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
+| [870](870%20Prestazioni%20sociali/) | Prestazioni sociali | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="870%20Prestazioni%20sociali/870.110%20Regolamento%20sull%E2%80%99armonizzazione%20e%20il%20coordinamento%20delle%20prestazioni%20sociali%20%28RLAPS%29.md">870.110</a> Regolamento sull’armonizzazione e il coordinamento delle prestazioni sociali</details> |
 | [872](872%20Cure%20a%20domicilio/) | Cure a domicilio | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="872%20Cure%20a%20domicilio/872.110%20Regolamento%20d%E2%80%99applicazione%20della%20legge%20sull%E2%80%99assistenza%20e%20cura%20a%20domicilio.md">872.110</a> Regolamento d’applicazione della legge sull’assistenza e cura a domicilio</details> |
 | [873](873%20Case%20per%20anziani/) | Case per anziani | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="873%20Case%20per%20anziani/873.116%20Direttiva%20concernente%20i%20requisiti%20essenziali%20di%20qualit%C3%A0%20per%20gli%20istituti%E2%80%A6%20%28Direttiva%20sulla%20qualit%C3%A0%29.md">873.116</a> Direttiva concernente i requisiti essenziali di qualità per gli istituti di cura per anziani</details> |
 | [875](875%20Integrazione%20degli%20invalidi/) | Integrazione degli invalidi | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="875%20Integrazione%20degli%20invalidi/875.110%20Regolamento%20della%20legge%20sull%E2%80%99integrazione%20sociale%20e%20professionale%20degli%20invalidi.md">875.110</a> Regolamento della legge sull’integrazione sociale e professionale degli invalidi</details> |
