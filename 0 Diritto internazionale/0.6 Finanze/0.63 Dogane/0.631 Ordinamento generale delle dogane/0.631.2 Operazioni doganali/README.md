@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -16,3 +16,4 @@
 | [0.631.256.934.95](0.631.256.934.95%20Compromesso%20d%27arbitrato%20con%20la%20Francia%2C%20per%20regolare%20la%20questione%20delle%20zone%20franche%20dell%27Alta%E2%80%A6%20%281924%29.md) | Compromesso d'arbitrato fra la Svizzera e la Francia, del 30 ottobre 1924, per regolare la questione delle zone franche dell'Alta Savoia e del Paese di Gex |  | 1928-03-21 | 1928-03-21 ([RU 44 33](https://fedlex.data.admin.ch/eli/oc/44/33_37_33)) |
 | [0.631.256.934.951](0.631.256.934.951%20Sentenza%20della%20Corte%20Permanente%20di%20Giustizia%20Internazionale%20%281932%29.md) | Sentenza della Corte Permanente di Giustizia Internazionale del 7 giugno 1932 |  | 1932-06-07 | 1932-06-07 ([RU 11 122](https://fedlex.data.admin.ch/eli/oc/11/130_119_122)) |
 | [0.631.256.934.952](0.631.256.934.952%20Lodo%20concernente%20l%27importazione%20in%20Svizzera%20dei%20prodotti%20delle%20zone%20franche%20dell%27Alta%20Savoia%E2%80%A6%20%281933%29.md) | Lodo del 1<sup>o</sup> dicembre 1933 concernente l'importazione in Svizzera dei prodotti delle zone franche dell'Alta Savoia e del Paese di Gex |  | 1933-12-01 | 1933-12-01 ([RU 49 1028](https://fedlex.data.admin.ch/eli/oc/49/1003_1028_)) |
+| [0.631.256.934.99](0.631.256.934.99%20Convenzione%20con%20la%20Francia%20sui%20rapporti%20di%20vicinato%20e%20la%20vigilanza%20delle%20foreste%20limitrofe%20%28con%E2%80%A6%20%281938%29.md) | Convenzione del 31 gennaio 1938 tra la Svizzera e la Francia sui rapporti di vicinato e la vigilanza delle foreste limitrofe (con Protocollo di firma e Scambio di note) |  | 1938-06-01 | 1938-06-01 ([RU 54 204](https://fedlex.data.admin.ch/eli/oc/54/207_207_204)) |
