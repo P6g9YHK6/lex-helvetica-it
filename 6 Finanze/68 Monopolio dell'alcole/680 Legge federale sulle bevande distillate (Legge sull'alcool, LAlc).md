@@ -3,8 +3,8 @@ sr: "680"
 title: "Legge federale del 21 giugno 1932 sulle bevande distillate (Legge sull'alcool, LAlc)"
 short: "LAlc"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20040201/it"
-version_date: "2004-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20050301/it"
+version_date: "2005-03-01"
 type: "Legge federale"
 adopted: "1932-06-21"
 in_force_since: "1933-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sull’alcool)
 
-del 21 giugno 1932 (Stato 27  gennaio 2004)
+del 21 giugno 1932 (Stato 15  febbraio 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -70,7 +70,7 @@ II. Definizione [^art_2-1] È bevanda distillata nel senso della presente legge 
 
 ##### Art. 4 <a id="art-4"></a>
 
-<sup>1</sup> Per la fabbricazione e per la rettificazione delle bevande distillate, la Confederazione accorda concessioni che prevedono il diritto di presa in consegna da parte della Regìa federale degli alcool nonché, per la fabbricazione delle specialità e per la distillazione per conto di terzi, concessioni che non prevedono questo diritto.[^art_4-1]
+<sup>1</sup> Per la fabbricazione e per la rettificazione delle bevande distillate, la Confederazione accorda concessioni che prevedono il diritto di presa in consegna da parte della Regìa federale degli alcool (Regìa) nonché, per la fabbricazione delle specialità e per la distillazione per conto di terzi, concessioni che non prevedono questo diritto.[^art_4-1]
 
 <sup>2</sup> Le concessioni che prevedono un diritto di presa in consegna sono accordate:[^art_4-2]
 
@@ -104,17 +104,17 @@ II. Definizione [^art_2-1] È bevanda distillata nel senso della presente legge 
 
 <sup>4</sup> La concessione non può durare più di dieci anni. Essa non può essere accordata che se tanto la persona del concessionario quanto la costruzione e gl’impianti tecnici assicurano un esercizio razionale dell’azienda. Il Consiglio federale emana le norme a ciò occorrenti. Può, fra altro, dichiarare incompatibile l’esercizio d’una distilleria e l’esercizio simultaneo di un’altra professione che ostacolasse la vigilanza della distilleria o del commercio delle bevande distillate.
 
-<sup>5</sup> Il trasferimento di una concessione a un’altra persona o a un’altra distilleria è subordinato all’autorizzazione della Regìa. Quest’autorizzazione dev’essere data se la distilleria è trasferita in via ereditaria e l’erede adempie le condizioni prescritte.
+<sup>5</sup> Il trasferimento di una concessione a un’altra persona o a un’altra distilleria è subordinato all’autorizzazione della Regìa federale degli alcool. Quest’autorizzazione dev’essere data se la distilleria è trasferita in via ereditaria e l’erede adempie le condizioni prescritte.
 
 ##### b. Modo di procedere
 
 ###### Art. 6 <a id="art-6"></a>
 
-<sup>1</sup> Le concessioni sono accordate o rinnovate dalla Regìa, a domanda e senza spese.
+<sup>1</sup> Le concessioni sono accordate o rinnovate dalla Regìa federale degli alcool, a domanda e senza spese.
 
 <sup>2</sup> Tanto del rilascio quanto del rinnovo è steso atto.
 
-<sup>3</sup> In caso d’inosservanza delle condizioni della concessione o di cessazione di uno dei motivi che ne hanno determinato il rilascio o il rinnovo, la Regìa può, dopo aver sentito l’interessato, ritirare la concessione prima della sua scadenza.
+<sup>3</sup> In caso d’inosservanza delle condizioni della concessione o di cessazione di uno dei motivi che ne hanno determinato il rilascio o il rinnovo, la Regìa federale degli alcool può, dopo aver sentito l’interessato, ritirare la concessione prima della sua scadenza.
 
 <sup>4</sup> …[^art_6-1]
 
@@ -124,13 +124,13 @@ II. Definizione [^art_2-1] È bevanda distillata nel senso della presente legge 
 
 ##### Art. 7 <a id="art-7"></a>
 
-<sup>1</sup> Le distillerie date in concessione sono poste sotto il controllo della Regìa. Questa può delegare l’esercizio immediato del controllo agli uffici locali di vigilanza e valersi della collaborazione delle autorità cantonali e comunali.
+<sup>1</sup> Le distillerie date in concessione sono poste sotto il controllo della Regìa federale degli alcool. Questa può delegare l’esercizio immediato del controllo agli uffici locali di vigilanza e valersi della collaborazione delle autorità cantonali e comunali.
 
 <sup>2</sup> Il concessionario deve tenere un controllo indicante la provenienza delle materie prime, le sorta e quantità di bevande distillate ottenute e l’uso di esse. È inoltre obbligato a consentire in ogni tempo il libero accesso nei locali d’esercizio agli agenti incaricati dell’applicazione della presente legge, e ad autorizzarli ad esaminare la sua contabilità e a fornir loro ogni schiarimento necessario.
 
-<sup>3</sup> Per l’acquisto, l’impianto, il trasporto da un luogo all’altro, la sostituzione o la trasformazione d’apparecchi ed accessori della distillazione occorre l’autorizzazione della Regìa.[^art_7-1]
+<sup>3</sup> Per l’acquisto, l’impianto, il trasporto da un luogo all’altro, la sostituzione o la trasformazione d’apparecchi ed accessori della distillazione occorre l’autorizzazione della Regìa federale degli alcool.[^art_7-1]
 
-<sup>4</sup> Il Consiglio federale è autorizzato a sottoporre al controllo della Regìa anche gli impianti che possono servire alla produzione di bevande distillate e non sono oggetto di una concessione. Il capoverso 3 può essere dichiarato applicabile a questi impianti.[^art_7-2]
+<sup>4</sup> Il Consiglio federale è autorizzato a sottoporre al controllo della Regìa federale degli alcool anche gli impianti che possono servire alla produzione di bevande distillate e non sono oggetto di una concessione. Il capoverso 3 può essere dichiarato applicabile a questi impianti.[^art_7-2]
 
 [^art_7-1]: Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950 (RU 1950 I 72 80). 
 [^art_7-2]: Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950 (RU 1950 I 72 80). 
@@ -177,7 +177,7 @@ II. Definizione [^art_2-1] È bevanda distillata nel senso della presente legge 
 
 ###### Art. 11 <a id="art-11"></a>
 
-<sup>1</sup> I prezzi delle bevande distillate assunte dalla Regìa sono fissati dal Consiglio federale.
+<sup>1</sup> I prezzi delle bevande distillate assunte dalla Regìa federale degli alcool sono fissati dal Consiglio federale.
 
 <sup>2</sup> I prezzi delle bevande distillate che la Regìa federale degli alcool prende in consegna per coprire il suo fabbisogno sono fissati tenendo conto dell’utilizzazione delle eccedenze e dei cascami delle materie prime come pure del prezzo di costo di una produzione razionale. L’acquavite fabbricata mediante alambicco può avere un prezzo diverso da quella ottenuta nelle distillerie a colonna.[^art_11-1]
 
@@ -233,7 +233,7 @@ II. Definizione [^art_2-1] È bevanda distillata nel senso della presente legge 
 
 <sup>1</sup> La produzione non industriale di acquavite di frutta e cascami di frutta, di sidro, succo fermentato, di uva, di vino, di vinacce d’uva, di feccia di vino, di radici di genziana, di bacche o di altre materie analoghe indigene, provenienti esclusivamente dalla raccolta indigena del produttore o raccolte, a sua cura, allo stato selvatico nel Paese, è autorizzata soltanto nelle distillerie domestiche concessionate.[^art_14-1]
 
-<sup>2</sup> L’esercente d’una distilleria domestica, il cui raccolto sia stato decimato dalla grandine o da altre intemperie, può ottenere dalla Regìa, per la durata di un anno, la concessione di distillare prodotti propri e materie prime fornite da terzi, senza perdere con ciò il diritto al fabbisogno esente da imposta, previsto nell’articolo 16.
+<sup>2</sup> L’esercente d’una distilleria domestica, il cui raccolto sia stato decimato dalla grandine o da altre intemperie, può ottenere dalla Regìa federale degli alcool, per la durata di un anno, la concessione di distillare prodotti propri e materie prime fornite da terzi, senza perdere con ciò il diritto al fabbisogno esente da imposta, previsto nell’articolo 16.
 
 <sup>5</sup> Gli apparecchi e gli accessori suddetti non possono, di regola, essere trasferiti a terzi se non unitamente all’azienda agricola alla quale appartengono (dominio della distilleria). Se questo dominio viene ad essere frazionato, la distilleria non può più essere esercitata che sulla parcella sulla quale si trovava prima del frazionamento.
 
@@ -248,13 +248,14 @@ II. Definizione [^art_2-1] È bevanda distillata nel senso della presente legge 
 
 ##### Art. 15 <a id="art-15"></a>
 
-<sup>1</sup> La distilleria domestica è posta sotto la vigilanza della Regìa. Questa può delegare l’esercizio immediato della vigilanza
+<sup>1</sup> La distilleria domestica è posta sotto la vigilanza della Regìa federale degli alcool. Questa può delegare l’esercizio immediato della vigilanza
 
 <sup>2</sup> Il distillatore non può fare alcuna trasformazione senza aver fornito all’ufficio locale di vigilanza tutte le indicazioni prescritte.
 
-<sup>3</sup> e <sup>4</sup> ...[^art_15-1]
+<sup>3</sup> e [^art_15-1] ...[^art_15-2]
 
-[^art_15-1]: Abrogati dall’art. 12 cpv. 3 della LF del 23 giu. 1944 su la concessione delle distillerie domestiche (RS 680.1) 
+[^art_15-1]: ...76
+[^art_15-2]: Abrogati dall’art. 12 cpv. 3 della LF del 23 giu. 1944 su la concessione delle distillerie domestiche (RS 680.1) 
 
 #### 3. Utilizzazione dell’acquavite
 
@@ -292,13 +293,13 @@ Per il fabbisogno della propria economia domestica e della propria azienda agric
 
 <sup>2</sup> I produttori che fanno distillare materie indigene provenienti esclusivamente dai loro poderi o raccolte, a loro cura, allo stato selvatico, sono riconosciuti committenti-esercenti di distillerie domestiche, se soddisfano alle condizioni fissate dal Consiglio federale conformemente all’articolo 3 capoverso 5 per la produzione non industriale di bevande distillate. Il Consiglio federale può tuttavia sottoporre il riconoscimento dei committenti-esercenti di distillerie domestiche a limitazioni, in quanto queste siano necessarie per evitare abusi.
 
-<sup>3</sup> Quando circostanze speciali impediscono l’utilizzazione di una distilleria che lavora per conto di terzi, la Regìa può autorizzare il proprietario di una distilleria domestica a eseguire la distillazione per conto di un committente-esercente di distilleria domestica o a dargli in locazione il suo impianto.
+<sup>3</sup> Quando circostanze speciali impediscono l’utilizzazione di una distilleria che lavora per conto di terzi, la Regìa federale degli alcool può autorizzare il proprietario di una distilleria domestica a eseguire la distillazione per conto di un committente-esercente di distilleria domestica o a dargli in locazione il suo impianto.
 
 <sup>4</sup> Le prescrizioni concernenti la sorveglianza degli esercenti di distillerie domestiche, l’utilizzazione e l’imposizione dell’acquavite sono applicabili anche ai committenti-esercenti di distillerie domestiche.
 
 <sup>5</sup> I committenti che non adempiono le condizioni del capoverso 2 sono sottoposti alle prescrizioni concernenti i distillatori professionali per l’autorizzazione di distillare, il controllo, l’utilizzazione e l’imposizione dell’acquavite prodotta. Il controllo può essere semplificato per i committenti che producono acquavite in piccole quantità.
 
-<sup>6</sup> Se un committente è stato punito per contravvenzione grave alla legge sull’alcool o per recidiva nella contravvenzione, oppure è dedito al bere, la Regìa può vietargli di dare ordini di distillare conformemente al capoverso 5. Il Consiglio federale può inoltre dichiarare il diritto di far distillare incompatibile con l’esercizio di determinate professioni, se esso ha per effetto d’intralciare il controllo delle materie prime, della produzione e della utilizzazione dell’acquavite.
+<sup>6</sup> Se un committente è stato punito per contravvenzione grave alla legge sull’alcool o per recidiva nella contravvenzione, oppure è dedito al bere, la Regìa federale degli alcool può vietargli di dare ordini di distillare conformemente al capoverso 5. Il Consiglio federale può inoltre dichiarare il diritto di far distillare incompatibile con l’esercizio di determinate professioni, se esso ha per effetto d’intralciare il controllo delle materie prime, della produzione e della utilizzazione dell’acquavite.
 
 [^art_19-1]: Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950 (RU 1950 I 72 80). 
 
@@ -351,11 +352,11 @@ Per il fabbisogno della propria economia domestica e della propria azienda agric
 
 <sup>3</sup> Gli agenti incaricati della tassazione hanno il diritto di farsi mostrare gli apparecchi e le provviste. L’esercente è obbligato a dar loro gli schiarimenti necessari. Essi possono esaminare la contabilità delle distillerie date in concessione.
 
-<sup>4</sup> La Regìa fissa la data alla quale l’imposta è esigibile.
+<sup>4</sup> La Regìa federale degli alcool fissa la data alla quale l’imposta è esigibile.
 
 ##### Va. Imposizione di prodotti alcoolici destinati all’uso come bevande o generi voluttuari.
 
-###### Art. 23<sup>bis</sup>[^art_23-1] <a id="art-23bis"></a>
+###### Art. 23<sup>bis</sup> [^art_23-1] <a id="art-23bis"></a>
 
 <sup>1</sup> All’imposta sulle acquaviti sono assoggettati:
 
@@ -373,7 +374,7 @@ Per il fabbisogno della propria economia domestica e della propria azienda agric
 
 <sup>3</sup> Il Consiglio federale regola l’assoggettamento all’imposta come pure il rimborso o il computo dell’onere fiscale che conformemente alla presente legge è stato percepito sulle materie prime impiegate.
 
-[^art_23-1]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 (RU 1997 379, 1999 1730; FF 1996 I 329). 
+[^art_23-1]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 (RU 1997 379, 
 [^art_23-2]: Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° feb. 2004 (RU 2004 455 456; FF 2003 1950). 
 
 ### VI. ...
@@ -408,41 +409,45 @@ La Regìa federale degli alcool può ordinare che gli apparecchi per distillare 
 
 ### II. Importazione da parte di privati
 
-#### Art. 28[^art_28-1] <a id="art-28"></a>
+#### 1. Oggetto
+
+##### a. Bevande distillate destinate all’uso come bevande o generi voluttuari.
+
+###### Art. 28[^art_28-1] <a id="art-28"></a>
 
 Le bevande distillate destinate all’uso come bevande o generi voluttuari possono essere importate dietro pagamento di una tassa di monopolio che è pari all’imposta sulle acquaviti di specialità.
 
 [^art_28-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 (RU 1997 379 1999 1730; FF 1996 I 329). 
 
-#### b. Prodotti alcoolici
+##### b. Prodotti alcoolici
 
-##### Art. 29[^art_29-1] <a id="art-29"></a>
+###### Art. 29[^art_29-1] <a id="art-29"></a>
 
 I generi alimentari contenenti alcool sono imposti all’aliquota del prodotto alcoolico in essi contenuti. Per il rimanente, le tasse di monopolio gravanti l’importazione di prodotti alcoolici destinati all’uso come bevande e generi voluttuari sono disciplinate dall’articolo 23<sup>bis</sup>.
 
 [^art_29-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 (RU 1997 379 1999 1730; FF 1996 I 329). 
 
-#### c. ...
+##### c. ...
 
-##### Art. 30[^art_30-1] <a id="art-30"></a>
+###### Art. 30[^art_30-1] <a id="art-30"></a>
 
 [^art_30-1]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
 
-#### d. Prodotti alcoolici impropri al consumo come bevande o generi voluttuari
+##### d. Prodotti alcoolici impropri al consumo come bevande o generi voluttuari
 
-##### Art. 31[^art_31-1] <a id="art-31"></a>
+###### Art. 31[^art_31-1] <a id="art-31"></a>
 
 Gli alcool come pure i prodotti alcoolici impropri al consumo come bevande o generi voluttuari sono esenti da tasse di monopolio. Ad essi sono applicabili, per analogia, i disposti concernenti la licenza e le prescrizioni di controllo degli articoli 37 e 38.
 
 [^art_31-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
 
-##### Art. 32–33[^art_32-1] <a id="art-32"></a>
+###### Art. 32–33[^art_32-1] <a id="art-32"></a>
 
 [^art_32-1]: Abrogati dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
 
 #### 2.[^2_riscossione_delle_tasse-1] Riscossione delle tasse
 
-[^2_riscossione_delle_tasse-1]: Originario n. 4.
+[^2_riscossione_delle_tasse-1]: Originario n. 4. 
 
 ##### Art. 34 <a id="art-34"></a>
 
@@ -461,7 +466,7 @@ Gli alcool come pure i prodotti alcoolici impropri al consumo come bevande o gen
 
 <sup>1</sup> Per l’importazione delle bevande distillate, dei prodotti contenenti alcool o fabbricati con alcool nonché delle materie prime distillabili, si devono pagare, oltre le tasse previste dalla presente legge, i dazi d’entrata previsti dalla legislazione doganale.
 
-<sup>2</sup> Per le bevande distillate che importa essa medesima, la Regìa paga i dazi ordinari all’Amministrazione delle dogane. Il Consiglio federale può sostituirli con una aliquota complessiva per quintale metrico, peso lordo, da fissare ogni cinque anni.[^art_35-1]
+<sup>2</sup> Per le bevande distillate che importa essa medesima, la Regìa federale degli alcool paga i dazi ordinari all’Amministrazione delle dogane. Il Consiglio federale può sostituirli con una aliquota complessiva per quintale metrico, peso lordo, da fissare ogni cinque anni.[^art_35-1]
 
 [^art_35-1]: Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950 (RU 1950 I 72 80). 
 
@@ -473,7 +478,7 @@ Gli alcool come pure i prodotti alcoolici impropri al consumo come bevande o gen
 
 <sup>2</sup> L’aliquota del rimborso è calcolata sulla base delle tasse fiscali previste nella presente legge e gravanti i prodotti esportati. Se non è possibile determinare l’importo esatto di queste tasse, il rimborso si farà secondo l’aliquota più bassa.
 
-<sup>3</sup> Il rimborso è eseguito alla fine dell’esercizio annuo. Nel corso di esso, la Regìa può versare acconti.
+<sup>3</sup> Il rimborso è eseguito alla fine dell’esercizio annuo. Nel corso di esso, la Regìa federale degli alcool può versare acconti.
 
 <sup>4</sup> Nessun rimborso sarà eseguito sulle esportazioni di quantità inferiori a cinque chilogrammi lordi.
 
@@ -481,7 +486,7 @@ Gli alcool come pure i prodotti alcoolici impropri al consumo come bevande o gen
 
 [^art_36-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 (RU 1997 379 1999 1730; FF 1996 I 329). 
 
-## Capo quarto: Vendita da parte della Regìa
+## Capo quarto: Vendita da parte della Regìa federale degli alcool 
 
 ### 1. Condizioni
 
@@ -558,16 +563,16 @@ Gli alcool come pure i prodotti alcoolici impropri al consumo come bevande o gen
 
 <sup>3bis</sup> Il rilascio della licenza può essere inoltre subordinato alla condizione che il richiedente fornisca le garanzie finanziarie necessarie.[^art_40-5]
 
-<sup>4</sup> La Regìa federale degli alcool può rifiutare la licenza per il commercio all’ingrosso se, nei cinque anni precedenti, il richiedente o la persona designata responsabile è stato punito per infrazione grave o ripetuta alla legislazione sull’alcool, l’assenzio o le derrate alimentari oppure alle prescrizioni cantonali sul commercio al minuto di bevande alcooliche o a prescrizioni estere analoghe.[^art_40-6]
+<sup>4</sup> La Regìa federale degli alcool può rifiutare la licenza per il commercio all’ingrosso se, nei cinque anni precedenti, il richiedente o la persona designata responsabile è stato punito per infrazione grave o ripetuta alla legislazione federale sull’alcool o sulle derrate alimentari oppure alle prescrizioni cantonali sul commercio al minuto di bevande alcooliche o a prescrizioni estere analoghe.[^art_40-6]
 
-<sup>5</sup> La Regìa revoca la licenza per il commercio all’ingrosso se una delle condizioni di rilascio non è più adempita. Essa può revocarla se interviene un motivo di rifiuto.
+<sup>5</sup> La Regìa federale degli alcool revoca la licenza per il commercio all’ingrosso se una delle condizioni di rilascio non è più adempita. Essa può revocarla se interviene un motivo di rifiuto.
 
 [^art_40-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694 700; FF 1979 I 53). 
 [^art_40-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
 [^art_40-3]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
 [^art_40-4]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
 [^art_40-5]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
-[^art_40-6]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
+[^art_40-6]: Nuovo testo giusta il n. I della LF del 18 giu. 2004, in vigore dal 1° mar. 2005 (RU 2005 945 946; FF 2004 1257 1267). 
 
 #### 2. Tassa
 
@@ -637,7 +642,7 @@ Gli alcool come pure i prodotti alcoolici impropri al consumo come bevande o gen
 
 <sup>3</sup> Il permesso federale di commercio al minuto è rilasciato per un anno civile, previo pagamento di una tassa di 2000 franchi. In caso di notevole modificazione delle circostanze, il Consiglio federale può corrispondentemente aumentare o ridurre la tassa.
 
-<sup>4</sup> La Regìa revoca il permesso se il titolare non possiede più la patente cantonale per il commercio al minuto. Essa può inoltre rifiutarlo o revocarlo per i motivi indicati nell’articolo 40 capoverso 4.
+<sup>4</sup> La Regìa federale degli alcool revoca il permesso se il titolare non possiede più la patente cantonale per il commercio al minuto. Essa può inoltre rifiutarlo o revocarlo per i motivi indicati nell’articolo 40 capoverso 4.
 
 <sup>5</sup> Il permesso federale di commercio al minuto non è necessario se, in ogni Cantone in cui le bevande distillate vengono fornite, è stata ottenuta la patente cantonale.
 
@@ -678,11 +683,11 @@ Chiunque esercita il commercio di bevande distillate deve accordare agli agenti 
 
 #### Art. 43[^art_43-1] <a id="art-43"></a>
 
-La Regìa promuove il coordinamento fra i Cantoni nel disciplinamento del commercio al minuto.
+La Regìa federale degli alcool promuove il coordinamento fra i Cantoni nel disciplinamento del commercio al minuto.
 
 [^art_43-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694 700; FF 1979 I 53). 
 
-## Capo quintoa: Altri provvedimenti per diminuire il consumo delle bevande distillate[^capo_quintoa-1] 
+## Capo quinto<sup>a</sup>: Altri provvedimenti per diminuire il consumo delle bevande distillate[^capo_quintoa-1] 
 
 [^capo_quintoa-1]: Introdotto dal n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 85 86; FF 1967 I 216). 
 
@@ -690,7 +695,7 @@ La Regìa promuove il coordinamento fra i Cantoni nel disciplinamento del commer
 
 <sup>1</sup> Per diminuire il consumo di bevande distillate, la Confederazione sostiene, con sussidi, le organizzazioni e istituzioni, nazionali e intercantonali, che lottano mediante provvedimenti preventivi contro l’alcolismo. Detti sussidi possono essere concessi segnatamente per l’informazione e la ricerca.
 
-<sup>2</sup> I sussidi sono pagati dalla Regìa; per tale scopo va registrata una somma globale adeguata nel suo bilancio di previsione. La Regìa può incaricare un organo competente di distribuire, parzialmente o totalmente, i sussidi.
+<sup>2</sup> I sussidi sono pagati dalla Regìa; per tale scopo va registrata una somma globale adeguata nel suo bilancio di previsione. La Regìa federale degli alcool può incaricare un organo competente di distribuire, parzialmente o totalmente, i sussidi.
 
 <sup>3</sup> È riservata l’assegnazione di sussidi cantonali, in virtù della decima dell’alcole, per combattere l’alcolismo.
 
@@ -706,15 +711,12 @@ La Regìa promuove il coordinamento fra i Cantoni nel disciplinamento del commer
 
 <sup>1</sup> Il prodotto netto si ottiene deducendo dal ricavo della vendita e dall’imposizione fiscale delle bevande distillate, come anche delle multe, delle tasse e d’altri introiti, le spese previste dalla legge e quelle d’esercizio necessarie.[^art_44-2]
 
-<sup>2</sup> Il prodotto netto della Regìa è devoluto per il 90 per cento alla Confederazione e per il l0 per cento ai Cantoni.
+<sup>2</sup> Il prodotto netto della Regìa federale degli alcool è devoluto per il 90 per cento alla Confederazione e per il l0 per cento ai Cantoni.
 
 <sup>3</sup> La parte spettante ai Cantoni è ripartita fra essi in ragione della loro popolazione residente, secondo i dati dell’ultimo censimento federale. Negli anni intermedi, ci si può fondare sui dati dell’estrapolazione demografica.
 
-<sup>4</sup> …[^art_44-3]
-
 [^art_44-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 (RU 1985 1965 1966; FF 1981 III 677). 
 [^art_44-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
-[^art_44-3]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
 
 #### 2. Impiego
 
@@ -786,7 +788,9 @@ I proventi delle tasse annuali per i permessi federali di commercio al minuto so
 - a. fabbrica, rettifica, importa o immette in commercio bevande distillate,
 - b. utilizza bevande distillate o prodotti di queste per usi contrari alle prescrizioni,
 - c. si procura illecitamente una concessione, una licenza, un permesso o un’autorizzazione di distillare,
-- d. viola in altro modo le prerogative della Confederazione è punito, in quanto non si applichi l’articolo 14 della legge federale del 22 marzo 1974[^art_52-2]  sul diritto penale amministrativo, con la detenzione fino a sei mesi o con una multa fino a 20 000 franchi o fino al quintuplo della perdita fiscale subita, se tale quintuplo supera 20 000 franchi.
+- d. viola in altro modo le prerogative della Confederazione
+
+è punito, in quanto non si applichi l’articolo 14 della legge federale del 22 marzo 1974[^art_52-2]  sul diritto penale amministrativo, con la detenzione fino a sei mesi o con una multa fino a 20 000 franchi o fino al quintuplo della perdita fiscale subita, se tale quintuplo supera 20 000 franchi.
 
 <sup>2</sup> Se l’infrazione è commessa per mestiere o per abitudine, il massimo della multa è aumentato della metà. Con la multa, può essere cumulata la detenzione.
 
@@ -887,7 +891,7 @@ Chiunque acquista, riceve in dono, in pegno o comunque in consegna, occulta, aiu
 
 <sup>1</sup> La legge federale del 22 marzo 1974[^art_59-2] sul diritto penale amministrativo è applicabile in quanto gli articoli 60 a 63 non vi deroghino.
 
-<sup>2</sup> Riservato l’articolo 57 capoverso 3, la Regìa è l’autorità amministrativa incaricata del procedimento e del giudizio; al riguardo, essa agisce come servizio dell’amministrazione federale[^art_59-3].
+<sup>2</sup> Riservato l’articolo 57 capoverso 3, la Regìa federale degli alcool è l’autorità amministrativa incaricata del procedimento e del giudizio; al riguardo, essa agisce come servizio dell’amministrazione federale[^art_59-3].
 
 <sup>3</sup> Il Consiglio federale può affidare all’Amministrazione delle dogane il procedimento e il giudizio come anche l’esecuzione delle pene per infrazioni di poca entità scoperte dagli organi delle dogane.
 
@@ -908,7 +912,7 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 [^art_61-1]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
 
-### C. Perdita fiscale; esclusione dal diritto ai contributi
+### C. Perdita fiscale; esclusione dal diritto
 
 #### Art. 62[^art_62-1] <a id="art-62"></a>
 
@@ -943,10 +947,6 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 <sup>1</sup> Le tasse previste dalla presente legge sono esigibili dal momento in cui sono state determinate. Gli eredi sono solidalmente responsabili del loro pagamento, anche se le tasse non sono ancora state fissate, fino a concorrenza dell’ammontare della successione. Essi subentrano al defunto nel diritto di ricorso.
 
-<sup>2</sup> …[^art_65-1]
-
-[^art_65-1]: Abrogato dal n. 11 dell’all. al DPA (RS 313.0). 
-
 ### II. Esecuzione per debiti
 
 #### Art. 66 <a id="art-66"></a>
@@ -964,13 +964,13 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 #### Art. 67 <a id="art-67"></a>
 
-<sup>1</sup> Quando un credito sembri compromesso dal contegno del contribuente o questi non sia domiciliato nella Svizzera, la Regìa può in ogni tempo esigere da lui la prestazione di garanzia.
+<sup>1</sup> Quando un credito sembri compromesso dal contegno del contribuente o questi non sia domiciliato nella Svizzera, la Regìa federale degli alcool può in ogni tempo esigere da lui la prestazione di garanzia.
 
-<sup>2</sup> La garanzia dev’essere prestata sotto forma di deposito di contanti o di titoli, oppure di atto di fideiussione. Per quanto concerne la natura delle garanzie e la loro costituzione sono applicabili per analogia gli articoli 66 a 72 della legge federale del 1° ottobre 1925[^art_67-1] sulle dogane. La Regìa decide sull’accettazione e sul valore delle garanzie.
+<sup>2</sup> La garanzia dev’essere prestata sotto forma di deposito di contanti o di titoli, oppure di atto di fideiussione. Per quanto concerne la natura delle garanzie e la loro costituzione sono applicabili per analogia gli articoli 66 a 72 della legge federale del 1° ottobre 1925[^art_67-1] sulle dogane. La Regìa federale degli alcool decide sull’accettazione e sul valore delle garanzie.
 
 <sup>3</sup> L’ordine di prestare garanzia è notificato alla persona interessata con lettera raccomandata; ...[^art_67-2]
 
-<sup>4</sup> L’ordine della Regìa di prestare garanzia è immediatamente esecutorio ed è equiparato a una sentenza giudiziaria nel senso dell’articolo 80 e a una causa di sequestro nel senso dell’articolo 271 della legge federale dell’11 aprile 1889[^art_67-3] sull’esecuzione e sul fallimento. L’azione per la rievocazione del sequestro, contemplata nell’articolo 279 della detta legge, non è ammessa.
+<sup>4</sup> L’ordine della Regìa federale degli alcool di prestare garanzia è immediatamente esecutorio ed è equiparato a una sentenza giudiziaria nel senso dell’articolo 80 e a una causa di sequestro nel senso dell’articolo 271 della legge federale dell’11 aprile 1889[^art_67-3] sull’esecuzione e sul fallimento. L’azione per la rievocazione del sequestro, contemplata nell’articolo 279 della detta legge, non è ammessa.
 
 [^art_67-1]: RS 631.0 
 [^art_67-2]: Frase abrogata dal n. II cpv. 1 n. 8 della LF del 20 dic. 1968 che modifica quella sull’OG (RS 173.110 in fine, disp. fin. mod. 20 dic. 1968). 
@@ -988,9 +988,9 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 <sup>1</sup> Chiunque ha pagato per errore o in via d’esecuzione delle tasse non dovute, può rivendicarne interamente o parzialmente l’importo, entro il termine di un anno a contare dal pagamento.
 
-<sup>2</sup> Se, per errore, una tassa dovuta non è stata determinata o lo è stata insufficientemente, la Regìa può rivendicarne l’intero ammontare o la differenza dal contribuente entro il termine di un anno dal giorno in cui si è verificato l’obbligo del pagamento o in cui è stata determinata la tassa. La Regìa può rivendicare, entro il termine di un anno, anche le somme rimborsate in più.
+<sup>2</sup> Se, per errore, una tassa dovuta non è stata determinata o lo è stata insufficientemente, la Regìa federale degli alcool può rivendicarne l’intero ammontare o la differenza dal contribuente entro il termine di un anno dal giorno in cui si è verificato l’obbligo del pagamento o in cui è stata determinata la tassa. La Regìa federale degli alcool può rivendicare, entro il termine di un anno, anche le somme rimborsate in più.
 
-<sup>3</sup> La Regìa può prorogare il termine di pagamento o condonare in tutto o in parte la tassa o la multa od ammenda, allorchè la riscossione costituirebbe, date le particolari circostanze, un eccessivo aggravio per il contribuente.
+<sup>3</sup> La Regìa federale degli alcool può prorogare il termine di pagamento o condonare in tutto o in parte la tassa o la multa od ammenda, allorchè la riscossione costituirebbe, date le particolari circostanze, un eccessivo aggravio per il contribuente.
 
 <sup>4</sup> Essa può parimente accordare una proroga per il pagamento dell’imposta sulle specialità, affine di tener conto delle condizioni di vendita di questi prodotti.
 
@@ -1011,15 +1011,15 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 <sup>1</sup> Il Consiglio federale veglia sull’esecuzione della presente legge. Esso emana tutte le disposizioni ed istruzioni necessarie in quanto questa competenza non sia delegata ad altra autorità.
 
-<sup>2</sup> A questo scopo, il Dipartimento federale delle finanze sottopone al Consiglio federale delle proposte ed esegue le risoluzioni prese.[^art_70-1] Esso invigila la gestione della Regìa e prende i provvedimenti e le decisioni che gli sono riservati dalla presente legge.
+<sup>2</sup> A questo scopo, il Dipartimento federale delle finanze sottopone al Consiglio federale delle proposte ed esegue le risoluzioni prese.[^art_70-1] Esso invigila la gestione della Regìa federale degli alcool e prende i provvedimenti e le decisioni che gli sono riservati dalla presente legge.
 
 [^art_70-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
 
-#### 2. Regìa degli alcool
+#### 2. Regìa federale degli alcool degli alcool
 
 ##### Art. 71 <a id="art-71"></a>
 
-<sup>1</sup> La gestione degli affari attinenti all’esecuzione della legislazione sull’alcool è affidata alla Regìa federale degli alcool. Questa ha la personalità giuridica.
+<sup>1</sup> La gestione degli affari attinenti all’esecuzione della legislazione sull’alcool è affidata alla Regìa federale degli alcool . Questa ha la personalità giuridica.
 
 <sup>1bis</sup> La gestione degli affari attinenti alla valorizzazione analcolica delle materie prime distillabili è affidata all’Ufficio federale dell’agricoltura.[^art_71-1]
 
@@ -1027,17 +1027,17 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 <sup>3</sup> La Regìa federale degli alcool tiene una contabilità indipendente. La Confederazione le anticipa le somme necessarie all’esecuzione della presente legge.[^art_71-4]
 
-<sup>4</sup> La Regìa è esentata da qualsiasi imposta federale, cantonale e comunale, eccetto che si tratti d’imposta su beni immobili non destinati direttamente all’esercizio.
+<sup>4</sup> La Regìa federale degli alcool è esentata da qualsiasi imposta federale, cantonale e comunale, eccetto che si tratti d’imposta su beni immobili non destinati direttamente all’esercizio.
 
 <sup>5</sup> …[^art_71-5]
 
-<sup>6</sup> La Regìa istituisce degli uffici locali di vigilanza che controllano le distillerie sottoposte a concessione e sorvegliano le distillerie domestiche, prendono consegna o coadiuvano alla consegna delle bevande distillate, determinano e riscuotono le imposte sulle specialità. Il Consiglio federale delimita le competenze e la responsabilità di questi uffici e fissa l’indennità alla quale hanno diritto per l’esercizio delle loro funzioni. Queste spese sono a carico della Regìa.
+<sup>6</sup> La Regìa federale degli alcool istituisce degli uffici locali di vigilanza che controllano le distillerie sottoposte a concessione e sorvegliano le distillerie domestiche, prendono consegna o coadiuvano alla consegna delle bevande distillate, determinano e riscuotono le imposte sulle specialità. Il Consiglio federale delimita le competenze e la responsabilità di questi uffici e fissa l’indennità alla quale hanno diritto per l’esercizio delle loro funzioni. Queste spese sono a carico della Regìa.
 
 [^art_71-1]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
 [^art_71-2]: RS 172.221.10. Vedi ora la L del 24 mar. 2000 sul personale federale (RS 172.220.1). 
 [^art_71-3]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
 [^art_71-4]: Nuovo testo giusta il n. II 8 dell’all. alla L sul Parlamento del 13 dic. 2002, in vigore dal 1° dic. 2003 (RS 171.10). 
-[^art_71-5]: Abrogato dal n. III cpv. 2 lett. a della LF del 21 dic. 1966 che modifica quella sul servizio delle poste (RS 783.0 in fine, disp. fin. mod. 21 dic. 1966). 
+[^art_71-5]: Abrogato dal n. III cpv. 2 lett. a della LF del 21 dic. 1966 che modifica quella sul servizio delle poste (RU 1967 1527). 
 
 #### 3. ...
 
