@@ -1,0 +1,11 @@
+# 📂 TI A4: Norme del Diritto Civile e Penale
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [A4.1](A4.1%20Norme%20del%20Diritto%20Civile/) | Norme del Diritto Civile | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="A4.1%20Norme%20del%20Diritto%20Civile/4.1.4.4.2%20Decreto%20esecutivo%20concernente%20la%20riunione%20dei%20fondi%20nelle%20zone%20in%20cui%20%C3%A8%20gi%C3%A0%20introdotta%E2%80%A6.md">4.1.4.4.2</a> Decreto esecutivo concernente la riunione dei fondi nelle zone in cui è già introdotta la misurazione catastale ufficiale</details> |
