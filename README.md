@@ -101,7 +101,7 @@ Gli atti pubblicati ma non ancora in vigore attendono come pull request in [lex-
 
 | Atti | Cronologia dal | Atti modificatori |
 |---|---|---|
-| 270+ | 1875 | 260+ |
+| 270+ | 1875 | 270+ |
 
 ## Licenza e responsabilità
 
@@ -120,4 +120,4 @@ Fa parte di [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), che cont
 | [5](5%20Difesa%20nazionale%20in%20generale/) | Difesa nazionale in generale | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="5%20Difesa%20nazionale%20in%20generale/51%20Difesa%20militare/">51</a> Difesa militare (1)</details> |
 | [7](7%20Lavori%20pubblici/) | Lavori pubblici - Energia - Trasporti e comunicazioni | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="7%20Lavori%20pubblici/72%20Lavori%20pubblici/">72</a> Lavori pubblici (3)<br>📂 <a href="7%20Lavori%20pubblici/74%20Trasporti/">74</a> Trasporti (2)</details> |
 | [8](8%20Sanit%C3%A0/) | Sanità - Lavoro - Sicurezza sociale | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="8%20Sanit%C3%A0/83%20Assicurazione%20sociale/">83</a> Assicurazione sociale (2)</details> |
-| [Cantoni](Cantoni/) | Cantoni | <details><summary>20 atti, mostra il contenuto</summary>📂 <a href="Cantoni/Grigioni/">Grigioni</a>  (7)<br>📂 <a href="Cantoni/Ticino/">Ticino</a>  (13)</details> |
+| [Cantoni](Cantoni/) | Cantoni | <details><summary>22 atti, mostra il contenuto</summary>📂 <a href="Cantoni/Grigioni/">Grigioni</a>  (7)<br>📂 <a href="Cantoni/Ticino/">Ticino</a>  (15)</details> |
