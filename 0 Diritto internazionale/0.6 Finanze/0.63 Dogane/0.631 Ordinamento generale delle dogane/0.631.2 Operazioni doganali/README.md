@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 104](https://img.shields.io/badge/Atti-104-A3261F)
+![Atti: 105](https://img.shields.io/badge/Atti-105-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.631.242.012](0.631.242.012%20Convenzione%20doganale%20relativa%20all%27importazione%20temporanea%20di%20materiale%20pedagogico%20%28con%20All.%29.md) | Convenzione doganale dell'8 giugno 1970 relativa all'importazione temporanea di materiale pedagogico (con All.) |  | 1974-02-14 | 1991-10-01 ([RU 1991 2214](https://fedlex.data.admin.ch/eli/oc/1991/2214_2214_2214)) |
+| [0.631.242.03](0.631.242.03%20Convenzione%20relativa%20alla%20semplificazione%20delle%20formalit%C3%A0%20negli%20scambi%20di%20merci%20%28con%20All.%29.md) | Convenzione del 20 maggio 1987 relativa alla semplificazione delle formalità negli scambi di merci (con All.) |  | 1988-01-01 | 2000-12-20 ([RU 2018 1193](https://fedlex.data.admin.ch/eli/oc/2018/183)) |
 | [0.631.242.031](0.631.242.031%20Decisione%20n.%201-95%20del%20Comitato%20congiunto%20concernente%20gli%20inviti%20alla%20Repubblica%E2%80%A6%20%28con%20Lettere%29.md) | Decisione n. 1/95 del Comitato congiunto del 26 ottobre 1995 concernente gli inviti alla Repubblica di Polonia, alla Repubblica di Ungheria, alla Repubblica Ceca ed alla Repubblica Slovacca ad aderire alla Convenzione del 20 maggio 1987 relativa alla semplificazione delle formalità negli scambi di merci (con Lettere) |  | 1996-01-01 | 1996-01-01 ([RU 1996 1053](https://fedlex.data.admin.ch/eli/oc/1996/1053_1053_1053)) |
 | [0.631.242.04](0.631.242.04%20Convenzione%20relativa%20ad%20un%20regime%20comune%20di%20transito%20%28con%20appendici%20e%20Protocollo%20addizionale%29.md) | Convenzione del 20 maggio 1987 relativa ad un regime comune di transito (con appendici e Protocollo addizionale) |  | 1988-01-01 | 2000-12-20 ([RU 2001 542](https://fedlex.data.admin.ch/eli/oc/2001/106)) |
 | [0.631.242.041](0.631.242.041%20Decisione%20n.%201-95%20del%20Comitato%20congiunto%20concernente%20gli%20inviti%20alla%20Repubblica%E2%80%A6%20%28con%20lettere%29.md) | Decisione n. 1/95 del Comitato congiunto del 26 ottobre 1995 concernente gli inviti alla Repubblica di Polonia, alla Repubblica di Ungheria, alla Repubblica ceca ed alla Repubblica Slovacca ad aderire alla Convenzione del 20  maggio 1987 relativa ad un regime comune di transito (con lettere) |  | 1996-01-01 | 1996-01-01 ([RU 1996 1064](https://fedlex.data.admin.ch/eli/oc/1996/1064_1064_1064)) |
