@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.192.110.3](0.192.110.3%20Accordo%20generale%20concernente%20i%20privilegi%20e%20le%20immunit%C3%A0%20del%20Consiglio%20d%27Europa%20%281949%29.md) | Accordo generale del 2 settembre 1949 concernente i privilegi e le immunità del Consiglio d'Europa |  | 1965-11-29 | 2003-11-28 ([RU 2004 1125](https://fedlex.data.admin.ch/eli/oc/2004/128)) |
 | [0.192.110.31](0.192.110.31%20Protocollo%20addizionale%20all%27accordo%20generale%20sui%20privilegi%20e%20le%20immunit%C3%A0%20del%20Consiglio%20d%27Europa%20%281952%29.md) | Protocollo addizionale del 6 novembre 1952 all'accordo generale sui privilegi e le immunità del Consiglio d'Europa |  | 1965-11-29 | 2003-11-28 ([RU 2004 1127](https://fedlex.data.admin.ch/eli/oc/2004/129)) |
+| [0.192.110.33](0.192.110.33%20Terzo%20protocollo%20addizionale%20all%27Accordo%20generale%20su%20i%20privilegi%20e%20le%20immunit%C3%A0%20del%20Consiglio%E2%80%A6%20%281959%29.md) | Terzo protocollo addizionale del 6 marzo 1959 all'Accordo generale su i privilegi e le immunità del Consiglio d'Europa (con Statuto del Fondo di ristabilimento e Allegato) |  | 1974-01-01 | 2004-03-16 ([RU 2004 3453](https://fedlex.data.admin.ch/eli/oc/2004/461)) |
 | [0.192.110.34](0.192.110.34%20Quarto%20Protocollo%20addizionale%20dell%27Accordo%20Generale%20su%20i%20Privilegi%20e%20le%20Immunit%C3%A0%20del%20Consiglio%E2%80%A6%20%281961%29.md) | Quarto Protocollo addizionale del 16 dicembre 1961 dell'Accordo Generale su i Privilegi e le Immunità del Consiglio d'Europa |  | 1965-11-29 | 2004-03-16 ([RU 1966 795](https://fedlex.data.admin.ch/eli/oc/1966/777_803_795)) |
 | [0.192.110.35](0.192.110.35%20Quinto%20Protocollo%20addizionale%20all%27Accordo%20generale%20su%20i%20Privilegi%20e%20le%20Immunit%C3%A0%20del%20Consiglio%E2%80%A6%20%281990%29.md) | Quinto Protocollo addizionale del 18 giugno 1990 all'Accordo generale su i Privilegi e le Immunità del Consiglio d'Europa |  | 1994-04-01 | 2001-09-10 ([RU 2001 2892](https://fedlex.data.admin.ch/eli/oc/2001/432)) |
 | [0.192.110.36](0.192.110.36%20Sesto%20Protocollo%20addizionale%20all%27Accordo%20generale%20concernente%20i%20privilegi%20e%20le%20immunit%C3%A0%E2%80%A6%20%281996%29.md) | Sesto Protocollo addizionale del 5 marzo 1996 all'Accordo generale concernente i privilegi e le immunità del Consiglio d'Europa |  | 1998-11-01 | 2003-07-28 ([RU 2003 2416](https://fedlex.data.admin.ch/eli/oc/2003/348)) |
