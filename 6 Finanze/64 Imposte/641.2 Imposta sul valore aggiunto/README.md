@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -11,5 +11,6 @@
 | [641.20](641.20%20Legge%20federale%20concernente%20l%27imposta%20sul%20valore%20aggiunto%20%28Legge%20sull%27IVA%2C%20LIVA%29.md) | Legge federale del 2 settembre 1999 concernente l'imposta sul valore aggiunto (Legge sull'IVA, LIVA) | LIVA | 2001-01-01 | 2001-01-01 ([RU 2000 1134](https://fedlex.data.admin.ch/eli/oc/2000/183)) |
 | [641.201](641.201%20Ordinanza%20relativa%20alla%20legge%20federale%20concernente%20l%27imposta%20sul%20valore%20aggiunto%20%28OLIVA%29.md) | Ordinanza del 29 marzo 2000 relativa alla legge federale concernente l'imposta sul valore aggiunto (OLIVA) | OLIVA | 2001-01-01 | 2001-01-01 ([RU 2000 1347](https://fedlex.data.admin.ch/eli/oc/2000/213)) |
 | [641.201.31](641.201.31%20Ordinanza%20del%20DFF%20concernente%20l%27importazione%20esente%20dall%27imposta%20di%20beni%20in%20piccole%20quantit%C3%A0%E2%80%A6.md) | Ordinanza del DFF del 20 giugno 2000 concernente l'importazione esente dall'imposta di beni in piccole quantità, di valore minimo o il cui ammontare d'imposta è irrilevante |  | 2001-01-01 | 2001-01-01 ([RU 2000 2143](https://fedlex.data.admin.ch/eli/oc/2000/327)) |
+| [641.202](641.202%20Contratto%20tra%20la%20Confederazione%20e%20i%20Comuni%20grigionesi%20di%20Samnaun%20e%20di%20Tschlin%20sulla%20compensazione%E2%80%A6.md) | Contratto del 26 giugno 2002 tra la Confederazione e i Comuni grigionesi di Samnaun e di Tschlin sulla compensazione per le perdite d'imposta sul valore aggiunto |  | 2001-01-01 | 2001-01-01 ([RU 2002 3113](https://fedlex.data.admin.ch/eli/oc/2002/456)) |
 | [641.203](641.203%20Decreto%20federale%20sull%E2%80%99aumento%20delle%20aliquote%20dell%E2%80%99imposta%20sul%20valore%20aggiunto%20a%20favore%20dell%E2%80%99AVS-AI.md) | Decreto federale sull’aumento delle aliquote dell’imposta sul valore aggiunto a favore dell’AVS/AI |  | 1999-01-01 | 1999-01-01 ([RU 1998 1803](https://fedlex.data.admin.ch/eli/oc/1998/1803_1803_1803)) |
 | [641.203.2](641.203.2%20Ordinanza%20sulla%20procedura%20di%20versamento%20della%20quota%20del%20provento%20dell%E2%80%99imposta%20sul%20valore%20aggiunto%20al%E2%80%A6.md) | Ordinanza sulla procedura di versamento della quota del provento dell’imposta sul valore aggiunto al fondo di compensazione dell’AVS |  | 1999-01-01 | 2001-01-01 ([RU 2001 1371](https://fedlex.data.admin.ch/eli/oc/2001/191)) |
