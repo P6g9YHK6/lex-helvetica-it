@@ -15,7 +15,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [172.221.10](172.221.10%20Legge%20federale%20sull%27ordinamento%20dei%20funzionari%20%28Ordinamento%20dei%20funzionari%2C%20OF%29.md) | Legge federale del 30 giugno 1927 sull'ordinamento dei funzionari (Ordinamento dei funzionari, OF) | OF | 1928-01-01 | 2000-08-01 ([RU 2000 1853](https://fedlex.data.admin.ch/eli/oc/2000/284)) |
-| [172.221.101](172.221.101%20Regolamento%20dei%20funzionari%20%281%29%20%28RF%201%29.md) | Regolamento dei funzionari (1) del 10 novembre 1959 (RF 1) | RF 1 | 1959-12-01 | 2000-01-01 ([RU 2000 257](https://fedlex.data.admin.ch/eli/oc/2000/45)) |
+| [172.221.101](172.221.101%20Regolamento%20dei%20funzionari%20%281%29%20%28RF%201%29.md) | Regolamento dei funzionari (1) del 10 novembre 1959 (RF 1) | RF 1 | 1959-12-01 | 2001-01-01 ([RU 1973 135](https://fedlex.data.admin.ch/eli/oc/1973/133_133_135)) |
 | [172.221.102.1](172.221.102.1%20Regolamento%20dei%20funzionari%202%20%28RF%202%29.md) | Regolamento dei funzionari 2 del 15 marzo 1993 (RF 2) | RF 2 | 1993-04-01 | 2000-04-01 ([RU 2000 947](https://fedlex.data.admin.ch/eli/oc/2000/145)) |
 | [172.221.103](172.221.103%20Regolamento%20dei%20funzionari%20%283%29%20%28RF%203%29.md) | Regolamento dei funzionari (3) del 29 dicembre 1964 (RF 3) | RF 3 | 1965-04-01 | 2000-01-01 ([RU 2000 260](https://fedlex.data.admin.ch/eli/oc/2000/47)) |
 | [172.221.104](172.221.104%20Regolamento%20degli%20impiegati%20%28RI%29.md) | Regolamento degli impiegati, del 10 novembre 1959 (RI) | RI | 1959-12-01 | 2000-01-01 ([RU 2000 265](https://fedlex.data.admin.ch/eli/oc/2000/49)) |
