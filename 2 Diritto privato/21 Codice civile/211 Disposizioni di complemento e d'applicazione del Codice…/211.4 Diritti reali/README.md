@@ -1,0 +1,11 @@
+# 📂 RS 211.4: Diritti reali
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [211.413](211.413%20Propriet%C3%A0%20mobiliare/) | Proprietà mobiliare | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="211.413%20Propriet%C3%A0%20mobiliare/211.413.11%20Regolamento%20del%20Tribunale%20federale%20concernente%20l%27appuramento%20dei%20registri%20dei%20patti%20di%20riserva%E2%80%A6.md">211.413.11</a> Regolamento del Tribunale federale del 29 marzo 1939 concernente l&#x27;appuramento dei registri dei patti di riserva della proprietà</details> |
