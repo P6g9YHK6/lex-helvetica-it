@@ -2,12 +2,15 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [430.020](430.020%20Ordinanza%20sulle%20tasse%20per%20l%27Ufficio%20della%20formazione%20professionale.md) | Ordinanza sulle tasse per l'Ufficio della formazione professionale |  | 1998-10-27 | 1998-10-27 |
+| [430.025](430.025%20Istruzioni%20concernenti%20la%20gestione%20scolastica%20delle%20istituzioni%20della%20formazione%20professionale%20nel%E2%80%A6.md) | Istruzioni concernenti la gestione scolastica delle istituzioni della formazione professionale nel Cantone dei Grigioni |  | 1998-10-27 | 1998-10-27 |
+| [430.450](430.450%20Ordinanza%20sull%27erogazione%20di%20sussidi%20a%20case%20dell%27apprendista%20e%20a%20pensionati%20d%27istituzioni%E2%80%A6.md) | Ordinanza sull'erogazione di sussidi a case dell'apprendista e a pensionati d'istituzioni di pretirocinio nel Cantone dei Grigioni |  | 1998-10-27 | 1998-10-27 |
 | [430.470](430.470%20Contributo%20dei%20partecipanti%20ai%20corsi%20per%20maestri%20di%20tirocinio.md) | Contributo dei partecipanti ai corsi per maestri di tirocinio |  | 1996-01-01 | 1996-01-01 |
 | [430.475](430.475%20Contributo%20delle%20partecipanti%20ai%20corsi%20per%20maestre%20di%20tirocinio%20d%27economia%20domestica.md) | Contributo delle partecipanti ai corsi per maestre di tirocinio d'economia domestica |  | 1996-01-01 | 1996-01-01 |
 | [430.520](430.520%20Convenzione%20sulla%20partecipazione%20del%20Vorarlberg%20alla%20Nuova%20Scuola%20Tecnica%20di%20Buchs.md) | Convenzione sulla partecipazione del Vorarlberg alla Nuova Scuola Tecnica di Buchs |  | 1977-01-01 | 1977-01-01 |

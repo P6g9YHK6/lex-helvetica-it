@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [170.340](170.340%20Ordinanza%20sulla%20delega%20di%20competenze%20del%20Governo%20ai%20dipartimenti%20e%20ai%20servizi.md) | Ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi |  | 1998-10-27 | 1998-10-27 |
 | [170.360](170.360%20Ordinanza%20sulle%20tasse%20della%20Cancelleria%20di%20Stato.md) | Ordinanza sulle tasse della Cancelleria di Stato |  | 1998-07-01 | 1998-07-01 |
 | [170.380](170.380%20Legge%20sugli%20stipendi%20e%20la%20previdenza%20professionale%20dei%20Consiglieri%20di%20Stato%20%28LSPC%29.md) | Legge sugli stipendi e la previdenza professionale dei Consiglieri di Stato | LSPC | 1994-09-29 | 1994-09-29 |
 | [170.385](170.385%20Ordinanza%20sull%27assicurazione%20dei%20depositi%20a%20risparmio%20e%20le%20pensioni%20dei%20consiglieri%20di%20Stato.md) | Ordinanza sull'assicurazione dei depositi a risparmio e le pensioni dei consiglieri di Stato |  | 1993-05-26 | 1993-05-26 |
