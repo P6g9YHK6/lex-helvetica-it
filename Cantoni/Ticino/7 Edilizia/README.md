@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [72](72%20Beni%20pubblici/) | Beni pubblici | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="72%20Beni%20pubblici/723%20Opere%20di%20sistemazione%20dei%20corsi%20d%E2%80%99acqua/">723</a> Opere di sistemazione dei corsi d’acqua (1)</details> |
+| [72](72%20Beni%20pubblici/) | Beni pubblici | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="72%20Beni%20pubblici/722%20Approvvigionamento%20idrico/">722</a> Approvvigionamento idrico (1)<br>📂 <a href="72%20Beni%20pubblici/723%20Opere%20di%20sistemazione%20dei%20corsi%20d%E2%80%99acqua/">723</a> Opere di sistemazione dei corsi d’acqua (1)</details> |
 | [77](77%20Trasporto%20su%20funi/) | Trasporto su funi | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="77%20Trasporto%20su%20funi/770.200%20Concordato%20concernente%20gli%20impianti%20di%20trasporto%20a%20fune%20e%20le%20sciovie%20esonerati%20dalla%20concessione%E2%80%A6.md">770.200</a> Concordato concernente gli impianti di trasporto a fune e le sciovie esonerati dalla concessione federale</details> |
