@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 168](https://img.shields.io/badge/Atti-168-A3261F)
+![Atti: 169](https://img.shields.io/badge/Atti-169-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [1](1%20Stato/) | Stato - Popolo - Autorità | <details><summary>15 atti, mostra il contenuto</summary>📂 <a href="1%20Stato/12%20Rapporti%20con%20Confederazione%20e%20Cantoni/">12</a> Rapporti con Confederazione e Cantoni (1)<br>📂 <a href="1%20Stato/13%20Rapporti%20con%20l%27estero/">13</a> Rapporti con l&#x27;estero (1)<br>📂 <a href="1%20Stato/16%20Autorit%C3%A0%20-%20norme%20comuni/">16</a> Autorità: norme comuni (1)<br>📂 <a href="1%20Stato/17%20Organizzazione%20del%20Cantone/">17</a> Organizzazione del Cantone (7)<br>📂 <a href="1%20Stato/18%20Comuni%2C%20patriziati/">18</a> Comuni, patriziati (2)<br>📂 <a href="1%20Stato/19%20Chiese/">19</a> Chiese (3)</details> |
+| [1](1%20Stato/) | Stato - Popolo - Autorità | <details><summary>16 atti, mostra il contenuto</summary>📂 <a href="1%20Stato/12%20Rapporti%20con%20Confederazione%20e%20Cantoni/">12</a> Rapporti con Confederazione e Cantoni (1)<br>📂 <a href="1%20Stato/13%20Rapporti%20con%20l%27estero/">13</a> Rapporti con l&#x27;estero (2)<br>📂 <a href="1%20Stato/16%20Autorit%C3%A0%20-%20norme%20comuni/">16</a> Autorità: norme comuni (1)<br>📂 <a href="1%20Stato/17%20Organizzazione%20del%20Cantone/">17</a> Organizzazione del Cantone (7)<br>📂 <a href="1%20Stato/18%20Comuni%2C%20patriziati/">18</a> Comuni, patriziati (2)<br>📂 <a href="1%20Stato/19%20Chiese/">19</a> Chiese (3)</details> |
 | [2](2%20Diritto%20Civile/) | Diritto Civile | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="2%20Diritto%20Civile/21%20Disposizioni%20di%20esecuzione%20del%20Codice%20civile/">21</a> Disposizioni di esecuzione del Codice civile (3)<br>📂 <a href="2%20Diritto%20Civile/28%20Esecuzione%20e%20fallimento/">28</a> Esecuzione e fallimento (2)</details> |
 | [3](3%20Diritto%20Penale/) | Diritto Penale | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="3%20Diritto%20Penale/31%20Procedura%20penale/">31</a> Procedura penale (1)<br>📂 <a href="3%20Diritto%20Penale/34%20Esecuzione%20penale/">34</a> Esecuzione penale (4)<br>📂 <a href="3%20Diritto%20Penale/35%20Trasporti%20di%20polizia/">35</a> Trasporti di polizia (1)</details> |
 | [4](4%20Scuola/) | Scuola - Cultura - Sport - Natura | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="4%20Scuola/44%20Cultura/">44</a> Cultura (5)</details> |
