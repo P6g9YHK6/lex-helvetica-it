@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [946.1](946.1%20Promovimento/) | Promovimento | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="946.1%20Promovimento/946.111.6%20Ordinanza%20del%20DFE%20concernente%20la%20classificazione%20dei%20Paesi%20importatori%20nelle%20categorie%20di%20Paesi%E2%80%A6%20%282000%29.md">946.111.6</a> Ordinanza del DFE del 15 febbraio 2000 concernente la classificazione dei Paesi importatori nelle categorie di Paesi stabilite in relazione alla garanzia dei rischi delle esportazioni<br>📄 <a href="946.1%20Promovimento/946.112%20Ordinanza%20del%20DFE%20concernente%20la%20riscossione%20di%20tasse%20per%20garanzie%20dei%20rischi%20delle%20esportazioni%E2%80%A6.md">946.112</a> Ordinanza del DFE dell&#x27; 8 marzo 1999 concernente la riscossione di tasse per garanzie dei rischi delle esportazioni da parte delle organizzazioni economiche<br>📄 <a href="946.1%20Promovimento/946.112.1%20Ordinanza%20del%20DFE%20concernente%20la%20riscossione%20di%20una%20tassa%20minima%20per%20le%20garanzie%20dei%20rischi%20delle%E2%80%A6.md">946.112.1</a> Ordinanza del DFE dell&#x27; 8 marzo 1999 concernente la riscossione di una tassa minima per le garanzie dei rischi delle esportazioni</details> |
-| [946.2](946.2%20Importazione%20ed%20esportazione/) | Importazione ed esportazione | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="946.2%20Importazione%20ed%20esportazione/946.20%20Ordinamento%20generale/">946.20</a> Ordinamento generale (4)</details> |
+| [946.2](946.2%20Importazione%20ed%20esportazione/) | Importazione ed esportazione | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="946.2%20Importazione%20ed%20esportazione/946.20%20Ordinamento%20generale/">946.20</a> Ordinamento generale (5)</details> |
