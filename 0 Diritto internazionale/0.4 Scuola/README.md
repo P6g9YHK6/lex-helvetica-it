@@ -2,12 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [0.41](0.41%20Scuola/) | Scuola | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.41%20Scuola/0.411%20Scuola%20primaria/">0.411</a> Scuola primaria (1)</details> |
-| [0.42](0.42%20Scienza%20e%20ricerca/) | Scienza e ricerca | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.42%20Scienza%20e%20ricerca/0.424%20Ricerche%20nucleari/">0.424</a> Ricerche nucleari (1)</details> |
+| [0.42](0.42%20Scienza%20e%20ricerca/) | Scienza e ricerca | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="0.42%20Scienza%20e%20ricerca/0.423%20Cooperazione%20scientifica%20europea/">0.423</a> Cooperazione scientifica europea (1)<br>📂 <a href="0.42%20Scienza%20e%20ricerca/0.424%20Ricerche%20nucleari/">0.424</a> Ricerche nucleari (1)</details> |
 | [0.43](0.43%20Documentazione/) | Documentazione | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.43%20Documentazione/0.434%20Scambio%20di%20pubblicazioni/">0.434</a> Scambio di pubblicazioni (1)</details> |
