@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Settori
 
@@ -17,6 +17,7 @@
 | [172.221.101](172.221.101%20Regolamento%20dei%20funzionari%20%281%29%20%28RF%201%29.md) | Regolamento dei funzionari (1) del 10 novembre 1959 (RF 1) | RF 1 | 1959-12-01 | 2000-01-01 ([RU 2000 257](https://fedlex.data.admin.ch/eli/oc/2000/45)) |
 | [172.221.102.1](172.221.102.1%20Regolamento%20dei%20funzionari%202%20%28RF%202%29.md) | Regolamento dei funzionari 2 del 15 marzo 1993 (RF 2) | RF 2 | 1993-04-01 | 2000-01-01 ([RU 2000 259](https://fedlex.data.admin.ch/eli/oc/2000/46)) |
 | [172.221.103](172.221.103%20Regolamento%20dei%20funzionari%20%283%29%20%28RF%203%29.md) | Regolamento dei funzionari (3) del 29 dicembre 1964 (RF 3) | RF 3 | 1965-04-01 | 2000-01-01 ([RU 2000 260](https://fedlex.data.admin.ch/eli/oc/2000/47)) |
+| [172.221.104](172.221.104%20Regolamento%20degli%20impiegati%20%28RI%29.md) | Regolamento degli impiegati, del 10 novembre 1959 (RI) | RI | 1959-12-01 | 2000-01-01 ([RU 2000 265](https://fedlex.data.admin.ch/eli/oc/2000/49)) |
 | [172.221.104.0](172.221.104.0%20Ordinanza%20sulle%20misure%20da%20adottare%20in%20favore%20del%20personale%20in%20caso%20di%20ristrutturazione%E2%80%A6.md) | Ordinanza del 18 ottobre 1995 sulle misure da adottare in favore del personale in caso di ristrutturazione nell'Amministrazione generale della Confederazione |  | 1996-01-01 | 1999-01-01 ([RU 1999 704](https://fedlex.data.admin.ch/eli/oc/1999/104)) |
 | [172.221.104.1](172.221.104.1%20Ordinanza%20sul%20rapporto%20di%20servizio%20dei%20segretari%20generali%20e%20dei%20capi%20dei%20servizi%20d%27informazione%E2%80%A6.md) | Ordinanza del 30 gennaio 1991 sul rapporto di servizio dei segretari generali e dei capi dei servizi d'informazione dei dipartimenti |  | 1991-02-01 | 1999-01-01 ([RU 1999 744](https://fedlex.data.admin.ch/eli/oc/1999/112)) |
 | [172.221.104.2](172.221.104.2%20Ordinanza%20sui%20rapporti%20d%27impiego%20dei%20collaboratori%20personali%20dei%20capi%20di%20dipartimento.md) | Ordinanza del 25 febbraio 1980 sui rapporti d'impiego dei collaboratori personali dei capi di dipartimento |  | 1981-03-15 | 1999-02-01 ([RU 1999 1408](https://fedlex.data.admin.ch/eli/oc/1999/207)) |
