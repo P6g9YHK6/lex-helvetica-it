@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 76](https://img.shields.io/badge/Atti-76-A3261F)
+![Atti: 77](https://img.shields.io/badge/Atti-77-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.741.11](0.741.11%20Convenzione%20internazionale%20per%20la%20circolazione%20degli%20autoveicoli%20%28con%20All.%29.md) | Convenzione internazionale del 24 aprile 1926 per la circolazione degli autoveicoli (con All.) |  | 1931-10-21 | 1931-10-21 ([RU 46 752](https://fedlex.data.admin.ch/eli/oc/46/720_741_752)) |
 | [0.741.21](0.741.21%20Convenzione%20su%20l%27unificazione%20della%20segnalazione%20stradale%20%28con%20All.%29.md) | Convenzione del 30 marzo 1931 su l'unificazione della segnalazione stradale (con All.) |  | 1935-04-19 | 1935-04-19 ([RU 50 1535](https://fedlex.data.admin.ch/eli/oc/50/1098_1130_1535)) |
+| [0.741.31](0.741.31%20Convenzione%20sulla%20legge%20applicabile%20in%20materia%20di%20incidenti%20della%20circolazione%20stradale%20%281971%29.md) | Convenzione del 4 maggio 1971 sulla legge applicabile in materia di incidenti della circolazione stradale |  | 1987-01-02 | 2003-10-23 ([RU 2004 617](https://fedlex.data.admin.ch/eli/oc/2004/47)) |
 | [0.741.319.136](0.741.319.136%20Accordo%20con%20la%20Repubblica%20federale%20di%20Germania%20concernente%20la%20copertura%20dei%20danni%20in%20caso%E2%80%A6%20%281969%29.md) | Accordo del 30 maggio 1969 tra la Confederazione Svizzera e la Repubblica federale di Germania concernente la copertura dei danni in caso di infortunio della circolazione |  | 1971-07-22 | 1971-07-22 ([RU 1971 1142](https://fedlex.data.admin.ch/eli/oc/1971/1142_1142_1142)) |
 | [0.741.319.163](0.741.319.163%20Accordo%20con%20la%20Repubblica%20d%27Austria%20relativo%20al%20risarcimento%20dei%20danni%20in%20caso%20di%20incidenti%E2%80%A6%20%281979%29.md) | Accordo del 23 maggio 1979 tra la Confederazione Svizzera e la Repubblica d'Austria relativo al risarcimento dei danni in caso di incidenti della circolazione |  | 1981-06-01 | 1981-06-01 ([RU 1981 516](https://fedlex.data.admin.ch/eli/oc/1981/516_516_516)) |
 | [0.741.319.349](0.741.319.349%20Scambio%20di%20note%20concernente%20il%20risarcimento%20reciproco%20dei%20danni%20sub%C3%ACti%20da%20cittadini%E2%80%A6%20%28con%20memorandum%29.md) | Scambio di note del 16 ottobre 1958 concernente il risarcimento reciproco dei danni subìti da cittadini svizzeri o francesi in incidenti cagionati da autoveicoli (con memorandum) |  | 1958-07-01 | 1958-07-01 ([RU 1958 1091](https://fedlex.data.admin.ch/eli/oc/1958/1045_1087_1091)) |
