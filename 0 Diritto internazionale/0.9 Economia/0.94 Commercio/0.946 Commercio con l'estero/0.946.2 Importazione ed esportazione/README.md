@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 92](https://img.shields.io/badge/Atti-92-A3261F)
+![Atti: 93](https://img.shields.io/badge/Atti-93-A3261F)
 
 ## Atti
 
@@ -81,6 +81,7 @@
 | [0.946.296.321](0.946.296.321%20Accordo%20commerciale%20con%20la%20Repubblica%20del%20Paraguay%20%281969%29.md) | Accordo commerciale del 2 aprile 1969 tra la Confederazione Svizzera e la Repubblica del Paraguay |  | 1969-12-12 | 1969-12-12 ([RU 1970 41](https://fedlex.data.admin.ch/eli/oc/1970/38_40_41)) |
 | [0.946.296.411](0.946.296.411%20Accordo%20commerciale%20con%20la%20Repubblica%20del%20Per%C3%B9%20%281953%29.md) | Accordo commerciale del 20 luglio 1953 tra la Confederazione Svizzera e la Repubblica del Perù |  | 1954-10-21 | 1954-10-21 ([RU 1955 295](https://fedlex.data.admin.ch/eli/oc/1955/279_287_295)) |
 | [0.946.296.631](0.946.296.631%20Accordo%20economico%20con%20la%20Repubblica%20Socialista%20di%20Romania%20%28con%20Protocollo%20e%20Scambio%20di%20lettere%29.md) | Accordo economico del 13 dicembre 1972 tra la Confederazione Svizzera e la Repubblica Socialista di Romania (con Protocollo e Scambio di lettere) |  | 1973-04-15 | 1973-04-15 ([RU 1973 605](https://fedlex.data.admin.ch/eli/oc/1973/605_605_605)) |
+| [0.946.296.651](0.946.296.651%20Accordo%20di%20commercio%20e%20di%20cooperazione%20economica%20con%20la%20Federazione%20Russa%20%28con%20Appendice%20e%20Protocollo%29.md) | Accordo di commercio e di cooperazione economica del 12 maggio 1994 tra la Confederazione Svizzera e la Federazione Russa (con Appendice e Protocollo) |  | 1995-07-01 | 1995-07-01 ([RU 1995 3973](https://fedlex.data.admin.ch/eli/oc/1995/3973_3973_3973)) |
 | [0.946.296.811](0.946.296.811%20Accordo%20concernente%20il%20commercio%2C%20la%20protezione%20degli%20investimenti%20e%20la%20cooperazione%20tecnica%20con%E2%80%A6%20%281962%29.md) | Accordo del 16 agosto 1962 concernente il commercio, la protezione degli investimenti e la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica del Senegal |  | 1964-08-13 | 1964-08-13 ([RU 1964 725](https://fedlex.data.admin.ch/eli/oc/1964/713_717_725)) |
 | [0.946.297.141](0.946.297.141%20Convenzione%20provvisoria%20sulle%20relazioni%20commerciali%20con%20la%20Svezia%20%281924%29.md) | Convenzione provvisoria del 20 marzo 1924 sulle relazioni commerciali fra la Svizzera e la Svezia |  | 1924-04-25 | 1924-04-25 ([RU 40 243](https://fedlex.data.admin.ch/eli/oc/40/249_239_243)) |
 | [0.946.297.142](0.946.297.142%20Accordo%20con%20il%20Regno%20di%20Svezia%20concernente%20gli%20scambi%20commerciali%20%281951%29.md) | Accordo del 20 giugno 1951 tra la Svizzera e il Regno di Svezia concernente gli scambi commerciali |  | 1951-06-01 | 1951-06-01 ([RU 1951 635](https://fedlex.data.admin.ch/eli/oc/1951/621_619_635)) |
