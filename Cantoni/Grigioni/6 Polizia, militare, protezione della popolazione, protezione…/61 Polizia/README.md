@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [613](613%20Corpo%20di%20polizia/) | Corpo di polizia | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="613%20Corpo%20di%20polizia/613.160%20Convenzione%20intercantonale%20sulla%20collaborazione%20di%20polizia.md">613.160</a> Convenzione intercantonale sulla collaborazione di polizia</details> |
+| [618](618%20Diritto%20degli%20stranieri/) | Diritto degli stranieri | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="618%20Diritto%20degli%20stranieri/618.170%20Tariffa%20degli%20emolumenti%20per%20l%27esame%20di%20richieste%20di%20stranieri%20relative%20al%20mercato%20del%20lavoro.md">618.170</a> Tariffa degli emolumenti per l&#x27;esame di richieste di stranieri relative al mercato del lavoro</details> |
