@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [0.632.315.14](0.632.315.14%20Protocollo%20concernente%20l%27applicazione%20al%20principato%20del%20Liechtenstein%20della%20Convenzione%E2%80%A6%20%281960%29.md) | Protocollo del 4 gennaio 1960 concernente l'applicazione al principato del Liechtenstein della Convenzione istitutiva dell'Associazione europea di libero scambio |  | 1960-05-03 | 1960-05-03 ([RU 1960 665](https://fedlex.data.admin.ch/eli/oc/1960/634_678_665)) |
 | [0.632.315.491](0.632.315.491%20Accordo%20tra%20gli%20Stati%20dell%27AELS%20e%20il%20Regno%20del%20Marocco%20%28con%20prot.%20d%27intesa%2C%20prot.%20e%20allegati%29.md) | Accordo del 19 giugno 1997 tra gli Stati dell'AELS e il Regno del Marocco (con prot. d'intesa, prot. e allegati) |  | 1999-12-01 | 1999-12-01 ([RU 2003 3153](https://fedlex.data.admin.ch/eli/oc/2003/433)) |
 | [0.632.315.491.1](0.632.315.491.1%20Accordo%20in%20forma%20di%20scambio%20di%20lettere%20con%20il%20Regno%20del%20Marocco%20relativo%20al%20commercio%E2%80%A6%20%28con%20all.%29.md) | Accordo in forma di scambio di lettere del 19 giugno 1997 tra la Confederazione Svizzera e il Regno del Marocco relativo al commercio dei prodotti agricoli (con all.) |  | 1999-12-01 | 1999-12-01 ([RU 2003 3152](https://fedlex.data.admin.ch/eli/oc/2003/432)) |
+| [0.632.315.631.1](0.632.315.631.1%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20gli%20Stati%E2%80%A6%20%28con%20atto%20finale%2C%20prot.%20d%27intesa%20e%20all.%29.md) | Accordo di libero scambio del 27 novembre 2000 tra gli Stati dell'AELS e gli Stati Uniti del Messico (con atto finale, prot. d'intesa e all.) |  | 2001-07-01 | 2001-07-01 ([RU 2003 2231](https://fedlex.data.admin.ch/eli/oc/2003/333)) |
 | [0.632.316.251](0.632.316.251%20Accordo%20interinale%20tra%20gli%20Stati%20dell%27AELS%20e%20l%27OLP%20per%20conto%E2%80%A6%20%28con%20prot.%2C%20prot.%20d%27intesa%20e%20all.%29.md) | Accordo interinale del 30 novembre 1998 tra gli Stati dell'AELS e l'OLP per conto dell'Autorità palestinese (con prot., prot. d'intesa e all.) |  | 1999-07-01 | 1999-07-01 ([RU 2004 3731](https://fedlex.data.admin.ch/eli/oc/2004/525)) |
 | [0.632.316.251.1](0.632.316.251.1%20Accordo%20in%20forma%20di%20scambio%20di%20lettere%20con%20l%27Autorit%C3%A0%20palestinese%20relativo%20al%20commercio%E2%80%A6%20%28con%20all.%29.md) | Accordo in forma di scambio di lettere del 30 novembre 1998 tra la Confederazione Svizzera e l'Autorità palestinese relativo al commercio dei prodotti agricoli (con all.) |  | 1999-07-01 | 1999-07-01 ([RU 2004 3729](https://fedlex.data.admin.ch/eli/oc/2004/524)) |
 | [0.632.317.631.1](0.632.317.631.1%20Accordo%20in%20forma%20di%20scambio%20di%20lettere%20con%20la%20Turchia%20relativo%20al%20commercio%20dei%20prodotti%E2%80%A6%20%28con%20all.%29.md) | Accordo in forma di scambio di lettere del 10 dicembre 1991 tra la Confederazione Svizzera e la Turchia relativo al commercio dei prodotti agricoli (con all.) |  | 1992-04-01 | 1992-04-01 ([RU 1993 170](https://fedlex.data.admin.ch/eli/oc/1993/171_171_170)) |
