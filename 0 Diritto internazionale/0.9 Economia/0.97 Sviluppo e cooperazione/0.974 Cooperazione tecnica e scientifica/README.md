@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Settori
 
@@ -20,6 +20,7 @@
 | [0.974.224.5](0.974.224.5%20Accordo%20quadro%20di%20cooperazione%20scientifica%20e%20tecnica%20con%20la%20Repubblica%20del%20Cile%20%281968%29.md) | Accordo quadro di cooperazione scientifica e tecnica del 5 dicembre 1968 tra la Confederazione Svizzera e la Repubblica del Cile |  | 1969-10-02 | 1969-10-02 ([RU 1969 1109](https://fedlex.data.admin.ch/eli/oc/1969/1087_1111_1109)) |
 | [0.974.226.3](0.974.226.3%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20della%20Colombia%20%281967%29.md) | Accordo di cooperazione tecnica e scientifica del 1<sup>o</sup> febbraio 1967 tra la Confederazione Svizzera e la Repubblica della Colombia |  | 1969-11-15 | 1969-11-15 ([RU 1970 242](https://fedlex.data.admin.ch/eli/oc/1970/238_242_242)) |
 | [0.974.242.3](0.974.242.3%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20il%20Governo%20dell%27India%20%281966%29.md) | Accordo di cooperazione tecnica e scientifica del 27 settembre 1966 tra la Confederazione Svizzera e il Governo dell'India |  | 1966-09-27 | 1966-09-27 ([RU 1966 1555](https://fedlex.data.admin.ch/eli/oc/1966/1517_1567_1555)) |
+| [0.974.247.2](0.974.247.2%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20del%20Kenya%20%281970%29.md) | Accordo di cooperazione tecnica e scientifica del 5 maggio 1970 tra la Confederazione Svizzera e la Repubblica del Kenya |  | 1970-05-05 | 1970-05-05 ([RU 1970 927](https://fedlex.data.admin.ch/eli/oc/1970/927_927_927)) |
 | [0.974.262.3](0.974.262.3%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20islamica%20del%20Pakistan%20%281966%29.md) | Accordo di cooperazione tecnica e scientifica del 24 novembre 1966 tra la Confederazione Svizzera e la Repubblica islamica del Pakistan |  | 1967-05-25 | 1967-05-25 ([RU 1967 1155](https://fedlex.data.admin.ch/eli/oc/1967/1121_1161_1155)) |
 | [0.974.264.1](0.974.264.1%20Accordo%20di%20cooperazione%20tecnica%20con%20il%20Governo%20della%20Repubblica%20del%20Per%C3%B9%20%281964%29.md) | Accordo di cooperazione tecnica del 9 settembre 1964 tra il Consiglio federale svizzero e il Governo della Repubblica del Perù |  | 1964-10-31 | 1964-10-31 ([RU 1965 991](https://fedlex.data.admin.ch/eli/oc/1965/992_1004_991)) |
 | [0.974.273.2](0.974.273.2%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20Unita%20di%20Tanzania%20%281966%29.md) | Accordo di cooperazione tecnica e scientifica del 21 ottobre 1966 tra la Confederazione Svizzera e la Repubblica Unita di Tanzania |  | 1966-10-21 | 1966-10-21 ([RU 1967 1189](https://fedlex.data.admin.ch/eli/oc/1967/1155_1195_1189)) |
