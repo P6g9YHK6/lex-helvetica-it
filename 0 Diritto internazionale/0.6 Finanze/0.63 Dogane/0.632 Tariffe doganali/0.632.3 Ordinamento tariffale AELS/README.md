@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -27,5 +27,6 @@
 | [0.632.316.251.1](0.632.316.251.1%20Accordo%20in%20forma%20di%20scambio%20di%20lettere%20con%20l%27Autorit%C3%A0%20palestinese%20relativo%20al%20commercio%E2%80%A6%20%28con%20all.%29.md) | Accordo in forma di scambio di lettere del 30 novembre 1998 tra la Confederazione Svizzera e l'Autorità palestinese relativo al commercio dei prodotti agricoli (con all.) |  | 1999-07-01 | 1999-07-01 ([RU 2004 3729](https://fedlex.data.admin.ch/eli/oc/2004/524)) |
 | [0.632.316.891.1](0.632.316.891.1%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20la%20Repubblica%20di%20Singapore%20%28con%20Prot.%20e%20all.%29.md) | Accordo di libero scambio del 26 giugno 2002 tra gli Stati dell'AELS e la Repubblica di Singapore (con Prot. e all.) |  | 2003-01-01 | 2003-01-01 ([RU 2003 2019](https://fedlex.data.admin.ch/eli/oc/2003/308)) |
 | [0.632.316.891.11](0.632.316.891.11%20Accordo%20agricolo%20con%20la%20Repubblica%20di%20Singapore%20%28con%20All.%29.md) | Accordo agricolo del 26 giugno 2002 fra la Confederazione Svizzera e la Repubblica di Singapore (con All.) |  | 2003-01-01 | 2003-01-01 ([RU 2003 2018](https://fedlex.data.admin.ch/eli/oc/2003/307)) |
+| [0.632.317.411](0.632.317.411%20Accordo%20tra%20gli%20Stati%20dell%27AELS%20e%20la%20Repubblica%20federativa%20ceca%E2%80%A6%20%28con%20Protocollo%2C%20Acc.%20e%20All.%29.md) | Accordo del 20 marzo 1992 tra gli Stati dell'AELS e la Repubblica federativa ceca e slovacca (con Protocollo, Acc. e All.) |  | 1992-12-01 | 2004-04-30 ([RU 1993 1282](https://fedlex.data.admin.ch/eli/oc/1993/1282_1282_1282)) |
 | [0.632.317.631](0.632.317.631%20Accordo%20tra%20i%20Paesi%20dell%27AELS%20e%20la%20Turchia%20%28con%20Prot.%20d%27intesa%2C%20Prot.%20e%20All.%29%20%281991%29.md) | Accordo del 10 dicembre 1991 tra i Paesi dell'AELS e la Turchia (con Prot. d'intesa, Prot. e All.) |  | 1992-04-01 | 2004-02-09 ([RU 2004 5169](https://fedlex.data.admin.ch/eli/oc/2004/797)) |
 | [0.632.317.631.1](0.632.317.631.1%20Accordo%20in%20forma%20di%20scambio%20di%20lettere%20con%20la%20Turchia%20relativo%20al%20commercio%20dei%20prodotti%E2%80%A6%20%28con%20all.%29%20%281991%29.md) | Accordo in forma di scambio di lettere del 10 dicembre 1991 tra la Confederazione Svizzera e la Turchia relativo al commercio dei prodotti agricoli (con all.) |  | 1992-04-01 | 1992-04-01 ([RU 1993 170](https://fedlex.data.admin.ch/eli/oc/1993/171_171_170)) |
