@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20260308/it"
-version_date: "2026-03-08"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20290101/it"
+version_date: "2029-01-01"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Costituzione federale della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 8 marzo 2026)
+del 18 aprile 1999 (Stato 1° gennaio 2029)
 
 **Preambolo**
 
@@ -1542,7 +1542,11 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 <sup>2</sup> Per quanto compatibile con il tipo di imposta, in tale ambito vanno osservati in particolare i principi della generalità e dell’uniformità dell’imposizione, come pure il principio dell’imposizione secondo la capacità economica.
 
+<sup>2bis</sup> In materia di imposta immobiliare sulle abitazioni secondarie prevalentemente a uso proprio, entro i limiti della legislazione federale i Cantoni possono derogare ai principi di cui al capoverso 2 a condizione che il valore locativo delle abitazioni secondarie a uso proprio non sia assoggettato a imposta da parte della Confederazione e dei Cantoni.[^art_127-1]
+
 <sup>3</sup> La doppia imposizione intercantonale è vietata. La Confederazione prende i provvedimenti necessari.
+
+[^art_127-1]: Accettato nella [votazione popolare del 28 set. 2025](http://www.bk.admin.ch/ch/i/pore/va/20250928/index.html), in vigore dal 1° gen. 2029 (DF del 20 dic. 2024, DFC del 30 apr. 2026, DCF de 1° apr. 2026; [RU **2026** 212](https://fedlex.data.admin.ch/eli/oc/2026/212); [FF **2024** 1773](https://fedlex.data.admin.ch/eli/fga/2024/1773), [2101](https://fedlex.data.admin.ch/eli/fga/2024/2101); [**2025** 17](https://fedlex.data.admin.ch/eli/fga/2025/17); [**2026** 1165](https://fedlex.data.admin.ch/eli/fga/2026/1165)).
 
 #### Art. 128 Imposte dirette[^art_128-1]* <a id="art-128"></a>
 
@@ -2360,8 +2364,8 @@ La facoltà di riscuotere l’imposta federale diretta decade alla fine del 2035
 [^14_disposizioni_transitorie_ad_art_130_i-3]: Accettato nella [votazione popolare del 4 mar. 2018](http://www.bk.admin.ch/ch/i/pore/va/20180304/index.html), in vigore dal 1° gen. 2021 (DF del 16. giu. 2017, DCF del 13 feb. 2019 – [RU **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [FF **2016** 5609](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 3611](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2297](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
 [^14_disposizioni_transitorie_ad_art_130_i-4]: Accettato nella [votazione popolare del 26 set. 2009](http://www.bk.admin.ch/ch/i/pore/va/20090926/index.html), in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – [RU **2010** 3821](https://fedlex.data.admin.ch/eli/oc/2010/542); [FF **2005** 4151](https://fedlex.data.admin.ch/eli/fga/2005/721), [**2008** 4573](https://fedlex.data.admin.ch/eli/fga/2008/933), [**2009** 3753](https://fedlex.data.admin.ch/eli/fga/2009/772)[3759](https://fedlex.data.admin.ch/eli/fga/2009/774)[3761](https://fedlex.data.admin.ch/eli/fga/2009/775)[7599](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
 [^14_disposizioni_transitorie_ad_art_130_i-5]: [RS **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)
-[^14_disposizioni_transitorie_ad_art_130_i-6]: Accettato nella [votazione popolare del 9 feb. 2014](http://www.bk.admin.ch/ch/i/pore/va/20140209/index.html), in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – [RU **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 5843](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1283](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4003](https://fedlex.data.admin.ch/eli/fga/2013/897)5646, [**2014** 3507](https://fedlex.data.admin.ch/eli/fga/2014/970)[3511](https://fedlex.data.admin.ch/eli/fga/2014/972)).
-[^14_disposizioni_transitorie_ad_art_130_i-7]: Accettato nella [votazione popolare del 9 feb. 2014](http://www.bk.admin.ch/ch/i/pore/va/20140209/index.html), in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – [RU **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 5843](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1283](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4003](https://fedlex.data.admin.ch/eli/fga/2013/897)5646, [**2014** 3507](https://fedlex.data.admin.ch/eli/fga/2014/970)[3511](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^14_disposizioni_transitorie_ad_art_130_i-6]: Accettato nella [votazione popolare del 9 feb. 2014](http://www.bk.admin.ch/ch/i/pore/va/20140209/index.html), in vigore dal 1° gen. 2016 (DF del20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – [RU **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 5843](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1283](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4003](https://fedlex.data.admin.ch/eli/fga/2013/897)5646, [**2014** 3507](https://fedlex.data.admin.ch/eli/fga/2014/970)[3511](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^14_disposizioni_transitorie_ad_art_130_i-7]: Accettato nella [votazione popolare del 9 feb. 2014](http://www.bk.admin.ch/ch/i/pore/va/20140209/index.html), in vigore dal 1° gen. 2016 (DF del20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – [RU **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 5843](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1283](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4003](https://fedlex.data.admin.ch/eli/fga/2013/897)5646, [**2014** 3507](https://fedlex.data.admin.ch/eli/fga/2014/970)[3511](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 [^x-4]: Abrogato dalla [votazione popolare del 4 mar. 2018](http://www.bk.admin.ch/ch/i/pore/va/20180304/index.html), con effetto dal 1° gen. 2021 (DF del 16. giu. 2017, DCF del 13 feb. 2019 – [RU **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [FF **2016** 5609](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 3611](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2297](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
 
 #### …[^x-5]
@@ -2588,7 +2592,7 @@ Le indicazioni sono solo informali e non sono giuridicamente vincolanti.
 
 **Abitazioni** 41, 108–109
 
-**Abitazioni** **secondarie** *75b*
+**Abitazioni** **secondarie** 75*b*, 127
 
 **Abrogazione** della Costituzione federale del 29 maggio 1874 cifra II
 
@@ -3730,6 +3734,8 @@ Imposta
 - – sul valore aggiunto 130, 134, 196 n. 14
 - – sulla birra 131
 - – sulle automobili 131
+
+Imposta immobiliare sulle abitazioni secondarie 127
 
 Imposte
 
