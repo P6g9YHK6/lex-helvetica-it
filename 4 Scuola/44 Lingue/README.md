@@ -16,4 +16,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [447.11](447.11%20Regolamento%20della%20Fondazione%20Pro%20Helvetia.md) | Regolamento della Fondazione Pro Helvetia del 24 gennaio 2002 |  | 2002-03-14 | 2002-03-14 ([RU 2002 4191](https://fedlex.data.admin.ch/eli/oc/2002/677)) |
-| [447.12](447.12%20Regolamento%20concernente%20i%20sussidi%20della%20fondazione%20Pro%20Helvetia%20%28Regolamento%20dei%20sussidi%29.md) | Regolamento del 20 novembre 1997 concernente i sussidi della fondazione Pro Helvetia (Regolamento dei sussidi) |  | 1998-12-07 | 1998-12-07 ([RU 1999 873](https://fedlex.data.admin.ch/eli/oc/1999/124)) |
+| [447.12](447.12%20Ordinanza%20sui%20sussidi%20della%20Fondazione%20Pro%20Helvetia%20%28Ordinanza%20sui%20sussidi%20di%20Pro%20Helvetia%29.md) | Ordinanza del 22 agosto 2002 sui sussidi della Fondazione Pro Helvetia (Ordinanza sui sussidi di Pro Helvetia) |  | 2003-01-01 | 2003-01-01 ([RU 2003 13](https://fedlex.data.admin.ch/eli/oc/2003/3)) |
