@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.672.913.61](0.672.913.61%20Convenzione%20con%20la%20Repubblica%20federale%20di%20Germania%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%E2%80%A6%20%281978%29.md) | Convenzione del 30 novembre 1978 tra la Confederazione Svizzera e la Repubblica federale di Germania per evitare le doppie imposizioni in materia di imposte sulle successioni |  | 1980-09-28 | 1980-09-28 ([RU 1980 1416](https://fedlex.data.admin.ch/eli/oc/1980/1416_1416_1416)) |
 | [0.672.916.311](0.672.916.311%20Accordo%20con%20l%27Austria%20circa%20le%20modalit%C3%A0%20di%20sgravio%20per%20dividendi%2C%20interessi%20e%20diritti%20di%20licenza%20%281974%29.md) | Accordo del 5/6 dicembre 1974 tra la Svizzera e l'Austria circa le modalità di sgravio per dividendi, interessi e diritti di licenza |  | 1975-02-03 | 1975-02-03 ([RU 1975 164](https://fedlex.data.admin.ch/eli/oc/1975/164_164_164)) |
 | [0.672.916.32](0.672.916.32%20Convenzione%20con%20la%20Repubblica%20d%27Austria%20intesa%20a%20evitare%20la%20doppia%20imposizione%20in%20materia%E2%80%A6%20%281974%29.md) | Convenzione del 30 gennaio 1974 tra la Confederazione Svizzera e la Repubblica d'Austria intesa a evitare la doppia imposizione in materia di imposte sulle successioni |  | 1974-12-04 | 1974-12-04 ([RU 1974 2083](https://fedlex.data.admin.ch/eli/oc/1974/2083_2083_2083)) |
 | [0.672.917.21](0.672.917.21%20Convenzione%20con%20il%20Regno%20del%20Belgio%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%20d%27imposte%E2%80%A6%20%281978%29.md) | Convenzione del 28 agosto 1978 tra la Confederazione Svizzera e il Regno del Belgio per evitare le doppie imposizioni in materia d'imposte sul reddito e sul patrimonio |  | 1980-09-26 | 1980-09-26 ([RU 1980 1456](https://fedlex.data.admin.ch/eli/oc/1980/1456_1456_1456)) |
