@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -15,4 +15,5 @@
 | [916.405.4](916.405.4%20Ordinanza%20sull%27aiuto%20al%20Servizio%20consultivo%20e%20sanitario%20in%20materia%20di%20allevamento%20di%20piccoli%E2%80%A6%20%28OSSPR%29.md) | Ordinanza del 13 gennaio 1999 sull'aiuto al Servizio consultivo e sanitario in materia di allevamento di piccoli ruminanti (OSSPR) | OSSPR | 1999-02-01 | 2003-05-01 ([RU 2003 956](https://fedlex.data.admin.ch/eli/oc/2003/172)) |
 | [916.441.22](916.441.22%20Ordinanza%20concernente%20l%27eliminazione%20dei%20rifiuti%20di%20origine%20animale%20%28OERA%29%20%281993%29.md) | Ordinanza del 3 febbraio 1993 concernente l'eliminazione dei rifiuti di origine animale (OERA) | OERA | 1993-03-01 | 2003-01-01 ([RU 2002 4325](https://fedlex.data.admin.ch/eli/oc/2002/702)) |
 | [916.443.11](916.443.11%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20e%20prodotti%20animali%20%28OITE%29%20%281988%29.md) | Ordinanza del 20 aprile 1988 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali (OITE) | OITE | 1988-06-01 | 2003-07-01 ([RU 2003 1598](https://fedlex.data.admin.ch/eli/oc/2003/247)) |
+| [916.443.40](916.443.40%20Ordinanza%20dell%27UFV%20%282-04%29%20concernente%20misure%20provvisoire%20al%20confine%20per%20la%20lotta%20contro%20la%20peste%E2%80%A6%20%282004-111%29.md) | Ordinanza dell'UFV (2/04) del 16 febbraio 2004 concernente misure provvisoire al confine per la lotta contro la peste aviaria |  | 2004-02-17 | 2004-02-17 ([RU 2004 1035](https://fedlex.data.admin.ch/eli/oc/2004/111)) |
 | [916.472](916.472%20Ordinanza%20sulle%20tasse%20dell%27Ufficio%20federale%20della%20sicurezza%E2%80%A6%20%28Ordinanza%20sulle%20tasse%20dell%27USAV%29.md) | Ordinanza del 30 ottobre 1985 sulle tasse dell'Ufficio federale della sicurezza alimentare e di veterinaria (Ordinanza sulle tasse dell'USAV) |  | 1986-01-01 | 2003-07-01 ([RU 2003 1598](https://fedlex.data.admin.ch/eli/oc/2003/247)) |
