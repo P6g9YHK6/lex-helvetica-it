@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 77](https://img.shields.io/badge/Atti-77-A3261F)
+![Atti: 78](https://img.shields.io/badge/Atti-78-A3261F)
 
 ## Atti
 
@@ -60,6 +60,7 @@
 | [0.975.257.7](0.975.257.7%20Accordo%20con%20la%20Repubblica%20di%20Namibia%20concernente%20la%20promozione%20e%20la%20protezione%E2%80%A6%20%28con%20protocollo%29.md) | Accordo del 1° agosto 1994 tra la Confederazione Svizzera e la Repubblica di Namibia concernente la promozione e la protezione reciproche degli investimenti (con protocollo) |  | 2000-04-26 | 2000-04-26 ([RU 2003 1551](https://fedlex.data.admin.ch/eli/oc/2003/243)) |
 | [0.975.258.5](0.975.258.5%20Accordo%20con%20la%20Repubblica%20di%20Nicaragua%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281998%29.md) | Accordo del 30 novembre 1998 tra la Confederazione Svizzera e la Repubblica di Nicaragua concernente la promozione e la protezione reciproche degli investimenti |  | 2000-05-02 | 2000-05-02 ([RU 2001 2317](https://fedlex.data.admin.ch/eli/oc/2001/337)) |
 | [0.975.259.4](0.975.259.4%20Accordo%20con%20la%20Repubblica%20federale%20della%20Nigeria%20concernente%20la%20promozione%20e%20la%20protezione%E2%80%A6%20%282000%29.md) | Accordo del 30 novembre 2000 tra la Confederazione Svizzera e la Repubblica federale della Nigeria concernente la promozione e la protezione reciproche degli investimenti |  | 2003-04-01 | 2003-04-01 ([RU 2004 4149](https://fedlex.data.admin.ch/eli/oc/2004/618)) |
+| [0.975.261.6](0.975.261.6%20Accordo%20con%20il%20Governo%20del%20Sultanato%20di%20Oman%20concernente%20la%20promozione%20e%20la%20protezione%E2%80%A6%20%282004%29.md) | Accordo del 17 agosto 2004 tra il Consiglio federale svizzero e il Governo del Sultanato di Oman concernente la promozione e la protezione reciproche degli investimenti |  | 2005-01-18 | 2005-01-18 ([RU 2005 929](https://fedlex.data.admin.ch/eli/oc/2005/101)) |
 | [0.975.261.8](0.975.261.8%20Convenzione%20con%20la%20Repubblica%20dell%27Uganda%20concernente%20l%27incoraggiamento%20e%20la%20reciproca%E2%80%A6%20%28con%20Protocollo%29.md) | Convenzione del 23 agosto 1971 tra la Confederazione Svizzera e la Repubblica dell'Uganda concernente l'incoraggiamento e la reciproca protezione degli investimenti (con Protocollo) |  | 1972-05-08 | 1972-05-08 ([RU 1972 2301](https://fedlex.data.admin.ch/eli/oc/1972/2471_2524_2301)) |
 | [0.975.262.1](0.975.262.1%20Accordo%20con%20la%20Repubblica%20dell%27Uzbekistan%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281993%29.md) | Accordo del 16 aprile 1993 tra la Confederazione svizzera e la Repubblica dell'Uzbekistan concernente la promozione e la protezione reciproche degli investimenti |  | 1993-11-05 | 1993-11-05 ([RU 1999 2111](https://fedlex.data.admin.ch/eli/oc/1999/329)) |
 | [0.975.262.3](0.975.262.3%20Accordo%20con%20la%20Repubblica%20Islamica%20del%20Pakistan%20concernente%20la%20promozione%20e%20la%20protezione%E2%80%A6%20%281995%29.md) | Accordo dell' 11 luglio 1995 tra la Confederazione Svizzera e la Repubblica Islamica del Pakistan concernente la promozione e la protezione reciproche degli investimenti |  | 1996-05-06 | 1996-05-06 ([RU 1998 2601](https://fedlex.data.admin.ch/eli/oc/1998/2601_2601_2601)) |
