@@ -101,7 +101,7 @@ Gli atti pubblicati ma non ancora in vigore attendono come pull request in [lex-
 
 | Atti | Cronologia dal | Atti modificatori |
 |---|---|---|
-| 2 | 1875 | 2 |
+| 3 | 1875 | 3 |
 
 ## Licenza e responsabilità
 
@@ -114,4 +114,4 @@ Fa parte di [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), che cont
 | RS | Settore | Atti |
 |---|---|---|
 | [0](0%20Diritto%20internazionale/) | Diritto internazionale | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0%20Diritto%20internazionale/0.1%20Diritto%20internazionale%20pubblico%20generale/">0.1</a> Diritto internazionale pubblico generale (1)</details> |
-| [1](1%20Stato/) | Stato - Popolo - Autorità | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="1%20Stato/11%20Stemma/">11</a> Stemma. Sede della Confederazione. Festa nazionale (1)</details> |
+| [1](1%20Stato/) | Stato - Popolo - Autorità | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="1%20Stato/11%20Stemma/">11</a> Stemma. Sede della Confederazione. Festa nazionale (2)</details> |
