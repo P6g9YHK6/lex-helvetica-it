@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Settori
 
@@ -15,6 +15,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.142.111.631.7](0.142.111.631.7%20Dichiarazione%20con%20l%27Austria-Ungheria%20sulla%20riaccettazione%20di%20gi%C3%A0%20prima%20attinenti%20%281887%29.md) | Dichiarazione del 21/28 ottobre 1887 tra la Svizzera e l'Austria-Ungheria sulla riaccettazione di già prima attinenti |  | 1887-10-28 | 1887-10-28 ([RU 10 303](https://fedlex.data.admin.ch/eli/oc/10/303_266_303)) |
+| [0.142.111.631.8](0.142.111.631.8%20Dichiarazione%20con%20l%27Austria%20circa%20il%20diritto%20reciproco%20di%20rimpatrio%20sulla%20linea%20ferroviaria%20St.%E2%80%A6%20%281911%29.md) | Dichiarazione del 15 marzo 1911 fra la Svizzera e l'Austria circa il diritto reciproco di rimpatrio sulla linea ferroviaria St. Margrethen-Bregenz |  | 1911-03-15 | 1911-03-15 ([RU 27 193](https://fedlex.data.admin.ch/eli/oc/27/135_123_193)) |
 | [0.142.111.721](0.142.111.721%20Trattato%20di%20domicilio%20con%20il%20Belgio%20%281887%29.md) | Trattato di domicilio del 4 giugno 1887 tra la Svizzera e il Belgio |  | 1888-06-07 | 1888-06-07 ([RU 10 594](https://fedlex.data.admin.ch/eli/oc/10/594_540_594)) |
 | [0.142.112.631](0.142.112.631%20Trattato%20d%27amicizia%2C%20di%20domicilio%20e%20di%20commercio%20con%20la%20Colombia%20%281908%29.md) | Trattato d'amicizia, di domicilio e di commercio del 14 marzo 1908 tra la Svizzera e la Colombia |  | 1909-10-02 | 1909-10-02 ([RU 25 563](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
 | [0.142.113.271](0.142.113.271%20Trattato%20d%27amicizia%2C%20di%20domicilio%20e%20di%20commercio%20con%20la%20Repubblica%20dell%27Equatore%20%281888%29.md) | Trattato d'amicizia, di domicilio e di commercio del 22 giugno 1888 tra la Svizzera e la Repubblica dell'Equatore |  | 1889-10-21 | 1889-10-21 ([RU 11 210](https://fedlex.data.admin.ch/eli/oc/11/210_195_210)) |
