@@ -2,12 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 44](https://img.shields.io/badge/Atti-44-A3261F)
+![Atti: 45](https://img.shields.io/badge/Atti-45-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [0.72](0.72%20Lavori%20pubblici/) | Lavori pubblici | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="0.72%20Lavori%20pubblici/0.721%20Polizia%20delle%20acque%20ed%20economia%20idrica/">0.721</a> Polizia delle acque ed economia idrica (6)</details> |
-| [0.74](0.74%20Trasporti%20e%20comunicazioni/) | Trasporti e comunicazioni | <details><summary>32 atti, mostra il contenuto</summary>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.740%20Ordinamento%20generale%20e%20trasporto%20combinato/">0.740</a> Ordinamento generale e trasporto combinato (1)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.741%20Circolazione%20stradale/">0.741</a> Circolazione stradale (6)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.742%20Ferrovie/">0.742</a> Ferrovie (19)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.747%20Navigazione/">0.747</a> Navigazione (3)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.748%20Aviazione/">0.748</a> Aviazione (3)</details> |
+| [0.74](0.74%20Trasporti%20e%20comunicazioni/) | Trasporti e comunicazioni | <details><summary>33 atti, mostra il contenuto</summary>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.740%20Ordinamento%20generale%20e%20trasporto%20combinato/">0.740</a> Ordinamento generale e trasporto combinato (1)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.741%20Circolazione%20stradale/">0.741</a> Circolazione stradale (6)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.742%20Ferrovie/">0.742</a> Ferrovie (20)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.747%20Navigazione/">0.747</a> Navigazione (3)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.748%20Aviazione/">0.748</a> Aviazione (3)</details> |
 | [0.78](0.78%20Poste%20e%20telecomunicazioni/) | Poste e telecomunicazioni | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="0.78%20Poste%20e%20telecomunicazioni/0.783%20Poste/">0.783</a> Poste (4)<br>📂 <a href="0.78%20Poste%20e%20telecomunicazioni/0.784%20Telecomunicazioni/">0.784</a> Telecomunicazioni (2)</details> |
