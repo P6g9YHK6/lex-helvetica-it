@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [281.33](281.33%20Regolamento%20sulla%20conservazione%20dei%20documenti%20relativi%20alle%20esecuzioni%20e%20ai%20fallimenti%20%28RCDoc%29.md) | Regolamento del 5 giugno 1996 sulla conservazione dei documenti relativi alle esecuzioni e ai fallimenti (RCDoc) | RCDoc | 1997-01-01 | 1997-01-01 ([RU 1996 2895](https://fedlex.data.admin.ch/eli/oc/1996/2895_2895_2895)) |
 | [281.41](281.41%20Ordinanza%20concernente%20il%20pignoramento%20e%20la%20realizzazione%20di%20diritti%20in%20comunione%20%28ODiC%29.md) | Ordinanza del 17 gennaio 1923 concernente il pignoramento e la realizzazione di diritti in comunione (ODiC) | ODiC | 1923-04-01 | 1997-01-01 ([RU 1996 2897](https://fedlex.data.admin.ch/eli/oc/1996/2897_2897_2897)) |
 | [281.51](281.51%20Regolamento%20concernente%20il%20pignoramento%2C%20il%20sequestro%20e%20la%20realizzazione%20di%20diritti%20derivanti%E2%80%A6%20%28RPAss%29.md) | Regolamento del 10 maggio 1910 concernente il pignoramento, il sequestro e la realizzazione di diritti derivanti da polizze d'assicurazione, a termini della legge federale del  2 aprile 1908 sui contratti d'assicurazione (RPAss) | RPAss | 1910-07-01 | 1997-01-01 ([RU 1996 2917](https://fedlex.data.admin.ch/eli/oc/1996/2917_2917_2917)) |
+| [281.52](281.52%20Regolamento%20del%20Tribunale%20federale%20sul%20fallimento%20della%20societ%C3%A0%20cooperativa%20%28RFCoop%29.md) | Regolamento del Tribunale federale del 20 dicembre 1937 sul fallimento della società cooperativa (RFCoop) | RFCoop | 1938-01-12 | 1997-01-01 ([RU 1996 2920](https://fedlex.data.admin.ch/eli/oc/1996/2920_2920_2920)) |
