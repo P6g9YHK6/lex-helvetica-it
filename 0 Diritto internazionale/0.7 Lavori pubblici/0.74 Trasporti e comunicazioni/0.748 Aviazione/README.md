@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 64](https://img.shields.io/badge/Atti-64-A3261F)
+![Atti: 65](https://img.shields.io/badge/Atti-65-A3261F)
 
 ## Atti
 
@@ -71,4 +71,5 @@
 | [0.748.132.63](0.748.132.63%20Accordo%20sul%20finanziamento%20collettivo%20di%20taluni%20servizi%20di%20navigazione%20aerea%20in%20Islanda%20%28con%20all.%29.md) | Accordo del 25 settembre 1956 sul finanziamento collettivo di taluni servizi di navigazione aerea in Islanda (con all.) |  | 1958-06-06 | 1989-11-17 ([RU 2005 2075](https://fedlex.data.admin.ch/eli/oc/2005/334)) |
 | [0.748.213.11](0.748.213.11%20Accordo%20multilaterale%20concernente%20i%20certificati%20di%20navigabilit%C3%A0%20degli%20aeromobili%20importati%20%281960%29.md) | Accordo multilaterale del 22 aprile 1960 concernente i certificati di navigabilità degli aeromobili importati |  | 1961-10-20 | 1972-06-01 ([RU 1961 948](https://fedlex.data.admin.ch/eli/oc/1961/911_928_948)) |
 | [0.748.213.193.36](0.748.213.193.36%20Accordo%20con%20gli%20Stati%20Uniti%20d%27America%20concernente%20i%20certificati%20di%20navigabilit%C3%A0%20degli%20aeromobili%E2%80%A6%20%281961%29.md) | Accordo del 13 ottobre 1961 tra la Svizzera e gli Stati Uniti d'America concernente i certificati di navigabilità degli aeromobili importati |  | 1962-11-21 | 1977-01-07 ([RU 1962 1693](https://fedlex.data.admin.ch/eli/oc/1962/1613_1671_1693)) |
+| [0.748.410](0.748.410%20Convenzione%20per%20l%27unificazione%20di%20alcune%20norme%20sul%20trasporto%20aereo%20internazionale%20%28con%20Protocollo%20add.%29.md) | Convenzione del 12 ottobre 1929 per l'unificazione di alcune norme sul trasporto aereo internazionale (con Protocollo add.) |  | 1934-08-07 | 1996-02-15 ([RU 2003 157](https://fedlex.data.admin.ch/eli/oc/2003/20)) |
 | [0.748.410.3](0.748.410.3%20Protocollo%20aggiuntivo%20n.%201%20che%20modifica%20la%20Convenzione%20per%20l%27unificazione%20di%20alcune%20norme%E2%80%A6%20%281975%29.md) | Protocollo aggiuntivo n. 1 del 25 settembre 1975 che modifica la Convenzione per l'unificazione di alcune norme relative al trasporto aereo internazionale firmata a Varsavia il 12 ottobre 1929 |  | 1996-02-15 | 1996-02-15 ([RU 2003 157](https://fedlex.data.admin.ch/eli/oc/2003/20)) |
