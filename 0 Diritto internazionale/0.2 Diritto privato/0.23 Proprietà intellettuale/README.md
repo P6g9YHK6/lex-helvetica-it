@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 37](https://img.shields.io/badge/Atti-37-A3261F)
+![Atti: 38](https://img.shields.io/badge/Atti-38-A3261F)
 
 ## Settori
 
@@ -12,3 +12,9 @@
 | [0.231](0.231%20Diritto%20d%27autore/) | Diritto d'autore | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.231%20Diritto%20d%27autore/0.231.172%20Convenzione%20per%20la%20protezione%20dei%20produttori%20di%20fonogrammi%20contro%20la%20riproduzione%20non%E2%80%A6%20%281971%29.md">0.231.172</a> Convenzione del 29 ottobre 1971 per la protezione dei produttori di fonogrammi contro la riproduzione non autorizzata dei loro fonogrammi</details> |
 | [0.232](0.232%20Propriet%C3%A0%20industriale/) | Proprietà industriale | <details><summary>34 atti, mostra il contenuto</summary>📂 <a href="0.232%20Propriet%C3%A0%20industriale/0.232.0%20In%20generale/">0.232.0</a> In generale (1)<br>📂 <a href="0.232%20Propriet%C3%A0%20industriale/0.232.1%20Indicazioni%20di%20provenienza%2C%20marche%2C%20disegni%2C%20brevetti%E2%80%A6/">0.232.1</a> Indicazioni di provenienza, marche, disegni, brevetti d&#x27;invenzione, protezione delle novità vegetali (33)</details> |
 | [0.235](0.235%20Protezione%20dei%20dati/) | Protezione dei dati | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.235%20Protezione%20dei%20dati/0.235.1%20Convenzione%20per%20la%20protezione%20delle%20persone%20in%20relazione%20all%27elaborazione%20automatica%20dei%20dati%E2%80%A6%20%281981%29.md">0.235.1</a> Convenzione del 28 gennaio 1981 per la protezione delle persone in relazione all&#x27;elaborazione automatica dei dati a carattere personale</details> |
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [0.230](0.230%20Convenzione%20istitutiva%20dell%27Organizzazione%20Mondiale%20della%20propriet%C3%A0%20Intellettuale%20%281967%29.md) | Convenzione del 14 luglio 1967 istitutiva dell'Organizzazione Mondiale della proprietà Intellettuale |  | 1970-04-26 | 2003-08-25 ([RU 2003 4051](https://fedlex.data.admin.ch/eli/oc/2003/593)) |
