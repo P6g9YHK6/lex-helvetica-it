@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
+![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
 
 ## Settori
 
@@ -11,6 +11,7 @@
 | [0.1](0.1%20Diritto%20internazionale%20pubblico%20generale/) | Diritto internazionale pubblico generale | <details><summary>9 atti, mostra il contenuto</summary>📂 <a href="0.1%20Diritto%20internazionale%20pubblico%20generale/0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/">0.13</a> Confederazione, Cantoni e Stati finitimi (2)<br>📂 <a href="0.1%20Diritto%20internazionale%20pubblico%20generale/0.14%20Cittadinanza/">0.14</a> Cittadinanza. Domicilio e dimora (6)<br>📂 <a href="0.1%20Diritto%20internazionale%20pubblico%20generale/0.19%20Relazioni%20diplomatiche%20e%20consolari/">0.19</a> Relazioni diplomatiche e consolari. Missioni speciali. Organizzazioni internazionali. Componimento dei conflitti. Riconduzione di accordi (1)</details> |
 | [0.2](0.2%20Diritto%20privato/) | Diritto privato - Procedura civile - Esecuzione | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="0.2%20Diritto%20privato/0.21%20Diritto%20delle%20persone%2C%20di%20famiglia%20e%20successorio/">0.21</a> Diritto delle persone, di famiglia e successorio. Diritti reali (1)<br>📂 <a href="0.2%20Diritto%20privato/0.23%20Propriet%C3%A0%20intellettuale/">0.23</a> Proprietà intellettuale (1)<br>📂 <a href="0.2%20Diritto%20privato/0.27%20Procedura%20civile/">0.27</a> Procedura civile (1)</details> |
 | [0.3](0.3%20Diritto%20penale/) | Diritto penale - Assistenza giudiziaria | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.3%20Diritto%20penale/0.35%20Assistenza%20giudiziaria/">0.35</a> Assistenza giudiziaria. Estradizione (1)</details> |
+| [0.4](0.4%20Scuola/) | Scuola - Scienza - Cultura | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.4%20Scuola/0.41%20Scuola/">0.41</a> Scuola (1)</details> |
 | [0.6](0.6%20Finanze/) | Finanze | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.6%20Finanze/0.63%20Dogane/">0.63</a> Dogane (1)</details> |
 | [0.7](0.7%20Lavori%20pubblici/) | Lavori pubblici - Energie - Trasporti e comunicazioni | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="0.7%20Lavori%20pubblici/0.74%20Trasporti%20e%20comunicazioni/">0.74</a> Trasporti e comunicazioni (6)</details> |
 | [0.8](0.8%20Sanit%C3%A0/) | Sanità - Lavoro - Sicurezza sociale | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="0.8%20Sanit%C3%A0/0.81%20Sanit%C3%A0/">0.81</a> Sanità (4)<br>📂 <a href="0.8%20Sanit%C3%A0/0.85%20Assistenza/">0.85</a> Assistenza (1)</details> |
