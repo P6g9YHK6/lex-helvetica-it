@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [232.11](232.11%20Legge%20federale%20sulla%20protezione%20dei%20marchi%20e%20delle%20indicazioni%E2%80%A6%20%28Legge%20sulla%20protezione%20dei%20marchi%2C%20LPM%29.md) | Legge federale del 28 agosto 1992 sulla protezione dei marchi e delle indicazioni di provenienza (Legge sulla protezione dei marchi, LPM) | LPM | 1993-04-01 | 2001-01-01 ([RU 2000 2355](https://fedlex.data.admin.ch/eli/oc/2000/374)) |
 | [232.111](232.111%20Ordinanza%20sulla%20protezione%20dei%20marchi%20e%20delle%20indicazioni%20di%20provenienza%20%28OPM%29.md) | Ordinanza del 23 dicembre 1992 sulla protezione dei marchi e delle indicazioni di provenienza (OPM) | OPM | 1993-04-01 | 2002-07-01 ([RU 2002 1119](https://fedlex.data.admin.ch/eli/oc/2002/182)) |
 | [232.119](232.119%20Ordinanza%20concernente%20l%27utilizzazione%20della%20designazione%20%C2%ABSvizzera%C2%BB%20per%20gli%20orologi.md) | Ordinanza del 23 dicembre 1971 concernente l'utilizzazione della designazione «Svizzera» per gli orologi |  | 1972-01-01 | 1995-05-01 ([RU 1995 1218](https://fedlex.data.admin.ch/eli/oc/1995/1218_1218_1218)) |
+| [232.121](232.121%20Ordinanza%20sulla%20protezione%20del%20design%20%28Ordinanza%20sul%20design%2C%20ODes%29.md) | Ordinanza dell' 8 marzo 2002 sulla protezione del design (Ordinanza sul design, ODes) | ODes | 2002-07-01 | 2002-07-01 ([RU 2002 1122](https://fedlex.data.admin.ch/eli/oc/2002/183)) |
 | [232.14](232.14%20Legge%20federale%20sui%20brevetti%20d%27invenzione%20%28Legge%20sui%20brevetti%2C%20LBI%29.md) | Legge federale del 25 giugno 1954 sui brevetti d'invenzione (Legge sui brevetti, LBI) | LBI | 1956-01-01 | 2001-01-01 ([RU 2000 2355](https://fedlex.data.admin.ch/eli/oc/2000/374)) |
 | [232.141](232.141%20Ordinanza%20relativa%20ai%20brevetti%20d%27invenzione%20%28Ordinanza%20sui%20brevetti%2C%20OBI%29.md) | Ordinanza del 19 ottobre 1977 relativa ai brevetti d'invenzione (Ordinanza sui brevetti, OBI) | OBI | 1978-01-01 | 2000-01-01 ([RU 1999 2629](https://fedlex.data.admin.ch/eli/oc/1999/413)) |
 | [232.148](232.148%20Regolamento%20sulle%20tasse%20dell%27Istituto%20federale%20della%20propriet%C3%A0%20intellettuale%20%28RT-IPI%29%20%281997%29.md) | Regolamento del 28 aprile 1997 sulle tasse dell'Istituto  federale della proprietà intellettuale (RT-IPI) | RT-IPI | 1998-01-01 | 2002-01-01 ([RU 2001 2385](https://fedlex.data.admin.ch/eli/oc/2001/342)) |
