@@ -1,0 +1,11 @@
+# 📂 RS 742.12: Concessione
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [742.120](742.120%20Ordinanza%20sull%27infrastruttura%20ferroviaria%20non%20soggetta%20alla%20legge%20sulle%20ferrovie%20%28OINSLF%29.md) | Ordinanza del 25 novembre 1998 sull'infrastruttura ferroviaria non soggetta alla legge sulle ferrovie (OINSLF) | OINSLF | 1999-01-01 | 1999-01-01 ([RU 1999 688](https://fedlex.data.admin.ch/eli/oc/1999/100)) |
