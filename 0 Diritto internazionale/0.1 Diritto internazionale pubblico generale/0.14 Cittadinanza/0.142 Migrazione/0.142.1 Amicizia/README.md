@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 77](https://img.shields.io/badge/Atti-77-A3261F)
+![Atti: 78](https://img.shields.io/badge/Atti-78-A3261F)
 
 ## Settori
 
@@ -87,4 +87,5 @@
 | [0.142.117.452](0.142.117.452%20Scambio%20di%20lettere%20con%20la%20Tailandia%20concernente%20la%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%E2%80%A6%20%281990%29.md) | Scambio di lettere del 30 luglio 1990 tra la Svizzera e la Tailandia concernente la soppressione reciproca dell'obbligo del visto per i titolari di passaporti diplomatici, di servizio o speciali |  | 1990-08-29 | 1990-08-29 ([RU 1991 1892](https://fedlex.data.admin.ch/eli/oc/1991/1892_1892_1892)) |
 | [0.142.117.631](0.142.117.631%20Trattato%20d%27amicizia%20con%20la%20Turchia%20%281925%29.md) | Trattato d'amicizia del 19 settembre 1925 tra la Svizzera e la Turchia |  | 1927-04-23 | 1927-04-23 ([RU 43 102](https://fedlex.data.admin.ch/eli/oc/43/98_106_102)) |
 | [0.142.117.632](0.142.117.632%20Convenzione%20di%20domicilio%20con%20la%20Turchia%20%28con%20protocollo%20di%20firma%29.md) | Convenzione di domicilio del 13 dicembre 1930 tra la Svizzera e la Turchia (con protocollo di firma) |  | 1932-04-16 | 1932-04-16 ([RU 48 236](https://fedlex.data.admin.ch/eli/oc/48/216_216_236)) |
+| [0.142.117.635](0.142.117.635%20Scambio%20di%20lettere%20con%20la%20Turchia%20concernente%20la%20soppressione%20reciproca%20del%20visto%20%281954%29.md) | Scambio di lettere dell'11 giugno 1954 tra la Svizzera e la Turchia concernente la soppressione reciproca del visto |  | 1954-07-11 | 1992-04-21 ([RU 1992 918](https://fedlex.data.admin.ch/eli/oc/1992/918_918_918)) |
 | [0.142.117.855](0.142.117.855%20Scambio%20di%20lettere%20con%20il%20Venezuela%20concernente%20la%20soppressione%20reciproca%20del%20visto%20per%20titolari%E2%80%A6%20%281988%29.md) | Scambio di lettere del 14 settembre 1988 tra la Svizzera e il Venezuela concernente la soppressione reciproca del visto per titolari di passaporti diplomatici, di servizio o speciali |  | 1988-10-14 | 1988-10-14 ([RU 1988 2241](https://fedlex.data.admin.ch/eli/oc/1988/2241_2241_2241)) |
