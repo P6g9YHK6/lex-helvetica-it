@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -18,3 +18,4 @@
 | [172.220.111.6](172.220.111.6%20Ordinanza%20sui%20collaboratori%20nominati%20per%20la%20durata%E2%80%A6%20%28Ordinanza%20sulla%20durata%20della%20funzione%29.md) | Ordinanza del 17 ottobre 2001 sui collaboratori nominati per la durata della funzione (Ordinanza sulla durata della funzione) |  | 2002-01-01 | 2002-01-01 ([RU 2001 3042](https://fedlex.data.admin.ch/eli/oc/2001/453)) |
 | [172.220.111.7](172.220.111.7%20Ordinanza%20sul%20personale%20addetto%20alle%20pulizie%20di%20manutenzione.md) | Ordinanza del 30 novembre 2001 sul personale addetto alle pulizie di manutenzione |  | 2002-01-01 | 2002-01-01 ([RU 2001 3256](https://fedlex.data.admin.ch/eli/oc/2001/486)) |
 | [172.220.112](172.220.112%20Ordinanza%20concernente%20l%27entrata%20in%20vigore%20della%20legge%20sul%20personale%20federale%20per%20le%20FFS%E2%80%A6.md) | Ordinanza del 20 dicembre 2000 concernente l'entrata in vigore della legge sul personale federale per le FFS e il mantenimento in vigore di taluni atti legislativi (Ordinanza concernente l'entrata in vigore della LPers per le FFS) |  | 2001-01-01 | 2001-01-01 ([RU 2001 917](https://fedlex.data.admin.ch/eli/oc/2001/125)) |
+| [172.220.114](172.220.114%20Ordinanza%20sul%20personale%20del%20Tribunale%20federale%20%28OPersTF%29.md) | Ordinanza del 27 agosto 2001 sul personale del Tribunale federale (OPersTF) | OPersTF | 2002-01-01 | 2002-01-01 ([RU 2001 3258](https://fedlex.data.admin.ch/eli/oc/2001/487)) |
