@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 72](https://img.shields.io/badge/Atti-72-A3261F)
+![Atti: 73](https://img.shields.io/badge/Atti-73-A3261F)
 
 ## Atti
 
@@ -71,6 +71,7 @@
 | [0.741.619.649.1](0.741.619.649.1%20Scambio%20di%20note-12%20aprile%202002%20con%20la%20Repubblica%20di%20Polonia%20concernente%20l%27attribuzione%E2%80%A6%20%282002%29.md) | Scambio di note del 2 ottobre 2001/12 aprile 2002 tra la Confederazione Svizzera e la Repubblica di Polonia concernente l'attribuzione di contingenti per i veicoli stradali con peso totale di 40 tonnellate |  | 2002-04-12 | 2002-04-12 ([RU 2004 429](https://fedlex.data.admin.ch/eli/oc/2004/27)) |
 | [0.741.619.654](0.741.619.654%20Accordo%20con%20il%20Governo%20della%20Repubblica%20portoghese%20concernente%20i%20trasporti%20internazionali%E2%80%A6%20%281973%29.md) | Accordo del 28 giugno 1973 tra il Consiglio federale svizzero e il Governo della Repubblica portoghese concernente i trasporti internazionali di persone e di merci su strada |  | 1974-01-01 | 1999-07-05 ([RU 2004 3461](https://fedlex.data.admin.ch/eli/oc/2004/464)) |
 | [0.741.619.663](0.741.619.663%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Socialista%20di%20Romania%20concernente%20i%20trasporti%E2%80%A6%20%281977%29.md) | Accordo del 2 settembre 1977 tra il Consiglio federale svizzero e il Governo della Repubblica Socialista di Romania concernente i trasporti internazionali su strada |  | 1978-03-30 | 1978-03-30 ([RU 1978 343](https://fedlex.data.admin.ch/eli/oc/1978/343_343_343)) |
+| [0.741.619.665.1](0.741.619.665.1%20Scambio%20di%20note-19%20febbraio%202003%20con%20la%20Federazione%20Russa%20concernente%20l%27attribuzione%E2%80%A6%20%282003%29.md) | Scambio di note del 2 novembre 2001/19 febbraio 2003 tra la Confederazione Svizzera e la Federazione Russa concernente l'attribuzione di contingenti per i veicoli stradali con un peso totale di 40 tonnellate |  | 2003-02-19 | 2003-02-19 ([RU 2003 3809](https://fedlex.data.admin.ch/eli/oc/2003/553)) |
 | [0.741.619.690](0.741.619.690%20Accordo%20con%20il%20Governo%20della%20Repubblica%20slovacca%20concernente%20i%20trasporti%20transfrontalieri%E2%80%A6%20%281997%29.md) | Accordo del 13 novembre 1997 tra il Consiglio federale svizzero e il Governo della Repubblica slovacca concernente i trasporti transfrontalieri di persone e di merci su strada |  | 1998-01-26 | 1998-01-26 ([RU 2000 2072](https://fedlex.data.admin.ch/eli/oc/2000/314)) |
 | [0.741.619.691](0.741.619.691%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Slovenia%20relativo%20ai%20trasporti%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 15 ottobre 1998 tra il Consiglio federale svizzero e il Governo della Repubblica di Slovenia relativo ai trasporti internazionali su strada di persone e merci (con Protocollo) |  | 1999-07-06 | 1999-07-06 ([RU 2002 1110](https://fedlex.data.admin.ch/eli/oc/2002/180)) |
 | [0.741.619.714](0.741.619.714%20Accordo%20con%20il%20Governo%20del%20Regno%20di%20Svezia%20concernente%20i%20trasporti%20internazionali%20su%20strada%20%281973%29.md) | Accordo del 12 dicembre 1973 tra il Consiglio federale svizzero e il Governo del Regno di Svezia concernente i trasporti internazionali su strada |  | 1974-04-22 | 1974-04-22 ([RU 1974 1014](https://fedlex.data.admin.ch/eli/oc/1974/1014_1014_1014)) |
