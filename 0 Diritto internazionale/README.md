@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
+![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [0.1](0.1%20Diritto%20internazionale%20pubblico%20generale/) | Diritto internazionale pubblico generale | <details><summary>8 atti, mostra il contenuto</summary>📂 <a href="0.1%20Diritto%20internazionale%20pubblico%20generale/0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/">0.13</a> Confederazione, Cantoni e Stati finitimi (2)<br>📂 <a href="0.1%20Diritto%20internazionale%20pubblico%20generale/0.14%20Cittadinanza/">0.14</a> Cittadinanza. Domicilio e dimora (5)<br>📂 <a href="0.1%20Diritto%20internazionale%20pubblico%20generale/0.19%20Relazioni%20diplomatiche%20e%20consolari/">0.19</a> Relazioni diplomatiche e consolari. Missioni speciali. Organizzazioni internazionali. Componimento dei conflitti. Riconduzione di accordi (1)</details> |
+| [0.1](0.1%20Diritto%20internazionale%20pubblico%20generale/) | Diritto internazionale pubblico generale | <details><summary>9 atti, mostra il contenuto</summary>📂 <a href="0.1%20Diritto%20internazionale%20pubblico%20generale/0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/">0.13</a> Confederazione, Cantoni e Stati finitimi (2)<br>📂 <a href="0.1%20Diritto%20internazionale%20pubblico%20generale/0.14%20Cittadinanza/">0.14</a> Cittadinanza. Domicilio e dimora (6)<br>📂 <a href="0.1%20Diritto%20internazionale%20pubblico%20generale/0.19%20Relazioni%20diplomatiche%20e%20consolari/">0.19</a> Relazioni diplomatiche e consolari. Missioni speciali. Organizzazioni internazionali. Componimento dei conflitti. Riconduzione di accordi (1)</details> |
 | [0.2](0.2%20Diritto%20privato/) | Diritto privato - Procedura civile - Esecuzione | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="0.2%20Diritto%20privato/0.21%20Diritto%20delle%20persone%2C%20di%20famiglia%20e%20successorio/">0.21</a> Diritto delle persone, di famiglia e successorio. Diritti reali (1)<br>📂 <a href="0.2%20Diritto%20privato/0.23%20Propriet%C3%A0%20intellettuale/">0.23</a> Proprietà intellettuale (1)<br>📂 <a href="0.2%20Diritto%20privato/0.27%20Procedura%20civile/">0.27</a> Procedura civile (1)</details> |
 | [0.3](0.3%20Diritto%20penale/) | Diritto penale - Assistenza giudiziaria | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.3%20Diritto%20penale/0.35%20Assistenza%20giudiziaria/">0.35</a> Assistenza giudiziaria. Estradizione (1)</details> |
 | [0.6](0.6%20Finanze/) | Finanze | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.6%20Finanze/0.63%20Dogane/">0.63</a> Dogane (1)</details> |
