@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [784.101.1](784.101.1%20Ordinanza%20sui%20servizi%20di%20telecomunicazione%20%28OST%29%20%281997%29.md) | Ordinanza del 6 ottobre 1997 sui servizi di telecomunicazione (OST) | OST | 1998-01-01 | 2000-05-01 ([RU 2000 1044](https://fedlex.data.admin.ch/eli/oc/2000/165)) |
+| [784.101.1](784.101.1%20Ordinanza%20sui%20servizi%20di%20telecomunicazione%20%28OST%29%20%282001%29.md) | Ordinanza del 31 ottobre 2001 sui servizi di telecomunicazione (OST) | OST | 2001-11-15 | 2001-11-15 ([RU 2001 2759](https://fedlex.data.admin.ch/eli/oc/2001/421)) |
 | [784.101.112](784.101.112%20Ordinanza%20della%20Commissione%20federale%20delle%20comunicazioni%20concernente%20la%20legge%20sulle%E2%80%A6%20%281997%29.md) | Ordinanza della Commissione federale delle comunicazioni del 17 novembre 1997 concernente la legge sulle telecomunicazioni |  | 1998-01-01 | 2001-11-01 ([RU 2001 2432](https://fedlex.data.admin.ch/eli/oc/2001/349)) |
 | [784.101.113](784.101.113%20Ordinanza%20dell%27UFCOM%20sui%20servizi%20di%20telecomunicazione%20e%20gli%20elementi%20d%27indirizzo.md) | Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo |  | 1998-01-01 | 2001-10-01 ([RU 2001 2145](https://fedlex.data.admin.ch/eli/oc/2001/313)) |
 | [784.101.2](784.101.2%20Ordinanza%20sugli%20impianti%20di%20telecomunicazione%20%28OIT%29%20%281997%29.md) | Ordinanza del 6 ottobre 1997 sugli impianti di telecomunicazione (OIT) | OIT | 1998-01-01 | 2001-01-01 ([RU 2000 3012](https://fedlex.data.admin.ch/eli/oc/2000/546)) |
