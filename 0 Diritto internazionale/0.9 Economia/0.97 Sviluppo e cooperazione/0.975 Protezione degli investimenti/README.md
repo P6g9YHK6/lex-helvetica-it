@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
+![Atti: 35](https://img.shields.io/badge/Atti-35-A3261F)
 
 ## Atti
 
@@ -42,3 +42,4 @@
 | [0.975.278.5](0.975.278.5%20Accordo%20con%20la%20Repubblica%20del%20Venezuela%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281993%29.md) | Accordo del 18 novembre 1993 tra la Confederazione Svizzera e la Repubblica del Venezuela concernente la promozione e la protezione reciproche degli investimenti |  | 1994-11-30 | 1994-11-30 ([RU 1999 2149](https://fedlex.data.admin.ch/eli/oc/1999/335)) |
 | [0.975.278.9](0.975.278.9%20Accordo%20con%20la%20Repubblica%20Socialista%20del%20Vietnam%20concernente%20la%20promozione%20e%20la%20protezione%E2%80%A6%20%281992%29.md) | Accordo del 3 luglio 1992 tra la Confederazione Svizzera e la Repubblica Socialista del Vietnam concernente la promozione e la protezione reciproche degli investimenti |  | 1992-12-03 | 1992-12-03 ([RU 1999 1646](https://fedlex.data.admin.ch/eli/oc/1999/250)) |
 | [0.975.282.1](0.975.282.1%20Accordo%20con%20la%20Repubblica%20dello%20Za%C3%AFre%20per%20la%20protezione%20e%20il%20promovimento%20degli%20investimenti%20%281972%29.md) | Accordo del 10 marzo 1972 tra la Confederazione Svizzera e la Repubblica dello Zaïre per la protezione e il promovimento degli investimenti |  | 1973-05-10 | 1973-05-10 ([RU 1973 983](https://fedlex.data.admin.ch/eli/oc/1973/982_983_983)) |
+| [0.975.282.3](0.975.282.3%20Accordo%20con%20la%20Repubblica%20di%20Zambia%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281994%29.md) | Accordo	del 3 agosto 1994 tra la Confederazione Svizzera e la Repubblica di Zambia concernente la promozione e la protezione reciproche degli investimenti |  | 1995-03-07 | 1995-03-07 ([RU 1998 2607](https://fedlex.data.admin.ch/eli/oc/1998/2607_2607_2607)) |
