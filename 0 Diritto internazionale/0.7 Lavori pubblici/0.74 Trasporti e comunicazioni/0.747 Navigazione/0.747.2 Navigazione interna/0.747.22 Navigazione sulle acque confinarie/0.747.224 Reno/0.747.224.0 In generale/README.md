@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -11,3 +11,4 @@
 | [0.747.224.052.1](0.747.224.052.1%20Convenzione%20con%20la%20Germania%20sulla%20sistemazione%20del%20Reno%20tra%20Strasburgo-Kehl%20ed%20Istein%20%281929%29.md) | Convenzione del 28 marzo 1929 tra la Svizzera e la Germania sulla sistemazione del Reno tra Strasburgo/Kehl ed Istein |  | 1930-06-07 | 1930-06-07 ([RU 46 395](https://fedlex.data.admin.ch/eli/oc/46/384_390_395)) |
 | [0.747.224.052.2](0.747.224.052.2%20Protocollo%20dei%20negoziati%20che%20hanno%20per%20oggetto%20di%20regolare%20le%20modalit%C3%A0%20della%20collaborazione%E2%80%A6%20%281929%29.md) | Protocollo del 18 dicembre 1929 dei negoziati che hanno per oggetto di regolare le modalità della collaborazione tecnica ed amministrativa della Germania, della Francia e della Svizzera per l'esecuzione dei lavori di sistemazione del Reno tra Strasburgo/Kehl ed Istein |  | 1930-05-19 | 1955-09-30 ([RU 1955 976](https://fedlex.data.admin.ch/eli/oc/1955/943_969_976)) |
 | [0.747.224.053.1](0.747.224.053.1%20Convenzione%20con%20il%20Governo%20della%20Repubblica%20federale%20di%20Germania%20concernente%20il%20finanziamento%E2%80%A6%20%281966%29.md) | Convenzione del 25 maggio 1966 tra il Consiglio federale svizzero e il Governo della Repubblica federale di Germania concernente il finanziamento dei lavori di sistemazione del Reno tra Neuburgweier Lauterbourg e St-Goar |  | 1967-08-07 | 1967-08-07 ([RU 1967 1179](https://fedlex.data.admin.ch/eli/oc/1967/1145_1185_1179)) |
+| [0.747.224.053.3](0.747.224.053.3%20Convenzione%20con%20il%20Governo%20della%20Repubblica%20francese%20concernente%20il%20finanziamento%20dei%20lavori%E2%80%A6%20%281969%29.md) | Convenzione del 22 luglio 1969 tra il Consiglio federale svizzero e il Governo della Repubblica francese concernente il finanziamento dei lavori di sistemazione del Reno tra Strasburgo/Kehl e Lauterburg/Neuburgweier |  | 1971-03-15 | 1971-03-15 ([RU 1971 416](https://fedlex.data.admin.ch/eli/oc/1971/416_416_416)) |
