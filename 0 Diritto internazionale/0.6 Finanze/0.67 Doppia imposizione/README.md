@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 58](https://img.shields.io/badge/Atti-58-A3261F)
+![Atti: 59](https://img.shields.io/badge/Atti-59-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.672.912.31](0.672.912.31%20Convenzione%20con%20la%20Repubblica%20di%20Albania%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%E2%80%A6%20%28con%20prot.%29.md) | Convenzione del 12 novembre 1999 tra la Confederazione Svizzera e la Repubblica di Albania per evitare le doppie imposizioni in materia d'imposte sul reddito e sul patrimonio (con prot.) |  | 2000-12-21 | 2000-12-21 ([RU 2001 2518](https://fedlex.data.admin.ch/eli/oc/2001/375)) |
 | [0.672.913.61](0.672.913.61%20Convenzione%20con%20la%20Repubblica%20federale%20di%20Germania%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%E2%80%A6%20%281978%29.md) | Convenzione del 30 novembre 1978 tra la Confederazione Svizzera e la Repubblica federale di Germania per evitare le doppie imposizioni in materia di imposte sulle successioni |  | 1980-09-28 | 1980-09-28 ([RU 1980 1416](https://fedlex.data.admin.ch/eli/oc/1980/1416_1416_1416)) |
 | [0.672.914.95](0.672.914.95%20Accordo%20con%20il%20Governo%20del%20Regno%20d%27Arabia%20Saudita%20per%20l%27esonero%20reciproco%20dalle%20imposte%20sulle%E2%80%A6%20%281999%29.md) | Accordo del 20 febbraio 1999 fra il Consiglio federale svizzero e il Governo del Regno d'Arabia Saudita per l'esonero reciproco dalle imposte sulle attività collegate al trasporto aereo internazionale |  | 2000-09-27 | 2000-09-27 ([RU 2001 2193](https://fedlex.data.admin.ch/eli/oc/2001/317)) |
 | [0.672.915.41](0.672.915.41%20Convenzione%20con%20la%20Repubblica%20Argentina%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%E2%80%A6%20%28con%20prot.%29.md) | Convenzione del 23 aprile 1997 tra la Confederazione Svizzera e la Repubblica Argentina per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (con prot.) |  | 2001-01-01 | 2000-11-23 ([RU 2007 4369](https://fedlex.data.admin.ch/eli/oc/2007/589)) |
