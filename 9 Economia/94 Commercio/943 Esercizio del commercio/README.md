@@ -2,11 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [943.03](943.03%20Legge%20federale%20sui%20servizi%20di%20certificazione%20nel%20campo%E2%80%A6%20%28Legge%20sulla%20firma%20elettronica%2C%20FiEle%29%20%282003%29.md) | Legge federale del 19 dicembre 2003 sui servizi di certificazione nel campo della firma elettronica (Legge sulla firma elettronica, FiEle) | FiEle | 2005-01-01 | 2005-01-01 ([RU 2004 5085](https://fedlex.data.admin.ch/eli/oc/2004/788)) |
 | [943.1](943.1%20Legge%20federale%20sul%20commercio%20ambulante.md) | Legge federale del 23 marzo 2001 sul commercio ambulante |  | 2003-01-01 | 2003-01-01 ([RU 2002 3080](https://fedlex.data.admin.ch/eli/oc/2002/452)) |
 | [943.11](943.11%20Ordinanza%20sul%20commercio%20ambulante%20%28OCAmb%29.md) | Ordinanza del 4 settembre 2002 sul commercio ambulante (OCAmb) |  | 2003-01-01 | 2004-01-01 ([RU 2004 753](https://fedlex.data.admin.ch/eli/oc/2004/77)) |
