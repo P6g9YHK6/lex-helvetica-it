@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 61](https://img.shields.io/badge/Atti-61-A3261F)
+![Atti: 62](https://img.shields.io/badge/Atti-62-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [0.941](0.941%20Moneta/) | Moneta. Pesi e misure. Metalli preziosi | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.941%20Moneta/0.941.3%20Metalli%20preziosi/">0.941.3</a> Metalli preziosi (1)</details> |
-| [0.946](0.946%20Commercio%20con%20l%27estero/) | Commercio con l'estero | <details><summary>60 atti, mostra il contenuto</summary>📂 <a href="0.946%20Commercio%20con%20l%27estero/0.946.1%20Promovimento/">0.946.1</a> Promovimento (1)<br>📂 <a href="0.946%20Commercio%20con%20l%27estero/0.946.2%20Importazione%20ed%20esportazione/">0.946.2</a> Importazione ed esportazione. Servizio dei pagamenti (59)</details> |
+| [0.946](0.946%20Commercio%20con%20l%27estero/) | Commercio con l'estero | <details><summary>61 atti, mostra il contenuto</summary>📂 <a href="0.946%20Commercio%20con%20l%27estero/0.946.1%20Promovimento/">0.946.1</a> Promovimento (1)<br>📂 <a href="0.946%20Commercio%20con%20l%27estero/0.946.2%20Importazione%20ed%20esportazione/">0.946.2</a> Importazione ed esportazione. Servizio dei pagamenti (60)</details> |
