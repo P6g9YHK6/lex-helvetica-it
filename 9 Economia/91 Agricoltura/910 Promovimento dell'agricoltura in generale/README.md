@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [910.1](910.1%20Legge%20federale%20sull%27agricoltura%20%28Legge%20sull%27agricoltura%2C%20LAgr%29.md) | Legge federale del 29 aprile 1998 sull'agricoltura (Legge sull'agricoltura, LAgr) | LAgr | 1999-01-01 | 2001-01-01 ([RU 2000 2232](https://fedlex.data.admin.ch/eli/oc/2000/351)) |
 | [910.12](910.12%20Ordinanza%20sulla%20protezione%20delle%20denominazioni%20di%20origine%20e%20delle%20indicazioni%E2%80%A6%20%28Ordinanza%20DOP-IGP%29.md) | Ordinanza del 28 maggio 1997 sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli, dei prodotti agricoli trasformati, dei prodotti silvicoli e dei prodotti silvicoli trasformati (Ordinanza DOP/IGP) |  | 1997-07-01 | 2000-01-01 ([RU 2000 379](https://fedlex.data.admin.ch/eli/oc/2000/73)) |
 | [910.124](910.124%20Ordinanza%20del%20DEFR%20sulle%20esigenze%20minime%20relative%20al%20controllo%20delle%20denominazioni%20di%20origine%E2%80%A6.md) | Ordinanza del DEFR dell' 11 giugno 1999 sulle esigenze minime relative al controllo delle denominazioni di origine e delle indicazioni geografiche protette (Ordinanza sul controllo delle DOP e delle IGP |  | 1999-07-01 | 1999-07-01 ([RU 1999 2214](https://fedlex.data.admin.ch/eli/oc/1999/350)) |
 | [910.13](910.13%20Ordinanza%20concernente%20i%20pagamenti%20diretti%20all%27agricoltura%20%28Ordinanza%20sui%20pagamenti%20diretti%2C%20OPD%29%20%281998%29.md) | Ordinanza del 7 dicembre 1998 concernente i pagamenti diretti all'agricoltura (Ordinanza sui pagamenti diretti, OPD) | OPD | 1999-01-01 | 2000-05-01 ([RU 2000 1105](https://fedlex.data.admin.ch/eli/oc/2000/175)) |
