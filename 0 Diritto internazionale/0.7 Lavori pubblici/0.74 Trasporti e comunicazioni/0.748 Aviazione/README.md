@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 83](https://img.shields.io/badge/Atti-83-A3261F)
+![Atti: 84](https://img.shields.io/badge/Atti-84-A3261F)
 
 ## Atti
 
@@ -21,6 +21,7 @@
 | [0.748.127.191.69](0.748.127.191.69%20Accordo%20con%20la%20Repubblica%20di%20Bielorussia%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 15 marzo 1994 tra la Confederazione Svizzera e la Repubblica di Bielorussia concernente il traffico aereo di linea (con all.) |  | 1997-04-01 | 1997-04-01 ([RU 2001 1761](https://fedlex.data.admin.ch/eli/oc/2001/276)) |
 | [0.748.127.191.72](0.748.127.191.72%20Accordo%20con%20il%20Belgio%20concernente%20i%20trasporti%20aerei%20%281960%29.md) | Accordo del 24 marzo 1960 tra la Svizzera e il Belgio concernente i trasporti aerei |  | 1961-11-27 | 1961-11-27 ([RU 1961 1115](https://fedlex.data.admin.ch/eli/oc/1961/1067_1089_1115)) |
 | [0.748.127.191.74](0.748.127.191.74%20Accordo%20con%20la%20Repubblica%20del%20Dahomey%20concernente%20i%20trasporti%20aerei%20regolari%20%281975%29.md) | Accordo del 6 novembre 1975 tra la Confederazione Svizzera e la Repubblica del Dahomey concernente i trasporti aerei regolari |  | 1976-11-12 | 1976-11-12 ([RU 1976 2745](https://fedlex.data.admin.ch/eli/oc/1976/2745_2745_2745)) |
+| [0.748.127.192.00](0.748.127.192.00%20Accordo%20con%20il%20Governo%20del%20Brunei%20Darussalam%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 20 novembre 1992 tra il Consiglio federale svizzero e il Governo del Brunei Darussalam concernente il traffico aereo di linea (con all.) |  | 1997-04-23 | 1997-04-23 ([RU 2001 1773](https://fedlex.data.admin.ch/eli/oc/2001/277)) |
 | [0.748.127.192.18](0.748.127.192.18%20Accordo%20con%20la%20Repubblica%20del%20Burundi%20concernente%20i%20trasporti%20aerei%20regolari%20%281974%29.md) | Accordo del 10 gennaio 1974 tra la Confederazione Svizzera e la Repubblica del Burundi concernente i trasporti aerei regolari |  | 1975-05-29 | 1975-05-29 ([RU 1975 1311](https://fedlex.data.admin.ch/eli/oc/1975/1311_1311_1311)) |
 | [0.748.127.192.36](0.748.127.192.36%20Accordo%20con%20la%20Repubblica%20Centro%20Africana%20concernente%20i%20trasporti%20aerei%20regolari%20%281973%29.md) | Accordo del 9 marzo 1973 tra la Confederazione Svizzera e la Repubblica Centro Africana concernente i trasporti aerei regolari |  | 1976-07-20 | 1976-07-20 ([RU 1975 565](https://fedlex.data.admin.ch/eli/oc/1975/565_565_565)) |
 | [0.748.127.192.58](0.748.127.192.58%20Accordo%20con%20la%20Repubblica%20di%20Cipro%20concernente%20i%20trasporti%20aerei%20%281966%29.md) | Accordo del 12 marzo 1966 tra la Confederazione Svizzera e la Repubblica di Cipro concernente i trasporti aerei |  | 1967-07-03 | 1986-03-25 ([RU 1967 1015](https://fedlex.data.admin.ch/eli/oc/1967/981_1021_1015)) |
