@@ -1,0 +1,51 @@
+---
+sr: "122"
+title: "Ordinanza concernente le misure contro il gruppo «Al-Qaïda» e organizzazioni associate"
+eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20011108/it"
+version_date: "2001-11-08"
+type: "Ordinanza del Consiglio federale"
+adopted: "2001-11-07"
+in_force_since: "2001-11-08"
+source_format: "pdf-a"
+---
+
+# Ordinanza concernente le misure contro il gruppo «Al-Qaïda» e organizzazioni associate
+
+del 7 novembre 2001  (Stato 18  dicembre 2001)
+
+Il Consiglio federale svizzero,
+
+in base agli articoli 184 capoverso 3 e 185 capoverso 3 della Costituzione federale[^preamble-1],
+
+ordina:
+
+[^preamble-1]: RS 101
+
+## Art. 1 Divieto del gruppo <a id="art-1"></a>
+
+<sup>1</sup> Il gruppo «Al-Qaïda» è vietato.
+
+<sup>2</sup> Il divieto si riferisce anche ai gruppi che gli succedono o che operano sotto un nome di copertura nonché alle organizzazioni o ai gruppi che, per quanto riguarda condotta, obiettivi e mezzi, corrispondono ad «Al-Qaïda» od operano su suo mandato.
+
+## Art. 2 Disposizioni penali <a id="art-2"></a>
+
+<sup>1</sup> Chiunque, sul territorio svizzero partecipa a uno dei gruppi vietati secondo l’articolo 1, lo sostiene personalmente o materialmente, organizza azioni propagandistiche a sostegno dei suoi obiettivi, recluta o promuove in altro modo le sue attività, è punito con la detenzione o con la multa, nella misura in cui non siano applicabili disposizioni penali più severe.
+
+<sup>2</sup> È punibile anche chi commette il reato all’estero, se è arrestato in Svizzera e non è estradato. È applicabile l’articolo 6 comma 2 del Codice penale[^art_2-1].
+
+[^art_2-1]: RS 311.0
+
+## Art. 3 Confisca di valori patrimoniali <a id="art-3"></a>
+
+Sono applicabili le disposizioni generali del Codice penale[^art_3-1], segnatamente l’articolo 59 comma 3 e 4.
+
+[^art_3-1]: RS 311.0
+
+## Art. 4 Comunicazione delle decisioni <a id="art-4"></a>
+
+Le autorità competenti comunicano senza indugio e gratuitamente al Ministero pubblico della Confederazione e all’Ufficio federale di polizia le copie integrali di tutte le sentenze, decisioni di carattere penale e decisioni di non luogo a procedere. Sicurezza della Confederazione
+
+## Art. 5 Entrata in vigore e durata di validità <a id="art-5"></a>
+
+La presente ordinanza entra in vigore l’8 novembre 2001 ed è valida fino al 31 dicembre 2003.
