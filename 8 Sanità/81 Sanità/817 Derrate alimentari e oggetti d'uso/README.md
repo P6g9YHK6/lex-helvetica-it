@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -17,6 +17,7 @@
 | [817.022.291](817.022.291%20Ordinanza%20del%20DFI%20concernente%20i%20funghi%20commestibili%20%28Ordinanza%20sui%20funghi%2C%20OFung%29.md) | Ordinanza del DFI del 26 giugno 1995 concernente i funghi commestibili (Ordinanza sui funghi, OFung) | OFung | 1995-07-01 | 2002-05-01 ([RU 2002 781](https://fedlex.data.admin.ch/eli/oc/2002/145)) |
 | [817.022.361](817.022.361%20Ordinanza%20del%20DFI%20concernente%20le%20procedure%20e%20i%20trattamenti%20enologici%20ammessi.md) | Ordinanza del DFI del 27 marzo 2002 concernente le procedure e i trattamenti enologici ammessi |  | 2002-05-01 | 2002-05-01 ([RU 2002 665](https://fedlex.data.admin.ch/eli/oc/2002/132)) |
 | [817.04](817.04%20Ordinanza%20sugli%20oggetti%20d%27uso%20%28OUso%29.md) | Ordinanza del 1° marzo 1995 sugli oggetti d'uso (OUso) | OUso | 1995-07-01 | 2002-05-01 ([RU 2002 669](https://fedlex.data.admin.ch/eli/oc/2002/133)) |
+| [817.041.1](817.041.1%20Ordinanza%20del%20DFI%20sui%20materiali%20e%20oggetti%20di%20materia%20plastica%20%28Ordinanza%20sulle%20materie%20plastiche%2C%20OPla%29%20%281995%29.md) | Ordinanza del DFI del 26 giugno 1995 sui materiali e oggetti di materia plastica (Ordinanza sulle materie plastiche, OPla) | OPla | 1995-07-01 | 2004-02-01 ([RU 2004 503](https://fedlex.data.admin.ch/eli/oc/2004/36)) |
 | [817.042.1](817.042.1%20Ordinanza%20del%20DFI%20sui%20cosmetici%20%28OCos%29.md) | Ordinanza del DFI del 26 giugno 1995 sui cosmetici (OCos) | OCos | 1995-07-01 | 2002-05-01 ([RU 2002 791](https://fedlex.data.admin.ch/eli/oc/2002/146)) |
 | [817.044.1](817.044.1%20Ordinanza%20del%20DFI%20concernente%20la%20sicurezza%20dei%20giocattoli%20%28Ordinanza%20sui%20giocattoli%2C%20OSG%29.md) | Ordinanza del DFI del 27 marzo 2002 concernente la sicurezza dei giocattoli (Ordinanza sui giocattoli, OSG) | OSG | 2002-05-01 | 2003-11-01 ([RU 2003 3733](https://fedlex.data.admin.ch/eli/oc/2003/530)) |
 | [817.045.1](817.045.1%20Ordinanza%20del%20DFI%20concernente%20i%20generatori%20aerosol%20%28OAero%29.md) | Ordinanza del DFI del 26 giugno 1995 concernente i generatori aerosol (OAero) | OAero | 1995-07-01 | 2002-05-01 ([RU 2002 836](https://fedlex.data.admin.ch/eli/oc/2002/147)) |
