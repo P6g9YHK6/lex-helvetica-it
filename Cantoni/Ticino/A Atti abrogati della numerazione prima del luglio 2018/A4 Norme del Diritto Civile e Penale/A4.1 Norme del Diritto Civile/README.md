@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [4.1.1.1.2](4.1.1.1.2%20Risoluzione%20sulla%20competenza%20dei%20segretari%20comunali%20nella%20stesura%20degli%20atti%20pubblici.md) | Risoluzione sulla competenza dei segretari comunali nella stesura degli atti pubblici |  | 1963-04-11 | 1963-04-11 |
+| [4.1.2.3](4.1.2.3%20Regolamento%20circa%20la%20sorveglianza%20sulle%20fondazioni%20e%20sugli%20istituti%20di%20previdenza%20professionale.md) | Regolamento circa la sorveglianza sulle fondazioni e sugli istituti di previdenza professionale |  | 2000-01-01 | 2000-01-01 |
 | [4.1.4.4.1](4.1.4.4.1%20Decreto%20esecutivo%20concernente%20la%20determinazione%20e%20l%E2%80%99%20ortografia%20dei%20nomi%20locali%20nelle%20misurazioni%E2%80%A6.md) | Decreto esecutivo concernente la determinazione e l’ ortografia dei nomi locali nelle misurazioni catastali |  | 1955-02-01 | 1955-02-01 |
 | [4.1.4.4.2](4.1.4.4.2%20Decreto%20esecutivo%20concernente%20la%20riunione%20dei%20fondi%20nelle%20zone%20in%20cui%20%C3%A8%20gi%C3%A0%20introdotta%E2%80%A6.md) | Decreto esecutivo concernente la riunione dei fondi nelle zone in cui è già introdotta la misurazione catastale ufficiale |  | 1952-07-15 | 1952-07-15 |
