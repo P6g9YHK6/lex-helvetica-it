@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [0.973.242.312](0.973.242.312%20Scambio%20di%20note%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20dell%27India%20concernente%E2%80%A6%20%281963%29.md) | Scambio di note del 17 luglio 1963 tra il Governo della Confederazione Svizzera e il Governo dell'India concernente l'aumento dei crediti di trasferimento |  | 1963-07-17 | 1963-07-17 ([RU 1963 756](https://fedlex.data.admin.ch/eli/oc/1963/737_729_756)) |
 | [0.973.262.31](0.973.262.31%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20svizzera%20e%20il%20Governo%20del%20Pakistan%20concernente%E2%80%A6%20%281964%29.md) | Accordo del 22 giugno 1964 tra il Governo della Confederazione svizzera e il Governo del Pakistan concernente l'apertura dei crediti di trasferimento (con Protocollo d'applicazione e Scambio di lettere) |  | 1964-06-22 | 1964-06-22 ([RU 1965 65](https://fedlex.data.admin.ch/eli/oc/1965/61_65_65)) |
 | [0.973.276.321](0.973.276.321%20Accordo%20con%20la%20Repubblica%20Turca%20per%20lo%20stanziamento%20di%20un%20credito%20di%207%20milioni%20di%20franchi%E2%80%A6%20%281965%29.md) | Accordo del 5 febbraio 1965 tra la Confederazione Svizzera e la Repubblica Turca per lo stanziamento di un credito di 7 milioni di franchi svizzeri alla Turchia |  | 1965-02-26 | 1965-02-26 ([RU 1965 211](https://fedlex.data.admin.ch/eli/oc/1965/211_211_211)) |
+| [0.973.276.321.1](0.973.276.321.1%20Protocollo%20concernente%20l%27applicazione%20dell%27accordo%20con%20la%20Repubblica%20turca%E2%80%A6%20%28con%20all.%29.md) | Protocollo del 5 febbraio 1965 concernente l'applicazione dell'accordo tra la Confederazione Svizzera e la Repubblica turca per lo stanziamento di un credito di 7 milioni di franchi svizzeri alla Turchia (con all.) |  | 1965-02-26 | 1965-02-26 ([RU 1965 214](https://fedlex.data.admin.ch/eli/oc/1965/214_214_214)) |
