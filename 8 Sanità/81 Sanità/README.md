@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 39](https://img.shields.io/badge/Atti-39-A3261F)
+![Atti: 40](https://img.shields.io/badge/Atti-40-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [810](810%20Medicina%20e%20dignit%C3%A0%20umana/) | Medicina e dignità umana | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="810%20Medicina%20e%20dignit%C3%A0%20umana/810.1%20Medicina%20riproduttiva%20e%20ingegneria%20genetica%20in%20ambito%20umano/">810.1</a> Medicina riproduttiva e ingegneria genetica in ambito umano (2)</details> |
+| [810](810%20Medicina%20e%20dignit%C3%A0%20umana/) | Medicina e dignità umana | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="810%20Medicina%20e%20dignit%C3%A0%20umana/810.1%20Medicina%20riproduttiva%20e%20ingegneria%20genetica%20in%20ambito%20umano/">810.1</a> Medicina riproduttiva e ingegneria genetica in ambito umano (3)</details> |
 | [811](811%20Professioni%20mediche/) | Professioni mediche | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="811%20Professioni%20mediche/811.1%20Professioni%20mediche%20universitarie/">811.1</a> Professioni mediche universitarie (4)</details> |
 | [812](812%20Sostanze%20terapeutiche/) | Sostanze terapeutiche | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="812%20Sostanze%20terapeutiche/812.2%20Medicamenti%20e%20dispositivi%20medici/">812.2</a> Medicamenti e dispositivi medici (1)</details> |
 | [813](813%20Prodotti%20chimici/) | Prodotti chimici | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="813%20Prodotti%20chimici/813.016.5%20Ordinanza%20sulla%20buona%20prassi%20di%20laboratorio%20%28OBPL%29.md">813.016.5</a> Ordinanza del 2 febbraio 2000 sulla buona prassi di laboratorio (OBPL)</details> |
