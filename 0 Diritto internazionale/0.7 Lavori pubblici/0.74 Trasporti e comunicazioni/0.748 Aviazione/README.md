@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 119](https://img.shields.io/badge/Atti-119-A3261F)
+![Atti: 120](https://img.shields.io/badge/Atti-120-A3261F)
 
 ## Atti
 
@@ -47,6 +47,7 @@
 | [0.748.127.193.29](0.748.127.193.29%20Accordo%20con%20lo%20Stato%20di%20Eritrea%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 2 aprile 1998 tra il Consiglio federale svizzero e lo Stato di Eritrea concernente il traffico aereo di linea (con all.) |  | 1999-06-08 | 1999-06-08 ([RU 2002 512](https://fedlex.data.admin.ch/eli/oc/2002/118)) |
 | [0.748.127.193.32](0.748.127.193.32%20Accordo%20concernente%20i%20servizi%20aerei%20con%20la%20Spagna%20%281950%29.md) | Accordo del 3 agosto 1950 concernente i servizi aerei tra la Svizzera e la Spagna |  | 1950-08-03 | 1990-01-17 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.193.34](0.748.127.193.34%20Accordo%20con%20la%20Repubblica%20d%27Estonia%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 20 ottobre 1998 tra la Confederazione Svizzera e la Repubblica d'Estonia concernente il traffico aereo di linea (con all.) |  | 1999-04-21 | 1999-04-21 ([RU 2001 2051](https://fedlex.data.admin.ch/eli/oc/2001/303)) |
+| [0.748.127.193.41](0.748.127.193.41%20Accordo%20con%20la%20Repubblica%20federale%20democratica%20d%27Etiopia%20concernente%20i%20trasporti%20aerei%20%282000%29.md) | Accordo del 10 febbraio 2000 tra il Consiglio federale svizzero e la Repubblica federale democratica d'Etiopia concernente i trasporti aerei (con Allegato) |  | 2003-06-05 | 2003-06-05 ([RU 2003 3495](https://fedlex.data.admin.ch/eli/oc/2003/496)) |
 | [0.748.127.193.45](0.748.127.193.45%20Accordo%20con%20la%20Finlandia%20concernente%20i%20trasporti%20aerei%20%281959%29.md) | Accordo del 7 gennaio 1959 tra la Svizzera e la Finlandia concernente i trasporti aerei |  | 1961-09-13 | 1979-11-19 ([RU 1961 919](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
 | [0.748.127.193.72](0.748.127.193.72%20Accordo%20provvisorio%20concernente%20le%20aviolinee%20con%20la%20Grecia%20%281948%29.md) | Accordo provvisorio del 26 maggio 1948 concernente le aviolinee tra la Svizzera e la Grecia |  | 1948-05-26 | 1948-05-26 ([RU 1949 525](https://fedlex.data.admin.ch/eli/oc/1949/521_523_525)) |
 | [0.748.127.193.76](0.748.127.193.76%20Accordo%20con%20la%20Repubblica%20di%20Guatemala%20concernente%20i%20trasporti%20aerei%20regolari%20internazionali%20%281974%29.md) | Accordo del 27 febbraio 1974 tra la Confederazione Svizzera e la Repubblica di Guatemala concernente i trasporti aerei regolari internazionali |  | 1975-04-08 | 1975-04-08 ([RU 1975 565](https://fedlex.data.admin.ch/eli/oc/1975/565_565_565)) |
