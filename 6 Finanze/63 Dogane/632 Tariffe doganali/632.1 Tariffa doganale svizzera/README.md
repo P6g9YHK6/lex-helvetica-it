@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [632.111.723](632.111.723%20Ordinanza%20concernente%20i%20contributi%20all%27esportazione%20di%20prodotti%20agricoli%20trasformati.md) | Ordinanza del 18 ottobre 1995 concernente i contributi all'esportazione di prodotti agricoli trasformati |  | 1995-11-01 | 1999-07-01 ([RU 1999 1717](https://fedlex.data.admin.ch/eli/oc/1999/267)) |
 | [632.111.723.1](632.111.723.1%20Ordinanza%20sulle%20aliquote%20dei%20contributi%20all%27esportazione%20dei%20prodotti%20agricoli%20di%20base.md) | Ordinanza del 26 ottobre 1995 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base |  | 1995-11-01 | 2000-01-01 ([RU 1999 3133](https://fedlex.data.admin.ch/eli/oc/1999/476)) |
 | [632.13](632.13%20Ordinanza%20sulla%20tara.md) | Ordinanza del 4 novembre 1987 sulla tara |  | 1988-01-01 | 2000-01-01 ([RU 1999 3582](https://fedlex.data.admin.ch/eli/oc/1999/508)) |
+| [632.14](632.14%20Ordinanza%20sulla%20statistica%20del%20commercio%20esterno.md) | Ordinanza del 5 dicembre 1988 sulla statistica del commercio esterno |  | 1989-01-01 | 2000-02-01 ([RU 2000 611](https://fedlex.data.admin.ch/eli/oc/2000/102)) |
