@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 59](https://img.shields.io/badge/Atti-59-A3261F)
+![Atti: 60](https://img.shields.io/badge/Atti-60-A3261F)
 
 ## Atti
 
@@ -16,6 +16,7 @@
 | [0.975.221.4](0.975.221.4%20Accordo%20con%20la%20Repubblica%20di%20Bulgaria%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281991%29.md) | Accordo del 28 ottobre 1991 tra la Confederazione Svizzera e la Repubblica di Bulgaria concernente la promozione e la protezione reciproche degli investimenti |  | 1993-10-26 | 1993-10-26 ([RU 1999 1828](https://fedlex.data.admin.ch/eli/oc/1999/298)) |
 | [0.975.222.3](0.975.222.3%20Accordo%20con%20il%20Regno%20della%20Cambogia%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281996%29.md) | Accordo del 12 ottobre 1996 tra la Confederazione Svizzera e il Regno della Cambogia concernente la promozione e la protezione reciproche degli investimenti |  | 2000-03-28 | 2000-03-28 ([RU 2001 500](https://fedlex.data.admin.ch/eli/oc/2001/99)) |
 | [0.975.223.4](0.975.223.4%20Accordo%20con%20la%20Repubblica%20di%20Capo%20Verde%20concernente%20la%20promozione%20e%20la%20tutela%20reciproche%E2%80%A6%20%281991%29.md) | Accordo del 28 ottobre 1991 tra la Confederazione Svizzera e la Repubblica di Capo Verde concernente la promozione e la tutela reciproche degli investimenti |  | 1992-05-06 | 1992-05-06 ([RU 1993 1253](https://fedlex.data.admin.ch/eli/oc/1993/1253_1253_1253)) |
+| [0.975.227.6](0.975.227.6%20Accordo%20con%20la%20Repubblica%20democratica%20popolare%20di%20Corea%20concernente%20la%20promozione%E2%80%A6%20%281998%29.md) | Accordo del 14 dicembre 1998 tra la Confederazione Svizzera e la Repubblica democratica popolare di Corea concernente la promozione e la protezione reciproca degli investimenti |  | 2000-11-15 | 2000-11-15 ([RU 2012 673](https://fedlex.data.admin.ch/eli/oc/2012/102)) |
 | [0.975.229.1](0.975.229.1%20Accordo%20con%20la%20Repubblica%20di%20Croazia%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281996%29.md) | Accordo del 30 ottobre 1996 tra la Confederazione Svizzera e la Repubblica di Croazia concernente la promozione e la protezione reciproche degli investimenti |  | 1997-06-17 | 1997-06-17 ([RU 2002 537](https://fedlex.data.admin.ch/eli/oc/2002/120)) |
 | [0.975.229.4](0.975.229.4%20Accordo%20con%20la%20Repubblica%20di%20Cuba%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281996%29.md) | Accordo del 28 giugno 1996 tra la Confederazione Svizzera e la Repubblica di Cuba concernente la promozione e la protezione reciproche degli investimenti |  | 1997-11-07 | 1997-11-07 ([RU 1999 2135](https://fedlex.data.admin.ch/eli/oc/1999/333)) |
 | [0.975.232.3](0.975.232.3%20Accordo%20con%20la%20Repubblica%20di%20El%20Salvador%20concernente%20la%20promozione%20e%20la%20protezione%E2%80%A6%20%28con%20prot.%29.md) | Accordo	dell' 8 dicembre 1994 tra la Confederazione Svizzera e la Repubblica di El Salvador concernente la promozione e la protezione reciproche degli investimenti (con prot.) |  | 1996-09-16 | 1996-09-16 ([RU 1998 2647](https://fedlex.data.admin.ch/eli/oc/1998/2647_2647_2647)) |
