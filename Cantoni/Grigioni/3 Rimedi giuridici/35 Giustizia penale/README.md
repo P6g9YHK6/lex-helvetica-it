@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [350.035](350.035%20Concordato%20sull%27assistenza%20giudiziaria%20e%20la%20cooperazione%20intercantonale%20in%20materia%20penale.md) | Concordato sull'assistenza giudiziaria e la cooperazione intercantonale in materia penale |  | 1996-08-06 | 1996-08-06 |
-| [350.050](350.050%20Ordinanza%20sull%27organizzazione%20e%20la%20gestione%20della%20Procura%20pubblica.md) | Ordinanza sull'organizzazione e la gestione della Procura pubblica |  | 1998-10-27 | 1998-10-27 |
+| [350.050](350.050%20Ordinanza%20sull%27organizzazione%20e%20la%20gestione%20della%20Procura%20pubblica.md) | Ordinanza sull'organizzazione e la gestione della Procura pubblica |  | 1998-10-27 | 2000-03-27 |
 | [350.070](350.070%20Ordinanza%20sulla%20cooperazione%20di%20medici%20al%20procedimento%20penale%20e%20sull%27accertamento%20delle%20cause%E2%80%A6.md) | Ordinanza sulla cooperazione di medici al procedimento penale e sull'accertamento delle cause di decessi fuori dell'ordinario |  | 1975-01-01 | 1975-01-01 |
 | [350.100](350.100%20Ordinanza%20concernente%20la%20riscossione%20di%20multe%20regolamentari%20sul%20posto.md) | Ordinanza concernente la riscossione di multe regolamentari sul posto |  | 1998-10-27 | 1998-10-27 |
 | [350.140](350.140%20Ordinanza%20sui%20certificati%20di%20buona%20condotta.md) | Ordinanza sui certificati di buona condotta |  | 1992-09-01 | 1992-09-01 |
