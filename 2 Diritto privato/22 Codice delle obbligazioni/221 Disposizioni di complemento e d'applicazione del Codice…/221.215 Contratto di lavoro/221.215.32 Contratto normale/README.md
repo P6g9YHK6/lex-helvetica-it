@@ -2,10 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [221.215.328.1](221.215.328.1%20Decreto%20del%20Consiglio%20federale%20che%20stabilisce%20un%20contratto%20normale%20di%20lavoro%20per%20i%20medici%20assistenti.md) | Decreto del Consiglio federale del 5 maggio 1971 che stabilisce un contratto normale di lavoro per i medici assistenti |  | 1971-07-01 | 1973-01-01 ([RU 1973 337](https://fedlex.data.admin.ch/eli/oc/1973/337_335_337)) |
 | [221.215.328.4](221.215.328.4%20Decreto%20del%20Consiglio%20federale%20concernente%20il%20contratto%20normale%20di%20lavoro%20per%20il%20personale%20sanitario.md) | Decreto del Consiglio federale del 23 dicembre 1971 concernente il contratto normale di lavoro per il personale sanitario |  | 1972-01-01 | 1972-01-01 ([RU 1971 1837](https://fedlex.data.admin.ch/eli/oc/1971/1832_1837_1837)) |
+| [221.215.328.6](221.215.328.6%20Decreto%20del%20Consiglio%20federale%20che%20stabilisce%20un%20contratto%20normale%20di%20lavoro%20concernente%E2%80%A6.md) | Decreto del Consiglio federale del 22 aprile 1966 che stabilisce un contratto normale di lavoro concernente le prestazioni assicurative per il personale esposto nell'esercizio della professione a radiazioni ionizzanti |  | 1966-05-01 | 1973-01-01 ([RU 1973 337](https://fedlex.data.admin.ch/eli/oc/1973/337_335_337)) |
