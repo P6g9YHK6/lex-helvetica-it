@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -12,3 +12,4 @@
 | [0.632.401.7](0.632.401.7%20Atto%20finale%20dell%27Accordo%20con%20la%20Comunit%C3%A0%20economica%20europea%20%28con%20all.%29.md) | Atto finale del 22 luglio 1972 dell'Accordo tra la Confederazione Svizzera e la Comunità economica europea (con all.) |  | 1973-01-01 | 1975-05-29 ([RU 1975 1437](https://fedlex.data.admin.ch/eli/oc/1975/1437_1437_1437)) |
 | [0.632.401.9](0.632.401.9%20Protocollo%20aggiuntivo%20all%27Accordo%20con%20la%20Comunit%C3%A0%20economica%20europea%20a%20seguito%20dell%27adesione%E2%80%A6%20%28con%20All.%29.md) | Protocollo aggiuntivo del 17 luglio 1980 all'Accordo tra la Confederazione Svizzera e la Comunità economica europea a seguito dell'adesione della Repubblica ellenica alla Comunità (con All.) |  | 1981-01-01 | 1981-01-01 ([RU 1981 285](https://fedlex.data.admin.ch/eli/oc/1981/285_285_285)) |
 | [0.632.401.91](0.632.401.91%20Scambio%20di%20lettere%20con%20la%20Commissione%20delle%20CE%20concernente%20la%20base%20di%20calcolo%20delle%20tasse%E2%80%A6%20%281980%29.md) | Scambio di lettere del 17 luglio 1980 tra la Svizzera e la Commissione delle CE concernente la base di calcolo delle tasse d'effetto equivalente a dazi doganali, applicabili dalla Grecia durante il periodo transitorio |  | 1981-01-01 | 1981-01-01 ([RU 1981 285](https://fedlex.data.admin.ch/eli/oc/1981/285_285_285)) |
+| [0.632.401.92](0.632.401.92%20Scambio%20di%20lettere%20tra%20la%20Svizzera%20a%20la%20Commissione%20delle%20CE%20concernente%20il%20mantenimento%E2%80%A6%20%281980%29.md) | Scambio di lettere del 17 luglio 1980 tra la Svizzera a la Commissione delle CE concernente il mantenimento del contingente annuo di 20 000 hl di vino rosso in fusti originario della Grecia |  | 1981-01-01 | 1981-01-01 ([RU 1981 285](https://fedlex.data.admin.ch/eli/oc/1981/285_285_285)) |
