@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
+![Atti: 35](https://img.shields.io/badge/Atti-35-A3261F)
 
 ## Atti
 
@@ -22,6 +22,7 @@
 | [0.132.349.111](0.132.349.111%20Convenzione%20con%20la%20Repubblica%20francese%20concernente%20una%20rettificazione%20del%20confine%E2%80%A6%20%281963%29.md) | Convenzione del 23 agosto 1963 tra la Confederazione Svizzera e la Repubblica francese concernente una rettificazione del confine franco-svizzero |  | 1967-07-11 | 1967-07-11 ([RU 1964 1285](https://fedlex.data.admin.ch/eli/oc/1964/1245_1253_1285)) |
 | [0.132.349.14](0.132.349.14%20Convenzione%20con%20la%20Francia%20concernente%20la%20determinazione%20del%20confine%20nel%20Lago%20Lemano%20%281953%29.md) | Convenzione del 25 febbraio 1953 tra la Svizzera e la Francia concernente la determinazione del confine nel Lago Lemano |  | 1957-09-10 | 1957-09-10 ([RU 1957 889](https://fedlex.data.admin.ch/eli/oc/1957/855_865_889)) |
 | [0.132.349.17](0.132.349.17%20Convenzione%20con%20la%20Francia%20concernente%20una%20rettificazione%20del%20confine%20sulla%20Hermance%20%281959%29.md) | Convenzione del 3 dicembre 1959 tra la Svizzera e la Francia concernente una rettificazione del confine sulla Hermance |  | 1960-12-01 | 1960-12-01 ([RU 1960 1547](https://fedlex.data.admin.ch/eli/oc/1960/1490_1546_1547)) |
+| [0.132.349.18](0.132.349.18%20Convenzione%20con%20la%20Repubblica%20Francese%20concernente%20la%20rettifica%E2%80%A6%20%28Dipartimento%20dell%27Alta%20Savoia%29.md) | Convenzione tra la Confederazione Svizzera e la Repubblica Francese concernente la rettifica del confine franco-svizzero in ragione del raccordo autostradale tra Bardonnex (Cantone di Ginevra) e Saint-Julien-en-Genevois (Dipartimento dell'Alta Savoia) |  | 2000-03-01 | 2000-03-01 ([RU 2000 2384](https://fedlex.data.admin.ch/eli/oc/2000/378)) |
 | [0.132.349.19](0.132.349.19%20Convenzione%20con%20la%20Francia%20concernente%20una%20rettificazione%20del%20confine%20tra%20il%20Cantone%20di%20Ginevra%E2%80%A6%20%281973%29.md) | Convenzione del 10 luglio 1973 tra la Svizzera e la Francia concernente una rettificazione del confine tra il Cantone di Ginevra e il Dipartimento dell'Alta Savoia |  | 1975-04-15 | 1975-04-15 ([RU 1975 893](https://fedlex.data.admin.ch/eli/oc/1975/893_893_893)) |
 | [0.132.349.20](0.132.349.20%20Convenzione%20con%20la%20Francia%20concernente%20varie%20modifiche%20del%20confine%20lungo%20la%20strada%20nazionale%E2%80%A6%20%281953%29.md) | Convenzione del 25 febbraio 1953 tra la Svizzera e la Francia concernente varie modifiche del confine lungo la strada nazionale francese n. 206 |  | 1979-11-26 | 1979-11-26 ([RU 1957 889](https://fedlex.data.admin.ch/eli/oc/1957/855_865_889)) |
 | [0.132.349.27](0.132.349.27%20Convenzione%20con%20la%20Francia%20concernente%20una%20rettificazione%20del%20confine%20tra%20il%20Cantone%20di%20Vaud%E2%80%A6%20%281959%29.md) | Convenzione del 3 dicembre 1959 tra la Svizzera e la Francia concernente una rettificazione del confine tra il Cantone di Vaud e il Dipartimento dell'Ain |  | 1967-06-01 | 1967-06-01 ([RU 1960 1547](https://fedlex.data.admin.ch/eli/oc/1960/1490_1546_1547)) |
