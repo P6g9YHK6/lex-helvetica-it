@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -12,3 +12,4 @@
 | [741.511](741.511%20Ordinanza%20concernente%20l%27approvazione%20del%20tipo%20di%20veicoli%20stradali%20%28OATV%29.md) | Ordinanza del 19 giugno 1995 concernente l'approvazione del tipo di veicoli stradali (OATV) | OATV | 1995-10-01 | 2000-10-01 ([RU 2000 2291](https://fedlex.data.admin.ch/eli/oc/2000/363)) |
 | [741.53](741.53%20Ordinanza%20concernente%20il%20registro%20provvisorio%20delle%20autorizzazioni%20a%20condurre.md) | Ordinanza concernente il registro provvisorio delle autorizzazioni a condurre |  | 2000-10-01 | 2000-10-01 ([RU 2000 2300](https://fedlex.data.admin.ch/eli/oc/2000/364)) |
 | [741.541](741.541%20Ordinanza%20concernente%20gli%20autoveicoli%20della%20Confederazione%20e%20i%20loro%20conducenti%20%28OACC%29.md) | Ordinanza del 31 marzo 1971 concernente gli autoveicoli della Confederazione e i loro conducenti (OACC) | OACC | 1971-05-01 | 1999-01-01 ([RU 1994 2211](https://fedlex.data.admin.ch/eli/oc/1994/2211_2211_2211)) |
+| [741.55](741.55%20Ordinanza%20concernente%20il%20registro%20automatizzato%20delle%20misure%E2%80%A6%20%28Ordinanza%20sul%20registro%20ADMAS%29.md) | Ordinanza del 18 ottobre 2000 concernente il registro automatizzato delle misure amministrative (Ordinanza sul registro ADMAS) |  | 2001-01-01 | 2001-01-01 ([RU 2000 2800](https://fedlex.data.admin.ch/eli/oc/2000/474)) |
