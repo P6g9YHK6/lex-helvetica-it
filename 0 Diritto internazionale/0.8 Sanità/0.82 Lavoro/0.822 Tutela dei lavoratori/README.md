@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -24,5 +24,6 @@
 | [0.822.724.4](0.822.724.4%20Convenzione%20n.%20144%20concernente%20le%20consultazioni%20tripartite%20destinate%20a%20promuovere%20l%27attuazione%E2%80%A6%20%281976%29.md) | Convenzione n. 144 del 21 giugno 1976 concernente le consultazioni tripartite destinate a promuovere l'attuazione di norme internazionali del lavoro |  | 2001-06-28 | 2001-06-28 ([RU 2003 1620](https://fedlex.data.admin.ch/eli/oc/2003/253)) |
 | [0.822.725.22](0.822.725.22%20Accordo%20europeo%20modificato%20relativo%20alle%20prestazioni%20lavorative%20degli%20equipaggi%20dei%20veicoli%E2%80%A6%20%28AETR%29.md) | Accordo europeo del 1° luglio 1970 modificato relativo alle prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti internazionali su strada (AETR) (con allegato) | AETR | 2000-10-04 | 2000-10-04 ([RU 2003 1765](https://fedlex.data.admin.ch/eli/oc/2003/268)) |
 | [0.822.725.9](0.822.725.9%20Convenzione%20n.%20159%20concernente%20la%20riabilitazione%20professionale%20e%20l%27impiego%20delle%20persone%E2%80%A6%20%281983%29.md) | Convenzione n. 159 del 20 giugno 1983 concernente la riabilitazione professionale e l'impiego delle persone andicappate |  | 1986-06-20 | 2002-04-09 ([RU 2002 2757](https://fedlex.data.admin.ch/eli/oc/2002/404)) |
+| [0.822.726.2](0.822.726.2%20Convenzione%20n.%20162%20relativa%20alla%20sicurezza%20nell%27utilizzazione%20dell%27amianto%20%281986%29.md) | Convenzione n. 162 del 24 giugno 1986 relativa alla sicurezza nell'utilizzazione dell'amianto |  | 1993-06-16 | 2004-11-12 ([RU 2005 1779](https://fedlex.data.admin.ch/eli/oc/2005/293)) |
 | [0.822.727.3](0.822.727.3%20Convenzione%20n.%20173%20concernente%20la%20protezione%20dei%20crediti%20dei%20lavoratori%20in%20caso%20d%27insolvenza%E2%80%A6%20%281992%29.md) | Convenzione n. 173 del 25 giugno 1992 concernente la protezione dei crediti dei lavoratori in caso d'insolvenza del loro datore di lavoro |  | 1996-06-16 | 2001-09-27 ([RU 2002 456](https://fedlex.data.admin.ch/eli/oc/2002/103)) |
 | [0.822.728.2](0.822.728.2%20Convenzione%20n.%20182%20concernente%20il%20divieto%20delle%20forme%20pi%C3%B9%20manifeste%20di%20sfruttamento%E2%80%A6%20%281999%29.md) | Convenzione n. 182 del 17 giugno 1999 concernente il divieto delle forme più manifeste di sfruttamento del fanciullo sul lavoro e l'azione immediata volta alla loro abolizione |  | 2001-06-28 | 2004-09-01 ([RU 2005 1781](https://fedlex.data.admin.ch/eli/oc/2005/294)) |
