@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [430.450](430.450%20Ordinanza%20sull%27erogazione%20di%20sussidi%20a%20case%20dell%27apprendista%20e%20a%20pensionati%20d%27istituzioni%E2%80%A6.md) | Ordinanza sull'erogazione di sussidi a case dell'apprendista e a pensionati d'istituzioni di pretirocinio nel Cantone dei Grigioni |  | 1998-10-27 | 1998-10-27 |
 | [430.470](430.470%20Contributo%20dei%20partecipanti%20ai%20corsi%20per%20maestri%20di%20tirocinio.md) | Contributo dei partecipanti ai corsi per maestri di tirocinio |  | 1996-01-01 | 1996-01-01 |
 | [430.475](430.475%20Contributo%20delle%20partecipanti%20ai%20corsi%20per%20maestre%20di%20tirocinio%20d%27economia%20domestica.md) | Contributo delle partecipanti ai corsi per maestre di tirocinio d'economia domestica |  | 1996-01-01 | 1996-01-01 |
+| [430.510](430.510%20Convenzione%20concernente%20la%20Nuova%20Scuola%20Tecnica%20di%20Buchs.md) | Convenzione concernente la Nuova Scuola Tecnica di Buchs |  | 2001-10-20 | 2001-10-20 |
 | [430.520](430.520%20Convenzione%20sulla%20partecipazione%20del%20Vorarlberg%20alla%20Nuova%20Scuola%20Tecnica%20di%20Buchs.md) | Convenzione sulla partecipazione del Vorarlberg alla Nuova Scuola Tecnica di Buchs |  | 1977-01-01 | 1977-01-01 |
 | [430.530](430.530%20Adesione%20del%20Cantone%20dei%20Grigioni%20alla%20convenzione%20per%20la%20costruzione%20dell%27edificio%20di%20base%E2%80%A6.md) | Adesione del Cantone dei Grigioni alla convenzione per la costruzione dell'edificio di base della Nuova Scuola Tecnica di Buchs |  | 1979-09-09 | 1979-09-09 |
 | [430.540](430.540%20Convenzione%20per%20la%20costruzione%20dell%27edificio%20di%20base%20della%20Nuova%20Scuola%20Tecnica%20di%20Buchs.md) | Convenzione per la costruzione dell'edificio di base della Nuova Scuola Tecnica di Buchs |  | 1978-10-17 | 1978-10-17 |
