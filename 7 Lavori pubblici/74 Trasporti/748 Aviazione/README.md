@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [748.111.1](748.111.1%20Ordinanza%20concernente%20la%20salvaguardia%20della%20sovranit%C3%A0%20sullo%20spazio%20aereo%20%28OSS%29%20%281984%29.md) | Ordinanza del 17 ottobre 1984 concernente la salvaguardia della sovranità sullo spazio aereo (OSS) | OSS | 1984-11-01 | 2001-01-01 ([RU 2001 509](https://fedlex.data.admin.ch/eli/oc/2001/102)) |
 | [748.111.11](748.111.11%20Ordinanza%20concernente%20la%20salvaguardia%20della%20sovranit%C3%A0%20sullo%20spazio%20aereo%20in%20caso%20di%20navigazione%E2%80%A6.md) | Ordinanza dell'8 novembre 1989 concernente la salvaguardia della sovranità sullo spazio aereo in caso di navigazione aerea non limitata |  | 1989-12-01 | 2001-01-01 ([RU 2001 511](https://fedlex.data.admin.ch/eli/oc/2001/103)) |
 | [748.121.11](748.121.11%20Ordinanza%20del%20DATEC%20concernente%20le%20norme%20di%20circolazione%20per%20aeromobili%20%28ONCA%29%20%281981%29.md) | Ordinanza del DATEC del 4 maggio 1981 concernente le norme di circolazione per aeromobili (ONCA) | ONCA | 1981-09-01 | 2001-01-01 ([RU 2001 511](https://fedlex.data.admin.ch/eli/oc/2001/103)) |
+| [748.126.1](748.126.1%20Ordinanza%20concernente%20il%20servizio%20di%20ricerche%20e%20di%20salvataggio%20dell%27aviazione%20civile%20%28ORSA%29.md) | Ordinanza del 7 novembre 2001 concernente il servizio di ricerche e di salvataggio dell'aviazione civile (ORSA) | ORSA | 2002-01-01 | 2002-01-01 ([RU 2001 3092](https://fedlex.data.admin.ch/eli/oc/2001/465)) |
 | [748.127.1](748.127.1%20Ordinanza%20del%20DATEC%20concernente%20le%20norme%20d%27esercizio%20per%20il%20traffico%20aereo%20commerciale%20%28ONE%20I%29.md) | Ordinanza del DATEC del 23 novembre 1973 concernente le norme d'esercizio per il traffico aereo commerciale (ONE I) | ONE I | 1974-01-01 | 2001-11-06 ([RU 2001 2609](https://fedlex.data.admin.ch/eli/oc/2001/392)) |
 | [748.127.2](748.127.2%20Ordinanza%20del%20DATEC%20concernente%20il%20personale%20di%20manutenzione%20d%27aeromobili%20%28OPMA%29.md) | Ordinanza del DATEC del 25 agosto 2000 concernente il personale di manutenzione d'aeromobili (OPMA) | OPMA | 2000-10-01 | 2000-10-01 ([RU 2000 2412](https://fedlex.data.admin.ch/eli/oc/2000/385)) |
 | [748.127.23](748.127.23%20Ordinanza%20sugli%20istituti%20di%20formazione%20per%20il%20personale%20di%20manutenzione%20d%27aeromobili%20%28OJAR-147%29.md) | Ordinanza del 25 agosto 2000 sugli istituti di formazione per il personale di manutenzione d'aeromobili (OJAR-147) | OJAR-147 | 2000-10-01 | 2000-10-01 ([RU 2000 2424](https://fedlex.data.admin.ch/eli/oc/2000/386)) |
