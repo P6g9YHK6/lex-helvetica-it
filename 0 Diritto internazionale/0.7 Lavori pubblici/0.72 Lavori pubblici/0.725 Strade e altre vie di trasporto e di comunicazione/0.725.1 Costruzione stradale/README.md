@@ -2,11 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.725.121](0.725.121%20Accordo%20con%20la%20Repubblica%20federale%20di%20Germania%20concernente%20il%20raccordo%E2%80%A6%20%28con%20Scambi%20di%20note%29.md) | Accordo del 9 giugno 1978 tra la Confederazione Svizzera e la Repubblica federale di Germania concernente il raccordo autostradale nella regione di Basilea e Weil am Rhein (con Scambi di note) |  | 1980-06-10 | 1980-06-10 ([RU 1980 970](https://fedlex.data.admin.ch/eli/oc/1980/970_970_970)) |
 | [0.725.121.1](0.725.121.1%20Scambio%20di%20lettere%20con%20la%20Repubblica%20federale%20di%20Germania%20su%20la%20soppressione%20e%20l%27agevolazione%E2%80%A6%20%281978%29.md) | Scambio di lettere del 9 giugno 1978 tra la Confederazione Svizzera e la Repubblica federale di Germania su la soppressione e l'agevolazione dei dazi al momento della costruzione, della manutenzione, della modifica e dell'esercizio di luoghi di valico del confine e di porti confinari |  | 1980-06-10 | 1980-06-10 ([RU 1980 960](https://fedlex.data.admin.ch/eli/oc/1980/960_960_960)) |
 | [0.725.151](0.725.151%20Convenzione%20con%20la%20Repubblica%20Italiana%20su%20la%20costruzione%20e%20l%27esercizio%20d%27una%20galleria%20stradale%E2%80%A6%20%281958%29.md) | Convenzione del 23 maggio 1958 tra la Confederazione Svizzera e la Repubblica Italiana su la costruzione e l'esercizio d'una galleria stradale sotto il Gran San Bernardo |  | 1959-06-13 | 1959-06-13 ([RU 1959 1385](https://fedlex.data.admin.ch/eli/oc/1959/1331_1385_1385)) |
