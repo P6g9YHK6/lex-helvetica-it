@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 43](https://img.shields.io/badge/Atti-43-A3261F)
+![Atti: 44](https://img.shields.io/badge/Atti-44-A3261F)
 
 ## Atti
 
@@ -45,6 +45,7 @@
 | [0.831.109.636.11](0.831.109.636.11%20Accordo%20completivo%20della%20Convenzione%20con%20il%20Regno%20dei%20Paesi%20Bassi%20concernente%20le%20assicurazioni%E2%80%A6%20%281960%29.md) | Accordo completivo del 14 ottobre 1960 della Convenzione tra la Confederazione Svizzera e il Regno dei Paesi Bassi concernente le assicurazioni sociali |  | 1959-10-01 | 1959-10-01 ([RU 1960 1288](https://fedlex.data.admin.ch/eli/oc/1960/1237_1294_1288)) |
 | [0.831.109.636.12](0.831.109.636.12%20Accordo%20amministrativo%20su%20l%27applicazione%20della%20convenzione%20con%20il%20Regno%20dei%20Paesi%20Bassi%E2%80%A6%20%281958%29.md) | Accordo amministrativo del 28 marzo/3 giugno 1958 su l'applicazione della convenzione tra la Confederazione Svizzera e il Regno dei Paesi Bassi concernente le assicurazioni sociali |  | 1958-12-01 | 1958-12-01 ([RU 1958 1078](https://fedlex.data.admin.ch/eli/oc/1958/1031_1074_1078)) |
 | [0.831.109.636.2](0.831.109.636.2%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Regno%20dei%20Paesi%20Bassi%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 27 maggio 1970 fra la Confederazione Svizzera ed il Regno dei Paesi Bassi (con Protocollo finale) |  | 1971-07-01 | 1971-07-01 ([RU 1971 1037](https://fedlex.data.admin.ch/eli/oc/1971/1036_1038_1037)) |
+| [0.831.109.636.21](0.831.109.636.21%20Accordo%20amministrativo%20sull%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%2C%20con%20il%20Regno%E2%80%A6%20%281970%29.md) | Accordo amministrativo del 29 maggio 1970 sull'applicazione della Convenzione di sicurezza sociale, del 27 maggio 1970, fra la Confederazione Svizzera e il Regno dei Paesi Bassi |  | 1971-07-01 | 1987-04-01 ([RU 1987 763](https://fedlex.data.admin.ch/eli/oc/1987/763_763_763)) |
 | [0.831.109.654.12](0.831.109.654.12%20Accordo%20amministrativo%20concernente%20le%20modalit%C3%A0%20di%20applicazione%20della%20Convenzione%E2%80%A6%20%28con%20appendici%29.md) | Accordo amministrativo del 24 settembre 1976 concernente le modalità di applicazione della Convenzione di sicurezza sociale dell'11 settembre 1975 tra la Confederazione Svizzera e il Portogallo (con appendici) |  | 1977-03-01 | 1979-07-12 ([RU 1980 215](https://fedlex.data.admin.ch/eli/oc/1980/215_215_215)) |
 | [0.831.109.672.1](0.831.109.672.1%20Scambio%20di%20lettere%20concernente%20la%20sicurezza%20sociale%20tra%20la%20ConfederazioneSvizzera%E2%80%A6%20%281981%29.md) | Scambio di lettere del 16 dicembre 1981 concernente la sicurezza sociale tra la Confederazione Svizzera e la Repubblica di San Marino |  | 1983-03-01 | 1983-03-01 ([RU 1983 219](https://fedlex.data.admin.ch/eli/oc/1983/219_219_219)) |
 | [0.831.109.714.1](0.831.109.714.1%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Regno%20di%20Svezia%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 20 ottobre 1978 tra la Confederazione Svizzera e il Regno di Svezia (con Protocollo finale) |  | 1980-03-01 | 1980-03-01 ([RU 1980 223](https://fedlex.data.admin.ch/eli/oc/1980/223_223_223)) |
