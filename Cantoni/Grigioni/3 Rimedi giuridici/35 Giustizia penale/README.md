@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [350.035](350.035%20Concordato%20sull%27assistenza%20giudiziaria%20e%20la%20cooperazione%20intercantonale%20in%20materia%20penale.md) | Concordato sull'assistenza giudiziaria e la cooperazione intercantonale in materia penale |  | 1996-08-06 | 1996-08-06 |
 | [350.070](350.070%20Ordinanza%20sulla%20cooperazione%20di%20medici%20al%20procedimento%20penale%20e%20sull%27accertamento%20delle%20cause%E2%80%A6.md) | Ordinanza sulla cooperazione di medici al procedimento penale e sull'accertamento delle cause di decessi fuori dell'ordinario |  | 1975-01-01 | 1975-01-01 |
 | [350.140](350.140%20Ordinanza%20sui%20certificati%20di%20buona%20condotta.md) | Ordinanza sui certificati di buona condotta |  | 1992-09-01 | 1992-09-01 |
 | [350.320](350.320%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sugli%20esplosivi.md) | Ordinanza d'esecuzione della legge federale sugli esplosivi del 25 marzo 1977 | OE del Gran Consiglio della legge sugli esplosivi | 1995-02-28 | 1995-02-28 |
