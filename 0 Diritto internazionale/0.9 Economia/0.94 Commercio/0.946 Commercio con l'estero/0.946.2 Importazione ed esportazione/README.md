@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
+![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [0.946.292.451](0.946.292.451%20Trattato%20di%20commercio%20con%20il%20Chile%20%281897%29.md) | Trattato di commercio del 31 ottobre 1897 tra la Svizzera e il Chile |  | 1899-01-31 | 1899-01-31 ([RU 17 55](https://fedlex.data.admin.ch/eli/oc/17/70_51_55)) |
 | [0.946.293.211](0.946.293.211%20Accordo%20commerciale%20provvisorio%20con%20l%27Egitto%20%281930%29.md) | Accordo commerciale provvisorio del 19 aprile 1930 tra la Svizzera e l'Egitto |  | 1930-04-19 | 1930-04-19 ([RU 46 327](https://fedlex.data.admin.ch/eli/oc/46/317_321_327)) |
 | [0.946.293.212](0.946.293.212%20Accordo%20concernente%20i%20pagamenti%20con%20l%27Egitto%20%28con%20All.%29.md) | Accordo del 6 aprile 1950 concernente i pagamenti tra la Svizzera e l'Egitto (con All.) |  | 1950-04-01 | 1950-04-01 ([RU 1950 321](https://fedlex.data.admin.ch/eli/oc/1950/313_329_321)) |
+| [0.946.293.212.1](0.946.293.212.1%20Protocollo%20dell%27Accordo%20concernente%20i%20pagamenti%20con%20l%27Egitto%20%281951%29.md) | Protocollo del 26 dicembre 1951 dell'Accordo del 6 aprile 1950 concernente i pagamenti tra la Svizzera e l'Egitto |  | 1952-01-01 | 1952-01-01 ([RU 1951 1406](https://fedlex.data.admin.ch/eli/oc/1951/1364_1373_1406)) |
 | [0.946.293.491](0.946.293.491%20Convenzione%20commerciale%20franco-svizzera%20%28con%20dichiarazione%29.md) | Convenzione commerciale franco-svizzera del 31 marzo 1937 (con dichiarazione) |  | 1937-04-15 | 1937-04-15 ([RU 14 451](https://fedlex.data.admin.ch/eli/oc/14/421_464_451)) |
 | [0.946.293.721.1](0.946.293.721.1%20Scambio%20di%20note%20con%20la%20Grecia%20concernente%20la%20Convenzione%20provvisoria%20di%20commercio%20%281947%29.md) | Scambio di note del 1<sup>o</sup> aprile 1947 tra la Svizzera e la Grecia concernente la Convenzione provvisoria di commercio del 29 novembre 1926 |  | 1947-04-01 | 1947-04-01 ([RU 63 374](https://fedlex.data.admin.ch/eli/oc/63/367_371_374)) |
 | [0.946.293.941](0.946.293.941%20Accordo%20commerciale%20provvisorio%20con%20la%20Repubblica%20di%20Haiti%20%281936%29.md) | Accordo commerciale provvisorio del 23 dicembre 1936 tra la Svizzera e la Repubblica di Haiti |  | 1936-12-23 | 1936-12-23 ([RU 53 84](https://fedlex.data.admin.ch/eli/oc/53/80_80_84)) |
