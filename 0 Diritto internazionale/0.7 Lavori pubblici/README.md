@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 346](https://img.shields.io/badge/Atti-346-A3261F)
+![Atti: 347](https://img.shields.io/badge/Atti-347-A3261F)
 
 ## Settori
 
@@ -13,3 +13,4 @@
 | [0.73](0.73%20Energia/) | Energia | <details><summary>23 atti, mostra il contenuto</summary>📂 <a href="0.73%20Energia/0.730%20Energia%20in%20generale/">0.730</a> Energia in generale (3)<br>📂 <a href="0.73%20Energia/0.732%20Energia%20nucleare/">0.732</a> Energia nucleare (20)</details> |
 | [0.74](0.74%20Trasporti%20e%20comunicazioni/) | Trasporti e comunicazioni | <details><summary>268 atti, mostra il contenuto</summary>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.740%20Ordinamento%20generale%20e%20trasporto%20combinato/">0.740</a> Ordinamento generale e trasporto combinato (3)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.741%20Circolazione%20stradale/">0.741</a> Circolazione stradale (77)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.742%20Ferrovie/">0.742</a> Ferrovie (34)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.747%20Navigazione/">0.747</a> Navigazione (26)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.748%20Aviazione/">0.748</a> Aviazione (128)</details> |
 | [0.78](0.78%20Poste%20e%20telecomunicazioni/) | Poste e telecomunicazioni | <details><summary>30 atti, mostra il contenuto</summary>📂 <a href="0.78%20Poste%20e%20telecomunicazioni/0.780%20Misure%20di%20sorveglianza/">0.780</a> Misure di sorveglianza (1)<br>📂 <a href="0.78%20Poste%20e%20telecomunicazioni/0.783%20Poste/">0.783</a> Poste (6)<br>📂 <a href="0.78%20Poste%20e%20telecomunicazioni/0.784%20Telecomunicazioni/">0.784</a> Telecomunicazioni (23)</details> |
+| [0.79](0.79%20Diritto%20spaziale/) | Diritto spaziale | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.79%20Diritto%20spaziale/0.790.3%20Convenzione%20sull%27immatricolazione%20degli%20oggetti%20lanciati%20nello%20spazio%20extra-atmosferico%20%281974%29.md">0.790.3</a> Convenzione del 12 novembre 1974 sull&#x27;immatricolazione degli oggetti lanciati nello spazio extra-atmosferico</details> |
