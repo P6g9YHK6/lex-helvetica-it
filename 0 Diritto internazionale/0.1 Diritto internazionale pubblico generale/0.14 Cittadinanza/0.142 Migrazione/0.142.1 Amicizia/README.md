@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 91](https://img.shields.io/badge/Atti-91-A3261F)
+![Atti: 92](https://img.shields.io/badge/Atti-92-A3261F)
 
 ## Settori
 
@@ -80,6 +80,7 @@
 | [0.142.115.162](0.142.115.162%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Lituania%20sulla%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%281995%29.md) | Accordo del 4 ottobre 1995 tra il Consiglio federale svizzero e il Governo della Repubblica di Lituania sulla soppressione reciproca dell'obbligo del visto per titolari di un passaporto diplomatico, di servizio o speciale |  | 1995-11-03 | 1995-11-03 ([RU 1997 154](https://fedlex.data.admin.ch/eli/oc/1997/154_154_154)) |
 | [0.142.115.187](0.142.115.187%20Accordo%20con%20il%20Lussemburgo%20sullo%20scambio%20di%20stagisti%20%281948%29.md) | Accordo del 20 ottobre 1948 tra la Svizzera e il Lussemburgo sullo scambio di stagisti |  | 1948-10-20 | 1948-10-20 ([RU 1985 1245](https://fedlex.data.admin.ch/eli/oc/1985/1245_1245_1245)) |
 | [0.142.115.632](0.142.115.632%20Scambio%20di%20note-20%20gennaio%201994%20con%20il%20Messico%20sulla%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%281994%29.md) | Scambio di note del 16 dicembre 1993/20 gennaio 1994 fra la Svizzera e il Messico sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico, ufficiale o di servizio |  | 1994-02-01 | 1994-02-01 ([RU 2001 2436](https://fedlex.data.admin.ch/eli/oc/2001/352)) |
+| [0.142.115.677](0.142.115.677%20Accordo%20con%20il%20Governo%20di%20S.A.S.%20il%20Principe%20di%20Monaco%20relativo%20allo%20scambio%20di%20tirocinanti%20%281996%29.md) | Accordo del 25 marzo 1996 tra il Consiglio federale svizzero e il Governo di S.A.S. il Principe di Monaco relativo allo scambio di tirocinanti |  | 1996-03-25 | 1996-03-25 ([RU 1996 1236](https://fedlex.data.admin.ch/eli/oc/1996/1236_1236_1236)) |
 | [0.142.115.772](0.142.115.772%20Scambio%20di%20note%20con%20la%20Namibia%20concernente%20la%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%E2%80%A6%20%281995%29.md) | Scambio di note del 13 agosto/18 settembre 1995 tra la Svizzera e la Namibia concernente la soppressione reciproca dell'obbligo del visto per i titolari di passaporti diplomatici, di servizio o speciali |  | 1995-10-18 | 1995-10-18 ([RU 1995 5035](https://fedlex.data.admin.ch/eli/oc/1995/5035_5035_5035)) |
 | [0.142.115.987](0.142.115.987%20Accordo%20con%20la%20Norvegia%20sullo%20scambio%20di%20stagisti%20%281986%29.md) | Accordo del 14 agosto 1986 tra la Svizzera e la Norvegia sullo scambio di stagisti |  | 1986-08-14 | 1986-08-14 ([RU 1986 2242](https://fedlex.data.admin.ch/eli/oc/1986/2242_2242_2242)) |
 | [0.142.116.147](0.142.116.147%20Accordo%20con%20la%20Nuova%20Zelanda%20sullo%20scambio%20di%20stagisti%20%281984%29.md) | Accordo del 28 giugno 1984 tra la Svizzera e la Nuova Zelanda sullo scambio di stagisti |  | 1984-05-01 | 1984-05-01 ([RU 1985 1642](https://fedlex.data.admin.ch/eli/oc/1985/1642_1642_1642)) |
