@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -12,5 +12,6 @@
 | [172.222.011](172.222.011%20Ordinanza%20concernente%20le%20organizzazioni%20affiliate%20alla%20Cassa%E2%80%A6%20%28Ordinanza%20sulle%20organizzazioni%20affiliate%29.md) | Ordinanza del 29 agosto 2001 concernente le organizzazioni affiliate alla Cassa pensioni della Confederazione PUBLICA (Ordinanza sulle organizzazioni affiliate) |  | 2001-10-01 | 2001-10-01 ([RU 2001 3044](https://fedlex.data.admin.ch/eli/oc/2001/454)) |
 | [172.222.012](172.222.012%20Ordinanza%20concernente%20la%20delega%20di%20competenze%20alla%20Cassa%20pensioni%20della%20Confederazione%20PUBLICA.md) | Ordinanza del 27 giugno 2001 concernente la delega di competenze alla Cassa pensioni della Confederazione PUBLICA |  | 2001-08-01 | 2001-08-01 ([RU 2001 1973](https://fedlex.data.admin.ch/eli/oc/2001/298)) |
 | [172.222.032](172.222.032%20Ordinanza%20sulla%20Commissione%20della%20Cassa%20pensioni%20della%20Confederazione%20PUBLICA%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 29 agosto 2001 sulla Commissione della Cassa pensioni della Confederazione PUBLICA (Ordinanza sulla Commissione della Cassa PUBLICA) |  | 2001-10-01 | 2001-10-01 ([RU 2001 3048](https://fedlex.data.admin.ch/eli/oc/2001/455)) |
+| [172.222.034.3](172.222.034.3%20Statuti%20della%20Cassa%20pensioni%20della%20Confederazione%20PUBLICA%20%28Statuti%20di%20PUBLICA%29.md) | Statuti del 29 agosto 2001 della Cassa pensioni della Confederazione PUBLICA (Statuti di PUBLICA) |  | 2001-10-01 | 2001-10-01 ([RU 2001 3058](https://fedlex.data.admin.ch/eli/oc/2001/456)) |
 | [172.222.1](172.222.1%20Ordinanza%20concernente%20la%20Cassa%20pensioni%20della%20Confederazione%20%28Statuti%20della%20CPC%29.md) | Ordinanza del 24 agosto 1994 concernente la Cassa pensioni della Confederazione (Statuti della CPC) |  | 1995-01-01 | 1999-07-01 ([RU 1999 2450](https://fedlex.data.admin.ch/eli/oc/1999/375)) |
 | [172.222.11](172.222.11%20Ordinanza%20concernente%20l%27applicazione%20degli%20Statuti%20della%20Cassa%20pensioni%E2%80%A6%20%28Ordinanza%20CPC%29.md) | Ordinanza del 21 dicembre 1994 concernente l'applicazione degli Statuti della Cassa pensioni della Confederazione (Ordinanza CPC) |  | 1995-01-01 | 2000-06-01 ([RU 2000 1421](https://fedlex.data.admin.ch/eli/oc/2000/221)) |
