@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 46](https://img.shields.io/badge/Atti-46-A3261F)
+![Atti: 47](https://img.shields.io/badge/Atti-47-A3261F)
 
 ## Atti
 
@@ -23,6 +23,7 @@
 | [0.975.241.6](0.975.241.6%20Accordo%20con%20il%20Governo%20di%20Hong%20Kong%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281994%29.md) | Accordo del 22 settembre 1994 tra il Consiglio federale svizzero e il Governo di Hong Kong concernente la promozione e la protezione reciproche degli investimenti |  | 1994-10-22 | 1994-10-22 ([RU 1999 2104](https://fedlex.data.admin.ch/eli/oc/1999/328)) |
 | [0.975.241.8](0.975.241.8%20Accordo%20con%20la%20Repubblica%20Popolare%20Ungherese%20concernente%20la%20promozione%20e%20la%20reciproca%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 5 ottobre 1988 tra la Confederazione Svizzera e la Repubblica Popolare Ungherese concernente la promozione e la reciproca protezione degli investimenti (con Protocollo) |  | 1989-05-16 | 1989-05-16 ([RU 1989 1376](https://fedlex.data.admin.ch/eli/oc/1989/1376_1376_1376)) |
 | [0.975.245.8](0.975.245.8%20Accordo%20con%20il%20Governo%20della%20Giamaica%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281990%29.md) | Accordo dell' 11 dicembre 1990 tra la Confederazione Svizzera e il Governo della Giamaica concernente la promozione e la protezione reciproche degli investimenti |  | 1991-11-21 | 1991-11-21 ([RU 1999 2142](https://fedlex.data.admin.ch/eli/oc/1999/334)) |
+| [0.975.247.0](0.975.247.0%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Kazakhstan%20concernente%20la%20promozione%20e%20la%20protezione%E2%80%A6%20%281994%29.md) | Accordo del 12 maggio 1994 tra il Consiglio federale svizzero e il Governo della Repubblica del Kazakhstan concernente la promozione e la protezione reciproca degli investimenti |  | 1998-05-13 | 1998-05-13 ([RU 2010 4951](https://fedlex.data.admin.ch/eli/oc/2010/700)) |
 | [0.975.248.1](0.975.248.1%20Accordo%20con%20la%20Repubblica%20democratica%20popolare%20del%20Laos%20concernente%20la%20promozione%E2%80%A6%20%281996%29.md) | Accordo del 4 dicembre 1996 tra la Confederazione Svizzera e la Repubblica democratica popolare del Laos concernente la promozione e la protezione reciproche degli investimenti |  | 1996-12-04 | 1996-12-04 ([RU 1999 643](https://fedlex.data.admin.ch/eli/oc/1999/95)) |
 | [0.975.248.7](0.975.248.7%20Accordo%20con%20la%20Repubblica%20di%20Lettonia%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281992%29.md) | Accordo del 22 dicembre 1992 tra la Confederazione Svizzera e la Repubblica di Lettonia concernente la promozione e la protezione reciproche degli investimenti |  | 1993-04-16 | 1993-04-16 ([RU 1999 2155](https://fedlex.data.admin.ch/eli/oc/1999/336)) |
 | [0.975.251.6](0.975.251.6%20Accordo%20con%20la%20Repubblica%20di%20Lituania%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281992%29.md) | Accordo del 23 dicembre 1992 tra la Confederazione Svizzera e la Repubblica di Lituania concernente la promozione e la protezione reciproche degli investimenti |  | 1993-05-13 | 1993-05-13 ([RU 1999 1867](https://fedlex.data.admin.ch/eli/oc/1999/308)) |
