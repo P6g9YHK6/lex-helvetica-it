@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [862](862%20Miglioramento%20delle%20condizioni%20di%20abitazione/) | Miglioramento delle condizioni di abitazione | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="862%20Miglioramento%20delle%20condizioni%20di%20abitazione/862.100%20Decreto%20legislativo%20concernente%20il%20rinnovo%20di%20abitazioni.md">862.100</a> Decreto legislativo concernente il rinnovo di abitazioni</details> |
+| [863](863%20Abitazioni%20nelle%20zone%20di%20montagna/) | Abitazioni nelle zone di montagna | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="863%20Abitazioni%20nelle%20zone%20di%20montagna/863.100%20Decreto%20legislativo%20concernente%20il%20miglioramento%20delle%20condizioni%20di%20abitazione%20nelle%20regioni%E2%80%A6.md">863.100</a> Decreto legislativo concernente il miglioramento delle condizioni di abitazione nelle regioni di montagna</details> |
