@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [281.1](281.1%20Legge%20federale%20sulla%20esecuzione%20e%20sul%20fallimento%20%28LEF%29.md) | Legge federale dell'11 aprile 1889 sulla esecuzione e sul fallimento (LEF) | LEF | 1892-01-01 | 2003-04-01 ([RU 2003 463](https://fedlex.data.admin.ch/eli/oc/2003/100)) |
+| [281.1](281.1%20Legge%20federale%20sulla%20esecuzione%20e%20sul%20fallimento%20%28LEF%29.md) | Legge federale dell'11 aprile 1889 sulla esecuzione e sul fallimento (LEF) | LEF | 1892-01-01 | 2004-07-01 ([RU 2004 2757](https://fedlex.data.admin.ch/eli/oc/2004/336)) |
 | [281.31](281.31%20Regolamento%20sui%20formulari%20e%20registri%20da%20impiegare%20in%20tema%20d%27esecuzione%20e%20di%20fallimento%E2%80%A6%20%28Rform%29.md) | Regolamento del 5 giugno 1996 sui formulari e registri da impiegare in tema d'esecuzione e di fallimento e sulla contabilità (Rform) | Rform | 1997-01-01 | 1997-01-01 ([RU 1996 2877](https://fedlex.data.admin.ch/eli/oc/1996/2877_2877_2877)) |
 | [281.32](281.32%20Regolamento%20concernente%20l%27amministrazione%20degli%20uffici%20dei%20fallimenti%20%28RUF%29.md) | Regolamento del 13 luglio 1911 concernente l'amministrazione degli uffici dei fallimenti (RUF) | RUF | 1912-01-01 | 1997-01-01 ([RU 1996 2884](https://fedlex.data.admin.ch/eli/oc/1996/2884_2884_2884)) |
 | [281.33](281.33%20Regolamento%20sulla%20conservazione%20dei%20documenti%20relativi%20alle%20esecuzioni%20e%20ai%20fallimenti%20%28RCDoc%29.md) | Regolamento del 5 giugno 1996 sulla conservazione dei documenti relativi alle esecuzioni e ai fallimenti (RCDoc) | RCDoc | 1997-01-01 | 1997-01-01 ([RU 1996 2895](https://fedlex.data.admin.ch/eli/oc/1996/2895_2895_2895)) |
