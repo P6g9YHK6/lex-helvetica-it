@@ -2,7 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [446](446%20Attivit%C3%A0%20giovanili%20extrascolastiche/) | Attività giovanili extrascolastiche | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="446%20Attivit%C3%A0%20giovanili%20extrascolastiche/446.11%20Ordinanza%20per%20la%20promozione%20delle%20attivit%C3%A0%20giovanili%E2%80%A6%20%28Ordinanza%20sulle%20attivit%C3%A0%20giovanili%2C%20OAG%29.md">446.11</a> Ordinanza del 10 dicembre 1990 per la promozione delle attività giovanili extrascolastiche (Ordinanza sulle attività giovanili, OAG)</details> |
 
 ## Atti
 
