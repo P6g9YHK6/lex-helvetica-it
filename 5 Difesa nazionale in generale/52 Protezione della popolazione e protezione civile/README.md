@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -12,4 +12,5 @@
 | [520.11](520.11%20Ordinanza%20sulla%20protezione%20civile%20%28OPCi%29%20%282003%29.md) | Ordinanza del 5 dicembre 2003 sulla protezione civile (OPCi) | OPCi | 2004-01-01 | 2004-01-01 ([RU 2003 5147](https://fedlex.data.admin.ch/eli/oc/2003/758)) |
 | [520.112](520.112%20Ordinanza%20del%20DDPS%20sulle%20funzioni%2C%20i%20gradi%20e%20il%20soldo%20nella%20protezione%20civile%20%28OFGS%29.md) | Ordinanza del DDPS del 9 dicembre 2003 sulle funzioni, i gradi e il soldo nella protezione civile (OFGS) | OFGS | 2004-01-01 | 2004-01-01 ([RU 2003 5161](https://fedlex.data.admin.ch/eli/oc/2003/759)) |
 | [520.12](520.12%20Ordinanza%20concernente%20il%20preallarme%2C%20l%27allarme%20e%20la%20diffusione%E2%80%A6%20%28Ordinanza%20sull%27allarme%2C%20OAll%29%20%282003%29.md) | Ordinanza del 5 dicembre 2003 concernente il preallarme, l'allarme e la diffusione di istruzioni di comportamento presso la popolazione (Ordinanza sull'allarme, OAll) | OAll | 2004-01-01 | 2004-01-01 ([RU 2003 5165](https://fedlex.data.admin.ch/eli/oc/2003/760)) |
+| [520.14](520.14%20Ordinanza%20sugli%20interventi%20di%20pubblica%20utilit%C3%A0%20della%20protezione%20civile%20%28OIPU%29%20%282003%29.md) | Ordinanza del 5 dicembre 2003 sugli interventi di pubblica utilità della protezione civile (OIPU) | OIPU | 2004-01-01 | 2004-01-01 ([RU 2003 5175](https://fedlex.data.admin.ch/eli/oc/2003/761)) |
 | [523.51](523.51%20Ordinanza%20dell%27Ufficio%20federale%20della%20protezione%20della%20popolazione%20sull%27istruzione%20del%20personale%E2%80%A6.md) | Ordinanza dell'Ufficio federale della protezione della popolazione del 12 dicembre 2002 sull'istruzione del personale insegnante |  | 2003-01-01 | 2003-01-01 ([RU 2003 213](https://fedlex.data.admin.ch/eli/oc/2003/29)) |
