@@ -1,0 +1,11 @@
+# 📂 GR 945: Industria alberghiera
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [945.110](945.110%20Disposizioni%20di%20attuazione%20della%20legge%20sugli%20esercizi%20pubblici%20e%20gli%20alberghi.md) | Disposizioni di attuazione della legge sugli esercizi pubblici e gli alberghi |  | 1999-01-01 | 1999-01-01 |
