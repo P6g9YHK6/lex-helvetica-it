@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [832.112.1](832.112.1%20Ordinanza%20sulla%20compensazione%20dei%20rischi%20nell%27assicurazione%20malattie%20%28OCoR%29.md) | Ordinanza del 12 aprile 1995 sulla compensazione dei rischi nell'assicurazione malattie (OCoR) | OCoR | 1996-01-01 | 2001-01-01 ([RU 2001 140](https://fedlex.data.admin.ch/eli/oc/2001/32)) |
 | [832.112.31](832.112.31%20Ordinanza%20sulle%20prestazioni%20dell%E2%80%99assicurazione%20obbligatoria%20delle%E2%80%A6%20%28Ordinanza%20sulle%20prestazioni%2C%20OPre%29.md) | Ordinanza sulle prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre) | OPre | 1996-01-01 | 2002-01-01 ([RU 2001 2142](https://fedlex.data.admin.ch/eli/oc/2001/310)) |
 | [832.112.4](832.112.4%20Ordinanza%20concernente%20i%20sussidi%20della%20Confederazione%20per%20la%20riduzione%20dei%20premi%E2%80%A6%20%28ORPM%29.md) | Ordinanza del 12 aprile 1995 concernente i sussidi della Confederazione per la riduzione dei premi nell'assicurazione malattie (ORPM) | ORPM | 1996-01-01 | 2002-01-01 ([RU 2001 2314](https://fedlex.data.admin.ch/eli/oc/2001/335)) |
+| [832.14](832.14%20Legge%20federale%20sull%27adeguamento%20dei%20contributi%20cantonali%20per%20le%20cure%20stazionarie%20all%27interno%E2%80%A6.md) | Legge federale del 21 giugno 2002 sull'adeguamento dei contributi cantonali per le cure stazionarie all'interno dei Cantoni in base alla legge federale sull'assicurazione malattie |  | 2002-01-01 | 2002-01-01 ([RU 2002 1643](https://fedlex.data.admin.ch/eli/oc/2002/254)) |
