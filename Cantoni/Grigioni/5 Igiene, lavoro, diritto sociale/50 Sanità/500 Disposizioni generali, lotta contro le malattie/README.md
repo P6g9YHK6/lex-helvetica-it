@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -16,3 +16,4 @@
 | [500.400](500.400%20Legge%20sulle%20vaccinazioni%20pubbliche%20per%20la%20profilassi%20delle%20malattie%20contagiose.md) | Legge sulle vaccinazioni pubbliche per la profilassi delle malattie contagiose | Legge sulle vaccinazioni | 1958-01-01 | 1958-01-01 |
 | [500.700](500.700%20Aumento%20dei%20sussidi%20del%20Cantone%20dei%20Grigioni%20alla%20Fondazione%20Istituto%20Svizzero%20di%20climatologia%E2%80%A6.md) | Aumento dei sussidi del Cantone dei Grigioni alla Fondazione Istituto Svizzero di climatologia alpina e di ricerche sulla medicina a Davos |  | 1988-03-14 | 1988-03-14 |
 | [500.810](500.810%20Disposizioni%20di%20attuazione%20della%20legge%20sull%27aiuto%20ai%20tossicodipendenti.md) | Disposizioni di attuazione della legge sull'aiuto ai tossicodipendenti |  | 1997-07-01 | 1997-07-01 |
+| [500.900](500.900%20Legge%20sui%20Servizi%20psichiatrici%20dei%20Grigioni.md) | Legge sui Servizi psichiatrici dei Grigioni |  | 2002-01-01 | 2002-01-01 |
