@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 116](https://img.shields.io/badge/Atti-116-A3261F)
+![Atti: 117](https://img.shields.io/badge/Atti-117-A3261F)
 
 ## Atti
 
@@ -24,6 +24,7 @@
 | [0.748.127.191.69](0.748.127.191.69%20Accordo%20con%20la%20Repubblica%20di%20Bielorussia%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 15 marzo 1994 tra la Confederazione Svizzera e la Repubblica di Bielorussia concernente il traffico aereo di linea (con all.) |  | 1997-04-01 | 1997-04-01 ([RU 2001 1761](https://fedlex.data.admin.ch/eli/oc/2001/276)) |
 | [0.748.127.191.72](0.748.127.191.72%20Accordo%20con%20il%20Belgio%20concernente%20i%20trasporti%20aerei%20%281960%29.md) | Accordo del 24 marzo 1960 tra la Svizzera e il Belgio concernente i trasporti aerei |  | 1961-11-27 | 1961-11-27 ([RU 1961 1115](https://fedlex.data.admin.ch/eli/oc/1961/1067_1089_1115)) |
 | [0.748.127.191.74](0.748.127.191.74%20Accordo%20con%20la%20Repubblica%20del%20Dahomey%20concernente%20i%20trasporti%20aerei%20regolari%20%281975%29.md) | Accordo del 6 novembre 1975 tra la Confederazione Svizzera e la Repubblica del Dahomey concernente i trasporti aerei regolari |  | 1976-11-12 | 1976-11-12 ([RU 1976 2745](https://fedlex.data.admin.ch/eli/oc/1976/2745_2745_2745)) |
+| [0.748.127.191.89](0.748.127.191.89%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Bolivia%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 26 febbraio 1997 tra il Consiglio federale svizzero e il Governo della Repubblica di Bolivia concernente il traffico aereo di linea (con all.) |  | 2002-08-12 | 2002-08-12 ([RU 2006 1097](https://fedlex.data.admin.ch/eli/oc/2006/195)) |
 | [0.748.127.191.91](0.748.127.191.91%20Accordo%20con%20il%20Consiglio%20dei%20Ministri%20della%20Bosnia-Erzegovina%20concernente%20il%20traffico%20aereo%E2%80%A6%20%28con%20All.%29.md) | Accordo del 6 marzo 1998 tra la Confederazione Svizzera e il Consiglio dei Ministri della Bosnia-Erzegovina concernente il traffico aereo di linea (con All.) |  | 2001-06-11 | 2001-06-11 ([RU 2002 3600](https://fedlex.data.admin.ch/eli/oc/2002/543)) |
 | [0.748.127.191.98](0.748.127.191.98%20Accordo%20con%20la%20Repubblica%20Federativa%20del%20Brasile%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 29 luglio 1998 tra la Confederazione Svizzera e la Repubblica Federativa del Brasile concernente il traffico aereo di linea (con all.) |  | 2001-01-02 | 2001-01-02 ([RU 2002 2570](https://fedlex.data.admin.ch/eli/oc/2002/349)) |
 | [0.748.127.192.00](0.748.127.192.00%20Accordo%20con%20il%20Governo%20del%20Brunei%20Darussalam%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 20 novembre 1992 tra il Consiglio federale svizzero e il Governo del Brunei Darussalam concernente il traffico aereo di linea (con all.) |  | 1997-04-23 | 2001-07-02 ([RU 2002 3841](https://fedlex.data.admin.ch/eli/oc/2002/590)) |
