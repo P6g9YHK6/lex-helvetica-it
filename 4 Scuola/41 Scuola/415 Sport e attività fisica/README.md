@@ -2,11 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [415.0](415.0%20Legge%20federale%20che%20promuove%20la%20ginnastica%20e%20lo%20sport.md) | Legge federale del 17 marzo 1972 che promuove la ginnastica e lo sport |  | 1972-07-01 | 2000-09-01 ([RU 2000 1891](https://fedlex.data.admin.ch/eli/oc/2000/293)) |
 | [415.32](415.32%20Ordinanza%20concernente%20le%20prestazioni%20della%20Confederazione%20a%20favore%20dello%20sport%20per%20gli%20anziani.md) | Ordinanza del 15 dicembre 1998 concernente le prestazioni della Confederazione a favore dello sport per gli anziani |  | 1999-01-01 | 1999-01-01 ([RU 1999 587](https://fedlex.data.admin.ch/eli/oc/1999/79)) |
 | [415.75](415.75%20Ordinanza%20sugli%20studi%20universitari%20professionali%20di%20diploma%20nel%20campo%20dello%20sport%20alla%20Scuola%E2%80%A6.md) | Ordinanza sugli studi universitari professionali di diploma nel campo dello sport alla Scuola di Macolin |  | 1998-06-01 | 2000-07-01 ([RU 2000 1551](https://fedlex.data.admin.ch/eli/oc/2000/238)) |
