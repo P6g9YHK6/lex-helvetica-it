@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.784.403.1](0.784.403.1%20Regolamento%20delle%20radiocomunicazioni%20%282005%29.md) | Regolamento delle radiocomunicazioni del 17 novembre 1995 |  | 1998-06-01 | 1998-06-01 ([RU 2005 5673](https://fedlex.data.admin.ch/eli/oc/2005/778)) |
 | [0.784.403.198](0.784.403.198%20Scambio%20di%20lettere%20con%20il%20Brasile%20concernente%20il%20rilascio%20di%20licenze%20ai%20radioamatori%20%281971%29.md) | Scambio di lettere del 17 febbraio/30 giugno 1971 tra la Svizzera e il Brasile concernente il rilascio di licenze ai radioamatori |  | 1971-06-30 | 1971-06-30 ([RU 1991 1347](https://fedlex.data.admin.ch/eli/oc/1991/1347_1347_1347)) |
 | [0.784.403.245](0.784.403.245%20Scambio%20di%20note-21%20marzo%201990%20con%20il%20Cile%20concernente%20il%20rilascio%20di%20licenze%20di%20radioamatori%20%281989%29.md) | Scambio di note del 19 dicembre 1989/21 marzo 1990 tra la Svizzera e il Cile concernente il rilascio di licenze di radioamatori |  | 1990-03-21 | 1990-03-21 ([RU 1990 1990](https://fedlex.data.admin.ch/eli/oc/1990/1990_1990_1990)) |
 | [0.784.403.332](0.784.403.332%20Scambio%20di%20lettere-10%20gennaio%201980%20con%20la%20Spagna%20concernente%20il%20rilascio%20di%20licenze%E2%80%A6%20%281979%29.md) | Scambio di lettere del 18 aprile 1979/10 gennaio 1980 tra la Svizzera e la Spagna concernente il rilascio di licenze di radioamatori |  | 1980-01-25 | 1980-01-25 ([RU 1990 1992](https://fedlex.data.admin.ch/eli/oc/1990/1992_1992_1992)) |
