@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [0.51](0.51%20Difesa%20militare/) | Difesa militare | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="0.51%20Difesa%20militare/0.515%20Prevenzione%20della%20guerra/">0.515</a> Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità (4)</details> |
+| [0.52](0.52%20Protezione%20della%20popolazione%20e%20protezione%20civile/) | Protezione della popolazione e protezione civile | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.52%20Protezione%20della%20popolazione%20e%20protezione%20civile/0.520%20Protezione%20dei%20beni%20culturali/">0.520</a> Protezione dei beni culturali (1)</details> |
