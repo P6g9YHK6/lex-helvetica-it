@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
+![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.274.11](0.274.11%20Convenzione%20relativa%20alla%20procedura%20civile%20%281905%29.md) | Convenzione del 17 luglio 1905 relativa alla procedura civile |  | 1909-04-27 | 2001-09-14 ([RU 2001 3037](https://fedlex.data.admin.ch/eli/oc/2001/449)) |
 | [0.274.132](0.274.132%20Convenzione%20sull%27assunzione%20all%27estero%20delle%20prove%20in%20materia%20civile%20o%20commerciale%20%281970%29.md) | Convenzione del 18 marzo 1970 sull'assunzione all'estero delle prove in materia civile o commerciale |  | 1995-01-01 | 2001-06-01 ([RU 2001 1928](https://fedlex.data.admin.ch/eli/oc/2001/296)) |
 | [0.274.161](0.274.161%20Convenzione%20europea%20nel%20campo%20dell%27informazione%20sul%20diritto%20estero%20%281968%29.md) | Convenzione europea del 7 giugno 1968 nel campo dell'informazione sul diritto estero |  | 1970-11-20 | 1992-12-15 ([RU 2004 3661](https://fedlex.data.admin.ch/eli/oc/2004/500)) |
 | [0.274.181.361](0.274.181.361%20Dichiarazione%20con%20l%27Impero%20Germanico%20relativamente%20alla%20corrispondenza%20immediata%E2%80%A6%20%28con%20Elenco%29.md) | Dichiarazione del 1<sup>o</sup>/13 dicembre 1878 tra la Svizzera e l'Impero Germanico relativamente alla corrispondenza immediata tra le autorità giudiziarie dei due Paesi (con Elenco) |  | 1879-01-01 | 2001-09-01 ([RU 2001 2611](https://fedlex.data.admin.ch/eli/oc/2001/393)) |
