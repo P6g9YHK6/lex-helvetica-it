@@ -2,11 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [171.11](171.11%20Legge%20federale%20concernente%20la%20procedura%20dell%27Assemblea%E2%80%A6%20%28Legge%20sui%20rapporti%20fra%20i%20Consigli%2C%20LRC%29.md) | Legge federale del 23 marzo 1962 concernente la procedura dell'Assemblea federale e la forma, la pubblicazione, l'entrata in vigore dei suoi atti (Legge sui rapporti fra i Consigli) | LRC | 1962-12-01 | 2000-01-01 ([RU 2000 273](https://fedlex.data.admin.ch/eli/oc/2000/54)) |
+| [171.115](171.115%20Ordinanza%20dell%27Assemblea%20federale%20sui%20servizi%20del%20Parlamento.md) | Ordinanza dell'Assemblea federale del 7 ottobre 1988 sui servizi del Parlamento |  | 1989-02-01 | 2000-01-01 ([RU 2000 284](https://fedlex.data.admin.ch/eli/oc/2000/55)) |
 | [171.14](171.14%20Regolamento%20del%20Consiglio%20degli%20Stati%20%28RCSt%29.md) | Regolamento del Consiglio degli Stati del 24 settembre 1986 | RCSt | 1986-12-01 | 2000-01-01 ([RU 1987 222](https://fedlex.data.admin.ch/eli/oc/1987/222_222_222)) |
