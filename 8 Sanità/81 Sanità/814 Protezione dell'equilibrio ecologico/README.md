@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Settori
 
@@ -13,3 +13,4 @@
 | [814.3](814.3%20Igiene%20dell%27atmosfera/) | Igiene dell'atmosfera | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="814.3%20Igiene%20dell%27atmosfera/814.31%20Lotta%20contro%20gli%20inquinamenti%20atmosferici/">814.31</a> Lotta contro gli inquinamenti atmosferici (1)</details> |
 | [814.5](814.5%20Radioprotezione/) | Radioprotezione | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="814.5%20Radioprotezione/814.59%20Gestione%20di%20eventi%20con%20aumento%20della%20radioattivit%C3%A0/">814.59</a> Gestione di eventi con aumento della radioattività (1)<br>📄 <a href="814.5%20Radioprotezione/814.501%20Ordinanza%20sulla%20radioprotezione%20%28ORaP%29%20%281994%29.md">814.501</a> Ordinanza del 22 giugno 1994 sulla radioprotezione (ORaP)<br>📄 <a href="814.5%20Radioprotezione/814.501.43%20Ordinanza%20sulla%20dosimetria%20individuale%20%28Ordinanza%20sulla%20dosimetria%29%20%281999%29.md">814.501.43</a> Ordinanza del 7 ottobre 1999 sulla dosimetria individuale (Ordinanza sulla dosimetria)<br>📄 <a href="814.5%20Radioprotezione/814.56%20Ordinanza%20concernente%20gli%20emolumenti%20nel%20campo%20della%20radioprotezione%20%28OERaP%29%20%281999%29.md">814.56</a> Ordinanza del 24 marzo 1999 concernente gli emolumenti nel campo della radioprotezione (OERaP)</details> |
 | [814.6](814.6%20Rifiuti/) | Rifiuti | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="814.6%20Rifiuti/814.680%20Ordinanza%20sul%20risanamento%20dei%20siti%20inquinati%20%28Ordinanza%20sui%20siti%20contaminati%2C%20OSiti%29.md">814.680</a> Ordinanza del 26 agosto 1998 sul risanamento dei siti inquinati (Ordinanza sui siti contaminati, OSiti)</details> |
+| [814.7](814.7%20Protezione%20dalle%20radiazioni%20non%20ionizzanti%20e%20dagli%20stimoli%E2%80%A6/) | Protezione dalle radiazioni non ionizzanti e dagli stimoli sonori | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="814.7%20Protezione%20dalle%20radiazioni%20non%20ionizzanti%20e%20dagli%20stimoli%E2%80%A6/814.710%20Ordinanza%20sulla%20protezione%20dalle%20radiazioni%20non%20ionizzanti%20%28ORNI%29.md">814.710</a> Ordinanza del 23 dicembre 1999 sulla protezione dalle radiazioni non ionizzanti (ORNI)</details> |
