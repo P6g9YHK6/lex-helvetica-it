@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [0.360.349.11](0.360.349.11%20Protocollo%20addizionale%20all%27Accordo%20con%20il%20Governo%20della%20Repubblica%20francese%20relativo%20alla%E2%80%A6%20%282002%29.md) | Protocollo addizionale del 28 gennaio 2002 all'Accordo dell'11 maggio 1998 tra il Consiglio federale svizzero e il Governo della Repubblica francese relativo alla cooperazione transfrontaliera in materia giudiziaria, di polizia e doganale |  | 2002-01-28 | 2002-01-28 ([RU 2003 1202](https://fedlex.data.admin.ch/eli/oc/2003/210)) |
 | [0.360.418.1](0.360.418.1%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Ungheria%20sulla%20collaborazione%20nella%20lotta%20contro%E2%80%A6%20%281999%29.md) | Accordo del 5 febbraio 1999 tra il Consiglio federale svizzero e il Governo della Repubblica di Ungheria sulla collaborazione nella lotta contro la criminalità |  | 2001-10-14 | 2001-10-14 ([RU 2003 1900](https://fedlex.data.admin.ch/eli/oc/2003/286)) |
 | [0.360.454.1](0.360.454.1%20Accordo%20con%20la%20Repubblica%20italiana%20relativo%20alla%20cooperazione%20tra%20le%20autorit%C3%A0%20di%20polizia%E2%80%A6%20%281998%29.md) | Accordo del 10 settembre 1998 tra la Confederazione Svizzera e la Repubblica italiana relativo alla cooperazione tra le autorità di polizia e doganali |  | 2000-05-01 | 2000-05-01 ([RU 2001 1524](https://fedlex.data.admin.ch/eli/oc/2001/224)) |
+| [0.360.454.11](0.360.454.11%20Protocollo%20con%20la%20Repubblica%20Italiana%20relativo%20all%27istituzione%20di%20centri%20di%20cooperazione%E2%80%A6%20%282002%29.md) | Protocollo del 17 settembre 2002 tra la Confederazione Svizzera e la Repubblica Italiana relativo all'istituzione di centri di cooperazione di polizia e doganale |  | 2004-02-01 | 2004-02-01 ([RU 2004 1133](https://fedlex.data.admin.ch/eli/oc/2004/132)) |
