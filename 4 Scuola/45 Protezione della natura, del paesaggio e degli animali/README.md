@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [451](451%20Legge%20federale%20sulla%20protezione%20della%20natura%20e%20del%20paesaggio%20%28LPN%29.md) | Legge federale del 1<sup>o</sup> luglio 1966 sulla protezione della natura e del paesaggio (LPN) | LPN | 1967-01-01 | 2000-01-01 ([RU 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
 | [451.1](451.1%20Ordinanza%20sulla%20protezione%20della%20natura%20e%20del%20paesaggio%20%28OPN%29.md) | Ordinanza del 16 gennaio 1991 sulla protezione della natura e del paesaggio (OPN) | OPN | 1991-02-01 | 2000-03-01 ([RU 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
+| [451.12](451.12%20Ordinanza%20riguardante%20l%27inventario%20degli%20insediamenti%20svizzeri%20da%20proteggere%20%28OISOS%29.md) | Ordinanza del 9 settembre 1981 riguardante l'inventario degli insediamenti svizzeri da proteggere (OISOS) | OISOS | 1981-10-01 | 2000-06-01 ([RU 2000 1383](https://fedlex.data.admin.ch/eli/oc/2000/216)) |
 | [451.41](451.41%20Decreto%20federale%20che%20approva%20due%20convenzioni%20dell%27UNESCO%20in%20materia%20di%20protezione%20del%20patrimonio%E2%80%A6.md) | Decreto federale del 19 giugno 1975 che approva due convenzioni dell'UNESCO in materia di protezione del patrimonio culturale e naturale e di conservazione delle zone umide |  | 1975-06-19 | 1975-06-19 ([RU 1975 2221](https://fedlex.data.admin.ch/eli/oc/1975/2221_2221_2221)) |
 | [451.46](451.46%20Decreto%20federale%20di%2014%20dicembre%201994%20relativo%20alla%20Convenzione%20sulla%20conservazione%20delle%20specie%E2%80%A6.md) | Decreto federale di 14 dicembre 1994 relativo alla Convenzione sulla conservazione delle specie migratrici della fauna selvatica |  | 1995-07-01 | 1995-07-01 ([RU 1996 2353](https://fedlex.data.admin.ch/eli/oc/1996/2353_2353_2353)) |
 | [453](453%20Ordinanza%20sulla%20conservazione%20delle%20specie%20%28OCS%29.md) | Ordinanza del 19 agosto 1981 sulla conservazione delle specie (OCS) | OCS | 1981-09-01 | 2000-04-01 ([RU 2000 312](https://fedlex.data.admin.ch/eli/oc/2000/59)) |
