@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 51](https://img.shields.io/badge/Atti-51-A3261F)
+![Atti: 52](https://img.shields.io/badge/Atti-52-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [70](70%20Sviluppo%20territoriale%20e%20diritto%20edilizio/) | Sviluppo territoriale e diritto edilizio | <details><summary>18 atti, mostra il contenuto</summary>📂 <a href="70%20Sviluppo%20territoriale%20e%20diritto%20edilizio/701%20Sviluppo%20territoriale/">701</a> Sviluppo territoriale (7)<br>📂 <a href="70%20Sviluppo%20territoriale%20e%20diritto%20edilizio/702%20Ricomposizione%20particellare/">702</a> Ricomposizione particellare (3)<br>📂 <a href="70%20Sviluppo%20territoriale%20e%20diritto%20edilizio/703%20Contributi%20di%20miglioria/">703</a> Contributi di miglioria (1)<br>📂 <a href="70%20Sviluppo%20territoriale%20e%20diritto%20edilizio/705%20Diritto%20edilizio/">705</a> Diritto edilizio (7)</details> |
+| [70](70%20Sviluppo%20territoriale%20e%20diritto%20edilizio/) | Sviluppo territoriale e diritto edilizio | <details><summary>19 atti, mostra il contenuto</summary>📂 <a href="70%20Sviluppo%20territoriale%20e%20diritto%20edilizio/701%20Sviluppo%20territoriale/">701</a> Sviluppo territoriale (7)<br>📂 <a href="70%20Sviluppo%20territoriale%20e%20diritto%20edilizio/702%20Ricomposizione%20particellare/">702</a> Ricomposizione particellare (3)<br>📂 <a href="70%20Sviluppo%20territoriale%20e%20diritto%20edilizio/703%20Contributi%20di%20miglioria/">703</a> Contributi di miglioria (1)<br>📂 <a href="70%20Sviluppo%20territoriale%20e%20diritto%20edilizio/705%20Diritto%20edilizio/">705</a> Diritto edilizio (8)</details> |
 | [71](71%20Espropriazione/) | Espropriazione | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="71%20Espropriazione/710.100%20Legge%20di%20espropriazione.md">710.100</a> Legge di espropriazione<br>📄 <a href="71%20Espropriazione/710.110%20Regolamento%20d%E2%80%99esecuzione%20della%20legge%20di%20espropriazione.md">710.110</a> Regolamento d’esecuzione della legge di espropriazione</details> |
 | [72](72%20Beni%20pubblici/) | Beni pubblici | <details><summary>18 atti, mostra il contenuto</summary>📂 <a href="72%20Beni%20pubblici/720%20Demanio%20pubblico/">720</a> Demanio pubblico (1)<br>📂 <a href="72%20Beni%20pubblici/721%20Gestione%20delle%20acque/">721</a> Gestione delle acque (3)<br>📂 <a href="72%20Beni%20pubblici/722%20Approvvigionamento%20idrico/">722</a> Approvvigionamento idrico (3)<br>📂 <a href="72%20Beni%20pubblici/723%20Opere%20di%20sistemazione%20dei%20corsi%20d%E2%80%99acqua/">723</a> Opere di sistemazione dei corsi d’acqua (4)<br>📂 <a href="72%20Beni%20pubblici/725%20Strade/">725</a> Strade (4)<br>📂 <a href="72%20Beni%20pubblici/726%20Strade%20pedonali%20e%20sentieri/">726</a> Strade pedonali e sentieri (3)</details> |
 | [74](74%20Energia/) | Energia | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="74%20Energia/743%20Azienda%20Elettrica%20Ticinese/">743</a> Azienda Elettrica Ticinese (1)</details> |
