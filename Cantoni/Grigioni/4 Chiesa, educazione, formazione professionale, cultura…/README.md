@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [41](41%20Chiesa/) | Chiesa | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="41%20Chiesa/410%20Vigilanza%20sulle%20amministrazioni%20conventuali/">410</a> Vigilanza sulle amministrazioni conventuali (1)</details> |
 | [42](42%20Educazione/) | Educazione | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="42%20Educazione/425%20Scuole%20medie%20superiori/">425</a> Scuole medie superiori (1)</details> |
+| [45](45%20Istituzioni%20ausiliarie%20per%20l%27istruzione/) | Istituzioni ausiliarie per l'istruzione | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="45%20Istituzioni%20ausiliarie%20per%20l%27istruzione/450.200%20Legge%20sui%20contributi%20di%20formazione%20%28Legge%20sulle%20borse%20di%20studio%2C%20LCBor%29.md">450.200</a> Legge sui contributi di formazione</details> |
