@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -19,4 +19,5 @@
 | [0.192.120.282.1](0.192.120.282.1%20Convenzione%20d%27esecuzione%20dell%27accordo%20conchiuso%20con%20l%27Organizzazione%20internazionale%20del%20lavoro%E2%80%A6%20%281946%29.md) | Convenzione d'esecuzione del 11 marzo 1946 dell'accordo conchiuso tra il Consiglio federale svizzero e l'Organizzazione internazionale del lavoro per determinare lo statuto giuridico di questa organizzazione in Svizzera |  | 1946-05-27 | 1946-05-27 ([RU 1956 1153](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
 | [0.192.122.41](0.192.122.41%20Statuto%20giuridico%20in%20Svizzera%20dell%27Ufficio%20internazionale%20di%20Educazione%20%28con%20Proc.%20verb.%29.md) | Statuto giuridico in Svizzera del 15 novembre 1946 dell'Ufficio internazionale di Educazione (con Proc. verb.) |  | 1946-11-15 | 1946-11-15 ([RU 1956 1153](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
 | [0.192.122.42](0.192.122.42%20Accordo%20con%20l%27Organizzazione%20europea%20per%20le%20ricerche%20nucleari%20per%20determinare%20lo%20statuto%E2%80%A6%20%281955%29.md) | Accordo dell'11 giugno 1955 tra il Consiglio federale svizzero e l'Organizzazione europea per le ricerche nucleari per determinare lo statuto giuridico di questa organizzazione in Svizzera |  | 1955-05-03 | 1955-05-03 ([RU 1956 1153](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
+| [0.192.122.421](0.192.122.421%20Scambio%20di%20lettere%20con%20l%27Organizzazione%20europea%20per%20le%20ricerche%20nucleari%20circa%20l%27interpretazione%E2%80%A6%20%281955%29.md) | Scambio di lettere dell'11 giugno 1955 tra la Svizzera e l'Organizzazione europea per le ricerche nucleari circa l'interpretazione dell'Accordo dell'11 giugno 1955, tra le stesse Parti, per determinare lo statuto giuridico di questa organizzazione in Svizzera |  | 1955-06-11 | 1955-06-11 ([RU 1956 1179](https://fedlex.data.admin.ch/eli/oc/1956/1087_1167_1179)) |
 | [0.192.122.935](0.192.122.935%20Scambio%20di%20lettere%20concernente%20lo%20statuto%20giuridico%20in%20Svizzera%20del%20Comitato%20intergovernativo%E2%80%A6%20%281954%29.md) | Scambio di lettere del 7 apr./3 maggio 1954 concernente lo statuto giuridico in Svizzera del Comitato intergovernativo per le migrazioni europee |  | 1954-05-03 | 1954-05-03 ([RU 1956 1153](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
