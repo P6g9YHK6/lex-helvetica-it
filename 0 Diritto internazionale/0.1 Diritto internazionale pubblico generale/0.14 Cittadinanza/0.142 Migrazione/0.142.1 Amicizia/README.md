@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 83](https://img.shields.io/badge/Atti-83-A3261F)
+![Atti: 84](https://img.shields.io/badge/Atti-84-A3261F)
 
 ## Settori
 
@@ -83,6 +83,7 @@
 | [0.142.116.367](0.142.116.367%20Accordo%20con%20i%20Paesi%20Bassi%20sullo%20scambio%20di%20stagisti%20%281952%29.md) | Accordo del 20 novembre 1952 tra la Svizzera e i Paesi Bassi sullo scambio di stagisti |  | 1952-11-20 | 1952-11-20 ([RU 1985 1248](https://fedlex.data.admin.ch/eli/oc/1985/1248_1248_1248)) |
 | [0.142.116.369](0.142.116.369%20Convenzione%20con%20i%20Paesi%20Bassi%20concernente%20la%20riammissione%20reciproca%20dei%20cittadini%20dei%20due%20Stati%20%281910%29.md) | Convenzione del 7 maggio 1910 fra la Svizzera e i Paesi Bassi concernente la riammissione reciproca dei cittadini dei due Stati |  | 1912-01-03 | 1912-01-03 ([RU 28 35](https://fedlex.data.admin.ch/eli/oc/28/35_38_35)) |
 | [0.142.116.451](0.142.116.451%20Trattato%20d%27amicizia%20con%20la%20Repubblica%20delle%20Filippine%20%28con%20Protocollo%20finale%29.md) | Trattato d'amicizia del 30 agosto 1956 tra la Confederazione Svizzera e la Repubblica delle Filippine (con Protocollo finale) |  | 1957-12-09 | 1957-12-09 ([RU 1958 37](https://fedlex.data.admin.ch/eli/oc/1958/33_33_37)) |
+| [0.142.116.497](0.142.116.497%20Accordo%20fra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20di%20Polonia%E2%80%A6%20%281993%29.md) | Accordo dell'11 giugno 1993 fra il Governo della Confederazione Svizzera e il Governo della Repubblica di Polonia relativo allo scambio di tirocinanti |  | 1993-07-29 | 1993-07-29 ([RU 1993 2897](https://fedlex.data.admin.ch/eli/oc/1993/2897_2897_2897)) |
 | [0.142.116.545](0.142.116.545%20Scambio%20di%20note%20con%20il%20Portogallo%20concernente%20la%20soppressione%20reciproca%20del%20visto%20%281975%29.md) | Scambio di note del 1<sup>o</sup> luglio 1975 tra la Svizzera e il Portogallo concernente la soppressione reciproca del visto |  | 1975-08-01 | 1986-02-01 ([RU 1986 449](https://fedlex.data.admin.ch/eli/oc/1986/449_449_449)) |
 | [0.142.116.546](0.142.116.546%20Scambio%20di%20lettere%20con%20il%20Portogallo%20concernente%20il%20trattamento%20amministrativo%20dei%20rispettivi%E2%80%A6%20%281990%29.md) | Scambio di lettere del 12 aprile 1990 tra la Svizzera e il Portogallo concernente il trattamento amministrativo dei rispettivi cittadini dopo una dimora regolare di cinque anni |  | 1990-07-01 | 1990-07-01 ([RU 1990 1297](https://fedlex.data.admin.ch/eli/oc/1990/1297_1297_1297)) |
 | [0.142.116.631](0.142.116.631%20Convenzione%20di%20domicilio%20con%20la%20Romania%20%28con%20Protocollo%20di%20firma%29.md) | Convenzione di domicilio del 19 luglio 1933 tra la Svizzera e la Romania (con Protocollo di firma) |  | 1934-08-25 | 1934-08-25 ([RU 50 698](https://fedlex.data.admin.ch/eli/oc/50/618_638_698)) |
