@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [425.135](425.135%20Gestione%20di%20una%20Scuola%20media%20di%20diploma%20presso%20la%20Scuola%20cantonale%20grigione.md) | Gestione di una Scuola media di diploma presso la Scuola cantonale grigione |  | 1997-08-01 | 1997-08-01 |
 | [425.180](425.180%20Convenzione%20tra%20i%20Cantoni%20di%20San%20Gallo%20e%20dei%20Grigioni%20per%20l%E2%80%99istruzione%20dei%20maestri%20delle%20classi%E2%80%A6.md) | Convenzione tra i Cantoni di San Gallo e dei Grigioni per l’istruzione dei maestri delle classi finali |  | 1977-08-01 | 1977-08-01 |
 | [425.185](425.185%20Riconoscimento%20degli%20esami%20di%20abilitazione%20per%20maestri%20di%20scuola%20secondaria%20e%20maestri%20specializzati%E2%80%A6.md) | Riconoscimento degli esami di abilitazione per maestri di scuola secondaria e maestri specializzati a livello di scuola secondaria all'università di Zurigo |  | 1983-02-07 | 1983-02-07 |
 | [425.400](425.400%20Corsi%20di%20romancio%20per%20allievi%20di%20altra%20lingua%20alla%20Scuola%20cantonale.md) | Corsi di romancio per allievi di altra lingua alla Scuola cantonale |  | 1947-09-01 | 1947-09-01 |
