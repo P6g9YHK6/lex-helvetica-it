@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -19,6 +19,7 @@
 | [421.210](421.210%20Ordinanza%20sulle%20scuole%20secondarie%20di%20valle%20con%20possibile%20preistruzione%20liceale.md) | Ordinanza sulle scuole secondarie di valle con possibile preistruzione liceale |  | 1999-08-01 | 1999-08-01 |
 | [421.300](421.300%20Ordinanza%20sul%20sovvenzionamento%20di%20edifici%20e%20impianti%20sportivi%E2%80%A6%20%28Ordinanza%20sulle%20costruzioni%20scolastiche%29.md) | Ordinanza sul sovvenzionamento di edifici e impianti sportivi scolastici | Ordinanza sulle costruzioni scolastiche | 2004-04-01 | 2004-04-01 |
 | [421.350](421.350%20Ordinanza%20sul%20perfezionamento%20e%20l%27aggiornamento%20permanente%20del%20personale%20insegnante%20della%20scuola%E2%80%A6.md) | Ordinanza sul perfezionamento e l'aggiornamento permanente del personale insegnante della scuola popolare e della scuola dell'infanzia |  | 2001-08-01 | 2001-08-01 |
+| [421.400](421.400%20Ordinanza%20sulle%20ispezioni%20scolastiche%20nel%20Cantone%20dei%20Grigioni.md) | Ordinanza sulle ispezioni scolastiche nel Cantone dei Grigioni |  | 2004-08-01 | 2004-08-01 |
 | [421.600](421.600%20Ordinanza%20sulle%20prestazioni%20assicurative%20per%20scolare%20e%20scolari%20e%20per%20il%20personale%20insegnante.md) | Ordinanza sulle prestazioni assicurative per scolare e scolari e per il personale insegnante |  | 2001-08-01 | 2001-08-01 |
 | [421.850](421.850%20Ordinanza%20sul%20servizio%20dentistico%20scolastico.md) | Ordinanza sul servizio dentistico scolastico |  | 2002-05-21 | 2002-05-21 |
 | [421.900](421.900%20Ordinanza%20sul%20promovimento%20linguistico%20di%20bambini%20alloglotti%20nelle%20scuole%20dell%27infanzia%20e%20nelle%E2%80%A6.md) | Ordinanza sul promovimento linguistico di bambini alloglotti nelle scuole dell'infanzia e nelle scuole popolari del Cantone dei Grigioni |  | 2001-04-24 | 2001-04-24 |
