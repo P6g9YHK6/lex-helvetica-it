@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [0.783](0.783%20Poste/) | Poste | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.783%20Poste/0.783.594.542%20Convenzione%20con%20l%27Italia%20che%20regola%20il%20servizio%20postale%20sulla%20linea%20del%20Sempione%20fra%20Briga%E2%80%A6%20%281906%29.md">0.783.594.542</a> Convenzione del 24 marzo 1906 tra la Svizzera e l&#x27;Italia che regola il servizio postale sulla linea del Sempione fra Briga e Domodossola e nella stazione internazionale di Domodossola</details> |
-| [0.784](0.784%20Telecomunicazioni/) | Telecomunicazioni | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.784%20Telecomunicazioni/0.784.1%20Telefono%20e%20telegrafo/">0.784.1</a> Telefono e telegrafo (1)</details> |
+| [0.784](0.784%20Telecomunicazioni/) | Telecomunicazioni | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="0.784%20Telecomunicazioni/0.784.1%20Telefono%20e%20telegrafo/">0.784.1</a> Telefono e telegrafo (2)</details> |
