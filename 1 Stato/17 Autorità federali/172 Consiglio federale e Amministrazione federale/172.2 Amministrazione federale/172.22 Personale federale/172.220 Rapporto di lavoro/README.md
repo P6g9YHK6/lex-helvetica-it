@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -22,6 +22,7 @@
 | [172.220.111.6](172.220.111.6%20Ordinanza%20sui%20collaboratori%20nominati%20per%20la%20durata%E2%80%A6%20%28Ordinanza%20sulla%20durata%20della%20funzione%29.md) | Ordinanza del 17 ottobre 2001 sui collaboratori nominati per la durata della funzione (Ordinanza sulla durata della funzione) |  | 2002-01-01 | 2002-01-01 ([RU 2001 3042](https://fedlex.data.admin.ch/eli/oc/2001/453)) |
 | [172.220.111.7](172.220.111.7%20Ordinanza%20sul%20personale%20addetto%20alle%20pulizie%20di%20manutenzione.md) | Ordinanza del 30 novembre 2001 sul personale addetto alle pulizie di manutenzione |  | 2002-01-01 | 2002-01-01 ([RU 2001 3256](https://fedlex.data.admin.ch/eli/oc/2001/486)) |
 | [172.220.111.8](172.220.111.8%20Ordinanza%20concernente%20il%20versamento%20di%20un%20assegno%20unico%20al%20personale%20dell%27Amministrazione%20federale%E2%80%A6%20%282001%29.md) | Ordinanza del 7 dicembre 2001 concernente il versamento di un assegno unico al personale dell'Amministrazione federale nel 2002 |  | 2002-01-01 | 2002-01-01 ([RU 2002 58](https://fedlex.data.admin.ch/eli/oc/2002/11)) |
+| [172.220.111.82](172.220.111.82%20Ordinanza%20concernente%20il%20versamento%20di%20un%20assegno%20unico%20al%20personale%20del%20settore%20dei%20PF%20nel%202002.md) | Ordinanza del 24 gennaio 2002 concernente il versamento di un assegno unico al personale del settore dei PF nel 2002 |  | 2002-03-01 | 2002-03-01 ([RU 2002 361](https://fedlex.data.admin.ch/eli/oc/2002/80)) |
 | [172.220.112](172.220.112%20Ordinanza%20concernente%20l%27entrata%20in%20vigore%20della%20legge%20sul%20personale%20federale%20per%20le%20FFS%E2%80%A6.md) | Ordinanza del 20 dicembre 2000 concernente l'entrata in vigore della legge sul personale federale per le FFS e il mantenimento in vigore di taluni atti legislativi (Ordinanza concernente l'entrata in vigore della LPers per le FFS) |  | 2001-01-01 | 2001-01-01 ([RU 2001 917](https://fedlex.data.admin.ch/eli/oc/2001/125)) |
 | [172.220.113](172.220.113%20Ordinanza%20del%20Consiglio%20dei%20PF%20sul%20personale%20del%20settore%20dei%20politecnici%20federali%20%28Ordinanza%E2%80%A6.md) | Ordinanza del Consiglio dei PF del 15 marzo 2001 sul personale del settore dei politecnici federali (Ordinanza sul personale del settore dei PF, OPers PF) | OPers PF | 2002-01-01 | 2002-01-01 ([RU 2002 1895](https://fedlex.data.admin.ch/eli/oc/2002/279)) |
 | [172.220.113.11](172.220.113.11%20Ordinanza%20sul%20personale%20scientifico%20del%20Politecnico%20federale%20di%20Zurigo%20%282001%29.md) | Ordinanza del 4 dicembre 2001 sul personale scientifico del Politecnico federale di Zurigo |  | 2002-01-01 | 2002-01-01 ([RU 2002 564](https://fedlex.data.admin.ch/eli/oc/2002/125)) |
