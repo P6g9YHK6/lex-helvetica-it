@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -22,6 +22,7 @@
 | [0.822.722.0](0.822.722.0%20Convenzione%20n.%20120%20sull%27igiene%20nel%20commercio%20e%20negli%20uffici%20%28con%20raccomandazione%29.md) | Convenzione n. 120 dell'8 luglio 1964 sull'igiene nel commercio e negli uffici (con raccomandazione) |  | 1967-02-18 | 2004-10-15 ([RU 2005 1767](https://fedlex.data.admin.ch/eli/oc/2005/287)) |
 | [0.822.723.8](0.822.723.8%20Convenzione%20n.%20138%20concernente%20l%27et%C3%A0%20minima%20di%20ammissione%20all%27impiego%20%281973%29.md) | Convenzione n. 138 del 26 giugno 1973 concernente l'età minima di ammissione all'impiego |  | 2000-08-17 | 2004-11-23 ([RU 2005 1751](https://fedlex.data.admin.ch/eli/oc/2005/281)) |
 | [0.822.724.1](0.822.724.1%20Convenzione%20n.%20141%20concernente%20le%20organizzazioni%20dei%20lavoratori%20agricoli%20e%20la%20loro%20funzione%E2%80%A6%20%281975%29.md) | Convenzione n. 141 del 23 giugno 1975 concernente le organizzazioni dei lavoratori agricoli e la loro funzione nello sviluppo economico e sociale |  | 1978-05-23 | 2004-11-30 ([RU 2005 1769](https://fedlex.data.admin.ch/eli/oc/2005/288)) |
+| [0.822.724.2](0.822.724.2%20Convenzione%20n.%20142%20concernente%20la%20funzione%20dell%27orientamento%20e%20della%20formazione%20professionali%E2%80%A6%20%281975%29.md) | Convenzione n. 142 del 23 giugno 1975 concernente la funzione dell'orientamento e della formazione professionali nella valorizzazione delle risorse umane |  | 1978-05-23 | 2004-12-09 ([RU 2005 1771](https://fedlex.data.admin.ch/eli/oc/2005/289)) |
 | [0.822.724.4](0.822.724.4%20Convenzione%20n.%20144%20concernente%20le%20consultazioni%20tripartite%20destinate%20a%20promuovere%20l%27attuazione%E2%80%A6%20%281976%29.md) | Convenzione n. 144 del 21 giugno 1976 concernente le consultazioni tripartite destinate a promuovere l'attuazione di norme internazionali del lavoro |  | 2001-06-28 | 2001-06-28 ([RU 2003 1620](https://fedlex.data.admin.ch/eli/oc/2003/253)) |
 | [0.822.725.22](0.822.725.22%20Accordo%20europeo%20modificato%20relativo%20alle%20prestazioni%20lavorative%20degli%20equipaggi%20dei%20veicoli%E2%80%A6%20%28AETR%29.md) | Accordo europeo del 1° luglio 1970 modificato relativo alle prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti internazionali su strada (AETR) (con allegato) | AETR | 2000-10-04 | 2000-10-04 ([RU 2003 1765](https://fedlex.data.admin.ch/eli/oc/2003/268)) |
 | [0.822.725.9](0.822.725.9%20Convenzione%20n.%20159%20concernente%20la%20riabilitazione%20professionale%20e%20l%27impiego%20delle%20persone%E2%80%A6%20%281983%29.md) | Convenzione n. 159 del 20 giugno 1983 concernente la riabilitazione professionale e l'impiego delle persone andicappate |  | 1986-06-20 | 2002-04-09 ([RU 2002 2757](https://fedlex.data.admin.ch/eli/oc/2002/404)) |
