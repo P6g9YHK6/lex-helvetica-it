@@ -1,0 +1,109 @@
+<p align="center">
+  <img src=".github/logo.svg" alt="Lex Helvetica" width="320">
+</p>
+
+# Lex Helvetica: Diritto federale in italiano
+
+**Tutto il diritto federale svizzero, ogni versione dal 1875, come cronologia Git.**
+
+| | |
+|---|---|
+| **Diritto** | [![laws](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fit%2Flaws.json)](https://p6g9yhk6.github.io/lex-helvetica/#/laws) [![versions](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fit%2Fversions.json)](https://p6g9yhk6.github.io/lex-helvetica/#/versions) [![articles](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fit%2Farticles.json)](https://p6g9yhk6.github.io/lex-helvetica/#/stats) [![ending](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fit%2Fending.json)](https://p6g9yhk6.github.io/lex-helvetica/#/laws?ending=1) |
+| **Storia** | [![commits](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fit%2Fcommits.json)](https://github.com/P6g9YHK6/lex-helvetica-it/commits/main) [![files](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fit%2Ffiles.json)](https://github.com/P6g9YHK6/lex-helvetica-it/graphs/code-frequency) [![lines](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fit%2Flines.json)](https://github.com/P6g9YHK6/lex-helvetica-it/graphs/code-frequency) [![tags](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fit%2Ftags.json)](https://github.com/P6g9YHK6/lex-helvetica-it/tags) [![since](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fit%2Fsince.json)](https://p6g9yhk6.github.io/lex-helvetica/#/go/first) [![last](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fit%2Flast.json)](https://github.com/P6g9YHK6/lex-helvetica-it/commit/main) [![year](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fit%2Fyear.json)](https://p6g9yhk6.github.io/lex-helvetica/#/go/year) |
+| **Democrazia** | [![votes](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fit%2Fvotes.json)](https://p6g9yhk6.github.io/lex-helvetica/#/votes) [![bodies](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fit%2Fbodies.json)](https://p6g9yhk6.github.io/lex-helvetica/#/bodies) |
+| **In arrivo** | [![upcoming](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fit%2Fupcoming.json)](https://p6g9yhk6.github.io/lex-helvetica/#/upcoming) [![next](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fit%2Fnext.json)](https://p6g9yhk6.github.io/lex-helvetica/#/upcoming) |
+| **Lingue** | [![translated](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fit%2Ftranslated.json)](https://p6g9yhk6.github.io/lex-helvetica/#/laws?has=it) [![stale](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fit%2Fstale.json)](https://p6g9yhk6.github.io/lex-helvetica/#/laws?stale=it) |
+| **Dati** | [![formats](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fit%2Fformats.json)](https://p6g9yhk6.github.io/lex-helvetica/#/stats) [![words](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fit%2Fwords.json)](https://p6g9yhk6.github.io/lex-helvetica/#/search) [![updated](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fit%2Fupdated.json)](https://p6g9yhk6.github.io/lex-helvetica/#/status) [![repo size](https://img.shields.io/github/repo-size/P6g9YHK6/lex-helvetica-it?color=555555)](https://github.com/P6g9YHK6/lex-helvetica-it) |
+| **Link** | [![sito web: lex-helvetica](https://img.shields.io/badge/sito%20web-lex--helvetica-A3261F)](https://p6g9yhk6.github.io/lex-helvetica/) [![fonte: Fedlex](https://img.shields.io/badge/fonte-Fedlex-555555)](https://www.fedlex.admin.ch) [![licenza: MPL-2.0](https://img.shields.io/badge/licenza-MPL--2.0-555555)](LICENSE.md) |
+
+La Raccolta sistematica (RS) con tutte le versioni fornite da Fedlex. Ogni commit è un atto modificatore della Raccolta ufficiale (RU), datato alla sua entrata in vigore, con l'autorità che l'ha emanato come autore. Il diritto si legge così con gli strumenti nati per il codice sorgente: cronologia, confronto, ricerca.
+
+| | | |
+|---|---|---|
+| 📜 | **Tutta la cronologia** | ogni versione di ogni atto, dal più vecchio testo consolidato a oggi |
+| 🔎 | **Seguire un articolo** | `git blame` mostra quale atto della RU ha introdotto una riga |
+| 📅 | **Il diritto a una data** | tag `stand/AAAA-01-01` per lo stato al 1° gennaio di ogni anno |
+| 🏷️ | **Ogni atto della RU come tag** | `as/2020/5831` mostra esattamente cosa ha modificato un atto |
+| 🔜 | **Diritto futuro** | pubblicato ma non ancora in vigore: come pull request nel repository principale |
+| 🗂️ | **Ordine della RS** | cartelle secondo la sistematica, con un indice in ogni cartella |
+
+## Cosa puoi farci
+
+Cronologia di un atto:
+
+```sh
+git log --format="%as %s" -- "1 Stato/10 Costituzione federale/101 Costituzione federale della Confederazione Svizzera (Cost.).md"
+```
+
+Chi ha introdotto quale riga:
+
+```sh
+git blame "1 Stato/10 Costituzione federale/101 Costituzione federale della Confederazione Svizzera (Cost.).md"
+```
+
+Il diritto al 1° gennaio 2010:
+
+```sh
+git switch --detach stand/2010-01-01
+```
+
+Cosa è cambiato in un anno:
+
+```sh
+git diff --stat stand/2023-01-01 stand/2024-01-01
+```
+
+Cosa ha modificato un atto della RU:
+
+```sh
+git tag -l "as/2024/*"
+git show as/2024/1
+```
+
+Tutto ciò che è entrato in vigore in un giorno:
+
+```sh
+git log --oneline --grep="^In-Force: 2024-01-01"
+```
+
+Tutti gli atti di un ufficio:
+
+```sh
+git log --oneline --grep="^Office: Ufficio federale della sanità pubblica"
+```
+
+## Struttura
+
+Cartelle e file portano il numero e il titolo della RS. Ogni file inizia con i metadati (numero RS, ELI, versione, entrata in vigore, formato di origine), seguiti dal testo in Markdown.
+
+```
+1 Stato/
+  10 Costituzione federale/
+    101 Costituzione federale della Confederazione Svizzera (Cost.).md
+```
+
+## Leggere i commit
+
+L'autore è l'autorità che ha emanato l'atto (Assemblea federale, Consiglio federale, dipartimento, ufficio), i coautori sono gli uffici competenti. La data dell'autore è l'entrata in vigore, quella del commit la pubblicazione. Alla fine di ogni messaggio, campi come `AS`, `In-Force`, `Office`, `Curia-Vista` e `BBl` si cercano con `git log --grep` (i valori sono in italiano, tranne il numero AS).
+
+## Diritto futuro
+
+Gli atti pubblicati ma non ancora in vigore attendono come pull request in [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica/pulls), etichettate con la loro data. Il giorno dell'entrata in vigore arrivano su `main`.
+
+## In cifre
+
+| Atti | Cronologia dal | Atti modificatori |
+|---|---|---|
+| 1 | 1875 | 1 |
+
+## Licenza e responsabilità
+
+Gli atti normativi non sono protetti dal diritto d'autore (art. 5 LDA). Struttura, indici e metadati sono sotto [Mozilla Public License 2.0](LICENSE.md). Copia non ufficiale: fa stato unicamente la pubblicazione su [fedlex.admin.ch](https://www.fedlex.admin.ch).
+
+Fa parte di [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), che contiene tutte le lingue come sottomoduli.
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [0](0%20Diritto%20internazionale/) | Diritto internazionale | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0%20Diritto%20internazionale/0.1%20Diritto%20internazionale%20pubblico%20generale/">0.1</a> Diritto internazionale pubblico generale (1)</details> |
