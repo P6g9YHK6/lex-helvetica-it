@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Settori
 
@@ -13,4 +13,4 @@
 | [12](12%20Sicurezza%20della%20Confederazione/) | Sicurezza della Confederazione | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="12%20Sicurezza%20della%20Confederazione/120.4%20Ordinanza%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP%29.md">120.4</a> Ordinanza del 20 gennaio 1999 sui controlli di sicurezza relativi alle persone (OCSP)</details> |
 | [13](13%20Confederazione%20e%20Cantoni/) | Confederazione e Cantoni | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="13%20Confederazione%20e%20Cantoni/131%20Garanzia%20e%20pubblicazione%20delle%20Costituzioni%20cantonali/">131</a> Garanzia e pubblicazione delle Costituzioni cantonali (1)</details> |
 | [15](15%20Diritti%20fondamentali/) | Diritti fondamentali | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="15%20Diritti%20fondamentali/151%20Uguaglianza%20giuridica/">151</a> Uguaglianza giuridica (2)</details> |
-| [17](17%20Autorit%C3%A0%20federali/) | Autorità federali | <details><summary>14 atti, mostra il contenuto</summary>📂 <a href="17%20Autorit%C3%A0%20federali/172%20Consiglio%20federale%20e%20Amministrazione%20federale/">172</a> Consiglio federale e Amministrazione federale (13)<br>📂 <a href="17%20Autorit%C3%A0%20federali/173%20Autorit%C3%A0%20giudiziarie%20federali/">173</a> Autorità giudiziarie federali (1)</details> |
+| [17](17%20Autorit%C3%A0%20federali/) | Autorità federali | <details><summary>15 atti, mostra il contenuto</summary>📂 <a href="17%20Autorit%C3%A0%20federali/172%20Consiglio%20federale%20e%20Amministrazione%20federale/">172</a> Consiglio federale e Amministrazione federale (14)<br>📂 <a href="17%20Autorit%C3%A0%20federali/173%20Autorit%C3%A0%20giudiziarie%20federali/">173</a> Autorità giudiziarie federali (1)</details> |
