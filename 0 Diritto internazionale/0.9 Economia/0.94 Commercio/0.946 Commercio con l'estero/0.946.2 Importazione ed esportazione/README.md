@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [0.946.292.451](0.946.292.451%20Trattato%20di%20commercio%20con%20il%20Chile%20%281897%29.md) | Trattato di commercio del 31 ottobre 1897 tra la Svizzera e il Chile |  | 1899-01-31 | 1899-01-31 ([RU 17 55](https://fedlex.data.admin.ch/eli/oc/17/70_51_55)) |
 | [0.946.293.211](0.946.293.211%20Accordo%20commerciale%20provvisorio%20con%20l%27Egitto%20%281930%29.md) | Accordo commerciale provvisorio del 19 aprile 1930 tra la Svizzera e l'Egitto |  | 1930-04-19 | 1930-04-19 ([RU 46 327](https://fedlex.data.admin.ch/eli/oc/46/317_321_327)) |
 | [0.946.293.491](0.946.293.491%20Convenzione%20commerciale%20franco-svizzera%20%28con%20dichiarazione%29.md) | Convenzione commerciale franco-svizzera del 31 marzo 1937 (con dichiarazione) |  | 1937-04-15 | 1937-04-15 ([RU 14 451](https://fedlex.data.admin.ch/eli/oc/14/421_464_451)) |
+| [0.946.293.721.1](0.946.293.721.1%20Scambio%20di%20note%20con%20la%20Grecia%20concernente%20la%20Convenzione%20provvisoria%20di%20commercio%20%281947%29.md) | Scambio di note del 1<sup>o</sup> aprile 1947 tra la Svizzera e la Grecia concernente la Convenzione provvisoria di commercio del 29 novembre 1926 |  | 1947-04-01 | 1947-04-01 ([RU 63 374](https://fedlex.data.admin.ch/eli/oc/63/367_371_374)) |
 | [0.946.293.941](0.946.293.941%20Accordo%20commerciale%20provvisorio%20con%20la%20Repubblica%20di%20Haiti%20%281936%29.md) | Accordo commerciale provvisorio del 23 dicembre 1936 tra la Svizzera e la Repubblica di Haiti |  | 1936-12-23 | 1936-12-23 ([RU 53 84](https://fedlex.data.admin.ch/eli/oc/53/80_80_84)) |
 | [0.946.294.361](0.946.294.361%20Accordo%20provvisorio%20con%20la%20Persia%20concernente%20il%20domicilio%20e%20il%20commercio%20%281928%29.md) | Accordo provvisorio del 28 agosto 1928 tra la Svizzera e la Persia concernente il domicilio e il commercio |  | 1928-08-28 | 1928-08-28 ([RU 44 743](https://fedlex.data.admin.ch/eli/oc/44/704_755_743)) |
 | [0.946.294.541.1](0.946.294.541.1%20Protocollo%20addizionale%20al%20Trattato%20di%20commercio%20conchiuso%20con%20l%27Italia%20il%2027%20gennaio%201923%20%281933%29.md) | Protocollo addizionale del 30 dicembre 1933 al Trattato di commercio conchiuso tra la Svizzera e l'Italia il 27 gennaio 1923 |  | 1934-01-26 | 1934-01-26 ([RU 50 691](https://fedlex.data.admin.ch/eli/oc/50/611_631_691)) |
