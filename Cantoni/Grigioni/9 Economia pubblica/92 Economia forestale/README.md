@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [920.100](920.100%20Legge%20cantonale%20sulle%20foreste%20%28LCFo%29.md) | Legge cantonale sulle foreste | LCFo | 2000-11-26 | 2000-11-26 |
 | [920.120](920.120%20Disposizioni%20d%27attuazione%20della%20legge%20cantonale%20forestale%20%28DALCFo%29.md) | Disposizioni d'attuazione della legge cantonale forestale | DALCFo | 2000-09-12 | 2000-09-12 |
 | [920.130](920.130%20Disposizioni%20d%27attuazione%20concernenti%20l%27accertamento%20del%20carattere%20forestale.md) | Disposizioni d'attuazione concernenti l'accertamento del carattere forestale |  | 1998-10-27 | 1998-10-27 |
 | [920.140](920.140%20Disposizioni%20d%27attuazione%20concernenti%20il%20rapporto%20di%20servizio%20per%20i%20sottoispettori%20forestali.md) | Disposizioni d'attuazione concernenti il rapporto di servizio per i sottoispettori forestali |  | 1998-10-27 | 1998-10-27 |
