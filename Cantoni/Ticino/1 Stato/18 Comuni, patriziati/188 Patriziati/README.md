@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [188.110](188.110%20Regolamento%20di%20applicazione%20della%20Legge%20organica%20patriziale%20%28RALOP%29.md) | Regolamento di applicazione della Legge organica patriziale | RALOP | 1995-01-01 | 1995-01-01 |
+| [188.120](188.120%20Regolamento%20concernente%20la%20gestione%20finanziaria%20e%20la%20tenuta%20della%20contabilit%C3%A0%20dei%20patriziati.md) | Regolamento concernente la gestione finanziaria e la tenuta della contabilità dei patriziati |  | 2003-11-25 | 2003-11-25 |

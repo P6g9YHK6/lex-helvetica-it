@@ -1,0 +1,11 @@
+# 📂 TI 441: Biblioteche
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [441.110](441.110%20Regolamento%20della%20Legge%20delle%20biblioteche.md) | Regolamento della Legge delle biblioteche |  | 2003-11-25 | 2003-11-25 |
