@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [11](11%20Stemma/) | Stemma. Sede della Confederazione. Festa nazionale | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="11%20Stemma/112%20Convenzione%20con%20il%20Consiglio%20municipale%20della%20citt%C3%A0%20di%20Berna%20sulle%20prestazioni%20di%20questa%20citt%C3%A0%E2%80%A6.md">112</a> Convenzione del 22 giugno 1875 tra il Consiglio federale svizzero e il Consiglio municipale della città di Berna sulle prestazioni di questa città per la sede federale<br>📄 <a href="11%20Stemma/112.1%20Risoluzione%20federale%20sulle%20prestazioni%20della%20citt%C3%A0%20di%20Berna%20per%20la%20sede%20federale.md">112.1</a> Risoluzione federale del 2 luglio 1875 sulle prestazioni della città di Berna per la sede federale</details> |
+| [11](11%20Stemma/) | Stemma. Sede della Confederazione. Festa nazionale | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="11%20Stemma/112%20Convenzione%20con%20il%20Consiglio%20municipale%20della%20citt%C3%A0%20di%20Berna%20sulle%20prestazioni%20di%20questa%20citt%C3%A0%E2%80%A6.md">112</a> Convenzione del 22 giugno 1875 tra il Consiglio federale svizzero e il Consiglio municipale della città di Berna sulle prestazioni di questa città per la sede federale<br>📄 <a href="11%20Stemma/112.1%20Risoluzione%20federale%20sulle%20prestazioni%20della%20citt%C3%A0%20di%20Berna%20per%20la%20sede%20federale.md">112.1</a> Risoluzione federale del 2 luglio 1875 sulle prestazioni della città di Berna per la sede federale<br>📄 <a href="11%20Stemma/116%20Ordinanza%20sulla%20festa%20nazionale.md">116</a> Ordinanza del 30 maggio 1994 sulla festa nazionale</details> |
 | [17](17%20Autorit%C3%A0%20federali/) | Autorità federali | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="17%20Autorit%C3%A0%20federali/173%20Autorit%C3%A0%20giudiziarie%20federali/">173</a> Autorità giudiziarie federali (1)</details> |
