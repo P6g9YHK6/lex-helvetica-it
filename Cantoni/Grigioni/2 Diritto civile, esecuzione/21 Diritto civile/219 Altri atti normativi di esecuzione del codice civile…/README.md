@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [219.200](219.200%20Ordinanza%20concernente%20la%20vigilanza%20sull%27affiliazione.md) | Ordinanza concernente la vigilanza sull'affiliazione |  | 1998-10-27 | 1998-10-27 |
 | [219.300](219.300%20Ordinanza%20sulle%20tasse%20concernenti%20la%20salvaguardia%20della%20successione%2C%20l%27esecuzione%20dell%27inventario%E2%80%A6.md) | Ordinanza sulle tasse concernenti la salvaguardia della successione, l'esecuzione dell'inventario e l'intervento delle autorità nella divisione dell'eredità |  | 1997-08-26 | 1997-08-26 |
 | [219.400](219.400%20Disposizioni%20esecutive%20cantonali%20del%20regolamento%20federale%20concernente%20il%20pegno%20sul%20bestiame.md) | Disposizioni esecutive cantonali del regolamento federale del 30 ottobre 1917 concernente il pegno sul bestiame |  | 1994-10-01 | 1994-10-01 |
 | [219.600](219.600%20Ordinanza%20d%27esecuzione%20concernente%20il%20registro%20di%20commercio.md) | Ordinanza d'esecuzione concernente il registro di commercio |  | 1995-02-28 | 1995-02-28 |
