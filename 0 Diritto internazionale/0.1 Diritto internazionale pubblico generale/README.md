@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
+![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
 
 ## Settori
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [0.13](0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/) | Confederazione, Cantoni e Stati finitimi | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/0.132%20Territorio/">0.132</a> Territorio (6)</details> |
 | [0.14](0.14%20Cittadinanza/) | Cittadinanza. Domicilio e dimora | <details><summary>18 atti, mostra il contenuto</summary>📂 <a href="0.14%20Cittadinanza/0.142%20Migrazione/">0.142</a> Migrazione (18)</details> |
-| [0.19](0.19%20Relazioni%20diplomatiche%20e%20consolari/) | Relazioni diplomatiche e consolari. Missioni speciali. Organizzazioni internazionali. Componimento dei conflitti. Riconduzione di accordi | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.19%20Relazioni%20diplomatiche%20e%20consolari/0.191%20Relazioni%20diplomatiche%20e%20consolari/">0.191</a> Relazioni diplomatiche e consolari. Missioni speciali (1)</details> |
+| [0.19](0.19%20Relazioni%20diplomatiche%20e%20consolari/) | Relazioni diplomatiche e consolari. Missioni speciali. Organizzazioni internazionali. Componimento dei conflitti. Riconduzione di accordi | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="0.19%20Relazioni%20diplomatiche%20e%20consolari/0.191%20Relazioni%20diplomatiche%20e%20consolari/">0.191</a> Relazioni diplomatiche e consolari. Missioni speciali (1)<br>📂 <a href="0.19%20Relazioni%20diplomatiche%20e%20consolari/0.193%20Componimento%20dei%20conflitti%20internazionali/">0.193</a> Componimento dei conflitti internazionali (1)</details> |
