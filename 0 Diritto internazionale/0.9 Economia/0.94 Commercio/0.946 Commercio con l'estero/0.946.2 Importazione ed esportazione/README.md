@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 96](https://img.shields.io/badge/Atti-96-A3261F)
+![Atti: 97](https://img.shields.io/badge/Atti-97-A3261F)
 
 ## Atti
 
@@ -94,6 +94,7 @@
 | [0.946.297.581](0.946.297.581%20Accordo%20commerciale%20con%20la%20Repubblica%20Tunisina%20%28con%20Elenchi%29.md) | Accordo commerciale del 23 dicembre 1976 tra la Confederazione Svizzera e la Repubblica Tunisina (con Elenchi) |  | 1977-04-26 | 1977-04-26 ([RU 1977 1261](https://fedlex.data.admin.ch/eli/oc/1977/1261_1261_1261)) |
 | [0.946.297.581.1](0.946.297.581.1%20Protocollo%20all%27Accordo%20commerciale%20con%20la%20Repubblica%20Tunisina%2C%20inteso%20al%20trasferimento%20delle%E2%80%A6%20%281963%29.md) | Protocollo del 15 novembre 1963 all'Accordo commerciale tra la Confederazione Svizzera e la Repubblica Tunisina, inteso al trasferimento delle prestazioni di assicurazioni e riassicurazioni |  | 1963-11-15 | 1963-11-15 ([RU 1963 1113](https://fedlex.data.admin.ch/eli/oc/1963/1068_1073_1113)) |
 | [0.946.297.631](0.946.297.631%20Convenzione%20di%20commercio%20con%20la%20Turchia%20%28con%20Protocollo%20di%20firma%29.md) | Convenzione di commercio del 13 dicembre 1930 tra la Svizzera e la Turchia (con Protocollo di firma) |  | 1932-05-12 | 1932-05-12 ([RU 48 222](https://fedlex.data.admin.ch/eli/oc/48/202_202_222)) |
+| [0.946.297.671](0.946.297.671%20Accordo%20di%20commercio%20e%20di%20cooperazione%20economica%20con%20l%27Ucraina%20%28con%20All.%29.md) | Accordo di commercio e di cooperazione economica del 20 luglio 1995 tra la Confederazione Svizzera e l'Ucraina (con All.) |  | 1996-12-01 | 1996-12-01 ([RU 1996 2538](https://fedlex.data.admin.ch/eli/oc/1996/2538_2538_2538)) |
 | [0.946.297.722](0.946.297.722%20Accordo%20con%20l%27Unione%20delle%20Repubbliche%20Socialiste%20Sovietiche%20concernente%20la%20Rappresentanza%E2%80%A6%20%281948%29.md) | Accordo del 17 marzo 1948 tra la Confederazione Svizzera e l'Unione delle Repubbliche Socialiste Sovietiche concernente la Rappresentanza commerciale dell'Unione delle Repubbliche Socialiste Sovietiche nella Svizzera |  | 1948-04-01 | 1948-04-01 ([RU 1948 306](https://fedlex.data.admin.ch/eli/oc/1948/368_360_306)) |
 | [0.946.297.725](0.946.297.725%20Accordo%20commerciale%20con%20l%27Estonia%20%28con%20Protocollo%20finale%29.md) | Accordo commerciale del 14 ottobre 1925 tra la Svizzera e l'Estonia (con Protocollo finale) |  | 1926-05-31 | 1926-05-31 ([RU 42 270](https://fedlex.data.admin.ch/eli/oc/42/256_276_270)) |
 | [0.946.297.726](0.946.297.726%20Convenzione%20commerciale%20con%20la%20Lettonia%20%28con%20Protocollo%20finale%29.md) | Convenzione commerciale del 4 dicembre 1924 tra la Svizzera e la Lettonia (con Protocollo finale) |  | 1925-05-02 | 1925-05-02 ([RU 41 293](https://fedlex.data.admin.ch/eli/oc/41/311_315_293)) |
