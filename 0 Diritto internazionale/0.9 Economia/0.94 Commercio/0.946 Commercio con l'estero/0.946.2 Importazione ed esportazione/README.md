@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 49](https://img.shields.io/badge/Atti-49-A3261F)
+![Atti: 50](https://img.shields.io/badge/Atti-50-A3261F)
 
 ## Atti
 
@@ -51,6 +51,7 @@
 | [0.946.296.411](0.946.296.411%20Accordo%20commerciale%20con%20la%20Repubblica%20del%20Per%C3%B9%20%281953%29.md) | Accordo commerciale del 20 luglio 1953 tra la Confederazione Svizzera e la Repubblica del Perù |  | 1954-10-21 | 1954-10-21 ([RU 1955 295](https://fedlex.data.admin.ch/eli/oc/1955/279_287_295)) |
 | [0.946.297.141](0.946.297.141%20Convenzione%20provvisoria%20sulle%20relazioni%20commerciali%20con%20la%20Svezia%20%281924%29.md) | Convenzione provvisoria del 20 marzo 1924 sulle relazioni commerciali fra la Svizzera e la Svezia |  | 1924-04-25 | 1924-04-25 ([RU 40 243](https://fedlex.data.admin.ch/eli/oc/40/249_239_243)) |
 | [0.946.297.142](0.946.297.142%20Accordo%20con%20il%20Regno%20di%20Svezia%20concernente%20gli%20scambi%20commerciali%20%281951%29.md) | Accordo del 20 giugno 1951 tra la Svizzera e il Regno di Svezia concernente gli scambi commerciali |  | 1951-06-01 | 1951-06-01 ([RU 1951 635](https://fedlex.data.admin.ch/eli/oc/1951/621_619_635)) |
+| [0.946.297.581.1](0.946.297.581.1%20Protocollo%20all%27Accordo%20commerciale%20con%20la%20Repubblica%20Tunisina%2C%20inteso%20al%20trasferimento%20delle%E2%80%A6%20%281963%29.md) | Protocollo del 15 novembre 1963 all'Accordo commerciale tra la Confederazione Svizzera e la Repubblica Tunisina, inteso al trasferimento delle prestazioni di assicurazioni e riassicurazioni |  | 1963-11-15 | 1963-11-15 ([RU 1963 1113](https://fedlex.data.admin.ch/eli/oc/1963/1068_1073_1113)) |
 | [0.946.297.631](0.946.297.631%20Convenzione%20di%20commercio%20con%20la%20Turchia%20%28con%20Protocollo%20di%20firma%29.md) | Convenzione di commercio del 13 dicembre 1930 tra la Svizzera e la Turchia (con Protocollo di firma) |  | 1932-05-12 | 1932-05-12 ([RU 48 222](https://fedlex.data.admin.ch/eli/oc/48/202_202_222)) |
 | [0.946.297.722](0.946.297.722%20Accordo%20con%20l%27Unione%20delle%20Repubbliche%20Socialiste%20Sovietiche%20concernente%20la%20Rappresentanza%E2%80%A6%20%281948%29.md) | Accordo del 17 marzo 1948 tra la Confederazione Svizzera e l'Unione delle Repubbliche Socialiste Sovietiche concernente la Rappresentanza commerciale dell'Unione delle Repubbliche Socialiste Sovietiche nella Svizzera |  | 1948-04-01 | 1948-04-01 ([RU 1948 306](https://fedlex.data.admin.ch/eli/oc/1948/368_360_306)) |
 | [0.946.297.725](0.946.297.725%20Accordo%20commerciale%20con%20l%27Estonia%20%28con%20Protocollo%20finale%29.md) | Accordo commerciale del 14 ottobre 1925 tra la Svizzera e l'Estonia (con Protocollo finale) |  | 1926-05-31 | 1926-05-31 ([RU 42 270](https://fedlex.data.admin.ch/eli/oc/42/256_276_270)) |
