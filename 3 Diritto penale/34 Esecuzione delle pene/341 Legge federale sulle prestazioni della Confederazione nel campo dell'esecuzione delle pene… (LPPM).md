@@ -1,0 +1,262 @@
+---
+sr: "341"
+title: "Legge federale del 5 ottobre 1984 sulle prestazioni della Confederazione nel campo dell'esecuzione delle pene e delle misure"
+short: "LPPM"
+eli: "https://fedlex.data.admin.ch/eli/cc/1986/1934_1934_1934"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1986/1934_1934_1934/19990101/it"
+version_date: "1999-01-01"
+type: "Legge federale"
+adopted: "1984-10-05"
+in_force_since: "1987-01-01"
+source_format: "docx"
+---
+
+[^preface-1]RU
+
+(Stato 28 settembre 1999) 341 
+
+# Legge federale sulle prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle misure
+
+del 5 ottobre 1984 (Stato 28 settembre 1999)
+
+L’Assemblea federale della Confederazione Svizzera,
+
+visto l’articolo 64bis della Costituzione federale[^preamble-1]; visto il messaggio del Consiglio federale del 28 settembre 1981[^preamble-2],
+
+decreta:
+
+[^preface-1]: RU 1986 1934
+[^preamble-1]: RS 101
+[^preamble-2]: FF 1981 III 677
+
+## Sezione 1: Scopo
+
+### Art. 1 <a id="art-1"></a>
+
+Le prestazioni previste nella presente legge devono contribuire:
+
+- a. ad agevolare l’attuazione delle norme e dei principi dell’esecuzione delle pene e delle misure;
+- b. ad approntare le basi necessarie per futuri sviluppi in questo settore.
+
+## Sezione 2: Sussidi di costruzione
+
+### Art. 2 Campo d’applicazione <a id="art-2"></a>
+
+<sup>1</sup> La Confederazione sussidia la costruzione, nei limiti dei crediti stanziati, l’ampliamento e la trasformazione dei seguenti istituti, pubblici e privati:[^art_2-1]
+
+- a. stabilimenti per l’esecuzione di pene di reclusione e di detenzione (art. 37 CP[^art_2-2]);
+- b. stabilimenti e sezioni di stabilimenti specializzate per l’esecuzione di pene privative della libertà di breve durata (art. 37bis e 39 CP);
+- c. stabilimenti per misure di sicurezza sottoposti ad una autorità competente per l’esecuzione delle pene e delle misure (art. 42 a 44 CP);
+- d. case d’educazione al lavoro per giovani adulti (art. 100bis CP);
+- e. sezioni specializzate per persone penalmente collocate in stabilimenti non sottoposti ad un’autorità competente per l’esecuzione delle pene e delle misure (art. 40, 42 a 44 e 100bis CP);
+- f. istituti specializzati per persone liberate condizionalmente o a titolo di prova o condannate con sospensione condizionale della pena (art. 38, 41 e 45 CP);
+- g. case per fanciulli e adolescenti, nelle quali almeno un terzo dei giorni di permanenza riguardi persone penalmente collocate oppure quando tali case siano indispensabili all’esecuzione di misure penali (art. 82 segg. e 89 segg. CP).
+
+<sup>2</sup> La Confederazione può sussidiare la costruzione, l'ampliamento e la trasformazione di istituti specializzati per fanciulli, adolescenti e giovani adulti fino a 22 anni, il cui comportamento sociale è particolarmente turbato, purché questi istituti accolgano anche persone penalmente collocate.[^art_2-3]
+
+<sup>3</sup> L’Assemblea federale stabilisce, con il bilancio di previsione, l’importo massimo dei sussidi che possono essere assegnati durante l’anno di preventivo.[^art_2-4]
+
+[^art_2-1]: Nuovo testo giusta il n. 3 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1).
+[^art_2-2]: RS 311.0
+[^art_2-3]: Nuovo testo giusta il n. II 3 della LF del l7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126 1132; FF 1993 I 921).
+[^art_2-4]: Introdotto dal n. 3 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1).
+
+### Art. 3 Condizioni <a id="art-3"></a>
+
+<sup>1</sup> I sussidi sono concessi alle seguenti condizioni:
+
+- a. una pianificazione cantonale o intercantonale dell’esecuzione delle pene e delle misure o dell’assistenza alla gioventù dimostra che l’istituto risponde a una necessità;
+- b. l’ampliamento o la trasformazione si inserisce nel piano generale di sviluppo dell’istituto;
+- c. l’istituto è aperto a collocandi provenienti da diversi Cantoni;
+- d. i progetti intendono realizzare miglioramenti nel senso dell’articolo 1 e non comportano spese sproporzionate;
+- e. i criteri di gestione e l’ente responsabile dell’istituto garantiscono che lo scopo del medesimo sarà conseguito.
+
+<sup>2</sup> Se il committente dei lavori non è un Cantone, i sussidi sono subordinati alle seguenti condizioni supplementari:
+
+- a. nel caso di istituti privati, l’ente responsabile è una persona giuridica di pubblica utilità ed uno dei suoi scopi principali è compreso nel campo d’applicazione della presente legge;
+- b. l’autorità cantonale approva il progetto;
+- c. il finanziamento del progetto e la copertura delle spese d’esercizio dell’istituto sono assicurati;
+- d. la concessione di sussidi cantonali pari almeno al 40 per cento dei costi di costruzione riconosciuti è assicurata.
+
+### Art. 4 Ammontare dei sussidi <a id="art-4"></a>
+
+<sup>1</sup> Il sussidio ammonta al 35 per cento dei costi di costruzione riconosciuti.[^art_4-1]
+
+<sup>2</sup> Esso è proporzionalmente ridotto se:
+
+- a. l’istituto adempie solo in parte i compiti previsti nell’articolo 2;
+- b. un sussidio di costruzione può essere concesso dall’assicurazione per l’invalidità; l’articolo 75 capoverso 2 della legge federale sull’assicurazione per l’invalidità[^art_4-2] non è appellabile.
+
+<sup>3</sup> In ogni caso, dai costi di costruzione vanno dedotti 200 000 franchi a titolo di somma non sussidiabile. Non sono concessi sussidi inferiori a 50 000 franchi.
+
+<sup>4</sup> I sussidi di costruzione possono anche essere assegnati sotto forma di forfait; in questo caso si deve tenere conto della forma e del tipo dell’istituto. Il Consiglio federale stabilisce i principi di calcolo.[^art_4-3]
+
+[^art_4-1]: Nuovo testo giusta il n. I 1 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° gen. 1999 ( RU 1999 2374 2385; FF 1999 3).
+[^art_4-2]: RS 831.20
+[^art_4-3]: Introdotto dal n. I 1 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° set. 1999 ( RU 1999 2374 2385; FF 1999 3).
+
+## Sezione 3: Sussidi d’esercizio
+
+### Art. 5 Campo d’applicazione <a id="art-5"></a>
+
+<sup>1</sup> La Confederazione concede sussidi d’esercizio per speciali misure educative prese da istituti pubblici e privati di utilità pubblica che:
+
+- a. accolgono giovani adulti per educarli al lavoro (art. 100bis CP[^art_5-1]);
+- b. [^art_5-2] si impegnano ad accogliere principalmente:
+  - 1. fanciulli e adolescenti, giusta gli articoli 82 segg. e 89 segg. del Codice penale;
+  - 2. fanciulli e adolescenti il cui comportamento sociale è particolarmente turbato; oppure
+  - 3. giovani adulti fino a 22 anni, in applicazione dell'articolo 397*a* del Codice civile[^art_5-3].
+
+<sup>2</sup> La Confederazione può concedere sussidi per l’esercizio di istituti giusta l’articolo 2 capoverso 2.
+
+[^art_5-1]: RS 311.0
+[^art_5-2]: Nuovo testo giusta il n. II 3 della LF del l7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126 1132; FF 1993 I 921).
+[^art_5-3]: RS 210
+
+### Art. 6 Condizioni <a id="art-6"></a>
+
+<sup>1</sup> Il Consiglio federale stabilisce le condizioni per il pagamento dei sussidi, conformemente all’articolo 3.
+
+<sup>2</sup> Esso può subordinare la concessione dei sussidi ad altre condizioni o vincolarla ad oneri.
+
+### Art. 7 Ammontare dei sussidi <a id="art-7"></a>
+
+<sup>1</sup> Il sussidio ammonta al 30 per cento dei costi riconosciuti per il personale incaricato dell’educazione.[^art_7-1]
+
+<sup>2</sup> Il Consiglio federale determina i costi sussidiabili e i criteri per il calcolo dei sussidi.
+
+<sup>3</sup> L’articolo 75 capoverso 2 della legge federale sull’assicurazione per l’invalidità[^art_7-2] non è applicabile.
+
+[^art_7-1]: Nuovo testo giusta il n. I 1 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° set. 1999 ( RU 1999 2374 2385; FF 1999 3).
+[^art_7-2]: RS 831.20
+
+## Sezione 4: Sussidi per progetti sperimentali
+
+### Art. 8 Campo d’applicazione <a id="art-8"></a>
+
+<sup>1</sup> La Confederazione può sussidiare lo sviluppo e la sperimentazione di nuovi metodi e concezioni:
+
+- a. nell’esecuzione delle pene e delle misure, compresa la sperimentazione di forme d'esecuzione non previste dal Codice penale svizzero[^art_8-1] (art. 397bis cpv. 4 CP);
+- b. per istituti specializzati e per provvedimenti destinati a fanciulli e adolescenti il cui comportamento sociale è particolarmente turbato.
+
+<sup>2</sup> I sussidi sono concessi per un periodo sperimentale di cinque anni al massimo.
+
+<sup>3</sup> Anche le spese per la valutazione di queste sperimentazioni possono essere sussidiate.
+
+[^art_8-1]: RS 311.0
+
+### Art. 9 Condizioni <a id="art-9"></a>
+
+<sup>1</sup> I sussidi sono concessi alle seguenti condizioni:
+
+- a. l’ente responsabile, l’organizzazione e le persone incaricate dell’esecuzione offrono tutte le garanzie che il progetto sia attuato in modo conforme al suo scopo e i suoi risultati siano valutati in modo sistematico;
+- b. il finanziamento del progetto e della sua valutazione è assicurato.
+
+<sup>2</sup> Il Consiglio federale può subordinare il sussidio ad ulteriori condizioni.
+
+### Art. 10 Ammontare dei sussidi <a id="art-10"></a>
+
+Il sussidio ammonta al massimo all’80 per cento dei costi riconosciuti del progetto; nel caso di istituti già esistenti, al massimo all’80 per cento dei costi supplementari occasionati dal progetto.
+
+## Sezione 5: Disposizioni comuni
+
+### Art. 11 Utilizzazione dei sussidi <a id="art-11"></a>
+
+L’Ufficio federale di giustizia (Ufficio federale) esamina se le condizioni per il sussidio siano adempite, se lo stabilimento sia gestito in modo conforme allo scopo o se il progetto sperimentale sia attuato correttamente.
+
+### Art. 12 Restituzione di sussidi <a id="art-12"></a>
+
+<sup>1</sup> I sussidi devono essere restituiti se sono stati pagati a torto o se il beneficiario, nonostante diffida, persiste nell’utilizzarli in modo non conforme al loro scopo.
+
+<sup>2</sup> Se un istituto che ha ricevuto sussidi di costruzione sospende l’esercizio o viene utilizzato per un altro scopo entro 20 anni dal versamento finale, i sussidi devono essere restituiti in ragione del 5 per cento per ogni anno rimanente.
+
+<sup>3</sup> …[^art_12-1]
+
+[^art_12-1]: Abrogato dal n. 3 dell’all. della L del 5 ott. 1990 sui sussidi (RS 616.1).
+
+## Sezione 6: Organizzazione e procedura
+
+### Art. 13 Domande di sussidi <a id="art-13"></a>
+
+<sup>1</sup> Le domande di sussidi delle autorità cantonali devono essere inoltrate all’Ufficio federale, unitamente ai documenti necessari, prima dell’inizio dei lavori di costruzione o della sperimentazione.
+
+<sup>2</sup> Le altre domande di sussidi devono essere inoltrate all’autorità cantonale, unitamente ai documenti necessari, prima dell’inizio dei lavori di costruzione o della sperimentazione. L’autorità cantonale esamina le domande e le trasmette all’Ufficio federale con il proprio preavviso. Le domande di sussidi previsti nell’articolo 8 devono essere inoltrate direttamente all’Ufficio federale se tendono soltanto allo sviluppo di nuove concezioni.
+
+### Art. 14 Decisione <a id="art-14"></a>
+
+Il Dipartimento federale di giustizia e polizia decide l’assegnazione, il versamento e la restituzione dei sussidi.
+
+### Art. 15 Modificazione delle circostanze <a id="art-15"></a>
+
+<sup>1</sup> Se un progetto è considerevolmente modificato o ampliato, deve essere inoltrata una domanda complementare. Essa è inoltrata e trattata a norma dell’articolo 13.
+
+<sup>2</sup> Un sussidio già assegnato può essere aumentato in base al conteggio finale se, durante l’esecuzione della costruzione o della sperimentazione, sono sorti costi supplementari dovuti al rincaro o ad altre circostanze imprevedibili. Una domanda complementare non è necessaria.
+
+### Art. 16 Versamento dei sussidi non forfetari; anticipazioni[^art_16-1] <a id="art-16"></a>
+
+<sup>1</sup> L’Ufficio federale stabilisce l’ammontare definitivo del sussidio in base al conteggio finale e ne ordina il versamento:
+
+- a. per le costruzioni, dopo la verifica della liquidazione e dei documenti giustificativi e dopo l’assegnazione dei sussidi cantonali;
+- b. per i progetti sperimentali, dopo la verifica dei conteggi periodici e dei documenti giustificativi.
+
+<sup>2</sup> L’Ufficio federale può, a domanda, accordare anticipazioni fino all’80 per cento dei sussidi assegnati.
+
+[^art_16-1]: Nuovo testo giusta il n. I 1 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° set. 1999 ( RU 1999 2374 2385; FF 1999 3).
+
+### Art. 16*a*[^art_16aversamento-1] Versamento dei sussidi forfetari; anticipazioni <a id="art-16a"></a>
+
+<sup>1</sup> Il pagamento finale è effettuato nell’ambito dei crediti disponibili al collaudo, rispettivamente dopo la presentazione e approvazione dei piani di esecuzione.
+
+<sup>2</sup> Le maggiori o minori spese dovute al rincaro sono prese in considerazione all’atto del pagamento finale.
+
+<sup>3</sup> I sussidi forfetari possono essere versati sotto forma di anticipazioni (art. 16 cpv. 2) e al più presto allorché esistano spese imminenti.
+
+[^art_16aversamento-1]: Introdotto dal n. I 1 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° gen. 1999 ( RU 1999 2374 2385; FF 1999 3).
+
+## Sezione 7: Informazione, documentazione e statistica
+
+### Art. 17 Informazione e documentazione <a id="art-17"></a>
+
+Per sostenere gli sforzi intrapresi dalla Confederazione e dai Cantoni conformemente all’articolo 1, l’Ufficio federale raccoglie esperienze e conoscenze svizzere ed estere e le comunica ai competenti organi dei Cantoni e degli istituti e alle organizzazioni interessate. Esso può anche assumere mansioni di consulenza.
+
+### Art. 18 Statistica <a id="art-18"></a>
+
+<sup>1</sup> Per i compiti previsti nell’articolo 1, il Consiglio federale fa allestire statistiche sugli istituti adibiti all’esecuzione delle pene e delle misure, sui detenuti e su altre persone sottoposte all’esecuzione di pene e misure. Esso può incaricare i Cantoni e gli istituti privati di procedere al rilevamento dei dati e obbligarli a mettere a disposizione i dati statistici raccolti di loro iniziativa.
+
+<sup>2</sup> I dati personali raccolti possono essere utilizzati solo per le statistiche di cui al capoverso 1; essi non possono essere divulgati.
+
+## Sezione 8: Disposizioni finali
+
+### Art. 19 Esecuzione <a id="art-19"></a>
+
+Il Consiglio federale provvede all’esecuzione della presente legge e emana le disposizioni necessarie.
+
+### Art. 20 Diritto previgente: abrogazione <a id="art-20"></a>
+
+La legge federale del 6 ottobre 1966[^art_20-1] sui sussidi federali agli stabilimenti penitenziari e alle case di educazione è abrogata.
+
+[^art_20-1]: [RU 1967 32; RS 611.04 n. I n. 111]
+
+### Art. 21[^art_21disposizione-1] Disposizione transitoria concernente la modifica del 19 marzo 1999 <a id="art-21"></a>
+
+<sup>1</sup> I sussidi di costruzione sono assegnati in virtù del diritto anteriore, se:
+
+- a. al termine dell’anno che precede l’entrata in vigore del nuovo diritto, le seguenti condizioni sono state adempite:
+  - 1. è stata presentata una richiesta di sussidio;
+  - 2. le spese di costruzione sono attestate da un preventivo; e
+  - 3. le autorità cantonali competenti hanno autorizzato il finanziamento del progetto di costruzione; e
+- b. i lavori sono iniziati o inizieranno al più tardi entro due anni dall’entrata in vigore della presente legge.
+
+<sup>2</sup> Per il calcolo dei sussidi d’esercizio il nuovo diritto si applica per la prima volta al periodo di sussidio dell’anno che segue l’entrata in vigore.
+
+[^art_21disposizione-1]: Nuovo testo giusta il n. I 1 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, il cpv. 1 entra in vigore il 1° gen. 1999 e il cpv. 2 il 1° set. 1999 ( RU 1999 2374 2385; FF 1999 3).
+
+### Art. 22 Referendum ed entrata in vigore <a id="art-22"></a>
+
+<sup>1</sup> La presente legge sottostà al referendum facoltativo.
+
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
+
+Data dell’entrata in vigore: 1° gennaio 1987[^art_22-1]
+
+[^art_22-1]: DCF del 29 ott. 1986 (RU 1986 1940).
