@@ -94,7 +94,7 @@ Gli atti pubblicati ma non ancora in vigore attendono come pull request in [lex-
 
 | Atti | Cronologia dal | Atti modificatori |
 |---|---|---|
-| 850+ | 1875 | 840+ |
+| 850+ | 1875 | 850+ |
 
 ## Licenza e responsabilità
 
@@ -112,7 +112,7 @@ Fa parte di [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), che cont
 | [3](3%20Diritto%20penale/) | Diritto penale - Procedura penale - Esecuzione | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="3%20Diritto%20penale/35%20Assistenza%20giudiziaria/">35</a> Assistenza giudiziaria. Estradizione (1)</details> |
 | [4](4%20Scuola/) | Scuola - Scienza - Cultura | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="4%20Scuola/41%20Scuola/">41</a> Scuola (3)<br>📂 <a href="4%20Scuola/45%20Protezione%20della%20natura%2C%20del%20paesaggio%20e%20degli%20animali/">45</a> Protezione della natura, del paesaggio e degli animali (1)</details> |
 | [5](5%20Difesa%20nazionale%20in%20generale/) | Difesa nazionale in generale | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="5%20Difesa%20nazionale%20in%20generale/51%20Difesa%20militare/">51</a> Difesa militare (3)</details> |
-| [6](6%20Finanze/) | Finanze | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="6%20Finanze/63%20Dogane/">63</a> Dogane (2)<br>📂 <a href="6%20Finanze/67%20Divieto%20di%20convenzioni%20fiscali/">67</a> Divieto di convenzioni fiscali. Doppia imposizione (2)</details> |
+| [6](6%20Finanze/) | Finanze | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="6%20Finanze/63%20Dogane/">63</a> Dogane (2)<br>📂 <a href="6%20Finanze/67%20Divieto%20di%20convenzioni%20fiscali/">67</a> Divieto di convenzioni fiscali. Doppia imposizione (3)</details> |
 | [7](7%20Lavori%20pubblici/) | Lavori pubblici - Energia - Trasporti e comunicazioni | <details><summary>13 atti, mostra il contenuto</summary>📂 <a href="7%20Lavori%20pubblici/72%20Lavori%20pubblici/">72</a> Lavori pubblici (6)<br>📂 <a href="7%20Lavori%20pubblici/73%20Energia/">73</a> Energia (1)<br>📂 <a href="7%20Lavori%20pubblici/74%20Trasporti/">74</a> Trasporti (6)</details> |
 | [8](8%20Sanit%C3%A0/) | Sanità - Lavoro - Sicurezza sociale | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="8%20Sanit%C3%A0/83%20Assicurazione%20sociale/">83</a> Assicurazione sociale (5)</details> |
 | [9](9%20Economia/) | Economia - Cooperazione tecnica | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="9%20Economia/97%20Cooperazione%20economica%20e%20tecnica%20internazionale/">97</a> Cooperazione economica e tecnica internazionale (1)</details> |
