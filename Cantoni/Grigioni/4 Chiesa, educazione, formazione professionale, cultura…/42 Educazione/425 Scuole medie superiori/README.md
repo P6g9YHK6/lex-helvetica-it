@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [425.120](425.120%20Ordinanza%20sulle%20tasse%20e%20i%20contributi%20dovuti%20dagli%20allievi%20della%20Scuola%20cantonale%20grigione.md) | Ordinanza sulle tasse e i contributi dovuti dagli allievi della Scuola cantonale grigione |  | 2004-08-01 | 2004-08-01 |
+| [425.130](425.130%20Ordinanza%20concernente%20la%20scuola%20media%20di%20commercio%20%28OSMC%29.md) | Ordinanza concernente la scuola media di commercio | OSMC | 2004-08-15 | 2004-08-15 |
 | [425.135](425.135%20Gestione%20di%20una%20Scuola%20media%20di%20diploma%20presso%20la%20Scuola%20cantonale%20grigione.md) | Gestione di una Scuola media di diploma presso la Scuola cantonale grigione |  | 1997-08-01 | 1997-08-01 |
 | [425.180](425.180%20Convenzione%20tra%20i%20Cantoni%20di%20San%20Gallo%20e%20dei%20Grigioni%20per%20l%E2%80%99istruzione%20dei%20maestri%20delle%20classi%E2%80%A6.md) | Convenzione tra i Cantoni di San Gallo e dei Grigioni per l’istruzione dei maestri delle classi finali |  | 1977-08-01 | 1977-08-01 |
 | [425.185](425.185%20Riconoscimento%20degli%20esami%20di%20abilitazione%20per%20maestri%20di%20scuola%20secondaria%20e%20maestri%20specializzati%E2%80%A6.md) | Riconoscimento degli esami di abilitazione per maestri di scuola secondaria e maestri specializzati a livello di scuola secondaria all'università di Zurigo |  | 1983-02-07 | 1983-02-07 |
