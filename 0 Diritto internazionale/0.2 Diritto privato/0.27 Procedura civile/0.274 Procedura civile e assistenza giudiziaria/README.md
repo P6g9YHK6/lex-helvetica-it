@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -12,4 +12,5 @@
 | [0.274.181.364](0.274.181.364%20Dichiarazione%20con%20l%27Impero%20Germanico%20circa%20la%20corrispondenza%20diretta%20fra%20le%20autorit%C3%A0%E2%80%A6%20%281899%29.md) | Dichiarazione dell'8/28 novembre 1899 fra la Svizzera e l'Impero Germanico circa la corrispondenza diretta fra le autorità amministrative dei due Paesi negli affari concernenti la proprietà industriale |  | 1900-01-01 | 1900-01-01 ([RU 17 609](https://fedlex.data.admin.ch/eli/oc/17/619_568_609)) |
 | [0.274.181.721](0.274.181.721%20Dichiarazione%20con%20il%20Belgio%20circa%20la%20trasmissione%20diretta%20degli%20atti%20giudiziari%2C%20ecc%20%281900%29.md) | Dichiarazione del 29 novembre 1900 fra la Svizzera e il Belgio circa la trasmissione diretta degli atti giudiziari, ecc. |  | 1900-11-29 | 1900-11-29 ([RU 18 289](https://fedlex.data.admin.ch/eli/oc/18/295_271_289)) |
 | [0.274.181.722](0.274.181.722%20Convenzione%20con%20il%20Belgio%20su%20l%27assistenza%20giudiziaria%20davanti%20ai%20tribunali%20%28Beneficio%20del%20povero%29.md) | Convenzione del 9 settembre 1886 tra la Svizzera e il Belgio su l'assistenza giudiziaria davanti ai tribunali (Beneficio del povero) |  | 1886-12-30 | 1886-12-30 ([RU 9 386](https://fedlex.data.admin.ch/eli/oc/9/386_336_386)) |
+| [0.274.186.491](0.274.186.491%20Scambio%20di%20note%20con%20la%20Polonia%20su%20l%27applicazione%20della%20convenzione%20dell%27Aja%20relativa%20alla%E2%80%A6%20%281928%29.md) | Scambio di note del 15 marzo/18 agosto 1928 fra la Svizzera e la Polonia su l'applicazione della convenzione dell'Aja relativa alla procedura civile |  | 1928-08-18 | 1928-08-18 ([RU 44 764](https://fedlex.data.admin.ch/eli/oc/44/726_780_764)) |
 | [0.274.187.721](0.274.187.721%20Dichiarazione%20con%20l%27Estonia%20concernente%20l%27applicazione%20reciproca%20della%20convenzione%20dell%27Aja%E2%80%A6%20%281926%29.md) | Dichiarazione del 29 ottobre 1926 fra la Svizzera e l'Estonia concernente l'applicazione reciproca della convenzione dell'Aja relativa alla procedura civile |  | 1927-05-24 | 1927-05-24 ([RU 43 114](https://fedlex.data.admin.ch/eli/oc/43/110_118_114)) |
