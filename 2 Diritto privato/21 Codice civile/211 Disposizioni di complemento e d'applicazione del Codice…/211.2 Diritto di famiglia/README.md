@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [211.221.3](211.221.3%20Adozione/) | Adozione | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="211.221.3%20Adozione/211.221.31%20Legge%20federale%20relativa%20alla%20Convenzione%20dell%27Aia%20sull%27adozione%20e%20a%20provvedimenti%E2%80%A6%20%28LF-CAA%29.md">211.221.31</a> Legge federale del 22 giugno 2001 relativa alla Convenzione dell&#x27;Aia sull&#x27;adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali (LF-CAA)<br>📄 <a href="211.221.3%20Adozione/211.221.312.3%20Ordinanza%20sugli%20emolumenti%20per%20le%20prestazioni%20in%20materia%20d%E2%80%99adozione%20internazionale.md">211.221.312.3</a> Ordinanza sugli emolumenti per le prestazioni in materia d’adozione internazionale<br>📄 <a href="211.221.3%20Adozione/211.221.36%20Ordinanza%20sul%20collocamento%20in%20vista%20d%27adozione%20%28OCAdo%29.md">211.221.36</a> Ordinanza del 29 novembre 2002 sul collocamento in vista d&#x27;adozione (OCAdo)</details> |
+| [211.222.3](211.222.3%20Autorit%C3%A0%20parentale/) | Autorità parentale | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="211.222.3%20Autorit%C3%A0%20parentale/211.222.338%20Ordinanza%20sull%27accoglimento%20di%20minori%20a%20scopo%20di%20affiliazione%20%28Ordinanza%20sull%27affiliazione%2C%20OAMin%29.md">211.222.338</a> Ordinanza del 19 ottobre 1977 sull&#x27;accoglimento di minori a scopo di affiliazione (Ordinanza sull&#x27;affiliazione, OAMin)</details> |
