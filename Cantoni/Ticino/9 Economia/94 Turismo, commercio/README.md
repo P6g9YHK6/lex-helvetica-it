@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
+| [941](941%20Turismo/) | Turismo | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="941%20Turismo/941.120%20Decreto%20esecutivo%20sulle%20tasse%20turistiche.md">941.120</a> Decreto esecutivo sulle tasse turistiche<br>📄 <a href="941%20Turismo/941.200%20Decreto%20legislativo%20concernente%20lo%20stanziamento%20di%20un%20credito%20quadro%20di%20fr.%2032%27000%27000.--%20nel%E2%80%A6.md">941.200</a> Decreto legislativo concernente lo stanziamento di un credito quadro di fr. 32&#x27;000&#x27;000.-- nel quadriennio 2002-2005 per la concessione di sussidi cantonali in base alla Legge sul turismo del 30 novembre 1998</details> |
 | [948](948%20Convenzioni%20intercantonali/) | Convenzioni intercantonali | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="948%20Convenzioni%20intercantonali/948.100%20Convenzione%20intercantonale%20sulla%20vendita%20del%20sale%20in%20Svizzera.md">948.100</a> Convenzione intercantonale sulla vendita del sale in Svizzera<br>📄 <a href="948%20Convenzioni%20intercantonali/948.200%20Concordato%20intercantonale%20concernente%20l%E2%80%99eliminazione%20degli%20ostacoli%20tecnici%20al%20commercio%20%28CIOTC%29.md">948.200</a> Concordato intercantonale concernente l’eliminazione degli ostacoli tecnici al commercio</details> |
