@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 75](https://img.shields.io/badge/Atti-75-A3261F)
+![Atti: 76](https://img.shields.io/badge/Atti-76-A3261F)
 
 ## Atti
 
@@ -71,6 +71,7 @@
 | [0.631.254.163](0.631.254.163%20Accordo%20con%20la%20Repubblica%20d%27Austria%20concernente%20le%20formalit%C3%A0%20doganali%20applicabili%20al%20traffico%E2%80%A6%20%281976%29.md) | Accordo del 13 aprile 1976 tra il Consiglio federale svizzero e la Repubblica d'Austria concernente le formalità doganali applicabili al traffico aereo di alianti e palloni liberi che varcano il confine |  | 1976-09-28 | 1976-09-28 ([RU 1976 1850](https://fedlex.data.admin.ch/eli/oc/1976/1850_1850_1850)) |
 | [0.631.256.913.61](0.631.256.913.61%20Convenzione%20con%20la%20Germania%20sul%20traffico%20di%20confine%20e%20di%20transito%20%28con%20Protocollo%20finale%E2%80%A6%20%281958%29.md) | Convenzione del 5 febbraio 1958 tra la Svizzera e la Germania sul traffico di confine e di transito (con Protocollo finale e Scambio di lettere) |  | 1961-01-01 | 1981-06-01 ([RU 1960 1638](https://fedlex.data.admin.ch/eli/oc/1960/1578_1638_1638)) |
 | [0.631.256.913.62](0.631.256.913.62%20Convenzione%20germano-svizzera%20concernente%20le%20questioni%20sollevate%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Convenzione germano-svizzera del 15 gennaio 1936 concernente le questioni sollevate dall'incorporazione del territorio fuori della linea doganale di Jestetten nel territorio doganale germanico (con Protocollo finale) |  | 1936-07-10 | 1985-10-07 ([RU 1985 1618](https://fedlex.data.admin.ch/eli/oc/1985/1618_1618_1618)) |
+| [0.631.256.913.63](0.631.256.913.63%20Accordo%20con%20il%20Governo%20della%20Repubblica%20federale%20di%20Germania%20concernente%20il%20passaggio%20delle%E2%80%A6%20%281970%29.md) | Accordo del 21 maggio 1970 tra il Consiglio federale svizzero e il Governo della Repubblica federale di Germania concernente il passaggio delle persone nel piccolo traffico di confine |  | 1970-08-01 | 1991-11-26 ([RU 1992 971](https://fedlex.data.admin.ch/eli/oc/1992/971_971_971)) |
 | [0.631.256.913.631](0.631.256.913.631%20Scambio%20di%20lettere%20sulla%20modifica%20dell%27Accordo%20con%20il%20Governo%20della%20Repubblica%20federale%E2%80%A6%20%281975%29.md) | Scambio di lettere del 22 dicembre 1975 sulla modifica dell'Accordo del 21 maggio 1970 tra il Consiglio federale svizzero e il Governo della Repubblica federale di Germania concernente il passaggio delle persone nel piccolo traffico di confine |  | 1976-08-22 | 1976-08-22 ([RU 1976 1732](https://fedlex.data.admin.ch/eli/oc/1976/1732_1732_1732)) |
 | [0.631.256.916.31](0.631.256.916.31%20Convenzione%20con%20l%27Austria%20relativa%20al%20traffico%20di%20confine%20%281947%29.md) | Convenzione del 30 aprile 1947 tra la Svizzera e l'Austria relativa al traffico di confine |  | 1948-02-25 | 1948-02-25 ([RU 1948 153](https://fedlex.data.admin.ch/eli/oc/1948/193_181_153)) |
 | [0.631.256.916.33](0.631.256.916.33%20Accordo%20con%20la%20Repubblica%20Austriaca%20concernente%20il%20passaggio%20delle%20persone%20nel%20piccolo%20traffico%E2%80%A6%20%281973%29.md) | Accordo del 13 giugno 1973 tra la Confederazione Svizzera e la Repubblica Austriaca concernente il passaggio delle persone nel piccolo traffico di confine |  | 1974-04-12 | 1974-04-12 ([RU 1974 693](https://fedlex.data.admin.ch/eli/oc/1974/693_693_693)) |
