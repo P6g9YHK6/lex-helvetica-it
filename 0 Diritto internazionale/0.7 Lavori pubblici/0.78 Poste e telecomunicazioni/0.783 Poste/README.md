@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.783.53](0.783.53%20Accordo%20tra%20l%27Organizzazione%20delle%20Nazioni%20Unite%20e%20l%27Unione%20postale%20universale%20%281947%29.md) | Accordo del 4 luglio 1947 tra l'Organizzazione delle Nazioni Unite e l'Unione postale universale |  | 1948-07-01 | 1948-07-01 ([RU 1948 573](https://fedlex.data.admin.ch/eli/oc/1948/630_613_573)) |
+| [0.783.531](0.783.531%20Accordo%20addizionale%20all%27Accordo%20tra%20l%27Organizzazione%20delle%20Nazioni%20Unite%20e%20l%27Unione%20postale%E2%80%A6%20%281949%29.md) | Accordo addizionale del 13/27 luglio 1949 all'Accordo tra l'Organizzazione delle Nazioni Unite e l'Unione postale universale |  | 1949-10-22 | 1949-10-22 ([RU 1953 284](https://fedlex.data.admin.ch/eli/oc/1953/275_276_284)) |
 | [0.783.593.49](0.783.593.49%20Convenzione%20con%20la%20Francia%20che%20regola%20il%20servizio%20postale%20sulle%20linee%20da%20Frasne%20a%20Vallorbe%E2%80%A6%20%281914%29.md) | Convenzione dell'11 luglio 1914 fra la Svizzera e la Francia che regola il servizio postale sulle linee da Frasne a Vallorbe e da Pontarlier a Vallorbe, nonché nella stazione internazionale di Vallorbe |  | 1915-04-26 | 1915-04-26 ([RU 31 115](https://fedlex.data.admin.ch/eli/oc/31/116_112_115)) |
 | [0.783.594.542](0.783.594.542%20Convenzione%20con%20l%27Italia%20che%20regola%20il%20servizio%20postale%20sulla%20linea%20del%20Sempione%20fra%20Briga%E2%80%A6%20%281906%29.md) | Convenzione del 24 marzo 1906 tra la Svizzera e l'Italia che regola il servizio postale sulla linea del Sempione fra Briga e Domodossola e nella stazione internazionale di Domodossola |  | 1906-05-25 | 1906-05-25 ([RU 22 185](https://fedlex.data.admin.ch/eli/oc/22/181_193_185)) |
