@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 73](https://img.shields.io/badge/Atti-73-A3261F)
+![Atti: 74](https://img.shields.io/badge/Atti-74-A3261F)
 
 ## Atti
 
@@ -44,6 +44,7 @@
 | [0.975.248.1](0.975.248.1%20Accordo%20con%20la%20Repubblica%20democratica%20popolare%20del%20Laos%20concernente%20la%20promozione%E2%80%A6%20%281996%29.md) | Accordo del 4 dicembre 1996 tra la Confederazione Svizzera e la Repubblica democratica popolare del Laos concernente la promozione e la protezione reciproche degli investimenti |  | 1996-12-04 | 1996-12-04 ([RU 1999 643](https://fedlex.data.admin.ch/eli/oc/1999/95)) |
 | [0.975.248.7](0.975.248.7%20Accordo%20con%20la%20Repubblica%20di%20Lettonia%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281992%29.md) | Accordo del 22 dicembre 1992 tra la Confederazione Svizzera e la Repubblica di Lettonia concernente la promozione e la protezione reciproche degli investimenti |  | 1993-04-16 | 1993-04-16 ([RU 1999 2155](https://fedlex.data.admin.ch/eli/oc/1999/336)) |
 | [0.975.248.9](0.975.248.9%20Accordo%20con%20la%20Repubblica%20libanese%20concernente%20la%20promozione%20e%20la%20protezione%20reciproca%E2%80%A6%20%282000%29.md) | Accordo del 3 marzo 2000 tra la Confederazione Svizzera e la Repubblica libanese concernente la promozione e la protezione reciproca degli investimenti |  | 2001-04-20 | 2001-04-20 ([RU 2006 2987](https://fedlex.data.admin.ch/eli/oc/2006/463)) |
+| [0.975.249.8](0.975.249.8%20Accordo%20con%20la%20Gran%20Jamahiriya%20araba%20libica%20popolare%20socialista%20sulla%20promozione%20e%20la%20protezione%E2%80%A6%20%282003%29.md) | Accordo dell' 8 dicembre 2003 tra la Confederazione svizzera e la Gran Jamahiriya araba libica popolare socialista sulla promozione e la protezione reciproca degli investimenti |  | 2004-05-28 | 2004-05-28 ([RU 2006 3229](https://fedlex.data.admin.ch/eli/oc/2006/487)) |
 | [0.975.251.6](0.975.251.6%20Accordo%20con%20la%20Repubblica%20di%20Lituania%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281992%29.md) | Accordo del 23 dicembre 1992 tra la Confederazione Svizzera e la Repubblica di Lituania concernente la promozione e la protezione reciproche degli investimenti |  | 1993-05-13 | 1993-05-13 ([RU 1999 1867](https://fedlex.data.admin.ch/eli/oc/1999/308)) |
 | [0.975.252.0](0.975.252.0%20Accordo%20con%20il%20Governo%20macedone%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281996%29.md) | Accordo del 26 settembre 1996 tra il Consiglio federale svizzero e il Governo macedone concernente la promozione e la protezione reciproche degli investimenti |  | 1997-05-06 | 1997-05-06 ([RU 1999 649](https://fedlex.data.admin.ch/eli/oc/1999/96)) |
 | [0.975.252.31](0.975.252.31%20Protocollo%20d%27applicazione%20dell%27accodo%20concernente%20il%20commercio%2C%20la%20protezione%20degli%20investimenti%E2%80%A6%20%281968%29.md) | Protocollo d'applicazione dell'accodo del 17 marzo 1964 concernente il commercio, la protezione degli investimenti e la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica Malgascia, riguardo alla cooperazione tecnica, dell'11 dicembre 1968 |  | 1971-06-30 | 1971-06-30 ([RU 1971 1197](https://fedlex.data.admin.ch/eli/oc/1971/1197_1197_1197)) |
