@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [725.11](725.11%20Legge%20federale%20sulle%20strade%20nazionali%20%28LSN%29.md) | Legge federale dell'8 marzo 1960 sulle strade nazionali (LSN) | LSN | 1960-06-21 | 2000-01-01 ([RU 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
 | [725.116.2](725.116.2%20Legge%20federale%20concernente%20l%27utilizzazione%20dell%27imposta%20sugli%20oli%20minerali%20a%20destinazione%E2%80%A6%20%28LUMin%29.md) | Legge federale del 22 marzo 1985 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale e aereo (LUMin) | LUMin | 1985-01-01 | 2000-01-01 ([RU 1999 2202](https://fedlex.data.admin.ch/eli/oc/1999/348)) |
 | [725.116.23](725.116.23%20Ordinanza%20sulle%20strade%20principali.md) | Ordinanza dell'8 aprile 1987 sulle strade principali |  | 1987-01-01 | 1999-09-01 ([RU 1999 2204](https://fedlex.data.admin.ch/eli/oc/1999/349)) |
 | [725.14](725.14%20Legge%20federale%20concernente%20il%20transito%20stradale%20nella%20regione%20alpina%20%28LTS%29.md) | Legge federale del 17 giugno 1994 concernente il transito stradale nella regione alpina (LTS) | LTS | 1995-01-01 | 1995-01-01 ([RU 1994 2712](https://fedlex.data.admin.ch/eli/oc/1994/2712_2712_2712)) |
