@@ -2,10 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [814.680](814.680%20Ordinanza%20sul%20risanamento%20dei%20siti%20inquinati%20%28Ordinanza%20sui%20siti%20contaminati%2C%20OSiti%29.md) | Ordinanza del 26 agosto 1998 sul risanamento dei siti inquinati (Ordinanza sui siti contaminati, OSiti) | OSiti | 1998-10-01 | 1999-01-01 ([RU 1998 2863](https://fedlex.data.admin.ch/eli/oc/1998/2863_2863_2863)) |
+| [814.600](814.600%20Ordinanza%20tecnica%20sui%20rifiuti%20%28OTR%29.md) | Ordinanza tecnica del 10 dicembre 1990 sui rifiuti  (OTR) | OTR | 1991-02-01 | 2000-03-01 ([RU 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
+| [814.620](814.620%20Ordinanza%20concernente%20la%20restituzione%2C%20la%20ripresa%20e%20lo%20smaltimento%20degli%20apparecchi%20elettrici%E2%80%A6%20%28ORSAE%29.md) | Ordinanza del 14 gennaio 1998 concernente la restituzione, la ripresa e lo smaltimento degli apparecchi elettrici ed elettronici (ORSAE) | ORSAE | 1998-07-01 | 2000-03-01 ([RU 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
+| [814.680](814.680%20Ordinanza%20sul%20risanamento%20dei%20siti%20inquinati%20%28Ordinanza%20sui%20siti%20contaminati%2C%20OSiti%29.md) | Ordinanza del 26 agosto 1998 sul risanamento dei siti inquinati (Ordinanza sui siti contaminati, OSiti) | OSiti | 1998-10-01 | 2000-03-01 ([RU 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
