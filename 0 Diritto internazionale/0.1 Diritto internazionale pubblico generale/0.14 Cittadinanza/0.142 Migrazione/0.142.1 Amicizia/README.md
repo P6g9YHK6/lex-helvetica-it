@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 76](https://img.shields.io/badge/Atti-76-A3261F)
+![Atti: 77](https://img.shields.io/badge/Atti-77-A3261F)
 
 ## Settori
 
@@ -41,6 +41,7 @@
 | [0.142.112.491](0.142.112.491%20Trattato%20di%20amicizia%20con%20la%20Repubblica%20della%20Cina%20%281918%29.md) | Trattato di amicizia del 13 giugno 1918 fra la Svizzera e la Repubblica della Cina |  | 1919-10-08 | 1919-10-08 ([RU 37 73](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
 | [0.142.112.491.1](0.142.112.491.1%20Scambio%20di%20note%20concernente%20la%20rinuncia%20ai%20diritti%20di%20extraterritorialit%C3%A0%20in%20Cina%20%281946%29.md) | Scambio di note del 13 marzo 1946 concernente la rinuncia ai diritti di extraterritorialità in Cina |  | 1946-03-13 | 1946-03-13 ([RU 62 445](https://fedlex.data.admin.ch/eli/oc/62/423_423_445)) |
 | [0.142.112.631](0.142.112.631%20Trattato%20d%27amicizia%2C%20di%20domicilio%20e%20di%20commercio%20con%20la%20Colombia%20%281908%29.md) | Trattato d'amicizia, di domicilio e di commercio del 14 marzo 1908 tra la Svizzera e la Colombia |  | 1909-10-02 | 1909-10-02 ([RU 25 563](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
+| [0.142.113.141](0.142.113.141%20Trattato%20d%27amicizia%2C%20di%20commercio%20e%20di%20domicilio%20con%20la%20Danimarca%20%28con%20Art.%20add.%29.md) | Trattato d'amicizia, di commercio e di domicilio del 10 febbraio 1875 tra la Svizzera e la Danimarca (con Art. add.) |  | 1875-07-10 | 1991-08-28 ([RU 1991 2224](https://fedlex.data.admin.ch/eli/oc/1991/2224_2224_2224)) |
 | [0.142.113.141.1](0.142.113.141.1%20Scambio%20di%20lettere%20con%20la%20Danimarca%20relativo%20al%20trattamento%20dei%20rispettivi%20cittadini%20in%20materia%E2%80%A6%20%281962%29.md) | Scambio di lettere del 6 settembre 1962 tra la Svizzera e la Danimarca relativo al trattamento dei rispettivi cittadini in materia di polizia degli stranieri |  | 1962-09-06 | 1962-09-06 ([RU 1983 1083](https://fedlex.data.admin.ch/eli/oc/1983/1083_1083_1083)) |
 | [0.142.113.147](0.142.113.147%20Accordo%20con%20la%20Danimarca%20sull%27ammissione%20di%20stagisti%20%281948%29.md) | Accordo del 21 febbraio 1948 tra la Svizzera e la Danimarca sull'ammissione di stagisti |  | 1948-02-21 | 1948-02-21 ([RU 1985 1233](https://fedlex.data.admin.ch/eli/oc/1985/1233_1233_1233)) |
 | [0.142.113.211](0.142.113.211%20Trattato%20d%27amicizia%20con%20l%27Egitto%20%281934%29.md) | Trattato d'amicizia del 7 giugno 1934 tra la Svizzera e l'Egitto |  | 1935-03-10 | 1935-03-10 ([RU 51 281](https://fedlex.data.admin.ch/eli/oc/51/243_250_281)) |
