@@ -2,11 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [55](55%20Ordine%20pubblico/) | Ordine pubblico | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="55%20Ordine%20pubblico/550.410%20Regolamento%20della%20legge%20sulle%20prestazioni%20private%20di%20sicurezza%20e%20investigazione%20%28RLPPS%29.md">550.410</a> Regolamento della legge sulle prestazioni private di sicurezza e investigazione</details> |
+| [56](56%20Polizia/) | Polizia | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="56%20Polizia/561%20Organizzazione%20e%20compiti/">561</a> Organizzazione e compiti (1)</details> |
 | [57](57%20Armi%2C%20esplosivi%2C%20piazze%20di%20tiro/) | Armi, esplosivi, piazze di tiro | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="57%20Armi%2C%20esplosivi%2C%20piazze%20di%20tiro/573%20Piazze%20di%20tiro/">573</a> Piazze di tiro (1)</details> |
