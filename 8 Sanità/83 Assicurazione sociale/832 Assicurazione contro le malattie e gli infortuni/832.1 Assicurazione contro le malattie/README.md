@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [832.102.4](832.102.4%20Ordinanza%20sulla%20garanzia%20della%20qualit%C3%A0%20dei%20programmi%20di%20diagnosi%20precoce%20del%20cancro%20del%20seno%E2%80%A6.md) | Ordinanza del 23 giugno 1999 sulla garanzia della qualità dei programmi di diagnosi precoce del cancro del seno mediante mammografia |  | 1999-07-01 | 1999-07-01 ([RU 1999 2168](https://fedlex.data.admin.ch/eli/oc/1999/341)) |
 | [832.112.1](832.112.1%20Ordinanza%20sulla%20compensazione%20dei%20rischi%20nell%27assicurazione%20malattie%20%28OCoR%29%20%281995%29.md) | Ordinanza del 12 aprile 1995 sulla compensazione dei rischi nell'assicurazione malattie (OCoR) | OCoR | 1996-01-01 | 2001-01-01 ([RU 2001 140](https://fedlex.data.admin.ch/eli/oc/2001/32)) |
 | [832.112.31](832.112.31%20Ordinanza%20del%20DFI%20sulle%20prestazioni%20dell%27assicurazione%20obbligatoria%E2%80%A6%20%28Ordinanza%20sulle%20prestazioni%2C%20OPre%29.md) | Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre) | OPre | 1996-01-01 | 2000-10-01 ([RU 2000 2312](https://fedlex.data.admin.ch/eli/oc/2000/366)) |
+| [832.112.4](832.112.4%20Ordinanza%20concernente%20i%20sussidi%20della%20Confederazione%20per%20la%20riduzione%20dei%20premi%E2%80%A6%20%28ORPM%29%20%281995%29.md) | Ordinanza del 12 aprile 1995 concernente i sussidi della Confederazione per la riduzione dei premi nell'assicurazione malattie (ORPM) | ORPM | 1996-01-01 | 2001-01-01 ([RU 2001 141](https://fedlex.data.admin.ch/eli/oc/2001/33)) |
