@@ -9,5 +9,5 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [952.0](952.0%20Legge%20federale%20sulle%20banche%20e%20le%20casse%20di%20risparmio%20%28Legge%20sulle%20banche%2C%20LBCR%29.md) | Legge federale dell'8 novembre 1934 sulle banche e le casse di risparmio (Legge sulle banche, LBCR) | LBCR | 1935-03-01 | 2004-07-01 ([RU 2004 2617](https://fedlex.data.admin.ch/eli/oc/2004/320)) |
-| [952.02](952.02%20Ordinanza%20su%20le%20banche%20e%20le%20casse%20di%20risparmio%20%28Ordinanza%20sulle%20banche%2C%20OBCR%29.md) | Ordinanza su le banche e le casse di risparmio (Ordinanza sulle banche, OBCR) | OBCR | 1972-07-01 | 2003-12-01 ([RU 2003 4077](https://fedlex.data.admin.ch/eli/oc/2003/603)) |
+| [952.02](952.02%20Ordinanza%20su%20le%20banche%20e%20le%20casse%20di%20risparmio.md) | Ordinanza su le banche e le casse di risparmio |  | 1972-07-01 | 2004-07-01 ([RU 2004 2777](https://fedlex.data.admin.ch/eli/oc/2004/341)) |
 | [952.721](952.721%20Regolamento%20della%20Commissione%20federale%20delle%20banche%20%28Reg-CFB%29.md) | Regolamento del 20 novembre 1997 della Commissione federale delle banche (Reg-CFB) | Reg-CFB | 1998-01-01 | 2003-07-01 ([RU 2003 2223](https://fedlex.data.admin.ch/eli/oc/2003/329)) |
