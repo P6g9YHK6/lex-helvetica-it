@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 72](https://img.shields.io/badge/Atti-72-A3261F)
+![Atti: 73](https://img.shields.io/badge/Atti-73-A3261F)
 
 ## Atti
 
@@ -50,6 +50,7 @@
 | [0.631.252.934.953.9](0.631.252.934.953.9%20Scambio%20di%20note%20con%20la%20Francia%20sull%27istituzione%2C%20sulla%20strada%20d%27Allschwil%20a%20Neuwiller%2C%20di%20un%E2%80%A6%20%281975%29.md) | Scambio di note del 1<sup>o</sup> novembre 1975 tra la Svizzera e la Francia sull'istituzione, sulla strada d'Allschwil a Neuwiller, di un ufficio a controlli nazionali abbinati |  | 1975-11-01 | 1975-11-01 ([RU 1976 194](https://fedlex.data.admin.ch/eli/oc/1976/194_194_194)) |
 | [0.631.252.934.954.1](0.631.252.934.954.1%20Scambio%20di%20note%20con%20la%20Francia%20sull%27istituzione%20di%20un%20ufficio%20a%20controlli%20nazionali%20abbinati%E2%80%A6%20%281981%29.md) | Scambio di note del 23 giugno/25 settembre 1981 tra la Svizzera e la Francia sull'istituzione di un ufficio a controlli nazionali abbinati sulla strada Allschwil-Hegenheim |  | 1981-09-25 | 1981-09-25 ([RU 1981 1756](https://fedlex.data.admin.ch/eli/oc/1981/1756_1756_1756)) |
 | [0.631.252.934.954.2](0.631.252.934.954.2%20Scambio%20di%20note%209%20aprile%201973%20con%20la%20Francia%20sull%27istituzione%20di%20un%20ufficio%20a%20controlli%E2%80%A6%20%281973%29.md) | Scambio di note 9 aprile 1973 tra la Svizzera e la Francia sull'istituzione di un ufficio a controlli nazionali abbinati a Hegenheim-Croix Blanche |  | 1973-04-09 | 1973-04-09 ([RU 1973 1034](https://fedlex.data.admin.ch/eli/oc/1973/1036_1036_1034)) |
+| [0.631.252.934.954.9](0.631.252.934.954.9%20Scambio%20di%20note%20con%20la%20Francia%20sull%27istituzione%20di%20un%20ufficio%20a%20controlli%20nazionali%20abbinati%E2%80%A6%20%281989%29.md) | Scambio di note dell'11/28 settembre 1989 tra la Svizzera e la Francia sull'istituzione di un ufficio a controlli nazionali abbinati a Basilea/Saint-Louis autostrada |  | 1989-11-01 | 1989-11-01 ([RU 1989 2302](https://fedlex.data.admin.ch/eli/oc/1989/2302_2302_2302)) |
 | [0.631.252.934.955.4](0.631.252.934.955.4%20Scambio%20di%20note%205%20settembre-19%20novembre%201986%20con%20la%20Francia%20concernente%20l%27istituzione%20di%20un%E2%80%A6%20%281986%29.md) | Scambio di note 5 settembre/19 novembre 1986 tra la Svizzera e la Francia concernente l'istituzione di un ufficio a controlli nazionali abbinati a Huningue-strada |  | 1986-12-19 | 1986-12-19 ([RU 1987 432](https://fedlex.data.admin.ch/eli/oc/1987/432_432_432)) |
 | [0.631.252.934.96](0.631.252.934.96%20Scambio%20di%20note%201o%20novembre%201975%20con%20la%20Francia%20concernente%20i%20controlli%20abbinati%20nel%20traffico%E2%80%A6%20%281975%29.md) | Scambio di note 1<sup>o</sup> novembre 1975 tra la Svizzera e la Francia concernente i controlli abbinati nel traffico di pascolo al confine franco-svizzero |  | 1975-11-01 | 1975-11-01 ([RU 1976 186](https://fedlex.data.admin.ch/eli/oc/1976/186_186_186)) |
 | [0.631.252.945.43](0.631.252.945.43%20Convenzione%20con%20l%27Italia%20pel%20servizio%20daziario%20nelle%20stazioni%20internazionali%20di%20Chiasso%20e%20Luino%20%281882%29.md) | Convenzione del 15 dicembre 1882 tra la Svizzera e l'Italia pel servizio daziario nelle stazioni internazionali di Chiasso e Luino |  | 1883-07-09 | 1925-03-18 ([RU 41 214](https://fedlex.data.admin.ch/eli/oc/41/215_219_214)) |
