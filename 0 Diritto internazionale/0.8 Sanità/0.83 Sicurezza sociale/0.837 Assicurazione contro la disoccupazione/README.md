@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.837.916.3](0.837.916.3%20Accordo%20d%27assicurazione%20disoccupazione%20con%20la%20Repubblica%20d%27Austria%20%28con%20Protocollo%20finale%29.md) | Accordo d'assicurazione disoccupazione del 14 dicembre 1978 tra la Confederazione Svizzera e la Repubblica d'Austria (con Protocollo finale) |  | 1980-01-01 | 1980-01-01 ([RU 1979 2122](https://fedlex.data.admin.ch/eli/oc/1979/2117_2122_2122)) |
 | [0.837.934.92](0.837.934.92%20Accordo%20con%20la%20Francia%20concernente%20la%20reciproca%20assistenza%20dei%20disoccupati%20dei%20due%20Paesi%20%281933%29.md) | Accordo del 9 giugno 1933 tra la Svizzera e la Francia concernente la reciproca assistenza dei disoccupati dei due Paesi |  | 1937-07-15 | 1937-07-15 ([RU 53 726](https://fedlex.data.admin.ch/eli/oc/53/710_706_726)) |
