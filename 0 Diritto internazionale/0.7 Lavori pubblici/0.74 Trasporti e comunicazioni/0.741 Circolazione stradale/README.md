@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 77](https://img.shields.io/badge/Atti-77-A3261F)
+![Atti: 76](https://img.shields.io/badge/Atti-76-A3261F)
 
 ## Atti
 
@@ -51,7 +51,6 @@
 | [0.741.619.360](0.741.619.360%20Accordo%20con%20il%20Governo%20della%20Georgia%20relativo%20ai%20trasporti%20internazionali%20su%20strada%20di%20persone%E2%80%A6%20%282001%29.md) | Accordo del 5 luglio 2001 tra il Consiglio federale svizzero e il Governo della Georgia relativo ai trasporti internazionali su strada di persone e merci |  | 2003-07-09 | 2003-07-09 ([RU 2004 1161](https://fedlex.data.admin.ch/eli/oc/2004/136)) |
 | [0.741.619.372](0.741.619.372%20Accordo%20con%20il%20Regno%20di%20Grecia%20concernente%20i%20trasporti%20internazionali%20su%20strada%20%281970%29.md) | Accordo dell'8 agosto 1970 tra la Confederazione Svizzera e il Regno di Grecia concernente i trasporti internazionali su strada |  | 1971-09-06 | 1971-09-06 ([RU 1971 1628](https://fedlex.data.admin.ch/eli/oc/1971/1628_1628_1628)) |
 | [0.741.619.418](0.741.619.418%20Accordo%20con%20il%20Governo%20della%20Repubblica%20popolare%20d%27Ungheria%20concernente%20i%20trasporti%E2%80%A6%20%281980%29.md) | Accordo del 16 gennaio 1980 tra il Consiglio federale svizzero e il Governo della Repubblica popolare d'Ungheria concernente i trasporti internazionali su strada |  | 1980-08-24 | 1992-07-30 ([RU 1999 1865](https://fedlex.data.admin.ch/eli/oc/1999/307)) |
-| [0.741.619.418.1](0.741.619.418.1%20Scambio%20di%20note%20con%20la%20Repubblica%20di%20Ungheria%20concernente%20l%27attribuzione%20di%20contingenti%E2%80%A6%20%282001%29.md) | Scambio di note del 5 luglio/19 novembre 2001 tra la Confederazione Svizzera e la Repubblica di Ungheria concernente l'attribuzione di contingenti per i veicoli stradali con un peso totale di 40 tonnellate nonché per i veicoli vuoti o con carichi leggeri |  | 2001-11-19 | 2001-11-19 ([RU 2003 3801](https://fedlex.data.admin.ch/eli/oc/2003/550)) |
 | [0.741.619.467](0.741.619.467%20Accordo%20con%20il%20Governo%20ascemita%20di%20Giordania%20relativo%20ai%20trasporti%20internazionali%20stradali%E2%80%A6%20%281984%29.md) | Accordo del 3 settembre 1984 tra il Consiglio federale svizzero e il Governo ascemita di Giordania relativo ai trasporti internazionali stradali di viaggiatori e di merci |  | 1987-11-23 | 1987-11-23 ([RU 1988 279](https://fedlex.data.admin.ch/eli/oc/1988/279_279_279)) |
 | [0.741.619.470](0.741.619.470%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Kazakistan%20relativo%20ai%20trasporti%20internazionali%20su%E2%80%A6%20%282003%29.md) | Accordo del 20 gennaio 2003 tra il Consiglio federale svizzero e il Governo della Repubblica del Kazakistan relativo ai trasporti internazionali su strada di persone e merci |  | 2003-11-28 | 2003-11-28 ([RU 2004 801](https://fedlex.data.admin.ch/eli/oc/2004/86)) |
 | [0.741.619.487](0.741.619.487%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Lettonia%20relativo%20ai%20trasporti%20transfrontalieri%20su%E2%80%A6%20%281998%29.md) | Accordo del 28 aprile 1998 tra il Consiglio federale svizzero e il Governo della Repubblica di Lettonia relativo ai trasporti transfrontalieri su strada di persone e merci |  | 1998-12-13 | 1998-12-13 ([RU 2001 1534](https://fedlex.data.admin.ch/eli/oc/2001/226)) |
