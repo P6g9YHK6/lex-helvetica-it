@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [725.11](725.11%20Legge%20federale%20sulle%20strade%20nazionali%20%28LSN%29.md) | Legge federale dell'8 marzo 1960 sulle strade nazionali (LSN) | LSN | 1960-06-21 | 2000-01-01 ([RU 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
+| [725.111](725.111%20Ordinanza%20sulle%20strade%20nazionali%20%28OSN%29%20%281995%29.md) | Ordinanza del 18 dicembre 1995 sulle strade nazionali (OSN) | OSN | 1996-01-01 | 2000-01-01 ([RU 2000 345](https://fedlex.data.admin.ch/eli/oc/2000/68)) |
 | [725.116.2](725.116.2%20Legge%20federale%20concernente%20l%27utilizzazione%20dell%27imposta%20sugli%20oli%20minerali%20a%20destinazione%E2%80%A6%20%28LUMin%29.md) | Legge federale del 22 marzo 1985 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale e aereo (LUMin) | LUMin | 1985-01-01 | 2000-01-01 ([RU 1999 2202](https://fedlex.data.admin.ch/eli/oc/1999/348)) |
 | [725.116.23](725.116.23%20Ordinanza%20sulle%20strade%20principali.md) | Ordinanza dell'8 aprile 1987 sulle strade principali |  | 1987-01-01 | 1999-09-01 ([RU 1999 2204](https://fedlex.data.admin.ch/eli/oc/1999/349)) |
 | [725.116.244](725.116.244%20Ordinanza%20sui%20contributi%20per%20i%20provvedimenti%20resi%20necessari%20dal%20traffico%20stradale%20giusta%20l%27ordinanza%E2%80%A6.md) | Ordinanza del 25 aprile 1990 sui contributi per i provvedimenti resi necessari dal traffico stradale giusta l'ordinanza contro l'inquinamento atmosferico |  | 1990-05-01 | 2000-01-01 ([RU 2000 271](https://fedlex.data.admin.ch/eli/oc/2000/53)) |
