@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Settori
 
@@ -12,3 +12,4 @@
 | [414.13](414.13%20Ordinamento%20scolastico/) | Ordinamento scolastico | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="414.13%20Ordinamento%20scolastico/414.134.2%20Ordinanza%20sulla%20postformazione%20presso%20il%20Politecnico%20di%20Losanna%20%281999%29.md">414.134.2</a> Ordinanza del 13 dicembre 1999 sulla postformazione presso il Politecnico di Losanna</details> |
 | [414.14](414.14%20Corpo%20insegnante%20e%20agenti%20dei%20PF/) | Corpo insegnante e agenti dei PF | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="414.14%20Corpo%20insegnante%20e%20agenti%20dei%20PF/414.142.32%20Ordinanza%20sull%27abilitazione%20al%20Politecnico%20federale%20di%20Losanna%20%28Ordinanza%20sull%27abilitazione%20al%20PFL%29.md">414.142.32</a> Ordinanza del 13 dicembre 1999 sull&#x27;abilitazione al Politecnico federale di Losanna (Ordinanza sull&#x27;abilitazione al PFL)</details> |
 | [414.15](414.15%20Borse%2C%20premi%20e%20sussidi/) | Borse, premi e sussidi | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="414.15%20Borse%2C%20premi%20e%20sussidi/414.154%20Ordinanza%20sulle%20borse%20di%20studio%20e%20sui%20mutui%20accordati%20dai%E2%80%A6%20%28Ordinanza%20sulle%20borse%20di%20studio%20dei%20PF%29.md">414.154</a> Ordinanza del 14 settembre 1995 sulle borse di studio e sui mutui accordati dai Politecnici federali (Ordinanza sulle borse di studio dei PF)</details> |
+| [414.16](414.16%20Istituti%20annessi/) | Istituti annessi | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="414.16%20Istituti%20annessi/414.162.1%20Ordinanza%20sull%27organizzazione%20dell%27Istituto%20federale%20per%20l%27approvvigionamento%2C%20la%20depurazione%E2%80%A6.md">414.162.1</a> Ordinanza dell&#x27; 11 novembre 1999 sull&#x27;organizzazione dell&#x27;Istituto federale per l&#x27;approvvigionamento, la depurazione e la protezione delle acque (Ordinanza sull&#x27;organizzazione dell&#x27;IFADPA)</details> |
