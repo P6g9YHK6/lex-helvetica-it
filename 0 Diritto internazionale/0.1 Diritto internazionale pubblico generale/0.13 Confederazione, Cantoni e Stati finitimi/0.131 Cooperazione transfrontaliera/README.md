@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.131.11](0.131.11%20Protocollo%20aggiuntivo%20alla%20Convenzione-quadro%20europea%20sulla%20cooperazione%20transfrontaliera%20delle%E2%80%A6%20%281995%29.md) | Protocollo aggiuntivo del 9 novembre 1995 alla Convenzione-quadro europea sulla cooperazione transfrontaliera delle collettività o autorità territoriali |  | 1998-12-01 | 1998-12-01 ([RU 2002 3497](https://fedlex.data.admin.ch/eli/oc/2002/523)) |
 | [0.131.245.4](0.131.245.4%20Accordo%20quadro%20con%20la%20Repubblica%20italiana%20per%20la%20cooperazione%20transfrontaliera%20delle%E2%80%A6%20%281993%29.md) | Accordo quadro del 24 febbraio 1993 tra la Confederazione Svizzera e la Repubblica italiana per la cooperazione transfrontaliera delle collettività ed autorità regionali e locali |  | 1993-04-26 | 1993-04-26 ([RU 1993 2072](https://fedlex.data.admin.ch/eli/oc/1993/2072_2072_2072)) |
 | [0.131.313.6](0.131.313.6%20Accordo%20con%20la%20Repubblica%20federale%20di%20Germania%20sulla%20reciproca%20assistenza%20in%20caso%20di%20catastrofe%E2%80%A6%20%281984%29.md) | Accordo del 28 novembre 1984 tra la Confederazione Svizzera e la Repubblica federale di Germania sulla reciproca assistenza in caso di catastrofe o di sinistro grave |  | 1988-12-01 | 1988-12-01 ([RU 1988 1739](https://fedlex.data.admin.ch/eli/oc/1988/1739_1739_1739)) |
 | [0.131.334.9](0.131.334.9%20Accordo%20con%20il%20Governo%20della%20Repubblica%20francese%20sulla%20reciproca%20assistenza%20in%20caso%E2%80%A6%20%281987%29.md) | Accordo del 14 gennaio 1987 tra il Consiglio federale svizzero e il Governo della Repubblica francese sulla reciproca assistenza in caso di catastrofe o sinistro grave |  | 1989-04-01 | 1989-04-01 ([RU 1989 521](https://fedlex.data.admin.ch/eli/oc/1989/521_521_521)) |
