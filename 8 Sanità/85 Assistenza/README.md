@@ -2,10 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
+| [851](851%20Assistenza%20alle%20persone%20nel%20bisogno%20in%20Svizzera/) | Assistenza alle persone nel bisogno in Svizzera | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="851%20Assistenza%20alle%20persone%20nel%20bisogno%20in%20Svizzera/851.1%20Legge%20federale%20sulla%20competenza%20ad%20assistere%20le%20persone%20nel%E2%80%A6%20%28Legge%20federale%20sull%27assistenza%2C%20LAS%29.md">851.1</a> Legge federale del 24 giugno 1977 sulla competenza ad assistere le persone nel bisogno (Legge federale sull&#x27;assistenza, LAS)</details> |
+| [855](855%20Apolidi/) | Apolidi | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="855%20Apolidi/855.1%20Decreto%20federale%20che%20approva%20la%20convenzione%20sullo%20statuto%20degli%20apolidi.md">855.1</a> Decreto federale del 27 aprile 1972 che approva la convenzione sullo statuto degli apolidi</details> |
 | [857](857%20Consultori%20di%20gravidanza/) | Consultori di gravidanza | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="857%20Consultori%20di%20gravidanza/857.51%20Ordinanza%20concernente%20i%20consultori%20di%20gravidanza.md">857.51</a> Ordinanza del 12 dicembre 1983 concernente i consultori di gravidanza</details> |
