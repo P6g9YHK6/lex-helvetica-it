@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [0.811](0.811%20Professioni%20sanitarie/) | Professioni sanitarie | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="0.811%20Professioni%20sanitarie/0.811.1%20Medici%2C%20medici%20dentisti%2C%20farmacisti%20e%20veterinari/">0.811.1</a> Medici, medici dentisti, farmacisti e veterinari (5)</details> |
-| [0.818](0.818%20Lotta%20contro%20le%20malattie/) | Lotta contro le malattie | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="0.818%20Lotta%20contro%20le%20malattie/0.818.1%20Malattie%20trasmissibili/">0.818.1</a> Malattie trasmissibili (2)</details> |
+| [0.818](0.818%20Lotta%20contro%20le%20malattie/) | Lotta contro le malattie | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="0.818%20Lotta%20contro%20le%20malattie/0.818.1%20Malattie%20trasmissibili/">0.818.1</a> Malattie trasmissibili (2)<br>📂 <a href="0.818%20Lotta%20contro%20le%20malattie/0.818.6%20Polizia%20mortuaria/">0.818.6</a> Polizia mortuaria (1)</details> |
