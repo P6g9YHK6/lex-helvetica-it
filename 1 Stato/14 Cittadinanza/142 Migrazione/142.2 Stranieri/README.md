@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [142.211](142.211%20Ordinanza%20concernente%20l%27entrata%20e%20la%20notificazione%20degli%20stranieri%20%28OEnS%29.md) | Ordinanza del 14 gennaio 1998 concernente l'entrata e la notificazione degli stranieri (OEnS) | OEnS | 1998-02-01 | 2000-06-01 ([RU 2000 1293](https://fedlex.data.admin.ch/eli/oc/2000/209)) |
+| [142.211](142.211%20Ordinanza%20concernente%20l%27entrata%20e%20la%20notificazione%20degli%20stranieri%20%28OEnS%29.md) | Ordinanza del 14 gennaio 1998 concernente l'entrata e la notificazione degli stranieri (OEnS) | OEnS | 1998-02-01 | 2000-08-01 ([RU 2000 1835](https://fedlex.data.admin.ch/eli/oc/2000/281)) |
 | [142.281](142.281%20Ordinanza%20concernente%20l%27esecuzione%20dell%27allontanamento%20e%20dell%27espulsione%20di%20stranieri%20%28OEAE%29.md) | Ordinanza dell' 11 agosto 1999 concernente l'esecuzione dell'allontanamento e dell'espulsione di stranieri (OEAE) | OEAE | 1999-10-01 | 1999-10-01 ([RU 1999 2254](https://fedlex.data.admin.ch/eli/oc/1999/357)) |
