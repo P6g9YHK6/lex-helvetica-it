@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [742.140](742.140%20Ordinanza%20dell%27Assemblea%20federale%20relativa%20al%20regolamento%20del%20fondo%20per%20i%20grandi%20progetti%20ferroviari.md) | Ordinanza dell'Assemblea federale del 9 ottobre 1998 relativa al regolamento del fondo per i grandi progetti ferroviari |  | 1998-11-29 | 2005-01-01 ([RU 2005 2517](https://fedlex.data.admin.ch/eli/oc/2005/430)) |
 | [742.141.1](742.141.1%20Ordinanza%20sulla%20costruzione%20e%20l%27esercizio%20delle%20ferrovie%20%28Ordinanza%20sulle%20ferrovie%2C%20Oferr%29.md) | Ordinanza del 23 novembre 1983 sulla costruzione e l'esercizio delle ferrovie (Ordinanza sulle ferrovie, Oferr) | Oferr | 1984-01-01 | 2004-01-01 ([RU 2003 2482](https://fedlex.data.admin.ch/eli/oc/2003/369)) |
 | [742.141.11](742.141.11%20Disposizioni%20d%27esecuzione%20dell%27ordinanza%20sulle%20ferrovie%20%28DE-Oferr%29.md) | Disposizioni d'esecuzione del 15 dicembre 1983 dell'ordinanza sulle ferrovie (DE-Oferr) | DE-Oferr | 1984-01-01 | 2004-12-12 ([RU 2004 4633](https://fedlex.data.admin.ch/eli/oc/2004/710)) |
 | [742.141.142.1](742.141.142.1%20Ordinanza%20del%20DATEC%20concernente%20l%27abilitazione%20alla%20guida%20di%20veicoli%20motore%20delle%20ferrovie%20%28OVF%29.md) | Ordinanza del DATEC del 30 ottobre 2003 concernente l'abilitazione alla guida di veicoli motore delle ferrovie (OVF) | OVF | 2003-12-14 | 2003-12-14 ([RU 2003 4355](https://fedlex.data.admin.ch/eli/oc/2003/655)) |
