@@ -2,13 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [732.0](732.0%20Legge%20federale%20su%20l%27uso%20pacifico%20dell%27energia%20nucleare%20%28Legge%20sull%27energia%20nucleare%2C%20LEN%29.md) | Legge federale del 23 dicembre 1959 su l'uso pacifico dell'energia nucleare (Legge sull'energia nucleare, LEN) | LEN | 1960-07-01 | 2004-08-01 ([RU 2004 3503](https://fedlex.data.admin.ch/eli/oc/2004/468)) |
 | [732.013](732.013%20Ordinanza%20concernente%20il%20fondo%20per%20lo%20spegnimento%20di%20impianti%20nucleari%20%28Ordinanza%20concernente%E2%80%A6.md) | Ordinanza del 5 dicembre 1983 concernente il fondo per lo spegnimento di impianti nucleari (Ordinanza concernente il fondo di spegnimento, OFSpe) | OFSpe | 1984-01-01 | 2001-01-01 ([RU 2001 78](https://fedlex.data.admin.ch/eli/oc/2001/14)) |
 | [732.013.3](732.013.3%20Regolamento%20del%20DATEC%20concernente%20il%20Fondo%20per%20lo%20spegnimento%20di%20impianti%20nucleari.md) | Regolamento del DATEC del 21 febbraio 1985 concernente il Fondo per lo spegnimento di impianti nucleari |  | 1984-01-01 | 2004-01-01 ([RU 1985 586](https://fedlex.data.admin.ch/eli/oc/1985/586_586_586)) |
 | [732.014](732.014%20Ordinanza%20sul%20Fondo%20di%20smaltimento%20delle%20scorie%20radioattive%20prodotte%20dalle%20centrali%20nucleari%E2%80%A6.md) | Ordinanza del 6 marzo 2000 sul Fondo di smaltimento delle scorie radioattive prodotte dalle centrali nucleari (Ordinanza sul Fondo di smaltimento, OFSma) | OFSma | 2000-04-01 | 2001-01-01 ([RU 2000 1027](https://fedlex.data.admin.ch/eli/oc/2000/159)) |
