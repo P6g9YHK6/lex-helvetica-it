@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20000501/it"
-version_date: "2000-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20010101/it"
+version_date: "2001-01-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 2 maggio 2000)
+del 30 marzo 1911 (Stato 3 ottobre 2000)
 
 L'Assemblea federale della Confederazione Svizzera,
 
@@ -35,7 +35,7 @@ Codice delle obbligazioni
 
 ##### A. Conclusione del contratto
 
-###### I. Manifesta- zione concorde della volontà
+###### I. Manifestazione concorde della volontà
 
 ###### 1. In genere
 
@@ -109,7 +109,7 @@ Quando la natura particolare del negozio o le circostanze non importino un'accet
 
 <sup>1</sup> Il proponente non è vincolato dalla proposta se le clausole aggiuntevi, la natura o le circostanze particolari del negozio escludono un impegno da parte sua.
 
-<sup>2</sup> L'invio di tariffe, prezzi correnti e simili non costituisce per sè stesso una proposta.
+<sup>2</sup> L'invio di tariffe, prezzi correnti e simili non costituisce per sé stesso una proposta.
 
 <sup>3</sup> Per contro vale di regola come proposta l'esposizione di merci con indicazione dei prezzi.
 
@@ -262,7 +262,7 @@ Il contratto non obbliga colui che vi fu indotto da errore essenziale.
 
 <sup>3</sup> Semplici errori di calcolo non infirmano la validità del contratto, ma devono essere rettificati.
 
-###### 3. Errore invo-cato contro la buona fede
+###### 3. Errore invocato contro la buona fede
 
 ###### Art. 25 <a id="art-25"></a>
 
@@ -318,7 +318,7 @@ Le disposizioni relative all'errore sono applicabili per analogia, se nella conc
 
 <sup>2</sup> Il termine decorre nel caso di errore o di dolo dal momento in cui furono scoperti, e, nel caso di timore, dal momento in cui è cessato.
 
-<sup>3</sup> La ratifica di un contratto viziato da dolo o timore non esclude per sè stessa l'azione pel risarcimento del danno.
+<sup>3</sup> La ratifica di un contratto viziato da dolo o timore non esclude per sé stessa l'azione pel risarcimento del danno.
 
 ##### G. Rappresentanza
 
@@ -498,17 +498,9 @@ Il cliente non ha diritto di revoca se:
 
 [^art_40f-1]: Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 1° lug. 1991 (RU 1991 846 848; FF 1986 II 231).
 
-###### VI. Foro
-
-###### Art. 40*g*[^art_40g-1] <a id="art-40g"></a>
-
-Nel caso di controversie concernenti il diritto di revoca, il cliente può adire il giudice del luogo di domicilio del convenuto o del proprio domicilio.
-
-[^art_40g-1]: Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 1° lug. 1991 (RU 1991 846 848; FF 1986 II 231).
-
 #### Capo secondo: Delle obbligazioni derivanti da atti illeciti
 
-##### A. Responsabi-lità in generale
+##### A. Responsabilità in generale
 
 ###### I. Requisiti della responsabilità
 
@@ -586,7 +578,7 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 [^art_49-1]: Nuovo testo giusta il n. II 1 della LF del 16 dic. 1983, in vigore dal 1° lug. 1985 (RU 1984 778 782; FF 1982 II 628).
 
-###### VI. Responsa- bilità di più persone
+###### VI. Responsabilità di più persone
 
 ###### 1. Per atto illecito
 
@@ -604,7 +596,7 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 <sup>1</sup> Quando più persone siano responsabili per lo stesso danno, ma per diverse cause, atto illecito, contratto o disposizione di legge, si applica per analogia la disposizione relativa al regresso fra le persone che hanno cagionato insieme un danno.
 
-<sup>2</sup> Di regola la responsabilità incombe in prima linea a colui che ha cagionato il danno con atto illecito, in ultima a colui che senza propria colpa nè obbligazione contrattuale ne risponde per legge.
+<sup>2</sup> Di regola la responsabilità incombe in prima linea a colui che ha cagionato il danno con atto illecito, in ultima a colui che senza propria colpa né obbligazione contrattuale ne risponde per legge.
 
 ###### VII. Responsabilità per legittima difesa, stato di necessità e ragione fattasi
 
@@ -612,19 +604,19 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 <sup>1</sup> Chi per legittima difesa respinge un attacco non è tenuto a risarcire il danno che cagiona all'aggressore od al suo patrimonio.
 
-<sup>2</sup> Chi mette mano alla cosa altrui per sottrarre sè od altri ad un danno o pericolo imminente, è obbligato a risarcire il danno secondo il prudente criterio del giudice.
+<sup>2</sup> Chi mette mano alla cosa altrui per sottrarre sé od altri ad un danno o pericolo imminente, è obbligato a risarcire il danno secondo il prudente criterio del giudice.
 
-<sup>3</sup> Chi al fine di salvaguardare un suo legittimo diritto si fa ragione da sè, non è tenuto al risarcimento se per le circostanze non era possibile di ottenere in tempo debito l'intervento dell'autorità e se solo agendo direttamente poteva essere impedito che fosse tolto o reso essenzialmente difficile l'esercizio del diritto.
+<sup>3</sup> Chi al fine di salvaguardare un suo legittimo diritto si fa ragione da sé, non è tenuto al risarcimento se per le circostanze non era possibile di ottenere in tempo debito l'intervento dell'autorità e se solo agendo direttamente poteva essere impedito che fosse tolto o reso essenzialmente difficile l'esercizio del diritto.
 
 ###### VIII. Rapporti col diritto penale
 
 ###### Art. 53 <a id="art-53"></a>
 
-<sup>1</sup> Nel giudizio circa l'esistenza o la non esistenza della colpa e la capacità o l'incapacità di discernimento il giudice non è vincolato dalle disposizioni di diritto penale, che regolano l'imputabilità, nè dalla sentenza di assoluzione in sede penale.
+<sup>1</sup> Nel giudizio circa l'esistenza o la non esistenza della colpa e la capacità o l'incapacità di discernimento il giudice non è vincolato dalle disposizioni di diritto penale, che regolano l'imputabilità, né dalla sentenza di assoluzione in sede penale.
 
 <sup>2</sup> Così pure il giudice civile non è vincolato dalla sentenza penale circa l'apprezzamento della colpa e la determinazione del danno.
 
-##### B. Responsabi-lità di persone incapaci di discernimento
+##### B. Responsabilità di persone incapaci di discernimento
 
 ###### Art. 54 <a id="art-54"></a>
 
@@ -632,7 +624,7 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 <sup>2</sup> Chi momentaneamente ha perduto la capacità di discernimento ed in questo stato cagiona un danno, è tenuto a risarcirlo, in quanto non provi che tale stato si è verificato senza sua colpa.
 
-##### C. Responsabi-lità del padrone di azienda
+##### C. Responsabilità del padrone di azienda
 
 ###### Art. 55 <a id="art-55"></a>
 
@@ -642,7 +634,7 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 [^art_55-1]: Nuovo testo giusta il n. II art. 1 n. 2 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (in fine al presente Codice, disp. fin. e trans. tit. X).
 
-##### D. Responsabi-lità per animali
+##### D. Responsabilità per animali
 
 ###### I. Obbligo del risarcimento
 
@@ -664,7 +656,7 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 <sup>2</sup> Deve però tosto avvertirne il proprietario, e, se non gli è noto, far le pratiche necessarie per rintracciarlo.
 
-##### E. Responsabi-lità del proprietario di un'opera
+##### E. Responsabilità del proprietario di un'opera
 
 ###### I. Obbligo del risarcimento
 
@@ -692,7 +684,7 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 <sup>3</sup> Qualora l'atto illecito abbia fatto nascere un credito verso il danneggiato, questi può rifiutare il pagamento anche dopo prescritta l'azione derivata dall'atto illecito.
 
-##### G. Responsabi-lità di pubblici funzionari ed impiegati
+##### G. Responsabilità di pubblici funzionari ed impiegati
 
 ###### Art. 61 <a id="art-61"></a>
 
@@ -828,7 +820,7 @@ Allorché l'obbligazione ha per oggetto più prestazioni, di cui l'una o l'altra
 
 ###### Art. 75 <a id="art-75"></a>
 
-Può essere chiesto ed eseguito immediatamente l'adempimento di un'obbligazione, pel quale il tempo non sia determinato nè dal contratto nè dalla natura del rapporto giuridico.
+Può essere chiesto ed eseguito immediatamente l'adempimento di un'obbligazione, pel quale il tempo non sia determinato né dal contratto né dalla natura del rapporto giuridico.
 
 ###### II. Obbligazione a termine
 
@@ -938,7 +930,7 @@ Chi domanda l'adempimento di un contratto bilaterale deve averlo per parte sua g
 
 ###### Art. 87 <a id="art-87"></a>
 
-<sup>1</sup> Ove non esista una valida dichiarazione circa il debito estinto nè una designazione risulti dalla quietanza, il pagamento sarà imputato al debito scaduto, fra più debiti scaduti, a quello per cui prima si procedette contro il debitore, e se non si procedette, al debito scaduto prima.
+<sup>1</sup> Ove non esista una valida dichiarazione circa il debito estinto né una designazione risulti dalla quietanza, il pagamento sarà imputato al debito scaduto, fra più debiti scaduti, a quello per cui prima si procedette contro il debitore, e se non si procedette, al debito scaduto prima.
 
 <sup>2</sup> Se i debiti sono scaduti contemporaneamente, si farà una imputazione proporzionale.
 
@@ -990,7 +982,9 @@ Il creditore è in mora quando, senza legittimo motivo, ricusi di ricevere la pr
 
 <sup>1</sup> Se il creditore è in mora, il debitore può depositare la cosa dovuta a rischio e a spese del creditore e liberarsi in tal modo dalla sua obbligazione.
 
-<sup>2</sup> Il luogo del deposito viene designato dal giudice del luogo dell'adempimento: però le merci si possono, anche senza designazione del giudice, depositare in un magazzino di deposito.
+<sup>2</sup> Il luogo del deposito viene designato dal giudice; le merci possono tuttavia essere depositate in un magazzino di deposito anche senza designazione del giudice.[^art_92-1]
+
+[^art_92-1]: Nuovo testo giusta il n. 5 dell'all. della LF del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RS 272).
 
 ###### b. Diritto alla vendita
 
@@ -1000,7 +994,7 @@ Il creditore è in mora quando, senza legittimo motivo, ricusi di ricevere la pr
 
 <sup>2</sup> Ove si tratti di cose che abbiano un prezzo di borsa o di mercato o siano di poco valore in confronto alla spesa, non occorre che la vendita sia pubblica e il giudice può autorizzarla anche senza preventiva diffida.
 
-###### c. Diritto a riti-rare la cosa
+###### c. Diritto a ritirare la cosa
 
 ###### Art. 94 <a id="art-94"></a>
 
@@ -1136,7 +1130,7 @@ Se l'adempimento della prestazione dovuta non può aver luogo né in confronto d
 
 <sup>1</sup> Allorquando in un contratto bilaterale un debitore è in mora, il creditore ha il diritto di fissargli o di fargli fissare dall'autorità competente un congruo termine per l'adempimento.
 
-<sup>2</sup> Se l'adempimento non avviene neppure entro questo termine, il creditore può nulladimeno richiedere l'adempimento ed il risarcimento del danno pel ritardo, ma invece di ciò, purchè lo dichiari immediatamente, può rinunciare alla prestazione tardiva e pretendere il danno derivante dall'inadempimento oppure recedere dal contratto.
+<sup>2</sup> Se l'adempimento non avviene neppure entro questo termine, il creditore può nulladimeno richiedere l'adempimento ed il risarcimento del danno pel ritardo, ma invece di ciò, purché lo dichiari immediatamente, può rinunciare alla prestazione tardiva e pretendere il danno derivante dall'inadempimento oppure recedere dal contratto.
 
 ###### b. Senza fissazione di termine
 
@@ -1257,7 +1251,7 @@ Un credito può essere mediante convenzione annullato in tutto od in parte senza
 
 ###### Art. 120 <a id="art-120"></a>
 
-<sup>1</sup> Quando due persone sono debitrici l'una verso l'altra di somme di denaro o di altre prestazioni della stessa specie, ciascuna di esse, purchè i due crediti siano scaduti, può compensare il proprio debito col proprio credito.
+<sup>1</sup> Quando due persone sono debitrici l'una verso l'altra di somme di denaro o di altre prestazioni della stessa specie, ciascuna di esse, purché i due crediti siano scaduti, può compensare il proprio debito col proprio credito.
 
 <sup>2</sup> Il debitore può opporre la compensazione sebbene il suo credito sia contestato.
 
@@ -1454,7 +1448,7 @@ L'esistenza di un pegno mobiliare non esclude la prescrizione di un credito, ma,
 
 <sup>3</sup> Lo stesso vale fra più debitori di una prestazione indivisibile e per il fideiussore in caso di rinuncia fatta dal debitore principale.
 
-##### VIII. Non oppo-nibile d'ufficio
+##### VIII. Non opponibile d'ufficio
 
 ###### Art. 142 <a id="art-142"></a>
 
@@ -1746,7 +1740,7 @@ Quando il creditore abbia ceduto il suo credito in pagamento d'un debito, senza 
 
 <sup>1</sup> Il cedente tenuto alla garanzia non è responsabile che per la somma ricevuta quale prezzo della cessione e relativi interessi, nonché per le spese della cessione e degli atti infruttuosi in confronto del debitore.
 
-<sup>2</sup> Se la trasmissione di un credito ha luogo per disposizione di legge, il creditore originario non è responsabile nè della sussistenza del credito nè della solvenza del debitore.
+<sup>2</sup> Se la trasmissione di un credito ha luogo per disposizione di legge, il creditore originario non è responsabile né della sussistenza del credito né della solvenza del debitore.
 
 ###### III. Disposizioni speciali
 
@@ -1806,7 +1800,7 @@ Rimangono riservate le speciali disposizioni che la legge stabilisce per la tras
 
 <sup>3</sup> L'assuntore non può far valere contro il creditore le eccezioni che gli competono contro il debitore a dipendenza del rapporto giuridico su cui si fonda l'assunzione del debito.
 
-###### IV. Annul- lazione del contratto
+###### IV. Annullazione del contratto
 
 ###### Art. 180 <a id="art-180"></a>
 
@@ -2041,7 +2035,7 @@ Il venditore che abbia intenzionalmente ingannato il compratore non può invocar
 
 ###### Art. 204 <a id="art-204"></a>
 
-<sup>1</sup> Se la cosa, che si pretende difettosa, è spedita da altro luogo, e il venditore non ha rappresentanti nel luogo del ricevimento, il compratore è tenuto a provvedere per la provvisoria custodia della medesima nè può rimandarla senz'altro al venditore.
+<sup>1</sup> Se la cosa, che si pretende difettosa, è spedita da altro luogo, e il venditore non ha rappresentanti nel luogo del ricevimento, il compratore è tenuto a provvedere per la provvisoria custodia della medesima né può rimandarla senz'altro al venditore.
 
 <sup>2</sup> Egli deve farne verificare regolarmente e senza indugio lo stato, altrimenti sarà tenuto egli stesso a provare che i pretesi difetti esistevano già al momento del ricevimento.
 
@@ -2169,19 +2163,20 @@ Il venditore che abbia intenzionalmente ingannato il compratore non può invocar
 
 <sup>3</sup> I patti di prelazione che non fissano il prezzo sono validi nella forma scritta.[^art_216-2]
 
-Art. 216*a*[^art_216-3]
+[^art_216-1]: Nuovo testo giusta il. n. II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404 1409; FF 1988 III 821).
+[^art_216-2]: Nuovo testo giusta il. n. II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404 1409; FF 1988 III 821).
 
-Abis. Durata e annotazione
+##### Abis. Durata e annotazione
+
+###### Art. 216*a*[^art_216a-1] <a id="art-216a"></a>
 
 I diritti di prelazione e di ricupera possono essere convenuti per una durata di 25 anni al massimo, i diritti di compera per 10 anni al massimo, ed essere annotati nel registro fondiario.
 
-[^art_216-1]: Nuovo testo giusta il. n. II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404 1409; FF 1988 III 821).
-[^art_216-2]: Nuovo testo giusta il. n. II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404 1409; FF 1988 III 821).
-[^art_216-3]: Introdotto dal. n. II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404 1409; FF 1988 III 821).
+[^art_216a-1]: Introdotto dal. n. II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404 1409; FF 1988 III 821).
+
+##### Ater. Trasmissibilità per successione e cessione
 
 ###### Art. 216*b*[^art_216b-1] <a id="art-216b"></a>
-
-Ater. Trasmissibilità per successione e cessione
 
 <sup>1</sup> Salvo convenzione contraria, i diritti di prelazione, di compera e di ricupera convenzionali sono trasmissibili per successione, ma non cedibili.
 
@@ -2189,9 +2184,11 @@ Ater. Trasmissibilità per successione e cessione
 
 [^art_216b-1]: Introdotto dal. n. II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404 1409; FF 1988 III 821).
 
-###### Art. 216*c*[^art_216c-1] <a id="art-216c"></a>
+##### Aquater. Diritti di prelazione
 
-Aquater. Diritti di prelazione I. Caso di prelazione
+###### I. Caso di prelazione
+
+###### Art. 216*c*[^art_216c-1] <a id="art-216c"></a>
 
 <sup>1</sup> Il diritto di prelazione può essere fatto valere in caso di vendita del fondo, come pure in occasione di qualsiasi altro negozio che equivalga economicamente a una vendita (caso di prelazione).
 
@@ -2199,9 +2196,9 @@ Aquater. Diritti di prelazione I. Caso di prelazione
 
 [^art_216c-1]: Introdotto dal. n. II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404 1409; FF 1988 III 821).
 
-###### Art. 216*d*[^art_216d-1] <a id="art-216d"></a>
+###### II. Effetti del caso di prelazione, condizioni
 
-II. Effetti del caso di prelazione, condizioni
+###### Art. 216*d*[^art_216d-1] <a id="art-216d"></a>
 
 <sup>1</sup> Il venditore deve informare il titolare del diritto di prelazione della conclusione del contratto di vendita e del suo contenuto.
 
@@ -2211,9 +2208,9 @@ II. Effetti del caso di prelazione, condizioni
 
 [^art_216d-1]: Introdotto dal. n. II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404 1409; FF 1988 III 821).
 
-###### Art. 216*e*[^art_216e-1] <a id="art-216e"></a>
+###### III. Esercizio, perenzione
 
-III. Esercizio, perenzione
+###### Art. 216*e*[^art_216e-1] <a id="art-216e"></a>
 
 Il titolare del diritto di prelazione, se intende esercitare il suo diritto, deve farlo valere entro tre mesi nei confronti del venditore o, se il diritto è annotato nel registro fondiario, nei confronti del proprietario. Il termine decorre dal giorno nel quale il titolare ha avuto conoscenza della conclusione del contratto e del suo contenuto.
 
@@ -2380,7 +2377,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 <sup>1</sup> Il compratore non può rinunciare anticipatamente al diritto di compensare il credito derivantegli dalla vendita a pagamento rateale, con i crediti del venditore.
 
-<sup>2</sup> Le eccezioni del compratore circa il credito risultante dal prezzo di vendita non possono, nel caso di cessione, essere ristrette nè annullate.
+<sup>2</sup> Le eccezioni del compratore circa il credito risultante dal prezzo di vendita non possono, nel caso di cessione, essere ristrette né annullate.
 
 [^art_226f-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094). Per gli art. 226*f* a 226*k* vedi l'art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice.
 
@@ -2402,7 +2399,7 @@ Il compratore può sempre pagare in una sola volta il saldo del prezzo, salvo ch
 
 <sup>2</sup> Se il compratore è in mora al pagamento di rate, il venditore può chiedere le rate scadute. Qualora se ne sia riservata la facoltà e la mora concerna almeno due rate per un ammontare non inferiore a un decimo del prezzo complessivo di vendita o una rata pari almeno a un quarto dello stesso o l'ultima rata, il venditore[^art_226h-2] può anche chiedere il saldo del prezzo oppure recedere dal contratto.
 
-<sup>3</sup> Il venditore non può esigere il saldo del prezzo, nè recedere dal contratto, prima d'aver concesso al compratore un termine di almeno quattordici giorni.
+<sup>3</sup> Il venditore non può esigere il saldo del prezzo, né recedere dal contratto, prima d'aver concesso al compratore un termine di almeno quattordici giorni.
 
 [^art_226h-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094). Per gli art. 226*f* a 226*k* vedi l'art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice.
 [^art_226h-2]: RU 1964 1284.
@@ -2425,13 +2422,9 @@ Il giudice può concedere delle agevolezze di pagamento al compratore in mora e 
 
 [^art_226k-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094). Per gli art. 226*f* a 226*k* vedi l'art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice.
 
-###### 6. Foro e tribunale arbitrale
+###### 6. ...
 
-###### Art. 226*l*[^art_226l-1] <a id="art-226l"></a>
-
-Per le contestazioni derivanti da una vendita a pagamento rateale, il compratore domiciliato in Svizzera non può rinunciare in anticipo al foro del suo domicilio nè convenire con il venditore una giurisdizione arbitrale.
-
-[^art_226l-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094).
+###### Art. 226*l* <a id="art-226l"></a>
 
 ###### 7. Campo d'applicazione
 
@@ -2443,7 +2436,7 @@ Per le contestazioni derivanti da una vendita a pagamento rateale, il compratore
 
 <sup>3</sup> Non sono sottoposte alle disposizioni sulla vendita a pagamento rateale le compere a contanti combinate con mutui rimborsabili a rate, qualora il pagamento iniziale minimo legale sia fatto al mutuante e il prezzo sia pagato a contanti e senza sopraprezzo all'atto della vendita.
 
-<sup>4</sup> Se il compratore è iscritto nel registro di commercio come ditta o come persona autorizzata a firmare per una ditta individuale o una società commerciale, se la vendita concerne una cosa che, per sua natura, sia destinata soprattutto a un'impresa artigianale o industriale o a un uso professionale, se il prezzo complessivo di vendita non supera duecento franchi nè la durata del contratto sei mesi, oppure se il prezzo complessivo di vendita dev'essere pagato in meno di quattro rate, compreso il pagamento iniziale, sono applicabili soltanto gli articoli 226*h* capoverso 2, 226*i* capoverso 1, e 226*k*.
+<sup>4</sup> Se il compratore è iscritto nel registro di commercio come ditta o come persona autorizzata a firmare per una ditta individuale o una società commerciale, se la vendita concerne una cosa che, per sua natura, sia destinata soprattutto a un'impresa artigianale o industriale o a un uso professionale, se il prezzo complessivo di vendita non supera duecento franchi né la durata del contratto sei mesi, oppure se il prezzo complessivo di vendita dev'essere pagato in meno di quattro rate, compreso il pagamento iniziale, sono applicabili soltanto gli articoli 226*h* capoverso 2, 226*i* capoverso 1, e 226*k*.
 
 [^art_226m-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094).
 
@@ -2473,7 +2466,7 @@ Per le contestazioni derivanti da una vendita a pagamento rateale, il compratore
 
 [^art_227a-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094).
 
-###### 2. Diritti e obbli-ghi delle parti
+###### 2. Diritti e obblighi delle parti
 
 ###### a. Sicurezza delle rate anticipate
 
@@ -2530,7 +2523,7 @@ Se il contratto è conchiuso per più di un anno o per un tempo indeterminato, i
 
 <sup>1</sup> Il compratore può disdire in ogni tempo il contratto conchiuso per più di un anno o per un tempo indeterminato, fino al momento in cui domanda la consegna della cosa.
 
-<sup>2</sup> La pena di recesso dovuta dal compratore non può superare il due e mezzo o il cinque per cento del credito complessivo del venditore, nè cento o duecentocinquanta franchi, secondo che la disdetta sia data nel termine di un mese dalla conclusione del contratto o più tardi. Il compratore ha diritto al rimborso dei pagamenti rateali, con l'interesse al saggio bancario usuale, in quanto superino tale pena.
+<sup>2</sup> La pena di recesso dovuta dal compratore non può superare il due e mezzo o il cinque per cento del credito complessivo del venditore, né cento o duecentocinquanta franchi, secondo che la disdetta sia data nel termine di un mese dalla conclusione del contratto o più tardi. Il compratore ha diritto al rimborso dei pagamenti rateali, con l'interesse al saggio bancario usuale, in quanto superino tale pena.
 
 <sup>3</sup> La pena di recesso non è dovuta quando il contratto sia disdetto per la morte o una durevole incapacità al guadagno del compratore, nel caso di perdita delle rate o se il venditore ricusi di sostituire al contratto una vendita a pagamento rateale secondo le condizioni usuali.
 
@@ -2753,7 +2746,7 @@ Chi elargisce una cosa ad altri con l'intenzione di donarla, può sempre ritirar
 
 <sup>2</sup> Trattandosi di donazione di fondi o di diritti reali sui medesimi, tale diritto di riversione può essere annotato nel registro fondiario.
 
-#### E. Responsabi-lità del donatore
+#### E. Responsabilità del donatore
 
 ##### Art. 248 <a id="art-248"></a>
 
@@ -2807,7 +2800,7 @@ Quando il donatore si sia obbligato ad una prestazione periodica, l'obbligazione
 
 #### Capo primo: Disposizioni generali
 
-##### A. Definizione e campo d'appli-cazione
+##### A. Definizione e campo d'applicazione
 
 ###### I. Definizione
 
@@ -2974,12 +2967,12 @@ Il conduttore è tenuto a pagare il corrispettivo e, se del caso, le spese acces
 
 <sup>3</sup> Il conduttore può far valere i diritti previsti negli articoli 259*a*–259*i* anche se al momento della consegna la cosa presenti difetti che:
 
-- a. ne diminuiscono l'idoneità all'uso cui è destinata, pur non escludendola nè pregiudicandola notevolmente;
+- a. ne diminuiscono l'idoneità all'uso cui è destinata, pur non escludendola né pregiudicandola notevolmente;
 - b. durante la locazione, sarebbero a carico del conduttore (art. 259).
 
 ##### G. Difetti durante la locazione
 
-###### I. Obbligo del conduttore di provvedere ai piccoli lavori di pulitura e di ripa-razione
+###### I. Obbligo del conduttore di provvedere ai piccoli lavori di pulitura e di riparazione
 
 ###### Art. 259 <a id="art-259"></a>
 
@@ -2991,7 +2984,7 @@ Il conduttore è tenuto ad eliminare a proprie spese, secondo gli usi locali, i 
 
 ###### Art. 259*a* <a id="art-259a"></a>
 
-<sup>1</sup> Se sopravvengono difetti della cosa che non gli sono imputabili nè sono a suo carico, oppure se è turbato nell'uso pattuito della cosa, il conduttore può esigere dal locatore:
+<sup>1</sup> Se sopravvengono difetti della cosa che non gli sono imputabili né sono a suo carico, oppure se è turbato nell'uso pattuito della cosa, il conduttore può esigere dal locatore:
 
 - a. l'eliminazione del difetto;
 - b. una riduzione proporzionale del corrispettivo;
@@ -3511,7 +3504,7 @@ Il contratto di locazione permane valido senza alcun cambiamento:
 
 <sup>2</sup> Se non è stato modificato nella decisione di protrazione, il contratto permane valido senza alcun cambiamento durante la protrazione; sono salve le possibilità legali d'adeguamento.
 
-###### V. Disdetta durante la pro-trazione
+###### V. Disdetta durante la protrazione
 
 ###### Art. 272*d* <a id="art-272d"></a>
 
@@ -3585,19 +3578,9 @@ I Cantoni designano le autorità competenti e stabiliscono la procedura.
 
 <sup>3</sup> I Cantoni possono designare come autorità di conciliazione gli organi paritetici previsti in contratti-quadro di locazione o in convenzioni analoghe.
 
-##### C. Foro
+##### C. ...
 
 ###### Art. 274*b* <a id="art-274b"></a>
-
-<sup>1</sup> Per le controversie in materia di locazione sono competenti:
-
-- a. l'autorità di conciliazione e il giudice del luogo di situazione della cosa, nel caso di locazione di immobili;
-- b. il giudice del domicilio del convenuto, nel caso di locazione di cose mobili.
-
-<sup>2</sup> Il conduttore domiciliato in Svizzera non può rinunciare anticipatamente al foro previsto dal capoverso 1 in caso di locazione di:
-
-- a. locali d'abitazione;
-- b. cose mobili destinate al suo uso privato e locate dal locatore nell'ambito della sua attività professionale.
 
 ##### D. Tribunale arbitrale
 
@@ -3656,7 +3639,7 @@ Nel caso di locazione di locali d'abitazione, le parti non possono escludere la 
 
 [^titolo_ottavobis_dell_affitto-1]: Introdotto dal n. I della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 (RU 1990 802 833; FF 1985 I 1202). Vedi anche le disp. fin. dei tit. VIII e VIIIbis art. 5, alla fine del presente Codice.
 
-#### A. Definizione e campo d'appli-cazione
+#### A. Definizione e campo d'applicazione
 
 ##### I. Definizione
 
@@ -3783,7 +3766,7 @@ Il locatore sottostà ai tributi pubblici e agli oneri che gravano sulla cosa af
 <sup>1</sup> Le disposizioni in materia di locazione (art. 258 e 259*a*-259*i*) sono applicabili per analogia se:
 
 - a. il locatore non consegna la cosa nel momento pattuito o la consegna con difetti;
-- b. sopravvengono difetti della cosa che non sono imputabili all'affittuario nè sono a suo carico, oppure questi è turbato nell'uso pattuito della cosa.
+- b. sopravvengono difetti della cosa che non sono imputabili all'affittuario né sono a suo carico, oppure questi è turbato nell'uso pattuito della cosa.
 
 <sup>2</sup> Sono nulle le clausole che derogano a svantaggio dell'affittuario previste in:
 
@@ -3977,7 +3960,7 @@ In caso di controversie derivanti dall'affitto, alla competenza delle autorità 
 
 #### R. Affitto di bestiame e soccida
 
-##### I. Diritti e ob- blighi dell'affit-tuario
+##### I. Diritti e obblighi dell'affittuario
 
 ###### Art. 302 <a id="art-302"></a>
 
@@ -3985,7 +3968,7 @@ In caso di controversie derivanti dall'affitto, alla competenza delle autorità 
 
 <sup>2</sup> Il nutrimento e la cura del bestiame sono a carico dell'affittuario, che deve corrispondere al locatore il fitto in denaro o in una parte degli utili.
 
-##### II. Respon- sabilità
+##### II. Responsabilità
 
 ###### Art. 303 <a id="art-303"></a>
 
@@ -4053,7 +4036,7 @@ Se più persone hanno insieme preso a prestito una cosa, ne sono responsabili so
 
 ###### Art. 310 <a id="art-310"></a>
 
-Se l'uso per cui la cosa fu concessa non sia determinato nè quanto al tempo, nè quanto allo scopo, il comodante può chiederne la restituzione a suo gradimento.
+Se l'uso per cui la cosa fu concessa non sia determinato né quanto al tempo, né quanto allo scopo, il comodante può chiederne la restituzione a suo gradimento.
 
 ###### III. Morte del comodatario
 
@@ -4117,7 +4100,7 @@ L'azione del mutuatario per la consegna del mutuo e quella del mutuante per l'ac
 
 ###### Art. 318 <a id="art-318"></a>
 
-Un mutuo la cui restituzione non sia stata pattuita entro un dato termine, nè dietro un determinato preavviso, nè al verificarsi della richiesta a gradimento del mutuante, deve restituirsi entro sei settimane dalla prima richiesta.
+Un mutuo la cui restituzione non sia stata pattuita entro un dato termine, né dietro un determinato preavviso, né al verificarsi della richiesta a gradimento del mutuante, deve restituirsi entro sei settimane dalla prima richiesta.
 
 ### Titolo decimo:[^titolo_decimo_del_contratto_di_lavoro-1] Del contratto di lavoro
 
@@ -4163,7 +4146,7 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 <sup>3</sup> Durante il rapporto di lavoro, il lavoratore non può eseguire lavoro rimunerato per conto di un terzo nella misura in cui leda il dovere di fedeltà verso il datore di lavoro, segnatamente facendogli concorrenza.
 
-<sup>4</sup> Durante il rapporto di lavoro, il lavoratore non può utilizzare nè rilevare fatti di natura confidenziale, segnatamente i segreti di fabbricazione e di affari, di cui ha avuto conoscenza al servizio del datore di lavoro; egli è tenuto al segreto anche dopo la fine del rapporto di lavoro nella misura in cui la tutela degli interessi legittimi del datore di lavoro lo esiga.
+<sup>4</sup> Durante il rapporto di lavoro, il lavoratore non può utilizzare né rilevare fatti di natura confidenziale, segnatamente i segreti di fabbricazione e di affari, di cui ha avuto conoscenza al servizio del datore di lavoro; egli è tenuto al segreto anche dopo la fine del rapporto di lavoro nella misura in cui la tutela degli interessi legittimi del datore di lavoro lo esiga.
 
 ###### III. Rendiconto e restituzione
 
@@ -4191,7 +4174,7 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 <sup>2</sup> Il lavoratore deve osservare secondo le norme della buona fede le direttive generali stabilite dal datore di lavoro e le istruzioni particolari a lui date.
 
-###### VI. Respon- sabilità
+###### VI. Responsabilità
 
 ###### Art. 321*e* <a id="art-321e"></a>
 
@@ -4255,7 +4238,7 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 ###### Art. 323 <a id="art-323"></a>
 
-<sup>1</sup> In quanto un più breve termine od un altro periodo di paga non sia stato convenuto o non sia d'uso nè stabilito diversamente mediante contratto normale o contratto collettivo, il salario è pagato al lavoratore alla fine di ogni mese.
+<sup>1</sup> In quanto un più breve termine od un altro periodo di paga non sia stato convenuto o non sia d'uso né stabilito diversamente mediante contratto normale o contratto collettivo, il salario è pagato al lavoratore alla fine di ogni mese.
 
 <sup>2</sup> In quanto un più breve termine non sia stato convenuto o non sia d'uso, la provvigione è pagata alla fine di ogni mese; se, però, l'esecuzione di taluni affari esige più di mezzo anno, la scadenza della provvigione per questi affari può essere differita mediante accordo scritto.
 
@@ -4269,7 +4252,7 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 <sup>1</sup> In quanto sia stato convenuto o sia d'uso o stabilito mediante contratto normale o contratto collettivo, il datore di lavoro può trattenere una parte del salario.
 
-<sup>2</sup> La trattenuta non può superare un decimo del salario scaduto il giorno di paga nè in totale il salario di una settimana lavorativa; tuttavia, una trattenuta maggiore può essere prevista mediante contratto normale o contratto collettivo.
+<sup>2</sup> La trattenuta non può superare un decimo del salario scaduto il giorno di paga né in totale il salario di una settimana lavorativa; tuttavia, una trattenuta maggiore può essere prevista mediante contratto normale o contratto collettivo.
 
 <sup>3</sup> Il salario trattenuto vale come garanzia per i crediti del datore di lavoro derivanti dal rapporto di lavoro, e non come pena convenzionale, salvo accordo o uso contrario o disposizione derogante di un contratto normale o collettivo.
 
@@ -4342,7 +4325,7 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 <sup>3</sup> Se il salario per il lavoro pagato a tempo non è stabilito mediante accordo, contratto normale o contratto collettivo, il datore di lavoro deve pagare al lavoratore l'equivalente del salario medio guadagnato antecedentemente con il lavoro prestato a cottimo.
 
-<sup>4</sup> Il datore di lavoro che non può dare al lavoratore sufficiente lavoro nè a cottimo nè a tempo, resta nondimeno tenuto, secondo le disposizioni sulla mora, a pagare il salario che dovrebbe versare per un lavoro pagato a tempo.
+<sup>4</sup> Il datore di lavoro che non può dare al lavoratore sufficiente lavoro né a cottimo né a tempo, resta nondimeno tenuto, secondo le disposizioni sulla mora, a pagare il salario che dovrebbe versare per un lavoro pagato a tempo.
 
 ###### 2. Salario
 
@@ -4419,7 +4402,7 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 [^art_328a-1]: Nuovo testo giusta l'art. 13 della L del 6 ott. 1989 sulle attività giovanili, in vigore dal 1° gen. 1991 (RS 446.1).
 
-###### 3. Nel tratta-mento di dati personali
+###### 3. Nel trattamento di dati personali
 
 ###### Art. 328*b*[^art_328b-1][^art_328b-2] <a id="art-328b"></a>
 
@@ -4429,7 +4412,7 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 [^art_328b-2]: Testo rettificato dalla Commissione di redazione dell'Assemblea federale (art. 33 LRC).
 [^art_328b-3]: RS 291
 
-###### VIII. Tempo libero, vacanze e congedo per attività giovanili extrascola- stiche
+###### VIII. Tempo libero, vacanze e congedo per attività giovanili extrascolastiche
 
 ###### 1. Tempo libero
 
@@ -4549,9 +4532,9 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 [^art_331-1]: Nuovo testo giusta il n. 2 dell'all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità, in vigore dal 1° gen. 1985 (RS 831.40, 831.401 art. 1 cpv. 1).
 [^art_331-2]: Introdotto giusta il n. II 2 della LF del 18 dicembre 1998, in vigore dal 1° maggio 1999 (RU 1999 1384 1387; FF 1998 4409)
 
-###### Art. 331*a*[^art_331a-1] <a id="art-331a"></a>
+###### II. Inizio e fine della previdenza
 
-II. Inizio e fine della previdenza
+###### Art. 331*a*[^art_331a-1] <a id="art-331a"></a>
 
 <sup>1</sup> La previdenza inizia il giorno in cui comincia il rapporto di lavoro e termina il giorno in cui il lavoratore lascia l'istituzione di previdenza.
 
@@ -4561,27 +4544,27 @@ II. Inizio e fine della previdenza
 
 [^art_331a-1]: Nuovo testo giusta il n. 2 dell'all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità, in vigore dal 1° gen. 1995 (RS 831.42).
 
-###### Art. 331*b*[^art_331b-1] <a id="art-331b"></a>
+###### III. Cessione e costituzione in pegno
 
-III. Cessione e costituzione in pegno
+###### Art. 331*b*[^art_331b-1] <a id="art-331b"></a>
 
 Il credito in prestazioni di previdenza future non può validamente essere ceduto né costituito in pegno prima di essere esigibile.
 
 [^art_331b-1]: Nuovo testo giusta il n. 2 dell'all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità, in vigore dal 1° gen. 1995 (RS 831.42).
 
-###### Art. 331*c*[^art_331c-1] <a id="art-331c"></a>
+###### IV. Riserve per motivi di salute
 
-IV. Riserve per motivi di salute
+###### Art. 331*c*[^art_331c-1] <a id="art-331c"></a>
 
 Gli istituti di previdenza possono applicare riserve per motivi di salute per quanto concerne i rischi morte e invalidità. La durata di tali riserve non può superare i cinque anni.
 
 [^art_331c-1]: Nuovo testo giusta il n. 2 dell'all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità, in vigore dal 1° gen. 1995 (RS 831.42).
 
+###### V. Promozione della proprietà d'abitazioni
+
+###### 1. Costituzione in pegno
+
 ###### Art. 331*d*[^art_331d-1] <a id="art-331d"></a>
-
-V. Promozione della proprietà d'abitazioni
-
-1\. Costituzione in pegno
 
 <sup>1</sup> Per la proprietà di un'abitazione ad uso proprio il lavoratore può, al più tardi tre anni prima della nascita del diritto alle prestazioni di vecchiaia, costituire in pegno le sue prestazioni di previdenza o un importo fino a concorrenza della sua prestazione di libero passaggio.
 
@@ -4603,9 +4586,9 @@ V. Promozione della proprietà d'abitazioni
 [^art_331d-1]: Introdotto dal n. II della LF del 17 dic. 1993 sulla promozione della proprietà d'abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 3272; FF 1992 VI 209).
 [^art_331d-2]: RS 831.40
 
-###### Art. 331*e*[^art_331e-1] <a id="art-331e"></a>
+###### 2. Prelievo anticipato
 
-2\. Prelievo anticipato
+###### Art. 331*e*[^art_331e-1] <a id="art-331e"></a>
 
 <sup>1</sup> Per la proprietà di un'abitazione ad uso proprio, il lavoratore può chiedere al suo istituto di previdenza, al più tardi tre anni prima della nascita del diritto alle prestazioni di vecchiaia, il versamento di un importo.
 
@@ -4670,9 +4653,9 @@ V. Promozione della proprietà d'abitazioni
 [^art_333-1]: Nuovo testo giusta il n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU 1993 804 807; FF 1993 I 609).
 [^art_333-2]: Introdotto dal n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU 1993 804 807; FF 1993 I 609).
 
-###### Art. 333*a*[^art_333a-1] <a id="art-333a"></a>
+###### 2. Consultazione dei rappresentanti dei lavoratori
 
-2\. Consultazione dei rappresentanti dei lavoratori
+###### Art. 333*a*[^art_333a-1] <a id="art-333a"></a>
 
 <sup>1</sup> Il datore di lavoro che trasferisce l'azienda o una parte di essa a un terzo è tenuto ad informare tempestivamente la rappresentanza dei lavoratori o, in mancanza, i lavoratori medesimi, prima del trasferimento, su:
 
@@ -4743,11 +4726,11 @@ V. Promozione della proprietà d'abitazioni
 
 [^art_335c-1]: Introdotto dal n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 (RU 1988 1472 1479; FF 1984 II 494).
 
+###### IIbis. Licenziamento collettivo
+
+###### 1. Definizione
+
 ###### Art. 335*d*[^art_335d-1] <a id="art-335d"></a>
-
-IIbis. Licenziamento collettivo
-
-1\. Definizione
 
 Per licenziamento collettivo si intendono le disdette date in un'azienda dal datore di lavoro entro un periodo di 30 giorni, per motivi non inerenti alla persona del lavoratore, se il numero dei licenziamenti effettuati è:
 
@@ -4757,9 +4740,9 @@ Per licenziamento collettivo si intendono le disdette date in un'azienda dal dat
 
 [^art_335d-1]: Introdotto dal n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU 1993 804 807; FF 1993 I 609).
 
-###### Art. 335*e*[^art_335e-1] <a id="art-335e"></a>
+###### 2. Campo d'applicazione
 
-2\. Campo d'applicazione
+###### Art. 335*e*[^art_335e-1] <a id="art-335e"></a>
 
 <sup>1</sup> Le disposizioni relative al licenziamento collettivo si applicano anche ai rapporti di lavoro di durata determinata, qualora essi cessino prima del decorso della durata pattuita.
 
@@ -4767,9 +4750,9 @@ Per licenziamento collettivo si intendono le disdette date in un'azienda dal dat
 
 [^art_335e-1]: Introdotto dal n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU 1993 804 807; FF 1993 I 609).
 
-###### Art. 335*f*[^art_335f-1] <a id="art-335f"></a>
+###### 3. Consultazione dei lavoratori
 
-3\. Consultazione dei lavoratori
+###### Art. 335*f*[^art_335f-1] <a id="art-335f"></a>
 
 <sup>1</sup> Il datore di lavoro che prevede di effettuare licenziamenti collettivi è tenuto a consultare la rappresentanza dei lavoratori o, in mancanza, i lavoratori medesimi.
 
@@ -4786,9 +4769,9 @@ Per licenziamento collettivo si intendono le disdette date in un'azienda dal dat
 
 [^art_335f-1]: Introdotto dal n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU 1993 804 807; FF 1993 I 609).
 
-###### Art. 335*g*[^art_335g-1] <a id="art-335g"></a>
+###### 4. Procedura
 
-4\. Procedura
+###### Art. 335*g*[^art_335g-1] <a id="art-335g"></a>
 
 <sup>1</sup> Il datore di lavoro è tenuto a notificare per scritto all'ufficio cantonale del lavoro ogni progetto di licenziamento collettivo e a trasmettere alla rappresentanza dei lavoratori o, in mancanza, ai lavoratori medesimi copia di detta notifica.
 
@@ -4915,7 +4898,7 @@ In caso d'insolvenza del datore di lavoro, il lavoratore può recedere immediata
 
 <sup>2</sup> Negli altri casi, il giudice determina le conseguenze patrimoniali della risoluzione immediata, secondo il suo libero apprezzamento e tenendo conto di tutte le circostanze.
 
-###### b. del licenziamento ingiusti- ficato
+###### b. del licenziamento ingiustificato
 
 ###### Art. 337*c*[^art_337c-1] <a id="art-337c"></a>
 
@@ -5075,16 +5058,17 @@ In caso d'insolvenza del datore di lavoro, il lavoratore può recedere immediata
 
 ###### Art. 343 <a id="art-343"></a>
 
-<sup>1</sup> Per le controversie derivanti dal rapporto di lavoro vale, a scelta, il foro del domicilio del convenuto oppure il foro del luogo dell'azienda o dell'economia domestica cui il lavoratore presta la propria opera.
+<sup>1</sup> …[^art_343-1]
 
-<sup>2</sup> I Cantoni sono tenuti a prevedere una procedura semplice e rapida per le controversie derivanti dal rapporto di lavoro, il cui valore litigioso non superi ventimila franchi; il valore litigioso è determinato dall'ammontare della domanda, indipendentemente dalle conclusioni riconvenzionali.[^art_343-1]
+<sup>2</sup> I Cantoni sono tenuti a prevedere una procedura semplice e rapida per le controversie derivanti dal rapporto di lavoro, il cui valore litigioso non superi ventimila franchi; il valore litigioso è determinato dall'ammontare della domanda, indipendentemente dalle conclusioni riconvenzionali.[^art_343-2]
 
 <sup>3</sup> In caso di controversie a tenore del capoverso precedente, alle parti non possono essere imposte né tasse, né spese giudiziarie; tuttavia, il giudice può infliggere una multa alla parte temeraria e metterle a carico le tasse e spese o parti di esse.
 
-<sup>4</sup> Per queste controversie, il giudice accerta d'ufficio i fatti e apprezza liberamente le prove.[^art_343-2]
+<sup>4</sup> Per queste controversie, il giudice accerta d'ufficio i fatti e apprezza liberamente le prove.[^art_343-3]
 
-[^art_343-1]: Nuovo testo giusta il n. 2 dell'all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità, in vigore dal 1° gen. 1985 (RS 831.40, 831.401 art. 1 cpv. 1).
-[^art_343-2]: Nuovo testo giusta il n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 (RU 1988 1472 1479; FF 1984 II 494).
+[^art_343-1]: Abrogato dal n. 5 dell'all. della LF del 24 mar. 2000 sul foro (RS 272).
+[^art_343-2]: Nuovo testo giusta il n. 2 dell'all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità, in vigore dal 1° gen. 1985 (RS 831.40, 831.401 art. 1 cpv. 1).
+[^art_343-3]: Nuovo testo giusta il n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 (RU 1988 1472 1479; FF 1984 II 494).
 
 #### Capo secondo: Dei contratti individuali speciali di lavoro
 
@@ -5112,7 +5096,7 @@ Mediante il contratto di tirocinio, il maestro di tirocinio si obbliga a formare
 
 ###### II. Effetti
 
-###### 1. Obblighi speciali dell'ap - prendista e del suo rappresentante legale
+###### 1. Obblighi speciali dell'apprendista e del suo rappresentante legale
 
 ###### Art. 345 <a id="art-345"></a>
 
@@ -5421,7 +5405,7 @@ Al contratto di tirocinio, al contratto d'impiego del commesso viaggiatore ed al
 
 ###### II. Effetti
 
-###### 1. Per i datori di lavoro e i la-voratori vincolati
+###### 1. Per i datori di lavoro e i lavoratori vincolati
 
 ###### Art. 357 <a id="art-357"></a>
 
@@ -5499,11 +5483,13 @@ Il diritto imperativo federale e cantonale prevale sul contratto collettivo; non
 
 articolo 321*c* capoverso 1 (lavoro straordinario); articolo 323 capoverso 4 (anticipazioni); articolo 323*b* capoverso 2 (compensazione con crediti); articolo 325 capoverso 2 (cessione e costituzione in pegno di crediti di salario); articolo 326 capoverso 2 (affidamento di lavoro); articolo 329*d* capoversi 2 e 3 (salario relativo alle vacanze); articolo 331 capoversi 1 e 2 (devoluzioni a scopo di previdenza a favore del personale); articolo 331*b* (cessione e costituzione in pegno di crediti in prestazioni di previdenza);
 
-articolo 331*c* ... articolo 334 capoverso 3 (disdetta del rapporto di lavoro di lunga durata); articolo 335 (disdetta del rapporto di lavoro); articolo 336 capoverso 1 (disdetta abusiva); articolo 336*a* (indennità in caso di disdetta abusiva); articolo 336*b* (indennità, procedura); articolo 336*d* (disdetta in tempo inopportuno da parte del lavoratore); articolo 337 capoversi 1 e 2 (risoluzione immediata per cause gravi); articolo 337*b* capoverso 1 (conseguenze della risoluzione giustificata); articolo 337*d* (conseguenze del mancato inizio o dell'abbandono ingiustificato dell'impiego); articolo 339 capoverso 1 (esigibilità dei crediti); articolo 339*a* (obbligo di restituzione); articolo 340*b* capoversi 1 e 2 (effetti della contravvenzione al divieto di concorrenza); articolo 342 capoverso 2 (effetti di diritto civile del diritto pubblico); articolo 343 capoverso 1 (elezione di foro); articolo 346 (disdetta anticipata del rapporto di tirocinio); articolo 349*c* capoverso 3 (impedimento di viaggiare); articolo 350 (caso speciale di disdetta); articolo 350*a* capoverso 2 (obbligo di restituzione).[^art_361-1]
+...[^art_361-1] articolo 334 capoverso 3 (disdetta del rapporto di lavoro di lunga durata); articolo 335 (disdetta del rapporto di lavoro); articolo 336 capoverso 1 (disdetta abusiva); articolo 336*a* (indennità in caso di disdetta abusiva); articolo 336*b* (indennità, procedura); articolo 336*d* (disdetta in tempo inopportuno da parte del lavoratore); articolo 337 capoversi 1 e 2 (risoluzione immediata per cause gravi); articolo 337*b* capoverso 1 (conseguenze della risoluzione giustificata); articolo 337*d* (conseguenze del mancato inizio o dell'abbandono ingiustificato dell'impiego); articolo 339 capoverso 1 (esigibilità dei crediti); articolo 339*a* (obbligo di restituzione); articolo 340*b* capoversi 1 e 2 (effetti della contravvenzione al divieto di concorrenza); articolo 342 capoverso 2 (effetti di diritto civile del diritto pubblico); ...[^art_361-2] articolo 346 (disdetta anticipata del rapporto di tirocinio); articolo 349*c* capoverso 3 (impedimento di viaggiare); articolo 350 (caso speciale di disdetta); articolo 350*a* capoverso 2 (obbligo di restituzione).[^art_361-3]
 
 <sup>2</sup> Sono nulli gli accordi e le clausole di contratti normali e contratti collettivi di lavoro deroganti alle disposizioni surriferite a svantaggio del datore di lavoro o del lavoratore.
 
-[^art_361-1]: Nuovo testo giusta il n. 2 dell'all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità, in vigore dal 1° gen. 1995 (RS 831.42).
+[^art_361-1]: Abrogato dal n. 2 dell'all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità, (RS 831.42).
+[^art_361-2]: Rinvio stralciato giusta il n. 5 dell'all della LF del 24 mar. 2000 sul foro (RS 272).
+[^art_361-3]: Nuovo testo giusta il n. I della LF del 18 mar 1988, in vigore dal 1° gen. 1989 (RU 1988 1472 1479; FF 1984 II 494).
 
 ##### B. Disposizioni inderogabili a svantaggio del lavoratore
 
@@ -5800,7 +5786,7 @@ Il diritto di far tradurre un'opera è riservato esclusivamente all'autore, ove 
 
 <sup>3</sup> Ove l'editore cada in fallimento, l'autore può concedere l'opera ad un altro editore, se non gli venga data garanzia per l'adempimento delle obbligazioni non ancora scadute all'istante della dichiarazione di fallimento.
 
-#### D. Collabora-zione secondo un piano dell'editore
+#### D. Collaborazione secondo un piano dell'editore
 
 ##### Art. 393 <a id="art-393"></a>
 
@@ -6202,7 +6188,7 @@ Se per indicare l'occasione di conchiudere un contratto individuale di lavoro od
 
 <sup>2</sup> Detto diritto si estingue invece integralmente se la controprestazione corrispondente alla prestazione già eseguita dal mandante non è fornita o lo è in misura tanto esigua da non potersi pretendere che il mandante paghi una provvigione.
 
-###### c. Esigibilità della provvi- gione
+###### c. Esigibilità della provvigione
 
 ###### Art. 418*i* <a id="art-418i"></a>
 
@@ -6410,7 +6396,7 @@ Se la gestione fu in seguito ratificata dal padrone, si applicheranno le disposi
 
 <sup>2</sup> Se vi fu colpa da parte sua egli deve inoltre risarcirgli ogni maggior danno derivante dalla violazione del contratto.
 
-<sup>3</sup> Se il commissionario ha comprato a prezzo più basso di quello previsto, o venduto a prezzo più elevato di quello indicatogli dal committente, non può ritenere per sè il guadagno, ma deve porlo a credito del committente.
+<sup>3</sup> Se il commissionario ha comprato a prezzo più basso di quello previsto, o venduto a prezzo più elevato di quello indicatogli dal committente, non può ritenere per sé il guadagno, ma deve porlo a credito del committente.
 
 ###### 4. Anticipazioni e credito a terzi
 
@@ -6651,7 +6637,7 @@ Il vetturale deve, non appena arrivare le merci, darne notizia al destinatario.
 
 <sup>3</sup> Sono riservate le disposizioni speciali sui contratti di trasporto con la posta, con le ferrovie e coi battelli a vapore.
 
-#### D. Cooperazione d'una pubblica impresa di tra-sporto
+#### D. Cooperazione d'una pubblica impresa di trasporto
 
 ##### Art. 456 <a id="art-456"></a>
 
@@ -6661,7 +6647,7 @@ Il vetturale deve, non appena arrivare le merci, darne notizia al destinatario.
 
 <sup>3</sup> Questo Articolo non è applicabile agli impresari dei trasporti a domicilio (camioneurs).
 
-#### E. Responsa-bilità dello spedizioniere
+#### E. Responsabilità dello spedizioniere
 
 ##### Art. 457 <a id="art-457"></a>
 
@@ -6669,7 +6655,7 @@ Lo spedizioniere, che ricorre ad una pubblica impresa di trasporto per eseguire 
 
 ### Titolo diciassettesimo: Della procura e degli altri mandati commerciali
 
-#### A. procura
+#### A. Procura
 
 ##### I. Definizione e conferimento
 
@@ -7023,7 +7009,7 @@ Se più persone, per tutelare i loro diritti, hanno depositato presso un terzo, 
 
 #### B. Oggetto
 
-##### I. Caratteristiche delle singole specie di fideius-sione
+##### I. Caratteristiche delle singole specie di fideiussione
 
 ###### 1. Fideiussione semplice
 
@@ -7115,7 +7101,7 @@ Se più persone, per tutelare i loro diritti, hanno depositato presso un terzo, 
 
 <sup>4</sup> Al fideiussore di un debito sprovvisto d'azione perché derivante da giuoco o da scommessa spettano, anche se conosceva il vizio, le stesse eccezioni come al debitore principale.
 
-###### e. Dovere di diligenza del creditore; suo obbligo di con-segnare i pegni e i titoli
+###### e. Dovere di diligenza del creditore; suo obbligo di consegnare i pegni e i titoli
 
 ###### Art. 503 <a id="art-503"></a>
 
@@ -7129,7 +7115,7 @@ Se più persone, per tutelare i loro diritti, hanno depositato presso un terzo, 
 
 [^art_503-1]: Nuovo testo giusta il n. II art. 1 n. 12 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (in fine al presente Codice, disp. fin. e trans. tit. X).
 
-###### f. Obbligo del creditore di ricevere il paga-mento
+###### f. Obbligo del creditore di ricevere il pagamento
 
 ###### Art. 504 <a id="art-504"></a>
 
@@ -7471,7 +7457,7 @@ Ogni socio è tenuto a far parte agli altri soci dei guadagni, che per loro natu
 
 <sup>3</sup> È necessario il consenso di tutti i soci per conferire una procura generale e per fare atti eccedenti la sfera ordinaria degli affari sociali, a meno che non siavi pericolo nel ritardo.
 
-##### V. Responsa-bilità fra soci
+##### V. Responsabilità fra soci
 
 ###### 1. Divieto di concorrenza
 
@@ -7537,7 +7523,7 @@ Nessun socio può fare per proprio conto affari, che possano frustrare o pregiud
 
 #### C. Rapporti dei soci coi terzi
 
-##### I. Rappresen- tanza
+##### I. Rappresentanza
 
 ###### Art. 543 <a id="art-543"></a>
 
@@ -7786,7 +7772,7 @@ Per la nomina d'un procuratore o d'un rappresentante preposto all'esercizio di t
 
 <sup>3</sup> Il singolo socio non può tuttavia, anche dopo la sua uscita dalla società, essere convenuto personalmente per un debito sociale se non quando sia fallito oppure la società sia stata sciolta o inutilmente escussa. Rimane riservata la responsabilità del socio che abbia prestato fideiussione solidale per un'obbligazione della società.
 
-###### II. Responsabi-lità di nuovi soci
+###### II. Responsabilità di nuovi soci
 
 ###### Art. 569 <a id="art-569"></a>
 
@@ -8046,7 +8032,7 @@ Se siffatta società non esercita un'impresa in forma commerciale, essa esiste c
 
 #### Capo secondo: Rapporti dei soci tra loro
 
-##### A. Libertà contrattuale. Riferimento alle norme sulla società in nome collet- tivo
+##### A. Libertà contrattuale. Riferimento alle norme sulla società in nome collettivo
 
 ###### Art. 598 <a id="art-598"></a>
 
@@ -8100,7 +8086,7 @@ La società è rappresentata dal socio o dai soci illimitatamente responsabili i
 
 Il socio illimitatamente responsabile non può essere convenuto personalmente per un debito della società se non quando questa sia stata sciolta o inutilmente escussa.
 
-##### D. Responsabi-lità dell'accomandante
+##### D. Responsabilità dell'accomandante
 
 ###### I. Affari fatti per la società
 
@@ -8348,7 +8334,7 @@ Non obbligano, se non sono contenute nello statuto, le disposizioni riguardanti:
 
 ##### F. Costituzione
 
-###### I. Atto costi- tutivo
+###### I. Atto costitutivo
 
 ###### 1. Contenuto
 
@@ -8460,7 +8446,7 @@ Un revisore verifica la relazione sulla costituzione e attesta per scritto che �
 
 ##### G. Iscrizione nel registro di commercio
 
-###### I. Notifica- zione
+###### I. Notificazione
 
 ###### Art. 640 <a id="art-640"></a>
 
@@ -8506,7 +8492,9 @@ Vanno iscritte nel registro di commercio le seguenti indicazioni:
 
 <sup>2</sup> La notificazione per l'iscrizione dev'essere fatta dagli amministratori incaricati di rappresentare la società.
 
-<sup>3</sup> L'iscrizione della succursale crea, per le azioni derivanti dagli affari di questa, un foro alla sua sede, oltre al foro della sede principale.
+<sup>3</sup> …[^art_642-1]
+
+[^art_642-1]: Abrogato dal n. 5 dell'all. della LF del 24 mar. 2000 sul foro (RS 272).
 
 ##### H. Acquisto della personalità
 
@@ -8560,7 +8548,7 @@ Vanno iscritte nel registro di commercio le seguenti indicazioni:
 
 ##### K. Aumento del capitale azionario
 
-###### I. Aumento ordinario e aumento auto- rizzato
+###### I. Aumento ordinario e aumento autorizzato
 
 ###### 1. Aumento ordinario
 
@@ -8584,7 +8572,7 @@ Vanno iscritte nel registro di commercio le seguenti indicazioni:
 
 [^art_650-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-###### 2. Aumento au-torizzato
+###### 2. Aumento autorizzato
 
 ###### a. Base statutaria
 
@@ -8783,7 +8771,7 @@ Il consiglio d'amministrazione dà in una relazione scritta ragguagli su:
 
 [^art_653c-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-###### 5. Tutela dei titolari di un diritto di con-versione o d'opzione
+###### 5. Tutela dei titolari di un diritto di conversione o d'opzione
 
 ###### Art. 653*d*[^art_653d-1] <a id="art-653d"></a>
 
@@ -8884,7 +8872,7 @@ Entro tre mesi dalla chiusura dell'esercizio, il consiglio d'amministrazione not
 
 [^art_656a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-###### II. Capitale di partecipazione e capitale azio-nario
+###### II. Capitale di partecipazione e capitale azionario
 
 ###### Art. 656*b*[^art_656b-1] <a id="art-656b"></a>
 
@@ -9016,7 +9004,7 @@ Lo statuto può accordare ai partecipanti il diritto di avere un rappresentante 
 
 #### Capo secondo: Diritti ed obblighi degli azionisti
 
-##### A. Diritto alla quota degli utili e dell'avanzo della liquida- zione
+##### A. Diritto alla quota degli utili e dell'avanzo della liquidazione
 
 ###### I. In genere
 
@@ -9615,7 +9603,7 @@ Sentito l'interessato, la società può cancellare iscrizioni nel libro delle az
 
 <sup>3</sup> Per azioni nominative, non possono emettersi se non certificati provvisori nominativi. Il trasferimento di tali certificati soggiace alle norme sul trasferimento delle azioni nominative.
 
-##### J. Diritti personali inerenti alla qualità di azio- nista
+##### J. Diritti personali inerenti alla qualità di azionista
 
 ###### I. Partecipazione all'assemblea generale
 
@@ -9980,7 +9968,7 @@ Salvo contraria disposizione della legge o dello statuto, l'assemblea generale p
 
 ###### VI. Diritto di contestare le deliberazioni dell'assemblea generale
 
-###### 1. Legittimazio - ne e motivi
+###### 1. Legittimazione e motivi
 
 ###### Art. 706 <a id="art-706"></a>
 
@@ -10776,13 +10764,11 @@ Tutti coloro che si occupano della verifica del conto annuale o di gruppo, della
 
 <sup>2</sup> Se l'azione deriva da un atto punibile, a riguardo del quale la legislazione penale stabilisca una prescrizione più lunga, questa si applica anche all'azione civile.
 
-##### E. Foro
-
-###### Art. 761 <a id="art-761"></a>
-
-L'azione può essere proposta al giudice della sede sociale contro tutte le persone responsabili.
-
 #### Capo settimo: Partecipazione di corporazioni di diritto pubblico
+
+##### Art. 761[^art_761-1] <a id="art-761"></a>
+
+[^art_761-1]: Abrogato dal n. 5 dell'all. della LF del 24 mar. 2000 sul foro (RS 272).
 
 ##### Art. 762 <a id="art-762"></a>
 
@@ -11019,7 +11005,9 @@ Vanno iscritte nel registro di commercio le seguenti indicazioni:
 
 <sup>2</sup> La notificazione per l'iscrizione dev'essere fatta da tutti i gerenti.
 
-<sup>3</sup> L'iscrizione della succursale crea, per le azioni derivanti dagli affari di questa, un foro alla sua sede, oltre il foro della sede principale.
+<sup>3</sup> …[^art_782-1]
+
+[^art_782-1]: Abrogato dal n. 5 dell'all. della LF del 24 mar. 2000 sul foro (RS 272).
 
 ##### H. Acquisto della personalità
 
@@ -11580,7 +11568,9 @@ Non obbligano, se non sono contenute nello statuto, le disposizioni riguardanti:
 
 <sup>2</sup> La notificazione per l'iscrizione dev'essere fatta dagli amministratori incaricati di rappresentare la società.
 
-<sup>3</sup> L'iscrizione della succursale crea, per le azioni derivanti dagli affari di questa, un foro alla sua sede, oltre al foro della sede principale.
+<sup>3</sup> …[^art_837-1]
+
+[^art_837-1]: Abrogato dal n. 5 dell'all. della LF del 24 mar. 2000 sul foro (RS 272).
 
 ###### V. Acquisto della personalità
 
@@ -11945,7 +11935,7 @@ Non sono valide le disposizioni statutarie che limitano la responsabilità ad un
 
 [^art_873-1]: RS 281.1
 
-###### f. Modificazione delle dispo- sizioni sulla responsabilità
+###### f. Modificazione delle disposizioni sulla responsabilità
 
 ###### Art. 874 <a id="art-874"></a>
 
@@ -12017,7 +12007,7 @@ Non sono valide le disposizioni statutarie che limitano la responsabilità ad un
 
 Nelle società cooperative che hanno più di trecento soci o nelle quali la maggioranza dei soci è formata di società cooperative, lo statuto può stabilire che le deliberazioni di competenza dell'assemblea generale siano, in tutto o in parte, prese dai soci mediante voto per corrispondenza.
 
-###### III. Convo- cazione
+###### III. Convocazione
 
 ###### 1. Diritto e obbligo
 
@@ -12471,7 +12461,7 @@ L'ingresso d'una società cooperativa in una federazione non può avere per effe
 
 <sup>3</sup> I Cantoni designano gli uffici incaricati di tenere il registro di commercio ed un'autorità cantonale di vigilanza.
 
-##### II. Responsa- bilità
+##### II. Responsabilità
 
 ###### Art. 928 <a id="art-928"></a>
 
@@ -12671,7 +12661,7 @@ Chiunque è tenuto a fare una notificazione per l'iscrizione nel registro di com
 
 <sup>2</sup> In ogni caso, dev'essere aggiunta alla ditta la qualifica di società a garanzia limitata.
 
-###### 3. Società ano-nime e società cooperative
+###### 3. Società anonime e società cooperative
 
 ###### Art. 950 <a id="art-950"></a>
 
@@ -12703,7 +12693,7 @@ Chiunque è tenuto a fare una notificazione per l'iscrizione nel registro di com
 
 <sup>2</sup> Tuttavia, se il precedente titolare o i suoi eredi vi acconsentano espressamente o tacitamente, l'assuntore potrà far uso della ditta preesistente, purché un'aggiunta indichi il rapporto di successione ed il nuovo titolare.
 
-##### VI. Cambia-mento di nome
+##### VI. Cambiamento di nome
 
 ###### Art. 954 <a id="art-954"></a>
 
@@ -12941,19 +12931,21 @@ Qualora il debitore si sia riservato nel titolo nominativo il diritto di pagare 
 
 ##### C. Ammortamento
 
-###### I. In genere
+###### I. In generale
 
-###### 1. Foro. Giustificazione della domanda
+###### 1. Domanda
 
 ###### Art. 981 <a id="art-981"></a>
 
 <sup>1</sup> L'ammortamento dei titoli al portatore, come azioni, obbligazioni, buoni di godimento, fogli di cedole, scontrini per il rinnovo di tali fogli (talloni), è pronunciato dal giudice ad istanza di chi ha diritto al titolo; non possono essere ammortizzate singole cedole.
 
-<sup>2</sup> È competente il giudice del domicilio del debitore e, trattandosi d'azioni, il giudice del luogo in cui ha sede la società anonima.
+<sup>2</sup> …[^art_981-1]
 
 <sup>3</sup> L'istante deve render verosimili il possesso e la perdita del titolo.
 
 <sup>4</sup> Qualora l'istante abbia smarrito soltanto il foglio di cedole o il tallone di cui era munito il titolo principale, basterà, per giustificare l'istanza, la produzione di questo.
+
+[^art_981-1]: Abrogato dal n. 5 dell'all. della LF del 24 mar. 2000 sul foro (RS 272).
 
 ###### 2. Divieto di pagamento
 
@@ -13841,9 +13833,11 @@ XIII. Dell'ammortamento
 
 ###### Art. 1072 <a id="art-1072"></a>
 
-<sup>1</sup> Chi ha smarrito una cambiale può chiedere al giudice del luogo del pagamento che vieti al trattario di pagarla.
+<sup>1</sup> Chi ha smarrito una cambiale può chiedere al giudice che vieti al trattario di pagarla.[^art_1072-1]
 
 <sup>2</sup> Pronunciando questo divieto, il giudice autorizza il trattario a depositare alla scadenza la somma della cambiale e designa il luogo del deposito.
+
+[^art_1072-1]: Nuovo testo giusta il n. 5 dell'all. della LF del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RS 272).
 
 ###### 2. Portatore conosciuto
 
@@ -13982,7 +13976,7 @@ XV. Del conflitto delle leggi
 
 <sup>3</sup> Parimente gli obblighi assunti all'estero per cambiale o per vaglia cambiario da uno Svizzero sono validi nella Svizzera verso un altro Svizzero purché sia stata osservata la forma prescritta dalla legge svizzera.
 
-###### b. Atti necessari all'esercizio e alla preserva-zione dei diritti cambiari
+###### b. Atti necessari all'esercizio e alla preservazione dei diritti cambiari
 
 ###### Art. 1088 <a id="art-1088"></a>
 
@@ -14444,7 +14438,7 @@ Nei termini previsti dalla presente legge non si computa il giorno da cui cominc
 
 ##### XI. Del conflitto delle leggi
 
-###### 1. Persone su cui l'assegno ban- cario può essere tratto
+###### 1. Persone su cui l'assegno bancario può essere tratto
 
 ###### Art. 1138 <a id="art-1138"></a>
 
@@ -14755,7 +14749,9 @@ I titoli rappresentanti merci, emessi come titoli di credito da un magazziniere 
 
 <sup>3</sup> Se il debitore non ottempera a siffatta istanza, il giudice può autorizzare gli istanti a provvedere alla convocazione.
 
-<sup>4</sup> Competente all'uopo è il giudice del domicilio attuale o dell'ultimo domicilio del debitore nella Svizzera, oppure quello del suo ultimo domicilio d'affari nella Svizzera.
+<sup>4</sup> …[^art_1165-1]
+
+[^art_1165-1]: Abrogato dal n. 5 dell'all. della LF del 24 mar. 2000 sul foro (RS 272).
 
 ###### 2. Moratoria
 
@@ -14829,7 +14825,7 @@ Il Consiglio federale emana norme su la convocazione dell'assemblea degli obblig
 
 <sup>2</sup> Le proposte si considerano accettate, se hanno ottenuto l'assenso di almeno due terzi del capitale in circolazione di tutte le comunioni, quello della maggioranza delle comunioni e quello, in ciascuna di esse, di almeno la maggioranza semplice del capitale rappresentato.
 
-###### c. Determina-zione della maggioranza
+###### c. Determinazione della maggioranza
 
 ###### Art. 1172 <a id="art-1172"></a>
 
@@ -15381,7 +15377,7 @@ Il Consiglio federale può, in modo generale o in singoli casi, emanare norme su
 
 [^art_6-12]: Privo d'oggetto.
 
-### D. Responsabi-lità dei soci delle società cooperative
+### D. Responsabilità dei soci delle società cooperative
 
 #### Art. 7 <a id="art-7-3"></a>
 
@@ -15470,7 +15466,7 @@ Rimangono riservate le norme della legge federale dell'8 novembre 1934[^art_16-1
 
 [^art_16-1]: RS 952.0
 
-#### II. Modifica- zione di alcune norme
+#### II. Modificazione di alcune norme
 
 ##### Art. 17 <a id="art-17-2"></a>
 
@@ -15557,7 +15553,7 @@ Le società che, in applicazione dell'articolo 10 delle disposizioni finali e tr
 
 Qualora una società abbia ripreso nello statuto, riproducendo semplicemente disposizioni del diritto previgente, disposizioni che richiedono, per determinate deliberazioni, una maggioranza qualificata, essa può, entro un anno dall'entrata in vigore della presente legge, decidere, con maggioranza assoluta dei voti rappresentati nell'assemblea generale, di adattare le predette disposizioni al nuovo diritto.
 
-### C. Modifica- zione di leggi federali
+### C. Modificazione di leggi federali
 
 #### Art. 7 <a id="art-7-4"></a>
 
@@ -15589,7 +15585,7 @@ Art. 11 lett. b[^art_7-7]
 
 …
 
-Art. 13 cpv. 2 lett. a[^art_7-8] , secondo trattino
+13 cpv. 2 lett. a[^art_7-8] , secondo trattino
 
 …
 
