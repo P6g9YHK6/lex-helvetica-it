@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Settori
 
@@ -14,3 +14,4 @@
 | [0.6](0.6%20Finanze/) | Finanze | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.6%20Finanze/0.63%20Dogane/">0.63</a> Dogane (1)</details> |
 | [0.7](0.7%20Lavori%20pubblici/) | Lavori pubblici - Energie - Trasporti e comunicazioni | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="0.7%20Lavori%20pubblici/0.74%20Trasporti%20e%20comunicazioni/">0.74</a> Trasporti e comunicazioni (6)</details> |
 | [0.8](0.8%20Sanit%C3%A0/) | Sanità - Lavoro - Sicurezza sociale | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="0.8%20Sanit%C3%A0/0.81%20Sanit%C3%A0/">0.81</a> Sanità (1)<br>📂 <a href="0.8%20Sanit%C3%A0/0.85%20Assistenza/">0.85</a> Assistenza (1)</details> |
+| [0.9](0.9%20Economia/) | Economia - Cooperazione tecnica | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.9%20Economia/0.92%20Foreste/">0.92</a> Foreste. Caccia. Pesca (1)</details> |
