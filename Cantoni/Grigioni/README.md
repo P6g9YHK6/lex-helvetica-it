@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Settori
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | [1](1%20Norme%20fondamentali%2C%20cittadinanza%2C%20organizzazione/) | Norme fondamentali, cittadinanza, organizzazione | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="1%20Norme%20fondamentali%2C%20cittadinanza%2C%20organizzazione/17%20Organizzazione%20del%20Cantone/">17</a> Organizzazione del Cantone (3)</details> |
 | [2](2%20Diritto%20civile%2C%20esecuzione/) | Diritto civile, esecuzione | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="2%20Diritto%20civile%2C%20esecuzione/21%20Diritto%20civile/">21</a> Diritto civile (1)</details> |
-| [3](3%20Rimedi%20giuridici/) | Rimedi giuridici | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="3%20Rimedi%20giuridici/32%20Giustizia%20civile/">32</a> Giustizia civile (1)</details> |
+| [3](3%20Rimedi%20giuridici/) | Rimedi giuridici | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="3%20Rimedi%20giuridici/32%20Giustizia%20civile/">32</a> Giustizia civile (2)</details> |
 | [4](4%20Chiesa%2C%20educazione%2C%20formazione%20professionale%2C%20cultura%E2%80%A6/) | Chiesa, educazione, formazione professionale, cultura, protezione della natura | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="4%20Chiesa%2C%20educazione%2C%20formazione%20professionale%2C%20cultura%E2%80%A6/41%20Chiesa/">41</a> Chiesa (1)<br>📂 <a href="4%20Chiesa%2C%20educazione%2C%20formazione%20professionale%2C%20cultura%E2%80%A6/42%20Educazione/">42</a> Educazione (1)</details> |
 | [5](5%20Igiene%2C%20lavoro%2C%20diritto%20sociale/) | Igiene, lavoro, diritto sociale | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="5%20Igiene%2C%20lavoro%2C%20diritto%20sociale/50%20Sanit%C3%A0/">50</a> Sanità (2)</details> |
 | [7](7%20Finanze%2C%20regalie/) | Finanze, regalie | <details><summary>7 atti, mostra il contenuto</summary>📂 <a href="7%20Finanze%2C%20regalie/72%20Imposte/">72</a> Imposte (5)<br>📂 <a href="7%20Finanze%2C%20regalie/76%20Regalia%20della%20pesca/">76</a> Regalia della pesca (2)</details> |
