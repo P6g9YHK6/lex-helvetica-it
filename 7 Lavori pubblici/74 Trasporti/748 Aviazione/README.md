@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [748.0](748.0%20Legge%20federale%20sulla%20navigazione%20aerea%20%28LNA%29.md) | Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA) | LNA | 1950-06-15 | 2001-08-01 ([RU 2001 1678](https://fedlex.data.admin.ch/eli/oc/2001/257)) |
+| [748.0](748.0%20Legge%20federale%20sulla%20navigazione%20aerea%20%28LNA%29.md) | Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA) | LNA | 1950-06-15 | 2003-01-01 ([RU 2002 3371](https://fedlex.data.admin.ch/eli/oc/2002/510)) |
 | [748.01](748.01%20Ordinanza%20sulla%20navigazione%20aerea%20%28ONA%29.md) | Ordinanza del 14 novembre 1973 sulla navigazione aerea (ONA) | ONA | 1974-01-01 | 2001-04-01 ([RU 2001 1067](https://fedlex.data.admin.ch/eli/oc/2001/161)) |
 | [748.111.1](748.111.1%20Ordinanza%20concernente%20la%20salvaguardia%20della%20sovranit%C3%A0%20sullo%20spazio%20aereo%20%28OSS%29.md) | Ordinanza del 17 ottobre 1984 concernente la salvaguardia della sovranità sullo spazio aereo (OSS) | OSS | 1984-11-01 | 2001-01-01 ([RU 2001 509](https://fedlex.data.admin.ch/eli/oc/2001/102)) |
 | [748.111.11](748.111.11%20Ordinanza%20concernente%20la%20salvaguardia%20della%20sovranit%C3%A0%20sullo%20spazio%20aereo%20in%20caso%20di%20navigazione%E2%80%A6.md) | Ordinanza dell'8 novembre 1989 concernente la salvaguardia della sovranità sullo spazio aereo in caso di navigazione aerea non limitata |  | 1989-12-01 | 2001-01-01 ([RU 2001 511](https://fedlex.data.admin.ch/eli/oc/2001/103)) |
