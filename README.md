@@ -101,7 +101,7 @@ Gli atti pubblicati ma non ancora in vigore attendono come pull request in [lex-
 
 | Atti | Cronologia dal | Atti modificatori |
 |---|---|---|
-| 890+ | 1875 | 890+ |
+| 900+ | 1875 | 890+ |
 
 ## Licenza e responsabilità
 
