@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -18,3 +18,4 @@
 | [720.275](720.275%20Accordo%20di%20reciprocit%C3%A0%20fra%20il%20Cantone%20del%20Vallese%20e%20il%20Cantone%20dei%20Grigioni%20circa%E2%80%A6%20%28del%2021%20agosto%201978%29.md) | Accordo di reciprocità fra il Cantone del Vallese e il Cantone dei Grigioni circa l'esenzione dalle imposte sulle successioni e sulle donazioni (del 21 agosto 1978) |  | 1978-06-14 | 1978-08-21 |
 | [720.280](720.280%20Accordo%20di%20reciprocit%C3%A0%20fra%20il%20Governo%20del%20Cantone%20del%20Giura%20e%20il%20Governo%20del%20Cantone%20dei%20Grigioni%E2%80%A6.md) | Accordo di reciprocità fra il Governo del Cantone del Giura e il Governo del Cantone dei Grigioni circa l'esenzione dalle imposte sulla successione e sulle donazioni di versamenti a scopi pubblici, di utilità pubblica e di beneficenza |  | 1979-01-01 | 1979-01-01 |
 | [720.290](720.290%20Accordo%20di%20reciprocit%C3%A0%20fra%20il%20Cantone%20di%20Uri%20e%20il%20Cantone%20dei%20Grigioni%20circa%20l%27esenzione%20dalle%E2%80%A6.md) | Accordo di reciprocità fra il Cantone di Uri e il Cantone dei Grigioni circa l'esenzione dalle imposte sulle successioni e sulle donazioni |  | 1994-12-19 | 1994-12-19 |
+| [720.300](720.300%20Accordo%20di%20reciprocit%C3%A0%20concernente%20l%27esenzione%20dalle%20imposte%20sulle%20successioni%20e%20sulle%20donazioni.md) | Accordo di reciprocità concernente l'esenzione dalle imposte sulle successioni e sulle donazioni |  | 1998-04-21 | 1998-04-21 |
