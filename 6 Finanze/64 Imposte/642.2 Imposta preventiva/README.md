@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [642.21](642.21%20Legge%20federale%20sull%27imposta%20preventiva%20%28LIP%29.md) | Legge federale del 13 ottobre 1965 sull'imposta preventiva (LIP) | LIP | 1967-01-01 | 2000-01-01 ([RU 2000 324](https://fedlex.data.admin.ch/eli/oc/2000/63)) |
 | [642.212](642.212%20Ordinanza%20concernente%20l%27interesse%20di%20mora%20in%20materia%20d%27imposta%20preventiva.md) | Ordinanza del 29 novembre 1996 concernente l'interesse di mora in materia d'imposta preventiva |  | 1997-01-01 | 1997-01-01 ([RU 1996 3432](https://fedlex.data.admin.ch/eli/oc/1996/3432_3432_3432)) |
