@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 85](https://img.shields.io/badge/Atti-85-A3261F)
+![Atti: 86](https://img.shields.io/badge/Atti-86-A3261F)
 
 ## Settori
 
@@ -86,6 +86,7 @@
 | [0.142.116.497](0.142.116.497%20Accordo%20fra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20di%20Polonia%E2%80%A6%20%281993%29.md) | Accordo dell'11 giugno 1993 fra il Governo della Confederazione Svizzera e il Governo della Repubblica di Polonia relativo allo scambio di tirocinanti |  | 1993-07-29 | 1993-07-29 ([RU 1993 2897](https://fedlex.data.admin.ch/eli/oc/1993/2897_2897_2897)) |
 | [0.142.116.545](0.142.116.545%20Scambio%20di%20note%20con%20il%20Portogallo%20concernente%20la%20soppressione%20reciproca%20del%20visto%20%281975%29.md) | Scambio di note del 1<sup>o</sup> luglio 1975 tra la Svizzera e il Portogallo concernente la soppressione reciproca del visto |  | 1975-08-01 | 1986-02-01 ([RU 1986 449](https://fedlex.data.admin.ch/eli/oc/1986/449_449_449)) |
 | [0.142.116.546](0.142.116.546%20Scambio%20di%20lettere%20con%20il%20Portogallo%20concernente%20il%20trattamento%20amministrativo%20dei%20rispettivi%E2%80%A6%20%281990%29.md) | Scambio di lettere del 12 aprile 1990 tra la Svizzera e il Portogallo concernente il trattamento amministrativo dei rispettivi cittadini dopo una dimora regolare di cinque anni |  | 1990-07-01 | 1990-07-01 ([RU 1990 1297](https://fedlex.data.admin.ch/eli/oc/1990/1297_1297_1297)) |
+| [0.142.116.547](0.142.116.547%20Accordo%20con%20il%20Portogallo%20relativo%20allo%20scambio%20di%20tirocinanti%20%281993%29.md) | Accordo del 7 luglio 1993 fra la Svizzera e il Portogallo relativo allo scambio di tirocinanti |  | 1994-01-01 | 1994-01-01 ([RU 1993 3399](https://fedlex.data.admin.ch/eli/oc/1993/3399_3399_3399)) |
 | [0.142.116.631](0.142.116.631%20Convenzione%20di%20domicilio%20con%20la%20Romania%20%28con%20Protocollo%20di%20firma%29.md) | Convenzione di domicilio del 19 luglio 1933 tra la Svizzera e la Romania (con Protocollo di firma) |  | 1934-08-25 | 1934-08-25 ([RU 50 698](https://fedlex.data.admin.ch/eli/oc/50/618_638_698)) |
 | [0.142.116.657](0.142.116.657%20Accordo%20fra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Federazione%20di%20Russia%E2%80%A6%20%281993%29.md) | Accordo del 2 settembre 1993 fra il Governo della Confederazione Svizzera e il Governo della Federazione di Russia relativo allo scambio di tirocinanti |  | 1993-09-02 | 1993-09-02 ([RU 1993 2900](https://fedlex.data.admin.ch/eli/oc/1993/2900_2900_2900)) |
 | [0.142.116.912](0.142.116.912%20Scambio%20di%20note%20con%20la%20Slovenia%20concernente%20la%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%20%281992%29.md) | Scambio di note del 3/5 agosto 1992 tra la Svizzera e la Slovenia concernente la soppressione reciproca dell'obbligo del visto |  | 1992-09-04 | 1992-09-04 ([RU 1992 2006](https://fedlex.data.admin.ch/eli/oc/1992/2006_2006_2006)) |
