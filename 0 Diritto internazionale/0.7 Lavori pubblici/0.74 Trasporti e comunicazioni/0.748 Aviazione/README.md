@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 101](https://img.shields.io/badge/Atti-101-A3261F)
+![Atti: 102](https://img.shields.io/badge/Atti-102-A3261F)
 
 ## Atti
 
@@ -60,6 +60,7 @@
 | [0.748.127.195.45](0.748.127.195.45%20Accordo%20con%20la%20Repubblica%20di%20Malta%20concernente%20i%20trasporti%20aerei%20regolari%20%281977%29.md) | Accordo del 4 ottobre 1977 tra la Confederazione Svizzera e la Repubblica di Malta concernente i trasporti aerei regolari (con Allegato) |  | 1978-12-28 | 1997-05-08 ([RU 1978 2034](https://fedlex.data.admin.ch/eli/oc/1978/2034_2034_2034)) |
 | [0.748.127.195.492](0.748.127.195.492%20Accordo%20con%20il%20Marocco%20concernente%20i%20trasporti%20aerei%20non%20regolari%20%281962%29.md) | Accordo del 5 luglio 1962 tra la Svizzera e il Marocco concernente i trasporti aerei non regolari |  | 1964-03-19 | 1964-03-19 ([RU 1963 427](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.195.58](0.748.127.195.58%20Accordo%20con%20la%20Repubblica%20Islamica%20di%20Mauritania%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20All.%29.md) | Accordo del 13 marzo 1979 tra la Confederazione Svizzera e la Repubblica Islamica di Mauritania concernente il traffico aereo di linea (con All.) |  | 1980-04-10 | 1980-04-10 ([RU 1980 613](https://fedlex.data.admin.ch/eli/oc/1980/613_613_613)) |
+| [0.748.127.195.72](0.748.127.195.72%20Accordo%20con%20il%20Governo%20della%20Mongolia%20concernente%20il%20traffico%20aereo%20%28con%20all.%29.md) | Accordo del 3 marzo 2000 tra il Consiglio federale svizzero e il Governo della Mongolia concernente il traffico aereo (con all.) |  | 2000-03-03 | 2000-03-03 ([RU 2006 2715](https://fedlex.data.admin.ch/eli/oc/2006/420)) |
 | [0.748.127.195.75](0.748.127.195.75%20Accordo%20con%20il%20Governo%20dell%27Unione%20Birmana%20concernente%20i%20trasporti%20aerei%20%281960%29.md) | Accordo del 31 ottobre 1960 tra il Consiglio federale Svizzero e il Governo dell'Unione Birmana concernente i trasporti aerei (con allegato) |  | 1962-08-20 | 1998-06-05 ([RU 1961 919](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
 | [0.748.127.195.94](0.748.127.195.94%20Accordo%20con%20la%20Repubblica%20federale%20di%20Nigeria%20concernente%20i%20servizi%20aerei%20%28con%20All.%29.md) | Accordo del 12 settembre 1980 tra la Confederazione Svizzera e la Repubblica federale di Nigeria concernente i servizi aerei (con All.) |  | 1981-11-19 | 1981-11-19 ([RU 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
 | [0.748.127.195.98](0.748.127.195.98%20Accordo%20concernente%20i%20servizi%20aerei%20con%20la%20Norvegia%20%281954%29.md) | Accordo del 30 dicembre 1954 concernente i servizi aerei tra la Svizzera e la Norvegia |  | 1957-04-04 | 1997-02-12 ([RU 1957 443](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
