@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [173.1](173.1%20Tribunale%20federale/) | Tribunale federale | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="173.1%20Tribunale%20federale/173.11%20Organizzazione/">173.11</a> Organizzazione (4)</details> |
+| [173.3](173.3%20Tribunale%20amministrativo%20federale/) | Tribunale amministrativo federale | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="173.3%20Tribunale%20amministrativo%20federale/173.31%20Ordinanza%20concernente%20l%27organizzazione%20e%20la%20procedura%20delle%20commissioni%20federali%20di%20ricorso%E2%80%A6.md">173.31</a> Ordinanza del 3 febbraio 1993 concernente l&#x27;organizzazione e la procedura delle commissioni federali di ricorso e di arbitrato</details> |
