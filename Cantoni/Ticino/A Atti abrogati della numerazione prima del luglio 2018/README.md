@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Settori
 
@@ -15,5 +15,5 @@
 | [A4](A4%20Norme%20del%20Diritto%20Civile%20e%20Penale/) | Norme del Diritto Civile e Penale | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="A4%20Norme%20del%20Diritto%20Civile%20e%20Penale/A4.1%20Norme%20del%20Diritto%20Civile/">A4.1</a>  Norme del Diritto Civile (3)</details> |
 | [A5](A5%20ISTRUZIONE%2C%20Cultura%20e%20Tempo%20Libero/) | ISTRUZIONE, Cultura e Tempo Libero | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="A5%20ISTRUZIONE%2C%20Cultura%20e%20Tempo%20Libero/A5.2%20Orientamento%20Scolastico%20e%20Formazione%20Professionale/">A5.2</a> Orientamento Scolastico e Formazione Professionale (3)</details> |
 | [A6](A6%20SANIT%C3%80%2C%20Polizia%20SANITARIA%2C%20Assistenza%20SANITARIA%2C%20Intervento%E2%80%A6/) | SANITÀ, Polizia SANITARIA, Assistenza SANITARIA, Intervento Sociale | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="A6%20SANIT%C3%80%2C%20Polizia%20SANITARIA%2C%20Assistenza%20SANITARIA%2C%20Intervento%E2%80%A6/A6.1%20Sanit%C3%A0/">A6.1</a> Sanità (1)</details> |
-| [A8](A8%20Economia%20Rurale%20e%20FORESTALE%2C%20Caccia%20e%20Pesca/) | Economia Rurale e FORESTALE, Caccia e Pesca | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="A8%20Economia%20Rurale%20e%20FORESTALE%2C%20Caccia%20e%20Pesca/A8.3%20Produzione%20Animale/">A8.3</a> Produzione Animale (2)</details> |
+| [A8](A8%20Economia%20Rurale%20e%20FORESTALE%2C%20Caccia%20e%20Pesca/) | Economia Rurale e FORESTALE, Caccia e Pesca | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="A8%20Economia%20Rurale%20e%20FORESTALE%2C%20Caccia%20e%20Pesca/A8.1%20Agricoltura/">A8.1</a> Agricoltura (1)<br>📂 <a href="A8%20Economia%20Rurale%20e%20FORESTALE%2C%20Caccia%20e%20Pesca/A8.3%20Produzione%20Animale/">A8.3</a> Produzione Animale (2)</details> |
 | [A9](A9%20Ambiente/) | Ambiente | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="A9%20Ambiente/A9.1%20Igiene%20del%20Suolo%20e%20del%20Sottosuolo/">A9.1</a> Igiene del Suolo e del Sottosuolo (1)<br>📂 <a href="A9%20Ambiente/A9.3%20Protezione%20della%20NATURA%2C%20Delle%20Bellezze%20Naturali%20e%20dei%20Beni%E2%80%A6/">A9.3</a> Protezione della NATURA, Delle Bellezze Naturali e dei Beni Culturali (1)</details> |
