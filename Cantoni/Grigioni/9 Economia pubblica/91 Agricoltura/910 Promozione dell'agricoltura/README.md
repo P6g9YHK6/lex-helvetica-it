@@ -2,11 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [910.000](910.000%20Legge%20sulla%20conservazione%20e%20il%20promovimento%20dell%27agricoltura%20%28Legge%20sull%27agricoltura%29.md) | Legge sulla conservazione e il promovimento dell'agricoltura | Legge sull'agricoltura | 2000-11-26 | 2000-11-26 |
+| [910.400](910.400%20Disposizioni%20esecutive%20per%20la%20Cooperativa%20grigionese%20di%20credito%20agrario%20%28DEdCCA%29.md) | Disposizioni esecutive per la Cooperativa grigionese di credito agrario | DEdCCA | 2001-05-31 | 2001-05-31 ([GR 2001-016](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/157/pdf_file)) |
 | [910.810](910.810%20Diritto%20preferenziale%20per%20alpi%20e%20diritto%20di%20godimento%20per%20gli%20interessati%20di%20fuori%20Cantone.md) | Diritto preferenziale per alpi e diritto di godimento per gli interessati di fuori Cantone |  | 1996-09-03 | 1996-09-03 |
