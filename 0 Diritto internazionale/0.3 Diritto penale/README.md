@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [0.35](0.35%20Assistenza%20giudiziaria/) | Assistenza giudiziaria. Estradizione | <details><summary>18 atti, mostra il contenuto</summary>📂 <a href="0.35%20Assistenza%20giudiziaria/0.351%20Assistenza%20giudiziaria/">0.351</a> Assistenza giudiziaria (1)<br>📂 <a href="0.35%20Assistenza%20giudiziaria/0.353%20Estradizione/">0.353</a> Estradizione (17)</details> |
+| [0.35](0.35%20Assistenza%20giudiziaria/) | Assistenza giudiziaria. Estradizione | <details><summary>19 atti, mostra il contenuto</summary>📂 <a href="0.35%20Assistenza%20giudiziaria/0.351%20Assistenza%20giudiziaria/">0.351</a> Assistenza giudiziaria (1)<br>📂 <a href="0.35%20Assistenza%20giudiziaria/0.353%20Estradizione/">0.353</a> Estradizione (18)</details> |
