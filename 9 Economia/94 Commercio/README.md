@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Settori
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [941](941%20Moneta/) | Moneta. Pesi e misure. Metalli preziosi. Esplosivi | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="941%20Moneta/941.1%20Moneta/">941.1</a> Moneta (1)<br>📂 <a href="941%20Moneta/941.3%20Metalli%20preziosi/">941.3</a> Metalli preziosi (1)</details> |
 | [944](944%20Protezione%20dei%20consumatori/) | Protezione dei consumatori | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="944%20Protezione%20dei%20consumatori/944.0%20Legge%20federale%20sull%27informazione%20dei%20consumatori%20%28LIC%29.md">944.0</a> Legge federale del 5 ottobre 1990 sull&#x27;informazione dei consumatori (LIC)<br>📄 <a href="944%20Protezione%20dei%20consumatori/944.3%20Legge%20federale%20concernente%20i%20viaggi%20%C2%ABtutto%20compreso%C2%BB.md">944.3</a> Legge federale del 18 giugno 1993 concernente i viaggi «tutto compreso»</details> |
+| [946](946%20Commercio%20con%20l%27estero/) | Commercio con l'estero | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="946%20Commercio%20con%20l%27estero/946.1%20Promovimento/">946.1</a> Promovimento (1)</details> |
