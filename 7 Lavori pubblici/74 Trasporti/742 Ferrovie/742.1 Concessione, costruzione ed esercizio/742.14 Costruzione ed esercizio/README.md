@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [742.142.1](742.142.1%20Ordinanza%20sui%20progetti%20di%20costruzioni%20ferroviarie.md) | Ordinanza del 23 dicembre 1932 sui progetti di costruzioni ferroviarie |  | 1933-01-01 | 1999-01-01 ([RU 1999 689](https://fedlex.data.admin.ch/eli/oc/1999/101)) |
 | [742.143.6](742.143.6%20Ordinanza%20concernente%20il%20controllo%20delle%20caldaie%20per%20locomotive%20a%20vapore%20delle%20imprese%20ferroviarie%E2%80%A6.md) | Ordinanza del 7 agosto 1974 concernente il controllo delle caldaie per locomotive a vapore delle imprese ferroviarie in concessione |  | 1974-09-15 | 1974-09-15 ([RU 1974 1381](https://fedlex.data.admin.ch/eli/oc/1974/1381_1381_1381)) |
 | [742.149](742.149%20Ordinanza%20sul%20promovimento%20del%20traffico%20combinato%E2%80%A6%20%28Ordinanza%20sul%20traffico%20combinato%2C%20OTC%29.md) | Ordinanza del 29 giugno 1988 sul promovimento del traffico combinato e del trasporto di autoveicoli accompagnati (Ordinanza sul traffico combinato, OTC) | OTC | 1988-07-15 | 1999-01-01 ([RU 1999 694](https://fedlex.data.admin.ch/eli/oc/1999/102)) |
+| [742.149.4](742.149.4%20Ordinanza%20del%20DATEC%20concernente%20il%20calcolo%20della%20riduzione%20dei%20prezzi%20dei%20tracciati%20nel%20trasporto%E2%80%A6.md) | Ordinanza del DATEC del 16 febbraio 2000 concernente il calcolo della riduzione dei prezzi dei tracciati nel trasporto combinato |  | 2000-01-01 | 2000-01-01 ([RU 2000 1043](https://fedlex.data.admin.ch/eli/oc/2000/164)) |
