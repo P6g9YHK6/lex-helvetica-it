@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 86](https://img.shields.io/badge/Atti-86-A3261F)
+![Atti: 87](https://img.shields.io/badge/Atti-87-A3261F)
 
 ## Settori
 
@@ -76,6 +76,7 @@
 | [0.142.114.941](0.142.114.941%20Trattato%20di%20amicizia%20e%20di%20commercio%20con%20la%20Repubblica%20di%20Liberia%20%281963%29.md) | Trattato di amicizia e di commercio del 23 luglio 1963 tra la Confederazione Svizzera e la Repubblica di Liberia |  | 1964-09-22 | 1964-09-22 ([RU 1965 383](https://fedlex.data.admin.ch/eli/oc/1965/381_389_383)) |
 | [0.142.115.141](0.142.115.141%20Trattato%20di%20domicilio%20con%20il%20Principato%20di%20Liechtenstein%20%281874%29.md) | Trattato di domicilio del 6 luglio 1874 tra la Svizzera e il Principato di Liechtenstein |  | 1875-01-29 | 1875-01-29 ([RU 1 453](https://fedlex.data.admin.ch/eli/oc/1/452_414_453)) |
 | [0.142.115.187](0.142.115.187%20Accordo%20con%20il%20Lussemburgo%20sullo%20scambio%20di%20stagisti%20%281948%29.md) | Accordo del 20 ottobre 1948 tra la Svizzera e il Lussemburgo sullo scambio di stagisti |  | 1948-10-20 | 1948-10-20 ([RU 1985 1245](https://fedlex.data.admin.ch/eli/oc/1985/1245_1245_1245)) |
+| [0.142.115.632](0.142.115.632%20Scambio%20di%20note-20%20gennaio%201994%20con%20il%20Messico%20sulla%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%281994%29.md) | Scambio di note del 16 dicembre 1993/20 gennaio 1994 fra la Svizzera e il Messico sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico, ufficiale o di servizio |  | 1994-02-01 | 1994-02-01 ([RU 2001 2436](https://fedlex.data.admin.ch/eli/oc/2001/352)) |
 | [0.142.115.987](0.142.115.987%20Accordo%20con%20la%20Norvegia%20sullo%20scambio%20di%20stagisti%20%281986%29.md) | Accordo del 14 agosto 1986 tra la Svizzera e la Norvegia sullo scambio di stagisti |  | 1986-08-14 | 1986-08-14 ([RU 1986 2242](https://fedlex.data.admin.ch/eli/oc/1986/2242_2242_2242)) |
 | [0.142.116.147](0.142.116.147%20Accordo%20con%20la%20Nuova%20Zelanda%20sullo%20scambio%20di%20stagisti%20%281984%29.md) | Accordo del 28 giugno 1984 tra la Svizzera e la Nuova Zelanda sullo scambio di stagisti |  | 1984-05-01 | 1984-05-01 ([RU 1985 1642](https://fedlex.data.admin.ch/eli/oc/1985/1642_1642_1642)) |
 | [0.142.116.363](0.142.116.363%20Dichiarazione%20con%20il%20Regno%20dei%20Paesi%20Bassi%20concernente%20l%27avviso%20reciproco%20dell%27ammissione%E2%80%A6%20%281909%29.md) | Dichiarazione del 25 marzo/17 aprile 1909 fra la Confederazione Svizzera e il Regno dei Paesi Bassi concernente l'avviso reciproco dell'ammissione degli alienati d'uno dei due Stati negli asili dell'altro Stato e della loro uscita da questi istituti |  | 1909-04-17 | 1909-04-17 ([RU 25 414](https://fedlex.data.admin.ch/eli/oc/25/414_475_414)) |
