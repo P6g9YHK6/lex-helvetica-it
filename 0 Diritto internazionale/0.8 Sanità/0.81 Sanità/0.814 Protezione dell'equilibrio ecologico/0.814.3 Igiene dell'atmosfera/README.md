@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.814.32](0.814.32%20Convenzione%20sull%27inquinamento%20atmosferico%20attraverso%20le%20frontiere%20a%20lunga%20distanza%20%281979%29.md) | Convenzione del 13 novembre 1979 sull'inquinamento atmosferico attraverso le frontiere a lunga distanza |  | 1983-08-04 | 2003-07-28 ([RU 2003 2450](https://fedlex.data.admin.ch/eli/oc/2003/356)) |
+| [0.814.321](0.814.321%20Protocollo%20alla%20Convenzione%20del%201979%20sull%27inquinamento%20atmosferico%20attraverso%20le%20frontiere%E2%80%A6%20%281985%29.md) | Protocollo dell'8 luglio 1985 alla Convenzione del 1979 sull'inquinamento atmosferico attraverso le frontiere a lunga distanza relativo alla riduzione di almeno il 30 per cento delle emissioni di zolfo e dei loro flussi attraverso le frontiere |  | 1987-12-20 | 2004-11-02 ([RU 2005 1677](https://fedlex.data.admin.ch/eli/oc/2005/270)) |
 | [0.814.322](0.814.322%20Protocollo%20alla%20Convenzione%20del%201979%20sull%27inquinamento%20atmosferico%20attraverso%20le%20frontiere%E2%80%A6%20%28con%20All.%29.md) | Protocollo del 28 settembre 1984 alla Convenzione del 1979 sull'inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo al finanziamento a lungo termine del Programma concertato di sorveglianza continua e valutazione del trasporto a lunga distanza di inquinanti atmosferici in Europa (EMEP) (con All.) |  | 1988-01-28 | 2003-10-24 ([RU 2004 119](https://fedlex.data.admin.ch/eli/oc/2004/10)) |
 | [0.814.323](0.814.323%20Protocollo%20alla%20Convenzione%20del%201979%20sull%27inquinamento%20atmosferico%E2%80%A6%20%28con%20All.%20e%20Dichiarazione%29.md) | Protocollo del 31 ottobre 1988 alla Convenzione del 1979 sull'inquinamento atmosferico attraverso la frontiera a lunga distanza, relativo alla riduzione delle emissioni di ossidi d'azoto o dei loro flussi attraverso le frontiere (con All. e Dichiarazione) |  | 1991-02-14 | 2004-08-04 ([RU 2004 4355](https://fedlex.data.admin.ch/eli/oc/2004/658)) |
 | [0.814.324](0.814.324%20Protocollo%20alla%20Convenzione%20del%201979%20sull%27inquinamento%20atmosferico%20transfrontaliero%20a%20lunga%E2%80%A6%20%281994%29.md) | Protocollo del 14 giugno 1994 alla Convenzione del 1979 sull'inquinamento atmosferico transfrontaliero a lunga distanza, relativo all'ulteriore riduzione delle emissioni di zolfo (con allegati) |  | 1998-08-05 | 1998-08-05 ([RU 2003 3332](https://fedlex.data.admin.ch/eli/oc/2003/465)) |
