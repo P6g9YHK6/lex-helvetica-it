@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 75](https://img.shields.io/badge/Atti-75-A3261F)
+![Atti: 76](https://img.shields.io/badge/Atti-76-A3261F)
 
 ## Atti
 
@@ -82,4 +82,5 @@
 | [0.946.298.181](0.946.298.181%20Trattato%20di%20commercio%20con%20la%20Repubblica%20federativa%20popolare%20di%20Jugoslavia%20%281948%29.md) | Trattato di commercio del 27 settembre 1948 tra la Confederazione Svizzera e la Repubblica federativa popolare di Jugoslavia |  | 1948-10-01 | 1948-10-01 ([RU 1948 960](https://fedlex.data.admin.ch/eli/oc/1948/998_986_960)) |
 | [0.946.298.181.1](0.946.298.181.1%20Scambio%20di%20note%20con%20la%20Jugoslavia%20concernente%20l%27abolizione%20del%20sistema%20disciplinato%E2%80%A6%20%281968%29.md) | Scambio di note del 16 dicembre 1968 tra la Svizzera e la Jugoslavia concernente l'abolizione del sistema disciplinato dei pagamenti |  | 1968-12-16 | 1968-12-16 ([RU 1969 187](https://fedlex.data.admin.ch/eli/oc/1969/175_187_187)) |
 | [0.946.298.182](0.946.298.182%20Scambio%20di%20note%20con%20la%20Jugoslavia%20concernente%20l%27importazione%20di%20vini%20dolci%20jugoslavi%20%281965%29.md) | Scambio di note del 17 settembre/13 novembre 1965 tra la Svizzera e la Jugoslavia concernente l'importazione di vini dolci jugoslavi |  | 1966-07-01 | 1966-07-01 ([RU 1966 679](https://fedlex.data.admin.ch/eli/oc/1966/659_683_679)) |
+| [0.946.298.183](0.946.298.183%20Protocollo%20istitutivo%20di%20una%20Commissione%20Mista%20per%20la%20cooperazione%20economica%2C%20commerciale%E2%80%A6%20%281977%29.md) | Protocollo del 5 aprile 1977 istitutivo di una Commissione Mista per la cooperazione economica, commerciale, industriale e scientifico-tecnica fra la Confederazione Svizzera e la Repubblica Socialista Federativa di Jugoslavia |  | 1977-09-27 | 1977-09-27 ([RU 1977 1922](https://fedlex.data.admin.ch/eli/oc/1977/1922_1922_1922)) |
 | [0.946.298.211](0.946.298.211%20Accordo%20commerciale%20con%20la%20Repubblica%20dello%20Za%C3%AFre%20%281972%29.md) | Accordo commerciale del 10 marzo 1972 tra la Confederazione Svizzera e la Repubblica dello Zaïre |  | 1973-05-10 | 1973-05-10 ([RU 1973 979](https://fedlex.data.admin.ch/eli/oc/1973/979_979_979)) |
