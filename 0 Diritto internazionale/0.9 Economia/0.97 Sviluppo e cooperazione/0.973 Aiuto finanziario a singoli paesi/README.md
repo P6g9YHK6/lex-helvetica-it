@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.973.216.71](0.973.216.71%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20popolare%E2%80%A6%20%281974%29.md) | Accordo del 4 dicembre 1974 tra il Governo della Confederazione Svizzera e il Governo della Repubblica popolare del Bangladesh sul riconoscimento di debiti |  | 1975-10-10 | 1975-10-10 ([RU 1976 202](https://fedlex.data.admin.ch/eli/oc/1976/202_202_202)) |
+| [0.973.216.72](0.973.216.72%20Accordo%20tra%20il%20governo%20della%20Confederazione%20Svizzera%20e%20il%20governo%20della%20Repubblica%20popolare%E2%80%A6%20%281974%29.md) | Accordo del 4 dicembre 1974 tra il governo della Confederazione Svizzera e il governo della Repubblica popolare del Bangladesh sul consolidamento di debiti |  | 1975-10-10 | 1975-10-10 ([RU 1976 206](https://fedlex.data.admin.ch/eli/oc/1976/206_206_206)) |
 | [0.973.224.51](0.973.224.51%20Scambio%20di%20lettere%20con%20il%20Cile%20concernente%20uno%20stanziamento%20di%20crediti%2C%20da%20parte%20di%20un%20consorzio%E2%80%A6%20%281961%29.md) | Scambio di lettere del 24 novembre 1961 tra la Svizzera e il Cile concernente uno stanziamento di crediti, da parte di un consorzio di banche svizzere, inteso al riassestamento dell'economia cilena |  | 1961-11-24 | 1961-11-24 ([RU 1962 79](https://fedlex.data.admin.ch/eli/oc/1962/75_77_79)) |
 | [0.973.224.52](0.973.224.52%20Accordo%20di%20consolidamento%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%281972%29.md) | Accordo di consolidamento del 28 luglio 1972 tra il Governo della Confederazione Svizzera e il Governo della Repubblica del Cile |  | 1972-09-11 | 1972-09-11 ([RU 1972 2473](https://fedlex.data.admin.ch/eli/oc/1972/2639_2693_2473)) |
 | [0.973.224.53](0.973.224.53%20Accordo%20di%20consolidamento%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%281975%29.md) | Accordo di consolidamento del 7 gennaio 1975 tra il Governo della Confederazione Svizzera e il Governo della Repubblica del Cile |  | 1975-01-30 | 1975-01-30 ([RU 1975 315](https://fedlex.data.admin.ch/eli/oc/1975/315_315_315)) |
