@@ -2,12 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
+![Atti: 35](https://img.shields.io/badge/Atti-35-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [0.72](0.72%20Lavori%20pubblici/) | Lavori pubblici | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="0.72%20Lavori%20pubblici/0.721%20Polizia%20delle%20acque%20ed%20economia%20idrica/">0.721</a> Polizia delle acque ed economia idrica (5)</details> |
-| [0.74](0.74%20Trasporti%20e%20comunicazioni/) | Trasporti e comunicazioni | <details><summary>25 atti, mostra il contenuto</summary>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.740%20Ordinamento%20generale%20e%20trasporto%20combinato/">0.740</a> Ordinamento generale e trasporto combinato (1)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.741%20Circolazione%20stradale/">0.741</a> Circolazione stradale (3)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.742%20Ferrovie/">0.742</a> Ferrovie (18)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.747%20Navigazione/">0.747</a> Navigazione (3)</details> |
+| [0.74](0.74%20Trasporti%20e%20comunicazioni/) | Trasporti e comunicazioni | <details><summary>26 atti, mostra il contenuto</summary>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.740%20Ordinamento%20generale%20e%20trasporto%20combinato/">0.740</a> Ordinamento generale e trasporto combinato (1)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.741%20Circolazione%20stradale/">0.741</a> Circolazione stradale (4)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.742%20Ferrovie/">0.742</a> Ferrovie (18)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.747%20Navigazione/">0.747</a> Navigazione (3)</details> |
 | [0.78](0.78%20Poste%20e%20telecomunicazioni/) | Poste e telecomunicazioni | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="0.78%20Poste%20e%20telecomunicazioni/0.783%20Poste/">0.783</a> Poste (2)<br>📂 <a href="0.78%20Poste%20e%20telecomunicazioni/0.784%20Telecomunicazioni/">0.784</a> Telecomunicazioni (2)</details> |
