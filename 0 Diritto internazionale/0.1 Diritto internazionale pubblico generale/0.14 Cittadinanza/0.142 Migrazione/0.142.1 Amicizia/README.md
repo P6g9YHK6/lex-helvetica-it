@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Settori
 
@@ -15,6 +15,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.142.111.141](0.142.111.141%20Convenzione%20con%20l%27Afghanistan%20%28con%20Protocollo%20finale%29.md) | Convenzione del 17 febbraio 1928 fra la Svizzera e l'Afghanistan (con Protocollo finale) |  | 1928-04-20 | 1928-04-20 ([RU 44 232](https://fedlex.data.admin.ch/eli/oc/44/232_236_232)) |
 | [0.142.111.361](0.142.111.361%20Trattato%20di%20domicilio%20con%20l%27Impero%20Germanico%20%281909%29.md) | Trattato di domicilio del 13 novembre 1909 tra la Confederazione Svizzera e l'Impero Germanico |  | 1911-10-01 | 1911-10-01 ([RU 27 703](https://fedlex.data.admin.ch/eli/oc/27/681_677_703)) |
 | [0.142.111.361.1](0.142.111.361.1%20Dichiarazione%20relativa%20alla%20riaccettazione%20delle%20persone%20sprovviste%20di%20carte%20di%20legittimazione%20%281916%29.md) | Dichiarazione del 15 ottobre 1916 relativa alla riaccettazione delle persone sprovviste di carte di legittimazione |  | 1916-11-01 | 1916-11-01 ([RU 32 468](https://fedlex.data.admin.ch/eli/oc/32/462_466_468)) |
 | [0.142.111.363](0.142.111.363%20Trattato%20con%20l%27Impero%20Germanico%20che%20regola%20alcuni%20rapporti%20giuridici%20dei%20cittadini%20di%20ciascuna%E2%80%A6%20%281910%29.md) | Trattato del 31 ottobre 1910 fra la Confederazione Svizzera e l'Impero Germanico che regola alcuni rapporti giuridici dei cittadini di ciascuna delle parti contraenti nel territorio dell'altra parte |  | 1911-10-01 | 1911-10-01 ([RU 27 713](https://fedlex.data.admin.ch/eli/oc/27/692_688_713)) |
