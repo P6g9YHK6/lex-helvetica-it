@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -27,6 +27,7 @@
 | [0.211.221.131](0.211.221.131%20Convenzione%20europea%20sullo%20statuto%20giuridico%20dei%20figli%20nati%20fuori%20matrimonio%20%281975%29.md) | Convenzione europea del 15 ottobre 1975 sullo statuto giuridico dei figli nati fuori matrimonio |  | 1978-08-11 | 2003-06-20 ([RU 2003 2504](https://fedlex.data.admin.ch/eli/oc/2003/379)) |
 | [0.211.221.311](0.211.221.311%20Convenzione%20sulla%20protezione%20dei%20minori%20e%20sulla%20cooperazione%20in%20materia%20di%20adozione%E2%80%A6%20%28Elenco%29.md) | Convenzione del 29 maggio 1993 sulla protezione dei minori e sulla cooperazione in materia di adozione internazionale (Elenco) |  | 2003-01-01 | 2003-12-08 ([RU 2004 2583](https://fedlex.data.admin.ch/eli/oc/2004/310)) |
 | [0.211.221.431](0.211.221.431%20Convenzione%20sulla%20legge%20applicabile%20alle%20obbligazioni%20alimentari%20verso%20i%20figli%20%281956%29.md) | Convenzione del 24 ottobre 1956 sulla legge applicabile alle obbligazioni alimentari verso i figli |  | 1965-01-17 | 2001-10-01 ([RU 1964 1317](https://fedlex.data.admin.ch/eli/oc/1964/1277_1285_1317)) |
+| [0.211.221.432](0.211.221.432%20Convenzione%20concernente%20il%20riconoscimento%20e%20l%27esecuzione%20delle%20decisioni%20in%20materia%E2%80%A6%20%281958%29.md) | Convenzione del 15 aprile 1958 concernente il riconoscimento e l'esecuzione delle decisioni in materia d'obbligazioni alimentari verso i figli |  | 1965-01-17 | 2004-11-02 ([RU 2005 1003](https://fedlex.data.admin.ch/eli/oc/2005/117)) |
 | [0.211.222.1](0.211.222.1%20Convenzione%20relativa%20all%27accertamento%20della%20filiazione%20materna%20dei%20figli%20nati%20fuori%20matrimonio%20%281962%29.md) | Convenzione del 12 settembre 1962 relativa all'accertamento della filiazione materna dei figli nati fuori matrimonio |  | 1964-04-23 | 1964-04-23 ([RU 1988 755](https://fedlex.data.admin.ch/eli/oc/1988/755_755_755)) |
 | [0.211.230.01](0.211.230.01%20Convenzione%20europea%20sul%20riconoscimento%20e%20l%27esecuzione%20delle%20decisioni%20in%20materia%20di%20affidamento%E2%80%A6%20%281980%29.md) | Convenzione europea del 20 maggio 1980 sul riconoscimento e l'esecuzione delle decisioni in materia di affidamento di minori e sul ristabilimento dell'affidamento |  | 1984-01-01 | 1994-08-01 ([RU 1994 1793](https://fedlex.data.admin.ch/eli/oc/1994/1793_1793_1793)) |
 | [0.211.230.02](0.211.230.02%20Convenzione%20sugli%20aspetti%20civili%20del%20rapimento%20internazionale%20dei%20minori%20%28con%20all.%20e%20lista%29.md) | Convenzione del 25 ottobre 1980 sugli aspetti civili del rapimento internazionale dei minori (con all. e lista) |  | 1984-01-01 | 2004-04-28 ([RU 2004 3881](https://fedlex.data.admin.ch/eli/oc/2004/539)) |
