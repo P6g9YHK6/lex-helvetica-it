@@ -1,0 +1,11 @@
+# 📂 RS 231: Diritto d'autore
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [231.5](231.5%20Decreto%20del%20Consiglio%20federale%20che%20regola%20le%20condizioni%20di%20reciprocit%C3%A0%20con%20gli%20Stati%20Uniti%20d%27America%E2%80%A6.md) | Decreto del Consiglio federale del 26 settembre 1924 che regola le condizioni di reciprocità tra la Svizzera e gli Stati Uniti d'America relative alla protezione delle opere letterarie ed artistiche |  | 1924-11-22 | 1924-11-22 ([RU 40 506](https://fedlex.data.admin.ch/eli/oc/40/500_492_506)) |
