@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.193.411.36](0.193.411.36%20Trattato%20d%27arbitrato%20e%20di%20conciliazione%20con%20lo%20Stato%20germanico%20%28con%20Protocollo%20finale%29.md) | Trattato del 3 dicembre 1921 d'arbitrato e di conciliazione tra la Confederazione Svizzera e lo Stato germanico (con Protocollo finale) |  | 1922-05-26 | 1922-05-26 ([RU 38 347](https://fedlex.data.admin.ch/eli/oc/38/344_350_347)) |
+| [0.193.414.54](0.193.414.54%20Trattato%20di%20conciliazione%20e%20regolamento%20giudiziario%20con%20l%27Italia%20%281924%29.md) | Trattato di conciliazione e regolamento giudiziario del 20 settembre 1924 tra la Svizzera e l'Italia |  | 1925-01-29 | 1925-01-29 ([RU 41 181](https://fedlex.data.admin.ch/eli/oc/41/179_183_181)) |
