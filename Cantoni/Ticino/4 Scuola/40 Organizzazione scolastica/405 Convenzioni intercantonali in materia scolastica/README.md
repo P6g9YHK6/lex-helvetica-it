@@ -1,0 +1,11 @@
+# 📂 TI 405: Convenzioni intercantonali in materia scolastica
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [405.200](405.200%20Convenzione%20sulla%20frequenza%20delle%20scuole%20medie%20superiori%20e%20delle%20scuole%20professionali%20secondarie%E2%80%A6.md) | Convenzione sulla frequenza delle scuole medie superiori e delle scuole professionali secondarie e superiori del Ticino da parte di allievi provenienti dal Moesano |  | 2002-09-01 | 2002-09-01 |
