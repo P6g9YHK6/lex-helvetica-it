@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -16,6 +16,7 @@
 | [0.451.451](0.451.451%20Protocollo%20che%20modifica%20la%20Convenzione%20sulle%20zone%20umide%20d%27importanza%20internazionale%20segnatamente%E2%80%A6%20%281982%29.md) | Protocollo del 3 dicembre 1982 che modifica la Convenzione sulle zone umide d'importanza internazionale segnatamente come habitat degli uccelli acquatici e palustri |  | 1986-10-01 | 2004-03-19 ([RU 2004 3247](https://fedlex.data.admin.ch/eli/oc/2004/419)) |
 | [0.451.46](0.451.46%20Convenzione%20sulla%20conservazione%20delle%20specie%20migratrici%20della%20fauna%20selvatica%20%28con.%20All.%29.md) | Convenzione del 23 giugno 1979 sulla conservazione delle specie migratrici della fauna selvatica (con. All.) |  | 1995-07-01 | 2004-02-10 ([RU 2004 1039](https://fedlex.data.admin.ch/eli/oc/2004/113)) |
 | [0.451.47](0.451.47%20Accordo%20sulla%20conservazione%20degli%20uccelli%20acquatici%20migratori%20dell%27Africa-Eurasia%20%281996%29.md) | Accordo del 15 agosto 1996 sulla conservazione degli uccelli acquatici migratori dell'Africa-Eurasia (con allegati) |  | 1999-11-01 | 1999-11-01 ([RU 2004 3249](https://fedlex.data.admin.ch/eli/oc/2004/420)) |
+| [0.452](0.452%20Convenzione%20europea%20sulla%20protezione%20degli%20animali%20nel%20trasporto%20internazionale%20%281968%29.md) | Convenzione europea del 13 dicembre 1968 sulla protezione degli animali nel trasporto internazionale |  | 1971-02-20 | 2004-08-09 ([RU 1970 1205](https://fedlex.data.admin.ch/eli/oc/1970/1209_1205_1205)) |
 | [0.453](0.453%20Convenzione%20sul%20commercio%20internazionale%20delle%20specie%20di%20fauna%20e%20di%20flora%20selvatiche%E2%80%A6%20%28con%20All.%201-4%29.md) | Convenzione del 3 marzo 1973 sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione (con All. 1-4) |  | 1975-07-01 | 2000-07-19 ([RU 2001 1978](https://fedlex.data.admin.ch/eli/oc/2001/302)) |
 | [0.454](0.454%20Convenzione%20europea%20sulla%20protezione%20degli%20animali%20negli%20allevamenti%20%281976%29.md) | Convenzione europea del 10 marzo 1976 sulla protezione degli animali negli allevamenti |  | 1981-03-25 | 2004-08-06 ([RU 2004 4997](https://fedlex.data.admin.ch/eli/oc/2004/758)) |
 | [0.455](0.455%20Convenzione%20per%20la%20conservazione%20della%20vita%20selvatica%20e%20dei%20suoi%20biotopi%20in%20Europa%20%28con%20All.%29.md) | Convenzione del 19 settembre 1979 per la conservazione della vita selvatica e dei suoi biotopi in Europa (con All.) |  | 1982-06-01 | 2004-08-06 ([RU 2004 4999](https://fedlex.data.admin.ch/eli/oc/2004/759)) |
