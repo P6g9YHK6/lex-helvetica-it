@@ -2,12 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [951](951%20Avvocatura/) | Avvocatura | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="951%20Avvocatura/951.400%20Decreto%20legislativo%20concernente%20il%20finanziamento%20della%20formazione%20permanente%20dei%20giuristi.md">951.400</a> Decreto legislativo concernente il finanziamento della formazione permanente dei giuristi</details> |
-| [952](952%20Notariato/) | Notariato | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="952%20Notariato/952.110%20Regolamento%20sul%20notariato%20%28RN%29.md">952.110</a> Regolamento sul notariato<br>📄 <a href="952%20Notariato/952.215%20Statuto%20dell%E2%80%99Ordine%20dei%20notai%20del%20Cantone%20Ticino.md">952.215</a> Statuto dell’Ordine dei notai del Cantone Ticino</details> |
+| [952](952%20Notariato/) | Notariato | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="952%20Notariato/952.110%20Regolamento%20sul%20notariato%20%28RN%29.md">952.110</a> Regolamento sul notariato<br>📄 <a href="952%20Notariato/952.215%20Statuto%20dell%E2%80%99Ordine%20dei%20notai%20del%20Cantone%20Ticino.md">952.215</a> Statuto dell’Ordine dei notai del Cantone Ticino<br>📄 <a href="952%20Notariato/952.300%20Legge%20sulla%20tariffa%20notarile.md">952.300</a> Legge sulla tariffa notarile</details> |
 | [953](953%20Fiduciari/) | Fiduciari | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="953%20Fiduciari/953.100%20Legge%20sull%E2%80%99esercizio%20delle%20professioni%20di%20fiduciario%20%28LFid%29.md">953.100</a> Legge sull’esercizio delle professioni di fiduciario</details> |
