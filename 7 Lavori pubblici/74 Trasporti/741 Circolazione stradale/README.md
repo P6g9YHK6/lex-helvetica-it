@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
+| [741.0](741.0%20Ordinamento%20generale/) | Ordinamento generale | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="741.0%20Ordinamento%20generale/741.031%20Ordinanza%20concernente%20le%20multe%20disciplinari%20%28OMD%29.md">741.031</a> Ordinanza del 4 marzo 1996 concernente le multe disciplinari (OMD)</details> |
 | [741.1](741.1%20Norme%20di%20circolazione/) | Norme di circolazione | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="741.1%20Norme%20di%20circolazione/741.11%20Ordinanza%20sulle%20norme%20della%20circolazione%20stradale%20%28ONC%29.md">741.11</a> Ordinanza del 13 novembre 1962 sulle norme della circolazione stradale (ONC)</details> |
 | [741.2](741.2%20Segnaletica/) | Segnaletica | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="741.2%20Segnaletica/741.21%20Ordinanza%20sulla%20segnaletica%20stradale%20%28OSStr%29.md">741.21</a> Ordinanza del 5 settembre 1979 sulla segnaletica stradale (OSStr)<br>📄 <a href="741.2%20Segnaletica/741.272%20Ordinanza%20concernente%20le%20strade%20di%20grande%20transito.md">741.272</a> Ordinanza del 18 dicembre 1991 concernente le strade di grande transito</details> |
 | [741.3](741.3%20Responsabilit%C3%A0%20civile%20e%20assicurazione/) | Responsabilità civile e assicurazione | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="741.3%20Responsabilit%C3%A0%20civile%20e%20assicurazione/741.31%20Ordinanza%20sull%27assicurazione%20dei%20veicoli%20%28OAV%29.md">741.31</a> Ordinanza del 20 novembre 1959 sull&#x27;assicurazione dei veicoli (OAV)</details> |
