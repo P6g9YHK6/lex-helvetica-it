@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [817.02](817.02%20Ordinanza%20sulle%20derrate%20alimentari%20%28ODerr%29%20%281995%29.md) | Ordinanza del 1<sup>o</sup> marzo 1995 sulle derrate alimentari (ODerr) | Oderr | 1995-07-01 | 2002-05-01 ([RU 2002 573](https://fedlex.data.admin.ch/eli/oc/2002/131)) |
 | [817.021.23](817.021.23%20Ordinanza%20del%20DFI%20sulle%20sostanze%20estranee%20e%20sui%20componenti%20presenti%20negli%20alimenti%20%28Ordinanza%20sulle%E2%80%A6%20%281995%29.md) | Ordinanza del DFI del 26 giugno 1995 sulle sostanze estranee e sui componenti presenti negli alimenti (Ordinanza sulle sostanze estranee e sui componenti, OSoE) | OSoE | 1995-07-01 | 2000-03-01 ([RU 2000 352](https://fedlex.data.admin.ch/eli/oc/2000/70)) |
 | [817.021.24](817.021.24%20Ordinanza%20concernente%20l%27impiego%20di%20medicinali%20per%20animali%20destinati%20alla%20produzione%20di%20derrate%E2%80%A6.md) | Ordinanza del 22 dicembre 2000 concernente l'impiego di medicinali per animali destinati alla produzione di derrate alimentari |  | 2001-01-15 | 2001-01-15 ([RU 2001 17](https://fedlex.data.admin.ch/eli/oc/2001/4)) |
+| [817.021.55](817.021.55%20Ordinanza%20del%20DFI%20sul%20valore%20nutritivo%20%28OVn%29.md) | Ordinanza del DFI del 26 giugno 1995 sul valore nutritivo (OVn) | OVn | 1995-07-01 | 2002-05-01 ([RU 2002 777](https://fedlex.data.admin.ch/eli/oc/2002/144)) |
 | [817.022.361](817.022.361%20Ordinanza%20del%20DFI%20concernente%20le%20procedure%20e%20i%20trattamenti%20enologici%20ammessi.md) | Ordinanza del DFI del 27 marzo 2002 concernente le procedure e i trattamenti enologici ammessi |  | 2002-05-01 | 2002-05-01 ([RU 2002 665](https://fedlex.data.admin.ch/eli/oc/2002/132)) |
 | [817.04](817.04%20Ordinanza%20sugli%20oggetti%20d%27uso%20%28OUso%29.md) | Ordinanza del 1° marzo 1995 sugli oggetti d'uso (OUso) | OUso | 1995-07-01 | 2002-05-01 ([RU 2002 669](https://fedlex.data.admin.ch/eli/oc/2002/133)) |
 | [817.042.1](817.042.1%20Ordinanza%20del%20DFI%20sui%20cosmetici%20%28OCos%29.md) | Ordinanza del DFI del 26 giugno 1995 sui cosmetici (OCos) | OCos | 1995-07-01 | 2000-03-01 ([RU 2000 572](https://fedlex.data.admin.ch/eli/oc/2000/100)) |
