@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
 
 ## Atti
 
@@ -30,6 +30,7 @@
 | [0.132.349.37](0.132.349.37%20Convenzione%20con%20la%20Francia%20concernente%20la%20determinazione%20del%20confine%20tra%20il%20Cantone%20di%20Basilea%E2%80%A6%20%281959%29.md) | Convenzione del 3 dicembre 1959 tra la Svizzera e la Francia concernente la determinazione del confine tra il Cantone di Basilea Città e il Dipartimento dell'Alto Reno |  | 1960-12-01 | 1960-12-01 ([RU 1960 1547](https://fedlex.data.admin.ch/eli/oc/1960/1490_1546_1547)) |
 | [0.132.454.1](0.132.454.1%20Scambio%20di%20note%20e%205%20agosto%201937%20concernente%20la%20determinazione%20del%20confine%20italo-svizzero%E2%80%A6%20%281936%29.md) | Scambio di note del 10 dicembre 1936 e 5 agosto 1937 concernente la determinazione del confine italo-svizzero tra il Piz Lad e il Run Do o Cima Garibaldi |  | 1942-09-23 | 1942-09-23 ([RU 1969 1323](https://fedlex.data.admin.ch/eli/oc/1969/1308_1320_1323)) |
 | [0.132.454.2](0.132.454.2%20Convenzione%20con%20il%20Regno%20d%27Italia%20per%20la%20determinazione%20del%20confine%20italo-svizzero%20nel%20tratto%E2%80%A6%20%281941%29.md) | Convenzione del 24 luglio 1941 tra la Confederazione Svizzera e il Regno d'Italia per la determinazione del confine italo-svizzero nel tratto compreso fra Cima Garibaldi o Run Do ed il M. Dolent |  | 1942-09-23 | 1942-09-23 ([RU 58 1041](https://fedlex.data.admin.ch/eli/oc/58/995_997_1041)) |
+| [0.132.454.20](0.132.454.20%20Convenzione%20con%20la%20Repubblica%20Italiana%20concernente%20una%20rettifica%20del%20confine%20nel%20settore%E2%80%A6%20%281990%29.md) | Convenzione del 5 febbraio 1990 tra la Confederazione Svizzera e la Repubblica Italiana concernente una rettifica del confine nel settore della diga di Livigno |  | 1992-02-10 | 1992-02-10 ([RU 1992 961](https://fedlex.data.admin.ch/eli/oc/1992/961_961_961)) |
 | [0.132.454.21](0.132.454.21%20Convenzione%20con%20la%20Repubblica%20Italiana%20concernente%20una%20modifica%20di%20confine%20nella%E2%80%A6%20%28con%20Protocollo%20add.%29.md) | Convenzione del 25 novembre 1952 tra la Confederazione Svizzera e la Repubblica Italiana concernente una modifica di confine nella Valle di Lei (con Protocollo add.) |  | 1955-04-23 | 1963-06-26 ([RU 1955 630](https://fedlex.data.admin.ch/eli/oc/1955/606_624_630)) |
 | [0.132.454.22](0.132.454.22%20Convenzione%20con%20la%20Repubblica%20Italiana%20concernente%20la%20rettifica%E2%80%A6%20%28con%20Descrizione%20del%20tracciato%29.md) | Convenzione del 5 aprile 1951 tra la Confederazione Svizzera e la Repubblica Italiana concernente la rettifica di confine lungo la Roggia Molinara, fra i comuni di Chiasso e Como (con Descrizione del tracciato) |  | 1953-04-18 | 1953-04-18 ([RU 1953 413](https://fedlex.data.admin.ch/eli/oc/1953/401_401_413)) |
 | [0.132.454.221](0.132.454.221%20Convenzione%20con%20la%20Repubblica%20Italiana%20concernente%20una%20rettifica%E2%80%A6%20%28con%20Descrizione%20del%20tracciato%29.md) | Convenzione del 23 giugno 1972 tra la Confederazione Svizzera e la Repubblica Italiana concernente una rettifica del confine lungo il torrente Breggia (con Descrizione del tracciato) |  | 1976-10-05 | 1976-10-05 ([RU 1976 2017](https://fedlex.data.admin.ch/eli/oc/1976/2017_2017_2017)) |
