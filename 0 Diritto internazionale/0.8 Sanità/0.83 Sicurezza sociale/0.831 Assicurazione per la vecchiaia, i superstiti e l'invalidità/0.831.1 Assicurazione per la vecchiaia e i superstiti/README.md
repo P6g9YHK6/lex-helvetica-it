@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 85](https://img.shields.io/badge/Atti-85-A3261F)
+![Atti: 86](https://img.shields.io/badge/Atti-86-A3261F)
 
 ## Atti
 
@@ -66,6 +66,7 @@
 | [0.831.109.454.23](0.831.109.454.23%20Accordo%20amministrativo%20concernente%20le%20modalit%C3%A0%20di%20applicazione%20della%20convenzione%20relativa%20alla%E2%80%A6%20%281963%29.md) | Accordo amministrativo del 18 dicembre 1963 concernente le modalità di applicazione della convenzione relativa alla sicurezza sociale tra la Confederazione Svizzera e la Repubblica Italiana |  | 1964-09-01 | 1982-02-01 ([RU 1982 547](https://fedlex.data.admin.ch/eli/oc/1982/547_547_547)) |
 | [0.831.109.454.24](0.831.109.454.24%20Secondo%20Accordo%20aggiuntivo%20alla%20Convenzione%20con%20la%20Repubblica%20Italiana%20relativa%20alla%20sicurezza%E2%80%A6%20%281980%29.md) | Secondo Accordo aggiuntivo del 2 aprile 1980 alla Convenzione tra la Confederazione Svizzera e la Repubblica Italiana relativa alla sicurezza sociale del 14 dicembre 1962 |  | 1982-02-01 | 1982-02-01 ([RU 1982 97](https://fedlex.data.admin.ch/eli/oc/1982/97_97_97)) |
 | [0.831.109.454.241](0.831.109.454.241%20Accordo%20amministrativo%20concernente%20l%27applicazione%20del%20Secondo%20Accordo%20Aggiuntivo%20di%20sicurezza%E2%80%A6%20%281982%29.md) | Accordo amministrativo del 30 gennaio 1982 concernente l'applicazione del Secondo Accordo Aggiuntivo di sicurezza sociale del 2 aprile 1980 e la revisione dell'Accordo amministrativo del 18 dicembre 1963 |  | 1982-02-01 | 1982-02-01 ([RU 1982 547](https://fedlex.data.admin.ch/eli/oc/1982/547_547_547)) |
+| [0.831.109.514.1](0.831.109.514.1%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Principato%20del%20Liechtenstein%20%28con%20Protocollo%20finale%29.md) | Convenzione dell'8 marzo 1989 di sicurezza sociale tra la Confederazione Svizzera e il Principato del Liechtenstein (con Protocollo finale) |  | 1990-05-01 | 2002-08-14 ([RU 1990 637](https://fedlex.data.admin.ch/eli/oc/1990/637_637_637)) |
 | [0.831.109.514.12](0.831.109.514.12%20Accordo%20amministrativo%20concernente%20le%20modalit%C3%A0%20di%20applicazione%20della%20Convenzione%20di%20sicurezza%E2%80%A6%20%281990%29.md) | Accordo amministrativo del 16 marzo 1990 concernente le modalità di applicazione della Convenzione di sicurezza sociale tra la Confederazione Svizzera e il Principato del Liechtenstein |  | 1990-05-01 | 1990-05-01 ([RU 1990 656](https://fedlex.data.admin.ch/eli/oc/1990/656_656_656)) |
 | [0.831.109.518.1](0.831.109.518.1%20Convenzione%20con%20il%20Granducato%20del%20Lussemburgo%20su%20le%20assicurazioni%20sociali%20%28con%20Protocollo%20finale%29.md) | Convenzione del 14 novembre 1955 tra la Confederazione Svizzera e il Granducato del Lussemburgo su le assicurazioni sociali (con Protocollo finale) |  | 1957-04-01 | 1957-04-01 ([RU 1957 291](https://fedlex.data.admin.ch/eli/oc/1957/281_281_291)) |
 | [0.831.109.518.12](0.831.109.518.12%20Accordo%20Amministrativo%20concernente%20l%27applicazione%20della%20Convenzione%20con%20il%20Granducato%E2%80%A6%20%281957%29.md) | Accordo Amministrativo del 27 febbraio 1957 concernente l'applicazione della Convenzione tra la Confederazione Svizzera e il Granducato del Lussemburgo su le assicurazioni sociali |  | 1957-02-27 | 1957-02-27 ([RU 1957 306](https://fedlex.data.admin.ch/eli/oc/1957/295_294_306)) |
