@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 62](https://img.shields.io/badge/Atti-62-A3261F)
+![Atti: 63](https://img.shields.io/badge/Atti-63-A3261F)
 
 ## Atti
 
@@ -69,4 +69,5 @@
 | [0.946.297.726](0.946.297.726%20Convenzione%20commerciale%20con%20la%20Lettonia%20%28con%20Protocollo%20finale%29.md) | Convenzione commerciale del 4 dicembre 1924 tra la Svizzera e la Lettonia (con Protocollo finale) |  | 1925-05-02 | 1925-05-02 ([RU 41 293](https://fedlex.data.admin.ch/eli/oc/41/311_315_293)) |
 | [0.946.297.761](0.946.297.761%20Accordo%20commerciale%20con%20la%20Repubblica%20Orientale%20dell%27Uruguay%20%28con%20Protocollo%20add.%29.md) | Accordo commerciale del 4 marzo 1938 tra la Confederazione Svizzera e la Repubblica Orientale dell'Uruguay (con Protocollo add.) |  | 1941-10-21 | 1941-10-21 ([RU 57 1199](https://fedlex.data.admin.ch/eli/oc/57/1135_1171_1199)) |
 | [0.946.298.181](0.946.298.181%20Trattato%20di%20commercio%20con%20la%20Repubblica%20federativa%20popolare%20di%20Jugoslavia%20%281948%29.md) | Trattato di commercio del 27 settembre 1948 tra la Confederazione Svizzera e la Repubblica federativa popolare di Jugoslavia |  | 1948-10-01 | 1948-10-01 ([RU 1948 960](https://fedlex.data.admin.ch/eli/oc/1948/998_986_960)) |
+| [0.946.298.181.1](0.946.298.181.1%20Scambio%20di%20note%20con%20la%20Jugoslavia%20concernente%20l%27abolizione%20del%20sistema%20disciplinato%E2%80%A6%20%281968%29.md) | Scambio di note del 16 dicembre 1968 tra la Svizzera e la Jugoslavia concernente l'abolizione del sistema disciplinato dei pagamenti |  | 1968-12-16 | 1968-12-16 ([RU 1969 187](https://fedlex.data.admin.ch/eli/oc/1969/175_187_187)) |
 | [0.946.298.182](0.946.298.182%20Scambio%20di%20note%20con%20la%20Jugoslavia%20concernente%20l%27importazione%20di%20vini%20dolci%20jugoslavi%20%281965%29.md) | Scambio di note del 17 settembre/13 novembre 1965 tra la Svizzera e la Jugoslavia concernente l'importazione di vini dolci jugoslavi |  | 1966-07-01 | 1966-07-01 ([RU 1966 679](https://fedlex.data.admin.ch/eli/oc/1966/659_683_679)) |
