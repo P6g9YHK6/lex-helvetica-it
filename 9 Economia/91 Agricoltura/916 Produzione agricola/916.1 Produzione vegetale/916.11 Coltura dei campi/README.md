@@ -15,5 +15,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [916.113.11](916.113.11%20Ordinanza%20concernente%20la%20valorizzazione%2C%20l%27importazione%20e%20l%27esportazione%E2%80%A6%20%28Ordinanza%20sulle%20patate%29.md) | Ordinanza del 7 dicembre 1998 concernente la valorizzazione, l'importazione e l'esportazione di patate (Ordinanza sulle patate) |  | 1999-01-01 | 2003-07-01 ([RU 2002 4062](https://fedlex.data.admin.ch/eli/oc/2002/651)) |
+| [916.113.11](916.113.11%20Ordinanza%20concernente%20la%20valorizzazione%2C%20l%27importazione%20e%20l%27esportazione%E2%80%A6%20%28Ordinanza%20sulle%20patate%29.md) | Ordinanza del 7 dicembre 1998 concernente la valorizzazione, l'importazione e l'esportazione di patate (Ordinanza sulle patate) |  | 1999-01-01 | 2004-01-01 ([RU 2003 5419](https://fedlex.data.admin.ch/eli/oc/2003/787)) |
 | [916.114.11](916.114.11%20Ordinanza%20concernente%20la%20coltivazione%20e%20la%20trasformazione%20di%20barbabietole%E2%80%A6%20%28Ordinanza%20sullo%20zucchero%29.md) | Ordinanza del 7 dicembre 1998 concernente la coltivazione e la trasformazione di barbabietole da zucchero (Ordinanza sullo zucchero) |  | 1999-01-01 | 2003-10-01 ([RU 2002 3951](https://fedlex.data.admin.ch/eli/oc/2002/623)) |
