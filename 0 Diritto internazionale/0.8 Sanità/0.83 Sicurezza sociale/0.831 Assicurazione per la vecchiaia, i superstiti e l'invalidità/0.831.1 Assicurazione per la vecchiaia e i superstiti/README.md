@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 37](https://img.shields.io/badge/Atti-37-A3261F)
+![Atti: 38](https://img.shields.io/badge/Atti-38-A3261F)
 
 ## Atti
 
@@ -36,6 +36,7 @@
 | [0.831.109.518.2](0.831.109.518.2%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Granducato%20del%20Lussemburgo%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 3 giugno 1967 fra la Confederazione Svizzera e il Granducato del Lussemburgo (con Protocollo finale) |  | 1969-05-01 | 1977-12-01 ([RU 1969 416](https://fedlex.data.admin.ch/eli/oc/1969/410_418_416)) |
 | [0.831.109.518.21](0.831.109.518.21%20Accordo%20amministrativo%20sull%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20conclusa%20con%E2%80%A6%20%28con%20All.%29.md) | Accordo amministrativo del 17 febbraio 1970 sull'applicazione della Convenzione di sicurezza sociale conclusa tra la Confederazione Svizzera e il Granducato del Lussemburgo il 3 giugno 1967 (con All.) |  | 1969-05-01 | 1969-05-01 ([RU 1979 651](https://fedlex.data.admin.ch/eli/oc/1979/651_651_651)) |
 | [0.831.109.598.1](0.831.109.598.1%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Regno%20di%20Norvegia%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 21 febbraio 1979 tra la Confederazione Svizzera e il Regno di Norvegia (con Protocollo finale) |  | 1980-11-01 | 1980-11-01 ([RU 1980 1840](https://fedlex.data.admin.ch/eli/oc/1980/1840_1840_1840)) |
+| [0.831.109.598.12](0.831.109.598.12%20Accordo%20amministrativo%20concernente%20l%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20con%E2%80%A6%20%28con%20All.%29.md) | Accordo amministrativo del 22 settembre 1980 concernente l'applicazione della Convenzione di sicurezza sociale del 21 febbraio 1979 tra la Confederazione Svizzera e il Regno di Norvegia (con All.) |  | 1980-11-01 | 1985-08-01 ([RU 1985 2227](https://fedlex.data.admin.ch/eli/oc/1985/2227_2227_2227)) |
 | [0.831.109.636.1](0.831.109.636.1%20Convenzione%20con%20il%20Regno%20dei%20Paesi%20Bassi%20concernente%20le%20assicurazioni%20sociali%20%28con%20Protocollo%20add.%29.md) | Convenzione del 28 marzo 1958 tra la Confederazione Svizzera e il Regno dei Paesi Bassi concernente le assicurazioni sociali (con Protocollo add.) |  | 1958-12-01 | 1971-07-01 ([RU 1958 1063](https://fedlex.data.admin.ch/eli/oc/1958/1017_1059_1063)) |
 | [0.831.109.636.11](0.831.109.636.11%20Accordo%20completivo%20della%20Convenzione%20con%20il%20Regno%20dei%20Paesi%20Bassi%20concernente%20le%20assicurazioni%E2%80%A6%20%281960%29.md) | Accordo completivo del 14 ottobre 1960 della Convenzione tra la Confederazione Svizzera e il Regno dei Paesi Bassi concernente le assicurazioni sociali |  | 1959-10-01 | 1959-10-01 ([RU 1960 1288](https://fedlex.data.admin.ch/eli/oc/1960/1237_1294_1288)) |
 | [0.831.109.636.12](0.831.109.636.12%20Accordo%20amministrativo%20su%20l%27applicazione%20della%20convenzione%20con%20il%20Regno%20dei%20Paesi%20Bassi%E2%80%A6%20%281958%29.md) | Accordo amministrativo del 28 marzo/3 giugno 1958 su l'applicazione della convenzione tra la Confederazione Svizzera e il Regno dei Paesi Bassi concernente le assicurazioni sociali |  | 1958-12-01 | 1958-12-01 ([RU 1958 1078](https://fedlex.data.admin.ch/eli/oc/1958/1031_1074_1078)) |
