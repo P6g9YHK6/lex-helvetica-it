@@ -1,0 +1,11 @@
+# 📂 RS 812.2: Medicamenti e dispositivi medici
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [812.211](812.211%20Ordinanza%20sull%27emanazione%20della%20farmacopea%20%28OEFarm%29.md) | Ordinanza del 20 agosto 1997 sull'emanazione della farmacopea (OEFarm) | OEFarm | 1997-10-01 | 2000-01-01 ([RU 1999 3598](https://fedlex.data.admin.ch/eli/oc/1999/516)) |
