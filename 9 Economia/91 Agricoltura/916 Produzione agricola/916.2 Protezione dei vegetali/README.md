@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [916.20](916.20%20Ordinanza%20sulla%20protezione%20dei%20vegetali%20%28OPV%29%20%282001%29.md) | Ordinanza del 28 febbraio 2001 sulla protezione dei vegetali (OPV) | OPV | 2001-07-01 | 2001-07-01 ([RU 2001 1191](https://fedlex.data.admin.ch/eli/oc/2001/174)) |
 | [916.225](916.225%20Ordinanza%20del%20DFE%20concernente%20i%20contributi%20federali%20alle%20indennit%C3%A0%20corrisposte%20in%20seguito%E2%80%A6.md) | Ordinanza del DFE concernente i contributi federali alle indennità corrisposte in seguito all'applicazione di provvedimenti fitosanitari ufficiali nell'interno del Paese |  | 2001-02-01 | 2001-02-01 ([RU 2001 454](https://fedlex.data.admin.ch/eli/oc/2001/90)) |
