@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [946.202.1](946.202.1%20Ordinanza%20sull%27esportazione%2C%20l%27importazione%20e%20il%20transito%20dei%20beni%20utilizzabili%20a%20fini%20civili%E2%80%A6.md) | Ordinanza del 25 giugno 1997 sull'esportazione, l'importazione e il transito dei beni utilizzabili a fini civili e militari e dei beni militari speciali (Ordinanza sul controllo dei beni a duplice impiego, OBDI) | OBDI | 1997-10-01 | 2000-01-01 ([RU 1999 3148](https://fedlex.data.admin.ch/eli/oc/1999/483)) |
+| [946.202.1](946.202.1%20Ordinanza%20sull%27esportazione%2C%20l%27importazione%20e%20il%20transito%20dei%20beni%20utilizzabili%20a%20fini%20civili%E2%80%A6.md) | Ordinanza del 25 giugno 1997 sull'esportazione, l'importazione e il transito dei beni utilizzabili a fini civili e militari e dei beni militari speciali (Ordinanza sul controllo dei beni a duplice impiego, OBDI) | OBDI | 1997-10-01 | 2001-02-01 ([RU 2001 316](https://fedlex.data.admin.ch/eli/oc/2001/68)) |
+| [946.202.21](946.202.21%20Ordinanza%20sul%20controllo%20dei%20composti%20chimici%20utilizzabili%20a%20scopi%20civili%20e%20militari%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 3 settembre 1997 sul controllo dei composti chimici utilizzabili a scopi civili e militari (Ordinanza sul  controllo dei composti chimici, OCCC) | OCCC | 1997-10-01 | 2001-02-01 ([RU 2001 316](https://fedlex.data.admin.ch/eli/oc/2001/68)) |
 | [946.203](946.203%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20dei%20Taliban%20%28Afghanistan%29.md) | Ordinanza che istituisce provvedimenti nei confronti dei Taliban (Afghanistan) | Afghanistan | 2000-10-03 | 2000-10-03 ([RU 2000 2642](https://fedlex.data.admin.ch/eli/oc/2000/429)) |
 | [946.207](946.207%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20federale%20di%20Jugoslavia.md) | Ordinanza che istituisce provvedimenti nei confronti della Repubblica federale di Jugoslavia |  | 1999-07-16 | 2000-11-28 ([RU 2001 110](https://fedlex.data.admin.ch/eli/oc/2001/19)) |
 | [946.208](946.208%20Ordinanza%20su%20provvedimenti%20nei%20confronti%20della%20Libia.md) | Ordinanza del 12 gennaio 1994 su provvedimenti nei confronti della Libia |  | 1994-01-13 | 1999-04-08 ([RU 1999 1544](https://fedlex.data.admin.ch/eli/oc/1999/233)) |
