@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 38](https://img.shields.io/badge/Atti-38-A3261F)
+![Atti: 39](https://img.shields.io/badge/Atti-39-A3261F)
 
 ## Atti
 
@@ -22,6 +22,7 @@
 | [0.831.109.367.1](0.831.109.367.1%20Convenzione%20sulla%20sicurezza%20sociale%20con%20il%20Regno%20Unito%20di%20Gran%20Bretagna%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Convenzione sulla sicurezza sociale del 21 febbraio 1968 fra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e d'Irlanda del Nord (con Protocollo finale) |  | 1969-04-01 | 1969-04-01 ([RU 1969 259](https://fedlex.data.admin.ch/eli/oc/1969/252_259_259)) |
 | [0.831.109.372.1](0.831.109.372.1%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Regno%20di%20Grecia%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 1<sup>o</sup> giugno 1973 tra la Confederazione Svizzera ed il Regno di Grecia (con Protocollo finale) |  | 1974-12-01 | 1974-12-01 ([RU 1974 1681](https://fedlex.data.admin.ch/eli/oc/1974/1680_1681_1681)) |
 | [0.831.109.372.11](0.831.109.372.11%20Accordo%20amministrativo%20sull%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%E2%80%A6%20%28con%20appendici%29.md) | Accordo amministrativo del 24 ottobre 1980 sull'applicazione della Convenzione di sicurezza sociale conclusa tra la Svizzera e la Grecia il 1<sup>o</sup> giugno 1973 (con appendici) |  | 1974-12-01 | 1974-12-01 ([RU 1981 184](https://fedlex.data.admin.ch/eli/oc/1981/184_184_184)) |
+| [0.831.109.449.1](0.831.109.449.1%20Convenzione%20di%20sicurezza%20sociale%20con%20lo%20Stato%20d%27Israele%20%28con%20Scambio%20di%20lettere%29.md) | Convenzione di sicurezza sociale del 23 marzo 1984 tra la Confederazione Svizzera e lo Stato d'Israele (con Scambio di lettere) |  | 1985-10-01 | 1985-10-01 ([RU 1985 1350](https://fedlex.data.admin.ch/eli/oc/1985/1350_1350_1350)) |
 | [0.831.109.454.1](0.831.109.454.1%20Convenzione%20con%20l%27Italia%20relativa%20alle%20assicurazioni%20sociali%20%28con%20Protocollo%20finale%29.md) | Convenzione del 17 ottobre 1951 tra la Svizzera e l'Italia relativa alle assicurazioni sociali (con Protocollo finale) |  | 1953-12-28 | 1964-09-01 ([RU 1954 133](https://fedlex.data.admin.ch/eli/oc/1954/241_249_133)) |
 | [0.831.109.454.2](0.831.109.454.2%20Convenzione%20con%20la%20Repubblica%20italiana%20relativa%20alla%20sicurezza%20sociale%20%28con%20Protocollo%20finale%29.md) | Convenzione del 14 dicembre 1962 tra la Confederazione Svizzera e la Repubblica italiana relativa alla sicurezza sociale (con Protocollo finale) |  | 1964-09-01 | 1982-02-01 ([RU 1964 737](https://fedlex.data.admin.ch/eli/oc/1964/725_729_737)) |
 | [0.831.109.454.21](0.831.109.454.21%20Accordo%20aggiuntivo%20alla%20Convenzione%20con%20la%20Repubblica%20Italiana%20relativa%20alla%E2%80%A6%20%28con%20protocollo%20finale%29.md) | Accordo aggiuntivo del 4 luglio 1969 alla Convenzione tra la Confederazione Svizzera e la Repubblica Italiana relativa alla sicurezza sociale del 14 dicembre 1962 (con protocollo finale) |  | 1973-07-01 | 1982-02-01 ([RU 1973 1183](https://fedlex.data.admin.ch/eli/oc/1973/1183_1183_1183)) |
