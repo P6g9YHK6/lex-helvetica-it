@@ -2,11 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [211.1](211.1%20Diritto%20delle%20persone/) | Diritto delle persone | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="211.1%20Diritto%20delle%20persone/211.112%20Stato%20civile/">211.112</a> Stato civile (2)</details> |
+| [211.2](211.2%20Diritto%20di%20famiglia/) | Diritto di famiglia | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="211.2%20Diritto%20di%20famiglia/211.221.3%20Adozione/">211.221.3</a> Adozione (1)</details> |
 | [211.4](211.4%20Diritti%20reali/) | Diritti reali | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="211.4%20Diritti%20reali/211.412%20Propriet%C3%A0%20fondiaria/">211.412</a> Proprietà fondiaria (4)<br>📂 <a href="211.4%20Diritti%20reali/211.413%20Propriet%C3%A0%20mobiliare/">211.413</a> Proprietà mobiliare (1)</details> |
