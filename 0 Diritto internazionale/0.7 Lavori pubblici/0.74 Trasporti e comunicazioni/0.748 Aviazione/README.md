@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 100](https://img.shields.io/badge/Atti-100-A3261F)
+![Atti: 101](https://img.shields.io/badge/Atti-101-A3261F)
 
 ## Atti
 
@@ -36,6 +36,7 @@
 | [0.748.127.193.21](0.748.127.193.21%20Accordo%20con%20la%20Repubblica%20Araba%20d%27Egitto%20concernente%20il%20traffico%20aereo%20di%20linea%20%281995%29.md) | Accordo del 30 luglio 1995 tra la Confederazione Svizzera e la Repubblica Araba d'Egitto concernente il traffico aereo di linea (con allegato) |  | 1997-12-23 | 1997-12-23 ([RU 2001 2495](https://fedlex.data.admin.ch/eli/oc/2001/369)) |
 | [0.748.127.193.25](0.748.127.193.25%20Accordo%20con%20gli%20Emirati%20Arabi%20Uniti%20concernente%20i%20servizi%20aerei%20regolari%20tra%20e%20oltre%20i%20loro%E2%80%A6%20%28con%20All.%29.md) | Accordo del 13 marzo 1989 tra la Confederazione Svizzera e gli  Emirati Arabi Uniti concernente i servizi aerei regolari tra e oltre i loro territori (con All.) |  | 1993-02-09 | 1993-02-09 ([RU 1993 1526](https://fedlex.data.admin.ch/eli/oc/1993/1526_1526_1526)) |
 | [0.748.127.193.27](0.748.127.193.27%20Accordo%20con%20la%20Repubblica%20dell%27Ecuador%20concernente%20i%20trasporti%20aerei%20regolari%20%281974%29.md) | Accordo del 6 maggio 1974 tra la Confederazione Svizzera e la Repubblica dell'Ecuador concernente i trasporti aerei regolari |  | 1976-02-23 | 1976-02-23 ([RU 1976 757](https://fedlex.data.admin.ch/eli/oc/1976/757_757_757)) |
+| [0.748.127.193.29](0.748.127.193.29%20Accordo%20con%20lo%20Stato%20di%20Eritrea%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 2 aprile 1998 tra il Consiglio federale svizzero e lo Stato di Eritrea concernente il traffico aereo di linea (con all.) |  | 1999-06-08 | 1999-06-08 ([RU 2002 512](https://fedlex.data.admin.ch/eli/oc/2002/118)) |
 | [0.748.127.193.32](0.748.127.193.32%20Accordo%20concernente%20i%20servizi%20aerei%20con%20la%20Spagna%20%281950%29.md) | Accordo del 3 agosto 1950 concernente i servizi aerei tra la Svizzera e la Spagna |  | 1950-08-03 | 1990-01-17 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.193.34](0.748.127.193.34%20Accordo%20con%20la%20Repubblica%20d%27Estonia%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 20 ottobre 1998 tra la Confederazione Svizzera e la Repubblica d'Estonia concernente il traffico aereo di linea (con all.) |  | 1999-04-21 | 1999-04-21 ([RU 2001 2051](https://fedlex.data.admin.ch/eli/oc/2001/303)) |
 | [0.748.127.193.45](0.748.127.193.45%20Accordo%20con%20la%20Finlandia%20concernente%20i%20trasporti%20aerei%20%281959%29.md) | Accordo del 7 gennaio 1959 tra la Svizzera e la Finlandia concernente i trasporti aerei |  | 1961-09-13 | 1979-11-19 ([RU 1961 919](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
