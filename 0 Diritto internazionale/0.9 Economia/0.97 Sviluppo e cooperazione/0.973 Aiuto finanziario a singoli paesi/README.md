@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
 
 ## Atti
 
@@ -31,6 +31,7 @@
 | [0.973.264.11](0.973.264.11%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%28con%20Protocollo%20d%27applicazione%29.md) | Accordo del 29 gennaio 1976 tra il Governo della Confederazione Svizzera e il Governo della Repubblica del Perù concernente un mutuo d'aiuto finanziario di 10 milioni di franchi svizzeri (con Protocollo d'applicazione) |  | 1977-05-26 | 1977-05-26 ([RU 1977 1387](https://fedlex.data.admin.ch/eli/oc/1977/1387_1387_1387)) |
 | [0.973.264.51](0.973.264.51%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20delle%E2%80%A6%20%281978%29.md) | Accordo dell'11 agosto 1978 tra il Governo della Confederazione Svizzera e il Governo della Repubblica delle Filippine concernente l'apertura di crediti di trasferimento (con Protocollo d'applicazione e Scambio di lettere) |  | 1978-08-11 | 1978-12-01 ([RU 1979 161](https://fedlex.data.admin.ch/eli/oc/1979/161_160_161)) |
 | [0.973.264.91](0.973.264.91%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20popolare%E2%80%A6%20%281981%29.md) | Accordo del 24 luglio 1981 tra il Governo della Confederazione Svizzera e il Governo della Repubblica popolare di Polonia concernente il debito esterno polacco |  | 1981-08-18 | 1981-08-18 ([RU 1981 1595](https://fedlex.data.admin.ch/eli/oc/1981/1595_1595_1595)) |
+| [0.973.265.4](0.973.265.4%20Decisione%20del%20Consiglio%20n.%204-1976.%20Fondo%20AELS%20di%20sviluppo%20industriale%20in%20favore%E2%80%A6%20%28con%20Statuti%29.md) | Decisione del Consiglio n. 4/1976 del 7 aprile 1976. Fondo AELS di sviluppo industriale in favore del Portogallo (con Statuti) |  | 1977-02-01 | 1986-01-01 ([RU 1990 1999](https://fedlex.data.admin.ch/eli/oc/1990/1999_1999_1999)) |
 | [0.973.269.81](0.973.269.81%20Accordo%20di%20consolidamento%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%281980%29.md) | Accordo di consolidamento del 1<sup>o</sup> aprile 1980 tra il Governo della Confederazione Svizzera e il Governo della Repubblica del Sudan |  | 1980-06-28 | 1980-06-28 ([RU 1980 1025](https://fedlex.data.admin.ch/eli/oc/1980/1025_1025_1025)) |
 | [0.973.269.82](0.973.269.82%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20democratica%E2%80%A6%20%281982%29.md) | Accordo del 19 ottobre 1982 tra il Governo della Confederazione Svizzera e il Governo della Repubblica democratica del Sudan concernente la nuova rateazione dei debiti sudanesi |  | 1982-10-19 | 1982-10-19 ([RU 1982 2094](https://fedlex.data.admin.ch/eli/oc/1982/2094_2094_2094)) |
 | [0.973.274.91](0.973.274.91%20Accordo%20di%20consolidamento%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%281979%29.md) | Accordo di consolidamento del 27 settembre 1979 tra il Governo della Confederazione Svizzera e il Governo della Repubblica togolese |  | 1979-11-01 | 1979-11-01 ([RU 1979 2140](https://fedlex.data.admin.ch/eli/oc/1979/2136_2140_2140)) |
