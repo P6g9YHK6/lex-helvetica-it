@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
+![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
 
 ## Settori
 
@@ -42,3 +42,4 @@
 | [0.353.973.2](0.353.973.2%20Scambio%20di%20note%20con%20la%20Tanzania%20concernente%20il%20mantenimento%20in%20vigore%20del%20trattato%E2%80%A6%20%281967%29.md) | Scambio di note del 25 agosto / 28 settembre 1967 tra la Svizzera e la Tanzania concernente il mantenimento in vigore del trattato anglo-svizzero d'estradizione del 26 novembre 1880 |  | 1963-12-09 | 1963-12-09 ([RU 1968 171](https://fedlex.data.admin.ch/eli/oc/1968/163_169_171)) |
 | [0.353.977.6](0.353.977.6%20Trattato%20d%27estradizione%20con%20la%20Repubblica%20dell%27Uruguay%20%281923%29.md) | Trattato d'estradizione del 27 febbraio 1923 fra la Svizzera e la Repubblica dell'Uruguay |  | 1927-07-15 | 1927-07-15 ([RU 43 132](https://fedlex.data.admin.ch/eli/oc/43/127_135_132)) |
 | [0.353.981.8](0.353.981.8%20Trattato%20d%27estradizione%20con%20la%20Serbia%20%28Jugoslavia%29%20%28con%20Nota%20svizzera%29.md) | Trattato d'estradizione del 28 novembre 1887 tra la Svizzera e la Serbia (Jugoslavia) (con Nota svizzera) |  | 1888-07-05 | 1888-07-05 ([RU 10 677](https://fedlex.data.admin.ch/eli/oc/10/677_619_677)) |
+| [0.353.982.3](0.353.982.3%20Nota%20del%20Ministero%20degli%20affari%20esteri%20della%20Repubblica%20di%20Zambia%20concernente%20l%27applicazione%E2%80%A6%20%281994%29.md) | Nota del Ministero degli affari esteri della Repubblica di Zambia del 31 gennaio 1994 concernente l'applicazione alla Repubblica di Zambia del Trattato d'estradizione del 1880 tra la Svizzera e la Gran-Bretagna |  | 1994-01-31 | 1994-01-31 ([RU 1994 1119](https://fedlex.data.admin.ch/eli/oc/1994/1119_1119_1119)) |
