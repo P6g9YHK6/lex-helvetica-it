@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [822.11](822.11%20Legge%20federale%20sul%20lavoro%20nell%27industria%2C%20nell%27artigianato%20e%20nel%20commercio%20%28Legge%20sul%20lavoro%2C%20LL%29.md) | Legge federale del 13 marzo 1964 sul lavoro nell'industria, nell'artigianato e nel commercio (Legge sul lavoro, LL) | LL | 1966-02-01 | 2000-08-01 ([RU 2000 1568](https://fedlex.data.admin.ch/eli/oc/2000/241)) |
 | [822.111](822.111%20Ordinanza%201%20concernente%20la%20legge%20sul%20lavoro%20%28OLL%201%29.md) | Ordinanza 1 del 10 maggio 2000 concernente la legge sul lavoro (OLL 1) | OLL 1 | 2000-08-01 | 2000-08-01 ([RU 2000 1581](https://fedlex.data.admin.ch/eli/oc/2000/243)) |
+| [822.112](822.112%20Ordinanza%202%20concernente%20la%20legge%20sul%20lavoro%20%28OLL%202%29%20%28Disposizioni%20speciali%20per%20determinate%20categorie%E2%80%A6.md) | Ordinanza 2 del 10 maggio 2000 concernente la legge sul lavoro (OLL 2) (Disposizioni speciali per determinate categorie di aziende e di lavoratori) | OLL 2 | 2000-08-01 | 2000-08-01 ([RU 2000 1623](https://fedlex.data.admin.ch/eli/oc/2000/244)) |
 | [822.14](822.14%20Legge%20federale%20sull%27informazione%20e%20la%20consultazione%20dei%20lavoratori%20nelle%E2%80%A6%20%28Legge%20sulla%20partecipazione%29.md) | Legge federale del 17 dicembre 1993 sull'informazione e la consultazione dei lavoratori nelle imprese (Legge sulla partecipazione) |  | 1994-05-01 | 2000-08-01 ([RU 2000 1569](https://fedlex.data.admin.ch/eli/oc/2000/242)) |
