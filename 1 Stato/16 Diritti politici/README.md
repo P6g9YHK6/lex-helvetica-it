@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [161.1](161.1%20Legge%20federale%20sui%20diritti%20politici%20%28LDP%29.md) | Legge federale del 17 dicembre 1976 sui diritti politici (LDP) | LDP | 1978-07-01 | 2022-10-23 ([RU 2022 466](https://fedlex.data.admin.ch/eli/oc/2022/466)) |
-| [161.11](161.11%20Ordinanza%20sui%20diritti%20politici%20%28ODP%29.md) | Ordinanza del 24 maggio 1978 sui diritti politici (ODP) | ODP | 1978-07-01 | 2022-07-01 ([RU 2022 335](https://fedlex.data.admin.ch/eli/oc/2022/335)) |
+| [161.11](161.11%20Ordinanza%20sui%20diritti%20politici%20%28ODP%29.md) | Ordinanza del 24 maggio 1978 sui diritti politici (ODP) | ODP | 1978-07-01 | 2027-07-01 ([RU 2025 314](https://fedlex.data.admin.ch/eli/oc/2025/314)) |
 | [161.116](161.116%20Ordinanza%20della%20CaF%20concernente%20il%20voto%20elettronico%20%28OVE%29.md) | Ordinanza della CaF del 25 maggio 2022 concernente il voto elettronico (OVE) | OVE | 2022-07-01 | 2022-07-01 ([RU 2022 336](https://fedlex.data.admin.ch/eli/oc/2022/336)) |
 | [161.12](161.12%20Ordinanza%20sulla%20ripartizione%20dei%20seggi%20per%20il%20rinnovo%20integrale%20del%20Consiglio%20nazionale.md) | Ordinanza del 27 agosto 2025 sulla ripartizione dei seggi per il rinnovo integrale del Consiglio nazionale |  | 2026-01-01 | 2026-01-01 ([RU 2025 541](https://fedlex.data.admin.ch/eli/oc/2025/541)) |
 | [161.13](161.13%20Ordinanza%20sulla%20ripartizione%20dei%20seggi%20per%20il%20rinnovo%20integrale%20del%20Consiglio%20nazionale.md) | Ordinanza del 1° settembre 2021 sulla ripartizione dei seggi per il rinnovo integrale del Consiglio nazionale |  | 2022-01-01 | 2022-01-01 ([RU 2021 533](https://fedlex.data.admin.ch/eli/oc/2021/533)) |
