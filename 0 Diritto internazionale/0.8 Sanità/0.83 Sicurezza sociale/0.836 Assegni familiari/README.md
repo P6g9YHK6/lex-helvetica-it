@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.836.934.91](0.836.934.91%20Convenzione%20con%20la%20Francia%20per%20regolare%20rispetto%20agli%20assegni%20familiari%20lo%20stato%20dei%20lavoratori%E2%80%A6%20%281959%29.md) | Convenzione del 16 aprile 1959 tra la Svizzera e la Francia per regolare rispetto agli assegni familiari lo stato dei lavoratori salariati confinanti, alla frontiera franco-ginevrina |  | 1961-02-01 | 1961-02-01 ([RU 1961 23](https://fedlex.data.admin.ch/eli/oc/1961/23_23_23)) |
+| [0.836.934.912](0.836.934.912%20Accordo%20amministrativo%20d%27applicazione%20della%20convenzione%20conchiusa%20con%20la%20Francia%20per%20regolare%E2%80%A6%20%281961%29.md) | Accordo amministrativo del 14 aprile 1961 d'applicazione della convenzione conchiusa tra la Svizzera e la Francia per regolare rispetto agli assegni familiari lo stato dei lavoratori salariati confinanti alla frontiera franco-ginevrina |  | 1961-02-01 | 1961-02-01 ([RU 1961 397](https://fedlex.data.admin.ch/eli/oc/1961/377_387_397)) |
