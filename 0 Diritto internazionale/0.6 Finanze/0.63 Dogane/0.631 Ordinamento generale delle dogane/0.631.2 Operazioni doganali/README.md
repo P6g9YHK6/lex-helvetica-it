@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 106](https://img.shields.io/badge/Atti-106-A3261F)
+![Atti: 107](https://img.shields.io/badge/Atti-107-A3261F)
 
 ## Atti
 
@@ -19,6 +19,7 @@
 | [0.631.242.349](0.631.242.349%20Convenzione%20per%20il%20controllo%20della%20circolazione%20delle%20bevande%20con%20la%20Francia%20%281877%29.md) | Convenzione del 10 agosto 1877 per il controllo della circolazione delle bevande tra la Svizzera e la Francia |  | 1878-04-10 | 1878-04-10 ([RU 3 395](https://fedlex.data.admin.ch/eli/oc/3/395_377_395)) |
 | [0.631.242.349.1](0.631.242.349.1%20Dichiarazione%20addizionale%20alla%20Convenzione%20sul%20controllo%20della%20circolazione%20delle%20bevande%20con%E2%80%A6%20%281897%29.md) | Dichiarazione addizionale del 30 luglio/18 agosto 1897 alla Convenzione del 10 agosto 1877 sul controllo della circolazione delle bevande fra la Svizzera e la Francia |  | 1897-08-18 | 1897-08-18 ([RU 16 219](https://fedlex.data.admin.ch/eli/oc/16/219_211_219)) |
 | [0.631.244.551](0.631.244.551%20Protocollo%20aggiuntivo%20all%27Accordo%20per%20l%27importazione%20temporanea%20in%20franchigia%20doganale%2C%20come%E2%80%A6%20%281982%29.md) | Protocollo aggiuntivo del 29 settembre 1982 all'Accordo per l'importazione temporanea in franchigia doganale, come prestito gratuito e a scopi diagnostici o terapeutici, di materiale medico-chirurgico e di laboratorio, destinato agli istituti sanitari |  | 1985-01-01 | 1985-01-01 ([RU 1985 1038](https://fedlex.data.admin.ch/eli/oc/1985/1038_1038_1038)) |
+| [0.631.244.57](0.631.244.57%20Convenzione%20doganale%20concernente%20libretti%20A.T.A.%20per%20l%27ammissione%20temporanea%20delle%20merci%E2%80%A6%20%28con%20All.%29.md) | Convenzione doganale del 6 dicembre 1961 concernente libretti A.T.A. per l'ammissione temporanea delle merci (Convenzione A.T.A.) (con All.) |  | 1963-07-30 | 2002-12-18 ([RU 2003 2428](https://fedlex.data.admin.ch/eli/oc/2003/351)) |
 | [0.631.251.4](0.631.251.4%20Convenzione%20doganale%20concernente%20l%27importazione%20temporanea%20dei%20veicoli%E2%80%A6%20%28con%20Atto%20finale%20e%20allegati%29.md) | Convenzione doganale del 4 giugno 1954 concernente l'importazione temporanea dei veicoli stradali privati (con Atto finale e allegati) |  | 1957-12-15 | 1958-06-05 ([RU 2004 3669](https://fedlex.data.admin.ch/eli/oc/2004/503)) |
 | [0.631.251.7](0.631.251.7%20Convenzione%20doganale%20concernente%20l%27importazione%20temporanea%2C%20per%20uso%E2%80%A6%20%28con%20All.%20e%20Protocollo%20di%20firma%29.md) | Convenzione doganale del 18 maggio 1956 concernente l'importazione temporanea, per uso privato, di imbarcazioni da diporto e di aeromobili (con All. e Protocollo di firma) |  | 1960-10-05 | 1960-10-25 ([RU 2004 3671](https://fedlex.data.admin.ch/eli/oc/2004/504)) |
 | [0.631.252.512](0.631.252.512%20Convenzione%20doganale%20concernente%20il%20trasporto%20internazionale%20di%20merci%20con%20libretti%E2%80%A6%20%28Convenzione%20TIR%29.md) | Convenzione doganale del 14 novembre 1975 concernente il trasporto internazionale di merci con libretti TIR (Convenzione TIR) (con allegati) |  | 1978-08-03 | 2002-05-12 ([RU 2003 915](https://fedlex.data.admin.ch/eli/oc/2003/165)) |
