@@ -1,0 +1,11 @@
+# 📂 TI A4.2: Norme del Diritto Penale
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [4.2.1.1.4](4.2.1.1.4%20Decreto%20legislativo%20concernente%20l%E2%80%99%20adesione%20parziale%20del%20Cantone%20Ticino%20al%20Concordato%20sull%E2%80%99%E2%80%A6.md) | Decreto legislativo concernente l’ adesione parziale del Cantone Ticino al Concordato sull’ esecuzione delle pene e delle misure concernenti gli adulti e i giovani adulti nei Cantoni romandi e nel Ticino |  | 1987-01-19 | 1987-01-19 |
