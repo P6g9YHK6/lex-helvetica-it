@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Atti
 
@@ -24,6 +24,7 @@
 | [0.831.109.454.22](0.831.109.454.22%20Accordo%20complementare%20alla%20convenzione%20tra%20la%20Repubblica%20Italiana%20e%20la%20Confederazione%20Svizzera%E2%80%A6%20%281963%29.md) | Accordo complementare del 18 dicembre 1963 alla convenzione tra la Repubblica Italiana e la Confederazione Svizzera in materia di sicurezza sociale, del 14 dicembre 1962 |  | 1964-09-01 | 1964-09-01 ([RU 1964 756](https://fedlex.data.admin.ch/eli/oc/1964/743_745_756)) |
 | [0.831.109.518.1](0.831.109.518.1%20Convenzione%20con%20il%20Granducato%20del%20Lussemburgo%20su%20le%20assicurazioni%20sociali%20%28con%20Protocollo%20finale%29.md) | Convenzione del 14 novembre 1955 tra la Confederazione Svizzera e il Granducato del Lussemburgo su le assicurazioni sociali (con Protocollo finale) |  | 1957-04-01 | 1957-04-01 ([RU 1957 291](https://fedlex.data.admin.ch/eli/oc/1957/281_281_291)) |
 | [0.831.109.518.12](0.831.109.518.12%20Accordo%20Amministrativo%20concernente%20l%27applicazione%20della%20Convenzione%20con%20il%20Granducato%E2%80%A6%20%281957%29.md) | Accordo Amministrativo del 27 febbraio 1957 concernente l'applicazione della Convenzione tra la Confederazione Svizzera e il Granducato del Lussemburgo su le assicurazioni sociali |  | 1957-02-27 | 1957-02-27 ([RU 1957 306](https://fedlex.data.admin.ch/eli/oc/1957/295_294_306)) |
+| [0.831.109.518.2](0.831.109.518.2%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Granducato%20del%20Lussemburgo%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 3 giugno 1967 fra la Confederazione Svizzera e il Granducato del Lussemburgo (con Protocollo finale) |  | 1969-05-01 | 1977-12-01 ([RU 1969 416](https://fedlex.data.admin.ch/eli/oc/1969/410_418_416)) |
 | [0.831.109.518.21](0.831.109.518.21%20Accordo%20amministrativo%20sull%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20conclusa%20con%E2%80%A6%20%28con%20All.%29.md) | Accordo amministrativo del 17 febbraio 1970 sull'applicazione della Convenzione di sicurezza sociale conclusa tra la Confederazione Svizzera e il Granducato del Lussemburgo il 3 giugno 1967 (con All.) |  | 1969-05-01 | 1969-05-01 ([RU 1979 651](https://fedlex.data.admin.ch/eli/oc/1979/651_651_651)) |
 | [0.831.109.636.1](0.831.109.636.1%20Convenzione%20con%20il%20Regno%20dei%20Paesi%20Bassi%20concernente%20le%20assicurazioni%20sociali%20%28con%20Protocollo%20add.%29.md) | Convenzione del 28 marzo 1958 tra la Confederazione Svizzera e il Regno dei Paesi Bassi concernente le assicurazioni sociali (con Protocollo add.) |  | 1958-12-01 | 1971-07-01 ([RU 1958 1063](https://fedlex.data.admin.ch/eli/oc/1958/1017_1059_1063)) |
 | [0.831.109.636.11](0.831.109.636.11%20Accordo%20completivo%20della%20Convenzione%20con%20il%20Regno%20dei%20Paesi%20Bassi%20concernente%20le%20assicurazioni%E2%80%A6%20%281960%29.md) | Accordo completivo del 14 ottobre 1960 della Convenzione tra la Confederazione Svizzera e il Regno dei Paesi Bassi concernente le assicurazioni sociali |  | 1959-10-01 | 1959-10-01 ([RU 1960 1288](https://fedlex.data.admin.ch/eli/oc/1960/1237_1294_1288)) |
