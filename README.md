@@ -94,7 +94,7 @@ Gli atti pubblicati ma non ancora in vigore attendono come pull request in [lex-
 
 | Atti | Cronologia dal | Atti modificatori |
 |---|---|---|
-| 1300+ | 1875 | 1300+ |
+| 1400+ | 1875 | 1300+ |
 
 ## Licenza e responsabilità
 
@@ -115,5 +115,5 @@ Fa parte di [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), che cont
 | [6](6%20Finanze/) | Finanze | <details><summary>10 atti, mostra il contenuto</summary>📂 <a href="6%20Finanze/63%20Dogane/">63</a> Dogane (2)<br>📂 <a href="6%20Finanze/64%20Imposte/">64</a> Imposte (5)<br>📂 <a href="6%20Finanze/67%20Divieto%20di%20convenzioni%20fiscali/">67</a> Divieto di convenzioni fiscali. Doppia imposizione (3)</details> |
 | [7](7%20Lavori%20pubblici/) | Lavori pubblici - Energia - Trasporti e comunicazioni | <details><summary>21 atti, mostra il contenuto</summary>📂 <a href="7%20Lavori%20pubblici/70%20Sistemazione%20nazionale%2C%20regionale%20e%20locale%20del%20territorio/">70</a> Sistemazione nazionale, regionale e locale del territorio (1)<br>📂 <a href="7%20Lavori%20pubblici/72%20Lavori%20pubblici/">72</a> Lavori pubblici (8)<br>📂 <a href="7%20Lavori%20pubblici/73%20Energia/">73</a> Energia (1)<br>📂 <a href="7%20Lavori%20pubblici/74%20Trasporti/">74</a> Trasporti (11)</details> |
 | [8](8%20Sanit%C3%A0/) | Sanità - Lavoro - Sicurezza sociale | <details><summary>13 atti, mostra il contenuto</summary>📂 <a href="8%20Sanit%C3%A0/81%20Sanit%C3%A0/">81</a> Sanità (1)<br>📂 <a href="8%20Sanit%C3%A0/82%20Lavoro/">82</a> Lavoro (1)<br>📂 <a href="8%20Sanit%C3%A0/83%20Assicurazione%20sociale/">83</a> Assicurazione sociale (10)<br>📂 <a href="8%20Sanit%C3%A0/85%20Assistenza/">85</a> Assistenza (1)</details> |
-| [9](9%20Economia/) | Economia - Cooperazione tecnica | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="9%20Economia/94%20Commercio/">94</a> Commercio (3)<br>📂 <a href="9%20Economia/97%20Cooperazione%20economica%20e%20tecnica%20internazionale/">97</a> Cooperazione economica e tecnica internazionale (1)<br>📂 <a href="9%20Economia/98%20Risarcimento%20d%27interessi%20svizzeri/">98</a> Risarcimento d&#x27;interessi svizzeri (1)</details> |
+| [9](9%20Economia/) | Economia - Cooperazione tecnica | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="9%20Economia/92%20Foreste/">92</a> Foreste. Caccia. Pesca (1)<br>📂 <a href="9%20Economia/94%20Commercio/">94</a> Commercio (3)<br>📂 <a href="9%20Economia/97%20Cooperazione%20economica%20e%20tecnica%20internazionale/">97</a> Cooperazione economica e tecnica internazionale (1)<br>📂 <a href="9%20Economia/98%20Risarcimento%20d%27interessi%20svizzeri/">98</a> Risarcimento d&#x27;interessi svizzeri (1)</details> |
 | [Cantoni](Cantoni/) | Cantoni | <details><summary>210+ atti, mostra il contenuto</summary>📂 <a href="Cantoni/Grigioni/">Grigioni</a>  (110+)<br>📂 <a href="Cantoni/Ticino/">Ticino</a>  (100+)</details> |
