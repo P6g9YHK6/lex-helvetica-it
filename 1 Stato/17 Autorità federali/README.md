@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [172](172%20Consiglio%20federale%20e%20Amministrazione%20federale/) | Consiglio federale e Amministrazione federale | <details><summary>7 atti, mostra il contenuto</summary>📂 <a href="172%20Consiglio%20federale%20e%20Amministrazione%20federale/172.0%20Organizzazione%20generale/">172.0</a> Organizzazione generale. Procedura amministrativa. Tasse e spese. Regolamenti per l&#x27;amministrazione. Legislazione (3)<br>📂 <a href="172%20Consiglio%20federale%20e%20Amministrazione%20federale/172.2%20Amministrazione%20federale/">172.2</a> Amministrazione federale (4)</details> |
+| [172](172%20Consiglio%20federale%20e%20Amministrazione%20federale/) | Consiglio federale e Amministrazione federale | <details><summary>8 atti, mostra il contenuto</summary>📂 <a href="172%20Consiglio%20federale%20e%20Amministrazione%20federale/172.0%20Organizzazione%20generale/">172.0</a> Organizzazione generale. Procedura amministrativa. Tasse e spese. Regolamenti per l&#x27;amministrazione. Legislazione (3)<br>📂 <a href="172%20Consiglio%20federale%20e%20Amministrazione%20federale/172.2%20Amministrazione%20federale/">172.2</a> Amministrazione federale (5)</details> |
 | [173](173%20Autorit%C3%A0%20giudiziarie%20federali/) | Autorità giudiziarie federali | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="173%20Autorit%C3%A0%20giudiziarie%20federali/173.1%20Tribunale%20federale/">173.1</a> Tribunale federale (1)</details> |
