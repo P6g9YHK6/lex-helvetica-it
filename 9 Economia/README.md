@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 40](https://img.shields.io/badge/Atti-40-A3261F)
+![Atti: 41](https://img.shields.io/badge/Atti-41-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
+| [90](90%20Politica%20regionale/) | Politica regionale | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="90%20Politica%20regionale/901.1%20Legge%20federale%20sull%27aiuto%20agli%20investimenti%20nelle%20regioni%20montane%20%28LIM%29.md">901.1</a> Legge federale del 21 marzo 1997 sull&#x27;aiuto agli investimenti nelle regioni montane (LIM)</details> |
 | [91](91%20Agricoltura/) | Agricoltura | <details><summary>21 atti, mostra il contenuto</summary>📂 <a href="91%20Agricoltura/910%20Promovimento%20dell%27agricoltura%20in%20generale/">910</a> Promovimento dell&#x27;agricoltura in generale (5)<br>📂 <a href="91%20Agricoltura/913%20Miglioramenti%20strutturali%20nell%27agricoltura/">913</a> Miglioramenti strutturali nell&#x27;agricoltura (1)<br>📂 <a href="91%20Agricoltura/916%20Produzione%20agricola/">916</a> Produzione agricola (14)<br>📂 <a href="91%20Agricoltura/919%20Esecuzione%20della%20legge%20sull%27agricoltura/">919</a> Esecuzione della legge sull&#x27;agricoltura (1)</details> |
 | [92](92%20Foreste/) | Foreste. Caccia. Pesca | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="92%20Foreste/921%20Foreste/">921</a> Foreste (2)<br>📂 <a href="92%20Foreste/922%20Caccia/">922</a> Caccia (1)<br>📂 <a href="92%20Foreste/923%20Pesca/">923</a> Pesca (2)</details> |
 | [93](93%20Industria/) | Industria | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="93%20Industria/935%20Servizi/">935</a> Servizi (1)</details> |
