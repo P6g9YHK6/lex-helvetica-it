@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -14,4 +14,5 @@
 | [916.350.3](916.350.3%20Ordinanza%20concernente%20la%20transizione%20al%20nuovo%20disciplinamento%20del%20mercato%20lattiero%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 7 dicembre 1998 concernente la transizione al nuovo disciplinamento del mercato lattiero (Ordinanza di transizione nel settore del latte) |  | 1999-05-01 | 2000-01-01 ([RU 2000 408](https://fedlex.data.admin.ch/eli/oc/2000/88)) |
 | [916.351.021.1](916.351.021.1%20Ordinanza%20concernente%20l%E2%80%99assicurazione%20della%20qualit%C3%A0%20nella%20produzione%20lattiera.md) | Ordinanza concernente l’assicurazione della qualità nella produzione lattiera |  | 1999-05-01 | 2000-11-01 ([RU 2000 2707](https://fedlex.data.admin.ch/eli/oc/2000/448)) |
 | [916.351.021.2](916.351.021.2%20Ordinanza%20concernente%20l%E2%80%99assicurazione%20della%20qualit%C3%A0%20nella%20trasformazione%20industriale%20del%20latte.md) | Ordinanza concernente l’assicurazione della qualità nella trasformazione industriale del latte |  | 1999-05-01 | 2000-11-01 ([RU 2000 2708](https://fedlex.data.admin.ch/eli/oc/2000/449)) |
+| [916.351.021.3](916.351.021.3%20Ordinanza%20concernente%20l%E2%80%99assicurazione%20della%20qualit%C3%A0%20nella%20trasformazione%20artigianale%20del%20latte.md) | Ordinanza concernente l’assicurazione della qualità nella trasformazione artigianale del latte |  | 1999-05-01 | 2000-11-01 ([RU 2000 2710](https://fedlex.data.admin.ch/eli/oc/2000/450)) |
 | [916.357.1](916.357.1%20Ordinanza%20dell%27UFAG%20concernente%20l%27importazione%20di%20burro.md) | Ordinanza dell'UFAG del 30 marzo 1999 concernente l'importazione di burro |  | 1999-05-01 | 2000-11-01 ([RU 2000 2580](https://fedlex.data.admin.ch/eli/oc/2000/407)) |
