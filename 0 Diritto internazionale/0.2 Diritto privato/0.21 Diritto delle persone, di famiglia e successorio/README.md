@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.211.112.417.2](0.211.112.417.2%20Dichiarazione%20con%20il%20Belgio%20relativa%20alla%20legalizzazione%20degli%20atti%20di%20stato%20civile%20%281925%29.md) | Dichiarazione del 3 settembre 1925 fra la Svizzera ed il Belgio relativa alla legalizzazione degli atti di stato civile |  | 1925-11-01 | 1925-11-01 ([RU 41 649](https://fedlex.data.admin.ch/eli/oc/41/633_655_649)) |
+| [0.211.112.417.21](0.211.112.417.21%20Dichiarazione%20addizionale%20%281935%29.md) | Dichiarazione addizionale del 6 agosto 1935 |  | 1935-11-28 | 1935-11-28 ([RU 51 712](https://fedlex.data.admin.ch/eli/oc/51/608_620_712)) |
 | [0.211.112.491.1](0.211.112.491.1%20Accordo%20con%20gli%20Stati%20adiacenti%20al%20lago%20di%20Costanza%20per%20la%20documentazione%20degli%20atti%20di%20stato%E2%80%A6%20%281878%29.md) | Accordo del 29 novembre 1878 fra la Svizzera e gli Stati adiacenti al lago di Costanza per la documentazione degli atti di stato civile nei casi di nascite e di decessi occorrenti sul detto lago, o di cadaveri estratti dalle acque del medesimo |  | 1880-03-16 | 1880-03-16 ([RU 5 26](https://fedlex.data.admin.ch/eli/oc/5/26_26_26)) |
 | [0.211.231.022](0.211.231.022%20Dichiarazione%20con%20la%20Germania%20sulla%20corrispondenza%20in%20materia%20di%20tutela%20%281914%29.md) | Dichiarazione del 26 giugno 1914 fra la Svizzera e la Germania sulla corrispondenza in materia di tutela |  | 1914-10-01 | 1914-10-01 ([RU 30 263](https://fedlex.data.admin.ch/eli/oc/30/277_275_263)) |
