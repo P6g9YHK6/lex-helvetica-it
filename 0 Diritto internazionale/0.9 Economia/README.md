@@ -2,14 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 278](https://img.shields.io/badge/Atti-278-A3261F)
+![Atti: 279](https://img.shields.io/badge/Atti-279-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [0.91](0.91%20Agricoltura/) | Agricoltura | <details><summary>10 atti, mostra il contenuto</summary>📂 <a href="0.91%20Agricoltura/0.910%20Promozione%20dell%27agricoltura%20in%20generale/">0.910</a> Promozione dell&#x27;agricoltura in generale (1)<br>📂 <a href="0.91%20Agricoltura/0.916%20Produzione%20agricola/">0.916</a> Produzione agricola (9)</details> |
-| [0.92](0.92%20Foreste/) | Foreste. Caccia. Pesca | <details><summary>12 atti, mostra il contenuto</summary>📂 <a href="0.92%20Foreste/0.922%20Caccia/">0.922</a> Caccia (4)<br>📂 <a href="0.92%20Foreste/0.923%20Pesca/">0.923</a> Pesca (8)</details> |
+| [0.92](0.92%20Foreste/) | Foreste. Caccia. Pesca | <details><summary>13 atti, mostra il contenuto</summary>📂 <a href="0.92%20Foreste/0.922%20Caccia/">0.922</a> Caccia (4)<br>📂 <a href="0.92%20Foreste/0.923%20Pesca/">0.923</a> Pesca (9)</details> |
 | [0.93](0.93%20Industria/) | Industria | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.93%20Industria/0.935%20Servizi/">0.935</a> Servizi (1)</details> |
 | [0.94](0.94%20Commercio/) | Commercio | <details><summary>113 atti, mostra il contenuto</summary>📂 <a href="0.94%20Commercio/0.941%20Moneta/">0.941</a> Moneta. Pesi e misure. Metalli preziosi (7)<br>📂 <a href="0.94%20Commercio/0.945%20Promovimento%20del%20commercio/">0.945</a> Promovimento del commercio (2)<br>📂 <a href="0.94%20Commercio/0.946%20Commercio%20con%20l%27estero/">0.946</a> Commercio con l&#x27;estero (104)</details> |
 | [0.95](0.95%20Credito/) | Credito | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.95%20Credito/0.951.951.4%20Accordo%20monetario%20con%20il%20Principato%20del%20Liechtenstein%20%28con%20All.%20e%20scambio%20di%20note%29.md">0.951.951.4</a> Accordo monetario del 19 giugno 1980 tra la Confederazione Svizzera e il Principato del Liechtenstein (con All. e scambio di note) </details> |
