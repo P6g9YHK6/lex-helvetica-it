@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.632.211](0.632.211%20Risoluzione%20concernente%20l%27adesione%20della%20Svizzera%20all%27Accordo%20generale%20su%20le%20tariffe%20doganali%E2%80%A6%20%281966%29.md) | Risoluzione del 1<sup>er</sup> aprile 1966 concernente l'adesione della Svizzera all'Accordo generale su le tariffe doganali e il commercio |  | 1966-04-01 | 1966-04-01 ([RU 1966 982](https://fedlex.data.admin.ch/eli/oc/1966/963_990_982)) |
 | [0.632.211.2](0.632.211.2%20Elenco%20della%20Confederazione%20Svizzera%20%281958%29.md) | Elenco della Confederazione Svizzera |  | 1960-01-01 | 1960-01-01 ([RU 1959 1889](https://fedlex.data.admin.ch/eli/oc/1959/1823_1885_1889)) |
 | [0.632.290.11](0.632.290.11%20Accordo%20di%20compensazione%20con%20la%20Comunit%C3%A0%20Economica%20Europea%20giusta%20il%20comma%206%20dell%27articolo%20XXIV%E2%80%A6%20%281961%29.md) | Accordo di compensazione del 2 giugno 1961 tra la Confederazione Svizzera e la Comunità Economica Europea giusta il comma 6 dell'articolo XXIV del GATT |  | 1961-06-02 | 1962-06-26 ([RU 1962 1769](https://fedlex.data.admin.ch/eli/oc/1962/1685_1743_1769)) |
 | [0.632.290.12](0.632.290.12%20Accordo%20tariffale%20con%20la%20Comunit%C3%A0%20Economica%20Europea%20%281962%29.md) | Accordo tariffale del 26 giugno 1962 con la Comunità Economica Europea |  | 1963-01-01 | 1963-01-01 ([RU 1962 1719](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
