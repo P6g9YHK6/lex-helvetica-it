@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [0.818.1](0.818.1%20Malattie%20trasmissibili/) | Malattie trasmissibili | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.818.1%20Malattie%20trasmissibili/0.818.109.136%20Convenzione%20con%20il%20Granducato%20di%20Baden%20per%20la%20sorveglianza%20sanitaria%20alla%20stazione%20badese%E2%80%A6%20%281886%29.md">0.818.109.136</a> Convenzione del 3 giugno 1886 tra la Svizzera e il Granducato di Baden per la sorveglianza sanitaria alla stazione badese di Basilea, del movimento dei viaggiatori che si recano dalla Svizzera nel Granducato di Baden, in casi d&#x27;epidemie minaccianti o già scoppiate</details> |
+| [0.818.1](0.818.1%20Malattie%20trasmissibili/) | Malattie trasmissibili | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="0.818.1%20Malattie%20trasmissibili/0.818.109.136%20Convenzione%20con%20il%20Granducato%20di%20Baden%20per%20la%20sorveglianza%20sanitaria%20alla%20stazione%20badese%E2%80%A6%20%281886%29.md">0.818.109.136</a> Convenzione del 3 giugno 1886 tra la Svizzera e il Granducato di Baden per la sorveglianza sanitaria alla stazione badese di Basilea, del movimento dei viaggiatori che si recano dalla Svizzera nel Granducato di Baden, in casi d&#x27;epidemie minaccianti o già scoppiate<br>📄 <a href="0.818.1%20Malattie%20trasmissibili/0.818.109.454%20Convenzione%20con%20l%27Italia%20che%20regola%20il%20servizio%20di%20polizia%20sanitaria%20%28epidemie%20ed%20epizoozie%29%E2%80%A6%20%281906%29.md">0.818.109.454</a> Convenzione del 24 marzo 1906 fra la Svizzera e l&#x27;Italia che regola il servizio di polizia sanitaria (epidemie ed epizoozie) nella stazione internazionale di Domodossola</details> |
