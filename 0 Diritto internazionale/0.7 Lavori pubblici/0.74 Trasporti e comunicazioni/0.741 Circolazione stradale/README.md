@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
 
 ## Atti
 
@@ -27,6 +27,7 @@
 | [0.741.619.136](0.741.619.136%20Accordo%20tra%20il%20Dipartimento%20federale%20delle%20poste%20e%20delle%20ferrovie%20e%20il%20Ministro%E2%80%A6%20%28con%20All.%29.md) | Accordo del 17 dicembre 1953 tra il Dipartimento federale delle poste e delle ferrovie e il Ministro dei trasporti della Repubblica federale di Germania concernente il trasporto professionale di persone e di cose con autoveicoli (con All.) |  | 1954-02-01 | 1954-02-01 ([RU 1954 333](https://fedlex.data.admin.ch/eli/oc/1954/434_449_333)) |
 | [0.741.619.163](0.741.619.163%20Accordo%20con%20l%27Austria%20concernente%20gli%20autotrasporti%20internazionali%20%281958%29.md) | Accordo del 22 ottobre 1958 tra la Svizzera e l'Austria concernente gli autotrasporti internazionali |  | 1959-04-04 | 1980-08-01 ([RU 1980 1018](https://fedlex.data.admin.ch/eli/oc/1980/1018_1018_1018)) |
 | [0.741.619.172](0.741.619.172%20Accordo%20con%20il%20Governo%20del%20Regno%20del%20Belgio%20concernente%20i%20trasporti%20internazionali%20su%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 25 febbraio 1975 tra il Consiglio federale svizzero e il Governo del Regno del Belgio concernente i trasporti internazionali su strada (con Protocollo) |  | 1975-07-24 | 1975-07-24 ([RU 1975 1443](https://fedlex.data.admin.ch/eli/oc/1975/1443_1442_1443)) |
+| [0.741.619.314](0.741.619.314%20Accordo%20con%20il%20Governo%20del%20Regno%20di%20Danimarca%20concernente%20i%20trasporti%20internazionali%20su%20strada%20%281981%29.md) | Accordo del 27 agosto 1981 tra il Consiglio federale svizzero e il Governo del Regno di Danimarca concernente i trasporti internazionali su strada |  | 1982-03-25 | 1982-03-25 ([RU 1982 921](https://fedlex.data.admin.ch/eli/oc/1982/921_921_921)) |
 | [0.741.619.332](0.741.619.332%20Accordo%20con%20la%20Spagna%20concernente%20i%20trasporti%20internazionali%20su%20strada%20%281963%29.md) | Accordo del 23 gennaio 1963 fra la Svizzera e la Spagna concernente i trasporti internazionali su strada |  | 1963-08-21 | 1963-08-21 ([RU 1963 787](https://fedlex.data.admin.ch/eli/oc/1963/763_759_787)) |
 | [0.741.619.349.6](0.741.619.349.6%20Scambio%20di%20lettere%20con%20la%20Francia%20concernente%20la%20sostituzione%20d%27un%27autolinea%20alla%20ferrovia%E2%80%A6%20%281965%29.md) | Scambio di lettere del 24 luglio 1965 tra la Svizzera e la Francia concernente la sostituzione d'un'autolinea alla ferrovia Nyon-Crassier-Divonne |  | 1965-07-24 | 1965-07-24 ([RU 1965 813](https://fedlex.data.admin.ch/eli/oc/1965/815_819_813)) |
 | [0.741.619.349.7](0.741.619.349.7%20Accordo%20con%20la%20Francia%20sul%20regime%20della%20strada%20internazionale%20da%20Grand%20Lucelle%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Accordo del 29 gennaio 1937 tra la Svizzera e la Francia sul regime della strada internazionale da Grand Lucelle a Klösterli (con Protocollo finale) |  | 1938-02-05 | 1938-02-05 ([RU 54 86](https://fedlex.data.admin.ch/eli/oc/54/82_82_86)) |
