@@ -1,0 +1,493 @@
+---
+sr: "700"
+title: "Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT)"
+short: "LPT"
+eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20000901/it"
+version_date: "2000-09-01"
+type: "Legge federale"
+adopted: "1979-06-22"
+in_force_since: "1980-01-01"
+source_format: "pdf-a"
+---
+
+# Legge federale sulla pianificazione del territorio
+
+## (Legge sulla pianificazione del territorio, LPT)[^legge_sulla_pianificazione_del_territori-1]
+
+del 22 giugno 1979 (Stato 22  agosto 2000)
+
+L’Assemblea federale della Confederazione Svizzera,
+
+visti gli articoli 22<sup>quater</sup>e 34<sup>sexies</sup> della Costituzione federale[^legge_sulla_pianificazione_del_territori-2];[^legge_sulla_pianificazione_del_territori-3] visto il messaggio del Consiglio federale del 27 febbraio 1978[^legge_sulla_pianificazione_del_territori-4],
+
+decreta:
+
+[^legge_sulla_pianificazione_del_territori-1]: Nuovo testo giusta il n. I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997 (RU 1996 965 966; FF 1994 III 971).
+[^legge_sulla_pianificazione_del_territori-2]: [CS 1 3; RU 1969 1265, 1972 1509]. A dette disposizioni corrispondono ora gli art. 41, 75, 108 e 147 della Cost. federale del 18 apr. 1999 (RS 101).
+[^legge_sulla_pianificazione_del_territori-3]: Nuovo testo giusta il n. I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997 (RU 1996 965 966; FF 1994 III 971).
+[^legge_sulla_pianificazione_del_territori-4]: FF 1978 I 959
+
+## Titolo primo: Introduzione
+
+### Art. 1 Scopi <a id="art-1"></a>
+
+<sup>1</sup> Confederazione, Cantoni e Comuni provvedono affinché il suolo sia utilizzato con misura. Essi coordinano le loro attività d’incidenza territoriale e ordinano l’insediamento in vista di uno sviluppo armonioso del Paese. Essi tengono conto delle condizioni naturali, come pure dei bisogni della popolazione e dell’economia.
+
+<sup>2</sup> Essi sostengono con misure pianificatorie in particolare gli sforzi intesi a:
+
+- a. proteggere le basi naturali della vita, come il suolo, l’aria, l’acqua, il bosco e il paesaggio;
+- b. creare e conservare insediamenti accoglienti e le premesse territoriali per le attività economiche;
+- c. promuovere la vita sociale, economica e culturale nelle singole parti del Paese e decentralizzare adeguatamente l’insediamento e l’economia;
+- d. garantire una sufficiente base di approvvigionamento del Paese;
+- e. garantire la difesa nazionale.
+
+### Art. 2 Obbligo di pianificare <a id="art-2"></a>
+
+<sup>1</sup> Confederazione, Cantoni e Comuni elaborano e coordinano le pianificazioni necessarie ai loro compiti d’incidenza territoriale.
+
+<sup>2</sup> Essi tengono conto delle incidenze territoriali della loro altra attività.
+
+<sup>3</sup> Le autorità incaricate di compiti pianificatori badano di lasciare alle autorità loro subordinate il margine d’apprezzamento necessario per adempiere i loro compiti.
+
+### Art. 3 Principî pianificatori <a id="art-3"></a>
+
+<sup>1</sup> Le autorità incaricate di compiti pianificatori osservano i principî qui appresso.
+
+<sup>2</sup> Il paesaggio deve essere rispettato. In particolare occorre:
+
+- a. mantenere per l’agricoltura sufficienti superfici coltive idonee;
+- b. integrare nel paesaggio gli insediamenti, gli edifici e gli impianti;
+- c. tenere libere le rive dei laghi e dei fiumi ed agevolarne il pubblico accesso e percorso;
+- d. conservare i siti naturali e gli spazi ricreativi;
+- e. permettere che il bosco adempia le sue funzioni.
+
+<sup>3</sup> Gli insediamenti devono essere strutturati secondo i bisogni della popolazione e limitati nella loro estensione. Occorre in particolare:
+
+- a. ripartire razionalmente i luoghi destinati all’abitazione e al lavoro e renderli sufficientemente accessibili con una rete viaria pubblica;
+- b. preservare quanto possibile i luoghi destinati all’abitazione da immissioni nocive o moleste come l’inquinamento dell’aria, il rumore e gli scotimenti;
+- c. mantenere e costruire vie ciclabili e pedonali;
+- d. assicurare condizioni favorevoli per l’approvvigionamento in beni e servizi;
+- e. inserire negli insediamenti molti spazi verdi e alberati.
+
+<sup>4</sup> Per gli edifici e gli impianti pubblici o di interesse pubblico deve essere determinata un’ubicazione appropriata. Occorre in particolare:
+
+- a. tener conto dei bisogni regionali e ridurre le disparità urtanti;
+- b. rendere convenientemente accessibili alla popolazione attrezzature come scuole, centri per il tempo libero e servizi pubblici;
+- c. evitare o ridurre generalmente al minimo le incidenze negative sulle basi naturali della vita, sulla popolazione e sull’economia.
+
+### Art. 4 Informazione e partecipazione <a id="art-4"></a>
+
+<sup>1</sup> Le autorità incaricate di compiti pianificatori informano la popolazione sugli scopi e sullo sviluppo delle pianificazioni previste dalla presente legge.
+
+<sup>2</sup> Esse provvedono per un’adeguata partecipazione della popolazione al processo pianificatorio.
+
+<sup>3</sup> I piani previsti dalla presente legge sono pubblici.
+
+### Art. 5 Compensazione e indennizzo <a id="art-5"></a>
+
+<sup>1</sup> Il diritto cantonale prevede un’adeguata compensazione di vantaggi o svantaggi rilevanti, derivanti da pianificazioni secondo la presente legge.
+
+<sup>2</sup> Per le restrizioni della proprietà equivalenti a espropriazione, derivanti da pianificazioni secondo la presente legge, è dovuta piena indennità.
+
+<sup>3</sup> I Cantoni possono prescrivere che il pagamento di indennità per restrizioni della proprietà sia menzionato nel registro fondiario.
+
+## Titolo secondo: Misure pianificatorie Capitolo 1: Piani direttori dei Catoni
+
+### Art. 6 Fondamenti <a id="art-6"></a>
+
+<sup>1</sup> In vista dell’allestimento dei loro piani direttori, i Cantoni determinano le grandi linee del proprio sviluppo territoriale.
+
+<sup>2</sup> Essi designano i territori che:
+
+- a. sono idonei all’agricoltura;
+- b. sono di particolare bellezza o valore, importanti ai fini della ricreazione o quali basi naturali della vita;
+- c. sono minacciati in misura rilevante da pericoli naturali o da immissioni nocive.
+
+<sup>3</sup> Essi informano sullo stato e lo sviluppo auspicabile:
+
+- a. dell’insediamento;
+- b. del traffico e dell’approvvigionamento, degli edifici e impianti pubblici.
+
+<sup>4</sup> Essi tengono conto delle concezioni e dei piani settoriali della Confederazione, dei piani direttori dei Cantoni vicini come pure dei programmi di sviluppo e piani regionali.
+
+### Art. 7 Collaborazione tra autorità <a id="art-7"></a>
+
+<sup>1</sup> I Cantoni collaborano con le autorità federali e dei Cantoni vicini allorché i rispettivi compiti interferiscono.
+
+<sup>2</sup> Se i Cantoni non si accordano tra di loro, oppure con la Confederazione, sulla coordinazione delle loro attività d’incidenza territoriale, può essere richiesta la procedura di conciliazione prevista dall’articolo 12.
+
+<sup>3</sup> I Cantoni di frontiera si adoperano per collaborare con le autorità regionali dei Paesi limitrofi in quanto i loro provvedimenti possano ripercuotersi oltre confine.
+
+### Art. 8 Contenuto minimo dei piani direttori <a id="art-8"></a>
+
+I piani direttori indicano almeno:
+
+- a. le modalità di coordinamento delle attività d’incidenza territoriale in vista dello sviluppo auspicabile;
+- b. i tempi e i mezzi previsti per l’attuazione di questi compiti.
+
+### Art. 9 Obbligatorietà e adattamento <a id="art-9"></a>
+
+<sup>1</sup> I piani direttori vincolano le autorità.
+
+<sup>2</sup> In caso di mutate condizioni o di nuovi compiti o quando sia possibile una soluzione complessivamente migliore, i piani direttori sono riesaminati e, se necessario, adattati.
+
+<sup>3</sup> Di regola, i piani direttori sono riesaminati globalmente ogni 10 anni e, se necessario, rielaborati.
+
+### Art. 10 Competenza e procedura <a id="art-10"></a>
+
+<sup>1</sup> I Cantoni disciplinano competenza e procedura.
+
+<sup>2</sup> Essi regolano, per l’elaborazione dei piani direttori, il modo di collaborazione dei Comuni e degli altri enti ai quali incombono compiti d’incidenza territoriale.
+
+### Art. 11 Approvazione del Consiglio federale <a id="art-11"></a>
+
+<sup>1</sup> Il Consiglio federale approva i piani direttori e le loro modificazioni, se gli stessi sono conformi alla presente legge, segnatamente se tengono conto in modo appropriato dei compiti d’incidenza territoriale della Confederazione e dei Cantoni vicini.
+
+<sup>2</sup> I piani direttori vincolano la Confederazione e i Cantoni vicini soltanto dopo la loro approvazione da parte del Consiglio federale.
+
+### Art. 12 Conciliazione <a id="art-12"></a>
+
+<sup>1</sup> Se non può approvare i piani direttori o parti di questi, il Consiglio federale, sentiti gli interessati, ordina una procedura di conciliazione.
+
+<sup>2</sup> Per la durata della procedura di conciliazione, il Consiglio federale vieta quanto possa influire negativamente sull’esito della stessa.
+
+<sup>3</sup> Mancando ogni accordo, il Consiglio federale decide il più tardi entro tre anni dal momento in cui ha ordinato la procedura di conciliazione.
+
+## Capitolo 2: Misure particolari della Confederazione
+
+### Art. 13 Concezioni e piani settoriali <a id="art-13"></a>
+
+<sup>1</sup> La Confederazione elabora i fondamenti per poter adempiere i suoi compiti d’incidenza territoriale; essa definisce le concezioni e i piani settoriali necessari e li coordina tra di loro.
+
+<sup>2</sup> Essa collabora con i Cantoni e comunica loro per tempo le sue concezioni, i suoi piani settoriali e i suoi progetti edilizi.
+
+## Capitolo 3: Piani di utilizzazione Sezione 1: Scopo e contenuto
+
+### Art. 14 Definizione <a id="art-14"></a>
+
+<sup>1</sup> I piani d’utilizzazione disciplinano l’uso ammissibile del suolo.
+
+<sup>2</sup> Essi delimitano in particolare le zone edificabili, agricole e protette.
+
+### Art. 15 Zone edificabili <a id="art-15"></a>
+
+Le zone edificabili comprendono i terreni idonei all’edificazione:
+
+- a. già edificati in larga misura o
+- b. prevedibilmente necessari all’edificazione e urbanizzati entro quindici anni.
+
+### Art. 16[^art_16-1] Zone agricole <a id="art-16"></a>
+
+<sup>1</sup> Le zone agricole servono a garantire a lungo termine la base dell’approvvigionamento alimentare, a salvaguardare il paesaggio e lo spazio per lo svago o ad assicurare la compensazione ecologica; devono essere tenute per quanto possibile libere da costruzioni, in sintonia con le loro differenti funzioni e comprendono:
+
+- a. i terreni idonei alla coltivazione agricola o all’orticoltura produttiva necessari all’adempimento dei vari compiti dell’agricoltura;
+- b. i terreni che, nell’interesse generale, devono essere coltivati dall’agricoltura.
+
+<sup>2</sup> Per quanto possibile, devono essere delimitate ampie superfici contigue.
+
+<sup>3</sup> Nelle loro pianificazioni, i Cantoni tengono conto in maniera adeguata delle diverse funzioni della zona agricola.
+
+[^art_16-1]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046; FF 1996 III 457).
+
+### Art. 16a[^art_16a-1] Edifici e impianti conformi alla zona agricola <a id="art-16a"></a>
+
+<sup>1</sup> Sono conformi alla zona agricola gli edifici e gli impianti che sono necessari alla coltivazione agricola o all’orticoltura. È fatta salva una descrizione più restrittiva della conformità alla zona ai sensi dell’articolo 16 capoverso 3.
+
+<sup>2</sup> Edifici e impianti che servono all’ampliamento interno di un’azienda agricola o orticola produttiva rimangono in ogni caso conformi alla zona.
+
+<sup>3</sup> Edifici e impianti che vanno al di là di un ampliamento interno dell’azienda possono essere ammessi in quanto conformi alla zona se sono situati in un territorio che il Cantone ha destinato a tal fine nella zona agricola mediante una procedura di pianificazione.
+
+[^art_16a-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046; FF 1996 III 457).
+
+### Art. 16b[^art_16b-1] Divieto d’utilizzazione <a id="art-16b"></a>
+
+Edifici e impianti che non sono più utilizzati in conformità alla zona di destinazione e non possono essere destinati ad altro uso secondo gli articoli 24-24d non possono più essere utilizzati. Il divieto d’utilizzazione decade non appena essi possono essere utilizzati in modo conforme alla zona.
+
+[^art_16b-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046; FF 1996 III 457).
+
+### Art. 17 Zone protette <a id="art-17"></a>
+
+<sup>1</sup> Le zone protette comprendono:
+
+- a. i ruscelli, i fiumi, i laghi e le loro rive;
+- b. i paesaggi particolarmente belli e quelli con valore naturalistico o storicoculturale;
+- c. i siti caratteristici, i luoghi storici e i monumenti naturali e culturali;
+- d. i biotopi per gli animali e vegetali degni di protezione.
+
+<sup>2</sup> Il diritto cantonale può prevedere, in vece delle zone protette, altre misure adatte.
+
+### Art. 18 Altre zone e comprensori <a id="art-18"></a>
+
+<sup>1</sup> Il diritto cantonale può prevedere altre zone d’utilizzazione.
+
+<sup>2</sup> Esso può contenere prescrizioni su comprensori non attribuiti o il cui azzonamento è differito.
+
+<sup>3</sup> L’area boschiva è definita e protetta dalla legislazione forestale.
+
+### Art. 19 Urbanizzazione <a id="art-19"></a>
+
+<sup>1</sup> Un fondo è urbanizzato se, ai fini della prevista utilizzazione, vi è accesso sufficiente e le necessarie condotte d’acqua, d’energia e d’evacuazione dei liquami arrivano così vicine da rendere possibile un raccordo senza dispendio rilevante.
+
+<sup>2</sup> Le zone edificabili sono equipaggiate dall’ente pubblico nei termini previsti dal programma di urbanizzazione.[^art_19-1] Il diritto cantonale disciplina i contributi dei proprietari fondiari.
+
+<sup>3</sup> Se l’ente pubblico non urbanizza le zone edificabili nei termini previsti, deve permettere ai proprietari fondiari di provvedere da sé all’urbanizzazione dei fondi secondo i piani approvati dall’ente pubblico oppure di anticipare le spese d’urbanizzazione giusta il diritto cantonale.[^art_19-2]
+
+[^art_19-1]: Nuovo testo giusta il n. I della LF del 6 ott. 1995, in vigore dal 1° apr. 1996 (RU 1996 965 966; FF 1994 III 971).
+[^art_19-2]: Nuovo testo giusta il n. I della LF del 6 ott. 1995, in vigore dal 1° apr. 1996 (RU 1996 965 966; FF 1994 III 971).
+
+### Art. 20 Ricomposizione particellare <a id="art-20"></a>
+
+La ricomposizione particellare può essere ordinata d’ufficio ed anche eseguita, se i piani d’utilizzazione lo esigono.
+
+## Sezione 2: Effetti
+
+### Art. 21 Obbligatorietà e adattamento <a id="art-21"></a>
+
+<sup>1</sup> I piani d’utilizzazione vincolano ognuno.
+
+<sup>2</sup> In caso di notevole cambiamento delle circostanze, i piani d’utilizzazione sono riesaminati e, se necessario, adattati.
+
+### Art. 22 Autorizzazione edilizia <a id="art-22"></a>
+
+<sup>1</sup> Edifici o impianti possono essere costruiti o trasformati solo con l’autorizzazione dell’autorità.
+
+<sup>2</sup> L’autorizzazione è rilasciata solo se:
+
+- a. gli edifici o gli impianti sono conformi alla funzione prevista per la zona d’utilizzazione e
+- b. il fondo è urbanizzato.
+
+<sup>3</sup> Sono riservate le altre condizioni previste dal diritto federale e cantonale.
+
+### Art. 23 Eccezioni nelle zone edificabili <a id="art-23"></a>
+
+Il diritto cantonale disciplina le eccezioni nelle zone edificabili.
+
+### Art. 24[^art_24-1] Eccezioni per edifici e impianti fuori delle zone edificabili <a id="art-24"></a>
+
+In deroga all’articolo 22 capoverso 2 lettera a, possono essere rilasciate autorizzazioni per la costruzione o il cambiamento di destinazione di edifici o impianti, se:
+
+- a. la loro destinazione esige un’ubicazione fuori della zona edificabile, e
+- b. non vi si oppongono interessi preponderanti.
+
+[^art_24-1]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046; FF 1996 III 457).
+
+### Art. 24a[^art_24a-1] Cambiamenti di destinazione senza lavori di trasformazione <a id="art-24a"></a>
+
+fuori delle zone edificabili
+
+<sup>1</sup> Quando il cambiamento di destinazione di un edificio o di un impianto fuori delle zone edificabili non necessita lavori di trasformazione ai sensi dell’articolo 22 capoverso 1, l’autorizzazione è rilasciata se:
+
+- a. non ne deriva alcuna nuova ripercussione sul territorio, sull’urbanizzazione e sull’ambiente; e
+- b. esso non contravviene ad alcun altro atto normativo federale.
+
+<sup>2</sup> L’autorizzazione eccezionale è rilasciata con la riserva di una nuova decisione, presa d’ufficio, in caso di mutate condizioni.
+
+[^art_24a-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046; FF 1996 III 457).
+
+### Art. 24b[^art_24b-1] mAziende accessorie non agricole fuori delle zone edificabili <a id="art-24b"></a>
+
+<sup>1</sup> Se le aziende agricole non possono sussistere senza una fonte di reddito supplementare, è possibile autorizzare lavori di trasformazione degli edifici e impianti esistenti per installare un’azienda accessoria affine non agricola. Il requisito giusta l’articolo 24 lettera a non dev’essere soddisfatto.
+
+<sup>2</sup> L’azienda accessoria può essere utilizzata soltanto dal gestore dell’azienda agricola.
+
+<sup>3</sup> L’esistenza dell’azienda accessoria è menzionata nel registro fondiario.
+
+<sup>4</sup> Le aziende accessorie non agricole costituiscono parte integrante dell’azienda agricola e soggiacciono al divieto di divisione materiale e di frazionamento a tenore degli articoli 58-60 della legge federale del 4 ottobre 1991[^art_24b-2] sul diritto fondiario rurale.
+
+<sup>5</sup> Le disposizioni della legge federale sul diritto fondiario rurale concernenti le aziende accessorie non agricole non sono applicabili alle aziende accessorie di cui al presente articolo.
+
+[^art_24b-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046; FF 1996 III 457).
+[^art_24b-2]: RS 211.412.11
+
+### Art. 24c[^art_24c-1] Edifici e impianti esistenti fuori delle zone edificabili, <a id="art-24c"></a>
+
+non conformi alla destinazione della zona
+
+<sup>1</sup> Fuori delle zone edificabili, gli edifici e impianti utilizzabili in base alla loro destinazione ma non più conformi alla destinazione della zona, sono per principio protetti nella propria situazione di fatto.
+
+<sup>2</sup> Con l’autorizzazione dell’autorità competente, tali edifici e impianti possono essere rinnovati, trasformati parzialmente, ampliati con moderazione o ricostruiti, purché siano stati eretti o modificati legalmente. In ogni caso è fatta salva la compatibilità con le importanti esigenze della pianificazione territoriale.
+
+[^art_24c-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046; FF 1996 III 457).
+
+### Art. 24d[^art_24d-1] Eccezioni di diritto cantonale per edifici e impianti <a id="art-24d"></a>
+
+fuori delle zone edificabili
+
+<sup>1</sup> In edifici abitativi agricoli, conservati nella loro sostanza, il diritto cantonale può autorizzare un’utilizzazione a scopi abitativi extra-agricoli.
+
+<sup>2</sup> Il diritto cantonale può inoltre autorizzare il cambiamento totale di destinazione di edifici e impianti degni di protezione, se:
+
+- a. sono stati sottoposti a protezione dall’autorità competente; e
+- b. la loro conservazione a lungo termine non può essere assicurata in altro modo.
+
+<sup>3</sup> Le autorizzazioni secondo i capoversi 1 e 2 possono essere rilasciate soltanto se:
+
+- a. l’edificio o l’impianto non è più necessario all’utilizzazione anteriore, si presta all’utilizzazione prevista e non comporta un edificio sostitutivo che non sia necessario;
+- b. l’aspetto esterno e la struttura edilizia basilare restano sostanzialmente immutati;
+- c. è necessaria tutt’al più una leggera estensione dell’urbanizzazione esistente e il finanziamento di tutti i costi d’infrastruttura, causati dal cambiamento completo di destinazione dell’edificio o dell’impianto, sono ribaltati sul proprietario;
+- d. la coltivazione agricola dei terreni circostanti non è minacciata;
+- e. non vi si oppongono interessi preponderanti.
+
+[^art_24d-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046; FF 1996 III 457).
+
+## Sezione 3: Competenza e procedura
+
+### Art. 25 Competenze cantonali <a id="art-25"></a>
+
+<sup>1</sup> I Cantoni disciplinano competenza e procedura.
+
+<sup>1bis</sup> Essi stabiliscono i termini per le procedure necessarie a erigere, trasformare, mutare di destinazione edifici e impianti e ne disciplinano gli effetti.[^art_25-1]
+
+<sup>2</sup> Per tutti i progetti edilizi fuori delle zone edificabili, l’autorità cantonale competente decide se siano conformi alla zona o se un’eccezione possa essere autorizzata.
+
+<sup>17</sup>
+
+[^art_25-1]: Introdotto dal n. I della LF del 6 ott. 1995 (RU 1996 965; FF 1994 III 971). Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046; FF 1996 III 457).
+
+### Art. 25a[^art_25a-1] Principi della coordinazione <a id="art-25a"></a>
+
+<sup>1</sup> Qualora la costruzione o la trasformazione di un edificio o di un impianto necessiti decisioni di più autorità, occorre designare un’autorità responsabile di garantire una coordinazione sufficiente.
+
+<sup>2</sup> L’autorità responsabile della coordinazione:
+
+- a. può prendere le disposizioni necessarie per dirigere le procedure;
+- b. vigila affinché tutti i documenti del fascicolo della domanda siano pubblicati contemporaneamente;
+- c. raccoglie pareri circostanziati in merito al progetto presso tutte le autorità cantonali e federali che partecipano alla procedura;
+- d. provvede alla concordanza materiale e se possibile alla notificazione comune o simultanea delle decisioni.
+
+<sup>3</sup> Le decisioni non devono contenere contraddizioni.
+
+<sup>4</sup> Questi principi sono applicabili per analogia alla procedura dei piani d’utilizzazione.
+
+[^art_25a-1]: Introdotto dal n. I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997 (RU 1996 965 966; FF 1994 III 971).
+
+### Art. 26 Approvazione dei piani d’utilizzazione da parte dell’autorità <a id="art-26"></a>
+
+cantonale
+
+<sup>1</sup> Un’autorità cantonale approva i piani d’utilizzazione e le loro modificazioni.
+
+<sup>2</sup> Essa esamina se sono conformi con i piani direttori cantonali approvati dal Consiglio federale.
+
+<sup>3</sup> I piani d’utilizzazione diventano vincolanti approvati che siano dall’autorità cantonale.
+
+### Art. 27 Zone di pianificazione <a id="art-27"></a>
+
+<sup>1</sup> Se i piani d’utilizzazione mancano o devono essere modificati, l’autorità competente può stabilire zone di pianificazione per comprensori esattamente delimitati. All’interno delle zone di pianificazione nulla può essere intrapreso che possa rendere più ardua la pianificazione dell’utilizzazione.
+
+<sup>2</sup> Le zone di pianificazione possono essere stabilite per cinque anni al massimo; il diritto cantonale può prevedere una proroga.
+
+## Titolo terzo: Sussidi federali
+
+### Art. 28[^art_28-1] Partecipazione alle spese d’elaborazione dei piani direttori <a id="art-28"></a>
+
+<sup>1</sup> La Confederazione sussidia, nei limiti dei crediti stanziati, fino al 30 per cento le spese per i piani direttori.
+
+<sup>2</sup> L’Assemblea federale stanzia i mezzi finanziari mediante un credito d’impegno pluriennale.
+
+[^art_28-1]: Nuovo testo giusta il n. 14 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1).
+
+### Art. 29 Sussidi per le indennità conseguenti a misure di protezione <a id="art-29"></a>
+
+La Confederazione può sussidiare le indennità conseguenti a misure di protezione particolarmente importanti giusta l’articolo 17.
+
+### Art. 30 Presupposto per altri sussidi <a id="art-30"></a>
+
+I sussidi della Confederazione, previsti da altre leggi federali, per provvedimenti d’incidenza territoriale sono subordinati alla congruenza di questi con i piani direttori approvati.
+
+## Titolo quarto: Organizzazione
+
+### Art. 31 Uffici cantonali <a id="art-31"></a>
+
+I Cantoni istituiscono un ufficio per la pianificazione del territorio.
+
+### Art. 32 Ufficio federale per lo sviluppo territoriale[^art_32-1] <a id="art-32"></a>
+
+L’Ufficio federale per lo sviluppo territoriale è il servizio competente della Confederazione.
+
+[^art_32-1]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modificazione è stato tenuto conto in tutto il presente testo.
+
+## Titolo quinto: Protezione giuridica
+
+### Art. 33 Diritto cantonale <a id="art-33"></a>
+
+<sup>1</sup> I piani d’utilizzazione sono pubblicati.
+
+<sup>2</sup> Il diritto cantonale prevede almeno un rimedio di diritto contro le decisioni e i piani di utilizzazione fondati sulla presente legge e sulle sue disposizioni di applicazione cantonali e federali.
+
+<sup>3</sup> Il diritto cantonale garantisce:
+
+- a. la legittimazione a ricorrere, per lo meno nella stessa misura di quella prevista per il ricorso di diritto amministrativo al Tribunale federale;
+- b. il riesame completo da parte di almeno una istanza.
+
+<sup>4</sup> Per l’impugnazione di decisioni pronunciate da autorità cantonali e alle quali è applicabile l’articolo 25a capoverso 1, occorre prevedere autorità di ricorso uniche.[^art_33-1]
+
+[^art_33-1]: Introdotto dal n. I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997 (RU 1996 965 966; FF 1994 III 971).
+
+### Art. 34 Diritto federale <a id="art-34"></a>
+
+<sup>1</sup> Il ricorso di diritto amministrativo al Tribunale federale è ammesso contro le decisioni cantonali di ultima istanza concernenti indennità per restrizioni della proprietà (art. 5), conformità alla destinazione della zona di edifici o impianti fuori della zona edificabile nonché autorizzazioni ai sensi degli articoli 24-24d.[^art_34-1]
+
+<sup>2</sup> Cantoni e Comuni sono legittimati a ricorrere.
+
+<sup>3</sup> Le altre decisioni cantonali di ultima istanza sono definitive; è riservato il ricorso di diritto pubblico al Tribunale federale.
+
+[^art_34-1]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046; FF 1996 III 457).
+
+## Titolo sesto: Disposizioni finali
+
+### Art. 35 Termini per i piani direttori e d’utilizzazione <a id="art-35ter"></a>
+
+<sup>1</sup> I Cantoni provvedono affinché:
+
+- a. i piani direttori siano al più tardi presenti cinque anni dopo l’entrata in vigore della legge;
+- b. i piani d’utilizzazione siano elaborati in tempo utile, o comunque presenti otto anni dopo l’entrata in vigore della legge.
+
+<sup>2</sup> Il Consiglio federale può eccezionalmente prorogare il termine per i piani direttori.
+
+<sup>3</sup> I piani direttori e i piani d’utilizzazione cantonali vigenti al momento dell’entrata in vigore della presente legge rimangono validi secondo il diritto cantonale fintanto che non saranno approvati dall’autorità competente.
+
+### Art. 36 Misure introduttive dei Cantoni <a id="art-36"></a>
+
+<sup>1</sup> I Cantoni emanano le disposizioni necessarie all’applicazione della legge.
+
+<sup>2</sup> I governi cantonali sono autorizzati ad emanare ordinamenti provvisionali, in particolare a stabilire zone di pianificazione (art. 27) fintanto che il diritto cantonale non avrà designato altre autorità.
+
+<sup>3</sup> In assenza di zone edificabili e salvo diversa disposizione del diritto cantonale, il comprensorio già largamente edificato vale quale zona edificabile provvisoria.
+
+### Art. 37 Zone d’utilizzazione transitorie <a id="art-37"></a>
+
+<sup>1</sup> Ove territori agricoli particolarmente idonei, paesaggi o siti particolarmente significativi siano direttamente minacciati e ove entro un termine stabilito dal Consiglio federale non siano presi i provvedimenti necessari, il Consiglio federale può stabilire zone d’utilizzazione transitorie. Entro tali zone nulla può essere intrapreso che possa influire negativamente sulla pianificazione dell’utilizzazione.
+
+<sup>2</sup> Appena i piani d’utilizzazione sono presenti, il Consiglio federale abroga le zone di utilizzazione transitorie.
+
+### Art. 37a[^art_37a-1] Edifici e impianti utilizzati a scopi commerciali, esterni alla zona <a id="art-37a"></a>
+
+edificabile e non conformi alla destinazione della zona
+
+Il Consiglio federale stabilisce a quali condizioni sono autorizzati i cambiamenti di destinazione degli edifici e impianti utilizzati a scopi commerciali eretti prima del 1° gennaio 1980 o non più conformi alla destinazione della zona in seguito a modifica dei piani d’utilizzazione.
+
+[^art_37a-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046; FF 1996 III 457).
+
+### Art. 38 Modificazione della legge federale contro l’inquinamento delle <a id="art-38"></a>
+
+acque
+
+La legge federale dell’8 ottobre 1971[^art_38-1] contro l’inquinamento delle acque è modificata come segue:
+
+Art. 19
+
+…
+
+Art. 20
+
+…
+
+[^art_38-1]: [RU 1972 1120, 1980 1796, 1982 1961, 1984 1122 art. 66 n. 3, 1985 660 n. I 51, 1991 362 n. II 402 857 all. n. 19, 1992 288 all. n. 32. RU 1992 1860 art. 74]
+
+### Art. 39 Referendum e entrata in vigore <a id="art-39"></a>
+
+<sup>1</sup> La presente legge sottostà al referendum facoltativo.
+
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
