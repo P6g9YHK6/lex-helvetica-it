@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [722](722%20Approvvigionamento%20idrico/) | Approvvigionamento idrico | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="722%20Approvvigionamento%20idrico/722.300%20Legge%20sulle%20acque%20sotterranee.md">722.300</a> Legge sulle acque sotterranee</details> |
 | [723](723%20Opere%20di%20sistemazione%20dei%20corsi%20d%E2%80%99acqua/) | Opere di sistemazione dei corsi d’acqua | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="723%20Opere%20di%20sistemazione%20dei%20corsi%20d%E2%80%99acqua/723.110%20Decreto%20legislativo%20in%20aggiunta%20e%20a%20complemento%20della%20legge%20sui%20consorzi.md">723.110</a> Decreto legislativo in aggiunta e a complemento della legge sui consorzi</details> |
+| [726](726%20Strade%20pedonali%20e%20sentieri/) | Strade pedonali e sentieri | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="726%20Strade%20pedonali%20e%20sentieri/726.150%20Decreto%20esecutivo%20che%20istituisce%20misure%20d%E2%80%99applicazione%20alla%20legge%20federale%20sui%20percorsi%20pedonali%E2%80%A6%20%28LPS%29.md">726.150</a> Decreto esecutivo che istituisce misure d’applicazione alla legge federale sui percorsi pedonali e i sentieri (LPS)</details> |
