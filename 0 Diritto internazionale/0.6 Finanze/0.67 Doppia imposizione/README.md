@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -18,3 +18,4 @@
 | [0.672.959.82](0.672.959.82%20Convenzione%20con%20il%20Regno%20di%20Norvegia%20intesa%20a%20evitare%20i%20casi%20di%20doppia%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Convenzione del 7 dicembre 1956 tra la Confederazione Svizzera e il Regno di Norvegia intesa a evitare i casi di doppia imposizione in materia di imposte sulle successioni (con Protocollo finale) |  | 1957-07-03 | 1957-07-03 ([RU 1957 733](https://fedlex.data.admin.ch/eli/oc/1957/707_713_733)) |
 | [0.672.963.62](0.672.963.62%20Convenzione%20con%20il%20Regno%20dei%20Paesi%20Bassi%20intesa%20a%20evitare%20i%20casi%20di%20doppia%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Convenzione del 12 novembre 1951 tra la Confederazione Svizzera e il Regno dei Paesi Bassi intesa a evitare i casi di doppia imposizione in materia di imposte sulle successioni (con Protocollo finale) |  | 1952-01-09 | 1952-01-09 ([RU 1952 181](https://fedlex.data.admin.ch/eli/oc/1952/177_177_181)) |
 | [0.672.964.95](0.672.964.95%20Scambio%20di%20note%20con%20la%20Polonia%20concernente%20l%27imposizione%20delle%20imprese%20di%20navigazione%20marittima%E2%80%A6%20%281961%29.md) | Scambio di note del 13 giugno 1961 tra la Svizzera e la Polonia concernente l'imposizione delle imprese di navigazione marittima o aerea |  | 1961-06-13 | 1961-06-13 ([RU 1961 586](https://fedlex.data.admin.ch/eli/oc/1961/564_570_586)) |
+| [0.672.975.41](0.672.975.41%20Convenzione%20con%20Trinidad%20e%20Tobago%20intesa%20a%20evitare%20la%20doppia%20imposizione%20nel%20campo%20delle%20imposte%E2%80%A6%20%281973%29.md) | Convenzione del 1<sup>o</sup> febbraio 1973 tra la Svizzera e Trinidad e Tobago intesa a evitare la doppia imposizione nel campo delle imposte sul reddito |  | 1974-03-20 | 1974-03-20 ([RU 1974 922](https://fedlex.data.admin.ch/eli/oc/1974/921_922_922)) |
