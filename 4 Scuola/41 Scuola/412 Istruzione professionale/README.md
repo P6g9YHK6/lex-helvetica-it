@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -18,6 +18,7 @@
 | [412.101.220.06](412.101.220.06%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Impiegata%20di%20ristorazione-Impiegato%E2%80%A6%20%282004%29.md) | Ordinanza della SEFRI del 7 dicembre 2004 sulla formazione professionale di base Impiegata di ristorazione/Impiegato di ristorazione |  | 2005-01-01 | 2005-01-01 ([RU 2005 1035](https://fedlex.data.admin.ch/eli/oc/2005/127)) |
 | [412.101.220.07](412.101.220.07%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20di%20cucina-Addetto%20di%20cucina%20%282004%29.md) | Ordinanza della SEFRI del 7 dicembre 2004 sulla formazione professionale di base Addetta di cucina/Addetto di cucina |  | 2005-01-01 | 2005-01-01 ([RU 2005 1037](https://fedlex.data.admin.ch/eli/oc/2005/128)) |
 | [412.101.220.08](412.101.220.08%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20di%20ristorazione-Addetto%E2%80%A6%20%282004%29.md) | Ordinanza della SEFRI del 7 dicembre 2004 sulla formazione professionale di base Addetta di ristorazione/Addetto di ristorazione |  | 2005-01-01 | 2005-01-01 ([RU 2005 1039](https://fedlex.data.admin.ch/eli/oc/2005/129)) |
+| [412.101.220.10](412.101.220.10%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Informatica-Informatico%20%282004%29.md) | Ordinanza della SEFRI del 13 dicembre 2004 sulla formazione professionale di base Informatica/Informatico |  | 2005-01-01 | 2005-01-01 ([RU 2005 1589](https://fedlex.data.admin.ch/eli/oc/2005/242)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale%20%281998%29.md) | Ordinanza del 30 novembre 1998 sulla maturità professionale |  | 1999-01-01 | 2005-01-01 ([RU 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
 | [412.104.7](412.104.7%20Ordinanza%20concernente%20l%27Istituto%20pedagogico%20svizzero%20di%20formazione%20professionale.md) | Ordinanza del 7 settembre 1983 concernente l'Istituto pedagogico svizzero di formazione professionale |  | 1983-10-01 | 2001-04-01 ([RU 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
 | [412.106.0](412.106.0%20Ordinanza%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20delle%20scuole%20specializzate%20superiori%E2%80%A6.md) | Ordinanza del 15 marzo 2001 concernente le esigenze minime per il riconoscimento delle scuole specializzate superiori di tecnica |  | 2001-04-01 | 2001-04-01 ([RU 2001 1167](https://fedlex.data.admin.ch/eli/oc/2001/171)) |
