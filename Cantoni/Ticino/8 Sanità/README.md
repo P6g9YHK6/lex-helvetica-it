@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Settori
 
@@ -10,4 +10,5 @@
 |---|---|---|
 | [81](81%20Ospedali%2C%20professioni%20sanitarie/) | Ospedali, professioni sanitarie | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="81%20Ospedali%2C%20professioni%20sanitarie/811%20Stabilimenti%20ospedalieri/">811</a> Stabilimenti ospedalieri (2)<br>📂 <a href="81%20Ospedali%2C%20professioni%20sanitarie/813%20Professioni%20sanitarie/">813</a> Professioni sanitarie (1)</details> |
 | [84](84%20Lavoro/) | Lavoro | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="84%20Lavoro/843%20Protezione%20dei%20lavoratori/">843</a> Protezione dei lavoratori (1)</details> |
+| [85](85%20Assicurazioni%20sociali/) | Assicurazioni sociali | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="85%20Assicurazioni%20sociali/851%20Assicurazione%20vecchiaia%20e%20superstiti%2C%20invalidit%C3%A0/">851</a> Assicurazione vecchiaia e superstiti, invalidità (1)</details> |
 | [86](86%20Abitazione/) | Abitazione | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="86%20Abitazione/862%20Miglioramento%20delle%20condizioni%20di%20abitazione/">862</a> Miglioramento delle condizioni di abitazione (1)</details> |
