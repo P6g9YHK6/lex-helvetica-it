@@ -1,0 +1,11 @@
+# 📂 TI 64: Imposte
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [643](643%20Imposte%20di%20culto/) | Imposte di culto | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="643%20Imposte%20di%20culto/643.100%20Decreto%20legislativo%20concernente%20l%E2%80%99%20imposta%20di%20culto%20delle%20Parrocchie%20e%20delle%20Comunit%C3%A0%20regionali%E2%80%A6.md">643.100</a> Decreto legislativo concernente l’ imposta di culto delle Parrocchie e delle Comunità regionali della Chiesa evangelica riformata</details> |
