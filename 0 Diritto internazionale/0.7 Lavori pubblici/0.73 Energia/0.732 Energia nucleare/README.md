@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -15,3 +15,4 @@
 | [0.732.211.36](0.732.211.36%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20federale%E2%80%A6%20%28con%20All.%29.md) | Accordo del 10 agosto 1982 tra il Governo della Confederazione Svizzera e il Governo della Repubblica federale di Germania sull'informazione reciproca per la costruzione e l'esercizio di impianti nucleari vicini al confine (con All.) |  | 1983-09-19 | 1983-09-19 ([RU 1983 1335](https://fedlex.data.admin.ch/eli/oc/1983/1335_1335_1335)) |
 | [0.732.321.36](0.732.321.36%20Convenzione%20tra%20il%20Consiglio%20federale%20e%20il%20Governo%20della%20Repubblica%20federale%20di%20Germania%E2%80%A6%20%281978%29.md) | Convenzione del 31 maggio 1978 tra il Consiglio federale e il Governo della Repubblica federale di Germania sulla radioprotezione in caso di emergenza |  | 1979-01-10 | 1988-03-25 ([RU 1988 779](https://fedlex.data.admin.ch/eli/oc/1988/779_779_779)) |
 | [0.732.321.361](0.732.321.361%20Scambio%20di%20note%20con%20la%20Repubblica%20federale%20di%20Germania%20concernente%20l%27applicazione%E2%80%A6%20%281986%29.md) | Scambio di note del 25 luglio 1986 tra la Svizzera e la Repubblica federale di Germania concernente l'applicazione della Convenzione del 31 maggio 1978/15 febbraio 1980/25 luglio 1986 sulla radioprotezione in caso di emergenza |  | 1988-03-25 | 1988-03-25 ([RU 1988 781](https://fedlex.data.admin.ch/eli/oc/1988/781_781_781)) |
+| [0.732.915.8](0.732.915.8%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%28con%20All.%20e%20Scambio%20di%20lettere%29.md) | Accordo del 28 gennaio 1986 tra il Governo della Confederazione Svizzera e il Governo dell'Australia concernente l'impiego pacifico dell'energia nucleare (con All. e Scambio di lettere) |  | 1988-07-27 | 1988-07-27 ([RU 1988 1385](https://fedlex.data.admin.ch/eli/oc/1988/1385_1385_1385)) |
