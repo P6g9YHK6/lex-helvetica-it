@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
+| [11](11%20Stemma/) | Stemma | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="11%20Stemma/110.100%20Legge%20sui%20colori%20e%20sigillo%20del%20Cantone.md">110.100</a> Legge sui colori e sigillo del Cantone<br>📄 <a href="11%20Stemma/110.110%20Decreto%20esecutivo%20concernente%20i%20colori%20e%20sigillo%20del%20Cantone.md">110.110</a> Decreto esecutivo concernente i colori e sigillo del Cantone</details> |
 | [12](12%20Rapporti%20con%20Confederazione%20e%20Cantoni/) | Rapporti con Confederazione e Cantoni | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="12%20Rapporti%20con%20Confederazione%20e%20Cantoni/120.200%20Convenzione%20sulla%20Conferenza%20dei%20Governi%20cantonali.md">120.200</a> Convenzione sulla Conferenza dei Governi cantonali</details> |
 | [13](13%20Rapporti%20con%20l%27estero/) | Rapporti con l'estero | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="13%20Rapporti%20con%20l%27estero/130.100%20Decreto%20legislativo%20concernente%20lo%20stanziamento%20di%20un%20credito%20quadro%20per%20la%20cooperazione%E2%80%A6.md">130.100</a> Decreto legislativo concernente lo stanziamento di un credito quadro per la cooperazione transfrontaliera<br>📄 <a href="13%20Rapporti%20con%20l%27estero/130.200%20Decreto%20legislativo%20concernente%20la%20nuova%20regolamentazione%20dei%20rapporti%20tra%20il%20Cantone%20Ticino%E2%80%A6.md">130.200</a> Decreto legislativo concernente la nuova regolamentazione dei rapporti tra il Cantone Ticino e il Comune di Campione d’Italia<br>📄 <a href="13%20Rapporti%20con%20l%27estero/130.350%20Regolamento%20concernente%20la%20cooperazione%20allo%20sviluppo%20e%20l%E2%80%99aiuto%20umanitario%20internazionale.md">130.350</a> Regolamento concernente la cooperazione allo sviluppo e l’aiuto umanitario internazionale</details> |
 | [14](14%20Cittadinanza%2C%20domicilio%2C%20dimora/) | Cittadinanza, domicilio, dimora | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="14%20Cittadinanza%2C%20domicilio%2C%20dimora/144%20Controllo%20degli%20abitanti/">144</a> Controllo degli abitanti (2)</details> |
