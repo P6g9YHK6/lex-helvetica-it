@@ -1,0 +1,11 @@
+# 📂 RS 0.8: Sanità - Lavoro - Sicurezza sociale
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [0.85](0.85%20Assistenza/) | Assistenza | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.85%20Assistenza/0.854.945.4%20Dichiarazione%20con%20il%20Regno%20d%27Italia%20per%20l%27assistenza%20gratuita%20reciproca%20a%20malati%20poveri%20%281875%29.md">0.854.945.4</a> Dichiarazione del 6/15 ottobre 1875 fra la Confederazione Svizzera e il Regno d&#x27;Italia per l&#x27;assistenza gratuita reciproca a malati poveri</details> |
