@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 124](https://img.shields.io/badge/Atti-124-A3261F)
+![Atti: 125](https://img.shields.io/badge/Atti-125-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.748.0](0.748.0%20Convenzione%20relativa%20all%27aviazione%20civile%20internazionale%20%281944%29.md) | Convenzione del 7 dicembre 1944 relativa all'aviazione civile internazionale |  | 1947-04-04 | 2002-11-28 ([RU 2004 3999](https://fedlex.data.admin.ch/eli/oc/2004/580)) |
+| [0.748.05](0.748.05%20Convenzione%20internazionale%20di%20cooperazione%20per%20la%20sicurezza%20della%20navigazione%20aerea%E2%80%A6%20%28con%20all.%29.md) | Convenzione internazionale del 13 dicembre 1960 di cooperazione per la sicurezza della navigazione aerea «EUROCONTROL» (con all.) |  | 1992-07-01 | 2004-02-25 ([RU 2004 3183](https://fedlex.data.admin.ch/eli/oc/2004/403)) |
 | [0.748.095.14](0.748.095.14%20Scambio%20di%20note%20con%20il%20Liechtenstein%20relativo%20alla%20collaborazione%20tra%20le%20autorit%C3%A0%20svizzere%E2%80%A6%20%282003%29.md) | Scambio di note del 27 gennaio 2003 tra la Svizzera e il Liechtenstein relativo alla collaborazione tra le autorità svizzere e liechtensteinensi in materia di aviazione civile (con allegati) |  | 2003-01-27 | 2003-01-27 ([RU 2003 3431](https://fedlex.data.admin.ch/eli/oc/2003/487)) |
 | [0.748.095.141](0.748.095.141%20Scambio%20di%20note%20dei%201%C2%B0-9%20maggio%202000%20con%20il%20Principato%20del%20Liechtenstein%20per%20disciplinare%E2%80%A6%20%282000%29.md) | Scambio di note dei 1°/9 maggio 2000 tra la Svizzera e il Principato del Liechtenstein per disciplinare il sorvolo del territorio del Liechtenstein da parte di aeromobili militari e altri aeromobili di Stato |  | 2000-05-09 | 2000-05-09 ([RU 2001 2895](https://fedlex.data.admin.ch/eli/oc/2001/434)) |
 | [0.748.125.194.54](0.748.125.194.54%20Accordo%20con%20la%20Repubblica%20Italiana%20concernente%20il%20coordinamento%20delle%20operazioni%20di%20ricerca%E2%80%A6%20%281986%29.md) | Accordo del 27 ottobre 1986 tra la Confederazione Svizzera e la Repubblica Italiana concernente il coordinamento delle operazioni di ricerca e soccorso di aeromobili |  | 1994-07-01 | 1994-07-01 ([RU 1995 3170](https://fedlex.data.admin.ch/eli/oc/1995/3170_3170_3170)) |
