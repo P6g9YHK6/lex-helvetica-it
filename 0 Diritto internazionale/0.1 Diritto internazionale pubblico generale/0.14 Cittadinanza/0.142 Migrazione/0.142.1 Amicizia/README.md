@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 104](https://img.shields.io/badge/Atti-104-A3261F)
+![Atti: 105](https://img.shields.io/badge/Atti-105-A3261F)
 
 ## Settori
 
@@ -80,6 +80,7 @@
 | [0.142.114.548](0.142.114.548%20Accordo%20con%20l%27Italia%20relativo%20all%27emigrazione%20dei%20lavoratori%20italiani%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Accordo del 10 agosto 1964 fra la Svizzera e l'Italia relativo all'emigrazione dei lavoratori italiani in Svizzera (con Protocollo finale) |  | 1965-04-22 | 1965-04-22 ([RU 1965 399](https://fedlex.data.admin.ch/eli/oc/1965/397_405_399)) |
 | [0.142.114.631](0.142.114.631%20Trattato%20di%20domicilio%20e%20di%20commercio%20con%20il%20Giappone%20%28con%20Protocollo%20verbale%20di%20firma%29.md) | Trattato di domicilio e di commercio del 21 giugno 1911 fra la Svizzera e il Giappone (con Protocollo verbale di firma) |  | 1911-12-21 | 1911-12-21 ([RU 28 63](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
 | [0.142.114.872](0.142.114.872%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Lettonia%20concernente%20la%20soppressione%20reciproca%E2%80%A6%20%281997%29.md) | Accordo del 23 dicembre 1997 tra il Consiglio federale svizzero e il Governo della Repubblica di Lettonia concernente la soppressione reciproca dell'obbligo del visto |  | 1998-01-22 | 1998-01-22 ([RU 2000 2661](https://fedlex.data.admin.ch/eli/oc/2000/431)) |
+| [0.142.114.879](0.142.114.879%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Lettonia%20concernente%20la%20riammissione%20di%20persone%E2%80%A6%20%28con%20prot.%29.md) | Accordo del 23 dicembre 1997 tra il Consiglio federale svizzero e il Governo della Repubblica di Lettonia concernente la riammissione di persone senza dimora autorizzata (Accordo sulla riammissione) (con prot.) |  | 1998-01-22 | 1998-01-22 ([RU 2001 406](https://fedlex.data.admin.ch/eli/oc/2001/79)) |
 | [0.142.114.891](0.142.114.891%20Scambio%20di%20note%20concernente%20il%20riconoscimento%20del%20Libano%20%281945%29.md) | Scambio di note del 3 dicembre 1945 concernente il riconoscimento del Libano |  | 1945-12-03 | 1945-12-03 ([RU 62 602](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
 | [0.142.114.941](0.142.114.941%20Trattato%20di%20amicizia%20e%20di%20commercio%20con%20la%20Repubblica%20di%20Liberia%20%281963%29.md) | Trattato di amicizia e di commercio del 23 luglio 1963 tra la Confederazione Svizzera e la Repubblica di Liberia |  | 1964-09-22 | 1964-09-22 ([RU 1965 383](https://fedlex.data.admin.ch/eli/oc/1965/381_389_383)) |
 | [0.142.115.141](0.142.115.141%20Trattato%20di%20domicilio%20con%20il%20Principato%20di%20Liechtenstein%20%281874%29.md) | Trattato di domicilio del 6 luglio 1874 tra la Svizzera e il Principato di Liechtenstein |  | 1875-01-29 | 1875-01-29 ([RU 1 453](https://fedlex.data.admin.ch/eli/oc/1/452_414_453)) |
