@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -20,3 +20,4 @@
 | [720.290](720.290%20Accordo%20di%20reciprocit%C3%A0%20fra%20il%20Cantone%20di%20Uri%20e%20il%20Cantone%20dei%20Grigioni%20circa%20l%27esenzione%20dalle%E2%80%A6.md) | Accordo di reciprocità fra il Cantone di Uri e il Cantone dei Grigioni circa l'esenzione dalle imposte sulle successioni e sulle donazioni |  | 1994-12-19 | 1994-12-19 |
 | [720.300](720.300%20Accordo%20di%20reciprocit%C3%A0%20concernente%20l%27esenzione%20dalle%20imposte%20sulle%20successioni%20e%20sulle%20donazioni.md) | Accordo di reciprocità concernente l'esenzione dalle imposte sulle successioni e sulle donazioni |  | 1998-04-21 | 1998-04-21 |
 | [720.310](720.310%20Accordo%20di%20reciprocit%C3%A0%20fra%20il%20Consiglio%20di%20Stato%20del%20Cantone%20di%20Argovia%20e%20il%20Governo%20del%20Cantone%E2%80%A6.md) | Accordo di reciprocità fra il Consiglio di Stato del Cantone di Argovia e il Governo del Cantone dei Grigioni circa l'esenzione dalle imposte sulle successioni e sulle donazioni |  | 1999-01-01 | 1999-01-01 |
+| [720.350](720.350%20Legge%20sul%20conguaglio%20finanziario%20intercomunale%20%28LCF%29.md) | Legge sul conguaglio finanziario intercomunale | LCF | 1999-02-07 | 1999-02-07 |
