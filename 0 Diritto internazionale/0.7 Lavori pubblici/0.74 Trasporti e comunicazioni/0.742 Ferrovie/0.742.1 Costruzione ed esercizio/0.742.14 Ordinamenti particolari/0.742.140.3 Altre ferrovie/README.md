@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.742.140.313.64](0.742.140.313.64%20Trattato%20con%20il%20Granducato%20di%20Baden%20per%20la%20congiunzione%20delle%20rispettive%20ferrovie%20presso%E2%80%A6%20%281875%29.md) | Trattato del 21 maggio 1875 tra la Svizzera e il Granducato di Baden per la congiunzione delle rispettive ferrovie presso Sciaffusa e presso Stühlingen |  | 1875-12-28 | 1985-10-07 ([RU 1985 1618](https://fedlex.data.admin.ch/eli/oc/1985/1618_1618_1618)) |
 | [0.742.140.313.67](0.742.140.313.67%20Accordo%20riguardante%20le%20linee%20ferroviarie%20germaniche%20su%20territorio%20svizzero%20%281953%29.md) | Accordo del 25 agosto 1953 riguardante le linee ferroviarie germaniche su territorio svizzero |  | 1953-09-01 | 1953-09-01 ([RU 1973 907](https://fedlex.data.admin.ch/eli/oc/1973/907_907_907)) |
 | [0.742.140.313.68](0.742.140.313.68%20Accordo%20concernente%20le%20ferrovie%20svizzere%20su%20territorio%20germanico%20%281967%29.md) | Accordo del 25 aprile 1967 concernente le ferrovie svizzere su territorio germanico |  | 1967-05-01 | 1967-05-01 ([RU 1989 1159](https://fedlex.data.admin.ch/eli/oc/1989/1159_1159_1159)) |
 | [0.742.140.316.32](0.742.140.316.32%20Accordo%20con%20la%20Repubblica%20d%27Austria%20concernente%20il%20finanziamento%20della%20sistemazione%E2%80%A6%20%28Buchs-Salzburg%29.md) | Accordo del 22 luglio 1957 tra la Confederazione Svizzera e la Repubblica d'Austria concernente il finanziamento della sistemazione della linea dell'Arlberg (Buchs-Salzburg) |  | 1957-10-21 | 1957-10-21 ([RU 1957 929](https://fedlex.data.admin.ch/eli/oc/1957/895_905_929)) |
