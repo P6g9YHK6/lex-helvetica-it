@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [935.5](935.5%20Lotterie%2C%20scommesse%2C%20case%20da%20giuoco/) | Lotterie, scommesse, case da giuoco | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="935.5%20Lotterie%2C%20scommesse%2C%20case%20da%20giuoco/935.52%20Legge%20federale%20sul%20gioco%20d%27azzardo%20e%20sulle%20case%20da%20gioco%20%28Legge%20sulle%20case%20da%20gioco%2C%20LCG%29.md">935.52</a> Legge federale del 18 dicembre 1998 sul gioco d&#x27;azzardo e sulle case da gioco (Legge sulle case da gioco, LCG)</details> |
+| [935.5](935.5%20Lotterie%2C%20scommesse%2C%20case%20da%20giuoco/) | Lotterie, scommesse, case da giuoco | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="935.5%20Lotterie%2C%20scommesse%2C%20case%20da%20giuoco/935.52%20Legge%20federale%20sul%20gioco%20d%27azzardo%20e%20sulle%20case%20da%20gioco%20%28Legge%20sulle%20case%20da%20gioco%2C%20LCG%29.md">935.52</a> Legge federale del 18 dicembre 1998 sul gioco d&#x27;azzardo e sulle case da gioco (Legge sulle case da gioco, LCG)<br>📄 <a href="935.5%20Lotterie%2C%20scommesse%2C%20case%20da%20giuoco/935.521%20Ordinanza%20sul%20gioco%20d%27azzardo%20e%20le%20case%20da%20gioco%20%28Ordinanza%20sulle%20case%20da%20gioco%2C%20OCG%29.md">935.521</a> Ordinanza del 23 febbraio 2000 sul gioco d&#x27;azzardo e le case da gioco (Ordinanza sulle case da gioco, OCG)</details> |
 | [935.8](935.8%20Professioni%20nell%27ambito%20della%20sanit%C3%A0/) | Professioni nell'ambito della sanità | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="935.8%20Professioni%20nell%27ambito%20della%20sanit%C3%A0/935.81%20Concordato%20sulle%20imprese%20di%20sicurezza.md">935.81</a> Concordato del 18 ottobre 1996 sulle imprese di sicurezza </details> |
