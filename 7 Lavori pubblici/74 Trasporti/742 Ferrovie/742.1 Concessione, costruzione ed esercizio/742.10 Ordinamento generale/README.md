@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -11,3 +11,4 @@
 | [742.101](742.101%20Legge%20federale%20sulle%20ferrovie%20%28Lferr%29.md) | Legge federale del 20 dicembre 1957 sulle ferrovie (Lferr) | Lferr | 1958-07-01 | 2001-01-01 ([RU 2000 2355](https://fedlex.data.admin.ch/eli/oc/2000/374)) |
 | [742.101.2](742.101.2%20Ordinanza%20sulle%20quote%20cantonali%20di%20partecipazione%20alle%20indennit%C3%A0%20e%20agli%20aiuti%20finanziari%E2%80%A6%20%28OQC%29.md) | Ordinanza del 18 dicembre 1995 sulle quote cantonali di partecipazione alle indennità e agli aiuti finanziari destinati al traffico regionale (OQC) | OQC | 1996-01-01 | 2000-03-01 ([RU 2000 1035](https://fedlex.data.admin.ch/eli/oc/2000/162)) |
 | [742.102](742.102%20Ordinanza%20sugli%20emolumenti%20per%20i%20trasporti%20pubblici%20%28OEm-TP%29.md) | Ordinanza del 25 novembre 1998 sugli emolumenti per i trasporti pubblici (OEm-TP) | OEm-TP | 1999-01-01 | 2000-03-01 ([RU 2000 741](https://fedlex.data.admin.ch/eli/oc/2000/124)) |
+| [742.104.1](742.104.1%20Ordinanza%20sulla%20costruzione%20di%20una%20ferrovia%20transalpina%20%28Ordinanza%20sul%20transito%20alpino%2C%20OTrAl%29.md) | Ordinanza del 28 febbraio 2001 sulla costruzione di una ferrovia transalpina (Ordinanza sul transito alpino, OTrAl) | OTrAl | 2001-03-01 | 2001-03-01 ([RU 2001 985](https://fedlex.data.admin.ch/eli/oc/2001/138)) |
