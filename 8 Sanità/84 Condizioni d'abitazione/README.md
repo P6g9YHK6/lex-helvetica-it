@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [842](842%20Legge%20federale%20che%20promuove%20un%27offerta%20di%20alloggi%20a%20pigioni%20e%20prezzi%20moderati%20%28Legge%E2%80%A6.md) | Legge federale del 21 marzo 2003 che promuove un'offerta di alloggi a pigioni e prezzi moderati (Legge sulla promozione dell'alloggio, LPrA) | LPrA | 2003-10-01 | 2003-10-01 ([RU 2003 3083](https://fedlex.data.admin.ch/eli/oc/2003/423)) |
 | [842.1](842.1%20Ordinanza%20concernente%20la%20promozione%20di%20alloggi%20a%20pigioni%20e%20prezzi%20moderati%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 26 novembre 2003 concernente la promozione di alloggi a pigioni e prezzi moderati (Ordinanza sulla promozione dell'alloggio, OPrA) | OPrA | 2004-02-01 | 2004-02-01 ([RU 2004 551](https://fedlex.data.admin.ch/eli/oc/2004/38)) |
+| [842.11](842.11%20Ordinanza%20del%20DFE%20concernente%20l%E2%80%99importo%20minimo%20degli%20investimenti%20e%20dei%20costi%20computabili%E2%80%A6.md) | Ordinanza del DFE concernente l’importo minimo degli investimenti e dei costi computabili degli immobili |  | 2004-02-01 | 2004-02-01 ([RU 2004 657](https://fedlex.data.admin.ch/eli/oc/2004/59)) |
 | [843](843%20Legge%20federale%20che%20promuove%20la%20costruzione%20d%27abitazioni%20e%20l%27accesso%20alla%20loro%20propriet%C3%A0%20%28LCAP%29.md) | Legge federale del 4 ottobre 1974 che promuove la costruzione d'abitazioni e l'accesso alla loro proprietà (LCAP) | LCAP | 1975-01-01 | 2003-10-01 ([RU 2003 3098](https://fedlex.data.admin.ch/eli/oc/2003/424)) |
 | [843.1](843.1%20Ordinanza%20relativa%20alla%20legge%20federale%20che%20promuove%20la%20costruzione%20di%20abitazioni%20e%20l%27accesso%E2%80%A6%20%28OLCAP%29.md) | Ordinanza del 30 novembre 1981 relativa alla legge federale che promuove la costruzione di abitazioni e l'accesso alla loro proprietà (OLCAP) | OLCAP | 1982-01-01 | 2001-01-01 ([RU 2000 2924](https://fedlex.data.admin.ch/eli/oc/2000/516)) |
 | [844](844%20Legge%20federale%20per%20il%20miglioramento%20delle%20condizioni%20d%27abitazione%20nelle%20regioni%20di%20montagna%20%28LMAM%29.md) | Legge federale del 20 marzo 1970 per il miglioramento delle condizioni d'abitazione nelle regioni di montagna | LMAM | 1971-01-01 | 2001-05-15 ([RU 2001 1406](https://fedlex.data.admin.ch/eli/oc/2001/197)) |
