@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.812.121.925.4](0.812.121.925.4%20Accordo%20con%20la%20Cina%20circa%20il%20traffico%20degli%20stupefacenti%20tra%20i%20due%20paesi%20%281927%29.md) | Accordo del 12 aprile 1927 tra la Svizzera e la Cina circa il traffico degli stupefacenti tra i due paesi |  | 1927-04-12 | 1927-04-12 ([RU 43 365](https://fedlex.data.admin.ch/eli/oc/43/355_371_365)) |
+| [0.812.121.933.6](0.812.121.933.6%20Scambio%20di%20note%20tra%20il%20Governo%20svizzero%20e%20il%20Governo%20degli%20Stati%20Uniti%20d%27America%20per%20lo%20scambio%E2%80%A6%20%281929%29.md) | Scambio di note del 15/16 novembre 1929 tra il Governo svizzero e il Governo degli Stati Uniti d'America per lo scambio diretto d'informazioni e di prove tra le Autorità svizzere ed americane incaricate di applicare la legislazione sugli stupefacenti |  | 1929-11-16 | 1929-11-16 ([RU 46 68](https://fedlex.data.admin.ch/eli/oc/46/64_64_68)) |
