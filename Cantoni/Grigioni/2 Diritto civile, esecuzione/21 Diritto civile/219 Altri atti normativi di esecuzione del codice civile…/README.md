@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [219.400](219.400%20Disposizioni%20esecutive%20cantonali%20del%20regolamento%20federale%20concernente%20il%20pegno%20sul%20bestiame.md) | Disposizioni esecutive cantonali del regolamento federale del 30 ottobre 1917 concernente il pegno sul bestiame |  | 1994-10-01 | 1994-10-01 |
+| [219.600](219.600%20Ordinanza%20d%27esecuzione%20concernente%20il%20registro%20di%20commercio.md) | Ordinanza d'esecuzione concernente il registro di commercio |  | 1995-02-28 | 1995-02-28 |
