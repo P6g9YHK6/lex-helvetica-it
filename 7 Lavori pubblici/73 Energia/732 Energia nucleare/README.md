@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [732.01](732.01%20Decreto%20federale%20concernente%20la%20legge%20sull%27energia%20nucleare.md) | Decreto federale del 6 ottobre 1978 concernente la legge sull'energia nucleare |  | 1979-07-01 | 2001-01-01 ([RU 2001 283](https://fedlex.data.admin.ch/eli/oc/2001/57)) |
 | [732.013](732.013%20Ordinanza%20concernente%20il%20fondo%20per%20lo%20spegnimento%20di%20impianti%20nucleari%20%28Ordinanza%20concernente%E2%80%A6.md) | Ordinanza del 5 dicembre 1983 concernente il fondo per lo spegnimento di impianti nucleari (Ordinanza concernente il fondo di spegnimento, OFSpe) | OFSpe | 1984-01-01 | 2001-01-01 ([RU 2001 78](https://fedlex.data.admin.ch/eli/oc/2001/14)) |
 | [732.014](732.014%20Ordinanza%20sul%20Fondo%20di%20smaltimento%20delle%20scorie%20radioattive%20prodotte%20dalle%20centrali%20nucleari%E2%80%A6.md) | Ordinanza del 6 marzo 2000 sul Fondo di smaltimento delle scorie radioattive prodotte dalle centrali nucleari (Ordinanza sul Fondo di smaltimento, OFSma) | OFSma | 2000-04-01 | 2001-01-01 ([RU 2000 1027](https://fedlex.data.admin.ch/eli/oc/2000/159)) |
+| [732.014.1](732.014.1%20Regolamento%20del%20DATEC%20concernente%20il%20Fondo%20per%20lo%20smaltimento%20delle%20scorie%20radioattive%20prodotte%E2%80%A6.md) | Regolamento del DATEC del 15 ottobre 2001 concernente il Fondo per lo smaltimento delle scorie radioattive prodotte dalle centrali nucleari |  | 2001-01-01 | 2001-01-01 ([RU 2002 66](https://fedlex.data.admin.ch/eli/oc/2002/13)) |
 | [732.11](732.11%20Ordinanza%20sulle%20definizioni%20e%20le%20autorizzazioni%20nel%20campo%E2%80%A6%20%28Ordinanza%20sull%27energia%20nucleare%2C%20OENu%29.md) | Ordinanza del 18 gennaio 1984 sulle definizioni e le autorizzazioni nel campo dell'energia nucleare (Ordinanza sull'energia nucleare, OENu) | OENu | 1984-03-01 | 2001-01-01 ([RU 2001 131](https://fedlex.data.admin.ch/eli/oc/2001/27)) |
 | [732.44](732.44%20Legge%20federale%20sulla%20responsabilit%C3%A0%20civile%20in%20materia%20nucleare%20%28LRCN%29.md) | Legge federale del 18 marzo 1983 sulla responsabilità civile in materia nucleare (LRCN) | LRCN | 1984-01-01 | 2001-01-01 ([RU 2000 2355](https://fedlex.data.admin.ch/eli/oc/2000/374)) |
 | [732.441](732.441%20Ordinanza%20sulla%20responsabilit%C3%A0%20civile%20in%20materia%20nucleare%20%28ORCN%29.md) | Ordinanza del 5 dicembre 1983 sulla responsabilità civile in materia nucleare (ORCN) | ORCN | 1984-01-01 | 2001-01-01 ([RU 2001 322](https://fedlex.data.admin.ch/eli/oc/2001/70)) |
