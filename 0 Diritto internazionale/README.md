@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1280](https://img.shields.io/badge/Atti-1280-A3261F)
+![Atti: 1281](https://img.shields.io/badge/Atti-1281-A3261F)
 
 ## Settori
 
@@ -15,5 +15,5 @@
 | [0.5](0.5%20Guerra%20e%20neutralit%C3%A0/) | Guerra e neutralità | <details><summary>17 atti, mostra il contenuto</summary>📂 <a href="0.5%20Guerra%20e%20neutralit%C3%A0/0.51%20Difesa%20militare/">0.51</a> Difesa militare (16)<br>📂 <a href="0.5%20Guerra%20e%20neutralit%C3%A0/0.52%20Protezione%20della%20popolazione%20e%20protezione%20civile/">0.52</a> Protezione della popolazione e protezione civile (1)</details> |
 | [0.6](0.6%20Finanze/) | Finanze | <details><summary>229 atti, mostra il contenuto</summary>📂 <a href="0.6%20Finanze/0.63%20Dogane/">0.63</a> Dogane (178)<br>📂 <a href="0.6%20Finanze/0.64%20Imposte/">0.64</a> Imposte (5)<br>📂 <a href="0.6%20Finanze/0.67%20Doppia%20imposizione/">0.67</a> Doppia imposizione (46)</details> |
 | [0.7](0.7%20Lavori%20pubblici/) | Lavori pubblici - Energie - Trasporti e comunicazioni | <details><summary>246 atti, mostra il contenuto</summary>📂 <a href="0.7%20Lavori%20pubblici/0.72%20Lavori%20pubblici/">0.72</a> Lavori pubblici (22)<br>📂 <a href="0.7%20Lavori%20pubblici/0.73%20Energia/">0.73</a> Energia (15)<br>📂 <a href="0.7%20Lavori%20pubblici/0.74%20Trasporti%20e%20comunicazioni/">0.74</a> Trasporti e comunicazioni (188)<br>📂 <a href="0.7%20Lavori%20pubblici/0.78%20Poste%20e%20telecomunicazioni/">0.78</a> Poste e telecomunicazioni (21)</details> |
-| [0.8](0.8%20Sanit%C3%A0/) | Sanità - Lavoro - Sicurezza sociale | <details><summary>134 atti, mostra il contenuto</summary>📂 <a href="0.8%20Sanit%C3%A0/0.81%20Sanit%C3%A0/">0.81</a> Sanità (41)<br>📂 <a href="0.8%20Sanit%C3%A0/0.83%20Sicurezza%20sociale/">0.83</a> Sicurezza sociale (89)<br>📂 <a href="0.8%20Sanit%C3%A0/0.85%20Assistenza/">0.85</a> Assistenza (4)</details> |
+| [0.8](0.8%20Sanit%C3%A0/) | Sanità - Lavoro - Sicurezza sociale | <details><summary>135 atti, mostra il contenuto</summary>📂 <a href="0.8%20Sanit%C3%A0/0.81%20Sanit%C3%A0/">0.81</a> Sanità (41)<br>📂 <a href="0.8%20Sanit%C3%A0/0.83%20Sicurezza%20sociale/">0.83</a> Sicurezza sociale (90)<br>📂 <a href="0.8%20Sanit%C3%A0/0.85%20Assistenza/">0.85</a> Assistenza (4)</details> |
 | [0.9](0.9%20Economia/) | Economia - Cooperazione tecnica | <details><summary>253 atti, mostra il contenuto</summary>📂 <a href="0.9%20Economia/0.91%20Agricoltura/">0.91</a> Agricoltura (9)<br>📂 <a href="0.9%20Economia/0.92%20Foreste/">0.92</a> Foreste. Caccia. Pesca (12)<br>📂 <a href="0.9%20Economia/0.93%20Industria/">0.93</a> Industria (1)<br>📂 <a href="0.9%20Economia/0.94%20Commercio/">0.94</a> Commercio (108)<br>📂 <a href="0.9%20Economia/0.97%20Sviluppo%20e%20cooperazione/">0.97</a> Sviluppo e cooperazione (120)<br>📂 <a href="0.9%20Economia/0.98%20Risarcimento%20degli%20interessi%20svizzeri/">0.98</a> Risarcimento degli interessi svizzeri. Accordo di Washington (3)</details> |
