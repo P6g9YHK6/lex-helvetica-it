@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -12,3 +12,4 @@
 | [0.741.21](0.741.21%20Convenzione%20su%20l%27unificazione%20della%20segnalazione%20stradale%20%28con%20All.%29.md) | Convenzione del 30 marzo 1931 su l'unificazione della segnalazione stradale (con All.) |  | 1935-04-19 | 1935-04-19 ([RU 50 1535](https://fedlex.data.admin.ch/eli/oc/50/1098_1130_1535)) |
 | [0.741.583.913.6](0.741.583.913.6%20Accordo%20con%20la%20Germania%20inteso%20a%20sopprimere%20le%20difficolt%C3%A0%20derivanti%20dall%27imposizione%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 20 giugno 1928 tra la Svizzera e la Germania inteso a sopprimere le difficoltà derivanti dall'imposizione e dalla circolazione degli autoveicoli (con Protocollo) |  | 1928-07-15 | 1928-07-15 ([RU 13 562](https://fedlex.data.admin.ch/eli/oc/13/596_600_562)) |
 | [0.741.583.917.2](0.741.583.917.2%20Accordo%20tra%20il%20Governo%20Svizzero%20e%20il%20Governo%20Belga%20concernente%20il%20regime%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Accordo del 30 agosto 1935 tra il Governo Svizzero e il Governo Belga concernente il regime fiscale degli autoveicoli (con Protocollo finale) |  | 1935-10-01 | 1935-10-01 ([RU 13 557](https://fedlex.data.admin.ch/eli/oc/13/594_610_557)) |
+| [0.741.619.349.7](0.741.619.349.7%20Accordo%20con%20la%20Francia%20sul%20regime%20della%20strada%20internazionale%20da%20Grand%20Lucelle%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Accordo del 29 gennaio 1937 tra la Svizzera e la Francia sul regime della strada internazionale da Grand Lucelle a Klösterli (con Protocollo finale) |  | 1938-02-05 | 1938-02-05 ([RU 54 86](https://fedlex.data.admin.ch/eli/oc/54/82_82_86)) |
