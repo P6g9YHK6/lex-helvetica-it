@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -19,3 +19,4 @@
 | [170.480](170.480%20Regolamento%20concernente%20il%20fondo%20per%20i%20rischi%20non%20assicurati%20degli%20esercizi%20amministrativi%E2%80%A6.md) | Regolamento concernente il fondo per i rischi non assicurati degli esercizi amministrativi e scolastici cantonali e dei Servizi psichiatrici dei Grigioni |  | 1999-10-26 | 1999-10-26 |
 | [170.500](170.500%20Ordinanza%20sull%27informatica%20nell%27Amministrazione%20cantonale%20%28OInf%29.md) | Ordinanza sull'informatica nell'Amministrazione cantonale | OInf | 2001-07-01 | 2001-07-01 |
 | [170.600](170.600%20Ordinanza%20sul%20diritto%20di%20firma%20per%20decisioni%20e%20decisioni%20su%20gravame%20nei%20Dipartimenti%20e%20negli%20uffici.md) | Ordinanza sul diritto di firma per decisioni e decisioni su gravame nei Dipartimenti e negli uffici |  | 1995-03-01 | 1995-03-01 |
+| [170.700](170.700%20Ordinanza%20sulla%20copertura%20del%20fabbisogno%20d%27ufficio%20nell%27Amministrazione%20cantonale.md) | Ordinanza sulla copertura del fabbisogno d'ufficio nell'Amministrazione cantonale |  | 2002-01-01 | 2002-01-01 |
