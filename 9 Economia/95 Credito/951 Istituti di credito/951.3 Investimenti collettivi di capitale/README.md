@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [951.31](951.31%20Legge%20federale%20sui%20fondi%20d%27investimento%20%28LFI%29%20%281994%29.md) | Legge federale del 18 marzo 1994 sui fondi d'investimento (LFI) | LFI | 1995-01-01 | 2001-01-01 ([RU 2000 2355](https://fedlex.data.admin.ch/eli/oc/2000/374)) |
+| [951.311](951.311%20Ordinanza%20sui%20fondi%20d%27investimento%20%28OFI%29%20%281994%29.md) | Ordinanza del 19 ottobre 1994 sui fondi d'investimento (OFI) | OFI | 1995-01-01 | 2001-01-01 ([RU 2000 2713](https://fedlex.data.admin.ch/eli/oc/2000/452)) |
