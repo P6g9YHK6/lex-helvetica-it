@@ -14,6 +14,6 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [510.10](510.10%20Legge%20federale%20sull%27esercito%20e%20sull%27amministrazione%20militare%20%28Legge%20militare%2C%20LM%29.md) | Legge federale del 3 febbraio 1995 sull'esercito e sull'amministrazione militare (Legge militare, LM) | LM | 1996-01-01 | 2001-09-01 ([RU 2001 2264](https://fedlex.data.admin.ch/eli/oc/2001/323)) |
+| [510.10](510.10%20Legge%20federale%20sull%27esercito%20e%20sull%27amministrazione%20militare%20%28Legge%20militare%2C%20LM%29.md) | Legge federale del 3 febbraio 1995 sull'esercito e sull'amministrazione militare (Legge militare, LM) | LM | 1996-01-01 | 2004-01-01 ([RU 2003 3957](https://fedlex.data.admin.ch/eli/oc/2003/570)) |
 | [510.102](510.102%20Ordinanza%20sulla%20Squadra%20di%20vigilanza%20%28O%20Sq%20vig%29.md) | Ordinanza del 30 novembre 2001 sulla Squadra di vigilanza (O Sq vig) | O Sq vig | 2002-01-01 | 2002-01-01 ([RU 2001 3325](https://fedlex.data.admin.ch/eli/oc/2001/496)) |
 | [510.109](510.109%20Ordinanza%20sullo%20stato%20maggiore%20del%20Consiglio%20federale%20Divisione%20Stampa%20e%20Radio.md) | Ordinanza del 27 novembre 2000 sullo stato maggiore del Consiglio federale Divisione Stampa e Radio |  | 2001-01-01 | 2001-01-01 ([RU 2001 5](https://fedlex.data.admin.ch/eli/oc/2001/2)) |
