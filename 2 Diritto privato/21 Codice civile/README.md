@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [211](211%20Disposizioni%20di%20complemento%20e%20d%27applicazione%20del%20Codice%E2%80%A6/) | Disposizioni di complemento e d'applicazione del Codice civile | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="211%20Disposizioni%20di%20complemento%20e%20d%27applicazione%20del%20Codice%E2%80%A6/211.1%20Diritto%20delle%20persone/">211.1</a> Diritto delle persone (2)<br>📂 <a href="211%20Disposizioni%20di%20complemento%20e%20d%27applicazione%20del%20Codice%E2%80%A6/211.4%20Diritti%20reali/">211.4</a> Diritti reali (4)</details> |
+| [211](211%20Disposizioni%20di%20complemento%20e%20d%27applicazione%20del%20Codice%E2%80%A6/) | Disposizioni di complemento e d'applicazione del Codice civile | <details><summary>7 atti, mostra il contenuto</summary>📂 <a href="211%20Disposizioni%20di%20complemento%20e%20d%27applicazione%20del%20Codice%E2%80%A6/211.1%20Diritto%20delle%20persone/">211.1</a> Diritto delle persone (2)<br>📂 <a href="211%20Disposizioni%20di%20complemento%20e%20d%27applicazione%20del%20Codice%E2%80%A6/211.4%20Diritti%20reali/">211.4</a> Diritti reali (5)</details> |
 
 ## Atti
 
