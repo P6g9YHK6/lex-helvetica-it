@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -12,3 +12,4 @@
 | [916.341.21](916.341.21%20Ordinanza%20dell%27UFAG%20concernente%20la%20classificazione%20della%20qualit%C3%A0%20di%20animali%20macellati%20della%20specie%E2%80%A6.md) | Ordinanza dell'UFAG del 23 settembre 1999 concernente la classificazione della qualità di animali macellati della specie suina |  | 2000-01-01 | 2003-02-01 ([RU 2003 338](https://fedlex.data.admin.ch/eli/oc/2003/63)) |
 | [916.341.22](916.341.22%20Ordinanza%20dell%27UFAG%20concernente%20la%20valutazione%20e%20la%20classificazione%20di%20animali%20delle%20specie%20bovina%E2%80%A6%20%281999%29.md) | Ordinanza dell'UFAG del 23 settembre 1999 concernente la valutazione e la classificazione di animali delle specie bovina, equina, ovina e caprina |  | 2000-01-01 | 2003-12-01 ([RU 2003 3741](https://fedlex.data.admin.ch/eli/oc/2003/532)) |
 | [916.341.61](916.341.61%20Ordinanza%20del%20DFE%20sul%20pollame.md) | Ordinanza del DFE del 7 dicembre 1998 sul pollame |  | 1999-01-01 | 2004-01-01 ([RU 2003 4235](https://fedlex.data.admin.ch/eli/oc/2003/626)) |
+| [916.344](916.344%20Ordinanza%20concernente%20gli%20effettivi%20massimi%E2%80%A6%20%28Ordinanza%20sugli%20effettivi%20massimi%2C%20OEmax%29%20%282003%29.md) | Ordinanza del 26 novembre 2003 concernente gli effettivi massimi per la produzione di carne e di uova (Ordinanza sugli effettivi massimi, OEmax) | OEmax | 2004-01-01 | 2004-01-01 ([RU 2003 4933](https://fedlex.data.admin.ch/eli/oc/2003/731)) |
