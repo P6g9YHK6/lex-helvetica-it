@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
+| [421](421%20Universit%C3%A0/) | Università | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="421%20Universit%C3%A0/421.110%20Regolamento%20della%20Legge%20sull%E2%80%99%20Universit%C3%A0%20della%20Svizzera%20italiana%20e%20sulla%20Scuola%20universitaria%E2%80%A6%20%28RLSU%29.md">421.110</a> Regolamento della Legge sull’ Università della Svizzera italiana e sulla Scuola universitaria professionale della Svizzera italiana</details> |
 | [422](422%20Convenzioni%20intercantonali/) | Convenzioni intercantonali | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="422%20Convenzioni%20intercantonali/422.100%20Accordo%20intercantonale%20sulle%20universit%C3%A0.md">422.100</a> Accordo intercantonale sulle università</details> |
