@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 93](https://img.shields.io/badge/Atti-93-A3261F)
+![Atti: 94](https://img.shields.io/badge/Atti-94-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.946.281](0.946.281%20Accordo%20internazionale%20relativo%20all%27esportazione%20delle%20pelli%20%28con%20Protocollo%20verb.%29.md) | Accordo internazionale dell'11 luglio 1928 relativo all'esportazione delle pelli (con Protocollo verb.) |  | 1929-10-01 | 1929-10-01 ([RU 45 431](https://fedlex.data.admin.ch/eli/oc/45/445_470_431)) |
 | [0.946.282](0.946.282%20Accordo%20internazionale%20relativo%20all%27esportazione%20delle%20ossa%20%28con%20Proc.%20verb.%29.md) | Accordo internazionale dell'11 luglio 1928 relativo all'esportazione delle ossa (con Proc. verb.) |  | 1929-10-01 | 1929-10-01 ([RU 45 438](https://fedlex.data.admin.ch/eli/oc/45/452_477_438)) |
+| [0.946.291.232](0.946.291.232%20Accordo%20di%20commercio%20e%20di%20cooperazione%20economica%20con%20il%20governo%20della%20Repubblica%20d%27Albania%20%28con%20all.%29.md) | Accordo di commercio e di cooperazione economica del 31 ottobre 1995 tra il Consiglio federale svizzero e il governo della Repubblica d'Albania (con all.) |  | 1996-08-01 | 1996-08-01 ([RU 1996 2538](https://fedlex.data.admin.ch/eli/oc/1996/2538_2538_2538)) |
 | [0.946.291.271](0.946.291.271%20Accordo%20commerciale%20con%20la%20Repubblica%20algerina%20democratica%20e%20popolare%20%28con%20elenchi%29.md) | Accordo commerciale del 5 luglio 1963 tra la Confederazione Svizzera e la Repubblica algerina democratica e popolare (con elenchi) |  | 1963-07-01 | 1963-07-01 ([RU 1990 248](https://fedlex.data.admin.ch/eli/oc/1990/248_248_248)) |
 | [0.946.291.271.6](0.946.291.271.6%20Protocollo%20con%20l%27Algeria%20concernente%20la%20clausola%20della%20nazione%20pi%C3%B9%20favorita%20%281964%29.md) | Protocollo del 9 aprile 1964 tra la Svizzera e l'Algeria concernente la clausola della nazione più favorita |  | 1964-04-09 | 1964-04-09 ([RU 1990 252](https://fedlex.data.admin.ch/eli/oc/1990/252_252_252)) |
 | [0.946.291.361](0.946.291.361%20Scambio%20di%20lettere%20con%20la%20Repubblica%20federale%20di%20Germania%20circa%20le%20relazioni%20economiche%E2%80%A6%20%281977%29.md) | Scambio di lettere del 15 dicembre 1977 tra la Confederazione Svizzera e la Repubblica federale di Germania circa le relazioni economiche tra i due Paesi |  | 1977-12-15 | 1977-12-15 ([RU 1978 757](https://fedlex.data.admin.ch/eli/oc/1978/757_757_757)) |
