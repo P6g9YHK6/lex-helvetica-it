@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
+![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.274.11](0.274.11%20Convenzione%20relativa%20alla%20procedura%20civile%20%281905%29.md) | Convenzione del 17 luglio 1905 relativa alla procedura civile |  | 1909-04-27 | 2001-09-14 ([RU 2001 3037](https://fedlex.data.admin.ch/eli/oc/2001/449)) |
+| [0.274.131](0.274.131%20Convenzione%20relativa%20alla%20notificazione%20e%20alla%20comunicazione%20all%27estero%20degli%20atti%20giudiziari%E2%80%A6%20%281965%29.md) | Convenzione del 15 novembre 1965 relativa alla notificazione e alla comunicazione all'estero degli atti giudiziari e extragiudiziari in materia civile o commerciale |  | 1995-01-01 | 2002-12-05 ([RU 2003 733](https://fedlex.data.admin.ch/eli/oc/2003/143)) |
 | [0.274.132](0.274.132%20Convenzione%20sull%27assunzione%20all%27estero%20delle%20prove%20in%20materia%20civile%20o%20commerciale%20%281970%29.md) | Convenzione del 18 marzo 1970 sull'assunzione all'estero delle prove in materia civile o commerciale |  | 1995-01-01 | 2001-06-01 ([RU 2001 1928](https://fedlex.data.admin.ch/eli/oc/2001/296)) |
 | [0.274.133](0.274.133%20Convenzione%20volta%20a%20facilitare%20l%27accesso%20internazionale%20alla%20giustizia%20%28con%20all.%29.md) | Convenzione del 25 ottobre 1980 volta a facilitare l'accesso internazionale alla giustizia (con all.) |  | 1995-01-01 | 2002-07-01 ([RU 2002 2822](https://fedlex.data.admin.ch/eli/oc/2002/415)) |
 | [0.274.161](0.274.161%20Convenzione%20europea%20nel%20campo%20dell%27informazione%20sul%20diritto%20estero%20%281968%29.md) | Convenzione europea del 7 giugno 1968 nel campo dell'informazione sul diritto estero |  | 1970-11-20 | 1992-12-15 ([RU 2004 3661](https://fedlex.data.admin.ch/eli/oc/2004/500)) |
