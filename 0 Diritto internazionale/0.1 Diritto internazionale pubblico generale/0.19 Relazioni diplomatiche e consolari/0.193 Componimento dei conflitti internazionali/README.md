@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [0.193.411.98](0.193.411.98%20Trattato%20per%20il%20regolamento%20giudiziario%20delle%20controversie%20che%20sorgessero%20con%20la%20Repubblica%E2%80%A6%20%281924%29.md) | Trattato del 23 giugno 1924 per il regolamento giudiziario delle controversie che sorgessero fra la Confederazione Svizzera e la Repubblica degli Stati Uniti del Brasile |  | 1925-04-07 | 1925-04-07 ([RU 41 267](https://fedlex.data.admin.ch/eli/oc/41/285_289_267)) |
 | [0.193.413.14](0.193.413.14%20Trattato%20di%20conciliazione%20con%20la%20Danimarca%20%281924%29.md) | Trattato di conciliazione del 6 giugno 1924 fra la Svizzera e la Danimarca |  | 1925-05-18 | 1925-05-18 ([RU 41 282](https://fedlex.data.admin.ch/eli/oc/41/300_304_282)) |
 | [0.193.413.32](0.193.413.32%20Trattato%20di%20conciliazione%20e%20di%20regolamento%20giudiziario%20con%20la%20Spagna%20%281926%29.md) | Trattato di conciliazione e di regolamento giudiziario del 20 aprile 1926 tra la Svizzera e la Spagna |  | 1927-01-29 | 1927-01-29 ([RU 43 60](https://fedlex.data.admin.ch/eli/oc/43/56_61_60)) |
+| [0.193.413.45](0.193.413.45%20Trattato%20di%20conciliazione%20e%20di%20regolamento%20giudiziario%20con%20la%20Finlandia%20%281927%29.md) | Trattato di conciliazione e di regolamento giudiziario del 16 novembre 1927 tra la Svizzera e la Finlandia |  | 1928-06-11 | 1928-06-11 ([RU 44 412](https://fedlex.data.admin.ch/eli/oc/44/398_418_412)) |
 | [0.193.414.54](0.193.414.54%20Trattato%20di%20conciliazione%20e%20regolamento%20giudiziario%20con%20l%27Italia%20%281924%29.md) | Trattato di conciliazione e regolamento giudiziario del 20 settembre 1924 tra la Svizzera e l'Italia |  | 1925-01-29 | 1925-01-29 ([RU 41 181](https://fedlex.data.admin.ch/eli/oc/41/179_183_181)) |
 | [0.193.414.63](0.193.414.63%20Trattato%20con%20il%20Giappone%20per%20risolvere%20in%20via%20giudiziaria%20le%20controversie%20che%20sorgessero%E2%80%A6%20%281924%29.md) | Trattato del 26 dicembre 1924 fra la Svizzera e il Giappone per risolvere in via giudiziaria le controversie che sorgessero fra i due Paesi |  | 1925-12-19 | 1925-12-19 ([RU 42 24](https://fedlex.data.admin.ch/eli/oc/42/26_26_24)) |
 | [0.193.415.98](0.193.415.98%20Trattato%20di%20conciliazione%20con%20la%20Norvegia%20%281925%29.md) | Trattato di conciliazione del 21 agosto 1925 tra la Svizzera e la Norvegia |  | 1926-07-08 | 1926-07-08 ([RU 42 296](https://fedlex.data.admin.ch/eli/oc/42/280_300_296)) |
