@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 141](https://img.shields.io/badge/Atti-141-A3261F)
+![Atti: 142](https://img.shields.io/badge/Atti-142-A3261F)
 
 ## Atti
 
@@ -149,3 +149,4 @@
 | [0.748.710.3](0.748.710.3%20Convenzione%20per%20la%20repressione%20di%20atti%20illeciti%20contro%20la%20sicurezza%20dell%27aviazione%20civile%20%281971%29.md) | Convenzione del 23 settembre 1971 per la repressione di atti illeciti contro la sicurezza dell'aviazione civile |  | 1978-02-16 | 2004-02-17 ([RU 2004 1625](https://fedlex.data.admin.ch/eli/oc/2004/197)) |
 | [0.748.710.31](0.748.710.31%20Protocollo%20per%20la%20repressione%20degli%20atti%20illeciti%20di%20violenza%20negli%20aeroporti%20adibiti%E2%80%A6%20%281988%29.md) | Protocollo del 24 febbraio 1988 per la repressione degli atti illeciti di violenza negli aeroporti adibiti all'aviazione civile internazionale, complementare alla Convenzione per la repressione di atti illeciti contro la sicurezza dell'aviazione civile, fatta a Montreal il 23 settembre 1971 |  | 1990-11-08 | 2004-09-16 ([RU 2005 1613](https://fedlex.data.admin.ch/eli/oc/2005/253)) |
 | [0.748.710.4](0.748.710.4%20Convenzione%20sul%20contrassegno%20di%20esplosivi%20plastici%20ed%20in%20foglie%20ai%20fini%20del%20rilevamento%20%28con%20All.%29.md) | Convenzione del 1° marzo 1991 sul contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento (con All.) |  | 1998-06-21 | 2005-02-19 ([RU 2005 1615](https://fedlex.data.admin.ch/eli/oc/2005/254)) |
+| [0.748.710.933.6](0.748.710.933.6%20Scambio%20di%20note-4%20e%2029%20marzo%202005%20con%20il%20Governo%20degli%20Stati%20Uniti%20concernente%E2%80%A6%20%28con%20All.%29.md) | Scambio di note del 22 dicembre 2004/4 e 29 marzo 2005 tra il Consiglio federale svizzero e il Governo degli Stati Uniti concernente la trasmissione di dati relativi ai passeggeri Passenger Name Record, PNR) da parte di compagnie aeree ad autorità straniere (con All.) |  | 2005-03-29 | 2005-03-29 ([RU 2006 511](https://fedlex.data.admin.ch/eli/oc/2006/74)) |
