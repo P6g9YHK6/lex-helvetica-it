@@ -18,4 +18,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [513.11](513.11%20Ordinanza%20sull%27organizzazione%20dell%27esercito%20%28OOE%29.md) | Ordinanza del 16 novembre 1994 sull'organizzazione dell'esercito (OOE) | OOE | 1995-01-01 | 2001-01-01 ([RU 2000 2860](https://fedlex.data.admin.ch/eli/oc/2000/492)) |
-| [513.111](513.111%20Ordinanza%20del%20DDPS%20sull%27organizzazione%20dell%27esercito%20%28OOE-DDPS%29.md) | Ordinanza del DDPS del 19 dicembre 1994 sull'organizzazione dell'esercito (OOE-DDPS) | OOE-DDPS | 1995-01-01 | 2000-01-01 ([RU 2000 92](https://fedlex.data.admin.ch/eli/oc/2000/22)) |
+| [513.111](513.111%20Ordinanza%20del%20DDPS%20sull%27organizzazione%20dell%27esercito%20%28OOE-DDPS%29.md) | Ordinanza del DDPS del 19 dicembre 1994 sull'organizzazione dell'esercito (OOE-DDPS) | OOE-DDPS | 1995-01-01 | 2001-01-01 ([RU 2000 2861](https://fedlex.data.admin.ch/eli/oc/2000/493)) |
