@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [44](44%20Cultura/) | Cultura | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="44%20Cultura/442%20Musei/">442</a> Musei (1)</details> |
+| [44](44%20Cultura/) | Cultura | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="44%20Cultura/442%20Musei/">442</a> Musei (1)<br>📂 <a href="44%20Cultura/445%20Beni%20culturali/">445</a> Beni culturali (1)</details> |
