@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [0.631](0.631%20Ordinamento%20generale%20delle%20dogane/) | Ordinamento generale delle dogane | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="0.631%20Ordinamento%20generale%20delle%20dogane/0.631.2%20Operazioni%20doganali/">0.631.2</a> Operazioni doganali (2)</details> |
+| [0.631](0.631%20Ordinamento%20generale%20delle%20dogane/) | Ordinamento generale delle dogane | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="0.631%20Ordinamento%20generale%20delle%20dogane/0.631.2%20Operazioni%20doganali/">0.631.2</a> Operazioni doganali (3)</details> |
