@@ -101,7 +101,7 @@ Gli atti pubblicati ma non ancora in vigore attendono come pull request in [lex-
 
 | Atti | Cronologia dal | Atti modificatori |
 |---|---|---|
-| 66 | 1875 | 66 |
+| 67 | 1875 | 67 |
 
 ## Licenza e responsabilità
 
@@ -113,7 +113,7 @@ Fa parte di [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), che cont
 
 | RS | Settore | Atti |
 |---|---|---|
-| [0](0%20Diritto%20internazionale/) | Diritto internazionale | <details><summary>57 atti, mostra il contenuto</summary>📂 <a href="0%20Diritto%20internazionale/0.1%20Diritto%20internazionale%20pubblico%20generale/">0.1</a> Diritto internazionale pubblico generale (13)<br>📂 <a href="0%20Diritto%20internazionale/0.2%20Diritto%20privato/">0.2</a> Diritto privato - Procedura civile - Esecuzione (6)<br>📂 <a href="0%20Diritto%20internazionale/0.3%20Diritto%20penale/">0.3</a> Diritto penale - Assistenza giudiziaria (4)<br>📂 <a href="0%20Diritto%20internazionale/0.4%20Scuola/">0.4</a> Scuola - Scienza - Cultura (1)<br>📂 <a href="0%20Diritto%20internazionale/0.6%20Finanze/">0.6</a> Finanze (2)<br>📂 <a href="0%20Diritto%20internazionale/0.7%20Lavori%20pubblici/">0.7</a> Lavori pubblici - Energie - Trasporti e comunicazioni (16)<br>📂 <a href="0%20Diritto%20internazionale/0.8%20Sanit%C3%A0/">0.8</a> Sanità - Lavoro - Sicurezza sociale (10)<br>📂 <a href="0%20Diritto%20internazionale/0.9%20Economia/">0.9</a> Economia - Cooperazione tecnica (5)</details> |
+| [0](0%20Diritto%20internazionale/) | Diritto internazionale | <details><summary>58 atti, mostra il contenuto</summary>📂 <a href="0%20Diritto%20internazionale/0.1%20Diritto%20internazionale%20pubblico%20generale/">0.1</a> Diritto internazionale pubblico generale (14)<br>📂 <a href="0%20Diritto%20internazionale/0.2%20Diritto%20privato/">0.2</a> Diritto privato - Procedura civile - Esecuzione (6)<br>📂 <a href="0%20Diritto%20internazionale/0.3%20Diritto%20penale/">0.3</a> Diritto penale - Assistenza giudiziaria (4)<br>📂 <a href="0%20Diritto%20internazionale/0.4%20Scuola/">0.4</a> Scuola - Scienza - Cultura (1)<br>📂 <a href="0%20Diritto%20internazionale/0.6%20Finanze/">0.6</a> Finanze (2)<br>📂 <a href="0%20Diritto%20internazionale/0.7%20Lavori%20pubblici/">0.7</a> Lavori pubblici - Energie - Trasporti e comunicazioni (16)<br>📂 <a href="0%20Diritto%20internazionale/0.8%20Sanit%C3%A0/">0.8</a> Sanità - Lavoro - Sicurezza sociale (10)<br>📂 <a href="0%20Diritto%20internazionale/0.9%20Economia/">0.9</a> Economia - Cooperazione tecnica (5)</details> |
 | [1](1%20Stato/) | Stato - Popolo - Autorità | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="1%20Stato/11%20Stemma/">11</a> Stemma. Sede della Confederazione. Festa nazionale (2)</details> |
 | [2](2%20Diritto%20privato/) | Diritto privato - Procedura civile - Esecuzione | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="2%20Diritto%20privato/23%20Propriet%C3%A0%20intellettuale%20e%20protezione%20dei%20dati/">23</a> Proprietà intellettuale e protezione dei dati (1)</details> |
 | [4](4%20Scuola/) | Scuola - Scienza - Cultura | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="4%20Scuola/41%20Scuola/">41</a> Scuola (2)</details> |
