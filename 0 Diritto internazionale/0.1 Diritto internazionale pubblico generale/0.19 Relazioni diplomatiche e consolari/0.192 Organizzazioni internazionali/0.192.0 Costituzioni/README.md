@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [0.192.03](0.192.03%20Consiglio%20d%27Europa/) | Consiglio d'Europa | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.192.03%20Consiglio%20d%27Europa/0.192.030.12%20Risoluzione%20statutaria%20%2851%29%2030%20del%20Comitato%20dei%20Ministri%20del%20Consiglio%20d%27Europa%20%281951%29.md">0.192.030.12</a> Risoluzione statutaria (51) 30 del Comitato dei Ministri del Consiglio d&#x27;Europa del 3 maggio 1951</details> |
+| [0.192.03](0.192.03%20Consiglio%20d%27Europa/) | Consiglio d'Europa | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="0.192.03%20Consiglio%20d%27Europa/0.192.030.12%20Risoluzione%20statutaria%20%2851%29%2030%20del%20Comitato%20dei%20Ministri%20del%20Consiglio%20d%27Europa%20%281951%29.md">0.192.030.12</a> Risoluzione statutaria (51) 30 del Comitato dei Ministri del Consiglio d&#x27;Europa del 3 maggio 1951<br>📄 <a href="0.192.03%20Consiglio%20d%27Europa/0.192.030.15%20Risoluzione%20statutaria%20%2893%29%2027%20del%20Comitato%20dei%20Ministri%20del%20Consiglio%20d%27Europa%20sulle%E2%80%A6%20%281993%29.md">0.192.030.15</a> Risoluzione statutaria (93) 27 del Comitato dei Ministri del Consiglio d&#x27;Europa del 14 maggio 1993 sulle maggioranze richieste per le decisioni del Comitato dei Ministri</details> |
