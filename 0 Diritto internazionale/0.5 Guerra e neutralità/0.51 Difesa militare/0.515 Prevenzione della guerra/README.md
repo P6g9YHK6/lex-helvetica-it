@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.515.031](0.515.031%20Accordo%20con%20l%27Agenzia%20internazionale%20dell%27energia%20nucleare%20concernente%20l%27applicazione%E2%80%A6%20%281978%29.md) | Accordo del 6 settembre 1978 tra la Confederazione svizzera e l'Agenzia internazionale dell'energia nucleare concernente l'applicazione di garanzia nell'ambito del Trattato di non proliferazione delle armi nucleari |  | 1978-09-06 | 1978-09-06 ([RU 1978 1720](https://fedlex.data.admin.ch/eli/oc/1978/1720_1720_1720)) |
+| [0.515.08](0.515.08%20Convenzione%20sulla%20proibizione%20dello%20sviluppo%2C%20produzione%E2%80%A6%20%28Convenzione%20sulle%20armi%20chimiche%2C%20CAC%29.md) | Convenzione del 13 gennaio 1993 sulla proibizione dello sviluppo, produzione, immagazzinaggio ed uso di armi chimiche e sulla loro distruzione (Convenzione sulle armi chimiche, CAC) (con allegati) | CAC | 1997-04-29 | 2000-03-09 ([RU 2002 3836](https://fedlex.data.admin.ch/eli/oc/2002/587)) |
 | [0.515.091](0.515.091%20Convenzione%20sul%20divieto%20o%20la%20limitazione%20dell%27impiego%20di%20talune%20armi%20classiche%E2%80%A6%20%28con%20Protocolli%20I-IV%29.md) | Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato (con Protocolli I-IV) |  | 1983-12-02 | 1998-09-24 ([RU 2003 4087](https://fedlex.data.admin.ch/eli/oc/2003/608)) |
 | [0.515.091.1](0.515.091.1%20Protocollo%20aggiuntivo%20alla%20Convenzione%20sul%20divieto%20o%20la%20limitazione%20dell%27impiego%E2%80%A6%20%28Protocollo%20IV%29.md) | Protocollo aggiuntivo del 13 ottobre 1995 alla Convenzione sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato. «Protocollo relativo alle armi laser accecanti» (Protocollo IV) |  | 1998-09-24 | 1998-09-24 ([RU 2003 4087](https://fedlex.data.admin.ch/eli/oc/2003/608)) |
 | [0.515.091.2](0.515.091.2%20Protocollo%20sul%20divieto%20o%20la%20limitazione%20dell%27impiego%20di%20mine%2C%20trappole%20e%20altri%20dispositivi%20nella%E2%80%A6%20%281996%29.md) | Protocollo sul divieto o la limitazione dell'impiego di mine, trappole e altri dispositivi nella versione modificata il 3 maggio 1996 (Protocollo II, nella versione modificata il 3 maggio 1996), allegato alla Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato |  | 1998-12-03 | 1998-12-03 ([RU 2004 341](https://fedlex.data.admin.ch/eli/oc/2004/23)) |
