@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Atti
 
@@ -19,6 +19,7 @@
 | [0.973.242.312](0.973.242.312%20Scambio%20di%20note%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20dell%27India%20concernente%E2%80%A6%20%281963%29.md) | Scambio di note del 17 luglio 1963 tra il Governo della Confederazione Svizzera e il Governo dell'India concernente l'aumento dei crediti di trasferimento |  | 1963-07-17 | 1963-07-17 ([RU 1963 756](https://fedlex.data.admin.ch/eli/oc/1963/737_729_756)) |
 | [0.973.242.34](0.973.242.34%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%28con%20Protocollo%20d%27applicazione%29.md) | Accordo del 9 ottobre 1973 tra il Governo della Confederazione Svizzera e il Governo della Repubblica Indiana concernente un credito di trasferimento e un dono (con Protocollo d'applicazione) |  | 1974-04-10 | 1978-01-01 ([RU 1979 1131](https://fedlex.data.admin.ch/eli/oc/1979/1131_1131_1131)) |
 | [0.973.242.72](0.973.242.72%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20d%27Indonesia%E2%80%A6%20%281979%29.md) | Accordo del 22 gennaio 1979 tra il Governo della Confederazione Svizzera e il Governo della Repubblica d'Indonesia concernente l'apertura di crediti di trasferimento |  | 1979-01-22 | 1979-01-22 ([RU 1979 324](https://fedlex.data.admin.ch/eli/oc/1979/324_324_324)) |
+| [0.973.252.71](0.973.252.71%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%28con%20Protocollo%20d%27applicazione%29.md) | Accordo del 10 maggio 1979 tra il Governo della Confederazione Svizzera e il Governo della Malaisia concernente l'apertura di crediti di trasferimento (con Protocollo d'applicazione) |  | 1979-08-14 | 1979-08-14 ([RU 1979 1540](https://fedlex.data.admin.ch/eli/oc/1979/1540_1540_1540)) |
 | [0.973.262.31](0.973.262.31%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20svizzera%20e%20il%20Governo%20del%20Pakistan%20concernente%E2%80%A6%20%281964%29.md) | Accordo del 22 giugno 1964 tra il Governo della Confederazione svizzera e il Governo del Pakistan concernente l'apertura dei crediti di trasferimento (con Protocollo d'applicazione e Scambio di lettere) |  | 1964-06-22 | 1964-06-22 ([RU 1965 65](https://fedlex.data.admin.ch/eli/oc/1965/61_65_65)) |
 | [0.973.262.311](0.973.262.311%20Scambio%20di%20note%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20del%20Pakistan%E2%80%A6%20%281967%29.md) | Scambio di note del 9 gennaio 1967 tra il Governo della Confederazione Svizzera e il Governo del Pakistan concernente l'aumento dei crediti di trasferimento |  | 1967-01-09 | 1967-01-09 ([RU 1967 169](https://fedlex.data.admin.ch/eli/oc/1967/163_174_169)) |
 | [0.973.262.312](0.973.262.312%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20islamica%E2%80%A6%20%281974%29.md) | Accordo del 5 dicembre 1974 tra il Governo della Confederazione Svizzera e il Governo della Repubblica islamica del Pakistan sul riconoscimento di debiti |  | 1975-10-10 | 1975-10-10 ([RU 1976 204](https://fedlex.data.admin.ch/eli/oc/1976/204_204_204)) |
