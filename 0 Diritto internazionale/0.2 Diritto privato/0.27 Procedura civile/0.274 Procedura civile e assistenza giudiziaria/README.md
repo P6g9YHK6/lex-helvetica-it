@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [0.274.181.721](0.274.181.721%20Dichiarazione%20con%20il%20Belgio%20circa%20la%20trasmissione%20diretta%20degli%20atti%20giudiziari%2C%20ecc%20%281900%29.md) | Dichiarazione del 29 novembre 1900 fra la Svizzera e il Belgio circa la trasmissione diretta degli atti giudiziari, ecc. |  | 1900-11-29 | 1900-11-29 ([RU 18 289](https://fedlex.data.admin.ch/eli/oc/18/295_271_289)) |
 | [0.274.181.722](0.274.181.722%20Convenzione%20con%20il%20Belgio%20su%20l%27assistenza%20giudiziaria%20davanti%20ai%20tribunali%20%28Beneficio%20del%20povero%29.md) | Convenzione del 9 settembre 1886 tra la Svizzera e il Belgio su l'assistenza giudiziaria davanti ai tribunali (Beneficio del povero) |  | 1886-12-30 | 1886-12-30 ([RU 9 386](https://fedlex.data.admin.ch/eli/oc/9/386_336_386)) |
 | [0.274.183.721](0.274.183.721%20Convenzione%20che%20regola%20l%27assistenza%20giudiziaria%20in%20materia%20civile%20e%20commerciale%20con%20la%20Grecia%20%281934%29.md) | Convenzione del 30 marzo 1934 che regola l'assistenza giudiziaria in materia civile e commerciale tra la Svizzera e la Grecia |  | 1938-01-27 | 1938-01-27 ([RU 54 2](https://fedlex.data.admin.ch/eli/oc/54/2_2_2)) |
+| [0.274.184.721](0.274.184.721%20Scambio%20di%20note%20con%20il%20Kenia%20concernente%20il%20mantenimento%20in%20vigore%2C%20nei%20loro%20rapporti%E2%80%A6%20%281965%29.md) | Scambio di note del 19 maggio/21 settembre 1965 tra la Svizzera e il Kenia concernente il mantenimento in vigore, nei loro rapporti, della convenzione del 3 dicembre 1937 tra la Svizzera e la Gran Bretagna in materia di procedura civile |  | 1965-09-21 | 1965-09-21 ([RU 1966 950](https://fedlex.data.admin.ch/eli/oc/1966/932_958_950)) |
 | [0.274.185.671](0.274.185.671%20Scambio%20di%20note%20con%20il%20Principato%20di%20Monaco%20concernente%20il%20regolamento%20delle%20questioni%20relative%E2%80%A6%20%281961%29.md) | Scambio di note del 24 agosto/28 settembre 1961 tra la Svizzera e il Principato di Monaco concernente il  regolamento delle questioni relative alla notificazione degli atti giudiziali ed extragiudiziali in materia civile e commerciale |  | 1961-09-28 | 1961-09-28 ([RU 1993 3108](https://fedlex.data.admin.ch/eli/oc/1993/3108_3108_3108)) |
 | [0.274.186.181](0.274.186.181%20Scambio%20di%20note%20con%20l%27Uganda%20concernente%20il%20mantenimento%2C%20nei%20loro%20rapporti%2C%20della%20convenzione%E2%80%A6%20%281965%29.md) | Scambio di note del 24 marzo/26 maggio 1965 tra la Svizzera e l'Uganda concernente il mantenimento, nei loro rapporti, della convenzione del 3 dicembre 1937 tra la Svizzera e la Gran Bretagna in materia di procedura civile |  | 1965-01-01 | 1965-01-01 ([RU 1965 718](https://fedlex.data.admin.ch/eli/oc/1965/716_720_718)) |
 | [0.274.186.231](0.274.186.231%20Scambio%20di%20lettere%20con%20il%20Pakistan%20concernente%20l%27assistenza%20giudiziaria%20in%20materia%20civile%20%281960%29.md) | Scambio di lettere del 12 maggio/7 luglio 1960 tra la Svizzera e il Pakistan concernente l'assistenza giudiziaria in materia civile |  | 1959-09-01 | 1959-09-01 ([RU 1982 1548](https://fedlex.data.admin.ch/eli/oc/1982/1548_1548_1548)) |
