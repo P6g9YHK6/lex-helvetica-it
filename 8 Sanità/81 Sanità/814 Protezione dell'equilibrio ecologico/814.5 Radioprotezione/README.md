@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Settori
 
@@ -20,4 +20,5 @@
 | [814.501.51](814.501.51%20Ordinanza%20sulla%20radioprotezione%20applicata%20agli%20impianti%20generatori%20di%20radiazioni%20ionizzanti%E2%80%A6%20%282001%29.md) | Ordinanza del 31 gennaio 2001 sulla radioprotezione applicata agli impianti generatori di radiazioni ionizzanti utilizzati a scopi non medici (Ordinanza sulla radioprotezione degli impianti) |  | 2001-04-01 | 2001-04-01 ([RU 2001 922](https://fedlex.data.admin.ch/eli/oc/2001/126)) |
 | [814.501.512](814.501.512%20Ordinanza%20concernente%20la%20manipolazione%20di%20sorgenti%20radioattive%20sigillate%20in%20medicina%20%28Ordinanza%E2%80%A6%20%282001%29.md) | Ordinanza del 15 novembre 2001 concernente la manipolazione di sorgenti radioattive sigillate in medicina (Ordinanza sulle sorgenti radioattive in medicina, OSRM) | OSRM | 2001-12-01 | 2001-12-01 ([RU 2001 2848](https://fedlex.data.admin.ch/eli/oc/2001/424)) |
 | [814.52](814.52%20Ordinanza%20sulla%20distribuzione%20di%20compresse%20allo%20iodio%20alla%E2%80%A6%20%28Ordinanza%20sulle%20compresse%20allo%20iodio%29%20%281992%29.md) | Ordinanza del 1<sup>o</sup> luglio 1992 sulla distribuzione di compresse allo iodio alla popolazione (Ordinanza sulle compresse allo iodio) |  | 1992-08-01 | 2002-01-01 ([RU 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
+| [814.557](814.557%20Ordinanza%20sulle%20scorie%20radioattive%20che%20devono%20essere%20consegnate%20%282002%29.md) | Ordinanza del 3 settembre 2002 sulle scorie radioattive che devono essere consegnate |  | 2003-01-01 | 2003-01-01 ([RU 2002 3898](https://fedlex.data.admin.ch/eli/oc/2002/601)) |
 | [814.56](814.56%20Ordinanza%20concernente%20gli%20emolumenti%20nel%20campo%20della%20radioprotezione%20%28OERaP%29%20%281999%29.md) | Ordinanza del 24 marzo 1999 concernente gli emolumenti nel campo della radioprotezione (OERaP) | OERaP | 1999-04-01 | 1999-04-01 ([RU 1999 1395](https://fedlex.data.admin.ch/eli/oc/1999/203)) |
