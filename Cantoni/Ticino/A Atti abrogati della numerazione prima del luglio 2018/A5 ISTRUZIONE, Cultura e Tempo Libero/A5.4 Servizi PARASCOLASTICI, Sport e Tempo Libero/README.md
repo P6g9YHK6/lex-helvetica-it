@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [5.4.2.1](5.4.2.1%20Legge%20sull%E2%80%99educazione%20fisica%20e%20lo%20sport.md) | Legge sull’educazione fisica e lo sport |  | 1982-03-31 | 1982-03-31 |
+| [5.4.2.2](5.4.2.2%20Regolamento%20per%20la%20destinazione%20del%20Fondo%20Sport-toto%20--%2011.1.3.1.3-944.130.md) | Regolamento per la destinazione del Fondo Sport-toto --> 11.1.3.1.3 / 944.130 |  | 2005-01-01 | 2005-01-01 |
 | [5.4.2.3](5.4.2.3%20Regolamento%20per%20l%E2%80%99uso%20degli%20spazi%20scolastici%20e%20degli%20impianti%20sportivi%20dello%20Stato.md) | Regolamento per l’uso degli spazi scolastici e degli impianti sportivi dello Stato |  | 2002-07-12 | 2002-07-12 |
 | [5.4.3.1.1](5.4.3.1.1%20Regolamento%20d%E2%80%99applicazione%20della%20legge%20concernente%20il%20promovimento%2C%20il%20coordinamento%E2%80%A6.md) | Regolamento d’applicazione della legge concernente il promovimento, il coordinamento ed il sussidiamento delle colonie di vacanza |  | 2003-01-01 | 2003-01-01 |
