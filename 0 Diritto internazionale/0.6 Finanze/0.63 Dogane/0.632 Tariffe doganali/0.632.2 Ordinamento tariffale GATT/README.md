@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 45](https://img.shields.io/badge/Atti-45-A3261F)
+![Atti: 46](https://img.shields.io/badge/Atti-46-A3261F)
 
 ## Atti
 
@@ -53,3 +53,4 @@
 | [0.632.295.981](0.632.295.981%20Protocollo%20concernente%20le%20concessioni%20tariffali%20svizzero-norvegesi%20%281959%29.md) | Protocollo del 6 marzo 1959 concernente le concessioni tariffali svizzero-norvegesi |  | 1960-01-01 | 1960-01-01 ([RU 1959 1806](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.295.981.1](0.632.295.981.1%20Elenco%20delle%20concessioni%20accordate%20dalla%20Norvegia%20alla%20Svizzera%20%281959%29.md) | Elenco delle concessioni accordate dalla Norvegia alla Svizzera |  | 1960-01-01 | 1960-01-01 ([RU 1959 2058](https://fedlex.data.admin.ch/eli/oc/1959/1972_2034_2058)) |
 | [0.632.296.141](0.632.296.141%20Risultati%20delle%20trattative%20bilaterali%20tra%20le%20Delegazioni%20svizzera%20e%20neozelandese%2C%20nel%20quadro%E2%80%A6%20%28con%20All.%29.md) | Risultati delle trattative del 10 luglio 1979 bilaterali tra le Delegazioni svizzera e neozelandese, nel quadro dei Negoziati commerciali multilaterali (con All.) |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
+| [0.632.296.451](0.632.296.451%20Negoziati%20relativi%20all%27adesione%20della%20Repubblica%20delle%20Filippine%20nel%E2%80%A6%20%28con%20All.%20e%20Scambio%20di%20lettere%29.md) | Negoziati del 31 luglio 1979 relativi all'adesione della Repubblica delle Filippine nel contesto dei Negoziati Commerciali Multilaterali (con All. e Scambio di lettere) |  | 1980-01-01 | 1980-01-01 ([RU 1980 1558](https://fedlex.data.admin.ch/eli/oc/1980/1558_1558_1558)) |
