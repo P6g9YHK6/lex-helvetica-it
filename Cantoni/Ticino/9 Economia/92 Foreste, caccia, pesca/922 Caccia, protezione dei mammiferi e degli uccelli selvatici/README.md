@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [922.100](922.100%20Legge%20sulla%20caccia%20e%20la%20protezione%20dei%20mammiferi%20e%20degli%20uccelli%20selvatici.md) | Legge sulla caccia e la protezione dei mammiferi e degli uccelli selvatici |  | 2004-11-12 | 2004-11-12 |
 | [922.120](922.120%20Regolamento%20sulla%20caccia%20selettiva%20allo%20stambecco.md) | Regolamento sulla caccia selettiva allo stambecco |  | 1994-11-18 | 1994-11-18 |
+| [922.250](922.250%20Regolamento%20per%20l%E2%80%99ottenimento%20del%20certificato%20d%E2%80%99abilitazione%20alla%20caccia.md) | Regolamento per l’ottenimento del certificato d’abilitazione alla caccia |  | 2005-02-25 | 2005-02-25 |
