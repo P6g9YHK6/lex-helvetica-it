@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 121](https://img.shields.io/badge/Atti-121-A3261F)
+![Atti: 122](https://img.shields.io/badge/Atti-122-A3261F)
 
 ## Atti
 
@@ -87,6 +87,7 @@
 | [0.748.127.196.56](0.748.127.196.56%20Accordo%20con%20lo%20Stato%20del%20Qatar%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo dell' 11 luglio 1995 tra la Confederazione Svizzera e lo Stato del Qatar concernente il traffico aereo di linea (con all.) |  | 2002-05-30 | 2002-05-30 ([RU 2005 181](https://fedlex.data.admin.ch/eli/oc/2005/34)) |
 | [0.748.127.196.65](0.748.127.196.65%20Accordo%20con%20il%20Governo%20della%20Federazione%20Russa%20concernente%20il%20traffico%20aereo%20di%20linea%20%281993%29.md) | Accordo del 2 settembre 1993 tra il Consiglio federale svizzero e il Governo della Federazione Russa concernente il traffico aereo di linea (con allegato) |  | 1997-07-11 | 1997-07-11 ([RU 2001 1596](https://fedlex.data.admin.ch/eli/oc/2001/235)) |
 | [0.748.127.196.81](0.748.127.196.81%20Accordo%20con%20la%20Repubblica%20del%20Senegal%20concernente%20i%20trasporti%20aerei%20%281963%29.md) | Accordo del 23 gennaio 1963 tra la Confederazione Svizzera e la Repubblica del Senegal concernente i trasporti aerei |  | 1964-09-07 | 1983-10-12 ([RU 1963 1176](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
+| [0.748.127.196.83](0.748.127.196.83%20Accordo%20con%20la%20Repubblica%20delle%20Seychelles%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 2 novembre 1995 tra la Svizzera e la Repubblica delle Seychelles concernente il traffico aereo di linea (con all.) |  | 2004-02-02 | 2004-02-02 ([RU 2005 1909](https://fedlex.data.admin.ch/eli/oc/2005/324)) |
 | [0.748.127.196.89](0.748.127.196.89%20Accordo%20con%20la%20Repubblica%20di%20Singapore%20concernente%20i%20trasporti%20aerei%20regolari%20fra%20i%20rispettivi%E2%80%A6%20%281969%29.md) | Accordo del 28 febbraio 1969 tra la Confederazione Svizzera e la Repubblica di Singapore concernente i trasporti aerei regolari fra i rispettivi territori e oltre |  | 1971-05-14 | 1997-10-10 ([RU 2002 2584](https://fedlex.data.admin.ch/eli/oc/2002/350)) |
 | [0.748.127.196.90](0.748.127.196.90%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Slovacca%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 13 novembre 1997 tra il Consiglio federale svizzero e il Governo della Repubblica Slovacca concernente il traffico aereo di linea (con all.) |  | 1998-06-26 | 1998-06-26 ([RU 2001 1413](https://fedlex.data.admin.ch/eli/oc/2001/202)) |
 | [0.748.127.196.91](0.748.127.196.91%20Accordo%20con%20la%20Repubblica%20di%20Slovenia%20concernente%20il%20traffico%20aereo%20di%20linea%20%281992%29.md) | Accordo del 4 dicembre 1992 tra la Confederazione Svizzera e la Repubblica di Slovenia concernente il traffico aereo di linea (con allegato) |  | 1997-03-25 | 1997-03-25 ([RU 2002 2517](https://fedlex.data.admin.ch/eli/oc/2002/340)) |
