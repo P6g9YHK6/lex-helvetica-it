@@ -1,0 +1,11 @@
+# 📂 RS 0.823: Mercato del lavoro
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [0.823.2](0.823.2%20Lavoratori%20stranieri/) | Lavoratori stranieri | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.823.2%20Lavoratori%20stranieri/0.823.291.361%20Convenzione%20mediante%20scambio%20di%20note%20con%20il%20Governo%20della%20Repubblica%20federale%20di%20Germania%20su%20un%E2%80%A6%20%281999%29.md">0.823.291.361</a> Convenzione mediante scambio di note del 23 febbraio e 5 marzo 1999 tra il Consiglio federale svizzero e il Governo della Repubblica federale di Germania su un disciplinamento liberalizzato applicabile al personale di stand d&#x27;esposizioni e di montaggio</details> |
