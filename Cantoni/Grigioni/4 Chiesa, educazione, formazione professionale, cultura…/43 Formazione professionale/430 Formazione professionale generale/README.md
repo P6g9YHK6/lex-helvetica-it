@@ -2,18 +2,21 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [430.000](430.000%20Legge%20sulla%20formazione%20professionale%20e%20sulle%20offerte%20di%20formazione%20continua%20%28LFPFC%29.md) | Legge sulla formazione professionale e sulle offerte di formazione continua | LFPFC | 2004-08-15 | 2004-08-15 |
 | [430.010](430.010%20Ordinanza%20d%27esecuzione%20della%20legge%20cantonale%20sulla%20formazione%20professionale.md) | Ordinanza d'esecuzione della legge cantonale sulla formazione professionale |  | 2000-03-27 | 2000-03-27 |
+| [430.015](430.015%20Ordinanza%20sulla%20maturit%C3%A0%20professionale.md) | Ordinanza sulla maturità professionale |  | 2004-08-15 | 2004-08-15 |
 | [430.020](430.020%20Ordinanza%20sulle%20tasse%20per%20l%27Ufficio%20della%20formazione%20professionale.md) | Ordinanza sulle tasse per l'Ufficio della formazione professionale |  | 1998-10-27 | 1998-10-27 |
 | [430.025](430.025%20Istruzioni%20concernenti%20la%20gestione%20scolastica%20delle%20istituzioni%20della%20formazione%20professionale%20nel%E2%80%A6.md) | Istruzioni concernenti la gestione scolastica delle istituzioni della formazione professionale nel Cantone dei Grigioni |  | 1998-10-27 | 1998-10-27 |
 | [430.030](430.030%20Ordinanza%20per%20il%20riconoscimento%20di%20istituzioni%20di%20pretirocinio.md) | Ordinanza per il riconoscimento di istituzioni di pretirocinio |  | 2001-07-03 | 2001-07-03 |
 | [430.040](430.040%20Regolamento%20concernente%20i%20sussidi%20ai%20concorsi%20per%20apprendisti.md) | Regolamento concernente i sussidi ai concorsi per apprendisti |  | 2004-07-01 | 2004-07-01 |
 | [430.050](430.050%20Ordinanza%20concernente%20la%20Commissione%20cantonale%20per%20la%20formazione%20professionale.md) | Ordinanza concernente la Commissione cantonale per la formazione professionale |  | 2004-07-01 | 2004-07-01 |
+| [430.150](430.150%20Regolamento%20sugli%20esami%20di%20fine%20tirocinio%20nelle%20professioni%20artigiane%20e%20industriali.md) | Regolamento sugli esami di fine tirocinio nelle professioni artigiane e industriali |  | 2004-08-15 | 2004-08-15 |
 | [430.450](430.450%20Ordinanza%20sull%27erogazione%20di%20sussidi%20a%20case%20dell%27apprendista%20e%20a%20pensionati%20d%27istituzioni%E2%80%A6.md) | Ordinanza sull'erogazione di sussidi a case dell'apprendista e a pensionati d'istituzioni di pretirocinio nel Cantone dei Grigioni |  | 1998-10-27 | 1998-10-27 |
 | [430.470](430.470%20Contributo%20dei%20partecipanti%20ai%20corsi%20per%20maestri%20di%20tirocinio.md) | Contributo dei partecipanti ai corsi per maestri di tirocinio |  | 1996-01-01 | 1996-01-01 |
 | [430.475](430.475%20Contributo%20delle%20partecipanti%20ai%20corsi%20per%20maestre%20di%20tirocinio%20d%27economia%20domestica.md) | Contributo delle partecipanti ai corsi per maestre di tirocinio d'economia domestica |  | 1996-01-01 | 1996-01-01 |
