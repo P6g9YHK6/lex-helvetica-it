@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [748.0](748.0%20Legge%20federale%20sulla%20navigazione%20aerea%20%28LNA%29.md) | Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA) | LNA | 1950-06-15 | 2000-01-01 ([RU 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
+| [748.01](748.01%20Ordinanza%20sulla%20navigazione%20aerea%20%28ONA%29.md) | Ordinanza del 14 novembre 1973 sulla navigazione aerea (ONA) | ONA | 1974-01-01 | 2000-01-01 ([RU 2000 291](https://fedlex.data.admin.ch/eli/oc/2000/57)) |
 | [748.128](748.128%20Ordinanza%20concernente%20la%20delimitazione%20del%20traffico%20di%20linea%20dagli%20altri%20tipi%20di%20traffico%20aereo%E2%80%A6.md) | Ordinanza dell'11 agosto 1993 concernente la delimitazione del traffico di linea dagli altri tipi di traffico aereo commerciale |  | 1993-09-01 | 1993-09-01 ([RU 1993 2417](https://fedlex.data.admin.ch/eli/oc/1993/2417_2417_2417)) |
 | [748.132.1](748.132.1%20Ordinanza%20concernente%20il%20servizio%20della%20sicurezza%20aerea%20%28OSA%29.md) | Ordinanza del 18 dicembre 1995 concernente il servizio della sicurezza aerea (OSA) | OSA | 1996-01-01 | 1999-06-01 ([RU 1999 1722](https://fedlex.data.admin.ch/eli/oc/1999/270)) |
 | [748.132.13](748.132.13%20Ordinanza%20concernente%20il%20servizio%20civile%20della%20meteorologia%20aeronautica.md) | Ordinanza del 26 maggio 1999 concernente il servizio civile della meteorologia aeronautica |  | 1999-06-01 | 1999-06-01 ([RU 1999 1814](https://fedlex.data.admin.ch/eli/oc/1999/293)) |
