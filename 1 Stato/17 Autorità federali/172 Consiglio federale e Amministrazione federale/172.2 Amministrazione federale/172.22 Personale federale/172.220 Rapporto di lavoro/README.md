@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
+![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
 
 ## Atti
 
@@ -30,6 +30,7 @@
 | [172.220.112](172.220.112%20Ordinanza%20concernente%20l%27entrata%20in%20vigore%20della%20legge%20sul%20personale%20federale%20per%20le%20FFS%E2%80%A6.md) | Ordinanza del 20 dicembre 2000 concernente l'entrata in vigore della legge sul personale federale per le FFS e il mantenimento in vigore di taluni atti legislativi (Ordinanza concernente l'entrata in vigore della LPers per le FFS) |  | 2001-01-01 | 2001-01-01 ([RU 2001 917](https://fedlex.data.admin.ch/eli/oc/2001/125)) |
 | [172.220.113](172.220.113%20Ordinanza%20del%20Consiglio%20dei%20PF%20sul%20personale%20del%20settore%20dei%20politecnici%20federali%20%28Ordinanza%E2%80%A6.md) | Ordinanza del Consiglio dei PF del 15 marzo 2001 sul personale del settore dei politecnici federali (Ordinanza sul personale del settore dei PF, OPers PF) | OPers PF | 2002-01-01 | 2002-01-01 ([RU 2002 1895](https://fedlex.data.admin.ch/eli/oc/2002/279)) |
 | [172.220.113.11](172.220.113.11%20Ordinanza%20sul%20personale%20scientifico%20del%20Politecnico%20federale%20di%20Zurigo%20%282001%29.md) | Ordinanza del 4 dicembre 2001 sul personale scientifico del Politecnico federale di Zurigo |  | 2002-01-01 | 2002-01-01 ([RU 2002 564](https://fedlex.data.admin.ch/eli/oc/2002/125)) |
+| [172.220.113.40](172.220.113.40%20Ordinanza%20del%20Consiglio%20dei%20PF%20sul%20corpo%20professorale%E2%80%A6%20%28Ordinanza%20sul%20corpo%20professorale%20dei%20PF%29.md) | Ordinanza del Consiglio dei PF del 18 settembre 2003 sul corpo professorale dei politecnici federali (Ordinanza sul corpo professorale dei PF) |  | 2004-01-01 | 2004-01-01 ([RU 2004 725](https://fedlex.data.admin.ch/eli/oc/2004/70)) |
 | [172.220.113.41](172.220.113.41%20Ordinanza%20sulla%20commissione%20paritetica%20di%20riesame%20delle%20valutazioni%20delle%20funzioni%20nel%20settore%E2%80%A6.md) | Ordinanza dell' 11 aprile 2002 sulla commissione paritetica di riesame delle valutazioni delle funzioni nel settore dei PF |  | 2002-05-01 | 2002-05-01 ([RU 2002 1613](https://fedlex.data.admin.ch/eli/oc/2002/244)) |
 | [172.220.113.43](172.220.113.43%20Ordinanza%20del%20Consiglio%20dei%20PF%20sul%20rimborso%20delle%20spese%20nel%20settore%20dei%20PF.md) | Ordinanza del Consiglio dei PF dell' 11 aprile 2002 sul rimborso delle spese nel settore dei PF |  | 2002-05-01 | 2002-05-01 ([RU 2002 1616](https://fedlex.data.admin.ch/eli/oc/2002/245)) |
 | [172.220.114](172.220.114%20Ordinanza%20sul%20personale%20del%20Tribunale%20federale%20%28OPersTF%29.md) | Ordinanza del 27 agosto 2001 sul personale del Tribunale federale (OPersTF) | OPersTF | 2002-01-01 | 2002-01-01 ([RU 2001 3258](https://fedlex.data.admin.ch/eli/oc/2001/487)) |
