@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [0.232.121.3](0.232.121.3%20Accordo%20di%20Locarno%20istitutivo%20di%20una%20classificazione%20internazionale%20per%20i%20disegni%20e%20modelli%E2%80%A6%20%281968%29.md) | Accordo di Locarno dell'8 ottobre 1968 istitutivo di una classificazione internazionale per i disegni e modelli industriali |  | 1971-04-27 | 2003-08-06 ([RU 2003 3425](https://fedlex.data.admin.ch/eli/oc/2003/483)) |
 | [0.232.121.4](0.232.121.4%20Atto%20di%20Ginevra%20relativo%20all%27Accordo%20dell%27Aja%20concernente%20la%20registrazione%20internazionale%E2%80%A6%20%281999%29.md) | Atto di Ginevra del 2 luglio 1999 relativo all'Accordo dell'Aja concernente la registrazione internazionale dei disegni e modelli industriali |  | 2003-12-23 | 2003-12-23 ([RU 2004 841](https://fedlex.data.admin.ch/eli/oc/2004/98)) |
 | [0.232.121.41](0.232.121.41%20Regolamento%20d%27esecuzione%20dell%27Atto%20di%20Ginevra%20relativo%20all%27Accordo%20dell%27Aja%E2%80%A6%20%28con%20dichiarazioni%20comuni%29.md) | Regolamento d'esecuzione del 2 luglio 1999 dell'Atto di Ginevra relativo all'Accordo dell'Aja concernente la registrazione internazionale dei disegni e modelli industriali e dichiarazioni comuni della Conferenza diplomatica (con dichiarazioni comuni) |  | 2003-12-23 | 2003-12-23 ([RU 2004 839](https://fedlex.data.admin.ch/eli/oc/2004/97)) |
+| [0.232.121.42](0.232.121.42%20Regolamento%20d%27esecuzione%20relativo%20all%E2%80%99Accordo%20dell%E2%80%99Aja%20concernente%20la%20registrazione%E2%80%A6%20%28con%20tariffe%29.md) | Regolamento d'esecuzione del 30 settembre 2003 relativo all’Accordo dell’Aja concernente la registrazione internazionale dei disegni e modelli industriali (con tariffe) |  | 2004-04-01 | 2004-04-01 ([RU 2006 1375](https://fedlex.data.admin.ch/eli/oc/2006/236)) |
