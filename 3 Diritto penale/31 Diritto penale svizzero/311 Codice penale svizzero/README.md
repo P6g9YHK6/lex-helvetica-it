@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [311.0](311.0%20Codice%20penale%20svizzero%20%28CP%29.md) | Codice penale svizzero del 21 dicembre 1937 | CP | 1942-01-01 | 1999-01-01 ([RU 1998 2535](https://fedlex.data.admin.ch/eli/oc/1998/2535_2535_2535)) |
+| [311.0](311.0%20Codice%20penale%20svizzero%20%28CP%29.md) | Codice penale svizzero del 21 dicembre 1937 | CP | 1942-01-01 | 2000-03-01 ([RU 2000 505](https://fedlex.data.admin.ch/eli/oc/2000/95)) |
