@@ -2,11 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [343.200](343.200%20Concordato%20sull%E2%80%99%20esecuzione%20delle%20pene%20e%20delle%20misure%20concernenti%20gli%20adulti%20e%20i%20giovani%20adulti%20nei%E2%80%A6.md) | Concordato sull’ esecuzione delle pene e delle misure concernenti gli adulti e i giovani adulti nei Cantoni romandi e nel Ticino | Concordato latino sulla detenzione penale degli adulti | 1989-01-01 | 1989-01-01 |
 | [343.400](343.400%20Concordato%20concernente%20le%20spese%20di%20esecuzione%20delle%20pene%20e%20di%20altre%20misure.md) | Concordato concernente le spese di esecuzione delle pene e di altre misure |  | 1944-07-01 | 1944-07-01 |
 | [343.410](343.410%20Decreto%20esecutivo%20circa%20l%E2%80%99applicazione%20del%20concordato%20intercantonale%20concernente%20le%20spese%E2%80%A6.md) | Decreto esecutivo circa l’applicazione del concordato intercantonale concernente le spese di esecuzione delle pene e di altre misure e del decreto legislativo concernente le spese d’internamento, cura e collocamento ordinate in applicazione del Codice penale svizzero |  | 1945-06-22 | 1945-06-22 |
