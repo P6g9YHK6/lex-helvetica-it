@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -13,4 +13,5 @@
 | [0.311.33](0.311.33%20Convenzione%20internazionale%20per%20la%20repressione%20dalla%20tratta%20delle%20donne%E2%80%A6%20%28con%20Atto%20finale%29.md) | Convenzione internazionale del 30 settembre 1921 per la repressione dalla tratta delle donne e dei fanciulli (con Atto finale) |  | 1926-02-01 | 2002-01-10 ([RU 2002 466](https://fedlex.data.admin.ch/eli/oc/2002/108)) |
 | [0.311.41](0.311.41%20Accordo%20internazionale%20per%20reprimere%20la%20diffusione%20delle%20pubblicazioni%20oscene%20%281910%29.md) | Accordo internazionale del 4 maggio 1910 per reprimere la diffusione delle pubblicazioni oscene |  | 1911-09-15 | 2002-04-11 ([RU 2002 2728](https://fedlex.data.admin.ch/eli/oc/2002/398)) |
 | [0.311.42](0.311.42%20Convenzione%20internazionale%20per%20la%20repressione%20della%20circolazione%20e%20del%20traffico%20delle%E2%80%A6%20%28con%20Atto%20finale%29.md) | Convenzione internazionale del 12 settembre 1923 per la repressione della circolazione e del traffico delle pubblicazioni oscene (con Atto finale) |  | 1926-02-01 | 2002-05-14 ([RU 2002 2729](https://fedlex.data.admin.ch/eli/oc/2002/399)) |
+| [0.311.53](0.311.53%20Convenzione%20sul%20riciclaggio%2C%20la%20ricerca%2C%20il%20sequestro%20e%20la%20confisca%20dei%20proventi%20di%20reato%20%281990%29.md) | Convenzione dell'8 novembre 1990 sul riciclaggio, la ricerca, il sequestro e la confisca dei proventi di reato |  | 1993-09-01 | 2002-11-20 ([RU 2003 1508](https://fedlex.data.admin.ch/eli/oc/2003/241)) |
 | [0.312.1](0.312.1%20Statuto%20di%20Roma%20della%20Corte%20penale%20internazionale%20%281998%29.md) | Statuto di Roma della Corte penale internazionale del 17 luglio 1998 |  | 2002-07-01 | 2002-07-01 ([RU 2002 3743](https://fedlex.data.admin.ch/eli/oc/2002/586)) |
