@@ -2,7 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [0.784.195.14](0.784.195.14%20Scambio%20di%20note%20con%20il%20Liechtenstein%20nell%27ambito%20delle%E2%80%A6/) | Scambio di note con il Liechtenstein nell'ambito delle telecomunicazioni | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.784.195.14%20Scambio%20di%20note%20con%20il%20Liechtenstein%20nell%27ambito%20delle%E2%80%A6/0.784.195.141%20Accordo%20con%20il%20Governo%20del%20Principato%20del%20Liechtenstein%20concernente%20la%20cooperazione%E2%80%A6%20%28con%20Prot.%29.md">0.784.195.141</a> Accordo del 4 marzo 1999 tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein concernente la cooperazione in materia di regolamentazione nel settore delle telecomunicazioni (con Prot.)</details> |
 
 ## Atti
 
