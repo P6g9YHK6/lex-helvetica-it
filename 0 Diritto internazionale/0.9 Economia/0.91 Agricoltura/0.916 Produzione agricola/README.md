@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [0.916.443.934.92](0.916.443.934.92%20Convenzione%20che%20regola%20il%20servizio%20di%20polizia%20veterinaria%20%28epizoozie%29%20nella%20stazione%E2%80%A6%20%281914%29.md) | Convenzione dell'11 luglio 1914 che regola il servizio di polizia veterinaria (epizoozie) nella stazione internazionale di Vallorbe |  | 1915-04-26 | 1915-04-26 ([RU 31 134](https://fedlex.data.admin.ch/eli/oc/31/135_134_134)) |
 | [0.916.443.945.41](0.916.443.945.41%20Convenzione%20veterinaria%20tra%20la%20Repubblica%20Italiana%20e%20la%20Confederazione%20Svizzera%20%281956%29.md) | Convenzione veterinaria del 2 febbraio 1956 tra la Repubblica Italiana e la Confederazione Svizzera |  | 1958-02-15 | 1958-02-15 ([RU 1958 167](https://fedlex.data.admin.ch/eli/oc/1958/155_161_167)) |
 | [0.916.443.945.42](0.916.443.945.42%20Scambio%20di%20lettere%20sulle%20norme%20di%20polizia%20veterinaria%20disciplinanti%20la%20circolazione%E2%80%A6%20%28con%20All.%29.md) | Scambio di lettere del 20 ottobre 1954 sulle norme di polizia veterinaria disciplinanti la circolazione di animali alla frontiera italo-svizzera e il pascolo di lunga durata (con All.) |  | 1956-02-17 | 1956-02-17 ([RU 1956 604](https://fedlex.data.admin.ch/eli/oc/1956/554_600_604)) |
+| [0.916.443.966.31](0.916.443.966.31%20Convenzione%20veterinaria%20con%20la%20Repubblica%20Popolare%20Romena%20%281964%29.md) | Convenzione veterinaria del 28 febbraio 1964 tra la Confederazione Svizzera e la Repubblica Popolare Romena |  | 1964-02-28 | 1964-02-28 ([RU 1965 724](https://fedlex.data.admin.ch/eli/oc/1965/722_726_724)) |
