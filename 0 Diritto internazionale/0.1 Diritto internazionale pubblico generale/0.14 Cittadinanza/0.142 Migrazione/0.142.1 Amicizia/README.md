@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 121](https://img.shields.io/badge/Atti-121-A3261F)
+![Atti: 122](https://img.shields.io/badge/Atti-122-A3261F)
 
 ## Settori
 
@@ -104,6 +104,7 @@
 | [0.142.115.632](0.142.115.632%20Scambio%20di%20note-20%20gennaio%201994%20con%20il%20Messico%20sulla%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%281994%29.md) | Scambio di note del 16 dicembre 1993/20 gennaio 1994 fra la Svizzera e il Messico sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico, ufficiale o di servizio |  | 1994-02-01 | 1994-02-01 ([RU 2001 2436](https://fedlex.data.admin.ch/eli/oc/2001/352)) |
 | [0.142.115.677](0.142.115.677%20Accordo%20con%20il%20Governo%20di%20S.A.S.%20il%20Principe%20di%20Monaco%20relativo%20allo%20scambio%20di%20tirocinanti%20%281996%29.md) | Accordo del 25 marzo 1996 tra il Consiglio federale svizzero e il Governo di S.A.S. il Principe di Monaco relativo allo scambio di tirocinanti |  | 1996-03-25 | 1996-03-25 ([RU 1996 1236](https://fedlex.data.admin.ch/eli/oc/1996/1236_1236_1236)) |
 | [0.142.115.772](0.142.115.772%20Scambio%20di%20note%20con%20la%20Namibia%20concernente%20la%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%E2%80%A6%20%281995%29.md) | Scambio di note del 13 agosto/18 settembre 1995 tra la Svizzera e la Namibia concernente la soppressione reciproca dell'obbligo del visto per i titolari di passaporti diplomatici, di servizio o speciali |  | 1995-10-18 | 1995-10-18 ([RU 1995 5035](https://fedlex.data.admin.ch/eli/oc/1995/5035_5035_5035)) |
+| [0.142.115.981](0.142.115.981%20Trattato%20concernente%20lo%20Spitzberg%20%28Norvegia%29%20%28con%20Annesso%29.md) | Trattato del 9 febbraio 1920 concernente lo Spitzberg (Norvegia) (con Annesso) |  | 1925-06-30 | 2001-01-26 ([RU 2001 264](https://fedlex.data.admin.ch/eli/oc/2001/54)) |
 | [0.142.115.987](0.142.115.987%20Accordo%20con%20la%20Norvegia%20sullo%20scambio%20di%20stagisti%20%281986%29.md) | Accordo del 14 agosto 1986 tra la Svizzera e la Norvegia sullo scambio di stagisti |  | 1986-08-14 | 1986-08-14 ([RU 1986 2242](https://fedlex.data.admin.ch/eli/oc/1986/2242_2242_2242)) |
 | [0.142.116.147](0.142.116.147%20Accordo%20con%20la%20Nuova%20Zelanda%20sullo%20scambio%20di%20stagisti%20%281984%29.md) | Accordo del 28 giugno 1984 tra la Svizzera e la Nuova Zelanda sullo scambio di stagisti |  | 1984-05-01 | 1984-05-01 ([RU 1985 1642](https://fedlex.data.admin.ch/eli/oc/1985/1642_1642_1642)) |
 | [0.142.116.211](0.142.116.211%20Scambio%20di%20note%20con%20il%20Governo%20della%20Repubblica%20dell%27Uzbekistan%20concernente%20la%20libert%C3%A0%E2%80%A6%20%281996%29.md) | Scambio di note del 31 ottobre 1996 tra il Consiglio federale svizzero e il Governo della Repubblica dell'Uzbekistan concernente la libertà di viaggio |  | 1996-12-14 | 1996-12-14 ([RU 1997 925](https://fedlex.data.admin.ch/eli/oc/1997/925_925_925)) |
