@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [921](921%20Foreste/) | Foreste | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="921%20Foreste/921.552.1%20Ordinanza%20sul%20materiale%20di%20riproduzione%20forestale.md">921.552.1</a> Ordinanza del 29 novembre 1994 sul materiale di riproduzione forestale</details> |
 | [922](922%20Caccia/) | Caccia | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="922%20Caccia/922.27%20Ordinanza%20sulla%20regolazione%20degli%20effettivi%20degli%20stambecchi%20%28ORES%29.md">922.27</a> Ordinanza del 30 aprile 1990 sulla regolazione degli effettivi degli stambecchi (ORES)</details> |
+| [923](923%20Pesca/) | Pesca | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="923%20Pesca/923.31%20Ordinanza%20del%20DATEC%20concernente%20la%20pesca%20nel%20Lago%20Superiore%20di%20Costanza.md">923.31</a> Ordinanza del DATEC del 9 ottobre 1997 concernente la pesca nel Lago Superiore di Costanza</details> |
