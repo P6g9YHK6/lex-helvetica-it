@@ -18,5 +18,5 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [513.1](513.1%20Ordinanza%20dell%27Assemblea%20federale%20sull%27organizzazione%20dell%27esercito%20%28Organizzazione%20dell%27esercito%2C%20OEs%29%20%282002%29.md) | Ordinanza dell'Assemblea federale del 4 ottobre 2002 sull'organizzazione dell'esercito (Organizzazione dell'esercito, OEs) | OEs | 2004-01-01 | 2004-01-01 ([RU 2003 4027](https://fedlex.data.admin.ch/eli/oc/2003/585)) |
-| [513.11](513.11%20Ordinanza%20sull%27organizzazione%20dell%27esercito%20%28OOE%29%20%281994%29.md) | Ordinanza del 16 novembre 1994 sull'organizzazione dell'esercito (OOE) | OOE | 1995-01-01 | 2002-05-01 ([RU 2002 723](https://fedlex.data.admin.ch/eli/oc/2002/141)) |
+| [513.11](513.11%20Ordinanza%20sull%27organizzazione%20dell%27esercito%20%28OOE%29%20%282003%29.md) | Ordinanza del 26 novembre 2003 sull'organizzazione dell'esercito (OOE) | OOE | 2004-01-01 | 2004-01-01 ([RU 2003 4731](https://fedlex.data.admin.ch/eli/oc/2003/685)) |
 | [513.111](513.111%20Ordinanza%20del%20DDPS%20sull%27organizzazione%20dell%27esercito%20%28OOE-DDPS%29%20%281994%29.md) | Ordinanza del DDPS del 19 dicembre 1994 sull'organizzazione dell'esercito (OOE-DDPS) | OOE-DDPS | 1995-01-01 | 2002-05-01 ([RU 2002 892](https://fedlex.data.admin.ch/eli/oc/2002/158)) |
