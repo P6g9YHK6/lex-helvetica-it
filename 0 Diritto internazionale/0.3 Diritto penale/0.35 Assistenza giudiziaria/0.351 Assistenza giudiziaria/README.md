@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -22,5 +22,6 @@
 | [0.351.941.6](0.351.941.6%20Accordo%20con%20il%20Governo%20della%20regione%20amministrativa%20speciale%20di%20Hong%20Kong%20della%20Repubblica%E2%80%A6%20%281999%29.md) | Accordo del 15 marzo 1999 tra il Consiglio federale svizzero e il Governo della regione amministrativa speciale di Hong Kong della Repubblica popolare di Cina sull'assistenza giudiziaria in materia penale |  | 2002-10-16 | 2002-10-16 ([RU 2003 649](https://fedlex.data.admin.ch/eli/oc/2003/130)) |
 | [0.351.941.8](0.351.941.8%20Trattato%20d%27estradizione%20con%20l%27Austria-Ungheria%20%28con%20Protocollo%20finale%29.md) | Trattato d'estradizione del 10 marzo 1896 fra la Svizzera e l'Austria-Ungheria (con Protocollo finale) |  | 1897-02-28 | 1995-06-12 ([RU 1970 344](https://fedlex.data.admin.ch/eli/oc/1970/340_344_344)) |
 | [0.351.942.3](0.351.942.3%20Scambio%20di%20lettere%20con%20l%27India%20concernente%20l%27assistenza%20giudiziaria%20in%20materia%20penale%20%281989%29.md) | Scambio di lettere del 20 febbraio 1989 tra la Svizzera e l'India concernente l'assistenza giudiziaria in materia penale |  | 1989-02-20 | 1989-02-20 ([RU 1989 777](https://fedlex.data.admin.ch/eli/oc/1989/777_777_777)) |
+| [0.351.945.41](0.351.945.41%20Accordo%20con%20l%27Italia%20che%20completa%20la%20Convenzione%20europea%20di%20assistenza%20giudiziaria%20in%20materia%E2%80%A6%20%281998%29.md) | Accordo del 10 settembre 1998 tra la Svizzera e l'Italia che completa la Convenzione europea di assistenza giudiziaria in materia penale del 20 aprile 1959 e ne agevola l'applicazione |  | 2003-06-01 | 2003-06-01 ([RU 2001 1524](https://fedlex.data.admin.ch/eli/oc/2001/224)) |
 | [0.351.946.3](0.351.946.3%20Dichiarazione%20di%20reciprocit%C3%A0%20con%20il%20Giappone%20per%20l%27assistenza%20giudiziaria%20in%20materia%20penale%20%281937%29.md) | Dichiarazione di reciprocità del 16 aprile/12 maggio 1937 tra la Svizzera e il Giappone per l'assistenza giudiziaria in materia penale |  | 1937-05-12 | 1937-05-12 ([RU 53 651](https://fedlex.data.admin.ch/eli/oc/53/639_635_651)) |
 | [0.351.964.1](0.351.964.1%20Trattato%20di%20assistenza%20giudiziaria%20in%20materia%20penale%20con%20la%20Repubblica%20del%20Per%C3%B9%20%281997%29.md) | Trattato di assistenza giudiziaria in materia penale del 21 aprile 1997 tra la Confederazione Svizzera e la Repubblica del Perù |  | 1998-12-02 | 1998-12-02 ([RU 2000 817](https://fedlex.data.admin.ch/eli/oc/2000/131)) |
