@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
+| [916.0](916.0%20Disposizioni%20generali/) | Disposizioni generali | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="916.0%20Disposizioni%20generali/916.01%20Ordinanza%20concernente%20l%27importazione%20di%20prodotti%20agricoli%20%28Ordinanza%20sulle%20importazioni%20agricole%E2%80%A6%20%281998%29.md">916.01</a> Ordinanza del 7 dicembre 1998 concernente l&#x27;importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)</details> |
 | [916.1](916.1%20Produzione%20vegetale/) | Produzione vegetale | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="916.1%20Produzione%20vegetale/916.11%20Coltura%20dei%20campi/">916.11</a> Coltura dei campi (1)</details> |
