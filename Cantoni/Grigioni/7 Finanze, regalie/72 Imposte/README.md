@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [720.010](720.010%20Ordinanza%20d%27esecuzione%20della%20legge%20sulle%20imposte%20per%20il%20Cantone%20dei%20Grigioni%20%28OELIG%29.md) | Ordinanza d'esecuzione della legge sulle imposte per il Cantone dei Grigioni | OELIG | 2001-01-01 | 2001-01-01 |
 | [720.100](720.100%20Adesione%20del%20Cantone%20dei%20Grigioni%20al%20concordato%20fra%20i%20Cantoni%20della%20Confederazione%20Svizzera%E2%80%A6.md) | Adesione del Cantone dei Grigioni al concordato fra i Cantoni della Confederazione Svizzera sul divieto di convenzioni fiscali |  | 1963-05-28 | 1963-05-28 |
 | [720.110](720.110%20Concordato%20fra%20i%20Cantoni%20della%20Confederazione%20Svizzera%20sul%20divieto%20di%20convenzioni%20fiscali.md) | Concordato fra i Cantoni della Confederazione Svizzera sul divieto di convenzioni fiscali |  | 1963-05-28 | 1963-05-28 |
 | [720.250](720.250%20Accordi%20di%20reciprocit%C3%A0%20con%20i%20Cantoni%20di%20Zurigo%2C%20San%20Gallo%2C%20Appenzello%20esterno%2C%20Friburgo%2C%20Basilea%E2%80%A6.md) | Accordi di reciprocità con i Cantoni di Zurigo, San Gallo, Appenzello esterno, Friburgo, Basilea Città, Zugo, Vaud e Berna circa l'esenzione dalle imposte sulle successioni e sulle donazioni di versamenti a scopi pubblici, di utilità pubblica e di beneficenza |  | 1955-10-13 | 1955-10-13 |
@@ -22,3 +23,5 @@
 | [720.310](720.310%20Accordo%20di%20reciprocit%C3%A0%20fra%20il%20Consiglio%20di%20Stato%20del%20Cantone%20di%20Argovia%20e%20il%20Governo%20del%20Cantone%E2%80%A6.md) | Accordo di reciprocità fra il Consiglio di Stato del Cantone di Argovia e il Governo del Cantone dei Grigioni circa l'esenzione dalle imposte sulle successioni e sulle donazioni |  | 1999-01-01 | 1999-01-01 |
 | [720.350](720.350%20Legge%20sul%20conguaglio%20finanziario%20intercomunale%20%28LCF%29.md) | Legge sul conguaglio finanziario intercomunale | LCF | 1999-02-07 | 1999-02-07 |
 | [720.360](720.360%20Ordinanza%20d%27esecuzione%20della%20legge%20sul%20conguaglio%20finanziario%20intercomunale%20%28OEdLCF%29.md) | Ordinanza d'esecuzione della legge sul conguaglio finanziario intercomunale | OEdLCF | 1999-06-13 | 1999-06-13 |
+| [720.430](720.430%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sull%27imposta%20preventiva.md) | Ordinanza d'esecuzione della legge federale sull'imposta preventiva |  | 2001-01-01 | 2001-01-01 |
+| [720.550](720.550%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sull%27imposta%20federale%20diretta.md) | Ordinanza d'esecuzione della legge federale sull'imposta federale diretta |  | 2001-01-01 | 2001-01-01 |
