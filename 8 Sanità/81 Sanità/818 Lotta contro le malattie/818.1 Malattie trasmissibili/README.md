@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [818.101](818.101%20Legge%20federale%20per%20la%20lotta%20contro%20le%20malattie%20trasmissibili%20dell%27uomo%20%28Legge%20sulle%20epidemie%2C%20LEp%29.md) | Legge federale del 18 dicembre 1970 per la lotta contro le malattie trasmissibili dell'uomo (Legge sulle epidemie) | LEp | 1974-07-01 | 2002-01-01 ([RU 2001 2790](https://fedlex.data.admin.ch/eli/oc/2001/422)) |
+| [818.101.21](818.101.21%20Ordinanza%20concernente%20la%20prevenzione%20della%20malattia%20di%20Creutzfeldt-Jakob%20negli%20interventi%20medici%E2%80%A6%20%28OMCJ%29.md) | Ordinanza del 20 novembre 2002 concernente la prevenzione della malattia di Creutzfeldt-Jakob negli interventi medici e chirurgici (OMCJ) | OMCJ | 2003-01-01 | 2003-01-01 ([RU 2002 3902](https://fedlex.data.admin.ch/eli/oc/2002/602)) |
 | [818.111](818.111%20Decreto%20federale%20concernente%20il%20controllo%20degli%20espianti.md) | Decreto federale del 22 marzo 1996 concernente il controllo degli espianti |  | 1996-08-01 | 2002-10-18 ([RU 2002 3335](https://fedlex.data.admin.ch/eli/oc/2002/499)) |
 | [818.111.3](818.111.3%20Ordinanza%20concernente%20il%20controllo%20degli%20espianti.md) | Ordinanza del 26 giugno 1996 concernente il controllo degli espianti |  | 1996-08-01 | 2002-01-01 ([RU 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
 | [818.123.1](818.123.1%20Ordinanza%20concernente%20i%20laboratori%20di%20microbiologia%20e%20sierologia.md) | Ordinanza del 26 giugno 1996 concernente i laboratori di microbiologia e sierologia |  | 1996-08-01 | 2002-01-01 ([RU 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
