@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [70](70%20Sviluppo%20territoriale%20e%20diritto%20edilizio/) | Sviluppo territoriale e diritto edilizio | <details><summary>8 atti, mostra il contenuto</summary>📂 <a href="70%20Sviluppo%20territoriale%20e%20diritto%20edilizio/701%20Sviluppo%20territoriale/">701</a> Sviluppo territoriale (4)<br>📂 <a href="70%20Sviluppo%20territoriale%20e%20diritto%20edilizio/702%20Ricomposizione%20particellare/">702</a> Ricomposizione particellare (1)<br>📂 <a href="70%20Sviluppo%20territoriale%20e%20diritto%20edilizio/705%20Diritto%20edilizio/">705</a> Diritto edilizio (3)</details> |
+| [70](70%20Sviluppo%20territoriale%20e%20diritto%20edilizio/) | Sviluppo territoriale e diritto edilizio | <details><summary>9 atti, mostra il contenuto</summary>📂 <a href="70%20Sviluppo%20territoriale%20e%20diritto%20edilizio/701%20Sviluppo%20territoriale/">701</a> Sviluppo territoriale (4)<br>📂 <a href="70%20Sviluppo%20territoriale%20e%20diritto%20edilizio/702%20Ricomposizione%20particellare/">702</a> Ricomposizione particellare (1)<br>📂 <a href="70%20Sviluppo%20territoriale%20e%20diritto%20edilizio/705%20Diritto%20edilizio/">705</a> Diritto edilizio (4)</details> |
 | [72](72%20Beni%20pubblici/) | Beni pubblici | <details><summary>8 atti, mostra il contenuto</summary>📂 <a href="72%20Beni%20pubblici/721%20Gestione%20delle%20acque/">721</a> Gestione delle acque (1)<br>📂 <a href="72%20Beni%20pubblici/722%20Approvvigionamento%20idrico/">722</a> Approvvigionamento idrico (2)<br>📂 <a href="72%20Beni%20pubblici/723%20Opere%20di%20sistemazione%20dei%20corsi%20d%E2%80%99acqua/">723</a> Opere di sistemazione dei corsi d’acqua (3)<br>📂 <a href="72%20Beni%20pubblici/726%20Strade%20pedonali%20e%20sentieri/">726</a> Strade pedonali e sentieri (2)</details> |
 | [74](74%20Energia/) | Energia | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="74%20Energia/743%20Azienda%20Elettrica%20Ticinese/">743</a> Azienda Elettrica Ticinese (1)</details> |
 | [75](75%20Mobilit%C3%A0/) | Mobilità | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="75%20Mobilit%C3%A0/751%20Organizzazione%20dei%20trasporti/">751</a> Organizzazione dei trasporti (1)<br>📂 <a href="75%20Mobilit%C3%A0/752%20Trasporti%20pubblici/">752</a> Trasporti pubblici (1)</details> |
