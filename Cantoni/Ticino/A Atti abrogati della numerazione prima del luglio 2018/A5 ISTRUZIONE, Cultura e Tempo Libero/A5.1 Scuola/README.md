@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [5.1.2.5](5.1.2.5%20Regolamento%20della%20ginnastica%20correttiva.md) | Regolamento della ginnastica correttiva |  | 2002-07-12 | 2002-07-12 |
 | [5.1.2.6](5.1.2.6%20Legge%20concernente%20l%27assicurazione%20sulla%20responsabilit%C3%A0%20civile%20e%20sugli%20infortuni%20scolastici.md) | Legge concernente l'assicurazione sulla responsabilità civile e sugli infortuni scolastici |  | 1997-02-07 | 1997-02-07 |
 | [5.1.4.1](5.1.4.1%20Regolamento%20dell%E2%80%99Istituto%20cantonale%20per%20l%E2%80%99abilitazione%20e%20l%E2%80%99aggiornamento%20dei%20docenti.md) | Regolamento dell’Istituto cantonale per l’abilitazione e l’aggiornamento dei docenti |  | 2002-09-01 | 2002-09-01 |
+| [5.1.4.3.1](5.1.4.3.1%20Regolamento%20concernente%20il%20finanziamento%20dei%20corsi%20di%20aggiornamento%20dei%20docenti.md) | Regolamento concernente il finanziamento dei corsi di aggiornamento dei docenti |  | 2003-12-12 | 2003-12-12 |
 | [5.1.4.3.5](5.1.4.3.5%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20d%27%20insegnamento%20specializzato.md) | Regolamento concernente il riconoscimento dei diplomi d' insegnamento specializzato |  | 1999-01-01 | 1999-01-01 |
 | [5.1.5.3](5.1.5.3%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20delle%20scuole%20universitarie%20per%20i%20docenti%E2%80%A6.md) | Regolamento concernente il riconoscimento dei diplomi delle scuole universitarie per i docenti e le docenti del settore prescolastico e del settore elementare |  | 1999-08-01 | 1999-08-01 |
 | [5.1.7.3.1](5.1.7.3.1%20Regolamento%20concernente%20il%20riconoscimento%20degli%20attestati%20liceali%20di%20maturit%C3%A0%20%28RRM%29.md) | Regolamento concernente il riconoscimento degli attestati liceali di maturità | RRM | 1995-08-01 | 1995-08-01 |
