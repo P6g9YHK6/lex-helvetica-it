@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
+![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
 
 ## Atti
 
@@ -41,3 +41,4 @@
 | [0.741.619.663](0.741.619.663%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Socialista%20di%20Romania%20concernente%20i%20trasporti%E2%80%A6%20%281977%29.md) | Accordo del 2 settembre 1977 tra il Consiglio federale svizzero e il Governo della Repubblica Socialista di Romania concernente i trasporti internazionali su strada |  | 1978-03-30 | 1978-03-30 ([RU 1978 343](https://fedlex.data.admin.ch/eli/oc/1978/343_343_343)) |
 | [0.741.619.714](0.741.619.714%20Accordo%20con%20il%20Governo%20del%20Regno%20di%20Svezia%20concernente%20i%20trasporti%20internazionali%20su%20strada%20%281973%29.md) | Accordo del 12 dicembre 1973 tra il Consiglio federale svizzero e il Governo del Regno di Svezia concernente i trasporti internazionali su strada |  | 1974-04-22 | 1974-04-22 ([RU 1974 1014](https://fedlex.data.admin.ch/eli/oc/1974/1014_1014_1014)) |
 | [0.741.619.758](0.741.619.758%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Tunisina%20concernente%20i%20trasporti%20su%20strada%20%281981%29.md) | Accordo del 12 gennaio 1981 tra il Consiglio federale svizzero e il Governo della Repubblica Tunisina concernente i trasporti su strada |  | 1981-09-11 | 1981-09-11 ([RU 1981 1702](https://fedlex.data.admin.ch/eli/oc/1981/1702_1702_1702)) |
+| [0.741.619.763](0.741.619.763%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Turchia%20concernente%20i%20trasporti%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 18 agosto 1977 tra il Consiglio federale svizzero e il Governo della Repubblica di Turchia concernente i trasporti internazionali su strada (con Protocollo) |  | 1978-08-04 | 1985-11-07 ([RU 1985 1937](https://fedlex.data.admin.ch/eli/oc/1985/1937_1937_1937)) |
