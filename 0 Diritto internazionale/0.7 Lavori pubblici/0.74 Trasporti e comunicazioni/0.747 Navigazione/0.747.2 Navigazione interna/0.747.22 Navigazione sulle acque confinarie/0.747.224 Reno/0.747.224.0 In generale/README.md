@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.747.224.052.1](0.747.224.052.1%20Convenzione%20con%20la%20Germania%20sulla%20sistemazione%20del%20Reno%20tra%20Strasburgo-Kehl%20ed%20Istein%20%281929%29.md) | Convenzione del 28 marzo 1929 tra la Svizzera e la Germania sulla sistemazione del Reno tra Strasburgo/Kehl ed Istein |  | 1930-06-07 | 1930-06-07 ([RU 46 395](https://fedlex.data.admin.ch/eli/oc/46/384_390_395)) |
+| [0.747.224.052.2](0.747.224.052.2%20Protocollo%20dei%20negoziati%20che%20hanno%20per%20oggetto%20di%20regolare%20le%20modalit%C3%A0%20della%20collaborazione%E2%80%A6%20%281929%29.md) | Protocollo del 18 dicembre 1929 dei negoziati che hanno per oggetto di regolare le modalità della collaborazione tecnica ed amministrativa della Germania, della Francia e della Svizzera per l'esecuzione dei lavori di sistemazione del Reno tra Strasburgo/Kehl ed Istein |  | 1930-05-19 | 1955-09-30 ([RU 1955 976](https://fedlex.data.admin.ch/eli/oc/1955/943_969_976)) |
