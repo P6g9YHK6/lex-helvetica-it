@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [91](91%20Agricoltura/) | Agricoltura | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="91%20Agricoltura/916%20Produzione%20agricola/">916</a> Produzione agricola (1)<br>📂 <a href="91%20Agricoltura/919%20Esecuzione%20della%20legge%20sull%27agricoltura/">919</a> Esecuzione della legge sull&#x27;agricoltura (1)</details> |
+| [91](91%20Agricoltura/) | Agricoltura | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="91%20Agricoltura/916%20Produzione%20agricola/">916</a> Produzione agricola (2)<br>📂 <a href="91%20Agricoltura/919%20Esecuzione%20della%20legge%20sull%27agricoltura/">919</a> Esecuzione della legge sull&#x27;agricoltura (1)</details> |
 | [92](92%20Foreste/) | Foreste. Caccia. Pesca | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="92%20Foreste/921%20Foreste/">921</a> Foreste (1)<br>📂 <a href="92%20Foreste/922%20Caccia/">922</a> Caccia (1)</details> |
 | [93](93%20Industria/) | Industria | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="93%20Industria/935%20Servizi/">935</a> Servizi (1)</details> |
 | [94](94%20Commercio/) | Commercio | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="94%20Commercio/941%20Moneta/">941</a> Moneta. Pesi e misure. Metalli preziosi. Esplosivi (2)<br>📂 <a href="94%20Commercio/944%20Protezione%20dei%20consumatori/">944</a> Protezione dei consumatori (2)<br>📂 <a href="94%20Commercio/946%20Commercio%20con%20l%27estero/">946</a> Commercio con l&#x27;estero (1)</details> |
