@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [831.131.11](831.131.11%20Decreto%20federale%20sullo%20statuto%20dei%20rifugiati%20e%20degli%20apolidi%20nelle%20assicurazioni%20per%20la%20vecchiaia%E2%80%A6.md) | Decreto federale del 4 ottobre 1962 sullo statuto dei rifugiati e degli apolidi nelle assicurazioni per la vecchiaia, i superstiti e per l'invalidità |  | 1963-01-01 | 1997-01-01 ([RU 1996 2466](https://fedlex.data.admin.ch/eli/oc/1996/2466_2466_2466)) |
 | [831.135.1](831.135.1%20Ordinanza%20sulla%20consegna%20di%20mezzi%20ausiliari%20da%20parte%20dell%27assicurazione%20per%20la%20vecchiaia%20%28OMAV%29.md) | Ordinanza del 28 agosto 1978 sulla consegna di mezzi ausiliari da parte dell'assicurazione per la vecchiaia (OMAV) | OMAV | 1979-01-01 | 2000-02-01 ([RU 2000 615](https://fedlex.data.admin.ch/eli/oc/2000/104)) |
 | [831.143.32](831.143.32%20Ordinanza%20sull%27Ufficio%20centrale%20di%20compensazione%2C%20sulla%20Cassa%20federale%E2%80%A6%20%28Ordinanza%20UCC%29.md) | Ordinanza del 1° ottobre 1999 sull'Ufficio centrale di compensazione, sulla Cassa federale di compensazione, sulla Cassa svizzera di compensazione e sull'Ufficio AI per assicurati all'estero (Ordinanza UCC) |  | 1999-10-01 | 2001-07-01 ([RU 2001 1579](https://fedlex.data.admin.ch/eli/oc/2001/231)) |
+| [831.192.1](831.192.1%20Ordinanza%20concernente%20l%E2%80%99amministrazione%20del%20Fondo%20di%20compensazione%20dell%E2%80%99assicurazione%E2%80%A6.md) | Ordinanza concernente l’amministrazione del Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti |  | 1997-01-01 | 2001-07-01 ([RU 2001 1580](https://fedlex.data.admin.ch/eli/oc/2001/232)) |
