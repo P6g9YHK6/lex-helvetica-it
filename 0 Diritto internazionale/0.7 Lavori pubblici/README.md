@@ -2,12 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [0.72](0.72%20Lavori%20pubblici/) | Lavori pubblici | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.72%20Lavori%20pubblici/0.721%20Polizia%20delle%20acque%20ed%20economia%20idrica/">0.721</a> Polizia delle acque ed economia idrica (1)</details> |
-| [0.74](0.74%20Trasporti%20e%20comunicazioni/) | Trasporti e comunicazioni | <details><summary>14 atti, mostra il contenuto</summary>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.742%20Ferrovie/">0.742</a> Ferrovie (12)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.747%20Navigazione/">0.747</a> Navigazione (2)</details> |
+| [0.74](0.74%20Trasporti%20e%20comunicazioni/) | Trasporti e comunicazioni | <details><summary>15 atti, mostra il contenuto</summary>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.742%20Ferrovie/">0.742</a> Ferrovie (13)<br>📂 <a href="0.74%20Trasporti%20e%20comunicazioni/0.747%20Navigazione/">0.747</a> Navigazione (2)</details> |
 | [0.78](0.78%20Poste%20e%20telecomunicazioni/) | Poste e telecomunicazioni | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="0.78%20Poste%20e%20telecomunicazioni/0.783%20Poste/">0.783</a> Poste (1)<br>📂 <a href="0.78%20Poste%20e%20telecomunicazioni/0.784%20Telecomunicazioni/">0.784</a> Telecomunicazioni (2)</details> |
