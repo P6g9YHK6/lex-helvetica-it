@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [120](120%20Legge%20federale%20sulle%20misure%20per%20la%20salvaguardia%20della%20sicurezza%20interna%20%28LMSI%29.md) | Legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna (LMSI) | LMSI | 1998-07-01 | 2004-04-01 ([RU 2003 2133](https://fedlex.data.admin.ch/eli/oc/2003/314)) |
 | [120.1](120.1%20Ordinanza%20concernente%20l%27estensione%20degli%20obblighi%20di%20informazione%20e%20del%20diritto%20di%20comunicazione%E2%80%A6.md) | Ordinanza del 7 novembre 2001 concernente l'estensione degli obblighi di informazione e del diritto di comunicazione di autorità, servizi e organizzazioni a tutela della sicurezza interna ed esterna |  | 2001-11-08 | 2004-01-01 ([RU 2003 4483](https://fedlex.data.admin.ch/eli/oc/2003/665)) |
 | [120.2](120.2%20Ordinanza%20sulle%20misure%20per%20la%20salvaguardia%20della%20sicurezza%20interna%20%28OMSI%29.md) | Ordinanza del 27 giugno 2001 sulle misure per la salvaguardia della sicurezza interna (OMSI) | OMSI | 2001-08-01 | 2003-11-01 ([RU 2003 3971](https://fedlex.data.admin.ch/eli/oc/2003/571)) |
 | [120.3](120.3%20Ordinanza%20sul%20sistema%20per%20il%20trattamento%20dei%20dati%20relativi%20alla%20protezione%20dello%20Stato%20%28Ordinanza%20ISIS%29.md) | Ordinanza del 30 novembre 2001 sul sistema per il trattamento dei dati relativi alla protezione dello Stato (Ordinanza ISIS) |  | 2002-01-01 | 2002-01-01 ([RU 2001 3173](https://fedlex.data.admin.ch/eli/oc/2001/480)) |

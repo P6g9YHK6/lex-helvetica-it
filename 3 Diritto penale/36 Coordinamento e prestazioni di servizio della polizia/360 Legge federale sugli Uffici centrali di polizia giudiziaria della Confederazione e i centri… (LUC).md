@@ -3,29 +3,30 @@ sr: "360"
 title: "Legge federale del 7 ottobre 1994 sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati (LUC)"
 short: "LUC"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20020101/it"
-version_date: "2002-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20040401/it"
+version_date: "2004-04-01"
 type: "Legge federale"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
 source_format: "pdf-a"
 ---
 
-# Legge federale sugli Uffici centrali di polizia giudiziaria della Confederazione
+# Legge federale sugli Uffici centrali di polizia giudiziaria della Confederazione 
 
 ## (LUC)[^luc_1-1]
 
-del 7 ottobre 1994  (Stato 18  dicembre 2001)
+del 7 ottobre 1994  (Stato 22  luglio 2003)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 64<sup>bis</sup> e 85 numero 7 della Costituzione federale[^luc_1-2];[^luc_1-3] visto il messaggio del Consiglio federale del 12 gennaio 1994<sup>4</sup>,
+visti gli articoli 64<sup>bis</sup> e 85 numero 7 della Costituzione federale[^luc_1-2];[^luc_1-3] visto il messaggio del Consiglio federale del 12 gennaio 1994[^luc_1-4],
 
 decreta:
 
-[^luc_1-1]: Abbreviazione introdotta dal n. I della LF del 18 giu. 1999, in vigore dal 15 giu. 2000 (RU 2000 1367 1368; FF 1997 IV 1029).
-[^luc_1-2]: [CS 1 3]. A queste disposizioni corrispondono ora gli art. 123 e 173 cpv. 1 lett. b della Cost. federale del 18 apr. 1999 (RS 101).
-[^luc_1-3]: Nuovo testo giusta il n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071 3076; FF 1998 1095). FF 1994 I 953
+[^luc_1-1]: Abbreviazione introdotta dal n. I della LF del 18 giu. 1999, in vigore dal 15 giu. 2000 (RU 2000 1367 1368; FF 1997 IV 1029). 
+[^luc_1-2]: [CS 1 3]. A queste disposizioni corrispondono ora gli art. 123 e 173 cpv. 1 lett. b della Cost. federale del 18 apr. 1999 (RS 101). 
+[^luc_1-3]: Nuovo testo giusta il n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071 3076; FF 1998 1095). 
+[^luc_1-4]: FF 1994 I 953  
 
 ## Sezione 1: Disposizioni generali
 
@@ -75,7 +76,9 @@ Collaborazione con autorità e uffici
 - d. autorità competenti per le relazioni diplomatiche e consolari;
 - e. altre autorità competenti per il rilascio dei permessi nell’ambito della circolazione di determinati beni.
 
-<sup>2</sup> In merito alle controversie che sorgono nell’Amministrazione federale decide l’autorità preposta; in merito alle controversie tra organi della Confederazione e organi dei Cantoni, la Camera d’accusa del Tribunale federale.
+<sup>2</sup> In merito alle controversie che sorgono nell’Amministrazione federale decide l’autorità preposta; in merito alle controversie tra organi della Confederazione e organi dei Cantoni, la Corte dei reclami penali del Tribunale penale federale.[^art_4-1]
+
+[^art_4-1]: Nuovo testo giusta il n. 16 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RS 173.71). 
 
 ### Art. 5 <a id="art-5"></a>
 
@@ -97,7 +100,7 @@ Creazione di uffici centrali
 
 <sup>2</sup> Il Consiglio federale può, per analogia, disciplinare mediante ordinanza le modalità d’applicazione della legge.
 
-## Sezione 2: Ufficio centrale per la lotta contro la criminalità organizzata
+## Sezione 2: Ufficio centrale per la lotta contro la criminalità organizzata 
 
 ### Art. 7 <a id="art-7"></a>
 
@@ -109,22 +112,23 @@ Compiti
 
 <sup>3</sup> Può essere incaricato di raccogliere le prove nell’ambito dei procedimenti d’assistenza giudiziaria, secondo le disposizioni della legge federale del 15 giugno 1934[^art_7-3] sulla procedura penale.[^art_7-4]
 
-[^art_7-1]: RS 311.0
-[^art_7-2]: Introdotto dal n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071 3076; FF 1998 1095).
-[^art_7-3]: RS 312.0
-[^art_7-4]: Introdotto dal n. II 2 del DF del 22 dic. 1999 (sull'istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071 3076; FF 1998 1095). RS 311.0
+[^art_7-1]: RS 311.0 
+[^art_7-2]: Introdotto dal n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071 3076; FF 1998 1095). 
+[^art_7-3]: RS 312.0 
+[^art_7-4]: Introdotto dal n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071 3076; FF 1998 1095). 
 
 ### Art. 8 <a id="art-8"></a>
 
 Obblighi d’informazione
 
-<sup>1</sup> Le autorità federali e cantonali preposte al perseguimento penale comunicano all’Ufficio centrale le informazioni che permettono di concludere che esiste un’organizzazione ai sensi dell’articolo 260<sup>ter</sup> numero 1 capoverso 1 del Codice penale<sup>9</sup> o un reato ai sensi dell’articolo 340<sup>bis</sup> del Codice penale, riguardo al quale il procuratore generale della Confederazione può aprire un’inchiesta. Esse comunicano segnatamente i motivi concreti di sospetto nonché l’apertura e l’archiviazione di un’inchiesta nell’ambito delle quali è dato un sospetto di partecipazione a organizzazioni criminali o di presenza di un reato ai sensi dell’articolo 340<sup>bis</sup> del Codice penale, riguardo al quale il procuratore generale della Confederazione può aprire un’inchiesta.[^art_8-1]
+<sup>1</sup> Le autorità federali e cantonali preposte al perseguimento penale comunicano all’Ufficio centrale le informazioni che permettono di concludere che esiste un’organizzazione ai sensi dell’articolo 260<sup>ter</sup> numero 1 capoverso 1 del Codice penale[^art_8-1] o un reato ai sensi dell’articolo 340<sup>bis</sup> del Codice penale, riguardo al quale il procuratore generale della Confederazione può aprire un’inchiesta. Esse comunicano segnatamente i motivi concreti di sospetto nonché l’apertura e l’archiviazione di un’inchiesta nell’ambito delle quali è dato un sospetto di partecipazione a organizzazioni criminali o di presenza di un reato ai sensi dell’articolo 340<sup>bis</sup> del Codice penale, riguardo al quale il procuratore generale della Confederazione può aprire un’inchiesta.[^art_8-2]
 
 <sup>2</sup> L’Ufficio centrale informa le autorità della Confederazione e dei Cantoni preposte al perseguimento penale in merito a tutti i fatti che concernono le procedure annunciate.
 
-[^art_8-1]: Nuovo testo giusta il n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071 3076; FF 1998 1095).
+[^art_8-1]: RS 311.0 
+[^art_8-2]: Nuovo testo giusta il n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071 3076; FF 1998 1095). 
 
-## Sezione 3: Ufficio centrale per la lotta contro il traffico illegale di stupefacenti
+## Sezione 3: Ufficio centrale per la lotta contro il traffico illegale di stupefacenti 
 
 ### Art. 9 <a id="art-9"></a>
 
@@ -136,8 +140,8 @@ Compiti
 
 <sup>3</sup> …[^art_9-2]
 
-[^art_9-1]: RS 312.0
-[^art_9-2]: Abrogato dal n. II 2 del DF del 22 dic. 1999 (sull'istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica) (RU 2001 3071; FF 1998 1095).
+[^art_9-1]: RS 312.0 
+[^art_9-2]: Abrogato dal n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica) (RU 2001 3071; FF 1998 1095). 
 
 ### Art. 10 <a id="art-10"></a>
 
@@ -145,7 +149,7 @@ Obblighi d’informazione
 
 I Cantoni devono comunicare tempestivamente all’Ufficio centrale tutti i procedimenti penali intentati per infrazioni alla legge federale del 3 ottobre 1951[^art_10-1] sugli stupefacenti.
 
-[^art_10-1]: RS 812.121
+[^art_10-1]: RS 812.121  
 
 ## Sezione 4: Trattamento dei dati personali
 
@@ -155,13 +159,14 @@ Sistemi di trattamento dei dati
 
 <sup>1</sup> Gli Uffici centrali di polizia giudiziaria della Confederazione gestiscono un sistema informatizzato comune, per svolgere i compiti loro affidati. In tale sistema, i dati sono repertoriati secondo le diverse categorie criminologiche. Nel concedere il diritto d’accesso alle diverse categorie di dati si devono considerare i bisogni di collaborazione dei diversi uffici centrali secondo la presente legge.[^art_11-1]
 
-<sup>2</sup> In detto sistema possono essere trattati dati degni di particolare protezione e profili della personalità ai sensi della legge federale del 19 giugno 1992<sup>15</sup> sulla protezione dei dati se e fintanto che ciò è necessario per l’adempimento dei compiti.
+<sup>2</sup> In detto sistema possono essere trattati dati degni di particolare protezione e profili della personalità ai sensi della legge federale del 19 giugno 1992[^art_11-2] sulla protezione dei dati se e fintanto che ciò è necessario per l’adempimento dei compiti.
 
 <sup>3</sup> I dati raccolti prima dell’avvio di una procedura delle indagini preliminari della polizia giudiziaria e i dati della polizia giudiziaria della Confederazione e dei Cantoni sono trattati separatamente nel sistema d’informazione. Quest’ultimo dev’essere gestito separatamente dagli altri sistemi d’informazione della polizia e dell’amministrazione.
 
 <sup>4</sup> Il trattamento nell’Ufficio centrale dei dati personali derivanti da procedure penali in corso è retto dal diritto federale sulla protezione dei dati.
 
-[^art_11-1]: Nuovo testo giusta il n. I della LF del 18 giu. 1999, in vigore dal 15 giu. 2000 (RU 2000 1367 1368; FF 1997 IV 1029).
+[^art_11-1]: Nuovo testo giusta il n. I della LF del 18 giu. 1999, in vigore dal 15 giu. 2000 (RU 2000 1367 1368; FF 1997 IV 1029). 
+[^art_11-2]: RS 235.1 
 
 ### Art. 12 <a id="art-12"></a>
 
@@ -195,7 +200,7 @@ Notifica agli interessati e informazioni
 
 <sup>4</sup> Le persone registrate che hanno inoltrato una domanda d’informazione ricevono le informazioni richieste non appena gli interessi del procedimento penale non esigono più il rispetto del segreto, al più tardi allo spirare dell’obbligo di conservare i documenti, conformemente alla legge sulla protezione dei dati, purché tale operazione non comporti un onere di lavoro eccessivo.
 
-[^art_14-1]: L’espressione «incaricato federale della protezione dei dati» designa il servizio ufficiale ai sensi degli articoli 26 segg. della LF del 19 giu. 1992 sulla protezione dei dati (RS 235.1). DCF del 22 feb. 1995 (RU 1995 880)
+[^art_14-1]: L’espressione «incaricato federale della protezione dei dati» designa il servizio ufficiale ai sensi degli articoli 26 segg. della LF del 19 giu. 1992 sulla protezione dei dati (RS 235.1). 
 
 ## Sezione 5: Disposizioni finali
 
