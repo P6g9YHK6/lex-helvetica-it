@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [632.10](632.10%20Legge%20sulla%20tariffa%20delle%20dogane%20%28LTD%29.md) | Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD) | LTD | 1988-01-01 | 2000-06-01 ([RU 2002 3643](https://fedlex.data.admin.ch/eli/oc/2002/553)) |
 | [632.104](632.104%20Ordinanza%20sull%27entrata%20in%20vigore%20delle%20aliquote%20di%20dazio%20della%20tariffa%20generale%20convenute%E2%80%A6.md) | Ordinanza del 7 dicembre 1998 sull'entrata in vigore delle aliquote di dazio della tariffa generale convenute nell'ambito dell'Accordo OMC |  | 1999-01-01 | 2000-01-01 ([RU 1999 3551](https://fedlex.data.admin.ch/eli/oc/1999/505)) |
 | [632.111.722](632.111.722%20Ordinanza%20concernente%20il%20calcolo%20degli%20elementi%20mobili%20applicabili%20all%27importazione%20di%20prodotti%E2%80%A6.md) | Ordinanza del 18 ottobre 1995 concernente il calcolo degli elementi mobili applicabili all'importazione di prodotti agricoli trasformati |  | 1995-11-01 | 2000-01-01 ([RU 1999 3579](https://fedlex.data.admin.ch/eli/oc/1999/507)) |
 | [632.111.722.1](632.111.722.1%20Ordinanza%20concernente%20gli%20elementi%20mobili%20e%20le%20aliquote%20di%20dazio%20applicabili%20all%27importazione%E2%80%A6.md) | Ordinanza del 20 febbraio 1978 concernente gli elementi mobili e le aliquote di dazio applicabili all'importazione di prodotti agricoli trasformati |  | 1978-03-01 | 2000-01-01 ([RU 1999 3573](https://fedlex.data.admin.ch/eli/oc/1999/506)) |
