@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [742.401.6](742.401.6%20Ordinanza%20del%20DATEC%20concernente%20il%20trasporto%20di%20merci%20pericolose%20per%20ferrovia%20e%20tramite%20impianti%E2%80%A6%20%28RSD%29.md) | Ordinanza del DATEC del 3 dicembre 1996 concernente il trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune (RSD) | RSD | 1997-01-01 | 2003-02-01 ([RU 2003 392](https://fedlex.data.admin.ch/eli/oc/2003/91)) |
+| [742.401.6](742.401.6%20Ordinanza%20del%20DATEC%20concernente%20il%20trasporto%20di%20merci%20pericolose%20per%20ferrovia%20e%20tramite%20impianti%E2%80%A6%20%28RSD%29.md) | Ordinanza del DATEC del 3 dicembre 1996 concernente il trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune (RSD) | RSD | 1997-01-01 | 2004-01-01 ([RU 2004 2967](https://fedlex.data.admin.ch/eli/oc/2004/367)) |
