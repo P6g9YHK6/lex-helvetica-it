@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 92](https://img.shields.io/badge/Atti-92-A3261F)
+![Atti: 93](https://img.shields.io/badge/Atti-93-A3261F)
 
 ## Atti
 
@@ -76,6 +76,7 @@
 | [0.748.127.197.49](0.748.127.197.49%20Accordo%20con%20la%20Repubblica%20Togolese%20concernente%20i%20trasporti%20aerei%20%28con%20all.%29.md) | Accordo del 3 dicembre 1980 tra la Confederazione Svizzera e la Repubblica Togolese concernente i trasporti aerei (con all.) |  | 1983-04-12 | 1983-04-12 ([RU 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
 | [0.748.127.197.54](0.748.127.197.54%20Accordo%20con%20Trinit%C3%A0%20e%20Tobago%20concernente%20i%20trasporti%20aerei%20%281971%29.md) | Accordo del 15 dicembre 1971 tra la Confederazione Svizzera e Trinità e Tobago concernente i trasporti aerei |  | 1974-01-14 | 1974-01-14 ([RU 1974 417](https://fedlex.data.admin.ch/eli/oc/1974/417_417_417)) |
 | [0.748.127.197.58](0.748.127.197.58%20Accordo%20con%20la%20Tunisia%20concernente%20i%20trasporti%20aerei%20%281960%29.md) | Accordo del 21 maggio 1960 tra la Svizzera e la Tunisia concernente i trasporti aerei |  | 1962-11-22 | 1962-11-22 ([RU 1961 919](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
+| [0.748.127.197.63](0.748.127.197.63%20Accordo%20provvisorio%20concernente%20le%20aviolinee%20con%20la%20Turchia%20%28con%20all.%29.md) | Accordo provvisorio del 16 febbraio 1949 concernente le aviolinee tra la Svizzera e la Turchia (con all.) |  | 1949-06-16 | 1998-02-04 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.197.67](0.748.127.197.67%20Accordo%20con%20l%27Ucraina%20concernente%20il%20traffico%20aereo%20di%20linea%20%281993%29.md) | Accordo del 21 luglio 1993 tra la Confederazione Svizzera e l'Ucraina concernente il traffico aereo di linea (con allegato) |  | 1997-03-25 | 1997-03-25 ([RU 2001 2455](https://fedlex.data.admin.ch/eli/oc/2001/361)) |
 | [0.748.127.197.85](0.748.127.197.85%20Accordo%20con%20la%20Repubblica%20del%20Venezuela%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20All.%29.md) | Accordo del 9 agosto 1991 tra la Confederazione Svizzera e la Repubblica del Venezuela concernente il traffico aereo di linea (con All.) |  | 1993-03-10 | 1993-03-10 ([RU 1993 1512](https://fedlex.data.admin.ch/eli/oc/1993/1512_1512_1512)) |
 | [0.748.127.197.89](0.748.127.197.89%20Accordo%20con%20la%20Repubblica%20Socialista%20del%20Vi%C3%AAtnam%20concernente%20i%20trasporti%20aerei%20%28con%20All.%29.md) | Accordo del 6 dicembre 1979 tra la Confederazione Svizzera e la Repubblica Socialista del Viêtnam concernente i trasporti aerei (con All.) |  | 1981-11-20 | 1997-02-13 ([RU 2002 3540](https://fedlex.data.admin.ch/eli/oc/2002/529)) |
