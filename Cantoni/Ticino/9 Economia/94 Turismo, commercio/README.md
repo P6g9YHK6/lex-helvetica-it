@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Settori
 
@@ -10,6 +10,7 @@
 |---|---|---|
 | [941](941%20Turismo/) | Turismo | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="941%20Turismo/941.100%20Legge%20sul%20turismo%20%28LTur%29.md">941.100</a> Legge sul turismo<br>📄 <a href="941%20Turismo/941.120%20Decreto%20esecutivo%20sulle%20tasse%20turistiche.md">941.120</a> Decreto esecutivo sulle tasse turistiche<br>📄 <a href="941%20Turismo/941.200%20Decreto%20legislativo%20concernente%20la%20costituzione%20dell%E2%80%99Agenzia%20turistica%20ticinese%20SA.md">941.200</a> Decreto legislativo concernente la costituzione dell’Agenzia turistica ticinese SA</details> |
 | [942](942%20Esercizi%20pubblici/) | Esercizi pubblici | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="942%20Esercizi%20pubblici/942.120%20Regolamento%20che%20disciplina%20le%20notifiche%20degli%20ospiti%20alla%20Polizia%20cantonale.md">942.120</a> Regolamento che disciplina le notifiche degli ospiti alla Polizia cantonale</details> |
+| [943](943%20Campeggi%2C%20stabilimenti%20balneari/) | Campeggi, stabilimenti balneari | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="943%20Campeggi%2C%20stabilimenti%20balneari/943.100%20Legge%20sui%20campeggi.md">943.100</a> Legge sui campeggi<br>📄 <a href="943%20Campeggi%2C%20stabilimenti%20balneari/943.110%20Regolamento%20della%20legge%20sui%20campeggi.md">943.110</a> Regolamento della legge sui campeggi<br>📄 <a href="943%20Campeggi%2C%20stabilimenti%20balneari/943.210%20Decreto%20esecutivo%20concernente%20gli%20stabilimenti%20balneari.md">943.210</a> Decreto esecutivo concernente gli stabilimenti balneari</details> |
 | [945](945%20Commercio/) | Commercio | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="945%20Commercio/945.100%20Legge%20di%20applicazione%20della%20legge%20federale%20sul%20commercio%20ambulante%20e%20della%20legge%20federale%20sul%20gioco%E2%80%A6.md">945.100</a> Legge di applicazione della legge federale sul commercio ambulante e della legge federale sul gioco d’azzardo e sulle case da gioco<br>📄 <a href="945%20Commercio/945.110%20Regolamento%20della%20legge%20di%20applicazione%20della%20legge%20federale%20sul%20commercio%20ambulante%20e%20della%20legge%E2%80%A6.md">945.110</a> Regolamento della legge di applicazione della legge federale sul commercio ambulante e della legge federale sul gioco d’azzardo e sulle case da gioco</details> |
 | [946](946%20Metrologia/) | Metrologia | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="946%20Metrologia/946.100%20Legge%20cantonale%20di%20esecuzione%20della%20legge%20federale%20sulla%20metrologia.md">946.100</a> Legge cantonale di esecuzione della legge federale sulla metrologia</details> |
 | [947](947%20Prezzi/) | Prezzi | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="947%20Prezzi/947.100%20Legge%20di%20applicazione%20alla%20legislazione%20federale%20in%20materia%20di%20indicazione%20dei%20prezzi.md">947.100</a> Legge di applicazione alla legislazione federale in materia di indicazione dei prezzi</details> |
