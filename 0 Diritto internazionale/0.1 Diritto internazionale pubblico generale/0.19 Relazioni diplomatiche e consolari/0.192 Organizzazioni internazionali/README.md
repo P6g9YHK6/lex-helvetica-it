@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 58](https://img.shields.io/badge/Atti-58-A3261F)
+![Atti: 59](https://img.shields.io/badge/Atti-59-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [0.192.0](0.192.0%20Costituzioni/) | Costituzioni | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="0.192.0%20Costituzioni/0.192.03%20Consiglio%20d%27Europa/">0.192.03</a> Consiglio d&#x27;Europa (4)</details> |
-| [0.192.1](0.192.1%20Stato%20giuridico/) | Stato giuridico | <details><summary>54 atti, mostra il contenuto</summary>📂 <a href="0.192.1%20Stato%20giuridico/0.192.11%20Generale/">0.192.11</a> Generale (1)<br>📂 <a href="0.192.1%20Stato%20giuridico/0.192.12%20In%20Svizzera/">0.192.12</a> In Svizzera (53)</details> |
+| [0.192.1](0.192.1%20Stato%20giuridico/) | Stato giuridico | <details><summary>55 atti, mostra il contenuto</summary>📂 <a href="0.192.1%20Stato%20giuridico/0.192.11%20Generale/">0.192.11</a> Generale (1)<br>📂 <a href="0.192.1%20Stato%20giuridico/0.192.12%20In%20Svizzera/">0.192.12</a> In Svizzera (54)</details> |
