@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 49](https://img.shields.io/badge/Atti-49-A3261F)
+![Atti: 50](https://img.shields.io/badge/Atti-50-A3261F)
 
 ## Atti
 
@@ -30,6 +30,7 @@
 | [0.632.290.11](0.632.290.11%20Accordo%20di%20compensazione%20con%20la%20Comunit%C3%A0%20Economica%20Europea%20giusta%20il%20comma%206%20dell%27articolo%20XXIV%E2%80%A6%20%281961%29.md) | Accordo di compensazione del 2 giugno 1961 tra la Confederazione Svizzera e la Comunità Economica Europea giusta il comma 6 dell'articolo XXIV del GATT |  | 1961-06-02 | 1962-06-26 ([RU 1962 1769](https://fedlex.data.admin.ch/eli/oc/1962/1685_1743_1769)) |
 | [0.632.290.12](0.632.290.12%20Accordo%20tariffale%20con%20la%20Comunit%C3%A0%20Economica%20Europea%20%281962%29.md) | Accordo tariffale del 26 giugno 1962 con la Comunità Economica Europea |  | 1963-01-01 | 1963-01-01 ([RU 1962 1719](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
 | [0.632.290.13](0.632.290.13%20Accordo%20con%20la%20Comunit%C3%A0%20economica%20europea%20nonch%C3%A8%20i%20suoi%20Stati%20membri%20concernente%20i%20prodotti%E2%80%A6%20%281967%29.md) | Accordo del 30 giugno 1967 fra la Confederazione Svizzera e la Comunità economica europea nonchè i suoi Stati membri concernente i prodotti orologieri |  | 1968-01-01 | 1968-01-01 ([RU 1967 1759](https://fedlex.data.admin.ch/eli/oc/1967/1717_1765_1759)) |
+| [0.632.290.15](0.632.290.15%20Scambi%20di%20lettere%20con%20la%20Comunit%C3%A0%20Economica%20Europea%20concernente%E2%80%A6%20%28Negoziati%20agricoli%201980%29.md) | Scambi di lettere del 5 febbraio 1981 tra la Svizzera e la Comunità Economica Europea concernente l'interscambio di taluni prodotti agricoli e prodotti agricoli trasformati (Negoziati agricoli 1980) |  | 1981-05-01 | 1981-05-01 ([RU 1981 366](https://fedlex.data.admin.ch/eli/oc/1981/366_366_366)) |
 | [0.632.290.16](0.632.290.16%20Scambio%20di%20lettere%20con%20le%20Comunit%C3%A0%20Europee%20concernente%20l%27applicazione%20di%20un%20diritto%20di%20monopolio%E2%80%A6%20%281979%29.md) | Scambio di lettere del 6/14 settembre 1979 tra la Svizzera e le Comunità Europee concernente l'applicazione di un diritto di monopolio all'importazione in Svizzera dei prodotti di denominazione d'origine «cognac» e «armagnac» |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.291.361](0.632.291.361%20Accordo%20con%20la%20Repubblica%20federale%20di%20Germania%20inteso%20a%20disciplinare%20alcune%20questioni%20doganali%E2%80%A6%20%281958%29.md) | Accordo del 21 novembre 1958 tra la Confederazione Svizzera e la Repubblica federale di Germania inteso a disciplinare alcune questioni doganali generali |  | 1960-05-01 | 1960-05-01 ([RU 1960 421](https://fedlex.data.admin.ch/eli/oc/1960/406_434_421)) |
 | [0.632.291.721](0.632.291.721%20Convenzione%20tariffale%20con%20il%20Benelux%20%281959%29.md) | Convenzione tariffale del 21 aprile 1959 con il Benelux |  | 1960-01-01 | 1960-01-01 ([RU 1959 1967](https://fedlex.data.admin.ch/eli/oc/1959/1891_1954_1967)) |
