@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Settori
 
@@ -15,6 +15,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.142.111.631.7](0.142.111.631.7%20Dichiarazione%20con%20l%27Austria-Ungheria%20sulla%20riaccettazione%20di%20gi%C3%A0%20prima%20attinenti%20%281887%29.md) | Dichiarazione del 21/28 ottobre 1887 tra la Svizzera e l'Austria-Ungheria sulla riaccettazione di già prima attinenti |  | 1887-10-28 | 1887-10-28 ([RU 10 303](https://fedlex.data.admin.ch/eli/oc/10/303_266_303)) |
+| [0.142.111.721](0.142.111.721%20Trattato%20di%20domicilio%20con%20il%20Belgio%20%281887%29.md) | Trattato di domicilio del 4 giugno 1887 tra la Svizzera e il Belgio |  | 1888-06-07 | 1888-06-07 ([RU 10 594](https://fedlex.data.admin.ch/eli/oc/10/594_540_594)) |
 | [0.142.113.321](0.142.113.321%20Trattato%20di%20domicilio%20con%20la%20Spagna%20%281879%29.md) | Trattato di domicilio del 14 novembre 1879 tra la Svizzera e la Spagna |  | 1880-05-25 | 1880-05-25 ([RU 5 97](https://fedlex.data.admin.ch/eli/oc/5/97_86_97)) |
 | [0.142.113.491](0.142.113.491%20Trattato%20di%20domicilio%20con%20la%20Francia%20%281882%29.md) | Trattato di domicilio del 23 febbraio 1882 tra la Svizzera e la Francia |  | 1882-05-16 | 1882-05-16 ([RU 6 395](https://fedlex.data.admin.ch/eli/oc/6/395_362_395)) |
 | [0.142.115.141](0.142.115.141%20Trattato%20di%20domicilio%20con%20il%20Principato%20di%20Liechtenstein%20%281874%29.md) | Trattato di domicilio del 6 luglio 1874 tra la Svizzera e il Principato di Liechtenstein |  | 1875-01-29 | 1875-01-29 ([RU 1 453](https://fedlex.data.admin.ch/eli/oc/1/452_414_453)) |
