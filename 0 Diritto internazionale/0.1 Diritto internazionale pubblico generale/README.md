@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 119](https://img.shields.io/badge/Atti-119-A3261F)
+![Atti: 120](https://img.shields.io/badge/Atti-120-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [0.13](0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/) | Confederazione, Cantoni e Stati finitimi | <details><summary>19 atti, mostra il contenuto</summary>📂 <a href="0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/0.132%20Territorio/">0.132</a> Territorio (19)</details> |
+| [0.13](0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/) | Confederazione, Cantoni e Stati finitimi | <details><summary>20 atti, mostra il contenuto</summary>📂 <a href="0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/0.132%20Territorio/">0.132</a> Territorio (20)</details> |
 | [0.14](0.14%20Cittadinanza/) | Cittadinanza. Domicilio e dimora | <details><summary>59 atti, mostra il contenuto</summary>📂 <a href="0.14%20Cittadinanza/0.141%20Cittadinanza/">0.141</a> Cittadinanza (1)<br>📂 <a href="0.14%20Cittadinanza/0.142%20Migrazione/">0.142</a> Migrazione (58)</details> |
 | [0.17](0.17%20Legalizzazioni/) | Legalizzazioni. Responsabilità dello Stato. Appalti pubblici | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.17%20Legalizzazioni/0.172.031.63%20Trattato%20con%20l%27Austria%20Ungheria%20concernente%20la%20legalizzazione%20di%20atti%20pubblici%20%28con%20Annesso%29.md">0.172.031.63</a> Trattato del 21 agosto 1916 fra la Svizzera e l&#x27;Austria Ungheria concernente la legalizzazione di atti pubblici (con Annesso)</details> |
 | [0.19](0.19%20Relazioni%20diplomatiche%20e%20consolari/) | Relazioni diplomatiche e consolari. Missioni speciali. Organizzazioni internazionali. Componimento dei conflitti. Riconduzione di accordi | <details><summary>40 atti, mostra il contenuto</summary>📂 <a href="0.19%20Relazioni%20diplomatiche%20e%20consolari/0.191%20Relazioni%20diplomatiche%20e%20consolari/">0.191</a> Relazioni diplomatiche e consolari. Missioni speciali (1)<br>📂 <a href="0.19%20Relazioni%20diplomatiche%20e%20consolari/0.192%20Organizzazioni%20internazionali/">0.192</a> Organizzazioni internazionali (15)<br>📂 <a href="0.19%20Relazioni%20diplomatiche%20e%20consolari/0.193%20Componimento%20dei%20conflitti%20internazionali/">0.193</a> Componimento dei conflitti internazionali (21)<br>📂 <a href="0.19%20Relazioni%20diplomatiche%20e%20consolari/0.196%20Riconduzione%20di%20accordi%20per%20successione%20di%20Stati/">0.196</a> Riconduzione di accordi per successione di Stati (3)</details> |
