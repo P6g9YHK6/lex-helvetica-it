@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [425.050](425.050%20Ordinanza%20sul%20liceo%20%28OLic%29.md) | Ordinanza sul liceo | OLic | 2005-03-01 | 2005-03-01 |
 | [425.120](425.120%20Ordinanza%20sulle%20tasse%20e%20i%20contributi%20dovuti%20dagli%20allievi%20della%20Scuola%20cantonale%20grigione.md) | Ordinanza sulle tasse e i contributi dovuti dagli allievi della Scuola cantonale grigione |  | 2004-08-01 | 2004-08-01 |
 | [425.130](425.130%20Ordinanza%20concernente%20la%20scuola%20media%20di%20commercio%20%28OSMC%29.md) | Ordinanza concernente la scuola media di commercio | OSMC | 2004-08-15 | 2004-08-15 |
 | [425.135](425.135%20Gestione%20di%20una%20Scuola%20media%20di%20diploma%20presso%20la%20Scuola%20cantonale%20grigione.md) | Gestione di una Scuola media di diploma presso la Scuola cantonale grigione |  | 1997-08-01 | 1997-08-01 |
