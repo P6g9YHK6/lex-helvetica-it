@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Settori
 
@@ -36,3 +36,4 @@
 | [0.142.116.363](0.142.116.363%20Dichiarazione%20con%20il%20Regno%20dei%20Paesi%20Bassi%20concernente%20l%27avviso%20reciproco%20dell%27ammissione%E2%80%A6%20%281909%29.md) | Dichiarazione del 25 marzo/17 aprile 1909 fra la Confederazione Svizzera e il Regno dei Paesi Bassi concernente l'avviso reciproco dell'ammissione degli alienati d'uno dei due Stati negli asili dell'altro Stato e della loro uscita da questi istituti |  | 1909-04-17 | 1909-04-17 ([RU 25 414](https://fedlex.data.admin.ch/eli/oc/25/414_475_414)) |
 | [0.142.116.369](0.142.116.369%20Convenzione%20con%20i%20Paesi%20Bassi%20concernente%20la%20riammissione%20reciproca%20dei%20cittadini%20dei%20due%20Stati%20%281910%29.md) | Convenzione del 7 maggio 1910 fra la Svizzera e i Paesi Bassi concernente la riammissione reciproca dei cittadini dei due Stati |  | 1912-01-03 | 1912-01-03 ([RU 28 35](https://fedlex.data.admin.ch/eli/oc/28/35_38_35)) |
 | [0.142.117.631](0.142.117.631%20Trattato%20d%27amicizia%20con%20la%20Turchia%20%281925%29.md) | Trattato d'amicizia del 19 settembre 1925 tra la Svizzera e la Turchia |  | 1927-04-23 | 1927-04-23 ([RU 43 102](https://fedlex.data.admin.ch/eli/oc/43/98_106_102)) |
+| [0.142.117.632](0.142.117.632%20Convenzione%20di%20domicilio%20con%20la%20Turchia%20%28con%20protocollo%20di%20firma%29.md) | Convenzione di domicilio del 13 dicembre 1930 tra la Svizzera e la Turchia (con protocollo di firma) |  | 1932-04-16 | 1932-04-16 ([RU 48 236](https://fedlex.data.admin.ch/eli/oc/48/216_216_236)) |
