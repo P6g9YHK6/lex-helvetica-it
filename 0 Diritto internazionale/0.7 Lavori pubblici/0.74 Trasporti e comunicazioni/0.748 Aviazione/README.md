@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 135](https://img.shields.io/badge/Atti-135-A3261F)
+![Atti: 136](https://img.shields.io/badge/Atti-136-A3261F)
 
 ## Atti
 
@@ -56,6 +56,7 @@
 | [0.748.127.193.72](0.748.127.193.72%20Accordo%20provvisorio%20concernente%20le%20aviolinee%20con%20la%20Grecia%20%281948%29.md) | Accordo provvisorio del 26 maggio 1948 concernente le aviolinee tra la Svizzera e la Grecia |  | 1948-05-26 | 1948-05-26 ([RU 1949 525](https://fedlex.data.admin.ch/eli/oc/1949/521_523_525)) |
 | [0.748.127.193.76](0.748.127.193.76%20Accordo%20con%20la%20Repubblica%20di%20Guatemala%20concernente%20i%20trasporti%20aerei%20regolari%20internazionali%20%281974%29.md) | Accordo del 27 febbraio 1974 tra la Confederazione Svizzera e la Repubblica di Guatemala concernente i trasporti aerei regolari internazionali |  | 1975-04-08 | 1975-04-08 ([RU 1975 565](https://fedlex.data.admin.ch/eli/oc/1975/565_565_565)) |
 | [0.748.127.193.81](0.748.127.193.81%20Accordo%20con%20la%20Repubblica%20di%20Guinea%20concernente%20i%20trasporti%20aerei%20%281963%29.md) | Accordo del 1<sup>o</sup> febbraio 1963 tra la Confederazione Svizzera e la Repubblica di Guinea concernente i trasporti aerei |  | 1964-01-18 | 1964-01-18 ([RU 1963 1176](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
+| [0.748.127.193.85](0.748.127.193.85%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Guinea%20equatoriale%20concernente%20il%20traffico%20aereo%E2%80%A6%20%28con%20all.%29.md) | Accordo del 30 novembre 2004 tra il Consiglio federale svizzero e il Governo della Repubblica di Guinea equatoriale concernente il traffico aereo di linea (con all.) |  | 2004-11-30 | 2004-11-30 ([RU 2008 285](https://fedlex.data.admin.ch/eli/oc/2008/71)) |
 | [0.748.127.194.16](0.748.127.194.16%20Accordo%20con%20il%20Governi%20di%20Hong%20Kong%20relativo%20ai%20servizi%20aerei%20%28con%20All.%29.md) | Accordo del 26 gennaio 1988 tra il Consiglio federale svizzero e il Governi di Hong Kong relativo ai servizi aerei (con  All.) |  | 1993-02-01 | 2004-07-21 ([RU 2005 179](https://fedlex.data.admin.ch/eli/oc/2005/33)) |
 | [0.748.127.194.18](0.748.127.194.18%20Accordo%20con%20la%20Repubblica%20popolare%20d%27Ungheria%20concernente%20i%20trasporti%20aerei%20regolari%20%281967%29.md) | Accordo del 19 luglio 1967 tra la Confederazione Svizzera e la Repubblica popolare d'Ungheria concernente i trasporti aerei regolari |  | 1968-07-22 | 2004-09-30 ([RU 1968 1053](https://fedlex.data.admin.ch/eli/oc/1968/1097_1137_1053)) |
 | [0.748.127.194.23](0.748.127.194.23%20Accordo%20con%20il%20Governo%20della%20Repubblica%20dell%27India%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 2 maggio 2001 tra il Consiglio federale svizzero e il Governo della Repubblica dell'India concernente il traffico aereo di linea (con all.) |  | 2002-01-11 | 2002-01-11 ([RU 2005 59](https://fedlex.data.admin.ch/eli/oc/2005/13)) |
