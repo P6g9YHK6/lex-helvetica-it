@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [784.10](784.10%20Legge%20sulle%20telecomunicazioni%20%28LTC%29.md) | Legge del 30 aprile 1997 sulle telecomunicazioni (LTC) | LTC | 1997-10-20 | 2002-01-01 ([RU 2001 3096](https://fedlex.data.admin.ch/eli/oc/2001/467)) |
+| [784.10](784.10%20Legge%20sulle%20telecomunicazioni%20%28LTC%29.md) | Legge del 30 aprile 1997 sulle telecomunicazioni (LTC) | LTC | 1997-10-20 | 2004-01-01 ([RU 2003 4487](https://fedlex.data.admin.ch/eli/oc/2003/667)) |
 | [784.101.1](784.101.1%20Ordinanza%20sui%20servizi%20di%20telecomunicazione%20%28OST%29%20%281997%29.md) | Ordinanza del 6 ottobre 1997 sui servizi di telecomunicazione (OST) | OST | 1998-01-01 | 2002-01-01 ([RU 2001 3111](https://fedlex.data.admin.ch/eli/oc/2001/468)) |
 | [784.101.1](784.101.1%20Ordinanza%20sui%20servizi%20di%20telecomunicazione%20%28OST%29.md) | Ordinanza del 31 ottobre 2001 sui servizi di telecomunicazione (OST) | OST | 2001-11-15 | 2003-12-01 ([RU 2003 544](https://fedlex.data.admin.ch/eli/oc/2003/117)) |
 | [784.101.112](784.101.112%20Ordinanza%20della%20Commissione%20federale%20delle%20comunicazioni%20concernente%20la%20legge%20sulle%E2%80%A6.md) | Ordinanza della Commissione federale delle comunicazioni del 17 novembre 1997 concernente la legge sulle telecomunicazioni |  | 1998-01-01 | 2003-10-01 ([RU 2003 3244](https://fedlex.data.admin.ch/eli/oc/2003/443)) |
