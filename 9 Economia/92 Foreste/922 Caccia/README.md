@@ -2,10 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [922.27](922.27%20Ordinanza%20sulla%20regolazione%20degli%20effettivi%20degli%20stambecchi%20%28ORES%29.md) | Ordinanza del 30 aprile 1990 sulla regolazione degli effettivi degli stambecchi (ORES) | ORES | 1991-01-01 | 1996-08-01 ([RU 1996 2243](https://fedlex.data.admin.ch/eli/oc/1996/2243_2243_2243)) |
+| [922.31](922.31%20Ordinanza%20sulle%20bandite%20federali%20%28OBAF%29.md) | Ordinanza del 30 settembre 1991 sulle bandite federali (OBAF) | OBAF | 1992-01-01 | 2000-03-01 ([RU 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
+| [922.32](922.32%20Ordinanza%20sulle%20riserve%20d%27importanza%20internazionale%20e%20nazionale%20d%27uccelli%20acquatici%20e%20migratori%20%28ORUAM%29.md) | Ordinanza del 21 gennaio 1991 sulle riserve d'importanza internazionale e nazionale d'uccelli acquatici e migratori (ORUAM) | ORUAM | 1991-02-01 | 2000-03-01 ([RU 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
