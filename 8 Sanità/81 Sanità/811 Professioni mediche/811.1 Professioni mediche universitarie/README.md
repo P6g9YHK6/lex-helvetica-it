@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [811.112.22](811.112.22%20Ordinanza%20concernente%20la%20sperimentazione%20di%20un%20modulo%20speciale%20di%20insegnamento%20e%20di%20esame%20presso%E2%80%A6.md) | Ordinanza del 25 agosto 1995 concernente la sperimentazione di un modulo speciale di insegnamento e di esame presso la Facoltà di medicina dell'Università di Ginevra |  | 1995-10-01 | 2002-10-01 ([RU 2002 3652](https://fedlex.data.admin.ch/eli/oc/2002/558)) |
 | [811.112.241](811.112.241%20Ordinanza%20concernente%20la%20sperimentazione%20di%20un%20modulo%20speciale%20di%20insegnamento%20e%20di%20esame%20presso%E2%80%A6.md) | Ordinanza del 1° novembre 1999 concernente la sperimentazione di un modulo speciale di insegnamento e di esame presso la Facoltà di medicina dell'Università di Berna |  | 1999-11-01 | 2002-10-01 ([RU 2002 3652](https://fedlex.data.admin.ch/eli/oc/2002/558)) |
 | [811.112.242](811.112.242%20Ordinanza%20concernente%20la%20sperimentazione%20di%20un%20modulo%20speciale%20di%20insegnamento%20e%20di%20esame%20presso%E2%80%A6.md) | Ordinanza del 24 ottobre 1996 concernente la sperimentazione di un modulo speciale di insegnamento e di esame presso la Facoltà di medicina dell'università di Losanna |  | 1996-11-01 | 2002-10-01 ([RU 2002 3652](https://fedlex.data.admin.ch/eli/oc/2002/558)) |
+| [811.112.243](811.112.243%20Ordinanza%20del%20DFI%20concernente%20la%20sperimentazione%20di%20un%20modulo%20speciale%20d%27insegnamento%20e%20d%27esame%E2%80%A6.md) | Ordinanza del DFI del 3 settembre 2003 concernente la sperimentazione di un modulo speciale d'insegnamento e d'esame presso la Facoltà di medicina dell'Università di Zurigo |  | 2003-10-01 | 2003-10-01 ([RU 2003 3388](https://fedlex.data.admin.ch/eli/oc/2003/475)) |
 | [811.112.31](811.112.31%20Ordinanza%20del%20DFI%20concernente%20la%20sperimentazione%20di%20un%20modulo%20speciale%20di%20insegnamento%20e%20di%20esame%E2%80%A6.md) | Ordinanza del DFI del 20 settembre 2002 concernente la sperimentazione di un modulo speciale di insegnamento e di esame presso l'Istituto di medicina dentaria della facoltà di medicina dell'Università di Ginevra |  | 2002-10-01 | 2002-10-01 ([RU 2002 3652](https://fedlex.data.admin.ch/eli/oc/2002/558)) |
 | [811.112.41](811.112.41%20Ordinanza%20concernente%20la%20sperimentazione%20di%20un%20modulo%20speciale%20di%20insegnamento%20e%20di%20esame%20presso%E2%80%A6.md) | Ordinanza del 1° novembre 1999 concernente la sperimentazione di un modulo speciale di insegnamento e di esame presso la Facoltà di veterinaria dell'Università di Berna |  | 1999-11-01 | 2002-10-01 ([RU 2002 3652](https://fedlex.data.admin.ch/eli/oc/2002/558)) |
 | [811.112.42](811.112.42%20Ordinanza%20concernente%20la%20sperimentazione%20di%20un%20modulo%20speciale%20di%20insegnamento%20e%20di%20esame%20alla%E2%80%A6.md) | Ordinanza del 4 ottobre 2001 concernente la sperimentazione di un modulo speciale di insegnamento e di esame alla facoltà di medicina dell'Università di Basilea |  | 2001-10-04 | 2001-10-04 ([RU 2001 2558](https://fedlex.data.admin.ch/eli/oc/2001/382)) |
