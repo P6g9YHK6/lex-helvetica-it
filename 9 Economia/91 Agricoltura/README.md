@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [916](916%20Produzione%20agricola/) | Produzione agricola | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="916%20Produzione%20agricola/916.1%20Produzione%20vegetale/">916.1</a> Produzione vegetale (1)</details> |
+| [919](919%20Esecuzione%20della%20legge%20sull%27agricoltura/) | Esecuzione della legge sull'agricoltura | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="919%20Esecuzione%20della%20legge%20sull%27agricoltura/919.118%20Ordinanza%20concernente%20l%27analisi%20della%20sostenibilit%C3%A0%20in%20agricoltura.md">919.118</a> Ordinanza del 7 dicembre 1998 concernente l&#x27;analisi della sostenibilità in agricoltura</details> |
