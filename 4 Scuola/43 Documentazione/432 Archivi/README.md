@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [432.2](432.2%20Biblioteche/) | Biblioteche | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="432.2%20Biblioteche/432.211%20Ordinanza%20sulla%20Biblioteca%20nazionale%20svizzera%20%28Ordinanza%20sulla%20Biblioteca%20nazionale%2C%20OBNS%29.md">432.211</a> Ordinanza del 14 gennaio 1998 sulla Biblioteca nazionale svizzera (Ordinanza sulla Biblioteca nazionale, OBNS)<br>📄 <a href="432.2%20Biblioteche/432.28%20Legge%20federale%20sull%27erogazione%20di%20aiuti%20finanziari%20alla%20Fondazione%20Bibliomedia.md">432.28</a> Legge federale del 19 dicembre 2003 sull&#x27;erogazione di aiuti finanziari alla Fondazione Bibliomedia</details> |
+| [432.2](432.2%20Biblioteche/) | Biblioteche | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="432.2%20Biblioteche/432.211%20Ordinanza%20sulla%20Biblioteca%20nazionale%20svizzera%20%28Ordinanza%20sulla%20Biblioteca%20nazionale%2C%20OBNS%29.md">432.211</a> Ordinanza del 14 gennaio 1998 sulla Biblioteca nazionale svizzera (Ordinanza sulla Biblioteca nazionale, OBNS)<br>📄 <a href="432.2%20Biblioteche/432.219.1%20Ordinanza%20del%20DFI%20concernente%20gli%20emolumenti%20della%20Biblioteca%20nazionale%20svizzera%20%281997%29.md">432.219.1</a> Ordinanza del DFI del 21 marzo 1997 concernente gli emolumenti della Biblioteca nazionale svizzera<br>📄 <a href="432.2%20Biblioteche/432.28%20Legge%20federale%20sull%27erogazione%20di%20aiuti%20finanziari%20alla%20Fondazione%20Bibliomedia.md">432.28</a> Legge federale del 19 dicembre 2003 sull&#x27;erogazione di aiuti finanziari alla Fondazione Bibliomedia</details> |
 | [432.3](432.3%20Museo%20nazionale%20svizzero/) | Museo nazionale svizzero | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="432.3%20Museo%20nazionale%20svizzero/432.39%20Ordinanza%20sugli%20emolumenti%20del%20Museo%20nazionale%20svizzero%20%28Ordinanza%20sugli%20emolumenti%20del%20MNS%E2%80%A6.md">432.39</a> Ordinanza dell&#x27; 11 aprile 2001 sugli emolumenti del Museo nazionale svizzero (Ordinanza sugli emolumenti del MNS, Ose-MNS)</details> |
 
 ## Atti
