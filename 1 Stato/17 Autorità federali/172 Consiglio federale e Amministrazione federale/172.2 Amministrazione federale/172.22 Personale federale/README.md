@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Settori
 
@@ -24,3 +24,5 @@
 | [172.221.104.2](172.221.104.2%20Ordinanza%20sui%20rapporti%20d%27impiego%20dei%20collaboratori%20personali%20dei%20capi%20di%20dipartimento.md) | Ordinanza del 25 febbraio 1980 sui rapporti d'impiego dei collaboratori personali dei capi di dipartimento |  | 1981-03-15 | 1999-02-01 ([RU 1999 1408](https://fedlex.data.admin.ch/eli/oc/1999/207)) |
 | [172.221.104.4](172.221.104.4%20Ordinanza%20sull%27impiego%20di%20personale%20in%20azioni%20di%20preservazione%20della%20pace%20e%20di%20buoni%20uffici.md) | Ordinanza del 24 aprile 1996 sull'impiego di personale in azioni di preservazione della pace e di buoni uffici |  | 1996-05-01 | 1999-09-01 ([RU 1999 2449](https://fedlex.data.admin.ch/eli/oc/1999/374)) |
 | [172.221.105](172.221.105%20Ordinanza%20sullo%20stipendio%20dei%20funzionari%20fuori%20classe.md) | Ordinanza del 18 dicembre 1996 sullo stipendio dei funzionari fuori classe |  | 1997-01-01 | 2000-01-01 ([RU 2000 267](https://fedlex.data.admin.ch/eli/oc/2000/50)) |
+| [172.221.106.1](172.221.106.1%20Regolamento%20dei%20funzionari%20del%20settore%20dei%20PF%20%28RF%20del%20settore%20dei%20PF%29.md) | Regolamento dei funzionari del settore dei PF del 13 dicembre 1999 (RF del settore dei PF) |  | 2000-01-01 | 2000-01-01 ([RU 2000 419](https://fedlex.data.admin.ch/eli/oc/2000/93)) |
+| [172.221.111.1](172.221.111.1%20Ordinanza%20sulla%20classificazione%20delle%20funzioni.md) | Ordinanza del 15 dicembre 1988 sulla classificazione delle funzioni |  | 1989-01-01 | 2000-01-01 ([RU 2000 419](https://fedlex.data.admin.ch/eli/oc/2000/93)) |
