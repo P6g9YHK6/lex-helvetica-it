@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [732.014](732.014%20Ordinanza%20sul%20Fondo%20di%20smaltimento%20delle%20scorie%20radioattive%20prodotte%20dalle%20centrali%20nucleari%E2%80%A6.md) | Ordinanza del 6 marzo 2000 sul Fondo di smaltimento delle scorie radioattive prodotte dalle centrali nucleari (Ordinanza sul Fondo di smaltimento, OFSma) | OFSma | 2000-04-01 | 2000-04-01 ([RU 2000 1027](https://fedlex.data.admin.ch/eli/oc/2000/159)) |
 | [732.91](732.91%20Ordinanza%20sulle%20convenzioni%20aggiuntive%20all%27Accordo%20di%20garanzia%20conchiuso%20conformemente%20al%20Trattato%E2%80%A6.md) | Ordinanza del 23 agosto 1978 sulle convenzioni aggiuntive all'Accordo di garanzia conchiuso conformemente al Trattato di non proliferazione |  | 1978-10-01 | 1978-10-01 ([RU 1978 1698](https://fedlex.data.admin.ch/eli/oc/1978/1698_1698_1698)) |
