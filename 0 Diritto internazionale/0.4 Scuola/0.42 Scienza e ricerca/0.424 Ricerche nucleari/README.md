@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.424.091.1](0.424.091.1%20Protocollo%20finanziario%20Allegato%20alla%20Convenzione%20per%20l%27istituzione%20di%20un%27Organizzazione%20europea%E2%80%A6%20%281953%29.md) | Protocollo finanziario del 1<sup>o</sup> luglio 1953 Allegato alla Convenzione per l'istituzione di un'Organizzazione europea per le Ricerche nucleari |  | 1954-09-29 | 1971-01-17 ([RU 1955 719](https://fedlex.data.admin.ch/eli/oc/1955/693_711_719)) |
+| [0.424.10](0.424.10%20Convenzione%20sulla%20costruzione%20e%20sulla%20gestione%20di%20un%20laboratorio%20europeo%20di%20radiazione%E2%80%A6%20%28con%20All.%29.md) | Convenzione del 16 dicembre 1988 sulla costruzione e sulla gestione di un laboratorio europeo di radiazione di sincrotrone (con All.) |  | 2004-07-09 | 2004-07-09 ([RU 2006 465](https://fedlex.data.admin.ch/eli/oc/2006/70)) |
 | [0.424.14](0.424.14%20Scambio%20di%20lettere%20con%20la%20Comunit%C3%A0%20europea%20dell%27energia%20atomica%20per%20l%27associazione%20elvetica%E2%80%A6%20%281986%29.md) | Scambio di lettere del 6 novembre 1986 tra la Svizzera e la Comunità europea dell'energia atomica per l'associazione elvetica all'accordo di cooperazione tra EURATOM e gli Stati Uniti d'America |  | 1986-11-06 | 1986-11-06 ([RU 1987 885](https://fedlex.data.admin.ch/eli/oc/1987/885_885_885)) |
 | [0.424.17](0.424.17%20Accordo%20di%20cooperazione%20fra%20la%20Comunit%C3%A0%20europea%20dell%27energia%20atomica%20e%20la%20Confederazione%E2%80%A6%20%281994%29.md) | Accordo di cooperazione del 31 maggio 1994 fra la Comunità europea dell'energia atomica e la Confederazione Svizzera in materia di radioprotezione (con Allegati) |  | 1994-07-29 | 1994-07-29 ([RU 1995 4836](https://fedlex.data.admin.ch/eli/oc/1995/4827_4827_4836)) |
