@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [510.211.2](510.211.2%20Ordinanza%20concernente%20l%27informatica%20nel%20Dipartimento%20federale%20della%20difesa%E2%80%A6%20%28Ordinanza%20INF%20DDPS%29.md) | Ordinanza del 15 settembre 1997 concernente l'informatica nel Dipartimento federale della difesa, della protezione della popolazione e dello sport (Ordinanza INF DDPS) |  | 1997-10-15 | 1997-10-15 ([RU 1997 2260](https://fedlex.data.admin.ch/eli/oc/1997/2260_2260_2260)) |
 | [510.232](510.232%20Ordinanza%20concernente%20l%27indennit%C3%A0%20degli%20alti%20ufficiali%20superiori%20che%20esercitano%20la%20funzione%20a%20titolo%E2%80%A6.md) | Ordinanza del 12 dicembre 1990 concernente l'indennità degli alti ufficiali superiori che esercitano la funzione a titolo accessorio |  | 1990-07-01 | 2000-07-01 ([RU 2000 1657](https://fedlex.data.admin.ch/eli/oc/2000/251)) |
+| [510.24](510.24%20Ordinanza%20sulle%20prestazioni%20in%20caso%20di%20pensionamento%20anticipato%20di%20dipendenti%20in%20speciali%E2%80%A6%20%28OPPAn%29.md) | Ordinanza del 2 dicembre 1991 sulle prestazioni in caso di pensionamento anticipato di dipendenti in speciali rapporti di servizio (OPPAn) | OPPAn | 1991-12-01 | 2001-01-01 ([RU 2000 2429](https://fedlex.data.admin.ch/eli/oc/2000/388)) |
