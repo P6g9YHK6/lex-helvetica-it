@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -15,7 +15,6 @@
 | [946.203](946.203%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20delle%20persone%20e%20delle%20organizzazioni%20legate%E2%80%A6.md) | Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban |  | 2000-10-03 | 2003-03-27 ([RU 2003 731](https://fedlex.data.admin.ch/eli/oc/2003/142)) |
 | [946.206](946.206%20Ordinanza%20che%20istituisce%20misure%20economiche%20nei%20confronti%20della%20Repubblica%20dell%27Iraq.md) | Ordinanza del 7 agosto 1990 che istituisce misure economiche nei confronti della Repubblica dell'Iraq |  | 1990-08-07 | 2003-07-03 ([RU 2003 2207](https://fedlex.data.admin.ch/eli/oc/2003/327)) |
 | [946.207](946.207%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20federale%20di%20Jugoslavia.md) | Ordinanza che istituisce provvedimenti nei confronti della Repubblica federale di Jugoslavia |  | 1999-07-16 | 2003-01-01 ([RU 2002 3961](https://fedlex.data.admin.ch/eli/oc/2002/629)) |
-| [946.208](946.208%20Ordinanza%20su%20provvedimenti%20nei%20confronti%20della%20Libia.md) | Ordinanza del 12 gennaio 1994 su provvedimenti nei confronti della Libia |  | 1994-01-13 | 1999-04-08 ([RU 1999 1544](https://fedlex.data.admin.ch/eli/oc/1999/233)) |
 | [946.208.1](946.208.1%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Liberia.md) | Ordinanza del 27 giugno 2001 che istituisce provvedimenti nei confronti della Liberia |  | 2001-06-28 | 2003-07-09 ([RU 2003 2185](https://fedlex.data.admin.ch/eli/oc/2003/323)) |
 | [946.208.2](946.208.2%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20del%20Myanmar.md) | Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti del Myanmar |  | 2000-10-03 | 2003-01-01 ([RU 2002 3966](https://fedlex.data.admin.ch/eli/oc/2002/632)) |
 | [946.209](946.209%20Ordinanza%20che%20istituisce%20misure%20nei%20confronti%20della%20Sierra%20Leone.md) | Ordinanza dell'8 dicembre 1997 che istituisce misure nei confronti  della Sierra Leone |  | 1997-12-16 | 2003-01-01 ([RU 2002 3968](https://fedlex.data.admin.ch/eli/oc/2002/633)) |
