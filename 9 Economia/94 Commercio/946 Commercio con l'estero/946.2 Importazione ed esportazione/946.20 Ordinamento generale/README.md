@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [946.202.1](946.202.1%20Ordinanza%20sull%27esportazione%2C%20l%27importazione%20e%20il%20transito%20dei%20beni%20utilizzabili%20a%20fini%20civili%E2%80%A6.md) | Ordinanza del 25 giugno 1997 sull'esportazione, l'importazione e il transito dei beni utilizzabili a fini civili e militari e dei beni militari speciali (Ordinanza sul controllo dei beni a duplice impiego, OBDI) | OBDI | 1997-10-01 | 2000-01-01 ([RU 1999 3148](https://fedlex.data.admin.ch/eli/oc/1999/483)) |
 | [946.208](946.208%20Ordinanza%20su%20provvedimenti%20nei%20confronti%20della%20Libia.md) | Ordinanza del 12 gennaio 1994 su provvedimenti nei confronti della Libia |  | 1994-01-13 | 1999-04-08 ([RU 1999 1544](https://fedlex.data.admin.ch/eli/oc/1999/233)) |
