@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [0.232.142.2](0.232.142.2%20Convenzione%20sulla%20concessione%20di%20brevetti%20europei%20%28Convenzione%20sul%20brevetto%20europeo%29.md) | Convenzione del 5 ottobre 1973 sulla concessione di brevetti europei (Convenzione sul brevetto europeo) |  | 1977-10-07 | 2003-01-24 ([RU 2003 2229](https://fedlex.data.admin.ch/eli/oc/2003/331)) |
 | [0.232.142.21](0.232.142.21%20Regolamento%20di%20esecuzione%20della%20convenzione%20sulla%20concessione%20di%20brevetti%20europei%20%281973%29.md) | Regolamento di esecuzione del 5 ottobre 1973 della convenzione sulla concessione di brevetti europei |  | 1977-10-07 | 2002-01-02 ([RU 2007 3847](https://fedlex.data.admin.ch/eli/oc/2007/501)) |
 | [0.232.142.22](0.232.142.22%20Protocollo%20relativo%20alla%20competenza%20giurisdizionale%20e%20al%20riconoscimento%E2%80%A6%20%28Protocollo%20sul%20riconoscimento%29.md) | Protocollo del 5 ottobre 1973 relativo alla competenza giurisdizionale e al riconoscimento di decisioni vertenti sul diritto all'ottenimento del brevetto europeo (Protocollo sul riconoscimento) |  | 1977-10-07 | 1977-10-07 ([RU 1977 1832](https://fedlex.data.admin.ch/eli/oc/1977/1831_1831_1832)) |
+| [0.232.143.1](0.232.143.1%20Accordo%20di%20Strasburgo%20sulla%20classificazione%20internazionale%20dei%20brevetti%20%281971%29.md) | Accordo di Strasburgo del 24 marzo 1971 sulla classificazione internazionale dei brevetti |  | 1975-10-07 | 2003-08-05 ([RU 2003 3427](https://fedlex.data.admin.ch/eli/oc/2003/484)) |
 | [0.232.145.1](0.232.145.1%20Trattato%20di%20Budapest%20sul%20riconoscimento%20internazionale%20del%20deposito%20dei%20microrganismi%20ai%20fini%E2%80%A6%20%281977%29.md) | Trattato di Budapest del 28 aprile 1977 sul riconoscimento internazionale del deposito dei microrganismi ai fini della procedura in materia di brevetti |  | 1981-08-19 | 2003-07-31 ([RU 2003 3785](https://fedlex.data.admin.ch/eli/oc/2003/544)) |
 | [0.232.145.11](0.232.145.11%20Regolamento%20d%27esecuzione%20del%20Trattato%20di%20Budapest%20sul%20riconoscimento%20internazionale%20del%20deposito%E2%80%A6%20%281977%29.md) | Regolamento d'esecuzione del 28 aprile 1977 del Trattato di Budapest sul riconoscimento internazionale del deposito dei microrganismi ai fini della procedura in materia di brevetti |  | 1981-01-31 | 2002-10-02 ([RU 2004 1297](https://fedlex.data.admin.ch/eli/oc/2004/153)) |
 | [0.232.149.136](0.232.149.136%20Convenzione%20con%20la%20Germania%20riguardante%20la%20reciproca%20protezione%20dei%20brevetti%2C%20disegni%2C%20modelli%E2%80%A6%20%281892%29.md) | Convenzione del 13 aprile 1892 fra la Svizzera e la Germania riguardante la reciproca protezione dei brevetti, disegni, modelli e marchi |  | 1894-08-16 | 1894-08-16 ([RU 14 389](https://fedlex.data.admin.ch/eli/oc/14/375_335_389)) |
