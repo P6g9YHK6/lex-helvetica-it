@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 41](https://img.shields.io/badge/Atti-41-A3261F)
+![Atti: 40](https://img.shields.io/badge/Atti-40-A3261F)
 
 ## Settori
 
@@ -16,6 +16,5 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [172.221.10](172.221.10%20Legge%20federale%20sull%27ordinamento%20dei%20funzionari%20%28Ordinamento%20dei%20funzionari%2C%20OF%29.md) | Legge federale del 30 giugno 1927 sull'ordinamento dei funzionari (Ordinamento dei funzionari, OF) | OF | 1928-01-01 | 2002-01-01 ([RU 2001 2197](https://fedlex.data.admin.ch/eli/oc/2001/318)) |
-| [172.221.101.21](172.221.101.21%20Ordinanza%20concernente%20gli%20aumenti%20salariali%20individuali%20nell%27Amministrazione%20federale%20nel%202002.md) | Ordinanza del 7 dicembre 2001 concernente gli aumenti salariali individuali nell'Amministrazione federale nel 2002 |  | 2002-01-01 | 2002-01-01 ([RU 2002 159](https://fedlex.data.admin.ch/eli/oc/2002/28)) |
 | [172.221.104.4](172.221.104.4%20Ordinanza%20sull%27impiego%20di%20personale%20in%20azioni%20di%20preservazione%20della%20pace%20e%20di%20buoni%20uffici.md) | Ordinanza del 24 aprile 1996 sull'impiego di personale in azioni di preservazione della pace e di buoni uffici |  | 1996-05-01 | 2001-02-01 ([RU 2001 121](https://fedlex.data.admin.ch/eli/oc/2001/23)) |
 | [172.221.110](172.221.110%20Ordinanza%20concernente%20la%20conversione%20del%20sistema%20di%20retribuzione%20del%20personale%20federale%E2%80%A6%20%28OCStip%29.md) | Ordinanza del 30 novembre 2001 concernente la conversione del sistema di retribuzione del personale federale e l'assicurazione dello stipendio (Ordinanza sulla conversione del sistema salariale, OCSS) | OCStip | 2002-01-01 | 2002-01-01 ([RU 2002 243](https://fedlex.data.admin.ch/eli/oc/2002/52)) |
