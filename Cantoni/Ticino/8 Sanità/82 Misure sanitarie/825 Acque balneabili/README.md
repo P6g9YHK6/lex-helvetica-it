@@ -1,0 +1,11 @@
+# 📂 TI 825: Acque balneabili
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [825.150](825.150%20Regolamento%20sull%E2%80%99igiene%20delle%20acque%20balneabili.md) | Regolamento sull’igiene delle acque balneabili |  | 2004-12-03 | 2004-12-03 |
