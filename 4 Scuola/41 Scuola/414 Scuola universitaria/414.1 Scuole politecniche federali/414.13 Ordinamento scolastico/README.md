@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [414.133.1](414.133.1%20Ordinanza%20sul%20dottorato%20conferito%20dal%20Politecnico%20federale%E2%80%A6%20%28Ordinanza%20sul%20dottorato%20del%20PF%20di%20Zurigo%29.md) | Ordinanza del 16 dicembre 2000 sul dottorato conferito dal Politecnico federale di Zurigo (Ordinanza sul dottorato del PF di Zurigo) |  | 2001-04-01 | 2001-04-01 ([RU 2001 1665](https://fedlex.data.admin.ch/eli/oc/2001/253)) |
 | [414.133.2](414.133.2%20Ordinanza%20sul%20dottorato%20conferito%20dal%20Politecnico%20federale%20di%20Losanna%20%28Ordinanza%20sul%20dottorato%20del%20PFL%29.md) | Ordinanza del 26 gennaio 1998 sul dottorato conferito dal Politecnico federale di Losanna (Ordinanza sul dottorato del PFL) |  | 1998-02-01 | 2002-07-01 ([RU 2002 2540](https://fedlex.data.admin.ch/eli/oc/2002/343)) |
 | [414.134.2](414.134.2%20Ordinanza%20sulla%20postformazione%20presso%20il%20Politecnico%20di%20Losanna.md) | Ordinanza del 13 dicembre 1999 sulla postformazione presso il Politecnico di Losanna |  | 2000-01-01 | 2002-07-01 ([RU 2002 2764](https://fedlex.data.admin.ch/eli/oc/2002/406)) |
+| [414.135.1](414.135.1%20Ordinanza%20generale%20sulle%20verifiche%20delle%20prestazioni%20al%20Politecnico%20federale%20di%20Zurigo%20%28Ordinanza%E2%80%A6.md) | Ordinanza generale del 10 settembre 2002 sulle verifiche delle prestazioni al Politecnico federale di Zurigo (Ordinanza sulle verifiche delle prestazioni al PFZ) |  | 2002-10-01 | 2002-10-01 ([RU 2003 3069](https://fedlex.data.admin.ch/eli/oc/2003/421)) |
