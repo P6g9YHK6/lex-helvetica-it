@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -11,5 +11,6 @@
 | [427.100](427.100%20Adesione%20del%20Cantone%20dei%20Grigioni%20alla%20Convenzione%20universitaria%20intercantonale.md) | Adesione del Cantone dei Grigioni alla Convenzione universitaria intercantonale del 20 febbraio 1997 |  | 1998-05-05 | 1998-05-05 |
 | [427.110](427.110%20Accordo%20intercantonale%20sulle%20universit%C3%A0.md) | Accordo intercantonale sulle università |  | 1998-05-05 | 1998-05-05 |
 | [427.230](427.230%20Ordinanza%20sul%20Consiglio%20di%20scuola%20universitaria%20della%20Scuola%20universitaria%20pedagogica.md) | Ordinanza sul Consiglio di scuola universitaria della Scuola universitaria pedagogica |  | 2003-08-01 | 2003-08-01 |
+| [427.240](427.240%20Ordinanza%20sulle%20formazioni%20e%20sugli%20esami%20presso%20l%27Alta%20scuola%20pedagogica%20%28OFormazione%29.md) | Ordinanza sulle formazioni e sugli esami presso l'Alta scuola pedagogica | OFormazione | 2004-06-01 | 2004-06-01 |
 | [427.700](427.700%20Ordinanza%20sul%20riconoscimento%20statale%20dei%20titoli%20di%20studio%20universitari%20e%20sul%20versamento%20di%20sussidi%E2%80%A6.md) | Ordinanza sul riconoscimento statale dei titoli di studio universitari e sul versamento di sussidi alla Facoltà di teologia di Coira |  | 2003-01-01 | 2003-01-01 |
 | [427.710](427.710%20Ordinanza%20d%27esecuzione%20per%20il%20riconoscimento%20statale%20dei%20titoli%20di%20studio%20della%20Facolt%C3%A0%20di%20teologia%E2%80%A6.md) | Ordinanza d'esecuzione per il riconoscimento statale dei titoli di studio della Facoltà di teologia di Coira |  | 1976-03-01 | 1976-03-01 |
