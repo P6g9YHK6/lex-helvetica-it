@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
+| [172.220](172.220%20Rapporto%20di%20lavoro/) | Rapporto di lavoro | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="172.220%20Rapporto%20di%20lavoro/172.220.1%20Legge%20sul%20personale%20federale%20%28LPers%29.md">172.220.1</a> Legge del 24 marzo 2000 sul personale federale (LPers)</details> |
 | [172.222](172.222%20Casse%20d%27assicurazione/) | Casse d'assicurazione | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="172.222%20Casse%20d%27assicurazione/172.222.1%20Ordinanza%20concernente%20la%20Cassa%20pensioni%20della%20Confederazione%20%28Statuti%20della%20CPC%29.md">172.222.1</a> Ordinanza del 24 agosto 1994 concernente la Cassa pensioni della Confederazione (Statuti della CPC)<br>📄 <a href="172.222%20Casse%20d%27assicurazione/172.222.11%20Ordinanza%20concernente%20l%27applicazione%20degli%20Statuti%20della%20Cassa%20pensioni%E2%80%A6%20%28Ordinanza%20CPC%29.md">172.222.11</a> Ordinanza del 21 dicembre 1994 concernente l&#x27;applicazione degli Statuti della Cassa pensioni della Confederazione (Ordinanza CPC)</details> |
 
 ## Atti
