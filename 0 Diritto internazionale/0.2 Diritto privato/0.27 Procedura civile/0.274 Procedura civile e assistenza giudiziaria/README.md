@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [0.274.181.368](0.274.181.368%20Scambio%20di%20note%20con%20la%20Germania%20concernente%20la%20dichiarazione%20di%20esecutivit%C3%A0%20delle%20decisioni%E2%80%A6%20%281929%29.md) | Scambio di note del 24 dicembre 1929 fra la Svizzera e la Germania concernente la dichiarazione di esecutività delle decisioni giudiziarie relative alle spese |  | 1930-01-01 | 1930-01-01 ([RU 45 614](https://fedlex.data.admin.ch/eli/oc/45/627_653_614)) |
 | [0.274.181.721](0.274.181.721%20Dichiarazione%20con%20il%20Belgio%20circa%20la%20trasmissione%20diretta%20degli%20atti%20giudiziari%2C%20ecc%20%281900%29.md) | Dichiarazione del 29 novembre 1900 fra la Svizzera e il Belgio circa la trasmissione diretta degli atti giudiziari, ecc. |  | 1900-11-29 | 1900-11-29 ([RU 18 289](https://fedlex.data.admin.ch/eli/oc/18/295_271_289)) |
 | [0.274.181.722](0.274.181.722%20Convenzione%20con%20il%20Belgio%20su%20l%27assistenza%20giudiziaria%20davanti%20ai%20tribunali%20%28Beneficio%20del%20povero%29.md) | Convenzione del 9 settembre 1886 tra la Svizzera e il Belgio su l'assistenza giudiziaria davanti ai tribunali (Beneficio del povero) |  | 1886-12-30 | 1886-12-30 ([RU 9 386](https://fedlex.data.admin.ch/eli/oc/9/386_336_386)) |
+| [0.274.183.431](0.274.183.431%20Scambio%20di%20lettere%20e%2027%20marzo%201972%20concernente%20l%27applicazione%20con%20le%20Figi%2C%20della%20Convenzione%E2%80%A6%20%281972%29.md) | Scambio di lettere del 20 ottobre 1971 e 27 marzo 1972 concernente l'applicazione fra la Svizzera e le Figi, della Convenzione del 3 dicembre 1937 conchiusa tra la Svizzera e la Gran Bretagna in materia di procedura civile |  | 1970-10-10 | 1970-10-10 ([RU 1972 727](https://fedlex.data.admin.ch/eli/oc/1972/795_803_727)) |
 | [0.274.183.721](0.274.183.721%20Convenzione%20che%20regola%20l%27assistenza%20giudiziaria%20in%20materia%20civile%20e%20commerciale%20con%20la%20Grecia%20%281934%29.md) | Convenzione del 30 marzo 1934 che regola l'assistenza giudiziaria in materia civile e commerciale tra la Svizzera e la Grecia |  | 1938-01-27 | 1938-01-27 ([RU 54 2](https://fedlex.data.admin.ch/eli/oc/54/2_2_2)) |
 | [0.274.184.721](0.274.184.721%20Scambio%20di%20note%20con%20il%20Kenia%20concernente%20il%20mantenimento%20in%20vigore%2C%20nei%20loro%20rapporti%E2%80%A6%20%281965%29.md) | Scambio di note del 19 maggio/21 settembre 1965 tra la Svizzera e il Kenia concernente il mantenimento in vigore, nei loro rapporti, della convenzione del 3 dicembre 1937 tra la Svizzera e la Gran Bretagna in materia di procedura civile |  | 1965-09-21 | 1965-09-21 ([RU 1966 950](https://fedlex.data.admin.ch/eli/oc/1966/932_958_950)) |
 | [0.274.185.671](0.274.185.671%20Scambio%20di%20note%20con%20il%20Principato%20di%20Monaco%20concernente%20il%20regolamento%20delle%20questioni%20relative%E2%80%A6%20%281961%29.md) | Scambio di note del 24 agosto/28 settembre 1961 tra la Svizzera e il Principato di Monaco concernente il  regolamento delle questioni relative alla notificazione degli atti giudiziali ed extragiudiziali in materia civile e commerciale |  | 1961-09-28 | 1961-09-28 ([RU 1993 3108](https://fedlex.data.admin.ch/eli/oc/1993/3108_3108_3108)) |
