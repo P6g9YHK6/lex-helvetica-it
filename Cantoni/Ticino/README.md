@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Settori
 
@@ -11,7 +11,7 @@
 | [1](1%20Stato/) | Stato - Popolo - Autorità | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="1%20Stato/19%20Chiese/">19</a> Chiese (1)</details> |
 | [2](2%20Diritto%20Civile/) | Diritto Civile | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="2%20Diritto%20Civile/28%20Esecuzione%20e%20fallimento/">28</a> Esecuzione e fallimento (1)</details> |
 | [3](3%20Diritto%20Penale/) | Diritto Penale | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="3%20Diritto%20Penale/34%20Esecuzione%20penale/">34</a> Esecuzione penale (3)</details> |
-| [4](4%20Scuola/) | Scuola - Cultura - Sport - Natura | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="4%20Scuola/44%20Cultura/">44</a> Cultura (2)</details> |
+| [4](4%20Scuola/) | Scuola - Cultura - Sport - Natura | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="4%20Scuola/44%20Cultura/">44</a> Cultura (3)</details> |
 | [6](6%20Finanze/) | Finanze | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="6%20Finanze/67%20Concordati%20e%20accordi%20fiscali/">67</a> Concordati e accordi fiscali (1)</details> |
 | [7](7%20Edilizia/) | Edilizia - Beni Pubblici - Energia - Trasporti | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="7%20Edilizia/72%20Beni%20pubblici/">72</a> Beni pubblici (1)</details> |
 | [8](8%20Sanit%C3%A0/) | Sanità - Ambiente - Lavoro - Sicurezza Sociale | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="8%20Sanit%C3%A0/81%20Ospedali%2C%20professioni%20sanitarie/">81</a> Ospedali, professioni sanitarie (2)</details> |
