@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [51](51%20Difesa%20militare/) | Difesa militare | <details><summary>7 atti, mostra il contenuto</summary>📂 <a href="51%20Difesa%20militare/510%20Organizzazione%20e%20amministrazione%20militare/">510</a> Organizzazione e amministrazione militare (3)<br>📂 <a href="51%20Difesa%20militare/513%20Organizzazione%20dell%27esercito/">513</a> Organizzazione dell&#x27;esercito (2)<br>📂 <a href="51%20Difesa%20militare/518%20Protezione%20delle%20vittime%20della%20guerra/">518</a> Protezione delle vittime della guerra (2)</details> |
+| [51](51%20Difesa%20militare/) | Difesa militare | <details><summary>8 atti, mostra il contenuto</summary>📂 <a href="51%20Difesa%20militare/510%20Organizzazione%20e%20amministrazione%20militare/">510</a> Organizzazione e amministrazione militare (3)<br>📂 <a href="51%20Difesa%20militare/513%20Organizzazione%20dell%27esercito/">513</a> Organizzazione dell&#x27;esercito (3)<br>📂 <a href="51%20Difesa%20militare/518%20Protezione%20delle%20vittime%20della%20guerra/">518</a> Protezione delle vittime della guerra (2)</details> |
