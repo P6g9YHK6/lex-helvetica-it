@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 38](https://img.shields.io/badge/Atti-38-A3261F)
+![Atti: 39](https://img.shields.io/badge/Atti-39-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [0.975.216.9](0.975.216.9%20Accordo%20con%20la%20Repubblica%20di%20Bielorussia%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281993%29.md) | Accordo del 28 maggio 1993 tra la Confederazione Svizzera e la Repubblica di Bielorussia concernente la promozione e la protezione reciproche degli investimenti |  | 1994-07-13 | 1994-07-13 ([RU 1999 2067](https://fedlex.data.admin.ch/eli/oc/1999/322)) |
 | [0.975.221.4](0.975.221.4%20Accordo%20con%20la%20Repubblica%20di%20Bulgaria%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281991%29.md) | Accordo del 28 ottobre 1991 tra la Confederazione Svizzera e la Repubblica di Bulgaria concernente la promozione e la protezione reciproche degli investimenti |  | 1993-10-26 | 1993-10-26 ([RU 1999 1828](https://fedlex.data.admin.ch/eli/oc/1999/298)) |
 | [0.975.223.4](0.975.223.4%20Accordo%20con%20la%20Repubblica%20di%20Capo%20Verde%20concernente%20la%20promozione%20e%20la%20tutela%20reciproche%E2%80%A6%20%281991%29.md) | Accordo del 28 ottobre 1991 tra la Confederazione Svizzera e la Repubblica di Capo Verde concernente la promozione e la tutela reciproche degli investimenti |  | 1992-05-06 | 1992-05-06 ([RU 1993 1253](https://fedlex.data.admin.ch/eli/oc/1993/1253_1253_1253)) |
+| [0.975.232.3](0.975.232.3%20Accordo%20con%20la%20Repubblica%20di%20El%20Salvador%20concernente%20la%20promozione%20e%20la%20protezione%E2%80%A6%20%28con%20prot.%29.md) | Accordo	dell' 8 dicembre 1994 tra la Confederazione Svizzera e la Repubblica di El Salvador concernente la promozione e la protezione reciproche degli investimenti (con prot.) |  | 1996-09-16 | 1996-09-16 ([RU 1998 2647](https://fedlex.data.admin.ch/eli/oc/1998/2647_2647_2647)) |
 | [0.975.233.4](0.975.233.4%20Accordo%20con%20la%20Repubblica%20di%20Estonia%20concernente%20la%20promozione%20e%20la%20reciproca%20protezione%E2%80%A6%20%281992%29.md) | Accordo del 21 dicembre 1992 tra la Confederazione Svizzera e la Repubblica di Estonia concernente la promozione e la  reciproca protezione degli investimenti |  | 1993-08-18 | 1993-08-18 ([RU 1996 1787](https://fedlex.data.admin.ch/eli/oc/1996/1787_1787_1787)) |
 | [0.975.235.8](0.975.235.8%20Accordo%20con%20la%20Repubblica%20di%20Gambia%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281993%29.md) | Accordo del 22 novembre 1993 tra la Confederazione Svizzera e la Repubblica di Gambia concernente la promozione e la protezione reciproche degli investimenti |  | 1994-03-30 | 1994-03-30 ([RU 1999 2173](https://fedlex.data.admin.ch/eli/oc/1999/343)) |
 | [0.975.236.3](0.975.236.3%20Accordo%20con%20la%20Repubblica%20del%20Ghana%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281991%29.md) | Accordo dell' 8 ottobre 1991 tra la Confederazione Svizzera e la Repubblica del Ghana concernente la promozione e la protezione reciproche degli investimenti |  | 1993-06-16 | 1993-06-16 ([RU 1999 1640](https://fedlex.data.admin.ch/eli/oc/1999/249)) |
