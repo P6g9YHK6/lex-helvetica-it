@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -18,3 +18,4 @@
 | [946.208.1](946.208.1%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Liberia.md) | Ordinanza del 27 giugno 2001 che istituisce provvedimenti nei confronti della Liberia |  | 2001-06-28 | 2001-06-28 ([RU 2001 1686](https://fedlex.data.admin.ch/eli/oc/2001/262)) |
 | [946.208.2](946.208.2%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20del%20Myanmar.md) | Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti del Myanmar |  | 2000-10-03 | 2000-10-03 ([RU 2000 2648](https://fedlex.data.admin.ch/eli/oc/2000/430)) |
 | [946.209](946.209%20Ordinanza%20che%20istituisce%20misure%20nei%20confronti%20della%20Sierra%20Leone.md) | Ordinanza dell'8 dicembre 1997 che istituisce misure nei confronti  della Sierra Leone |  | 1997-12-16 | 2002-03-01 ([RU 2002 451](https://fedlex.data.admin.ch/eli/oc/2002/99)) |
+| [946.209.2](946.209.2%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20dello%20Zimbabwe.md) | Ordinanza del 19 marzo 2002 che istituisce provvedimenti nei confronti dello Zimbabwe |  | 2002-03-20 | 2002-03-20 ([RU 2002 875](https://fedlex.data.admin.ch/eli/oc/2002/154)) |
