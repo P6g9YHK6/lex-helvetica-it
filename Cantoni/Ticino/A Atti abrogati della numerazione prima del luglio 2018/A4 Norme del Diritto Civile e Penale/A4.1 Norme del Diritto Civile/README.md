@@ -1,0 +1,11 @@
+# 📂 TI A4.1:  Norme del Diritto Civile
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [4.1.4.4.2](4.1.4.4.2%20Decreto%20esecutivo%20concernente%20la%20riunione%20dei%20fondi%20nelle%20zone%20in%20cui%20%C3%A8%20gi%C3%A0%20introdotta%E2%80%A6.md) | Decreto esecutivo concernente la riunione dei fondi nelle zone in cui è già introdotta la misurazione catastale ufficiale |  | 1952-07-15 | 1952-07-15 |
