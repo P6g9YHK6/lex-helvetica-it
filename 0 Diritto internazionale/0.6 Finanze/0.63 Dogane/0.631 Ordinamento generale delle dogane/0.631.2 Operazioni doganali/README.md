@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 42](https://img.shields.io/badge/Atti-42-A3261F)
+![Atti: 43](https://img.shields.io/badge/Atti-43-A3261F)
 
 ## Atti
 
@@ -40,6 +40,7 @@
 | [0.631.252.945.460](0.631.252.945.460%20Convenzione%20con%20la%20Repubblica%20Italiana%20relativa%20agli%20uffici%20a%20controlli%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Convenzione dell'11 marzo 1961 tra la Confederazione Svizzera e la Repubblica Italiana relativa agli uffici a controlli nazionali abbinati e al controllo in corso di viaggio (con Protocollo finale) |  | 1963-07-10 | 1963-07-10 ([RU 1961 589](https://fedlex.data.admin.ch/eli/oc/1961/567_573_589)) |
 | [0.631.252.945.461.3](0.631.252.945.461.3%20Accordo%20con%20l%27Italia%20relativo%20all%27istituzione%20di%20uffici%20a%20controlli%20nazionali%20abbinati%20al%20valico%E2%80%A6%20%281974%29.md) | Accordo del 28 febbraio 1974 tra la Svizzera e l'Italia relativo all'istituzione di uffici a controlli nazionali abbinati al valico di Chiasso-strada/Ponte Chiasso |  | 1974-07-01 | 1974-07-01 ([RU 1974 1241](https://fedlex.data.admin.ch/eli/oc/1974/1241_1241_1241)) |
 | [0.631.252.945.462.5](0.631.252.945.462.5%20Accordo%20con%20l%27Italia%20relativo%20all%27istituzione%20di%20uffici%20a%20controlli%20nazionali%20abbinati%20presso%E2%80%A6%20%281963%29.md) | Accordo del 31 maggio 1963 tra la Svizzera e l'Italia relativo all'istituzione di uffici a controlli nazionali abbinati presso la galleria stradale attraverso il Gran San Bernardo |  | 1963-11-30 | 1963-11-30 ([RU 1964 88](https://fedlex.data.admin.ch/eli/oc/1964/92_88_88)) |
+| [0.631.253.224.1](0.631.253.224.1%20Accordo%20sul%20trattamento%20doganale%20e%20fiscale%20del%20gasolio%20adoperato%20come%20provvisione%20di%20bordo%20nella%E2%80%A6%20%281952%29.md) | Accordo del 16 maggio 1952 sul trattamento doganale e fiscale del gasolio adoperato come provvisione di bordo nella navigazione sul Reno |  | 1954-01-28 | 1975-02-15 ([RU 1975 474](https://fedlex.data.admin.ch/eli/oc/1975/474_474_474)) |
 | [0.631.256.916.31](0.631.256.916.31%20Convenzione%20con%20l%27Austria%20relativa%20al%20traffico%20di%20confine%20%281947%29.md) | Convenzione del 30 aprile 1947 tra la Svizzera e l'Austria relativa al traffico di confine |  | 1948-02-25 | 1948-02-25 ([RU 1948 153](https://fedlex.data.admin.ch/eli/oc/1948/193_181_153)) |
 | [0.631.256.916.33](0.631.256.916.33%20Accordo%20con%20la%20Repubblica%20Austriaca%20concernente%20il%20passaggio%20delle%20persone%20nel%20piccolo%20traffico%E2%80%A6%20%281973%29.md) | Accordo del 13 giugno 1973 tra la Confederazione Svizzera e la Repubblica Austriaca concernente il passaggio delle persone nel piccolo traffico di confine |  | 1974-04-12 | 1974-04-12 ([RU 1974 693](https://fedlex.data.admin.ch/eli/oc/1974/693_693_693)) |
 | [0.631.256.934.91](0.631.256.934.91%20Accordo%20con%20la%20Francia%20concernente%20il%20traffico%20di%20confine%20%281946%29.md) | Accordo del 1<sup>o</sup> agosto 1946 tra la Svizzera e la Francia concernente il traffico di confine |  | 1946-09-01 | 1946-09-01 ([RU 63 450](https://fedlex.data.admin.ch/eli/oc/63/446_448_450)) |
