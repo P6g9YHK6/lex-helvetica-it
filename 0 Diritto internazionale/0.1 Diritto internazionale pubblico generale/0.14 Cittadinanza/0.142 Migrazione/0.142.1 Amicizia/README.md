@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
+![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
 
 ## Settori
 
@@ -28,6 +28,7 @@
 | [0.142.112.631](0.142.112.631%20Trattato%20d%27amicizia%2C%20di%20domicilio%20e%20di%20commercio%20con%20la%20Colombia%20%281908%29.md) | Trattato d'amicizia, di domicilio e di commercio del 14 marzo 1908 tra la Svizzera e la Colombia |  | 1909-10-02 | 1909-10-02 ([RU 25 563](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
 | [0.142.113.271](0.142.113.271%20Trattato%20d%27amicizia%2C%20di%20domicilio%20e%20di%20commercio%20con%20la%20Repubblica%20dell%27Equatore%20%281888%29.md) | Trattato d'amicizia, di domicilio e di commercio del 22 giugno 1888 tra la Svizzera e la Repubblica dell'Equatore |  | 1889-10-21 | 1889-10-21 ([RU 11 210](https://fedlex.data.admin.ch/eli/oc/11/210_195_210)) |
 | [0.142.113.321](0.142.113.321%20Trattato%20di%20domicilio%20con%20la%20Spagna%20%281879%29.md) | Trattato di domicilio del 14 novembre 1879 tra la Svizzera e la Spagna |  | 1880-05-25 | 1880-05-25 ([RU 5 97](https://fedlex.data.admin.ch/eli/oc/5/97_86_97)) |
+| [0.142.113.411](0.142.113.411%20Trattato%20d%27amicizia%20e%20di%20commercio%20con%20l%27Etiopia%20%28con%20Protocollo%20finale%29.md) | Trattato d'amicizia e di commercio del 24 maggio 1933 tra la Svizzera e l'Etiopia (con Protocollo finale) |  | 1934-09-21 | 1934-09-21 ([RU 50 704](https://fedlex.data.admin.ch/eli/oc/50/624_644_704)) |
 | [0.142.113.491](0.142.113.491%20Trattato%20di%20domicilio%20con%20la%20Francia%20%281882%29.md) | Trattato di domicilio del 23 febbraio 1882 tra la Svizzera e la Francia |  | 1882-05-16 | 1882-05-16 ([RU 6 395](https://fedlex.data.admin.ch/eli/oc/6/395_362_395)) |
 | [0.142.113.721](0.142.113.721%20Convenzione%20di%20domicilio%20e%20di%20protezione%20giuridica%20con%20la%20Grecia%20%281927%29.md) | Convenzione di domicilio e di protezione giuridica del 1<sup>o</sup> dicembre 1927 tra la Svizzera e la Grecia |  | 1928-11-30 | 1928-11-30 ([RU 44 854](https://fedlex.data.admin.ch/eli/oc/44/808_866_854)) |
 | [0.142.114.546](0.142.114.546%20Scambio%20di%20note%20per%20il%20riconoscimento%20reciproco%20in%20Svizzera%20e%20in%20Italia%20di%20certi%20diplomi%E2%80%A6%20%281926%29.md) | Scambio di note del 27/31 maggio 1926 per il riconoscimento reciproco in Svizzera e in Italia di certi diplomi di capomastro |  | 1926-05-31 | 1926-05-31 ([RU 43 121](https://fedlex.data.admin.ch/eli/oc/43/117_125_121)) |
