@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
+![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
 
 ## Atti
 
@@ -19,6 +19,7 @@
 | [0.822.719.7](0.822.719.7%20Convenzione%20n.%2087%20concernente%20la%20libert%C3%A0%20sindacale%20e%20la%20protezione%20del%20diritto%20sindacale%20%281948%29.md) | Convenzione n. 87 del 9 luglio 1948 concernente la libertà sindacale e la protezione del diritto sindacale |  | 1976-03-25 | 2004-11-05 ([RU 2005 1747](https://fedlex.data.admin.ch/eli/oc/2005/279)) |
 | [0.822.719.9](0.822.719.9%20Convenzione%20n.%2098%20concernente%20l%27applicazione%20dei%20principi%20del%20diritto%20sindacale%E2%80%A6%20%281949%29.md) | Convenzione n. 98 del 1° luglio 1949 concernente l'applicazione dei principi del diritto sindacale e di negoziazione collettiva |  | 2000-08-17 | 2000-08-17 ([RU 2001 1360](https://fedlex.data.admin.ch/eli/oc/2001/188)) |
 | [0.822.720.0](0.822.720.0%20Convenzione%20n.%20100%20sulla%20parit%C3%A0%20di%20rimunerazione%2C%20per%20lavoro%20uguale%2C%20tra%20manodopera%20maschile%E2%80%A6%20%281951%29.md) | Convenzione n. 100 del 29 giugno 1951 sulla parità di rimunerazione, per lavoro uguale, tra manodopera maschile e femminile |  | 1973-10-25 | 2004-09-23 ([RU 2005 1749](https://fedlex.data.admin.ch/eli/oc/2005/280)) |
+| [0.822.721.1](0.822.721.1%20Convenzione%20n.%20111%20concernente%20la%20discriminazione%20nell%27impiego%20e%20nella%E2%80%A6%20%28con%20raccomandazione%29.md) | Convenzione n. 111 del 25 giugno 1958 concernente la discriminazione nell'impiego e nella professione (con raccomandazione) |  | 1962-07-13 | 2005-03-14 ([RU 2005 1855](https://fedlex.data.admin.ch/eli/oc/2005/311)) |
 | [0.822.721.6](0.822.721.6%20Convenzione%20n.%20116%20per%20la%20revisione%20parziale%20delle%20convenzioni%20adottate%20dalla%20Conferenza%E2%80%A6%20%281961%29.md) | Convenzione n. 116 del 26 giugno 1961 per la revisione parziale delle convenzioni adottate dalla Conferenza generale dell'Organizzazione internazionale del lavoro nelle sue prime trentadue sessioni ed intesa ad unificare i disposti concernenti i rapporti d'applicazione compilati dal Consiglio d'amministrazione dell'Ufficio internazionale del lavoro |  | 1962-11-05 | 2002-01-25 ([RU 2002 476](https://fedlex.data.admin.ch/eli/oc/2002/114)) |
 | [0.822.722.0](0.822.722.0%20Convenzione%20n.%20120%20sull%27igiene%20nel%20commercio%20e%20negli%20uffici%20%28con%20raccomandazione%29.md) | Convenzione n. 120 dell'8 luglio 1964 sull'igiene nel commercio e negli uffici (con raccomandazione) |  | 1967-02-18 | 2004-10-15 ([RU 2005 1767](https://fedlex.data.admin.ch/eli/oc/2005/287)) |
 | [0.822.723.8](0.822.723.8%20Convenzione%20n.%20138%20concernente%20l%27et%C3%A0%20minima%20di%20ammissione%20all%27impiego%20%281973%29.md) | Convenzione n. 138 del 26 giugno 1973 concernente l'età minima di ammissione all'impiego |  | 2000-08-17 | 2004-11-23 ([RU 2005 1751](https://fedlex.data.admin.ch/eli/oc/2005/281)) |
