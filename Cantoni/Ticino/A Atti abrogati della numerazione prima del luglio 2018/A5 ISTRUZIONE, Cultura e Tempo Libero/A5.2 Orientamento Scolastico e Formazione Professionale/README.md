@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -13,9 +13,13 @@
 | [5.2.1.1.3](5.2.1.1.3%20Regolamento%20sulla%20vigilanza%20aziendale.md) | Regolamento sulla vigilanza aziendale |  | 1986-09-01 | 1986-09-01 |
 | [5.2.1.1.4](5.2.1.1.4%20Regolamento%20sui%20corsi%20d%E2%80%99%20introduzione.md) | Regolamento sui corsi d’ introduzione |  | 1991-09-01 | 1991-09-01 |
 | [5.2.1.1.5](5.2.1.1.5%20Decreto%20legislativo%20concernente%20la%20sottoscrizione%20della%20Convenzione%20tra%20il%20Cantone%20Ticino%E2%80%A6.md) | Decreto legislativo concernente la sottoscrizione della Convenzione tra il Cantone Ticino e il Centro svizzero di formazione per il personale dei penitenziari, relativa al contributo finanziario annuale che il Canton Ticino deve versare al Centro svizzero di formazione |  | 1998-06-12 | 1998-06-12 |
+| [5.2.2.3](5.2.2.3%20Regolamento%20delle%20Scuole%20d%E2%80%99arti%20e%20mestieri.md) | Regolamento delle Scuole d’arti e mestieri |  | 2003-11-25 | 2003-11-25 |
+| [5.2.2.4](5.2.2.4%20Regolamento%20delle%20Scuole%20specializzate%20superiori%20di%20tecnica%20e%20artistica%20--%205.3.2.3.2.md) | Regolamento delle Scuole specializzate superiori di tecnica e artistica --> 5.3.2.3.2 |  | 2003-11-25 | 2003-11-25 |
 | [5.2.2.6](5.2.2.6%20Convenzione%20tra%20la%20Repubblica%20e%20Cantone%20del%20Ticino%20e%20il%20Conservatorio%20della%20Svizzera%20italiana%E2%80%A6.md) | Convenzione tra la Repubblica e Cantone del Ticino e il Conservatorio della Svizzera italiana concernente il sussidio cantonale alla sezione professionale dell’Istituto |  | 2002-07-12 | 2002-07-12 |
 | [5.2.2.6.1](5.2.2.6.1%20Decreto%20legislativo%20concernente%20la%20modifica%20della%20convenzione%20di%20sussidio%20del%20Conservatorio%E2%80%A6.md) | Decreto legislativo concernente la modifica della convenzione di sussidio del Conservatorio della Svizzera italiana |  | 2002-07-12 | 2002-07-12 |
 | [5.2.2.7](5.2.2.7%20Decreto%20legislativo%20concernente%20la%20modifica%20della%20convenzione%20di%20sussidio%20del%20Conservatorio%E2%80%A6.md) | Decreto legislativo concernente la modifica della convenzione di sussidio del Conservatorio della Svizzera italiana |  | 2002-07-12 | 2002-07-12 |
+| [5.2.2.9](5.2.2.9%20Regolamento%20del%20Centro%20scolastico%20per%20le%20industrie%20artistiche%20di%20Lugano.md) | Regolamento del Centro scolastico per le industrie artistiche di Lugano |  | 2003-11-25 | 2003-11-25 |
+| [5.2.3.1](5.2.3.1%20Regolamento%20delle%20scuole%20sociosanitarie%20cantonali%20--%205.2.2.5.1.md) | Regolamento delle scuole sociosanitarie cantonali --> 5.2.2.5.1 |  | 2003-11-25 | 2003-11-25 |
 | [5.2.3.1.1](5.2.3.1.1%20Regolamento%20della%20Scuola%20cantonale%20di%20diploma.md) | Regolamento della Scuola cantonale di diploma |  | 2002-07-12 | 2002-07-12 |
 | [5.2.4.1](5.2.4.1%20Convenzione%20intercantonale%20concernente%20il%20finanziamento%20della%20formazione%E2%80%A6%20%28professioni%20mediche%20escluse%29.md) | Convenzione intercantonale concernente il finanziamento della formazione delle professioni sanitarie (professioni mediche escluse) |  | 1988-01-01 | 1988-06-20 |
 | [5.2.4.1.1](5.2.4.1.1%20Decreto%20legislativo%20concernente%20l%E2%80%99%20adesione%20del%20Cantone%20Ticino%20alla%20convenzione%E2%80%A6%20%28arti%20mediche%20escluse%29.md) | Decreto legislativo concernente l’ adesione del Cantone Ticino alla convenzione intercantonale concernente il finanziamento della formazione nelle professioni sanitarie (arti mediche escluse) del 21 novembre 1986 |  | 1988-01-01 | 1988-01-01 |

@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [482](482%20Protezione%20degli%20animali/) | Protezione degli animali | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="482%20Protezione%20degli%20animali/482.110%20Regolamento%20di%20applicazione%20della%20legge%20cantonale%20sulla%20protezione%20degli%20animali.md">482.110</a> Regolamento di applicazione della legge cantonale sulla protezione degli animali</details> |
+| [484](484%20Zone%20protette/) | Zone protette | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="484%20Zone%20protette/484.150%20Ordinanza%20per%20la%20protezione%20delle%20Bolle%20di%20Magadino.md">484.150</a> Ordinanza per la protezione delle Bolle di Magadino</details> |
