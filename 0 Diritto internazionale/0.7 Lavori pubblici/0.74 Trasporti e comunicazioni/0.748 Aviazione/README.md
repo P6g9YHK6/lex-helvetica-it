@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
+![Atti: 35](https://img.shields.io/badge/Atti-35-A3261F)
 
 ## Atti
 
@@ -20,6 +20,7 @@
 | [0.748.127.192.72](0.748.127.192.72%20Accordo%20con%20il%20Congo-Brazzavile%20concernente%20i%20trasporti%20aerei%20regolari%20%281964%29.md) | Accordo del 24 ottobre 1964 tra la Svizzera e il Congo-Brazzavile concernente i trasporti aerei regolari |  | 1968-07-30 | 1968-07-30 ([RU 1966 735](https://fedlex.data.admin.ch/eli/oc/1966/715_743_735)) |
 | [0.748.127.192.73](0.748.127.192.73%20Accordo%20con%20la%20Repubblica%20democratica%20del%20Congo%20concernente%20i%20trasporti%20aerei%20regolari%20%281970%29.md) | Accordo del 21 gennaio 1970 tra la Svizzera e la Repubblica democratica del Congo concernente i trasporti aerei regolari |  | 1971-09-13 | 1975-02-03 ([RU 1975 549](https://fedlex.data.admin.ch/eli/oc/1975/549_549_549)) |
 | [0.748.127.193.27](0.748.127.193.27%20Accordo%20con%20la%20Repubblica%20dell%27Ecuador%20concernente%20i%20trasporti%20aerei%20regolari%20%281974%29.md) | Accordo del 6 maggio 1974 tra la Confederazione Svizzera e la Repubblica dell'Ecuador concernente i trasporti aerei regolari |  | 1976-02-23 | 1976-02-23 ([RU 1976 757](https://fedlex.data.admin.ch/eli/oc/1976/757_757_757)) |
+| [0.748.127.193.45](0.748.127.193.45%20Accordo%20con%20la%20Finlandia%20concernente%20i%20trasporti%20aerei%20%281959%29.md) | Accordo del 7 gennaio 1959 tra la Svizzera e la Finlandia concernente i trasporti aerei |  | 1961-09-13 | 1979-11-19 ([RU 1961 919](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
 | [0.748.127.193.72](0.748.127.193.72%20Accordo%20provvisorio%20concernente%20le%20aviolinee%20con%20la%20Grecia%20%281948%29.md) | Accordo provvisorio del 26 maggio 1948 concernente le aviolinee tra la Svizzera e la Grecia |  | 1948-05-26 | 1948-05-26 ([RU 1949 525](https://fedlex.data.admin.ch/eli/oc/1949/521_523_525)) |
 | [0.748.127.193.76](0.748.127.193.76%20Accordo%20con%20la%20Repubblica%20di%20Guatemala%20concernente%20i%20trasporti%20aerei%20regolari%20internazionali%20%281974%29.md) | Accordo del 27 febbraio 1974 tra la Confederazione Svizzera e la Repubblica di Guatemala concernente i trasporti aerei regolari internazionali |  | 1975-04-08 | 1975-04-08 ([RU 1975 565](https://fedlex.data.admin.ch/eli/oc/1975/565_565_565)) |
 | [0.748.127.193.81](0.748.127.193.81%20Accordo%20con%20la%20Repubblica%20di%20Guinea%20concernente%20i%20trasporti%20aerei%20%281963%29.md) | Accordo del 1<sup>o</sup> febbraio 1963 tra la Confederazione Svizzera e la Repubblica di Guinea concernente i trasporti aerei |  | 1964-01-18 | 1964-01-18 ([RU 1963 1176](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
