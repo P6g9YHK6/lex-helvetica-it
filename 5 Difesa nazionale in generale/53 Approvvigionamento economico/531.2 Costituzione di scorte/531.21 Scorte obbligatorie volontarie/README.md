@@ -2,10 +2,16 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [531.215](531.215%20Scorte%20obbligatorie%20imperative/) | Scorte obbligatorie imperative | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="531.215%20Scorte%20obbligatorie%20imperative/531.215.1%20Derrate%20alimentari/">531.215.1</a> Derrate alimentari (1)<br>📂 <a href="531.215%20Scorte%20obbligatorie%20imperative/531.215.2%20Concimi/">531.215.2</a> Concimi (1)</details> |
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [531.211](531.211%20Ordinanza%20sui%20principi%20generali%20della%20costituzione%20di%20scorte%20%28Ordinanza%20sulla%20costituzione%20di%20scorte%29.md) | Ordinanza del 6 luglio 1983 sui principi generali della costituzione di scorte (Ordinanza sulla costituzione di scorte) |  | 1983-09-01 | 2001-07-01 ([RU 2001 1448](https://fedlex.data.admin.ch/eli/oc/2001/207)) |
