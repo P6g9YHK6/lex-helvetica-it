@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [641.81](641.81%20Legge%20federale%20concernente%20una%20tassa%20sul%20traffico%20pesante%E2%80%A6%20%28Legge%20sul%20traffico%20pesante%2C%20LTTP%29.md) | Legge federale del 19 dicembre 1997 concernente una tassa sul traffico pesante commisurata alle prestazioni (Legge sul traffico pesante, LTTP) | LTTP | 2000-02-01 | 2000-04-01 ([RU 2000 1169](https://fedlex.data.admin.ch/eli/oc/2000/191)) |
 | [641.811](641.811%20Ordinanza%20concernente%20una%20tassa%20sul%20traffico%20pesante%20commisurata%E2%80%A6%20%28Ordinanza%20sul%20traffico%20pesante%2C%20OTTP%29%20%282000%29.md) | Ordinanza del 6 marzo 2000 concernente una tassa sul traffico pesante commisurata alle prestazioni (Ordinanza sul traffico pesante, OTTP) | OTTP | 2001-01-01 | 2001-01-01 ([RU 2000 1170](https://fedlex.data.admin.ch/eli/oc/2000/192)) |
+| [641.811.911](641.811.911%20Ordinanza%20del%20DFF%20concernente%20il%20compenso%20alle%20autorit%C3%A0%20cantonali%20per%20l%27esecuzione%20della%20tassa%E2%80%A6%20%282000%29.md) | Ordinanza del DFF del 5 maggio 2000 concernente il compenso alle autorità cantonali per l'esecuzione della tassa sul traffico pesante |  | 2001-01-01 | 2001-01-01 ([RU 2000 2535](https://fedlex.data.admin.ch/eli/oc/2000/403)) |
