@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 40](https://img.shields.io/badge/Atti-40-A3261F)
+![Atti: 41](https://img.shields.io/badge/Atti-41-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [172.0](172.0%20Organizzazione%20generale/) | Organizzazione generale. Procedura amministrativa. Tasse e spese. Regolamenti per l'amministrazione. Legislazione | <details><summary>17 atti, mostra il contenuto</summary>📂 <a href="172.0%20Organizzazione%20generale/172.01%20Organizzazione%20dell%27Amministrazione%20federale/">172.01</a> Organizzazione dell&#x27;Amministrazione federale (8)<br>📂 <a href="172.0%20Organizzazione%20generale/172.02%20Procedura%20amministrativa/">172.02</a> Procedura amministrativa (1)<br>📂 <a href="172.0%20Organizzazione%20generale/172.04%20Tasse%20e%20spese%20riscosse%20secondo%20il%20diritto%20federale/">172.04</a> Tasse e spese riscosse secondo il diritto federale (4)<br>📂 <a href="172.0%20Organizzazione%20generale/172.05%20Regolamenti%20per%20l%27Amministrazione%20federale/">172.05</a> Regolamenti per l&#x27;Amministrazione federale (4)</details> |
+| [172.0](172.0%20Organizzazione%20generale/) | Organizzazione generale. Procedura amministrativa. Tasse e spese. Regolamenti per l'amministrazione. Legislazione | <details><summary>18 atti, mostra il contenuto</summary>📂 <a href="172.0%20Organizzazione%20generale/172.01%20Organizzazione%20dell%27Amministrazione%20federale/">172.01</a> Organizzazione dell&#x27;Amministrazione federale (8)<br>📂 <a href="172.0%20Organizzazione%20generale/172.02%20Procedura%20amministrativa/">172.02</a> Procedura amministrativa (1)<br>📂 <a href="172.0%20Organizzazione%20generale/172.04%20Tasse%20e%20spese%20riscosse%20secondo%20il%20diritto%20federale/">172.04</a> Tasse e spese riscosse secondo il diritto federale (5)<br>📂 <a href="172.0%20Organizzazione%20generale/172.05%20Regolamenti%20per%20l%27Amministrazione%20federale/">172.05</a> Regolamenti per l&#x27;Amministrazione federale (4)</details> |
 | [172.2](172.2%20Amministrazione%20federale/) | Amministrazione federale | <details><summary>23 atti, mostra il contenuto</summary>📂 <a href="172.2%20Amministrazione%20federale/172.21%20Cancelleria%20federale%20e%20Dipartimenti%20federali/">172.21</a> Cancelleria federale e Dipartimenti federali (9)<br>📂 <a href="172.2%20Amministrazione%20federale/172.22%20Personale%20federale/">172.22</a> Personale federale (14)</details> |
