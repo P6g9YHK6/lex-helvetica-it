@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.232.141.1](0.232.141.1%20Trattato%20di%20cooperazione%20in%20materia%20di%20brevetti%20%28PCT%29.md) | Trattato di cooperazione del 19 giugno 1970 in materia di brevetti (PCT) | PCT | 1978-01-24 | 2002-04-01 ([RU 2005 1507](https://fedlex.data.admin.ch/eli/oc/2005/228)) |
 | [0.232.142.21](0.232.142.21%20Regolamento%20di%20esecuzione%20della%20convenzione%20sulla%20concessione%20di%20brevetti%20europei%20%281973%29.md) | Regolamento di esecuzione del 5 ottobre 1973 della convenzione sulla concessione di brevetti europei |  | 1977-10-07 | 2002-01-02 ([RU 2007 3847](https://fedlex.data.admin.ch/eli/oc/2007/501)) |
 | [0.232.142.22](0.232.142.22%20Protocollo%20relativo%20alla%20competenza%20giurisdizionale%20e%20al%20riconoscimento%E2%80%A6%20%28Protocollo%20sul%20riconoscimento%29.md) | Protocollo del 5 ottobre 1973 relativo alla competenza giurisdizionale e al riconoscimento di decisioni vertenti sul diritto all'ottenimento del brevetto europeo (Protocollo sul riconoscimento) |  | 1977-10-07 | 1977-10-07 ([RU 1977 1832](https://fedlex.data.admin.ch/eli/oc/1977/1831_1831_1832)) |
 | [0.232.149.136](0.232.149.136%20Convenzione%20con%20la%20Germania%20riguardante%20la%20reciproca%20protezione%20dei%20brevetti%2C%20disegni%2C%20modelli%E2%80%A6%20%281892%29.md) | Convenzione del 13 aprile 1892 fra la Svizzera e la Germania riguardante la reciproca protezione dei brevetti, disegni, modelli e marchi |  | 1894-08-16 | 1894-08-16 ([RU 14 389](https://fedlex.data.admin.ch/eli/oc/14/375_335_389)) |
