@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -20,5 +20,6 @@
 | [0.732.915.8](0.732.915.8%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%28con%20All.%20e%20Scambio%20di%20lettere%29.md) | Accordo del 28 gennaio 1986 tra il Governo della Confederazione Svizzera e il Governo dell'Australia concernente l'impiego pacifico dell'energia nucleare (con All. e Scambio di lettere) |  | 1988-07-27 | 1988-07-27 ([RU 1988 1385](https://fedlex.data.admin.ch/eli/oc/1988/1385_1385_1385)) |
 | [0.732.923.2](0.732.923.2%20Accordo%20di%20cooperazione%20con%20il%20Governo%20del%20Canada%20concernente%20gli%20usi%E2%80%A6%20%28con%20All.%20e%20Scambi%20di%20lettere%29.md) | Accordo di cooperazione del 22 dicembre 1987 tra il Consiglio federale svizzero e il Governo del Canada concernente gli usi pacifici dell'energia nucleare (con All. e Scambi di lettere) |  | 1989-06-13 | 1989-06-13 ([RU 1989 1547](https://fedlex.data.admin.ch/eli/oc/1989/1547_1547_1547)) |
 | [0.732.924.9](0.732.924.9%20Accordo%20di%20cooperazione%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%28con%20All.%29.md) | Accordo del 12 novembre 1986 di cooperazione tra il Governo della Confederazione Svizzera e il Governo della Repubblica popolare di Cina per l'impiego pacifico dell'energia nucleare (con All.) |  | 1988-08-15 | 1988-08-15 ([RU 1988 1385](https://fedlex.data.admin.ch/eli/oc/1988/1385_1385_1385)) |
+| [0.732.934.9](0.732.934.9%20Accordo%20di%20cooperazione%20con%20il%20Governo%20della%20Repubblica%20francese%E2%80%A6%20%28con%20All.%20e%20Scambio%20di%20lettere%29.md) | Accordo di cooperazione del 5 dicembre 1988 tra il Consiglio federale svizzero e il Governo della Repubblica francese relativo all'impiego pacifico dell'energia nucleare (con All. e Scambio di lettere) |  | 1990-12-01 | 1990-12-01 ([RU 1990 1814](https://fedlex.data.admin.ch/eli/oc/1990/1814_1814_1814)) |
 | [0.732.934.93](0.732.934.93%20Scambio%20di%20lettere%20con%20la%20Francia%20relativo%20alla%20creazione%20di%20una%20%C2%ABCommissione%20mista%E2%80%A6%20%281989%29.md) | Scambio di lettere del 30 novembre 1989 tra la Svizzera e la Francia relativo alla creazione di una «Commissione mista franco-svizzera di sicurezza nucleare» |  | 1989-11-30 | 1989-11-30 ([RU 1990 246](https://fedlex.data.admin.ch/eli/oc/1990/246_246_246)) |
 | [0.732.977.2](0.732.977.2%20Accordo%20con%20il%20Governo%20delle%20Repubbliche%20Socialiste%20Sovietiche%20per%20la%20cooperazione%20nell%27impiego%E2%80%A6%20%281990%29.md) | Accordo del 6 aprile 1990 tra il Consiglio federale svizzero e il Governo delle Repubbliche Socialiste Sovietiche per la cooperazione nell'impiego pacifico dell'energia nucleare |  | 1990-04-18 | 1990-04-18 ([RU 1990 1761](https://fedlex.data.admin.ch/eli/oc/1990/1761_1761_1761)) |
