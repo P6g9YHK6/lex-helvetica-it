@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -15,4 +15,5 @@
 | [814.018](814.018%20Ordinanza%20relativa%20alla%20tassa%20d%27incentivazione%20sui%20composti%20organici%20volatili%20%28OCOV%29.md) | Ordinanza del 12 novembre 1997 relativa alla tassa d'incentivazione sui composti organici volatili (OCOV) | OCOV | 1998-01-01 | 2002-12-01 ([RU 2002 3117](https://fedlex.data.admin.ch/eli/oc/2002/457)) |
 | [814.018.21](814.018.21%20Ordinanza%20sull%E2%80%99indennit%C3%A0%20versata%20ai%20Cantoni%20per%20il%20loro%20sostegno%20nell%E2%80%99esecuzione%20dell%E2%80%99ordinanza%E2%80%A6.md) | Ordinanza sull’indennità versata ai Cantoni per il loro sostegno nell’esecuzione dell’ordinanza relativa alla tassa d’incentivazione sui composti organici volatili |  | 2000-03-01 | 2000-03-01 ([RU 2000 986](https://fedlex.data.admin.ch/eli/oc/2000/149)) |
 | [814.018.22](814.018.22%20Ordinanza%20sulla%20commissione%20peritale%20per%20la%20tassa%20d%27incentivazione%20sui%20composti%20organici%20volatili.md) | Ordinanza del 15 febbraio 2000 sulla commissione peritale per la tassa d'incentivazione sui composti organici volatili |  | 2000-03-01 | 2000-03-01 ([RU 2000 988](https://fedlex.data.admin.ch/eli/oc/2000/150)) |
+| [814.019](814.019%20Ordinanza%20relativa%20alla%20tassa%20d%27incentivazione%20sull%27olio%20da%20riscaldamento%20%C2%ABextra%20leggero%C2%BB%20con%20un%E2%80%A6%20%28OHEL%29.md) | Ordinanza del 12 novembre 1997 relativa alla tassa d'incentivazione sull'olio da riscaldamento «extra leggero» con un tenore di zolfo superiore allo 0,1 per cento (OHEL) | OHEL | 1998-01-01 | 2002-12-01 ([RU 2002 3119](https://fedlex.data.admin.ch/eli/oc/2002/458)) |
 | [814.076](814.076%20Ordinanza%20che%20designa%20le%20organizzazioni%20di%20protezione%20dell%27ambiente%20nonch%C3%A9%20di%20protezione%E2%80%A6%20%28ODO%29.md) | Ordinanza del 27 giugno 1990 che designa le organizzazioni di protezione dell'ambiente nonché di protezione della natura e del paesaggio legittimate a ricorrere (ODO) | ODO | 1990-08-01 | 2000-12-01 ([RU 2000 2671](https://fedlex.data.admin.ch/eli/oc/2000/435)) |
