@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.211.112.416.3](0.211.112.416.3%20Accordo%20con%20la%20Repubblica%20d%27Austria%20su%20l%27abolimento%20della%20legalizzazione%2C%20lo%20scambio%20di%20atti%E2%80%A6%20%28con%20All.%29.md) | Accordo del 26 aprile 1962 tra la Confederazione Svizzera e la Repubblica d'Austria su l'abolimento della legalizzazione, lo scambio di atti dello stato civile e il rilascio di certificati di capacità al matrimonio (con All.) |  | 1963-02-01 | 1976-08-24 ([RU 1976 1705](https://fedlex.data.admin.ch/eli/oc/1976/1705_1705_1705)) |
 | [0.211.112.417.2](0.211.112.417.2%20Dichiarazione%20con%20il%20Belgio%20relativa%20alla%20legalizzazione%20degli%20atti%20di%20stato%20civile%20%281925%29.md) | Dichiarazione del 3 settembre 1925 fra la Svizzera ed il Belgio relativa alla legalizzazione degli atti di stato civile |  | 1925-11-01 | 1925-11-01 ([RU 41 649](https://fedlex.data.admin.ch/eli/oc/41/633_655_649)) |
 | [0.211.112.417.21](0.211.112.417.21%20Dichiarazione%20addizionale%20%281935%29.md) | Dichiarazione addizionale del 6 agosto 1935 |  | 1935-11-28 | 1935-11-28 ([RU 51 712](https://fedlex.data.admin.ch/eli/oc/51/608_620_712)) |
 | [0.211.112.434.9](0.211.112.434.9%20Dichiarazione%20con%20la%20Francia%20relativa%20al%20rilascio%20di%20atti%20dello%20stato%20civile%20%281937%29.md) | Dichiarazione del 3 dicembre 1937 tra la Svizzera e la Francia relativa al rilascio di atti dello stato civile |  | 1938-01-01 | 1938-01-01 ([RU 54 41](https://fedlex.data.admin.ch/eli/oc/54/39_39_41)) |
