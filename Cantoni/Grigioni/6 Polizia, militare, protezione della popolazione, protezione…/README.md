@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [61](61%20Polizia/) | Polizia | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="61%20Polizia/613%20Corpo%20di%20polizia/">613</a> Corpo di polizia (1)</details> |
+| [62](62%20Militare/) | Militare | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="62%20Militare/620.200%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sulla%20tassa%20d%27esenzione%20dal%20servizio%20militare.md">620.200</a> Ordinanza d&#x27;esecuzione della legge federale sulla tassa d&#x27;esenzione dal servizio militare</details> |
