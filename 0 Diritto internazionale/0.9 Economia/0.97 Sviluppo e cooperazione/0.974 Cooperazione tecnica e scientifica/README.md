@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
+![Atti: 35](https://img.shields.io/badge/Atti-35-A3261F)
 
 ## Settori
 
@@ -47,3 +47,4 @@
 | [0.974.272.9](0.974.272.9%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Tagikistan%20riguardo%20la%20cooperazione%20tecnica%E2%80%A6%20%281999%29.md) | Accordo del 19 ottobre 1999 tra il Consiglio federale svizzero e il Governo della Repubblica del Tagikistan riguardo la cooperazione tecnica e finanziaria e aiuto umanitario |  | 2000-11-15 | 2000-11-15 ([RU 2002 27](https://fedlex.data.admin.ch/eli/oc/2002/7)) |
 | [0.974.273.2](0.974.273.2%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20Unita%20di%20Tanzania%20%281966%29.md) | Accordo di cooperazione tecnica e scientifica del 21 ottobre 1966 tra la Confederazione Svizzera e la Repubblica Unita di Tanzania |  | 1966-10-21 | 1966-10-21 ([RU 1967 1189](https://fedlex.data.admin.ch/eli/oc/1967/1155_1195_1189)) |
 | [0.974.275.8](0.974.275.8%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20tunisina%20%281972%29.md) | Accordo di cooperazione tecnica e scientifica del 27 ottobre 1972 tra la Confederazione Svizzera e la Repubblica tunisina |  | 1973-09-11 | 1973-09-11 ([RU 1973 1722](https://fedlex.data.admin.ch/eli/oc/1973/1722_1722_1722)) |
+| [0.974.278.9](0.974.278.9%20Accordo%20quadro%20fra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%E2%80%A6%20%282002%29.md) | Accordo quadro del 7 giugno 2002 fra il Governo della Confederazione Svizzera e il Governo della Repubblica socialista del Vietnam concernente la cooperazione allo sviluppo |  | 2002-09-12 | 2002-09-12 ([RU 2003 3300](https://fedlex.data.admin.ch/eli/oc/2003/457)) |
