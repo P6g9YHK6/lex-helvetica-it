@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Settori
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | [80](80%20Sanit%C3%A0/) | Sanità | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="80%20Sanit%C3%A0/805%20Servizi%20medici/">805</a> Servizi medici (1)</details> |
 | [81](81%20Ospedali%2C%20professioni%20sanitarie/) | Ospedali, professioni sanitarie | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="81%20Ospedali%2C%20professioni%20sanitarie/811%20Stabilimenti%20ospedalieri/">811</a> Stabilimenti ospedalieri (4)<br>📂 <a href="81%20Ospedali%2C%20professioni%20sanitarie/813%20Professioni%20sanitarie/">813</a> Professioni sanitarie (2)</details> |
-| [82](82%20Misure%20sanitarie/) | Misure sanitarie | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="82%20Misure%20sanitarie/821%20Lotta%20contro%20le%20malattie/">821</a> Lotta contro le malattie (1)<br>📂 <a href="82%20Misure%20sanitarie/824%20Derrate%20alimentari%20e%20oggetti%20d%E2%80%99uso/">824</a> Derrate alimentari e oggetti d’uso (1)<br>📂 <a href="82%20Misure%20sanitarie/826%20Rifiuti%20di%20origine%20animale/">826</a> Rifiuti di origine animale (1)</details> |
+| [82](82%20Misure%20sanitarie/) | Misure sanitarie | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="82%20Misure%20sanitarie/821%20Lotta%20contro%20le%20malattie/">821</a> Lotta contro le malattie (2)<br>📂 <a href="82%20Misure%20sanitarie/824%20Derrate%20alimentari%20e%20oggetti%20d%E2%80%99uso/">824</a> Derrate alimentari e oggetti d’uso (1)<br>📂 <a href="82%20Misure%20sanitarie/826%20Rifiuti%20di%20origine%20animale/">826</a> Rifiuti di origine animale (1)</details> |
 | [83](83%20Protezione%20dell%27ambiente/) | Protezione dell'ambiente | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="83%20Protezione%20dell%27ambiente/832%20Rifiuti/">832</a> Rifiuti (1)<br>📂 <a href="83%20Protezione%20dell%27ambiente/833%20Protezione%20delle%20acque/">833</a> Protezione delle acque (3)<br>📂 <a href="83%20Protezione%20dell%27ambiente/835%20Protezione%20dagli%20incendi/">835</a> Protezione dagli incendi (1)<br>📂 <a href="83%20Protezione%20dell%27ambiente/836%20Sostanze%20pericolose/">836</a> Sostanze pericolose (1)</details> |
 | [84](84%20Lavoro/) | Lavoro | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="84%20Lavoro/843%20Protezione%20dei%20lavoratori/">843</a> Protezione dei lavoratori (2)</details> |
 | [85](85%20Assicurazioni%20sociali/) | Assicurazioni sociali | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="85%20Assicurazioni%20sociali/851%20Assicurazione%20vecchiaia%20e%20superstiti%2C%20invalidit%C3%A0/">851</a> Assicurazione vecchiaia e superstiti, invalidità (1)<br>📂 <a href="85%20Assicurazioni%20sociali/857%20Assicurazione%20contro%20la%20disoccupazione/">857</a> Assicurazione contro la disoccupazione (1)</details> |
