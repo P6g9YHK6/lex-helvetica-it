@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 115](https://img.shields.io/badge/Atti-115-A3261F)
+![Atti: 116](https://img.shields.io/badge/Atti-116-A3261F)
 
 ## Settori
 
@@ -75,6 +75,7 @@
 | [0.142.113.721](0.142.113.721%20Convenzione%20di%20domicilio%20e%20di%20protezione%20giuridica%20con%20la%20Grecia%20%281927%29.md) | Convenzione di domicilio e di protezione giuridica del 1<sup>o</sup> dicembre 1927 tra la Svizzera e la Grecia |  | 1928-11-30 | 1928-11-30 ([RU 44 854](https://fedlex.data.admin.ch/eli/oc/44/808_866_854)) |
 | [0.142.113.722](0.142.113.722%20Scambio%20di%20lettere%20con%20la%20Grecia%20concernente%20il%20trattamento%20amministrativo%20dei%20rispettivi%E2%80%A6%20%281992%29.md) | Scambio di lettere del 12 marzo 1992 tra la Svizzera e la Grecia concernente il trattamento amministrativo dei rispettivi cittadini dopo una dimora regolare e ininterrotta di cinque anni |  | 1992-07-01 | 1992-07-01 ([RU 1992 1550](https://fedlex.data.admin.ch/eli/oc/1992/1550_1550_1550)) |
 | [0.142.114.162](0.142.114.162%20Accordo%20con%20il%20Governo%20della%20Regione%20amministrativa%20speciale%20di%20Hong%20Kong%20della%20Repubblica%E2%80%A6%20%282000%29.md) | Accordo del 31 marzo 2000 tra il Consiglio federale svizzero e il Governo della Regione amministrativa speciale di Hong Kong della Repubblica popolare cinese (HKSAR) concernente la soppressione reciproca dell'obbligo del visto |  | 2000-05-01 | 2000-05-01 ([RU 2001 145](https://fedlex.data.admin.ch/eli/oc/2001/37)) |
+| [0.142.114.169](0.142.114.169%20Accordo%20con%20il%20Governo%20della%20Regione%20amministrativa%20speciale%20di%20Hong%20Kong%2C%20Repubblica%E2%80%A6%20%28con%20all.%29.md) | Accordo del 31 marzo 2000 tra il Consiglio federale svizzero e il Governo della Regione amministrativa speciale di Hong Kong, Repubblica popolare di Cina concernente la riammissione di persone in situazione irregolare (con all.) |  | 2000-05-01 | 2000-05-01 ([RU 2001 457](https://fedlex.data.admin.ch/eli/oc/2001/91)) |
 | [0.142.114.182](0.142.114.182%20Scambio%20di%20note%20con%20l%27Ungheria%20concernente%20la%20soppressione%20reciproca%20del%20visto%20%281990%29.md) | Scambio di note del 7 agosto 1990 tra la Svizzera e l'Ungheria concernente la soppressione reciproca del visto |  | 1990-08-22 | 2000-04-08 ([RU 2003 626](https://fedlex.data.admin.ch/eli/oc/2003/126)) |
 | [0.142.114.189](0.142.114.189%20Convenzione%20tra%20il%20Governo%20federale%20svizzero%20e%20il%20Governo%20della%20Repubblica%20di%20Ungheria%E2%80%A6%20%28con%20Acc.%29.md) | Convenzione del 4 febbraio 1994 tra il Governo federale svizzero e il Governo della Repubblica di Ungheria concernente la riaccettazione e la consegna di persone al confine nazionale  (con Acc.) |  | 1995-06-08 | 1995-06-08 ([RU 1995 3958](https://fedlex.data.admin.ch/eli/oc/1995/3958_3958_3958)) |
 | [0.142.114.231](0.142.114.231%20Trattato%20di%20amicizia%20e%20di%20domicilio%20con%20Sua%20Maest%C3%A0%20il%20Re%20del%20Regno%20Unito%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Trattato di amicizia e di domicilio del 14 agosto 1948 tra la Confederazione Svizzera e Sua Maestà il Re del Regno Unito di Gran Bretagna, dell'Irlanda e dei Dominî Britannici d'oltre mare, in nome del dominio dell'India (con Protocollo finale) |  | 1949-05-05 | 1949-05-05 ([RU 1949 433](https://fedlex.data.admin.ch/eli/oc/1949/429_429_433)) |
