@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [0.353.936.72](0.353.936.72%20Scambio%20di%20note%20concernente%20l%27applicazione%20del%20Trattato%20d%27estradizione%20anglo-svizzero%20ai%E2%80%A6%20%281909%29.md) | Scambio di note del 17/23 agosto 1909 concernente l'applicazione del Trattato d'estradizione anglo-svizzero ai Protettorati britannici in Africa |  | 1909-08-23 | 1909-08-23 ([RU 12 127](https://fedlex.data.admin.ch/eli/oc/12/126_137_127)) |
 | [0.353.936.74](0.353.936.74%20Scambio%20di%20note-19%20settembre%201929%20concernente%20l%27applicazione%20del%20Trattato%20d%27estradizione%E2%80%A6%20%281929%29.md) | Scambio di note del 30 novembre 1927/19 settembre 1929 concernente l'applicazione del Trattato d'estradizione anglo-svizzero ai mandati britannici |  | 1929-09-19 | 1929-09-19 ([RU 45 607](https://fedlex.data.admin.ch/eli/oc/45/619_645_607)) |
 | [0.353.936.77](0.353.936.77%20Scambio%20di%20note%20concernente%20l%27applicazione%20del%20Trattato%20d%27estradizione%20anglo-svizzero%20ai%E2%80%A6%20%281937%29.md) | Scambio di note del 15 febbraio/16 marzo 1937 concernente l'applicazione del Trattato d'estradizione anglo-svizzero ai Protettorati dello Zanzibar e delle Isole britanniche Salomone |  | 1937-03-16 | 1937-03-16 ([RU 53 179](https://fedlex.data.admin.ch/eli/oc/53/179_179_)) |
+| [0.353.942.3](0.353.942.3%20Scambio%20di%20note-28%20febbraio%201968%20che%20conferma%20la%20validit%C3%A0%20con%20l%27India%20del%20Trattato%E2%80%A6%20%281968%29.md) | Scambio di note del 20 dicembre 1967/28 febbraio 1968 che conferma la validità tra la Svizzera e l'India del Trattato d'estradizione del 26 novembre 1880 e della Convenzione addizionale del 19 dicembre 1934 tra la Svizzera e la Gran Bretagna |  | 1968-02-28 | 1968-02-28 ([RU 2012 1147](https://fedlex.data.admin.ch/eli/oc/2012/168)) |
 | [0.353.947.2](0.353.947.2%20Scambio%20di%20note%20con%20il%20Kenia%20concernente%20il%20mantenimento%20in%20vigore%20del%20trattato%20anglo-svizzero%E2%80%A6%20%281965%29.md) | Scambio di note del 19 maggio/21 settembre 1965 tra la Svizzera e il Kenia concernente il mantenimento in vigore del trattato anglo-svizzero d'estradizione del 26 novembre 1880 |  | 1965-09-21 | 1965-09-21 ([RU 1966 949](https://fedlex.data.admin.ch/eli/oc/1966/931_957_949)) |
 | [0.353.953.2](0.353.953.2%20Scambio%20di%20note%20con%20il%20Malavi%20concernente%20il%20mantenimento%20in%20vigore%20del%20trattato%20anglo-svizzero%E2%80%A6%20%281967%29.md) | Scambio di note del 6 gennaio/19 dicembre 1967 tra la Svizzera e il Malavi concernente il mantenimento in vigore del trattato anglo-svizzero d'estradizione del 26 novembre 1880 |  | 1967-01-06 | 1967-01-06 ([RU 1968 170](https://fedlex.data.admin.ch/eli/oc/1968/162_168_170)) |
 | [0.353.961.8](0.353.961.8%20Scambio%20di%20note%20con%20l%27Uganda%20concernente%20il%20mantenimento%20in%20vigore%20del%20trattato%20anglo-svizzero%E2%80%A6%20%281965%29.md) | Scambio di note del 14 gennaio/21 settembre 1965 tra la Svizzera e l'Uganda concernente il mantenimento in vigore del trattato anglo-svizzero d'estradizione del 26 novembre 1880 |  | 1965-01-01 | 1965-01-01 ([RU 1966 949](https://fedlex.data.admin.ch/eli/oc/1966/931_957_949)) |
