@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 42](https://img.shields.io/badge/Atti-42-A3261F)
+![Atti: 43](https://img.shields.io/badge/Atti-43-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.946.281](0.946.281%20Accordo%20internazionale%20relativo%20all%27esportazione%20delle%20pelli%20%28con%20Protocollo%20verb.%29.md) | Accordo internazionale dell'11 luglio 1928 relativo all'esportazione delle pelli (con Protocollo verb.) |  | 1929-10-01 | 1929-10-01 ([RU 45 431](https://fedlex.data.admin.ch/eli/oc/45/445_470_431)) |
 | [0.946.282](0.946.282%20Accordo%20internazionale%20relativo%20all%27esportazione%20delle%20ossa%20%28con%20Proc.%20verb.%29.md) | Accordo internazionale dell'11 luglio 1928 relativo all'esportazione delle ossa (con Proc. verb.) |  | 1929-10-01 | 1929-10-01 ([RU 45 438](https://fedlex.data.admin.ch/eli/oc/45/452_477_438)) |
+| [0.946.291.362.1](0.946.291.362.1%20Regolamento%20di%20procedura%20della%20Commissione%20arbitrale%20per%20la%20liquidazione%20del%20vecchio%20clearing%E2%80%A6%20%281958%29.md) | Regolamento del 27 giugno 1958 di procedura della Commissione arbitrale per la liquidazione del vecchio clearing germano-svizzero |  | 1958-09-01 | 1958-09-01 ([RU 1958 689](https://fedlex.data.admin.ch/eli/oc/1958/660_690_689)) |
 | [0.946.291.363](0.946.291.363%20Accordo%20con%20la%20Repubblica%20federale%20di%20Germania%20sulla%20perequazione%20degli%20oneri%20in%20Germania%20%281952%29.md) | Accordo del 26 agosto 1952 tra la Confederazione Svizzera e la Repubblica federale di Germania sulla perequazione degli oneri in Germania |  | 1953-03-19 | 1953-03-19 ([RU 1953 134](https://fedlex.data.admin.ch/eli/oc/1953/134_134_134)) |
 | [0.946.291.364](0.946.291.364%20Accordo%20sui%20debiti%20esterni%20germanici%20%281953%29.md) | Accordo del 27 febbraio 1953 sui debiti esterni germanici |  | 1953-12-31 | 1953-12-31 ([RU 1954 1](https://fedlex.data.admin.ch/eli/oc/1954/1_1_1)) |
 | [0.946.291.364.1](0.946.291.364.1%20Accordo%20concernente%20il%20Regolamento%20dei%20Debiti%20fondiari%20in%20franchi%20svizzeri%20%281953%29.md) | Accordo del 23 febbraio 1953 concernente il Regolamento dei Debiti fondiari in franchi svizzeri |  | 1953-02-23 | 1953-02-23 ([RU 1954 1311](https://fedlex.data.admin.ch/eli/oc/1954/140_142_1311)) |
