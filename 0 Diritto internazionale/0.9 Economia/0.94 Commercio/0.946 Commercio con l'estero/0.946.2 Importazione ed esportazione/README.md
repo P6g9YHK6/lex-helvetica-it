@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 103](https://img.shields.io/badge/Atti-103-A3261F)
+![Atti: 104](https://img.shields.io/badge/Atti-104-A3261F)
 
 ## Atti
 
@@ -23,6 +23,7 @@
 | [0.946.291.541](0.946.291.541%20Accordo%20di%20commercio%20e%20di%20pagamenti%20con%20la%20Repubblica%20Argentina%20%281957%29.md) | Accordo di commercio e di pagamenti del 25 novembre 1957 fra la Confederazione Svizzera e la Repubblica Argentina |  | 1957-11-26 | 1957-11-26 ([RU 1958 42](https://fedlex.data.admin.ch/eli/oc/1958/38_38_42)) |
 | [0.946.291.561](0.946.291.561%20Accordo%20di%20commercio%20e%20di%20cooperazione%20economica%20con%20il%20Governo%20della%20Repubblica%20di%20Armenia%20%281998%29.md) | Accordo di commercio e di cooperazione economica del 19 novembre 1998 tra il Consiglio federale svizzero e il Governo della Repubblica di Armenia |  | 2000-01-01 | 2000-01-01 ([RU 2001 50](https://fedlex.data.admin.ch/eli/oc/2001/10)) |
 | [0.946.291.631](0.946.291.631%20Accordo%20con%20la%20Repubblica%20d%27Austria%20concernente%20gli%20scambi%20commerciali%20e%20il%20servizio%E2%80%A6%20%281954%29.md) | Accordo del 15 settembre 1954 tra la Confederazione Svizzera e la Repubblica d'Austria concernente gli scambi commerciali e il servizio dei pagamenti |  | 1954-09-15 | 1954-09-15 ([RU 1954 901](https://fedlex.data.admin.ch/eli/oc/1954/981_1005_901)) |
+| [0.946.291.641](0.946.291.641%20Accordo%20di%20commercio%20e%20di%20cooperazione%20economica%20con%20il%20Governo%20della%20Repubblica%E2%80%A6%20%28con%20all.%29.md) | Accordo del 30 ottobre 2000 di commercio e di cooperazione economica tra il Consiglio federale svizzero e il Governo della Repubblica dell'Azerbaigian (con all.) |  | 2001-08-01 | 2001-08-01 ([RU 2003 1258](https://fedlex.data.admin.ch/eli/oc/2003/216)) |
 | [0.946.291.691](0.946.291.691%20Accordo%20di%20commercio%20e%20di%20cooperazione%20economica%20con%20la%20Repubblica%20di%20Bielorussia%20%281993%29.md) | Accordo di commercio e di cooperazione economica del 28 maggio 1993 tra la Confederazione Svizzera e la Repubblica di Bielorussia |  | 1994-08-01 | 1994-08-01 ([RU 1995 1192](https://fedlex.data.admin.ch/eli/oc/1995/1192_1192_1192)) |
 | [0.946.291.721](0.946.291.721%20Trattato%20di%20commercio%20con%20l%27Unione%20economica%20belgo-lussemburghese%20%28con%20Proc.%20verb.%20di%20firma%29.md) | Trattato di commercio del 26 agosto 1929 tra la Svizzera e l'Unione economica belgo-lussemburghese (con Proc. verb. di firma) |  | 1930-07-15 | 1947-12-21 |
 | [0.946.291.722](0.946.291.722%20Accordo%20commerciale%20tra%20la%20Confederazione%20Svizzera%2C%20da%20una%20parte%2C%20il%20Regno%20dei%20Paesi%20Bassi%E2%80%A6%20%281957%29.md) | Accordo commerciale del 21 giugno 1957 tra la Confederazione Svizzera, da una parte, il Regno dei Paesi Bassi e l'Unione economica belgo-lussemburghese, dall'altra |  | 1957-04-01 | 1993-04-01 ([RU 1992 2070](https://fedlex.data.admin.ch/eli/oc/1992/2070_2070_2070)) |
