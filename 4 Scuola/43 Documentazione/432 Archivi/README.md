@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Settori
 
@@ -15,4 +15,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [432.41](432.41%20Legge%20federale%20concernente%20la%20partecipazione%20e%20l%27aiuto%20finanziario%20alla%20Fondazione%20del%20Museo%E2%80%A6.md) | Legge federale del 5 ottobre 2001 concernente la partecipazione e l'aiuto finanziario alla Fondazione del Museo internazionale della Croce Rossa e della Mezzaluna Rossa |  | 2002-08-01 | 2002-08-01 ([RU 2002 1902](https://fedlex.data.admin.ch/eli/oc/2002/282)) |
 | [432.51](432.51%20Decreto%20federale%20sul%20versamento%20di%20un%20aiuto%20finanziario%20al%20Museo%20svizzero%20dei%20trasporti%20%281998%29.md) | Decreto federale del 18 dicembre 1998 sul versamento di un aiuto finanziario al Museo svizzero dei trasporti |  | 1999-07-01 | 1999-07-01 ([RU 1999 1703](https://fedlex.data.admin.ch/eli/oc/1999/261)) |
