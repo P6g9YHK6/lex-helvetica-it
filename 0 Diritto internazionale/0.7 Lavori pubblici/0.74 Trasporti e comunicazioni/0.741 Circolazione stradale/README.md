@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 79](https://img.shields.io/badge/Atti-79-A3261F)
+![Atti: 78](https://img.shields.io/badge/Atti-78-A3261F)
 
 ## Atti
 
@@ -83,7 +83,6 @@
 | [0.741.619.741](0.741.619.741%20Accordo%20con%20il%20Governo%20della%20Repubblica%20socialista%20di%20Cecoslovacchia%E2%80%A6%20%28con%20Protocollo%20d%27applicazione%29.md) | Accordo del 17 dicembre 1975 tra il Consiglio federale svizzero e il Governo della Repubblica socialista di Cecoslovacchia concernente i trasporti internazionali di persone e di merci su strada (con Protocollo d'applicazione) |  | 1976-01-15 | 1998-01-26 ([RU 2000 2072](https://fedlex.data.admin.ch/eli/oc/2000/314)) |
 | [0.741.619.758](0.741.619.758%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Tunisina%20concernente%20i%20trasporti%20su%20strada%20%281981%29.md) | Accordo del 12 gennaio 1981 tra il Consiglio federale svizzero e il Governo della Repubblica Tunisina concernente i trasporti su strada |  | 1981-09-11 | 1981-09-11 ([RU 1981 1702](https://fedlex.data.admin.ch/eli/oc/1981/1702_1702_1702)) |
 | [0.741.619.763](0.741.619.763%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Turchia%20concernente%20i%20trasporti%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 18 agosto 1977 tra il Consiglio federale svizzero e il Governo della Repubblica di Turchia concernente i trasporti internazionali su strada (con Protocollo) |  | 1978-08-04 | 1985-11-07 ([RU 1985 1937](https://fedlex.data.admin.ch/eli/oc/1985/1937_1937_1937)) |
-| [0.741.619.763.1](0.741.619.763.1%20Scambio%20di%20note%20con%20la%20Repubblica%20di%20Turchia%20concernente%20l%27attribuzione%20di%20contingenti%E2%80%A6%20%282003%29.md) | Scambio di note del 19 febbraio/18 marzo 2003 tra la Confederazione Svizzera e la Repubblica di Turchia concernente l'attribuzione di contingenti per i veicoli stradali con un peso totale di 40 tonnellate |  | 2003-03-18 | 2003-03-18 ([RU 2003 4421](https://fedlex.data.admin.ch/eli/oc/2003/662)) |
 | [0.741.619.767](0.741.619.767%20Accordo%20con%20il%20Gabinetto%20dei%20Ministri%20dell%27Ucraina%20relativo%20ai%20trasporti%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 30 ottobre 2000 tra il Consiglio federale svizzero e il Gabinetto dei Ministri dell'Ucraina relativo ai trasporti transfrontalieri su strada di persone e merci (con Protocollo) |  | 2002-02-18 | 2002-02-18 ([RU 2003 3224](https://fedlex.data.admin.ch/eli/oc/2003/435)) |
 | [0.741.621](0.741.621%20Accordo%20relativo%20al%20trasporto%20internazionale%20su%20strada%20delle%20merci%20pericolose%20%28ADR%29.md) | Accordo del 30 settembre 1957 relativo al trasporto internazionale su strada delle merci pericolose (ADR) | ADR | 1972-07-20 | 2005-01-01 ([RU 2004 5201](https://fedlex.data.admin.ch/eli/oc/2004/800)) |
 | [0.741.751.4](0.741.751.4%20Scambio%20di%20note-19%20febbraio%201996%20con%20il%20Liechtenstein%20concernente%20la%20riscossione%20di%20una%E2%80%A6%20%28con%20Lettera%29.md) | Scambio di note del 22 dicembre 1995/19 febbraio 1996 tra la Svizzera e il Liechtenstein concernente la riscossione di una tassa sul traffico pesante e di una tassa per l'utilizzazione delle strade nazionali (con Lettera) |  | 1996-02-19 | 2001-01-01 ([RU 2001 826](https://fedlex.data.admin.ch/eli/oc/2001/112)) |
