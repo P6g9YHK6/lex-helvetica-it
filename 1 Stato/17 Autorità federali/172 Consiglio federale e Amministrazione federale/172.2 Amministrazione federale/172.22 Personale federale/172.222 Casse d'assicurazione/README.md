@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [172.222.012](172.222.012%20Ordinanza%20concernente%20la%20delega%20di%20competenze%20alla%20Cassa%20pensioni%20della%20Confederazione%20PUBLICA.md) | Ordinanza del 27 giugno 2001 concernente la delega di competenze alla Cassa pensioni della Confederazione PUBLICA |  | 2001-08-01 | 2001-08-01 ([RU 2001 1973](https://fedlex.data.admin.ch/eli/oc/2001/298)) |
 | [172.222.020](172.222.020%20Ordinanza%20sull%27assicurazione%20degli%20impiegati%20dell%27Amministrazione%20federale%20nella%20Cassa%20pensioni%E2%80%A6%20%28OAIP%29.md) | Ordinanza del 18 dicembre 2002 sull'assicurazione degli impiegati dell'Amministrazione federale nella Cassa pensioni della Confederazione PUBLICA (OAIP) | OAIP | 2003-06-01 | 2003-06-01 ([RU 2003 241](https://fedlex.data.admin.ch/eli/oc/2003/38)) |
 | [172.222.021](172.222.021%20Ordinanza%20sull%27assicurazione%20del%20personale%20del%20settore%20dei%20politecnici%20federali%E2%80%A6%20%28OAIP%20settore%20dei%20PF%29.md) | Ordinanza del 19 settembre 2002 sull'assicurazione del personale del settore dei politecnici federali nella Cassa pensioni della Confederazione PUBLICA (OAIP settore dei PF) |  | 2003-06-01 | 2003-06-01 ([RU 2002 4153](https://fedlex.data.admin.ch/eli/oc/2002/669)) |
+| [172.222.023](172.222.023%20Ordinanza%20concernente%20il%20fondo%20di%20soccorso%20del%20personale%20federale%20%28OFSPers%29.md) | Ordinanza del 18 dicembre 2002 concernente il fondo di soccorso del personale federale (OFSPers) | OFSPers | 2003-06-01 | 2003-06-01 ([RU 2003 299](https://fedlex.data.admin.ch/eli/oc/2003/58)) |
 | [172.222.032](172.222.032%20Ordinanza%20sulla%20Commissione%20della%20Cassa%20pensioni%20della%20Confederazione%20PUBLICA%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 29 agosto 2001 sulla Commissione della Cassa pensioni della Confederazione PUBLICA (Ordinanza sulla Commissione della Cassa PUBLICA) |  | 2001-10-01 | 2002-01-01 ([RU 2001 3048](https://fedlex.data.admin.ch/eli/oc/2001/455)) |
 | [172.222.034.1](172.222.034.1%20Ordinanza%20concernente%20l%27assicurazione%20nel%20piano%20di%20base%20della%20Cassa%20pensioni%E2%80%A6%20%28OCPC%201%29.md) | Ordinanza del 25 aprile 2001 concernente l'assicurazione nel piano di base della Cassa pensioni della Confederazione (OCPC 1) | OCPC 1 | 2002-01-01 | 2002-08-01 ([RU 2002 2667](https://fedlex.data.admin.ch/eli/oc/2002/371)) |
 | [172.222.034.2](172.222.034.2%20Ordinanza%20concernente%20l%27assicurazione%20nel%20piano%20complementare%20della%20Cassa%20pensioni%E2%80%A6%20%28OCPC%202%29.md) | Ordinanza del 25 aprile 2001 concernente l'assicurazione nel piano complementare della Cassa pensioni della Confederazione (OCPC 2) | OCPC 2 | 2002-01-01 | 2002-08-01 ([RU 2002 2669](https://fedlex.data.admin.ch/eli/oc/2002/372)) |
