@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -22,3 +22,4 @@
 | [350.410](350.410%20Disposizioni%20esecutive%20della%20convenzione%20dei%20Cantoni%20della%20Svizzera%20orientale%20concernente%E2%80%A6.md) | Disposizioni esecutive della convenzione dei Cantoni della Svizzera orientale concernente l'esecuzione delle pene e delle misure privative della libertà personale |  | 1995-11-17 | 1995-11-17 |
 | [350.450](350.450%20Ordinanza%20sulla%20custodia%20e%20il%20trattamento%20degli%20imputati%20in%20carcere%20preventivo.md) | Ordinanza sulla custodia e il trattamento degli imputati in carcere preventivo |  | 1995-05-01 | 1995-05-01 |
 | [350.460](350.460%20Ordinanza%20sull%27esecuzione%20giudiziaria%20nel%20Cantone%20dei%20Grigioni.md) | Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni | Ordinanza sull'esecuzione giudiziaria | 1995-06-01 | 1995-06-01 |
+| [350.490](350.490%20Ordinanza%20sulla%20procedura%20penale%20amministrativa.md) | Ordinanza sulla procedura penale amministrativa |  | 2000-04-01 | 2000-04-01 |
