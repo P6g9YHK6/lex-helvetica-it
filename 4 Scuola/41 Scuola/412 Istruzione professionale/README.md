@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 246](https://img.shields.io/badge/Atti-246-A3261F)
+![Atti: 245](https://img.shields.io/badge/Atti-245-A3261F)
 
 ## Atti
 
@@ -228,7 +228,6 @@
 | [412.101.222.32](412.101.222.32%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Soffiatrice%20di%20vetro%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 14 dicembre 2018 sulla formazione professionale di base Soffiatrice di vetro per apparecchiature scientifiche/Soffiatore di vetro per apparecchiature scientifiche con attestato federale di capacità (AFC) |  | 2019-03-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.33](412.101.222.33%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 30 agosto 2019 sulla formazione professionale di base Tappezziera-decoratrice/Tappezziere-decoratore con attestato federale di capacità (AFC) |  | 2020-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.34](412.101.222.34%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Carrozziera%20riparatrice-Carrozziere%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 22 marzo 2021 sulla formazione professionale di base Carrozziera riparatrice / Carrozziere riparatore con attestato federale di capacità (AFC) |  | 2022-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
-| [412.101.222.35](412.101.222.35%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Informatica%20aziendale-Informatico%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 14 maggio 2021 sulla formazione professionale di base Informatica aziendale / Informatico aziendale con attestato federale di capacità (AFC) |  | 2021-07-01 | 2024-01-01 ([RU 2023 741](https://fedlex.data.admin.ch/eli/oc/2023/741)) |
 | [412.101.222.36](412.101.222.36%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Allestitrice%20di%20prodotti%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 14 luglio 2021 sulla formazione professionale di base Allestitrice di prodotti stampati / Allestitore di prodotti stampati con attestato federale di capacità (AFC) |  | 2022-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.37](412.101.222.37%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Tecnologa%20di%20rilegatura-Tecnologo%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 14 luglio 2021 sulla formazione professionale di base Tecnologa di rilegatura / Tecnologo di rilegatura con attestato federale di capacità (AFC) |  | 2022-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.38](412.101.222.38%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Capitana%20della%20navigazione%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 15 luglio 2022 sulla formazione professionale di base Capitana della navigazione interna / Capitano della navigazione interna con attestato federale di capacità (AFC) |  | 2022-08-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
