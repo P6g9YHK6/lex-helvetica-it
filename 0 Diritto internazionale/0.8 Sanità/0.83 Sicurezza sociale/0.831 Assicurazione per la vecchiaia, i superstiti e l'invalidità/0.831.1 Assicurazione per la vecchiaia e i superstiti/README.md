@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 48](https://img.shields.io/badge/Atti-48-A3261F)
+![Atti: 49](https://img.shields.io/badge/Atti-49-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [0.831.108](0.831.108%20Convenzione%20europea%20concernente%20la%20protezione%20sociale%20degli%20agricoltori%20%28con%20All.%29.md) | Convenzione europea del 6 maggio 1974 concernente la protezione sociale degli agricoltori (con All.) |  | 1977-06-17 | 1989-07-01 ([RU 1975 2239](https://fedlex.data.admin.ch/eli/oc/1975/2240_2239_2239)) |
 | [0.831.109.136.1](0.831.109.136.1%20Convenzione%20con%20la%20Repubblica%20federale%20di%20Germania%20sulla%20sicurezza%20sociale%20%28con%20Protocollo%20finale%29.md) | Convenzione del 25 febbraio 1964 tra la Confederazione Svizzera e la Repubblica federale di Germania sulla sicurezza sociale (con Protocollo finale) |  | 1966-05-01 | 1990-04-01 ([RU 1966 617](https://fedlex.data.admin.ch/eli/oc/1966/601_621_617)) |
 | [0.831.109.136.11](0.831.109.136.11%20Convenzione%20completiva%20sulle%20assicurazioni%20sociali%20con%20la%20Repubblica%20federale%20di%20Germania%20%281962%29.md) | Convenzione completiva del 24 dicembre 1962 sulle assicurazioni sociali tra la Confederazione Svizzera e la Repubblica federale di Germania |  | 1963-11-17 | 1963-11-17 ([RU 1963 975](https://fedlex.data.admin.ch/eli/oc/1963/947_939_975)) |
+| [0.831.109.136.121](0.831.109.136.121%20Primo%20accordo%20completivo%20della%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20federale%E2%80%A6%20%281975%29.md) | Primo accordo completivo  del 9 settembre 1975 della Convenzione di sicurezza sociale del 25 febbraio 1964 tra la Confederazione Svizzera e la Repubblica federale di Germania |  | 1976-11-01 | 1990-04-01 ([RU 1976 2047](https://fedlex.data.admin.ch/eli/oc/1976/2047_2047_2047)) |
 | [0.831.109.136.2](0.831.109.136.2%20Convenzione%20tra%20la%20Confederazione%20Svizzera%2C%20la%20Repubblica%20federale%E2%80%A6%20%28con%20All.%20e%20Protocollo%20finale%29.md) | Convenzione del 9 dicembre 1977 tra la Confederazione Svizzera, la Repubblica federale di Germania, il Principato del Liechtenstein e la Repubblica d'Austria sulla sicurezza sociale (con All. e Protocollo finale) |  | 1980-11-01 | 1983-12-12 ([RU 1980 1606](https://fedlex.data.admin.ch/eli/oc/1980/1606_1606_1606)) |
 | [0.831.109.136.21](0.831.109.136.21%20Convenzione%20completiva%20della%20Convenzione%20tra%20la%20Repubblica%20di%20Germania%2C%20il%20Principato%E2%80%A6%20%281982%29.md) | Convenzione completiva dell'8 ottobre 1982 della Convenzione del 9 dicembre 1977 tra la Repubblica di Germania, il Principato del Liechtenstein, la Repubblica d'Austria e la Confederazione Svizzera nell'ambito della sicurezza sociale |  | 1983-12-12 | 1983-12-12 ([RU 1984 20](https://fedlex.data.admin.ch/eli/oc/1984/20_20_20)) |
 | [0.831.109.136.22](0.831.109.136.22%20Accordo%20amministrativo%20sull%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%E2%80%A6%20%281979%29.md) | Accordo amministrativo del 28 marzo 1979 sull'applicazione della Convenzione di sicurezza sociale del 9 dicembre 1977 tra la Repubblica federale di Germania, il Principato del Liechtenstein, la Repubblica d'Austria e la Confederazione Svizzera |  | 1980-11-01 | 1980-11-01 ([RU 1980 1625](https://fedlex.data.admin.ch/eli/oc/1980/1625_1625_1625)) |
