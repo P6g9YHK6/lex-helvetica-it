@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
 
 ## Atti
 
@@ -35,7 +35,6 @@
 | [172.220.113.41](172.220.113.41%20Ordinanza%20sulla%20commissione%20paritetica%20di%20riesame%20delle%20valutazioni%20delle%20funzioni%20nel%20settore%E2%80%A6.md) | Ordinanza dell' 11 aprile 2002 sulla commissione paritetica di riesame delle valutazioni delle funzioni nel settore dei PF |  | 2002-05-01 | 2002-05-01 ([RU 2002 1613](https://fedlex.data.admin.ch/eli/oc/2002/244)) |
 | [172.220.113.43](172.220.113.43%20Ordinanza%20del%20Consiglio%20dei%20PF%20sul%20rimborso%20delle%20spese%20nel%20settore%20dei%20PF.md) | Ordinanza del Consiglio dei PF dell' 11 aprile 2002 sul rimborso delle spese nel settore dei PF |  | 2002-05-01 | 2002-05-01 ([RU 2002 1616](https://fedlex.data.admin.ch/eli/oc/2002/245)) |
 | [172.220.114](172.220.114%20Ordinanza%20sul%20personale%20del%20Tribunale%20federale%20%28OPersTF%29.md) | Ordinanza del 27 agosto 2001 sul personale del Tribunale federale (OPersTF) | OPersTF | 2002-01-01 | 2004-07-01 ([RU 2004 2995](https://fedlex.data.admin.ch/eli/oc/2004/380)) |
-| [172.220.114.1](172.220.114.1%20Ordinanza%20del%20Tribunale%20federale%20concernente%20i%20giudici%E2%80%A6%20%28Ordinanza%20sui%20giudici%20istruttori%3B%20OTFGI%29.md) | Ordinanza del Tribunale federale del 10 gennaio 2002 concernente i giudici istruttori federali (Ordinanza sui giudici istruttori; OTFGI) | OTFGI | 2002-01-10 | 2002-01-10 ([RU 2002 307](https://fedlex.data.admin.ch/eli/oc/2002/66)) |
 | [172.220.115](172.220.115%20Ordinanza%20sul%20personale%20del%20Tribunale%20federale%20delle%20assicurazioni%20%28OPersTFA%29%20%282001%29.md) | Ordinanza sul personale del Tribunale federale delle assicurazioni del 23 ottobre 2001 (OPersTFA) | OPersTFA | 2002-01-01 | 2002-01-01 ([RU 2001 3287](https://fedlex.data.admin.ch/eli/oc/2001/488)) |
 | [172.220.116](172.220.116%20Ordinanza%20concernente%20l%27entrata%20in%20vigore%20della%20legge%20sul%20personale%20federale%20per%20la%20Posta%E2%80%A6.md) | Ordinanza del 21 novembre 2001 concernente l'entrata in vigore della legge sul personale federale per la Posta e il mantenimento in vigore di taluni atti legislativi (Ordinanza sull'entrata in vigore della LPers per la Posta) |  | 2002-01-01 | 2002-01-01 ([RU 2001 3292](https://fedlex.data.admin.ch/eli/oc/2001/489)) |
 | [172.220.117](172.220.117%20Ordinanza%20sui%20rapporti%20di%20lavoro%20del%20personale%20del%20Tribunale%20penale%20federale%2C%20del%20Tribunale%E2%80%A6%20%28OPersT%29.md) | Ordinanza del 26 settembre 2003 sui rapporti di lavoro del personale del Tribunale penale federale, del Tribunale amministrativo federale e del Tribunale federale dei brevetti (OPersT) | OPersT | 2003-11-01 | 2004-04-01 ([RU 2003 3669](https://fedlex.data.admin.ch/eli/oc/2003/518)) |
