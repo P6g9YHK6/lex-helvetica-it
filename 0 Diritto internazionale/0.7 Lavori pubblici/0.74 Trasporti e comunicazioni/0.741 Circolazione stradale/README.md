@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 37](https://img.shields.io/badge/Atti-37-A3261F)
+![Atti: 38](https://img.shields.io/badge/Atti-38-A3261F)
 
 ## Atti
 
@@ -34,6 +34,7 @@
 | [0.741.619.349.6](0.741.619.349.6%20Scambio%20di%20lettere%20con%20la%20Francia%20concernente%20la%20sostituzione%20d%27un%27autolinea%20alla%20ferrovia%E2%80%A6%20%281965%29.md) | Scambio di lettere del 24 luglio 1965 tra la Svizzera e la Francia concernente la sostituzione d'un'autolinea alla ferrovia Nyon-Crassier-Divonne |  | 1965-07-24 | 1965-07-24 ([RU 1965 813](https://fedlex.data.admin.ch/eli/oc/1965/815_819_813)) |
 | [0.741.619.349.7](0.741.619.349.7%20Accordo%20con%20la%20Francia%20sul%20regime%20della%20strada%20internazionale%20da%20Grand%20Lucelle%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Accordo del 29 gennaio 1937 tra la Svizzera e la Francia sul regime della strada internazionale da Grand Lucelle a Klösterli (con Protocollo finale) |  | 1938-02-05 | 1938-02-05 ([RU 54 86](https://fedlex.data.admin.ch/eli/oc/54/82_82_86)) |
 | [0.741.619.372](0.741.619.372%20Accordo%20con%20il%20Regno%20di%20Grecia%20concernente%20i%20trasporti%20internazionali%20su%20strada%20%281970%29.md) | Accordo dell'8 agosto 1970 tra la Confederazione Svizzera e il Regno di Grecia concernente i trasporti internazionali su strada |  | 1971-09-06 | 1971-09-06 ([RU 1971 1628](https://fedlex.data.admin.ch/eli/oc/1971/1628_1628_1628)) |
+| [0.741.619.418](0.741.619.418%20Accordo%20con%20il%20Governo%20della%20Repubblica%20popolare%20d%27Ungheria%20concernente%20i%20trasporti%E2%80%A6%20%281980%29.md) | Accordo del 16 gennaio 1980 tra il Consiglio federale svizzero e il Governo della Repubblica popolare d'Ungheria concernente i trasporti internazionali su strada |  | 1980-08-24 | 1992-07-30 ([RU 1999 1865](https://fedlex.data.admin.ch/eli/oc/1999/307)) |
 | [0.741.619.467](0.741.619.467%20Accordo%20con%20il%20Governo%20ascemita%20di%20Giordania%20relativo%20ai%20trasporti%20internazionali%20stradali%E2%80%A6%20%281984%29.md) | Accordo del 3 settembre 1984 tra il Consiglio federale svizzero e il Governo ascemita di Giordania relativo ai trasporti internazionali stradali di viaggiatori e di merci |  | 1987-11-23 | 1987-11-23 ([RU 1988 279](https://fedlex.data.admin.ch/eli/oc/1988/279_279_279)) |
 | [0.741.619.514.36](0.741.619.514.36%20Scambio%20di%20lettere%20concernente%20l%27estensione%20al%20Principato%20del%20Liechtenstein%20dell%27Accordo%20con%E2%80%A6%20%281979%29.md) | Scambio di lettere del 5 febbraio/10 luglio 1979 concernente l'estensione al Principato del Liechtenstein dell'Accordo del 20 dicembre 1974 tra la Svizzera e la Gran Bretagna concernente i trasporti internazionali di merci |  | 1979-07-10 | 1979-07-10 ([RU 1979 1157](https://fedlex.data.admin.ch/eli/oc/1979/1157_1157_1157)) |
 | [0.741.619.514.37](0.741.619.514.37%20Scambio%20di%20note%20concernente%20l%27estensione%20al%20Principato%20del%20Liechtenstein%20dell%27Accordo%20con%E2%80%A6%20%281979%29.md) | Scambio di note del 28 febbraio/14 aprile 1979 concernente l'estensione al Principato del Liechtenstein dell'Accordo dell'8 agosto 1970 tra la Svizzera e la Grecia concernente i trasporti internazionali su strada |  | 1979-04-14 | 1979-04-14 ([RU 1979 800](https://fedlex.data.admin.ch/eli/oc/1979/800_800_800)) |
