@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [823.20](823.20%20Legge%20federale%20concernente%20le%20misure%20collaterali%E2%80%A6%20%28Legge%20sui%20lavoratori%20distaccati%2C%20LDist%29.md) | Legge federale dell' 8 ottobre 1999 concernente le misure collaterali per i lavoratori distaccati e il controllo dei salari minimi previsti nei contratti normali di lavoro (Legge sui lavoratori distaccati, LDist) | LDist | 2003-06-01 | 2003-06-01 ([RU 2003 1370](https://fedlex.data.admin.ch/eli/oc/2003/231)) |
 | [823.21](823.21%20Ordinanza%20che%20limita%20l%27effettivo%20degli%20stranieri%20%28OLS%29.md) | Ordinanza del 6 ottobre 1986 che limita l'effettivo degli stranieri (OLS) | OLS | 1986-11-01 | 2003-01-01 ([RU 2002 4167](https://fedlex.data.admin.ch/eli/oc/2002/672)) |
