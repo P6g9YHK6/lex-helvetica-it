@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [748.0](748.0%20Legge%20federale%20sulla%20navigazione%20aerea%20%28LNA%29.md) | Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA) | LNA | 1950-06-15 | 2000-01-01 ([RU 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
 | [748.01](748.01%20Ordinanza%20sulla%20navigazione%20aerea%20%28ONA%29.md) | Ordinanza del 14 novembre 1973 sulla navigazione aerea (ONA) | ONA | 1974-01-01 | 2000-01-01 ([RU 2000 291](https://fedlex.data.admin.ch/eli/oc/2000/57)) |
 | [748.127.2](748.127.2%20Ordinanza%20concernente%20il%20personale%20di%20manutenzione%20d%E2%80%99aeromobili%20%28OPMA%29.md) | Ordinanza concernente il personale di manutenzione d’aeromobili (OPMA) | OPMA | 2000-10-01 | 2000-10-01 ([RU 2000 2412](https://fedlex.data.admin.ch/eli/oc/2000/385)) |
+| [748.127.23](748.127.23%20Ordinanza%20sugli%20istituti%20di%20formazione%20per%20il%20personale%20di%20manutenzione%20d%27aeromobili%20%28OJAR-147%29.md) | Ordinanza del 25 agosto 2000 sugli istituti di formazione per il personale di manutenzione d'aeromobili (OJAR-147) | OJAR-147 | 2000-10-01 | 2000-10-01 ([RU 2000 2424](https://fedlex.data.admin.ch/eli/oc/2000/386)) |
 | [748.127.3](748.127.3%20Ordinanza%20concernente%20le%20imprese%20di%20manutenzione%20d%E2%80%99aeromobili%20%28OJAR-145%29.md) | Ordinanza concernente le imprese di manutenzione d’aeromobili (OJAR-145) | OJAR-145 | 1996-01-01 | 2000-10-01 ([RU 2000 2407](https://fedlex.data.admin.ch/eli/oc/2000/384)) |
 | [748.128](748.128%20Ordinanza%20concernente%20la%20delimitazione%20del%20traffico%20di%20linea%20dagli%20altri%20tipi%20di%20traffico%20aereo%E2%80%A6.md) | Ordinanza dell'11 agosto 1993 concernente la delimitazione del traffico di linea dagli altri tipi di traffico aereo commerciale |  | 1993-09-01 | 1993-09-01 ([RU 1993 2417](https://fedlex.data.admin.ch/eli/oc/1993/2417_2417_2417)) |
 | [748.131.1](748.131.1%20Ordinanza%20sull%27infrastruttura%20aeronautica%20%28OSIA%29.md) | Ordinanza del 23 novembre 1994 sull'infrastruttura aeronautica (OSIA) | OSIA | 1995-01-01 | 2000-05-01 ([RU 2000 1388](https://fedlex.data.admin.ch/eli/oc/2000/218)) |
