@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [81](81%20Ospedali%2C%20professioni%20sanitarie/) | Ospedali, professioni sanitarie | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="81%20Ospedali%2C%20professioni%20sanitarie/811%20Stabilimenti%20ospedalieri/">811</a> Stabilimenti ospedalieri (3)<br>📂 <a href="81%20Ospedali%2C%20professioni%20sanitarie/813%20Professioni%20sanitarie/">813</a> Professioni sanitarie (1)</details> |
+| [81](81%20Ospedali%2C%20professioni%20sanitarie/) | Ospedali, professioni sanitarie | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="81%20Ospedali%2C%20professioni%20sanitarie/811%20Stabilimenti%20ospedalieri/">811</a> Stabilimenti ospedalieri (3)<br>📂 <a href="81%20Ospedali%2C%20professioni%20sanitarie/813%20Professioni%20sanitarie/">813</a> Professioni sanitarie (2)</details> |
 | [82](82%20Misure%20sanitarie/) | Misure sanitarie | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="82%20Misure%20sanitarie/821%20Lotta%20contro%20le%20malattie/">821</a> Lotta contro le malattie (1)</details> |
 | [83](83%20Protezione%20dell%27ambiente/) | Protezione dell'ambiente | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="83%20Protezione%20dell%27ambiente/833%20Protezione%20delle%20acque/">833</a> Protezione delle acque (2)</details> |
 | [84](84%20Lavoro/) | Lavoro | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="84%20Lavoro/843%20Protezione%20dei%20lavoratori/">843</a> Protezione dei lavoratori (2)</details> |
