@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [631](631%20Ordinamento%20generale%20delle%20dogane/) | Ordinamento generale delle dogane | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="631%20Ordinamento%20generale%20delle%20dogane/631.253.4%20Regolamento%20concernente%20la%20chiusura%20doganale%20dei%20battelli%20del%20Reno.md">631.253.4</a> Regolamento del 21 novembre 1963 concernente la chiusura doganale dei battelli del Reno<br>📄 <a href="631%20Ordinamento%20generale%20delle%20dogane/631.253.41%20Ordinanza%20che%20mette%20in%20vigore%20il%20regolamento%20concernente%20la%20chiusura%20doganale%20dei%20battelli%20del%20Reno.md">631.253.41</a> Ordinanza del 26 marzo 1965 che mette in vigore il regolamento concernente la chiusura doganale dei battelli del Reno</details> |
+| [632](632%20Tariffe%20doganali/) | Tariffe doganali | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="632%20Tariffe%20doganali/632.4%20Ordinamento%20tariffale%20secondo%20gli%20accordi%20con%20la%20CEE%2C%20la%20CE%E2%80%A6/">632.4</a> Ordinamento tariffale secondo gli accordi con la CEE, la CE e l&#x27;UE (1)</details> |
