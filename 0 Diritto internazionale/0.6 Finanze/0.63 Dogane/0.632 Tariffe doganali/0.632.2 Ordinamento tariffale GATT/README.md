@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
@@ -16,6 +16,7 @@
 | [0.632.291.722](0.632.291.722%20Scambio%20di%20lettere%20concernente%20l%27abolizione%20del%20dazio%20d%27importazione%20nel%20Benelux%20di%20talune%E2%80%A6%20%281958%29.md) | Scambio di lettere del 14 novembre 1958 concernente l'abolizione del dazio d'importazione nel Benelux di talune macchine svizzere |  | 1960-01-01 | 1960-01-01 ([RU 1959 1981](https://fedlex.data.admin.ch/eli/oc/1959/1904_1966_1981)) |
 | [0.632.293.141](0.632.293.141%20Protocollo%20concernente%20i%20dazi%20doganali%20con%20il%20Regno%20di%20Danimarca%20%281959%29.md) | Protocollo del 28 febbraio 1959 concernente i dazi doganali tra la Confederazione Svizzera e il Regno di Danimarca |  | 1960-01-01 | 1960-01-01 ([RU 1959 1806](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.293.141.1](0.632.293.141.1%20Elenco%20delle%20concessioni%20che%20il%20Governo%20danese%20fa%20al%20Governo%20Svizzero%20%28con%20Scambio%20di%20lettere%29.md) | Elenco delle concessioni che il Governo danese fa al Governo Svizzero (con Scambio di lettere) |  | 1958-10-31 | 1958-10-31 ([RU 1959 1984](https://fedlex.data.admin.ch/eli/oc/1959/1907_1969_1984)) |
+| [0.632.293.321](0.632.293.321%20Scambio%20di%20lettere%20con%20la%20Spagna%20%281962%29.md) | Scambio di lettere del 29 ottobre 1962 tra la Svizzera e la Spagna |  | 1963-08-28 | 1963-08-28 ([RU 1963 774](https://fedlex.data.admin.ch/eli/oc/1963/752_746_774)) |
 | [0.632.293.361](0.632.293.361%20Accordo%20tariffale%20con%20gli%20Stati%20Uniti%20d%27America%20%281961%29.md) | Accordo tariffale del 20 novembre 1961 con gli Stati Uniti d'America |  | 1963-01-01 | 1963-01-01 ([RU 1962 1719](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
 | [0.632.293.361.1](0.632.293.361.1%20Elenco%20delle%20concessioni%20consentite%20dalla%20Confederazione%20Svizzera%20agli%20Stati%20Uniti%20d%27America%20%281961%29.md) | Elenco delle concessioni consentite dalla Confederazione Svizzera agli Stati Uniti d'America |  | 1963-01-01 | 1963-01-01 ([RU 1962 1721](https://fedlex.data.admin.ch/eli/oc/1962/1641_1699_1721)) |
 | [0.632.293.361.2](0.632.293.361.2%20Elenco%20delle%20concessioni%20consentite%20dagli%20Stati%20Uniti%20d%27America%20alla%20Confederazione%20Svizzera%20%281961%29.md) | Elenco delle concessioni consentite dagli Stati Uniti d'America alla Confederazione Svizzera |  | 1963-01-01 | 1963-01-01 ([RU 1962 1727](https://fedlex.data.admin.ch/eli/oc/1962/1647_1705_1727)) |
