@@ -1,0 +1,11 @@
+# 📂 RS 946.1: Promovimento
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [946.112](946.112%20Ordinanza%20del%20DFE%20concernente%20la%20riscossione%20di%20tasse%20per%20garanzie%20dei%20rischi%20delle%20esportazioni%E2%80%A6.md) | Ordinanza del DFE dell' 8 marzo 1999 concernente la riscossione di tasse per garanzie dei rischi delle esportazioni da parte delle organizzazioni economiche |  | 1998-10-01 | 1998-10-01 ([RU 1999 1542](https://fedlex.data.admin.ch/eli/oc/1999/231)) |
