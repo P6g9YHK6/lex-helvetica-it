@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [514.5](514.5%20Materiale%20da%20guerra%2C%20armi%20e%20munizioni/) | Materiale da guerra, armi e munizioni | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="514.5%20Materiale%20da%20guerra%2C%20armi%20e%20munizioni/514.544.1%20Regolamento%20d%27esame%20per%20la%20patente%20di%20commercio%20di%20armi.md">514.544.1</a> Regolamento del 21 settembre 1998 d&#x27;esame per la patente di commercio di armi<br>📄 <a href="514.5%20Materiale%20da%20guerra%2C%20armi%20e%20munizioni/514.544.2%20Ordinanza%20sulle%20esigenze%20minime%20relative%20ai%20locali%20commerciali%20che%20servono%20al%20commercio%20di%20armi%20%281998%29.md">514.544.2</a> Ordinanza del 21 settembre 1998 sulle esigenze minime relative ai locali commerciali che servono al commercio di armi</details> |
+| [514.5](514.5%20Materiale%20da%20guerra%2C%20armi%20e%20munizioni/) | Materiale da guerra, armi e munizioni | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="514.5%20Materiale%20da%20guerra%2C%20armi%20e%20munizioni/514.544.1%20Regolamento%20d%27esame%20per%20la%20patente%20di%20commercio%20di%20armi.md">514.544.1</a> Regolamento del 21 settembre 1998 d&#x27;esame per la patente di commercio di armi<br>📄 <a href="514.5%20Materiale%20da%20guerra%2C%20armi%20e%20munizioni/514.544.2%20Ordinanza%20sulle%20esigenze%20minime%20relative%20ai%20locali%20commerciali%20che%20servono%20al%20commercio%20di%20armi%20%281998%29.md">514.544.2</a> Ordinanza del 21 settembre 1998 sulle esigenze minime relative ai locali commerciali che servono al commercio di armi<br>📄 <a href="514.5%20Materiale%20da%20guerra%2C%20armi%20e%20munizioni/514.546.1%20Regolamento%20d%27esame%20per%20il%20permesso%20di%20porto%20di%20armi.md">514.546.1</a> Regolamento del 21 settembre 1998 d&#x27;esame per il permesso di porto di armi</details> |
