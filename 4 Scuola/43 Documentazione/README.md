@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [431](431%20Statistica/) | Statistica | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="431%20Statistica/431.0%20Ordinamento/">431.0</a> Ordinamento (1)<br>📂 <a href="431%20Statistica/431.11%20Statistica%20demografica/">431.11</a> Statistica demografica (1)</details> |
+| [432](432%20Archivi/) | Archivi. Biblioteche-Musei | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="432%20Archivi/432.51%20Decreto%20federale%20sul%20versamento%20di%20un%20aiuto%20finanziario%20al%20Museo%20svizzero%20dei%20trasporti%20%281998%29.md">432.51</a> Decreto federale del 18 dicembre 1998 sul versamento di un aiuto finanziario al Museo svizzero dei trasporti</details> |
