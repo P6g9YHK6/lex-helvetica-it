@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Settori
 
@@ -10,4 +10,5 @@
 |---|---|---|
 | [411](411%20Scuola%20primaria/) | Scuola primaria | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="411%20Scuola%20primaria/411.3%20Legge%20federale%20concernente%20il%20sussidio%20alla%20Scuola%20cantonale%20di%20lingua%20francese%20in%20Berna.md">411.3</a> Legge federale del 19 giugno 1981 concernente il sussidio alla Scuola cantonale di lingua francese in Berna</details> |
 | [414](414%20Scuola%20universitaria/) | Scuola universitaria | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="414%20Scuola%20universitaria/414.1%20Scuole%20politecniche%20federali/">414.1</a> Scuole politecniche federali (4)</details> |
+| [415](415%20Sport%20e%20attivit%C3%A0%20fisica/) | Sport e attività fisica | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="415%20Sport%20e%20attivit%C3%A0%20fisica/415.32%20Ordinanza%20concernente%20le%20prestazioni%20della%20Confederazione%20a%20favore%20dello%20sport%20per%20gli%20anziani.md">415.32</a> Ordinanza del 15 dicembre 1998 concernente le prestazioni della Confederazione a favore dello sport per gli anziani</details> |
 | [418](418%20Diffusione%20della%20formazione%20svizzera%20all%27estero/) | Diffusione della formazione svizzera all'estero | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="418%20Diffusione%20della%20formazione%20svizzera%20all%27estero/418.3%20Regolamento%20del%20Fondo%20Antonio%20Cadonau.md">418.3</a> Regolamento del 23 agosto 1947 del Fondo Antonio Cadonau</details> |
