@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [831.40](831.40%20Legge%20federale%20sulla%20previdenza%20professionale%20per%20la%20vecchiaia%2C%20i%20superstiti%20e%20l%27invalidit%C3%A0%20%28LPP%29.md) | Legge federale del 25 giugno 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (LPP) | LPP | 1985-01-01 | 2003-01-01 ([RU 2002 3371](https://fedlex.data.admin.ch/eli/oc/2002/510)) |
+| [831.411](831.411%20Ordinanza%20sulla%20promozione%20della%20propriet%C3%A0%20d%27abitazioni%20mediante%20i%20fondi%20della%20previdenza%E2%80%A6%20%28OPPA%29.md) | Ordinanza del 3 ottobre 1994 sulla promozione della proprietà d'abitazioni mediante i fondi della previdenza professionale (OPPA) | OPPA | 1995-01-01 | 2003-07-01 ([RU 2003 1725](https://fedlex.data.admin.ch/eli/oc/2003/259)) |
 | [831.42](831.42%20Legge%20federale%20sul%20libero%20passaggio%20nella%20previdenza%20professionale%E2%80%A6%20%28Legge%20sul%20libero%20passaggio%2C%20LFLP%29.md) | Legge federale del 17 dicembre 1993 sul libero passaggio nella  previdenza professionale per la vecchiaia, i superstiti e l'invalidità (Legge sul libero passaggio, LFLP) | LFLP | 1995-01-01 | 2002-06-01 ([RU 2002 685](https://fedlex.data.admin.ch/eli/oc/2002/139)) |
 | [831.425](831.425%20Ordinanza%20sul%20libero%20passaggio%20nella%20previdenza%20professionale%E2%80%A6%20%28Ordinanza%20sul%20libero%20passaggio%2C%20OLP%29.md) | Ordinanza del 3 ottobre 1994 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità (Ordinanza sul libero passaggio, OLP) | OLP | 1995-01-01 | 2001-01-01 ([RU 2000 3086](https://fedlex.data.admin.ch/eli/oc/2000/559)) |
 | [831.425.4](831.425.4%20Ordinanza%20del%20DFI%20concernente%20le%20tabelle%20di%20calcolo%20della%20prestazione%20d%27uscita%20secondo%20l%27articolo%E2%80%A6.md) | Ordinanza del DFI del 24 novembre 1999 concernente le tabelle di calcolo della prestazione d'uscita secondo l'articolo 22<i>b</i> della legge sul libero passaggio |  | 2000-01-01 | 2000-01-01 ([RU 1999 3605](https://fedlex.data.admin.ch/eli/oc/1999/521)) |
@@ -16,5 +17,5 @@
 | [831.432.1](831.432.1%20Ordinanza%20sul%20%C2%ABFondo%20di%20garanzia%20LPP%C2%BB%20%28OFG%29.md) | Ordinanza del 22 giugno 1998 sul «Fondo di garanzia LPP» (OFG) | OFG | 1998-07-01 | 1999-05-01 ([RU 1999 1773](https://fedlex.data.admin.ch/eli/oc/1999/285)) |
 | [831.432.2](831.432.2%20Regolamento%20sull%27organizzazione%20del%20%C2%ABFondo%20di%20garanzia%20LPP%C2%BB.md) | Regolamento del 17 maggio 1985 sull'organizzazione del «Fondo di garanzia LPP» |  | 1986-01-15 | 1999-11-03 ([RU 1999 3045](https://fedlex.data.admin.ch/eli/oc/1999/466)) |
 | [831.434](831.434%20Ordinanza%20concernente%20i%20diritti%20dell%27istituto%20collettore%20in%20materia%20di%20previdenza%20professionale.md) | Ordinanza del 28 agosto 1985 concernente i diritti dell'istituto collettore in materia di previdenza professionale |  | 1985-01-01 | 1985-01-01 ([RU 1985 1256](https://fedlex.data.admin.ch/eli/oc/1985/1256_1256_1256)) |
-| [831.441.1](831.441.1%20Ordinanza%20sulla%20previdenza%20professionale%20per%20la%20vecchiaia%2C%20i%20superstiti%20e%20l%27invalidit%C3%A0%20%28OPP%202%29.md) | Ordinanza del 18 aprile 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (OPP 2) | OPP 2 | 1985-01-01 | 2003-01-01 ([RU 2002 3729](https://fedlex.data.admin.ch/eli/oc/2002/579)) |
+| [831.441.1](831.441.1%20Ordinanza%20sulla%20previdenza%20professionale%20per%20la%20vecchiaia%2C%20i%20superstiti%20e%20l%27invalidit%C3%A0%20%28OPP%202%29.md) | Ordinanza del 18 aprile 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (OPP 2) | OPP 2 | 1985-01-01 | 2003-07-01 ([RU 2003 1725](https://fedlex.data.admin.ch/eli/oc/2003/259)) |
 | [831.461.3](831.461.3%20Ordinanza%20sulla%20legittimazione%20alle%20deduzioni%20fiscali%20per%20i%20contributi%20a%20forme%20di%20previdenza%E2%80%A6%20%28OPP%203%29.md) | Ordinanza del 13 novembre 1985 sulla legittimazione alle deduzioni fiscali per i contributi a forme di previdenza riconosciute (OPP 3) | OPP 3 | 1987-01-01 | 2001-01-01 ([RU 2001 1068](https://fedlex.data.admin.ch/eli/oc/2001/162)) |
