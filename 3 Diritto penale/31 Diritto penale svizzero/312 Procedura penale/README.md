@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Settori
 
@@ -19,3 +19,4 @@
 | [312.4](312.4%20Legge%20federale%20sulla%20ripartizione%20dei%20valori%20patrimoniali%20confiscati%20%28LRVC%29.md) | Legge federale del 19 marzo 2004 sulla ripartizione dei valori patrimoniali confiscati (LRVC) | LRVC | 2004-08-01 | 2004-08-01 ([RU 2004 3503](https://fedlex.data.admin.ch/eli/oc/2004/468)) |
 | [312.5](312.5%20Legge%20federale%20concernente%20l%27aiuto%20alle%20vittime%20di%20reati%20%28LAV%29%20%281991%29.md) | Legge federale del 4 ottobre 1991 concernente l'aiuto alle vittime di reati (LAV) | LAV | 1993-01-01 | 2002-10-01 ([RU 2002 2997](https://fedlex.data.admin.ch/eli/oc/2002/431)) |
 | [312.8](312.8%20Legge%20federale%20sull%27inchiesta%20mascherata%20%28LFIM%29.md) | Legge federale del 20 giugno 2003 sull'inchiesta mascherata (LFIM) | LFIM | 2005-01-01 | 2005-01-01 ([RU 2004 1409](https://fedlex.data.admin.ch/eli/oc/2004/177)) |
+| [312.81](312.81%20Ordinanza%20sull%27inchiesta%20mascherata%20%28OFIM%29.md) | Ordinanza del 10 novembre 2004 sull'inchiesta mascherata (OFIM) | OFIM | 2005-01-01 | 2005-01-01 ([RU 2004 4589](https://fedlex.data.admin.ch/eli/oc/2004/702)) |
