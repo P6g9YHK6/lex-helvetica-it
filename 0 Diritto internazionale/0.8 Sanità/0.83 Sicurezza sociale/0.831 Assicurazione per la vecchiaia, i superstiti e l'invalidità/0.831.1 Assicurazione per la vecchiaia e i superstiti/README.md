@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 79](https://img.shields.io/badge/Atti-79-A3261F)
+![Atti: 80](https://img.shields.io/badge/Atti-80-A3261F)
 
 ## Atti
 
@@ -51,6 +51,7 @@
 | [0.831.109.418.1](0.831.109.418.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20di%20Ungheria%20%281996%29.md) | Convenzione di sicurezza sociale del 4 giugno 1996 tra la Confederazione Svizzera e la Repubblica di Ungheria |  | 1998-01-01 | 1998-01-01 ([RU 2000 1207](https://fedlex.data.admin.ch/eli/oc/2000/195)) |
 | [0.831.109.418.11](0.831.109.418.11%20Accordo%20amministrativo%20concernente%20l%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20con%E2%80%A6%20%281998%29.md) | Accordo amministrativo del 20 febbraio 1998 concernente l'applicazione della Convenzione di sicurezza sociale del 4 giugno 1996 tra la Confederazione Svizzera e la Repubblica di Ungheria |  | 1998-01-01 | 1998-01-01 ([RU 2000 1221](https://fedlex.data.admin.ch/eli/oc/2000/197)) |
 | [0.831.109.441.1](0.831.109.441.1%20Convenzione%20di%20sicurezza%20sociale%20con%20l%27Irlanda%20%281997%29.md) | Convenzione di sicurezza sociale dell' 11 dicembre 1997 tra la Confederazione Svizzera e l'Irlanda |  | 1999-07-01 | 1999-07-01 ([RU 2000 2337](https://fedlex.data.admin.ch/eli/oc/2000/371)) |
+| [0.831.109.441.11](0.831.109.441.11%20Accordo%20amministrativo%20concernente%20l%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20con%E2%80%A6%20%282000%29.md) | Accordo amministrativo del 12 maggio 2000 concernente l'applicazione della Convenzione di sicurezza sociale dell'11 dicembre 1997 tra la Confederazione Svizzera e l'Irlanda |  | 1999-07-01 | 1999-07-01 ([RU 2001 2698](https://fedlex.data.admin.ch/eli/oc/2001/400)) |
 | [0.831.109.449.1](0.831.109.449.1%20Convenzione%20di%20sicurezza%20sociale%20con%20lo%20Stato%20d%27Israele%20%28con%20Scambio%20di%20lettere%29.md) | Convenzione di sicurezza sociale del 23 marzo 1984 tra la Confederazione Svizzera e lo Stato d'Israele (con Scambio di lettere) |  | 1985-10-01 | 1985-10-01 ([RU 1985 1350](https://fedlex.data.admin.ch/eli/oc/1985/1350_1350_1350)) |
 | [0.831.109.449.11](0.831.109.449.11%20Accordo%20amministrativo%20concernente%20l%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%E2%80%A6%20%281985%29.md) | Accordo amministrativo del 18 settembre 1985 concernente l'applicazione della Convenzione di sicurezza sociale conclusa il 23 marzo 1984 tra la Confederazione Svizzera e lo Stato d'Israele |  | 1985-10-01 | 1985-10-01 ([RU 1985 1795](https://fedlex.data.admin.ch/eli/oc/1985/1795_1795_1795)) |
 | [0.831.109.454.1](0.831.109.454.1%20Convenzione%20con%20l%27Italia%20relativa%20alle%20assicurazioni%20sociali%20%28con%20Protocollo%20finale%29.md) | Convenzione del 17 ottobre 1951 tra la Svizzera e l'Italia relativa alle assicurazioni sociali (con Protocollo finale) |  | 1953-12-28 | 1964-09-01 ([RU 1954 133](https://fedlex.data.admin.ch/eli/oc/1954/241_249_133)) |
