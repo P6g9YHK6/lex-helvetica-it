@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -13,4 +13,5 @@
 | [0.193.413.14](0.193.413.14%20Trattato%20di%20conciliazione%20con%20la%20Danimarca%20%281924%29.md) | Trattato di conciliazione del 6 giugno 1924 fra la Svizzera e la Danimarca |  | 1925-05-18 | 1925-05-18 ([RU 41 282](https://fedlex.data.admin.ch/eli/oc/41/300_304_282)) |
 | [0.193.414.54](0.193.414.54%20Trattato%20di%20conciliazione%20e%20regolamento%20giudiziario%20con%20l%27Italia%20%281924%29.md) | Trattato di conciliazione e regolamento giudiziario del 20 settembre 1924 tra la Svizzera e l'Italia |  | 1925-01-29 | 1925-01-29 ([RU 41 181](https://fedlex.data.admin.ch/eli/oc/41/179_183_181)) |
 | [0.193.414.63](0.193.414.63%20Trattato%20con%20il%20Giappone%20per%20risolvere%20in%20via%20giudiziaria%20le%20controversie%20che%20sorgessero%E2%80%A6%20%281924%29.md) | Trattato del 26 dicembre 1924 fra la Svizzera e il Giappone per risolvere in via giudiziaria le controversie che sorgessero fra i due Paesi |  | 1925-12-19 | 1925-12-19 ([RU 42 24](https://fedlex.data.admin.ch/eli/oc/42/26_26_24)) |
+| [0.193.415.98](0.193.415.98%20Trattato%20di%20conciliazione%20con%20la%20Norvegia%20%281925%29.md) | Trattato di conciliazione del 21 agosto 1925 tra la Svizzera e la Norvegia |  | 1926-07-08 | 1926-07-08 ([RU 42 296](https://fedlex.data.admin.ch/eli/oc/42/280_300_296)) |
 | [0.193.417.141](0.193.417.141%20Trattato%20di%20conciliazione%20con%20la%20Svezia%20%281924%29.md) | Trattato di conciliazione del 2 giugno 1924 tra la Svizzera e la Svezia |  | 1925-02-14 | 1925-02-14 ([RU 41 207](https://fedlex.data.admin.ch/eli/oc/41/207_211_207)) |
