@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Settori
 
@@ -26,3 +26,4 @@
 | [0.142.114.631](0.142.114.631%20Trattato%20di%20domicilio%20e%20di%20commercio%20con%20il%20Giappone%20%28con%20Protocollo%20verbale%20di%20firma%29.md) | Trattato di domicilio e di commercio del 21 giugno 1911 fra la Svizzera e il Giappone (con Protocollo verbale di firma) |  | 1911-12-21 | 1911-12-21 ([RU 28 63](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
 | [0.142.115.141](0.142.115.141%20Trattato%20di%20domicilio%20con%20il%20Principato%20di%20Liechtenstein%20%281874%29.md) | Trattato di domicilio del 6 luglio 1874 tra la Svizzera e il Principato di Liechtenstein |  | 1875-01-29 | 1875-01-29 ([RU 1 453](https://fedlex.data.admin.ch/eli/oc/1/452_414_453)) |
 | [0.142.116.363](0.142.116.363%20Dichiarazione%20con%20il%20Regno%20dei%20Paesi%20Bassi%20concernente%20l%27avviso%20reciproco%20dell%27ammissione%E2%80%A6%20%281909%29.md) | Dichiarazione del 25 marzo/17 aprile 1909 fra la Confederazione Svizzera e il Regno dei Paesi Bassi concernente l'avviso reciproco dell'ammissione degli alienati d'uno dei due Stati negli asili dell'altro Stato e della loro uscita da questi istituti |  | 1909-04-17 | 1909-04-17 ([RU 25 414](https://fedlex.data.admin.ch/eli/oc/25/414_475_414)) |
+| [0.142.116.369](0.142.116.369%20Convenzione%20con%20i%20Paesi%20Bassi%20concernente%20la%20riammissione%20reciproca%20dei%20cittadini%20dei%20due%20Stati%20%281910%29.md) | Convenzione del 7 maggio 1910 fra la Svizzera e i Paesi Bassi concernente la riammissione reciproca dei cittadini dei due Stati |  | 1912-01-03 | 1912-01-03 ([RU 28 35](https://fedlex.data.admin.ch/eli/oc/28/35_38_35)) |
