@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [0.631](0.631%20Ordinamento%20generale%20delle%20dogane/) | Ordinamento generale delle dogane | <details><summary>14 atti, mostra il contenuto</summary>📂 <a href="0.631%20Ordinamento%20generale%20delle%20dogane/0.631.2%20Operazioni%20doganali/">0.631.2</a> Operazioni doganali (14)</details> |
-| [0.632](0.632%20Tariffe%20doganali/) | Tariffe doganali | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="0.632%20Tariffe%20doganali/0.632.2%20Ordinamento%20tariffale%20GATT/">0.632.2</a> Ordinamento tariffale GATT (2)</details> |
+| [0.632](0.632%20Tariffe%20doganali/) | Tariffe doganali | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="0.632%20Tariffe%20doganali/0.632.2%20Ordinamento%20tariffale%20GATT/">0.632.2</a> Ordinamento tariffale GATT (3)</details> |
