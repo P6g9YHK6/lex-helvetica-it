@@ -2,7 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [312.02](312.02%20Piattaforme%20per%20la%20comunicazione%20elettronica%20in%20ambito%E2%80%A6/) | Piattaforme per la comunicazione elettronica in ambito giudiziario | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="312.02%20Piattaforme%20per%20la%20comunicazione%20elettronica%20in%20ambito%E2%80%A6/312.025%20Ordinanza%20sulle%20spese%20della%20procedura%20penale%20federale.md">312.025</a> Ordinanza del 22 ottobre 2003 sulle spese della procedura penale federale</details> |
 
 ## Atti
 
