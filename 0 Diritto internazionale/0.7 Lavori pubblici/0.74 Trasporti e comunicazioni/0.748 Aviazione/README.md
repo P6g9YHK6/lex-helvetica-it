@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 52](https://img.shields.io/badge/Atti-52-A3261F)
+![Atti: 53](https://img.shields.io/badge/Atti-53-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [0.748.126.191.36](0.748.126.191.36%20Convenzione%20con%20la%20Repubblica%20federale%20di%20Germania%20sulle%E2%80%A6%20%28con%20Protocollo%20finale%20e%20lettere%29.md) | Convenzione del 29 aprile 1965 fra la Confederazione Svizzera e la Repubblica federale di Germania sulle facilitazioni nelle operazioni di salvataggio e di rimpatrio mediante aeromobili (con Protocollo finale e lettere) |  | 1968-08-03 | 1968-08-03 ([RU 1968 929](https://fedlex.data.admin.ch/eli/oc/1968/973_1013_929)) |
 | [0.748.127.191.14](0.748.127.191.14%20Accordo%20con%20il%20Regno%20d%27Afganistan%20concernente%20i%20servizi%20aerei%20%281961%29.md) | Accordo del 27 settembre 1961 tra la Confederazione Svizzera e il Regno d'Afganistan concernente i servizi aerei |  | 1963-08-25 | 1963-08-25 ([RU 1963 427](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.191.27](0.748.127.191.27%20Accordo%20con%20l%27Algeria%20concernente%20i%20trasporti%20aerei%20regolari%20%281963%29.md) | Accordo del 18 giugno 1963 tra la Svizzera e l'Algeria concernente i trasporti aerei regolari |  | 1967-06-13 | 1967-06-13 ([RU 1967 1095](https://fedlex.data.admin.ch/eli/oc/1967/1061_1101_1095)) |
+| [0.748.127.191.36](0.748.127.191.36%20Accordo%20con%20la%20Repubblica%20federale%20di%20Germania%20concernente%20i%20servizi%20aerei%20%28con%20Scambio%20di%20note%29.md) | Accordo del 2 maggio 1956 tra la Confederazione Svizzera e la Repubblica federale di Germania concernente i servizi aerei (con Scambio di note) |  | 1957-06-02 | 1991-07-18 ([RU 1957 443](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.127.191.54](0.748.127.191.54%20Accordo%20concernente%20i%20trasporti%20aerei%20regolari%20con%20la%20Repubblica%20Argentina%20%281956%29.md) | Accordo del 25 gennaio 1956 concernente i trasporti aerei regolari tra la Svizzera e la Repubblica Argentina |  | 1963-02-07 | 1987-12-03 ([RU 1957 443](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.127.191.63](0.748.127.191.63%20Accordo%20concernente%20le%20aviolinee%20con%20l%27Austria%20%281949%29.md) | Accordo del 19 dicembre 1949 concernente le aviolinee tra la Svizzera e l'Austria |  | 1949-12-19 | 1949-12-19 ([RU 1950 40](https://fedlex.data.admin.ch/eli/oc/1950/40_40_40)) |
 | [0.748.127.191.72](0.748.127.191.72%20Accordo%20con%20il%20Belgio%20concernente%20i%20trasporti%20aerei%20%281960%29.md) | Accordo del 24 marzo 1960 tra la Svizzera e il Belgio concernente i trasporti aerei |  | 1961-11-27 | 1961-11-27 ([RU 1961 1115](https://fedlex.data.admin.ch/eli/oc/1961/1067_1089_1115)) |
