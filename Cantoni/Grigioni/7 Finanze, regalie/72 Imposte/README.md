@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [720.255](720.255%20Accordo%20di%20reciprocit%C3%A0%20fra%20il%20Governo%20del%20Principato%20del%20Liechtenstein%20e%20il%20Governo%20del%20Cantone%E2%80%A6.md) | Accordo di reciprocità fra il Governo del Principato del Liechtenstein e il Governo del Cantone dei Grigioni circa l'esenzione dalle imposte sulle successioni e sulle donazioni di versamenti a scopi pubblici, di utilità pubblica e di beneficenza |  | 1957-08-08 | 1957-08-08 |
 | [720.260](720.260%20Accordo%20di%20reciprocit%C3%A0%20fra%20il%20Governo%20del%20Cantone%20dei%20Grigioni%20e%20il%20Consiglio%20di%20Stato%20del%20Cantone%E2%80%A6.md) | Accordo di reciprocità fra il Governo del Cantone dei Grigioni e il Consiglio di Stato del Cantone di Turgovia circa l'esenzione dalle imposte sulle successioni e sulle donazioni di versamenti a scopi pubblici, di utilità pubblica e di beneficenza |  | 1958-05-19 | 1958-05-19 |
 | [720.265](720.265%20Accordo%20di%20reciprocit%C3%A0%20fra%20la%20Repubblica%20Federale%20Tedesca%20e%20il%20Cantone%20dei%20Grigioni%20circa%E2%80%A6.md) | Accordo di reciprocità fra la Repubblica Federale Tedesca e il Cantone dei Grigioni circa l'esenzione dalle imposte sulle successioni e sulle donazioni di versamenti a scopi pubblici, di utilità pubblica e di beneficenza |  | 1975-08-01 | 1975-08-01 |
+| [720.270](720.270%20Accordo%20di%20reciprocit%C3%A0%20fra%20il%20Cantone%20di%20Basilea%20Campagna%20e%20il%20Cantone%20dei%20Grigioni%20circa%E2%80%A6.md) | Accordo di reciprocità fra il Cantone di Basilea Campagna e il Cantone dei Grigioni circa l'esenzione dalle imposte sulle successioni e sulle donazioni |  | 1976-08-10 | 1976-08-10 |
