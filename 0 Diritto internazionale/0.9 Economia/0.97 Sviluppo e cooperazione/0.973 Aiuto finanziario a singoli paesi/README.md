@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -12,3 +12,4 @@
 | [0.973.242.31](0.973.242.31%20Accordo%20tra%20il%20Governo%20della%20Svizzera%20e%20il%20Governo%20dell%27India%20concernente%20l%27apertura%20di%20crediti%E2%80%A6%20%281960%29.md) | Accordo del 30 luglio 1960 tra il Governo della Svizzera e il Governo dell'India concernente l'apertura di crediti di trasferimento (con Protocollo d'applicazione e Scambio di lettere) |  | 1960-07-30 | 1960-07-30 ([RU 1960 1678](https://fedlex.data.admin.ch/eli/oc/1960/1617_1678_1678)) |
 | [0.973.242.311](0.973.242.311%20Scambio%20di%20note%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20dell%27India%20concernente%E2%80%A6%20%281962%29.md) | Scambio di note del 14 maggio 1962 tra il Governo della Confederazione Svizzera e il Governo dell'India concernente la liberazione della seconda rata e l'aumento dei crediti di trasferimento |  | 1962-05-14 | 1962-05-14 ([RU 1962 456](https://fedlex.data.admin.ch/eli/oc/1962/438_443_456)) |
 | [0.973.242.312](0.973.242.312%20Scambio%20di%20note%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20dell%27India%20concernente%E2%80%A6%20%281963%29.md) | Scambio di note del 17 luglio 1963 tra il Governo della Confederazione Svizzera e il Governo dell'India concernente l'aumento dei crediti di trasferimento |  | 1963-07-17 | 1963-07-17 ([RU 1963 756](https://fedlex.data.admin.ch/eli/oc/1963/737_729_756)) |
+| [0.973.262.31](0.973.262.31%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20svizzera%20e%20il%20Governo%20del%20Pakistan%20concernente%E2%80%A6%20%281964%29.md) | Accordo del 22 giugno 1964 tra il Governo della Confederazione svizzera e il Governo del Pakistan concernente l'apertura dei crediti di trasferimento (con Protocollo d'applicazione e Scambio di lettere) |  | 1964-06-22 | 1964-06-22 ([RU 1965 65](https://fedlex.data.admin.ch/eli/oc/1965/61_65_65)) |
