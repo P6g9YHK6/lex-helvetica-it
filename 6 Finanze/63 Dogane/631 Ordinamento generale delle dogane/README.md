@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [631.071](631.071%20Ordinanza%20concernente%20lo%20sdoganamento%20con%20trasmissione%20elettronica%20di%20dati%20%28OSTED%29.md) | Ordinanza del 3 febbraio 1999 concernente lo sdoganamento con trasmissione elettronica di dati (OSTED) | OSTED | 1999-04-01 | 1999-04-01 ([RU 1999 1300](https://fedlex.data.admin.ch/eli/oc/1999/176)) |
 | [631.147.1](631.147.1%20Ordinanza%20concernente%20la%20restituzione%20di%20dazi%20riscossi%20sugli%20alimenti%20per%20animali%20di%20giardini%E2%80%A6.md) | Ordinanza del 20 maggio 1996 concernente la restituzione di dazi riscossi sugli alimenti per animali di giardini zoologici, di laboratorio e altri |  | 1996-01-01 | 1999-01-01 ([RU 1999 1068](https://fedlex.data.admin.ch/eli/oc/1999/141)) |
 | [631.252.1](631.252.1%20Ordinanza%20sullo%20sdoganamento%20degli%20invii%20per%20ferrovia.md) | Ordinanza del 6 dicembre 1926 sullo sdoganamento degli invii per ferrovia |  | 1927-01-01 | 1999-01-01 ([RU 1999 704](https://fedlex.data.admin.ch/eli/oc/1999/104)) |
 | [631.253.4](631.253.4%20Regolamento%20concernente%20la%20chiusura%20doganale%20dei%20battelli%20del%20Reno.md) | Regolamento del 21 novembre 1963 concernente la chiusura doganale dei battelli del Reno |  | 1965-04-01 | 1966-10-01 ([RU 1966 1333](https://fedlex.data.admin.ch/eli/oc/1966/1295_1341_1333)) |
