@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -14,4 +14,5 @@
 | [824.014](824.014%20Ordinanza%20del%20DFE%20sulle%20indennit%C3%A0%20ai%20membri%20delle%20commissioni%20del%20servizio%20civile.md) | Ordinanza del DFE del 22 dicembre 2003 sulle indennità ai membri delle commissioni del servizio civile |  | 2004-01-01 | 2004-01-01 ([RU 2003 5263](https://fedlex.data.admin.ch/eli/oc/2003/771)) |
 | [824.016](824.016%20Ordinanza%20sulla%20procedura%20d%27ammissione%20al%20servizio%20civile.md) | Ordinanza del 5 dicembre 2003 sulla procedura d'ammissione al servizio civile |  | 2004-01-01 | 2004-01-01 ([RU 2003 5267](https://fedlex.data.admin.ch/eli/oc/2003/772)) |
 | [824.091](824.091%20Ordinanza%20sulla%20delega%20a%20terzi%20di%20compiti%20esecutivi%20del%20servizio%20civile%20%28Ordinanza%20sulla%20delega%2C%20ODSC%29.md) | Ordinanza del 22 maggio 1996 sulla delega a terzi di compiti esecutivi del servizio civile (Ordinanza sulla delega, ODSC) | ODSC | 1996-06-01 | 2004-01-01 ([RU 2003 4855](https://fedlex.data.admin.ch/eli/oc/2003/711)) |
+| [824.095](824.095%20Ordinanza%20sul%20sistema%20d%27informazione%20del%20servizio%20civile.md) | Ordinanza del 30 giugno 2004 sul sistema d'informazione del servizio civile |  | 2004-09-01 | 2004-09-01 ([RU 2004 3633](https://fedlex.data.admin.ch/eli/oc/2004/495)) |
 | [824.11](824.11%20Ordinanza%20del%20DFE%20sulle%20prestazioni%20in%20denaro%20a%20favore%20delle%20persone%20che%20prestano%20servizio%20civile.md) | Ordinanza del DFE sulle prestazioni in denaro a favore delle persone che prestano servizio civile |  | 2004-05-01 | 2004-05-01 ([RU 2004 2083](https://fedlex.data.admin.ch/eli/oc/2004/239)) |
