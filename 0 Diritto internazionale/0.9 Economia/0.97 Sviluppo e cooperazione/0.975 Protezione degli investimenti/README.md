@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -20,4 +20,5 @@
 | [0.975.269.8](0.975.269.8%20Convenzione%20con%20la%20Repubblica%20Democratica%20del%20Sudan%20per%20l%27incremento%E2%80%A6%20%28con%20Scambio%20di%20lettere%29.md) | Convenzione del 17 febbraio 1974 tra la Confederazione Svizzera e la Repubblica Democratica del Sudan per l'incremento e la protezione reciproca degli investimenti (con Scambio di lettere) |  | 1974-12-14 | 1974-12-14 ([RU 1975 97](https://fedlex.data.admin.ch/eli/oc/1975/97_97_97)) |
 | [0.975.271.2](0.975.271.2%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%28con%20Scambio%20di%20lettere%29.md) | Accordo del 23 settembre 1981 tra il Governo della Confederazione Svizzera e il Governo della Repubblica democratica Socialista dello Sri Lanka concernente il promovimento e la protezione reciproca degli investimenti (con Scambio di lettere) |  | 1982-02-12 | 1982-02-12 ([RU 1982 929](https://fedlex.data.admin.ch/eli/oc/1982/929_929_929)) |
 | [0.975.276.3](0.975.276.3%20Accordo%20con%20la%20Repubblica%20di%20Turchia%20concernente%20il%20promovimento%20e%20la%20protezione%20reciproca%E2%80%A6%20%281988%29.md) | Accordo del 3 marzo 1988 tra la Confederazione Svizzera e la Repubblica di Turchia concernente il promovimento e la protezione reciproca degli investimenti |  | 1990-02-21 | 1990-02-21 ([RU 1990 551](https://fedlex.data.admin.ch/eli/oc/1990/551_551_551)) |
+| [0.975.277.6](0.975.277.6%20Accordo%20con%20la%20Repubblica%20Orientale%20dell%27Uruguay%20concernente%20il%20promovimento%E2%80%A6%20%28con%20Prot.%29.md) | Accordo del 7 ottobre 1988 tra la Confederazione Svizzera e la Repubblica Orientale dell'Uruguay concernente il promovimento e la protezione reciproci degli investimenti (con Prot.) |  | 1991-04-22 | 1991-04-22 ([RU 1992 1810](https://fedlex.data.admin.ch/eli/oc/1992/1810_1810_1810)) |
 | [0.975.282.1](0.975.282.1%20Accordo%20con%20la%20Repubblica%20dello%20Za%C3%AFre%20per%20la%20protezione%20e%20il%20promovimento%20degli%20investimenti%20%281972%29.md) | Accordo del 10 marzo 1972 tra la Confederazione Svizzera e la Repubblica dello Zaïre per la protezione e il promovimento degli investimenti |  | 1973-05-10 | 1973-05-10 ([RU 1973 983](https://fedlex.data.admin.ch/eli/oc/1973/982_983_983)) |
