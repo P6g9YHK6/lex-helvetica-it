@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [913.1](913.1%20Ordinanza%20sui%20miglioramenti%20strutturali%20nell%27agricoltura%20%28Ordinanza%20sui%20miglioramenti%20strutturali%E2%80%A6.md) | Ordinanza del 7 dicembre 1998 sui miglioramenti strutturali nell'agricoltura (Ordinanza sui miglioramenti strutturali, OMSt) | OMSt | 1999-01-01 | 2000-03-01 ([RU 2000 382](https://fedlex.data.admin.ch/eli/oc/2000/76)) |
 | [913.211](913.211%20Ordinanza%20dell%27UFAG%20concernente%20la%20graduazione%20delle%20aliquote%20forfettarie%20per%20gli%20aiuti%20agli%E2%80%A6.md) | Ordinanza dell'UFAG del 7 dicembre 1998 concernente la graduazione delle aliquote forfettarie per gli aiuti agli investimenti |  | 1999-01-01 | 2000-01-01 ([RU 2000 238](https://fedlex.data.admin.ch/eli/oc/2000/40)) |
