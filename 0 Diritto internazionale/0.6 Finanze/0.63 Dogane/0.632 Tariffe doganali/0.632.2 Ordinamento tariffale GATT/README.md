@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 58](https://img.shields.io/badge/Atti-58-A3261F)
+![Atti: 59](https://img.shields.io/badge/Atti-59-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.632.205](0.632.205%20Quinto%20Protocollo%20allegato%20all%27Accordo%20generale%20sugli%20scambi%20di%20servizi%20%281998%29.md) | Quinto Protocollo del 27 febbraio 1998 allegato all'Accordo generale sugli scambi di servizi |  | 1999-03-01 | 1999-03-01 ([RU 1999 3457](https://fedlex.data.admin.ch/eli/oc/1999/484)) |
+| [0.632.21](0.632.21%20Accordo%20generale%20su%20le%20tariffe%20doganali%20e%20il%20commercio%20%28GATT%29%20%28con%20All.%20e%20Protocollo%29.md) | Accordo generale del 30 ottobre 1947 su le tariffe doganali e il commercio (GATT) (con All. e Protocollo) | GATT | 1966-08-01 | 2003-08-12 ([RU 1959 1805](https://fedlex.data.admin.ch/eli/oc/1959/1739_1801_1805)) |
 | [0.632.211](0.632.211%20Risoluzione%20concernente%20l%27adesione%20della%20Svizzera%20all%27Accordo%20generale%20su%20le%20tariffe%20doganali%E2%80%A6%20%281966%29.md) | Risoluzione del 1<sup>er</sup> aprile 1966 concernente l'adesione della Svizzera all'Accordo generale su le tariffe doganali e il commercio |  | 1966-04-01 | 1966-04-01 ([RU 1966 982](https://fedlex.data.admin.ch/eli/oc/1966/963_990_982)) |
 | [0.632.211.1](0.632.211.1%20Protocollo%20concernente%20l%27adesione%20della%20Svizzera%20all%27Accordo%20generale%20su%20le%20tariffe%20doganali%E2%80%A6%20%281966%29.md) | Protocollo del 1<sup>o</sup> aprile 1966 concernente l'adesione della Svizzera all'Accordo generale su le tariffe doganali e il commercio |  | 1966-08-01 | 1966-08-01 ([RU 1966 981](https://fedlex.data.admin.ch/eli/oc/1966/962_989_981)) |
 | [0.632.211.2](0.632.211.2%20Elenco%20della%20Confederazione%20Svizzera%20%281958%29.md) | Elenco della Confederazione Svizzera |  | 1960-01-01 | 1960-01-01 ([RU 1959 1889](https://fedlex.data.admin.ch/eli/oc/1959/1823_1885_1889)) |
