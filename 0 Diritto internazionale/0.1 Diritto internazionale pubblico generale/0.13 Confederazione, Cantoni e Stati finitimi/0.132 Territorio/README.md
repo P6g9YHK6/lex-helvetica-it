@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -19,3 +19,4 @@
 | [0.132.454.1](0.132.454.1%20Scambio%20di%20note%20e%205%20agosto%201937%20concernente%20la%20determinazione%20del%20confine%20italo-svizzero%E2%80%A6%20%281936%29.md) | Scambio di note del 10 dicembre 1936 e 5 agosto 1937 concernente la determinazione del confine italo-svizzero tra il Piz Lad e il Run Do o Cima Garibaldi |  | 1942-09-23 | 1942-09-23 ([RU 1969 1323](https://fedlex.data.admin.ch/eli/oc/1969/1308_1320_1323)) |
 | [0.132.454.2](0.132.454.2%20Convenzione%20con%20il%20Regno%20d%27Italia%20per%20la%20determinazione%20del%20confine%20italo-svizzero%20nel%20tratto%E2%80%A6%20%281941%29.md) | Convenzione del 24 luglio 1941 tra la Confederazione Svizzera e il Regno d'Italia per la determinazione del confine italo-svizzero nel tratto compreso fra Cima Garibaldi o Run Do ed il M. Dolent |  | 1942-09-23 | 1942-09-23 ([RU 58 1041](https://fedlex.data.admin.ch/eli/oc/58/995_997_1041)) |
 | [0.132.454.3](0.132.454.3%20Convenzione%20con%20il%20Regno%20d%27Italia%20per%20la%20manutenzione%20dei%20termini%20dell%27intero%20confine%E2%80%A6%20%28con%20All.%29.md) | Convenzione del 24 luglio 1941 tra la Confederazione Svizzera ed il Regno d'Italia per la manutenzione dei termini dell'intero confine italo-svizzero compreso fra Piz Lat o Piz Lad ed il Monte Dolent (con All.) |  | 1942-09-23 | 1942-09-23 ([RU 58 1062](https://fedlex.data.admin.ch/eli/oc/58/1016_1008_1062)) |
+| [0.132.514.1](0.132.514.1%20Trattato%20con%20il%20Principato%20del%20Liechtenstein%20concernente%20una%20revisione%20generale%20del%20confine%20nel%E2%80%A6%20%281948%29.md) | Trattato del 23 dicembre 1948 tra la Confederazione Svizzera e il Principato del Liechtenstein concernente una revisione generale del confine nel settore Reno-Würznerhorn (con Descrizione del tracciato del confine) |  | 1949-08-15 | 1949-08-15 ([RU 1949 1083](https://fedlex.data.admin.ch/eli/oc/1949/1061_1153_1083)) |
