@@ -2,11 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [425.180](425.180%20Convenzione%20tra%20i%20Cantoni%20di%20San%20Gallo%20e%20dei%20Grigioni%20per%20l%E2%80%99istruzione%20dei%20maestri%20delle%20classi%E2%80%A6.md) | Convenzione tra i Cantoni di San Gallo e dei Grigioni per l’istruzione dei maestri delle classi finali |  | 1977-08-01 | 1977-08-01 |
 | [425.400](425.400%20Corsi%20di%20romancio%20per%20allievi%20di%20altra%20lingua%20alla%20Scuola%20cantonale.md) | Corsi di romancio per allievi di altra lingua alla Scuola cantonale |  | 1947-09-01 | 1947-09-01 |
 | [425.560](425.560%20Regolamento%20concernente%20le%20biblioteche%20scolastiche%20della%20Scuola%20cantonale.md) | Regolamento concernente le biblioteche scolastiche della Scuola cantonale |  | 1970-09-01 | 1970-09-01 |
