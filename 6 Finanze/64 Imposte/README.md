@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [641.1](641.1%20Tasse%20di%20bollo/) | Tasse di bollo | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="641.1%20Tasse%20di%20bollo/641.131%20Ordinanza%20concernente%20la%20soppressione%20della%20tassa%20di%20negoziazione%20sull%27emissione%20di%20prestiti%E2%80%A6.md">641.131</a> Ordinanza del 15 marzo 1993 concernente la soppressione della tassa di negoziazione sull&#x27;emissione di prestiti in franchi svizzeri ai debitori esteri</details> |
-| [642.1](642.1%20Imposte%20dirette/) | Imposte dirette | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="642.1%20Imposte%20dirette/642.112%20Ordinanza%20sulla%20valutazione%20dei%20fondi%20per%20l%27imposta%20federale%20diretta.md">642.112</a> Ordinanza del 31 luglio 1986 sulla valutazione dei fondi per l&#x27;imposta federale diretta</details> |
+| [642.1](642.1%20Imposte%20dirette/) | Imposte dirette | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="642.1%20Imposte%20dirette/642.112%20Ordinanza%20sulla%20valutazione%20dei%20fondi%20per%20l%27imposta%20federale%20diretta.md">642.112</a> Ordinanza del 31 luglio 1986 sulla valutazione dei fondi per l&#x27;imposta federale diretta<br>📄 <a href="642.1%20Imposte%20dirette/642.116.1%20Ordinanza%20concernente%20i%20provvedimenti%20per%20l%27utilizzazione%20razionale%20dell%27energia%20e%20per%20l%27impiego%E2%80%A6.md">642.116.1</a> Ordinanza del 24 agosto 1992 concernente i provvedimenti per l&#x27;utilizzazione razionale dell&#x27;energia e per l&#x27;impiego di energie rinnovabili</details> |
