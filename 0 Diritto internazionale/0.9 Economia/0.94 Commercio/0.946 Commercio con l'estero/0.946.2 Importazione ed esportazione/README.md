@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 55](https://img.shields.io/badge/Atti-55-A3261F)
+![Atti: 56](https://img.shields.io/badge/Atti-56-A3261F)
 
 ## Atti
 
@@ -47,6 +47,7 @@
 | [0.946.294.541.1](0.946.294.541.1%20Protocollo%20addizionale%20al%20Trattato%20di%20commercio%20conchiuso%20con%20l%27Italia%20il%2027%20gennaio%201923%20%281933%29.md) | Protocollo addizionale del 30 dicembre 1933 al Trattato di commercio conchiuso tra la Svizzera e l'Italia il 27 gennaio 1923 |  | 1934-01-26 | 1934-01-26 ([RU 50 691](https://fedlex.data.admin.ch/eli/oc/50/611_631_691)) |
 | [0.946.294.542](0.946.294.542%20Accordo%20commerciale%20con%20l%27Italia%20%28con%20Protocollo%20di%20firma%29.md) | Accordo commerciale del 21 ottobre 1950 tra la Svizzera e l'Italia (con Protocollo di firma) |  | 1950-11-01 | 1950-11-01 ([RU 1950 1175](https://fedlex.data.admin.ch/eli/oc/1950/1169_1201_1175)) |
 | [0.946.294.545](0.946.294.545%20Accordo%20con%20la%20Repubblica%20Italiana%20concernente%20il%20regolamento%20dei%20rapporti%20d%27assicurazione%E2%80%A6%20%281947%29.md) | Accordo del 9 luglio 1947 tra la Confederazione Svizzera e la Repubblica Italiana concernente il regolamento dei rapporti d'assicurazione e di riassicurazione tra i due Paesi |  | 1947-07-09 | 1947-07-09 ([RU 63 822](https://fedlex.data.admin.ch/eli/oc/63/816_822_822)) |
+| [0.946.295.231](0.946.295.231%20Accordo%20concernente%20il%20commercio%2C%20la%20protezione%20degli%20investimenti%E2%80%A6%20%28con%20Scambio%20di%20lettere%29.md) | Accordo del 17 marzo 1964 concernente il commercio, la protezione degli investimenti e la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica Malgascia (con Scambio di lettere) |  | 1966-03-31 | 1966-03-31 ([RU 1966 1443](https://fedlex.data.admin.ch/eli/oc/1966/1405_1455_1443)) |
 | [0.946.295.491](0.946.295.491%20Protocollo%20concernente%20la%20clausola%20della%20nazione%20pi%C3%B9%20favorita%20con%20il%20Marocco%20%281957%29.md) | Protocollo del 29 agosto 1957 concernente la clausola della nazione più favorita tra la Svizzera e il Marocco |  | 1957-08-29 | 1957-08-29 ([RU 1958 277](https://fedlex.data.admin.ch/eli/oc/1958/265_271_277)) |
 | [0.946.295.631](0.946.295.631%20Accordo%20commerciale%20con%20gli%20Stati%20Uniti%20del%20Messico%20%281950%29.md) | Accordo commerciale del 2 settembre 1950 tra la Confederazione Svizzera e gli Stati Uniti del Messico |  | 1950-09-02 | 1950-09-02 ([RU 1950 877](https://fedlex.data.admin.ch/eli/oc/1950/883_915_877)) |
 | [0.946.295.891](0.946.295.891%20Accordo%20concernente%20il%20commercio%2C%20gli%20investimenti%20e%20la%20cooperazione%20tecnica%E2%80%A6%20%28con%20Scambio%20di%20lettere%29.md) | Accordo del 28 marzo 1962 concernente il commercio, gli investimenti e la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica del Niger (con Scambio di lettere) |  | 1962-11-17 | 1962-11-17 ([RU 1963 45](https://fedlex.data.admin.ch/eli/oc/1963/45_45_45)) |
