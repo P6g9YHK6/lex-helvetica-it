@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [632.911](632.911%20Ordinanza%20concernente%20le%20aliquote%20di%20dazio%20preferenziali%E2%80%A6%20%28Ordinanza%20sulle%20preferenze%20tariffali%29%20%281997%29.md) | Ordinanza del 29 gennaio 1997 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali) |  | 1997-03-01 | 2003-04-01 ([RU 2003 529](https://fedlex.data.admin.ch/eli/oc/2003/113)) |
+| [632.911](632.911%20Ordinanza%20concernente%20le%20aliquote%20di%20dazio%20preferenziali%E2%80%A6%20%28Ordinanza%20sulle%20preferenze%20tariffali%29%20%281997%29.md) | Ordinanza del 29 gennaio 1997 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali) |  | 1997-03-01 | 2004-04-01 ([RU 2004 1427](https://fedlex.data.admin.ch/eli/oc/2004/180)) |
