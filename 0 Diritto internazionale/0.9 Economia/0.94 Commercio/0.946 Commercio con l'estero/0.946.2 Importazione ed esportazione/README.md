@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 81](https://img.shields.io/badge/Atti-81-A3261F)
+![Atti: 82](https://img.shields.io/badge/Atti-82-A3261F)
 
 ## Atti
 
@@ -65,6 +65,7 @@
 | [0.946.295.491](0.946.295.491%20Protocollo%20concernente%20la%20clausola%20della%20nazione%20pi%C3%B9%20favorita%20con%20il%20Marocco%20%281957%29.md) | Protocollo del 29 agosto 1957 concernente la clausola della nazione più favorita tra la Svizzera e il Marocco |  | 1957-08-29 | 1957-08-29 ([RU 1958 277](https://fedlex.data.admin.ch/eli/oc/1958/265_271_277)) |
 | [0.946.295.581](0.946.295.581%20Accordo%20di%20commercio%2C%20promovimento%20e%20protezione%20degli%20investimenti%20e%20di%20cooperazione%20economica%E2%80%A6%20%281976%29.md) | Accordo di commercio, promovimento e protezione degli investimenti e di cooperazione economica e tecnica del 9 settembre 1976 tra la Confederazione Svizzera e la Repubblica Islamica di Mauritania |  | 1978-05-30 | 1978-05-30 ([RU 1978 1197](https://fedlex.data.admin.ch/eli/oc/1978/1197_1197_1197)) |
 | [0.946.295.631](0.946.295.631%20Accordo%20commerciale%20con%20gli%20Stati%20Uniti%20del%20Messico%20%281950%29.md) | Accordo commerciale del 2 settembre 1950 tra la Confederazione Svizzera e gli Stati Uniti del Messico |  | 1950-09-02 | 1950-09-02 ([RU 1950 877](https://fedlex.data.admin.ch/eli/oc/1950/883_915_877)) |
+| [0.946.295.741](0.946.295.741%20Accordo%20di%20commercio%20e%20di%20cooperazione%20economica%20con%20la%20Repubblica%20popolare%20del%20Mozambico%20%281979%29.md) | Accordo di commercio e di cooperazione economica del 22 ottobre 1979 tra la Confederazione Svizzera e la Repubblica popolare del Mozambico |  | 1980-09-30 | 1980-09-30 ([RU 1980 1558](https://fedlex.data.admin.ch/eli/oc/1980/1558_1558_1558)) |
 | [0.946.295.891](0.946.295.891%20Accordo%20concernente%20il%20commercio%2C%20gli%20investimenti%20e%20la%20cooperazione%20tecnica%E2%80%A6%20%28con%20Scambio%20di%20lettere%29.md) | Accordo del 28 marzo 1962 concernente il commercio, gli investimenti e la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica del Niger (con Scambio di lettere) |  | 1962-11-17 | 1962-11-17 ([RU 1963 45](https://fedlex.data.admin.ch/eli/oc/1963/45_45_45)) |
 | [0.946.296.142](0.946.296.142%20Accordo%20commerciale%20con%20la%20Nuova%20Zelanda%20%281938%29.md) | Accordo commerciale del 5 maggio 1938 fra la Svizzera e la Nuova Zelanda |  | 1938-05-05 | 1938-05-05 ([RU 54 281](https://fedlex.data.admin.ch/eli/oc/54/271_271_281)) |
 | [0.946.296.142.1](0.946.296.142.1%20Scambio%20di%20note%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Nuova%20Zelanda%E2%80%A6%20%281957%29.md) | Scambio di note del 6 marzo 1957 tra il Governo della Confederazione Svizzera e il Governo della Nuova Zelanda concernente l'accordo commerciale tra la Svizzera e la Nuova Zelanda |  | 1957-03-22 | 1957-03-22 ([RU 1957 350](https://fedlex.data.admin.ch/eli/oc/1957/335_335_350)) |
