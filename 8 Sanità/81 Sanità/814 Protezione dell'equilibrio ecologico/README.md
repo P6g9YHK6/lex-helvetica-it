@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [814.5](814.5%20Radioprotezione/) | Radioprotezione | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="814.5%20Radioprotezione/814.59%20Gestione%20di%20eventi%20con%20aumento%20della%20radioattivit%C3%A0/">814.59</a> Gestione di eventi con aumento della radioattività (1)</details> |
+| [814.5](814.5%20Radioprotezione/) | Radioprotezione | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="814.5%20Radioprotezione/814.59%20Gestione%20di%20eventi%20con%20aumento%20della%20radioattivit%C3%A0/">814.59</a> Gestione di eventi con aumento della radioattività (1)<br>📄 <a href="814.5%20Radioprotezione/814.56%20Ordinanza%20concernente%20gli%20emolumenti%20nel%20campo%20della%20radioprotezione%20%28OERaP%29%20%281999%29.md">814.56</a> Ordinanza del 24 marzo 1999 concernente gli emolumenti nel campo della radioprotezione (OERaP)</details> |
 | [814.6](814.6%20Rifiuti/) | Rifiuti | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="814.6%20Rifiuti/814.680%20Ordinanza%20sul%20risanamento%20dei%20siti%20inquinati%20%28Ordinanza%20sui%20siti%20contaminati%2C%20OSiti%29.md">814.680</a> Ordinanza del 26 agosto 1998 sul risanamento dei siti inquinati (Ordinanza sui siti contaminati, OSiti)</details> |
