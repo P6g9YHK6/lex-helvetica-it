@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 43](https://img.shields.io/badge/Atti-43-A3261F)
+![Atti: 44](https://img.shields.io/badge/Atti-44-A3261F)
 
 ## Atti
 
@@ -33,6 +33,7 @@
 | [0.741.619.291](0.741.619.291%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Croazia%20relativo%20ai%20trasporti%20internazionali%20su%E2%80%A6%20%281995%29.md) | Accordo del 30 giugno 1995 tra il Consiglio federale svizzero e il Governo della Repubblica di Croazia relativo ai trasporti internazionali su strada di persone e merci |  | 1996-05-17 | 1996-05-17 ([RU 1996 1927](https://fedlex.data.admin.ch/eli/oc/1996/1927_1927_1927)) |
 | [0.741.619.314](0.741.619.314%20Accordo%20con%20il%20Governo%20del%20Regno%20di%20Danimarca%20concernente%20i%20trasporti%20internazionali%20su%20strada%20%281981%29.md) | Accordo del 27 agosto 1981 tra il Consiglio federale svizzero e il Governo del Regno di Danimarca concernente i trasporti internazionali su strada |  | 1982-03-25 | 1982-03-25 ([RU 1982 921](https://fedlex.data.admin.ch/eli/oc/1982/921_921_921)) |
 | [0.741.619.332](0.741.619.332%20Accordo%20con%20la%20Spagna%20concernente%20i%20trasporti%20internazionali%20su%20strada%20%281963%29.md) | Accordo del 23 gennaio 1963 fra la Svizzera e la Spagna concernente i trasporti internazionali su strada |  | 1963-08-21 | 1963-08-21 ([RU 1963 787](https://fedlex.data.admin.ch/eli/oc/1963/763_759_787)) |
+| [0.741.619.334](0.741.619.334%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Estonia%20relativo%20ai%20trasporti%20transfrontalieri%20su%E2%80%A6%20%281997%29.md) | Accordo del 25 giugno 1997 tra il Consiglio federale svizzero e il Governo della Repubblica di Estonia relativo ai trasporti transfrontalieri su strada di persone e merci |  | 1997-08-27 | 1997-08-27 ([RU 2003 2429](https://fedlex.data.admin.ch/eli/oc/2003/352)) |
 | [0.741.619.345](0.741.619.345%20Accordo%20con%20il%20Governo%20della%20Finlandia%20concernente%20i%20trasporti%20internazionali%20su%20strada%20%281980%29.md) | Accordo del 16 gennaio 1980 tra il Consiglio federale svizzero e il Governo della Finlandia concernente i trasporti internazionali su strada |  | 1981-05-28 | 1991-01-01 ([RU 1991 620](https://fedlex.data.admin.ch/eli/oc/1991/620_620_620)) |
 | [0.741.619.349.6](0.741.619.349.6%20Scambio%20di%20lettere%20con%20la%20Francia%20concernente%20la%20sostituzione%20d%27un%27autolinea%20alla%20ferrovia%E2%80%A6%20%281965%29.md) | Scambio di lettere del 24 luglio 1965 tra la Svizzera e la Francia concernente la sostituzione d'un'autolinea alla ferrovia Nyon-Crassier-Divonne |  | 1965-07-24 | 1965-07-24 ([RU 1965 813](https://fedlex.data.admin.ch/eli/oc/1965/815_819_813)) |
 | [0.741.619.349.7](0.741.619.349.7%20Accordo%20con%20la%20Francia%20sul%20regime%20della%20strada%20internazionale%20da%20Grand%20Lucelle%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Accordo del 29 gennaio 1937 tra la Svizzera e la Francia sul regime della strada internazionale da Grand Lucelle a Klösterli (con Protocollo finale) |  | 1938-02-05 | 1938-02-05 ([RU 54 86](https://fedlex.data.admin.ch/eli/oc/54/82_82_86)) |
