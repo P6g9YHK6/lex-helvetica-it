@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Settori
 
@@ -12,4 +12,4 @@
 | [0.2](0.2%20Diritto%20privato/) | Diritto privato - Procedura civile - Esecuzione | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="0.2%20Diritto%20privato/0.21%20Diritto%20delle%20persone%2C%20di%20famiglia%20e%20successorio/">0.21</a> Diritto delle persone, di famiglia e successorio. Diritti reali (1)<br>📂 <a href="0.2%20Diritto%20privato/0.23%20Propriet%C3%A0%20intellettuale/">0.23</a> Proprietà intellettuale (1)</details> |
 | [0.6](0.6%20Finanze/) | Finanze | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.6%20Finanze/0.63%20Dogane/">0.63</a> Dogane (1)</details> |
 | [0.7](0.7%20Lavori%20pubblici/) | Lavori pubblici - Energie - Trasporti e comunicazioni | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="0.7%20Lavori%20pubblici/0.74%20Trasporti%20e%20comunicazioni/">0.74</a> Trasporti e comunicazioni (5)</details> |
-| [0.8](0.8%20Sanit%C3%A0/) | Sanità - Lavoro - Sicurezza sociale | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.8%20Sanit%C3%A0/0.85%20Assistenza/">0.85</a> Assistenza (1)</details> |
+| [0.8](0.8%20Sanit%C3%A0/) | Sanità - Lavoro - Sicurezza sociale | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="0.8%20Sanit%C3%A0/0.81%20Sanit%C3%A0/">0.81</a> Sanità (1)<br>📂 <a href="0.8%20Sanit%C3%A0/0.85%20Assistenza/">0.85</a> Assistenza (1)</details> |
