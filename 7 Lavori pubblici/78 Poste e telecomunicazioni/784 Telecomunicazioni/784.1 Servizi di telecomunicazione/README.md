@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -13,4 +13,5 @@
 | [784.101.113](784.101.113%20Ordinanza%20dell%E2%80%99Ufficio%20federale%20delle%20comunicazioni%20sui%20servizi%20di%20telecomunicazione%20e%20gli%20elementi%E2%80%A6.md) | Ordinanza dell’Ufficio federale delle comunicazioni sui servizi di telecomunicazione e gli elementi d’indirizzo |  | 1998-01-01 | 2000-05-01 ([RU 2000 1056](https://fedlex.data.admin.ch/eli/oc/2000/166)) |
 | [784.101.2](784.101.2%20Ordinanza%20sugli%20impianti%20di%20telecomunicazione%20%28OIT%29.md) | Ordinanza del 6 ottobre 1997 sugli impianti di telecomunicazione (OIT) | OIT | 1998-01-01 | 2000-05-01 ([RU 2000 1058](https://fedlex.data.admin.ch/eli/oc/2000/167)) |
 | [784.101.21](784.101.21%20Ordinanza%20dell%27Ufficio%20federale%20delle%20comunicazioni%20del%209%20dicembre%20l997%20sugli%20impianti%E2%80%A6.md) | Ordinanza dell'Ufficio federale delle comunicazioni del 9 dicembre l997 sugli impianti di telecomunicazione |  | 1998-01-01 | 2000-05-01 ([RU 2000 1077](https://fedlex.data.admin.ch/eli/oc/2000/168)) |
+| [784.102.1](784.102.1%20Ordinanza%20sulla%20gestione%20delle%20frequenze%20e%20sulle%20concessioni%20di%20radiocomunicazione%20%28OGC%29.md) | Ordinanza del 6 ottobre 1997 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OGC) | OGC | 1998-01-01 | 2000-05-01 ([RU 2000 1088](https://fedlex.data.admin.ch/eli/oc/2000/169)) |
 | [784.106.12](784.106.12%20Ordinanza%20del%20DATEC%20sulle%20tasse%20amministrative%20nel%20settore%20delle%20telecomunicazioni.md) | Ordinanza del DATEC del 22 dicembre 1997 sulle tasse amministrative nel settore delle telecomunicazioni |  | 1998-01-01 | 2000-01-01 ([RU 2000 1100](https://fedlex.data.admin.ch/eli/oc/2000/174)) |
