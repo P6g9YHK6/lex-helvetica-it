@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [783](783%20Posta/) | Posta | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="783%20Posta/783.0%20Legge%20sulle%20poste%20%28LPO%29%20%281997%29.md">783.0</a> Legge del 30 aprile 1997 sulle poste (LPO)<br>📄 <a href="783%20Posta/783.01%20Ordinanza%20sulle%20poste%20%28OPO%29%20%281997%29.md">783.01</a> Ordinanza del 29 ottobre 1997 sulle poste (OPO)<br>📄 <a href="783%20Posta/783.1%20Legge%20federale%20sull%27organizzazione%20dell%27azienda%20delle%20poste%20della%20Confederazione%20%28Legge%E2%80%A6%20%281997%29.md">783.1</a> Legge federale del 30 aprile 1997 sull&#x27;organizzazione dell&#x27;azienda delle poste della Confederazione (Legge sull&#x27;organizzazione delle poste, LOP)</details> |
-| [784](784%20Telecomunicazioni/) | Telecomunicazioni | <details><summary>15 atti, mostra il contenuto</summary>📂 <a href="784%20Telecomunicazioni/784.1%20Servizi%20di%20telecomunicazione/">784.1</a> Servizi di telecomunicazione (13)<br>📂 <a href="784%20Telecomunicazioni/784.4%20Radio%20e%20televisione/">784.4</a> Radio e televisione (2)</details> |
+| [784](784%20Telecomunicazioni/) | Telecomunicazioni | <details><summary>16 atti, mostra il contenuto</summary>📂 <a href="784%20Telecomunicazioni/784.1%20Servizi%20di%20telecomunicazione/">784.1</a> Servizi di telecomunicazione (14)<br>📂 <a href="784%20Telecomunicazioni/784.4%20Radio%20e%20televisione/">784.4</a> Radio e televisione (2)</details> |
