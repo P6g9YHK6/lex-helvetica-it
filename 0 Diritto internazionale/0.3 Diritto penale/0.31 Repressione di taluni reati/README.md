@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -12,3 +12,4 @@
 | [0.311.21](0.311.21%20Convenzione%20sulla%20lotta%20alla%20corruzione%20di%20pubblici%20ufficiali%20stranieri%20nelle%20operazioni%E2%80%A6%20%28con%20all.%29.md) | Convenzione del 17 dicembre 1997 sulla lotta alla corruzione di pubblici ufficiali stranieri nelle operazioni economiche internazionali (con all.) |  | 2000-07-30 | 2000-07-30 ([RU 2003 4243](https://fedlex.data.admin.ch/eli/oc/2003/629)) |
 | [0.311.33](0.311.33%20Convenzione%20internazionale%20per%20la%20repressione%20dalla%20tratta%20delle%20donne%E2%80%A6%20%28con%20Atto%20finale%29.md) | Convenzione internazionale del 30 settembre 1921 per la repressione dalla tratta delle donne e dei fanciulli (con Atto finale) |  | 1926-02-01 | 2002-01-10 ([RU 2002 466](https://fedlex.data.admin.ch/eli/oc/2002/108)) |
 | [0.311.41](0.311.41%20Accordo%20internazionale%20per%20reprimere%20la%20diffusione%20delle%20pubblicazioni%20oscene%20%281910%29.md) | Accordo internazionale del 4 maggio 1910 per reprimere la diffusione delle pubblicazioni oscene |  | 1911-09-15 | 2002-04-11 ([RU 2002 2728](https://fedlex.data.admin.ch/eli/oc/2002/398)) |
+| [0.311.42](0.311.42%20Convenzione%20internazionale%20per%20la%20repressione%20della%20circolazione%20e%20del%20traffico%20delle%E2%80%A6%20%28con%20Atto%20finale%29.md) | Convenzione internazionale del 12 settembre 1923 per la repressione della circolazione e del traffico delle pubblicazioni oscene (con Atto finale) |  | 1926-02-01 | 2002-05-14 ([RU 2002 2729](https://fedlex.data.admin.ch/eli/oc/2002/399)) |
