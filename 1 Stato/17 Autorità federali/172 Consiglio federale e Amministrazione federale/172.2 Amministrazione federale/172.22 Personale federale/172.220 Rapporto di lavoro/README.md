@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Atti
 
@@ -28,6 +28,7 @@
 | [172.220.113](172.220.113%20Ordinanza%20sul%20personale%20del%20settore%20dei%20politecnici%20federali%20%28OPers%20settore%20dei%20PF%29.md) | Ordinanza sul personale del settore dei politecnici federali (OPers settore dei PF) |  | 2002-01-01 | 2002-01-01 ([RU 2002 1895](https://fedlex.data.admin.ch/eli/oc/2002/279)) |
 | [172.220.113.11](172.220.113.11%20Ordinanza%20sul%20personale%20scientifico%20del%20Politecnico%20federale%20di%20Zurigo.md) | Ordinanza del 4 dicembre 2001 sul personale scientifico del Politecnico federale di Zurigo |  | 2002-01-01 | 2002-01-01 ([RU 2002 564](https://fedlex.data.admin.ch/eli/oc/2002/125)) |
 | [172.220.113.41](172.220.113.41%20Ordinanza%20sulla%20commissione%20paritetica%20di%20riesame%20delle%20valutazioni%20delle%20funzioni%20nel%20settore%E2%80%A6.md) | Ordinanza dell' 11 aprile 2002 sulla commissione paritetica di riesame delle valutazioni delle funzioni nel settore dei PF |  | 2002-05-01 | 2002-05-01 ([RU 2002 1613](https://fedlex.data.admin.ch/eli/oc/2002/244)) |
+| [172.220.113.43](172.220.113.43%20Ordinanza%20sul%20rimborso%20delle%20spese%20nel%20settore%20dei%20PF.md) | Ordinanza sul rimborso delle spese nel settore dei PF |  | 2002-05-01 | 2002-05-01 ([RU 2002 1616](https://fedlex.data.admin.ch/eli/oc/2002/245)) |
 | [172.220.114](172.220.114%20Ordinanza%20sul%20personale%20del%20Tribunale%20federale%20%28OPersTF%29.md) | Ordinanza del 27 agosto 2001 sul personale del Tribunale federale (OPersTF) | OPersTF | 2002-01-01 | 2002-01-01 ([RU 2001 3258](https://fedlex.data.admin.ch/eli/oc/2001/487)) |
 | [172.220.114.1](172.220.114.1%20Ordinanza%20del%20Tribunale%20federale%20concernente%20i%20giudici%E2%80%A6%20%28Ordinanza%20sui%20giudici%20istruttori%3B%20OTFGI%29.md) | Ordinanza del Tribunale federale del 10 gennaio 2002 concernente i giudici istruttori federali (Ordinanza sui giudici istruttori; OTFGI) | OTFGI | 2002-01-10 | 2002-01-10 ([RU 2002 307](https://fedlex.data.admin.ch/eli/oc/2002/66)) |
 | [172.220.115](172.220.115%20Ordinanza%20sul%20personale%20del%20Tribunale%20federale%20delle%20assicurazioni%20%28OPersTFA%29.md) | Ordinanza sul personale del Tribunale federale delle assicurazioni del 23 ottobre 2001 (OPersTFA) | OPersTFA | 2002-01-01 | 2002-01-01 ([RU 2001 3287](https://fedlex.data.admin.ch/eli/oc/2001/488)) |
