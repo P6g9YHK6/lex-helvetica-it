@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -20,6 +20,7 @@
 | [0.814.285.1](0.814.285.1%20Accordo%20con%20il%20Governo%20italiano%20per%20iniziative%20comuni%20a%20difesa%20dall%27inquinamento%20delle%20acque%20%281985%29.md) | Accordo del 13 novembre 1985 tra il Consiglio federale svizzero e il Governo italiano per iniziative comuni a difesa dall'inquinamento delle acque |  | 1990-12-26 | 1990-12-26 ([RU 1991 237](https://fedlex.data.admin.ch/eli/oc/1991/237_237_237)) |
 | [0.814.287](0.814.287%20Convenzione%20sulla%20prevenzione%20dell%27inquinamento%20marino%20causato%20dallo%20scarico%20di%20rifiuti%20ed%20altre%E2%80%A6%20%281972%29.md) | Convenzione del 29 dicembre 1972 sulla prevenzione dell'inquinamento marino causato dallo scarico di rifiuti ed altre materie (con Allegati e Memorandum) |  | 1979-08-30 | 1994-02-20 ([RU 2005 73](https://fedlex.data.admin.ch/eli/oc/2005/14)) |
 | [0.814.289](0.814.289%20Convenzione%20internazionale%20sull%27intervento%20in%20alto%20mare%20in%20caso%20di%20sinistri%20che%20causino%E2%80%A6%20%28con%20All.%29.md) | Convenzione internazionale del 29 novembre 1969 sull'intervento in alto mare in caso di sinistri che causino o possano causare inquinamento da idrocarburi (con All.) |  | 1988-03-14 | 2003-07-28 ([RU 2003 2446](https://fedlex.data.admin.ch/eli/oc/2003/354)) |
+| [0.814.289.1](0.814.289.1%20Protocollo%20del%201973%20sull%27intervento%20in%20alto%20mare%20in%20caso%20di%20inquinamento%20da%20sostanze%20diverse%E2%80%A6%20%28con%20All.%29.md) | Protocollo del 1973 del 2 novembre 1973 sull'intervento in alto mare in caso di inquinamento da sostanze diverse dagli idrocarburi (con All.) |  | 1988-03-14 | 2003-08-27 ([RU 2003 3539](https://fedlex.data.admin.ch/eli/oc/2003/508)) |
 | [0.814.290](0.814.290%20Convenzione%20internazionale%20del%201990%20sulla%20preparazione%2C%20la%20lotta%20e%20la%20cooperazione%E2%80%A6%20%28con%20annesso%29.md) | Convenzione internazionale del 1990 del 30 novembre 1990 sulla preparazione, la lotta e la cooperazione in materia di inquinamento da idrocarburi (con annesso) |  | 1996-10-04 | 2003-07-17 ([RU 2003 2448](https://fedlex.data.admin.ch/eli/oc/2003/355)) |
 | [0.814.291.1](0.814.291.1%20Protocollo%20della%20Convenzione%20internazionale%20del%201969%20sulla%20responsabilit%C3%A0%20civile%20per%20i%20danni%E2%80%A6%20%281976%29.md) | Protocollo del 19 novembre 1976  della Convenzione internazionale del 1969 sulla responsabilità civile per i danni derivanti da inquinamento da idrocarburi |  | 1988-03-14 | 2002-08-13 ([RU 2003 3230](https://fedlex.data.admin.ch/eli/oc/2003/437)) |
 | [0.814.293](0.814.293%20Convenzione%20per%20la%20protezione%20dell%27ambiente%20marino%20dell%27Atlantico%20del%20Nord-Est%20%28con%20all.%20e%20app.%29.md) | Convenzione del 22 settembre 1992 per la protezione dell'ambiente marino dell'Atlantico del Nord-Est (con all. e app.) |  | 1998-03-25 | 1998-03-25 ([RU 2005 193](https://fedlex.data.admin.ch/eli/oc/2005/35)) |
