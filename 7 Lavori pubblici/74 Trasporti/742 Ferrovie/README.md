@@ -2,12 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [742.1](742.1%20Concessione%2C%20costruzione%20ed%20esercizio/) | Concessione, costruzione ed esercizio | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="742.1%20Concessione%2C%20costruzione%20ed%20esercizio/742.14%20Costruzione%20ed%20esercizio/">742.14</a> Costruzione ed esercizio (2)</details> |
+| [742.1](742.1%20Concessione%2C%20costruzione%20ed%20esercizio/) | Concessione, costruzione ed esercizio | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="742.1%20Concessione%2C%20costruzione%20ed%20esercizio/742.10%20Ordinamento%20generale/">742.10</a> Ordinamento generale (1)<br>📂 <a href="742.1%20Concessione%2C%20costruzione%20ed%20esercizio/742.14%20Costruzione%20ed%20esercizio/">742.14</a> Costruzione ed esercizio (2)</details> |
 | [742.22](742.22%20Contabilit%C3%A0/) | Contabilità | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="742.22%20Contabilit%C3%A0/742.221%20Ordinanza%20del%20DFTCE%20sulla%20contabilit%C3%A0%20delle%20imprese%20di%20trasporto%20concessionarie%20%28OCITC%29.md">742.221</a> Ordinanza del DFTCE del 18 dicembre 1995 sulla contabilità delle imprese di trasporto concessionarie (OCITC)</details> |
 | [742.3](742.3%20Ferrovie%20federali%20svizzere/) | Ferrovie federali svizzere | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="742.3%20Ferrovie%20federali%20svizzere/742.32%20Legge%20federale%20concernente%20lo%20sviluppo%20della%20rete%20delle%20strade%20ferrate%20federali%20sul%20territorio%E2%80%A6.md">742.32</a> Legge federale del 10 luglio 1912 concernente lo sviluppo della rete delle strade ferrate federali sul territorio ginevrino</details> |
