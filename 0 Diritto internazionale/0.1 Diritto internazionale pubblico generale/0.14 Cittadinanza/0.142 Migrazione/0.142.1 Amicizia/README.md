@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 56](https://img.shields.io/badge/Atti-56-A3261F)
+![Atti: 57](https://img.shields.io/badge/Atti-57-A3261F)
 
 ## Settori
 
@@ -46,6 +46,7 @@
 | [0.142.113.494](0.142.113.494%20Trattato%20di%20lavoro%20con%20la%20Francia%20%28con%20Protocollo%29.md) | Trattato di lavoro del 1<sup>o</sup> agosto 1946 tra la Svizzera e la Francia (con Protocollo) |  | 1947-02-03 | 1947-02-03 ([RU 63 438](https://fedlex.data.admin.ch/eli/oc/63/434_436_438)) |
 | [0.142.113.495](0.142.113.495%20Accordo%20relativo%20all%27immigrazione%20e%20al%20domicilio%20in%20Francia%20di%20agricoltori%20svizzeri%20%281946%29.md) | Accordo del 1<sup>o</sup> agosto 1946 relativo all'immigrazione e al domicilio in Francia di agricoltori svizzeri |  | 1946-08-01 | 1946-08-01 ([RU 63 443](https://fedlex.data.admin.ch/eli/oc/63/439_441_443)) |
 | [0.142.113.497](0.142.113.497%20Accordo%20su%20l%27ammissione%20di%20praticanti%20%28%C2%ABstagiaires%C2%BB%29%20in%20Francia%20e%20in%20Svizzera%20%281946%29.md) | Accordo del 1<sup>o</sup> agosto 1946 su l'ammissione di praticanti («stagiaires») in Francia e in Svizzera |  | 1946-08-01 | 1946-08-01 ([RU 63 446](https://fedlex.data.admin.ch/eli/oc/63/442_444_446)) |
+| [0.142.113.498](0.142.113.498%20Accordo%20con%20la%20Francia%20sui%20lavoratori%20frontalieri%20%281958%29.md) | Accordo del 15 aprile 1958 tra la Svizzera e la Francia sui lavoratori frontalieri |  | 1958-04-15 | 1958-04-15 ([RU 1986 446](https://fedlex.data.admin.ch/eli/oc/1986/446_446_446)) |
 | [0.142.113.721](0.142.113.721%20Convenzione%20di%20domicilio%20e%20di%20protezione%20giuridica%20con%20la%20Grecia%20%281927%29.md) | Convenzione di domicilio e di protezione giuridica del 1<sup>o</sup> dicembre 1927 tra la Svizzera e la Grecia |  | 1928-11-30 | 1928-11-30 ([RU 44 854](https://fedlex.data.admin.ch/eli/oc/44/808_866_854)) |
 | [0.142.114.231](0.142.114.231%20Trattato%20di%20amicizia%20e%20di%20domicilio%20con%20Sua%20Maest%C3%A0%20il%20Re%20del%20Regno%20Unito%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Trattato di amicizia e di domicilio del 14 agosto 1948 tra la Confederazione Svizzera e Sua Maestà il Re del Regno Unito di Gran Bretagna, dell'Irlanda e dei Dominî Britannici d'oltre mare, in nome del dominio dell'India (con Protocollo finale) |  | 1949-05-05 | 1949-05-05 ([RU 1949 433](https://fedlex.data.admin.ch/eli/oc/1949/429_429_433)) |
 | [0.142.114.361](0.142.114.361%20Trattato%20di%20amicizia%20con%20l%27Impero%20di%20Persia%20%28Iran%29%20%28con%20Protocollo%20finale%29.md) | Trattato di amicizia del 25 aprile 1934 tra la Confederazione Svizzera e l'Impero di Persia (Iran) (con Protocollo finale) |  | 1935-06-01 | 1935-06-01 ([RU 51 506](https://fedlex.data.admin.ch/eli/oc/51/410_422_506)) |
