@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
+![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
 
 ## Settori
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [0.13](0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/) | Confederazione, Cantoni e Stati finitimi | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/0.132%20Territorio/">0.132</a> Territorio (6)</details> |
 | [0.14](0.14%20Cittadinanza/) | Cittadinanza. Domicilio e dimora | <details><summary>19 atti, mostra il contenuto</summary>📂 <a href="0.14%20Cittadinanza/0.142%20Migrazione/">0.142</a> Migrazione (19)</details> |
-| [0.19](0.19%20Relazioni%20diplomatiche%20e%20consolari/) | Relazioni diplomatiche e consolari. Missioni speciali. Organizzazioni internazionali. Componimento dei conflitti. Riconduzione di accordi | <details><summary>8 atti, mostra il contenuto</summary>📂 <a href="0.19%20Relazioni%20diplomatiche%20e%20consolari/0.191%20Relazioni%20diplomatiche%20e%20consolari/">0.191</a> Relazioni diplomatiche e consolari. Missioni speciali (1)<br>📂 <a href="0.19%20Relazioni%20diplomatiche%20e%20consolari/0.193%20Componimento%20dei%20conflitti%20internazionali/">0.193</a> Componimento dei conflitti internazionali (6)<br>📂 <a href="0.19%20Relazioni%20diplomatiche%20e%20consolari/0.196%20Riconduzione%20di%20accordi%20per%20successione%20di%20Stati/">0.196</a> Riconduzione di accordi per successione di Stati (1)</details> |
+| [0.19](0.19%20Relazioni%20diplomatiche%20e%20consolari/) | Relazioni diplomatiche e consolari. Missioni speciali. Organizzazioni internazionali. Componimento dei conflitti. Riconduzione di accordi | <details><summary>9 atti, mostra il contenuto</summary>📂 <a href="0.19%20Relazioni%20diplomatiche%20e%20consolari/0.191%20Relazioni%20diplomatiche%20e%20consolari/">0.191</a> Relazioni diplomatiche e consolari. Missioni speciali (1)<br>📂 <a href="0.19%20Relazioni%20diplomatiche%20e%20consolari/0.193%20Componimento%20dei%20conflitti%20internazionali/">0.193</a> Componimento dei conflitti internazionali (6)<br>📂 <a href="0.19%20Relazioni%20diplomatiche%20e%20consolari/0.196%20Riconduzione%20di%20accordi%20per%20successione%20di%20Stati/">0.196</a> Riconduzione di accordi per successione di Stati (2)</details> |
