@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 46](https://img.shields.io/badge/Atti-46-A3261F)
+![Atti: 47](https://img.shields.io/badge/Atti-47-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [61](61%20Ordinamento%20generale/) | Ordinamento generale | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="61%20Ordinamento%20generale/611%20Gestione%20finanziaria/">611</a> Gestione finanziaria (4)<br>📂 <a href="61%20Ordinamento%20generale/614%20Controllo%20delle%20finanze/">614</a> Controllo delle finanze (1)</details> |
+| [61](61%20Ordinamento%20generale/) | Ordinamento generale | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="61%20Ordinamento%20generale/611%20Gestione%20finanziaria/">611</a> Gestione finanziaria (4)<br>📂 <a href="61%20Ordinamento%20generale/614%20Controllo%20delle%20finanze/">614</a> Controllo delle finanze (1)<br>📂 <a href="61%20Ordinamento%20generale/616%20Concessione%20di%20sussidi/">616</a> Concessione di sussidi (1)</details> |
 | [63](63%20Dogane/) | Dogane | <details><summary>17 atti, mostra il contenuto</summary>📂 <a href="63%20Dogane/631%20Ordinamento%20generale%20delle%20dogane/">631</a> Ordinamento generale delle dogane (8)<br>📂 <a href="63%20Dogane/632%20Tariffe%20doganali/">632</a> Tariffe doganali (9)</details> |
 | [64](64%20Imposte/) | Imposte | <details><summary>15 atti, mostra il contenuto</summary>📂 <a href="64%20Imposte/641.1%20Tasse%20di%20bollo/">641.1</a> Tasse di bollo (3)<br>📂 <a href="64%20Imposte/641.2%20Imposta%20sul%20valore%20aggiunto/">641.2</a> Imposta sul valore aggiunto (1)<br>📂 <a href="64%20Imposte/641.6%20Imposizione%20degli%20oli%20minerali/">641.6</a> Imposizione degli oli minerali (1)<br>📂 <a href="64%20Imposte/641.8%20Tasse%20sul%20traffico/">641.8</a> Tasse sul traffico (2)<br>📂 <a href="64%20Imposte/642.1%20Imposte%20dirette/">642.1</a> Imposte dirette (6)<br>📂 <a href="64%20Imposte/642.2%20Imposta%20preventiva/">642.2</a> Imposta preventiva (2)</details> |
 | [66](66%20Tassa%20d%27esenzione%20dall%27obbligo%20militare/) | Tassa d'esenzione dall'obbligo militare | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="66%20Tassa%20d%27esenzione%20dall%27obbligo%20militare/661%20Legge%20federale%20sulla%20tassa%20d%27esenzione%20dall%27obbligo%20militare%20%28LTEO%29.md">661</a> Legge federale del 12 giugno 1959 sulla tassa d&#x27;esenzione dall&#x27;obbligo militare (LTEO)</details> |
