@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 48](https://img.shields.io/badge/Atti-48-A3261F)
+![Atti: 49](https://img.shields.io/badge/Atti-49-A3261F)
 
 ## Atti
 
@@ -54,5 +54,6 @@
 | [0.748.131.934.923](0.748.131.934.923%20Scambio%20di%20note%20concernente%20le%20tasse%20sulla%20cifra%20d%27affari%20nella%20costruzione%20ed%20attrezzatura%E2%80%A6%20%281965%29.md) | Scambio di note del 15 maggio 1965 concernente le tasse sulla cifra d'affari nella costruzione ed attrezzatura dell'aeroporto di Basilea-Mullhouse a Blotzheim |  | 1965-05-15 | 1965-05-15 ([RU 1965 780](https://fedlex.data.admin.ch/eli/oc/1965/779_784_780)) |
 | [0.748.131.945.4](0.748.131.945.4%20Accordo%20tra%20il%20Consiglio%20federale%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%E2%80%A6%20%281985%29.md) | Accordo dell'11 novembre 1985 tra il Consiglio federale della Confederazione Svizzera e il Governo della Repubblica Italiana per le procedure strumentali di arrivo e di partenza dall'aerodromo di Lugano-Agno |  | 1985-11-11 | 1985-11-11 ([RU 1986 484](https://fedlex.data.admin.ch/eli/oc/1986/484_484_484)) |
 | [0.748.132.62](0.748.132.62%20Accordo%20sul%20finanziamento%20collettivo%20di%20taluni%20servizi%20di%20navigazione%20aerea%20in%20Groenlandia%20%28con%20all.%29.md) | Accordo del 25 settembre 1956 sul finanziamento collettivo di taluni servizi di navigazione aerea in Groenlandia (con all.) |  | 1958-06-06 | 1989-11-17 ([RU 2005 2065](https://fedlex.data.admin.ch/eli/oc/2005/333)) |
+| [0.748.132.63](0.748.132.63%20Accordo%20sul%20finanziamento%20collettivo%20di%20taluni%20servizi%20di%20navigazione%20aerea%20in%20Islanda%20%28con%20all.%29.md) | Accordo del 25 settembre 1956 sul finanziamento collettivo di taluni servizi di navigazione aerea in Islanda (con all.) |  | 1958-06-06 | 1989-11-17 ([RU 2005 2075](https://fedlex.data.admin.ch/eli/oc/2005/334)) |
 | [0.748.213.11](0.748.213.11%20Accordo%20multilaterale%20concernente%20i%20certificati%20di%20navigabilit%C3%A0%20degli%20aeromobili%20importati%20%281960%29.md) | Accordo multilaterale del 22 aprile 1960 concernente i certificati di navigabilità degli aeromobili importati |  | 1961-10-20 | 1972-06-01 ([RU 1961 948](https://fedlex.data.admin.ch/eli/oc/1961/911_928_948)) |
 | [0.748.213.193.36](0.748.213.193.36%20Accordo%20con%20gli%20Stati%20Uniti%20d%27America%20concernente%20i%20certificati%20di%20navigabilit%C3%A0%20degli%20aeromobili%E2%80%A6%20%281961%29.md) | Accordo del 13 ottobre 1961 tra la Svizzera e gli Stati Uniti d'America concernente i certificati di navigabilità degli aeromobili importati |  | 1962-11-21 | 1977-01-07 ([RU 1962 1693](https://fedlex.data.admin.ch/eli/oc/1962/1613_1671_1693)) |
