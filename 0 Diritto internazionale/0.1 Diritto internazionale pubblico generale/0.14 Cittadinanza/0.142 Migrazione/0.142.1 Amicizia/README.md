@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 35](https://img.shields.io/badge/Atti-35-A3261F)
+![Atti: 36](https://img.shields.io/badge/Atti-36-A3261F)
 
 ## Settori
 
@@ -38,6 +38,7 @@
 | [0.142.114.361](0.142.114.361%20Trattato%20di%20amicizia%20con%20l%27Impero%20di%20Persia%20%28Iran%29%20%28con%20Protocollo%20finale%29.md) | Trattato di amicizia del 25 aprile 1934 tra la Confederazione Svizzera e l'Impero di Persia (Iran) (con Protocollo finale) |  | 1935-06-01 | 1935-06-01 ([RU 51 506](https://fedlex.data.admin.ch/eli/oc/51/410_422_506)) |
 | [0.142.114.362](0.142.114.362%20Convenzione%20di%20domicilio%20con%20l%27Impero%20di%20Persia%20%28Iran%29%20%28con%20All.%29.md) | Convenzione di domicilio del 25 aprile 1934 tra la Confederazione Svizzera e l'Impero di Persia (Iran) (con All.) |  | 1935-07-02 | 1935-07-02 ([RU 51 511](https://fedlex.data.admin.ch/eli/oc/51/415_427_511)) |
 | [0.142.114.546](0.142.114.546%20Scambio%20di%20note%20per%20il%20riconoscimento%20reciproco%20in%20Svizzera%20e%20in%20Italia%20di%20certi%20diplomi%E2%80%A6%20%281926%29.md) | Scambio di note del 27/31 maggio 1926 per il riconoscimento reciproco in Svizzera e in Italia di certi diplomi di capomastro |  | 1926-05-31 | 1926-05-31 ([RU 43 121](https://fedlex.data.admin.ch/eli/oc/43/117_125_121)) |
+| [0.142.114.547](0.142.114.547%20Accordo%20con%20l%27Italia%20concernente%20l%27esercizio%20delle%20professioni%20di%20ingegnere%20e%20d%27architetto%20%281934%29.md) | Accordo del 5 maggio 1934 fra la Svizzera e l'Italia concernente l'esercizio delle professioni di ingegnere e d'architetto |  | 1938-01-11 | 1938-01-11 ([RU 54 23](https://fedlex.data.admin.ch/eli/oc/54/31_31_23)) |
 | [0.142.114.631](0.142.114.631%20Trattato%20di%20domicilio%20e%20di%20commercio%20con%20il%20Giappone%20%28con%20Protocollo%20verbale%20di%20firma%29.md) | Trattato di domicilio e di commercio del 21 giugno 1911 fra la Svizzera e il Giappone (con Protocollo verbale di firma) |  | 1911-12-21 | 1911-12-21 ([RU 28 63](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
 | [0.142.115.141](0.142.115.141%20Trattato%20di%20domicilio%20con%20il%20Principato%20di%20Liechtenstein%20%281874%29.md) | Trattato di domicilio del 6 luglio 1874 tra la Svizzera e il Principato di Liechtenstein |  | 1875-01-29 | 1875-01-29 ([RU 1 453](https://fedlex.data.admin.ch/eli/oc/1/452_414_453)) |
 | [0.142.116.363](0.142.116.363%20Dichiarazione%20con%20il%20Regno%20dei%20Paesi%20Bassi%20concernente%20l%27avviso%20reciproco%20dell%27ammissione%E2%80%A6%20%281909%29.md) | Dichiarazione del 25 marzo/17 aprile 1909 fra la Confederazione Svizzera e il Regno dei Paesi Bassi concernente l'avviso reciproco dell'ammissione degli alienati d'uno dei due Stati negli asili dell'altro Stato e della loro uscita da questi istituti |  | 1909-04-17 | 1909-04-17 ([RU 25 414](https://fedlex.data.admin.ch/eli/oc/25/414_475_414)) |
