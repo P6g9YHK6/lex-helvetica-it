@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [748.01](748.01%20Ordinanza%20sulla%20navigazione%20aerea%20%28ONA%29.md) | Ordinanza del 14 novembre 1973 sulla navigazione aerea (ONA) | ONA | 1974-01-01 | 2001-04-01 ([RU 2001 1067](https://fedlex.data.admin.ch/eli/oc/2001/161)) |
 | [748.111.1](748.111.1%20Ordinanza%20concernente%20la%20salvaguardia%20della%20sovranit%C3%A0%20sullo%20spazio%20aereo%20%28OSS%29%20%281984%29.md) | Ordinanza del 17 ottobre 1984 concernente la salvaguardia della sovranità sullo spazio aereo (OSS) | OSS | 1984-11-01 | 2003-01-20 ([RU 2003 253](https://fedlex.data.admin.ch/eli/oc/2003/42)) |
 | [748.111.11](748.111.11%20Ordinanza%20concernente%20la%20salvaguardia%20della%20sovranit%C3%A0%20sullo%20spazio%20aereo%20in%20caso%20di%20navigazione%E2%80%A6.md) | Ordinanza dell'8 novembre 1989 concernente la salvaguardia della sovranità sullo spazio aereo in caso di navigazione aerea non limitata |  | 1989-12-01 | 2001-01-01 ([RU 2001 511](https://fedlex.data.admin.ch/eli/oc/2001/103)) |
+| [748.112.11](748.112.11%20Ordinanza%20sulle%20tasse%20dell%27Ufficio%20federale%20dell%27aviazione%20civile%20%28OTA%29%20%281989%29.md) | Ordinanza del 25 settembre 1989 sulle tasse dell'Ufficio federale dell'aviazione civile (OTA) | OTA | 1990-01-01 | 2003-06-01 ([RU 2003 1195](https://fedlex.data.admin.ch/eli/oc/2003/206)) |
 | [748.121.11](748.121.11%20Ordinanza%20del%20DATEC%20concernente%20le%20norme%20di%20circolazione%20per%20aeromobili%20%28ONCA%29%20%281981%29.md) | Ordinanza del DATEC del 4 maggio 1981 concernente le norme di circolazione per aeromobili (ONCA) | ONCA | 1981-09-01 | 2001-01-01 ([RU 2001 511](https://fedlex.data.admin.ch/eli/oc/2001/103)) |
 | [748.126.1](748.126.1%20Ordinanza%20concernente%20il%20servizio%20di%20ricerche%20e%20di%20salvataggio%20dell%27aviazione%20civile%20%28ORSA%29.md) | Ordinanza del 7 novembre 2001 concernente il servizio di ricerche e di salvataggio dell'aviazione civile (ORSA) | ORSA | 2002-01-01 | 2002-01-01 ([RU 2001 3092](https://fedlex.data.admin.ch/eli/oc/2001/465)) |
 | [748.126.11](748.126.11%20Ordinanza%20sull%27organizzazione%20e%20il%20funzionamento%20del%20servizio%20di%20ricerche%20e%20salvataggio%E2%80%A6%20%28ORS%29.md) | Ordinanza del 17 marzo 1955 sull'organizzazione e il funzionamento del servizio di ricerche e salvataggio dell'aviazione civile (ORS) | ORS | 1955-05-01 | 2002-01-01 ([RU 2001 3094](https://fedlex.data.admin.ch/eli/oc/2001/466)) |
