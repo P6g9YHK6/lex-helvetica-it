@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -11,4 +11,5 @@
 | [971.119](971.119%20Decreto%20federale%20che%20approva%20l%27adesione%20della%20Svizzera%20al%20Comitato%20consultivo%20internazionale%E2%80%A6.md) | Decreto federale del 26 aprile 1951 che approva l'adesione della Svizzera al Comitato consultivo internazionale del cotone |  | 1951-04-26 | 1951-04-26 ([RU 1952 210](https://fedlex.data.admin.ch/eli/oc/1952/204_205_210)) |
 | [973.20](973.20%20Legge%20federale%20sulla%20conclusione%20di%20accordi%20di%20consolidamento%20di%20debiti.md) | Legge federale del 24 marzo 2000 sulla conclusione di accordi di consolidamento di debiti |  | 2000-08-01 | 2000-08-01 ([RU 2000 1889](https://fedlex.data.admin.ch/eli/oc/2000/292)) |
 | [974.0](974.0%20Legge%20federale%20su%20la%20cooperazione%20allo%20sviluppo%20e%20l%27aiuto%20umanitario%20internazionali.md) | Legge federale del 19 marzo 1976 su la cooperazione allo sviluppo e l'aiuto umanitario internazionali |  | 1977-07-01 | 2000-09-01 ([RU 2000 1915](https://fedlex.data.admin.ch/eli/oc/2000/294)) |
+| [974.03](974.03%20Ordinanza%20sull%27aiuto%20in%20caso%20di%20catastrofe%20all%27estero%20%28OACata%29.md) | Ordinanza del 24 ottobre 2001 sull'aiuto in caso di catastrofe all'estero (OACata) | OACata | 2001-11-01 | 2001-11-01 ([RU 2001 2740](https://fedlex.data.admin.ch/eli/oc/2001/415)) |
 | [974.1](974.1%20Decreto%20federale%20concernente%20la%20cooperazione%20con%20gli%20Stati%20dell%27Europa%20dell%27Est.md) | Decreto federale del 24 marzo 1995 concernente la cooperazione con gli Stati dell'Europa dell'Est |  | 1998-03-01 | 2000-09-01 ([RU 2000 1915](https://fedlex.data.admin.ch/eli/oc/2000/294)) |
