@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [941.1](941.1%20Moneta/) | Moneta | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="941.1%20Moneta/941.15%20Decreto%20federale%20che%20approva%20l%27adesione%20della%20Svizzera%20agli%20Accordi%20generali%20di%20credito%20del%20Fondo%E2%80%A6.md">941.15</a> Decreto federale del 14 dicembre 1983 che approva l&#x27;adesione della Svizzera agli Accordi generali di credito del Fondo monetario internazionale</details> |
 | [941.3](941.3%20Metalli%20preziosi/) | Metalli preziosi | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="941.3%20Metalli%20preziosi/941.311.1%20Istruzioni%20concernenti%20l%27applicazione%20della%20legislazione%20sul%20controllo%20dei%20metalli%20preziosi%20%28ICMP%29%20%E2%80%A6.md">941.311.1</a> Istruzioni del 1° maggio 1998 concernenti l&#x27;applicazione della legislazione sul controllo dei metalli preziosi (ICMP) - D.243 </details> |
+| [941.4](941.4%20Esplosivi/) | Esplosivi | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="941.4%20Esplosivi/941.411%20Ordinanza%20sugli%20esplosivi%20%281980%29.md">941.411</a> Ordinanza del 26 marzo 1980 sugli esplosivi</details> |
