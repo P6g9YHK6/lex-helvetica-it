@@ -1,0 +1,11 @@
+# 📂 RS 514.4: Animali
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [514.42](514.42%20Ordinanza%20concernente%20i%20cavalli%20dell%27esercito.md) | Ordinanza del 17 febbraio 1999 concernente i cavalli dell'esercito |  | 1999-03-01 | 1999-03-01 ([RU 1999 1331](https://fedlex.data.admin.ch/eli/oc/1999/183)) |
