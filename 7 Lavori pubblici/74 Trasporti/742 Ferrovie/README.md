@@ -1,0 +1,11 @@
+# 📂 RS 742: Ferrovie
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [742.3](742.3%20Ferrovie%20federali%20svizzere/) | Ferrovie federali svizzere | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="742.3%20Ferrovie%20federali%20svizzere/742.32%20Legge%20federale%20concernente%20lo%20sviluppo%20della%20rete%20delle%20strade%20ferrate%20federali%20sul%20territorio%E2%80%A6.md">742.32</a> Legge federale del 10 luglio 1912 concernente lo sviluppo della rete delle strade ferrate federali sul territorio ginevrino</details> |

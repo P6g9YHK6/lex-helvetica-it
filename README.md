@@ -94,7 +94,7 @@ Gli atti pubblicati ma non ancora in vigore attendono come pull request in [lex-
 
 | Atti | Cronologia dal | Atti modificatori |
 |---|---|---|
-| 90 | 1875 | 90 |
+| 91 | 1875 | 91 |
 
 ## Licenza e responsabilità
 
@@ -110,5 +110,5 @@ Fa parte di [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), che cont
 | [1](1%20Stato/) | Stato - Popolo - Autorità | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="1%20Stato/11%20Stemma/">11</a> Stemma. Sede della Confederazione. Festa nazionale (2)</details> |
 | [2](2%20Diritto%20privato/) | Diritto privato - Procedura civile - Esecuzione | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="2%20Diritto%20privato/23%20Propriet%C3%A0%20intellettuale%20e%20protezione%20dei%20dati/">23</a> Proprietà intellettuale e protezione dei dati (1)</details> |
 | [4](4%20Scuola/) | Scuola - Scienza - Cultura | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="4%20Scuola/41%20Scuola/">41</a> Scuola (3)</details> |
-| [7](7%20Lavori%20pubblici/) | Lavori pubblici - Energia - Trasporti e comunicazioni | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="7%20Lavori%20pubblici/72%20Lavori%20pubblici/">72</a> Lavori pubblici (1)</details> |
+| [7](7%20Lavori%20pubblici/) | Lavori pubblici - Energia - Trasporti e comunicazioni | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="7%20Lavori%20pubblici/72%20Lavori%20pubblici/">72</a> Lavori pubblici (1)<br>📂 <a href="7%20Lavori%20pubblici/74%20Trasporti/">74</a> Trasporti (1)</details> |
 | [Cantoni](Cantoni/) | Cantoni | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="Cantoni/Grigioni/">Grigioni</a> Grigioni (1)<br>📂 <a href="Cantoni/Ticino/">Ticino</a> Ticino (2)</details> |
