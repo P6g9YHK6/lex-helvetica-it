@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [172.041.0](172.041.0%20Ordinanza%20sulle%20tasse%20e%20spese%20nella%20procedura%20amministrativa.md) | Ordinanza del 10 settembre 1969 sulle tasse e spese nella procedura amministrativa |  | 1969-10-01 | 2003-01-01 ([RU 2002 3845](https://fedlex.data.admin.ch/eli/oc/2002/592)) |
+| [172.041.1](172.041.1%20Ordinanza%20generale%20sugli%20emolumenti%20%28OgeEm%29.md) | Ordinanza generale sugli emolumenti dell' 8 settembre 2004 (OgeEm) | OgeEm | 2005-01-01 | 2005-01-01 ([RU 2004 4471](https://fedlex.data.admin.ch/eli/oc/2004/677)) |
 | [172.041.12](172.041.12%20Ordinanza%20della%20Cancelleria%20federale%20concernente%20gli%20emolumenti%20per%20la%20consegna%20di%20dati%20giuridici.md) | Ordinanza del 24 giugno 1999 della Cancelleria federale concernente gli emolumenti per la consegna di dati giuridici |  | 1999-07-01 | 1999-07-01 ([RU 1999 1699](https://fedlex.data.admin.ch/eli/oc/1999/260)) |
 | [172.041.15](172.041.15%20Ordinanza%20del%20DFI%20sugli%20emolumenti%20dell%27Archivio%20federale%20%28Ordinanza%20sugli%20emolumenti%20ARF%2C%20OE%20ARF%29.md) | Ordinanza del DFI del 1° dicembre 1999 sugli emolumenti dell'Archivio federale (Ordinanza sugli emolumenti ARF) | OE ARF | 2000-01-01 | 2000-01-01 ([RU 1999 3476](https://fedlex.data.admin.ch/eli/oc/1999/489)) |
 | [172.042.110](172.042.110%20Ordinanza%20sugli%20emolumenti%20in%20materia%20di%20stato%20civile%20%28OESC%29.md) | Ordinanza del 27 ottobre 1999 sugli emolumenti in materia di stato civile (OESC) | OESC | 2000-01-01 | 2004-07-01 ([RU 2004 2903](https://fedlex.data.admin.ch/eli/oc/2004/360)) |
