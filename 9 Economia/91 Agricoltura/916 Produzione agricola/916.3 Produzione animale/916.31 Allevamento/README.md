@@ -8,6 +8,6 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [916.310](916.310%20Ordinanza%20concernente%20l%27allevamento%20di%20animali.md) | Ordinanza del 7 dicembre 1998 concernente l'allevamento di animali |  | 1999-01-01 | 2001-01-01 ([RU 2000 2639](https://fedlex.data.admin.ch/eli/oc/2000/428)) |
+| [916.310](916.310%20Ordinanza%20concernente%20l%27allevamento%20di%20animali.md) | Ordinanza del 7 dicembre 1998 concernente l'allevamento di animali |  | 1999-01-01 | 2004-01-01 ([RU 2003 4931](https://fedlex.data.admin.ch/eli/oc/2003/730)) |
 | [916.310.51](916.310.51%20Ordinanza%20del%20DFE%20sull%27importo%20dei%20contributi%20all%27esportazione%20per%20il%20bestiame%20da%20allevamento.md) | Ordinanza del DFE del 7 dicembre 1998 sull'importo dei contributi all'esportazione per il bestiame da allevamento |  | 1999-01-01 | 2002-08-01 ([RU 2002 2681](https://fedlex.data.admin.ch/eli/oc/2002/379)) |
 | [916.314.1](916.314.1%20Ordinanza%20sul%20sussidio%20al%20servizio%20consultivo%20e%20sanitario%20per%20l%27allevamento%20porcino%20%28OSSP%29.md) | Ordinanza del 27 giugno 1984 sul sussidio al servizio consultivo e sanitario per l'allevamento porcino (OSSP) | OSSP | 1985-01-01 | 2003-05-01 ([RU 2003 956](https://fedlex.data.admin.ch/eli/oc/2003/172)) |
