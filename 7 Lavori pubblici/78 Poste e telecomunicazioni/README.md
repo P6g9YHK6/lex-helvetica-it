@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
+| [783](783%20Posta/) | Posta | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="783%20Posta/783.01%20Ordinanza%20sulle%20poste%20%28OPO%29%20%281997%29.md">783.01</a> Ordinanza del 29 ottobre 1997 sulle poste (OPO)</details> |
 | [784](784%20Telecomunicazioni/) | Telecomunicazioni | <details><summary>12 atti, mostra il contenuto</summary>📂 <a href="784%20Telecomunicazioni/784.1%20Servizi%20di%20telecomunicazione/">784.1</a> Servizi di telecomunicazione (12)</details> |
