@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 139](https://img.shields.io/badge/Atti-139-A3261F)
+![Atti: 140](https://img.shields.io/badge/Atti-140-A3261F)
 
 ## Settori
 
@@ -19,6 +19,7 @@
 | [0.142.111.141](0.142.111.141%20Convenzione%20con%20l%27Afghanistan%20%28con%20Protocollo%20finale%29.md) | Convenzione del 17 febbraio 1928 fra la Svizzera e l'Afghanistan (con Protocollo finale) |  | 1928-04-20 | 1928-04-20 ([RU 44 232](https://fedlex.data.admin.ch/eli/oc/44/232_236_232)) |
 | [0.142.111.187](0.142.111.187%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Sudafrica%20relativo%20allo%20scambio%20di%20tirocinanti%20%281998%29.md) | Accordo del 15 giugno 1998 tra il Consiglio federale svizzero e il Governo della Repubblica del Sudafrica relativo allo scambio di tirocinanti |  | 1998-06-15 | 1998-06-15 ([RU 2001 24](https://fedlex.data.admin.ch/eli/oc/2001/7)) |
 | [0.142.111.231](0.142.111.231%20Convenzione%20di%20domicilio%20e%20di%20commercio%20con%20l%27Albania%20%28con%20Protocollo%20finale%29.md) | Convenzione di domicilio e di commercio del 10 giugno 1929 tra la Svizzera e l'Albania (con Protocollo finale) |  | 1930-03-03 | 1930-03-03 ([RU 46 88](https://fedlex.data.admin.ch/eli/oc/46/82_82_88)) |
+| [0.142.111.232](0.142.111.232%20Accordo%20con%20il%20Governo%20della%20Repubblica%20d%27Albania%20sulla%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%282004%29.md) | Accordo del 19 marzo 2004 tra il Consiglio federale svizzero e il Governo della Repubblica d'Albania sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico |  | 2004-07-01 | 2004-07-01 ([RU 2004 3945](https://fedlex.data.admin.ch/eli/oc/2004/562)) |
 | [0.142.111.239](0.142.111.239%20Accordo%20con%20il%20Governo%20della%20Repubblica%20d%27Albania%20concernente%20la%20riammissione%20di%20persone%E2%80%A6%20%28con%20prot.%29.md) | Accordo del 29 febbraio 2000 tra il Consiglio federale svizzero e il Governo della Repubblica d'Albania concernente la riammissione di persone senza dimora autorizzata (con prot.) |  | 2000-09-01 | 2002-07-03 ([RU 2004 1275](https://fedlex.data.admin.ch/eli/oc/2004/149)) |
 | [0.142.111.272](0.142.111.272%20Scambio%20di%20note%20con%20l%27Algeria%20concernente%20la%20dispensa%20dall%27obbligo%20del%20visto%20per%20taluni%E2%80%A6%20%281991%29.md) | Scambio di note del 15 gennaio/28 maggio 1991 tra la Svizzera e l'Algeria concernente la dispensa dall'obbligo del visto per taluni cittadini dell'altro Stato |  | 1991-05-28 | 1991-05-28 ([RU 1991 1890](https://fedlex.data.admin.ch/eli/oc/1991/1890_1890_1890)) |
 | [0.142.111.272.1](0.142.111.272.1%20Scambio%20di%20lettere%20con%20l%27Algeria%20che%20completa%20l%27Accordo%20concernente%20la%20dispensa%20dall%27obbligo%E2%80%A6%20%281992%29.md) | Scambio di lettere del 15/21 giugno 1992 tra la Svizzera e l'Algeria che completa l'Accordo del 15 gennaio/28 maggio 1991 concernente la dispensa dall'obbligo del visto per taluni cittadini dell'altro Stato |  | 1992-09-21 | 1992-09-21 ([RU 1993 2895](https://fedlex.data.admin.ch/eli/oc/1993/2895_2895_2895)) |
