@@ -1,0 +1,11 @@
+# 📂 RS 916.112: Altri cereali, foraggi e paglie
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [916.112.211](916.112.211%20Ordinanza%20concernente%20la%20determinazione%20delle%20aliquote%20di%20dazio%20e%20l%27importazione%20di%20cereali%E2%80%A6.md) | Ordinanza del 7 dicembre 1998 concernente la determinazione delle aliquote di dazio e l'importazione di cereali, alimenti per animali, paglia, strame e merci la cui trasformazione produce residui che servono al foraggiamento (Ordinanza sull'importazione di cereali e di alimenti per animali) |  | 1999-01-01 | 2001-07-01 ([RU 2001 1658](https://fedlex.data.admin.ch/eli/oc/2001/248)) |
