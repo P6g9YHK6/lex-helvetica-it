@@ -1,0 +1,875 @@
+---
+sr: "273"
+title: "Legge del 4 dicembre 1947 di procedura civile federale"
+short: "PC"
+eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421/20010101/it"
+version_date: "2001-01-01"
+type: "Legge federale"
+adopted: "1947-12-04"
+in_force_since: "1948-07-01"
+source_format: "pdf-a"
+---
+
+# Legge di procedura civile federale
+
+del 4 dicembre 1947  (Stato 5  dicembre 2000)
+
+L’Assemblea federale della Confederazione Svizzera,
+
+visti gli articoli 106 a 114 della Costituzione federale[^preamble-1];[^preamble-2] visto il messaggio del Consiglio federale del 14 marzo 1947,
+
+decreta:
+
+[^preamble-1]: Queste disposizioni corrispondono agli art. 143-145, 168 cpv. 1 e 188-191 (entrato in vigore che sia il relativo decreto federale dell’8 ottobre 1999 sulla riforma giudiziaria; FF 1999 7454: art. 188-191c) della Cost. federale del 18 apr. 1999 (RS 101).
+[^preamble-2]: Nuovo testo giusta il n. II 2 della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2719 2724; FF 1999 8431 8512).
+
+## Titolo primo: Campo di applicazione della legge e competenza
+
+### Art. 1 <a id="art-1"></a>
+
+Campo di appli- [^art_1-1] La presente legge regola la procedura nelle cause civili giudicate dal cazione Tribunale federale come giurisdizione unica e indicate nell’articolo 41 della legge federale sull’organizzazione giudiziaria[^art_1-2].[^art_1-3]
+
+<sup>2</sup> Essa è completata dalle norme dei titoli primo, nono e decimo della legge federale del 16 dicembre 1943[^art_1-4] sull’organizzazione giudiziaria, in quanto non vi deroghino le disposizioni seguenti.
+
+[^art_1-1]: Queste disposizioni corrispondono agli art. 143-145, 168 cpv. 1 e 188-191 (entrato in vigore che sia il relativo decreto federale dell’8 ottobre 1999 sulla riforma giudiziaria; FF 1999 7454: art. 188-191c) della Cost. federale del 18 apr. 1999 (RS 101).
+[^art_1-2]: RS 173.110
+[^art_1-3]: Nuovo testo giusta il n. II 2 della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2719 2724; FF 1999 8431 8512).
+[^art_1-4]: RS 173.110. Ai tit. nono e decimo OG, nel testo del 16 dic. 1943, corrispondono ora i tit. settimo e ottavo, nel testo del 20 dic. 1968.
+
+### Art. 2 <a id="art-2"></a>
+
+Competenza [^art_2-1] L’azione può essere promossa al Tribunale federale solo quando, secondo il diritto federale o il diritto cantonale, un tribunale svizzero è competente per territorio.
+
+<sup>2</sup> La proroga di giurisdizione a favore di un tribunale svizzero non vincola il Tribunale federale, il quale può, d’ufficio, dichiarare l’azione inammissibile. Il Tribunale federale ha però l’obbligo di giudicare la causa quando una parte ha il domicilio, la dimora abituale o una stabile organizzazione in Svizzera ovvero se, giusta la legge federale del 18 dicembre 1987[^art_2-2] sul diritto internazionale privato, all’oggetto litigioso dev’essere applicato il diritto svizzero.[^art_2-3]
+
+[^art_2-1]: Queste disposizioni corrispondono agli art. 143-145, 168 cpv. 1 e 188-191 (entrato in vigore che sia il relativo decreto federale dell’8 ottobre 1999 sulla riforma giudiziaria; FF 1999 7454: art. 188-191c) della Cost. federale del 18 apr. 1999 (RS 101).
+[^art_2-2]: RS 291
+[^art_2-3]: Nuovo testo giusta il n. II 3 dell’all. alla LF del 18 dic. 1987 sul diritto internazionale privato, in vigore dal 1° gen. 1989 (RS 291).
+
+## Titolo secondo: Principi generali di procedura
+
+### Compito del giudice
+
+#### Art. 3 <a id="art-3"></a>
+
+<sup>1</sup> Il giudice esamina d’ufficio l’ammissibilità della petizione e di tutti gli ulteriori atti processuali.
+
+<sup>2</sup> Il giudice non può pronunciare oltre i limiti delle conclusioni delle parti e deve fondare il suo giudizio solamente su fatti allegati nel corso della procedura. Egli deve tuttavia richiamare l’attenzione delle parti sull’insufficienza delle loro conclusioni e adoperarsi affinchè indichino in modo completo i dati e i mezzi di prova necessari all’accertamento del vero stato di fatto. A questo scopo, egli può interpellare le parti personalmente in ogni stadio della causa.
+
+### Lingua
+
+#### Art. 4 <a id="art-4"></a>
+
+<sup>1</sup> Il giudice e le parti devono servirsi di una delle lingue nazionali della Confederazione.
+
+<sup>2</sup> Ove occorra, il giudice ordina la traduzione.
+
+### Giudice delegato
+
+#### Art. 5 <a id="art-5"></a>
+
+<sup>1</sup> Un giudice delegato dirige lo scambio degli allegati scritti e prepara la causa per il dibattimento principale.
+
+<sup>2</sup> Egli stabilisce le garanzie e le anticipazioni per spese processuali e ripetibili che le parti devono fornire giusta gli articoli 150 e 151 della legge federale del 16 dicembre 1943[^art_5-1] sull’organizzazione giudiziaria. Egli decide sulle spese giudiziarie quando la lite termina prima del dibattimento principale mediante transazione giudiziale o desistenza e, in quest’ultimo caso, fissa l’ammontare alle ripetibili.
+
+<sup>3</sup> Un secondo giudice deve intervenire all’audizione dei testimoni, all’ispezione oculare e all’interrogatorio delle parti.
+
+[^art_5-1]: RS 173.110
+
+### Sospensione del processo
+
+#### Art. 6 <a id="art-6"></a>
+
+<sup>1</sup> Il giudice può disporre che il processo sia sospeso per ragioni di opportunità, in particolar modo quando si deve risolvere un’altra contestazione la cui definizione può influire sulla decisione della causa.
+
+<sup>2</sup> Il processo è sospeso per legge nei casi specialmente previsti, come pure per la morte di una parte.
+
+<sup>3</sup> In quest’ultimo caso il giudice può disporre che il processo sia ripreso quando la rinuncia all’eredità non è più possibile o è stata ordinata la liquidazione d’ufficio. I processi urgenti possono essere ripresi anche prima dal rappresentante dell’eredità.
+
+<sup>4</sup> Se il giudice non ottiene, nè dalla comunione ereditaria nè dalla controparte, le indicazioni necessarie sulla legittimazione degli eredi a continuare il processo, la causa viene stralciata dal ruolo.
+
+### Verbale
+
+#### Art. 7 <a id="art-7"></a>
+
+<sup>1</sup> Il verbale è steso seduta stante. Esso deve contenere le conclusioni delle parti, le disposizioni del giudice, come pure l’essenziale delle allegazioni di fatto che non si trovano nelle memorie delle parti, le risultanze dell’ispezione oculare e dell’interrogatorio delle parti, nonché le deposizioni dei testimoni e dei periti.
+
+<sup>2</sup> Il segretario legge o dà da leggere le deposizioni alle parti, ai testimoni e ai periti che le hanno fatte, i quali le devono sottoscrivere. Alla fine dell’udienza egli legge alle parti, su loro domanda, il rimanente del verbale, per le eventuali modificazioni; di questa lettura è fatta menzione a verbale.
+
+<sup>3</sup> I verbali stenografici saranno accompagnati da trascrizioni certificate conformi dal cancelliere.
+
+### Restituzione e conservazione degli atti
+
+#### Art. 8 <a id="art-8"></a>
+
+<sup>1</sup> Terminata la causa, i documenti sono restituiti, contro ricevuta, a chi li ha prodotti.
+
+<sup>2</sup> L’inserto giudiziario, contenente gli allegati delle parti, le procure dei loro rappresentanti, le ordinanze e le comunicazioni del giudice, i verbali e la sentenza, è depositato in archivio.
+
+## Titolo terzo: Termini, notifiche, omissione di atti processuali e restituzione in intero
+
+### Termini e citazioni
+
+#### Art. 9 <a id="art-9"></a>
+
+Il giudice fissa i termini che non sono previsti dalla legge ed emette le citazioni.
+
+### Forma della notifica
+
+#### Art. 10 <a id="art-10"></a>
+
+<sup>1</sup> Le comunicazioni giudiziali sono notificate alla parte; se la parte ha un procuratore, esse sono notificate a quest’ultimo. Se una parte è tenuta a comparire personalmente, la citazione deve indicarlo.
+
+<sup>2</sup> Le ordinanze e le sentenze sono di regola notificate per mezzo della posta, nel modo previsto per gli atti giudiziali; possono essere notificate anche in altro modo, contro ricevuta.
+
+<sup>3</sup> Per le notifiche da fare all’estero, si procede secondo i trattati internazionali; in mancanza di questi, la notifica è fatta per il tramite del Dipartimento federale di giustizia e polizia.
+
+### Notifica mediante pubblicazione
+
+#### Art. 11 <a id="art-11"></a>
+
+<sup>1</sup> Se l’indirizzo del destinatario è sconosciuto, la notifica si fa mediante pubblicazione. Tuttavia la notifica della petizione mediante pubblicazione avviene solo dopo che l’attore ha eseguito infruttuosamente le indagini che si possono esigere da lui per conoscere l’indirizzo del convenuto.
+
+<sup>2</sup> La pubblicazione è ammissibile anche nel caso in cui è da presumere che una notifica all’estero non può essere eseguita.
+
+<sup>3</sup> La pubblicazione avviene mediante inserzione nel Foglio federale e, se il giudice lo ritiene opportuno, anche in altri fogli. Quale giorno della notifica vale quello in cui esce il Foglio federale.
+
+### Conseguenze dell’omissione di atti processuali
+
+#### Art. 12 <a id="art-12"></a>
+
+<sup>1</sup> Salvo disposizione contraria della legge, l’omissione di un atto processuale ha la sola conseguenza che la causa continua il suo corso senza l’atto omesso.
+
+<sup>2</sup> Se una parte non compare, l’udienza ha nondimeno luogo. Tuttavia le precedenti allegazioni della parte non comparsa sono tenute in considerazione.
+
+<sup>3</sup> Quando, per l’omissione di un atto scritto o per la mancata comparsa di una parte, allegazioni di fatto della controparte sono rimaste incontestate, la prova relativa deve essere ordinata se esistono motivi di dubitare della loro esattezza.
+
+<sup>4</sup> Alla parte non comparsa è notificata una copia del verbale. Tuttavia questa notifica non è fatta nel caso in cui essa dovesse avvenire mediante la pubblicazione, giusta l’articolo 11.
+
+<sup>5</sup> Se ambedue le parti non compaiono per il giorno stabilito, il giudice le invita a giustificarsi. Se la loro assenza risulta ingiustificata, egli può stralciare la causa dal ruolo e mettere a carico di ciascuna di esse la metà delle spese.
+
+### Restituzione in intero
+
+#### Art. 13 <a id="art-13"></a>
+
+<sup>1</sup> La restituzione in intero, per inosservanza di un termine o per mancata comparsa, è accordata se l’istante o il suo procuratore fu, senza sua colpa, impedito di agire o di comparire. L’istanza deve essere presentata entro dieci giorni dalla cessazione dell’impedimento. Trattandosi dell’inosservanza di un termine, l’atto omesso deve essere compiuto entro questi dieci giorni. L’istanza deve rendere plausibile l’impedimento.
+
+<sup>2</sup> La restituzione in intero è negata se è manifestamente irrilevante per l’esito del processo.
+
+<sup>3</sup> Sull’istanza statuisce il giudice delegato, quando questi ha ordinato l’atto omesso, negli altri casi il tribunale.
+
+## Titolo quarto: Parti e partecipazione di terzi al processo
+
+### Capacità di stare in giudizio
+
+#### Art. 14 <a id="art-14"></a>
+
+Una parte può stare in giudizio se ha l’esercizio dei diritti civili.
+
+### Intervento
+
+#### Art. 15 <a id="art-15"></a>
+
+<sup>1</sup> Chi rende verosimile un proprio interesse giuridico a che una lite vertente tra altre persone sia vinta da una parte, può intervenire per assistere quest’ultima. Sull’ammissibilità dell’intervento decide il giudice delegato; se l’intervento è chiesto in sede di dibattimento principale, il tribunale. Entro dieci giorni, la decisione del giudice può essere deferita al tribunale.
+
+<sup>2</sup> L’intervenuto può proporre, in quanto lo stadio della procedura lo consenta, tutte le azioni e le eccezioni e compiere tutti gli atti giudiziali che non sono in contrasto con quelli della parte che assiste.
+
+<sup>3</sup> Tuttavia l’intervenuto può procedere indipendentemente da detta parte se, in virtù del diritto sostanziale, la sentenza avrà effetto direttamente sui suoi rapporti giuridici con la parte avversaria.
+
+<sup>4</sup> Il giudice deve dare conoscenza delle sue ordinanze anche all’intervenuto; se l’intervenuto procede in modo indipendente, tutte le notifiche devono essere fatte a lui come alla parte che assiste.
+
+### Denuncia della lite
+
+#### Art. 16 <a id="art-16"></a>
+
+<sup>1</sup> Quando una parte denuncia una lite ad un terzo contro il quale reputa avere, se essa soccombe, un’azione in garanzia o in risarcimento di danni, o verso il quale essa ritiene che potrebbe essere chiamata a rispondere dell’esito del processo, questo terzo può, senza dover rendere verosimile il proprio interesse, intervenire per assistere il denunciante.
+
+<sup>2</sup> Pari diritto spetta anche ai terzi ai quali il chiamato in causa denuncia alla sua volta la lite alle stesse condizioni.
+
+<sup>3</sup> Quando la denuncia della lite è notificata dal giudice, essa indica i motivi di siffatta notifica e lo stadio del processo.
+
+### Sostituzione di parte
+
+#### Art. 17 <a id="art-17"></a>
+
+<sup>1</sup> La sostituzione di parte è ammessa solo col consenso della controparte.
+
+<sup>2</sup> La parte che si ritira è solidalmente responsabile, con quella che la sostituisce, delle spese giudiziarie fatte fino alla sostituzione.
+
+<sup>3</sup> Il cambiamento di persone per successione universale o in virtù di disposizioni legali speciali non costituisce sostituzione di parte.
+
+### Rappresentanza delle parti
+
+#### Art. 18 <a id="art-18"></a>
+
+<sup>1</sup> Con riserva dell’articolo 29 capoverso 5 della legge federale del 16 dicembre 1943[^art_18-1] sull’organizzazione giudiziaria, le parti possono stare in giudizio personalmente o farsi rappresentare da un procuratore.
+
+<sup>2</sup> Le norme del Codice delle obbligazioni[^art_18-2], circa i limiti e l’estinzione della facoltà di rappresentanza, regolano anche gli effetti della procura rispetto al tribunale.
+
+<sup>3</sup> Gli atti processuali compiuti da un rappresentante non autorizzato e non ratificati dal rappresentato, devono essere annullati d’ufficio. Le spese processuali sono a carico del rappresentante.
+
+[^art_18-1]: RS 173.110
+[^art_18-2]: RS 220
+
+## Titolo quinto: Scambio degli allegati scritti
+
+### Produzione di mezzi d’azione e di difesa
+
+#### Art. 19 <a id="art-19"></a>
+
+<sup>1</sup> Le parti espongono in una sola volta tutte le loro ragioni e pretese, indicando i mezzi di azione e di difesa. È riservato l’articolo 30 capoverso 1.
+
+<sup>2</sup> La fattispecie e i mezzi di prova possono ancora essere completati nel corso dello scambio ulteriore di allegati, se questo ha luogo, e oralmente nel dibattimento preparatorio fino all’inizio dell’assunzione delle prove. Essi possono essere successivamente completati soltanto nel caso che il ritardo sia scusabile o se possono essere presi in considerazione d’ufficio nuovi dati e mezzi, in conformità dell’articolo 3 capoverso 2 periodo 2. La stessa limitazione vale per la parte che non ha prodotto una memoria entro il termine fissato.
+
+<sup>3</sup> Le spese cagionate dal ritardo sono a carico della parte che era in grado di produrre i nuovi mezzi di prova in tempo utile.
+
+### Numero di copie degli atti scritti
+
+#### Art. 20 <a id="art-20"></a>
+
+<sup>1</sup> Gli atti scritti devono essere presentati in numero di copie sufficienti per il tribunale e ogni controparte. Quando più attori o più convenuti hanno eletto un rappresentante comune, basta per essi una sola copia.
+
+<sup>2</sup> Se mancano copie o la procura scritta del rappresentante, si procede in conformità dell’articolo 30 capoverso 2 della legge federale del 16 dicembre 1943[^art_20-1] sull’organizzazione giudiziaria e, se l’atto è insufficiente nella forma o sconveniente, secondo il capoverso 3.
+
+[^art_20-1]: RS 173.110
+
+### Litispendenza
+
+#### Art. 21 <a id="art-21"></a>
+
+<sup>1</sup> La causa è iniziata mediante il deposito della petizione scritta presso il Tribunale federale.
+
+<sup>2</sup> Il tribunale resta competente anche se i fatti sui quali si fonda la sua competenza sono modificati successivamente. L’alienazione dell’oggetto litigioso o la cessione del diritto in contestazione, in corso di causa, non modifica la legittimazione attiva e passiva.
+
+<sup>3</sup> Nel rimanente, la litispendenza non impedisce la modificazione dello stato di fatto esistente al momento del deposito della petizione.
+
+### Cause di inammissibilità
+
+#### Art. 22 <a id="art-22"></a>
+
+La petizione è inammissibile quando l’azione è già pendente o è già stata oggetto di una sentenza passata in giudicato.
+
+### Petizione
+
+#### Art. 23 <a id="art-23"></a>
+
+La petizione deve contenere:
+
+- a. il nome, il domicilio e la designazione esatta delle parti;
+- b. le conclusioni dell’attore;
+- c. i dati determinanti la competenza del Tribunale federale;
+- d. l’esposizione chiara dei fatti idonei a giustificare le conclusioni (art. 19);
+- e. l’enunciazione esatta, per ciascun fatto, dei mezzi di prova, con richiamo dei numeri degli annessi (lett. f);
+- f. l’elenco numerato degli annessi;
+- g. la data e la firma dell’estensore dell’atto.
+
+### Cumulo di azioni
+
+### 1. Oggettivo
+
+### 2. Soggettivo (liteconsorti)
+
+#### Art. 24 <a id="art-24"></a>
+
+<sup>1</sup> L’attore che intende esercitare più azioni contro lo stesso convenuto può farle valere in un’unica petizione, se il Tribunale federale è competente per giudicare ogni singola pretesa. Questa condizione non è richiesta per pretese accessorie.
+
+<sup>2</sup> Più persone possono agire o essere convenute con la stessa petizione:
+
+- a. se esiste tra loro una comunione giuridica in relazione con l’oggetto litigioso o se i loro diritti o le loro obbligazioni derivano da una stessa causa materiale e giuridica. Il giudice può chiamare in causa un terzo che faccia parte della comunione giuridica. Il chiamato in causa diventa parte in lite;
+- b. se pretese di eguale natura, che si fondano su di una causa materiale e giuridica essenzialmente dello stesso genere, formano l’oggetto di una lite, semprechè la competenza del Tribunale federale esista per ognuna di esse.
+
+<sup>3</sup> Quando lo reputa necessario, il giudice può ordinare d’ufficio, in ogni stadio della procedura, la disgiunzione delle cause.
+
+#### Azione di accertamento
+
+##### Art. 25 <a id="art-25"></a>
+
+Per accertare l’esistenza o l’inesistenza di un rapporto di diritto può essere proposta un’azione, quando l’attore ha un interesse giuridico all’accertamento immediato.
+
+#### Modificazione della petizione
+
+##### Art. 26 <a id="art-26"></a>
+
+<sup>1</sup> L’attore può modificare le sue conclusioni formulando altre o più ampie pretese, purché siano in relazione con quelle precedenti.
+
+<sup>2</sup> L’allegazione di fatti nuovi per motivare conclusioni modificate è limitata dall’articolo 19 capoversi 2 e 3.
+
+#### Ritiro della petizione
+
+##### Art. 27 <a id="art-27"></a>
+
+<sup>1</sup> L’attore può ritirare la petizione prima che sia notificata al convenuto. Il giudice delegato lo avverte di questa facoltà quando la petizione è inammissibile per vizio di forma.
+
+<sup>2</sup> Se, entro i venti giorni, la petizione è introdotta di nuovo e il vizio tolto, l’inizio della litispendenza è fatto risalire al giorno del deposito della prima. Lo stesso vale nel caso in cui il tribunale ha dichiarato la petizione inammissibile per vizio di forma.
+
+<sup>3</sup> Dopo la notifica, la petizione può essere ritirata soltanto se vi consente il convenuto; in mancanza di questo consenso, il ritiro della petizione vale come desistenza. È riservato l’articolo 73 capoverso 3.
+
+#### Notificazione della petizione
+
+##### Art. 28 <a id="art-28"></a>
+
+<sup>1</sup> La petizione è notificata al convenuto fissandogli un termine per la risposta.
+
+<sup>2</sup> Se il convenuto richiede che siano fornite garanzie per le spese ripetibili, giusta l’articolo 150 capoverso 2 della legge federale del 16 dicembre 1943[^art_28-1] sull’organizzazione giudiziaria, il termine è sospeso. Se la richiesta è respinta o se le garanzie sono state fornite, il giudice fissa un nuovo termine per la risposta.
+
+[^art_28-1]: RS 173.110
+
+#### Risposta alla petizione
+
+##### Art. 29 <a id="art-29"></a>
+
+La risposta deve contenere:
+
+- a. tutte le eccezioni contro l’ammissibilità della petizione, con la motivazione;
+- b. le conclusioni sul merito;
+- c. la domanda riconvenzionale (art. 31), se il convenuto la propone;
+- d. la risposta ai fatti enunciati nella petizione e l’esposizione chiara dei fatti che motivano le conclusioni (art. 19). La motivazione della domanda riconvenzionale può essere aggiunta alla risposta o presentata separatamente;
+- e. l’enunciazione esatta, per ciascun fatto, delle prove e controprove, con richiamo dei numeri dell’elenco degli annessi (lett. f), come pure delle obiezioni alle prove invocate dall’attore;
+- f. l’elenco numerato degli annessi;
+- g. la data e la firma dell’estensore dell’atto.
+
+#### Limitazione della risposta
+
+##### Art. 30 <a id="art-30"></a>
+
+<sup>1</sup> Il giudice delegato può ordinare che la risposta sia limitata alla questione dell’ammissibilità della petizione, se esistono dubbi seri a questo proposito o se il convenuto immediatamente dopo la notifica della petizione fa valere seri motivi al riguardo.
+
+<sup>2</sup> Se la limitazione risulta in seguito infondata, lo scambio degli allegati scritti è completato.
+
+#### Domanda riconvenzionale
+
+##### Art. 31 <a id="art-31"></a>
+
+<sup>1</sup> Il convenuto può proporre una domanda riconvenzionale per le pretese indicate nell’articolo 41 della legge federale del 16 dicembre 1943 sull’organizzazione giudiziaria[^art_31-1].[^art_31-2] La sua pretesa deve avere una connessione giuridica con la domanda principale, oppure le due pretese devono essere compensabili.
+
+<sup>2</sup> La domanda riconvenzionale rimane pendente anche quando la domanda principale diviene caduca.
+
+[^art_31-1]: RS 173.110
+[^art_31-2]: Nuovo testo del per. giusta il n. II 2 della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2719 2724; FF 1999 8431 8512).
+
+#### Scambio ulteriore di allegati scritti
+
+##### Art. 32 <a id="art-32"></a>
+
+<sup>1</sup> La risposta è notificata all’attore fissandogli, se è il caso, un termine per rispondere alla domanda riconvenzionale. Sono applicabili, per analogia, gli articoli 28 e 29 lettere a, b e d a g.
+
+<sup>2</sup> Il giudice delegato ordina una replica se appare necessario che l’attore si spieghi per iscritto sulle allegazioni della risposta. Nelle stesse condizioni può essere assegnato un termine al convenuto per presentare una duplica.
+
+#### Documenti an-
+
+#### nessi. Designazione dei mezzi di prova
+
+##### Art. 33 <a id="art-33"></a>
+
+<sup>1</sup> Ciascuna delle parti deve aggiungere al suo allegato, in un inserto numerato progressivamente, i documenti ch’essa produce a titolo di prova e, in caso di riferimento ai registri pubblici, i relativi estratti autenticati. Rimane riservata la dispensa di produzione prevista nell’articolo 53. Se gli annessi sono voluminosi, i punti citati devono essere precisati.
+
+<sup>2</sup> Quando una parte non possiede documenti dei quali intende valersi, indica il nome e l’indirizzo del detentore. Nello stesso modo sono designati i testimoni notificati.
+
+## Titolo sesto: Procedura preparatoria
+
+### Inizio
+
+#### Art. 34 <a id="art-34"></a>
+
+<sup>1</sup> Terminato lo scambio degli allegati scritti, il giudice delegato apre la procedura preparatoria.
+
+<sup>2</sup> Quando è stata ordinata una limitazione della risposta secondo l’articolo 30 o una misura siffatta si riveli ormai opportuna, si abbrevia in conformità la procedura preparatoria. L’istruzione può essere limitata ad una sola questione di merito, se la soluzione di questa mette presumibilmente fine alla lite.
+
+### Dibattimento preparatorio
+
+#### Art. 35 <a id="art-35"></a>
+
+<sup>1</sup> Nel dibattimento preparatorio orale il giudice delegato discute con le parti l’oggetto della lite e, se necessario, induce a precisare, rettificare, semplificare o completare le loro allegazioni. Di regola le parti sono convocate personalmente a questo dibattimento.
+
+<sup>2</sup> Il giudice delegato procede in seguito all’assunzione delle prove.
+
+<sup>3</sup> L’assunzione delle prove è rinviata al dibattimento principale quando ragioni particolari esigono che il tribunale prenda direttamente conoscenza dei fatti della causa.
+
+<sup>4</sup> Il giudice delegato può prescindere dal dibattimento preparatorio orale se le parti vi consentono.
+
+## Titolo settimo: Prova 1. Disposizioni generali
+
+### Fatti da provare; confessione
+
+#### Art. 36 <a id="art-36"></a>
+
+<sup>1</sup> L’assunzione delle prove è ammissibile soltanto per accertare fatti rilevanti e contestati, salvo, per questi ultimi, il caso in cui si deve indagare d’ufficio la situazione di fatto e riservato l’articolo 12 capoverso 3.
+
+<sup>2</sup> Tenendo conto dell’insieme delle allegazioni d’una parte e del suo contegno nel corso del processo, il giudice decide se, in mancanza di una ammissione formale, un fatto debba essere ritenuto come contestato da essa.
+
+<sup>3</sup> Il giudice apprezza liberamente in quale misura la confessione, che è stata revocata o modificata con aggiunte o restrizioni, perde di valore.
+
+<sup>4</sup> Parimente egli decide in quale misura una confessione stragiudiziale rende superflua la prova.
+
+### Scelta dei mezzi di prova da parte del giudice
+
+#### Art. 37 <a id="art-37"></a>
+
+Il giudice non è vincolato dai mezzi di prova offerti dalle parti; egli prende in considerazione soltanto quelli necessari. Il giudice può valersi di mezzi di prova che le parti non hanno offerto.
+
+### Assunzione delle prove in presenza delle parti e visione dei documenti
+
+#### Art. 38 <a id="art-38"></a>
+
+Le parti hanno il diritto di assistere all’assunzione delle prove e di prendere visione dei documenti prodotti. Quando la salvaguardia di segreti di affari d’una parte o d’un terzo lo esige, il giudice prende conoscenza della prova, escludendo la controparte o ambedue le parti.
+
+### Prove da assumere all’estero
+
+#### Art. 39 <a id="art-39"></a>
+
+Se delle prove devono essere assunte all’estero, vi si procede mediante rogatoria. Nel caso in cui la prova possa essere assunta da un agente diplomatico o consolare svizzero, la richiesta dovrà essere diretta a lui.
+
+### Libero apprezzamento delle prove
+
+#### Art. 40 <a id="art-40"></a>
+
+Il giudice valuta le prove secondo il suo libero convincimento. Egli prende in considerazione il contegno delle parti nel processo, per esempio il rifiuto di ottemperare ad una citazione personale, di rispondere a domande del giudice o di produrre i mezzi di prova richiesti.
+
+### Provvedimenti conservativi
+
+#### Art. 41 <a id="art-41"></a>
+
+Il giudice delegato prende le misure idonee ad assicurare le prove in pericolo di scomparire. Prima del deposito della petizione, questo compito spetta alla giurisdizione cantonale.
+
+## 2. Mezzi di prova a. Testimoni
+
+### Diritto di non deporre
+
+#### Art. 42 <a id="art-42"></a>
+
+<sup>1</sup> Possono rifiutare di deporre:
+
+- a. la persona interrogata su fatti la cui rivelazione esporrebbe a procedimento penale, a grave disonore o a un danno pecuniario immediato se stessa, il suo coniuge, i suoi parenti o affini in linea diretta e in secondo grado della linea collaterale, i suoi genitori adottivi od il suo figlio adottivo;
+- b. le persone menzionate nell’articolo 321 numero 1 del Codice penale svizzero[^art_42-1], se si tratta di fatti che, secondo quest’articolo, concernono il segreto professionale, salvo che l’interessato abbia dato il suo consenso alla rivelazione del segreto.
+
+<sup>2</sup> Il giudice può dispensare il testimonio dalla rivelazione di altri segreti professionali, come pure di un segreto d’affari quando, anche tenuto conto delle misure precauzionali dell’articolo 38, l’interesse del testimonio a mantenere il segreto supera l’interesse della parte a rivelarlo.
+
+<sup>3</sup> Per quanto concerne l’obbligo dei funzionari di deporre su fatti di cui hanno avuto notizia nell’esercizio delle loro funzioni, sono applicabili le disposizioni restrittive del diritto amministrativo federale o cantonale.
+
+[^art_42-1]: RS 311.0
+
+### Citazione
+
+#### Art. 43 <a id="art-43"></a>
+
+La citazione deve enunciare sommariamente i fatti sui quali il testimonio sarà udito e menzionare il suo diritto ad un’indennità e le conseguenze dell’assenza ingiustificata.
+
+### Mancata comparsa
+
+#### Art. 44 <a id="art-44"></a>
+
+<sup>1</sup> Il testimonio che si prevale del diritto di non deporre non è liberato dall’obbligo di ottemperare alla citazione, eccetto che questa sia stata formalmente revocata.
+
+<sup>2</sup> Il testimonio non comparso senza sufficiente giustificazione è condannato al pagamento delle spese causate dalla sua assenza. Egli può essere condotto con la forza all’udienza.
+
+<sup>3</sup> Il testimonio che, citato una seconda volta, non compare senza giustificazione sufficiente o, nonostante la comminatoria di sanzioni penali, rifiuta senza legittimo motivo di deporre è punito con l’arresto sino a dieci giorni o con la multa sino a 300 franchi.
+
+<sup>4</sup> Sul diritto di non deporre e sull’inflizione della pena per disobbedienza decide il giudice delegato; in sede di dibattimento principale, il tribunale.
+
+### Audizione
+
+#### Art. 45 <a id="art-45"></a>
+
+<sup>1</sup> Ciascun testimonio è esaminato in modo che gli altri testi da sentire non siano presenti. Se le sue dichiarazioni sono in contraddizione con quelle d’altri testimoni, egli può essere messo a confronto con essi.
+
+<sup>2</sup> Al testimonio dev’essere richiamato, quando occorre, il suo diritto di non deporre; egli sarà esortato a dire la verità e ammonito sulle sanzioni che l’articolo 307 del Codice penale svizzero[^art_45-1] prevede per la falsa testimonianza.
+
+[^art_45-1]: RS 311.0
+
+### Diritto d’interrogare
+
+#### Art. 46 <a id="art-46"></a>
+
+Il testimonio è interrogato dal giudice. Le parti hanno la facoltà di chiedere che il testimonio precisi e completi la sua deposizione; il giudice decide sull’ammissibilità delle domande proposte.
+
+### Audizione per rogatoria
+
+#### Art. 47 <a id="art-47"></a>
+
+A scanso di spese sproporzionate, l’audizione può essere affidata al giudice cantonale del domicilio del testimonio. Sono applicabili le norme della procedura cantonale.
+
+### Indennità
+
+#### Art. 48 <a id="art-48"></a>
+
+Il testimonio ha diritto al rimborso delle spese necessarie di viaggio. Inoltre può chiedere di essere risarcito per la perdita di guadagno, e cioè totalmente se deve fare assegnamento su di esso; altrimenti, secondo l’equo apprezzamento del giudice.
+
+### Informazioni scritte
+
+#### Art. 49 <a id="art-49"></a>
+
+Il giudice può raccogliere presso autorità e, eccezionalmente, anche presso privati informazioni scritte. Secondo il suo prudente criterio, decide se esse costituiscono prova sufficiente o se abbisognano della conferma mediante deposizione giudiziale.
+
+## b. Documenti
+
+### Obbligo di edizione delle parti
+
+#### Art. 50 <a id="art-50"></a>
+
+<sup>1</sup> Ciascuna parte è obbligata a produrre in giudizio i documenti in suo possesso. Se nega di possedere un documento, può essere invitata, sotto comminatoria di sanzioni penali, secondo l’articolo 64, ad indicare il luogo ove esso si trova.
+
+<sup>2</sup> Il giudice apprezza, secondo l’articolo 40, l’atteggiamento della parte che rifiuta di produrre un documento o d’indicare ove esso si trova o che intenzionalmente lo fa scomparire o lo rende inutilizzabile.
+
+### Obbligo di edizione di terzi
+
+#### Art. 51 <a id="art-51"></a>
+
+<sup>1</sup> I terzi sono obbligati a produrre in giudizio i documenti in loro possesso. Essi sono dispensati da quest’obbligo se si tratta di documenti relativi a fatti sui quali potrebbero rifiutarsi di deporre come testimoni in virtù dell’articolo 42. Se il rifiuto è fondato solo per singole parti d’un documento che possono essere rese invisibili con l’apposizione di suggelli o in altro modo, l’obbligo di produzione sussiste usando questa cautela.
+
+<sup>2</sup> Il terzo che contesta di possedere un documento può essere udito come testimonio per indicare ove esso si trova.
+
+<sup>3</sup> Il giudice applica per analogia l’articolo 44 capoversi 3 e 4 a chi non ottempera all’invito di produrre un documento o rifiuta di produrlo.
+
+<sup>4</sup> Sono riservate le disposizioni speciali che disciplinano la produzione dei documenti delle amministrazioni pubbliche della Confederazione e dei Cantoni.
+
+### Modalità della edizione
+
+#### Art. 52 <a id="art-52"></a>
+
+<sup>1</sup> Il documento dev’essere prodotto in originale oppure in copia autentica o fotografica. Il giudice ha la facoltà di chiedere la produzione dell’originale.
+
+<sup>2</sup> Con l’autorizzazione del giudice, i punti non destinati a far prova possono essere resi invisibili al giudice e alle parti con l’apposizione di suggelli o in altro modo.
+
+### Consultazione sul posto
+
+#### Art. 53 <a id="art-53"></a>
+
+I documenti che, per loro natura, non possono essere prodotti in giudizio, o la cui produzione lederebbe gli interessi legittimi di terzi, possono essere consultati dove si trovano.
+
+### Contestazione dell’autenticità
+
+#### Art. 54 <a id="art-54"></a>
+
+<sup>1</sup> Se l’autenticità d’un documento è contestata e appare effettivamente dubbia, il giudice ordina le prove necessarie.
+
+<sup>2</sup> Se per la falsificazione d’un documento è in corso un procedimento penale, il giudice può sospendere il processo sino al termine di detto procedimento.
+
+## c. Ispezione oculare
+
+### Obbligo di prestarsi alla ispezione
+
+#### Art. 55 <a id="art-55"></a>
+
+<sup>1</sup> Le parti hanno l’obbligo di consentire un’ispezione sulla loro persona e sulle cose in loro possesso. Il giudice apprezza, conformemente all’articolo 40, la loro eventuale opposizione.
+
+<sup>2</sup> I terzi hanno l’obbligo di consentire un’ispezione sulle cose in loro possesso, se non sono in diritto di rifiutarsi in virtù dell’articolo 42 applicabile per analogia. Un rifiuto ingiustificato ha per conseguenza le sanzioni previste dall’articolo 44 capoversi 3 e 4. Il giudice può inoltre chiedere l’aiuto della polizia per ottenere l’accesso agli immobili.
+
+<sup>3</sup> Se la cosa da ispezionare può essere portata al tribunale, essa è prodotta nello stesso modo di un documento.
+
+### Modo di procedere
+
+#### Art. 56 <a id="art-56"></a>
+
+<sup>1</sup> Quando occorre, il giudice cita all’ispezione oculare i testimoni ed i periti.
+
+<sup>2</sup> Il giudice, che non stimi necessaria od opportuna la sua personale constatazione del fatto, può ordinare che l’ispezione oculare sia eseguita dal solo perito.
+
+<sup>3</sup> Le parti non partecipano all’ispezione se la salvaguardia di un segreto conformemente all’articolo 38 periodo 2 o la natura della visita lo esigono
+
+## d. Periti
+
+### Compiti
+
+#### Art. 57 <a id="art-57"></a>
+
+<sup>1</sup> Quando, per chiarire le circostanze di una causa, è necessaria un’indagine che richiede cognizioni speciali, il giudice si fa assistere da uno o più periti, i quali partecipano all’istruttoria della causa nella misura da lui stabilita e danno il proprio parere sulle questioni loro sottoposte.
+
+<sup>2</sup> Il giudice dà possibilità alle parti di esprimersi sulle questioni sottoposte ai periti e di proporre modificazioni ed aggiunte ad esse.
+
+### Nomina
+
+#### Art. 58 <a id="art-58"></a>
+
+<sup>1</sup> Per i periti valgono gli stessi motivi di ricusazione che per i giudici conformemente agli articoli 22 e 23 della legge federale del 16 dicembre 1943[^art_58-1] sull’organizzazione giudiziaria.
+
+<sup>2</sup> Il giudice dà alle parti la possibilità di presentare le loro obiezioni contro le persone che intende nominare quali periti.
+
+[^art_58-1]: RS 173.110
+
+### Doveri
+
+#### Art. 59 <a id="art-59"></a>
+
+<sup>1</sup> Il perito deve prestare la sua opera secondo scienza e coscienza e con perfetta imparzialità. Egli è avvertito di questo dovere al momento della sua nomina.
+
+<sup>2</sup> Il perito che adempie con negligenza il proprio ufficio è punibile con una multa disciplinare conformemente all’articolo 31 capoverso 1 della legge federale del 16 dicembre 1943[^art_59-1] sull’organizzazione giudiziaria.
+
+[^art_59-1]: RS 173.110
+
+### Referto
+
+#### Art. 60 <a id="art-60"></a>
+
+<sup>1</sup> Il perito deve presentare il suo referto motivato, o per iscritto, entro un termine da stabilire, o verbalmente, ad una udienza; in questo caso è steso processo verbale. Se sono stati nominati più periti, essi redigono in comune il loro referto, purchè i loro pareri concordino; in caso di divergenza, presentano referti separati. Se il referto risponde ai requisiti necessari, viene trasmesso in copia alle parti. Esse possono proporne la completazione o la dilucidazione o chiedere una nuova perizia.
+
+<sup>2</sup> Il giudice formula oralmente in udienza o per iscritto i quesiti che ritiene necessari a dilucidare o completare il referto. Egli può far capo ad altri periti quando reputa insufficiente il referto. È applicabile l’articolo 58.
+
+### Indennità
+
+#### Art. 61 <a id="art-61"></a>
+
+Il perito ha diritto al rimborso delle sue spese, come pure ad un onorario secondo il libero apprezzamento del giudice.
+
+## e. Interrogatorio delle parti
+
+### Modo di procedere
+
+#### Art. 62 <a id="art-62"></a>
+
+<sup>1</sup> Per provare un fatto, il giudice può sottoporre una parte di all’interrogatorio. Se si tratta d’un fatto di cui ambedue le parti possono avere conoscenza, egli interrogherà l’una e l’altra.
+
+<sup>2</sup> Prima di interrogare le parti, il giudice le esorta a dire la verità e le avverte che potranno essere obbligate a ripetere le loro dichiarazioni sotto comminatoria di pena. L’articolo 46 è applicabile per analogia.
+
+### Persone sottoposte all’interrogatorio
+
+#### Art. 63 <a id="art-63"></a>
+
+<sup>1</sup> La parte che è patrocinata in giudizio dal suo rappresentante legale è interrogata personalmente se è capace di discernimento o se ha constatato essa stessa il fatto; in caso contrario, si udirà il suo rappresentante.
+
+<sup>2</sup> Se la parte in causa è una persona giuridica, il giudice designa, tra i membri appartenenti agli organi sociali, quello che deve essere interrogato; trattandosi di una società in nome collettivo o in accomandita il giudice designa il socio da interrogare.
+
+<sup>3</sup> Nel caso d’una massa fallimentare, il giudice può interrogare come parte tanto l’amministratore, quanto il fallito.
+
+### Dichiarazione suppletoria
+
+#### Art. 64 <a id="art-64"></a>
+
+<sup>1</sup> Se lo reputa opportuno in base al risultato dell’interrogatorio delle parti, il giudice può obbligare una di esse, sotto comminatoria di pena, a ripetere le sue dichiarazioni su fatti determinati.
+
+<sup>2</sup> Prima di procedere al nuovo interrogatorio, egli deve esortare la parte a dire la verità ed ammonirla sulle sanzioni che l’articolo 306 del Codice penale svizzero[^art_64-1] prevede per la falsa dichiarazione in giudizio.
+
+[^art_64-1]: RS 311.0
+
+### Apprezzamento
+
+#### Art. 65 <a id="art-65"></a>
+
+<sup>1</sup> Il giudice apprezza liberamente la forza probante delle dichiarazioni delle parti.
+
+<sup>2</sup> Se una parte, benchè citata personalmente, non compare senza sufficiente giustificazione, o se rifiuta di rispondere, il giudice apprezza quest’atteggiamento in conformità dell’articolo 40.
+
+## Titolo ottavo: Dibattimento principale
+
+### Inizio
+
+#### Art. 66 <a id="art-66"></a>
+
+<sup>1</sup> Le parti sono avvisate della chiusura della procedura preparatoria.
+
+<sup>2</sup> Il presidente della sezione emette le citazioni a comparire davanti al tribunale.
+
+<sup>3</sup> È applicabile per analogia l’articolo 34 capoverso 2.
+
+### Misure di istruttoria
+
+#### Art. 67 <a id="art-67"></a>
+
+<sup>1</sup> Il tribunale assume le prove che, in virtù dell’articolo 35 capoverso 3, sono state rinviate al dibattimento principale.
+
+<sup>2</sup> Su domanda presentata entro dieci giorni dalla chiusura della procedura preparatoria, o d’ufficio fino al termine del dibattimento principale, il tribunale può completare le prove assunte dal giudice delegato. Il tribunale può anche assumerle nuovamente, quando esistono particolari motivi, specialmente quando un accertamento diretto appare indicato.
+
+<sup>3</sup> Il tribunale può, su domanda o d’ufficio, rimandare la causa al giudice delegato affinché ne completi l’istruttoria.
+
+### Arringhe. Sentenza
+
+#### Art. 68 <a id="art-68"></a>
+
+<sup>1</sup> Se il tribunale reputa che le prove sono complete, dà la parola alle parti per motivare le loro conclusioni e presentare la replica e la duplica.
+
+<sup>2</sup> Se il tribunale procede ulteriormente ad un complemento d’istruttoria, può permettere nuove arringhe.
+
+<sup>3</sup> Nei limiti del possibile, la deliberazione e la votazione seguiranno subito dopo il dibattimento.
+
+### Spese processuali
+
+#### Art. 69 <a id="art-69"></a>
+
+<sup>1</sup> Il tribunale statuisce d’ufficio sulle spese processuali giusta gli articoli 153, 153a, 156 e 159 della legge federale sull’organizzazione giudiziaria[^art_69-1].[^art_69-2]
+
+<sup>2</sup> Il tribunale decide, secondo il suo apprezzamento, se, in caso di più attori o convenuti, essi sopportano le spese o ne possono chiedere la rifusione solidalmente ed in quale misura nei loro rapporti interni, oppure per quote uguali, oppure proporzionalmente al loro interesse nella causa. Statuisce altresì in quale misura l’intervenuto contribuisce alle spese giudiziarie e a quelle dell’avversario della parte ch’esso sostiene o può farsi rifondere da questo le sue proprie spese.
+
+<sup>3</sup> Le parti presentano, prima della sentenza, una nota specificata delle loro spese.
+
+[^art_69-1]: RS 173.110
+[^art_69-2]: Nuovo testo giusta il n. 13 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992 (RU 1992 288; RS 173.110.0 art. 2 cpv. 1 lett. f; FF 1991 II 413).
+
+### Emanazione della sentenza
+
+#### Art. 70 <a id="art-70"></a>
+
+<sup>1</sup> La sentenza è pronunciata seduta stante. Conserizienti le parti, può essere comunicata loro per iscritto.
+
+<sup>2</sup> Un esemplare della sentenza coi motivi completi è notificato a ciascuna parte.
+
+<sup>3</sup> Se una parte è assente, le è comunicato immediatamente il dispositivo della sentenza. Non si notifica un esemplare della sentenza coi motivi completi, quando è necessaria la pubblicazione in virtù dell’articolo 11. In questo caso la sentenza viene invece inclusa nell’inserto giudiziario, merizionando la data di questa operazione.
+
+### Forza di cosa giudicata
+
+#### Art. 71 <a id="art-71"></a>
+
+<sup>1</sup> La sentenza acquista forza di cosa giudicata immediatamente dopo essere stata pronunciata.
+
+<sup>2</sup> La forza di cosa giudicata si estende anche alla decisione sulla esistenza o l’inesistenza del credito che è opposto in via d’eccezione alla domanda, fino all’importo col quale la compensazione deve aver luogo.
+
+## Titolo nono: Fine del processo senza sentenza
+
+### Lite diventata senza oggetto
+
+#### Art. 72 <a id="art-72"></a>
+
+Quando una lite diventa senz’oggetto o priva d’interesse giuridico per le parti, il tribunale, udite le parti, ma senz’ulteriore dibattimento, dichiara il processo terminato e statuisce, con motivazione sommaria, sulle spese, tenendo conto dello stato delle cose prima del verificarsi del motivo che termina la lite.
+
+### Transazione giudiziale e desistenza
+
+#### Art. 73 <a id="art-73"></a>
+
+<sup>1</sup> La transazione conclusa tra le parti davanti al giudice o consegnata al giudice per essere registrata a verbale, come pure la desistenza d’una parta, terminano il processo.
+
+<sup>2</sup> La transazione giudiziale può anche estendersi a punti i quali, benchè estranei al processo, sono litigiosi tra le parti o tra una parte e un terzo, in quanto ciò agevoli la fine del processo.
+
+<sup>3</sup> Quando in via d’eccezione il convenuto allega che la pretesa è inesigibile o dipende da una condizione od oppone un vizio di forma, l’attore può ritirare la sua azione riservando d’introdurla di nuovo dopo che la pretesa sarà esigibile, la condizione adempita o il vizio di forma tolto.
+
+<sup>4</sup> La transazione giudiziale e la desistenza sono esecutive come la sentenza.
+
+## Titolo decimo: Esecuzione
+
+### Forza esecutiva
+
+#### Art. 74 <a id="art-74"></a>
+
+<sup>1</sup> La sentenza è immediatamente esecutiva.
+
+<sup>2</sup> La sentenza, che fa dipendere la condanna di una parte da una condizione o da una controprestazione, è esecutiva quando il Tribunale federale ha accertato che la condizione si è verificata o che la controprestazione è stata fornita. Il tribunale procede a quest’accertamento a domanda dell’avente diritto, dopo aver udito l’obbligato, fatte d’ufficio le indagini necessarie, e senza dibattimento.
+
+### Condanna a una prestazione pecuniaria
+
+#### Art. 75 <a id="art-75"></a>
+
+La sentenza che condanna una parte al pagamento di una somma di denaro o alla prestazione d’una garanzia pecuniaria è eseguita secondo le norme della legge federale dell’11 aprile 1889[^art_75-1] sull’esecuzione e sul fallimento.
+
+[^art_75-1]: RS 281.1
+
+### Condanna a fare o ad astenersi
+
+#### Art. 76 <a id="art-76"></a>
+
+<sup>1</sup> La sentenza che condanna dei privati a compiere un atto prevede d’ufficio la comminatoria che, nel caso in cui non ottemperassero all’ingiunzione entro il termine fissato, essi incorrono nelle pene per la disobbedienza, previste dall’articolo 292 del Codice penale svizzero[^art_76-1]. La sentenza che ingiunge ad una parte di astenersi da un atto commina la stessa pena per ogni contravvenzione a questo divieto.
+
+<sup>2</sup> Il procedimento penale ha luogo a querela dell’avente diritto conformemente agli articoli 28 a 31 del Codice penale svizzero[^art_76-2]. È impregiudicato il diritto di ottenere l’esecuzione della sentenza.
+
+<sup>3</sup> Invece di iniziare o proseguire in via forzata l’esecuzione o nel caso in cui l’esecuzione non ha esito, l’avente diritto può richiedere il risarcimento del danno per inadempimento.
+
+[^art_76-1]: RS 311.0
+[^art_76-2]: RS 311.0
+
+### Esecuzione effettiva
+
+#### Art. 77 <a id="art-77"></a>
+
+<sup>1</sup> L’esecuzione delle sentenze spetta al Consiglio federale.
+
+<sup>2</sup> A richiesta dell’avente diritto, il Consiglio federale prende, per mezzo dell’autorità cantonale o direttamente, tutte le misure occorrenti; può in modo particolare far togliere dalla polizia la cosa da restituire, far compiere da un terzo degli atti che non richiedono l’intervento personale dell’obbligato e sopprimere lo stato di fatto contrario ad un divieto di fare, valendosi all’occorrenza dell’assistenza della polizia, ordinare l’intervento della stessa per costringere l’obbligato a tollerare un atto.
+
+<sup>3</sup> L’avente diritto anticipa le spese rese necessarie da siffatte misure; dopo l’esecuzione, il Consiglio federale condanna l’obbligato al rimborso di queste spese.
+
+### Dichiarazione di volontà
+
+#### Art. 78 <a id="art-78"></a>
+
+<sup>1</sup> Quando il convenuto è condannato a fare una dichiarazione di volontà, la sentenza sostituisce la dichiarazione. Se questa dipende da una condizione o da una controprestazione, la sentenza produce effetto quando è intervenuto l’accertamento previsto dall’articolo 74 capoverso 2.
+
+<sup>2</sup> Quando la dichiarazione di volontà concerne un diritto che dev’essere iscritto nel registro fondiario, il giudice conferisce nella sentenza l’autorizzazione di eseguire l’iscrizione, conformemente agli articoli 18 e 19 del regolamento del 22 febbraio 1910[^art_78-1] per il registro fondiario.
+
+[^art_78-1]: RS 211.432.1
+
+## Titolo undecimo: Provvedimenti d’urgenza
+
+### Casi
+
+#### Art. 79 <a id="art-79"></a>
+
+<sup>1</sup> Il giudice può ordinare provvedimenti d’urgenza:
+
+- a. per tutelare il possessore contro ogni atto d’usurpazione o di turbativa e far rientrare una parte in possesso di una cosa indebitamente ritenuta;
+- b. per impedire un danno difficilmente riparabile e imminente, in modo particolare il danno derivante dalla mutazione, prima che sia introdotta l’azione o in corso di causa, dello stato di fatto esistente.
+
+<sup>2</sup> Non possono essere presi provvedimenti d’urgenza per la sicurezza di crediti sottoposti alla legge federale dell’11 aprile 1889[^art_79-1] sull’esecuzione e sul fallimento.
+
+[^art_79-1]: RS 281.1
+
+### Competenza
+
+#### Art. 80 <a id="art-80"></a>
+
+<sup>1</sup> Prima dell’introduzione dell’azione, i provvedimenti d’urgenza sono ordinati dal presidente della sezione; iniziata la causa, sono ordinati dal giudice delegato e, al dibattimento principale dal tribunale.
+
+<sup>2</sup> L’ordinanza relativa ai provvedimenti d’urgenza può essere deferita al tribunale nel termine di dieci giorni. Il ricorso ha effetto sospensivo soltanto se è espressamente conferito.
+
+### Domanda
+
+#### Art. 81 <a id="art-81"></a>
+
+<sup>1</sup> La domanda di provvedimenti d’urgenza dev’essere presentata per iscritto. Nella procedura preparatoria o al dibattimento principale essa può essere fatta oralmente.
+
+<sup>2</sup> L’istante deve rendere verosimili i fatti idonei a giustificare i provvedimenti d’urgenza.
+
+<sup>3</sup> La parte contro la quale i provvedimenti d’urgenza sono diretti deve poter essere intesa. Quando vi è pericolo nella dilazione, il giudice può ordinare misure provvisorie non appena presentata la domanda.
+
+### Termine per l’azione e garanzie
+
+#### Art. 82 <a id="art-82"></a>
+
+<sup>1</sup> Se i provvedimenti d’urgenza sono ordinati prima dell’inizio della causa, può essere assegnato all’istante un termine per proporte l’azione.
+
+<sup>2</sup> Il giudice deve esigere che l’istante fornisca garanzie se i provvedimenti d’urgenza o le misure provvisorie sono tali da cagionare danno alla parte avversaria.
+
+### Esecuzione, modificazione, revoca
+
+#### Art. 83 <a id="art-83"></a>
+
+<sup>1</sup> I provvedimenti d’urgenza e le misure provvisorie sono eseguiti come sentenze.
+
+<sup>2</sup> Il giudice può, di moto proprio o a domanda delle parti, riformare una sua decisione quando le circostanze sono mutate.
+
+<sup>3</sup> Egli revoca i provvedimenti d’urgenza quando in seguito si rivelano ingiustificati o quando l’istante non ha fatto uso del termine assegnato per proporre azione.
+
+<sup>4</sup> L’articolo 80 capoverso 2 è applicabile per analogia alle decisioni in materia di modificazione o di annullamento d’un provvedimento d’urgenza.
+
+### Risarcimento dei danni
+
+#### Art. 84 <a id="art-84"></a>
+
+<sup>1</sup> I danni causati dai provvedimenti d’urgenza o dalle misure provvisorie devono essere riparati, se la pretesa per la quale sono stati ordinati non esisteva o non era esigibile.
+
+<sup>2</sup> Il Tribunale federale è competente a giudicare l’azione per risarcimento di danni.
+
+<sup>3</sup> Se l’istante ha fornito una garanzia, essa gli è restituita solo quando è accertato che non sarà proposta un’azione per risarcimento di danni. Nel caso di incertezza, il giudice può assegnare all’interessato un termine per proporre l’azione.
+
+### Riserva di disposizioni speciali
+
+#### Art. 85 <a id="art-85"></a>
+
+Sono riservate le disposizioni speciali d’altre leggi federali in materia di provvedimenti d’urgenza.
+
+## Titolo dodicesimo: Disposizioni finali e transitorie
+
+### Revisione
+
+#### Art. 86 <a id="art-86"></a>
+
+L’articolo 139 della legge federale del 16 dicembre 1943[^art_86-1] sull’organizzazione  giudiziaria è abrogato nei limiti in cui concerne la revisione delle sentenze emanate dal Tribunale federale come giurisdizione unica in materia civile.
+
+[^art_86-1]: RS 173.110
+
+### Attuazione
+
+#### Art. 87 <a id="art-87"></a>
+
+<sup>1</sup> Il Consiglio federale fissa il giorno in cui la presente legge entra in vigore.
+
+<sup>2</sup> Da quella data è abrogata la legge di procedura civile federale del 22 novembre 1850[^art_87-1].
+
+<sup>3</sup> I processi iniziati sono terminati nelle forme della legge anteriore. Gli articoli 3, 19 e 26 della nuova legge si applicano però per analogia.
+
+[^art_87-1]: [RU II 75, III 182 art. 2 n. 10, 28 127 art. 227 cpv. 1 n. 5; CS 3 499 art. 165]
