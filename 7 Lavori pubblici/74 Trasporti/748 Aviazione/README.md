@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
+![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [748.111.11](748.111.11%20Ordinanza%20concernente%20la%20salvaguardia%20della%20sovranit%C3%A0%20sullo%20spazio%20aereo%20in%20caso%20di%20navigazione%E2%80%A6.md) | Ordinanza dell'8 novembre 1989 concernente la salvaguardia della sovranità sullo spazio aereo in caso di navigazione aerea non limitata |  | 1989-12-01 | 2001-01-01 ([RU 2001 511](https://fedlex.data.admin.ch/eli/oc/2001/103)) |
 | [748.112.11](748.112.11%20Ordinanza%20sulle%20tasse%20dell%27Ufficio%20federale%20dell%27aviazione%20civile%20%28OTA%29.md) | Ordinanza del 25 settembre 1989 sulle tasse dell'Ufficio federale dell'aviazione civile (OTA) | OTA | 1990-01-01 | 2003-06-01 ([RU 2003 1195](https://fedlex.data.admin.ch/eli/oc/2003/206)) |
 | [748.121.11](748.121.11%20Ordinanza%20concernente%20le%20norme%20di%20circolazione%20per%20aeromobili%20%28ONCA%29.md) | Ordinanza concernente le norme di circolazione per aeromobili (ONCA) | ONCA | 1981-09-01 | 2001-01-01 ([RU 2001 511](https://fedlex.data.admin.ch/eli/oc/2001/103)) |
+| [748.122](748.122%20Ordinanza%20del%20DATEC%20sulle%20misure%20di%20sicurezza%20nell%27aviazione%20%28OMSA%29.md) | Ordinanza del DATEC del 31 marzo 1993 sulle misure di sicurezza nell'aviazione (OMSA) | OMSA | 1993-05-01 | 2005-02-01 ([RU 2005 1021](https://fedlex.data.admin.ch/eli/oc/2005/122)) |
 | [748.126.1](748.126.1%20Ordinanza%20concernente%20il%20servizio%20di%20ricerche%20e%20di%20salvataggio%20dell%27aviazione%20civile%20%28ORSA%29.md) | Ordinanza del 7 novembre 2001 concernente il servizio di ricerche e di salvataggio dell'aviazione civile (ORSA) | ORSA | 2002-01-01 | 2002-01-01 ([RU 2001 3092](https://fedlex.data.admin.ch/eli/oc/2001/465)) |
 | [748.126.11](748.126.11%20Ordinanza%20sull%27organizzazione%20e%20il%20funzionamento%20del%20servizio%20di%20ricerche%20e%20salvataggio%E2%80%A6%20%28ORS%29.md) | Ordinanza del 17 marzo 1955 sull'organizzazione e il funzionamento del servizio di ricerche e salvataggio dell'aviazione civile (ORS) | ORS | 1955-05-01 | 2002-01-01 ([RU 2001 3094](https://fedlex.data.admin.ch/eli/oc/2001/466)) |
 | [748.126.3](748.126.3%20Ordinanza%20concernente%20le%20inchieste%20sugli%20infortuni%20aeronautici%20e%20incidenti%20gravi%20%28OIIA%29.md) | Ordinanza del 23 novembre 1994 concernente le inchieste sugli infortuni aeronautici e incidenti gravi (OIIA) | OIIA | 1995-01-01 | 2003-12-01 ([RU 2003 4039](https://fedlex.data.admin.ch/eli/oc/2003/588)) |
