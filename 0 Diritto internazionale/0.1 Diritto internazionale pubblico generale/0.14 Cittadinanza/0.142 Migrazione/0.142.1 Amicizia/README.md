@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 97](https://img.shields.io/badge/Atti-97-A3261F)
+![Atti: 98](https://img.shields.io/badge/Atti-98-A3261F)
 
 ## Settori
 
@@ -43,6 +43,7 @@
 | [0.142.112.491](0.142.112.491%20Trattato%20di%20amicizia%20con%20la%20Repubblica%20della%20Cina%20%281918%29.md) | Trattato di amicizia del 13 giugno 1918 fra la Svizzera e la Repubblica della Cina |  | 1919-10-08 | 1919-10-08 ([RU 37 73](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
 | [0.142.112.491.1](0.142.112.491.1%20Scambio%20di%20note%20concernente%20la%20rinuncia%20ai%20diritti%20di%20extraterritorialit%C3%A0%20in%20Cina%20%281946%29.md) | Scambio di note del 13 marzo 1946 concernente la rinuncia ai diritti di extraterritorialità in Cina |  | 1946-03-13 | 1946-03-13 ([RU 62 445](https://fedlex.data.admin.ch/eli/oc/62/423_423_445)) |
 | [0.142.112.631](0.142.112.631%20Trattato%20d%27amicizia%2C%20di%20domicilio%20e%20di%20commercio%20con%20la%20Colombia%20%281908%29.md) | Trattato d'amicizia, di domicilio e di commercio del 14 marzo 1908 tra la Svizzera e la Colombia |  | 1909-10-02 | 1909-10-02 ([RU 25 563](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
+| [0.142.112.911](0.142.112.911%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Croazia%20concernente%20la%20soppressione%20reciproca%E2%80%A6%20%281997%29.md) | Accordo del 13 maggio 1997 tra il Consiglio federale svizzero e il Governo della Repubblica di Croazia concernente la soppressione reciproca del visto |  | 1997-06-12 | 1997-06-12 ([RU 1997 2448](https://fedlex.data.admin.ch/eli/oc/1997/2448_2448_2448)) |
 | [0.142.112.912](0.142.112.912%20Scambio%20di%20note%20con%20la%20Croazia%20sulla%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%E2%80%A6%20%281993%29.md) | Scambio di note dell'8/9 febbraio 1993 fra la Svizzera e la Croazia sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico, di servizio o speciale |  | 1993-03-11 | 1993-03-11 ([RU 1993 1720](https://fedlex.data.admin.ch/eli/oc/1993/1720_1720_1720)) |
 | [0.142.113.141](0.142.113.141%20Trattato%20d%27amicizia%2C%20di%20commercio%20e%20di%20domicilio%20con%20la%20Danimarca%20%28con%20Art.%20add.%29.md) | Trattato d'amicizia, di commercio e di domicilio del 10 febbraio 1875 tra la Svizzera e la Danimarca (con Art. add.) |  | 1875-07-10 | 1991-08-28 ([RU 1991 2224](https://fedlex.data.admin.ch/eli/oc/1991/2224_2224_2224)) |
 | [0.142.113.141.1](0.142.113.141.1%20Scambio%20di%20lettere%20con%20la%20Danimarca%20relativo%20al%20trattamento%20dei%20rispettivi%20cittadini%20in%20materia%E2%80%A6%20%281962%29.md) | Scambio di lettere del 6 settembre 1962 tra la Svizzera e la Danimarca relativo al trattamento dei rispettivi cittadini in materia di polizia degli stranieri |  | 1962-09-06 | 1962-09-06 ([RU 1983 1083](https://fedlex.data.admin.ch/eli/oc/1983/1083_1083_1083)) |
