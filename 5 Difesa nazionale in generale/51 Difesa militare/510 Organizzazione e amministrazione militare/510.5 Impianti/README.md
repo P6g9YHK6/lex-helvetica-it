@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [510.51](510.51%20Ordinanza%20concernente%20la%20procedura%20di%20approvazione%20dei%20piani%20per%20costruzioni%20e%20impianti%20militari%E2%80%A6.md) | Ordinanza del 13 dicembre 1999 concernente la procedura di approvazione dei piani per costruzioni e impianti militari (Ordinanza concernente l'approvazione dei piani di costruzioni militari, OAPCM) | OAPCM | 2000-01-01 | 2000-01-01 ([RU 2000 69](https://fedlex.data.admin.ch/eli/oc/2000/15)) |
+| [510.512](510.512%20Ordinanza%20sugli%20impianti%20per%20il%20tiro%20fuori%20del%20servizio%20%28Ordinanza%20sugli%20impianti%20di%20tiro%29.md) | Ordinanza del 15 novembre 2004 sugli impianti per il tiro fuori del servizio (Ordinanza sugli impianti di tiro) |  | 2005-01-01 | 2005-01-01 ([RU 2004 4881](https://fedlex.data.admin.ch/eli/oc/2004/733)) |
