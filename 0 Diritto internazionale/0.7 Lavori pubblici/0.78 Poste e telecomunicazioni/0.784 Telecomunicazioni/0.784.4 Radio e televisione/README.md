@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.784.403.336](0.784.403.336%20Scambio%20di%20lettere%20con%20gli%20Stati%20Uniti%20concernente%20il%20rilascio%20di%20licenze%20di%20radioamatori%20%281967%29.md) | Scambio di lettere del 12 gennaio/16 maggio 1967 tra la Svizzera e gli Stati Uniti concernente il rilascio di licenze di radioamatori |  | 1967-05-16 | 1967-05-16 ([RU 1991 797](https://fedlex.data.admin.ch/eli/oc/1991/797_797_797)) |
+| [0.784.403.367](0.784.403.367%20Scambio%20di%20lettere%20con%20la%20Gran%20Bretagna%20concernente%20il%20rilascio%20di%20licenze%20ai%20radioamatori%20%281967%29.md) | Scambio di lettere del 27/29 giugno 1967 tra la Svizzera e la Gran Bretagna concernente il rilascio di licenze ai radioamatori |  | 1967-06-29 | 1967-06-29 ([RU 1991 1349](https://fedlex.data.admin.ch/eli/oc/1991/1349_1349_1349)) |
