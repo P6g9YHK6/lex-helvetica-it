@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [616.9](616.9%20Legge%20federale%20concernente%20la%20promozione%20della%20partecipazione%20svizzera%20all%27iniziativa%20comunitaria%E2%80%A6.md) | Legge federale dell' 8 ottobre 1999 concernente la promozione della partecipazione svizzera all'iniziativa comunitaria di cooperazione transfrontaliera, transnazionale e interregionale (INTERREG III) per il periodo 2000-2006 |  | 2000-03-01 | 2000-03-01 ([RU 2000 609](https://fedlex.data.admin.ch/eli/oc/2000/101)) |
+| [616.92](616.92%20Ordinanza%20concernente%20la%20promozione%20della%20partecipazione%20svizzera%E2%80%A6%20%28Ordinanza%20INTERREG%20III%29.md) | Ordinanza del 22 novembre 2000 concernente la promozione della partecipazione svizzera all'iniziativa comunitaria INTERREG III per il periodo 2000-2006 (Ordinanza INTERREG III) |  | 2000-12-15 | 2000-12-15 ([RU 2000 2788](https://fedlex.data.admin.ch/eli/oc/2000/470)) |
