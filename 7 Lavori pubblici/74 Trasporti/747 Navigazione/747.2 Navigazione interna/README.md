@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Settori
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [747.20](747.20%20in%20generale/) | in generale | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="747.20%20in%20generale/747.201.1%20Ordinanza%20sulla%20navigazione%20nelle%20acque%20svizzere%20%28Ordinanza%20sulla%20navigazione%20interna%2C%20ONI%29.md">747.201.1</a> Ordinanza dell&#x27;8 novembre 1978 sulla navigazione nelle acque svizzere (Ordinanza sulla navigazione interna, ONI)</details> |
 | [747.21](747.21%20Navigazione%20sulle%20acque%20svizzere/) | Navigazione sulle acque svizzere | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="747.21%20Navigazione%20sulle%20acque%20svizzere/747.219%20Sistemazione%20di%20corsi%20d%27acqua%20per%20la%20navigazione/">747.219</a> Sistemazione di corsi d&#x27;acqua per la navigazione (1)</details> |
-| [747.22](747.22%20Navigazione%20sulle%20acque%20confinarie/) | Navigazione sulle acque confinarie | <details><summary>8 atti, mostra il contenuto</summary>📂 <a href="747.22%20Navigazione%20sulle%20acque%20confinarie/747.223%20Lago%20di%20Costanza/">747.223</a> Lago di Costanza (1)<br>📂 <a href="747.22%20Navigazione%20sulle%20acque%20confinarie/747.224%20Reno/">747.224</a> Reno (7)</details> |
+| [747.22](747.22%20Navigazione%20sulle%20acque%20confinarie/) | Navigazione sulle acque confinarie | <details><summary>9 atti, mostra il contenuto</summary>📂 <a href="747.22%20Navigazione%20sulle%20acque%20confinarie/747.223%20Lago%20di%20Costanza/">747.223</a> Lago di Costanza (1)<br>📂 <a href="747.22%20Navigazione%20sulle%20acque%20confinarie/747.224%20Reno/">747.224</a> Reno (8)</details> |
