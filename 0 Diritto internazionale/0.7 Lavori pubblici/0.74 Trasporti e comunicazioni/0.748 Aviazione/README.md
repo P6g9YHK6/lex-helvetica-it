@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 118](https://img.shields.io/badge/Atti-118-A3261F)
+![Atti: 119](https://img.shields.io/badge/Atti-119-A3261F)
 
 ## Atti
 
@@ -114,6 +114,7 @@
 | [0.748.131.934.922.1](0.748.131.934.922.1%20Scambio%20di%20note%20con%20la%20Francia%20sullo%20statuto%20del%20settore%20merci%20all%27aeroporto%20di%20Basilea-Mulhouse%20%281982%29.md) | Scambio di note del 12 agosto 1982 tra la Svizzera e la Francia sullo statuto del settore merci all'aeroporto di Basilea-Mulhouse |  | 1982-08-12 | 1982-08-12 ([RU 1982 1649](https://fedlex.data.admin.ch/eli/oc/1982/1649_1649_1649)) |
 | [0.748.131.934.922.2](0.748.131.934.922.2%20Scambio%20di%20note%20con%20la%20Francia%20relativo%20allo%20statuto%20giuridico%20del%20padiglione%20merci%E2%80%A6%20%281985%29.md) | Scambio di note del 16 gennaio 1985 tra la Svizzera e la Francia relativo allo statuto giuridico del padiglione merci all'aeroporto di Basilea-Mulhouse |  | 1985-01-16 | 1985-01-16 ([RU 1985 246](https://fedlex.data.admin.ch/eli/oc/1985/246_246_246)) |
 | [0.748.131.934.923](0.748.131.934.923%20Scambio%20di%20note%20concernente%20le%20tasse%20sulla%20cifra%20d%27affari%20nella%20costruzione%20ed%20attrezzatura%E2%80%A6%20%281965%29.md) | Scambio di note del 15 maggio 1965 concernente le tasse sulla cifra d'affari nella costruzione ed attrezzatura dell'aeroporto di Basilea-Mullhouse a Blotzheim |  | 1965-05-15 | 1965-05-15 ([RU 1965 780](https://fedlex.data.admin.ch/eli/oc/1965/779_784_780)) |
+| [0.748.131.934.923.1](0.748.131.934.923.1%20Scambio%20di%20note%20relativo%20alle%20condizioni%20di%20applicazione%20del%20regime%20dell%27IVA%20all%27aeroporto%E2%80%A6%20%28con%20all.%29.md) | Scambio di note del 6/16 maggio 2003 relativo alle condizioni di applicazione del regime dell'IVA all'aeroporto di Basilea-Mulhouse (con all.) |  | 2003-05-16 | 2003-05-16 ([RU 2003 3825](https://fedlex.data.admin.ch/eli/oc/2003/555)) |
 | [0.748.131.945.4](0.748.131.945.4%20Accordo%20tra%20il%20Consiglio%20federale%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%E2%80%A6%20%281985%29.md) | Accordo dell'11 novembre 1985 tra il Consiglio federale della Confederazione Svizzera e il Governo della Repubblica Italiana per le procedure strumentali di arrivo e di partenza dall'aerodromo di Lugano-Agno |  | 1985-11-11 | 1985-11-11 ([RU 1986 484](https://fedlex.data.admin.ch/eli/oc/1986/484_484_484)) |
 | [0.748.132.62](0.748.132.62%20Accordo%20sul%20finanziamento%20collettivo%20di%20taluni%20servizi%20di%20navigazione%20aerea%20in%20Groenlandia%20%28con%20all.%29.md) | Accordo del 25 settembre 1956 sul finanziamento collettivo di taluni servizi di navigazione aerea in Groenlandia (con all.) |  | 1958-06-06 | 1989-11-17 ([RU 2005 2065](https://fedlex.data.admin.ch/eli/oc/2005/333)) |
 | [0.748.132.63](0.748.132.63%20Accordo%20sul%20finanziamento%20collettivo%20di%20taluni%20servizi%20di%20navigazione%20aerea%20in%20Islanda%20%28con%20all.%29.md) | Accordo del 25 settembre 1956 sul finanziamento collettivo di taluni servizi di navigazione aerea in Islanda (con all.) |  | 1958-06-06 | 1989-11-17 ([RU 2005 2075](https://fedlex.data.admin.ch/eli/oc/2005/334)) |
