@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.741.11](0.741.11%20Convenzione%20internazionale%20per%20la%20circolazione%20degli%20autoveicoli%20%28con%20All.%29.md) | Convenzione internazionale del 24 aprile 1926 per la circolazione degli autoveicoli (con All.) |  | 1931-10-21 | 1931-10-21 ([RU 46 752](https://fedlex.data.admin.ch/eli/oc/46/720_741_752)) |
 | [0.741.21](0.741.21%20Convenzione%20su%20l%27unificazione%20della%20segnalazione%20stradale%20%28con%20All.%29.md) | Convenzione del 30 marzo 1931 su l'unificazione della segnalazione stradale (con All.) |  | 1935-04-19 | 1935-04-19 ([RU 50 1535](https://fedlex.data.admin.ch/eli/oc/50/1098_1130_1535)) |
+| [0.741.531.971.4](0.741.531.971.4%20Scambio%20di%20lettere%20con%20la%20Svezia%20concernente%20la%20rinuncia%20al%20permesso%20internazionale%20di%20condurre%E2%80%A6%20%281958%29.md) | Scambio di lettere del 30 aprile 1958 tra la Svizzera e la Svezia concernente la rinuncia al permesso internazionale di condurre e al certificato internazionale per automobili |  | 1958-06-01 | 1958-06-01 ([RU 1972 703](https://fedlex.data.admin.ch/eli/oc/1972/771_779_703)) |
 | [0.741.583.913.6](0.741.583.913.6%20Accordo%20con%20la%20Germania%20inteso%20a%20sopprimere%20le%20difficolt%C3%A0%20derivanti%20dall%27imposizione%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 20 giugno 1928 tra la Svizzera e la Germania inteso a sopprimere le difficoltà derivanti dall'imposizione e dalla circolazione degli autoveicoli (con Protocollo) |  | 1928-07-15 | 1928-07-15 ([RU 13 562](https://fedlex.data.admin.ch/eli/oc/13/596_600_562)) |
 | [0.741.583.917.2](0.741.583.917.2%20Accordo%20tra%20il%20Governo%20Svizzero%20e%20il%20Governo%20Belga%20concernente%20il%20regime%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Accordo del 30 agosto 1935 tra il Governo Svizzero e il Governo Belga concernente il regime fiscale degli autoveicoli (con Protocollo finale) |  | 1935-10-01 | 1935-10-01 ([RU 13 557](https://fedlex.data.admin.ch/eli/oc/13/594_610_557)) |
 | [0.741.612](0.741.612%20Comunicazione%20della%20Cancelleria%20federale%20relativa%20agli%20accordi%20concernenti%20la%20soppressione%20delle%E2%80%A6%20%281951%29.md) | Comunicazione della Cancelleria federale del 6 giugno 1951 relativa agli accordi concernenti la soppressione delle restrizioni alla libertà della circolazione stradale |  | 1951-06-06 | 1954-09-08 ([RU 1954 960](https://fedlex.data.admin.ch/eli/oc/1954/1040_1064_960)) |
