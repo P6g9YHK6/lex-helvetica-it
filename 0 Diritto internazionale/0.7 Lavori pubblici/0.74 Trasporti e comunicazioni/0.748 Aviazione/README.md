@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 95](https://img.shields.io/badge/Atti-95-A3261F)
+![Atti: 96](https://img.shields.io/badge/Atti-96-A3261F)
 
 ## Atti
 
@@ -103,3 +103,4 @@
 | [0.748.410.3](0.748.410.3%20Protocollo%20aggiuntivo%20n.%201%20che%20modifica%20la%20Convenzione%20per%20l%27unificazione%20di%20alcune%20norme%E2%80%A6%20%281975%29.md) | Protocollo aggiuntivo n. 1 del 25 settembre 1975 che modifica la Convenzione per l'unificazione di alcune norme relative al trasporto aereo internazionale firmata a Varsavia il 12 ottobre 1929 |  | 1996-02-15 | 1996-02-15 ([RU 2003 157](https://fedlex.data.admin.ch/eli/oc/2003/20)) |
 | [0.748.410.4](0.748.410.4%20Protocollo%20aggiuntivo%20n.%202%20che%20modifica%20la%20Convenzione%20per%20l%27unificazione%20di%20alcune%20norme%E2%80%A6%20%281975%29.md) | Protocollo aggiuntivo n. 2 del 25 settembre 1975 che modifica la Convenzione per l'unificazione di alcune norme relative al trasporto aereo internazionale firmata a Varsavia il 12 ottobre 1929, emendata dal Protocollo fatto all'Aja il 28 settembre 1955 |  | 1996-02-15 | 1996-02-15 ([RU 2003 164](https://fedlex.data.admin.ch/eli/oc/2003/21)) |
 | [0.748.410.6](0.748.410.6%20Protocollo%20di%20Montreal%20n.%204%20che%20modifica%20la%20Convenzione%20per%20l%27unificazione%20di%20alcune%20norme%E2%80%A6%20%281975%29.md) | Protocollo di Montreal n. 4 del 25 settembre 1975 che modifica la Convenzione per l'unificazione di alcune norme relative al trasporto aereo internazionale firmata a Varsavia il 12 ottobre 1929, emendata dal Protocollo fatto all'Aja il 28 settembre 1955 |  | 1998-06-14 | 1998-06-14 ([RU 2003 172](https://fedlex.data.admin.ch/eli/oc/2003/23)) |
+| [0.748.710.4](0.748.710.4%20Convenzione%20sul%20contrassegno%20di%20esplosivi%20plastici%20ed%20in%20foglie%20ai%20fini%20del%20rilevamento%20%28con%20All.%29.md) | Convenzione del 1° marzo 1991 sul contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento (con All.) |  | 1998-06-21 | 1998-06-21 ([RU 2002 3546](https://fedlex.data.admin.ch/eli/oc/2002/532)) |
