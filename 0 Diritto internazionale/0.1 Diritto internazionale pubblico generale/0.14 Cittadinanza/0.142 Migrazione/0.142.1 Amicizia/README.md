@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 111](https://img.shields.io/badge/Atti-111-A3261F)
+![Atti: 112](https://img.shields.io/badge/Atti-112-A3261F)
 
 ## Settori
 
@@ -15,6 +15,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.142.103](0.142.103%20Accordo%20europeo%20sulla%20circolazione%20delle%20persone%20fra%20i%20Paesi%20membri%20del%20Consiglio%20d%27Europa%20%28con%20All.%29.md) | Accordo europeo del 13 dicembre 1957 sulla circolazione delle persone fra i Paesi membri del Consiglio d'Europa (con All.) |  | 1967-01-01 | 1999-08-25 ([RU 2004 3215](https://fedlex.data.admin.ch/eli/oc/2004/413)) |
 | [0.142.111.141](0.142.111.141%20Convenzione%20con%20l%27Afghanistan%20%28con%20Protocollo%20finale%29.md) | Convenzione del 17 febbraio 1928 fra la Svizzera e l'Afghanistan (con Protocollo finale) |  | 1928-04-20 | 1928-04-20 ([RU 44 232](https://fedlex.data.admin.ch/eli/oc/44/232_236_232)) |
 | [0.142.111.187](0.142.111.187%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Sudafrica%20relativo%20allo%20scambio%20di%20tirocinanti%20%281998%29.md) | Accordo del 15 giugno 1998 tra il Consiglio federale svizzero e il Governo della Repubblica del Sudafrica relativo allo scambio di tirocinanti |  | 1998-06-15 | 1998-06-15 ([RU 2001 24](https://fedlex.data.admin.ch/eli/oc/2001/7)) |
 | [0.142.111.231](0.142.111.231%20Convenzione%20di%20domicilio%20e%20di%20commercio%20con%20l%27Albania%20%28con%20Protocollo%20finale%29.md) | Convenzione di domicilio e di commercio del 10 giugno 1929 tra la Svizzera e l'Albania (con Protocollo finale) |  | 1930-03-03 | 1930-03-03 ([RU 46 88](https://fedlex.data.admin.ch/eli/oc/46/82_82_88)) |
