@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.972.0](0.972.0%20Accordo%20per%20l%27istituzione%20di%20un%20Fondo%20internazionale%20di%20sviluppo%20agricolo%20%28con%20All.%29.md) | Accordo del 13 giugno 1976 per l'istituzione di un Fondo internazionale di sviluppo agricolo (con All.) |  | 1977-11-30 | 1997-02-20 ([RU 2008 3765](https://fedlex.data.admin.ch/eli/oc/2008/510)) |
 | [0.972.32](0.972.32%20Accordo%20istitutivo%20del%20Fondo%20africano%20di%20sviluppo%20%281972%29.md) | Accordo del 29 novembre 1972 istitutivo del Fondo africano di sviluppo |  | 1973-06-30 | 1973-06-30 ([RU 1973 1138](https://fedlex.data.admin.ch/eli/oc/1973/1138_1138_1138)) |
 | [0.972.321](0.972.321%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Fondo%20Africano%E2%80%A6%20%28con%20Scambio%20di%20lettere%29.md) | Accordo del 17 settembre 1974 tra il Governo della Confederazione Svizzera e il Fondo Africano di Sviluppo istitutivo del Fondo Speciale Svizzero per l'Africa (con Scambio di lettere) |  | 1975-10-03 | 1975-10-03 ([RU 1975 1978](https://fedlex.data.admin.ch/eli/oc/1975/1978_1978_1978)) |
 | [0.972.4](0.972.4%20Accordo%20istitutivo%20della%20Banca%20interamericana%20di%20sviluppo%20%28con%20All.%29.md) | Accordo istitutivo dell'8 aprile 1959 della Banca interamericana di sviluppo (con All.) |  | 1976-07-09 | 1989-08-01 ([RU 1977 395](https://fedlex.data.admin.ch/eli/oc/1977/395_395_395)) |
