@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -22,10 +22,11 @@
 | [817.044.1](817.044.1%20Ordinanza%20del%20DFI%20concernente%20la%20sicurezza%20dei%20giocattoli%20%28Ordinanza%20sui%20giocattoli%2C%20OSG%29.md) | Ordinanza del DFI del 27 marzo 2002 concernente la sicurezza dei giocattoli (Ordinanza sui giocattoli, OSG) | OSG | 2002-05-01 | 2003-11-01 ([RU 2003 3733](https://fedlex.data.admin.ch/eli/oc/2003/530)) |
 | [817.045.1](817.045.1%20Ordinanza%20del%20DFI%20concernente%20i%20generatori%20aerosol%20%28OAero%29.md) | Ordinanza del DFI del 26 giugno 1995 concernente i generatori aerosol (OAero) | OAero | 1995-07-01 | 2002-05-01 ([RU 2002 836](https://fedlex.data.admin.ch/eli/oc/2002/147)) |
 | [817.051](817.051%20Ordinanza%20del%20DFI%20sui%20requisiti%20igienici-microbiologici%20delle%E2%80%A6%20%28Ordinanza%20sui%20requisiti%20igienici%2C%20ORI%29.md) | Ordinanza del DFI del 26 giugno 1995 sui requisiti igienici-microbiologici delle derrate alimentari, degli oggetti d'uso, dei locali, degli impianti e del personale (Ordinanza sui requisiti igienici, ORI) | ORI | 1995-07-01 | 2004-02-01 ([RU 2004 543](https://fedlex.data.admin.ch/eli/oc/2004/37)) |
+| [817.06](817.06%20Ordinanza%20sui%20prodotti%20del%20tabacco%20e%20gli%20articoli%20per%20fumatori%20con%E2%80%A6%20%28Ordinanza%20sul%20tabacco%2C%20OTab%29.md) | Ordinanza del 27 ottobre 2004 sui prodotti del tabacco e gli articoli per fumatori con succedanei del tabacco (Ordinanza sul tabacco, OTab) | OTab | 2004-11-01 | 2004-11-01 ([RU 2004 4533](https://fedlex.data.admin.ch/eli/oc/2004/688)) |
 | [817.141](817.141%20Ordinanza%20concernente%20la%20designazione%20dei%20formaggi%20svizzeri.md) | Ordinanza del 10 dicembre 1981 concernente la designazione dei formaggi svizzeri |  | 1982-01-01 | 2002-07-01 ([RU 2002 848](https://fedlex.data.admin.ch/eli/oc/2002/149)) |
 | [817.190](817.190%20Ordinanza%20sull%27igiene%20delle%20carni%20%28OIgC%29%20%281995%29.md) | Ordinanza del 1° marzo 1995 sull'igiene delle carni (OIgC) | OIgC | 1995-07-01 | 2004-09-01 ([RU 2004 4057](https://fedlex.data.admin.ch/eli/oc/2004/592)) |
 | [817.41](817.41%20Ordinanza%20su%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20derrate%20alimentari%20e%20oggetti%E2%80%A6%20%28OITEDerr%29.md) | Ordinanza del 1° marzo 1995 su l'importazione, il transito e l'esportazione di derrate alimentari e oggetti d'uso (OITEDerr) | OITEDerr | 1995-07-01 | 2004-07-01 ([RU 2004 3065](https://fedlex.data.admin.ch/eli/oc/2004/398)) |
 | [817.451](817.451%20Ordinanza%20concernente%20il%20controllo%20autonomo%20delle%20derrate%20alimentari%20dell%27esercito%20e%20la%20sua%20verifica.md) | Ordinanza del 22 gennaio 1998 concernente il controllo autonomo delle derrate alimentari dell'esercito e la sua verifica |  | 1998-02-01 | 1998-02-01 ([RU 1998 748](https://fedlex.data.admin.ch/eli/oc/1998/748_748_748)) |
 | [817.49](817.49%20Ordinanza%20del%20DFI%20sui%20requisiti%20per%20micologi%20provvisti%20di%20attestato%20%28Ordinanza%20sui%20micologi%2C%20OCfung%29.md) | Ordinanza del DFI del 26 giugno 1995 sui requisiti per micologi provvisti di attestato (Ordinanza sui micologi) | OCfung | 1995-07-01 | 2002-05-01 ([RU 2002 677](https://fedlex.data.admin.ch/eli/oc/2002/135)) |
-| [817.51](817.51%20Ordinanza%20concernente%20gli%20emolumenti%20per%20il%20controllo%20delle%20derrate%20alimentari%20%28OEDerr%29.md) | Ordinanza del 1° marzo 1995 concernente gli emolumenti per il controllo delle derrate alimentari (OEDerr) | OEDerr | 1995-07-01 | 2004-05-01 ([RU 2004 1115](https://fedlex.data.admin.ch/eli/oc/2004/126)) |
+| [817.51](817.51%20Ordinanza%20concernente%20gli%20emolumenti%20per%20il%20controllo%20delle%20derrate%20alimentari%20%28OEDerr%29.md) | Ordinanza del 1° marzo 1995 concernente gli emolumenti per il controllo delle derrate alimentari (OEDerr) | OEDerr | 1995-07-01 | 2004-11-01 ([RU 2004 4533](https://fedlex.data.admin.ch/eli/oc/2004/688)) |
 | [817.92](817.92%20Ordinanza%20sul%20diploma%20federale%20di%20chimico%20delle%20derrate%20alimentari.md) | Ordinanza del 17 aprile 1991 sul diploma federale di chimico delle derrate alimentari |  | 1991-05-15 | 2002-05-01 ([RU 2002 681](https://fedlex.data.admin.ch/eli/oc/2002/137)) |
