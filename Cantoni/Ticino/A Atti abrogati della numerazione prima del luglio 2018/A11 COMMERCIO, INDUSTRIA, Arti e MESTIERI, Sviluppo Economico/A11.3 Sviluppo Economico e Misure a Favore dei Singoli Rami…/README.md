@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [11.3.3.3](11.3.3.3%20Legge%20sull%27%20artigianato.md) | Legge sull' artigianato |  | 1986-05-16 | 1986-05-16 |
+| [11.3.4.2](11.3.4.2%20Decreto%20legislativo%20concernente%20l%E2%80%99adesione%20del%20Cantone%20Ticino%20al%20Concordato%20intercantonale%E2%80%A6%20%28CIOTC%29.md) | Decreto legislativo concernente l’adesione del Cantone Ticino al Concordato intercantonale sull’eliminazione degli ostacoli tecnici al commercio (CIOTC) |  | 2001-12-28 | 2001-12-28 |
