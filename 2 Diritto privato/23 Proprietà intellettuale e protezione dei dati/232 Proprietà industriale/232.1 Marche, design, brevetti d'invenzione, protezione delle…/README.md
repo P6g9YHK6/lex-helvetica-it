@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -16,3 +16,4 @@
 | [232.148](232.148%20Regolamento%20sulle%20tasse%20dell%27Istituto%20federale%20della%20propriet%C3%A0%20intellettuale%20%28RT-IPI%29%20%281997%29.md) | Regolamento del 28 aprile 1997 sulle tasse dell'Istituto  federale della proprietà intellettuale (RT-IPI) | RT-IPI | 1998-01-01 | 2002-01-01 ([RU 2001 2385](https://fedlex.data.admin.ch/eli/oc/2001/342)) |
 | [232.149.336](232.149.336%20Decreto%20del%20Consiglio%20federale%20concernente%20l%27applicazione%20dell%27art.%2018%20della%20legge%20federale%20sui%E2%80%A6.md) | Decreto del Consiglio federale del 28 gennaio 1908 concernente l'applicazione dell'art. 18 della legge federale sui brevetti d'invenzione (Reciprocità verso gli Stati Uniti d'America per l'annullamento dei brevetti) |  | 1908-02-17 | 1908-02-17 ([RU 24 33](https://fedlex.data.admin.ch/eli/oc/24/35_33_33)) |
 | [232.16](232.16%20Legge%20federale%20sulla%20protezione%20delle%20novit%C3%A0%20vegetali.md) | Legge federale del 20 marzo 1975 sulla protezione delle novità vegetali |  | 1977-06-01 | 2001-01-01 ([RU 2000 2355](https://fedlex.data.admin.ch/eli/oc/2000/374)) |
+| [232.161](232.161%20Ordinanza%20sulla%20protezione%20delle%20variet%C3%A0%20%281977%29.md) | Ordinanza dell'11 maggio 1977 sulla protezione delle varietà |  | 1977-06-01 | 2002-07-01 ([RU 1977 880](https://fedlex.data.admin.ch/eli/oc/1977/880_880_880)) |
