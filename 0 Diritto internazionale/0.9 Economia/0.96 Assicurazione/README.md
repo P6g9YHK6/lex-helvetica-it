@@ -1,0 +1,11 @@
+# 📂 RS 0.96: Assicurazione
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [0.961](0.961%20Assicurazione%20privata/) | Assicurazione privata | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.961%20Assicurazione%20privata/0.961.514%20Accordo%20con%20il%20Principato%20del%20Liechtenstein%20concernente%20l%27assicurazione%20diretta%E2%80%A6%20%28con%20all.%29.md">0.961.514</a> Accordo del 19 dicembre 1996 tra la Confederazione Svizzera e il Principato del Liechtenstein concernente l&#x27;assicurazione diretta e l&#x27;intermediazione assicurativa (con all.)</details> |
