@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -12,3 +12,4 @@
 | [281.32](281.32%20Regolamento%20concernente%20l%27amministrazione%20degli%20uffici%20dei%20fallimenti%20%28RUF%29.md) | Regolamento del 13 luglio 1911 concernente l'amministrazione degli uffici dei fallimenti (RUF) | RUF | 1912-01-01 | 1997-01-01 ([RU 1996 2884](https://fedlex.data.admin.ch/eli/oc/1996/2884_2884_2884)) |
 | [281.33](281.33%20Regolamento%20sulla%20conservazione%20dei%20documenti%20relativi%20alle%20esecuzioni%20e%20ai%20fallimenti%20%28RCDoc%29.md) | Regolamento del 5 giugno 1996 sulla conservazione dei documenti relativi alle esecuzioni e ai fallimenti (RCDoc) | RCDoc | 1997-01-01 | 1997-01-01 ([RU 1996 2895](https://fedlex.data.admin.ch/eli/oc/1996/2895_2895_2895)) |
 | [281.41](281.41%20Ordinanza%20concernente%20il%20pignoramento%20e%20la%20realizzazione%20di%20diritti%20in%20comunione%20%28ODiC%29.md) | Ordinanza del 17 gennaio 1923 concernente il pignoramento e la realizzazione di diritti in comunione (ODiC) | ODiC | 1923-04-01 | 1997-01-01 ([RU 1996 2897](https://fedlex.data.admin.ch/eli/oc/1996/2897_2897_2897)) |
+| [281.51](281.51%20Regolamento%20concernente%20il%20pignoramento%2C%20il%20sequestro%20e%20la%20realizzazione%20di%20diritti%20derivanti%E2%80%A6%20%28RPAss%29.md) | Regolamento del 10 maggio 1910 concernente il pignoramento, il sequestro e la realizzazione di diritti derivanti da polizze d'assicurazione, a termini della legge federale del  2 aprile 1908 sui contratti d'assicurazione (RPAss) | RPAss | 1910-07-01 | 1997-01-01 ([RU 1996 2917](https://fedlex.data.admin.ch/eli/oc/1996/2917_2917_2917)) |
