@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.742.140.313.67](0.742.140.313.67%20Accordo%20riguardante%20le%20linee%20ferroviarie%20germaniche%20su%20territorio%20svizzero%20%281953%29.md) | Accordo del 25 agosto 1953 riguardante le linee ferroviarie germaniche su territorio svizzero |  | 1953-09-01 | 1953-09-01 ([RU 1973 907](https://fedlex.data.admin.ch/eli/oc/1973/907_907_907)) |
+| [0.742.140.316.32](0.742.140.316.32%20Accordo%20con%20la%20Repubblica%20d%27Austria%20concernente%20il%20finanziamento%20della%20sistemazione%E2%80%A6%20%28Buchs-Salzburg%29.md) | Accordo del 22 luglio 1957 tra la Confederazione Svizzera e la Repubblica d'Austria concernente il finanziamento della sistemazione della linea dell'Arlberg (Buchs-Salzburg) |  | 1957-10-21 | 1957-10-21 ([RU 1957 929](https://fedlex.data.admin.ch/eli/oc/1957/895_905_929)) |
 | [0.742.140.334.91](0.742.140.334.91%20Convenzione%20con%20la%20Francia%20per%20determinare%20le%20condizioni%20di%20costruzione%E2%80%A6%20%28Dipartimento%20dell%27Alta%20Savoia%29.md) | Convenzione del 16 dicembre 1908 fra la Svizzera e la Francia per determinare le condizioni di costruzione e d'esercizio di una strada ferrata tra Martigny (Canton Vallese) e Chamonix (Dipartimento dell'Alta Savoia) |  | 1909-11-12 | 1909-11-12 ([RU 25 770](https://fedlex.data.admin.ch/eli/oc/25/777_831_770)) |
 | [0.742.140.334.93](0.742.140.334.93%20Convenzione%20con%20la%20Francia%20per%20la%20congiunzione%20della%20ferrovia%20Ginevra-Annemasse%20colla%20rete%E2%80%A6%20%281881%29.md) | Convenzione del 14 giugno 1881 tra la Svizzera e la Francia per la congiunzione della ferrovia Ginevra-Annemasse colla rete ferroviaria della Savoia presso Annemasse |  | 1882-06-12 | 1882-06-12 ([RU 6 526](https://fedlex.data.admin.ch/eli/oc/6/526_462_526)) |
 | [0.742.140.334.94](0.742.140.334.94%20Convenzione%20con%20la%20Francia%20per%20le%20linee%20d%27accesso%20al%20Sempione%20%281909%29.md) | Convenzione del 18 giugno 1909 tra la Svizzera e la Francia per le linee d'accesso al Sempione |  | 1909-12-31 | 1909-12-31 ([RU 26 11](https://fedlex.data.admin.ch/eli/oc/26/11_10_11)) |
