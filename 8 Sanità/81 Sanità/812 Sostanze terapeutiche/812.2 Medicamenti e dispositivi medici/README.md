@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [812.212.21](812.212.21%20Ordinanza%20sui%20medicamenti%20%28OM%29.md) | Ordinanza del 17 ottobre 2001 sui medicamenti (OM) | OM | 2002-01-01 | 2004-09-01 ([RU 2004 4037](https://fedlex.data.admin.ch/eli/oc/2004/591)) |
 | [812.212.22](812.212.22%20Ordinanza%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20concernente%20i%20requisiti%E2%80%A6.md) | Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente i requisiti per l'omologazione di medicamenti (Ordinanza per l'omologazione di medicamenti, OOMed) | OOMed | 2002-01-01 | 2002-11-01 ([RU 2002 3660](https://fedlex.data.admin.ch/eli/oc/2002/559)) |
 | [812.212.23](812.212.23%20Ordinanza%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20concernente%20l%27omologazione%E2%80%A6%20%28OOSM%29.md) | Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'omologazione semplificata e l'obbligo di notificazione di medicamenti (OOSM) | OOSM | 2002-01-01 | 2002-01-01 ([RU 2001 3469](https://fedlex.data.admin.ch/eli/oc/2001/518)) |
+| [812.212.27](812.212.27%20Ordinanza%20sui%20medicamenti%20per%20uso%20veterinario%20%28Ordinanza%20sui%20medicamenti%20veterinari%2C%20OMVet%29.md) | Ordinanza del 18 agosto 2004 sui medicamenti per uso veterinario (Ordinanza sui medicamenti veterinari, OMVet) | OMvet | 2004-09-01 | 2004-09-01 ([RU 2004 4057](https://fedlex.data.admin.ch/eli/oc/2004/592)) |
 | [812.212.5](812.212.5%20Ordinanza%20sulla%20pubblicit%C3%A0%20dei%20medicamenti%20%28OPuM%29.md) | Ordinanza del 17 ottobre 2001 sulla pubblicità dei medicamenti (OPuM) | OPuM | 2002-01-01 | 2004-09-01 ([RU 2004 4037](https://fedlex.data.admin.ch/eli/oc/2004/591)) |
 | [812.213](812.213%20Ordinanza%20relativa%20ai%20dispositivi%20medici%20%28ODmed%29.md) | Ordinanza del 17 ottobre 2001 relativa ai dispositivi medici (ODmed) | ODmed | 2002-01-01 | 2004-09-01 ([RU 2004 4037](https://fedlex.data.admin.ch/eli/oc/2004/591)) |
 | [812.214.11](812.214.11%20Ordinanza%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20concernente%20l%27emanazione%E2%80%A6.md) | Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee |  | 2002-01-01 | 2004-07-01 ([RU 2004 2759](https://fedlex.data.admin.ch/eli/oc/2004/337)) |
