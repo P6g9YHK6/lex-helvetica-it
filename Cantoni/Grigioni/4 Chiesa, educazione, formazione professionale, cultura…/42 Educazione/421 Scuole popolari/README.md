@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [421.010](421.010%20Ordinanza%20relativa%20alla%20legge%20sulle%20scuole%20popolari%20%28Ordinanza%20sulle%20scuole%20popolari%2C%20OSP%29.md) | Ordinanza relativa alla legge sulle scuole popolari | Ordinanza sulle scuole popolari, OSP | 2002-08-01 | 2002-08-01 |
 | [421.015](421.015%20Ordinanza%20per%20la%20gestione%20e%20l%27organizzazione%20del%20grado%20superiore%20della%20scuola%20popolare.md) | Ordinanza per la gestione e l'organizzazione del grado superiore della scuola popolare |  | 1998-12-01 | 1998-12-01 |
+| [421.020](421.020%20Ordinanza%20per%20l%27organizzazione%20di%20classi%20ridotte.md) | Ordinanza per l'organizzazione di classi ridotte |  | 2004-10-01 | 2004-10-01 |
 | [421.050](421.050%20Ordinanza%20concernente%20il%20Servizio%20psicologico%20scolastico%20nel%20Cantone%20dei%20Grigioni.md) | Ordinanza concernente il Servizio psicologico scolastico nel Cantone dei Grigioni |  | 2004-03-01 | 2004-03-01 |
 | [421.070](421.070%20Ordinanza%20sull%27eleggibilit%C3%A0%20di%20personale%20insegnante%20di%20classe%20ridotta%2C%20scuola%20di%20avviamento%20pratico%E2%80%A6.md) | Ordinanza sull'eleggibilità di personale insegnante di classe ridotta, scuola di avviamento pratico, scuola secondaria e di materie specifiche |  | 2001-08-01 | 2001-08-01 |
 | [421.090](421.090%20Disposizioni%20di%20attuazione%20concernenti%20la%20concessione%20e%20il%20sussidiamento%20dei%20congedi%20ai%20fini%E2%80%A6.md) | Disposizioni di attuazione concernenti la concessione e il sussidiamento dei congedi ai fini della formazione permanente dei maestri delle scuole popolari |  | 1991-08-01 | 1991-08-01 |
