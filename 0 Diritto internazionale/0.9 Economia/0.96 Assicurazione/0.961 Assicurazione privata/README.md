@@ -1,0 +1,11 @@
+# 📂 RS 0.961: Assicurazione privata
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [0.961.514](0.961.514%20Accordo%20con%20il%20Principato%20del%20Liechtenstein%20concernente%20l%27assicurazione%20diretta%E2%80%A6%20%28con%20all.%29.md) | Accordo del 19 dicembre 1996 tra la Confederazione Svizzera e il Principato del Liechtenstein concernente l'assicurazione diretta e l'intermediazione assicurativa (con all.) |  | 1998-07-09 | 1998-07-09 ([RU 2001 175](https://fedlex.data.admin.ch/eli/oc/2001/43)) |
