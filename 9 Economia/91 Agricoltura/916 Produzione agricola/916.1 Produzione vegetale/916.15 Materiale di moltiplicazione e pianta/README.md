@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [916.151](916.151%20Ordinanza%20concernente%20la%20produzione%20e%20la%20commercializzazione%20del%20materiale%20vegetale%E2%80%A6.md) | Ordinanza del 7 dicembre 1998 concernente la produzione e la commercializzazione del materiale vegetale di moltiplicazione (Ordinanza sul materiale di moltiplicazione) |  | 1999-01-01 | 1999-08-01 ([RU 1999 2045](https://fedlex.data.admin.ch/eli/oc/1999/321)) |
+| [916.151.1](916.151.1%20Ordinanza%20del%20DEFR%20concernente%20il%20materiale%20di%20moltiplicazione%20di%20specie%20campicole%2C%20foraggere%E2%80%A6.md) | Ordinanza del DEFR del 7 dicembre 1998 concernente il materiale di moltiplicazione di specie campicole, foraggere e orticole (Ordinanza del DEFR sul materiale di moltiplicazione di piante campicole e foraggere) |  | 1999-01-01 | 2000-02-01 ([RU 2000 513](https://fedlex.data.admin.ch/eli/oc/2000/97)) |
