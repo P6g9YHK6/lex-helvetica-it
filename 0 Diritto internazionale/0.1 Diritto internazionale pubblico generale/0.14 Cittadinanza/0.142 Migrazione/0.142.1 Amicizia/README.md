@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Settori
 
@@ -15,6 +15,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.142.111.361](0.142.111.361%20Trattato%20di%20domicilio%20con%20l%27Impero%20Germanico%20%281909%29.md) | Trattato di domicilio del 13 novembre 1909 tra la Confederazione Svizzera e l'Impero Germanico |  | 1911-10-01 | 1911-10-01 ([RU 27 703](https://fedlex.data.admin.ch/eli/oc/27/681_677_703)) |
+| [0.142.111.363](0.142.111.363%20Trattato%20con%20l%27Impero%20Germanico%20che%20regola%20alcuni%20rapporti%20giuridici%20dei%20cittadini%20di%20ciascuna%E2%80%A6%20%281910%29.md) | Trattato del 31 ottobre 1910 fra la Confederazione Svizzera e l'Impero Germanico che regola alcuni rapporti giuridici dei cittadini di ciascuna delle parti contraenti nel territorio dell'altra parte |  | 1911-10-01 | 1911-10-01 ([RU 27 713](https://fedlex.data.admin.ch/eli/oc/27/692_688_713)) |
 | [0.142.111.631.7](0.142.111.631.7%20Dichiarazione%20con%20l%27Austria-Ungheria%20sulla%20riaccettazione%20di%20gi%C3%A0%20prima%20attinenti%20%281887%29.md) | Dichiarazione del 21/28 ottobre 1887 tra la Svizzera e l'Austria-Ungheria sulla riaccettazione di già prima attinenti |  | 1887-10-28 | 1887-10-28 ([RU 10 303](https://fedlex.data.admin.ch/eli/oc/10/303_266_303)) |
 | [0.142.111.631.8](0.142.111.631.8%20Dichiarazione%20con%20l%27Austria%20circa%20il%20diritto%20reciproco%20di%20rimpatrio%20sulla%20linea%20ferroviaria%20St.%E2%80%A6%20%281911%29.md) | Dichiarazione del 15 marzo 1911 fra la Svizzera e l'Austria circa il diritto reciproco di rimpatrio sulla linea ferroviaria St. Margrethen-Bregenz |  | 1911-03-15 | 1911-03-15 ([RU 27 193](https://fedlex.data.admin.ch/eli/oc/27/135_123_193)) |
 | [0.142.111.721](0.142.111.721%20Trattato%20di%20domicilio%20con%20il%20Belgio%20%281887%29.md) | Trattato di domicilio del 4 giugno 1887 tra la Svizzera e il Belgio |  | 1888-06-07 | 1888-06-07 ([RU 10 594](https://fedlex.data.admin.ch/eli/oc/10/594_540_594)) |
