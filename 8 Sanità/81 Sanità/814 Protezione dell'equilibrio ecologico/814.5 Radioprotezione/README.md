@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Settori
 
@@ -14,6 +14,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [814.50](814.50%20Legge%20sulla%20radioprotezione%20%28LRaP%29.md) | Legge del 22 marzo 1991 sulla radioprotezione (LRaP) | LRaP | 1994-10-01 | 2003-02-01 ([RU 2003 187](https://fedlex.data.admin.ch/eli/oc/2003/24)) |
 | [814.501](814.501%20Ordinanza%20sulla%20radioprotezione%20%28ORaP%29.md) | Ordinanza del 22 giugno 1994 sulla radioprotezione (ORaP) | ORaP | 1994-10-01 | 2002-01-01 ([RU 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
 | [814.501.1](814.501.1%20Ordinanza%20del%20DFI%20concernente%20la%20Commissione%20federale%20della%20radioprotezione%20e%20della%20sorveglianza%E2%80%A6%20%28CFR%29.md) | Ordinanza del DFI del 31 ottobre 2001 concernente la Commissione federale della radioprotezione e della sorveglianza della radioattività (CFR) | CFR | 2002-01-01 | 2002-01-01 ([RU 2002 71](https://fedlex.data.admin.ch/eli/oc/2002/14)) |
 | [814.501.43](814.501.43%20Ordinanza%20sulla%20dosimetria%20individuale%20%28Ordinanza%20sulla%20dosimetria%29.md) | Ordinanza del 7 ottobre 1999 sulla dosimetria individuale (Ordinanza sulla dosimetria) |  | 2000-01-01 | 2000-01-01 ([RU 2000 840](https://fedlex.data.admin.ch/eli/oc/2000/136)) |
