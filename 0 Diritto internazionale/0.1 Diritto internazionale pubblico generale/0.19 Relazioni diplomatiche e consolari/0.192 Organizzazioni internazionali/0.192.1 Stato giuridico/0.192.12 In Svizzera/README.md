@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 58](https://img.shields.io/badge/Atti-58-A3261F)
+![Atti: 59](https://img.shields.io/badge/Atti-59-A3261F)
 
 ## Atti
 
@@ -64,5 +64,6 @@
 | [0.192.122.936](0.192.122.936%20Scambio%20di%20lettere%20con%20l%27Organizzazione%20internazionale%20per%20le%20migrazioni%20concernente%E2%80%A6%20%28AVS-AI-IPG%20e%20AD%29.md) | Scambio di lettere del 26 ottobre/10 novembre 1994 tra la Confederazione Svizzera e l'Organizzazione internazionale per le migrazioni concernente lo statuto dei funzionari internazionali di cittadinanza svizzera riguardo alle assicurazioni sociali svizzere (AVS/AI/IPG e AD) |  | 1996-07-03 | 1996-07-03 ([RU 1997 609](https://fedlex.data.admin.ch/eli/oc/1997/609_609_609)) |
 | [0.192.122.971](0.192.122.971%20Convenzione%20concernente%20la%20Banca%20dei%20regolamenti%20internazionali%20%28con%20carta%20costitutiva%20e%20statuto%E2%80%A6%20%281930%29.md) | Convenzione del 20 gennaio 1930 concernente la Banca dei regolamenti internazionali (con carta costitutiva e statuto della Banca) |  | 1930-02-26 | 1969-12-10 ([RU 1970 464](https://fedlex.data.admin.ch/eli/oc/1970/463_464_464)) |
 | [0.192.122.971.4](0.192.122.971.4%20Scambio%20di%20lettere%20con%20la%20Banca%20dei%20Regolamenti%20internazionali%20concernente%20lo%20statuto%E2%80%A6%20%28AVS-AI-IPG%20e%20AD%29.md) | Scambio di lettere del 26 ottobre/12 dicembre 1994 tra la Confederazione Svizzera e la Banca dei Regolamenti internazionali concernente lo statuto dei funzionari internazionali di cittadinanza svizzera riguardo alle assicurazioni sociali svizzere (AVS/AI/IPG e AD) |  | 1996-07-03 | 1996-07-03 ([RU 1997 609](https://fedlex.data.admin.ch/eli/oc/1997/609_609_609)) |
+| [0.192.122.972.11](0.192.122.972.11%20Accordo%20con%20il%20Centro%20Sud%20inteso%20a%20determinare%20lo%20statuto%20giuridico%20del%20Centro%20in%20Svizzera%20%281997%29.md) | Accordo del 20 marzo 1997 fra il Consiglio federale svizzero e il Centro Sud inteso a determinare lo statuto giuridico del Centro in Svizzera |  | 1997-03-20 | 1997-03-20 ([RU 2001 2594](https://fedlex.data.admin.ch/eli/oc/2001/390)) |
 | [0.192.122.974](0.192.122.974%20Accordo%20sullo%20statuto%20giuridico%20in%20Svizzera%20della%20Banca%20europea%20d%27investimento%20%281972%29.md) | Accordo del 24 marzo 1972 sullo statuto giuridico in Svizzera della Banca europea d'investimento |  | 1971-08-01 | 1974-07-01 ([RU 1972 2600](https://fedlex.data.admin.ch/eli/oc/1972/2764_2820_2600)) |
 | [0.192.122.975](0.192.122.975%20Scambio%20di%20lettere%20tra%20il%20Dipartimento%20politico%20federale%20e%20la%20Banca%20asiatica%20per%20lo%20sviluppo%E2%80%A6%20%281971%29.md) | Scambio di lettere del 23 luglio/11 agosto 1971 tra il Dipartimento politico federale e la Banca asiatica per lo sviluppo, concernente l'ufficio della Banca di Zurigo e il personale che esso occupa |  | 1971-08-11 | 1971-08-11 ([RU 1971 1355](https://fedlex.data.admin.ch/eli/oc/1971/1360_1355_1355)) |
