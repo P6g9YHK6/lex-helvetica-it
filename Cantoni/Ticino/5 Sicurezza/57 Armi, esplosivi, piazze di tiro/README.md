@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [571](571%20Armi/) | Armi | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="571%20Armi/571.100%20Legge%20cantonale%20di%20applicazione%20della%20legge%20federale%20sulle%20armi%2C%20gli%20accessori%20di%20armi%E2%80%A6%20%28LCLArm%29.md">571.100</a> Legge cantonale di applicazione della legge federale sulle armi, gli accessori di armi e le munizioni</details> |
+| [571](571%20Armi/) | Armi | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="571%20Armi/571.100%20Legge%20cantonale%20di%20applicazione%20della%20legge%20federale%20sulle%20armi%2C%20gli%20accessori%20di%20armi%E2%80%A6%20%28LCLArm%29.md">571.100</a> Legge cantonale di applicazione della legge federale sulle armi, gli accessori di armi e le munizioni<br>📄 <a href="571%20Armi/571.110%20Regolamento%20della%20legge%20cantonale%20di%20applicazione%20alla%20legge%20federale%20sulle%20armi%E2%80%A6%20%28RLCLArm%29.md">571.110</a> Regolamento della legge cantonale di applicazione alla legge federale sulle armi, gli accessori di armi e le munizioni</details> |
 | [573](573%20Piazze%20di%20tiro/) | Piazze di tiro | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="573%20Piazze%20di%20tiro/573.100%20Decreto%20legislativo%20concernente%20il%20sussidiamento%20delle%20piazze%20di%20tiro.md">573.100</a> Decreto legislativo concernente il sussidiamento delle piazze di tiro</details> |
