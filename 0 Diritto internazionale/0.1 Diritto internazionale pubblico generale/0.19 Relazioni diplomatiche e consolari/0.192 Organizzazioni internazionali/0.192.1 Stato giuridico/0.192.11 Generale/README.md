@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.192.110.127.32](0.192.110.127.32%20Accordo%20su%20i%20privilegi%20e%20le%20immunit%C3%A0%20dell%27Agenzia%20internazionale%20dell%27energia%20nucleare%20%281959%29.md) | Accordo del 1<sup>o</sup> luglio 1959 su i privilegi e le immunità dell'Agenzia internazionale dell'energia nucleare |  | 1969-09-16 | 2004-03-18 ([RU 2004 2979](https://fedlex.data.admin.ch/eli/oc/2004/373)) |
 | [0.192.110.3](0.192.110.3%20Accordo%20generale%20concernente%20i%20privilegi%20e%20le%20immunit%C3%A0%20del%20Consiglio%20d%27Europa%20%281949%29.md) | Accordo generale del 2 settembre 1949 concernente i privilegi e le immunità del Consiglio d'Europa |  | 1965-11-29 | 2003-11-28 ([RU 2004 1125](https://fedlex.data.admin.ch/eli/oc/2004/128)) |
 | [0.192.110.31](0.192.110.31%20Protocollo%20addizionale%20all%27accordo%20generale%20sui%20privilegi%20e%20le%20immunit%C3%A0%20del%20Consiglio%20d%27Europa%20%281952%29.md) | Protocollo addizionale del 6 novembre 1952 all'accordo generale sui privilegi e le immunità del Consiglio d'Europa |  | 1965-11-29 | 2003-11-28 ([RU 2004 1127](https://fedlex.data.admin.ch/eli/oc/2004/129)) |
 | [0.192.110.32](0.192.110.32%20Secondo%20protocollo%20addizionale%20all%27accordo%20generale%20su%20i%20privilegi%20e%20le%20immunit%C3%A0%20del%20Consiglio%E2%80%A6%20%281956%29.md) | Secondo protocollo addizionale del 15 dicembre 1956 all'accordo generale su i privilegi e le immunità del Consiglio d'Europa |  | 1965-11-29 | 2004-03-17 ([RU 1966 795](https://fedlex.data.admin.ch/eli/oc/1966/777_803_795)) |
