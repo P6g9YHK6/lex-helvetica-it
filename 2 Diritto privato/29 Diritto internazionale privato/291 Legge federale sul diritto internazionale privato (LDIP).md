@@ -1,0 +1,2054 @@
+---
+sr: "291"
+title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
+short: "LDIP"
+eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20000101/it"
+version_date: "2000-01-01"
+type: "Legge federale"
+adopted: "1987-12-18"
+in_force_since: "1989-01-01"
+source_format: "docx"
+---
+
+[^preface-1]¶ (Stato 16 marzo 1999)291
+
+# up6 Legge federale <br>sul diritto internazionale privato
+
+(LDIP)
+
+del 18 dicembre 1987 (Stato 16 marzo 1999)
+
+L'Assemblea federale della Confederazione Svizzera,
+
+vista la competenza della Confederazione in materia di affari esteri; <br>visto l'articolo 64 della Costituzione federale[^preamble-1]; <br>visto il messaggio del Consiglio federale del 10 novembre 1982[^preamble-2],
+
+decreta:
+
+[^preface-1]: RU 1988 1776
+[^preamble-1]: RS 101
+[^preamble-2]: FF 1983 I 239
+
+## Capitolo 1: Disposizioni comuni
+
+### Sezione 1: Campo di applicazione
+
+#### Art. 1 <a id="art-1"></a>
+
+<sup>1</sup> La presente legge disciplina nell'ambito internazionale:
+
+- a. la competenza dei tribunali e delle autorità svizzeri;
+- b. il diritto applicabile;
+- c. i presupposti del riconoscimento e dell'esecuzione di decisioni straniere;
+- d. il fallimento e il concordato;
+- e. l'arbitrato.
+
+<sup>2</sup> Sono fatti salvi i trattati internazionali.
+
+### Sezione 2: Competenza
+
+#### I. In genere
+
+##### Art. 2 <a id="art-2"></a>
+
+Se la presente legge non prevede un foro speciale, sono competenti i tribunali o le autorità svizzeri del domicilio del convenuto.
+
+#### II. Foro di <br>necessità
+
+##### Art. 3 <a id="art-3"></a>
+
+Se la presente legge non prevede alcun foro in Svizzera e un procedimento all'estero non è possibile o non può essere ragionevolmente preteso, sono competenti i tribunali o le autorità svizzeri del luogo con cui la fattispecie denota sufficiente connessione.
+
+#### III. Convalida <br>del sequestro
+
+##### Art. 4 <a id="art-4"></a>
+
+Se la presente legge non prevede altro foro in Svizzera, l'azione di convalida del sequestro può essere promossa nel luogo svizzero del sequestro.
+
+#### IV. Proroga di <br>foro
+
+##### Art. 5 <a id="art-5"></a>
+
+<sup>1</sup> Le parti possono pattuire il foro per una controversia esistente o futura in materia di pretese patrimoniali derivanti da un determinato rapporto giuridico. Il patto può essere stipulato per scritto, per telegramma, telex, facsimile o altro mezzo di trasmissione che ne consenta la prova per testo. Salvo diversa stipulazione, il foro prorogato è esclusivo.
+
+<sup>2</sup> La proroga di foro è inefficace se una parte si trova abusivamente privata di un foro previsto dal diritto svizzero.
+
+<sup>3</sup> Il tribunale pattuito non può declinare la propria competenza se:
+
+- a. una parte ha il domicilio, la dimora abituale o una stabile organizzazione nel Cantone del tribunale pattuito o
+- b. giusta la presente legge, all'oggetto litigioso dev'essere applicato il diritto svizzero.
+
+#### V. Costituzione <br>in giudizio del convenuto
+
+##### Art. 6 <a id="art-6"></a>
+
+Nelle controversie patrimoniali, l'incondizionata costituzione in giudizio del convenuto comporta competenza del tribunale svizzero adito, sempreché quest'ultimo non possa declinare la propria competenza giusta l'articolo 5 capoverso 3.
+
+#### VI. Patto <br>d'arbitrato
+
+##### Art. 7 <a id="art-7"></a>
+
+Se le parti hanno pattuito di sottoporre ad arbitrato una controversia compromettibile, il tribunale svizzero adito declina la propria competenza, eccetto che:
+
+- a. il convenuto si sia incondizionatamente costituito in giudizio;
+- b. il tribunale accerti la caducità, l'inefficacia o l'inadempibilità del patto d'arbitrato, ovvero
+- c. il tribunale arbitrale non possa essere costituito per motivi manifestamente imputabili al convenuto nel procedimento arbitrale.
+
+#### VII. Domanda <br>riconvenzionale
+
+##### Art. 8 <a id="art-8"></a>
+
+Il tribunale presso cui è pendente la domanda principale giudica anche sulla domanda riconvenzionale se le due sono materialmente connesse.
+
+#### VIII. Litispendenza
+
+##### Art. 9 <a id="art-9"></a>
+
+<sup>1</sup> Se un'azione concernente lo stesso oggetto è già pendente all'estero tra le stesse parti, il tribunale svizzero sospende il procedimento laddove sia presumibile che il tribunale estero prenda, entro congruo termine, una decisione riconoscibile in Svizzera.
+
+<sup>2</sup> Determinante per la litispendenza in Svizzera è il momento del primo atto procedurale necessario all'introduzione dell'azione. A tal fine, basta l'apertura della procedura di conciliazione.
+
+<sup>3</sup> Il tribunale svizzero stralcia la causa dal ruolo appena gli sia presentata una decisione straniera riconoscibile in Svizzera.
+
+#### IX. Provvedimenti cautelari
+
+##### Art. 10 <a id="art-10"></a>
+
+I tribunali e le autorità svizzeri possono prendere provvedimenti cautelari anche se non sono competenti nel merito.
+
+#### X. Atti d'assistenza giudiziaria
+
+##### Art. 11 <a id="art-11"></a>
+
+<sup>1</sup> Gli atti d'assistenza giudiziaria sono eseguiti in Svizzera giusta il diritto del Cantone in cui sono compiuti.
+
+<sup>2</sup> Ad istanza dell'autorità richiedente, si possono applicare o considerare anche forme procedurali estere in quanto necessario per l'attuazione di una pretesa giuridica all'estero e sempreché non vi ostino gravi motivi inerenti all'interessato.
+
+<sup>3</sup> I tribunali e le autorità svizzeri possono stilare documenti secondo le forme del diritto straniero o ricevere la dichiarazione giurata di un richiedente qualora una forma prevista dal diritto svizzero non sia riconosciuta all'estero e quivi non si possa pertanto attuare una pretesa giuridica degna di protezione.
+
+#### XI. Termini
+
+##### Art. 12 <a id="art-12"></a>
+
+Se una persona all'estero deve osservare un termine dinanzi a tribunali o autorità svizzeri, è sufficiente se la memoria perviene a una rappresentanza diplomatica o consolare svizzera il giorno della scadenza.
+
+### Sezione 3: Diritto applicabile
+
+#### I. Estensione del rinvio
+
+##### Art. 13 <a id="art-13"></a>
+
+Laddove la presente legge richiami un diritto straniero, il rinvio si riferisce a tutte le disposizioni che, giusta tale diritto, si applicano alla fattispecie. Il carattere di diritto pubblico attribuito a una disposizione del diritto straniero non ne inficia l'applicabilità.
+
+#### II. Rinvio di <br>ritorno e rinvio <br>altrove
+
+##### Art. 14 <a id="art-14"></a>
+
+<sup>1</sup> Se il diritto applicabile richiama a sua volta il diritto svizzero o un altro diritto straniero, il rinvio dev'essere osservato qualora la presente legge lo preveda.
+
+<sup>2</sup> In questioni di statuto personale o familiare, il rinvio di ritorno al diritto svizzero dev'essere osservato.
+
+#### III. Clausola <br>d'eccezione
+
+##### Art. 15 <a id="art-15"></a>
+
+<sup>1</sup> Il diritto richiamato dalla presente legge è, per eccezione, inapplicabile qualora dall'insieme delle circostanze risulti manifesto che la fattispecie gli è esiguamente connessa, ma più strettamente connessa con un altro.
+
+<sup>2</sup> La presente disposizione non si applica nel caso in cui il diritto applicabile sia stato scelto dalle parti.
+
+#### IV. Accertamento del diritto straniero
+
+##### Art. 16 <a id="art-16"></a>
+
+<sup>1</sup> Il contenuto del diritto straniero applicabile è accertato d'ufficio. A tal fine può essere chiesta la collaborazione delle parti. In caso di pretese patrimoniali, la prova può essere accollata alle parti.
+
+<sup>2</sup> Se il contenuto del diritto straniero applicabile non può essere accertato, si applica il diritto svizzero.
+
+#### V. Clausola di <br>riserva
+
+##### Art. 17 <a id="art-17"></a>
+
+L'applicazione di disposizioni del diritto straniero è esclusa se dovesse condurre a un esito incompatibile con l'ordine pubblico svizzero.
+
+#### VI. Norme <br>svizzere d'applicazione necessaria
+
+##### Art. 18 <a id="art-18"></a>
+
+Sono fatte salve le disposizioni del diritto svizzero che, dato il loro scopo particolare, devono essere imperativamente applicate indipendentemente dal diritto richiamato dalla presente legge.
+
+#### VII. Considerazione di norme straniere <br>d'applicazione necessaria
+
+##### Art. 19 <a id="art-19"></a>
+
+<sup>1</sup> Può essere tenuto conto di una norma di applicazione necessaria di un diritto diverso da quello richiamato dalla presente legge qualora, secondo la concezione giuridica svizzera, interessi degni di protezione e manifestamente preponderanti di una parte lo richiedano e la fattispecie sia strettamente connessa con tale diritto.
+
+<sup>2</sup> Per stabilire se si debba tener conto di tale norma, se ne esaminerà lo scopo e le conseguenze per una decisione equanime secondo la concezione giuridica svizzera.
+
+### Sezione 4: Domicilio, sede e cittadinanza
+
+#### I. Domicilio, <br>dimora abituale <br>e stabile organizzazione delle persone fisiche
+
+##### Art. 20 <a id="art-20"></a>
+
+<sup>1</sup> Giusta la presente legge, la persona fisica ha:
+
+- a. il domicilio nello Stato dove dimora con l'intenzione di stabilirvisi durevolmente;
+- b. la dimora abituale nello Stato dove vive per una certa durata, anche se tale durata è limitata a priori;
+- c. la stabile organizzazione nello Stato dove si trova il centro della sua attività economica.
+
+<sup>2</sup> Nessuno può avere contemporaneamente il suo domicilio in più luoghi. In mancanza di domicilio, fa stato la dimora abituale. Le disposizioni del Codice civile svizzero[^art_20-1] concernenti il domicilio e la dimora non sono applicabili.
+
+[^art_20-1]: RS 210
+
+#### II. Sede e stabile organizzazione delle società
+
+##### Art. 21 <a id="art-21"></a>
+
+<sup>1</sup> Per le società la sede vale domicilio.
+
+<sup>2</sup> È considerato sede di società il luogo designato nello statuto o nel contratto di società. Se manca una tale designazione, è considerato sede il luogo in cui la società è amministrata effettivamente.
+
+<sup>3</sup> La stabile organizzazione di una società si trova nello Stato dove essa ha la sede o una succursale.
+
+#### III. Cittadinanza
+
+##### Art. 22 <a id="art-22"></a>
+
+La cittadinanza di una persona rispetto a uno Stato è determinata secondo il diritto del medesimo.
+
+#### IV. Pluricittadinanza
+
+##### Art. 23 <a id="art-23"></a>
+
+<sup>1</sup> Se una persona, oltre alla cittadinanza svizzera, ha una o più cittadinanze straniere, solo la cittadinanza svizzera è determinante per stabilire la competenza del foro di origine.
+
+<sup>2</sup> Salvo diversa disposizione della presente legge, il diritto applicabile al pluricittadino è determinato in base allo Stato di origine con cui esso è più strettamente legato.
+
+<sup>3</sup> Se la cittadinanza di una persona è il presupposto per il riconoscimento di una decisione straniera in Svizzera, per il pluricittadino è sufficiente tener conto di una delle sue cittadinanze.
+
+#### V. Apolidi e rifugiati
+
+##### Art. 24 <a id="art-24"></a>
+
+<sup>1</sup> Una persona è considerata apolide se tale qualità le spetta in virtù della convenzione di Nuova York del 28 settembre 1954[^art_24-1] sullo statuto degli apolidi o le cui relazioni con lo Stato di origine sono a tal punto allentate da poter essere equiparate all'apolidia.
+
+<sup>2</sup> Una persona è considerata rifugiato se tale qualità le spetta in virtù della legge federale sull'asilo del 5 ottobre 1979[^art_24-2].
+
+<sup>3</sup> Laddove la presente legge parla di cittadinanza, per gli apolidi e i rifugiati fa stato il domicilio.
+
+[^art_24-1]: RS 0.142.40
+[^art_24-2]: RS 142.31
+
+### Sezione 5: <br>Riconoscimento e esecuzione di decisioni straniere
+
+#### I. Riconoscimento
+
+##### 1. Principio
+
+###### Art. 25 <a id="art-25"></a>
+
+Una decisione straniera è riconosciuta in Svizzera se:
+
+- a. vi era competenza dei tribunali o delle autorità dello Stato in cui fu pronunciata;
+- b. non può più essere impugnata con un rimedio giuridico ordinario o è definitiva e
+- c. non sussiste alcun motivo di rifiuto giusta l'articolo 27.
+
+##### 2. Competenza dell'autorità <br>estera
+
+###### Art. 26 <a id="art-26"></a>
+
+È data la competenza dell'autorità estera se:
+
+- a. una disposizione della presente legge la prevede o, in mancanza di una tale disposizione, il convenuto era domiciliato nello Stato del giudizio;
+- b. in caso di controversie patrimoniali, le parti, con pattuizione valida secondo la presente legge, si sono sottoposte alla competenza dell'autorità che ha pronunciato la decisione;
+- c. in caso di controversie patrimoniali, il convenuto si è costituito incondizionatamente in giudizio;
+- d. in caso di domanda riconvenzionale, l'autorità che ha pronunciato la decisione era competente a giudicare la domanda principale e le due domande sono materialmente connesse.
+
+##### 3. Motivi di <br>rifiuto
+
+###### Art. 27 <a id="art-27"></a>
+
+<sup>1</sup> Non è riconosciuta in Svizzera la decisione straniera il cui riconoscimento sia manifestamente incompatibile con l'ordine pubblico svizzero.
+
+<sup>2</sup> La decisione straniera non è inoltre riconosciuta qualora una parte provi che:
+
+- a. non è stata citata regolarmente, né secondo il diritto del suo domicilio né secondo il diritto della sua dimora abituale, eccetto che si sia incondizionatamente costituita in giudizio;
+- b. la decisione è stata presa in violazione di principi fondamentali del diritto procedurale svizzero, segnatamente in dispregio del proprio diritto d'essere sentita;
+- c. una causa tra le stesse parti e sullo stesso oggetto è già stata introdotta o decisa in Svizzera, ovvero precedentemente decisa in uno Stato terzo, sempreché per tale decisione siano adempiti i presupposti del riconoscimento.
+
+<sup>3</sup> Per altro, la decisione straniera non può essere riesaminata nel <br>merito.
+
+#### II. Esecuzione
+
+##### Art. 28 <a id="art-28"></a>
+
+La decisione riconosciuta secondo gli articoli 25 a 27 è dichiarata esecutiva ad istanza della parte interessata.
+
+#### III. Procedura
+
+##### Art. 29 <a id="art-29"></a>
+
+<sup>1</sup> L'istanza di riconoscimento o di esecuzione dev'essere proposta all'autorità competente del Cantone in cui è fatta valere la decisione straniera. All'istanza vanno allegati:
+
+- a. un esemplare completo e autenticato della decisione;
+- b. un documento attestante che la decisione non può più essere impugnata con un rimedio giuridico ordinario od è definitiva e,
+- c. in caso di sentenza contumaciale, un documento dal quale risulti che la parte contumace è stata citata regolarmente ed in tempo congruo per presentare le proprie difese.
+
+<sup>2</sup> La parte che si oppone all'istanza di riconoscimento o di esecuzione dev'essere sentita; essa può produrre le proprie prove.
+
+<sup>3</sup> Se una decisione è fatta valere in via pregiudiziale, l'autorità adita può procedere essa stessa al giudizio di delibazione.
+
+#### IV. Transazione giudiziale
+
+##### Art. 30 <a id="art-30"></a>
+
+Gli articoli 25 a 29 si applicano anche alla transazione giudiziale che, nello Stato in cui fu stipulata, sia equiparata a una decisione giudiziaria.
+
+#### V. Giurisdizione volontaria
+
+##### Art. 31 <a id="art-31"></a>
+
+Gli articoli 25 a 29 si applicano per analogia al riconoscimento e all'esecuzione di decisioni o documenti della giurisdizione volontaria.
+
+#### VI. Iscrizione nei registri dello stato civile
+
+##### Art. 32 <a id="art-32"></a>
+
+<sup>1</sup> La decisione o il documento stranieri concernenti lo stato civile sono iscritti nei registri dello stato civile se così dispone l'autorità cantonale di vigilanza.
+
+<sup>2</sup> L'iscrizione è autorizzata se sono adempiute le condizioni di cui agli articoli 25 a 27.
+
+<sup>3</sup> Se non è certo che nello Stato estero del giudizio siano stati sufficientemente rispettati i diritti procedurali delle parti, gli interessati devono essere sentiti prima dell'iscrizione.
+
+## Capitolo 2: Persone fisiche
+
+### I. Principio
+
+#### Art. 33 <a id="art-33"></a>
+
+<sup>1</sup> Salvo diversa disposizione della presente legge, in materia di rapporti di diritto delle persone sono competenti i tribunali o le autorità svizzeri del domicilio; essi applicano il diritto del domicilio.
+
+<sup>2</sup> In caso di pretese derivanti da lesioni arrecate alla personalità, si applicano le disposizioni della presente legge in materia di atti illeciti (art. 129 segg.).
+
+### II. Capacità giuridica
+
+#### Art. 34 <a id="art-34"></a>
+
+<sup>1</sup> La capacità giuridica è regolata dal diritto svizzero.
+
+<sup>2</sup> Inizio e fine della personalità sono regolati dal diritto cui sottostà il rapporto giuridico che presuppone la capacità giuridica.
+
+### III. Capacità di agire
+
+#### 1. Principio
+
+##### Art. 35 <a id="art-35"></a>
+
+La capacità di agire è regolata dal diritto del domicilio. Il cambiamento di domicilio non tange, acquisita che sia, la capacità di agire.
+
+#### 2. Protezione del commercio giuridico
+
+##### Art. 36 <a id="art-36"></a>
+
+<sup>1</sup> Chi abbia compiuto un negozio giuridico benché incapace di agire giusta il diritto del proprio domicilio non può appellarsi a questa sua incapacità se, giusta il diritto dello Stato in cui il negozio fu compiuto, fosse stato capace di agire, eccetto che l'altra parte abbia saputo o dovuto sapere di tale incapacità.
+
+<sup>2</sup> La presente disposizione non si applica ai negozi giuridici del diritto di famiglia e del diritto successorio, né a quelli concernenti diritti reali su fondi.
+
+### IV. Nome
+
+#### 1. Principio
+
+##### Art. 37 <a id="art-37"></a>
+
+<sup>1</sup> Il nome di una persona domiciliata in Svizzera è regolato dal diritto svizzero; quello di una persona domiciliata all'estero, dal diritto richiamato dalle norme di diritto internazionale privato dello Stato di domicilio.
+
+<sup>2</sup> Una persona può tuttavia esigere che il suo nome sia regolato dal diritto nazionale.
+
+#### 2. Cambiamento del nome
+
+##### Art. 38 <a id="art-38"></a>
+
+<sup>1</sup> Competenti per il cambiamento del nome sono le autorità svizzere del domicilio dell'instante.
+
+<sup>2</sup> Lo svizzero non domiciliato in Svizzera può chiedere il cambiamento del nome all'autorità del suo Cantone di origine.
+
+<sup>3</sup> Presupposti ed effetti del cambiamento del nome sono regolati dal diritto svizzero.
+
+#### 3. Cambiamento del nome <br>all'estero
+
+##### Art. 39 <a id="art-39"></a>
+
+Il cambiamento del nome avvenuto all'estero è riconosciuto in Svizzera se valido nello Stato di domicilio o di origine dell'instante.
+
+#### 4. Iscrizione nei <br>registri dello <br>stato civile
+
+##### Art. 40 <a id="art-40"></a>
+
+Il nome è iscritto nei registri dello stato civile giusta i principi svizzeri sulla tenuta dei registri.
+
+### V. Dichiarazione di scomparsa
+
+#### 1. Competenza e diritto applicabile
+
+##### Art. 41 <a id="art-41"></a>
+
+<sup>1</sup> Competenti per la dichiarazione di scomparsa sono i tribunali o le autorità svizzeri dell'ultimo domicilio noto dello scomparso.
+
+<sup>2</sup> I tribunali o le autorità svizzeri sono inoltre competenti per dichiarare la scomparsa qualora un interesse degno di protezione lo giustifichi.
+
+<sup>3</sup> Presupposti ed effetti della dichiarazione di scomparsa sono regolati dal diritto svizzero.
+
+#### 2. Dichiarazione estera di scomparsa e di morte
+
+##### Art. 42 <a id="art-42"></a>
+
+La dichiarazione estera di scomparsa o di morte è riconosciuta in Svizzera se pronunciata nello Stato dell'ultimo domicilio noto o nello Stato di origine dello scomparso.
+
+## Capitolo 3: Diritto matrimoniale
+
+### Sezione 1: Celebrazione del matrimonio
+
+#### I. Competenza
+
+##### Art. 43 <a id="art-43"></a>
+
+<sup>1</sup> Le autorità svizzere sono competenti a celebrare il matrimonio se uno degli sposi è domiciliato in Svizzera o ne ha la cittadinanza.
+
+<sup>2</sup> Gli sposi stranieri non domiciliati in Svizzera possono nondimeno essere autorizzati dall'autorità competente a contrarre matrimonio in Svizzera se il medesimo vien riconosciuto nello Stato di domicilio o di origine di ambedue.
+
+<sup>3</sup> L'autorizzazione non può essere rifiutata per il solo motivo che un divorzio pronunciato o riconosciuto in Svizzera non sarebbe riconosciuto all'estero.
+
+#### II. Diritto applicabile
+
+##### Art. 44 <a id="art-44"></a>
+
+<sup>1</sup> I presupposti materiali della celebrazione del matrimonio in Svizzera sono regolati dal diritto svizzero.
+
+<sup>2</sup> Se i presupposti giusta il diritto svizzero non sono adempiuti, il matrimonio tra stranieri può essere celebrato in Svizzera se conforme ai presupposti del diritto nazionale di uno degli sposi.
+
+<sup>3</sup> La forma della celebrazione del matrimonio in Svizzera è regolata dal diritto svizzero.
+
+#### III. Matrimonio <br>celebrato <br>all'estero
+
+##### Art. 45 <a id="art-45"></a>
+
+<sup>1</sup> Il matrimonio celebrato validamente all'estero è riconosciuto in Svizzera.
+
+<sup>2</sup> Se uno degli sposi è cittadino svizzero o se entrambi sono domiciliati in Svizzera, il matrimonio celebrato all’estero è riconosciuto qualora la celebrazione all’estero non sia stata manifestamente voluta per eludere le norme del diritto svizzero sulla nullità del matrimonio.[^art_45-1]
+
+[^art_45-1]: Nuovo testo giusta il n. 3 dell'all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118 1142; FF 1996 I 1).
+
+##### Art. 45*a*[^art_45a-1] <a id="art-45a"></a>
+
+IV. Maggiore età
+
+I minorenni domiciliati in Svizzera raggiungono la maggiore età con la celebrazione di un matrimonio in Svizzera o con il riconoscimento di un matrimonio celebrato all'estero.
+
+[^art_45a-1]: Introdotto dal n. II 2 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126 1132; FF 1993 I 921).
+
+### Sezione 2: Effetti del matrimonio in generale
+
+#### I. Competenza
+
+##### 1. Principio
+
+###### Art. 46 <a id="art-46"></a>
+
+Per le azioni o i provvedimenti concernenti i diritti e i doveri coniugali sono competenti i tribunali o le autorità svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale di uno dei coniugi.
+
+##### 2. Foro di origine
+
+###### Art. 47 <a id="art-47"></a>
+
+Se i coniugi non hanno né domicilio né dimora abituale in Svizzera ed uno di loro è cittadino svizzero, per le azioni o i provvedimenti concernenti i diritti e i doveri coniugali sono competenti i tribunali o le autorità del luogo di origine, sempreché sia impossibile proporre l'azione o l'istanza nel luogo di domicilio o di dimora abituale di uno dei coniugi o non lo si possa ragionevolmente pretendere.
+
+#### II. Diritto applicabile
+
+##### 1. Principio
+
+###### Art. 48 <a id="art-48"></a>
+
+<sup>1</sup> I diritti e i doveri coniugali sono regolati dal diritto dello Stato di domicilio dei coniugi.
+
+<sup>2</sup> Se i coniugi non sono domiciliati nello stesso Stato, i diritti e i doveri coniugali sono regolati dal diritto dello Stato di domicilio più strettamente connesso con la fattispecie.
+
+<sup>3</sup> Se competenti giusta l'articolo 47, i tribunali o le autorità svizzeri del luogo di origine applicano il diritto svizzero.
+
+##### 2. Obbligo di <br>mantenimento
+
+###### Art. 49 <a id="art-49"></a>
+
+L'obbligo di mantenimento tra i coniugi è regolato dalla convenzione dell'Aia del 2 ottobre 1973[^art_49-1] sulla legge applicabile alle obbligazioni alimentari.
+
+[^art_49-1]: RS 0.211.213.01
+
+#### III. Decisioni o provvedimenti stranieri
+
+##### Art. 50 <a id="art-50"></a>
+
+Le decisioni o i provvedimenti stranieri concernenti i diritti e i doveri coniugali sono riconosciuti in Svizzera se pronunciati nello Stato di domicilio o di dimora abituale di uno dei coniugi.
+
+### Sezione 3: Regime dei beni fra i coniugi
+
+#### I. Competenza
+
+##### Art. 51 <a id="art-51"></a>
+
+Per le azioni o i provvedimenti concernenti i rapporti patrimoniali tra i coniugi sono competenti:
+
+- a. per la liquidazione del regime dei beni in caso di morte di un coniuge, i tribunali o le autorità svizzeri competenti a liquidare la successione (art. 86 a 89);
+- b. per la liquidazione del regime dei beni in caso di scioglimento giudiziale del matrimonio o di separazione, i tribunali svizzeri competenti in merito (art. 59, 60, 63 e 64);
+- c. negli altri casi, i tribunali o le autorità svizzeri competenti per le azioni o per i provvedimenti concernenti gli effetti del matrimonio (art. 46 e 47).
+
+#### II. Diritto <br>applicabile
+
+##### 1. Scelta del <br>diritto applicabile
+
+###### a. Principio
+
+###### Art. 52 <a id="art-52"></a>
+
+<sup>1</sup> I rapporti patrimoniali sono regolati dal diritto scelto dai coniugi.
+
+<sup>2</sup> I coniugi possono scegliere il diritto dello Stato in cui sono ambedue domiciliati, o lo saranno dopo la celebrazione del matrimonio, o il diritto di uno dei loro Stati di origine. L'articolo 23 capoverso 2 è inapplicabile.
+
+###### b. Modalità
+
+###### Art. 53 <a id="art-53"></a>
+
+<sup>1</sup> La scelta del diritto applicabile dev'essere pattuita per scritto o risultare univocamente dalla convenzione matrimoniale. Per altro, è regolata dal diritto scelto.
+
+<sup>2</sup> La scelta può essere fatta o modificata in ogni momento. Se posteriore alla celebrazione del matrimonio, è retroattivamente efficace, salvo diversa pattuizione delle parti, dal momento della celebrazione del matrimonio.
+
+<sup>3</sup> Il diritto scelto rimane applicabile fintanto che i coniugi non ne scelgano un altro o non revochino la scelta medesima.
+
+##### 2. Omessa <br>scelta del diritto applicabile
+
+###### a. Principio
+
+###### Art. 54 <a id="art-54"></a>
+
+<sup>1</sup> I rapporti patrimoniali dei coniugi che non abbiano scelto il diritto applicabile sono regolati:
+
+- a. dal diritto dello Stato in cui ambedue sono simultaneamente domiciliati o, se ciò non è il caso;
+- b. dal diritto dello Stato in cui ambedue erano da ultimo simultaneamente domiciliati.
+
+<sup>2</sup> Se i coniugi non sono mai stati simultaneamente domiciliati nello stesso Stato, si applica il loro diritto nazionale comune.
+
+<sup>3</sup> Se i coniugi non sono mai stati simultaneamente domiciliati nello stesso Stato né hanno cittadinanza comune, si applica il regime della separazione dei beni giusta il diritto svizzero.
+
+###### b. Mutabilità e <br>retroattività in <br>caso di <br>cambiamento di domicilio
+
+###### Art. 55 <a id="art-55"></a>
+
+<sup>1</sup> Se i coniugi trasferiscono il loro domicilio in un altro Stato, il diritto del nuovo Stato di domicilio si applica retroattivamenta dal momento della celebrazione del matrimonio. I coniugi possono escludere la retroattività mediante pattuizione scritta.
+
+<sup>2</sup> Il cambiamento di domicilio non influisce sul diritto applicabile qualora le parti abbiano pattuito per scritto l'ulteriore vigenza del diritto precedente o siano legate da una convenzione matrimoniale.
+
+##### 3. Forma della convenzione <br>matrimoniale
+
+###### Art. 56 <a id="art-56"></a>
+
+La convenzione matrimoniale è formalmente valida se conforme al diritto applicabile per materia o al diritto del luogo di stipulazione.
+
+##### 4. Rapporti giuridici con i terzi
+
+###### Art. 57 <a id="art-57"></a>
+
+<sup>1</sup> Gli effetti del regime dei beni sul rapporto giuridico tra un coniuge e un terzo sono regolati dal diritto dello Stato in cui questo coniuge era domiciliato al momento della nascita del rapporto giuridico.
+
+<sup>2</sup> Se, in tale momento, il terzo era o doveva essere a conoscenza del diritto regolatore dei rapporti patrimoniali tra i coniugi, si applica quest'ultimo diritto.
+
+#### III. Decisioni straniere
+
+##### Art. 58 <a id="art-58"></a>
+
+<sup>1</sup> Le decisioni straniere concernenti i rapporti patrimoniali tra i coniugi sono riconosciute in Svizzera se:
+
+- a. sono state pronunciate o vengano riconosciute nello Stato di domicilio del coniuge convenuto;
+- b. sono state pronunciate o vengano riconosciute nello Stato di domicilio del coniuge attore, presupposto che il coniuge convenuto non fosse domiciliato in Svizzera;
+- c. sono state pronunciate o vengano riconosciute nello Stato il cui diritto è applicabile secondo la presente legge o
+- d. concernono fondi e sono state pronunciate o vengano riconosciute nello Stato di situazione dei medesimi.
+
+<sup>2</sup> Per le decisioni in materia di rapporti patrimoniali pronunciate in connessione con provvedimenti a tutela dell'unione coniugale od in seguito a morte, dichiarazione di nullità del matrimonio, divorzio o separazione, il riconoscimento è retto dalle disposizioni della presente legge concernenti gli effetti del matrimonio in generale, il divorzio o le successioni (art. 50, 65 e 96).
+
+### Sezione 4: Divorzio e separazione
+
+#### I. Competenza
+
+##### 1. Principio
+
+###### Art. 59 <a id="art-59"></a>
+
+Per le azioni di divorzio o separazione sono competenti:
+
+- a. i tribunali svizzeri del domicilio del convenuto;
+- b. i tribunali svizzeri del domicilio dell'attore se questi dimora in Svizzera da almeno un anno od è cittadino svizzero.
+
+##### 2. Foro di <br>origine
+
+###### Art. 60 <a id="art-60"></a>
+
+Se i coniugi non sono domiciliati in Svizzera ed uno di loro è cittadino svizzero, per le azioni di divorzio o separazione sono competenti i tribunali del luogo di origine sempreché sia impossibile proporre l'azione nel domicilio di uno dei coniugi o non lo si possa ragionevolmente pretendere.
+
+#### II. Diritto <br>applicabile
+
+##### Art. 61 <a id="art-61"></a>
+
+<sup>1</sup> Divorzio e separazione sono regolati dal diritto svizzero.
+
+<sup>2</sup> Se i coniugi hanno una cittadinanza straniera comune e solo uno di loro è domiciliato in Svizzera, si applica il loro diritto nazionale comune.
+
+<sup>3</sup> Ove il diritto nazionale straniero comune non ammetta il divorzio o lo ammetta soltanto a condizioni straordinariamente severe, si applica il diritto svizzero se uno dei coniugi è anche svizzero o dimora in Svizzera da almeno due anni.
+
+<sup>4</sup> Se competenti giusta l'articolo 60, i tribunali svizzeri del luogo di origine applicano il diritto svizzero.
+
+#### III. Provvedimenti <br>cautelari
+
+##### Art. 62 <a id="art-62"></a>
+
+<sup>1</sup> Il tribunale svizzero presso cui è pendente un'azione di divorzio o di separazione può prendere provvedimenti cautelari sempreché la sua incompetenza a giudicare l'azione non sia manifesta o non sia stata accertata con decisione cresciuta in giudicato.
+
+<sup>2</sup> I provvedimenti cautelari sono regolati dal diritto svizzero.
+
+<sup>3</sup> Sono fatte salve le disposizioni della presente legge concernenti l'obbligo di mantenimento dei coniugi (art. 49), gli effetti della filiazione (art. 82 e 83) e la protezione dei minori (art. 85).
+
+#### IV. Effetti <br>accessori
+
+##### Art. 63 <a id="art-63"></a>
+
+<sup>1</sup> I tribunali svizzeri competenti per le azioni di divorzio o separazione sono competenti anche a regolare gli effetti accessori.
+
+<sup>2</sup> Gli effetti accessori del divorzio o della separazione sono regolati dal diritto applicabile al divorzio o alla separazione. Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 37 a 40), l'obbligo di mantenimento dei coniugi (art. 49), il regime dei beni (art. 52 a 57), gli effetti della filiazione (art. 82 e 83) e la protezione dei minori (art. 85).
+
+#### V. Completamento o <br>modificazione di una decisione
+
+##### Art. 64 <a id="art-64"></a>
+
+<sup>1</sup> I tribunali svizzeri sono competenti per le azioni di completamento o modificazione di decisioni in materia di divorzio o separazione se hanno pronunciato essi stessi tali decisioni o se la loro competenza discende dagli articoli 59 o 60. Sono fatte salve le disposizioni della presente legge concernenti la protezione dei minori (art. 85).
+
+<sup>2</sup> Il completamento o la modificazione di una sentenza di divorzio o separazione è regolato dal diritto applicabile al divorzio o alla separazione. Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 37 a 40), l'obbligo di mantenimento dei coniugi (art. 49), il regime dei beni (art. 52 a 57), gli effetti della filiazione (art. 82 e 83) e la protezione dei minori (art. 85).
+
+#### VI. Decisioni straniere
+
+##### Art. 65 <a id="art-65"></a>
+
+<sup>1</sup> Le decisioni straniere in materia di divorzio o separazione sono riconosciute in Svizzera se sono state pronunciate o vengano riconosciute nello Stato di domicilio, di dimora abituale o di origine di uno dei coniugi.
+
+<sup>2</sup> Tuttavia, la decisione pronunciata in uno Stato di cui nessuno dei coniugi o soltanto il coniuge attore sia cittadino, è riconosciuta in Svizzera soltanto se:
+
+- a. all'atto dell'introduzione dell'azione, almeno un coniuge era domiciliato o dimorava abitualmente in detto Stato e il coniuge convenuto non era domiciliato in Svizzera;
+- b. il coniuge convenuto ha accettato incondizionatamente la competenza del tribunale straniero o
+- c. il coniuge convenuto è d'accordo con il riconoscimento della decisione in Svizzera.
+
+## Capitolo 4: Filiazione
+
+### Sezione 1: Filiazione per discendenza
+
+#### I. Competenza
+
+##### 1. Principio
+
+###### Art. 66 <a id="art-66"></a>
+
+Per le azioni di accertamento o contestazione della filiazione sono competenti i tribunali svizzeri della dimora abituale del figlio o del domicilio di un genitore.
+
+##### 2. Foro di <br>origine
+
+###### Art. 67 <a id="art-67"></a>
+
+Ove i genitori non siano domiciliati in Svizzera ed il figlio non vi dimori abitualmente, per le azioni di accertamento o contestazione della filiazione sono competenti i tribunali del luogo di origine svizzero di un genitore se è impossibile proporre l'azione nel domicilio di un genitore o nella dimora abituale del figlio ovvero non lo si possa ragionevolmente pretendere.
+
+#### II. Diritto <br>applicabile
+
+##### 1. Principio
+
+###### Art. 68 <a id="art-68"></a>
+
+<sup>1</sup> Il sorgere, l'accertamento e la contestazione della filiazione sono regolati dal diritto della dimora abituale del figlio.
+
+<sup>2</sup> Tuttavia, se nessuno dei genitori è domiciliato nello Stato di dimora abituale del figlio, ma tutti e tre hanno la stessa cittadinanza, si applica il loro diritto nazionale comune.
+
+##### 2. Momento <br>determinante
+
+###### Art. 69 <a id="art-69"></a>
+
+<sup>1</sup> Il momento della nascita del figlio determina il diritto applicabile al sorgere, all'accertamento e alla contestazione della filiazione.
+
+<sup>2</sup> Per l'accertamento o la contestazione giudiziale della filiazione, il momento determinante è tuttavia quello in cui l'azione è proposta, sempreché un interesse preponderante del figlio lo richieda.
+
+#### III. Decisioni <br>straniere
+
+##### Art. 70 <a id="art-70"></a>
+
+Le decisioni straniere concernenti l'accertamento o la contestazione della filiazione sono riconosciute in Svizzera se pronunciate nello Stato di dimora abituale o di origine del figlio o nello Stato di domicilio o di origine di un genitore.
+
+### Sezione 2: Riconoscimento di figlio
+
+#### I. Competenza
+
+##### Art. 71 <a id="art-71"></a>
+
+<sup>1</sup> Sono competenti a ricevere il riconoscimento le autorità svizzere del luogo di nascita o di dimora abituale del figlio, nonché quelle del domicilio o del luogo di origine di un genitore.
+
+<sup>2</sup> Se avviene nell'ambito di un procedimento giudiziario in cui la filiazione ha rilevanza giuridica, il riconoscimento può essere ricevuto anche dal giudice adito.
+
+<sup>3</sup> I tribunali competenti in materia di accertamento o contestazione della filiazione (art. 66 e 67) lo sono anche per la contestazione del riconoscimento.
+
+#### II. Diritto <br>applicabile
+
+##### Art. 72 <a id="art-72"></a>
+
+<sup>1</sup> Il riconoscimento in Svizzera può avvenire giusta il diritto della dimora abituale o il diritto nazionale del figlio o giusta il diritto del domicilio o il diritto nazionale di un genitore. Determinante è il momento del riconoscimento.
+
+<sup>2</sup> La forma del riconoscimento in Svizzera è regolata dal diritto svizzero.
+
+<sup>3</sup> La contestazione del riconoscimento è regolata dal diritto svizzero.
+
+#### III. Riconoscimento all'estero <br>e contestazione
+
+##### Art. 73 <a id="art-73"></a>
+
+<sup>1</sup> Il riconoscimento all'estero è riconosciuto in Svizzera se valido giusta il diritto della dimora abituale o il diritto nazionale del figlio o giusta il diritto del domicilio o il diritto nazionale di un genitore.
+
+<sup>2</sup> Le decisioni straniere in materia di contestazione del riconoscimento sono riconosciute in Svizzera se pronunciate in uno Stato di cui al capoverso 1.
+
+#### IV. Legittimazione
+
+##### Art. 74 <a id="art-74"></a>
+
+L'articolo 73 si applica per analogia al riconoscimento di una legittimazione avvenuta all'estero.
+
+### Sezione 3: Adozione
+
+#### I. Competenza
+
+##### 1. Principio
+
+###### Art. 75 <a id="art-75"></a>
+
+<sup>1</sup> Sono competenti a pronunciare l'adozione i tribunali o le autorità svizzeri del domicilio dell'adottante o dei coniugi adottanti.
+
+<sup>2</sup> I tribunali competenti in materia di accertamento o contestazione della filiazione (art. 66 e 67) lo sono anche per la contestazione dell'adozione.
+
+##### 2. Foro di <br>origine
+
+###### Art. 76 <a id="art-76"></a>
+
+Ove l'adottante o i coniugi adottanti non siano domiciliati in Svizzera e uno di loro sia cittadino svizzero, per l'adozione sono competenti i tribunali o le autorità del luogo di origine se è impossibile attuare l'adozione nel loro domicilio o non lo si possa ragionevolmente pretendere.
+
+#### II. Diritto <br>applicabile
+
+##### Art. 77 <a id="art-77"></a>
+
+<sup>1</sup> I presupposti dell'adozione in Svizzera sono regolati dal diritto svizzero.
+
+<sup>2</sup> Ove risulti che un'adozione non sarebbe riconosciuta nello Stato di domicilio o di origine dell'adottante o dei coniugi adottanti, con conseguente grave pregiudizio per il figlio, l'autorità tiene conto anche dei presupposti giusta il diritto di detto Stato. Se anche in tal caso il riconoscimento non sembri assicurato, l'adozione non può essere pronunciata.
+
+<sup>3</sup> La contestazione di un'adozione pronunciata in Svizzera è regolata dal diritto svizzero. L'adozione pronunciata all'estero può essere contestata in Svizzera soltanto se ne sussista un motivo anche secondo il diritto svizzero.
+
+#### III. Adozioni <br>e atti analoghi stranieri
+
+##### Art. 78 <a id="art-78"></a>
+
+<sup>1</sup> Le adozioni straniere sono riconosciute in Svizzera se pronunciate nello Stato di domicilio o di origine dell'adottante o dei coniugi adottanti.
+
+<sup>2</sup> Le adozioni straniere o atti analoghi esteri che hanno effetti essenzialmente divergenti dal rapporto di filiazione nel senso del diritto svizzero sono riconosciuti in Svizzera soltanto con gli effetti conferiti loro nello Stato in cui sono avvenuti.
+
+### Sezione 4: Effetti della filiazione
+
+#### I. Competenza
+
+##### 1. Principio
+
+###### Art. 79 <a id="art-79"></a>
+
+<sup>1</sup> Per le azioni concernenti i rapporti tra genitori e figlio, segnatamente per l'azione di mantenimento del figlio, sono competenti i tribunali svizzeri della dimora abituale del figlio ovvero quelli del domicilio o, in mancanza di domicilio, della dimora abituale del genitore convenuto.
+
+<sup>2</sup> Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 33 e 37 a 40), la protezione dei minori (art. 85) e il diritto successorio (art. 86 a 89).
+
+##### 2. Foro di <br>origine
+
+###### Art. 80 <a id="art-80"></a>
+
+Se né il figlio né il genitore convenuto hanno il domicilio o la dimora abituale in Svizzera ed uno di loro è cittadino svizzero, sono competenti i tribunali del luogo di origine.
+
+##### 3. Pretese di terzi
+
+###### Art. 81 <a id="art-81"></a>
+
+I tribunali svizzeri competenti giusta gli articoli 79 e 80 decidono parimente sulle pretese:
+
+- a. di autorità che hanno fatto anticipazioni per il mantenimento del figlio;
+- b. della madre per il mantenimento e per il rimborso delle spese insorte con il parto.
+
+#### II. Diritto <br>applicabile
+
+##### 1. Principio
+
+###### Art. 82 <a id="art-82"></a>
+
+<sup>1</sup> I rapporti tra genitori e figlio sono regolati dal diritto della dimora abituale del figlio.
+
+<sup>2</sup> Tuttavia, se nessuno dei genitori è domiciliato nello Stato di dimora abituale del figlio, ma ambedue ed il figlio hanno la stessa cittadinanza, si applica il loro diritto nazionale comune.
+
+<sup>3</sup> Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 33 e 37 a 40), la protezione dei minori (art. 85) e il diritto successorio (art. 90 a 95).
+
+##### 2. Obbligo di <br>mantenimento
+
+###### Art. 83 <a id="art-83"></a>
+
+<sup>1</sup> L'obbligo di mantenimento tra genitori e figlio è regolato dalla convenzione dell'Aia del 2 ottobre 1973[^art_83-1] sulla legge applicabile alle obbligazioni alimentari.
+
+<sup>2</sup> In quanto non disciplini le pretese della madre per il mantenimento e per il rimborso delle spese insorte con il parto, la convenzione si applica per analogia.
+
+[^art_83-1]: RS 0.211.213.01
+
+#### III. Decisioni <br>straniere
+
+##### Art. 84 <a id="art-84"></a>
+
+<sup>1</sup> Le decisioni straniere concernenti i rapporti tra genitori e figlio sono riconosciute in Svizzera se pronunciate nello Stato di dimora abituale del figlio o in quello di domicilio o di dimora abituale del genitore convenuto.
+
+<sup>2</sup> Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 39), la protezione dei minori (art. 85) e il diritto successorio (art. 96).
+
+## Capitolo 5: Tutela e altri provvedimenti protettivi
+
+### Art. 85 <a id="art-85"></a>
+
+<sup>1</sup> In materia di protezione dei minori, la competenza dei tribunali o delle autorità svizzeri, il diritto applicabile e il riconoscimento di decisioni o provvedimenti stranieri sono regolati dalla convenzione dell'Aia del 5 ottobre 1961[^art_85-1] concernente la competenza delle autorità e la legge applicabile in materia di protezione dei minorenni.
+
+<sup>2</sup> La convenzione si applica per analogia ai maggiorenni e alle persone considerate minori soltanto dal diritto svizzero, nonché alle persone che non hanno la dimora abituale in uno Stato contraente.
+
+<sup>3</sup> I tribunali o le autorità svizzeri sono inoltre competenti se lo esige la protezione di una persona o dei suoi beni.
+
+[^art_85-1]: RS 0.211.231.01
+
+## Capitolo 6: Diritto successorio
+
+### I. Competenza
+
+#### 1. Principio
+
+##### Art. 86 <a id="art-86"></a>
+
+<sup>1</sup> Per il procedimento successorio e le controversie ereditarie sono competenti i tribunali o le autorità svizzeri dell'ultimo domicilio dell'ereditando.
+
+<sup>2</sup> È riservata la competenza dello Stato che la rivendica a titolo esclusivo per i fondi situati sul suo territorio.
+
+#### 2. Foro di <br>origine
+
+##### Art. 87 <a id="art-87"></a>
+
+<sup>1</sup> Se l'ereditando era un cittadino svizzero con ultimo domicilio all'estero, sono competenti i tribunali o le autorità svizzeri del luogo di origine, sempreché l'autorità estera non si occupi della successione.
+
+<sup>2</sup> I tribunali o le autorità svizzeri del luogo di origine sono sempre competenti se un cittadino svizzero con ultimo domicilio all'estero ha, per testamento o contratto successorio, sottoposto alla competenza o al diritto svizzeri i suoi beni situati in Svizzera o l'intera successione. È fatto salvo l'articolo 86 capoverso 2.
+
+#### 3. Foro del luogo di situazione
+
+##### Art. 88 <a id="art-88"></a>
+
+<sup>1</sup> Se l'ereditando era uno straniero con ultimo domicilio all'estero, per i beni situati in Svizzera sono competenti i tribunali o le autorità svizzeri del luogo di situazione, sempreché le autorità estere non se ne occupino.
+
+<sup>2</sup> Se i beni sono situati in più luoghi, sono competenti i tribunali o le autorità svizzeri aditi per primi.
+
+#### 4. Provvedimenti conservativi
+
+##### Art. 89 <a id="art-89"></a>
+
+Se l'ereditando con ultimo domicilio all'estero lascia beni in Svizzera, le autorità svizzere del luogo di situazione ordinano i necessari provvedimenti d'urgenza a loro tutela.
+
+### II. Diritto <br>applicabile
+
+#### 1. Ultimo <br>domicilio in Svizzera
+
+##### Art. 90 <a id="art-90"></a>
+
+<sup>1</sup> La successione di una persona con ultimo domicilio in Svizzera è regolata dal diritto svizzero.
+
+<sup>2</sup> Tuttavia, lo straniero può, per testamento o contratto successorio, sottoporre la successione ad uno dei suoi diritti nazionali. Tale sua disposizione è inefficace se, al momento della morte, non era più cittadino di quello Stato o se è divenuto cittadino svizzero.
+
+#### 2. Ultimo <br>domicilio all'estero
+
+##### Art. 91 <a id="art-91"></a>
+
+<sup>1</sup> La successione di una persona con ultimo domicilio all'estero è regolata dal diritto richiamato dalle norme di diritto internazionale privato dello Stato di domicilio.
+
+<sup>2</sup> In quanto i tribunali o le autorità svizzeri del luogo di origine siano competenti giusta l'articolo 87, la successione di uno svizzero con ultimo domicilio all'estero è regolata dal diritto svizzero, eccetto che, per testamento o contratto successorio, l'ereditando abbia riservato espressamente il diritto del suo ultimo domicilio.
+
+#### 3. Estensione <br>dello stato <br>successorio e liquidazione della successione
+
+##### Art. 92 <a id="art-92"></a>
+
+<sup>1</sup> Il diritto applicabile alla successione determina che cosa appartiene alla successione, chi e in qual misura vi ha diritto, chi ne sopporta i debiti, quali rimedi giuridici e provvedimenti sono ammissibili e a quali condizioni possono essere presi.
+
+<sup>2</sup> L'attuazione dei singoli provvedimenti è regolata dal diritto del luogo di sede dell'autorità competente. Questo diritto si applica in particolare ai provvedimenti conservativi e alla liquidazione della successione, inclusa l'esecuzione testamentaria.
+
+#### 4. Forma
+
+##### Art. 93 <a id="art-93"></a>
+
+<sup>1</sup> La forma del testamento è regolata dalla convenzione dell'Aia del <br>5 ottobre 1961[^art_93-1] sui conflitti di leggi relativi alla forma delle disposizioni testamentarie.
+
+<sup>2</sup> La convenzione si applica per analogia anche alla forma di altre disposizioni a causa di morte.
+
+[^art_93-1]: RS 0.211.312.1
+
+#### 5. Capacità di disporre
+
+##### Art. 94 <a id="art-94"></a>
+
+Una persona può disporre a causa di morte se, al momento della disposizione, ne ha la capacità giusta il diritto del domicilio o della dimora abituale o giusta un suo diritto nazionale.
+
+#### 6. Contratti successori e disposizioni reciproche <br>a causa di morte
+
+##### Art. 95 <a id="art-95"></a>
+
+<sup>1</sup> Il contratto successorio è regolato dal diritto del domicilio del disponente al momento della stipulazione.
+
+<sup>2</sup> Se il disponente sottopone contrattualmente l'intera successione al suo diritto nazionale, quest'ultimo surroga quello domiciliare.
+
+<sup>3</sup> Le disposizioni reciproche a causa di morte devono corrispondere al diritto del domicilio di ciascun disponente ovvero al diritto nazionale comune da loro scelto.
+
+<sup>4</sup> Sono fatte salve le disposizioni della presente legge sulla forma e sulla capacità di disporre (art. 93 e 94).
+
+### III. Decisioni, provvedimenti, documenti e <br>diritti stranieri
+
+#### Art. 96 <a id="art-96"></a>
+
+<sup>1</sup> Le decisioni, i provvedimenti e i documenti stranieri concernenti la successione, come anche i diritti derivanti da una successione aperta all'estero sono riconosciuti in Svizzera se:
+
+- a. sono stati pronunciati, stilati o accertati oppure vengano riconosciuti nello Stato d'ultimo domicilio dell'ereditando o nello Stato di cui egli ha scelto il diritto o
+- b. concernono fondi e sono stati pronunciati, stilati o accertati oppure vengano riconosciuti nello Stato di situazione dei medesimi.
+
+<sup>2</sup> Se uno Stato rivendica la competenza esclusiva per i fondi dell'ereditando situati sul suo territorio, sono riconosciute soltanto le decisioni, i provvedimenti e i documenti di questo Stato.
+
+<sup>3</sup> I provvedimenti conservativi dello Stato di situazione dei beni dell'ereditando sono riconosciuti in Svizzera.
+
+## Capitolo 7: Diritti reali
+
+### I. Competenza
+
+#### 1. Fondi
+
+##### Art. 97 <a id="art-97"></a>
+
+Per le azioni concernenti diritti reali su fondi in Svizzera sono esclusivamente competenti i tribunali del luogo di situazione.
+
+#### 2. Cose mobili
+
+##### Art. 98 <a id="art-98"></a>
+
+<sup>1</sup> Per le azioni concernenti diritti reali su cose mobili sono competenti i tribunali svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale del convenuto.
+
+<sup>2</sup> Se il convenuto non ha né domicilio né dimora abituale in Svizzera, sono competenti i tribunali svizzeri del luogo di situazione della cosa.
+
+### II. Diritto <br>applicabile
+
+#### 1. Fondi
+
+##### Art. 99 <a id="art-99"></a>
+
+<sup>1</sup> I diritti reali su fondi sono regolati dal diritto del luogo di situazione.
+
+<sup>2</sup> Per le pretese derivanti da immissioni da un fondo si applicano le disposizioni della presente legge sugli atti illeciti (art. 138).
+
+#### 2. Cose mobili
+
+##### a. Principio
+
+###### Art. 100 <a id="art-100"></a>
+
+<sup>1</sup> L'acquisto e la perdita di diritti reali su cose mobili sono regolati dal diritto dello Stato di situazione al momento dell'antefatto da cui derivano.
+
+<sup>2</sup> Contenuto e esercizio dei diritti reali su cose mobili sono regolati dal diritto del luogo di situazione.
+
+##### b. Cose in <br>transito
+
+###### Art. 101 <a id="art-101"></a>
+
+L'acquisto e la perdita negoziali di diritti reali su cose in transito sono regolati dal diritto dello Stato di destinazione.
+
+##### c. Cose che <br>giungono in Svizzera
+
+###### Art. 102 <a id="art-102"></a>
+
+<sup>1</sup> Se una cosa mobile giunge in Svizzera senza che l'acquisto o la perdita di un diritto reale su di essa sia già avvenuto all'estero, gli antefatti all'estero sono considerati avvenuti in Svizzera.
+
+<sup>2</sup> La riserva di proprietà costituita validamente all'estero su una cosa mobile che giunge in Svizzera è quivi valida per soli tre mesi se non conforme alle esigenze del diritto svizzero.
+
+<sup>3</sup> L'esistenza di una siffatta riserva non è opponibile al terzo di buona fede.
+
+##### d. Riserva della proprietà su cose esportate
+
+###### Art. 103 <a id="art-103"></a>
+
+La riserva della proprietà su una cosa mobile destinata all'esportazione è regolata dal diritto dello Stato di destinazione.
+
+##### e. Scelta del <br>diritto <br>applicabile
+
+###### Art. 104 <a id="art-104"></a>
+
+<sup>1</sup> Le parti possono sottoporre l'acquisto e la perdita di diritti reali su cose mobili al diritto dello Stato di partenza o dello Stato di destinazione ovvero al diritto regolatore del negozio giuridico di base.
+
+<sup>2</sup> La scelta del diritto applicabile non è opponibile ai terzi.
+
+#### 3. Norme <br>speciali
+
+##### a. Costituzione in pegno di <br>crediti, di titoli di credito e di altri diritti
+
+###### Art. 105 <a id="art-105"></a>
+
+<sup>1</sup> La costituzione in pegno di crediti, di titoli di credito (cartevalori) e di altri diritti è regolata dal diritto scelto dalle parti. La scelta del diritto applicabile non è opponibile ai terzi.
+
+<sup>2</sup> Se le parti non hanno scelto il diritto applicabile, la costituzione in pegno di crediti e titoli di credito è regolata dal diritto della dimora abituale del creditore pignoratizio; la costituzione in pegno di altri diritti è regolata dal diritto applicabile a questi ultimi.
+
+<sup>3</sup> Il diritto opponibile al debitore è unicamente quello regolatore del diritto costituito in pegno.
+
+##### b. Titoli rappresentanti merci
+
+###### Art. 106 <a id="art-106"></a>
+
+<sup>1</sup> Il diritto designato in un titolo determina se il titolo rappresenta la merce. In mancanza di designazione, si applica il diritto dello Stato in cui l'emittente ha la stabile organizzazione.
+
+<sup>2</sup> I diritti reali sul titolo rappresentante merci e sulla merce medesima sono regolati dal diritto applicabile al titolo in quanto cosa mobile.
+
+<sup>3</sup> Se più parti fanno valere diritti reali sulla merce, le une direttamente e le altre sulla scorta di un titolo rappresentante merci, la priorità è decisa giusta il diritto applicabile alla merce medesima.
+
+##### c. Mezzi di <br>trasporto
+
+###### Art. 107 <a id="art-107"></a>
+
+Sono fatte salve le disposizioni di altre leggi federali in materia di diritti reali su navi, aeromobili e altri mezzi di trasporto.
+
+### III. Decisioni <br>straniere
+
+#### Art. 108 <a id="art-108"></a>
+
+<sup>1</sup> Le decisioni straniere concernenti diritti reali su fondi sono riconosciute in Svizzera se sono state pronunciate o vengano riconosciute nello Stato di situazione dei fondi.
+
+<sup>2</sup> Le decisioni straniere concernenti diritti reali su cose mobili sono riconosciute in Svizzera se pronunciate:
+
+- a. nello Stato di domicilio del convenuto;
+- b. nello Stato di situazione della cosa, sempreché il convenuto vi dimori abitualmente, o
+- c. nello Stato del foro prorogato.
+
+## Capitolo 8: Diritti immateriali
+
+### I. Competenza
+
+#### Art. 109 <a id="art-109"></a>
+
+<sup>1</sup> Per le azioni concernenti i diritti immateriali sono competenti i tribunali svizzeri del domicilio del convenuto o, in mancanza di domicilio, del luogo in cui è chiesta la protezione. Sono eccettuate le azioni concernenti la validità o l'iscrizione di diritti immateriali all'estero.
+
+<sup>2</sup> Se più persone possono essere convenute in Svizzera e se le pretese si fondano essenzialmente sugli stessi fatti e sugli stessi titoli giuridici, tutte possono essere convenute congiuntamente innanzi a qualsiasi giudice competente; il primo giudice adito è esclusivamente competente.
+
+<sup>3</sup> Se il convenuto non è domiciliato in Svizzera, per le azioni concernenti la validità o l'iscrizione di diritti immateriali in Svizzera sono competenti i tribunali svizzeri della sede commerciale del rappresentante iscritto nel registro o, in subordine, quelli della sede dell'autorità svizzera del registro.
+
+### II. Diritto <br>applicabile
+
+#### Art. 110 <a id="art-110"></a>
+
+<sup>1</sup> I diritti immateriali sono regolati dal diritto dello Stato per il quale si chiede la protezione del bene immateriale.
+
+<sup>2</sup> Per le pretese derivanti dalla violazione di diritti immateriali, le parti, verificatosi l'evento dannoso, possono sempre pattuire l'applicazione del diritto del foro.
+
+<sup>3</sup> Ai contratti concernenti i diritti immateriali si applicano le disposizioni della presente legge relative ai contratti (art. 122).
+
+### III. Decisioni <br>straniere
+
+#### Art. 111 <a id="art-111"></a>
+
+<sup>1</sup> Le decisioni straniere in materia di diritti immateriali sono riconosciute in Svizzera se pronunciate:
+
+- a. nello Stato di domicilio del convenuto o
+- b. nello Stato per il quale è chiesta la protezione del bene immateriale, sempreché il convenuto non sia domiciliato in Svizzera.
+
+<sup>2</sup> Le decisioni straniere concernenti la validità o l'iscrizione di diritti immateriali sono riconosciute soltanto se sono state pronunciate o vengano riconosciute nello Stato per il quale è chiesta la protezione.
+
+## Capitolo 9: Diritto delle obbligazioni
+
+### Sezione 1: Contratti
+
+#### I. Competenza
+
+##### 1. Principio
+
+###### Art. 112 <a id="art-112"></a>
+
+<sup>1</sup> Per le azioni derivanti da contratto sono competenti i tribunali svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale del convenuto.
+
+<sup>2</sup> Per le azioni fondate sull'attività di una stabile organizzazione in Svizzera sono inoltre competenti i tribunali del luogo dell'organizzazione medesima.
+
+##### 2. Luogo di <br>adempimento
+
+###### Art. 113 <a id="art-113"></a>
+
+Se il convenuto non ha né domicilio o dimora abituale, né una stabile organizzazione in Svizzera, ma la prestazione dev'essere quivi eseguita, l'azione può essere proposta al tribunale svizzero del luogo di adempimento.
+
+##### 3. Contratti con consumatori
+
+###### Art. 114 <a id="art-114"></a>
+
+<sup>1</sup> Le azioni del consumatore derivanti da contratti per i quali sono adempiute le condizioni di cui all'articolo 120 capoverso 1 devono essere proposte, a scelta del consumatore, ai tribunali svizzeri:
+
+- a. del domicilio o della dimora abituale del consumatore o
+- b. del domicilio o, in mancanza di domicilio, della dimora abituale del fornitore.
+
+<sup>2</sup> Il consumatore non può rinunciare a priori al foro del suo domicilio o della sua dimora abituale.
+
+##### 4. Contratti di lavoro
+
+###### Art. 115 <a id="art-115"></a>
+
+<sup>1</sup> Per le azioni derivanti dal contratto di lavoro sono competenti i tribunali svizzeri del domicilio del convenuto o del luogo in cui il lavoratore compie abitualmente il suo lavoro.
+
+<sup>2</sup> Per le azioni del lavoratore sono inoltre competenti i tribunali svizzeri del suo domicilio o della sua dimora abituale.
+
+#### II. Diritto <br>applicabile
+
+##### 1. In genere
+
+###### a. Scelta del <br>diritto applicabile
+
+###### Art. 116 <a id="art-116"></a>
+
+<sup>1</sup> Il contratto è regolato dal diritto scelto dalle parti.
+
+<sup>2</sup> La scelta del diritto applicabile dev'essere esplicita o risultare univocamente dal contratto o dalle circostanze. Per altro, è regolata dal diritto scelto.
+
+<sup>3</sup> La scelta può avvenire o essere modificata in ogni tempo. Se fatta o modificata dopo la stipulazione del contratto, è retroattivamente efficace dal momento della stipulazione. Sono riservati i diritti dei terzi.
+
+###### b. Omessa scelta del diritto <br>applicabile
+
+###### Art. 117 <a id="art-117"></a>
+
+<sup>1</sup> Se le parti non hanno scelto il diritto applicabile, il contratto è regolato dal diritto dello Stato con il quale è più strettamente connesso.
+
+<sup>2</sup> Si presume che la connessione più stretta sia quella con lo Stato in cui la parte che deve eseguire la prestazione caratteristica ha la dimora abituale o, se ha concluso il contratto in base a un'attività professionale o commerciale, in cui ha la stabile organizzazione.
+
+<sup>3</sup> È segnatamente prestazione caratteristica:
+
+- a. nei contratti di alienazione, la prestazione dell'alienante;
+- b. nei contratti di cessione d'uso, la prestazione della parte che cede l'uso di una cosa o di un diritto;
+- c. nel mandato, nell'appalto o in analoghi contratti di prestazione di servizi, la prestazione del servizio;
+- d. nei contratti di deposito, la prestazione del depositario;
+- e. nei contratti di garanzia o fideiussione, la prestazione del garante o fideiussore.
+
+##### 2. In particolare
+
+###### a. Compravendita di cose mobili corporee
+
+###### Art. 118 <a id="art-118"></a>
+
+<sup>1</sup> La compravendita di cose mobili corporee è regolata dalla convenzione dell'Aia del 15 giugno 1955[^art_118-1] concernente la legge applicabile ai contratti di compravendita a carattere internazionale di cose mobili corporee.
+
+<sup>2</sup> È fatto salvo l'articolo 120.
+
+[^art_118-1]: RS 0.221.211.4
+
+###### b. Fondi
+
+###### Art. 119 <a id="art-119"></a>
+
+<sup>1</sup> I contratti concernenti i fondi o il loro uso sono regolati dal diritto dello Stato di situazione.
+
+<sup>2</sup> Le parti possono scegliere il diritto applicabile.
+
+<sup>3</sup> La forma è regolata dal diritto dello Stato di situazione del fondo, eccetto ch'esso consenta l'applicazione di un altro diritto. Se il fondo è situato in Svizzera, la forma è regolata dal diritto svizzero.
+
+###### c. Contratti con consumatori
+
+###### Art. 120 <a id="art-120"></a>
+
+<sup>1</sup> I contratti concernenti una prestazione di consumo corrente destinata all'uso personale o familiare del consumatore e non connessa con l'attività professionale o commerciale di costui sono regolati dal diritto dello Stato di dimora abituale del consumatore se:
+
+- a. il fornitore ha ricevuto l'ordinazione in questo Stato;
+- b. la stipulazione del contratto è stata preceduta in questo Stato da un'offerta o da una pubblicità e il consumatore vi ha compiuto gli atti giuridici necessari per la stipulazione medesima o
+- c. il fornitore ha indotto il consumatore a recarsi all'estero per fare l'ordinazione.
+
+<sup>2</sup> Le parti non possono scegliere il diritto applicabile.
+
+###### d. Contratti <br>di lavoro
+
+###### Art. 121 <a id="art-121"></a>
+
+<sup>1</sup> Il contratto di lavoro è regolato dal diritto dello Stato in cui il lavoratore compie abitualmente il suo lavoro.
+
+<sup>2</sup> Se il lavoratore compie abitualmente il suo lavoro in più Stati, il contratto è regolato dal diritto dello Stato della stabile organizzazione o, in subordine, di domicilio o di dimora abituale del datore di lavoro.
+
+<sup>3</sup> Le parti possono sottoporre il contratto di lavoro al diritto dello Stato di dimora abituale del lavoratore ovvero della stabile organizzazione, di domicilio o di dimora abituale del datore di lavoro.
+
+###### e. Contratti concernenti diritti <br>immateriali
+
+###### Art. 122 <a id="art-122"></a>
+
+<sup>1</sup> I contratti concernenti i diritti immateriali sono regolati dal diritto dello Stato di dimora abituale di colui che trasferisce il diritto immateriale o ne conferisce l'uso.
+
+<sup>2</sup> Le parti possono scegliere il diritto applicabile.
+
+<sup>3</sup> I contratti tra datore di lavoro e lavoratore concernenti diritti su beni immateriali creati dal lavoratore nell'ambito stipulato nel contratto di lavoro sono regolati dal diritto applicabile al contratto di lavoro.
+
+##### 3. Disposizioni <br>comuni
+
+###### a. Silenzio su una proposta
+
+###### Art. 123 <a id="art-123"></a>
+
+La parte che non risponde a una proposta di concludere un contratto può, per gli effetti del suo silenzio, appellarsi al diritto dello Stato dove dimora abitualmente.
+
+###### b. Forma
+
+###### Art. 124 <a id="art-124"></a>
+
+<sup>1</sup> Il contratto è formalmente valido se conforme al diritto che gli è applicabile o al diritto del luogo di stipulazione.
+
+<sup>2</sup> Se, al momento della stipulazione, le parti si trovano in diversi Stati, è sufficiente la conformità al diritto di uno di essi.
+
+<sup>3</sup> Se il diritto applicabile al contratto prescrive l'osservanza di una forma a tutela di una parte, la validità formale è regolata esclusivamente da questo diritto, a meno ch'esso non ammetta l'applicazione di un altro diritto.
+
+###### c. Modalità di adempimento <br>e di verifica
+
+###### Art. 125 <a id="art-125"></a>
+
+Le modalità di adempimento e di verifica sono regolate dal diritto dello Stato in cui si svolgono effettivamente.
+
+###### d. Rappresentanza
+
+###### Art. 126 <a id="art-126"></a>
+
+<sup>1</sup> In caso di rappresentanza negoziale, il rapporto tra rappresentato e rappresentante è regolato dal diritto applicabile al loro contratto.
+
+<sup>2</sup> Le condizioni alle quali un atto del rappresentante vincola il rappresentato nei confronti del terzo sono regolate dal diritto dello Stato in cui il rappresentante ha la stabile organizzazione o, se tale organizzazione manca o non è riconoscibile per il terzo, dello Stato in cui egli agisce principalmente nel caso concreto.
+
+<sup>3</sup> Se il rappresentante è vincolato al rappresentato da un rapporto di lavoro e non possiede un proprio domicilio di affari, il luogo della sua stabile organizzazione è quello di sede del rappresentato.
+
+<sup>4</sup> Il diritto applicabile secondo il capoverso 2 regola anche il rapporto tra il rappresentante non autorizzato ed il terzo.
+
+### Sezione 2: Indebito arricchimento
+
+#### I. Competenza
+
+##### Art. 127 <a id="art-127"></a>
+
+Per le azioni derivanti da indebito arricchimento sono competenti i tribunali svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale o del luogo della stabile organizzazione del convenuto.
+
+#### II. Diritto <br>applicabile
+
+##### Art. 128 <a id="art-128"></a>
+
+<sup>1</sup> Le pretese derivanti da indebito arricchimento sottostanno al diritto regolatore del rapporto giuridico, esistente o presunto, in base al quale è avvenuto l'arricchimento.
+
+<sup>2</sup> In mancanza di tale rapporto, le pretese derivanti da indebito arricchimento sono regolate dal diritto dello Stato in cui si è prodotto l'arricchimento; le parti possono pattuire l'applicazione del diritto del foro.
+
+### Sezione 3: Atti illeciti
+
+#### I. Competenza
+
+##### 1. Principio
+
+###### Art. 129 <a id="art-129"></a>
+
+<sup>1</sup> Per le azioni derivanti da atto illecito sono competenti i tribunali svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale o del luogo della stabile organizzazione del convenuto.
+
+<sup>2</sup> Se il convenuto non ha in Svizzera né domicilio o dimora abituale, né una stabile organizzazione, l'azione può essere proposta al tribunale svizzero del luogo dove l'atto è stato commesso o ha prodotto i suoi effetti.
+
+<sup>3</sup> Se più persone possono essere convenute in Svizzera e se le pretese si fondano essenzialmente sugli stessi fatti e sugli stessi titoli giuridici, tutte possono essere convenute congiuntamente innanzi a qualsiasi giudice competente; il primo giudice adito è esclusivamente competente.
+
+##### 2. In particolare
+
+###### Art. 130 <a id="art-130"></a>
+
+<sup>1</sup> Per i danni causati da un impianto nucleare o dal trasporto di materiale nucleare sono competenti i tribunali svizzeri del luogo in cui si è prodotto l'evento dannoso.
+
+<sup>2</sup> Se questo luogo non può essere determinato, sono competenti:
+
+- a. in caso di responsabilità dell'esercente dell'impianto nucleare, <br>i tribunali svizzeri del luogo di situazione dell'impianto;
+- b. in caso di responsabilità del titolare del permesso di trasporto, <br>i tribunali svizzeri del domicilio, anche elettivo, di costui.
+
+<sup>3</sup> Per le azioni intese a dare esecuzione al diritto d'accesso contro il titolare di una collezione di dati sono competenti i tribunali menzionati nell'articolo 129 oppure i tribunali svizzeri del luogo nel quale la collezione di dati è gestita o utilizzata.[^art_130-1]
+
+[^art_130-1]: Introdotto dal n. 3 dell'all. della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RS 235.1).
+
+##### 3. Diritto di credito diretto
+
+###### Art. 131 <a id="art-131"></a>
+
+Per le azioni fondate su un diritto di credito diretto nei confronti dell'assicuratore della responsabilità civile, sono competenti i tribunali svizzeri del luogo della stabile organizzazione dell'assicuratore o di quello dove l'atto è stato commesso o ha prodotto i suoi effetti.
+
+#### II. Diritto <br>applicabile
+
+##### 1. In genere
+
+###### a. Per scelta <br>delle parti
+
+###### Art. 132 <a id="art-132"></a>
+
+Verificatosi l'evento dannoso, le parti possono sempre pattuire l'applicazione del diritto del foro.
+
+###### b. Senza scelta delle parti
+
+###### Art. 133 <a id="art-133"></a>
+
+<sup>1</sup> Se danneggiatore e danneggiato hanno la dimora abituale nel medesimo Stato, le pretese derivanti da atto illecito sono regolate dal diritto di questo Stato.
+
+<sup>2</sup> Se danneggiatore e danneggiato non hanno la dimora abituale nel medesimo Stato, si applica il diritto dello Stato in cui l'atto è stato commesso. Se l'effetto non si produce nello Stato in cui l'atto è stato commesso, si applica il diritto dello Stato in cui l'effetto si produce, sempreché il danneggiatore dovesse presumere che l'effetto si sarebbe prodotto in questo Stato.
+
+<sup>3</sup> Nonostante i capoversi 1 e 2, ove l'atto illecito sia lesivo di un rapporto giuridico esistente tra danneggiatore e danneggiato, le pretese che ne derivano sottostanno al diritto regolatore di tale rapporto.
+
+##### 2. In particolare
+
+###### a. Incidenti della circolazione <br>stradale
+
+###### Art. 134 <a id="art-134"></a>
+
+Le pretese derivanti da incidenti della circolazione stradale sono regolate dalla convenzione dell'Aia del 4 maggio 1971[^art_134-1] sulla legge applicabile in materia di incidenti della circolazione stradale.
+
+[^art_134-1]: RS 0.741.31
+
+###### b. Vizi di un <br>prodotto
+
+###### Art. 135 <a id="art-135"></a>
+
+<sup>1</sup> Le pretese derivanti da vizi o da una descrizione viziata di un prodotto sono regolate, a scelta del danneggiato:
+
+- a. dal diritto dello Stato della stabile organizzazione o, in mancanza di stabile organizzazione, della dimora abituale del danneggiatore o
+- b. dal diritto dello Stato in cui il prodotto è stato acquistato, sempreché il danneggiatore non provi che il prodotto vi è stato messo in commercio senza il suo consenso.
+
+<sup>2</sup> Le pretese derivanti da vizi o da una descrizione viziata di un prodotto, se regolate da un diritto straniero, possono essere soddisfatte in Svizzera soltanto nella misura prevista in simili casi dal diritto svizzero.
+
+###### c. Concorrenza sleale
+
+###### Art. 136 <a id="art-136"></a>
+
+<sup>1</sup> Le pretese derivanti da concorrenza sleale sono regolate dal diritto dello Stato sul cui mercato si esplicano gli effetti dell'atto sleale.
+
+<sup>2</sup> Se la lesione concerne esclusivamente gli interessi aziendali del danneggiato, si applica il diritto dello Stato in cui si trova la stabile organizzazione interessata.
+
+<sup>3</sup> È fatto salvo l'articolo 133 capoverso 3.
+
+###### d. Ostacoli alla concorrenza
+
+###### Art. 137 <a id="art-137"></a>
+
+<sup>1</sup> Le pretese derivanti da ostacoli alla concorrenza sono regolate dal diritto dello Stato sul cui mercato il danneggiato è direttamente colpito.
+
+<sup>2</sup> Le pretese derivanti da ostacoli alla concorrenza, se regolate da un diritto straniero, possono essere soddisfatte in Svizzera soltanto nella misura prevista in simili casi dal diritto svizzero.
+
+###### e. Immissioni
+
+###### Art. 138 <a id="art-138"></a>
+
+Le pretese derivanti da immissioni nocive da un fondo sono regolate, a scelta del danneggiato, dal diritto dello Stato di situazione del fondo o dello Stato in cui si produce l'effetto.
+
+###### f. Lesione della personalità
+
+###### Art. 139 <a id="art-139"></a>
+
+<sup>1</sup> Le pretese derivanti da una lesione arrecata alla personalità tramite i mezzi di comunicazione sociale, segnatamente tramite la stampa, la radio, la televisione o altri mezzi di pubblica informazione, sono regolate, a scelta del danneggiato:
+
+- a. dal diritto dello Stato di dimora abituale del danneggiato, sempreché l'autore della lesione dovesse presumere che l'effetto si sarebbe prodotto in questo Stato;
+- b. dal diritto dello Stato della stabile organizzazione o della dimora abituale dell'autore della lesione o
+- c. dal diritto dello Stato in cui l'atto lesivo esplica effetto, sempreché l'autore dovesse presumere che l'effetto si sarebbe prodotto in questo Stato.
+
+<sup>2</sup> Il diritto di risposta nei confronti dei mezzi di comunicazione sociale periodici è regolato esclusivamente dal diritto dello Stato in cui è apparsa la pubblicazione o è stata diffusa l'emissione radiofonica o televisiva.
+
+<sup>3</sup> Il capoverso 1 si applica anche alle pretese per lesione della personalità risultante da un trattamento di dati personali come pure per pregiudizio arrecato al diritto d'accesso ai dati personali.[^art_139-1]
+
+[^art_139-1]: Introdotto dal n. 3 dell'all. della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RS 235.1).
+
+##### 3. Disposizioni speciali
+
+###### a. Responsabilità di più persone
+
+###### Art. 140 <a id="art-140"></a>
+
+Se più persone hanno partecipato all'atto illecito, il diritto applicabile a ciascuna di loro è determinato separatamente, indipendentemente dal genere della loro partecipazione.
+
+###### b. Diritto di <br>credito diretto
+
+###### Art. 141 <a id="art-141"></a>
+
+Il danneggiato può far valere direttamente la sua pretesa contro l'assicuratore della persona civilmente responsabile se il diritto applicabile all'atto illecito o al contratto di assicurazione lo prevede.
+
+##### 4. Campo di <br>applicazione
+
+###### Art. 142 <a id="art-142"></a>
+
+<sup>1</sup> Il diritto applicabile all'atto illecito determina in particolare la capacità a delinquere, le condizioni e l'estensione della responsabilità, come anche la persona civilmente responsabile.
+
+<sup>2</sup> Va tenuto conto delle norme di sicurezza e di condotta nel luogo di commissione dell'atto.
+
+### Sezione 4: Disposizioni comuni
+
+#### I. Pluralità di <br>debitori
+
+##### 1. Pretese contro più debitori
+
+###### Art. 143 <a id="art-143"></a>
+
+Se il creditore ha pretese contro più debitori, le conseguenze giuridiche sottostanno al diritto regolatore del rapporto giuridico esistente tra il creditore e il debitore escusso.
+
+##### 2. Regresso tra debitori
+
+###### Art. 144 <a id="art-144"></a>
+
+<sup>1</sup> Un debitore può esercitare il regresso verso un altro debitore, direttamente o subentrando nelle ragioni del creditore, in quanto i diritti regolatori di ambo i debiti lo consentano.
+
+<sup>2</sup> L'esercizio del regresso è regolato dal diritto applicabile al debito dell'obbligato in via di regresso. Le questioni concernenti unicamente il rapporto tra il creditore e l'autorizzato al regresso sono regolate dal diritto applicabile al debito di quest'ultimo.
+
+<sup>3</sup> La legittimazione al regresso di un'istituzione che adempie compiti pubblici è regolata dal diritto applicabile a questa istituzione. Per l'ammissibilità e l'esercizio del regresso si applicano i capoversi 1 e 2.
+
+#### II. Trasmissione <br>di crediti
+
+##### 1. Cessione per contratto
+
+###### Art. 145 <a id="art-145"></a>
+
+<sup>1</sup> La cessione contrattuale di un credito è regolata dal diritto scelto dalle parti o, in mancanza di scelta, da quello applicabile al credito. La scelta operata dalle parti è inefficace nei confronti del debitore che non vi acconsenta.
+
+<sup>2</sup> Per la cessione del credito del lavoratore, la scelta del diritto applicabile è efficace soltanto nella misura in cui l'articolo 121 capoverso 3 l'ammetta per il contratto di lavoro.
+
+<sup>3</sup> La forma della cessione è regolata esclusivamente dal diritto applicabile al contratto di cessione.
+
+<sup>4</sup> Le questioni concernenti unicamente il rapporto tra cedente e cessionario sono regolate dal diritto applicabile al rapporto giuridico su cui si fonda la cessione.
+
+##### 2. Trasmissione per legge
+
+###### Art. 146 <a id="art-146"></a>
+
+<sup>1</sup> La trasmissione di un credito per legge sottostà al diritto regolatore del rapporto giuridico di base esistente tra il vecchio e il nuovo creditore o, in mancanza di tale rapporto, al diritto regolatore del credito.
+
+<sup>2</sup> Sono fatte salve le disposizioni del diritto regolatore del credito a tutela del debitore.
+
+#### III. Moneta
+
+##### Art. 147 <a id="art-147"></a>
+
+<sup>1</sup> La moneta si definisce giusta il diritto dello Stato di emissione.
+
+<sup>2</sup> Gli effetti che una moneta esplica sull'ammontare di un debito sono determinati giusta il diritto applicabile a quest'ultimo.
+
+<sup>3</sup> Il pagamento è fatto nella moneta determinata dal diritto dello Stato in cui deve avvenire.
+
+#### IV. Prescrizione <br>e estinzione di <br>un credito
+
+##### Art. 148 <a id="art-148"></a>
+
+<sup>1</sup> La prescrizione e l'estinzione di un credito sono regolate dal diritto applicabile a quest'ultimo.
+
+<sup>2</sup> In caso di compensazione, l'estinzione è regolata dal diritto applicabile al credito che s'intende estinguere in tal modo.
+
+<sup>3</sup> La novazione, il contratto di remissione e quello di compensazione sono regolati dalle disposizioni della presente legge concernenti il diritto applicabile ai contratti (art. 116 segg.).
+
+### Sezione 5: Decisioni straniere
+
+#### Art. 149 <a id="art-149"></a>
+
+<sup>1</sup> Le decisioni straniere concernenti pretese in materia di obbligazioni sono riconosciute in Svizzera se sono state pronunciate:
+
+- a. nello Stato in cui il convenuto era domiciliato o
+- b. nello Stato in cui il convenuto dimorava abitualmente, sempreché le pretese siano connesse con un'attività svolta in tale Stato.
+
+<sup>2</sup> La decisione straniera è inoltre riconosciuta se:
+
+- a. concerne una prestazione contrattuale, è stata pronunciata nello Stato di adempimento della medesima e il convenuto non era domiciliato in Svizzera;
+- b. concerne pretese derivanti da contratti con consumatori, è stata pronunciata nel domicilio o nella dimora abituale del consumatore e sono adempiute le condizioni di cui all'articolo 120 capoverso 1;
+- c. concerne pretese derivanti da un contratto di lavoro, è stata pronunciata nel luogo di lavoro o dell'azienda e il lavoratore non era domiciliato in Svizzera;
+- d. concerne pretese derivanti dall'esercizio di una stabile organizzazione ed è stata pronunciata nella sede della medesima;
+- e. concerne pretese derivanti da indebito arricchimento, è stata pronunciata nel luogo di commissione o di effetto dell'atto e il convenuto non era domiciliato in Svizzera o
+- f. concerne pretese derivanti da atto illecito, è stata pronunciata nel luogo di commissione o di effetto dell'atto e il convenuto non era domiciliato in Svizzera.
+
+## Capitolo 10: Società
+
+### I. Definizioni
+
+#### Art. 150 <a id="art-150"></a>
+
+<sup>1</sup> Sono società nel senso della presente legge le unioni di persone e le unità patrimoniali, organizzate.
+
+<sup>2</sup> Le società semplici che non si son dotate di un'organizzazione sono regolate dal diritto applicabile ai contratti (art. 116 segg.).
+
+### II. Competenza
+
+#### 1. Principio
+
+##### Art. 151 <a id="art-151"></a>
+
+<sup>1</sup> Nelle controversie societarie, i tribunali svizzeri della sede della società sono competenti per le azioni contro la società, contro i soci o contro le persone responsabili in virtù del diritto societario.
+
+<sup>2</sup> Per le azioni contro un socio o contro una persona responsabile in virtù del diritto societario sono competenti anche i tribunali svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale del convenuto.
+
+<sup>3</sup> Per le azioni di responsabilità in seguito ad emissione pubblica di titoli di partecipazione e di prestiti sono inoltre competenti i tribunali svizzeri del luogo di emissione. Questa competenza non può essere esclusa con una proroga di foro.
+
+#### 2. Responsabilità per società estere
+
+##### Art. 152 <a id="art-152"></a>
+
+Per le azioni contro le persone responsabili giusta l'articolo 159, come anche contro la società estera per la quale esse agiscono, sono competenti:
+
+- a. i tribunali svizzeri del domicilio o, mancanza di domicilio, della dimora abituale del convenuto o
+- b. i tribunali svizzeri del luogo in cui la società è amministrata effettivamente.
+
+#### 3. Misure <br>protettive
+
+##### Art. 153 <a id="art-153"></a>
+
+Per misure a tutela di beni situati in Svizzera di società con sede all'estero sono competenti i tribunali o le autorità svizzeri del luogo di situazione.
+
+### III. Diritto <br>applicabile
+
+#### 1. Principio
+
+##### Art. 154 <a id="art-154"></a>
+
+<sup>1</sup> Le società sono regolate dal diritto dello Stato giusta il quale sono organizzate, se ne adempiono le prescrizioni in materia di pubblicità o registrazione o, in mancanza di tali prescrizioni, si sono organizzate giusta il diritto di questo Stato.
+
+<sup>2</sup> La società che non adempie tali condizioni sottostà al diritto dello Stato in cui è amministrata effettivamente.
+
+#### 2. Estensione
+
+##### Art. 155 <a id="art-155"></a>
+
+Fatti salvi gli articoli 156 a 161, il diritto applicabile alla società determina in particolare:
+
+- a. la natura giuridica;
+- b. la costituzione e lo scioglimento;
+- c. la capacità giuridica e la capacità di agire;
+- d. il nome o la ditta;
+- e. l'organizzazione;
+- f. i rapporti interni, segnatamente quelli tra la società ed i membri;
+- g. la responsabilità in caso di violazione delle norme del diritto societario;
+- h. la responsabilità per i debiti societari;
+- i. la rappresentanza delle persone che agiscono per la società in virtù della sua organizzazione.
+
+### IV. Collegamenti speciali
+
+#### 1. Pretese <br>derivanti dall'emissione pubblica di titoli di partecipazione e di prestiti
+
+##### Art. 156 <a id="art-156"></a>
+
+Le pretese derivanti dall'emissione pubblica di titoli di partecipazione e di prestiti per mezzo di prospetti, circolari od analoghe pubblicazioni possono essere fatte valere giusta il diritto applicabile alla società ovvero giusta il diritto dello Stato di emissione.
+
+#### 2. Protezione <br>del nome e della ditta
+
+##### Art. 157 <a id="art-157"></a>
+
+<sup>1</sup> La protezione del nome o della ditta di una società iscritta nel registro svizzero di commercio è regolata dal diritto svizzero se il pregiudizio è stato arrecato in Svizzera.
+
+<sup>2</sup> Se la società non è iscritta nel registro svizzero di commercio, la protezione del nome o della ditta è regolata dal diritto applicabile alla concorrenza sleale (art. 136) o alla lesione della personalità (art. 132, 133 e 139).
+
+#### 3. Limitazione del potere di rappresentanza
+
+##### Art. 158 <a id="art-158"></a>
+
+La società non può invocare la limitazione del potere di rappresentanza di un organo o di un rappresentante se tale limitazione non è prevista dal diritto dello Stato della stabile organizzazione o della dimora abituale dell'altra parte, eccetto che quest'ultima sapesse o dovesse sapere di tale limitazione.
+
+#### 4. Responsabilità per società <br>straniere
+
+##### Art. 159 <a id="art-159"></a>
+
+Se gli affari di una società costituita giusta il diritto straniero sono gestiti in Svizzera o a partire dalla Svizzera, la responsabilità delle persone che agiscono per essa è regolata dal diritto svizzero.
+
+### V. Succursali in Svizzera di <br>società straniere
+
+#### Art. 160 <a id="art-160"></a>
+
+<sup>1</sup> Una società con sede all'estero può avere una succursale in Svizzera. Tale succursale è regolata dal diritto svizzero.
+
+<sup>2</sup> Il potere di rappresentanza della succursale è regolato dal diritto svizzero. Almeno una persona con potere di rappresentanza dev'essere domiciliata in Svizzera ed iscritta nel registro svizzero di commercio.
+
+<sup>3</sup> Il Consiglio federale disciplina i particolari inerenti all'obbligo d'iscrizione nel registro di commercio.
+
+### VI. Trasferimento della società dall'estero in <br>Svizzera
+
+#### 1. Principio
+
+##### Art. 161 <a id="art-161"></a>
+
+<sup>1</sup> La società straniera può, senza liquidazione né nuova costituzione, sottoporsi al diritto svizzero se il diritto straniero lo consente, se essa medesima adempie le condizioni poste dal diritto straniero e se l'adattamento a una forma prevista dal diritto svizzero è possibile.
+
+<sup>2</sup> Il Consiglio federale può autorizzare la sottomissione al diritto svizzero anche senza tener conto del diritto straniero, segnatamente se interessi svizzeri rilevanti lo richiedano.
+
+#### 2. Momento determinante
+
+##### Art. 162 <a id="art-162"></a>
+
+<sup>1</sup> La società tenuta a farsi iscrivere nel registro di commercio giusta il diritto svizzero è regolata da quest'ultimo appena provi che il suo centro di attività è stato trasferito in Svizzera e ch'essa si è adattata al diritto svizzero.
+
+<sup>2</sup> La società non tenuta a farsi iscrivere nel registro di commercio giusta il diritto svizzero è regolata da quest'ultimo appena sia chiaramente riconoscibile ch'essa intende sottoporvisi, sussista una sufficiente connessione con la Svizzera ed essa si sia adattata al diritto svizzero.
+
+<sup>3</sup> Prima di farsi iscrivere nel registro di commercio, la società di capitali deve provare, mediante un rapporto di un ufficio di revisione abilitato a tal fine dal Consiglio federale, che il capitale sociale è coperto giusta il diritto svizzero.
+
+### VII. Trasferimento della società dalla Svizzera all'estero
+
+#### 1. Principio
+
+##### Art. 163 <a id="art-163"></a>
+
+<sup>1</sup> La società svizzera può, senza liquidazione né nuova costituzione, sottoporsi al diritto straniero qualora provi che:
+
+- a. sono adempiute le condizioni poste dal diritto svizzero;
+- b. continua a sussistere giusta il diritto straniero e
+- c. ha diffidato pubblicamente i creditori ad annunciare le loro pretese, avvertendoli dell'imminente modificazione dello statuto societario.
+
+<sup>2</sup> Sono fatte salve le disposizioni sulle misure preventive di protezione in caso di conflitti internazionali a' sensi dell'articolo 61 della legge federale sull'approvvigionamento economico del Paese[^art_163-1].
+
+[^art_163-1]: RS 531
+
+#### 2. Debiti della società
+
+##### Art. 164 <a id="art-164"></a>
+
+<sup>1</sup> La società iscritta nel registro svizzero di commercio può esserne cancellata soltanto ove sia reso verosimile che i creditori sono stati tacitati o i loro crediti garantiti ovvero qualora i creditori vi acconsentano.
+
+<sup>2</sup> La società può essere escussa in Svizzera finché i creditori non siano tacitati o i loro crediti garantiti.
+
+### VIII. Decisioni straniere
+
+#### Art. 165 <a id="art-165"></a>
+
+<sup>1</sup> Le decisioni straniere concernenti pretese inerenti al diritto societario sono riconosciute in Svizzera se:
+
+- a. sono state pronunciate o vengano riconosciute nello Stato di sede della società e il convenuto non era domiciliato in Svizzera o
+- b. sono state pronunciate nello Stato di domicilio o di dimora abituale del convenuto.
+
+<sup>2</sup> Le decisioni straniere concernenti pretese derivanti dall'emissione pubblica di titoli di partecipazione e di prestiti per mezzo di prospetti, circolari od analoghe pubblicazioni sono riconosciute in Svizzera se sono state pronunciate nello Stato di emissione e il convenuto non era domiciliato in Svizzera.
+
+## Capitolo 11: Fallimento e concordato
+
+### I. Riconoscimento
+
+#### Art. 166 <a id="art-166"></a>
+
+<sup>1</sup> Il decreto straniero di fallimento pronunciato nello Stato di domicilio del debitore è riconosciuto in Svizzera ad istanza dell'amministrazione straniera del fallimento o di un creditore se:
+
+- a. è esecutivo nello Stato in cui è stato pronunciato;
+- b. non sussiste alcun motivo di rifiuto giusta l'articolo 27 e
+- c. lo Stato in cui è stato pronunciato concede la reciprocità.
+
+<sup>2</sup> Se il debitore ha una succursale in Svizzera, sono ammissibili, fino all'efficacia giuridica della graduatoria di cui all'articolo 172, i procedimenti previsti dall'articolo 50 capoverso 1 della legge federale sull'esecuzione e sul fallimento[^art_166-1].
+
+[^art_166-1]: RS 281.1
+
+### II. Procedura
+
+#### 1. Competenza
+
+##### Art. 167 <a id="art-167"></a>
+
+<sup>1</sup> L'istanza di riconoscimento del decreto straniero di fallimento dev'essere proposta al tribunale competente del luogo di situazione dei beni in Svizzera. L'articolo 29 è applicabile per analogia.
+
+<sup>2</sup> Se i beni si trovano in più luoghi, è competente il tribunale adito per primo.
+
+<sup>3</sup> I crediti del fallito sono considerati situati nel luogo di domicilio del suo debitore.
+
+#### 2. Provvedimenti conservativi
+
+##### Art. 168 <a id="art-168"></a>
+
+Proposta l'istanza di riconoscimento del decreto straniero di fallimento, il tribunale può, su richiesta dell'instante, ordinare i provvedimenti conservativi di cui agli articoli 162 a 165 e 170 della legge federale sull'esecuzione e sul fallimento[^art_168-1].
+
+[^art_168-1]: RS 281.1
+
+#### 3. Pubblicazione
+
+##### Art. 169 <a id="art-169"></a>
+
+<sup>1</sup> La decisione di riconoscimento del decreto straniero di fallimento è pubblicata.
+
+<sup>2</sup> Essa è comunicata all'ufficio di esecuzione, all'ufficio dei fallimenti, all'ufficio del registro fondiario e al registro di commercio del luogo di situazione dei beni, come anche, se è il caso, all'Istituto federale della proprietà intellettuale[^art_169-1]. La stessa norma vale per la chiusura e la sospensione della procedura fallimentare e per la revoca del fallimento.
+
+[^art_169-1]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+
+### III. Conseguenze giuridiche
+
+#### 1. In genere
+
+##### Art. 170 <a id="art-170"></a>
+
+<sup>1</sup> Salvo che la presente legge disponga altrimenti, il riconoscimento del decreto straniero di fallimento comporta, per i beni del debitore situati in Svizzera, le conseguenze giuridiche del fallimento previste dal diritto svizzero.
+
+<sup>2</sup> I termini giusta il diritto svizzero decorrono dalla pubblicazione della decisione di riconoscimento.
+
+<sup>3</sup> Non vengono costituite né adunanze né delegazioni dei creditori.
+
+#### 2. Azione <br>revocatoria
+
+##### Art. 171 <a id="art-171"></a>
+
+L'azione revocatoria è regolata dagli articoli 285 a 292 della legge federale sull'esecuzione e sul fallimento[^art_171-1] . Può essere proposta anche dall'amministrazione straniera del fallimento o da un creditore del fallito legittimato a tal fine.
+
+[^art_171-1]: RS 281.1
+
+#### 3. Graduatoria
+
+##### Art. 172 <a id="art-172"></a>
+
+<sup>1</sup> Nella graduatoria sono menzionati soltanto:
+
+- a. i crediti garantiti da pegno giusta l'articolo 219 della legge federale sull'esecuzione e sul fallimento[^art_172-1] e
+- b. [^art_172-2] i crediti non garantiti da pegno, ma privilegiati, di creditori domiciliati in Svizzera.
+
+<sup>2</sup> L'azione di impugnazione della graduatoria giusta l'articolo 250 della legge federale sull'esecuzione e sul fallimento può essere proposta soltanto dai creditori di cui al capoverso 1.
+
+<sup>3</sup> Se un credito è già stato parzialmente tacitato in un procedimento estero connesso con il fallimento, tale parte, dedotte le spese, è imputata al dividendo che gli spetta nel procedimento svizzero.
+
+[^art_172-1]: RS 281.1
+[^art_172-2]: Nuovo testo giusta il n. 22 dall'all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227 1307; FF 1991 III 1).
+
+#### 4. Ripartizione
+
+##### a. Riconoscimento della graduatoria straniera
+
+###### Art. 173 <a id="art-173"></a>
+
+<sup>1</sup> Tacitati i creditori giusta l'articolo 172 capoverso 1, l'eventuale saldo è messo a disposizione dell'amministrazione straniera del fallimento o dei creditori legittimati.
+
+<sup>2</sup> Il saldo può essere messo a disposizione soltanto se la graduatoria straniera è stata riconosciuta.
+
+<sup>3</sup> Per il riconoscimento della graduatoria straniera è competente il tribunale svizzero che ha riconosciuto il decreto straniero di fallimento. Il tribunale esamina in particolare se tale graduatoria tenga adeguatamente conto dei crediti di persone domiciliate in Svizzera. Questi creditori devono essere sentiti.
+
+##### b. Negato riconoscimento della <br>graduatoria straniera
+
+###### Art. 174 <a id="art-174"></a>
+
+<sup>1</sup> Se la graduatoria straniera non viene riconosciuta, il saldo è ripartito fra i creditori della terza classe giusta l'articolo 219 capoverso 4 della legge federale sull'esecuzione e sul fallimento[^art_174-1], domiciliati in Svizzera.[^art_174-2]
+
+<sup>2</sup> La stessa norma vale se la graduatoria non è esibita per la delibazione entro il termine fissato dal giudice.
+
+[^art_174-1]: RS 281.1
+[^art_174-2]: Nuovo testo giusta il n. 22 dall'all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227 1307; FF 1991 III 1).
+
+### IV. Riconoscimento di concordati e di analoghi procedimenti stranieri
+
+#### Art. 175 <a id="art-175"></a>
+
+Se pronunciato dall'autorità competente, il decreto straniero che omologa il concordato o un analogo procedimento è riconosciuto in Svizzera. Gli articoli 166 a 170 si applicano per analogia. I creditori domiciliati in Svizzera devono essere sentiti.
+
+## Capitolo 12: Arbitrato internazionale
+
+### I. Campo di applicazione. Sede del <br>tribunale arbitrale
+
+#### Art. 176 <a id="art-176"></a>
+
+<sup>1</sup> Le disposizioni del presente capitolo si applicano ai tribunali arbitrali con sede in Svizzera sempreché, al momento della stipulazione del patto di arbitrato, almeno una parte non fosse domiciliata né dimorasse abitualmente in Svizzera.
+
+<sup>2</sup> Le disposizioni del presente capitolo non si applicano se le parti ne hanno escluso per scritto l'applicazione e convenuto l'applicazione esclusiva delle disposizioni cantonali in materia di arbitrato.
+
+<sup>3</sup> La sede del tribunale arbitrale è designata dalle parti o dall'istituzione arbitrale da loro indicata, altrimenti dagli arbitri medesimi.
+
+### II. Compromettibilità
+
+#### Art. 177 <a id="art-177"></a>
+
+<sup>1</sup> Può essere oggetto di arbitrato qualsiasi pretesa patrimoniale.
+
+<sup>2</sup> Uno Stato, un'impresa dominata da uno Stato o un'organizzazione controllata da uno Stato non può, in quanto parte, invocare il proprio diritto per contestare la compromettibilità della causa oggetto del patto di arbitrato o la propria capacità di essere parte nel procedimento arbitrale.
+
+### III. Patto di <br>arbitrato
+
+#### Art. 178 <a id="art-178"></a>
+
+<sup>1</sup> Il patto di arbitrato dev'essere fatto per scritto, per telegramma, telex, facsimile o altro mezzo di trasmissione che ne consenta la prova per testo.
+
+<sup>2</sup> Il patto è materialmente valido se conforme al diritto scelto dalle parti, al diritto applicabile all'oggetto litigioso, segnatamente a quello applicabile al contratto principale, o al diritto svizzero.
+
+<sup>3</sup> Contro il patto di arbitrato non può essere eccepita la nullità del contratto principale od il fatto ch'esso si riferisca a una lite non ancora sorta.
+
+### IV. Arbitri
+
+#### 1. Costituzione <br>del tribunale arbitrale
+
+##### Art. 179 <a id="art-179"></a>
+
+<sup>1</sup> Gli arbitri sono nominati, revocati e sostituiti giusta quanto pattuito fra le parti.
+
+<sup>2</sup> Se tale pattuizione manca, può essere adito il giudice del luogo di sede del tribunale arbitrale; questi applica per analogia le disposizioni del diritto cantonale concernenti la nomina, la revoca e la sostituzione degli arbitri.
+
+<sup>3</sup> Il giudice cui è stata affidata la nomina di un arbitro soddisfa tale richiesta eccetto che, da un esame sommario, risulti che le parti non sono legate da un patto d'arbitrato.
+
+#### 2. Ricusa
+
+##### Art. 180 <a id="art-180"></a>
+
+<sup>1</sup> Un arbitro può essere ricusato se:
+
+- a. non soddisfa ai requisiti convenuti dalle parti;
+- b. vi è una causa di ricusa contemplata dall'ordinamento procedurale convenuto dalle parti o
+- c. vi sono circostanze tali da far dubitare legittimamente della sua indipendenza.
+
+<sup>2</sup> Una parte può ricusare un arbitro da lei nominato, o alla cui nomina ha partecipato, soltanto per cause di cui è venuta a conoscenza dopo la nomina. La causa di ricusa dev'essere comunicata senza indugio al tribunale arbitrale e all'altra parte.
+
+<sup>3</sup> Ove le parti non abbiano disciplinato la procedura di ricusa, i casi controversi sono decisi definitivamente dal giudice del luogo di sede del tribunale arbitrale.
+
+### V. Litispendenza
+
+#### Art. 181 <a id="art-181"></a>
+
+Il procedimento arbitrale è pendente appena una parte adisca l'arbitro o gli arbitri designati nel patto d'arbitrato o, in mancanza di tale designazione, appena una parte avvii la procedura di costituzione del tribunale arbitrale.
+
+### VI. Procedura
+
+#### 1. Principio
+
+##### Art. 182 <a id="art-182"></a>
+
+<sup>1</sup> Le parti possono regolare la procedura arbitrale direttamente o mediante richiamo di un ordinamento procedurale arbitrale; possono anche dichiarare applicabile un diritto procedurale di loro scelta.
+
+<sup>2</sup> Se non regolata dalle parti medesime, la procedura, per quanto necessario, è stabilita dal tribunale arbitrale, sia direttamente sia con riferimento a una legge o a un ordinamento procedurale arbitrale.
+
+<sup>3</sup> Indipendentemente dalla procedura scelta, il tribunale arbitrale deve garantire in ogni caso la parità di trattamento delle parti, nonché il loro diritto d'essere sentite in contraddittorio.
+
+#### 2. Provvedimenti cautelari e <br>conservativi
+
+##### Art. 183 <a id="art-183"></a>
+
+<sup>1</sup> Salvo diversa pattuizione delle parti, il tribunale arbitrale può, ad istanza di parte, ordinare provvedimenti cautelari o conservativi.
+
+<sup>2</sup> Se la parte contro cui è ordinato il provvedimento non vi si sottopone spontaneamente, il tribunale arbitrale può chiedere la collaborazione del giudice competente; questi applica il suo proprio diritto.
+
+<sup>3</sup> Il tribunale arbitrale o il giudice possono subordinare l'attuazione dei provvedimenti cautelari o conservativi alla prestazione di adeguate garanzie.
+
+#### 3. Assunzione delle prove
+
+##### Art. 184 <a id="art-184"></a>
+
+<sup>1</sup> Il tribunale arbitrale procede lui stesso all'assunzione delle prove.
+
+<sup>2</sup> Se per l'esecuzione della procedura probatoria è necessaria l'assistenza delle autorità giudiziarie dello Stato, il tribunale arbitrale o, con il suo consenso, una parte può chiedere la collaborazione del giudice del luogo di sede del tribunale arbitrale; questo giudice applica il suo proprio diritto.
+
+#### 4. Ulteriore collaborazione del giudice
+
+##### Art. 185 <a id="art-185"></a>
+
+Se è necessaria un'ulteriore collaborazione giudiziale, il giudice competente è quello del luogo di sede del tribunale arbitrale.
+
+### VII. Competenza
+
+#### Art. 186 <a id="art-186"></a>
+
+<sup>1</sup> Il tribunale arbitrale decide da sé sulla propria competenza.
+
+<sup>2</sup> L'eccezione d'incompetenza dev'essere proposta prima di qualsiasi atto difensivo nel merito.
+
+<sup>3</sup> Sulla propria competenza il tribunale arbitrale decide di regola in via pregiudiziale.
+
+### VIII. Decisione <br>nel merito
+
+#### 1. Diritto <br>applicabile
+
+##### Art. 187 <a id="art-187"></a>
+
+<sup>1</sup> Il tribunale arbitrale decide la controversia secondo il diritto scelto dalle parti o, in subordine, secondo il diritto con cui la fattispecie è più strettamente connessa.
+
+<sup>2</sup> Le parti possono autorizzare il tribunale arbitrale a decidere secondo equità.
+
+#### 2. Decisione <br>parziale
+
+##### Art. 188 <a id="art-188"></a>
+
+Salvo diversa pattuizione delle parti, il tribunale arbitrale può emettere decisioni parziali.
+
+#### 3. Lodo
+
+##### Art. 189 <a id="art-189"></a>
+
+<sup>1</sup> Il lodo è prolato secondo la procedura e la forma pattuite dalle parti.
+
+<sup>2</sup> In mancanza di un tale pattuizione, il lodo è emesso a maggioranza di voti o, in subordine, dal presidente del tribunale arbitrale. È steso per scritto, motivato, datato e firmato. La firma del presidente è sufficiente.
+
+### IX. Carattere definitivo.
+
+#### Impugnazione
+
+##### 1. Principio
+
+###### Art. 190 <a id="art-190"></a>
+
+<sup>1</sup> Notificato che sia, il lodo è definitivo.
+
+<sup>2</sup> Il lodo può essere impugnato soltanto se:
+
+- a. l'arbitro unico è stato nominato irregolarmente o il tribunale arbitrale è stato costituito irregolarmente;
+- b. il tribunale arbitrale si è dichiarato, a torto, competente o incompetente;
+- c. il tribunale arbitrale ha deciso punti litigiosi che non gli erano stati sottoposti o ha omesso di giudicare determinate conclusioni;
+- d. è stato violato il principio della parità di trattamento delle parti o il loro diritto di essere sentite;
+- e. è incompatibile con l'ordine pubblico.
+
+<sup>3</sup> Le decisioni pregiudiziali possono essere impugnate soltanto in virtù del capoverso 2 lettere a e b; il termine di ricorso decorre dalla notificazione della decisione.
+
+##### 2. Autorità di <br>ricorso
+
+###### Art. 191 <a id="art-191"></a>
+
+<sup>1</sup> L'unica istanza di ricorso è il Tribunale federale. La procedura è retta dalle disposizioni della legge federale sull'organizzazione giudiziaria[^art_191-1] concernenti il ricorso di diritto pubblico.
+
+<sup>2</sup> Le parti possono pattuire che, in vece del Tribunale federale, decida il giudice del luogo di sede del tribunale arbitrale; la decisione di questo giudice è definitiva. I Cantoni designano a tal fine un tribunale di unica istanza.
+
+[^art_191-1]: RS 173.110
+
+### X. Rinuncia all'impugnazione
+
+#### Art. 192 <a id="art-192"></a>
+
+<sup>1</sup> Qualora non abbiano il domicilio, la dimora abituale o una stabile organizzazione in Svizzera, le parti possono, con dichiarazione espressa nel patto di arbitrato o in un successivo accordo scritto, escludere completamente l'impugnabilità delle decisioni arbitrali; possono anche escludere soltanto alcune delle impugnative previste nell'articolo 190 capoverso 2.
+
+<sup>2</sup> Se le parti hanno escluso completamente l'impugnabilità di una decisione e questa dev'essere eseguita in Svizzera, si applica per analogia la convenzione di Nuova York del 10 giugno 1958[^art_192-1] concernente il riconoscimento e l'esecuzione delle sentenze arbitrali estere.
+
+[^art_192-1]: RS 0.277.12
+
+### XI. Deposito e attestazione dell'esecutività
+
+#### Art. 193 <a id="art-193"></a>
+
+<sup>1</sup> Ogni parte può, a sue spese, depositare un esemplare del lodo presso il tribunale svizzero del luogo di sede del tribunale arbitrale.
+
+<sup>2</sup> Ad istanza di una parte, il tribunale attesta l'esecutività.
+
+<sup>3</sup> Ad istanza di una parte, il tribunale arbitrale attesta che il lodo è stato pronunciato secondo le disposizioni della presente legge; siffatta attestazione equivale a deposito giudiziale.
+
+### XII. Lodi <br>stranieri
+
+#### Art. 194 <a id="art-194"></a>
+
+Il riconoscimento e l'esecuzione di lodi stranieri sono regolati dalla convenzione di Nuova York del 10 giugno 1958[^art_194-1] concernente il riconoscimento e l'esecuzione delle sentenze arbitrali estere.
+
+[^art_194-1]: RS 0.277.12
+
+## Capitolo 13: Disposizioni finali
+
+### Sezione 1: Abrogazioni e modificazioni
+
+#### Art. 195 <a id="art-195"></a>
+
+Le abrogazioni e modificazioni del diritto federale vigente sono date nell'allegato, parte integrante della presente legge.
+
+### Sezione 2: Disposizioni transitorie
+
+#### I. Irretroattività
+
+##### Art. 196 <a id="art-196"></a>
+
+<sup>1</sup> Gli effetti giuridici di fatti o atti giuridici sorti e conclusi prima dell'entrata in vigore della presente legge sono regolati dal diritto previgente.
+
+<sup>2</sup> Gli effetti giuridici di fatti o atti giuridici sorti prima, ma che perdurano dopo l'entrata in vigore della presente legge, sono regolati, fino a detta entrata in vigore, dal diritto previgente. Dall'entrata in vigore della presente legge, sono regolati dal nuovo diritto.
+
+#### II. Diritto transitorio
+
+##### 1. Competenza
+
+###### Art. 197 <a id="art-197"></a>
+
+<sup>1</sup> Per le azioni od istanze pendenti al momento dell'entrata in vigore della presente legge rimangono competenti i tribunali o le autorità svizzeri aditi, anche se non più competenti in virtù della presente legge.
+
+<sup>2</sup> Le azioni od istanze respinte, per difetto di competenza, da tribunali o autorità svizzeri prima dell'entrata in vigore della presente legge possono essere riproposte ove la presente legge preveda una tale competenza e la pretesa giuridica possa essere ancora fatta valere.
+
+##### 2. Diritto <br>applicabile
+
+###### Art. 198 <a id="art-198"></a>
+
+Il diritto applicabile alle azioni od istanze pendenti in prima istanza al momento dell'entrata in vigore della presente legge è determinato da quest'ultima.
+
+##### 3. Riconoscimento e <br>esecuzione di decisioni straniere
+
+###### Art. 199 <a id="art-199"></a>
+
+Se l'istanza di riconoscimento o esecuzione di una decisione straniera è pendente al momento dell'entrata in vigore della presente legge, i presupposti per il riconoscimento o l'esecuzione sono regolati dalla presente legge.
+
+### Sezione 3: Referendum ed entrata in vigore
+
+#### Art. 200 <a id="art-200"></a>
+
+<sup>1</sup> La presente legge sottostà al referendum facoltativo.
+
+<sup>2</sup> Il Consiglio federale ne determina l'entrata in vigore.
+
+Data dell'entrata in vigore: 1° gennaio 1989[^art_200-1]
+
+Allegato
+
+Abrogazione e modificazione di atti legislativi
+
+I. Abrogazioni
+
+Sono abrogati:
+
+- a. la legge federale del 25 giugno 1891[^art_200-2] sui rapporti di diritto civile dei domiciliati e dei dimoranti;
+- b. l'articolo 418*b* capoverso 2 del Codice delle obbligazioni[^art_200-3];
+- c. l'articolo 14 delle disposizioni finali e transitorie dei titoli XXIV a XXXIII del Codice delle obbligazioni[^art_200-4] ;
+- d. l'articolo 85 della legge federale sulla circolazione stradale[^art_200-5];
+- e. l'articolo 30 della legge federale 26 settembre 1890[^art_200-6] sulla protezione delle marche di fabbrica e di commercio, delle indicazioni di provenienza di merci e delle distinzioni industriali;
+- f. l'articolo 14 capoverso 3 della legge federale del 30 marzo 1900[^art_200-7] sui disegni e modelli industriali;
+- g. l'articolo 41 capoverso 2 della legge federale del 20 marzo 1975[^art_200-8] sulla protezione delle nuove piante.
+
+[^art_200-1]: DCF del 27 ott. 1988 (RU 1988 1827)
+[^art_200-2]: [CS 2 723; RU 1972 2653 n. II 1, 1977 237 n. II 1, 1986 122 n. II 1]
+[^art_200-3]: RS 220
+[^art_200-4]: RS 220
+[^art_200-5]: RS 741.01
+[^art_200-6]: [CS 2 829; RU 1951 931 art. 1, 1971 1617, 1992 288 all. n. 8. RS 232.11 art. 74]
+[^art_200-7]: RS 232.12
+[^art_200-8]: RS 232.16
+
+## II. Modificazioni
+
+1\. Legge federale sull'organizzazione giudiziaria[^ii_modificazioni-1]
+
+Art. 43 titolo marginale e cpv. 1
+
+…
+
+Art. 43a
+
+…
+
+Art. 48 cpv. 1bis e 2, frase introduttiva
+
+…
+
+Art. 49
+
+…
+
+Art. 50 cpv. 1bis
+
+…
+
+Art. 55 cpv. 1 lett. c
+
+…
+
+Art. 60 cpv. 1 lett. c[^ii_modificazioni-2]
+
+…
+
+Art. 61 cpv. 1[^ii_modificazioni-3]
+
+…
+
+Art. 68 cpv. 1 e 1bis
+
+…
+
+Art. 85 lett. c
+
+…
+
+2\. Legge federale del 25 giugno 1954[^ii_modificazioni-4] sui brevetti d'invenzione
+
+Art. 75 cpv. 1 lett. b
+
+…
+
+3\. Legge di procedura civile federale[^ii_modificazioni-5]
+
+Art. 2 cpv. 2
+
+…
+
+[^ii_modificazioni-1]: RS 173.110. Le modificazioni qui appresso sono state inserite nella LF menzionata.
+[^ii_modificazioni-2]: Questo articolo è abrogato.
+[^ii_modificazioni-3]: Questo articolo è abrogato.
+[^ii_modificazioni-4]: RS 232.14. La modificazione qui appresso é stata inserita nella LF menzionata.
+[^ii_modificazioni-5]: RS 273. La modificazione qui appresso é stata inserita nella L menzionata.
