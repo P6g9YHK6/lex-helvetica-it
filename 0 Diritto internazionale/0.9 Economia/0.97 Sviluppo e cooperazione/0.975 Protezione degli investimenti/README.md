@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 74](https://img.shields.io/badge/Atti-74-A3261F)
+![Atti: 75](https://img.shields.io/badge/Atti-75-A3261F)
 
 ## Atti
 
@@ -66,6 +66,7 @@
 | [0.975.264.1](0.975.264.1%20Accordo%20con%20la%20Repubblica%20del%20Per%C3%B9%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281991%29.md) | Accordo del 22 novembre 1991 tra la Confederazione Svizzera e la Repubblica del Perù concernente la promozione e la protezione reciproche degli investimenti |  | 1993-11-23 | 1993-11-23 ([RU 1999 1607](https://fedlex.data.admin.ch/eli/oc/1999/241)) |
 | [0.975.264.5](0.975.264.5%20Accordo%20con%20la%20Repubblica%20delle%20Filippine%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281997%29.md) | Accordo del 31 marzo 1997 tra la Confederazione Svizzera e la Repubblica delle Filippine concernente la promozione e la protezione reciproche degli investimenti |  | 1999-04-23 | 1999-04-23 ([RU 2001 438](https://fedlex.data.admin.ch/eli/oc/2001/82)) |
 | [0.975.264.9](0.975.264.9%20Accordo%20con%20la%20Repubblica%20Popolare%20di%20Polonia%20concernente%20la%20promozione%20e%20la%20tutela%20reciproca%E2%80%A6%20%281989%29.md) | Accordo dell'8 novembre 1989 tra la Confederazione Svizzera e la Repubblica Popolare di Polonia concernente la promozione e la tutela reciproca degli investimenti |  | 1990-04-17 | 1990-04-17 ([RU 1990 917](https://fedlex.data.admin.ch/eli/oc/1990/917_917_917)) |
+| [0.975.265.6](0.975.265.6%20Accordo%20con%20il%20Governo%20dello%20Stato%20del%20Qatar%20concernente%20la%20promozione%20e%20la%20protezione%E2%80%A6%20%282001%29.md) | Accordo del 12 novembre 2001 tra il Consiglio federale svizzero e il Governo dello Stato del Qatar concernente la promozione e la protezione reciproche degli investimenti |  | 2004-07-15 | 2004-07-15 ([RU 2005 937](https://fedlex.data.admin.ch/eli/oc/2005/102)) |
 | [0.975.266.3](0.975.266.3%20Accordo%20con%20il%20Governo%20della%20Romania%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281993%29.md) | Accordo del 25 ottobre 1993 tra la Confederazione Svizzera e il Governo della Romania concernente la promozione e la protezione reciproche degli investimenti |  | 1994-07-30 | 1994-07-30 ([RU 1999 1613](https://fedlex.data.admin.ch/eli/oc/1999/242)) |
 | [0.975.268.9](0.975.268.9%20Convenzione%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%28con%20Scambio%20di%20lettere%29.md) | Convenzione del 6 marzo 1978 tra il Governo della Confederazione Svizzera e il Governo della Repubblica di Singapore concernente il promovimento e la protezione reciproca degli investimenti (con Scambio di lettere) |  | 1978-05-03 | 1978-05-03 ([RU 1978 1190](https://fedlex.data.admin.ch/eli/oc/1978/1190_1190_1190)) |
 | [0.975.269.1](0.975.269.1%20Accordo%20con%20la%20Repubblica%20di%20Slovenia%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281995%29.md) | Accordo del 9 novembre 1995 tra la Confederazione Svizzera e la Repubblica di Slovenia concernente la promozione e la protezione reciproche degli investimenti |  | 1997-03-20 | 1997-03-20 ([RU 1998 2700](https://fedlex.data.admin.ch/eli/oc/1998/2700_2700_2700)) |
