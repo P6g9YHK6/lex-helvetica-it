@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [0.721.193.493](0.721.193.493%20Convenzione%20con%20la%20Francia%20concernente%20la%20correzione%20della%20Hermance%20%281959%29.md) | Convenzione del 3 dicembre 1959 tra la Svizzera e la Francia concernente la correzione della Hermance |  | 1960-12-01 | 1960-12-01 ([RU 1960 1547](https://fedlex.data.admin.ch/eli/oc/1960/1490_1546_1547)) |
 | [0.721.193.496](0.721.193.496%20Convenzione%20con%20la%20Francia%20concernente%20la%20correzione%20del%20ruscello%20%C2%ABLe%20Boiron%C2%BB%20%281959%29.md) | Convenzione del 3 dicembre 1959 tra la Svizzera e la Francia concernente la correzione del ruscello «Le Boiron» |  | 1960-12-01 | 1960-12-01 ([RU 1960 1547](https://fedlex.data.admin.ch/eli/oc/1960/1490_1546_1547)) |
 | [0.721.194.545](0.721.194.545%20Convenzione%20con%20la%20Repubblica%20Italiana%20concernente%20la%20correzione%E2%80%A6%20%28Comuni%20di%20Chiasso%20e%20Como%29.md) | Convenzione del 5 aprile 1951 tra la Confederazione Svizzera e la Repubblica Italiana concernente la correzione della roggia Molinara (Comuni di Chiasso e Como) |  | 1953-04-18 | 1953-04-18 ([RU 1953 413](https://fedlex.data.admin.ch/eli/oc/1953/401_401_413)) |
+| [0.721.194.546.1](0.721.194.546.1%20Scambio%20di%20lettere%2C%20con%20l%27Italia%2C%20concernente%20i%20lavori%20di%20sistemazione%20del%20torrente%20Breggia%20nel%E2%80%A6%20%281970%29.md) | Scambio di lettere del 15 giugno 1970, tra la Svizzera e l'Italia, concernente i lavori di sistemazione del torrente Breggia nel tratto di confine italo-svizzero (con Allegati) |  | 1970-06-15 | 1970-06-15 ([RU 1970 1373](https://fedlex.data.admin.ch/eli/oc/1970/1377_1373_1373)) |
