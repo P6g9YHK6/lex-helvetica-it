@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 47](https://img.shields.io/badge/Atti-47-A3261F)
+![Atti: 48](https://img.shields.io/badge/Atti-48-A3261F)
 
 ## Atti
 
@@ -26,6 +26,7 @@
 | [0.632.231.61](0.632.231.61%20Misure%20di%20tutela%20per%20promuovere%20lo%20sviluppo%20%281979%29.md) | Misure di tutela per promuovere lo sviluppo |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.62](0.632.231.62%20Trattamento%20differenziato%20e%20pi%C3%B9%20favorevole.%20Reciprocit%C3%A0%20e%20partecipazione%20pi%C3%B9%20completa%20dei%20Paesi%E2%80%A6%20%281979%29.md) | Trattamento differenziato e più favorevole. Reciprocità e partecipazione più completa dei Paesi in via di sviluppo |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.7](0.632.231.7%20Memorandum%20dell%27Accordo%20concernente%20le%20notificazioni%2C%20le%20consultazioni%2C%20la%20composizione%E2%80%A6%20%28con%20All.%29.md) | Memorandum dell'Accordo concernente le notificazioni, le consultazioni, la composizione di controversie e la vigilanza (con All.) |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
+| [0.632.232](0.632.232%20Scambi%20di%20lettere%20%28Lista%20LIX-Svizzera%29.md) | Scambi di lettere del 20 febbraio 1981 (Lista LIX-Svizzera) |  | 1981-02-20 | 1981-02-20 ([RU 1981 366](https://fedlex.data.admin.ch/eli/oc/1981/366_366_366)) |
 | [0.632.290.11](0.632.290.11%20Accordo%20di%20compensazione%20con%20la%20Comunit%C3%A0%20Economica%20Europea%20giusta%20il%20comma%206%20dell%27articolo%20XXIV%E2%80%A6%20%281961%29.md) | Accordo di compensazione del 2 giugno 1961 tra la Confederazione Svizzera e la Comunità Economica Europea giusta il comma 6 dell'articolo XXIV del GATT |  | 1961-06-02 | 1962-06-26 ([RU 1962 1769](https://fedlex.data.admin.ch/eli/oc/1962/1685_1743_1769)) |
 | [0.632.290.12](0.632.290.12%20Accordo%20tariffale%20con%20la%20Comunit%C3%A0%20Economica%20Europea%20%281962%29.md) | Accordo tariffale del 26 giugno 1962 con la Comunità Economica Europea |  | 1963-01-01 | 1963-01-01 ([RU 1962 1719](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
 | [0.632.290.13](0.632.290.13%20Accordo%20con%20la%20Comunit%C3%A0%20economica%20europea%20nonch%C3%A8%20i%20suoi%20Stati%20membri%20concernente%20i%20prodotti%E2%80%A6%20%281967%29.md) | Accordo del 30 giugno 1967 fra la Confederazione Svizzera e la Comunità economica europea nonchè i suoi Stati membri concernente i prodotti orologieri |  | 1968-01-01 | 1968-01-01 ([RU 1967 1759](https://fedlex.data.admin.ch/eli/oc/1967/1717_1765_1759)) |
