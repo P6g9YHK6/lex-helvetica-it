@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [5.1.2.6](5.1.2.6%20Legge%20concernente%20l%27assicurazione%20sulla%20responsabilit%C3%A0%20civile%20e%20sugli%20infortuni%20scolastici.md) | Legge concernente l'assicurazione sulla responsabilità civile e sugli infortuni scolastici |  | 1997-02-07 | 1997-02-07 |
 | [5.1.7.3.1](5.1.7.3.1%20Regolamento%20concernente%20il%20riconoscimento%20degli%20attestati%20liceali%20di%20maturit%C3%A0%20%28RRM%29.md) | Regolamento concernente il riconoscimento degli attestati liceali di maturità | RRM | 1995-08-01 | 1995-08-01 |
+| [5.1.7.3.2](5.1.7.3.2%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20d%27insegnamento%20per%20i%20licei.md) | Regolamento concernente il riconoscimento dei diplomi d'insegnamento per i licei |  | 1998-08-01 | 1998-08-01 |
 | [5.1.8.4](5.1.8.4%20Accordo%20intercantonale%20sul%20riconoscimento%20dei%20diplomi%20scolastici%20e%20professionali.md) | Accordo intercantonale del 18 febbraio 1993 sul riconoscimento dei diplomi scolastici e professionali |  | 1995-01-01 | 1995-01-01 |
 | [5.1.8.4.1](5.1.8.4.1%20Decreto%20legislativo%20concernente%20l%E2%80%99adesione%20del%20Canton%20Ticino%20all%E2%80%99Accordo%20intercantonale%E2%80%A6.md) | Decreto legislativo concernente l’adesione del Canton Ticino all’Accordo intercantonale del 18 febbraio 1993 sul riconoscimento dei diplomi scolastici e professionali |  | 1995-03-17 | 1995-03-17 |
