@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [412.10](412.10%20Legge%20federale%20sulla%20formazione%20professionale%20%28Legge%20sulla%20formazione%20professionale%2C%20LFPr%29.md) | Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione professionale, LFPr) | LFPr | 2004-01-01 | 2004-01-01 ([RU 2003 4557](https://fedlex.data.admin.ch/eli/oc/2003/674)) |
+| [412.10](412.10%20Legge%20federale%20sulla%20formazione%20professionale%20%28Legge%20sulla%20formazione%20professionale%2C%20LFPr%29.md) | Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione professionale, LFPr) | LFPr | 2004-01-01 | 2005-01-01 ([RU 2004 4929](https://fedlex.data.admin.ch/eli/oc/2004/745)) |
 | [412.101](412.101%20Ordinanza%20sulla%20formazione%20professionale%20%28OFPr%29.md) | Ordinanza del 19 novembre 2003 sulla formazione professionale (OFPr) | OFPr | 2004-01-01 | 2004-01-01 ([RU 2003 5047](https://fedlex.data.admin.ch/eli/oc/2003/748)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale%20%281998%29.md) | Ordinanza del 30 novembre 1998 sulla maturità professionale |  | 1999-01-01 | 1999-01-01 ([RU 1999 1367](https://fedlex.data.admin.ch/eli/oc/1999/194)) |
 | [412.104.7](412.104.7%20Ordinanza%20concernente%20l%27Istituto%20pedagogico%20svizzero%20di%20formazione%20professionale.md) | Ordinanza del 7 settembre 1983 concernente l'Istituto pedagogico svizzero di formazione professionale |  | 1983-10-01 | 2001-04-01 ([RU 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
