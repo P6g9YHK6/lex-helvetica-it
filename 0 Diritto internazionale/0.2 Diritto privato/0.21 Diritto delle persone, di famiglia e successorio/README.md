@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.211.112.111](0.211.112.111%20Convenzione%20sul%20rilascio%20di%20alcuni%20estratti%20di%20registri%20dello%20stato%20civile%2C%20destinati%E2%80%A6%20%28con%20all.%29.md) | Convenzione del 27 settembre 1956 sul rilascio di alcuni estratti di registri dello stato civile, destinati all'estero (con all.) |  | 1958-11-12 | 2001-10-01 ([RU 2002 570](https://fedlex.data.admin.ch/eli/oc/2002/128)) |
+| [0.211.112.112](0.211.112.112%20Convenzione%20relativa%20al%20rilascio%20di%20estratti%20plurilingue%20di%20atti%20di%20stato%20civile%20%281976%29.md) | Convenzione dell'8 settembre 1976 relativa al rilascio di estratti plurilingue di atti di stato civile |  | 1990-04-18 | 2004-09-13 ([RU 2005 995](https://fedlex.data.admin.ch/eli/oc/2005/113)) |
 | [0.211.112.13](0.211.112.13%20Convenzione%20che%20estende%20la%20competenza%20delle%20autorit%C3%A0%20qualificate%20a%20ricevere%20i%20riconoscimenti%E2%80%A6%20%281961%29.md) | Convenzione del 14 settembre 1961 che estende la competenza delle autorità qualificate a ricevere i riconoscimenti di figli naturali |  | 1964-05-29 | 1990-04-01 ([RU 1990 603](https://fedlex.data.admin.ch/eli/oc/1990/603_603_603)) |
 | [0.211.112.413.6](0.211.112.413.6%20Accordo%20con%20la%20Repubblica%20federale%20di%20Germania%20su%20l%27abolizione%E2%80%A6%20%28con%20Protocollo%20e%20All.%29.md) | Accordo del 4 novembre 1985 tra la Confederazione Svizzera e la Repubblica federale di Germania su l'abolizione della legalizzazione, lo scambio di atti dello stato civile e il rilascio di certificati di capacità al matrimonio (con Protocollo e All.) |  | 1988-07-01 | 1988-07-01 ([RU 1988 1179](https://fedlex.data.admin.ch/eli/oc/1988/1179_1179_1179)) |
 | [0.211.112.416.3](0.211.112.416.3%20Accordo%20con%20la%20Repubblica%20d%27Austria%20su%20l%27abolimento%20della%20legalizzazione%2C%20lo%20scambio%20di%20atti%E2%80%A6%20%28con%20All.%29.md) | Accordo del 26 aprile 1962 tra la Confederazione Svizzera e la Repubblica d'Austria su l'abolimento della legalizzazione, lo scambio di atti dello stato civile e il rilascio di certificati di capacità al matrimonio (con All.) |  | 1963-02-01 | 1976-08-24 ([RU 1976 1705](https://fedlex.data.admin.ch/eli/oc/1976/1705_1705_1705)) |
