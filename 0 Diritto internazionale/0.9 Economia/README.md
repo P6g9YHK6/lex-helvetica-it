@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 49](https://img.shields.io/badge/Atti-49-A3261F)
+![Atti: 50](https://img.shields.io/badge/Atti-50-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [0.91](0.91%20Agricoltura/) | Agricoltura | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="0.91%20Agricoltura/0.916%20Produzione%20agricola/">0.916</a> Produzione agricola (3)</details> |
+| [0.91](0.91%20Agricoltura/) | Agricoltura | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="0.91%20Agricoltura/0.916%20Produzione%20agricola/">0.916</a> Produzione agricola (4)</details> |
 | [0.92](0.92%20Foreste/) | Foreste. Caccia. Pesca | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="0.92%20Foreste/0.922%20Caccia/">0.922</a> Caccia (3)<br>📂 <a href="0.92%20Foreste/0.923%20Pesca/">0.923</a> Pesca (2)</details> |
 | [0.94](0.94%20Commercio/) | Commercio | <details><summary>38 atti, mostra il contenuto</summary>📂 <a href="0.94%20Commercio/0.941%20Moneta/">0.941</a> Moneta. Pesi e misure. Metalli preziosi (1)<br>📂 <a href="0.94%20Commercio/0.946%20Commercio%20con%20l%27estero/">0.946</a> Commercio con l&#x27;estero (37)</details> |
 | [0.97](0.97%20Sviluppo%20e%20cooperazione/) | Sviluppo e cooperazione | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.97%20Sviluppo%20e%20cooperazione/0.970%20Sviluppo%20e%20cooperazione%20in%20generale/">0.970</a> Sviluppo e cooperazione in generale (1)</details> |
