@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.672.917.25](0.672.917.25%20Scambio%20di%20note%20con%20il%20Governo%20belga%20concernente%20l%27imposizione%20delle%20imprese%20di%20navigazione%E2%80%A6%20%281959%29.md) | Scambio di note del 29 giugno 1959 tra il Consiglio federale svizzero e il Governo belga concernente l'imposizione delle imprese di navigazione marittima o aerea in Svizzera e nel Congo belga |  | 1959-06-29 | 1959-06-29 ([RU 1959 619](https://fedlex.data.admin.ch/eli/oc/1959/617_639_619)) |
 | [0.672.919.85](0.672.919.85%20Scambio%20di%20note%20tra%20il%20Governo%20svizzero%20e%20il%20Governo%20brasiliano%20concernente%20l%27imposizione%20delle%E2%80%A6%20%281956%29.md) | Scambio di note del 22 giugno 1956 tra il Governo svizzero e il Governo brasiliano concernente l'imposizione delle imprese di navigazione marittima e aerea |  | 1956-06-22 | 1956-06-22 ([RU 1956 1097](https://fedlex.data.admin.ch/eli/oc/1956/1007_1087_1097)) |
+| [0.672.931.42](0.672.931.42%20Convenzione%20con%20il%20Regno%20di%20Danimarca%20intesa%20a%20evitare%20i%20casi%20di%20doppia%20imposizione%20in%20materia%E2%80%A6%20%281973%29.md) | Convenzione del 23 novembre 1973 tra la Confederazione Svizzera e il Regno di Danimarca intesa a evitare i casi di doppia imposizione in materia di imposte sulle successioni |  | 1974-10-15 | 1974-10-15 ([RU 1974 1719](https://fedlex.data.admin.ch/eli/oc/1974/1719_1719_1719)) |
 | [0.672.933.62](0.672.933.62%20Convenzione%20con%20gli%20Stati%20Uniti%20d%27America%20intesa%20a%20evitare%20i%20casi%20di%20doppia%20imposizione%E2%80%A6%20%281951%29.md) | Convenzione del 9 luglio 1951 tra la Confederazione Svizzera e gli Stati Uniti d'America intesa a evitare i casi di doppia imposizione in materia di imposte sulla massa successoria e sulle quote ereditarie |  | 1952-09-17 | 1952-09-17 ([RU 1952 661](https://fedlex.data.admin.ch/eli/oc/1952/643_659_661)) |
 | [0.672.934.52](0.672.934.52%20Convenzione%20con%20la%20Repubblica%20di%20Finlandia%20intesa%20a%20evitare%20i%20casi%20di%20doppia%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Convenzione del 27 dicembre 1956 tra la Confederazione Svizzera e la Repubblica di Finlandia intesa a evitare i casi di doppia imposizione in materia di imposte sulle successioni (con Protocollo finale) |  | 1957-05-31 | 1957-05-31 ([RU 1957 733](https://fedlex.data.admin.ch/eli/oc/1957/707_713_733)) |
 | [0.672.936.72](0.672.936.72%20Convenzione%20con%20il%20Regno%20Unito%20della%20Gran%20Bretagna%20e%20dell%27Irlanda%20del%20Nord%20intesa%20ad%20attenuare%E2%80%A6%20%281956%29.md) | Convenzione del 12 giugno 1966 tra la Confederazione Svizzera e il Regno Unito della Gran Bretagna e dell'Irlanda del Nord intesa ad attenuare i casi di doppia imposizione in materia di imposte sulle successioni |  | 1957-02-25 | 1957-02-25 ([RU 1957 195](https://fedlex.data.admin.ch/eli/oc/1957/181_185_195)) |
