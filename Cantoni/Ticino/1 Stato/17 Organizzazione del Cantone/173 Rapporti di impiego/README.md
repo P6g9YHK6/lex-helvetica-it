@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -11,4 +11,5 @@
 | [173.120](173.120%20Regolamento%20sul%20rapporto%20d%E2%80%99impiego%20dei%20collaboratori%20personali%20dei%20Consiglieri%20di%20Stato.md) | Regolamento sul rapporto d’impiego dei collaboratori personali dei Consiglieri di Stato |  | 1999-12-10 | 1999-12-10 |
 | [173.170](173.170%20Regolamento%20sul%20personale%20ausiliario%20dello%20Stato%20%28RPASt%29.md) | Regolamento sul personale ausiliario dello Stato | RPASt | 1999-01-01 | 1999-01-01 |
 | [173.180](173.180%20Regolamento%20concernente%20la%20formazione%20continua%20degli%20impiegati.md) | Regolamento concernente la formazione continua degli impiegati |  | 2003-05-02 | 2003-05-02 |
+| [173.210](173.210%20Regolamento%20concernente%20l%E2%80%99assegnazione%20e%20l%E2%80%99uso%20di%20appartamenti%20di%20servizio%20nell%E2%80%99Amministrazione%E2%80%A6.md) | Regolamento concernente l’assegnazione e l’uso di appartamenti di servizio nell’Amministrazione cantonale |  | 2003-10-17 | 2003-10-17 |
 | [173.550](173.550%20Regolamento%20sull%E2%80%99assicurazione%20del%20personale%20dello%20Stato%20e%20dei%20docenti%20contro%20gli%20infortuni.md) | Regolamento sull’assicurazione del personale dello Stato e dei docenti contro gli infortuni |  | 1996-01-01 | 1996-01-01 |
