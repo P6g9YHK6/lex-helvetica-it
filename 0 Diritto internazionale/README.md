@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 118](https://img.shields.io/badge/Atti-118-A3261F)
+![Atti: 119](https://img.shields.io/badge/Atti-119-A3261F)
 
 ## Settori
 
@@ -12,7 +12,7 @@
 | [0.2](0.2%20Diritto%20privato/) | Diritto privato - Procedura civile - Esecuzione | <details><summary>10 atti, mostra il contenuto</summary>📂 <a href="0.2%20Diritto%20privato/0.21%20Diritto%20delle%20persone%2C%20di%20famiglia%20e%20successorio/">0.21</a> Diritto delle persone, di famiglia e successorio. Diritti reali (3)<br>📂 <a href="0.2%20Diritto%20privato/0.23%20Propriet%C3%A0%20intellettuale/">0.23</a> Proprietà intellettuale (2)<br>📂 <a href="0.2%20Diritto%20privato/0.27%20Procedura%20civile/">0.27</a> Procedura civile (5)</details> |
 | [0.3](0.3%20Diritto%20penale/) | Diritto penale - Assistenza giudiziaria | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="0.3%20Diritto%20penale/0.35%20Assistenza%20giudiziaria/">0.35</a> Assistenza giudiziaria. Estradizione (6)</details> |
 | [0.4](0.4%20Scuola/) | Scuola - Scienza - Cultura | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.4%20Scuola/0.41%20Scuola/">0.41</a> Scuola (1)</details> |
-| [0.5](0.5%20Guerra%20e%20neutralit%C3%A0/) | Guerra e neutralità | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="0.5%20Guerra%20e%20neutralit%C3%A0/0.51%20Difesa%20militare/">0.51</a> Difesa militare (3)</details> |
+| [0.5](0.5%20Guerra%20e%20neutralit%C3%A0/) | Guerra e neutralità | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="0.5%20Guerra%20e%20neutralit%C3%A0/0.51%20Difesa%20militare/">0.51</a> Difesa militare (4)</details> |
 | [0.6](0.6%20Finanze/) | Finanze | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="0.6%20Finanze/0.63%20Dogane/">0.63</a> Dogane (5)</details> |
 | [0.7](0.7%20Lavori%20pubblici/) | Lavori pubblici - Energie - Trasporti e comunicazioni | <details><summary>29 atti, mostra il contenuto</summary>📂 <a href="0.7%20Lavori%20pubblici/0.72%20Lavori%20pubblici/">0.72</a> Lavori pubblici (4)<br>📂 <a href="0.7%20Lavori%20pubblici/0.74%20Trasporti%20e%20comunicazioni/">0.74</a> Trasporti e comunicazioni (21)<br>📂 <a href="0.7%20Lavori%20pubblici/0.78%20Poste%20e%20telecomunicazioni/">0.78</a> Poste e telecomunicazioni (4)</details> |
 | [0.8](0.8%20Sanit%C3%A0/) | Sanità - Lavoro - Sicurezza sociale | <details><summary>13 atti, mostra il contenuto</summary>📂 <a href="0.8%20Sanit%C3%A0/0.81%20Sanit%C3%A0/">0.81</a> Sanità (10)<br>📂 <a href="0.8%20Sanit%C3%A0/0.85%20Assistenza/">0.85</a> Assistenza (3)</details> |
