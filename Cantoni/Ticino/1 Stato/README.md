@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
+| [12](12%20Rapporti%20con%20Confederazione%20e%20Cantoni/) | Rapporti con Confederazione e Cantoni | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="12%20Rapporti%20con%20Confederazione%20e%20Cantoni/120.200%20Convenzione%20sulla%20Conferenza%20dei%20Governi%20cantonali.md">120.200</a> Convenzione sulla Conferenza dei Governi cantonali</details> |
 | [13](13%20Rapporti%20con%20l%27estero/) | Rapporti con l'estero | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="13%20Rapporti%20con%20l%27estero/130.100%20Decreto%20legislativo%20concernente%20lo%20stanziamento%20di%20un%20credito%20quadro%20per%20la%20cooperazione%E2%80%A6.md">130.100</a> Decreto legislativo concernente lo stanziamento di un credito quadro per la cooperazione transfrontaliera</details> |
 | [17](17%20Organizzazione%20del%20Cantone/) | Organizzazione del Cantone | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="17%20Organizzazione%20del%20Cantone/172%20Consiglio%20di%20Stato/">172</a> Consiglio di Stato (1)<br>📂 <a href="17%20Organizzazione%20del%20Cantone/177%20Tribunali/">177</a> Tribunali (2)</details> |
 | [18](18%20Comuni%2C%20patriziati/) | Comuni, patriziati | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="18%20Comuni%2C%20patriziati/183%20Cooperazione%20intercomunale/">183</a> Cooperazione intercomunale (1)</details> |
