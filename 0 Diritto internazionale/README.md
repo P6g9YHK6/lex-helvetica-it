@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [0.1](0.1%20Diritto%20internazionale%20pubblico%20generale/) | Diritto internazionale pubblico generale | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="0.1%20Diritto%20internazionale%20pubblico%20generale/0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/">0.13</a> Confederazione, Cantoni e Stati finitimi (2)<br>📂 <a href="0.1%20Diritto%20internazionale%20pubblico%20generale/0.14%20Cittadinanza/">0.14</a> Cittadinanza. Domicilio e dimora (2)</details> |
+| [0.1](0.1%20Diritto%20internazionale%20pubblico%20generale/) | Diritto internazionale pubblico generale | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="0.1%20Diritto%20internazionale%20pubblico%20generale/0.13%20Confederazione%2C%20Cantoni%20e%20Stati%20finitimi/">0.13</a> Confederazione, Cantoni e Stati finitimi (2)<br>📂 <a href="0.1%20Diritto%20internazionale%20pubblico%20generale/0.14%20Cittadinanza/">0.14</a> Cittadinanza. Domicilio e dimora (3)</details> |
 | [0.2](0.2%20Diritto%20privato/) | Diritto privato - Procedura civile - Esecuzione | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.2%20Diritto%20privato/0.21%20Diritto%20delle%20persone%2C%20di%20famiglia%20e%20successorio/">0.21</a> Diritto delle persone, di famiglia e successorio. Diritti reali (1)</details> |
 | [0.6](0.6%20Finanze/) | Finanze | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.6%20Finanze/0.63%20Dogane/">0.63</a> Dogane (1)</details> |
 | [0.7](0.7%20Lavori%20pubblici/) | Lavori pubblici - Energie - Trasporti e comunicazioni | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="0.7%20Lavori%20pubblici/0.74%20Trasporti%20e%20comunicazioni/">0.74</a> Trasporti e comunicazioni (2)</details> |
