@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 90](https://img.shields.io/badge/Atti-90-A3261F)
+![Atti: 91](https://img.shields.io/badge/Atti-91-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.831.102](0.831.102%20Convenzione%20n.%20102%20concernente%20le%20norme%20minime%20della%20sicurezza%20sociale%20%28con%20All.%29.md) | Convenzione n. 102 del 28 giugno 1952 concernente le norme minime della sicurezza sociale (con All.) |  | 1978-10-18 | 2002-01-21 ([RU 2002 2661](https://fedlex.data.admin.ch/eli/oc/2002/367)) |
+| [0.831.104](0.831.104%20Codice%20Europeo%20di%20Sicurezza%20sociale%20%28con%20All.%20e%20Addenda%29.md) | Codice Europeo di Sicurezza sociale, del 16 aprile 1964 (con All. e Addenda) |  | 1978-09-17 | 2004-08-27 ([RU 1978 1491](https://fedlex.data.admin.ch/eli/oc/1978/1491_1491_1491)) |
 | [0.831.107](0.831.107%20Accordo%20relativo%20alla%20sicurezza%20sociale%20dei%20battellieri%20del%20Reno%20adottato%20dalla%20Conferenza%E2%80%A6%20%28con%20All.%29.md) | Accordo del 30 novembre 1979 relativo alla sicurezza sociale dei battellieri del Reno adottato dalla Conferenza governativa incaricata della revisione dell'Accordo del 13 febbraio 1961 relativo alla sicurezza sociale dei battellieri del Reno (riveduto) (con All.) |  | 1987-12-01 | 1993-04-14 ([RU 1988 419](https://fedlex.data.admin.ch/eli/oc/1988/419_419_419)) |
 | [0.831.107.1](0.831.107.1%20Accordo%20amministrativo%20sulle%20modalit%C3%A0%20applicative%20dell%27Accordo%20relativo%20alla%20sicurezza%20sociale%E2%80%A6%20%281987%29.md) | Accordo amministrativo del 26 novembre 1987 sulle modalità applicative dell'Accordo del 30 novembre 1979 relativo alla sicurezza sociale dei battellieri del Reno (con allegati) |  | 1987-12-01 | 1987-12-01 ([RU 1991 534](https://fedlex.data.admin.ch/eli/oc/1991/534_534_534)) |
 | [0.831.108](0.831.108%20Convenzione%20europea%20concernente%20la%20protezione%20sociale%20degli%20agricoltori%20%28con%20All.%29.md) | Convenzione europea del 6 maggio 1974 concernente la protezione sociale degli agricoltori (con All.) |  | 1977-06-17 | 1989-07-01 ([RU 1975 2239](https://fedlex.data.admin.ch/eli/oc/1975/2240_2239_2239)) |
