@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20030801/it"
-version_date: "2003-08-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20040208/it"
+version_date: "2004-02-08"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,9 +13,9 @@ source_format: "doc"
 
 # Costituzione federale della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 15 luglio 2003)
+del 18 aprile 1999 (Stato 11 maggio 2004)
 
-Preambolo
+## Preambolo
 
 In nome di Dio Onnipotente,
 
@@ -31,9 +31,9 @@ Coscienti delle acquisizioni comuni nonché delle loro responsabilità verso le 
 
 Consci che libero è soltanto chi usa della sua libertà e che la forza di un popolo si commisura al benessere dei più deboli dei suoi membri,
 
-*si sono dati la presente Costituzione*[^preamble-1]*:*
+*si sono dati la presente Costituzione*[^preambolo-1]*:*
 
-[^preamble-1]: Accettata nella votazione popolare del 18 aprile 1999 (DF del 18 dic. 1998, DCF dell’11 ago. 1999 – RU 1999 2556; FF 1997 I 1, 1999 151 4968).
+[^preambolo-1]: Accettata nella votazione popolare del 18 aprile 1999 (DF del 18 dic. 1998, DCF dell’11 ago. 1999 – RU 1999 2556; FF 1997 I 1, 1999 151 4968).
 
 ## Titolo primo: Disposizioni generali
 
@@ -591,7 +591,7 @@ La Confederazione e i Cantoni operano a favore di un rapporto durevolmente equil
 
 #### Art. 74 Protezione dell’ambiente <a id="art-74"></a>
 
-<sup>1</sup> La Confederazione emana prescrizioni sulla protezione dell’uomo e del suo ambiente naturale da effetti nocivi o molesti.
+<sup>1</sup> La Confederazione emana prescrizioni sulla protezione dell’uomo e del suo <br>ambiente naturale da effetti nocivi o molesti.
 
 <sup>2</sup> Si adopera per impedire tali effetti. I costi delle misure di prevenzione e rimozione sono a carico di chi li ha causati.
 
@@ -824,7 +824,7 @@ La legislazione nel campo dell’energia nucleare compete alla Confederazione.
 
 <sup>2</sup> La Banca nazionale svizzera, in quanto banca centrale indipendente, conduce una politica monetaria nell’interesse generale del Paese; è amministrata con la collaborazione e sotto la vigilanza della Confederazione.
 
-<sup>3</sup> La Banca nazionale costituisce sufficienti riserve monetarie attingendo ai suoi proventi; parte di tali riserve è costituita in oro.
+<sup>3</sup> La Banca nazionale costituisce sufficienti riserve monetarie attingendo ai suoi <br>proventi; parte di tali riserve è costituita in oro.
 
 <sup>4</sup> L’utile netto della Banca nazionale spetta per almeno due terzi ai Cantoni.
 
@@ -1094,7 +1094,17 @@ Gli indigenti sono assistiti dal loro Cantone di domicilio. La Confederazione di
 - b. per migliorie nell’esecuzione delle pene e delle misure;
 - c. per istituzioni dove vengono eseguite misure educative nei confronti di fanciulli, adolescenti e giovani adulti.
 
-[^art_123diritto-1]: Accettato nella votazione popolare del 12 mar. 2000 e in vigore dal 1° apr. 2003 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002 – RU 2002 3148 3147; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
+[^art_123diritto-1]: Accettato nella votazione popolare del 12 mar. 2000 ed in vigore dal 1° apr. 2003 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002 – RU 2002 3148 3147; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
+
+##### Art. 123*a*[^art_123a-1] <a id="art-123a"></a>
+
+<sup>1</sup> Considerato il forte rischio di ricaduta, il criminale sessuomane o violento che nelle perizie necessarie alla formulazione della sentenza è stato definito estremamente pericoloso e classificato come refrattario alla terapia deve essere internato a vita. Liberazioni anticipate e permessi di libera uscita sono esclusi.
+
+<sup>2</sup> È possibile redigere nuove perizie solo qualora nuove conoscenze scientifiche permettano di dimostrare che il criminale può essere curato e dunque non rappresenta più alcun pericolo per la collettività. Se sulla base di queste nuove perizie è posta fine all’internamento, la responsabilità per una ricaduta è assunta dall’autorità che ha posto fine all’internamento.
+
+<sup>3</sup> Tutte le perizie necessarie al giudizio del criminale sessuomane o violento devono essere redatte da almeno due periti esperti reciprocamente indipendenti e tenendo conto di tutti gli elementi importanti per il giudizio.
+
+[^art_123a-1]: Accettato nella votazione popolare dell’8 feb. 2004 (DF del 20 giu. 2003, DCF del 21 apr. 2004 – RU 2004 2341; FF 2000 2947, 2001 3063, 2003 3833, 2004 1935).
 
 ##### Art. 124 Aiuto alle vittime di reati <a id="art-124"></a>
 
@@ -1243,9 +1253,9 @@ I partiti partecipano alla formazione dell’opinione e della volontà popolari.
 
 <sup>5</sup> …
 
-<sup>6</sup> Popolo e Cantoni votano nel contempo sull’iniziativa e sul controprogetto. I votanti possono approvare entrambi i testi. ...
+<sup>6</sup> Popolo e Cantoni votano nel contempo sull’iniziativa e sul controprogetto. ...
 
-[^art_139-2]: Queste disposizioni restano per il momento applicabili e l’iniziativa presentata in forma di proposta generica è ancora possibile (vedi cifra II del DF 19 giu. 2003 – RU 2003 1853).
+[^art_139-2]: Queste disposizioni restano per il momento applicabili e l’iniziativa presentata in forma di proposta generica è ancora possibile (vedi cifra II del DF 19 giu. 2003 – RU 2003 1953).
 
 #### Art. 139*a*[^art_139a-1] <a id="art-139a"></a>
 
@@ -1646,7 +1656,7 @@ Il Consiglio federale sottopone all’Assemblea federale disegni di atti legisla
 
 <sup>2</sup> Approva gli atti normativi dei Cantoni laddove l’esecuzione del diritto federale lo richieda.
 
-<sup>3</sup> Può sollevare reclamo contro i trattati intercantonali o contro quelli dai Cantoni con l’estero.
+<sup>3</sup> Può sollevare reclamo contro i trattati intercantonali o contro quelli conclusi dai Cantoni con l’estero.
 
 <sup>4</sup> Provvede all’osservanza del diritto federale nonché delle costituzioni cantonali e dei trattati intercantonali e prende le misure necessarie.
 
@@ -1828,7 +1838,7 @@ Per non oltre dieci anni dall’entrata in vigore della presente Costituzione, i
 
 <sup>1</sup> Sino all’entrata in vigore della nuova legislazione federale, il Consiglio federale disciplina i particolari.
 
-<sup>2</sup> Il giorno della festa nazionale non è computato nel numero dei giorni festivi secondo l’articolo 18 capoverso 2 della legge sul lavoro[^art_196disposizioni-3].
+<sup>2</sup> Il giorno della festa nazionale non è computato nel numero dei giorni festivi <br>secondo l’articolo 18 capoverso 2 della legge del 13 marzo 1944[^art_196disposizioni-3] sul lavoro.
 
 10\. Disposizione transitoria dell’art. 112 (Assicurazione per la vecchiaia, i superstiti e l’invalidità)
 
@@ -1859,7 +1869,7 @@ Gli assicurati che appartengono alla generazione d’entrata e che non dispongon
 
 <sup>8</sup> Le Camere federali decidono in merito alle proposte del Consiglio federale durante la stessa sessione e pongono in vigore la loro decisione conformemente all’articolo 165 della Costituzione federale; esse sono vincolate dall’importo di risparmio fissato dal Consiglio federale conformemente al capoverso 6.
 
-<sup>9</sup> Se, nell’ambito di un esercizio ulteriore, l’eccedenza di uscite supera nuovamente del 2 per cento le entrate, l’importo eccedentario va ricondotto a questo tasso nel corso dell’esercizio successivo. Se la congiuntura economica lo richiede, l’Assemblea federale può, mediante ordinanza, prorogare il termine di due anni al massimo. Per il resto, si applica la procedura di cui ai capoversi 4-8.
+<sup>9</sup> Se, nell’ambito di un esercizio ulteriore, l’eccedenza di uscite supera nuovamente del 2 per cento le entrate, l’importo eccedentario va ricondotto a questo tasso nel corso dell’esercizio successivo. Se la congiuntura economica lo richiede, l’Assemblea federale può, mediante ordinanza, prorogare il termine di due anni al massimo. Per il resto, si applica la procedura di cui ai capoversi 4–8.
 
 <sup>10</sup> La presente disposizione resta in vigore sino alla sua sostituzione tramite misure costituzionali volte a limitare il disavanzo e l’indebitamento.
 
@@ -1955,37 +1965,41 @@ Fino all’entrata in vigore del nuovo ordinamento della perequazione finanziari
 
 Data dell’entrata in vigore: 1 gennaio 2000[^art_197disposizioni-3]
 
-Disposizioni finali del Decreto federale 18 dicembre 1998
+[^art_197disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
+[^art_197disposizioni-2]: RS 0.120
+[^art_197disposizioni-3]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784)
+
+### Disposizioni finali del Decreto federale 18 dicembre 1998
 
 II
 
-<sup>1</sup> La Costituzione federale della Confederazione Svizzera del 29 maggio 1874[^art_197disposizioni-4] è abrogata.
+1 La Costituzione federale della Confederazione Svizzera del 29 maggio 1874[^disposizioni_finali_del_decreto_federale-1] è abrogata.
 
-<sup>2</sup> Le seguenti disposizioni della Costituzione federale abrogata che devono essere trasposte a livello di legge rimangono nondimeno applicabili fino all’entrata in vigore delle pertinenti disposizioni legislative:
+2 Le seguenti disposizioni della Costituzione federale abrogata che devono essere trasposte a livello di legge rimangono nondimeno applicabili fino all’entrata in vigore delle pertinenti disposizioni legislative:
 
-a. Art. 32quater cpv. 6[^art_197disposizioni-5]
+a. Art. 32quater cpv. 6[^disposizioni_finali_del_decreto_federale-2]
 
 Per le bevande spiritose sono vietati il commercio ambulante e ogni forma di vendita girovaga.
 
-b. Art. 36quinquies cpv. 1 primo periodo, 2 dal secondo all’ultimo periodo, e 4 secondo periodo[^art_197disposizioni-6]
+b. Art. 36quinquies cpv. 1 primo periodo, 2 dal secondo all’ultimo periodo, e 4 secondo periodo[^disposizioni_finali_del_decreto_federale-3]
 
-<sup>1</sup> La Confederazione riscuote, per l’utilizzazione delle strade nazionali di prima e seconda classe, una tassa annuale di 40 franchi sui veicoli a motore e sui rimorchi immatricolati in Svizzera o all’estero, il cui peso complessivo non superi le 3,5 <br>tonnellate. ...
+1 La Confederazione riscuote, per l’utilizzazione delle strade nazionali di prima e seconda classe, una tassa annuale di 40 franchi sui veicoli a motore e sui rimorchi immatricolati in Svizzera o all’estero, il cui peso complessivo non superi le 3,5 tonnellate. ...
 
-<sup>2</sup> ... [Il Consiglio federale] Può esentare dalla tassa determinati veicoli e prevedere disposizioni speciali, segnatamente per gli spostamenti nelle zone di confine. Queste disposizioni non devono privilegiare i veicoli immatricolati all’estero. Il Consiglio federale può prevedere multe in casi di contravvenzione. I Cantoni prelevano la <br>tassa sui veicoli immatricolati in Svizzera e sorvegliano l’osservanza delle prescrizioni per tutti i veicoli.
+2 ... [Il Consiglio federale] Può esentare dalla tassa determinati veicoli e prevedere disposizioni speciali, segnatamente per gli spostamenti nelle zone di confine. Queste disposizioni non devono privilegiare i veicoli immatricolati all’estero. Il Consiglio federale può prevedere multe in casi di contravvenzione. I Cantoni prelevano la tassa sui veicoli immatricolati in Svizzera e sorvegliano l’osservanza delle prescrizioni per tutti i veicoli.
 
-<sup>4</sup> ... Essa [la tassa] può anche essere applicata ad altre categorie di veicoli che non sono assoggettati alla tassa sul traffico pesante.
+4 ... Essa [la tassa] può anche essere applicata ad altre categorie di veicoli che non sono assoggettati alla tassa sul traffico pesante.
 
-c. Art. 121bis cpv. 1, 2 e 3 primo e secondo periodo[^art_197disposizioni-7]
+c. Art. 121bis cpv. 1, 2 e 3 primo e secondo periodo[^disposizioni_finali_del_decreto_federale-4]
 
-<sup>1</sup> Se l’Assemblea federale adotta un controprogetto, ai votanti sono poste sulla stessa scheda tre domande. Ogni votante può dichiarare senza riserve:
+1 Se l’Assemblea federale adotta un controprogetto, ai votanti sono poste sulla stessa scheda tre domande. Ogni votante può dichiarare senza riserve:
 
 - 1. se preferisce l’iniziativa popolare al diritto vigente;
 - 2. se preferisce il controprogetto al diritto vigente;
 - 3. quale dei due testi dovrà entrare in vigore nel caso in cui Popolo e Cantoni li abbiano preferiti entrambi al diritto vigente.
 
-<sup>2</sup> La maggioranza assoluta è accertata separatamente per ogni domanda. Non è tenuto conto delle domande lasciate senza risposta.
+2 La maggioranza assoluta è accertata separatamente per ogni domanda. Non è tenuto conto delle domande lasciate senza risposta.
 
-<sup>3</sup> Se risultano accettati sia l’iniziativa sia il controprogetto, è determinante l’esito della terza domanda. Entra in vigore il testo che, secondo le risposte a questa domanda, ha raccolto il maggior numero di voti del Popolo e dei Cantoni. ...
+3 Se risultano accettati sia l’iniziativa sia il controprogetto, è determinante l’esito della terza domanda. Entra in vigore il testo che, secondo le risposte a questa domanda, ha raccolto il maggior numero di voti del Popolo e dei Cantoni. ...
 
 III
 
@@ -1993,9 +2007,9 @@ L’Assemblea federale adeguerà formalmente alla nuova Costituzione federale le
 
 IV
 
-<sup>1</sup> Il presente decreto sottostà al voto del Popolo e dei Cantoni.
+1 Il presente decreto sottostà al voto del Popolo e dei Cantoni.
 
-<sup>2</sup> L’Assemblea federale ne determina l’entrata in vigore.
+2 L’Assemblea federale ne determina l’entrata in vigore.
 
 Indice analitico
 
@@ -2582,6 +2596,8 @@ Creatura 120
 
 Creazione di occasioni di lavoro 100
 
+Criminale sessuomane o violento 123*a*
+
 Cultura 69
 
 Cure 41
@@ -2705,7 +2721,7 @@ Diritto
 - – di voto in materia cantonale e comunale 39
 - – in generale 5
 - – internazionale 5, 139, 139*a*, 141*a*, 191, 193, 194
-- – penale 123
+- – penale 123, 123*a*
 
 Diritto federale
 
@@ -3147,6 +3163,8 @@ Interdizione 136
 Interesse, pubblico 5, 36
 
 Interessi dei Cantoni 45, 54, 55
+
+Internato a vita 123*a*
 
 Interventi su animali vivi 80
 
@@ -4328,10 +4346,7 @@ Zugo 1
 
 Zurigo 1
 
-[^art_197disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
-[^art_197disposizioni-2]: RS 0.120
-[^art_197disposizioni-3]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784)
-[^art_197disposizioni-4]: [RS 1 3; RU 1949 1544 art. 2, 1951 619 art. 2, 1957 1065 art. 2, 1958 375 art. 2 804 art. 2 806 art. 2, 1959 234 art. 2 933 art. 2, 1961 498 art. 2, 1962 803 art. 2 1717 art. 2 1888, 1964 93 art. 2, 1966 1714 art. 2, 1969 1267 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1681 art. 2 1684 art. 2, 1973 429 art. 2 n. I a IV 1049 art. 2 1455, 1974 721 art. 2 n. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578 n. I e II, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025 n. I e II, 1026 n. I e II 1648, 1987 282 art. 2 cpv. 2 1125, 1988 art. 1, cpv. 2, 1991 246 247 art. 1, cpv. 2 1122 1578, 1992 1579 art. 2, cpv. 2, 1993 3040 3041 art. 1, cpv. 2, 1994 258 n. I e II 263 n. I e II 265 267 n. II 1096 1097 1099 1101 art. 1, cpv. 2, 1995 1455, 1996 1490 a 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
-[^art_197disposizioni-5]: Art. 105
-[^art_197disposizioni-6]: Art. 86 cpv. 2
-[^art_197disposizioni-7]: Art. 139 cpv. 6
+[^disposizioni_finali_del_decreto_federale-1]: [RS 1 3; RU 1949 1544 art. 2, 1951 619 art. 2, 1957 1065 art. 2, 1958 375 art. 2 804 art. 2 806 art. 2, 1959 234 art. 2 933 art. 2, 1961 498 art. 2, 1962 803 art. 2 1717 art. 2 1888, 1964 93 art. 2, 1966 1714 art. 2, 1969 1267 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1681 art. 2 1684 art. 2, 1973 429 art. 2 n. I a IV 1049 art. 2 1455, 1974 721 art. 2 n. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578 n. I e II, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025 n. I e II, 1026 n. I e II 1648, 1987 282 art. 2 cpv. 2 1125, 1988 art. 1, cpv. 2, 1991 246 247 art. 1, cpv. 2 1122 1578, 1992 1579 art. 2, cpv. 2, 1993 3040 3041 art. 1, cpv. 2, 1994 258 n. I e II 263 n. I e II 265 267 n. II 1096 1097 1099 1101 art. 1, cpv. 2, 1995 1455, 1996 1490 a 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
+[^disposizioni_finali_del_decreto_federale-2]: Art. 105
+[^disposizioni_finali_del_decreto_federale-3]: Art. 86 cpv. 2
+[^disposizioni_finali_del_decreto_federale-4]: Art. 139 cpv. 6
