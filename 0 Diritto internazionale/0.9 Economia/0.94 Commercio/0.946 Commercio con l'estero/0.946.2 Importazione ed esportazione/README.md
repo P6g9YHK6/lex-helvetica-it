@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 80](https://img.shields.io/badge/Atti-80-A3261F)
+![Atti: 81](https://img.shields.io/badge/Atti-81-A3261F)
 
 ## Atti
 
@@ -61,6 +61,7 @@
 | [0.946.294.545](0.946.294.545%20Accordo%20con%20la%20Repubblica%20Italiana%20concernente%20il%20regolamento%20dei%20rapporti%20d%27assicurazione%E2%80%A6%20%281947%29.md) | Accordo del 9 luglio 1947 tra la Confederazione Svizzera e la Repubblica Italiana concernente il regolamento dei rapporti d'assicurazione e di riassicurazione tra i due Paesi |  | 1947-07-09 | 1947-07-09 ([RU 63 822](https://fedlex.data.admin.ch/eli/oc/63/816_822_822)) |
 | [0.946.294.671](0.946.294.671%20Accordo%20di%20commercio%20e%20cooperazione%20economica%20con%20il%20Regno%20Hascemita%20di%20Giordania%20%281976%29.md) | Accordo di commercio e cooperazione economica dell'11 novembre 1976 tra la Confederazione Svizzera e il Regno Hascemita di Giordania |  | 1977-04-28 | 1977-04-28 ([RU 1977 804](https://fedlex.data.admin.ch/eli/oc/1977/804_804_804)) |
 | [0.946.295.231](0.946.295.231%20Accordo%20concernente%20il%20commercio%2C%20la%20protezione%20degli%20investimenti%E2%80%A6%20%28con%20Scambio%20di%20lettere%29.md) | Accordo del 17 marzo 1964 concernente il commercio, la protezione degli investimenti e la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica Malgascia (con Scambio di lettere) |  | 1966-03-31 | 1966-03-31 ([RU 1966 1443](https://fedlex.data.admin.ch/eli/oc/1966/1405_1455_1443)) |
+| [0.946.295.411](0.946.295.411%20Accordo%20di%20commercio%20e%20di%20cooperazione%20economica%20con%20la%20Repubblica%20del%20Mali%20%281978%29.md) | Accordo di commercio e di cooperazione economica dell'8 marzo 1978 tra la Confederazione Svizzera e la Repubblica del Mali |  | 1979-04-06 | 1979-04-06 ([RU 1979 843](https://fedlex.data.admin.ch/eli/oc/1979/843_843_843)) |
 | [0.946.295.491](0.946.295.491%20Protocollo%20concernente%20la%20clausola%20della%20nazione%20pi%C3%B9%20favorita%20con%20il%20Marocco%20%281957%29.md) | Protocollo del 29 agosto 1957 concernente la clausola della nazione più favorita tra la Svizzera e il Marocco |  | 1957-08-29 | 1957-08-29 ([RU 1958 277](https://fedlex.data.admin.ch/eli/oc/1958/265_271_277)) |
 | [0.946.295.581](0.946.295.581%20Accordo%20di%20commercio%2C%20promovimento%20e%20protezione%20degli%20investimenti%20e%20di%20cooperazione%20economica%E2%80%A6%20%281976%29.md) | Accordo di commercio, promovimento e protezione degli investimenti e di cooperazione economica e tecnica del 9 settembre 1976 tra la Confederazione Svizzera e la Repubblica Islamica di Mauritania |  | 1978-05-30 | 1978-05-30 ([RU 1978 1197](https://fedlex.data.admin.ch/eli/oc/1978/1197_1197_1197)) |
 | [0.946.295.631](0.946.295.631%20Accordo%20commerciale%20con%20gli%20Stati%20Uniti%20del%20Messico%20%281950%29.md) | Accordo commerciale del 2 settembre 1950 tra la Confederazione Svizzera e gli Stati Uniti del Messico |  | 1950-09-02 | 1950-09-02 ([RU 1950 877](https://fedlex.data.admin.ch/eli/oc/1950/883_915_877)) |
