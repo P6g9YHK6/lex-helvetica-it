@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Settori
 
@@ -12,3 +12,4 @@
 | [545](545%20Assicurazione%20contro%20la%20disoccupazione%2C%20collocamento/) | Assicurazione contro la disoccupazione, collocamento | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="545%20Assicurazione%20contro%20la%20disoccupazione%2C%20collocamento/545.280%20Regolamento%20della%20Cassa%20di%20disoccupazione.md">545.280</a> Regolamento della Cassa di disoccupazione</details> |
 | [546](546%20Assistenza%20sociale%20pubblica/) | Assistenza sociale pubblica | <details><summary>4 atti, mostra il contenuto</summary>📄 <a href="546%20Assistenza%20sociale%20pubblica/546.100%20Legge%20sull%27assistenza%20sociale%20pubblica%20nel%20Cantone%20dei%20Grigioni.md">546.100</a> Legge sull&#x27;assistenza sociale pubblica nel Cantone dei Grigioni<br>📄 <a href="546%20Assistenza%20sociale%20pubblica/546.260%20Ordinanza%20d%27esecuzione%20della%20legge%20cantonale%20sull%27assistenza%20alle%20persone%20nel%20bisogno.md">546.260</a> Ordinanza d&#x27;esecuzione della legge cantonale sull&#x27;assistenza alle persone nel bisogno<br>📄 <a href="546%20Assistenza%20sociale%20pubblica/546.380%20Ordinanza%20per%20il%20fondo%20di%20Winkelried%20di%20militi%20grigioni.md">546.380</a> Ordinanza per il fondo di Winkelried di militi grigioni<br>📄 <a href="546%20Assistenza%20sociale%20pubblica/546.500%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sui%20consultori%20di%20gravidanza.md">546.500</a> Ordinanza d&#x27;esecuzione della legge federale sui consultori di gravidanza</details> |
 | [548](548%20Protezione%20della%20famiglia/) | Protezione della famiglia | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="548%20Protezione%20della%20famiglia/548.130%20Convenzione%20intercantonale%20sulla%20competenza%20delle%20Casse%20per%20assegni%20familiari.md">548.130</a> Convenzione intercantonale del 20 febbraio 1989 sulla competenza delle Casse per assegni familiari</details> |
+| [549](549%20Protezione%20delle%20vittime%20di%20reati/) | Protezione delle vittime di reati | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="549%20Protezione%20delle%20vittime%20di%20reati/549.100%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20concernente%20l%27aiuto%20alle%20vittime%20di%20reati%20%28OE%20della%20LAV%29.md">549.100</a> Ordinanza d&#x27;esecuzione della legge federale concernente l&#x27;aiuto alle vittime di reati</details> |
