@@ -1,0 +1,11 @@
+# 📂 RS 946.23: Sanzioni internazionali
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [946.231](946.231%20Legge%20federale%20sull%27applicazione%20di%20sanzioni%20internazionali%20%28Legge%20sugli%20embarghi%2C%20LEmb%29.md) | Legge federale del 22 marzo 2002 sull'applicazione di sanzioni internazionali (Legge sugli embarghi, LEmb) | LEmb | 2003-01-01 | 2003-01-01 ([RU 2002 3673](https://fedlex.data.admin.ch/eli/oc/2002/564)) |
