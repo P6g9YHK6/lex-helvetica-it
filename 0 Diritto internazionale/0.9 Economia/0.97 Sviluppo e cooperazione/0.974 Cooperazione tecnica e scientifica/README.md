@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 35](https://img.shields.io/badge/Atti-35-A3261F)
+![Atti: 36](https://img.shields.io/badge/Atti-36-A3261F)
 
 ## Settori
 
@@ -40,6 +40,7 @@
 | [0.974.258.1](0.974.258.1%20Accordo%20di%20cooperazione%20tecnica%20con%20il%20Governo%20del%20Regno%20del%20Nepal%20%281972%29.md) | Accordo di cooperazione tecnica del 18 agosto 1972 tra il Consiglio federale svizzero e il Governo del Regno del Nepal |  | 1973-03-06 | 1973-03-06 ([RU 1973 888](https://fedlex.data.admin.ch/eli/oc/1973/887_887_888)) |
 | [0.974.258.5](0.974.258.5%20Accordo%20quadro%20con%20il%20Governo%20della%20Repubblica%20di%20Nicaragua%20%281994%29.md) | Accordo quadro del 12 aprile 1994 tra il Consiglio federale svizzero e il Governo della Repubblica di Nicaragua |  | 1994-04-12 | 1994-04-12 ([RU 2002 3558](https://fedlex.data.admin.ch/eli/oc/2002/533)) |
 | [0.974.258.92](0.974.258.92%20Accordo%20di%20cooperazione%20tecnica%20con%20la%20Repubblica%20del%20Niger%20%281978%29.md) | Accordo di cooperazione tecnica del 7 agosto 1978 tra la Confederazione Svizzera e la Repubblica del Niger |  | 1978-08-07 | 1978-08-07 ([RU 1978 1573](https://fedlex.data.admin.ch/eli/oc/1978/1573_1573_1573)) |
+| [0.974.262.1](0.974.262.1%20Accordo%20con%20il%20Governo%20della%20Repubblica%20dell%27Uzbekistan%20concernente%20la%20cooperazione%20tecnica%E2%80%A6%20%282002%29.md) | Accordo del 20 settembre 2002 tra il Consiglio federale svizzero e il Governo della Repubblica dell'Uzbekistan concernente la cooperazione tecnica e finanziaria e l'aiuto umanitario |  | 2003-05-15 | 2003-05-15 ([RU 2003 3509](https://fedlex.data.admin.ch/eli/oc/2003/497)) |
 | [0.974.262.3](0.974.262.3%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20islamica%20del%20Pakistan%20%281966%29.md) | Accordo di cooperazione tecnica e scientifica del 24 novembre 1966 tra la Confederazione Svizzera e la Repubblica islamica del Pakistan |  | 1967-05-25 | 1967-05-25 ([RU 1967 1155](https://fedlex.data.admin.ch/eli/oc/1967/1121_1161_1155)) |
 | [0.974.263.2](0.974.263.2%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%E2%80%A6%20%281971%29.md) | Accordo di cooperazione tecnica e scientifica del 20 maggio 1971 tra il Governo della Confederazione Svizzera e la Repubblica del Paraguay |  | 1971-11-06 | 1971-11-06 ([RU 1971 1653](https://fedlex.data.admin.ch/eli/oc/1971/1653_1653_1653)) |
 | [0.974.264.1](0.974.264.1%20Accordo%20di%20cooperazione%20tecnica%20con%20il%20Governo%20della%20Repubblica%20del%20Per%C3%B9%20%281964%29.md) | Accordo di cooperazione tecnica del 9 settembre 1964 tra il Consiglio federale svizzero e il Governo della Repubblica del Perù |  | 1964-10-31 | 1964-10-31 ([RU 1965 991](https://fedlex.data.admin.ch/eli/oc/1965/992_1004_991)) |
