@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [823.21](823.21%20Ordinanza%20che%20limita%20l%27effettivo%20degli%20stranieri%20%28OLS%29.md) | Ordinanza del 6 ottobre 1986 che limita l'effettivo degli stranieri (OLS) | OLS | 1986-11-01 | 2000-11-01 ([RU 2000 2625](https://fedlex.data.admin.ch/eli/oc/2000/422)) |
+| [823.21](823.21%20Ordinanza%20che%20limita%20l%27effettivo%20degli%20stranieri%20%28OLS%29.md) | Ordinanza del 6 ottobre 1986 che limita l'effettivo degli stranieri (OLS) | OLS | 1986-11-01 | 2001-06-15 ([RU 2001 1472](https://fedlex.data.admin.ch/eli/oc/2001/209)) |
