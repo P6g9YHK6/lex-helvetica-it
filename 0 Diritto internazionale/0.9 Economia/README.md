@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
+![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
 
 ## Settori
 
@@ -10,5 +10,5 @@
 |---|---|---|
 | [0.91](0.91%20Agricoltura/) | Agricoltura | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="0.91%20Agricoltura/0.916%20Produzione%20agricola/">0.916</a> Produzione agricola (2)</details> |
 | [0.92](0.92%20Foreste/) | Foreste. Caccia. Pesca | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="0.92%20Foreste/0.922%20Caccia/">0.922</a> Caccia (3)<br>📂 <a href="0.92%20Foreste/0.923%20Pesca/">0.923</a> Pesca (2)</details> |
-| [0.94](0.94%20Commercio/) | Commercio | <details><summary>20 atti, mostra il contenuto</summary>📂 <a href="0.94%20Commercio/0.941%20Moneta/">0.941</a> Moneta. Pesi e misure. Metalli preziosi (1)<br>📂 <a href="0.94%20Commercio/0.946%20Commercio%20con%20l%27estero/">0.946</a> Commercio con l&#x27;estero (19)</details> |
+| [0.94](0.94%20Commercio/) | Commercio | <details><summary>21 atti, mostra il contenuto</summary>📂 <a href="0.94%20Commercio/0.941%20Moneta/">0.941</a> Moneta. Pesi e misure. Metalli preziosi (1)<br>📂 <a href="0.94%20Commercio/0.946%20Commercio%20con%20l%27estero/">0.946</a> Commercio con l&#x27;estero (20)</details> |
 | [0.98](0.98%20Risarcimento%20degli%20interessi%20svizzeri/) | Risarcimento degli interessi svizzeri. Accordo di Washington | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="0.98%20Risarcimento%20degli%20interessi%20svizzeri/0.982.1%20Accordo%20di%20Washington%20in%20forma%20di%20Scambio%20di%20lettere%20tra%20la%20Delegazione%20svizzera%E2%80%A6%20%28con%20all.%29.md">0.982.1</a> Accordo di Washington del 25 maggio 1946 in forma di Scambio di lettere tra la Delegazione svizzera e le delegazioni alleate (con all.)<br>📄 <a href="0.98%20Risarcimento%20degli%20interessi%20svizzeri/0.982.2%20Accordo%20con%20gli%20Stati%20Uniti%20d%27America%20concernente%20la%20levata%20del%20blocco%20sugli%20averi%20svizzeri%E2%80%A6%20%281946%29.md">0.982.2</a> Accordo del 22 novembre 1946 tra la Svizzera e gli Stati Uniti d&#x27;America concernente la levata del blocco sugli averi svizzeri in America</details> |
