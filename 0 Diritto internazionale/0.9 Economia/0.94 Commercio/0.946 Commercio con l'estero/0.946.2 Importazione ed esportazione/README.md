@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -25,6 +25,7 @@
 | [0.946.295.631](0.946.295.631%20Accordo%20commerciale%20con%20gli%20Stati%20Uniti%20del%20Messico%20%281950%29.md) | Accordo commerciale del 2 settembre 1950 tra la Confederazione Svizzera e gli Stati Uniti del Messico |  | 1950-09-02 | 1950-09-02 ([RU 1950 877](https://fedlex.data.admin.ch/eli/oc/1950/883_915_877)) |
 | [0.946.296.142](0.946.296.142%20Accordo%20commerciale%20con%20la%20Nuova%20Zelanda%20%281938%29.md) | Accordo commerciale del 5 maggio 1938 fra la Svizzera e la Nuova Zelanda |  | 1938-05-05 | 1938-05-05 ([RU 54 281](https://fedlex.data.admin.ch/eli/oc/54/271_271_281)) |
 | [0.946.297.141](0.946.297.141%20Convenzione%20provvisoria%20sulle%20relazioni%20commerciali%20con%20la%20Svezia%20%281924%29.md) | Convenzione provvisoria del 20 marzo 1924 sulle relazioni commerciali fra la Svizzera e la Svezia |  | 1924-04-25 | 1924-04-25 ([RU 40 243](https://fedlex.data.admin.ch/eli/oc/40/249_239_243)) |
+| [0.946.297.142](0.946.297.142%20Accordo%20con%20il%20Regno%20di%20Svezia%20concernente%20gli%20scambi%20commerciali%20%281951%29.md) | Accordo del 20 giugno 1951 tra la Svizzera e il Regno di Svezia concernente gli scambi commerciali |  | 1951-06-01 | 1951-06-01 ([RU 1951 635](https://fedlex.data.admin.ch/eli/oc/1951/621_619_635)) |
 | [0.946.297.631](0.946.297.631%20Convenzione%20di%20commercio%20con%20la%20Turchia%20%28con%20Protocollo%20di%20firma%29.md) | Convenzione di commercio del 13 dicembre 1930 tra la Svizzera e la Turchia (con Protocollo di firma) |  | 1932-05-12 | 1932-05-12 ([RU 48 222](https://fedlex.data.admin.ch/eli/oc/48/202_202_222)) |
 | [0.946.297.722](0.946.297.722%20Accordo%20con%20l%27Unione%20delle%20Repubbliche%20Socialiste%20Sovietiche%20concernente%20la%20Rappresentanza%E2%80%A6%20%281948%29.md) | Accordo del 17 marzo 1948 tra la Confederazione Svizzera e l'Unione delle Repubbliche Socialiste Sovietiche concernente la Rappresentanza commerciale dell'Unione delle Repubbliche Socialiste Sovietiche nella Svizzera |  | 1948-04-01 | 1948-04-01 ([RU 1948 306](https://fedlex.data.admin.ch/eli/oc/1948/368_360_306)) |
 | [0.946.297.725](0.946.297.725%20Accordo%20commerciale%20con%20l%27Estonia%20%28con%20Protocollo%20finale%29.md) | Accordo commerciale del 14 ottobre 1925 tra la Svizzera e l'Estonia (con Protocollo finale) |  | 1926-05-31 | 1926-05-31 ([RU 42 270](https://fedlex.data.admin.ch/eli/oc/42/256_276_270)) |
