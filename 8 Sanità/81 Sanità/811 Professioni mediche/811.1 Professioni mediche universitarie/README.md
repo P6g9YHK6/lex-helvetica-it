@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -17,3 +17,4 @@
 | [811.112.55](811.112.55%20Ordinanza%20concernente%20la%20sperimentazione%20di%20un%20modulo%20speciale%20di%20insegnamento%20e%20di%20esame%20del%20corso%E2%80%A6%20%282001%29.md) | Ordinanza del 4 ottobre 2001 concernente la sperimentazione di un modulo speciale di insegnamento e di esame del corso di studio di scienze farmaceutiche presso l'Istituto farmaceutico dell'Università di Ginevra |  | 2001-10-04 | 2001-10-04 ([RU 2001 2567](https://fedlex.data.admin.ch/eli/oc/2001/384)) |
 | [811.112.56](811.112.56%20Ordinanza%20concernente%20la%20sperimentazione%20di%20un%20modulo%20speciale%20di%20insegnamento%20e%20di%20esame%E2%80%A6.md) | Ordinanza del 4 ottobre 2001 concernente la sperimentazione di un modulo speciale di insegnamento e di esame per il corso di studi parziale in scienze farmaceutiche all'Università di Berna |  | 2001-10-04 | 2001-10-04 ([RU 2001 2569](https://fedlex.data.admin.ch/eli/oc/2001/385)) |
 | [811.112.57](811.112.57%20Ordinanza%20concernente%20la%20sperimentazione%20di%20un%20modulo%20speciale%20di%20insegnamento%20e%20di%20esame%E2%80%A6.md) | Ordinanza del 4 ottobre 2001 concernente la sperimentazione di un modulo speciale di insegnamento e di esame per il corso di studi parziale in scienze farmaceutiche all'Università di Friburgo |  | 2001-10-04 | 2001-10-04 ([RU 2001 2574](https://fedlex.data.admin.ch/eli/oc/2001/386)) |
+| [811.113](811.113%20Ordinanza%20sul%20perfezionamento%20e%20sul%20riconoscimento%20dei%20diplomi%20e%20dei%20titoli%20di%20perfezionamento%20delle%E2%80%A6.md) | Ordinanza del 17 ottobre 2001 sul perfezionamento e sul riconoscimento dei diplomi e dei titoli di perfezionamento delle professioni mediche |  | 2002-06-01 | 2002-06-01 ([RU 2002 1189](https://fedlex.data.admin.ch/eli/oc/2002/198)) |
