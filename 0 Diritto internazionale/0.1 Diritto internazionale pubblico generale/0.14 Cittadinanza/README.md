@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [0.142](0.142%20Migrazione/) | Migrazione | <details><summary>17 atti, mostra il contenuto</summary>📂 <a href="0.142%20Migrazione/0.142.1%20Amicizia/">0.142.1</a> Amicizia. Domicilio e dimora (17)</details> |
+| [0.142](0.142%20Migrazione/) | Migrazione | <details><summary>18 atti, mostra il contenuto</summary>📂 <a href="0.142%20Migrazione/0.142.1%20Amicizia/">0.142.1</a> Amicizia. Domicilio e dimora (18)</details> |
