@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 51](https://img.shields.io/badge/Atti-51-A3261F)
+![Atti: 52](https://img.shields.io/badge/Atti-52-A3261F)
 
 ## Atti
 
@@ -20,6 +20,7 @@
 | [0.946.291.631](0.946.291.631%20Accordo%20con%20la%20Repubblica%20d%27Austria%20concernente%20gli%20scambi%20commerciali%20e%20il%20servizio%E2%80%A6%20%281954%29.md) | Accordo del 15 settembre 1954 tra la Confederazione Svizzera e la Repubblica d'Austria concernente gli scambi commerciali e il servizio dei pagamenti |  | 1954-09-15 | 1954-09-15 ([RU 1954 901](https://fedlex.data.admin.ch/eli/oc/1954/981_1005_901)) |
 | [0.946.291.721](0.946.291.721%20Trattato%20di%20commercio%20con%20l%27Unione%20economica%20belgo-lussemburghese%20%28con%20Proc.%20verb.%20di%20firma%29.md) | Trattato di commercio del 26 agosto 1929 tra la Svizzera e l'Unione economica belgo-lussemburghese (con Proc. verb. di firma) |  | 1930-07-15 | 1947-12-21 |
 | [0.946.291.981](0.946.291.981%20Accordo%20commerciale%20provvisorio%20con%20il%20Brasile%20%281936%29.md) | Accordo commerciale provvisorio del 24 luglio 1936 tra la Svizzera e il Brasile |  | 1936-08-01 | 1936-08-01 ([RU 52 683](https://fedlex.data.admin.ch/eli/oc/52/647_671_683)) |
+| [0.946.292.271](0.946.292.271%20Accordo%20concernente%20il%20commercio%2C%20la%20protezione%20degli%20investimenti%20e%20la%20cooperazione%20tecnica%20con%E2%80%A6%20%281963%29.md) | Accordo del 28 gennaio 1963 concernente il commercio, la protezione degli investimenti e la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica federale del Camerun |  | 1964-04-06 | 1964-04-06 ([RU 1964 399](https://fedlex.data.admin.ch/eli/oc/1964/403_399_399)) |
 | [0.946.292.451](0.946.292.451%20Trattato%20di%20commercio%20con%20il%20Chile%20%281897%29.md) | Trattato di commercio del 31 ottobre 1897 tra la Svizzera e il Chile |  | 1899-01-31 | 1899-01-31 ([RU 17 55](https://fedlex.data.admin.ch/eli/oc/17/70_51_55)) |
 | [0.946.292.451.1](0.946.292.451.1%20Accordo%20commerciale%20complementare%20con%20il%20Cile%20%28con%20Scambio%20di%20lettere%29.md) | Accordo commerciale complementare del 17 giugno 1955 tra la Svizzera e il Cile (con Scambio di lettere) |  | 1955-07-01 | 1955-07-01 ([RU 1955 713](https://fedlex.data.admin.ch/eli/oc/1955/687_705_713)) |
 | [0.946.292.891](0.946.292.891%20Accordo%20concernente%20il%20commercio%2C%20la%20protezione%20degli%20investimenti%20e%20la%20cooperazione%20tecnica%20con%E2%80%A6%20%281962%29.md) | Accordo del 26 giugno 1962 concernente il commercio, la protezione degli investimenti e la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica di Costa d'Avorio |  | 1962-12-18 | 1962-12-18 ([RU 1963 280](https://fedlex.data.admin.ch/eli/oc/1963/270_266_280)) |
