@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -19,3 +19,4 @@
 | [817.190](817.190%20Ordinanza%20sull%27igiene%20delle%20carni%20%28OIgC%29%20%281995%29.md) | Ordinanza del 1° marzo 1995 sull'igiene delle carni (OIgC) | OIgC | 1995-07-01 | 2001-04-15 ([RU 2001 1337](https://fedlex.data.admin.ch/eli/oc/2001/184)) |
 | [817.41](817.41%20Ordinanza%20su%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20derrate%20alimentari%20e%20oggetti%E2%80%A6%20%28OITEDerr%29.md) | Ordinanza del 1° marzo 1995 su l'importazione, il transito e l'esportazione di derrate alimentari e oggetti d'uso (OITEDerr) | OITEDerr | 1995-07-01 | 2002-05-01 ([RU 2002 675](https://fedlex.data.admin.ch/eli/oc/2002/134)) |
 | [817.451](817.451%20Ordinanza%20concernente%20il%20controllo%20autonomo%20delle%20derrate%20alimentari%20dell%27esercito%20e%20la%20sua%20verifica.md) | Ordinanza del 22 gennaio 1998 concernente il controllo autonomo delle derrate alimentari dell'esercito e la sua verifica |  | 1998-02-01 | 1998-02-01 ([RU 1998 748](https://fedlex.data.admin.ch/eli/oc/1998/748_748_748)) |
+| [817.49](817.49%20Ordinanza%20del%20DFI%20sui%20requisiti%20per%20micologi%20provvisti%20di%20attestato%20%28Ordinanza%20sui%20micologi%2C%20OCfung%29.md) | Ordinanza del DFI del 26 giugno 1995 sui requisiti per micologi provvisti di attestato (Ordinanza sui micologi) | OCfung | 1995-07-01 | 2002-05-01 ([RU 2002 677](https://fedlex.data.admin.ch/eli/oc/2002/135)) |
