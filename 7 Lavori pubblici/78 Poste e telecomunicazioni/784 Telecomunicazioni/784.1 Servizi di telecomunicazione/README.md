@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -15,4 +15,5 @@
 | [784.101.21](784.101.21%20Ordinanza%20dell%27Ufficio%20federale%20delle%20comunicazioni%20del%209%20dicembre%20l997%20sugli%20impianti%E2%80%A6.md) | Ordinanza dell'Ufficio federale delle comunicazioni del 9 dicembre l997 sugli impianti di telecomunicazione |  | 1998-01-01 | 2000-05-01 ([RU 2000 1077](https://fedlex.data.admin.ch/eli/oc/2000/168)) |
 | [784.102.1](784.102.1%20Ordinanza%20sulla%20gestione%20delle%20frequenze%20e%20sulle%20concessioni%20di%20radiocomunicazione%20%28OGC%29.md) | Ordinanza del 6 ottobre 1997 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OGC) | OGC | 1998-01-01 | 2000-05-01 ([RU 2000 1088](https://fedlex.data.admin.ch/eli/oc/2000/169)) |
 | [784.102.11](784.102.11%20Ordinanza%20dell%27Ufficio%20federale%20delle%20comunicazioni%20sulla%20gestione%20delle%20frequenze%20e%20sulle%E2%80%A6.md) | Ordinanza dell'Ufficio federale delle comunicazioni del 9 dicembre 1997 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione |  | 1998-01-01 | 2000-05-01 ([RU 2000 1090](https://fedlex.data.admin.ch/eli/oc/2000/170)) |
+| [784.104](784.104%20Ordinanza%20concernente%20gli%20elementi%20d%27indirizzo%20nel%20settore%20delle%20telecomunicazioni%20%28ORAT%29.md) | Ordinanza del 6 ottobre 1997 concernente gli elementi d'indirizzo nel settore delle telecomunicazioni (ORAT) | ORAT | 1998-01-01 | 2000-05-01 ([RU 2000 1093](https://fedlex.data.admin.ch/eli/oc/2000/171)) |
 | [784.106.12](784.106.12%20Ordinanza%20del%20DATEC%20sulle%20tasse%20amministrative%20nel%20settore%20delle%20telecomunicazioni.md) | Ordinanza del DATEC del 22 dicembre 1997 sulle tasse amministrative nel settore delle telecomunicazioni |  | 1998-01-01 | 2000-01-01 ([RU 2000 1100](https://fedlex.data.admin.ch/eli/oc/2000/174)) |
