@@ -2,10 +2,20 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [9.3.1.6](9.3.1.6%20Decreto%20legislativo%20per%20la%20partecipazione%20dello%20Stato%20all%E2%80%99acquisto%20delle%20Isole%20di%20Brissago%E2%80%A6.md) | Decreto legislativo per la partecipazione dello Stato all’acquisto delle Isole di Brissago e la costituzione del Parco botanico del Cantone Ticino |  | 1949-11-04 | 1949-11-04 |
+| [9.3.2.10](9.3.2.10%20Zone%20di%20protezione%20dei%20monumenti%20storici.md) | Zone di protezione dei monumenti storici |  | 1990-05-16 | 1990-05-16 |
+| [9.3.2.11](9.3.2.11%20Zone%20di%20protezione%20dei%20monumenti%20storici.md) | Zone di protezione dei monumenti storici |  | 1990-05-16 | 1990-05-16 |
+| [9.3.2.12](9.3.2.12%20Zone%20di%20protezione%20dei%20monumenti%20storici.md) | Zone di protezione dei monumenti storici |  | 1990-05-16 | 1990-05-16 |
+| [9.3.2.13](9.3.2.13%20Zone%20di%20protezione%20dei%20monumenti%20storici.md) | Zone di protezione dei monumenti storici |  | 1990-05-16 | 1990-05-16 |
+| [9.3.2.5](9.3.2.5%20Zone%20di%20protezione%20dei%20monumenti%20storici.md) | Zone di protezione dei monumenti storici |  | 1990-05-16 | 1990-05-16 |
+| [9.3.2.6](9.3.2.6%20Zone%20di%20protezione%20dei%20monumenti%20storici.md) | Zone di protezione dei monumenti storici |  | 1990-05-16 | 1990-05-16 |
+| [9.3.2.7](9.3.2.7%20Zone%20di%20protezione%20dei%20monumenti%20storici.md) | Zone di protezione dei monumenti storici |  | 1990-05-16 | 1990-05-16 |
+| [9.3.2.7.1](9.3.2.7.1%20Zone%20di%20protezione%20dei%20monumenti%20storici.md) | Zone di protezione dei monumenti storici |  | 1990-05-16 | 1990-05-16 |
+| [9.3.2.8](9.3.2.8%20Zone%20di%20protezione%20dei%20monumenti%20storici.md) | Zone di protezione dei monumenti storici |  | 1990-05-16 | 1990-05-16 |
+| [9.3.2.9](9.3.2.9%20Zone%20di%20protezione%20dei%20monumenti%20storici.md) | Zone di protezione dei monumenti storici |  | 1990-05-16 | 1990-05-16 |
