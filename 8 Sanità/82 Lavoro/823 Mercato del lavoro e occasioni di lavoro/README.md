@@ -2,7 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [823.1](823.1%20Collocamento/) | Collocamento | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="823.1%20Collocamento/823.114%20Ordinanza%20sul%20sistema%20d%27informazione%20in%20materia%20di%20servizio%20di%20collocamento%20e%20di%20statistica%E2%80%A6%20%28O-COLSTA%29%20%281992%29.md">823.114</a> Ordinanza del 14 dicembre 1992 sul sistema d&#x27;informazione in materia di servizio di collocamento e di statistica del mercato del lavoro (O-COLSTA)</details> |
 
 ## Atti
 
