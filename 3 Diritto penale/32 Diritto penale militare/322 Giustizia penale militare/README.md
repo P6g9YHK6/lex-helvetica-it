@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [322.1](322.1%20Procedura%20penale%20militare%20%28PPM%29.md) | Procedura penale militare del 23 marzo 1979 (PPM) | PPM | 1980-01-01 | 2000-09-01 ([RU 2000 1891](https://fedlex.data.admin.ch/eli/oc/2000/293)) |
+| [322.1](322.1%20Procedura%20penale%20militare%20%28PPM%29.md) | Procedura penale militare del 23 marzo 1979 (PPM) | PPM | 1980-01-01 | 2002-01-01 ([RU 2001 3096](https://fedlex.data.admin.ch/eli/oc/2001/467)) |
