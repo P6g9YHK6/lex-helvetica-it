@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -11,5 +11,6 @@
 | [546.100](546.100%20Legge%20sull%27assistenza%20sociale%20pubblica%20nel%20Cantone%20dei%20Grigioni.md) | Legge sull'assistenza sociale pubblica nel Cantone dei Grigioni | Legge sull'assistenza sociale | 1987-01-01 | 1987-01-01 |
 | [546.250](546.250%20Legge%20sull%27assistenza%20alle%20persone%20nel%20bisogno%20%28Legge%20cantonale%20sull%27assistenza%2C%20LCAss%29.md) | Legge sull'assistenza alle persone nel bisogno | Legge cantonale sull'assistenza, LCAss | 1994-06-12 | 1994-06-12 |
 | [546.260](546.260%20Ordinanza%20d%27esecuzione%20della%20legge%20cantonale%20sull%27assistenza%20alle%20persone%20nel%20bisogno.md) | Ordinanza d'esecuzione della legge cantonale sull'assistenza alle persone nel bisogno |  | 1979-01-01 | 1979-01-01 |
+| [546.300](546.300%20Legge%20sul%20conguaglio%20degli%20oneri%20per%20determinate%20prestazioni%20sociali.md) | Legge sul conguaglio degli oneri per determinate prestazioni sociali |  | 1994-10-01 | 1994-10-01 |
 | [546.380](546.380%20Ordinanza%20per%20il%20fondo%20di%20Winkelried%20di%20militi%20grigioni.md) | Ordinanza per il fondo di Winkelried di militi grigioni |  | 1971-01-01 | 1971-01-01 |
 | [546.500](546.500%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sui%20consultori%20di%20gravidanza.md) | Ordinanza d'esecuzione della legge federale sui consultori di gravidanza |  | 1985-01-01 | 1985-01-01 |
