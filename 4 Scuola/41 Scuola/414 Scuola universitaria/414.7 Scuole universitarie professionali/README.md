@@ -2,11 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [414.71](414.71%20Legge%20federale%20sulle%20scuole%20universitarie%20professionali%20%28LSUP%29.md) | Legge federale del 6 ottobre 1995 sulle scuole universitarie professionali (LSUP) | LSUP | 1996-10-01 | 2002-06-01 ([RU 2002 953](https://fedlex.data.admin.ch/eli/oc/2002/171)) |
 | [414.711.5](414.711.5%20Ordinanza%20sull%E2%80%99ottenimento%20retroattivo%20del%20titolo%20di%20una%20scuola%20universitaria%20professionale.md) | Ordinanza sull’ottenimento retroattivo del titolo di una scuola universitaria professionale |  | 2000-10-01 | 2000-10-01 ([RU 2000 2287](https://fedlex.data.admin.ch/eli/oc/2000/361)) |
 | [414.718.1](414.718.1%20Concordato%20intercantonale%20che%20istituisce%20una%20Scuola%20Universitaria%20Professionale%20della%20Svizzera%E2%80%A6%20%28HES-SO%29.md) | Concordato intercantonale del 9 gennaio 1997 che istituisce una Scuola Universitaria Professionale della Svizzera occidentale (HES-SO) | HES-SO | 1999-05-27 | 1999-05-27 ([RU 1999 2512](https://fedlex.data.admin.ch/eli/oc/1999/394)) |
