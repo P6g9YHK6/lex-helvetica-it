@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Settori
 
@@ -14,6 +14,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.784.16](0.784.16%20Convenzione%20internazionale%20delle%20telecomunicazioni%20%28con%20All.%20Protocollo%20finale%20e%20add.%29.md) | Convenzione internazionale delle telecomunicazioni del 6 novembre 1982 (con All. Protocollo finale e add.) |  | 1985-04-01 | 2004-12-27 ([RU 1985 1092](https://fedlex.data.admin.ch/eli/oc/1985/1092_1092_1092)) |
 | [0.784.161](0.784.161%20Protocollo%20add.%20facoltativo%20alla%20Convenzione%20internazionale%20delle%20telecomunicazioni%20%281982%29.md) | Protocollo add. facoltativo del 6 novembre 1982 alla Convenzione internazionale delle telecomunicazioni |  | 1985-05-01 | 1985-05-01 ([RU 1985 1092](https://fedlex.data.admin.ch/eli/oc/1985/1092_1092_1092)) |
 | [0.784.162](0.784.162%20Regolamento%20telegrafico%20internazionale%20%281973%29.md) | Regolamento telegrafico internazionale dell'11 aprile 1973 |  | 1974-09-01 | 1974-09-01 ([RU 1980 900](https://fedlex.data.admin.ch/eli/oc/1980/900_900_900)) |
 | [0.784.163](0.784.163%20Regolamento%20telefonico%20internazionale%20%281973%29.md) | Regolamento telefonico internazionale dell'11 aprile 1973 |  | 1974-09-01 | 1974-09-01 ([RU 1980 900](https://fedlex.data.admin.ch/eli/oc/1980/900_900_900)) |
