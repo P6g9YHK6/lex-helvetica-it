@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 58](https://img.shields.io/badge/Atti-58-A3261F)
+![Atti: 59](https://img.shields.io/badge/Atti-59-A3261F)
 
 ## Settori
 
@@ -40,6 +40,7 @@
 | [0.142.113.271](0.142.113.271%20Trattato%20d%27amicizia%2C%20di%20domicilio%20e%20di%20commercio%20con%20la%20Repubblica%20dell%27Equatore%20%281888%29.md) | Trattato d'amicizia, di domicilio e di commercio del 22 giugno 1888 tra la Svizzera e la Repubblica dell'Equatore |  | 1889-10-21 | 1889-10-21 ([RU 11 210](https://fedlex.data.admin.ch/eli/oc/11/210_195_210)) |
 | [0.142.113.321](0.142.113.321%20Trattato%20di%20domicilio%20con%20la%20Spagna%20%281879%29.md) | Trattato di domicilio del 14 novembre 1879 tra la Svizzera e la Spagna |  | 1880-05-25 | 1880-05-25 ([RU 5 97](https://fedlex.data.admin.ch/eli/oc/5/97_86_97)) |
 | [0.142.113.327](0.142.113.327%20Accordo%20con%20la%20Spagna%20sullo%20scambio%20di%20stagisti%20%281948%29.md) | Accordo del 17 giugno 1948 tra la Svizzera e la Spagna sullo scambio di stagisti |  | 1948-06-17 | 1948-06-17 ([RU 1985 1236](https://fedlex.data.admin.ch/eli/oc/1985/1236_1236_1236)) |
+| [0.142.113.328](0.142.113.328%20Accordo%20con%20la%20Spagna%20sul%20reclutamento%20di%20lavoratori%20spagnoli%20e%20il%20loro%20impiego%20in%20Svizzera%20%281961%29.md) | Accordo del 2 marzo 1961 tra la Svizzera e la Spagna sul reclutamento di lavoratori spagnoli e il loro impiego in Svizzera |  | 1961-11-10 | 1961-11-10 ([RU 1961 1023](https://fedlex.data.admin.ch/eli/oc/1961/981_1003_1023)) |
 | [0.142.113.411](0.142.113.411%20Trattato%20d%27amicizia%20e%20di%20commercio%20con%20l%27Etiopia%20%28con%20Protocollo%20finale%29.md) | Trattato d'amicizia e di commercio del 24 maggio 1933 tra la Svizzera e l'Etiopia (con Protocollo finale) |  | 1934-09-21 | 1934-09-21 ([RU 50 704](https://fedlex.data.admin.ch/eli/oc/50/624_644_704)) |
 | [0.142.113.451](0.142.113.451%20Trattato%20con%20la%20Finlandia%20concernente%20il%20trattamento%20reciproco%20dei%20cittadini%E2%80%A6%20%28con%20Protocollo%20add.%29.md) | Trattato del 7 maggio 1935 fra la Svizzera e la Finlandia concernente il trattamento reciproco dei cittadini e delle società, cooperative e associazioni (con Protocollo add.) |  | 1936-01-28 | 1936-01-28 ([RU 52 54](https://fedlex.data.admin.ch/eli/oc/52/54_54_54)) |
 | [0.142.113.457](0.142.113.457%20Accordo%20con%20la%20Finlandia%20sullo%20scambio%20di%20stagisti%20%281951%29.md) | Accordo del 7 dicembre 1951 tra la Svizzera e la Finlandia sullo scambio di stagisti |  | 1951-12-07 | 1951-12-07 ([RU 1985 1239](https://fedlex.data.admin.ch/eli/oc/1985/1239_1239_1239)) |
