@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.916.026.81](0.916.026.81%20Accordo%20con%20la%20Comunit%C3%A0%20europea%20sul%20commercio%20di%20prodotti%20agricoli%20le%29%20%281999%29.md) | Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (con allegati e atto finale) |  | 2002-06-01 | 2003-11-25 ([RU 2004 2255](https://fedlex.data.admin.ch/eli/oc/2004/265)) |
+| [0.916.051.41](0.916.051.41%20Accordo%20sotto%20forma%20di%20uno%20scambio%20di%20note%20tra%20la%20Confederazione%20Svizzera%E2%80%A6%20%28con%20appendice%20e%20allegati%29%20%282003%29.md) | Accordo sotto forma di uno scambio di note del 31 gennaio 2003 tra la Confederazione Svizzera, da una parte, e il Principato del Liechtenstein, dall'altra, relativo al disciplinamento della partecipazione del Liechtenstein alle misure di sostegno del mercato e dei prezzi della politica agricola svizzera (con appendice e allegati) |  | 2003-12-23 | 2003-12-23 ([RU 2004 905](https://fedlex.data.admin.ch/eli/oc/2004/103)) |
 | [0.916.111.311](0.916.111.311%20Accordo%20internazionale%20sui%20cereali%20del%201995%20%281994%29.md) | Accordo internazionale sui cereali del 1995 |  | 1995-07-01 | 2003-07-01 ([RU 2003 3232](https://fedlex.data.admin.ch/eli/oc/2003/438)) |
 | [0.916.113.1](0.916.113.1%20Accordo%20internazionale%20sullo%20zucchero%20del%201992%20%28con%20All.%29.md) | Accordo internazionale sullo zucchero del 1992, del 20 marzo 1992 (con All.) |  | 1993-01-20 | 2003-06-24 ([RU 2003 2451](https://fedlex.data.admin.ch/eli/oc/2003/357)) |
 | [0.916.118.1](0.916.118.1%20Accordo%20internazionale%20del%201993%20sul%20cacao%20%28con%20All.%29.md) | Accordo internazionale del 1993 sul cacao, del 16 luglio 1993 (con All.) |  | 1994-06-17 | 2001-10-01 ([RU 1996 60](https://fedlex.data.admin.ch/eli/oc/1996/60_60_60)) |
