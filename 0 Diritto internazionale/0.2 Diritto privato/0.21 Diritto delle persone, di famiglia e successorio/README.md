@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -17,6 +17,7 @@
 | [0.211.112.434.9](0.211.112.434.9%20Dichiarazione%20con%20la%20Francia%20relativa%20al%20rilascio%20di%20atti%20dello%20stato%20civile%20%281937%29.md) | Dichiarazione del 3 dicembre 1937 tra la Svizzera e la Francia relativa al rilascio di atti dello stato civile |  | 1938-01-01 | 1938-01-01 ([RU 54 41](https://fedlex.data.admin.ch/eli/oc/54/39_39_41)) |
 | [0.211.112.445.4](0.211.112.445.4%20Accordo%20con%20la%20Repubblica%20Italiana%20sull%27esenzione%20della%20legalizzazione%2C%20sullo%20scambio%20degli%20atti%E2%80%A6%20%281966%29.md) | Accordo del 16 novembre 1966 tra la Confederazione Svizzera e la Repubblica Italiana sull'esenzione della legalizzazione, sullo scambio degli atti dello stato civile e sulla presentazione dei certificati occorrenti per contrarre matrimonio |  | 1968-10-01 | 1968-10-01 ([RU 1968 893](https://fedlex.data.admin.ch/eli/oc/1968/937_977_893)) |
 | [0.211.112.491.1](0.211.112.491.1%20Accordo%20con%20gli%20Stati%20adiacenti%20al%20lago%20di%20Costanza%20per%20la%20documentazione%20degli%20atti%20di%20stato%E2%80%A6%20%281878%29.md) | Accordo del 29 novembre 1878 fra la Svizzera e gli Stati adiacenti al lago di Costanza per la documentazione degli atti di stato civile nei casi di nascite e di decessi occorrenti sul detto lago, o di cadaveri estratti dalle acque del medesimo |  | 1880-03-16 | 1880-03-16 ([RU 5 26](https://fedlex.data.admin.ch/eli/oc/5/26_26_26)) |
+| [0.211.213.232.1](0.211.213.232.1%20Memorandum%20of%20understanding%20tra%20la%20Confederazione%20Svizzera%20%28di%20seguito%20la%20Svizzera%29%20e%20il%20Governo%E2%80%A6%20%282003%29.md) | Memorandum of understanding del 5 giugno 2003 tra la Confederazione Svizzera (di seguito la Svizzera) e il Governo della Provincia del Manitoba (di seguito il Manitoba) concernente il riconoscimento, l'esecuzione, la determinazione e la revisione delle obbligazioni alimentari |  | 2003-06-05 | 2003-06-05 ([RU 2004 3701](https://fedlex.data.admin.ch/eli/oc/2004/514)) |
 | [0.211.221.311](0.211.221.311%20Convenzione%20sulla%20protezione%20dei%20minori%20e%20sulla%20cooperazione%20in%20materia%20di%20adozione%E2%80%A6%20%28Elenco%29.md) | Convenzione del 29 maggio 1993 sulla protezione dei minori e sulla cooperazione in materia di adozione internazionale (Elenco) |  | 2003-01-01 | 2003-01-01 ([RU 2003 415](https://fedlex.data.admin.ch/eli/oc/2003/99)) |
 | [0.211.221.431](0.211.221.431%20Convenzione%20sulla%20legge%20applicabile%20alle%20obbligazioni%20alimentari%20verso%20i%20figli%20%281956%29.md) | Convenzione del 24 ottobre 1956 sulla legge applicabile alle obbligazioni alimentari verso i figli |  | 1965-01-17 | 2001-10-01 ([RU 1964 1317](https://fedlex.data.admin.ch/eli/oc/1964/1277_1285_1317)) |
 | [0.211.222.1](0.211.222.1%20Convenzione%20relativa%20all%27accertamento%20della%20filiazione%20materna%20dei%20figli%20nati%20fuori%20matrimonio%20%281962%29.md) | Convenzione del 12 settembre 1962 relativa all'accertamento della filiazione materna dei figli nati fuori matrimonio |  | 1964-04-23 | 1964-04-23 ([RU 1988 755](https://fedlex.data.admin.ch/eli/oc/1988/755_755_755)) |
