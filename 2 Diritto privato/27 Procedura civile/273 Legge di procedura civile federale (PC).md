@@ -3,8 +3,8 @@ sr: "273"
 title: "Legge del 4 dicembre 1947 di procedura civile federale"
 short: "PC"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421/20010101/it"
-version_date: "2001-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421/20010201/it"
+version_date: "2001-02-01"
 type: "Legge federale"
 adopted: "1947-12-04"
 in_force_since: "1948-07-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Legge di procedura civile federale
 
-del 4 dicembre 1947  (Stato 5  dicembre 2000)
+del 4 dicembre 1947  (Stato 23  gennaio 2001)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -441,13 +441,15 @@ Il giudice delegato prende le misure idonee ad assicurare le prove in pericolo d
 <sup>1</sup> Possono rifiutare di deporre:
 
 - a. la persona interrogata su fatti la cui rivelazione esporrebbe a procedimento penale, a grave disonore o a un danno pecuniario immediato se stessa, il suo coniuge, i suoi parenti o affini in linea diretta e in secondo grado della linea collaterale, i suoi genitori adottivi od il suo figlio adottivo;
-- b. le persone menzionate nell’articolo 321 numero 1 del Codice penale svizzero[^art_42-1], se si tratta di fatti che, secondo quest’articolo, concernono il segreto professionale, salvo che l’interessato abbia dato il suo consenso alla rivelazione del segreto.
+- a.<sup>bis 15</sup> le persone nei confronti delle quali, secondo l’articolo 27<sup>bis</sup> del Codice penale[^art_42-1], non possono essere inflitte pene né presi provvedimenti processuali qualora rifiutino di testimoniare;
+- b. le persone menzionate nell’articolo 321 numero 1 del Codice penale svizzero[^art_42-2], se si tratta di fatti che, secondo quest’articolo, concernono il segreto professionale, salvo che l’interessato abbia dato il suo consenso alla rivelazione del segreto.
 
 <sup>2</sup> Il giudice può dispensare il testimonio dalla rivelazione di altri segreti professionali, come pure di un segreto d’affari quando, anche tenuto conto delle misure precauzionali dell’articolo 38, l’interesse del testimonio a mantenere il segreto supera l’interesse della parte a rivelarlo.
 
 <sup>3</sup> Per quanto concerne l’obbligo dei funzionari di deporre su fatti di cui hanno avuto notizia nell’esercizio delle loro funzioni, sono applicabili le disposizioni restrittive del diritto amministrativo federale o cantonale.
 
 [^art_42-1]: RS 311.0
+[^art_42-2]: RS 311.0
 
 ### Citazione
 
@@ -685,14 +687,11 @@ Il perito ha diritto al rimborso delle sue spese, come pure ad un onorario secon
 
 #### Art. 69 <a id="art-69"></a>
 
-<sup>1</sup> Il tribunale statuisce d’ufficio sulle spese processuali giusta gli articoli 153, 153a, 156 e 159 della legge federale sull’organizzazione giudiziaria[^art_69-1].[^art_69-2]
+<sup>1</sup> Il tribunale statuisce d’ufficio sulle spese processuali giusta gli articoli 153, 153a, 156 e 159 della legge federale sull’organizzazione giudiziaria<sup>22</sup>.<sup>23</sup>
 
 <sup>2</sup> Il tribunale decide, secondo il suo apprezzamento, se, in caso di più attori o convenuti, essi sopportano le spese o ne possono chiedere la rifusione solidalmente ed in quale misura nei loro rapporti interni, oppure per quote uguali, oppure proporzionalmente al loro interesse nella causa. Statuisce altresì in quale misura l’intervenuto contribuisce alle spese giudiziarie e a quelle dell’avversario della parte ch’esso sostiene o può farsi rifondere da questo le sue proprie spese.
 
 <sup>3</sup> Le parti presentano, prima della sentenza, una nota specificata delle loro spese.
-
-[^art_69-1]: RS 173.110
-[^art_69-2]: Nuovo testo giusta il n. 13 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992 (RU 1992 288; RS 173.110.0 art. 2 cpv. 1 lett. f; FF 1991 II 413).
 
 ### Emanazione della sentenza
 
