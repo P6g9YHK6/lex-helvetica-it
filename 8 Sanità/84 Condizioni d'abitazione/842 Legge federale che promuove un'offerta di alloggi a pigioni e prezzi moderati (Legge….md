@@ -3,19 +3,19 @@ sr: "842"
 title: "Legge federale del 21 marzo 2003 che promuove un'offerta di alloggi a pigioni e prezzi moderati (Legge sulla promozione dell'alloggio, LPrA) "
 short: "LPrA"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/423"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/423/20031001/it"
-version_date: "2003-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/423/20050101/it"
+version_date: "2005-01-01"
 type: "Legge federale"
 adopted: "2003-03-21"
 in_force_since: "2003-10-01"
 source_format: "pdf-a"
 ---
 
-# Legge federale che promuove un’offerta di alloggi a pigioni e prezzi moderati
+# Legge federale che promuove un’offerta di alloggi a pigioni e prezzi moderati 
 
 ## (Legge sulla promozione dell’alloggio, LPrA)
 
-del 21 marzo 2003 (Stato 2  settembre 2003)
+del 21 marzo 2003 (Stato 6  aprile 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -23,8 +23,8 @@ visto l’articolo 108 della Costituzione federale[^legge_sulla_promozione_dell_
 
 decreta:
 
-[^legge_sulla_promozione_dell_alloggio_lpr-1]: RS 101
-[^legge_sulla_promozione_dell_alloggio_lpr-2]: FF 2002 2543
+[^legge_sulla_promozione_dell_alloggio_lpr-1]: RS 101 
+[^legge_sulla_promozione_dell_alloggio_lpr-2]: FF 2002 2543 
 
 ## Sezione 1: Disposizioni generali
 
@@ -101,9 +101,9 @@ Obbligo d’informare
 
 <sup>1</sup> Le persone che chiedono od ottengono l’aiuto federale devono fornire le informazioni necessarie secondo l’articolo 11 capoversi 2 e 3 della legge federale del 5 ottobre 1990[^art_9-1] sui sussidi.
 
-<sup>2</sup> In caso di violazione dell’obbligo d’informare, sono applicabili le sanzioni di diritto amministrativo previste nell’articolo 40 della legge sui sussidi.
+<sup>2</sup> In caso di violazione dell’obbligo d’informare, sono applicabili le sanzioni di diritto amministrativo previste nell’articolo 40 della legge del 5 ottobre 1990 sui sussidi.
 
-[^art_9-1]: RS 616.1
+[^art_9-1]: RS 616.1 
 
 ## Sezione 2: Abitazioni a pigioni moderate
 
@@ -122,7 +122,7 @@ Ai fini della promozione sono impiegati:
 - a. mutui senza interessi o a saggi d’interesse favorevoli;
 - b. fideiussioni.
 
-### Art. 12 <a id="art-12"></a>
+### Art. 12[^art_12-1] <a id="art-12"></a>
 
 Mutui senza interessi o a saggi d’interesse favorevoli
 
@@ -146,6 +146,8 @@ Mutui senza interessi o a saggi d’interesse favorevoli
 <sup>4</sup> I mutui devono essere garantiti da pegno immobiliare.
 
 <sup>5</sup> Essi devono essere ammortati.
+
+[^art_12-1]: L’applicazione di questo art. é sospesa fino al 31 dic. 2008 giusta n. I 14 della LF del 19 dic. 2003 sul programma di sgravio 2003, con effetto dal 1° gen. 2005 (RU 2004 1633 1647; FF 2003 4857). 
 
 ### Art. 13 <a id="art-13"></a>
 
@@ -238,7 +240,7 @@ Ai fini della promozione sono impiegati:
 - a. mutui senza interessi o a saggi d’interesse favorevoli;
 - b. fideiussioni al regresso.
 
-### Art. 24 <a id="art-24"></a>
+### Art. 24[^art_24-1] <a id="art-24"></a>
 
 Mutui senza interessi o a saggi d’interesse favorevoli
 
@@ -249,6 +251,8 @@ Mutui senza interessi o a saggi d’interesse favorevoli
 <sup>3</sup> Essi devono essere ammortati.
 
 <sup>4</sup> L’Ufficio federale determina gli importi forfettari.
+
+[^art_24-1]: L’applicazione di questo art. é sospesa fino al 31 dic. 2008 giusta n. I 14 della LF del 19 dic. 2003 sul programma di sgravio 2003, con effetto dal 1° gen. 2005 (RU 2004 1633 1647; FF 2003 4857). 
 
 ### Art. 25 <a id="art-25"></a>
 
@@ -326,7 +330,7 @@ Realizzazione forzata
 
 La realizzazione forzata di un oggetto in proprietà che fruisce delle misure di promozione pone fine all’aiuto federale.
 
-## Sezione 4: Organizzazioni di utilità pubblica attive nella costruzione di abitazioni
+## Sezione 4: Organizzazioni di utilità pubblica attive nella costruzione di abitazioni 
 
 ### Art. 33 <a id="art-33"></a>
 
@@ -485,7 +489,8 @@ Commissione federale dell’abitazione
 <sup>2</sup> La Commissione:
 
 - a. fornisce consulenza al Consiglio federale nelle questioni riguardanti l’alloggio;
-- b. segue le ripercussioni della presente legge; c. osserva l’evoluzione del mercato dell’alloggio;
+- b. segue le ripercussioni della presente legge;
+- c. osserva l’evoluzione del mercato dell’alloggio;
 - d. presenta al Consiglio federale e al Dipartimento proposte di modifiche di legge e misure d’esecuzione.
 
 <sup>3</sup> La segreteria della Commissione è tenuta dall’Ufficio federale.
@@ -510,7 +515,7 @@ Sanzioni di diritto amministrativo
 
 <sup>2</sup> Chi viola il capoverso 1 o gli articoli 37 e 38 della legge federale del 5 ottobre 1990[^art_51-1] sui sussidi può essere escluso dalla concessione degli aiuti federali secondo la presente legge o secondo altri atti normativi della Confederazione o dall’aggiudicazione di lavori della Confederazione.
 
-[^art_51-1]: RS 616.1
+[^art_51-1]: RS 616.1 
 
 ### Art. 52 <a id="art-52"></a>
 
@@ -518,7 +523,7 @@ Disposizioni penali
 
 Ai delitti, al conseguimento fraudolento di un profitto e al perseguimento penale si applicano gli articoli 37–39 della legge federale del 5 ottobre 1990[^art_52-1] sui sussidi.
 
-[^art_52-1]: RS 616.1
+[^art_52-1]: RS 616.1 
 
 ### Art. 53 <a id="art-53"></a>
 
@@ -540,7 +545,7 @@ Controllo delle pigioni
 
 <sup>4</sup> Per la verifica delle spese accessorie sono competenti le autorità di conciliazione secondo il Codice delle obbligazioni[^art_54-1].
 
-[^art_54-1]: RS 220
+[^art_54-1]: RS 220 
 
 ### Art. 55 <a id="art-55"></a>
 
@@ -548,7 +553,7 @@ Trattamento delle domande da parte di terzi incaricati
 
 Alle domande secondo gli articoli 24, 26, 36 e 37 trattate da terzi incaricati è applicabile la procedura prevista dalle disposizioni della legge federale del 5 ottobre 1990[^art_55-1] sui sussidi.
 
-[^art_55-1]: RS 616.1
+[^art_55-1]: RS 616.1 
 
 ### Art. 56 <a id="art-56"></a>
 
@@ -574,16 +579,11 @@ Diritto previgente: abrogazione
 
 I seguenti atti normativi sono abrogati:
 
-legge federale del 19 marzo 1965[^art_58-1] per promuovere la costruzione d’abi-
+- 1. legge federale del 19 marzo 1965[^art_58-1] per promuovere la costruzione d’abitazioni;
+- 2. decreto federale dell’11 marzo 1971[^art_58-2] concernente il finanziamento suppletivo della costruzione d’abitazioni.
 
-- 1. tazioni;
-
-decreto federale dell’11 marzo 1971[^art_58-2] concernente il finanziamento supple-
-
-- 2. tivo della costruzione d’abitazioni.
-
-[^art_58-1]: [RU 1966 449, 1970 891, 1973 448 1115, 1977 2249 I 622, 1991 362 II 415, 1992 288 all. n. 40]
-[^art_58-2]: [RU 1971 348]
+[^art_58-1]: [RU 1966 449, 1970 891, 1973 448 1115, 1977 2249 I 622, 1991 362 II 415, 1992 288 all. n. 40] 
+[^art_58-2]: [RU 1971 348] 
 
 ### Art. 59 <a id="art-59"></a>
 
@@ -605,7 +605,7 @@ Disposizioni transitorie
 - b. altri creditori interessati rinunciano in misura considerevole ai loro crediti;
 - c. il proprietario investe nuovi mezzi per il finanziamento.
 
-[^art_59-1]: RS 843
+[^art_59-1]: RS 843 
 
 ### Art. 60 <a id="art-60"></a>
 
@@ -613,7 +613,7 @@ Mutui accordati secondo il diritto anteriore
 
 Con l’entrata in vigore della presente legge, l’Ufficio federale amministra i mutui accordati in virtù del decreto federale del 7 ottobre 1947[^art_60-1] inteso a promuovere la costruzione di alloggi per il personale della Confederazione.
 
-[^art_60-1]: [CS 10 945; RU 1958 97. FF 1994 III 821]
+[^art_60-1]: [CS 10 945; RU 1958 97. FF 1994 III 821] 
 
 ### Art. 61 <a id="art-61"></a>
 
