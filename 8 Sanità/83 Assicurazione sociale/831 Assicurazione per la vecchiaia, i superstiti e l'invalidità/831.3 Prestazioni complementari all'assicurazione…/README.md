@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -15,4 +15,3 @@
 | [831.307](831.307%20Ordinanza%2001%20sull%27adeguamento%20delle%20prestazioni%20complementari%20all%27AVS-AI.md) | Ordinanza 01 del 18 settembre 2000 sull'adeguamento delle prestazioni complementari all'AVS/AI |  | 2001-01-01 | 2003-01-01 ([RU 2002 3348](https://fedlex.data.admin.ch/eli/oc/2002/505)) |
 | [831.308](831.308%20Ordinanza%2003%20sull%27adeguamento%20delle%20prestazioni%20complementari%20all%27AVS-AI.md) | Ordinanza 03 del 20 settembre 2002 sull'adeguamento delle prestazioni complementari all'AVS/AI |  | 2003-01-01 | 2003-01-01 ([RU 2002 3348](https://fedlex.data.admin.ch/eli/oc/2002/505)) |
 | [831.309.1](831.309.1%20Ordinanza%20del%20DFI%20sui%20premi%20medi%20cantonali%202003%20dell%27assicurazione%20delle%20cure%20medico-sanitarie%E2%80%A6.md) | Ordinanza del DFI del 25 ottobre 2002 sui premi medi cantonali 2003 dell'assicurazione delle cure medico-sanitarie per il calcolo delle prestazioni complementari |  | 2003-01-01 | 2003-01-01 ([RU 2002 3668](https://fedlex.data.admin.ch/eli/oc/2002/561)) |
-| [831.309.1](831.309.1%20Ordinanza%20sui%20premi%20medi%20cantonali%202002%20dell%27assicurazione%20delle%20cure%20medico-sanitarie%E2%80%A6%20%282001%29.md) | Ordinanza del 25 ottobre 2001 sui premi medi cantonali 2002 dell'assicurazione delle cure medico-sanitarie per il calcolo delle prestazioni complementari |  | 2002-01-01 | - |
