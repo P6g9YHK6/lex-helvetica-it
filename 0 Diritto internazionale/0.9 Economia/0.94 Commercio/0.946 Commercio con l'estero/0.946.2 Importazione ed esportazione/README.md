@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 53](https://img.shields.io/badge/Atti-53-A3261F)
+![Atti: 54](https://img.shields.io/badge/Atti-54-A3261F)
 
 ## Atti
 
@@ -24,6 +24,7 @@
 | [0.946.292.271](0.946.292.271%20Accordo%20concernente%20il%20commercio%2C%20la%20protezione%20degli%20investimenti%20e%20la%20cooperazione%20tecnica%20con%E2%80%A6%20%281963%29.md) | Accordo del 28 gennaio 1963 concernente il commercio, la protezione degli investimenti e la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica federale del Camerun |  | 1964-04-06 | 1964-04-06 ([RU 1964 399](https://fedlex.data.admin.ch/eli/oc/1964/403_399_399)) |
 | [0.946.292.451](0.946.292.451%20Trattato%20di%20commercio%20con%20il%20Chile%20%281897%29.md) | Trattato di commercio del 31 ottobre 1897 tra la Svizzera e il Chile |  | 1899-01-31 | 1899-01-31 ([RU 17 55](https://fedlex.data.admin.ch/eli/oc/17/70_51_55)) |
 | [0.946.292.451.1](0.946.292.451.1%20Accordo%20commerciale%20complementare%20con%20il%20Cile%20%28con%20Scambio%20di%20lettere%29.md) | Accordo commerciale complementare del 17 giugno 1955 tra la Svizzera e il Cile (con Scambio di lettere) |  | 1955-07-01 | 1955-07-01 ([RU 1955 713](https://fedlex.data.admin.ch/eli/oc/1955/687_705_713)) |
+| [0.946.292.721](0.946.292.721%20Accordo%20concernente%20il%20commercio%2C%20la%20protezione%20degli%20investimenti%20e%20la%20cooperazione%20tecnica%20con%E2%80%A6%20%281962%29.md) | Accordo del 18 ottobre 1962 concernente il commercio, la protezione degli investimenti e la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica del Congo-Brazzaville |  | 1964-07-11 | 1964-07-11 ([RU 1964 641](https://fedlex.data.admin.ch/eli/oc/1964/634_635_641)) |
 | [0.946.292.891](0.946.292.891%20Accordo%20concernente%20il%20commercio%2C%20la%20protezione%20degli%20investimenti%20e%20la%20cooperazione%20tecnica%20con%E2%80%A6%20%281962%29.md) | Accordo del 26 giugno 1962 concernente il commercio, la protezione degli investimenti e la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica di Costa d'Avorio |  | 1962-12-18 | 1962-12-18 ([RU 1963 280](https://fedlex.data.admin.ch/eli/oc/1963/270_266_280)) |
 | [0.946.293.211](0.946.293.211%20Accordo%20commerciale%20provvisorio%20con%20l%27Egitto%20%281930%29.md) | Accordo commerciale provvisorio del 19 aprile 1930 tra la Svizzera e l'Egitto |  | 1930-04-19 | 1930-04-19 ([RU 46 327](https://fedlex.data.admin.ch/eli/oc/46/317_321_327)) |
 | [0.946.293.212](0.946.293.212%20Accordo%20concernente%20i%20pagamenti%20con%20l%27Egitto%20%28con%20All.%29.md) | Accordo del 6 aprile 1950 concernente i pagamenti tra la Svizzera e l'Egitto (con All.) |  | 1950-04-01 | 1954-06-02 ([RU 1954 577](https://fedlex.data.admin.ch/eli/oc/1954/671_685_577)) |
