@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -12,3 +12,4 @@
 | [814.011](814.011%20Ordinanza%20concernente%20l%27esame%20dell%27impatto%20sull%27ambiente%20%28OEIA%29.md) | Ordinanza del 19 ottobre 1988 concernente l'esame dell'impatto sull'ambiente (OEIA) | OEIA | 1989-01-01 | 2000-03-01 ([RU 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
 | [814.012](814.012%20Ordinanza%20sulla%20protezione%20contro%20gli%20incidenti%20rilevanti%20%28OPIR%29.md) | Ordinanza del 27 febbraio 1991 sulla protezione contro gli incidenti rilevanti (OPIR) | OPIR | 1991-04-01 | 2000-03-01 ([RU 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
 | [814.013](814.013%20Ordinanza%20sulle%20sostanze%20pericolose%20per%20l%27ambiente%20%28Ordinanza%20sulle%20sostanze%2C%20Osost%29.md) | Ordinanza del 9 giugno 1986 sulle sostanze pericolose per l'ambiente (Ordinanza sulle sostanze, Osost) | Osost | 1986-09-01 | 2000-03-01 ([RU 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
+| [814.018.21](814.018.21%20Ordinanza%20sull%E2%80%99indennit%C3%A0%20versata%20ai%20Cantoni%20per%20il%20loro%20sostegno%20nell%E2%80%99esecuzione%20dell%E2%80%99ordinanza%E2%80%A6.md) | Ordinanza sull’indennità versata ai Cantoni per il loro sostegno nell’esecuzione dell’ordinanza relativa alla tassa d’incentivazione sui composti organici volatili |  | 2000-03-01 | 2000-03-01 ([RU 2000 986](https://fedlex.data.admin.ch/eli/oc/2000/149)) |
