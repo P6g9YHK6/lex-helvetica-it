@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -12,3 +12,4 @@
 | [812.211](812.211%20Ordinanza%20sulla%20farmacopea%20%28OFarm%29.md) | Ordinanza del 17 ottobre 2001 sulla farmacopea (OFarm) | OFarm | 2002-01-01 | 2002-01-01 ([RU 2001 3005](https://fedlex.data.admin.ch/eli/oc/2001/442)) |
 | [812.214.11](812.214.11%20Ordinanza%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20concernente%20l%27emanazione%E2%80%A6.md) | Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee |  | 2002-01-01 | 2002-01-01 ([RU 2001 3008](https://fedlex.data.admin.ch/eli/oc/2001/443)) |
 | [812.215.4](812.215.4%20Ordinanza%20sul%20personale%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20%282001%29.md) | Ordinanza del 28 settembre 2001 sul personale dell'Istituto svizzero per gli agenti terapeutici |  | 2002-01-01 | 2002-01-01 ([RU 2001 3010](https://fedlex.data.admin.ch/eli/oc/2001/444)) |
+| [812.216](812.216%20Ordinanza%20concernente%20l%27organizzazione%20dell%27Istituto%20svizzero%20degli%20agenti%20terapeutici.md) | Ordinanza del 28 settembre 2001 concernente l'organizzazione dell'Istituto svizzero degli agenti terapeutici |  | 2002-01-01 | 2002-01-01 ([RU 2001 3025](https://fedlex.data.admin.ch/eli/oc/2001/445)) |
