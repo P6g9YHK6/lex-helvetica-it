@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 143](https://img.shields.io/badge/Atti-143-A3261F)
+![Atti: 144](https://img.shields.io/badge/Atti-144-A3261F)
 
 ## Settori
 
@@ -82,6 +82,7 @@
 | [0.142.113.499](0.142.113.499%20Accordo%20con%20il%20Governo%20della%20Repubblica%20francese%20sulla%20riammissione%20delle%E2%80%A6%20%28con%20protocolo%20e%20allegati%29.md) | Accordo del 28 ottobre 1998 tra il Consiglio federale svizzero e il Governo della Repubblica francese sulla riammissione delle persone in situazione irregolare (con protocolo e allegati) |  | 2000-03-01 | 2000-03-01 ([RU 2003 2600](https://fedlex.data.admin.ch/eli/oc/2003/400)) |
 | [0.142.113.721](0.142.113.721%20Convenzione%20di%20domicilio%20e%20di%20protezione%20giuridica%20con%20la%20Grecia%20%281927%29.md) | Convenzione di domicilio e di protezione giuridica del 1<sup>o</sup> dicembre 1927 tra la Svizzera e la Grecia |  | 1928-11-30 | 1928-11-30 ([RU 44 854](https://fedlex.data.admin.ch/eli/oc/44/808_866_854)) |
 | [0.142.113.722](0.142.113.722%20Scambio%20di%20lettere%20con%20la%20Grecia%20concernente%20il%20trattamento%20amministrativo%20dei%20rispettivi%E2%80%A6%20%281992%29.md) | Scambio di lettere del 12 marzo 1992 tra la Svizzera e la Grecia concernente il trattamento amministrativo dei rispettivi cittadini dopo una dimora regolare e ininterrotta di cinque anni |  | 1992-07-01 | 1992-07-01 ([RU 1992 1550](https://fedlex.data.admin.ch/eli/oc/1992/1550_1550_1550)) |
+| [0.142.113.819](0.142.113.819%20Verbale%20del%20Comitato%20tecnico%20guineano-svizzero%20sul%20ritorno%20e%20la%20reintregrazione%20di%20cittadini%E2%80%A6%20%282004%29.md) | Verbale del Comitato tecnico guineano-svizzero del 4 novembre 2004 sul ritorno e la reintregrazione di cittadini guineani in situazione irregolare in Svizzera |  | 2004-11-04 | 2004-11-04 ([RU 2006 1373](https://fedlex.data.admin.ch/eli/oc/2006/235)) |
 | [0.142.114.162](0.142.114.162%20Accordo%20con%20il%20Governo%20della%20Regione%20amministrativa%20speciale%20di%20Hong%20Kong%20della%20Repubblica%E2%80%A6%20%282000%29.md) | Accordo del 31 marzo 2000 tra il Consiglio federale svizzero e il Governo della Regione amministrativa speciale di Hong Kong della Repubblica popolare cinese (HKSAR) concernente la soppressione reciproca dell'obbligo del visto |  | 2000-05-01 | 2000-05-01 ([RU 2001 145](https://fedlex.data.admin.ch/eli/oc/2001/37)) |
 | [0.142.114.169](0.142.114.169%20Accordo%20con%20il%20Governo%20della%20Regione%20amministrativa%20speciale%20di%20Hong%20Kong%2C%20Repubblica%E2%80%A6%20%28con%20all.%29.md) | Accordo del 31 marzo 2000 tra il Consiglio federale svizzero e il Governo della Regione amministrativa speciale di Hong Kong, Repubblica popolare di Cina concernente la riammissione di persone in situazione irregolare (con all.) |  | 2000-05-01 | 2000-05-01 ([RU 2001 457](https://fedlex.data.admin.ch/eli/oc/2001/91)) |
 | [0.142.114.182](0.142.114.182%20Scambio%20di%20note%20con%20l%27Ungheria%20concernente%20la%20soppressione%20reciproca%20del%20visto%20%281990%29.md) | Scambio di note del 7 agosto 1990 tra la Svizzera e l'Ungheria concernente la soppressione reciproca del visto |  | 1990-08-22 | 2000-04-08 ([RU 2003 626](https://fedlex.data.admin.ch/eli/oc/2003/126)) |
