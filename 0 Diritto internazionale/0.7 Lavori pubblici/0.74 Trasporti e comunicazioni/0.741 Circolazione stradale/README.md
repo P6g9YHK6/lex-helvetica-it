@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 77](https://img.shields.io/badge/Atti-77-A3261F)
+![Atti: 78](https://img.shields.io/badge/Atti-78-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.741.10](0.741.10%20Convenzione%20sulla%20circolazione%20stradale%20%28con%20All.%29.md) | Convenzione dell'8 novembre 1968 sulla circolazione stradale (con  All.) |  | 1992-12-11 | 2004-06-21 ([RU 2004 4111](https://fedlex.data.admin.ch/eli/oc/2004/602)) |
+| [0.741.101](0.741.101%20Accordo%20europeo%20completante%20la%20Convenzione%20sulla%20circolazione%20stradale%20aperta%20alla%20firma%E2%80%A6%20%28con.%20All.%29.md) | Accordo europeo del 1<sup>o</sup> maggio 1971 completante la Convenzione sulla circolazione stradale aperta alla firma a Vienna l'8 novembre 1968 (con. All.) |  | 1992-12-11 | 2004-06-25 ([RU 2005 1233](https://fedlex.data.admin.ch/eli/oc/2005/179)) |
 | [0.741.11](0.741.11%20Convenzione%20internazionale%20per%20la%20circolazione%20degli%20autoveicoli%20%28con%20All.%29.md) | Convenzione internazionale del 24 aprile 1926 per la circolazione degli autoveicoli (con All.) |  | 1931-10-21 | 1931-10-21 ([RU 46 752](https://fedlex.data.admin.ch/eli/oc/46/720_741_752)) |
 | [0.741.20](0.741.20%20Convenzione%20sulla%20segnaletica%20stradale%20%28con%20All.%29.md) | Convenzione dell'8 novembre 1968 sulla segnaletica stradale (con  All.) |  | 1992-12-11 | 2004-06-21 ([RU 2004 4113](https://fedlex.data.admin.ch/eli/oc/2004/603)) |
 | [0.741.201](0.741.201%20Accordo%20europeo%20completante%20la%20Convenzione%20sulla%20segnaletica%20stradale%20aperta%20alla%20firma%E2%80%A6%20%28con%20All.%29.md) | Accordo europeo del 1<sup>o</sup> maggio 1971 completante la Convenzione sulla segnaletica stradale aperta alla firma a Vienna l'8 novembre 1968 (con All.) |  | 1992-12-11 | 2004-06-15 ([RU 2004 3989](https://fedlex.data.admin.ch/eli/oc/2004/575)) |
