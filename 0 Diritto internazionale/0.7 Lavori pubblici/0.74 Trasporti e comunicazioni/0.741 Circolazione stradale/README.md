@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 58](https://img.shields.io/badge/Atti-58-A3261F)
+![Atti: 59](https://img.shields.io/badge/Atti-59-A3261F)
 
 ## Atti
 
@@ -19,6 +19,7 @@
 | [0.741.531.916.3](0.741.531.916.3%20Accordo%20con%20la%20Repubblica%20d%27Austria%20sull%27assistenza%20amministrativa%20negli%20affari%20inerenti%20alla%E2%80%A6%20%281979%29.md) | Accordo del 23 maggio 1979 tra la Confederazione Svizzera e la Repubblica d'Austria sull'assistenza amministrativa negli affari inerenti alla circolazione stradale |  | 1980-08-01 | 1980-08-01 ([RU 1980 1018](https://fedlex.data.admin.ch/eli/oc/1980/1018_1018_1018)) |
 | [0.741.531.917.2](0.741.531.917.2%20Scambio%20di%20note%20con%20il%20Belgio%20sul%20reciproco%20riconoscimento%20delle%20licenze%20di%20condurre%20%281971%29.md) | Scambio di note del 1<sup>o</sup> luglio 1971 tra la Confederazione Svizzera e il Belgio sul reciproco riconoscimento delle licenze di condurre |  | 1971-07-01 | 1971-07-01 ([RU 1972 697](https://fedlex.data.admin.ch/eli/oc/1972/765_773_697)) |
 | [0.741.531.923.21](0.741.531.923.21%20Accordo%20tra%20il%20Dipartimento%20federale%20dell%27ambiente%2C%20dei%20trasporti%2C%20dell%27energia%20e%20delle%E2%80%A6%20%282000%29.md) | Accordo del 13 novembre 2000 tra il Dipartimento federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni e la Provincia dell'Ontario, rappresentata del Ministro dei trasporti, concernente le licenze di condurre |  | 2000-12-01 | 2000-12-01 ([RU 2002 1149](https://fedlex.data.admin.ch/eli/oc/2002/190)) |
+| [0.741.531.923.22](0.741.531.923.22%20Scambio%20di%20lettere%20tra%20il%20Dipartimento%20federale%20dell%27ambiente%2C%20dei%20trasporti%2C%20dell%27energia%E2%80%A6%20%282001%29.md) | Scambio di lettere del 19 marzo/5 aprile 2001 tra il Dipartimento federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni e la provincia canadese del Saskatchewan concernente lo scambio di licenze di condurre senza esame |  | 2001-04-05 | 2001-04-05 ([RU 2004 2437](https://fedlex.data.admin.ch/eli/oc/2004/289)) |
 | [0.741.531.933.2](0.741.531.933.2%20Scambio%20di%20note%20con%20la%20Spagna%20concernente%20il%20riconoscimento%20reciproco%20delle%20licenze%20nazionali%E2%80%A6%20%281998%29.md) | Scambio di note del 29 giugno/2 luglio 1998 tra la Svizzera e la Spagna concernente il riconoscimento reciproco delle licenze nazionali di condurre |  | 1998-07-02 | 1998-07-02 ([RU 2001 2487](https://fedlex.data.admin.ch/eli/oc/2001/367)) |
 | [0.741.531.937.2](0.741.531.937.2%20Scambio%20di%20note%20con%20la%20Grecia%20per%20il%20riconoscimento%20reciproco%20delle%20licenze%20di%20condurre%E2%80%A6%20%281980%29.md) | Scambio di note del 17 giugno/3 luglio 1980 tra la Svizzera e la Grecia per il riconoscimento reciproco delle licenze di condurre nazionali |  | 1980-10-01 | 1980-10-01 ([RU 1980 1023](https://fedlex.data.admin.ch/eli/oc/1980/1023_1023_1023)) |
 | [0.741.531.941.8](0.741.531.941.8%20Scambio%20di%20note%20sul%20riconoscimento%20reciproco%2C%20da%20parte%20della%20Svizzera%20e%20dell%27Ungheria%2C%20delle%E2%80%A6%20%281971%29.md) | Scambio di note del 10 settembre 1971 sul riconoscimento reciproco, da parte della Svizzera e dell'Ungheria, delle licenze di condurre nazionali |  | 1971-09-30 | 1971-09-30 ([RU 1972 699](https://fedlex.data.admin.ch/eli/oc/1972/767_775_699)) |
