@@ -2,12 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [610](610%20Ufficio%20per%20questioni%20di%20polizia/) | Ufficio per questioni di polizia | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="610%20Ufficio%20per%20questioni%20di%20polizia/610.100%20Ordinanza%20concernente%20l%27Ufficio%20per%20questioni%20di%20polizia.md">610.100</a> Ordinanza concernente l&#x27;Ufficio per questioni di polizia</details> |
-| [613](613%20Corpo%20di%20polizia/) | Corpo di polizia | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="613%20Corpo%20di%20polizia/613.160%20Convenzione%20intercantonale%20sulla%20collaborazione%20di%20polizia.md">613.160</a> Convenzione intercantonale sulla collaborazione di polizia</details> |
+| [613](613%20Corpo%20di%20polizia/) | Corpo di polizia | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="613%20Corpo%20di%20polizia/613.140%20Ordinanza%20relativa%20alle%20spese%20per%20atti%20d%27ufficio%20e%20servizi%20della%20Polizia%20cantonale.md">613.140</a> Ordinanza relativa alle spese per atti d&#x27;ufficio e servizi della Polizia cantonale<br>📄 <a href="613%20Corpo%20di%20polizia/613.160%20Convenzione%20intercantonale%20sulla%20collaborazione%20di%20polizia.md">613.160</a> Convenzione intercantonale sulla collaborazione di polizia</details> |
 | [618](618%20Diritto%20degli%20stranieri/) | Diritto degli stranieri | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="618%20Diritto%20degli%20stranieri/618.150%20Tariffa%20in%20relazione%20alla%20legislazione%20federale%20sugli%20stranieri%20e%20sull%27asilo.md">618.150</a> Tariffa in relazione alla legislazione federale sugli stranieri e sull&#x27;asilo<br>📄 <a href="618%20Diritto%20degli%20stranieri/618.170%20Tariffa%20degli%20emolumenti%20per%20l%27esame%20di%20richieste%20di%20stranieri%20relative%20al%20mercato%20del%20lavoro.md">618.170</a> Tariffa degli emolumenti per l&#x27;esame di richieste di stranieri relative al mercato del lavoro<br>📄 <a href="618%20Diritto%20degli%20stranieri/618.200%20Ordinanza%20concernente%20l%27ammissione%20di%20lavoratori%20stranieri.md">618.200</a> Ordinanza concernente l&#x27;ammissione di lavoratori stranieri</details> |
