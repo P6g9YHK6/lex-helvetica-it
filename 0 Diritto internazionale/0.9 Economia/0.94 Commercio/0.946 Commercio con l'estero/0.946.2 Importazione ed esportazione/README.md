@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 87](https://img.shields.io/badge/Atti-87-A3261F)
+![Atti: 88](https://img.shields.io/badge/Atti-88-A3261F)
 
 ## Atti
 
@@ -74,6 +74,7 @@
 | [0.946.295.891](0.946.295.891%20Accordo%20concernente%20il%20commercio%2C%20gli%20investimenti%20e%20la%20cooperazione%20tecnica%E2%80%A6%20%28con%20Scambio%20di%20lettere%29.md) | Accordo del 28 marzo 1962 concernente il commercio, gli investimenti e la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica del Niger (con Scambio di lettere) |  | 1962-11-17 | 1962-11-17 ([RU 1963 45](https://fedlex.data.admin.ch/eli/oc/1963/45_45_45)) |
 | [0.946.296.142](0.946.296.142%20Accordo%20commerciale%20con%20la%20Nuova%20Zelanda%20%281938%29.md) | Accordo commerciale del 5 maggio 1938 fra la Svizzera e la Nuova Zelanda |  | 1938-05-05 | 1938-05-05 ([RU 54 281](https://fedlex.data.admin.ch/eli/oc/54/271_271_281)) |
 | [0.946.296.142.1](0.946.296.142.1%20Scambio%20di%20note%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Nuova%20Zelanda%E2%80%A6%20%281957%29.md) | Scambio di note del 6 marzo 1957 tra il Governo della Confederazione Svizzera e il Governo della Nuova Zelanda concernente l'accordo commerciale tra la Svizzera e la Nuova Zelanda |  | 1957-03-22 | 1957-03-22 ([RU 1957 350](https://fedlex.data.admin.ch/eli/oc/1957/335_335_350)) |
+| [0.946.296.211](0.946.296.211%20Accordo%20di%20commercio%20e%20di%20cooperazione%20economica%20con%20la%20Repubblica%20dell%27Uzbekistan%20%281993%29.md) | Accordo di commercio e di cooperazione economica del 16 aprile 1993 tra la Confederazione Svizzera e la Repubblica dell'Uzbekistan |  | 1994-07-22 | 1994-07-22 ([RU 1995 1192](https://fedlex.data.admin.ch/eli/oc/1995/1192_1192_1192)) |
 | [0.946.296.321](0.946.296.321%20Accordo%20commerciale%20con%20la%20Repubblica%20del%20Paraguay%20%281969%29.md) | Accordo commerciale del 2 aprile 1969 tra la Confederazione Svizzera e la Repubblica del Paraguay |  | 1969-12-12 | 1969-12-12 ([RU 1970 41](https://fedlex.data.admin.ch/eli/oc/1970/38_40_41)) |
 | [0.946.296.411](0.946.296.411%20Accordo%20commerciale%20con%20la%20Repubblica%20del%20Per%C3%B9%20%281953%29.md) | Accordo commerciale del 20 luglio 1953 tra la Confederazione Svizzera e la Repubblica del Perù |  | 1954-10-21 | 1954-10-21 ([RU 1955 295](https://fedlex.data.admin.ch/eli/oc/1955/279_287_295)) |
 | [0.946.296.631](0.946.296.631%20Accordo%20economico%20con%20la%20Repubblica%20Socialista%20di%20Romania%20%28con%20Protocollo%20e%20Scambio%20di%20lettere%29.md) | Accordo economico del 13 dicembre 1972 tra la Confederazione Svizzera e la Repubblica Socialista di Romania (con Protocollo e Scambio di lettere) |  | 1973-04-15 | 1973-04-15 ([RU 1973 605](https://fedlex.data.admin.ch/eli/oc/1973/605_605_605)) |
