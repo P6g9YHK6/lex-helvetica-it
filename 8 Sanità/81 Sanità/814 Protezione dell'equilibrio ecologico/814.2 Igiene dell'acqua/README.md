@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [814.20](814.20%20Legge%20federale%20sulla%20protezione%20delle%20acque%20%28LPAc%29.md) | Legge federale del 24 gennaio 1991 sulla protezione delle acque (LPAc) | LPAc | 1992-11-01 | 2000-01-01 ([RU 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
-| [814.201](814.201%20Ordinanza%20sulla%20protezione%20delle%20acque%20%28OPAc%29.md) | Ordinanza del 28 ottobre 1998 sulla protezione delle acque (OPAc) | OPAc | 1999-01-01 | 1999-08-01 ([RU 1999 2045](https://fedlex.data.admin.ch/eli/oc/1999/321)) |
+| [814.201](814.201%20Ordinanza%20sulla%20protezione%20delle%20acque%20%28OPAc%29.md) | Ordinanza del 28 ottobre 1998 sulla protezione delle acque (OPAc) | OPAc | 1999-01-01 | 2000-03-01 ([RU 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
