@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [747.22](747.22%20Navigazione%20sulle%20acque%20confinarie/) | Navigazione sulle acque confinarie | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="747.22%20Navigazione%20sulle%20acque%20confinarie/747.224%20Reno/">747.224</a> Reno (3)</details> |
+| [747.22](747.22%20Navigazione%20sulle%20acque%20confinarie/) | Navigazione sulle acque confinarie | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="747.22%20Navigazione%20sulle%20acque%20confinarie/747.224%20Reno/">747.224</a> Reno (4)</details> |
