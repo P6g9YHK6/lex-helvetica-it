@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20260308/it"
-version_date: "2026-03-08"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20290101/it"
+version_date: "2029-01-01"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Costituzione federale della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 8 marzo 2026)
+del 18 aprile 1999 (Stato 1° gennaio 2029)
 
 **Preambolo**
 
@@ -1073,18 +1073,11 @@ La legislazione nel campo dell’energia nucleare compete alla Confederazione.
 
 <sup>1</sup> Il settore monetario compete alla Confederazione; essa soltanto ha il diritto di battere moneta e di emettere banconote.
 
-<sup>1bis</sup> L’unità monetaria svizzera è il franco.[^art_99-1]
-
 <sup>2</sup> La Banca nazionale svizzera, in quanto banca centrale indipendente, conduce una politica monetaria nell’interesse generale del Paese; è amministrata con la collaborazione e sotto la vigilanza della Confederazione.
-
-<sup>2bis</sup> La Banca nazionale garantisce l’approvvigionamento in numerario.[^art_99-2]
 
 <sup>3</sup> La Banca nazionale costituisce sufficienti riserve monetarie attingendo ai suoi proventi; parte di tali riserve è costituita in oro.
 
 <sup>4</sup> L’utile netto della Banca nazionale spetta per almeno due terzi ai Cantoni.
-
-[^art_99-1]: Accettato nella votazione popolare dell’8 mar. 2026, in vigore dal 8 mar. 2026 (DF del 17 set. 2025, DCF del 7 dic. 2026; [RU **2026** 738](https://fedlex.data.admin.ch/eli/oc/2026/738); [FF **2023** 602](https://fedlex.data.admin.ch/eli/fga/2023/602); [**2024** 1679](https://fedlex.data.admin.ch/eli/fga/2024/1679); [**2026** 3252](https://fedlex.data.admin.ch/eli/fga/2026/3252)).
-[^art_99-2]: Accettato nella votazione popolare dell’8 mar. 2026, in vigore dal 8 mar. 2026 (DF del 17 set. 2025, DCF del 7 dic. 2026; [RU **2026** 738](https://fedlex.data.admin.ch/eli/oc/2026/738); [FF **2023** 602](https://fedlex.data.admin.ch/eli/fga/2023/602); [**2024** 1679](https://fedlex.data.admin.ch/eli/fga/2024/1679); [**2026** 3252](https://fedlex.data.admin.ch/eli/fga/2026/3252)).
 
 ##### Art. 100 Politica congiunturale <a id="art-100"></a>
 
@@ -1542,7 +1535,11 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 <sup>2</sup> Per quanto compatibile con il tipo di imposta, in tale ambito vanno osservati in particolare i principi della generalità e dell’uniformità dell’imposizione, come pure il principio dell’imposizione secondo la capacità economica.
 
+<sup>2bis</sup> In materia di imposta immobiliare sulle abitazioni secondarie prevalentemente a uso proprio, entro i limiti della legislazione federale i Cantoni possono derogare ai principi di cui al capoverso 2 a condizione che il valore locativo delle abitazioni secondarie a uso proprio non sia assoggettato a imposta da parte della Confederazione e dei Cantoni.[^art_127-1]
+
 <sup>3</sup> La doppia imposizione intercantonale è vietata. La Confederazione prende i provvedimenti necessari.
+
+[^art_127-1]: Accettato nella [votazione popolare del 28 set. 2025](http://www.bk.admin.ch/ch/i/pore/va/20250928/index.html), in vigore dal 1° gen. 2029 (DF del 20 dic. 2024, DFC del 30 apr. 2026, DCF de 1° apr. 2026; [RU **2026** 212](https://fedlex.data.admin.ch/eli/oc/2026/212); [FF **2024** 1773](https://fedlex.data.admin.ch/eli/fga/2024/1773), [2101](https://fedlex.data.admin.ch/eli/fga/2024/2101); [**2025** 17](https://fedlex.data.admin.ch/eli/fga/2025/17); [**2026** 1165](https://fedlex.data.admin.ch/eli/fga/2026/1165)).
 
 #### Art. 128 Imposte dirette[^art_128-1]* <a id="art-128"></a>
 
@@ -1550,7 +1547,7 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 - a. sul reddito delle persone fisiche, con un’aliquota massima dell’11,5 per cento;
 - b.[^art_128-2] sul reddito netto delle persone giuridiche, con un’aliquota massima dell’8,5 per cento;
-- c.[^art_128-3] …
+- c.[^art_128-3] ...
 
 <sup>2</sup> Nella determinazione delle aliquote la Confederazione prende in considerazione l’onere causato dalle imposte dirette cantonali e comunali.
 
@@ -1729,7 +1726,7 @@ I partiti partecipano alla formazione dell’opinione e della volontà popolari.
 <sup>2</sup> Sottostanno al voto del Popolo:
 
 - a. le iniziative popolari per la revisione totale della Costituzione;
-- a<sup>bis</sup>.[^art_140-1] …
+- a<sup>bis</sup>.[^art_140-1] ...
 - b.[^art_140-2] le iniziative popolari per la revisione parziale della Costituzione presentate in forma di proposta generica e respinte dall’Assemblea federale;
 - c. il principio di una revisione totale della Costituzione in caso di disaccordo fra le due Camere.
 
@@ -2309,7 +2306,7 @@ Fino all’emanazione della pertinente legislazione federale, i Cantoni sono ten
 
 Per non oltre dieci anni dall’entrata in vigore della presente Costituzione, i Cantoni possono mantenere i loro disciplinamenti che, per assicurare l’esistenza di parti significative di un determinato ramo dell’industria alberghiera e della ristorazione, subordinano alla prova del bisogno l’apertura di nuovi esercizi pubblici.
 
-#### …[^x-1]
+#### ...[^x-1]
 
 [^x-1]: L’art. 106 ha un nuovo testo dall’11 mar. 2012, le disp. trans. sono prive d’oggetto.
 
@@ -2319,7 +2316,7 @@ Per non oltre dieci anni dall’entrata in vigore della presente Costituzione, i
 
 <sup>2</sup> Il giorno della festa nazionale non è computato nel numero dei giorni festivi secondo l’articolo 18 capoverso 2 della legge del 13 marzo 1964[^disposizione_transitoria_dell_art_110_cp-1] sul lavoro.
 
-#### …[^x-2]
+#### ...[^x-2]
 
 [^disposizione_transitoria_dell_art_110_cp-1]: [RS **822.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9884)
 [^x-2]: Abrogato nella [votazione popolare del 28 nov. 2004](http://www.bk.admin.ch/ch/i/pore/va/20041128/index.html), con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
@@ -2328,7 +2325,7 @@ Per non oltre dieci anni dall’entrata in vigore della presente Costituzione, i
 
 Gli assicurati che appartengono alla generazione d’entrata e che non dispongono pertanto di un periodo intero di contribuzione devono poter beneficiare della protezione minima prescritta dalla legge, a seconda dell’importo del loro reddito, entro 10–20 anni dall’entrata in vigore di quest’ultima.
 
-#### …[^x-3]
+#### ...[^x-3]
 
 [^x-3]: L’art. 126 ha un nuovo testo dal 2 dic. 2001, le disp. trans. sono prive d’oggetto.
 
@@ -2347,7 +2344,7 @@ La facoltà di riscuotere l’imposta federale diretta decade alla fine del 2035
 
 <sup>2</sup> Per garantire il finanziamento dell’assicurazione invalidità, il Consiglio federale aumenta le aliquote dell’imposta sul valore aggiunto, dal 1° gennaio 2011 al 31 dicembre 2017, come segue:
 
-- …
+- ...
 
 <sup>3</sup> Il provento dell’aumento secondo il capoverso 2 è devoluto integralmente al fondo di compensazione dell’assicurazione invalidità.[^14_disposizioni_transitorie_ad_art_130_i-4]
 
@@ -2355,7 +2352,7 @@ La facoltà di riscuotere l’imposta federale diretta decade alla fine del 2035
 
 <sup>5</sup> Il provento dell’aumento secondo il capoverso 4 è devoluto integralmente al fondo di cui all’articolo 87*a.*[^14_disposizioni_transitorie_ad_art_130_i-7]
 
-#### …[^x-4]
+#### ...[^x-4]
 
 [^14_disposizioni_transitorie_ad_art_130_i-3]: Accettato nella [votazione popolare del 4 mar. 2018](http://www.bk.admin.ch/ch/i/pore/va/20180304/index.html), in vigore dal 1° gen. 2021 (DF del 16. giu. 2017, DCF del 13 feb. 2019 – [RU **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [FF **2016** 5609](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 3611](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2297](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
 [^14_disposizioni_transitorie_ad_art_130_i-4]: Accettato nella [votazione popolare del 26 set. 2009](http://www.bk.admin.ch/ch/i/pore/va/20090926/index.html), in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – [RU **2010** 3821](https://fedlex.data.admin.ch/eli/oc/2010/542); [FF **2005** 4151](https://fedlex.data.admin.ch/eli/fga/2005/721), [**2008** 4573](https://fedlex.data.admin.ch/eli/fga/2008/933), [**2009** 3753](https://fedlex.data.admin.ch/eli/fga/2009/772)[3759](https://fedlex.data.admin.ch/eli/fga/2009/774)[3761](https://fedlex.data.admin.ch/eli/fga/2009/775)[7599](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
@@ -2364,7 +2361,7 @@ La facoltà di riscuotere l’imposta federale diretta decade alla fine del 2035
 [^14_disposizioni_transitorie_ad_art_130_i-7]: Accettato nella [votazione popolare del 9 feb. 2014](http://www.bk.admin.ch/ch/i/pore/va/20140209/index.html), in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – [RU **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 5843](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1283](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4003](https://fedlex.data.admin.ch/eli/fga/2013/897)5646, [**2014** 3507](https://fedlex.data.admin.ch/eli/fga/2014/970)[3511](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 [^x-4]: Abrogato dalla [votazione popolare del 4 mar. 2018](http://www.bk.admin.ch/ch/i/pore/va/20180304/index.html), con effetto dal 1° gen. 2021 (DF del 16. giu. 2017, DCF del 13 feb. 2019 – [RU **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [FF **2016** 5609](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 3611](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2297](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
 
-#### …[^x-5]
+#### ...[^x-5]
 
 [^x-5]: Abrogato nella [votazione popolare del 28 nov. 2004](http://www.bk.admin.ch/ch/i/pore/va/20041128/index.html), con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
@@ -2545,11 +2542,11 @@ Per le bevande spiritose sono vietati il commercio ambulante e ogni forma di ven
 
 b. Art. 36<sup>quinquies</sup> cpv. 1 primo periodo, 2 dal secondo all’ultimo periodo, e 4 secondo periodo[^disposizioni_finali_del_decreto_federale-3]
 
-<sup>1</sup> La Confederazione riscuote, per l’utilizzazione delle strade nazionali di prima e seconda classe, una tassa annuale di 40 franchi sui veicoli a motore e sui rimorchi immatricolati in Svizzera o all’estero, il cui peso complessivo non superi le 3,5 tonnellate. …
+<sup>1</sup> La Confederazione riscuote, per l’utilizzazione delle strade nazionali di prima e seconda classe, una tassa annuale di 40 franchi sui veicoli a motore e sui rimorchi immatricolati in Svizzera o all’estero, il cui peso complessivo non superi le 3,5 tonnellate. ...
 
-<sup>2</sup> … [Il Consiglio federale] Può esentare dalla tassa determinati veicoli e prevedere disposizioni speciali, segnatamente per gli spostamenti nelle zone di confine. Queste disposizioni non devono privilegiare i veicoli immatricolati all’estero. Il Consiglio federale può prevedere multe in casi di contravvenzione. I Cantoni prelevano la tassa sui veicoli immatricolati in Svizzera e sorvegliano l’osservanza delle prescrizioni per tutti i veicoli.
+<sup>2</sup> ... [Il Consiglio federale] Può esentare dalla tassa determinati veicoli e prevedere disposizioni speciali, segnatamente per gli spostamenti nelle zone di confine. Queste disposizioni non devono privilegiare i veicoli immatricolati all’estero. Il Consiglio federale può prevedere multe in casi di contravvenzione. I Cantoni prelevano la tassa sui veicoli immatricolati in Svizzera e sorvegliano l’osservanza delle prescrizioni per tutti i veicoli.
 
-<sup>4</sup> … Essa [la tassa] può anche essere applicata ad altre categorie di veicoli che non sono assoggettati alla tassa sul traffico pesante.
+<sup>4</sup> ... Essa [la tassa] può anche essere applicata ad altre categorie di veicoli che non sono assoggettati alla tassa sul traffico pesante.
 
 c. Art. 121<sup>bis</sup> cpv. 1, 2 e 3 primo e secondo periodo[^disposizioni_finali_del_decreto_federale-4]
 
@@ -2561,7 +2558,7 @@ c. Art. 121<sup>bis</sup> cpv. 1, 2 e 3 primo e secondo periodo[^disposizioni_fi
 
 <sup>2</sup> La maggioranza assoluta è accertata separatamente per ogni domanda. Non è tenuto conto delle domande lasciate senza risposta.
 
-<sup>3</sup> Se risultano accettati sia l’iniziativa sia il controprogetto, è determinante l’esito della terza domanda. Entra in vigore il testo che, secondo le risposte a questa domanda, ha raccolto il maggior numero di voti del Popolo e dei Cantoni. …
+<sup>3</sup> Se risultano accettati sia l’iniziativa sia il controprogetto, è determinante l’esito della terza domanda. Entra in vigore il testo che, secondo le risposte a questa domanda, ha raccolto il maggior numero di voti del Popolo e dei Cantoni. ...
 
 III
 
@@ -2575,7 +2572,7 @@ IV
 
 ## Indice analitico
 
-[^disposizioni_finali_del_decreto_federale-1]: [[RS **1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4713)3; [RU **1949** 1544](https://fedlex.data.admin.ch/eli/oc/1949/1511_1614_1544)art. 2, [**1951** 619](https://fedlex.data.admin.ch/eli/oc/1951/606_603_619)art. 2, [**1957** 1065](https://fedlex.data.admin.ch/eli/oc/1957/1027_1041_1065)art. 2, [**1958** 375](https://fedlex.data.admin.ch/eli/oc/1958/362_371_375)art. 2 [804](https://fedlex.data.admin.ch/eli/oc/1958/768_798_804)art. 2 [806](https://fedlex.data.admin.ch/eli/oc/1958/770_800_806)art. 2, [**1959** 234](https://fedlex.data.admin.ch/eli/oc/1959/224_234_234)art. 2 [933](https://fedlex.data.admin.ch/eli/oc/1959/912_942_933)art. 2, [**1961** 498](https://fedlex.data.admin.ch/eli/oc/1961/476_486_498)art. 2, [**1962** 803](https://fedlex.data.admin.ch/eli/oc/1962/749_783_803)art. 2 [1717](https://fedlex.data.admin.ch/eli/oc/1962/1637_1695_1717)art. 2 [1888](https://fedlex.data.admin.ch/eli/oc/1962/1804_1858_1888), [**1964** 93](https://fedlex.data.admin.ch/eli/oc/1964/97_93_93)art. 2, [**1966** 1714](https://fedlex.data.admin.ch/eli/oc/1966/1672_1730_1714)art. 2, [**1969** 1267](https://fedlex.data.admin.ch/eli/oc/1969/1249_1265_1267)art. 2, [**1970** 1653](https://fedlex.data.admin.ch/eli/oc/1970/1649_1653_1653)art. 2, [**1971** 329](https://fedlex.data.admin.ch/eli/oc/1971/325_329_329)art. 2 [905](https://fedlex.data.admin.ch/eli/oc/1971/905_905_905)art. 2 [907](https://fedlex.data.admin.ch/eli/oc/1971/907_907_907)art. 2, [**1972** 1681](https://fedlex.data.admin.ch/eli/oc/1972/1481_1509_1681)art. 2 [1684](https://fedlex.data.admin.ch/eli/oc/1972/1484_1512_1684)art. 2, [**1973** 429](https://fedlex.data.admin.ch/eli/oc/1973/429_429_429)art. 2 n. I a IV [1049](https://fedlex.data.admin.ch/eli/oc/1973/1051_1051_1049)art. 2 [1455](https://fedlex.data.admin.ch/eli/oc/1973/1455_1455_1455), [**1974** 721](https://fedlex.data.admin.ch/eli/oc/1974/721_721_721)art. 2 n. 1, [**1975** 1205](https://fedlex.data.admin.ch/eli/oc/1975/1205_1205_1205)art. 2, [**1976** 713](https://fedlex.data.admin.ch/eli/oc/1976/713_713_713)[715](https://fedlex.data.admin.ch/eli/oc/1976/715_715_715)[2003](https://fedlex.data.admin.ch/eli/oc/1976/2003_2003_2003), [**1977** 807](https://fedlex.data.admin.ch/eli/oc/1977/807_807_807)art. 2 [1849](https://fedlex.data.admin.ch/eli/oc/1977/1849_1849_1849)[2228](https://fedlex.data.admin.ch/eli/oc/1977/2228_2228_2228)[2230](https://fedlex.data.admin.ch/eli/oc/1977/2230_2230_2230), [**1978** 212](https://fedlex.data.admin.ch/eli/oc/1978/212_212_212)[484](https://fedlex.data.admin.ch/eli/oc/1978/484_484_484)[1578](https://fedlex.data.admin.ch/eli/oc/1978/1578_1578_1578)cifra I e II, **1979** 678, **1980** 380, **1981** 1243 1244, **1982** 138, **1983** 240 444, **1984** 290, **1985** 150 151 658 659 1025 n. I e II, 1026 cifra I e II 1648, **1987** 282 art. 2 cpv. 2 1125, **1988** art. 1, cpv. 2, **1991** 246 247 art. 1, cpv. 2 1122 1578, **1992** 1579 art. 2, cpv. 2, **1993** 3040 3041 art. 1, cpv. 2, **1994** 258 cifra I e II 263 cifra I e II 265 267 cifra II n. 1096 1097 1099 1101 art. 1, cpv. 2, **1995** 1455, **1996** 1490 a 1492 2502, **1998** 918 2031, **1999** 741 743 1239 1341]
+[^disposizioni_finali_del_decreto_federale-1]: [[RS **1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4713)3; [RU **1949** 1544](https://fedlex.data.admin.ch/eli/oc/1949/1511_1614_1544)art. 2, [**1951** 619](https://fedlex.data.admin.ch/eli/oc/1951/606_603_619)art. 2, [**1957** 1065](https://fedlex.data.admin.ch/eli/oc/1957/1027_1041_1065)art. 2, [**1958** 375](https://fedlex.data.admin.ch/eli/oc/1958/362_371_375)art. 2 [804](https://fedlex.data.admin.ch/eli/oc/1958/768_798_804)art. 2 [806](https://fedlex.data.admin.ch/eli/oc/1958/770_800_806)art. 2, [**1959** 234](https://fedlex.data.admin.ch/eli/oc/1959/224_234_234)art. 2 [933](https://fedlex.data.admin.ch/eli/oc/1959/912_942_933)art. 2, [**1961** 498](https://fedlex.data.admin.ch/eli/oc/1961/476_486_498)art. 2, [**1962** 803](https://fedlex.data.admin.ch/eli/oc/1962/749_783_803)art. 2 [1717](https://fedlex.data.admin.ch/eli/oc/1962/1637_1695_1717)art. 2 [1888](https://fedlex.data.admin.ch/eli/oc/1962/1804_1858_1888), [**1964** 93](https://fedlex.data.admin.ch/eli/oc/1964/97_93_93)art. 2, [**1966** 1714](https://fedlex.data.admin.ch/eli/oc/1966/1672_1730_1714)art. 2, [**1969** 1267](https://fedlex.data.admin.ch/eli/oc/1969/1249_1265_1267)art. 2, [**1970** 1653](https://fedlex.data.admin.ch/eli/oc/1970/1649_1653_1653)art. 2, [**1971** 329](https://fedlex.data.admin.ch/eli/oc/1971/325_329_329)art. 2 [905](https://fedlex.data.admin.ch/eli/oc/1971/905_905_905)art. 2 [907](https://fedlex.data.admin.ch/eli/oc/1971/907_907_907)art. 2, [**1972** 1681](https://fedlex.data.admin.ch/eli/oc/1972/1481_1509_1681)art. 2 [1684](https://fedlex.data.admin.ch/eli/oc/1972/1484_1512_1684)art. 2, [**1973** 429](https://fedlex.data.admin.ch/eli/oc/1973/429_429_429)art. 2 n. I a IV [1049](https://fedlex.data.admin.ch/eli/oc/1973/1051_1051_1049)art. 2 [1455](https://fedlex.data.admin.ch/eli/oc/1973/1455_1455_1455), [**1974** 721](https://fedlex.data.admin.ch/eli/oc/1974/721_721_721)art. 2 n. 1, [**1975** 1205](https://fedlex.data.admin.ch/eli/oc/1975/1205_1205_1205)art. 2, [**1976** 713](https://fedlex.data.admin.ch/eli/oc/1976/713_713_713)[715](https://fedlex.data.admin.ch/eli/oc/1976/715_715_715)[2003](https://fedlex.data.admin.ch/eli/oc/1976/2003_2003_2003), [**1977** 807](https://fedlex.data.admin.ch/eli/oc/1977/807_807_807)art. 2 [1849](https://fedlex.data.admin.ch/eli/oc/1977/1849_1849_1849)[2228](https://fedlex.data.admin.ch/eli/oc/1977/2228_2228_2228)[2230](https://fedlex.data.admin.ch/eli/oc/1977/2230_2230_2230), [**1978** 212](https://fedlex.data.admin.ch/eli/oc/1978/212_212_212)[484](https://fedlex.data.admin.ch/eli/oc/1978/484_484_484)[1578](https://fedlex.data.admin.ch/eli/oc/1978/1578_1578_1578)n. I e II, [**1979** 678](https://fedlex.data.admin.ch/eli/oc/1979/678_678_678), [**1980** 380](https://fedlex.data.admin.ch/eli/oc/1980/380_380_380), [**1981** 1243](https://fedlex.data.admin.ch/eli/oc/1981/1243_1243_1243)[1244](https://fedlex.data.admin.ch/eli/oc/1981/1244_1244_1244), [**1982** 138](https://fedlex.data.admin.ch/eli/oc/1982/138_138_138), [**1983** 240](https://fedlex.data.admin.ch/eli/oc/1983/240_240_240)[444](https://fedlex.data.admin.ch/eli/oc/1983/444_444_444), [**1984** 290](https://fedlex.data.admin.ch/eli/oc/1984/290_290_290), [**1985** 150](https://fedlex.data.admin.ch/eli/oc/1985/150_150_150)[151](https://fedlex.data.admin.ch/eli/oc/1985/151_151_151)[658](https://fedlex.data.admin.ch/eli/oc/1985/658_658_658)[659](https://fedlex.data.admin.ch/eli/oc/1985/659_659_659)[1025](https://fedlex.data.admin.ch/eli/oc/1985/1025_1025_1025)n. I e II, [1026](https://fedlex.data.admin.ch/eli/oc/1985/1026_1026_1026)n. I e II [1648](https://fedlex.data.admin.ch/eli/oc/1985/1648_1648_1648), [**1987** 282](https://fedlex.data.admin.ch/eli/oc/1987/282_282_282)art. 2 cpv. 2 [1125](https://fedlex.data.admin.ch/eli/oc/1987/1125_1125_1125), **1988** art. 1, cpv. 2, [**1991** 246](https://fedlex.data.admin.ch/eli/oc/1991/246_246_246)[247](https://fedlex.data.admin.ch/eli/oc/1991/247_247_247)art. 1, cpv. 2 [1122](https://fedlex.data.admin.ch/eli/oc/1991/1122_1122_1122)1578, [**1992** 1579](https://fedlex.data.admin.ch/eli/oc/1992/1579_1579_1579)art. 2, cpv. 2, [**1993** 3040](https://fedlex.data.admin.ch/eli/oc/1993/3040_3040_3040)[3041](https://fedlex.data.admin.ch/eli/oc/1993/3041_3041_3041)art. 1, cpv. 2, [**1994** 258](https://fedlex.data.admin.ch/eli/oc/1994/258_258_258)n. I e II [263](https://fedlex.data.admin.ch/eli/oc/1994/263_263_263)n. I e II [265](https://fedlex.data.admin.ch/eli/oc/1994/265_265_265)[267](https://fedlex.data.admin.ch/eli/oc/1994/267_267_267)n. II [1096](https://fedlex.data.admin.ch/eli/oc/1994/1096_1096_1096)[1097](https://fedlex.data.admin.ch/eli/oc/1994/1097_1097_1097)[1099](https://fedlex.data.admin.ch/eli/oc/1994/1099_1099_1099)[1101](https://fedlex.data.admin.ch/eli/oc/1994/1101_1101_1101)art. 1, cpv. 2, [**1995** 1455](https://fedlex.data.admin.ch/eli/oc/1995/1455_1455_1455), [**1996** 1490](https://fedlex.data.admin.ch/eli/oc/1996/1490_1490_1490)a 1492 2502, **1998** 918 2031, **1999** 741 743 1239 1341]
 [^disposizioni_finali_del_decreto_federale-2]: Art. 105
 [^disposizioni_finali_del_decreto_federale-3]: Art. 86 cpv. 2
 [^disposizioni_finali_del_decreto_federale-4]: Ora art. 139*b*
@@ -2588,7 +2585,7 @@ Le indicazioni sono solo informali e non sono giuridicamente vincolanti.
 
 **Abitazioni** 41, 108–109
 
-**Abitazioni** **secondarie** *75b*
+**Abitazioni** **secondarie** 75*b*, 127
 
 **Abrogazione** della Costituzione federale del 29 maggio 1874 cifra II
 
@@ -3730,6 +3727,8 @@ Imposta
 - – sul valore aggiunto 130, 134, 196 n. 14
 - – sulla birra 131
 - – sulle automobili 131
+
+Imposta immobiliare sulle abitazioni secondarie 127
 
 Imposte
 
