@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [535.100](535.100%20Conferimento%20del%20carattere%20obbligatorio%20generale%20al%20contratto%20collettivo%20di%20lavoro.md) | Conferimento del carattere obbligatorio generale al contratto collettivo di lavoro |  | 1998-10-27 | 1998-10-27 |
 | [535.200](535.200%20Contratto%20normale%20di%20lavoro%20per%20il%20personale%20domestico.md) | Contratto normale di lavoro per il personale domestico |  | 1987-09-07 | 1987-09-07 |
+| [535.230](535.230%20Contratto%20normale%20di%20lavoro%20per%20il%20personale%20dell%27agricoltura%20%28CNL%20agr%29.md) | Contratto normale di lavoro per il personale dell'agricoltura | CNL agr | 1998-12-01 | 1998-12-01 |
