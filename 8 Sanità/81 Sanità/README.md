@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
+![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [811](811%20Professioni%20mediche/) | Professioni mediche | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="811%20Professioni%20mediche/811.1%20Professioni%20mediche%20universitarie/">811.1</a> Professioni mediche universitarie (2)</details> |
+| [811](811%20Professioni%20mediche/) | Professioni mediche | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="811%20Professioni%20mediche/811.1%20Professioni%20mediche%20universitarie/">811.1</a> Professioni mediche universitarie (3)</details> |
 | [812](812%20Sostanze%20terapeutiche/) | Sostanze terapeutiche | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="812%20Sostanze%20terapeutiche/812.2%20Medicamenti%20e%20dispositivi%20medici/">812.2</a> Medicamenti e dispositivi medici (1)</details> |
 | [813](813%20Prodotti%20chimici/) | Prodotti chimici | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="813%20Prodotti%20chimici/813.016.5%20Ordinanza%20sulla%20buona%20prassi%20di%20laboratorio%20%28OBPL%29.md">813.016.5</a> Ordinanza del 2 febbraio 2000 sulla buona prassi di laboratorio (OBPL)</details> |
 | [814](814%20Protezione%20dell%27equilibrio%20ecologico/) | Protezione dell'equilibrio ecologico | <details><summary>21 atti, mostra il contenuto</summary>📂 <a href="814%20Protezione%20dell%27equilibrio%20ecologico/814.0%20In%20generale/">814.0</a> In generale (6)<br>📂 <a href="814%20Protezione%20dell%27equilibrio%20ecologico/814.1%20Protezione%20del%20suolo/">814.1</a> Protezione del suolo (1)<br>📂 <a href="814%20Protezione%20dell%27equilibrio%20ecologico/814.2%20Igiene%20dell%27acqua/">814.2</a> Igiene dell&#x27;acqua (3)<br>📂 <a href="814%20Protezione%20dell%27equilibrio%20ecologico/814.3%20Igiene%20dell%27atmosfera/">814.3</a> Igiene dell&#x27;atmosfera (1)<br>📂 <a href="814%20Protezione%20dell%27equilibrio%20ecologico/814.4%20Lotta%20contro%20i%20rumori/">814.4</a> Lotta contro i rumori (1)<br>📂 <a href="814%20Protezione%20dell%27equilibrio%20ecologico/814.5%20Radioprotezione/">814.5</a> Radioprotezione (4)<br>📂 <a href="814%20Protezione%20dell%27equilibrio%20ecologico/814.6%20Rifiuti/">814.6</a> Rifiuti (3)<br>📂 <a href="814%20Protezione%20dell%27equilibrio%20ecologico/814.7%20Protezione%20dalle%20radiazioni%20non%20ionizzanti%20e%20dagli%20stimoli%E2%80%A6/">814.7</a> Protezione dalle radiazioni non ionizzanti e dagli stimoli sonori (1)<br>📂 <a href="814%20Protezione%20dell%27equilibrio%20ecologico/814.9%20Ingegneria%20genetica%20in%20ambito%20non%20umano/">814.9</a> Ingegneria genetica in ambito non umano (1)</details> |
