@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [742.14](742.14%20Costruzione%20ed%20esercizio/) | Costruzione ed esercizio | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="742.14%20Costruzione%20ed%20esercizio/742.141.3%20Ordinanza%20concernente%20l%27unit%C3%A0%20tecnica%20delle%20ferrovie.md">742.141.3</a> Ordinanza del 16 dicembre 1938 concernente l&#x27;unità tecnica delle ferrovie<br>📄 <a href="742.14%20Costruzione%20ed%20esercizio/742.143.6%20Ordinanza%20concernente%20il%20controllo%20delle%20caldaie%20per%20locomotive%20a%20vapore%20delle%20imprese%20ferroviarie%E2%80%A6.md">742.143.6</a> Ordinanza del 7 agosto 1974 concernente il controllo delle caldaie per locomotive a vapore delle imprese ferroviarie in concessione</details> |
+| [742.14](742.14%20Costruzione%20ed%20esercizio/) | Costruzione ed esercizio | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="742.14%20Costruzione%20ed%20esercizio/742.140%20Ordinanza%20dell%27Assemblea%20federale%20relativa%20al%20regolamento%20del%20fondo%20per%20i%20grandi%20progetti%20ferroviari.md">742.140</a> Ordinanza dell&#x27;Assemblea federale del 9 ottobre 1998 relativa al regolamento del fondo per i grandi progetti ferroviari<br>📄 <a href="742.14%20Costruzione%20ed%20esercizio/742.141.3%20Ordinanza%20concernente%20l%27unit%C3%A0%20tecnica%20delle%20ferrovie.md">742.141.3</a> Ordinanza del 16 dicembre 1938 concernente l&#x27;unità tecnica delle ferrovie<br>📄 <a href="742.14%20Costruzione%20ed%20esercizio/742.143.6%20Ordinanza%20concernente%20il%20controllo%20delle%20caldaie%20per%20locomotive%20a%20vapore%20delle%20imprese%20ferroviarie%E2%80%A6.md">742.143.6</a> Ordinanza del 7 agosto 1974 concernente il controllo delle caldaie per locomotive a vapore delle imprese ferroviarie in concessione</details> |
