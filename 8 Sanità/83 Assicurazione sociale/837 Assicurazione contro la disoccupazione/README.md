@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -12,5 +12,6 @@
 | [837.02](837.02%20Ordinanza%20sull%27assicurazione%20obbligatoria%20contro%20la%20disoccupazione%20e%20l%27indennit%C3%A0%20per%20insolvenza%E2%80%A6.md) | Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI) | OADI | 1984-01-01 | 2001-01-01 ([RU 2000 2921](https://fedlex.data.admin.ch/eli/oc/2000/515)) |
 | [837.023.3](837.023.3%20Ordinanza%20concernente%20l%27indennizzo%20dei%20Cantoni%20per%20l%27esecuzione%20della%20legge%20sull%27assicurazione%E2%80%A6.md) | Ordinanza del 29 giugno 2001 concernente l'indennizzo dei Cantoni per l'esecuzione della legge sull'assicurazione contro la disoccupazione (Ordinanza sull'indennizzo delle spese d'esecuzione della LADI) |  | 2002-01-01 | 2002-01-01 ([RU 2001 2269](https://fedlex.data.admin.ch/eli/oc/2001/326)) |
 | [837.063.1](837.063.1%20Ordinanza%20sui%20sistemi%20d%27informazione%20e%20di%20pagamento%20dell%27assicurazione%20contro%20la%20disoccupazione%20%281983%29.md) | Ordinanza del 28 novembre 1983 sui sistemi d'informazione e di pagamento dell'assicurazione contro la disoccupazione |  | 1984-01-01 | 2001-01-01 ([RU 2000 2921](https://fedlex.data.admin.ch/eli/oc/2000/515)) |
+| [837.141](837.141%20Ordinanza%20sul%20finanziamento%20dell%27assicurazione%20contro%20la%20disoccupazione%20%28OFAD%29%20%281996%29.md) | Ordinanza del 31 gennaio 1996 sul finanziamento dell'assicurazione contro la disoccupazione (OFAD) | OFAD | 1996-01-01 | 2002-01-01 ([RU 2002 342](https://fedlex.data.admin.ch/eli/oc/2002/75)) |
 | [837.171](837.171%20Ordinanza%20sull%27assicurazione%20contro%20gli%20infortuni%20dei%20disoccupati.md) | Ordinanza del 24 gennaio 1996 sull'assicurazione contro gli infortuni dei disoccupati |  | 1996-01-01 | 2000-01-01 ([RU 1999 2549](https://fedlex.data.admin.ch/eli/oc/1999/400)) |
 | [837.174](837.174%20Ordinanza%20sulla%20previdenza%20professionale%20obbligatoria%20dei%20disoccupati.md) | Ordinanza del 3 marzo 1997 sulla previdenza professionale obbligatoria dei disoccupati |  | 1997-07-01 | 2002-01-01 ([RU 2002 202](https://fedlex.data.admin.ch/eli/oc/2002/36)) |
