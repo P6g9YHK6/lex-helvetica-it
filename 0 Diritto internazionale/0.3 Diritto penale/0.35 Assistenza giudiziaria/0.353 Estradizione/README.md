@@ -2,7 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
+![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [0.353.934.9](0.353.934.9%20Trattato%20del%209%20luglio%201869%20tra%20la%20Svizzera%20e%20la%20Francia%E2%80%A6/) | Trattato del 9 luglio 1869 tra la Svizzera e la Francia per la reciproca estradizione dei delinquenti | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.353.934.9%20Trattato%20del%209%20luglio%201869%20tra%20la%20Svizzera%20e%20la%20Francia%E2%80%A6/0.353.934.93%20Scambio%20di%20lettere%20con%20la%20Francia%20sull%27applicazione%20della%20Convenzione%20europea%20di%20estradizione%20ai%E2%80%A6%20%281993%29.md">0.353.934.93</a> Scambio di lettere del 24 febbraio/11 marzo 1993 fra la Svizzera e la Francia sull&#x27;applicazione della Convenzione europea di estradizione del 13 dicembre 1957 ai Territori francesi d&#x27;oltremare, della Polinesia francese, della Nuova Caledonia e di Wallis e Futuna, come anche alle collettività territoriali di Mayotte e Saint-Pierre-et-Miquelon</details> |
 
 ## Atti
 
