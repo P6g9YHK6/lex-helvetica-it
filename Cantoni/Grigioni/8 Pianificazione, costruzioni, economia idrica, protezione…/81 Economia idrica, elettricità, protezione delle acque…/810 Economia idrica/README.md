@@ -2,11 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [810.110](810.110%20Ordinanza%20relativa%20alla%20legge%20sui%20diritti%20d%27acqua%20del%20Cantone%20dei%20Grigioni%20%28OGDA%29.md) | Ordinanza relativa alla legge sui diritti d'acqua del Cantone dei Grigioni | OGDA | 1995-07-01 | 1995-07-01 |
+| [810.120](810.120%20Regolamento%20sull%27assicurazione.md) | Regolamento sull'assicurazione |  | 1995-07-01 | 1995-07-01 |
 | [810.200](810.200%20Ordinanza%20di%20esecuzione%20della%20legge%20federale%20sulla%20utilizzazione%20delle%20forze%20idrauliche.md) | Ordinanza di esecuzione della legge federale del 22 dicembre 1916 sulla utilizzazione delle forze idrauliche |  | 1969-01-01 | 1969-01-01 |
