@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -11,3 +11,5 @@
 | [506.070](506.070%20Regolamento%20per%20la%20Commissione%20per%20la%20promozione%20della%20cura%20e%20assistenza%20a%20domicilio.md) | Regolamento per la Commissione per la promozione della cura e assistenza a domicilio |  | 1998-12-01 | 1998-12-01 |
 | [506.100](506.100%20Regolamento%20per%20lo%20scambio%20del%20personale%20addetto%20alla%20cura%20e%20all%27assistenza%20e%20per%20l%27intervento%20delle%E2%80%A6.md) | Regolamento per lo scambio del personale addetto alla cura e all'assistenza e per l'intervento delle organizzazioni interregionali |  | 1998-07-01 | 1998-07-01 |
 | [506.110](506.110%20Regolamento%20per%20lo%20sgravio%20e%20l%27assunzione%20di%20congiunti%20che%20dispensano%20cure.md) | Regolamento per lo sgravio e l'assunzione di congiunti che dispensano cure |  | 1998-07-01 | 1998-07-01 |
+| [506.700](506.700%20Ordinanza%20sulle%20condizioni%20d%27assunzione%20per%20i%20primari%20e%20i%20direttori%20medici%20negli%20ospedali%20aventi%E2%80%A6.md) | Ordinanza sulle condizioni d'assunzione per i primari e i direttori medici negli ospedali aventi diritto a sussidio nel Cantone dei Grigioni |  | 2004-01-01 | 2004-01-01 |
+| [506.750](506.750%20Ordinanza%20sulla%20gestione%20di%20pool%20negli%20ospedali%20pubblici.md) | Ordinanza sulla gestione di pool negli ospedali pubblici |  | 2004-01-01 | 2004-01-01 |
