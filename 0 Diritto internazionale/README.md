@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 41](https://img.shields.io/badge/Atti-41-A3261F)
+![Atti: 42](https://img.shields.io/badge/Atti-42-A3261F)
 
 ## Settori
 
@@ -14,5 +14,5 @@
 | [0.4](0.4%20Scuola/) | Scuola - Scienza - Cultura | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="0.4%20Scuola/0.41%20Scuola/">0.41</a> Scuola (1)</details> |
 | [0.6](0.6%20Finanze/) | Finanze | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="0.6%20Finanze/0.63%20Dogane/">0.63</a> Dogane (2)</details> |
 | [0.7](0.7%20Lavori%20pubblici/) | Lavori pubblici - Energie - Trasporti e comunicazioni | <details><summary>8 atti, mostra il contenuto</summary>📂 <a href="0.7%20Lavori%20pubblici/0.72%20Lavori%20pubblici/">0.72</a> Lavori pubblici (1)<br>📂 <a href="0.7%20Lavori%20pubblici/0.74%20Trasporti%20e%20comunicazioni/">0.74</a> Trasporti e comunicazioni (7)</details> |
-| [0.8](0.8%20Sanit%C3%A0/) | Sanità - Lavoro - Sicurezza sociale | <details><summary>8 atti, mostra il contenuto</summary>📂 <a href="0.8%20Sanit%C3%A0/0.81%20Sanit%C3%A0/">0.81</a> Sanità (6)<br>📂 <a href="0.8%20Sanit%C3%A0/0.85%20Assistenza/">0.85</a> Assistenza (2)</details> |
+| [0.8](0.8%20Sanit%C3%A0/) | Sanità - Lavoro - Sicurezza sociale | <details><summary>9 atti, mostra il contenuto</summary>📂 <a href="0.8%20Sanit%C3%A0/0.81%20Sanit%C3%A0/">0.81</a> Sanità (6)<br>📂 <a href="0.8%20Sanit%C3%A0/0.85%20Assistenza/">0.85</a> Assistenza (3)</details> |
 | [0.9](0.9%20Economia/) | Economia - Cooperazione tecnica | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="0.9%20Economia/0.92%20Foreste/">0.92</a> Foreste. Caccia. Pesca (3)</details> |
