@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.812.101.945.4](0.812.101.945.4%20Accordo%20con%20l%27Italia%20concernente%20il%20commercio%20dei%20medicinali%20%281936%29.md) | Accordo del 20 giugno 1936 tra la Svizzera e l'Italia concernente il commercio dei medicinali |  | 1939-05-01 | 1939-05-01 ([RU 55 464](https://fedlex.data.admin.ch/eli/oc/55/528_540_464)) |
+| [0.812.101.951.4](0.812.101.951.4%20Scambio%20di%20note%20con%20il%20Liechtenstein%20concernente%20la%20validit%C3%A0%20della%20legislazione%20svizzera%E2%80%A6%20%282001%29.md) | Scambio di note dell' 11 dicembre 2001 tra la Svizzera e il Liechtenstein concernente la validità della legislazione svizzera per gli agenti terapeutici nel Liechtenstein |  | 2002-01-01 | 2002-01-01 ([RU 2002 2788](https://fedlex.data.admin.ch/eli/oc/2002/410)) |
 | [0.812.121.0](0.812.121.0%20Convenzione%20unica%20sugli%20stupefacenti%20del%201961%2C%20conchiusa%20il%2030%20marzo%201961%20%281961%29.md) | Convenzione unica sugli stupefacenti del 1961, conchiusa il 30 marzo 1961 |  | 1970-02-22 | 2001-12-18 ([RU 2002 472](https://fedlex.data.admin.ch/eli/oc/2002/110)) |
 | [0.812.121.1](0.812.121.1%20Protocollo%20che%20pone%20fine%20agli%20accordi%20di%20Bruxelles%20per%20l%27unificazione%20delle%20formule%E2%80%A6%20%281952%29.md) | Protocollo del 20 maggio 1952 che pone fine agli accordi di Bruxelles per l'unificazione delle formule di medicinali eroici |  | 1953-03-10 | 1953-03-10 ([RU 1953 497](https://fedlex.data.admin.ch/eli/oc/1953/485_481_497)) |
 | [0.812.121.2](0.812.121.2%20Convenzione%20internazionale%20dell%27oppio%20%28con%20Protocolli%29.md) | Convenzione internazionale dell'oppio, del 23 gennaio 1912 (con Protocolli) |  | 1925-01-15 | 1971-09-01 ([RU 1971 1607](https://fedlex.data.admin.ch/eli/oc/1971/1607_1607_1607)) |
