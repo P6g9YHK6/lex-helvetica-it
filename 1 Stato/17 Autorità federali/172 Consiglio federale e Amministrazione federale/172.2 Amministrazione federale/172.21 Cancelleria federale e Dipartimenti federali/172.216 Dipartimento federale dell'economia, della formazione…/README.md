@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.216.1](172.216.1%20Ordinanza%20sull%27organizzazione%20del%20Dipartimento%20federale%20dell%27economia%2C%20della%20formazione%E2%80%A6%20%28Org-DEFR%29.md) | Ordinanza del 14 giugno 1999 sull'organizzazione del Dipartimento federale dell'economia, della formazione e della ricerca (Org-DEFR) | Org-DEFR | 1999-07-01 | 1999-07-01 ([RU 1999 2179](https://fedlex.data.admin.ch/eli/oc/1999/344)) |
+| [172.216.1](172.216.1%20Ordinanza%20sull%27organizzazione%20del%20Dipartimento%20federale%20dell%27economia%2C%20della%20formazione%E2%80%A6%20%28Org-DEFR%29.md) | Ordinanza del 14 giugno 1999 sull'organizzazione del Dipartimento federale dell'economia, della formazione e della ricerca (Org-DEFR) | Org-DEFR | 1999-07-01 | 2004-01-01 ([RU 2003 4537](https://fedlex.data.admin.ch/eli/oc/2003/671)) |
