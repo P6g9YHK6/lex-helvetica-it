@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -20,5 +20,6 @@
 | [0.193.414.63](0.193.414.63%20Trattato%20con%20il%20Giappone%20per%20risolvere%20in%20via%20giudiziaria%20le%20controversie%20che%20sorgessero%E2%80%A6%20%281924%29.md) | Trattato del 26 dicembre 1924 fra la Svizzera e il Giappone per risolvere in via giudiziaria le controversie che sorgessero fra i due Paesi |  | 1925-12-19 | 1925-12-19 ([RU 42 24](https://fedlex.data.admin.ch/eli/oc/42/26_26_24)) |
 | [0.193.415.98](0.193.415.98%20Trattato%20di%20conciliazione%20con%20la%20Norvegia%20%281925%29.md) | Trattato di conciliazione del 21 agosto 1925 tra la Svizzera e la Norvegia |  | 1926-07-08 | 1926-07-08 ([RU 42 296](https://fedlex.data.admin.ch/eli/oc/42/280_300_296)) |
 | [0.193.416.36](0.193.416.36%20Trattato%20di%20conciliazione%20con%20i%20Paesi%20Bassi%20%281925%29.md) | Trattato di conciliazione del 12 dicembre 1925 tra la Svizzera e i Paesi Bassi |  | 1927-06-11 | 1927-06-11 ([RU 43 152](https://fedlex.data.admin.ch/eli/oc/43/146_154_152)) |
+| [0.193.416.54](0.193.416.54%20Trattato%20di%20conciliazione%2C%20di%20regolamento%20giudiziario%20e%20d%27arbitrato%20con%20il%20Portogallo%20%281928%29.md) | Trattato del 17 ottobre 1928 di conciliazione, di regolamento giudiziario e d'arbitrato tra la Svizzera e il Portogallo |  | 1929-11-09 | 1929-11-09 ([RU 45 494](https://fedlex.data.admin.ch/eli/oc/45/506_532_494)) |
 | [0.193.416.63](0.193.416.63%20Trattato%20di%20conciliazione%2C%20di%20regolamento%20giudiziario%20e%20d%27arbitrato%20obbligatori%20con%20la%20Rumenia%20%281926%29.md) | Trattato del 3 febbraio 1926 di conciliazione, di regolamento giudiziario e d'arbitrato obbligatori tra la Svizzera e la Rumenia |  | 1926-08-27 | 1926-08-27 ([RU 42 400](https://fedlex.data.admin.ch/eli/oc/42/521_550_400)) |
 | [0.193.417.141](0.193.417.141%20Trattato%20di%20conciliazione%20con%20la%20Svezia%20%281924%29.md) | Trattato di conciliazione del 2 giugno 1924 tra la Svizzera e la Svezia |  | 1925-02-14 | 1925-02-14 ([RU 41 207](https://fedlex.data.admin.ch/eli/oc/41/207_211_207)) |
