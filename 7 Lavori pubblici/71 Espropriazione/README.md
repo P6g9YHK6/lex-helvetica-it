@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [711](711%20Legge%20federale%20sulla%20espropriazione%20%28LEspr%29.md) | Legge federale sulla espropriazione (LEspr) | LEspr | 1932-01-01 | 2000-01-01 ([RU 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
 | [711.11](711.11%20Ordinanza%20concernente%20i%20circondari%20federali%20di%20stima.md) | Ordinanza del 17 maggio 1972 concernente i circondari federali di stima |  | 1972-08-01 | 1997-01-01 ([RU 1995 4888](https://fedlex.data.admin.ch/eli/oc/1995/4888_4888_4888)) |
