@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [631.0](631.0%20Legge%20federale%20sulle%20dogane%20%28LD%29.md) | Legge federale del 1<sup>o</sup> ottobre 1925 sulle dogane (LD) | LD | 1926-10-01 | 2001-01-01 ([RU 2000 1300](https://fedlex.data.admin.ch/eli/oc/2000/212)) |
+| [631.0](631.0%20Legge%20federale%20sulle%20dogane%20%28LD%29.md) | Legge federale del 1<sup>o</sup> ottobre 1925 sulle dogane (LD) | LD | 1926-10-01 | 2002-03-01 ([RU 2002 248](https://fedlex.data.admin.ch/eli/oc/2002/53)) |
 | [631.01](631.01%20Ordinanza%20della%20legge%20sulle%20dogane%20%28OLD%29.md) | Ordinanza del 10 luglio 1926 della legge sulle dogane (OLD) | OLD | 1926-10-01 | 2001-02-01 ([RU 2001 267](https://fedlex.data.admin.ch/eli/oc/2001/56)) |
 | [631.071](631.071%20Ordinanza%20concernente%20lo%20sdoganamento%20con%20trasmissione%20elettronica%20di%20dati%20%28OSTED%29.md) | Ordinanza del 3 febbraio 1999 concernente lo sdoganamento con trasmissione elettronica di dati (OSTED) | OSTED | 1999-04-01 | 1999-04-01 ([RU 1999 1300](https://fedlex.data.admin.ch/eli/oc/1999/176)) |
 | [631.146.31](631.146.31%20Ordinanza%20sull%27agevolazione%20doganale%20secondo%20l%27impiego%20%28Ordinanza%20sulle%20agevolazioni%20doganali%2C%20OADo%29.md) | Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo) | OAD | 1999-10-01 | 2002-01-01 ([RU 2001 3077](https://fedlex.data.admin.ch/eli/oc/2001/460)) |
