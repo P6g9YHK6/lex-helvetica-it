@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
+![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
 
 ## Settori
 
@@ -36,6 +36,7 @@
 | [0.974.242.7](0.974.242.7%20Accordo%20di%20cooperazione%20tecnica%20tra%20la%20Repubblica%20d%27Indonesia%20e%20la%20Confederazione%20Svizzera%20%281971%29.md) | Accordo di cooperazione tecnica del 21 gennaio 1971 tra la Repubblica d'Indonesia e la Confederazione Svizzera |  | 1972-07-22 | 1972-07-22 ([RU 1972 2941](https://fedlex.data.admin.ch/eli/oc/1972/3106_3159_2941)) |
 | [0.974.247.2](0.974.247.2%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20del%20Kenya%20%281970%29.md) | Accordo di cooperazione tecnica e scientifica del 5 maggio 1970 tra la Confederazione Svizzera e la Repubblica del Kenya |  | 1970-05-05 | 1970-05-05 ([RU 1970 927](https://fedlex.data.admin.ch/eli/oc/1970/927_927_927)) |
 | [0.974.254.12](0.974.254.12%20Accordo%20di%20cooperazione%20tecnica%20con%20la%20Repubblica%20del%20Mali%20%28con%20Scambio%20di%20lettere%29.md) | Accordo di cooperazione tecnica del 6 ottobre 1977 tra la Confederazione Svizzera e la Repubblica del Mali (con Scambio di lettere) |  | 1977-10-06 | 1977-10-06 ([RU 1978 477](https://fedlex.data.admin.ch/eli/oc/1978/477_477_477)) |
+| [0.974.256.5](0.974.256.5%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20di%20Moldova%E2%80%A6%20%282001%29.md) | Accordo del 20 settembre 2001 tra il Governo della Confederazione Svizzera e il Governo della Repubblica di Moldova concernente l'aiuto umanitario e la cooperazione tecnica |  | 2002-01-30 | 2002-01-30 ([RU 2003 2667](https://fedlex.data.admin.ch/eli/oc/2003/408)) |
 | [0.974.258.1](0.974.258.1%20Accordo%20di%20cooperazione%20tecnica%20con%20il%20Governo%20del%20Regno%20del%20Nepal%20%281972%29.md) | Accordo di cooperazione tecnica del 18 agosto 1972 tra il Consiglio federale svizzero e il Governo del Regno del Nepal |  | 1973-03-06 | 1973-03-06 ([RU 1973 888](https://fedlex.data.admin.ch/eli/oc/1973/887_887_888)) |
 | [0.974.258.5](0.974.258.5%20Accordo%20quadro%20con%20il%20Governo%20della%20Repubblica%20di%20Nicaragua%20%281994%29.md) | Accordo quadro del 12 aprile 1994 tra il Consiglio federale svizzero e il Governo della Repubblica di Nicaragua |  | 1994-04-12 | 1994-04-12 ([RU 2002 3558](https://fedlex.data.admin.ch/eli/oc/2002/533)) |
 | [0.974.258.92](0.974.258.92%20Accordo%20di%20cooperazione%20tecnica%20con%20la%20Repubblica%20del%20Niger%20%281978%29.md) | Accordo di cooperazione tecnica del 7 agosto 1978 tra la Confederazione Svizzera e la Repubblica del Niger |  | 1978-08-07 | 1978-08-07 ([RU 1978 1573](https://fedlex.data.admin.ch/eli/oc/1978/1573_1573_1573)) |
