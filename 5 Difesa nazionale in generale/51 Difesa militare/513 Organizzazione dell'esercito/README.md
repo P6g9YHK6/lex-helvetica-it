@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [513.5](513.5%20Servizio%20della%20Croce%20Rossa/) | Servizio della Croce Rossa | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="513.5%20Servizio%20della%20Croce%20Rossa/513.511%20Decreto%20federale%20che%20accorda%20una%20sovvenzione%20alla%20Societ%C3%A0%20centrale%20della%20Croce%20Rossa%20svizzera.md">513.511</a> Decreto federale del 19 dicembre 1913 che accorda una sovvenzione alla Società centrale della Croce Rossa svizzera</details> |
+| [513.5](513.5%20Servizio%20della%20Croce%20Rossa/) | Servizio della Croce Rossa | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="513.5%20Servizio%20della%20Croce%20Rossa/513.511%20Decreto%20federale%20che%20accorda%20una%20sovvenzione%20alla%20Societ%C3%A0%20centrale%20della%20Croce%20Rossa%20svizzera.md">513.511</a> Decreto federale del 19 dicembre 1913 che accorda una sovvenzione alla Società centrale della Croce Rossa svizzera<br>📄 <a href="513.5%20Servizio%20della%20Croce%20Rossa/513.52%20Ordinanza%20sul%20Servizio%20della%20Croce%20Rossa%20%28OSCR%29.md">513.52</a> Ordinanza del 19 ottobre 1994 sul Servizio della Croce Rossa (OSCR)</details> |
 | [513.7](513.7%20Impiego%20della%20truppa%20nell%27ambito%20civile/) | Impiego della truppa nell'ambito civile | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="513.7%20Impiego%20della%20truppa%20nell%27ambito%20civile/513.71%20Ordinanza%20sull%27impiego%20della%20truppa%20per%20il%20servizio%20d%27ordine%20%28OSO%29.md">513.71</a> Ordinanza del 3 settembre 1997 sull&#x27;impiego della truppa per il servizio d&#x27;ordine (OSO)<br>📄 <a href="513.7%20Impiego%20della%20truppa%20nell%27ambito%20civile/513.72%20Ordinanza%20sull%27impiego%20della%20truppa%20per%20il%20servizio%20di%20polizia%20di%20frontiera%20%28OSPF%29.md">513.72</a> Ordinanza del 3 settembre 1997 sull&#x27;impiego della truppa per il servizio di polizia di frontiera (OSPF)<br>📄 <a href="513.7%20Impiego%20della%20truppa%20nell%27ambito%20civile/513.73%20Ordinanza%20sull%27impiego%20della%20truppa%20per%20la%20protezione%20di%20persone%20e%20di%20beni%20%28OPPB%29.md">513.73</a> Ordinanza del 3 settembre 1997 sull&#x27;impiego della truppa per la protezione di persone e di beni (OPPB)</details> |
