@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [331](331%20Ordinanza%20sul%20casellario%20giudiziale%20informatizzato.md) | Ordinanza del 1° dicembre 1999 sul casellario giudiziale informatizzato |  | 2000-01-01 | 2000-01-01 ([RU 1999 3509](https://fedlex.data.admin.ch/eli/oc/1999/495)) |
+| [331](331%20Ordinanza%20sul%20casellario%20giudiziale%20informatizzato.md) | Ordinanza del 1° dicembre 1999 sul casellario giudiziale informatizzato |  | 2000-01-01 | 2001-01-01 ([RU 2000 2964](https://fedlex.data.admin.ch/eli/oc/2000/532)) |
