@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [512.30](512.30%20Ordinanza%20sull%27istruzione%20fuori%20del%20servizio%20nelle%20societ%C3%A0%20militari%20e%20nelle%20associazioni%E2%80%A6%20%28OISAM%29.md) | Ordinanza del 7 dicembre 1998 sull'istruzione fuori del servizio nelle società militari e nelle associazioni militari mantello (OISAM) | OISAM | 1999-01-01 | 1999-01-01 ([RU 1999 1323](https://fedlex.data.admin.ch/eli/oc/1999/182)) |
 | [512.38](512.38%20Ordinanza%20sull%27attivit%C3%A0%20della%20truppa%20fuori%20del%20servizio%20%28OATFS%29.md) | Ordinanza del 26 febbraio 1996 sull'attività della truppa fuori del servizio (OATFS) | OATFS | 1996-03-15 | 1999-01-01 ([RU 1999 1295](https://fedlex.data.admin.ch/eli/oc/1999/174)) |
