@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [172.220.111.3](172.220.111.3%20Ordinanza%20sul%20personale%20federale%20%28OPers%29.md) | Ordinanza del 3 luglio 2001 sul personale federale (OPers) | OPers | 2002-01-01 | 2002-01-01 ([RU 2001 2206](https://fedlex.data.admin.ch/eli/oc/2001/319)) |
 | [172.220.111.31](172.220.111.31%20Ordinanza%20del%20DFF%20concernente%20l%27ordinanza%20sul%20personale%20federale%20%28O-OPers%29.md) | Ordinanza del DFF del 6 dicembre 2001 concernente l'ordinanza sul personale federale (O-OPers) | O-OPers | 2002-01-01 | 2002-01-01 ([RU 2001 3198](https://fedlex.data.admin.ch/eli/oc/2001/485)) |
 | [172.220.111.310.2](172.220.111.310.2%20Ordinanza%20del%20DDPS%20concernente%20il%20Corpo%20degli%20istruttori%20%28OI-DDPS%29.md) | Ordinanza del DDPS del 24 ottobre 2001 concernente il Corpo degli istruttori (OI-DDPS) | OI-DDPS | 2002-01-01 | 2002-01-01 ([RU 2002 49](https://fedlex.data.admin.ch/eli/oc/2002/10)) |
+| [172.220.111.310.3](172.220.111.310.3%20Ordinanza%20del%20DFF%20concernente%20i%20mutui%20ipotecari%20agevolati%20tramite%E2%80%A6%20%28Ordinanza%20sui%20mutui%20ipotecari%20DFF%29.md) | Ordinanza del DFF del 10 dicembre 2001 concernente i mutui ipotecari agevolati tramite il patrimonio di PUBLICA (Ordinanza sui mutui ipotecari DFF) |  | 2002-01-01 | 2002-01-01 ([RU 2002 218](https://fedlex.data.admin.ch/eli/oc/2002/46)) |
 | [172.220.111.343.1](172.220.111.343.1%20Ordinanza%20del%20DDPS%20sulla%20valutazione%20delle%20funzioni%20particolari%20nel%20DDPS%20%28Ordinanza%E2%80%A6.md) | Ordinanza del DDPS del 14 novembre 2001 sulla valutazione delle funzioni particolari nel DDPS (Ordinanza sulla valutazione delle funzioni nel DDPS) |  | 2002-01-01 | 2002-01-01 ([RU 2002 83](https://fedlex.data.admin.ch/eli/oc/2002/18)) |
 | [172.220.111.4](172.220.111.4%20Ordinanza%20concernente%20la%20protezione%20dei%20dati%20personali%20nell%27Amministrazione%20federale.md) | Ordinanza del 3 luglio 2001 concernente la protezione dei dati personali nell'Amministrazione federale |  | 2002-01-01 | 2002-01-01 ([RU 2001 2251](https://fedlex.data.admin.ch/eli/oc/2001/320)) |
 | [172.220.111.6](172.220.111.6%20Ordinanza%20sui%20collaboratori%20nominati%20per%20la%20durata%E2%80%A6%20%28Ordinanza%20sulla%20durata%20della%20funzione%29.md) | Ordinanza del 17 ottobre 2001 sui collaboratori nominati per la durata della funzione (Ordinanza sulla durata della funzione) |  | 2002-01-01 | 2002-01-01 ([RU 2001 3042](https://fedlex.data.admin.ch/eli/oc/2001/453)) |
