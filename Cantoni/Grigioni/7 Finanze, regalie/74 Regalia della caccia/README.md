@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [740.030](740.030%20Ordinanza%20sulla%20riscossione%20di%20multe%20disciplinari%20per%20contravvenzioni%20alla%20legislazione%E2%80%A6%20%28OMDC%29.md) | Ordinanza sulla riscossione di multe disciplinari per contravvenzioni alla legislazione sulla caccia | OMDC | 2004-09-01 | 2004-09-01 |
 | [740.040](740.040%20Ordinanza%20sulla%20prevenzione%20e%20sul%20risarcimento%20dei%20danni%20causati%20dalla%20selvaggina%20all%27agricoltura.md) | Ordinanza sulla prevenzione e sul risarcimento dei danni causati dalla selvaggina all'agricoltura |  | 1999-04-01 | 1999-04-01 |
 | [740.050](740.050%20Ordinanza%20sulla%20prevenzione%20e%20sul%20risarcimento%20dei%20danni%20causati%20dalla%20selvaggina%20al%20bosco.md) | Ordinanza sulla prevenzione e sul risarcimento dei danni causati dalla selvaggina al bosco |  | 1999-04-01 | 1999-04-01 |
+| [740.100](740.100%20Ordinanza%20cantonale%20sull%27esame%20di%20caccia%20%28OCEC%29.md) | Ordinanza cantonale sull'esame di caccia | OCEC | 2005-02-01 | 2005-02-01 |
 | [740.300](740.300%20Ordinanza%20cantonale%20sulla%20cura%20della%20selvaggina%20%28OCCS%29.md) | Ordinanza cantonale sulla cura della selvaggina | OCCS | 1998-10-27 | 1998-10-27 |
 | [740.330](740.330%20Ordinanza%20cantonale%20sugli%20stambecchi%20%28OCStam%29.md) | Ordinanza cantonale sugli stambecchi | OCStam | 2005-01-01 | 2005-01-01 |
 | [740.350](740.350%20Ordinanza%20cantonale%20sui%20cani%20da%20caccia%20%28OCCC%29.md) | Ordinanza cantonale sui cani da caccia | OCCC | 2004-02-15 | 2004-02-15 |
