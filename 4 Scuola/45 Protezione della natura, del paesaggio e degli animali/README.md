@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -16,3 +16,4 @@
 | [451.46](451.46%20Decreto%20federale%20di%2014%20dicembre%201994%20relativo%20alla%20Convenzione%20sulla%20conservazione%20delle%20specie%E2%80%A6.md) | Decreto federale di 14 dicembre 1994 relativo alla Convenzione sulla conservazione delle specie migratrici della fauna selvatica |  | 1995-07-01 | 1995-07-01 ([RU 1996 2353](https://fedlex.data.admin.ch/eli/oc/1996/2353_2353_2353)) |
 | [453](453%20Ordinanza%20sulla%20conservazione%20delle%20specie%20%28OCS%29.md) | Ordinanza del 19 agosto 1981 sulla conservazione delle specie (OCS) | OCS | 1981-09-01 | 2000-04-01 ([RU 2000 312](https://fedlex.data.admin.ch/eli/oc/2000/59)) |
 | [453.1](453.1%20Ordinanza%20sui%20controlli%20nell%27ambito%20della%20Convenzione%20sulla%20conservazione%20delle%20specie.md) | Ordinanza del 16 giugno 1975 sui controlli nell'ambito della Convenzione sulla conservazione delle specie |  | 1975-07-01 | 2000-04-01 ([RU 1987 2602](https://fedlex.data.admin.ch/eli/oc/1987/2602_2602_2602)) |
+| [455.1](455.1%20Ordinanza%20sulla%20protezione%20degli%20animali%20%28OPAn%29.md) | Ordinanza del 27 maggio 1981 sulla protezione degli animali (OPAn) | OPAn | 1981-07-01 | 2001-04-15 ([RU 2001 1337](https://fedlex.data.admin.ch/eli/oc/2001/184)) |
