@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.056.1](172.056.1%20Legge%20federale%20sugli%20acquisti%20pubblici%20%28LAPub%29%20%281994%29.md) | Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub) | LAPub | 1996-01-01 | 2002-01-01 ([RU 2001 3194](https://fedlex.data.admin.ch/eli/oc/2001/483)) |
+| [172.056.1](172.056.1%20Legge%20federale%20sugli%20acquisti%20pubblici%20%28LAPub%29%20%281994%29.md) | Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub) | LAPub | 1996-01-01 | 2003-01-01 ([RU 2002 4148](https://fedlex.data.admin.ch/eli/oc/2002/666)) |
 | [172.056.11](172.056.11%20Ordinanza%20sugli%20acquisti%20pubblici%20%28OAPub%29%20%281995%29.md) | Ordinanza dell'11 dicembre 1995 sugli acquisti pubblici (OAPub) | OAPub | 1996-01-01 | 2002-06-01 ([RU 2002 886](https://fedlex.data.admin.ch/eli/oc/2002/157)) |
 | [172.056.111](172.056.111%20Ordinanza%20del%20DATEC%20sull%27esenzione%20dall%27assoggettamento%20al%20diritto%20sugli%20acquisti%20pubblici.md) | Ordinanza del DATEC del 18 luglio 2002 sull'esenzione dall'assoggettamento al diritto sugli acquisti pubblici |  | 2002-09-01 | 2002-09-01 ([RU 2002 2663](https://fedlex.data.admin.ch/eli/oc/2002/369)) |
 | [172.056.4](172.056.4%20Concordato%20intercantonale%20sugli%20appalti%20pubblici%20%28CIAP%29.md) | Concordato intercantonale del 25 novembre 1994 sugli appalti pubblici (CIAP) | CIAP | 1996-05-21 | 2000-04-25 ([RU 2000 1015](https://fedlex.data.admin.ch/eli/oc/2000/153)) |
