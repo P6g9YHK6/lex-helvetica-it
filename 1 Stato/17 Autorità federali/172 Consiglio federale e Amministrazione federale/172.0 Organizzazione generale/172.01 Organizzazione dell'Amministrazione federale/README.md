@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.010](172.010%20Legge%20sull%27organizzazione%20del%20Governo%20e%20dell%27Amministrazione%20%28LOGA%29.md) | Legge del 21 marzo 1997 sull'organizzazione del Governo e dell'Amministrazione (LOGA) | LOGA | 1997-10-01 | 2003-02-01 ([RU 2003 187](https://fedlex.data.admin.ch/eli/oc/2003/24)) |
+| [172.010](172.010%20Legge%20sull%27organizzazione%20del%20Governo%20e%20dell%27Amministrazione%20%28LOGA%29.md) | Legge del 21 marzo 1997 sull'organizzazione del Governo e dell'Amministrazione (LOGA) | LOGA | 1997-10-01 | 2003-12-01 ([RU 2003 3543](https://fedlex.data.admin.ch/eli/oc/2003/510)) |
 | [172.010.1](172.010.1%20Ordinanza%20sull%27organizzazione%20del%20Governo%20e%20dell%27Amministrazione%20%28OLOGA%29.md) | Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA) | OLOGA | 1999-01-01 | 2003-07-01 ([RU 2003 2122](https://fedlex.data.admin.ch/eli/oc/2003/311)) |
 | [172.010.14](172.010.14%20Ordinanza%20concernente%20termini%20ordinatori%20per%20l%27esame%20delle%20domande%20nelle%20procedure%20di%20prima%20istanza%E2%80%A6.md) | Ordinanza del 17 novembre 1999 concernente termini ordinatori per l'esame delle domande nelle procedure di prima istanza del diritto dell'economia |  | 2000-01-01 | 2000-01-01 ([RU 1999 3472](https://fedlex.data.admin.ch/eli/oc/1999/488)) |
 | [172.010.21](172.010.21%20Ordinanza%20sulla%20gestione%20immobiliare%20e%20la%20logistica%20della%20Confederazione%20%28OILC%29.md) | Ordinanza del 14 dicembre 1998 sulla gestione immobiliare e la logistica della Confederazione (OILC) | OILC | 1999-01-01 | 2002-07-01 ([RU 2002 2047](https://fedlex.data.admin.ch/eli/oc/2002/303)) |
