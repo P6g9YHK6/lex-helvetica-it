@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
+| [411](411%20Scuola%20primaria/) | Scuola primaria | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="411%20Scuola%20primaria/411.3%20Legge%20federale%20concernente%20il%20sussidio%20alla%20Scuola%20cantonale%20di%20lingua%20francese%20in%20Berna%20%281981%29.md">411.3</a> Legge federale del 19 giugno 1981 concernente il sussidio alla Scuola cantonale di lingua francese in Berna</details> |
 | [414](414%20Scuola%20universitaria/) | Scuola universitaria | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="414%20Scuola%20universitaria/414.1%20Scuole%20politecniche%20federali/">414.1</a> Scuole politecniche federali (3)</details> |
