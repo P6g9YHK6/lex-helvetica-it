@@ -3,8 +3,8 @@ sr: "661"
 title: "Legge federale del 12 giugno 1959 sulla tassa d'esenzione dall'obbligo militare (LTEO)"
 short: "LTEO"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20000101/it"
-version_date: "2000-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20000901/it"
+version_date: "2000-09-01"
 type: "Legge federale"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Legge federale sulla tassa d’esenzione dall’obbligo militare (LTEO)[^preamble-1]
 
-del 12 giugno 1959 (Stato 15  febbraio 2000)
+del 12 giugno 1959 (Stato 2  agosto 2000)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -22,7 +22,7 @@ visti gli articoli 18 capoverso 4 e 45<sup>bis</sup> capoverso 2 della Costituzi
 decreta:
 
 [^preamble-1]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RS 824.0).
-[^preamble-2]: [CS 1 3; RU 1958 375, 1966 1714]. A queste disposizioni corrispondono agli art. 40 cpv. 2 e 59 cpv. 3 della Cost. federale del 18 apr. 1999 (RS 101).
+[^preamble-2]: [CS 1 3; RU 1958 375, 1966 1714]. Queste disposizioni corrispondono ora agli art. 40 cpv. 2 e 59 cpv. 3 della Cost. federale del 18 apr. 1999 (RS 101).
 [^preamble-3]: Nuovo testo giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000 327; FF 1999 6784).
 
 ## Capo primo: Soggezione alla tassa[^capo_primo_soggezione_alla_tassa4-1]
@@ -320,9 +320,33 @@ Assistenza fra le autorità
 
 <sup>1</sup> Le autorità incaricate d'applicare la presente legge devono prestarsi gratuitamente assistenza.
 
-<sup>2</sup> Le autorità del servizio militare e del servizio civile e le autorità fiscali della Confederazione, dei Cantoni, distretti, circoli e Comuni, l'Ufficio federale dell'assicurazione militare, i servizi della protezione civile dei Comuni, come pure anche gli altri uffici da designarsi dal Consiglio federale, devono coadiuvare le autorità incaricate dell'applicazione della presente legge; a tale effetto trasmettono le notificazioni opportune, comunicano le informazioni necessarie e garantiscono la consultazione degli atti. Tali prestazioni sono gratuite.[^art_24-1]
+<sup>2</sup> Le seguenti autorità e i seguenti uffici trasmettono le notifiche opportune, comunicano le informazioni necessarie e garantiscono la consultazione degli atti alle autorità incaricate dell’esecuzione della presente legge:
 
-[^art_24-1]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RS 824.0).
+- a. le autorità militari della Confederazione e dei Cantoni;
+- b. le autorità della Confederazione preposte al servizio civile e gli uffici regionali del servizio civile;
+- c. le autorità fiscali della Confederazione, dei Cantoni, distretti, circoli e Comuni;
+- d. l’Ufficio centrale di compensazione AVS/AI;
+- e. gli uffici dell’AI cantonali;
+- f. l’Ufficio federale dell’assicurazione militare;
+- g. i rappresentanti dell’assicurazione obbligatoria contro gli infortuni secondo la legge del 20 marzo 1981[^art_24-1] sull’assicurazione contro gli infortuni;
+- h. i servizi della protezione civile dei Comuni;
+- i. le istanze cantonali, regionali e comunali dei vigili del fuoco;
+- j. gli uffici cantonali delle esecuzioni e dei fallimenti.[^art_24-2]
+
+<sup>3</sup> Il Consiglio federale può vincolare altri uffici a fornire l’assistenza amministrativa di cui al capoverso 2.[^art_24-3]
+
+<sup>4</sup> Devono essere trasmessi tutti i dati necessari a stabilire l’assoggettamento alla tassa, l’esenzione dalla tassa, la riscossione, l’esazione e il rimborso della tassa, in particolare l’identità, le indicazioni dei controlli militari e del servizio civile, i dati fiscali, le indicazioni per la riduzione della tassa e le indicazioni sulla salute.[^art_24-4]
+
+<sup>5</sup> I dati possono essere trasmessi singolarmente, mediante liste o su supporti elettronici di dati.[^art_24-5]
+
+<sup>6</sup> I dati personali e i dispositivi utilizzati per il loro trattamento, quali i supporti di dati, i programmi informatici e la relativa documentazione devono essere protetti da qualsiasi manipolazione, modifica e distruzione non autorizzata nonché dal furto.[^art_24-6]
+
+[^art_24-1]: RS 832.20
+[^art_24-2]: Nuovo testo giusta il n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979).
+[^art_24-3]: Introdotto dal n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979).
+[^art_24-4]: Introdotto dal n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979).
+[^art_24-5]: Introdotto dal n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979).
+[^art_24-6]: Introdotto dal n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979).
 
 ## Capo quinto: Tassazione e rimedi giuridici
 
@@ -379,7 +403,7 @@ Decisione di tassazione
 
 <sup>2</sup> Se vi è incertezza circa fatti che incidono sull'obbligo di soggezione o sulle basi di calcolo, ma sia da prevedersi che i dubbi potranno essere dissipati in seguito, la decisione di tassazione è provvisoriamente notificata, con riserva di rettifica successiva. È applicabile l'articolo 38.[^art_28-1]
 
-<sup>3</sup> ...<sup>71</sup>
+<sup>3</sup> ...<sup>76</sup>
 
 [^art_28-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639). Abrogato dal n. I della LF del 22 giu. 1979 (RU 1979 1733; FF 1978 II 913).
 
@@ -529,14 +553,15 @@ In ogni caso d'interruzione, incomincia a decorrere una nuova prescrizione.
 
 <sup>2</sup> La tassa militare[^art_39-2] dovuta per compimento tardivo della scuola reclute è rimborsata non appena l'obbligo regolamentare di prestare servizio è stato adempiuto.[^art_39-3]
 
-<sup>3</sup> La domanda di rimborso dev'essere presentata all'amministrazione della tassa militare<sup>95</sup> del Cantone per conto del quale la tassa è stata riscossa. Tale autorità risolve sulla domanda, con riserva del reclamo e del ricorso.
+<sup>3</sup> La domanda di rimborso dev’essere presentata all’amministrazione della tassa militare[^art_39-4] del Cantone per conto del quale la tassa è stata riscossa. Tale autorità risolve sulla domanda, con riserva del reclamo e del ricorso.
 
-<sup>4</sup> Il diritto al rimborso si prescrive in cinque anni dalla fine dell’obbligo militare.[^art_39-4]
+<sup>4</sup> Il diritto al rimborso si prescrive in cinque anni dalla fine dell'obbligo militare.[^art_39-5]
 
 [^art_39-1]: Nuovo testo giusta il n. 9 dell'all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RS 824.0).
 [^art_39-2]: Ora "tassa".
-[^art_39-3]: Abrogato dal n. I della LF del 22 giu. 1979 (RU 1979 1733; FF 1978 II 913). Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639). Ora "tassa".
-[^art_39-4]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639).
+[^art_39-3]: Abrogato dal n. I della LF del 22 giu. 1979 (RU 1979 1733; FF 1978 II 913). Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639).
+[^art_39-4]: Ora "tassa".
+[^art_39-5]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639).
 
 ## Capo ottavo: Disposizioni penali
 
@@ -562,7 +587,7 @@ Sottrazione
 
 <sup>5</sup> L'assoggettato, indipendentemente dalla punibilità di una data persona, è tenuto a pagare o a restituire la tassa non riscossa o rimborsata o condonata a torto. L'esazione complementare è fatta valere mediante decisione di tassazione, con riserva del reclamo e del ricorso.
 
-### Art. 42<sup>98</sup> <a id="art-4298"></a>
+### Art. 42<sup>103</sup> <a id="art-42103"></a>
 
 ### Art. 43 <a id="art-43"></a>
 
@@ -675,21 +700,18 @@ III
 [^disposizioni_finali_della_modificazione_-1]: RU 1979 1733; FF 1978 II 913.
 [^disposizioni_finali_della_modificazione_-2]: [RU 1964 914]
 [^disposizioni_finali_della_modificazione_-3]: Abrogato dal n. 8 dell’all. alla LF del 22 giu. 1990 (RU 1990 1882; FF 1989 II 942).
-[^disposizioni_finali_della_modificazione_-4]: Essa si applica per la prima volta per l'anno 1979 (cpv. 2 del DCF del 7 nov. 1979 – RU 1979 1739).
+[^disposizioni_finali_della_modificazione_-4]: Essa si applica per la prima volta per l'anno 1979 (cpv. 2 del DCF del 7 nov. 1979 – RU 1979 1739). RU 1994 2777; FF 1993 II 639
 
-## Disposizioni finali della modificazione del 17 giugno 1994[^disposizioni_finali_della_modificazione_-5]
+## Disposizioni finali della modificazione del 17 giugno 1994<sup>123</sup>
 
 III
 
 <sup>1</sup> Non vi è alcun diritto al rimborso di tasse per le quali il diritto al rimborso era già prescritto prima dell'entrata in vigore della presente legge.
 
-<sup>2</sup> Le tasse degli Svizzeri all'estero per gli anni di soggezione completi prima dell'entrata in vigore della presente legge sono riscosse dal Cantone d'origine competente, in collaborazione con le rappresentanze svizzere.
-
-IV
+<sup>2</sup> Le tasse degli Svizzeri all'estero per gli anni di soggezione completi prima dell'entrata in vigore della presente legge sono riscosse dal Cantone d'origine competente, in collaborazione con le rappresentanze svizzere. IV
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-<sup>2</sup> Il Consiglio federale determina l'entrata in vigore della presente legge e l'anno di soggezione cui essa si applica per la prima volta.[^disposizioni_finali_della_modificazione_-6]
+<sup>2</sup> Il Consiglio federale determina l'entrata in vigore della presente legge e l'anno di soggezione cui essa si applica per la prima volta.[^disposizioni_finali_della_modificazione_-5]
 
-[^disposizioni_finali_della_modificazione_-5]: RU 1994 2777; FF 1993 II 639
-[^disposizioni_finali_della_modificazione_-6]: Essa si applica per la prima volta per l'anno 1995 (art. 1 dell'O del 9 nov. 1994 – RS 661.0).
+[^disposizioni_finali_della_modificazione_-5]: Essa si applica per la prima volta per l'anno 1995 (art. 1 dell'O del 9 nov. 1994 – RS 661.0).

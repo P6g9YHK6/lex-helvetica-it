@@ -3,8 +3,8 @@ sr: "843"
 title: "Legge federale del 4 ottobre 1974 che promuove la costruzione d'abitazioni e l'accesso alla loro proprietà (LCAP)"
 short: "LCAP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20000315/it"
-version_date: "2000-03-15"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20000901/it"
+version_date: "2000-09-01"
 type: "Legge federale"
 adopted: "1974-10-04"
 in_force_since: "1975-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LCAP)[^lcap_1-1]
 
-del 4 ottobre 1974 (Stato 14  marzo 2000)
+del 4 ottobre 1974 (Stato 2  agosto 2000)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -24,7 +24,7 @@ visto l’articolo 34<sup>sexies</sup> della Costituzione federale[^lcap_1-2];[^
 decreta:
 
 [^lcap_1-1]: Abbreviazione introdotta dal n. I della LF dell’8 ott. 1999. in vigore dal 15 mar. 2000 (RU 2000 618 619; FF 1999 3054).
-[^lcap_1-2]: [CS 1 3; RU 1972 1681]. A questa disposizione corrisponde ora l’articolo 108 della Cost. federale del 18 apr. 1999 (RS 101).
+[^lcap_1-2]: [CS 1 3; RU 1972 1681]. Questa disposizione corrisponde ora all’art. 108 della Cost. federale del 18 apr. 1999 (RS 101).
 [^lcap_1-3]: Nuovo testo giusta il n. I della LF dell'8 ott. 1999. in vigore dal 15 mar. 2000 (RU 2000 618 619; FF 1999 3054). FF 1973 II 533
 
 ## Introduzione
@@ -623,7 +623,23 @@ Obbligo di informare
 
 <sup>3</sup> In caso di violazione dell'obbligo di informare, l'amministrazione competente può rifiutare la promessa o il pagamento dell'aiuto federale e esigere il rimborso di prestazioni già effettuate.
 
-<sup>4</sup> Resta riservata l'applicazione dell'articolo 292 del Codice penale svizzero<sup>22</sup>.
+<sup>4</sup> Resta riservata l'applicazione dell'articolo 292 del Codice penale svizzero[^art_62-1].
+
+[^art_62-1]: RS 311.0
+
+### Art. 62a[^art_62a-1] <a id="art-62a"></a>
+
+Trattamento dei dati
+
+<sup>1</sup> L’Ufficio federale gestisce un sistema d’informazione. Esso può contenere dati personali degni di particolare protezione concernenti la salute o misure d’assistenza sociale. I dati servono a esaminare il diritto all’aiuto federale.
+
+<sup>2</sup> L’Ufficio federale può comunicare dati ad altre autorità federali, cantonali e comunali nonché a scuole universitarie e istituzioni finanziarie solo se è necessario per l’esecuzione della legge e i richiedenti lo comprovano. I dati personali degni di particolare protezione non possono in nessun caso essere comunicati.
+
+<sup>3</sup> I dati personali che non sono degni di particolare protezione possono essere resi accessibili anche mediante una procedura di richiamo.
+
+<sup>4</sup> Il Consiglio federale disciplina in particolare la gestione del sistema d’informazione, la responsabilità per il trattamento dei dati, le categorie di dati da rilevare e la loro durata di conservazione, il diritto di accesso e di trattamento e la sicurezza dei dati.
+
+[^art_62a-1]: Introdotto dal n. VII 2 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979).
 
 ### Art. 63 <a id="art-63"></a>
 
@@ -631,7 +647,7 @@ Indicazioni fallaci
 
 <sup>1</sup> La promessa o l'assegnazione di qualsiasi aiuto federale dev'essere negata e le autorità sono state indotte o si è tentato di indurle in errore mediante indicazioni fallaci o dissimulazione di fatti; le prestazioni già effettuate devono essere rimborsate.
 
-<sup>2</sup> I richiedenti o altri interessati colpevoli possono essere esclusi dall'aiuto federale secondo la presente legge o altre disposizioni federali, nonché dall'aggiudicazione di lavori della Confederazione.
+<sup>2</sup> I richiedenti o altri interessati colpevoli possono essere esclusi dall’aiuto federale secondo la presente legge o altre disposizioni federali, nonché dall'aggiudicazione di lavori della Confederazione.
 
 <sup>3</sup> Rimane riservato il perseguimento penale.
 
@@ -651,13 +667,12 @@ Disposizioni transitorie
 
 <sup>2</sup> Ciò vale anche per i progetti di costruzioni a beneficio di una promessa d'aiuto federale sul fondamento della legge precitata.
 
-<sup>3</sup> Fino al momento dell'entrata in vigore della legge federale sulla pianificazione del territorio[^art_65-2], la Confederazione concede sul fondamento della presente legge contributi alle spese di pianificazione a livello nazionale, regionale e locale nella misura in cui è promosso un insediamento adeguato a lunga scadenza.
+<sup>3</sup> Fino al momento dell'entrata in vigore della legge federale del 22 giugno 1979[^art_65-2] sulla pianificazione del territorio, la Confederazione concede sul fondamento della presente legge contributi alle spese di pianificazione a livello nazionale, regionale e locale nella misura in cui è promosso un insediamento adeguato a lunga scadenza.
 
-<sup>4</sup> Fin che i Cantoni dispongono di fondi destinati al promovimento della costruzione di abitazioni nell'ambito della legge del 19 marzo 1965, ma al più tardi fino al 31 dicembre 1976, l'aiuto federale può essere promesso sul fondamento di detta legge. Per tale scopo è messa a disposizione una somma supplettiva di 50 milioni di franchi per contributi secondo l'articolo 7 capoversi 1 a 3[^art_65-3] e l'articolo 9 capoverso 3 della legge federale del 19 marzo 1965.
+<sup>4</sup> Fin che i Cantoni dispongono di fondi destinati al promovimento della costruzione di abitazioni nell'ambito della legge del 19 marzo 1965, ma al più tardi fino al 31 dicembre 1976, l'aiuto federale può essere promesso sul fondamento di detta legge. Per tale scopo è messa a disposizione una somma supplettiva di 50 milioni di franchi per contributi secondo l'articolo 7 capoversi 1 a 3<sup>26</sup> e l'articolo 9 capoverso 3 della legge federale del 19 marzo 1965.
 
 [^art_65-1]: RS 842
-[^art_65-2]: RS 700
-[^art_65-3]: Il cpv. 3 è abrogato.
+[^art_65-2]: RS 700 Il cpv. 3 è abrogato.
 
 ### Art. 66 <a id="art-66"></a>
 
