@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [172.220.111.2](172.220.111.2%20Ordinanza%20concernente%20l%27entrata%20in%20vigore%20della%20legge%20sul%20personale%20federale%20per%20l%27Amministrazione%E2%80%A6.md) | Ordinanza del 3 luglio 2001 concernente l'entrata in vigore della legge sul personale federale per l'Amministrazione federale, il Tribunale federale e i Servizi del Parlamento nonché il mantenimento in vigore e l'abrogazione di taluni atti legislativi (Ordinanza concernente l'entrata in vigore della LPers per 'Amministrazione federale) |  | 2002-01-01 | 2002-01-01 ([RU 2001 2197](https://fedlex.data.admin.ch/eli/oc/2001/318)) |
 | [172.220.111.3](172.220.111.3%20Ordinanza%20sul%20personale%20federale%20%28OPers%29.md) | Ordinanza del 3 luglio 2001 sul personale federale (OPers) | OPers | 2002-01-01 | 2002-01-01 ([RU 2001 2206](https://fedlex.data.admin.ch/eli/oc/2001/319)) |
 | [172.220.111.31](172.220.111.31%20Ordinanza%20del%20DFF%20concernente%20l%27ordinanza%20sul%20personale%20federale%20%28O-OPers%29.md) | Ordinanza del DFF del 6 dicembre 2001 concernente l'ordinanza sul personale federale (O-OPers) | O-OPers | 2002-01-01 | 2002-01-01 ([RU 2001 3198](https://fedlex.data.admin.ch/eli/oc/2001/485)) |
+| [172.220.111.310.1](172.220.111.310.1%20Ordinanza%20del%20DFAE%20sulle%20prestazioni%20accordate%20agli%20impiegati%20dell%27Amministrazione%20federale%20in%20vista%E2%80%A6.md) | Ordinanza del DFAE dell' 8 marzo 2002 sulle prestazioni accordate agli impiegati dell'Amministrazione federale in vista della loro assunzione da parte di organizzazioni internazionali |  | 2002-01-01 | 2002-01-01 ([RU 2002 1890](https://fedlex.data.admin.ch/eli/oc/2002/278)) |
 | [172.220.111.310.2](172.220.111.310.2%20Ordinanza%20del%20DDPS%20concernente%20il%20Corpo%20degli%20istruttori%20%28OI-DDPS%29%20%282001%29.md) | Ordinanza del DDPS del 24 ottobre 2001 concernente il Corpo degli istruttori (OI-DDPS) | OI-DDPS | 2002-01-01 | 2002-01-01 ([RU 2002 49](https://fedlex.data.admin.ch/eli/oc/2002/10)) |
 | [172.220.111.310.3](172.220.111.310.3%20Ordinanza%20del%20DFF%20concernente%20i%20mutui%20ipotecari%20agevolati%20tramite%E2%80%A6%20%28Ordinanza%20sui%20mutui%20ipotecari%20DFF%29.md) | Ordinanza del DFF del 10 dicembre 2001 concernente i mutui ipotecari agevolati tramite il patrimonio di PUBLICA (Ordinanza sui mutui ipotecari DFF) |  | 2002-01-01 | 2002-01-01 ([RU 2002 218](https://fedlex.data.admin.ch/eli/oc/2002/46)) |
 | [172.220.111.343.1](172.220.111.343.1%20Ordinanza%20del%20DDPS%20sulla%20valutazione%20delle%20funzioni%20particolari%20nel%20DDPS%20%28Ordinanza%E2%80%A6%20%282001%29.md) | Ordinanza del DDPS del 14 novembre 2001 sulla valutazione delle funzioni particolari nel DDPS (Ordinanza sulla valutazione delle funzioni nel DDPS) |  | 2002-01-01 | 2002-01-01 ([RU 2002 83](https://fedlex.data.admin.ch/eli/oc/2002/18)) |
