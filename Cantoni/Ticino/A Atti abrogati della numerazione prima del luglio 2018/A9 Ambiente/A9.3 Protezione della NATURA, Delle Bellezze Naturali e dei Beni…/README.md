@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [9.3.1.2](9.3.1.2%20Regolamento%20sulle%20guardie%20della%20natura.md) | Regolamento sulle guardie della natura |  | 2003-07-04 | 2003-07-04 |
 | [9.3.1.6](9.3.1.6%20Decreto%20legislativo%20per%20la%20partecipazione%20dello%20Stato%20all%E2%80%99acquisto%20delle%20Isole%20di%20Brissago%E2%80%A6.md) | Decreto legislativo per la partecipazione dello Stato all’acquisto delle Isole di Brissago e la costituzione del Parco botanico del Cantone Ticino |  | 1949-11-04 | 1949-11-04 |
 | [9.3.1.7](9.3.1.7%20Legge%20cantonale%20sulla%20protezione%20della%20natura.md) | Legge cantonale sulla protezione della natura |  | 2002-03-01 | 2002-03-01 |
+| [9.3.1.7.1](9.3.1.7.1%20Regolamento%20sulla%20ricerca%20e%20sulla%20raccolta%20di%20rocce%2C%20minerali%20e%20fossili.md) | Regolamento sulla ricerca e sulla raccolta di rocce, minerali e fossili |  | 2005-01-28 | 2005-01-28 |
 | [9.3.2.10](9.3.2.10%20Zone%20di%20protezione%20dei%20monumenti%20storici.md) | Zone di protezione dei monumenti storici |  | 1990-05-16 | 1990-05-16 |
 | [9.3.2.11](9.3.2.11%20Zone%20di%20protezione%20dei%20monumenti%20storici.md) | Zone di protezione dei monumenti storici |  | 1990-05-16 | 1990-05-16 |
 | [9.3.2.12](9.3.2.12%20Zone%20di%20protezione%20dei%20monumenti%20storici.md) | Zone di protezione dei monumenti storici |  | 1990-05-16 | 1990-05-16 |
