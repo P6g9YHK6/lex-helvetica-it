@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 82](https://img.shields.io/badge/Atti-82-A3261F)
+![Atti: 83](https://img.shields.io/badge/Atti-83-A3261F)
 
 ## Atti
 
@@ -53,6 +53,7 @@
 | [0.946.294.411](0.946.294.411%20Scambio%20di%20note%20tra%20il%20Governo%20irlandese%20e%20il%20Governo%20Svizzero%20circa%20la%20conclusione%20di%20un%E2%80%A6%20%281951%29.md) | Scambio di note del 26 dicembre 1951 tra il Governo irlandese e il Governo Svizzero circa la conclusione di un accordo commerciale |  | 1951-12-26 | 1951-12-26 ([RU 1951 1409](https://fedlex.data.admin.ch/eli/oc/1951/1367_1376_1409)) |
 | [0.946.294.491](0.946.294.491%20Protocollo%20con%20lo%20Stato%20d%27Israele%20concernente%20gli%20scambi%20commerciali%20fra%20i%20due%20Paesi%20%281956%29.md) | Protocollo del 14 settembre 1956 fra la Confederazione Svizzera e lo Stato d'Israele concernente gli scambi commerciali fra i due Paesi |  | 1956-10-15 | 1956-10-15 ([RU 1956 1295](https://fedlex.data.admin.ch/eli/oc/1956/1199_1281_1295)) |
 | [0.946.294.491.1](0.946.294.491.1%20Scambio%20di%20lettere%20con%20lo%20Stato%20d%27Israele%20concernente%20i%20commerci%20fra%20i%20due%20Paesi%20%281957%29.md) | Scambio di lettere del 28 marzo 1957 tra la Confederazione Svizzera e lo Stato d'Israele concernente i commerci fra i due Paesi |  | 1956-10-15 | 1956-10-15 ([RU 1959 302](https://fedlex.data.admin.ch/eli/oc/1959/311_325_302)) |
+| [0.946.294.541](0.946.294.541%20Trattato%20di%20commercio%20con%20l%27Italia%20%281923%29.md) | Trattato di commercio del 27 gennaio 1923 fra la Svizzera e l'Italia |  | 1923-02-20 | 1983-12-31 ([RU 1984 167](https://fedlex.data.admin.ch/eli/oc/1984/167_167_167)) |
 | [0.946.294.541.1](0.946.294.541.1%20Protocollo%20addizionale%20al%20Trattato%20di%20commercio%20conchiuso%20con%20l%27Italia%20il%2027%20gennaio%201923%20%281933%29.md) | Protocollo addizionale del 30 dicembre 1933 al Trattato di commercio conchiuso tra la Svizzera e l'Italia il 27 gennaio 1923 |  | 1934-01-26 | 1934-01-26 ([RU 50 691](https://fedlex.data.admin.ch/eli/oc/50/611_631_691)) |
 | [0.946.294.541.41](0.946.294.541.41%20Convenzione%20con%20l%27Italia%20relativa%20al%20moscato%20naturale%20d%27Asti%20%281969%29.md) | Convenzione del 17 luglio 1969 fra la Svizzera e l'Italia relativa al moscato naturale d'Asti |  | 1970-04-10 | 1970-04-10 ([RU 1970 470](https://fedlex.data.admin.ch/eli/oc/1970/470_470_470)) |
 | [0.946.294.541.42](0.946.294.541.42%20Convenzione%20con%20l%27Italia%20relativa%20ad%20alcuni%20vini%20della%20Valtellina%20%281969%29.md) | Convenzione del 17 luglio 1969 fra la Svizzera e l'Italia relativa ad alcuni vini della Valtellina |  | 1970-04-10 | 1970-04-10 ([RU 1970 472](https://fedlex.data.admin.ch/eli/oc/1970/472_472_472)) |
