@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [946.202.21](946.202.21%20Ordinanza%20sul%20controllo%20dei%20composti%20chimici%20utilizzabili%20a%20scopi%20civili%20e%20militari%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 3 settembre 1997 sul controllo dei composti chimici utilizzabili a scopi civili e militari (Ordinanza sul  controllo dei composti chimici, OCCC) | OCCC | 1997-10-01 | 2001-02-01 ([RU 2001 316](https://fedlex.data.admin.ch/eli/oc/2001/68)) |
 | [946.203](946.203%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20delle%20persone%20e%20delle%20organizzazioni%20legate%E2%80%A6.md) | Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban |  | 2000-10-03 | 2004-06-10 ([RU 2004 2761](https://fedlex.data.admin.ch/eli/oc/2004/338)) |
 | [946.206](946.206%20Ordinanza%20che%20istituisce%20misure%20economiche%20nei%20confronti%20della%20Repubblica%20dell%27Iraq.md) | Ordinanza del 7 agosto 1990 che istituisce misure economiche nei confronti della Repubblica dell'Iraq |  | 1990-08-07 | 2004-06-30 ([RU 2004 3125](https://fedlex.data.admin.ch/eli/oc/2004/402)) |
+| [946.206.1](946.206.1%20Ordinanza%20concernente%20la%20confisca%20degli%20averi%20e%20delle%20risorse%20economiche%20iracheni%20congelati%E2%80%A6.md) | Ordinanza del 18 maggio 2004 concernente la confisca degli averi e delle risorse economiche iracheni congelati e il loro trasferimento al Development Fund for Iraq |  | 2004-07-01 | 2004-07-01 ([RU 2004 2873](https://fedlex.data.admin.ch/eli/oc/2004/354)) |
 | [946.207](946.207%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20federale%20di%20Jugoslavia.md) | Ordinanza che istituisce provvedimenti nei confronti della Repubblica federale di Jugoslavia |  | 1999-07-16 | 2003-01-01 ([RU 2002 3961](https://fedlex.data.admin.ch/eli/oc/2002/629)) |
 | [946.208.1](946.208.1%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Liberia.md) | Ordinanza del 27 giugno 2001 che istituisce provvedimenti nei confronti della Liberia |  | 2001-06-28 | 2003-07-09 ([RU 2003 2185](https://fedlex.data.admin.ch/eli/oc/2003/323)) |
 | [946.208.2](946.208.2%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20del%20Myanmar.md) | Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti del Myanmar |  | 2000-10-03 | 2003-10-16 ([RU 2003 3755](https://fedlex.data.admin.ch/eli/oc/2003/537)) |
