@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [742.122.4](742.122.4%20Disposizioni%20esecutive%20dell%27ordinanza%20sull%27accesso%20alla%20rete%20ferroviaria%20%28DE-OARF%29.md) | Disposizioni esecutive del 7 giugno 1999 dell'ordinanza sull'accesso alla rete ferroviaria (DE-OARF) | DE-OARF | 1999-01-01 | 1999-01-01 ([RU 2000 1037](https://fedlex.data.admin.ch/eli/oc/2000/163)) |
+| [742.122.4](742.122.4%20Disposizioni%20esecutive%20dell%27ordinanza%20sull%27accesso%20alla%20rete%20ferroviaria%20%28DE-OARF%29.md) | Disposizioni esecutive del 7 giugno 1999 dell'ordinanza sull'accesso alla rete ferroviaria (DE-OARF) | DE-OARF | 1999-01-01 | 2002-01-01 ([RU 2002 196](https://fedlex.data.admin.ch/eli/oc/2002/33)) |
