@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [721](721%20Polizia%20delle%20acque%20ed%20economia%20idrica/) | Polizia delle acque ed economia idrica | <details><summary>11 atti, mostra il contenuto</summary>📂 <a href="721%20Polizia%20delle%20acque%20ed%20economia%20idrica/721.1%20Correzione%20dei%20corsi%20d%27acqua%20e%20impianti%20idrici/">721.1</a> Correzione dei corsi d&#x27;acqua e impianti idrici (1)<br>📂 <a href="721%20Polizia%20delle%20acque%20ed%20economia%20idrica/721.3%20Regolazione%20dei%20laghi/">721.3</a> Regolazione dei laghi (4)<br>📂 <a href="721%20Polizia%20delle%20acque%20ed%20economia%20idrica/721.8%20Forze%20idriche/">721.8</a> Forze idriche (6)</details> |
+| [721](721%20Polizia%20delle%20acque%20ed%20economia%20idrica/) | Polizia delle acque ed economia idrica | <details><summary>12 atti, mostra il contenuto</summary>📂 <a href="721%20Polizia%20delle%20acque%20ed%20economia%20idrica/721.1%20Correzione%20dei%20corsi%20d%27acqua%20e%20impianti%20idrici/">721.1</a> Correzione dei corsi d&#x27;acqua e impianti idrici (1)<br>📂 <a href="721%20Polizia%20delle%20acque%20ed%20economia%20idrica/721.3%20Regolazione%20dei%20laghi/">721.3</a> Regolazione dei laghi (4)<br>📂 <a href="721%20Polizia%20delle%20acque%20ed%20economia%20idrica/721.8%20Forze%20idriche/">721.8</a> Forze idriche (6)<br>📄 <a href="721%20Polizia%20delle%20acque%20ed%20economia%20idrica/721.20%20Convenzione%20intercantonale%20tra%20i%20Cantoni%20di%20Glarona%2C%20Svitto%2C%20San%20Gallo%20e%20Zurigo%20sull%27opera%E2%80%A6.md">721.20</a> Convenzione intercantonale del 23 novembre 2000 tra i Cantoni di Glarona, Svitto, San Gallo e Zurigo sull&#x27;opera della Linth </details> |
 | [725](725%20Vie%20di%20trasporto/) | Vie di trasporto | <details><summary>9 atti, mostra il contenuto</summary>📂 <a href="725%20Vie%20di%20trasporto/725.1%20Costruzione%20stradale/">725.1</a> Costruzione stradale (9)</details> |
