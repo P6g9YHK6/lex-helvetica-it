@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -16,3 +16,4 @@
 | [0.311.51](0.311.51%20Convenzione%20internazionale%20per%20la%20lotta%20contro%20la%20falsificazione%20delle%20monete%20%28con%20Protocollo%29.md) | Convenzione internazionale del 20 aprile 1929 per la lotta contro la falsificazione delle monete (con Protocollo) |  | 1949-04-01 | 2004-07-01 ([RU 2004 4135](https://fedlex.data.admin.ch/eli/oc/2004/611)) |
 | [0.311.53](0.311.53%20Convenzione%20sul%20riciclaggio%2C%20la%20ricerca%2C%20il%20sequestro%20e%20la%20confisca%20dei%20proventi%20di%20reato%20%281990%29.md) | Convenzione dell'8 novembre 1990 sul riciclaggio, la ricerca, il sequestro e la confisca dei proventi di reato |  | 1993-09-01 | 2002-11-20 ([RU 2003 1508](https://fedlex.data.admin.ch/eli/oc/2003/241)) |
 | [0.312.1](0.312.1%20Statuto%20di%20Roma%20della%20Corte%20penale%20internazionale%20%281998%29.md) | Statuto di Roma della Corte penale internazionale del 17 luglio 1998 |  | 2002-07-01 | 2004-06-07 ([RU 2004 3891](https://fedlex.data.admin.ch/eli/oc/2004/543)) |
+| [0.312.5](0.312.5%20Convenzione%20europea%20relativa%20al%20risarcimento%20delle%20vittime%20di%20reati%20violenti%20%281983%29.md) | Convenzione europea del 24 novembre 1983 relativa al risarcimento delle vittime di reati violenti |  | 1993-01-01 | 2004-08-17 ([RU 2005 1149](https://fedlex.data.admin.ch/eli/oc/2005/154)) |
