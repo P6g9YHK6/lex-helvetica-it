@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [831.301.1](831.301.1%20Ordinanza%20sul%20rimborso%20delle%20spese%20di%20malattia%20e%20delle%20spese%20dovute%20all%27invalidit%C3%A0%20in%20materia%E2%80%A6%20%28OMPC%29.md) | Ordinanza  del  29 dicembre 1997 sul rimborso delle spese di malattia e delle spese dovute all'invalidità in materia di prestazioni complementari (OMPC) |  | 1998-01-01 | 2000-02-01 ([RU 2000 81](https://fedlex.data.admin.ch/eli/oc/2000/17)) |
 | [831.309.1](831.309.1%20Ordinanza%20sui%20premi%20medi%20cantonali%202000%20dell%27assicurazione%20delle%20cure%20medico-sanitarie%E2%80%A6.md) | Ordinanza dell' 8 novembre 1999 sui premi medi cantonali 2000 dell'assicurazione delle cure medico-sanitarie per il calcolo delle prestazioni complementari |  | 2000-01-01 | 2000-01-01 ([RU 1999 3602](https://fedlex.data.admin.ch/eli/oc/1999/519)) |
