@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 39](https://img.shields.io/badge/Atti-39-A3261F)
+![Atti: 40](https://img.shields.io/badge/Atti-40-A3261F)
 
 ## Atti
 
@@ -34,6 +34,7 @@
 | [0.631.252.934.95](0.631.252.934.95%20Convenzione%20con%20la%20Francia%20concernente%20gli%20uffici%20a%20controlli%20nazionali%20abbinati%20e%20i%20controlli%E2%80%A6%20%281960%29.md) | Convenzione del 28 settembre 1960 tra la Confederazione Svizzera e la Francia concernente gli uffici a controlli nazionali abbinati e i controlli in corso di viaggio (con Protocollo finale e Scambio di lettere) |  | 1961-07-08 | 1961-07-08 ([RU 1961 589](https://fedlex.data.admin.ch/eli/oc/1961/567_573_589)) |
 | [0.631.252.934.951.1](0.631.252.934.951.1%20Scambio%20di%20note%201o%20dicembre%201971%20con%20la%20Francia%20concernente%20l%27istituzione%2C%20a%20Ch%C3%A2telard%E2%80%A6%20%281971%29.md) | Scambio di note 1<sup>o</sup> dicembre 1971 tra la Svizzera e la Francia concernente l'istituzione, a Châtelard (Vallese), di un ufficio a controlli nazionali abbinati |  | 1971-12-01 | 1971-12-01 ([RU 1972 167](https://fedlex.data.admin.ch/eli/oc/1972/162_167_167)) |
 | [0.631.252.934.953.8](0.631.252.934.953.8%20Scambio%20di%20note%2016%20giugno%201967%20con%20la%20Francia%20concernente%20l%27istituzione%2C%20nella%20stazione%E2%80%A6%20%281967%29.md) | Scambio di note 16 giugno 1967 tra la Svizzera e la Francia concernente l'istituzione, nella stazione di Delle, d'un ufficio a controlli nazionali abbinati |  | 1967-06-16 | 1967-11-09 ([RU 1967 1629](https://fedlex.data.admin.ch/eli/oc/1967/1587_1635_1629)) |
+| [0.631.252.934.954.2](0.631.252.934.954.2%20Scambio%20di%20note%209%20aprile%201973%20con%20la%20Francia%20sull%27istituzione%20di%20un%20ufficio%20a%20controlli%E2%80%A6%20%281973%29.md) | Scambio di note 9 aprile 1973 tra la Svizzera e la Francia sull'istituzione di un ufficio a controlli nazionali abbinati a Hegenheim-Croix Blanche |  | 1973-04-09 | 1973-04-09 ([RU 1973 1034](https://fedlex.data.admin.ch/eli/oc/1973/1036_1036_1034)) |
 | [0.631.252.945.43](0.631.252.945.43%20Convenzione%20con%20l%27Italia%20pel%20servizio%20daziario%20nelle%20stazioni%20internazionali%20di%20Chiasso%20e%20Luino%20%281882%29.md) | Convenzione del 15 dicembre 1882 tra la Svizzera e l'Italia pel servizio daziario nelle stazioni internazionali di Chiasso e Luino |  | 1883-07-09 | 1925-03-18 ([RU 41 214](https://fedlex.data.admin.ch/eli/oc/41/215_219_214)) |
 | [0.631.252.945.44](0.631.252.945.44%20Convenzione%20con%20l%27Italia%20che%20regola%20il%20servizio%20delle%20dogane%20sulla%20linea%20del%20Sempione%20fra%20Briga%E2%80%A6%20%281906%29.md) | Convenzione del 24 marzo 1906 tra la Svizzera e l'Italia che regola il servizio delle dogane sulla linea del Sempione fra Briga e Domodossola |  | 1906-05-25 | 1927-09-14 ([RU 43 363](https://fedlex.data.admin.ch/eli/oc/43/353_369_363)) |
 | [0.631.252.945.460](0.631.252.945.460%20Convenzione%20con%20la%20Repubblica%20Italiana%20relativa%20agli%20uffici%20a%20controlli%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Convenzione dell'11 marzo 1961 tra la Confederazione Svizzera e la Repubblica Italiana relativa agli uffici a controlli nazionali abbinati e al controllo in corso di viaggio (con Protocollo finale) |  | 1963-07-10 | 1963-07-10 ([RU 1961 589](https://fedlex.data.admin.ch/eli/oc/1961/567_573_589)) |
