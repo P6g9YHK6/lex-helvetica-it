@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 39](https://img.shields.io/badge/Atti-39-A3261F)
+![Atti: 40](https://img.shields.io/badge/Atti-40-A3261F)
 
 ## Settori
 
@@ -22,6 +22,7 @@
 | [0.974.216.7](0.974.216.7%20Accordo%20di%20cooperazione%20tecnica%20con%20la%20Repubblica%20Popolare%20del%20Bangladesh%20%281976%29.md) | Accordo di cooperazione tecnica del 7 aprile 1976 tra la Confederazione Svizzera e la Repubblica Popolare del Bangladesh |  | 1976-04-07 | 1976-04-07 ([RU 1976 2384](https://fedlex.data.admin.ch/eli/oc/1976/2384_2384_2384)) |
 | [0.974.217.4](0.974.217.4%20Accordo%20di%20cooperazione%20tecnica%20con%20la%20Repubblica%20popolare%20del%20Benin%20%281981%29.md) | Accordo di cooperazione tecnica del 23 gennaio 1981 tra la Confederazione Svizzera e la Repubblica popolare del Benin |  | 1981-01-23 | 1981-01-23 ([RU 1981 252](https://fedlex.data.admin.ch/eli/oc/1981/252_252_252)) |
 | [0.974.218.9](0.974.218.9%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20di%20Bolivia%20%281973%29.md) | Accordo del 30 novembre 1973 di cooperazione tecnica e scientifica tra la Confederazione Svizzera e la Repubblica di Bolivia |  | 1975-09-15 | 1975-09-15 ([RU 1975 2448](https://fedlex.data.admin.ch/eli/oc/1975/2448_2448_2448)) |
+| [0.974.219.1](0.974.219.1%20Accordo%20con%20il%20Consiglio%20dei%20Ministri%20della%20Bosnia-Erzegovina%20concernente%20la%20cooperazione%E2%80%A6%20%282003%29.md) | Accordo del 28 marzo 2003 tra il Consiglio federale svizzero e il Consiglio dei Ministri della Bosnia-Erzegovina concernente la cooperazione tecnica, economica, finanziaria e umanitaria |  | 2004-02-06 | 2004-02-06 ([RU 2005 473](https://fedlex.data.admin.ch/eli/oc/2005/54)) |
 | [0.974.219.8](0.974.219.8%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20Federativa%20del%20Brasile%20%281968%29.md) | Accordo di cooperazione tecnica e scientifica del 26 aprile 1968 tra la Confederazione svizzera e la Repubblica Federativa del Brasile |  | 1969-08-26 | 1969-08-26 ([RU 1969 1099](https://fedlex.data.admin.ch/eli/oc/1969/1077_1101_1099)) |
 | [0.974.221.61](0.974.221.61%20Accordo%20di%20cooperazione%20tecnica%20con%20la%20Repubblica%20dell%27Alto%20Volta%20%281978%29.md) | Accordo di cooperazione tecnica del 20 giugno/22 settembre 1978 tra la Confederazione Svizzera e la Repubblica dell'Alto Volta |  | 1981-02-25 | 1981-02-25 ([RU 1981 440](https://fedlex.data.admin.ch/eli/oc/1981/440_440_440)) |
 | [0.974.223.4](0.974.223.4%20Accordo%20di%20cooperazione%20tecnica%20con%20la%20Repubblica%20di%20Capo%20Verde%20%281987%29.md) | Accordo di cooperazione tecnica del 24 febbraio 1987 tra la Confederazione Svizzera e la Repubblica di Capo Verde |  | 1987-02-24 | 1987-02-24 ([RU 1988 786](https://fedlex.data.admin.ch/eli/oc/1988/786_786_786)) |
