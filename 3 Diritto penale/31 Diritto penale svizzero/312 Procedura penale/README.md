@@ -1,0 +1,11 @@
+# 📂 RS 312: Procedura penale
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [312.3](312.3%20Ordinanza%20concernente%20la%20comunicazione%20di%20decisioni%20penali%20cantonali%20%28Ordinanza%20sulla%20comunicazione%29.md) | Ordinanza del 1° dicembre 1999 concernente la comunicazione di decisioni penali cantonali (Ordinanza sulla comunicazione) |  | 2000-01-01 | 2000-01-01 ([RU 2000 2](https://fedlex.data.admin.ch/eli/oc/2000/2)) |
