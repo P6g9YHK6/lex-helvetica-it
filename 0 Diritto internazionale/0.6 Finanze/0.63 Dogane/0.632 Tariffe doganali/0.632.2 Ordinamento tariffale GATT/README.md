@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 39](https://img.shields.io/badge/Atti-39-A3261F)
+![Atti: 40](https://img.shields.io/badge/Atti-40-A3261F)
 
 ## Atti
 
@@ -21,6 +21,7 @@
 | [0.632.231.41](0.632.231.41%20Accordo%20sugli%20ostacoli%20tecnici%20agli%20scambi%20%28con%20All.%29.md) | Accordo del 12 aprile 1979 sugli ostacoli tecnici agli scambi (con All.) |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.43](0.632.231.43%20Accordo%20relativo%20alle%20procedure%20in%20materia%20di%20licenze%20d%27importazione%20%281979%29.md) | Accordo del 12 aprile 1979 relativo alle procedure in materia di licenze d'importazione |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.44](0.632.231.44%20Dichiarazione%20concernente%20le%20misure%20commerciali%20per%20proteggere%20la%20bilancia%20dei%20pagamenti%20%281979%29.md) | Dichiarazione concernente le misure commerciali per proteggere la bilancia dei pagamenti |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
+| [0.632.231.53](0.632.231.53%20Obblighi%20assunti%20dalla%20Svizzera%20in%20materia%20d%27importazione%20di%20carne%20bovina%20%281979%29.md) | Obblighi assunti dalla Svizzera in materia d'importazione di carne bovina |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.61](0.632.231.61%20Misure%20di%20tutela%20per%20promuovere%20lo%20sviluppo%20%281979%29.md) | Misure di tutela per promuovere lo sviluppo |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.62](0.632.231.62%20Trattamento%20differenziato%20e%20pi%C3%B9%20favorevole.%20Reciprocit%C3%A0%20e%20partecipazione%20pi%C3%B9%20completa%20dei%20Paesi%E2%80%A6%20%281979%29.md) | Trattamento differenziato e più favorevole. Reciprocità e partecipazione più completa dei Paesi in via di sviluppo |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.7](0.632.231.7%20Memorandum%20dell%27Accordo%20concernente%20le%20notificazioni%2C%20le%20consultazioni%2C%20la%20composizione%E2%80%A6%20%28con%20All.%29.md) | Memorandum dell'Accordo concernente le notificazioni, le consultazioni, la composizione di controversie e la vigilanza (con All.) |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
