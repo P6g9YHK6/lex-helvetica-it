@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
+![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
 
 ## Settori
 
@@ -26,6 +26,7 @@
 | [0.142.111.722](0.142.111.722%20Convenzione%20conchiusa%20il%2016%20febbraio%201923%20con%20il%20Belgio%20per%20regolare%20la%20situazione%E2%80%A6%20%281923%29.md) | Convenzione conchiusa il 16 febbraio 1923 fra la Svizzera e il Belgio per regolare la situazione della Svizzera nel Congo belga |  | 1923-09-20 | 1923-09-20 ([RU 39 318](https://fedlex.data.admin.ch/eli/oc/39/308_316_318)) |
 | [0.142.112.491](0.142.112.491%20Trattato%20di%20amicizia%20con%20la%20Repubblica%20della%20Cina%20%281918%29.md) | Trattato di amicizia del 13 giugno 1918 fra la Svizzera e la Repubblica della Cina |  | 1919-10-08 | 1919-10-08 ([RU 37 73](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
 | [0.142.112.631](0.142.112.631%20Trattato%20d%27amicizia%2C%20di%20domicilio%20e%20di%20commercio%20con%20la%20Colombia%20%281908%29.md) | Trattato d'amicizia, di domicilio e di commercio del 14 marzo 1908 tra la Svizzera e la Colombia |  | 1909-10-02 | 1909-10-02 ([RU 25 563](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
+| [0.142.113.211](0.142.113.211%20Trattato%20d%27amicizia%20con%20l%27Egitto%20%281934%29.md) | Trattato d'amicizia del 7 giugno 1934 tra la Svizzera e l'Egitto |  | 1935-03-10 | 1935-03-10 ([RU 51 281](https://fedlex.data.admin.ch/eli/oc/51/243_250_281)) |
 | [0.142.113.271](0.142.113.271%20Trattato%20d%27amicizia%2C%20di%20domicilio%20e%20di%20commercio%20con%20la%20Repubblica%20dell%27Equatore%20%281888%29.md) | Trattato d'amicizia, di domicilio e di commercio del 22 giugno 1888 tra la Svizzera e la Repubblica dell'Equatore |  | 1889-10-21 | 1889-10-21 ([RU 11 210](https://fedlex.data.admin.ch/eli/oc/11/210_195_210)) |
 | [0.142.113.321](0.142.113.321%20Trattato%20di%20domicilio%20con%20la%20Spagna%20%281879%29.md) | Trattato di domicilio del 14 novembre 1879 tra la Svizzera e la Spagna |  | 1880-05-25 | 1880-05-25 ([RU 5 97](https://fedlex.data.admin.ch/eli/oc/5/97_86_97)) |
 | [0.142.113.411](0.142.113.411%20Trattato%20d%27amicizia%20e%20di%20commercio%20con%20l%27Etiopia%20%28con%20Protocollo%20finale%29.md) | Trattato d'amicizia e di commercio del 24 maggio 1933 tra la Svizzera e l'Etiopia (con Protocollo finale) |  | 1934-09-21 | 1934-09-21 ([RU 50 704](https://fedlex.data.admin.ch/eli/oc/50/624_644_704)) |
