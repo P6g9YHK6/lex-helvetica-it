@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 127](https://img.shields.io/badge/Atti-127-A3261F)
+![Atti: 128](https://img.shields.io/badge/Atti-128-A3261F)
 
 ## Atti
 
@@ -37,6 +37,7 @@
 | [0.748.127.192.58](0.748.127.192.58%20Accordo%20con%20la%20Repubblica%20di%20Cipro%20concernente%20i%20trasporti%20aerei%20%281966%29.md) | Accordo del 12 marzo 1966 tra la Confederazione Svizzera e la Repubblica di Cipro concernente i trasporti aerei |  | 1967-07-03 | 1986-03-25 ([RU 1967 1015](https://fedlex.data.admin.ch/eli/oc/1967/981_1021_1015)) |
 | [0.748.127.192.63](0.748.127.192.63%20Accordo%20con%20la%20Repubblica%20di%20Colombia%20concernente%20i%20trasporti%20aerei%20regolari%20%281971%29.md) | Accordo del 29 novembre 1971 fra la Confederazione Svizzera e la Repubblica di Colombia concernente i trasporti aerei regolari |  | 1974-11-21 | 1974-11-21 ([RU 1974 2236](https://fedlex.data.admin.ch/eli/oc/1974/2236_2236_2236)) |
 | [0.748.127.192.68](0.748.127.192.68%20Accordo%20con%20la%20Comunit%C3%A0%20europea%20sul%20trasporto%20aereo%20%281999%29.md) | Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (con allegato e atto finale) |  | 2002-06-01 | 2004-06-01 ([RU 2004 2895](https://fedlex.data.admin.ch/eli/oc/2004/358)) |
+| [0.748.127.192.681](0.748.127.192.681%20Decisione%20del%20Comitato%20per%20il%20trasporto%20aero%20Comunit%C3%A0-Svizzera%20N.%202-2004%20che%20adotta%20il%20proprio%E2%80%A6%20%282004%29.md) | Decisione del Comitato per il trasporto aero Comunità/Svizzera N. 2/2004 del 22 aprile 2004 che adotta il proprio regolamento interno (con allegato) |  | 2004-06-01 | 2004-06-01 ([RU 2004 3187](https://fedlex.data.admin.ch/eli/oc/2004/405)) |
 | [0.748.127.192.72](0.748.127.192.72%20Accordo%20con%20il%20Congo-Brazzavile%20concernente%20i%20trasporti%20aerei%20regolari%20%281964%29.md) | Accordo del 24 ottobre 1964 tra la Svizzera e il Congo-Brazzavile concernente i trasporti aerei regolari |  | 1968-07-30 | 1968-07-30 ([RU 1966 735](https://fedlex.data.admin.ch/eli/oc/1966/715_743_735)) |
 | [0.748.127.192.73](0.748.127.192.73%20Accordo%20con%20la%20Repubblica%20democratica%20del%20Congo%20concernente%20i%20trasporti%20aerei%20regolari%20%281970%29.md) | Accordo del 21 gennaio 1970 tra la Svizzera e la Repubblica democratica del Congo concernente i trasporti aerei regolari |  | 1971-09-13 | 1975-02-03 ([RU 1975 549](https://fedlex.data.admin.ch/eli/oc/1975/549_549_549)) |
 | [0.748.127.192.76](0.748.127.192.76%20Accordo%20con%20la%20Repubblica%20popolare%20democratica%20di%20Corea%20concernente%20il%20traffico%20aereo%20di%20linea%20%281995%29.md) | Accordo del 16 giugno 1995 tra la Confederazione svizzera e la Repubblica popolare democratica di Corea concernente il traffico aereo di linea (con allegato) |  | 1997-03-20 | 2003-10-30 ([RU 2004 1301](https://fedlex.data.admin.ch/eli/oc/2004/155)) |
