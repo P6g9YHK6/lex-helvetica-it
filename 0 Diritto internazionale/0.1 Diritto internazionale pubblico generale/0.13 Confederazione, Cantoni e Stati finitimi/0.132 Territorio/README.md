@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
+![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
 
 ## Atti
 
@@ -16,6 +16,7 @@
 | [0.132.136.51](0.132.136.51%20Convenzione%20con%20l%27Impero%20Germanico%20per%20la%20regolarizzazione%20di%20confine%20presso%20Costanza%20%281879%29.md) | Convenzione del 24 giugno 1879 tra la Svizzera e l'Impero Germanico per la regolarizzazione di confine presso Costanza |  | 1879-08-14 | 1879-08-14 ([RU 4 282](https://fedlex.data.admin.ch/eli/oc/4/282_246_282)) |
 | [0.132.136.511](0.132.136.511%20Dichiarazione%20scambiata%20con%20il%20Granducato%20di%20Baden%20relativamente%20ai%20fabbricati%20eretti%20alla%E2%80%A6%20%281893%29.md) | Dichiarazione dell'8 dicembre 1893 scambiata tra la Svizzera e il Granducato di Baden relativamente ai fabbricati eretti alla frontiera dei due Stati a Kreuzlingen |  | 1893-12-08 | 1893-12-08 ([RU 14 85](https://fedlex.data.admin.ch/eli/oc/14/82_73_85)) |
 | [0.132.136.52](0.132.136.52%20Convenzione%20con%20il%20Reich%20germanico%20concernente%20lo%20spostamento%20del%20confine%20tra%20il%20Cantone%E2%80%A6%20%281938%29.md) | Convenzione del 21 settembre 1938 tra la Svizzera e il Reich germanico concernente lo spostamento del confine tra il Cantone di Turgovia e il circondario della città di Costanza |  | 1939-06-13 | 1939-06-13 ([RU 55 424](https://fedlex.data.admin.ch/eli/oc/55/462_470_424)) |
+| [0.132.163.2](0.132.163.2%20Accordo%20con%20la%20Repubblica%20d%27Austria%20concernente%20la%20determinazione%20del%20confine%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 20 luglio 1970 tra la Confederazione Svizzera e la Repubblica d'Austria concernente la determinazione del confine fra i due Stati e la manutenzione dei termini (con Protocollo) |  | 1972-09-16 | 1972-09-16 ([RU 1972 2066](https://fedlex.data.admin.ch/eli/oc/1972/1862_1886_2066)) |
 | [0.132.349.11](0.132.349.11%20Convenzione%20con%20la%20Francia%20per%20la%20determinazione%20dei%20confini%20tra%20il%20Mont%20Dolent%20e%20il%20lago%E2%80%A6%20%28con%20All.%29.md) | Convenzione del 10 giugno 1891 fra la Svizzera e la Francia per la determinazione dei confini tra il Mont Dolent e il lago di Ginevra (con All.) |  | 1902-11-22 | 1902-11-22 ([RU 19 423](https://fedlex.data.admin.ch/eli/oc/19/439_411_423)) |
 | [0.132.349.111](0.132.349.111%20Convenzione%20con%20la%20Repubblica%20francese%20concernente%20una%20rettificazione%20del%20confine%E2%80%A6%20%281963%29.md) | Convenzione del 23 agosto 1963 tra la Confederazione Svizzera e la Repubblica francese concernente una rettificazione del confine franco-svizzero |  | 1967-07-11 | 1967-07-11 ([RU 1964 1285](https://fedlex.data.admin.ch/eli/oc/1964/1245_1253_1285)) |
 | [0.132.349.14](0.132.349.14%20Convenzione%20con%20la%20Francia%20concernente%20la%20determinazione%20del%20confine%20nel%20Lago%20Lemano%20%281953%29.md) | Convenzione del 25 febbraio 1953 tra la Svizzera e la Francia concernente la determinazione del confine nel Lago Lemano |  | 1957-09-10 | 1957-09-10 ([RU 1957 889](https://fedlex.data.admin.ch/eli/oc/1957/855_865_889)) |
