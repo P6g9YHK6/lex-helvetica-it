@@ -1,0 +1,11 @@
+# 📂 TI 824: Derrate alimentari e oggetti d’uso
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [824.100](824.100%20Legge%20cantonale%20di%20applicazione%20della%20legge%20federale%20sulle%20derrate%20alimentari%20e%20sugli%20oggetti%20d%E2%80%99uso.md) | Legge cantonale di applicazione della legge federale sulle derrate alimentari e sugli oggetti d’uso |  | 1997-01-01 | 1997-01-01 |
