@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Settori
 
@@ -16,3 +16,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [823.321](823.321%20Ordinanza%20sulle%20riserve%20di%20crisi.md) | Ordinanza dell'11 marzo 1952 sulle riserve di crisi |  | 1952-03-20 | 1999-12-01 ([RU 1999 3601](https://fedlex.data.admin.ch/eli/oc/1999/518)) |
+| [823.331](823.331%20Ordinanza%20sulla%20costituzione%20di%20riserve%20di%20crisi%20beneficianti%20di%20sgravi%20fiscali%20%28OCRC%29.md) | Ordinanza del 9 agosto 1988 sulla costituzione di riserve di crisi beneficianti di sgravi fiscali (OCRC) | OCRC | 1988-10-01 | 2004-01-01 ([RU 2004 3435](https://fedlex.data.admin.ch/eli/oc/2004/453)) |
