@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -26,3 +26,4 @@
 | [748.216.1](748.216.1%20Ordinanza%20sui%20contrassegni%20degli%20aeromobili%20%28OCA%29.md) | Ordinanza sui contrassegni degli aeromobili (OCA) | OCA | 1984-11-01 | 2000-11-01 ([RU 2000 2488](https://fedlex.data.admin.ch/eli/oc/2000/396)) |
 | [748.222.1](748.222.1%20Regolamento%20concernente%20le%20licenze%20del%20personale%20aeronavigante%20%28RPA%29.md) | Regolamento concernente le licenze del personale aeronavigante (RPA) | RPA | 1975-05-01 | 2000-05-01 ([RU 2000 1435](https://fedlex.data.admin.ch/eli/oc/2000/225)) |
 | [748.222.2](748.222.2%20Ordinanza%20concernente%20le%20licenze%20JAR-FCL%20per%20piloti%20d%E2%80%99aeroplano%20e%20d%E2%80%99elicottero%20%28OJAR-FCL%29.md) | Ordinanza concernente le licenze JAR-FCL per piloti d’aeroplano e d’elicottero (OJAR-FCL) | OJAR-FCL | 1999-05-01 | 2000-01-01 ([RU 2000 23](https://fedlex.data.admin.ch/eli/oc/2000/8)) |
+| [748.941](748.941%20Ordinanza%20sulle%20categorie%20speciali%20di%20aeromobili%20%28OACS%29.md) | Ordinanza sulle categorie speciali di aeromobili (OACS) | OACS | 1995-01-01 | 2001-06-01 ([RU 2001 1392](https://fedlex.data.admin.ch/eli/oc/2001/195)) |
