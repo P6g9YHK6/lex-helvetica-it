@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Settori
 
@@ -17,3 +17,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [721.20](721.20%20Convenzione%20intercantonale%20tra%20i%20Cantoni%20di%20Glarona%2C%20Svitto%2C%20San%20Gallo%20e%20Zurigo%20sull%27opera%E2%80%A6.md) | Convenzione intercantonale del 23 novembre 2000 tra i Cantoni di Glarona, Svitto, San Gallo e Zurigo sull'opera della Linth |  | 2004-01-01 | 2004-01-01 ([RU 2003 2467](https://fedlex.data.admin.ch/eli/oc/2003/364)) |
+| [721.21](721.21%20Legge%20federale%20sulla%20liquidazione%20dell%27impresa%20della%20Linth.md) | Legge federale del 5 ottobre 2001 sulla liquidazione dell'impresa della Linth |  | 2004-01-01 | 2004-01-01 ([RU 2003 2475](https://fedlex.data.admin.ch/eli/oc/2003/365)) |
