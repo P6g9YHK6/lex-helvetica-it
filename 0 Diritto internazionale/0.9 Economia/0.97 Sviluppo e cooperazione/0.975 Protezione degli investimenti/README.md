@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 76](https://img.shields.io/badge/Atti-76-A3261F)
+![Atti: 77](https://img.shields.io/badge/Atti-77-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.975.1](0.975.1%20Convenzione%20istitutiva%20dell%27Agenzia%20multilaterale%20per%20la%20garanzia%20degli%20investimenti%20%28con%20All.%29.md) | Convenzione dell'11 ottobre 1985 istitutiva dell'Agenzia multilaterale per la garanzia degli investimenti (con All.) |  | 1988-04-12 | 2004-10-08 ([RU 2005 2103](https://fedlex.data.admin.ch/eli/oc/2005/339)) |
 | [0.975.2](0.975.2%20Convenzione%20per%20la%20composizione%20delle%20controversie%20relative%20agli%20investimenti%20fra%20Stati%E2%80%A6%20%281965%29.md) | Convenzione del 18 marzo 1965 per la composizione delle controversie relative agli investimenti fra Stati e cittadini d'altri Stati |  | 1968-06-14 | 2003-08-27 ([RU 2003 3365](https://fedlex.data.admin.ch/eli/oc/2003/466)) |
 | [0.975.212.3](0.975.212.3%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Albania%20concernente%20la%20promozione%20e%20la%20protezione%E2%80%A6%20%281992%29.md) | Accordo del 22 settembre 1992 tra il Consiglio federale svizzero e il Governo della Repubblica di Albania concernente la promozione e la protezione reciproche degli investimenti |  | 1993-04-30 | 1993-04-30 ([RU 1999 1797](https://fedlex.data.admin.ch/eli/oc/1999/289)) |
 | [0.975.215.4](0.975.215.4%20Accordo%20con%20la%20Repubblica%20Argentina%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281991%29.md) | Accordo del 12 aprile 1991 tra la Confederazione Svizzera e la Repubblica Argentina concernente la promozione e la protezione reciproche degli investimenti |  | 1992-11-06 | 1992-11-06 ([RU 1999 1598](https://fedlex.data.admin.ch/eli/oc/1999/240)) |
