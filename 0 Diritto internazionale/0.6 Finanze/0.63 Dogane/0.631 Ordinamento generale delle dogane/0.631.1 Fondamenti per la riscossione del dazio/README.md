@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -14,5 +14,6 @@
 | [0.631.121.1](0.631.121.1%20Convenzione%20internazionale%20per%20la%20semplificazione%20delle%20formalit%C3%A0%20doganali%20%28con%20Protocollo%29.md) | Convenzione internazionale del 3 novembre 1923 per la semplificazione delle formalità doganali (con Protocollo) |  | 1927-04-03 | 1992-04-27 ([RU 2004 3721](https://fedlex.data.admin.ch/eli/oc/2004/520)) |
 | [0.631.121.2](0.631.121.2%20Convenzione%20che%20istituisce%20un%20consiglio%20di%20cooperazione%20doganale%20%28con%20All.%20e%20Protocollo%29.md) | Convenzione del 15 dicembre 1950 che istituisce un consiglio di cooperazione doganale (con All. e Protocollo) |  | 1952-12-19 | 2003-10-02 ([RU 2004 767](https://fedlex.data.admin.ch/eli/oc/2004/80)) |
 | [0.631.121.3](0.631.121.3%20Scambio%20di%20lettere%20con%20la%20Commissione%20delle%20Comunit%C3%A0%20europee%20in%20materia%20d%27assistenza%E2%80%A6%20%281984%29.md) | Scambio di lettere dell'8 giugno 1984 tra la Svizzera e la Commissione delle Comunità europee in materia d'assistenza amministrativa reciproca nel campo dei certificati d'origine usati negli scambi non preferenziali |  | 1984-06-08 | 1984-06-08 ([RU 1984 905](https://fedlex.data.admin.ch/eli/oc/1984/905_905_905)) |
+| [0.631.122](0.631.122%20Convenzione%20internazionale%20sull%27armonizzazione%20dei%20controlli%20delle%20merci%20alle%20frontiere%20%28con%20All.%29.md) | Convenzione internazionale del 21 ottobre 1982 sull'armonizzazione dei controlli delle merci alle frontiere (con All.) |  | 1986-04-21 | 2004-04-30 ([RU 2004 3609](https://fedlex.data.admin.ch/eli/oc/2004/489)) |
 | [0.631.145.149.454](0.631.145.149.454%20Accordo%20con%20l%27Italia%20relativo%20all%27esenzione%20doganale%20nell%27importazione%20di%20materiale%20didattico%E2%80%A6%20%281961%29.md) | Accordo del 15 dicembre 1961 tra la Svizzera e l'Italia relativo all'esenzione doganale nell'importazione di materiale didattico destinato alle scuole svizzere in Italia e italiane in Svizzera |  | 1963-10-19 | 1963-10-19 ([RU 1963 747](https://fedlex.data.admin.ch/eli/oc/1963/727_723_747)) |
 | [0.631.145.272](0.631.145.272%20Convenzione%20doganale%20concernente%20i%20pezzi%20di%20ricambio%20per%20la%20riparazione%20dei%20carri%20EUROP%20%281958%29.md) | Convenzione doganale del 15 gennaio 1958 concernente i pezzi di ricambio per la riparazione dei carri EUROP |  | 1961-01-01 | 1984-02-01 ([RU 1960 1081](https://fedlex.data.admin.ch/eli/oc/1960/1037_1085_1081)) |
