@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 44](https://img.shields.io/badge/Atti-44-A3261F)
+![Atti: 45](https://img.shields.io/badge/Atti-45-A3261F)
 
 ## Settori
 
@@ -52,6 +52,7 @@
 | [0.142.116.364](0.142.116.364%20Scambio%20di%20note%20con%20i%20Paesi%20Bassi%20relativo%20al%20permesso%20di%20domicilio%20accordato%20ai%20cittadini%E2%80%A6%20%281935%29.md) | Scambio di note del 16 febbraio 1935 tra la Svizzera e i Paesi Bassi relativo al permesso di domicilio accordato ai cittadini di due Stati con cinque anni di residenza regolare e ininterrotta sul territorio dell'altro Stato |  | 1935-02-16 | 1935-02-16 ([RU 1983 1086](https://fedlex.data.admin.ch/eli/oc/1983/1086_1086_1086)) |
 | [0.142.116.369](0.142.116.369%20Convenzione%20con%20i%20Paesi%20Bassi%20concernente%20la%20riammissione%20reciproca%20dei%20cittadini%20dei%20due%20Stati%20%281910%29.md) | Convenzione del 7 maggio 1910 fra la Svizzera e i Paesi Bassi concernente la riammissione reciproca dei cittadini dei due Stati |  | 1912-01-03 | 1912-01-03 ([RU 28 35](https://fedlex.data.admin.ch/eli/oc/28/35_38_35)) |
 | [0.142.116.631](0.142.116.631%20Convenzione%20di%20domicilio%20con%20la%20Romania%20%28con%20Protocollo%20di%20firma%29.md) | Convenzione di domicilio del 19 luglio 1933 tra la Svizzera e la Romania (con Protocollo di firma) |  | 1934-08-25 | 1934-08-25 ([RU 50 698](https://fedlex.data.admin.ch/eli/oc/50/618_638_698)) |
+| [0.142.117.147](0.142.117.147%20Accordo%20con%20la%20Svezia%20sull%27ammissione%20di%20stagisti%20%281948%29.md) | Accordo del 16 marzo 1948 tra la Svizzera e la Svezia sull'ammissione di stagisti |  | 1948-03-16 | 1948-03-16 ([RU 1985 1251](https://fedlex.data.admin.ch/eli/oc/1985/1251_1251_1251)) |
 | [0.142.117.271](0.142.117.271%20Scambio%20di%20note%20concernente%20il%20riconoscimento%20della%20Siria%20%281945%29.md) | Scambio di note del 3 dicembre 1945 concernente il riconoscimento della Siria |  | 1945-12-03 | 1945-12-03 ([RU 62 602](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
 | [0.142.117.631](0.142.117.631%20Trattato%20d%27amicizia%20con%20la%20Turchia%20%281925%29.md) | Trattato d'amicizia del 19 settembre 1925 tra la Svizzera e la Turchia |  | 1927-04-23 | 1927-04-23 ([RU 43 102](https://fedlex.data.admin.ch/eli/oc/43/98_106_102)) |
 | [0.142.117.632](0.142.117.632%20Convenzione%20di%20domicilio%20con%20la%20Turchia%20%28con%20protocollo%20di%20firma%29.md) | Convenzione di domicilio del 13 dicembre 1930 tra la Svizzera e la Turchia (con protocollo di firma) |  | 1932-04-16 | 1932-04-16 ([RU 48 236](https://fedlex.data.admin.ch/eli/oc/48/216_216_236)) |
