@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
@@ -14,4 +14,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [814.501.43](814.501.43%20Ordinanza%20sulla%20dosimetria%20individuale%20%28Ordinanza%20sulla%20dosimetria%29.md) | Ordinanza del 7 ottobre 1999 sulla dosimetria individuale (Ordinanza sulla dosimetria) |  | 2000-01-01 | 2000-01-01 ([RU 2000 840](https://fedlex.data.admin.ch/eli/oc/2000/136)) |
 | [814.56](814.56%20Ordinanza%20concernente%20gli%20emolumenti%20nel%20campo%20della%20radioprotezione%20%28OERaP%29.md) | Ordinanza del 24 marzo 1999 concernente gli emolumenti nel campo della radioprotezione (OERaP) | OERaP | 1999-04-01 | 1999-04-01 ([RU 1999 1395](https://fedlex.data.admin.ch/eli/oc/1999/203)) |
