@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [425.040](425.040%20Ordinanza%20sulla%20Commissione%20di%20vigilanza%20per%20le%20scuole%20medie%20superiori.md) | Ordinanza sulla Commissione di vigilanza per le scuole medie superiori |  | 2005-03-01 | 2005-03-01 ([GR 2005-014](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1024/pdf_file)) |
 | [425.050](425.050%20Ordinanza%20sul%20liceo%20%28OLic%29.md) | Ordinanza sul liceo | OLic | 2005-03-01 | 2005-03-01 |
 | [425.120](425.120%20Ordinanza%20sulle%20tasse%20e%20i%20contributi%20dovuti%20dagli%20allievi%20della%20Scuola%20cantonale%20grigione.md) | Ordinanza sulle tasse e i contributi dovuti dagli allievi della Scuola cantonale grigione |  | 2004-08-01 | 2004-08-01 |
 | [425.130](425.130%20Ordinanza%20concernente%20la%20scuola%20media%20di%20commercio%20%28OSMC%29.md) | Ordinanza concernente la scuola media di commercio | OSMC | 2004-08-15 | 2004-08-15 |
