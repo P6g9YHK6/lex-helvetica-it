@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [784](784%20Telecomunicazioni/) | Telecomunicazioni | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="784%20Telecomunicazioni/784.1%20Servizi%20di%20telecomunicazione/">784.1</a> Servizi di telecomunicazione (4)</details> |
+| [784](784%20Telecomunicazioni/) | Telecomunicazioni | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="784%20Telecomunicazioni/784.1%20Servizi%20di%20telecomunicazione/">784.1</a> Servizi di telecomunicazione (5)</details> |
