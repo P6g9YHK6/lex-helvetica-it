@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -11,3 +11,4 @@
 | [0.721.809.349.2](0.721.809.349.2%20Convenzione%20colla%20Francia%20per%20l%27utilizzazione%20della%20forza%20idraulica%20del%20Rodano%20tra%20l%27impianto%E2%80%A6%20%281913%29.md) | Convenzione del 4 ottobre 1913 colla Francia per l'utilizzazione della forza idraulica del Rodano tra l'impianto progettato di La Plaine e un punto ancora da determinarsi superiormente al ponte di Pougny-Chancy |  | 1915-06-14 | 1915-06-14 ([RU 31 230](https://fedlex.data.admin.ch/eli/oc/31/238_215_230)) |
 | [0.721.809.349.5](0.721.809.349.5%20Convenzione%20con%20la%20Francia%20relativa%20alla%20concessione%20delle%20forze%20d%27acqua%20del%20Doubs%20presso%E2%80%A6%20%281930%29.md) | Convenzione del 19 novembre 1930 tra la Svizzera e la Francia relativa alla concessione delle forze d'acqua del Doubs presso Châtelot |  | 1932-07-12 | 1932-07-12 ([RU 48 427](https://fedlex.data.admin.ch/eli/oc/48/397_409_427)) |
 | [0.721.809.349.7](0.721.809.349.7%20Convenzione%20per%20il%20regolamento%20dei%20rapporti%20con%20la%20Francia%20circa%20certe%20clausole%E2%80%A6%20%28con%20Protocollo%20add.%29.md) | Convenzione del 27 agosto 1926 per il regolamento dei rapporti tra la Svizzera e la Francia circa certe clausole sul regime giuridico della futura derivazione del Reno a Kembs (con Protocollo add.) |  | 1927-12-29 | 1927-12-29 ([RU 44 9](https://fedlex.data.admin.ch/eli/oc/44/9_9_9)) |
+| [0.721.809.454.2](0.721.809.454.2%20Accordo%20con%20l%27Italia%20concernente%20le%20concessioni%20di%20forze%20idrauliche%20del%20Reno%E2%80%A6%20%28con%20Protocollo%20add.%29.md) | Accordo del 18 giugno 1949 tra la Svizzera e l'Italia concernente le concessioni di forze idrauliche del Reno di Lei (con Protocollo add.) |  | 1955-04-23 | 1955-04-23 ([RU 1955 617](https://fedlex.data.admin.ch/eli/oc/1955/593_611_617)) |
