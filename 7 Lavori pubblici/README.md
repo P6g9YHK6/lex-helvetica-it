@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 89](https://img.shields.io/badge/Atti-89-A3261F)
+![Atti: 90](https://img.shields.io/badge/Atti-90-A3261F)
 
 ## Settori
 
@@ -13,4 +13,4 @@
 | [72](72%20Lavori%20pubblici/) | Lavori pubblici | <details><summary>17 atti, mostra il contenuto</summary>📂 <a href="72%20Lavori%20pubblici/721%20Polizia%20delle%20acque%20ed%20economia%20idrica/">721</a> Polizia delle acque ed economia idrica (9)<br>📂 <a href="72%20Lavori%20pubblici/725%20Vie%20di%20trasporto/">725</a> Vie di trasporto (8)</details> |
 | [73](73%20Energia/) | Energia | <details><summary>11 atti, mostra il contenuto</summary>📂 <a href="73%20Energia/732%20Energia%20nucleare/">732</a> Energia nucleare (3)<br>📂 <a href="73%20Energia/734%20Impianti%20elettrici/">734</a> Impianti elettrici (8)</details> |
 | [74](74%20Trasporti/) | Trasporti | <details><summary>52 atti, mostra il contenuto</summary>📂 <a href="74%20Trasporti/741%20Circolazione%20stradale/">741</a> Circolazione stradale (10)<br>📂 <a href="74%20Trasporti/742%20Ferrovie/">742</a> Ferrovie (12)<br>📂 <a href="74%20Trasporti/744%20Imprese%20di%20trasporto%20per%20automobile%20e%20imprese%20filoviarie/">744</a> Imprese di trasporto per automobile e imprese filoviarie (2)<br>📂 <a href="74%20Trasporti/746%20Impianti%20di%20trasporto%20in%20condotta/">746</a> Impianti di trasporto in condotta (2)<br>📂 <a href="74%20Trasporti/747%20Navigazione/">747</a> Navigazione (18)<br>📂 <a href="74%20Trasporti/748%20Aviazione/">748</a> Aviazione (8)</details> |
-| [78](78%20Poste%20e%20telecomunicazioni/) | Poste e telecomunicazioni | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="78%20Poste%20e%20telecomunicazioni/784%20Telecomunicazioni/">784</a> Telecomunicazioni (4)</details> |
+| [78](78%20Poste%20e%20telecomunicazioni/) | Poste e telecomunicazioni | <details><summary>5 atti, mostra il contenuto</summary>📂 <a href="78%20Poste%20e%20telecomunicazioni/784%20Telecomunicazioni/">784</a> Telecomunicazioni (5)</details> |
