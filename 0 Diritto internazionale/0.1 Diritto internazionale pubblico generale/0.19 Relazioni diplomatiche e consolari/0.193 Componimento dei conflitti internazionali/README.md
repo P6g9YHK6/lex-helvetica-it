@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
+![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
 
 ## Atti
 
@@ -26,6 +26,7 @@
 | [0.193.414.49](0.193.414.49%20Trattato%20di%20conciliazione%20ed%20arbitrato%20con%20Israele%20%281965%29.md) | Trattato di conciliazione ed arbitrato del 2 agosto 1965 tra la Svizzera e Israele |  | 1966-12-14 | 1966-12-14 ([RU 1966 1575](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
 | [0.193.414.54](0.193.414.54%20Trattato%20di%20conciliazione%20e%20regolamento%20giudiziario%20con%20l%27Italia%20%281924%29.md) | Trattato di conciliazione e regolamento giudiziario del 20 settembre 1924 tra la Svizzera e l'Italia |  | 1925-01-29 | 1925-01-29 ([RU 41 181](https://fedlex.data.admin.ch/eli/oc/41/179_183_181)) |
 | [0.193.414.63](0.193.414.63%20Trattato%20con%20il%20Giappone%20per%20risolvere%20in%20via%20giudiziaria%20le%20controversie%20che%20sorgessero%E2%80%A6%20%281924%29.md) | Trattato del 26 dicembre 1924 fra la Svizzera e il Giappone per risolvere in via giudiziaria le controversie che sorgessero fra i due Paesi |  | 1925-12-19 | 1925-12-19 ([RU 42 24](https://fedlex.data.admin.ch/eli/oc/42/26_26_24)) |
+| [0.193.414.94](0.193.414.94%20Trattato%20di%20conciliazione%2C%20regolamento%20giudiziario%20ed%20arbitrato%20con%20la%20Repubblica%20di%20Liberia%20%281963%29.md) | Trattato di conciliazione, regolamento giudiziario ed arbitrato del 23 luglio 1963 tra la Confederazione Svizzera e la Repubblica di Liberia |  | 1969-09-16 | 1969-09-16 ([RU 1966 1575](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
 | [0.193.415.18](0.193.415.18%20Trattato%20di%20conciliazione%2C%20di%20regolamento%20giudiziario%20e%20di%20arbitrato%20con%20il%20Lussemburgo%20%281929%29.md) | Trattato di conciliazione, di regolamento giudiziario e di arbitrato del 16 settembre 1929 tra la Svizzera e il Lussemburgo |  | 1930-09-15 | 1930-09-15 ([RU 46 534](https://fedlex.data.admin.ch/eli/oc/46/520_528_534)) |
 | [0.193.415.23](0.193.415.23%20Trattato%20di%20conciliazione%2C%20regolamento%20giudiziario%20ed%20arbitrato%20con%20il%20Madagascar%20%281965%29.md) | Trattato di conciliazione, regolamento giudiziario ed arbitrato dell'11 maggio 1965 tra la Svizzera e il Madagascar |  | 1967-02-04 | 1967-02-04 ([RU 1966 1575](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
 | [0.193.415.89](0.193.415.89%20Trattato%20di%20conciliazione%2C%20regolamento%20giudiziario%20ed%20arbitrato%20con%20la%20Repubblica%20del%20Niger%20%281963%29.md) | Trattato di conciliazione, regolamento giudiziario ed arbitrato del 2 agosto 1963 tra la Confederazione Svizzera e la Repubblica del Niger |  | 1967-12-15 | 1967-12-15 ([RU 1966 1575](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
