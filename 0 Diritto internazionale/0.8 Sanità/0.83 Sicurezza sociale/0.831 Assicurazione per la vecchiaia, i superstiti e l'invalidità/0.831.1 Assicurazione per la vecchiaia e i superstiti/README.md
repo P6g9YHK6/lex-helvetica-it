@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 74](https://img.shields.io/badge/Atti-74-A3261F)
+![Atti: 75](https://img.shields.io/badge/Atti-75-A3261F)
 
 ## Atti
 
@@ -26,6 +26,7 @@
 | [0.831.109.232.12](0.831.109.232.12%20Accordo%20amministrativo%20concernente%20le%20modalit%C3%A0%20di%20applicazione%20della%20Convenzione%20di%20sicurezza%E2%80%A6%20%281994%29.md) | Accordo amministrativo del 24 febbraio 1994 concernente le modalità di applicazione della Convenzione di sicurezza sociale tra la Confederazione Svizzera e il Canada, conclusa il 24 febbraio 1994 |  | 1995-10-01 | 1995-10-01 ([RU 1995 4296](https://fedlex.data.admin.ch/eli/oc/1995/4296_4296_4296)) |
 | [0.831.109.232.2](0.831.109.232.2%20Intesa%20in%20materia%20di%20sicurezza%20sociale%20con%20il%20Quebec%20%28con%20Protocollo%20finale%29.md) | Intesa del 25 febbraio 1994 in materia di sicurezza sociale tra la Confederazione Svizzera e il Quebec (con Protocollo finale) |  | 1995-10-01 | 1995-10-01 ([RU 1995 4282](https://fedlex.data.admin.ch/eli/oc/1995/4282_4282_4282)) |
 | [0.831.109.232.22](0.831.109.232.22%20Accordo%20amministrativo%20concernente%20le%20modalit%C3%A0%20di%20applicazione%20dell%27intesa%20in%20materia%E2%80%A6%20%281994%29.md) | Accordo amministrativo del 25 febbraio 1994 concernente le modalità di applicazione dell'intesa  in materia di sicurezza sociale tra la Confederazione Svizzera e il Quebec |  | 1995-10-01 | 1995-10-01 ([RU 1995 4311](https://fedlex.data.admin.ch/eli/oc/1995/4311_4311_4311)) |
+| [0.831.109.245.1](0.831.109.245.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20del%20Cile%20%281996%29.md) | Convenzione di sicurezza sociale del 20 giugno 1996 tra la Confederazione Svizzera e la Repubblica del Cile |  | 1998-03-01 | 1998-03-01 ([RU 2000 2077](https://fedlex.data.admin.ch/eli/oc/2000/315)) |
 | [0.831.109.258.1](0.831.109.258.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20di%20Cipro%20%281995%29.md) | Convenzione di sicurezza sociale del 30 maggio 1995 tra la Confederazione Svizzera e la Repubblica di Cipro |  | 1997-01-01 | 1997-01-01 ([RU 1997 1458](https://fedlex.data.admin.ch/eli/oc/1997/1458_1458_1458)) |
 | [0.831.109.258.12](0.831.109.258.12%20Accordo%20amministrativo%20concernente%20l%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20con%E2%80%A6%20%281998%29.md) | Accordo amministrativo del 20 maggio 1998 concernente l'applicazione della Convenzione di sicurezza sociale del 30 maggio 1995 tra la Confederazione Svizzera e la Repubblica di Cipro |  | 1997-01-01 | 1997-01-01 ([RU 2001 2537](https://fedlex.data.admin.ch/eli/oc/2001/376)) |
 | [0.831.109.291.1](0.831.109.291.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20di%20Croazia%20%281996%29.md) | Convenzione di sicurezza sociale del 9 aprile 1996 tra la Confederazione Svizzera e la Repubblica di Croazia |  | 1998-01-01 | 1998-01-01 ([RU 1998 2157](https://fedlex.data.admin.ch/eli/oc/1998/2157_2157_2157)) |
