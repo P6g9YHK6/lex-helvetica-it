@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [172.220.111.2](172.220.111.2%20Ordinanza%20concernente%20l%27entrata%20in%20vigore%20della%20legge%20sul%20personale%20federale%20per%20l%27Amministrazione%E2%80%A6.md) | Ordinanza del 3 luglio 2001 concernente l'entrata in vigore della legge sul personale federale per l'Amministrazione federale, il Tribunale federale e i Servizi del Parlamento nonché il mantenimento in vigore e l'abrogazione di taluni atti legislativi (Ordinanza concernente l'entrata in vigore della LPers per 'Amministrazione federale) |  | 2002-01-01 | 2002-01-01 ([RU 2001 2197](https://fedlex.data.admin.ch/eli/oc/2001/318)) |
 | [172.220.111.3](172.220.111.3%20Ordinanza%20sul%20personale%20federale%20%28OPers%29.md) | Ordinanza del 3 luglio 2001 sul personale federale (OPers) | OPers | 2002-01-01 | 2002-01-01 ([RU 2001 2206](https://fedlex.data.admin.ch/eli/oc/2001/319)) |
 | [172.220.111.31](172.220.111.31%20Ordinanza%20del%20DFF%20concernente%20l%27ordinanza%20sul%20personale%20federale%20%28O-OPers%29.md) | Ordinanza del DFF del 6 dicembre 2001 concernente l'ordinanza sul personale federale (O-OPers) | O-OPers | 2002-01-01 | 2002-01-01 ([RU 2001 3198](https://fedlex.data.admin.ch/eli/oc/2001/485)) |
+| [172.220.111.310.2](172.220.111.310.2%20Ordinanza%20del%20DDPS%20concernente%20il%20Corpo%20degli%20istruttori%20%28OI-DDPS%29%20%282001%29.md) | Ordinanza del DDPS del 24 ottobre 2001 concernente il Corpo degli istruttori (OI-DDPS) | OI-DDPS | 2002-01-01 | 2002-01-01 ([RU 2002 49](https://fedlex.data.admin.ch/eli/oc/2002/10)) |
 | [172.220.111.4](172.220.111.4%20Ordinanza%20concernente%20la%20protezione%20dei%20dati%20personali%20nell%27Amministrazione%20federale%20%282001%29.md) | Ordinanza del 3 luglio 2001 concernente la protezione dei dati personali nell'Amministrazione federale |  | 2002-01-01 | 2002-01-01 ([RU 2001 2251](https://fedlex.data.admin.ch/eli/oc/2001/320)) |
 | [172.220.111.6](172.220.111.6%20Ordinanza%20sui%20collaboratori%20nominati%20per%20la%20durata%E2%80%A6%20%28Ordinanza%20sulla%20durata%20della%20funzione%29.md) | Ordinanza del 17 ottobre 2001 sui collaboratori nominati per la durata della funzione (Ordinanza sulla durata della funzione) |  | 2002-01-01 | 2002-01-01 ([RU 2001 3042](https://fedlex.data.admin.ch/eli/oc/2001/453)) |
 | [172.220.111.7](172.220.111.7%20Ordinanza%20sul%20personale%20addetto%20alle%20pulizie%20di%20manutenzione.md) | Ordinanza del 30 novembre 2001 sul personale addetto alle pulizie di manutenzione |  | 2002-01-01 | 2002-01-01 ([RU 2001 3256](https://fedlex.data.admin.ch/eli/oc/2001/486)) |
