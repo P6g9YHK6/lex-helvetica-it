@@ -1,0 +1,11 @@
+# 📂 RS 9: Economia - Cooperazione tecnica
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [97](97%20Cooperazione%20economica%20e%20tecnica%20internazionale/) | Cooperazione economica e tecnica internazionale | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="97%20Cooperazione%20economica%20e%20tecnica%20internazionale/971.119%20Decreto%20federale%20che%20approva%20l%27adesione%20della%20Svizzera%20al%20Comitato%20consultivo%20internazionale%E2%80%A6.md">971.119</a> Decreto federale del 26 aprile 1951 che approva l&#x27;adesione della Svizzera al Comitato consultivo internazionale del cotone</details> |
