@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [747.201](747.201%20Legge%20federale%20sulla%20navigazione%20interna%20%28LNI%29.md) | Legge federale del 3 ottobre 1975 sulla navigazione interna (LNI) | LNI | 1976-04-01 | 2000-01-01 ([RU 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
+| [747.201](747.201%20Legge%20federale%20sulla%20navigazione%20interna%20%28LNI%29.md) | Legge federale del 3 ottobre 1975 sulla navigazione interna (LNI) | LNI | 1976-04-01 | 2003-02-01 ([RU 2003 187](https://fedlex.data.admin.ch/eli/oc/2003/24)) |
 | [747.201.1](747.201.1%20Ordinanza%20sulla%20navigazione%20nelle%20acque%20svizzere%20%28Ordinanza%20sulla%20navigazione%20interna%2C%20ONI%29.md) | Ordinanza dell'8 novembre 1978 sulla navigazione nelle acque svizzere (Ordinanza sulla navigazione interna, ONI) | ONI | 1979-04-01 | 2002-03-01 ([RU 2002 545](https://fedlex.data.admin.ch/eli/oc/2002/122)) |
 | [747.201.5](747.201.5%20Ordinanza%20sull%27esame%20del%20tipo%20dei%20natanti.md) | Ordinanza del 23 gennaio 1985 sull'esame del tipo dei natanti |  | 1985-04-01 | 2001-05-01 ([RU 2001 1128](https://fedlex.data.admin.ch/eli/oc/2001/168)) |
 | [747.201.55](747.201.55%20Ordinanza%20concernente%20gli%20emolumenti%20del%20Servizio%20d%E2%80%99omologazione%20di%20natanti.md) | Ordinanza concernente gli emolumenti del Servizio d’omologazione di natanti |  | 2001-07-16 | 2001-07-16 ([RU 2001 1900](https://fedlex.data.admin.ch/eli/oc/2001/290)) |
