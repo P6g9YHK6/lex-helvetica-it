@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [170.380](170.380%20Legge%20sugli%20stipendi%20e%20la%20previdenza%20professionale%20dei%20Consiglieri%20di%20Stato%20%28LSPC%29.md) | Legge sugli stipendi e la previdenza professionale dei Consiglieri di Stato | LSPC | 1994-09-29 | 1994-09-29 |
 | [170.385](170.385%20Ordinanza%20sull%27assicurazione%20dei%20depositi%20a%20risparmio%20e%20le%20pensioni%20dei%20consiglieri%20di%20Stato.md) | Ordinanza sull'assicurazione dei depositi a risparmio e le pensioni dei consiglieri di Stato |  | 1993-05-26 | 1993-05-26 |
 | [170.390](170.390%20Ordinanza%20sulle%20pensioni%20degli%20ex-consiglieri%20di%20Stato.md) | Ordinanza sulle pensioni degli ex-consiglieri di Stato |  | 1962-01-01 | 1962-01-01 |
 | [170.395](170.395%20Disposizioni%20esecutive%20dell%27ordinanza%20del%20Gran%20Consiglio%20in%20data%2022%20novembre%201961%20sulle%20pensioni%E2%80%A6.md) | Disposizioni esecutive dell'ordinanza del Gran Consiglio in data 22 novembre 1961 sulle pensioni degli ex-consiglieri di Stato |  | 1962-01-01 | 1962-01-01 |
