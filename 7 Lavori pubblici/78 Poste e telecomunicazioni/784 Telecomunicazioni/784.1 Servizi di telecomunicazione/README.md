@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -20,3 +20,4 @@
 | [784.106](784.106%20Ordinanza%20sulle%20tasse%20nel%20settore%20delle%20telecomunicazioni%20%28OTST%29.md) | Ordinanza del 6 ottobre 1997 sulle tasse nel settore delle telecomunicazioni (OTST) | OTST | 1998-01-01 | 2000-05-01 ([RU 2000 1097](https://fedlex.data.admin.ch/eli/oc/2000/172)) |
 | [784.106.11](784.106.11%20Ordinanza%20dell%27Ufficio%20federale%20delle%20comunicazioni%20sulle%20tasse%20nel%20settore%20delle%20telecomunicazioni.md) | Ordinanza dell'Ufficio federale delle comunicazioni del 22 dicembre 1997 sulle tasse nel settore delle telecomunicazioni |  | 1998-01-01 | 2000-05-01 ([RU 2000 1099](https://fedlex.data.admin.ch/eli/oc/2000/173)) |
 | [784.106.12](784.106.12%20Ordinanza%20del%20DATEC%20sulle%20tasse%20amministrative%20nel%20settore%20delle%20telecomunicazioni.md) | Ordinanza del DATEC del 22 dicembre 1997 sulle tasse amministrative nel settore delle telecomunicazioni |  | 1998-01-01 | 2000-01-01 ([RU 2000 1100](https://fedlex.data.admin.ch/eli/oc/2000/174)) |
+| [784.11](784.11%20Legge%20federale%20sull%27organizzazione%20dell%27azienda%20delle%20telecomunicazioni%20della%20Confederazione%20%28Legge%E2%80%A6.md) | Legge federale del 30 aprile 1997 sull'organizzazione dell'azienda delle telecomunicazioni della Confederazione (Legge sull'azienda delle telecomunicazioni, LATC) | LATC | 1998-01-01 | 2001-01-01 ([RU 1997 2480](https://fedlex.data.admin.ch/eli/oc/1997/2480_2480_2480)) |
