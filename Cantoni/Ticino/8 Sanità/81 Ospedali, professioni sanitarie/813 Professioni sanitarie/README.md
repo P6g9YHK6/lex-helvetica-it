@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [813.555](813.555%20Statuto%20dell%E2%80%99%20Ordine%20dei%20medici-veterinari.md) | Statuto dell’ Ordine dei medici-veterinari |  | 2002-03-15 | 2002-03-15 |
 | [813.610](813.610%20Regolamento%20concernente%20l%E2%80%99esercizio%20dell%E2%80%99ottica.md) | Regolamento concernente l’esercizio dell’ottica |  | 2003-11-25 | 2003-11-25 |
 | [813.620](813.620%20Regolamento%20concernente%20l%E2%80%99%20esercizio%20della%20professione%20di%20psicologo%20e%20di%20psicoterapeuta.md) | Regolamento concernente l’ esercizio della professione di psicologo e di psicoterapeuta |  | 2002-03-15 | 2002-03-15 |
+| [813.630](813.630%20Regolamento%20concernente%20l%E2%80%99esame%20per%20l%E2%80%99ottenimento%20dell%E2%80%99autorizzazione%20d%E2%80%99esercizio%20quale%20terapista%E2%80%A6.md) | Regolamento concernente l’esame per l’ottenimento dell’autorizzazione d’esercizio quale terapista complementare |  | 2004-03-01 | 2004-03-01 |
 | [813.640](813.640%20Regolamento%20concernente%20l%E2%80%99esercizio%20della%20podologia.md) | Regolamento concernente l’esercizio della podologia |  | 2003-11-25 | 2003-11-25 |
 | [813.650](813.650%20Regolamento%20concernente%20l%E2%80%99esercizio%20della%20professione%20di%20estetista.md) | Regolamento concernente l’esercizio della professione di estetista |  | 1995-07-11 | 1995-07-11 |
 | [813.660](813.660%20Decreto%20esecutivo%20concernente%20le%20tariffe%20veterinarie.md) | Decreto esecutivo concernente le tariffe veterinarie |  | 2003-01-01 | 2003-01-01 |
