@@ -2,7 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [0.172.05](0.172.05%20Acc/) | Acc. OMC sugli appalti pubblici | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.172.05%20Acc/0.172.052.68%20Accordo%20con%20la%20Comunit%C3%A0%20europea%20su%20alcuni%20aspetti%20relativi%20agli%20appalti%20pubblici%20le%29%20%281999%29.md">0.172.052.68</a> Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea su alcuni aspetti relativi agli appalti pubblici (con allegati e atto finale)</details> |
 
 ## Atti
 
