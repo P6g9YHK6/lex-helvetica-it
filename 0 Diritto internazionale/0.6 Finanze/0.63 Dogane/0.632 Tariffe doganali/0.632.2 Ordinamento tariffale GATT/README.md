@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
+![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
 
 ## Atti
 
@@ -27,6 +27,7 @@
 | [0.632.293.361](0.632.293.361%20Accordo%20tariffale%20con%20gli%20Stati%20Uniti%20d%27America%20%281961%29.md) | Accordo tariffale del 20 novembre 1961 con gli Stati Uniti d'America |  | 1963-01-01 | 1963-01-01 ([RU 1962 1719](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
 | [0.632.293.361.1](0.632.293.361.1%20Elenco%20delle%20concessioni%20consentite%20dalla%20Confederazione%20Svizzera%20agli%20Stati%20Uniti%20d%27America%20%281961%29.md) | Elenco delle concessioni consentite dalla Confederazione Svizzera agli Stati Uniti d'America |  | 1963-01-01 | 1963-01-01 ([RU 1962 1721](https://fedlex.data.admin.ch/eli/oc/1962/1641_1699_1721)) |
 | [0.632.293.361.2](0.632.293.361.2%20Elenco%20delle%20concessioni%20consentite%20dagli%20Stati%20Uniti%20d%27America%20alla%20Confederazione%20Svizzera%20%281961%29.md) | Elenco delle concessioni consentite dagli Stati Uniti d'America alla Confederazione Svizzera |  | 1963-01-01 | 1963-01-01 ([RU 1962 1727](https://fedlex.data.admin.ch/eli/oc/1962/1647_1705_1727)) |
+| [0.632.293.362.1](0.632.293.362.1%20Scambio%20di%20lettere%20con%20gli%20Stati%20Uniti%20d%27America%20%281979%29.md) | Scambio di lettere del 12 aprile 1979 tra la Svizzera e gli Stati Uniti d'America |  | 1979-04-12 | 1979-04-12 ([RU 1979 2604](https://fedlex.data.admin.ch/eli/oc/1979/2599_2604_2604)) |
 | [0.632.293.451](0.632.293.451%20Aggiunta%20all%27accordo%20commerciale%20con%20la%20Finlandia%20%281958%29.md) | Aggiunta del 14 novembre 1958 all'accordo commerciale del 24 giugno 1927 tra la Svizzera e la Finlandia |  | 1960-01-01 | 1960-01-01 ([RU 1959 1806](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.293.451.1](0.632.293.451.1%20Elenco%20delle%20concessioni%20che%20la%20Finlandia%20fa%20alla%20Svizzera%20%281958%29.md) | Elenco delle concessioni che la Finlandia fa alla Svizzera |  | 1960-01-01 | 1960-01-01 ([RU 1959 1989](https://fedlex.data.admin.ch/eli/oc/1959/1912_1974_1989)) |
 | [0.632.293.671](0.632.293.671%20Elenco%20delle%20concessioni%20che%20il%20Regno%20Unito%20accorda%20alla%20Svizzera%20%28con%20Scambio%20di%20lettere%29.md) | Elenco delle concessioni che il Regno Unito accorda alla Svizzera (con Scambio di lettere) |  | 1959-03-09 | 1959-03-09 ([RU 1959 1806](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
