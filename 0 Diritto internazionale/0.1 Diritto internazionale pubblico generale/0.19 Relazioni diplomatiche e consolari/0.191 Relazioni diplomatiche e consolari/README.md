@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -12,3 +12,4 @@
 | [0.191.116.541](0.191.116.541%20Convenzione%20consolare%20con%20il%20Portogallo%20%281883%29.md) | Convenzione consolare del 27 agosto 1883 tra la Svizzera e il Portogallo |  | 1988-01-13 | 1988-01-13 ([RU 10 443](https://fedlex.data.admin.ch/eli/oc/10/443_402_443)) |
 | [0.191.116.631](0.191.116.631%20Trattato%20consolare%20con%20la%20Rumenia%20%281880%29.md) | Trattato consolare del 14 febbraio 1880 con la Rumenia |  | 1881-01-31 | 1881-01-31 ([RU 5 282](https://fedlex.data.admin.ch/eli/oc/5/282_263_282)) |
 | [0.191.2](0.191.2%20Convenzione%20sulle%20missioni%20speciali%20%281969%29.md) | Convenzione dell'8 dicembre 1969 sulle missioni speciali |  | 1985-06-21 | 2001-04-01 ([RU 2001 1007](https://fedlex.data.admin.ch/eli/oc/2001/144)) |
+| [0.191.21](0.191.21%20Protocollo%20di%20firma%20facoltativa%20della%20Convenzione%20sulle%20missioni%20speciali%20concernente%E2%80%A6%20%281969%29.md) | Protocollo di firma facoltativa dell'8 dicembre 1969 della Convenzione sulle missioni speciali concernente la composizione obbligatoria delle controversie |  | 1985-06-21 | 2001-04-01 ([RU 2001 1008](https://fedlex.data.admin.ch/eli/oc/2001/145)) |
