@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [350.320](350.320%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sugli%20esplosivi.md) | Ordinanza d'esecuzione della legge federale sugli esplosivi del 25 marzo 1977 | OE del Gran Consiglio della legge sugli esplosivi | 1995-02-28 | 1995-02-28 |
 | [350.330](350.330%20Ordinanza%20sul%20deposito%20di%20armi%2C%20esplosivi%20e%20mezzi%20di%20accensione.md) | Ordinanza sul deposito di armi, esplosivi e mezzi di accensione |  | 1983-03-24 | 1983-03-24 |
 | [350.400](350.400%20Concordato%20dei%20Cantoni%20della%20Svizzera%20orientale%20sull%27esecuzione%20delle%20pene%20e%20delle%20misure.md) | Concordato del 29 ottobre 2004 dei Cantoni della Svizzera orientale sull'esecuzione delle pene e delle misure |  | 1989-01-01 | 1989-01-01 |
+| [350.450](350.450%20Ordinanza%20sulla%20custodia%20e%20il%20trattamento%20degli%20imputati%20in%20carcere%20preventivo.md) | Ordinanza sulla custodia e il trattamento degli imputati in carcere preventivo |  | 1995-05-01 | 1995-05-01 |
