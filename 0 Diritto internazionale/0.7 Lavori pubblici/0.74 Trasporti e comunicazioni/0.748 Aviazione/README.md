@@ -2,13 +2,15 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 102](https://img.shields.io/badge/Atti-102-A3261F)
+![Atti: 104](https://img.shields.io/badge/Atti-104-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.748.0](0.748.0%20Convenzione%20relativa%20all%27aviazione%20civile%20internazionale%20%281944%29.md) | Convenzione del 7 dicembre 1944 relativa all'aviazione civile internazionale |  | 1947-04-04 | 1999-08-17 ([RU 2004 3999](https://fedlex.data.admin.ch/eli/oc/2004/580)) |
+| [0.748.095.14](0.748.095.14%20Scambio%20di%20note%20con%20il%20Liechtenstein%20concernente%20l%27esercizio%20della%20vigilanza%E2%80%A6%20%281950%29.md) | Scambio di note del 25 gennaio 1950 tra la Svizzera e il Liechtenstein concernente l'esercizio della vigilanza dell'aeronavigazione nel Principato da parte delle autorità svizzere (con allegati) |  | 1950-01-25 | 2000-05-09 ([RU 2001 2895](https://fedlex.data.admin.ch/eli/oc/2001/434)) |
+| [0.748.095.141](0.748.095.141%20Scambio%20di%20note%20dei%201%C2%B0-9%20maggio%202000%20con%20il%20Principato%20del%20Liechtenstein%20per%20disciplinare%E2%80%A6%20%282000%29.md) | Scambio di note dei 1°/9 maggio 2000 tra la Svizzera e il Principato del Liechtenstein per disciplinare il sorvolo del territorio del Liechtenstein da parte di aeromobili militari e altri aeromobili di Stato |  | 2000-05-09 | 2000-05-09 ([RU 2001 2895](https://fedlex.data.admin.ch/eli/oc/2001/434)) |
 | [0.748.125.194.54](0.748.125.194.54%20Accordo%20con%20la%20Repubblica%20Italiana%20concernente%20il%20coordinamento%20delle%20operazioni%20di%20ricerca%E2%80%A6%20%281986%29.md) | Accordo del 27 ottobre 1986 tra la Confederazione Svizzera e la Repubblica Italiana concernente il coordinamento delle operazioni di ricerca e soccorso di aeromobili |  | 1994-07-01 | 1994-07-01 ([RU 1995 3170](https://fedlex.data.admin.ch/eli/oc/1995/3170_3170_3170)) |
 | [0.748.125.194.541](0.748.125.194.541%20Protocollo%20addizionale%20all%27Accordo%20con%20la%20Repubblica%20Italiana%20concernente%20il%20coordinamento%20delle%E2%80%A6%20%281986%29.md) | Protocollo addizionale del 27 ottobre 1986 all'Accordo tra la Confederazione Svizzera e la Repubblica Italiana concernente il coordinamento delle operazioni di ricerca e soccorso di aeromobili |  | 1994-07-01 | 1994-07-01 ([RU 1995 3176](https://fedlex.data.admin.ch/eli/oc/1995/3176_3176_3176)) |
 | [0.748.125.194.542](0.748.125.194.542%20Protocollo%20aggiuntivo%20all%27Accordo%20con%20la%20Repubblica%20Italiana%20concernente%20il%20coordinamento%20delle%E2%80%A6%20%281989%29.md) | Protocollo aggiuntivo dell'11 ottobre 1989 all'Accordo tra la Confederazione Svizzera e la Repubblica Italiana concernente il coordinamento delle operazioni di ricerca e soccorso di aeromobili |  | 1994-07-01 | 1994-07-01 ([RU 1995 3178](https://fedlex.data.admin.ch/eli/oc/1995/3178_3178_3178)) |
