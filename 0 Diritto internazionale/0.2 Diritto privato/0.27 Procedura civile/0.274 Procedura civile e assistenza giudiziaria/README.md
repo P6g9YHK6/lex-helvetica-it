@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -17,5 +17,6 @@
 | [0.274.185.671](0.274.185.671%20Scambio%20di%20note%20con%20il%20Principato%20di%20Monaco%20concernente%20il%20regolamento%20delle%20questioni%20relative%E2%80%A6%20%281961%29.md) | Scambio di note del 24 agosto/28 settembre 1961 tra la Svizzera e il Principato di Monaco concernente il  regolamento delle questioni relative alla notificazione degli atti giudiziali ed extragiudiziali in materia civile e commerciale |  | 1961-09-28 | 1961-09-28 ([RU 1993 3108](https://fedlex.data.admin.ch/eli/oc/1993/3108_3108_3108)) |
 | [0.274.186.231](0.274.186.231%20Scambio%20di%20lettere%20con%20il%20Pakistan%20concernente%20l%27assistenza%20giudiziaria%20in%20materia%20civile%20%281960%29.md) | Scambio di lettere del 12 maggio/7 luglio 1960 tra la Svizzera e il Pakistan concernente l'assistenza giudiziaria in materia civile |  | 1959-09-01 | 1959-09-01 ([RU 1982 1548](https://fedlex.data.admin.ch/eli/oc/1982/1548_1548_1548)) |
 | [0.274.186.491](0.274.186.491%20Scambio%20di%20note%20con%20la%20Polonia%20su%20l%27applicazione%20della%20convenzione%20dell%27Aja%20relativa%20alla%E2%80%A6%20%281928%29.md) | Scambio di note del 15 marzo/18 agosto 1928 fra la Svizzera e la Polonia su l'applicazione della convenzione dell'Aja relativa alla procedura civile |  | 1928-08-18 | 1928-08-18 ([RU 44 764](https://fedlex.data.admin.ch/eli/oc/44/726_780_764)) |
+| [0.274.187.321](0.274.187.321%20Scambio%20di%20note-30%20gennaio%201964%20con%20il%20Tanganica%20concernente%20il%20mantenimento%20in%20vigore%2C%20nei%20loro%E2%80%A6%20%281964%29.md) | Scambio di note del 2 dicembre 1963/30 gennaio 1964 tra la Svizzera e il Tanganica concernente il mantenimento in vigore, nei loro rapporti, della convenzione del 3 dicembre 1937 tra la Svizzera e la Gran Bretagna in materia di procedura civile |  | 1964-01-30 | 1964-01-30 ([RU 1964 275](https://fedlex.data.admin.ch/eli/oc/1964/283_276_275)) |
 | [0.274.187.631](0.274.187.631%20Convenzione%20che%20regola%20i%20rapporti%20giudiziari%20in%20materia%20civile%20e%20commerciale%20con%20la%20Turchia%20%281933%29.md) | Convenzione del 1° giugno 1933 che regola i rapporti giudiziari in materia civile e commerciale tra la Svizzera e la Turchia |  | 1935-06-08 | 1935-06-08 ([RU 51 470](https://fedlex.data.admin.ch/eli/oc/51/305_315_470)) |
 | [0.274.187.721](0.274.187.721%20Dichiarazione%20con%20l%27Estonia%20concernente%20l%27applicazione%20reciproca%20della%20convenzione%20dell%27Aja%E2%80%A6%20%281926%29.md) | Dichiarazione del 29 ottobre 1926 fra la Svizzera e l'Estonia concernente l'applicazione reciproca della convenzione dell'Aja relativa alla procedura civile |  | 1927-05-24 | 1927-05-24 ([RU 43 114](https://fedlex.data.admin.ch/eli/oc/43/110_118_114)) |
