@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
+| [11](11%20Norme%20fondamentali%20dello%20Stato/) | Norme fondamentali dello Stato | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="11%20Norme%20fondamentali%20dello%20Stato/110.200%20Legge%20sulla%20suddivisione%20del%20Cantone%20dei%20Grigioni%20in%20regioni.md">110.200</a> Legge sulla suddivisione del Cantone dei Grigioni in regioni</details> |
 | [13](13%20Cittadinanza%2C%20domicilio/) | Cittadinanza, domicilio | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="13%20Cittadinanza%2C%20domicilio/130.200%20Legge%20sul%20domicilio%20degli%20Svizzeri.md">130.200</a> Legge sul domicilio degli Svizzeri</details> |
 | [15](15%20Diritti%20politici/) | Diritti politici | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="15%20Diritti%20politici/150.300%20Ordinanza%20sull%27elezione%20dei%20consiglieri%20nazionali.md">150.300</a> Ordinanza sull&#x27;elezione dei consiglieri nazionali</details> |
 | [17](17%20Organizzazione%20del%20Cantone/) | Organizzazione del Cantone | <details><summary>14 atti, mostra il contenuto</summary>📂 <a href="17%20Organizzazione%20del%20Cantone/170%20Autorit%C3%A0%20politiche%20e%20collaboratori/">170</a> Autorità politiche e collaboratori (10)<br>📂 <a href="17%20Organizzazione%20del%20Cantone/173%20Autorit%C3%A0%20giudiziare/">173</a> Autorità giudiziare (3)<br>📂 <a href="17%20Organizzazione%20del%20Cantone/175%20Regioni%20e%20comuni/">175</a> Regioni e comuni (1)</details> |
