@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -28,4 +28,5 @@
 | [0.741.619.372](0.741.619.372%20Accordo%20con%20il%20Regno%20di%20Grecia%20concernente%20i%20trasporti%20internazionali%20su%20strada%20%281970%29.md) | Accordo dell'8 agosto 1970 tra la Confederazione Svizzera e il Regno di Grecia concernente i trasporti internazionali su strada |  | 1971-09-06 | 1971-09-06 ([RU 1971 1628](https://fedlex.data.admin.ch/eli/oc/1971/1628_1628_1628)) |
 | [0.741.619.518](0.741.619.518%20Accordo%20tra%20il%20Dipartimento%20federale%20svizzero%20dei%20trasporti%2C%20delle%20comunicazioni%E2%80%A6%20%28con%20processo%20verbale%29.md) | Accordo del 17 maggio 1972 tra il Dipartimento federale svizzero dei trasporti, delle comunicazioni e delle energie e il Ministero dei trasporti e dell'energia del Granducato di Lussemburgo sui trasporti professionali di persone su strada (con processo verbale) |  | 1972-06-01 | 1972-06-01 ([RU 1972 2199](https://fedlex.data.admin.ch/eli/oc/1972/2369_2424_2199)) |
 | [0.741.619.636](0.741.619.636%20Accordo%20con%20il%20Governo%20dei%20Paesi%20Bassi%20concernente%20il%20trasporto%20professionale%20di%20persone%20con%E2%80%A6%20%281952%29.md) | Accordo del 20 maggio 1952 tra il Consiglio federale svizzero e il Governo dei Paesi Bassi concernente il trasporto professionale di persone con autoveicoli nel traffico internazionale |  | 1952-06-15 | 1952-06-15 ([RU 1952 607](https://fedlex.data.admin.ch/eli/oc/1952/583_603_607)) |
+| [0.741.619.663](0.741.619.663%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Socialista%20di%20Romania%20concernente%20i%20trasporti%E2%80%A6%20%281977%29.md) | Accordo del 2 settembre 1977 tra il Consiglio federale svizzero e il Governo della Repubblica Socialista di Romania concernente i trasporti internazionali su strada |  | 1978-03-30 | 1978-03-30 ([RU 1978 343](https://fedlex.data.admin.ch/eli/oc/1978/343_343_343)) |
 | [0.741.619.714](0.741.619.714%20Accordo%20con%20il%20Governo%20del%20Regno%20di%20Svezia%20concernente%20i%20trasporti%20internazionali%20su%20strada%20%281973%29.md) | Accordo del 12 dicembre 1973 tra il Consiglio federale svizzero e il Governo del Regno di Svezia concernente i trasporti internazionali su strada |  | 1974-04-22 | 1974-04-22 ([RU 1974 1014](https://fedlex.data.admin.ch/eli/oc/1974/1014_1014_1014)) |
