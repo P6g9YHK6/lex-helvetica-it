@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -12,3 +12,4 @@
 | [0.423.12](0.423.12%20Accordo%20d%27esecuzione%20concernente%20un%20programma%20di%20ricerca%20e%20sviluppo%20in%20comune%20d%27una%20fonte%E2%80%A6%20%28con%20All.%29.md) | Accordo d'esecuzione del 20 maggio 1976 concernente un programma di ricerca e sviluppo in comune d'una fonte intensa di neutroni (con All.) |  | 1980-02-22 | 1980-02-22 ([RU 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
 | [0.423.31](0.423.31%20Accordo%20d%27esecuzione%20concernente%20un%20programma%20di%20sviluppo%20e%20messa%20a%20punto%20di%20sistemi%20solari%E2%80%A6%20%28con%20All.%29.md) | Accordo d'esecuzione del 20 dicembre 1976 concernente un programma di sviluppo e messa a punto di sistemi solari di riscaldamento e climatizzazione (con All.) |  | 1980-02-22 | 1980-02-22 ([RU 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
 | [0.423.32](0.423.32%20Accordo%20d%27esecuzione%20concernente%20l%27impostazione%20di%20un%20progetto%20di%20piccole%20centrali%E2%80%A6%20%28con%20All.%29.md) | Accordo d'esecuzione del 6 ottobre 1977 concernente l'impostazione di un progetto di piccole centrali eliotermiche (con All.) |  | 1980-02-22 | 1980-02-22 ([RU 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
+| [0.423.51](0.423.51%20Accordo%20d%27esecuzione%20concernente%20un%20programma%20di%20ricerca%20e%20sviluppo%20di%20sistemi%20artificiali%E2%80%A6%20%28con%20All.%29.md) | Accordo d'esecuzione del 6 ottobre 1977 concernente un programma di ricerca e sviluppo di sistemi artificiali di sfruttamento dell'energia geotermica (con All.) |  | 1980-02-22 | 1980-02-22 ([RU 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
