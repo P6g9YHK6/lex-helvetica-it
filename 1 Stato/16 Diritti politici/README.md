@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -11,5 +11,6 @@
 | [161.1](161.1%20Legge%20federale%20sui%20diritti%20politici%20%28LDP%29.md) | Legge federale del 17 dicembre 1976 sui diritti politici (LDP) | LDP | 1978-07-01 | 2003-01-01 ([RU 2002 3193](https://fedlex.data.admin.ch/eli/oc/2002/478)) |
 | [161.11](161.11%20Ordinanza%20sui%20diritti%20politici%20%28ODP%29.md) | Ordinanza del 24 maggio 1978 sui diritti politici (ODP) | ODP | 1978-07-01 | 2002-08-01 ([RU 2002 1755](https://fedlex.data.admin.ch/eli/oc/2002/262)) |
 | [161.12](161.12%20Ordinanza%20sulla%20ripartizione%20dei%20seggi%20per%20il%20rinnovo%20del%20Consiglio%20nazionale%20%282002%29.md) | Ordinanza del 3 luglio 2002 sulla ripartizione dei seggi per il rinnovo del Consiglio nazionale |  | 2003-01-01 | 2003-01-01 ([RU 2002 2465](https://fedlex.data.admin.ch/eli/oc/2002/324)) |
+| [161.15](161.15%20Ordinanza%20dell%27Assemblea%20federale%20sul%20registro%20dei%20partiti.md) | Ordinanza dell'Assemblea federale del 13 dicembre 2002 sul registro dei partiti |  | 2003-01-01 | 2003-01-01 ([RU 2002 4143](https://fedlex.data.admin.ch/eli/oc/2002/665)) |
 | [161.5](161.5%20Legge%20federale%20sui%20diritti%20politici%20degli%20Svizzeri%20all%27estero.md) | Legge federale del 19 dicembre 1975 sui diritti politici degli Svizzeri all'estero |  | 1977-01-01 | 2003-01-01 ([RU 2002 3193](https://fedlex.data.admin.ch/eli/oc/2002/478)) |
 | [161.51](161.51%20Ordinanza%20sui%20diritti%20politici%20degli%20Svizzeri%20all%27estero.md) | Ordinanza del 16 ottobre 1991 sui diritti politici degli Svizzeri all'estero |  | 1992-07-01 | 2002-08-01 ([RU 2002 1758](https://fedlex.data.admin.ch/eli/oc/2002/263)) |
