@@ -1,0 +1,11 @@
+# 📂 RS 0.192.03: Consiglio d'Europa
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [0.192.030.12](0.192.030.12%20Risoluzione%20statutaria%20%2851%29%2030%20del%20Comitato%20dei%20Ministri%20del%20Consiglio%20d%27Europa%20%281951%29.md) | Risoluzione statutaria (51) 30 del Comitato dei Ministri del Consiglio d'Europa del 3 maggio 1951 |  | 1951-05-03 | 1951-05-03 ([RU 1995 5251](https://fedlex.data.admin.ch/eli/oc/1995/5251_5251_5251)) |
