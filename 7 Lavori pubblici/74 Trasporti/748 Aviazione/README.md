@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -15,5 +15,6 @@
 | [748.132.1](748.132.1%20Ordinanza%20concernente%20il%20servizio%20della%20sicurezza%20aerea%20%28OSA%29.md) | Ordinanza del 18 dicembre 1995 concernente il servizio della sicurezza aerea (OSA) | OSA | 1996-01-01 | 1999-06-01 ([RU 1999 1722](https://fedlex.data.admin.ch/eli/oc/1999/270)) |
 | [748.132.13](748.132.13%20Ordinanza%20concernente%20il%20servizio%20civile%20della%20meteorologia%20aeronautica.md) | Ordinanza del 26 maggio 1999 concernente il servizio civile della meteorologia aeronautica |  | 1999-06-01 | 1999-06-01 ([RU 1999 1814](https://fedlex.data.admin.ch/eli/oc/1999/293)) |
 | [748.134.4](748.134.4%20Accordo-14%20gennaio%201998%20tra%20la%20Confederazione%20Svizzera%2C%20rappresentata%E2%80%A6%20%28Accordo%20di%20cooperazione%29.md) | Accordo del 25 novembre 1997/14 gennaio 1998 tra la Confederazione Svizzera, rappresentata dal Consiglio federale, e i Cantoni Basilea Città e Basilea Campagna, rappresentati dal rispettivo Consiglio di Stato, riguardo alla cooperazione in materia di salvaguardia degli interessi svizzeri nell'aeroporto binazionale di Basilea-Mulhouse (Accordo di cooperazione) |  | 1998-01-14 | 1998-01-14 ([RU 1998 2302](https://fedlex.data.admin.ch/eli/oc/1998/2302_2302_2302)) |
+| [748.215.3](748.215.3%20Ordinanza%20de%20DATEC%20sulle%20emissioni%20di%20aeromobili%20%28OEA%29%20%281996%29.md) | Ordinanza de DATEC del 10 gennaio 1996 sulle emissioni di aeromobili (OEA) | OEA | 1996-02-01 | 2000-07-01 ([RU 2000 1659](https://fedlex.data.admin.ch/eli/oc/2000/252)) |
 | [748.222.1](748.222.1%20Ordinanza%20del%20DATEC%20concernente%20le%20licenze%20del%20personale%20aeronavigante%20che%20non%20sono%20disciplinate%E2%80%A6%20%281975%29.md) | Ordinanza del DATEC del 25 marzo 1975 concernente le licenze del personale aeronavigante che non sono disciplinate o armonizzate a livello europeo |  | 1975-05-01 | 2000-05-01 ([RU 2000 1435](https://fedlex.data.admin.ch/eli/oc/2000/225)) |
 | [748.222.2](748.222.2%20Ordinanza%20del%20DATEC%20concernente%20le%20licenze%20JAR-FCL%20per%20piloti%20d%27aeroplano%20e%20d%27elicottero%20%28OJAR-FCL%29.md) | Ordinanza del DATEC del 14 aprile 1999 concernente le licenze JAR-FCL per piloti d'aeroplano e d'elicottero (OJAR-FCL) | OJAR-FCL | 1999-05-01 | 2000-01-01 ([RU 2000 23](https://fedlex.data.admin.ch/eli/oc/2000/8)) |
