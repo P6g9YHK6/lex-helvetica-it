@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 76](https://img.shields.io/badge/Atti-76-A3261F)
+![Atti: 77](https://img.shields.io/badge/Atti-77-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.741.10](0.741.10%20Convenzione%20sulla%20circolazione%20stradale%20%28con%20All.%29.md) | Convenzione dell'8 novembre 1968 sulla circolazione stradale (con  All.) |  | 1992-12-11 | 2004-06-21 ([RU 2004 4111](https://fedlex.data.admin.ch/eli/oc/2004/602)) |
 | [0.741.11](0.741.11%20Convenzione%20internazionale%20per%20la%20circolazione%20degli%20autoveicoli%20%28con%20All.%29.md) | Convenzione internazionale del 24 aprile 1926 per la circolazione degli autoveicoli (con All.) |  | 1931-10-21 | 1931-10-21 ([RU 46 752](https://fedlex.data.admin.ch/eli/oc/46/720_741_752)) |
+| [0.741.20](0.741.20%20Convenzione%20sulla%20segnaletica%20stradale%20%28con%20All.%29.md) | Convenzione dell'8 novembre 1968 sulla segnaletica stradale (con  All.) |  | 1992-12-11 | 2004-06-21 ([RU 2004 4113](https://fedlex.data.admin.ch/eli/oc/2004/603)) |
 | [0.741.201](0.741.201%20Accordo%20europeo%20completante%20la%20Convenzione%20sulla%20segnaletica%20stradale%20aperta%20alla%20firma%E2%80%A6%20%28con%20All.%29.md) | Accordo europeo del 1<sup>o</sup> maggio 1971 completante la Convenzione sulla segnaletica stradale aperta alla firma a Vienna l'8 novembre 1968 (con All.) |  | 1992-12-11 | 2004-06-15 ([RU 2004 3989](https://fedlex.data.admin.ch/eli/oc/2004/575)) |
 | [0.741.201.2](0.741.201.2%20Protocollo%20sulla%20segnaletica%20sul%20piano%20stradale%20aggiuntivo%20all%27Accordo%20europeo%20completante%E2%80%A6%20%28con%20All.%29.md) | Protocollo del 1<sup>o</sup> marzo 1973 sulla segnaletica sul piano stradale aggiuntivo all'Accordo europeo completante la Convenzione sulla segnaletica stradale aperta alla firma a Vienna l'8 novembre 1968 (con All.) |  | 1992-12-11 | 2004-06-15 ([RU 2004 3991](https://fedlex.data.admin.ch/eli/oc/2004/576)) |
 | [0.741.21](0.741.21%20Convenzione%20su%20l%27unificazione%20della%20segnalazione%20stradale%20%28con%20All.%29.md) | Convenzione del 30 marzo 1931 su l'unificazione della segnalazione stradale (con All.) |  | 1935-04-19 | 1935-04-19 ([RU 50 1535](https://fedlex.data.admin.ch/eli/oc/50/1098_1130_1535)) |
