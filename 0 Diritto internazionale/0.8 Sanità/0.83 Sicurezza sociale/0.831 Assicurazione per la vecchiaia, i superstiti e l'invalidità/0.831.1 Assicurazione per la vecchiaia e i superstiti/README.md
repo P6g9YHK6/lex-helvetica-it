@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [0.831.109.136.11](0.831.109.136.11%20Convenzione%20completiva%20sulle%20assicurazioni%20sociali%20con%20la%20Repubblica%20federale%20di%20Germania%20%281962%29.md) | Convenzione completiva del 24 dicembre 1962 sulle assicurazioni sociali tra la Confederazione Svizzera e la Repubblica federale di Germania |  | 1963-11-17 | 1963-11-17 ([RU 1963 975](https://fedlex.data.admin.ch/eli/oc/1963/947_939_975)) |
 | [0.831.109.332.1](0.831.109.332.1%20Convenzione%20con%20la%20Spagna%20sulla%20sicurezza%20sociale%20%28con%20Protocollo%20finale%20e%20Scambio%20di%20lettere%29%20%281959%29.md) | Convenzione del 21 settembre 1959 tra la Confederazione Svizzera e la Spagna sulla sicurezza sociale (con Protocollo finale e Scambio di lettere) |  | 1960-07-01 | 1970-09-01 ([RU 1960 817](https://fedlex.data.admin.ch/eli/oc/1960/793_833_817)) |
 | [0.831.109.349.1](0.831.109.349.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20francese%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 3 luglio 1975 tra la Confederazione Svizzera e la Repubblica francese (con Protocollo finale) |  | 1976-11-01 | 1976-11-01 ([RU 1976 2060](https://fedlex.data.admin.ch/eli/oc/1976/2060_2060_2060)) |
+| [0.831.109.349.10](0.831.109.349.10%20Protocollo%20speciale%20concernente%20le%20prestazioni%20non%20contributive%20delle%20assicurazioni%E2%80%A6%20%281975%29.md) | Protocollo speciale del 3 luglio 1975 concernente le prestazioni non contributive delle assicurazioni per l'invalidità, la vecchiaia e i superstiti |  | 1976-11-01 | 1976-11-01 ([RU 1976 2060](https://fedlex.data.admin.ch/eli/oc/1976/2060_2060_2060)) |
 | [0.831.109.367.1](0.831.109.367.1%20Convenzione%20sulla%20sicurezza%20sociale%20con%20il%20Regno%20Unito%20di%20Gran%20Bretagna%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Convenzione sulla sicurezza sociale del 21 febbraio 1968 fra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e d'Irlanda del Nord (con Protocollo finale) |  | 1969-04-01 | 1969-04-01 ([RU 1969 259](https://fedlex.data.admin.ch/eli/oc/1969/252_259_259)) |
 | [0.831.109.372.1](0.831.109.372.1%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Regno%20di%20Grecia%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 1<sup>o</sup> giugno 1973 tra la Confederazione Svizzera ed il Regno di Grecia (con Protocollo finale) |  | 1974-12-01 | 1974-12-01 ([RU 1974 1681](https://fedlex.data.admin.ch/eli/oc/1974/1680_1681_1681)) |
 | [0.831.109.372.11](0.831.109.372.11%20Accordo%20amministrativo%20sull%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%E2%80%A6%20%28con%20appendici%29.md) | Accordo amministrativo del 24 ottobre 1980 sull'applicazione della Convenzione di sicurezza sociale conclusa tra la Svizzera e la Grecia il 1<sup>o</sup> giugno 1973 (con appendici) |  | 1974-12-01 | 1974-12-01 ([RU 1981 184](https://fedlex.data.admin.ch/eli/oc/1981/184_184_184)) |
