@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
+![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
 
 ## Atti
 
@@ -34,4 +34,5 @@
 | [0.672.964.95](0.672.964.95%20Scambio%20di%20note%20con%20la%20Polonia%20concernente%20l%27imposizione%20delle%20imprese%20di%20navigazione%20marittima%E2%80%A6%20%281961%29.md) | Scambio di note del 13 giugno 1961 tra la Svizzera e la Polonia concernente l'imposizione delle imprese di navigazione marittima o aerea |  | 1961-06-13 | 1961-06-13 ([RU 1961 586](https://fedlex.data.admin.ch/eli/oc/1961/564_570_586)) |
 | [0.672.965.41](0.672.965.41%20Convenzione%20con%20il%20Portogallo%20intesa%20ad%20evitare%20la%20doppia%20imposizione%20nel%20campo%E2%80%A6%20%28con%20Protocollo%20add.%29.md) | Convenzione del 26 settembre 1974 tra la Confederazione Svizzera e il Portogallo intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito e sulla sostanza (con Protocollo add.) |  | 1975-12-17 | 1975-12-17 ([RU 1975 2457](https://fedlex.data.admin.ch/eli/oc/1975/2457_2457_2457)) |
 | [0.672.971.21](0.672.971.21%20Convenzione%20con%20la%20Repubblica%20democratica%20socialista%20dello%20Sri%20Lanka%20per%20evitare%E2%80%A6%20%28con%20Protocollo%29.md) | Convenzione dell'11 gennaio 1981 tra la Confederazione Svizzera e la Repubblica democratica socialista dello Sri Lanka per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (con Protocollo) |  | 1984-09-14 | 1984-09-14 ([RU 1984 1066](https://fedlex.data.admin.ch/eli/oc/1984/1066_1066_1066)) |
+| [0.672.971.42](0.672.971.42%20Convenzione%20con%20il%20Regno%20di%20Svezia%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%20d%27imposte%20sulle%E2%80%A6%20%281979%29.md) | Convenzione del 7 febbraio 1979 tra la Confederazione Svizzera e il Regno di Svezia per evitare le doppie imposizioni in materia d'imposte sulle successioni |  | 1985-11-11 | 1985-11-11 ([RU 1985 1786](https://fedlex.data.admin.ch/eli/oc/1985/1786_1786_1786)) |
 | [0.672.975.41](0.672.975.41%20Convenzione%20con%20Trinidad%20e%20Tobago%20intesa%20a%20evitare%20la%20doppia%20imposizione%20nel%20campo%20delle%20imposte%E2%80%A6%20%281973%29.md) | Convenzione del 1<sup>o</sup> febbraio 1973 tra la Svizzera e Trinidad e Tobago intesa a evitare la doppia imposizione nel campo delle imposte sul reddito |  | 1974-03-20 | 1974-03-20 ([RU 1974 922](https://fedlex.data.admin.ch/eli/oc/1974/921_922_922)) |
