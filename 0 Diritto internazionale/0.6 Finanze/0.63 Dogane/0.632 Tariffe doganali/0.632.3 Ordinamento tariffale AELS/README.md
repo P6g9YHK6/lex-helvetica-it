@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.632.31](0.632.31%20Convenzione%20istitutiva%20dell%27Associazione%20europea%20di%20libero%20scambio%20%28AELS%29%20e%20e%20Dichiarazioni%29%20%281960%29.md) | Convenzione del 4 gennaio 1960 istitutiva dell'Associazione europea di libero scambio (AELS) (con allegati, Alto finale e Dichiarazioni) |  | 1960-05-03 | 1997-01-01 ([RU 2000 994](https://fedlex.data.admin.ch/eli/oc/2000/152)) |
 | [0.632.314.451](0.632.314.451%20Adesione%20dell%27Islanda%20alla%20Convenzione%20istitutiva%20dell%27Associazione%20europea%20di%20libero%20scambio%20%281969%29.md) | Adesione dell'Islanda del 4 dicembre 1969 alla Convenzione istitutiva dell'Associazione europea di libero scambio |  | 1970-03-01 | 1970-03-01 ([RU 1970 251](https://fedlex.data.admin.ch/eli/oc/1970/243_247_251)) |
 | [0.632.314.452](0.632.314.452%20Accordo%20con%20l%27Islanda%20sullo%20scambio%20di%20prodotti%20agricoli%2C%20pesci%20e%20altri%20prodotti%20del%20mare%20%281981%29.md) | Accordo del 26 novembre 1981 tra la Svizzera e l'Islanda sullo scambio di prodotti agricoli, pesci e altri prodotti del mare |  | 1982-07-21 | 1982-07-21 ([RU 1982 1490](https://fedlex.data.admin.ch/eli/oc/1982/1490_1490_1490)) |
 | [0.632.314.491.1](0.632.314.491.1%20Accordo%20in%20forma%20di%20scambio%20di%20lettere%20con%20Israele%20relativo%20al%20commercio%20di%20prodotti%E2%80%A6%20%28con%20all.%29%20%281992%29.md) | Accordo in forma di scambio di lettere del 17 settembre 1992 tra la Confederazione Svizzera e Israele relativo al commercio di prodotti agricoli (con all.) |  | 1993-07-01 | 1993-07-01 ([RU 1993 2476](https://fedlex.data.admin.ch/eli/oc/1993/2476_2476_2476)) |
