@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [0.946.281](0.946.281%20Accordo%20internazionale%20relativo%20all%27esportazione%20delle%20pelli%20%28con%20Protocollo%20verb.%29.md) | Accordo internazionale dell'11 luglio 1928 relativo all'esportazione delle pelli (con Protocollo verb.) |  | 1929-10-01 | 1929-10-01 ([RU 45 431](https://fedlex.data.admin.ch/eli/oc/45/445_470_431)) |
 | [0.946.282](0.946.282%20Accordo%20internazionale%20relativo%20all%27esportazione%20delle%20ossa%20%28con%20Proc.%20verb.%29.md) | Accordo internazionale dell'11 luglio 1928 relativo all'esportazione delle ossa (con Proc. verb.) |  | 1929-10-01 | 1929-10-01 ([RU 45 438](https://fedlex.data.admin.ch/eli/oc/45/452_477_438)) |
 | [0.946.291.721](0.946.291.721%20Trattato%20di%20commercio%20con%20l%27Unione%20economica%20belgo-lussemburghese%20%28con%20Proc.%20verb.%20di%20firma%29.md) | Trattato di commercio del 26 agosto 1929 tra la Svizzera e l'Unione economica belgo-lussemburghese (con Proc. verb. di firma) |  | 1930-07-15 | 1930-07-15 ([RU 46 334](https://fedlex.data.admin.ch/eli/oc/46/324_328_334)) |
+| [0.946.291.981](0.946.291.981%20Accordo%20commerciale%20provvisorio%20con%20il%20Brasile%20%281936%29.md) | Accordo commerciale provvisorio del 24 luglio 1936 tra la Svizzera e il Brasile |  | 1936-08-01 | 1936-08-01 ([RU 52 683](https://fedlex.data.admin.ch/eli/oc/52/647_671_683)) |
 | [0.946.292.451](0.946.292.451%20Trattato%20di%20commercio%20con%20il%20Chile%20%281897%29.md) | Trattato di commercio del 31 ottobre 1897 tra la Svizzera e il Chile |  | 1899-01-31 | 1899-01-31 ([RU 17 55](https://fedlex.data.admin.ch/eli/oc/17/70_51_55)) |
 | [0.946.293.211](0.946.293.211%20Accordo%20commerciale%20provvisorio%20con%20l%27Egitto%20%281930%29.md) | Accordo commerciale provvisorio del 19 aprile 1930 tra la Svizzera e l'Egitto |  | 1930-04-19 | 1930-04-19 ([RU 46 327](https://fedlex.data.admin.ch/eli/oc/46/317_321_327)) |
 | [0.946.294.361](0.946.294.361%20Accordo%20provvisorio%20con%20la%20Persia%20concernente%20il%20domicilio%20e%20il%20commercio%20%281928%29.md) | Accordo provvisorio del 28 agosto 1928 tra la Svizzera e la Persia concernente il domicilio e il commercio |  | 1928-08-28 | 1928-08-28 ([RU 44 743](https://fedlex.data.admin.ch/eli/oc/44/704_755_743)) |
