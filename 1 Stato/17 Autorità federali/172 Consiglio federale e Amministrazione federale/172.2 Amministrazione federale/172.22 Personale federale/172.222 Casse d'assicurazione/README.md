@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [172.222.1](172.222.1%20Ordinanza%20concernente%20la%20Cassa%20pensioni%20della%20Confederazione%20%28Statuti%20della%20CPC%29.md) | Ordinanza del 24 agosto 1994 concernente la Cassa pensioni della Confederazione (Statuti della CPC) |  | 1995-01-01 | 1999-07-01 ([RU 1999 2450](https://fedlex.data.admin.ch/eli/oc/1999/375)) |
+| [172.222.11](172.222.11%20Ordinanza%20concernente%20l%27applicazione%20degli%20Statuti%20della%20Cassa%20pensioni%E2%80%A6%20%28Ordinanza%20CPC%29.md) | Ordinanza del 21 dicembre 1994 concernente l'applicazione degli Statuti della Cassa pensioni della Confederazione (Ordinanza CPC) |  | 1995-01-01 | 2000-06-01 ([RU 2000 1421](https://fedlex.data.admin.ch/eli/oc/2000/221)) |
