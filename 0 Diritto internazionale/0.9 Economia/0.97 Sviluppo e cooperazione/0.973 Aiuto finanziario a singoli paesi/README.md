@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
+![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
 
 ## Atti
 
@@ -32,6 +32,7 @@
 | [0.973.264.51](0.973.264.51%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20delle%E2%80%A6%20%281978%29.md) | Accordo dell'11 agosto 1978 tra il Governo della Confederazione Svizzera e il Governo della Repubblica delle Filippine concernente l'apertura di crediti di trasferimento (con Protocollo d'applicazione e Scambio di lettere) |  | 1978-08-11 | 1978-12-01 ([RU 1979 161](https://fedlex.data.admin.ch/eli/oc/1979/161_160_161)) |
 | [0.973.264.91](0.973.264.91%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20popolare%E2%80%A6%20%281981%29.md) | Accordo del 24 luglio 1981 tra il Governo della Confederazione Svizzera e il Governo della Repubblica popolare di Polonia concernente il debito esterno polacco |  | 1981-08-18 | 1981-08-18 ([RU 1981 1595](https://fedlex.data.admin.ch/eli/oc/1981/1595_1595_1595)) |
 | [0.973.269.81](0.973.269.81%20Accordo%20di%20consolidamento%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%281980%29.md) | Accordo di consolidamento del 1<sup>o</sup> aprile 1980 tra il Governo della Confederazione Svizzera e il Governo della Repubblica del Sudan |  | 1980-06-28 | 1980-06-28 ([RU 1980 1025](https://fedlex.data.admin.ch/eli/oc/1980/1025_1025_1025)) |
+| [0.973.269.82](0.973.269.82%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20democratica%E2%80%A6%20%281982%29.md) | Accordo del 19 ottobre 1982 tra il Governo della Confederazione Svizzera e il Governo della Repubblica democratica del Sudan concernente la nuova rateazione dei debiti sudanesi |  | 1982-10-19 | 1982-10-19 ([RU 1982 2094](https://fedlex.data.admin.ch/eli/oc/1982/2094_2094_2094)) |
 | [0.973.274.91](0.973.274.91%20Accordo%20di%20consolidamento%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%281979%29.md) | Accordo di consolidamento del 27 settembre 1979 tra il Governo della Confederazione Svizzera e il Governo della Repubblica togolese |  | 1979-11-01 | 1979-11-01 ([RU 1979 2140](https://fedlex.data.admin.ch/eli/oc/1979/2136_2140_2140)) |
 | [0.973.276.321](0.973.276.321%20Accordo%20con%20la%20Repubblica%20Turca%20per%20lo%20stanziamento%20di%20un%20credito%20di%207%20milioni%20di%20franchi%E2%80%A6%20%281965%29.md) | Accordo del 5 febbraio 1965 tra la Confederazione Svizzera e la Repubblica Turca per lo stanziamento di un credito di 7 milioni di franchi svizzeri alla Turchia |  | 1965-02-26 | 1965-02-26 ([RU 1965 211](https://fedlex.data.admin.ch/eli/oc/1965/211_211_211)) |
 | [0.973.276.321.1](0.973.276.321.1%20Protocollo%20concernente%20l%27applicazione%20dell%27accordo%20con%20la%20Repubblica%20turca%E2%80%A6%20%28con%20all.%29.md) | Protocollo del 5 febbraio 1965 concernente l'applicazione dell'accordo tra la Confederazione Svizzera e la Repubblica turca per lo stanziamento di un credito di 7 milioni di franchi svizzeri alla Turchia (con all.) |  | 1965-02-26 | 1965-02-26 ([RU 1965 214](https://fedlex.data.admin.ch/eli/oc/1965/214_214_214)) |
