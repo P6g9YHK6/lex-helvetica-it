@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 123](https://img.shields.io/badge/Atti-123-A3261F)
+![Atti: 124](https://img.shields.io/badge/Atti-124-A3261F)
 
 ## Settori
 
@@ -96,6 +96,7 @@
 | [0.142.114.891](0.142.114.891%20Scambio%20di%20note%20concernente%20il%20riconoscimento%20del%20Libano%20%281945%29.md) | Scambio di note del 3 dicembre 1945 concernente il riconoscimento del Libano |  | 1945-12-03 | 1945-12-03 ([RU 62 602](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
 | [0.142.114.941](0.142.114.941%20Trattato%20di%20amicizia%20e%20di%20commercio%20con%20la%20Repubblica%20di%20Liberia%20%281963%29.md) | Trattato di amicizia e di commercio del 23 luglio 1963 tra la Confederazione Svizzera e la Repubblica di Liberia |  | 1964-09-22 | 1964-09-22 ([RU 1965 383](https://fedlex.data.admin.ch/eli/oc/1965/381_389_383)) |
 | [0.142.115.141](0.142.115.141%20Trattato%20di%20domicilio%20con%20il%20Principato%20di%20Liechtenstein%20%281874%29.md) | Trattato di domicilio del 6 luglio 1874 tra la Svizzera e il Principato di Liechtenstein |  | 1875-01-29 | 1875-01-29 ([RU 1 453](https://fedlex.data.admin.ch/eli/oc/1/452_414_453)) |
+| [0.142.115.142](0.142.115.142%20Accordo%20con%20il%20Principato%20del%20Liechtenstein%20sullo%20stato%20giuridico%20dei%20cittadini%20di%20ciascuno%E2%80%A6%20%281963%29.md) | Accordo del 6 novembre 1963 tra la Svizzera e il Principato del Liechtenstein sullo stato giuridico dei cittadini di ciascuno di essi nell'altro Stato per quanto concerne la polizia degli stranieri (con allegati) |  | 1963-11-06 | 2001-04-24 ([RU 2003 900](https://fedlex.data.admin.ch/eli/oc/2003/162)) |
 | [0.142.115.142.2](0.142.115.142.2%20Scambio%20di%20note%20con%20il%20Principato%20del%20Liechtenstein%20relativo%20alla%20parit%C3%A0%20di%20trattamento%20nei%E2%80%A6%20%282000%29.md) | Scambio di note del 1°/8 febbraio 2000 tra la Confederazione Svizzera e il Principato del Liechtenstein relativo alla parità di trattamento nei settori dell'accesso alla professione di fiduciario e della promozione della costruzione di abitazioni |  | 2001-04-24 | 2001-04-24 ([RU 2003 899](https://fedlex.data.admin.ch/eli/oc/2003/161)) |
 | [0.142.115.161](0.142.115.161%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Lituania%20concernente%20la%20soppressione%20reciproca%E2%80%A6%20%281997%29.md) | Accordo del 12 dicembre 1997 tra il Consiglio federale svizzero e il Governo della Repubblica di Lituania concernente la soppressione reciproca dell'obbligo del visto |  | 1998-01-11 | 1998-01-11 ([RU 2000 2581](https://fedlex.data.admin.ch/eli/oc/2000/408)) |
 | [0.142.115.162](0.142.115.162%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Lituania%20sulla%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%281995%29.md) | Accordo del 4 ottobre 1995 tra il Consiglio federale svizzero e il Governo della Repubblica di Lituania sulla soppressione reciproca dell'obbligo del visto per titolari di un passaporto diplomatico, di servizio o speciale |  | 1995-11-03 | 1995-11-03 ([RU 1997 154](https://fedlex.data.admin.ch/eli/oc/1997/154_154_154)) |
