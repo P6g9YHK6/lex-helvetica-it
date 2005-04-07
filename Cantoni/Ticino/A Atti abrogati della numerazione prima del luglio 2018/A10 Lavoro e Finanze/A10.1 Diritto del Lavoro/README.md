@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [10.1.2.1](10.1.2.1%20Decreto%20di%20applicazione%20della%20Legge%20federale%20sul%20conferimento%20del%20carattere%20obbligatorio%20generale%20al%E2%80%A6.md) | Decreto di applicazione della Legge federale sul conferimento del carattere obbligatorio generale al contratto collettivo di lavoro |  | 1999-12-14 | 1999-12-14 |
 | [10.1.3.1](10.1.3.1%20Testo%20unico%20dei%20decreti%20legislativi%2012%20settembre%201919-12%20gennaio%201921%20istituenti%20l%E2%80%99ufficio%20cantonale%E2%80%A6.md) | Testo unico dei decreti legislativi 12 settembre 1919-12 gennaio 1921 istituenti l’ufficio cantonale di conciliazione |  | 1966-04-19 | 1966-04-19 |
 | [10.1.3.1.1](10.1.3.1.1%20Legge%20sul%20rilancio%20dell%E2%80%99occupazione%20e%20sul%20sostegno%20ai%20disoccupati%20%28L-rilocc%29.md) | Legge sul rilancio dell’occupazione e sul sostegno ai disoccupati | L-rilocc | 2003-02-01 | 2003-02-01 |
+| [10.1.4.1.3](10.1.4.1.3%20Decreto%20esecutivo%20concernente%20i%20settori%20d%E2%80%99attivit%C3%A0%20economica%20per%20i%20quali%20%C3%A8%20possibile%20l%E2%80%99erogazione%E2%80%A6.md) | Decreto esecutivo concernente i settori d’attività economica per i quali è possibile l’erogazione dell’incentivo all’assunzione quale misura di rilancio dell’occupazione |  | 2005-04-08 | 2005-04-08 |
