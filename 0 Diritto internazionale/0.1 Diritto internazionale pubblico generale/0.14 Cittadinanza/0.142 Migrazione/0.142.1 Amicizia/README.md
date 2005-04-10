@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 148](https://img.shields.io/badge/Atti-148-A3261F)
+![Atti: 149](https://img.shields.io/badge/Atti-149-A3261F)
 
 ## Settori
 
@@ -146,6 +146,7 @@
 | [0.142.116.902](0.142.116.902%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Slovacca%20concernente%20la%20soppressione%20reciproca%E2%80%A6%20%281998%29.md) | Accordo del 2 giugno 1998 tra il Consiglio federale svizzero e il Governo della Repubblica Slovacca concernente la soppressione reciproca dell'obbligo del visto |  | 1998-07-02 | 1998-07-02 ([RU 2002 1146](https://fedlex.data.admin.ch/eli/oc/2002/189)) |
 | [0.142.116.907](0.142.116.907%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Slovacca%20relativo%20allo%20scambio%20di%20tirocinanti%20%281995%29.md) | Accordo dell'8 dicembre 1995 tra il Consiglio federale svizzero e il Governo della Repubblica Slovacca relativo allo scambio di tirocinanti |  | 1996-02-06 | 2000-09-18 ([RU 2004 665](https://fedlex.data.admin.ch/eli/oc/2004/62)) |
 | [0.142.116.912](0.142.116.912%20Scambio%20di%20note%20con%20la%20Slovenia%20concernente%20la%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%20%281992%29.md) | Scambio di note del 3/5 agosto 1992 tra la Svizzera e la Slovenia concernente la soppressione reciproca dell'obbligo del visto |  | 1992-09-04 | 1992-09-04 ([RU 1992 2006](https://fedlex.data.admin.ch/eli/oc/1992/2006_2006_2006)) |
+| [0.142.116.919](0.142.116.919%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Slovenia%20concernente%20la%20riammissione%20di%20persone%E2%80%A6%20%28con%20prot.%29.md) | Accordo del 27 luglio 2004 tra il Consiglio federale svizzero e il Governo della Repubblica di Slovenia concernente la riammissione di persone senza dimora autorizzata (con prot.) |  | 2005-04-11 | 2005-04-11 ([RU 2005 2403](https://fedlex.data.admin.ch/eli/oc/2005/413)) |
 | [0.142.117.147](0.142.117.147%20Accordo%20con%20la%20Svezia%20sull%27ammissione%20di%20stagisti%20%281948%29.md) | Accordo del 16 marzo 1948 tra la Svizzera e la Svezia sull'ammissione di stagisti |  | 1948-03-16 | 1948-03-16 ([RU 1985 1251](https://fedlex.data.admin.ch/eli/oc/1985/1251_1251_1251)) |
 | [0.142.117.149](0.142.117.149%20Accordo%20con%20il%20Governo%20del%20Regno%20di%20Svezia%20sulla%20riammissione%20di%20persone%20%282002%29.md) | Accordo del 10 dicembre 2002 tra il Consiglio federale svizzero e il Governo del Regno di Svezia sulla riammissione di persone |  | 2003-01-09 | 2003-01-09 ([RU 2003 1178](https://fedlex.data.admin.ch/eli/oc/2003/201)) |
 | [0.142.117.271](0.142.117.271%20Scambio%20di%20note%20concernente%20il%20riconoscimento%20della%20Siria%20%281945%29.md) | Scambio di note del 3 dicembre 1945 concernente il riconoscimento della Siria |  | 1945-12-03 | 1945-12-03 ([RU 62 602](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
