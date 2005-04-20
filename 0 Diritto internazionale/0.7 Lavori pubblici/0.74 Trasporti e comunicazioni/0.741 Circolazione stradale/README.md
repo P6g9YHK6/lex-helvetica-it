@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 81](https://img.shields.io/badge/Atti-81-A3261F)
+![Atti: 82](https://img.shields.io/badge/Atti-82-A3261F)
 
 ## Atti
 
@@ -40,6 +40,7 @@
 | [0.741.583.913.6](0.741.583.913.6%20Accordo%20con%20la%20Germania%20inteso%20a%20sopprimere%20le%20difficolt%C3%A0%20derivanti%20dall%27imposizione%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 20 giugno 1928 tra la Svizzera e la Germania inteso a sopprimere le difficoltà derivanti dall'imposizione e dalla circolazione degli autoveicoli (con Protocollo) |  | 1928-07-15 | 1928-07-15 ([RU 13 562](https://fedlex.data.admin.ch/eli/oc/13/596_600_562)) |
 | [0.741.583.917.2](0.741.583.917.2%20Accordo%20tra%20il%20Governo%20Svizzero%20e%20il%20Governo%20Belga%20concernente%20il%20regime%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Accordo del 30 agosto 1935 tra il Governo Svizzero e il Governo Belga concernente il regime fiscale degli autoveicoli (con Protocollo finale) |  | 1935-10-01 | 1935-10-01 ([RU 13 557](https://fedlex.data.admin.ch/eli/oc/13/594_610_557)) |
 | [0.741.611](0.741.611%20Convenzione%20concernente%20il%20contratto%20di%20trasporto%20internazionale%20di%20merci%20su%E2%80%A6%20%28con%20Protocollo%20di%20firma%29.md) | Convenzione del 19 maggio 1956 concernente il contratto di trasporto internazionale di merci su strada (CMR) (con Protocollo di firma) | CMR | 1970-05-28 | 2005-04-20 ([RU 2005 2189](https://fedlex.data.admin.ch/eli/oc/2005/360)) |
+| [0.741.611.1](0.741.611.1%20Protocollo%20alla%20Convenzione%20relativa%20al%20contratto%20di%20trasporto%20internazionale%20di%20merci%20su%20strada%20%28CMR%29.md) | Protocollo del 5 luglio 1978 alla Convenzione relativa al contratto di trasporto internazionale di merci su strada (CMR) |  | 1984-01-08 | 2005-04-21 ([RU 2005 2191](https://fedlex.data.admin.ch/eli/oc/2005/361)) |
 | [0.741.612](0.741.612%20Comunicazione%20della%20Cancelleria%20federale%20relativa%20agli%20accordi%20concernenti%20la%20soppressione%20delle%E2%80%A6%20%281951%29.md) | Comunicazione della Cancelleria federale del 6 giugno 1951 relativa agli accordi concernenti la soppressione delle restrizioni alla libertà della circolazione stradale |  | 1951-06-06 | 1954-09-08 ([RU 1954 960](https://fedlex.data.admin.ch/eli/oc/1954/1040_1064_960)) |
 | [0.741.618](0.741.618%20Accordo%20relativo%20ai%20servizi%20occasionali%20internazionali%20di%20trasporto%E2%80%A6%20%28con%20All.%20e%20Atto%20finale%29.md) | Accordo del 26 maggio 1982 relativo ai servizi occasionali internazionali di trasporto di viaggiatori su strada effettuati con autobus (ASOR) (con All. e Atto finale) |  | 1987-01-01 | 1987-01-01 ([RU 1986 2263](https://fedlex.data.admin.ch/eli/oc/1986/2263_2263_2263)) |
 | [0.741.619.136](0.741.619.136%20Accordo%20tra%20il%20Dipartimento%20federale%20delle%20poste%20e%20delle%20ferrovie%20e%20il%20Ministro%E2%80%A6%20%28con%20All.%29.md) | Accordo del 17 dicembre 1953 tra il Dipartimento federale delle poste e delle ferrovie e il Ministro dei trasporti della Repubblica federale di Germania concernente il trasporto professionale di persone e di cose con autoveicoli (con All.) |  | 1954-02-01 | 1954-02-01 ([RU 1954 333](https://fedlex.data.admin.ch/eli/oc/1954/434_449_333)) |
