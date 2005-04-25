@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 115](https://img.shields.io/badge/Atti-115-A3261F)
+![Atti: 116](https://img.shields.io/badge/Atti-116-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.631.20](0.631.20%20Convenzione%20internazionale%20per%20la%20semplificazione%20e%20l%27armonizzazione%20dei%20sistemi%20doganali%20%28con%20All.%29.md) | Convenzione internazionale del 18 maggio 1973 per la semplificazione e l'armonizzazione dei sistemi doganali (con All.) |  | 1977-07-13 | 2005-04-26 ([RU 2005 2229](https://fedlex.data.admin.ch/eli/oc/2005/372)) |
 | [0.631.24](0.631.24%20Convenzione%20relativa%20all%27ammissione%20temporanea%20%28con%20All.%29.md) | Convenzione del 26 giugno 1990 relativa all'ammissione temporanea (con All.) |  | 1995-08-11 | 2003-06-18 ([RU 2003 3987](https://fedlex.data.admin.ch/eli/oc/2003/575)) |
 | [0.631.242.012](0.631.242.012%20Convenzione%20doganale%20relativa%20all%27importazione%20temporanea%20di%20materiale%20pedagogico%20%28con%20All.%29.md) | Convenzione doganale dell'8 giugno 1970 relativa all'importazione temporanea di materiale pedagogico (con All.) |  | 1974-02-14 | 1991-10-01 ([RU 1991 2214](https://fedlex.data.admin.ch/eli/oc/1991/2214_2214_2214)) |
 | [0.631.242.03](0.631.242.03%20Convenzione%20relativa%20alla%20semplificazione%20delle%20formalit%C3%A0%20negli%20scambi%20di%20merci%20%28con%20All.%29.md) | Convenzione del 20 maggio 1987 relativa alla semplificazione delle formalità negli scambi di merci (con All.) |  | 1988-01-01 | 2000-12-20 ([RU 2018 1193](https://fedlex.data.admin.ch/eli/oc/2018/183)) |
