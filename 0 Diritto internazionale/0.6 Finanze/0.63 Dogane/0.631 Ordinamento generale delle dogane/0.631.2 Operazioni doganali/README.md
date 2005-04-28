@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 116](https://img.shields.io/badge/Atti-116-A3261F)
+![Atti: 117](https://img.shields.io/badge/Atti-117-A3261F)
 
 ## Atti
 
@@ -21,6 +21,7 @@
 | [0.631.242.349](0.631.242.349%20Convenzione%20per%20il%20controllo%20della%20circolazione%20delle%20bevande%20con%20la%20Francia%20%281877%29.md) | Convenzione del 10 agosto 1877 per il controllo della circolazione delle bevande tra la Svizzera e la Francia |  | 1878-04-10 | 1878-04-10 ([RU 3 395](https://fedlex.data.admin.ch/eli/oc/3/395_377_395)) |
 | [0.631.242.349.1](0.631.242.349.1%20Dichiarazione%20addizionale%20alla%20Convenzione%20sul%20controllo%20della%20circolazione%20delle%20bevande%20con%E2%80%A6%20%281897%29.md) | Dichiarazione addizionale del 30 luglio/18 agosto 1897 alla Convenzione del 10 agosto 1877 sul controllo della circolazione delle bevande fra la Svizzera e la Francia |  | 1897-08-18 | 1897-08-18 ([RU 16 219](https://fedlex.data.admin.ch/eli/oc/16/219_211_219)) |
 | [0.631.244.52](0.631.244.52%20Convenzione%20internazionale%20per%20facilitare%20l%27importazione%20di%20campioni%20commerciali%20e%20di%20materiale%E2%80%A6%20%281952%29.md) | Convenzione internazionale del 7 novembre 1952 per facilitare l'importazione di campioni commerciali e di materiale pubblicitario |  | 1955-11-20 | 2004-06-07 ([RU 2004 3905](https://fedlex.data.admin.ch/eli/oc/2004/547)) |
+| [0.631.244.54](0.631.244.54%20Convenzione%20doganale%20concernente%20l%27importazione%20temporanea%20di%20materiale%20professionale%20%28con%20All.%29.md) | Convenzione doganale dell'8 giugno 1961 concernente l'importazione temporanea di materiale professionale (con All.) |  | 1963-07-31 | 2005-04-29 ([RU 2005 2181](https://fedlex.data.admin.ch/eli/oc/2005/356)) |
 | [0.631.244.55](0.631.244.55%20Accordo%20per%20l%27importazione%20temporanea%20in%20franchigia%20doganale%2C%20come%20prestito%20gratuito%20e%20a%20scopi%E2%80%A6%20%281960%29.md) | Accordo del 28 aprile 1960 per l'importazione temporanea in franchigia doganale, come prestito gratuito e a scopi diagnostici o terapeutici, di materiale medico-chirurgico e di laboratorio, destinato agli istituti sanitari |  | 1966-02-28 | 2004-08-06 ([RU 1966 795](https://fedlex.data.admin.ch/eli/oc/1966/777_803_795)) |
 | [0.631.244.551](0.631.244.551%20Protocollo%20aggiuntivo%20all%27Accordo%20per%20l%27importazione%20temporanea%20in%20franchigia%20doganale%2C%20come%E2%80%A6%20%281982%29.md) | Protocollo aggiuntivo del 29 settembre 1982 all'Accordo per l'importazione temporanea in franchigia doganale, come prestito gratuito e a scopi diagnostici o terapeutici, di materiale medico-chirurgico e di laboratorio, destinato agli istituti sanitari |  | 1985-01-01 | 1985-01-01 ([RU 1985 1038](https://fedlex.data.admin.ch/eli/oc/1985/1038_1038_1038)) |
 | [0.631.244.56](0.631.244.56%20Convenzione%20doganale%20concernente%20le%20agevolezze%20per%20l%27importazione%20di%20merci%20da%20esporre%E2%80%A6%20%281961%29.md) | Convenzione doganale dell'8 giugno 1961 concernente le agevolezze per l'importazione di merci da esporre o impiegare in esposizioni, congressi e manifestazioni analoghe |  | 1963-07-31 | 2004-11-01 ([RU 2005 1219](https://fedlex.data.admin.ch/eli/oc/2005/173)) |
