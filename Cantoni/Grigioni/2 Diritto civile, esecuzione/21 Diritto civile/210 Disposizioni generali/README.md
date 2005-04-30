@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -10,3 +10,5 @@
 |---|---|---|---|---|
 | [210.200](210.200%20Legge%20d%27introduzione%20al%20Codice%20svizzero%20delle%20obbligazioni%20%28LICO%29.md) | Legge d'introduzione al Codice svizzero delle obbligazioni | LICO | 2005-01-01 | 2005-01-01 |
 | [210.300](210.300%20Legge%20sul%20notariato%20%28LNot%29.md) | Legge sul notariato | LNot | 2005-01-01 | 2005-01-01 |
+| [210.350](210.350%20Ordinanza%20sul%20notariato%20%28ONot%29.md) | Ordinanza sul notariato | ONot | 2005-05-01 | 2005-05-01 |
+| [210.370](210.370%20Ordinanza%20sulle%20tasse%20notarili%20%28OTNot%29.md) | Ordinanza sulle tasse notarili | OTNot | 2005-05-01 | 2005-05-01 |
