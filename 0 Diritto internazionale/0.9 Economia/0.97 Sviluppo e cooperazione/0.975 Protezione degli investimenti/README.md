@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 79](https://img.shields.io/badge/Atti-79-A3261F)
+![Atti: 80](https://img.shields.io/badge/Atti-80-A3261F)
 
 ## Atti
 
@@ -16,6 +16,7 @@
 | [0.975.216.7](0.975.216.7%20Accordo%20con%20la%20Repubblica%20popolare%20del%20Bangladesh%20concernente%20la%20promozione%20e%20la%20protezione%E2%80%A6%20%282000%29.md) | Accordo del 14 ottobre 2000 tra la Confederazione Svizzera e la Repubblica popolare del Bangladesh concernente la promozione e la protezione reciproche degli investimenti |  | 2001-09-03 | 2001-09-03 ([RU 2003 1629](https://fedlex.data.admin.ch/eli/oc/2003/254)) |
 | [0.975.216.8](0.975.216.8%20Accordo%20con%20le%20Barbados%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%20degli%20investimenti%20%281995%29.md) | Accordo del 29 marzo 1995 tra la Confederazione Svizzera e le Barbados concernente la promozione e la protezione reciproche degli investimenti |  | 1995-12-22 | 1995-12-22 ([RU 1999 637](https://fedlex.data.admin.ch/eli/oc/1999/94)) |
 | [0.975.216.9](0.975.216.9%20Accordo%20con%20la%20Repubblica%20di%20Bielorussia%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281993%29.md) | Accordo del 28 maggio 1993 tra la Confederazione Svizzera e la Repubblica di Bielorussia concernente la promozione e la protezione reciproche degli investimenti |  | 1994-07-13 | 1994-07-13 ([RU 1999 2067](https://fedlex.data.admin.ch/eli/oc/1999/322)) |
+| [0.975.219.1](0.975.219.1%20Accordo%20con%20la%20Bosnia%20Erzegovina%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%282003%29.md) | Accordo del 5 settembre 2003 tra la Confederazione Svizzera e la Bosnia Erzegovina concernente la promozione e la protezione reciproche degli investimenti |  | 2005-05-21 | 2005-05-21 ([RU 2006 1917](https://fedlex.data.admin.ch/eli/oc/2006/299)) |
 | [0.975.219.4](0.975.219.4%20Accordo%20con%20la%20Repubblica%20del%20Botswana%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281998%29.md) | Accordo del 26 giugno 1998 tra la Confederazione Svizzera e la Repubblica del Botswana concernente la promozione e la protezione reciproche degli investimenti |  | 2000-04-13 | 2000-04-13 ([RU 2001 494](https://fedlex.data.admin.ch/eli/oc/2001/98)) |
 | [0.975.221.4](0.975.221.4%20Accordo%20con%20la%20Repubblica%20di%20Bulgaria%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281991%29.md) | Accordo del 28 ottobre 1991 tra la Confederazione Svizzera e la Repubblica di Bulgaria concernente la promozione e la protezione reciproche degli investimenti |  | 1993-10-26 | 1993-10-26 ([RU 1999 1828](https://fedlex.data.admin.ch/eli/oc/1999/298)) |
 | [0.975.222.3](0.975.222.3%20Accordo%20con%20il%20Regno%20della%20Cambogia%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281996%29.md) | Accordo del 12 ottobre 1996 tra la Confederazione Svizzera e il Regno della Cambogia concernente la promozione e la protezione reciproche degli investimenti |  | 2000-03-28 | 2000-03-28 ([RU 2001 500](https://fedlex.data.admin.ch/eli/oc/2001/99)) |
