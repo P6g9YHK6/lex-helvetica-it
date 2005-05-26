@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [0.747.305.411](0.747.305.411%20Convenzione%20internazionale%20sulle%20linee%20di%20carico%20%28con%20All.%29.md) | Convenzione internazionale del 5 aprile 1966 sulle linee di carico (con All.) |  | 1968-07-23 | 2005-03-11 ([RU 2005 1851](https://fedlex.data.admin.ch/eli/oc/2005/309)) |
 | [0.747.305.412](0.747.305.412%20Convenzione%20internazionale%20sulla%20stazzatura%20delle%20navi%20del%201969%20%28con%20App.%20e%20All.%29.md) | Convenzione internazionale del 23 giugno 1969 sulla stazzatura delle navi del 1969 (con App. e All.) |  | 1982-07-18 | 2004-11-08 ([RU 2005 1299](https://fedlex.data.admin.ch/eli/oc/2005/194)) |
 | [0.747.305.91](0.747.305.91%20Convenzione%20istitutiva%20dell%27Organizzazione%20marittima%20internazionale%20%28con%20All.%29.md) | Convenzione del 6 marzo 1948 istitutiva dell'Organizzazione marittima internazionale (con All.) |  | 1958-03-17 | 2003-08-27 ([RU 2003 3537](https://fedlex.data.admin.ch/eli/oc/2003/507)) |
+| [0.747.323.1](0.747.323.1%20Convenzione%20internazionale%20per%20l%27unificazione%20di%20alcune%20regole%20del%20sequestro%20conservativo%20delle%E2%80%A6%20%281952%29.md) | Convenzione internazionale del 10 maggio 1952 per l'unificazione di alcune regole del sequestro conservativo delle navi di mare |  | 1956-02-24 | 2005-05-27 ([RU 2005 2337](https://fedlex.data.admin.ch/eli/oc/2005/399)) |
 | [0.747.331.52](0.747.331.52%20Convenzione%20internazionale%20concernente%20la%20limitazione%20della%20responsabilit%C3%A0%E2%80%A6%20%28con%20Protocollo%20di%20firma%29.md) | Convenzione internazionale del 10 ottobre 1957 concernente la limitazione della responsabilità dei proprietari delle navi di mare (con Protocollo di firma) |  | 1968-05-31 | 2005-02-10 ([RU 2005 1599](https://fedlex.data.admin.ch/eli/oc/2005/246)) |
 | [0.747.331.521](0.747.331.521%20Protocollo%20che%20modifica%20la%20Convenzione%20internazionale%20concernente%20la%20limitazione%E2%80%A6%20%281979%29.md) | Protocollo del 21 dicembre 1979 che modifica la Convenzione internazionale del 10 ottobre 1957 concernente la limitazione della responsabilità dei proprietari di navi di mare |  | 1988-04-20 | 2005-02-10 ([RU 2005 1601](https://fedlex.data.admin.ch/eli/oc/2005/247)) |
 | [0.747.331.53](0.747.331.53%20Convenzione%20del%201976%20sulla%20limitazione%20della%20responsabilit%C3%A0%20in%20materia%20di%20rivendicazioni%E2%80%A6%20%281976%29.md) | Convenzione del 1976 sulla limitazione della responsabilità in materia di rivendicazioni marittime, del 19 novembre 1976 |  | 1988-04-01 | 2005-02-10 ([RU 2005 1603](https://fedlex.data.admin.ch/eli/oc/2005/248)) |
