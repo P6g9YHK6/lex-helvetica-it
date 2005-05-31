@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [942.211](942.211%20Ordinanza%20sull%27indicazione%20dei%20prezzi%20%28OIP%29.md) | Ordinanza dell'11 dicembre 1978 sull'indicazione dei prezzi (OIP) | OIP | 1979-01-01 | 2004-06-01 ([RU 2004 827](https://fedlex.data.admin.ch/eli/oc/2004/94)) |
+| [942.211](942.211%20Ordinanza%20sull%27indicazione%20dei%20prezzi%20%28OIP%29.md) | Ordinanza dell'11 dicembre 1978 sull'indicazione dei prezzi (OIP) | OIP | 1979-01-01 | 2005-06-01 ([RU 2004 827](https://fedlex.data.admin.ch/eli/oc/2004/94)) |
