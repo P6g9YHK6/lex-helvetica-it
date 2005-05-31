@@ -3,8 +3,8 @@ sr: "291"
 title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20040701/it"
-version_date: "2004-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20050601/it"
+version_date: "2005-06-01"
 type: "Legge federale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LDIP)
 
-del 18 dicembre 1987  (Stato 21  giugno 2005)
+del 18 dicembre 1987  (Stato 3  maggio 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -23,8 +23,8 @@ data la competenza della Confederazione in materia di politica estera[^ldip-1], 
 
 decreta:
 
-[^ldip-1]: Questa definizione di competenza trova riscontro nell’art. 54 cav. 1 della Costituzione federale del 18 apr. 1999 (RS 101). 
-[^ldip-2]: [CS 1 3]. Questa disposizione corrisponde all’art. 122 della Costituzione federale del 18 apr. 1999 (RS 101). 
+[^ldip-1]: Questa definizione di competenza trova riscontro nell’articolo 54 capoverso 1 della Costituzione federale del 18 aprile 1999 (RS 101). 
+[^ldip-2]: [CS 1 3]. Questa disposizione corrisponde all’articolo 122 della Costituzione federale del 18 aprile 1999 (RS 101). 
 [^ldip-3]: FF 1983 I 239 
 [^ldip-4]: Nuovo testo giusta il n. 1 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 (SR 823.20). 
 
@@ -1610,11 +1610,11 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 ###### Art. 163a[^art_163a-1] <a id="art-163a"></a>
 
-<sup>1</sup> Se il diritto applicabile alla società straniera lo permette e le condizioni poste da tale diritto sono adempiute, una società svizzera può assumere una società straniera (incorporazione mediante immigrazione) o unirsi a essa in una nuova società svizzera (combinazione mediante immigrazione).
+<sup>1</sup> Se il diritto applicabile alla società straniera lo permette e le condizioni poste da tale diritto sono adempiute, una società svizzera può assumere una società straniera (incorporazione mediante emigrazione) o unirsi a essa in una nuova società svizzera (combinazione mediante emigrazione).
 
 <sup>2</sup> Per il rimanente la fusione soggiace al diritto svizzero.
 
-[^art_163a-1]: Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RS 221.301; RU 2005 2477). 
+[^art_163a-1]: Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RS 221.301). 
 
 ##### b. Fusione con una società straniera
 
