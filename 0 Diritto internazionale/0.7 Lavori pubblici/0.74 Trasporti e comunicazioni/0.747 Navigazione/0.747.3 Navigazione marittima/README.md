@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Atti
 
@@ -22,6 +22,7 @@
 | [0.747.331.521](0.747.331.521%20Protocollo%20che%20modifica%20la%20Convenzione%20internazionale%20concernente%20la%20limitazione%E2%80%A6%20%281979%29.md) | Protocollo del 21 dicembre 1979 che modifica la Convenzione internazionale del 10 ottobre 1957 concernente la limitazione della responsabilità dei proprietari di navi di mare |  | 1988-04-20 | 2005-02-10 ([RU 2005 1601](https://fedlex.data.admin.ch/eli/oc/2005/247)) |
 | [0.747.331.53](0.747.331.53%20Convenzione%20del%201976%20sulla%20limitazione%20della%20responsabilit%C3%A0%20in%20materia%20di%20rivendicazioni%E2%80%A6%20%281976%29.md) | Convenzione del 1976 sulla limitazione della responsabilità in materia di rivendicazioni marittime, del 19 novembre 1976 |  | 1988-04-01 | 2005-02-10 ([RU 2005 1603](https://fedlex.data.admin.ch/eli/oc/2005/248)) |
 | [0.747.341.2](0.747.341.2%20Convenzione%20internazionale%20del%201978%20sugli%20standard%20di%20addestramento%2C%20abilitazione%20e%20tenuta%E2%80%A6%20%281978%29.md) | Convenzione internazionale del 1978 sugli standard di addestramento, abilitazione e tenuta della guardia per i marittimi, del 7 luglio 1978 (con allegato) |  | 1988-03-15 | 2004-10-28 ([RU 2005 1303](https://fedlex.data.admin.ch/eli/oc/2005/195)) |
+| [0.747.343.1](0.747.343.1%20Convenzione%20n.%2023%20sul%20rimpatrio%20dei%20marinai%20%281926%29.md) | Convenzione n. 23 del 23 giugno 1926 sul rimpatrio dei marinai |  | 1960-04-21 | 2005-06-21 ([RU 2005 3905](https://fedlex.data.admin.ch/eli/oc/2005/538)) |
 | [0.747.356.1](0.747.356.1%20Convenzione%20d%27Atene%20del%201974%20relativa%20al%20trasporto%20per%20mare%20di%20passeggeri%20e%20dei%20loro%20bagagli%20%281974%29.md) | Convenzione d'Atene del 1974 relativa al trasporto per mare di passeggeri e dei loro bagagli, del 13 dicembre 1974 |  | 1988-03-14 | 2004-09-03 ([RU 2005 1307](https://fedlex.data.admin.ch/eli/oc/2005/196)) |
 | [0.747.356.11](0.747.356.11%20Protocollo%20della%20Convenzione%20d%27Atene%20del%201974%20relativa%20al%20trasporto%20per%20mare%20di%20passeggeri%E2%80%A6%20%281976%29.md) | Protocollo del 19 novembre 1976 della Convenzione d'Atene del 1974 relativa al trasporto per mare di passeggeri e dei loro bagagli |  | 1989-04-30 | 2004-12-13 ([RU 2005 1309](https://fedlex.data.admin.ch/eli/oc/2005/197)) |
 | [0.747.363.2](0.747.363.2%20Convenzione%20internazionale%20per%20l%27unificazione%20di%20alcune%20regole%20in%20materia%20di%20assistenza%E2%80%A6%20%281910%29.md) | Convenzione internazionale del 23 settembre 1910 per l'unificazione di alcune regole in materia di assistenza e di salvataggio marittimi |  | 1954-08-15 | 2005-03-21 ([RU 2005 2233](https://fedlex.data.admin.ch/eli/oc/2005/374)) |
