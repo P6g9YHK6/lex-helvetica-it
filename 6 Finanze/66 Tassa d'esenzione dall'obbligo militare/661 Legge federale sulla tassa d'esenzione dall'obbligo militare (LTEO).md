@@ -3,8 +3,8 @@ sr: "661"
 title: "Legge federale del 12 giugno 1959 sulla tassa d'esenzione dall'obbligo militare (LTEO)"
 short: "LTEO"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20040101/it"
-version_date: "2004-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20050701/it"
+version_date: "2005-07-01"
 type: "Legge federale"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Legge federale sulla tassa d’esenzione dall’obbligo militare (LTEO)[^preamble-1]
 
-del 12 giugno 1959 (Stato 4  novembre 2003)
+del 12 giugno 1959 (Stato 12  luglio 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -72,8 +72,7 @@ a<sup>bis</sup>.[^art_4-3] è considerato inabile al servizio a causa di una not
 
 a<sup>ter</sup>.[^art_4-4] è considerato inabile al servizio a causa di una notevole menomazione e non riceve un assegno per grandi invalidi, ancorché ne adempia una delle due esigenze minime;
 
-- b.[^art_4-5] è, per un danno cagionato alla sua salute dal servizio militare o dal servizio civile, dichiarato inabile al servizio o è dispensato dallo stesso;
-- c.[^art_4-6] quale membro dell’Assemblea federale, dovendo essere presente alle sessioni della stessa non ha potuto prestare il servizio militare o il servizio civile cui era tenuto, appartiene al personale militare oppure è esentato dal servizio personale giusta la legislazione sul servizio militare o quella sul servizio civile;
+- b.[^art_4-5] è, per un danno cagionato alla sua salute dal servizio militare o dal servizio civile, dichiarato inabile al servizio o è dispensato dallo stesso; c.[^art_4-6] quale membro dell’Assemblea federale, dovendo essere presente alle sessioni della stessa non ha potuto prestare il servizio militare o il servizio civile cui era tenuto, appartiene al personale militare oppure è esentato dal servizio personale giusta la legislazione sul servizio militare o quella sul servizio civile;
 - d.[^art_4-7] ha compiuto l’anno d’età fino al quale dura l’obbligo di prestare servizio militare per i militari di truppa e per i sottufficiali, eccettuati i sottufficiali superiori;
 - e. ha acquisito o perso la cittadinanza svizzera.[^art_4-8]
 
@@ -110,8 +109,8 @@ Esenzione degli Svizzeri all’estero dalla tassa militare[^art_4a-2]
 <sup>3</sup> Non sono esentati gli Svizzeri soggetti all’obbligo militare che pur essendo domiciliati all’estero sono tenuti a notificarsi giusta le disposizioni del servizio militare o civile e che devono adempiervi i loro obblighi di servizio.[^art_4a-7]
 
 [^art_4a-1]: Introdotta(o) dal n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639). 
-[^art_4a-2]: Ora «tassa». 
-[^art_4a-3]: Ora «tassa». 
+[^art_4a-2]: Ora: «tassa». 
+[^art_4a-3]: Ora: «tassa». 
 [^art_4a-4]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RS 824.0). 
 [^art_4a-5]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RS 824.0). 
 [^art_4a-6]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768). 
@@ -222,7 +221,7 @@ Aliquota
 
 [^art_13-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639). 
 [^art_13-2]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768). 
-[^art_13-3]: Ora "tassa". 
+[^art_13-3]: Ora: «tassa». 
 
 ### Art. 14[^art_14-1] <a id="art-14"></a>
 
@@ -311,26 +310,27 @@ Competenza
 - c. le autorità fiscali della Confederazione, dei Cantoni, distretti, circoli e Comuni;
 - d. l’Ufficio centrale di compensazione AVS/AI;
 - e. gli uffici dell’AI cantonali;
-- f. l’Ufficio federale dell’assicurazione militare;
-- g. i rappresentanti dell’assicurazione obbligatoria contro gli infortuni secondo la legge del 20 marzo 1981[^art_24-1] sull’assicurazione contro gli infortuni;
+- f. l’assicurazione militare[^art_24-1];
+- g. i rappresentanti dell’assicurazione obbligatoria contro gli infortuni secondo la legge del 20 marzo 1981[^art_24-2] sull’assicurazione contro gli infortuni;
 - h. i servizi della protezione civile dei Comuni;
 - i. le istanze cantonali, regionali e comunali dei vigili del fuoco;
-- j. gli uffici cantonali delle esecuzioni e dei fallimenti.[^art_24-2]
+- j. gli uffici cantonali delle esecuzioni e dei fallimenti.[^art_24-3]
 
-<sup>3</sup> Il Consiglio federale può vincolare altri uffici a fornire l’assistenza amministrativa di cui al capoverso 2.[^art_24-3]
+<sup>3</sup> Il Consiglio federale può vincolare altri uffici a fornire l’assistenza amministrativa di cui al capoverso 2.[^art_24-4]
 
-<sup>4</sup> Devono essere trasmessi tutti i dati necessari a stabilire l’assoggettamento alla tassa, l’esenzione dalla tassa, la riscossione, l’esazione e il rimborso della tassa, in particolare l’identità, le indicazioni dei controlli militari e del servizio civile, i dati fiscali, le indicazioni per la riduzione della tassa e le indicazioni sulla salute.[^art_24-4]
+<sup>4</sup> Devono essere trasmessi tutti i dati necessari a stabilire l’assoggettamento alla tassa, l’esenzione dalla tassa, la riscossione, l’esazione e il rimborso della tassa, in particolare l’identità, le indicazioni dei controlli militari e del servizio civile, i dati fiscali, le indicazioni per la riduzione della tassa e le indicazioni sulla salute.[^art_24-5]
 
-<sup>5</sup> I dati possono essere trasmessi singolarmente, mediante liste o su supporti elettronici di dati.[^art_24-5]
+<sup>5</sup> I dati possono essere trasmessi singolarmente, mediante liste o su supporti elettronici di dati.[^art_24-6]
 
-<sup>6</sup> I dati personali e i dispositivi utilizzati per il loro trattamento, quali i supporti di dati, i programmi informatici e la relativa documentazione devono essere protetti da qualsiasi manipolazione, modifica e distruzione non autorizzata nonché dal furto.[^art_24-6]
+<sup>6</sup> I dati personali e i dispositivi utilizzati per il loro trattamento, quali i supporti di dati, i programmi informatici e la relativa documentazione devono essere protetti da qualsiasi manipolazione, modifica e distruzione non autorizzata nonché dal furto.[^art_24-7]
 
-[^art_24-1]: RS 832.20 
-[^art_24-2]: Nuovo testo giusta il n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979). 
-[^art_24-3]: Introdotto dal n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979). 
+[^art_24-1]: Nuova espr. giusta in n. II cpv. 1 lett. d della LF del 18 mar. 2005 sul trasferimento della gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881 2883; FF 2004 2493). 
+[^art_24-2]: RS 832.20 
+[^art_24-3]: Nuovo testo giusta il n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979). 
 [^art_24-4]: Introdotto dal n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979). 
 [^art_24-5]: Introdotto dal n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979). 
 [^art_24-6]: Introdotto dal n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979). 
+[^art_24-7]: Introdotto dal n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979). 
 
 ## Capoverso quinto: Tassazione e rimedi giuridici
 
@@ -384,8 +384,11 @@ Anno di tassazione
 
 <sup>2</sup> Se l’assoggettato è d’ignota dimora o se egli dimora all’estero e non ha un rappresentante in Svizzera, la decisione può essergli notificata validamente mediante pubblicazione nel Foglio ufficiale del Cantone.[^art_28-2]
 
+<sup>3</sup> …[^art_28-3]
+
 [^art_28-1]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768). 
 [^art_28-2]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768). 
+[^art_28-3]: Abrogato dal n. I della LF del 22 giu. 1979 (RU 1979 1733; FF 1978 II 913). 
 
 ### Art. 29 Decisione d’esenzione o di riduzione della tassa <a id="art-29"></a>
 
@@ -551,7 +554,7 @@ Proroga e condono
 
 [^art_37-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639). 
 [^art_37-2]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768). 
-[^art_37-3]: Ora «tassa». 
+[^art_37-3]: Ora: «tassa». 
 
 ### Art. 38 Prescrizione[^art_38-1] <a id="art-38"></a>
 
@@ -570,7 +573,7 @@ In ogni caso d’interruzione, incomincia a decorrere una nuova prescrizione.
 <sup>4</sup> La sospensione e l’interruzione non possono differire la prescrizione oltre cinque anni.
 
 [^art_38-1]: Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980 (RU 1979 1733 1739; FF 1978 II 913). 
-[^art_38-2]: Ora «tassa». 
+[^art_38-2]: Ora: «tassa». 
 [^art_38-3]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RS 824.0). 
 
 ## Capoverso settimo: Rimborso della tassa in caso di sostituzione di servizio 
@@ -629,7 +632,7 @@ Chiunque, intenzionalmente o per negligenza, non si conforma, nonostante diffida
 
 <sup>3</sup> L’amministrazione deve notificare per iscritto la decisione amministrativa all’incolpato e informarlo che ha la facoltà di rivolgersi ad essa, nel termine di 30 giorni dalla notificazione, per chiedere una decisione giudiziaria.
 
-<sup>4</sup> Se la decisione giudiziaria è chiesta tempestivamente, l’amministrazione trasmette gli atti al giudice penale. Qualora la decisione giudiziaria non sia chiesta tempestivamente, la decisione amministrativa è equiparata a una sentenza passata in giudicato.<sup>118</sup>
+<sup>4</sup> Se la decisione giudiziaria è chiesta tempestivamente, l’amministrazione trasmette gli atti al giudice penale. Qualora la decisione giudiziaria non sia chiesta tempestivamente, la decisione amministrativa è equiparata a una sentenza passata in giudicato.<sup>119</sup>
 
 [^art_44-1]: RS 312.0 
 [^art_44-2]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639). 
@@ -661,14 +664,14 @@ L’uso di documenti nella procedura d’applicazione della presente legge non c
 
 <sup>1</sup> Il Consiglio federale emana le disposizioni d’esecuzione. Disciplina in particolare la tassazione e la riscossione della tassa militare[^art_47-2] degli assoggettati con congedo per l’estero, nonché la revisione delle decisioni e sentenze passate in giudicato.[^art_47-3]
 
-<sup>118</sup> Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768).
+<sup>119</sup> Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768).
 
 <sup>2</sup> Il Consiglio federale può estendere l’applicazione della presente legge ai cittadini di uno Stato straniero, domiciliati in Svizzera, qualora quello Stato sottoponga i cittadini svizzeri a un servizio militare o civile personale o al pagamento di una tassa d’esenzione.[^art_47-4]
 
 <sup>3</sup> Il Consiglio federale adegua di volta in volta la deduzione per assoggettati coniugati di cui all’articolo 12 capoverso 1 lettera a ai principi vigenti in materia di rincaro per l’imposta federale diretta.[^art_47-5]
 
 [^art_47-1]: Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980 (RU 1979 1733 1739; FF 1978 II 913). 
-[^art_47-2]: Ora «tassa». 
+[^art_47-2]: Ora: «tassa». 
 [^art_47-3]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639). 
 [^art_47-4]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RS 824.0). 
 [^art_47-5]: Introdotto dal n. I della LF del 22 giu. 1979 (RU 1979 1733; FF 1978 II 913). Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 6399). 
@@ -733,6 +736,6 @@ IV
 [^disposizioni_finali_della_modificazione_-5]: RU 1994 2777; FF 1993 II 639 
 [^disposizioni_finali_della_modificazione_-6]: Essa si applica per la prima volta per l’anno 1995 (art. 1 dell’O del 9 nov. 1994 – RS 661.0).  
 
-Data dell’entrata in vigore: 1° gennaio 1960132
+Data dell’entrata in vigore: 1° gennaio 1960133
 
-<sup>132</sup> DCF del 14 dic. 1959 (RU 1959 2142). 
+<sup>133</sup> DCF del 14 dic. 1959 (RU 1959 2142). 
