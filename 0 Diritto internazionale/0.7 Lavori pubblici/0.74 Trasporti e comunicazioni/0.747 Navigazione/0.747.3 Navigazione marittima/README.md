@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [0.747.305.411](0.747.305.411%20Convenzione%20internazionale%20sulle%20linee%20di%20carico%20%28con%20All.%29.md) | Convenzione internazionale del 5 aprile 1966 sulle linee di carico (con All.) |  | 1968-07-23 | 2005-03-11 ([RU 2005 1851](https://fedlex.data.admin.ch/eli/oc/2005/309)) |
 | [0.747.305.412](0.747.305.412%20Convenzione%20internazionale%20sulla%20stazzatura%20delle%20navi%20del%201969%20%28con%20App.%20e%20All.%29.md) | Convenzione internazionale del 23 giugno 1969 sulla stazzatura delle navi del 1969 (con App. e All.) |  | 1982-07-18 | 2004-11-08 ([RU 2005 1299](https://fedlex.data.admin.ch/eli/oc/2005/194)) |
 | [0.747.305.91](0.747.305.91%20Convenzione%20istitutiva%20dell%27Organizzazione%20marittima%20internazionale%20%28con%20All.%29.md) | Convenzione del 6 marzo 1948 istitutiva dell'Organizzazione marittima internazionale (con All.) |  | 1958-03-17 | 2003-08-27 ([RU 2003 3537](https://fedlex.data.admin.ch/eli/oc/2003/507)) |
+| [0.747.311.3](0.747.311.3%20Dichiarazione%20che%20riconosce%20il%20diritto%20di%20battere%20bandiera%20agli%20Stati%20sprovvisti%20di%20litorale%E2%80%A6%20%281921%29.md) | Dichiarazione del 20 aprile 1921 che riconosce il diritto di battere bandiera agli Stati sprovvisti di litorale marittimo |  | 1924-07-14 | 2005-07-14 ([RU 1973 27](https://fedlex.data.admin.ch/eli/oc/1973/27_27_27)) |
 | [0.747.313.24](0.747.313.24%20Convenzione%20internazionale%20per%20l%27unificazione%20di%20alcune%20regole%20concernenti%20la%20competenza%20civile%E2%80%A6%20%281952%29.md) | Convenzione internazionale del 10 maggio 1952 per l'unificazione di alcune regole concernenti la competenza civile in materia di urto fra navi |  | 1955-09-14 | 2005-06-21 ([RU 1954 663](https://fedlex.data.admin.ch/eli/oc/1954/749_767_663)) |
 | [0.747.313.34](0.747.313.34%20Convenzione%20internazionale%20per%20l%27unificazione%20di%20alcune%20regole%20concernenti%20la%20competenza%20penale%E2%80%A6%20%281952%29.md) | Convenzione internazionale del 10 maggio 1952 per l'unificazione di alcune regole concernenti la competenza penale in materia di urto fra navi e altri avvenimenti di navigazione |  | 1955-11-20 | 2005-06-21 ([RU 2005 3903](https://fedlex.data.admin.ch/eli/oc/2005/537)) |
 | [0.747.323.1](0.747.323.1%20Convenzione%20internazionale%20per%20l%27unificazione%20di%20alcune%20regole%20del%20sequestro%20conservativo%20delle%E2%80%A6%20%281952%29.md) | Convenzione internazionale del 10 maggio 1952 per l'unificazione di alcune regole del sequestro conservativo delle navi di mare |  | 1956-02-24 | 2005-05-27 ([RU 2005 2337](https://fedlex.data.admin.ch/eli/oc/2005/399)) |
