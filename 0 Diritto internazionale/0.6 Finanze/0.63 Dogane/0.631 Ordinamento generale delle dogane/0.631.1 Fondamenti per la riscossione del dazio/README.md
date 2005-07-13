@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -17,3 +17,4 @@
 | [0.631.122](0.631.122%20Convenzione%20internazionale%20sull%27armonizzazione%20dei%20controlli%20delle%20merci%20alle%20frontiere%20%28con%20All.%29.md) | Convenzione internazionale del 21 ottobre 1982 sull'armonizzazione dei controlli delle merci alle frontiere (con All.) |  | 1986-04-21 | 2004-04-30 ([RU 2004 3609](https://fedlex.data.admin.ch/eli/oc/2004/489)) |
 | [0.631.145.149.454](0.631.145.149.454%20Accordo%20con%20l%27Italia%20relativo%20all%27esenzione%20doganale%20nell%27importazione%20di%20materiale%20didattico%E2%80%A6%20%281961%29.md) | Accordo del 15 dicembre 1961 tra la Svizzera e l'Italia relativo all'esenzione doganale nell'importazione di materiale didattico destinato alle scuole svizzere in Italia e italiane in Svizzera |  | 1963-10-19 | 1963-10-19 ([RU 1963 747](https://fedlex.data.admin.ch/eli/oc/1963/727_723_747)) |
 | [0.631.145.272](0.631.145.272%20Convenzione%20doganale%20concernente%20i%20pezzi%20di%20ricambio%20per%20la%20riparazione%20dei%20carri%20EUROP%20%281958%29.md) | Convenzione doganale del 15 gennaio 1958 concernente i pezzi di ricambio per la riparazione dei carri EUROP |  | 1961-01-01 | 1984-02-01 ([RU 1960 1081](https://fedlex.data.admin.ch/eli/oc/1960/1037_1085_1081)) |
+| [0.631.145.273](0.631.145.273%20Convenzione%20doganale%20relativa%20al%20materiale%20destinato%20al%20miglioramento%20delle%20condizioni%E2%80%A6%20%28con%20All.%29.md) | Convenzione doganale del 1<sup>o</sup> dicembre 1964 relativa al materiale destinato al miglioramento delle condizioni di vita della gente di mare (con All.) |  | 1968-11-22 | 2005-07-14 ([RU 2005 3897](https://fedlex.data.admin.ch/eli/oc/2005/534)) |
