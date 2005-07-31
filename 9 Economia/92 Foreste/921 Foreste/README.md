@@ -9,5 +9,5 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [921.0](921.0%20Legge%20federale%20sulle%20foreste%20%28Legge%20forestale%2C%20LFo%29.md) | Legge federale del 4 ottobre 1991 sulle foreste (Legge forestale, LFo) | LFo | 1993-01-01 | 2005-01-01 ([RU 2004 1633](https://fedlex.data.admin.ch/eli/oc/2004/200)) |
-| [921.01](921.01%20Ordinanza%20sulle%20foreste%20%28Ofo%29.md) | Ordinanza del 30 novembre 1992 sulle foreste (Ofo) | OFo | 1993-01-01 | 2005-01-01 ([RU 2004 3447](https://fedlex.data.admin.ch/eli/oc/2004/458)) |
+| [921.01](921.01%20Ordinanza%20sulle%20foreste%20%28Ofo%29.md) | Ordinanza del 30 novembre 1992 sulle foreste (Ofo) | OFo | 1993-01-01 | 2005-08-01 ([RU 2005 2695](https://fedlex.data.admin.ch/eli/oc/2005/464)) |
 | [921.552.1](921.552.1%20Ordinanza%20sul%20materiale%20di%20riproduzione%20forestale.md) | Ordinanza del 29 novembre 1994 sul materiale di riproduzione forestale |  | 1995-01-01 | 1995-01-01 ([RU 1995 231](https://fedlex.data.admin.ch/eli/oc/1995/231_231_231)) |
