@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -11,3 +11,4 @@
 | [952.0](952.0%20Legge%20federale%20sulle%20banche%20e%20le%20casse%20di%20risparmio%20%28Legge%20sulle%20banche%2C%20LBCR%29.md) | Legge federale dell'8 novembre 1934 sulle banche e le casse di risparmio (Legge sulle banche, LBCR) | LBCR | 1935-03-01 | 2005-01-01 ([RU 2004 1985](https://fedlex.data.admin.ch/eli/oc/2004/221)) |
 | [952.02](952.02%20Ordinanza%20sulle%20banche%20e%20le%20casse%20di%20risparmio%20%28Ordinanza%20sulle%20banche%2C%20OBCR%29%20%281972%29.md) | Ordinanza del 17 maggio 1972 sulle banche e le casse di risparmio (Ordinanza sulle banche, OBCR) | OBCR | 1972-07-01 | 2005-01-01 ([RU 2004 2875](https://fedlex.data.admin.ch/eli/oc/2004/355)) |
 | [952.721](952.721%20Regolamento%20della%20Commissione%20federale%20delle%20banche%20%28Reg-CFB%29.md) | Regolamento del 20 novembre 1997 della Commissione federale delle banche (Reg-CFB) | Reg-CFB | 1998-01-01 | 2003-07-01 ([RU 2003 2223](https://fedlex.data.admin.ch/eli/oc/2003/329)) |
+| [952.812.32](952.812.32%20Ordinanza%20dell%27Autorit%C3%A0%20federale%20di%20vigilanza%20sui%20mercati%20finanziari%20sul%20fallimento%20di%20banche%E2%80%A6.md) | Ordinanza dell'Autorità federale di vigilanza sui mercati finanziari del 30 giugno 2005 sul fallimento di banche e di commercianti di valori mobiliari (Ordinanza FINMA sul fallimento bancario, OFB-FINMA) | OFB-FINMA | 2005-08-01 | 2005-08-01 ([RU 2005 3539](https://fedlex.data.admin.ch/eli/oc/2005/508)) |
