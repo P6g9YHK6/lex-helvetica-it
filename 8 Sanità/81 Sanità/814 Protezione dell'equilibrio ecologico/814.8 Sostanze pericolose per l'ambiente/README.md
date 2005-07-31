@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -15,4 +15,5 @@
 | [814.812.34](814.812.34%20Ordinanza%20del%20DATEC%20concernente%20l%27autorizzazione%20speciale%20per%20l%27impiego%20di%20prodotti%E2%80%A6%20%28OASAOG%29%20%282005%29.md) | Ordinanza del DATEC del 28 giugno 2005 concernente l'autorizzazione speciale per l'impiego di prodotti fitosanitari nell'agricoltura, nell'orticoltura e nel giardinaggio (OASAOG) | OASAOG | 2005-08-01 | 2005-08-01 ([RU 2005 3461](https://fedlex.data.admin.ch/eli/oc/2005/501)) |
 | [814.812.35](814.812.35%20Ordinanza%20del%20DATEC%20concernente%20l%27autorizzazione%20speciale%20per%20l%27impiego%20di%20prodotti%E2%80%A6%20%28OASSP%29%20%282005%29.md) | Ordinanza del DATEC del 28 giugno 2005 concernente l'autorizzazione speciale per l'impiego di prodotti fitosanitari in settori particolari (OASSP) | OASSP | 2005-08-01 | 2005-08-01 ([RU 2005 3477](https://fedlex.data.admin.ch/eli/oc/2005/502)) |
 | [814.812.36](814.812.36%20Ordinanza%20del%20DATEC%20concernente%20l%27autorizzazione%20speciale%20per%20l%27impiego%20di%20prodotti%E2%80%A6%20%28OASEF%29%20%282005%29.md) | Ordinanza del DATEC del 28 giugno 2005 concernente l'autorizzazione speciale per l'impiego di prodotti fitosanitari nell'economia forestale (OASEF) | OASEF | 2005-08-01 | 2005-08-01 ([RU 2005 3493](https://fedlex.data.admin.ch/eli/oc/2005/503)) |
+| [814.812.37](814.812.37%20Ordinanza%20del%20DATEC%20concernente%20l%27autorizzazione%20speciale%20per%20l%27impiego%20di%20prodotti%E2%80%A6%20%28OASL%29.md) | Ordinanza del DATEC del 28 giugno 2005 concernente l'autorizzazione speciale per l'impiego di prodotti per la protezione del legno (OASL) | OASL | 2005-08-01 | 2005-08-01 ([RU 2005 3509](https://fedlex.data.admin.ch/eli/oc/2005/504)) |
 | [814.82](814.82%20Ordinanza%20relativa%20alla%20Convenzione%20di%20Rotterdam%20sulla%20procedura%20di%20assenso%E2%80%A6%20%28Ordinanza%20PIC%2C%20OPICChim%29.md) | Ordinanza del 10 novembre 2004 relativa alla Convenzione di Rotterdam sulla procedura di assenso preliminare in conoscenza di causa per taluni prodotti chimici nel commercio internazionale (Ordinanza PIC, OPICChim) | OPICChim | 2005-01-01 | 2005-08-01 ([RU 2005 2695](https://fedlex.data.admin.ch/eli/oc/2005/464)) |
