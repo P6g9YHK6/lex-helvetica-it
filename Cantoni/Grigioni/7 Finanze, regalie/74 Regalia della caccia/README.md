@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -18,3 +18,4 @@
 | [740.330](740.330%20Ordinanza%20cantonale%20sugli%20stambecchi%20%28OCStam%29.md) | Ordinanza cantonale sugli stambecchi | OCStam | 2005-01-01 | 2005-01-01 |
 | [740.350](740.350%20Ordinanza%20cantonale%20sui%20cani%20da%20caccia%20%28OCCC%29.md) | Ordinanza cantonale sui cani da caccia | OCCC | 2004-02-15 | 2004-02-15 |
 | [740.400](740.400%20Ordinanza%20di%20servizio%20per%20gli%20organi%20cantonali%20di%20vigilanza%20sulla%20caccia%20e%20sulla%20pesca%20%28OSCP%29.md) | Ordinanza di servizio per gli organi cantonali di vigilanza sulla caccia e sulla pesca | OSCP | 2002-01-01 | 2002-01-01 |
+| [740.500](740.500%20Regolamento%20per%20la%20Commissione%20per%20la%20caccia%20%28RCC%29.md) | Regolamento per la Commissione per la caccia | RCC | 2005-08-01 | 2005-08-01 |
