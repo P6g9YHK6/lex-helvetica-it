@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -10,8 +10,7 @@
 |---|---|---|---|---|
 | [814.01](814.01%20Legge%20federale%20sulla%20protezione%20dell%27ambiente%20%28Legge%20sulla%20protezione%20dell%27ambiente%2C%20LPAmb%29.md) | Legge federale del 7 ottobre 1983 sulla protezione dell'ambiente (Legge sulla protezione dell'ambiente, LPAmb) | LPAmb | 1985-01-01 | 2005-08-01 ([RU 2005 2293](https://fedlex.data.admin.ch/eli/oc/2005/388)) |
 | [814.011](814.011%20Ordinanza%20concernente%20l%27esame%20dell%27impatto%20sull%27ambiente%20%28OEIA%29.md) | Ordinanza del 19 ottobre 1988 concernente l'esame dell'impatto sull'ambiente (OEIA) | OEIA | 1989-01-01 | 2005-02-01 ([RU 2005 601](https://fedlex.data.admin.ch/eli/oc/2005/68)) |
-| [814.012](814.012%20Ordinanza%20sulla%20protezione%20contro%20gli%20incidenti%20rilevanti%20%28OPIR%29.md) | Ordinanza del 27 febbraio 1991 sulla protezione contro gli incidenti rilevanti (OPIR) | OPIR | 1991-04-01 | 2000-03-01 ([RU 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
-| [814.013](814.013%20Ordinanza%20sulle%20sostanze%20pericolose%20per%20l%27ambiente%20%28Ordinanza%20sulle%20sostanze%2C%20Osost%29.md) | Ordinanza del 9 giugno 1986 sulle sostanze pericolose per l'ambiente (Ordinanza sulle sostanze, Osost) | Osost | 1986-09-01 | 2004-09-01 ([RU 2004 4037](https://fedlex.data.admin.ch/eli/oc/2004/591)) |
+| [814.012](814.012%20Ordinanza%20sulla%20protezione%20contro%20gli%20incidenti%20rilevanti%20%28OPIR%29.md) | Ordinanza del 27 febbraio 1991 sulla protezione contro gli incidenti rilevanti (OPIR) | OPIR | 1991-04-01 | 2005-08-01 ([RU 2005 2695](https://fedlex.data.admin.ch/eli/oc/2005/464)) |
 | [814.014](814.014%20Ordinanza%20sugli%20emolumenti%20dell%27Ufficio%20federale%20dell%27ambiente%20%28Ordinanza%20sugli%20emolumenti%E2%80%A6.md) | Ordinanza del 3 giugno 2005 sugli emolumenti dell'Ufficio federale dell'ambiente (Ordinanza sugli emolumenti dell'UFAM, OE-UFAM) | OE-UFAM | 2005-08-01 | 2005-08-01 ([RU 2005 2603](https://fedlex.data.admin.ch/eli/oc/2005/449)) |
 | [814.018](814.018%20Ordinanza%20relativa%20alla%20tassa%20d%27incentivazione%20sui%20composti%20organici%20volatili%20%28OCOV%29.md) | Ordinanza del 12 novembre 1997 relativa alla tassa d'incentivazione sui composti organici volatili (OCOV) | OCOV | 1998-01-01 | 2002-12-01 ([RU 2002 3117](https://fedlex.data.admin.ch/eli/oc/2002/457)) |
 | [814.018.21](814.018.21%20Ordinanza%20del%20DATEC%20sull%27indennit%C3%A0%20versata%20ai%20Cantoni%20per%20il%20loro%20sostegno%20nell%27esecuzione%E2%80%A6.md) | Ordinanza del DATEC del 15 febbraio 2000 sull'indennità versata ai Cantoni per il loro sostegno nell'esecuzione dell'ordinanza relativa alla tassa d'incentivazione sui composti organici volatili |  | 2000-03-01 | 2000-03-01 ([RU 2000 986](https://fedlex.data.admin.ch/eli/oc/2000/149)) |
