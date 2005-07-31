@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [421.020](421.020%20Ordinanza%20per%20l%27organizzazione%20di%20classi%20ridotte.md) | Ordinanza per l'organizzazione di classi ridotte |  | 2004-10-01 | 2004-10-01 |
 | [421.050](421.050%20Ordinanza%20concernente%20il%20Servizio%20psicologico%20scolastico%20nel%20Cantone%20dei%20Grigioni.md) | Ordinanza concernente il Servizio psicologico scolastico nel Cantone dei Grigioni |  | 2004-03-01 | 2004-03-01 |
 | [421.070](421.070%20Ordinanza%20sull%27eleggibilit%C3%A0%20di%20personale%20insegnante%20di%20classe%20ridotta%2C%20scuola%20di%20avviamento%20pratico%E2%80%A6.md) | Ordinanza sull'eleggibilità di personale insegnante di classe ridotta, scuola di avviamento pratico, scuola secondaria e di materie specifiche |  | 2001-08-01 | 2001-08-01 |
+| [421.080](421.080%20Ordinanza%20sullo%20stipendio%20degli%20insegnanti%20di%20scuola%20popolare%20e%20di%20scuola%20dell%27infanzia%20nel%E2%80%A6%20%28OSIns%29.md) | Ordinanza sullo stipendio degli insegnanti di scuola popolare e di scuola dell'infanzia nel Cantone dei Grigioni | OSIns | 2005-08-01 | 2005-08-01 |
 | [421.090](421.090%20Disposizioni%20di%20attuazione%20concernenti%20la%20concessione%20e%20il%20sussidiamento%20dei%20congedi%20ai%20fini%E2%80%A6.md) | Disposizioni di attuazione concernenti la concessione e il sussidiamento dei congedi ai fini della formazione permanente dei maestri delle scuole popolari |  | 1991-08-01 | 1991-08-01 |
 | [421.150](421.150%20Adesione%20del%20Cantone%20dei%20Grigioni%20al%20concordato%20sulla%20coordinazione%20scolastica.md) | Adesione del Cantone dei Grigioni al concordato sulla coordinazione scolastica |  | 1972-10-02 | 1972-10-02 |
 | [421.160](421.160%20Concordato%20sulla%20coordinazione%20scolastica.md) | Concordato sulla coordinazione scolastica |  | 1971-06-09 | 1971-06-09 |
@@ -24,5 +25,6 @@
 | [421.350](421.350%20Ordinanza%20sul%20perfezionamento%20e%20l%27aggiornamento%20permanente%20del%20personale%20insegnante%20della%20scuola%E2%80%A6.md) | Ordinanza sul perfezionamento e l'aggiornamento permanente del personale insegnante della scuola popolare e della scuola dell'infanzia |  | 2001-08-01 | 2001-08-01 |
 | [421.400](421.400%20Ordinanza%20sulle%20ispezioni%20scolastiche%20nel%20Cantone%20dei%20Grigioni.md) | Ordinanza sulle ispezioni scolastiche nel Cantone dei Grigioni |  | 2004-08-01 | 2004-08-01 |
 | [421.600](421.600%20Ordinanza%20sulle%20prestazioni%20assicurative%20per%20scolare%20e%20scolari%20e%20per%20il%20personale%20insegnante.md) | Ordinanza sulle prestazioni assicurative per scolare e scolari e per il personale insegnante |  | 2001-08-01 | 2001-08-01 |
+| [421.800](421.800%20Ordinanza%20sul%20servizio%20medico%20scolastico.md) | Ordinanza sul servizio medico scolastico |  | 2005-08-01 | 2005-08-01 |
 | [421.850](421.850%20Ordinanza%20sul%20servizio%20dentistico%20scolastico.md) | Ordinanza sul servizio dentistico scolastico |  | 2002-05-21 | 2002-05-21 |
 | [421.900](421.900%20Ordinanza%20sul%20promovimento%20linguistico%20di%20bambini%20alloglotti%20nelle%20scuole%20dell%27infanzia%20e%20nelle%E2%80%A6.md) | Ordinanza sul promovimento linguistico di bambini alloglotti nelle scuole dell'infanzia e nelle scuole popolari del Cantone dei Grigioni |  | 2001-04-24 | 2001-04-24 |
