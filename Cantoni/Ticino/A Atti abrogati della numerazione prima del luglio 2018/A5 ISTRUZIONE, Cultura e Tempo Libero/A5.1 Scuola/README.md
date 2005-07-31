@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -20,6 +20,7 @@
 | [5.1.7.3](5.1.7.3%20Regolamento%20concernente%20i%20comprensori%20di%20frequenza%20dei%20licei%20cantonali.md) | Regolamento concernente i comprensori di frequenza dei licei cantonali |  | 2004-09-01 | 2004-09-01 |
 | [5.1.7.3.1](5.1.7.3.1%20Regolamento%20concernente%20il%20riconoscimento%20degli%20attestati%20liceali%20di%20maturit%C3%A0%20%28RRM%29.md) | Regolamento concernente il riconoscimento degli attestati liceali di maturità | RRM | 1995-08-01 | 2004-04-01 |
 | [5.1.7.3.2](5.1.7.3.2%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20d%27insegnamento%20per%20i%20licei.md) | Regolamento concernente il riconoscimento dei diplomi d'insegnamento per i licei |  | 1998-08-01 | 1998-08-01 |
+| [5.1.7.4](5.1.7.4%20Regolamento%20della%20Scuola%20cantonale%20di%20commercio.md) | Regolamento della Scuola cantonale di commercio |  | 2005-08-01 | 2005-08-01 |
 | [5.1.8.1](5.1.8.1%20Convenzione%20intercantonale%20sui%20contributi%20dei%20Cantoni%20alle%20spese%E2%80%A6%20%28Convenzione%20sulle%20tasse%20scolastiche%29.md) | Convenzione intercantonale sui contributi dei Cantoni alle spese per l’insegnamento professionale | Convenzione sulle tasse scolastiche | 2002-08-01 | 2002-08-01 |
 | [5.1.8.1.1](5.1.8.1.1%20Decreto%20legislativo%20concernente%20l%E2%80%99adesione%20alla%20nuova%E2%80%A6%20%28Convenzione%20sulle%20scuole%20professionali%29.md) | Decreto legislativo concernente l’adesione alla nuova Convenzione intercantonale sui contributi dei Cantoni alle spese per l’insegnamento professionale (Convenzione sulle scuole professionali) |  | 2002-08-01 | 2002-08-01 |
 | [5.1.8.3.1](5.1.8.3.1%20Decreto%20legislativo%20concernente%20la%20ratifica%20della%20Convenzione%2C%20rispettivamente%2C%20tra%20il%20Cantone%E2%80%A6.md) | Decreto legislativo concernente la ratifica della Convenzione del 14 maggio 2002, rispettivamente del 30 aprile 2002, tra il Cantone Ticino e il Cantone dei Grigioni sulla frequenza delle scuole medie superiori e delle scuole professionali secondarie e superiori del Ticino da parte di allievi provenienti dal Moesano |  | 2002-09-01 | 2002-09-01 |
