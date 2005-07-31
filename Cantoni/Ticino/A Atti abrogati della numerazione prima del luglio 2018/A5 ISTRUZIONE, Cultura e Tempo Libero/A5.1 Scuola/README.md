@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -20,6 +20,7 @@
 | [5.1.7.3](5.1.7.3%20Regolamento%20concernente%20i%20comprensori%20di%20frequenza%20dei%20licei%20cantonali.md) | Regolamento concernente i comprensori di frequenza dei licei cantonali |  | 2004-09-01 | 2004-09-01 |
 | [5.1.7.3.1](5.1.7.3.1%20Regolamento%20concernente%20il%20riconoscimento%20degli%20attestati%20liceali%20di%20maturit%C3%A0%20%28RRM%29.md) | Regolamento concernente il riconoscimento degli attestati liceali di maturità | RRM | 1995-08-01 | 2004-04-01 |
 | [5.1.7.3.2](5.1.7.3.2%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20d%27insegnamento%20per%20i%20licei%20--%205.1.8.4.2.md) | Regolamento concernente il riconoscimento dei diplomi d'insegnamento per i licei --> 5.1.8.4.2 |  | 1998-08-01 | 1998-08-01 |
+| [5.1.7.4](5.1.7.4%20Regolamento%20della%20Scuola%20cantonale%20di%20commercio.md) | Regolamento della Scuola cantonale di commercio |  | 2005-08-01 | 2005-08-01 |
 | [5.1.8.1](5.1.8.1%20Accordo%20intercantonale%20sui%20contributi%20alle%20spese%E2%80%A6%20%28Accordo%20sulle%20scuole%20professionali%20di%20base%2C%20ASPr%29.md) | Accordo intercantonale sui contributi alle spese di formazione nelle scuole professionali di base | Accordo sulle scuole professionali di base, ASPr | 2002-08-01 | 2002-08-01 |
 | [5.1.8.1.1](5.1.8.1.1%20Decreto%20legislativo%20concernente%20la%20ratifica%20del%20nuovo%20Accordo%20intercantonale%20sui%20contributi%20alle%E2%80%A6.md) | Decreto legislativo concernente la ratifica del nuovo Accordo intercantonale sui contributi alle spese di formazione nelle scuole professionali di base (Accordo sulle scuole professionali di base, ASPr), del 22 giugno 2006 --> 5.2.3.1.1 |  | 2002-08-01 | 2002-08-01 |
 | [5.1.8.3.1](5.1.8.3.1%20Decreto%20legislativo%20concernente%20la%20ratifica%20della%20Convenzione%20dell%E2%80%9911%20dicembre%202007%E2%80%A6.md) | Decreto legislativo concernente la ratifica della Convenzione dell’11 dicembre 2007, rispettivamente del 18 dicembre 2007, tra il Cantone Ticino e il Cantone dei Grigioni, sulla frequenza delle scuole medie superiori e delle scuole professionali di base e specializzate superiori del Ticino da parte di allievi provenienti dal Grigioni Italiano |  | 2002-09-01 | 2002-09-01 |
