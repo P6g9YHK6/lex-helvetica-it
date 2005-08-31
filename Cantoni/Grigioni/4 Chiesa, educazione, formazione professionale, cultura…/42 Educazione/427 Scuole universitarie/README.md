@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [427.100](427.100%20Adesione%20del%20Cantone%20dei%20Grigioni%20alla%20Convenzione%20universitaria%20intercantonale.md) | Adesione del Cantone dei Grigioni alla Convenzione universitaria intercantonale del 20 febbraio 1997 |  | 1998-05-05 | 1998-05-05 |
-| [427.110](427.110%20Accordo%20intercantonale%20sulle%20universit%C3%A0.md) | Accordo intercantonale sulle università |  | 1998-05-05 | 1998-05-05 |
+| [427.110](427.110%20Accordo%20intercantonale%20sulle%20universit%C3%A0.md) | Accordo intercantonale sulle università |  | 1998-05-05 | 2005-09-01 |
 | [427.230](427.230%20Ordinanza%20sul%20Consiglio%20di%20scuola%20universitaria%20della%20Scuola%20universitaria%20pedagogica.md) | Ordinanza sul Consiglio di scuola universitaria della Scuola universitaria pedagogica |  | 2003-08-01 | 2003-08-01 |
 | [427.240](427.240%20Ordinanza%20sulle%20formazioni%20e%20sugli%20esami%20presso%20l%27Alta%20scuola%20pedagogica%20%28OFormazione%29.md) | Ordinanza sulle formazioni e sugli esami presso l'Alta scuola pedagogica | OFormazione | 2004-06-01 | 2004-06-01 |
 | [427.500](427.500%20Legge%20sulla%20Scuola%20universitaria%20per%20la%20tecnica%20e%20l%27economia%20%28LUTE%29.md) | Legge sulla Scuola universitaria per la tecnica e l'economia | LUTE | 2004-12-08 | 2004-12-08 |
