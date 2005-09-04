@@ -2,14 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
+![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [748.0](748.0%20Legge%20federale%20sulla%20navigazione%20aerea%20%28LNA%29.md) | Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA) | LNA | 1950-06-15 | 2004-09-01 ([RU 2004 3867](https://fedlex.data.admin.ch/eli/oc/2004/534)) |
-| [748.01](748.01%20Ordinanza%20sulla%20navigazione%20aerea%20%28ONA%29.md) | Ordinanza del 14 novembre 1973 sulla navigazione aerea (ONA) | ONA | 1974-01-01 | 2003-09-15 ([RU 2003 3384](https://fedlex.data.admin.ch/eli/oc/2003/473)) |
+| [748.01](748.01%20Ordinanza%20sulla%20navigazione%20aerea%20%28ONA%29.md) | Ordinanza del 14 novembre 1973 sulla navigazione aerea (ONA) | ONA | 1974-01-01 | 2005-09-05 ([RU 2005 4243](https://fedlex.data.admin.ch/eli/oc/2005/556)) |
 | [748.111.1](748.111.1%20Ordinanza%20concernente%20la%20salvaguardia%20della%20sovranit%C3%A0%20sullo%20spazio%20aereo%20%28OSS%29.md) | Ordinanza del 23 marzo 2005 concernente la salvaguardia della sovranità sullo spazio aereo (OSS) | OSS | 2005-05-01 | 2005-05-01 ([RU 2005 1757](https://fedlex.data.admin.ch/eli/oc/2005/284)) |
 | [748.112.11](748.112.11%20Ordinanza%20sulle%20tasse%20dell%27Ufficio%20federale%20dell%27aviazione%20civile%20%28OTA%29.md) | Ordinanza del 25 settembre 1989 sulle tasse dell'Ufficio federale dell'aviazione civile (OTA) | OTA | 1990-01-01 | 2005-08-01 ([RU 2005 2695](https://fedlex.data.admin.ch/eli/oc/2005/464)) |
 | [748.121.11](748.121.11%20Ordinanza%20concernente%20le%20norme%20di%20circolazione%20per%20aeromobili%20%28ONCA%29.md) | Ordinanza concernente le norme di circolazione per aeromobili (ONCA) | ONCA | 1981-09-01 | 2001-01-01 ([RU 2001 511](https://fedlex.data.admin.ch/eli/oc/2001/103)) |
@@ -33,4 +33,5 @@
 | [748.222.1](748.222.1%20Regolamento%20del%20DATEC%20concernente%20le%20licenze%20del%20personale%20aeronavigante%20%28RPA%29.md) | Regolamento del DATEC concernente le licenze del personale aeronavigante (RPA) | RPA | 1975-05-01 | 2005-07-01 ([RU 2005 2523](https://fedlex.data.admin.ch/eli/oc/2005/432)) |
 | [748.222.2](748.222.2%20Ordinanza%20concernente%20le%20licenze%20JAR-FCL%20per%20piloti%20d%E2%80%99aeroplano%20e%20d%E2%80%99elicottero%20%28OJAR-FCL%29.md) | Ordinanza concernente le licenze JAR-FCL per piloti d’aeroplano e d’elicottero (OJAR-FCL) | OJAR-FCL | 1999-05-01 | 2000-01-01 ([RU 2000 23](https://fedlex.data.admin.ch/eli/oc/2000/8)) |
 | [748.222.4](748.222.4%20Ordinanza%20sulla%20certificazione%20di%20dispositivi%20di%20addestramento%20%28OJAR-STD%29.md) | Ordinanza sulla certificazione di dispositivi di addestramento (OJAR-STD) | OJAR-STD | 2003-05-15 | 2003-05-15 ([RU 2003 1139](https://fedlex.data.admin.ch/eli/oc/2003/194)) |
+| [748.411](748.411%20Ordinanza%20sul%20trasporto%20aereo%20%28OTrA%29.md) | Ordinanza del 17 agosto 2005 sul trasporto aereo (OTrA) | OTrA | 2005-09-05 | 2005-09-05 ([RU 2005 4243](https://fedlex.data.admin.ch/eli/oc/2005/556)) |
 | [748.941](748.941%20Ordinanza%20sulle%20categorie%20speciali%20di%20aeromobili%20%28OACS%29.md) | Ordinanza sulle categorie speciali di aeromobili (OACS) | OACS | 1995-01-01 | 2001-06-01 ([RU 2001 1392](https://fedlex.data.admin.ch/eli/oc/2001/195)) |
