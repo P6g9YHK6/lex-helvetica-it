@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
 
 ## Atti
 
@@ -38,5 +38,6 @@
 | [0.822.726.0](0.822.726.0%20Convenzione%20n.%20160%20concernente%20le%20statistiche%20del%20lavoro%20%281985%29.md) | Convenzione n. 160 del 25 giugno 1985 concernente le statistiche del lavoro |  | 1988-05-07 | 2005-03-24 ([RU 2005 2243](https://fedlex.data.admin.ch/eli/oc/2005/378)) |
 | [0.822.726.2](0.822.726.2%20Convenzione%20n.%20162%20relativa%20alla%20sicurezza%20nell%27utilizzazione%20dell%27amianto%20%281986%29.md) | Convenzione n. 162 del 24 giugno 1986 relativa alla sicurezza nell'utilizzazione dell'amianto |  | 1993-06-16 | 2004-11-12 ([RU 2005 1779](https://fedlex.data.admin.ch/eli/oc/2005/293)) |
 | [0.822.726.3](0.822.726.3%20Convenzione%20n.%20163%20relativa%20al%20miglioramento%20delle%20condizioni%20di%20vita%20della%20gente%20di%20mare%E2%80%A6%20%281987%29.md) | Convenzione n. 163 dell'8 ottobre 1987 relativa al miglioramento delle condizioni di vita della gente di mare, in mare e nei porti |  | 1990-11-15 | 2005-09-07 ([RU 2005 5017](https://fedlex.data.admin.ch/eli/oc/2005/694)) |
+| [0.822.727.2](0.822.727.2%20Convenzione%20n.%20172%20concernente%20le%20condizioni%20di%20lavoro%20negli%20alberghi%2C%20ristoranti%20e%20esercizi%E2%80%A6%20%281991%29.md) | Convenzione n. 172 del 25 giugno 1991 concernente le condizioni di lavoro negli alberghi, ristoranti e esercizi pubblici affini |  | 1995-02-15 | 2005-09-07 ([RU 2005 5019](https://fedlex.data.admin.ch/eli/oc/2005/695)) |
 | [0.822.727.3](0.822.727.3%20Convenzione%20n.%20173%20concernente%20la%20protezione%20dei%20crediti%20dei%20lavoratori%20in%20caso%20d%27insolvenza%E2%80%A6%20%281992%29.md) | Convenzione n. 173 del 25 giugno 1992 concernente la protezione dei crediti dei lavoratori in caso d'insolvenza del loro datore di lavoro |  | 1996-06-16 | 2001-09-27 ([RU 2002 456](https://fedlex.data.admin.ch/eli/oc/2002/103)) |
 | [0.822.728.2](0.822.728.2%20Convenzione%20n.%20182%20concernente%20il%20divieto%20delle%20forme%20pi%C3%B9%20manifeste%20di%20sfruttamento%E2%80%A6%20%281999%29.md) | Convenzione n. 182 del 17 giugno 1999 concernente il divieto delle forme più manifeste di sfruttamento del fanciullo sul lavoro e l'azione immediata volta alla loro abolizione |  | 2001-06-28 | 2004-09-01 ([RU 2005 1781](https://fedlex.data.admin.ch/eli/oc/2005/294)) |
