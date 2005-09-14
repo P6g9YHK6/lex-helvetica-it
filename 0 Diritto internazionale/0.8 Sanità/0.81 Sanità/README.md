@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 83](https://img.shields.io/badge/Atti-83-A3261F)
+![Atti: 84](https://img.shields.io/badge/Atti-84-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
+| [0.810](0.810%20Medicina%20e%20dignit%C3%A0%20dell%27essere%20umano/) | Medicina e dignità dell'essere umano | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.810%20Medicina%20e%20dignit%C3%A0%20dell%27essere%20umano/0.810.1%20Costituzione%20dell%27Organizzazione%20mondiale%20della%20sanit%C3%A0%20%281946%29.md">0.810.1</a> Costituzione dell&#x27;Organizzazione mondiale della sanità del 22 luglio 1946</details> |
 | [0.811](0.811%20Professioni%20sanitarie/) | Professioni sanitarie | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="0.811%20Professioni%20sanitarie/0.811.1%20Medici%2C%20medici%20dentisti%2C%20farmacisti%20e%20veterinari/">0.811.1</a> Medici, medici dentisti, farmacisti e veterinari (6)</details> |
 | [0.812](0.812%20Sostanze%20terapeutiche/) | Sostanze terapeutiche. Materiale medico e di laboratorio | <details><summary>20 atti, mostra il contenuto</summary>📂 <a href="0.812%20Sostanze%20terapeutiche/0.812.1%20Sostanze%20terapeutiche/">0.812.1</a> Sostanze terapeutiche (16)<br>📂 <a href="0.812%20Sostanze%20terapeutiche/0.812.2%20Farmacopea/">0.812.2</a> Farmacopea (2)<br>📂 <a href="0.812%20Sostanze%20terapeutiche/0.812.3%20Materiale%20medico%20e%20di%20laboratorio/">0.812.3</a> Materiale medico e di laboratorio (2)</details> |
 | [0.814](0.814%20Protezione%20dell%27equilibrio%20ecologico/) | Protezione dell'equilibrio ecologico | <details><summary>44 atti, mostra il contenuto</summary>📂 <a href="0.814%20Protezione%20dell%27equilibrio%20ecologico/0.814.0%20In%20generale/">0.814.0</a> In generale (14)<br>📂 <a href="0.814%20Protezione%20dell%27equilibrio%20ecologico/0.814.2%20Igiene%20dell%27acqua/">0.814.2</a> Igiene dell&#x27;acqua (20)<br>📂 <a href="0.814%20Protezione%20dell%27equilibrio%20ecologico/0.814.3%20Igiene%20dell%27atmosfera/">0.814.3</a> Igiene dell&#x27;atmosfera (8)<br>📂 <a href="0.814%20Protezione%20dell%27equilibrio%20ecologico/0.814.5%20Radioprotezione/">0.814.5</a> Radioprotezione (1)<br>📂 <a href="0.814%20Protezione%20dell%27equilibrio%20ecologico/0.814.8%20Prodotti%20chimici/">0.814.8</a> Prodotti chimici (1)</details> |
