@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 144](https://img.shields.io/badge/Atti-144-A3261F)
+![Atti: 145](https://img.shields.io/badge/Atti-145-A3261F)
 
 ## Atti
 
@@ -68,6 +68,7 @@
 | [0.748.127.194.541](0.748.127.194.541%20Accordo%20concernente%20i%20servizi%20aerei%20con%20l%27Italia%20%281956%29.md) | Accordo del 4 giugno 1956 concernente i servizi aerei tra la Svizzera e l'Italia |  | 1958-05-31 | 1958-05-31 ([RU 1957 443](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.127.194.542](0.748.127.194.542%20Accordo%20con%20la%20Repubblica%20italiana%20concernente%20alcuni%20servizi%20aerei%20non%20di%20linea%20%281986%29.md) | Accordo del 27 ottobre 1986 tra la Confederazione Svizzera e la Repubblica italiana concernente alcuni servizi aerei non di linea |  | 1990-03-23 | 1990-03-23 ([RU 1991 234](https://fedlex.data.admin.ch/eli/oc/1991/234_234_234)) |
 | [0.748.127.194.58](0.748.127.194.58%20Accordo%20con%20il%20Governo%20della%20Giamaica%20concernente%20i%20trasporti%20aerei%20regolari%20%281974%29.md) | Accordo del 7 novembre 1974 tra la Confederazione Svizzera e il Governo della Giamaica concernente i trasporti aerei regolari |  | 1976-05-03 | 1976-05-03 ([RU 1976 1466](https://fedlex.data.admin.ch/eli/oc/1976/1466_1466_1466)) |
+| [0.748.127.194.67](0.748.127.194.67%20Accordo%20con%20il%20Governo%20del%20Regno%20Hascemita%20di%20Giordania%20concernente%20il%20traffico%20aereo%20%28con%20all.%29.md) | Accordo del 28 aprile 2003 tra il Consiglio federale svizzero e il Governo del Regno Hascemita di Giordania concernente il traffico aereo (con all.) |  | 2005-09-18 | 2005-09-18 ([RU 2006 1169](https://fedlex.data.admin.ch/eli/oc/2006/212)) |
 | [0.748.127.194.70](0.748.127.194.70%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Kazakistan%20concernente%20il%20traffico%20aereo%20di%20linea%20%281993%29.md) | Accordo del 5 agosto 1993 tra il Consiglio federale svizzero e il Governo della Repubblica del Kazakistan concernente il traffico aereo di linea (con allegato) |  | 1997-08-12 | 1997-08-12 ([RU 2001 1584](https://fedlex.data.admin.ch/eli/oc/2001/234)) |
 | [0.748.127.194.81](0.748.127.194.81%20Accordo%20con%20il%20Governo%20della%20Repubblica%20popolare%20del%20Laos%20concernente%20il%20traffico%20aereo%E2%80%A6%20%28con%20all.%29.md) | Accordo del 15 dicembre 1999 tra la Confederazione Svizzera e il Governo della Repubblica popolare del Laos concernente il traffico aereo di linea (con all.) |  | 2004-12-27 | 2004-12-27 ([RU 2005 357](https://fedlex.data.admin.ch/eli/oc/2005/47)) |
 | [0.748.127.194.87](0.748.127.194.87%20Accordo%20con%20la%20Repubblica%20di%20Lettonia%20concernente%20il%20traffico%20aereo%20di%20linea%20%281993%29.md) | Accordo del 21 maggio 1993 tra la Confederazione Svizzera e la Repubblica di Lettonia concernente il traffico aereo di linea (con allegato) |  | 1997-04-16 | 1997-04-16 ([RU 2001 1915](https://fedlex.data.admin.ch/eli/oc/2001/294)) |
