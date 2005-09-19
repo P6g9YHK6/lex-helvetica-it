@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
+![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
 
 ## Atti
 
@@ -32,4 +32,5 @@
 | [0.211.222.1](0.211.222.1%20Convenzione%20relativa%20all%27accertamento%20della%20filiazione%20materna%20dei%20figli%20nati%20fuori%20matrimonio%20%281962%29.md) | Convenzione del 12 settembre 1962 relativa all'accertamento della filiazione materna dei figli nati fuori matrimonio |  | 1964-04-23 | 1964-04-23 ([RU 1988 755](https://fedlex.data.admin.ch/eli/oc/1988/755_755_755)) |
 | [0.211.230.01](0.211.230.01%20Convenzione%20europea%20sul%20riconoscimento%20e%20l%27esecuzione%20delle%20decisioni%20in%20materia%20di%20affidamento%E2%80%A6%20%281980%29.md) | Convenzione europea del 20 maggio 1980 sul riconoscimento e l'esecuzione delle decisioni in materia di affidamento di minori e sul ristabilimento dell'affidamento |  | 1984-01-01 | 1994-08-01 ([RU 1994 1793](https://fedlex.data.admin.ch/eli/oc/1994/1793_1793_1793)) |
 | [0.211.230.02](0.211.230.02%20Convenzione%20sugli%20aspetti%20civili%20del%20rapimento%20internazionale%20dei%20minori%20%28con%20all.%20e%20lista%29.md) | Convenzione del 25 ottobre 1980 sugli aspetti civili del rapimento internazionale dei minori (con all. e lista) |  | 1984-01-01 | 2004-04-28 ([RU 2004 3881](https://fedlex.data.admin.ch/eli/oc/2004/539)) |
+| [0.211.231.01](0.211.231.01%20Convenzione%20concernente%20la%20competenza%20delle%20autorit%C3%A0%20e%20la%20legge%20applicabile%20in%20materia%E2%80%A6%20%281961%29.md) | Convenzione del 5 ottobre 1961 concernente la competenza delle autorità e la legge applicabile in materia di protezione di minorenni |  | 1969-02-04 | 2005-09-20 ([RU 2005 4759](https://fedlex.data.admin.ch/eli/oc/2005/629)) |
 | [0.211.231.022](0.211.231.022%20Dichiarazione%20con%20la%20Germania%20sulla%20corrispondenza%20in%20materia%20di%20tutela%20%281914%29.md) | Dichiarazione del 26 giugno 1914 fra la Svizzera e la Germania sulla corrispondenza in materia di tutela |  | 1914-10-01 | 1914-10-01 ([RU 30 263](https://fedlex.data.admin.ch/eli/oc/30/277_275_263)) |
