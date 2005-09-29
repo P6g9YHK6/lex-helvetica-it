@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [5.2.1.1.5](5.2.1.1.5%20Decreto%20legislativo%20concernente%20la%20sottoscrizione%20della%20Convenzione%20tra%20il%20Cantone%20Ticino%E2%80%A6.md) | Decreto legislativo concernente la sottoscrizione della Convenzione tra il Cantone Ticino e il Centro svizzero di formazione per il personale dei penitenziari, relativa al contributo finanziario annuale che il Canton Ticino deve versare al Centro svizzero di formazione |  | 1998-06-12 | 1998-06-12 |
 | [5.2.2.3](5.2.2.3%20Regolamento%20delle%20Scuole%20d%E2%80%99arti%20e%20mestieri.md) | Regolamento delle Scuole d’arti e mestieri |  | 2003-11-25 | 2003-11-25 |
 | [5.2.2.4](5.2.2.4%20Regolamento%20delle%20Scuole%20specializzate%20superiori%20di%20tecnica.md) | Regolamento delle Scuole specializzate superiori di tecnica |  | 2003-11-25 | 2003-11-25 |
+| [5.2.2.5](5.2.2.5%20Regolamento%20delle%20Scuole%20medie%20di%20commercio%20e%20delle%20Scuole%20professionali%20commerciali.md) | Regolamento delle Scuole medie di commercio e delle Scuole professionali commerciali |  | 2005-09-30 | 2005-09-30 |
 | [5.2.2.6](5.2.2.6%20Convenzione%20tra%20la%20Repubblica%20e%20Cantone%20del%20Ticino%20e%20il%20Conservatorio%20della%20Svizzera%20italiana%E2%80%A6.md) | Convenzione tra la Repubblica e Cantone del Ticino e il Conservatorio della Svizzera italiana concernente il sussidio cantonale alla sezione professionale dell’Istituto |  | 2002-07-12 | 2002-07-12 |
 | [5.2.2.6.1](5.2.2.6.1%20Decreto%20legislativo%20concernente%20la%20modifica%20della%20convenzione%20di%20sussidio%20del%20Conservatorio%E2%80%A6.md) | Decreto legislativo concernente la modifica della convenzione di sussidio del Conservatorio della Svizzera italiana |  | 2002-07-12 | 2002-07-12 |
 | [5.2.2.7](5.2.2.7%20Decreto%20legislativo%20concernente%20la%20modifica%20della%20convenzione%20di%20sussidio%20del%20Conservatorio%E2%80%A6.md) | Decreto legislativo concernente la modifica della convenzione di sussidio del Conservatorio della Svizzera italiana |  | 2002-07-12 | 2002-07-12 |
