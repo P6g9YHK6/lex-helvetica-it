@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
@@ -25,3 +25,4 @@
 | [412.101.61](412.101.61%20Ordinanza%20del%20DEFR%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29%20%282005%29.md) | Ordinanza del DEFR dell' 11 marzo 2005 concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2005-04-01 | 2005-04-01 ([RU 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale%20%281998%29.md) | Ordinanza del 30 novembre 1998 sulla maturità professionale |  | 1999-01-01 | 2005-01-01 ([RU 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
 | [412.104.7](412.104.7%20Ordinanza%20concernente%20l%27Istituto%20pedagogico%20svizzero%20di%20formazione%20professionale.md) | Ordinanza del 7 settembre 1983 concernente l'Istituto pedagogico svizzero di formazione professionale |  | 1983-10-01 | 2001-04-01 ([RU 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
+| [412.106.1](412.106.1%20Ordinanza%20sull%27Istituto%20universitario%20federale%20per%20la%20formazione%20professionale%20%28Ordinanza%20IUFFP%29%20%282005%29.md) | Ordinanza del 14 settembre 2005 sull'Istituto universitario federale per la formazione professionale (Ordinanza IUFFP) |  | 2005-09-30 | 2005-09-30 ([RU 2005 4607](https://fedlex.data.admin.ch/eli/oc/2005/600)) |
