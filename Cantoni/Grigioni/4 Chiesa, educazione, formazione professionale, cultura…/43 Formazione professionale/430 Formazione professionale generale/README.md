@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
@@ -18,6 +18,7 @@
 | [430.050](430.050%20Ordinanza%20concernente%20la%20Commissione%20cantonale%20per%20la%20formazione%20professionale.md) | Ordinanza concernente la Commissione cantonale per la formazione professionale |  | 2004-07-01 | 2004-07-01 |
 | [430.100](430.100%20Ordinanza%20sulla%20formazione%20professionale%20e%20sulle%20offerte%20di%20formazione%20continua%20%28OFPFC%29.md) | Ordinanza sulla formazione professionale e sulle offerte di formazione continua | OFPFC | 2005-01-01 | 2005-01-01 |
 | [430.150](430.150%20Regolamento%20sugli%20esami%20di%20fine%20tirocinio%20nelle%20professioni%20artigiane%20e%20industriali.md) | Regolamento sugli esami di fine tirocinio nelle professioni artigiane e industriali |  | 2004-08-15 | 2004-08-15 |
+| [430.200](430.200%20Ordinanza%20concernente%20la%20formazione%20e%20l%27insegnamento%20professionale%2C%20la%20pratica%20e%20l%E2%80%99esame%20di%20fine%E2%80%A6.md) | Ordinanza concernente la formazione e l'insegnamento professionale, la pratica e l’esame di fine tirocinio di assistente d'albergo e di ristorazione |  | 2005-10-01 | 2005-10-01 |
 | [430.450](430.450%20Ordinanza%20sull%27erogazione%20di%20sussidi%20a%20case%20dell%27apprendista%20e%20a%20pensionati%20d%27istituzioni%E2%80%A6.md) | Ordinanza sull'erogazione di sussidi a case dell'apprendista e a pensionati d'istituzioni di pretirocinio nel Cantone dei Grigioni |  | 1998-10-27 | 1998-10-27 |
 | [430.470](430.470%20Contributo%20dei%20partecipanti%20ai%20corsi%20per%20maestri%20di%20tirocinio.md) | Contributo dei partecipanti ai corsi per maestri di tirocinio |  | 1996-01-01 | 1996-01-01 |
 | [430.475](430.475%20Contributo%20delle%20partecipanti%20ai%20corsi%20per%20maestre%20di%20tirocinio%20d%27economia%20domestica.md) | Contributo delle partecipanti ai corsi per maestre di tirocinio d'economia domestica |  | 1996-01-01 | 1996-01-01 |
