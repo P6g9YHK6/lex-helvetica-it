@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
@@ -16,6 +16,7 @@
 | [0.916.118.1](0.916.118.1%20Accordo%20internazionale%20del%201993%20sul%20cacao%20%28con%20All.%29.md) | Accordo internazionale del 1993 sul cacao, del 16 luglio 1993 (con All.) |  | 1994-06-17 | 2001-10-01 ([RU 1996 60](https://fedlex.data.admin.ch/eli/oc/1996/60_60_60)) |
 | [0.916.125](0.916.125%20Accordo%20che%20stabilisce%20il%20mandato%20del%20Gruppo%20di%20studio%20internazionale%20della%20iuta%202001%20%28con%20all.%29.md) | Accordo del 13 marzo 2001 che stabilisce il mandato del Gruppo di studio internazionale della iuta 2001 (con all.) |  | 2002-01-01 | 2002-01-01 ([RU 2006 339](https://fedlex.data.admin.ch/eli/oc/2006/55)) |
 | [0.916.148](0.916.148%20Accordo%20che%20istituisce%20l%27Organizzazione%20internazionale%20della%20vigna%20e%20del%20vino%20%28con%20all.%29.md) | Accordo del 3 aprile 2001 che istituisce l'Organizzazione internazionale della vigna e del vino (con all.) |  | 2004-01-01 | 2004-01-01 ([RU 2004 4011](https://fedlex.data.admin.ch/eli/oc/2004/584)) |
+| [0.916.20](0.916.20%20Convenzione%20internazionale%20per%20la%20protezione%20dei%20vegetali%20%28con%20all.%29.md) | Convenzione internazionale del 6 dicembre 1951 per la protezione dei vegetali (con all.) |  | 1996-09-26 | 2005-10-02 ([RU 2019 1869](https://fedlex.data.admin.ch/eli/oc/2019/345)) |
 | [0.916.202](0.916.202%20Convenzione%20per%20l%27istituzione%20dell%27Organizzazione%20europea%20e%20mediterranea%20per%20la%20protezione%E2%80%A6%20%28con%20all.%29.md) | Convenzione del 18 aprile 1951 per l'istituzione dell'Organizzazione europea e mediterranea per la protezione delle piante (con all.) |  | 1951-04-18 | 1951-04-18 ([RU 2005 915](https://fedlex.data.admin.ch/eli/oc/2005/100)) |
 | [0.916.21](0.916.21%20Convenzione%20di%20Rotterdam%20concernente%20la%20procedura%20di%20assenso%20preliminare%20con%20conoscenza%E2%80%A6%20%28con%20all.%29.md) | Convenzione di Rotterdam del 10 settembre 1998 concernente la procedura di assenso preliminare con conoscenza di causa per taluni prodotti chimici e pesticidi nel commercio internazionale (con all.) |  | 2004-02-24 | 2005-06-17 ([RU 2005 4569](https://fedlex.data.admin.ch/eli/oc/2005/596)) |
 | [0.916.225.14](0.916.225.14%20Scambio%20di%20note%20con%20il%20Liechtenstein%20sull%27omologazione%20di%20prodotti%20fitosanitari%20contenenti%20nuove%E2%80%A6%20%282005%29.md) | Scambio di note del 22 aprile 2005 tra la Svizzera e il Liechtenstein sull'omologazione di prodotti fitosanitari contenenti nuove sostanze attive |  | 2005-06-01 | 2005-06-01 ([RU 2005 2245](https://fedlex.data.admin.ch/eli/oc/2005/379)) |
