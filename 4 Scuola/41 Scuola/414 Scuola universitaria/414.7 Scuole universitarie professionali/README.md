@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [414.711.12](414.711.12%20Ordinanza%20del%20DFE%20sui%20piani%20di%20sviluppo%20delle%20scuole%20universitarie%20professionali.md) | Ordinanza del DFE sui piani di sviluppo delle scuole universitarie professionali |  | 2002-06-01 | 2002-06-01 ([RU 2002 2066](https://fedlex.data.admin.ch/eli/oc/2002/307)) |
 | [414.711.5](414.711.5%20Ordinanza%20del%20DFE%20sull%E2%80%99ottenimento%20retroattivo%20del%20titolo%20di%20una%20scuola%20universitaria%20professionale.md) | Ordinanza del DFE sull’ottenimento retroattivo del titolo di una scuola universitaria professionale |  | 2000-10-01 | 2005-10-05 ([RU 2005 4655](https://fedlex.data.admin.ch/eli/oc/2005/609)) |
 | [414.712](414.712%20Ordinanza%20del%20DFE%20concernente%20i%20cicli%20di%20studio%2C%20gli%20studi%20postdiploma%20e%20i%20titoli%20delle%20scuole%E2%80%A6.md) | Ordinanza del DFE concernente i cicli di studio, gli studi postdiploma e i titoli delle scuole universitarie professionali |  | 2005-10-05 | 2005-10-05 ([RU 2005 4659](https://fedlex.data.admin.ch/eli/oc/2005/610)) |
+| [414.715](414.715%20Ordinanza%20del%20DFE%20concernente%20l%E2%80%99ammissione%20agli%20studi%20delle%20scuole%20universitarie%20professionali.md) | Ordinanza del DFE concernente l’ammissione agli studi delle scuole universitarie professionali |  | 2005-10-05 | 2005-10-05 ([RU 2005 4665](https://fedlex.data.admin.ch/eli/oc/2005/611)) |
