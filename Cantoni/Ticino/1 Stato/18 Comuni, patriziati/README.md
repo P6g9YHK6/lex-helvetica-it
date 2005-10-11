@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
+| [180](180%20Comuni%2C%20Circoli%2C%20Distretti/) | Comuni, Circoli, Distretti | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="180%20Comuni%2C%20Circoli%2C%20Distretti/180.100%20Legge%20concernente%20le%20Circoscrizioni%20dei%20Comuni%2C%20Circoli%20e%20Distretti.md">180.100</a> Legge concernente le Circoscrizioni dei Comuni, Circoli e Distretti</details> |
 | [181](181%20Organizzazione%20del%20Comune/) | Organizzazione del Comune | <details><summary>5 atti, mostra il contenuto</summary>📄 <a href="181%20Organizzazione%20del%20Comune/181.110%20Regolamento%20di%20applicazione%20della%20Legge%20organica%20comunale%20%28RALOC%29.md">181.110</a> Regolamento di applicazione della Legge organica comunale<br>📄 <a href="181%20Organizzazione%20del%20Comune/181.200%20Legge%20sulla%20municipalizzazione%20dei%20servizi%20pubblici.md">181.200</a> Legge sulla municipalizzazione dei servizi pubblici<br>📄 <a href="181%20Organizzazione%20del%20Comune/181.210%20Regolamento%20per%20un%20modello%20unico%20di%20tariffa.md">181.210</a> Regolamento per un modello unico di tariffa<br>📄 <a href="181%20Organizzazione%20del%20Comune/181.300%20Legge%20concernente%20l%E2%80%99organico%20dei%20segretari%20comunali.md">181.300</a> Legge concernente l’organico dei segretari comunali<br>📄 <a href="181%20Organizzazione%20del%20Comune/181.310%20Regolamento%20sulla%20formazione%20professionale%20di%20base%20e%20continua%20per%20il%20settore%20degli%20enti%20locali.md">181.310</a> Regolamento sulla formazione professionale di base e continua per il settore degli enti locali</details> |
 | [182](182%20Fusione%20e%20separazione%20dei%20Comuni/) | Fusione e separazione dei Comuni | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="182%20Fusione%20e%20separazione%20dei%20Comuni/182.100%20Legge%20sulla%20fusione%20e%20separazione%20di%20Comuni.md">182.100</a> Legge sulla fusione e separazione di Comuni<br>📄 <a href="182%20Fusione%20e%20separazione%20dei%20Comuni/182.200%20Legge%20sulle%20aggregazioni%20e%20separazioni%20dei%20Comuni%20%28LAggr%29.md">182.200</a> Legge sulle aggregazioni e separazioni dei Comuni</details> |
 | [183](183%20Cooperazione%20intercomunale/) | Cooperazione intercomunale | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="183%20Cooperazione%20intercomunale/183.100%20Legge%20sul%20consorziamento%20dei%20Comuni.md">183.100</a> Legge sul consorziamento dei Comuni<br>📄 <a href="183%20Cooperazione%20intercomunale/183.110%20Regolamento%20di%20applicazione%20della%20legge%20sul%20consorziamento%20dei%20Comuni.md">183.110</a> Regolamento di applicazione della legge sul consorziamento dei Comuni</details> |
