@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [219.100](219.100%20Ordinanza%20concernente%20la%20vigilanza%20sulle%20fondazioni.md) | Ordinanza concernente la vigilanza sulle fondazioni |  | 2005-11-01 | 2005-11-01 |
 | [219.110](219.110%20Tariffa%20per%20la%20vigilanza%20sulle%20fondazioni%20e%20la%20previdenza%20professionale.md) | Tariffa per la vigilanza sulle fondazioni e la previdenza professionale |  | 2003-07-01 | 2003-07-01 |
 | [219.200](219.200%20Ordinanza%20concernente%20la%20vigilanza%20sull%27affiliazione.md) | Ordinanza concernente la vigilanza sull'affiliazione |  | 1998-10-27 | 1998-10-27 |
 | [219.300](219.300%20Ordinanza%20sulle%20tasse%20concernenti%20la%20salvaguardia%20della%20successione%2C%20l%27esecuzione%20dell%27inventario%E2%80%A6.md) | Ordinanza sulle tasse concernenti la salvaguardia della successione, l'esecuzione dell'inventario e l'intervento delle autorità nella divisione dell'eredità |  | 1997-08-26 | 1997-08-26 |
