@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -15,4 +15,5 @@
 | [420.525](420.525%20Ordinanza%20sulle%20ispezioni%20nelle%20scuole%20dell%27infanzia%20nel%20Cantone%20dei%20Grigioni.md) | Ordinanza sulle ispezioni nelle scuole dell'infanzia nel Cantone dei Grigioni |  | 1999-08-01 | 1999-08-01 |
 | [420.540](420.540%20Ordinanza%20sulla%20promozione%20di%20bambini%20portatori%20di%20handicap%20nelle%20scuole%20dell%27infanzia%20del%20Cantone%E2%80%A6.md) | Ordinanza sulla promozione di bambini portatori di handicap nelle scuole dell'infanzia del Cantone dei Grigioni |  | 2004-08-01 | 2004-08-01 |
 | [420.550](420.550%20Prestazioni%20assicurative%20per%20educatrici%20e%20bambini%20della%20scuola%20dell%27infanzia.md) | Prestazioni assicurative per educatrici e bambini della scuola dell'infanzia |  | 1992-08-01 | 1992-08-01 |
+| [420.570](420.570%20Adesione%20del%20Cantone%20dei%20Grigioni%20all%27Accordo%20intercantonale%20sul%20riconoscimento%20dei%20diplomi%E2%80%A6.md) | Adesione del Cantone dei Grigioni all'Accordo intercantonale del 18 febbraio 1993 sul riconoscimento dei diplomi scolastici e professionali |  | 2005-11-01 | 2005-11-01 |
 | [420.575](420.575%20Accordo%20intercantonale%20sul%20riconoscimento%20dei%20diplomi%20scolastici%20e%20professionali.md) | Accordo intercantonale sul riconoscimento dei diplomi scolastici e professionali |  | 1995-07-04 | 1995-07-04 |

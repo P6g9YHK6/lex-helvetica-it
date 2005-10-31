@@ -2,14 +2,17 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [320.030](320.030%20Adesione%20del%20Cantone%20dei%20Grigioni%20al%20concordato%20sull%27esecuzione%20delle%20sentenze%20in%20materia%20civile.md) | Adesione del Cantone dei Grigioni al concordato sull'esecuzione delle sentenze in materia civile |  | 2005-11-01 | 2005-11-01 |
 | [320.035](320.035%20Concordato%20sull%27esecuzione%20delle%20sentenze%20in%20materia%20civile.md) | Concordato sull'esecuzione delle sentenze in materia civile |  | 1988-01-26 | 1988-01-26 |
+| [320.050](320.050%20Adesione%20del%20Cantone%20dei%20Grigioni%20al%20concordato%20sull%27arbitrato.md) | Adesione del Cantone dei Grigioni al concordato sull'arbitrato del 27 marzo 1969 |  | 2005-11-01 | 2005-11-01 |
 | [320.060](320.060%20Concordato%20sull%27arbitrato.md) | Concordato sull'arbitrato |  | 1975-05-01 | 1975-05-01 |
+| [320.065](320.065%20Adesione%20del%20Cantone%20dei%20Grigioni%20al%20concordato%20sull%27assistenza%20giudiziaria%20in%20materia%20civile.md) | Adesione del Cantone dei Grigioni al concordato sull'assistenza giudiziaria in materia civile |  | 2005-11-01 | 2005-11-01 |
 | [320.067](320.067%20Concordato%20sull%27assistenza%20giudiziaria%20in%20materia%20civile.md) | Concordato sull'assistenza giudiziaria in materia civile |  | 1978-07-18 | 1978-07-18 |
 | [320.070](320.070%20Ordinanza%20sulle%20spese%20di%20procedura%20e%20sulle%20indennit%C3%A0%20delle%20procedure%20giudiziarie%20civili.md) | Ordinanza sulle spese di procedura e sulle indennità delle procedure giudiziarie civili |  | 1999-10-05 | 1999-10-05 |
 | [320.075](320.075%20Tariffa%20delle%20procedure%20giudiziarie%20civili.md) | Tariffa delle procedure giudiziarie civili |  | 2002-08-13 | 2002-08-13 |
