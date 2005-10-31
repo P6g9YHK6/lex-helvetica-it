@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [210.100](210.100%20Legge%20d%27introduzione%20al%20Codice%20civile%20svizzero%20%28LICC%29.md) | Legge d'introduzione al Codice civile svizzero | LICC | 2005-11-01 | 2005-11-01 |
 | [210.200](210.200%20Legge%20d%27introduzione%20al%20Codice%20svizzero%20delle%20obbligazioni%20%28LICO%29.md) | Legge d'introduzione al Codice svizzero delle obbligazioni | LICO | 2005-01-01 | 2005-01-01 |
 | [210.300](210.300%20Legge%20sul%20notariato%20%28LNot%29.md) | Legge sul notariato | LNot | 2005-01-01 | 2005-01-01 |
 | [210.350](210.350%20Ordinanza%20sul%20notariato%20%28ONot%29.md) | Ordinanza sul notariato | ONot | 2005-05-01 | 2005-05-01 |
