@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [350.030](350.030%20Adesione%20del%20Cantone%20dei%20Grigioni%20al%20Concordato%20sull%27assistenza%20giudiziaria%20e%20la%20cooperazione%E2%80%A6.md) | Adesione del Cantone dei Grigioni al Concordato sull'assistenza giudiziaria e la cooperazione intercantonale in materia penale del 5 novembre 1992 |  | 2005-11-01 | 2005-11-01 |
 | [350.035](350.035%20Concordato%20sull%27assistenza%20giudiziaria%20e%20la%20cooperazione%20intercantonale%20in%20materia%20penale.md) | Concordato sull'assistenza giudiziaria e la cooperazione intercantonale in materia penale |  | 1996-08-06 | 1996-08-06 |
 | [350.050](350.050%20Ordinanza%20sull%27organizzazione%20e%20la%20gestione%20della%20Procura%20pubblica.md) | Ordinanza sull'organizzazione e la gestione della Procura pubblica |  | 1998-10-27 | 2000-03-27 |
 | [350.070](350.070%20Ordinanza%20sulla%20cooperazione%20di%20medici%20al%20procedimento%20penale%20e%20sull%27accertamento%20delle%20cause%E2%80%A6.md) | Ordinanza sulla cooperazione di medici al procedimento penale e sull'accertamento delle cause di decessi fuori dell'ordinario |  | 1975-01-01 | 1975-01-01 |
