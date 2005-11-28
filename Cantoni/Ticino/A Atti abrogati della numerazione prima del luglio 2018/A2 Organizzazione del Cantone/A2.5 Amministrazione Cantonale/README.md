@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [2.5.2.1](2.5.2.1%20Organizzazione%20dei%20dipartimenti%20e%20altro.md) | Organizzazione dei dipartimenti e altro |  | 2004-04-20 | 2004-04-20 |
+| [2.5.2.1](2.5.2.1%20Organizzazione%20dei%20dipartimenti%20e%20altro.md) | Organizzazione dei dipartimenti e altro |  | 2004-04-20 | 2005-11-29 |
 | [2.5.4.1.3](2.5.4.1.3%20Decreto%20esecutivo%20concernente%20la%20commissione%20paritetica.md) | Decreto esecutivo concernente la commissione paritetica |  | 1996-01-01 | 1996-01-01 |
 | [2.5.4.5](2.5.4.5%20Legge%20concernente%20l%E2%80%99adeguamento%20degli%20stipendi%20statali%20al%20rincaro.md) | Legge concernente l’adeguamento degli stipendi statali al rincaro |  | 2005-01-01 | 2005-01-01 |
 | [2.5.4.5.2](2.5.4.5.2%20Decreto%20legislativo%20concernente%20l%E2%80%99introduzione%20di%20un%20contributo%20straordinario%20a%20carico%E2%80%A6.md) | Decreto legislativo concernente l’introduzione di un contributo straordinario a carico dei dipendenti dello Stato, dei Magistrati e dei Consiglieri di Stato |  | 2005-01-01 | 2005-01-01 |
