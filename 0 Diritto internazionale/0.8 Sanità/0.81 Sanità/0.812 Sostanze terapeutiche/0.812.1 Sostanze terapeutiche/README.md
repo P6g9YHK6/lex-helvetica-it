@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [0.812.101.951.41](0.812.101.951.41%20Accordo%20complementare%20allo%20scambio%20di%20note%20sull%27applicazione%20nel%20Liechtenstein%E2%80%A6%20%282005%29.md) | Accordo complementare del 22 aprile 2005 allo scambio di note dell'11 dicembre 2001 sull'applicazione nel Liechtenstein della legislazione svizzera sugli agenti terapeutici, relativo all'omologazione di medicamenti contenenti nuove sostanze attive |  | 2005-06-01 | 2005-06-01 ([RU 2005 2237](https://fedlex.data.admin.ch/eli/oc/2005/375)) |
 | [0.812.121.0](0.812.121.0%20Convenzione%20unica%20sugli%20stupefacenti%20del%201961%2C%20conchiusa%20il%2030%20marzo%201961%20%281961%29.md) | Convenzione unica sugli stupefacenti del 1961, conchiusa il 30 marzo 1961 |  | 1970-02-22 | 2004-03-15 ([RU 2004 3407](https://fedlex.data.admin.ch/eli/oc/2004/442)) |
 | [0.812.121.01](0.812.121.01%20Protocollo%20di%20emendamenti%20della%20Convenzione%20unica%20sugli%20stupefacenti%20del%201961%20%281972%29.md) | Protocollo di emendamenti del 25 marzo 1972 della Convenzione unica sugli stupefacenti del 1961 |  | 1996-05-22 | 2004-04-15 ([RU 2004 3413](https://fedlex.data.admin.ch/eli/oc/2004/443)) |
+| [0.812.121.03](0.812.121.03%20Convenzione%20delle%20Nazioni%20Unite%20contro%20il%20traffico%20illecito%20di%20stupefacenti%20e%20di%20sostanze%E2%80%A6%20%28con%20All.%29.md) | Convenzione del 20 dicembre 1988 delle Nazioni Unite contro il traffico illecito di stupefacenti e di sostanze psicotrope (con All.) |  | 2005-12-13 | 2005-12-13 ([RU 2006 531](https://fedlex.data.admin.ch/eli/oc/2006/76)) |
 | [0.812.121.1](0.812.121.1%20Protocollo%20che%20pone%20fine%20agli%20accordi%20di%20Bruxelles%20per%20l%27unificazione%20delle%20formule%E2%80%A6%20%281952%29.md) | Protocollo del 20 maggio 1952 che pone fine agli accordi di Bruxelles per l'unificazione delle formule di medicinali eroici |  | 1953-03-10 | 1953-03-10 ([RU 1953 497](https://fedlex.data.admin.ch/eli/oc/1953/485_481_497)) |
 | [0.812.121.2](0.812.121.2%20Convenzione%20internazionale%20dell%27oppio%20%28con%20Protocolli%29.md) | Convenzione internazionale dell'oppio, del 23 gennaio 1912 (con Protocolli) |  | 1925-01-15 | 1971-09-01 ([RU 1971 1607](https://fedlex.data.admin.ch/eli/oc/1971/1607_1607_1607)) |
 | [0.812.121.4](0.812.121.4%20Convenzione%20internazionale%20concernente%20gli%20stupefacenti%20%281925%29.md) | Convenzione internazionale del 19 febbraio 1925 concernente gli stupefacenti |  | 1929-07-02 | 1971-09-01 ([RU 1971 1611](https://fedlex.data.admin.ch/eli/oc/1971/1611_1611_1611)) |
