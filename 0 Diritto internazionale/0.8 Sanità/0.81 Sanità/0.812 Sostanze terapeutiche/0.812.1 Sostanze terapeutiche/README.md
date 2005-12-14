@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.812.101](0.812.101%20Convenzione%20per%20il%20riconoscimento%20reciproco%20delle%20ispezioni%20concernenti%20la%20fabbricazione%E2%80%A6%20%281970%29.md) | Convenzione dell'8 ottobre 1970 per il riconoscimento reciproco delle ispezioni concernenti la fabbricazione dei prodotti farmaceutici |  | 1973-02-28 | 2005-12-15 ([RU 1973 755](https://fedlex.data.admin.ch/eli/oc/1973/754_755_755)) |
 | [0.812.101.945.4](0.812.101.945.4%20Accordo%20con%20l%27Italia%20concernente%20il%20commercio%20dei%20medicinali%20%281936%29.md) | Accordo del 20 giugno 1936 tra la Svizzera e l'Italia concernente il commercio dei medicinali |  | 1939-05-01 | 1939-05-01 ([RU 55 464](https://fedlex.data.admin.ch/eli/oc/55/528_540_464)) |
 | [0.812.101.951.4](0.812.101.951.4%20Scambio%20di%20note%20con%20il%20Liechtenstein%20concernente%20la%20validit%C3%A0%20della%20legislazione%20svizzera%E2%80%A6%20%282001%29.md) | Scambio di note dell' 11 dicembre 2001 tra la Svizzera e il Liechtenstein concernente la validità della legislazione svizzera per gli agenti terapeutici nel Liechtenstein |  | 2002-01-01 | 2005-06-01 ([RU 2005 2237](https://fedlex.data.admin.ch/eli/oc/2005/375)) |
 | [0.812.101.951.41](0.812.101.951.41%20Accordo%20complementare%20allo%20scambio%20di%20note%20sull%27applicazione%20nel%20Liechtenstein%E2%80%A6%20%282005%29.md) | Accordo complementare del 22 aprile 2005 allo scambio di note dell'11 dicembre 2001 sull'applicazione nel Liechtenstein della legislazione svizzera sugli agenti terapeutici, relativo all'omologazione di medicamenti contenenti nuove sostanze attive |  | 2005-06-01 | 2005-06-01 ([RU 2005 2237](https://fedlex.data.admin.ch/eli/oc/2005/375)) |
