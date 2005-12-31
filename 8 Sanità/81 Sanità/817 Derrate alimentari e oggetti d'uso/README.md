@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
+![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
 
 ## Atti
 
@@ -21,6 +21,7 @@
 | [817.022.106](817.022.106%20Ordinanza%20del%20DFI%20concernente%20i%20funghi%20commestibili%20e%20il%20lievito.md) | Ordinanza del DFI del 23 novembre 2005 concernente i funghi commestibili e il lievito |  | 2006-01-01 | 2006-01-01 ([RU 2005 6017](https://fedlex.data.admin.ch/eli/oc/2005/799)) |
 | [817.022.107](817.022.107%20Ordinanza%20del%20DFI%20sulla%20frutta%2C%20la%20verdura%20e%20i%20loro%20derivati.md) | Ordinanza del DFI sulla frutta, la verdura e i loro derivati |  | 2006-01-01 | 2006-01-01 ([RU 2005 6033](https://fedlex.data.admin.ch/eli/oc/2005/800)) |
 | [817.022.108](817.022.108%20Ordinanza%20del%20DFI%20sulle%20derrate%20alimentari%20di%20origine%20animale.md) | Ordinanza del DFI del 23 novembre 2005 sulle derrate alimentari di origine animale |  | 2006-01-01 | 2006-01-01 ([RU 2005 6043](https://fedlex.data.admin.ch/eli/oc/2005/801)) |
+| [817.022.109](817.022.109%20Ordinanza%20del%20DFI%20concernente%20i%20cereali%2C%20le%20leguminose%2C%20le%20proteine%20vegetali%20e%20i%20loro%20derivati.md) | Ordinanza del DFI del 23 novembre 2005 concernente i cereali, le leguminose, le proteine vegetali e i loro derivati |  | 2006-01-01 | 2006-01-01 ([RU 2005 6087](https://fedlex.data.admin.ch/eli/oc/2005/802)) |
 | [817.022.361](817.022.361%20Ordinanza%20del%20DFI%20concernente%20le%20procedure%20e%20i%20trattamenti%20enologici%20ammessi.md) | Ordinanza del DFI del 27 marzo 2002 concernente le procedure e i trattamenti enologici ammessi |  | 2002-05-01 | 2004-05-01 ([RU 2004 1107](https://fedlex.data.admin.ch/eli/oc/2004/124)) |
 | [817.041.1](817.041.1%20Ordinanza%20del%20DFI%20sui%20materiali%20e%20oggetti%20di%20materia%20plastica%20%28Ordinanza%20sulle%20materie%20plastiche%2C%20OPla%29.md) | Ordinanza del DFI del 26 giugno 1995 sui materiali e oggetti di materia plastica (Ordinanza sulle materie plastiche, OPla) | OPla | 1995-07-01 | 2005-08-01 ([RU 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
 | [817.042.1](817.042.1%20Ordinanza%20del%20DFI%20sui%20cosmetici%20%28OCos%29.md) | Ordinanza del DFI del 26 giugno 1995 sui cosmetici (OCos) | OCos | 1995-07-01 | 2005-08-01 ([RU 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
