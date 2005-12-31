@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
 
 ## Atti
 
@@ -26,7 +26,13 @@
 | [5.1.8.3.1](5.1.8.3.1%20Decreto%20legislativo%20concernente%20la%20ratifica%20della%20Convenzione%2C%20rispettivamente%2C%20tra%20il%20Cantone%E2%80%A6.md) | Decreto legislativo concernente la ratifica della Convenzione del 14 maggio 2002, rispettivamente del 30 aprile 2002, tra il Cantone Ticino e il Cantone dei Grigioni sulla frequenza delle scuole medie superiori e delle scuole professionali secondarie e superiori del Ticino da parte di allievi provenienti dal Moesano |  | 2002-09-01 | 2002-09-01 |
 | [5.1.8.4](5.1.8.4%20Accordo%20intercantonale%20sul%20riconoscimento%20dei%20diplomi%20scolastici%20e%20professionali.md) | Accordo intercantonale del 18 febbraio 1993 sul riconoscimento dei diplomi scolastici e professionali |  | 1995-01-01 | 1995-01-01 |
 | [5.1.8.4.1](5.1.8.4.1%20Decreto%20legislativo%20concernente%20l%E2%80%99adesione%20del%20Canton%20Ticino%20all%E2%80%99Accordo%20intercantonale%E2%80%A6.md) | Decreto legislativo concernente l’adesione del Canton Ticino all’Accordo intercantonale del 18 febbraio 1993 sul riconoscimento dei diplomi scolastici e professionali |  | 1995-03-17 | 1995-03-17 |
+| [5.1.8.4.2](5.1.8.4.2%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20d%E2%80%99insegnamento%20per%20le%20scuole%20di%20maturit%C3%A0.md) | Regolamento concernente il riconoscimento dei diplomi d’insegnamento per le scuole di maturità |  | 2006-01-01 | 2006-01-01 |
 | [5.1.8.4.3](5.1.8.4.3%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20in%20pedagogia.md) | Regolamento concernente il riconoscimento dei diplomi in pedagogia |  | 2004-04-01 | 2004-04-01 |
 | [5.1.8.4.3](5.1.8.4.3%20Regolamento%20concernente%20il%20riconoscimento%20dell%E2%80%99attestato%20di%20maturit%C3%A0%E2%80%A6%20%28Regolamento%20Passerella%29%20%282004%29.md) | Regolamento concernente il riconoscimento dell’attestato di maturità professionale per l’ammissione alle scuole universitarie | Regolamento Passerella | 2004-04-01 | - |
+| [5.1.8.4.4](5.1.8.4.4%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20delle%20scuole%20universitarie%20per%20i%20docenti%E2%80%A6.md) | Regolamento concernente il riconoscimento dei diplomi delle scuole universitarie per i docenti e le docenti del livello prescolastico e del livello elementare |  | 2006-01-01 | 2006-01-01 |
+| [5.1.8.4.5](5.1.8.4.5%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20delle%20scuole%20universitarie%20per%20i%20docenti%E2%80%A6.md) | Regolamento concernente il riconoscimento dei diplomi delle scuole universitarie per i docenti e le docenti del livello secondario I |  | 2006-01-01 | 2006-01-01 |
+| [5.1.8.4.6](5.1.8.4.6%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20delle%20scuole%20universitarie%20in%20logopedia%E2%80%A6.md) | Regolamento concernente il riconoscimento dei diplomi delle scuole universitarie in logopedia e dei diplomi delle scuole universitarie in terapia psicomotoria |  | 2006-01-01 | 2006-01-01 |
+| [5.1.8.4.8](5.1.8.4.8%20Regolamento%20sulla%20Commissione%20di%20ricorso%20della%20CDPE%20e%20della%20CDS.md) | Regolamento sulla Commissione di ricorso della CDPE e della CDS |  | 2006-01-01 | 2006-01-01 |
+| [5.1.8.4.9](5.1.8.4.9%20Regolamento%20concernente%20le%20tasse%20della%20Conferenza%20svizzera%20dei%20direttori%20cantonali%E2%80%A6%20%28Regolamento%20tasse%29.md) | Regolamento concernente le tasse della Conferenza svizzera dei direttori cantonali della pubblica educazione | Regolamento tasse | 2006-01-01 | 2006-01-01 |
 | [5.1.8.5](5.1.8.5%20Convenzione%20tra%20la%20Repubblica%20e%20Cantone%20del%20Ticino%20e%20il%20Conservatorio%20della%20Svizzera%20italiana%E2%80%A6.md) | Convenzione tra la Repubblica e Cantone del Ticino e il Conservatorio della Svizzera italiana concernente il sussidio cantonale alla sezione professionale dell’ Istituto |  | 2002-07-12 | 2002-07-12 |
 | [5.1.8.5.1](5.1.8.5.1%20Decreto%20legislativo%20concernente%20la%20modifica%20della%20convenzione%20di%20sussidio%20del%20Conservatorio%E2%80%A6.md) | Decreto legislativo concernente la modifica della convenzione di sussidio del Conservatorio della Svizzera italiana |  | 2002-07-12 | 2002-07-12 |
