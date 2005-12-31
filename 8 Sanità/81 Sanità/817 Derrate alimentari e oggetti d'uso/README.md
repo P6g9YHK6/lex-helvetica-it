@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
+![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
 
 ## Atti
 
@@ -34,6 +34,7 @@
 | [817.044.1](817.044.1%20Ordinanza%20del%20DFI%20concernente%20la%20sicurezza%20dei%20giocattoli%20%28Ordinanza%20sui%20giocattoli%2C%20OSG%29.md) | Ordinanza del DFI del 27 marzo 2002 concernente la sicurezza dei giocattoli (Ordinanza sui giocattoli, OSG) | OSG | 2002-05-01 | 2006-01-01 ([RU 2005 6585](https://fedlex.data.admin.ch/eli/oc/2005/815)) |
 | [817.06](817.06%20Ordinanza%20sui%20prodotti%20del%20tabacco%20e%20gli%20articoli%20per%20fumatori%20con%E2%80%A6%20%28Ordinanza%20sul%20tabacco%2C%20OTab%29.md) | Ordinanza del 27 ottobre 2004 sui prodotti del tabacco e gli articoli per fumatori con succedanei del tabacco (Ordinanza sul tabacco, OTab) | OTab | 2004-11-01 | 2006-01-01 ([RU 2005 5451](https://fedlex.data.admin.ch/eli/oc/2005/746)) |
 | [817.190](817.190%20Ordinanza%20concernente%20la%20macellazione%20e%20il%20controllo%20delle%20carni%20%28OMCC%29.md) | Ordinanza del 23 novembre 2005 concernente la macellazione e il controllo delle carni (OMCC) | OMCC | 2006-01-01 | 2006-01-01 ([RU 2005 5493](https://fedlex.data.admin.ch/eli/oc/2005/747)) |
+| [817.190.1](817.190.1%20Ordinanza%20del%20DFE%20concernente%20l%E2%80%99igiene%20nella%20macellazione%20%28OIgM%29.md) | Ordinanza del DFE concernente l’igiene nella macellazione (OIgM) | OIgM | 2006-01-01 | 2006-01-01 ([RU 2005 6591](https://fedlex.data.admin.ch/eli/oc/2005/816)) |
 | [817.191.54](817.191.54%20Ordinanza%20sulla%20formazione%20degli%20organi%20di%20controllo%20dell%27igiene%20delle%20carni%20%28OFIgC%29.md) | Ordinanza del 1° marzo 1995 sulla formazione degli organi di controllo dell'igiene delle carni (OFIgC) | OFIgC | 1995-07-01 | 2006-01-01 ([RU 2005 5493](https://fedlex.data.admin.ch/eli/oc/2005/747)) |
 | [817.45](817.45%20Ordinanza%20sul%20controllo%20delle%20derrate%20alimentari%20nell%27esercito%20%28OCDAE%29.md) | Ordinanza dell'8 dicembre 1997 sul controllo delle derrate alimentari nell'esercito (OCDAE) |  | 1998-01-01 | 2006-01-01 ([RU 2005 5493](https://fedlex.data.admin.ch/eli/oc/2005/747)) |
 | [817.451](817.451%20Ordinanza%20concernente%20il%20controllo%20autonomo%20delle%20derrate%20alimentari%20dell%27esercito%20e%20la%20sua%20verifica.md) | Ordinanza del 22 gennaio 1998 concernente il controllo autonomo delle derrate alimentari dell'esercito e la sua verifica |  | 1998-02-01 | 1998-02-01 ([RU 1998 748](https://fedlex.data.admin.ch/eli/oc/1998/748_748_748)) |
