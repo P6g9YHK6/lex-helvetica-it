@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
+![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
 
 ## Atti
 
@@ -22,6 +22,7 @@
 | [817.022.109](817.022.109%20Ordinanza%20del%20DFI%20concernente%20i%20cereali%2C%20le%20leguminose%2C%20le%20proteine%20vegetali%20e%20i%20loro%20derivati.md) | Ordinanza del DFI del 23 novembre 2005 concernente i cereali, le leguminose, le proteine vegetali e i loro derivati |  | 2006-01-01 | 2006-01-01 ([RU 2005 6087](https://fedlex.data.admin.ch/eli/oc/2005/802)) |
 | [817.022.110](817.022.110%20Ordinanza%20del%20DFI%20sulle%20bevande%20alcoliche%20%282005%29.md) | Ordinanza del DFI del 23 novembre 2005 sulle bevande alcoliche |  | 2006-01-01 | 2006-01-01 ([RU 2005 6097](https://fedlex.data.admin.ch/eli/oc/2005/803)) |
 | [817.022.111](817.022.111%20Ordinanza%20del%20DFI%20sulle%20bevande%20analcoliche%20%28in%20particolare%20t%C3%A8%2C%20t%C3%A8%20di%20erbe%2C%20caff%C3%A8%2C%20succhi%2C%20sciroppi%E2%80%A6.md) | Ordinanza del DFI del 23 novembre 2005 sulle bevande analcoliche (in particolare tè, tè di erbe, caffè, succhi, sciroppi, gazose) |  | 2006-01-01 | 2006-01-01 ([RU 2005 6135](https://fedlex.data.admin.ch/eli/oc/2005/804)) |
+| [817.022.21](817.022.21%20Ordinanza%20del%20DFI%20sulla%20caratterizzazione%20e%20la%20pubblicit%C3%A0%20delle%20derrate%20alimentari%20%28OCDerr%29.md) | Ordinanza del DFI del 23 novembre 2005 sulla caratterizzazione e la pubblicità delle derrate alimentari (OCDerr) | OCDerr | 2006-01-01 | 2006-01-01 ([RU 2005 6159](https://fedlex.data.admin.ch/eli/oc/2005/805)) |
 | [817.022.31](817.022.31%20Ordinanza%20del%20DFI%20sugli%20additivi%20ammessi%20nelle%20derrate%20alimentari%20%28Ordinanza%20sugli%20additivi%2C%20OAdd%29%20%282005%29.md) | Ordinanza del DFI del 23 novembre 2005 sugli additivi ammessi nelle derrate alimentari (Ordinanza sugli additivi, OAdd) | OAdd | 2006-01-01 | 2006-01-01 ([RU 2005 6191](https://fedlex.data.admin.ch/eli/oc/2005/806)) |
 | [817.022.32](817.022.32%20Ordinanza%20del%20DFI%20sull%27aggiunta%20di%20sostanze%20essenziali%20o%20fisiologicamente%20utili%20a%20derrate%20alimentari%20%282005%29.md) | Ordinanza del DFI del 23 novembre 2005 sull'aggiunta di sostanze essenziali o fisiologicamente utili a derrate alimentari |  | 2006-01-01 | 2006-01-01 ([RU 2005 6345](https://fedlex.data.admin.ch/eli/oc/2005/807)) |
 | [817.022.51](817.022.51%20Ordinanza%20del%20DFI%20concernente%20le%20derrate%20alimentari%20geneticamente%20modificate%20%28ODerrGM%29%20%282005%29.md) | Ordinanza del DFI del 23 novembre 2005 concernente le derrate alimentari geneticamente modificate (ODerrGM) | ODerrGM | 2006-01-01 | 2006-01-01 ([RU 2005 6353](https://fedlex.data.admin.ch/eli/oc/2005/808)) |
