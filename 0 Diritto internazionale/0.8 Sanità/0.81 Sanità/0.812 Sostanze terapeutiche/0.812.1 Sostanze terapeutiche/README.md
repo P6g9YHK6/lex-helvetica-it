@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
@@ -17,6 +17,7 @@
 | [0.812.121.03](0.812.121.03%20Convenzione%20delle%20Nazioni%20Unite%20contro%20il%20traffico%20illecito%20di%20stupefacenti%20e%20di%20sostanze%E2%80%A6%20%28con%20All.%29.md) | Convenzione del 20 dicembre 1988 delle Nazioni Unite contro il traffico illecito di stupefacenti e di sostanze psicotrope (con All.) |  | 2005-12-13 | 2005-12-13 ([RU 2006 531](https://fedlex.data.admin.ch/eli/oc/2006/76)) |
 | [0.812.121.1](0.812.121.1%20Protocollo%20che%20pone%20fine%20agli%20accordi%20di%20Bruxelles%20per%20l%27unificazione%20delle%20formule%E2%80%A6%20%281952%29.md) | Protocollo del 20 maggio 1952 che pone fine agli accordi di Bruxelles per l'unificazione delle formule di medicinali eroici |  | 1953-03-10 | 1953-03-10 ([RU 1953 497](https://fedlex.data.admin.ch/eli/oc/1953/485_481_497)) |
 | [0.812.121.2](0.812.121.2%20Convenzione%20internazionale%20dell%27oppio%20%28con%20Protocolli%29.md) | Convenzione internazionale dell'oppio, del 23 gennaio 1912 (con Protocolli) |  | 1925-01-15 | 1971-09-01 ([RU 1971 1607](https://fedlex.data.admin.ch/eli/oc/1971/1607_1607_1607)) |
+| [0.812.121.3](0.812.121.3%20Protocollo%20inteso%20a%20limitare%20e%20disciplinare%20la%20coltivazione%20del%20papavero%20e%20la%20produzione%E2%80%A6%20%281953%29.md) | Protocollo del 23 giugno 1953 inteso a limitare e disciplinare la coltivazione del papavero e la produzione, il commercio internazionale, il commercio all'ingrosso e l'utilizzazione dell'oppio |  | 1963-03-08 | 2006-01-01 ([RU 1963 1147](https://fedlex.data.admin.ch/eli/oc/1963/1099_1107_1147)) |
 | [0.812.121.4](0.812.121.4%20Convenzione%20internazionale%20concernente%20gli%20stupefacenti%20%281925%29.md) | Convenzione internazionale del 19 febbraio 1925 concernente gli stupefacenti |  | 1929-07-02 | 1971-09-01 ([RU 1971 1611](https://fedlex.data.admin.ch/eli/oc/1971/1611_1611_1611)) |
 | [0.812.121.5](0.812.121.5%20Convenzione%20per%20limitare%20la%20fabbricazione%20e%20regolare%20la%20distribuzione%20degli%20stupefacenti%20%281931%29.md) | Convenzione del 13 luglio 1931 per limitare la fabbricazione e regolare la distribuzione degli stupefacenti |  | 1933-07-09 | 2004-05-07 ([RU 2004 3691](https://fedlex.data.admin.ch/eli/oc/2004/510)) |
 | [0.812.121.52](0.812.121.52%20Protocollo%20che%20pone%20sotto%20controllo%20internazionale%20determinati%20stupefacenti%20non%20compresi%20nella%E2%80%A6%20%281948%29.md) | Protocollo del 19 novembre 1948 che pone sotto controllo internazionale determinati stupefacenti non compresi nella Convenzione del 13 luglio 1931 |  | 1953-04-18 | 2006-01-01 ([RU 1953 189](https://fedlex.data.admin.ch/eli/oc/1953/185_185_189)) |
