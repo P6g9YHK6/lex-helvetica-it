@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -13,4 +13,6 @@
 | [173.180](173.180%20Regolamento%20concernente%20la%20formazione%20permanente%20degli%20impiegati.md) | Regolamento concernente la formazione permanente degli impiegati |  | 2003-05-02 | 2003-05-02 |
 | [173.210](173.210%20Regolamento%20concernente%20l%E2%80%99assegnazione%20e%20l%E2%80%99%20uso%20di%20appartamenti%20di%20servizio%20nell%E2%80%99amministrazione%E2%80%A6.md) | Regolamento concernente l’assegnazione e l’ uso di appartamenti di servizio nell’amministrazione cantonale |  | 2003-10-17 | 2003-10-17 |
 | [173.300](173.300%20Legge%20sugli%20stipendi%20degli%20impiegati%20dello%20Stato%20e%20dei%20docenti%20%28LStip%29.md) | Legge sugli stipendi degli impiegati dello Stato e dei docenti | LStip | 2005-02-11 | 2005-02-11 |
+| [173.320](173.320%20Decreto%20esecutivo%20sull%E2%80%99indennit%C3%A0%20di%20rincaro%202006.md) | Decreto esecutivo sull’indennità di rincaro 2006 |  | 2006-01-01 | 2006-01-01 |
+| [173.450](173.450%20Regolamento%20concernente%20le%20indennit%C3%A0%20ai%20dipendenti%20dello%20Stato%20e%20agli%20altri%20rappresentanti%20in%20organi%E2%80%A6.md) | Regolamento concernente le indennità ai dipendenti dello Stato e agli altri rappresentanti in organi cantonali |  | 2006-01-01 | 2006-01-01 |
 | [173.550](173.550%20Regolamento%20sull%E2%80%99assicurazione%20del%20personale%20dello%20Stato%20e%20dei%20docenti%20contro%20gli%20infortuni.md) | Regolamento sull’assicurazione del personale dello Stato e dei docenti contro gli infortuni |  | 1996-01-01 | 1996-01-01 |
