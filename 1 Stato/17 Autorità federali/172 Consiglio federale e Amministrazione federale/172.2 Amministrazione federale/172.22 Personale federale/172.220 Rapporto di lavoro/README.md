@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
 
 ## Atti
 
@@ -29,6 +29,7 @@
 | [172.220.111.71](172.220.111.71%20Ordinanza%20del%20DFF%20sulla%20valutazione%20del%20personale%20e%20sullo%E2%80%A6%20%28Ordinanza%20DFF%20sul%20personale%20di%20pulizia%29.md) | Ordinanza del DFF sulla valutazione del personale e sullo stipendio del personale dei servizi di pulizia (Ordinanza DFF sul personale di pulizia) |  | 2002-07-01 | 2002-07-01 ([RU 2002 1760](https://fedlex.data.admin.ch/eli/oc/2002/265)) |
 | [172.220.111.8](172.220.111.8%20Ordinanza%20concernente%20il%20versamento%20di%20un%E2%80%99indennit%C3%A0%20unica%20al%20personale%20dell%E2%80%99Amministrazione%20federale%E2%80%A6.md) | Ordinanza concernente il versamento di un’indennità unica al personale dell’Amministrazione federale nel 2005 e nel 2006 |  | 2005-01-01 | 2005-01-01 ([RU 2004 5261](https://fedlex.data.admin.ch/eli/oc/2004/808)) |
 | [172.220.111.82](172.220.111.82%20Ordinanza%20concernente%20il%20versamento%20di%20un%20assegno%20unico%20al%20personale%20del%20settore%20dei%20PF%20nel%202002.md) | Ordinanza del 24 gennaio 2002 concernente il versamento di un assegno unico al personale del settore dei PF nel 2002 |  | 2002-03-01 | 2002-03-01 ([RU 2002 361](https://fedlex.data.admin.ch/eli/oc/2002/80)) |
+| [172.220.111.9](172.220.111.9%20Ordinanza%20sul%20personale%20impiegato%20per%20la%20promozione%20della%20pace%2C%20il%20rafforzamento%E2%80%A6%20%28OPers-PRA%29.md) | Ordinanza del 2 dicembre 2005 sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell'uomo e l'aiuto umanitario (OPers-PRA) | OPers-PRA | 2006-01-01 | 2006-01-01 ([RU 2005 5607](https://fedlex.data.admin.ch/eli/oc/2005/764)) |
 | [172.220.112](172.220.112%20Ordinanza%20concernente%20l%27entrata%20in%20vigore%20della%20legge%20sul%20personale%20federale%20per%20le%20FFS%E2%80%A6.md) | Ordinanza del 20 dicembre 2000 concernente l'entrata in vigore della legge sul personale federale per le FFS e il mantenimento in vigore di taluni atti legislativi (Ordinanza concernente l'entrata in vigore della LPers per le FFS) |  | 2001-01-01 | 2001-01-01 ([RU 2001 917](https://fedlex.data.admin.ch/eli/oc/2001/125)) |
 | [172.220.113](172.220.113%20Ordinanza%20del%20Consiglio%20dei%20PF%20sul%20personale%20del%20settore%20dei%20politecnici%20federali%20%28Ordinanza%E2%80%A6.md) | Ordinanza del Consiglio dei PF del 15 marzo 2001 sul personale del settore dei politecnici federali (Ordinanza sul personale del settore dei PF, OPers PF) | OPers PF | 2002-01-01 | 2006-01-01 ([RU 2005 4795](https://fedlex.data.admin.ch/eli/oc/2005/646)) |
 | [172.220.113.11](172.220.113.11%20Ordinanza%20sul%20personale%20scientifico%20del%20Politecnico%20federale%20di%20Zurigo.md) | Ordinanza del 4 dicembre 2001 sul personale scientifico del Politecnico federale di Zurigo |  | 2002-01-01 | 2002-01-01 ([RU 2002 564](https://fedlex.data.admin.ch/eli/oc/2002/125)) |
