@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
+![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
 
 ## Atti
 
@@ -12,7 +12,6 @@
 | [817.02](817.02%20Ordinanza%20sulle%20derrate%20alimentari%20e%20gli%20oggetti%20d%27uso%20%28ODerr%29.md) | Ordinanza del 23 novembre 2005 sulle derrate alimentari e gli oggetti d'uso (ODerr) | ODerr | 2006-01-01 | 2006-01-01 ([RU 2005 5451](https://fedlex.data.admin.ch/eli/oc/2005/746)) |
 | [817.021.22](817.021.22%20Ordinanza%20del%20DFI%20sugli%20additivi%20ammessi%20nelle%20derrate%20alimentari%20%28Ordinanza%20sugli%20additivi%2C%20OAdd%29.md) | Ordinanza del DFI del 27 marzo 2002 sugli additivi ammessi nelle derrate alimentari (Ordinanza sugli additivi, OAdd) | OAdd | 2002-05-01 | 2005-03-01 ([RU 2005 1065](https://fedlex.data.admin.ch/eli/oc/2005/137)) |
 | [817.021.23](817.021.23%20Ordinanza%20del%20DFI%20sulle%20sostanze%20estranee%20e%20sui%20componenti%20presenti%20negli%20alimenti%20%28Ordinanza%20sulle%E2%80%A6.md) | Ordinanza del DFI del 26 giugno 1995 sulle sostanze estranee e sui componenti presenti negli alimenti (Ordinanza sulle sostanze estranee e sui componenti, OSoE) | OSoE | 1995-07-01 | 2006-01-01 ([RU 2005 5749](https://fedlex.data.admin.ch/eli/oc/2005/793)) |
-| [817.021.55](817.021.55%20Ordinanza%20del%20DFI%20sul%20valore%20nutritivo%20%28OVn%29.md) | Ordinanza del DFI del 26 giugno 1995 sul valore nutritivo (OVn) | OVn | 1995-07-01 | 2004-07-01 ([RU 2004 3043](https://fedlex.data.admin.ch/eli/oc/2004/392)) |
 | [817.022.101](817.022.101%20Ordinanza%20del%20DFI%20sulle%20sorte%20di%20zuccheri%2C%20le%20derrate%20alimentari%20dolci%20e%20i%20prodotti%20di%20cacao.md) | Ordinanza del DFI del 23 novembre 2005 sulle sorte di zuccheri, le derrate alimentari dolci e i prodotti di cacao |  | 2006-01-01 | 2006-01-01 ([RU 2005 5909](https://fedlex.data.admin.ch/eli/oc/2005/794)) |
 | [817.022.102](817.022.102%20Ordinanza%20del%20DFI%20concernente%20l%27acqua%20potabile%2C%20l%27acqua%20sorgiva%20e%20l%27acqua%20minerale.md) | Ordinanza del DFI del 23 novembre 2005 concernente l'acqua potabile, l'acqua sorgiva e l'acqua minerale |  | 2006-01-01 | 2006-01-01 ([RU 2005 5929](https://fedlex.data.admin.ch/eli/oc/2005/795)) |
 | [817.022.103](817.022.103%20Ordinanza%20del%20DFI%20sulle%20minestre%2C%20le%20spezie%20e%20l%27aceto.md) | Ordinanza del DFI del 23 novembre 2005 sulle minestre, le spezie e l'aceto |  | 2006-01-01 | 2006-01-01 ([RU 2005 5941](https://fedlex.data.admin.ch/eli/oc/2005/796)) |
