@@ -2,8 +2,8 @@
 sr: "122"
 title: "Ordinanza del 7 novembre 2001 che vieta il gruppo «Al-Qaïda» e le organizzazioni associate"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20040101/it"
-version_date: "2004-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20060101/it"
+version_date: "2006-01-01"
 type: "Ordinanza del Consiglio federale"
 adopted: "2001-11-07"
 in_force_since: "2001-11-08"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Ordinanza che vieta il gruppo «Al-Qaïda» e le organizzazioni associate[^preamble-1] 
 
-del 7 novembre 2001 (Stato 22  dicembre 2003)
+del 7 novembre 2001 (Stato 13  dicembre 2005)
 
 Il Consiglio federale svizzero,
 
@@ -63,4 +63,7 @@ Entrata in vigore e durata di validità
 
 <sup>2</sup> La validità della presente ordinanza è prorogata fino al 31 dicembre 2005.[^art_5-1]
 
-[^art_5-1]: Introdotto dal n. I dell'O del 5 dic. 2003 (RU 2003 4485). 
+<sup>3</sup> La validità della presente ordinanza è prorogata fino al 31 dicembre 2008.[^art_5-2]
+
+[^art_5-1]: Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 4485). 
+[^art_5-2]: Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5425). 
