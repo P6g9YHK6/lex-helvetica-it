@@ -2,12 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [216.100](216.100%20Legge%20sul%20registro%20fondiario.md) | Legge sul registro fondiario |  | 2004-11-12 | 2004-11-12 |
+| [216.110](216.110%20Regolamento%20concernente%20la%20legge%20sul%20registro%20fondiario%20%28RLRF%29.md) | Regolamento concernente la legge sul registro fondiario | RLRF | 2006-01-01 | 2006-01-01 |
+| [216.120](216.120%20Regolamento%20per%20la%20tenuta%20dei%20catastrini%20censuari%20ufficiali%20dei%20comuni%20con%20il%20regime%20del%20registro%E2%80%A6.md) | Regolamento per la tenuta dei catastrini censuari ufficiali dei comuni con il regime del registro fondiario provvisorio |  | 2006-01-01 | 2006-01-01 |
 | [216.310](216.310%20Regolamento%20sulla%20misurazione%20ufficiale%20%28RMU%29.md) | Regolamento sulla misurazione ufficiale | RMU | 1998-06-05 | 1998-06-05 |
 | [216.330](216.330%20Decreto%20esecutivo%20concernente%20la%20tariffa%20per%20la%20tenuta%20a%20giorno%20della%20misurazione%20ufficiale.md) | Decreto esecutivo concernente la tariffa per la tenuta a giorno della misurazione ufficiale |  | 2003-01-01 | 2003-01-01 |
