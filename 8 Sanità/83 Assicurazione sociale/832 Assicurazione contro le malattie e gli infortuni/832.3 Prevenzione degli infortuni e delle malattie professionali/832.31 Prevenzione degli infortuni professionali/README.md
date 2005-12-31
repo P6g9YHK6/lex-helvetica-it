@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [832.311.12](832.311.12%20Ordinanza%20concernente%20le%20misure%20tecniche%20di%20prevenzione%20degli%20infortuni%20e%20delle%20malattie%E2%80%A6%20%281961%29.md) | Ordinanza del 20 gennaio 1961 concernente le misure tecniche di prevenzione degli infortuni e delle malattie professionali nei lavori in aria compressa |  | 1961-02-01 | 2003-01-01 ([RU 2002 3925](https://fedlex.data.admin.ch/eli/oc/2002/611)) |
+| [832.311.141](832.311.141%20Ordinanza%20sulla%20sicurezza%20e%20la%20protezione%20della%20salute%20dei%20lavoratori%20nei%20lavori%20di%20costruzione%E2%80%A6%20%282005%29.md) | Ordinanza del 29 giugno 2005 sulla sicurezza e la protezione della salute dei lavoratori nei lavori di costruzione (Ordinanza sui lavori di costruzione, OLCostr) | OLCostr | 2006-01-01 | 2006-01-01 ([RU 2005 4289](https://fedlex.data.admin.ch/eli/oc/2005/560)) |
 | [832.311.18](832.311.18%20Legge%20federale%20concernente%20l%27indicazione%20del%20peso%20sui%20grossi%20colli%20destinati%20ad%20essere%20trasportati%E2%80%A6.md) | Legge federale del 28 marzo 1934 concernente l'indicazione del peso sui grossi colli destinati ad essere trasportati per battello |  | 1934-10-01 | 1934-10-01 ([RU 50 713](https://fedlex.data.admin.ch/eli/oc/50/633_653_713)) |
 | [832.312.15](832.312.15%20Ordinanza%20concernente%20la%20sicurezza%20nell%27uso%20delle%20gru%20%28Ordinanza%20sulle%20gru%29.md) | Ordinanza del 27 settembre 1999 concernente la sicurezza nell'uso delle gru (Ordinanza sulle gru) |  | 2000-01-01 | 2001-01-01 ([RU 2000 166](https://fedlex.data.admin.ch/eli/oc/2000/27)) |
 | [832.312.16](832.312.16%20Ordinanza%20concernente%20la%20prevenzione%20degli%20infortuni%20nella%20costruzione%20e%20nell%27esercizio%E2%80%A6.md) | Ordinanza del 15 febbraio 1957 concernente la prevenzione degli infortuni nella costruzione e nell'esercizio di teleferiche e di funicolari che servono al trasporto di persone sui cantieri e nelle imprese commerciali e industriali |  | 1957-03-01 | 2003-01-01 ([RU 2002 3933](https://fedlex.data.admin.ch/eli/oc/2002/615)) |
