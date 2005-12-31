@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [961.01](961.01%20Legge%20federale%20sulla%20sorveglianza%20delle%20imprese%20di%20assicurazione%20%28Legge%20sulla%20sorveglianza%E2%80%A6.md) | Legge federale del 17 dicembre 2004 sulla sorveglianza delle imprese di assicurazione (Legge sulla sorveglianza degli assicuratori, LSA) | LSA | 2006-01-01 | 2006-01-01 ([RU 2005 5269](https://fedlex.data.admin.ch/eli/oc/2005/734)) |
 | [961.011](961.011%20Ordinanza%20sulla%20sorveglianza%20delle%20imprese%20di%20assicurazione%20private%20%28Ordinanza%20sulla%20sorveglianza%2C%20OS%29.md) | Ordinanza del 9 novembre 2005 sulla sorveglianza delle imprese di assicurazione private (Ordinanza sulla sorveglianza, OS) | OS | 2006-01-01 | 2006-01-01 ([RU 2005 5305](https://fedlex.data.admin.ch/eli/oc/2005/735)) |
+| [961.011.1](961.011.1%20Ordinanza%20dell%27Autorit%C3%A0%20federale%20di%20vigilanza%20sui%20mercati%20finanziari%20sulla%20sorveglianza%20delle%E2%80%A6%20%282005%29.md) | Ordinanza dell'Autorità federale di vigilanza sui mercati finanziari del 9 novembre 2005 sulla sorveglianza delle imprese di assicurazione private (Ordinanza FINMA sulla sorveglianza delle assicurazioni, OS-FINMA) | OS-FINMA | 2006-01-01 | 2006-01-01 ([RU 2005 5383](https://fedlex.data.admin.ch/eli/oc/2005/736)) |
