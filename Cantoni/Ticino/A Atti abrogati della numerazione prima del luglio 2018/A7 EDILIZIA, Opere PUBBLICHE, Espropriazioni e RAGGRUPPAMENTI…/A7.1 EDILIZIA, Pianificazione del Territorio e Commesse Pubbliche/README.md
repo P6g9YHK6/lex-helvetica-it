@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [7.1.1.1.5](7.1.1.1.5%20Regolamento%20cantonale%20posteggi%20privati%20%28Rcpp%29.md) | Regolamento cantonale posteggi privati | Rcpp | 2006-01-01 | 2006-01-01 |
 | [7.1.2.1.3](7.1.2.1.3%20Decreto%20esecutivo%20Tariffario%20per%20le%20prestazioni%20del%20Dipartimento%20del%20territorio%20ai%E2%80%A6%20%28art.%203%20cpv.%202%20LE%29.md) | Decreto esecutivo Tariffario per le prestazioni del Dipartimento del territorio ai Comuni (art. 3 cpv. 2 LE) |  | 1993-03-15 | 1993-03-15 |
 | [7.1.2.2](7.1.2.2%20Decreto%20esecutivo%20sui%20provvedimenti%20di%20risparmio%20energetico%20nell%E2%80%99%20edilizia.md) | Decreto esecutivo sui provvedimenti di risparmio energetico nell’ edilizia |  | 2002-02-08 | 2002-02-08 |
 | [7.1.4.1.1](7.1.4.1.1%20Regolamento%20di%20applicazione%20della%20legge%20cantonale%20sulle%20commesse%20pubbliche%20%28RLCPubb%29.md) | Regolamento di applicazione della legge cantonale sulle commesse pubbliche | RLCPubb | 2005-07-08 | 2005-07-08 |
