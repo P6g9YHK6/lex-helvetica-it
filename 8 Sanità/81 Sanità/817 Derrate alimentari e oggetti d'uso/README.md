@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
+![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
 
 ## Atti
 
@@ -23,6 +23,7 @@
 | [817.022.110](817.022.110%20Ordinanza%20del%20DFI%20sulle%20bevande%20alcoliche.md) | Ordinanza del DFI del 23 novembre 2005 sulle bevande alcoliche |  | 2006-01-01 | 2006-01-01 ([RU 2005 6097](https://fedlex.data.admin.ch/eli/oc/2005/803)) |
 | [817.022.111](817.022.111%20Ordinanza%20del%20DFI%20sulle%20bevande%20analcoliche%20%28in%20particolare%20t%C3%A8%2C%20t%C3%A8%20di%20erbe%2C%20caff%C3%A8%2C%20succhi%2C%20sciroppi%E2%80%A6.md) | Ordinanza del DFI del 23 novembre 2005 sulle bevande analcoliche (in particolare tè, tè di erbe, caffè, succhi, sciroppi, gazose) |  | 2006-01-01 | 2006-01-01 ([RU 2005 6135](https://fedlex.data.admin.ch/eli/oc/2005/804)) |
 | [817.022.31](817.022.31%20Ordinanza%20del%20DFI%20sugli%20additivi%20ammessi%20nelle%20derrate%20alimentari%20%28Ordinanza%20sugli%20additivi%2C%20OAdd%29.md) | Ordinanza del DFI del 23 novembre 2005 sugli additivi ammessi nelle derrate alimentari (Ordinanza sugli additivi, OAdd) | OAdd | 2006-01-01 | 2006-01-01 ([RU 2005 6191](https://fedlex.data.admin.ch/eli/oc/2005/806)) |
+| [817.022.32](817.022.32%20Ordinanza%20del%20DFI%20sull%27aggiunta%20di%20sostanze%20essenziali%20o%20fisiologicamente%20utili%20a%20derrate%20alimentari.md) | Ordinanza del DFI del 23 novembre 2005 sull'aggiunta di sostanze essenziali o fisiologicamente utili a derrate alimentari |  | 2006-01-01 | 2006-01-01 ([RU 2005 6345](https://fedlex.data.admin.ch/eli/oc/2005/807)) |
 | [817.041.1](817.041.1%20Ordinanza%20del%20DFI%20sui%20materiali%20e%20oggetti%20di%20materia%20plastica%20%28Ordinanza%20sulle%20materie%20plastiche%2C%20OPla%29.md) | Ordinanza del DFI del 26 giugno 1995 sui materiali e oggetti di materia plastica (Ordinanza sulle materie plastiche, OPla) | OPla | 1995-07-01 | 2005-08-01 ([RU 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
 | [817.042.1](817.042.1%20Ordinanza%20del%20DFI%20sui%20cosmetici%20%28OCos%29.md) | Ordinanza del DFI del 26 giugno 1995 sui cosmetici (OCos) | OCos | 1995-07-01 | 2005-08-01 ([RU 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
 | [817.043.1](817.043.1%20Ordinanza%20sulla%20combustibilit%C3%A0%20dei%20materiali%20tessili%20%28Ordinanza%20sulla%20combustibilit%C3%A0%2C%20Ocomb%29.md) | Ordinanza del 26 giugno 1995 sulla combustibilità dei materiali tessili (Ordinanza sulla combustibilità, Ocomb) | Ocomb | 1995-07-01 | 2005-08-01 ([RU 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
