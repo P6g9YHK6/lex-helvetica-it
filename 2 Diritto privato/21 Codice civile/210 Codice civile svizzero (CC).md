@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20050601/it"
-version_date: "2005-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20060101/it"
+version_date: "2006-01-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 17 maggio 2005)
+del 10 dicembre 1907 (Stato 27 dicembre 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -760,9 +760,12 @@ Il domicilio delle persone giuridiche, salvo diversa disposizione degli statuti,
 
 <sup>1</sup> Venendo sciolta una persona giuridica, il suo patrimonio decade agli enti pubblici (Confederazione, Cantone, Comune) ai quali è appartenuta secondo la sua destinazione, salvo che sia altrimenti disposto dalla legge, dagli statuti, dall’atto di fondazione o dai suoi organi competenti.
 
-<sup>2</sup> Il patrimonio dev’essere applicato ad uno scopo possibilmente affine a quello precedentemente seguito.
+<sup>2</sup> Il patrimonio dev’essere applicato a uno scopo quanto possibile affine a quello precedentemente seguito.[^art_57-1]
 
-<sup>3</sup> Qualora una persona giuridica venga giudizialmente sciolta perché si propone un fine immorale od illecito, il patrimonio decade a favore degli enti pubblici malgrado ogni contraria disposizione.
+<sup>3</sup> Qualora una persona giuridica venga sciolta perché si propone un fine immorale o illecito, il patrimonio decade a favore degli enti pubblici nonostante ogni contraria disposizione.[^art_57-2]
+
+[^art_57-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
+[^art_57-2]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 
 ###### II. Liquidazione
 
@@ -972,9 +975,14 @@ Per costituire una fondazione occorre che siano destinati dei beni al conseguime
 
 ###### Art. 81 <a id="art-81"></a>
 
-<sup>1</sup> La costituzione avviene per atto pubblico o per disposizione di ultima volontà.
+<sup>1</sup> La fondazione è costituita per atto pubblico o per disposizione a causa di morte.
 
-<sup>2</sup> L’iscrizione nel registro di commercio si eseguisce secondo l’atto di fondazione od, occorrendo, secondo le istruzioni dell’autorità di vigilanza; indica inoltre i nomi dei membri dell’amministrazione.
+<sup>2</sup> L’iscrizione nel registro di commercio si eseguisce secondo l’atto di fondazione od, occorrendo, secondo le istruzioni dell’autorità di vigilanza; indica inoltre i nomi dei membri dell’amministrazione.[^art_81-1]
+
+<sup>3</sup> L’autorità che procede alla pubblicazione della disposizione a causa di morte comunica all’ufficiale del registro di commercio la costituzione della fondazione.[^art_81-2]
+
+[^art_81-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
+[^art_81-2]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 
 ###### III. Contestazione
 
@@ -984,13 +992,51 @@ La fondazione può essere contestata dagli eredi o creditori del fondatore al pa
 
 ##### B. Organizzazione
 
-###### Art. 83 <a id="art-83"></a>
+###### I. In genere
 
-<sup>1</sup> Gli organi della fondazione ed il modo di amministrarla sono determinati dall’atto di fondazione.
+###### Art. 83[^art_83-1] <a id="art-83"></a>
 
-<sup>2</sup> Se l’organizzazione prevista non è sufficientemente determinata, l’autorità di vigilanza deve ordinare le misure necessarie.
+<sup>1</sup> Gli organi della fondazione e il modo di amministrarla sono determinati dall’atto di fondazione.
 
-<sup>3</sup> Ove non sia possibile di organizzare la fondazione conformemente al suo fine, l’autorità di vigilanza ne devolve il patrimonio ad un’altra fondazione avente uno scopo possibilmente affine, eccettoché vi si opponga il fondatore od una espressa disposizione dell’atto di fondazione.
+<sup>2</sup> Se l’organizzazione prevista non è sufficiente, se la fondazione è priva di uno degli organi prescritti o se uno di tali organi non è composto regolarmente, l’autorità di vigilanza prende le misure necessarie. Può segnatamente:
+
+- 1. assegnare alla fondazione un termine per regolarizzare la situazione;
+- 2. nominare l’organo mancante o un commissario.
+
+<sup>3</sup> Se non è possibile organizzare la fondazione conformemente al suo fine, l’autorità di vigilanza ne devolve il patrimonio a un’altra fondazione avente uno scopo quanto possibile affine.
+
+<sup>4</sup> La fondazione si assume le spese di queste misure.
+
+[^art_83-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
+
+###### II. Ufficio di revisione
+
+###### 1. Designazione
+
+###### Art. 83a[^art_83a-1] <a id="art-83a"></a>
+
+<sup>1</sup> L’organo superiore della fondazione designa un ufficio di revisione.
+
+<sup>2</sup> Le persone incaricate della revisione devono essere indipendenti dalla fondazione. Non possono in particolare:
+
+- 1. far parte di un altro organo della fondazione;
+- 2. essere vincolate alla fondazione da un rapporto di lavoro;
+- 3. avere stretti legami di parentela con membri di organi della fondazione;
+- 4. essere destinatari della fondazione.
+
+<sup>3</sup> Il Consiglio federale può stabilire quando la fondazione deve eccezionalmente far capo a un revisore particolarmente qualificato.
+
+<sup>4</sup> L’autorità di vigilanza può esonerare la fondazione dall’obbligo di designare un ufficio di revisione. Il Consiglio federale ne stabilisce le condizioni.
+
+[^art_83a-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
+
+###### 2. Attribuzioni
+
+###### Art. 83*b*[^art_83b-1] <a id="art-83b"></a>
+
+L’ufficio di revisione verifica ogni anno la contabilità e la situazione patrimoniale della fondazione e redige una relazione a destinazione dell’organo superiore della stessa.
+
+[^art_83b-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 
 ##### C. Vigilanza
 
@@ -998,27 +1044,82 @@ La fondazione può essere contestata dagli eredi o creditori del fondatore al pa
 
 <sup>1</sup> Le fondazioni sono sottoposte alla vigilanza degli enti pubblici (Confederazione, Cantone o Comune) a cui appartengono per la loro destinazione.
 
+<sup>1bis</sup> I Cantoni possono sottoporre alla vigilanza della competente autorità cantonale le fondazioni di pertinenza comunale.[^art_84-1]
+
 <sup>2</sup> L’autorità di vigilanza provvede affinché i beni siano impiegati conformemente al fine della fondazione.
+
+[^art_84-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
+
+##### Cbis. Misure in caso di eccedenza dei debiti e d’insolvenza
+
+###### Art. 84*a*[^art_84a-1] <a id="art-84a"></a>
+
+<sup>1</sup> Se esiste fondato timore che la fondazione abbia un’eccedenza di debiti o che per lungo tempo non sarà più in grado di far fronte ai propri impegni, l’organo superiore della fondazione stila un bilancio intermedio in base al valore di alienazione dei beni e lo sottopone per verifica all’ufficio di revisione. Se la fondazione non dispone di un ufficio di revisione, l’organo superiore della fondazione sottopone il bilancio intermedio all’autorità di vigilanza.
+
+<sup>2</sup> Se constata che la fondazione ha un’eccedenza di debiti o che per lungo tempo non sarà più in grado di far fronte ai propri impegni, l’ufficio di revisione sottopone il bilancio intermedio all’autorità di vigilanza.
+
+<sup>3</sup> L’autorità di vigilanza ordina al consiglio di fondazione di prendere le misure necessarie. Se il consiglio di fondazione non vi provvede, l’autorità di vigilanza prende essa stessa le misure occorrenti.
+
+<sup>4</sup> All’occorrenza, l’autorità di vigilanza chiede che siano prese misure di esecuzione forzata; le disposizioni del diritto della società anonima concernenti la dichiarazione o il differimento del fallimento sono applicabili per analogia.
+
+[^art_84a-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
+
+##### Cter. Contabilità
+
+###### Art. 84*b*[^art_84b-1] <a id="art-84b"></a>
+
+<sup>1</sup> La fondazione tiene una contabilità. Le disposizioni del Codice delle obbligazioni concernenti la contabilità commerciale sono applicabili per analogia.
+
+<sup>2</sup> Se la fondazione esercita un’impresa in forma commerciale, le disposizioni del diritto della società anonima concernenti l’allestimento e la pubblicazione del conto annuale sono applicabili per analogia.
+
+[^art_84b-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 
 ##### D. Modificazione
 
-###### I. Della organizzazione
+###### I. Dell’organizzazione
 
-###### Art. 85 <a id="art-85"></a>
+###### Art. 85[^art_85-1] <a id="art-85"></a>
 
-L’autorità cantonale competente o, per le fondazioni soggette alla sorveglianza della Confederazione, il Consiglio federale[^art_85-1] può, sopra proposta dell’autorità di vigilanza e sentito l’organo superiore della fondazione, modificarne l’organismo, quando ciò sia urgentemente richiesto per la conservazione del patrimonio o per il mantenimento del fine.
+L’autorità federale o cantonale competente può, su proposta dell’autorità di vigilanza e sentito l’organo superiore della fondazione, modificare l’organizzazione della fondazione quando ciò sia urgentemente richiesto per la conservazione del patrimonio o per il mantenimento del fine.
 
-[^art_85-1]: Ora: il Dip. competente del CF (art. 47 della L del 21 mar. 1997 sull’organizzazione dell’amministrazione – RS 172.010). Contro le decisioni del Dip. e quelle delle autorità cantonali di vigilanza è ammissibile il ricorso al TF (art. 97 e segg. OG – RS 173.110).
+[^art_85-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 
 ###### II. Del fine
 
+###### 1. Su proposta dell’autorità di vigilanza o dell’organo superiore della fondazione
+
 ###### Art. 86 <a id="art-86"></a>
 
-<sup>1</sup> L’autorità cantonale competente o, per le fondazioni soggette alla sorveglianza della Confederazione, il Consiglio federale[^art_86-1] può, dietro proposta dell’autorità di vigilanza e sentito l’organo superiore della fondazione, modificarne il fine, se questo ha assunto un carattere o sortito un effetto affatto diverso da quello che aveva in origine, cosicché la fondazione manifestamente più non corrisponda all’intenzione del fondatore.
+<sup>1</sup> L’autorità federale o cantonale competente può, su proposta dell’autorità di vigilanza o dell’organo superiore della fondazione, modificare il fine della fondazione se questo ha assunto un carattere o sortito un effetto affatto diverso da quello che aveva in origine, cosicché la fondazione manifestamente più non corrisponda all’intenzione del fondatore.[^art_86-1]
 
 <sup>2</sup> Nelle stesse circostanze possono essere tolti o modificati gli oneri o le condizioni della fondazione che ne pregiudicano il fine.
 
-[^art_86-1]: Ora: il Dip. competente del CF (art. 61 cpv. 2 e 3 della L del 19 set. 1978 sull’organizzazione dell’amministrazione – RS 172.010). Contro le decisioni del Dip. e quelle delle autorità cantonali di vigilanza è ammissibile il ricorso al TF (art. 97 e segg. OG – RS 173.110).
+[^art_86-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
+
+###### 2. Su richiesta del fondatore o in virtù di una sua disposizione a causa di morte
+
+###### Art. 86*a*[^art_86a-1] <a id="art-86a"></a>
+
+<sup>1</sup> L’autorità federale o cantonale competente modifica il fine della fondazione su richiesta del fondatore o in virtù di una sua disposizione a causa di morte se tale possibilità è stata prevista nell’atto di fondazione e sono trascorsi almeno dieci anni dalla costituzione della fondazione o dall’ultima modifica chiesta dal fondatore.
+
+<sup>2</sup> Se la fondazione persegue uno scopo pubblico o di utilità pubblica secondo l’articolo 56 lettera g della legge federale del 14 dicembre 1990[^art_86a-2] sull’imposta federale diretta, anche il nuovo fine dev’essere pubblico o di utilità pubblica.
+
+<sup>3</sup> Il diritto di esigere la modifica del fine non si può cedere e non si trasmette per successione. Se il fondatore è una persona giuridica, esso si estingue al più tardi dopo venti anni dalla costituzione della fondazione.
+
+<sup>4</sup> Se la fondazione è stata costituita da più persone, esse possono chiedere la modifica del fine soltanto congiuntamente.
+
+<sup>5</sup> L’autorità che procede alla pubblicazione della disposizione a causa di morte comunica all’autorità di vigilanza competente la prevista modifica del fine della fondazione.
+
+[^art_86a-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
+[^art_86a-2]: RS 642.11
+
+###### III. Modifiche accessorie dell’atto di fondazione
+
+###### Art. 86*b*[^art_86b-1] <a id="art-86b"></a>
+
+L’autorità di vigilanza può, sentito l’organo superiore della fondazione, apportare modifiche accessorie all’atto di fondazione, sempreché esse siano richieste da motivi oggettivamente fondati e non pregiudichino i diritti di terzi.
+
+[^art_86b-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 
 ##### E. Fondazioni di famiglia ed ecclesiastiche
 
@@ -1026,25 +1127,36 @@ L’autorità cantonale competente o, per le fondazioni soggette alla sorveglian
 
 <sup>1</sup> Non sono soggette alle autorità di vigilanza le fondazioni di famiglia e le fondazioni ecclesiastiche riservate le prescrizioni del diritto pubblico.
 
+<sup>1bis</sup> Le fondazioni di famiglia e le fondazioni ecclesiastiche non sono tenute a designare un ufficio di revisione.[^art_87-1]
+
 <sup>2</sup> Le controversie di diritto privato sono di competenza del giudice.
 
-##### F. Soppressione
+[^art_87-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 
-###### I. Per legge o per sentenza
+##### F. Soppressione e cancellazione dal registro
 
-###### Art. 88 <a id="art-88"></a>
+###### I. Soppressione da parte dell’autorità competente
 
-<sup>1</sup> La soppressione di una fondazione avviene per legge quando il suo fine non possa più essere raggiunto.
+###### Art. 88[^art_88-1] <a id="art-88"></a>
 
-<sup>2</sup> Avviene per sentenza del giudice quando il fine sia diventato illecito od immorale.
+<sup>1</sup> L’autorità federale o cantonale competente pronuncia la soppressione della fondazione, su richiesta o d’ufficio, se:
 
-###### II. Diritto all’azione e cancellazione dal registro
+- 1. il fine non può più essere conseguito e la fondazione non può essere mantenuta mediante una modifica dell’atto di fondazione; o
+- 2. il fine è diventato illecito o immorale.
 
-###### Art. 89 <a id="art-89"></a>
+<sup>2</sup> La soppressione delle fondazioni di famiglia e delle fondazioni ecclesiastiche è pronunciata dal giudice.
 
-<sup>1</sup> La soppressione può essere domandata dall’autorità di vigilanza o da chiunque vi abbia un interesse.
+[^art_88-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 
-<sup>2</sup> Essa viene notificata all’ufficio del registro per la cancellazione.
+###### II. Legittimazione attiva, cancellazione dal registro
+
+###### Art. 89[^art_89-1] <a id="art-89"></a>
+
+<sup>1</sup> La richiesta o azione di soppressione della fondazione può essere proposta da chiunque vi abbia un interesse.
+
+<sup>2</sup> La soppressione è notificata all’ufficiale del registro di commercio affinché proceda alla cancellazione dell’iscrizione.
+
+[^art_89-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 
 ##### G. Fondazioni di previdenza a favore del personale
 
@@ -1149,16 +1261,15 @@ Le azioni derivanti dal fidanzamento si prescrivono in un anno dalla rottura del
 
 ###### B. Impedimenti al matrimonio
 
-###### I. Parentela e affinità in linea discendente
+###### I. Parentela
 
 ###### Art. 95 <a id="art-95"></a>
 
-<sup>1</sup> È proibito contrarre matrimonio:
-
-- 1. tra parenti in linea retta nonché tra i fratelli o le sorelle germani, consanguinei o uterini, senza distinzione di parentela per discendenza o adozione;
-- 2. tra patrigno o matrigna e i rispettivi figliastri; questo impedimento vale ancorché il matrimonio da cui deriva sia stato dichiarato nullo o sia stato sciolto.
+<sup>1</sup> È proibito contrarre matrimonio tra parenti in linea retta nonché tra fratelli o sorelle germani, consanguinei o uterini, senza distinzione di parentela per discendenza o adozione.[^art_95-1]
 
 <sup>2</sup> L’adozione non annulla l’impedimento della parentela esistente fra l’adottato e i suoi discendenti, da un lato, e la sua famiglia del sangue dall’altro.
+
+[^art_95-1]: Nuovo testo giusta il n. 8 dell’all. alla LF del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2006 (RS 211.231).
 
 ###### II. Matrimonio antecedente
 
@@ -1258,7 +1369,9 @@ Il matrimonio celebrato da un ufficiale dello stato civile può essere annullato
 
 - 1. al momento della celebrazione uno degli sposi era già coniugato e il precedente matrimonio non era stato sciolto per divorzio o morte del coniuge;
 - 2. al momento della celebrazione uno degli sposi non era capace di discernimento e da allora non ha riacquistato la capacità di discernimento;
-- 3. la celebrazione era vietata per parentela o per affinità in linea discendente.
+- 3. [^art_105-1] la celebrazione era vietata per parentela.
+
+[^art_105-1]: Nuovo testo giusta il n. 8 dell’all. alla LF del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2006 (RS 211.231).
 
 ###### II. Azione
 
@@ -3891,7 +4004,7 @@ Cessando l’autorità o l’amministrazione parentale, i genitori devono conseg
 
 <sup>3</sup> Ove occorra, si rivolgerà all’autorità competente per i provvedimenti necessari.
 
-###### III. Credito dei figli degli abiatici
+###### III. Credito dei figli e degli abiatici
 
 ###### 1. Condizioni
 
@@ -6793,15 +6906,15 @@ L’azione di rescissione del contratto di divisione è soggetta alle norme dell
 
 <sup>2</sup> Egli può rivendicarla contro chiunque la ritenga senza diritto e respingere qualsiasi indebita ingerenza.
 
-Art. 641a[^art_641-1]
-
-[^art_641-1]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207).
-
 ###### II. Animali
 
-1 Gli animali non sono cose.
+###### Art. 641*a*[^art_641a-1] <a id="art-641a"></a>
 
-2 Salvo disciplinamenti particolari, le prescrizioni applicabili alle cose sono parimenti valide per gli animali.
+<sup>1</sup> Gli animali non sono cose.
+
+<sup>2</sup> Salvo disciplinamenti particolari, le prescrizioni applicabili alle cose sono parimenti valide per gli animali.
+
+[^art_641a-1]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207).
 
 ##### B. Estensione della proprietà
 
@@ -6996,17 +7109,17 @@ Le disposizioni concernenti l’esclusione d’un comproprietario si applicano p
 
 <sup>3</sup> Trattandosi di divisione in natura la differenza dei lotti può essere conguagliata in denaro.
 
-Art. 651a[^art_651-1]
-
-[^art_651-1]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207).
-
 ###### c. Animali domestici
 
-1 Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo, in caso di litigio il tribunale ne attribuisce la proprietà esclusiva alla parte in grado di garantire loro la sistemazione migliore dal profilo della protezione degli animali.
+###### Art. 651*a*[^art_651a-1] <a id="art-651a"></a>
 
-2 Il giudice può obbligare la parte a cui è attribuito l’animale a versare un adeguato indennizzo alla controparte; egli ne determina liberamente l’ammontare secondo il suo apprezzamento.
+<sup>1</sup> Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo, in caso di litigio il tribunale ne attribuisce la proprietà esclusiva alla parte in grado di garantire loro la sistemazione migliore dal profilo della protezione degli animali.
 
-3 Il tribunale adotta le necessarie misure provvisionali, segnatamente in relazione alla sistemazione provvisoria dell’animale.
+<sup>2</sup> Il giudice può obbligare la parte a cui è attribuito l’animale a versare un adeguato indennizzo alla controparte; egli ne determina liberamente l’ammontare secondo il suo apprezzamento.
+
+<sup>3</sup> Il tribunale adotta le necessarie misure provvisionali, segnatamente in relazione alla sistemazione provvisoria dell’animale.
+
+[^art_651a-1]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207).
 
 ###### II. Proprietà comune
 
@@ -7938,15 +8051,15 @@ Le cose senza padrone diventano proprietà di colui che se ne impossessa con l�
 
 <sup>3</sup> Chi ritrova una cosa in una casa abitata o in uno stabilimento destinato al servizio od al trasporto pubblico, deve consegnarla al padrone di casa, al locatario od alle persone incaricate della sorveglianza.
 
-Art. 720a[^art_720-1]
-
-[^art_720-1]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207). Il cpv. 2 entra in vigore il 1° apr. 2004.
-
 ###### b. Nel caso di animali
 
-1 Chi trova un animale smarrito è tenuto, fatto salvo l’articolo 720 capoverso 3, a darne avviso al proprietario e, non conoscendolo, a darne avviso agli oggetti smarriti.
+###### Art. 720*a*[^art_720a-1] <a id="art-720a"></a>
 
-2 I Cantoni designano l’ufficio a cui rivolgere l’avviso.
+<sup>1</sup> Chi trova un animale smarrito è tenuto, fatto salvo l’articolo 720 capoverso 3, a darne avviso al proprietario e, non conoscendolo, a darne avviso agli oggetti smarriti.
+
+<sup>2</sup> I Cantoni designano l’ufficio a cui rivolgere l’avviso.
+
+[^art_720a-1]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207). Il cpv. 2 entra in vigore il 1° apr. 2004.
 
 ###### 2. Custodia ed incanto pubblico
 
@@ -11406,9 +11519,9 @@ Le concessioni di acque pubbliche, in quanto siano date per almeno trent’anni 
 
 #### F. a H. ...
 
-##### Art. 57[^art_57-1] <a id="art-57-2"></a>
+##### Art. 57[^art_57-3] <a id="art-57-2"></a>
 
-[^art_57-1]: Abrogato dall’art. 53 cpv. 1 lett. b della LF dell’8 nov. 1934 su le banche e le casse di risparmio (RS 952.0).
+[^art_57-3]: Abrogato dall’art. 53 cpv. 1 lett. b della LF dell’8 nov. 1934 su le banche e le casse di risparmio (RS 952.0).
 
 #### J. Modificazioni della legge sull’esecuzione e sul fallimento
 
