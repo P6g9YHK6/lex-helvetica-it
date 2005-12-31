@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -27,6 +27,7 @@
 | [412.101.220.17](412.101.220.17%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Carrozziera%20verniciatrice-Carrozziere%20verniciatore.md) | Ordinanza sulla formazione professionale di base Carrozziera verniciatrice/Carrozziere verniciatore |  | 2006-01-01 | 2006-01-01 ([RU 2005 3353](https://fedlex.data.admin.ch/eli/oc/2005/488)) |
 | [412.101.220.18](412.101.220.18%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Verniciatrice%20industriale-Verniciatore%20industriale.md) | Ordinanza sulla formazione professionale di base Verniciatrice industriale/Verniciatore industriale |  | 2006-01-01 | 2006-01-01 ([RU 2006 367](https://fedlex.data.admin.ch/eli/oc/2006/58)) |
 | [412.101.220.19](412.101.220.19%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Falegname%20CFP.md) | Ordinanza sulla formazione professionale di base Falegname CFP |  | 2006-01-01 | 2006-01-01 ([RU 2006 201](https://fedlex.data.admin.ch/eli/oc/2006/36)) |
+| [412.101.220.26](412.101.220.26%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Operatrice%20pubblicitaria-Operatore%20pubblicitario%E2%80%A6.md) | Ordinanza sulla formazione professionale di base Operatrice pubblicitaria/Operatore pubblicitario con attestato federale di capacità |  | 2006-01-01 | 2006-01-01 ([RU 2006 581](https://fedlex.data.admin.ch/eli/oc/2006/79)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DFE%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%20di%20formazione%E2%80%A6.md) | Ordinanza del DFE concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori |  | 2005-04-01 | 2005-04-01 ([RU 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale.md) | Ordinanza del 30 novembre 1998 sulla maturità professionale |  | 1999-01-01 | 2005-01-01 ([RU 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
 | [412.104.7](412.104.7%20Ordinanza%20concernente%20l%27Istituto%20pedagogico%20svizzero%20di%20formazione%20professionale.md) | Ordinanza del 7 settembre 1983 concernente l'Istituto pedagogico svizzero di formazione professionale |  | 1983-10-01 | 2001-04-01 ([RU 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
