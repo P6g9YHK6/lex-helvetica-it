@@ -3,8 +3,8 @@ sr: "661"
 title: "Legge federale del 12 giugno 1959 sulla tassa d'esenzione dall'obbligo militare (LTEO)"
 short: "LTEO"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20050701/it"
-version_date: "2005-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20060101/it"
+version_date: "2006-01-01"
 type: "Legge federale"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Legge federale sulla tassa d’esenzione dall’obbligo militare (LTEO)[^preamble-1]
 
-del 12 giugno 1959 (Stato 12  luglio 2005)
+del 12 giugno 1959 (Stato 9  agosto 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -102,7 +102,7 @@ Esenzione degli Svizzeri all’estero dalla tassa militare[^art_4a-2]
 
 - a. all’inizio dell’anno di assoggettamento sia domiciliato all’estero da più di tre anni senza interruzione;
 - b.[^art_4a-4] durante l’anno di assoggettamento debba prestare servizio militare o servizio civile nello Stato straniero in cui è domiciliato o pagare un tributo corrispondente alla tassa d’esenzione dall’obbligo militare;
-- c.[^art_4a-5]  durante l’anno di assoggettamento, in qualità di cittadino dello Stato straniero in cui ha il suo domicilio, sia a disposizione dell’esercito o del servizio civile di questo Stato, dopo aver prestato i servizi regolamentari.
+- c.[^art_4a-5] durante l’anno di assoggettamento, in qualità di cittadino dello Stato straniero in cui ha il suo domicilio, sia a disposizione dell’esercito o del servizio civile di questo Stato, dopo aver prestato i servizi regolamentari.
 
 <sup>2</sup> Se la persona soggetta all’obbligo militare era già stata domiciliata all’estero anteriormente, questi soggiorni all’estero sono computati nel periodo di tre anni, sempre che i soggiorni siano durati ogni volta almeno dodici mesi.[^art_4a-6]
 
@@ -200,14 +200,14 @@ Deduzioni
 
 <sup>1</sup> Sono dedotti dal reddito netto:
 
-- a. 5000 franchi per gli assoggettati coniugati che vivono in comunione domestica, nonché per gli assoggettati vedovi, separati legalmente o di fatto, divorziati e celibi, che vivono nella medesima economia domestica con figli o persone bisognose al cui sostentamento provvedono in modo essenziale;
+- a.[^art_12-2] 5500 franchi per gli assoggettati coniugati che vivono in comunione domestica, nonché per gli assoggettati vedovi, separati legalmente o di fatto, divorziati e celibi, che vivono nella medesima economia domestica con figli o persone bisognose al cui sostentamento provvedono in modo essenziale;
 - b. le deduzioni sociali secondo le disposizioni vigenti per l’imposta federale diretta, nell’anno di assoggettamento;
-- c. le prestazioni imponibili che l’assoggettato riceve dall’assicurazione militare, dall’assicurazione per l’invalidità, dall’Istituto nazionale svizzero d’assicurazione contro gli infortuni o da un altro istituto d’assicurazione infortuni, malattie o invalidità di diritto pubblico o privato;
-- d. le spese di sostentamento provate causate da invalidità, qualora l’assoggettato non benefici per le medesime di alcuna prestazione di assicurazioni di diritto pubblico o privato.
+- c. le prestazioni imponibili che l’assoggettato riceve dall’assicurazione militare, dall’assicurazione per l’invalidità, dall’Istituto nazionale svizzero d’assicurazione contro gli infortuni o da un altro istituto d’assicurazione infortuni, malattie o invalidità di diritto pubblico o privato; d. le spese di sostentamento provate causate da invalidità, qualora l’assoggettato non benefici per le medesime di alcuna prestazione di assicurazioni di diritto pubblico o privato.
 
 <sup>2</sup> È determinante la situazione dell’assoggettato nel periodo di tassazione dell’imposta su cui si fonda il calcolo della tassa. Se la tassa è fissata su dichiarazione speciale, è determinante la situazione in cui si trovava l’assoggettato alla fine dell’anno di assoggettamento.
 
 [^art_12-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639). 
+[^art_12-2]: Nuovo testo giusta l’art. 1 dell’O del DFF del 14 lug. 2005 concernente l’adeguamento della deduzione per i coniugati e per gli assoggettati ad essi equiparati in ambito di tassa d’esenzione dell’obbligo militare, in vigore dal 1° gen. 2006 (RU 2005 3585). È applicabile per la prima volta all’anno di assoggettamento 2006 (art. 2 di detta O). 
 
 ## Capoverso terzo: Calcolo della tassa
 
@@ -432,7 +432,7 @@ Anno di tassazione
 
 Scadenza
 
-<sup>1</sup> La tassa scade, di regola, il 1º maggio dell’anno civile successivo all’anno di assoggettamento (termine generale di scadenza).
+<sup>1</sup> La tassa scade, di regola, il 1° maggio dell’anno civile successivo all’anno di assoggettamento (termine generale di scadenza).
 
 <sup>2</sup> Con la notificazione della decisione di tassazione scadono:
 
@@ -632,11 +632,12 @@ Chiunque, intenzionalmente o per negligenza, non si conforma, nonostante diffida
 
 <sup>3</sup> L’amministrazione deve notificare per iscritto la decisione amministrativa all’incolpato e informarlo che ha la facoltà di rivolgersi ad essa, nel termine di 30 giorni dalla notificazione, per chiedere una decisione giudiziaria.
 
-<sup>4</sup> Se la decisione giudiziaria è chiesta tempestivamente, l’amministrazione trasmette gli atti al giudice penale. Qualora la decisione giudiziaria non sia chiesta tempestivamente, la decisione amministrativa è equiparata a una sentenza passata in giudicato.<sup>119</sup>
+<sup>4</sup> Se la decisione giudiziaria è chiesta tempestivamente, l’amministrazione trasmette gli atti al giudice penale. Qualora la decisione giudiziaria non sia chiesta tempestivamente, la decisione amministrativa è equiparata a una sentenza passata in giudicato.[^art_44-4]
 
 [^art_44-1]: RS 312.0 
 [^art_44-2]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639). 
 [^art_44-3]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RS 824.0). 
+[^art_44-4]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768). 
 
 ## Capoverso nono: Regolamento dei conti con la Confederazione
 
@@ -664,8 +665,6 @@ L’uso di documenti nella procedura d’applicazione della presente legge non c
 
 <sup>1</sup> Il Consiglio federale emana le disposizioni d’esecuzione. Disciplina in particolare la tassazione e la riscossione della tassa militare[^art_47-2] degli assoggettati con congedo per l’estero, nonché la revisione delle decisioni e sentenze passate in giudicato.[^art_47-3]
 
-<sup>119</sup> Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768).
-
 <sup>2</sup> Il Consiglio federale può estendere l’applicazione della presente legge ai cittadini di uno Stato straniero, domiciliati in Svizzera, qualora quello Stato sottoponga i cittadini svizzeri a un servizio militare o civile personale o al pagamento di una tassa d’esenzione.[^art_47-4]
 
 <sup>3</sup> Il Consiglio federale adegua di volta in volta la deduzione per assoggettati coniugati di cui all’articolo 12 capoverso 1 lettera a ai principi vigenti in materia di rincaro per l’imposta federale diretta.[^art_47-5]
@@ -683,9 +682,8 @@ L’uso di documenti nella procedura d’applicazione della presente legge non c
 <sup>2</sup> Sono segnatamente abrogate:
 
 - a. la legge federale del 28 giugno 1878[^art_48-1] sulla tassa d’esenzione dal servizio militare;
-- b. la legge federale del 29 marzo 1901[^art_48-2] che completa quella del 28 giugno 1878 sulla tassa d’esenzione dal servizio militare;
-- c. il decreto federale del 4 aprile 1946[^art_48-3] concernente il computo del servizio militare prestato pel calcolo della tassa militare;
-- d. l’articolo 166 dell’Organizzazione militare.[^art_48-4]
+- b. la legge federale del 29 marzo 1901[^art_48-2] che completa quella del 28 giugno 1878 sulla tassa d’esenzione dal servizio militare; c. il decreto federale del 4 aprile 1946[^art_48-3] concernente il computo del servizio militare prestato pel calcolo della tassa militare;
+- d. l’articolo 166 dell’Organizzazione militare del 12 aprile 1907[^art_48-4].
 
 [^art_48-1]: [CS 5 151] 
 [^art_48-2]: [CS 5 155] 
@@ -699,6 +697,10 @@ L’uso di documenti nella procedura d’applicazione della presente legge non c
 <sup>2</sup> Il diritto anteriore continua a reggere le tasse dovute per il tempo precedente a tale data, ed il loro rimborso, come anche le pene e le multe incorse per infrazioni commesse prima di tale data.
 
 <sup>3</sup> La competenza, la procedura e i rimedi giuridici sono disciplinati dalla presente legge, in tutti i casi in cui il procedimento sia iniziato più di un anno dopo l’entrata in vigore della medesima.
+
+Data dell’entrata in vigore: 1° gennaio 1960[^art_49-1]
+
+[^art_49-1]: DCF del 14 dic. 1959 (RU 1959 2142). 
 
 ## Disposizioni finali della modificazione del 22 giugno 1979[^disposizioni_finali_della_modificazione_-1]
 
@@ -734,8 +736,4 @@ IV
 <sup>2</sup> Il Consiglio federale determina l’entrata in vigore della presente legge e l’anno di assoggettamento cui essa si applica per la prima volta.[^disposizioni_finali_della_modificazione_-6]
 
 [^disposizioni_finali_della_modificazione_-5]: RU 1994 2777; FF 1993 II 639 
-[^disposizioni_finali_della_modificazione_-6]: Essa si applica per la prima volta per l’anno 1995 (art. 1 dell’O del 9 nov. 1994 – RS 661.0).  
-
-Data dell’entrata in vigore: 1° gennaio 1960133
-
-<sup>133</sup> DCF del 14 dic. 1959 (RU 1959 2142). 
+[^disposizioni_finali_della_modificazione_-6]: Essa si applica per la prima volta per l’anno 1995 (art. 1 dell’O del 9 nov. 1994 – RS 661.0). 
