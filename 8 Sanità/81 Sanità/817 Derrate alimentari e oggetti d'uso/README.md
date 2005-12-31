@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
+![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
 
 ## Atti
 
@@ -18,6 +18,7 @@
 | [817.022.102](817.022.102%20Ordinanza%20del%20DFI%20concernente%20l%27acqua%20potabile%2C%20l%27acqua%20sorgiva%20e%20l%27acqua%20minerale.md) | Ordinanza del DFI del 23 novembre 2005 concernente l'acqua potabile, l'acqua sorgiva e l'acqua minerale |  | 2006-01-01 | 2006-01-01 ([RU 2005 5929](https://fedlex.data.admin.ch/eli/oc/2005/795)) |
 | [817.022.103](817.022.103%20Ordinanza%20del%20DFI%20sulle%20minestre%2C%20le%20spezie%20e%20l%27aceto.md) | Ordinanza del DFI del 23 novembre 2005 sulle minestre, le spezie e l'aceto |  | 2006-01-01 | 2006-01-01 ([RU 2005 5941](https://fedlex.data.admin.ch/eli/oc/2005/796)) |
 | [817.022.104](817.022.104%20Ordinanza%20del%20DFI%20sugli%20alimenti%20speciali.md) | Ordinanza del DFI del 23 novembre 2005 sugli alimenti speciali |  | 2006-01-01 | 2006-01-01 ([RU 2005 5953](https://fedlex.data.admin.ch/eli/oc/2005/797)) |
+| [817.022.105](817.022.105%20Ordinanza%20del%20DFI%20concernente%20l%27olio%20e%20il%20grasso%20commestibili%20nonch%C3%A9%20i%20prodotti%20da%20essi%20ottenuti.md) | Ordinanza del DFI del 23 novembre 2005 concernente l'olio e il grasso commestibili nonché i prodotti da essi ottenuti |  | 2006-01-01 | 2006-01-01 ([RU 2005 6009](https://fedlex.data.admin.ch/eli/oc/2005/798)) |
 | [817.022.291](817.022.291%20Ordinanza%20del%20DFI%20concernente%20i%20funghi%20commestibili%20%28Ordinanza%20sui%20funghi%2C%20OFung%29.md) | Ordinanza del DFI del 26 giugno 1995 concernente i funghi commestibili (Ordinanza sui funghi, OFung) | OFung | 1995-07-01 | 2004-05-01 ([RU 2004 1099](https://fedlex.data.admin.ch/eli/oc/2004/123)) |
 | [817.022.361](817.022.361%20Ordinanza%20del%20DFI%20concernente%20le%20procedure%20e%20i%20trattamenti%20enologici%20ammessi.md) | Ordinanza del DFI del 27 marzo 2002 concernente le procedure e i trattamenti enologici ammessi |  | 2002-05-01 | 2004-05-01 ([RU 2004 1107](https://fedlex.data.admin.ch/eli/oc/2004/124)) |
 | [817.041.1](817.041.1%20Ordinanza%20del%20DFI%20sui%20materiali%20e%20oggetti%20di%20materia%20plastica%20%28Ordinanza%20sulle%20materie%20plastiche%2C%20OPla%29.md) | Ordinanza del DFI del 26 giugno 1995 sui materiali e oggetti di materia plastica (Ordinanza sulle materie plastiche, OPla) | OPla | 1995-07-01 | 2005-08-01 ([RU 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
