@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
+![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
 
 ## Atti
 
@@ -30,6 +30,7 @@
 | [817.023.41](817.023.41%20Ordinanza%20del%20DFI%20sugli%20oggetti%20che%20vengono%20a%20contatto%20con%20le%20mucose%2C%20la%20pelle%20e%20i%20capelli%20nonch%C3%A9%E2%80%A6.md) | Ordinanza del DFI del 23 novembre 2005 sugli oggetti che vengono a contatto con le mucose, la pelle e i capelli nonché sulle candele, sui fiammiferi, sugli accendini e sugli articoli per scherzi (Ordinanza sugli oggetti che vengono a contatto con il corpo umano, OCCU) |  | 2006-01-01 | 2006-01-01 ([RU 2005 6487](https://fedlex.data.admin.ch/eli/oc/2005/811)) |
 | [817.023.61](817.023.61%20Ordinanza%20del%20DFI%20concernente%20i%20generatori%20aerosol.md) | Ordinanza del DFI del 23 novembre 2005 concernente i generatori aerosol |  | 2006-01-01 | 2006-01-01 ([RU 2005 6507](https://fedlex.data.admin.ch/eli/oc/2005/812)) |
 | [817.024.1](817.024.1%20Ordinanza%20del%20DFI%20sui%20requisiti%20igienici%20%28ORI%29%20%282005%29.md) | Ordinanza del DFI del 23 novembre 2005 sui requisiti igienici (ORI) | ORI | 2006-01-01 | 2006-01-01 ([RU 2005 6521](https://fedlex.data.admin.ch/eli/oc/2005/813)) |
+| [817.025.21](817.025.21%20Ordinanza%20del%20DFI%20concernente%20l%27esecuzione%20della%20legislazione%20sulle%20derrate%20alimentari.md) | Ordinanza del DFI del 23 novembre 2005 concernente l'esecuzione della legislazione sulle derrate alimentari |  | 2006-01-01 | 2006-01-01 ([RU 2005 6555](https://fedlex.data.admin.ch/eli/oc/2005/814)) |
 | [817.044.1](817.044.1%20Ordinanza%20del%20DFI%20concernente%20la%20sicurezza%20dei%20giocattoli%20%28Ordinanza%20sui%20giocattoli%2C%20OSG%29.md) | Ordinanza del DFI del 27 marzo 2002 concernente la sicurezza dei giocattoli (Ordinanza sui giocattoli, OSG) | OSG | 2002-05-01 | 2005-08-01 ([RU 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
 | [817.06](817.06%20Ordinanza%20sui%20prodotti%20del%20tabacco%20e%20gli%20articoli%20per%20fumatori%20con%E2%80%A6%20%28Ordinanza%20sul%20tabacco%2C%20OTab%29.md) | Ordinanza del 27 ottobre 2004 sui prodotti del tabacco e gli articoli per fumatori con succedanei del tabacco (Ordinanza sul tabacco, OTab) | OTab | 2004-11-01 | 2006-01-01 ([RU 2005 5451](https://fedlex.data.admin.ch/eli/oc/2005/746)) |
 | [817.190](817.190%20Ordinanza%20concernente%20la%20macellazione%20e%20il%20controllo%20delle%20carni%20%28OMCC%29%20%282005%29.md) | Ordinanza del 23 novembre 2005 concernente la macellazione e il controllo delle carni (OMCC) | OMCC | 2006-01-01 | 2006-01-01 ([RU 2005 5493](https://fedlex.data.admin.ch/eli/oc/2005/747)) |
