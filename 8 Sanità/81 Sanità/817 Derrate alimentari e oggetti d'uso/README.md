@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -24,6 +24,8 @@
 | [817.051](817.051%20Ordinanza%20del%20DFI%20sui%20requisiti%20igienici-microbiologici%20delle%E2%80%A6%20%28Ordinanza%20sui%20requisiti%20igienici%2C%20ORI%29.md) | Ordinanza del DFI del 26 giugno 1995 sui requisiti igienici-microbiologici delle derrate alimentari, degli oggetti d'uso, dei locali, degli impianti e del personale (Ordinanza sui requisiti igienici, ORI) | ORI | 1995-07-01 | 2004-02-01 ([RU 2004 543](https://fedlex.data.admin.ch/eli/oc/2004/37)) |
 | [817.06](817.06%20Ordinanza%20sui%20prodotti%20del%20tabacco%20e%20gli%20articoli%20per%20fumatori%20con%E2%80%A6%20%28Ordinanza%20sul%20tabacco%2C%20OTab%29.md) | Ordinanza del 27 ottobre 2004 sui prodotti del tabacco e gli articoli per fumatori con succedanei del tabacco (Ordinanza sul tabacco, OTab) | OTab | 2004-11-01 | 2006-01-01 ([RU 2005 5451](https://fedlex.data.admin.ch/eli/oc/2005/746)) |
 | [817.141](817.141%20Ordinanza%20concernente%20la%20designazione%20dei%20formaggi%20svizzeri.md) | Ordinanza del 10 dicembre 1981 concernente la designazione dei formaggi svizzeri |  | 1982-01-01 | 2002-07-01 ([RU 2002 848](https://fedlex.data.admin.ch/eli/oc/2002/149)) |
-| [817.190](817.190%20Ordinanza%20sull%27igiene%20delle%20carni%20%28OIgC%29%20%281995%29.md) | Ordinanza del 1° marzo 1995 sull'igiene delle carni (OIgC) | OIgC | 1995-07-01 | 2004-09-01 ([RU 2004 4057](https://fedlex.data.admin.ch/eli/oc/2004/592)) |
+| [817.190](817.190%20Ordinanza%20concernente%20la%20macellazione%20e%20il%20controllo%20delle%20carni%20%28OMCC%29%20%282005%29.md) | Ordinanza del 23 novembre 2005 concernente la macellazione e il controllo delle carni (OMCC) | OMCC | 2006-01-01 | 2006-01-01 ([RU 2005 5493](https://fedlex.data.admin.ch/eli/oc/2005/747)) |
+| [817.191.54](817.191.54%20Ordinanza%20sulla%20formazione%20degli%20organi%20di%20controllo%20dell%27igiene%20delle%20carni%20%28OFIgC%29.md) | Ordinanza del 1° marzo 1995 sulla formazione degli organi di controllo dell'igiene delle carni (OFIgC) | OFIgC | 1995-07-01 | 2006-01-01 ([RU 2005 5493](https://fedlex.data.admin.ch/eli/oc/2005/747)) |
+| [817.45](817.45%20Ordinanza%20sul%20controllo%20delle%20derrate%20alimentari%20nell%27esercito%20%28OCDAE%29.md) | Ordinanza dell'8 dicembre 1997 sul controllo delle derrate alimentari nell'esercito (OCDAE) |  | 1998-01-01 | 2006-01-01 ([RU 2005 5493](https://fedlex.data.admin.ch/eli/oc/2005/747)) |
 | [817.451](817.451%20Ordinanza%20concernente%20il%20controllo%20autonomo%20delle%20derrate%20alimentari%20dell%27esercito%20e%20la%20sua%20verifica.md) | Ordinanza del 22 gennaio 1998 concernente il controllo autonomo delle derrate alimentari dell'esercito e la sua verifica |  | 1998-02-01 | 1998-02-01 ([RU 1998 748](https://fedlex.data.admin.ch/eli/oc/1998/748_748_748)) |
 | [817.49](817.49%20Ordinanza%20del%20DFI%20sui%20requisiti%20per%20micologi%20provvisti%20di%20attestato%20%28Ordinanza%20sui%20micologi%2C%20OCfung%29.md) | Ordinanza del DFI del 26 giugno 1995 sui requisiti per micologi provvisti di attestato (Ordinanza sui micologi) | OCfung | 1995-07-01 | 2002-05-01 ([RU 2002 677](https://fedlex.data.admin.ch/eli/oc/2002/135)) |
