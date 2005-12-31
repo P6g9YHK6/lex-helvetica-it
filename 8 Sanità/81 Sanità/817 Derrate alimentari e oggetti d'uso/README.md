@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [817.021.23](817.021.23%20Ordinanza%20del%20DFI%20sulle%20sostanze%20estranee%20e%20sui%20componenti%20presenti%20negli%20alimenti%20%28Ordinanza%20sulle%E2%80%A6.md) | Ordinanza del DFI del 26 giugno 1995 sulle sostanze estranee e sui componenti presenti negli alimenti (Ordinanza sulle sostanze estranee e sui componenti, OSoE) | OSoE | 1995-07-01 | 2006-01-01 ([RU 2005 5749](https://fedlex.data.admin.ch/eli/oc/2005/793)) |
 | [817.021.24](817.021.24%20Ordinanza%20concernente%20l%27impiego%20di%20medicinali%20per%20animali%20destinati%20alla%20produzione%20di%20derrate%E2%80%A6.md) | Ordinanza del 22 dicembre 2000 concernente l'impiego di medicinali per animali destinati alla produzione di derrate alimentari |  | 2001-01-15 | 2001-01-15 ([RU 2001 17](https://fedlex.data.admin.ch/eli/oc/2001/4)) |
 | [817.021.55](817.021.55%20Ordinanza%20del%20DFI%20sul%20valore%20nutritivo%20%28OVn%29.md) | Ordinanza del DFI del 26 giugno 1995 sul valore nutritivo (OVn) | OVn | 1995-07-01 | 2004-07-01 ([RU 2004 3043](https://fedlex.data.admin.ch/eli/oc/2004/392)) |
+| [817.022.101](817.022.101%20Ordinanza%20del%20DFI%20sulle%20sorte%20di%20zuccheri%2C%20le%20derrate%20alimentari%20dolci%20e%20i%20prodotti%20di%20cacao.md) | Ordinanza del DFI del 23 novembre 2005 sulle sorte di zuccheri, le derrate alimentari dolci e i prodotti di cacao |  | 2006-01-01 | 2006-01-01 ([RU 2005 5909](https://fedlex.data.admin.ch/eli/oc/2005/794)) |
 | [817.022.291](817.022.291%20Ordinanza%20del%20DFI%20concernente%20i%20funghi%20commestibili%20%28Ordinanza%20sui%20funghi%2C%20OFung%29.md) | Ordinanza del DFI del 26 giugno 1995 concernente i funghi commestibili (Ordinanza sui funghi, OFung) | OFung | 1995-07-01 | 2004-05-01 ([RU 2004 1099](https://fedlex.data.admin.ch/eli/oc/2004/123)) |
 | [817.022.361](817.022.361%20Ordinanza%20del%20DFI%20concernente%20le%20procedure%20e%20i%20trattamenti%20enologici%20ammessi.md) | Ordinanza del DFI del 27 marzo 2002 concernente le procedure e i trattamenti enologici ammessi |  | 2002-05-01 | 2004-05-01 ([RU 2004 1107](https://fedlex.data.admin.ch/eli/oc/2004/124)) |
 | [817.041.1](817.041.1%20Ordinanza%20del%20DFI%20sui%20materiali%20e%20oggetti%20di%20materia%20plastica%20%28Ordinanza%20sulle%20materie%20plastiche%2C%20OPla%29.md) | Ordinanza del DFI del 26 giugno 1995 sui materiali e oggetti di materia plastica (Ordinanza sulle materie plastiche, OPla) | OPla | 1995-07-01 | 2005-08-01 ([RU 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
