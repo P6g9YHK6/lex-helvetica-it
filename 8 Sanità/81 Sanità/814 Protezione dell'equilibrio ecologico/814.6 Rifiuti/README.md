@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [814.600](814.600%20Ordinanza%20tecnica%20sui%20rifiuti%20%28OTR%29%20%281990%29.md) | Ordinanza tecnica del 10 dicembre 1990 sui rifiuti  (OTR) | OTR | 1991-02-01 | 2006-01-01 ([RU 2005 4199](https://fedlex.data.admin.ch/eli/oc/2005/551)) |
+| [814.610](814.610%20Ordinanza%20sul%20traffico%20di%20rifiuti%20%28OTRif%29.md) | Ordinanza del 22 giugno 2005 sul traffico di rifiuti (OTRif) | OTRif | 2006-01-01 | 2006-01-01 ([RU 2005 4199](https://fedlex.data.admin.ch/eli/oc/2005/551)) |
 | [814.620](814.620%20Ordinanza%20concernente%20la%20restituzione%2C%20la%20ripresa%20e%20lo%20smaltimento%20degli%20apparecchi%20elettrici%E2%80%A6%20%28ORSAE%29%20%281998%29.md) | Ordinanza del 14 gennaio 1998 concernente la restituzione, la ripresa e lo smaltimento degli apparecchi elettrici ed elettronici (ORSAE) | ORSAE | 1998-07-01 | 2006-01-01 ([RU 1999 1408](https://fedlex.data.admin.ch/eli/oc/1999/207)) |
 | [814.621](814.621%20Ordinanza%20sugli%20imballaggi%20per%20bevande%20%28OIB%29.md) | Ordinanza del 5 luglio 2000 sugli imballaggi per bevande (OIB) | OIB | 2001-01-01 | 2002-01-01 ([RU 2001 2450](https://fedlex.data.admin.ch/eli/oc/2001/359)) |
 | [814.621.4](814.621.4%20Ordinanza%20relativa%20all%27ammontare%20della%20tassa%20di%20smaltimento%20anticipata%20sugli%20imballaggi%20per%20bevande%E2%80%A6.md) | Ordinanza del 7 settembre 2001 relativa all'ammontare della tassa di smaltimento anticipata sugli imballaggi per bevande in vetro |  | 2002-01-01 | 2002-01-01 ([RU 2001 2450](https://fedlex.data.admin.ch/eli/oc/2001/359)) |
