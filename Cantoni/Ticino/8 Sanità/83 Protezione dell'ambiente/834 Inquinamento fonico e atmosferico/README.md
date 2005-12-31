@@ -1,0 +1,13 @@
+# 📂 TI 834: Inquinamento fonico e atmosferico
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [834.150](834.150%20Regolamento%20di%20applicazione%20dell%E2%80%99ordinanza%20federale%20contro%20l%E2%80%99inquinamento%20fonico%20%28ROIF%29.md) | Regolamento di applicazione dell’ordinanza federale contro l’inquinamento fonico | ROIF | 2006-01-01 | 2006-01-01 |
+| [834.250](834.250%20Regolamento%20concernente%20la%20protezione%20dagli%20stimoli%20sonori%20nell%E2%80%99ambito%20di%20manifestazioni%20%28RSS%29.md) | Regolamento concernente la protezione dagli stimoli sonori nell’ambito di manifestazioni | RSS | 2006-01-01 | 2006-01-01 |
+| [834.350](834.350%20Regolamento%20di%20applicazione%20dell%E2%80%99ordinanza%20contro%20l%E2%80%99inquinamento%20atmosferico%20%28ROIAt%29.md) | Regolamento di applicazione dell’ordinanza contro l’inquinamento atmosferico | ROIAt | 2006-01-01 | 2006-01-01 |
