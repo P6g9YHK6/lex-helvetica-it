@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 40](https://img.shields.io/badge/Atti-40-A3261F)
+![Atti: 41](https://img.shields.io/badge/Atti-41-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.193.211](0.193.211%20Convenzione%20per%20il%20regolamento%20pacifico%20dei%20conflitti%20internazionali%20%28con%20Atto%20finale%29.md) | Convenzione del 29 luglio 1899 per il regolamento pacifico dei conflitti internazionali (con Atto finale) |  | 1900-12-29 | 2006-01-09 ([RU 2006 621](https://fedlex.data.admin.ch/eli/oc/2006/88)) |
 | [0.193.212](0.193.212%20Convenzione%20per%20la%20risoluzione%20pacifica%20dei%20conflitti%20internazionali%20%28con%20Atto%20finale%29.md) | Convenzione del 18 ottobre 1907 per la risoluzione pacifica dei conflitti internazionali (con Atto finale) |  | 1910-07-11 | 2003-12-04 ([RU 2004 2009](https://fedlex.data.admin.ch/eli/oc/2004/223)) |
 | [0.193.235](0.193.235%20Convenzione%20relativa%20alla%20conciliazione%20e%20all%27arbitrato%20nel%20quadro%20della%20CSCE%20%28con%20Protocollo%29.md) | Convenzione del 15 dicembre 1992 relativa alla conciliazione e all'arbitrato nel quadro della CSCE (con Protocollo) |  | 1994-12-05 | 2001-09-03 ([RU 2002 3682](https://fedlex.data.admin.ch/eli/oc/2002/566)) |
 | [0.193.235.1](0.193.235.1%20Scambio%20di%20lettere%20con%20la%20Corte%20di%20Conciliazione%20e%20d%27Arbitrato%20nel%20quadro%20dell%27OSCE%20sulle%20spese%E2%80%A6%20%281997%29.md) | Scambio di lettere del 23 ottobre/12 novembre 1997 tra la Svizzera e la Corte di Conciliazione e d'Arbitrato nel quadro dell'OSCE sulle spese relative ai locali occupati dalla Corte e al loro equipaggiamento iniziale (con Allegato) |  | 1997-11-12 | 1997-11-12 ([RU 2003 628](https://fedlex.data.admin.ch/eli/oc/2003/127)) |
