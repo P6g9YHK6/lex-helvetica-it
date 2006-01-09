@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [946.231](946.231%20Legge%20federale%20sull%27applicazione%20di%20sanzioni%20internazionali%20%28Legge%20sugli%20embarghi%2C%20LEmb%29.md) | Legge federale del 22 marzo 2002 sull'applicazione di sanzioni internazionali (Legge sugli embarghi, LEmb) | LEmb | 2003-01-01 | 2004-08-01 ([RU 2004 3503](https://fedlex.data.admin.ch/eli/oc/2004/468)) |
+| [946.231.10](946.231.10%20Ordinanza%20concernente%20le%20misure%20contro%20determinate%20persone%20in%20relazione%20all%27attentato%20a%20Rafik%20Hariri.md) | Ordinanza del 21 dicembre 2005 concernente le misure contro determinate persone in relazione all'attentato a Rafik Hariri |  | 2006-01-10 | 2006-01-10 ([RU 2006 11](https://fedlex.data.admin.ch/eli/oc/2006/5)) |
 | [946.231.11](946.231.11%20Ordinanza%20sul%20commercio%20internazionale%20di%20diamanti%20grezzi%20%28Ordinanza%20sui%20diamanti%29.md) | Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti) |  | 2003-01-01 | 2005-10-15 ([RU 2005 4699](https://fedlex.data.admin.ch/eli/oc/2005/621)) |
 | [946.231.12](946.231.12%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20democratica%20del%20Congo.md) | Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo |  | 2005-06-23 | 2005-11-22 ([RU 2005 5041](https://fedlex.data.admin.ch/eli/oc/2005/703)) |
 | [946.231.13](946.231.13%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Costa%20d%27Avorio.md) | Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Costa d'Avorio |  | 2005-01-20 | 2005-01-20 ([RU 2005 699](https://fedlex.data.admin.ch/eli/oc/2005/77)) |
