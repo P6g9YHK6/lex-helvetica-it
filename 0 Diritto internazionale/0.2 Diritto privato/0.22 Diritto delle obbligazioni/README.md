@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.221.211.1](0.221.211.1%20Convenzione%20delle%20Nazioni%20Unite%20sui%20contratti%20di%20compravendita%20internazionale%20di%20merci%20%281980%29.md) | Convenzione delle Nazioni Unite dell'11 aprile 1980 sui contratti di compravendita internazionale di merci |  | 1991-03-01 | 2004-03-25 ([RU 2004 3455](https://fedlex.data.admin.ch/eli/oc/2004/462)) |
+| [0.221.211.4](0.221.211.4%20Convenzione%20concernente%20la%20legge%20applicabile%20ai%20contratti%20di%20compravendita%20a%20carattere%E2%80%A6%20%281955%29.md) | Convenzione del 15 giugno 1955 concernente la legge applicabile ai contratti di compravendita a carattere internazionale di cose mobili corporee |  | 1972-10-27 | 2006-01-12 ([RU 1972 2086](https://fedlex.data.admin.ch/eli/oc/1972/1881_1905_2086)) |
 | [0.221.222.32](0.221.222.32%20Convenzione%20di%20Budapest%20concernente%20il%20contratto%20di%20trasporto%20di%20merci%20per%20navigazione%20interna%20%28CMNI%29.md) | Convenzione di Budapest del 22 giugno 2001 concernente il contratto di trasporto di merci per navigazione interna (CMNI) | CMNI | 2005-04-01 | 2005-04-01 ([RU 2005 1269](https://fedlex.data.admin.ch/eli/oc/2005/189)) |
 | [0.221.333.213.6](0.221.333.213.6%20Accordo%20con%20la%20Repubblica%20federale%20di%20Germania%20sul%20regolamento%20di%20questioni%20concernenti%E2%80%A6%20%281955%29.md) | Accordo del 6 dicembre 1955 tra la Confederazione Svizzera e la Repubblica federale di Germania sul regolamento di questioni concernenti i consigli d'amministrazione delle società anonime costituite nella Repubblica federale di Germania per l'esercizio degli impianti idroelettrici di confine del Reno |  | 1957-10-09 | 1957-10-09 ([RU 1957 845](https://fedlex.data.admin.ch/eli/oc/1957/815_821_845)) |
 | [0.221.554.1](0.221.554.1%20Convenzione%20che%20stabilisce%20una%20legge%20uniforme%20sulla%20cambiale%20e%20sul%20vaglia%E2%80%A6%20%28con%20All.%20e%20Protocollo%29.md) | Convenzione del 7 giugno 1930 che stabilisce una legge uniforme sulla cambiale e sul vaglia cambiario (con All. e Protocollo) |  | 1937-07-01 | 2005-08-17 ([RU 2005 4941](https://fedlex.data.admin.ch/eli/oc/2005/669)) |
