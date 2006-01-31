@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [173.100](173.100%20Legge%20sull%E2%80%99ordinamento%20degli%20impiegati%20dello%20Stato%20e%20dei%20docenti%20%28LORD%29.md) | Legge sull’ordinamento degli impiegati dello Stato e dei docenti | LORD | 2006-02-01 | 2006-02-01 |
 | [173.120](173.120%20Regolamento%20sul%20rapporto%20d%27%20impiego%20dei%20collaboratori%20personali%20dei%20Consiglieri%20di%20Stato.md) | Regolamento sul rapporto d' impiego dei collaboratori personali dei Consiglieri di Stato |  | 1999-12-10 | 1999-12-10 |
 | [173.170](173.170%20Regolamento%20sul%20personale%20ausiliario%20dello%20Stato%20%28RPASt%29.md) | Regolamento sul personale ausiliario dello Stato | RPASt | 1999-01-01 | 1999-01-01 |
 | [173.180](173.180%20Regolamento%20concernente%20la%20formazione%20permanente%20degli%20impiegati.md) | Regolamento concernente la formazione permanente degli impiegati |  | 2003-05-02 | 2003-05-02 |
@@ -16,3 +17,4 @@
 | [173.320](173.320%20Decreto%20esecutivo%20sull%E2%80%99indennit%C3%A0%20di%20rincaro%202006.md) | Decreto esecutivo sull’indennità di rincaro 2006 |  | 2006-01-01 | 2006-01-01 |
 | [173.450](173.450%20Regolamento%20concernente%20le%20indennit%C3%A0%20ai%20dipendenti%20dello%20Stato%20e%20agli%20altri%20rappresentanti%20in%20organi%E2%80%A6.md) | Regolamento concernente le indennità ai dipendenti dello Stato e agli altri rappresentanti in organi cantonali |  | 2006-01-01 | 2006-01-01 |
 | [173.550](173.550%20Regolamento%20sull%E2%80%99assicurazione%20del%20personale%20dello%20Stato%20e%20dei%20docenti%20contro%20gli%20infortuni.md) | Regolamento sull’assicurazione del personale dello Stato e dei docenti contro gli infortuni |  | 1996-01-01 | 1996-01-01 |
+| [173.600](173.600%20Legge%20sull%E2%80%99assegnazione%20e%20sull%E2%80%99uso%20di%20posteggi%20nell%E2%80%99amministrazione%20cantonale.md) | Legge sull’assegnazione e sull’uso di posteggi nell’amministrazione cantonale |  | 2006-02-01 | 2006-02-01 |
