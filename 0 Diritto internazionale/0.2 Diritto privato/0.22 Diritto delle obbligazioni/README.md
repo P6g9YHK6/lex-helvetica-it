@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -18,4 +18,5 @@
 | [0.221.554.4](0.221.554.4%20Atto%20finale%20della%20Conferenza%20di%20Ginevra%20per%20l%27unificazione%20del%20diritto%20in%20materia%20di%20cambiali%E2%80%A6%20%281930%29.md) | Atto finale della Conferenza di Ginevra per l'unificazione del diritto in materia di cambiali e di vaglia cambiari, del 7 giugno 1930 |  | 1930-06-07 | 1930-06-07 ([RU 53 405](https://fedlex.data.admin.ch/eli/oc/53/391_394_405)) |
 | [0.221.555.1](0.221.555.1%20Convenzione%20che%20stabilisce%20una%20legge%20uniforme%20sull%27assegno%20bancario%20%28ch%C3%A8que%29%20-%20%28con%20All.%20e%20Protocollo%29.md) | Convenzione del 19 marzo 1931 che stabilisce una legge uniforme sull'assegno bancario (chèque) - (con All. e Protocollo) |  | 1937-07-01 | 2005-12-12 ([RU 2006 753](https://fedlex.data.admin.ch/eli/oc/2006/104)) |
 | [0.221.555.2](0.221.555.2%20Convenzione%20per%20risolvere%20certi%20conflitti%20di%20leggi%20in%20materia%20di%20assegni%20bancari%E2%80%A6%20%28con%20Protocollo%29.md) | Convenzione del 19 marzo 1931 per risolvere certi conflitti di leggi in materia di assegni bancari (chèques) - (con Protocollo) |  | 1937-07-01 | 2005-12-12 ([RU 2006 755](https://fedlex.data.admin.ch/eli/oc/2006/105)) |
+| [0.221.555.3](0.221.555.3%20Convenzione%20concernente%20il%20diritto%20di%20bollo%20in%20materia%20di%20assegni%20bancari%20%28ch%C3%A8ques%29%20%28con%20Protocollo%29.md) | Convenzione del 19 marzo 1931 concernente il diritto di bollo in materia di assegni bancari (chèques) (con Protocollo) |  | 1937-07-01 | 2006-02-17 ([RU 2006 2023](https://fedlex.data.admin.ch/eli/oc/2006/318)) |
 | [0.221.555.4](0.221.555.4%20Atto%20finale%20della%20Conferenza%20di%20Ginevra%20per%20l%27unificazione%20del%20diritto%20in%20materia%20di%20assegni%E2%80%A6%20%28ch%C3%A8ques%29.md) | Atto finale della Conferenza di Ginevra per l'unificazione del diritto in materia di assegni bancari (chèques), del 19 marzo 1931 |  | 1931-03-19 | 1931-03-19 ([RU 53 443](https://fedlex.data.admin.ch/eli/oc/53/428_432_443)) |
