@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [916.40](916.40%20Legge%20sulle%20epizoozie%20%28LFE%29.md) | Legge del 1<sup>o</sup> luglio 1966 sulle epizoozie (LFE) | LFE | 1967-01-01 | 2004-07-01 ([RU 2004 3063](https://fedlex.data.admin.ch/eli/oc/2004/397)) |
 | [916.401](916.401%20Ordinanza%20sulle%20epizoozie%20%28OFE%29.md) | Ordinanza del 27 giugno 1995 sulle epizoozie (OFE) | OFE | 1995-09-01 | 2006-01-01 ([RU 2004 3065](https://fedlex.data.admin.ch/eli/oc/2004/398)) |
+| [916.403.1](916.403.1%20Ordinanza%20che%20istituisce%20misure%20preventive%20urgenti%20destinate%20ad%20impedire%20l%27introduzione%20della%20peste%E2%80%A6.md) | Ordinanza del 15 febbraio 2006 che istituisce misure preventive urgenti destinate ad impedire l'introduzione della peste aviaria in Svizzera |  | 2006-02-20 | 2006-02-20 ([RU 2006 741](https://fedlex.data.admin.ch/eli/oc/2006/100)) |
 | [916.404](916.404%20Ordinanza%20concernente%20la%20banca%20dati%20sul%20traffico%20di%20animali%20%28Ordinanza%20BDTA%29.md) | Ordinanza del 23 novembre 2005 concernente la banca dati sul traffico di animali (Ordinanza BDTA) |  | 2006-01-01 | 2006-01-01 ([RU 2005 5573](https://fedlex.data.admin.ch/eli/oc/2005/758)) |
 | [916.404.2](916.404.2%20Ordinanza%20sugli%20emolumenti%20per%20il%20traffico%20di%20animali.md) | Ordinanza del 28 marzo 2001 sugli emolumenti per il traffico di animali |  | 2001-04-15 | 2006-01-01 ([RU 2005 5567](https://fedlex.data.admin.ch/eli/oc/2005/757)) |
 | [916.405.4](916.405.4%20Ordinanza%20sull%27aiuto%20al%20Servizio%20consultivo%20e%20sanitario%20in%20materia%20di%20allevamento%20di%20piccoli%E2%80%A6%20%28OSSPR%29.md) | Ordinanza del 13 gennaio 1999 sull'aiuto al Servizio consultivo e sanitario in materia di allevamento di piccoli ruminanti (OSSPR) | OSSPR | 1999-02-01 | 2003-05-01 ([RU 2003 956](https://fedlex.data.admin.ch/eli/oc/2003/172)) |
