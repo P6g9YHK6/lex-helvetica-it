@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [173.180](173.180%20Regolamento%20concernente%20la%20formazione%20continua%20degli%20impiegati.md) | Regolamento concernente la formazione continua degli impiegati |  | 2003-05-02 | 2003-05-02 |
 | [173.210](173.210%20Regolamento%20concernente%20l%E2%80%99assegnazione%20e%20l%E2%80%99uso%20di%20appartamenti%20di%20servizio%20nell%E2%80%99Amministrazione%E2%80%A6.md) | Regolamento concernente l’assegnazione e l’uso di appartamenti di servizio nell’Amministrazione cantonale |  | 2003-10-17 | 2003-10-17 |
 | [173.300](173.300%20Legge%20sugli%20stipendi%20degli%20impiegati%20dello%20Stato%20e%20dei%20docenti%20%28LStip%29.md) | Legge sugli stipendi degli impiegati dello Stato e dei docenti | LStip | 2005-02-11 | 2005-02-11 |
+| [173.310](173.310%20Regolamento%20concernente%20le%20funzioni%20e%20le%20classificazioni%20dei%20dipendenti%20dello%20Stato.md) | Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato |  | 2006-02-24 | 2006-02-24 |
 | [173.320](173.320%20Decreto%20esecutivo%20sull%E2%80%99adeguamento%20degli%20stipendi%20al%20rincaro%202026.md) | Decreto esecutivo sull’adeguamento degli stipendi al rincaro 2026 |  | 2006-01-01 | 2006-01-01 |
 | [173.450](173.450%20Regolamento%20concernente%20le%20indennit%C3%A0%20ai%20dipendenti%20dello%20Stato.md) | Regolamento concernente le indennità ai dipendenti dello Stato |  | 2006-01-01 | 2006-01-01 |
 | [173.550](173.550%20Regolamento%20sull%E2%80%99assicurazione%20del%20personale%20dello%20Stato%20e%20dei%20docenti%20contro%20gli%20infortuni.md) | Regolamento sull’assicurazione del personale dello Stato e dei docenti contro gli infortuni |  | 1996-01-01 | 1996-01-01 |
