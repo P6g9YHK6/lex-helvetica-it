@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
+![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
 
 ## Atti
 
@@ -31,6 +31,7 @@
 | [0.747.356.11](0.747.356.11%20Protocollo%20della%20Convenzione%20d%27Atene%20del%201974%20relativa%20al%20trasporto%20per%20mare%20di%20passeggeri%E2%80%A6%20%281976%29.md) | Protocollo del 19 novembre 1976 della Convenzione d'Atene del 1974 relativa al trasporto per mare di passeggeri e dei loro bagagli |  | 1989-04-30 | 2004-12-13 ([RU 2005 1309](https://fedlex.data.admin.ch/eli/oc/2005/197)) |
 | [0.747.363.1](0.747.363.1%20Convenzione%20internazionale%20per%20l%27unificazione%20di%20alcune%20regole%20in%20materia%20di%20urto%E2%80%A6%20%28con%20Art.%20add.%29.md) | Convenzione internazionale del 23 settembre 1910 per l'unificazione di alcune regole in materia di urto fra navi (con Art. add.) |  | 1954-08-15 | 2005-10-11 ([RU 2005 4999](https://fedlex.data.admin.ch/eli/oc/2005/685)) |
 | [0.747.363.2](0.747.363.2%20Convenzione%20internazionale%20per%20l%27unificazione%20di%20alcune%20regole%20in%20materia%20di%20assistenza%E2%80%A6%20%281910%29.md) | Convenzione internazionale del 23 settembre 1910 per l'unificazione di alcune regole in materia di assistenza e di salvataggio marittimi |  | 1954-08-15 | 2005-03-21 ([RU 2005 2233](https://fedlex.data.admin.ch/eli/oc/2005/374)) |
+| [0.747.363.32](0.747.363.32%20Convenzione%20internazionale%20per%20la%20salvaguardia%20della%20vita%20umana%20in%20mare%2C%201960%20%281960%29.md) | Convenzione internazionale del 17 giugno 1960 per la salvaguardia della vita umana in mare, 1960 |  | 1966-04-12 | 2006-03-08 ([RU 1966 993](https://fedlex.data.admin.ch/eli/oc/1966/975_1001_993)) |
 | [0.747.363.321](0.747.363.321%20Convenzione%20sul%20regolamento%20internazionale%20del%201972%20per%20prevenire%20gli%20abbordi%20in%20mare%20%28con%20R%20e%20All.%29.md) | Convenzione del 20 ottobre 1972 sul regolamento internazionale del 1972 per prevenire gli abbordi in mare (con R e All.) |  | 1977-07-15 | 2004-10-28 ([RU 2005 1311](https://fedlex.data.admin.ch/eli/oc/2005/198)) |
 | [0.747.363.33](0.747.363.33%20Convenzione%20internazionale%20per%20la%20salvaguardia%20della%20vita%20umana%20in%20mare%20%281974%29.md) | Convenzione internazionale del 1<sup>o</sup> novembre 1974 per la salvaguardia della vita umana in mare |  | 1982-01-01 | 2004-11-18 ([RU 2005 1313](https://fedlex.data.admin.ch/eli/oc/2005/199)) |
 | [0.747.363.331](0.747.363.331%20Protocollo%20del%201978%20relativo%20alla%20Convenzione%20internazionale%20del%201974%20per%20la%20salvaguardia%E2%80%A6%20%281978%29.md) | Protocollo del 1978 del 17 febbraio 1978 relativo alla Convenzione internazionale del 1974 per la salvaguardia della vita umana in mare |  | 1982-07-01 | 2004-11-17 ([RU 2005 1315](https://fedlex.data.admin.ch/eli/oc/2005/200)) |
