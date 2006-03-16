@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [172.210](172.210%20Regolamento%20sull%E2%80%99organizzazione%20del%20Consiglio%20di%20Stato%20e%20dell%E2%80%99Amministrazione.md) | Regolamento sull’organizzazione del Consiglio di Stato e dell’Amministrazione |  | 2001-05-04 | 2001-05-04 |
+| [172.220](172.220%20Regolamento%20sulle%20deleghe%20di%20competenze%20decisionali.md) | Regolamento sulle deleghe di competenze decisionali |  | 2006-03-17 | 2006-03-17 |
 | [172.230](172.230%20Decreto%20esecutivo%20che%20modifica%20l%E2%80%99%20aggregazione%20del%20Servizio%20dei%20ricorsi%20del%20Consiglio%20di%20Stato.md) | Decreto esecutivo che modifica l’ aggregazione del Servizio dei ricorsi del Consiglio di Stato |  | 1992-07-01 | 1992-07-01 |
 | [172.400](172.400%20Legge%20sull%E2%80%99onorario%20e%20sulle%20previdenze%20a%20favore%20dei%20membri%20del%20Consiglio%20di%20Stato%20%28LRetCdS%29.md) | Legge sull’onorario e sulle previdenze a favore dei membri del Consiglio di Stato | LRetCdS | 2005-05-13 | 2005-05-13 |
