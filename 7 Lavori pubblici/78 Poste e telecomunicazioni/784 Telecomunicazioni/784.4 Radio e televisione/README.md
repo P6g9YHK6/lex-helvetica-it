@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [784.40](784.40%20Legge%20federale%20sulla%20radiotelevisione%20%28LRTV%29.md) | Legge federale del 21 giugno 1991 sulla radiotelevisione (LRTV) | LRTV | 1992-04-01 | 2006-04-01 ([RU 2006 1039](https://fedlex.data.admin.ch/eli/oc/2006/182)) |
-| [784.401](784.401%20Ordinanza%20sulla%20radiotelevisione%20%28ORTV%29.md) | Ordinanza del 6 ottobre 1997 sulla radiotelevisione (ORTV) | ORTV | 1998-01-01 | 2005-01-01 ([RU 2004 4531](https://fedlex.data.admin.ch/eli/oc/2004/687)) |
+| [784.401](784.401%20Ordinanza%20sulla%20radiotelevisione%20%28ORTV%29.md) | Ordinanza del 6 ottobre 1997 sulla radiotelevisione (ORTV) | ORTV | 1998-01-01 | 2006-04-01 ([RU 2006 959](https://fedlex.data.admin.ch/eli/oc/2006/172)) |
