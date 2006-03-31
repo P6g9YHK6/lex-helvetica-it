@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [500.010](500.010%20Ordinanza%20relativa%20alla%20legge%20sanitaria%20%28OLSan%29.md) | Ordinanza relativa alla legge sanitaria | OLSan | 2006-04-01 | 2006-04-01 |
 | [500.040](500.040%20Regolamento%20per%20la%20Commissione%20d%27igiene.md) | Regolamento per la Commissione d'igiene |  | 1994-09-01 | 1994-09-01 |
 | [500.050](500.050%20Regolamento%20per%20la%20Commissione%20cantonale%20sulla%20psichiatria.md) | Regolamento per la Commissione cantonale sulla psichiatria |  | 1997-01-01 | 1997-01-01 |
 | [500.060](500.060%20Regolamento%20per%20la%20Commissione%20sulla%20droga.md) | Regolamento per la Commissione sulla droga |  | 1997-03-01 | 1997-03-01 |
