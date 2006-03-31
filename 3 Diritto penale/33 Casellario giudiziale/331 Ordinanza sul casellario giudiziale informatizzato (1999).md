@@ -2,8 +2,8 @@
 sr: "331"
 title: "Ordinanza del 1° dicembre 1999 sul casellario giudiziale informatizzato"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/495"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/495/20050101/it"
-version_date: "2005-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/495/20060401/it"
+version_date: "2006-04-01"
 type: "Ordinanza del Consiglio federale"
 adopted: "1999-12-01"
 in_force_since: "2000-01-01"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Ordinanza sul casellario giudiziale informatizzato 
 
-del 1° dicembre 1999 (Stato 7  dicembre 2004)
+del 1° dicembre 1999 (Stato 28  marzo 2006)
 
 Il Consiglio federale svizzero,
 
@@ -86,7 +86,7 @@ Autorità partecipanti
 
 - a.[^art_3-2] le autorità di cui al capoverso 1 e il Servizio INTERPOL dell’Ufficio federale di polizia;
 - b. il Ministero pubblico della Confederazione;
-- c.[^art_3-3] l’Ufficio federale di polizia nell’ambito di indagini della polizia giudiziaria nonché per la pronuncia o la revoca delle misure di allontanamento;
+- c.[^art_3-3] l’Ufficio federale di polizia nell’ambito di indagini della polizia giudiziaria e per la pronuncia o la revoca delle misure di allontanamento nonché ai fini della trasmissione all’Ufficio europeo di polizia (Europol), se i dati sono necessari a Europol per un’indagine di polizia giudiziaria;
 - d. il Gruppo del personale dell’esercito, per compiti concernenti esclusioni, promozioni e mutazioni;
 - e.[^art_3-4] l’Ufficio federale della migrazione;
 - f. ...[^art_3-5]
@@ -107,8 +107,8 @@ Autorità partecipanti
 - h.[^art_3-8] il servizio della Confederazione competente dell’esecuzione della sezione 5 della legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna.
 
 [^art_3-1]: Nuovo testo giusta il n. 7 dell’all. all’O del 26 set. 2003 sui rapporti di lavoro del personale del Tribunale penale federale, in vigore dal 1° apr. 2004 (RS 172.220.117). 
-[^art_3-2]: Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2964).  
-[^art_3-3]: Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2964). 
+[^art_3-2]: Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2964). 
+[^art_3-3]: Nuovo testo giusta il n. I dell’O del 10 mar. 2006 (RU 2006 939).  
 [^art_3-4]: Nuovo testo giusta il n. 9 dell’all. all’O del 3 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4813). 
 [^art_3-5]: Abrogata dal n. 9 dell’all. all’O del 3 nov. 2004, con effetto vigore dal 1° gen. 2005 (RU 2004 4813). 
 [^art_3-6]: RS 120 
@@ -278,7 +278,8 @@ Dati
 - i. menzione di un’eventuale sentenza;
 - j. menzione di un eventuale procedimento penale pendente;
 - k. menzione di un’eventuale annotazione di trattamento;
-- l. menzione di un’eventuale domanda pendente al casellario giudiziale straniero; m. statuto di soggiorno dello straniero;
+- l. menzione di un’eventuale domanda pendente al casellario giudiziale straniero;
+- m. statuto di soggiorno dello straniero;
 - n. data di mutazione.
 
 <sup>2</sup> I dati concernenti le false identità sono i seguenti:
