@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [747.201](747.201%20Legge%20federale%20sulla%20navigazione%20interna%20%28LNI%29.md) | Legge federale del 3 ottobre 1975 sulla navigazione interna (LNI) | LNI | 1976-04-01 | 2003-02-01 ([RU 2003 187](https://fedlex.data.admin.ch/eli/oc/2003/24)) |
 | [747.201.1](747.201.1%20Ordinanza%20sulla%20navigazione%20nelle%20acque%20svizzere%20%28Ordinanza%20sulla%20navigazione%20interna%2C%20ONI%29.md) | Ordinanza dell'8 novembre 1978 sulla navigazione nelle acque svizzere (Ordinanza sulla navigazione interna, ONI) | ONI | 1979-04-01 | 2004-01-01 ([RU 2003 4211](https://fedlex.data.admin.ch/eli/oc/2003/623)) |
+| [747.201.2](747.201.2%20Ordinanza%20sulla%20navigazione%20civile%20dell%27Amministrazione%20federale%20%28ONCAF%29.md) | Ordinanza del 1° marzo 2006 sulla navigazione civile dell'Amministrazione federale (ONCAF) | ONCAF | 2006-04-01 | 2006-04-01 ([RU 2006 877](https://fedlex.data.admin.ch/eli/oc/2006/152)) |
 | [747.201.5](747.201.5%20Ordinanza%20sull%27esame%20del%20tipo%20dei%20natanti.md) | Ordinanza del 23 gennaio 1985 sull'esame del tipo dei natanti |  | 1985-04-01 | 2001-05-01 ([RU 2001 1128](https://fedlex.data.admin.ch/eli/oc/2001/168)) |
 | [747.201.55](747.201.55%20Ordinanza%20concernente%20gli%20emolumenti%20del%20Servizio%20d%E2%80%99omologazione%20di%20natanti.md) | Ordinanza concernente gli emolumenti del Servizio d’omologazione di natanti |  | 2001-07-16 | 2001-07-16 ([RU 2001 1900](https://fedlex.data.admin.ch/eli/oc/2001/290)) |
 | [747.201.7](747.201.7%20Ordinanza%20concernente%20la%20costruzione%20e%20l%E2%80%99esercizio%20dei%20battelli%20e%20delle%20installazioni%20delle%20imprese%E2%80%A6.md) | Ordinanza concernente la costruzione e l’esercizio dei battelli e delle installazioni delle imprese pubbliche di navigazione (Ordinanza sulla costruzione dei battelli, OCB) | OCB | 1994-05-01 | 2000-10-01 ([RU 2000 2103](https://fedlex.data.admin.ch/eli/oc/2000/320)) |
