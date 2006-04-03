@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -18,4 +18,5 @@
 | [916.441.22](916.441.22%20Ordinanza%20concernente%20l%27eliminazione%20dei%20sottoprodotti%20di%20origine%20animale%20%28OESA%29.md) | Ordinanza del 23 giugno 2004 concernente l'eliminazione dei sottoprodotti di origine animale (OESA) | OESA | 2004-07-01 | 2006-01-01 ([RU 2005 4199](https://fedlex.data.admin.ch/eli/oc/2005/551)) |
 | [916.443.11](916.443.11%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20e%20prodotti%20animali%20%28OITE%29.md) | Ordinanza del 20 aprile 1988 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali (OITE) | OITE | 1988-06-01 | 2006-01-01 ([RU 2005 5493](https://fedlex.data.admin.ch/eli/oc/2005/747)) |
 | [916.443.40](916.443.40%20Ordinanza%20dell%27UFV%20%281-06%29%20concernente%20misure%20provvisorie%20al%20confine%20per%20la%20lotta%20contro%20la%20peste%E2%80%A6.md) | Ordinanza dell'UFV (1/06) del 16 marzo 2006 concernente misure provvisorie al confine per la lotta contro la peste aviaria classica |  | 2006-04-04 | 2006-04-04 ([RU 2006 1081](https://fedlex.data.admin.ch/eli/oc/2006/192)) |
+| [916.443.41](916.443.41%20Ordinanza%20dell%27UFV%20%282-06%29%20sulle%20misure%20transitorie%20per%20l%27importazione%20e%20il%20transito%20di%20pollame%E2%80%A6.md) | Ordinanza dell'UFV (2/06) del 16 marzo 2006 sulle misure transitorie per l'importazione e il transito di pollame da reddito e di prodotti derivati provenienti dalla Francia e dai Paesi Bassi |  | 2006-04-04 | 2006-04-04 ([RU 2006 1087](https://fedlex.data.admin.ch/eli/oc/2006/193)) |
 | [916.472](916.472%20Ordinanza%20sulle%20tasse%20dell%E2%80%99Ufficio%20federale%20di%20veterinaria%20%28OTUFV%29.md) | Ordinanza sulle tasse dell’Ufficio federale di veterinaria (OTUFV) | OTUFV | 1986-01-01 | 2004-07-01 ([RU 2004 3113](https://fedlex.data.admin.ch/eli/oc/2004/400)) |
