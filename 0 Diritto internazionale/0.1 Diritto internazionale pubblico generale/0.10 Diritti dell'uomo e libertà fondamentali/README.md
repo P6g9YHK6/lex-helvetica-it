@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
@@ -19,6 +19,7 @@
 | [0.103.1](0.103.1%20Patto%20internazionale%20relativo%20ai%20diritti%20economici%2C%20sociali%20e%20culturali%20%281966%29.md) | Patto internazionale del 16 dicembre 1966 relativo ai diritti economici, sociali e culturali |  | 1992-09-18 | 2006-01-13 ([RU 2006 591](https://fedlex.data.admin.ch/eli/oc/2006/83)) |
 | [0.103.2](0.103.2%20Patto%20internazionale%20relativo%20ai%20diritti%20civili%20e%20politici%20%281966%29.md) | Patto internazionale del 16 dicembre 1966 relativo ai diritti civili e politici |  | 1992-09-18 | 2005-06-17 ([RU 2005 2615](https://fedlex.data.admin.ch/eli/oc/2005/452)) |
 | [0.103.22](0.103.22%20Secondo%20protocollo%20facoltativo%20al%20Patto%20internazionale%20relativo%20ai%20diritti%20civili%20e%20politici%E2%80%A6%20%281989%29.md) | Secondo protocollo facoltativo al Patto internazionale relativo ai diritti civili e politici, volto ad abolire la pena di morte, del 15 dicembre 1989 |  | 1994-09-16 | 2006-01-18 ([RU 2006 1649](https://fedlex.data.admin.ch/eli/oc/2006/255)) |
+| [0.103.29](0.103.29%20Accordo%20istitutivo%20dell%27Istituto%20internazionale%20per%20la%20democrazia%20e%20l%27assistenza%E2%80%A6%20%28International%20IDEA%29.md) | Accordo del 27 febbraio 1995 istitutivo dell'Istituto internazionale per la democrazia e l'assistenza elettorale (International IDEA) |  | 2006-04-26 | 2006-04-26 ([RU 2006 1363](https://fedlex.data.admin.ch/eli/oc/2006/234)) |
 | [0.104](0.104%20Convenzione%20internazionale%20sull%27eliminazione%20di%20ogni%20forma%20di%20discriminazione%20razziale%20%281965%29.md) | Convenzione internazionale del 21 dicembre 1965 sull'eliminazione di ogni forma di discriminazione razziale |  | 1994-12-29 | 2003-06-19 ([RU 2005 87](https://fedlex.data.admin.ch/eli/oc/2005/18)) |
 | [0.105](0.105%20Convenzione%20contro%20la%20tortura%20ed%20altre%20pene%20o%20trattamenti%20crudeli%2C%20inumani%20o%20degradanti%20%281984%29.md) | Convenzione del 10 dicembre 1984 contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti |  | 1987-06-26 | 2005-04-13 ([RU 2005 1907](https://fedlex.data.admin.ch/eli/oc/2005/323)) |
 | [0.106](0.106%20Convenzione%20europea%20per%20la%20prevenzione%20della%20tortura%20e%20delle%20pene%20o%20trattamenti%20inumani%E2%80%A6%20%28con%20All.%29.md) | Convenzione europea del 26 novembre 1987 per la prevenzione della tortura e delle pene o trattamenti inumani o degradanti (con All.) |  | 1989-02-01 | 2002-09-20 ([RU 2003 370](https://fedlex.data.admin.ch/eli/oc/2003/76)) |
