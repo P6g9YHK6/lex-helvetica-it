@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
+![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
 
 ## Atti
 
@@ -29,6 +29,7 @@
 | [412.101.220.19](412.101.220.19%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Falegname%20con%20certificato%20federale%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 1° dicembre 2005 sulla formazione professionale di base Falegname con certificato federale di formazione pratica (CFP) |  | 2006-01-01 | 2006-01-01 ([RU 2006 201](https://fedlex.data.admin.ch/eli/oc/2006/36)) |
 | [412.101.220.26](412.101.220.26%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Operatrice%20pubblicitaria-Operatore%E2%80%A6%20%282005%29.md) | Ordinanza della SEFRI del 20 dicembre 2005 sulla formazione professionale di base Operatrice pubblicitaria/Operatore pubblicitario con attestato federale di capacità |  | 2006-01-01 | 2006-01-01 ([RU 2006 581](https://fedlex.data.admin.ch/eli/oc/2006/79)) |
 | [412.101.220.27](412.101.220.27%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta-Addetto%20d%27economia%20domestica%E2%80%A6%20%282005%29.md) | Ordinanza della SEFRI del 20 dicembre 2005 sulla formazione professionale di base Addetta/Addetto d'economia domestica con certificato federale di formazione pratica |  | 2006-01-01 | 2006-01-01 ([RU 2006 583](https://fedlex.data.admin.ch/eli/oc/2006/80)) |
+| [412.101.241](412.101.241%20Ordinanza%20della%20SEFRI%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6%20%282006%29.md) | Ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DEFR%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29%20%282005%29.md) | Ordinanza del DEFR dell' 11 marzo 2005 concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2005-04-01 | 2005-04-01 ([RU 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale%20%281998%29.md) | Ordinanza del 30 novembre 1998 sulla maturità professionale |  | 1999-01-01 | 2005-01-01 ([RU 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
 | [412.104.7](412.104.7%20Ordinanza%20concernente%20l%27Istituto%20pedagogico%20svizzero%20di%20formazione%20professionale.md) | Ordinanza del 7 settembre 1983 concernente l'Istituto pedagogico svizzero di formazione professionale |  | 1983-10-01 | 2001-04-01 ([RU 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
