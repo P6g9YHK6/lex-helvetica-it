@@ -3,8 +3,8 @@ sr: "455"
 title: "Legge federale del 9 marzo 1978 sulla protezione degli animali (LPDA)"
 short: "LPDA"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/562_562_562"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1981/562_562_562/20040101/it"
-version_date: "2004-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1981/562_562_562/20060502/it"
+version_date: "2006-05-02"
 type: "Legge federale"
 adopted: "1978-03-09"
 in_force_since: "1981-07-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LPDA)
 
-del 9 marzo 1978 (Stato 2  dicembre 2003)
+del 9 marzo 1978 (Stato 2  maggio 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -55,7 +55,9 @@ Principi
 
 <sup>3</sup> È vietato infliggere ingiustificatamente ad animali dolori, sofferenze, lesioni o spavento.
 
-## Sezione 2: Custodia degli animali
+## Sezione 2: Custodia degli animali[^sezione_2_custodia_degli_animali9-1]
+
+[^sezione_2_custodia_degli_animali9-1]: Poichè non si integra correttamente nella sistematica della LF del 9 mar. 1978, vedi alla fine del presente testo il tenore del nuovo art. 6 cpv. 3, già in vigore, della LF del 16 dic. 2005 sulla protezione degli animali.  
 
 ### Art. 3 <a id="art-3"></a>
 
@@ -98,6 +100,38 @@ Custodia di animali selvatici
 Professione di guardiano d’animali
 
 Il Consiglio federale può esigere un certificato di capacità per l’esercizio della professione di guardiano d’animali e stabilirne le condizioni per il rilascio, ove ciò risulti indicato per la tutela della vita e del benessere degli animali. La disposizione non s’applica all’agricoltura.
+
+## Sezione 2a:[^sezione_2a_10_allevamento_di_animali_e_m-1] Allevamento di animali e modificazioni genetiche di
+
+[^sezione_2a_10_allevamento_di_animali_e_m-1]: Introdotta dal n. 3 dell'all. alla L del 21 mar. 2003 sull'ingegneria genetica, in vigore dal 2 mag. 2006, ad eccezione dell'art. 7b che entra in vigore più tardi (RS 814.91; RU 2006 1425). 
+
+## animali
+
+### Art. 7a <a id="art-7a"></a>
+
+Allevamento e produzione di animali
+
+<sup>1</sup> L’applicazione di metodi naturali nonché di tecniche d’ingegneria genetica o di altri metodi artificiali di allevamento e di riproduzione non deve causare agli animali genitori e alla loro progenie dolori, sofferenze, lesioni o disturbi del comportamento dovuti e connessi all’obiettivo zootecnico; sono fatte salve le disposizioni concernenti gli esperimenti sugli animali.
+
+<sup>2</sup> Il Consiglio federale emana prescrizioni sull’allevamento e sulla produzione di animali e determina i criteri per valutare la liceità degli obiettivi di allevamento e dei metodi di riproduzione; in tal ambito tiene conto della dignità della creatura. Esso può vietare l’allevamento, la produzione e la custodia di animali con determinate caratteristiche.
+
+### Art. 7b <a id="art-7b"></a>
+
+Obbligo di autorizzazione per animali geneticamente modificati
+
+<sup>1</sup> La produzione, l’allevamento, la custodia, il commercio e l’utilizzazione di animali geneticamente modificati necessitano ciascuno di un’autorizzazione cantonale. La procedura d’autorizzazione è retta dalle disposizioni concernenti gli esperimenti sugli animali e dalla legge del 21 marzo 2003[^art_7b-1] sull’ingegneria genetica.
+
+<sup>2</sup> Il Consiglio federale, sentite le cerchie interessate, la Commissione federale d’etica per la biotecnologia nel settore non umano, la Commissione federale per la sicurezza biologica e la Commissione federale per gli esperimenti sugli animali (art. 19), stabilisce criteri per la ponderazione degli interessi in riferimento alla produzione, all’allevamento, alla custodia, al commercio e all’utilizzazione di animali geneticamente modificati.
+
+<sup>3</sup> Il Consiglio federale può prevedere deroghe all’obbligo d’autorizzazione o semplificazioni nella procedura d’autorizzazione, segnatamente quando è accertato che la produzione o l’allevamento non provoca negli animali dolori, sofferenze, lesioni o disturbi del comportamento e quando è altrimenti tenuta in considerazione la dignità della creatura.
+
+[^art_7b-1]: RS 814.91 
+
+### Art. 7c <a id="art-7c"></a>
+
+Divieto di animali che presentano anomalie
+
+Il Consiglio federale può vietare la produzione, l’allevamento, la custodia, il commercio o l’utilizzazione di animali che presentano anomalie anatomiche e comportamentali.
 
 ## Sezione 3: Commercio e pubblicità con animali
 
@@ -330,11 +364,12 @@ Intervento dell’autorità
 
 Rimedi giuridici
 
-<sup>1</sup> Le decisioni dell’Ufficio federale di veterinaria sono impugnabili dinanzi alla commissione di ricorso DFEP.[^art_26-1]
+<sup>1</sup> Le decisioni dell’Ufficio federale di veterinaria sono impugnabili dinanzi alla commissione di ricorso DFE[^art_26-1].[^art_26-2]
 
 <sup>2</sup> Del rimanente, sono applicabili le disposizioni generali sull’amministrazione della giustizia federale.
 
-[^art_26-1]: Nuovo testo giusta il n. 19 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413). 
+[^art_26-1]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. 
+[^art_26-2]: Nuovo testo giusta il n. 19 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1992 288; RU 1993 877 art. 2 cpv. 1; FF 1991 II 413). 
 
 ### Art. 26a[^art_26a-1] <a id="art-26a"></a>
 
@@ -382,6 +417,13 @@ Altre infrazioni
 1\. Chiunque intenzionalmente:
 
 - a. trasgredisce le prescrizioni sulla custodia di animali (art. 3 e 4);
+
+a<sup>bis</sup>.[^art_29-1] alleva o produce animali in violazione delle prescrizioni (art. 7a);
+
+a<sup>ter</sup>.[^art_29-2] in violazione delle prescrizioni produce, alleva, custodisce, commercia o utilizza animali geneticamente modificati (art. 7b);
+
+a<sup>quater</sup>.[^art_29-3] in violazione delle prescrizioni, produce, alleva, detiene, commercia o utilizza animali che presentano anomalie anatomiche o comportamentali (art. 7c);
+
 - b. viola le prescrizioni sul trasporto di animali (art. 10);
 - c. viola le prescrizioni concernenti gli interventi o gli esperimenti sugli animali vivi (art. 11, 13, 14, 15, 16 cpv. 2–5);
 - d. viola le prescrizioni concernenti la mattazione di animali (art. 20 e 21);
@@ -390,6 +432,10 @@ Altre infrazioni
 Se l’autore ha agito per negligenza la pena è della multa.
 
 <sup>2.</sup> Chiunque intenzionalmente o per negligenza contravviene altrimenti alla presente legge o alle prescrizioni emanate in virtù della stessa oppure a una singola decisione notificatagli richiamando la pena comminata dal presente articolo è punito con la multa.
+
+[^art_29-1]: Introdotta dal n. 3 dell'all. alla L del 21 mar. 2003 sull'ingegneria genetica, in vigore dal 2 mag. 2006 (RS 814.91; RU 2006 1425). 
+[^art_29-2]: Introdotta dal n. 3 dell'all. alla L del 21 mar. 2003 sull'ingegneria genetica, non ancora in vigore (RS 814.91; RU 2006 1425). 
+[^art_29-3]: Introdotta dal n. 3 dell'all. alla L del 21 mar. 2003 sull'ingegneria genetica, in vigore dal 2 mag. 2006 (RS 814.91; RU 2006 1425). 
 
 ### Art. 30 <a id="art-30"></a>
 
@@ -457,7 +503,9 @@ Le autorità incaricate dell’esecuzione della presente legge hanno accesso a l
 
 Alta vigilanza della Confederazione
 
-Il Dipartimento federale dell’economia pubblica e il suo Ufficio federale di veterinaria esercitano l’alta vigilanza della Confederazione sull’esecuzione della presente legge da parte dei Cantoni.
+Il Dipartimento federale dell’economia[^art_35-1] e il suo Ufficio federale di veterinaria esercitano l’alta vigilanza della Confederazione sull’esecuzione della presente legge da parte dei Cantoni.
+
+[^art_35-1]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. 
 
 ### Art. 36 <a id="art-36"></a>
 
@@ -486,3 +534,13 @@ Referendum ed entrata in vigore
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
+
+Data dell’entrata in vigore: 1° luglio 1981[^art_38-1]
+
+[^art_38-1]: DCF del 27 mag. 1981 (RU 1981 571)  
+
+### Articolo 6 capoverso 3 della legge del 16 dicembre 2005 sulla protezione degli animali in vigore dal 2 maggio 2006[^art_6-1]  <a id="art-6"></a>
+
+<sup>3</sup> Il Consiglio federale può altresì stabilire i requisiti in materia di formazione e perfezionamento professionali dei detentori di animali e delle persone che addestrano animali.
+
+[^art_6-1]: RU 2006 1423; FF 2006 315 
