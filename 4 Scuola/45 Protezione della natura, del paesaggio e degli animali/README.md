@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -21,5 +21,6 @@
 | [451.51](451.51%20Legge%20federale%20che%20accorda%20un%20aiuto%20finanziario%20per%20la%20conservazione%20e%20la%20tutela%20dei%20paesaggi%20rurali%E2%80%A6.md) | Legge federale del 3 maggio 1991 che accorda un aiuto finanziario per la conservazione e la tutela dei paesaggi rurali tradizionali |  | 1991-08-01 | 2001-08-01 ([RU 2000 935](https://fedlex.data.admin.ch/eli/oc/2000/141)) |
 | [453](453%20Ordinanza%20sulla%20conservazione%20delle%20specie%20%28OCS%29%20%281981%29.md) | Ordinanza del 19 agosto 1981 sulla conservazione delle specie (OCS) | OCS | 1981-09-01 | 2001-07-01 ([RU 2001 1191](https://fedlex.data.admin.ch/eli/oc/2001/174)) |
 | [453.1](453.1%20Ordinanza%20sui%20controlli%20nell%27ambito%20della%20Convenzione%20sulla%20conservazione%20delle%20specie%20%281975%29.md) | Ordinanza del 16 giugno 1975 sui controlli nell'ambito della Convenzione sulla conservazione delle specie |  | 1975-07-01 | 2000-04-01 ([RU 1987 2602](https://fedlex.data.admin.ch/eli/oc/1987/2602_2602_2602)) |
+| [455](455%20Legge%20federale%20sulla%20protezione%20degli%20animali%20%28LPAn%29.md) | Legge federale del 16 dicembre 2005 sulla protezione degli animali (LPAn) | LPAn | 2008-09-01 | 2006-05-02 ([RU 2006 1423](https://fedlex.data.admin.ch/eli/oc/2006/240)) |
 | [455](455%20Legge%20federale%20sulla%20protezione%20degli%20animali%20%28LPDA%29%20%281978%29.md) | Legge federale del 9 marzo 1978 sulla protezione degli animali (LPDA) | LPDA | 1981-07-01 | 2004-01-01 ([RU 2003 4181](https://fedlex.data.admin.ch/eli/oc/2003/618)) |
 | [455.1](455.1%20Ordinanza%20sulla%20protezione%20degli%20animali%20%28OPAn%29%20%281981%29.md) | Ordinanza del 27 maggio 1981 sulla protezione degli animali (OPAn) | OPAn | 1981-07-01 | 2001-09-01 ([RU 2001 2063](https://fedlex.data.admin.ch/eli/oc/2001/304)) |
