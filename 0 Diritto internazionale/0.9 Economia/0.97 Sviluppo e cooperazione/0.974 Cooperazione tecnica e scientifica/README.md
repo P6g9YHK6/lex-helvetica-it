@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 44](https://img.shields.io/badge/Atti-44-A3261F)
+![Atti: 45](https://img.shields.io/badge/Atti-45-A3261F)
 
 ## Settori
 
@@ -35,6 +35,7 @@
 | [0.974.228.5](0.974.228.5%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20di%20Costa%20Rica%20%281971%29.md) | Accordo di cooperazione tecnica e scientifica del 17 novembre 1971 tra la Confederazione Svizzera e la Repubblica di Costa Rica |  | 1972-09-04 | 1972-09-04 ([RU 1972 2937](https://fedlex.data.admin.ch/eli/oc/1972/3101_3155_2937)) |
 | [0.974.232.3](0.974.232.3%20Accordo%20quadro%20con%20il%20Governo%20della%20Repubblica%20di%20El%20Salvador%20%281999%29.md) | Accordo quadro del 23 luglio 1999 tra il Consiglio federale svizzero e il Governo della Repubblica di El Salvador |  | 1999-10-14 | 1999-10-14 ([RU 2001 60](https://fedlex.data.admin.ch/eli/oc/2001/12)) |
 | [0.974.232.7](0.974.232.7%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20dell%27Equatore%20%281969%29.md) | Accordo di cooperazione tecnica e scientifica del 4 luglio 1969 tra la Confederazione Svizzera e la Repubblica dell'Equatore |  | 1970-01-02 | 1977-11-25 ([RU 1978 497](https://fedlex.data.admin.ch/eli/oc/1978/497_497_497)) |
+| [0.974.236.0](0.974.236.0%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Georgia%20concernente%E2%80%A6%20%282005%29.md) | Accordo del 17 gennaio 2005 tra il Governo della Confederazione Svizzera e il Governo della Georgia concernente la cooperazione tecnica, finanziaria e umanitaria |  | 2006-05-10 | 2006-05-10 ([RU 2006 3907](https://fedlex.data.admin.ch/eli/oc/2006/584)) |
 | [0.974.241.4](0.974.241.4%20Accordo%20di%20cooperazione%20tecnica%20con%20la%20Repubblica%20dell%27Honduras%20%281978%29.md) | Accordo di cooperazione tecnica del 7 dicembre 1978 tra la Confederazione Svizzera e la Repubblica dell'Honduras |  | 1978-12-07 | 1978-12-07 ([RU 1979 1312](https://fedlex.data.admin.ch/eli/oc/1979/1312_1312_1312)) |
 | [0.974.242.3](0.974.242.3%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20il%20Governo%20dell%27India%20%281966%29.md) | Accordo di cooperazione tecnica e scientifica del 27 settembre 1966 tra la Confederazione Svizzera e il Governo dell'India |  | 1966-09-27 | 1966-09-27 ([RU 1966 1555](https://fedlex.data.admin.ch/eli/oc/1966/1517_1567_1555)) |
 | [0.974.242.31](0.974.242.31%20Accordo%20con%20il%20Governo%20della%20Repubblica%20dell%27India%20concernente%20la%20cooperazione%20scientifica%E2%80%A6%20%282003%29.md) | Accordo del 10 novembre 2003 tra il Consiglio federale svizzero e il Governo della Repubblica dell'India concernente la cooperazione scientifica e tecnologica |  | 2004-09-08 | 2004-09-08 ([RU 2005 1009](https://fedlex.data.admin.ch/eli/oc/2005/120)) |
