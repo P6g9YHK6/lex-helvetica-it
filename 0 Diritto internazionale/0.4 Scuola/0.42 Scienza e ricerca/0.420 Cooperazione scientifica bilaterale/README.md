@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.420.454.1](0.420.454.1%20Accordo%20di%20collaborazione%20scientifica%20e%20tecnologica%20con%20il%20Governo%20della%20Repubblica%20Italiana%20%28con%20all.%29.md) | Accordo del 14 maggio 2003 di collaborazione scientifica e tecnologica tra il Consiglio federale svizzero ed il Governo della Repubblica Italiana (con all.) |  | 2006-05-16 | 2006-05-16 ([RU 2009 1191](https://fedlex.data.admin.ch/eli/oc/2009/194)) |
 | [0.420.513.1](0.420.513.1%20Accordo%20di%20cooperazione%20scientifica%20e%20tecnologica%20tra%20la%20Confederazione%20Svizzera%2C%20da%20una%20parte%E2%80%A6%20%282004%29.md) | Accordo del 16 gennaio 2004 di cooperazione scientifica e tecnologica tra la Confederazione Svizzera, da una parte, e la Comunità europea e la Comunità europea dell'energia atomica, dall'altra (con allegati) |  | 2006-05-16 | 2006-05-16 ([RU 2005 5055](https://fedlex.data.admin.ch/eli/oc/2005/705)) |
 | [0.420.513.1](0.420.513.1%20Accordo%20sulla%20cooperazione%20scientifica%20e%20tecnologica%20con%20le%20Comunit%C3%A0%20europee%20le%29%20%281999%29.md) | Accordo del 21 giugno 1999 sulla cooperazione scientifica e tecnologica tra la Confederazione Svizzera e le Comunità europee (con allegati e atto finale) |  | 2002-06-01 | 2002-06-01 ([RU 2002 1527](https://fedlex.data.admin.ch/eli/oc/2002/242)) |
 | [0.420.514.26](0.420.514.26%20Accordo%20di%20cooperazione%20in%20materia%20di%20terminologia%2C%20in%20forma%20di%20scambio%20di%20lettere%20con%E2%80%A6%20%28con%20All.%29.md) | Accordo del 13 novembre 1987 di cooperazione in materia di terminologia, in forma di scambio di lettere tra la Confederazione svizzera e la Comunità economica europea, la Comunità europea del carbone e dell'acciaio e la Comunità europea dell'energia atomica (con All.) |  | 1987-12-23 | 1987-12-23 ([RU 1988 914](https://fedlex.data.admin.ch/eli/oc/1988/914_914_914)) |
