@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 42](https://img.shields.io/badge/Atti-42-A3261F)
+![Atti: 43](https://img.shields.io/badge/Atti-43-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [0.193.211](0.193.211%20Convenzione%20per%20il%20regolamento%20pacifico%20dei%20conflitti%20internazionali%20%28con%20Atto%20finale%29.md) | Convenzione del 29 luglio 1899 per il regolamento pacifico dei conflitti internazionali (con Atto finale) |  | 1900-12-29 | 2006-01-09 ([RU 2006 621](https://fedlex.data.admin.ch/eli/oc/2006/88)) |
 | [0.193.212](0.193.212%20Convenzione%20per%20la%20risoluzione%20pacifica%20dei%20conflitti%20internazionali%20%28con%20Atto%20finale%29.md) | Convenzione del 18 ottobre 1907 per la risoluzione pacifica dei conflitti internazionali (con Atto finale) |  | 1910-07-11 | 2006-01-09 ([RU 2006 749](https://fedlex.data.admin.ch/eli/oc/2006/102)) |
 | [0.193.213](0.193.213%20Atto%20generale%20per%20il%20regolamento%20pacifico%20delle%20controversie%20internazionali%20%281928%29.md) | Atto generale del 26 settembre 1928 per il regolamento pacifico delle controversie internazionali |  | 1935-03-07 | 2006-06-01 ([RU 2006 3325](https://fedlex.data.admin.ch/eli/oc/2006/517)) |
+| [0.193.231](0.193.231%20Convenzione%20europea%20per%20il%20regolamento%20pacifico%20delle%20controversie%20%281957%29.md) | Convenzione europea del 29 aprile 1957 per il regolamento pacifico delle controversie |  | 1965-11-29 | 2006-06-01 ([RU 2006 3327](https://fedlex.data.admin.ch/eli/oc/2006/518)) |
 | [0.193.235](0.193.235%20Convenzione%20relativa%20alla%20conciliazione%20e%20all%27arbitrato%20nel%20quadro%20della%20CSCE%20%28con%20Protocollo%29.md) | Convenzione del 15 dicembre 1992 relativa alla conciliazione e all'arbitrato nel quadro della CSCE (con Protocollo) |  | 1994-12-05 | 2001-09-03 ([RU 2002 3682](https://fedlex.data.admin.ch/eli/oc/2002/566)) |
 | [0.193.235.1](0.193.235.1%20Scambio%20di%20lettere%20con%20la%20Corte%20di%20Conciliazione%20e%20d%27Arbitrato%20nel%20quadro%20dell%27OSCE%20sulle%20spese%E2%80%A6%20%281997%29.md) | Scambio di lettere del 23 ottobre/12 novembre 1997 tra la Svizzera e la Corte di Conciliazione e d'Arbitrato nel quadro dell'OSCE sulle spese relative ai locali occupati dalla Corte e al loro equipaggiamento iniziale (con Allegato) |  | 1997-11-12 | 1997-11-12 ([RU 2003 628](https://fedlex.data.admin.ch/eli/oc/2003/127)) |
 | [0.193.271](0.193.271%20Protocollo%20facoltativo%20concernente%20la%20soluzione%20obbligatoria%20delle%20controversie%20relative%20alla%E2%80%A6%20%281992%29.md) | Protocollo facoltativo del 22 dicembre 1992 concernente la soluzione obbligatoria delle controversie relative alla Costituzione dell'Unione internazionale delle telecomunicazioni, alla Convenzione dell'Unione internazionale delle telecomunicazioni e ai Regolamenti amministrativi |  | 1994-09-15 | 2004-03-18 ([RU 2004 2983](https://fedlex.data.admin.ch/eli/oc/2004/375)) |
