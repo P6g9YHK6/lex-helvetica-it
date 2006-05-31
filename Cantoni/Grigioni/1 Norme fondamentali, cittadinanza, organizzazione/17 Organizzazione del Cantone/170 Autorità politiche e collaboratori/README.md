@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -10,6 +10,8 @@
 |---|---|---|---|---|
 | [170.010](170.010%20Legge%20sull%27incompatibilit%C3%A0%20di%20funzioni%20ufficiali%20nel%20Cantone%20dei%20Grigioni.md) | Legge sull'incompatibilità di funzioni ufficiali nel Cantone dei Grigioni | Legge sull'incompatibilità | 2000-03-12 | 2000-03-12 |
 | [170.050](170.050%20Legge%20sulla%20responsabilit%C3%A0%20dello%20Stato%20%28LRS%29.md) | Legge sulla responsabilità dello Stato | LRS | 2005-05-01 | 2005-05-01 |
+| [170.100](170.100%20Legge%20sul%20Gran%20Consiglio%20%28LGC%29.md) | Legge sul Gran Consiglio | LGC | 2006-06-01 | 2006-06-01 |
+| [170.140](170.140%20Regolamento%20organico%20del%20Gran%20Consiglio%20%28ROGC%29.md) | Regolamento organico del Gran Consiglio | ROGC | 2006-06-01 | 2006-06-01 |
 | [170.320](170.320%20Regolamento%20organico%20del%20Governo%20del%20Cantone%20dei%20Grigioni.md) | Regolamento organico del Governo del Cantone dei Grigioni |  | 2006-01-01 | 2006-01-01 |
 | [170.325](170.325%20Decreto%20concernente%20l%27assegnazione%20dei%20settori%20specifici%20ai%20dipartimenti.md) | Decreto concernente l'assegnazione dei settori specifici ai dipartimenti |  | 2005-01-01 | 2005-01-01 |
 | [170.340](170.340%20Ordinanza%20sulla%20delega%20di%20competenze%20del%20Governo%20ai%20dipartimenti%20e%20ai%20servizi.md) | Ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi |  | 1998-10-27 | 1998-10-27 |
