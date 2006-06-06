@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.232.111.11](0.232.111.11%20Accordo%20di%20Madrid%20concernente%20il%20divieto%20di%20false%20indicazioni%20di%20provenienza%20sulle%20merci%E2%80%A6%20%281925%29.md) | Accordo di Madrid concernente il divieto di false indicazioni di provenienza sulle merci, riveduto all'Aja il 6 novembre 1925 |  | 1928-06-01 | 1928-06-01 ([RU 44 301](https://fedlex.data.admin.ch/eli/oc/44/295_305_301)) |
+| [0.232.111.12](0.232.111.12%20Accordo%20di%20Madrid%20concernente%20il%20divieto%20di%20false%20indicazioni%20di%20provenienza%20sulle%20merci%E2%80%A6%20%281934%29.md) | Accordo di Madrid concernente il divieto di false indicazioni di provenienza sulle merci, riveduto a Londra il 2 giugno 1934 |  | 1939-11-24 | 2006-06-07 ([RU 2006 3329](https://fedlex.data.admin.ch/eli/oc/2006/519)) |
 | [0.232.111.13](0.232.111.13%20Accordo%20di%20Madrid%20sulla%20repressione%20delle%20false%20o%20ingannevoli%20indicazioni%20di%20provenienza%E2%80%A6%20%281958%29.md) | Accordo di Madrid sulla repressione delle false o ingannevoli indicazioni di provenienza, riveduto a Lisbona il 31 ottobre 1958 |  | 1963-02-17 | 2003-12-03 ([RU 2004 2011](https://fedlex.data.admin.ch/eli/oc/2004/224)) |
 | [0.232.111.131](0.232.111.131%20Atto%20aggiuntivo%20di%20Stoccolma%20all%27Accordo%20di%20Madrid%20sulla%20repressione%20delle%20false%20o%20ingannevoli%E2%80%A6%20%281967%29.md) | Atto aggiuntivo di Stoccolma del 14 luglio 1967 all'Accordo di Madrid sulla repressione delle false o ingannevoli indicazioni di provenienza |  | 1970-04-26 | 2004-06-22 ([RU 2004 4109](https://fedlex.data.admin.ch/eli/oc/2004/601)) |
 | [0.232.111.191.36](0.232.111.191.36%20Trattato%20con%20la%20Repubblica%20Federale%20di%20Germania%E2%80%A6%20%28con%20Protocollo%2C%20All.%20e%20Scambio%20di%20lett.%29.md) | Trattato del 7 marzo 1967 tra la Confederazione Svizzera e la Repubblica Federale di Germania per la protezione delle indicazioni di provenienza e di altre denominazioni geografiche (con Protocollo, All. e Scambio di lett.) |  | 1969-08-30 | 1969-08-30 ([RU 1969 536](https://fedlex.data.admin.ch/eli/oc/1969/530_538_536)) |
