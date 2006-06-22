@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [0.101](0.101%20Convenzione%20per%20la%20salvaguardia%20dei%20diritti%20dell%27uomo%20e%20delle%20libert%C3%A0%20fondamentali%20%28CEDU%29.md) | Convenzione del 4 novembre 1950 per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali (CEDU) | CEDU | 1974-11-28 | 2006-06-14 ([RU 2006 3319](https://fedlex.data.admin.ch/eli/oc/2006/514)) |
 | [0.101.06](0.101.06%20Protocollo%20n.%206%20alla%20Convenzione%20per%20la%20salvaguardia%20dei%20diritti%20dell%27uomo%20e%20delle%20libert%C3%A0%E2%80%A6%20%281983%29.md) | Protocollo n. 6 del 28 aprile 1983 alla Convenzione per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali relativo all'abolizione della pena di morte |  | 1987-11-01 | 2005-11-09 ([RU 2006 589](https://fedlex.data.admin.ch/eli/oc/2006/82)) |
 | [0.101.07](0.101.07%20Protocollo%20n.%207%20alla%20Convenzione%20per%20la%20salvaguardia%20dei%20diritti%20dell%27uomo%20e%20delle%20libert%C3%A0%E2%80%A6%20%281984%29.md) | Protocollo n. 7 del 22 novembre 1984 alla Convenzione per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali |  | 1988-11-01 | 2006-06-23 ([RU 2006 3249](https://fedlex.data.admin.ch/eli/oc/2006/492)) |
+| [0.101.09](0.101.09%20Protocollo%20n.%2011%20alla%20Convenzione%20europea%20per%20la%20salvaguardia%20dei%20diritti%20dell%27uomo%20e%20delle%E2%80%A6%20%281994%29.md) | Protocollo n. 11 dell' 11 maggio 1994 alla Convenzione europea per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali, che ristruttura il meccanismo di controllo istituito dalla Convenzione |  | 1998-11-01 | 2006-06-23 ([RU 2006 3251](https://fedlex.data.admin.ch/eli/oc/2006/493)) |
 | [0.101.093](0.101.093%20Protocollo%20n.%2013%20alla%20Convenzione%20per%20la%20salvaguardia%20dei%20diritti%20dell%27uomo%20e%20delle%20liberta%E2%80%A6%20%282002%29.md) | Protocollo n. 13 del 3 maggio 2002 alla Convenzione per la salvaguardia dei diritti dell'uomo e delle liberta fondamentali, relativo all'abolizione della pena di morte in qualsiasi circostanza |  | 2003-07-01 | 2006-04-21 ([RU 2006 2013](https://fedlex.data.admin.ch/eli/oc/2006/313)) |
 | [0.101.1](0.101.1%20Accordo%20europeo%20concernente%20le%20persone%20partecipanti%20alle%20procedure%20davanti%20alla%20Commissione%E2%80%A6%20%281969%29.md) | Accordo europeo del 6 maggio 1969 concernente le persone partecipanti alle procedure davanti alla Commissione e alla Corte europee dei Diritti dell'Uomo |  | 1974-12-29 | 2005-04-13 ([RU 2005 1903](https://fedlex.data.admin.ch/eli/oc/2005/321)) |
 | [0.101.2](0.101.2%20Regolamento%20della%20Corte%20europea%20dei%20diritti%20dell%27uomo%20%281998%29%20%282000-10%29.md) | Regolamento della Corte europea dei diritti dell'uomo del 4 novembre 1998 |  | 1998-11-01 | 1998-11-01 ([RU 2000 25](https://fedlex.data.admin.ch/eli/oc/2000/10)) |
