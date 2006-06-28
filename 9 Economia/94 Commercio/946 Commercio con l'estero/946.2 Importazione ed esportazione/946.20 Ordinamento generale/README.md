@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -17,6 +17,5 @@
 | [946.206](946.206%20Ordinanza%20che%20istituisce%20misure%20economiche%20nei%20confronti%20della%20Repubblica%20dell%27Iraq.md) | Ordinanza del 7 agosto 1990 che istituisce misure economiche nei confronti della Repubblica dell'Iraq |  | 1990-08-07 | 2006-06-19 ([RU 2006 2545](https://fedlex.data.admin.ch/eli/oc/2006/396)) |
 | [946.206.1](946.206.1%20Ordinanza%20concernente%20la%20confisca%20degli%20averi%20e%20delle%20risorse%20economiche%20iracheni%20congelati%E2%80%A6.md) | Ordinanza del 18 maggio 2004 concernente la confisca degli averi e delle risorse economiche iracheni congelati e il loro trasferimento al Development Fund for Iraq |  | 2004-07-01 | 2004-07-01 ([RU 2004 2873](https://fedlex.data.admin.ch/eli/oc/2004/354)) |
 | [946.207](946.207%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20di%20determinate%20persone%20della%20ex%20Repubblica%E2%80%A6.md) | Ordinanza del 23 giugno 1999 che istituisce provvedimenti nei confronti di determinate persone della ex Repubblica federale di Jugoslavia |  | 1999-07-16 | 2003-01-01 ([RU 2002 3961](https://fedlex.data.admin.ch/eli/oc/2002/629)) |
-| [946.208.2](946.208.2%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20del%20Myanmar.md) | Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti del Myanmar |  | 2000-10-03 | 2003-10-16 ([RU 2003 3755](https://fedlex.data.admin.ch/eli/oc/2003/537)) |
 | [946.209](946.209%20Ordinanza%20che%20istituisce%20misure%20nei%20confronti%20della%20Sierra%20Leone.md) | Ordinanza dell'8 dicembre 1997 che istituisce misure nei confronti  della Sierra Leone |  | 1997-12-16 | 2004-11-15 ([RU 2004 4555](https://fedlex.data.admin.ch/eli/oc/2004/693)) |
 | [946.209.2](946.209.2%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20dello%20Zimbabwe.md) | Ordinanza del 19 marzo 2002 che istituisce provvedimenti nei confronti dello Zimbabwe |  | 2002-03-20 | 2005-09-06 ([RU 2005 4433](https://fedlex.data.admin.ch/eli/oc/2005/572)) |
