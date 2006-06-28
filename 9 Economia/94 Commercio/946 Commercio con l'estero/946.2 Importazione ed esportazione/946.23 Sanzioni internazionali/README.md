@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [946.231](946.231%20Legge%20federale%20sull%27applicazione%20di%20sanzioni%20internazionali%20%28Legge%20sugli%20embarghi%2C%20LEmb%29.md) | Legge federale del 22 marzo 2002 sull'applicazione di sanzioni internazionali (Legge sugli embarghi, LEmb) | LEmb | 2003-01-01 | 2004-08-01 ([RU 2004 3503](https://fedlex.data.admin.ch/eli/oc/2004/468)) |
 | [946.231.10](946.231.10%20Ordinanza%20concernente%20le%20misure%20contro%20determinate%20persone%20in%20relazione%20all%27attentato%20a%20Rafik%20Hariri.md) | Ordinanza del 21 dicembre 2005 concernente le misure contro determinate persone in relazione all'attentato a Rafik Hariri |  | 2006-01-10 | 2006-01-10 ([RU 2006 11](https://fedlex.data.admin.ch/eli/oc/2006/5)) |
 | [946.231.11](946.231.11%20Ordinanza%20sul%20commercio%20internazionale%20di%20diamanti%20grezzi%20%28Ordinanza%20sui%20diamanti%29.md) | Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti) |  | 2003-01-01 | 2005-10-15 ([RU 2005 4699](https://fedlex.data.admin.ch/eli/oc/2005/621)) |
+| [946.231.116.9](946.231.116.9%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Bielorussia%20%282006%29.md) | Ordinanza del 28 giugno 2006 che istituisce provvedimenti nei confronti della Bielorussia |  | 2006-06-29 | 2006-06-29 ([RU 2006 2749](https://fedlex.data.admin.ch/eli/oc/2006/428)) |
 | [946.231.12](946.231.12%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20democratica%20del%20Congo.md) | Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo |  | 2005-06-23 | 2006-02-14 ([RU 2006 389](https://fedlex.data.admin.ch/eli/oc/2006/63)) |
 | [946.231.13](946.231.13%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Costa%20d%27Avorio.md) | Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Costa d'Avorio |  | 2005-01-20 | 2006-06-20 ([RU 2006 2367](https://fedlex.data.admin.ch/eli/oc/2006/365)) |
 | [946.231.16](946.231.16%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Liberia.md) | Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Liberia |  | 2005-01-20 | 2006-04-25 ([RU 2006 1331](https://fedlex.data.admin.ch/eli/oc/2006/231)) |
