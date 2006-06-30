@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [235.1](235.1%20Legge%20federale%20sulla%20protezione%20dei%20dati%20%28LPD%29.md) | Legge federale del 19 giugno 1992 sulla protezione dei dati (LPD) | LPD | 1993-07-01 | 2001-01-01 ([RU 2000 2355](https://fedlex.data.admin.ch/eli/oc/2000/374)) |
+| [235.1](235.1%20Legge%20federale%20sulla%20protezione%20dei%20dati%20%28LPD%29.md) | Legge federale del 19 giugno 1992 sulla protezione dei dati (LPD) | LPD | 1993-07-01 | 2006-07-01 ([RU 2006 2319](https://fedlex.data.admin.ch/eli/oc/2006/355)) |
 | [235.11](235.11%20Ordinanza%20relativa%20alla%20legge%20federale%20sulla%20protezione%20dei%20dati%20%28OLPD%29.md) | Ordinanza del 14 giugno 1993 relativa alla legge federale sulla protezione dei dati (OLPD) | OLPD | 1993-07-01 | 2000-04-01 ([RU 2000 1227](https://fedlex.data.admin.ch/eli/oc/2000/198)) |
 | [235.2](235.2%20Legge%20federale%20sul%20trattamento%20di%20dati%20personali%20in%20seno%20al%20Dipartimento%20federale%20degli%20affari%E2%80%A6.md) | Legge federale del 24 marzo 2000 sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri |  | 2000-09-01 | 2005-07-01 ([RU 2005 2881](https://fedlex.data.admin.ch/eli/oc/2005/472)) |
 | [235.21](235.21%20Ordinanza%20sul%20sistema%20di%20informazione%20Ordipro%20del%20Dipartimento%20federale%E2%80%A6%20%28Ordinanza%20Ordipro%29.md) | Ordinanza del 7 giugno 2004 sul sistema di informazione Ordipro del Dipartimento federale degli affari esteri (Ordinanza Ordipro) |  | 2004-07-01 | 2004-07-01 ([RU 2004 2951](https://fedlex.data.admin.ch/eli/oc/2004/363)) |
