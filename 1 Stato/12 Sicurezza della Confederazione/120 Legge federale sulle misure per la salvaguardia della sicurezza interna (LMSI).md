@@ -3,8 +3,8 @@ sr: "120"
 title: "Legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna (LMSI)"
 short: "LMSI"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20040401/it"
-version_date: "2004-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20060701/it"
+version_date: "2006-07-01"
 type: "Legge federale"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (LMSI)
 
-del 21 marzo 1997 (Stato 22 luglio 2003)
+del 21 marzo 1997 (Stato 20 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -214,7 +214,7 @@ I Cantoni informano spontaneamente l’Ufficio federale quando vengono a conosce
 - c. la comunicazione avviene nell’interesse della persona di cui si tratta e quest’ultima vi ha acconsentito oppure se le circostanze permettono di presumerne l’accordo;
 - d. la comunicazione è indispensabile alla salvaguardia di interessi considerevoli inerenti alla sicurezza della Svizzera o dello Stato destinatario.
 
-<sup>4</sup> La comunicazione all’estero non può avvenire se la persona interessata dovesse, in ragione della trasmissione dei dati, essere esposta al pericolo di una doppia punizione o a pregiudizi gravi per la salute, la vita, o la libertà ai sensi della Convenzione europea dei diritti dell’uomo[^art_17comunicazione-1].
+<sup>4</sup> La comunicazione all’estero non può avvenire se la persona interessata dovesse, in ragione della trasmissione dei dati, essere esposta al pericolo di una doppia punizione o a pregiudizi gravi per la salute, la vita, o la libertà ai sensi della Convenzione europea dei diritti dell’uomo del 4 novembre 1950[^art_17comunicazione-1].
 
 <sup>5</sup> Se i dati personali sono richiesti nel quadro di una procedura, si applicano le disposizioni determinanti in materia di assistenza giudiziaria.
 
@@ -226,19 +226,23 @@ I Cantoni informano spontaneamente l’Ufficio federale quando vengono a conosce
 
 ### Art. 18 Diritto d’essere informati <a id="art-18"></a>
 
-<sup>1</sup> Chiunque può chiedere all’Incaricato federale della protezione dei dati di verificare se nel sistema d’informazione dell’Ufficio federale vengono trattati, in conformità con la legge, dati che lo concernono. L’Incaricato federale della protezione dei dati comunica al richiedente, con una risposta standard, che in modo non conforme alla legge non è stato trattato alcun dato che lo concerne o che, nel caso di eventuali errori nel trattamento dei dati, ha indirizzato all’Ufficio federale una raccomandazione volta a correggerli.
+<sup>1</sup> Chiunque può chiedere all’Incaricato federale della protezione dei dati e della trasparenza di verificare se nel sistema d’informazione dell’Ufficio federale vengono trattati, in conformità con la legge, dati che lo concernono. L’Incaricato federale della protezione dei dati e della trasparenza comunica al richiedente, con una risposta standard, che in modo non conforme alla legge non è stato trattato alcun dato che lo concerne o che, nel caso di eventuali errori nel trattamento dei dati, ha indirizzato all’Ufficio federale una raccomandazione volta a correggerli.[^art_18diritto-1]
 
-<sup>2</sup> Contro detta comunicazione non sono ammessi rimedi giuridici. La persona interessata può chiedere che la Commissione federale della protezione dei dati esamini la comunicazione dell’Incaricato federale della protezione dei dati o l’esecuzione della raccomandazione da lui emanata. La Commissione federale della protezione dei dati comunica alla persona interessata, con una risposta standard, che l’esame ha avuto luogo conformemente al senso della richiesta.
+<sup>2</sup> Contro detta comunicazione non sono ammessi rimedi giuridici. La persona interessata può chiedere che la Commissione federale della protezione dei dati e della trasparenza esamini la comunicazione dell’Incaricato federale della protezione dei dati e della trasparenza o l’esecuzione della raccomandazione da lui emanata. La Commissione federale della protezione dei dati e della trasparenza comunica alla persona interessata, con una risposta standard, che l’esame ha avuto luogo conformemente al senso della richiesta.[^art_18diritto-2]
 
-<sup>3</sup> L’Incaricato federale della protezione dei dati, eccezionalmente e secondo i disposti della legge federale del 19 giugno 1992[^art_18diritto-1] sulla protezione dei dati, può informare il richiedente in modo adeguato, se ciò non pregiudica la sicurezza interna o esterna e se altrimenti il richiedente dovesse subire un danno rilevante e irreparabile.
+<sup>3</sup> L’Incaricato federale della protezione dei dati e della trasparenza, eccezionalmente e secondo i disposti della legge federale del 19 giugno 1992[^art_18diritto-3] sulla protezione dei dati, può informare il richiedente in modo adeguato, se ciò non pregiudica la sicurezza interna o esterna e se altrimenti il richiedente dovesse subire un danno rilevante e irreparabile.[^art_18diritto-4]
 
-<sup>4</sup> I Cantoni trasmettono all’Incaricato federale della protezione dei dati le richieste relative a documenti della Confederazione.
+<sup>4</sup> I Cantoni trasmettono all’Incaricato federale della protezione dei dati e della trasparenza le richieste relative a documenti della Confederazione.[^art_18diritto-5]
 
 <sup>5</sup> Dopo la richiesta di informazioni, l’Ufficio federale esamina, indipendentemente dalle scadenze fissate a tale scopo, se le informazioni esistenti siano ancora necessarie. Tutti i dati del sistema d’informazione non più necessari sono cancellati.
 
 <sup>5</sup> Le persone registrate che hanno presentato una richiesta d’informazioni saranno informate non appena gli interessi connessi al mantenimento della sicurezza interna non esigano più il segreto, al più tardi alla scadenza dell’obbligo di conservare i dati, conformemente alla legge sulla protezione dei dati, sempre che questo non determini un volume di lavoro eccessivo.
 
-[^art_18diritto-1]: RS 235.1
+[^art_18diritto-1]: Nuovo testo giusta il n. 1 dell'all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RS 152.3).
+[^art_18diritto-2]: Nuovo testo giusta il n. 1 dell'all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RS 152.3).
+[^art_18diritto-3]: RS 235.1
+[^art_18diritto-4]: Nuovo testo giusta il n. 1 dell'all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RS 152.3).
+[^art_18diritto-5]: Nuovo testo giusta il n. 1 dell'all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RS 152.3).
 
 ## Sezione 4: Controlli di sicurezza relativi alle persone
 
@@ -303,7 +307,7 @@ I Cantoni informano spontaneamente l’Ufficio federale quando vengono a conosce
 - b. gli edifici della Confederazione nei quali la protezione delle persone e delle installazioni è garantita dal personale dell’Ufficio federale;
 - c. gli edifici e le manifestazioni per la cui protezione vengono impiegati altri servizi.
 
-<sup>2</sup> Per tutti gli edifici in cui sono sistemate autorità federali, l’immediata polizia (art. 14 della legge federale del 26 marzo 1934[^art_23protezione-1] sulle garanzie politiche e di polizia in favore della Confederazione) è esercitata dai capi dei Dipartimenti, gruppi, uffici o altre autorità federali che vi sono sistemati. Essi prendono le misure di protezione adeguate, d’intesa con l’Ufficio federale.
+<sup>2</sup> Per tutti gli edifici in cui sono sistemate autorità federali, l’immediata polizia (art. 14 della LF del 26 mar. 1934[^art_23protezione-1] sulle garanzie politiche e di polizia in favore della Confederazione) è esercitata dai capi dei Dipartimenti, gruppi, uffici o altre autorità federali che vi sono sistemati. Essi prendono le misure di protezione adeguate, d’intesa con l’Ufficio federale.
 
 <sup>3</sup> I Cantoni assicurano la protezione degli altri beni della Confederazione nella misura prevista dall’articolo 11 della legge sulle garanzie politiche e di polizia in favore della Confederazione.
 
@@ -311,7 +315,7 @@ I Cantoni informano spontaneamente l’Ufficio federale quando vengono a conosce
 
 <sup>5</sup> Il Dipartimento istituisce un comitato di coordinazione che progetta lo schema secondo l’articolo 5 capoverso 1 lettera b, coordina le misure importanti e sostiene l’Ufficio federale nei suoi compiti.
 
-[^art_23protezione-1]: RS 170.21
+[^art_23protezione-1]: [CS 1 148; RU 1962 831 art. 60 cpv. 2, 1977 2249 n. I 121, 1987 226, 2000 273 all. n. I 414 , 2003 2133 all. n.3. RU 2003 3543 all. n. I 1]. Vedi la LF del 13 dic. 2002 sul Parlamento (RS 171.10).
 
 ### Art. 24 Esecuzione degli obblighi risultanti dal diritto internazionale pubblico <a id="art-24"></a>
 
@@ -321,9 +325,9 @@ D’intesa con l’Ufficio federale, i Cantoni prendono sul loro territorio le m
 
 ### Art. 25 Controllo parlamentare <a id="art-25"></a>
 
-Il controllo parlamentare è assicurato dalla Delegazione delle Commissioni della gestione conformemente alla legge sui rapporti fra i Consigli[^art_25controllo-1].
+Il controllo parlamentare è assicurato dalla Delegazione delle Commissioni della gestione conformemente alla legge del 23 marzo 1962[^art_25controllo-1] sui rapporti fra i Consigli.
 
-[^art_25controllo-1]: RS 171.11
+[^art_25controllo-1]: [CS 1 148; RU 1962 831 art. 60 cpv. 2, 1977 2249 n. I 121, 1987 226, 2000 273 all. n. I 414 , 2003 2133 all. n.3. RU 2003 3543 all. n. I 1]. Vedi la LF del 13 dic. 2002 sul Parlamento (RS 171.10).
 
 ### Art. 26 Controllo amministrativo <a id="art-26"></a>
 
