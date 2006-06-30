@@ -3,8 +3,8 @@ sr: "360"
 title: "Legge federale del 7 ottobre 1994 sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati (LUC)"
 short: "LUC"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20040401/it"
-version_date: "2004-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20060701/it"
+version_date: "2006-07-01"
 type: "Legge federale"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LUC)[^luc_1-1]
 
-del 7 ottobre 1994  (Stato 22  luglio 2003)
+del 7 ottobre 1994 (Stato 20  giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -194,13 +194,14 @@ Notifica agli interessati e informazioni
 
 <sup>1</sup> I dati personali possono essere raccolti all’insaputa dell’interessato qualora questo sia necessario ai fini della procedura penale. Qualora i dati vengano raccolti all’insaputa dell’interessato, quest’ultimo dev’esserne informato successivamente, a condizione che interessi importanti connessi alla procedura penale non vi si oppongano o la comunicazione non comporti un volume eccessivo di lavoro.
 
-<sup>2</sup> Ogni interessato può esigere dall’incaricato federale della protezione dei dati[^art_14-1] che egli verifichi se un ufficio centrale stia trattando, in maniera legale, dati a lui relativi. L’incaricato federale della protezione dei dati comunica al richiedente, con una risposta standard, che non è stato trattato illegalmente alcun dato a lui relativo oppure che, in caso di eventuali errori nel trattamento dei dati, ha inviato all’Ufficio centrale una raccomandazione affinché detti errori vengano corretti.
+<sup>2</sup> Ogni interessato può esigere dall’incaricato federale della protezione dei dati e della trasparenza che egli verifichi se un ufficio centrale stia trattando, in maniera legale, dati a lui relativi. L’incaricato federale della protezione dei dati e della trasparenza comunica al richiedente, con una risposta standard, che non è stato trattato illegalmente alcun dato a lui relativo oppure che, in caso di eventuali errori nel trattamento dei dati, ha inviato all’Ufficio centrale una raccomandazione affinché detti errori vengano corretti.[^art_14-1]
 
-<sup>3</sup> Contro detta comunicazione non può essere utilizzato alcun rimedio giuridico. Tuttavia, l’interessato può esigere che la Commissione federale della protezione dei dati verifichi la comunicazione dell’incaricato federale della protezione dei dati o l’esecuzione della raccomandazione da lui inviata. La Commissione federale della protezione dei dati comunica all’interessato, con una risposta standard, che la verifica è avvenuta conformemente al senso della richiesta.
+<sup>3</sup> Contro detta comunicazione non può essere utilizzato alcun rimedio giuridico. Tuttavia, l’interessato può esigere che la Commissione federale della protezione dei dati e della trasparenza verifichi la comunicazione dell’incaricato federale della protezione dei dati e della trasparenza o l’esecuzione della raccomandazione da lui inviata. La Commissione federale della protezione dei dati e della trasparenza comunica all’interessato, con una risposta standard, che la verifica è avvenuta conformemente al senso della richiesta.[^art_14-2]
 
 <sup>4</sup> Le persone registrate che hanno inoltrato una domanda d’informazione ricevono le informazioni richieste non appena gli interessi del procedimento penale non esigono più il rispetto del segreto, al più tardi allo spirare dell’obbligo di conservare i documenti, conformemente alla legge sulla protezione dei dati, purché tale operazione non comporti un onere di lavoro eccessivo.
 
-[^art_14-1]: L’espressione «incaricato federale della protezione dei dati» designa il servizio ufficiale ai sensi degli articoli 26 segg. della LF del 19 giu. 1992 sulla protezione dei dati (RS 235.1). 
+[^art_14-1]: Nuovo testo giusta il n. 5 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RS 152.3). 
+[^art_14-2]: Nuovo testo giusta il n. 5 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RS 152.3). 
 
 ## Sezione 5: Disposizioni finali
 
