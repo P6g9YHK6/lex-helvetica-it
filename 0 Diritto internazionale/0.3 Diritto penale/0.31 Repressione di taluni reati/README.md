@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -19,5 +19,6 @@
 | [0.311.51](0.311.51%20Convenzione%20internazionale%20per%20la%20lotta%20contro%20la%20falsificazione%20delle%20monete%20%28con%20Protocollo%29.md) | Convenzione internazionale del 20 aprile 1929 per la lotta contro la falsificazione delle monete (con Protocollo) |  | 1949-04-01 | 2004-07-01 ([RU 2004 4135](https://fedlex.data.admin.ch/eli/oc/2004/611)) |
 | [0.311.53](0.311.53%20Convenzione%20sul%20riciclaggio%2C%20la%20ricerca%2C%20il%20sequestro%20e%20la%20confisca%20dei%20proventi%20di%20reato%20%281990%29.md) | Convenzione dell'8 novembre 1990 sul riciclaggio, la ricerca, il sequestro e la confisca dei proventi di reato |  | 1993-09-01 | 2005-11-30 ([RU 2006 763](https://fedlex.data.admin.ch/eli/oc/2006/109)) |
 | [0.311.55](0.311.55%20Convenzione%20penale%20sulla%20corruzione%20%281999%29.md) | Convenzione penale del 27 gennaio 1999 sulla corruzione |  | 2006-07-01 | 2006-07-01 ([RU 2006 2371](https://fedlex.data.admin.ch/eli/oc/2006/366)) |
+| [0.311.551](0.311.551%20Protocollo%20aggiuntivo%20alla%20Convenzione%20penale%20sulla%20corruzione%20%282003%29.md) | Protocollo aggiuntivo del 15 maggio 2003 alla Convenzione penale sulla corruzione |  | 2006-07-01 | 2006-07-01 ([RU 2006 2371](https://fedlex.data.admin.ch/eli/oc/2006/366)) |
 | [0.312.1](0.312.1%20Statuto%20di%20Roma%20della%20Corte%20penale%20internazionale%20%281998%29.md) | Statuto di Roma della Corte penale internazionale del 17 luglio 1998 |  | 2002-07-01 | 2005-09-23 ([RU 2005 4991](https://fedlex.data.admin.ch/eli/oc/2005/681)) |
 | [0.312.5](0.312.5%20Convenzione%20europea%20relativa%20al%20risarcimento%20delle%20vittime%20di%20reati%20violenti%20%281983%29.md) | Convenzione europea del 24 novembre 1983 relativa al risarcimento delle vittime di reati violenti |  | 1993-01-01 | 2004-08-17 ([RU 2005 1149](https://fedlex.data.admin.ch/eli/oc/2005/154)) |
