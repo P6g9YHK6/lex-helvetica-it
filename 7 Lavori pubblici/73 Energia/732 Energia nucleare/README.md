@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -17,6 +17,7 @@
 | [732.12](732.12%20Ordinanza%20sull%27applicazione%20delle%20garanzie.md) | Ordinanza del 18 agosto 2004 sull'applicazione delle garanzie |  | 2005-02-01 | 2005-02-01 ([RU 2005 267](https://fedlex.data.admin.ch/eli/oc/2005/41)) |
 | [732.13](732.13%20Ordinanza%20concernente%20i%20recipienti%20e%20le%20tubazioni%2C%20negli%20impianti%20nucleari%2C%20classificati%20ai%20fini%E2%80%A6%20%28ORTN%29.md) | Ordinanza del 9 giugno 2006 concernente i recipienti e le tubazioni, negli impianti nucleari, classificati ai fini della sicurezza (ORTN) | ORTN | 2006-07-01 | 2006-07-01 ([RU 2006 2437](https://fedlex.data.admin.ch/eli/oc/2006/376)) |
 | [732.143.1](732.143.1%20Ordinanza%20sulle%20esigenze%20per%20il%20personale%20degli%20impianti%20nucleari%20%28OEPIN%29.md) | Ordinanza del 9 giugno 2006 sulle esigenze per il personale degli impianti nucleari (OEPIN) | OEPIN | 2006-07-01 | 2006-07-01 ([RU 2006 2451](https://fedlex.data.admin.ch/eli/oc/2006/377)) |
+| [732.143.2](732.143.2%20Ordinanza%20concernente%20i%20corpi%20di%20guardia%20degli%20impianti%20nucleari%20%28OCGIN%29.md) | Ordinanza del 9 giugno 2006 concernente i corpi di guardia degli impianti nucleari (OCGIN) | OCGIN | 2006-07-01 | 2006-07-01 ([RU 2006 2471](https://fedlex.data.admin.ch/eli/oc/2006/378)) |
 | [732.21](732.21%20Ordinanza%20concernente%20la%20Commissione%20federale%20per%20la%20sicurezza%20degli%20impianti%20nucleari.md) | Ordinanza del 14 marzo 1983 concernente la Commissione federale per la sicurezza degli impianti nucleari |  | 1983-04-01 | 2005-02-01 ([RU 2005 601](https://fedlex.data.admin.ch/eli/oc/2005/68)) |
 | [732.33](732.33%20Ordinanza%20sulla%20protezione%20d%27emergenza%20in%20prossimit%C3%A0%20degli%20impianti%20nucleari.md) | Ordinanza del 28 novembre 1983 sulla protezione d'emergenza in prossimità degli impianti nucleari |  | 1984-01-01 | 2006-01-01 ([RU 2003 5165](https://fedlex.data.admin.ch/eli/oc/2003/760)) |
 | [732.44](732.44%20Legge%20federale%20sulla%20responsabilit%C3%A0%20civile%20in%20materia%20nucleare%20%28LRCN%29.md) | Legge federale del 18 marzo 1983 sulla responsabilità civile in materia nucleare (LRCN) | LRCN | 1984-01-01 | 2005-02-01 ([RU 2004 4719](https://fedlex.data.admin.ch/eli/oc/2004/723)) |
