@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [831.20](831.20%20Legge%20federale%20sull%E2%80%99assicurazione%20per%20l%E2%80%99invalidit%C3%A0%20%28LAI%29.md) | Legge federale del 19 giugno 1959 sull’assicurazione per l’invalidità (LAI) | LAI | 1959-10-15 | 2006-04-01 ([RU 2006 979](https://fedlex.data.admin.ch/eli/oc/2006/178)) |
+| [831.20](831.20%20Legge%20federale%20sull%E2%80%99assicurazione%20per%20l%E2%80%99invalidit%C3%A0%20%28LAI%29.md) | Legge federale del 19 giugno 1959 sull’assicurazione per l’invalidità (LAI) | LAI | 1959-10-15 | 2006-07-01 ([RU 2006 2003](https://fedlex.data.admin.ch/eli/oc/2006/310)) |
 | [831.201](831.201%20Ordinanza%20sull%27assicurazione%20per%20l%27invalidit%C3%A0%20%28OAI%29.md) | Ordinanza del 17 gennaio 1961 sull'assicurazione per l'invalidità (OAI) | OAI | 1961-01-01 | 2006-01-01 ([RU 2005 5635](https://fedlex.data.admin.ch/eli/oc/2005/769)) |
 | [831.203](831.203%20Ordinanza%20concernente%20il%20progetto%20pilota%20%C2%ABBudget%20di%20assistenza%C2%BB.md) | Ordinanza del 10 giugno 2005 concernente il progetto pilota «Budget di assistenza» |  | 2005-08-01 | 2005-08-01 ([RU 2005 3529](https://fedlex.data.admin.ch/eli/oc/2005/506)) |
 | [831.22](831.22%20Legge%20federale%20concernente%20il%20trasferimento%20di%20capitali%20del%20Fondo%20di%20compensazione%20dell%27ordinamento%E2%80%A6.md) | Legge federale del 4 ottobre 2002 concernente il trasferimento di capitali del Fondo di compensazione dell'ordinamento delle indennità per perdita di guadagno a favore dell'assicurazione per l'invalidità |  | 2003-02-01 | 2003-02-01 ([RU 2003 256](https://fedlex.data.admin.ch/eli/oc/2003/44)) |
