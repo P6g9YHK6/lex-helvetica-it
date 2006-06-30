@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [173.110](173.110%20Legge%20federale%20sull%27organizzazione%20giudiziaria%20%28Organizzazione%20giudiziaria%2C%20OG%29%20%281943%29.md) | Legge federale del 16 dicembre 1943 sull'organizzazione giudiziaria (Organizzazione giudiziaria, OG) | OG | 1945-01-01 | 2005-02-01 ([RU 2004 4719](https://fedlex.data.admin.ch/eli/oc/2004/723)) |
+| [173.110](173.110%20Legge%20federale%20sull%27organizzazione%20giudiziaria%20%28Organizzazione%20giudiziaria%2C%20OG%29%20%281943%29.md) | Legge federale del 16 dicembre 1943 sull'organizzazione giudiziaria (Organizzazione giudiziaria, OG) | OG | 1945-01-01 | 2006-07-01 ([RU 2006 2003](https://fedlex.data.admin.ch/eli/oc/2006/310)) |
 | [173.110.3](173.110.3%20Legge%20federale%20sulla%20decorrenza%20dei%20termini%20nei%20giorno%20di%20sabato.md) | Legge federale del 21 giugno 1963 sulla decorrenza dei termini nei giorno di sabato |  | 1963-10-03 | 1963-10-03 ([RU 1963 843](https://fedlex.data.admin.ch/eli/oc/1963/819_815_843)) |
 | [173.111.1](173.111.1%20Regolamento%20del%20Tribunale%20federale.md) | Regolamento del Tribunale federale del 14 dicembre 1978 |  | 1979-02-01 | 2004-11-25 ([RU 2005 483](https://fedlex.data.admin.ch/eli/oc/2005/57)) |
 | [173.111.2](173.111.2%20Regolamento%20del%20Tribunale%20federale%20delle%20assicurazioni%20%28Corte%20delle%20assicurazioni%20sociali%E2%80%A6.md) | Regolamento del 16 novembre 1999 del Tribunale federale delle assicurazioni (Corte delle assicurazioni sociali del Tribunale federale) |  | 2000-01-01 | 2001-04-01 ([RU 2001 965](https://fedlex.data.admin.ch/eli/oc/2001/130)) |
