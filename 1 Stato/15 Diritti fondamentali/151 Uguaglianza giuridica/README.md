@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [151.3](151.3%20Legge%20federale%20sull%27eliminazione%20di%20svantaggi%20nei%20confronti%20dei%20disabili%20%28Legge%20sui%20disabili%2C%20LDis%29.md) | Legge federale del 13 dicembre 2002 sull'eliminazione di svantaggi nei confronti dei disabili (Legge sui disabili, LDis) | LDis | 2004-01-01 | 2005-01-01 ([RU 2003 4487](https://fedlex.data.admin.ch/eli/oc/2003/667)) |
 | [151.31](151.31%20Ordinanza%20sull%27eliminazione%20di%20svantaggi%20nei%20confronti%20dei%20disabili%20%28Ordinanza%20sui%20disabili%2C%20ODis%29.md) | Ordinanza del 19 novembre 2003 sull'eliminazione di svantaggi nei confronti dei disabili (Ordinanza sui disabili, ODis) | ODis | 2004-01-01 | 2004-01-01 ([RU 2003 4501](https://fedlex.data.admin.ch/eli/oc/2003/668)) |
 | [151.34](151.34%20Ordinanza%20concernente%20la%20concezione%20di%20una%20rete%20di%20trasporti%20pubblici%20conforme%20alle%20esigenze%E2%80%A6%20%28OTDis%29.md) | Ordinanza del 12 novembre 2003 concernente la concezione di una rete di trasporti pubblici conforme alle esigenze dei disabili (OTDis) | OTDis | 2004-01-01 | 2004-01-01 ([RU 2003 4515](https://fedlex.data.admin.ch/eli/oc/2003/669)) |
+| [151.342](151.342%20Ordinanza%20del%20DATEC%20concernente%20i%20requisiti%20tecnici%20per%20una%20rete%20di%20trasporti%20pubblici%E2%80%A6%20%28ORTDis%29%20%282006%29.md) | Ordinanza del DATEC del 22 maggio 2006 concernente i requisiti tecnici per una rete di trasporti pubblici conforme alle esigenze dei disabili (ORTDis) | ORTDis | 2006-07-02 | 2006-07-02 ([RU 2006 2309](https://fedlex.data.admin.ch/eli/oc/2006/354)) |
