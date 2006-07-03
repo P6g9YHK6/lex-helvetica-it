@@ -11,4 +11,4 @@
 | [941.100](941.100%20Legge%20sul%20turismo%20%28LTur%29.md) | Legge sul turismo | LTur | 2004-01-01 | 2004-01-01 |
 | [941.110](941.110%20Regolamento%20della%20legge%20sul%20turismo%20%28RLTur%29.md) | Regolamento della legge sul turismo | RLTur | 2004-11-19 | 2004-11-19 |
 | [941.120](941.120%20Decreto%20esecutivo%20sulle%20tasse%20turistiche.md) | Decreto esecutivo sulle tasse turistiche |  | 2002-01-01 | 2002-01-01 |
-| [941.200](941.200%20Decreto%20legislativo%20concernente%20la%20costituzione%20dell%E2%80%99Agenzia%20turistica%20ticinese%20SA.md) | Decreto legislativo concernente la costituzione dell’Agenzia turistica ticinese SA |  | 2002-01-01 | 2002-01-01 |
+| [941.200](941.200%20Decreto%20legislativo%20concernente%20la%20costituzione%20dell%E2%80%99Agenzia%20turistica%20ticinese%20SA.md) | Decreto legislativo concernente la costituzione dell’Agenzia turistica ticinese SA |  | 2002-01-01 | 2006-07-04 |
