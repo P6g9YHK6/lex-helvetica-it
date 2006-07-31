@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -15,4 +15,3 @@
 | [172.041.17](172.041.17%20Ordinanza%20sugli%20emolumenti%20del%20Controllo%20federale%20delle%20finanze%20%28Ordinanza%20sugli%20emolumenti%20del%20CDF%29.md) | Ordinanza del 19 gennaio 2005 sugli emolumenti del Controllo federale delle finanze (Ordinanza sugli emolumenti del CDF) |  | 2005-03-01 | 2005-03-01 ([RU 2005 717](https://fedlex.data.admin.ch/eli/oc/2005/84)) |
 | [172.041.18](172.041.18%20Ordinanza%20sugli%20emolumenti%20dell%27autorit%C3%A0%20federale%20di%20vigilanza%20sulle%20fondazioni%20%28OEm%20autorit%C3%A0%E2%80%A6.md) | Ordinanza del 24 agosto 2005 sugli emolumenti dell'autorità federale di vigilanza sulle fondazioni (OEm autorità di vigilanza sulle fondazioni) |  | 2006-01-01 | 2006-01-01 ([RU 2005 4543](https://fedlex.data.admin.ch/eli/oc/2005/590)) |
 | [172.042.110](172.042.110%20Ordinanza%20sugli%20emolumenti%20in%20materia%20di%20stato%20civile%20%28OESC%29.md) | Ordinanza del 27 ottobre 1999 sugli emolumenti in materia di stato civile (OESC) | OESC | 2000-01-01 | 2006-01-01 ([RU 2005 5679](https://fedlex.data.admin.ch/eli/oc/2005/781)) |
-| [172.048.191](172.048.191%20Ordinanza%20sulle%20tasse%20per%20le%20installazioni%20e%20gli%20apparecchi%20tecnici%20%28OT-LSIT%29.md) | Ordinanza del 30 aprile 1999 sulle tasse per le installazioni e gli apparecchi tecnici (OT-LSIT) | OT-LSIT | 1999-07-01 | 2002-05-01 ([RU 2002 853](https://fedlex.data.admin.ch/eli/oc/2002/150)) |
