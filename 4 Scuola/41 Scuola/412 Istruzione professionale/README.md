@@ -2,14 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
+![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [412.10](412.10%20Legge%20federale%20sulla%20formazione%20professionale%20%28Legge%20sulla%20formazione%20professionale%2C%20LFPr%29.md) | Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione professionale, LFPr) | LFPr | 2004-01-01 | 2005-10-05 ([RU 2005 4635](https://fedlex.data.admin.ch/eli/oc/2005/607)) |
-| [412.101](412.101%20Ordinanza%20sulla%20formazione%20professionale%20%28OFPr%29.md) | Ordinanza del 19 novembre 2003 sulla formazione professionale (OFPr) | OFPr | 2004-01-01 | 2005-10-05 ([RU 2005 4645](https://fedlex.data.admin.ch/eli/oc/2005/608)) |
+| [412.101](412.101%20Ordinanza%20sulla%20formazione%20professionale%20%28OFPr%29.md) | Ordinanza del 19 novembre 2003 sulla formazione professionale (OFPr) | OFPr | 2004-01-01 | 2006-08-01 ([RU 2006 2639](https://fedlex.data.admin.ch/eli/oc/2006/404)) |
 | [412.101.220.01](412.101.220.01%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Specialista%20in%20fotografia%20%282004%29.md) | Ordinanza della SEFRI dell' 8 dicembre 2004 sulla formazione professionale di base Specialista in fotografia |  | 2005-01-01 | 2005-01-01 ([RU 2005 13](https://fedlex.data.admin.ch/eli/oc/2005/5)) |
 | [412.101.220.02](412.101.220.02%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Assistente%20del%20commercio%20al%20dettaglio%20%282004%29.md) | Ordinanza della SEFRI dell' 8 dicembre 2004 sulla formazione professionale di base Assistente del commercio al dettaglio |  | 2005-01-01 | 2005-01-01 ([RU 2005 719](https://fedlex.data.admin.ch/eli/oc/2005/85)) |
 | [412.101.220.03](412.101.220.03%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Impiegata%20del%20commercio%20al%E2%80%A6%20%282004%29.md) | Ordinanza della SEFRI dell' 8 dicembre 2004 sulla formazione professionale di base Impiegata del commercio al dettaglio/Impiegato del commercio al dettaglio |  | 2005-01-01 | 2005-01-01 ([RU 2005 721](https://fedlex.data.admin.ch/eli/oc/2005/86)) |
@@ -32,5 +32,6 @@
 | [412.101.241](412.101.241%20Ordinanza%20della%20SEFRI%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6%20%282006%29.md) | Ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DEFR%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29%20%282005%29.md) | Ordinanza del DEFR dell' 11 marzo 2005 concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2005-04-01 | 2005-04-01 ([RU 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale%20%281998%29.md) | Ordinanza del 30 novembre 1998 sulla maturità professionale |  | 1999-01-01 | 2005-01-01 ([RU 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
-| [412.104.7](412.104.7%20Ordinanza%20concernente%20l%27Istituto%20pedagogico%20svizzero%20di%20formazione%20professionale.md) | Ordinanza del 7 settembre 1983 concernente l'Istituto pedagogico svizzero di formazione professionale |  | 1983-10-01 | 2001-04-01 ([RU 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
+| [412.104.7](412.104.7%20Ordinanza%20concernente%20l%27Istituto%20pedagogico%20svizzero%20di%20formazione%20professionale.md) | Ordinanza del 7 settembre 1983 concernente l'Istituto pedagogico svizzero di formazione professionale |  | 1983-10-01 | 2006-08-01 ([RU 2006 2639](https://fedlex.data.admin.ch/eli/oc/2006/404)) |
 | [412.106.1](412.106.1%20Ordinanza%20sull%27Istituto%20universitario%20federale%20per%20la%20formazione%20professionale%20%28Ordinanza%20IUFFP%29%20%282005%29.md) | Ordinanza del 14 settembre 2005 sull'Istituto universitario federale per la formazione professionale (Ordinanza IUFFP) |  | 2005-09-30 | 2005-09-30 ([RU 2005 4607](https://fedlex.data.admin.ch/eli/oc/2005/600)) |
+| [412.109.3](412.109.3%20Ordinanza%20sugli%20emolumenti%20riguardanti%20il%20campo%20d%27attivit%C3%A0%20della%20Segreteria%20di%20Stato%E2%80%A6.md) | Ordinanza del 16 giugno 2006 sugli emolumenti riguardanti il campo d'attività della Segreteria di Stato per la formazione, la ricerca e l'innovazione (Ordinanza sugli emolumenti SEFRI, OEm-SEFRI) | OEm-SEFRI | 2006-08-01 | 2006-08-01 ([RU 2006 2639](https://fedlex.data.admin.ch/eli/oc/2006/404)) |
