@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -28,4 +28,5 @@
 | [0.814.291](0.814.291%20Convenzione%20internazionale%20sulla%20responsabilit%C3%A0%20civile%20per%20i%20danni%20derivanti%20da%20inquinamento%E2%80%A6%20%28con%20All.%29.md) | Convenzione internazionale del 29 novembre 1969 sulla responsabilità civile per i danni derivanti da inquinamento da idrocarburi (Convenzione del 1992 sulla responsabilità) (con All.) |  | 1988-03-14 | 2003-11-01 ([RU 2007 3347](https://fedlex.data.admin.ch/eli/oc/2007/405)) |
 | [0.814.291.1](0.814.291.1%20Protocollo%20della%20Convenzione%20internazionale%20del%201969%20sulla%20responsabilit%C3%A0%20civile%20per%20i%20danni%E2%80%A6%20%281976%29.md) | Protocollo del 19 novembre 1976  della Convenzione internazionale del 1969 sulla responsabilità civile per i danni derivanti da inquinamento da idrocarburi |  | 1988-03-14 | 2002-08-13 ([RU 2003 3230](https://fedlex.data.admin.ch/eli/oc/2003/437)) |
 | [0.814.291.2](0.814.291.2%20Protocollo%20del%201992%20che%20modifica%20la%20Convenzione%20internazionale%20del%201969%20sulla%20responsabilit%C3%A0%E2%80%A6%20%281992%29.md) | Protocollo del 1992 del 27 novembre 1992 che modifica la Convenzione internazionale del 1969 sulla responsabilità civile per i danni derivanti da inquinamento da idrocarburi (con allegato) |  | 1997-07-04 | 2005-08-23 ([RU 2005 5011](https://fedlex.data.admin.ch/eli/oc/2005/691)) |
+| [0.814.292](0.814.292%20Convenzione%20internazionale%20del%201992%20sull%27istituzione%20di%20un%20Fondo%20internazionale%E2%80%A6%20%281992%29.md) | Convenzione internazionale del 1992 del 27 novembre 1992 sull'istituzione di un Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento da idrocarburi (Convenzione del 1992 sull'istituzione del Fondo) |  | 2006-10-10 | 2006-10-10 ([RU 2007 1913](https://fedlex.data.admin.ch/eli/oc/2007/277)) |
 | [0.814.293](0.814.293%20Convenzione%20per%20la%20protezione%20dell%27ambiente%20marino%20dell%27Atlantico%20del%20Nord-Est%20%28con%20all.%20e%20app.%29.md) | Convenzione del 22 settembre 1992 per la protezione dell'ambiente marino dell'Atlantico del Nord-Est (con all. e app.) |  | 1998-03-25 | 1998-03-25 ([RU 2005 193](https://fedlex.data.admin.ch/eli/oc/2005/35)) |
