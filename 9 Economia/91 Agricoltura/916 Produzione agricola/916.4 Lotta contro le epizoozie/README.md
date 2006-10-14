@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [916.40](916.40%20Legge%20sulle%20epizoozie%20%28LFE%29.md) | Legge del 1<sup>o</sup> luglio 1966 sulle epizoozie (LFE) | LFE | 1967-01-01 | 2004-07-01 ([RU 2004 3063](https://fedlex.data.admin.ch/eli/oc/2004/397)) |
 | [916.401](916.401%20Ordinanza%20sulle%20epizoozie%20%28OFE%29.md) | Ordinanza del 27 giugno 1995 sulle epizoozie (OFE) | OFE | 1995-09-01 | 2006-08-15 ([RU 2006 1427](https://fedlex.data.admin.ch/eli/oc/2006/242)) |
+| [916.403.1](916.403.1%20Ordinanza%20che%20istituisce%20misure%20preventive%20destinate%20a%20impedire%20l%27introduzione%20della%20peste%20aviaria%E2%80%A6%20%282006-601%29.md) | Ordinanza del 29 settembre 2006 che istituisce misure preventive destinate a impedire l'introduzione della peste aviaria in Svizzera |  | 2006-10-15 | 2006-10-15 ([RU 2006 4101](https://fedlex.data.admin.ch/eli/oc/2006/601)) |
 | [916.403.1](916.403.1%20Ordinanza%20che%20istituisce%20misure%20preventive%20urgenti%20destinate%20a%20impedire%20l%27introduzione%20della%20peste%E2%80%A6%20%282005%29.md) | Ordinanza del 21 ottobre 2005 che istituisce misure preventive urgenti destinate a impedire l'introduzione della peste aviaria |  | 2005-10-25 | 2005-10-25 ([RU 2005 4845](https://fedlex.data.admin.ch/eli/oc/2005/655)) |
 | [916.404](916.404%20Ordinanza%20concernente%20la%20banca%20dati%20sul%20traffico%20di%20animali%20%28Ordinanza%20BDTA%29.md) | Ordinanza del 23 novembre 2005 concernente la banca dati sul traffico di animali (Ordinanza BDTA) |  | 2006-01-01 | 2006-01-01 ([RU 2005 5573](https://fedlex.data.admin.ch/eli/oc/2005/758)) |
 | [916.404.2](916.404.2%20Ordinanza%20sugli%20emolumenti%20per%20il%20traffico%20di%20animali%20%28OEm-BDTA%29%20%282006%29.md) | Ordinanza del 16 giugno 2006 sugli emolumenti per il traffico di animali (OEm-BDTA) | OEm-BDTA | 2006-08-01 | 2006-08-01 ([RU 2006 2705](https://fedlex.data.admin.ch/eli/oc/2006/417)) |
