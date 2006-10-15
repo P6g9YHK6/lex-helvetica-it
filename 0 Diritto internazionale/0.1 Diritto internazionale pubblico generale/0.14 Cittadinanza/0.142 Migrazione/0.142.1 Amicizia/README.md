@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 156](https://img.shields.io/badge/Atti-156-A3261F)
+![Atti: 157](https://img.shields.io/badge/Atti-157-A3261F)
 
 ## Settori
 
@@ -83,6 +83,7 @@
 | [0.142.113.498](0.142.113.498%20Accordo%20con%20la%20Francia%20sui%20lavoratori%20frontalieri%20%281958%29.md) | Accordo del 15 aprile 1958 tra la Svizzera e la Francia sui lavoratori frontalieri |  | 1958-04-15 | 1958-04-15 ([RU 1986 446](https://fedlex.data.admin.ch/eli/oc/1986/446_446_446)) |
 | [0.142.113.499](0.142.113.499%20Accordo%20con%20il%20Governo%20della%20Repubblica%20francese%20sulla%20riammissione%20delle%E2%80%A6%20%28con%20protocolo%20e%20allegati%29.md) | Accordo del 28 ottobre 1998 tra il Consiglio federale svizzero e il Governo della Repubblica francese sulla riammissione delle persone in situazione irregolare (con protocolo e allegati) |  | 2000-03-01 | 2000-03-01 ([RU 2003 2600](https://fedlex.data.admin.ch/eli/oc/2003/400)) |
 | [0.142.113.609](0.142.113.609%20Accordo%20con%20il%20Governo%20della%20Georgia%20concernente%20la%20riammissione%20di%20persone%20senza%20dimora%E2%80%A6%20%28con%20prot.%29.md) | Accordo dell' 8 aprile 2005 tra il Consiglio federale svizzero e il Governo della Georgia concernente la riammissione di persone senza dimora autorizzata (con prot.) |  | 2005-09-01 | 2005-09-01 ([RU 2006 423](https://fedlex.data.admin.ch/eli/oc/2006/65)) |
+| [0.142.113.679](0.142.113.679%20Accordo%20con%20il%20Governo%20del%20Regno%20unito%20di%20Gran%20Bretagna%20e%20Irlanda%20del%20Nord%20concernente%E2%80%A6%20%28con%20prot.%29.md) | Accordo del 16 dicembre 2005 tra il Consiglio federale svizzero e il Governo del Regno unito di Gran Bretagna e Irlanda del Nord concernente la riammissione di persone in situazione irregolare (con prot.) |  | 2006-10-16 | 2006-10-16 ([RU 2006 4367](https://fedlex.data.admin.ch/eli/oc/2006/663)) |
 | [0.142.113.721](0.142.113.721%20Convenzione%20di%20domicilio%20e%20di%20protezione%20giuridica%20con%20la%20Grecia%20%281927%29.md) | Convenzione di domicilio e di protezione giuridica del 1<sup>o</sup> dicembre 1927 tra la Svizzera e la Grecia |  | 1928-11-30 | 1928-11-30 ([RU 44 854](https://fedlex.data.admin.ch/eli/oc/44/808_866_854)) |
 | [0.142.113.722](0.142.113.722%20Scambio%20di%20lettere%20con%20la%20Grecia%20concernente%20il%20trattamento%20amministrativo%20dei%20rispettivi%E2%80%A6%20%281992%29.md) | Scambio di lettere del 12 marzo 1992 tra la Svizzera e la Grecia concernente il trattamento amministrativo dei rispettivi cittadini dopo una dimora regolare e ininterrotta di cinque anni |  | 1992-07-01 | 1992-07-01 ([RU 1992 1550](https://fedlex.data.admin.ch/eli/oc/1992/1550_1550_1550)) |
 | [0.142.113.819](0.142.113.819%20Verbale%20del%20Comitato%20tecnico%20guineano-svizzero%20sul%20ritorno%20e%20la%20reintregrazione%20di%20cittadini%E2%80%A6%20%282004%29.md) | Verbale del Comitato tecnico guineano-svizzero del 4 novembre 2004 sul ritorno e la reintregrazione di cittadini guineani in situazione irregolare in Svizzera |  | 2004-11-04 | 2004-11-04 ([RU 2006 1373](https://fedlex.data.admin.ch/eli/oc/2006/235)) |
