@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
@@ -26,4 +26,5 @@
 | [0.106](0.106%20Convenzione%20europea%20per%20la%20prevenzione%20della%20tortura%20e%20delle%20pene%20o%20trattamenti%20inumani%E2%80%A6%20%28con%20All.%29.md) | Convenzione europea del 26 novembre 1987 per la prevenzione della tortura e delle pene o trattamenti inumani o degradanti (con All.) |  | 1989-02-01 | 2006-07-06 ([RU 2006 2969](https://fedlex.data.admin.ch/eli/oc/2006/454)) |
 | [0.107](0.107%20Convenzione%20sui%20diritti%20del%20fanciullo%20%281989%29.md) | Convenzione del 20 novembre 1989 sui diritti del fanciullo |  | 1997-03-26 | 2004-04-08 ([RU 2004 3877](https://fedlex.data.admin.ch/eli/oc/2004/537)) |
 | [0.107.1](0.107.1%20Protocollo%20facoltativo%20alla%20Convenzione%20sui%20diritti%20del%20fanciullo%20relativo%20alla%20partecipazione%E2%80%A6%20%282000%29.md) | Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo relativo alla partecipazione di fanciulli a conflitti armati |  | 2002-07-26 | 2006-01-18 ([RU 2006 593](https://fedlex.data.admin.ch/eli/oc/2006/84)) |
+| [0.107.2](0.107.2%20Protocollo%20facoltativo%20alla%20Convenzione%20sui%20diritti%20del%20fanciullo%20concernente%20la%20vendita%E2%80%A6%20%282000%29.md) | Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia |  | 2006-10-19 | 2006-10-19 ([RU 2006 5441](https://fedlex.data.admin.ch/eli/oc/2006/824)) |
 | [0.108](0.108%20Convenzione%20sull%27eliminazione%20di%20ogni%20forma%20di%20discriminazione%20nei%20confronti%20della%20donna%20%281979%29.md) | Convenzione del 18 dicembre 1979 sull'eliminazione di ogni forma di discriminazione nei confronti della donna |  | 1997-04-26 | 2006-01-25 ([RU 2006 1145](https://fedlex.data.admin.ch/eli/oc/2006/203)) |
