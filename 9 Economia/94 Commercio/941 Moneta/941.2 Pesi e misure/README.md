@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -20,6 +20,7 @@
 | [941.251](941.251%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20dell%27energia%20e%20della%20potenza%20elettriche%20%282006%29.md) | Ordinanza del DFGP del 19 marzo 2006 sugli strumenti di misurazione dell'energia e della potenza elettriche |  | 2006-10-30 | 2006-10-30 ([RU 2006 1613](https://fedlex.data.admin.ch/eli/oc/2006/252)) |
 | [941.281.1](941.281.1%20Ordinanza%20sulle%20prescrizioni%20tecniche%20concernenti%20le%20indicazioni%20di%20quantit%C3%A0%20che%20figurano%20sugli%E2%80%A6.md) | Ordinanza del 12 giugno 1998 sulle prescrizioni tecniche concernenti le indicazioni di quantità che figurano sugli imballaggi preconfezionati industriali |  | 1998-07-01 | 2003-08-03 ([RU 2003 1762](https://fedlex.data.admin.ch/eli/oc/2003/265)) |
 | [941.291.4](941.291.4%20Ordinanza%20del%20DFE%20sulla%20Commissione%20federale%20d%27accreditamento.md) | Ordinanza del DFE del 27 febbraio 1992 sulla Commissione federale d'accreditamento |  | 1992-03-01 | 2006-04-01 ([RU 2006 1089](https://fedlex.data.admin.ch/eli/oc/2006/194)) |
+| [941.292](941.292%20Ordinanza%20che%20definisce%20i%20compiti%20e%20le%20competenze%20dei%20Cantoni%20in%20materia%20di%20metrologia.md) | Ordinanza del 15 febbraio 2006 che definisce i compiti e le competenze dei Cantoni in materia di metrologia |  | 2006-10-30 | 2006-10-30 ([RU 2006 1637](https://fedlex.data.admin.ch/eli/oc/2006/253)) |
 | [941.298.1](941.298.1%20Ordinanza%20sugli%20emolumenti%20di%20verificazione%20e%20di%20controllo%20in%20materia%20di%20metrologia%20%28Ordinanza%20sugli%E2%80%A6.md) | Ordinanza del 23 novembre 2005 sugli emolumenti di verificazione e di controllo in materia di metrologia (Ordinanza sugli emolumenti di verificazione, OEm-V) | OEm-V | 2006-01-01 | 2006-01-01 ([RU 2005 5655](https://fedlex.data.admin.ch/eli/oc/2005/776)) |
 | [941.298.2](941.298.2%20Ordinanza%20sugli%20emolumenti%20dell%27Ufficio%20federale%20di%20metrologia%20%28Oem-METAS%29%20%282002%29.md) | Ordinanza del 6 novembre 2002 sugli emolumenti dell'Ufficio federale di metrologia (Oem-METAS) | Oem-METAS | 2003-01-01 | 2006-04-01 ([RU 2006 1089](https://fedlex.data.admin.ch/eli/oc/2006/194)) |
 | [941.299.1](941.299.1%20Ordinanza%20sull%27ora%20estiva.md) | Ordinanza del 24 settembre 1984 sull'ora estiva |  | 1985-01-01 | 2001-11-01 ([RU 2001 2435](https://fedlex.data.admin.ch/eli/oc/2001/351)) |
