@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -19,6 +19,7 @@
 | [941.241](941.241%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20delle%20quantit%C3%A0%20di%20gas.md) | Ordinanza del DFGP del 19 marzo 2006 sugli strumenti di misurazione delle quantità di gas |  | 2006-10-30 | 2006-10-30 ([RU 2006 1591](https://fedlex.data.admin.ch/eli/oc/2006/250)) |
 | [941.242](941.242%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20dei%20gas%20di%20scarico%20dei%20motori%20a%20combustione%20%28OSGS%29.md) | Ordinanza del DFGP del 19 marzo 2006 sugli strumenti di misurazione dei gas di scarico dei motori a combustione (OSGS) | OSGS | 2006-10-30 | 2006-10-30 ([RU 2006 1599](https://fedlex.data.admin.ch/eli/oc/2006/251)) |
 | [941.251](941.251%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20dell%27energia%20e%20della%20potenza%20elettriche%20%282006%29.md) | Ordinanza del DFGP del 19 marzo 2006 sugli strumenti di misurazione dell'energia e della potenza elettriche |  | 2006-10-30 | 2006-10-30 ([RU 2006 1613](https://fedlex.data.admin.ch/eli/oc/2006/252)) |
+| [941.261](941.261%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20per%20la%20misurazione%20ufficiale%20della%20velocit%C3%A0%20nella%E2%80%A6%20%28OSMV%29%20%281999%29.md) | Ordinanza del DFGP del 1° marzo 1999 sugli strumenti per la misurazione ufficiale della velocità nella circolazione stradale (OSMV) | OSMV | 1999-04-01 | 2006-10-30 ([RU 2006 4197](https://fedlex.data.admin.ch/eli/oc/2006/627)) |
 | [941.281.1](941.281.1%20Ordinanza%20sulle%20prescrizioni%20tecniche%20concernenti%20le%20indicazioni%20di%20quantit%C3%A0%20che%20figurano%20sugli%E2%80%A6.md) | Ordinanza del 12 giugno 1998 sulle prescrizioni tecniche concernenti le indicazioni di quantità che figurano sugli imballaggi preconfezionati industriali |  | 1998-07-01 | 2003-08-03 ([RU 2003 1762](https://fedlex.data.admin.ch/eli/oc/2003/265)) |
 | [941.291.4](941.291.4%20Ordinanza%20del%20DFE%20sulla%20Commissione%20federale%20d%27accreditamento.md) | Ordinanza del DFE del 27 febbraio 1992 sulla Commissione federale d'accreditamento |  | 1992-03-01 | 2006-04-01 ([RU 2006 1089](https://fedlex.data.admin.ch/eli/oc/2006/194)) |
 | [941.292](941.292%20Ordinanza%20che%20definisce%20i%20compiti%20e%20le%20competenze%20dei%20Cantoni%20in%20materia%20di%20metrologia.md) | Ordinanza del 15 febbraio 2006 che definisce i compiti e le competenze dei Cantoni in materia di metrologia |  | 2006-10-30 | 2006-10-30 ([RU 2006 1637](https://fedlex.data.admin.ch/eli/oc/2006/253)) |
