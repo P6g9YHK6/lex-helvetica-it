@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [946.231.12](946.231.12%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20democratica%20del%20Congo.md) | Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo |  | 2005-06-23 | 2006-02-14 ([RU 2006 389](https://fedlex.data.admin.ch/eli/oc/2006/63)) |
 | [946.231.127.6](946.231.127.6%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20popolare%20democratica%20di%20Corea%20%282006%29.md) | Ordinanza del 25 ottobre 2006 che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea |  | 2006-10-26 | 2006-10-26 ([RU 2006 4237](https://fedlex.data.admin.ch/eli/oc/2006/640)) |
 | [946.231.13](946.231.13%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Costa%20d%27Avorio.md) | Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Costa d'Avorio |  | 2005-01-20 | 2006-06-20 ([RU 2006 2367](https://fedlex.data.admin.ch/eli/oc/2006/365)) |
+| [946.231.148.9](946.231.148.9%20Ordinanza%20che%20istituisce%20misure%20riguardanti%20il%20Libano.md) | Ordinanza del 1° novembre 2006 che istituisce misure riguardanti il Libano |  | 2006-11-02 | 2006-11-02 ([RU 2006 4299](https://fedlex.data.admin.ch/eli/oc/2006/659)) |
 | [946.231.157.5](946.231.157.5%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20del%20Myanmar%20%282006%29.md) | Ordinanza del 28 giugno 2006 che istituisce provvedimenti nei confronti del Myanmar |  | 2006-06-29 | 2006-06-29 ([RU 2006 2759](https://fedlex.data.admin.ch/eli/oc/2006/429)) |
 | [946.231.16](946.231.16%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Liberia.md) | Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Liberia |  | 2005-01-20 | 2006-04-25 ([RU 2006 1331](https://fedlex.data.admin.ch/eli/oc/2006/231)) |
 | [946.231.17](946.231.17%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20dell%27Uzbekistan.md) | Ordinanza del 18 gennaio 2006 che istituisce provvedimenti nei confronti dell'Uzbekistan |  | 2006-01-31 | 2006-01-31 ([RU 2006 189](https://fedlex.data.admin.ch/eli/oc/2006/33)) |
