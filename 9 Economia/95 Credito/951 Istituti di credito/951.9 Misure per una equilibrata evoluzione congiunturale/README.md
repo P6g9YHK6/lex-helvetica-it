@@ -9,5 +9,5 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [951.93](951.93%20Legge%20federale%20in%20favore%20delle%20zone%20di%20rilancio%20economico.md) | Legge federale del 6 ottobre 1995 in favore delle zone di rilancio economico |  | 1996-07-01 | 2006-11-15 ([RU 2006 4301](https://fedlex.data.admin.ch/eli/oc/2006/660)) |
-| [951.931](951.931%20Ordinanza%20sull%27aiuto%20in%20favore%20delle%20zone%20di%20rilancio%20economico.md) | Ordinanza del 10 giugno 1996 sull'aiuto in favore delle zone di rilancio economico |  | 1996-07-01 | 2005-02-01 ([RU 2004 5113](https://fedlex.data.admin.ch/eli/oc/2004/792)) |
+| [951.931](951.931%20Ordinanza%20sull%27aiuto%20in%20favore%20delle%20zone%20di%20rilancio%20economico.md) | Ordinanza del 10 giugno 1996 sull'aiuto in favore delle zone di rilancio economico |  | 1996-07-01 | 2006-11-15 ([RU 2006 4305](https://fedlex.data.admin.ch/eli/oc/2006/661)) |
 | [951.931.1](951.931.1%20Ordinanza%20sulla%20determinazione%20delle%20zone%20di%20rilancio%20economico.md) | Ordinanza del 12 giugno 2002 sulla determinazione delle zone di rilancio economico |  | 2002-07-01 | 2002-07-01 ([RU 2002 1521](https://fedlex.data.admin.ch/eli/oc/2002/241)) |
