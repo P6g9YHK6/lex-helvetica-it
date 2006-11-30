@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -17,3 +17,4 @@
 | [0.131.316.3](0.131.316.3%20Accordo%20con%20la%20Repubblica%20d%27Austria%20sull%27assistenza%20reciproca%20in%20caso%20di%20catastrofi%E2%80%A6%20%282000%29.md) | Accordo del 22 marzo 2000 tra la Confederazione Svizzera e la Repubblica d'Austria sull'assistenza reciproca in caso di catastrofi o di incidenti gravi |  | 2002-03-01 | 2002-03-01 ([RU 2003 1891](https://fedlex.data.admin.ch/eli/oc/2003/284)) |
 | [0.131.334.9](0.131.334.9%20Accordo%20con%20il%20Governo%20della%20Repubblica%20francese%20sulla%20reciproca%20assistenza%20in%20caso%E2%80%A6%20%281987%29.md) | Accordo del 14 gennaio 1987 tra il Consiglio federale svizzero e il Governo della Repubblica francese sulla reciproca assistenza in caso di catastrofe o sinistro grave |  | 1989-04-01 | 1989-04-01 ([RU 1989 521](https://fedlex.data.admin.ch/eli/oc/1989/521_521_521)) |
 | [0.131.345.4](0.131.345.4%20Convenzione%20con%20la%20Repubblica%20Italiana%20sulla%20cooperazione%20nel%20campo%20della%20previsione%E2%80%A6%20%281995%29.md) | Convenzione del 2 maggio 1995 tra la Confederazione Svizzera e la Repubblica Italiana sulla cooperazione nel campo della previsione e della prevenzione dei rischi maggiori e dell'assistenza reciproca in caso di catastrofi naturali o dovute all'attività dell'uomo |  | 1998-05-26 | 1998-05-26 ([RU 2000 1795](https://fedlex.data.admin.ch/eli/oc/2000/274)) |
+| [0.131.351.4](0.131.351.4%20Accordo%20con%20il%20Principato%20del%20Liechtenstein%20sull%27assistenza%20reciproca%20in%20caso%20di%20catastrofi%E2%80%A6%20%282005%29.md) | Accordo del 2 novembre 2005 tra la Confederazione Svizzera e il Principato del Liechtenstein sull'assistenza reciproca in caso di catastrofi o di incidenti gravi |  | 2006-12-01 | 2006-12-01 ([RU 2007 1](https://fedlex.data.admin.ch/eli/oc/2007/1)) |
