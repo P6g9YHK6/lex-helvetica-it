@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -15,4 +15,5 @@
 | [0.725.123](0.725.123%20Accordo%20con%20il%20Governo%20della%20Repubblica%20federale%20di%20Germania%20concernente%20la%20costruzione%E2%80%A6%20%28con%20all.%29.md) | Accordo del 29 gennaio 2003 tra il Consiglio federale svizzero e il Governo della Repubblica federale di Germania concernente la costruzione e la manutenzione di un ponte autostradale sul Reno tra Rheinfelden (Argovia) e Rheinfelden (Baden-Württemberg) (con all.) |  | 2005-06-23 | 2005-06-23 ([RU 2005 2447](https://fedlex.data.admin.ch/eli/oc/2005/416)) |
 | [0.725.123.1](0.725.123.1%20Scambio%20di%20note%20con%20il%20Governo%20della%20Repubblica%20federale%20di%20Germania%20concernente%20l%27entrata%E2%80%A6%20%282003%29.md) | Scambio di note del 29 gennaio 2003 tra il Consiglio federale svizzero e il Governo della Repubblica federale di Germania concernente l'entrata sul territorio nazionale dell'altra Parte nel quadro dell'Accordo tra il Consiglio federale svizzero e il Governo della Repubblica federale di Germania concernente la costruzione e la manutenzione di un ponte autostradale sul Reno tra Rheinfelden (Argovia) e Rheinfelden (Baden-Württemberg) nonché futuri accordi riguardanti la costruzione e la manutenzione di ponti confinari |  | 2003-01-29 | 2003-01-29 ([RU 2003 677](https://fedlex.data.admin.ch/eli/oc/2003/134)) |
 | [0.725.141](0.725.141%20Accordo%20con%20il%20Governo%20della%20Repubblica%20francese%20sul%20raccordo%20autostradale%20tra%20Bardonnex%E2%80%A6%20%28con%20All.%29.md) | Accordo del 27 settembre 1984 tra il Consiglio federale svizzero e il Governo della Repubblica francese sul raccordo autostradale tra Bardonnex (Ginevra) e Saint Julien-en-Genevois (Alta Savoia) (con All.) |  | 1986-04-01 | 1986-04-01 ([RU 1986 451](https://fedlex.data.admin.ch/eli/oc/1986/451_451_451)) |
+| [0.725.142](0.725.142%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Francese%20concernente%20il%20raccordo%20della%20strada%20nazionale%E2%80%A6%20%282004%29.md) | Accordo del 13 luglio 2004 tra il Consiglio federale svizzero e il Governo della Repubblica Francese concernente il raccordo della strada nazionale N2 all'autostrada A35 tra Basilea e Saint-Louis |  | 2006-12-06 | 2006-12-06 ([RU 2007 135](https://fedlex.data.admin.ch/eli/oc/2007/31)) |
 | [0.725.151](0.725.151%20Convenzione%20con%20la%20Repubblica%20Italiana%20su%20la%20costruzione%20e%20l%27esercizio%20d%27una%20galleria%20stradale%E2%80%A6%20%281958%29.md) | Convenzione del 23 maggio 1958 tra la Confederazione Svizzera e la Repubblica Italiana su la costruzione e l'esercizio d'una galleria stradale sotto il Gran San Bernardo |  | 1959-06-13 | 1959-06-13 ([RU 1959 1385](https://fedlex.data.admin.ch/eli/oc/1959/1331_1385_1385)) |
