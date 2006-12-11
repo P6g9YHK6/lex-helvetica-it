@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -11,3 +11,4 @@
 | [872.100](872.100%20Legge%20sull%E2%80%99assistenza%20e%20cura%20a%20domicilio%20%28LACD%29.md) | Legge sull’assistenza e cura a domicilio | LACD | 2006-01-01 | 2006-01-01 |
 | [872.110](872.110%20Regolamento%20d%E2%80%99applicazione%20della%20legge%20sull%E2%80%99assistenza%20e%20cura%20a%20domicilio.md) | Regolamento d’applicazione della legge sull’assistenza e cura a domicilio |  | 2002-03-15 | 2002-03-15 |
 | [872.130](872.130%20Decreto%20esecutivo%20concernente%20la%20definizione%20dei%20comprensori%20di%20attivit%C3%A0%20dei%20servizi%E2%80%A6%20%28SACD%29.md) | Decreto esecutivo concernente la definizione dei comprensori di attività dei servizi di assistenza e cura a domicilio (SACD) |  | 2004-04-05 | 2004-04-05 |
+| [872.151](872.151%20Direttive%20sull%E2%80%99aiuto%20diretto%20concernente%20il%20contributo%20di%20sostegno%20al%20mantenimento%20a%20domicilio.md) | Direttive sull’aiuto diretto concernente il contributo di sostegno al mantenimento a domicilio |  | 2006-12-12 | 2006-12-12 |
