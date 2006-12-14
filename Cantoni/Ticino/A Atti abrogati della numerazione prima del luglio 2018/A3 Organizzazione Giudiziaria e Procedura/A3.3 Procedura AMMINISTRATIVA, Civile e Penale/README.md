@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -20,4 +20,3 @@
 | [3.3.3.3.2](3.3.3.3.2%20Concordato%20sull%27%20assistenza%20giudiziaria%20e%20la%20cooperazione%20intercantonale%20in%20materia%20penale.md) | Concordato sull' assistenza giudiziaria e la cooperazione intercantonale in materia penale |  | 1996-09-03 | 1996-09-03 |
 | [3.3.3.3.3](3.3.3.3.3%20Decreto%20legislativo%20concernente%20l%27%20adesione%20del%20Cantone%20Ticino%20al%20Concordato%20sull%27%20assistenza%E2%80%A6.md) | Decreto legislativo concernente l' adesione del Cantone Ticino al Concordato sull' assistenza giudiziaria e la cooperazione intercantonale in materia penale |  | 1996-09-03 | 1996-09-03 |
 | [3.3.3.4.1](3.3.3.4.1%20Decreto%20legislativo%20che%20regola%20la%20prescrizione%20in%20materia%20di%20contravvenzioni.md) | Decreto legislativo che regola la prescrizione in materia di contravvenzioni |  | 1947-08-05 | 1947-08-05 |
-| [3.3.4.1](3.3.4.1%20Legge%20che%20disciplina%20la%20scadenza%20dei%20termini%20di%20diritto%20cantonale.md) | Legge che disciplina la scadenza dei termini di diritto cantonale |  | 1965-01-26 | 1965-01-26 |
