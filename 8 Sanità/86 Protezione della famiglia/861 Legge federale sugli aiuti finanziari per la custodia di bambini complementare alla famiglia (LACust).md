@@ -2,17 +2,17 @@
 sr: "861"
 title: "Legge federale del 4 ottobre 2002 sugli aiuti finanziari per la custodia di bambini complementare alla famiglia (LACust)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20030201/it"
-version_date: "2003-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20070101/it"
+version_date: "2007-01-01"
 type: "Legge federale"
 adopted: "2002-10-04"
 in_force_since: "2003-02-01"
 source_format: "pdf-a"
 ---
 
-# Legge federale sugli aiuti finanziari per la custodia di bambini complementare alla famiglia
+# Legge federale sugli aiuti finanziari per la custodia di bambini complementare alla famiglia 
 
-del 4 ottobre 2002 (Stato 28  gennaio 2003)
+del 4 ottobre 2002 (Stato 13  giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -20,9 +20,9 @@ visto l’articolo 116 capoverso 1 della Costituzione federale[^preamble-1]; vis
 
 decreta:
 
-[^preamble-1]: RS 101
-[^preamble-2]: FF 2002 3765
-[^preamble-3]: FF 2002 3808
+[^preamble-1]: RS 101 
+[^preamble-2]: FF 2002 3765 
+[^preamble-3]: FF 2002 3808 
 
 ## Sezione 1: Principi
 
@@ -71,21 +71,21 @@ decreta:
 
 <sup>2</sup> Sono accordati per tre anni al massimo.
 
-## Sezione 3: Procedura e protezione giuridica
+## Sezione 3: Procedura[^sezione_3_procedura4-1]
+
+[^sezione_3_procedura4-1]: Nuovo testo giusta il n. 121 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
 
 ### Art. 6 Domanda di aiuti finanziari e decisione <a id="art-6"></a>
 
 <sup>1</sup> Le domande di aiuti finanziari devono essere indirizzate all’Ufficio federale delle assicurazioni sociali (Ufficio).
 
-<sup>2</sup> Le domande di aiuti finanziari per le strutture di custodia collettiva diurna e di custodia parascolastica devono essere indirizzate all’Ufficio prima dell’apertura della struttura o dell’aumento dell’offerta.
+<sup>2</sup> Le domande di aiuti finanziari per le strutture di custodia collettiva diurna e di custodia parascolastica devono essere indirizzate all’Ufficio prima dell’apertura della struttura o dell’aumento dell’offerta. Custodia di bambini complementare alla famiglia. Aiuti finanziari - LF
 
-<sup>3</sup> L’Ufficio statuisce sulla domanda dopo aver sentito l’autorità competente del Cantone. Custodia di bambini complementare alla famiglia. Aiuti finanziari - LF
+<sup>3</sup> L’Ufficio statuisce sulla domanda dopo aver sentito l’autorità competente del Cantone.
 
-### Art. 7 Protezione giuridica <a id="art-7"></a>
+### Art. 7[^art_7-1] <a id="art-7"></a>
 
-<sup>1</sup> La protezione giuridica si basa sulle disposizioni generali concernenti l’organizzazione giudiziaria.
-
-<sup>2</sup> È escluso il ricorso al Consiglio federale.
+[^art_7-1]: Abrogato dal n. 121 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32). 
 
 ## Sezione 4: Valutazione
 
@@ -107,6 +107,6 @@ Il Consiglio federale emana le disposizioni di esecuzione dopo aver sentito le o
 
 <sup>3</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° febbraio 20034
+Data dell’entrata in vigore: 1° febbraio 20036
 
-<sup>4</sup> DCF del 9 dic. 2002 (RU 2003 231). La presente legge ha effetto solo fino al 31 gennaio 2011.
+<sup>6</sup> DCF del 9 dic. 2002 (RU 2003 231). La presente L ha effetto fino al 31 gen. 2011. 
