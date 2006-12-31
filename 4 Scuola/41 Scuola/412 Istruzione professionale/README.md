@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 44](https://img.shields.io/badge/Atti-44-A3261F)
+![Atti: 45](https://img.shields.io/badge/Atti-45-A3261F)
 
 ## Atti
 
@@ -40,6 +40,7 @@
 | [412.101.220.35](412.101.220.35%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Meccanica%20di%20macchine%20edili-Meccanico%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Meccanica di macchine edili/Meccanico di macchine edili con attestato federale di capacità (AFC) |  | 2007-01-01 | 2007-01-01 ([RU 2006 5685](https://fedlex.data.admin.ch/eli/oc/2006/843)) |
 | [412.101.220.36](412.101.220.36%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Selvicoltrice-Selvicoltore%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Selvicoltrice/Selvicoltore con attestato federale di capacità (AFC) |  | 2007-01-01 | 2007-01-01 ([RU 2006 5687](https://fedlex.data.admin.ch/eli/oc/2006/844)) |
 | [412.101.220.37](412.101.220.37%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Operatrice%20di%20edifici%20e%20infrastrutture-Operatore%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Operatrice di edifici e infrastrutture/Operatore di edifici e infrastrutture con attestato federale di capacità (AFC) |  | 2007-01-01 | 2007-01-01 ([RU 2007 215](https://fedlex.data.admin.ch/eli/oc/2007/40)) |
+| [412.101.220.38](412.101.220.38%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Tecnologa%20tessile-Tecnologo%20tessile%20con%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Tecnologa tessile/Tecnologo tessile con attestato federale di capacità (AFC) |  | 2007-01-01 | 2007-01-01 ([RU 2007 273](https://fedlex.data.admin.ch/eli/oc/2007/53)) |
 | [412.101.220.41](412.101.220.41%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Metalcostruttrice-Metalcostruttore%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Metalcostruttrice/Metalcostruttore con attestato federale di capacità (AFC) |  | 2007-01-01 | 2007-01-01 ([RU 2007 217](https://fedlex.data.admin.ch/eli/oc/2007/41)) |
 | [412.101.220.42](412.101.220.42%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 20 dicembre 2006 sulla formazione professionale di base Disegnatrice-metalcostruttrice/Disegnatore-metalcostruttore con attestato federale di capacità (AFC) |  | 2007-01-01 | 2007-01-01 ([RU 2007 219](https://fedlex.data.admin.ch/eli/oc/2007/42)) |
 | [412.101.220.43](412.101.220.43%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Aiuto%20metalcostruttrice-Aiuto%20metalcostruttore%E2%80%A6%20%28CFP%29.md) | Ordinanza sulla formazione professionale di base Aiuto metalcostruttrice/Aiuto metalcostruttore con attestato federale di formazione pratica (CFP) |  | 2007-01-01 | 2007-01-01 ([RU 2007 221](https://fedlex.data.admin.ch/eli/oc/2007/43)) |
