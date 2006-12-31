@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -13,4 +13,5 @@
 | [173.320.1](173.320.1%20Regolamento%20del%20Tribunale%20amministrativo%20federale%20%28RTAF%29.md) | Regolamento dell' 11 dicembre 2006 del Tribunale amministrativo federale (RTAF) | RTAF | 2007-01-01 | 2007-01-01 ([RU 2006 5287](https://fedlex.data.admin.ch/eli/oc/2006/799)) |
 | [173.320.2](173.320.2%20Regolamento%20sulle%20tasse%20e%20sulle%20spese%20ripetibili%20nelle%20cause%20dinanzi%20al%20Tribunale%E2%80%A6%20%28TS-TAF%29.md) | Regolamento dell' 11 dicembre 2006 sulle tasse e sulle spese ripetibili nelle cause dinanzi al Tribunale amministrativo federale (TS-TAF) | TS-TAF | 2007-01-01 | 2007-01-01 ([RU 2006 5305](https://fedlex.data.admin.ch/eli/oc/2006/800)) |
 | [173.320.3](173.320.3%20Regolamento%20sulle%20tasse%20amministrative%20del%20Tribunale%20amministrativo%20federale%20%28TA-TAF%29.md) | Regolamento dell' 11 dicembre 2006 sulle tasse amministrative del Tribunale amministrativo federale (TA-TAF) | TA-TAF | 2007-01-01 | 2007-01-01 ([RU 2006 5311](https://fedlex.data.admin.ch/eli/oc/2006/801)) |
+| [173.320.4](173.320.4%20Regolamento%20del%20Tribunale%20amministrativo%20federale%20concernente%20l%27informazione.md) | Regolamento dell' 11 dicembre 2006 del Tribunale amministrativo federale concernente l'informazione |  | 2007-01-01 | 2007-01-01 ([RU 2006 5315](https://fedlex.data.admin.ch/eli/oc/2006/802)) |
 | [173.321](173.321%20Ordinanza%20dell%27Assemblea%20federale%20sui%20posti%20di%20giudice%20presso%20il%20Tribunale%20amministrativo%20federale.md) | Ordinanza dell'Assemblea federale del 17 giugno 2005 sui posti di giudice presso il Tribunale amministrativo federale |  | 2007-01-01 | 2007-01-01 ([RU 2006 2627](https://fedlex.data.admin.ch/eli/oc/2006/400)) |
