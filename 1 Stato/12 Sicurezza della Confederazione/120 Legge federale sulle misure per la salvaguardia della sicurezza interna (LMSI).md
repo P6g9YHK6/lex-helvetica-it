@@ -3,8 +3,8 @@ sr: "120"
 title: "Legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna (LMSI)"
 short: "LMSI"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20060701/it"
-version_date: "2006-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20070101/it"
+version_date: "2007-01-01"
 type: "Legge federale"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -17,16 +17,18 @@ source_format: "doc"
 
 (LMSI)
 
-del 21 marzo 1997 (Stato 20 giugno 2006)
+del 21 marzo 1997 (Stato 19 settembre 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-vista la competenza della Confederazione relativa alla salvaguardia della sicurezza interna ed esterna della Svizzera; <br>visto il messaggio del Consiglio federale del 7 marzo 1994[^preamble-1],
+visti gli articoli 54 capoverso 1 e 57 capoverso 2 della Costituzione federale[^preamble-1], <br>nonché la competenza della Confederazione relativa alla salvaguardia della <br>sicurezza interna ed esterna della Svizzera; <br>visto il messaggio del Consiglio federale del 7 marzo 1994[^preamble-2],[^preamble-3]
 
 decreta:
 
 [^preface-1]: R RU 1998 1546
-[^preamble-1]: FF 1994 II 1004
+[^preamble-1]: RS 101
+[^preamble-2]: FF 1994 II 1004
+[^preamble-3]: Nuovo testo giusta il n. n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703 3709; FF 2005 5009).
 
 ## Sezione 1: Scopo, compiti e limiti
 
@@ -36,7 +38,7 @@ La presente legge ha lo scopo di garantire i fondamenti democratici e costituzio
 
 ### Art. 2 Compiti <a id="art-2"></a>
 
-<sup>1</sup> La Confederazione prende le misure preventive ai sensi della presente legge per rilevare tempestivamente i pericoli dovuti alle attività terroristiche, di spionaggio e di estremismo violento. Le informazioni devono consentire alle autorità competenti della Confederazione e dei Cantoni di intervenire per tempo conformemente al diritto determinante.
+<sup>1</sup> La Confederazione prende le misure preventive ai sensi della presente legge per rilevare e combattere tempestivamente i pericoli dovuti alle attività terroristiche, di spionaggio, di estremismo violento e di violenza in occasione di manifestazioni sportive.[^art_2compiti-1] Le informazioni devono consentire alle autorità competenti della Confederazione e dei Cantoni di intervenire per tempo conformemente al diritto determinante.
 
 <sup>2</sup> Le misure preventive comprendono anche gli atti preparatori relativi al commercio illecito di armi e materiali radioattivi nonché al trasferimento illegale di tecnologia.
 
@@ -47,7 +49,13 @@ La presente legge ha lo scopo di garantire i fondamenti democratici e costituzio
 - a. la valutazione periodica della situazione di minaccia da parte delle autorità politiche e il conferimento di mandati agli organi preposti alla sicurezza interna (organi di sicurezza);
 - b. il trattamento di informazioni sulla sicurezza interna ed esterna;
 - c. i controlli di sicurezza relativi alle persone;
-- d. le misure atte a tutelare le autorità federali, le persone che beneficiano della protezione del diritto internazionale pubblico nonché le missioni diplomatiche permanenti, i posti consolari e le organizzazioni internazionali.
+- d. le misure atte a tutelare le autorità federali, le persone che beneficiano della protezione del diritto internazionale pubblico nonché le missioni diplomatiche permanenti, i posti consolari e le organizzazioni internazionali;
+- e. [^art_2compiti-2] la messa al sicuro, il sequestro e la confisca di materiale di propaganda con contenuti che incitano alla violenza;
+- f. [^art_2compiti-3] le misure atte a prevenire la violenza in occasione di manifestazioni sportive, secondo gli articoli 24*a*–24*e*.
+
+[^art_2compiti-1]: Nuovo testo giusta il n. n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703 3709; FF 2005 5009).
+[^art_2compiti-2]: Introdotta dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703 3709; FF 2005 5009).
+[^art_2compiti-3]: Introdotta dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703 3709; FF 2005 5009).
 
 ### Art. 3 Limiti <a id="art-3"></a>
 
@@ -75,9 +83,11 @@ La presente legge ha lo scopo di garantire i fondamenti democratici e costituzio
 - b. appronta uno schema delle misure atte a proteggere le autorità federali, le persone che beneficiano della protezione del diritto internazionale pubblico nonché le missioni diplomatiche permanenti, i posti consolari e le organizzazioni internazionali;
 - c. ordina misure concrete in caso di situazioni particolari di minaccia.
 
-<sup>2</sup> Esso disciplina la ripartizione dei compiti tra l’autorità federale competente (Ufficio federale) e gli organi della sicurezza militare in periodo di servizio d’appoggio nonché di servizio attivo.
+<sup>2</sup> Esso disciplina la ripartizione dei compiti tra l’Ufficio federale di polizia (Ufficio federale) e gli organi della sicurezza militare in periodo di servizio d’appoggio nonché di servizio attivo.[^art_5adempimento-1]
 
 <sup>3</sup> L’Ufficio federale adempie i compiti federali definiti dalla presente legge, nella misura in cui non siano attribuiti ad altro organo.
+
+[^art_5adempimento-1]: Nuovo testo giusta il n. n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703 3709; FF 2005 5009).
 
 ### Art. 6 Adempimento dei compiti da parte dei Cantoni <a id="art-6"></a>
 
@@ -151,6 +161,24 @@ I Cantoni informano spontaneamente l’Ufficio federale quando vengono a conosce
 <sup>4</sup> Il Dipartimento preposto o il Consiglio federale dirime le contestazioni in seno all’Amministrazione federale; la Corte dei reclami penali del Tribunale penale federale dirime le contestazioni tra organi della Confederazione e dei Cantoni.[^art_13comunicazioni-1]
 
 [^art_13comunicazioni-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RS 173.71).
+
+### Art. 13*a*[^art_13amessa-1] Messa al sicuro, sequestro e confisca di materiale di propaganda <a id="art-13a"></a>
+
+<sup>1</sup> Le autorità di polizia e doganali mettono al sicuro, indipendentemente da quantità, natura e tipo, il materiale che può servire a scopi propagandistici e il cui contenuto incita concretamente e seriamente a utilizzare la violenza contro persone o cose.
+
+<sup>2</sup> Esse trasmettono il materiale all’Ufficio federale. Quest’ultimo decide in merito al sequestro e alla confisca. È applicabile la legge federale del 20 dicembre 1968[^art_13amessa-2] sulla procedura amministrativa.
+
+<sup>3</sup> Se trovano materiale di tal genere, i collaboratori competenti dell’Ufficio federale possono metterlo al sicuro anche direttamente.
+
+<sup>4</sup> In caso di sospetto di reato, l’autorità che ha messo al sicuro il materiale lo trasmette alla competente autorità penale.
+
+<sup>5</sup> In caso di diffusione via Internet di materiale di propaganda ai sensi del capoverso 1, l’Ufficio federale può:
+
+- a. ordinare la cancellazione del sito Internet in questione, se il materiale di propaganda si trova su un server svizzero;
+- b. raccomandare il blocco ai provider svizzeri, se il materiale di propaganda non si trova su un server svizzero.
+
+[^art_13amessa-1]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703 3709; FF 2005 5009).
+[^art_13amessa-2]: RS 172.021
 
 ### Art. 14 Ricerca di informazioni <a id="art-14"></a>
 
@@ -228,21 +256,22 @@ I Cantoni informano spontaneamente l’Ufficio federale quando vengono a conosce
 
 <sup>1</sup> Chiunque può chiedere all’Incaricato federale della protezione dei dati e della trasparenza di verificare se nel sistema d’informazione dell’Ufficio federale vengono trattati, in conformità con la legge, dati che lo concernono. L’Incaricato federale della protezione dei dati e della trasparenza comunica al richiedente, con una risposta standard, che in modo non conforme alla legge non è stato trattato alcun dato che lo concerne o che, nel caso di eventuali errori nel trattamento dei dati, ha indirizzato all’Ufficio federale una raccomandazione volta a correggerli.[^art_18diritto-1]
 
-<sup>2</sup> Contro detta comunicazione non sono ammessi rimedi giuridici. La persona interessata può chiedere che la Commissione federale della protezione dei dati e della trasparenza esamini la comunicazione dell’Incaricato federale della protezione dei dati e della trasparenza o l’esecuzione della raccomandazione da lui emanata. La Commissione federale della protezione dei dati e della trasparenza comunica alla persona interessata, con una risposta standard, che l’esame ha avuto luogo conformemente al senso della richiesta.[^art_18diritto-2]
+<sup>2</sup> Contro detta comunicazione non sono ammessi rimedi giuridici. La persona interessata può chiedere che il presidente della corte del Tribunale amministrativo federale competente in materia di protezione dei dati esamini la comunicazione dell’Incaricato federale della protezione dei dati e della trasparenza[^art_18diritto-2] o l’esecuzione della raccomandazione da lui emanata. Il presidente comunica alla persona interessata, con una risposta standard, che l’esame ha avuto luogo conformemente al senso della richiesta.[^art_18diritto-3]
 
-<sup>3</sup> L’Incaricato federale della protezione dei dati e della trasparenza, eccezionalmente e secondo i disposti della legge federale del 19 giugno 1992[^art_18diritto-3] sulla protezione dei dati, può informare il richiedente in modo adeguato, se ciò non pregiudica la sicurezza interna o esterna e se altrimenti il richiedente dovesse subire un danno rilevante e irreparabile.[^art_18diritto-4]
+<sup>3</sup> L’Incaricato federale della protezione dei dati e della trasparenza, eccezionalmente e secondo i disposti della legge federale del 19 giugno 1992[^art_18diritto-4] sulla protezione dei dati, può informare il richiedente in modo adeguato, se ciò non pregiudica la sicurezza interna o esterna e se altrimenti il richiedente dovesse subire un danno rilevante e irreparabile.[^art_18diritto-5]
 
-<sup>4</sup> I Cantoni trasmettono all’Incaricato federale della protezione dei dati e della trasparenza le richieste relative a documenti della Confederazione.[^art_18diritto-5]
+<sup>4</sup> I Cantoni trasmettono all’Incaricato federale della protezione dei dati e della trasparenza le richieste relative a documenti della Confederazione.[^art_18diritto-6]
 
 <sup>5</sup> Dopo la richiesta di informazioni, l’Ufficio federale esamina, indipendentemente dalle scadenze fissate a tale scopo, se le informazioni esistenti siano ancora necessarie. Tutti i dati del sistema d’informazione non più necessari sono cancellati.
 
 <sup>5</sup> Le persone registrate che hanno presentato una richiesta d’informazioni saranno informate non appena gli interessi connessi al mantenimento della sicurezza interna non esigano più il segreto, al più tardi alla scadenza dell’obbligo di conservare i dati, conformemente alla legge sulla protezione dei dati, sempre che questo non determini un volume di lavoro eccessivo.
 
-[^art_18diritto-1]: Nuovo testo giusta il n. 1 dell'all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RS 152.3).
-[^art_18diritto-2]: Nuovo testo giusta il n. 1 dell'all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RS 152.3).
-[^art_18diritto-3]: RS 235.1
-[^art_18diritto-4]: Nuovo testo giusta il n. 1 dell'all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RS 152.3).
-[^art_18diritto-5]: Nuovo testo giusta il n. 1 dell'all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RS 152.3).
+[^art_18diritto-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RS 152.3).
+[^art_18diritto-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+[^art_18diritto-3]: Nuovo testo del secondo e del terzo per. giusta il n. 1 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+[^art_18diritto-4]: RS 235.1
+[^art_18diritto-5]: Nuovo testo giusta il n. 1 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RS 152.3).
+[^art_18diritto-6]: Nuovo testo giusta il n. 1 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RS 152.3).
 
 ## Sezione 4: Controlli di sicurezza relativi alle persone
 
@@ -279,7 +308,7 @@ I Cantoni informano spontaneamente l’Ufficio federale quando vengono a conosce
 
 <sup>1</sup> Il Consiglio federale designa un servizio specializzato che procede ai controlli di sicurezza in collaborazione con l’Ufficio federale.
 
-<sup>2</sup> Il servizio specializzato comunica alla persona controllata il risultato delle indagini e della valutazione del rischio per la sicurezza. La persona controllata può, entro dieci giorni, consultare i documenti del controllo e chiedere la rettificazione dei dati errati nonché, se si tratta di documenti della Confederazione, esigere la distruzione dei dati superati o l’apposizione di una nota di contestazione. Alla limitazione dell’informazione si applica l’articolo 9 della legge sulla protezione dei dati[^art_21esecuzione-1].
+<sup>2</sup> Il servizio specializzato comunica alla persona controllata il risultato delle indagini e della valutazione del rischio per la sicurezza. La persona controllata può, entro dieci giorni, consultare i documenti del controllo e chiedere la rettificazione dei dati errati nonché, se si tratta di documenti della Confederazione, esigere la distruzione dei dati superati o l’apposizione di una nota di contestazione. Alla limitazione dell’informazione si applica l’articolo 9 della legge federale del 19 giugno 1992[^art_21esecuzione-1] sulla protezione dei dati.
 
 <sup>3</sup> Se la dichiarazione di sicurezza non viene rilasciata o è vincolata a riserve, la persona interessata può ricorrere a un’istanza ricorsuale indipendente dall’amministrazione.
 
@@ -315,19 +344,136 @@ I Cantoni informano spontaneamente l’Ufficio federale quando vengono a conosce
 
 <sup>5</sup> Il Dipartimento istituisce un comitato di coordinazione che progetta lo schema secondo l’articolo 5 capoverso 1 lettera b, coordina le misure importanti e sostiene l’Ufficio federale nei suoi compiti.
 
-[^art_23protezione-1]: [CS 1 148; RU 1962 831 art. 60 cpv. 2, 1977 2249 n. I 121, 1987 226, 2000 273 all. n. I 414 , 2003 2133 all. n.3. RU 2003 3543 all. n. I 1]. Vedi la LF del 13 dic. 2002 sul Parlamento (RS 171.10).
+[^art_23protezione-1]: [CS 1 148; RU 1962 831 art. 60 cpv. 2, 1977 2249 n. I 121, 1987 226, 2000 273 all. n. I 414 , 2003 2133 all. n.3. RU 2003 3543 all. n. I 1]. Vedi ora la L del 13 dic. 2002 sul Parlamento (RS 171.10).
 
 ### Art. 24 Esecuzione degli obblighi risultanti dal diritto <br>internazionale pubblico <a id="art-24"></a>
 
 D’intesa con l’Ufficio federale, i Cantoni prendono sul loro territorio le misure necessarie all’adempimento degli obblighi di protezione che incombono alla Svizzera in virtù del diritto internazionale pubblico; se necessario, collaborano con i servizi di sicurezza delle organizzazioni internazionali o delle missioni diplomatiche stabilite sul loro territorio nonché con le autorità di polizia estere competenti per le questioni di sicurezza nelle regioni di frontiera.
 
+## Sezione 5*a*:[^sezione_5a_misure_contro_la_violenza_in_-1] <br>Misure contro la violenza in occasione di manifestazioni sportive
+
+[^sezione_5a_misure_contro_la_violenza_in_-1]: Introdotta dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 RU 2006 3703 3709; FF 2005 5009).
+
+### Art. 24*a* Informazioni su atti violenti commessi in occasione <br>di manifestazioni sportive <a id="art-24a"></a>
+
+<sup>1</sup> L’Ufficio federale gestisce un sistema d’informazione elettronico nel quale sono registrati dati su persone che hanno avuto un comportamento violento in occasione di manifestazioni sportive in Svizzera e all’estero.
+
+<sup>2</sup> Nel sistema d’informazione possono essere registrate informazioni su persone contro cui sono state prese misure quali divieti di accedere a stadi o misure ai sensi degli articoli 24*b*–24*e*, se la misura:
+
+- a. è stata pronunciata o confermata da un’autorità giudiziaria;
+- b. è stata pronunciata in seguito a un reato denunciato alle autorità competenti; o
+- c. è necessaria per la salvaguardia della sicurezza di persone o della manifestazione sportiva considerata e si può rendere verosimile che è giustificata.
+
+<sup>3</sup> Il sistema d’informazione elettronico può contenere i dati seguenti: fotografia, cognome, nome, data e luogo di nascita, luogo d’origine, indirizzo, tipo di misura e motivo della misura, come condanna, inchiesta penale, comunicazioni della polizia, riprese video, nonché autorità che ha disposto la misura, violazioni di misure, organizzazioni, eventi.
+
+<sup>4</sup> Le autorità e i servizi di cui all’articolo 13 che dispongono di informazioni ai sensi del capoverso 1 sono tenuti a trasmetterle all’Ufficio federale.
+
+<sup>5</sup> Le autorità preposte all’esecuzione possono trattare dati personali degni di particolare protezione, se è necessario per l’adempimento dei loro compiti.
+
+<sup>6</sup> L’Ufficio federale verifica se le informazioni che gli pervengono sono esatte e rilevanti ai sensi del capoverso 2. Distrugge le informazioni inesatte o non rilevanti e ne informa il mittente.
+
+<sup>7</sup> Il sistema d’informazione è a disposizione dei servizi dell’Ufficio federale competenti per l’esecuzione della presente legge, delle autorità di polizia dei Cantoni, del Servizio centrale svizzero in materia di tifoseria violenta (Servizio centrale) e delle autorità doganali, mediante una procedura di richiamo. Il Consiglio federale stabilisce le condizioni per la conservazione e la cancellazione dei dati. Determina nei particolari le condizioni per il collegamento degli organi cantonali di sicurezza e disciplina i diritti d’accesso.
+
+<sup>8</sup> Le autorità preposte all’esecuzione possono comunicare i dati personali di cui al capoverso 1 agli organizzatori di manifestazioni sportive in Svizzera, se i dati sono necessari per ordinare misure intese a impedire atti di violenza in occasione di determinate manifestazioni. I destinatari dei dati possono comunicarli a terzi solo nell’ambito dell’esecuzione delle misure. Il Consiglio federale disciplina le modalità di trattamento dei dati da parte dei destinatari e di terzi.
+
+<sup>9</sup> L’Ufficio federale e il Servizio centrale possono comunicare dati personali ad autorità di polizia e organi di sicurezza esteri. La comunicazione sottostà alle condizioni di cui all’articolo 17 capoversi 3–5. I dati possono essere comunicati soltanto se il destinatario garantisce che servono esclusivamente a ordinare misure intese a impedire atti di violenza in occasione di manifestazioni sportive. La protezione della fonte va garantita.
+
+<sup>10</sup> Il diritto di ottenere informazioni relative ai dati che figurano nel sistema d’informazione e il diritto di farli rettificare sono retti dagli articoli 5 e 8 della legge federale del 19 giugno 1992[^art_24ainformazioni-1] sulla protezione dei dati. L’Ufficio federale comunica alla persona interessata la registrazione e la cancellazione dei dati che la riguardano nel sistema d’informazione.
+
+[^art_24ainformazioni-1]: RS 235.1; FF 2005 5009
+
+### Art. 24*b*[^art_24baree-1] Aree vietate <a id="art-24b"></a>
+
+<sup>1</sup> Le autorità competenti possono vietare a una persona di accedere, in determinati orari, a un’area esattamente delimitata in prossimità di una manifestazione sportiva (area vietata), se è provato che in occasione di manifestazioni sportive ha partecipato ad atti violenti contro persone o cose. L’autorità cantonale competente definisce i confini delle singole aree vietate.
+
+<sup>2</sup> Il divieto è valido per la durata massima di un anno.
+
+<sup>3</sup> Il divieto è pronunciato mediante decisione formale dalle autorità del Cantone in cui la persona risiede o in cui ha partecipato agli atti violenti. Le autorità del Cantone in cui si sono verificati gli atti violenti hanno la precedenza. Il Servizio centrale può presentare la relativa richiesta.
+
+[^art_24baree-1]: Questo art. è applicabile fino al 31 dic. 2009.
+
+### Art. 24*c* Divieto di recarsi in un Paese determinato <a id="art-24c"></a>
+
+<sup>1</sup> L’Ufficio federale può vietare a una persona, per un periodo determinato, di lasciare la Svizzera per recarsi in un Paese determinato se:
+
+- a. essa è colpita da un divieto di accedere a un’area determinata, secondo l’articolo 24*b*; e
+- b. in base al suo comportamento si deve presumere che essa parteciperà ad atti violenti in occasione di una manifestazione sportiva nel Paese di destinazione.
+
+<sup>2</sup> Il divieto di recarsi in un Paese determinato può essere pronunciato anche nei confronti di una persona non colpita da un divieto di accedere a un’area determinata, se elementi concreti e attuali fanno supporre che essa parteciperà ad atti violenti nel Paese di destinazione.
+
+<sup>3</sup> Il divieto di recarsi in un Paese determinato è valido al massimo a partire da tre giorni prima della manifestazione sportiva fino a un giorno dopo la sua conclusione.
+
+<sup>4</sup> Durante il divieto è vietato lasciare la Svizzera per raggiungere il Paese di destinazione. L’Ufficio federale può autorizzare eccezioni, se la persona interessata fa valere motivi gravi per recarsi nel Paese di destinazione.
+
+<sup>5</sup> L’Ufficio federale pronuncia il divieto mediante decisione formale. I Cantoni e il Servizio centrale possono presentare la relativa richiesta.
+
+<sup>6</sup> Il divieto è segnalato nel Sistema di ricerca informatizzato di polizia RIPOL (art. 351bis CP[^art_24cdivieto-1]).
+
+[^art_24cdivieto-1]: RS 311.0. Con l’entrata in vigore della revisione del Codice penale del 13 dic. 2002 (FF 2002 7351) l’art. 351bis diventa art. 349.
+
+### Art. 24*d*[^art_24dobbligo-1] Obbligo di presentarsi alla polizia <a id="art-24d"></a>
+
+<sup>1</sup> Una persona può essere obbligata a presentarsi alla polizia in determinati orari se:
+
+- a. negli ultimi due anni ha violato il divieto di accedere a un’area determinata, secondo l’articolo 24*b*, o il divieto di recarsi in un Paese determinato, secondo l’articolo 24*c*;
+- b. in base a elementi concreti e attuali si deve presumere che altre misure non la distolgono dal commettere atti violenti in occasione di manifestazioni sportive; oppure
+- c. l’obbligo di presentarsi alla polizia rappresenta nel caso particolare la misura meno severa.
+
+<sup>2</sup> La persona interessata deve presentarsi al posto di polizia designato nella decisione, negli orari indicati. Di principio si tratta di un posto di polizia nel luogo di residenza. Nel designare luogo e orari, l’autorità tiene conto della situazione personale della persona interessata.
+
+<sup>3</sup> L’obbligo di presentarsi alla polizia è imposto con decisione formale dall’autorità del Cantone di residenza della persona interessata. Il Servizio centrale può presentare la relativa richiesta.
+
+[^art_24dobbligo-1]: Questo art. è applicabile fino al 31 dic. 2009.
+
+### Art. 24*e*[^art_24efermo-1] Fermo preventivo di polizia <a id="art-24e"></a>
+
+<sup>1</sup> Una persona può essere sottoposta a un fermo preventivo di polizia se:
+
+- a. vi sono indizi concreti e attuali che in occasione di una manifestazione sportiva nazionale o internazionale parteciperà a gravi atti violenti contro persone o cose; e
+- b. è l’unica possibilità per impedirle di commettere tali atti violenti.
+
+<sup>2</sup> Il fermo preventivo di polizia termina quando non ne sussistono più i presupposti e in ogni caso dopo 24 ore.
+
+<sup>3</sup> La persona interessata deve presentarsi all’ora indicata al posto di polizia del luogo di residenza o a un altro posto di polizia designato nella decisione e restarvi per la durata del fermo.
+
+<sup>4</sup> Se la persona interessata non si presenta al posto di polizia, può esservi condotta dalla polizia.
+
+<sup>5</sup> Su richiesta della persona interessata, un’autorità giudiziaria esamina la legalità della privazione della libertà.
+
+<sup>6</sup> Il fermo preventivo di polizia è pronunciato con decisione formale dalle autorità del Cantone in cui la persona interessata risiede o dalle autorità del Cantone in cui si temono gli atti violenti. Le autorità del Cantone in cui si temono gli atti violenti hanno la precedenza.
+
+[^art_24efermo-1]: Questo art. è applicabile fino al 31 dic. 2009.
+
+### Art. 24*f* Età minima <a id="art-24f"></a>
+
+Le misure secondo gli articoli 24*b*–24*d* sono pronunciate solo contro persone che hanno compiuto i 12 anni. Il fermo preventivo di polizia secondo l’articolo 24*e* è pronunciato solo contro persone che hanno compiuto i 15 anni.
+
+### Art. 24*g* Effetto sospensivo <a id="art-24g"></a>
+
+Il ricorso contro le misure secondo gli articoli 24*b*–24*e* ha effetto sospensivo solo se non ne risulta pregiudicato lo scopo della misura e se l’autorità di ricorso o il giudice lo accorda espressamente in una decisione incidentale.
+
+### Art. 24*h* Competenza e procedura <a id="art-24h"></a>
+
+<sup>1</sup> I Cantoni designano l’autorità competente per le misure secondo gli articoli 24*b*, 24*d* e 24*e*.
+
+<sup>2</sup> Per l’esecuzione delle misure di cui alla presente sezione, l’autorità competente rinvia alla comminatoria dell’articolo 292 del Codice penale[^art_24hcompetenza-1].
+
+<sup>3</sup> I Cantoni comunicano all’Ufficio federale:
+
+- a. le decisioni e le revoche delle misure secondo gli articoli 24*b*, 24*d*, 24*e* e 24*g*;
+- b. le violazioni delle misure secondo gli articoli 24*b*, 24*d* e 24*e*, nonché le decisioni penali corrispondenti;
+
+c. le aree vietate da essi designate.
+
+[^art_24hcompetenza-1]: RS 311.0
+
 ## Sezione 6: Disposizioni organizzative
 
 ### Art. 25 Controllo parlamentare <a id="art-25"></a>
 
-Il controllo parlamentare è assicurato dalla Delegazione delle Commissioni della gestione conformemente alla legge del 23 marzo 1962[^art_25controllo-1] sui rapporti fra i Consigli.
+Il controllo parlamentare è assicurato dalla Delegazione delle Commissioni della gestione conformemente alla legge 23 marzo 1962[^art_25controllo-1] sui rapporti fra i Consigli.
 
-[^art_25controllo-1]: [CS 1 148; RU 1962 831 art. 60 cpv. 2, 1977 2249 n. I 121, 1987 226, 2000 273 all. n. I 414 , 2003 2133 all. n.3. RU 2003 3543 all. n. I 1]. Vedi la LF del 13 dic. 2002 sul Parlamento (RS 171.10).
+[^art_25controllo-1]: [CS 1 148; RU 1962 831 art. 60 cpv. 2, 1977 2249 n. I 121, 1987 226, 2000 273 all. n. I 414 , 2003 2133 all. n.3. RU 2003 3543 all. n. I 1]. Vedi ora la L del 13 dic. 2002 sul Parlamento (RS 171.10).
 
 ### Art. 26 Controllo amministrativo <a id="art-26"></a>
 
@@ -365,7 +511,7 @@ Il Consiglio federale è incaricato dell’esecuzione della presente legge. Esso
 
 ### Art. 31 Modifica del diritto vigente <a id="art-31"></a>
 
-La legge federale del 19 giugno 1992[^art_31modifica-1] sulla protezione dei dati è modificata <br>come segue:
+La legge federale del 19 giugno 1992[^art_31modifica-1] sulla protezione dei dati è modificata come segue:
 
 Art. 24
 
