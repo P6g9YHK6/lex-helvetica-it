@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Settori
 
@@ -17,5 +17,6 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [447.1](447.1%20Legge%20federale%20concernente%20la%20fondazione%20%C2%ABPro%20Helvetia%C2%BB.md) | Legge federale del 17 dicembre 1965 concernente la fondazione «Pro Helvetia» |  | 1966-01-01 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [447.11](447.11%20Regolamento%20della%20Fondazione%20Pro%20Helvetia.md) | Regolamento della Fondazione Pro Helvetia del 24 gennaio 2002 |  | 2002-03-14 | 2002-03-14 ([RU 2002 4191](https://fedlex.data.admin.ch/eli/oc/2002/677)) |
 | [447.12](447.12%20Ordinanza%20sui%20sussidi%20della%20Fondazione%20Pro%20Helvetia%20%28Ordinanza%20sui%20sussidi%20di%20Pro%20Helvetia%29.md) | Ordinanza del 22 agosto 2002 sui sussidi della Fondazione Pro Helvetia (Ordinanza sui sussidi di Pro Helvetia) |  | 2003-01-01 | 2003-01-01 ([RU 2003 13](https://fedlex.data.admin.ch/eli/oc/2003/3)) |

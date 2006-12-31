@@ -3,8 +3,8 @@ sr: "842"
 title: "Legge federale del 21 marzo 2003 che promuove un'offerta di alloggi a pigioni e prezzi moderati (Legge sulla promozione dell'alloggio, LPrA) "
 short: "LPrA"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/423"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/423/20050101/it"
-version_date: "2005-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/423/20070101/it"
+version_date: "2007-01-01"
 type: "Legge federale"
 adopted: "2003-03-21"
 in_force_since: "2003-10-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sulla promozione dell’alloggio, LPrA)
 
-del 21 marzo 2003 (Stato 6  aprile 2004)
+del 21 marzo 2003 (Stato 13  giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -561,15 +561,15 @@ Protezione giuridica
 
 <sup>1</sup> Le decisioni di istituti di fideiussione ipotecaria, organizzazioni mantello e altre istituzioni sono impugnabili mediante ricorso all’Ufficio federale.
 
-<sup>2</sup> Le decisioni e le decisioni su ricorso dell’Ufficio federale sono impugnabili mediante ricorso alla Commissione di ricorso DFE.
+<sup>2</sup> …[^art_56-1]
 
 <sup>3</sup> Per il rimanente si applicano le disposizioni generali sulla procedura federale.
 
-### Art. 57 <a id="art-57"></a>
+[^art_56-1]: Abrogato dal n. 116 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32). 
 
-Controversie relative a mandati di prestazione
+### Art. 57[^art_57-1] <a id="art-57"></a>
 
-Sulle controversie relative a mandati di prestazione fra l’Ufficio federale e gli incaricati decide la Commissione di ricorso DFE quale commissione arbitrale.
+[^art_57-1]: Abrogato dal n. 116 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32). 
 
 ## Sezione 9: Disposizioni finali
 

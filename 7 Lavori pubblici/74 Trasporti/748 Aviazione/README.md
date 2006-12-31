@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [748.0](748.0%20Legge%20federale%20sulla%20navigazione%20aerea%20%28LNA%29.md) | Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA) | LNA | 1950-06-15 | 2006-06-01 ([RU 2006 1989](https://fedlex.data.admin.ch/eli/oc/2006/305)) |
+| [748.0](748.0%20Legge%20federale%20sulla%20navigazione%20aerea%20%28LNA%29.md) | Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA) | LNA | 1950-06-15 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [748.01](748.01%20Ordinanza%20sulla%20navigazione%20aerea%20%28ONA%29.md) | Ordinanza del 14 novembre 1973 sulla navigazione aerea (ONA) | ONA | 1974-01-01 | 2005-10-01 ([RU 2005 4425](https://fedlex.data.admin.ch/eli/oc/2005/570)) |
 | [748.111.1](748.111.1%20Ordinanza%20concernente%20la%20salvaguardia%20della%20sovranit%C3%A0%20sullo%20spazio%20aereo%20%28OSS%29.md) | Ordinanza del 23 marzo 2005 concernente la salvaguardia della sovranità sullo spazio aereo (OSS) | OSS | 2005-05-01 | 2005-05-01 ([RU 2005 1757](https://fedlex.data.admin.ch/eli/oc/2005/284)) |
 | [748.112.11](748.112.11%20Ordinanza%20sulle%20tasse%20dell%27Ufficio%20federale%20dell%27aviazione%20civile%20%28OTA%29%20%281989%29.md) | Ordinanza del 25 settembre 1989 sulle tasse dell'Ufficio federale dell'aviazione civile (OTA) | OTA | 1990-01-01 | 2005-08-01 ([RU 2005 2695](https://fedlex.data.admin.ch/eli/oc/2005/464)) |
