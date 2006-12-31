@@ -3,8 +3,8 @@ sr: "844"
 title: "Legge federale del 20 marzo 1970 per il miglioramento delle condizioni d'abitazione nelle regioni di montagna"
 short: "LMAM"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176/20060418/it"
-version_date: "2006-04-18"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176/20070101/it"
+version_date: "2007-01-01"
 type: "Legge federale"
 adopted: "1970-03-20"
 in_force_since: "1971-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Legge federale per il miglioramento delle condizioni d’abitazione nelle regioni di montagna 
 
-del 20 marzo 1970 (Stato 18  aprile 2006)
+del 20 marzo 1970 (Stato 13  giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -75,7 +75,7 @@ Delimitazione [^art_2-1] Il catasto federale della produzione agricola serve per
 
 [^art_3-1]: Introdotta dal n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991 202 204; FF 1989 III 362). 
 [^art_3-2]: Introdotta dal n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991 202 204; FF 1989 III 362). 
-[^art_3-3]: [RU 1962 1323, 1966 1334, 1967 806, 1972 2532, 1977 2249, 1987 1069, 1991 362, 1991 362 857, 1992 288. RU 1998 3033 all. lett. f]. Vedi ora la L del 29 apr. 1998 sull'agricoltura (RS 910.1). 
+[^art_3-3]: [RU 1962 1323, 1966 1334, 1967 806, 1972 2532, 1977 2249, 1987 1069, 1991 362, 1991 362 857, 1992 288. RU 1998 3033 all. lett. f]. Vedi ora la L del 29 apr. 1998 sull’agricoltura (RS 910.1). 
 [^art_3-4]: Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991 202 204; FF 1989 III 362). 
 [^art_3-5]: Introdotta dal n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981 96 98; FF 1980 II 221). 
 
@@ -190,7 +190,7 @@ Il sussidio federale assegnato o versato in virtù della presente legge non può
 [^art_13-1]: Nuovo testo giusta il n. I della LF del 9 mar. 1978, in vigore dal 1° feb. 1979 (RU 1979 149 151: FF 1977 III 73). 
 [^art_13-2]: Nuovo testo giusta il n. I della LF del 9 mar. 1978, in vigore dal 1° feb. 1979 (RU 1979 149 151: FF 1977 III 73). 
 [^art_13-3]: RS 210 
-[^art_13-4]: RS 173.110 
+[^art_13-4]: [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784, 
 [^art_13-5]: Introdotto dal n. I della LF del 9 mar. 1978 (RU 1979 149; FF 1977 III 73). Nuovo testo giusta il. n. 23 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in vigore dal 1° gen. 1994 (RS 173.51). 
 
 ### Prescrizione
@@ -251,13 +251,9 @@ Se più diritti di pegno sono fatti valere in tempo utile, secondo l’articolo 
 
 [^art_18-1]: Nuovo testo giusta il n. 23 dell’all. della L del 5 ott. 1990, in vigore dal 1° apr. 1991 (RS 616.1). 
 
-### Protezione giuridica
-
 #### Art. 18a[^art_18a-1] <a id="art-18a"></a>
 
-Le decisioni dell’Ufficio federale delle abitazioni sono impugnabili dinanzi alla commissione di ricorso DFEP; le decisioni di questa sono definitive, in quanto non sia ammissibile il ricorso di diritto amministrativo al Tribunale federale.
-
-[^art_18a-1]: Introdotto dal n. 42 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413). 
+[^art_18a-1]: Introdotto dal n. 42 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Abrogato dal n. 118 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32). 
 
 ## V. Finanziamento
 
@@ -302,6 +298,12 @@ Gli aiuti finanziari previsti dalla presente legge possono essere assegnati fino
 #### Art. 23 <a id="art-23"></a>
 
 Il Consiglio federale stabilisce la data dell’entrata in vigore della presente legge.
+
+<sup>1977</sup> 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1, 
+
+<sup>1986</sup> 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 
+
+<sup>2005</sup> 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale (RS 173.110). 
 
 Data dell’entrata in vigore: 1° gennaio 197133
 
