@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [831.10](831.10%20Legge%20federale%20su%20l%E2%80%99assicurazione%20per%20la%20vecchiaia%20e%20per%20i%20superstiti%20%28LAVS%29.md) | Legge federale su l’assicurazione per la vecchiaia e per i superstiti (LAVS) | LAVS | 1948-01-01 | 2006-04-01 ([RU 2006 979](https://fedlex.data.admin.ch/eli/oc/2006/178)) |
+| [831.10](831.10%20Legge%20federale%20su%20l%E2%80%99assicurazione%20per%20la%20vecchiaia%20e%20per%20i%20superstiti%20%28LAVS%29.md) | Legge federale su l’assicurazione per la vecchiaia e per i superstiti (LAVS) | LAVS | 1948-01-01 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [831.101](831.101%20Ordinanza%20sull%27assicurazione%20per%20la%20vecchiaia%20e%20per%20i%20superstiti%20%28OAVS%29.md) | Ordinanza del 31 ottobre 1947 sull'assicurazione per la vecchiaia e per i superstiti (OAVS) | OAVS | 1947-11-01 | 2006-01-01 ([RU 2005 5631](https://fedlex.data.admin.ch/eli/oc/2005/767)) |
 | [831.108](831.108%20Ordinanza%2007%20sugli%20adeguamenti%20all%27evoluzione%20dei%20prezzi%20e%20dei%20salari%20nell%27AVS-AI-IPG.md) | Ordinanza 07 del 22 settembre 2006 sugli adeguamenti all'evoluzione dei prezzi e dei salari nell'AVS/AI/IPG |  | 2007-01-01 | 2007-01-01 ([RU 2006 4145](https://fedlex.data.admin.ch/eli/oc/2006/611)) |
 | [831.111](831.111%20Ordinanza%20concernente%20l%27assicurazione%20facoltativa%20per%20la%20vecchiaia%2C%20i%20superstiti%20e%20l%27invalidit%C3%A0%20%28OAF%29.md) | Ordinanza del 26 maggio 1961 concernente l'assicurazione facoltativa per la vecchiaia, i superstiti e l'invalidità (OAF) | OAF | 1961-06-01 | 2007-01-01 ([RU 2006 4149](https://fedlex.data.admin.ch/eli/oc/2006/612)) |
