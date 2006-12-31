@@ -3,8 +3,8 @@ sr: "680"
 title: "Legge federale del 21 giugno 1932 sulle bevande distillate (Legge sull'alcool, LAlc)"
 short: "LAlc"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20050301/it"
-version_date: "2005-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20070101/it"
+version_date: "2007-01-01"
 type: "Legge federale"
 adopted: "1932-06-21"
 in_force_since: "1933-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sull’alcool)
 
-del 21 giugno 1932 (Stato 15  febbraio 2005)
+del 21 giugno 1932 (Stato 13  giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -118,7 +118,7 @@ II. Definizione [^art_2-1] È bevanda distillata nel senso della presente legge 
 
 <sup>4</sup> …[^art_6-1]
 
-[^art_6-1]: Abrogato dal n. II cpv. 1 n. 8 della LF del 20 dic. 1968 che modifica quella sull’OG (RS 173.110 in fine, disp. fin. mod. 20 dic. 1968). 
+[^art_6-1]: Abrogato dal n. II cpv. 1 n. 8 della LF del 20 dic. 1968 che modifica quella sull’OG (RU 1969 755). 
 
 #### 3. Controllo
 
@@ -183,7 +183,7 @@ II. Definizione [^art_2-1] È bevanda distillata nel senso della presente legge 
 
 <sup>3</sup> I prezzi delle bevande distillate che la Regìa federale degli alcool prende in consegna per assorbire le eccedenze del mercato sono fissati secondo le quantità. Essi devono essere inferiori a quelli fissati secondo il capoverso 2.[^art_11-2]
 
-<sup>4</sup> <sup>e</sup><sup>5</sup> ...[^art_11-3]
+<sup>4</sup> e <sup>5</sup> ...[^art_11-3]
 
 <sup>6</sup> Il prezzo pagato alle distillerie industriali e alle fabbriche d’alcool deve, di regola, corrispondere al prezzo medio di costo dell’alcool della stessa qualità importato dalla Regìa. Per fissare questo prezzo, si potrà tenere equamente conto delle spese effettive di produzione, comprendendo in esse l’interesse e l’ammortamento del capitale investito.
 
@@ -441,7 +441,7 @@ Gli alcool come pure i prodotti alcoolici impropri al consumo come bevande o gen
 
 [^art_31-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
 
-###### Art. 32–33[^art_32-1] <a id="art-32"></a>
+###### Art. 32 a 33[^art_32-1] <a id="art-32"></a>
 
 [^art_32-1]: Abrogati dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
 
@@ -541,7 +541,7 @@ Gli alcool come pure i prodotti alcoolici impropri al consumo come bevande o gen
 <sup>2</sup> Il produttore che ottiene o fa ricavare le sue acquaviti esclusivamente con prodotti propri o con materie prime raccolte per sua cura allo stato selvatico nel Paese e non spaccia acquavite da consumare sul posto, né acquista per farne commercio, non deve ottenere un’autorizzazione:[^art_39a-2]
 
 - a. per le vendite a titolari di un’autorizzazione di commercio;
-- b.[^art_39a-3]  per altre vendite se non vende complessivamente più di 400 litri di acquavite all’anno.
+- b.[^art_39a-3] per altre vendite se non vende complessivamente più di 400 litri di acquavite all’anno.
 
 <sup>3</sup> Il Consiglio federale può dispensare dall’obbligo d’autorizzazione ed eccettuare da altre disposizioni del presente capo il commercio di derrate alimentari contenenti soltanto una minima quantità di bevande distillate, come pure quello di altri prodotti alcolici la cui fornitura è retta da disposizioni speciali.
 
@@ -576,7 +576,7 @@ Gli alcool come pure i prodotti alcoolici impropri al consumo come bevande o gen
 
 #### 2. Tassa
 
-##### Art.40a[^art_40a-1] <a id="art-40a"></a>
+##### Art. 40a[^art_40a-1] <a id="art-40a"></a>
 
 <sup>1</sup> La licenza è rilasciata per un anno civile, previo versamento di una tassa di 300 franchi.
 
@@ -740,16 +740,11 @@ I proventi delle tasse annuali per i permessi federali di commercio al minuto so
 
 ## Capo settimo: Ricorsi
 
-### I. Ricorso alla Commissione di ricorso dell’alcool
+### I. ...
 
 #### Art. 47[^art_47-1] <a id="art-47"></a>
 
-<sup>1</sup> Le decisioni della Regìa federale degli alcool sono impugnabili presso la Commissione di ricorso dell’alcool, la quale è indipendente dall’amministrazione. Sono eccettuate le decisioni contro le quali, per il loro oggetto, non è ammesso il ricorso di diritto amministrativo (art. 99 OG[^art_47-2], nonché le decisioni nell’ambito della procedura penale amministrativa.
-
-<sup>2</sup> Il Consiglio federale disciplina l’organizzazione della Commissione di ricorso dell’alcool e ne nomina i membri. Questi non possono appartenere all’amministrazione federale.
-
-[^art_47-1]: Nuovo testo giusta il n. II 4 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° mag. 1978 (RU 1978 391 419; FF 1976 III 1). 
-[^art_47-2]: RS 173.110 
+[^art_47-1]: Abrogato dal n. 63 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32). 
 
 #### Art. 48[^art_48-1] <a id="art-48"></a>
 
@@ -759,21 +754,18 @@ I proventi delle tasse annuali per i permessi federali di commercio al minuto so
 
 #### Art. 49[^art_49-1] <a id="art-49"></a>
 
-<sup>1</sup> Le decisioni della Regìa federale degli alcool contro le quali non è ammesso il ricorso di diritto amministrativo sono impugnabili presso il Dipartimento federale delle finanze.[^art_49-2]
+Contro le decisioni prese dagli organi doganali in applicazione della presente legge è ammissibile il ricorso alla Regìa federale degli alcool.
 
-<sup>2</sup> Le decisioni penali prese dall’Amministrazione delle dogane in virtù dell’articolo 59 capoverso 3 sono impugnabili secondo la procedura di ricorso prevista dalla legge federale del 1° ottobre 1925[^art_49-3] sulle dogane (art. 109). Per altro, contro le decisioni prese dagli organi doganali in applicazione della presente legge è ammissibile il ricorso alla Regìa federale degli alcool.
+[^art_49-1]: Nuovo testo giusta il n. 63 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
 
-[^art_49-1]: Nuovo testo giusta il n. II 4 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° mag. 1978 (RU 1978 391 419; FF 1976 III 1). 
-[^art_49-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
-[^art_49-3]: RS 631.0 
-
-#### Art. 50–51[^art_50-1] <a id="art-50"></a>
+#### Art. 50 a 51[^art_50-1] <a id="art-50"></a>
 
 [^art_50-1]: Abrogati dal n. II 4 della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391; FF 1976 III 1). 
 
-## Capo ottavo: Disposizioni penali[^capo_ottavo_disposizioni_penali86-1]
+## Capo ottavo:[^capo_ottavo_83_disposizioni_penali84-1] Disposizioni penali[^capo_ottavo_83_disposizioni_penali84-2]
 
-[^capo_ottavo_disposizioni_penali86-1]: Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0). 
+[^capo_ottavo_83_disposizioni_penali84-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459). 
+[^capo_ottavo_83_disposizioni_penali84-2]: Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0). 
 
 ### A. Infrazioni
 
@@ -883,11 +875,9 @@ Chiunque acquista, riceve in dono, in pegno o comunque in consegna, occulta, aiu
 [^art_58-1]: Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0). 
 [^art_58-2]: RS 311.0 
 
-### B. Rapporto con la legge federale sul diritto penale amministrativo
+### B. Rapporto con la legge federale
 
-#### I. Applicabilità
-
-##### Art. 59[^art_59-1] <a id="art-59"></a>
+#### Art. 59[^art_59-1] <a id="art-59"></a>
 
 <sup>1</sup> La legge federale del 22 marzo 1974[^art_59-2] sul diritto penale amministrativo è applicabile in quanto gli articoli 60 a 63 non vi deroghino.
 
@@ -912,7 +902,7 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 [^art_61-1]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
 
-### C. Perdita fiscale; esclusione dal diritto
+### C. Perdita fiscale; esclusione dal diritto ai contributi
 
 #### Art. 62[^art_62-1] <a id="art-62"></a>
 
@@ -947,6 +937,10 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 <sup>1</sup> Le tasse previste dalla presente legge sono esigibili dal momento in cui sono state determinate. Gli eredi sono solidalmente responsabili del loro pagamento, anche se le tasse non sono ancora state fissate, fino a concorrenza dell’ammontare della successione. Essi subentrano al defunto nel diritto di ricorso.
 
+<sup>2</sup> …[^art_65-1]
+
+[^art_65-1]: Abrogato dal n. 11 dell’all. al DPA (RS 313.0). 
+
 ### II. Esecuzione per debiti
 
 #### Art. 66 <a id="art-66"></a>
@@ -973,7 +967,7 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 <sup>4</sup> L’ordine della Regìa federale degli alcool di prestare garanzia è immediatamente esecutorio ed è equiparato a una sentenza giudiziaria nel senso dell’articolo 80 e a una causa di sequestro nel senso dell’articolo 271 della legge federale dell’11 aprile 1889[^art_67-3] sull’esecuzione e sul fallimento. L’azione per la rievocazione del sequestro, contemplata nell’articolo 279 della detta legge, non è ammessa.
 
 [^art_67-1]: RS 631.0 
-[^art_67-2]: Frase abrogata dal n. II cpv. 1 n. 8 della LF del 20 dic. 1968 che modifica quella sull’OG (RS 173.110 in fine, disp. fin. mod. 20 dic. 1968). 
+[^art_67-2]: Frase abrogata dal n. II cpv. 1 n. 8 della LF del 20 dic. 1968 che modifica quella sull’OG (RU 1969 755). 
 [^art_67-3]: RS 281.1 
 
 ### IV....
@@ -1005,7 +999,9 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 ### I. Autorità amministrative
 
-#### 1. Consiglio
+#### 1. Consiglio federale e Dipartimento delle finanze[^1_consiglio_federale_e_dipartimento_dell-1]
+
+[^1_consiglio_federale_e_dipartimento_dell-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
 
 ##### Art. 70 <a id="art-70"></a>
 
@@ -1033,11 +1029,14 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 <sup>6</sup> La Regìa federale degli alcool istituisce degli uffici locali di vigilanza che controllano le distillerie sottoposte a concessione e sorvegliano le distillerie domestiche, prendono consegna o coadiuvano alla consegna delle bevande distillate, determinano e riscuotono le imposte sulle specialità. Il Consiglio federale delimita le competenze e la responsabilità di questi uffici e fissa l’indennità alla quale hanno diritto per l’esercizio delle loro funzioni. Queste spese sono a carico della Regìa.
 
+<sup>7</sup> …[^art_71-6]
+
 [^art_71-1]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
 [^art_71-2]: RS 172.221.10. Vedi ora la L del 24 mar. 2000 sul personale federale (RS 172.220.1). 
 [^art_71-3]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
 [^art_71-4]: Nuovo testo giusta il n. II 8 dell’all. alla L sul Parlamento del 13 dic. 2002, in vigore dal 1° dic. 2003 (RS 171.10). 
 [^art_71-5]: Abrogato dal n. III cpv. 2 lett. a della LF del 21 dic. 1966 che modifica quella sul servizio delle poste (RU 1967 1527). 
+[^art_71-6]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
 
 #### 3. ...
 

@@ -3,17 +3,17 @@ sr: "661"
 title: "Legge federale del 12 giugno 1959 sulla tassa d'esenzione dall'obbligo militare (LTEO)"
 short: "LTEO"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20060101/it"
-version_date: "2006-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20070101/it"
+version_date: "2007-01-01"
 type: "Legge federale"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
 source_format: "pdf-a"
 ---
 
-# Legge federale sulla tassa d’esenzione dall’obbligo militare (LTEO)[^preamble-1]
+# Legge federale sulla tassa d’esenzione dall’obbligo militare (LTEO)[^preamble-1] 
 
-del 12 giugno 1959 (Stato 9  agosto 2005)
+del 12 giugno 1959 (Stato 13  giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -446,11 +446,11 @@ Ricorso
 
 <sup>2bis</sup> L’ammontare delle tasse di decisione e di cancelleria e delle spese ripetibili è stabilito secondo il diritto cantonale.[^art_31-2]
 
-<sup>3</sup> Contro la decisione della commissione di ricorso è ammissibile, nel termine di 30 giorni dalla notificazione, il ricorso di diritto amministrativo al Tribunale federale conformemente alla legge federale del 16 dicembre 1943[^art_31-3] sull’organizzazione giudiziaria.
+<sup>3</sup> Contro le decisioni della commissione cantonale di ricorso è ammissibile il ricorso al Tribunale federale.[^art_31-3]
 
 [^art_31-1]: Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980 (RU 1979 1733 1739; FF 1978 II 913). 
 [^art_31-2]: Introdotto dal n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980 (RU 1979 1733 1739; FF 1978 II 913). 
-[^art_31-3]: RS 173.110 
+[^art_31-3]: Nuovo testo giusta il n. 62 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
 
 ## Capoverso sesto: Esazione della tassa
 
@@ -568,11 +568,15 @@ Costituzione di garanzie[^art_36-1]
 
 <sup>2</sup> La richiesta di garanzie deve indicarne la causa giuridica, l’ammontare da garantire e l’ufficio incaricato di riceverle. Essa vale come decreto di sequestro, di cui all’articolo 274 della legge federale dell’11 aprile 1889[^art_36-3] sulla esecuzione e sul fallimento, ed è parificata a una sentenza esecutiva, di cui all’articolo 80 della medesima legge. L’azione intesa a revocare il sequestro non è ammessa.
 
-<sup>3</sup> Contro la richiesta di garanzie è ammissibile, nel termine di 30 giorni dalla notificazione, il ricorso di diritto amministrativo al Tribunale federale. Il ricorso non sospende l’esecuzione della richiesta.
+<sup>3</sup> Contro la richiesta di garanzie è ammissibile, nel termine di 30 giorni dalla notificazione, il ricorso alla commissione cantonale di ricorso. È applicabile l’articolo 31 capoverso 3.[^art_36-4]
+
+<sup>4</sup> Il ricorso contro la richiesta di garanzie non ha effetto sospensivo.[^art_36-5]
 
 [^art_36-1]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768). 
 [^art_36-2]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RS 824.0). 
 [^art_36-3]: RS 281.1 
+[^art_36-4]: Nuovo testo giusta il n. 62 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_36-5]: Introdotto dal n. 62 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
 
 ### Art. 37[^art_37-1] <a id="art-37"></a>
 
@@ -596,8 +600,7 @@ Prescrizione[^art_38-1]
 
 <sup>3</sup> La prescrizione è interrotta:
 
-- a.[^art_38-3] ogni volta che sia ordinata la ricerca dell’assoggettato che ha violato l’obbligo di notificazione militare o del servizio civile;
-- b. ogni volta che un atto ufficiale inteso ad accertare, o a esigere, la tassa sia fatto noto a una persona tenuta a pagarla;
+- a.[^art_38-3] ogni volta che sia ordinata la ricerca dell’assoggettato che ha violato l’obbligo di notificazione militare o del servizio civile; b. ogni volta che un atto ufficiale inteso ad accertare, o a esigere, la tassa sia fatto noto a una persona tenuta a pagarla;
 - c. ogni volta che una persona tenuta a pagare la tassa riconosca espressamente il debito.
 
 In ogni caso d’interruzione, incomincia a decorrere una nuova prescrizione.
@@ -628,7 +631,9 @@ In ogni caso d’interruzione, incomincia a decorrere una nuova prescrizione.
 [^art_39-4]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639). 
 [^art_39-5]: Introdotto dal n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768). 
 
-## Capoverso ottavo: Disposizioni penali
+## Capoverso ottavo:[^capoverso_ottavo_117_disposizioni_penali-1] Disposizioni penali
+
+[^capoverso_ottavo_117_disposizioni_penali-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459). 
 
 ### Art. 40 <a id="art-40"></a>
 
@@ -726,7 +731,8 @@ Abrogazioni
 <sup>2</sup> Sono segnatamente abrogate:
 
 - a. la legge federale del 28 giugno 1878[^art_48-1] sulla tassa d’esenzione dal servizio militare;
-- b. la legge federale del 29 marzo 1901[^art_48-2] che completa quella del 28 giugno 1878 sulla tassa d’esenzione dal servizio militare; c. il decreto federale del 4 aprile 1946[^art_48-3] concernente il computo del servizio militare prestato pel calcolo della tassa militare;
+- b. la legge federale del 29 marzo 1901[^art_48-2] che completa quella del 28 giugno 1878 sulla tassa d’esenzione dal servizio militare;
+- c. il decreto federale del 4 aprile 1946[^art_48-3] concernente il computo del servizio militare prestato pel calcolo della tassa militare;
 - d. l’articolo 166 dell’Organizzazione militare del 12 aprile 1907[^art_48-4].
 
 [^art_48-1]: [CS 5 151] 

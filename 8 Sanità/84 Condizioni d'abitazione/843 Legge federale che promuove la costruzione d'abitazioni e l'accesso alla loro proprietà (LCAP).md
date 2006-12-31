@@ -3,19 +3,19 @@ sr: "843"
 title: "Legge federale del 4 ottobre 1974 che promuove la costruzione d'abitazioni e l'accesso alla loro proprietà (LCAP)"
 short: "LCAP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20031001/it"
-version_date: "2003-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20070101/it"
+version_date: "2007-01-01"
 type: "Legge federale"
 adopted: "1974-10-04"
 in_force_since: "1975-01-01"
 source_format: "pdf-a"
 ---
 
-# Legge federale che promuove la costruzione d’abitazioni e l’accesso alla loro proprietà
+# Legge federale che promuove la costruzione d’abitazioni e l’accesso alla loro proprietà 
 
 ## (LCAP)[^lcap_1-1]
 
-del 4 ottobre 1974 (Stato 2  settembre 2003)
+del 4 ottobre 1974 (Stato 13  giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -23,10 +23,10 @@ visto l’articolo 34<sup>sexies</sup> della Costituzione federale[^lcap_1-2];[^
 
 decreta:
 
-[^lcap_1-1]: Abbreviazione introdotta dal n. I della LF dell’8 ott. 1999. in vigore dal 15 mar. 2000 (RU 2000 618 619; FF 1999 2860).
-[^lcap_1-2]: [CS 1 3; RU 1972 1681]. Questa disposizione corrisponde ora all’art. 108 della Cost. federale del 18 apr. 1999 (RS 101).
-[^lcap_1-3]: Nuovo testo giusta il n. I della LF dell’8 ott. 1999. in vigore dal 15 mar. 2000 (RU 2000 618 619; FF 1999 2860).
-[^lcap_1-4]: FF 1973 II 533
+[^lcap_1-1]: Abbreviazione introdotta dal n. I della LF dell’8 ott. 1999. in vigore dal 15 mar. 2000 (RU 2000 618 619; FF 1999 2860). 
+[^lcap_1-2]: [CS 1 3; RU 1972 1681]. Questa disposizione corrisponde ora all’art. 108 della Cost. federale del 18 apr. 1999 (RS 101). 
+[^lcap_1-3]: Nuovo testo giusta il n. I della LF dell’8 ott. 1999. in vigore dal 15 mar. 2000 (RU 2000 618 619; FF 1999 2860). 
+[^lcap_1-4]: FF 1973 II 533 
 
 ## Introduzione
 
@@ -52,7 +52,7 @@ Definizioni
 
 <sup>4</sup> La legge si applica a ostelli e ricoveri soltanto per quanto concerne l’urbanizzazione e la riservazione di terreni per la costruzione d’abitazioni nonché la ricerca sul mercato delle abitazioni, la ricerca edilizia e la razionalizzazione della costruzione.
 
-## Parte prima: Promovimento della costruzione di abitazioni in generale Titolo primo: Urbanizzazione e riservazione di terreni per la costruzione di abitazioni
+## Parte prima: Promovimento della costruzione di abitazioni in generale Titolo primo: Urbanizzazione e riservazione di terreni per la costruzione di abitazioni 
 
 ### Art. 3 <a id="art-3"></a>
 
@@ -60,9 +60,9 @@ Rapporto con la pianificazione del territorio e la protezione dell’ambiente
 
 La Confederazione promuove l’urbanizzazione di terreni edificabili adeguata alla pianificazione del territorio e alla protezione dell’ambiente. Essa prende conformemente alle disposizioni seguenti provvedimenti completivi per promuovere e garantire tale urbanizzazione come anche per procurare i terreni per la costruzione d’abitazioni e può prestare a tale scopo aiuti speciali.[^art_3-1]
 
-[^art_3-1]: Nuovo testo del per. 2 giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1).
+[^art_3-1]: Nuovo testo del per. 2 giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1). 
 
-## Capitolo primo: Diritto disciplinante l’urbanizzazione Sezione 1. In generale
+## Capitolo primo: Diritto disciplinante l’urbanizzazione Sezione 1. In generale 
 
 ### Art. 4 <a id="art-4"></a>
 
@@ -90,7 +90,7 @@ Contributi d’urbanizzazione
 
 <sup>3</sup> Il Consiglio federale emana disposizioni quadro, segnatamente riguardo all’ammontare ed all’esigibilità delle prestazioni contributive. Si deve tener conto dei casi di rigore e delle circostanze speciali.
 
-## Sezione 2. Raggruppamento di terreni da costruzione e correzione di confini
+## Sezione 2. Raggruppamento di terreni da costruzione e correzione di confini 
 
 ### Art. 7 <a id="art-7"></a>
 
@@ -132,13 +132,13 @@ Competenza e procedura
 
 <sup>2</sup> Per il raggruppamento di terreni da costruzione e la correzione di confini secondo gli articoli 8 a 10 non possono essere riscosse tasse di mutazione o contributi analoghi.
 
-## Capitolo secondo: Aiuto all’urbanizzazione Sezione 1. Genere
+## Capitolo secondo: Aiuto all’urbanizzazione Sezione 1. Genere 
 
 ### Art. 12 <a id="art-12"></a>
 
 Per mutui intesi all’urbanizzazione di terreno edilizio, la Confederazione può fare da mediatore o da fideiussore verso enti di diritto pubblico, nonché imprenditori e organizzazioni che si occupano della costruzione d’abitazioni.[^art_12-1] Essa può, se il finanziamento è reso difficile dalla rarefazione di mezzi sul mercato dei capitali, accordare direttamente mutui.
 
-[^art_12-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1).
+[^art_12-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1). 
 
 ## Sezione 2. Entità
 
@@ -210,7 +210,7 @@ In generale
 
 La Confederazione può promuovere l’acquisto di terreni di riserva per la costruzione d’abitazioni.
 
-[^art_21-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi. in vigore dal 1° apr. 1991 (RS 616.1).
+[^art_21-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi. in vigore dal 1° apr. 1991 (RS 616.1). 
 
 ### Art. 22 <a id="art-22"></a>
 
@@ -224,7 +224,7 @@ Genere e portata
 
 <sup>4</sup> Il Consiglio federale stabilisce i presupposti generali dell’aiuto e definisce gli oneri e le condizioni cui può essere vincolato.
 
-[^art_22-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi. in vigore dal 1° apr. 1991 (RS 616.1).
+[^art_22-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi. in vigore dal 1° apr. 1991 (RS 616.1). 
 
 ### Art. 23 <a id="art-23"></a>
 
@@ -254,7 +254,7 @@ Provvedimenti cautelativi
 
 <sup>7</sup> Il Consiglio federale disciplina gli ulteriori particolari.
 
-## Titolo secondo: Ricerca sul mercato delle abitazioni, ricerca edilizia e razionalizzazione delle costruzioni Capitolo primo: Ricerca sul mercato delle abitazioni
+## Titolo secondo: Ricerca sul mercato delle abitazioni, ricerca edilizia e razionalizzazione delle costruzioni Capitolo primo: Ricerca sul mercato delle abitazioni 
 
 ### Art. 25 <a id="art-25"></a>
 
@@ -264,13 +264,13 @@ Principio
 
 <sup>2</sup> La Confederazione coordina l’attività di ricerca e i rilevamenti statistici.
 
-[^art_25-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1).
+[^art_25-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1). 
 
 ### Art. 26 <a id="art-26"></a>
 
 Esecuzione
 
-In quanto la Confederazione non provveda da sè alla ricerca sul mercato delle abitazioni può affidare l’incarico a istituzioni competenti pubbliche e private e a specialisti oppure partecipare finanziariamente ai lavori di terzi.
+In quanto la Confederazione non provveda da sé alla ricerca sul mercato delle abitazioni può affidare l’incarico a istituzioni competenti pubbliche e private e a specialisti oppure partecipare finanziariamente ai lavori di terzi.
 
 ### Art. 27 <a id="art-27"></a>
 
@@ -278,7 +278,7 @@ Obbligo d’informare
 
 Ognuno è tenuto a mettere a disposizione le indicazioni necessarie per la ricerca e i rilevamenti secondo l’articolo 25. Dev’essere serbato il segreto d’ufficio.
 
-## Capitolo secondo: Ricerca edilizia e razionalizzazione delle costruzioni Sezione 1. Principio
+## Capitolo secondo: Ricerca edilizia e razionalizzazione delle costruzioni Sezione 1. Principio 
 
 ### Art. 28 <a id="art-28"></a>
 
@@ -288,8 +288,8 @@ Ognuno è tenuto a mettere a disposizione le indicazioni necessarie per la ricer
 
 <sup>3</sup> La Confederazione può promuovere l’applicazione di sistemi di costruzione e metodi di lavorazione razionali.
 
-[^art_28-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1).
-[^art_28-2]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1).
+[^art_28-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1). 
+[^art_28-2]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1). 
 
 ## Sezione 2. Esecuzione
 
@@ -343,7 +343,7 @@ Esecuzione
 
 <sup>3</sup> Esso stabilisce le condizioni alle quali i mezzi devono essere trasmessi ai richiedenti.
 
-## Parte seconda: Provvedimenti speciali per ridurre le pigioni (costruzione d’abitazioni d’utilità pubblica) Titolo primo: Principio
+## Parte seconda: Provvedimenti speciali per ridurre le pigioni (costruzione d’abitazioni d’utilità pubblica) Titolo primo: Principio 
 
 ### Art. 35 <a id="art-35"></a>
 
@@ -377,7 +377,7 @@ Anticipazioni
 
 <sup>4</sup> Le anticipazioni devono essere rimunerate al massimo all’interesse usuale per le ipoteche di secondo grado. Se il rimborso delle anticipazioni o il pagamento degli interessi non avvengono in tempo utile, è aggiunto un interesse di mora al tasso usualmente praticato sul mercato.[^art_37-1]
 
-[^art_37-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 1999. in vigore dal 15 mar. 2000 (RU 2000 618 619; FF 1999 2860).
+[^art_37-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 1999. in vigore dal 15 mar. 2000 (RU 2000 618 619; FF 1999 2860). 
 
 ### Art. 38 <a id="art-38"></a>
 
@@ -410,8 +410,8 @@ Perdita di pigioni, modificazione del piano delle pigioni
 
 <sup>3</sup> Il Consiglio federale disciplina i particolari.
 
-[^art_40-1]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 (RU 2003 3098 3099; FF 2002 2543).
-[^art_40-2]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 (RU 2003 3098 3099; FF 2002 2543).
+[^art_40-1]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 (RU 2003 3098 3099; FF 2002 2543). 
+[^art_40-2]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 (RU 2003 3098 3099; FF 2002 2543). 
 
 ### Art. 41 <a id="art-41"></a>
 
@@ -453,7 +453,7 @@ Vigilanza sulle pigioni
 
 <sup>2</sup> Per tutta la durata della vigilanza ufficiale, le pigioni stabilite dalle autorità competenti possono essere modificate soltanto nell’ambito degli adeguamenti di pigione ordinati dal Consiglio federale.
 
-[^art_45-1]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 (RU 2003 3098 3099; FF 2002 2543).
+[^art_45-1]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 (RU 2003 3098 3099; FF 2002 2543). 
 
 ### Art. 46 <a id="art-46"></a>
 
@@ -463,14 +463,14 @@ Conservazione della destinazione
 
 <sup>2</sup> Al fine di garantire il divieto di distrazione dalla destinazione, la Confederazione ha il diritto legale di compera e di prelazione al prezzo di costo, fino al completo rimborso delle anticipazioni federali e degli interessi, almeno però durante 25 anni rispettivamente fino al momento del condono delle anticipazioni e degli interessi (art. 40).
 
-<sup>3</sup> Il divieto di distrazione dalla destinazione, nonchè i diritti di compera e di prelazione destinati a sanzionarlo per la durata della loro validità, devono essere menzionati a registro fondiario quale limitazione di diritto pubblico della proprietà.
+<sup>3</sup> Il divieto di distrazione dalla destinazione, nonché i diritti di compera e di prelazione destinati a sanzionarlo per la durata della loro validità, devono essere menzionati a registro fondiario quale limitazione di diritto pubblico della proprietà.
 
 <sup>4</sup> Il diritto di compera e quello di prelazione possono essere ceduti ai Cantoni, ai Comuni, alle organizzazioni e agli imprenditori che si occupano della costruzione d’abitazione di pubblica utilità. L’ufficio federale competente può rinunciare al diritto di compera, alle condizioni stabilite nelle prescrizioni d’esecuzione.
 
 <sup>5</sup> Il Consiglio federale disciplina gli ulteriori particolari.
 
-[^art_46-1]: RS 843.1
-[^art_46-2]: Secondo e terzo per. introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 (RU 2003 3098 3099; FF 2002 2543).
+[^art_46-1]: 843.1 
+[^art_46-2]: Secondo e terzo per. introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 (RU 2003 3098 3099; FF 2002 2543). 
 
 ## Parte terza: Promovimento dell’accesso alla proprietà di abitazioni
 
@@ -484,7 +484,7 @@ Principio
 
 <sup>3</sup> Il promovimento presuppone da parte del proprietario, la prestazione di una garanzia adeguata contro i rischi inerenti al servizio degli interessi e all’ammortamento delle ipoteche di grado inferiore.
 
-[^art_47-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1).
+[^art_47-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1). 
 
 ### Art. 48 <a id="art-48"></a>
 
@@ -514,7 +514,7 @@ Garanzia
 
 <sup>4</sup> Nel rimanente, il Consiglio federale disciplina i particolari, segnatamente definisce le condizioni cui deve essere permessa la libera alienazione.
 
-## Parte quarta: Misure di promovimento in favore di imprenditori e di organizzazioni della costruzione d’abitazioni di pubblica utilità
+## Parte quarta: Misure di promovimento in favore di imprenditori e di organizzazioni della costruzione d’abitazioni di pubblica utilità 
 
 ### Art. 51 <a id="art-51"></a>
 
@@ -544,9 +544,9 @@ Procacciamento dei mezzi
 
 <sup>4</sup> Stanzia, a partire dal 2001, crediti di pagamento annui per il versamento delle anticipazioni relative alla riduzione di base.[^art_53-3]
 
-[^art_53-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1).
-[^art_53-2]: Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 15 mar. 2000 (RU 2000 618 619; FF 1999 2860).
-[^art_53-3]: Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 15 mar. 2000 (RU 2000 618 619; FF 1999 2860).
+[^art_53-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1). 
+[^art_53-2]: Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 15 mar. 2000 (RU 2000 618 619; FF 1999 2860). 
+[^art_53-3]: Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 15 mar. 2000 (RU 2000 618 619; FF 1999 2860). 
 
 ### Art. 54 <a id="art-54"></a>
 
@@ -602,12 +602,7 @@ Il diritto all’aiuto federale sorge soltanto con la decisione definitiva della
 
 ### Art. 59[^art_59-1] <a id="art-59"></a>
 
-Rimedi giuridici
-
-Le decisioni dell’Ufficio federale sono impugnabili dinanzi alla commissione di ricorso DFE[^art_59-2]; le decisioni di questa sono definitive, in quanto non sia ammissibile il ricorso diritto amministrativo al Tribunale federale.
-
-[^art_59-1]: Nuovo testo giusta il n. 41 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
-[^art_59-2]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+[^art_59-1]: Abrogato dal n. 117 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32). 
 
 ### Art. 60 <a id="art-60"></a>
 
@@ -615,8 +610,8 @@ Diritto completivo
 
 Le disposizioni del diritto civile (CC[^art_60-1] e CO[^art_60-2]) si applicano a titolo suppletivo ai problemi non risolti dalla presente legge o dalle sue disposizioni esecutive e concernenti i rapporti giuridici tra Confederazione, richiedenti e terzi quali mutui, fideiussioni e costituzioni in pegno.
 
-[^art_60-1]: RS 210
-[^art_60-2]: RS 220
+[^art_60-1]: RS 210 
+[^art_60-2]: RS 220 
 
 ## Parte sesta: Disposizioni finali
 
@@ -638,7 +633,7 @@ Obbligo di informare
 
 <sup>4</sup> Resta riservata l’applicazione dell’articolo 292 del Codice penale svizzero[^art_62-1].
 
-[^art_62-1]: RS 311.0
+[^art_62-1]: RS 311.0 
 
 ### Art. 62a[^art_62a-1] <a id="art-62a"></a>
 
@@ -652,7 +647,7 @@ Trattamento dei dati
 
 <sup>4</sup> Il Consiglio federale disciplina in particolare la gestione del sistema d’informazione, la responsabilità per il trattamento dei dati, le categorie di dati da rilevare e la loro durata di conservazione, il diritto di accesso e di trattamento e la sicurezza dei dati.
 
-[^art_62a-1]: Introdotto dal n. VII 2 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979).
+[^art_62a-1]: Introdotto dal n. VII 2 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979). 
 
 ### Art. 63 <a id="art-63"></a>
 
@@ -686,11 +681,11 @@ Disposizioni transitorie
 
 <sup>5</sup> Con l’entrata in vigore della legge del 21 marzo 2003[^art_65-4] sulla promozione dell’alloggio, l’aiuto federale è assegnato solo in base al nuovo diritto.[^art_65-5]
 
-[^art_65-1]: RS 842
-[^art_65-2]: RS 700
-[^art_65-3]: Il cpv. 3 è abrogato.
-[^art_65-4]: RS 842
-[^art_65-5]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 (RU 2003 3098 3099; FF 2002 2543).
+[^art_65-1]: [RU 1966 449, 1970 891, 1973 448 1115, 1977 2249 I 622, 1991 362 II 415, 1992 288 all. n. 40. RU 2003 3083 art. 58 n. 1]. Vedi ora la L del 21 mar. 2003 sulla promozione dell’alloggio (RS 842). 
+[^art_65-2]: RS 700 
+[^art_65-3]: Il cpv. 3 è abrogato. 
+[^art_65-4]: RS 842 
+[^art_65-5]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 (RU 2003 3098 3099; FF 2002 2543). 
 
 ### Art. 66 <a id="art-66"></a>
 
@@ -700,7 +695,7 @@ Cooperazione dei Cantoni
 
 <sup>2</sup> …[^art_66-1]
 
-[^art_66-1]: Abrogato dal n. II 416 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
+[^art_66-1]: Abrogato dal n. II 416 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149). 
 
 ### Art. 67 <a id="art-67"></a>
 
