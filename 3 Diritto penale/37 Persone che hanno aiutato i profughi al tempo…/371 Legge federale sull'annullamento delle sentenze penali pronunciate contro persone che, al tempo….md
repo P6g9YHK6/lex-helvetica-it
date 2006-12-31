@@ -2,27 +2,27 @@
 sr: "371"
 title: "Legge federale del 20 giugno 2003 sull'annullamento delle sentenze penali pronunciate contro persone che, al tempo del nazionalsocialismo, hanno aiutato i profughi"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/633"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/633/20040101/it"
-version_date: "2004-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/633/20070101/it"
+version_date: "2007-01-01"
 type: "Legge federale"
 adopted: "2003-06-20"
 in_force_since: "2004-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Legge federale sull’annullamento delle sentenze penali pronunciate contro persone che, al tempo del nazionalsocialismo, hanno aiutato i profughi  
+# Legge federale sull’annullamento delle sentenze penali pronunciate contro persone che, al tempo del nazionalsocialismo, hanno aiutato i profughi
 
 del 20 giugno 2003 (Stato 1° gennaio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 60 capoverso 1 e 121 capoverso 1 della Costituzione federale[^preamble-1]; visto il rapporto della Commissione degli affari giuridici del Consiglio nazionale del 29 ottobre 2002[^preamble-2]; visto il parere del Consiglio federale del 9 dicembre 2002[^preamble-3],
+visti gli articoli 60 capoverso 1 e 121 capoverso 1 della Costituzione federale[^preamble-1]; <br>visto il rapporto della Commissione degli affari giuridici del Consiglio nazionale <br>del 29 ottobre 2002[^preamble-2]; <br>visto il parere del Consiglio federale del 9 dicembre 2002[^preamble-3],
 
 decreta:
 
-[^preamble-1]: RS 101 
-[^preamble-2]: FF 2002 6934 
-[^preamble-3]: FF 2003 425 
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [FF **2002** 6934](https://fedlex.data.admin.ch/eli/fga/2002/1251)
+[^preamble-3]: [FF **2003** 425](https://fedlex.data.admin.ch/eli/fga/2003/92)
 
 ## Sezione 1: Disposizioni generali
 
@@ -60,8 +60,8 @@ L’annullamento riguarda anche le sentenze di condanna concernenti nel contempo
 
 <sup>2</sup> Per quanto necessario, la Commissione può disciplinare altri particolari della procedura.
 
-[^art_6-1]: Ora: Commissione delle grazie e dei conflitti di competenza. 
-[^art_6-2]: Ora: Commissione delle grazie e dei conflitti di competenza. 
+[^art_6-1]: Ora: Commissione delle grazie e dei conflitti di competenza.
+[^art_6-2]: Ora: Commissione delle grazie e dei conflitti di competenza.
 
 ### Art. 7 Domanda <a id="art-7"></a>
 
@@ -70,12 +70,12 @@ L’annullamento riguarda anche le sentenze di condanna concernenti nel contempo
 <sup>2</sup> Possono presentare la domanda:
 
 - a. la persona condannata o, dopo la sua morte, un suo congiunto (art. 110 n. 1[^art_7-1] CP[^art_7-2]);
-- b. un’organizzazione con sede in Svizzera, in mano preponderantemente svizzera e dedita alla difesa dei diritti dell’uomo o alla rivisitazione della storia svizzera al tempo del nazionalsocialismo. Annullamento delle sentenze penali
+- b. un’organizzazione con sede in Svizzera, in mano preponderantemente svizzera e dedita alla difesa dei diritti dell’uomo o alla rivisitazione della storia svizzera al tempo del nazionalsocialismo.
 
 <sup>3</sup> Un’organizzazione non può però presentare la domanda contro la volontà della persona condannata o, dopo la sua morte, contro la volontà di un suo congiunto.
 
-[^art_7-1]: Nuovo testo giusta l'art. 334 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459). 
-[^art_7-2]: RS 311.0 
+[^art_7-1]: Nuovo testo giusta l’art. 334 del Codice penale ([RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 ([RU **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549)).
+[^art_7-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ### Art. 8 Termine <a id="art-8ter"></a>
 
@@ -116,3 +116,7 @@ La decisione di accertamento che una data sentenza penale è annullata non dà d
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
+
+Data dell’entrata in vigore: 1° gennaio 2004[^art_14-1]
+
+[^art_14-1]: DCF del 25 nov. 2003 (RU **2003** 4264).
