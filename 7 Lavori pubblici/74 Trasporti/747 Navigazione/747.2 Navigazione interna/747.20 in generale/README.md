@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [747.201](747.201%20Legge%20federale%20sulla%20navigazione%20interna%20%28LNI%29.md) | Legge federale del 3 ottobre 1975 sulla navigazione interna (LNI) | LNI | 1976-04-01 | 2003-02-01 ([RU 2003 187](https://fedlex.data.admin.ch/eli/oc/2003/24)) |
+| [747.201](747.201%20Legge%20federale%20sulla%20navigazione%20interna%20%28LNI%29.md) | Legge federale del 3 ottobre 1975 sulla navigazione interna (LNI) | LNI | 1976-04-01 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [747.201.1](747.201.1%20Ordinanza%20sulla%20navigazione%20nelle%20acque%20svizzere%20%28Ordinanza%20sulla%20navigazione%20interna%2C%20ONI%29.md) | Ordinanza dell'8 novembre 1978 sulla navigazione nelle acque svizzere (Ordinanza sulla navigazione interna, ONI) | ONI | 1979-04-01 | 2004-01-01 ([RU 2003 4211](https://fedlex.data.admin.ch/eli/oc/2003/623)) |
 | [747.201.2](747.201.2%20Ordinanza%20sulla%20navigazione%20civile%20dell%27Amministrazione%20federale%20%28ONCAF%29.md) | Ordinanza del 1° marzo 2006 sulla navigazione civile dell'Amministrazione federale (ONCAF) | ONCAF | 2006-04-01 | 2006-04-01 ([RU 2006 877](https://fedlex.data.admin.ch/eli/oc/2006/152)) |
 | [747.201.5](747.201.5%20Ordinanza%20sull%27esame%20del%20tipo%20dei%20natanti.md) | Ordinanza del 23 gennaio 1985 sull'esame del tipo dei natanti |  | 1985-04-01 | 2001-05-01 ([RU 2001 1128](https://fedlex.data.admin.ch/eli/oc/2001/168)) |
