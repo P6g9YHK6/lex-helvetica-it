@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -14,5 +14,6 @@
 | [831.305](831.305%20Ordinanza%2093%20sull%27adeguamento%20delle%20prestazioni%20complementari%20all%27AVS-AI.md) | Ordinanza 93 del 31 agosto 1992 sull'adeguamento delle prestazioni complementari all'AVS/AI |  | 1993-01-01 | 2003-01-01 ([RU 1992 2030](https://fedlex.data.admin.ch/eli/oc/1992/2030_2030_2030)) |
 | [831.307](831.307%20Ordinanza%2001%20sull%27adeguamento%20delle%20prestazioni%20complementari%20all%27AVS-AI.md) | Ordinanza 01 del 18 settembre 2000 sull'adeguamento delle prestazioni complementari all'AVS/AI |  | 2001-01-01 | 2003-01-01 ([RU 2002 3348](https://fedlex.data.admin.ch/eli/oc/2002/505)) |
 | [831.308](831.308%20Ordinanza%2003%20sull%27adeguamento%20delle%20prestazioni%20complementari%20all%27AVS-AI.md) | Ordinanza 03 del 20 settembre 2002 sull'adeguamento delle prestazioni complementari all'AVS/AI |  | 2003-01-01 | 2005-01-01 ([RU 2004 4371](https://fedlex.data.admin.ch/eli/oc/2004/664)) |
-| [831.309](831.309%20Ordinanza%2005%20sull%27adeguamento%20delle%20prestazioni%20complementari%20all%27AVS-AI.md) | Ordinanza 05 del 24 settembre 2004 sull'adeguamento delle prestazioni complementari all'AVS/AI |  | 2005-01-01 | 2005-01-01 ([RU 2004 4371](https://fedlex.data.admin.ch/eli/oc/2004/664)) |
+| [831.309](831.309%20Ordinanza%2005%20sull%27adeguamento%20delle%20prestazioni%20complementari%20all%27AVS-AI.md) | Ordinanza 05 del 24 settembre 2004 sull'adeguamento delle prestazioni complementari all'AVS/AI |  | 2005-01-01 | 2007-01-01 ([RU 2006 4153](https://fedlex.data.admin.ch/eli/oc/2006/614)) |
 | [831.309.1](831.309.1%20Ordinanza%20del%20DFI%20sui%20premi%20medi%20cantonali%202006%20dell%27assicurazione%20delle%20cure%20medico-sanitarie%E2%80%A6.md) | Ordinanza del DFI del 25 ottobre 2005 sui premi medi cantonali 2006 dell'assicurazione delle cure medico-sanitarie per il calcolo delle prestazioni complementari |  | 2006-01-01 | 2006-01-01 ([RU 2005 5197](https://fedlex.data.admin.ch/eli/oc/2005/715)) |
+| [831.310](831.310%20Ordinanza%2007%20sull%27adeguamento%20delle%20prestazioni%20complementari%20all%27AVS-AI.md) | Ordinanza 07 del 22 settembre 2006 sull'adeguamento delle prestazioni complementari all'AVS/AI |  | 2007-01-01 | 2007-01-01 ([RU 2006 4153](https://fedlex.data.admin.ch/eli/oc/2006/614)) |
