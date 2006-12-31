@@ -3,8 +3,8 @@ sr: "291"
 title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20050601/it"
-version_date: "2005-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070101/it"
+version_date: "2007-01-01"
 type: "Legge federale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LDIP)
 
-del 18 dicembre 1987  (Stato 3  maggio 2005)
+del 18 dicembre 1987  (Stato 18  aprile 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -23,10 +23,10 @@ data la competenza della Confederazione in materia di politica estera[^ldip-1], 
 
 decreta:
 
-[^ldip-1]: Questa definizione di competenza trova riscontro nell’articolo 54 capoverso 1 della Costituzione federale del 18 aprile 1999 (RS 101). 
-[^ldip-2]: [CS 1 3]. Questa disposizione corrisponde all’articolo 122 della Costituzione federale del 18 aprile 1999 (RS 101). 
+[^ldip-1]: Questa definizione di competenza trova riscontro nell’art. 54 cpv. 1 della Cost. federale del 18 apr. 1999 (RS 101). 
+[^ldip-2]: [CS 1 3]. Questa disposizione corrisponde all’art. 122 della Costituzione federale del 18 apr. 1999 (RS 101). 
 [^ldip-3]: FF 1983 I 239 
-[^ldip-4]: Nuovo testo giusta il n. 1 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 (SR 823.20). 
+[^ldip-4]: Nuovo testo giusta il n. 1 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 (RS 823.20). 
 
 ## Capitolo 1: Disposizioni comuni Sezione 1: Campo di applicazione 
 
@@ -231,7 +231,7 @@ La cittadinanza di una persona rispetto a uno Stato è determinata secondo il di
 <sup>3</sup> Laddove la presente legge parla di cittadinanza, per gli apolidi e i rifugiati fa stato il domicilio.
 
 [^art_24-1]: RS 0.142.40 
-[^art_24-2]: [RU 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 cpv. 1, 1994 1634 n. I 8.1 2876, 1995 146 n. II 1 4356, 1997 2372 2394, 1998 1582. RU 1999 2262 art. 120 lett. a]. Attualmente la legge del 26 giu. 1998 (RS 142.31). 
+[^art_24-2]: [RU 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 cpv. 1, 1994 1634 n. I 8.1 2876, 1995 146 n. II 1 4356, 1997 2372 2394, 1998 1582. RU 1999 2262 art. 120 lett. a]. Attualmente la L del 26 giu. 1998 (RS 142.31). 
 
 ## Sezione 5: Riconoscimento e esecuzione di decisioni straniere 
 
@@ -428,7 +428,10 @@ La dichiarazione estera di scomparsa o di morte è riconosciuta in Svizzera se p
 
 <sup>2</sup> Se uno degli sposi è cittadino svizzero o se entrambi sono domiciliati in Svizzera, il matrimonio celebrato all’estero è riconosciuto qualora la celebrazione all’estero non sia stata manifestamente voluta per eludere le norme del diritto svizzero sulla nullità del matrimonio.[^art_45-1]
 
+<sup>3</sup> Il matrimonio celebrato validamente all’estero tra persone dello stesso sesso è riconosciuto in Svizzera quale unione domestica registrata.[^art_45-2]
+
 [^art_45-1]: Nuovo testo giusta il n. 3 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118 1142; FF 1996 I 1). 
+[^art_45-2]: Introdotto dal n. 17 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231). 
 
 ### IV. Maggiore età
 
@@ -621,17 +624,44 @@ Se i coniugi non sono domiciliati in Svizzera ed uno di loro è cittadino svizze
 
 <sup>2</sup> Il completamento o la modificazione di una sentenza di divorzio o separazione è regolato dal diritto applicabile al divorzio o alla separazione. Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 37 a 40), l’obbligo di mantenimento dei coniugi (art. 49), il regime dei beni (art. 52 a 57), gli effetti della filiazione (art. 82 e 83) e la protezione dei minori (art. 85).
 
-### VI. Decisioni straniere
-
-#### Art. 65 <a id="art-65"></a>
-
-<sup>1</sup> Le decisioni straniere in materia di divorzio o separazione sono riconosciute in Svizzera se sono state pronunciate o vengano riconosciute nello Stato di domicilio, di dimora abituale o di origine di uno dei coniugi.
-
-<sup>2</sup> Tuttavia, la decisione pronunciata in uno Stato di cui nessuno dei coniugi o soltanto il coniuge attore sia cittadino, è riconosciuta in Svizzera soltanto se:
+Capitolo 3a: Unione domestica registrata<sup>2</sup> Tuttavia, la decisione pronunciata in uno Stato di cui nessuno dei coniugi o soltanto il coniuge attore sia cittadino, è riconosciuta in Svizzera soltanto se:
 
 - a. all’atto dell’introduzione dell’azione, almeno un coniuge era domiciliato o dimorava abitualmente in detto Stato e il coniuge convenuto non era domiciliato in Svizzera;
 - b. il coniuge convenuto ha accettato incondizionatamente la competenza del tribunale straniero o
 - c. il coniuge convenuto è d’accordo con il riconoscimento della decisione in Svizzera.
+
+## Capitolo 3a:[^capitolo_3a_12_unione_domestica_registra-1] Unione domestica registrata
+
+[^capitolo_3a_12_unione_domestica_registra-1]: Introdotto dal n. 17 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231). 
+
+### I. Applicazione del capitolo 3
+
+#### Art. 65a <a id="art-65a"></a>
+
+Le disposizioni del capitolo 3, eccettuati gli articoli 43 capoverso 2 e 44 capoverso 2, si applicano per analogia all’unione domestica registrata.
+
+### II. Scioglimento; foro del luogo di
+
+#### Art. 65b <a id="art-65b"></a>
+
+Se i partner non sono domiciliati in Svizzera e nessuno di loro è cittadino svizzero, per le azioni o le istanze concernenti lo scioglimento dell’unione domestica registrata sono competenti i tribunali svizzeri del luogo di registrazione, sempreché sia impossibile proporre l’azione o l’istanza nel domicilio di uno dei partner o non lo si possa ragionevolmente pretendere.
+
+### III. Diritto applicabile
+
+#### Art. 65c <a id="art-65c"></a>
+
+<sup>1</sup> Se il diritto applicabile in virtù delle disposizioni del capitolo 3 non prevede norme concernenti l’unione domestica registrata, si applica il diritto svizzero; è fatto salvo l’articolo 49.
+
+<sup>2</sup> Oltre ai diritti richiamati nell’articolo 52 capoverso 2, i partner possono scegliere il diritto dello Stato in cui è stata registrata l’unione domestica.
+
+### IV. Decisioni o provvedimenti dello Stato in cui è stata registrata l’unione domestica
+
+#### Art. 65d <a id="art-65d"></a>
+
+Le decisioni straniere o i provvedimenti stranieri sono riconosciuti in Svizzera se:
+
+- a. pronunciati nello Stato in cui è stata registrata l’unione domestica; e
+- b. la proposizione dell’azione o dell’istanza in uno Stato la cui competenza è riconosciuta in Svizzera secondo le disposizioni del capitolo 3 non era possibile o ragionevolmente esigibile.
 
 ## Capitolo 4: Filiazione Sezione 1: Filiazione per discendenza 
 
@@ -651,9 +681,7 @@ Ove i genitori non siano domiciliati in Svizzera ed il figlio non vi dimori abit
 
 ### II. Diritto applicabile
 
-#### 1. Principio
-
-##### Art. 68 <a id="art-68"></a>
+#### Art. 68 <a id="art-68"></a>
 
 <sup>1</sup> Il sorgere, l’accertamento e la contestazione della filiazione sono regolati dal diritto della dimora abituale del figlio.
 
@@ -1192,7 +1220,7 @@ Se il convenuto non ha né domicilio o dimora abituale, né una stabile organizz
 
 #### 3. Disposizioni comuni
 
-##### a. Silenzio su una proposta
+##### a. Silenzio su
 
 ###### Art. 123 <a id="art-123"></a>
 
@@ -1299,7 +1327,7 @@ Verificatosi l’evento dannoso, le parti possono sempre pattuire l’applicazio
 
 #### 2. In particolare
 
-##### a. Incidenti della circolazione
+##### a. Incidenti della circolazione stradale
 
 ###### Art. 134 <a id="art-134"></a>
 
@@ -1457,7 +1485,8 @@ Se il creditore ha pretese contro più debitori, le conseguenze giuridiche sotto
 - a. concerne una prestazione contrattuale, è stata pronunciata nello Stato di adempimento della medesima e il convenuto non era domiciliato in Svizzera;
 - b. concerne pretese derivanti da contratti con consumatori, è stata pronunciata nel domicilio o nella dimora abituale del consumatore e sono adempiute le condizioni di cui all’articolo 120 capoverso 1;
 - c. concerne pretese derivanti da un contratto di lavoro, è stata pronunciata nel luogo di lavoro o dell’azienda e il lavoratore non era domiciliato in Svizzera;
-- d. concerne pretese derivanti dall’esercizio di una stabile organizzazione ed è stata pronunciata nella sede della medesima; e. concerne pretese derivanti da indebito arricchimento, è stata pronunciata nel luogo di commissione o di effetto dell’atto e il convenuto non era domiciliato in Svizzera o
+- d. concerne pretese derivanti dall’esercizio di una stabile organizzazione ed è stata pronunciata nella sede della medesima;
+- e. concerne pretese derivanti da indebito arricchimento, è stata pronunciata nel luogo di commissione o di effetto dell’atto e il convenuto non era domiciliato in Svizzera o
 - f. concerne pretese derivanti da atto illecito, è stata pronunciata nel luogo di commissione o di effetto dell’atto e il convenuto non era domiciliato in Svizzera.
 
 ## Capitolo 10: Società
@@ -1511,9 +1540,8 @@ Per misure a tutela di beni situati in Svizzera di società con sede all’ester
 
 ##### Art. 155 <a id="art-155"></a>
 
-Fatti salvi gli articoli 156 a 161, il diritto applicabile alla società determina in particolare:
+Fatti salvi gli articoli 156 a 161, il diritto applicabile alla società determina in particolare: a. la natura giuridica;
 
-- a. la natura giuridica;
 - b. la costituzione e lo scioglimento;
 - c. la capacità giuridica e la capacità di agire;
 - d. il nome o la ditta;
@@ -1610,11 +1638,11 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 ###### Art. 163a[^art_163a-1] <a id="art-163a"></a>
 
-<sup>1</sup> Se il diritto applicabile alla società straniera lo permette e le condizioni poste da tale diritto sono adempiute, una società svizzera può assumere una società straniera (incorporazione mediante emigrazione) o unirsi a essa in una nuova società svizzera (combinazione mediante emigrazione).
+<sup>1</sup> Se il diritto applicabile alla società straniera lo permette e le condizioni poste da tale diritto sono adempiute, una società svizzera può assumere una società straniera (incorporazione mediante immigrazione) o unirsi a essa in una nuova società svizzera (combinazione mediante immigrazione).
 
 <sup>2</sup> Per il rimanente la fusione soggiace al diritto svizzero.
 
-[^art_163a-1]: Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RS 221.301). 
+[^art_163a-1]: Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RS 221.301; RU 2005 2477). 
 
 ##### b. Fusione con una società straniera
 
@@ -1716,7 +1744,7 @@ La validità dell’assoggettamento di una società svizzera a un altro ordiname
 - b. non sussiste alcun motivo di rifiuto giusta l’articolo 27 e
 - c. lo Stato in cui è stato pronunciato concede la reciprocità.
 
-<sup>2</sup> Se il debitore ha una succursale in Svizzera, sono ammissibili, fino all’efficacia giuridica della graduatoria di cui all’articolo 172, i procedimenti previsti dall’articolo 50 capoverso 1 della legge federale sull’esecuzione e sul fallimento[^art_166-1].
+<sup>2</sup> Se il debitore ha una succursale in Svizzera, sono ammissibili, fino all’efficacia giuridica della graduatoria di cui all’articolo 172, i procedimenti previsti dall’articolo 50 capoverso 1 della legge federale dell’11 aprile 1889[^art_166-1] sull’esecuzione e sul fallimento.
 
 [^art_166-1]: RS 281.1 
 
@@ -1736,7 +1764,7 @@ La validità dell’assoggettamento di una società svizzera a un altro ordiname
 
 ##### Art. 168 <a id="art-168"></a>
 
-Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il tribunale può, su richiesta dell’instante, ordinare i provvedimenti conservativi di cui agli articoli 162 a 165 e 170 della legge federale sull’esecuzione e sul fallimento[^art_168-1].
+Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il tribunale può, su richiesta dell’instante, ordinare i provvedimenti conservativi di cui agli articoli 162 a 165 e 170 della legge federale dell’11 aprile 1889[^art_168-1] sull’esecuzione e sul fallimento.
 
 [^art_168-1]: RS 281.1 
 
@@ -1766,7 +1794,7 @@ Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il t
 
 ##### Art. 171 <a id="art-171"></a>
 
-L’azione revocatoria è regolata dagli articoli 285 a 292 della legge federale sull’esecuzione e sul fallimento[^art_171-1] . Può essere proposta anche dall’amministrazione straniera del fallimento o da un creditore del fallito legittimato a tal fine.
+L’azione revocatoria è regolata dagli articoli 285 a 292 della legge federale dell’11 aprile 1889[^art_171-1] sull’esecuzione e sul fallimento. Può essere proposta anche dall’amministrazione straniera del fallimento o da un creditore del fallito legittimato a tal fine.
 
 [^art_171-1]: RS 281.1 
 
@@ -1776,10 +1804,10 @@ L’azione revocatoria è regolata dagli articoli 285 a 292 della legge federale
 
 <sup>1</sup> Nella graduatoria sono menzionati soltanto:
 
-- a. i crediti garantiti da pegno giusta l’articolo 219 della legge federale sull’esecuzione e sul fallimento[^art_172-1] e
+- a. i crediti garantiti da pegno giusta l’articolo 219 della legge federale dell’11 aprile 1889[^art_172-1] sull’esecuzione e sul fallimento e
 - b.[^art_172-2] i crediti non garantiti da pegno, ma privilegiati, di creditori domiciliati in Svizzera.
 
-<sup>2</sup> L’azione di impugnazione della graduatoria giusta l’articolo 250 della legge federale sull’esecuzione e sul fallimento può essere proposta soltanto dai creditori di cui al capoverso 1.
+<sup>2</sup> L’azione di impugnazione della graduatoria giusta l’articolo 250 della legge federale dell’11 aprile 1889 sull’esecuzione e sul fallimento può essere proposta soltanto dai creditori di cui al capoverso 1.
 
 <sup>3</sup> Se un credito è già stato parzialmente tacitato in un procedimento estero connesso con il fallimento, tale parte, dedotte le spese, è imputata al dividendo che gli spetta nel procedimento svizzero.
 
@@ -1802,7 +1830,7 @@ L’azione revocatoria è regolata dagli articoli 285 a 292 della legge federale
 
 ###### Art. 174 <a id="art-174"></a>
 
-<sup>1</sup> Se la graduatoria straniera non viene riconosciuta, il saldo è ripartito fra i creditori della terza classe giusta l’articolo 219 capoverso 4 della legge federale sull’esecuzione e sul fallimento[^art_174-1], domiciliati in Svizzera.[^art_174-2]
+<sup>1</sup> Se la graduatoria straniera non viene riconosciuta, il saldo è ripartito fra i creditori della terza classe giusta l’articolo 219 capoverso 4 della legge federale dell’11 aprile 1889[^art_174-1] sull’esecuzione e sul fallimento, domiciliati in Svizzera.[^art_174-2]
 
 <sup>2</sup> La stessa norma vale se la graduatoria non è esibita per la delibazione entro il termine fissato dal giudice.
 
@@ -1907,7 +1935,7 @@ Il procedimento arbitrale è pendente appena una parte adisca l’arbitro o gli 
 
 <sup>2</sup> Se per l’esecuzione della procedura probatoria è necessaria l’assistenza delle autorità giudiziarie dello Stato, il tribunale arbitrale o, con il suo consenso, una parte può chiedere la collaborazione del giudice del luogo di sede del tribunale arbitrale; questo giudice applica il suo proprio diritto.
 
-#### 4. Ulteriore collaborazione
+#### 4. Ulteriore collaborazione del giudice
 
 ##### Art. 185 <a id="art-185"></a>
 
@@ -1967,13 +1995,12 @@ Salvo diversa pattuizione delle parti, il tribunale arbitrale può emettere deci
 
 #### 2. Autorità di ricorso
 
-##### Art. 191 <a id="art-191"></a>
+##### Art. 191[^art_191-1] <a id="art-191"></a>
 
-<sup>1</sup> L’unica istanza di ricorso è il Tribunale federale. La procedura è retta dalle disposizioni della legge federale del 16 dicembre 1943[^art_191-1] sull’organizzazione giudiziariaconcernenti il ricorso di diritto pubblico.
+L’unica autorità di ricorso è il Tribunale federale. La procedura è retta dall’articolo 77 della legge del 17 giugno 2005[^art_191-2] sul Tribunale federale.
 
-<sup>2</sup> Le parti possono pattuire che, in vece del Tribunale federale, decida il giudice del luogo di sede del tribunale arbitrale; la decisione di questo giudice è definitiva. I Cantoni designano a tal fine un tribunale di unica istanza.
-
-[^art_191-1]: RS 173.110 
+[^art_191-1]: Nuovo testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RS 173.110). 
+[^art_191-2]: RS 173.110 
 
 ### X. Rinuncia all’impugnazione
 
@@ -2061,19 +2088,18 @@ Sono abrogati:
 - d. l’articolo 85 della legge federale del 19 dicembre 1958[^i_abrogazioni-4] sulla circolazione stradale;
 - e. l’articolo 30 della legge federale 26 settembre 1890[^i_abrogazioni-5] sulla protezione delle marche di fabbrica e di commercio, delle indicazioni di provenienza di merci e delle distinzioni industriali;
 - f. l’articolo 14 capoverso 3 della legge federale del 30 marzo 1900[^i_abrogazioni-6] sui disegni e modelli industriali;
-- g. l’articolo 41 capoverso 2 della legge federale del 20 marzo 1975[^i_abrogazioni-7] sulla protezione delle nuove piante.
+- g. l’articolo 41 capoverso 2 della legge federale del 20 marzo 1975<sup>60</sup> sulla protezione delle nuove piante.
 
 [^i_abrogazioni-1]: [CS 2 723; RU 1972 2653 n. II 1, 1977 237 n. II 1, 1986 122 n. II 1] 
 [^i_abrogazioni-2]: RS 220 
 [^i_abrogazioni-3]: RS 220 
 [^i_abrogazioni-4]: RS 741.01 
 [^i_abrogazioni-5]: [CS 2 829; RU 1951 931 art. 1, 1971 1617, 1992 288 all. n. 8. RS 232.11 art. 74] 
-[^i_abrogazioni-6]: [CS 2 857; RU 1962 479, 1988 1776 all. n. I lett. f, 1992 288 all. n. 9, 1995 1784 5050 all. n. 3. RU 2002 1456 all. n. 1]. 
-[^i_abrogazioni-7]: RS 232.16 RS 173.110. Le modificazioni qui appresso sono state inserite nella LF menzionata. 
+[^i_abrogazioni-6]: [CS 2 857; RU 1962 479, 1988 1776 all. n. I lett. f, 1992 288 all. n. 9, 1995 1784 5050 all. n. 3. RU 2002 1456 all. n. 1]. RS 232.16 
 
 ## II. Modificazioni
 
-## 1. Legge federale del 16 dicembre 1943<sup>58</sup> sull’organizzazione giudiziaria
+## 1. Legge federale del 16 dicembre 1943[^1_legge_federale_del_16_dicembre_194361_-1] sull’organizzazione giudiziaria
 
 Art. 43 titolo marginale e cpv. 1
 
@@ -2081,7 +2107,9 @@ Art. 43 titolo marginale e cpv. 1
 
 Art. 43a
 
-... Art. 48 cpv. 1<sup>bis</sup> e 2, frase introduttiva
+…
+
+Art. 48 cpv. 1<sup>bis</sup> e 2, frase introduttiva
 
 …
 
@@ -2097,34 +2125,31 @@ Art. 55 cpv. 1 lett. c
 
 …
 
-Art. 60 cpv. 1 lett. c[^1_legge_federale_del_16_dicembre_194358_-1]
+Art. 60 cpv. 1 lett. c
 
 …
 
-Art. 61 cpv. 1[^1_legge_federale_del_16_dicembre_194358_-2]
+Art. 61 cpv. 1
 
 …
 
 Art. 68 cpv. 1 e 1<sup>bis</sup>
 
-…
-
-Art. 85 lett. c
+... Art. 85 lett. c
 
 …
 
-[^1_legge_federale_del_16_dicembre_194358_-1]: Questo articolo è abrogato. 
-[^1_legge_federale_del_16_dicembre_194358_-2]: Questo articolo è abrogato. 
+[^1_legge_federale_del_16_dicembre_194361_-1]: [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1] 
 
-## 2. Legge federale del 25 giugno 1954[^2_legge_federale_del_25_giugno_195461_su-1] sui brevetti d’invenzione
+## 2. Legge federale del 25 giugno 1954[^2_legge_federale_del_25_giugno_195462_su-1] sui brevetti d’invenzione
 
 Art. 75 cpv. 1 lett. b
 
 …
 
-[^2_legge_federale_del_25_giugno_195461_su-1]: RS 232.14. La modificazione qui appresso é stata inserita nella LF menzionata. RS 273. La modificazione qui appresso é stata inserita nella L menzionata. 
+[^2_legge_federale_del_25_giugno_195462_su-1]: RS 232.14. La modificazione qui appresso é stata inserita nella LF menzionata. RS 273. La modificazione qui appresso é stata inserita nella L menzionata. 
 
-## 3. Legge del 4 dicembre 1947<sup>62</sup> di procedura civile federale
+## 3. Legge federale del 4 dicembre 1947<sup>63</sup> di procedura civile
 
 Art. 2 cpv. 2
 
