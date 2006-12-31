@@ -8,6 +8,6 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [770.100](770.100%20Legge%20sulle%20funi%20metalliche%20%28LFM%29.md) | Legge sulle funi metalliche | LFM | 2004-11-12 | 2004-11-12 |
+| [770.100](770.100%20Legge%20sulle%20funi%20metalliche%20%28LFM%29.md) | Legge sulle funi metalliche | LFM | 2004-11-12 | 2007-01-01 |
 | [770.110](770.110%20Regolamento%20di%20applicazione%20della%20legge%20cantonale%20sulle%20funi%20metalliche%20%28RLFM%29.md) | Regolamento di applicazione della legge cantonale sulle funi metalliche | RLFM | 2003-11-25 | 2003-11-25 |
 | [770.200](770.200%20Concordato%20concernente%20gli%20impianti%20di%20trasporto%20a%20fune%20e%20le%20sciovie%20esonerati%20dalla%20concessione%E2%80%A6.md) | Concordato concernente gli impianti di trasporto a fune e le sciovie esonerati dalla concessione federale |  | 1973-06-18 | 1973-06-18 |
