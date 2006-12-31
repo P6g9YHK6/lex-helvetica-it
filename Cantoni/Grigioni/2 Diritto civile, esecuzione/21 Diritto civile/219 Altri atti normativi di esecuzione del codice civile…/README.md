@@ -8,10 +8,10 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [219.100](219.100%20Ordinanza%20concernente%20la%20vigilanza%20sulle%20fondazioni.md) | Ordinanza concernente la vigilanza sulle fondazioni |  | 2005-11-01 | 2005-11-01 |
+| [219.100](219.100%20Ordinanza%20concernente%20la%20vigilanza%20sulle%20fondazioni.md) | Ordinanza concernente la vigilanza sulle fondazioni |  | 2005-11-01 | 2007-01-01 |
 | [219.110](219.110%20Tariffa%20per%20la%20vigilanza%20sulle%20fondazioni%20e%20la%20previdenza%20professionale.md) | Tariffa per la vigilanza sulle fondazioni e la previdenza professionale |  | 2003-07-01 | 2003-07-01 |
 | [219.150](219.150%20Approvazione%20della%20Convenzione%20intercantonale%20sulla%20vigilanza%20sulle%20fondazioni%20e%20LPP%20della%20Svizzera%E2%80%A6.md) | Approvazione della Convenzione intercantonale sulla vigilanza sulle fondazioni e LPP della Svizzera orientale del 26 settembre 2005 da parte del Cantone dei Grigioni (Adesione alla vigilanza sulle fondazioni e LPP della Svizzera orientale) |  | 2006-08-31 | 2006-08-31 |
-| [219.200](219.200%20Ordinanza%20concernente%20la%20vigilanza%20sull%27affiliazione.md) | Ordinanza concernente la vigilanza sull'affiliazione |  | 1998-10-27 | 1998-10-27 |
+| [219.200](219.200%20Ordinanza%20concernente%20la%20vigilanza%20sull%27affiliazione.md) | Ordinanza concernente la vigilanza sull'affiliazione |  | 1998-10-27 | 2007-01-01 |
 | [219.300](219.300%20Ordinanza%20sulle%20tasse%20concernenti%20la%20salvaguardia%20della%20successione%2C%20l%27esecuzione%20dell%27inventario%E2%80%A6.md) | Ordinanza sulle tasse concernenti la salvaguardia della successione, l'esecuzione dell'inventario e l'intervento delle autorità nella divisione dell'eredità |  | 1997-08-26 | 1997-08-26 |
 | [219.400](219.400%20Disposizioni%20esecutive%20cantonali%20del%20regolamento%20federale%20concernente%20il%20pegno%20sul%20bestiame.md) | Disposizioni esecutive cantonali del regolamento federale del 30 ottobre 1917 concernente il pegno sul bestiame |  | 1994-10-01 | 1994-10-01 |
 | [219.600](219.600%20Ordinanza%20d%27esecuzione%20concernente%20il%20registro%20di%20commercio.md) | Ordinanza d'esecuzione concernente il registro di commercio |  | 1995-02-28 | 1995-02-28 |
