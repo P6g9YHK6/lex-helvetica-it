@@ -2,8 +2,8 @@
 sr: "122"
 title: "Ordinanza del 7 novembre 2001 che vieta il gruppo «Al-Qaïda» e le organizzazioni associate"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20060101/it"
-version_date: "2006-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20070101/it"
+version_date: "2007-01-01"
 type: "Ordinanza del Consiglio federale"
 adopted: "2001-11-07"
 in_force_since: "2001-11-08"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Ordinanza che vieta il gruppo «Al-Qaïda» e le organizzazioni associate[^preamble-1] 
 
-del 7 novembre 2001 (Stato 13  dicembre 2005)
+del 7 novembre 2001 (Stato 1° gennaio 2007)
 
 Il Consiglio federale svizzero,
 
@@ -31,21 +31,23 @@ ordina:
 
 ## Art. 2 Disposizioni penali <a id="art-2"></a>
 
-<sup>1</sup> Chiunque, sul territorio svizzero partecipa a uno dei gruppi vietati secondo l’articolo 1, lo sostiene personalmente o materialmente, organizza azioni propagandistiche a sostegno dei suoi obiettivi, recluta o promuove in altro modo le sue attività, è punito con la detenzione o con la multa, nella misura in cui non siano applicabili disposizioni penali più severe.
+<sup>1</sup> Chiunque, sul territorio svizzero partecipa a uno dei gruppi vietati secondo l’articolo 1, lo sostiene personalmente o materialmente, organizza azioni propagandistiche a sostegno dei suoi obiettivi, recluta o promuove in altro modo le sue attività, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria, nella misura in cui non siano applicabili disposizioni penali più severe.[^art_2-1]
 
-<sup>2</sup> È punibile anche chi commette il reato all’estero, se è arrestato in Svizzera e non è estradato. È applicabile l’articolo 6 comma 2 del Codice penale[^art_2-1].
+<sup>2</sup> È punibile anche chi commette il reato all’estero, se è arrestato in Svizzera e non è estradato. È applicabile l’articolo 7 capoversi 4 e 5 del Codice penale[^art_2-2].[^art_2-3]
 
-[^art_2-1]: RS 311.0 
+[^art_2-1]: Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459). 
+[^art_2-2]: RS 311.0 
+[^art_2-3]: Nuovo testo del per. giusta l'art. 334 del Codice penale (RS 311.0), nel testo della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459). 
 
 ## Art. 3 Confisca di valori patrimoniali <a id="art-3"></a>
 
-Sono applicabili le disposizioni generali del Codice penale[^art_3-1], segnatamente l’articolo 59 comma 3 e 4.
+Sono applicabili le disposizioni generali del Codice penale[^art_3-1], segnatamente l’articolo 59 comma 3 e 4. Sicurezza della Confederazione
 
 [^art_3-1]: RS 311.0 
 
 ## Art. 4 Comunicazione delle decisioni <a id="art-4"></a>
 
-Le autorità competenti comunicano senza indugio e gratuitamente al Ministero pubblico della Confederazione e all’Ufficio federale di polizia le copie integrali di tutte le sentenze, decisioni di carattere penale e decisioni di non luogo a procedere. Sicurezza della Confederazione
+Le autorità competenti comunicano senza indugio e gratuitamente al Ministero pubblico della Confederazione e all’Ufficio federale di polizia le copie integrali di tutte le sentenze, decisioni di carattere penale e decisioni di non luogo a procedere.
 
 ## Art. 5 Entrata in vigore e durata di validità <a id="art-5"></a>
 
