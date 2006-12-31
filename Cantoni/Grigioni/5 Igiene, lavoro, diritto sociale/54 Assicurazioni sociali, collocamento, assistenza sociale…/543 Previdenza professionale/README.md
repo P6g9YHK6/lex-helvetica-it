@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [543.100](543.100%20Legge%20sulla%20previdenza%20professionale.md) | Legge sulla previdenza professionale |  | 2005-01-01 | 2005-01-01 |
+| [543.100](543.100%20Legge%20sulla%20previdenza%20professionale.md) | Legge sulla previdenza professionale |  | 2005-01-01 | 2007-01-01 |
