@@ -3,8 +3,8 @@ sr: "272"
 title: "Legge federale del 24 marzo 2000 sul foro in materia civile (Legge sul foro, LForo)"
 short: "LForo"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/374"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2000/374/20040701/it"
-version_date: "2004-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2000/374/20070101/it"
+version_date: "2007-01-01"
 type: "Legge federale"
 adopted: "2000-03-24"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sul foro; LForo)
 
-del 24 marzo 2000 (Stato 1° giugno 2004)
+del 24 marzo 2000 (Stato 19  dicembre 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -168,6 +168,19 @@ Istanze e azioni di diritto matrimoniale
 
 <sup>2</sup> Per le istanze di separazione dei beni proposte dall’autorità di vigilanza in materia di esecuzione per debiti è imperativo il foro del domicilio del debitore.
 
+### Art. 15a[^art_15a-1] <a id="art-15a"></a>
+
+Istanze e azioni nell’ambito dell’unione domestica registrata
+
+Il foro del domicilio di una parte è imperativo per:
+
+- a. le misure giudiziarie nell’ambito dell’unione domestica registrata;
+- b. le azioni di annullamento dell’unione domestica registrata;
+- c. le richieste comuni e azioni di scioglimento dell’unione domestica registrata;
+- d. le azioni di completamento o modifica di una sentenza di scioglimento dell’unione domestica registrata.
+
+[^art_15a-1]: Introdotto dal n. 14 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231). 
+
 ### Art. 16 <a id="art-16"></a>
 
 Accertamento e contestazione della filiazione
@@ -187,11 +200,12 @@ Il foro del domicilio di una parte è imperativo per:
 
 ### Art. 18 <a id="art-18"></a>
 
-<sup>1</sup> Per le azioni di diritto successorio nonché per quelle di liquidazione del regime dei beni in caso di morte di uno dei coniugi è competente il giudice dell’ultimo domicilio del defunto. Le azioni concernenti l’attribuzione ereditaria di un’azienda o di un fondo agricoli (art. 11 segg. della legge federale del 4 ottobre 1991[^art_18-1] sul diritto fondiario rurale) possono essere proposte anche al giudice del luogo di situazione.
+<sup>1</sup> Per le azioni di diritto successorio nonché per quelle di liquidazione dei rapporti patrimoniali in caso di morte di uno dei coniugi o di uno dei partner registrati è competente il giudice dell’ultimo domicilio del defunto.[^art_18-1] Le azioni concernenti l’attribuzione ereditaria di un’azienda o di un fondo agricoli (art. 11 segg. della LF del 4 ott. 1991[^art_18-2] sul diritto fondiario rurale) possono essere proposte anche al giudice del luogo di situazione.
 
 <sup>2</sup> Per le misure in relazione alla devoluzione dell’eredità è competente l’autorità dell’ultimo domicilio dell’ereditando; se la morte non è avvenuta nel luogo di domicilio, l’autorità del luogo del decesso ne avvisa quella del domicilio e prende le misure necessarie per la conservazione dei beni che si trovano nella sua circoscrizione.
 
-[^art_18-1]: RS 211.412.11 
+[^art_18-1]: Nuovo testo giusta il n. 14 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231). 
+[^art_18-2]: RS 211.412.11 
 
 ## Sezione 4: Diritti reali
 
@@ -320,11 +334,13 @@ Prestiti in obbligazioni
 
 Per l’autorizzazione a convocare l’assemblea degli obbligazionisti in caso di prestiti in obbligazioni è competente il giudice del domicilio attuale, dell’ultimo domicilio o del domicilio d’affari del debitore.
 
-### Art. 32 <a id="art-32"></a>
+### Art. 32[^art_32-1] <a id="art-32"></a>
 
-Fondi d’investimento
+Investimenti collettivi di capitale
 
-Per le azioni degli investitori contro la direzione del fondo, la banca depositaria, il distributore, l’ufficio di revisione, il liquidatore, i periti incaricati della stima, il rappresentante della comunità degli investitori, l’osservatore nonché contro il gerente di un fondo d’investimento è imperativo il foro della sede della direzione del fondo.
+Per le azioni degli investitori contro la direzione del fondo, la società di investimento a capitale variabile, la società in accomandita per investimenti collettivi di capitale, la società di investimento a capitale fisso, la banca depositaria, l’amministratore patrimoniale, il distributore, il rappresentante di investimenti collettivi di capitale esteri, il revisore, il liquidatore, i periti incaricati della stima, il rappresentante della comunità degli investitori, l’osservatore nonché l’amministratore di un investimento collettivo di capitale è imperativo il foro della sede di ogni singolo titolare dell’autorizzazione.
+
+[^art_32-1]: Nuovo testo giusta il n. II 2 dell'all. alla L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RS 951.31). 
 
 ## Capitolo 4: Misure cautelari
 
@@ -388,7 +404,7 @@ Referendum ed entrata in vigore
 
 ## Diritto vigente: abrogazione e modifica
 
-### 1. Legge federale sull’organizzazione giudiziaria[^1_legge_federale_sull_organizzazione_giu-1]
+### 1. Legge federale del 16 dicembre 1943[^1_legge_federale_del_16_dicembre_194315_-1] sull’organizzazione giudiziaria
 
 Ingresso
 
@@ -398,9 +414,9 @@ Art. 41 cpv. 2
 
 …
 
-[^1_legge_federale_sull_organizzazione_giu-1]: RS 173.110. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^1_legge_federale_del_16_dicembre_194315_-1]: [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. 
 
-### 2. Codice civile[^2_codice_civile13-1]
+### 2. Codice civile[^2_codice_civile16-1]
 
 Ingresso
 
@@ -426,7 +442,9 @@ Art. 190 marginale e cpv. 2
 
 Art. 194
 
-Abrogato Art. 220 cpv. 3
+Abrogato
+
+Art. 220 cpv. 3
 
 …
 
@@ -456,9 +474,9 @@ Art. 712l cpv. 2
 
 …
 
-[^2_codice_civile13-1]: RS 210. Le modificazioni qui appresso sono inserite nel Codice menzionato. 
+[^2_codice_civile16-1]: RS 210. Le modifiche qui appresso sono inserite nel Codice menzionato. 
 
-### 3. Legge federale del 4 ottobre 1991[^3_legge_federale_del_4_ottobre_199114_su-1] sul diritto fondiario rurale
+### 3. Legge federale del 4 ottobre 1991[^3_legge_federale_del_4_ottobre_199117_su-1] sul diritto fondiario rurale
 
 Ingresso
 
@@ -468,21 +486,23 @@ Art. 82
 
 Abrogato
 
-[^3_legge_federale_del_4_ottobre_199114_su-1]: RS 211.412.11. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^3_legge_federale_del_4_ottobre_199117_su-1]: RS 211.412.11. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
-### 4. Legge federale del 16 dicembre 1983[^4_legge_federale_del_16_dicembre_198315_-1] sull’acquisto di fondi da parte
+### 4. Legge federale del 16 dicembre 1983[^4_legge_federale_del_16_dicembre_198318_-1] sull’acquisto di fondi da parte
 
-[^4_legge_federale_del_16_dicembre_198315_-1]: RS 211.412.41. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^4_legge_federale_del_16_dicembre_198318_-1]: RS 211.412.41. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
 ## di persone all’estero
 
 Ingresso
 
-... Art. 27 cpv. 1 frase introduttiva
+…
+
+Art. 27 cpv. 1 frase introduttiva
 
 …
 
-### 5. Codice delle obbligazioni[^5_codice_delle_obbligazioni16-1]
+### 5. Codice delle obbligazioni[^5_codice_delle_obbligazioni19-1]
 
 Art. 40g
 
@@ -518,11 +538,11 @@ Art. 1165 cpv. 4
 
 Abrogato
 
-[^5_codice_delle_obbligazioni16-1]: RS 220. Le modificazioni qui appresso sono inserite nel Codice menzionato. 
+[^5_codice_delle_obbligazioni19-1]: RS 220. Le modifiche qui appresso sono inserite nel Codice menzionato. 
 
-### 6. Legge federale del 28 marzo 1905[^6_legge_federale_del_28_marzo_190517_sul-1] sulla responsabilità delle imprese
+### 6. Legge federale del 28 marzo 1905[^6_legge_federale_del_28_marzo_190520_sul-1] sulla responsabilità delle imprese
 
-[^6_legge_federale_del_28_marzo_190517_sul-1]: RS 221.112.742 
+[^6_legge_federale_del_28_marzo_190520_sul-1]: RS 221.112.742 
 
 ## di strade ferrate e di piroscafi, e della Posta svizzera
 
@@ -530,7 +550,7 @@ Art. 19
 
 Abrogato
 
-### 7. Legge federale del 4 ottobre 1985[^7_legge_federale_del_4_ottobre_198518_su-1] sull’affitto agricolo
+### 7. Legge federale del 4 ottobre 1985[^7_legge_federale_del_4_ottobre_198521_su-1] sull’affitto agricolo
 
 Ingresso
 
@@ -542,9 +562,9 @@ Art. 48 titolo e cpv. 2
 
 <sup>2</sup> Abrogato
 
-[^7_legge_federale_del_4_ottobre_198518_su-1]: RS 221.213.2. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^7_legge_federale_del_4_ottobre_198521_su-1]: RS 221.213.2. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
-### 8. Legge federale del 2 aprile 1908[^8_legge_federale_del_2_aprile_190819_sul-1] sul contratto d’assicurazione
+### 8. Legge federale del 2 aprile 1908[^8_legge_federale_del_2_aprile_190822_sul-1] sul contratto d’assicurazione
 
 Ingresso
 
@@ -554,11 +574,11 @@ Art. 46a
 
 …
 
-[^8_legge_federale_del_2_aprile_190819_sul-1]: RS 221.229.1. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^8_legge_federale_del_2_aprile_190822_sul-1]: RS 221.229.1. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
-### 9. Legge federale del 9 ottobre 1992[^9_legge_federale_del_9_ottobre_199220_su-1] sul diritto d’autore e sui diritti di
+### 9. Legge federale del 9 ottobre 1992[^9_legge_federale_del_9_ottobre_199223_su-1] sul diritto d’autore e sui diritti di
 
-[^9_legge_federale_del_9_ottobre_199220_su-1]: RS 231.1. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^9_legge_federale_del_9_ottobre_199223_su-1]: RS 231.1. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
 ## protezione affini
 
@@ -574,9 +594,9 @@ Art. 64 titolo come cpv. 1 e 2
 
 Abrogato
 
-### 10. Legge federale del 28 agosto 1992[^10_legge_federale_del_28_agosto_199221_s-1] sulla protezione dei marchi e
+### 10. Legge federale del 28 agosto 1992[^10_legge_federale_del_28_agosto_199224_s-1] sulla protezione dei marchi e
 
-[^10_legge_federale_del_28_agosto_199221_s-1]: RS 232.11. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^10_legge_federale_del_28_agosto_199224_s-1]: RS 232.11. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
 ## delle indicazioni di provenienza
 
@@ -594,7 +614,7 @@ Art. 59 cpv. 3
 
 Abrogato
 
-### 11. Legge federale del 25 giugno 1954[^11_legge_federale_del_25_giugno_195422_s-1] sui brevetti d’invenzione
+### 11. Legge federale del 25 giugno 1954[^11_legge_federale_del_25_giugno_195425_s-1] sui brevetti d’invenzione
 
 Ingresso
 
@@ -604,11 +624,11 @@ Art. 75, 78, 86 cpv. 3
 
 Abrogati
 
-[^11_legge_federale_del_25_giugno_195422_s-1]: RS 232.14. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^11_legge_federale_del_25_giugno_195425_s-1]: RS 232.14. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
-### 12. Legge federale del 20 marzo 1975[^12_legge_federale_del_20_marzo_197523_su-1] sulla protezione delle
+### 12. Legge federale del 20 marzo 1975[^12_legge_federale_del_20_marzo_197526_su-1] sulla protezione delle
 
-[^12_legge_federale_del_20_marzo_197523_su-1]: RS 232.16. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^12_legge_federale_del_20_marzo_197526_su-1]: RS 232.16. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
 ## novità vegetali
 
@@ -620,7 +640,7 @@ Art. 41 e 47
 
 Abrogati
 
-### 13. Legge federale del 19 giugno 1992[^13_legge_federale_del_19_giugno_199224_s-1] sulla protezione dei dati
+### 13. Legge federale del 19 giugno 1992[^13_legge_federale_del_19_giugno_199227_s-1] sulla protezione dei dati
 
 Ingresso
 
@@ -630,9 +650,9 @@ Art. 15 cpv. 4
 
 …
 
-[^13_legge_federale_del_19_giugno_199224_s-1]: RS 235.1. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^13_legge_federale_del_19_giugno_199227_s-1]: RS 235.1. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
-### 14. Legge federale del 19 dicembre 1986[^14_legge_federale_del_19_dicembre_198625-1] contro la concorrenza sleale
+### 14. Legge federale del 19 dicembre 1986[^14_legge_federale_del_19_dicembre_198628-1] contro la concorrenza sleale
 
 Ingresso
 
@@ -646,11 +666,11 @@ Art. 12 cpv. 1
 
 Abrogato
 
-[^14_legge_federale_del_19_dicembre_198625-1]: RS 241. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^14_legge_federale_del_19_dicembre_198628-1]: RS 241. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
-### 15. Legge federale del 6 ottobre 1995[^15_legge_federale_del_6_ottobre_199526_s-1] sui cartelli e altre limitazioni
+### 15. Legge federale del 6 ottobre 1995[^15_legge_federale_del_6_ottobre_199529_s-1] sui cartelli e altre limitazioni
 
-[^15_legge_federale_del_6_ottobre_199526_s-1]: RS 251. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^15_legge_federale_del_6_ottobre_199529_s-1]: RS 251. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
 ## della concorrenza
 
@@ -662,9 +682,9 @@ Art. 14 cpv. 2
 
 Abrogato
 
-### 16. Legge del 18 marzo 1983[^16_legge_del_18_marzo_198327_sulla_respo-1] sulla responsabilità civile in
+### 16. Legge del 18 marzo 1983[^16_legge_del_18_marzo_198330_sulla_respo-1] sulla responsabilità civile in
 
-[^16_legge_del_18_marzo_198327_sulla_respo-1]: RS 732.44. Le modificazioni qui appresso sono inserite nella LF menzionata 
+[^16_legge_del_18_marzo_198330_sulla_respo-1]: RS 732.44. Le modifiche qui appresso sono inserite nella LF menzionata 
 
 ## materia nucleare
 
@@ -674,7 +694,7 @@ Ingresso
 
 Abrogato
 
-### 17. Legge federale del 19 dicembre 1958[^17_legge_federale_del_19_dicembre_195828-1] sulla circolazione stradale
+### 17. Legge federale del 19 dicembre 1958[^17_legge_federale_del_19_dicembre_195831-1] sulla circolazione stradale
 
 Ingresso
 
@@ -684,9 +704,9 @@ Art. 84
 
 Abrogato
 
-[^17_legge_federale_del_19_dicembre_195828-1]: RS 741.01. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^17_legge_federale_del_19_dicembre_195831-1]: RS 741.01. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
-### 18. Legge federale del 20 dicembre 1957[^18_legge_federale_del_20_dicembre_195729-1] sulle ferrovie
+### 18. Legge federale del 20 dicembre 1957[^18_legge_federale_del_20_dicembre_195732-1] sulle ferrovie
 
 Ingresso
 
@@ -700,11 +720,11 @@ Art. 95 cpv. 1 prima parte del periodo
 
 …
 
-[^18_legge_federale_del_20_dicembre_195729-1]: RS 742.101. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^18_legge_federale_del_20_dicembre_195732-1]: RS 742.101. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
-### 19. Legge federale del 5 ottobre 1990[^19_legge_federale_del_5_ottobre_199030_s-1] sui binari di raccordo
+### 19. Legge federale del 5 ottobre 1990[^19_legge_federale_del_5_ottobre_199033_s-1] sui binari di raccordo
 
-[^19_legge_federale_del_5_ottobre_199030_s-1]: RS 742.141.5. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^19_legge_federale_del_5_ottobre_199033_s-1]: RS 742.141.5. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
 ## ferroviario
 
@@ -716,7 +736,7 @@ Art. 21 cpv. 4
 
 …
 
-### 20. Legge federale del 29 marzo 1950[^20_legge_federale_del_29_marzo_195031_su-1] sulle imprese filoviarie
+### 20. Legge federale del 29 marzo 1950[^20_legge_federale_del_29_marzo_195034_su-1] sulle imprese filoviarie
 
 Ingresso
 
@@ -726,11 +746,11 @@ Art. 15 cpv. 3
 
 Abrogato
 
-[^20_legge_federale_del_29_marzo_195031_su-1]: RS 744.21. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^20_legge_federale_del_29_marzo_195034_su-1]: RS 744.21. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
-### 21. Legge federale del 4 ottobre 1963[^21_legge_federale_del_4_ottobre_196332_s-1] sugli impianti di trasporto in
+### 21. Legge federale del 4 ottobre 1963[^21_legge_federale_del_4_ottobre_196335_s-1] sugli impianti di trasporto in
 
-[^21_legge_federale_del_4_ottobre_196332_s-1]: RS 746.1. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^21_legge_federale_del_4_ottobre_196335_s-1]: RS 746.1. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
 ## condotta di combustibili e carburanti liquidi o gassosi
 
@@ -742,9 +762,9 @@ Art. 40
 
 Abrogato
 
-### 22. Legge federale del 30 aprile 1997[^22_legge_federale_del_30_aprile_199733_s-1] sull’organizzazione dell’azienda
+### 22. Legge federale del 30 aprile 1997[^22_legge_federale_del_30_aprile_199736_s-1] sull’organizzazione dell’azienda
 
-[^22_legge_federale_del_30_aprile_199733_s-1]: RS 783.1. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^22_legge_federale_del_30_aprile_199736_s-1]: RS 783.1. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
 ## delle poste della Confederazione
 
@@ -764,7 +784,7 @@ Art. 17
 
 Abrogato
 
-### 23. Legge del 30 aprile 1997[^23_legge_del_30_aprile_199734_sulle_post-1] sulle poste
+### 23. Legge del 30 aprile 1997[^23_legge_del_30_aprile_199737_sulle_post-1] sulle poste
 
 Ingresso
 
@@ -774,11 +794,11 @@ Art. 17 cpv. 2
 
 Abrogato
 
-[^23_legge_del_30_aprile_199734_sulle_post-1]: RS 783.0. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^23_legge_del_30_aprile_199737_sulle_post-1]: RS 783.0. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
-### 24. Legge federale del 30 aprile 1997[^24_legge_federale_del_30_aprile_199735_s-1] sull’organizzazione dell’azienda
+### 24. Legge federale del 30 aprile 1997[^24_legge_federale_del_30_aprile_199738_s-1] sull’organizzazione dell’azienda
 
-[^24_legge_federale_del_30_aprile_199735_s-1]: RS 784.11. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^24_legge_federale_del_30_aprile_199738_s-1]: RS 784.11. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
 ## delle telecomunicazioni della Confederazione
 
@@ -790,9 +810,9 @@ Art. 19 cpv. 2 e 3
 
 Abrogati
 
-### 25. Legge federale del 6 ottobre 1989[^25_legge_federale_del_6_ottobre_198936_s-1] sul collocamento e il personale a
+### 25. Legge federale del 6 ottobre 1989[^25_legge_federale_del_6_ottobre_198939_s-1] sul collocamento e il personale a
 
-[^25_legge_federale_del_6_ottobre_198936_s-1]: RS 823.11. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^25_legge_federale_del_6_ottobre_198939_s-1]: RS 823.11. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
 ## prestito
 
@@ -816,7 +836,7 @@ Art. 23 cpv. 1
 
 Abrogato
 
-### 26. Legge federale del 4 ottobre 1930[^26_legge_federale_del_4_ottobre_193037_s-1] sui viaggiatori di commercio
+### 26. Legge federale del 4 ottobre 1930[^26_legge_federale_del_4_ottobre_193040_s-1] sui viaggiatori di commercio
 
 Ingresso
 
@@ -826,9 +846,9 @@ Art. 11
 
 Abrogato
 
-[^26_legge_federale_del_4_ottobre_193037_s-1]: [CS 10 216; RU 2002 2325 all. n. 26. RU 2002 3080 art. 20]. 
+[^26_legge_federale_del_4_ottobre_193040_s-1]: [CS 10 216; RU 2002 2325 all. n. 26. RU 2002 3080 art. 20]. 
 
-### 27. Legge federale del 18 marzo 1994[^27_legge_federale_del_18_marzo_199438_su-1] sui fondi d’investimento
+### 27. Legge federale del 18 marzo 1994[^27_legge_federale_del_18_marzo_199441_su-1] sui fondi d’investimento
 
 Ingresso
 
@@ -838,11 +858,11 @@ Capitolo 9 (art. 68)
 
 Abrogato
 
-[^27_legge_federale_del_18_marzo_199438_su-1]: RS 951.31. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^27_legge_federale_del_18_marzo_199441_su-1]: [RU 1994 2523, 2000 2355 all. n. 27, 2004 1985 all. n. II 4,  2006 2197 all. n. 135. RU 2006 5379 all. n . I] 
 
-### 28. Legge federale del 23 giugno 1978[^28_legge_federale_del_23_giugno_197839_s-1] sulla sorveglianza degli
+### 28. Legge federale del 23 giugno 1978[^28_legge_federale_del_23_giugno_197842_s-1] sulla sorveglianza degli
 
-[^28_legge_federale_del_23_giugno_197839_s-1]: RS 961.01. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^28_legge_federale_del_23_giugno_197842_s-1]: [RU 1978 1836, 1988 414, 1992 288 all. n. 66 733 disp. fin. art. 7 n. 3 2363 all. n. 2, 1993 3204, 1995 1328 all. n. 2 3517 I 12 5679, 2003 232, 2004 1677 all. n. 4 2617 all. n. 12. RU 2005 5269 all. n. I 3]. 
 
 ## istituti d’assicurazione privati
 
