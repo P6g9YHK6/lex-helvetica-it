@@ -3,8 +3,8 @@ sr: "360"
 title: "Legge federale del 7 ottobre 1994 sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati (LUC)"
 short: "LUC"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20060701/it"
-version_date: "2006-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20070101/it"
+version_date: "2007-01-01"
 type: "Legge federale"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LUC)[^luc_1-1]
 
-del 7 ottobre 1994 (Stato 20  giugno 2006)
+del 7 ottobre 1994 (Stato 27  dicembre 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -196,12 +196,12 @@ Notifica agli interessati e informazioni
 
 <sup>2</sup> Ogni interessato può esigere dall’incaricato federale della protezione dei dati e della trasparenza che egli verifichi se un ufficio centrale stia trattando, in maniera legale, dati a lui relativi. L’incaricato federale della protezione dei dati e della trasparenza comunica al richiedente, con una risposta standard, che non è stato trattato illegalmente alcun dato a lui relativo oppure che, in caso di eventuali errori nel trattamento dei dati, ha inviato all’Ufficio centrale una raccomandazione affinché detti errori vengano corretti.[^art_14-1]
 
-<sup>3</sup> Contro detta comunicazione non può essere utilizzato alcun rimedio giuridico. Tuttavia, l’interessato può esigere che la Commissione federale della protezione dei dati e della trasparenza verifichi la comunicazione dell’incaricato federale della protezione dei dati e della trasparenza o l’esecuzione della raccomandazione da lui inviata. La Commissione federale della protezione dei dati e della trasparenza comunica all’interessato, con una risposta standard, che la verifica è avvenuta conformemente al senso della richiesta.[^art_14-2]
+<sup>3</sup> Contro detta comunicazione non può essere utilizzato alcun rimedio giuridico. Tuttavia, l’interessato può esigere che il presidente della corte del Tribunale amministrativo federale competente per la protezione dei dati verifichi la comunicazione dell’Incaricato federale della protezione dei dati e della trasparenza o l’esecuzione della raccomandazione da lui inviata. Il presidente comunica all’interessato, con una risposta standard, che la verifica è avvenuta conformemente al senso della richiesta.[^art_14-2]
 
 <sup>4</sup> Le persone registrate che hanno inoltrato una domanda d’informazione ricevono le informazioni richieste non appena gli interessi del procedimento penale non esigono più il rispetto del segreto, al più tardi allo spirare dell’obbligo di conservare i documenti, conformemente alla legge sulla protezione dei dati, purché tale operazione non comporti un onere di lavoro eccessivo.
 
 [^art_14-1]: Nuovo testo giusta il n. 5 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RS 152.3). 
-[^art_14-2]: Nuovo testo giusta il n. 5 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RS 152.3). 
+[^art_14-2]: Nuovo testo giusta il n. I 7 dell'O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale (RU 2006 5599; FF 2006 7109). 
 
 ## Sezione 5: Disposizioni finali
 
