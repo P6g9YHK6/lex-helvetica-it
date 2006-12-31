@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 39](https://img.shields.io/badge/Atti-39-A3261F)
+![Atti: 40](https://img.shields.io/badge/Atti-40-A3261F)
 
 ## Atti
 
@@ -46,4 +46,5 @@
 | [412.106.1](412.106.1%20Ordinanza%20sull%27Istituto%20universitario%20federale%20per%20la%20formazione%20professionale%20%28Ordinanza%20IUFFP%29.md) | Ordinanza del 14 settembre 2005 sull'Istituto universitario federale per la formazione professionale (Ordinanza IUFFP) |  | 2005-09-30 | 2006-10-01 ([RU 2005 4607](https://fedlex.data.admin.ch/eli/oc/2005/600)) |
 | [412.106.12](412.106.12%20Regolamento%20del%20Consiglio%20dello%20IUFFP%20su%20offerte%20di%20formazione%2C%20titoli%E2%80%A6%20%28Regolamento%20degli%20studi%20IUFFP%29.md) | Regolamento del Consiglio dello IUFFP del 22 settembre 2006 su offerte di formazione, titoli e disciplina dell'Istituto universitario federale per la formazione professionale (Regolamento degli studi IUFFP) |  | 2006-10-01 | 2006-10-01 ([RU 2006 4261](https://fedlex.data.admin.ch/eli/oc/2006/649)) |
 | [412.106.141](412.106.141%20Regolamento%20del%20Consiglio%20dello%20IUFFP%20concernente%20il%20personale%E2%80%A6%20%28Regolamento%20del%20personale%20IUFFP%29.md) | Regolamento del Consiglio dello IUFFP del 22 settembre 2006 concernente il personale dell'Istituto universitario federale per la formazione professionale (Regolamento del personale IUFFP) |  | 2007-01-01 | 2007-01-01 ([RU 2006 5689](https://fedlex.data.admin.ch/eli/oc/2006/845)) |
+| [412.106.16](412.106.16%20Regolamento%20del%20Consiglio%20dello%20IUFFP%20concernente%20gli%20emolumenti%E2%80%A6%20%28Regolamento%20degli%20emolumenti%20IUFFP%29.md) | Regolamento del Consiglio dello IUFFP del 22 settembre 2006 concernente gli emolumenti dell'Istituto universitario federale per la formazione professionale (Regolamento degli emolumenti IUFFP) |  | 2007-01-01 | 2007-01-01 ([RU 2006 5697](https://fedlex.data.admin.ch/eli/oc/2006/846)) |
 | [412.109.3](412.109.3%20Ordinanza%20sugli%20emolumenti%20riguardanti%20il%20campo%20d%E2%80%99attivit%C3%A0%20dell%E2%80%99Ufficio%20federale%20della%20formazione%E2%80%A6.md) | Ordinanza sugli emolumenti riguardanti il campo d’attività dell’Ufficio federale della formazione professionale e della tecnologia (Ordinanza sugli emolumenti UFFT, OEm-UFFT) | OEm-UFFT | 2006-08-01 | 2006-08-01 ([RU 2006 2639](https://fedlex.data.admin.ch/eli/oc/2006/404)) |
