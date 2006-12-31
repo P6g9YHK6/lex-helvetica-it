@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -12,4 +12,5 @@
 | [172.056.11](172.056.11%20Ordinanza%20sugli%20acquisti%20pubblici%20%28OAPub%29%20%281995%29.md) | Ordinanza dell'11 dicembre 1995 sugli acquisti pubblici (OAPub) | OAPub | 1996-01-01 | 2007-01-01 ([RU 2006 5613](https://fedlex.data.admin.ch/eli/oc/2006/829)) |
 | [172.056.111](172.056.111%20Ordinanza%20del%20DATEC%20sull%27esenzione%20dall%27assoggettamento%20al%20diritto%20sugli%20acquisti%20pubblici.md) | Ordinanza del DATEC del 18 luglio 2002 sull'esenzione dall'assoggettamento al diritto sugli acquisti pubblici |  | 2002-09-01 | 2007-01-01 ([RU 2006 4777](https://fedlex.data.admin.ch/eli/oc/2006/728)) |
 | [172.056.12](172.056.12%20Ordinanza%20del%20DFE%20sull%27adeguamento%20dei%20valori%20soglia%20degli%20acquisti%20pubblici%20per%20il%202007%20%282006%29.md) | Ordinanza del DFE del 30 novembre 2006 sull'adeguamento dei valori soglia degli acquisti pubblici per il 2007 |  | 2007-01-01 | 2007-01-01 ([RU 2006 5611](https://fedlex.data.admin.ch/eli/oc/2006/828)) |
+| [172.056.15](172.056.15%20Ordinanza%20concernente%20l%27organizzazione%20degli%20acquisti%20pubblici%20della%20Confederazione%20%28Org-OAPub%29%20%282006%29.md) | Ordinanza del 22 novembre 2006 concernente l'organizzazione degli acquisti pubblici della Confederazione (Org-OAPub) | Org-OAPub | 2007-01-01 | 2007-01-01 ([RU 2006 5613](https://fedlex.data.admin.ch/eli/oc/2006/829)) |
 | [172.058.41](172.058.41%20Ordinanza%20concernente%20l%27assegnazione%20di%20posteggi%20nell%27amministrazione%20federale.md) | Ordinanza del 20 maggio 1992 concernente l'assegnazione di posteggi nell'amministrazione federale |  | 1992-09-01 | 2003-01-01 ([RU 2002 4149](https://fedlex.data.admin.ch/eli/oc/2002/667)) |
