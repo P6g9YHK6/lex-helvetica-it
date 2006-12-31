@@ -14,7 +14,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [312.0](312.0%20Legge%20federale%20sulla%20procedura%20penale%20%28PP%29%20%281934%29.md) | Legge federale del 15 giugno 1934 sulla procedura penale | PP | 1935-01-01 | 2004-04-01 ([RU 2003 2133](https://fedlex.data.admin.ch/eli/oc/2003/314)) |
+| [312.0](312.0%20Legge%20federale%20sulla%20procedura%20penale%20%28PP%29%20%281934%29.md) | Legge federale del 15 giugno 1934 sulla procedura penale | PP | 1935-01-01 | 2007-01-01 ([RU 2005 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)) |
 | [312.3](312.3%20Ordinanza%20concernente%20la%20comunicazione%20di%20decisioni%20penali%20cantonali%20%28Ordinanza%20sulla%20comunicazione%29%20%281999%29.md) | Ordinanza del 1° dicembre 1999 concernente la comunicazione di decisioni penali cantonali (Ordinanza sulla comunicazione) |  | 2000-01-01 | 2002-01-01 ([RU 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
 | [312.3](312.3%20Ordinanza%20concernente%20la%20comunicazione%20di%20decisioni%20penali%20cantonali.md) | Ordinanza del 10 novembre 2004 concernente la comunicazione di decisioni penali cantonali |  | 2005-01-01 | 2005-01-01 ([RU 2004 4865](https://fedlex.data.admin.ch/eli/oc/2004/729)) |
 | [312.4](312.4%20Legge%20federale%20sulla%20ripartizione%20dei%20valori%20patrimoniali%20confiscati%20%28LRVC%29.md) | Legge federale del 19 marzo 2004 sulla ripartizione dei valori patrimoniali confiscati (LRVC) | LRVC | 2004-08-01 | 2004-08-01 ([RU 2004 3503](https://fedlex.data.admin.ch/eli/oc/2004/468)) |
