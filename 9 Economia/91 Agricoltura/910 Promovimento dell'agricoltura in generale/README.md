@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -21,4 +21,5 @@
 | [910.17](910.17%20Ordinanza%20concernente%20i%20contributi%20di%20superficie%20e%20di%20trasformazione%20nella%20campicoltura%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 7 dicembre 1998 concernente i contributi di superficie e di trasformazione nella campicoltura (Ordinanza sui contributi nella campicoltura, OCCamp) | OCCamp | 1999-01-01 | 2007-01-01 ([RU 2006 4829](https://fedlex.data.admin.ch/eli/oc/2006/745)) |
 | [910.18](910.18%20Ordinanza%20sull%27agricoltura%20biologica%20e%20la%20designazione%E2%80%A6%20%28Ordinanza%20sull%27agricoltura%20biologica%29.md) | Ordinanza del 22 settembre 1997 sull'agricoltura biologica e la designazione dei prodotti e delle derrate alimentari ottenuti biologicamente (Ordinanza sull'agricoltura biologica) |  | 1998-01-01 | 2007-01-01 ([RU 2006 4831](https://fedlex.data.admin.ch/eli/oc/2006/746)) |
 | [910.181](910.181%20Ordinanza%20del%20DFE.md) | Ordinanza del DFE |  | 1998-01-01 | 2006-07-01 ([RU 2006 2491](https://fedlex.data.admin.ch/eli/oc/2006/383)) |
+| [910.19](910.19%20Ordinanza%20concernente%20le%20designazioni%20%C2%ABmontagna%C2%BB%20e%20%C2%ABalpe%C2%BB%20per%20i%20prodotti%20agricoli%20e%20per%20i%20prodotti%E2%80%A6.md) | Ordinanza dell' 8 novembre 2006 concernente le designazioni «montagna» e «alpe» per i prodotti agricoli e per i prodotti agricoli trasformati (Ordinanza sulle designazioni «montagna» e «alpe», ODMA) | ODMA | 2007-01-01 | 2007-01-01 ([RU 2006 4833](https://fedlex.data.admin.ch/eli/oc/2006/747)) |
 | [910.91](910.91%20Ordinanza%20sulla%20terminologia%20agricola%20e%20sul%20riconoscimento%20delle%20forme%20di%20azienda%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 7 dicembre 1998 sulla terminologia agricola e sul riconoscimento delle forme di azienda (Ordinanza sulla terminologia agricola, OTerm) | OTerm | 1999-01-01 | 2007-01-01 ([RU 2006 2493](https://fedlex.data.admin.ch/eli/oc/2006/384)) |
