@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 50](https://img.shields.io/badge/Atti-50-A3261F)
+![Atti: 51](https://img.shields.io/badge/Atti-51-A3261F)
 
 ## Atti
 
@@ -49,6 +49,7 @@
 | [412.101.220.44](412.101.220.44%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Poligrafa-Poligrafo%20con%20attestato%20federale%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Poligrafa/Poligrafo con attestato federale di capacità (AFC) |  | 2007-01-01 | 2007-01-01 ([RU 2007 277](https://fedlex.data.admin.ch/eli/oc/2007/55)) |
 | [412.101.220.45](412.101.220.45%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Installatrice%20elettricista-Installatore%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Installatrice elettricista/Installatore elettricista con attestato federale di capacità (AFC) |  | 2007-01-01 | 2007-01-01 ([RU 2007 607](https://fedlex.data.admin.ch/eli/oc/2007/124)) |
 | [412.101.220.46](412.101.220.46%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Pianificatrice%20elettricista-Pianificatore%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Pianificatrice elettricista/Pianificatore elettricista con attestato federale di capacità (AFC) |  | 2007-01-01 | 2007-01-01 ([RU 2007 609](https://fedlex.data.admin.ch/eli/oc/2007/125)) |
+| [412.101.220.47](412.101.220.47%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Elettricista%20di%20montaggio%20con%20attestato%20federale%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Elettricista di montaggio con attestato federale di capacità (AFC) |  | 2007-01-01 | 2007-01-01 ([RU 2007 611](https://fedlex.data.admin.ch/eli/oc/2007/126)) |
 | [412.101.241](412.101.241%20Ordinanza%20dell%E2%80%99UFFT%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza dell’UFFT sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DFE%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%20di%20formazione%E2%80%A6.md) | Ordinanza del DFE concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori |  | 2005-04-01 | 2005-04-01 ([RU 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale.md) | Ordinanza del 30 novembre 1998 sulla maturità professionale |  | 1999-01-01 | 2005-01-01 ([RU 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
