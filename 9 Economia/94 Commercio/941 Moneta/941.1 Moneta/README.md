@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [941.10](941.10%20Legge%20federale%20sull%27unit%C3%A0%20monetaria%20e%20i%20mezzi%20di%20pagamento%20%28LUMP%29.md) | Legge federale del 22 dicembre 1999 sull'unità monetaria e i mezzi di pagamento (LUMP) | LUMP | 2000-05-01 | 2000-05-01 ([RU 2000 1144](https://fedlex.data.admin.ch/eli/oc/2000/186)) |
+| [941.10](941.10%20Legge%20federale%20sull%27unit%C3%A0%20monetaria%20e%20i%20mezzi%20di%20pagamento%20%28LUMP%29.md) | Legge federale del 22 dicembre 1999 sull'unità monetaria e i mezzi di pagamento (LUMP) | LUMP | 2000-05-01 | 2007-01-01 ([RU 2006 3459](https://fedlex.data.admin.ch/eli/oc/2006/549)) |
 | [941.101](941.101%20Ordinanza%20sulle%20monete%20%28OMon%29.md) | Ordinanza del 12 aprile 2000 sulle monete (OMon) | OMon | 2000-05-01 | 2007-01-01 ([RU 2006 1799](https://fedlex.data.admin.ch/eli/oc/2006/283)) |
 | [941.102](941.102%20Ordinanza%20sull%27impiego%20dell%27utile%20della%20vendita%20di%20prodotti%E2%80%A6%20%28Ordinanza%20sull%27utile%20di%20coniatura%29.md) | Ordinanza del 16 marzo 2001 sull'impiego dell'utile della vendita di prodotti numismatici di «swissmint» (Ordinanza sull'utile di coniatura) |  | 2001-04-01 | 2001-04-01 ([RU 2001 1026](https://fedlex.data.admin.ch/eli/oc/2001/149)) |
 | [941.103.1](941.103.1%20Tariffa%20delle%20monete%20messe%20fuori%20corso.md) | Tariffa del 7 aprile 2006 delle monete messe fuori corso |  | 2007-01-01 | 2007-01-01 ([RU 2006 1797](https://fedlex.data.admin.ch/eli/oc/2006/282)) |
