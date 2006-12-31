@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [824.0](824.0%20Legge%20federale%20sul%20servizio%20civile%20sostitutivo%20%28Legge%20sul%20servizio%20civile%2C%20LSC%29.md) | Legge federale del 6 ottobre 1995 sul servizio civile sostitutivo (Legge sul servizio civile, LSC) | LSC | 1996-10-01 | 2005-07-01 ([RU 2005 2881](https://fedlex.data.admin.ch/eli/oc/2005/472)) |
+| [824.0](824.0%20Legge%20federale%20sul%20servizio%20civile%20sostitutivo%20%28Legge%20sul%20servizio%20civile%2C%20LSC%29.md) | Legge federale del 6 ottobre 1995 sul servizio civile sostitutivo (Legge sul servizio civile, LSC) | LSC | 1996-10-01 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [824.01](824.01%20Ordinanza%20sul%20servizio%20civile%20%28OSCi%29.md) | Ordinanza dell'11 settembre 1996 sul servizio civile (OSCi) | OSCi | 1996-10-01 | 2007-01-01 ([RU 2006 3459](https://fedlex.data.admin.ch/eli/oc/2006/549)) |
 | [824.013](824.013%20Ordinanza%20sulle%20commissioni%20del%20servizio%20civile%20%28OCSC%29.md) | Ordinanza del 5 dicembre 2003 sulle commissioni del servizio civile (OCSC) | OCSC | 2004-01-01 | 2004-01-01 ([RU 2003 5251](https://fedlex.data.admin.ch/eli/oc/2003/770)) |
 | [824.014](824.014%20Ordinanza%20del%20DFE%20sulle%20indennit%C3%A0%20ai%20membri%20delle%20commissioni%20del%20servizio%20civile.md) | Ordinanza del DFE del 22 dicembre 2003 sulle indennità ai membri delle commissioni del servizio civile |  | 2004-01-01 | 2006-01-01 ([RU 2006 1715](https://fedlex.data.admin.ch/eli/oc/2006/268)) |
