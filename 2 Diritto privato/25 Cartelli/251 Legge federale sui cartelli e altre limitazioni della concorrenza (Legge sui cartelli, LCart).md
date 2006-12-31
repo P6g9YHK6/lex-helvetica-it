@@ -3,8 +3,8 @@ sr: "251"
 title: "Legge federale del 6 ottobre 1995 sui cartelli e altre limitazioni della concorrenza (Legge sui cartelli, LCart)"
 short: "LCart"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20040401/it"
-version_date: "2004-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20070101/it"
+version_date: "2007-01-01"
 type: "Legge federale"
 adopted: "1995-10-06"
 in_force_since: "1996-02-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sui cartelli, LCart)
 
-del 6 ottobre 1995 (Stato 23  marzo 2004)
+del 6 ottobre 1995 (Stato 13  giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -260,7 +260,7 @@ Per garantire il diritto alla soppressione o alla cessazione della limitazione d
 
 ### Art. 22 Ricusazione di membri della Commissione <a id="art-22"></a>
 
-<sup>1</sup> I membri della Commissione devono ricusarsi qualora sussista un motivo di ricusazione secondo l’articolo 10 della legge federale sulla procedura amministrativa[^art_22-1].
+<sup>1</sup> I membri della Commissione devono ricusarsi qualora sussista un motivo di ricusazione secondo l’articolo 10 della legge federale del 20 dicembre 1968[^art_22-1] sulla procedura amministrativa.
 
 <sup>2</sup> Di norma non si considera che un membro della Commissione abbia interessi personali o che sussistano altri motivi di prevenzione se questi rappresenta un’associazione mantello.
 
@@ -330,13 +330,16 @@ Per garantire il diritto alla soppressione o alla cessazione della limitazione d
 
 ### Art. 31 Autorizzazione eccezionale <a id="art-31"></a>
 
-<sup>1</sup> Qualora la Commissione della concorrenza abbia deciso che una limitazione della concorrenza è illecita, le parti possono chiedere entro 30 giorni per il tramite del Dipartimento un’autorizzazione eccezionale del Consiglio federale per motivi preponderanti di interesse pubblico. In caso di presentazione di una simile richiesta, il termine per interporre ricorso alla Commissione di ricorso in materia di concorrenza decorre soltanto dalla notificazione della decisione del Consiglio federale.
+<sup>1</sup> Qualora la Commissione della concorrenza abbia deciso che una limitazione della concorrenza è illecita, le parti possono chiedere entro 30 giorni per il tramite del Dipartimento un’autorizzazione eccezionale del Consiglio federale per motivi preponderanti di interesse pubblico. In caso di presentazione di una simile richiesta, il termine per interporre ricorso al Tribunale amministrativo federale decorre soltanto dalla notificazione della decisione del Consiglio federale.[^art_31-1]
 
-<sup>2</sup> La richiesta di un’autorizzazione eccezionale da parte del Consiglio federale può anche essere presentata entro 30 giorni dal momento in cui è passata in giudicato una decisione della Commissione di ricorso in materia di concorrenza o una decisione del Tribunale federale su ricorso di diritto amministrativo.
+<sup>2</sup> La richiesta di un’autorizzazione eccezionale da parte del Consiglio federale può anche essere presentata entro 30 giorni dal momento in cui è passata in giudicato una decisione del Tribunale amministrativo federale o del Tribunale federale.[^art_31-2]
 
 <sup>3</sup> L’autorizzazione è limitata nel tempo; essa può essere vincolata a condizioni e oneri.
 
 <sup>4</sup> Su richiesta degli interessati, il Consiglio federale può prorogare l’autorizzazione se i requisiti del suo rilascio permangono adempiti.
+
+[^art_31-1]: Nuovo testo del per. giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_31-2]: Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
 
 ## Sezione 3: Esame delle concentrazioni di imprese
 
@@ -364,11 +367,14 @@ Se una concentrazione di imprese soggetta ad autorizzazione viene effettuata sen
 
 ### Art. 36 Procedura di autorizzazione eccezionale <a id="art-36"></a>
 
-<sup>1</sup> Qualora la Commissione della concorrenza abbia vietato la concentrazione, le imprese partecipanti possono chiedere entro 30 giorni per il tramite del Dipartimento un’autorizzazione eccezionale del Consiglio federale per motivi preponderanti di interesse pubblico. In caso di presentazione di una simile richiesta, il termine per interporre ricorso alla Commissione di ricorso in materia di concorrenza decorre soltanto dalla notificazione della decisione del Consiglio federale.
+<sup>1</sup> Qualora la Commissione della concorrenza abbia vietato la concentrazione, le imprese partecipanti possono chiedere entro 30 giorni per il tramite del Dipartimento un’autorizzazione eccezionale del Consiglio federale per motivi preponderanti di interesse pubblico. In caso di presentazione di una simile richiesta, il termine per interporre ricorso al Tribunale amministrativo federale decorre soltanto dalla notificazione della decisione del Consiglio federale.[^art_36-1]
 
-<sup>2</sup> La richiesta di un’autorizzazione eccezionale da parte del Consiglio federale può anche essere presentata entro 30 giorni dal momento in cui è passata in giudicato una decisione della Commissione di ricorso in materia di concorrenza o una decisione del Tribunale federale su ricorso di diritto amministrativo.
+<sup>2</sup> La richiesta di un’autorizzazione eccezionale da parte del Consiglio federale può anche essere presentata entro 30 giorni dal momento in cui è passata in giudicato una decisione del Tribunale amministrativo federale o del Tribunale federale.[^art_36-2]
 
 <sup>3</sup> Il Consiglio federale decide in merito alla richiesta possibilmente entro quattro mesi dalla sua presentazione.
+
+[^art_36-1]: Nuovo testo del per. giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_36-2]: Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
 
 ### Art. 37 Ripristino della concorrenza efficace <a id="art-37"></a>
 
@@ -378,8 +384,9 @@ Se una concentrazione di imprese soggetta ad autorizzazione viene effettuata sen
 
 <sup>3</sup> Se accetta le proposte, la Commissione può ordinare in che modo ed entro quale termine le imprese partecipanti devono eseguire i provvedimenti.
 
-<sup>4</sup> Se nonostante diffida le imprese partecipanti non presentano proposte o se queste ultime non sono accettate, la Commissione può ordinare: a. la separazione delle imprese o degli attivi concentrati;
+<sup>4</sup> Se nonostante diffida le imprese partecipanti non presentano proposte o se queste ultime non sono accettate, la Commissione può ordinare:
 
+- a. la separazione delle imprese o degli attivi concentrati;
 - b. la cessazione degli effetti di controllo;
 - c. ulteriori provvedimenti idonei al ripristino della concorrenza efficace.
 
@@ -397,13 +404,13 @@ Se una concentrazione di imprese soggetta ad autorizzazione viene effettuata sen
 
 ### Art. 39 Principio <a id="art-39"></a>
 
-La legge federale sulla procedura amministrativa[^art_39-1] è applicabile alle procedure nella misura in cui la presente legge non vi deroghi.
+La legge federale del 20 dicembre 1968[^art_39-1] sulla procedura amministrativa è applicabile alle procedure nella misura in cui la presente legge non vi deroghi.
 
 [^art_39-1]: RS 172.021 
 
 ### Art. 40 Obbligo di fornire informazioni <a id="art-40"></a>
 
-Le persone che partecipano a intese, le imprese che dominano il mercato, quelle che partecipano a concentrazioni di imprese nonché i terzi interessati devono fornire alla autorità in materia di concorrenza tutte le informazioni utili alle inchieste e presentare i documenti necessari. Il diritto di non fornire informazioni è disciplinato dall’articolo 16 della legge federale sulla procedura amministrativa[^art_40-1] .
+Le persone che partecipano a intese, le imprese che dominano il mercato, quelle che partecipano a concentrazioni di imprese nonché i terzi interessati devono fornire alla autorità in materia di concorrenza tutte le informazioni utili alle inchieste e presentare i documenti necessari. Il diritto di non fornire informazioni è disciplinato dall’articolo 16 della legge federale del 20 dicembre 1968[^art_40-1] sulla procedura amministrativa.
 
 [^art_40-1]: RS 172.021 
 
@@ -442,7 +449,7 @@ Inchieste nelle procedure secondo l’Accordo sul trasporto aereo tra la Svizzer
 - b. le associazioni professionali ed economiche autorizzate per statuto a difendere gli interessi economici dei loro membri, sempreché anche i membri dell’associazione o di una sezione possano partecipare all’inchiesta;
 - c. le organizzazioni di importanza nazionale o regionale che per statuto si dedicano alla difesa dei consumatori.
 
-<sup>2</sup> La segreteria può esigere che i gruppi di sei o più partecipanti ad un’inchiesta aventi un identico interesse designino un rappresentante comune se l’inchiesta ne dovesse altrimenti risultare eccessivamente complicata. Essa può in ogni caso limitare la partecipazione a un’audizione; sono fatti salvi i diritti di parte giusta la legge sulla procedura amministrativa[^art_43-1].
+<sup>2</sup> La segreteria può esigere che i gruppi di sei o più partecipanti ad un’inchiesta aventi un identico interesse designino un rappresentante comune se l’inchiesta ne dovesse altrimenti risultare eccessivamente complicata. Essa può in ogni caso limitare la partecipazione a un’audizione; sono fatti salvi i diritti di parte giusta la legge federale del 20 dicembre 1968[^art_43-1] sulla procedura amministrativa.
 
 <sup>3</sup> I capoversi 1 e 2 si applicano per analogia alla procedura di autorizzazione eccezionale di una limitazione della concorrenza da parte del Consiglio federale (art. 8).
 
@@ -452,11 +459,7 @@ Inchieste nelle procedure secondo l’Accordo sul trasporto aereo tra la Svizzer
 
 ### Art. 44[^art_44-1] <a id="art-44"></a>
 
-Ricorso alla Commissione di ricorso
-
-Le decisioni della Commissione o della sua segreteria nonché i provvedimenti coercitivi di cui all’articolo 42 capoverso 2 possono essere impugnati con ricorso alla Commissione di ricorso in materia di concorrenza.
-
-[^art_44-1]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
+[^art_44-1]: Abrogato dal n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32). 
 
 ## Sezione 5: Altri compiti e competenze delle autorità in materia di concorrenza 
 
@@ -476,10 +479,6 @@ Le decisioni della Commissione o della sua segreteria nonché i provvedimenti co
 
 <sup>1</sup> La Commissione redige pareri per altre autorità su questioni di concorrenza di importanza sostanziale. Nelle questioni di importanza secondaria può incaricarne la segreteria.
 
-<sup>2</sup> …[^art_47-1]
-
-[^art_47-1]: Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
-
 ### Art. 48 Pubblicazione delle decisioni e delle sentenze <a id="art-48"></a>
 
 <sup>1</sup> Le autorità in materia di concorrenza possono pubblicare le loro decisioni.
@@ -492,9 +491,9 @@ Le decisioni della Commissione o della sua segreteria nonché i provvedimenti co
 
 <sup>2</sup> La Commissione riferisce annualmente al Consiglio federale circa le sue attività.
 
-## Sezione 6: Sanzioni amministrative[^sezione_6_sanzioni_amministrative33-1]
+## Sezione 6: Sanzioni amministrative[^sezione_6_sanzioni_amministrative37-1]
 
-[^sezione_6_sanzioni_amministrative33-1]: Originario avanti art. 50. 
+[^sezione_6_sanzioni_amministrative37-1]: Originario avanti art. 50. 
 
 ### Art. 49a[^art_49a-1] <a id="art-49a"></a>
 
@@ -506,10 +505,11 @@ Sanzione in caso di limitazioni illecite della concorrenza
 
 <sup>3</sup> Non vi è sanzione se:
 
-- a. l’impresa annuncia la limitazione della concorrenza prima che questa esplichi i suoi effetti; se nei cinque mesi dall’annuncio le viene comunicata l’apertura di una procedura secondo gli articoli 26–30, la sanzione non decade qualora l’impresa mantenga la limitazione; b. la limitazione della concorrenza ha cessato di esplicare i suoi effetti da oltre cinque anni prima dell’apertura dell’inchiesta;
+- a. l’impresa annuncia la limitazione della concorrenza prima che questa esplichi i suoi effetti; se nei cinque mesi dall’annuncio le viene comunicata l’apertura di una procedura secondo gli articoli 26–30, la sanzione non decade qualora l’impresa mantenga la limitazione;
+- b. la limitazione della concorrenza ha cessato di esplicare i suoi effetti da oltre cinque anni prima dell’apertura dell’inchiesta;
 - c. il Consiglio federale ha autorizzato una limitazione della concorrenza in virtù dell’articolo 8.
 
-[^art_49a-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). Vedi anche la disp. fin. di detta modificazione alla fine del presente testo. 
+[^art_49a-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). Vedi anche la disp. fin. di detta modifica alla fine del presente testo. 
 
 ### Art. 50[^art_50-1] <a id="art-50"></a>
 
@@ -529,15 +529,18 @@ All’impresa che a proprio vantaggio contravviene a una conciliazione, a una de
 
 All’impresa che non adempie o adempie solo in parte il suo obbligo di fornire informazioni o di presentare i documenti è addossato un importo sino a 100 000 franchi.
 
-### Art. 53 Procedura e rimedi giuridici <a id="art-53"></a>
+### Art. 53 Procedura[^art_53-1] <a id="art-53"></a>
 
 <sup>1</sup> Le infrazioni sono istruite dalla segreteria d’intesa con un membro della presidenza e giudicate dalla Commissione.
 
-<sup>2</sup> Le decisioni della Commissione possono essere impugnate con ricorso alla Commissione di ricorso in materia di concorrenza.
+<sup>2</sup> …[^art_53-2]
 
-## Sezione 7:[^sezione_7_36_emolumenti-1] Emolumenti
+[^art_53-1]: Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_53-2]: Abrogato dal n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32). 
 
-[^sezione_7_36_emolumenti-1]: Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
+## Sezione 7:[^sezione_7_42_emolumenti-1] Emolumenti
+
+[^sezione_7_42_emolumenti-1]: Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
 
 ### Art. 53a <a id="art-53a"></a>
 
@@ -589,9 +592,9 @@ Chiunque, intenzionalmente, non esegue o esegue solo in parte una decisione dell
 
 <sup>2</sup> Se una conciliazione non può essere attuata tempestivamente e se la parte contraente dell’accordo minaccia di prendere misure nei confronti della Svizzera, il Dipartimento può prendere, d’intesa con il Dipartimento federale degli affari esteri, le misure necessarie per sopprimere la limitazione della concorrenza.
 
-## Capitolo 6a:[^capitolo_6a_38_valutazione-1] Valutazione
+## Capitolo 6a:[^capitolo_6a_44_valutazione-1] Valutazione
 
-[^capitolo_6a_38_valutazione-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
+[^capitolo_6a_44_valutazione-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
 
 ### Art. 59a <a id="art-59a"></a>
 
@@ -638,27 +641,31 @@ Se una limitazione attuale della concorrenza è annunciata o eliminata entro un 
 
 [^disposizione_finale_della_modifica_del_2-1]: RU 2004 1385; FF 2002 1835 4927 
 
-## Modificazione del diritto federale vigente
+## Modifica del diritto federale vigente
 
-### 1. Legge sull’organizzazione dell’amministrazione[^1_legge_sull_organizzazione_dell_amminis-1]
+### 1. Legge del 19 settembre 1978[^1_legge_del_19_settembre_197850_sull_org-1] sull’organizzazione
 
-[^1_legge_sull_organizzazione_dell_amminis-1]: [RU 1979 114, 1983 170, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510, 1993 1770, 1995 978 4362 art. 1, 1996 1486; RU 1983 931 art. 59 n. 2, 1995 4093 all. n. 2 5050 all. n. 1, 1996 546 all. n. 1 1498 all. n. 1, 1997 2187 all. n. 2. RU 1997 2022 art. 63] 
+[^1_legge_del_19_settembre_197850_sull_org-1]: [RU 1979 114, 1983 170, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510, 1993 1770, 1995 978 4362 art. 1, 1996 1486; RU 1983 931 art. 59 n. 2, 1995 4093 all. n. 2 5050 all. n. 1, 1996 546 all. n. 1 1498 all. n. 1, 1997 2187 all. n. 2. RU 1997 2022 art. 63] 
 
-#### Art. 58 cpv. 1 lett. D <a id="art-58-2"></a>
+## dell’amministrazione
 
-…
-
-### 2. Legge federale sulla procedura amministrativa[^2_legge_federale_sulla_procedura_amminis-1]
-
-[^2_legge_federale_sulla_procedura_amminis-1]: RS 172.021. La modificazione qui appresso è inserita nella LF menzionata. 
-
-#### Art. 14 cpv. 1 lett. d e cpv. 2 <a id="art-14-2"></a>
+### Art. 58 cpv. 1 lett. D <a id="art-58-2"></a>
 
 …
 
-### 3. Legge federale del 20 dicembre 1985[^3_legge_federale_del_20_dicembre_198546_-1] sulla sorveglianza dei prezzi
+### 2. Legge federale del 20 dicembre 1968[^2_legge_federale_del_20_dicembre_196851_-1] sulla procedura
 
-[^3_legge_federale_del_20_dicembre_198546_-1]: RS 942.20. Le modificazioni qui appresso sono inserite nella LF menzionata. 
+[^2_legge_federale_del_20_dicembre_196851_-1]: RS 172.021. La modifica qui appresso é stata inserita nella L menzionata. 
+
+## amministrativa
+
+### Art. 14 cpv. 1 lett. d e cpv. 2 <a id="art-14-2"></a>
+
+…
+
+### 3. Legge federale del 20 dicembre 1985[^3_legge_federale_del_20_dicembre_198552_-1] sulla sorveglianza dei prezzi
+
+[^3_legge_federale_del_20_dicembre_198552_-1]: RS 942.20. Le modifiche qui appresso sono inserite nella LF menzionata. 
 
 #### Art. 5 cpv. 2, 3 e 4, nonché sezione 7 (titolo) <a id="art-5-2"></a>
 
