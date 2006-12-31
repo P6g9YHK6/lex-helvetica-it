@@ -2,13 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [173.30](173.30%20Legge%20federale%20sull%27istituzione%20del%20Tribunale%20amministrativo%20federale.md) | Legge federale del 18 marzo 2005 sull'istituzione del Tribunale amministrativo federale |  | 2005-10-01 | 2005-10-01 ([RU 2005 4603](https://fedlex.data.admin.ch/eli/oc/2005/599)) |
 | [173.32](173.32%20Legge%20sul%20Tribunale%20amministrativo%20federale%20%28LTAF%29.md) | Legge del 17 giugno 2005 sul Tribunale amministrativo federale (LTAF) | LTAF | 2007-01-01 | 2007-01-01 ([RU 2006 1069](https://fedlex.data.admin.ch/eli/oc/2006/188)) |
 | [173.320.1](173.320.1%20Regolamento%20del%20Tribunale%20amministrativo%20federale%20%28RTAF%29.md) | Regolamento dell' 11 dicembre 2006 del Tribunale amministrativo federale (RTAF) | RTAF | 2007-01-01 | 2007-01-01 ([RU 2006 5287](https://fedlex.data.admin.ch/eli/oc/2006/799)) |
 | [173.320.2](173.320.2%20Regolamento%20sulle%20tasse%20e%20sulle%20spese%20ripetibili%20nelle%20cause%20dinanzi%20al%20Tribunale%E2%80%A6%20%28TS-TAF%29.md) | Regolamento dell' 11 dicembre 2006 sulle tasse e sulle spese ripetibili nelle cause dinanzi al Tribunale amministrativo federale (TS-TAF) | TS-TAF | 2007-01-01 | 2007-01-01 ([RU 2006 5305](https://fedlex.data.admin.ch/eli/oc/2006/800)) |
