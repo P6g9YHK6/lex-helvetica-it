@@ -8,6 +8,6 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [810.11](810.11%20Legge%20federale%20concernente%20la%20procreazione%20con%20assistenza%20medica%20%28Legge%20sulla%20medicina%E2%80%A6.md) | Legge federale del 18 dicembre 1998 concernente la procreazione con assistenza medica (Legge sulla medicina della procreazione, LPAM) | LPAM | 2001-01-01 | 2003-10-04 ([RU 2003 3681](https://fedlex.data.admin.ch/eli/oc/2003/522)) |
+| [810.11](810.11%20Legge%20federale%20concernente%20la%20procreazione%20con%20assistenza%20medica%20%28Legge%20sulla%20medicina%E2%80%A6.md) | Legge federale del 18 dicembre 1998 concernente la procreazione con assistenza medica (Legge sulla medicina della procreazione, LPAM) | LPAM | 2001-01-01 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [810.112.2](810.112.2%20Ordinanza%20sulla%20medicina%20della%20procreazione%20%28OMP%29.md) | Ordinanza del 4 dicembre 2000 sulla medicina della procreazione (OMP) | OMP | 2001-01-01 | 2001-01-01 ([RU 2000 3068](https://fedlex.data.admin.ch/eli/oc/2000/555)) |
 | [810.113](810.113%20Ordinanza%20sulla%20Commissione%20nazionale%20d%27etica%20in%20materia%20di%20medicina%20umana%20%28OCNE%29.md) | Ordinanza del 4 dicembre 2000 sulla Commissione nazionale d'etica in materia di medicina umana (OCNE) | OCNE | 2001-01-01 | 2001-01-01 ([RU 2000 3079](https://fedlex.data.admin.ch/eli/oc/2000/556)) |
