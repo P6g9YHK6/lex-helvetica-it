@@ -3,8 +3,8 @@ sr: "451"
 title: "Legge federale del 1<sup>o</sup> luglio 1966 sulla protezione della natura e del paesaggio (LPN)"
 short: "LPN"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20050601/it"
-version_date: "2005-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20070101/it"
+version_date: "2007-01-01"
 type: "Legge federale"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LPN)[^lpn_1-1]
 
-del 1° luglio 1966 (Stato 3  maggio 2005)
+del 1° luglio 1966 (Stato 13  giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -80,12 +80,13 @@ Scopo La presente legge è, nei limiti della competenza conferita alla Confedera
 
 <sup>3</sup> Questo dovere vige qualunque sia l’importanza dell’oggetto secondo l’articolo 4. Il provvedimento non deve eccedere quant’è necessario alla protezione dell’oggetto e delle sue adiacenze.
 
-<sup>4</sup> Le autorità federali sentono i Cantoni interessati prima di prendere una decisione. L’Ufficio federale dell’ambiente, delle foreste e del paesaggio (UFAFP), l’Ufficio federale della cultura (UFC), l’Ufficio federale delle strade (USTRA)[^art_3-2] nonché gli altri servizi federali interessati partecipano all’esecuzione della presente legge conformemente agli articoli 62a e 62b della legge federale sull’organizzazione del 21 marzo 1997[^art_3-3] del Governo e dell’Amministrazione.[^art_3-4]
+<sup>4</sup> Le autorità federali sentono i Cantoni interessati prima di prendere una decisione. L’Ufficio federale dell’ambiente (UFAM)[^art_3-2], l’Ufficio federale della cultura (UFC), l’Ufficio federale delle strade (USTRA)[^art_3-3] nonché gli altri servizi federali interessati partecipano all’esecuzione della presente legge conformemente agli articoli 62a e 62b della legge federale sull’organizzazione del 21 marzo 1997[^art_3-4] del Governo e dell’Amministrazione.[^art_3-5]
 
 [^art_3-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
-[^art_3-2]: La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modificazione è stato tenuto conto in tutto il presente testo. 
-[^art_3-3]: RS 172.010 
-[^art_3-4]: Introdotto dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). 
+[^art_3-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato tenuto conto in tutto il presente testo. 
+[^art_3-3]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato tenuto conto in tutto il presente testo. 
+[^art_3-4]: RS 172.010 
+[^art_3-5]: Introdotto dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). 
 
 ### Classificazione degli oggetti
 
@@ -121,7 +122,7 @@ Nel caso di paesaggi e abitati caratteristici, luoghi storici, rarità naturali 
 
 <sup>1</sup> L’iscrizione d’un oggetto d’importanza nazionale in un inventario federale significa che esso merita specialmente d’essere conservato intatto ma, in ogni caso, di essere salvaguardato per quanto possibile, anche per mezzo di eventuali provvedimenti di ripristino o di adeguati provvedimenti di sostituzione.[^art_6-1]
 
-<sup>2</sup> Il principio secondo il quale un oggetto dev’essere conservato intatto nelle condizioni stabilite nell’inventario non soffre deroghe nell’adempimento dei compiti della Confederazione, semprechè non s’opponga un interesse equivalente o maggiore, parimente d’importanza nazionale.
+<sup>2</sup> Il principio secondo il quale un oggetto dev’essere conservato intatto nelle condizioni stabilite nell’inventario non soffre deroghe nell’adempimento dei compiti della Confederazione, sempreché non s’opponga un interesse equivalente o maggiore, parimente d’importanza nazionale.
 
 [^art_6-1]: Nuovo testo giusta il n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). 
 
@@ -129,7 +130,7 @@ Nel caso di paesaggi e abitati caratteristici, luoghi storici, rarità naturali 
 
 #### Art. 7[^art_7-1] <a id="art-7"></a>
 
-<sup>1</sup> Se l’adempimento del compito è di competenza della Confederazione, l’UFAFP, l’UFC oppure, secondo competenza, l’USTRA decide se occorre la perizia della commissione secondo l’articolo 25 capoverso 1. Se è competente il Cantone, decide il servizio cantonale di cui all’articolo 25 capoverso 2.
+<sup>1</sup> Se l’adempimento del compito è di competenza della Confederazione, l’UFAM, l’UFC oppure, secondo competenza, l’USTRA decide se occorre la perizia della commissione secondo l’articolo 25 capoverso 1. Se è competente il Cantone, decide il servizio cantonale di cui all’articolo 25 capoverso 2.
 
 <sup>2</sup> Se nell’adempimento di un compito della Confederazione un oggetto iscritto in un inventario federale ai sensi dell’articolo 5 può subire un danno rilevante oppure se sorgono questioni d’importanza fondamentale al riguardo, la commissione redige una perizia a destinazione dell’autorità cui spetta la decisione. La perizia indica se l’oggetto deve essere conservato intatto oppure la maniera per salvaguardarlo.
 
@@ -172,21 +173,22 @@ Per le costruzioni e gli impianti militari esentati dall’obbligo d’autorizza
 
 #### Art. 12[^art_12-1] <a id="art-12"></a>
 
-<sup>1</sup> In quanto le decisioni dei Cantoni e le decisioni delle autorità federali siano impugnabili in ultima istanza mediante ricorso al Consiglio federale o ricorso di diritto amministrativo al Tribunale federale, il diritto di ricorrere spetta ai Comuni e alle associazioni aventi un’importanza nazionale che esistano da più di dieci anni e si occupino per statuto della protezione della natura e del paesaggio, della conservazione dei monumenti storici o di scopi affini puramente ideali.
+<sup>1</sup> In quanto le decisioni dei Cantoni e le decisioni delle autorità federali siano impugnabili in ultima istanza mediante ricorso al Tribunale amministrativo federale o al Tribunale federale, il diritto di ricorrere spetta ai Comuni e alle associazioni aventi un’importanza nazionale che esistano da più di dieci anni e si occupino per statuto della protezione della natura o del paesaggio, della conservazione dei monumenti storici o di scopi affini puramente ideali.[^art_12-2]
 
 <sup>2</sup> Il Consiglio federale designa le associazioni che hanno diritto di ricorso.
 
 <sup>3</sup> I Comuni e le associazioni sono anche autorizzati:
 
 - a. ad avvalersi dei mezzi giuridici cantonali;
-- b. a presentare opposizioni e domande conformemente agli articoli 9, 35 e 55 della legge federale del 20 giugno 1930[^art_12-2] sull’espropriazione.
+- b. a presentare opposizioni e domande conformemente agli articoli 9, 35 e 55 della legge federale del 20 giugno 1930[^art_12-3] sull’espropriazione.
 
 <sup>4</sup> Il ricorso contro una decisione concernente la concessione di un sussidio federale non è ammissibile qualora la progettazione, le installazioni o gli impianti siano già stati oggetto, nell’adempimento di compiti della Confederazione, di una decisione ai sensi del capoverso 1.
 
 <sup>5</sup> Il ricorso contro una decisione concernente la concessione di un sussidio federale non è inoltre ammissibile se nel corso di una procedura cantonale relativa alla progettazione, alle installazioni o all’impianto, i Comuni e le associazioni non hanno interposto rimedi giuridici, benché ne avessero la possibilità, contro la prima decisione comunicata conformemente all’articolo 12a capoverso 1.
 
 [^art_12-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
-[^art_12-2]: RS 711 
+[^art_12-2]: Nuovo testo giusta il n. 43 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_12-3]: RS 711 
 
 ### Comunicazione della decisione e intervento
 
@@ -279,7 +281,7 @@ La Confederazione può assegnare sussidi alle associazioni di protezione della n
 Allorché un pericolo imminente minacci un sito naturale secondo l’articolo 15, un luogo storico o un monumento culturale d’importanza nazionale, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni oppure il Dipartimento federale dell’interno[^art_16-1] possono, con provvedimenti temporanei, sottoporlo alla protezione della Confederazione e far prendere le disposizioni conservative necessarie.[^art_16-2]
 
 [^art_16-1]: Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254 257; FF 1985 II 1261). 
-[^art_16-2]: La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). 
+[^art_16-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). 
 
 ### Assegnazione di sussidi
 
@@ -337,7 +339,7 @@ Il Consiglio federale fissa i casi nei quali la commissione competente può effe
 <sup>3</sup> Sentiti i Cantoni, il Consiglio federale può fissare termini per ordinare i provvedimenti protettivi. Se un Cantone, nonostante diffida, non ordina tempestivamente i provvedimenti di protezione richiesti, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni[^art_18a-2] può attuare direttamente i provvedimenti necessari e addossare al Cantone una parte adeguata dei costi.
 
 [^art_18a-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254 257; FF 1985 II 1261). 
-[^art_18a-2]: La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). 
+[^art_18a-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). 
 
 ### Biotopi d’importanza regionale e locale e compensazione ecologica
 
@@ -349,7 +351,7 @@ Il Consiglio federale fissa i casi nei quali la commissione competente può effe
 
 [^art_18b-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254 257; FF 1985 II 1261). 
 
-### Situazione dei proprietari fondiari e dei gestori
+### Situazione dei proprietari fondiari e dei
 
 #### Art. 18c[^art_18c-1] <a id="art-18c"></a>
 
@@ -375,7 +377,7 @@ Il Consiglio federale fissa i casi nei quali la commissione competente può effe
 <sup>3</sup> Per la determinazione delle indennità secondo i capoversi 1 e 2, la Confederazione tiene conto della capacità finanziaria dei Cantoni e del loro onere globale per la protezione delle zone palustri e dei biotopi.
 
 [^art_18d-1]: Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
-[^art_18d-2]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale. (art. 58, cpv. 1, LParl; RS 171.10). 
+[^art_18d-2]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 58, cpv. 1, LParl; RS 171.10). 
 
 ### Raccolta di piante selvatiche e cattura d’animali; obbligo d’un permesso
 
@@ -429,9 +431,9 @@ Per l’acclimazione di specie, sottospecie e razze animali e vegetali forestier
 
 [^art_23-1]: Nuovo testo giusta l’art. 27 n. 2 della LF del 20 giu. 1986 su la caccia e la protezione dei mammiferi e degli uccelli selvatici, in vigore dal 1° apr. 1988 (RS 922.0). 
 
-## Capo IIIa:[^capo_iiia_67-1]
+## Capo IIIa:[^capo_iiia_69-1]
 
-[^capo_iiia_67-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^capo_iiia_69-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
 
 ## Paludi e zone palustri di particolare bellezza e d’importanza nazionale 
 
@@ -479,7 +481,9 @@ La protezione delle paludi di particolare bellezza e d’importanza nazionale è
 - c. misure per proteggere l’uomo da catastrofi naturali;
 - d. gli impianti infrastrutturali occorrenti per l’applicazione delle lettere a a c.
 
-## Capo IV: Disposizioni penali
+## Capo IV:[^capo_iv_70_disposizioni_penali-1] Disposizioni penali
+
+[^capo_iv_70_disposizioni_penali-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459). 
 
 ### Delitti
 
@@ -497,7 +501,7 @@ La protezione delle paludi di particolare bellezza e d’importanza nazionale è
 [^art_24-1]: Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254 257; FF 1985 II 1261). 
 [^art_24-2]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
 [^art_24-3]: Introdotta dal n. I della LF del 24 mar. 1995 (RU 1996 214; FF 1991 III 897). Nuovo testo giusta l’art. 32 n. 4 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RS 444.1). 
-[^art_24-4]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale. (art. 58, cpv. 1, LParl; RS 171.10). 
+[^art_24-4]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 58, cpv. 1, LParl; RS 171.10). 
 [^art_24-5]: RS 210 
 [^art_24-6]: Introdotta dal n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 (RU 1997 1152 1153; FF 1995 IV 589) 
 [^art_24-7]: RS 0.453 
@@ -531,7 +535,7 @@ Sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974[^art_
 È applicabile l’articolo 58 del Codice penale svizzero[^art_24c-2] sulla confisca degli oggetti e dei vantaggi pecuniari illecitamente ottenuti.
 
 [^art_24c-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254 257; FF 1985 II 1261). 
-[^art_24c-2]: RS 311.0 
+[^art_24c-2]: RS 311.0. Ora: art. 69. 
 
 ### Azione penale
 
@@ -542,7 +546,7 @@ Sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974[^art_
 <sup>2</sup> L’Ufficio federale di veterinaria[^art_24d-2] persegue e punisce i reati di cui all’articolo 24 capoverso 1 lettera d conformemente alla legge federale del 22 marzo 1974[^art_24d-3] sul diritto penale amministrativo. Se, nel contempo, vi è infrazione doganale, l’inchiesta è condotta dall’Amministrazione delle dogane che emana anche il decreto penale con procedura abbreviata.[^art_24d-4]
 
 [^art_24d-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254 257; FF 1985 II 1261). 
-[^art_24d-2]: La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). 
+[^art_24d-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). 
 [^art_24d-3]: RS 313.0 
 [^art_24d-4]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 (RU 1997 1152 1153; FF 1995 IV 589). 
 
@@ -558,9 +562,9 @@ Indipendentemente da un procedimento penale, chiunque danneggia una rarità natu
 
 [^art_24e-1]: Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
 
-## Capo V: Organizzazione e informazione[^capo_v_organizzazione_e_informazione86-1]
+## Capo V: Organizzazione e informazione[^capo_v_organizzazione_e_informazione89-1]
 
-[^capo_v_organizzazione_e_informazione86-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155 1176; FF 1993 II 1213). 
+[^capo_v_organizzazione_e_informazione89-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155 1176; FF 1993 II 1213). 
 
 ### Organizzazione[^organizzazione-1]
 
@@ -600,19 +604,9 @@ Indipendentemente da un procedimento penale, chiunque danneggia una rarità natu
 [^art_25b-2]: RS 700 
 [^art_25b-3]: [CS 1 3; RU 1962 803, 1988 352]. Vedi ora l’art. 78 cpv. 5 della Cost. federale del 18 apr. 1999 (RS 101). 
 
-### Rimedi giuridici
-
 #### Art. 25c[^art_25c-1] <a id="art-25c"></a>
 
-<sup>1</sup> La procedura di ricorso è retta dalla legge federale del 20 dicembre 1968[^art_25c-2] sulla procedura amministrativa e da quella del 16 dicembre 1943[^art_25c-3] sull’organizzazione giudiziaria.
-
-<sup>2</sup> Le decisioni dell’UFAFP prese in applicazione della presente legge e le decisioni di terzi che svolgono compiti d’esecuzione per conto dell’UFAFP possono essere impugnate mediante ricorso presso la Commissione di ricorso del DATEC.
-
-<sup>3</sup> Prima di decidere, le autorità di ricorso di prima istanza consultano l’ufficio federale interessato.
-
-[^art_25c-1]: Introdotto dal n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RS 814.91). 
-[^art_25c-2]: RS 172.021 
-[^art_25c-3]: RS 173.110 
+[^art_25c-1]: Introdotto dal n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica (RS 814.91). Abrogato dal n. 43 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32).  
 
 ### Entrata in vigore[^entrata_in_vigore-1]
 
