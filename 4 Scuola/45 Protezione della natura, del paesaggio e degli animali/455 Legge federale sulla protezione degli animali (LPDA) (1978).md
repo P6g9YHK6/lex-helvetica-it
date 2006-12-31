@@ -3,8 +3,8 @@ sr: "455"
 title: "Legge federale del 9 marzo 1978 sulla protezione degli animali (LPDA)"
 short: "LPDA"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/562_562_562"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1981/562_562_562/20060502/it"
-version_date: "2006-05-02"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1981/562_562_562/20070101/it"
+version_date: "2007-01-01"
 type: "Legge federale"
 adopted: "1978-03-09"
 in_force_since: "1981-07-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LPDA)
 
-del 9 marzo 1978 (Stato 2  maggio 2006)
+del 9 marzo 1978 (Stato 13  giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -53,7 +53,7 @@ decreta:
 
 ## Sezione 2: Custodia degli animali[^sezione_2_custodia_degli_animali9-1]
 
-[^sezione_2_custodia_degli_animali9-1]: Poichè non si integra correttamente nella sistematica della LF del 9 mar. 1978, vedi alla fine del presente testo il tenore del nuovo art. 6 cpv. 3, già in vigore, della LF del 16 dic. 2005 sulla protezione degli animali.  
+[^sezione_2_custodia_degli_animali9-1]: Poichè non si integra correttamente nella sistematica della LF del 9 mar. 1978, vedi alla fine del presente testo il tenore del nuovo art. 6 cpv. 3, già in vigore, della LF del 16 dic. 2005 sulla protezione degli animali. 
 
 ### Art. 3 Disposizioni comuni <a id="art-3"></a>
 
@@ -89,7 +89,7 @@ Il Consiglio federale può esigere un certificato di capacità per l’esercizio
 
 ## Sezione 2a:[^sezione_2a_10_allevamento_di_animali_e_m-1] Allevamento di animali e modificazioni genetiche di
 
-[^sezione_2a_10_allevamento_di_animali_e_m-1]: Introdotta dal n. 3 dell'all. alla L del 21 mar. 2003 sull'ingegneria genetica, in vigore dal 2 mag. 2006, ad eccezione dell'art. 7b che entra in vigore più tardi (RS 814.91; RU 2006 1425). 
+[^sezione_2a_10_allevamento_di_animali_e_m-1]: Introdotta dal n. 3 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 2 mag. 2006, ad eccezione dell’art. 7b che entra in vigore più tardi (RS 814.91; RU 2006 1425). 
 
 ## animali
 
@@ -304,14 +304,9 @@ Anche se non ricorrono gli estremi della pena, l’autorità può fare divieto, 
 
 <sup>2</sup> Il ricavo della realizzazione dell’animale, dedotte le spese della procedura, spetta al proprietario.
 
-### Art. 26 Rimedi giuridici <a id="art-26"></a>
+### Art. 26[^art_26-1] <a id="art-26"></a>
 
-<sup>1</sup> Le decisioni dell’Ufficio federale di veterinaria sono impugnabili dinanzi alla commissione di ricorso DFE[^art_26-1].[^art_26-2]
-
-<sup>2</sup> Del rimanente, sono applicabili le disposizioni generali sull’amministrazione della giustizia federale.
-
-[^art_26-1]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. 
-[^art_26-2]: Nuovo testo giusta il n. 19 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1992 288; RU 1993 877 art. 2 cpv. 1; FF 1991 II 413). 
+[^art_26-1]: Abrogato dal n. 45 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32). 
 
 ### Art. 26a[^art_26a-1] Ricorso delle autorità <a id="art-26a"></a>
 
@@ -321,7 +316,9 @@ Anche se non ricorrono gli estremi della pena, l’autorità può fare divieto, 
 
 [^art_26a-1]: Introdotto dal n. I della LF del 22 mar. 1991, in vigore dal 1° dic. 1991 (RU 1991 2345 2348; FF 1990 III 1037). 
 
-## Sezione 11: Disposizioni penali
+## Sezione 11:[^sezione_11_26_disposizioni_penali-1] Disposizioni penali
+
+[^sezione_11_26_disposizioni_penali-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459). 
 
 ### Art. 27 Maltrattamento di animali <a id="art-27"></a>
 
@@ -361,15 +358,15 @@ a<sup>quater</sup>.[^art_29-3] in violazione delle prescrizioni, produce, alleva
 - b. viola le prescrizioni sul trasporto di animali (art. 10);
 - c. viola le prescrizioni concernenti gli interventi o gli esperimenti sugli animali vivi (art. 11, 13, 14, 15, 16 cpv. 2–5);
 - d. viola le prescrizioni concernenti la mattazione di animali (art. 20 e 21);
-- e. intraprende pratiche vietate di cui nell’articolo 22 capoverso 2 lettere d–h, è punito con l’arresto o la multa fino a 20000 franchi, sempreché non sia applicabile l’articolo 27. Il tentativo e la complicità sono punibili.
+- e. intraprende pratiche vietate di cui nell’articolo 22 capoverso 2 lettere d–h,
 
-Se l’autore ha agito per negligenza la pena è della multa.
+è punito con l’arresto o la multa fino a 20000 franchi, sempreché non sia applicabile l’articolo 27. Il tentativo e la complicità sono punibili. Se l’autore ha agito per negligenza la pena è della multa.
 
 <sup>2.</sup> Chiunque intenzionalmente o per negligenza contravviene altrimenti alla presente legge o alle prescrizioni emanate in virtù della stessa oppure a una singola decisione notificatagli richiamando la pena comminata dal presente articolo è punito con la multa.
 
-[^art_29-1]: Introdotta dal n. 3 dell'all. alla L del 21 mar. 2003 sull'ingegneria genetica, in vigore dal 2 mag. 2006 (RS 814.91; RU 2006 1425). 
-[^art_29-2]: Introdotta dal n. 3 dell'all. alla L del 21 mar. 2003 sull'ingegneria genetica, non ancora in vigore (RS 814.91; RU 2006 1425). 
-[^art_29-3]: Introdotta dal n. 3 dell'all. alla L del 21 mar. 2003 sull'ingegneria genetica, in vigore dal 2 mag. 2006 (RS 814.91; RU 2006 1425). 
+[^art_29-1]: Introdotta dal n. 3 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 2 mag. 2006 (RS 814.91; RU 2006 1425). 
+[^art_29-2]: Introdotta dal n. 3 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, non ancora in vigore (RS 814.91; RU 2006 1425). 
+[^art_29-3]: Introdotta dal n. 3 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 2 mag. 2006 (RS 814.91; RU 2006 1425). 
 
 ### Art. 30 Prescrizione <a id="art-30"></a>
 
@@ -389,7 +386,7 @@ La contravvenzione si prescrive in due anni, la pena per una contravvenzione in 
 
 <sup>2bis</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 2, come anche un’infrazione giusta la legge federale del 1° ottobre 1925 sulle dogane, la legge federale del 9 ottobre 1992[^art_32-5] sulle derrate alimentari, la legge del 1° luglio 1966[^art_32-6] sulle epizoozie, la legge federale del 20 giugno 1986[^art_32-7] sulla caccia o quella del 14 dicembre 1973[^art_32-8] sulla pesca, perseguibile dalla stessa autorità amministrativa della Confederazione, è applicata la pena incorsa per l’infrazione più grave; la pena può essere aumentata adeguatamente.[^art_32-9]
 
-[^art_32-1]: Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici (non pubblicato). Di tale modificazione è tenuto conto in tutto il presente testo. 
+[^art_32-1]: Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici (non pubblicato). Di tale modifica è tenuto conto in tutto il presente testo. 
 [^art_32-2]: RS 312.0 
 [^art_32-3]: RS 631.0 
 [^art_32-4]: Nuovo testo giusta l’art. 59 n. 1 della LF del 9 ott. 1992 sulle derrate alimentari, in vigore dal 1° lug. 1995 (RS 817.0). 
@@ -415,7 +412,7 @@ Gli edifici e le attrezzature destinati agli animali da reddito e autorizzati se
 
 [^art_33a-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4181 4182; FF 2002 4395). 
 
-### Art. 34 [^art_34-1] Poteri degli organi di controllo <a id="art-34"></a>
+### Art. 34[^art_34-1] Poteri degli organi di controllo <a id="art-34"></a>
 
 Le autorità incaricate dell’esecuzione della presente legge hanno accesso a locali, impianti, veicoli, oggetti e animali; in tale funzione hanno qualità di agenti della polizia giudiziaria.
 
@@ -431,7 +428,7 @@ Il Dipartimento federale dell’economia[^art_35-1] e il suo Ufficio federale di
 
 <sup>1</sup> Se l’esecuzione della presente legge richiede disposizioni cantonali completive, i Cantoni sono tenuti ad allestirle.
 
-<sup>2</sup> Le disposizioni cantonali d’esecuzione richiedono per la loro validità l’approvazione della Confederazione [^art_36-1].
+<sup>2</sup> Le disposizioni cantonali d’esecuzione richiedono per la loro validità l’approvazione della Confederazione[^art_36-1].
 
 [^art_36-1]: Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362 369; FF 1988 II 1149). 
 
@@ -439,9 +436,9 @@ Il Dipartimento federale dell’economia[^art_35-1] e il suo Ufficio federale di
 
 ### Art. 37 Abrogazione <a id="art-37"></a>
 
-È abrogato l’articolo 264 del Codice penale svizzero [^art_37-1].
+È abrogato l’articolo 264 del Codice penale svizzero[^art_37-1].
 
-[^art_37-1]: RS 311.0 
+[^art_37-1]: RS 311.0. Questo art. ha ora un nuovo testo. 
 
 ### Art. 38 Referendum ed entrata in vigore <a id="art-38"></a>
 
@@ -451,7 +448,7 @@ Il Dipartimento federale dell’economia[^art_35-1] e il suo Ufficio federale di
 
 Data dell’entrata in vigore: 1° luglio 1981[^art_38-1]
 
-[^art_38-1]: DCF del 27 mag. 1981 (RU 1981 571)  
+[^art_38-1]: DCF del 27 mag. 1981 (RU 1981 571) 
 
 ### Articolo 6 capoverso 3 della legge del 16 dicembre 2005 sulla protezione degli animali in vigore dal 2 maggio 2006[^art_6-1]  <a id="art-6"></a>
 
