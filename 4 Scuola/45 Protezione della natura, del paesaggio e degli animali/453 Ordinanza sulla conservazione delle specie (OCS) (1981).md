@@ -3,19 +3,19 @@ sr: "453"
 title: "Ordinanza del 19 agosto 1981 sulla conservazione delle specie (OCS)"
 short: "OCS"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1248_1248_1248"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1981/1248_1248_1248/20010701/it"
-version_date: "2001-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1981/1248_1248_1248/20070101/it"
+version_date: "2007-01-01"
 type: "Ordinanza del Consiglio federale"
 adopted: "1981-08-19"
 in_force_since: "1981-09-01"
 source_format: "pdf-a"
 ---
 
-# Ordinanza sulla conservazione delle specie
+# Ordinanza sulla conservazione delle specie 
 
 ## (OCS)
 
-del 19 agosto 1981 (Stato 8  maggio 2001)
+del 19 agosto 1981 (Stato 5  dicembre 2006)
 
 Il Consiglio federale svizzero,
 
@@ -23,11 +23,11 @@ vista la convenzione del 3 marzo 1973[^ocs-1] sul commercio internazionale delle
 
 ordina:
 
-[^ocs-1]: RS 0.453
-[^ocs-2]: RS 455
-[^ocs-3]: RS 922.0
-[^ocs-4]: RS 451
-[^ocs-5]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312).
+[^ocs-1]: RS 0.453 
+[^ocs-2]: RS 455 
+[^ocs-3]: RS 922.0 
+[^ocs-4]: RS 451 
+[^ocs-5]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). 
 
 ## Sezione 1: In generale
 
@@ -39,25 +39,24 @@ Campo d’applicazione
 
 - a.[^art_1-2] animali vivi e morti  di specie non addomesticate e piante;
 - b. parti facilmente identificabili di questi animali e di queste piante, come anche prodotti da essi derivati;
-- c.[^art_1-3] altre merci con giustificativo, imballaggio, marca o iscrizione da cui risulti che si tratti di parti d’animali o di prodotti di animali secondo gli allegati I a III della convenzione o di uccelli protetti in virtù della legge del 20 giugno 1986[^art_1-4] sulla caccia.
+- c.[^art_1-3] altre merci con giustificativo, imballaggio, marca o iscrizione da cui risulti che si tratti di parti d’animali o di prodotti di animali secondo gli allegati I a III della convenzione o di uccelli protetti in virtù della legge del 20 giugno 1986 sulla caccia.
 
-<sup>2</sup> Il Dipartimento federale dell’economia[^art_1-5] compila un elenco di animali, piante e prodotti giusta il capoverso 1 lettere a e b.[^art_1-6]
+<sup>2</sup> Il Dipartimento federale dell’economia[^art_1-4] compila un elenco di animali, piante e prodotti giusta il capoverso 1 lettere a e b.[^art_1-5]
 
 <sup>3</sup> La presente ordinanza non è applicabile ai prestiti, alle donazioni o agli scambi extracommerciali di materiale animale e vegetale conservato, come anche di piante vive, fra scienziati o istituti scientifici, in quanto:
 
-- a.[^art_1-7] gli uomini di scienza o gli istituti scientifici interessati siano riconosciuti dall’Ufficio federale di veterinaria (Ufficio federale) e
-- b. gli esemplari siano provvisti di un’etichetta rilasciata dall’autorità competente.[^art_1-8]
+- a.[^art_1-6] gli uomini di scienza o gli istituti scientifici interessati siano riconosciuti dall’Ufficio federale di veterinaria (Ufficio federale) e
+- b. gli esemplari siano provvisti di un’etichetta rilasciata dall’autorità competente.[^art_1-7]
 
 <sup>4</sup> Il Dipartimento federale dell’economia stabilisce le condizioni per il riconoscimento di uomini di scienza e di istituti scientifici.
 
-[^art_1-1]: Nuovo testo giusta l’art. 20 n. 1 dell’O del 29 feb. 1988 sulla caccia, in vigore dal 1° apr. 1988 (RS 922.01).
-[^art_1-2]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312).
-[^art_1-3]: Introdotta dall’art. 20 n. 1 dell’O del 29 feb. 1988 sulla caccia, in vigore dal 1° apr. 1988 (RS 922.01).
-[^art_1-4]: RS 922.0
-[^art_1-5]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modificazione è stato tenuto conto in tutto il presente testo.
-[^art_1-6]: Nuovo testo giusta l’art. 20 n. 1 dell’O del 29 feb. 1988 sulla caccia, in vigore dal 1° apr. 1988 (RS 922.01).
-[^art_1-7]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312).
-[^art_1-8]: Nuovo testo giusta il n. I dell’O del 23 mag. 1990 (RU 1990 867).
+[^art_1-1]: Nuovo testo giusta l’art. 20 n. 1 dell’O del 29 feb. 1988 sulla caccia, in vigore dal 1° apr. 1988 (RS 922.01). 
+[^art_1-2]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). 
+[^art_1-3]: Introdotta dall’art. 20 n. 1 dell’O del 29 feb. 1988 sulla caccia, in vigore dal 1° apr. 1988 (RS 922.01). 
+[^art_1-4]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modificazione è stato tenuto conto in tutto il presente testo. 
+[^art_1-5]: Nuovo testo giusta l’art. 20 n. 1 dell’O del 29 feb. 1988 sulla caccia, in vigore dal 1° apr. 1988 (RS 922.01). 
+[^art_1-6]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). 
+[^art_1-7]: Nuovo testo giusta il n. I dell’O del 23 mag. 1990 (RU 1990 867). 
 
 ### Art. 2 <a id="art-2"></a>
 
@@ -65,20 +64,19 @@ Definizioni
 
 <sup>1</sup> Nella presente ordinanza ricorrono le seguenti abbreviature:
 
-Convenzione: la convenzione sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione, conchiusa a Washington il 3 marzo 1973[^art_2-1] e ratificata dal Consiglio federale il 9 luglio 1974;
+Convenzione: la convenzione sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione, conchiusa a Washington il 3 marzo 1973 e ratificata dal Consiglio federale il 9 luglio 1974;
 
-Servizio fitosanitario: Servizio fitosanitario federale (art. 43 dell’O del 28 feb. 2001[^art_2-2] sulla protezione dei vegetali);[^art_2-3]
+Servizio fitosanitario: Servizio fitosanitario federale (art. 43 dell’O del 28 feb. 2001[^art_2-1] sulla protezione dei vegetali);[^art_2-2]
 
 Commissione scientifica: l’autorità scientifica secondo l’articolo IX paragrafo 1 lettera b della convenzione;
 
-Centro di salvaguardia: un’istituzione designata dall’Ufficio federale[^art_2-4], dove sono custoditi durevolmente animali vivi o piante confiscati.
+Centro di salvaguardia: un’istituzione designata dall’Ufficio federale[^art_2-3], dove sono custoditi durevolmente animali vivi o piante confiscati.
 
 <sup>2</sup> Del rimanente sono utilizzati i termini giusta l’articolo 1 della convenzione.
 
-[^art_2-1]: RS 0.453
-[^art_2-2]: RS 916.20
-[^art_2-3]: Nuovo testo giusta l’art. 51 n. 1 dell’O del 28 feb. 2001 sulla protezione dei vegetali, in vigore dal 1° lug. 2001 (RS 916.20).
-[^art_2-4]: Nuova espressione giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+[^art_2-1]: RS 916.20 
+[^art_2-2]: Nuovo testo giusta l’art. 51 n. 1 dell’O del 28 feb. 2001 sulla protezione dei vegetali, in vigore dal 1° lug. 2001 (RS 916.20). 
+[^art_2-3]: Nuova espressione giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). Di detta modificazione è stato tenuto conto in tutto il presente testo. 
 
 ## Sezione 2: Organizzazione
 
@@ -96,8 +94,8 @@ Organi di gestione
 
 <sup>5</sup> L’Ufficio federale[^art_3-2] può organizzare corsi d’istruzione per gli organi di controllo e, secondo il bisogno, far capo ad altri servizi.
 
-[^art_3-1]: Nuovo testo giusta l’art. 27 dell’O del 22 giu. 1998, in vigore dal 1§ ago. 1998 (RU 1998 1822).
-[^art_3-2]: Nuova espressione giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+[^art_3-1]: Nuovo testo giusta l’art. 27 dell’O del 22 giu. 1998, in vigore dal 1° ago. 1998 (RU 1998 1822). 
+[^art_3-2]: Nuova espressione giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). Di detta modificazione è stato tenuto conto in tutto il presente testo. 
 
 ### Art. 4 <a id="art-4"></a>
 
@@ -118,16 +116,15 @@ Obbligo del permesso
 - a. l’importazione, l’esportazione e la riesportazione di esemplari delle specie animali menzionate negli allegati I a III della convenzione;
 - b. l’importazione, l’esportazione e la riesportazione di esemplari delle specie vegetali menzionate nell’allegato I della convenzione;
 - c. l’esportazione e la reimportazione degli esemplari delle specie vegetali menzionate nell’allegato II della convenzione;
-- d.[^art_5-1] l’importazione, il transito, l’esportazione e la riesportazione di esemplari delle specie d’uccelli e di esemplari viventi di mammiferi protetti in virtù della legge del 20 giugno 1986[^art_5-2] sulla caccia;
-- e.[^art_5-3] l’importazione di esemplari viventi delle specie non addomesticate di mammiferi, uccelli, rettili e anfibi non menzionate negli allegati I a III della convenzione e non protette in virtù della legge sulla caccia;
-- f.[^art_5-4] il collocamento nei depositi doganali degli esemplari delle specie menzionate nell’allegato I della convenzione;
-- g.[^art_5-5] l’importazione di esemplari dei generi Cypripedium spp. e Nigritella spp. (Orchidaceae).
+- d.[^art_5-1] l’importazione, il transito, l’esportazione e la riesportazione di esemplari delle specie d’uccelli e di esemplari viventi di mammiferi protetti in virtù della legge del 20 giugno 1986 sulla caccia;
+- e.[^art_5-2] l’importazione di esemplari viventi delle specie non addomesticate di mammiferi, uccelli, rettili e anfibi non menzionate negli allegati I a III della convenzione e non protette in virtù della legge sulla caccia;
+- f.[^art_5-3] il collocamento nei depositi doganali degli esemplari delle specie menzionate nell’allegato I della convenzione;
+- g.[^art_5-4] l’importazione di esemplari dei generi Cypripedium spp. e Nigritella spp. (Orchidaceae).
 
-[^art_5-1]: Nuovo testo giusta l’art. 20 n. 1 dell’O del 29 feb. 1988 sulla caccia, in vigore dal 1° apr. 1988 (RS 922.01).
-[^art_5-2]: RS 922.0
-[^art_5-3]: Nuovo testo giusta l’art. 20 n. 1 dell’O del 29 feb. 1988 sulla caccia, in vigore dal 1° apr. 1988 (RS 922.01).
-[^art_5-4]: Introdotta dall’art. 20 n. 1 dell’O del 29 feb. 1988, in vigore dal 1° apr. 1988 (RS 922.01).
-[^art_5-5]: Introdotta dal n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312).
+[^art_5-1]: Nuovo testo giusta l’art. 20 n. 1 dell’O del 29 feb. 1988 sulla caccia, in vigore dal 1° apr. 1988 (RS 922.01). 
+[^art_5-2]: Nuovo testo giusta l’art. 20 n. 1 dell’O del 29 feb. 1988 sulla caccia, in vigore dal 1° apr. 1988 (RS 922.01). 
+[^art_5-3]: Introdotta dall’art. 20 n. 1 dell’O del 29 feb. 1988, in vigore dal 1° apr. 1988 (RS 922.01). 
+[^art_5-4]: Introdotta dal n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). 
 
 ### Art. 6 <a id="art-6"></a>
 
@@ -141,7 +138,7 @@ Rilascio dei permessi
 
 <sup>1</sup> I permessi sono rilasciati, nel caso:
 
-- a.[^art_7-2] dell’articolo 5 lettere a-c nonchè g se sono adempiuti i presupposti stabiliti nella convenzione;
+- a.[^art_7-2] dell’articolo 5 lettere a-c nonché g se sono adempiuti i presupposti stabiliti nella convenzione;
 - b. dell’articolo 5 lettere d ed e senz’altra formalità, con riserva delle limitazioni previste nell’articolo 7a capoversi 2 a 7;
 - c. dell’articolo 5 lettera f se sono adempiuti i presupposti della convenzione richiesti per l’importazione.
 
@@ -159,9 +156,9 @@ Rilascio dei permessi
 
 <sup>4</sup> Le istallazioni per la conservazione e la cura di piante e animali vivi menzionati nell’allegato I della convenzione sono controllate conformemente alle raccomandazioni della commissione scientifica.
 
-[^art_7-1]: Nuovo testo giusta l’art. 20 n. 1 dell’O del 29 feb. 1988 sulla caccia, in vigore dal 1° apr. 1988 (RS 922.01).
-[^art_7-2]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312).
-[^art_7-3]: Introdotto dal n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312).
+[^art_7-1]: Nuovo testo giusta l’art. 20 n. 1 dell’O del 29 feb. 1988 sulla caccia, in vigore dal 1° apr. 1988 (RS 922.01). 
+[^art_7-2]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). 
+[^art_7-3]: Introdotto dal n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). 
 
 ### Art. 7a[^art_7a-1] <a id="art-7a"></a>
 
@@ -186,7 +183,7 @@ Casi speciali
 - i. il succiacapre, il martin pescatore, l’upupa;
 - k. il beccofrusone, la passera solitaria, il picchio muraiolo, l’averla grigia, l’averla capirossa.
 
-<sup>5</sup> Per gli esemplari di altre specie d’uccelli protetti in virtù della legge del 20 giugno 1986[^art_7a-3] sulla caccia e per lo stambecco, s’applicano per analogia i criteri validi per le specie di cui nell’allegato II della convenzione.
+<sup>5</sup> Per gli esemplari di altre specie d’uccelli protetti in virtù della legge del 20 giugno 1986 sulla caccia e per lo stambecco, s’applicano per analogia i criteri validi per le specie di cui nell’allegato II della convenzione.
 
 <sup>6</sup> L’Ufficio federale autorizza l’importazione, per successiva messa in libertà, di animali cacciabili a condizione che:
 
@@ -196,15 +193,13 @@ Casi speciali
 - d. le condizioni di vita e le misure di protezione nella zona di messa in libertà siano tali che un effettivo cacciabile possa svilupparsi e mantenersi;
 - e. non sia pregiudicato il mantenimento della diversità delle specie.
 
-<sup>7</sup> L’importazione di animali vivi, per la cui custodia è richiesto un permesso giusta l’articolo 6 della legge del 9 marzo 1978[^art_7a-4] sulla protezione degli animali o l’articolo 10 della legge sulla caccia, è autorizzata solamente se sono adempiuti i presupposti per la loro custodia.
+<sup>7</sup> L’importazione di animali vivi, per la cui custodia è richiesto un permesso giusta l’articolo 6 della legge del 9 marzo 1978 sulla protezione degli animali o l’articolo 10 della legge sulla caccia, è autorizzata solamente se sono adempiuti i presupposti per la loro custodia.
 
-<sup>8</sup> Al momento del transito sotto controllo doganale, gli esemplari di cui agli allegati I e II della Convenzione devono essere accompagnati da un permesso d’esportazione o da un certificato corrispondente dello Stato esportatore; non è richiesta un’autorizzazione di transito secondo la presente ordinanza.[^art_7a-5]
+<sup>8</sup> Al momento del transito sotto controllo doganale, gli esemplari di cui agli allegati I e II della Convenzione devono essere accompagnati da un permesso d’esportazione o da un certificato corrispondente dello Stato esportatore; non è richiesta un’autorizzazione di transito secondo la presente ordinanza.[^art_7a-3]
 
-[^art_7a-1]: Introdotto dall’art. 20 n. 1 dell’O del 29 feb. 1988, in vigore dal 1° apr. 1988 (RS 922.01).
-[^art_7a-2]: Nuovo testo giusta il n. II dell’O del 15 dic. 1997 sulla caccia, in vigore dal 1° apr. 1998 (RU 1998 708).
-[^art_7a-3]: RS 922.0
-[^art_7a-4]: RS 455
-[^art_7a-5]: Introdotto dal n. I dell’O del 23 mag. 1990 (RU 1990 867).
+[^art_7a-1]: Introdotto dall’art. 20 n. 1 dell’O del 29 feb. 1988, in vigore dal 1° apr. 1988 (RS 922.01). 
+[^art_7a-2]: Nuovo testo giusta il n. II dell’O del 15 dic. 1997 sulla caccia, in vigore dal 1° apr. 1998 (RU 1998 708). 
+[^art_7a-3]: Introdotto dal n. I dell’O del 23 mag. 1990 (RU 1990 867). 
 
 ### Art. 8[^art_8-1] <a id="art-8"></a>
 
@@ -214,11 +209,11 @@ Permessi e certificati esteri
 
 <sup>2</sup> Al momento dell’importazione degli esemplari di cui all’articolo 5 lettera d occorre presentare certificati rilasciati dalle competenti autorità della caccia e della protezione della natura che comprovano la legalità dell’acquisto.
 
-[^art_8-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312).
+[^art_8-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). 
 
-## Sezione 4: Esecuzione all’atto dell’importazione, del transito, dell’esportazione e della riesportazione nonché nei depositi doganali[^sezione_4_esecuzione_all_atto_dell_impor-1]
+## Sezione 4: Esecuzione all’atto dell’importazione, del transito, dell’esportazione e della riesportazione nonché nei depositi doganali[^sezione_4_esecuzione_all_atto_dell_impor-1] 
 
-[^sezione_4_esecuzione_all_atto_dell_impor-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312).
+[^sezione_4_esecuzione_all_atto_dell_impor-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). 
 
 ### Art. 9 <a id="art-9"></a>
 
@@ -235,8 +230,8 @@ Gli esemplari delle specie menzionate negli allegati I a III della Convenzione p
 - a. sono presentati i permessi o certificati esteri prescritti nella convenzione e
 - b.[^art_10-2] per gli esemplari dell’allegato I, è stato accordato il permesso di cui all’articolo 5 lettera f.
 
-[^art_10-1]: Nuovo testo giusta il n. I dell’O del 23 mag. 1990 (RU 1990 867).
-[^art_10-2]: Nuovo testo giusta il n. I dell’O del 23 mag. 1990 (RU 1990 867).
+[^art_10-1]: Nuovo testo giusta il n. I dell’O del 23 mag. 1990 (RU 1990 867). 
+[^art_10-2]: Nuovo testo giusta il n. I dell’O del 23 mag. 1990 (RU 1990 867). 
 
 ### Art. 11 <a id="art-11"></a>
 
@@ -252,9 +247,9 @@ Controlli materiali[^art_11-1]
 
 <sup>3</sup> Gli organi di controllo, per l’esercizio della loro attività, hanno accesso a tutti i locali, gli impianti e i veicoli contenenti animali, vegetali o prodotti che devono essere controllati.
 
-[^art_11-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312).
-[^art_11-2]: Introdotto dal n. I dell’O del 23 mag. 1990 (RU 1990 867).
-[^art_11-3]: Introdotto dal n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312).
+[^art_11-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). 
+[^art_11-2]: Introdotto dal n. I dell’O del 23 mag. 1990 (RU 1990 867). 
+[^art_11-3]: Introdotto dal n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). 
 
 ### Art. 12 <a id="art-12"></a>
 
@@ -264,8 +259,8 @@ Compiti della persona soggetta all’obbligo della denunzia doganale[^art_12-1]
 
 <sup>2</sup> Su richiesta, quest’ultima[^art_12-2] deve mettere a disposizione gratuitamente agli organi di controllo i mezzi tecnici ausiliari o la manodopera necessari.
 
-[^art_12-1]: Nuova espressione giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). Di detta modificazione è stato tenuto conto in tutto il presente testo.
-[^art_12-2]: Nuova espressione giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312).
+[^art_12-1]: Nuova espressione giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). Di detta modificazione è stato tenuto conto in tutto il presente testo. 
+[^art_12-2]: Nuova espressione giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). 
 
 ### Art. 13[^art_13-1] <a id="art-13"></a>
 
@@ -275,7 +270,7 @@ Controlli formali
 
 <sup>2</sup> Su richiesta della persona soggetta all’obbligo della denunzia doganale, gli organi doganali attestano l’esportazione o la riesportazione apponendo il timbro ufficiale sui documenti d’esportazione o di riesportazione.
 
-[^art_13-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312).
+[^art_13-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). 
 
 ### Art. 14[^art_14-1] <a id="art-14"></a>
 
@@ -283,7 +278,7 @@ Periti
 
 Gli organi di controllo, se sono in dubbio circa l’ammissibilità di un invio, informano l’Ufficio federale. Questo designa dei periti per i relativi chiarimenti.
 
-[^art_14-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312).
+[^art_14-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). 
 
 ### Art. 15 <a id="art-15"></a>
 
@@ -299,7 +294,7 @@ Contestazioni
 
 <sup>2</sup> Gli organi di controllo certificano la contestazione alla persona soggetta all’obbligo della denunzia doganale.
 
-[^art_16-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312).
+[^art_16-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). 
 
 ### Art. 17[^art_17-1] <a id="art-17"></a>
 
@@ -307,15 +302,15 @@ Rinvio, sequestro
 
 <sup>1</sup> Gli organi di controllo respingono gli invii contestati all’atto dell’importazione, dell’esportazione, del transito o della riesportazione.
 
-<sup>2</sup> Gli invii sono sequestrati all’atto dell’importazione, dell’esportazione, del transito o della riesportazione se:
+<sup>2</sup> Gli invii sono sequestrati all’atto dell’importazione, dell’esportazione, del transito o della riesportazione se: a. un rinvio al mittente non è possibile;
 
-- a. un rinvio al mittente non è possibile; b. un rinvio è inammissibile per motivi inerenti alla protezione degli animali;
+- b. un rinvio è inammissibile per motivi inerenti alla protezione degli animali;
 - c. esiste il fondato sospetto che vi siano esemplari illegalmente in commercio;
 - d. al momento del transito mancano i documenti d’accompagnamento (art. 7a cpv. 8).
 
 <sup>3</sup> Gli invii contestati nei depositi doganali vengono sequestrati oppure ritrasferiti all’estero conformemente alle istruzioni degli organi di controllo.
 
-[^art_17-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312).
+[^art_17-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). 
 
 ### Art. 18[^art_18-1] <a id="art-18"></a>
 
@@ -327,7 +322,7 @@ Confisca
 
 <sup>3</sup> Gli esemplari confiscati, previa consultazione del Paese d’esportazione, vengono rispediti allo stesso a sue spese, oppure trasferiti in un centro di protezione o in un altro luogo che l’Ufficio federale ritiene adeguato e conforme ai fini della convenzione.
 
-[^art_18-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312).
+[^art_18-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). 
 
 ### Art. 19 <a id="art-19"></a>
 
@@ -335,9 +330,9 @@ Animali morti
 
 L’Ufficio dispone degli animali morti che costituiscono parte di un invio importato illecitamente o cosa senza padrone.
 
-## Sezione 5:[^sezione_5_47_esecuzione_all_interno_del_-1] Esecuzione all’interno del Paese
+## Sezione 5:[^sezione_5_42_esecuzione_all_interno_del_-1] Esecuzione all’interno del Paese
 
-[^sezione_5_47_esecuzione_all_interno_del_-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312).
+[^sezione_5_42_esecuzione_all_interno_del_-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). 
 
 ### Art. 20 <a id="art-20"></a>
 
@@ -357,28 +352,25 @@ Misure
 
 <sup>2</sup> Se, entro tale termine, i documenti richiesti  non vengono prodotti e la prova dell’acquisto legale non viene presentata, l’Ufficio federale confisca gli esemplari. Se le circostanze lo giustificano, il termine può essere prorogato.
 
-## Sezione 6: Protezione giuridica
+## Sezione 6: Opposizione[^sezione_6_opposizione43-1]
+
+[^sezione_6_opposizione43-1]: Nuovo testo giusta il n. II 33 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705). 
 
 ### Art. 21[^art_21-1] <a id="art-21"></a>
 
-Opposizione
+…[^art_21-2]
 
 <sup>1</sup> Contro la decisione degli organi di controllo, la persona soggetta all’obbligo della denunzia doganale o l’importatore dell’invio contestato ha il diritto di muovere opposizione, per scritto, all’Ufficio federale al più tardi il giorno lavorativo successivo a quello della notifica del motivo della contestazione.
 
-<sup>2</sup> L’opposizione non ha effetto sospensivo, a meno che esso venga riconosciuto dall’Ufficio federale, a domanda dell’opponente. Del rimanente, alla procedura d’opposizione è applicabile per analogia la legge federale sulla procedura amministrativa[^art_21-2].
+<sup>2</sup> L’opposizione non ha effetto sospensivo, a meno che esso venga riconosciuto dall’Ufficio federale, a domanda dell’opponente. Del rimanente, alla procedura d’opposizione è applicabile per analogia la legge federale del 20 dicembre 1968[^art_21-3] sulla procedura amministrativa.
 
-[^art_21-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312).
-[^art_21-2]: RS 172.021
+[^art_21-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). 
+[^art_21-2]: Abrogata dal n. II 33 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705). 
+[^art_21-3]: RS 172.021 
 
-### Art. 22 <a id="art-22"></a>
+### Art. 22[^art_22-1] <a id="art-22"></a>
 
-Ricorso
-
-<sup>1</sup> Le decisioni sull’opposizione e le decisioni di prima istanza dell’Ufficio federale possono essere impugnate con ricorso alla Commissione di ricorso DFE.[^art_22-1]
-
-<sup>2</sup> Del rimanente sono applicabili le disposizioni generali della giurisdizione federale.
-
-[^art_22-1]: Nuovo testo giusta il n. 11 dell’all. n. 3 dell’O del 3 feb. 1993 concernente l’organizzazione e la procedura delle commissioni federali di ricorso e di arbitrato, in vigore dal 1° gen. 1994 (RS 173.31).
+[^art_22-1]: Abrogato dal n. II 33 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705). 
 
 ## Sezione 7: Disposizioni penali
 
@@ -388,8 +380,8 @@ Ricorso
 
 <sup>2</sup> L’Amministrazione delle dogane esegue le decisioni penali su infrazioni giudicate dall’Ufficio federale e la cui istruzione è assicurata dagli organi doganali.
 
-[^art_23-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312).
-[^art_23-2]: RS 631.0
+[^art_23-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). 
+[^art_23-2]: RS 631.0  
 
 ## Sezione 8: Disposizioni finali
 
@@ -401,8 +393,8 @@ Nell’allegato II dell’ordinanza del 5 marzo 1962[^art_24-2] sulla protezione
 
 …
 
-[^art_24-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312).
-[^art_24-2]: [RU 1962 202 801, 1968 1453 n. II cpv. 2 n. 9, 1972 2700, 1974 1227, 1977 931, 1979 750, 1982 1508, 1984 298, 1985 670 n. I 9, 1986 1420, 1989 86 300, 1990 770, 1993 104 art. 43 n. 1, 1995 2006 4932 art. 3 n. 16 5627, 1997 1219, 1999 303 n. I 15, 2000 312 n. I art. 24. RU 2001 1191 art. 50 n 1]
+[^art_24-1]: Nuovo testo giusta il n. I dell’O del 20 dic. 1999, in vigore dal 1° apr. 2000 (RU 2000 312). 
+[^art_24-2]: [RU 1962 202 801, 1968 1453 n. II cpv. 2 n. 9, 1972 2700, 1974 1227, 1977 931, 1979 750, 1982 1508, 1984 298, 1985 670 n. I 9, 1986 1420, 1989 86 300, 1990 770, 1993 104 art. 43 n. 1, 1995 2006 4932 art. 3 n. 16 5627, 1997 1219, 1999 303 n. I 15, 2000 312 n. I art. 24. RU 2001 1191 art. 50 n 1] 
 
 ### Art. 25 <a id="art-25"></a>
 
@@ -418,7 +410,7 @@ La presente ordinanza entra in vigore il 1° settembre 1981. Allegato
 
 ## Elenco
 
-## delle specie animali protette mediante iscrizione nell’allegato I della convenzione sulla conservazione delle specie, la cui sopravvivenza dipende essenzialmente dalla tenuta in cattività e il cui commercio è limitato, giusta l’articolo III della convenzione sulla conservazione delle specie
+## delle specie animali protette mediante iscrizione nell’allegato I della convenzione sulla conservazione delle specie, la cui sopravvivenza dipende essenzialmente dalla tenuta in cattività e il cui commercio è limitato, giusta l’articolo III della convenzione sulla conservazione delle specie 
 
 del 3 dicembre 1981
 
