@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [632.10](632.10%20Legge%20sulla%20tariffa%20delle%20dogane%20%28LTD%29.md) | Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD) | LTD | 1988-01-01 | 2007-01-01 ([RU 2006 2995](https://fedlex.data.admin.ch/eli/oc/2006/464)) |
 | [632.104](632.104%20Ordinanza%20sull%27entrata%20in%20vigore%20delle%20aliquote%20di%20dazio%20della%20tariffa%20generale%20convenute%E2%80%A6.md) | Ordinanza del 7 dicembre 1998 sull'entrata in vigore delle aliquote di dazio della tariffa generale convenute nell'ambito dell'Accordo OMC |  | 1999-01-01 | 2002-01-01 ([RU 2001 2409](https://fedlex.data.admin.ch/eli/oc/2001/347)) |
 | [632.110.411](632.110.411%20Ordinanza%20concernente%20l%27importazione%20e%20l%27esportazione%20di%20formaggio%20con%20la%20Comunit%C3%A0%20europea%E2%80%A6.md) | Ordinanza dell' 8 marzo 2002 concernente l'importazione e l'esportazione di formaggio tra la Svizzera e la Comunità europea (Ordinanza sul commercio di formaggio con la CE) |  | 2002-06-01 | 2006-06-01 ([RU 2006 1131](https://fedlex.data.admin.ch/eli/oc/2006/198)) |
+| [632.111.72](632.111.72%20Legge%20federale%20su%20l%27importazione%20e%20l%27esportazione%20dei%20prodotti%20agricoli%20trasformati.md) | Legge federale del 13 dicembre 1974 su l'importazione e l'esportazione dei prodotti agricoli trasformati |  | 1976-06-01 | 2007-01-01 ([RU 2006 4097](https://fedlex.data.admin.ch/eli/oc/2006/599)) |
 | [632.111.722](632.111.722%20Ordinanza%20concernente%20gli%20elementi%20di%20protezione%20industriale%20e%20gli%20elementi%20mobili%20applicabili%E2%80%A6.md) | Ordinanza del 22 dicembre 2004 concernente gli elementi di protezione industriale e gli elementi mobili applicabili all'importazione di prodotti agricoli trasformati |  | 2005-02-01 | 2006-08-01 ([RU 2006 2861](https://fedlex.data.admin.ch/eli/oc/2006/438)) |
 | [632.111.722.1](632.111.722.1%20Ordinanza%20del%20DFF%20concernente%20gli%20elementi%20mobili%20applicabili%20all%27importazione%20di%20prodotti%20agricoli%E2%80%A6.md) | Ordinanza del DFF del 27 gennaio 2005 concernente gli elementi mobili applicabili all'importazione di prodotti agricoli trasformati |  | 2005-02-01 | 2006-08-01 ([RU 2006 2941](https://fedlex.data.admin.ch/eli/oc/2006/448)) |
 | [632.111.723](632.111.723%20Ordinanza%20concernente%20i%20contributi%20all%27esportazione%20di%20prodotti%20agricoli%20trasformati%20%28Ordinanza%20sui%E2%80%A6.md) | Ordinanza del 22 dicembre 2004 concernente i contributi all'esportazione di prodotti agricoli trasformati (Ordinanza sui contributi all'esportazione) |  | 2005-02-01 | 2006-04-01 ([RU 2006 867](https://fedlex.data.admin.ch/eli/oc/2006/151)) |
