@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [941.20](941.20%20Legge%20federale%20sulla%20metrologia%20%281977%29.md) | Legge federale del 9 giugno 1977 sulla metrologia |  | 1978-01-01 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [941.201](941.201%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20della%20lunghezza%20%28OSML%29.md) | Ordinanza del DFGP del 19 marzo 2006 sugli strumenti di misurazione della lunghezza (OSML) | OSML | 2006-10-30 | 2006-10-30 ([RU 2006 1433](https://fedlex.data.admin.ch/eli/oc/2006/244)) |
 | [941.210](941.210%20Ordinanza%20sugli%20strumenti%20di%20misurazione%20%28OStrM%29.md) | Ordinanza del 15 febbraio 2006 sugli strumenti di misurazione (OStrM) | OStrM | 2006-10-30 | 2006-10-30 ([RU 2006 1453](https://fedlex.data.admin.ch/eli/oc/2006/245)) |
 | [941.211](941.211%20Ordinanza%20del%20DFGP%20sulle%20misure%20di%20volume.md) | Ordinanza del DFGP del 19 marzo 2006 sulle misure di volume |  | 2006-10-30 | 2006-10-30 ([RU 2006 1525](https://fedlex.data.admin.ch/eli/oc/2006/246)) |
