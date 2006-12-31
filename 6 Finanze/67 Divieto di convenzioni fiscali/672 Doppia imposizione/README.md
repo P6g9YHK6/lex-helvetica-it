@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -16,4 +16,5 @@
 | [672.913.610](672.913.610%20Ordinanza%20concernente%20la%20convenzione%20germano-svizzera%20di%20doppia%20imposizione.md) | Ordinanza del 30 aprile 2003 concernente la convenzione germano-svizzera di doppia imposizione |  | 2003-07-01 | 2005-01-01 ([RU 2005 19](https://fedlex.data.admin.ch/eli/oc/2005/7)) |
 | [672.916.31](672.916.31%20Ordinanza%20sulla%20convenzione%20con%20la%20Repubblica%20d%27Austria%20intesa%20a%20evitare%E2%80%A6%20%28Imposizione%20dei%20confinanti%29.md) | Ordinanza del 18 dicembre 1974 sulla convenzione tra la Confederazione Svizzera e la Repubblica d'Austria intesa a evitare i casi di doppia imposizione in materia d'imposta sul reddito e sulla sostanza (Imposizione dei confinanti) |  | 1975-01-01 | 1975-01-01 ([RU 1974 2131](https://fedlex.data.admin.ch/eli/oc/1974/2131_2131_2131)) |
 | [672.933.61](672.933.61%20Ordinanza%20concernente%20la%20convenzione%20svizzero-americana%20di%20doppia%20imposizione.md) | Ordinanza del 15 giugno 1998 concernente la convenzione svizzero-americana di doppia imposizione |  | 1998-02-01 | 2005-01-01 ([RU 2005 23](https://fedlex.data.admin.ch/eli/oc/2005/8)) |
+| [672.934.51](672.934.51%20Ordinanza%20concernente%20la%20convenzione%20svizzero-finlandese%20di%20doppia%20imposizione.md) | Ordinanza del 23 agosto 2006 concernente la convenzione svizzero-finlandese di doppia imposizione |  | 2007-01-01 | 2007-01-01 ([RU 2006 3931](https://fedlex.data.admin.ch/eli/oc/2006/590)) |
 | [672.959.81](672.959.81%20Ordinanza%20concernente%20la%20convenzione%20svizzero-norvegese%20di%20doppia%20imposizione.md) | Ordinanza del 19 ottobre 2005 concernente la convenzione svizzero-norvegese di doppia imposizione |  | 2006-01-01 | 2006-01-01 ([RU 2005 4915](https://fedlex.data.admin.ch/eli/oc/2005/662)) |
