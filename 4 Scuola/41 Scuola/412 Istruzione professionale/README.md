@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
+![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
 
 ## Atti
 
@@ -21,6 +21,7 @@
 | [412.101.220.09](412.101.220.09%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Impiegata%20d%E2%80%99economia%20domestica-Impiegato%20d%E2%80%99economia%E2%80%A6.md) | Ordinanza sulla formazione professionale di base Impiegata d’economia domestica/ Impiegato d’economia domestica |  | 2005-01-01 | 2005-01-01 ([RU 2005 1097](https://fedlex.data.admin.ch/eli/oc/2005/144)) |
 | [412.101.220.10](412.101.220.10%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Informatica-Informatico.md) | Ordinanza sulla formazione professionale di base Informatica/Informatico |  | 2005-01-01 | 2005-01-01 ([RU 2005 1589](https://fedlex.data.admin.ch/eli/oc/2005/242)) |
 | [412.101.220.11](412.101.220.11%20Ordinanza%20dell%27UFFT%20d%27abrogazione%20del%20regolamento%20concernente%20il%20tirocinio%20e%20l%27esame%20finale%E2%80%A6.md) | Ordinanza dell'UFFT del 30 marzo 2005 d'abrogazione del regolamento concernente il tirocinio e l'esame finale di tirocinio dei borsettai e del relativo programma d'insegnamento professionale |  | 2006-01-01 | 2006-01-01 ([RU 2005 2249](https://fedlex.data.admin.ch/eli/oc/2005/381)) |
+| [412.101.220.12](412.101.220.12%20Ordinanza%20dell%27UFFT%20del%20d%27abrogazione%20del%20regolamento%20concernente%20il%20tirocinio%20e%20l%27esame%20finale%E2%80%A6.md) | Ordinanza dell'UFFT del del 30 marzo 2005 d'abrogazione del regolamento concernente il tirocinio e l'esame finale di tirocinio degli agenti tecnici delle calzature e del relativo programma d'insegnamento professionale |  | 2007-01-01 | 2007-01-01 ([RU 2005 2251](https://fedlex.data.admin.ch/eli/oc/2005/382)) |
 | [412.101.220.14](412.101.220.14%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Operatrice%20socioassistenziale-Operatore%E2%80%A6.md) | Ordinanza sulla formazione professionale di base Operatrice socioassistenziale/Operatore socioassistenziale |  | 2005-07-01 | 2005-07-01 ([RU 2005 2913](https://fedlex.data.admin.ch/eli/oc/2005/476)) |
 | [412.101.220.15](412.101.220.15%20Ordinanza%20dell%27UFFT%20sulla%20formazione%20professionale%20di%20base%20Podologa-Podologo.md) | Ordinanza dell'UFFT del 13 maggio 2005 sulla formazione professionale di base Podologa/Podologo |  | 2005-06-01 | 2005-06-01 ([RU 2005 2915](https://fedlex.data.admin.ch/eli/oc/2005/477)) |
 | [412.101.220.16](412.101.220.16%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Carrozziera%20lattoniera-Carrozziere%20lattoniere.md) | Ordinanza sulla formazione professionale di base Carrozziera lattoniera/Carrozziere lattoniere |  | 2006-01-01 | 2006-01-01 ([RU 2005 3351](https://fedlex.data.admin.ch/eli/oc/2005/487)) |
