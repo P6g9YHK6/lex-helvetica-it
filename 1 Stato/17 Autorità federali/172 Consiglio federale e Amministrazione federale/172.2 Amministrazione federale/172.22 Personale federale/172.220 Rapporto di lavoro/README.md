@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
+![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
 
 ## Atti
 
@@ -16,7 +16,6 @@
 | [172.220.111.31](172.220.111.31%20Ordinanza%20del%20DFF%20concernente%20l%27ordinanza%20sul%20personale%20federale%20%28O-OPers%29.md) | Ordinanza del DFF del 6 dicembre 2001 concernente l'ordinanza sul personale federale (O-OPers) | O-OPers | 2002-01-01 | 2006-01-01 ([RU 2006 17](https://fedlex.data.admin.ch/eli/oc/2006/7)) |
 | [172.220.111.310.1](172.220.111.310.1%20Ordinanza%20del%20DFAE%20sulle%20prestazioni%20accordate%20agli%20impiegati%20dell%27Amministrazione%20federale%20in%20vista%E2%80%A6.md) | Ordinanza del DFAE dell' 8 marzo 2002 sulle prestazioni accordate agli impiegati dell'Amministrazione federale in vista della loro assunzione da parte di organizzazioni internazionali |  | 2002-01-01 | 2002-01-01 ([RU 2002 1890](https://fedlex.data.admin.ch/eli/oc/2002/278)) |
 | [172.220.111.310.2](172.220.111.310.2%20Ordinanza%20del%20DDPS%20concernente%20il%20personale%20militare%20%28OPers%20mil%29.md) | Ordinanza del DDPS del 9 dicembre 2003 concernente il personale militare (OPers mil) | OPers mil | 2004-01-01 | 2007-01-01 ([RU 2006 5273](https://fedlex.data.admin.ch/eli/oc/2006/797)) |
-| [172.220.111.310.3](172.220.111.310.3%20Ordinanza%20del%20DFF%20concernente%20i%20mutui%20ipotecari%20agevolati%20tramite%E2%80%A6%20%28Ordinanza%20sui%20mutui%20ipotecari%20DFF%29.md) | Ordinanza del DFF del 10 dicembre 2001 concernente i mutui ipotecari agevolati tramite il patrimonio di PUBLICA (Ordinanza sui mutui ipotecari DFF) |  | 2002-01-01 | 2006-01-01 ([RU 2005 2321](https://fedlex.data.admin.ch/eli/oc/2005/392)) |
 | [172.220.111.342.1](172.220.111.342.1%20Ordinanza%20del%20DDPS%20sulle%20indennit%C3%A0%20per%20il%20servizio%20di%20volo%20e%20il%20servizio%20di%20lancio%20con%20il%20paracadute%E2%80%A6.md) | Ordinanza del DDPS del 15 maggio 2003 sulle indennità per il servizio di volo e il servizio di lancio con il paracadute del DDPS (Ordinanza sulle indennità di volo del DDPS) |  | 2003-06-01 | 2005-01-01 ([RU 2004 5009](https://fedlex.data.admin.ch/eli/oc/2004/764)) |
 | [172.220.111.342.2](172.220.111.342.2%20Ordinanza%20del%20DDPS%20concernente%20le%20misure%20salariali%20a%20favore%20del%20personale%20militare%20negli%20anni%E2%80%A6.md) | Ordinanza del DDPS dell' 11 novembre 2005 concernente le misure salariali a favore del personale militare negli anni 20062010 |  | 2006-01-01 | 2006-01-01 ([RU 2005 5603](https://fedlex.data.admin.ch/eli/oc/2005/763)) |
 | [172.220.111.342.3](172.220.111.342.3%20Ordinanza%20del%20DDPS%20sull%27indennizzo%20dei%20servizi%20pompieri%20di%20stabilimento%20degli%20impiegati%20del%20DDPS.md) | Ordinanza del DDPS del 5 settembre 2006 sull'indennizzo dei servizi pompieri di stabilimento degli impiegati del DDPS |  | 2006-10-01 | 2006-10-01 ([RU 2006 3855](https://fedlex.data.admin.ch/eli/oc/2006/574)) |
