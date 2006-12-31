@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
+![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
 
 ## Atti
 
@@ -34,7 +34,6 @@
 | [412.101.241](412.101.241%20Ordinanza%20dell%E2%80%99UFFT%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza dell’UFFT sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DFE%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%20di%20formazione%E2%80%A6.md) | Ordinanza del DFE concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori |  | 2005-04-01 | 2005-04-01 ([RU 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale.md) | Ordinanza del 30 novembre 1998 sulla maturità professionale |  | 1999-01-01 | 2005-01-01 ([RU 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
-| [412.104.7](412.104.7%20Ordinanza%20concernente%20l%27Istituto%20pedagogico%20svizzero%20di%20formazione%20professionale.md) | Ordinanza del 7 settembre 1983 concernente l'Istituto pedagogico svizzero di formazione professionale |  | 1983-10-01 | 2006-08-01 ([RU 2006 2639](https://fedlex.data.admin.ch/eli/oc/2006/404)) |
 | [412.106.1](412.106.1%20Ordinanza%20sull%27Istituto%20universitario%20federale%20per%20la%20formazione%20professionale%20%28Ordinanza%20IUFFP%29.md) | Ordinanza del 14 settembre 2005 sull'Istituto universitario federale per la formazione professionale (Ordinanza IUFFP) |  | 2005-09-30 | 2006-10-01 ([RU 2005 4607](https://fedlex.data.admin.ch/eli/oc/2005/600)) |
 | [412.106.12](412.106.12%20Regolamento%20del%20Consiglio%20dello%20IUFFP%20su%20offerte%20di%20formazione%2C%20titoli%E2%80%A6%20%28Regolamento%20degli%20studi%20IUFFP%29.md) | Regolamento del Consiglio dello IUFFP del 22 settembre 2006 su offerte di formazione, titoli e disciplina dell'Istituto universitario federale per la formazione professionale (Regolamento degli studi IUFFP) |  | 2006-10-01 | 2006-10-01 ([RU 2006 4261](https://fedlex.data.admin.ch/eli/oc/2006/649)) |
 | [412.109.3](412.109.3%20Ordinanza%20sugli%20emolumenti%20riguardanti%20il%20campo%20d%E2%80%99attivit%C3%A0%20dell%E2%80%99Ufficio%20federale%20della%20formazione%E2%80%A6.md) | Ordinanza sugli emolumenti riguardanti il campo d’attività dell’Ufficio federale della formazione professionale e della tecnologia (Ordinanza sugli emolumenti UFFT, OEm-UFFT) | OEm-UFFT | 2006-08-01 | 2006-08-01 ([RU 2006 2639](https://fedlex.data.admin.ch/eli/oc/2006/404)) |
