@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [872.100](872.100%20Legge%20sull%27assistenza%20e%20cura%20a%20domicilio%20%28LACD%29.md) | Legge sull'assistenza e cura a domicilio | LACD | 2006-01-01 | 2006-01-01 |
+| [872.100](872.100%20Legge%20sull%27assistenza%20e%20cura%20a%20domicilio%20%28LACD%29.md) | Legge sull'assistenza e cura a domicilio | LACD | 2006-01-01 | 2007-01-01 |
 | [872.110](872.110%20Regolamento%20d%E2%80%99%20applicazione%20della%20Legge%20sull%E2%80%99%20assistenza%20e%20cura%20a%20domicilio.md) | Regolamento d’ applicazione della Legge sull’ assistenza e cura a domicilio del 16 dicembre 1997 |  | 2002-03-15 | 2002-03-15 |
 | [872.130](872.130%20Decreto%20esecutivo%20concernente%20la%20definizione%20dei%20comprensori%20di%20attivit%C3%A0%20dei%20servizi%E2%80%A6%20%28SACD%29.md) | Decreto esecutivo concernente la definizione dei comprensori di attività dei servizi di assistenza e cura a domicilio (SACD) |  | 2004-04-05 | 2004-04-05 |
 | [872.151](872.151%20Aiuti%20diretti%20Direttive%20concernenti%20le%20prestazioni%20cantonali%20per%20il%20mantenimento%20a%20domicilio%E2%80%A6.md) | Aiuti diretti Direttive concernenti le prestazioni cantonali per il mantenimento a domicilio di persone anziane o invalide non autosufficienti |  | 2006-12-12 | 2006-12-12 |
