@@ -2,41 +2,37 @@
 sr: "371"
 title: "Legge federale del 20 giugno 2003 sull'annullamento delle sentenze penali pronunciate contro persone che, al tempo del nazionalsocialismo, hanno aiutato i profughi"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/633"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/633/20040101/it"
-version_date: "2004-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/633/20070101/it"
+version_date: "2007-01-01"
 type: "Legge federale"
 adopted: "2003-06-20"
 in_force_since: "2004-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Legge federale sull’annullamento delle sentenze penali pronunciate contro persone che, al tempo del nazionalsocialismo, hanno aiutato i profughi 
+# Legge federale sull’annullamento delle sentenze penali pronunciate contro persone che, al tempo del nazionalsocialismo, hanno aiutato i profughi
 
 del 20 giugno 2003 (Stato 1° gennaio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 60 capoverso 1 e 121 capoverso 1 della Costituzione federale[^preamble-1]; visto il rapporto della Commissione degli affari giuridici del Consiglio nazionale del 29 ottobre 2002[^preamble-2]; visto il parere del Consiglio federale del 9 dicembre 2002[^preamble-3],
+visti gli articoli 60 capoverso 1 e 121 capoverso 1 della Costituzione federale[^preamble-1]; <br>visto il rapporto della Commissione degli affari giuridici del Consiglio nazionale <br>del 29 ottobre 2002[^preamble-2]; <br>visto il parere del Consiglio federale del 9 dicembre 2002[^preamble-3],
 
 decreta:
 
-[^preamble-1]: RS 101 
-[^preamble-2]: FF 2002 6934 
-[^preamble-3]: FF 2003 425 
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [FF **2002** 6934](https://fedlex.data.admin.ch/eli/fga/2002/1251)
+[^preamble-3]: [FF **2003** 425](https://fedlex.data.admin.ch/eli/fga/2003/92)
 
 ## Sezione 1: Disposizioni generali
 
-### Art. 1 <a id="art-1"></a>
-
-Oggetto e scopo
+### Art. 1 Oggetto e scopo <a id="art-1"></a>
 
 <sup>1</sup> La presente legge disciplina l’annullamento delle sentenze penali pronunciate nei confronti di persone che, al tempo del nazionalsocialismo, hanno aiutato i profughi e la riabilitazione di queste persone.
 
 <sup>2</sup> Essa persegue l’annullamento di sentenze penali oggi ritenute una grave offesa al senso di giustizia.
 
-### Art. 2 <a id="art-2"></a>
-
-Definizione
+### Art. 2 Definizione <a id="art-2"></a>
 
 <sup>1</sup> Ai sensi della presente legge sono persone che hanno aiutato i profughi coloro che sono stati condannati perché, al tempo del nazionalsocialismo, hanno aiutato i perseguitati a fuggire oppure hanno dato ospitalità ai profughi senza comunicarlo alle autorità.
 
@@ -44,76 +40,58 @@ Definizione
 
 ## Sezione 2: Annullamento delle sentenze penali e riabilitazione
 
-### Art. 3 <a id="art-3"></a>
-
-Annullamento delle sentenze penali
+### Art. 3 Annullamento delle sentenze penali <a id="art-3"></a>
 
 Tutte le sentenze passate in giudicato pronunciate dalla giustizia militare o dai tribunali penali federali o cantonali ordinari contro persone che hanno aiutato i profughi ai sensi degli articoli 1 e 2 sono annullate.
 
-### Art. 4 <a id="art-4"></a>
-
-Riabilitazione
+### Art. 4 Riabilitazione <a id="art-4"></a>
 
 Tutte le persone che hanno aiutato i profughi ai sensi degli articoli 1 e 2 sono pienamente riabilitate.
 
-### Art. 5 <a id="art-5"></a>
-
-Concorso di reati
+### Art. 5 Concorso di reati <a id="art-5"></a>
 
 L’annullamento riguarda anche le sentenze di condanna concernenti nel contempo altri reati che in base a un apprezzamento generale risultano d’importanza secondaria.
 
 ## Sezione 3: Commissione di riabilitazione
 
-### Art. 6 <a id="art-6"></a>
-
-Commissione delle grazie[^art_6-1] quale Commissione di riabilitazione
+### Art. 6 Commissione delle grazie[^art_6-1] quale Commissione di riabilitazione <a id="art-6"></a>
 
 <sup>1</sup> La Commissione delle grazie dell’Assemblea federale[^art_6-2] (Commissione) funge da Commissione di riabilitazione e in tale veste esamina e decide, a domanda o d’ufficio, se una data sentenza penale rientra nel campo d’applicazione degli articoli 1 e 2.
 
 <sup>2</sup> Per quanto necessario, la Commissione può disciplinare altri particolari della procedura.
 
-[^art_6-1]: Ora: Commissione delle grazie e dei conflitti di competenza. 
-[^art_6-2]: Ora: Commissione delle grazie e dei conflitti di competenza. 
+[^art_6-1]: Ora: Commissione delle grazie e dei conflitti di competenza.
+[^art_6-2]: Ora: Commissione delle grazie e dei conflitti di competenza.
 
-### Art. 7 <a id="art-7"></a>
-
-Domanda
+### Art. 7 Domanda <a id="art-7"></a>
 
 <sup>1</sup> La domanda di accertamento che una data sentenza penale è annullata va presentata alla Commissione.
 
 <sup>2</sup> Possono presentare la domanda:
 
 - a. la persona condannata o, dopo la sua morte, un suo congiunto (art. 110 n. 1[^art_7-1] CP[^art_7-2]);
-- b. un’organizzazione con sede in Svizzera, in mano preponderantemente svizzera e dedita alla difesa dei diritti dell’uomo o alla rivisitazione della storia svizzera al tempo del nazionalsocialismo. Annullamento delle sentenze penali
+- b. un’organizzazione con sede in Svizzera, in mano preponderantemente svizzera e dedita alla difesa dei diritti dell’uomo o alla rivisitazione della storia svizzera al tempo del nazionalsocialismo.
 
 <sup>3</sup> Un’organizzazione non può però presentare la domanda contro la volontà della persona condannata o, dopo la sua morte, contro la volontà di un suo congiunto.
 
-[^art_7-1]: Nuovo testo giusta l'art. 334 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459). 
-[^art_7-2]: RS 311.0 
+[^art_7-1]: Nuovo testo giusta l’art. 334 del Codice penale ([RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 ([RU **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549)).
+[^art_7-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
-### Art. 8 <a id="art-8"></a>
-
-Termine
+### Art. 8 Termine <a id="art-8ter"></a>
 
 <sup>1</sup> Le domande devono essere presentate entro cinque anni dall’entrata in vigore della presente legge.
 
 <sup>2</sup> La Commissione può esaminare anche domande tardive, presentate nei tre anni successivi, se il ritardo è dovuto a motivi scusabili.
 
-### Art. 9 <a id="art-9"></a>
-
-Non entrata in materia
+### Art. 9 Non entrata in materia <a id="art-9"></a>
 
 È negata l’entrata in materia su sentenze che non possono più essere reperite senza l’impiego di mezzi sproporzionati.
 
-### Art. 10 <a id="art-10"></a>
-
-Accertamento dei fatti
+### Art. 10 Accertamento dei fatti <a id="art-10"></a>
 
 Se necessario la Commissione collabora all’accertamento dei fatti.
 
-### Art. 11 <a id="art-11"></a>
-
-Decisione
+### Art. 11 Decisione <a id="art-11"></a>
 
 <sup>1</sup> La Commissione decide secondo il diritto e l’equità e prendendo in considerazione le circostanze particolari del singolo caso.
 
@@ -121,9 +99,7 @@ Decisione
 
 <sup>3</sup> Le decisioni della Commissione sono di ultima istanza.
 
-### Art. 12 <a id="art-12"></a>
-
-Costi di procedura
+### Art. 12 Costi di procedura <a id="art-12"></a>
 
 La procedura davanti alla Commissione è gratuita.
 
@@ -140,3 +116,7 @@ La decisione di accertamento che una data sentenza penale è annullata non dà d
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
+
+Data dell’entrata in vigore: 1° gennaio 2004[^art_14-1]
+
+[^art_14-1]: DCF del 25 nov. 2003 (RU **2003** 4264).
