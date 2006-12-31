@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [170.100](170.100%20Legge%20sulla%20pianificazione%20cantonale.md) | Legge sulla pianificazione cantonale |  | 1995-03-15 | 1995-03-15 |
+| [170.100](170.100%20Legge%20sulla%20pianificazione%20cantonale.md) | Legge sulla pianificazione cantonale |  | 1995-03-15 | 2007-01-01 |
