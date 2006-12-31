@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -16,3 +16,4 @@
 | [172.041.17](172.041.17%20Ordinanza%20sugli%20emolumenti%20del%20Controllo%20federale%20delle%20finanze%20%28Ordinanza%20sugli%20emolumenti%20del%20CDF%29.md) | Ordinanza del 19 gennaio 2005 sugli emolumenti del Controllo federale delle finanze (Ordinanza sugli emolumenti del CDF) |  | 2005-03-01 | 2005-03-01 ([RU 2005 717](https://fedlex.data.admin.ch/eli/oc/2005/84)) |
 | [172.041.18](172.041.18%20Ordinanza%20sugli%20emolumenti%20dell%27autorit%C3%A0%20federale%20di%20vigilanza%20sulle%20fondazioni%20%28OEm%20autorit%C3%A0%E2%80%A6.md) | Ordinanza del 24 agosto 2005 sugli emolumenti dell'autorità federale di vigilanza sulle fondazioni (OEm autorità di vigilanza sulle fondazioni) |  | 2006-01-01 | 2006-01-01 ([RU 2005 4543](https://fedlex.data.admin.ch/eli/oc/2005/590)) |
 | [172.042.110](172.042.110%20Ordinanza%20sugli%20emolumenti%20in%20materia%20di%20stato%20civile%20%28OESC%29.md) | Ordinanza del 27 ottobre 1999 sugli emolumenti in materia di stato civile (OESC) | OESC | 2000-01-01 | 2007-01-01 ([RU 2006 2923](https://fedlex.data.admin.ch/eli/oc/2006/446)) |
+| [172.045.103](172.045.103%20Ordinanza%20sugli%20emolumenti%20del%20DDPS%20%28OEm-DDPS%29.md) | Ordinanza dell' 8 novembre 2006 sugli emolumenti del DDPS (OEm-DDPS) | OEm-DDPS | 2007-01-01 | 2007-01-01 ([RU 2006 4647](https://fedlex.data.admin.ch/eli/oc/2006/704)) |
