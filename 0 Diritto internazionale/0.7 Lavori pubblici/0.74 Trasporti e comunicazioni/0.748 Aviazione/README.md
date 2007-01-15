@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 153](https://img.shields.io/badge/Atti-153-A3261F)
+![Atti: 154](https://img.shields.io/badge/Atti-154-A3261F)
 
 ## Atti
 
@@ -67,6 +67,7 @@
 | [0.748.127.194.18](0.748.127.194.18%20Accordo%20con%20la%20Repubblica%20popolare%20d%27Ungheria%20concernente%20i%20trasporti%20aerei%20regolari%20%281967%29.md) | Accordo del 19 luglio 1967 tra la Confederazione Svizzera e la Repubblica popolare d'Ungheria concernente i trasporti aerei regolari |  | 1968-07-22 | 2004-09-30 ([RU 1968 1053](https://fedlex.data.admin.ch/eli/oc/1968/1097_1137_1053)) |
 | [0.748.127.194.23](0.748.127.194.23%20Accordo%20con%20il%20Governo%20della%20Repubblica%20dell%27India%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 2 maggio 2001 tra il Consiglio federale svizzero e il Governo della Repubblica dell'India concernente il traffico aereo di linea (con all.) |  | 2002-01-11 | 2002-01-11 ([RU 2005 59](https://fedlex.data.admin.ch/eli/oc/2005/13)) |
 | [0.748.127.194.32](0.748.127.194.32%20Accordo%20concernente%20i%20servizi%20aerei%20con%20il%20Regno%20dell%27Iraq%20%281952%29.md) | Accordo del 31 marzo 1952 concernente i servizi aerei tra la Svizzera e il Regno dell'Iraq |  | 1956-06-30 | 1962-04-01 ([RU 1953 1275](https://fedlex.data.admin.ch/eli/oc/1953/1207_1233_1275)) |
+| [0.748.127.194.36](0.748.127.194.36%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Islamica%20dell%27Iran%20concernente%20i%20trasporti%20aerei%20%28con%20all.%29.md) | Accordo del 24 maggio 2004 tra il Consiglio federale svizzero e il Governo della Repubblica Islamica dell'Iran concernente i trasporti aerei (con all.) |  | 2007-01-16 | 2007-01-16 ([RU 2007 443](https://fedlex.data.admin.ch/eli/oc/2007/92)) |
 | [0.748.127.194.41](0.748.127.194.41%20Accordo%20provvisorio%20concernente%20le%20aviolinee%20con%20l%27Irlanda%20%281948%29.md) | Accordo provvisorio del 6 maggio 1948 concernente le aviolinee tra la Svizzera e l'Irlanda |  | 1948-05-06 | 1957-11-07 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.194.49](0.748.127.194.49%20Accordo%20concernente%20i%20servizi%20aerei%20con%20Israele%20%281952%29.md) | Accordo del 19 novembre 1952 concernente i servizi aerei tra la Svizzera e Israele |  | 1955-05-13 | 1970-10-23 ([RU 1955 983](https://fedlex.data.admin.ch/eli/oc/1955/950_975_983)) |
 | [0.748.127.194.541](0.748.127.194.541%20Accordo%20concernente%20i%20servizi%20aerei%20con%20l%27Italia%20%281956%29.md) | Accordo del 4 giugno 1956 concernente i servizi aerei tra la Svizzera e l'Italia |  | 1958-05-31 | 1958-05-31 ([RU 1957 443](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
