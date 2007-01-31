@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 84](https://img.shields.io/badge/Atti-84-A3261F)
+![Atti: 85](https://img.shields.io/badge/Atti-85-A3261F)
 
 ## Atti
 
@@ -59,6 +59,7 @@
 | [0.741.619.332](0.741.619.332%20Accordo%20con%20la%20Spagna%20concernente%20i%20trasporti%20internazionali%20su%20strada%20%281963%29.md) | Accordo del 23 gennaio 1963 fra la Svizzera e la Spagna concernente i trasporti internazionali su strada |  | 1963-08-21 | 1963-08-21 ([RU 1963 787](https://fedlex.data.admin.ch/eli/oc/1963/763_759_787)) |
 | [0.741.619.334](0.741.619.334%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Estonia%20relativo%20ai%20trasporti%20transfrontalieri%20su%E2%80%A6%20%281997%29.md) | Accordo del 25 giugno 1997 tra il Consiglio federale svizzero e il Governo della Repubblica di Estonia relativo ai trasporti transfrontalieri su strada di persone e merci |  | 1997-08-27 | 1997-08-27 ([RU 2003 2429](https://fedlex.data.admin.ch/eli/oc/2003/352)) |
 | [0.741.619.345](0.741.619.345%20Accordo%20con%20il%20Governo%20della%20Finlandia%20concernente%20i%20trasporti%20internazionali%20su%20strada%20%281980%29.md) | Accordo del 16 gennaio 1980 tra il Consiglio federale svizzero e il Governo della Finlandia concernente i trasporti internazionali su strada |  | 1981-05-28 | 1991-01-01 ([RU 1991 620](https://fedlex.data.admin.ch/eli/oc/1991/620_620_620)) |
+| [0.741.619.349.1](0.741.619.349.1%20Accordo%20con%20la%20Francia%20concernente%20gli%20autotrasporti%20di%20persone%20e%20di%20merci%20%281951%29.md) | Accordo del 20 novembre 1951 tra la Svizzera e la Francia concernente gli autotrasporti di persone e di merci |  | 1952-04-01 | 2007-02-01 ([RU 2007 6081](https://fedlex.data.admin.ch/eli/oc/2007/808)) |
 | [0.741.619.349.6](0.741.619.349.6%20Scambio%20di%20lettere%20con%20la%20Francia%20concernente%20la%20sostituzione%20d%27un%27autolinea%20alla%20ferrovia%E2%80%A6%20%281965%29.md) | Scambio di lettere del 24 luglio 1965 tra la Svizzera e la Francia concernente la sostituzione d'un'autolinea alla ferrovia Nyon-Crassier-Divonne |  | 1965-07-24 | 1965-07-24 ([RU 1965 813](https://fedlex.data.admin.ch/eli/oc/1965/815_819_813)) |
 | [0.741.619.349.7](0.741.619.349.7%20Accordo%20con%20la%20Francia%20sul%20regime%20della%20strada%20internazionale%20da%20Grand%20Lucelle%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Accordo del 29 gennaio 1937 tra la Svizzera e la Francia sul regime della strada internazionale da Grand Lucelle a Klösterli (con Protocollo finale) |  | 1938-02-05 | 1938-02-05 ([RU 54 86](https://fedlex.data.admin.ch/eli/oc/54/82_82_86)) |
 | [0.741.619.360](0.741.619.360%20Accordo%20con%20il%20Governo%20della%20Georgia%20relativo%20ai%20trasporti%20internazionali%20su%20strada%20di%20persone%E2%80%A6%20%282001%29.md) | Accordo del 5 luglio 2001 tra il Consiglio federale svizzero e il Governo della Georgia relativo ai trasporti internazionali su strada di persone e merci |  | 2003-07-09 | 2003-07-09 ([RU 2004 1161](https://fedlex.data.admin.ch/eli/oc/2004/136)) |
