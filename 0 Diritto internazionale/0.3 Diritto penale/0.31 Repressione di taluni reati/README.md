@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.311.11](0.311.11%20Convenzione%20per%20la%20prevenzione%20e%20la%20repressione%20del%20delitto%20di%20genocidio%20%281948%29.md) | Convenzione del 9 dicembre 1948 per la prevenzione e la repressione del delitto di genocidio |  | 2000-12-06 | 2006-02-24 ([RU 2006 1853](https://fedlex.data.admin.ch/eli/oc/2006/289)) |
 | [0.311.21](0.311.21%20Convenzione%20sulla%20lotta%20alla%20corruzione%20di%20pubblici%20ufficiali%20stranieri%20nelle%20operazioni%E2%80%A6%20%28con%20all.%29.md) | Convenzione del 17 dicembre 1997 sulla lotta alla corruzione di pubblici ufficiali stranieri nelle operazioni economiche internazionali (con all.) |  | 2000-07-30 | 2000-07-30 ([RU 2003 4243](https://fedlex.data.admin.ch/eli/oc/2003/629)) |
+| [0.311.31](0.311.31%20Accordo%20internazionale%20inteso%20a%20garantire%20una%20protezione%20efficace%20contro%E2%80%A6%20%28con%20Protocollo%20di%20firma%29.md) | Accordo internazionale del 18 maggio 1904 inteso a garantire una protezione efficace contro il traffico criminale conosciuto sotto il nome di tratta delle bianche (con Protocollo di firma) |  | 1905-07-18 | 2007-02-06 ([RU 2007 1341](https://fedlex.data.admin.ch/eli/oc/2007/222)) |
 | [0.311.33](0.311.33%20Convenzione%20internazionale%20per%20la%20repressione%20dalla%20tratta%20delle%20donne%E2%80%A6%20%28con%20Atto%20finale%29.md) | Convenzione internazionale del 30 settembre 1921 per la repressione dalla tratta delle donne e dei fanciulli (con Atto finale) |  | 1926-02-01 | 2007-01-31 ([RU 2007 593](https://fedlex.data.admin.ch/eli/oc/2007/119)) |
 | [0.311.34](0.311.34%20Convenzione%20concernente%20la%20repressione%20della%20tratta%20delle%20donne%20maggiorenni%20%281933%29.md) | Convenzione dell'11 ottobre 1933 concernente la repressione della tratta delle donne maggiorenni |  | 1934-09-15 | 2005-10-31 ([RU 2006 761](https://fedlex.data.admin.ch/eli/oc/2006/108)) |
 | [0.311.37](0.311.37%20Convenzione%20concernente%20la%20schiavit%C3%B9%20%281926%29.md) | Convenzione del 25 settembre 1926 concernente la schiavitù |  | 1930-11-01 | 2004-08-25 ([RU 2005 1145](https://fedlex.data.admin.ch/eli/oc/2005/152)) |
