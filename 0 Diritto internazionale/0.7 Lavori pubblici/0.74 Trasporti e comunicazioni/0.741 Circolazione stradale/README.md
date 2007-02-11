@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 87](https://img.shields.io/badge/Atti-87-A3261F)
+![Atti: 88](https://img.shields.io/badge/Atti-88-A3261F)
 
 ## Atti
 
@@ -88,6 +88,7 @@
 | [0.741.619.690](0.741.619.690%20Accordo%20con%20il%20Governo%20della%20Repubblica%20slovacca%20concernente%20i%20trasporti%20transfrontalieri%E2%80%A6%20%281997%29.md) | Accordo del 13 novembre 1997 tra il Consiglio federale svizzero e il Governo della Repubblica slovacca concernente i trasporti transfrontalieri di persone e di merci su strada |  | 1998-01-26 | 1998-01-26 ([RU 2000 2072](https://fedlex.data.admin.ch/eli/oc/2000/314)) |
 | [0.741.619.691](0.741.619.691%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Slovenia%20relativo%20ai%20trasporti%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 15 ottobre 1998 tra il Consiglio federale svizzero e il Governo della Repubblica di Slovenia relativo ai trasporti internazionali su strada di persone e merci (con Protocollo) |  | 1999-07-06 | 1999-07-06 ([RU 2002 1110](https://fedlex.data.admin.ch/eli/oc/2002/180)) |
 | [0.741.619.714](0.741.619.714%20Accordo%20con%20il%20Governo%20del%20Regno%20di%20Svezia%20concernente%20i%20trasporti%20internazionali%20su%20strada%20%281973%29.md) | Accordo del 12 dicembre 1973 tra il Consiglio federale svizzero e il Governo del Regno di Svezia concernente i trasporti internazionali su strada |  | 1974-04-22 | 1974-04-22 ([RU 1974 1014](https://fedlex.data.admin.ch/eli/oc/1974/1014_1014_1014)) |
+| [0.741.619.727](0.741.619.727%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Araba%20Siriana%20relativo%20ai%20trasporti%20internazionali%20su%E2%80%A6%20%282006%29.md) | Accordo del 5 settembre 2006 tra il Consiglio federale svizzero e il Governo della Repubblica Araba Siriana relativo ai trasporti internazionali su strada di persone e di merci (con allegato) |  | 2007-02-12 | 2007-02-12 ([RU 2007 1265](https://fedlex.data.admin.ch/eli/oc/2007/204)) |
 | [0.741.619.741](0.741.619.741%20Accordo%20con%20il%20Governo%20della%20Repubblica%20socialista%20di%20Cecoslovacchia%E2%80%A6%20%28con%20Protocollo%20d%27applicazione%29.md) | Accordo del 17 dicembre 1975 tra il Consiglio federale svizzero e il Governo della Repubblica socialista di Cecoslovacchia concernente i trasporti internazionali di persone e di merci su strada (con Protocollo d'applicazione) |  | 1976-01-15 | 1998-01-26 ([RU 2000 2072](https://fedlex.data.admin.ch/eli/oc/2000/314)) |
 | [0.741.619.758](0.741.619.758%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Tunisina%20concernente%20i%20trasporti%20su%20strada%20%281981%29.md) | Accordo del 12 gennaio 1981 tra il Consiglio federale svizzero e il Governo della Repubblica Tunisina concernente i trasporti su strada |  | 1981-09-11 | 1981-09-11 ([RU 1981 1702](https://fedlex.data.admin.ch/eli/oc/1981/1702_1702_1702)) |
 | [0.741.619.763](0.741.619.763%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Turchia%20concernente%20i%20trasporti%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 18 agosto 1977 tra il Consiglio federale svizzero e il Governo della Repubblica di Turchia concernente i trasporti internazionali su strada (con Protocollo) |  | 1978-08-04 | 1985-11-07 ([RU 1985 1937](https://fedlex.data.admin.ch/eli/oc/1985/1937_1937_1937)) |
