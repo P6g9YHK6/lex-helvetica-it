@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [951.153](951.153%20Regolamento%20di%20organizzazione%20della%20Banca%20nazionale%20svizzera.md) | Regolamento di organizzazione della Banca nazionale svizzera del 14 maggio 2004 |  | 2004-05-01 | 2006-07-01 ([RU 2006 2609](https://fedlex.data.admin.ch/eli/oc/2006/397)) |
 | [951.181](951.181%20Ordinanza%20concernente%20la%20ripartizione%20della%20quota%20spettante%20ai%20Cantoni%20dell%27utile%20della%20Banca%E2%80%A6.md) | Ordinanza del 7 dicembre 1992 concernente la ripartizione della quota spettante ai Cantoni dell'utile della Banca nazionale svizzera |  | 1993-01-01 | 2004-08-01 ([RU 2004 3399](https://fedlex.data.admin.ch/eli/oc/2004/439)) |
 | [951.19](951.19%20Legge%20federale%20sull%27impiego%20della%20quota%20spettante%20alla%20Confederazione%20nella%20ripartizione%20dell%27oro%E2%80%A6.md) | Legge federale del 16 dicembre 2005 sull'impiego della quota spettante alla Confederazione nella ripartizione dell'oro della Banca nazionale |  | 2007-03-01 | 2007-03-01 ([RU 2007 517](https://fedlex.data.admin.ch/eli/oc/2007/105)) |
+| [951.191](951.191%20Ordinanza%20sulla%20devoluzione%20all%27assicurazione%20per%20la%20vecchiaia%20e%20i%20superstiti%20della%20quota%20spettante%E2%80%A6.md) | Ordinanza del 14 febbraio 2007 sulla devoluzione all'assicurazione per la vecchiaia e i superstiti della quota spettante alla confederazione nella ripartizione dell'oro della Banca nazionale |  | 2007-03-01 | 2007-03-01 ([RU 2007 519](https://fedlex.data.admin.ch/eli/oc/2007/106)) |
