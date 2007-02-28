@@ -3,8 +3,8 @@ sr: "291"
 title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070101/it"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070301/it"
+version_date: "2007-03-01"
 type: "Legge federale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LDIP)
 
-del 18 dicembre 1987  (Stato 18  aprile 2006)
+del 18 dicembre 1987  (Stato 20  febbraio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -24,7 +24,7 @@ data la competenza della Confederazione in materia di politica estera[^ldip-1], 
 decreta:
 
 [^ldip-1]: Questa definizione di competenza trova riscontro nell’art. 54 cpv. 1 della Cost. federale del 18 apr. 1999 (RS 101). 
-[^ldip-2]: [CS 1 3]. Questa disposizione corrisponde all’art. 122 della Costituzione federale del 18 apr. 1999 (RS 101). 
+[^ldip-2]: [CS 1 3]. Questa disposizione corrisponde all’art. 122 della Cost. federale del 18 apr. 1999 (RS 101). 
 [^ldip-3]: FF 1983 I 239 
 [^ldip-4]: Nuovo testo giusta il n. 1 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 (RS 823.20). 
 
@@ -624,7 +624,13 @@ Se i coniugi non sono domiciliati in Svizzera ed uno di loro è cittadino svizze
 
 <sup>2</sup> Il completamento o la modificazione di una sentenza di divorzio o separazione è regolato dal diritto applicabile al divorzio o alla separazione. Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 37 a 40), l’obbligo di mantenimento dei coniugi (art. 49), il regime dei beni (art. 52 a 57), gli effetti della filiazione (art. 82 e 83) e la protezione dei minori (art. 85).
 
-Capitolo 3a: Unione domestica registrata<sup>2</sup> Tuttavia, la decisione pronunciata in uno Stato di cui nessuno dei coniugi o soltanto il coniuge attore sia cittadino, è riconosciuta in Svizzera soltanto se:
+### VI. Decisioni straniere
+
+#### Art. 65 <a id="art-65"></a>
+
+<sup>1</sup> Le decisioni straniere in materia di divorzio o separazione sono riconosciute in Svizzera se sono state pronunciate o vengano riconosciute nello Stato di domicilio, di dimora abituale o di origine di uno dei coniugi.
+
+<sup>2</sup> Tuttavia, la decisione pronunciata in uno Stato di cui nessuno dei coniugi o soltanto il coniuge attore sia cittadino, è riconosciuta in Svizzera soltanto se:
 
 - a. all’atto dell’introduzione dell’azione, almeno un coniuge era domiciliato o dimorava abitualmente in detto Stato e il coniuge convenuto non era domiciliato in Svizzera;
 - b. il coniuge convenuto ha accettato incondizionatamente la competenza del tribunale straniero o
@@ -640,7 +646,7 @@ Capitolo 3a: Unione domestica registrata<sup>2</sup> Tuttavia, la decisione pron
 
 Le disposizioni del capitolo 3, eccettuati gli articoli 43 capoverso 2 e 44 capoverso 2, si applicano per analogia all’unione domestica registrata.
 
-### II. Scioglimento; foro del luogo di
+### II. Scioglimento; foro del luogo di registrazione
 
 #### Art. 65b <a id="art-65b"></a>
 
@@ -681,7 +687,9 @@ Ove i genitori non siano domiciliati in Svizzera ed il figlio non vi dimori abit
 
 ### II. Diritto applicabile
 
-#### Art. 68 <a id="art-68"></a>
+#### 1. Principio
+
+##### Art. 68 <a id="art-68"></a>
 
 <sup>1</sup> Il sorgere, l’accertamento e la contestazione della filiazione sono regolati dal diritto della dimora abituale del figlio.
 
@@ -1220,7 +1228,7 @@ Se il convenuto non ha né domicilio o dimora abituale, né una stabile organizz
 
 #### 3. Disposizioni comuni
 
-##### a. Silenzio su
+##### a. Silenzio su una proposta
 
 ###### Art. 123 <a id="art-123"></a>
 
@@ -1292,8 +1300,7 @@ Per le azioni derivanti da indebito arricchimento sono competenti i tribunali sv
 
 <sup>2</sup> Se questo luogo non può essere determinato, sono competenti:
 
-- a. in caso di responsabilità dell’esercente dell’impianto nucleare, i tribunali svizzeri del luogo di situazione dell’impianto;
-- b. in caso di responsabilità del titolare del permesso di trasporto, i tribunali svizzeri del domicilio, anche elettivo, di costui.
+- a. in caso di responsabilità dell’esercente dell’impianto nucleare, i tribunali svizzeri del luogo di situazione dell’impianto; b. in caso di responsabilità del titolare del permesso di trasporto, i tribunali svizzeri del domicilio, anche elettivo, di costui.
 
 <sup>3</sup> Per le azioni intese a dare esecuzione al diritto d’accesso contro il titolare di una collezione di dati sono competenti i tribunali menzionati nell’articolo 129 oppure i tribunali svizzeri del luogo nel quale la collezione di dati è gestita o utilizzata.[^art_130-1]
 
@@ -1327,7 +1334,7 @@ Verificatosi l’evento dannoso, le parti possono sempre pattuire l’applicazio
 
 #### 2. In particolare
 
-##### a. Incidenti della circolazione stradale
+##### a. Incidenti della circolazione
 
 ###### Art. 134 <a id="art-134"></a>
 
@@ -1374,9 +1381,8 @@ Le pretese derivanti da immissioni nocive da un fondo sono regolate, a scelta de
 
 ###### Art. 139 <a id="art-139"></a>
 
-<sup>1</sup> Le pretese derivanti da una lesione arrecata alla personalità tramite i mezzi di comunicazione sociale, segnatamente tramite la stampa, la radio, la televisione o altri mezzi di pubblica informazione, sono regolate, a scelta del danneggiato:
+<sup>1</sup> Le pretese derivanti da una lesione arrecata alla personalità tramite i mezzi di comunicazione sociale, segnatamente tramite la stampa, la radio, la televisione o altri mezzi di pubblica informazione, sono regolate, a scelta del danneggiato: a. dal diritto dello Stato di dimora abituale del danneggiato, sempreché l’autore della lesione dovesse presumere che l’effetto si sarebbe prodotto in questo Stato;
 
-- a. dal diritto dello Stato di dimora abituale del danneggiato, sempreché l’autore della lesione dovesse presumere che l’effetto si sarebbe prodotto in questo Stato;
 - b. dal diritto dello Stato della stabile organizzazione o della dimora abituale dell’autore della lesione o
 - c. dal diritto dello Stato in cui l’atto lesivo esplica effetto, sempreché l’autore dovesse presumere che l’effetto si sarebbe prodotto in questo Stato.
 
@@ -1540,8 +1546,9 @@ Per misure a tutela di beni situati in Svizzera di società con sede all’ester
 
 ##### Art. 155 <a id="art-155"></a>
 
-Fatti salvi gli articoli 156 a 161, il diritto applicabile alla società determina in particolare: a. la natura giuridica;
+Fatti salvi gli articoli 156 a 161, il diritto applicabile alla società determina in particolare:
 
+- a. la natura giuridica;
 - b. la costituzione e lo scioglimento;
 - c. la capacità giuridica e la capacità di agire;
 - d. il nome o la ditta;
@@ -1804,7 +1811,7 @@ L’azione revocatoria è regolata dagli articoli 285 a 292 della legge federale
 
 <sup>1</sup> Nella graduatoria sono menzionati soltanto:
 
-- a. i crediti garantiti da pegno giusta l’articolo 219 della legge federale dell’11 aprile 1889[^art_172-1] sull’esecuzione e sul fallimento e
+- a. i crediti garantiti da pegno giusta l’articolo 219 della legge federale dell’11 aprile 1889[^art_172-1] sull’esecuzione e sul fallimento; e
 - b.[^art_172-2] i crediti non garantiti da pegno, ma privilegiati, di creditori domiciliati in Svizzera.
 
 <sup>2</sup> L’azione di impugnazione della graduatoria giusta l’articolo 250 della legge federale dell’11 aprile 1889 sull’esecuzione e sul fallimento può essere proposta soltanto dai creditori di cui al capoverso 1.
@@ -1935,7 +1942,7 @@ Il procedimento arbitrale è pendente appena una parte adisca l’arbitro o gli 
 
 <sup>2</sup> Se per l’esecuzione della procedura probatoria è necessaria l’assistenza delle autorità giudiziarie dello Stato, il tribunale arbitrale o, con il suo consenso, una parte può chiedere la collaborazione del giudice del luogo di sede del tribunale arbitrale; questo giudice applica il suo proprio diritto.
 
-#### 4. Ulteriore collaborazione del giudice
+#### 4. Ulteriore collaborazione
 
 ##### Art. 185 <a id="art-185"></a>
 
@@ -1947,9 +1954,13 @@ Se è necessaria un’ulteriore collaborazione giudiziale, il giudice competente
 
 <sup>1</sup> Il tribunale arbitrale decide da sé sulla propria competenza.
 
+<sup>1bis</sup> Il tribunale arbitrale decide sulla propria competenza anche quando un’azione concernente lo stesso oggetto è già pendente tra le stesse parti dinanzi a un tribunale statale o a un altro tribunale arbitrale, salvo che seri motivi richiedano una sospensione della procedura.[^art_186-1]
+
 <sup>2</sup> L’eccezione d’incompetenza dev’essere proposta prima di qualsiasi atto difensivo nel merito.
 
 <sup>3</sup> Sulla propria competenza il tribunale arbitrale decide di regola in via pregiudiziale.
+
+[^art_186-1]: Introdotto dal n. I della LF del 6 ott. 2006 (Arbitrato. Competenza), in vigore dal 1° mar. 2007 (RU 2007 387 388; FF 2006 4295 4309). 
 
 ### VIII. Decisione nel merito
 
@@ -1986,8 +1997,7 @@ Salvo diversa pattuizione delle parti, il tribunale arbitrale può emettere deci
 <sup>2</sup> Il lodo può essere impugnato soltanto se:
 
 - a. l’arbitro unico è stato nominato irregolarmente o il tribunale arbitrale è stato costituito irregolarmente;
-- b. il tribunale arbitrale si è dichiarato, a torto, competente o incompetente;
-- c. il tribunale arbitrale ha deciso punti litigiosi che non gli erano stati sottoposti o ha omesso di giudicare determinate conclusioni;
+- b. il tribunale arbitrale si è dichiarato, a torto, competente o incompetente; c. il tribunale arbitrale ha deciso punti litigiosi che non gli erano stati sottoposti o ha omesso di giudicare determinate conclusioni;
 - d. è stato violato il principio della parità di trattamento delle parti o il loro diritto di essere sentite;
 - e. è incompatibile con l’ordine pubblico.
 
@@ -2084,18 +2094,17 @@ Sono abrogati:
 
 - a. la legge federale del 25 giugno 1891[^i_abrogazioni-1] sui rapporti di diritto civile dei domiciliati e dei dimoranti;
 - b. l’articolo 418b capoverso 2 del Codice delle obbligazioni[^i_abrogazioni-2];
-- c. l’articolo 14 delle disposizioni finali e transitorie dei titoli XXIV a XXXIII del Codice delle obbligazioni[^i_abrogazioni-3];
-- d. l’articolo 85 della legge federale del 19 dicembre 1958[^i_abrogazioni-4] sulla circolazione stradale;
-- e. l’articolo 30 della legge federale 26 settembre 1890[^i_abrogazioni-5] sulla protezione delle marche di fabbrica e di commercio, delle indicazioni di provenienza di merci e delle distinzioni industriali;
-- f. l’articolo 14 capoverso 3 della legge federale del 30 marzo 1900[^i_abrogazioni-6] sui disegni e modelli industriali;
+- c. l’articolo 14 delle disposizioni finali e transitorie dei titoli XXIV a XXXIII del Codice delle obbligazioni;
+- d. l’articolo 85 della legge federale del 19 dicembre 1958[^i_abrogazioni-3] sulla circolazione stradale;
+- e. l’articolo 30 della legge federale 26 settembre 1890[^i_abrogazioni-4] sulla protezione delle marche di fabbrica e di commercio, delle indicazioni di provenienza di merci e delle distinzioni industriali;
+- f. l’articolo 14 capoverso 3 della legge federale del 30 marzo 1900[^i_abrogazioni-5] sui disegni e modelli industriali;
 - g. l’articolo 41 capoverso 2 della legge federale del 20 marzo 1975<sup>60</sup> sulla protezione delle nuove piante.
 
 [^i_abrogazioni-1]: [CS 2 723; RU 1972 2653 n. II 1, 1977 237 n. II 1, 1986 122 n. II 1] 
 [^i_abrogazioni-2]: RS 220 
-[^i_abrogazioni-3]: RS 220 
-[^i_abrogazioni-4]: RS 741.01 
-[^i_abrogazioni-5]: [CS 2 829; RU 1951 931 art. 1, 1971 1617, 1992 288 all. n. 8. RS 232.11 art. 74] 
-[^i_abrogazioni-6]: [CS 2 857; RU 1962 479, 1988 1776 all. n. I lett. f, 1992 288 all. n. 9, 1995 1784 5050 all. n. 3. RU 2002 1456 all. n. 1]. RS 232.16 
+[^i_abrogazioni-3]: RS 741.01 
+[^i_abrogazioni-4]: [CS 2 829; RU 1951 931 art. 1, 1971 1617, 1992 288 all. n. 8. RS 232.11 art. 74] 
+[^i_abrogazioni-5]: [CS 2 857; RU 1962 479, 1988 1776 all. n. I lett. f, 1992 288 all. n. 9, 1995 1784 5050 all. n. 3. RU 2002 1456 all. n. 1]. RS 232.16 
 
 ## II. Modificazioni
 
@@ -2147,7 +2156,7 @@ Art. 75 cpv. 1 lett. b
 
 …
 
-[^2_legge_federale_del_25_giugno_195462_su-1]: RS 232.14. La modificazione qui appresso é stata inserita nella LF menzionata. RS 273. La modificazione qui appresso é stata inserita nella L menzionata. 
+[^2_legge_federale_del_25_giugno_195462_su-1]: RS 232.14. La modifica qui appresso é inserita nella LF menzionata. RS 273. La modifica qui appresso é inserita nella L menzionata. 
 
 ### 3. Legge federale del 4 dicembre 1947<sup>63</sup> di procedura civile
 
