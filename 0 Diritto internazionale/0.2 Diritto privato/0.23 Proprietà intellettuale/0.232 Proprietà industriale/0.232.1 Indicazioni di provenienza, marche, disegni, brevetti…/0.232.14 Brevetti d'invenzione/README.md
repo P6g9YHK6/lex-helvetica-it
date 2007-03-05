@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.232.141.1](0.232.141.1%20Trattato%20di%20cooperazione%20in%20materia%20di%20brevetti%20%28PCT%29.md) | Trattato di cooperazione del 19 giugno 1970 in materia di brevetti (PCT) | PCT | 1978-01-24 | 2006-05-05 ([RU 2006 2113](https://fedlex.data.admin.ch/eli/oc/2006/339)) |
+| [0.232.141.1](0.232.141.1%20Trattato%20di%20cooperazione%20in%20materia%20di%20brevetti%20%28PCT%29.md) | Trattato di cooperazione del 19 giugno 1970 in materia di brevetti (PCT) | PCT | 1978-01-24 | 2007-03-06 ([RU 2007 1335](https://fedlex.data.admin.ch/eli/oc/2007/219)) |
 | [0.232.142.1](0.232.142.1%20Convenzione%20concernente%20l%27unificazione%20di%20taluni%20elementi%20del%20diritto%20dei%20brevetti%20d%27invenzione%20%281963%29.md) | Convenzione del 27 novembre 1963 concernente l'unificazione di taluni elementi del diritto dei brevetti d'invenzione |  | 1980-08-01 | 2006-06-02 ([RU 1977 1709](https://fedlex.data.admin.ch/eli/oc/1977/1709_1709_1709)) |
 | [0.232.142.2](0.232.142.2%20Convenzione%20sulla%20concessione%20di%20brevetti%20europei%20%28Convenzione%20sul%20brevetto%20europeo%29.md) | Convenzione del 5 ottobre 1973 sulla concessione di brevetti europei (Convenzione sul brevetto europeo) |  | 1977-10-07 | 2006-06-23 ([RU 1977 1709](https://fedlex.data.admin.ch/eli/oc/1977/1709_1709_1709)) |
 | [0.232.142.21](0.232.142.21%20Regolamento%20di%20esecuzione%20della%20convenzione%20sulla%20concessione%20di%20brevetti%20europei%20%281973%29.md) | Regolamento di esecuzione del 5 ottobre 1973 della convenzione sulla concessione di brevetti europei |  | 1977-10-07 | 2005-04-01 ([RU 2007 3905](https://fedlex.data.admin.ch/eli/oc/2007/515)) |
