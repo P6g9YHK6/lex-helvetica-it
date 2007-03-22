@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [5.4.1.1.1](5.4.1.1.1%20Decreto%20legislativo%20concernente%20l%E2%80%99adesione%20del%20Canton%20Ticino%20all%E2%80%99Accordo%20intercantonale%E2%80%A6.md) | Decreto legislativo concernente l’adesione del Canton Ticino all’Accordo intercantonale del 18 febbraio 1993 sul riconoscimento dei diplomi scolastici e professionali |  | 2007-03-23 | 2007-03-23 |
 | [5.4.2.1](5.4.2.1%20Legge%20sull%E2%80%99educazione%20fisica%20e%20lo%20sport.md) | Legge sull’educazione fisica e lo sport |  | 1982-03-31 | 2006-12-15 |
 | [5.4.2.2](5.4.2.2%20Regolamento%20per%20la%20ripartizione%20dei%20proventi%20dello%20Sport-toto.md) | Regolamento per la ripartizione dei proventi dello Sport-toto |  | 2005-01-01 | 2007-01-01 |
 | [5.4.2.3](5.4.2.3%20Regolamento%20per%20l%27%20uso%20degli%20spazi%20scolastici%20e%20degli%20impianti%20sportivi%20dello%20Stato.md) | Regolamento per l' uso degli spazi scolastici e degli impianti sportivi dello Stato |  | 2002-07-12 | 2002-07-12 |
