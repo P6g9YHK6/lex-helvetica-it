@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -21,6 +21,7 @@
 | [5.2.2.7](5.2.2.7%20Decreto%20legislativo%20concernente%20la%20modifica%20della%20convenzione%20di%20sussidio%20del%20Conservatorio%E2%80%A6.md) | Decreto legislativo concernente la modifica della convenzione di sussidio del Conservatorio della Svizzera italiana |  | 2002-07-12 | 2002-07-12 |
 | [5.2.2.9](5.2.2.9%20Regolamento%20del%20Centro%20scolastico%20per%20le%20industrie%20artistiche%20di%20Lugano.md) | Regolamento del Centro scolastico per le industrie artistiche di Lugano |  | 2003-11-25 | 2003-11-25 |
 | [5.2.3.1](5.2.3.1%20Regolamento%20delle%20scuole%20sociosanitarie%20cantonali%20--%205.2.2.5.1.md) | Regolamento delle scuole sociosanitarie cantonali --> 5.2.2.5.1 |  | 2003-11-25 | 2003-11-25 |
+| [5.2.3.1.1](5.2.3.1.1%20Decreto%20legislativo%20concernente%20la%20ratifica%20del%20nuovo%20Accordo%20intercantonale%20sui%20contributi%20alle%E2%80%A6%20%282007%29.md) | Decreto legislativo concernente la ratifica del nuovo Accordo intercantonale sui contributi alle spese di formazione nelle scuole professionali di base (Accordo sulle scuole professionali di base, ASPr), del 22 giugno 2006 |  | 2007-03-23 | 2007-03-23 |
 | [5.2.3.1.1](5.2.3.1.1%20Regolamento%20della%20Scuola%20cantonale%20di%20diploma.md) | Regolamento della Scuola cantonale di diploma |  | 2002-07-12 | 2002-07-12 |
 | [5.2.4.1](5.2.4.1%20Convenzione%20intercantonale%20concernente%20il%20finanziamento%20della%20formazione%E2%80%A6%20%28professioni%20mediche%20escluse%29.md) | Convenzione intercantonale concernente il finanziamento della formazione delle professioni sanitarie (professioni mediche escluse) |  | 1988-01-01 | 1988-06-20 |
 | [5.2.4.1.1](5.2.4.1.1%20Decreto%20legislativo%20concernente%20l%E2%80%99%20adesione%20del%20Cantone%20Ticino%20alla%20convenzione%E2%80%A6%20%28arti%20mediche%20escluse%29.md) | Decreto legislativo concernente l’ adesione del Cantone Ticino alla convenzione intercantonale concernente il finanziamento della formazione nelle professioni sanitarie (arti mediche escluse) del 21 novembre 1986 |  | 1988-01-01 | 1988-01-01 |
