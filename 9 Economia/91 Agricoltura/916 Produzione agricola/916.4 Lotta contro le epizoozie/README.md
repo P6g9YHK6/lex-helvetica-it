@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -20,5 +20,4 @@
 | [916.443.11](916.443.11%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20e%20prodotti%20animali%20%28OITE%29%20%281988%29.md) | Ordinanza del 20 aprile 1988 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali (OITE) | OITE | 1988-06-01 | 2007-01-01 ([RU 2006 3951](https://fedlex.data.admin.ch/eli/oc/2006/595)) |
 | [916.443.40](916.443.40%20Ordinanza%20dell%27UFV%20%281-06%29%20concernente%20misure%20provvisorie%20al%20confine%20per%20la%20lotta%20contro%20la%20peste%E2%80%A6.md) | Ordinanza dell'UFV (1/06) del 16 marzo 2006 concernente misure provvisorie al confine per la lotta contro la peste aviaria classica |  | 2006-04-04 | 2007-03-06 ([RU 2007 583](https://fedlex.data.admin.ch/eli/oc/2007/114)) |
 | [916.443.41](916.443.41%20Ordinanza%20dell%27UFV%20%282-06%29%20sulle%20misure%20transitorie%20per%20l%27importazione%20e%20il%20transito%20di%20pollame%E2%80%A6.md) | Ordinanza dell'UFV (2/06) del 16 marzo 2006 sulle misure transitorie per l'importazione e il transito di pollame da reddito e di prodotti derivati provenienti dalla Francia e dai Paesi Bassi |  | 2006-04-04 | 2006-04-04 ([RU 2006 1087](https://fedlex.data.admin.ch/eli/oc/2006/193)) |
-| [916.443.42](916.443.42%20Ordinanza%20dell%27UFV%20%283-06%29%20sulla%20definizione%20delle%20zone%20a%20rischio%20elevato%20per%20l%27introduzione%E2%80%A6.md) | Ordinanza dell'UFV (3/06) del 29 settembre 2006 sulla definizione delle zone a rischio elevato per l'introduzione della peste aviaria in Svizzera |  | 2006-10-15 | 2006-10-15 ([RU 2006 4105](https://fedlex.data.admin.ch/eli/oc/2006/602)) |
 | [916.472](916.472%20Ordinanza%20sulle%20tasse%20dell%27Ufficio%20federale%20della%20sicurezza%E2%80%A6%20%28Ordinanza%20sulle%20tasse%20dell%27USAV%29.md) | Ordinanza del 30 ottobre 1985 sulle tasse dell'Ufficio federale della sicurezza alimentare e di veterinaria (Ordinanza sulle tasse dell'USAV) |  | 1986-01-01 | 2007-01-01 ([RU 2006 2995](https://fedlex.data.admin.ch/eli/oc/2006/464)) |
