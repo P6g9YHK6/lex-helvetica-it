@@ -3,8 +3,8 @@ sr: "241"
 title: "Legge federale del 19 dicembre 1986 contro la concorrenza sleale (LCSl)"
 short: "LCSl"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20060701/it"
-version_date: "2006-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20070401/it"
+version_date: "2007-04-01"
 type: "Legge federale"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LCSI)
 
-del 19 dicembre 1986 (Stato 20  giugno 2006)
+del 19 dicembre 1986 (Stato 1° aprile 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -69,13 +69,16 @@ k.[^art_3-2] omette, in pubblici annunci concernenti il credito al consumo, di d
 
 l.[^art_3-3] omette, in pubblici annunci concernenti il credito al consumo volto a finanziare beni o servizi, di designare inequivocabilmente la propria ditta o di indicare chiaramente il prezzo in contanti, il prezzo previsto dal contratto di credito e il tasso annuo effettivo;
 
-m.[^art_3-4] offre o conclude, nell’ambito di un’attività d’affari, un contratto di credito al consumo o una vendita a rate anticipate, utilizzando moduli contrattuali che contengono indicazioni incomplete o inesatte sull’oggetto del contratto, il prezzo, le condizioni di pagamento, la durata del contratto, il diritto di revoca o di disdetta del cliente o sul diritto di costui al pagamento anticipato del debito residuo; n.[^art_3-5] omette, in pubblici annunci concernenti un credito al consumo (lett. k) o un credito al consumo volto a finanziare beni e servizi (lett. l), di segnalare che la concessione del credito al consumo è vietata se causa un eccessivo indebitamento del consumatore.
+m.[^art_3-4] offre o conclude, nell’ambito di un’attività d’affari, un contratto di credito al consumo o una vendita a rate anticipate, utilizzando moduli contrattuali che contengono indicazioni incomplete o inesatte sull’oggetto del contratto, il prezzo, le condizioni di pagamento, la durata del contratto, il diritto di revoca o di disdetta del cliente o sul diritto di costui al pagamento anticipato del debito residuo; n.[^art_3-5] omette, in pubblici annunci concernenti un credito al consumo (lett. k) o un credito al consumo volto a finanziare beni e servizi (lett. l), di segnalare che la concessione del credito al consumo è vietata se causa un eccessivo indebitamento del consumatore;
+
+- o.[^art_3-6] trasmette o fa trasmettere mediante telecomunicazione pubblicità di massa che non ha relazione diretta con un contenuto richiesto e omette di chiedere preliminarmente il consenso dei clienti, di menzionare correttamente il mittente o di indicare la possibilità di opporvisi in modo agevole e gratuito; chi, nell’ambito della vendita di merci, opere o prestazioni, ottiene le coordinate dei propri clienti indicando loro che hanno la possibilità di opporsi all’invio di pubblicità di massa mediante telecomunicazione non agisce in modo sleale se trasmette loro, senza il loro consenso, pubblicità di massa per merci, opere e prestazioni proprie analoghe.
 
 [^art_3-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° nov. 1995 (RU 1995 4086 4087; FF 1994 III 403). 
 [^art_3-2]: Nuovo testo giusta il n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RS 221.214.1). 
 [^art_3-3]: Nuovo testo giusta il n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RS 221.214.1). 
 [^art_3-4]: Nuovo testo giusta il n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RS 221.214.1). 
 [^art_3-5]: Introdotta dal n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RS 221.214.1). 
+[^art_3-6]: Introdotta dal n. 1 dell'all. alla LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921 939; FF 2003 6883). 
 
 ### Art. 4 <a id="art-4"></a>
 
@@ -88,7 +91,7 @@ Agisce in modo sleale, segnatamente, chiunque:
 - c. induce lavoratori, mandatari o altri ausiliari a rivelare o a spiare segreti di fabbrica o d’affari del loro datore di lavoro o del loro mandante;
 - d.[^art_4-2] incita il compratore o creditato che ha concluso una vendita a rate anticipate o un contratto di credito al consumo, a revocare il contratto oppure il compratore che ha concluso una vendita a rate anticipate, a disdirla, per stipulare il contratto con lui.
 
-[^art_4-1]: Abrogata dal n. 1 dall'art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, con effetto dal 1° lug. 2006 (RU 2006 2371 2374; FF 2004 6189).  
+[^art_4-1]: Abrogata dal n. 1 dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, con effetto dal 1° lug. 2006 (RU 2006 2371 2374; FF 2004 6189).  
 [^art_4-2]: Nuovo testo giusta il n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RS 221.214.1). 
 
 ### Art. 4a[^art_4a-1] <a id="art-4a"></a>
@@ -102,7 +105,7 @@ Corruzione attiva e passiva
 
 <sup>2</sup> Non sono indebiti i vantaggi accettati contrattualmente dal terzo né quelli di esigua entità usuali nelle relazioni sociali.
 
-[^art_4a-1]: Introdotto dal n. 1 dall'art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371 2374; FF 2004 6189). 
+[^art_4a-1]: Introdotto dal n. 1 dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371 2374; FF 2004 6189). 
 
 ### Art. 5 <a id="art-5"></a>
 
@@ -285,7 +288,9 @@ Esecuzione
 
 [^art_21-1]: Abrogati dal n. I della LF del 24 mar. 1995 (RU 1995 4086; FF 1994 III 403). 
 
-## Capitolo 4: Disposizioni penali
+## Capitolo 4: Disposizioni penali[^capitolo_4_disposizioni_penali25-1]
+
+[^capitolo_4_disposizioni_penali25-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2−6 del Codice penale (RS 311.0), nel testo della LF del 13 dic. 2002 (RU 2006 3459). 
 
 ### Art. 23[^art_23-1] <a id="art-23"></a>
 
@@ -295,7 +300,7 @@ Concorrenza sleale
 
 <sup>2</sup> Può sporgere querela chiunque è legittimato all’azione civile secondo gli articoli 9 e 10.
 
-[^art_23-1]: Nuovo testo giusta il n. 1 dall'art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371 2374; FF 2004 6189). 
+[^art_23-1]: Nuovo testo giusta il n. 1 dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371 2374; FF 2004 6189). 
 
 ### Art. 24 <a id="art-24"></a>
 
