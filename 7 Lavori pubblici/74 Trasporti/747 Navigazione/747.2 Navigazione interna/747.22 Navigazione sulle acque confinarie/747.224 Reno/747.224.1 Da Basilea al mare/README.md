@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [747.224.111](747.224.111%20Regolamento%20di%20polizia%20per%20la%20navigazione%20sul%20Reno.md) | Regolamento di polizia per la navigazione sul Reno del 1<sup>o</sup> dicembre 1993 |  | 1995-01-01 | 2006-10-01 ([RU 2006 3039](https://fedlex.data.admin.ch/eli/oc/2006/470)) |
+| [747.224.111](747.224.111%20Regolamento%20di%20polizia%20per%20la%20navigazione%20sul%20Reno.md) | Regolamento di polizia per la navigazione sul Reno del 1<sup>o</sup> dicembre 1993 |  | 1995-01-01 | 2007-04-01 ([RU 2006 3037](https://fedlex.data.admin.ch/eli/oc/2006/469)) |
 | [747.224.111.2](747.224.111.2%20Regolamento%20di%20polizia%20per%20la%20navigazione%20sul%20Reno.md) | Regolamento di polizia per la navigazione sul Reno |  | 1995-10-01 | 2007-01-01 ([RU 2006 3043](https://fedlex.data.admin.ch/eli/oc/2006/472)) |
 | [747.224.112](747.224.112%20Prescrizioni%20concernenti%20il%20colore%20e%20l%27intensit%C3%A0%20luminosa%20dei%20fuochi%20di%20bordo%2C%20come%20anche%E2%80%A6.md) | Prescrizioni del 31 maggio 1990 concernenti il colore e l'intensità luminosa dei fuochi di bordo, come anche l'ammissione di fanali di segnalazione per la navigazione sul Reno |  | 1991-01-01 | 2004-10-01 ([RU 2004 3427](https://fedlex.data.admin.ch/eli/oc/2004/449)) |
 | [747.224.114.1](747.224.114.1%20Prescrizioni%20concernenti%20i%20requisiti%20minimi%20e%20le%20modalit%C3%A0%20di%20prova%20degli%20impianti%20radar%E2%80%A6.md) | Prescrizioni del 19 maggio 1989 concernenti i requisiti minimi e le modalità di prova degli impianti radar per la navigazione sul Reno |  | 1990-01-01 | 2004-01-01 ([RU 2003 376](https://fedlex.data.admin.ch/eli/oc/2003/80)) |
