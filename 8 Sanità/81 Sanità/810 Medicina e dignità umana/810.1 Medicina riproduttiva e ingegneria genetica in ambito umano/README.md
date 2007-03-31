@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [810.12](810.12%20Legge%20federale%20sugli%20esami%20genetici%20sull%27essere%20umano%20%28LEGU%29%20%282004%29.md) | Legge federale dell' 8 ottobre 2004 sugli esami genetici sull'essere umano (LEGU) | LEGU | 2007-04-01 | 2007-04-01 ([RU 2007 635](https://fedlex.data.admin.ch/eli/oc/2007/131)) |
 | [810.122.1](810.122.1%20Ordinanza%20sugli%20esami%20genetici%20sull%27essere%20umano%20%28OEGU%29%20%282007%29.md) | Ordinanza del 14 febbraio 2007 sugli esami genetici sull'essere umano (OEGU) | OEGU | 2007-04-01 | 2007-04-01 ([RU 2007 651](https://fedlex.data.admin.ch/eli/oc/2007/132)) |
 | [810.122.122](810.122.122%20Ordinanza%20del%20DFI%20sugli%20esami%20genetici%20sull%27essere%20umano%20%28OEGU-DFI%29.md) | Ordinanza del DFI del 14 febbraio 2007 sugli esami genetici sull'essere umano (OEGU-DFI) | OEGU-DFI | 2007-04-01 | 2007-04-01 ([RU 2007 665](https://fedlex.data.admin.ch/eli/oc/2007/133)) |
+| [810.122.2](810.122.2%20Ordinanza%20sull%27allestimento%20di%20profili%20del%20DNA%20in%20materia%20civile%20e%20amministrativa%20%28ODCA%29.md) | Ordinanza del 14 febbraio 2007 sull'allestimento di profili del DNA in materia civile e amministrativa (ODCA) | ODCA | 2007-04-01 | 2007-04-01 ([RU 2007 669](https://fedlex.data.admin.ch/eli/oc/2007/134)) |
