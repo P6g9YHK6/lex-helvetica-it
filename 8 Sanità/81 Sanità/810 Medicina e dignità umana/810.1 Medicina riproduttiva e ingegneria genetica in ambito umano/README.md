@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [810.113](810.113%20Ordinanza%20sulla%20Commissione%20nazionale%20d%27etica%20in%20materia%20di%20medicina%20umana%20%28OCNE%29.md) | Ordinanza del 4 dicembre 2000 sulla Commissione nazionale d'etica in materia di medicina umana (OCNE) | OCNE | 2001-01-01 | 2007-04-01 ([RU 2007 651](https://fedlex.data.admin.ch/eli/oc/2007/132)) |
 | [810.12](810.12%20Legge%20federale%20sugli%20esami%20genetici%20sull%27essere%20umano%20%28LEGU%29.md) | Legge federale dell' 8 ottobre 2004 sugli esami genetici sull'essere umano (LEGU) | LEGU | 2007-04-01 | 2007-04-01 ([RU 2007 635](https://fedlex.data.admin.ch/eli/oc/2007/131)) |
 | [810.122.1](810.122.1%20Ordinanza%20sugli%20esami%20genetici%20sull%27essere%20umano%20%28OEGU%29.md) | Ordinanza del 14 febbraio 2007 sugli esami genetici sull'essere umano (OEGU) | OEGU | 2007-04-01 | 2007-04-01 ([RU 2007 651](https://fedlex.data.admin.ch/eli/oc/2007/132)) |
+| [810.122.122](810.122.122%20Ordinanza%20del%20DFI%20sugli%20esami%20genetici%20sull%27essere%20umano%20%28OEGU-DFI%29.md) | Ordinanza del DFI del 14 febbraio 2007 sugli esami genetici sull'essere umano (OEGU-DFI) | OEGU-DFI | 2007-04-01 | 2007-04-01 ([RU 2007 665](https://fedlex.data.admin.ch/eli/oc/2007/133)) |
