@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [120.200](120.200%20Convenzione%20sulla%20Conferenza%20dei%20Governi%20cantonali.md) | Convenzione sulla Conferenza dei Governi cantonali |  | 1993-10-08 | 1993-10-08 |
+| [120.300](120.300%20Convenzione%20quadro%20per%20la%20collaborazione%20intercantonale%20con%E2%80%A6%20%28Convenzione%20quadro%20intercantonale%2C%20CQI%29.md) | Convenzione quadro per la collaborazione intercantonale con compensazione degli oneri | Convenzione quadro intercantonale, CQI | 2007-04-17 | 2007-04-17 |
