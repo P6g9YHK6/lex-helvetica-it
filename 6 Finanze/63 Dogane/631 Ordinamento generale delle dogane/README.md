@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [631.0](631.0%20Legge%20federale%20sulle%20dogane%20%28LD%29%20%281925%29.md) | Legge federale del 1<sup>o</sup> ottobre 1925 sulle dogane (LD) | LD | 1926-10-01 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
+| [631.0](631.0%20Legge%20sulle%20dogane%20%28LD%29.md) | Legge del 18 marzo 2005 sulle dogane (LD) | LD | 2007-05-01 | 2007-05-01 ([RU 2007 1411](https://fedlex.data.admin.ch/eli/oc/2007/249)) |
 | [631.01](631.01%20Ordinanza%20della%20legge%20sulle%20dogane%20%28OLD%29%20%281926%29.md) | Ordinanza del 10 luglio 1926 della legge sulle dogane (OLD) | OLD | 1926-10-01 | 2002-03-01 ([RU 2002 326](https://fedlex.data.admin.ch/eli/oc/2002/70)) |
 | [631.071](631.071%20Ordinanza%20concernente%20lo%20sdoganamento%20con%20trasmissione%20elettronica%20di%20dati%20%28OSTED%29.md) | Ordinanza del 3 febbraio 1999 concernente lo sdoganamento con trasmissione elettronica di dati (OSTED) | OSTED | 1999-04-01 | 1999-04-01 ([RU 1999 1300](https://fedlex.data.admin.ch/eli/oc/1999/176)) |
 | [631.09](631.09%20Ordinanza%20sulla%20sorveglianza%20del%20confine%20mediante%20videoapparecchi%20%281994%29.md) | Ordinanza del 26 ottobre 1994 sulla sorveglianza del confine mediante videoapparecchi |  | 1995-01-01 | 2005-03-01 ([RU 2005 1101](https://fedlex.data.admin.ch/eli/oc/2005/146)) |
