@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [631.013](631.013%20Ordinanza%20dell%E2%80%99AFD%20sulle%20dogane%20%28OD-AFD%29.md) | Ordinanza dell’AFD sulle dogane (OD-AFD) | OD-AFD | 2007-05-01 | 2007-05-01 ([RU 2007 1669](https://fedlex.data.admin.ch/eli/oc/2007/253)) |
 | [631.016](631.016%20Ordinanza%20del%20DFF%20concernente%20il%20traffico%20di%20perfezionamento.md) | Ordinanza del DFF del 4 aprile 2007 concernente il traffico di perfezionamento |  | 2007-05-01 | 2007-05-01 ([RU 2007 1687](https://fedlex.data.admin.ch/eli/oc/2007/254)) |
 | [631.035](631.035%20Ordinanza%20sugli%20emolumenti%20dell%E2%80%99Amministrazione%20federale%20delle%20dogane.md) | Ordinanza sugli emolumenti dell’Amministrazione federale delle dogane |  | 2007-05-01 | 2007-05-01 ([RU 2007 1691](https://fedlex.data.admin.ch/eli/oc/2007/255)) |
+| [631.051](631.051%20Ordinanza%20sulla%20Cassa%20di%20previdenza%20del%20personale%20delle%20dogane.md) | Ordinanza del 18 ottobre 2006 sulla Cassa di previdenza del personale delle dogane |  | 2007-05-01 | 2007-05-01 ([RU 2007 1705](https://fedlex.data.admin.ch/eli/oc/2007/256)) |
 | [631.09](631.09%20Ordinanza%20sulla%20sorveglianza%20del%20confine%20mediante%20videoapparecchi.md) | Ordinanza del 26 ottobre 1994 sulla sorveglianza del confine mediante videoapparecchi |  | 1995-01-01 | 2005-03-01 ([RU 2005 1101](https://fedlex.data.admin.ch/eli/oc/2005/146)) |
 | [631.144.0](631.144.0%20Ordinanza%20concernente%20i%20privilegi%20doganali%20delle%20missioni%20diplomatiche%20a%20Berna%20e%20dei%20posti%20consolari%E2%80%A6.md) | Ordinanza del 23 agosto 1989 concernente i privilegi doganali delle missioni diplomatiche a Berna e dei posti consolari in Svizzera |  | 1990-01-01 | 2007-05-01 ([RU 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
 | [631.145.0](631.145.0%20Ordinanza%20concernente%20i%20privilegi%20doganali%20delle%20organizzazioni%20internazionali%2C%20degli%20Stati%20nelle%E2%80%A6.md) | Ordinanza del 13 novembre 1985 concernente i privilegi doganali delle organizzazioni internazionali, degli Stati nelle loro relazioni con tali organizzazioni e delle missioni speciali di Stati esteri |  | 1985-12-01 | 2007-05-01 ([RU 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
