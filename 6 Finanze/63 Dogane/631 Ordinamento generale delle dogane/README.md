@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [631.0](631.0%20Legge%20sulle%20dogane%20%28LD%29.md) | Legge del 18 marzo 2005 sulle dogane (LD) | LD | 2007-05-01 | 2007-05-01 ([RU 2007 1411](https://fedlex.data.admin.ch/eli/oc/2007/249)) |
+| [631.01](631.01%20Ordinanza%20sulle%20dogane%20%28OD%29.md) | Ordinanza del 1° novembre 2006 sulle dogane (OD) | OD | 2007-05-01 | 2007-05-01 ([RU 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
 | [631.09](631.09%20Ordinanza%20sulla%20sorveglianza%20del%20confine%20mediante%20videoapparecchi%20%281994%29.md) | Ordinanza del 26 ottobre 1994 sulla sorveglianza del confine mediante videoapparecchi |  | 1995-01-01 | 2005-03-01 ([RU 2005 1101](https://fedlex.data.admin.ch/eli/oc/2005/146)) |
 | [631.144.0](631.144.0%20Ordinanza%20concernente%20i%20privilegi%20doganali%20delle%20missioni%20diplomatiche%20a%20Berna%20e%20dei%20posti%20consolari%E2%80%A6.md) | Ordinanza del 23 agosto 1989 concernente i privilegi doganali delle missioni diplomatiche a Berna e dei posti consolari in Svizzera |  | 1990-01-01 | 2007-05-01 ([RU 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
 | [631.145.0](631.145.0%20Ordinanza%20concernente%20i%20privilegi%20doganali%20delle%20organizzazioni%20internazionali%2C%20degli%20Stati%20nelle%E2%80%A6.md) | Ordinanza del 13 novembre 1985 concernente i privilegi doganali delle organizzazioni internazionali, degli Stati nelle loro relazioni con tali organizzazioni e delle missioni speciali di Stati esteri |  | 1985-12-01 | 2007-05-01 ([RU 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
