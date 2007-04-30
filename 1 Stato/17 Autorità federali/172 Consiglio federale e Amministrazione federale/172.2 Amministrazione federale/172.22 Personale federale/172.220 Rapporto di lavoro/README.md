@@ -2,14 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [172.220.1](172.220.1%20Legge%20sul%20personale%20federale%20%28LPers%29.md) | Legge del 24 marzo 2000 sul personale federale (LPers) | LPers | 2001-01-01 | 2007-01-01 ([RU 2005 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)) |
-| [172.220.11](172.220.11%20Ordinanza%20quadro%20relativa%20alla%20legge%20sul%20personale%20federale%20%28Ordinanza%20quadro%20LPers%29.md) | Ordinanza quadro del 20 dicembre 2000 relativa alla legge sul personale federale (Ordinanza quadro LPers) |  | 2001-01-01 | 2007-01-01 ([RU 2005 4607](https://fedlex.data.admin.ch/eli/oc/2005/600)) |
+| [172.220.11](172.220.11%20Ordinanza%20quadro%20relativa%20alla%20legge%20sul%20personale%20federale%20%28Ordinanza%20quadro%20LPers%29.md) | Ordinanza quadro del 20 dicembre 2000 relativa alla legge sul personale federale (Ordinanza quadro LPers) |  | 2001-01-01 | 2007-05-01 ([RU 2007 2235](https://fedlex.data.admin.ch/eli/oc/2007/312)) |
 | [172.220.111.1](172.220.111.1%20Ordinanza%20sulla%20conversione%20dei%20rapporti%20di%20servizio%20fondati%E2%80%A6%20%28Ordinanza%20di%20conversione%2C%20OF-LPers%29.md) | Ordinanza del 3 luglio 2001 sulla conversione dei rapporti di servizio fondati sull'ordinamento dei funzionari in rapporti di lavoro fondati sulla legge sul personale della Confederazione (Ordinanza di conversione, OF-LPers) | OF-LPers | 2001-07-01 | 2001-07-01 ([RU 2001 1846](https://fedlex.data.admin.ch/eli/oc/2001/285)) |
 | [172.220.111.2](172.220.111.2%20Ordinanza%20concernente%20l%27entrata%20in%20vigore%20della%20legge%20sul%20personale%20federale%20per%20l%27Amministrazione%E2%80%A6.md) | Ordinanza del 3 luglio 2001 concernente l'entrata in vigore della legge sul personale federale per l'Amministrazione federale, il Tribunale federale e i Servizi del Parlamento nonché il mantenimento in vigore e l'abrogazione di taluni atti legislativi (Ordinanza concernente l'entrata in vigore della LPers per 'Amministrazione federale) |  | 2002-01-01 | 2002-01-01 ([RU 2001 2197](https://fedlex.data.admin.ch/eli/oc/2001/318)) |
 | [172.220.111.3](172.220.111.3%20Ordinanza%20sul%20personale%20federale%20%28OPers%29.md) | Ordinanza del 3 luglio 2001 sul personale federale (OPers) | OPers | 2002-01-01 | 2007-02-01 ([RU 2007 869](https://fedlex.data.admin.ch/eli/oc/2007/157)) |
@@ -40,3 +40,4 @@
 | [172.220.116](172.220.116%20Ordinanza%20concernente%20l%27entrata%20in%20vigore%20della%20legge%20sul%20personale%20federale%20per%20la%20Posta%E2%80%A6.md) | Ordinanza del 21 novembre 2001 concernente l'entrata in vigore della legge sul personale federale per la Posta e il mantenimento in vigore di taluni atti legislativi (Ordinanza sull'entrata in vigore della LPers per la Posta) |  | 2002-01-01 | 2002-01-01 ([RU 2001 3292](https://fedlex.data.admin.ch/eli/oc/2001/489)) |
 | [172.220.117](172.220.117%20Ordinanza%20sui%20rapporti%20di%20lavoro%20del%20personale%20del%20Tribunale%20penale%20federale%2C%20del%20Tribunale%E2%80%A6%20%28OPersT%29.md) | Ordinanza del 26 settembre 2003 sui rapporti di lavoro del personale del Tribunale penale federale, del Tribunale amministrativo federale e del Tribunale federale dei brevetti (OPersT) | OPersT | 2003-11-01 | 2007-01-01 ([RU 2005 4595](https://fedlex.data.admin.ch/eli/oc/2005/598)) |
 | [172.220.12](172.220.12%20Ordinanza%20sulla%20retribuzione%20e%20su%20altre%20condizioni%E2%80%A6%20%28Ordinanza%20sulla%20retribuzione%20dei%20quadri%29.md) | Ordinanza del 19 dicembre 2003 sulla retribuzione e su altre condizioni contrattuali stipulate con i quadri superiori e gli organi direttivi di imprese e istituti della Confederazione (Ordinanza sulla retribuzione dei quadri) |  | 2004-02-01 | 2007-01-01 ([RU 2006 4403](https://fedlex.data.admin.ch/eli/oc/2006/669)) |
+| [172.220.141](172.220.141%20Ordinanza%20concernente%20l%27organo%20paritetico%20della%20cassa%20di%20previdenza%20della%20Confederazione%20%28OOPC%29.md) | Ordinanza del 2 maggio 2007 concernente l'organo paritetico della cassa di previdenza della Confederazione (OOPC) | OOPC | 2007-05-01 | 2007-05-01 ([RU 2007 2235](https://fedlex.data.admin.ch/eli/oc/2007/312)) |
