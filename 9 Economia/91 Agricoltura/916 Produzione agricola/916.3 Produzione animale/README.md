@@ -19,4 +19,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [916.322.1](916.322.1%20Ordinanza%20concernente%20l%27importazione%20di%20animali%20della%20specie%20equina%20%28Ordinanza%20sull%27importazione%E2%80%A6.md) | Ordinanza del 7 dicembre 1998 concernente l'importazione di animali della specie equina (Ordinanza sull'importazione di equini, OIEq) | OIEq | 1999-01-01 | 2007-01-01 ([RU 2006 2535](https://fedlex.data.admin.ch/eli/oc/2006/393)) |
+| [916.322.1](916.322.1%20Ordinanza%20concernente%20l%27importazione%20di%20animali%20della%20specie%20equina%20%28Ordinanza%20sull%27importazione%E2%80%A6.md) | Ordinanza del 7 dicembre 1998 concernente l'importazione di animali della specie equina (Ordinanza sull'importazione di equini, OIEq) | OIEq | 1999-01-01 | 2007-05-01 ([RU 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
