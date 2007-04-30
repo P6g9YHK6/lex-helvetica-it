@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [916.161](916.161%20Ordinanza%20concernente%20l%27immissione%20sul%20mercato%20di%20prodotti%E2%80%A6%20%28Ordinanza%20sui%20prodotti%20fitosanitari%2C%20OPF%29.md) | Ordinanza del 18 maggio 2005 concernente l'immissione sul mercato di prodotti fitosanitari (Ordinanza sui prodotti fitosanitari, OPF) | OPF | 2005-08-01 | 2007-04-01 ([RU 2007 821](https://fedlex.data.admin.ch/eli/oc/2007/152)) |
+| [916.161](916.161%20Ordinanza%20concernente%20l%27immissione%20sul%20mercato%20di%20prodotti%E2%80%A6%20%28Ordinanza%20sui%20prodotti%20fitosanitari%2C%20OPF%29.md) | Ordinanza del 18 maggio 2005 concernente l'immissione sul mercato di prodotti fitosanitari (Ordinanza sui prodotti fitosanitari, OPF) | OPF | 2005-08-01 | 2007-05-01 ([RU 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
