@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [734.26](734.26%20Ordinanza%20sui%20prodotti%20elettrici%20a%20bassa%20tensione%20%28OPBT%29.md) | Ordinanza del 9 aprile 1997 sui prodotti elettrici a bassa tensione (OPBT) | OPBT | 1997-05-01 | 2000-03-01 ([RU 2000 762](https://fedlex.data.admin.ch/eli/oc/2000/127)) |
 | [734.27](734.27%20Ordinanza%20concernente%20gli%20impianti%20elettrici%20a%20bassa%20tensione%20%28Ordinanza%20sugli%20impianti%20a%20bassa%E2%80%A6.md) | Ordinanza del 7 novembre 2001 concernente gli impianti elettrici a bassa tensione (Ordinanza sugli impianti a bassa tensione, OIBT) | OIBT | 2002-01-01 | 2002-01-01 ([RU 2002 128](https://fedlex.data.admin.ch/eli/oc/2002/22)) |
 | [734.272.3](734.272.3%20Ordinanza%20del%20DATEC%20sugli%20impianti%20elettrici%20a%20bassa%20tensione.md) | Ordinanza del DATEC del 15 maggio 2002 sugli impianti elettrici a bassa tensione |  | 2002-06-01 | 2002-06-01 ([RU 2002 1367](https://fedlex.data.admin.ch/eli/oc/2002/207)) |
+| [734.31](734.31%20Ordinanza%20sulle%20linee%20elettriche%20%28OLEl%29.md) | Ordinanza del 30 marzo 1994 sulle linee elettriche (OLEl) | OLEl | 1994-06-01 | 2007-05-01 ([RU 2007 1823](https://fedlex.data.admin.ch/eli/oc/2007/266)) |
 | [734.42](734.42%20Ordinanza%20sulle%20installazioni%20elettriche%20delle%20ferrovie%20%28OIEF%29.md) | Ordinanza del 5 dicembre 1994 sulle installazioni elettriche delle ferrovie (OIEF) | OIEF | 1995-01-01 | 2000-03-01 ([RU 2000 741](https://fedlex.data.admin.ch/eli/oc/2000/124)) |
 | [734.5](734.5%20Ordinanza%20sulla%20compatibilit%C3%A0%20elettromagnetica%20%28OCEM%29.md) | Ordinanza del 9 aprile 1997 sulla compatibilità elettromagnetica (OCEM) | OCEM | 1997-05-01 | 2001-01-01 ([RU 2000 3012](https://fedlex.data.admin.ch/eli/oc/2000/546)) |
 | [734.6](734.6%20Ordinanza%20sugli%20apparecchi%20e%20i%20sistemi%20di%20protezione%20utilizzati%20in%20ambienti%20esplosivi%20%28OASAE%29.md) | Ordinanza del 2 marzo 1998 sugli apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi (OASAE) | OASAE | 1998-04-01 | 2000-03-01 ([RU 2000 762](https://fedlex.data.admin.ch/eli/oc/2000/127)) |
