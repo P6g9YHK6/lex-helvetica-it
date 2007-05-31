@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [916.20](916.20%20Ordinanza%20sulla%20protezione%20dei%20vegetali%20%28OPV%29%20%282001%29.md) | Ordinanza del 28 febbraio 2001 sulla protezione dei vegetali (OPV) | OPV | 2001-07-01 | 2007-05-01 ([RU 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
+| [916.20](916.20%20Ordinanza%20sulla%20protezione%20dei%20vegetali%20%28OPV%29%20%282001%29.md) | Ordinanza del 28 febbraio 2001 sulla protezione dei vegetali (OPV) | OPV | 2001-07-01 | 2007-06-01 ([RU 2007 2369](https://fedlex.data.admin.ch/eli/oc/2007/329)) |
 | [916.202.1](916.202.1%20Ordinanza%20dell%27UFAG%20concernente%20le%20misure%20fitosanitarie%20a%20carattere%20temporaneo%20%28OMFT%29%20%282004%29.md) | Ordinanza dell'UFAG del 25 febbraio 2004 concernente le misure fitosanitarie a carattere temporaneo (OMFT) | OMFT | 2004-04-01 | 2005-03-01 ([RU 2005 1121](https://fedlex.data.admin.ch/eli/oc/2005/148)) |
 | [916.205.1](916.205.1%20Ordinanza%20del%20DEFR%20sui%20vegetali%20vietati.md) | Ordinanza del DEFR del 15 aprile 2002 sui vegetali vietati |  | 2002-05-01 | 2002-05-01 ([RU 2002 1098](https://fedlex.data.admin.ch/eli/oc/2002/176)) |
 | [916.225](916.225%20Ordinanza%20del%20DFE%20concernente%20i%20contributi%20federali%20alle%20indennit%C3%A0%20corrisposte%20in%20seguito%E2%80%A6.md) | Ordinanza del DFE concernente i contributi federali alle indennità corrisposte in seguito all'applicazione di provvedimenti fitosanitari ufficiali nell'interno del Paese |  | 2001-02-01 | 2001-02-01 ([RU 2001 454](https://fedlex.data.admin.ch/eli/oc/2001/90)) |
