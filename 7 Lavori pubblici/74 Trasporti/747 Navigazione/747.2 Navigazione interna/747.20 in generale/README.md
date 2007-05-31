@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -15,3 +15,4 @@
 | [747.201.5](747.201.5%20Ordinanza%20sull%27esame%20del%20tipo%20dei%20natanti.md) | Ordinanza del 23 gennaio 1985 sull'esame del tipo dei natanti |  | 1985-04-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [747.201.55](747.201.55%20Ordinanza%20concernente%20gli%20emolumenti%20del%20Servizio%20d%E2%80%99omologazione%20di%20natanti.md) | Ordinanza concernente gli emolumenti del Servizio d’omologazione di natanti |  | 2001-07-16 | 2001-07-16 ([RU 2001 1900](https://fedlex.data.admin.ch/eli/oc/2001/290)) |
 | [747.201.7](747.201.7%20Ordinanza%20concernente%20la%20costruzione%20e%20l%E2%80%99esercizio%20dei%20battelli%20e%20delle%20installazioni%20delle%20imprese%E2%80%A6.md) | Ordinanza concernente la costruzione e l’esercizio dei battelli e delle installazioni delle imprese pubbliche di navigazione (Ordinanza sulla costruzione dei battelli, OCB) | OCB | 1994-05-01 | 2007-04-01 ([RU 2007 911](https://fedlex.data.admin.ch/eli/oc/2007/161)) |
+| [747.201.71](747.201.71%20Disposizioni%20esecutive%20del%20DATEC%20all%27ordinanza%20sulla%20costruzione%20dei%20battelli%20%28DE-OCEB%2C%20DE-OCB%29.md) | Disposizioni esecutive del DATEC del 23 aprile 2007 all'ordinanza sulla costruzione dei battelli (DE-OCEB) | DE-OCB | 2007-06-01 | 2007-06-01 ([RU 2007 2261](https://fedlex.data.admin.ch/eli/oc/2007/315)) |
