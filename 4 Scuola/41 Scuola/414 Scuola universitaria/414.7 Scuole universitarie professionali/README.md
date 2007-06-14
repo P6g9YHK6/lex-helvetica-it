@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -14,4 +14,5 @@
 | [414.711.43](414.711.43%20Ordinanza%20del%20DEFR%20sul%20riconoscimento%20di%20agenzie%20per%20la%20valutazione%20e%20l%27accreditamento%20di%20scuole%E2%80%A6.md) | Ordinanza del DEFR del 4 maggio 2007 sul riconoscimento di agenzie per la valutazione e l'accreditamento di scuole universitarie professionali e dei loro cicli di studio (Ordinanza sulle agenzie di accreditamento di SUP) |  | 2007-05-15 | 2007-05-15 ([RU 2007 2067](https://fedlex.data.admin.ch/eli/oc/2007/294)) |
 | [414.711.5](414.711.5%20Ordinanza%20del%20DFE%20sull%E2%80%99ottenimento%20retroattivo%20del%20titolo%20di%20una%20scuola%20universitaria%20professionale.md) | Ordinanza del DFE sull’ottenimento retroattivo del titolo di una scuola universitaria professionale |  | 2000-10-01 | 2005-10-05 ([RU 2005 4655](https://fedlex.data.admin.ch/eli/oc/2005/609)) |
 | [414.712](414.712%20Ordinanza%20del%20DFE%20concernente%20i%20cicli%20di%20studio%2C%20gli%20studi%20postdiploma%20e%20i%20titoli%20delle%20scuole%E2%80%A6.md) | Ordinanza del DFE concernente i cicli di studio, gli studi postdiploma e i titoli delle scuole universitarie professionali |  | 2005-10-05 | 2005-10-05 ([RU 2005 4659](https://fedlex.data.admin.ch/eli/oc/2005/610)) |
+| [414.713.2](414.713.2%20Accordo%20fra%20il%20Dipartimento%20federale%20dell%27economia%20e%20la%20Conferenza%E2%80%A6%20%28Accordo%20sull%27accreditamento%20di%20SUP%29.md) | Accordo del 23 maggio 2007 fra il Dipartimento federale dell'economia e la Conferenza dei direttori cantonali della pubblica educazione sul trasferimento a terzi della valutazione e dell'accreditamento di scuole universitarie professionali e dei loro cicli di studio (Accordo sull'accreditamento di SUP) |  | 2007-06-15 | 2007-06-15 ([RU 2007 2411](https://fedlex.data.admin.ch/eli/oc/2007/335)) |
 | [414.715](414.715%20Ordinanza%20del%20DFE%20concernente%20l%E2%80%99ammissione%20agli%20studi%20delle%20scuole%20universitarie%20professionali.md) | Ordinanza del DFE concernente l’ammissione agli studi delle scuole universitarie professionali |  | 2005-10-05 | 2005-10-05 ([RU 2005 4665](https://fedlex.data.admin.ch/eli/oc/2005/611)) |
