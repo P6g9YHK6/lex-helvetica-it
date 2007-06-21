@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -14,3 +14,5 @@
 | [811.400](811.400%20Legge%20d%E2%80%99applicazione%20della%20legge%20federale%20sui%20consultori%20di%20gravidanza.md) | Legge d’applicazione della legge federale sui consultori di gravidanza |  | 1988-02-23 | 1988-02-23 |
 | [811.410](811.410%20Regolamento%20sull%E2%80%99interruzione%20della%20gravidanza.md) | Regolamento sull’interruzione della gravidanza |  | 1995-03-15 | 2007-03-30 |
 | [811.550](811.550%20Regolamento%20concernente%20i%20servizi%20di%20urgenza%20medica%20negli%20ospedali%20e%20nelle%20cliniche.md) | Regolamento concernente i servizi di urgenza medica negli ospedali e nelle cliniche |  | 2005-05-03 | 2005-05-03 |
+| [811.715](811.715%20Direttiva%20del%20Dipartimento%20della%20sanit%C3%A0%20e%20della%20socialit%C3%A0%20sui%20servizi%20di%20Emergenza%E2%80%A6%20%28categoria%20A%29.md) | Direttiva del Dipartimento della sanità e della socialità sui servizi di Emergenza e Pronto Soccorso (categoria A) |  | 2007-06-22 | 2007-06-22 |
+| [811.716](811.716%20Direttiva%20del%20Dipartimento%20della%20sanit%C3%A0%20e%20della%20socialit%C3%A0%20sui%20servizi%20di%20Pronto%20Soccorso%20%28categoria%20B%29.md) | Direttiva del Dipartimento della sanità e della socialità sui servizi di Pronto Soccorso (categoria B) |  | 2007-06-22 | 2007-06-22 |
