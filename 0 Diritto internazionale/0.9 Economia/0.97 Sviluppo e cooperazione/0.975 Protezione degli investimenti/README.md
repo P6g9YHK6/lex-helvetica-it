@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 84](https://img.shields.io/badge/Atti-84-A3261F)
+![Atti: 85](https://img.shields.io/badge/Atti-85-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [0.975.212.7](0.975.212.7%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Popolare%20Democratica%20d%27Algeria%20concernente%20la%20promozione%E2%80%A6%20%282004%29.md) | Accordo del 30 novembre 2004 tra il Consiglio federale svizzero e il Governo della Repubblica Popolare Democratica d'Algeria concernente la promozione e la protezione reciproca degli investimenti |  | 2005-08-15 | 2005-08-15 ([RU 2006 1911](https://fedlex.data.admin.ch/eli/oc/2006/298)) |
 | [0.975.215.4](0.975.215.4%20Accordo%20con%20la%20Repubblica%20Argentina%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281991%29.md) | Accordo del 12 aprile 1991 tra la Confederazione Svizzera e la Repubblica Argentina concernente la promozione e la protezione reciproche degli investimenti |  | 1992-11-06 | 1992-11-06 ([RU 1999 1598](https://fedlex.data.admin.ch/eli/oc/1999/240)) |
 | [0.975.215.6](0.975.215.6%20Accordo%20con%20il%20Governo%20della%20Repubblica%20d%27Armenia%20concernente%20la%20promozione%20e%20la%20protezione%E2%80%A6%20%281998%29.md) | Accordo del 19 novembre 1998 tra il Consiglio federale svizzero e il Governo della Repubblica d'Armenia concernente la promozione e la protezione reciproche degli investimenti |  | 2002-11-04 | 2002-11-04 ([RU 2003 2453](https://fedlex.data.admin.ch/eli/oc/2003/359)) |
+| [0.975.216.4](0.975.216.4%20Accordo%20con%20il%20Governo%20della%20Repubblica%20dell%27Azerbaigian%20concernente%20la%20promozione%E2%80%A6%20%282006%29.md) | Accordo del 23 febbraio 2006 tra il Consiglio federale svizzero e il Governo della Repubblica dell'Azerbaigian concernente la promozione e la protezione reciproca degli investimenti |  | 2007-06-25 | 2007-06-25 ([RU 2007 4371](https://fedlex.data.admin.ch/eli/oc/2007/590)) |
 | [0.975.216.7](0.975.216.7%20Accordo%20con%20la%20Repubblica%20popolare%20del%20Bangladesh%20concernente%20la%20promozione%20e%20la%20protezione%E2%80%A6%20%282000%29.md) | Accordo del 14 ottobre 2000 tra la Confederazione Svizzera e la Repubblica popolare del Bangladesh concernente la promozione e la protezione reciproche degli investimenti |  | 2001-09-03 | 2001-09-03 ([RU 2003 1629](https://fedlex.data.admin.ch/eli/oc/2003/254)) |
 | [0.975.216.8](0.975.216.8%20Accordo%20con%20le%20Barbados%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%20degli%20investimenti%20%281995%29.md) | Accordo del 29 marzo 1995 tra la Confederazione Svizzera e le Barbados concernente la promozione e la protezione reciproche degli investimenti |  | 1995-12-22 | 1995-12-22 ([RU 1999 637](https://fedlex.data.admin.ch/eli/oc/1999/94)) |
 | [0.975.216.9](0.975.216.9%20Accordo%20con%20la%20Repubblica%20di%20Bielorussia%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281993%29.md) | Accordo del 28 maggio 1993 tra la Confederazione Svizzera e la Repubblica di Bielorussia concernente la promozione e la protezione reciproche degli investimenti |  | 1994-07-13 | 1994-07-13 ([RU 1999 2067](https://fedlex.data.admin.ch/eli/oc/1999/322)) |
