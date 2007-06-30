@@ -3,8 +3,8 @@ sr: "700"
 title: "Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT)"
 short: "LPT"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20070101/it"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20070701/it"
+version_date: "2007-07-01"
 type: "Legge federale"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sulla pianificazione del territorio, LPT)[^legge_sulla_pianificazione_del_territori-1]
 
-del 22 giugno 1979 (Stato 13  giugno 2006)
+del 22 giugno 1979 (Stato 1° luglio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -138,7 +138,11 @@ I piani direttori indicano almeno:
 
 <sup>1</sup> I Cantoni disciplinano competenza e procedura.
 
-<sup>2</sup> Essi regolano, per l’elaborazione dei piani direttori, il modo di collaborazione dei Comuni e degli altri enti ai quali incombono compiti d’incidenza territoriale.
+<sup>2</sup> Essi regolano, per l’elaborazione dei piani direttori, il modo di collaborazione dei Comuni, degli altri enti ai quali incombono compiti d’incidenza territoriale, nonché delle organizzazioni di protezione dell’ambiente, della natura e del paesaggio legittimate a ricorrere conformemente all’articolo 55 della legge del 7 ottobre 1983[^art_10-1] sulla protezione dell’ambiente e all’articolo 12 della legge federale del 1° luglio 1966[^art_10-2] sulla protezione della natura e del paesaggio.[^art_10-3]
+
+[^art_10-1]: RS 814.01 
+[^art_10-2]: RS 451 
+[^art_10-3]: Nuovo testo giusta il n. II 2 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701 2708; FF 2005 4777 4817). 
 
 ### Art. 11 Approvazione del Consiglio federale <a id="art-11"></a>
 
@@ -295,7 +299,7 @@ Cambiamenti di destinazione senza lavori di trasformazione fuori delle zone edif
 
 ### Art. 24b[^art_24b-1] <a id="art-24b"></a>
 
-mAziende accessorie non agricole fuori delle zone edificabili
+Aziende accessorie non agricole fuori delle zone edificabili
 
 <sup>1</sup> Se le aziende agricole non possono sussistere senza una fonte di reddito supplementare, è possibile autorizzare lavori di trasformazione degli edifici e impianti esistenti per installare un’azienda accessoria affine non agricola. Il requisito giusta l’articolo 24 lettera a non dev’essere soddisfatto.
 
@@ -391,7 +395,9 @@ Approvazione dei piani d’utilizzazione da parte dell’autorità cantonale
 
 ## Titolo terzo: Sussidi federali
 
-### Art. 28<sup>19</sup> <a id="art-28"></a>
+### Art. 28[^art_28-1] <a id="art-28"></a>
+
+[^art_28-1]: Abrogato dal n. I della LF del 13 dic. 2002 (RU 2003 1021; FF 2002 6208). 
 
 ### Art. 29 Sussidi per le indennità conseguenti a misure di protezione <a id="art-29"></a>
 
@@ -410,8 +416,6 @@ I Cantoni istituiscono un ufficio per la pianificazione del territorio.
 ### Art. 32 Ufficio federale dello sviluppo territoriale[^art_32-1] <a id="art-32"></a>
 
 L’Ufficio federale dello sviluppo territoriale è il servizio competente della Confederazione.
-
-<sup>19</sup> Abrogato dal n. I della LF del 13 dic. 2002 (RU 2003 1021; FF 2002 6208).
 
 [^art_32-1]: Nuova denominazione giusta il DCF non pubblicato del 17 mag. 2000. Di detta modifica è stato tenuto conto in tutto il presente testo. 
 
