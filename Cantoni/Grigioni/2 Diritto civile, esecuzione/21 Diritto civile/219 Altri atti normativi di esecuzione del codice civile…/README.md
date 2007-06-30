@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [219.050](219.050%20Legge%20sull%27affiliazione.md) | Legge sull'affiliazione |  | 2007-07-01 | 2007-07-01 ([GR 2007-038](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1537/pdf_file)) |
 | [219.100](219.100%20Ordinanza%20concernente%20la%20vigilanza%20sulle%20fondazioni.md) | Ordinanza concernente la vigilanza sulle fondazioni |  | 2005-11-01 | 2007-01-01 |
 | [219.110](219.110%20Tariffa%20per%20la%20vigilanza%20sulle%20fondazioni%20e%20la%20previdenza%20professionale.md) | Tariffa per la vigilanza sulle fondazioni e la previdenza professionale |  | 2003-07-01 | 2003-07-01 |
 | [219.150](219.150%20Approvazione%20della%20Convenzione%20intercantonale%20sulla%20vigilanza%20sulle%20fondazioni%20e%20LPP%20della%20Svizzera%E2%80%A6.md) | Approvazione della Convenzione intercantonale sulla vigilanza sulle fondazioni e LPP della Svizzera orientale del 26 settembre 2005 da parte del Cantone dei Grigioni (Adesione alla vigilanza sulle fondazioni e LPP della Svizzera orientale) |  | 2006-08-31 | 2006-08-31 |
