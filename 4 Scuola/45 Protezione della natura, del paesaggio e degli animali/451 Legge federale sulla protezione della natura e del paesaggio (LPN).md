@@ -3,8 +3,8 @@ sr: "451"
 title: "Legge federale del 1<sup>o</sup> luglio 1966 sulla protezione della natura e del paesaggio (LPN)"
 short: "LPN"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20070101/it"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20070701/it"
+version_date: "2007-07-01"
 type: "Legge federale"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LPN)[^lpn_1-1]
 
-del 1° luglio 1966 (Stato 13  giugno 2006)
+del 1° luglio 1966 (Stato 1° luglio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -169,52 +169,106 @@ Per le costruzioni e gli impianti militari esentati dall’obbligo d’autorizza
 [^art_11-1]: RS 510.10 
 [^art_11-2]: Nuovo testo giusta il n. 6 dell’all. alla L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 (RS 510.10). 
 
-### Mezzi giuridici dei Comuni e delle associazioni
+### Diritto di ricorso dei Comuni e delle organizzazioni
+
+### 1. Legittimazione a ricorrere
 
 #### Art. 12[^art_12-1] <a id="art-12"></a>
 
-<sup>1</sup> In quanto le decisioni dei Cantoni e le decisioni delle autorità federali siano impugnabili in ultima istanza mediante ricorso al Tribunale amministrativo federale o al Tribunale federale, il diritto di ricorrere spetta ai Comuni e alle associazioni aventi un’importanza nazionale che esistano da più di dieci anni e si occupino per statuto della protezione della natura o del paesaggio, della conservazione dei monumenti storici o di scopi affini puramente ideali.[^art_12-2]
+<sup>1</sup> Sono legittimati a ricorrere contro le decisioni delle autorità cantonali o federali:
 
-<sup>2</sup> Il Consiglio federale designa le associazioni che hanno diritto di ricorso.
+- a. i Comuni;
+- b. le organizzazioni che si occupano della protezione della natura e del paesaggio, della conservazione dei monumenti storici o di scopi affini, se:
+- 1. sono attive a livello nazionale;
+- 2. perseguono scopi meramente ideali; eventuali attività economiche devono servire a conseguire gli scopi ideali.
 
-<sup>3</sup> I Comuni e le associazioni sono anche autorizzati:
+<sup>2</sup> Le organizzazioni sono legittimate a ricorrere soltanto per censure in ambiti giuridici che rientrano da almeno dieci anni negli scopi previsti nel loro statuto.
 
-- a. ad avvalersi dei mezzi giuridici cantonali;
-- b. a presentare opposizioni e domande conformemente agli articoli 9, 35 e 55 della legge federale del 20 giugno 1930[^art_12-3] sull’espropriazione.
+<sup>3</sup> Il Consiglio federale designa le organizzazioni legittimate a ricorrere.
 
-<sup>4</sup> Il ricorso contro una decisione concernente la concessione di un sussidio federale non è ammissibile qualora la progettazione, le installazioni o gli impianti siano già stati oggetto, nell’adempimento di compiti della Confederazione, di una decisione ai sensi del capoverso 1.
+<sup>4</sup> La competenza di presentare il ricorso spetta all’organo esecutivo su
 
-<sup>5</sup> Il ricorso contro una decisione concernente la concessione di un sussidio federale non è inoltre ammissibile se nel corso di una procedura cantonale relativa alla progettazione, alle installazioni o all’impianto, i Comuni e le associazioni non hanno interposto rimedi giuridici, benché ne avessero la possibilità, contro la prima decisione comunicata conformemente all’articolo 12a capoverso 1.
+premo dell’organizzazione.
 
-[^art_12-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
-[^art_12-2]: Nuovo testo giusta il n. 43 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
-[^art_12-3]: RS 711 
+<sup>5</sup> Le organizzazioni possono abilitare le loro sottoorganizzazioni cantonali e sovracantonali giuridicamente autonome a fare opposizione in generale e a presentare ricorso in singoli casi nell’ambito locale d’attività.
 
-### Comunicazione della decisione e intervento
+[^art_12-1]: Nuovo testo giusta il n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701 2708; FF 2005 4777 4817)e dal 1° lug. 2010 per le attività economiche di cui alla lett. b n. 2 (n. III cpv. 3 di detta mod.). 
+
+### 2. Inammissibilità del ricorso contro decisioni concernenti la concessione di sussidi federali
 
 #### Art. 12a[^art_12a-1] <a id="art-12a"></a>
 
-<sup>1</sup> Qualora la procedura comporti un diritto di ricorso ai sensi dell’articolo 12 capoverso 1, l’autorità comunica la propria decisione ai Comuni e alle associazioni tramite notifica scritta o pubblicazione sul Foglio federale o sull’organo ufficiale del Cantone. Di regola la pubblicazione dura 30 giorni.[^art_12a-2]
+Il ricorso contro una decisione concernente la concessione di un sussidio federale non è ammissibile qualora la progettazione, le opere o gli impianti siano già stati altrimenti oggetto, nell’adempimento di compiti della Confederazione, di una decisione ai sensi dell’articolo 12 capoverso 1.
 
-<sup>2</sup> Se il diritto federale o cantonale prevede l’attuazione di una procedura d’opposizione prima dell’emanazione della decisione, Comuni e associazioni sono legittimati al ricorso soltanto se hanno partecipato a questa procedura d’opposizione in qualità di parti. In tal caso la domanda va pubblicata secondo quanto disposto dal capoverso 1.
+[^art_12a-1]: Introdotto dal n. I della LF del 24 mar. 1995 (RU 1996 214 224; FF 1991 III 897). Nuovo testo giusta il n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701 2708; FF 2005 4777 4817). 
 
-<sup>3</sup> I Comuni e le associazioni che non hanno interposto rimedi giuridici possono intervenire come parti nell’ulteriore fase procedurale soltanto se la decisione viene modificata a favore di un’altra parte ed esse ne risultano lese.
-
-<sup>4</sup> I capoversi 1 e 3 non sono applicabili se sul progetto si decide nell’ambito della procedura di cui alla legge federale del 20 giugno 1930[^art_12a-3] sull’espropriazione.
-
-[^art_12a-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
-[^art_12a-2]: Per. 2 introdotto dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). 
-[^art_12a-3]: RS 711 
-
-### Mezzi giuridici dei Cantoni e dell’ufficio federale competente
+### 3. Comunicazione della decisione
 
 #### Art. 12b[^art_12b-1] <a id="art-12b"></a>
 
-<sup>1</sup> I Cantoni possono ricorrere contro le decisioni di autorità federali ai sensi dell’articolo 12 capoverso 1.
+<sup>1</sup> L’autorità comunica ai Comuni e alle organizzazioni la propria decisione secondo l’articolo 12 capoverso 1 mediante notifica scritta o pubblicazione nel Foglio federale o nell’organo ufficiale del Cantone. La pubblicazione dura di norma 30 giorni.
 
-<sup>2</sup> L’ufficio federale competente può ricorrere contro le decisioni cantonali ai sensi dell’articolo 12 capoverso 1; può avvalersi dei mezzi giuridici del diritto federale e cantonale.
+<sup>2</sup> Nelle procedure di opposizione previste dal diritto federale o cantonale, anche le domande devono essere pubblicate secondo il capoverso 1.
 
-[^art_12b-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^art_12b-1]: Introdotto dal n. I della LF del 24 mar. 1995 (RU 1996 214; FF 1991 III 897). Nuovo testo giusta il n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701 2708; FF 2005 4777 4817). 
+
+### 4. Perdita della legittimazione a ricorrere
+
+#### Art. 12c[^art_12c-1] <a id="art-12c"></a>
+
+<sup>1</sup> I Comuni e le organizzazioni che non hanno interposto un rimedio giuridico possono intervenire come parte nel seguito della procedura soltanto se la decisione è modificata in modo tale da arrecare loro un pregiudizio. Per le espropriazioni si applica la legge federale del 20 giugno 1930[^art_12c-2] sull’espropriazione.
+
+<sup>2</sup> I Comuni e le organizzazioni che non hanno partecipato a una procedura di opposizione prevista dal diritto federale o cantonale non possono più interporre ricorso.
+
+<sup>3</sup> In materia di piani di utilizzazione con valenza di decisione formale le organizzazioni non possono far valere in una fase procedurale successiva le censure che nelle fasi procedurali precedenti hanno omesso di far valere o sono state respinte definitivamente.
+
+<sup>4</sup> In materia di piani di utilizzazione i capoversi 2 e 3 si applicano anche alle opposizioni e ai ricorsi interposti secondo il diritto cantonale.
+
+[^art_12c-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701 2708; FF 2005 4777 4817). 
+[^art_12c-2]: RS 711 
+
+### 5. Accordi fra richiedenti e organizzazioni
+
+#### Art. 12d[^art_12d-1] <a id="art-12d"></a>
+
+<sup>1</sup> Se il richiedente e l’organizzazione stipulano accordi in merito a impegni inerenti a questioni di diritto pubblico, tali accordi sono considerati esclusivamente come proposte congiunte a destinazione dell’autorità. L’autorità ne tiene conto nella sua decisione. Ne prescinde se sussistono vizi ai sensi dell’articolo 49 della legge federale del 20 dicembre 1968[^art_12d-2] sulla procedura amministrativa.
+
+<sup>2</sup> Sono illeciti gli accordi fra i richiedenti e le organizzazioni relativi a prestazioni finanziarie o di altra natura destinate a:
+
+- a. far applicare obblighi di diritto pubblico, in particolare oneri imposti dalle autorità;
+- b. realizzare misure che non sono previste dal diritto pubblico o che non sono in relazione con il progetto;
+- c. compensare la rinuncia al ricorso o qualsiasi altro comportamento processuale.
+
+<sup>3</sup> L’autorità di ricorso non entra nel merito dei ricorsi che configurano un abuso di diritto o qualora l’organizzazione abbia chiesto prestazioni illecite ai sensi del capoverso 2.
+
+[^art_12d-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701 2708; FF 2005 4777 4817). 
+[^art_12d-2]: RS 172.021 
+
+### 6. Inizio anticipato dei lavori
+
+#### Art. 12e[^art_12e-1] <a id="art-12e"></a>
+
+I lavori di costruzione possono essere cominciati prima della fine della procedura, a condizione che il suo esito non possa influire su di essi.
+
+[^art_12e-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701 2708; FF 2005 4777 4817). 
+
+### 7. Spese procedurali
+
+#### Art. 12f [^art_12f-1] <a id="art-12f"></a>
+
+Le spese della procedura di ricorso dinnanzi alle autorità federali sono a carico dell’organizzazione soccombente.
+
+[^art_12f-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701 2708; FF 2005 4777 4817). 
+
+#### Diritto di ricorso dei Cantoni e dell’ufficio federale competente
+
+##### Art. 12g[^art_12g-1] <a id="art-12g"></a>
+
+<sup>1</sup> I Cantoni sono legittimati a ricorrere contro le decisioni delle autorità federali conformemente all’articolo 12 capoverso 1.
+
+<sup>2</sup> L’Ufficio federale competente è legittimato a ricorrere contro le decisioni cantonali conformemente all’articolo 12 capoverso 1; può avvalersi dei rimedi giuridici del diritto federale e cantonale.
+
+[^art_12g-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701 2708; FF 2005 4777 4817). 
 
 ## Capo II: Promovimento della protezione della natura, della protezione del paesaggio e della conservazione dei monumenti storici da parte della Confederazione e provvedimenti federali[^capo_ii-1] 
 
@@ -431,9 +485,9 @@ Per l’acclimazione di specie, sottospecie e razze animali e vegetali forestier
 
 [^art_23-1]: Nuovo testo giusta l’art. 27 n. 2 della LF del 20 giu. 1986 su la caccia e la protezione dei mammiferi e degli uccelli selvatici, in vigore dal 1° apr. 1988 (RS 922.0). 
 
-## Capo IIIa:[^capo_iiia_69-1]
+## Capo IIIa:[^capo_iiia_72-1]
 
-[^capo_iiia_69-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^capo_iiia_72-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
 
 ## Paludi e zone palustri di particolare bellezza e d’importanza nazionale 
 
@@ -481,19 +535,18 @@ La protezione delle paludi di particolare bellezza e d’importanza nazionale è
 - c. misure per proteggere l’uomo da catastrofi naturali;
 - d. gli impianti infrastrutturali occorrenti per l’applicazione delle lettere a a c.
 
-## Capo IV:[^capo_iv_70_disposizioni_penali-1] Disposizioni penali
+## Capo IV:[^capo_iv_73_disposizioni_penali-1] Disposizioni penali
 
-[^capo_iv_70_disposizioni_penali-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459). 
+[^capo_iv_73_disposizioni_penali-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459). 
 
 ### Delitti
 
 #### Art. 24[^art_24-1] <a id="art-24"></a>
 
-<sup>1</sup> È punito con la detenzione fino a un anno o con la multa fino a 100 000 franchi chiunque intenzionalmente e senza averne il diritto:
+<sup>1</sup> È punito con la detenzione fino a un anno o con la multa fino a 100 000 franchi chiunque intenzionalmente e senza averne il diritto: a.[^art_24-2] distrugge o danneggia in modo grave una rarità naturale o un monumento protetti giusta la presente legge, un luogo storico protetto, un paesaggio naturale protetto oppure un biotopo protetto;
 
-- a.[^art_24-2] distrugge o danneggia in modo grave una rarità naturale o un monumento protetti giusta la presente legge, un luogo storico protetto, un paesaggio naturale protetto oppure un biotopo protetto;
 - b. dissoda, sotterra o annienta altrimenti la vegetazione ripuale ai sensi dell’articolo 21.
-- c.[^art_24-3] distrugge o danneggia in modo grave una rarità naturale o antichità sotterrate di pregio scientifico[^art_24-4] (art. 724 cpv. 1 CC[^art_24-5]).
+- c.[^art_24-3] distrugge o danneggia in modo grave una rarità naturale o antichità sotterrate di pregio scientifico[^art_24-4] (art. 724 cpv. 1 Codice civile svizzero, CC[^art_24-5]).
 - d.[^art_24-6] importa o esporta, fa transitare nel Paese o entra in possesso di piante o prodotti vegetali menzionati negli allegati I–III della Convenzione del 3 marzo 1973[^art_24-7] sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione violandone le disposizioni.
 
 <sup>2</sup> Se l’autore ha agito per negligenza, la pena è dell’arresto o della multa fino a 40 000 franchi.
@@ -501,7 +554,7 @@ La protezione delle paludi di particolare bellezza e d’importanza nazionale è
 [^art_24-1]: Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254 257; FF 1985 II 1261). 
 [^art_24-2]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
 [^art_24-3]: Introdotta dal n. I della LF del 24 mar. 1995 (RU 1996 214; FF 1991 III 897). Nuovo testo giusta l’art. 32 n. 4 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RS 444.1). 
-[^art_24-4]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 58, cpv. 1, LParl; RS 171.10). 
+[^art_24-4]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 58 cpv. 1 LParl; RS 171.10). 
 [^art_24-5]: RS 210 
 [^art_24-6]: Introdotta dal n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 (RU 1997 1152 1153; FF 1995 IV 589) 
 [^art_24-7]: RS 0.453 
@@ -562,9 +615,9 @@ Indipendentemente da un procedimento penale, chiunque danneggia una rarità natu
 
 [^art_24e-1]: Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
 
-## Capo V: Organizzazione e informazione[^capo_v_organizzazione_e_informazione89-1]
+## Capo V: Organizzazione e informazione[^capo_v_organizzazione_e_informazione92-1]
 
-[^capo_v_organizzazione_e_informazione89-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155 1176; FF 1993 II 1213). 
+[^capo_v_organizzazione_e_informazione92-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155 1176; FF 1993 II 1213). 
 
 ### Organizzazione[^organizzazione-1]
 
