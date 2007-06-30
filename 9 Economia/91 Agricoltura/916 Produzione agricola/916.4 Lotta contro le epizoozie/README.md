@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -23,5 +23,4 @@
 | [916.443.12](916.443.12%20Ordinanza%20concernente%20l%27importazione%20e%20il%20transito%20per%20via%20aerea%20di%20animali%20provenienti%20da%20Paesi%E2%80%A6%20%28OITA%29.md) | Ordinanza del 18 aprile 2007 concernente l'importazione e il transito per via aerea di animali provenienti da Paesi terzi (OITA) | OITA | 2007-07-01 | 2007-07-01 ([RU 2007 2743](https://fedlex.data.admin.ch/eli/oc/2007/360)) |
 | [916.443.13](916.443.13%20Ordinanza%20concernente%20l%27importazione%20e%20il%20transito%20per%20via%20aerea%20di%20prodotti%20animali%E2%80%A6%20%28OITPA%29%20%282007%29.md) | Ordinanza del 18 aprile 2007 concernente l'importazione e il transito per via aerea di prodotti animali provenienti da Paesi terzi (OITPA) | OITPA | 2007-07-01 | 2007-07-01 ([RU 2007 2755](https://fedlex.data.admin.ch/eli/oc/2007/361)) |
 | [916.443.14](916.443.14%20Ordinanza%20concernente%20l%27importazione%20di%20animali%20da%20compagnia%20%28OIAC%29%20%282007%29.md) | Ordinanza del 18 aprile 2007 concernente l'importazione di animali da compagnia (OIAC) | OIAC | 2007-07-01 | 2007-07-01 ([RU 2007 2769](https://fedlex.data.admin.ch/eli/oc/2007/362)) |
-| [916.443.41](916.443.41%20Ordinanza%20dell%27UFV%20%282-06%29%20sulle%20misure%20transitorie%20per%20l%27importazione%20e%20il%20transito%20di%20pollame%E2%80%A6.md) | Ordinanza dell'UFV (2/06) del 16 marzo 2006 sulle misure transitorie per l'importazione e il transito di pollame da reddito e di prodotti derivati provenienti dalla Francia e dai Paesi Bassi |  | 2006-04-04 | 2006-04-04 ([RU 2006 1087](https://fedlex.data.admin.ch/eli/oc/2006/193)) |
 | [916.472](916.472%20Ordinanza%20sulle%20tasse%20dell%27Ufficio%20federale%20della%20sicurezza%E2%80%A6%20%28Ordinanza%20sulle%20tasse%20dell%27USAV%29.md) | Ordinanza del 30 ottobre 1985 sulle tasse dell'Ufficio federale della sicurezza alimentare e di veterinaria (Ordinanza sulle tasse dell'USAV) |  | 1986-01-01 | 2007-04-01 ([RU 2007 561](https://fedlex.data.admin.ch/eli/oc/2007/113)) |
