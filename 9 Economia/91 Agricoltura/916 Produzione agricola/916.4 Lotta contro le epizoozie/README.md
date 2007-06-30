@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -18,6 +18,7 @@
 | [916.407](916.407%20Ordinanza%20concernente%20l%27assegnazione%20di%20contributi%20ai%20costi%20per%20l%27eliminazione%20dei%20sottoprodotti%E2%80%A6.md) | Ordinanza del 10 novembre 2004 concernente l'assegnazione di contributi ai costi per l'eliminazione dei sottoprodotti di origine animale |  | 2005-01-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [916.441.22](916.441.22%20Ordinanza%20concernente%20l%27eliminazione%20dei%20sottoprodotti%20di%20origine%20animale%20%28OESA%29.md) | Ordinanza del 23 giugno 2004 concernente l'eliminazione dei sottoprodotti di origine animale (OESA) | OESA | 2004-07-01 | 2007-07-01 ([RU 2007 2711](https://fedlex.data.admin.ch/eli/oc/2007/358)) |
 | [916.443.10](916.443.10%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20e%20prodotti%20animali%20%28OITE%29.md) | Ordinanza del 18 aprile 2007 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali (OITE) | OITE | 2007-05-01 | 2007-07-01 ([RU 2007 1847](https://fedlex.data.admin.ch/eli/oc/2007/269)) |
+| [916.443.106](916.443.106%20Ordinanza%20del%20DFE%20sul%20controllo%20dell%E2%80%99importazione%20e%20del%20transito%E2%80%A6%20%28Ordinanza%20sui%20controlli%20OITE%29.md) | Ordinanza del DFE sul controllo dell’importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE) |  | 2007-07-01 | 2007-07-01 ([RU 2007 2717](https://fedlex.data.admin.ch/eli/oc/2007/359)) |
 | [916.443.40](916.443.40%20Ordinanza%20dell%27UFV%20%281-06%29%20concernente%20misure%20provvisorie%20al%20confine%20per%20la%20lotta%20contro%20la%20peste%E2%80%A6.md) | Ordinanza dell'UFV (1/06) del 16 marzo 2006 concernente misure provvisorie al confine per la lotta contro la peste aviaria classica |  | 2006-04-04 | 2007-03-06 ([RU 2007 583](https://fedlex.data.admin.ch/eli/oc/2007/114)) |
 | [916.443.41](916.443.41%20Ordinanza%20dell%27UFV%20%282-06%29%20sulle%20misure%20transitorie%20per%20l%27importazione%20e%20il%20transito%20di%20pollame%E2%80%A6.md) | Ordinanza dell'UFV (2/06) del 16 marzo 2006 sulle misure transitorie per l'importazione e il transito di pollame da reddito e di prodotti derivati provenienti dalla Francia e dai Paesi Bassi |  | 2006-04-04 | 2006-04-04 ([RU 2006 1087](https://fedlex.data.admin.ch/eli/oc/2006/193)) |
 | [916.472](916.472%20Ordinanza%20sulle%20tasse%20dell%E2%80%99Ufficio%20federale%20di%20veterinaria%20%28OT-UFV%29.md) | Ordinanza sulle tasse dell’Ufficio federale di veterinaria (OT-UFV) | OT-UFV | 1986-01-01 | 2007-04-01 ([RU 2007 561](https://fedlex.data.admin.ch/eli/oc/2007/113)) |
