@@ -3,8 +3,8 @@ sr: "291"
 title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070301/it"
-version_date: "2007-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070701/it"
+version_date: "2007-07-01"
 type: "Legge federale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,11 +15,11 @@ source_format: "pdf-a"
 
 ## (LDIP)
 
-del 18 dicembre 1987  (Stato 20  febbraio 2007)
+del 18 dicembre 1987 (Stato 1° luglio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-data la competenza della Confederazione in materia di politica estera[^ldip-1], visto l’articolo 64 della Costituzione federale[^ldip-2], visto il messaggio del Consiglio federale del 10 novembre 1982[^ldip-3], [^ldip-4]
+data la competenza della Confederazione in materia di politica estera[^ldip-1], visto l’articolo 64 della Costituzione federale[^ldip-2], visto il messaggio del Consiglio federale del 10 novembre 1982[^ldip-3],[^ldip-4]
 
 decreta:
 
@@ -194,15 +194,19 @@ Sono fatte salve le disposizioni del diritto svizzero che, dato il loro scopo pa
 
 [^art_20-1]: RS 210 
 
-### II. Sede e stabile organizzazione delle società
+### II. Sede e stabile organizzazione delle società e dei trust
 
-#### Art. 21 <a id="art-21"></a>
+#### Art. 21[^art_21-1] <a id="art-21"></a>
 
-<sup>1</sup> Per le società la sede vale domicilio.
+<sup>1</sup> Per le società e per i trust ai sensi dell’articolo 149a la sede vale domicilio.
 
-<sup>2</sup> È considerato sede di società il luogo designato nello statuto o nel contratto di società. Se manca una tale designazione, è considerato sede il luogo in cui la società è amministrata effettivamente.
+<sup>2</sup> È considerato sede di una società il luogo designato nello statuto o nel contratto di società. Se manca una tale designazione, è considerato sede il luogo in cui la società è amministrata effettivamente.
 
-<sup>3</sup> La stabile organizzazione di una società si trova nello Stato dove essa ha la sede o una succursale.
+<sup>3</sup> È considerato sede di un trust il luogo della sua amministrazione designato nelle disposizioni del trust in forma scritta o altra forma che ne consenta la prova per testo. Se manca una tale designazione, è considerato sede il luogo in cui il trust è amministrato effettivamente.
+
+<sup>4</sup> La stabile organizzazione di una società o di un trust si trova nello Stato dove la società o il trust ha la sede o in uno degli Stati dove vi è una sua succursale.
+
+[^art_21-1]: Nuovo testo giusta l’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore dal 1° lug. 2007 (RU 2007 2849 2853; FF 2006 517). 
 
 ### III. Cittadinanza
 
@@ -243,8 +247,7 @@ La cittadinanza di una persona rispetto a uno Stato è determinata secondo il di
 
 Una decisione straniera è riconosciuta in Svizzera se:
 
-- a. vi era competenza dei tribunali o delle autorità dello Stato in cui fu pronunciata;
-- b. non può più essere impugnata con un rimedio giuridico ordinario o è definitiva e
+- a. vi era competenza dei tribunali o delle autorità dello Stato in cui fu pronunciata; b. non può più essere impugnata con un rimedio giuridico ordinario o è definitiva e
 - c. non sussiste alcun motivo di rifiuto giusta l’articolo 27.
 
 #### 2. Competenza dell’autorità estera
@@ -636,9 +639,9 @@ Se i coniugi non sono domiciliati in Svizzera ed uno di loro è cittadino svizze
 - b. il coniuge convenuto ha accettato incondizionatamente la competenza del tribunale straniero o
 - c. il coniuge convenuto è d’accordo con il riconoscimento della decisione in Svizzera.
 
-## Capitolo 3a:[^capitolo_3a_12_unione_domestica_registra-1] Unione domestica registrata
+## Capitolo 3a:[^capitolo_3a_13_unione_domestica_registra-1] Unione domestica registrata
 
-[^capitolo_3a_12_unione_domestica_registra-1]: Introdotto dal n. 17 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231). 
+[^capitolo_3a_13_unione_domestica_registra-1]: Introdotto dal n. 17 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231). 
 
 ### I. Applicazione del capitolo 3
 
@@ -1140,7 +1143,7 @@ Se il convenuto non ha né domicilio o dimora abituale, né una stabile organizz
 
 <sup>3</sup> Per le azioni concernenti le condizioni di lavoro e di salario applicabili alla prestazione lavorativa sono inoltre competenti i tribunali svizzeri del luogo in cui il lavoratore è stato distaccato per un periodo di tempo limitato e per svolgere tutta o una parte del suo lavoro all’estero.[^art_115-1]
 
-[^art_115-1]: Introdotto dal n. 1 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 (SR 823.20). 
+[^art_115-1]: Introdotto dal n. 1 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 (RS 823.20). 
 
 ### II. Diritto applicabile
 
@@ -1300,7 +1303,8 @@ Per le azioni derivanti da indebito arricchimento sono competenti i tribunali sv
 
 <sup>2</sup> Se questo luogo non può essere determinato, sono competenti:
 
-- a. in caso di responsabilità dell’esercente dell’impianto nucleare, i tribunali svizzeri del luogo di situazione dell’impianto; b. in caso di responsabilità del titolare del permesso di trasporto, i tribunali svizzeri del domicilio, anche elettivo, di costui.
+- a. in caso di responsabilità dell’esercente dell’impianto nucleare, i tribunali svizzeri del luogo di situazione dell’impianto;
+- b. in caso di responsabilità del titolare del permesso di trasporto, i tribunali svizzeri del domicilio, anche elettivo, di costui.
 
 <sup>3</sup> Per le azioni intese a dare esecuzione al diritto d’accesso contro il titolare di una collezione di dati sono competenti i tribunali menzionati nell’articolo 129 oppure i tribunali svizzeri del luogo nel quale la collezione di dati è gestita o utilizzata.[^art_130-1]
 
@@ -1334,7 +1338,7 @@ Verificatosi l’evento dannoso, le parti possono sempre pattuire l’applicazio
 
 #### 2. In particolare
 
-##### a. Incidenti della circolazione
+##### a. Incidenti della circolazione stradale
 
 ###### Art. 134 <a id="art-134"></a>
 
@@ -1381,9 +1385,9 @@ Le pretese derivanti da immissioni nocive da un fondo sono regolate, a scelta de
 
 ###### Art. 139 <a id="art-139"></a>
 
-<sup>1</sup> Le pretese derivanti da una lesione arrecata alla personalità tramite i mezzi di comunicazione sociale, segnatamente tramite la stampa, la radio, la televisione o altri mezzi di pubblica informazione, sono regolate, a scelta del danneggiato: a. dal diritto dello Stato di dimora abituale del danneggiato, sempreché l’autore della lesione dovesse presumere che l’effetto si sarebbe prodotto in questo Stato;
+<sup>1</sup> Le pretese derivanti da una lesione arrecata alla personalità tramite i mezzi di comunicazione sociale, segnatamente tramite la stampa, la radio, la televisione o altri mezzi di pubblica informazione, sono regolate, a scelta del danneggiato:
 
-- b. dal diritto dello Stato della stabile organizzazione o della dimora abituale dell’autore della lesione o
+- a. dal diritto dello Stato di dimora abituale del danneggiato, sempreché l’autore della lesione dovesse presumere che l’effetto si sarebbe prodotto in questo Stato; b. dal diritto dello Stato della stabile organizzazione o della dimora abituale dell’autore della lesione o
 - c. dal diritto dello Stato in cui l’atto lesivo esplica effetto, sempreché l’autore dovesse presumere che l’effetto si sarebbe pro-dotto in questo Stato.
 
 <sup>2</sup> Il diritto di risposta nei confronti dei mezzi di comunicazione sociale periodici è regolato esclusivamente dal diritto dello Stato in cui è apparsa la pubblicazione o è stata diffusa l’emissione radiofonica o televisiva.
@@ -1418,7 +1422,7 @@ Il danneggiato può far valere direttamente la sua pretesa contro l’assicurato
 
 ### I. Pluralità di debitori
 
-#### 1. Pretese contro più debitori
+#### 1. Pretese contro
 
 ##### Art. 143 <a id="art-143"></a>
 
@@ -1494,6 +1498,71 @@ Se il creditore ha pretese contro più debitori, le conseguenze giuridiche sotto
 - d. concerne pretese derivanti dall’esercizio di una stabile organizzazione ed è stata pronunciata nella sede della medesima;
 - e. concerne pretese derivanti da indebito arricchimento, è stata pronunciata nel luogo di commissione o di effetto dell’atto e il convenuto non era domiciliato in Svizzera o
 - f. concerne pretese derivanti da atto illecito, è stata pronunciata nel luogo di commissione o di effetto dell’atto e il convenuto non era domiciliato in Svizzera.
+
+## Capitolo 9a:[^capitolo_9a_24_trust-1] Trust
+
+[^capitolo_9a_24_trust-1]: Introdotto dall’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore dal 1° lug. 2007 (RU 2007 2849 2853; FF 2006 517). 
+
+### I. Definizione
+
+#### Art. 149a <a id="art-149a"></a>
+
+Per trust s’intendono i trust istituiti con atto giuridico ai sensi della Convenzione dell’Aia del 1° luglio 1985[^art_149a-1] relativa alla legge applicabile ai trust e al loro riconoscimento, indipendentemente dal fatto che siano stati provati per scritto conformemente all’articolo 3 della Convenzione.
+
+[^art_149a-1]: RS 0.221.371 
+
+### II. Competenza
+
+#### Art. 149b <a id="art-149b"></a>
+
+<sup>1</sup> In materia di trust è determinante la proroga di foro conformemente alle disposizioni del trust. La scelta o una relativa abilitazione contenuta in tali disposizioni va osservata soltanto se effettuata in forma scritta o altra forma che ne consenta la prova per testo. Salvo diversa stipulazione, il foro prorogato è esclusivo. L’articolo 5 capoverso 2 si applica per analogia.
+
+<sup>2</sup> Il tribunale pattuito non può declinare la propria competenza se:
+
+- a. una parte, il trust o un trustee ha il domicilio, la dimora abituale o una stabile organizzazione nel Cantone del tribunale pattuito; o
+- b. una parte rilevante dei beni posti in trust si trova in Svizzera.
+
+<sup>3</sup> In assenza di una proroga di foro valida o se in base a quest’ultima al tribunale pattuito non spetta la competenza esclusiva, sono competenti i tribunali svizzeri:
+
+- a. del domicilio o, in mancanza di domicilio, della dimora abituale del convenuto;
+- b. della sede del trust; o
+- c. del luogo della stabile organizzazione, per le azioni fondate sull’attività di una stabile organizzazione in Svizzera.
+
+<sup>4</sup> In caso di controversie inerenti alla responsabilità in seguito ad emissione pubblica di titoli di partecipazione e di prestiti è inoltre possibile proporre azione presso i tribunali svizzeri del luogo di emissione. Questa competenza non può essere esclusa mediante proroga di foro.
+
+### III. Diritto applicabile
+
+#### Art. 149c <a id="art-149c"></a>
+
+<sup>1</sup> Il diritto applicabile ai trust è regolato dalla Convenzione dell’Aia del 1° luglio 1985[^art_149c-1] relativa alla legge applicabile ai trust ed al loro riconoscimento.
+
+<sup>2</sup> Il diritto applicabile designato dalla Convenzione è determinante anche per i trust per i quali, in virtù dell’articolo 5 della Convenzione, la stessa non è applicabile o, in virtù dell’articolo 13 della Convenzione, non vi è obbligo di riconoscimento.
+
+[^art_149c-1]: RS 0.221.371 
+
+### IV. Disposizioni speciali concernenti la pubblicità
+
+#### Art. 149d <a id="art-149d"></a>
+
+<sup>1</sup> Se i beni in trust sono iscritti a nome dei trustee nel registro fondiario, nel registro del naviglio o nel registro aeronautico, l’esistenza di un rapporto di trust può essere oggetto di una menzione.
+
+<sup>2</sup> I rapporti di trust inerenti a diritti immateriali registrati in Svizzera sono iscritti su domanda nei rispettivi registri.
+
+<sup>3</sup> Se non è menzionato né iscritto, il rapporto di trust è inefficace nei confronti dei terzi in buona fede.
+
+### V. Decisioni straniere
+
+#### Art. 149e <a id="art-149e"></a>
+
+<sup>1</sup> Le decisioni straniere in materia di trust sono riconosciute in Svizzera se:
+
+- a. sono state pronunciate da un tribunale validamente pattuito ai sensi dell’articolo 149b capoverso 1;
+- b. sono state pronunciate nello Stato di domicilio, di dimora abituale o della stabile organizzazione del convenuto;
+- c. sono state pronunciate nello Stato di sede del trust;
+- d. sono state pronunciate nello Stato al cui diritto è assoggettato il trust; o
+- e. sono riconosciute nello Stato di sede del trust e il convenuto non era domiciliato in Svizzera.
+
+<sup>2</sup> L’articolo 165 capoverso 2 si applica per analogia alle decisioni straniere concernenti pretese derivanti dall’emissione pubblica di titoli di partecipazione e di prestiti per mezzo di prospetti, circolari o analoghe pubblicazioni.
 
 ## Capitolo 10: Società
 
@@ -2086,7 +2155,7 @@ Se l’istanza di riconoscimento o esecuzione di una decisione straniera è pend
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore. Allegato
 
-## Abrogazione e modificazione di atti legislativi
+## Abrogazione e modifica di atti legislativi
 
 ## I. Abrogazioni
 
@@ -2098,7 +2167,7 @@ Sono abrogati:
 - d. l’articolo 85 della legge federale del 19 dicembre 1958[^i_abrogazioni-3] sulla circolazione stradale;
 - e. l’articolo 30 della legge federale 26 settembre 1890[^i_abrogazioni-4] sulla protezione delle marche di fabbrica e di commercio, delle indicazioni di provenienza di merci e delle distinzioni industriali;
 - f. l’articolo 14 capoverso 3 della legge federale del 30 marzo 1900[^i_abrogazioni-5] sui disegni e modelli industriali;
-- g. l’articolo 41 capoverso 2 della legge federale del 20 marzo 1975<sup>60</sup> sulla pro-tezione delle nuove piante.
+- g. l’articolo 41 capoverso 2 della legge federale del 20 marzo 1975<sup>64</sup> sulla pro-tezione delle nuove piante.
 
 [^i_abrogazioni-1]: [CS 2 723; RU 1972 2653 n. II 1, 1977 237 n. II 1, 1986 122 n. II 1] 
 [^i_abrogazioni-2]: RS 220 
@@ -2106,11 +2175,11 @@ Sono abrogati:
 [^i_abrogazioni-4]: [CS 2 829; RU 1951 931 art. 1, 1971 1617, 1992 288 all. n. 8. RS 232.11 art. 74] 
 [^i_abrogazioni-5]: [CS 2 857; RU 1962 479, 1988 1776 all. n. I lett. f, 1992 288 all. n. 9, 1995 1784 5050 all. n. 3. RU 2002 1456 all. n. 1]. RS 232.16 
 
-## II. Modificazioni
+## II. Modifiche
 
-### 1. Legge federale del 16 dicembre 1943[^1_legge_federale_del_16_dicembre_194361_-1] sull’organizzazione giudiziaria
+### 1. Legge federale del 16 dicembre 1943[^1_legge_federale_del_16_dicembre_194365_-1] sull’organizzazione giudiziaria
 
-[^1_legge_federale_del_16_dicembre_194361_-1]: [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1] 
+[^1_legge_federale_del_16_dicembre_194365_-1]: [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1] 
 
 #### Art. 43 titolo marginale e cpv. 1 <a id="art-43-2"></a>
 
@@ -2152,20 +2221,20 @@ Sono abrogati:
 
 …
 
-### 2. Legge federale del 25 giugno 1954[^2_legge_federale_del_25_giugno_195462_su-1] sui brevetti d’invenzione
+### 2. Legge federale del 25 giugno 1954[^2_legge_federale_del_25_giugno_195466_su-1] sui brevetti d’invenzione
 
-[^2_legge_federale_del_25_giugno_195462_su-1]: RS 232.14. La modifica qui appresso é inserita nella LF menzionata. RS 273. La modifica qui appresso é inserita nella L menzionata. 
+[^2_legge_federale_del_25_giugno_195466_su-1]: RS 232.14. La modifica qui appresso é inserita nella LF menzionata. RS 273. La modifica qui appresso é inserita nella L menzionata. 
 
 #### Art. 75 cpv. 1 lett. b <a id="art-75-2"></a>
 
 …
 
-### 3. Legge federale del 4 dicembre 1947<sup>63</sup> di procedura civile
+### 3. Legge federale del 4 dicembre 1947<sup>67</sup> di procedura civile
 
 #### Art. 2 cpv. 2 <a id="art-2-2"></a>
 
 …
 
-Data dell’entrata in vigore: 1° gennaio 198954
+Data dell’entrata in vigore: 1° gennaio 198958
 
-<sup>54</sup> DCF del 27 ott. 1988 (RU 1988 1827) 
+<sup>58</sup> DCF del 27 ott. 1988 (RU 1988 1827) 
