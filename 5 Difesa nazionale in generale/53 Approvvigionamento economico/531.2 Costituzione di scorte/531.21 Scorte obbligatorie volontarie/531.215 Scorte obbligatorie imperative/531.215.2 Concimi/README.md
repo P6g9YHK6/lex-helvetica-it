@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [531.215.25](531.215.25%20Ordinanza%20concernente%20la%20costituzione%20di%20scorte%20obbligatorie%20di%20concimi%20e%20di%20prodotti%E2%80%A6.md) | Ordinanza del 16 marzo 1992 concernente la costituzione di scorte obbligatorie di concimi e di prodotti per la concimazione |  | 1992-05-01 | 2007-01-01 ([RU 2006 2995](https://fedlex.data.admin.ch/eli/oc/2006/464)) |
+| [531.215.25](531.215.25%20Ordinanza%20concernente%20la%20costituzione%20di%20scorte%20obbligatorie%20di%20concimi%20%28Ordinanza%20sulle%20scorte%E2%80%A6.md) | Ordinanza del 4 aprile 2007 concernente la costituzione di scorte obbligatorie di concimi (Ordinanza sulle scorte obbligatorie di concimi) |  | 2007-07-01 | 2007-07-01 ([RU 2007 2257](https://fedlex.data.admin.ch/eli/oc/2007/314)) |
