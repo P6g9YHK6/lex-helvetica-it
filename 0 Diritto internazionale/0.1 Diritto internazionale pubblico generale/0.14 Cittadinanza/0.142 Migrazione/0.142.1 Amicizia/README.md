@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 163](https://img.shields.io/badge/Atti-163-A3261F)
+![Atti: 164](https://img.shields.io/badge/Atti-164-A3261F)
 
 ## Settori
 
@@ -127,6 +127,7 @@
 | [0.142.115.659](0.142.115.659%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Moldova%20concernente%20la%20riammissione%20di%20persone%20senza%E2%80%A6%20%282003%29.md) | Accordo del 6 novembre 2003 tra il Consiglio federale svizzero e il Governo della Repubblica di Moldova concernente la riammissione di persone senza dimora autorizzata |  | 2004-06-01 | 2004-06-01 ([RU 2004 2783](https://fedlex.data.admin.ch/eli/oc/2004/344)) |
 | [0.142.115.677](0.142.115.677%20Accordo%20con%20il%20Governo%20di%20S.A.S.%20il%20Principe%20di%20Monaco%20relativo%20allo%20scambio%20di%20tirocinanti%20%281996%29.md) | Accordo del 25 marzo 1996 tra il Consiglio federale svizzero e il Governo di S.A.S. il Principe di Monaco relativo allo scambio di tirocinanti |  | 1996-03-25 | 1996-03-25 ([RU 1996 1236](https://fedlex.data.admin.ch/eli/oc/1996/1236_1236_1236)) |
 | [0.142.115.731](0.142.115.731%20Scambio%20di%20note%20che%20conferma%20la%20validit%C3%A0%20con%20il%20Montenegro%20del%20Trattato%20di%20domicilio%E2%80%A6%20%28Jugoslavia%29.md) | Scambio di note del 29 giugno/10 luglio 2007 che conferma la validità tra la Svizzera e il Montenegro del Trattato di domicilio e consolare del 16 febbraio 1888 tra la Svizzera e la Serbia (Jugoslavia) |  | 2007-07-10 | 2007-07-10 ([RU 2008 1735](https://fedlex.data.admin.ch/eli/oc/2008/249)) |
+| [0.142.115.739](0.142.115.739%20Scambio%20di%20note%20che%20conferma%20la%20validit%C3%A0%20con%20il%20Montenegro%20dell%27Accordo%20con%20il%20Governo%E2%80%A6%20%282007%29.md) | Scambio di note del 29 giugno/10 luglio 2007 che conferma la validità tra la Svizzera e il Montenegro dell'Accordo del 3 luglio 1997 tra il Consiglio federale svizzero e il Governo della Repubblica federale di Jugoslavia sul rimpatrio e la riaccettazione di cittadini svizzeri e jugoslavi soggiacenti all'obbligo di partenza |  | 2007-07-10 | 2007-07-10 ([RU 2008 1737](https://fedlex.data.admin.ch/eli/oc/2008/250)) |
 | [0.142.115.772](0.142.115.772%20Scambio%20di%20note%20con%20la%20Namibia%20concernente%20la%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%E2%80%A6%20%281995%29.md) | Scambio di note del 13 agosto/18 settembre 1995 tra la Svizzera e la Namibia concernente la soppressione reciproca dell'obbligo del visto per i titolari di passaporti diplomatici, di servizio o speciali |  | 1995-10-18 | 1995-10-18 ([RU 1995 5035](https://fedlex.data.admin.ch/eli/oc/1995/5035_5035_5035)) |
 | [0.142.115.981](0.142.115.981%20Trattato%20concernente%20lo%20Spitzberg%20%28Norvegia%29%20%28con%20Annesso%29.md) | Trattato del 9 febbraio 1920 concernente lo Spitzberg (Norvegia) (con Annesso) |  | 1925-06-30 | 2001-01-26 ([RU 2001 264](https://fedlex.data.admin.ch/eli/oc/2001/54)) |
 | [0.142.115.987](0.142.115.987%20Accordo%20con%20la%20Norvegia%20sullo%20scambio%20di%20stagisti%20%281986%29.md) | Accordo del 14 agosto 1986 tra la Svizzera e la Norvegia sullo scambio di stagisti |  | 1986-08-14 | 1986-08-14 ([RU 1986 2242](https://fedlex.data.admin.ch/eli/oc/1986/2242_2242_2242)) |
