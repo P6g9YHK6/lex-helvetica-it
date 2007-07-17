@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.360.123.1](0.360.123.1%20Accordo%20con%20il%20Consiglio%20dei%20Ministri%20della%20Repubblica%20di%20Albania%20sulla%20cooperazione%20di%20polizia%E2%80%A6%20%282005%29.md) | Accordo del 21 settembre 2005 tra il Consiglio federale svizzero e il Consiglio dei Ministri della Repubblica di Albania sulla cooperazione di polizia nella lotta contro la criminalità |  | 2007-07-18 | 2007-07-18 ([RU 2007 3911](https://fedlex.data.admin.ch/eli/oc/2007/518)) |
 | [0.360.136.1](0.360.136.1%20Accordo%20con%20la%20Repubblica%20federale%20di%20Germania%20sulla%20cooperazione%20transfrontaliera%20in%20materia%E2%80%A6%20%281999%29.md) | Accordo del 27 aprile 1999 tra la Confederazione Svizzera e la Repubblica federale di Germania sulla cooperazione transfrontaliera in materia di polizia e giudiziaria (Accordo di polizia tra Svizzera e Germania) |  | 2002-03-01 | 2002-03-01 ([RU 2002 2730](https://fedlex.data.admin.ch/eli/oc/2002/400)) |
 | [0.360.163.1](0.360.163.1%20Accordo%20tra%20la%20Confederazione%20Svizzera%2C%20la%20Repubblica%20d%27Austria%20e%20il%20Principato%E2%80%A6%20%281999%29.md) | Accordo del 27 aprile 1999 tra la Confederazione Svizzera, la Repubblica d'Austria e il Principato del Liechtenstein sulla cooperazione transfrontaliera delle autorità preposte alla sicurezza e alla dogana |  | 2001-07-01 | 2001-07-01 ([RU 2002 2730](https://fedlex.data.admin.ch/eli/oc/2002/400)) |
 | [0.360.349.1](0.360.349.1%20Accordo%20con%20il%20Governo%20della%20Repubblica%20francese%20sulla%20cooperazione%20transfrontaliera%E2%80%A6%20%28con%20Dich.%20comune%29%20%281998%29.md) | Accordo dell' 11 maggio 1998 tra il Consiglio federale svizzero e il Governo della Repubblica francese sulla cooperazione transfrontaliera in materia giudiziaria, di polizia e doganale (con Dich. comune) |  | 2000-09-01 | 2000-09-01 ([RU 2001 1524](https://fedlex.data.admin.ch/eli/oc/2001/224)) |
