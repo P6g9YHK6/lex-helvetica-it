@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [430.000](430.000%20Legge%20sulla%20formazione%20professionale%20e%20sulle%20offerte%20di%20formazione%20continua%20%28LFPFC%29.md) | Legge sulla formazione professionale e sulle offerte di formazione continua | LFPFC | 2004-08-15 | 2007-01-01 |
+| [430.000](430.000%20Legge%20sulla%20formazione%20professionale%20e%20sulle%20offerte%20di%20formazione%20continua%20%28LFPFC%29.md) | Legge sulla formazione professionale e sulle offerte di formazione continua | LFPFC | 2004-08-15 | 2007-08-01 |
 | [430.010](430.010%20Ordinanza%20d%27esecuzione%20della%20legge%20cantonale%20sulla%20formazione%20professionale.md) | Ordinanza d'esecuzione della legge cantonale sulla formazione professionale |  | 2000-03-27 | 2000-03-27 |
 | [430.015](430.015%20Ordinanza%20sulla%20maturit%C3%A0%20professionale.md) | Ordinanza sulla maturità professionale |  | 2004-08-15 | 2004-08-15 |
 | [430.020](430.020%20Ordinanza%20sulle%20tasse%20per%20l%27Ufficio%20della%20formazione%20professionale.md) | Ordinanza sulle tasse per l'Ufficio della formazione professionale |  | 1998-10-27 | 1998-10-27 |
