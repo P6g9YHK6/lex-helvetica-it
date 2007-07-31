@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [632.319](632.319%20Ordinanza%20sulle%20aliquote%20di%20dazio%20per%20le%20merci%20nel%20traffico%20con%20gli%20Stati%20con%E2%80%A6%20%28escluse%20l%E2%80%99AELS%20e%20la%20CE%29.md) | Ordinanza sulle aliquote di dazio per le merci nel traffico con gli Stati con cui esistono accordi di libero scambio (escluse l’AELS e la CE) |  | 1995-07-01 | 2007-05-01 ([RU 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
+| [632.319](632.319%20Ordinanza%20sulle%20aliquote%20di%20dazio%20per%20le%20merci%20nel%20traffico%20con%E2%80%A6%20%28Ordinanza%20sul%20libero%20scambio%202%29.md) | Ordinanza del 27 giugno 1995 sulle aliquote di dazio per le merci nel traffico con partner di libero scambio (esclusi gli Stati membri dell'UE e dell'AELS) (Ordinanza sul libero scambio 2) |  | 1995-07-01 | 2007-08-01 ([RU 2007 3483](https://fedlex.data.admin.ch/eli/oc/2007/433)) |
