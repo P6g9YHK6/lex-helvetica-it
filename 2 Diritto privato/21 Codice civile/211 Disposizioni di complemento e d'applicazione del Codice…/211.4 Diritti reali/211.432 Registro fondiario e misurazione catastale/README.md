@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [211.432.1](211.432.1%20Regolamento%20per%20il%20registro%20fondiario%20%28RRF%29.md) | Regolamento del 22 febbraio 1910 per il registro fondiario (RRF) | RRF | 1912-01-01 | 2007-01-01 ([RU 2006 2923](https://fedlex.data.admin.ch/eli/oc/2006/446)) |
+| [211.432.11](211.432.11%20Ordinanza%20tecnica%20del%20DFGP%20e%20del%20DDPS%20sul%20registro%20fondiario%20%28OTRF%29.md) | Ordinanza tecnica del DFGP e del DDPS del 6 giugno 2007 sul registro fondiario (OTRF) | OTRF | 2007-08-01 | 2007-08-01 ([RU 2007 3353](https://fedlex.data.admin.ch/eli/oc/2007/408)) |
 | [211.432.2](211.432.2%20Ordinanza%20concernente%20la%20misurazione%20ufficiale%20%28OMU%29.md) | Ordinanza del 18 novembre 1992 concernente la misurazione ufficiale (OMU) | OMU | 1993-01-01 | 2003-04-01 ([RU 2003 507](https://fedlex.data.admin.ch/eli/oc/2003/111)) |
 | [211.432.21](211.432.21%20Ordinanza%20tecnica%20del%20DDPS%20sulla%20misurazione%20ufficiale%20%28OTEMU%29.md) | Ordinanza tecnica del DDPS del 10 giugno 1994 sulla misurazione ufficiale (OTEMU) | OTEMU | 1994-07-01 | 2003-04-01 ([RU 2003 514](https://fedlex.data.admin.ch/eli/oc/2003/112)) |
 | [211.432.261](211.432.261%20Ordinanza%20concernente%20la%20patente%20federale%20d%27ingegnere%20geometra.md) | Ordinanza del 16 novembre 1994 concernente la patente federale d'ingegnere geometra |  | 1995-01-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
