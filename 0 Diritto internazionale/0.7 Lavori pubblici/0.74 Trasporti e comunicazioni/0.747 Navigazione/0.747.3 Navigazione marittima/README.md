@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
+![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.747.305.11](0.747.305.11%20Convenzione%20internazionale%20concernente%20il%20mare%20territoriale%20e%20la%20zona%20attigua%20%281958%29.md) | Convenzione internazionale del 29 aprile 1958 concernente il mare territoriale e la zona attigua |  | 1966-06-17 | 2004-04-26 ([RU 2004 3619](https://fedlex.data.admin.ch/eli/oc/2004/492)) |
 | [0.747.305.12](0.747.305.12%20Convenzione%20internazionale%20concernente%20l%27alto%20mare%20%28con%20all.%29.md) | Convenzione internazionale del 29 aprile 1958 concernente l'alto mare (con all.) |  | 1966-06-17 | 2004-06-24 ([RU 2005 1293](https://fedlex.data.admin.ch/eli/oc/2005/191)) |
+| [0.747.305.13](0.747.305.13%20Convenzione%20internazionale%20concernente%20gli%20zoccoli%20continentali%20%281958%29.md) | Convenzione internazionale del 29 aprile 1958 concernente gli zoccoli continentali |  | 1966-06-17 | 2007-08-29 ([RU 2007 4453](https://fedlex.data.admin.ch/eli/oc/2007/621)) |
 | [0.747.305.14](0.747.305.14%20Protocollo%20facoltativo%20concernente%20la%20composizione%20obbligatoria%20delle%20controversie%20%281958%29.md) | Protocollo facoltativo del 29 aprile 1958 concernente la composizione obbligatoria delle controversie |  | 1966-06-17 | 2006-06-16 ([RU 2006 3341](https://fedlex.data.admin.ch/eli/oc/2006/525)) |
 | [0.747.305.21](0.747.305.21%20Convenzione%20sul%20regime%20internazionale%20dei%20porti%20marittimi%20%28con%20All.%20e%20Protocollo%20di%20firma%29.md) | Convenzione del 9 dicembre 1923 sul regime internazionale dei porti marittimi (con All. e Protocollo di firma) |  | 1927-01-21 | 2004-06-25 ([RU 2005 1295](https://fedlex.data.admin.ch/eli/oc/2005/192)) |
 | [0.747.305.31](0.747.305.31%20Convenzione%20intesa%20ad%20agevolare%20il%20traffico%20marittimo%20internazionale%20%28con%20All.%29.md) | Convenzione del 9 aprile 1965 intesa ad agevolare il traffico marittimo internazionale (con All.) |  | 1968-06-22 | 2004-09-01 ([RU 2005 1297](https://fedlex.data.admin.ch/eli/oc/2005/193)) |
