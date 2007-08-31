@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [414.205](414.205%20Convenzione%20tra%20la%20Confederazione%20e%20i%20Cantoni%20universitari%20sulla%20cooperazione%20nel%20settore%E2%80%A6%20%282000%29.md) | Convenzione del 14 dicembre 2000 tra la Confederazione e i Cantoni universitari sulla cooperazione nel settore universitario |  | 2001-01-01 | 2001-01-01 ([RU 2001 67](https://fedlex.data.admin.ch/eli/oc/2001/13)) |
 | [414.205.1](414.205.1%20Direttive%20della%20Conferenza%20universitaria%20svizzera%20per%20il%20rinnovamento%20coordinato%E2%80%A6%20%28Direttive%20di%20Bologna%29%20%282003%29.md) | Direttive della Conferenza universitaria svizzera del 4 dicembre 2003 per il rinnovamento coordinato dell'insegnamento nelle università svizzere nell'ambito del processo di Bologna (Direttive di Bologna) |  | 2004-01-01 | 2006-02-01 ([RU 2006 1071](https://fedlex.data.admin.ch/eli/oc/2006/189)) |
 | [414.205.2](414.205.2%20Direttive%20della%20Conferenza%20universitaria%20svizzera%E2%80%A6%20%28Direttive%20per%20la%20garanzia%20della%20qualit%C3%A0%29.md) | Direttive della Conferenza universitaria svizzera del 7 dicembre 2006 per la garanzia della qualità nelle scuole universitarie svizzere (Direttive per la garanzia della qualità) |  | 2007-01-01 | 2007-01-01 ([RU 2007 727](https://fedlex.data.admin.ch/eli/oc/2007/147)) |
+| [414.205.3](414.205.3%20Direttive%20della%20Conferenza%20universitaria%20svizzera%20per%20l%27accreditamento%E2%80%A6%20%28Direttive%20per%20l%27accreditamento%29%20%282007%29.md) | Direttive della Conferenza universitaria svizzera del 28 giugno 2007 per l'accreditamento nel settore universitario in Svizzera (Direttive per l'accreditamento) |  | 2007-09-01 | 2007-09-01 ([RU 2007 4011](https://fedlex.data.admin.ch/eli/oc/2007/535)) |
