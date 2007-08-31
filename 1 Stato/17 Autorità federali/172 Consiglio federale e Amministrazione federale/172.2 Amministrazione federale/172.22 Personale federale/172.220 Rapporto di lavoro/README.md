@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 37](https://img.shields.io/badge/Atti-37-A3261F)
+![Atti: 38](https://img.shields.io/badge/Atti-38-A3261F)
 
 ## Atti
 
@@ -45,3 +45,4 @@
 | [172.220.117](172.220.117%20Ordinanza%20sui%20rapporti%20di%20lavoro%20del%20personale%20del%20Tribunale%20penale%20federale%2C%20del%20Tribunale%E2%80%A6%20%28OPersT%29.md) | Ordinanza del 26 settembre 2003 sui rapporti di lavoro del personale del Tribunale penale federale, del Tribunale amministrativo federale e del Tribunale federale dei brevetti (OPersT) | OPersT | 2003-11-01 | 2007-01-01 ([RU 2005 4595](https://fedlex.data.admin.ch/eli/oc/2005/598)) |
 | [172.220.12](172.220.12%20Ordinanza%20sulla%20retribuzione%20e%20su%20altre%20condizioni%E2%80%A6%20%28Ordinanza%20sulla%20retribuzione%20dei%20quadri%29.md) | Ordinanza del 19 dicembre 2003 sulla retribuzione e su altre condizioni contrattuali stipulate con i quadri superiori e gli organi direttivi di imprese e istituti della Confederazione (Ordinanza sulla retribuzione dei quadri) |  | 2004-02-01 | 2007-01-01 ([RU 2006 4403](https://fedlex.data.admin.ch/eli/oc/2006/669)) |
 | [172.220.141](172.220.141%20Ordinanza%20concernente%20l%27organo%20paritetico%20della%20cassa%20di%20previdenza%20della%20Confederazione%20%28OOPC%29.md) | Ordinanza del 2 maggio 2007 concernente l'organo paritetico della cassa di previdenza della Confederazione (OOPC) | OOPC | 2007-05-01 | 2007-05-01 ([RU 2007 2235](https://fedlex.data.admin.ch/eli/oc/2007/312)) |
+| [172.220.142](172.220.142%20Ordinanza%20sull%27organo%20paritetico%20della%20cassa%20di%20previdenza%20del%20settore%20dei%20PF%20%28OOP-PF%29.md) | Ordinanza del 4 luglio 2007 sull'organo paritetico della cassa di previdenza del settore dei PF (OOP-PF) | OOP-PF | 2007-09-01 | 2007-09-01 ([RU 2007 4425](https://fedlex.data.admin.ch/eli/oc/2007/614)) |
