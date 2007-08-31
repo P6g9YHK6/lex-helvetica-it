@@ -3,8 +3,8 @@ sr: "700"
 title: "Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT)"
 short: "LPT"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20070701/it"
-version_date: "2007-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20070901/it"
+version_date: "2007-09-01"
 type: "Legge federale"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sulla pianificazione del territorio, LPT)[^legge_sulla_pianificazione_del_territori-1]
 
-del 22 giugno 1979 (Stato 1° luglio 2007)
+del 22 giugno 1979 (Stato 1° settembre 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -232,19 +232,27 @@ Edifici e impianti conformi alla zona agricola
 
 <sup>1</sup> Sono conformi alla zona agricola gli edifici e gli impianti che sono necessari alla coltivazione agricola o all’orticoltura. È fatta salva una descrizione più restrittiva della conformità alla zona ai sensi dell’articolo 16 capoverso 3.
 
-<sup>2</sup> Edifici e impianti che servono all’ampliamento interno di un’azienda agricola o orticola produttiva rimangono in ogni caso conformi alla zona.
+<sup>1bis</sup> Edifici e impianti necessari alla produzione di energia a partire dalla biomassa, o necessari per impianti di compostaggio loro connessi, possono essere ammessi in un’azienda agricola in quanto conformi alla zona se la biomassa trattata è in stretto rapporto con l’agricoltura, nonché con l’azienda medesima. Le autorizzazioni sono vincolate alla condizione che tali edifici e impianti possano essere usati soltanto per lo scopo autorizzato. Il Consiglio federale disciplina i dettagli.[^art_16a-2]
+
+<sup>2</sup> Edifici e impianti che servono all’ampliamento interno di un’azienda agricola od orticola produttiva sono conformi alla zona. Il Consiglio federale disciplina i dettagli.[^art_16a-3]
 
 <sup>3</sup> Edifici e impianti che vanno al di là di un ampliamento interno dell’azienda possono essere ammessi in quanto conformi alla zona se sono situati in un territorio che il Cantone ha destinato a tal fine nella zona agricola mediante una procedura di pianificazione.
 
 [^art_16a-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046; FF 1996 III 457). 
+[^art_16a-2]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637 3639; FF 2005 6303). 
+[^art_16a-3]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637 3639; FF 2005 6303). 
 
 ### Art. 16b[^art_16b-1] <a id="art-16b"></a>
 
-Divieto d’utilizzazione
+Divieto d’utilizzazione e demolizione[^art_16b-2]
 
-Edifici e impianti che non sono più utilizzati in conformità alla zona di destinazione e non possono essere destinati ad altro uso secondo gli articoli 24–24d non possono più essere utilizzati. Il divieto d’utilizzazione decade non appena essi possono essere utilizzati in modo conforme alla zona.
+<sup>1</sup> Edifici e impianti che non sono più utilizzati in conformità alla zona di destinazione e non possono essere destinati ad altro uso secondo gli articoli 24–24d non possono più essere utilizzati. Il divieto d’utilizzazione decade non appena essi possono essere utilizzati in modo conforme alla zona.
+
+<sup>2</sup> Se l’autorizzazione è stata limitata nel tempo o vincolata a una condizione risolutiva, al decadere dell’autorizzazione gli edifici e gli impianti devono essere demoliti e deve essere ripristinato lo stato anteriore.[^art_16b-3]
 
 [^art_16b-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046; FF 1996 III 457). 
+[^art_16b-2]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637 3639; FF 2005 6303). 
+[^art_16b-3]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637 3639; FF 2005 6303). 
 
 ### Art. 17 <a id="art-17"></a>
 
@@ -253,8 +261,7 @@ Zone protette
 <sup>1</sup> Le zone protette comprendono:
 
 - a. i ruscelli, i fiumi, i laghi e le loro rive;
-- b. i paesaggi particolarmente belli e quelli con valore naturalistico o storicoculturale;
-- c. i siti caratteristici, i luoghi storici e i monumenti naturali e culturali;
+- b. i paesaggi particolarmente belli e quelli con valore naturalistico o storicoculturale; c. i siti caratteristici, i luoghi storici e i monumenti naturali e culturali;
 - d. i biotopi per gli animali e vegetali degni di protezione.
 
 <sup>2</sup> Il diritto cantonale può prevedere, in vece delle zone protette, altre misure adatte.
@@ -345,18 +352,30 @@ Cambiamenti di destinazione senza lavori di trasformazione fuori delle zone edif
 
 Aziende accessorie non agricole fuori delle zone edificabili
 
-<sup>1</sup> Se le aziende agricole non possono sussistere senza una fonte di reddito supplementare, è possibile autorizzare lavori di trasformazione degli edifici e impianti esistenti per installare un’azienda accessoria affine non agricola. Il requisito giusta l’articolo 24 lettera a non dev’essere soddisfatto.
+<sup>1</sup> Se un’azienda agricola ai sensi della legge federale del 4 ottobre 1991[^art_24b-2] sul diritto fondiario rurale non può sussistere senza un reddito supplementare, è possibile autorizzare lavori di trasformazione degli edifici e degli impianti esistenti per installare un’azienda accessoria affine non agricola.[^art_24b-3] Il requisito giusta l’articolo 24 lettera a non dev’essere soddisfatto.
 
-<sup>2</sup> L’azienda accessoria può essere utilizzata soltanto dal gestore dell’azienda agricola.
+<sup>1bis</sup> Indipendentemente dalla necessità di un reddito supplementare possono essere autorizzate aziende accessorie con uno stretto legame materiale con l’azienda agricola; in tal caso possono essere ammessi ampliamenti di modeste dimensioni, purché negli edifici e impianti esistenti non vi sia sufficiente spazio a disposizione.[^art_24b-4]
+
+<sup>1ter</sup> Nei centri dell’azienda a uso temporaneo, i provvedimenti edilizi possono essere autorizzati soltanto negli edifici e impianti esistenti e soltanto per aziende agroturistiche accessorie.[^art_24b-5]
+
+<sup>1quater</sup> Per evitare distorsioni della concorrenza, le aziende accessorie non agricole devono soddisfare i requisiti legali e le condizioni quadro previsti per le aziende commerciali che si trovano in situazioni paragonabili nelle zone edificabili.[^art_24b-6]
+
+<sup>2</sup> L’azienda accessoria può essere diretta soltanto dal gestore dell’azienda agricola oppure dal suo coniuge o partner convivente. L’assunzione di personale impiegato principalmente o esclusivamente nell’azienda accessoria è permessa soltanto per le aziende accessorie di cui al capoverso 1<sup>bis</sup>. In ogni caso, il lavoro prestato in questo settore dell’azienda deve essere svolto principalmente dalla famiglia del gestore.[^art_24b-7]
 
 <sup>3</sup> L’esistenza dell’azienda accessoria è menzionata nel registro fondiario.
 
-<sup>4</sup> Le aziende accessorie non agricole costituiscono parte integrante dell’azienda agricola e soggiacciono al divieto di divisione materiale e di frazionamento a tenore degli articoli 58–60 della legge federale del 4 ottobre 1991[^art_24b-2] sul diritto fondiario rurale.
+<sup>4</sup> Le aziende accessorie non agricole costituiscono parte integrante dell’azienda agricola e soggiacciono al divieto di divisione materiale e di frazionamento a tenore degli articoli 58–60 della legge federale del 4 ottobre 1991[^art_24b-8] sul diritto fondiario rurale.
 
 <sup>5</sup> Le disposizioni della legge federale sul diritto fondiario rurale concernenti le aziende accessorie non agricole non sono applicabili alle aziende accessorie di cui al presente articolo.
 
 [^art_24b-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046; FF 1996 III 457). 
 [^art_24b-2]: RS 211.412.11 
+[^art_24b-3]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637 3639; FF 2005 6303). 
+[^art_24b-4]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637 3639; FF 2005 6303). 
+[^art_24b-5]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637 3639; FF 2005 6303). 
+[^art_24b-6]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637 3639; FF 2005 6303). 
+[^art_24b-7]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637 3639; FF 2005 6303). 
+[^art_24b-8]: RS 211.412.11 
 
 ### Art.
 
@@ -370,24 +389,30 @@ Aziende accessorie non agricole fuori delle zone edificabili
 
 ### Art. 24d[^art_24d-1] <a id="art-24d"></a>
 
-Eccezioni di diritto cantonale per edifici e impianti fuori delle zone edificabili
+Utilizzazione a scopi abitativi extra-agricoli, tenuta di animali a scopo di hobby, edifici e impianti degni di protezione[^art_24d-2]
 
-<sup>1</sup> In edifici abitativi agricoli, conservati nella loro sostanza, il diritto cantonale può autorizzare un’utilizzazione a scopi abitativi extra-agricoli.
+<sup>1</sup> In edifici abitativi agricoli, conservati nella loro sostanza, può essere autorizzata un’utilizzazione a scopi abitativi extra-agricoli.[^art_24d-3]
 
-<sup>2</sup> Il diritto cantonale può inoltre autorizzare il cambiamento totale di destinazione di edifici e impianti degni di protezione, se:
+<sup>1bis</sup> Negli edifici non abitati o nelle parti non abitate di edifici possono essere autorizzati provvedimenti edilizi se servono per la tenuta di animali a scopo di hobby agli abitanti di un edificio situato nelle vicinanze e garantiscono una tenuta particolarmente rispettosa degli animali. Nuovi impianti esterni possono essere ammessi se sono necessari per una corretta custodia degli animali. Il Consiglio federale definisce il rapporto tra le possibilità di modifica secondo il presente capoverso e quelle secondo il capoverso 1 e secondo l’articolo 24c.[^art_24d-4]
+
+<sup>2</sup> Il cambiamento totale di destinazione di edifici e impianti degni di protezione può essere autorizzato se:[^art_24d-5]
 
 - a. sono stati sottoposti a protezione dall’autorità competente; e
 - b. la loro conservazione a lungo termine non può essere assicurata in altro modo.
 
-<sup>3</sup> Le autorizzazioni secondo i capoversi 1 e 2 possono essere rilasciate soltanto se:
+<sup>3</sup> Le autorizzazioni secondo il presente articolo possono essere rilasciate soltanto se:[^art_24d-6]
 
 - a. l’edificio o l’impianto non è più necessario all’utilizzazione anteriore, si presta all’utilizzazione prevista e non comporta un edificio sostitutivo che non sia necessario;
 - b. l’aspetto esterno e la struttura edilizia basilare restano sostanzialmente immutati;
-- c. è necessaria tutt’al più una leggera estensione dell’urbanizzazione esistente e il finanziamento di tutti i costi d’infrastruttura, causati dal cambiamento completo di destinazione dell’edificio o dell’impianto, sono ribaltati sul proprietario;
-- d. la coltivazione agricola dei terreni circostanti non è minacciata;
+- c. è necessaria tutt’al più una leggera estensione dell’urbanizzazione esistente e il finanziamento di tutti i costi d’infrastruttura, causati dal cambiamento completo di destinazione dell’edificio o dell’impianto, sono ribaltati sul proprietario; d. la coltivazione agricola dei terreni circostanti non è minacciata;
 - e. non vi si oppongono interessi preponderanti.
 
 [^art_24d-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046; FF 1996 III 457). 
+[^art_24d-2]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637 3639; FF 2005 6303). 
+[^art_24d-3]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637 3639; FF 2005 6303). 
+[^art_24d-4]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637 3639; FF 2005 6303). 
+[^art_24d-5]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637 3639; FF 2005 6303). 
+[^art_24d-6]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637 3639; FF 2005 6303). 
 
 ## Sezione 3: Competenza e procedura
 
@@ -440,6 +465,14 @@ Zone di pianificazione
 <sup>1</sup> Se i piani d’utilizzazione mancano o devono essere modificati, l’autorità competente può stabilire zone di pianificazione per comprensori esattamente delimitati. All’interno delle zone di pianificazione nulla può essere intrapreso che possa rendere più ardua la pianificazione dell’utilizzazione.
 
 <sup>2</sup> Le zone di pianificazione possono essere stabilite per cinque anni al massimo; il diritto cantonale può prevedere una proroga.
+
+### Art. 27a[^art_27a-1] <a id="art-27a"></a>
+
+Restrizioni dei Cantoni per costruzioni fuori delle zone edificabili
+
+La legislazione cantonale può prevedere restrizioni alle disposizioni degli articoli 16a capoverso 2, 24b, 24c capoverso 2 e 24d.
+
+[^art_27a-1]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637 3639; FF 2005 6303). 
 
 ## Titolo terzo: Sussidi federali
 
@@ -501,9 +534,14 @@ Diritto federale
 
 <sup>1</sup> I rimedi giuridici proponibili dinanzi alle autorità federali sono retti dalle disposizioni generali sull’amministrazione della giustizia federale.
 
-<sup>2</sup> I Cantoni e i Comuni sono legittimati a ricorrere contro le decisioni cantonali di ultima istanza concernenti indennità per restrizioni della proprietà (art. 5), la conformità alla destinazione della zona di edifici o impianti fuori della zona edificabile nonché autorizzazioni ai sensi degli articoli 24–24d.
+<sup>2</sup> I Cantoni e i Comuni sono legittimati a ricorrere contro le decisioni cantonali di ultima istanza concernenti:
+
+- a. le indennità per restrizioni della proprietà (art. 5);
+- b. la conformità alla destinazione della zona di edifici o impianti fuori della zona edificabile;
+- c. le autorizzazioni ai sensi degli articoli 24–24d e 37a.[^art_34-2]
 
 [^art_34-1]: Nuovo testo giusta il n. 64 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_34-2]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637 3639; FF 2005 6303). 
 
 ## Titolo sesto: Disposizioni finali
 
@@ -526,9 +564,11 @@ Misure introduttive dei Cantoni
 
 <sup>1</sup> I Cantoni emanano le disposizioni necessarie all’applicazione della legge.
 
-<sup>2</sup> I governi cantonali sono autorizzati ad emanare ordinamenti provvisionali, in particolare a stabilire zone di pianificazione (art. 27) fintanto che il diritto cantonale non avrà designato altre autorità.
+<sup>2</sup> Fintanto che il diritto cantonale non avrà designato altre autorità, i governi cantonali sono autorizzati ad emanare ordinamenti provvisori, in particolare a stabilire zone di pianificazione (art. 27) e ad emanare disposizioni restrittive per costruzioni fuori delle zone edificabili (art. 27a).[^art_36-1]
 
 <sup>3</sup> In assenza di zone edificabili e salvo diversa disposizione del diritto cantonale, il comprensorio già largamente edificato vale quale zona edificabile provvisoria.
+
+[^art_36-1]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637 3639; FF 2005 6303). 
 
 ### Art. 37 <a id="art-37"></a>
 
