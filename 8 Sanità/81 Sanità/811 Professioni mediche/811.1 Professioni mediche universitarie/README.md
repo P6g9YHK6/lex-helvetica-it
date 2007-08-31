@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [811.112.0](811.112.0%20Ordinanza%20sui%20diplomi%2C%20la%20formazione%2C%20il%20perfezionamento%20e%20l%27esercizio%20della%20professione%20nelle%E2%80%A6.md) | Ordinanza del 27 giugno 2007 sui diplomi, la formazione, il perfezionamento e l'esercizio della professione nelle professioni mediche universitarie (Ordinanza sulle professioni mediche, OPMed) | OPMed | 2007-09-01 | 2007-09-01 ([RU 2007 4055](https://fedlex.data.admin.ch/eli/oc/2007/538)) |
 | [811.112.021](811.112.021%20Regolamento%20interno%20del%20Consiglio%20svizzero%20di%20accreditamento.md) | Regolamento interno del 27 giugno 2007 del Consiglio svizzero di accreditamento |  | 2007-09-01 | 2007-09-01 ([RU 2007 4073](https://fedlex.data.admin.ch/eli/oc/2007/539)) |
 | [811.112.022](811.112.022%20Ordinanza%20del%20DFI%20concernente%20l%27accreditamento%20dei%20cicli%20di%20studio%20delle%20professioni%20mediche%E2%80%A6.md) | Ordinanza del DFI del 20 agosto 2007 concernente l'accreditamento dei cicli di studio delle professioni mediche universitarie |  | 2007-09-01 | 2007-09-01 ([RU 2007 4077](https://fedlex.data.admin.ch/eli/oc/2007/540)) |
+| [811.112.03](811.112.03%20Ordinanza%20del%20DFI%20concernente%20l%27accreditamento%20dei%20cicli%20di%20perfezionamento%20delle%20professioni%E2%80%A6.md) | Ordinanza del DFI del 20 agosto 2007 concernente l'accreditamento dei cicli di perfezionamento delle professioni mediche universitarie |  | 2007-09-01 | 2007-09-01 ([RU 2007 4081](https://fedlex.data.admin.ch/eli/oc/2007/541)) |
 | [811.112.11](811.112.11%20Ordinanza%20che%20stabilisce%20le%20tasse%20e%20le%20indennit%C3%A0%20riguardanti%20gli%20esami%20federali%20per%20le%20professioni%E2%80%A6.md) | Ordinanza del 12 novembre 1984 che stabilisce le tasse e le indennità riguardanti gli esami federali per le professioni mediche |  | 1986-06-01 | 2006-01-01 ([RU 2005 5255](https://fedlex.data.admin.ch/eli/oc/2005/728)) |
 | [811.112.241](811.112.241%20Ordinanza%20concernente%20la%20sperimentazione%20di%20un%20modulo%20speciale%20di%20insegnamento%20e%20di%20esame%20presso%E2%80%A6.md) | Ordinanza del 1° novembre 1999 concernente la sperimentazione di un modulo speciale di insegnamento e di esame presso la Facoltà di medicina dell'Università di Berna |  | 1999-11-01 | 2002-10-01 ([RU 2002 3652](https://fedlex.data.admin.ch/eli/oc/2002/558)) |
 | [811.112.242](811.112.242%20Ordinanza%20del%20DFI%20concernente%20la%20sperimentazione%20di%20un%20modulo%20speciale%20d%27insegnamento%20e%20d%27esame%E2%80%A6.md) | Ordinanza del DFI del 21 ottobre 2004 concernente la sperimentazione di un modulo speciale d'insegnamento e d'esame presso la facoltà di biologia e di medicina dell'Università di Losanna |  | 2004-11-01 | 2004-11-01 ([RU 2004 4475](https://fedlex.data.admin.ch/eli/oc/2004/678)) |
