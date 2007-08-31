@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [5.2.1.1.1.1](5.2.1.1.1.1%20Regolamento%20sul%20sostegno%20individuale%20%28SI%29.md) | Regolamento sul sostegno individuale | SI | 2007-09-01 | 2007-09-01 |
 | [5.2.1.1.2](5.2.1.1.2%20Regolamento%20sulla%20formazione%20empirica%20e%20sul%20tirocinio%20pratico.md) | Regolamento sulla formazione empirica e sul tirocinio pratico |  | 2001-08-01 | 2001-08-01 |
 | [5.2.1.1.2.1](5.2.1.1.2.1%20Regolamento%20sul%20pretirocinio.md) | Regolamento sul pretirocinio |  | 2001-08-01 | 2001-08-01 |
 | [5.2.1.1.3](5.2.1.1.3%20Regolamento%20sulla%20vigilanza%20aziendale.md) | Regolamento sulla vigilanza aziendale |  | 1986-09-01 | 1986-09-01 |
@@ -15,7 +16,7 @@
 | [5.2.1.1.5](5.2.1.1.5%20Decreto%20legislativo%20concernente%20la%20sottoscrizione%20della%20Convenzione%20tra%20il%20Cantone%20Ticino%E2%80%A6.md) | Decreto legislativo concernente la sottoscrizione della Convenzione tra il Cantone Ticino e il Centro svizzero di formazione per il personale dei penitenziari, relativa al contributo finanziario annuale che il Canton Ticino deve versare al Centro svizzero di formazione |  | 1998-06-12 | 1998-06-12 |
 | [5.2.2.3](5.2.2.3%20Regolamento%20delle%20Scuole%20d%E2%80%99arti%20e%20mestieri.md) | Regolamento delle Scuole d’arti e mestieri |  | 2003-11-25 | 2003-11-25 |
 | [5.2.2.4](5.2.2.4%20Regolamento%20delle%20Scuole%20specializzate%20superiori%20di%20tecnica%20e%20artistica%20--%205.3.2.3.2.md) | Regolamento delle Scuole specializzate superiori di tecnica e artistica --> 5.3.2.3.2 |  | 2003-11-25 | 2003-11-25 |
-| [5.2.2.5](5.2.2.5%20Regolamento%20delle%20Scuole%20medie%20di%20commercio%20e%20delle%20Scuole%20professionali%20commerciali.md) | Regolamento delle Scuole medie di commercio e delle Scuole professionali commerciali |  | 2005-09-30 | 2005-09-30 |
+| [5.2.2.5](5.2.2.5%20Regolamento%20delle%20Scuole%20medie%20di%20commercio%20e%20delle%20Scuole%20professionali%20commerciali.md) | Regolamento delle Scuole medie di commercio e delle Scuole professionali commerciali |  | 2005-09-30 | 2007-09-01 |
 | [5.2.2.6](5.2.2.6%20Convenzione%20tra%20la%20Repubblica%20e%20Cantone%20del%20Ticino%20e%20il%20Conservatorio%20della%20Svizzera%20italiana%E2%80%A6.md) | Convenzione tra la Repubblica e Cantone del Ticino e il Conservatorio della Svizzera italiana concernente il sussidio cantonale alla sezione professionale dell’Istituto |  | 2002-07-12 | 2002-07-12 |
 | [5.2.2.6.1](5.2.2.6.1%20Decreto%20legislativo%20concernente%20la%20modifica%20della%20convenzione%20di%20sussidio%20del%20Conservatorio%E2%80%A6.md) | Decreto legislativo concernente la modifica della convenzione di sussidio del Conservatorio della Svizzera italiana |  | 2002-07-12 | 2002-07-12 |
 | [5.2.2.7](5.2.2.7%20Decreto%20legislativo%20concernente%20la%20modifica%20della%20convenzione%20di%20sussidio%20del%20Conservatorio%E2%80%A6.md) | Decreto legislativo concernente la modifica della convenzione di sussidio del Conservatorio della Svizzera italiana |  | 2002-07-12 | 2002-07-12 |
