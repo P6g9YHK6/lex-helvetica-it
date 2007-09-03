@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -16,4 +16,3 @@
 | [941.103.3](941.103.3%20Ordinanza%20concernente%20la%20messa%20fuori%20corso%20delle%20monete%20da%20un%20centesimo.md) | Ordinanza del 12 aprile 2006 concernente la messa fuori corso delle monete da un centesimo |  | 2007-01-01 | 2007-01-01 ([RU 2006 1799](https://fedlex.data.admin.ch/eli/oc/2006/283)) |
 | [941.13](941.13%20Legge%20federale%20sull%27aiuto%20monetario%20internazionale%20%28Legge%20sull%27aiuto%20monetario%2C%20LAMO%29.md) | Legge federale del 19 marzo 2004 sull'aiuto monetario internazionale (Legge sull'aiuto monetario, LAMO) | LAMO | 2004-10-01 | 2004-10-01 ([RU 2004 4177](https://fedlex.data.admin.ch/eli/oc/2004/625)) |
 | [941.15](941.15%20Decreto%20federale%20che%20approva%20l%27adesione%20della%20Svizzera%20agli%20Accordi%20generali%20di%20credito%20del%20Fondo%E2%80%A6.md) | Decreto federale del 14 dicembre 1983 che approva l'adesione della Svizzera agli Accordi generali di credito del Fondo monetario internazionale |  | 1983-12-14 | 1983-12-14 ([RU 1984 845](https://fedlex.data.admin.ch/eli/oc/1984/845_845_845)) |
-| [941.151.4](941.151.4%20Decreto%20federale%20sulla%20proroga%20della%20partecipazione%20della%20Svizzera%20agli%20Accordi%20generali%20di%20credito%E2%80%A6.md) | Decreto federale del 17 giugno 2003 sulla proroga della partecipazione della Svizzera agli Accordi generali di credito del Fondo monetario internazionale |  | 2003-12-26 | 2003-12-26 ([RU 2004 1037](https://fedlex.data.admin.ch/eli/oc/2004/112)) |
