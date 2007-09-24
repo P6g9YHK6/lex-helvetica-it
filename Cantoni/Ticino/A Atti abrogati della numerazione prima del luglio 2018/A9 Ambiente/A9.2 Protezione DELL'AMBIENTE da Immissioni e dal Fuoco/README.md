@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [9.2.1.2.3](9.2.1.2.3%20Adozione%20del%20Piano%20di%20gestione%20dei%20rifiuti%20del%20Cantone%20Ticino.md) | Adozione del Piano di gestione dei rifiuti del Cantone Ticino |  | 1998-07-01 | 1998-07-01 |
+| [9.2.1.2.3](9.2.1.2.3%20Adozione%20del%20Piano%20di%20gestione%20dei%20rifiuti%20del%20Cantone%20Ticino.md) | Adozione del Piano di gestione dei rifiuti del Cantone Ticino |  | 1998-07-01 | 2007-09-25 |
