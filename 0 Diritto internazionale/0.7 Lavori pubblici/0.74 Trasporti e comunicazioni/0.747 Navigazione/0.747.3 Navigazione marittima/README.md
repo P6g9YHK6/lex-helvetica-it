@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
 
 ## Atti
 
@@ -22,6 +22,7 @@
 | [0.747.313.34](0.747.313.34%20Convenzione%20internazionale%20per%20l%27unificazione%20di%20alcune%20regole%20concernenti%20la%20competenza%20penale%E2%80%A6%20%281952%29.md) | Convenzione internazionale del 10 maggio 1952 per l'unificazione di alcune regole concernenti la competenza penale in materia di urto fra navi e altri avvenimenti di navigazione |  | 1955-11-20 | 2005-06-21 ([RU 2005 3903](https://fedlex.data.admin.ch/eli/oc/2005/537)) |
 | [0.747.322.2](0.747.322.2%20Convenzione%20internazionale%20per%20l%27unificazione%20di%20alcune%20regole%20relative%20ai%E2%80%A6%20%28con%20Protocollo%20di%20firma%29.md) | Convenzione internazionale del 10 aprile 1926 per l'unificazione di alcune regole relative ai privilegi e alle ipoteche navali (con Protocollo di firma) |  | 1954-11-28 | 2006-07-04 ([RU 2006 3343](https://fedlex.data.admin.ch/eli/oc/2006/526)) |
 | [0.747.323.1](0.747.323.1%20Convenzione%20internazionale%20per%20l%27unificazione%20di%20alcune%20regole%20del%20sequestro%20conservativo%20delle%E2%80%A6%20%281952%29.md) | Convenzione internazionale del 10 maggio 1952 per l'unificazione di alcune regole del sequestro conservativo delle navi di mare |  | 1956-02-24 | 2005-05-27 ([RU 2005 2337](https://fedlex.data.admin.ch/eli/oc/2005/399)) |
+| [0.747.331.51](0.747.331.51%20Convenzione%20internazionale%20per%20l%27unificazione%20di%20alcune%20regole%20concernenti%E2%80%A6%20%28con%20Protocollo%20add.%29.md) | Convenzione internazionale del 10 aprile 1926 per l'unificazione di alcune regole concernenti le immunità delle navi di Stato (con Protocollo add.) |  | 1954-11-28 | 2007-10-08 ([RU 1954 663](https://fedlex.data.admin.ch/eli/oc/1954/749_767_663)) |
 | [0.747.331.52](0.747.331.52%20Convenzione%20internazionale%20concernente%20la%20limitazione%20della%20responsabilit%C3%A0%E2%80%A6%20%28con%20Protocollo%20di%20firma%29.md) | Convenzione internazionale del 10 ottobre 1957 concernente la limitazione della responsabilità dei proprietari delle navi di mare (con Protocollo di firma) |  | 1968-05-31 | 2005-02-10 ([RU 2005 1599](https://fedlex.data.admin.ch/eli/oc/2005/246)) |
 | [0.747.331.521](0.747.331.521%20Protocollo%20che%20modifica%20la%20Convenzione%20internazionale%20concernente%20la%20limitazione%E2%80%A6%20%281979%29.md) | Protocollo del 21 dicembre 1979 che modifica la Convenzione internazionale del 10 ottobre 1957 concernente la limitazione della responsabilità dei proprietari di navi di mare |  | 1988-04-20 | 2005-02-10 ([RU 2005 1601](https://fedlex.data.admin.ch/eli/oc/2005/247)) |
 | [0.747.331.53](0.747.331.53%20Convenzione%20del%201976%20sulla%20limitazione%20della%20responsabilit%C3%A0%20in%20materia%20di%20rivendicazioni%E2%80%A6%20%281976%29.md) | Convenzione del 1976 sulla limitazione della responsabilità in materia di rivendicazioni marittime, del 19 novembre 1976 |  | 1988-04-01 | 2007-08-21 ([RU 2007 4773](https://fedlex.data.admin.ch/eli/oc/2007/681)) |
