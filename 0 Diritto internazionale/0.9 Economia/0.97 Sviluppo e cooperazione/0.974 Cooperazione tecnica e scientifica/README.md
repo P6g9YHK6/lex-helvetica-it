@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 48](https://img.shields.io/badge/Atti-48-A3261F)
+![Atti: 47](https://img.shields.io/badge/Atti-47-A3261F)
 
 ## Settori
 
@@ -20,7 +20,6 @@
 | [0.974.11](0.974.11%20Atto%20costitutivo%20dell%27Organizzazione%20delle%20Nazioni%20Unite%20per%20lo%20sviluppo%20industriale%20%28con%20All.%29.md) | Atto costitutivo dell'Organizzazione delle Nazioni Unite per lo sviluppo industriale, dell'8 aprile 1979 (con All.) |  | 1985-06-21 | 2007-02-05 ([RU 2007 2063](https://fedlex.data.admin.ch/eli/oc/2007/292)) |
 | [0.974.12](0.974.12%20Convenzione%20di%20Tampere%20sulla%20fornitura%20di%20risorse%20di%20telecomunicazione%20per%20l%27attenuazione%E2%80%A6%20%281998%29.md) | Convenzione di Tampere del 18 giugno 1998 sulla fornitura di risorse di telecomunicazione per l'attenuazione degli effetti delle catastrofi e le operazioni di soccorso in caso di catastrofe |  | 2005-01-08 | 2005-01-08 ([RU 2011 3839](https://fedlex.data.admin.ch/eli/oc/2011/546)) |
 | [0.974.19](0.974.19%20Statuti%20della%20segreteria%20internazionale%20del%20servizio%20volontario%20%28ISVS%29.md) | Statuti della segreteria internazionale del servizio volontario (ISVS), del 19 febbraio 1965 |  | 1968-06-01 | 1968-06-01 ([RU 1972 148](https://fedlex.data.admin.ch/eli/oc/1972/144_148_148)) |
-| [0.974.212.3](0.974.212.3%20Accordo%20tra%20il%20governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20d%27Albania%E2%80%A6%20%28Accordo%20quadro%29.md) | Accordo del 20 febbraio 2001 tra il governo della Confederazione Svizzera e il Governo d'Albania sulla cooperazione tecnica finanziaria e umanitaria (Accordo quadro) |  | 2001-06-28 | 2001-06-28 ([RU 2003 2661](https://fedlex.data.admin.ch/eli/oc/2003/407)) |
 | [0.974.215.6](0.974.215.6%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20d%27Armenia%E2%80%A6%20%282004%29.md) | Accordo del 3 aprile 2004 tra il Governo della Confederazione Svizzera e il Governo della Repubblica d'Armenia concernente la cooperazione tecnica e finanziaria e l'aiuto umanitario |  | 2004-11-25 | 2004-11-25 ([RU 2005 2469](https://fedlex.data.admin.ch/eli/oc/2005/421)) |
 | [0.974.216.4](0.974.216.4%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%E2%80%A6%20%282006%29.md) | Accordo del 23 febbraio 2006 tra il Governo della Confederazione Svizzera e il Governo della Repubblica dell'Azerbaigian concernente la cooperazione tecnica, finanziaria e umanitaria |  | 2007-06-01 | 2007-06-01 ([RU 2006 3899](https://fedlex.data.admin.ch/eli/oc/2006/583)) |
 | [0.974.216.7](0.974.216.7%20Accordo%20di%20cooperazione%20tecnica%20con%20la%20Repubblica%20Popolare%20del%20Bangladesh%20%281976%29.md) | Accordo di cooperazione tecnica del 7 aprile 1976 tra la Confederazione Svizzera e la Repubblica Popolare del Bangladesh |  | 1976-04-07 | 1976-04-07 ([RU 1976 2384](https://fedlex.data.admin.ch/eli/oc/1976/2384_2384_2384)) |
