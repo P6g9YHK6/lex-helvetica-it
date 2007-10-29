@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [6.4.2.1.4](6.4.2.1.4%20Raccomandazioni%20relative%20al%20compenso%20dei%20genitori%20affilianti%20ai%20sensi%20dell%E2%80%99art.%20294%20CC%20%E2%80%A6.md) | Raccomandazioni relative al compenso dei genitori affilianti ai sensi dell’art. 294 CC --> 6.4.2.1.1.5 / 874.155 |  | 2007-01-01 | 2007-01-01 |
 | [6.4.5.1.4](6.4.5.1.4%20Direttiva%20concernente%20i%20requisiti%20essenziali%20di%20qualit%C3%A0%20per%20gli%20istituti%E2%80%A6%20%28Direttiva%20sulla%20qualit%C3%A0%29.md) | Direttiva concernente i requisiti essenziali di qualità per gli istituti di cura per anziani --> 6.1.1.1.11 / 873.116 | Direttiva sulla qualità | 2003-12-15 | 2003-12-15 |
 | [6.4.5.5.4](6.4.5.5.4%20Regolamento%20sui%20requisiti%20essenziali%20di%20qualit%C3%A0%20per%20i%20servizi%20di%20assistenza%20e%20cura%20a%20domicilio%20%E2%80%A6.md) | Regolamento sui requisiti essenziali di qualità per i servizi di assistenza e cura a domicilio --> 6.1.1.1.12 / 872.120 |  | 2007-05-25 | 2007-05-25 |
+| [6.4.5.6](6.4.5.6%20Decreto%20legislativo%20concernente%20la%20Pianificazione%20dell%E2%80%99assistenza%20e%20cura%20a%20domicilio%202006-2009.md) | Decreto legislativo concernente la Pianificazione dell’assistenza e cura a domicilio 2006-2009 |  | 2007-10-30 | 2007-10-30 |
 | [6.4.6.1.3](6.4.6.1.3%20Decreto%20legislativo%20che%20disciplina%20le%20conseguenze%20del%20mancato%20pagamento%20dei%20premi%20e%20delle%E2%80%A6%20%282006%29.md) | Decreto legislativo che disciplina le conseguenze del mancato pagamento dei premi e delle partecipazioni ai costi nell’assicurazione obbligatoria contro le malattie |  | 2006-01-01 | 2006-01-01 |
 | [6.4.6.1.4](6.4.6.1.4%20Decreti%20esecutivi%20in%20materia%20tariffale%20non%20inseriti%20nella%20Raccolta%20delle%20leggi.md) | Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi |  | 2005-12-20 | 2007-07-10 |
 | [6.4.6.1.5](6.4.6.1.5%20Decreto%20esecutivo%20concernente%20il%20premio%20riconosciuto%20ai%20singoli%20assicuratori%20malattie%E2%80%A6.md) | Decreto esecutivo concernente il premio riconosciuto ai singoli assicuratori malattie per l’applicazione delle riduzioni individuali di premio LAMal per l’anno 2011 |  | 2006-01-01 | 2007-01-01 |
