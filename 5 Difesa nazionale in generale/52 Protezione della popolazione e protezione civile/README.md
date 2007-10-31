@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -16,5 +16,6 @@
 | [520.15](520.15%20Ordinanza%20sull%E2%80%99apprezzamento%20medico%20delle%20persone%20soggette%20all%E2%80%99obbligo%20di%20prestare%20servizio%E2%80%A6%20%28OAMP%29.md) | Ordinanza sull’apprezzamento medico delle persone soggette all’obbligo di prestare servizio di protezione civile (OAMP) | OAMP | 2004-01-01 | 2005-07-01 ([RU 2005 2885](https://fedlex.data.admin.ch/eli/oc/2005/473)) |
 | [520.16](520.16%20Ordinanza%20concernente%20il%20coordinamento%20dei%20trasporti%20in%20caso%20di%20sinistro%20%28OCTS%29.md) | Ordinanza del 1° settembre 2004 concernente il coordinamento dei trasporti in caso di sinistro (OCTS) | OCTS | 2004-10-01 | 2004-10-01 ([RU 2004 4163](https://fedlex.data.admin.ch/eli/oc/2004/622)) |
 | [520.17](520.17%20Ordinanza%20concernente%20l%27organizzazione%20d%27intervento%20in%20caso%20di%20aumento%20della%20radioattivit%C3%A0%20%28OROIR%29.md) | Ordinanza del 17 ottobre 2007 concernente l'organizzazione d'intervento in caso di aumento della radioattività (OROIR) | OROIR | 2007-11-01 | 2007-11-01 ([RU 2007 4943](https://fedlex.data.admin.ch/eli/oc/2007/689)) |
+| [520.18](520.18%20Ordinanza%20sulla%20Centrale%20nazionale%20d%27allarme%20%28OCENAL%29.md) | Ordinanza del 17 ottobre 2007 sulla Centrale nazionale d'allarme (OCENAL) | OCENAL | 2007-11-01 | 2007-11-01 ([RU 2007 4953](https://fedlex.data.admin.ch/eli/oc/2007/690)) |
 | [520.31](520.31%20Ordinanza%20sulla%20protezione%20dei%20beni%20culturali%20in%20caso%20di%20conflitto%20armato%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 17 ottobre 1984 sulla protezione dei beni culturali in caso di conflitto armato (Ordinanza sulla protezione dei beni culturali, OPBC) | OPBC | 1985-01-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [523.51](523.51%20Ordinanza%20dell%27Ufficio%20federale%20della%20protezione%20della%20popolazione%20sull%27istruzione%20del%20personale%E2%80%A6.md) | Ordinanza dell'Ufficio federale della protezione della popolazione del 12 dicembre 2002 sull'istruzione del personale insegnante |  | 2003-01-01 | 2004-01-01 ([RU 2003 5187](https://fedlex.data.admin.ch/eli/oc/2003/763)) |
