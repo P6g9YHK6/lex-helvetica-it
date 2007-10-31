@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -20,7 +20,6 @@
 | [732.143.2](732.143.2%20Ordinanza%20concernente%20i%20corpi%20di%20guardia%20degli%20impianti%20nucleari%20%28OCGIN%29.md) | Ordinanza del 9 giugno 2006 concernente i corpi di guardia degli impianti nucleari (OCGIN) | OCGIN | 2006-07-01 | 2006-07-01 ([RU 2006 2471](https://fedlex.data.admin.ch/eli/oc/2006/378)) |
 | [732.143.3](732.143.3%20Ordinanza%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20nell%27ambito%20degli%20impianti%20nucleari%20%28OCSPN%29.md) | Ordinanza del 9 giugno 2006 sui controlli di sicurezza relativi alle persone nell'ambito degli impianti nucleari (OCSPN) | OCSPN | 2006-07-01 | 2006-07-01 ([RU 2006 2481](https://fedlex.data.admin.ch/eli/oc/2006/379)) |
 | [732.21](732.21%20Ordinanza%20concernente%20la%20Commissione%20federale%20per%20la%20sicurezza%20degli%20impianti%20nucleari.md) | Ordinanza del 14 marzo 1983 concernente la Commissione federale per la sicurezza degli impianti nucleari |  | 1983-04-01 | 2005-02-01 ([RU 2005 601](https://fedlex.data.admin.ch/eli/oc/2005/68)) |
-| [732.32](732.32%20Ordinanza%20concernente%20l%27organizzazione%20di%20intervento%20in%20caso%20di%20aumento%20della%20radioattivit%C3%A0%20%28OROIR%29.md) | Ordinanza del 26 giugno 1991 concernente l'organizzazione di intervento in caso di aumento della radioattività (OROIR) | OROIR | 1991-07-01 | 1999-01-01 ([RU 1999 704](https://fedlex.data.admin.ch/eli/oc/1999/104)) |
 | [732.33](732.33%20Ordinanza%20sulla%20protezione%20d%27emergenza%20in%20prossimit%C3%A0%20degli%20impianti%20nucleari.md) | Ordinanza del 28 novembre 1983 sulla protezione d'emergenza in prossimità degli impianti nucleari |  | 1984-01-01 | 2006-01-01 ([RU 2003 5165](https://fedlex.data.admin.ch/eli/oc/2003/760)) |
 | [732.44](732.44%20Legge%20federale%20sulla%20responsabilit%C3%A0%20civile%20in%20materia%20nucleare%20%28LRCN%29.md) | Legge federale del 18 marzo 1983 sulla responsabilità civile in materia nucleare (LRCN) | LRCN | 1984-01-01 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [732.441](732.441%20Ordinanza%20sulla%20responsabilit%C3%A0%20civile%20in%20materia%20nucleare%20%28ORCN%29.md) | Ordinanza del 5 dicembre 1983 sulla responsabilità civile in materia nucleare (ORCN) | ORCN | 1984-01-01 | 2004-01-01 ([RU 2003 2478](https://fedlex.data.admin.ch/eli/oc/2003/367)) |
