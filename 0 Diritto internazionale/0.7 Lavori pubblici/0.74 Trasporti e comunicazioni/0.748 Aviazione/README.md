@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 157](https://img.shields.io/badge/Atti-157-A3261F)
+![Atti: 158](https://img.shields.io/badge/Atti-158-A3261F)
 
 ## Atti
 
@@ -20,6 +20,7 @@
 | [0.748.125.194.542](0.748.125.194.542%20Protocollo%20aggiuntivo%20all%27Accordo%20con%20la%20Repubblica%20Italiana%20concernente%20il%20coordinamento%20delle%E2%80%A6%20%281989%29.md) | Protocollo aggiuntivo dell'11 ottobre 1989 all'Accordo tra la Confederazione Svizzera e la Repubblica Italiana concernente il coordinamento delle operazioni di ricerca e soccorso di aeromobili |  | 1994-07-01 | 1994-07-01 ([RU 1995 3178](https://fedlex.data.admin.ch/eli/oc/1995/3178_3178_3178)) |
 | [0.748.126.191.36](0.748.126.191.36%20Convenzione%20con%20la%20Repubblica%20federale%20di%20Germania%20sulle%E2%80%A6%20%28con%20Protocollo%20finale%20e%20lettere%29.md) | Convenzione del 29 aprile 1965 fra la Confederazione Svizzera e la Repubblica federale di Germania sulle facilitazioni nelle operazioni di salvataggio e di rimpatrio mediante aeromobili (con Protocollo finale e lettere) |  | 1968-08-03 | 1968-08-03 ([RU 1968 929](https://fedlex.data.admin.ch/eli/oc/1968/973_1013_929)) |
 | [0.748.127.191.14](0.748.127.191.14%20Accordo%20con%20il%20Regno%20d%27Afganistan%20concernente%20i%20servizi%20aerei%20%281961%29.md) | Accordo del 27 settembre 1961 tra la Confederazione Svizzera e il Regno d'Afganistan concernente i servizi aerei |  | 1963-08-25 | 1963-08-25 ([RU 1963 427](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
+| [0.748.127.191.23](0.748.127.191.23%20Accordo%20con%20il%20Consiglio%20dei%20ministri%20della%20Repubblica%20d%27Albania%20concernente%20il%20traffico%E2%80%A6%20%28con%20all.%29.md) | Accordo del 9 maggio 2007 tra il Consiglio federale svizzero e il Consiglio dei ministri della Repubblica d'Albania concernente il traffico aereo di linea (con all.) |  | 2007-11-02 | 2007-11-02 ([RU 2007 4189](https://fedlex.data.admin.ch/eli/oc/2007/559)) |
 | [0.748.127.191.27](0.748.127.191.27%20Accordo%20con%20l%27Algeria%20concernente%20i%20trasporti%20aerei%20regolari%20%281963%29.md) | Accordo del 18 giugno 1963 tra la Svizzera e l'Algeria concernente i trasporti aerei regolari |  | 1967-06-13 | 1967-06-13 ([RU 1967 1095](https://fedlex.data.admin.ch/eli/oc/1967/1061_1101_1095)) |
 | [0.748.127.191.36](0.748.127.191.36%20Accordo%20con%20la%20Repubblica%20federale%20di%20Germania%20concernente%20i%20servizi%20aerei%20%28con%20Scambio%20di%20note%29.md) | Accordo del 2 maggio 1956 tra la Confederazione Svizzera e la Repubblica federale di Germania concernente i servizi aerei (con Scambio di note) |  | 1957-06-02 | 1991-07-18 ([RU 1957 443](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.127.191.54](0.748.127.191.54%20Accordo%20concernente%20i%20trasporti%20aerei%20regolari%20con%20la%20Repubblica%20Argentina%20%281956%29.md) | Accordo del 25 gennaio 1956 concernente i trasporti aerei regolari tra la Svizzera e la Repubblica Argentina |  | 1963-02-07 | 1987-12-03 ([RU 1957 443](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
