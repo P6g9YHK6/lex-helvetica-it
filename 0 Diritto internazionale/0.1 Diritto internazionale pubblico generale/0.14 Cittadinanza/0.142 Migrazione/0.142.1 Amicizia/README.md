@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 164](https://img.shields.io/badge/Atti-164-A3261F)
+![Atti: 165](https://img.shields.io/badge/Atti-165-A3261F)
 
 ## Settori
 
@@ -24,6 +24,7 @@
 | [0.142.111.239](0.142.111.239%20Accordo%20con%20il%20Governo%20della%20Repubblica%20d%27Albania%20concernente%20la%20riammissione%20di%20persone%E2%80%A6%20%28con%20prot.%29.md) | Accordo del 29 febbraio 2000 tra il Consiglio federale svizzero e il Governo della Repubblica d'Albania concernente la riammissione di persone senza dimora autorizzata (con prot.) |  | 2000-09-01 | 2002-07-03 ([RU 2004 1275](https://fedlex.data.admin.ch/eli/oc/2004/149)) |
 | [0.142.111.272](0.142.111.272%20Scambio%20di%20note%20con%20l%27Algeria%20concernente%20la%20dispensa%20dall%27obbligo%20del%20visto%20per%20taluni%E2%80%A6%20%281991%29.md) | Scambio di note del 15 gennaio/28 maggio 1991 tra la Svizzera e l'Algeria concernente la dispensa dall'obbligo del visto per taluni cittadini dell'altro Stato |  | 1991-05-28 | 1991-05-28 ([RU 1991 1890](https://fedlex.data.admin.ch/eli/oc/1991/1890_1890_1890)) |
 | [0.142.111.272.1](0.142.111.272.1%20Scambio%20di%20lettere%20con%20l%27Algeria%20che%20completa%20l%27Accordo%20concernente%20la%20dispensa%20dall%27obbligo%E2%80%A6%20%281992%29.md) | Scambio di lettere del 15/21 giugno 1992 tra la Svizzera e l'Algeria che completa l'Accordo del 15 gennaio/28 maggio 1991 concernente la dispensa dall'obbligo del visto per taluni cittadini dell'altro Stato |  | 1992-09-21 | 1992-09-21 ([RU 1993 2895](https://fedlex.data.admin.ch/eli/oc/1993/2895_2895_2895)) |
+| [0.142.111.279](0.142.111.279%20Accordo%20tra%20il%20Consiglio%20federale%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%E2%80%A6%20%282006%29.md) | Accordo del 3 giugno 2006 tra il Consiglio federale della Confederazione Svizzera e il Governo della Repubblica Algerina Democratica e Popolare sulla circolazione delle persone |  | 2007-11-26 | 2007-11-26 ([RU 2007 6909](https://fedlex.data.admin.ch/eli/oc/2007/893)) |
 | [0.142.111.361](0.142.111.361%20Trattato%20di%20domicilio%20con%20l%27Impero%20Germanico%20%281909%29.md) | Trattato di domicilio del 13 novembre 1909 tra la Confederazione Svizzera e l'Impero Germanico |  | 1911-10-01 | 1911-10-01 ([RU 27 703](https://fedlex.data.admin.ch/eli/oc/27/681_677_703)) |
 | [0.142.111.361.1](0.142.111.361.1%20Dichiarazione%20relativa%20alla%20riaccettazione%20delle%20persone%20sprovviste%20di%20carte%20di%20legittimazione%20%281916%29.md) | Dichiarazione del 15 ottobre 1916 relativa alla riaccettazione delle persone sprovviste di carte di legittimazione |  | 1916-11-01 | 1916-11-01 ([RU 32 468](https://fedlex.data.admin.ch/eli/oc/32/462_466_468)) |
 | [0.142.111.363](0.142.111.363%20Trattato%20con%20l%27Impero%20Germanico%20che%20regola%20alcuni%20rapporti%20giuridici%20dei%20cittadini%20di%20ciascuna%E2%80%A6%20%281910%29.md) | Trattato del 31 ottobre 1910 fra la Confederazione Svizzera e l'Impero Germanico che regola alcuni rapporti giuridici dei cittadini di ciascuna delle parti contraenti nel territorio dell'altra parte |  | 1911-10-01 | 1911-10-01 ([RU 27 713](https://fedlex.data.admin.ch/eli/oc/27/692_688_713)) |
