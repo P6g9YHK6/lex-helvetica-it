@@ -3,8 +3,8 @@ sr: "661"
 title: "Legge federale del 12 giugno 1959 sulla tassa d'esenzione dall'obbligo militare (LTEO)"
 short: "LTEO"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20070101/it"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20071201/it"
+version_date: "2007-12-01"
 type: "Legge federale"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Legge federale sulla tassa d’esenzione dall’obbligo militare (LTEO)[^preamble-1] 
 
-del 12 giugno 1959 (Stato 13  giugno 2006)
+del 12 giugno 1959 (Stato 1° dicembre 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -298,8 +298,12 @@ Organizzazione
 
 <sup>5</sup> Più Cantoni possono convenire di riscuotere la tassa in comune. Essi disciplinano la procedura e l’organizzazione della riscossione della tassa nonché la composizione della commissione di ricorso. In mancanza di un simile disciplinamento, è applicabile la procedura del Cantone competente ai sensi dell’articolo 23.[^art_22-2]
 
+<sup>6</sup> Per adempiere i loro compiti legali, le autorità incaricate dell’esecuzione della presente legge sono autorizzate a utilizzare sistematicamente il numero d’assicurato dell’assicurazione vecchiaia e superstiti conformemente alle disposizioni della legge federale del 20 dicembre 1946[^art_22-3] sull’assicurazione per la vecchiaia e per i superstiti.[^art_22-4]
+
 [^art_22-1]: Abrogato dal n. I della LF del 4 ott. 2003, con effetto dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768). 
 [^art_22-2]: Introdotto dal n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768). 
+[^art_22-3]: RS 831.10 
+[^art_22-4]: Introdotto dal n. 7 dell'all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471). 
 
 ### Art. 23[^art_23-1] <a id="art-23"></a>
 
@@ -600,7 +604,8 @@ Prescrizione[^art_38-1]
 
 <sup>3</sup> La prescrizione è interrotta:
 
-- a.[^art_38-3] ogni volta che sia ordinata la ricerca dell’assoggettato che ha violato l’obbligo di notificazione militare o del servizio civile; b. ogni volta che un atto ufficiale inteso ad accertare, o a esigere, la tassa sia fatto noto a una persona tenuta a pagarla;
+- a.[^art_38-3] ogni volta che sia ordinata la ricerca dell’assoggettato che ha violato l’obbligo di notificazione militare o del servizio civile;
+- b. ogni volta che un atto ufficiale inteso ad accertare, o a esigere, la tassa sia fatto noto a una persona tenuta a pagarla;
 - c. ogni volta che una persona tenuta a pagare la tassa riconosca espressamente il debito.
 
 In ogni caso d’interruzione, incomincia a decorrere una nuova prescrizione.
@@ -631,9 +636,9 @@ In ogni caso d’interruzione, incomincia a decorrere una nuova prescrizione.
 [^art_39-4]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639). 
 [^art_39-5]: Introdotto dal n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768). 
 
-## Capoverso ottavo:[^capoverso_ottavo_117_disposizioni_penali-1] Disposizioni penali
+## Capoverso ottavo:[^capoverso_ottavo_119_disposizioni_penali-1] Disposizioni penali
 
-[^capoverso_ottavo_117_disposizioni_penali-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459). 
+[^capoverso_ottavo_119_disposizioni_penali-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459). 
 
 ### Art. 40 <a id="art-40"></a>
 
@@ -732,8 +737,7 @@ Abrogazioni
 
 - a. la legge federale del 28 giugno 1878[^art_48-1] sulla tassa d’esenzione dal servizio militare;
 - b. la legge federale del 29 marzo 1901[^art_48-2] che completa quella del 28 giugno 1878 sulla tassa d’esenzione dal servizio militare;
-- c. il decreto federale del 4 aprile 1946[^art_48-3] concernente il computo del servizio militare prestato pel calcolo della tassa militare;
-- d. l’articolo 166 dell’Organizzazione militare del 12 aprile 1907[^art_48-4].
+- c. il decreto federale del 4 aprile 1946[^art_48-3] concernente il computo del servizio militare prestato pel calcolo della tassa militare; d. l’articolo 166 dell’Organizzazione militare del 12 aprile 1907[^art_48-4].
 
 [^art_48-1]: [CS 5 151] 
 [^art_48-2]: [CS 5 155] 
