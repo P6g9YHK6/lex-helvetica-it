@@ -3,8 +3,8 @@ sr: "451"
 title: "Legge federale del 1<sup>o</sup> luglio 1966 sulla protezione della natura e del paesaggio (LPN)"
 short: "LPN"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20070701/it"
-version_date: "2007-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20071201/it"
+version_date: "2007-12-01"
 type: "Legge federale"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LPN)[^lpn_1-1]
 
-del 1° luglio 1966 (Stato 1° luglio 2007)
+del 1° luglio 1966 (Stato 1° dicembre 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -535,16 +535,130 @@ La protezione delle paludi di particolare bellezza e d’importanza nazionale è
 - c. misure per proteggere l’uomo da catastrofi naturali;
 - d. gli impianti infrastrutturali occorrenti per l’applicazione delle lettere a a c.
 
-## Capo IV:[^capo_iv_73_disposizioni_penali-1] Disposizioni penali
+## Capo IIIb:[^capo_iiib_73_parchi_d_importanza_naziona-1] Parchi d’importanza nazionale
 
-[^capo_iv_73_disposizioni_penali-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459). 
+[^capo_iiib_73_parchi_d_importanza_naziona-1]: Introdotto dal n. I della LF del 6 ott. 2006, in vigore dal 1° dic. 2007 (RU 2007 5237 5240; FF 2005 1945). 
+
+### Definizione e categorie
+
+#### Art. 23e <a id="art-23e"></a>
+
+<sup>1</sup> I parchi d’importanza nazionale sono territori con elevati valori naturali e paesaggistici.
+
+<sup>2</sup> Si suddividono nelle seguenti categorie:
+
+- a. parco nazionale;
+- b. parco naturale regionale;
+- c. parco naturale periurbano.
+
+### Parco nazionale
+
+#### Art. 23f <a id="art-23f"></a>
+
+<sup>1</sup> Un parco nazionale è un vasto territorio che offre spazi vitali intatti alla fauna e alla flora indigene e promuove lo sviluppo naturale del paesaggio.
+
+<sup>2</sup> Nell’ambito di tale funzione esso è inoltre utilizzato:
+
+- a. per scopi ricreativi;
+- b. ai fini dell’educazione ambientale;
+- c. ai fini della ricerca scientifica, in particolare per quanto concerne la fauna e la flora indigene, nonché lo sviluppo naturale del paesaggio.
+
+<sup>3</sup> Un parco nazionale è costituito da:
+
+- a. una zona centrale, in cui la natura viene lasciata libera di svilupparsi e alla quale il pubblico può accedere solo in maniera limitata;
+- b. una zona periferica, in cui il paesaggio rurale viene gestito in modo rispettoso della natura ed è protetto da interventi pregiudizievoli.
+
+### Parco naturale regionale
+
+#### Art. 23g <a id="art-23g"></a>
+
+<sup>1</sup> Un parco naturale regionale è un vasto territorio parzialmente urbanizzato, che si contraddistingue in particolare per le sue caratteristiche di paesaggio naturale e rurale e presenta costruzioni ed impianti che si integrano nel contesto paesaggistico ed insediativo.
+
+<sup>2</sup> Il parco naturale regionale costituisce uno strumento per:
+
+- a. salvaguardare e valorizzare la qualità della natura e del paesaggio;
+- b. rafforzare le attività economiche orientate allo sviluppo sostenibile ivi esercitate e promuovere la commercializzazione dei beni e servizi prodotti da dette attività.
+
+### Parco naturale periurbano
+
+#### Art. 23h <a id="art-23h"></a>
+
+<sup>1</sup> Un parco naturale periurbano è un territorio situato in prossimità di un’area densamente urbanizzata, che offre spazi vitali intatti alla fauna e alla flora indigene e consente al pubblico di vivere esperienze nella natura.
+
+<sup>2</sup> Nell’ambito di tale funzione esso è inoltre utilizzato ai fini dell’educazione ambientale.
+
+<sup>3</sup> Un parco naturale periurbano è costituito da:
+
+- a. una zona centrale, in cui la natura viene lasciata libera di svilupparsi e alla quale il pubblico può accedere solo in maniera limitata;
+- b. una zona di transizione, che offre la possibilità di vivere esperienze nella natura e funge da cuscinetto per la protezione della zona centrale da effetti pregiudizievoli.
+
+### Sostegno delle iniziative regionali
+
+#### Art. 23i <a id="art-23i"></a>
+
+<sup>1</sup> I Cantoni sostengono le iniziative regionali volte all’istituzione e alla conservazione di parchi d’importanza nazionale.
+
+<sup>2</sup> Essi provvedono affinché la popolazione dei Comuni interessati possa partecipare in modo adeguato.
+
+### Marchio Parco e marchio Prodotto
+
+#### Art. 23j <a id="art-23j"></a>
+
+<sup>1</sup> Su richiesta del Cantone, la Confederazione conferisce agli enti responsabili di un parco il marchio Parco se il parco:
+
+- a. viene tutelato a lungo termine con misure adeguate;
+- b. è conforme ai requisiti di cui agli articoli 23f, 23g o 23h e agli articoli 23e, 23i cpv. 2 e 23l lettere a e b.
+
+<sup>2</sup> Gli enti responsabili di un parco al quale è stato attribuito il marchio Parco conferiscono, su richiesta, alle persone e alle aziende che vi producono beni o vi forniscono servizi conformi ai principi dello sviluppo sostenibile un marchio Prodotto per contrassegnare tali beni e servizi.
+
+<sup>3</sup> Il marchio Parco e il marchio Prodotto sono conferiti a tempo determinato.
+
+### Aiuti finanziari
+
+#### Art. 23k <a id="art-23k"></a>
+
+<sup>1</sup> Nei limiti dei crediti stanziati e sulla base di accordi programmatici, la Confederazione concede ai Cantoni aiuti finanziari globali per l’istituzione, la gestione e l’assicurazione della qualità di parchi d’importanza nazionale se:
+
+- a. i parchi sono conformi ai requisiti di cui all’articolo 23j capoverso 1 lettere a e b;
+- b. le misure d’autofinanziamento ragionevolmente esigibili e gli altri mezzi di finanziamento non sono sufficienti;
+- c. le misure sono economiche e vengono eseguite con perizia.
+
+<sup>2</sup> L’entità degli aiuti finanziari dipende dall’efficacia delle misure.
+
+### Prescrizioni del Consiglio federale
+
+#### Art. 23l <a id="art-23l"></a>
+
+Il Consiglio federale emana prescrizioni per quanto concerne:
+
+- a. i requisiti per il conferimento del marchio Parco e del marchio Prodotto ai parchi d’importanza nazionale, segnatamente le dimensioni del territorio, le utilizzazioni ammesse, le misure di protezione e la tutela del parco a lungo termine;
+- b. il conferimento e l’impiego del marchio Parco e del marchio Prodotto;
+- c. la conclusione di accordi programmatici e il controllo dell’efficacia degli aiuti finanziari globali della Confederazione;
+- d. il sostegno della ricerca scientifica in materia di parchi d’importanza nazionale.
+
+### Parco nazionale già esistente nel Cantone dei Grigioni
+
+#### Art. 23m <a id="art-23m"></a>
+
+<sup>1</sup> Al parco nazionale già esistente nel Cantone dei Grigioni si applica la legge del 19 dicembre 1980[^art_23m-1] sul Parco nazionale.
+
+<sup>2</sup> La Confederazione può conferire il marchio Parco alla fondazione «Parco nazionale svizzero» già prima dell’eventuale ampliamento con una zona periferica secondo l’articolo 23f capoverso 3 lettera b.
+
+<sup>3</sup> L’eventuale ampliamento del parco con una zona periferica è incentivato sulla base dell’articolo 23k.
+
+[^art_23m-1]: RS 454 
+
+## Capo IV:[^capo_iv_75_disposizioni_penali-1] Disposizioni penali
+
+[^capo_iv_75_disposizioni_penali-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459). 
 
 ### Delitti
 
 #### Art. 24[^art_24-1] <a id="art-24"></a>
 
-<sup>1</sup> È punito con la detenzione fino a un anno o con la multa fino a 100 000 franchi chiunque intenzionalmente e senza averne il diritto: a.[^art_24-2] distrugge o danneggia in modo grave una rarità naturale o un monumento protetti giusta la presente legge, un luogo storico protetto, un paesaggio naturale protetto oppure un biotopo pro-tetto;
+<sup>1</sup> È punito con la detenzione fino a un anno o con la multa fino a 100 000 franchi chiunque intenzionalmente e senza averne il diritto:
 
+- a.[^art_24-2] distrugge o danneggia in modo grave una rarità naturale o un monumento protetti giusta la presente legge, un luogo storico protetto, un paesaggio naturale protetto oppure un biotopo pro-tetto;
 - b. dissoda, sotterra o annienta altrimenti la vegetazione ripuale ai sensi dell’articolo 21.
 - c.[^art_24-3] distrugge o danneggia in modo grave una rarità naturale o anti-chità sotterrate di pregio scientifico[^art_24-4] (art. 724 cpv. 1 Codice civile svizzero, CC[^art_24-5].
 - d.[^art_24-6] importa o esporta, fa transitare nel Paese o entra in possesso di piante o prodotti vegetali menzionati negli allegati I–III della Convenzione del 3 marzo 1973[^art_24-7] sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione violandone le disposizioni.
@@ -572,7 +686,7 @@ La protezione delle paludi di particolare bellezza e d’importanza nazionale è
 [^art_24a-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254 257; FF 1985 II 1261). 
 [^art_24a-2]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 (RU 1997 1152 1153; FF 1995 IV 589) 
 
-### Applicazione a persone giuridiche e a società commerciali
+### Applicazione a persone
 
 #### Art. 24b[^art_24b-1] <a id="art-24b"></a>
 
@@ -615,9 +729,9 @@ Indipendentemente da un procedimento penale, chiunque danneggia una rarità natu
 
 [^art_24e-1]: Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
 
-## Capo V: Organizzazione e informazione[^capo_v_organizzazione_e_informazione92-1]
+## Capo V: Organizzazione e informazione[^capo_v_organizzazione_e_informazione94-1]
 
-[^capo_v_organizzazione_e_informazione92-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155 1176; FF 1993 II 1213). 
+[^capo_v_organizzazione_e_informazione94-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155 1176; FF 1993 II 1213). 
 
 ### Organizzazione[^organizzazione-1]
 
@@ -669,6 +783,6 @@ Indipendentemente da un procedimento penale, chiunque danneggia una rarità natu
 
 Il Consiglio federale stabilisce il giorno dell’entrata in vigore della presente legge. Esso dà le disposizioni d’applicazione necessarie.
 
-Data dell’entrata in vigore: 1° gennaio 1967101
+Data dell’entrata in vigore: 1° gennaio 1967103
 
-<sup>101</sup> DCF del 27 dic. 1966 (RU 1966 1687) 
+<sup>103</sup> DCF del 27 dic. 1966 (RU 1966 1687) 
