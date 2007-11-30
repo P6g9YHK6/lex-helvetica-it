@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -16,6 +16,7 @@
 | [0.142.36](0.142.36%20Accordo%20concernente%20l%E2%80%99istituzione%20e%20il%20funzionamento%20del%20Centro%20internazionale%20per%20lo%20sviluppo%E2%80%A6%20%281993%29.md) | Accordo del 1° giugno 1993 concernente l’istituzione e il funzionamento del Centro internazionale per lo sviluppo delle politiche migratorie (ICMPD) a Vienna, modificato il 27 marzo 1996, il 26 aprile 1996 e il 25 giugno 2003 |  | 1993-05-01 | 2004-04-30 ([RU 2005 755](https://fedlex.data.admin.ch/eli/oc/2005/92)) |
 | [0.142.37](0.142.37%20Accordo%20concernente%20il%20rilascio%20di%20un%20titolo%20di%20viaggio%20ai%20rifugiati%20che%20sono%20sottoposti%20alla%E2%80%A6%20%281946%29.md) | Accordo del 15 ottobre 1946 concernente il rilascio di un titolo di viaggio ai rifugiati che sono sottoposti alla competenza del Comitato intergovernamentale per i rifugiati |  | 1947-01-13 | 1971-07-01 ([RU 1971 1075](https://fedlex.data.admin.ch/eli/oc/1971/1075_1075_1075)) |
 | [0.142.38](0.142.38%20Accordo%20sulla%20soppressione%20dei%20visti%20per%20i%20rifugiati%20%281959%29.md) | Accordo del 20 aprile 1959 sulla soppressione dei visti per i rifugiati |  | 1967-01-21 | 2007-01-26 ([RU 2007 521](https://fedlex.data.admin.ch/eli/oc/2007/107)) |
+| [0.142.390](0.142.390%20Accordo%20tra%20il%20Consiglio%20federale%20svizzero%2C%20il%20Governo%20federale%20austriaco%20e%20il%20Governo%E2%80%A6%20%282005%29.md) | Accordo del 29 settembre 2005 tra il Consiglio federale svizzero, il Governo federale austriaco e il Governo del Principato del Liechtenstein relativo allo scambio di dati in materia d'asilo |  | 2007-12-01 | 2007-12-01 ([RU 2008 157](https://fedlex.data.admin.ch/eli/oc/2008/53)) |
 | [0.142.391](0.142.391%20Accordo%20tra%20il%20Ministero%20dell%27interno%20della%20Repubblica%20federale%20di%20Germania%2C%20il%20Ministero%E2%80%A6%20%281996%29.md) | Accordo del 29 maggio 1996 tra il Ministero dell'interno della Repubblica federale di Germania, il Ministero dell'interno della Repubblica di Croazia, il Governo della Repubblica d'Austria, il Consiglio federale svizzero e il Governo della Repubblica di Slovenia sul permesso di transito e di trasporto di rifugiati di guerra della Bosnia-Erzegovina |  | 1996-07-01 | 1996-07-01 ([RU 1996 2957](https://fedlex.data.admin.ch/eli/oc/1996/2957_2957_2957)) |
 | [0.142.392](0.142.392%20Accordo%20sulla%20concessione%20del%20transito%20di%20cittadini%20jugoslavi%20obbligati%20a%20partire%20%282000%29.md) | Accordo del 21 marzo 2000 sulla concessione del transito di cittadini jugoslavi obbligati a partire (con allegati) |  | 2000-04-20 | 2000-04-20 ([RU 2004 667](https://fedlex.data.admin.ch/eli/oc/2004/63)) |
 | [0.142.393](0.142.393%20Accordo%20tripartito%20tra%20il%20Consiglio%20federale%20svizzero%2C%20il%20Governo%20della%20Repubblica%E2%80%A6%20%28con%20appendice%29.md) | Accordo tripartito del 5 ottobre 2006 tra il Consiglio federale svizzero, il Governo della Repubblica islamica dell'Afghanistan e l'Alto Commissariato delle Nazioni Unite per i Rifugiati (ACNUR) (con appendice) |  | 2006-10-05 | 2006-10-05 ([RU 2008 379](https://fedlex.data.admin.ch/eli/oc/2008/101)) |
