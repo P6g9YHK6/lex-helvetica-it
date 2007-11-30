@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 94](https://img.shields.io/badge/Atti-94-A3261F)
+![Atti: 95](https://img.shields.io/badge/Atti-95-A3261F)
 
 ## Atti
 
@@ -26,6 +26,7 @@
 | [0.831.109.163.15](0.831.109.163.15%20Accordo%20amministrativo%20concernente%20le%20modalit%C3%A0%20d%27applicazione%20della%20convenzione%20sulla%20sicurezza%E2%80%A6%20%281968%29.md) | Accordo amministrativo del 1<sup>o</sup> ottobre 1968 concernente le modalità d'applicazione della convenzione sulla sicurezza sociale conchiusa tra la Confederazione Svizzera e la Repubblica di Austria |  | 1969-01-01 | 1990-01-01 ([RU 1990 369](https://fedlex.data.admin.ch/eli/oc/1990/369_369_369)) |
 | [0.831.109.172.1](0.831.109.172.1%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Regno%20del%20Belgio%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 24 settembre 1975 tra la Confederazione Svizzera e il Regno del Belgio (con Protocollo finale) |  | 1977-05-01 | 1977-05-01 ([RU 1977 709](https://fedlex.data.admin.ch/eli/oc/1977/709_709_709)) |
 | [0.831.109.172.12](0.831.109.172.12%20Accordo%20amministrativo%20sull%27applicazione%20della%20Convenzione%20di%20sicurezza%20socialeconclusa%20con%E2%80%A6%20%281978%29.md) | Accordo amministrativo del 30 novembre 1978 sull'applicazione della Convenzione di sicurezza sociale conclusa tra la Confederazione Svizzera e il Regno del Belgio il 24 settembre 1975 |  | 1977-05-01 | 1977-05-01 ([RU 1979 721](https://fedlex.data.admin.ch/eli/oc/1979/721_721_721)) |
+| [0.831.109.214.1](0.831.109.214.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20di%20Bulgaria%20%282006%29.md) | Convenzione di sicurezza sociale del 15 marzo 2006 fra la Confederazione Svizzera e la Repubblica di Bulgaria |  | 2007-12-01 | 2007-12-01 ([RU 2007 6967](https://fedlex.data.admin.ch/eli/oc/2007/903)) |
 | [0.831.109.232.1](0.831.109.232.1%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Canada%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 24 febbraio 1994 tra la Confederazione Svizzera e il Canada (con Protocollo finale) |  | 1995-10-01 | 1995-10-01 ([RU 1995 4282](https://fedlex.data.admin.ch/eli/oc/1995/4282_4282_4282)) |
 | [0.831.109.232.12](0.831.109.232.12%20Accordo%20amministrativo%20concernente%20le%20modalit%C3%A0%20di%20applicazione%20della%20Convenzione%20di%20sicurezza%E2%80%A6%20%281994%29.md) | Accordo amministrativo del 24 febbraio 1994 concernente le modalità di applicazione della Convenzione di sicurezza sociale tra la Confederazione Svizzera e il Canada, conclusa il 24 febbraio 1994 |  | 1995-10-01 | 1995-10-01 ([RU 1995 4296](https://fedlex.data.admin.ch/eli/oc/1995/4296_4296_4296)) |
 | [0.831.109.232.2](0.831.109.232.2%20Intesa%20in%20materia%20di%20sicurezza%20sociale%20con%20il%20Quebec%20%28con%20Protocollo%20finale%29.md) | Intesa del 25 febbraio 1994 in materia di sicurezza sociale tra la Confederazione Svizzera e il Quebec (con Protocollo finale) |  | 1995-10-01 | 1995-10-01 ([RU 1995 4282](https://fedlex.data.admin.ch/eli/oc/1995/4282_4282_4282)) |
