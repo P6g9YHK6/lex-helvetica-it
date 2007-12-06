@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.420.118](0.420.118%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Sudafrica%20sulla%20cooperazione%20scientifica%E2%80%A6%20%282007%29.md) | Accordo del 7 dicembre 2007 tra il Consiglio federale svizzero e il Governo della Repubblica del Sudafrica sulla cooperazione scientifica e tecnologica |  | 2007-12-07 | 2007-12-07 ([RU 2008 15](https://fedlex.data.admin.ch/eli/oc/2008/7)) |
 | [0.420.454.1](0.420.454.1%20Accordo%20di%20collaborazione%20scientifica%20e%20tecnologica%20con%20il%20Governo%20della%20Repubblica%20Italiana%20%28con%20all.%29.md) | Accordo del 14 maggio 2003 di collaborazione scientifica e tecnologica tra il Consiglio federale svizzero ed il Governo della Repubblica Italiana (con all.) |  | 2006-05-16 | 2006-05-16 ([RU 2009 1191](https://fedlex.data.admin.ch/eli/oc/2009/194)) |
 | [0.420.463.1](0.420.463.1%20Accordo%20con%20il%20Governo%20del%20Giappone%20concernente%20la%20cooperazione%20scientifica%20e%20tecnologica%20%282007%29.md) | Accordo del 10 luglio 2007 tra il Consiglio federale svizzero e il Governo del Giappone concernente la cooperazione scientifica e tecnologica |  | 2007-07-10 | 2007-07-10 ([RU 2007 3851](https://fedlex.data.admin.ch/eli/oc/2007/503)) |
 | [0.420.513.1](0.420.513.1%20Accordo%20di%20cooperazione%20scientifica%20e%20tecnologica%20tra%20la%20Confederazione%20Svizzera%2C%20da%20una%20parte%E2%80%A6%20%282004%29.md) | Accordo del 16 gennaio 2004 di cooperazione scientifica e tecnologica tra la Confederazione Svizzera, da una parte, e la Comunità europea e la Comunità europea dell'energia atomica, dall'altra (con allegati) |  | 2006-05-16 | 2006-05-16 ([RU 2005 5055](https://fedlex.data.admin.ch/eli/oc/2005/705)) |
