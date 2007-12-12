@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [0.232.142.22](0.232.142.22%20Protocollo%20relativo%20alla%20competenza%20giurisdizionale%20e%20al%20riconoscimento%E2%80%A6%20%28Protocollo%20sul%20riconoscimento%29.md) | Protocollo del 5 ottobre 1973 relativo alla competenza giurisdizionale e al riconoscimento di decisioni vertenti sul diritto all'ottenimento del brevetto europeo (Protocollo sul riconoscimento) |  | 1977-10-07 | 1977-10-07 ([RU 1977 1832](https://fedlex.data.admin.ch/eli/oc/1977/1831_1831_1832)) |
 | [0.232.142.24](0.232.142.24%20Protocollo%20sull%27accentramento%20e%20l%27introduzione%20del%20sistema%20europeo%E2%80%A6%20%28Protocollo%20sull%27accentramento%29.md) | Protocollo del 29 novembre 2000 sull'accentramento e l'introduzione del sistema europeo dei brevetti (Protocollo sull'accentramento) |  | 2007-12-13 | 2007-12-13 ([RU 2007 6479](https://fedlex.data.admin.ch/eli/oc/2007/848)) |
 | [0.232.142.25](0.232.142.25%20Protocollo%20relativo%20all%27interpretazione%20dell%27articolo%2069%20della%20Convenzione%20sul%20brevetto%20europeo%20%282000%29.md) | Protocollo del 29 novembre 2000 relativo all'interpretazione dell'articolo 69 della Convenzione sul brevetto europeo |  | 2007-12-13 | 2007-12-13 ([RU 2007 6479](https://fedlex.data.admin.ch/eli/oc/2007/848)) |
+| [0.232.142.26](0.232.142.26%20Protocollo%20sull%27organico%20dell%27Ufficio%20europeo%20dei%20brevetti%20dell%27Aia%20%28Protocollo%20sull%27organico%29.md) | Protocollo del 29 novembre 2000 sull'organico dell'Ufficio europeo dei brevetti dell'Aia (Protocollo sull'organico) |  | 2007-12-13 | 2007-12-13 ([RU 2007 6479](https://fedlex.data.admin.ch/eli/oc/2007/848)) |
 | [0.232.143.1](0.232.143.1%20Accordo%20di%20Strasburgo%20sulla%20classificazione%20internazionale%20dei%20brevetti%20%281971%29.md) | Accordo di Strasburgo del 24 marzo 1971 sulla classificazione internazionale dei brevetti |  | 1975-10-07 | 2006-09-19 ([RU 2006 4437](https://fedlex.data.admin.ch/eli/oc/2006/677)) |
 | [0.232.145.1](0.232.145.1%20Trattato%20di%20Budapest%20sul%20riconoscimento%20internazionale%20del%20deposito%20dei%20microrganismi%20ai%20fini%E2%80%A6%20%281977%29.md) | Trattato di Budapest del 28 aprile 1977 sul riconoscimento internazionale del deposito dei microrganismi ai fini della procedura in materia di brevetti |  | 1981-08-19 | 2007-03-07 ([RU 2007 1337](https://fedlex.data.admin.ch/eli/oc/2007/220)) |
 | [0.232.145.11](0.232.145.11%20Regolamento%20d%27esecuzione%20del%20Trattato%20di%20Budapest%20sul%20riconoscimento%20internazionale%20del%20deposito%E2%80%A6%20%281977%29.md) | Regolamento d'esecuzione del 28 aprile 1977 del Trattato di Budapest sul riconoscimento internazionale del deposito dei microrganismi ai fini della procedura in materia di brevetti |  | 1981-01-31 | 2002-10-02 ([RU 2004 1297](https://fedlex.data.admin.ch/eli/oc/2004/153)) |
