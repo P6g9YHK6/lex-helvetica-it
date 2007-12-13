@@ -2,14 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
+![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [5.1.2.4](5.1.2.4%20Regolamento%20della%20radiotelescuola.md) | Regolamento della radiotelescuola |  | 2002-07-12 | 2002-07-12 |
-| [5.1.2.5](5.1.2.5%20Regolamento%20della%20ginnastica%20correttiva.md) | Regolamento della ginnastica correttiva |  | 2002-07-12 | 2002-07-12 |
 | [5.1.2.6](5.1.2.6%20Legge%20concernente%20l%27assicurazione%20sulla%20responsabilit%C3%A0%20civile%20e%20sugli%20infortuni%20scolastici.md) | Legge concernente l'assicurazione sulla responsabilità civile e sugli infortuni scolastici |  | 1997-02-07 | 1997-02-07 |
 | [5.1.4.1](5.1.4.1%20Regolamento%20dell%E2%80%99Istituto%20cantonale%20per%20l%E2%80%99abilitazione%20e%20l%E2%80%99aggiornamento%20dei%20docenti.md) | Regolamento dell’Istituto cantonale per l’abilitazione e l’aggiornamento dei docenti |  | 2002-09-01 | 2002-09-01 |
 | [5.1.4.3.1](5.1.4.3.1%20Regolamento%20concernente%20il%20finanziamento%20dei%20corsi%20di%20aggiornamento%20dei%20docenti.md) | Regolamento concernente il finanziamento dei corsi di aggiornamento dei docenti |  | 2003-12-12 | 2003-12-12 |
