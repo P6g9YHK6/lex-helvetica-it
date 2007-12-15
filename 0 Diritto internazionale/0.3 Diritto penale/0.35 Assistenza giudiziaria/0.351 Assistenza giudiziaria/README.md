@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Settori
 
@@ -18,6 +18,7 @@
 | [0.351.12](0.351.12%20Secondo%20Protocollo%20addizionale%20alla%20Convenzione%20europea%20di%20assistenza%20giudiziaria%20in%20materia%E2%80%A6%20%282001%29.md) | Secondo Protocollo addizionale dell' 8 novembre 2001 alla Convenzione europea di assistenza giudiziaria in materia penale |  | 2005-02-01 | 2007-03-07 ([RU 2007 1377](https://fedlex.data.admin.ch/eli/oc/2007/232)) |
 | [0.351.4](0.351.4%20Convenzione%20internazionale%20contro%20la%20presa%20d%27ostaggi%20%281979%29.md) | Convenzione internazionale del 17 dicembre 1979 contro la presa d'ostaggi |  | 1985-04-04 | 2007-10-04 ([RU 2008 659](https://fedlex.data.admin.ch/eli/oc/2008/160)) |
 | [0.351.5](0.351.5%20Convenzione%20sulla%20prevenzione%20e%20la%20repressione%20dei%20reati%20contro%20le%20persone%20che%20godono%20di%20una%E2%80%A6%20%281973%29.md) | Convenzione del 14 dicembre 1973 sulla prevenzione e la repressione dei reati contro le persone che godono di una protezione internazionale, ivi compresi gli agenti diplomatici |  | 1985-04-04 | 2006-09-14 ([RU 2006 4205](https://fedlex.data.admin.ch/eli/oc/2006/630)) |
+| [0.351.912.7](0.351.912.7%20Accordo%20di%20assistenza%20giudiziaria%20in%20materia%20penale%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%E2%80%A6%20%282006%29.md) | Accordo del 3 giugno 2006 di assistenza giudiziaria in materia penale tra il Governo della Confederazione Svizzera e il Governo della Repubblica algerina democratica e popolare |  | 2007-12-16 | 2007-12-16 ([RU 2007 6933](https://fedlex.data.admin.ch/eli/oc/2007/897)) |
 | [0.351.913.61](0.351.913.61%20Accordo%20con%20la%20Repubblica%20federale%20di%20Germania%20che%20completa%20la%20Convenzione%E2%80%A6%20%28con%20Osservazione%20e%20Elenco%29.md) | Accordo del 13 novembre 1969 tra la Confederazione Svizzera e la Repubblica federale di Germania che completa la Convenzione europea di assistenza giudiziaria in materia penale del 20 aprile 1959 e ne agevola l'applicazione (con Osservazione e Elenco) |  | 1977-01-01 | 2002-03-01 ([RU 2003 1022](https://fedlex.data.admin.ch/eli/oc/2003/182)) |
 | [0.351.915.8](0.351.915.8%20Trattato%20con%20l%27Australia%20sull%27assistenza%20giudiziaria%20in%20materia%20penale%20%281991%29.md) | Trattato del 25 novembre 1991 tra la Svizzera e l'Australia sull'assistenza giudiziaria in materia penale |  | 1994-07-31 | 1994-07-31 ([RU 1994 849](https://fedlex.data.admin.ch/eli/oc/1994/849_849_849)) |
 | [0.351.916.32](0.351.916.32%20Accordo%20con%20la%20Repubblica%20d%27Austria%20che%20completa%20la%20Convenzione%20europea%20di%20assistenza%E2%80%A6%20%28con%20Elenco%29.md) | Accordo del 13 giugno 1972 tra la Confederazione Svizzera e la Repubblica d'Austria che completa la Convenzione europea di assistenza giudiziaria in materia penale del 20 aprile 1959 e ne agevola l'applicazione (con Elenco) |  | 1974-12-14 | 2001-09-01 ([RU 2001 2611](https://fedlex.data.admin.ch/eli/oc/2001/393)) |
