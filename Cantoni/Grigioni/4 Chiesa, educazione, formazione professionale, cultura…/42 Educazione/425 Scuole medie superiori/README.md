@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -18,7 +18,6 @@
 | [425.130](425.130%20Ordinanza%20concernente%20la%20scuola%20media%20di%20commercio%20%28OSMC%29.md) | Ordinanza concernente la scuola media di commercio | OSMC | 2004-08-15 | 2004-08-15 |
 | [425.135](425.135%20Gestione%20di%20una%20Scuola%20media%20di%20diploma%20presso%20la%20Scuola%20cantonale%20grigione.md) | Gestione di una Scuola media di diploma presso la Scuola cantonale grigione |  | 1997-08-01 | 1997-08-01 |
 | [425.140](425.140%20Ordinanza%20sulla%20scuola%20specializzata%20%28OSS%29.md) | Ordinanza sulla scuola specializzata | OSS | 2005-08-01 | 2005-08-01 |
-| [425.180](425.180%20Convenzione%20tra%20i%20Cantoni%20di%20San%20Gallo%20e%20dei%20Grigioni%20per%20l%E2%80%99istruzione%20dei%20maestri%20delle%20classi%E2%80%A6.md) | Convenzione tra i Cantoni di San Gallo e dei Grigioni per l’istruzione dei maestri delle classi finali |  | 1977-08-01 | 1977-08-01 |
 | [425.185](425.185%20Riconoscimento%20degli%20esami%20di%20abilitazione%20per%20maestri%20di%20scuola%20secondaria%20e%20maestri%20specializzati%E2%80%A6.md) | Riconoscimento degli esami di abilitazione per maestri di scuola secondaria e maestri specializzati a livello di scuola secondaria all'università di Zurigo |  | 1983-02-07 | 1983-02-07 |
 | [425.400](425.400%20Corsi%20di%20romancio%20per%20allievi%20di%20altra%20lingua%20alla%20Scuola%20cantonale.md) | Corsi di romancio per allievi di altra lingua alla Scuola cantonale |  | 1947-09-01 | 1947-09-01 |
 | [425.450](425.450%20Regolamento%20della%20musica%20dei%20cadetti%20della%20Scuola%20cantonale.md) | Regolamento della musica dei cadetti della Scuola cantonale |  | 2005-09-01 | 2005-09-01 |
