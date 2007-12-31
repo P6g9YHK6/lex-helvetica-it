@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Settori
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [933](933%20Edilizia/) | Edilizia | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="933%20Edilizia/933.0%20Legge%20federale%20concernente%20i%20prodotti%20da%20costruzione%20%28Legge%20sui%20prodotti%20da%20costruzione%2C%20LProdC%29.md">933.0</a> Legge federale dell&#x27; 8 ottobre 1999 concernente i prodotti da costruzione (Legge sui prodotti da costruzione, LProdC)<br>📄 <a href="933%20Edilizia/933.01%20Ordinanza%20sui%20prodotti%20da%20costruzione%20%28OProdC%29.md">933.01</a> Ordinanza del 27 novembre 2000 sui prodotti da costruzione (OProdC)</details> |
 | [934](934%20Industria%20manifattrice/) | Industria manifattrice | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="934%20Industria%20manifattrice/934.2%20Imprese%20d%27armamento/">934.2</a> Imprese d&#x27;armamento (1)</details> |
-| [935](935%20Servizi/) | Servizi | <details><summary>11 atti, mostra il contenuto</summary>📂 <a href="935%20Servizi/935.1%20Settore%20alberghiero/">935.1</a> Settore alberghiero (2)<br>📂 <a href="935%20Servizi/935.2%20Turismo/">935.2</a> Turismo (2)<br>📂 <a href="935%20Servizi/935.5%20Lotterie%2C%20scommesse%2C%20case%20da%20giuoco/">935.5</a> Lotterie, scommesse, case da giuoco (6)<br>📂 <a href="935%20Servizi/935.6%20Avvocatura%20e%20consulenza%20in%20brevetti/">935.6</a> Avvocatura e consulenza in brevetti (1)</details> |
+| [935](935%20Servizi/) | Servizi | <details><summary>12 atti, mostra il contenuto</summary>📂 <a href="935%20Servizi/935.1%20Settore%20alberghiero/">935.1</a> Settore alberghiero (2)<br>📂 <a href="935%20Servizi/935.2%20Turismo/">935.2</a> Turismo (3)<br>📂 <a href="935%20Servizi/935.5%20Lotterie%2C%20scommesse%2C%20case%20da%20giuoco/">935.5</a> Lotterie, scommesse, case da giuoco (6)<br>📂 <a href="935%20Servizi/935.6%20Avvocatura%20e%20consulenza%20in%20brevetti/">935.6</a> Avvocatura e consulenza in brevetti (1)</details> |
