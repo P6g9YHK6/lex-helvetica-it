@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -13,7 +13,6 @@
 | [142.202](142.202%20Ordinanza%20concernente%20la%20procedura%20di%20approvazione%20nel%20diritto%20in%20materia%20di%20stranieri.md) | Ordinanza del 20 aprile 1983 concernente la procedura di approvazione nel diritto in materia di stranieri |  | 1983-07-01 | 2006-05-29 ([RU 2006 1945](https://fedlex.data.admin.ch/eli/oc/2006/303)) |
 | [142.203](142.203%20Ordinanza%20concernente%20la%20libera%20circolazione%20delle%20persone%20con%20l%27Unione%20europea%20e%20i%20suoi%20Stati%E2%80%A6.md) | Ordinanza del 22 maggio 2002 concernente la libera circolazione delle persone tra la Svizzera e l'Unione europea e i suoi Stati membri, tra la Svizzera e il Regno Unito e tra gli Stati membri dell'Associazione europea di libero scambio (Ordinanza sulla libera circolazione delle persone, OLCP) | OLCP | 2002-06-01 | 2008-01-01 ([RU 2007 5533](https://fedlex.data.admin.ch/eli/oc/2007/760)) |
 | [142.205](142.205%20Ordinanza%20sull%27integrazione%20degli%20stranieri%20%28OIntS%29.md) | Ordinanza del 13 settembre 2000 sull'integrazione degli stranieri (OIntS) | OIntS | 2000-10-01 | 2006-02-01 ([RU 2005 4769](https://fedlex.data.admin.ch/eli/oc/2005/634)) |
-| [142.211](142.211%20Ordinanza%20concernente%20l%27entrata%20e%20la%20notificazione%20degli%20stranieri%20%28OEnS%29.md) | Ordinanza del 14 gennaio 1998 concernente l'entrata e la notificazione degli stranieri (OEnS) | OEnS | 1998-02-01 | 2006-04-01 ([RU 2006 923](https://fedlex.data.admin.ch/eli/oc/2006/163)) |
 | [142.241](142.241%20Ordinanza%20sulle%20tasse%20da%20riscuotere%20in%20applicazione%20della%20legge%E2%80%A6%20%28Ordinanza%20sulle%20tasse%20LDDS%2C%20Oem%20LDDS%29.md) | Ordinanza del 20 maggio 1987 sulle tasse da riscuotere in applicazione della legge federale concernente la dimora e il domicilio degli stranieri (Ordinanza sulle tasse LDDS, Oem LDDS) | Oem LDDS | 1987-07-01 | 2007-01-01 ([RU 2003 1380](https://fedlex.data.admin.ch/eli/oc/2003/232)) |
 | [142.261](142.261%20Ordinanza%20concernente%20l%27assicurazione%20d%27un%20permesso%20di%20dimora%20per%20l%27assunzione%20d%27impiego.md) | Ordinanza del 19 gennaio 1965 concernente l'assicurazione d'un permesso di dimora per l'assunzione d'impiego |  | 1965-02-15 | 2002-06-01 ([RU 2002 1729](https://fedlex.data.admin.ch/eli/oc/2002/260)) |
 | [142.281](142.281%20Ordinanza%20concernente%20l%27esecuzione%20dell%27allontanamento%20e%20dell%27espulsione%20di%20stranieri%20%28OEAE%29.md) | Ordinanza dell' 11 agosto 1999 concernente l'esecuzione dell'allontanamento e dell'espulsione di stranieri (OEAE) | OEAE | 1999-10-01 | 2007-01-01 ([RU 2006 4739](https://fedlex.data.admin.ch/eli/oc/2006/726)) |
