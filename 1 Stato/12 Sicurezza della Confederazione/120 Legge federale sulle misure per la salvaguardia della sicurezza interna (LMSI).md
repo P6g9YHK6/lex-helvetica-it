@@ -3,8 +3,8 @@ sr: "120"
 title: "Legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna (LMSI)"
 short: "LMSI"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20070101/it"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20080101/it"
+version_date: "2008-01-01"
 type: "Legge federale"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (LMSI)
 
-del 21 marzo 1997 (Stato 19 settembre 2006)
+del 21 marzo 1997 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -80,14 +80,16 @@ La presente legge ha lo scopo di garantire i fondamenti democratici e costituzio
 <sup>1</sup> Per assumere la direzione in materia di sicurezza interna, il Consiglio federale:
 
 - a. valuta periodicamente la situazione di minaccia, fissa i diritti e i doveri relativi all’informazione e adegua i mandati;
-- b. appronta uno schema delle misure atte a proteggere le autorità federali, le persone che beneficiano della protezione del diritto internazionale pubblico nonché le missioni diplomatiche permanenti, i posti consolari e le organizzazioni internazionali;
+- b. [^art_5adempimento-1] appronta uno schema delle misure atte a proteggere le autorità federali, le persone che beneficiano della protezione del diritto internazionale pubblico, nonché i beneficiari di privilegi, immunità e facilitazioni di cui all’articolo 2 della legge del 22 giugno 2007[^art_5adempimento-2] sullo Stato ospite;
 - c. ordina misure concrete in caso di situazioni particolari di minaccia.
 
-<sup>2</sup> Esso disciplina la ripartizione dei compiti tra l’Ufficio federale di polizia (Ufficio federale) e gli organi della sicurezza militare in periodo di servizio d’appoggio nonché di servizio attivo.[^art_5adempimento-1]
+<sup>2</sup> Esso disciplina la ripartizione dei compiti tra l’Ufficio federale di polizia (Ufficio federale) e gli organi della sicurezza militare in periodo di servizio d’appoggio nonché di servizio attivo.[^art_5adempimento-3]
 
 <sup>3</sup> L’Ufficio federale adempie i compiti federali definiti dalla presente legge, nella misura in cui non siano attribuiti ad altro organo.
 
-[^art_5adempimento-1]: Nuovo testo giusta il n. n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703 3709; FF 2005 5009).
+[^art_5adempimento-1]: Nuovo testo giusta il n. II 1 dell'all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RS 192.12).
+[^art_5adempimento-2]: RS 192.12
+[^art_5adempimento-3]: Nuovo testo giusta il n. n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703 3709; FF 2005 5009).
 
 ### Art. 6 Adempimento dei compiti da parte dei Cantoni <a id="art-6"></a>
 
@@ -462,8 +464,7 @@ Il ricorso contro le misure secondo gli articoli 24*b*–24*e* ha effetto sospen
 
 - a. le decisioni e le revoche delle misure secondo gli articoli 24*b*, 24*d*, 24*e* e 24*g*;
 - b. le violazioni delle misure secondo gli articoli 24*b*, 24*d* e 24*e*, nonché le decisioni penali corrispondenti;
-
-c. le aree vietate da essi designate.
+- c. le aree vietate da essi designate.
 
 [^art_24hcompetenza-1]: RS 311.0
 
