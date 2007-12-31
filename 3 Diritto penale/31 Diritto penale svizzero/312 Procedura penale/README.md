@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Settori
 
@@ -15,6 +15,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [312.0](312.0%20Legge%20federale%20sulla%20procedura%20penale%20%28PP%29%20%281934%29.md) | Legge federale del 15 giugno 1934 sulla procedura penale | PP | 1935-01-01 | 2008-01-01 ([RU 2007 6087](https://fedlex.data.admin.ch/eli/oc/2007/811)) |
+| [312.015](312.015%20Ordinanza%20sull%27indennizzo%20delle%20spese%20straordinarie%20sostenute%20dagli%20organi%20cantonali%20nell%27attivit%C3%A0%E2%80%A6.md) | Ordinanza del 21 novembre 2007 sull'indennizzo delle spese straordinarie sostenute dagli organi cantonali nell'attività di polizia giudiziaria della Confederazione (Ordinanza sull'indennizzo delle spese straordinarie di polizia) |  | 2008-01-01 | 2008-01-01 ([RU 2007 6089](https://fedlex.data.admin.ch/eli/oc/2007/812)) |
 | [312.3](312.3%20Ordinanza%20concernente%20la%20comunicazione%20di%20decisioni%20penali%20cantonali%20%28Ordinanza%20sulla%20comunicazione%29%20%281999%29.md) | Ordinanza del 1° dicembre 1999 concernente la comunicazione di decisioni penali cantonali (Ordinanza sulla comunicazione) |  | 2000-01-01 | 2002-01-01 ([RU 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
 | [312.3](312.3%20Ordinanza%20concernente%20la%20comunicazione%20di%20decisioni%20penali%20cantonali.md) | Ordinanza del 10 novembre 2004 concernente la comunicazione di decisioni penali cantonali |  | 2005-01-01 | 2007-09-01 ([RU 2007 3989](https://fedlex.data.admin.ch/eli/oc/2007/534)) |
 | [312.4](312.4%20Legge%20federale%20sulla%20ripartizione%20dei%20valori%20patrimoniali%20confiscati%20%28LRVC%29.md) | Legge federale del 19 marzo 2004 sulla ripartizione dei valori patrimoniali confiscati (LRVC) | LRVC | 2004-08-01 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
