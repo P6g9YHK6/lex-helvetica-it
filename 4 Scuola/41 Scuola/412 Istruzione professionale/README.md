@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 55](https://img.shields.io/badge/Atti-55-A3261F)
+![Atti: 56](https://img.shields.io/badge/Atti-56-A3261F)
 
 ## Atti
 
@@ -55,6 +55,7 @@
 | [412.101.220.50](412.101.220.50%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Meccanica-Meccanico%20di%20manutenzione%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 20 dicembre 2006 sulla formazione professionale di base Meccanica/Meccanico di manutenzione per automobili con attestato federale di capacità (AFC) |  | 2007-01-01 | 2007-01-01 ([RU 2007 723](https://fedlex.data.admin.ch/eli/oc/2007/145)) |
 | [412.101.220.51](412.101.220.51%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Meccatronica%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 20 dicembre 2006 sulla formazione professionale di base Meccatronica d'automobili/Meccatronico d'automobili con attestato federale di capacità (AFC) |  | 2007-01-01 | 2007-01-01 ([RU 2007 725](https://fedlex.data.admin.ch/eli/oc/2007/146)) |
 | [412.101.220.56](412.101.220.56%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Tecnologa%20d%27imballaggio-Tecnologo%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 12 luglio 2007 sulla formazione professionale di base Tecnologa d'imballaggio/Tecnologo d'imballaggio con attestato federale di capacità (AFC) |  | 2008-01-01 | 2008-01-01 ([RU 2007 4679](https://fedlex.data.admin.ch/eli/oc/2007/664)) |
+| [412.101.220.58](412.101.220.58%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Laboratorista%20con%20attestato%20federale%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 25 luglio 2007 sulla formazione professionale di base Laboratorista con attestato federale di capacità (AFC) |  | 2008-01-01 | 2008-01-01 ([RU 2007 4681](https://fedlex.data.admin.ch/eli/oc/2007/665)) |
 | [412.101.241](412.101.241%20Ordinanza%20della%20SEFRI%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DEFR%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29.md) | Ordinanza del DEFR dell' 11 marzo 2005 concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2005-04-01 | 2005-04-01 ([RU 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale.md) | Ordinanza del 30 novembre 1998 sulla maturità professionale |  | 1999-01-01 | 2005-01-01 ([RU 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
