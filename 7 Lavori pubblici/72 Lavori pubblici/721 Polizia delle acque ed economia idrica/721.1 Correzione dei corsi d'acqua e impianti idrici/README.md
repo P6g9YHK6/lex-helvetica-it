@@ -9,5 +9,5 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [721.100](721.100%20Legge%20federale%20sulla%20sistemazione%20dei%20corsi%20d%27acqua%20%28LSCA%29.md) | Legge federale del 21 giugno 1991 sulla sistemazione dei corsi d'acqua (LSCA) |  | 1993-01-01 | 2008-01-01 ([RU 2007 5779](https://fedlex.data.admin.ch/eli/oc/2007/787)) |
-| [721.100.1](721.100.1%20Ordinanza%20sulla%20sistemazione%20dei%20corsi%20d%27acqua%20%28OSCA%29.md) | Ordinanza del 2 novembre 1994 sulla sistemazione dei corsi d'acqua (OSCA) | OSCA | 1994-12-01 | 2000-01-01 ([RU 2000 243](https://fedlex.data.admin.ch/eli/oc/2000/44)) |
+| [721.100.1](721.100.1%20Ordinanza%20sulla%20sistemazione%20dei%20corsi%20d%27acqua%20%28OSCA%29.md) | Ordinanza del 2 novembre 1994 sulla sistemazione dei corsi d'acqua (OSCA) | OSCA | 1994-12-01 | 2008-01-01 ([RU 2007 5823](https://fedlex.data.admin.ch/eli/oc/2007/789)) |
 | [721.102](721.102%20Ordinanza%20sulla%20sicurezza%20degli%20impianti%20di%20accumulazione%20%28Ordinanza%20sugli%20impianti%E2%80%A6.md) | Ordinanza del 7 dicembre 1998 sulla sicurezza degli impianti di accumulazione (Ordinanza sugli impianti di accumulazione, OIA) | OIA | 1999-01-01 | 2004-01-01 ([RU 2003 3311](https://fedlex.data.admin.ch/eli/oc/2003/459)) |
