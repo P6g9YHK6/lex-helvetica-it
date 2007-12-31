@@ -3,8 +3,8 @@ sr: "700"
 title: "Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT)"
 short: "LPT"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20070901/it"
-version_date: "2007-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20080101/it"
+version_date: "2008-01-01"
 type: "Legge federale"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sulla pianificazione del territorio, LPT)[^legge_sulla_pianificazione_del_territori-1]
 
-del 22 giugno 1979 (Stato 1° settembre 2007)
+del 22 giugno 1979 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -242,6 +242,14 @@ Divieto d’utilizzazione e demolizione[^art_16b-2]
 
 <sup>3</sup> L’area boschiva è definita e protetta dalla legislazione forestale.
 
+### Art 18a[^art_18a-1] <a id="art-18a"></a>
+
+Impianti solari
+
+Nelle zone edificabili e nelle zone agricole è accordata l’autorizzazione per l’installazione di impianti solari accuratamente integrati nei tetti e nelle facciate, sempre che non ne risultino pregiudicati monumenti culturali o naturali d’importanza cantonale o nazionale.
+
+[^art_18a-1]: Introdotto dal n. II della LF del 22 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 6095 6107; FF 2006 5815). 
+
 ### Art. 19 Urbanizzazione <a id="art-19"></a>
 
 <sup>1</sup> Un fondo è urbanizzato se, ai fini della prevista utilizzazione, vi è accesso sufficiente e le necessarie condotte d’acqua, d’energia e d’evacuazione dei liquami arrivano così vicine da rendere possibile un raccordo senza dispendio rilevante.
@@ -356,11 +364,11 @@ Utilizzazione a scopi abitativi extra-agricoli, tenuta di animali a scopo di hob
 - a. sono stati sottoposti a protezione dall’autorità competente; e
 - b. la loro conservazione a lungo termine non può essere assicurata in altro modo.
 
-<sup>3</sup> Le autorizzazioni secondo il presente articolo possono essere rilasciate soltanto se:[^art_24d-6]
+<sup>3</sup> Le autorizzazioni secondo il presente articolo possono essere rilasciate soltanto se:[^art_24d-6] a. l’edificio o l’impianto non è più necessario all’utilizzazione anteriore, si presta all’utilizzazione prevista e non comporta un edificio sostitutivo che non sia necessario;
 
-- a. l’edificio o l’impianto non è più necessario all’utilizzazione anteriore, si presta all’utilizzazione prevista e non comporta un edificio sostitutivo che non sia necessario;
 - b. l’aspetto esterno e la struttura edilizia basilare restano sostanzialmente immutati;
-- c. è necessaria tutt’al più una leggera estensione dell’urbanizzazione esistente e il finanziamento di tutti i costi d’infrastruttura, causati dal cambiamento completo di destinazione dell’edificio o dell’impianto, sono ribaltati sul pro-prietario; d. la coltivazione agricola dei terreni circostanti non è minacciata;
+- c. è necessaria tutt’al più una leggera estensione dell’urbanizzazione esistente e il finanziamento di tutti i costi d’infrastruttura, causati dal cambiamento completo di destinazione dell’edificio o dell’impianto, sono ribaltati sul pro-prietario;
+- d. la coltivazione agricola dei terreni circostanti non è minacciata;
 - e. non vi si oppongono interessi preponderanti.
 
 [^art_24d-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046; FF 1996 III 457). 
