@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Settori
 
@@ -22,5 +22,6 @@
 | [814.501.512](814.501.512%20Ordinanza%20concernente%20la%20manipolazione%20di%20sorgenti%20radioattive%20sigillate%20in%20medicina%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 15 novembre 2001 concernente la manipolazione di sorgenti radioattive sigillate in medicina (Ordinanza sulle sorgenti radioattive in medicina, OSRM) | OSRM | 2001-12-01 | 2001-12-01 ([RU 2001 2848](https://fedlex.data.admin.ch/eli/oc/2001/424)) |
 | [814.501.513](814.501.513%20Ordinanza%20del%20DFI%20sulla%20radioprotezione%20per%20gli%20acceleratori%E2%80%A6%20%28Ordinanza%20sugli%20acceleratori%2C%20OrAc%29.md) | Ordinanza del DFI del 15 dicembre 2004 sulla radioprotezione per gli acceleratori di elettroni impiegati in medicina (Ordinanza sugli acceleratori, OrAc) | OrAc | 2005-02-01 | 2005-02-01 ([RU 2005 285](https://fedlex.data.admin.ch/eli/oc/2005/42)) |
 | [814.52](814.52%20Ordinanza%20sulla%20distribuzione%20di%20compresse%20allo%20iodio%20alla%E2%80%A6%20%28Ordinanza%20sulle%20compresse%20allo%20iodio%29.md) | Ordinanza del 1<sup>o</sup> luglio 1992 sulla distribuzione di compresse allo iodio alla popolazione (Ordinanza sulle compresse allo iodio) |  | 1992-08-01 | 2003-03-15 ([RU 2003 405](https://fedlex.data.admin.ch/eli/oc/2003/95)) |
+| [814.521.23](814.521.23%20Regolamento%20dell%27esame%20sulla%20radioprotezione%20cui%20vengono%20sottoposti%20gli%20odontotecnici%20e%20i%20dentisti%E2%80%A6.md) | Regolamento dell'esame del 1<sup>o</sup> febbraio 1977 sulla radioprotezione cui vengono sottoposti gli odontotecnici e i dentisti stranieri |  | 1977-03-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [814.557](814.557%20Ordinanza%20sulle%20scorie%20radioattive%20che%20devono%20essere%20consegnate.md) | Ordinanza del 3 settembre 2002 sulle scorie radioattive che devono essere consegnate |  | 2003-01-01 | 2007-01-01 ([RU 2006 2947](https://fedlex.data.admin.ch/eli/oc/2006/450)) |
 | [814.56](814.56%20Ordinanza%20concernente%20gli%20emolumenti%20nel%20campo%20della%20radioprotezione%20%28OERaP%29.md) | Ordinanza del 5 luglio 2006 concernente gli emolumenti nel campo della radioprotezione (OERaP) | OERaP | 2007-01-01 | 2007-01-01 ([RU 2006 2949](https://fedlex.data.admin.ch/eli/oc/2006/451)) |
