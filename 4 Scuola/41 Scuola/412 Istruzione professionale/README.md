@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 66](https://img.shields.io/badge/Atti-66-A3261F)
+![Atti: 67](https://img.shields.io/badge/Atti-67-A3261F)
 
 ## Atti
 
@@ -66,6 +66,7 @@
 | [412.101.220.65](412.101.220.65%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Fiorista%20con%20attestato%20federale%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 10 ottobre 2007 sulla formazione professionale di base Fiorista con attestato federale di capacità (AFC) |  | 2008-01-01 | 2008-01-01 ([RU 2007 7033](https://fedlex.data.admin.ch/eli/oc/2007/914)) |
 | [412.101.220.66](412.101.220.66%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Fiorista%20con%20certificato%20federale%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 10 ottobre 2007 sulla formazione professionale di base Fiorista con certificato federale di formazione pratica (CFP) |  | 2008-01-01 | 2008-01-01 ([RU 2007 7035](https://fedlex.data.admin.ch/eli/oc/2007/915)) |
 | [412.101.220.67](412.101.220.67%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Policostruttrice-Policostruttore%20con%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI dell' 8 novembre 2007 sulla formazione professionale di base Policostruttrice/Policostruttore con attestato federale di capacità (AFC) |  | 2008-01-01 | 2008-01-01 ([RU 2007 7037](https://fedlex.data.admin.ch/eli/oc/2007/916)) |
+| [412.101.220.68](412.101.220.68%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alle%20policostruzioni-Addetto%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI dell' 8 novembre 2007 sulla formazione professionale di base Addetta alle policostruzioni/Addetto alle policostruzioni con certificato federale di formazione pratica (CFP) |  | 2008-01-01 | 2008-01-01 ([RU 2007 7039](https://fedlex.data.admin.ch/eli/oc/2007/917)) |
 | [412.101.241](412.101.241%20Ordinanza%20della%20SEFRI%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DEFR%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29.md) | Ordinanza del DEFR dell' 11 marzo 2005 concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2005-04-01 | 2005-04-01 ([RU 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale.md) | Ordinanza del 30 novembre 1998 sulla maturità professionale |  | 1999-01-01 | 2005-01-01 ([RU 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
