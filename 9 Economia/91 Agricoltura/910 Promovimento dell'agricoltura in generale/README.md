@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -18,6 +18,7 @@
 | [910.133](910.133%20Ordinanza%20concernente%20i%20contributi%20d%27estivazione%20%28Ordinanza%20sui%20contributi%20d%27estivazione%2C%20OCEst%29.md) | Ordinanza del 29 marzo 2000 concernente i contributi d'estivazione (Ordinanza sui contributi d'estivazione, OCEst) | OCEst | 2000-05-01 | 2005-08-01 ([RU 2005 2695](https://fedlex.data.admin.ch/eli/oc/2005/464)) |
 | [910.133.2](910.133.2%20Ordinanza%20dell%27UFAG%20concernente%20la%20gestione%20di%20aziende%20d%27estivazione.md) | Ordinanza dell'UFAG del 29 marzo 2000 concernente la gestione di aziende d'estivazione |  | 2000-05-01 | 2004-05-01 ([RU 2004 2087](https://fedlex.data.admin.ch/eli/oc/2004/240)) |
 | [910.14](910.14%20Ordinanza%20sul%20promovimento%20regionale%20della%20qualit%C3%A0%E2%80%A6%20%28Ordinanza%20sulla%20qualit%C3%A0%20ecologica%2C%20OQE%29.md) | Ordinanza del 4 aprile 2001 sul promovimento regionale della qualità e dell'interconnessione delle superfici di compensazione ecologica nell'agricoltura (Ordinanza sulla qualità ecologica, OQE) | OQE | 2001-05-01 | 2004-01-01 ([RU 2003 4871](https://fedlex.data.admin.ch/eli/oc/2003/717)) |
+| [910.15](910.15%20Ordinanza%20sul%20coordinamento%20dei%20controlli%20delle%20aziende%20agricole%20%28Ordinanza%20sul%20coordinamento%E2%80%A6.md) | Ordinanza del 14 novembre 2007 sul coordinamento dei controlli delle aziende agricole (Ordinanza sul coordinamento dei controlli, OCoC) | OCoC | 2008-01-01 | 2008-01-01 ([RU 2007 6167](https://fedlex.data.admin.ch/eli/oc/2007/820)) |
 | [910.17](910.17%20Ordinanza%20concernente%20i%20contributi%20di%20superficie%20e%20di%20trasformazione%20nella%20campicoltura%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 7 dicembre 1998 concernente i contributi di superficie e di trasformazione nella campicoltura (Ordinanza sui contributi nella campicoltura, OCCamp) | OCCamp | 1999-01-01 | 2007-01-01 ([RU 2006 4829](https://fedlex.data.admin.ch/eli/oc/2006/745)) |
 | [910.18](910.18%20Ordinanza%20sull%27agricoltura%20biologica%20e%20la%20designazione%E2%80%A6%20%28Ordinanza%20sull%27agricoltura%20biologica%29.md) | Ordinanza del 22 settembre 1997 sull'agricoltura biologica e la designazione dei prodotti e delle derrate alimentari ottenuti biologicamente (Ordinanza sull'agricoltura biologica) |  | 1998-01-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [910.181](910.181%20Ordinanza%20del%20DFE.md) | Ordinanza del DFE |  | 1998-01-01 | 2007-07-01 ([RU 2007 2717](https://fedlex.data.admin.ch/eli/oc/2007/359)) |
