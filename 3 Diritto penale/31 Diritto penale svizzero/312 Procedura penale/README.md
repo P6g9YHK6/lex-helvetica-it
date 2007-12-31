@@ -14,7 +14,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [312.0](312.0%20Legge%20federale%20sulla%20procedura%20penale%20%28PP%29.md) | Legge federale del 15 giugno 1934 sulla procedura penale | PP | 1935-01-01 | 2007-01-01 ([RU 2005 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)) |
+| [312.0](312.0%20Legge%20federale%20sulla%20procedura%20penale%20%28PP%29.md) | Legge federale del 15 giugno 1934 sulla procedura penale | PP | 1935-01-01 | 2008-01-01 ([RU 2007 6087](https://fedlex.data.admin.ch/eli/oc/2007/811)) |
 | [312.3](312.3%20Ordinanza%20concernente%20la%20comunicazione%20di%20decisioni%20penali%20cantonali.md) | Ordinanza del 10 novembre 2004 concernente la comunicazione di decisioni penali cantonali |  | 2005-01-01 | 2007-09-01 ([RU 2007 3989](https://fedlex.data.admin.ch/eli/oc/2007/534)) |
 | [312.4](312.4%20Legge%20federale%20sulla%20ripartizione%20dei%20valori%20patrimoniali%20confiscati%20%28LRVC%29.md) | Legge federale del 19 marzo 2004 sulla ripartizione dei valori patrimoniali confiscati (LRVC) | LRVC | 2004-08-01 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [312.5](312.5%20Legge%20federale%20concernente%20l%27aiuto%20alle%20vittime%20di%20reati%20%28LAV%29.md) | Legge federale del 4 ottobre 1991 concernente l'aiuto alle vittime di reati (LAV) | LAV | 1993-01-01 | 2007-01-01 ([RU 2005 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)) |
