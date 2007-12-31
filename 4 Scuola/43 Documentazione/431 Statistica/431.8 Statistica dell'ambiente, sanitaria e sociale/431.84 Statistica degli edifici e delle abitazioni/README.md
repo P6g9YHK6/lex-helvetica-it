@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [431.841](431.841%20Ordinanza%20sul%20Registro%20federale%20degli%20edifici%20e%20delle%20abitazioni.md) | Ordinanza del 31 maggio 2000 sul Registro federale degli edifici e delle abitazioni |  | 2000-07-01 | 2007-08-01 ([RU 2007 3399](https://fedlex.data.admin.ch/eli/oc/2007/413)) |
+| [431.841](431.841%20Ordinanza%20sul%20Registro%20federale%20degli%20edifici%20e%20delle%20abitazioni.md) | Ordinanza del 31 maggio 2000 sul Registro federale degli edifici e delle abitazioni |  | 2000-07-01 | 2008-01-01 ([RU 2007 6719](https://fedlex.data.admin.ch/eli/oc/2007/868)) |
