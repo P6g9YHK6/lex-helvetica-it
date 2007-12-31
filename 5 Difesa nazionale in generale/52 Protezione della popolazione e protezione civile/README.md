@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -17,6 +17,7 @@
 | [520.16](520.16%20Ordinanza%20concernente%20il%20coordinamento%20dei%20trasporti%20in%20caso%20di%20sinistro%20%28OCTS%29.md) | Ordinanza del 1° settembre 2004 concernente il coordinamento dei trasporti in caso di sinistro (OCTS) | OCTS | 2004-10-01 | 2004-10-01 ([RU 2004 4163](https://fedlex.data.admin.ch/eli/oc/2004/622)) |
 | [520.17](520.17%20Ordinanza%20concernente%20l%27organizzazione%20d%27intervento%20in%20caso%20di%20aumento%20della%20radioattivit%C3%A0%20%28OROIR%29.md) | Ordinanza del 17 ottobre 2007 concernente l'organizzazione d'intervento in caso di aumento della radioattività (OROIR) | OROIR | 2007-11-01 | 2007-11-01 ([RU 2007 4943](https://fedlex.data.admin.ch/eli/oc/2007/689)) |
 | [520.18](520.18%20Ordinanza%20sulla%20Centrale%20nazionale%20d%27allarme%20%28OCENAL%29.md) | Ordinanza del 17 ottobre 2007 sulla Centrale nazionale d'allarme (OCENAL) | OCENAL | 2007-11-01 | 2007-11-01 ([RU 2007 4953](https://fedlex.data.admin.ch/eli/oc/2007/690)) |
+| [520.19](520.19%20Ordinanza%20sul%20coordinamento%20della%20telematica%20delle%20autorit%C3%A0%20e%20delle%20organizzazioni%20attive%E2%80%A6%20%28OCT-AOSS%29.md) | Ordinanza del 14 dicembre 2007 sul coordinamento della telematica delle autorità e delle organizzazioni attive nel campo del salvataggio e della sicurezza (OCT-AOSS) | OCT-AOSS | 2008-01-01 | 2008-01-01 ([RU 2007 7049](https://fedlex.data.admin.ch/eli/oc/2007/920)) |
 | [520.3](520.3%20Legge%20federale%20per%20la%20protezione%20dei%20beni%20culturali%20in%20caso%20di%20conflitto%20armato.md) | Legge federale del 6 ottobre 1966 per la protezione dei beni culturali in caso di conflitto armato |  | 1968-10-01 | 2008-01-01 ([RU 2007 5779](https://fedlex.data.admin.ch/eli/oc/2007/787)) |
 | [520.31](520.31%20Ordinanza%20sulla%20protezione%20dei%20beni%20culturali%20in%20caso%20di%20conflitto%20armato%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 17 ottobre 1984 sulla protezione dei beni culturali in caso di conflitto armato (Ordinanza sulla protezione dei beni culturali, OPBC) | OPBC | 1985-01-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [523.51](523.51%20Ordinanza%20dell%27Ufficio%20federale%20della%20protezione%20della%20popolazione%20sull%27istruzione%20del%20personale%E2%80%A6.md) | Ordinanza dell'Ufficio federale della protezione della popolazione del 12 dicembre 2002 sull'istruzione del personale insegnante |  | 2003-01-01 | 2004-01-01 ([RU 2003 5187](https://fedlex.data.admin.ch/eli/oc/2003/763)) |
