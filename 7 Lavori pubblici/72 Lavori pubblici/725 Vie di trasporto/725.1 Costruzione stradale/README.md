@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [725.11](725.11%20Legge%20federale%20sulle%20strade%20nazionali%20%28LSN%29.md) | Legge federale dell'8 marzo 1960 sulle strade nazionali (LSN) | LSN | 1960-06-21 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
+| [725.11](725.11%20Legge%20federale%20sulle%20strade%20nazionali%20%28LSN%29.md) | Legge federale dell'8 marzo 1960 sulle strade nazionali (LSN) | LSN | 1960-06-21 | 2008-01-01 ([RU 2007 5779](https://fedlex.data.admin.ch/eli/oc/2007/787)) |
 | [725.111](725.111%20Ordinanza%20sulle%20strade%20nazionali%20%28OSN%29.md) | Ordinanza del 18 dicembre 1995 sulle strade nazionali (OSN) | OSN | 1996-01-01 | 2005-01-01 ([RU 2004 5051](https://fedlex.data.admin.ch/eli/oc/2004/777)) |
 | [725.113.11](725.113.11%20Decreto%20federale%20concernente%20la%20rete%20delle%20strade%20nazionali.md) | Decreto federale del 21 giugno 1960 concernente la rete delle strade nazionali |  | 1960-06-21 | 2002-01-01 ([RU 2001 3090](https://fedlex.data.admin.ch/eli/oc/2001/464)) |
 | [725.116.2](725.116.2%20Legge%20federale%20concernente%20l%27utilizzazione%20dell%27imposta%20sugli%20oli%20minerali%20a%20destinazione%E2%80%A6%20%28LUMin%29.md) | Legge federale del 22 marzo 1985 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale e aereo (LUMin) | LUMin | 1985-01-01 | 2008-01-01 ([RU 2007 5779](https://fedlex.data.admin.ch/eli/oc/2007/787)) |
