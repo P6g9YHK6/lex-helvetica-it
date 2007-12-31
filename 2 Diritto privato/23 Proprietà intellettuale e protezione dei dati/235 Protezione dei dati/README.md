@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [235.1](235.1%20Legge%20federale%20sulla%20protezione%20dei%20dati%20%28LPD%29.md) | Legge federale del 19 giugno 1992 sulla protezione dei dati (LPD) | LPD | 1993-07-01 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
+| [235.1](235.1%20Legge%20federale%20sulla%20protezione%20dei%20dati%20%28LPD%29.md) | Legge federale del 19 giugno 1992 sulla protezione dei dati (LPD) | LPD | 1993-07-01 | 2008-01-01 ([RU 2007 4983](https://fedlex.data.admin.ch/eli/oc/2007/699)) |
 | [235.11](235.11%20Ordinanza%20relativa%20alla%20legge%20federale%20sulla%20protezione%20dei%20dati%20%28OLPD%29.md) | Ordinanza del 14 giugno 1993 relativa alla legge federale sulla protezione dei dati (OLPD) | OLPD | 1993-07-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [235.12](235.12%20Ordinanza%20sulla%20fase%20pilota%20del%20Registro%20nazionale%20di%20polizia.md) | Ordinanza del 22 novembre 2006 sulla fase pilota del Registro nazionale di polizia |  | 2006-12-15 | 2006-12-15 ([RU 2006 4875](https://fedlex.data.admin.ch/eli/oc/2006/757)) |
 | [235.2](235.2%20Legge%20federale%20sul%20trattamento%20di%20dati%20personali%20in%20seno%20al%20Dipartimento%20federale%20degli%20affari%E2%80%A6.md) | Legge federale del 24 marzo 2000 sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri |  | 2000-09-01 | 2005-07-01 ([RU 2005 2881](https://fedlex.data.admin.ch/eli/oc/2005/472)) |
