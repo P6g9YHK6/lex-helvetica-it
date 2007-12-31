@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [494.300](494.300%20Legge%20sulla%20promozione%20della%20cultura%20%28LPCult%29.md) | Legge sulla promozione della cultura | LPCult | 1998-01-01 | 1998-01-01 |
+| [494.300](494.300%20Legge%20sulla%20promozione%20della%20cultura%20%28LPCult%29.md) | Legge sulla promozione della cultura | LPCult | 1998-01-01 | 2008-01-01 |
 | [494.310](494.310%20Ordinanza%20relativa%20alla%20legge%20sulla%20promozione%20della%20cultura.md) | Ordinanza relativa alla legge sulla promozione della cultura | Ordinanza sulla promozione della cultura, OPCult | 1998-01-01 | 2007-01-01 |
