@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
@@ -10,4 +10,3 @@
 |---|---|---|---|---|
 | [823.20](823.20%20Legge%20federale%20concernente%20condizioni%20lavorative%20e%20salariali%20minime%20per%20lavoratori%20distaccati%E2%80%A6.md) | Legge federale concernente condizioni lavorative e salariali minime per lavoratori distaccati in Svizzera e misure collaterali (Legge federale sui lavoratori distaccati in Svizzera) |  | 2003-06-01 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [823.201](823.201%20Ordinanza%20sui%20lavoratori%20distaccati%20in%20Svizzera%20%28ODist%29.md) | Ordinanza del 21 maggio 2003 sui lavoratori distaccati in Svizzera (ODist) | ODist | 2003-06-01 | 2008-01-01 ([RU 2007 5755](https://fedlex.data.admin.ch/eli/oc/2007/781)) |
-| [823.21](823.21%20Ordinanza%20che%20limita%20l%27effettivo%20degli%20stranieri%20%28OLS%29.md) | Ordinanza del 6 ottobre 1986 che limita l'effettivo degli stranieri (OLS) | OLS | 1986-11-01 | 2007-11-01 ([RU 2007 4967](https://fedlex.data.admin.ch/eli/oc/2007/693)) |
