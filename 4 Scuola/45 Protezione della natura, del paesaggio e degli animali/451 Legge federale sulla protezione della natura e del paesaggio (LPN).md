@@ -3,8 +3,8 @@ sr: "451"
 title: "Legge federale del 1<sup>o</sup> luglio 1966 sulla protezione della natura e del paesaggio (LPN)"
 short: "LPN"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20071201/it"
-version_date: "2007-12-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20080101/it"
+version_date: "2008-01-01"
 type: "Legge federale"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LPN)[^lpn_1-1]
 
-del 1° luglio 1966 (Stato 1° dicembre 2007)
+del 1° luglio 1966 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -274,26 +274,22 @@ Le spese della procedura di ricorso dinnanzi alle autorità federali sono a cari
 
 [^capo_ii-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
 
-### Sussidi per la conservazione d’oggetti meritevoli di protezione
+### Aiuti finanziari per la conservazione d’oggetti meritevoli di protezione
 
-#### Art. 13 <a id="art-13"></a>
+#### Art. 13[^art_13-1] <a id="art-13"></a>
 
-<sup>1</sup> La Confederazione può promuovere la protezione della natura e del paesaggio e la conservazione dei monumenti storici assegnando sussidi sino al 35 per cento delle spese per la conservazione e la manutenzione di paesaggi, località caratteristiche, luoghi storici, rarità naturali e monumenti culturali meritevoli di protezione, nonché per le acquisizioni e i lavori d’esplorazione e di documentazione necessari.[^art_13-1] Il sussidio è assegnato solamente se anche il Cantone contribuisce equamente alle spese. L’aliquota del sussidio è determinata secondo l’importanza dell’oggetto da proteggere (art. 4), l’ammontare delle spese e la capacità finanziaria del Cantone.[^art_13-2]
+<sup>1</sup> La Confederazione può promuovere la protezione della natura e del paesaggio e la conservazione dei monumenti storici assegnando ai Cantoni, nei limiti dei crediti stanziati e sulla base di accordi di pro-gramma, aiuti finanziari globali per la conservazione, l’acquisizione e la manutenzione di paesaggi, località caratteristiche, luoghi storici, rarità naturali e monumenti culturali meritevoli di protezione, nonché per i relativi lavori d’esplorazione e di documentazione.
 
-<sup>1bis</sup> L’aliquota del sussidio può essere elevata al massimo fino al 45 per cento delle spese se è dimostrato che l’aliquota prevista al capoverso 1 non permette di finanziare i provvedimenti indispensabili.[^art_13-3]
+<sup>2</sup> In casi eccezionali la Confederazione può accordare, mediante decisione formale, aiuti finanziari a singoli progetti che richiedono una sua valutazione.
 
-<sup>2</sup> L’assegnazione del sussidio può essere subordinata a condizioni per la conservazione, manutenzione e cura dell’oggetto e delle sue adiacenze.
+<sup>3</sup> L’importo degli aiuti finanziari è determinato in funzione dell’importanza degli oggetti da proteggere e dell’efficacia dei provvedimenti.
 
-<sup>3</sup> I provvedimenti di protezione e di manutenzione prescritti costituiscono restrizioni di diritto pubblico della proprietà (art. 702 CC[^art_13-4]. Essi vincolano i proprietari fondiari interessati e devono essere menzionati nel registro fondiario su notificazione del Cantone. Il Consiglio federale disciplina le deroghe all’obbligo della menzione.[^art_13-5]
+<sup>4</sup> Gli aiuti finanziari sono accordati soltanto se i provvedimenti sono attuati in modo economico e competente.
 
-<sup>4</sup> I Cantoni esaminano e valutano i singoli progetti e li attuano per fasi. Su questa base la Confederazione e i Cantoni stabiliscono un piano di finanziamento comune. Il Consiglio federale disciplina la procedura e la partecipazione dei Cantoni all’esecuzione dei suoi provvedimenti promozionali.[^art_13-6]
+<sup>5</sup> I provvedimenti di protezione e di manutenzione prescritti costituiscono restrizioni di diritto pubblico della proprietà (art. 702 CC[^art_13-2]. Essi vincolano i proprietari fondiari interessati e devono essere menzionati nel registro fondiario su notificazione del Cantone. Il Consiglio federale disciplina le deroghe all’obbligo della menzione.
 
-[^art_13-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
-[^art_13-2]: Nuovo testo giusta il n. I 421 della LF del 5 mag. 1977 su provvedimenti per equilibrare le finanze, in vigore dal 1° gen. 1978 (RU 1977 2249; FF 1977 I 793). 
-[^art_13-3]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
-[^art_13-4]: RS 210 
-[^art_13-5]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
-[^art_13-6]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^art_13-1]: Nuovo testo giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349). 
+[^art_13-2]: RS 210 
 
 ### Sussidi alle associazioni
 
@@ -337,13 +333,13 @@ Allorché un pericolo imminente minacci un sito naturale secondo l’articolo 15
 [^art_16-1]: Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254 257; FF 1985 II 1261). 
 [^art_16-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). 
 
-### Assegnazione di sussidi
+### Stanziamento dei sussidi
 
 #### Art. 16a[^art_16a-1] <a id="art-16a"></a>
 
-L’Assemblea federale stabilisce, con il bilancio di previsione, l’importo massimo dei sussidi che possono essere assegnati durante l’anno di preventivo.
+L’Assemblea federale stanzia mediante decreto federale semplice crediti quadro di durata limitata per l’assegnazione di sussidi.
 
-[^art_16a-1]: Introdotto dal n. 9 dell’all. della LF del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1). 
+[^art_16a-1]: Introdotto dal n. 9 dell’all. della LF del 5 ott. 1990 sui sussidi (RS 616.1). Nuovo testo giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349). 
 
 ### Restituzione di sussidi
 
@@ -405,7 +401,7 @@ Il Consiglio federale fissa i casi nei quali la commissione competente può effe
 
 [^art_18b-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254 257; FF 1985 II 1261). 
 
-### Situazione dei proprietari fondiari e dei
+### Situazione dei proprietari fondiari e dei gestori
 
 #### Art. 18c[^art_18c-1] <a id="art-18c"></a>
 
@@ -424,14 +420,17 @@ Il Consiglio federale fissa i casi nei quali la commissione competente può effe
 
 #### Art. 18d[^art_18d-1] <a id="art-18d"></a>
 
-<sup>1</sup> La Confederazione finanzia gli inventari dei biotopi d’importanza nazionale e contribuisce al finanziamento dei provvedimenti di protezione e di manutenzione accordando indennità che coprano il 60–90 per cento delle spese. In casi eccezionali può assumersi le spese complessive.
+<sup>1</sup> Nei limiti dei crediti stanziati e sulla base di accordi di programma, la Confederazione accorda ai Cantoni indennità globali per la protezione e la manutenzione dei biotopi d’importanza nazionale, regionale e locale, nonché per la compensazione ecologica.
 
-<sup>2</sup> I Cantoni[^art_18d-2] assumono le spese per la protezione e la manutenzione dei biotopi d’importanza regionale o locale e per la compensazione ecologica. La Confederazione vi partecipa con indennità fino al 50 per cento.
+<sup>2</sup> In casi eccezionali, la Confederazione può accordare, mediante decisione formale, indennità a singoli progetti che richiedono una sua valutazione.
 
-<sup>3</sup> Per la determinazione delle indennità secondo i capoversi 1 e 2, la Confederazione tiene conto della capacità finanziaria dei Cantoni e del loro onere globale per la protezione delle zone palustri e dei biotopi.
+<sup>3</sup> L’importo delle indennità è determinato in funzione dell’importanza degli oggetti da proteggere e dell’efficacia dei provvedimenti.
 
-[^art_18d-1]: Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
-[^art_18d-2]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 58, cpv. 1, LParl; RS 171.10). 
+<sup>4</sup> Le indennità sono accordate soltanto se i provvedimenti sono attuati in modo economico e competente.
+
+<sup>5</sup> La Confederazione assume le spese per la designazione dei biotopi d’importanza nazionale.
+
+[^art_18d-1]: Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo testo giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349). 
 
 ### Raccolta di piante selvatiche e cattura d’animali; obbligo d’un permesso
 
@@ -485,9 +484,9 @@ Per l’acclimazione di specie, sottospecie e razze animali e vegetali forestier
 
 [^art_23-1]: Nuovo testo giusta l’art. 27 n. 2 della LF del 20 giu. 1986 su la caccia e la protezione dei mammiferi e degli uccelli selvatici, in vigore dal 1° apr. 1988 (RS 922.0). 
 
-## Capo IIIa:[^capo_iiia_72-1]
+## Capo IIIa:[^capo_iiia_67-1]
 
-[^capo_iiia_72-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^capo_iiia_67-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
 
 ## Paludi e zone palustri di particolare bellezza e d’importanza nazionale 
 
@@ -520,7 +519,18 @@ La protezione delle paludi di particolare bellezza e d’importanza nazionale è
 
 <sup>2</sup> I Cantoni provvedono al concretamento e all’esecuzione degli scopi di protezione. Prendono per tempo i provvedimenti di protezione e manutenzione appropriati. Gli articoli 18a capoverso 3 e 18c si applicano per analogia.
 
-<sup>3</sup> La Confederazione accorda indennità pari al 60–90 per cento delle spese dei provvedimenti di protezione e manutenzione. Per determinare l’indennità tiene conto della capacità finanziaria dei Cantoni e del loro onere globale per la protezione delle zone palustri e dei biotopi.
+<sup>3</sup> Nei limiti dei crediti stanziati e sulla base di accordi di programma, la Confederazione accorda ai Cantoni indennità globali per provvedimenti di protezione e manutenzione.[^art_23c-1]
+
+<sup>4</sup> In casi eccezionali la Confederazione può accordare, mediante decisione formale, indennità a singoli progetti che richiedono una sua valutazione.[^art_23c-2]
+
+<sup>5</sup> L’importo delle indennità è determinato in funzione dell’efficacia dei provvedimenti.[^art_23c-3]
+
+<sup>6</sup> Le indennità sono accordate soltanto se i provvedimenti sono attuati in modo economico e competente.[^art_23c-4]
+
+[^art_23c-1]: Nuovo testo giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349). 
+[^art_23c-2]: Introdotto dal n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349). 
+[^art_23c-3]: Introdotto dal n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349). 
+[^art_23c-4]: Introdotto dal n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349). 
 
 ### Interventi di configurazione e utilizzazione delle zone palustri
 
@@ -532,12 +542,11 @@ La protezione delle paludi di particolare bellezza e d’importanza nazionale è
 
 - a. l’utilizzazione agricola e forestale;
 - b. la manutenzione e il rinnovo di costruzioni e impianti edificati lecitamente;
-- c. misure per proteggere l’uomo da catastrofi naturali;
-- d. gli impianti infrastrutturali occorrenti per l’applicazione delle lettere a a c.
+- c. misure per proteggere l’uomo da catastrofi naturali; d. gli impianti infrastrutturali occorrenti per l’applicazione delle lettere a a c.
 
-## Capo IIIb:[^capo_iiib_73_parchi_d_importanza_naziona-1] Parchi d’importanza nazionale
+## Capo IIIb:[^capo_iiib_72_parchi_d_importanza_naziona-1] Parchi d’importanza nazionale
 
-[^capo_iiib_73_parchi_d_importanza_naziona-1]: Introdotto dal n. I della LF del 6 ott. 2006, in vigore dal 1° dic. 2007 (RU 2007 5237 5240; FF 2005 1945). 
+[^capo_iiib_72_parchi_d_importanza_naziona-1]: Introdotto dal n. I della LF del 6 ott. 2006, in vigore dal 1° dic. 2007 (RU 2007 5237 5240; FF 2005 1945). 
 
 ### Definizione e categorie
 
@@ -648,9 +657,9 @@ Il Consiglio federale emana prescrizioni per quanto concerne:
 
 [^art_23m-1]: RS 454 
 
-## Capo IV:[^capo_iv_75_disposizioni_penali-1] Disposizioni penali
+## Capo IV:[^capo_iv_74_disposizioni_penali-1] Disposizioni penali
 
-[^capo_iv_75_disposizioni_penali-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459). 
+[^capo_iv_74_disposizioni_penali-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459). 
 
 ### Delitti
 
@@ -679,14 +688,13 @@ Il Consiglio federale emana prescrizioni per quanto concerne:
 
 È punito con la multa fino a 20 000 franchi chiunque:
 
-- a. disattende una condizione o un onere che, richiamata la presente disposizione penale, gli sono imposti nell’assegnazione di un sussidio federale;
-- b.[^art_24a-2] contravviene a una disposizione esecutiva emanata in virtù degli articoli 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d e 25a e la cui violazione è stata dichiarata punibile.
+- a. disattende una condizione o un onere che, richiamata la presente disposizione penale, gli sono imposti nell’assegnazione di un sussidio federale; b.[^art_24a-2] contravviene a una disposizione esecutiva emanata in virtù degli articoli 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d e 25a e la cui violazione è stata dichiarata punibile.
 - c. senza averne diritto compie un atto sottoposto all’obbligo di un permesso giusta gli articoli 19, 22 capoverso 1 o 23.
 
 [^art_24a-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254 257; FF 1985 II 1261). 
 [^art_24a-2]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 (RU 1997 1152 1153; FF 1995 IV 589) 
 
-### Applicazione a persone
+### Applicazione a persone giuridiche e a società commerciali
 
 #### Art. 24b[^art_24b-1] <a id="art-24b"></a>
 
@@ -729,9 +737,9 @@ Indipendentemente da un procedimento penale, chiunque danneggia una rarità natu
 
 [^art_24e-1]: Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
 
-## Capo V: Organizzazione e informazione[^capo_v_organizzazione_e_informazione94-1]
+## Capo V: Organizzazione e informazione[^capo_v_organizzazione_e_informazione93-1]
 
-[^capo_v_organizzazione_e_informazione94-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155 1176; FF 1993 II 1213). 
+[^capo_v_organizzazione_e_informazione93-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155 1176; FF 1993 II 1213). 
 
 ### Organizzazione[^organizzazione-1]
 
