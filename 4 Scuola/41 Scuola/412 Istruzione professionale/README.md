@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 67](https://img.shields.io/badge/Atti-67-A3261F)
+![Atti: 68](https://img.shields.io/badge/Atti-68-A3261F)
 
 ## Atti
 
@@ -67,6 +67,7 @@
 | [412.101.220.66](412.101.220.66%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Fiorista%20con%20certificato%20federale%20di%20formazione%E2%80%A6%20%28CFP%29.md) | Ordinanza sulla formazione professionale di base Fiorista con certificato federale di formazione pratica (CFP) |  | 2008-01-01 | 2008-01-01 ([RU 2007 7035](https://fedlex.data.admin.ch/eli/oc/2007/915)) |
 | [412.101.220.67](412.101.220.67%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Policostruttrice-Policostruttore%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Policostruttrice/Policostruttore con attestato federale di capacità (AFC) |  | 2008-01-01 | 2008-01-01 ([RU 2007 7037](https://fedlex.data.admin.ch/eli/oc/2007/916)) |
 | [412.101.220.68](412.101.220.68%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alle%20policostruzioni-Addetto%20alle%E2%80%A6%20%28CFP%29.md) | Ordinanza sulla formazione professionale di base Addetta alle policostruzioni/Addetto alle policostruzioni con certificato federale di formazione pratica (CFP) |  | 2008-01-01 | 2008-01-01 ([RU 2007 7039](https://fedlex.data.admin.ch/eli/oc/2007/917)) |
+| [412.101.220.69](412.101.220.69%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Segantina%20di%20produzione%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 5 settembre 2007 sulla formazione professionale di base Segantina di produzione per l'industria del legno/Segantino di produzione per l'industria del legno con attestato federale di capacità (AFC) |  | 2008-01-01 | 2008-01-01 ([RU 2007 7041](https://fedlex.data.admin.ch/eli/oc/2007/918)) |
 | [412.101.241](412.101.241%20Ordinanza%20dell%E2%80%99UFFT%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza dell’UFFT sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DFE%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%20di%20formazione%E2%80%A6.md) | Ordinanza del DFE concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori |  | 2005-04-01 | 2005-04-01 ([RU 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale.md) | Ordinanza del 30 novembre 1998 sulla maturità professionale |  | 1999-01-01 | 2005-01-01 ([RU 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
