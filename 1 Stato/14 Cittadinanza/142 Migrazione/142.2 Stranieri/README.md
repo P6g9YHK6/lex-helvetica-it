@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -12,4 +12,5 @@
 | [142.203](142.203%20Ordinanza%20concernente%20la%20libera%20circolazione%20delle%20persone%20con%20l%27Unione%20europea%20e%20i%20suoi%20Stati%E2%80%A6.md) | Ordinanza del 22 maggio 2002 concernente la libera circolazione delle persone tra la Svizzera e l'Unione europea e i suoi Stati membri, tra la Svizzera e il Regno Unito e tra gli Stati membri dell'Associazione europea di libero scambio (Ordinanza sulla libera circolazione delle persone, OLCP) | OLCP | 2002-06-01 | 2008-01-01 ([RU 2007 5533](https://fedlex.data.admin.ch/eli/oc/2007/760)) |
 | [142.204](142.204%20Ordinanza%20concernente%20la%20procedura%20d%27entrata%20e%20di%20rilascio%20del%20visto%20%28OPEV%29.md) | Ordinanza del 24 ottobre 2007 concernente la procedura d'entrata e di rilascio del visto (OPEV) | OPEV | 2008-01-01 | 2008-01-01 ([RU 2007 5537](https://fedlex.data.admin.ch/eli/oc/2007/761)) |
 | [142.205](142.205%20Ordinanza%20sull%27integrazione%20degli%20stranieri%20%28OIntS%29.md) | Ordinanza del 24 ottobre 2007 sull'integrazione degli stranieri (OIntS) | OIntS | 2008-01-01 | 2008-01-01 ([RU 2007 5551](https://fedlex.data.admin.ch/eli/oc/2007/762)) |
+| [142.209](142.209%20Ordinanza%20sugli%20emolumenti%20della%20legge%20federale%20sugli%20stranieri%20e%20la%20loro%20integrazione%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 24 ottobre 2007 sugli emolumenti della legge federale sugli stranieri e la loro integrazione (Ordinanza sugli emolumenti LStrI, OEmol-LStrI) | OEmol-LStrI | 2008-01-01 | 2008-01-01 ([RU 2007 5561](https://fedlex.data.admin.ch/eli/oc/2007/763)) |
 | [142.281](142.281%20Ordinanza%20concernente%20l%27esecuzione%20dell%27allontanamento%20e%20dell%27espulsione%20di%20stranieri%20%28OEAE%29.md) | Ordinanza dell' 11 agosto 1999 concernente l'esecuzione dell'allontanamento e dell'espulsione di stranieri (OEAE) | OEAE | 1999-10-01 | 2007-01-01 ([RU 2006 4739](https://fedlex.data.admin.ch/eli/oc/2006/726)) |
