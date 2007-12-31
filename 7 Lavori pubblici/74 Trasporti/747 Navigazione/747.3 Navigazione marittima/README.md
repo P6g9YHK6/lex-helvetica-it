@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [747.312.4](747.312.4%20Ordinanza%20sugli%20emolumenti%20nella%20navigazione%20marittima.md) | Ordinanza del 30 ottobre 1985 sugli emolumenti nella navigazione marittima |  | 1986-01-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [747.321.7](747.321.7%20Ordinanza%20sugli%20yacht%20marittimi%20svizzeri%20%28Ordinanza%20sugli%20yacht%29.md) | Ordinanza del 15 marzo 1971 sugli yacht marittimi svizzeri (Ordinanza sugli yacht) |  | 1971-04-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [747.321.71](747.321.71%20Ordinanza%20sul%20certificato%20svizzero%20di%20capacit%C3%A0%20per%20condurre%20yacht%20marittimi%20%28Ordinanza%20sulla%20licenza%E2%80%A6.md) | Ordinanza sul certificato svizzero di capacità per condurre yacht marittimi (Ordinanza sulla licenza di navigazione d’altura) |  | 2007-04-01 | 2007-04-01 ([RU 2007 623](https://fedlex.data.admin.ch/eli/oc/2007/130)) |
+| [747.341.2](747.341.2%20Ordinanza%20concernente%20il%20promovimento%20della%20formazione%20professionale%20di%20capitani%20e%20gente%20di%20mare%E2%80%A6.md) | Ordinanza del 7 aprile 1976 concernente il promovimento della formazione professionale di capitani e gente di mare svizzeri |  | 1976-05-01 | 2008-01-01 ([RU 2007 4525](https://fedlex.data.admin.ch/eli/oc/2007/637)) |
