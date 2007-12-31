@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -11,3 +11,4 @@
 | [613.11](613.11%20Ordinanza%20che%20stabilisce%20la%20capacit%C3%A0%20finanziaria%20dei%20Cantoni%20per%20gli%20anni%202006%20e%202007.md) | Ordinanza del 9 novembre 2005 che stabilisce la capacità finanziaria dei Cantoni per gli anni 2006 e 2007 |  | 2006-01-01 | 2006-01-01 ([RU 2005 5133](https://fedlex.data.admin.ch/eli/oc/2005/710)) |
 | [613.2](613.2%20Legge%20federale%20concernente%20la%20perequazione%20finanziaria%20e%20la%20compensazione%20degli%20oneri%20%28LPFC%29.md) | Legge federale del 3 ottobre 2003 concernente la perequazione finanziaria e la compensazione degli oneri (LPFC) | LPFC | 2005-04-01 | 2005-04-01 ([RU 2005 1481](https://fedlex.data.admin.ch/eli/oc/2005/225)) |
 | [613.21](613.21%20Ordinanza%20concernente%20la%20perequazione%20finanziaria%20e%20la%20compensazione%20degli%20oneri%20%28OPFC%29.md) | Ordinanza del 7 novembre 2007 concernente la perequazione finanziaria e la compensazione degli oneri (OPFC) | OPFC | 2008-01-01 | 2008-01-01 ([RU 2007 5887](https://fedlex.data.admin.ch/eli/oc/2007/792)) |
+| [613.22](613.22%20Decreto%20federale%20che%20determina%20i%20contributi%20di%20base%20per%20la%20perequazione%20delle%20risorse%E2%80%A6.md) | Decreto federale del 22 giugno 2007 che determina i contributi di base per la perequazione delle risorse e la compensazione degli oneri |  | 2008-01-01 | 2008-01-01 ([RU 2007 5947](https://fedlex.data.admin.ch/eli/oc/2007/793)) |
