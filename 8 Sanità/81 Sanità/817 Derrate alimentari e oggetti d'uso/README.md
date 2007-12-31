@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
+![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
 
 ## Atti
 
@@ -34,6 +34,7 @@
 | [817.025.21](817.025.21%20Ordinanza%20del%20DFI%20concernente%20l%27esecuzione%20della%20legislazione%20sulle%20derrate%20alimentari.md) | Ordinanza del DFI del 23 novembre 2005 concernente l'esecuzione della legislazione sulle derrate alimentari |  | 2006-01-01 | 2007-01-01 ([RU 2006 5151](https://fedlex.data.admin.ch/eli/oc/2006/782)) |
 | [817.044.1](817.044.1%20Ordinanza%20del%20DFI%20concernente%20la%20sicurezza%20dei%20giocattoli%20%28Ordinanza%20sui%20giocattoli%2C%20OSG%29.md) | Ordinanza del DFI del 27 marzo 2002 concernente la sicurezza dei giocattoli (Ordinanza sui giocattoli, OSG) | OSG | 2002-05-01 | 2007-07-01 ([RU 2007 2937](https://fedlex.data.admin.ch/eli/oc/2007/391)) |
 | [817.06](817.06%20Ordinanza%20sui%20prodotti%20del%20tabacco%20e%20gli%20articoli%20per%20fumatori%20con%E2%80%A6%20%28Ordinanza%20sul%20tabacco%2C%20OTab%29.md) | Ordinanza del 27 ottobre 2004 sui prodotti del tabacco e gli articoli per fumatori con succedanei del tabacco (Ordinanza sul tabacco, OTab) | OTab | 2004-11-01 | 2007-01-01 ([RU 2006 5161](https://fedlex.data.admin.ch/eli/oc/2006/784)) |
+| [817.064](817.064%20Ordinanza%20del%20DFI%20concernente%20le%20avvertenze%20combinate%20sui%20prodotti%20del%20tabacco.md) | Ordinanza del DFI del 10 dicembre 2007 concernente le avvertenze combinate sui prodotti del tabacco |  | 2008-01-01 | 2008-01-01 ([RU 2007 7111](https://fedlex.data.admin.ch/eli/oc/2007/930)) |
 | [817.190](817.190%20Ordinanza%20concernente%20la%20macellazione%20e%20il%20controllo%20delle%20carni%20%28OMCC%29.md) | Ordinanza del 23 novembre 2005 concernente la macellazione e il controllo delle carni (OMCC) | OMCC | 2006-01-01 | 2007-07-01 ([RU 2007 2711](https://fedlex.data.admin.ch/eli/oc/2007/358)) |
 | [817.190.1](817.190.1%20Ordinanza%20del%20DFE%20concernente%20l%E2%80%99igiene%20nella%20macellazione%20%28OIgM%29.md) | Ordinanza del DFE concernente l’igiene nella macellazione (OIgM) | OIgM | 2006-01-01 | 2007-07-01 ([RU 2007 2711](https://fedlex.data.admin.ch/eli/oc/2007/358)) |
 | [817.45](817.45%20Ordinanza%20sul%20controllo%20delle%20derrate%20alimentari%20nell%27esercito%20%28OCDAE%29.md) | Ordinanza dell'8 dicembre 1997 sul controllo delle derrate alimentari nell'esercito (OCDAE) |  | 1998-01-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
