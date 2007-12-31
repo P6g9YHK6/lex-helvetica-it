@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -20,6 +20,5 @@
 | [784.102.1](784.102.1%20Ordinanza%20sulla%20gestione%20delle%20frequenze%20e%20sulle%20concessioni%20di%20radiocomunicazione%20%28OGC%29.md) | Ordinanza del 9 marzo 2007 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OGC) | OGC | 2007-04-01 | 2008-01-01 ([RU 2007 7085](https://fedlex.data.admin.ch/eli/oc/2007/926)) |
 | [784.102.11](784.102.11%20Ordinanza%20dell%27UFCOM%20sulla%20gestione%20delle%20frequenze%20e%20sulle%20concessioni%20di%20radiocomunicazione%20%28OOGC%29.md) | Ordinanza dell'UFCOM del 9 marzo 2007 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OOGC) | OOGC | 2007-04-01 | 2008-01-01 ([RU 2007 7087](https://fedlex.data.admin.ch/eli/oc/2007/927)) |
 | [784.104](784.104%20Ordinanza%20concernente%20gli%20elementi%20d%27indirizzo%20nel%20settore%20delle%20telecomunicazioni%20%28ORAT%29.md) | Ordinanza del 6 ottobre 1997 concernente gli elementi d'indirizzo nel settore delle telecomunicazioni (ORAT) | ORAT | 1998-01-01 | 2007-04-01 ([RU 2007 1039](https://fedlex.data.admin.ch/eli/oc/2007/174)) |
-| [784.106.11](784.106.11%20Ordinanza%20dell%27Ufficio%20federale%20delle%20comunicazioni%20sulle%20tasse%20nel%20settore%20delle%20telecomunicazioni.md) | Ordinanza dell'Ufficio federale delle comunicazioni del 22 dicembre 1997 sulle tasse nel settore delle telecomunicazioni |  | 1998-01-01 | 2007-04-01 ([RU 2007 1051](https://fedlex.data.admin.ch/eli/oc/2007/176)) |
-| [784.106.12](784.106.12%20Ordinanza%20del%20DATEC%20sulle%20tasse%20amministrative%20nel%20settore%20delle%20telecomunicazioni.md) | Ordinanza del DATEC del 22 dicembre 1997 sulle tasse amministrative nel settore delle telecomunicazioni |  | 1998-01-01 | 2007-08-01 ([RU 2007 3459](https://fedlex.data.admin.ch/eli/oc/2007/423)) |
+| [784.106.12](784.106.12%20Ordinanza%20del%20DATEC%20sulle%20tariffe%20per%20le%20tasse%20amministrative%20nel%20settore%20delle%20telecomunicazioni.md) | Ordinanza del DATEC del 7 dicembre 2007 sulle tariffe per le tasse amministrative nel settore delle telecomunicazioni |  | 2008-01-01 | 2008-01-01 ([RU 2007 7101](https://fedlex.data.admin.ch/eli/oc/2007/929)) |
 | [784.11](784.11%20Legge%20federale%20sull%27organizzazione%20dell%27azienda%20delle%20telecomunicazioni%20della%20Confederazione%20%28Legge%E2%80%A6.md) | Legge federale del 30 aprile 1997 sull'organizzazione dell'azienda delle telecomunicazioni della Confederazione (Legge sull'azienda delle telecomunicazioni, LATC) | LATC | 1998-01-01 | 2001-01-01 ([RU 1997 2480](https://fedlex.data.admin.ch/eli/oc/1997/2480_2480_2480)) |
