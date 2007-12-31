@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.362.2](0.362.2%20Accordo%20con%20l%27Ufficio%20europeo%20di%20polizia%20%28con%20all.%29.md) | Accordo del 24 settembre 2004 tra la Confederazione svizzera e l'Ufficio europeo di polizia (con all.) |  | 2006-03-01 | 2006-03-01 ([RU 2006 1019](https://fedlex.data.admin.ch/eli/oc/2006/181)) |
+| [0.362.21](0.362.21%20Scambio%20di%20note-22%20novembre%202007%20con%20l%27Ufficio%20europeo%20di%20polizia%20Europol%20concernente%E2%80%A6%20%282007%29.md) | Scambio di note del 7 marzo 2006/22 novembre 2007 tra la Svizzera e l'Ufficio europeo di polizia Europol concernente l'estensione dell'Accordo del 24 settembre 2004 fra la Confederazione Svizzera e l'Ufficio europeo di polizia ai settori della criminalità inclusi nel presente scambio di note |  | 2008-01-01 | 2008-01-01 ([RU 2007 6937](https://fedlex.data.admin.ch/eli/oc/2007/898)) |
