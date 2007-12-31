@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -13,4 +13,3 @@
 | [831.203](831.203%20Ordinanza%20concernente%20il%20progetto%20pilota%20%C2%ABBudget%20di%20assistenza%C2%BB.md) | Ordinanza del 10 giugno 2005 concernente il progetto pilota «Budget di assistenza» |  | 2005-08-01 | 2005-08-01 ([RU 2005 3529](https://fedlex.data.admin.ch/eli/oc/2005/506)) |
 | [831.232.21](831.232.21%20Ordinanza%20sulle%20infermit%C3%A0%20congenite%20%28OIC%29.md) | Ordinanza del 9 dicembre 1985 sulle infermità congenite (OIC) | OIC | 1986-01-01 | 2005-01-01 ([RU 2004 4977](https://fedlex.data.admin.ch/eli/oc/2004/753)) |
 | [831.232.51](831.232.51%20Ordinanza%20del%20DFI%20sulla%20consegna%20di%20mezzi%20ausiliari%20da%20parte%20dell%27assicurazione%20per%20l%27invalidit%C3%A0%20%28OMAI%29.md) | Ordinanza del DFI del 29 novembre 1976 sulla consegna di mezzi ausiliari da parte dell'assicurazione per l'invalidità (OMAI) | OMAI | 1977-01-01 | 2004-01-01 ([RU 2003 4069](https://fedlex.data.admin.ch/eli/oc/2003/600)) |
-| [831.272.1](831.272.1%20Ordinanza%20concernente%20i%20contributi%20dei%20Cantoni%20all%27assicurazione%20per%20l%27invalidit%C3%A0.md) | Ordinanza del 2 dicembre 1985 concernente i contributi dei Cantoni all'assicurazione per l'invalidità |  | 1986-01-01 | 1999-01-01 ([RU 1999 2387](https://fedlex.data.admin.ch/eli/oc/1999/364)) |
