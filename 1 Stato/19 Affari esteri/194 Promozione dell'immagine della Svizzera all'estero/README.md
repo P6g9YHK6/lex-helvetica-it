@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [194.1](194.1%20Legge%20federale%20concernente%20la%20promozione%20dell%27immagine%20della%20Svizzera%20all%27estero.md) | Legge federale del 24 marzo 2000 concernente la promozione dell'immagine della Svizzera all'estero |  | 2000-11-15 | 2007-01-01 ([RU 2006 5599](https://fedlex.data.admin.ch/eli/oc/2006/826)) |
-| [194.2](194.2%20Legge%20federale%20che%20promuove%20l%27informazione%20riguardante%20la%20piazza%20imprenditoriale%20svizzera.md) | Legge federale del 16 dicembre 2005 che promuove l'informazione riguardante la piazza imprenditoriale svizzera |  | 2006-03-01 | 2006-03-01 ([RU 2006 1273](https://fedlex.data.admin.ch/eli/oc/2006/226)) |
+| [194.2](194.2%20Legge%20federale%20che%20promuove%20l%27informazione%20riguardante%20la%20piazza%20imprenditoriale%20svizzera.md) | Legge federale del 5 ottobre 2007 che promuove l'informazione riguardante la piazza imprenditoriale svizzera |  | 2008-01-01 | 2008-01-01 ([RU 2008 303](https://fedlex.data.admin.ch/eli/oc/2008/75)) |
