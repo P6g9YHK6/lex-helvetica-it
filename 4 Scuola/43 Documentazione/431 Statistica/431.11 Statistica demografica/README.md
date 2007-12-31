@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [431.112](431.112%20Legge%20federale%20sul%20censimento%20federale%20della%20popolazione.md) | Legge federale del 26 giugno 1998 sul censimento federale della popolazione |  | 1999-03-01 | 1999-03-01 ([RU 1999 917](https://fedlex.data.admin.ch/eli/oc/1999/137)) |
+| [431.112](431.112%20Legge%20sul%20censimento%20federale%20della%20popolazione%20%28Legge%20sul%20censimento%29.md) | Legge del 22 giugno 2007 sul censimento federale della popolazione (Legge sul censimento) |  | 2008-01-01 | 2008-01-01 ([RU 2007 6743](https://fedlex.data.admin.ch/eli/oc/2007/869)) |
 | [431.112.1](431.112.1%20Ordinanza%20sul%20censimento%20federale%20della%20popolazione%20del%202000.md) | Ordinanza del 13 gennaio 1999 sul censimento federale della popolazione del 2000 |  | 1999-03-01 | 2006-05-29 ([RU 2006 1945](https://fedlex.data.admin.ch/eli/oc/2006/303)) |
