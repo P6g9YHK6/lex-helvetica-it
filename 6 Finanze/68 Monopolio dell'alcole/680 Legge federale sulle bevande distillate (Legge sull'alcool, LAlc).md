@@ -3,8 +3,8 @@ sr: "680"
 title: "Legge federale del 21 giugno 1932 sulle bevande distillate (Legge sull'alcool, LAlc)"
 short: "LAlc"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20070101/it"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20080101/it"
+version_date: "2008-01-01"
 type: "Legge federale"
 adopted: "1932-06-21"
 in_force_since: "1933-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sull’alcool)
 
-del 21 giugno 1932 (Stato 13  giugno 2006)
+del 21 giugno 1932 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -764,7 +764,7 @@ Contro le decisioni prese dagli organi doganali in applicazione della presente l
 
 ## Capo ottavo:[^capo_ottavo_83_disposizioni_penali84-1] Disposizioni penali[^capo_ottavo_83_disposizioni_penali84-2]
 
-[^capo_ottavo_83_disposizioni_penali84-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459). 
+[^capo_ottavo_83_disposizioni_penali84-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459). 
 [^capo_ottavo_83_disposizioni_penali84-2]: Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0). 
 
 ### A. Infrazioni
@@ -1048,11 +1048,12 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 ##### Art. 73 <a id="art-73"></a>
 
-<sup>1</sup> Il Consiglio federale può delegare l’esercizio di certe funzioni ad altri servizi dell’Amministrazione federale, nonché alle autorità cantonali e comunali. Esso stabilisce il contributo alle spese che deve essere versato dalla Regìa federale degli alcool. Se è richiesta la collaborazione d’autorità cantonali e comunali, i contributi possono essere adeguati alla capacità finanziaria dei Cantoni.[^art_73-1]
+<sup>1</sup> Il Consiglio federale può delegare l’esercizio di certe funzioni ad altri servizi dell’Amministrazione federale, nonché alle autorità cantonali e comunali. Esso stabilisce il contributo alle spese che deve essere versato dalla Regìa federale degli alcool. ...[^art_73-1]. [^art_73-2]
 
 <sup>2</sup> Inoltre, gli uffici della Confederazione, dei Cantoni, dei distretti o circoli e dei Comuni, devono, nel limite delle loro attribuzioni, coadiuvare la Regìa. In particolare, essi devono denunciarle le contravvenzioni di cui avessero ufficialmente conoscenza e aiutarla ad accertare i fatti e a perseguire i colpevoli.
 
-[^art_73-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1969, in vigore dal 1° apr. 1970 (RU 1970 529 530; FF 1969 I 711). 
+[^art_73-1]: Per. abrogato dal n. II 13 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349). 
+[^art_73-2]: Nuovo testo giusta il n. I della LF del 19 dic. 1969, in vigore dal 1° apr. 1970 (RU 1970 529 530; FF 1969 I 711). 
 
 ### II.
 
