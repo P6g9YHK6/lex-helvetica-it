@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Settori
 
@@ -15,6 +15,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [432.41](432.41%20Legge%20federale%20concernente%20la%20partecipazione%20e%20l%27aiuto%20finanziario%20alla%20Fondazione%20del%20Museo%E2%80%A6.md) | Legge federale del 5 ottobre 2001 concernente la partecipazione e l'aiuto finanziario alla Fondazione del Museo internazionale della Croce Rossa e della Mezzaluna Rossa |  | 2002-08-01 | 2002-08-01 ([RU 2002 1902](https://fedlex.data.admin.ch/eli/oc/2002/282)) |
 | [432.51](432.51%20Legge%20federale%20sull%27erogazione%20di%20aiuti%20finanziari%20al%20Museo%20svizzero%20dei%20trasporti.md) | Legge federale del 19 dicembre 2003 sull'erogazione di aiuti finanziari al Museo svizzero dei trasporti |  | 2004-05-01 | 2004-05-01 ([RU 2004 2017](https://fedlex.data.admin.ch/eli/oc/2004/227)) |
 | [432.61](432.61%20Legge%20federale%20sull%27erogazione%20di%20aiuti%20finanziari%20all%27Associazione%20Memoriav.md) | Legge federale del 16 dicembre 2005 sull'erogazione di aiuti finanziari all'Associazione Memoriav |  | 2006-05-01 | 2006-05-01 ([RU 2006 1255](https://fedlex.data.admin.ch/eli/oc/2006/219)) |
