@@ -2,14 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [531.1](531.1%20Ordinamento%20generale/) | Ordinamento generale | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="531.1%20Ordinamento%20generale/531.11%20Ordinanza%20sull%27organizzazione%20dell%27approvvigionamento%20economico%20del%20Paese.md">531.11</a> Ordinanza del 6 luglio 1983 sull&#x27;organizzazione dell&#x27;approvvigionamento economico del Paese<br>📄 <a href="531.1%20Ordinamento%20generale/531.12%20Ordinanza%20sui%20provvedimenti%20preparatori%20in%20materia%20di%20approvvigionamento%20economico%20del%20Paese.md">531.12</a> Ordinanza del 2 luglio 2003 sui provvedimenti preparatori in materia di approvvigionamento economico del Paese</details> |
-| [531.2](531.2%20Costituzione%20di%20scorte/) | Costituzione di scorte | <details><summary>11 atti, mostra il contenuto</summary>📂 <a href="531.2%20Costituzione%20di%20scorte/531.21%20Scorte%20obbligatorie%20volontarie/">531.21</a> Scorte obbligatorie volontarie (11)</details> |
+| [531.2](531.2%20Costituzione%20di%20scorte/) | Costituzione di scorte | <details><summary>10 atti, mostra il contenuto</summary>📂 <a href="531.2%20Costituzione%20di%20scorte/531.21%20Scorte%20obbligatorie%20volontarie/">531.21</a> Scorte obbligatorie volontarie (10)</details> |
 | [531.3](531.3%20Sfruttamento%20delle%20risorse%20indigene/) | Sfruttamento delle risorse indigene | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="531.3%20Sfruttamento%20delle%20risorse%20indigene/531.35%20Ordinanza%20sull%27organizzazione%20di%20esecuzione%20dell%27approvvigionamento%20economico%20del%20Paese%E2%80%A6%20%28OEIE%29.md">531.35</a> Ordinanza del 17 febbraio 1993 sull&#x27;organizzazione di esecuzione dell&#x27;approvvigionamento economico del Paese nell&#x27;ambito dell&#x27;industria dell&#x27;energia elettrica (OEIE)</details> |
 | [531.4](531.4%20Trasporto/) | Trasporto | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="531.4%20Trasporto/531.44%20Ordinanza%20concernente%20la%20fideiussione%20di%20mutui%20per%20il%20finanziamento%20di%20navi%20svizzere%20d%27alto%20mare.md">531.44</a> Ordinanza del 14 giugno 2002 concernente la fideiussione di mutui per il finanziamento di navi svizzere d&#x27;alto mare</details> |
 

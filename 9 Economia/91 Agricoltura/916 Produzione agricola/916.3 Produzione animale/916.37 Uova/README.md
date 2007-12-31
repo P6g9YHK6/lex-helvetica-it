@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [916.371](916.371%20Ordinanza%20concernente%20il%20mercato%20delle%20uova%20%28Ordinanza%20sulle%20uova%2C%20OU%29.md) | Ordinanza del 26 novembre 2003 concernente il mercato delle uova (Ordinanza sulle uova, OU) | OU | 2004-01-01 | 2007-05-01 ([RU 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
+| [916.371](916.371%20Ordinanza%20concernente%20il%20mercato%20delle%20uova%20%28Ordinanza%20sulle%20uova%2C%20OU%29.md) | Ordinanza del 26 novembre 2003 concernente il mercato delle uova (Ordinanza sulle uova, OU) | OU | 2004-01-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
