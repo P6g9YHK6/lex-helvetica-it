@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [211.112.2](211.112.2%20Ordinanza%20sullo%20stato%20civile%20%28OSC%29.md) | Ordinanza del 28 aprile 2004 sullo stato civile (OSC) | OSC | 2004-07-01 | 2007-01-01 ([RU 2006 2923](https://fedlex.data.admin.ch/eli/oc/2006/446)) |
+| [211.112.2](211.112.2%20Ordinanza%20sullo%20stato%20civile%20%28OSC%29.md) | Ordinanza del 28 aprile 2004 sullo stato civile (OSC) | OSC | 2004-07-01 | 2008-01-01 ([RU 2007 4525](https://fedlex.data.admin.ch/eli/oc/2007/637)) |
