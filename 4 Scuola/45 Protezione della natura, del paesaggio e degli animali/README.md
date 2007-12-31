@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [451](451%20Legge%20federale%20sulla%20protezione%20della%20natura%20e%20del%20paesaggio%20%28LPN%29.md) | Legge federale del 1<sup>o</sup> luglio 1966 sulla protezione della natura e del paesaggio (LPN) | LPN | 1967-01-01 | 2007-12-01 ([RU 2007 5237](https://fedlex.data.admin.ch/eli/oc/2007/742)) |
+| [451](451%20Legge%20federale%20sulla%20protezione%20della%20natura%20e%20del%20paesaggio%20%28LPN%29.md) | Legge federale del 1<sup>o</sup> luglio 1966 sulla protezione della natura e del paesaggio (LPN) | LPN | 1967-01-01 | 2008-01-01 ([RU 2007 5779](https://fedlex.data.admin.ch/eli/oc/2007/787)) |
 | [451.1](451.1%20Ordinanza%20sulla%20protezione%20della%20natura%20e%20del%20paesaggio%20%28OPN%29.md) | Ordinanza del 16 gennaio 1991 sulla protezione della natura e del paesaggio (OPN) | OPN | 1991-02-01 | 2001-05-01 ([RU 2001 1310](https://fedlex.data.admin.ch/eli/oc/2001/179)) |
 | [451.12](451.12%20Ordinanza%20riguardante%20l%27inventario%20degli%20insediamenti%20svizzeri%20da%20proteggere%20%28OISOS%29.md) | Ordinanza del 9 settembre 1981 riguardante l'inventario degli insediamenti svizzeri da proteggere (OISOS) | OISOS | 1981-10-01 | 2006-01-01 ([RU 2005 5023](https://fedlex.data.admin.ch/eli/oc/2005/697)) |
 | [451.31](451.31%20Ordinanza%20concernente%20la%20protezione%20delle%20zone%20golenali%20d%27importanza%E2%80%A6%20%28Ordinanza%20sulle%20zone%20golenali%29.md) | Ordinanza del 28 ottobre 1992 concernente la protezione delle zone golenali d'importanza nazionale (Ordinanza sulle zone golenali) |  | 1992-11-15 | 2007-07-01 ([RU 2007 2551](https://fedlex.data.admin.ch/eli/oc/2007/346)) |
