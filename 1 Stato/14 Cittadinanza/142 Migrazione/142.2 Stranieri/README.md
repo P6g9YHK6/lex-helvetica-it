@@ -2,13 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [142.20](142.20%20Legge%20federale%20concernente%20la%20dimora%20e%20il%20domicilio%20degli%20stranieri%20%28LDDS%29.md) | Legge federale del 26 marzo 1931 concernente la dimora e il domicilio degli stranieri (LDDS) | LDDS | 1934-01-01 | 2007-01-01 ([RU 2005 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)) |
 | [142.201](142.201%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20concernente%20la%20dimora%20e%20il%20domicilio%20degli%20stranieri%20%28ODDS%29.md) | Ordinanza d'esecuzione del 1° marzo 1949 della legge federale concernente la dimora e il domicilio degli stranieri (ODDS) | ODDS | 1949-03-21 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [142.202](142.202%20Ordinanza%20concernente%20la%20procedura%20di%20approvazione%20nel%20diritto%20in%20materia%20di%20stranieri.md) | Ordinanza del 20 aprile 1983 concernente la procedura di approvazione nel diritto in materia di stranieri |  | 1983-07-01 | 2006-05-29 ([RU 2006 1945](https://fedlex.data.admin.ch/eli/oc/2006/303)) |
 | [142.203](142.203%20Ordinanza%20concernente%20la%20libera%20circolazione%20delle%20persone%20con%20l%27Unione%20europea%20e%20i%20suoi%20Stati%E2%80%A6.md) | Ordinanza del 22 maggio 2002 concernente la libera circolazione delle persone tra la Svizzera e l'Unione europea e i suoi Stati membri, tra la Svizzera e il Regno Unito e tra gli Stati membri dell'Associazione europea di libero scambio (Ordinanza sulla libera circolazione delle persone, OLCP) | OLCP | 2002-06-01 | 2007-06-01 ([RU 2007 2231](https://fedlex.data.admin.ch/eli/oc/2007/311)) |
