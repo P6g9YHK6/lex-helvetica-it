@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [412.10](412.10%20Legge%20federale%20sulla%20formazione%20professionale%20%28Legge%20sulla%20formazione%20professionale%2C%20LFPr%29.md) | Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione professionale, LFPr) | LFPr | 2004-01-01 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
+| [412.10](412.10%20Legge%20federale%20sulla%20formazione%20professionale%20%28Legge%20sulla%20formazione%20professionale%2C%20LFPr%29.md) | Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione professionale, LFPr) | LFPr | 2004-01-01 | 2008-01-01 ([RU 2007 5779](https://fedlex.data.admin.ch/eli/oc/2007/787)) |
 | [412.101](412.101%20Ordinanza%20sulla%20formazione%20professionale%20%28OFPr%29.md) | Ordinanza del 19 novembre 2003 sulla formazione professionale (OFPr) | OFPr | 2004-01-01 | 2008-01-01 ([RU 2007 5651](https://fedlex.data.admin.ch/eli/oc/2007/778)) |
 | [412.101.220.01](412.101.220.01%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Specialista%20in%20fotografia.md) | Ordinanza della SEFRI dell' 8 dicembre 2004 sulla formazione professionale di base Specialista in fotografia |  | 2005-01-01 | 2005-01-01 ([RU 2005 13](https://fedlex.data.admin.ch/eli/oc/2005/5)) |
 | [412.101.220.02](412.101.220.02%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Assistente%20del%20commercio%20al%20dettaglio.md) | Ordinanza della SEFRI dell' 8 dicembre 2004 sulla formazione professionale di base Assistente del commercio al dettaglio |  | 2005-01-01 | 2005-01-01 ([RU 2005 719](https://fedlex.data.admin.ch/eli/oc/2005/85)) |
