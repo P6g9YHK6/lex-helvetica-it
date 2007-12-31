@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 58](https://img.shields.io/badge/Atti-58-A3261F)
+![Atti: 59](https://img.shields.io/badge/Atti-59-A3261F)
 
 ## Atti
 
@@ -55,6 +55,7 @@
 | [412.101.220.50](412.101.220.50%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Meccanica-Meccanico%20di%20manutenzione%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Meccanica/Meccanico di manutenzione per automobili con attestato federale di capacità (AFC) |  | 2007-01-01 | 2007-01-01 ([RU 2007 723](https://fedlex.data.admin.ch/eli/oc/2007/145)) |
 | [412.101.220.51](412.101.220.51%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Meccatronica%20d%E2%80%99automobili-Meccatronico%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Meccatronica d’automobili/Meccatronico d’automobili con attestato federale di capacità (AFC) |  | 2007-01-01 | 2007-01-01 ([RU 2007 725](https://fedlex.data.admin.ch/eli/oc/2007/146)) |
 | [412.101.220.56](412.101.220.56%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Tecnologa%20d%E2%80%99imballaggio-Tecnologo%20d%E2%80%99imballaggio%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Tecnologa d’imballaggio/Tecnologo d’imballaggio con attestato federale di capacità (AFC) |  | 2008-01-01 | 2008-01-01 ([RU 2007 4679](https://fedlex.data.admin.ch/eli/oc/2007/664)) |
+| [412.101.220.57](412.101.220.57%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alimentarista-Addetto%20alimentarista%20con%E2%80%A6%20%28CFP%29.md) | Ordinanza sulla formazione professionale di base Addetta alimentarista/Addetto alimentarista con certificato federale di formazione pratica (CFP) |  | 2008-01-01 | 2008-01-01 ([RU 2007 5099](https://fedlex.data.admin.ch/eli/oc/2007/719)) |
 | [412.101.220.58](412.101.220.58%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Laboratorista%20con%20attestato%20federale%20di%20capacit%C3%A0%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Laboratorista con attestato federale di capacità (AFC) |  | 2008-01-01 | 2008-01-01 ([RU 2007 4681](https://fedlex.data.admin.ch/eli/oc/2007/665)) |
 | [412.101.220.59](412.101.220.59%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Assistente%20d%E2%80%99ufficio%20con%20certificato%20federale%E2%80%A6%20%28CFP%29.md) | Ordinanza sulla formazione professionale di base Assistente d’ufficio con certificato federale di formazione pratica (CFP) |  | 2008-01-01 | 2008-01-01 ([RU 2007 4683](https://fedlex.data.admin.ch/eli/oc/2007/666)) |
 | [412.101.220.60](412.101.220.60%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Fabbricante%20di%20strumenti%20musicali%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Fabbricante di strumenti musicali con attestato federale di capacità (AFC) |  | 2008-01-01 | 2008-01-01 ([RU 2007 4939](https://fedlex.data.admin.ch/eli/oc/2007/687)) |
