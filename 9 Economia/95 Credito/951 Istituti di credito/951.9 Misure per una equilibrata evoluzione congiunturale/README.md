@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [951.931.1](951.931.1%20Ordinanza%20sulla%20determinazione%20delle%20zone%20di%20rilancio%20economico.md) | Ordinanza del 12 giugno 2002 sulla determinazione delle zone di rilancio economico |  | 2002-07-01 | 2002-07-01 ([RU 2002 1521](https://fedlex.data.admin.ch/eli/oc/2002/241)) |
+| [951.931.1](951.931.1%20Ordinanza%20sulla%20determinazione%20delle%20zone%20di%20rilancio%20economico.md) | Ordinanza del 12 giugno 2002 sulla determinazione delle zone di rilancio economico |  | 2002-07-01 | 2008-01-01 ([RU 2007 6907](https://fedlex.data.admin.ch/eli/oc/2007/892)) |
 | [951.951](951.951%20Ordinanza%20sull%27osservazione%20della%20congiuntura.md) | Ordinanza del 25 agosto 1982 sull'osservazione della congiuntura |  | 1982-10-01 | 2008-01-01 ([RU 2007 4525](https://fedlex.data.admin.ch/eli/oc/2007/637)) |
