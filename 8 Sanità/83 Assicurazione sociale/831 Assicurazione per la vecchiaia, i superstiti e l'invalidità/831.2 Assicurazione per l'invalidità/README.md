@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [831.232.21](831.232.21%20Ordinanza%20sulle%20infermit%C3%A0%20congenite%20%28OIC%29.md) | Ordinanza del 9 dicembre 1985 sulle infermità congenite (OIC) | OIC | 1986-01-01 | 2005-01-01 ([RU 2004 4977](https://fedlex.data.admin.ch/eli/oc/2004/753)) |
 | [831.232.51](831.232.51%20Ordinanza%20del%20DFI%20sulla%20consegna%20di%20mezzi%20ausiliari%20da%20parte%20dell%27assicurazione%20per%20l%27invalidit%C3%A0%20%28OMAI%29.md) | Ordinanza del DFI del 29 novembre 1976 sulla consegna di mezzi ausiliari da parte dell'assicurazione per l'invalidità (OMAI) | OMAI | 1977-01-01 | 2008-01-01 ([RU 2007 6039](https://fedlex.data.admin.ch/eli/oc/2007/801)) |
 | [831.26](831.26%20Legge%20federale%20sulle%20istituzioni%20che%20promuovono%20l%27integrazione%20degli%20invalidi%20%28LIPIn%29.md) | Legge federale del 6 ottobre 2006 sulle istituzioni che promuovono l'integrazione degli invalidi (LIPIn) | LIPIn | 2008-01-01 | 2008-01-01 ([RU 2007 6049](https://fedlex.data.admin.ch/eli/oc/2007/802)) |
+| [831.261](831.261%20Ordinanza%20sulle%20organizzazioni%20legittimate%20a%20ricorrere%20nell%27ambito%20delle%20istituzioni%20che%20promuovono%E2%80%A6.md) | Ordinanza del 7 novembre 2007 sulle organizzazioni legittimate a ricorrere nell'ambito delle istituzioni che promuovono l'integrazione degli invalidi |  | 2008-01-01 | 2008-01-01 ([RU 2007 6053](https://fedlex.data.admin.ch/eli/oc/2007/803)) |
