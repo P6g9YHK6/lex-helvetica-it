@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
@@ -10,4 +10,3 @@
 |---|---|---|---|---|
 | [531.215.41](531.215.41%20Ordinanza%20concernente%20la%20costituzione%20di%20scorte%20obbligatorie%20di%20carburanti%20e%20combustibili%20liquidi.md) | Ordinanza del 6 luglio 1983 concernente la costituzione di scorte obbligatorie di carburanti e combustibili liquidi |  | 1983-09-01 | 2007-01-01 ([RU 2006 2995](https://fedlex.data.admin.ch/eli/oc/2006/464)) |
 | [531.215.42](531.215.42%20Ordinanza%20concernente%20la%20costituzione%20di%20scorte%20obbligatorie%20di%20gas%20naturale.md) | Ordinanza del 9 maggio 2003 concernente la costituzione di scorte obbligatorie di gas naturale |  | 2003-07-01 | 2003-07-01 ([RU 2003 1333](https://fedlex.data.admin.ch/eli/oc/2003/228)) |
-| [531.215.48](531.215.48%20Ordinanza%20concernente%20la%20costituzione%20di%20scorte%20obbligatorie%20di%20lubrificanti.md) | Ordinanza del 6 luglio 1983 concernente la costituzione di scorte obbligatorie di lubrificanti |  | 1983-09-01 | 2003-01-01 ([RU 2002 2672](https://fedlex.data.admin.ch/eli/oc/2002/375)) |

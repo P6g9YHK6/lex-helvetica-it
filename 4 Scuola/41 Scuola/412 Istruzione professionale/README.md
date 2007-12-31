@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 55](https://img.shields.io/badge/Atti-55-A3261F)
+![Atti: 54](https://img.shields.io/badge/Atti-54-A3261F)
 
 ## Atti
 
@@ -57,7 +57,6 @@
 | [412.101.241](412.101.241%20Ordinanza%20della%20SEFRI%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DEFR%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29.md) | Ordinanza del DEFR dell' 11 marzo 2005 concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2005-04-01 | 2005-04-01 ([RU 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale.md) | Ordinanza del 30 novembre 1998 sulla maturità professionale |  | 1999-01-01 | 2005-01-01 ([RU 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
-| [412.105.7](412.105.7%20Ordinanza%20concernente%20gli%20esami%20esterni%20per%20economisti%20aziendali.md) | Ordinanza del 5 maggio 1987 concernente gli esami esterni per economisti aziendali |  | 1988-01-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [412.106.1](412.106.1%20Ordinanza%20sull%27Istituto%20universitario%20federale%20per%20la%20formazione%20professionale%20%28Ordinanza%20IUFFP%29.md) | Ordinanza del 14 settembre 2005 sull'Istituto universitario federale per la formazione professionale (Ordinanza IUFFP) |  | 2005-09-30 | 2007-05-01 ([RU 2007 2235](https://fedlex.data.admin.ch/eli/oc/2007/312)) |
 | [412.106.12](412.106.12%20Regolamento%20del%20Consiglio%20dello%20IUFFP%20su%20offerte%20di%20formazione%2C%20titoli%E2%80%A6%20%28Regolamento%20degli%20studi%20IUFFP%29.md) | Regolamento del Consiglio dello IUFFP del 22 settembre 2006 su offerte di formazione, titoli e disciplina dell'Istituto universitario federale per la formazione professionale (Regolamento degli studi IUFFP) |  | 2006-10-01 | 2006-10-01 ([RU 2006 4261](https://fedlex.data.admin.ch/eli/oc/2006/649)) |
 | [412.106.141](412.106.141%20Regolamento%20del%20Consiglio%20dello%20IUFFP%20concernente%20il%20personale%E2%80%A6%20%28Regolamento%20del%20personale%20IUFFP%29.md) | Regolamento del Consiglio dello IUFFP del 22 settembre 2006 concernente il personale dell'Istituto universitario federale per la formazione professionale (Regolamento del personale IUFFP) |  | 2007-01-01 | 2007-01-01 ([RU 2006 5689](https://fedlex.data.admin.ch/eli/oc/2006/845)) |
