@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [831.203](831.203%20Ordinanza%20concernente%20il%20progetto%20pilota%20%C2%ABBudget%20di%20assistenza%C2%BB.md) | Ordinanza del 10 giugno 2005 concernente il progetto pilota «Budget di assistenza» |  | 2005-08-01 | 2005-08-01 ([RU 2005 3529](https://fedlex.data.admin.ch/eli/oc/2005/506)) |
 | [831.232.21](831.232.21%20Ordinanza%20sulle%20infermit%C3%A0%20congenite%20%28OIC%29.md) | Ordinanza del 9 dicembre 1985 sulle infermità congenite (OIC) | OIC | 1986-01-01 | 2005-01-01 ([RU 2004 4977](https://fedlex.data.admin.ch/eli/oc/2004/753)) |
 | [831.232.51](831.232.51%20Ordinanza%20sulla%20consegna%20di%20mezzi%20ausiliari%20da%20parte%20dell%E2%80%99assicurazione%20per%20l%E2%80%99invalidit%C3%A0%20%28OMAI%29.md) | Ordinanza sulla consegna di mezzi ausiliari da parte dell’assicurazione per l’invalidità (OMAI) | OMAI | 1977-01-01 | 2008-01-01 ([RU 2007 6039](https://fedlex.data.admin.ch/eli/oc/2007/801)) |
+| [831.26](831.26%20Legge%20federale%20sulle%20istituzioni%20che%20promuovono%20l%27integrazione%20degli%20invalidi%20%28LIPIn%29.md) | Legge federale del 6 ottobre 2006 sulle istituzioni che promuovono l'integrazione degli invalidi (LIPIn) | LIPIn | 2008-01-01 | 2008-01-01 ([RU 2007 6049](https://fedlex.data.admin.ch/eli/oc/2007/802)) |
