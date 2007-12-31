@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 59](https://img.shields.io/badge/Atti-59-A3261F)
+![Atti: 60](https://img.shields.io/badge/Atti-60-A3261F)
 
 ## Atti
 
@@ -59,6 +59,7 @@
 | [412.101.220.58](412.101.220.58%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Laboratorista%20con%20attestato%20federale%20di%20capacit%C3%A0%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Laboratorista con attestato federale di capacità (AFC) |  | 2008-01-01 | 2008-01-01 ([RU 2007 4681](https://fedlex.data.admin.ch/eli/oc/2007/665)) |
 | [412.101.220.59](412.101.220.59%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Assistente%20d%E2%80%99ufficio%20con%20certificato%20federale%E2%80%A6%20%28CFP%29.md) | Ordinanza sulla formazione professionale di base Assistente d’ufficio con certificato federale di formazione pratica (CFP) |  | 2008-01-01 | 2008-01-01 ([RU 2007 4683](https://fedlex.data.admin.ch/eli/oc/2007/666)) |
 | [412.101.220.60](412.101.220.60%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Fabbricante%20di%20strumenti%20musicali%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Fabbricante di strumenti musicali con attestato federale di capacità (AFC) |  | 2008-01-01 | 2008-01-01 ([RU 2007 4939](https://fedlex.data.admin.ch/eli/oc/2007/687)) |
+| [412.101.220.61](412.101.220.61%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Addetta%20di%20macelleria-Addetto%20di%20macelleria%20con%E2%80%A6%20%28CFP%29.md) | Ordinanza sulla formazione professionale di base Addetta di macelleria/Addetto di macelleria con certificato federale di formazione pratica (CFP) |  | 2008-01-01 | 2008-01-01 ([RU 2007 7025](https://fedlex.data.admin.ch/eli/oc/2007/910)) |
 | [412.101.241](412.101.241%20Ordinanza%20dell%E2%80%99UFFT%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza dell’UFFT sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DFE%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%20di%20formazione%E2%80%A6.md) | Ordinanza del DFE concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori |  | 2005-04-01 | 2005-04-01 ([RU 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale.md) | Ordinanza del 30 novembre 1998 sulla maturità professionale |  | 1999-01-01 | 2005-01-01 ([RU 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
