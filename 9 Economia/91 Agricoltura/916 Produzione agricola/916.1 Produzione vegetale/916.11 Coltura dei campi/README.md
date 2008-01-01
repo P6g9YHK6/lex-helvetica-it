@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [916.112](916.112%20Altri%20cereali%2C%20foraggi%20e%20paglie/) | Altri cereali, foraggi e paglie | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="916.112%20Altri%20cereali%2C%20foraggi%20e%20paglie/916.112.211%20Ordinanza%20concernente%20la%20determinazione%20delle%20aliquote%20di%20dazio%20e%20l%27importazione%20di%20cereali%E2%80%A6.md">916.112.211</a> Ordinanza del 7 dicembre 1998 concernente la determinazione delle aliquote di dazio e l&#x27;importazione di cereali, alimenti per animali, paglia, strame e merci la cui trasformazione produce residui che servono al foraggiamento (Ordinanza sull&#x27;importazione di cereali e di alimenti per animali)<br>📄 <a href="916.112%20Altri%20cereali%2C%20foraggi%20e%20paglie/916.112.231%20Ordinanza%20del%20DFE%20concernente%20le%20agevolazioni%20doganali%20applicabili%20agli%20alimenti%20per%20animali%20e%20ai%E2%80%A6.md">916.112.231</a> Ordinanza del DFE concernente le agevolazioni doganali applicabili agli alimenti per animali e ai semi oleosi</details> |
+| [916.112](916.112%20Altri%20cereali%2C%20foraggi%20e%20paglie/) | Altri cereali, foraggi e paglie | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="916.112%20Altri%20cereali%2C%20foraggi%20e%20paglie/916.112.231%20Ordinanza%20del%20DFE%20concernente%20le%20agevolazioni%20doganali%20applicabili%20agli%20alimenti%20per%20animali%20e%20ai%E2%80%A6.md">916.112.231</a> Ordinanza del DFE concernente le agevolazioni doganali applicabili agli alimenti per animali e ai semi oleosi</details> |
 | [916.116](916.116%20Tabacco/) | Tabacco | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="916.116%20Tabacco/916.116.4%20Ordinanza%20che%20fissa%20i%20prezzi%20alla%20produzione%20e%20i%20prezzi%20per%20i%20fabbricanti%20per%20il%20tabacco%20indigeno.md">916.116.4</a> Ordinanza del 18 dicembre 1996 che fissa i prezzi alla produzione e i prezzi per i fabbricanti per il tabacco indigeno</details> |
 
 ## Atti
