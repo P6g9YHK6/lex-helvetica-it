@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 159](https://img.shields.io/badge/Atti-159-A3261F)
+![Atti: 160](https://img.shields.io/badge/Atti-160-A3261F)
 
 ## Atti
 
@@ -34,6 +34,7 @@
 | [0.748.127.191.91](0.748.127.191.91%20Accordo%20con%20il%20Consiglio%20dei%20Ministri%20della%20Bosnia-Erzegovina%20concernente%20il%20traffico%20aereo%E2%80%A6%20%28con%20All.%29.md) | Accordo del 6 marzo 1998 tra la Confederazione Svizzera e il Consiglio dei Ministri della Bosnia-Erzegovina concernente il traffico aereo di linea (con All.) |  | 2001-06-11 | 2001-06-11 ([RU 2002 3600](https://fedlex.data.admin.ch/eli/oc/2002/543)) |
 | [0.748.127.191.98](0.748.127.191.98%20Accordo%20con%20la%20Repubblica%20Federativa%20del%20Brasile%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 29 luglio 1998 tra la Confederazione Svizzera e la Repubblica Federativa del Brasile concernente il traffico aereo di linea (con all.) |  | 2001-01-02 | 2001-01-02 ([RU 2002 2570](https://fedlex.data.admin.ch/eli/oc/2002/349)) |
 | [0.748.127.192.00](0.748.127.192.00%20Accordo%20con%20il%20Governo%20del%20Brunei%20Darussalam%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 20 novembre 1992 tra il Consiglio federale svizzero e il Governo del Brunei Darussalam concernente il traffico aereo di linea (con all.) |  | 1997-04-23 | 2005-03-02 ([RU 2005 1645](https://fedlex.data.admin.ch/eli/oc/2005/264)) |
+| [0.748.127.192.14](0.748.127.192.14%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Bulgaria%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo dell' 11 maggio 2005 tra il Consiglio federale svizzero e il Governo della Repubblica di Bulgaria concernente il traffico aereo di linea (con all.) |  | 2008-01-06 | 2008-01-06 ([RU 2008 1873](https://fedlex.data.admin.ch/eli/oc/2008/273)) |
 | [0.748.127.192.18](0.748.127.192.18%20Accordo%20con%20la%20Repubblica%20del%20Burundi%20concernente%20i%20trasporti%20aerei%20regolari%20%281974%29.md) | Accordo del 10 gennaio 1974 tra la Confederazione Svizzera e la Repubblica del Burundi concernente i trasporti aerei regolari |  | 1975-05-29 | 1975-05-29 ([RU 1975 1311](https://fedlex.data.admin.ch/eli/oc/1975/1311_1311_1311)) |
 | [0.748.127.192.23](0.748.127.192.23%20Accordo%20con%20il%20Governo%20del%20Regno%20della%20Cambogia%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 6 febbraio 2007 tra il Consiglio federale svizzero e il Governo del Regno della Cambogia concernente il traffico aereo di linea (con all.) |  | 2007-02-06 | 2007-02-06 ([RU 2008 4201](https://fedlex.data.admin.ch/eli/oc/2008/600)) |
 | [0.748.127.192.32](0.748.127.192.32%20Accordo%20con%20il%20Canada%20concernente%20i%20trasporti%20aerei%20%281975%29.md) | Accordo del 20 febbraio 1975 tra la Confederazione Svizzera e il Canada concernente i trasporti aerei |  | 1976-03-12 | 2006-05-17 ([RU 1976 757](https://fedlex.data.admin.ch/eli/oc/1976/757_757_757)) |
