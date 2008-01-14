@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.413.454.1](0.413.454.1%20Scambio%20di%20note%20con%20l%27Italia%20sul%20riconoscimento%20reciproco%20delle%20maturit%C3%A0%20rilasciate%20dalle%20Scuole%E2%80%A6%20%281996%29.md) | Scambio di note del 22 agosto/6 settembre 1996 tra la Svizzera e l'Italia sul riconoscimento reciproco delle maturità rilasciate dalle Scuole svizzere in Italia e dalle Scuole italiane in Svizzera (con allegati) |  | 1999-02-05 | 2005-07-20 ([RU 2009 4347](https://fedlex.data.admin.ch/eli/oc/2009/531)) |
+| [0.413.454.2](0.413.454.2%20Scambio%20di%20lettere%20con%20l%27Italia%20concernente%20l%27ammissione%20di%20studenti%20svizzeri%20come%20privatisti%E2%80%A6%20%282006%29.md) | Scambio di lettere del 12 ottobre 2006 fra la Svizzera e l'Italia concernente l'ammissione di studenti svizzeri come privatisti agli esami di maturità nei licei italiani |  | 2008-01-15 | 2008-01-15 ([RU 2007 5763](https://fedlex.data.admin.ch/eli/oc/2007/784)) |
