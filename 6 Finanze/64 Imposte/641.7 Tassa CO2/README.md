@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [641.712](641.712%20Ordinanza%20relativa%20alla%20tassa%20sul%20CO2%20%28Ordinanza%20sul%20CO2%29.md) | Ordinanza dell' 8 giugno 2007 relativa alla tassa sul CO<sub>2</sub> (Ordinanza sul CO<sub>2</sub>) |  | 2007-07-01 | 2007-07-01 ([RU 2007 2915](https://fedlex.data.admin.ch/eli/oc/2007/387)) |
 | [641.712.2](641.712.2%20Ordinanza%20del%20DATEC%20relativa%20al%20Registro%20nazionale%20dello%20scambio%20di%20quote%20di%20emissioni.md) | Ordinanza del DATEC del 27 settembre 2007 relativa al Registro nazionale dello scambio di quote di emissioni |  | 2007-10-15 | 2007-10-15 ([RU 2007 4531](https://fedlex.data.admin.ch/eli/oc/2007/638)) |
 | [641.72](641.72%20Decreto%20federale%20sull%27obbligo%20di%20compensazione%20delle%20emissioni%20di%20CO2%20per%20le%20centrali%20a%20ciclo%E2%80%A6.md) | Decreto federale del 23 marzo 2007 sull'obbligo di compensazione delle emissioni di CO<sub>2</sub> per le centrali a ciclo combinato |  | 2008-01-15 | 2008-01-15 ([RU 2008 5](https://fedlex.data.admin.ch/eli/oc/2008/3)) |
+| [641.721](641.721%20Ordinanza%20sulla%20compensazione%20delle%20emissioni%20di%20CO2%20delle%20centrali%20a%20ciclo%20combinato.md) | Ordinanza del 21 dicembre 2007 sulla compensazione delle emissioni di CO<sub>2</sub> delle centrali a ciclo combinato |  | 2008-01-15 | 2008-01-15 ([RU 2008 7](https://fedlex.data.admin.ch/eli/oc/2008/4)) |
