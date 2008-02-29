@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -19,5 +19,6 @@
 | [0.142.390](0.142.390%20Accordo%20tra%20il%20Consiglio%20federale%20svizzero%2C%20il%20Governo%20federale%20austriaco%20e%20il%20Governo%E2%80%A6%20%282005%29.md) | Accordo del 29 settembre 2005 tra il Consiglio federale svizzero, il Governo federale austriaco e il Governo del Principato del Liechtenstein relativo allo scambio di dati in materia d'asilo |  | 2007-12-01 | 2007-12-01 ([RU 2008 157](https://fedlex.data.admin.ch/eli/oc/2008/53)) |
 | [0.142.391](0.142.391%20Accordo%20tra%20il%20Ministero%20dell%27interno%20della%20Repubblica%20federale%20di%20Germania%2C%20il%20Ministero%E2%80%A6%20%281996%29.md) | Accordo del 29 maggio 1996 tra il Ministero dell'interno della Repubblica federale di Germania, il Ministero dell'interno della Repubblica di Croazia, il Governo della Repubblica d'Austria, il Consiglio federale svizzero e il Governo della Repubblica di Slovenia sul permesso di transito e di trasporto di rifugiati di guerra della Bosnia-Erzegovina |  | 1996-07-01 | 1996-07-01 ([RU 1996 2957](https://fedlex.data.admin.ch/eli/oc/1996/2957_2957_2957)) |
 | [0.142.392](0.142.392%20Accordo%20sulla%20concessione%20del%20transito%20di%20cittadini%20jugoslavi%20obbligati%20a%20partire%20%282000%29.md) | Accordo del 21 marzo 2000 sulla concessione del transito di cittadini jugoslavi obbligati a partire (con allegati) |  | 2000-04-20 | 2000-04-20 ([RU 2004 667](https://fedlex.data.admin.ch/eli/oc/2004/63)) |
+| [0.142.392.68](0.142.392.68%20Accordo%20con%20la%20Comunit%C3%A0%20europea%20relativo%20ai%20criteri%20e%20ai%20meccanismi%20che%E2%80%A6%20%28con%20atto%20finale%2C%20AAD%29.md) | Accordo del 26 ottobre 2004 tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l'esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera (con atto finale) | AAD | 2008-03-01 | 2008-03-01 ([RU 2008 447](https://fedlex.data.admin.ch/eli/oc/2008/112)) |
 | [0.142.393](0.142.393%20Accordo%20tripartito%20tra%20il%20Consiglio%20federale%20svizzero%2C%20il%20Governo%20della%20Repubblica%E2%80%A6%20%28con%20appendice%29.md) | Accordo tripartito del 5 ottobre 2006 tra il Consiglio federale svizzero, il Governo della Repubblica islamica dell'Afghanistan e l'Alto Commissariato delle Nazioni Unite per i Rifugiati (ACNUR) (con appendice) |  | 2006-10-05 | 2006-10-05 ([RU 2008 379](https://fedlex.data.admin.ch/eli/oc/2008/101)) |
 | [0.142.397.12](0.142.397.12%20Scambio%20di%20note%20con%20la%20Repubblica%20socialista%20democratica%20dello%20Sri%20Lanka%20relativo%20al%20rimpatrio%E2%80%A6%20%281994%29.md) | Scambio di note del 10/11 gennaio 1994 tra la Confederazione Svizzera e la Repubblica socialista democratica dello Sri Lanka relativo al rimpatrio di cittadini dello Sri Lanka la cui richiesta d'asilo è stata respinta |  | 1994-01-11 | 2008-02-27 ([RU 2008 653](https://fedlex.data.admin.ch/eli/oc/2008/157)) |
