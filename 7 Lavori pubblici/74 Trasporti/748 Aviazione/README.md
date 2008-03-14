@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
 
 ## Atti
 
@@ -25,6 +25,7 @@
 | [748.127.6](748.127.6%20Ordinanza%20del%20DATEC%20sull%27applicabilit%C3%A0%20delle%20prescrizioni%20CE%20nel%20settore%20della%20sicurezza%20aerea.md) | Ordinanza del DATEC del 20 novembre 2006 sull'applicabilità delle prescrizioni CE nel settore della sicurezza aerea |  | 2006-12-01 | 2006-12-01 ([RU 2006 4663](https://fedlex.data.admin.ch/eli/oc/2006/710)) |
 | [748.128](748.128%20Ordinanza%20concernente%20la%20delimitazione%20del%20traffico%20di%20linea%20dagli%20altri%20tipi%20di%20traffico%20aereo%E2%80%A6.md) | Ordinanza dell'11 agosto 1993 concernente la delimitazione del traffico di linea dagli altri tipi di traffico aereo commerciale |  | 1993-09-01 | 1993-09-01 ([RU 1993 2417](https://fedlex.data.admin.ch/eli/oc/1993/2417_2417_2417)) |
 | [748.131.1](748.131.1%20Ordinanza%20sull%27infrastruttura%20aeronautica%20%28OSIA%29.md) | Ordinanza del 23 novembre 1994 sull'infrastruttura aeronautica (OSIA) | OSIA | 1995-01-01 | 2002-06-01 ([RU 2002 1186](https://fedlex.data.admin.ch/eli/oc/2002/197)) |
+| [748.131.121.8](748.131.121.8%20Ordinanza%20del%20DATEC%20sul%20capo%20d%27aerodromo%20%28Ordinanza%20sul%20capo%20d%27aerodromo%29.md) | Ordinanza del DATEC del 13 febbraio 2008 sul capo d'aerodromo (Ordinanza sul capo d'aerodromo) |  | 2008-03-15 | 2008-03-15 ([RU 2008 607](https://fedlex.data.admin.ch/eli/oc/2008/136)) |
 | [748.131.2](748.131.2%20Ordinanza%20concernente%20il%20coordinamento%20delle%20bande%20orarie%20negli%20aeroporti%20%28Ordinanza%E2%80%A6.md) | Ordinanza concernente il coordinamento delle bande orarie negli aeroporti (Ordinanza sul coordinamento delle bande orarie) |  | 2005-10-01 | 2005-10-01 ([RU 2005 4425](https://fedlex.data.admin.ch/eli/oc/2005/570)) |
 | [748.132.1](748.132.1%20Ordinanza%20concernente%20il%20servizio%20della%20sicurezza%20aerea%20%28OSA%29.md) | Ordinanza del 18 dicembre 1995 concernente il servizio della sicurezza aerea (OSA) | OSA | 1996-01-01 | 2001-01-01 ([RU 2001 514](https://fedlex.data.admin.ch/eli/oc/2001/104)) |
 | [748.132.13](748.132.13%20Ordinanza%20concernente%20il%20servizio%20civile%20della%20meteorologia%20aeronautica.md) | Ordinanza del 26 maggio 1999 concernente il servizio civile della meteorologia aeronautica |  | 1999-06-01 | 1999-06-01 ([RU 1999 1814](https://fedlex.data.admin.ch/eli/oc/1999/293)) |
