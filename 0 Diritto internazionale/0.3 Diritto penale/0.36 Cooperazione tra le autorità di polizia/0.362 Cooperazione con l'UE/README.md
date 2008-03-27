@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -15,3 +15,4 @@
 | [0.362.32](0.362.32%20Accordo%20tra%20la%20Confederazione%20Svizzera%2C%20la%20Repubblica%20d%27Islanda%20e%20il%20Regno%E2%80%A6%20%28con%20atto%20finale%29.md) | Accordo del 17 dicembre 2004 tra la Confederazione Svizzera, la Repubblica d'Islanda e il Regno di Norvegia sull'attuazione, l'applicazione e lo sviluppo dell'acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l'esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (con atto finale) |  | 2008-03-01 | 2008-03-01 ([RU 2008 447](https://fedlex.data.admin.ch/eli/oc/2008/112)) |
 | [0.362.33](0.362.33%20Accordo%20con%20il%20Regno%20di%20Danimarca%20sull%27attuazione%2C%20l%27applicazione%20e%20lo%20sviluppo%20delle%20parti%E2%80%A6%20%282005%29.md) | Accordo del 28 aprile 2005 tra la Confederazione Svizzera e il Regno di Danimarca sull'attuazione, l'applicazione e lo sviluppo delle parti dell'acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea |  | 2008-03-01 | 2008-03-01 ([RU 2008 513](https://fedlex.data.admin.ch/eli/oc/2008/114)) |
 | [0.362.380.001](0.362.380.001%20Scambio%20di%20note%20con%20la%20Comunit%C3%A0%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 28 marzo 2008 tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 851/2005 del Consiglio del 2 giugno 2005 che modifica il regolamento (CE) n. 539/2001 relativo all'elenco dei paesi terzi i cui cittadini devono essere in possesso del visto (Sviluppo dell'acquis di Schengen) |  | 2008-03-28 | 2008-03-28 ([RU 2008 1201](https://fedlex.data.admin.ch/eli/oc/2008/216)) |
+| [0.362.380.002](0.362.380.002%20Scambio%20di%20note%20con%20la%20Comunit%C3%A0%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 28 marzo 2008 tra la Svizzera e la Comunità europea concernente il recepimento della decisione 2006/440/CE del Consiglio del 1<sup>o</sup> giugno 2006 che modifica l'allegato 12 dell'istruzione consolare comune e l'allegato 14a del manuale comune relativamente ai diritti da riscuotere corrispondenti alle spese amministrative per il trattamento delle domande di visto (Sviluppo dell'acquis di Schengen) |  | 2008-03-28 | 2008-03-28 ([RU 2008 1203](https://fedlex.data.admin.ch/eli/oc/2008/217)) |
