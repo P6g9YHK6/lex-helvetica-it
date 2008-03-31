@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [171.21](171.21%20Legge%20federale%20sulla%20retribuzione%20e%20l%27infrastruttura%E2%80%A6%20%28Legge%20sulle%20indennit%C3%A0%20parlamentari%2C%20LI%29.md) | Legge federale del 18 marzo 1988 sulla retribuzione e l'infrastruttura dei parlamentari e sui contributi ai gruppi (Legge sulle indennità parlamentari, LI) | LI | 1988-07-01 | 2005-01-01 ([RU 2005 711](https://fedlex.data.admin.ch/eli/oc/2005/82)) |
+| [171.21](171.21%20Legge%20federale%20sulla%20retribuzione%20e%20l%27infrastruttura%E2%80%A6%20%28Legge%20sulle%20indennit%C3%A0%20parlamentari%2C%20LI%29.md) | Legge federale del 18 marzo 1988 sulla retribuzione e l'infrastruttura dei parlamentari e sui contributi ai gruppi (Legge sulle indennità parlamentari, LI) | LI | 1988-07-01 | 2008-04-01 ([RU 2008 1217](https://fedlex.data.admin.ch/eli/oc/2008/223)) |
 | [171.211](171.211%20Ordinanza%20dell%27Assemblea%20federale%20concernente%20la%20legge%20sulle%20indennit%C3%A0%20parlamentari.md) | Ordinanza dell'Assemblea federale del 18 marzo 1988 concernente la legge sulle indennità parlamentari |  | 1988-07-01 | 2005-01-01 ([RU 2005 713](https://fedlex.data.admin.ch/eli/oc/2005/83)) |
