@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
+![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
 
 ## Atti
 
@@ -26,6 +26,7 @@
 | [5.1.8.3.1](5.1.8.3.1%20Decreto%20legislativo%20concernente%20la%20ratifica%20della%20Convenzione%2C%20rispettivamente%2C%20tra%20il%20Cantone%E2%80%A6.md) | Decreto legislativo concernente la ratifica della Convenzione del 14 maggio 2002, rispettivamente del 30 aprile 2002, tra il Cantone Ticino e il Cantone dei Grigioni sulla frequenza delle scuole medie superiori e delle scuole professionali secondarie e superiori del Ticino da parte di allievi provenienti dal Moesano |  | 2002-09-01 | 2002-09-01 |
 | [5.1.8.4](5.1.8.4%20Accordo%20intercantonale%20sul%20riconoscimento%20dei%20diplomi%20scolastici%20e%20professionali.md) | Accordo intercantonale del 18 febbraio 1993 sul riconoscimento dei diplomi scolastici e professionali |  | 1995-01-01 | 2008-01-01 |
 | [5.1.8.4.1](5.1.8.4.1%20Decreto%20legislativo%20concernente%20l%E2%80%99adesione%20del%20Canton%20Ticino%20all%E2%80%99Accordo%20intercantonale%E2%80%A6.md) | Decreto legislativo concernente l’adesione del Canton Ticino all’Accordo intercantonale del 18 febbraio 1993 sul riconoscimento dei diplomi scolastici e professionali |  | 1995-03-17 | 2007-03-23 |
+| [5.1.8.4.10](5.1.8.4.10%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20d%27insegnamento%20per%20le%20scuole%20di%20maturit%C3%A0.md) | Regolamento concernente il riconoscimento dei diplomi d'insegnamento per le scuole di maturità |  | 2008-04-01 | 2008-04-01 |
 | [5.1.8.4.2](5.1.8.4.2%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20d%E2%80%99insegnamento%20per%20le%20scuole%20di%20maturit%C3%A0.md) | Regolamento concernente il riconoscimento dei diplomi d’insegnamento per le scuole di maturità |  | 2006-01-01 | 2006-01-01 |
 | [5.1.8.4.3](5.1.8.4.3%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20in%20pedagogia.md) | Regolamento concernente il riconoscimento dei diplomi in pedagogia |  | 2004-04-01 | 2004-04-01 |
 | [5.1.8.4.3](5.1.8.4.3%20Regolamento%20concernente%20il%20riconoscimento%20dell%E2%80%99attestato%20di%20maturit%C3%A0%E2%80%A6%20%28Regolamento%20Passerella%29%20%282004%29.md) | Regolamento concernente il riconoscimento dell’attestato di maturità professionale per l’ammissione alle scuole universitarie | Regolamento Passerella | 2004-04-01 | - |
