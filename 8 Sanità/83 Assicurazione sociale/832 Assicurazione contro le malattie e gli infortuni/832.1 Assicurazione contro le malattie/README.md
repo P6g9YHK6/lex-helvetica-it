@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [832.103](832.103%20Ordinanza%20che%20limita%20il%20numero%20di%20fornitori%20di%20prestazioni%20ammessi%20ad%20esercitare%20la%20propria%E2%80%A6%20%28OLNF%29.md) | Ordinanza del 3 luglio 2002 che limita il numero di fornitori di prestazioni ammessi ad esercitare la propria attività a carico dell'assicurazione obbligatoria contro le malattie (OLNF) | OLNF | 2002-07-04 | 2006-05-10 ([RU 2006 1727](https://fedlex.data.admin.ch/eli/oc/2006/270)) |
 | [832.104](832.104%20Ordinanza%20sul%20calcolo%20dei%20costi%20e%20la%20registrazione%20delle%20prestazioni%20da%20parte%20degli%20ospedali%E2%80%A6%20%28OCPre%29.md) | Ordinanza sul calcolo dei costi e la registrazione delle prestazioni da parte degli ospedali e delle case di cura nell’assicurazione malattie (OCPre) | OCPre | 2003-01-01 | 2003-01-01 ([RU 2002 2835](https://fedlex.data.admin.ch/eli/oc/2002/418)) |
 | [832.105](832.105%20Ordinanza%20sulla%20tessera%20d%27assicurato%20per%20l%27assicurazione%20obbligatoria%20delle%20cure%E2%80%A6%20%28OTeA%29.md) | Ordinanza del 14 febbraio 2007 sulla tessera d'assicurato per l'assicurazione obbligatoria delle cure medico-sanitarie (OTeA) | OTeA | 2007-03-01 | 2007-12-01 ([RU 2007 5271](https://fedlex.data.admin.ch/eli/oc/2007/748)) |
+| [832.105.1](832.105.1%20Ordinanza%20del%20DFI%20concernente%20i%20requisiti%20tecnici%20e%20grafici%20della%20tessera%20d%27assicurato%E2%80%A6%20%28OTeA-DFI%29.md) | Ordinanza del DFI del 20 marzo 2008 concernente i requisiti tecnici e grafici della tessera d'assicurato per l'assicurazione obbligatoria delle cure medico-sanitarie (OTeA-DFI) | OTeA-DFI | 2008-04-01 | 2008-04-01 ([RU 2008 1555](https://fedlex.data.admin.ch/eli/oc/2008/228)) |
 | [832.112.1](832.112.1%20Ordinanza%20sulla%20compensazione%20dei%20rischi%20nell%27assicurazione%20malattie%20%28OCoR%29.md) | Ordinanza del 12 aprile 1995 sulla compensazione dei rischi nell'assicurazione malattie (OCoR) | OCoR | 1996-01-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [832.112.31](832.112.31%20Ordinanza%20del%20DFI%20sulle%20prestazioni%20dell%27assicurazione%20obbligatoria%E2%80%A6%20%28Ordinanza%20sulle%20prestazioni%2C%20OPre%29.md) | Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre) | OPre | 1996-01-01 | 2008-01-01 ([RU 2007 3581](https://fedlex.data.admin.ch/eli/oc/2007/440)) |
 | [832.112.4](832.112.4%20Ordinanza%20concernente%20il%20sussidio%20della%20Confederazione%20per%20la%20riduzione%20dei%20premi%E2%80%A6%20%28ORPM%29.md) | Ordinanza del 7 novembre 2007 concernente il sussidio della Confederazione per la riduzione dei premi nell'assicurazione malattie (ORPM) | ORPM | 2008-01-01 | 2008-01-01 ([RU 2007 6071](https://fedlex.data.admin.ch/eli/oc/2007/805)) |
