@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [311.100](311.100%20Legge%20di%20procedura%20per%20le%20contravvenzioni.md) | Legge di procedura per le contravvenzioni |  | 2003-01-01 | 2007-01-01 |
+| [311.100](311.100%20Legge%20di%20procedura%20per%20le%20contravvenzioni.md) | Legge di procedura per le contravvenzioni |  | 2003-01-01 | 2008-04-11 |
