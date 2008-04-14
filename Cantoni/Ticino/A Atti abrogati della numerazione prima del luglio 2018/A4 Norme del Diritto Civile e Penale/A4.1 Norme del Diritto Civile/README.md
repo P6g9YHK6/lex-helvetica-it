@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
@@ -10,6 +10,4 @@
 |---|---|---|---|---|
 | [4.1.1.1.2](4.1.1.1.2%20Risoluzione%20sulla%20competenza%20dei%20segretari%20comunali%20nella%20stesura%20degli%20atti%20pubblici.md) | Risoluzione sulla competenza dei segretari comunali nella stesura degli atti pubblici |  | 1963-04-11 | 1963-04-11 |
 | [4.1.2.3](4.1.2.3%20Regolamento%20circa%20la%20sorveglianza%20sulle%20fondazioni%20e%20sugli%20istituti%20di%20previdenza%20professionale.md) | Regolamento circa la sorveglianza sulle fondazioni e sugli istituti di previdenza professionale |  | 2000-01-01 | 2000-01-01 |
-| [4.1.4.2](4.1.4.2%20Legge%20sulle%20tariffe%20per%20le%20operazioni%20nel%20Registro%20fondiario%20--%204.1.3.1.2-216.200.md) | Legge sulle tariffe per le operazioni nel Registro fondiario --> 4.1.3.1.2 / 216.200 |  | 2005-03-01 | 2007-01-01 |
-| [4.1.4.3](4.1.4.3%20Regolamento%20per%20la%20tenuta%20dei%20catastrini%20censuari%20ufficiali%20dei%20comuni%20con%20il%20regime%20del%20registro%E2%80%A6.md) | Regolamento per la tenuta dei catastrini censuari ufficiali dei comuni con il regime del registro fondiario provvisorio --> 4.1.3.1.3 / 216.120 |  | 2006-01-01 | 2006-01-01 |
 | [4.1.4.5](4.1.4.5%20Decreto%20legislativo%20concernente%20l%27esecuzione%20della%20misurazione%20ufficiale%20del%20Cantone%20Ticino%2C%20secondo%E2%80%A6.md) | Decreto legislativo concernente l'esecuzione della misurazione ufficiale del Cantone Ticino, secondo il nuovo ordinamento federale (MU93) e lo stanziamento di un credito di fr. 1'000'000.-- per la realizzazione di una prima tappa di lavori |  | 2006-01-10 | 2006-01-10 |
