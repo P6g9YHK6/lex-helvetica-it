@@ -2,10 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.444.1](0.444.1%20Convenzione%20concernente%20le%20misure%20da%20adottare%20per%20interdire%20e%20impedire%20l%27illecita%20importazione%E2%80%A6%20%281970%29.md) | Convenzione del 14 novembre 1970 concernente le misure da adottare per interdire e impedire l'illecita importazione, esportazione e trasferimento di proprietà dei beni culturali |  | 2004-01-03 | 2008-02-06 ([RU 2008 661](https://fedlex.data.admin.ch/eli/oc/2008/161)) |
+| [0.444.145.41](0.444.145.41%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Italiana%20sull%27importazione%20e%20il%20rimpatrio%20di%20beni%E2%80%A6%20%28con%20all.%29.md) | Accordo del 20 ottobre 2006 tra il Consiglio federale svizzero e il Governo della Repubblica Italiana sull'importazione e il rimpatrio di beni culturali (con all.) |  | 2008-04-27 | 2008-04-27 ([RU 2008 2023](https://fedlex.data.admin.ch/eli/oc/2008/287)) |
