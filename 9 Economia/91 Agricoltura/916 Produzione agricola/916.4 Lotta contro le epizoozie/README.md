@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -12,7 +12,6 @@
 | [916.401](916.401%20Ordinanza%20sulle%20epizoozie%20%28OFE%29.md) | Ordinanza del 27 giugno 1995 sulle epizoozie (OFE) | OFE | 1995-09-01 | 2008-04-01 ([RU 2008 1189](https://fedlex.data.admin.ch/eli/oc/2008/214)) |
 | [916.402](916.402%20Ordinanza%20concernente%20la%20formazione%2C%20il%20perfezionamento%20e%20l%27aggiornamento%20delle%20persone%20impiegate%E2%80%A6.md) | Ordinanza del 24 gennaio 2007 concernente la formazione, il perfezionamento e l'aggiornamento delle persone impiegate nel Servizio veterinario pubblico |  | 2007-04-01 | 2007-04-01 ([RU 2007 561](https://fedlex.data.admin.ch/eli/oc/2007/113)) |
 | [916.403.1](916.403.1%20Ordinanza%20che%20istituisce%20misure%20preventive%20destinate%20a%20impedire%20l%27introduzione%20della%20peste%20aviaria%E2%80%A6.md) | Ordinanza del 28 settembre 2007 che istituisce misure preventive destinate a impedire l'introduzione della peste aviaria in Svizzera |  | 2007-10-15 | 2007-10-15 ([RU 2007 4547](https://fedlex.data.admin.ch/eli/oc/2007/642)) |
-| [916.403.11](916.403.11%20Ordinanza%20dell%27UFV%20%282-07%29%20sulla%20definizione%20delle%20zone%20a%20rischio%20elevato%20per%20l%27introduzione%E2%80%A6.md) | Ordinanza dell'UFV (2/07) del 28 settembre 2007 sulla definizione delle zone a rischio elevato per l'introduzione della peste aviaria classica in Svizzera |  | 2007-10-15 | 2007-10-15 ([RU 2007 4551](https://fedlex.data.admin.ch/eli/oc/2007/643)) |
 | [916.404](916.404%20Ordinanza%20concernente%20la%20banca%20dati%20sul%20traffico%20di%20animali%20%28Ordinanza%20BDTA%29.md) | Ordinanza del 23 novembre 2005 concernente la banca dati sul traffico di animali (Ordinanza BDTA) |  | 2006-01-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [916.404.2](916.404.2%20Ordinanza%20sugli%20emolumenti%20per%20il%20traffico%20di%20animali%20%28OEm-BDTA%29.md) | Ordinanza del 16 giugno 2006 sugli emolumenti per il traffico di animali (OEm-BDTA) | OEm-BDTA | 2006-08-01 | 2008-01-01 ([RU 2007 6437](https://fedlex.data.admin.ch/eli/oc/2007/842)) |
 | [916.405.4](916.405.4%20Ordinanza%20sull%27aiuto%20al%20Servizio%20consultivo%20e%20sanitario%20in%20materia%20di%20allevamento%20di%20piccoli%E2%80%A6%20%28OSSPR%29.md) | Ordinanza del 13 gennaio 1999 sull'aiuto al Servizio consultivo e sanitario in materia di allevamento di piccoli ruminanti (OSSPR) | OSSPR | 1999-02-01 | 2008-01-01 ([RU 2007 4525](https://fedlex.data.admin.ch/eli/oc/2007/637)) |
