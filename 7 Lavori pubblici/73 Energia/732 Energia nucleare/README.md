@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [732.1](732.1%20Legge%20federale%20sull%27energia%20nucleare%20%28LENu%29.md) | Legge federale del 21 marzo 2003 sull'energia nucleare (LENu) | LENu | 2005-01-01 | 2008-01-01 ([RU 2007 5635](https://fedlex.data.admin.ch/eli/oc/2007/775)) |
 | [732.11](732.11%20Ordinanza%20sull%27energia%20nucleare%20%28OENu%29.md) | Ordinanza del 10 dicembre 2004 sull'energia nucleare (OENu) | OENu | 2005-02-01 | 2007-05-01 ([RU 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
 | [732.112.1](732.112.1%20Ordinanza%20del%20DATEC%20sulle%20ipotesi%20di%20pericolo%20e%20le%20misure%20di%20sicurezza%20per%20impianti%20nucleari%E2%80%A6.md) | Ordinanza del DATEC del 16 aprile 2008 sulle ipotesi di pericolo e le misure di sicurezza per impianti nucleari e materiali nucleari |  | 2008-05-01 | 2008-05-01 ([RU 2008 1813](https://fedlex.data.admin.ch/eli/oc/2008/268)) |
+| [732.114.5](732.114.5%20Ordinanza%20del%20DATEC%20sulla%20metodica%20e%20le%20condizioni%20marginali%20per%20la%20verifica%20dei%20criteri%E2%80%A6.md) | Ordinanza del DATEC del 16 aprile 2008 sulla metodica e le condizioni marginali per la verifica dei criteri per la messa fuori servizio temporanea di centrali nucleari |  | 2008-05-01 | 2008-05-01 ([RU 2008 1817](https://fedlex.data.admin.ch/eli/oc/2008/269)) |
 | [732.12](732.12%20Ordinanza%20sull%27applicazione%20delle%20garanzie.md) | Ordinanza del 18 agosto 2004 sull'applicazione delle garanzie |  | 2005-02-01 | 2007-05-01 ([RU 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
 | [732.13](732.13%20Ordinanza%20concernente%20i%20recipienti%20e%20le%20tubazioni%2C%20negli%20impianti%20nucleari%2C%20classificati%20ai%20fini%E2%80%A6%20%28ORTN%29.md) | Ordinanza del 9 giugno 2006 concernente i recipienti e le tubazioni, negli impianti nucleari, classificati ai fini della sicurezza (ORTN) | ORTN | 2006-07-01 | 2006-07-01 ([RU 2006 2437](https://fedlex.data.admin.ch/eli/oc/2006/376)) |
 | [732.143.1](732.143.1%20Ordinanza%20sulle%20esigenze%20per%20il%20personale%20degli%20impianti%20nucleari%20%28OEPIN%29.md) | Ordinanza del 9 giugno 2006 sulle esigenze per il personale degli impianti nucleari (OEPIN) | OEPIN | 2006-07-01 | 2006-07-01 ([RU 2006 2451](https://fedlex.data.admin.ch/eli/oc/2006/377)) |
