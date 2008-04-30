@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -13,7 +13,8 @@
 | [350.035](350.035%20Concordato%20sull%27assistenza%20giudiziaria%20e%20la%20cooperazione%20intercantonale%20in%20materia%20penale.md) | Concordato sull'assistenza giudiziaria e la cooperazione intercantonale in materia penale |  | 1996-08-06 | 1996-08-06 |
 | [350.050](350.050%20Ordinanza%20sull%27organizzazione%20e%20la%20gestione%20della%20Procura%20pubblica.md) | Ordinanza sull'organizzazione e la gestione della Procura pubblica |  | 1998-10-27 | 2008-01-01 |
 | [350.070](350.070%20Ordinanza%20sulla%20cooperazione%20di%20medici%20al%20procedimento%20penale%20e%20sull%27accertamento%20delle%20cause%E2%80%A6.md) | Ordinanza sulla cooperazione di medici al procedimento penale e sull'accertamento delle cause di decessi fuori dell'ordinario |  | 1975-01-01 | 1975-01-01 |
-| [350.100](350.100%20Ordinanza%20concernente%20la%20riscossione%20di%20multe%20regolamentari%20sul%20posto.md) | Ordinanza concernente la riscossione di multe regolamentari sul posto |  | 1998-10-27 | 2008-03-01 |
+| [350.100](350.100%20Legge%20d%27applicazione%20del%20Codice%20di%20diritto%20processuale%20penale%20svizzero%20%28LACPP%29.md) | Legge d'applicazione del Codice di diritto processuale penale svizzero | LACPP | 2008-05-01 | 2008-05-01 |
+| [350.100](350.100%20Ordinanza%20concernente%20la%20riscossione%20di%20multe%20regolamentari%20sul%20posto%20%281998%29.md) | Ordinanza concernente la riscossione di multe regolamentari sul posto |  | 1998-10-27 | - |
 | [350.140](350.140%20Ordinanza%20sui%20certificati%20di%20buona%20condotta.md) | Ordinanza sui certificati di buona condotta |  | 1992-09-01 | 2007-04-01 |
 | [350.150](350.150%20Ordinanza%20relativa%20alla%20legislazione%20federale%20sui%20profili%20del%20DNA.md) | Ordinanza relativa alla legislazione federale sui profili del DNA |  | 2008-01-01 | 2008-01-01 |
 | [350.200](350.200%20Ordinanza%20sulle%20spese%20della%20procedura%20penale.md) | Ordinanza sulle spese della procedura penale |  | 2001-01-01 | 2001-01-01 |
