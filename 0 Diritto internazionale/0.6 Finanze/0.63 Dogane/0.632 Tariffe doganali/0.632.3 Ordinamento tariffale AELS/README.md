@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.632.31](0.632.31%20Convenzione%20istitutiva%20dell%27Associazione%20europea%20di%20libero%20scambio%20%28AELS%29.md) | Convenzione del 4 gennaio 1960 istitutiva dell'Associazione europea di libero scambio (AELS) (con allegati, Alto finale e Dichiarazioni) |  | 1960-05-03 | 2008-01-01 ([RU 2009 605](https://fedlex.data.admin.ch/eli/oc/2009/107)) |
+| [0.632.311.181](0.632.311.181%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20gli%20Stati%20della%20SACU%20%282006%29.md) | Accordo di libero scambio del 7 agosto 2006 tra gli Stati dell'AELS e gli Stati della SACU (con Allegati) |  | 2008-05-01 | 2008-05-01 ([RU 2008 2309](https://fedlex.data.admin.ch/eli/oc/2008/336)) |
 | [0.632.312.451](0.632.312.451%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20la%20Repubblica%20del%20Cile%20%282003%29.md) | Accordo di libero scambio del 26 giugno 2003 tra gli Stati dell'AELS e la Repubblica del Cile (con allegati) |  | 2004-12-01 | 2004-12-01 ([RU 2005 789](https://fedlex.data.admin.ch/eli/oc/2005/99)) |
 | [0.632.312.451.1](0.632.312.451.1%20Accordo%20aggiuntivo%20con%20la%20Repubblica%20del%20Cile%20relativo%20al%20commercio%20di%20prodotti%20agricoli%20%28con%20all.%29.md) | Accordo aggiuntivo del 26 giugno 2003 tra la Confederazione Svizzera e la Repubblica del Cile relativo al commercio di prodotti agricoli (con all.) |  | 2004-12-01 | 2004-12-01 ([RU 2005 787](https://fedlex.data.admin.ch/eli/oc/2005/98)) |
 | [0.632.312.811](0.632.312.811%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20la%20Repubblica%20di%20Corea%20%282005%29.md) | Accordo di libero scambio del 15 dicembre 2005 tra gli Stati dell'AELS e la Repubblica di Corea (con allegati e Prot. d'intesa) |  | 2006-09-01 | 2006-09-01 ([RU 2006 3731](https://fedlex.data.admin.ch/eli/oc/2006/571)) |
