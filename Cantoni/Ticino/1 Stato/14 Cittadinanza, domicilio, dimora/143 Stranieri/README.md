@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [143.100](143.100%20Legge%20di%20applicazione%20alla%20legislazione%20federale%20in%20materia%20di%20persone%20straniere%20%28LALSI%29.md) | Legge di applicazione alla legislazione federale in materia di persone straniere | LALSI | 2004-12-31 | 2004-12-31 |
+| [143.100](143.100%20Legge%20di%20applicazione%20alla%20legislazione%20federale%20in%20materia%20di%20persone%20straniere%20%28LALSI%29.md) | Legge di applicazione alla legislazione federale in materia di persone straniere | LALSI | 2004-12-31 | 2008-05-02 |
 | [143.110](143.110%20Regolamento%20della%20legge%20di%20applicazione%20alla%20legislazione%20federale%20in%20materia%E2%80%A6%20%28RLaLPS-CE-AELS%29.md) | Regolamento della legge di applicazione alla legislazione federale in materia di persone straniere dell’8 giugno 1998 concernente i cittadini CE-AELS e i cittadini di stati terzi beneficiari dell’accordo sulla libera circolazione delle persone | RLaLPS-CE/AELS | 2006-04-01 | 2007-12-07 |
 | [143.200](143.200%20Legge%20cantonale%20di%20applicazione%20alla%20legge%20federale%20concernente%20le%20misure%20coercitive%20in%20materia%E2%80%A6%20%28Lamc%29.md) | Legge cantonale di applicazione alla legge federale concernente le misure coercitive in materia di diritto degli stranieri | Lamc | 2002-07-30 | 2007-01-19 |
 | [143.210](143.210%20Regolamento%20della%20legge%20cantonale%20di%20applicazione%20alla%20legge%20federale%20concernente%20le%20misure%E2%80%A6%20%28RLAMC%29.md) | Regolamento della legge cantonale di applicazione alla legge federale concernente le misure coercitive in materia di diritto degli stranieri | RLAMC | 2004-05-07 | 2004-05-07 |
