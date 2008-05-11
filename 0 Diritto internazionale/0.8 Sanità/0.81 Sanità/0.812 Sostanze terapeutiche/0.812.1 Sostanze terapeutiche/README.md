@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [0.812.101.945.4](0.812.101.945.4%20Accordo%20con%20l%27Italia%20concernente%20il%20commercio%20dei%20medicinali%20%281936%29.md) | Accordo del 20 giugno 1936 tra la Svizzera e l'Italia concernente il commercio dei medicinali |  | 1939-05-01 | 1939-05-01 ([RU 55 464](https://fedlex.data.admin.ch/eli/oc/55/528_540_464)) |
 | [0.812.101.951.4](0.812.101.951.4%20Scambio%20di%20note%20con%20il%20Liechtenstein%20concernente%20la%20validit%C3%A0%20della%20legislazione%20svizzera%E2%80%A6%20%282001%29.md) | Scambio di note dell' 11 dicembre 2001 tra la Svizzera e il Liechtenstein concernente la validità della legislazione svizzera per gli agenti terapeutici nel Liechtenstein |  | 2002-01-01 | 2006-06-01 ([RU 2006 2729](https://fedlex.data.admin.ch/eli/oc/2006/421)) |
 | [0.812.101.951.41](0.812.101.951.41%20Accordo%20complementare%20allo%20scambio%20di%20note%20sull%27applicazione%20nel%20Liechtenstein%E2%80%A6%20%282006%29.md) | Accordo complementare del 23 maggio 2006 allo scambio di note dell'11 dicembre 2001 sull'applicazione nel Liechtenstein della legislazione svizzera sugli agenti terapeutici, relativo all'omologazione di medicamenti contenenti nuove sostanze attive |  | 2006-06-01 | 2006-06-01 ([RU 2006 2729](https://fedlex.data.admin.ch/eli/oc/2006/421)) |
+| [0.812.101.968.9](0.812.101.968.9%20Memorandum%20d%27intesa%20tra%20il%20Dipartimento%20federale%20dell%27interno%2C%20in%20nome%20del%20Consiglio%20federale%E2%80%A6%20%282008%29.md) | Memorandum d'intesa del 12 maggio 2008 tra il Dipartimento federale dell'interno, in nome del Consiglio federale della Confederazione Svizzera, da un lato, e la Health Sciences Authority della Repubblica di Singapore, dall'altro, concernente gli agenti terapeutici |  | 2008-05-12 | 2008-05-12 ([RU 2008 3423](https://fedlex.data.admin.ch/eli/oc/2008/444)) |
 | [0.812.121](0.812.121%20Convenzione%20unica%20sugli%20stupefacenti%20del%201961%20nella%20versione%20modificata%20dal%20Protocollo%E2%80%A6%20%28con%20tavole%29.md) | Convenzione unica sugli stupefacenti del 1961 nella versione modificata dal Protocollo di emendamenti del 25 marzo 1972 della Convenzione unica sugli stupefacenti del 1961 (con tavole) |  | 1996-05-22 | 2007-04-17 ([RU 2007 3763](https://fedlex.data.admin.ch/eli/oc/2007/485)) |
 | [0.812.121.0](0.812.121.0%20Convenzione%20unica%20sugli%20stupefacenti%20del%201961%2C%20conchiusa%20il%2030%20marzo%201961%20%281961%29.md) | Convenzione unica sugli stupefacenti del 1961, conchiusa il 30 marzo 1961 |  | 1970-02-22 | 2004-03-15 ([RU 2004 3407](https://fedlex.data.admin.ch/eli/oc/2004/442)) |
 | [0.812.121.01](0.812.121.01%20Protocollo%20di%20emendamenti%20della%20Convenzione%20unica%20sugli%20stupefacenti%20del%201961%20%281972%29.md) | Protocollo di emendamenti del 25 marzo 1972 della Convenzione unica sugli stupefacenti del 1961 |  | 1996-05-22 | 2004-04-15 ([RU 2004 3413](https://fedlex.data.admin.ch/eli/oc/2004/443)) |
