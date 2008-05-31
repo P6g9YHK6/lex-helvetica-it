@@ -2,8 +2,8 @@
 sr: "362"
 title: "Decreto federale del 17 dicembre 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l'UE per l'associazione della Svizzera alla normativa di Schengen e Dublino"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/112"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/112/20080301/it"
-version_date: "2008-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/112/20080601/it"
+version_date: "2008-06-01"
 type: "Decreti federali che sottostanno a referendum facoltativo (trattati)"
 adopted: "2004-12-17"
 in_force_since: "2008-03-01"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Decreto federale che approva e traspone nel diritto svizzero gli accordi bilaterali con l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino 
 
-del 17 dicembre 2004 (Stato 1° marzo 2008)
+del 17 dicembre 2004 (Stato 1° giugno 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -61,7 +61,7 @@ Le leggi federali qui appresso sono modificate come segue:
 
 ## degli stranieri
 
-Modifica priva d'oggetto. Vedi ora la legge federale del 16 dicembre 2005[^degli_stranieri-1] sugli stranieri, in particolare l'articolo 127.
+Modifica priva d’oggetto. Vedi ora la legge federale del 16 dicembre 2005[^degli_stranieri-1] sugli stranieri, in particolare l’articolo 127.
 
 [^degli_stranieri-1]: RS 142.20 
 
@@ -102,7 +102,7 @@ Art. 99 cpv. 1
 
 <sup>4</sup> I dati trasmessi all’unità centrale sono distrutti automaticamente dieci anni dopo il rilevamento delle impronte digitali. L’Ufficio federale chiede all’unità centrale di distruggerli anzitempo non appena viene a conoscenza del fatto che uno Stato vincolato da un accordo di associazione alla normativa di Dublino ha nel frattempo concesso la cittadinanza a una persona i cui dati sono stati trasmessi dalla Svizzera alla banca dati Eurodac.
 
-[^art_102a-1]: Acc. del 26 ott. 2004 tra la Confederazione Svizzera e la Comunità europea sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in uno degli Stati membri o in Svizzera (RS 0.142.392.68); Prot. del … sulla partecipazione del Regno di Danimarca all’accordo di associazione alla normativa di Dublino (RS ...); Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.360.598.1). 
+[^art_102a-1]: Acc. del 26 ott. 2004 tra la Confederazione Svizzera e la Comunità europea sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in uno degli Stati membri o in Svizzera (RS 0.142.392.68); Prot. del … sulla partecipazione del Regno di Danimarca all’accordo di associazione alla normativa di Dublino (RS …); Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.360.598.1). 
 
 ### Art. 102b <a id="art-102b"></a>
 
@@ -176,11 +176,7 @@ Titolo prima dell’art. 117a
 
 ## Sezione 2: Disposizioni penali concernenti il capitolo 7 sezione 2
 
-### e. Cooperazione nell’ambito degli accordi di associazione alla normativa di Schengen. Competenza
-
-#### Parte nazionale del Sistema d’informazione Schengen
-
-##### Art. 117a Trattamento indebito di dati personali <a id="art-117a"></a>
+### Art. 117a Trattamento indebito di dati personali <a id="art-117a"></a>
 
 Chi, per uno scopo che non sia quello di determinare lo Stato competente per l’esame di una domanda d’asilo presentata da un cittadino di uno Stato terzo in uno Stato cui si applicano gli accordi di associazione a Dublino, tratta dati personali registrati in Eurodac è punito con la multa.
 
@@ -227,83 +223,24 @@ Art. 355 cpv. 3 lett. f e cpv. 7
 
 <sup>7</sup> Le autorità federali preposte a compiti doganali e di polizia di confine possono chiedere, mediante procedura di richiamo, se una persona è registrata presso gli uffici centrali, il servizio Interpol o i servizi Schengen.
 
-Art. 355a
+Art. 355c a 355e[^4_codice_penale19-3]
 
-Gli organi di polizia federali e cantonali eseguono le disposizioni contenute negli accordi di associazione alla normativa di Schengen[^4_codice_penale19-3] attenendosi alla legislazione nazionale.
-
-Art. 355b
-
-<sup>1</sup> L’Ufficio federale di polizia istituisce e gestisce la parte nazionale del Sistema d’informazione Schengen (N-SIS) avvalendosi della collaborazione di altre autorità federali e cantonali. Il N-SIS è un sistema informatizzato di elaborazione dei dati per memorizzare segnalazioni internazionali, che raccoglie dati relativi a persone, veicoli e altri oggetti ricercati.
-
-<sup>2</sup> Il N-SIS è uno strumento a disposizione di uffici federali e cantonali per adempiere i seguenti compiti legali:
-
-- a. arrestare una persona o, se ciò non è possibile, individuarne la dimora per avviare un’istruzione penale, eseguire una pena oppure una misura o procedere all’estradizione; b. ordinare e controllare divieti e restrizioni di entrata nei confronti di persone che non sono cittadini di uno Stato vincolato da un accordo di associazione alla normativa di Schengen[^4_codice_penale19-4];
-- c. individuare la dimora di persone scomparse;
-- d. trattenere e prendere in custodia una persona per garantirne l’incolumità, per applicarle misure tutorie, ricoverarla a scopo di assistenza o per prevenire minacce;
-- e. individuare il domicilio o la dimora di testimoni nonché di persone accusate, imputate o condannate nell’ambito o a conclusione di un procedimento penale;
-- f. procedere alla sorveglianza discreta o al controllo mirato di persone e veicoli per avviare un procedimento penale o prevenire minacce per la pubblica sicurezza;
-- g. ricercare veicoli e altri oggetti perduti o rubati.
-
-<sup>3</sup> I seguenti uffici possono comunicare segnalazioni da inserire nel N-SIS per svolgere i compiti di cui al capoverso 2:
-
-- a. Ufficio federale di polizia;
-- b. Ministero pubblico della Confederazione;
-- c. Ufficio federale di giustizia;
-- d. autorità di polizia e di perseguimento penale dei Cantoni;
-- e. autorità preposte all’esecuzione delle pene;
-- f. autorità della giustizia militare;
-- g. Ufficio federale della migrazione;
-- h. rappresentanze svizzere all’estero;
-- i. autorità cantonali e comunali competenti in materia di stranieri;
-- j. altre autorità cantonali designate per ordinanza dal Consiglio federale e incaricate di svolgere i compiti di cui al capoverso 2 lettere c e d.
-
-<sup>4</sup> I seguenti uffici possono richiamare dati dal N-SIS, mediante pro-cedura informatizzata, per svolgere i compiti di cui al capoverso 2:
-
-- a. Ufficio federale di polizia, Ministero pubblico della Confederazione, Ufficio federale di giustizia, autorità di polizia e di perseguimento penale dei Cantoni nonché autorità doganali e di confine;
-- b. Ufficio federale della migrazione, rappresentanze svizzere all’estero nonché autorità cantonali e comunali competenti in materia di stranieri, nella misura in cui necessitano di tali dati per controllare le segnalazioni di cui al capoverso 2 lettera b.
-
-<sup>5</sup> I dati del N-SIS possono essere richiamati tramite un’interfaccia in comune utilizzando altri sistemi d’informazione della polizia, nella misura in cui gli utenti dispongano delle autorizzazioni del caso.
-
-<sup>6</sup> Per quanto necessario, i dati contenuti in RIPOL e nel registro centrale degli stranieri (RCS) possono essere trasferiti nel N-SIS per via informatizzata.
-
-<sup>7</sup> Basandosi sugli accordi di associazione alla normativa di Schengen, il Consiglio federale disciplina:
-
-- a. il diritto d’accesso per il trattamento delle varie categorie di dati;
-- b. la durata di conservazione dei dati, la sicurezza dei dati e la collaborazione con altre autorità federali e i Cantoni;
-- c. quali autorità di cui al capoverso 3 sono autorizzate a inserire direttamente nel N-SIS determinate categorie di dati;
-- d. a quali autorità e terzi cui possono, in casi specifici, essere comunicati dati;
-- e. i diritti delle persone interessate, in particolare quello di ottenere informazioni nonché di poter consultare, far rettificare o distruggere i dati che le riguardano;
-- f. l’obbligo di comunicare a posteriori alle persone interessate che le segnalazioni nel N-SIS giusta il capoverso 3 sono state distrutte, se:
-- 1. tali persone non hanno potuto rendersi conto dell’inserimento delle segnalazioni nel N-SIS;
-- 2. non vi si oppongono interessi preponderanti inerenti al procedimento penale o di terzi; e
-- 3. la comunicazione a posteriori non richiede mezzi sproporzionati;
-- g. la responsabilità degli organi federali e cantonali in materia di protezione dei dati.
-
-<sup>8</sup> Per quanto attiene ai diritti di cui al capoverso 7 lettere e ed f, sono fatti salvi l’articolo 18 della legge federale del 21 marzo 1997[^4_codice_penale19-5] sulle misure per la salvaguardia della sicurezza interna e l’articolo 14 della legge federale del 7 ottobre 1994[^4_codice_penale19-6] sugli Uffici centrali di polizia giudiziaria della Confederazione.
-
-Art. 355c
-
-<sup>1</sup> Presso l’Ufficio federale di polizia è istituito un servizio centrale Ufficio SIRENE (ufficio SIRENE[^4_codice_penale19-7] responsabile del N-SIS.
-
-<sup>2</sup> L’ufficio SIRENE è il centro di contatto, di coordinamento e di consultazione per lo scambio di informazioni relative alle segnalazioni inserite nel SIS. L’ufficio esamina l’ammissibilità formale delle segnalazioni nazionali e estere presenti nel SIS.
+…[^4_codice_penale19-4]
 
 [^4_codice_penale19-1]: RS 311.0 
 [^4_codice_penale19-2]: Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.360.268.1); Acc. del 20 apr. 2005 tra la Confederazione Svizzera e il Regno di Danimarca riguardante la costituzione di diritti e di doveri tra i due Stati in vista della cooperazione Schengen (RS 0.360.314.1); Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.360.598.1). 
-[^4_codice_penale19-3]: Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.360.268.1); Acc. del 20 apr. 2005 tra la Confederazione Svizzera e il Regno di Danimarca riguardante la costituzione di diritti e di doveri tra i due Stati in vista della cooperazione Schengen (RS 0.360.314.1); Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.360.598.1). 
-[^4_codice_penale19-4]: Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.360.268.1); Acc. del 20 apr. 2005 tra la Confederazione Svizzera e il Regno di Danimarca riguardante la costituzione di diritti e di doveri tra i due Stati in vista della cooperazione Schengen (RS 0.360.314.1); Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.360.598.1). 
-[^4_codice_penale19-5]: RS 120 
-[^4_codice_penale19-6]: RS 360 
-[^4_codice_penale19-7]: Supplementary Information REquest at the National Entry (richieste di informazioni supplementari presso il servizio nazionale). 
+[^4_codice_penale19-3]: RU 2008 2179 
+[^4_codice_penale19-4]: Le modifiche qui appresso sono inserite nel Codice menzionato. 
 
-### 5. Legge federale del 13 dicembre 1996[^5_legge_federale_del_13_dicembre_199626_-1] sul materiale bellico
+### 5. Legge federale del 13 dicembre 1996[^5_legge_federale_del_13_dicembre_199623_-1] sul materiale bellico
 
 Art. 17 cpv. 3<sup>bis</sup>
 
 <sup>3bis</sup> Esso può prevedere per l’esportazione e il transito da o verso determinati Paesi procedure agevolate per l’ottenimento dell’autorizzazione o eccezioni all’obbligo dell’autorizzazione.
 
-[^5_legge_federale_del_13_dicembre_199626_-1]: RS 514.51 
+[^5_legge_federale_del_13_dicembre_199623_-1]: RS 514.51 
 
-### 6. Legge del 20 giugno 1997[^6_legge_del_20_giugno_199727_sulle_armi-1] sulle armi
+### 6. Legge del 20 giugno 1997[^6_legge_del_20_giugno_199724_sulle_armi-1] sulle armi
 
 Art. 1 cpv. 2 frase introduttiva
 
@@ -315,7 +252,9 @@ Art. 4 cpv. 1 lett. a e 4
 
 - a. dispositivi che permettono di lanciare proiettili mediante una carica pro-pulsiva e che possono essere portati e utilizzati da una sola persona od oggetti che possono essere modificati in tali dispositivi (armi da fuoco);
 
-<sup>4</sup> Per munizione s’intende il materiale esplosivo con carica propulsiva la cui energia liberata mediante accensione in un’arma da fuoco è trasferita a un proiettile. Art. 5 rubrica e cpv. 1 lett. a, cpv. 1<sup>bis</sup>, 1<sup>ter</sup>e 6
+<sup>4</sup> Per munizione s’intende il materiale esplosivo con carica propulsiva la cui energia liberata mediante accensione in un’arma da fuoco è trasferita a un proiettile.
+
+Art. 5 rubrica e cpv. 1 lett. a, cpv. 1<sup>bis</sup>, 1<sup>ter</sup>e 6
 
 Divieti in materia di armi e parti essenziali di armi
 
@@ -329,7 +268,7 @@ Divieti in materia di armi e parti essenziali di armi
 
 <sup>6</sup> Abrogato
 
-[^6_legge_del_20_giugno_199727_sulle_armi-1]: RS 514.54 
+[^6_legge_del_20_giugno_199724_sulle_armi-1]: RS 514.54 
 
 #### Art. 6 Restrizioni relative a taluni dispositivi e alle munizioni speciali <a id="art-6"></a>
 
@@ -348,7 +287,9 @@ Il Consiglio federale può vietare o assoggettare a condizioni specifiche:
 
 <sup>1</sup> Alle persone domiciliate all’estero l’autorizzazione eccezionale per l’acquisto di un’arma da fuoco o di una parte essenziale di arma secondo l’articolo 5 può essere rilasciata soltanto se presentano un’attestazione ufficiale dello Stato di domicilio, in base alla quale sono legittimate all’acquisto dell’oggetto in questione.
 
-<sup>2</sup> Se l’autenticità dell’attestazione è dubbia o se l’attestazione non può essere pro-dotta, il Cantone trasmette i documenti all’Ufficio centrale. Quest’ultimo verifica l’attestazione o può eventualmente rilasciarne una. Titolo prima dell’art. 8
+<sup>2</sup> Se l’autenticità dell’attestazione è dubbia o se l’attestazione non può essere pro-dotta, il Cantone trasmette i documenti all’Ufficio centrale. Quest’ultimo verifica l’attestazione o può eventualmente rilasciarne una.
+
+Titolo prima dell’art. 8
 
 ## Capitolo 2: Acquisto e possesso di armi e di parti essenziali di armi Sezione 1: Acquisto di armi e di parti essenziali di armi 
 
@@ -413,7 +354,8 @@ Chi aliena un’arma o una parte essenziale di arma deve inviare, entro 30 giorn
 
 - a. cognome, nome, data di nascita, indirizzo e firma della persona che aliena l’arma o la parte essenziale di arma;
 - b. cognome, nome, data di nascita, indirizzo e firma della persona che acquista l’arma o la parte essenziale di arma;
-- c. tipo, fabbricante, designazione, numero dell’arma, nonché data e luogo dell’alienazione; d. un’indicazione sul trattamento di dati in relazione con il contratto (art. 32f cpv. 2), se sono alienate armi da fuoco.
+- c. tipo, fabbricante, designazione, numero dell’arma, nonché data e luogo dell’alienazione;
+- d. un’indicazione sul trattamento di dati in relazione con il contratto (art. 32f cpv. 2), se sono alienate armi da fuoco.
 
 <sup>3</sup> Chi aliena armi da fuoco deve inviare al servizio di comunicazione (art. 38a) una copia del contratto, entro 30 giorni dalla stipulazione. I Cantoni possono prevedere anche altre forme appropriate di comunicazione.
 
@@ -431,9 +373,7 @@ Art. 12
 
 Art. 13 e 14
 
-Abrogati
-
-Titolo prima dell’art. 15
+Abrogati Titolo prima dell’art. 15
 
 ## Capitolo 3: Acquisto e possesso di munizioni ed elementi di munizioni
 
@@ -463,9 +403,7 @@ Art. 16 cpv. 1
 
 <sup>2</sup> Le armi da fuoco o le loro parti essenziali importate in Svizzera devono essere munite ciascuna di un proprio contrassegno. Il Consiglio federale può disporre che le armi da fuoco non contrassegnate possano essere importate per un anno al massimo.
 
-<sup>3</sup> Il contrassegno deve essere apposto in modo tale da non poter essere né cancellato né modificato senza mezzi meccanici.
-
-Art. 20 cpv. 1
+<sup>3</sup> Il contrassegno deve essere apposto in modo tale da non poter essere né cancellato né modificato senza mezzi meccanici. Art. 20 cpv. 1
 
 <sup>1</sup> È vietato modificare armi da fuoco semiautomatiche in armi da fuoco per il tiro a raffica, modificare i numeri di controllo delle armi nonché accorciare armi da fuoco portatili.
 
@@ -479,7 +417,9 @@ Art. 20 cpv. 1
 
 - a. una volta scaduto il termine di conservazione;
 - b. dopo la cessazione dell’attività professionale; o
-- c. dopo la revoca o il ritiro della patente di commercio di armi. Art. 22a cpv. 2
+- c. dopo la revoca o il ritiro della patente di commercio di armi.
+
+Art. 22a cpv. 2
 
 <sup>2</sup> Sono fatti salvi gli articoli 22b, 23, 25a e 25b.
 
@@ -527,8 +467,9 @@ Abrogato
 
 Obbligo di comunicazione delle autorità cantonali e del servizio di comunicazione
 
-Le competenti autorità cantonali e il servizio di comunicazione trasmettono all’Ufficio centrale le informazioni di cui dispongono: a. sull’identità delle persone senza permesso di domicilio in Svizzera che hanno acquistato in Svizzera un’arma o una parte essenziale di arma;
+Le competenti autorità cantonali e il servizio di comunicazione trasmettono all’Ufficio centrale le informazioni di cui dispongono:
 
+- a. sull’identità delle persone senza permesso di domicilio in Svizzera che hanno acquistato in Svizzera un’arma o una parte essenziale di arma;
 - b. sull’identità delle persone con domicilio in un altro Stato vincolato da un accordo di associazione alla normativa di Schengen[^art_32a-1] che hanno acquistato in Svizzera un’arma o una parte essenziale di arma;
 - c. sulle armi o parti essenziali di armi acquistate.
 
@@ -604,9 +545,7 @@ Il diritto d’accesso è retto dall’articolo 8 della legge federale del 19 gi
 
 Legittimazione a ricorrere dell’Incaricato federale della protezione dei dati
 
-L’Incaricato federale della protezione dei dati è legittimato a ricorrere contro le decisioni ai sensi dell’articolo 27 capoverso 5 LPD[^art_32i-1] e contro le decisioni dell’auto-rità di ricorso.
-
-Art. 33 cpv. 1 lett. a ed f e cpv. 3 lett. a
+L’Incaricato federale della protezione dei dati è legittimato a ricorrere contro le decisioni ai sensi dell’articolo 27 capoverso 5 LPD[^art_32i-1] e contro le decisioni dell’auto-rità di ricorso. Art. 33 cpv. 1 lett. a ed f e cpv. 3 lett. a
 
 <sup>1</sup> È punito con la detenzione o con la multa chiunque intenzionalmente:
 
@@ -641,7 +580,9 @@ f<sup>ter</sup>. in quanto viaggiatore proveniente da uno Stato vincolato da un 
 
 Art. 39 cpv. 2 frase introduttiva e lett. c
 
-<sup>2</sup> All’Ufficio centrale competono, oltre ai compiti inerenti al suo mandato secondo gli articoli 9a capoverso 2, 22b, 24 capoverso 5, 25 capoverso 3 e 32c, segnatamente i compiti di: c. assicurare lo scambio di informazioni con gli Stati vincolati da un accordo di associazione alla normativa di Schengen[^art_38a-1].
+<sup>2</sup> All’Ufficio centrale competono, oltre ai compiti inerenti al suo mandato secondo gli articoli 9a capoverso 2, 22b, 24 capoverso 5, 25 capoverso 3 e 32c, segnatamente i compiti di:
+
+- c. assicurare lo scambio di informazioni con gli Stati vincolati da un accordo di associazione alla normativa di Schengen[^art_38a-1].
 
 Art. 40 cpv. 3 secondo periodo
 
@@ -658,17 +599,17 @@ Art. 40 cpv. 3 secondo periodo
 - a. le armi da fuoco o le parti essenziali di armi acquistate precedentemente presso una persona titolare della patente di commercio di armi;
 - b. le armi da fuoco d’ordinanza cedute precedentemente in proprietà dall’amministrazione militare.
 
-### 7. Legge federale del 14 dicembre 1990[^7_legge_federale_del_14_dicembre_199039_-1] sull’imposta federale diretta
+### 7. Legge federale del 14 dicembre 1990[^7_legge_federale_del_14_dicembre_199036_-1] sull’imposta federale diretta
 
 Art. 182 cpv. 1 e 2
 
 …
 
-[^7_legge_federale_del_14_dicembre_199039_-1]: RS 642.11. La modifica qui appresso é inserita nella L menzionata. 
+[^7_legge_federale_del_14_dicembre_199036_-1]: RS 642.11. La modifica qui appresso é inserita nella L menzionata. 
 
-### 8. Legge federale del 14 dicembre 1990[^8_legge_federale_del_14_dicembre_199040_-1] sull’armonizzazione delle imposte
+### 8. Legge federale del 14 dicembre 1990[^8_legge_federale_del_14_dicembre_199037_-1] sull’armonizzazione delle imposte
 
-[^8_legge_federale_del_14_dicembre_199040_-1]: RS 642.14. La modifica qui appresso é inserita nella L menzionata. 
+[^8_legge_federale_del_14_dicembre_199037_-1]: RS 642.14. La modifica qui appresso é inserita nella L menzionata. 
 
 ## dirette dei Cantoni e dei Comuni
 
@@ -676,13 +617,13 @@ Art. 57<sup>bis</sup>
 
 …
 
-### 9. Legge federale del 3 ottobre 1951[^9_legge_federale_del_3_ottobre_195141_su-1] sugli stupefacenti
+### 9. Legge federale del 3 ottobre 1951[^9_legge_federale_del_3_ottobre_195138_su-1] sugli stupefacenti
 
 Art. 5 cpv. 1<sup>bis</sup>
 
 <sup>1bis</sup> Il Consiglio federale può prevedere disposizioni speciali per l’importazione e l’esportazione di stupefacenti da parte di viaggiatori malati. L’Istituto può trattare dati personali degni di particolare protezione in relazione con l’importazione e l’esportazione di stupefacenti da parte di viaggiatori malati, qualora ciò sia necessario in base a convenzioni internazionali.
 
-[^9_legge_federale_del_3_ottobre_195141_su-1]: RS 812.121 
+[^9_legge_federale_del_3_ottobre_195138_su-1]: RS 812.121 
 
 ## Capitolo 3a: Protezione dei dati nell’ambito degli accordi di associazione alla normativa di Schengen 
 
