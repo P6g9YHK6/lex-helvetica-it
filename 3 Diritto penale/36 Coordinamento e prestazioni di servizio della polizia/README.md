@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [361.2](361.2%20Ordinanza%20sul%20sistema%20informatizzato%20di%20gestione%20e%20indice%20informatizzato%20delle%20persone%E2%80%A6%20%28Ordinanza%20IPAS%29.md) | Ordinanza del 21 novembre 2001 sul sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli dell'Ufficio federale di polizia (Ordinanza IPAS) |  | 2002-01-01 | 2006-04-01 ([RU 2006 945](https://fedlex.data.admin.ch/eli/oc/2006/170)) |
 | [361.3](361.3%20Ordinanza%20sul%20trattamento%20dei%20dati%20segnaletici%20di%20natura%20biometrica.md) | Ordinanza del 21 novembre 2001 sul trattamento dei dati segnaletici di natura biometrica |  | 2002-01-01 | 2008-01-01 ([RU 2007 5627](https://fedlex.data.admin.ch/eli/oc/2007/773)) |
 | [362](362%20Decreto%20federale%20che%20approva%20e%20traspone%20nel%20diritto%20svizzero%20gli%20accordi%20bilaterali%20con%20l%27UE%E2%80%A6.md) | Decreto federale del 17 dicembre 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l'UE per l'associazione della Svizzera alla normativa di Schengen e Dublino |  | 2008-03-01 | 2008-06-01 ([RU 2008 2179](https://fedlex.data.admin.ch/eli/oc/2008/318)) |
+| [362.0](362.0%20Ordinanza%20sulla%20parte%20nazionale%20del%20Sistema%20d%27informazione%20di%20Schengen%20%28N-SIS%29%E2%80%A6%20%28Ordinanza%20N-SIS%29.md) | Ordinanza del 7 maggio 2008 sulla parte nazionale del Sistema d'informazione di Schengen (N-SIS) e sull'ufficio SIRENE (Ordinanza N-SIS) |  | 2008-06-01 | 2008-06-01 ([RU 2008 2229](https://fedlex.data.admin.ch/eli/oc/2008/325)) |
 | [363](363%20Legge%20federale%20sull%27utilizzo%20di%20profili%20del%20DNA%20nel%20procedimento%20penale%E2%80%A6%20%28Legge%20sui%20profili%20del%20DNA%29.md) | Legge federale del 20 giugno 2003 sull'utilizzo di profili del DNA nel procedimento penale e per l'identificazione di persone sconosciute o scomparse (Legge sui profili del DNA) |  | 2005-01-01 | 2005-01-01 ([RU 2004 5269](https://fedlex.data.admin.ch/eli/oc/2004/811)) |
 | [363.1](363.1%20Ordinanza%20sull%27utilizzo%20di%20profili%20del%20DNA%20nel%20procedimento%20penale%E2%80%A6%20%28Ordinanza%20sui%20profili%20del%20DNA%29.md) | Ordinanza del 3 dicembre 2004 sull'utilizzo di profili del DNA nel procedimento penale e per l'identificazione di persone sconosciute o scomparse (Ordinanza sui profili del DNA) |  | 2005-01-01 | 2007-04-01 ([RU 2007 669](https://fedlex.data.admin.ch/eli/oc/2007/134)) |
 | [363.11](363.11%20Ordinanza%20del%20DFGP%20sulle%20prestazioni%20e%20le%20caratteristiche%20qualitative%20per%20i%20laboratori%20di%20analisi%E2%80%A6.md) | Ordinanza del DFGP del 29 giugno 2005 sulle prestazioni e le caratteristiche qualitative per i laboratori di analisi forense del DNA (Ordinanza del DFGP sui laboratori di analisi del DNA) |  | 2005-08-01 | 2005-08-01 ([RU 2005 3341](https://fedlex.data.admin.ch/eli/oc/2005/486)) |
