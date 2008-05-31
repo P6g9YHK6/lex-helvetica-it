@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [916.40](916.40%20Legge%20sulle%20epizoozie%20%28LFE%29.md) | Legge del 1<sup>o</sup> luglio 1966 sulle epizoozie (LFE) | LFE | 1967-01-01 | 2008-06-01 ([RU 2008 2269](https://fedlex.data.admin.ch/eli/oc/2008/328)) |
 | [916.401](916.401%20Ordinanza%20sulle%20epizoozie%20%28OFE%29.md) | Ordinanza del 27 giugno 1995 sulle epizoozie (OFE) | OFE | 1995-09-01 | 2008-06-01 ([RU 2008 2275](https://fedlex.data.admin.ch/eli/oc/2008/329)) |
+| [916.401.348.2](916.401.348.2%20Ordinanza%20dell%27UFV%20concernente%20la%20vaccinazione%20contro%20la%20febbre%20catarrale%20ovina%20%28malattia%E2%80%A6.md) | Ordinanza dell'UFV del 23 maggio 2008 concernente la vaccinazione contro la febbre catarrale ovina (malattia della lingua blu) nel 2008 |  | 2008-06-01 | 2008-06-01 ([RU 2008 2303](https://fedlex.data.admin.ch/eli/oc/2008/335)) |
 | [916.402](916.402%20Ordinanza%20concernente%20la%20formazione%2C%20il%20perfezionamento%20e%20l%27aggiornamento%20delle%20persone%20impiegate%E2%80%A6.md) | Ordinanza del 24 gennaio 2007 concernente la formazione, il perfezionamento e l'aggiornamento delle persone impiegate nel Servizio veterinario pubblico |  | 2007-04-01 | 2007-04-01 ([RU 2007 561](https://fedlex.data.admin.ch/eli/oc/2007/113)) |
 | [916.403.1](916.403.1%20Ordinanza%20che%20istituisce%20misure%20preventive%20destinate%20a%20impedire%20l%27introduzione%20della%20peste%20aviaria%E2%80%A6.md) | Ordinanza del 28 settembre 2007 che istituisce misure preventive destinate a impedire l'introduzione della peste aviaria in Svizzera |  | 2007-10-15 | 2007-10-15 ([RU 2007 4547](https://fedlex.data.admin.ch/eli/oc/2007/642)) |
 | [916.404](916.404%20Ordinanza%20concernente%20la%20banca%20dati%20sul%20traffico%20di%20animali%20%28Ordinanza%20BDTA%29.md) | Ordinanza del 23 novembre 2005 concernente la banca dati sul traffico di animali (Ordinanza BDTA) |  | 2006-01-01 | 2008-06-01 ([RU 2008 2275](https://fedlex.data.admin.ch/eli/oc/2008/329)) |
