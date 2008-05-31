@@ -12,7 +12,7 @@
 | [170.100](170.100%20Legge%20sul%20Gran%20Consiglio%20%28LGC%29.md) | Legge sul Gran Consiglio | LGC | 2006-06-01 | 2008-01-01 |
 | [170.140](170.140%20Regolamento%20organico%20del%20Gran%20Consiglio%20%28ROGC%29.md) | Regolamento organico del Gran Consiglio | ROGC | 2006-06-01 | 2008-01-01 |
 | [170.300](170.300%20Legge%20sull%27organizzazione%20del%20Governo%20e%20dell%27Amministrazione%20%28LCOGA%29.md) | Legge sull'organizzazione del Governo e dell'Amministrazione | LCOGA | 2007-01-01 | 2008-01-01 |
-| [170.310](170.310%20Ordinanza%20sull%27organizzazione%20del%20Governo%20e%20dell%27Amministrazione%20%28OOGA%29.md) | Ordinanza sull'organizzazione del Governo e dell'Amministrazione | OOGA | 2007-01-01 | 2008-01-01 |
+| [170.310](170.310%20Ordinanza%20sull%27organizzazione%20del%20Governo%20e%20dell%27Amministrazione%20%28OOGA%29.md) | Ordinanza sull'organizzazione del Governo e dell'Amministrazione | OOGA | 2007-01-01 | 2008-06-01 |
 | [170.340](170.340%20Ordinanza%20sulla%20delega%20di%20competenze%20del%20Governo%20ai%20dipartimenti%20e%20ai%20servizi.md) | Ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi |  | 1998-10-27 | 2007-04-01 |
 | [170.360](170.360%20Ordinanza%20sulle%20tasse%20della%20Cancelleria%20di%20Stato.md) | Ordinanza sulle tasse della Cancelleria di Stato |  | 1998-07-01 | 1998-07-01 |
 | [170.380](170.380%20Legge%20sugli%20stipendi%20e%20la%20previdenza%20professionale%20dei%20Consiglieri%20di%20Stato%20%28LSPC%29.md) | Legge sugli stipendi e la previdenza professionale dei Consiglieri di Stato | LSPC | 1994-09-29 | 2007-01-01 ([GR 2007-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1429/pdf_file)) |
