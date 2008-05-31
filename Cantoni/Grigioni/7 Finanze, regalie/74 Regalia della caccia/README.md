@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [740.000](740.000%20Legge%20cantonale%20sulla%20caccia%20%28LCC%29.md) | Legge cantonale sulla caccia | LCC | 2006-06-01 | 2007-06-01 |
+| [740.000](740.000%20Legge%20cantonale%20sulla%20caccia%20%28LCC%29.md) | Legge cantonale sulla caccia | LCC | 2006-06-01 | 2008-06-01 ([GR 2010-012](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2143/pdf_file)) |
 | [740.010](740.010%20Ordinanza%20cantonale%20sulla%20caccia%20%28OCC%29.md) | Ordinanza cantonale sulla caccia | OCC | 2003-12-01 | 2007-01-01 ([GR 2006-037](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1294/pdf_file)) |
 | [740.020](740.020%20Ordinanza%20governativa%20sulla%20caccia%20%28OGC%29.md) | Ordinanza governativa sulla caccia | OGC | 2005-01-01 | 2007-06-01 |
 | [740.030](740.030%20Ordinanza%20sulla%20riscossione%20di%20multe%20disciplinari%20per%20contravvenzioni%20alla%20legislazione%E2%80%A6%20%28OMDC%29.md) | Ordinanza sulla riscossione di multe disciplinari per contravvenzioni alla legislazione sulla caccia | OMDC | 2004-09-01 | 2007-01-01 |
