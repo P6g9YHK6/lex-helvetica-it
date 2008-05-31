@@ -3,8 +3,8 @@ sr: "680"
 title: "Legge federale del 21 giugno 1932 sulle bevande distillate (Legge sull'alcool, LAlc)"
 short: "LAlc"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20080101/it"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20080601/it"
+version_date: "2008-06-01"
 type: "Legge federale"
 adopted: "1932-06-21"
 in_force_since: "1933-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sull’alcool)
 
-del 21 giugno 1932 (Stato 1° gennaio 2008)
+del 21 giugno 1932 (Stato 1° giugno 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -183,7 +183,7 @@ II. Definizione [^art_2-1] È bevanda distillata nel senso della presente legge 
 
 <sup>3</sup> I prezzi delle bevande distillate che la Regìa federale degli alcool prende in consegna per assorbire le eccedenze del mercato sono fissati secondo le quantità. Essi devono essere inferiori a quelli fissati secondo il capoverso 2.[^art_11-2]
 
-<sup>4</sup> e <sup>5</sup> ...[^art_11-3]
+<sup>4</sup> e <sup>5</sup> …[^art_11-3]
 
 <sup>6</sup> Il prezzo pagato alle distillerie industriali e alle fabbriche d’alcool deve, di regola, corrispondere al prezzo medio di costo dell’alcool della stessa qualità importato dalla Regìa. Per fissare questo prezzo, si potrà tenere equamente conto delle spese effettive di produzione, comprendendo in esse l’interesse e l’ammortamento del capitale investito.
 
@@ -205,7 +205,7 @@ II. Definizione [^art_2-1] È bevanda distillata nel senso della presente legge 
 
 <sup>3</sup> Le specialità ricavate da materie prime indigene sono tassate in conformità degli articoli 20 a 23.
 
-<sup>4</sup> e <sup>5</sup> ...[^art_12-2]
+<sup>4</sup> e <sup>5</sup> …[^art_12-2]
 
 [^art_12-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
 [^art_12-2]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
@@ -252,10 +252,9 @@ II. Definizione [^art_2-1] È bevanda distillata nel senso della presente legge 
 
 <sup>2</sup> Il distillatore non può fare alcuna trasformazione senza aver fornito all’ufficio locale di vigilanza tutte le indicazioni prescritte.
 
-<sup>3</sup> e [^art_15-1] ...[^art_15-2]
+<sup>3</sup> e <sup>4</sup> …[^art_15-1]
 
-[^art_15-1]: ...76
-[^art_15-2]: Abrogati dall’art. 12 cpv. 3 della LF del 23 giu. 1944 su la concessione delle distillerie domestiche (RS 680.1) 
+[^art_15-1]: Abrogati dall’art. 12 cpv. 3 della LF del 23 giu. 1944 su la concessione delle distillerie domestiche (RS 680.1) 
 
 #### 3. Utilizzazione dell’acquavite
 
@@ -632,21 +631,9 @@ Gli alcool come pure i prodotti alcoolici impropri al consumo come bevande o gen
 [^art_41a-1]: Introdotto dal n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694 700; FF 1979 I 53). 
 [^art_41a-2]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
 
-#### 3. Commercio al minuto oltre i confini cantonali
-
 ##### Art. 42[^art_42-1] <a id="art-42"></a>
 
-<sup>1</sup> Per l’esercizio del commercio al minuto oltre i confini cantonali occorre, oltre alla patente del Cantone dove si trova la sede commerciale, un permesso federale rilasciato dalla Regìa.
-
-<sup>2</sup> Se le bevande distillate sono fornite da un punto di vendita o di fornitura fuori del Cantone di sede, per questo punto è necessaria anche la patente del Cantone interessato.
-
-<sup>3</sup> Il permesso federale di commercio al minuto è rilasciato per un anno civile, previo pagamento di una tassa di 2000 franchi. In caso di notevole modificazione delle circostanze, il Consiglio federale può corrispondentemente aumentare o ridurre la tassa.
-
-<sup>4</sup> La Regìa federale degli alcool revoca il permesso se il titolare non possiede più la patente cantonale per il commercio al minuto. Essa può inoltre rifiutarlo o revocarlo per i motivi indicati nell’articolo 40 capoverso 4.
-
-<sup>5</sup> Il permesso federale di commercio al minuto non è necessario se, in ogni Cantone in cui le bevande distillate vengono fornite, è stata ottenuta la patente cantonale.
-
-[^art_42-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694 700; FF 1979 I 53). 
+[^art_42-1]: Abrogato dal n. I 1 della LF del 21 dic. 2007 sulla soppressione e la semplificazione delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265 2268; FF 2007 309). Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694 700; FF 1979 I 53). 
 
 ### V. Prescrizioni di controllo
 
@@ -715,8 +702,11 @@ La Regìa federale degli alcool promuove il coordinamento fra i Cantoni nel disc
 
 <sup>3</sup> La parte spettante ai Cantoni è ripartita fra essi in ragione della loro popolazione residente, secondo i dati dell’ultimo censimento federale. Negli anni intermedi, ci si può fondare sui dati dell’estrapolazione demografica.
 
+<sup>4</sup> …[^art_44-3]
+
 [^art_44-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 (RU 1985 1965 1966; FF 1981 III 677). 
 [^art_44-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
+[^art_44-3]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
 
 #### 2. Impiego
 
@@ -730,13 +720,9 @@ La Regìa federale degli alcool promuove il coordinamento fra i Cantoni nel disc
 
 [^art_45-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 (RU 1985 1965 1966; FF 1981 III 677). 
 
-### II. Proventi dai permessi federali di commercio al minuto
+##### Art. 46[^art_46-1] <a id="art-46"></a>
 
-#### Art. 46[^art_46-1] <a id="art-46"></a>
-
-I proventi delle tasse annuali per i permessi federali di commercio al minuto sono ripartiti fra i Cantoni. La ripartizione si fa secondo il modo previsto per la parte spettante ai Cantoni dei proventi netti dell’imposizione fiscale delle bevande distillate.
-
-[^art_46-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694 700; FF 1979 I 53). 
+[^art_46-1]: Abrogato dal n. I 1 della LF del 21 dic. 2007 sulla soppressione e la semplificazione delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265 2268; FF 2007 309). 
 
 ## Capo settimo: Ricorsi
 
@@ -848,7 +834,7 @@ Chiunque acquista, riceve in dono, in pegno o comunque in consegna, occulta, aiu
 
 <sup>1</sup> Chiunque, intenzionalmente o per negligenza,
 
-- a. senza la necessaria autorizzazione federale o in qualsiasi altro modo contrario alle prescrizioni, esercita il commercio all’ingrosso o, oltre i confini cantonali, il commercio al minuto;
+- a.[^art_57-2] senza la necessaria autorizzazione federale o in qualsiasi altro modo contrario alle prescrizioni, esercita il commercio all’ingrosso di bevande distillate;
 - b. disattende le prescrizioni di controllo,
 
 è punito con la multa fino a 5000 franchi. Per infrazioni di poca entità la sanzione può restringersi all’ammonimento, se del caso con spese a carico del contravventore.
@@ -863,6 +849,7 @@ Chiunque acquista, riceve in dono, in pegno o comunque in consegna, occulta, aiu
 <sup>3</sup> L’emanazione di disposizioni penali per infrazioni ai disposti dell’articolo 41a capoversi 1 e 2, come anche il procedimento e il giudizio per siffatte infrazioni e per le violazioni, nel commercio al minuto cantonale, dei divieti di commercio previsti dall’articolo 41 incombono ai Cantoni.
 
 [^art_57-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694 700; FF 1979 I 53). 
+[^art_57-2]: Nuovo testo giusta il n. I 1 della LF del 21 dic. 2007 sulla soppressione e la semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008 (RU 2008 2265 2268; FF 2007 309). 
 
 #### VI. Altre infrazioni
 
@@ -875,9 +862,11 @@ Chiunque acquista, riceve in dono, in pegno o comunque in consegna, occulta, aiu
 [^art_58-1]: Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0). 
 [^art_58-2]: RS 311.0 
 
-### B. Rapporto con la legge federale
+### B. Rapporto con la legge federale sul diritto penale amministrativo
 
-#### Art. 59[^art_59-1] <a id="art-59"></a>
+#### I. Applicabilità
+
+##### Art. 59[^art_59-1] <a id="art-59"></a>
 
 <sup>1</sup> La legge federale del 22 marzo 1974[^art_59-2] sul diritto penale amministrativo è applicabile in quanto gli articoli 60 a 63 non vi deroghino.
 
@@ -962,7 +951,7 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 <sup>2</sup> La garanzia dev’essere prestata sotto forma di deposito di contanti o di titoli, oppure di atto di fideiussione. Per quanto concerne la natura delle garanzie e la loro costituzione sono applicabili per analogia gli articoli 66 a 72 della legge federale del 1° ottobre 1925[^art_67-1] sulle dogane. La Regìa federale degli alcool decide sull’accettazione e sul valore delle garanzie.
 
-<sup>3</sup> L’ordine di prestare garanzia è notificato alla persona interessata con lettera raccomandata; ...[^art_67-2]
+<sup>3</sup> L’ordine di prestare garanzia è notificato alla persona interessata con lettera raccomandata; …[^art_67-2]
 
 <sup>4</sup> L’ordine della Regìa federale degli alcool di prestare garanzia è immediatamente esecutorio ed è equiparato a una sentenza giudiziaria nel senso dell’articolo 80 e a una causa di sequestro nel senso dell’articolo 271 della legge federale dell’11 aprile 1889[^art_67-3] sull’esecuzione e sul fallimento. L’azione per la rievocazione del sequestro, contemplata nell’articolo 279 della detta legge, non è ammessa.
 
@@ -970,7 +959,7 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 [^art_67-2]: Frase abrogata dal n. II cpv. 1 n. 8 della LF del 20 dic. 1968 che modifica quella sull’OG (RU 1969 755). 
 [^art_67-3]: RS 281.1 
 
-### IV....
+### IV. ...
 
 #### Art. 68[^art_68-1] <a id="art-68"></a>
 
@@ -999,9 +988,7 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 ### I. Autorità amministrative
 
-#### 1. Consiglio federale e Dipartimento delle finanze[^1_consiglio_federale_e_dipartimento_dell-1]
-
-[^1_consiglio_federale_e_dipartimento_dell-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
+#### 1. Consiglio
 
 ##### Art. 70 <a id="art-70"></a>
 
@@ -1029,14 +1016,11 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 <sup>6</sup> La Regìa federale degli alcool istituisce degli uffici locali di vigilanza che controllano le distillerie sottoposte a concessione e sorvegliano le distillerie domestiche, prendono consegna o coadiuvano alla consegna delle bevande distillate, determinano e riscuotono le imposte sulle specialità. Il Consiglio federale delimita le competenze e la responsabilità di questi uffici e fissa l’indennità alla quale hanno diritto per l’esercizio delle loro funzioni. Queste spese sono a carico della Regìa.
 
-<sup>7</sup> …[^art_71-6]
-
 [^art_71-1]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
 [^art_71-2]: RS 172.221.10. Vedi ora la L del 24 mar. 2000 sul personale federale (RS 172.220.1). 
 [^art_71-3]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379 389; FF 1996 I 329). 
 [^art_71-4]: Nuovo testo giusta il n. II 8 dell’all. alla L sul Parlamento del 13 dic. 2002, in vigore dal 1° dic. 2003 (RS 171.10). 
 [^art_71-5]: Abrogato dal n. III cpv. 2 lett. a della LF del 21 dic. 1966 che modifica quella sul servizio delle poste (RU 1967 1527). 
-[^art_71-6]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
 
 #### 3. ...
 
@@ -1048,7 +1032,7 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 ##### Art. 73 <a id="art-73"></a>
 
-<sup>1</sup> Il Consiglio federale può delegare l’esercizio di certe funzioni ad altri servizi dell’Amministrazione federale, nonché alle autorità cantonali e comunali. Esso stabilisce il contributo alle spese che deve essere versato dalla Regìa federale degli alcool. ...[^art_73-1]. [^art_73-2]
+<sup>1</sup> Il Consiglio federale può delegare l’esercizio di certe funzioni ad altri servizi dell’Amministrazione federale, nonché alle autorità cantonali e comunali. Esso stabilisce il contributo alle spese che deve essere versato dalla Regìa federale degli alcool. …[^art_73-1]. [^art_73-2]
 
 <sup>2</sup> Inoltre, gli uffici della Confederazione, dei Cantoni, dei distretti o circoli e dei Comuni, devono, nel limite delle loro attribuzioni, coadiuvare la Regìa. In particolare, essi devono denunciarle le contravvenzioni di cui avessero ufficialmente conoscenza e aiutarla ad accertare i fatti e a perseguire i colpevoli.
 
@@ -1073,11 +1057,11 @@ I funzionari e impiegati federali nonché tutte le altre persone incaricate dell
 
 #### Art. 76 <a id="art-76"></a>
 
-<sup>1</sup> Tutti i diritti e gli obblighi derivanti dalla legislazione sull’alcool sono retti dalle disposizioni della presente legge. ...[^art_76-1]
+<sup>1</sup> Tutti i diritti e gli obblighi derivanti dalla legislazione sull’alcool sono retti dalle disposizioni della presente legge. …[^art_76-1]
 
 <sup>2</sup> I rapporti di diritto derivanti dall’applicazione dell’articolo 18 della legge federale del 23 dicembre 1886[^art_76-2] sulle bevande spiritose e dall’assegnazione d’indennità globali alle distillerie concessionarie continueranno ad avere vigore.
 
-<sup>3</sup> Dal giorno dell’entrata in vigore della presente legge, le autorità eserciteranno le loro mansioni secondo le disposizioni della legge stessa. ...[^art_76-3]
+<sup>3</sup> Dal giorno dell’entrata in vigore della presente legge, le autorità eserciteranno le loro mansioni secondo le disposizioni della legge stessa. …[^art_76-3]
 
 <sup>4</sup> Al momento dell’entrata in vigore della presente legge, le riserve disponibili della Regìa, il cui ammontare sarà fissato mediante decreto federale, dovranno essere ripartite fra i Cantoni in conformità dell’articolo 22 della legge federale del 29 giugno 1900[^art_76-4] sulle bevande spiritose. La somma restante servirà come fondo d’esercizio della Regìa.
 
