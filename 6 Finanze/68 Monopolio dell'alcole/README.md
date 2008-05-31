@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [680](680%20Legge%20federale%20sulle%20bevande%20distillate%20%28Legge%20sull%27alcool%2C%20LAlc%29.md) | Legge federale del 21 giugno 1932 sulle bevande distillate (Legge sull'alcool, LAlc) | LAlc | 1933-01-01 | 2008-01-01 ([RU 2007 5779](https://fedlex.data.admin.ch/eli/oc/2007/787)) |
+| [680](680%20Legge%20federale%20sulle%20bevande%20distillate%20%28Legge%20sull%27alcool%2C%20LAlc%29.md) | Legge federale del 21 giugno 1932 sulle bevande distillate (Legge sull'alcool, LAlc) | LAlc | 1933-01-01 | 2008-06-01 ([RU 2008 2265](https://fedlex.data.admin.ch/eli/oc/2008/327)) |
 | [680.11](680.11%20Ordinanza%20sull%27alcool%20%28OLalc%29.md) | Ordinanza del 12 maggio 1999 sull'alcool (OLalc) | OLalc | 1999-07-01 | 2007-05-01 ([RU 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
 | [680.114](680.114%20Ordinanza%20concernente%20gli%20ammanchi%20massimi%20di%20bevande%20distillate%20nei%20depositi%20fiscali%20e%20nei%20depositi%E2%80%A6.md) | Ordinanza del 10 giugno 1997 concernente gli ammanchi massimi di bevande distillate nei depositi fiscali e nei depositi sigillati, ammessi in franchigia d'imposta (Ordinanza concernente gli ammanchi di alcool) |  | 1997-07-10 | 1999-07-01 ([RU 1999 1810](https://fedlex.data.admin.ch/eli/oc/1999/292)) |
 | [681.41](681.41%20Ordinanza%20concernente%20la%20presa%20in%20consegna%20di%20bevande%20distillate%20da%20parte%20dell%E2%80%99Ufficio%20federale%E2%80%A6.md) | Ordinanza del 5 giugno 1989 concernente la presa in consegna di bevande distillate da parte dell’Ufficio federale della dogana e della sicurezza dei confini |  | 1989-07-01 | 1997-02-01 ([RU 1997 412](https://fedlex.data.admin.ch/eli/oc/1997/412_412_412)) |
