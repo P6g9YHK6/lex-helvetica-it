@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -15,3 +15,4 @@
 | [10.1.3.1.1](10.1.3.1.1%20Legge%20sul%20rilancio%20dell%E2%80%99occupazione%20e%20sul%20sostegno%20ai%20disoccupati%20%28L-rilocc%29.md) | Legge sul rilancio dell’occupazione e sul sostegno ai disoccupati | L-rilocc | 2003-02-01 | 2008-01-01 |
 | [10.1.4.1.3](10.1.4.1.3%20Decreto%20esecutivo%20concernente%20i%20settori%20d%E2%80%99attivit%C3%A0%20economica%20per%20i%20quali%20%C3%A8%20possibile%20l%E2%80%99erogazione%E2%80%A6.md) | Decreto esecutivo concernente i settori d’attività economica per i quali è possibile l’erogazione dell’incentivo all’assunzione quale misura di rilancio dell’occupazione |  | 2005-04-08 | 2005-04-08 |
 | [10.1.4.1.4](10.1.4.1.4%20Decreto%20legislativo%20concernente%20un%20credito%20complessivo%20di%20fr.%2078%E2%80%99000%E2%80%99000.-%2C%20da%20destinare%20a%20progetti%E2%80%A6.md) | Decreto legislativo concernente un credito complessivo di fr. 78’000’000.-, da destinare a progetti di rilancio economico e di sostegno dell’occupazione, nonché allo sviluppo della ricerca scientifica e delle energie rinnovabili nel periodo 2007-2010 |  | 2007-05-15 | 2007-05-15 |
+| [10.1.4.1.4.1](10.1.4.1.4.1%20Decreto%20esecutivo%20del%20Decreto%20legislativo%20concernente%20un%20credito%20complessivo%20di%20fr.%2078%27000%E2%80%99000.%E2%80%A6.md) | Decreto esecutivo del Decreto legislativo concernente un credito complessivo di fr. 78'000’000.--, da destinare a progetti di rilancio economico e di sostegno dell’occupazione, nonché allo sviluppo della ricerca scientifica e delle energie rinnovabili nel periodo 2007-2010 , del 21 marzo 2007 |  | 2008-06-03 | 2008-06-03 |
