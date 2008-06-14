@@ -2,13 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
-
-## Settori
-
-| RS | Settore | Atti |
-|---|---|---|
-| [510.11](510.11%20Centrale%20nazionale%20d%27allarme/) | Centrale nazionale d'allarme | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="510.11%20Centrale%20nazionale%20d%27allarme/510.110%20Ordinanza%20sullo%20Stato%20maggiore%20del%20Consiglio%20federale%20Centrale%20nazionale%20d%27allarme.md">510.110</a> Ordinanza del 27 novembre 2000 sullo Stato maggiore del Consiglio federale Centrale nazionale d&#x27;allarme</details> |
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
