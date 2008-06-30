@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
+![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
 
 ## Atti
 
@@ -25,7 +25,8 @@
 | [172.220.111.6](172.220.111.6%20Ordinanza%20sui%20collaboratori%20nominati%20per%20la%20durata%E2%80%A6%20%28Ordinanza%20sulla%20durata%20della%20funzione%29.md) | Ordinanza del 17 ottobre 2001 sui collaboratori nominati per la durata della funzione (Ordinanza sulla durata della funzione) |  | 2002-01-01 | 2007-01-01 ([RU 2005 4595](https://fedlex.data.admin.ch/eli/oc/2005/598)) |
 | [172.220.111.7](172.220.111.7%20Ordinanza%20sul%20personale%20addetto%20alle%20pulizie%20di%20manutenzione.md) | Ordinanza del 30 novembre 2001 sul personale addetto alle pulizie di manutenzione |  | 2002-01-01 | 2007-01-01 ([RU 2005 4595](https://fedlex.data.admin.ch/eli/oc/2005/598)) |
 | [172.220.111.71](172.220.111.71%20Ordinanza%20del%20DFF%20sul%20personale%20addetto%20alle%20pulizie%20di%20manutenzione.md) | Ordinanza del DFF del 22 maggio 2002 sul personale addetto alle pulizie di manutenzione |  | 2002-07-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
-| [172.220.111.82](172.220.111.82%20Ordinanza%20del%20Consiglio%20dei%20PF%20concernente%20il%20versamento%20di%20un%27indennit%C3%A0%20al%20personale%20del%20settore%E2%80%A6.md) | Ordinanza del Consiglio dei PF del 14 dicembre 2006 concernente il versamento di un'indennità al personale del settore dei PF nel 2007 |  | 2007-01-01 | 2007-01-01 ([RU 2007 463](https://fedlex.data.admin.ch/eli/oc/2007/94)) |
+| [172.220.111.82](172.220.111.82%20Ordinanza%20del%20Consiglio%20dei%20PF%20concernente%20il%20versamento%20di%20un%27indennit%C3%A0%20al%20personale%20del%20settore%E2%80%A6%20%282006%29.md) | Ordinanza del Consiglio dei PF del 14 dicembre 2006 concernente il versamento di un'indennità al personale del settore dei PF nel 2007 |  | 2007-01-01 | - |
+| [172.220.111.82](172.220.111.82%20Ordinanza%20del%20Consiglio%20dei%20PF%20concernente%20il%20versamento%20di%20un%27indennit%C3%A0%20al%20personale%20del%20settore%E2%80%A6.md) | Ordinanza del Consiglio dei PF del 3 aprile 2008 concernente il versamento di un'indennità al personale del settore dei PF nel 2008 |  | 2008-07-01 | 2008-07-01 ([RU 2008 2281](https://fedlex.data.admin.ch/eli/oc/2008/330)) |
 | [172.220.111.9](172.220.111.9%20Ordinanza%20sul%20personale%20impiegato%20per%20la%20promozione%20della%20pace%2C%20il%20rafforzamento%E2%80%A6%20%28OPers-PRA%29.md) | Ordinanza del 2 dicembre 2005 sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell'uomo e l'aiuto umanitario (OPers-PRA) | OPers-PRA | 2006-01-01 | 2008-07-01 ([RU 2008 577](https://fedlex.data.admin.ch/eli/oc/2008/131)) |
 | [172.220.113](172.220.113%20Ordinanza%20del%20Consiglio%20dei%20PF%20sul%20personale%20del%20settore%20dei%20politecnici%20federali%20%28Ordinanza%E2%80%A6.md) | Ordinanza del Consiglio dei PF del 15 marzo 2001 sul personale del settore dei politecnici federali (Ordinanza sul personale del settore dei PF, OPers PF) | OPers PF | 2002-01-01 | 2008-07-01 ([RU 2008 2281](https://fedlex.data.admin.ch/eli/oc/2008/330)) |
 | [172.220.113.11](172.220.113.11%20Ordinanza%20sul%20personale%20scientifico%20del%20Politecnico%20federale%20di%20Zurigo.md) | Ordinanza del 12 dicembre 2005 sul personale scientifico del Politecnico federale di Zurigo |  | 2006-01-01 | 2006-01-01 ([RU 2006 3375](https://fedlex.data.admin.ch/eli/oc/2006/535)) |
