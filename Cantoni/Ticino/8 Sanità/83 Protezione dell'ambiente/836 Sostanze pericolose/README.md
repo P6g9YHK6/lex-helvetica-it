@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [836.100](836.100%20Legge%20d%27%20applicazione%20della%20LF%20sul%20commercio%20dei%20veleni%20%28LaLPChim%29.md) | Legge d' applicazione della LF del 21 marzo 1969 sul commercio dei veleni | LaLPChim | 1997-05-09 | 1997-05-09 |
-| [836.110](836.110%20Decreto%20esecutivo%20d%E2%80%99%20applicazione%20della%20legge%20federale%20sul%20commercio%20dei%20veleni%20%28RLaLPChim%29.md) | Decreto esecutivo d’ applicazione della legge federale del 21 marzo 1969 sul commercio dei veleni | RLaLPChim | 2003-11-25 | 2003-11-25 |
+| [836.100](836.100%20Legge%20cantonale%20di%20applicazione%20della%20legge%20federale%20sulla%20protezione%20contro%20le%20sostanze%E2%80%A6%20%28LaLPChim%29.md) | Legge cantonale di applicazione della legge federale sulla protezione contro le sostanze e i preparati pericolosi | LaLPChim | 1997-05-09 | 2008-07-01 |
+| [836.110](836.110%20Regolamento%20della%20legge%20cantonale%20di%20applicazione%20della%20legge%20federale%20sulla%20protezione%E2%80%A6%20%28RLaLPChim%29.md) | Regolamento della legge cantonale di applicazione della legge federale sulla protezione contro le sostanze e i preparati pericolosi | RLaLPChim | 2003-11-25 | 2008-07-01 |
