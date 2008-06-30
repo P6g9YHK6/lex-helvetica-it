@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [831.20](831.20%20Legge%20federale%20sull%E2%80%99assicurazione%20per%20l%E2%80%99invalidit%C3%A0%20%28LAI%29.md) | Legge federale del 19 giugno 1959 sull’assicurazione per l’invalidità (LAI) | LAI | 1959-10-15 | 2008-01-01 ([RU 2007 5129](https://fedlex.data.admin.ch/eli/oc/2007/722)) |
 | [831.201](831.201%20Ordinanza%20sull%27assicurazione%20per%20l%27invalidit%C3%A0%20%28OAI%29.md) | Ordinanza del 17 gennaio 1961 sull'assicurazione per l'invalidità (OAI) | OAI | 1961-01-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
+| [831.201.7](831.201.7%20Ordinanza%20dell%27UFAS%20concernente%20i%20progetti%20pilota%20secondo%20la%20legge%20federale%20su%20l%27assicurazione%E2%80%A6.md) | Ordinanza dell'UFAS del 9 giugno 2008 concernente i progetti pilota secondo la legge federale su l'assicurazione per l'invalidità |  | 2008-07-01 | 2008-07-01 ([RU 2008 2905](https://fedlex.data.admin.ch/eli/oc/2008/399)) |
 | [831.203](831.203%20Ordinanza%20concernente%20il%20progetto%20pilota%20%C2%ABBudget%20di%20assistenza%C2%BB.md) | Ordinanza del 10 giugno 2005 concernente il progetto pilota «Budget di assistenza» |  | 2005-08-01 | 2005-08-01 ([RU 2005 3529](https://fedlex.data.admin.ch/eli/oc/2005/506)) |
 | [831.232.21](831.232.21%20Ordinanza%20sulle%20infermit%C3%A0%20congenite%20%28OIC%29.md) | Ordinanza del 9 dicembre 1985 sulle infermità congenite (OIC) | OIC | 1986-01-01 | 2005-01-01 ([RU 2004 4977](https://fedlex.data.admin.ch/eli/oc/2004/753)) |
 | [831.232.51](831.232.51%20Ordinanza%20del%20DFI%20sulla%20consegna%20di%20mezzi%20ausiliari%20da%20parte%20dell%27assicurazione%20per%20l%27invalidit%C3%A0%20%28OMAI%29.md) | Ordinanza del DFI del 29 novembre 1976 sulla consegna di mezzi ausiliari da parte dell'assicurazione per l'invalidità (OMAI) | OMAI | 1977-01-01 | 2008-01-01 ([RU 2007 6039](https://fedlex.data.admin.ch/eli/oc/2007/801)) |
