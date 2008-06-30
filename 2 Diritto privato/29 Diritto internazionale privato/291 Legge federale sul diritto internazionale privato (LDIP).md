@@ -3,8 +3,8 @@ sr: "291"
 title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20080101/it"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20080701/it"
+version_date: "2008-07-01"
 type: "Legge federale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LDIP)
 
-del 18 dicembre 1987 (Stato 1° gennaio 2008)
+del 18 dicembre 1987 (Stato 1° luglio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1075,13 +1075,15 @@ Sono fatte salve le disposizioni di altre leggi federali in materia di diritti r
 
 ### I. Competenza
 
-#### Art. 109 <a id="art-109"></a>
+#### Art. 109[^art_109-1] <a id="art-109"></a>
 
-<sup>1</sup> Per le azioni concernenti i diritti immateriali sono competenti i tribunali svizzeri del domicilio del convenuto o, in mancanza di domicilio, del luogo in cui è chiesta la protezione. Sono eccettuate le azioni concernenti la validità o l’iscrizione di diritti immateriali all’estero.
+<sup>1</sup> Per le azioni concernenti la validità o l’iscrizione di diritti immateriali in Svizzera sono competenti i tribunali svizzeri del domicilio del convenuto. Se il convenuto non è domiciliato in Svizzera, sono competenti i tribunali svizzeri della sede commerciale del rappresentante iscritto nel registro o, se manca un tale rappresentante, quelli della sede dell’autorità svizzera del registro.
 
-<sup>2</sup> Se più persone possono essere convenute in Svizzera e se le pretese si fondano essenzialmente sugli stessi fatti e sugli stessi titoli giuridici, tutte possono essere convenute congiuntamente innanzi a qualsiasi giudice competente; il primo giudice adito è esclusivamente competente.
+<sup>2</sup> Per le azioni concernenti la violazione di diritti immateriali sono competenti i tribunali svizzeri del domicilio del convenuto o, in mancanza di domicilio, quelli del luogo di dimora abituale del convenuto. Inoltre sono competenti i tribunali svizzeri del luogo dell’atto o dell’evento e, per le azioni concernenti l’attività di una stabile organizzazione in Svizzera, i tribunali della sede di tale organizzazione.
 
-<sup>3</sup> Se il convenuto non è domiciliato in Svizzera, per le azioni concernenti la validità o l’iscrizione di diritti immateriali in Svizzera sono competenti i tribunali svizzeri della sede commerciale del rappresentante iscritto nel registro o, in subordine, quelli della sede dell’autorità svizzera del registro.
+<sup>3</sup> Se più persone possono essere convenute in Svizzera e se le pretese si fondano sostanzialmente sugli stessi fatti e sugli stessi titoli giuridici, tutte possono essere convenute congiuntamente innanzi a qualsiasi giudice competente; il primo giudice adito è esclusivamente competente.
+
+[^art_109-1]: Nuovo testo giusta il n. 5 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551 2567; FF 2006 1). 
 
 ### II. Diritto applicabile
 
@@ -1099,10 +1101,12 @@ Sono fatte salve le disposizioni di altre leggi federali in materia di diritti r
 
 <sup>1</sup> Le decisioni straniere in materia di diritti immateriali sono riconosciute in Svizzera se pronunciate:
 
-- a. nello Stato di domicilio del convenuto o
-- b. nello Stato per il quale è chiesta la protezione del bene immateriale, sempreché il convenuto non sia domiciliato in Svizzera.
+- a. nello Stato di domicilio del convenuto; o
+- b. nel luogo dell’atto o dell’evento, sempre che il convenuto non fosse domiciliato in Svizzera.[^art_111-1]
 
 <sup>2</sup> Le decisioni straniere concernenti la validità o l’iscrizione di diritti immateriali sono riconosciute soltanto se sono state pronunciate o vengano riconosciute nello Stato per il quale è chiesta la protezione.
+
+[^art_111-1]: Nuovo testo giusta il n. 5 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551 2567; FF 2006 1). 
 
 ## Capitolo 9: Diritto delle obbligazioni Sezione 1: Contratti 
 
@@ -1269,9 +1273,11 @@ Le modalità di adempimento e di verifica sono regolate dal diritto dello Stato 
 
 ### I. Competenza
 
-#### Art. 127 <a id="art-127"></a>
+#### Art. 127[^art_127-1] <a id="art-127"></a>
 
-Per le azioni derivanti da indebito arricchimento sono competenti i tribunali svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale o del luogo della stabile organizzazione del convenuto.
+Per le azioni derivanti da indebito arricchimento sono competenti i tribunali svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale del convenuto. Inoltre, per le azioni concernenti l’attività di una stabile organizzazione in Svizzera, sono competenti i tribunali della sede di tale organizzazione.
+
+[^art_127-1]: Nuovo testo giusta il n. 5 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551 2567; FF 2006 1). 
 
 ### II. Diritto applicabile
 
@@ -1283,21 +1289,15 @@ Per le azioni derivanti da indebito arricchimento sono competenti i tribunali sv
 
 ## Sezione 3: Atti illeciti
 
-### I. Competenza
+### Art. 129 <a id="art-129"></a>
 
-#### 1. Principio
+giudice competente; il primo giudice adito è esclusivamente competente.[^art_129-1]
 
-##### Art. 129 <a id="art-129"></a>
+[^art_129-1]: Originario cpv. 3. 
 
-<sup>1</sup> Per le azioni derivanti da atto illecito sono competenti i tribunali svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale o del luogo della stabile organizzazione del convenuto.
+### 2. In particolare
 
-<sup>2</sup> Se il convenuto non ha in Svizzera né domicilio o dimora abituale, né una stabile organizzazione, l’azione può essere proposta al tribunale svizzero del luogo dove l’atto è stato commesso o ha prodotto i suoi effetti.
-
-<sup>3</sup> Se più persone possono essere convenute in Svizzera e se le pretese si fondano essenzialmente sugli stessi fatti e sugli stessi titoli giuridici, tutte possono essere convenute congiuntamente innanzi a qualsiasi giudice competente; il primo giudice adito è esclusivamente competente.
-
-#### 2. In particolare
-
-##### Art. 130 <a id="art-130"></a>
+#### Art. 130 <a id="art-130"></a>
 
 <sup>1</sup> Per i danni causati da un impianto nucleare o dal trasporto di materiale nucleare sono competenti i tribunali svizzeri del luogo in cui si è prodotto l’evento dannoso.
 
@@ -1310,9 +1310,9 @@ Per le azioni derivanti da indebito arricchimento sono competenti i tribunali sv
 
 [^art_130-1]: Introdotto dal n. 3 dell’all. della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RS 235.1). 
 
-#### 3. Diritto di credito diretto
+### 3. Diritto di credito diretto
 
-##### Art. 131 <a id="art-131"></a>
+#### Art. 131 <a id="art-131"></a>
 
 Per le azioni fondate su un diritto di credito diretto nei confronti dell’assicuratore della responsabilità civile, sono competenti i tribunali svizzeri del luogo della stabile organizzazione dell’assicuratore o di quello dove l’atto è stato commesso o ha prodotto i suoi effetti.
 
@@ -1387,7 +1387,8 @@ Le pretese derivanti da immissioni nocive da un fondo sono regolate, a scelta de
 
 <sup>1</sup> Le pretese derivanti da una lesione arrecata alla personalità tramite i mezzi di comunicazione sociale, segnatamente tramite la stampa, la radio, la televisione o altri mezzi di pubblica informazione, sono regolate, a scelta del danneggiato:
 
-- a. dal diritto dello Stato di dimora abituale del danneggiato, sempreché l’autore della lesione dovesse presumere che l’effetto si sarebbe prodotto in questo Stato; b. dal diritto dello Stato della stabile organizzazione o della dimora abituale dell’autore della lesione o
+- a. dal diritto dello Stato di dimora abituale del danneggiato, sempreché l’autore della lesione dovesse presumere che l’effetto si sarebbe prodotto in questo Stato;
+- b. dal diritto dello Stato della stabile organizzazione o della dimora abituale dell’autore della lesione o
 - c. dal diritto dello Stato in cui l’atto lesivo esplica effetto, sempreché l’autore dovesse presumere che l’effetto si sarebbe pro-dotto in questo Stato.
 
 <sup>2</sup> Il diritto di risposta nei confronti dei mezzi di comunicazione sociale periodici è regolato esclusivamente dal diritto dello Stato in cui è apparsa la pubblicazione o è stata diffusa l’emissione radiofonica o televisiva.
@@ -1422,7 +1423,7 @@ Il danneggiato può far valere direttamente la sua pretesa contro l’assicurato
 
 ### I. Pluralità di debitori
 
-#### 1. Pretese contro
+#### 1. Pretese contro più debitori
 
 ##### Art. 143 <a id="art-143"></a>
 
@@ -1499,9 +1500,9 @@ Se il creditore ha pretese contro più debitori, le conseguenze giuridiche sotto
 - e. concerne pretese derivanti da indebito arricchimento, è stata pronunciata nel luogo di commissione o di effetto dell’atto e il convenuto non era domiciliato in Svizzera o
 - f. concerne pretese derivanti da atto illecito, è stata pronunciata nel luogo di commissione o di effetto dell’atto e il convenuto non era domiciliato in Svizzera.
 
-## Capitolo 9a:[^capitolo_9a_24_trust-1] Trust
+## Capitolo 9a:[^capitolo_9a_29_trust-1] Trust
 
-[^capitolo_9a_24_trust-1]: Introdotto dall’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore dal 1° lug. 2007 (RU 2007 2849 2853; FF 2006 517). 
+[^capitolo_9a_29_trust-1]: Introdotto dall’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore dal 1° lug. 2007 (RU 2007 2849 2853; FF 2006 517). 
 
 ### I. Definizione
 
@@ -1629,7 +1630,7 @@ Fatti salvi gli articoli 156 a 161, il diritto applicabile alla società determi
 
 ### IV. Collegamenti speciali
 
-#### 1. Pretese derivanti dall’emissione pubblica di titoli di partecipazione e di prestiti
+#### 1. Pretese derivanti dall’emissione
 
 ##### Art. 156 <a id="art-156"></a>
 
@@ -1710,7 +1711,7 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 #### 3. Fusione
 
-##### a. Fusione con una società svizzera
+##### a. Fusione con una società
 
 ###### Art. 163a[^art_163a-1] <a id="art-163a"></a>
 
@@ -2169,7 +2170,7 @@ Sono abrogati:
 - d. l’articolo 85 della legge federale del 19 dicembre 1958[^i_abrogazioni-3] sulla circolazione stradale;
 - e. l’articolo 30 della legge federale 26 settembre 1890[^i_abrogazioni-4] sulla protezione delle marche di fabbrica e di commercio, delle indicazioni di provenienza di merci e delle distinzioni industriali;
 - f. l’articolo 14 capoverso 3 della legge federale del 30 marzo 1900[^i_abrogazioni-5] sui disegni e modelli industriali;
-- g. l’articolo 41 capoverso 2 della legge federale del 20 marzo 1975<sup>66</sup> sulla pro-tezione delle nuove piante.
+- g. l’articolo 41 capoverso 2 della legge federale del 20 marzo 1975<sup>71</sup> sulla pro-tezione delle nuove piante.
 
 [^i_abrogazioni-1]: [CS 2 723; RU 1972 2653 n. II 1, 1977 237 n. II 1, 1986 122 n. II 1] 
 [^i_abrogazioni-2]: RS 220 
@@ -2179,9 +2180,9 @@ Sono abrogati:
 
 ## II. Modifiche
 
-### 1. Legge federale del 16 dicembre 1943[^1_legge_federale_del_16_dicembre_194367_-1] sull’organizzazione giudiziaria
+### 1. Legge federale del 16 dicembre 1943[^1_legge_federale_del_16_dicembre_194372_-1] sull’organizzazione giudiziaria
 
-[^1_legge_federale_del_16_dicembre_194367_-1]: [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1] 
+[^1_legge_federale_del_16_dicembre_194372_-1]: [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1] 
 
 #### Art. 43 titolo marginale e cpv. 1 <a id="art-43-2"></a>
 
@@ -2217,26 +2218,28 @@ Sono abrogati:
 
 #### Art. 68 cpv. 1 e 1<sup>bis</sup> <a id="art-68-2"></a>
 
-…
-
-#### Art. 85 lett. c <a id="art-85-2"></a>
+… Art. 85 lett. c
 
 …
 
-### 2. Legge federale del 25 giugno 1954[^2_legge_federale_del_25_giugno_195468_su-1] sui brevetti d’invenzione
+### 2. Legge federale del 25 giugno 1954[^2_legge_federale_del_25_giugno_195473_su-1] sui brevetti d’invenzione
 
-[^2_legge_federale_del_25_giugno_195468_su-1]: RS 232.14. La modifica qui appresso é inserita nella LF menzionata. RS 273. La modifica qui appresso é inserita nella L menzionata. 
+[^2_legge_federale_del_25_giugno_195473_su-1]: RS 232.14. La modifica qui appresso é inserita nella LF menzionata. RS 273. La modifica qui appresso é inserita nella L menzionata. 
 
 #### Art. 75 cpv. 1 lett. b <a id="art-75-2"></a>
 
 …
 
-### 3. Legge federale del 4 dicembre 1947<sup>69</sup> di procedura civile
+### 3. Legge federale del 4 dicembre 1947<sup>74</sup> di procedura civile
 
 #### Art. 2 cpv. 2 <a id="art-2-2"></a>
 
 …
 
-Data dell’entrata in vigore: 1° gennaio 198960
+<sup>1</sup> Per le azioni derivanti da atto illecito sono competenti i tribunali 1. Principio svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale del convenuto. Inoltre sono competenti i tribunali svizzeri del luogo dell’atto o dell’evento e, per le azioni concernenti l’attività di una stabile organizzazione in Svizzera, i tribunali della sede di tale organizzazione.24 
 
-<sup>60</sup> DCF del 27 ott. 1988 (RU 1988 1827) 
+<sup>2</sup> Se più persone possono essere convenute in Svizzera e se le pretese si fondano essenzialmente sugli stessi fatti e sugli stessi titoli giuridici, tutte possono essere convenute congiuntamente innanzi a qualsiasi 
+
+Data dell’entrata in vigore: 1° gennaio 198965
+
+<sup>65</sup> DCF del 27 ott. 1988 (RU 1988 1827) 
