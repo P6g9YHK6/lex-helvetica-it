@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [1.5.4.2](1.5.4.2%20Legge%20di%20applicazione%20alla%20legge%20federale%20sull%E2%80%99%20edilizia%20di%20protezione%20civile%20e%20relativa%20ordinanza.md) | Legge di applicazione alla legge federale sull’ edilizia di protezione civile e relativa ordinanza |  | 1998-01-01 | 1998-01-01 |
-| [1.5.4.3](1.5.4.3%20Regolamento%20sulla%20protezione%20civile%20%28RPCi%29.md) | Regolamento sulla protezione civile | RPCi | 2004-04-05 | 2004-04-05 |
+| [1.5.4.3](1.5.4.3%20Regolamento%20sulla%20protezione%20civile%20--%201.5.4.1.1-520.110%20%28RPCi%29.md) | Regolamento sulla protezione civile --> 1.5.4.1.1 / 520.110 | RPCi | 2004-04-05 | 2008-07-01 |
 | [1.5.4.4](1.5.4.4%20Decreto%20esecutivo%20concernente%20il%20servizio%20sanitario%20coordinato%20--%201.5.4.1.2-520.250.md) | Decreto esecutivo concernente il servizio sanitario coordinato --> 1.5.4.1.2 / 520.250 |  | 2002-03-15 | 2002-03-15 |
+| [1.5.4.5](1.5.4.5%20Legge%20sulla%20protezione%20della%20popolazione.md) | Legge sulla protezione della popolazione |  | 2008-07-01 | 2008-07-01 |
+| [1.5.4.6](1.5.4.6%20Regolamento%20sulla%20protezione%20della%20popolazione%20--%201.5.4.2.1-500.110%20%28RProtPop%29.md) | Regolamento sulla protezione della popolazione --> 1.5.4.2.1 / 500.110 | RProtPop | 2008-07-01 | 2008-07-01 |
