@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [814.600](814.600%20Ordinanza%20tecnica%20sui%20rifiuti%20%28OTR%29.md) | Ordinanza tecnica del 10 dicembre 1990 sui rifiuti  (OTR) | OTR | 1991-02-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
+| [814.600](814.600%20Ordinanza%20tecnica%20sui%20rifiuti%20%28OTR%29.md) | Ordinanza tecnica del 10 dicembre 1990 sui rifiuti  (OTR) | OTR | 1991-02-01 | 2008-07-01 |
 | [814.610](814.610%20Ordinanza%20sul%20traffico%20di%20rifiuti%20%28OTRif%29.md) | Ordinanza del 22 giugno 2005 sul traffico di rifiuti (OTRif) | OTRif | 2006-01-01 | 2006-01-01 ([RU 2005 4199](https://fedlex.data.admin.ch/eli/oc/2005/551)) |
 | [814.610.1](814.610.1%20Ordinanza%20del%20DATEC%20sulle%20liste%20per%20il%20traffico%20di%20rifiuti.md) | Ordinanza del DATEC del 18 ottobre 2005 sulle liste per il traffico di rifiuti |  | 2006-01-01 | 2006-01-01 ([RU 2005 5149](https://fedlex.data.admin.ch/eli/oc/2005/714)) |
 | [814.620](814.620%20Ordinanza%20concernente%20la%20restituzione%2C%20la%20ripresa%20e%20lo%20smaltimento%20degli%20apparecchi%20elettrici%E2%80%A6%20%28ORSAE%29.md) | Ordinanza del 14 gennaio 1998 concernente la restituzione, la ripresa e lo smaltimento degli apparecchi elettrici ed elettronici (ORSAE) | ORSAE | 1998-07-01 | 2006-01-01 ([RU 1999 1408](https://fedlex.data.admin.ch/eli/oc/1999/207)) |
