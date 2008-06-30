@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [814.710](814.710%20Ordinanza%20sulla%20protezione%20dalle%20radiazioni%20non%20ionizzanti%20%28ORNI%29.md) | Ordinanza del 23 dicembre 1999 sulla protezione dalle radiazioni non ionizzanti (ORNI) | ORNI | 2000-02-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
+| [814.710](814.710%20Ordinanza%20sulla%20protezione%20dalle%20radiazioni%20non%20ionizzanti%20%28ORNI%29.md) | Ordinanza del 23 dicembre 1999 sulla protezione dalle radiazioni non ionizzanti (ORNI) | ORNI | 2000-02-01 | 2008-07-01 |
