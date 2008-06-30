@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [0.232.141.1](0.232.141.1%20Trattato%20di%20cooperazione%20in%20materia%20di%20brevetti%20%28PCT%29.md) | Trattato di cooperazione del 19 giugno 1970 in materia di brevetti (PCT) | PCT | 1978-01-24 | 2007-03-06 ([RU 2007 1335](https://fedlex.data.admin.ch/eli/oc/2007/219)) |
 | [0.232.141.2](0.232.141.2%20Trattato%20sul%20diritto%20dei%20brevetti%20%282000%29.md) | Trattato del 1° giugno 2000 sul diritto dei brevetti |  | 2008-07-01 | 2008-07-01 ([RU 2008 2677](https://fedlex.data.admin.ch/eli/oc/2008/374)) |
 | [0.232.141.21](0.232.141.21%20Regolamento%20di%20esecuzione%20del%20trattato%20sul%20diritto%20dei%20brevetti%20%282000%29.md) | Regolamento di esecuzione del 1° giugno 2000 del trattato sul diritto dei brevetti |  | 2008-07-01 | 2008-07-01 ([RU 2008 2677](https://fedlex.data.admin.ch/eli/oc/2008/374)) |
+| [0.232.141.22](0.232.141.22%20Dichiarazioni%20comuni%20della%20conferenza%20diplomatica%20concernente%20il%20trattato%20sul%20diritto%E2%80%A6%20%282000%29.md) | Dichiarazioni comuni della conferenza diplomatica del 1° giugno 2000 concernente il trattato sul diritto dei brevetti e il regolamento di esecuzione del trattato sul diritto dei brevetti |  | 2008-07-01 | 2008-07-01 ([RU 2008 2677](https://fedlex.data.admin.ch/eli/oc/2008/374)) |
 | [0.232.142.1](0.232.142.1%20Convenzione%20concernente%20l%27unificazione%20di%20taluni%20elementi%20del%20diritto%20dei%20brevetti%20d%27invenzione%20%281963%29.md) | Convenzione del 27 novembre 1963 concernente l'unificazione di taluni elementi del diritto dei brevetti d'invenzione |  | 1980-08-01 | 2006-06-02 ([RU 1977 1709](https://fedlex.data.admin.ch/eli/oc/1977/1709_1709_1709)) |
 | [0.232.142.2](0.232.142.2%20Convenzione%20sul%20brevetto%20europeo%2C%20riveduta%20a%20Monaco%20il%2029%20novembre%202000%20%28CBE%202000%29.md) | Convenzione del 5 ottobre 1973 sul brevetto europeo, riveduta a Monaco il 29 novembre 2000 (CBE 2000) | CBE 2000 | 2007-12-13 | 2007-12-13 ([RU 2007 6479](https://fedlex.data.admin.ch/eli/oc/2007/848)) |
 | [0.232.142.202](0.232.142.202%20Accordo%20relativo%20all%27applicazione%20dell%27articolo%2065%20della%20Convenzione%E2%80%A6%20%28Accordo%20sulle%20lingue%29.md) | Accordo del 17 ottobre 2000 relativo all'applicazione dell'articolo 65 della Convenzione sul brevetto europeo (Accordo sulle lingue) |  | 2008-05-01 | 2008-05-01 ([RU 2008 1739](https://fedlex.data.admin.ch/eli/oc/2008/251)) |
