@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 124](https://img.shields.io/badge/Atti-124-A3261F)
+![Atti: 125](https://img.shields.io/badge/Atti-125-A3261F)
 
 ## Atti
 
@@ -33,6 +33,7 @@
 | [0.631.250.112](0.631.250.112%20Convenzione%20doganale%20concernente%20i%20contenitori%2C%201972%20%28con%20alllegati%20e%20protocollo%20di%20firma%29.md) | Convenzione doganale del 2 dicembre 1972 concernente i contenitori, 1972 (con alllegati e protocollo di firma) |  | 1977-04-12 | 2007-02-09 ([RU 2007 1907](https://fedlex.data.admin.ch/eli/oc/2007/274)) |
 | [0.631.250.12](0.631.250.12%20Convenzione%20europea%20concernente%20il%20trattamento%20doganale%20delle%20palette%20impiegate%20nei%20trasporti%E2%80%A6%20%281960%29.md) | Convenzione europea del 9 dicembre 1960 concernente il trattamento doganale delle palette impiegate nei trasporti internazionali |  | 1963-07-23 | 2008-06-25 ([RU 2008 4127](https://fedlex.data.admin.ch/eli/oc/2008/580)) |
 | [0.631.250.21](0.631.250.21%20Convenzione%20sulle%20agevolezze%20doganali%20a%20favore%20del%20turismo%20%281954%29.md) | Convenzione del 4 giugno 1954 sulle agevolezze doganali a favore del turismo |  | 1957-09-11 | 2008-07-02 ([RU 2008 4129](https://fedlex.data.admin.ch/eli/oc/2008/581)) |
+| [0.631.250.211](0.631.250.211%20Protocollo%20addizionale%20alla%20Convenzione%20sulle%20agevolezze%20doganali%20a%20favore%20del%20turismo%E2%80%A6%20%28con%20All.%29.md) | Protocollo addizionale del 4 giugno 1954  alla Convenzione sulle agevolezze doganali a favore del turismo, concernente l'importazione di documenti e materiale di propaganda turistica (con All.) |  | 1956-08-21 | 2008-07-02 ([RU 2008 4131](https://fedlex.data.admin.ch/eli/oc/2008/582)) |
 | [0.631.251.4](0.631.251.4%20Convenzione%20doganale%20concernente%20l%27importazione%20temporanea%20dei%20veicoli%E2%80%A6%20%28con%20Atto%20finale%20e%20allegati%29.md) | Convenzione doganale del 4 giugno 1954 concernente l'importazione temporanea dei veicoli stradali privati (con Atto finale e allegati) |  | 1957-12-15 | 1958-06-05 ([RU 2004 3669](https://fedlex.data.admin.ch/eli/oc/2004/503)) |
 | [0.631.251.7](0.631.251.7%20Convenzione%20doganale%20concernente%20l%27importazione%20temporanea%2C%20per%20uso%E2%80%A6%20%28con%20All.%20e%20Protocollo%20di%20firma%29.md) | Convenzione doganale del 18 maggio 1956 concernente l'importazione temporanea, per uso privato, di imbarcazioni da diporto e di aeromobili (con All. e Protocollo di firma) |  | 1960-10-05 | 1960-10-25 ([RU 2004 3671](https://fedlex.data.admin.ch/eli/oc/2004/504)) |
 | [0.631.252.511](0.631.252.511%20Convenzione%20doganale%20concernente%20il%20trasporto%20internazionale%20di%20merci%E2%80%A6%20%28con%20All.%20e%20Protocollo%20di%20firma%29.md) | Convenzione doganale del 15 gennaio 1959 concernente il trasporto internazionale di merci con libretti TIR (Convenzione TIR) (con All. e Protocollo di firma) |  | 1960-10-05 | 2007-09-28 ([RU 1960 1081](https://fedlex.data.admin.ch/eli/oc/1960/1037_1085_1081)) |
