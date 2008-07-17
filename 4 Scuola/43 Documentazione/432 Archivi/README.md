@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Settori
 
@@ -15,4 +15,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [432.51](432.51%20Legge%20federale%20sull%27erogazione%20di%20aiuti%20finanziari%20al%20Museo%20svizzero%20dei%20trasporti.md) | Legge federale del 20 marzo 2008 sull'erogazione di aiuti finanziari al Museo svizzero dei trasporti |  | 2008-07-18 | 2008-07-18 ([RU 2008 3517](https://fedlex.data.admin.ch/eli/oc/2008/454)) |
 | [432.61](432.61%20Legge%20federale%20sull%27erogazione%20di%20aiuti%20finanziari%20all%27Associazione%20Memoriav.md) | Legge federale del 16 dicembre 2005 sull'erogazione di aiuti finanziari all'Associazione Memoriav |  | 2006-05-01 | 2006-05-01 ([RU 2006 1255](https://fedlex.data.admin.ch/eli/oc/2006/219)) |
