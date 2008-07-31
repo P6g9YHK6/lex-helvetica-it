@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
 
 ## Atti
 
@@ -30,6 +30,7 @@
 | [748.132.13](748.132.13%20Ordinanza%20concernente%20il%20servizio%20civile%20della%20meteorologia%20aeronautica.md) | Ordinanza del 26 maggio 1999 concernente il servizio civile della meteorologia aeronautica |  | 1999-06-01 | 1999-06-01 ([RU 1999 1814](https://fedlex.data.admin.ch/eli/oc/1999/293)) |
 | [748.134.4](748.134.4%20Accordo-14%20gennaio%201998%20tra%20la%20Confederazione%20Svizzera%2C%20rappresentata%E2%80%A6%20%28Accordo%20di%20cooperazione%29.md) | Accordo del 25 novembre 1997/14 gennaio 1998 tra la Confederazione Svizzera, rappresentata dal Consiglio federale, e i Cantoni Basilea Città e Basilea Campagna, rappresentati dal rispettivo Consiglio di Stato, riguardo alla cooperazione in materia di salvaguardia degli interessi svizzeri nell'aeroporto binazionale di Basilea-Mulhouse (Accordo di cooperazione) |  | 1998-01-14 | 1998-01-14 ([RU 1998 2302](https://fedlex.data.admin.ch/eli/oc/1998/2302_2302_2302)) |
 | [748.215.1](748.215.1%20Ordinanza%20del%20DATEC%20concernente%20la%20navigabilit%C3%A0%20degli%20aeromobili%20%28ODNA%29.md) | Ordinanza del DATEC del 18 settembre 1995 concernente la navigabilità degli aeromobili (ODNA) | ODNA | 1996-01-01 | 2008-08-01 ([RU 2008 3629](https://fedlex.data.admin.ch/eli/oc/2008/473)) |
+| [748.215.2](748.215.2%20Ordinanza%20dell%27UFAC%20concernente%20l%27esame%20degli%20aeromobili.md) | Ordinanza dell'UFAC del 15 aprile 1970 concernente l'esame degli aeromobili |  | 1970-06-01 | 2008-08-01 ([RU 2008 3647](https://fedlex.data.admin.ch/eli/oc/2008/474)) |
 | [748.215.3](748.215.3%20Ordinanza%20de%20DATEC%20sulle%20emissioni%20di%20aeromobili%20%28OEA%29.md) | Ordinanza de DATEC del 10 gennaio 1996 sulle emissioni di aeromobili (OEA) | OEA | 1996-02-01 | 2005-07-01 ([RU 2005 2521](https://fedlex.data.admin.ch/eli/oc/2005/431)) |
 | [748.216.1](748.216.1%20Ordinanza%20dell%27UFAC%20sui%20contrassegni%20degli%20aeromobili%20%28OCA%29.md) | Ordinanza dell'UFAC del 6 settembre 1984 sui contrassegni degli aeromobili (OCA) | OCA | 1984-11-01 | 2000-11-01 ([RU 2000 2488](https://fedlex.data.admin.ch/eli/oc/2000/396)) |
 | [748.217.1](748.217.1%20Legge%20federale%20sul%20registro%20aeronautico%20%28LRA%29.md) | Legge federale del 7 ottobre 1959 sul registro aeronautico | LRA | 1961-01-01 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
