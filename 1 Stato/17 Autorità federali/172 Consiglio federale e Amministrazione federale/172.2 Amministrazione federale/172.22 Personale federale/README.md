@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 42](https://img.shields.io/badge/Atti-42-A3261F)
+![Atti: 41](https://img.shields.io/badge/Atti-41-A3261F)
 
 ## Settori
 
@@ -15,5 +15,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.221.10](172.221.10%20Legge%20federale%20sull%27ordinamento%20dei%20funzionari%20%28Ordinamento%20dei%20funzionari%2C%20OF%29.md) | Legge federale del 30 giugno 1927 sull'ordinamento dei funzionari (Ordinamento dei funzionari, OF) | OF | 1928-01-01 | 2002-01-01 ([RU 2001 2197](https://fedlex.data.admin.ch/eli/oc/2001/318)) |
 | [172.221.101.21](172.221.101.21%20Ordinanza%20concernente%20gli%20aumenti%20salariali%20individuali%20nell%27Amministrazione%20federale%20nel%202002.md) | Ordinanza del 7 dicembre 2001 concernente gli aumenti salariali individuali nell'Amministrazione federale nel 2002 |  | 2002-01-01 | 2002-01-01 ([RU 2002 159](https://fedlex.data.admin.ch/eli/oc/2002/28)) |
