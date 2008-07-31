@@ -3,8 +3,8 @@ sr: "700"
 title: "Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT)"
 short: "LPT"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20080101/it"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20080801/it"
+version_date: "2008-08-01"
 type: "Legge federale"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sulla pianificazione del territorio, LPT)[^legge_sulla_pianificazione_del_territori-1]
 
-del 22 giugno 1979 (Stato 1° gennaio 2008)
+del 22 giugno 1979 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -495,16 +495,21 @@ Diritto federale
 
 ## Titolo sesto: Disposizioni finali
 
-### Art. 35 Termini per i piani direttori e d’utilizzazione <a id="art-35"></a>
+### Art. 35 Termini per i piani d’utilizzazione[^art_35-1] <a id="art-35"></a>
 
 <sup>1</sup> I Cantoni provvedono affinché:
 
-- a. i piani direttori siano al più tardi presenti cinque anni dopo l’entrata in vigore della legge;
+- a.[^art_35-2] ...
 - b. i piani d’utilizzazione siano elaborati in tempo utile, o comunque presenti otto anni dopo l’entrata in vigore della legge.
 
-<sup>2</sup> Il Consiglio federale può eccezionalmente prorogare il termine per i piani direttori.
+<sup>2</sup> …[^art_35-3]
 
-<sup>3</sup> I piani direttori e i piani d’utilizzazione cantonali vigenti al momento dell’entrata in vigore della presente legge rimangono validi secondo il diritto cantonale fintanto che non saranno approvati dall’autorità competente.
+<sup>3</sup> I piani d’utilizzazione vigenti al momento dell’entrata in vigore della presente legge rimangono validi secondo il diritto cantonale fintanto che non saranno approvati dall’autorità competente.[^art_35-4]
+
+[^art_35-1]: Nuovo testo giusta il n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575). 
+[^art_35-2]: Abgrogata dal n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575). 
+[^art_35-3]: Abgrogato dal n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575). 
+[^art_35-4]: Nuovo testo giusta il n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575). 
 
 ### Art. 36 Misure introduttive dei Cantoni <a id="art-36"></a>
 
@@ -530,19 +535,9 @@ Il Consiglio federale stabilisce a quali condizioni sono autorizzati i cambiamen
 
 [^art_37a-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046; FF 1996 III 457). 
 
-### Art. 38 Modificazione della legge federale contro l’inquinamento delle acque <a id="art-38"></a>
+### Art. 38[^art_38-1] <a id="art-38"></a>
 
-La legge federale dell’8 ottobre 1971[^art_38-1] contro l’inquinamento delle acque è modificata come segue:
-
-Art. 19
-
-…
-
-Art. 20
-
-…
-
-[^art_38-1]: [RU 1972 1120, 1980 1796, 1982 1961, 1984 1122 art. 66 n. 3, 1985 660 n. I 51, 1991 362 n. II 402 857 all. n. 19, 1992 288 all. n. 32. RU 1992 1860 art. 74] 
+[^art_38-1]: Abgrogato dal n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575). 
 
 ### Art. 39 Referendum e entrata in vigore <a id="art-39"></a>
 
