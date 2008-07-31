@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
+![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
 
 ## Atti
 
@@ -13,10 +13,9 @@
 | [5.1.4.1](5.1.4.1%20Regolamento%20dell%E2%80%99Istituto%20cantonale%20per%20l%E2%80%99abilitazione%20e%20l%E2%80%99aggiornamento%20dei%20docenti.md) | Regolamento dell’Istituto cantonale per l’abilitazione e l’aggiornamento dei docenti |  | 2002-09-01 | 2002-09-01 |
 | [5.1.4.3.1](5.1.4.3.1%20Regolamento%20concernente%20il%20finanziamento%20dei%20corsi%20di%20aggiornamento%20dei%20docenti.md) | Regolamento concernente il finanziamento dei corsi di aggiornamento dei docenti |  | 2003-12-12 | 2008-05-09 |
 | [5.1.4.3.4](5.1.4.3.4%20Regolamento%20sul%20riconoscimento%20dei%20titoli%20di%20studio%20e%20sulle%20procedure%20d%E2%80%99assunzione%20nelle%20scuole%E2%80%A6.md) | Regolamento sul riconoscimento dei titoli di studio e sulle procedure d’assunzione nelle scuole medie, nelle scuole medie superiori e in altri gradi di scuole |  | 2004-12-03 | 2004-12-03 |
-| [5.1.4.3.5](5.1.4.3.5%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20d%27%20insegnamento%20specializzato.md) | Regolamento concernente il riconoscimento dei diplomi d' insegnamento specializzato |  | 1999-01-01 | 1999-01-01 |
 | [5.1.5.3](5.1.5.3%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20delle%20scuole%20universitarie%20per%20i%20docenti%E2%80%A6.md) | Regolamento concernente il riconoscimento dei diplomi delle scuole universitarie per i docenti e le docenti del settore prescolastico e del settore elementare |  | 1999-08-01 | 2008-01-01 |
 | [5.1.5.5](5.1.5.5%20Regolamento%20concernente%20il%20sussidio%20delle%20spese%20dell%27edilizia%20scolastica%20dei%20Comuni%20e%20dei%20consorzi.md) | Regolamento concernente il sussidio delle spese dell'edilizia scolastica dei Comuni e dei consorzi |  | 2005-04-29 | 2005-04-29 |
-| [5.1.7.2](5.1.7.2%20Regolamento%20degli%20studi%20liceali.md) | Regolamento degli studi liceali |  | 2006-09-01 | 2007-08-01 |
+| [5.1.7.2](5.1.7.2%20Regolamento%20degli%20studi%20liceali.md) | Regolamento degli studi liceali |  | 2006-09-01 | 2008-08-01 |
 | [5.1.7.3](5.1.7.3%20Regolamento%20concernente%20i%20comprensori%20di%20frequenza%20dei%20licei%20cantonali.md) | Regolamento concernente i comprensori di frequenza dei licei cantonali |  | 2004-09-01 | 2004-09-01 |
 | [5.1.7.3.1](5.1.7.3.1%20Regolamento%20concernente%20il%20riconoscimento%20degli%20attestati%20liceali%20di%20maturit%C3%A0%20%28RRM%29.md) | Regolamento concernente il riconoscimento degli attestati liceali di maturità | RRM | 1995-08-01 | 2004-04-01 |
 | [5.1.7.3.2](5.1.7.3.2%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20d%27insegnamento%20per%20i%20licei.md) | Regolamento concernente il riconoscimento dei diplomi d'insegnamento per i licei |  | 1998-08-01 | 1998-08-01 |
@@ -27,8 +26,8 @@
 | [5.1.8.4](5.1.8.4%20Accordo%20intercantonale%20sul%20riconoscimento%20dei%20diplomi%20scolastici%20e%20professionali.md) | Accordo intercantonale del 18 febbraio 1993 sul riconoscimento dei diplomi scolastici e professionali |  | 1995-01-01 | 2008-01-01 |
 | [5.1.8.4.1](5.1.8.4.1%20Decreto%20legislativo%20concernente%20l%E2%80%99adesione%20del%20Canton%20Ticino%20all%E2%80%99Accordo%20intercantonale%E2%80%A6.md) | Decreto legislativo concernente l’adesione del Canton Ticino all’Accordo intercantonale del 18 febbraio 1993 sul riconoscimento dei diplomi scolastici e professionali |  | 1995-03-17 | 2007-03-23 |
 | [5.1.8.4.10](5.1.8.4.10%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20d%27insegnamento%20per%20le%20scuole%20di%20maturit%C3%A0.md) | Regolamento concernente il riconoscimento dei diplomi d'insegnamento per le scuole di maturità |  | 2008-04-01 | 2008-04-01 |
+| [5.1.8.4.11](5.1.8.4.11%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20nel%20settore%20della%20pedagogia%20specializzata%E2%80%A6.md) | Regolamento concernente il riconoscimento dei diplomi nel settore della pedagogia specializzata (orientamento educazione speciale precoce e orientamento insegnamento speciale) |  | 2008-08-01 | 2008-08-01 |
 | [5.1.8.4.2](5.1.8.4.2%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20d%E2%80%99insegnamento%20per%20le%20scuole%20di%20maturit%C3%A0.md) | Regolamento concernente il riconoscimento dei diplomi d’insegnamento per le scuole di maturità |  | 2006-01-01 | 2006-01-01 |
-| [5.1.8.4.3](5.1.8.4.3%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20in%20pedagogia.md) | Regolamento concernente il riconoscimento dei diplomi in pedagogia |  | 2004-04-01 | 2004-04-01 |
 | [5.1.8.4.3](5.1.8.4.3%20Regolamento%20concernente%20il%20riconoscimento%20dell%E2%80%99attestato%20di%20maturit%C3%A0%E2%80%A6%20%28Regolamento%20Passerella%29%20%282004%29.md) | Regolamento concernente il riconoscimento dell’attestato di maturità professionale per l’ammissione alle scuole universitarie | Regolamento Passerella | 2004-04-01 | - |
 | [5.1.8.4.4](5.1.8.4.4%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20delle%20scuole%20universitarie%20per%20i%20docenti%E2%80%A6.md) | Regolamento concernente il riconoscimento dei diplomi delle scuole universitarie per i docenti e le docenti del livello prescolastico e del livello elementare |  | 2006-01-01 | 2006-01-01 |
 | [5.1.8.4.5](5.1.8.4.5%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20delle%20scuole%20universitarie%20per%20i%20docenti%E2%80%A6.md) | Regolamento concernente il riconoscimento dei diplomi delle scuole universitarie per i docenti e le docenti del livello secondario I |  | 2006-01-01 | 2008-01-01 |
