@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
 
 ## Settori
 
@@ -19,4 +19,3 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [742.151.4](742.151.4%20Ordinanza%20sugli%20orari%20%28OOra%29.md) | Ordinanza del 25 novembre 1998 sugli orari (OOra) | OOra | 1999-01-01 | 1999-01-01 ([RU 1999 698](https://fedlex.data.admin.ch/eli/oc/1999/103)) |
-| [742.194](742.194%20Legge%20federale%20sul%20risanamento%20della%20Compagnie%20des%20Chemins%20de%20fer%20fribourgeois%20%28GFM%29.md) | Legge federale del 23 giugno 2000 sul risanamento della Compagnie des Chemins de fer fribourgeois (GFM) |  | 2001-01-01 | 2001-01-01 ([RU 2001 132](https://fedlex.data.admin.ch/eli/oc/2001/28)) |
