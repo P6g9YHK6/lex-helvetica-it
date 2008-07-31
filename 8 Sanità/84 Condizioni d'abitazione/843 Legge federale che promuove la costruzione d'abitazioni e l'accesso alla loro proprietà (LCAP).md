@@ -3,8 +3,8 @@ sr: "843"
 title: "Legge federale del 4 ottobre 1974 che promuove la costruzione d'abitazioni e l'accesso alla loro proprietà (LCAP)"
 short: "LCAP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20070101/it"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20080801/it"
+version_date: "2008-08-01"
 type: "Legge federale"
 adopted: "1974-10-04"
 in_force_since: "1975-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LCAP)[^lcap_1-1]
 
-del 4 ottobre 1974 (Stato 13  giugno 2006)
+del 4 ottobre 1974 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -470,15 +470,9 @@ Il promovimento presuppone che gli imprenditori e le organizzazioni rispondano a
 
 <sup>3</sup> L’Ufficio coordina l’attività esecutiva della Confederazione e dei Cantoni.
 
-### Art. 55 Commissione federale per la costruzione di abitazioni <a id="art-55"></a>
+### Art. 55[^art_55-1] <a id="art-55"></a>
 
-<sup>1</sup> La Commissione federale per la costruzione di abitazioni è l’organo consultivo della Confederazione per i problemi dell’abitazione.
-
-<sup>2</sup> La Commissione vigila sugli effetti della presente legge, segue l’evoluzione del mercato delle abitazioni, propone al Consiglio federale e ai Dipartimenti competenti modificazioni della legge e misure di esecuzione.
-
-<sup>3</sup> La Commissione consta di 15 a 21 membri nominati dal Consiglio federale nella cerchia dei Cantoni, dell’economia e delle scienze nonché dei locatari e dei locatori.
-
-<sup>4</sup> La segreteria della Commissione è assunta dall’Ufficio federale.
+[^art_55-1]: Abrogato dal n. II 47 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575). 
 
 ### Art. 56 Competenza e procedura per le domande di aiuto creditizio <a id="art-56"></a>
 
@@ -569,15 +563,14 @@ Trattamento dei dati
 
 <sup>3</sup> Fino al momento dell’entrata in vigore della legge federale del 22 giugno 1979[^art_65-2] sulla pianificazione del territorio, la Confederazione concede sul fondamento della presente legge contributi alle spese di pianificazione a livello nazionale, regionale e locale nella misura in cui è promosso un insediamento adeguato a lunga scadenza.
 
-<sup>4</sup> Fin che i Cantoni dispongono di fondi destinati al promovimento della costruzione di abitazioni nell’ambito della legge del 19 marzo 1965, ma al più tardi fino al 31 dicembre 1976, l’aiuto federale può essere promesso sul fondamento di detta legge. Per tale scopo è messa a disposizione una somma supplettiva di 50 milioni di franchi per contributi secondo l’articolo 7 capoversi 1 a 3[^art_65-3] e l’articolo 9 capoverso 3 della legge federale del 19 marzo 1965.
+<sup>4</sup> Fin che i Cantoni dispongono di fondi destinati al promovimento della costruzione di abitazioni nell’ambito della legge del 19 marzo 1965, ma al più tardi fino al 31 dicembre 1976, l’aiuto federale può essere promesso sul fondamento di detta legge. Per tale scopo è messa a disposizione una somma supplettiva di 50 milioni di franchi per contributi secondo l’articolo 7 capoversi 1 a 3 e l’articolo 9 capoverso 3 della legge federale del 19 marzo 1965.
 
-<sup>5</sup> Con l’entrata in vigore della legge del 21 marzo 2003[^art_65-4] sulla promozione dell’alloggio, l’aiuto federale è assegnato solo in base al nuovo diritto.[^art_65-5]
+<sup>5</sup> Con l’entrata in vigore della legge del 21 marzo 2003[^art_65-3] sulla promozione dell’alloggio, l’aiuto federale è assegnato solo in base al nuovo diritto.[^art_65-4]
 
 [^art_65-1]: [RU 1966 449, 1970 891, 1973 448 1115, 1977 2249 I 622, 1991 362 II 415, 1992 288 all. n. 40. RU 2003 3083 art. 58 n. 1]. Vedi ora la L del 21 mar. 2003 sulla promozione dell’alloggio (RS 842). 
 [^art_65-2]: RS 700 
-[^art_65-3]: Il cpv. 3 è abrogato. 
-[^art_65-4]: RS 842 
-[^art_65-5]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 (RU 2003 3098 3099; FF 2002 2543). 
+[^art_65-3]: RS 842 
+[^art_65-4]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 (RU 2003 3098 3099; FF 2002 2543). 
 
 ### Art. 66 Cooperazione dei Cantoni <a id="art-66"></a>
 
