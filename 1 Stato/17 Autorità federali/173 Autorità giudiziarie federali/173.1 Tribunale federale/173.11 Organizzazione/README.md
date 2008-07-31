@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [173.110](173.110%20Legge%20sul%20Tribunale%20federale%20%28LTF%29.md) | Legge del 17 giugno 2005 sul Tribunale federale (LTF) | LTF | 2007-01-01 | 2007-04-01 ([RU 2007 737](https://fedlex.data.admin.ch/eli/oc/2007/150)) |
+| [173.110](173.110%20Legge%20sul%20Tribunale%20federale%20%28LTF%29.md) | Legge del 17 giugno 2005 sul Tribunale federale (LTF) | LTF | 2007-01-01 | 2008-08-01 ([RU 2008 3437](https://fedlex.data.admin.ch/eli/oc/2008/447)) |
 | [173.110.1](173.110.1%20Ordinanza%20dell%27Assemblea%20federale%20concernente%20i%20posti%20di%20giudice%20del%20Tribunale%20federale.md) | Ordinanza dell'Assemblea federale del 23 giugno 2006 concernente i posti di giudice del Tribunale federale |  | 2007-01-01 | 2007-01-01 ([RU 2006 2739](https://fedlex.data.admin.ch/eli/oc/2006/424)) |
 | [173.110.131](173.110.131%20Regolamento%20del%20Tribunale%20federale%20%28RTF%29.md) | Regolamento del 20 novembre 2006 del Tribunale federale (RTF) | RTF | 2007-01-01 | 2007-01-01 ([RU 2006 5635](https://fedlex.data.admin.ch/eli/oc/2006/834)) |
 | [173.110.132](173.110.132%20Regolamento%20del%20Tribunale%20federale%20concernente%20la%20vigilanza%20sul%20Tribunale%20penale%20federale%E2%80%A6.md) | Regolamento del Tribunale federale dell' 11 settembre 2006 concernente la vigilanza sul Tribunale penale federale, il Tribunale amministrativo federale e il Tribunale federale dei brevetti (Regolamento sulla vigilanza del Tribunale federale, RVTF) | RVTF | 2007-01-01 | 2007-01-01 ([RU 2006 5659](https://fedlex.data.admin.ch/eli/oc/2006/835)) |
