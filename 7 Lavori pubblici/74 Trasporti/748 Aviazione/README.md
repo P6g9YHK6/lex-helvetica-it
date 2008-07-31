@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
 
 ## Atti
 
@@ -19,8 +19,7 @@
 | [748.126.3](748.126.3%20Ordinanza%20concernente%20le%20inchieste%20sugli%20infortuni%20aeronautici%20e%20incidenti%20gravi%20%28OIIA%29.md) | Ordinanza del 23 novembre 1994 concernente le inchieste sugli infortuni aeronautici e incidenti gravi (OIIA) | OIIA | 1995-01-01 | 2003-12-01 ([RU 2003 4039](https://fedlex.data.admin.ch/eli/oc/2003/588)) |
 | [748.127.1](748.127.1%20Ordinanza%20del%20DATEC%20concernente%20le%20norme%20d%27esercizio%20per%20il%20traffico%20aereo%20commerciale%20%28ONE%20I%29.md) | Ordinanza del DATEC del 23 novembre 1973 concernente le norme d'esercizio per il traffico aereo commerciale (ONE I) | ONE I | 1974-01-01 | 2007-08-01 ([RU 2007 3653](https://fedlex.data.admin.ch/eli/oc/2007/455)) |
 | [748.127.2](748.127.2%20Ordinanza%20concernente%20il%20personale%20di%20manutenzione%20d%E2%80%99aeromobili%20%28OPMA%29.md) | Ordinanza concernente il personale di manutenzione d’aeromobili (OPMA) | OPMA | 2000-10-01 | 2000-10-01 ([RU 2000 2412](https://fedlex.data.admin.ch/eli/oc/2000/385)) |
-| [748.127.3](748.127.3%20Ordinanza%201%20concernente%20le%20imprese%20di%20manutenzione%20d%27aeromobili%20%28OJAR-145%29.md) | Ordinanza 1 del 20 ottobre 1995 concernente le imprese di manutenzione d'aeromobili (OJAR-145) | OJAR-145 | 1996-01-01 | 2004-04-01 ([RU 2004 1661](https://fedlex.data.admin.ch/eli/oc/2004/206)) |
-| [748.127.4](748.127.4%20Ordinanza%202%20concernente%20le%20imprese%20di%20manutenzione%20di%20aeromobili%20%28O%202%20IMA%29.md) | Ordinanza 2 concernente le imprese di manutenzione di aeromobili (O 2 IMA) |  | 2004-04-01 | 2004-04-01 ([RU 2004 1661](https://fedlex.data.admin.ch/eli/oc/2004/206)) |
+| [748.127.4](748.127.4%20Ordinanza%20del%20DATEC%20concernente%20le%20imprese%20di%20manutenzione%20di%20aeromobili%20%28OIMA%29.md) | Ordinanza del DATEC del 19 marzo 2004 concernente le imprese di manutenzione di aeromobili (OIMA) | OIMA | 2004-04-01 | 2008-08-01 ([RU 2008 3617](https://fedlex.data.admin.ch/eli/oc/2008/471)) |
 | [748.127.6](748.127.6%20Ordinanza%20del%20DATEC%20sull%27applicabilit%C3%A0%20delle%20prescrizioni%20CE%20nel%20settore%20della%20sicurezza%20aerea.md) | Ordinanza del DATEC del 20 novembre 2006 sull'applicabilità delle prescrizioni CE nel settore della sicurezza aerea |  | 2006-12-01 | 2006-12-01 ([RU 2006 4663](https://fedlex.data.admin.ch/eli/oc/2006/710)) |
 | [748.128](748.128%20Ordinanza%20concernente%20la%20delimitazione%20del%20traffico%20di%20linea%20dagli%20altri%20tipi%20di%20traffico%20aereo%E2%80%A6.md) | Ordinanza dell'11 agosto 1993 concernente la delimitazione del traffico di linea dagli altri tipi di traffico aereo commerciale |  | 1993-09-01 | 1993-09-01 ([RU 1993 2417](https://fedlex.data.admin.ch/eli/oc/1993/2417_2417_2417)) |
 | [748.131.1](748.131.1%20Ordinanza%20sull%27infrastruttura%20aeronautica%20%28OSIA%29.md) | Ordinanza del 23 novembre 1994 sull'infrastruttura aeronautica (OSIA) | OSIA | 1995-01-01 | 2008-03-15 ([RU 2008 595](https://fedlex.data.admin.ch/eli/oc/2008/135)) |
