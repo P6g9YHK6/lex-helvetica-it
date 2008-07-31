@@ -5,6 +5,8 @@ short: "LEspr"
 eli: "https://fedlex.data.admin.ch/eli/cc/47/689_701_723"
 version_eli: "https://fedlex.data.admin.ch/eli/cc/47/689_701_723/20070101/it"
 version_date: "2007-01-01"
+stale: true
+current_version_date: "2008-08-01"
 type: "Legge federale"
 adopted: "1930-06-20"
 in_force_since: "1932-01-01"
