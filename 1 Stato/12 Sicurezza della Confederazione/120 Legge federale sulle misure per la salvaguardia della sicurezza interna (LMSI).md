@@ -3,8 +3,8 @@ sr: "120"
 title: "Legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna (LMSI)"
 short: "LMSI"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20080101/it"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20080801/it"
+version_date: "2008-08-01"
 type: "Legge federale"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (LMSI)
 
-del 21 marzo 1997 (Stato 1° gennaio 2008)
+del 21 marzo 1997 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -87,7 +87,7 @@ La presente legge ha lo scopo di garantire i fondamenti democratici e costituzio
 
 <sup>3</sup> L’Ufficio federale adempie i compiti federali definiti dalla presente legge, nella misura in cui non siano attribuiti ad altro organo.
 
-[^art_5adempimento-1]: Nuovo testo giusta il n. II 1 dell'all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RS 192.12).
+[^art_5adempimento-1]: Nuovo testo giusta il n. II 1 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RS 192.12).
 [^art_5adempimento-2]: RS 192.12
 [^art_5adempimento-3]: Nuovo testo giusta il n. n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703 3709; FF 2005 5009).
 
@@ -244,7 +244,7 @@ I Cantoni informano spontaneamente l’Ufficio federale quando vengono a conosce
 - c. la comunicazione avviene nell’interesse della persona di cui si tratta e quest’ultima vi ha acconsentito oppure se le circostanze permettono di presumerne l’accordo;
 - d. la comunicazione è indispensabile alla salvaguardia di interessi considerevoli inerenti alla sicurezza della Svizzera o dello Stato destinatario.
 
-<sup>4</sup> La comunicazione all’estero non può avvenire se la persona interessata dovesse, in ragione della trasmissione dei dati, essere esposta al pericolo di una doppia punizione o a pregiudizi gravi per la salute, la vita, o la libertà ai sensi della Convenzione europea dei diritti dell’uomo del 4 novembre 1950[^art_17comunicazione-1].
+<sup>4</sup> La comunicazione all’estero non può avvenire se la persona interessata dovesse, in ragione della trasmissione dei dati, essere esposta al pericolo di una doppia punizione o a pregiudizi gravi per la salute, la vita, o la libertà ai sensi della Convenzione del 4 novembre 1950[^art_17comunicazione-1] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali.
 
 <sup>5</sup> Se i dati personali sono richiesti nel quadro di una procedura, si applicano le disposizioni determinanti in materia di assistenza giudiziaria.
 
@@ -312,13 +312,15 @@ I Cantoni informano spontaneamente l’Ufficio federale quando vengono a conosce
 
 <sup>2</sup> Il servizio specializzato comunica alla persona controllata il risultato delle indagini e della valutazione del rischio per la sicurezza. La persona controllata può, entro dieci giorni, consultare i documenti del controllo e chiedere la rettificazione dei dati errati nonché, se si tratta di documenti della Confederazione, esigere la distruzione dei dati superati o l’apposizione di una nota di contestazione. Alla limitazione dell’informazione si applica l’articolo 9 della legge federale del 19 giugno 1992[^art_21esecuzione-1] sulla protezione dei dati.
 
-<sup>3</sup> Se la dichiarazione di sicurezza non viene rilasciata o è vincolata a riserve, la persona interessata può ricorrere a un’istanza ricorsuale indipendente dall’amministrazione.
+<sup>3</sup> Se la dichiarazione di sicurezza non viene rilasciata o è vincolata a riserve, la persona interessata può ricorrere al Tribunale amministrativo federale.[^art_21esecuzione-2]
 
 <sup>4</sup> Il servizio specializzato sottopone per scritto la valutazione del rischio per la sicurezza all’autorità competente in merito alla nomina o al conferimento della funzione. L’autorità non è vincolata dalla valutazione fornita dal servizio specializzato. Il Consiglio federale disciplina le competenze in merito ai controlli giusta l’articolo 19 capoverso 1 lettera d.
 
-<sup>5</sup> Il Consiglio federale disciplina i dettagli del controllo di sicurezza, segnatamente i diritti di consultazione delle persone interessate e dell’autorità di nomina nonché la conservazione, l’ulteriore utilizzazione e la distruzione dei dati. Esso nomina l’autorità di ricorso e ne disciplina la procedura.
+<sup>5</sup> Il Consiglio federale disciplina i dettagli del controllo di sicurezza, segnatamente i diritti di consultazione delle persone interessate e dell’autorità di nomina nonché la conservazione, l’ulteriore utilizzazione e la distruzione dei dati. …[^art_21esecuzione-3]
 
 [^art_21esecuzione-1]: RS 235.1
+[^art_21esecuzione-2]: Nuovo testo giusta il n. II 1 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+[^art_21esecuzione-3]: Per. abrogato dal n. II 1 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 
 ## Sezione 5: Compiti relativi alla protezione di persone ed edifici
 
@@ -382,7 +384,7 @@ D’intesa con l’Ufficio federale, i Cantoni prendono sul loro territorio le m
 
 <sup>10</sup> Il diritto di ottenere informazioni relative ai dati che figurano nel sistema d’informazione e il diritto di farli rettificare sono retti dagli articoli 5 e 8 della legge federale del 19 giugno 1992[^art_24ainformazioni-1] sulla protezione dei dati. L’Ufficio federale comunica alla persona interessata la registrazione e la cancellazione dei dati che la riguardano nel sistema d’informazione.
 
-[^art_24ainformazioni-1]: RS 235.1; FF 2005 5009
+[^art_24ainformazioni-1]: RS 235.1
 
 ### Art. 24*b*[^art_24baree-1] Aree vietate <a id="art-24b"></a>
 
