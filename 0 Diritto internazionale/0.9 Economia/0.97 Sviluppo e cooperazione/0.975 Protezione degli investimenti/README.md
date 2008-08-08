@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 88](https://img.shields.io/badge/Atti-88-A3261F)
+![Atti: 89](https://img.shields.io/badge/Atti-89-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [0.975.2](0.975.2%20Convenzione%20per%20la%20composizione%20delle%20controversie%20relative%20agli%20investimenti%20fra%20Stati%E2%80%A6%20%281965%29.md) | Convenzione del 18 marzo 1965 per la composizione delle controversie relative agli investimenti fra Stati e cittadini d'altri Stati |  | 1968-06-14 | 2007-05-18 ([RU 2008 43](https://fedlex.data.admin.ch/eli/oc/2008/19)) |
 | [0.975.212.3](0.975.212.3%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Albania%20concernente%20la%20promozione%20e%20la%20protezione%E2%80%A6%20%281992%29.md) | Accordo del 22 settembre 1992 tra il Consiglio federale svizzero e il Governo della Repubblica di Albania concernente la promozione e la protezione reciproche degli investimenti |  | 1993-04-30 | 1993-04-30 ([RU 1999 1797](https://fedlex.data.admin.ch/eli/oc/1999/289)) |
 | [0.975.212.7](0.975.212.7%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Popolare%20Democratica%20d%27Algeria%20concernente%20la%20promozione%E2%80%A6%20%282004%29.md) | Accordo del 30 novembre 2004 tra il Consiglio federale svizzero e il Governo della Repubblica Popolare Democratica d'Algeria concernente la promozione e la protezione reciproca degli investimenti |  | 2005-08-15 | 2005-08-15 ([RU 2006 1911](https://fedlex.data.admin.ch/eli/oc/2006/298)) |
+| [0.975.214.9](0.975.214.9%20Accordo%20con%20il%20Regno%20dell%27Arabia%20Saudita%20concernente%20la%20promozione%20e%20la%20protezione%20reciproca%E2%80%A6%20%282006%29.md) | Accordo del 1° aprile 2006 tra la Confederazione Svizzera e il Regno dell'Arabia Saudita concernente la promozione e la protezione reciproca degli investimenti |  | 2008-08-09 | 2008-08-09 ([RU 2008 3709](https://fedlex.data.admin.ch/eli/oc/2008/492)) |
 | [0.975.215.4](0.975.215.4%20Accordo%20con%20la%20Repubblica%20Argentina%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281991%29.md) | Accordo del 12 aprile 1991 tra la Confederazione Svizzera e la Repubblica Argentina concernente la promozione e la protezione reciproche degli investimenti |  | 1992-11-06 | 1992-11-06 ([RU 1999 1598](https://fedlex.data.admin.ch/eli/oc/1999/240)) |
 | [0.975.215.6](0.975.215.6%20Accordo%20con%20il%20Governo%20della%20Repubblica%20d%27Armenia%20concernente%20la%20promozione%20e%20la%20protezione%E2%80%A6%20%281998%29.md) | Accordo del 19 novembre 1998 tra il Consiglio federale svizzero e il Governo della Repubblica d'Armenia concernente la promozione e la protezione reciproche degli investimenti |  | 2002-11-04 | 2002-11-04 ([RU 2003 2453](https://fedlex.data.admin.ch/eli/oc/2003/359)) |
 | [0.975.216.4](0.975.216.4%20Accordo%20con%20il%20Governo%20della%20Repubblica%20dell%27Azerbaigian%20concernente%20la%20promozione%E2%80%A6%20%282006%29.md) | Accordo del 23 febbraio 2006 tra il Consiglio federale svizzero e il Governo della Repubblica dell'Azerbaigian concernente la promozione e la protezione reciproca degli investimenti |  | 2007-06-25 | 2007-06-25 ([RU 2007 4371](https://fedlex.data.admin.ch/eli/oc/2007/590)) |
