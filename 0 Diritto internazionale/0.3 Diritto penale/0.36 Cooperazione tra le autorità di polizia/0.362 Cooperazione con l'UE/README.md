@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -19,3 +19,4 @@
 | [0.362.380.003](0.362.380.003%20Scambio%20di%20note%20con%20la%20Comunit%C3%A0%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 28 marzo 2008 tra la Svizzera e la Comunità europea concernente il recepimento della Decisione 2006/684/CE del Consiglio del 5 ottobre 2006 recante modifica dell'allegato 2, inventario A, dell'istruzione consolare comune relativamente ai requisiti per i visti per i titolari di passaporti d iplomatici e di servizio indonesiani (Sviluppo dell'acquis di Schengen) |  | 2008-03-28 | 2008-03-28 ([RU 2008 1205](https://fedlex.data.admin.ch/eli/oc/2008/218)) |
 | [0.362.380.004](0.362.380.004%20Scambio%20di%20note%20con%20la%20Comunit%C3%A0%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 28 marzo 2008 tra la Svizzera e la Comunità europea concernente il recepimento del Regolamento (CE) n. 1932/2006 del Consiglio del 21 dicembre 2006 che modifica il regolamento (CE) n. 539/2001 relativo all'elenco dei paesi terzi i cui cittadini devono essere in possesso del visto (Sviluppo dell'acquis di Schengen) |  | 2008-03-28 | 2008-03-28 ([RU 2008 1207](https://fedlex.data.admin.ch/eli/oc/2008/219)) |
 | [0.362.380.011](0.362.380.011%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 28 marzo 2008 tra la Svizzera e l'Unione europea concernente il recepimento della decisione 2006/560/GAI del Consiglio, del 24 luglio 2006, recante modifica della decisione 2003/170/GAI relativa all'utilizzo comune degli ufficiali di collegamento distaccati all'estero dalle autorità degli Stati membri incaricate dell'applicazione della legge (Sviluppo dell'acquis di Schengen) |  | 2008-03-28 | 2008-03-28 ([RU 2008 5635](https://fedlex.data.admin.ch/eli/oc/2008/781)) |
+| [0.362.380.012](0.362.380.012%20Scambio%20di%20note%20con%20la%20Comunit%C3%A0%20europea%20concernente%20il%20recepimento%20del%20regolamento%20%28CE%29%20n.%E2%80%A6%20%282008%29.md) | Scambio di note del 21 agosto 2008 tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 856/2008 del Consiglio, del 24 luglio 2008, che modifica il regolamento (CE) n. 1683/95 che istituisce un modello uniforme per i visti limitatamente alla numerazione dei visti |  | 2008-08-21 | 2008-08-21 ([RU 2008 5637](https://fedlex.data.admin.ch/eli/oc/2008/782)) |
