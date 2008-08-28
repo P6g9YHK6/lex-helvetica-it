@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -11,7 +11,6 @@
 | [5.2.1.1.1.1](5.2.1.1.1.1%20Regolamento%20sul%20sostegno%20individuale%20%28SI%29.md) | Regolamento sul sostegno individuale | SI | 2007-09-01 | 2007-09-01 |
 | [5.2.1.1.2](5.2.1.1.2%20Regolamento%20sulla%20formazione%20empirica%20e%20sul%20tirocinio%20pratico.md) | Regolamento sulla formazione empirica e sul tirocinio pratico |  | 2001-08-01 | 2001-08-01 |
 | [5.2.1.1.2.1](5.2.1.1.2.1%20Regolamento%20sul%20pretirocinio.md) | Regolamento sul pretirocinio |  | 2001-08-01 | 2001-08-01 |
-| [5.2.1.1.3](5.2.1.1.3%20Regolamento%20sulla%20vigilanza%20aziendale.md) | Regolamento sulla vigilanza aziendale |  | 1986-09-01 | 1986-09-01 |
 | [5.2.1.1.4](5.2.1.1.4%20Regolamento%20sui%20corsi%20d%E2%80%99%20introduzione.md) | Regolamento sui corsi d’ introduzione |  | 1991-09-01 | 1991-09-01 |
 | [5.2.1.1.5](5.2.1.1.5%20Decreto%20legislativo%20concernente%20la%20sottoscrizione%20della%20Convenzione%20tra%20il%20Cantone%20Ticino%E2%80%A6.md) | Decreto legislativo concernente la sottoscrizione della Convenzione tra il Cantone Ticino e il Centro svizzero di formazione per il personale dei penitenziari, relativa al contributo finanziario annuale che il Canton Ticino deve versare al Centro svizzero di formazione |  | 1998-06-12 | 1998-06-12 |
 | [5.2.2.3](5.2.2.3%20Regolamento%20delle%20Scuole%20d%E2%80%99arti%20e%20mestieri.md) | Regolamento delle Scuole d’arti e mestieri |  | 2003-11-25 | 2003-11-25 |
