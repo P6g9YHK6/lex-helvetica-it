@@ -9,6 +9,6 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [910.100](910.100%20Legge%20sull%E2%80%99agricoltura%20%28LAgr%29.md) | Legge sull’agricoltura | LAgr | 2003-01-01 | 2007-05-15 |
-| [910.110](910.110%20Regolamento%20sull%E2%80%99agricoltura%20%28RAgr%29.md) | Regolamento sull’agricoltura | RAgr | 2004-10-01 | 2007-12-21 |
+| [910.110](910.110%20Regolamento%20sull%E2%80%99agricoltura%20%28RAgr%29.md) | Regolamento sull’agricoltura | RAgr | 2004-10-01 | 2008-09-01 |
 | [910.200](910.200%20Legge%20sulla%20conservazione%20del%20territorio%20agricolo.md) | Legge sulla conservazione del territorio agricolo |  | 2006-03-01 | 2006-07-14 |
 | [910.210](910.210%20Regolamento%20della%20Legge%20sulla%20conservazione%20del%20territorio%20agricolo.md) | Regolamento della Legge sulla conservazione del territorio agricolo |  | 1998-06-16 | 2006-07-14 |
