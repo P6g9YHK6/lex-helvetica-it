@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [430.000](430.000%20Legge%20sulla%20formazione%20professionale%20e%20sulle%20offerte%20di%20formazione%20continua%20%28LFPFC%29.md) | Legge sulla formazione professionale e sulle offerte di formazione continua | LFPFC | 2004-08-15 | 2008-01-01 |
+| [430.000](430.000%20Legge%20sulla%20formazione%20professionale%20e%20sulle%20offerte%20di%20formazione%20continua%20%28LFPFC%29.md) | Legge sulla formazione professionale e sulle offerte di formazione continua | LFPFC | 2004-08-15 | 2008-09-01 |
 | [430.030](430.030%20Ordinanza%20per%20il%20riconoscimento%20di%20istituzioni%20di%20pretirocinio.md) | Ordinanza per il riconoscimento di istituzioni di pretirocinio |  | 2001-07-03 | 2001-07-03 |
 | [430.100](430.100%20Ordinanza%20sulla%20formazione%20professionale%20e%20sulle%20offerte%20di%20formazione%20continua%20%28OFPFC%29.md) | Ordinanza sulla formazione professionale e sulle offerte di formazione continua | OFPFC | 2005-01-01 | 2008-01-01 |
 | [430.180](430.180%20Ordinanza%20sulle%20tasse%20per%20l%27Ufficio%20della%20formazione%20professionale%20%28OTaUCFP%29.md) | Ordinanza sulle tasse per l'Ufficio della formazione professionale | OTaUCFP | 2008-01-01 | 2008-01-01 ([GR 2008-010](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1753/pdf_file)) |
