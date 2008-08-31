@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [421.000](421.000%20Legge%20per%20le%20scuole%20popolari%20del%20Cantone%20dei%20Grigioni%20%28Legge%20sulle%20scuole%20popolari%2C%20LSP%29.md) | Legge per le scuole popolari del Cantone dei Grigioni | Legge sulle scuole popolari, LSP | 2006-01-01 | 2007-01-01 |
+| [421.000](421.000%20Legge%20per%20le%20scuole%20popolari%20del%20Cantone%20dei%20Grigioni%20%28Legge%20sulle%20scuole%20popolari%2C%20LSP%29.md) | Legge per le scuole popolari del Cantone dei Grigioni | Legge sulle scuole popolari, LSP | 2006-01-01 | 2008-09-01 |
 | [421.010](421.010%20Ordinanza%20relativa%20alla%20legge%20sulle%20scuole%20popolari%20%28Ordinanza%20sulle%20scuole%20popolari%2C%20OSP%29.md) | Ordinanza relativa alla legge sulle scuole popolari | Ordinanza sulle scuole popolari, OSP | 2002-08-01 | 2002-08-01 |
 | [421.015](421.015%20Ordinanza%20per%20la%20gestione%20e%20l%27organizzazione%20del%20grado%20superiore%20della%20scuola%20popolare.md) | Ordinanza per la gestione e l'organizzazione del grado superiore della scuola popolare |  | 1998-12-01 | 1998-12-01 |
 | [421.020](421.020%20Ordinanza%20per%20l%27organizzazione%20di%20classi%20ridotte.md) | Ordinanza per l'organizzazione di classi ridotte |  | 2004-10-01 | 2004-10-01 |
