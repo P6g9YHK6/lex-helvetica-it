@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -24,5 +24,4 @@
 | [453.1](453.1%20Ordinanza%20del%20DFE%20sui%20controlli%20nell%E2%80%99ambito%20della%20convenzione%E2%80%A6%20%28Ordinanza%20sui%20controlli%20CITES%29.md) | Ordinanza del DFE sui controlli nell’ambito della convenzione sulla conservazione delle specie (Ordinanza sui controlli CITES) |  | 2007-07-01 | 2008-06-15 ([RU 2008 2433](https://fedlex.data.admin.ch/eli/oc/2008/350)) |
 | [454](454%20Legge%20federale%20sul%20Parco%20nazionale%20svizzero%20nel%20Cantone%20dei%20Grigioni%20%28Legge%20sul%20parco%20nazionale%29.md) | Legge federale del 19 dicembre 1980 sul Parco nazionale svizzero nel Cantone dei Grigioni (Legge sul parco nazionale) |  | 1981-04-15 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [455](455%20Legge%20federale%20sulla%20protezione%20degli%20animali%20%28LPAn%29.md) | Legge federale del 16 dicembre 2005 sulla protezione degli animali (LPAn) | LPAn | 2008-09-01 | 2008-09-01 ([RU 2008 2965](https://fedlex.data.admin.ch/eli/oc/2008/414)) |
-| [455.1](455.1%20Ordinanza%20sulla%20protezione%20degli%20animali%20%28OPAn%29%20%281981%29.md) | Ordinanza del 27 maggio 1981 sulla protezione degli animali (OPAn) | OPAn | 1981-07-01 | - |
 | [455.1](455.1%20Ordinanza%20sulla%20protezione%20degli%20animali%20%28OPAn%29.md) | Ordinanza del 23 aprile 2008 sulla protezione degli animali (OPAn) | OPAn | 2008-09-01 | 2008-09-01 ([RU 2008 2979](https://fedlex.data.admin.ch/eli/oc/2008/415)) |
