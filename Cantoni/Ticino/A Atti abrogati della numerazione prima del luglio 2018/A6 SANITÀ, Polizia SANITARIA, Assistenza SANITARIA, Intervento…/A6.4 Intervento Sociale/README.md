@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -13,7 +13,6 @@
 | [6.4.2.1.2](6.4.2.1.2%20Direttive%20della%20Divisione%20dell%E2%80%99azione%20sociale%20e%20delle%20famiglie%20sui%20costi%20massimi%20riconosciuti%E2%80%A6.md) | Direttive della Divisione dell’azione sociale e delle famiglie sui costi massimi riconosciuti dei centri che organizzano attività extrascolastiche (art. 47 Regolamento della Legge per le famiglie del 15 settembre 2003, del 20 dicembre 2005) |  | 2006-07-01 | 2007-09-07 |
 | [6.4.2.1.3](6.4.2.1.3%20Direttive%20concernenti%20l%E2%80%99ammontare%20della%20retta%20uniforme%20mensile%20dei%20centri%20educativi%20riconosciuti%20ai%E2%80%A6.md) | Direttive concernenti l’ammontare della retta uniforme mensile dei centri educativi riconosciuti ai fini del sussidiamento --> 874.154 |  | 2007-01-01 | 2007-01-01 |
 | [6.4.2.1.4](6.4.2.1.4%20Raccomandazioni%20relative%20al%20compenso%20dei%20genitori%20affilianti%20ai%20sensi%20dell%E2%80%99art.%20294%20CC%20%E2%80%A6.md) | Raccomandazioni relative al compenso dei genitori affilianti ai sensi dell’art. 294 CC --> 6.4.2.1.1.5 / 874.155 |  | 2007-01-01 | 2007-01-01 |
-| [6.4.5.6](6.4.5.6%20Decreto%20legislativo%20concernente%20la%20Pianificazione%20dell%E2%80%99assistenza%20e%20cura%20a%20domicilio%202006-2009.md) | Decreto legislativo concernente la Pianificazione dell’assistenza e cura a domicilio 2006-2009 |  | 2007-10-30 | 2007-10-30 |
 | [6.4.6.1.3](6.4.6.1.3%20Decreto%20legislativo%20che%20disciplina%20le%20conseguenze%20del%20mancato%20pagamento%20dei%20premi%20e%20delle%E2%80%A6%20%282006%29.md) | Decreto legislativo che disciplina le conseguenze del mancato pagamento dei premi e delle partecipazioni ai costi nell’assicurazione obbligatoria contro le malattie |  | 2006-01-01 | 2006-01-01 |
 | [6.4.6.1.4](6.4.6.1.4%20Decreti%20esecutivi%20in%20materia%20tariffale%20non%20inseriti%20nella%20Raccolta%20delle%20leggi.md) | Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi |  | 2005-12-20 | 2007-12-19 |
 | [6.4.6.1.5](6.4.6.1.5%20Decreto%20esecutivo%20concernente%20il%20premio%20riconosciuto%20ai%20singoli%20assicuratori%20malattie%E2%80%A6.md) | Decreto esecutivo concernente il premio riconosciuto ai singoli assicuratori malattie per l’applicazione delle riduzioni individuali di premio LAMal per l’anno 2011 |  | 2006-01-01 | 2008-01-01 |
