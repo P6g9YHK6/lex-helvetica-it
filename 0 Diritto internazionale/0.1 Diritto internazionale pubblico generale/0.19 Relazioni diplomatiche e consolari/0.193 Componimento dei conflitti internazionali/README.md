@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 43](https://img.shields.io/badge/Atti-43-A3261F)
+![Atti: 44](https://img.shields.io/badge/Atti-44-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [0.193.231](0.193.231%20Convenzione%20europea%20per%20il%20regolamento%20pacifico%20delle%20controversie%20%281957%29.md) | Convenzione europea del 29 aprile 1957 per il regolamento pacifico delle controversie |  | 1965-11-29 | 2006-06-01 ([RU 2006 3327](https://fedlex.data.admin.ch/eli/oc/2006/518)) |
 | [0.193.235](0.193.235%20Convenzione%20relativa%20alla%20conciliazione%20e%20all%27arbitrato%20nel%20quadro%20della%20CSCE%20%28con%20Protocollo%29.md) | Convenzione del 15 dicembre 1992 relativa alla conciliazione e all'arbitrato nel quadro della CSCE (con Protocollo) |  | 1994-12-05 | 2007-09-24 ([RU 2008 87](https://fedlex.data.admin.ch/eli/oc/2008/33)) |
 | [0.193.235.1](0.193.235.1%20Scambio%20di%20lettere%20con%20la%20Corte%20di%20Conciliazione%20e%20d%27Arbitrato%20nel%20quadro%20dell%27OSCE%20sulle%20spese%E2%80%A6%20%281997%29.md) | Scambio di lettere del 23 ottobre/12 novembre 1997 tra la Svizzera e la Corte di Conciliazione e d'Arbitrato nel quadro dell'OSCE sulle spese relative ai locali occupati dalla Corte e al loro equipaggiamento iniziale (con Allegato) |  | 1997-11-12 | 1997-11-12 ([RU 2003 628](https://fedlex.data.admin.ch/eli/oc/2003/127)) |
+| [0.193.235.11](0.193.235.11%20Scambio%20di%20lettere%20con%20la%20Corte%20di%20Conciliazione%20e%20d%27Arbitrato%20nel%20quadro%20dell%27OSCE%20sulla%20messa%E2%80%A6%20%282008%29.md) | Scambio di lettere del 15 agosto/22 settembre 2008 tra la Svizzera e la Corte di Conciliazione e d'Arbitrato nel quadro dell'OSCE sulla messa a disposizione di nuovi locali alla Corte e la restituzione del mobilio alla Confederazione (con Allegato) |  | 2008-09-22 | 2008-09-22 ([RU 2009 2531](https://fedlex.data.admin.ch/eli/oc/2009/320)) |
 | [0.193.271](0.193.271%20Protocollo%20facoltativo%20concernente%20la%20soluzione%20obbligatoria%20delle%20controversie%20relative%20alla%E2%80%A6%20%281992%29.md) | Protocollo facoltativo del 22 dicembre 1992 concernente la soluzione obbligatoria delle controversie relative alla Costituzione dell'Unione internazionale delle telecomunicazioni, alla Convenzione dell'Unione internazionale delle telecomunicazioni e ai Regolamenti amministrativi |  | 1994-09-15 | 2007-07-10 ([RU 2007 4185](https://fedlex.data.admin.ch/eli/oc/2007/557)) |
 | [0.193.311](0.193.311%20Trattato%20di%20rinunzia%20alla%20guerra%20%281928%29.md) | Trattato del 27 agosto 1928 di rinunzia alla guerra |  | 1929-12-02 | 1988-12-01 ([RU 1988 2014](https://fedlex.data.admin.ch/eli/oc/1988/2014_2014_2014)) |
 | [0.193.411.36](0.193.411.36%20Trattato%20d%27arbitrato%20e%20di%20conciliazione%20con%20lo%20Stato%20germanico%20%28con%20Protocollo%20finale%29.md) | Trattato del 3 dicembre 1921 d'arbitrato e di conciliazione tra la Confederazione Svizzera e lo Stato germanico (con Protocollo finale) |  | 1922-05-26 | 1922-05-26 ([RU 38 347](https://fedlex.data.admin.ch/eli/oc/38/344_350_347)) |
