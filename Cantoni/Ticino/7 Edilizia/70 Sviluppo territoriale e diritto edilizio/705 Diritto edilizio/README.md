@@ -18,4 +18,4 @@
 | [705.500](705.500%20Legge%20sull%E2%80%99%20esercizio%20della%20professione%20di%20impresario%20costruttore%20%28LEPIC%29.md) | Legge sull’ esercizio della professione di impresario costruttore | LEPIC | 1998-05-01 | 1998-05-01 |
 | [705.510](705.510%20Regolamento%20di%20applicazione%20della%20legge%20sull%E2%80%99esercizio%20della%20professione%20di%20impresario%E2%80%A6%20%28RLEPICOSC%29.md) | Regolamento di applicazione della legge sull’esercizio della professione di impresario costruttore | RLEPICOSC | 2003-11-25 | 2007-07-31 |
 | [705.600](705.600%20Legge%20sugli%20impianti%20pubblicitari.md) | Legge sugli impianti pubblicitari |  | 2001-10-01 | 2007-04-20 |
-| [705.610](705.610%20Regolamento%20d%E2%80%99esecuzione%20della%20Legge%20sugli%20impianti%20pubblicitari.md) | Regolamento d’esecuzione della Legge sugli impianti pubblicitari del 28 febbraio 2000 |  | 2001-10-01 | 2006-12-15 |
+| [705.610](705.610%20Regolamento%20d%E2%80%99esecuzione%20della%20legge%20sugli%20impianti%20pubblicitari.md) | Regolamento d’esecuzione della legge sugli impianti pubblicitari |  | 2001-10-01 | 2008-09-26 |
