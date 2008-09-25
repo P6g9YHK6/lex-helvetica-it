@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -11,3 +11,4 @@
 | [843.100](843.100%20Legge%20di%20applicazione%20della%20legge%20federale%20sul%20lavoro%20nell%E2%80%99industria%2C%20nell%E2%80%99artigianato%20e%20nel%E2%80%A6.md) | Legge di applicazione della legge federale sul lavoro nell’industria, nell’artigianato e nel commercio e della legge federale sul lavoro a domicilio |  | 2000-07-01 | 2006-12-15 |
 | [843.110](843.110%20Regolamento%20sul%20lavoro%20nell%E2%80%99industria%2C%20nell%E2%80%99artigianato%20e%20nel%20commercio%20e%20sul%20lavoro%20a%20domicilio.md) | Regolamento sul lavoro nell’industria, nell’artigianato e nel commercio e sul lavoro a domicilio |  | 1995-02-14 | 1995-02-14 |
 | [843.200](843.200%20Legge%20concernente%20i%20giorni%20festivi%20ufficiali%20nel%20Cantone%20Ticino.md) | Legge concernente i giorni festivi ufficiali nel Cantone Ticino |  | 1969-01-01 | 1969-01-01 |
+| [843.310](843.310%20Regolamento%20della%20legge%20d%E2%80%99applicazione%20della%20legge%20federale%20concernente%20le%20misure%20collaterali%E2%80%A6.md) | Regolamento della legge d’applicazione della legge federale concernente le misure collaterali per i lavoratori distaccati e il controllo dei salari minimi previsti nei contratti normali di lavoro e della legge federale concernente i provvedimenti in materia di lotta contro il lavoro nero |  | 2008-09-26 | 2008-09-26 |
