@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [441.100](441.100%20Legge%20delle%20biblioteche.md) | Legge delle biblioteche |  | 2005-11-22 | 2006-12-15 |
-| [441.110](441.110%20Regolamento%20della%20Legge%20delle%20biblioteche.md) | Regolamento della Legge delle biblioteche |  | 2003-11-25 | 2003-11-25 |
+| [441.110](441.110%20Regolamento%20della%20Legge%20delle%20biblioteche.md) | Regolamento della Legge delle biblioteche |  | 2003-11-25 | 2008-09-30 |
