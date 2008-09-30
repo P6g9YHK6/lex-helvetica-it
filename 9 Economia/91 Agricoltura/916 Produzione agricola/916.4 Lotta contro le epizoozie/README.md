@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -21,6 +21,5 @@
 | [916.443.10](916.443.10%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20e%20prodotti%20animali%20%28OITE%29.md) | Ordinanza del 18 aprile 2007 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali (OITE) | OITE | 2007-05-01 | 2008-10-01 ([RU 2008 4157](https://fedlex.data.admin.ch/eli/oc/2008/592)) |
 | [916.443.106](916.443.106%20Ordinanza%20del%20DFE%20sul%20controllo%20dell%E2%80%99importazione%20e%20del%20transito%E2%80%A6%20%28Ordinanza%20sui%20controlli%20OITE%29.md) | Ordinanza del DFE sul controllo dell’importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE) |  | 2007-07-01 | 2008-08-01 ([RU 2008 3849](https://fedlex.data.admin.ch/eli/oc/2008/523)) |
 | [916.443.12](916.443.12%20Ordinanza%20concernente%20l%27importazione%20e%20il%20transito%20per%20via%20aerea%20di%20animali%20provenienti%20da%20Paesi%E2%80%A6%20%28OITA%29.md) | Ordinanza del 18 aprile 2007 concernente l'importazione e il transito per via aerea di animali provenienti da Paesi terzi (OITA) | OITA | 2007-07-01 | 2008-06-01 ([RU 2008 2275](https://fedlex.data.admin.ch/eli/oc/2008/329)) |
-| [916.443.13](916.443.13%20Ordinanza%20concernente%20l%27importazione%20e%20il%20transito%20per%20via%20aerea%20di%20prodotti%20animali%E2%80%A6%20%28OITPA%29.md) | Ordinanza del 18 aprile 2007 concernente l'importazione e il transito per via aerea di prodotti animali provenienti da Paesi terzi (OITPA) | OITPA | 2007-07-01 | 2008-06-01 ([RU 2008 2275](https://fedlex.data.admin.ch/eli/oc/2008/329)) |
 | [916.443.14](916.443.14%20Ordinanza%20concernente%20l%27importazione%20di%20animali%20da%20compagnia%20%28OIAC%29.md) | Ordinanza del 18 aprile 2007 concernente l'importazione di animali da compagnia (OIAC) | OIAC | 2007-07-01 | 2008-09-01 ([RU 2008 2985](https://fedlex.data.admin.ch/eli/oc/2008/416)) |
 | [916.472](916.472%20Ordinanza%20sulle%20tasse%20dell%E2%80%99Ufficio%20federale%20di%20veterinaria%20%28OT-UFV%29.md) | Ordinanza sulle tasse dell’Ufficio federale di veterinaria (OT-UFV) | OT-UFV | 1986-01-01 | 2007-07-01 ([RU 2007 2785](https://fedlex.data.admin.ch/eli/oc/2007/365)) |
