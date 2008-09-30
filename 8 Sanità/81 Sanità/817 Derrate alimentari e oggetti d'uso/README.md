@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
 
 ## Atti
 
@@ -32,6 +32,7 @@
 | [817.023.61](817.023.61%20Ordinanza%20del%20DFI%20concernente%20i%20generatori%20aerosol.md) | Ordinanza del DFI del 23 novembre 2005 concernente i generatori aerosol |  | 2006-01-01 | 2007-01-01 ([RU 2006 5127](https://fedlex.data.admin.ch/eli/oc/2006/780)) |
 | [817.024.1](817.024.1%20Ordinanza%20del%20DFI%20sui%20requisiti%20igienici%20%28ORI%29.md) | Ordinanza del DFI del 23 novembre 2005 sui requisiti igienici (ORI) | ORI | 2006-01-01 | 2008-04-01 ([RU 2008 1167](https://fedlex.data.admin.ch/eli/oc/2008/210)) |
 | [817.025.21](817.025.21%20Ordinanza%20del%20DFI%20concernente%20l%27esecuzione%20della%20legislazione%20sulle%20derrate%20alimentari.md) | Ordinanza del DFI del 23 novembre 2005 concernente l'esecuzione della legislazione sulle derrate alimentari |  | 2006-01-01 | 2008-04-01 ([RU 2008 1181](https://fedlex.data.admin.ch/eli/oc/2008/211)) |
+| [817.026.1](817.026.1%20Ordinanza%20dell%27UFSP%20sulla%20gomma%20di%20guar%20originaria%20o%20proveniente%20dall%27India.md) | Ordinanza dell'UFSP del 17 settembre 2008 sulla gomma di guar originaria o proveniente dall'India |  | 2008-10-01 | 2008-10-01 ([RU 2008 4477](https://fedlex.data.admin.ch/eli/oc/2008/624)) |
 | [817.044.1](817.044.1%20Ordinanza%20del%20DFI%20concernente%20la%20sicurezza%20dei%20giocattoli%20%28Ordinanza%20sui%20giocattoli%2C%20OSG%29.md) | Ordinanza del DFI del 27 marzo 2002 concernente la sicurezza dei giocattoli (Ordinanza sui giocattoli, OSG) | OSG | 2002-05-01 | 2008-04-01 ([RU 2008 1183](https://fedlex.data.admin.ch/eli/oc/2008/212)) |
 | [817.06](817.06%20Ordinanza%20sui%20prodotti%20del%20tabacco%20e%20gli%20articoli%20per%20fumatori%20con%E2%80%A6%20%28Ordinanza%20sul%20tabacco%2C%20OTab%29.md) | Ordinanza del 27 ottobre 2004 sui prodotti del tabacco e gli articoli per fumatori con succedanei del tabacco (Ordinanza sul tabacco, OTab) | OTab | 2004-11-01 | 2008-04-01 ([RU 2008 1187](https://fedlex.data.admin.ch/eli/oc/2008/213)) |
 | [817.064](817.064%20Ordinanza%20del%20DFI%20concernente%20le%20avvertenze%20combinate%20sui%20prodotti%20del%20tabacco.md) | Ordinanza del DFI del 10 dicembre 2007 concernente le avvertenze combinate sui prodotti del tabacco |  | 2008-01-01 | 2008-01-01 ([RU 2007 7111](https://fedlex.data.admin.ch/eli/oc/2007/930)) |
