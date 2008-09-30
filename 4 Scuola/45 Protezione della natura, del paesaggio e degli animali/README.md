@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -26,3 +26,4 @@
 | [455](455%20Legge%20federale%20sulla%20protezione%20degli%20animali%20%28LPAn%29.md) | Legge federale del 16 dicembre 2005 sulla protezione degli animali (LPAn) | LPAn | 2008-09-01 | 2008-09-01 ([RU 2008 2965](https://fedlex.data.admin.ch/eli/oc/2008/414)) |
 | [455.1](455.1%20Ordinanza%20sulla%20protezione%20degli%20animali%20%28OPAn%29.md) | Ordinanza del 23 aprile 2008 sulla protezione degli animali (OPAn) | OPAn | 2008-09-01 | 2008-09-01 ([RU 2008 2979](https://fedlex.data.admin.ch/eli/oc/2008/415)) |
 | [455.109.1](455.109.1%20Ordinanza%20del%20DFI%20concernente%20le%20formazioni%20per%20la%20detenzione%20e%20il%20trattamento%20degli%20animali%E2%80%A6.md) | Ordinanza del DFI del 5 settembre 2008 concernente le formazioni per la detenzione e il trattamento degli animali (Ordinanza sulla formazione in protezione degli animali, OFPAn) | OFPAn | 2008-10-01 | 2008-10-01 ([RU 2008 4303](https://fedlex.data.admin.ch/eli/oc/2008/609)) |
+| [455.110.1](455.110.1%20Ordinanza%20dell%27USAV%20sulla%20detenzione%20di%20animali%20da%20reddito%20e%20di%20animali%20domestici%20%28Ordinanza%20sugli%E2%80%A6.md) | Ordinanza dell'USAV del 27 agosto 2008 sulla detenzione di animali da reddito e di animali domestici (Ordinanza sugli animali da reddito e domestici) |  | 2008-10-01 | 2008-10-01 ([RU 2008 4325](https://fedlex.data.admin.ch/eli/oc/2008/610)) |
