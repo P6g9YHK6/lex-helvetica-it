@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -13,8 +13,6 @@
 | [910.12](910.12%20Ordinanza%20sulla%20protezione%20delle%20denominazioni%20di%20origine%20e%20delle%20indicazioni%E2%80%A6%20%28Ordinanza%20DOP-IGP%29.md) | Ordinanza del 28 maggio 1997 sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli, dei prodotti agricoli trasformati, dei prodotti silvicoli e dei prodotti silvicoli trasformati (Ordinanza DOP/IGP) |  | 1997-07-01 | 2008-01-01 ([RU 2007 6109](https://fedlex.data.admin.ch/eli/oc/2007/815)) |
 | [910.124](910.124%20Ordinanza%20del%20DEFR%20sulle%20esigenze%20minime%20relative%20al%20controllo%20delle%20denominazioni%20di%20origine%E2%80%A6.md) | Ordinanza del DEFR dell' 11 giugno 1999 sulle esigenze minime relative al controllo delle denominazioni di origine e delle indicazioni geografiche protette (Ordinanza sul controllo delle DOP e delle IGP |  | 1999-07-01 | 2008-01-01 ([RU 2007 6115](https://fedlex.data.admin.ch/eli/oc/2007/816)) |
 | [910.13](910.13%20Ordinanza%20concernente%20i%20pagamenti%20diretti%20all%27agricoltura%20%28Ordinanza%20sui%20pagamenti%20diretti%2C%20OPD%29.md) | Ordinanza del 7 dicembre 1998 concernente i pagamenti diretti all'agricoltura (Ordinanza sui pagamenti diretti, OPD) | OPD | 1999-01-01 | 2008-10-01 ([RU 2008 3777](https://fedlex.data.admin.ch/eli/oc/2008/511)) |
-| [910.132.4](910.132.4%20Ordinanza%20del%20DFE%20concernente%20i%20sistemi%20di%20stabulazione%20particolarmente%20rispettosi%E2%80%A6%20%28Ordinanza%20SSRA%29.md) | Ordinanza del DFE del 7 dicembre 1998 concernente i sistemi di stabulazione particolarmente rispettosi degli animali (Ordinanza SSRA) | SSRA | 1999-01-01 | 2006-01-01 ([RU 2005 5523](https://fedlex.data.admin.ch/eli/oc/2005/748)) |
-| [910.132.5](910.132.5%20Ordinanza%20del%20DFE%20concernente%20l%27uscita%20regolare%20all%27aperto%20degli%20animali%20da%20reddito%20%28Ordinanza%20URA%29.md) | Ordinanza del DFE del 7 dicembre 1998 concernente l'uscita regolare all'aperto degli animali da reddito (Ordinanza URA) | URA | 1999-01-01 | 2005-01-01 ([RU 2004 5457](https://fedlex.data.admin.ch/eli/oc/2004/831)) |
 | [910.133](910.133%20Ordinanza%20concernente%20i%20contributi%20d%27estivazione%20%28Ordinanza%20sui%20contributi%20d%27estivazione%2C%20OCEst%29.md) | Ordinanza del 29 marzo 2000 concernente i contributi d'estivazione (Ordinanza sui contributi d'estivazione, OCEst) | OCEst | 2000-05-01 | 2005-08-01 ([RU 2005 2695](https://fedlex.data.admin.ch/eli/oc/2005/464)) |
 | [910.133.2](910.133.2%20Ordinanza%20dell%27UFAG%20concernente%20la%20gestione%20di%20aziende%20d%27estivazione.md) | Ordinanza dell'UFAG del 29 marzo 2000 concernente la gestione di aziende d'estivazione |  | 2000-05-01 | 2004-05-01 ([RU 2004 2087](https://fedlex.data.admin.ch/eli/oc/2004/240)) |
 | [910.14](910.14%20Ordinanza%20sul%20promovimento%20regionale%20della%20qualit%C3%A0%E2%80%A6%20%28Ordinanza%20sulla%20qualit%C3%A0%20ecologica%2C%20OQE%29.md) | Ordinanza del 4 aprile 2001 sul promovimento regionale della qualità e dell'interconnessione delle superfici di compensazione ecologica nell'agricoltura (Ordinanza sulla qualità ecologica, OQE) | OQE | 2001-05-01 | 2008-01-01 ([RU 2007 6157](https://fedlex.data.admin.ch/eli/oc/2007/819)) |
