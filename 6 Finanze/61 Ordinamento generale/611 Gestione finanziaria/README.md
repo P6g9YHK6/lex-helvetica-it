@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -15,3 +15,4 @@
 | [611.021](611.021%20Ordinanza%20sul%20Fondo%20sociale%20per%20la%20difesa%20e%20la%20protezione%20della%20popolazione.md) | Ordinanza del 5 maggio 1999 sul Fondo sociale per la difesa e la protezione della popolazione |  | 1999-06-01 | 1999-10-12 ([RU 1999 2514](https://fedlex.data.admin.ch/eli/oc/1999/396)) |
 | [611.032](611.032%20Regolamento%20della%20Fondazione%20Gleyre%20%28Legato%20Strohl-Fern%29.md) | Regolamento della Fondazione Gleyre (Legato Strohl-Fern) del 25 gennaio 1949 |  | 1949-01-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [611.051](611.051%20Ordinanza%20dell%27Assemblea%20federale%20concernente%20le%20domande%20di%20crediti%20d%27impegno%20per%20acquisti%20di%20fondi%E2%80%A6.md) | Ordinanza dell'Assemblea federale del 18 giugno 2004 concernente le domande di crediti d'impegno per acquisti di fondi o per costruzioni |  | 2004-08-01 | 2004-08-01 ([RU 2004 3007](https://fedlex.data.admin.ch/eli/oc/2004/383)) |
+| [611.055](611.055%20Ordinanza%20sulla%20ricapitalizzazione%20di%20UBS%20SA.md) | Ordinanza del 15 ottobre 2008 sulla ricapitalizzazione di UBS SA |  | 2008-10-15 | 2008-10-15 ([RU 2008 4741](https://fedlex.data.admin.ch/eli/oc/2008/667)) |
