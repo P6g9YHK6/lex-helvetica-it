@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
+![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
 
 ## Atti
 
@@ -31,6 +31,7 @@
 | [0.747.354.11](0.747.354.11%20Convenzione%20internazionale%20su%20l%27unificazione%20di%20alcune%20regole%20in%20materia%E2%80%A6%20%28con%20Protocollo%20di%20firma%29.md) | Convenzione internazionale del 25 agosto 1924 su l'unificazione di alcune regole in materia di polizza di carico (con Protocollo di firma) |  | 1954-11-28 | 2005-10-18 ([RU 2006 821](https://fedlex.data.admin.ch/eli/oc/2006/132)) |
 | [0.747.354.111](0.747.354.111%20Protocollo%20che%20modifica%20la%20Convenzione%20internazionale%20su%20l%27unificazione%20di%20alcune%20regole%E2%80%A6%20%281968%29.md) | Protocollo del 23 febbraio 1968 che modifica la Convenzione internazionale su l'unificazione di alcune regole in materia di polizza di carico, firmata a Bruxelles il 25 agosto 1924 |  | 1977-06-23 | 2005-10-18 ([RU 2006 823](https://fedlex.data.admin.ch/eli/oc/2006/133)) |
 | [0.747.354.112](0.747.354.112%20Protocollo%20che%20modifica%20la%20Convenzione%20internazionale%20sull%27unificazione%20di%20alcune%20regole%E2%80%A6%20%281979%29.md) | Protocollo del 21 dicembre 1979 che modifica la Convenzione internazionale del 25 agosto 1924 sull'unificazione di alcune regole in materia di polizza di carico, nel tenore del Protocollo di modifica del 23 febbraio 1968 |  | 1988-04-20 | 2006-03-08 ([RU 2006 1883](https://fedlex.data.admin.ch/eli/oc/2006/294)) |
+| [0.747.355.1](0.747.355.1%20Convenzione%20internazionale%20concernente%20l%27unificazione%20di%20alcune%20regole%20in%20materia%E2%80%A6%20%28con%20Protocollo%29.md) | Convenzione internazionale del 29 aprile 1961 concernente l'unificazione di alcune regole in materia di trasporto di passeggeri per mare (con Protocollo) |  | 1966-04-21 | 2008-10-27 ([RU 1966 993](https://fedlex.data.admin.ch/eli/oc/1966/975_1001_993)) |
 | [0.747.356.1](0.747.356.1%20Convenzione%20d%27Atene%20del%201974%20relativa%20al%20trasporto%20per%20mare%20di%20passeggeri%20e%20dei%20loro%20bagagli%20%281974%29.md) | Convenzione d'Atene del 1974 relativa al trasporto per mare di passeggeri e dei loro bagagli, del 13 dicembre 1974 |  | 1988-03-14 | 2007-07-26 ([RU 2007 4409](https://fedlex.data.admin.ch/eli/oc/2007/607)) |
 | [0.747.356.11](0.747.356.11%20Protocollo%20della%20Convenzione%20d%27Atene%20del%201974%20relativa%20al%20trasporto%20per%20mare%20di%20passeggeri%E2%80%A6%20%281976%29.md) | Protocollo del 19 novembre 1976 della Convenzione d'Atene del 1974 relativa al trasporto per mare di passeggeri e dei loro bagagli |  | 1989-04-30 | 2007-07-26 ([RU 2007 4411](https://fedlex.data.admin.ch/eli/oc/2007/608)) |
 | [0.747.363.1](0.747.363.1%20Convenzione%20internazionale%20per%20l%27unificazione%20di%20alcune%20regole%20in%20materia%20di%20urto%E2%80%A6%20%28con%20Art.%20add.%29.md) | Convenzione internazionale del 23 settembre 1910 per l'unificazione di alcune regole in materia di urto fra navi (con Art. add.) |  | 1954-08-15 | 2005-10-11 ([RU 2005 4999](https://fedlex.data.admin.ch/eli/oc/2005/685)) |
