@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Atti
 
@@ -30,3 +30,4 @@
 | [811.114](811.114%20Regolamento%20per%20il%20Comitato%20di%20perfezionamento%20per%20le%20professioni%20mediche.md) | Regolamento del 26 marzo 2002 per il Comitato di perfezionamento per le professioni mediche |  | 2002-09-24 | 2004-01-01 ([RU 2003 4791](https://fedlex.data.admin.ch/eli/oc/2003/702)) |
 | [811.115.4](811.115.4%20Ordinanza%20del%20DFI%20concernente%20i%20cicli%20di%20studio%20in%20chiropratica%20riconosciuti%20offerti%20da%20scuole%E2%80%A6.md) | Ordinanza del DFI del 20 agosto 2007 concernente i cicli di studio in chiropratica riconosciuti offerti da scuole universitarie estere |  | 2007-09-01 | 2007-09-01 ([RU 2007 4085](https://fedlex.data.admin.ch/eli/oc/2007/542)) |
 | [811.117.2](811.117.2%20Regolamento%20interno%20della%20Commissione%20delle%20professioni%20mediche%20%28MEBEKO%29.md) | Regolamento interno del 19 aprile 2007 della Commissione delle professioni mediche (MEBEKO) |  | 2007-09-01 | 2007-09-01 ([RU 2007 4087](https://fedlex.data.admin.ch/eli/oc/2007/543)) |
+| [811.117.3](811.117.3%20Ordinanza%20sul%20registro%20delle%20professioni%20mediche%20universitarie%20%28Ordinanza%20sul%20registro%20LPMed%29.md) | Ordinanza del 15 ottobre 2008 sul registro delle professioni mediche universitarie (Ordinanza sul registro LPMed) |  | 2008-11-01 | 2008-11-01 ([RU 2008 4743](https://fedlex.data.admin.ch/eli/oc/2008/668)) |
