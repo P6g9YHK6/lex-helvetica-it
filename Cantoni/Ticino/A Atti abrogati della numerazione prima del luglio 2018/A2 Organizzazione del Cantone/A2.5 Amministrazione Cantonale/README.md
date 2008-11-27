@@ -15,4 +15,4 @@
 | [2.5.4.1.3](2.5.4.1.3%20Decreto%20esecutivo%20concernente%20la%20commissione%20paritetica.md) | Decreto esecutivo concernente la commissione paritetica |  | 1996-01-01 | 1996-01-01 |
 | [2.5.4.5](2.5.4.5%20Legge%20concernente%20l%E2%80%99adeguamento%20degli%20stipendi%20statali%20al%20rincaro.md) | Legge concernente l’adeguamento degli stipendi statali al rincaro |  | 2005-01-01 | 2005-01-01 |
 | [2.5.4.5.2](2.5.4.5.2%20Decreto%20legislativo%20concernente%20la%20riduzione%20temporanea%20della%20misura%20dell%E2%80%99adeguamento%20degli%20stipendi%E2%80%A6.md) | Decreto legislativo concernente la riduzione temporanea della misura dell’adeguamento degli stipendi e delle pensioni al rincaro |  | 2005-01-01 | 2008-01-01 |
-| [2.5.5.1.1](2.5.5.1.1%20Regolamento%20della%20Cassa%20pensioni%20dei%20dipendenti%20dello%20Stato.md) | Regolamento della Cassa pensioni dei dipendenti dello Stato |  | 2005-10-07 | 2007-12-07 |
+| [2.5.5.1.1](2.5.5.1.1%20Regolamento%20della%20Cassa%20pensioni%20dei%20dipendenti%20dello%20Stato.md) | Regolamento della Cassa pensioni dei dipendenti dello Stato |  | 2005-10-07 | 2008-11-28 |
