@@ -15,4 +15,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [832.30](832.30%20Ordinanza%20sulla%20prevenzione%20degli%20infortuni%20e%20delle%20malattie%20professionali%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 19 dicembre 1983 sulla prevenzione degli infortuni e delle malattie professionali (Ordinanza sulla prevenzione degli infortuni, OPI) | OPI | 1984-01-01 | 2007-07-01 ([RU 2007 2943](https://fedlex.data.admin.ch/eli/oc/2007/393)) |
+| [832.30](832.30%20Ordinanza%20sulla%20prevenzione%20degli%20infortuni%20e%20delle%20malattie%20professionali%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 19 dicembre 1983 sulla prevenzione degli infortuni e delle malattie professionali (Ordinanza sulla prevenzione degli infortuni, OPI) | OPI | 1984-01-01 | 2008-12-01 ([RU 2008 5183](https://fedlex.data.admin.ch/eli/oc/2008/726)) |
