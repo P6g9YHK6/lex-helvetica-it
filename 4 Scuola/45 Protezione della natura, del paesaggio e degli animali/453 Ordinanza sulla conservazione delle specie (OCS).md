@@ -3,8 +3,8 @@ sr: "453"
 title: "Ordinanza del 18 aprile 2007 sulla conservazione delle specie (OCS)"
 short: "OCS"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/351"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2007/351/20070701/it"
-version_date: "2007-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2007/351/20081201/it"
+version_date: "2008-12-01"
 type: "Ordinanza del Consiglio federale"
 adopted: "2007-04-18"
 in_force_since: "2007-07-01"
@@ -15,19 +15,20 @@ source_format: "pdf-a"
 
 ## (OCS)
 
-del 18 aprile 2007 (Stato 1° luglio 2007)
+del 18 aprile 2007 (Stato 1° dicembre 2008)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 9 capoverso 2 della legge del 9 marzo 1978[^ocs-1] sulla protezione degli animali; visto l’articolo 9 capoverso 2 della legge del 20 giugno 1986[^ocs-2] sulla caccia; visto l’articolo 6 capoverso 3 della legge federale del 21 giugno 1991[^ocs-3] sulla pesca; visto l’articolo 20 capoverso 3 della legge federale del 1° luglio 1966[^ocs-4] sulla protezione della natura e del paesaggio; in applicazione della Convenzione del 3 marzo 1973[^ocs-5] sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione (Convenzione),
+visto l’articolo 14 capoverso 1 della legge del 16 dicembre 2005[^ocs-1] sulla protezione degli animali;[^ocs-2] visto l’articolo 9 capoverso 2 della legge del 20 giugno 1986[^ocs-3] sulla caccia; visto l’articolo 6 capoverso 3 della legge federale del 21 giugno 1991[^ocs-4] sulla pesca; visto l’articolo 20 capoverso 3 della legge federale del 1° luglio 1966[^ocs-5] sulla protezione della natura e del paesaggio; in applicazione della Convenzione del 3 marzo 1973[^ocs-6] sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione (Convenzione),
 
 ordina:
 
 [^ocs-1]: RS 455 
-[^ocs-2]: RS 922.0 
-[^ocs-3]: RS 923.0 
-[^ocs-4]: RS 451 
-[^ocs-5]: RS 0.453 
+[^ocs-2]: Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4619). 
+[^ocs-3]: RS 922.0 
+[^ocs-4]: RS 923.0 
+[^ocs-5]: RS 451 
+[^ocs-6]: RS 0.453 
 
 ## Sezione 1: Disposizioni generali
 
@@ -56,10 +57,10 @@ ordina:
 
 ### Art. 3 Definizioni <a id="art-3"></a>
 
-<sup>1</sup> Nella presente ordinanza s'intende per:
+<sup>1</sup> Nella presente ordinanza s’intende per:
 
 - a. servizio fitosanitario: il Servizio fitosanitario federale (art. 43 dell’O del 28 feb. 2001[^art_3-1] sulla protezione dei vegetali);
-- b. servizio di controllo CITES: l'organo dell’UFV competente per l’esecuzione dei controlli previsti dalla Convenzione;
+- b. servizio di controllo CITES: l’organo dell’UFV competente per l’esecuzione dei controlli previsti dalla Convenzione;
 - c. commissione scientifica: l’autorità scientifica secondo l’articolo IX paragrafo 1 lettera b della Convenzione;
 - d. centro di salvaguardia: un’istituzione designata dall’UFV dove sono custoditi a tempo determinato o indeterminato animali vivi o piante oggetto di sequestro o di confisca.
 - e. persona soggetta all’obbligo di dichiarazione: persona di cui all’articolo 26 della legge del 18 marzo 2005[^art_3-2] sulle dogane;
@@ -82,7 +83,7 @@ Chiunque importi, faccia transitare o esporti esemplari è responsabile della co
 
 - a. è responsabile della dichiarazione all’ufficio doganale di animali, piante e prodotti di cui all’articolo 22;
 - b. presenta i documenti richiesti;
-- c. su richiesta dell'UFV, presenta le partite al servizio di controllo CITES al di fuori degli uffici doganali;
+- c. su richiesta dell’UFV, presenta le partite al servizio di controllo CITES al di fuori degli uffici doganali;
 - d. durante il controllo fisico provvede al disimballaggio, alla preparazione e ala presentazione al controllo, come pure al reimballaggio e al carico delle partite controllate;
 - e. su richiesta degli organi di controllo, mette a disposizione gratuitamente a questi ultimi la manodopera o i mezzi tecnici ausiliari necessari, in particolare per esaminare gli animali pericolosi; e
 - f. su richiesta degli organi di controllo, fornisce informazioni: 1. sul nome scientifico di animali e piante,
@@ -206,7 +207,9 @@ Chiunque intenda esportare o riesportare esemplari contemplati dalla Convenzione
 
 <sup>2</sup> Per l’importazione, il transito e l’esportazione degli esemplari di cui all’articolo 8 capoverso 1 lettera d è necessario un certificato dell’autorità competente in materia di caccia e di protezione del paesaggio che attesti la legalità dell’acquisto.
 
-<sup>3</sup> L’importazione di animali vivi la cui detenzione è consentita soltanto con un’auto-rizzazione secondo l’articolo 6 della legge del 9 marzo 1978 sulla protezione degli animali o secondo l’articolo 10 della legge del 20 giugno 1986 sulla caccia è permessa soltanto a chi dispone di una tale autorizzazione.
+<sup>3</sup> L’importazione di animali vivi la cui detenzione è consentita soltanto con un’autorizzazione secondo l’articolo 7 capoverso 3 della legge del 16 dicembre 2005 sulla protezione degli animali o secondo l’articolo 10 della legge del 20 giugno 1986 sulla caccia è permessa soltanto a chi dispone di una tale autorizzazione.[^art_18-1]
+
+[^art_18-1]: Nuovo testo giusta il n. I dell'O del 26 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4619). 
 
 ### Art. 19 Importazione di selvaggina per la messa in libertà <a id="art-19"></a>
 
@@ -252,6 +255,14 @@ L’UFV autorizza l’importazione di animali cacciabili da mettere in libertà 
 
 ## Sezione 3: Organizzazione esecutiva
 
+### Art. 22a[^art_22a-1] <a id="art-22a"></a>
+
+DFE
+
+Il DFE decide sulle modifiche degli allegati I e II della Convenzione, nonché sul deposito, sul ritiro e sulla modifica di riserve agli allegati I e II della Convenzione.
+
+[^art_22a-1]: Introdotto dal n. I dell'O del 26 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4619). 
+
 ### Art. 23 UFV <a id="art-23"></a>
 
 <sup>1</sup> L’organo di gestione ai sensi dell’articolo IX paragrafo 1 lettera a della Convenzione è l’UFV.
@@ -274,13 +285,16 @@ L’UFV autorizza l’importazione di animali cacciabili da mettere in libertà 
 
 <sup>1</sup> Gli organi di controllo sono:
 
-- a. il servizio veterinario di confine;
-- b. il servizio di controllo CITES;
+- a.[^art_24-1] l’UFV;
+- b.[^art_24-2] …
 - c. il servizio fitosanitario;
 - d. l’Amministrazione delle dogane;
 - e. gli organi esecutivi cantonali della legislazione sulla caccia, sulla protezione della natura e del paesaggio, sulla pesca, sulla protezione degli animali, sulle epizoozie e sulle derrate alimentari, a condizione che l’UFV abbia affidato loro i compiti esecutivi nel caso specifico.
 
 <sup>2</sup> L’Amministrazione delle dogane può far ricorso, ai fini dell’esecuzione, agli altri organi di controllo di cui al capoverso 1.
+
+[^art_24-1]: Nuovo testo giusta il n. I dell'O del 26 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4619). 
+[^art_24-2]: Abrogata dal n. I dell'O del 26 set. 2008, con effetto dal 1° dic. 2008 (RU 2008 4619). 
 
 ### Art. 25 Organi di polizia <a id="art-25"></a>
 
@@ -301,6 +315,21 @@ Gli organi cantonali e locali di polizia coadiuvano l’UFV e gli organi di cont
 - a. il controllo documentale per verificare la validità formale dei documenti prescritti che accompagnano una partita;
 - b. il controllo d’identità e un controllo fisico per verificare la concordanza fra i documenti richiesti e gli esemplari di cui è costituita la partita;
 - c. in caso di dubbio, il prelievo di campioni per l’identificazione degli esemplari.
+
+<sup>2</sup> L’UFV può:
+
+- a. fatturare i costi dell’identificazione all’importatore se la dichiarazione doganale o i documenti contengono indicazioni false, incomplete o ingannevoli; e
+- b. richiedere alla persona soggetta all’obbligo di dichiarazione il deposito di una cauzione per i costi dell’identificazione se si sospetta che il nome scientifico della specie animale o vegetale sia inesatto.
+
+### Art. 28 Compiti degli uffici doganali <a id="art-28"></a>
+
+<sup>1</sup> Se le partite d’importazione contengono esemplari che devono essere dichiarati, l’ufficio doganale appone il timbro doganale agli originali e alle copie dei documenti e trasmette gli originali all’ufficio designato dall’UFV. Le copie vanno alla persona soggetta all’obbligo di dichiarazione.
+
+<sup>2</sup> L’Ufficio doganale provvede affinché le partite dichiarate:
+
+- a. siano presentate agli organi di controllo designati dall’UFV se previsto dall’articolo 29 capoverso 1; e
+- b. lascino l’area ufficiale soltanto se: 1. sono corrisposte le tasse secondo l’articolo 40 o ne è garantito il pagamento, e
+- 2. è stato effettuato il controllo disposto all’ufficio doganale e le partite sono state rilasciate.
 
 ### Art. 29 Controllo delle partite d’importazione <a id="art-29"></a>
 
@@ -385,13 +414,15 @@ Se le partite o i documenti differiscono in misura trascurabile dalle norme pres
 <sup>1</sup> L’UFV confisca le partite se:
 
 - a. secondo le disposizioni della Convenzione non possono essere rilasciati permessi né certificati; o
-- b. i documenti mancanti non sono stati presentati entro il termine assegnato dagli organi di controllo.
+- b. i documenti mancanti non sono stati presentati entro il termine assegnato dagli organi di controllo;
+- c.[^art_36-1] si tratta di un bene senza padrone.
 
 <sup>2</sup> Gli esemplari confiscati vengono rispediti al Paese esportatore a sue spese, previa consultazione dello stesso, oppure trasferiti in un centro di protezione o in un altro luogo che l’UFV giudica adeguato e conforme ai fini della Convenzione.
 
-<sup>3</sup> Qualora gli esemplari confiscati debbano essere eliminati, si deve tener conto delle disposizioni dell’ordinanza del 23 giugno 2004[^art_36-1] concernente l’eliminazione dei sottoprodotti di origine animale.
+<sup>3</sup> Qualora gli esemplari confiscati debbano essere eliminati, si deve tener conto delle disposizioni dell’ordinanza del 23 giugno 2004[^art_36-2] concernente l’eliminazione dei sottoprodotti di origine animale.
 
-[^art_36-1]: RS 916.441.22 
+[^art_36-1]: Introdotta dal n. I dell'O del 26 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4619). 
+[^art_36-2]: RS 916.441.22 
 
 ### Art. 37 Alienazione <a id="art-37"></a>
 
@@ -452,7 +483,3 @@ L’ordinanza del 19 agosto 1981[^art_42-1] sulla conservazione delle specie è 
 ### Art. 44 Entrata in vigore <a id="art-44"></a>
 
 La presente ordinanza entra in vigore il 1° luglio 2007.
-
-<sup>1</sup> Se le partite d’importazione contengono esemplari che devono essere dichiarati, l’ufficio doganale appone il timbro doganale agli originali e alle copie dei documenti e trasmette gli originali all’ufficio designato dall’UFV. Le copie vanno alla persona soggetta all’obbligo di dichiarazione. 
-
-<sup>2</sup> L’Ufficio doganale provvede affinché le partite dichiarate: a. siano presentate agli organi di controllo designati dall’UFV se previsto dall’articolo 29 capoverso 1; e b. lascino l’area ufficiale soltanto se: 1. sono corrisposte le tasse secondo l’articolo 40 o ne è garantito il pagamento, e 2. è stato effettuato il controllo disposto all’ufficio doganale e le partite sono state rilasciate. 
