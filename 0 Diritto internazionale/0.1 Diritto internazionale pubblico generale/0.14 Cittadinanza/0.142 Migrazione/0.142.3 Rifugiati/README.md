@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -21,4 +21,5 @@
 | [0.142.392](0.142.392%20Accordo%20sulla%20concessione%20del%20transito%20di%20cittadini%20jugoslavi%20obbligati%20a%20partire%20%282000%29.md) | Accordo del 21 marzo 2000 sulla concessione del transito di cittadini jugoslavi obbligati a partire (con allegati) |  | 2000-04-20 | 2000-04-20 ([RU 2004 667](https://fedlex.data.admin.ch/eli/oc/2004/63)) |
 | [0.142.392.68](0.142.392.68%20Accordo%20con%20la%20Comunit%C3%A0%20europea%20relativo%20ai%20criteri%20e%20ai%20meccanismi%20che%E2%80%A6%20%28con%20atto%20finale%2C%20AAD%29.md) | Accordo del 26 ottobre 2004 tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l'esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera (con atto finale) | AAD | 2008-03-01 | 2008-03-01 ([RU 2008 447](https://fedlex.data.admin.ch/eli/oc/2008/112)) |
 | [0.142.393](0.142.393%20Accordo%20tripartito%20tra%20il%20Consiglio%20federale%20svizzero%2C%20il%20Governo%20della%20Repubblica%E2%80%A6%20%28con%20appendice%29.md) | Accordo tripartito del 5 ottobre 2006 tra il Consiglio federale svizzero, il Governo della Repubblica islamica dell'Afghanistan e l'Alto Commissariato delle Nazioni Unite per i Rifugiati (ACNUR) (con appendice) |  | 2006-10-05 | 2006-10-05 ([RU 2008 379](https://fedlex.data.admin.ch/eli/oc/2008/101)) |
+| [0.142.393.141](0.142.393.141%20Protocollo%20tra%20la%20Confederazione%20Svizzera%2C%20la%20Comunit%C3%A0%20europea%20e%20il%20Principato%E2%80%A6%20%28con%20all.%29.md) | Protocollo del 28 febbraio 2008 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein dell'accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l'esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera (con all.) |  | 2008-12-01 | 2008-12-01 ([RU 2008 5621](https://fedlex.data.admin.ch/eli/oc/2008/777)) |
 | [0.142.397.12](0.142.397.12%20Scambio%20di%20note%20con%20la%20Repubblica%20socialista%20democratica%20dello%20Sri%20Lanka%20relativo%20al%20rimpatrio%E2%80%A6%20%281994%29.md) | Scambio di note del 10/11 gennaio 1994 tra la Confederazione Svizzera e la Repubblica socialista democratica dello Sri Lanka relativo al rimpatrio di cittadini dello Sri Lanka la cui richiesta d'asilo è stata respinta |  | 1994-01-11 | 2008-02-27 ([RU 2008 653](https://fedlex.data.admin.ch/eli/oc/2008/157)) |
