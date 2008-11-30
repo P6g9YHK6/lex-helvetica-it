@@ -2,11 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [914.000](914.000%20Legge%20sulla%20veterinaria%20%28LVet%29.md) | Legge sulla veterinaria | LVet | 1995-01-01 | 2008-12-01 |
+| [914.100](914.100%20Ordinanza%20sulla%20veterinaria%20%28OVet%29.md) | Ordinanza sulla veterinaria | OVet | 2008-12-01 | 2008-12-01 |
 | [914.350](914.350%20Tariffario%20delle%20indennit%C3%A0%20per%20i%20compiti%20nel%20settore%20della%20salute%20degli%20animali.md) | Tariffario delle indennità per i compiti nel settore della salute degli animali |  | 2002-03-01 | 2002-03-01 ([GR 2002-007](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/364/pdf_file)) |
