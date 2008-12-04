@@ -3,8 +3,8 @@ sr: "360"
 title: "Legge federale del 7 ottobre 1994 sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati (LUC)"
 short: "LUC"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20070101/it"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20081205/it"
+version_date: "2008-12-05"
 type: "Legge federale"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LUC)[^luc_1-1]
 
-del 7 ottobre 1994 (Stato 27  dicembre 2006)
+del 7 ottobre 1994 (Stato 5  dicembre 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -94,7 +94,7 @@ Gli uffici centrali raccolgono le informazioni necessarie all’adempimento dei 
 
 <sup>1</sup> L’Ufficio centrale per la lotta contro la criminalità organizzata è segnatamente incaricato di smascherare le organizzazioni criminali ai sensi dell’articolo 260<sup>ter</sup> del Codice penale[^art_7-1] nonché di lottare contro i reati commessi da dette organizzazioni.
 
-<sup>2</sup> È inoltre incaricato di smascherare e di combattere i reati di ordine economico, riguardo ai quali il procuratore generale della Confederazione può aprire un’inchiesta (art. 340<sup>bis</sup> del Codice penale).[^art_7-2]
+<sup>2</sup> È inoltre incaricato di smascherare e di combattere i reati di ordine economico, riguardo ai quali il procuratore generale della Confederazione può aprire un’inchiesta (art. 340<sup>bis 7</sup> del Codice penale).[^art_7-2]
 
 <sup>3</sup> Può essere incaricato di raccogliere le prove nell’ambito dei procedimenti d’assistenza giudiziaria, secondo le disposizioni della legge federale del 15 giugno 1934[^art_7-3] sulla procedura penale.[^art_7-4]
 
@@ -129,28 +129,13 @@ Gli uffici centrali raccolgono le informazioni necessarie all’adempimento dei 
 
 I Cantoni devono comunicare tempestivamente all’Ufficio centrale tutti i procedimenti penali intentati per infrazioni alla legge federale del 3 ottobre 1951[^art_10-1] sugli stupefacenti.
 
-[^art_10-1]: RS 812.121  
+[^art_10-1]: RS 812.121 
 
 ## Sezione 4: Trattamento dei dati personali
 
-### Art. 11 Sistemi di trattamento dei dati <a id="art-11"></a>
+### Art. 11 e 12[^art_11-1] <a id="art-11"></a>
 
-<sup>1</sup> Gli Uffici centrali di polizia giudiziaria della Confederazione gestiscono un sistema informatizzato comune, per svolgere i compiti loro affidati. In tale sistema, i dati sono repertoriati secondo le diverse categorie criminologiche. Nel concedere il diritto d’accesso alle diverse categorie di dati si devono considerare i bisogni di collaborazione dei diversi uffici centrali secondo la presente legge.[^art_11-1]
-
-<sup>2</sup> In detto sistema possono essere trattati dati degni di particolare protezione e profili della personalità ai sensi della legge federale del 19 giugno 1992[^art_11-2] sulla protezione dei dati se e fintanto che ciò è necessario per l’adempimento dei compiti.
-
-<sup>3</sup> I dati raccolti prima dell’avvio di una procedura delle indagini preliminari della polizia giudiziaria e i dati della polizia giudiziaria della Confederazione e dei Cantoni sono trattati separatamente nel sistema d’informazione. Quest’ultimo dev’essere gestito separatamente dagli altri sistemi d’informazione della polizia e dell’amministrazione.
-
-<sup>4</sup> Il trattamento nell’Ufficio centrale dei dati personali derivanti da procedure penali in corso è retto dal diritto federale sulla protezione dei dati.
-
-[^art_11-1]: Nuovo testo giusta il n. I della LF del 18 giu. 1999, in vigore dal 15 giu. 2000 (RU 2000 1367 1368; FF 1997 IV 1029). 
-[^art_11-2]: RS 235.1 
-
-### Art. 12 Partecipazione dei Cantoni <a id="art-12"></a>
-
-<sup>1</sup> I servizi cantonali che, nell’ambito delle loro competenze, collaborano con l’Ufficio centrale, possono accedere direttamente al sistema di trattamento dei dati per mezzo di una procedura d’appello, a condizione che vengano prese le necessarie mi-sure di protezione e di sicurezza.
-
-<sup>2</sup> Il Consiglio federale può prevedere che anche i servizi cantonali introducano dati.
+[^art_11-1]: Abrogati dal n. 8 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 (RS 361). 
 
 ### Art. 13 Comunicazione di dati personali <a id="art-13"></a>
 
@@ -162,18 +147,9 @@ I Cantoni devono comunicare tempestivamente all’Ufficio centrale tutti i proce
 - b. dev’essere motivata una domanda svizzera in vista d’ottenere un’informazione;
 - c. la comunicazione avviene nell’interesse della persona in causa e questa l’ha approvata o il suo consenso può, secondo le circostanze, essere presunto.
 
-### Art. 14 Notifica agli interessati e informazioni <a id="art-14"></a>
+### Art. 14[^art_14-1] <a id="art-14"></a>
 
-<sup>1</sup> I dati personali possono essere raccolti all’insaputa dell’interessato qualora questo sia necessario ai fini della procedura penale. Qualora i dati vengano raccolti all’insaputa dell’interessato, quest’ultimo dev’esserne informato successivamente, a condizione che interessi importanti connessi alla procedura penale non vi si oppongano o la comunicazione non comporti un volume eccessivo di lavoro.
-
-<sup>2</sup> Ogni interessato può esigere dall’incaricato federale della protezione dei dati e della trasparenza che egli verifichi se un ufficio centrale stia trattando, in maniera legale, dati a lui relativi. L’incaricato federale della protezione dei dati e della trasparenza comunica al richiedente, con una risposta standard, che non è stato trattato illegalmente alcun dato a lui relativo oppure che, in caso di eventuali errori nel trattamento dei dati, ha inviato all’Ufficio centrale una raccomandazione affinché detti errori vengano corretti.[^art_14-1]
-
-<sup>3</sup> Contro detta comunicazione non può essere utilizzato alcun rimedio giuridico. Tuttavia, l’interessato può esigere che il presidente della corte del Tribunale amministrativo federale competente per la protezione dei dati verifichi la comunicazione dell’Incaricato federale della protezione dei dati e della trasparenza o l’esecuzione della raccomandazione da lui inviata. Il presidente comunica all’interessato, con una risposta standard, che la verifica è avvenuta conformemente al senso della richiesta.[^art_14-2]
-
-<sup>4</sup> Le persone registrate che hanno inoltrato una domanda d’informazione ricevono le informazioni richieste non appena gli interessi del procedimento penale non esigono più il rispetto del segreto, al più tardi allo spirare dell’obbligo di conservare i documenti, conformemente alla legge sulla protezione dei dati, purché tale operazione non comporti un onere di lavoro eccessivo.
-
-[^art_14-1]: Nuovo testo giusta il n. 5 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RS 152.3). 
-[^art_14-2]: Nuovo testo giusta il n. I 7 dell'O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale (RU 2006 5599; FF 2006 7109). 
+[^art_14-1]: Abrogato dal n. 8 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 (RS 361). 
 
 ## Sezione 5: Disposizioni finali
 
