@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [360.1](360.1%20Ordinanza%20sull%27adempimento%20di%20compiti%20di%20polizia%20giudiziaria%20in%20seno%20all%27Ufficio%20federale%20di%20polizia.md) | Ordinanza del 30 novembre 2001 sull'adempimento di compiti di polizia giudiziaria in seno all'Ufficio federale di polizia |  | 2002-01-01 | 2008-12-05 ([RU 2008 4943](https://fedlex.data.admin.ch/eli/oc/2008/694)) |
 | [360.2](360.2%20Ordinanza%20sul%20sistema%20nazionale%20di%20indagine%20%28Ordinanza%20SNI%29.md) | Ordinanza del 15 ottobre 2008 sul sistema nazionale di indagine (Ordinanza SNI) |  | 2008-12-05 | 2008-12-05 ([RU 2008 4971](https://fedlex.data.admin.ch/eli/oc/2008/697)) |
 | [361](361%20Legge%20federale%20sui%20sistemi%20d%27informazione%20di%20polizia%20della%20Confederazione%20%28LSIP%29.md) | Legge federale del 13 giugno 2008 sui sistemi d'informazione di polizia della Confederazione (LSIP) | LSIP | 2008-12-05 | 2008-12-05 ([RU 2008 4989](https://fedlex.data.admin.ch/eli/oc/2008/698)) |
+| [361.0](361.0%20Ordinanza%20sul%20sistema%20di%20ricerca%20informatizzato%20di%20polizia%20%28Ordinanza%20RIPOL%29.md) | Ordinanza del 15 ottobre 2008 sul sistema di ricerca informatizzato di polizia (Ordinanza RIPOL) |  | 2008-12-05 | 2008-12-05 ([RU 2008 5013](https://fedlex.data.admin.ch/eli/oc/2008/699)) |
 | [361.2](361.2%20Ordinanza%20sul%20sistema%20informatizzato%20di%20gestione%20e%20indice%20informatizzato%20delle%20persone%E2%80%A6%20%28Ordinanza%20IPAS%29.md) | Ordinanza del 21 novembre 2001 sul sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli dell'Ufficio federale di polizia (Ordinanza IPAS) |  | 2002-01-01 | 2006-04-01 ([RU 2006 945](https://fedlex.data.admin.ch/eli/oc/2006/170)) |
 | [361.3](361.3%20Ordinanza%20sul%20trattamento%20dei%20dati%20segnaletici%20di%20natura%20biometrica.md) | Ordinanza del 21 novembre 2001 sul trattamento dei dati segnaletici di natura biometrica |  | 2002-01-01 | 2008-12-05 ([RU 2008 4943](https://fedlex.data.admin.ch/eli/oc/2008/694)) |
 | [362](362%20Decreto%20federale%20che%20approva%20e%20traspone%20nel%20diritto%20svizzero%20gli%20accordi%20bilaterali%20con%20l%27UE%E2%80%A6.md) | Decreto federale del 17 dicembre 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l'UE per l'associazione della Svizzera alla normativa di Schengen e Dublino |  | 2008-03-01 | 2008-06-01 ([RU 2008 2179](https://fedlex.data.admin.ch/eli/oc/2008/318)) |
