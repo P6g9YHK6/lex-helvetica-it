@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [360.1](360.1%20Ordinanza%20sull%27adempimento%20di%20compiti%20di%20polizia%20giudiziaria%20in%20seno%20all%27Ufficio%20federale%20di%20polizia.md) | Ordinanza del 30 novembre 2001 sull'adempimento di compiti di polizia giudiziaria in seno all'Ufficio federale di polizia |  | 2002-01-01 | 2008-12-05 ([RU 2008 4943](https://fedlex.data.admin.ch/eli/oc/2008/694)) |
 | [360.2](360.2%20Ordinanza%20sul%20sistema%20nazionale%20di%20indagine%20%28Ordinanza%20SNI%29.md) | Ordinanza del 15 ottobre 2008 sul sistema nazionale di indagine (Ordinanza SNI) |  | 2008-12-05 | 2008-12-05 ([RU 2008 4971](https://fedlex.data.admin.ch/eli/oc/2008/697)) |
 | [361](361%20Legge%20federale%20sui%20sistemi%20d%27informazione%20di%20polizia%20della%20Confederazione%20%28LSIP%29.md) | Legge federale del 13 giugno 2008 sui sistemi d'informazione di polizia della Confederazione (LSIP) | LSIP | 2008-12-05 | 2008-12-05 ([RU 2008 4989](https://fedlex.data.admin.ch/eli/oc/2008/698)) |
+| [361.0](361.0%20Ordinanza%20sul%20sistema%20di%20ricerca%20informatizzato%20di%20polizia%20%28Ordinanza%20RIPOL%29%20%282008%29.md) | Ordinanza del 15 ottobre 2008 sul sistema di ricerca informatizzato di polizia (Ordinanza RIPOL) |  | 2008-12-05 | 2008-12-05 ([RU 2008 5013](https://fedlex.data.admin.ch/eli/oc/2008/699)) |
 | [361.1](361.1%20Ordinanza%20concernente%20il%20sistema%20d%27informazione%20basato%20sui%20profili%20di%20DNA%20%28Ordinanza%20SIDNA%29.md) | Ordinanza del 31 maggio 2000 concernente il sistema d'informazione basato sui profili di DNA (Ordinanza SIDNA) |  | 2000-07-01 | 2002-01-01 ([RU 2002 111](https://fedlex.data.admin.ch/eli/oc/2002/20)) |
 | [361.2](361.2%20Ordinanza%20sul%20sistema%20informatizzato%20di%20gestione%20e%20indice%20informatizzato%20delle%20persone%E2%80%A6%20%28Ordinanza%20IPAS%29%20%282001%29.md) | Ordinanza del 21 novembre 2001 sul sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli dell'Ufficio federale di polizia (Ordinanza IPAS) |  | 2002-01-01 | 2006-04-01 ([RU 2006 945](https://fedlex.data.admin.ch/eli/oc/2006/170)) |
 | [361.3](361.3%20Ordinanza%20sul%20trattamento%20dei%20dati%20segnaletici%20di%20natura%20biometrica%20%282001%29.md) | Ordinanza del 21 novembre 2001 sul trattamento dei dati segnaletici di natura biometrica |  | 2002-01-01 | 2008-12-05 ([RU 2008 4943](https://fedlex.data.admin.ch/eli/oc/2008/694)) |
