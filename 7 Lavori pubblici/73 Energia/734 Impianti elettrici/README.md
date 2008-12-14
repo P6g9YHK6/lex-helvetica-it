@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -21,4 +21,5 @@
 | [734.6](734.6%20Ordinanza%20sugli%20apparecchi%20e%20i%20sistemi%20di%20protezione%20utilizzati%20in%20ambienti%20esplosivi%20%28OASAE%29.md) | Ordinanza del 2 marzo 1998 sugli apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi (OASAE) | OASAE | 1998-04-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [734.7](734.7%20Legge%20sull%27approvvigionamento%20elettrico%20%28LAEl%29.md) | Legge del 23 marzo 2007 sull'approvvigionamento elettrico (LAEl) | LAEl | 2007-07-15 | 2008-05-01 ([RU 2008 775](https://fedlex.data.admin.ch/eli/oc/2008/191)) |
 | [734.71](734.71%20Ordinanza%20sull%27approvvigionamento%20elettrico%20%28OAEl%29.md) | Ordinanza del 14 marzo 2008 sull'approvvigionamento elettrico (OAEl) | OAEl | 2008-04-01 | 2008-05-01 |
+| [734.713.3](734.713.3%20Ordinanza%20del%20DATEC%20concernente%20le%20eccezioni%20all%27accesso%20alla%20rete%20e%20nel%20calcolo%20dei%20costi%E2%80%A6%20%28OEAC%29.md) | Ordinanza del DATEC del 3 dicembre 2008 concernente le eccezioni all'accesso alla rete e nel calcolo dei costi di rete computabili nella rete di trasporto transfrontaliera (OEAC) | OEAC | 2008-12-15 | 2008-12-15 ([RU 2008 5803](https://fedlex.data.admin.ch/eli/oc/2008/798)) |
 | [734.74](734.74%20Regolamento%20interno%20della%20Commissione%20dell%27energia%20elettrica.md) | Regolamento interno del 12 settembre 2007 della Commissione dell'energia elettrica |  | 2008-01-01 | 2008-01-01 ([RU 2007 7063](https://fedlex.data.admin.ch/eli/oc/2007/923)) |
