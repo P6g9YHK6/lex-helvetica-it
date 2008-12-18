@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [5.2.1.1.2.1](5.2.1.1.2.1%20Regolamento%20sul%20pretirocinio.md) | Regolamento sul pretirocinio |  | 2001-08-01 | 2001-08-01 |
 | [5.2.1.1.4](5.2.1.1.4%20Regolamento%20sui%20corsi%20d%E2%80%99%20introduzione.md) | Regolamento sui corsi d’ introduzione |  | 1991-09-01 | 1991-09-01 |
 | [5.2.1.1.5](5.2.1.1.5%20Decreto%20legislativo%20concernente%20la%20sottoscrizione%20della%20Convenzione%20tra%20il%20Cantone%20Ticino%E2%80%A6.md) | Decreto legislativo concernente la sottoscrizione della Convenzione tra il Cantone Ticino e il Centro svizzero di formazione per il personale dei penitenziari, relativa al contributo finanziario annuale che il Canton Ticino deve versare al Centro svizzero di formazione |  | 1998-06-12 | 1998-06-12 |
+| [5.2.2.2.2](5.2.2.2.2%20Regolamento%20della%20Scuola%20Specializzata%20Superiore%20di%20Economia%20Aziendale%20%28SSEA%29.md) | Regolamento della Scuola Specializzata Superiore di Economia Aziendale (SSEA) |  | 2008-12-19 | 2008-12-19 |
 | [5.2.2.3](5.2.2.3%20Regolamento%20delle%20Scuole%20d%E2%80%99arti%20e%20mestieri.md) | Regolamento delle Scuole d’arti e mestieri |  | 2003-11-25 | 2003-11-25 |
 | [5.2.2.4](5.2.2.4%20Regolamento%20delle%20Scuole%20specializzate%20superiori%20di%20tecnica.md) | Regolamento delle Scuole specializzate superiori di tecnica |  | 2003-11-25 | 2003-11-25 |
 | [5.2.2.5](5.2.2.5%20Regolamento%20delle%20Scuole%20medie%20di%20commercio%20e%20delle%20Scuole%20professionali%20commerciali.md) | Regolamento delle Scuole medie di commercio e delle Scuole professionali commerciali |  | 2005-09-30 | 2008-10-03 |
