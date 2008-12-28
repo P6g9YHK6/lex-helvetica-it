@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -28,3 +28,4 @@
 | [0.107.1](0.107.1%20Protocollo%20facoltativo%20alla%20Convenzione%20sui%20diritti%20del%20fanciullo%20relativo%20alla%20partecipazione%E2%80%A6%20%282000%29.md) | Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo relativo alla partecipazione di fanciulli a conflitti armati |  | 2002-07-26 | 2008-06-17 ([RU 2008 4045](https://fedlex.data.admin.ch/eli/oc/2008/553)) |
 | [0.107.2](0.107.2%20Protocollo%20facoltativo%20alla%20Convenzione%20sui%20diritti%20del%20fanciullo%20concernente%20la%20vendita%E2%80%A6%20%282000%29.md) | Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia |  | 2006-10-19 | 2008-10-20 ([RU 2009 57](https://fedlex.data.admin.ch/eli/oc/2009/7)) |
 | [0.108](0.108%20Convenzione%20sull%27eliminazione%20di%20ogni%20forma%20di%20discriminazione%20nei%20confronti%20della%20donna%20%281979%29.md) | Convenzione del 18 dicembre 1979 sull'eliminazione di ogni forma di discriminazione nei confronti della donna |  | 1997-04-26 | 2008-02-15 ([RU 2008 649](https://fedlex.data.admin.ch/eli/oc/2008/155)) |
+| [0.108.1](0.108.1%20Protocollo%20facoltativo%20alla%20Convenzione%20sull%27eliminazione%20di%20ogni%20forma%20di%20discriminazione%20nei%E2%80%A6%20%281999%29.md) | Protocollo facoltativo del 6 ottobre 1999 alla Convenzione sull'eliminazione di ogni forma di discriminazione nei confronti della donna |  | 2008-12-29 | 2008-12-29 ([RU 2009 265](https://fedlex.data.admin.ch/eli/oc/2009/44)) |
