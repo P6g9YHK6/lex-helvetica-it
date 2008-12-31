@@ -14,4 +14,4 @@
 | [545.265](545.265%20Regolamento%20della%20Commissione%20tripartita.md) | Regolamento della Commissione tripartita |  | 1998-12-01 | 1998-12-01 |
 | [545.270](545.270%20Ordinanza%20della%20legge%20d%27applicazione%20sul%20collocamento%20e%20sull%27assicurazione%20contro%E2%80%A6%20%28OLAdLC-LADI%29.md) | Ordinanza della legge d'applicazione sul collocamento e sull'assicurazione contro la disoccupazione | OLAdLC/LADI | 2002-03-01 | 2002-03-01 |
 | [545.280](545.280%20Regolamento%20della%20Cassa%20di%20disoccupazione.md) | Regolamento della Cassa di disoccupazione |  | 1984-01-01 | 2007-01-01 |
-| [545.290](545.290%20Ordinanza%20sul%20Fondo%20grigionese%20per%20disoccupati.md) | Ordinanza sul "Fondo grigionese per disoccupati" |  | 2002-11-12 | 2002-11-12 |
+| [545.290](545.290%20Ordinanza%20sul%20Fondo%20grigionese%20per%20disoccupati.md) | Ordinanza sul "Fondo grigionese per disoccupati" |  | 2002-11-12 | 2009-01-01 |
