@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [760.100](760.100%20Legge%20cantonale%20sulla%20pesca%20%28LCP%29.md) | Legge cantonale sulla pesca | LCP | 2004-02-01 | 2007-01-01 |
-| [760.150](760.150%20Ordinanza%20cantonale%20sulla%20pesca%20%28OPe%29.md) | Ordinanza cantonale sulla pesca | OPe | 2005-01-01 | 2005-01-01 |
+| [760.150](760.150%20Ordinanza%20cantonale%20sulla%20pesca%20%28OPe%29.md) | Ordinanza cantonale sulla pesca | OPe | 2005-01-01 | 2009-01-01 |
 | [760.160](760.160%20Ordinanza%20sulla%20riscossione%20di%20multe%20disciplinari%20per%20contravvenzioni%20alla%20legislazione%E2%80%A6%20%28OMDP%29.md) | Ordinanza sulla riscossione di multe disciplinari per contravvenzioni alla legislazione sulla pesca | OMDP | 2004-02-01 | 2004-02-01 |
 | [760.180](760.180%20Ordinanza%20sulle%20tasse%20per%20le%20licenze%20di%20pesca%20%28OTP%29.md) | Ordinanza sulle tasse per le licenze di pesca | OTP | 2002-01-01 | 2002-01-01 ([GR 2001-061](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/322/pdf_file)) |
 | [760.200](760.200%20Convenzione%20tra%20il%20Cantone%20dei%20Grigioni%20e%20il%20Cantone%20di%20San%20Gallo%20sull%27esercizio%20della%20pesca%20nel%E2%80%A6.md) | Convenzione tra il Cantone dei Grigioni e il Cantone di San Gallo sull'esercizio della pesca nel tratto di confine segnato dal Reno |  | 1937-01-14 | 1937-01-14 |
