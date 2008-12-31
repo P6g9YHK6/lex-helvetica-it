@@ -3,8 +3,8 @@ sr: "251"
 title: "Legge federale del 6 ottobre 1995 sui cartelli e altre limitazioni della concorrenza (Legge sui cartelli, LCart)"
 short: "LCart"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20070101/it"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20090101/it"
+version_date: "2009-01-01"
 type: "Legge federale"
 adopted: "1995-10-06"
 in_force_since: "1996-02-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sui cartelli, LCart)
 
-del 6 ottobre 1995 (Stato 13  giugno 2006)
+del 6 ottobre 1995 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -139,7 +139,7 @@ Gli accordi in materia di concorrenza e le pratiche delle imprese che dominano i
 
 <sup>2</sup> …[^art_9-1]
 
-<sup>3</sup> Nel caso delle compagnie di assicurazione, al posto della cifra d’affari si tiene conto del totale lordo dei premi annui; nel caso delle banche e degli altri intermediari finanziari assoggettati alle regole sulla compilazione dei conti previste nella legge federale dell’8 novembre 1934[^art_9-2] sulle banche e le casse di risparmio, si tiene conto dei ricavi lordi.[^art_9-3]
+<sup>3</sup> Nel caso delle compagnie di assicurazione, al posto della cifra d’affari si tiene conto del totale lordo dei premi annui; nel caso delle banche e degli altri intermediari finanziari assoggettati alle regole sulla compilazione dei conti previste nella legge dell’8 novembre 1934[^art_9-2] sulle banche, si tiene conto dei ricavi lordi.[^art_9-3]
 
 <sup>4</sup> A prescindere dai capoversi 1 e 3, è dato obbligo di annuncio se risulta da una pro-cedura fondata sulla presente legge e passata in giudicato che un’impresa partecipante alla concentrazione occupa in Svizzera una posizione dominante sul mercato e che la concentrazione concerne questo mercato oppure un mercato situato a monte o a valle o che le è prossimo.
 
@@ -161,11 +161,12 @@ Gli accordi in materia di concorrenza e le pratiche delle imprese che dominano i
 - a. crea o rafforza una posizione dominante sul mercato che può sopprimere la concorrenza efficace, e
 - b. non provoca su un altro mercato un miglioramento delle condizioni di concorrenza tale da avere il sopravvento sugli svantaggi della posizione dominante.
 
-<sup>3</sup> Nel caso di concentrazioni di banche ai sensi della legge federale sulle banche e le casse di risparmio[^art_10-1] che sono reputate necessarie della Commissione federale delle banche per motivi di protezione dei creditori, gli interessi di quest’ultimi possono essere considerati prioritariamente. In tali casi, la Commissione federale delle banche subentra al posto della Commissione della concorrenza e la invita a prendere posizione.
+<sup>3</sup> Nel caso di concentrazioni di banche ai sensi della legge dell’8 novembre 1934[^art_10-1] sulle banche che sono reputate necessarie dall’Autorità federale di vigilanza sui mercati finanziari (FINMA) per motivi di protezione dei creditori, gli interessi di questi ultimi possono essere considerati prioritariamente. In tali casi, la FINMA subentra alla Commissione della concorrenza e la invita a prendere posizione.[^art_10-2]
 
 <sup>4</sup> Nella valutazione delle ripercussioni di una concentrazione sull’efficacia della concorrenza, la Commissione della concorrenza tiene parimenti conto dell’evoluzione del mercato nonché della posizione dell’impresa nella concorrenza internazionale.
 
 [^art_10-1]: RS 952.0 
+[^art_10-2]: Nuovo testo giusta il n. 8 dell'all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1). 
 
 ### Art. 11 <a id="art-11"></a>
 
@@ -491,9 +492,9 @@ Inchieste nelle procedure secondo l’Accordo sul trasporto aereo tra la Svizzer
 
 <sup>2</sup> La Commissione riferisce annualmente al Consiglio federale circa le sue attività.
 
-## Sezione 6: Sanzioni amministrative[^sezione_6_sanzioni_amministrative37-1]
+## Sezione 6: Sanzioni amministrative[^sezione_6_sanzioni_amministrative38-1]
 
-[^sezione_6_sanzioni_amministrative37-1]: Originario avanti art. 50. 
+[^sezione_6_sanzioni_amministrative38-1]: Originario avanti art. 50. 
 
 ### Art. 49a[^art_49a-1] <a id="art-49a"></a>
 
@@ -538,9 +539,9 @@ All’impresa che non adempie o adempie solo in parte il suo obbligo di fornire 
 [^art_53-1]: Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
 [^art_53-2]: Abrogato dal n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32). 
 
-## Sezione 7:[^sezione_7_42_emolumenti-1] Emolumenti
+## Sezione 7:[^sezione_7_43_emolumenti-1] Emolumenti
 
-[^sezione_7_42_emolumenti-1]: Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
+[^sezione_7_43_emolumenti-1]: Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
 
 ### Art. 53a <a id="art-53a"></a>
 
@@ -592,9 +593,9 @@ Chiunque, intenzionalmente, non esegue o esegue solo in parte una decisione dell
 
 <sup>2</sup> Se una conciliazione non può essere attuata tempestivamente e se la parte contraente dell’accordo minaccia di prendere misure nei confronti della Svizzera, il Dipartimento può prendere, d’intesa con il Dipartimento federale degli affari esteri, le misure necessarie per sopprimere la limitazione della concorrenza.
 
-## Capitolo 6a:[^capitolo_6a_44_valutazione-1] Valutazione
+## Capitolo 6a:[^capitolo_6a_45_valutazione-1] Valutazione
 
-[^capitolo_6a_44_valutazione-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
+[^capitolo_6a_45_valutazione-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
 
 ### Art. 59a <a id="art-59a"></a>
 
@@ -643,9 +644,9 @@ Se una limitazione attuale della concorrenza è annunciata o eliminata entro un 
 
 ## Modifica del diritto federale vigente
 
-### 1. Legge del 19 settembre 1978[^1_legge_del_19_settembre_197850_sull_org-1] sull’organizzazione
+### 1. Legge del 19 settembre 1978[^1_legge_del_19_settembre_197851_sull_org-1] sull’organizzazione
 
-[^1_legge_del_19_settembre_197850_sull_org-1]: [RU 1979 114, 1983 170, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510, 1993 1770, 1995 978 4362 art. 1, 1996 1486; RU 1983 931 art. 59 n. 2, 1995 4093 all. n. 2 5050 all. n. 1, 1996 546 all. n. 1 1498 all. n. 1, 1997 2187 all. n. 2. RU 1997 2022 art. 63] 
+[^1_legge_del_19_settembre_197851_sull_org-1]: [RU 1979 114, 1983 170, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510, 1993 1770, 1995 978 4362 art. 1, 1996 1486; RU 1983 931 art. 59 n. 2, 1995 4093 all. n. 2 5050 all. n. 1, 1996 546 all. n. 1 1498 all. n. 1, 1997 2187 all. n. 2. RU 1997 2022 art. 63] 
 
 ## dell’amministrazione
 
@@ -653,9 +654,9 @@ Art. 58 cpv. 1 lett. D
 
 …
 
-### 2. Legge federale del 20 dicembre 1968[^2_legge_federale_del_20_dicembre_196851_-1] sulla procedura
+### 2. Legge federale del 20 dicembre 1968[^2_legge_federale_del_20_dicembre_196852_-1] sulla procedura
 
-[^2_legge_federale_del_20_dicembre_196851_-1]: RS 172.021. La modifica qui appresso é stata inserita nella L menzionata. 
+[^2_legge_federale_del_20_dicembre_196852_-1]: RS 172.021. La modifica qui appresso é inserita nella L menzionata. 
 
 ## amministrativa
 
@@ -663,7 +664,7 @@ Art. 14 cpv. 1 lett. d e cpv. 2
 
 …
 
-### 3. Legge federale del 20 dicembre 1985[^3_legge_federale_del_20_dicembre_198552_-1] sulla sorveglianza dei prezzi
+### 3. Legge federale del 20 dicembre 1985[^3_legge_federale_del_20_dicembre_198553_-1] sulla sorveglianza dei prezzi
 
 Art. 5 cpv. 2, 3 e 4, nonché sezione 7 (titolo)
 
@@ -683,7 +684,7 @@ Art. 14 cpv. 1 primo periodo
 
 Art. 15 cpv. 1
 
-... Art. 16
+… Art. 16
 
 …
 
@@ -695,4 +696,4 @@ Art. 20 primo periodo
 
 …
 
-[^3_legge_federale_del_20_dicembre_198552_-1]: RS 942.20. Le modifiche qui appresso sono inserite nella LF menzionata. 
+[^3_legge_federale_del_20_dicembre_198553_-1]: RS 942.20. Le modifiche qui appresso sono inserite nella LF menzionata. 
