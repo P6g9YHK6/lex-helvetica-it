@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [956.1](956.1%20Ordinanza%20concernente%20l%E2%80%99entrata%20in%20vigore%20anticipata%20di%20disposizioni%20organizzative%20della%20legge%E2%80%A6.md) | Ordinanza concernente l’entrata in vigore anticipata di disposizioni organizzative della legge del 22 giugno 2007 sulla vigilanza dei mercati finanziari |  | 2009-01-01 | 2008-02-01 ([RU 2008 5207](https://fedlex.data.admin.ch/eli/oc/2008/736)) |
+| [956.1](956.1%20Legge%20federale%20concernente%20l%27Autorit%C3%A0%20federale%20di%20vigilanza%20sui%20mercati%20finanziari%20%28Legge%E2%80%A6.md) | Legge federale del 22 giugno 2007 concernente l'Autorità federale di vigilanza sui mercati finanziari (Legge sulla vigilanza dei mercati finanziari, LFINMA) | LFINMA | 2009-01-01 | 2009-01-01 ([RU 2008 5205](https://fedlex.data.admin.ch/eli/oc/2008/735)) |
