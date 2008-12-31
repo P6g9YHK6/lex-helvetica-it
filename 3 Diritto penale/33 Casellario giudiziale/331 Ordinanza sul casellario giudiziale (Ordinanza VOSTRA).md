@@ -2,8 +2,8 @@
 sr: "331"
 title: "Ordinanza del 29 settembre 2006 sul casellario giudiziale (Ordinanza VOSTRA)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20080215/it"
-version_date: "2008-02-15"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20090101/it"
+version_date: "2009-01-01"
 type: "Ordinanza del Consiglio federale"
 adopted: "2006-09-29"
 in_force_since: "2007-01-01"
@@ -14,7 +14,7 @@ source_format: "pdf-a"
 
 ## (Ordinanza VOSTRA)
 
-del 29 settembre 2006 (Stato 15  febbraio 2008)
+del 29 settembre 2006 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 
@@ -287,7 +287,7 @@ Gli uffici di stato civile e del controllo degli abitanti sono tenuti a fornire 
 
 <sup>2</sup> L’Ufficio federale di polizia può inoltre accedere mediante procedura di richiamo ai dati concernenti sentenze e procedimenti penali pendenti, se l’adempimento dei compiti seguenti lo richiede (art. 367 cpv. 3 CP):
 
-- a. prevenzione di reati secondo l’articolo 2 capoversi 1 e 2 della legge federale del 21 marzo 1997[^art_21-1] sulle misure per la salvaguardia della sicurezza interna (LMSI);
+- a.[^art_21-1] prevenzione di reati secondo l’articolo 2 capoversi 1 e 2 della legge federale del 21 marzo 1997[^art_21-2] sulle misure per la salvaguardia della sicurezza interna (LMSI), nella misura in cui rientra nel suo settore di competenza;
 - b. indagini preliminari relative a reati di cui agli articoli 336 e 337 CP;
 - c. espletamento di procedimenti penali (indagini di polizia giudiziaria) relativi a reati di cui agli articoli 336 e 337 CP;
 - d. trasmissione di informazioni a Interpol: 1. nell’ambito di procedimenti penali avviati,
@@ -295,16 +295,26 @@ Gli uffici di stato civile e del controllo degli abitanti sono tenuti a fornire 
 - 3. per la prevenzione di reati secondo l’articolo 2 capoversi 1 e 2 LMSI;
 - e. controllo legale del sistema d’informazione della Polizia giudiziaria federale (Janus);
 - f. direzione dell’Ufficio di comunicazione in materia di riciclaggio di denaro;
-- g. pronuncia o revoca delle misure d’allontanamento nei confronti di stranieri secondo la legge federale del 26 marzo 1931[^art_21-2] concernente la dimora e il domicilio degli stranieri come pure preparazione delle decisioni di espulsione ai sensi dell’articolo 121 capoverso 2 della Costituzione federale[^art_21-3];
-- h. trasmissione di informazioni all’Ufficio europeo di polizia Europol ai sensi dell’articolo 355a CP, nella misura in cui Europol necessita di tali dati per gli scopi di cui alle lettere a e b;
-- i. trasmissione di informazioni ad autorità estere di sicurezza nell’ambito di richieste su questioni di poco conto (richieste clearing); i dati la cui trasmissione non rientra nell’interesse della persona in questione possono essere trasmessi unicamente con il suo consenso.
+- g. pronuncia o revoca delle misure d’allontanamento nei confronti di stranieri secondo la legge federale del 26 marzo 1931[^art_21-3] concernente la dimora e il domicilio degli stranieri come pure preparazione delle decisioni di espulsione ai sensi dell’articolo 121 capoverso 2 della Costituzione federale[^art_21-4];
+- h. trasmissione di informazioni all’Ufficio europeo di polizia Europol ai sensi dell’articolo 355a CP, nella misura in cui Europol necessita di tali dati per gli scopi di cui alle lettere a e b.
+- i. ...[^art_21-5]
 
-<sup>3</sup> Inoltre, per quanto necessario all’espletamento di procedure di naturalizzazione, le autorità cantonali competenti in materia di naturalizzazione possono consultare, mediante una procedura di richiamo, dati concernenti sentenze e procedure penali pendenti (art. 367 cpv. 3 CP).[^art_21-4]
+<sup>3</sup> Inoltre, per quanto necessario all’espletamento di procedure di naturalizzazione, le autorità cantonali competenti in materia di naturalizzazione possono consultare, mediante una procedura di richiamo, dati concernenti sentenze e procedure penali pendenti (art. 367 cpv. 3 CP).[^art_21-6]
 
-[^art_21-1]: RS 120 
-[^art_21-2]: RS 142.20 
-[^art_21-3]: RS 101 
-[^art_21-4]: Introdotto dal n. I dell’O del 14 dic. 2007, in vigore dal 15 feb. 2008 (RU 2008 51). 
+<sup>4</sup> Il Servizio di analisi e prevenzione (SAP) può inoltre accedere mediante procedura di richiamo ai dati concernenti sentenze e procedimenti penali pendenti, se l’adempimento dei compiti seguenti lo richiede (art. 367 cpv. 3 CP):
+
+- a. prevenzione di reati secondo l’articolo 2 capoversi 1 e 2 LMSI, nella misura in cui rientra nel suo settore di competenza;
+- b. trasmissione di informazioni all’Ufficio europeo di polizia (Europol) ai sensi dell’articolo 355a CP, nella misura in cui Europol necessita di tali dati per gli scopi di cui alla lettera a;
+- c. esame delle misure di respingimento nei confronti di stranieri secondo la legge federale del 16 dicembre 2005 sugli stranieri nonché preparazione delle decisioni di espulsione ai sensi dell’articolo 121 capoverso 2 della Costituzione federale;
+- d. trasmissione di informazioni ad autorità estere di sicurezza nell’ambito di richieste di nullaosta (richieste clearing); i dati la cui trasmissione non rientra nell’interesse della persona in questione possono essere trasmessi unicamente con il suo consenso.[^art_21-7]
+
+[^art_21-1]: Nuovo testo giusta il n. 13 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305). 
+[^art_21-2]: RS 120 
+[^art_21-3]: [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1 701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197  all. n. 3 3459 all. n. 1 4745 all. n. 1, 2007 359 all. n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri (RS 142.20). 
+[^art_21-4]: RS 101 
+[^art_21-5]: Abrogata dal n. 13 dell’all. all’O del 12 dic. 2008, con effetto dal 1° gen. 2009 (RU 2008 6305). 
+[^art_21-6]: Introdotto dal n. I dell’O del 14 dic. 2007, in vigore dal 15 feb. 2008 (RU 2008 51). 
+[^art_21-7]: Introdotto dal n. 13 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305). 
 
 ### Art. 22 Estratti rilasciati ad autorità svizzere su richiesta scritta <a id="art-22"></a>
 
@@ -313,8 +323,12 @@ Gli uffici di stato civile e del controllo degli abitanti sono tenuti a fornire 
 | a. | le autorità di cui all’articolo 367 | per l’adempimento dei loro compiti |
 |---|---|---|
 | capoverso 2 CP: | legali secondo l’articolo 365 capoverso 2 CP; |
-| b.  le autorità amministrative federali e cantonali che pronunciano decisioni penali basate sul diritto federale: | per l’espletamento di procedimenti penali; |
+| b.  le autorità amministrative federali e cantonali che pronunciano decisioni penali basate sul diritto | per l’espletamento di procedimenti penali; |
+
+federale:
+
 | c. | il servizio dell’UFG competente | per procedure internazionali in materia |
+|---|---|---|
 | per l’assistenza giudiziaria inter-nazionale: | di assistenza giudiziaria e di estradizione; |
 | d. | le autorità tutorie cantonali e | per la pronuncia e la revoca di misure |
 | comunali: | tutorie; |
@@ -385,8 +399,7 @@ per controlli di sicurezza civili e mili-
 - 17. data della liberazione (n. 5.5);
 - 18. pena eseguita, non eseguita (n. 5.6);
 - 19. misura (revoca, modifica o nuova misura) (n. 5.7);
-- 20. durata del periodo di prova prorogato (n. 5.8);
-- 21. menzione di un’eventuale norma di condotta o assistenza riabilitativa (n. 5.9);
+- 20. durata del periodo di prova prorogato (n. 5.8); 21. menzione di un’eventuale norma di condotta o assistenza riabilitativa (n. 5.9);
 - 22. ammonimento (n. 5.10);
 - 23. menzione se vi è stata o no revoca (n. 5.11);
 - 24. menzione se vi è stato o no un ripristino della misura (n. 5.12);
@@ -561,227 +574,236 @@ La presente ordinanza entra in vigore il 1° gennaio 2007. Allegato 1 (art. 10 c
 | 6.4 | Autorità richiedente e data della richiesta |
 | 6.5 | Autorità estera richiesta |
 
-Allegato 2
+Allegato 2<sup>29</sup>
 
-|  |  |  |  | – – |  | – – |
-|---|---|---|---|---|---|---|
-|  | materia di |  |  |  |  |  |
-| Autorità compe- | tente in | grazia |  |  |  |  |
-|  |  |  | A | A | A | A |
-| federale di | sicurezza |  |  |  |  |  |
-| Servizio | (SFS) |  |  |  |  |  |
-|  |  |  | A | A | A | A |
-| federale di previa richiesta scritta | giustizia | Assistenza giudiziaria |  |  |  |  |
-| Ufficio |  |  |  |  |  |  |
-|  |  |  | A | A | A | A |
-|  |  | che pronun- | decisioni |  |  |  |
-| Autorità  ammini- | strative federali |  |  |  |  |  |
+| Autorità di grazia tente in materia compe- |  |  |  |  |
+|---|---|---|---|---|
+|  |  | A | A | A |
+| Servizio  federale |  |  |  |  |
+| di sicu- (SFS) rezza |  |  |  |  |
+|  |  | A | A | A |
+| previa richiesta scritta Assistengiustizia federale Ufficio | za giu- | diziaria |  |  |
+| di |  | A | A | A |
+| che pronun- |  |  |  |  |
+|  | decisioni |  |  |  |
+| Autorità  amminifederali strative |  |  |  |  |
 
-ciano   <sup>penali</sup>
+ciano   <sup>penali</sup> A A E
 
 ## Diritto di trattamento dei dati del casellario giudiziale da parte di autorità federali
 
-|  |  |  | A | E | A | E |
-|---|---|---|---|---|---|---|
-| preposto | all’esecuzi | servizio |  |  |  |  |
-| Organo | one del | civile |  |  |  |  |
-|  |  |  | A | A | A | A |
-| federale | migrazio- |  |  |  |  |  |
-| Ufficio | della |  | Cittadinanza |  |  |  |
-|  |  | ne | A | A | A | A |
-|  | della migra- |  |  |  |  |  |
-| federale |  |  | stranieri |  |  |  |
-| Ufficio | zione | Settore | degli |  |  |  |
-|  |  |  | A | A | A | A |
-| federale | migrazio- |  | dell’asilo |  |  |  |
-| Ufficio |  |  | Settore |  |  |  |
-|  | della |  |  |  |  |  |
-|  |  | ne | A | A | A | A |
-| del DDPS | competente | di controlli in materia | di sicurezza relativi alle |  |  |  |
-| Servizio |  |  | persone |  |  |  |
-| = Iscrizione (prima iscrizione o mutazione), consultazione inclusa | (PIO) |  |  |  |  |  |
-|  |  |  | A | A | A | A |
+all’esecu- <sup>zione del</sup> preposto servizio Organo civile
 
-Personale dell’eser- <sup>cito (J1)</sup>
-
-|  |  | A | A | A | A |
-|---|---|---|---|---|---|
-| Giustizia militare |  |  |  |  |  |
-|  |  | A | E | A | E |
-| federale di |  |  |  |  |  |
-| Ufficio |  |  |  |  |  |
-| M = Comunicazione senza consultazione con accesso diretto (on line) | polizia | A | A | A | A |
-
-Autorità  <sup>giustizia</sup>
-
-| della | penale |  |  |  |  |  |
-|---|---|---|---|---|---|---|
-|  |  |  | A | E | A | E |
-| federale di | giustizia | Casellario giudiziale |  |  |  |  |
-| Ufficio |  |  |  |  |  |  |
-| = Consultazione |  |  | A | E | E | E |
-
-- 1. Dati personali
-
-|  | Numero attribui- |  |  | Paese di nascita |
+|  |  | A | A | A |
 |---|---|---|---|---|
-|  | to ai dati perso- |  |  |  |
-| Nome del campo | nali (numero | nascita, nome |  | Data, luogo e |
-| VOSTRA. O | progressivo) sistematico | cognome di Cognome, | precedenti Cognomi |  |
+| federale |  |  |  |  |
+| Ufficio migrazione della | Cittadi- | nanza |  | Nuovo testo giusta il n. 13 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305). |
+|  |  | A | A | A |
+| federale |  | stranieri |  |  |
+| Ufficio migrazione della | Settore | degli |  |  |
+|  |  | A | A | A |
+| federale |  | dell’asilo |  |  |
+| Ufficio migrazione della | Settore |  |  |  |
+|  |  | A | A | A |
+| e preven- |  |  |  |  |
+| Servizio  di analisi |  |  |  |  |
+| DDPS zione |  |  |  |  |
+|  |  | A | A | A |
+| competente di controlli del DDPS in materia | di sicurezza | relativi alle |  |  |
+| = Iscrizione (prima iscrizione o mutazione), consultazione inclusa Servizio |  | persone |  |  |
+| (PIO) |  |  |  |  |
+|  |  | A | A | A |
+| Personale dell’eser- cito (J1) |  |  |  |  |
+|  |  | A | A | A |
+| Giustizia militare |  |  |  |  |
+|  |  | A | E | A |
+| di polizia |  |  |  |  |
+| M = Comunicazione senza consultazione federale Ufficio con accesso diretto (on line) |  |  |  |  |
+|  |  | A | A | A |
+| giustizia |  |  |  |  |
+| Autorità |  |  |  |  |
+| penale |  |  |  |  |
+| della |  |  |  |  |
+|  |  | A | E | A |
+| giustizia federale Casella- |  |  |  |  |
+| Ufficio | rio giu- diziale |
+
+\= Consultazione
+
+| A | E | E |
+|---|---|---|
+
+di 1. Dati personali
+
+|  | Numero attribui- |  |  |
+|---|---|---|---|
+|  | to ai dati perso- |  |  |
+| Nome del campo | nali (numero progressivo) | nascita, nome |  |
+| VOSTRA. O | sistematico | cognome di Cognome, | precedenti Cognomi |
 
 di dati A  E
 
-|  |  | – – | – – |  | – – | – |
-|---|---|---|---|---|---|---|
-| materia di |  |  |  |  |  |  |
-| Autorità tente in compe- | grazia |  |  |  |  |  |
-|  |  | A  A | A  A | A | A | A |
-| federale di sicurezza |  |  |  |  |  |  |
-| Servizio |  |  |  |  |  |  |
-| (SFS) |  |  |  |  |  |  |
-|  |  | A  A | A  A | A | A | A |
-| federale di previa richiesta scritta giustizia | Assistenza giudiziaria |  |  |  |  |  |
-| Ufficio |  |  |  |  |  |  |
-|  |  | A  A | A  A | A | A | A |
-|  | che pronun- |  |  |  |  |  |
-|  |  | decisioni |  |  |  |  |
-| Autorità  amministrative federali |  |  |  |  |  |  |
+| Autorità di grazia tente in materia compe- |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+|  |  | A | A  A | A  A | A | A | A |
+| Servizio  federale |  |  |  |  |  |  |  |
+| di sicu- (SFS) rezza |  |  |  |  |  |  |  |
+|  |  | A | A  A | A  A | A | A | A |
+| previa richiesta scritta Assistengiustizia federale Ufficio | za giu- | diziaria |  |  |  |  |  |
+| di |  | A | A  A | A  A | A | A | A |
+| che pronun- |  |  |  |  |  |  |  |
+|  | decisioni |  |  |  |  |  |  |
+| Autorità  amminifederali strative |  |  |  |  |  |  |  |
 
 ciano   <sup>penali</sup>
 
-|  |  | E  E | E  E | E | A | A | |
+|  |  | E | E  E | E  E | E | A | A |
 |---|---|---|---|---|---|---|---|
-| all’esecuzi preposto | servizio |  |  |  |  |  |
-| Organo one del |  |  |  |  |  |  |
-|  | civile |  |  |  |  |  |
-|  |  | A  A | A  A | A | A | – |
-| migraziofederale |  |  |  |  |  |  |
-| Ufficio della |  | Cittadinanza |  |  |  |  |
-|  | ne | A  A | A  A | A | A | A |
-| della migra- |  |  |  |  |  |  |
-| federale |  | stranieri |  |  |  |  |
-| Ufficio | Settore |  |  |  |  |  |
-| zione |  | degli |  |  |  |  |
-|  |  | A  A | A  A | A | A | A |
-| migraziofederale |  | dell’asilo |  |  |  |  |
-| Ufficio |  | Settore |  |  |  |  |
-| della |  |  |  |  |  |  |
-|  | ne | A  A | A  A | A | A | A |
-| competente del DDPS | di controlli in materia | di sicurezza relativi alle |  |  |  |  |
-| Servizio |  | persone |  |  |  |  |
-| (PIO) |  |  |  |  |  |  |
-|  |  | A  A | A  A | A | A | A |
-| Personale dell’eser- cito (J1) |  |  |  |  |  |  |
-|  |  | A  A | A  A | A | A | – |
-| Giustizia militare |  |  |  |  |  |  |
-|  |  | E  E | E  E | E | A | E |
-| federale di |  |  |  |  |  |  |
-| Ufficio  polizia |  |  |  |  |  |  |
-| con accesso diretto (on line) |  |  |  |  |  |  |
-|  |  | A  A | A  A | A | A | A |
-| Autorità  giustizia |  |  |  |  |  |  |
-| penale della |  |  |  |  |  |  |
-|  |  | E  E | E  E | E | A | E |
-| federale di giustizia | Casellario giudiziale |  |  |  |  |  |
-| Ufficio |  |  |  |  |  |  |
-| Casellario giudiziale |  | E  E | E  E | E | E | E |
-|  |  | ne, cittadinanza Luogo di origi- |  |  | per l’identifica- | soggiorno dello |
-| Nome del campo |  |  | Stato civile, Genitori coniuge | sconosciuto, senza fissa Indirizzo,  domicilio dimora | di trattamento supplementari (informazioni Annotazione zione di   persone) | Statuto di straniero |
-| di dati |  | Sesso |  |  |  |  |
-|  |  |  |  | – – | – | – | – – |
-| materia di |  |  |  |  |  |  |  |
-| Autorità tente in compe- | grazia |  |  |  |  |  |  |
-|  |  |  | A | – | A | A | A  A |
-| federale di sicurezza |  |  |  |  |  |  |  |
-| Servizio |  |  |  |  |  |  |  |
-| (SFS) |  |  |  |  |  |  |  |
-|  |  |  | A | – | A | A | A  A |
-| federale di previa richiesta scritta giustizia | Assistenza giudiziaria |  |  |  |  |  |  |
-| Ufficio |  |  |  |  |  |  |  |
-|  |  |  | A | A | A | A | A  A |
-|  | che pronun- |  |  |  |  |  |  |
-|  |  | decisioni |  |  |  |  |  |
-| Autorità  amministrative federali |  |  |  |  |  |  |  |
-
-ciano   <sup>penali</sup>
-
-|  |  |  | A | A | A | A | E  E |
-|---|---|---|---|---|---|---|---|
-| all’esecuzi preposto | servizio |  |  |  |  |  |  |
-| Organo one del | civile |  |  |  |  |  |  |
-|  |  |  | A |  | – – | A | A  A |
-| migraziofederale |  |  |  |  |  |  |  |
-| Ufficio della |  | Cittadinanza |  |  |  |  |  |
-|  | ne |  | A | A | A | A | A  A |
-| della migra- |  |  |  |  |  |  |  |
+| all’esecu- zione del preposto servizio |  |  |  |  |  |  |  |
+| Organo |  |  |  |  |  |  |  |
+| civile |  |  |  |  |  |  |  |
+|  |  | A | A  A | A  A | A | A | – |
+| federale |  |  |  |  |  |  |  |
+| Ufficio migrazione della | Cittadi- | nanza |  |  |  |  |  |
+|  |  | A | A  A | A  A | A | A | A |
 | federale |  | stranieri |  |  |  |  |  |
-| Ufficio zione | Settore | degli |  |  |  |  |  |
-|  |  |  | A | – | A | A | A  A |
-| migraziofederale |  | dell’asilo |  |  |  |  |  |
-| Ufficio della |  | Settore |  |  |  |  |  |
-|  | ne |  | A | A | A | A | A  A |
-| competente del DDPS | di controlli in materia | di sicurezza relativi alle |  |  |  |  |  |
+| Ufficio migrazione della | Settore | degli |  |  |  |  |  |
+|  |  | A | A  A | A  A | A | A | A |
+| federale |  | dell’asilo |  |  |  |  |  |
+| Ufficio migrazione della | Settore |  |  |  |  |  |  |
+|  |  | A | A  A | A  A | A | A | A |
+| e preven- |  |  |  |  |  |  |  |
+| Servizio  di analisi |  |  |  |  |  |  |  |
+| DDPS zione |  |  |  |  |  |  |  |
+|  |  | A | A  A | A  A | A | A | A |
+| competente di controlli del DDPS in materia | di sicurezza | relativi alle |  |  |  |  |  |
 | Servizio |  | persone |  |  |  |  |  |
 | (PIO) |  |  |  |  |  |  |  |
-|  |  |  | A | A | A | A | A  A |
+|  |  | A | A  A | A  A | A | A | A |
 | Personale dell’eser- cito (J1) |  |  |  |  |  |  |  |
-|  |  |  | A | A | – | A | A  A |
+|  |  | A | A  A | A  A | A | A | – |
 | Giustizia militare |  |  |  |  |  |  |  |
-|  |  |  | A | A | A | A | E  E |
-| federale di |  |  |  |  |  |  |  |
-| Ufficio  polizia |  |  |  |  |  |  |  |
-| con accesso diretto (on line) |  |  | A | A | A | A | A  A |
+|  |  | E | E  E | E  E | E | A | E |
+| di polizia federale |  |  |  |  |  |  |  |
+| Ufficio con accesso diretto (on line) |  |  |  |  |  |  |  |
+|  |  | A | A  A | A  A | A | A | A |
+| giustizia |  |  |  |  |  |  |  |
+| Autorità |  |  |  |  |  |  |  |
+| penale |  |  |  |  |  |  |  |
+| della |  |  |  |  |  |  |  |
+|  |  | E | E  E | E  E | E | A | E |
+| giustizia federale Casella- |  |  |  |  |  |  |  |
+| Ufficio | rio giu- diziale |
 
-- 2. Dati concernenti false identità
+Casellario giudiziale
 
-Autorità  <sup>giustizia</sup> penale della
+| di | E | E  E | E  E | E | E | E |
+|---|---|---|---|---|---|---|
+|  | Paese di nascita | ne, cittadinanza |  |  |  | soggiorno dello |
+|  |  | Luogo di origi- |  |  | per l’identifica- |  |
+| Nome del campo | Data, luogo e |  | Stato civile, | sconosciuto, | supplementari di trattamento  (informazioni Annotazione |  |
+|  |  |  |  | senza fissa |  |  |
+|  |  |  |  | Indirizzo,  domicilio |  | Statuto di |
+|  |  |  | Genitori coniuge |  | zione di   persone) | straniero |
+|  |  |  |  | dimora |  |  |
+| di dati |  | Sesso |  |  |  |  |
+| Autorità di grazia tente in materia compe- |  |  |  |  |  |  |
+|  |  | A | – | A | A | A  A |
+| Servizio  federale |  |  |  |  |  |  |
+| di sicu- (SFS) rezza |  |  |  |  |  |  |
+|  |  | A | – | A | A | A  A |
+| previa richiesta scritta Assistengiustizia federale Ufficio | za giu- | diziaria |  |  |  |  |
+| di |  | A | A | A | A | A  A |
+| che pronun- |  |  |  |  |  |  |
+|  | decisioni |  |  |  |  |  |
+| Autorità  amminifederali strative |  |  |  |  |  |  |
+
+ciano   <sup>penali</sup>
 
 |  |  | A | A | A | A | E  E |
 |---|---|---|---|---|---|---|
-| federale di giustizia | Casellario giudiziale |  |  |  |  |  |
-| Ufficio |  |  |  |  |  |  |
-|  |  | A | A | A | A | Cognome, nome E  E |
-|  |  |  | penale pendente |  | prima iscrizione | Data di nascita |
-| Nome del campo |  | un’eventuale | procedimento un eventuale | un’eventuale | e dell’ultima |  |
-| VOSTRA. O |  | Menzione di sentenza | Menzione di | Menzione di pendente al giudiziale casellario straniero domanda | mutazione Data della |  |
+| all’esecu- zione del preposto servizio |  |  |  |  |  |  |
+| Organo |  |  |  |  |  |  |
+| civile |  |  |  |  |  |  |
+|  |  | A |  | – – | A | A  A |
+| federale |  |  |  |  |  |  |
+| Ufficio migrazione della | Cittadi- | nanza |  |  |  |  |
+|  |  | A | A | A | A | A  A |
+| federale |  | stranieri |  |  |  |  |
+| Ufficio migrazione della | Settore | degli |  |  |  |  |
+|  |  | A | – | A | A | A  A |
+| federale |  | dell’asilo |  |  |  |  |
+| Ufficio migrazione della | Settore |  |  |  |  |  |
+|  |  | A | A | A | A | A  A |
+| e preven- |  |  |  |  |  |  |
+| Servizio  di analisi |  |  |  |  |  |  |
+| DDPS zione |  |  |  |  |  |  |
+|  |  | A | A | A | A | A  A |
+| competente di controlli del DDPS in materia | di sicurezza | relativi alle |  |  |  |  |
+| Servizio |  | persone |  |  |  |  |
+| (PIO) |  |  |  |  |  |  |
+|  |  | A | A | A | A | A  A |
+| Personale dell’eser- cito (J1) |  |  |  |  |  |  |
+|  |  | A | A | – | A | A  A |
+| Giustizia militare |  |  |  |  |  |  |
+|  |  | A | A | A | A | E  E |
+| di polizia federale |  |  |  |  |  |  |
+| Ufficio con accesso diretto (on line) |  |  |  |  |  |  |
+|  |  | A | A | A | A | A  A |
+
+- 2. Dati concernenti false identità
+
+giustizia Autorità penale della
+
+|  | A | A | A | A | E  E |
+|---|---|---|---|---|---|
+| giustizia federale Casella- |  |  |  |  |  |
+| Ufficio | rio giu- diziale |
+| di | A | A | A | A | Cognome, nome E  E |
+|  |  | penale pendente |  | prima iscrizione |  |
+|  |  |  |  |  | Data di nascita |
+| Nome del campo |  | procedimento |  |  |  |
+|  | un’eventuale Menzione di | un eventuale Menzione di | un’eventuale Menzione di | e dell’ultima |  |
+| VOSTRA. O |  |  |  |  |  |
+|  |  |  | pendente al |  |  |
+|  | sentenza |  | giudiziale casellario domanda straniero | mutazione Data della |  |
 
 di dati
 
-|  |  |  | – – |  | – – |  | – – |
+| Autorità di grazia tente in materia compe- |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|
-| materia di |  |  |  |  |  |  |  |
-| Autorità tente in compe- | grazia |  |  |  |  |  |  |
 |  |  |  | – – |  | – – | – | A |
-| federale di sicurezza |  |  |  |  |  |  |  |
-| Servizio |  |  |  |  |  |  |  |
-| (SFS) |  |  |  |  |  |  |  |
+| Servizio  federale |  |  |  |  |  |  |  |
+| di sicu- (SFS) rezza |  |  |  |  |  |  |  |
 |  |  |  | – – |  | – – | – | A |
-| federale di previa richiesta scritta giustizia | Assistenza giudiziaria |  |  |  |  |  |  |
-| Ufficio |  |  |  |  |  |  |  |
-|  |  | A  A | A | A | A | A | A |
-|  | che pronun- |  |  |  |  |  |  |
-|  |  | decisioni |  |  |  |  |  |
-| Autorità  amministrative federali |  |  |  |  |  |  |  |
+| previa richiesta scritta Assistengiustizia federale Ufficio | za giu- | diziaria |  |  |  |  |  |
+| di |  | A | A | A | A | A | A |
+| che pronun- |  |  |  |  |  |  |  |
+|  | decisioni |  |  |  |  |  |  |
+| Autorità  amminifederali strative |  |  |  |  |  |  |  |
 
 ciano   <sup>penali</sup>
 
 |  |  | A | E | E | E | E | A |
 |---|---|---|---|---|---|---|---|
-| all’esecuzi preposto | servizio |  |  |  |  |  |  |
-| Organo one del | civile |  |  |  |  |  |  |
+| all’esecu- zione del preposto servizio |  |  |  |  |  |  |  |
+| Organo |  |  |  |  |  |  |  |
+| civile |  |  |  |  |  |  |  |
 |  |  |  | – – |  | – – | – | A |
-| migraziofederale |  |  |  |  |  |  |  |
-| Ufficio della |  | Cittadinanza |  |  |  |  |  |
-|  | ne | A | A | A | A | A | A |
-| della migra- |  |  |  |  |  |  |  |
+| federale |  |  |  |  |  |  |  |
+| Ufficio migrazione della | Cittadi- | nanza |  |  |  |  |  |
+|  |  | A | A | A | A | A | A |
 | federale |  | stranieri |  |  |  |  |  |
-| Ufficio zione | Settore | degli |  |  |  |  |  |
+| Ufficio migrazione della | Settore | degli |  |  |  |  |  |
 |  |  |  | – – |  | – – | – | A |
-| migraziofederale |  | dell’asilo |  |  |  |  |  |
-| Ufficio |  | Settore |  |  |  |  |  |
-| della |  |  |  |  |  |  |  |
-|  | ne | A | A | A | A | A | A |
-| competente del DDPS | di controlli in materia | di sicurezza relativi alle |  |  |  |  |  |
+| federale |  | dell’asilo |  |  |  |  |  |
+| Ufficio migrazione della | Settore |  |  |  |  |  |  |
+|  |  | A | A | A | A | A | A |
+| e preven- |  |  |  |  |  |  |  |
+| Servizio  di analisi |  |  |  |  |  |  |  |
+| DDPS zione |  |  |  |  |  |  |  |
+|  |  | A | A | A | A | A | A |
+| competente di controlli del DDPS in materia | di sicurezza | relativi alle |  |  |  |  |  |
 | Servizio |  | persone |  |  |  |  |  |
 | (PIO) |  |  |  |  |  |  |  |
 |  |  | A | A | A | A | A | A |
@@ -790,465 +812,467 @@ ciano   <sup>penali</sup>
 | Giustizia militare |  |  |  |  |  |  |  |
 |  |  | A | E | E | E | E | A |
 
-federale di Ufficio  <sup>polizia</sup> 3. Dati su procedimenti penali pendenti con accesso diretto (on line)
+di polizia federale 3. Dati su procedimenti penali pendenti Ufficio con accesso diretto (on line)
 
+|  | A | A | A | A | A | A |
+|---|---|---|---|---|---|---|
+| giustizia |  |  |  |  |  |  |
+| Autorità penale della |  |  |  |  |  |  |
+|  | A | E | E | E | E | A |
+| giustizia federale Casella- |  |  |  |  |  |  |
+| Ufficio | rio giu- diziale |
+| Casellario giudiziale di | A | E | E | E | 4. Dati su sentenze E | A |
+|  | Numero attribui- | del procedimento | Autorità respon- | responsabile del |  | mero sistematico |
+|  | to ai dati perso- | Data di notifica |  |  |  |  |
+| Nome del campo |  |  | procedimento | procedimento |  | Numero della |
+|  | nali giusta il |  |  | dall’autorità | Imputazioni | sentenza (nuprogressivo) |
+|  |  |  |  | riferimento Numero di |  |  |
+|  |  |  | sabile del | utilizzato |  |  |
+| di dati | n. 1.1 |  |  |  |  |  |
+| Autorità di grazia tente in materia compe- |  |  |  |  |  |  |
+|  |  | A | A | A | A | A |
+| Servizio  federale |  |  |  |  |  |  |
+| di sicu- (SFS) rezza |  |  |  |  |  |  |
+|  |  | A | A | A | A | A |
+| previa richiesta scritta Assistengiustizia federale Ufficio | za giu- | diziaria |  |  |  |  |
+| di |  | A | A | A | A | A |
+| che pronun- |  |  |  |  |  |  |
+|  | decisioni |  |  |  |  |  |
+| Autorità  amminifederali strative |  |  |  |  |  |  |
+
+ciano   <sup>penali</sup>
+
+|  |  | E | E | E | A | E |
+|---|---|---|---|---|---|---|
+| all’esecu- zione del preposto servizio |  |  |  |  |  |  |
+| Organo |  |  |  |  |  |  |
+| civile |  |  |  |  |  |  |
+|  |  | A | A | A | A | A |
+| federale |  |  |  |  |  |  |
+| Ufficio migrazione della | Cittadi- | nanza |  |  |  |  |
+|  |  | A | A | A | A | A |
+| federale |  | stranieri |  |  |  |  |
+| Ufficio migrazione della | Settore | degli |  |  |  |  |
+|  |  | A | A | A | A | A |
+| federale |  | dell’asilo |  |  |  |  |
+| Ufficio migrazione della | Settore |  |  |  |  |  |
+|  |  | A | A | A | A | A |
+| e preven- |  |  |  |  |  |  |
+| Servizio  di analisi |  |  |  |  |  |  |
+| DDPS zione |  |  |  |  |  |  |
+|  |  | A | A | A | A | A |
+| competente di controlli del DDPS in materia | di sicurezza | relativi alle |  |  |  |  |
+| Servizio |  | persone |  |  |  |  |
+| (PIO) |  |  |  |  |  |  |
+|  |  | A | A | A | A | A |
+| Personale dell’eser- cito (J1) |  |  |  |  |  |  |
+|  |  | A | A | A | A | A |
+| Giustizia militare |  |  |  |  |  |  |
+|  |  | E | E | E | E | E |
+| di polizia federale |  |  |  |  |  |  |
+| Ufficio con accesso diretto (on line) |  |  |  |  |  |  |
+|  |  | A | A | A | A | A |
+| giustizia |  |  |  |  |  |  |
+| Autorità |  |  |  |  |  |  |
+| penale |  |  |  |  |  |  |
+| della |  |  |  |  |  |  |
+|  |  | E | E | E | A | E |
+| giustizia federale Casella- |  |  |  |  |  |  |
+| Ufficio | rio giu- diziale |
+| di | E | E | E | E | E |
+|  |  | autorità di grado |  |  |  |
+|  | nonché autorità sentenza, della |  |  | cuzione (senten- | rio, in contuma- In contradditto- |
+| Nome del campo |  | Data della sen- tenza di grado |  | Cantone d’ese- |  |
+|  | notifica e del |  |  |  |  |
+|  | passaggio in |  |  |  |  |
+| VOSTRA. O |  |  | dall’autorità |  |  |
+|  | giudicante Data della | inferiore e | riferimento Numero di giudicante | za militare) | cia, decreto |
+|  | giudicato |  | utilizzato |  |  |
+|  |  | inferiore |  |  | d’accusa |
+
+di dati
+
+| Autorità di grazia tente in materia compe- |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
 |  |  | A | A | A | A | A | A |
+| Servizio  federale |  |  |  |  |  |  |  |
+| di sicu- (SFS) rezza |  |  |  |  |  |  |  |
+|  |  | A | A | A | A | A | A |
+| previa richiesta scritta Assistengiustizia federale Ufficio | za giu- | diziaria |  |  |  |  |  |
+| di |  | A | A | A | A | A | A |
+| che pronun- |  |  |  |  |  |  |  |
+|  | decisioni |  |  |  |  |  |  |
+| Autorità  amminifederali strative |  |  |  |  |  |  |  |
+
+ciano   <sup>penali</sup>
+
+|  |  | E | E | E | E | E | E |
 |---|---|---|---|---|---|---|---|
-| Autorità  giustizia |  |  |  |  |  |  |  |
-| penale |  |  |  |  |  |  |  |
-| della |  |  |  |  |  |  |  |
-|  |  | A | E | E | E | E | A |
-| federale di giustizia | Casellario giudiziale |  |  |  |  |  |  |
-| Ufficio |  |  |  |  |  |  |  |
-| Casellario giudiziale |  | A | E | E | E | 4. Dati su sentenze E | A |
-|  |  | Numero attribuito ai dati perso- | del procedimento Data di notifica | Autorità respon- | responsabile del |  | mero sistematico |
-| Nome del campo |  | nali giusta il |  | procedimento | procedimento dall’autorità riferimento Numero di | Imputazioni | Numero della sentenza (nuprogressivo) |
-|  |  |  |  | sabile del | utilizzato |  |  |
-| di dati |  | n. 1.1 |  |  |  |  |  |
-|  |  | – |  | – – |  | – – |
-| materia di |  |  |  |  |  |  |
-| Autorità tente in compe- | grazia |  |  |  |  |  |
-|  |  | A | A | A | A | A |
-| federale di sicurezza |  |  |  |  |  |  |
-| Servizio |  |  |  |  |  |  |
-| (SFS) |  |  |  |  |  |  |
-|  |  | A | A | A | A | A |
-| federale di previa richiesta scritta giustizia | Assistenza giudiziaria |  |  |  |  |  |
-| Ufficio |  |  |  |  |  |  |
-|  |  | A | A | A | A | A |
-|  | che pronun- |  |  |  |  |  |
-|  |  | decisioni |  |  |  |  |
-| Autorità  amministrative federali |  |  |  |  |  |  |
-
-ciano   <sup>penali</sup>
-
-|  |  | E | E | E | A | E |
-|---|---|---|---|---|---|---|
-| all’esecuzi preposto | servizio |  |  |  |  |  |
-| Organo one del |  |  |  |  |  |  |
-|  | civile |  |  |  |  |  |
-|  |  | A | A | A | A | A |
-| migraziofederale |  |  |  |  |  |  |
-| Ufficio della |  | Cittadinanza |  |  |  |  |
-|  | ne | A | A | A | A | A |
-| della migra- |  |  |  |  |  |  |
-| federale |  | stranieri |  |  |  |  |
-| Ufficio zione | Settore | degli |  |  |  |  |
-|  |  | A | A | A | A | A |
-| migraziofederale |  | dell’asilo |  |  |  |  |
-| Ufficio |  | Settore |  |  |  |  |
-| della |  |  |  |  |  |  |
-|  | ne | A | A | A | A | A |
-| competente del DDPS | di controlli in materia | di sicurezza relativi alle |  |  |  |  |
-| Servizio |  | persone |  |  |  |  |
-| (PIO) |  |  |  |  |  |  |
-|  |  | A | A | A | A | A |
-| Personale dell’eser- cito (J1) |  |  |  |  |  |  |
-|  |  | A | A | A | A | A |
-| Giustizia militare |  |  |  |  |  |  |
-|  |  | E | E | E | E | E |
-| federale di |  |  |  |  |  |  |
-| Ufficio  polizia |  |  |  |  |  |  |
-| con accesso diretto (on line) |  |  |  |  |  |  |
-|  |  | A | A | A | A | A |
-| Autorità  giustizia penale della |  |  |  |  |  |  |
-|  |  | E | E | E | A | E |
-| federale di giustizia | Casellario giudiziale |  |  |  |  |  |
-| Ufficio |  |  |  |  |  |  |
-|  |  | E | E | E | E | E |
-|  |  | nonché autorità sentenza, della | autorità di grado |  | cuzione (senten- | rio, in contuma- In contradditto- |
-| Nome del campo |  | notifica e del | Data della sentenza di grado |  | Cantone d’ese- |  |
-| VOSTRA. O |  | passaggio in Data della giudicante giudicato | inferiore e inferiore | dall’autorità riferimento Numero di giudicante utilizzato | za militare) | cia, decreto d’accusa |
-
-di dati
-
-|  |  |  | – – |  | – – | – |
-|---|---|---|---|---|---|---|
-| materia di |  |  |  |  |  |  |
-| Autorità tente in compe- | grazia |  |  |  |  |  |
-|  |  | A | A | A | A | A |
-| federale di sicurezza |  |  |  |  |  |  |
-| Servizio |  |  |  |  |  |  |
-| (SFS) |  |  |  |  |  |  |
-|  |  | A | A | A | A | A |
-| federale di previa richiesta scritta giustizia | Assistenza giudiziaria |  |  |  |  |  |
-| Ufficio |  |  |  |  |  |  |
-|  |  | A | A | A | A | A |
-|  | che pronun- |  |  |  |  |  |
-|  |  | decisioni |  |  |  |  |
-| Autorità  amministrative federali |  |  |  |  |  |  |
-
-ciano   <sup>penali</sup>
-
-|  |  | E | E | E | E | E |
-|---|---|---|---|---|---|---|
-| all’esecuzi preposto | servizio |  |  |  |  |  |
-| Organo one del | civile |  |  |  |  |  |
-|  |  | A | A | A | A | A |
-| migraziofederale |  |  |  |  |  |  |
-| Ufficio della |  | Cittadinanza |  |  |  |  |
-|  | ne | A | A | A | A | A |
-| della migra- |  |  |  |  |  |  |
-| federale |  | stranieri |  |  |  |  |
-| Ufficio zione | Settore | degli |  |  |  |  |
-|  |  | A | A | A | A | A |
-| migraziofederale |  | dell’asilo |  |  |  |  |
-| Ufficio |  | Settore |  |  |  |  |
-| della |  |  |  |  |  |  |
-|  | ne | A | A | A | A | A |
-| competente del DDPS | di controlli in materia | di sicurezza relativi alle |  |  |  |  |
-| Servizio |  | persone |  |  |  |  |
-| (PIO) |  |  |  |  |  |  |
-|  |  | A | A | A | A | A |
-| Personale dell’eser- cito (J1) |  |  |  |  |  |  |
-|  |  | A | A | A | A | A |
-| Giustizia militare |  |  |  |  |  |  |
-|  |  | E | E | E | E | E |
-| federale di |  |  |  |  |  |  |
-| Ufficio  polizia |  |  |  |  |  |  |
-| con accesso diretto (on line) |  | A | A | A | A | A |
-| Autorità  giustizia penale della |  |  |  |  |  |  |
-|  |  | E | E | E | E | E |
-| federale di giustizia | Casellario giudiziale |  |  |  |  |  |
-| Ufficio |  |  |  |  |  |  |
-| Casellario giudiziale |  | E | E | E | E | E |
-|  |  | complementare, complementare, | forma di perpe- |  | (data o periodo) | (senza condiziodell’esecuzione parziale, con la |
-| Nome del campo |  | Pena iniziale, parzialmente | Fattispecie e | Tasso alcole- | perpetrazione Data della | nonché forma condizionale) Tipo e durata condizionale nale, con la della pena  principale |
-|  |  |  | trazione |  |  |  |
-| di dati |  | unica |  | mico |  |  |
-|  |  | – | – | – |
-| materia di |  |  |  |  |
-| Autorità tente in compe- | grazia |  |  |  |
-|  |  | A | A | A |
-| federale di sicurezza |  |  |  |  |
-| Servizio |  |  |  |  |
-| (SFS) |  |  |  |  |
-|  |  | A | A | A |
-| federale di previa richiesta scritta giustizia | Assistenza giudiziaria |  |  |  |
-| Ufficio |  |  |  |  |
-|  |  | A | A | A |
-|  | che pronun- |  |  |  |
-|  |  | decisioni |  |  |
-| Autorità  amministrative federali |  |  |  |  |
-
-ciano   <sup>penali</sup>
-
-|  |  | E | E | E |
-|---|---|---|---|---|
-| all’esecuzi preposto | servizio |  |  |  |
-| Organo one del | civile |  |  |  |
-|  |  | A | A | A |
-| migraziofederale |  |  |  |  |
-| Ufficio della |  | Cittadinanza |  |  |
-|  | ne | A | A | A |
-| della migra- |  |  |  |  |
-| federale |  | stranieri |  |  |
-| Ufficio zione | Settore | degli |  |  |
-|  |  | A | A | A |
-| migraziofederale |  | dell’asilo |  |  |
-| Ufficio |  | Settore |  |  |
-| della |  |  |  |  |
-|  | ne | A | A | A |
-| competente del DDPS | di controlli in materia | di sicurezza relativi alle |  |  |
-| Servizio |  | persone |  |  |
-| (PIO) |  |  |  |  |
-|  |  | A | A | A |
-| Personale dell’eser- cito (J1) |  |  |  |  |
-|  |  | A | A | A |
-| Giustizia militare |  |  |  |  |
-|  |  | E | E | E |
-| federale di |  |  |  |  |
-| Ufficio  polizia |  |  |  |  |
-| con accesso diretto (on line) |  | A | A | A |
-| Autorità  giustizia penale della |  |  |  |  |
-|  |  | E | E | E |
-| federale di giustizia | Casellario giudiziale |  |  |  |
-| Ufficio |  |  |  |  |
-|  |  | E | E | E |
-|  |  | singola aliquota aliquote giorna- In caso di pena | parte della pena durata comples- In caso di pena sione condiziosione condizio- | detentive sosti- |
-| Nome del campo |  | (valuta) della | con la sospencon la sospennale parziale, | Ammontare e |
-| VOSTRA. O |  | liere nonché giornaliera ammontare pecuniaria, numero di | siva nonché  durata della | valuta delle  multe, pene |
-| di dati |  |  | nale | tutive |
-|  |  |  | – –  – | – |
-| materia di |  |  |  |  |
-| Autorità tente in compe- | grazia |  |  |  |
-|  |  | A | A  A | A |
-| federale di sicurezza |  |  |  |  |
-| Servizio |  |  |  |  |
-| (SFS) |  |  |  |  |
-|  |  | A | A  A | A |
-| federale di previa richiesta scritta giustizia | Assistenza giudiziaria |  |  |  |
-| Ufficio |  |  |  |  |
-|  |  | A | A  A | A |
-|  | che pronun- |  |  |  |
-|  |  | decisioni |  |  |
-| Autorità  amministrative federali |  |  |  |  |
-
-ciano   <sup>penali</sup>
-
-|  |  | E | E  E | E |
-|---|---|---|---|---|
-| all’esecuzi preposto | servizio |  |  |  |
-| Organo one del | civile |  |  |  |
-|  |  | A | A  A | A |
-| migraziofederale |  |  |  |  |
-| Ufficio della |  | Cittadinanza |  |  |
-|  | ne | A | A  A | A |
-| della migra- |  |  |  |  |
-| federale |  | stranieri |  |  |
-| Ufficio zione | Settore | degli |  |  |
-|  |  | A | A  A | A |
-| migraziofederale |  | dell’asilo |  |  |
-| Ufficio |  | Settore |  |  |
-| della |  |  |  |  |
-|  | ne | A | A  A | A |
-| competente del DDPS | di controlli in materia | di sicurezza relativi alle |  |  |
-| Servizio |  | persone |  |  |
-| (PIO) |  |  |  |  |
-|  |  | A | A  A | A |
-| Personale dell’eser- cito (J1) |  |  |  |  |
-|  |  | A | A  A | A |
-| Giustizia militare |  |  |  |  |
-|  |  | E | E  E | E |
-| federale di |  |  |  |  |
-| Ufficio  polizia |  |  |  |  |
-| con accesso diretto (on line) |  | A | A  A | A |
-| Autorità  giustizia penale della |  |  |  |  |
-|  |  | E | E  E | E |
-| federale di giustizia | Casellario giudiziale |  |  |  |
-| Ufficio |  |  |  |  |
-| Casellario giudiziale |  | E | E  E | E |
-|  |  | periodo di prova | una professione, dell’interdizione dell’esercizio di autonomamente cizio dell’attivitotale dell’esertà, interdizione Tipo di misura nonché portata | Durata in giorni |
-| Nome del campo |  | Durata del | attività vietata durata, tipo di (interdizione di esercitare interdizione In caso di l’attività) | del carcere preventivo  computato |
-
-di dati
-
-|  |  |  |  | – – | – – |  |  |
-|---|---|---|---|---|---|---|---|
-| materia di |  |  |  |  |  |  |  |
-| Autorità tente in compe- | grazia |  |  |  |  |  |  |
-|  |  |  | A | A  A | A | E | E |
-| federale di sicurezza |  |  |  |  |  |  |  |
-| Servizio |  |  |  |  |  |  |  |
-| (SFS) |  |  |  |  |  |  |  |
-|  |  |  | A | A  A | A | A | A |
-| federale di previa richiesta scritta giustizia | Assistenza giudiziaria |  |  |  |  |  |  |
-| Ufficio |  |  |  |  |  |  |  |
-|  |  |  | A | A  A | A | A | A |
-|  | che pronun- |  |  |  |  |  |  |
-|  |  | decisioni |  |  |  |  |  |
-| Autorità  amministrative federali |  |  |  |  |  |  |  |
-
-ciano   <sup>penali</sup>
-
-|  |  |  | E | E  E | A | E | E |
-|---|---|---|---|---|---|---|---|
-| all’esecuzi preposto | servizio |  |  |  |  |  |  |
-| Organo one del | civile |  |  |  |  |  |  |
-|  |  |  | A | A  A | A | A | A |
-| migraziofederale |  |  |  |  |  |  |  |
-| Ufficio della |  | Cittadinanza |  |  |  |  |  |
-|  | ne |  | A | A  A | A | A | A |
-| della migra- |  |  |  |  |  |  |  |
+| all’esecu- zione del preposto servizio |  |  |  |  |  |  |  |
+| Organo civile |  |  |  |  |  |  |  |
+|  |  | A | A | A | A | A | A |
+| federale |  |  |  |  |  |  |  |
+| Ufficio migrazione della | Cittadi- | nanza |  |  |  |  |  |
+|  |  | A | A | A | A | A | A |
 | federale |  | stranieri |  |  |  |  |  |
-| Ufficio zione | Settore | degli |  |  |  |  |  |
-|  |  |  | A | A  A | A | A | A |
-| migraziofederale |  | dell’asilo |  |  |  |  |  |
-| Ufficio |  | Settore |  |  |  |  |  |
-| della |  |  |  |  |  |  |  |
-|  | ne |  | A | A  A | A | A | A |
-| competente del DDPS | di controlli in materia | di sicurezza relativi alle |  |  |  |  |  |
+| Ufficio migrazione della | Settore | degli |  |  |  |  |  |
+|  |  | A | A | A | A | A | A |
+| federale |  | dell’asilo |  |  |  |  |  |
+| Ufficio migrazione della | Settore |  |  |  |  |  |  |
+|  |  | A | A | A | A | A | A |
+| e preven- |  |  |  |  |  |  |  |
+| Servizio  di analisi |  |  |  |  |  |  |  |
+| DDPS zione |  |  |  |  |  |  |  |
+|  |  | A | A | A | A | A | A |
+| competente di controlli del DDPS in materia | di sicurezza | relativi alle |  |  |  |  |  |
 | Servizio |  | persone |  |  |  |  |  |
 | (PIO) |  |  |  |  |  |  |  |
-|  |  |  | A | A  A | A | A | A |
+|  |  | A | A | A | A | A | A |
 | Personale dell’eser- cito (J1) |  |  |  |  |  |  |  |
-|  |  |  | A | A  A | A | A | A |
+|  |  | A | A | A | A | A | A |
+| Giustizia militare |  |  |  |  |  |  |  |
+|  |  | E | E | E | E | E | E |
+| di polizia federale |  |  |  |  |  |  |  |
+| Ufficio con accesso diretto (on line) |  |  |  |  |  |  |  |
+|  |  | A | A | A | A | A | A |
+| giustizia |  |  |  |  |  |  |  |
+| Autorità penale della |  |  |  |  |  |  |  |
+|  |  | E | E | E | E | E | E |
+| giustizia federale Casella- |  |  |  |  |  |  |  |
+| Ufficio | rio giu- diziale |
 
-- 5. Dati su decisioni successive e decisioni d’esecuzione
+Casellario giudiziale
+
+| di | E | E | E | E | E | In caso di pena E |
+|---|---|---|---|---|---|---|
+|  | complementare, complementare, | forma di perpe- |  | (data o periodo) | (senza condiziodell’esecuzione parziale, con la |  |
+| Nome del campo | Pena iniziale, parzialmente | Fattispecie e | Tasso alcole- | perpetrazione | nonché forma condizionale) Tipo e durata condizionale |  |
+|  |  |  |  |  | nale, con la |  |
+|  |  |  |  | Data della | della pena  principale |  |
+|  |  | trazione |  |  |  |  |
+| di dati | unica |  | mico |  |  |  |
+| Autorità di grazia tente in materia compe- |  |  |  |  |
+|  |  | A | A | A |
+| Servizio  federale |  |  |  |  |
+| di sicu- (SFS) rezza |  |  |  |  |
+|  |  | A | A | A |
+| previa richiesta scritta Assistengiustizia federale Ufficio | za giu- | diziaria |  |  |
+| di |  | A | A | A |
+| che pronun- |  |  |  |  |
+|  | decisioni |  |  |  |
+| Autorità  amminifederali strative |  |  |  |  |
+
+ciano   <sup>penali</sup>
+
+|  |  | E | E | E |
+|---|---|---|---|---|
+| all’esecu- zione del preposto servizio |  |  |  |  |
+| Organo civile |  |  |  |  |
+|  |  | A | A | A |
+| federale |  |  |  |  |
+| Ufficio migrazione della | Cittadi- | nanza |  |  |
+|  |  | A | A | A |
+| federale |  | stranieri |  |  |
+| Ufficio migrazione della | Settore | degli |  |  |
+|  |  | A | A | A |
+| federale |  | dell’asilo |  |  |
+| Ufficio migrazione della | Settore |  |  |  |
+|  |  | A | A | A |
+| e preven- |  |  |  |  |
+| Servizio  di analisi |  |  |  |  |
+| DDPS zione |  |  |  |  |
+|  |  | A | A | A |
+| competente di controlli del DDPS in materia | di sicurezza | relativi alle |  |  |
+| Servizio |  | persone |  |  |
+| (PIO) |  |  |  |  |
+|  |  | A | A | A |
+| Personale dell’eser- cito (J1) |  |  |  |  |
+|  |  | A | A | A |
+| Giustizia militare |  |  |  |  |
+|  |  | E | E | E |
+| di polizia federale |  |  |  |  |
+| Ufficio con accesso diretto (on line) |  |  |  |  |
+|  |  | A | A | A |
+| giustizia |  |  |  |  |
+| Autorità penale della |  |  |  |  |
+|  |  | E | E | E |
+| giustizia federale Casella- |  |  |  |  |
+| Ufficio | rio giu- diziale |
+| di | E | E | E |
+|  | singola aliquota parte della pena durata complesaliquote giorna- In caso di pena sione condiziosione condizio- | detentive sosti- |  |
+| Nome del campo | con la sospencon la sospen- (valuta) della nale parziale, | Ammontare e |  |
+|  | liere nonché |  |  |
+| VOSTRA. O | siva nonché  durata della pecuniaria, ammontare giornaliera numero di | valuta delle  multe, pene | Durata del |
+| di dati |  | tutive |  |
+|  | nale |  |  |
+| Autorità di grazia tente in materia compe- |  |  |  |  |
+|  |  | A  A | A | A |
+| Servizio  federale |  |  |  |  |
+| di sicu- (SFS) rezza |  |  |  |  |
+|  |  | A  A | A | A |
+| previa richiesta scritta Assistengiustizia federale Ufficio | za giu- | diziaria |  |  |
+| di |  | A  A | A | A |
+| che pronun- |  |  |  |  |
+|  | decisioni |  |  |  |
+| Autorità  amminifederali strative |  |  |  |  |
+
+ciano   <sup>penali</sup>
+
+|  |  | E  E | E | E |
+|---|---|---|---|---|
+| all’esecu- zione del preposto servizio |  |  |  |  |
+| Organo civile |  |  |  |  |
+|  |  | A  A | A | A |
+| federale |  |  |  |  |
+| Ufficio migrazione della | Cittadi- | nanza |  |  |
+|  |  | A  A | A | A |
+| federale |  | stranieri |  |  |
+| Ufficio migrazione della | Settore | degli |  |  |
+|  |  | A  A | A | A |
+| federale |  | dell’asilo |  |  |
+| Ufficio migrazione della | Settore |  |  |  |
+|  |  | A  A | A | A |
+| e preven- |  |  |  |  |
+| Servizio  di analisi |  |  |  |  |
+| DDPS zione |  |  |  |  |
+|  |  | A  A | A | A |
+| competente di controlli del DDPS in materia | di sicurezza | relativi alle |  |  |
+| Servizio |  | persone |  |  |
+| (PIO) |  |  |  |  |
+|  |  | A  A | A | A |
+| Personale dell’eser- cito (J1) |  |  |  |  |
+|  |  | A  A | A | A |
+| Giustizia militare |  |  |  |  |
+|  |  | E  E | E | E |
+| di polizia federale |  |  |  |  |
+| Ufficio con accesso diretto (on line) |  |  |  |  |
+|  |  | A  A | A | A |
+| giustizia |  |  |  |  |
+| Autorità penale della |  |  |  |  |
+|  |  | E  E | E | E |
+| giustizia federale Casella- |  |  |  |  |
+| Ufficio | rio giu- diziale |
+
+Casellario giudiziale
+
+| di | E  E | E | E |
+|---|---|---|---|
+|  | periodo di prova una professione, dell’interdizione dell’esercizio di autonomamente cizio dell’attivinonché portata totale dell’esertà, interdizione Tipo di misura | Durata in giorni | dotta o assisten- |
+| Nome del campo | attività vietata durata, tipo di (interdizione di esercitare interdizione |  | norma di conun’eventuale Menzione di |
+|  |  | del carcere  preventivo  computato |  |
+|  | In caso di l’attività) |  |  |
+
+di dati
+
+| Autorità di grazia tente in materia compe- |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+|  |  | A  A | A | E | E | E | E |
+| Servizio  federale |  |  |  |  |  |  |  |
+| di sicu- (SFS) rezza |  |  |  |  |  |  |  |
+|  |  | A  A | A | A | A | A | A |
+| previa richiesta scritta Assistengiustizia federale Ufficio | za giu- | diziaria |  |  |  |  |  |
+| di |  | A  A | A | A | A | A | A |
+| che pronun- |  |  |  |  |  |  |  |
+|  | decisioni |  |  |  |  |  |  |
+| Autorità  amminifederali strative |  |  |  |  |  |  |  |
+
+ciano   <sup>penali</sup>
+
+|  |  | E  E | A | E | E | E | E |
+|---|---|---|---|---|---|---|---|
+| all’esecu- zione del preposto servizio |  |  |  |  |  |  |  |
+| Organo |  |  |  |  |  |  |  |
+| civile |  |  |  |  |  |  |  |
+|  |  | A  A | A | A | A | A | A |
+| federale |  |  |  |  |  |  |  |
+| Ufficio migrazione della | Cittadi- | nanza |  |  |  |  |  |
+|  |  | A  A | A | A | A | A | A |
+| federale |  | stranieri |  |  |  |  |  |
+| Ufficio migrazione della | Settore | degli |  |  |  |  |  |
+|  |  | A  A | A | A | A | A | A |
+| federale |  | dell’asilo |  |  |  |  |  |
+| Ufficio migrazione della | Settore |  |  |  |  |  |  |
+|  |  | A  A | A | A | A | A | A |
+| e preven- |  |  |  |  |  |  |  |
+| Servizio  di analisi |  |  |  |  |  |  |  |
+| DDPS zione |  |  |  |  |  |  |  |
+|  |  | A  A | A | A | A | A | A |
+| competente di controlli del DDPS in materia | di sicurezza | relativi alle |  |  |  |  |  |
+| Servizio |  | persone |  |  |  |  |  |
+| (PIO) |  |  |  |  |  |  |  |
+|  |  | A  A | A | A | A | A | A |
+
+Personale dell’eser- <sup>cito (J1)</sup> 5. Dati su decisioni successive e decisioni d’esecuzione
+
+|  | A  A | A | A | A | A | A |
+|---|---|---|---|---|---|---|
+| Giustizia militare |  |  |  |  |  |  |
+|  | E  E | A | E | E | E | E |
+| di polizia federale |  |  |  |  |  |  |
+| Ufficio con accesso diretto (on line) |  |  |  |  |  |  |
+|  | A  A | A | A | A | A | A |
+| giustizia |  |  |  |  |  |  |
+| Autorità penale della |  |  |  |  |  |  |
+|  | E  E | A | E | E | E | E |
+| giustizia federale Casella- |  |  |  |  |  |  |
+| Ufficio | rio giu- diziale |
+| di | Pene accessorie E  E | A | E | E | E | E |
+|  | zione della pena alla commisura- Regole relative | decisione (nume- | decisione, della |  |  |  |
+| Nome del campo | za riabilitativa | Numero della ro sistematico | notifica e del passaggio in |  |  |  |
+| VOSTRA. O |  | progressivo) | Data della giudicato | giudicante Autorità | decisione Tipo di | liberazione Data della |
+
+di dati Autorità <sup>di grazia</sup> tente in  <sup>materia</sup> compe-
+
+| E | E | E | E | E  E | E | E |
+|---|---|---|---|---|---|---|
+
+Servizio  <sup>federale</sup> di sicu- (SFS) rezza
+
+| A | A | A | A | A  A | A | A |
+|---|---|---|---|---|---|---|
+| previa richiesta scritta Assistengiustizia federale Ufficio | za giu- | diziaria |
+| A | A | A | A | A  A | A | A |
+
+di
+
+che pronundecisioni Autorità  <sup>ammini-</sup> federali strative ciano   <sup>penali</sup>
+
+| E | E | E | E | E  E | E | E |
+|---|---|---|---|---|---|---|
+
+all’esecu- <sup>zione del</sup> preposto servizio Organo civile
+
+| A | A | A | A | A  A | A | A |
+|---|---|---|---|---|---|---|
+
+federale
+
+| Ufficio | Cittadi- |  | | | | | | | |
+|---|---|---|---|---|---|---|---|---|---|
+| migrazione della |  | nanza |
+| A | A | A | A | A  A | A | A |
+| federale |  | stranieri |  |  |  |  |  |  |  |
+| Ufficio | Settore |  |  |  |  |  |  |  |  |
+| migrazione della |  | degli |  |  |  |  |  |  |  |
+|  |  | A | A | A | A | A | A | A | A |
+|  |  | dell’asilo |  |  |  |  |  |  |  |
+| federale |  |  |  |  |  |  |  |  |  |
+| Ufficio | Settore |  |  |  |  |  |  |  |  |
+
+migrazione della
+
+| A | A | A | A | A  A | A | A |
+|---|---|---|---|---|---|---|
+
+e preven- Servizio  <sup>di analisi</sup> DDPS zione
+
+| A | A | A | A | A  A | A | A |
+|---|---|---|---|---|---|---|
+| competente di controlli del DDPS in materia | di sicurezza | relativi alle |
+| Servizio |  | persone |
+
+(PIO)
+
+| A | A | A | A | A  A | A | A |
+|---|---|---|---|---|---|---|
+
+Personale dell’eser- <sup>cito (J1)</sup>
+
+| A | A | A | A | A  A | A | A |
+|---|---|---|---|---|---|---|
 
 Giustizia militare
 
-|  |  | E | E  E | A | E | E |
+| E | E | E | E | E | E | E | E |
+|---|---|---|---|---|---|---|---|
+
+di polizia federale Ufficio con accesso diretto (on line)
+
+| A | A | A | A | A  A | A | A |
 |---|---|---|---|---|---|---|
-| federale di |  |  |  |  |  |  |
-| Ufficio  polizia |  |  |  |  |  |  |
-| con accesso diretto (on line) |  |  |  |  |  |  |
-|  |  | A | A  A | A | A | A |
-| Autorità  giustizia |  |  |  |  |  |  |
-| penale della |  |  |  |  |  |  |
-|  |  | E | E  E | A | E | E |
-| federale di giustizia | Casellario giudiziale |  |  |  |  |  |
-| Ufficio |  |  |  |  |  |  |
-|  |  | E | Pene accessorie E  E | A | E | E |
-|  |  | dotta o assisten- | zione della pena alla commisura- Regole relative | decisione (nume- | decisione, della |  |
-| Nome del campo |  | za riabilitativa norma di conun’eventuale |  | Numero della ro sistematico | notifica e del |  |
-| VOSTRA. O |  | Menzione di |  | progressivo) | passaggio in |  |
-|  |  |  |  |  | Data della giudicato | giudicante Autorità |
 
-di dati materia di Autorità tente in compe-
+giustizia Autorità penale della
 
-|  | grazia |  |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|
-|  |  | E | E | E | E | E | E | E  E |
-| federale di sicurezza |  |  |  |  |  |  |  |  |
-| Servizio |  |  |  |  |  |  |  |  |
-| (SFS) |  |  |  |  |  |  |  |  |
-|  |  | A | A | A | A | A | A | A  A |
-| federale di previa richiesta scritta giustizia | Assistenza giudiziaria |  |  |  |  |  |  |  |
-| Ufficio |  |  |  |  |  |  |  |  |
-|  |  | A | A | A | A | A | A | A  A |
-|  | che pronun- |  |  |  |  |  |  |  |
-|  |  | decisioni |  |  |  |  |  |  |
-| Autorità  amministrative federali |  |  |  |  |  |  |  |  |
+| E | E | E | E | E  E | E | E |
+|---|---|---|---|---|---|---|
 
-ciano   <sup>penali</sup>
+giustizia federale <sup>Casella-</sup> Ufficio <sup>rio giu-</sup> <sup>diziale</sup> Casellario giudiziale
 
-|  |  | E | E | E | E | E | E | E  E |
-|---|---|---|---|---|---|---|---|---|
-| all’esecuzi preposto | servizio |  |  |  |  |  |  |  |
-| Organo one del | civile |  |  |  |  |  |  |  |
-|  |  | A | A | A | A | A | A | A  A |
-| migraziofederale |  |  |  |  |  |  |  |  |
-| Ufficio della |  | Cittadinanza |  |  |  |  |  |  |
-|  | ne | A | A | A | A | A | A | A  A |
-| della migra- |  |  |  |  |  |  |  |  |
-| federale |  | stranieri |  |  |  |  |  |  |
-| Ufficio zione | Settore | degli |  |  |  |  |  |  |
-|  |  | A | A | A | A | A | A | A  A |
-| migraziofederale |  | dell’asilo |  |  |  |  |  |  |
-| Ufficio |  | Settore |  |  |  |  |  |  |
-| della |  |  |  |  |  |  |  |  |
-|  | ne | A | A | A | A | A | A | A  A |
-| competente del DDPS | di controlli in materia | di sicurezza relativi alle |  |  |  |  |  |  |
-| Servizio |  | persone |  |  |  |  |  |  |
-| (PIO) |  |  |  |  |  |  |  |  |
-|  |  | A | A | A | A | A | A | A  A |
-| Personale dell’eser- cito (J1) |  |  |  |  |  |  |  |  |
-|  |  | A | A | A | A | A | A | E  E |
-| Giustizia militare |  |  |  |  |  |  |  |  |
-|  |  | E | E | E | E | E | E | A  A |
-| federale di |  |  |  |  |  |  |  |  |
-| Ufficio  polizia |  |  |  |  |  |  |  |  |
-| con accesso diretto (on line) |  | A | A | A | A | A | A | E  E |
-| Autorità  giustizia penale della |  |  |  |  |  |  |  |  |
-|  |  | E | E | E | E | E | E | E  E |
-| federale di giustizia | Casellario giudiziale |  |  |  |  |  |  |  |
-| Ufficio |  |  |  |  |  |  |  |  |
-| Casellario giudiziale |  | E | E | E | E | E | E | Ammonimento E  E |
-|  |  |  |  |  | Misura (revoca, | periodo di prova | dotta o assisten- | stata o no revoca Menzione se vi è |
-| Nome del campo |  | decisione Tipo di | liberazione Data della | Pena eseguita, non eseguita | nuova misura) modifica o | Durata del prorogato | za riabilitativa norma di conun’eventuale Menzione di |  |
+| E | E | E | E | Ammonimento E  E | E | E |
+|---|---|---|---|---|---|---|
+
+di
+
+|  |  | Misura (revoca, | periodo di prova | dotta o assisten- | stata o no revoca Menzione se vi è | Menzione se vi è stato o no un  ripristino della |  |
+|---|---|---|---|---|---|---|---|
+| Nome del campo | Pena eseguita, non eseguita | nuova misura) |  | za riabilitativa norma di conun’eventuale Menzione di |  |  | Pena residua |
+|  |  | modifica o | Durata del |  |  |  |  |
+|  |  |  | prorogato |  |  |  |  |
+|  |  |  |  |  |  | misura |  |
 
 di dati
 
-|  |  |  |  |  | – – | – – |
+| Autorità di grazia tente in materia compe- |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|
-| materia di |  |  |  |  |  |  |
-| Autorità tente in compe- | grazia |  |  |  |  |  |
-|  |  | E | E  E | E | – – | – – |
-| federale di sicurezza |  |  |  |  |  |  |
-| Servizio |  |  |  |  |  |  |
-| (SFS) |  |  |  |  |  |  |
-|  |  | A | A  A | A | – – | – – |
-| federale di previa richiesta scritta giustizia | Assistenza giudiziaria |  |  |  |  |  |
-| Ufficio |  |  |  |  |  |  |
-|  |  | A | A  A | A | – – | – – |
-|  | che pronun- |  |  |  |  |  |
-|  |  | decisioni |  |  |  |  |
-| Autorità  amministrative federali |  |  |  |  |  |  |
+|  |  | E | E | – – | – – | – |
+| Servizio  federale |  |  |  |  |  |  |
+| di sicu- (SFS) rezza |  |  |  |  |  |  |
+|  |  | A | A | – – | – – | – |
+| previa richiesta scritta Assistengiustizia federale Ufficio | za giu- | diziaria |  |  |  |  |
+| di |  | A | A | – – | – – | – |
+| che pronun- |  |  |  |  |  |  |
+|  | decisioni |  |  |  |  |  |
+| Autorità  amminifederali strative |  |  |  |  |  |  |
 
 ciano   <sup>penali</sup>
 
-|  |  | E | E  E | E |  | – – |  | – – |
+|  |  | E | E |  | – – |  | – – | – |
 |---|---|---|---|---|---|---|---|---|
-| all’esecuzi preposto | servizio |  |  |  |  |  |  |  |
-| Organo one del | civile |  |  |  |  |  |  |  |
-|  |  | A | A  A | A |  | – – |  | – – |
-| migraziofederale |  |  |  |  |  |  |  |  |
-| Ufficio della |  | Cittadinanza |  |  |  |  |  |  |
-|  | ne | A | A  A | A |  | – – |  | – – |
-| della migra- |  |  |  |  |  |  |  |  |
+| all’esecu- zione del preposto servizio |  |  |  |  |  |  |  |  |
+| Organo |  |  |  |  |  |  |  |  |
+| civile |  |  |  |  |  |  |  |  |
+|  |  | A | A |  | – – |  | – – | – |
+| federale |  |  |  |  |  |  |  |  |
+| Ufficio migrazione della | Cittadi- | nanza |  |  |  |  |  |  |
+|  |  | A | A |  | – – |  | – – | – |
 | federale |  | stranieri |  |  |  |  |  |  |
-| Ufficio zione | Settore | degli |  |  |  |  |  |  |
-|  |  | A | A  A | A | E | E | E | E |
-| migraziofederale |  | dell’asilo |  |  |  |  |  |  |
-| Ufficio |  | Settore |  |  |  |  |  |  |
-| della |  |  |  |  |  |  |  |  |
-|  | ne | A | A  A | A | E | E | E | E |
-| competente del DDPS | di controlli in materia | di sicurezza relativi alle |  |  |  |  |  |  |
+| Ufficio migrazione della | Settore | degli |  |  |  |  |  |  |
+|  |  | A | A | E | E | E | E | E |
+| federale |  | dell’asilo |  |  |  |  |  |  |
+| Ufficio migrazione della | Settore |  |  |  |  |  |  |  |
+|  |  | A | A | E | E | E | E | E |
+| e preven- |  |  |  |  |  |  |  |  |
+| Servizio  di analisi |  |  |  |  |  |  |  |  |
+| DDPS zione |  |  |  |  |  |  |  |  |
+|  |  | A | A |  |  |  |  |  |
+| competente di controlli del DDPS in materia | di sicurezza | relativi alle |  |  |  |  |  |  |
 | Servizio |  | persone |  |  |  |  |  |  |
 | (PIO) |  |  |  |  |  |  |  |  |
-|  |  | A | A  A | A |  | – – |  | – – |
+|  |  | A | A |  | – – |  | – – | – |
 
-Personale dell’eser- <sup>cito (J1)</sup> 6. Dati concernenti richieste a casellari giudiziali stranieri
+- 6. Dati concernenti richieste a casellari giudiziali stranieri
 
-|  |  | E | A  A | A |  | – – |  | – – |
-|---|---|---|---|---|---|---|---|---|
-| Giustizia militare |  |  |  |  |  |  |  |  |
-|  |  | A | E  E | E | E | E | E | E |
-| federale di |  |  |  |  |  |  |  |  |
-| Ufficio  polizia |  |  |  |  |  |  |  |  |
-| con accesso diretto (on line) |  | E | A  A | A |  | – – |  | – – |
-| Autorità  giustizia penale della |  |  |  |  |  |  |  |  |
-|  |  | E | E  E | E | E | E | E | E |
-| federale di giustizia | Casellario giudiziale |  |  |  |  |  |  |  |
-| Ufficio |  |  |  |  |  |  |  |  |
-|  |  | E | E  E | E | E | E | E | E |
-|  |  | Menzione se vi è stato o no un  ripristino della | successiva della |  |  |  | eventuale arresto Menzione di un |  |
-| Nome del campo |  |  | Pena residua condizionale |  | Dati personali | Motivo della |  | richiedente e |
-| VOSTRA. O |  |  | Esecuzione pena con la |  | giusta il n. 1 |  |  |  |
-|  |  | misura |  | Grazia e amnistia |  | richiesta |  | data della Autorità richiesta |
+Personale dell’eser- <sup>cito (J1)</sup>
 
-di dati
+|  | A | A |  | – – |  | – – | – |
+|---|---|---|---|---|---|---|---|
+| Giustizia militare |  |  |  |  |  |  |  |
+|  | E | E | E | E | E | E | E |
+| di polizia federale |  |  |  |  |  |  |  |
+| Ufficio con accesso diretto (on line) |  |  |  |  |  |  |  |
+|  | A | A |  | – – |  | – – | – |
+| giustizia |  |  |  |  |  |  |  |
+| Autorità penale della |  |  |  |  |  |  |  |
+|  | E | E | E | E | E | E | E |
+| giustizia federale Casella- |  |  |  |  |  |  |  |
+| Ufficio | rio giu- diziale |
+| di | E | E | E | E | E | E | E |
+|  | successiva della |  |  |  | eventuale arresto Menzione di un |  | Autorità stranie- |
+| Nome del campo | condizionale |  | Dati personali giusta il n. 1 | Motivo della |  | richiedente e |  |
+| VOSTRA. O | Esecuzione pena con la |  |  |  |  |  | ra richiesta |
+|  |  | Grazia e amnistia |  | richiesta |  | data della Autorità richiesta |  |
 
-|  |  | – |
-|---|---|---|
-| materia di |  |  |
-| Autorità tente in compe- | grazia |  |
-|  |  | – |
-| federale di sicurezza |  |  |
-| Servizio |  |  |
-| (SFS) |  |  |
-|  |  | – |
-| federale di previa richiesta scritta giustizia | Assistenza giudiziaria |  |
-| Ufficio |  |  |
-|  |  | – |
-|  | che pronun- |  |
-|  |  | decisioni |
-| Autorità  amministrative federali |  |  |
-
-ciano   <sup>penali</sup>
-
-|  |  | – |
-|---|---|---|
-| all’esecuzi preposto | servizio |  |
-| Organo one del | civile |  |
-|  |  | – |
-| migraziofederale |  |  |
-| Ufficio della | ne | Cittadinanza – |
-| della migra- |  |  |
-| federale |  | stranieri |
-| Ufficio zione | Settore | degli |
-|  |  | E |
-| migraziofederale |  | dell’asilo |
-| Ufficio della | ne | Settore E |
-| competente del DDPS | di controlli in materia | di sicurezza relativi alle |
-| Servizio (PIO) |  | persone |
-|  |  | – |
-| Personale dell’eser- cito (J1) |  |  |
-|  |  | – |
-| Giustizia militare |  |  |
-|  |  | E |
-| federale di |  |  |
-| Ufficio  polizia con accesso diretto (on line) |  | – |
-| Autorità  giustizia penale della |  | E |
-| federale di giustizia | Casellario giudiziale |  |
-| Ufficio |  |  |
-| Casellario giudiziale |  | E |
-|  |  | Autorità stranie- |
-| Nome del campo |  |  |
-|  |  | ra richiesta |
-
-di dati Allegato 3<sup>26</sup>
+di dati Allegato 3<sup>30</sup>
 
 | – – | – – | – |
 |---|---|---|
@@ -1258,7 +1282,7 @@ competente in materia di grazia Autorità
 | A | A | A  A | A |
 |---|---|---|---|
 
-di sicurezza competenti  <sup>di controlli</sup> <sup>relativi alle</sup> <sup>secondo la</sup> in materia Autorità <sup>LMSI</sup><sup>27</sup> persone
+di sicurezza competenti  <sup>di controlli</sup> <sup>relativi alle</sup> <sup>secondo la</sup> in materia Autorità <sup>LMSI</sup><sup>31</sup> persone
 
 | A | A | A  A | A |
 |---|---|---|---|
@@ -1308,7 +1332,7 @@ Servizi di coordinamento  <sup>(SCC)</sup>
 | A | E | E  E | E |
 |---|---|---|---|
 
-Numero d’identità (numero sistematico progressivo) Cognome, cognome di Data, luogo e Paese di Cognomi precedenti = Consultazione 1. Dati personali Nome del campo nascita, nome VOSTRA. O RS 120 nascita Sesso di dati A  E
+Numero d’identità (numero sistematico progressivo) Cognome, cognome di Data, luogo e Paese di Cognomi precedenti = Consultazione Casellario giudiziale 1. Dati personali Nome del campo nascita, nome RS 120 nascita Sesso di dati A  E
 
 | – – – – |  | – – |  | – – |  | – – |
 |---|---|---|---|---|---|---|
@@ -1348,10 +1372,8 @@ Numero d’identità (numero sistematico progressivo) Cognome, cognome di Data, 
 |  | Annotazione di trattamento |  |  |  |  |  |
 | Indirizzo, domicilio scono- sciuto, senza fissa dimora | (informazioni supplementari per l’identificazione | Statuto di soggiorno dello | Menzione di un’eventuale | Menzione di un eventuale | Menzione di un’eventuale |  |
 | Attinenza, nazionalità Stato civile, coniuge |  |  |  | procedimento penale | domanda pendente al casellario giudiziale |  |
-| Casellario giudiziale |  |  |  |  |  |  |
 | Nome del campo |  |  |  |  |  |  |
-|  | di persone) | straniero | sentenza |  |  |  |
-| Genitori |  |  |  | pendente | straniero |  |
+| VOSTRA. O Genitori | di persone) | straniero | sentenza | pendente | straniero |  |
 
 di dati
 
@@ -1393,15 +1415,21 @@ di dati
 
 Servizi di coordina- 2. Dati concernenti false identità mento  <sup>(SCC)</sup> A
 
-| E  E | E | E | E |  | | |
-|---|---|---|---|---|---|---|
+| E  E | E | E | E |  |
+|---|---|---|---|---|
 | Numero d’identità giusta e dell’ultima mutazione |  | Autorità responsabile | responsabile del procedi- Numero di riferimento utilizzato dall’autorità |  |
-|  | Data di notifica del | del procedimento |  |  |
-| Cognome, nome Data di nascita |  |  |  |  |
+| Casellario giudiziale | Data di notifica del |  |  |  |
+|  |  | del procedimento |  |  |
+| Cognome, nome |  |  |  |  |
+| Data di nascita |  |  |  |  |
 | Nome del campo | procedimento |  |  |  |
-| VOSTRA. O |  |  |  | Imputazioni |
-| il n. 1.1 di dati |  |  | mento |  |
+|  |  |  |  | Imputazioni |
+| il n. 1.1 |  |  | mento |  |
+
+di dati
+
 |  | – – |  | – – |  | – – | – |
+|---|---|---|---|---|---|---|
 | competente in materia di grazia |  |  |  |  |  |  |
 | Autorità |  |  |  |  |  |  |
 | A | A | A | A | A | A | A |
@@ -1436,10 +1464,10 @@ Servizi di coordina- 2. Dati concernenti false identità mento  <sup>(SCC)</sup>
 | A | E | E | E | A | E | E |
 |  | notifica e del passaggio in Data della sentenza, della giudicato nonché autorità | di grado inferiore e autorità |  |  |  | tare, parzialmente comple- Pena iniziale, complemen- |
 | Numero della sentenza (numero sistematico |  |  | Numero di riferimento utilizzato dall’autorità | Cantone d’esecuzione |  |  |
-| Casellario giudiziale 4. Dati su sentenze |  | Data della sentenza di grado inferiore |  | (sentenza militare) | In contraddittorio, decreto d’accusa |  |
+| 4. Dati su sentenze |  | Data della sentenza di grado inferiore |  | (sentenza militare) | In contraddittorio, decreto d’accusa |  |
 |  |  |  |  |  | in contumacia, | mentare, unica |
 | Nome del campo progressivo) |  |  |  |  |  |  |
-|  | giudicante |  | giudicante |  |  |  |
+| VOSTRA. O | giudicante |  | giudicante |  |  |  |
 
 di dati
 
@@ -1481,10 +1509,11 @@ di dati
 |  | Data della perpetrazione | Tipo e gravità della pena principale nonché forma | In caso di pena pecuniaria, numero di aliquote giornaliere nonché ammontare | della parte della pena con la complessiva nonché gravità sospensione condizionale sospensione condizionale |
 |  |  | dell’esecuzione (senza condizionale parziale, condizionale, con la con la condizionale) | (valuta) della singola aliquota giornaliera | In caso di pena con la |
 | Fattispecie e forma |  |  |  |  |
+| Casellario giudiziale |  |  |  |  |
 | di perpetrazione | Tasso alcolemico (data o periodo) |  |  | parziale, gravità |
 | Nome del campo |  |  |  |  |
 
-VOSTRA. O di dati
+di dati
 
 |  | – –  – |  | – – | – – |
 |---|---|---|---|---|
@@ -1520,12 +1549,11 @@ VOSTRA. O di dati
 | mento  (SCC) |  |  |  |  |
 | E | Durata del periodo di prova E  E  E | E | E | E  E |
 | delle multe, pene detentive | autonomamente l’attività) dell’esercizio dell’attività di attività vietata nonché interdizione di esercitare professione, durata, tipo portata dell’interdizione In caso di interdizione | Durata in giorni del carcere preventivo computato | Menzione di un’eventuale assistenza riabilitativa | commisurazione della pena |
-| Ammontare e valuta | dell’esercizio di una |  | norma di condotta o |  |
-| Casellario giudiziale | (interdizione totale |  |  | Regole relative alla |
+| Ammontare e valuta | dell’esercizio di una (interdizione totale |  | norma di condotta o | Regole relative alla |
 |  | Tipo di misura |  |  | Pene accessorie |
 | Nome del campo |  |  |  |  |
 
-alternative di dati
+VOSTRA. O alternative di dati
 
 |  | M | M  M  M  M  M | M | M | M |
 |---|---|---|---|---|---|
@@ -1563,10 +1591,10 @@ zione penale all’esecupreposte Autorità 5. Dati su decisioni successive e dec
 | mento  (SCC) |  |  |  |  |  |
 | A | E | E  E  E  Pena eseguita, non eseguita E  E | E | E | E |
 |  |  | Misura (revoca, modifica |  | Menzione di un’eventuale |  |
-| Numero della decisione (numero sistematico | passaggio in giudicato Data della decisione, della notifica e del | Data della liberazione Autorità giudicante Tipo di decisione o nuova misura) | Durata del periodo di prova prorogato | assistenza riabilitativa norma di condotta o | Ammonimento |
-| Nome del campo |  |  |  |  |  |
+| Numero della decisione (numero sistematico | passaggio in giudicato Data della decisione, | Data della liberazione |  | assistenza riabilitativa norma di condotta o |  |
+| Casellario giudiziale Nome del campo | della notifica e del | Autorità giudicante Tipo di decisione o nuova misura) | Durata del periodo di prova prorogato |  | Ammonimento |
 
-progressivo) VOSTRA. O di dati
+progressivo) di dati
 
 | M | M | M  M | M | – – | – – | – |
 |---|---|---|---|---|---|---|
@@ -1608,8 +1636,9 @@ zione penale 6. Dati concernenti richieste a casellari giudiziali stranieri all�
 |  | Menzione se vi è stato o no un ripristino della misura |  |  | Menzione di un eventuale |  |  |
 |  |  | della pena con la condi- |  |  |  |  |
 | Menzione se vi è stata |  | Esecuzione successiva |  | Motivo della richiesta | Autorità richiedente e |  |
-| Casellario giudiziale |  |  | Grazia e amnistia |  | data della richiesta |  |
-| Nome del campo o no revoca |  | Pena residua |  |  |  |  |
+|  |  |  | Grazia e amnistia |  | data della richiesta |  |
+| Nome del campo |  | Pena residua |  |  |  |  |
+| VOSTRA. O o no revoca |  |  |  |  |  |  |
 |  |  | zionale |  | arresto |  |  |
 
 di dati
