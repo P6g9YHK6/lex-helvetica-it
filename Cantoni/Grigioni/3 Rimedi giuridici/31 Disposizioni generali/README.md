@@ -2,12 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [310.050](310.050%20Ordinanza%20sull%27organizzazione%2C%20la%20retribuzione%20e%20la%20gestione%20dei%20tribunali%20distrettuali.md) | Ordinanza sull'organizzazione, la retribuzione e la gestione dei tribunali distrettuali |  | 1999-10-05 | 2008-01-01 |
 | [310.100](310.100%20Legge%20sugli%20avvocati%20%28LAvv%29.md) | Legge sugli avvocati | LAvv | 2006-07-01 | 2007-01-01 |
 | [310.200](310.200%20Ordinanza%20sugli%20avvocati%20%28OAvv%29.md) | Ordinanza sugli avvocati | OAvv | 2006-07-01 | 2007-01-01 |
