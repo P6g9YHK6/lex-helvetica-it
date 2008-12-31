@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.041.0](172.041.0%20Ordinanza%20sulle%20tasse%20e%20spese%20nella%20procedura%20amministrativa.md) | Ordinanza del 10 settembre 1969 sulle tasse e spese nella procedura amministrativa |  | 1969-10-01 | 2007-05-01 ([RU 2007 1075](https://fedlex.data.admin.ch/eli/oc/2007/184)) |
+| [172.041.0](172.041.0%20Ordinanza%20sulle%20tasse%20e%20spese%20nella%20procedura%20amministrativa.md) | Ordinanza del 10 settembre 1969 sulle tasse e spese nella procedura amministrativa |  | 1969-10-01 | 2009-01-01 ([RU 2008 5153](https://fedlex.data.admin.ch/eli/oc/2008/719)) |
 | [172.041.1](172.041.1%20Ordinanza%20generale%20sugli%20emolumenti%20%28OgeEm%29.md) | Ordinanza generale sugli emolumenti dell' 8 settembre 2004 (OgeEm) | OgeEm | 2005-01-01 | 2006-08-01 ([RU 2006 2639](https://fedlex.data.admin.ch/eli/oc/2006/404)) |
 | [172.041.11](172.041.11%20Ordinanza%20concernente%20gli%20emolumenti%20per%20la%20distribuzione%20di%20pubblicazioni%20della%20Confederazione%E2%80%A6.md) | Ordinanza del 23 novembre 2005 concernente gli emolumenti per la distribuzione di pubblicazioni della Confederazione (Ordinanza sugli emolumenti per le pubblicazioni) |  | 2006-01-01 | 2006-01-01 ([RU 2005 5433](https://fedlex.data.admin.ch/eli/oc/2005/741)) |
 | [172.041.14](172.041.14%20Ordinanza%20sugli%20emolumenti%20per%20le%20prestazioni%20dell%27Ufficio%E2%80%A6%20%28Ordinanza%20sugli%20emolumenti%20UFG%2C%20Oem%20UFG%29.md) | Ordinanza del 5 luglio 2006 sugli emolumenti per le prestazioni dell'Ufficio federale di giustizia (Ordinanza sugli emolumenti UFG, Oem UFG) | Oem UFG | 2007-01-01 | 2007-01-01 ([RU 2006 3371](https://fedlex.data.admin.ch/eli/oc/2006/533)) |
