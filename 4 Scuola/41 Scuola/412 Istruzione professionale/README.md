@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 81](https://img.shields.io/badge/Atti-81-A3261F)
+![Atti: 82](https://img.shields.io/badge/Atti-82-A3261F)
 
 ## Atti
 
@@ -81,6 +81,7 @@
 | [412.101.220.80](412.101.220.80%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Campo%20professionale%20%C2%ABcostruzione%20delle%20vie%E2%80%A6.md) | Ordinanza sulla formazione professionale di base Campo professionale «costruzione delle vie di traffico» AFC |  | 2008-03-01 | 2008-03-01 ([RU 2008 351](https://fedlex.data.admin.ch/eli/oc/2008/93)) |
 | [412.101.220.81](412.101.220.81%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Campo%20professionale%20%C2%ABcostruzione%20delle%20vie%E2%80%A6.md) | Ordinanza sulla formazione professionale di base Campo professionale «costruzione delle vie di traffico» CFP |  | 2008-03-01 | 2008-03-01 ([RU 2008 353](https://fedlex.data.admin.ch/eli/oc/2008/94)) |
 | [412.101.220.82](412.101.220.82%20Ordinanza%20della%20SEFRI%20d%27abrogazione%20del%20regolamento%20concernente%20il%20tirocinio%20e%20l%27esame%20finale%E2%80%A6.md) | Ordinanza della SEFRI del 23 aprile 2008 d'abrogazione del regolamento concernente il tirocinio e l'esame finale di tirocinio degli impiegati di aerotrasporti e del relativo programma d'insegnamento professionale |  | 2009-01-01 | 2009-01-01 ([RU 2008 3719](https://fedlex.data.admin.ch/eli/oc/2008/494)) |
+| [412.101.220.83](412.101.220.83%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Campo%20professionale%20agricoltura%20e%20professioni%E2%80%A6.md) | Ordinanza sulla formazione professionale di base Campo professionale agricoltura e professioni agricole |  | 2009-01-01 | 2009-01-01 ([RU 2008 4027](https://fedlex.data.admin.ch/eli/oc/2008/547)) |
 | [412.101.241](412.101.241%20Ordinanza%20dell%E2%80%99UFFT%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza dell’UFFT sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DFE%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%20di%20formazione%E2%80%A6.md) | Ordinanza del DFE concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori |  | 2005-04-01 | 2005-04-01 ([RU 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale.md) | Ordinanza del 30 novembre 1998 sulla maturità professionale |  | 1999-01-01 | 2005-01-01 ([RU 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
