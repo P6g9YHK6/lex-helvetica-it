@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [430.000](430.000%20Legge%20sulla%20formazione%20professionale%20e%20sulle%20offerte%20di%20formazione%20continua%20%28LFPFC%29.md) | Legge sulla formazione professionale e sulle offerte di formazione continua | LFPFC | 2004-08-15 | 2008-09-01 |
-| [430.100](430.100%20Ordinanza%20sulla%20formazione%20professionale%20e%20sulle%20offerte%20di%20formazione%20continua%20%28OFPFC%29.md) | Ordinanza sulla formazione professionale e sulle offerte di formazione continua | OFPFC | 2005-01-01 | 2008-01-01 |
+| [430.100](430.100%20Ordinanza%20sulla%20formazione%20professionale%20e%20sulle%20offerte%20di%20formazione%20continua%20%28OFPFC%29.md) | Ordinanza sulla formazione professionale e sulle offerte di formazione continua | OFPFC | 2005-01-01 | 2009-01-01 |
 | [430.180](430.180%20Ordinanza%20sulle%20tasse%20per%20l%27Ufficio%20della%20formazione%20professionale%20%28OTaUCFP%29.md) | Ordinanza sulle tasse per l'Ufficio della formazione professionale | OTaUCFP | 2008-01-01 | 2008-01-01 ([GR 2008-010](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1753/pdf_file)) |
 | [430.200](430.200%20Ordinanza%20sulle%20formazioni%20transitorie.md) | Ordinanza sulle formazioni transitorie |  | 2009-01-01 | 2009-01-01 ([GR 2008-045](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1843/pdf_file)) |
 | [430.250](430.250%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20di%20impiegato%20d%27albergo%20e%20di%20ristorazione.md) | Ordinanza sulla formazione professionale di base di impiegato d'albergo e di ristorazione |  | 2008-08-01 | 2008-08-01 |
