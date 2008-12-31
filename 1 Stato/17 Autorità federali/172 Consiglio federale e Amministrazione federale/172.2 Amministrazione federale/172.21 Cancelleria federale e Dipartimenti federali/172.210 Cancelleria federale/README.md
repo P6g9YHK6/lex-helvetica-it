@@ -8,4 +8,4 @@
 
 | RS | Settore | Atti |
 |---|---|---|
-| [172.210.1](172.210.1%20Organizzazione/) | Organizzazione | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="172.210.1%20Organizzazione/172.210.10%20Ordinanza%20sull%27organizzazione%20della%20Cancelleria%20federale%20%28OrgCaF%29.md">172.210.10</a> Ordinanza del 5 maggio 1999 sull&#x27;organizzazione della Cancelleria federale (OrgCaF)</details> |
+| [172.210.1](172.210.1%20Organizzazione/) | Organizzazione | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="172.210.1%20Organizzazione/172.210.10%20Ordinanza%20sull%27organizzazione%20della%20Cancelleria%20federale%20%28OrgCaF%29.md">172.210.10</a> Ordinanza del 29 ottobre 2008 sull&#x27;organizzazione della Cancelleria federale (OrgCaF)</details> |
