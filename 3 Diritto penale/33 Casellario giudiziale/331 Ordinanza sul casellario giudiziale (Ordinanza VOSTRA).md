@@ -2,8 +2,8 @@
 sr: "331"
 title: "Ordinanza del 29 settembre 2006 sul casellario giudiziale (Ordinanza VOSTRA)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20080215/it"
-version_date: "2008-02-15"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20090101/it"
+version_date: "2009-01-01"
 type: "Ordinanza del Consiglio federale"
 adopted: "2006-09-29"
 in_force_since: "2007-01-01"
@@ -14,7 +14,7 @@ source_format: "pdf-a"
 
 ## (Ordinanza VOSTRA)
 
-del 29 settembre 2006 (Stato 15  febbraio 2008)
+del 29 settembre 2006 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 
@@ -282,7 +282,7 @@ Gli uffici di stato civile e del controllo degli abitanti sono tenuti a fornire 
 
 <sup>2</sup> L’Ufficio federale di polizia può inoltre accedere mediante procedura di richiamo ai dati concernenti sentenze e procedimenti penali pendenti, se l’adempimento dei compiti seguenti lo richiede (art. 367 cpv. 3 CP):
 
-- a. prevenzione di reati secondo l’articolo 2 capoversi 1 e 2 della legge federale del 21 marzo 1997[^art_21-1] sulle misure per la salvaguardia della sicurezza interna (LMSI);
+- a.[^art_21-1] prevenzione di reati secondo l’articolo 2 capoversi 1 e 2 della legge federale del 21 marzo 1997[^art_21-2] sulle misure per la salvaguardia della sicurezza interna (LMSI), nella misura in cui rientra nel suo settore di competenza;
 - b. indagini preliminari relative a reati di cui agli articoli 336 e 337 CP;
 - c. espletamento di procedimenti penali (indagini di polizia giudiziaria) relativi a reati di cui agli articoli 336 e 337 CP;
 - d. trasmissione di informazioni a Interpol: 1. nell’ambito di procedimenti penali avviati,
@@ -290,16 +290,26 @@ Gli uffici di stato civile e del controllo degli abitanti sono tenuti a fornire 
 - 3. per la prevenzione di reati secondo l’articolo 2 capoversi 1 e 2 LMSI;
 - e. controllo legale del sistema d’informazione della Polizia giudiziaria federale (Janus);
 - f. direzione dell’Ufficio di comunicazione in materia di riciclaggio di denaro;
-- g. pronuncia o revoca delle misure d’allontanamento nei confronti di stranieri secondo la legge federale del 26 marzo 1931[^art_21-2] concernente la dimora e il domicilio degli stranieri come pure preparazione delle decisioni di espulsione ai sensi dell’articolo 121 capoverso 2 della Costituzione federale[^art_21-3];
-- h. trasmissione di informazioni all’Ufficio europeo di polizia Europol ai sensi dell’articolo 355a CP, nella misura in cui Europol necessita di tali dati per gli scopi di cui alle lettere a e b;
-- i. trasmissione di informazioni ad autorità estere di sicurezza nell’ambito di richieste su questioni di poco conto (richieste clearing); i dati la cui trasmissione non rientra nell’interesse della persona in questione possono essere trasmessi unicamente con il suo consenso.
+- g. pronuncia o revoca delle misure d’allontanamento nei confronti di stranieri secondo la legge federale del 26 marzo 1931[^art_21-3] concernente la dimora e il domicilio degli stranieri come pure preparazione delle decisioni di espulsione ai sensi dell’articolo 121 capoverso 2 della Costituzione federale[^art_21-4];
+- h. trasmissione di informazioni all’Ufficio europeo di polizia Europol ai sensi dell’articolo 355a CP, nella misura in cui Europol necessita di tali dati per gli scopi di cui alle lettere a e b.
+- i. ...[^art_21-5]
 
-<sup>3</sup> Inoltre, per quanto necessario all’espletamento di procedure di naturalizzazione, le autorità cantonali competenti in materia di naturalizzazione possono consultare, mediante una procedura di richiamo, dati concernenti sentenze e procedure penali pendenti (art. 367 cpv. 3 CP).[^art_21-4]
+<sup>3</sup> Inoltre, per quanto necessario all’espletamento di procedure di naturalizzazione, le autorità cantonali competenti in materia di naturalizzazione possono consultare, mediante una procedura di richiamo, dati concernenti sentenze e procedure penali pendenti (art. 367 cpv. 3 CP).[^art_21-6]
 
-[^art_21-1]: RS 120 
-[^art_21-2]: RS 142.20 
-[^art_21-3]: RS 101 
-[^art_21-4]: Introdotto dal n. I dell’O del 14 dic. 2007, in vigore dal 15 feb. 2008 (RU 2008 51). 
+<sup>4</sup> Il Servizio di analisi e prevenzione (SAP) può inoltre accedere mediante procedura di richiamo ai dati concernenti sentenze e procedimenti penali pendenti, se l’adempimento dei compiti seguenti lo richiede (art. 367 cpv. 3 CP):
+
+- a. prevenzione di reati secondo l’articolo 2 capoversi 1 e 2 LMSI, nella misura in cui rientra nel suo settore di competenza;
+- b. trasmissione di informazioni all’Ufficio europeo di polizia (Europol) ai sensi dell’articolo 355a CP, nella misura in cui Europol necessita di tali dati per gli scopi di cui alla lettera a;
+- c. esame delle misure di respingimento nei confronti di stranieri secondo la legge federale del 16 dicembre 2005 sugli stranieri nonché preparazione delle decisioni di espulsione ai sensi dell’articolo 121 capoverso 2 della Costituzione federale;
+- d. trasmissione di informazioni ad autorità estere di sicurezza nell’ambito di richieste di nullaosta (richieste clearing); i dati la cui trasmissione non rientra nell’interesse della persona in questione possono essere trasmessi unicamente con il suo consenso.[^art_21-7]
+
+[^art_21-1]: Nuovo testo giusta il n. 13 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305). 
+[^art_21-2]: RS 120 
+[^art_21-3]: [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1 701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197  all. n. 3 3459 all. n. 1 4745 all. n. 1, 2007 359 all. n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri (RS 142.20). 
+[^art_21-4]: RS 101 
+[^art_21-5]: Abrogata dal n. 13 dell’all. all’O del 12 dic. 2008, con effetto dal 1° gen. 2009 (RU 2008 6305). 
+[^art_21-6]: Introdotto dal n. I dell’O del 14 dic. 2007, in vigore dal 15 feb. 2008 (RU 2008 51). 
+[^art_21-7]: Introdotto dal n. 13 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305). 
 
 ### Art. 22 Estratti rilasciati ad autorità svizzere su richiesta scritta <a id="art-22"></a>
 
@@ -307,13 +317,17 @@ Gli uffici di stato civile e del controllo degli abitanti sono tenuti a fornire 
 
 | a.  le autorità di cui all’articolo 367 capoverso 2 CP: | per l’adempimento dei loro compiti legali secondo l’articolo 365 capoverso 2 CP; |
 |---|---|
-| b.  le autorità amministrative federali e cantonali che pronunciano decisioni penali basate sul diritto federale: | per l’espletamento di procedimenti penali; |
+| b.  le autorità amministrative federali e cantonali che pronunciano decisioni penali basate sul diritto | per l’espletamento di procedimenti penali; |
+
+federale:
+
 | c.  il servizio dell’UFG competente per l’assistenza giudiziaria inter-nazionale: | per procedure internazionali in materia di assistenza giudiziaria e di estradizione; |
+|---|---|
 | d.  le autorità tutorie cantonali e comunali: | per la pronuncia e la revoca di misure tutorie; |
 | e.  le autorità cantonali competenti per la privazione della libertà personale a fini assistenziali: | per la pronuncia e la revoca della privazione della libertà a fini assistenziali; |
 | f.  le autorità cantonali competenti per l’esecuzione dei controlli di sicurezza relativi alle persone: | per controlli di sicurezza civili e militari secondo l’articolo 2 capoverso 4 lettera c LMSI[^art_22-1]; |
 | g.  le autorità federali e cantonali competenti in materia di grazia: | per l’espletamento di procedure di grazia; |
-| h. | ...[^art_22-2] |
+| h.  ...[^art_22-2] |  |
 | i.  il servizio federale competente per la protezione delle persone conformemente all’articolo 22 capoverso 1 LMSI: | per la valutazione dei rischi rappresentati da persone nei confronti delle quali sussistono indizi secondo cui potrebbero costituire un pericolo per persone degne di protezione giusta l’articolo 22 capoverso 1 LMSI. |
 
 <sup>2</sup> A tale scopo presentano richiesta scritta all’UFG o al servizio di coordinamento cantonale.
@@ -365,8 +379,7 @@ Gli uffici di stato civile e del controllo degli abitanti sono tenuti a fornire 
 - 17. data della liberazione (n. 5.5);
 - 18. pena eseguita, non eseguita (n. 5.6);
 - 19. misura (revoca, modifica o nuova misura) (n. 5.7);
-- 20. durata del periodo di prova prorogato (n. 5.8);
-- 21. menzione di un’eventuale norma di condotta o assistenza riabilitativa (n. 5.9);
+- 20. durata del periodo di prova prorogato (n. 5.8); 21. menzione di un’eventuale norma di condotta o assistenza riabilitativa (n. 5.9);
 - 22. ammonimento (n. 5.10);
 - 23. menzione se vi è stata o no revoca (n. 5.11);
 - 24. menzione se vi è stato o no un ripristino della misura (n. 5.12);
@@ -540,108 +553,121 @@ La presente ordinanza entra in vigore il 1° gennaio 2007. Allegato 1 (art. 10 c
 | 6.4 | Autorità richiedente e data della richiesta |
 | 6.5 | Autorità estera richiesta |
 
-Allegato 2 (art. 8 cpv. 3 e 10 cpv. 2)
+Allegato 2[^dati_e_campi_di_dati-1] (art. 8 cpv. 3 e 10 cpv. 2)
+
+[^dati_e_campi_di_dati-1]: Nuovo testo giusta il n. 13 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305). 
 
 ## Diritto di trattamento dei dati del casellario giudiziale da parte di autorità federali
 
-| Nome del campo di dati | con accesso diretto (on line) Ufficio federale di giustizia Casellario giudiziale | Autorità della giustizia penale | Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzi one del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sesso | E | E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| Luogo di origine, cittadinanza | E | E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| Genitori | E | E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| Stato civile, coniuge | E | E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| Indirizzo, domicilio sconosciuto, senza fissa dimora | E | E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| Annotazione di trattamento | E | A | A | A | A | A | A | A | A | A | A | A | A | A | – |
-| (informazioni supplementari per l’identificazione di persone) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Statuto di soggiorno dello straniero | E | E | A | E |  | – A | A | A | A |  | – A | A | A | A | – |
-| Nome del campo di dati | con accesso diretto (on line) Ufficio federale di giustizia Casellario giudiziale | Autorità della giustizia penale | Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzi one del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
-| Menzione di un’eventuale sentenza | A | A | A | A | A | A | A | A | A | A | A | A | A | A | – |
-| Menzione di un eventuale procedimento penale pendente | A | A | A | A | A | A | A |  | – A |  | – A | A |  | – – | – |
-| Menzione di un’eventuale domanda pendente al casellario giudiziale straniero | A | A | A | A |  | – A | A | A | A |  | – A | A | A | A | – |
-| Data della prima iscrizione e dell’ultima mutazione | A | A | A | A | A | A | A | A | A | A | A | A | A | A | – |
+A = Consultazione E = Iscrizione (prima iscrizione o mutazione), consultazione inclusa M = Comunicazione senza consultazione
+
+| Nome del campo di dati | con accesso diretto (on line) Ufficio federale di giustizia Casellario giudiziale | Autorità della giustizia penale | Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | DDPS Servizio di analisi e prevenzione | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzione del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1. Dati personali |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Numero attribuito ai dati personali (numero sistematico progressivo) | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | – |
+| Cognome, cognome di nascita, nome | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Cognomi precedenti | E | A | A | A | A | A | A | A | A | A | A | A | A | A | A | – |
+| Nome del campo di dati | con accesso diretto (on line) Ufficio federale di giustizia Casellario giudiziale | Autorità della giustizia penale | Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | DDPS Servizio di analisi e prevenzione | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzione del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+| Data, luogo e | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Paese di nascita |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sesso | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Luogo di origine, cittadinanza | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Genitori | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Stato civile, coniuge | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Indirizzo, domicilio sconosciuto, senza fissa dimora | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Annotazione di trattamento | E | A | A | A | A | A | A | A | A | A | A | A | A | A | A | – |
+| (informazioni supplementari per l’identificazione di persone) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Statuto di soggiorno dello straniero | E | E | A | E |  | – A | A | A | A | A |  | – A | A | A | A | – |
+| Nome del campo di dati | con accesso diretto (on line) Ufficio federale di giustizia Casellario giudiziale | Autorità della giustizia penale | Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | DDPS Servizio di analisi e prevenzione | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzione del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+| Menzione di un’eventuale sentenza | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | – |
+| Menzione di un eventuale procedimento penale pendente | A | A | A | A | A | A | A | A |  | – A |  | – A | A |  | – – | – |
+| Menzione di un’eventuale domanda pendente al casellario giudiziale straniero | A | A | A | A |  | – A | A | A | A | A |  | – A | A | A | A | – |
+| Data della prima iscrizione e dell’ultima mutazione | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | – |
 
 2\. Dati concernenti false identità
 
-| Cognome, nome E | E | A | E | A | A | A | A | A | A | E | A | A | A | – | |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Data di nascita | E | E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| Nome del campo di dati | con accesso diretto (on line) Ufficio federale di giustizia Casellario giudiziale | Autorità della giustizia penale | Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzi one del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
-| 3. Dati su procedimenti penali pendenti |  |  |  |  |  |  |  |  |  |  |  | A |  |  |  |
-| Numero attribuito ai dati personali giusta il | A | A | A | A | A | A | A |  | – A |  | – A | A |  | – – | – |
-| n. 1.1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Data di notifica del procedimento | E | E | A | E | A | A | A |  | – A |  | – E | A |  | – – | – |
-| Autorità responsabile del procedimento | E | E | A | E | A | A | A |  | – A |  | – E | A |  | – – | – |
-| Numero di riferimento utilizzato dall’autorità responsabile del procedimento | E | E | A | E | A | A | A |  | – A |  | – E | A |  | – – | – |
-| Imputazioni | E | E | A | E | A | A | A |  | – A |  | – E | A |  | – – | – |
+| Cognome, nome E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – | |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Data di nascita | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Nome del campo di dati | con accesso diretto (on line) Ufficio federale di giustizia Casellario giudiziale | Autorità della giustizia penale | Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | DDPS Servizio di analisi e prevenzione | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzione del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+
+3\. Dati su procedimenti penali pendenti
+
+| Numero attribuito ai dati personali giusta il | A | A | A | A | A | A | A | A | – A | – A | A | – – | – |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| n. 1.1 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Data di notifica del procedimento | E | E | A | E | A | A | A | A | – A | – E | A | – – | – |
+| Autorità responsabile del procedimento | E | E | A | E | A | A | A | A | – A | – E | A | – – | – |
+| Numero di riferimento utilizzato dall’autorità responsabile del procedimento | E | E | A | E | A | A | A | A | – A | – E | A | – – | – |
+| Imputazioni | E | E | A | E | A | A | A | A | – A | – E | A | – – | – |
 
 4\. Dati su sentenze
 
-| Numero della | A | A | A | A | A | A | A | A | A | A | A | A | A | A | – |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Numero della | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | – |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
 sentenza (numero sistematico progressivo)
 
-| Nome del campo di dati | con accesso diretto (on line) Ufficio federale di giustizia Casellario giudiziale | Autorità della giustizia penale | Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzi one del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Data della sentenza, della notifica e del passaggio in giudicato nonché autorità giudicante | E | E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| Data della sentenza di grado inferiore e autorità di grado inferiore | E | E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| Numero di riferimento utilizzato dall’autorità giudicante | E | E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| Cantone d’esecuzione (sentenza militare) | E | A | A | E | A | A | A | A | A | A | A | A | A | A | – |
-| In contraddittorio, in contumacia, decreto d’accusa | E | E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| Nome del campo di dati | con accesso diretto (on line) Ufficio federale di giustizia Casellario giudiziale | Autorità della giustizia penale | Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzi one del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
-| Pena iniziale, complementare, parzialmente complementare, unica | E | E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| Fattispecie e forma di perpetrazione | E | E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| Tasso alcolemico | E | E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| Data della perpetrazione | E | E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| (data o periodo) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Tipo e durata della pena principale nonché forma dell’esecuzione | E | E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| (senza condizionale, con la condizionale parziale, con la condizionale) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Nome del campo di dati | con accesso diretto (on Ufficio Autorità federale di della giustizia giustizia penale Casellario giudiziale | line) Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzi one del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
-| In caso di pena pecuniaria, numero di aliquote giornaliere nonché ammontare | E E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| (valuta) della singola aliquota giornaliera |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| In caso di pena con la sospensione condizionale parziale, durata complessiva nonché durata della parte della pena con la sospensione condizionale | E E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| Ammontare e valuta delle multe, pene detentive sostitutive | E E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| Nome del campo di dati | con accesso diretto (on Ufficio Autorità federale di della giustizia giustizia penale Casellario giudiziale | line) Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzi one del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
-| Durata del periodo di prova | E E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| Tipo di misura | E E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| In caso di interdizione dell’esercizio di una professione, durata, tipo di attività vietata nonché portata dell’interdizione | E E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| (interdizione totale dell’esercizio dell’attività, interdizione di esercitare autonomamente l’attività) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Durata in giorni del carcere preventivo computato | E E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| Nome del campo di dati | con accesso diretto (on line) Ufficio federale di giustizia Casellario giudiziale | Autorità della giustizia penale | Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzi one del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
-| Menzione di un’eventuale norma di condotta o assistenza riabilitativa | E | E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| Pene accessorie E |  | E | A | E | A | A | A | A | A | A | E | A | A | A | – |
-| Regole relative alla commisurazione della pena | E | E | A | E | A | A | A | A | A | A | E | A | A | A | – |
+| Nome del campo di dati | con accesso diretto (on line) Ufficio federale di giustizia Casellario giudiziale | Autorità della giustizia penale | Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | DDPS Servizio di analisi e prevenzione | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzione del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Data della sentenza, della notifica e del passaggio in giudicato nonché autorità giudicante | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Data della sentenza di grado inferiore e autorità di grado inferiore | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Numero di riferimento utilizzato dall’autorità giudicante | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Cantone d’esecuzione (sentenza militare) | E | A | A | E | A | A | A | A | A | A | A | A | A | A | A | – |
+| In contraddittorio, in contumacia, decreto d’accusa | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Nome del campo di dati | con accesso diretto (on line) Ufficio federale di giustizia Casellario giudiziale | Autorità della giustizia penale | Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | DDPS Servizio di analisi e prevenzione | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzione del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+| Pena iniziale, complementare, parzialmente complementare, unica | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Fattispecie e forma di perpetrazione | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Tasso alcolemico | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Data della perpetrazione | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| (data o periodo) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Tipo e durata della pena principale nonché forma dell’esecuzione | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| (senza condizionale, con la condizionale parziale, con la condizionale) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| In caso di pena E |  | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Nome del campo di dati pecuniaria, numero di aliquote giornaliere nonché ammontare | con accesso diretto (on line) Ufficio federale di giustizia Casellario giudiziale | Autorità della giustizia penale | Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | DDPS Servizio di analisi e prevenzione | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzione del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+| (valuta) della singola aliquota giornaliera |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| In caso di pena con la sospensione condizionale parziale, durata complessiva nonché durata della parte della pena con la sospensione condizionale | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Ammontare e valuta delle multe, pene detentive sostitutive | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Durata del | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Nome del campo di dati periodo di prova | con accesso diretto (on line) Ufficio federale di giustizia Casellario giudiziale | Autorità della giustizia penale | Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | DDPS Servizio di analisi e prevenzione | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzione del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+| Tipo di misura | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| In caso di interdizione dell’esercizio di una professione, durata, tipo di attività vietata nonché portata dell’interdizione | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| (interdizione totale dell’esercizio dell’attività, interdizione di esercitare autonomamente l’attività) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Durata in giorni del carcere preventivo computato | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Menzione di un’eventuale norma di condotta o assisten- | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Nome del campo di dati za riabilitativa | con accesso diretto (on line) Ufficio federale di giustizia Casellario giudiziale | Autorità della giustizia penale | Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | DDPS Servizio di analisi e prevenzione | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzione del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+| Pene accessorie E |  | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Regole relative alla commisurazione della pena | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 
 5\. Dati su decisioni successive e decisioni d’esecuzione
 
-| Numero della decisione (numero sistematico progressivo) | A | A | A | A | A | A | A | A | A | A | A | A | A | A | – |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Data della decisione, della notifica e del passaggio in giudicato | E | E | A | E | A | A | A | A | A | A | E | A | A | E | M |
-| Autorità giudicante | E | E | A | E | A | A | A | A | A | A | E | A | A | E | M |
-| Nome del campo di dati | con accesso diretto (on line) Ufficio federale di giustizia Casellario giudiziale | Autorità della giustizia penale | Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzi one del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
-| Tipo di decisione | E | E | A | E | A | A | A | A | A | A | E | A | A | E | M |
-| Data della liberazione | E | E | A | E | A | A | A | A | A | A | E | A | A | E | M |
-| Pena eseguita, non eseguita | E | E | A | E | A | A | A | A | A | A | E | A | A | E | M |
-| Misura (revoca, modifica o nuova misura) | E | E | A | E | A | A | A | A | A | A | E | A | A | E | M |
-| Durata del periodo di prova prorogato | E | E | A | E | A | A | A | A | A | A | E | A | A | E | M |
-| Menzione di un’eventuale norma di condotta o assistenza riabilitativa | E | E | A | E | A | A | A | A | A | A | E | A | A | E | M |
-| Ammonimento E |  | E | E | A | E | A | A | A | A | A | E | A | A | E | M |
-| Menzione se vi è stata o no revoca | E | E | E | A | E | A | A | A | A | A | E | A | A | E | M |
-| Nome del campo di dati | con accesso diretto (on line) Ufficio federale di giustizia Casellario giudiziale | Autorità della giustizia penale | Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzi one del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
-| Menzione se vi è stato o no un ripristino della misura | E | E | E | A | E | A | A | A | A | A | E | A | A | E | M |
-| Pena residua | E | E | A | E | A | A | A | A | A | A | E | A | A | E | M |
-| Esecuzione successiva della pena con la condizionale | E | E | A | E | A | A | A | A | A | A | E | A | A | E | M |
-| Grazia e amnistia | E | E | A | E | A | A | A | A | A | A | E | A | A | E | M |
+| Numero della decisione (numero sistematico progressivo) | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | – |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Data della decisione, della notifica e del passaggio in giudicato | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
+| Autorità giudicante | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
+| Tipo di decisione | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
+| Data della liberazione | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
+| Nome del campo di dati | con accesso diretto (on line) Ufficio federale di giustizia Casellario giudiziale | Autorità della giustizia penale | Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | DDPS Servizio di analisi e prevenzione | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzione del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+| Pena eseguita, non eseguita | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
+| Misura (revoca, modifica o nuova misura) | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
+| Durata del periodo di prova prorogato | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
+| Menzione di un’eventuale norma di condotta o assistenza riabilitativa | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
+| Ammonimento E |  | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
+| Menzione se vi è stata o no revoca | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
+| Menzione se vi è stato o no un ripristino della misura | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
+| Pena residua | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
+| Nome del campo di dati | con accesso diretto (on line) Ufficio federale di giustizia Casellario giudiziale | Autorità della giustizia penale | Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | DDPS Servizio di analisi e prevenzione | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzione del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+| Esecuzione successiva della pena con la condizionale | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
+| Grazia e amnistia | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
 
 6\. Dati concernenti richieste a casellari giudiziali stranieri
 
-| Dati personali giusta il n. 1 | E | E | – E | – – | E | E | – – | – – | – – | – | | | | | |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Dati personali giusta il n. 1 | E | E | – E | – – | E | E | – – | – – | – – | – |
+|---|---|---|---|---|---|---|---|---|---|---|
 | Motivo della richiesta | E | E | – E | – – | E | E | – – | – – | – – | – |
 | Menzione di un eventuale arresto | E | E | – E | – – | E | E | – – | – – | – – | – |
 | Autorità richiedente e data della richiesta | E | E | – E | – – | E | E | – – | – – | – – | – |
-| Nome del campo di dati | con accesso diretto (on line) Ufficio federale di giustizia Casellario giudiziale | Autorità della giustizia penale | Ufficio federale di polizia | Giustizia militare | Personale dell’esercito (J1) | Servizio del DDPS (PIO) competente in materia di controlli di sicurezza relativi alle persone | Ufficio federale della migrazione Settore dell’asilo | Ufficio federale della migrazione Settore degli stranieri | Ufficio federale della migrazione Cittadinanza | Organo preposto all’esecuzi one del servizio civile | previa richiesta Autorità amministrative federali che pronunciano decisioni penali | scritta Ufficio federale di giustizia Assistenza giudiziaria | Servizio federale di sicurezza (SFS) | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
-| Autorità straniera richiesta | E | E |  | – E |  | – – | E | E |  | – – |  | – – |  | – – | – |
+| Autorità straniera richiesta | E | E | – E | – – | E | E | – – | – – | – – | – |
 
 Allegato 3[^diritto_di_trattamento_dei_dati_del_case-1] (art. 8 cpv. 3 e 10 cpv. 2)
 
@@ -760,5 +786,3 @@ e dell’ultima mutazione
 | Autorità straniera richiesta E |  | E | E | E | – – | – – | – – | – |
 
 [^diritto_di_trattamento_dei_dati_del_case-2]: RS 120 
-
-previa richiesta scritta
