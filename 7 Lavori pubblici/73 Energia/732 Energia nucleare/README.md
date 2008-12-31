@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -22,6 +22,7 @@
 | [732.2](732.2%20Legge%20federale%20sull%27Ispettorato%20federale%20della%20sicurezza%20nucleare%20%28LIFSN%29.md) | Legge federale del 22 giugno 2007 sull'Ispettorato federale della sicurezza nucleare (LIFSN) | LIFSN | 2008-01-01 | 2009-01-01 ([RU 2007 5635](https://fedlex.data.admin.ch/eli/oc/2007/775)) |
 | [732.21](732.21%20Ordinanza%20sull%27Ispettorato%20federale%20della%20sicurezza%20nucleare%20%28OIFSN%29.md) | Ordinanza del 12 novembre 2008 sull'Ispettorato federale della sicurezza nucleare (OIFSN) | OIFSN | 2009-01-01 | 2009-01-01 ([RU 2008 5747](https://fedlex.data.admin.ch/eli/oc/2008/794)) |
 | [732.221](732.221%20Regolamento%20del%20personale%20dell%27Ispettorato%20federale%E2%80%A6%20%28Regolamento%20del%20personale%20dell%27IFSN%29.md) | Regolamento del personale del 17 ottobre 2008 dell'Ispettorato federale della sicurezza nucleare (Regolamento del personale dell'IFSN) |  | 2009-01-01 | 2009-01-01 ([RU 2008 5785](https://fedlex.data.admin.ch/eli/oc/2008/795)) |
+| [732.222](732.222%20Ordinanza%20sugli%20emolumenti%20dell%27Ispettorato%20federale%20della%20sicurezza%E2%80%A6%20%28Ordinanza%20sugli%20emolumenti%20IFSN%29.md) | Ordinanza del 9 settembre 2008 sugli emolumenti dell'Ispettorato federale della sicurezza nucleare (Ordinanza sugli emolumenti IFSN) |  | 2009-01-01 | 2009-01-01 ([RU 2008 5797](https://fedlex.data.admin.ch/eli/oc/2008/796)) |
 | [732.33](732.33%20Ordinanza%20sulla%20protezione%20d%27emergenza%20in%20prossimit%C3%A0%20degli%20impianti%20nucleari.md) | Ordinanza del 28 novembre 1983 sulla protezione d'emergenza in prossimità degli impianti nucleari |  | 1984-01-01 | 2009-01-01 ([RU 2008 5747](https://fedlex.data.admin.ch/eli/oc/2008/794)) |
 | [732.44](732.44%20Legge%20federale%20sulla%20responsabilit%C3%A0%20civile%20in%20materia%20nucleare%20%28LRCN%29.md) | Legge federale del 18 marzo 1983 sulla responsabilità civile in materia nucleare (LRCN) | LRCN | 1984-01-01 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [732.441](732.441%20Ordinanza%20sulla%20responsabilit%C3%A0%20civile%20in%20materia%20nucleare%20%28ORCN%29.md) | Ordinanza del 5 dicembre 1983 sulla responsabilità civile in materia nucleare (ORCN) | ORCN | 1984-01-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
