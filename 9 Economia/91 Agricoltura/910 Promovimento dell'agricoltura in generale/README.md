@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -14,7 +14,6 @@
 | [910.124](910.124%20Ordinanza%20del%20DFE%20sulle%20esigenze%20minime%20relative%20al%20controllo%20delle%20denominazioni%20di%20origine%20e%20delle%E2%80%A6.md) | Ordinanza del DFE sulle esigenze minime relative al controllo delle denominazioni di origine e delle indicazioni geografiche protette (Ordinanza sul controllo delle DOP e delle IGP) |  | 1999-07-01 | 2008-01-01 ([RU 2007 6115](https://fedlex.data.admin.ch/eli/oc/2007/816)) |
 | [910.13](910.13%20Ordinanza%20concernente%20i%20pagamenti%20diretti%20all%27agricoltura%20%28Ordinanza%20sui%20pagamenti%20diretti%2C%20OPD%29.md) | Ordinanza del 7 dicembre 1998 concernente i pagamenti diretti all'agricoltura (Ordinanza sui pagamenti diretti, OPD) | OPD | 1999-01-01 | 2008-10-01 ([RU 2008 3777](https://fedlex.data.admin.ch/eli/oc/2008/511)) |
 | [910.132.4](910.132.4%20Ordinanza%20del%20DFE%20concernente%20i%20programmi%20etologici%20%28Ordinanza%20sui%20programmi%20etologici%29.md) | Ordinanza del DFE concernente i programmi etologici (Ordinanza sui programmi etologici) |  | 2008-10-01 | 2008-10-01 ([RU 2008 3785](https://fedlex.data.admin.ch/eli/oc/2008/512)) |
-| [910.133](910.133%20Ordinanza%20concernente%20i%20contributi%20d%27estivazione%20%28Ordinanza%20sui%20contributi%20d%27estivazione%2C%20OCEst%29.md) | Ordinanza del 29 marzo 2000 concernente i contributi d'estivazione (Ordinanza sui contributi d'estivazione, OCEst) | OCEst | 2000-05-01 | 2005-08-01 ([RU 2005 2695](https://fedlex.data.admin.ch/eli/oc/2005/464)) |
 | [910.133.2](910.133.2%20Ordinanza%20dell%27UFAG%20concernente%20la%20gestione%20di%20aziende%20d%27estivazione.md) | Ordinanza dell'UFAG del 29 marzo 2000 concernente la gestione di aziende d'estivazione |  | 2000-05-01 | 2004-05-01 ([RU 2004 2087](https://fedlex.data.admin.ch/eli/oc/2004/240)) |
 | [910.14](910.14%20Ordinanza%20sul%20promovimento%20regionale%20della%20qualit%C3%A0%E2%80%A6%20%28Ordinanza%20sulla%20qualit%C3%A0%20ecologica%2C%20OQE%29.md) | Ordinanza del 4 aprile 2001 sul promovimento regionale della qualità e dell'interconnessione delle superfici di compensazione ecologica nell'agricoltura (Ordinanza sulla qualità ecologica, OQE) | OQE | 2001-05-01 | 2008-01-01 ([RU 2007 6157](https://fedlex.data.admin.ch/eli/oc/2007/819)) |
 | [910.15](910.15%20Ordinanza%20sul%20coordinamento%20dei%20controlli%20delle%20aziende%20agricole%20%28Ordinanza%20sul%20coordinamento%E2%80%A6.md) | Ordinanza del 14 novembre 2007 sul coordinamento dei controlli delle aziende agricole (Ordinanza sul coordinamento dei controlli, OCoC) | OCoC | 2008-01-01 | 2008-01-01 ([RU 2007 6167](https://fedlex.data.admin.ch/eli/oc/2007/820)) |
