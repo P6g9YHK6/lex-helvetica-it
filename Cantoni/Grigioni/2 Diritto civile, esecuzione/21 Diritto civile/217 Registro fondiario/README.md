@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [217.100](217.100%20Ordinanza%20concernente%20il%20registro%20fondiario%20nel%20Cantone%20dei%20Grigioni%20%28OCRF%29.md) | Ordinanza concernente il registro fondiario nel Cantone dei Grigioni | OCRF | 2000-03-29 | 2007-04-01 |
+| [217.100](217.100%20Ordinanza%20concernente%20il%20registro%20fondiario%20nel%20Cantone%20dei%20Grigioni%20%28OCRF%29.md) | Ordinanza concernente il registro fondiario nel Cantone dei Grigioni | OCRF | 2000-03-29 | 2009-01-01 |
 | [217.200](217.200%20Ordinanza%20sulle%20tasse%20degli%20uffici%20del%20registro%20fondiario.md) | Ordinanza sulle tasse degli uffici del registro fondiario |  | 2001-01-01 | 2007-01-01 ([GR 2006-068](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1387/pdf_file)) |
 | [217.250](217.250%20Ordinanza%20sulla%20misurazione%20ufficiale%20nel%20Cantone%20dei%20Grigioni.md) | Ordinanza sulla misurazione ufficiale nel Cantone dei Grigioni |  | 1994-09-01 | 2008-01-01 |
 | [217.260](217.260%20Ordinanza%20sulle%20tasse%20per%20l%27ottenimento%20di%20estratti%20e%20analisi%20della%20misurazione%20ufficiale.md) | Ordinanza sulle tasse per l'ottenimento di estratti e analisi della misurazione ufficiale |  | 2006-05-01 | 2008-01-01 |
