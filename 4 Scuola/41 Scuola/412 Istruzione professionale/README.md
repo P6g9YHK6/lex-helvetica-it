@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 90](https://img.shields.io/badge/Atti-90-A3261F)
+![Atti: 91](https://img.shields.io/badge/Atti-91-A3261F)
 
 ## Atti
 
@@ -88,6 +88,7 @@
 | [412.101.220.87](412.101.220.87%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Aiuto%20meccanica-Aiuto%20meccanico%20con%20certificato%E2%80%A6%20%28CFP%29.md) | Ordinanza sulla formazione professionale di base Aiuto meccanica/Aiuto meccanico con certificato federale di formazione pratica (CFP) |  | 2009-01-01 | 2009-01-01 ([RU 2008 5491](https://fedlex.data.admin.ch/eli/oc/2008/763)) |
 | [412.101.220.88](412.101.220.88%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Polimeccanica-Polimeccanico%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Polimeccanica/Polimeccanico con attestato federale di capacità (AFC) |  | 2009-01-01 | 2009-01-01 ([RU 2008 5493](https://fedlex.data.admin.ch/eli/oc/2008/764)) |
 | [412.101.220.89](412.101.220.89%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Meccanica%20di%20produzione-Meccanico%20di%20produzione%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Meccanica di produzione/Meccanico di produzione con attestato federale di capacità (AFC) |  | 2009-01-01 | 2009-01-01 ([RU 2008 6423](https://fedlex.data.admin.ch/eli/oc/2008/865)) |
+| [412.101.220.90](412.101.220.90%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Elettronica-Elettronico%20con%20attestato%20federale%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Elettronica/Elettronico con attestato federale di capacità (AFC) |  | 2009-01-01 | 2009-01-01 ([RU 2008 6425](https://fedlex.data.admin.ch/eli/oc/2008/866)) |
 | [412.101.220.95](412.101.220.95%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alle%20attivit%C3%A0%20agricole-Addetto%20alle%E2%80%A6%20%28CFP%29.md) | Ordinanza sulla formazione professionale di base Addetta alle attività agricole/Addetto alle attività agricole con certificato federale di formazione pratica (CFP) |  | 2009-01-01 | 2009-01-01 ([RU 2008 5961](https://fedlex.data.admin.ch/eli/oc/2008/823)) |
 | [412.101.220.96](412.101.220.96%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Operatrice%20sociosanitaria-operatore%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Operatrice sociosanitaria/operatore sociosanitario con attestato federale di capacità (AFC) |  | 2009-01-01 | 2009-01-01 ([RU 2008 5963](https://fedlex.data.admin.ch/eli/oc/2008/824)) |
 | [412.101.241](412.101.241%20Ordinanza%20dell%E2%80%99UFFT%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza dell’UFFT sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
