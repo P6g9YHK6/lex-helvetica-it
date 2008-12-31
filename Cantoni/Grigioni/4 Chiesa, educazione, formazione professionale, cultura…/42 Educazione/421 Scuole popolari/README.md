@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [421.000](421.000%20Legge%20per%20le%20scuole%20popolari%20del%20Cantone%20dei%20Grigioni%20%28Legge%20sulle%20scuole%20popolari%2C%20LSP%29.md) | Legge per le scuole popolari del Cantone dei Grigioni | Legge sulle scuole popolari, LSP | 2006-01-01 | 2008-09-01 |
+| [421.000](421.000%20Legge%20per%20le%20scuole%20popolari%20del%20Cantone%20dei%20Grigioni%20%28Legge%20sulle%20scuole%20popolari%2C%20LSP%29.md) | Legge per le scuole popolari del Cantone dei Grigioni | Legge sulle scuole popolari, LSP | 2006-01-01 | 2009-01-01 |
 | [421.010](421.010%20Ordinanza%20relativa%20alla%20legge%20sulle%20scuole%20popolari%20%28Ordinanza%20sulle%20scuole%20popolari%2C%20OSP%29.md) | Ordinanza relativa alla legge sulle scuole popolari | Ordinanza sulle scuole popolari, OSP | 2002-08-01 | 2002-08-01 |
 | [421.015](421.015%20Ordinanza%20per%20la%20gestione%20e%20l%27organizzazione%20del%20grado%20superiore%20della%20scuola%20popolare.md) | Ordinanza per la gestione e l'organizzazione del grado superiore della scuola popolare |  | 1998-12-01 | 1998-12-01 |
 | [421.020](421.020%20Ordinanza%20per%20l%27organizzazione%20di%20classi%20ridotte.md) | Ordinanza per l'organizzazione di classi ridotte |  | 2004-10-01 | 2004-10-01 |
@@ -24,7 +24,7 @@
 | [421.300](421.300%20Ordinanza%20sul%20sovvenzionamento%20di%20edifici%20e%20impianti%20sportivi%E2%80%A6%20%28Ordinanza%20sulle%20costruzioni%20scolastiche%29.md) | Ordinanza sul sovvenzionamento di edifici e impianti sportivi scolastici | Ordinanza sulle costruzioni scolastiche | 2004-04-01 | 2004-04-01 |
 | [421.310](421.310%20Ordinanza%20sulla%20rinuncia%20a%20sussidi%20per%20impianti%20scolastici%20e%20sportivi%20nel%20settore%20delle%20scuole%E2%80%A6.md) | Ordinanza sulla rinuncia a sussidi per impianti scolastici e sportivi nel settore delle scuole popolari |  | 2005-01-01 | 2008-01-01 |
 | [421.350](421.350%20Ordinanza%20sul%20perfezionamento%20e%20l%27aggiornamento%20permanente%20del%20personale%20insegnante%20della%20scuola%E2%80%A6.md) | Ordinanza sul perfezionamento e l'aggiornamento permanente del personale insegnante della scuola popolare e della scuola dell'infanzia |  | 2001-08-01 | 2001-08-01 |
-| [421.400](421.400%20Ordinanza%20sulle%20ispezioni%20scolastiche%20nel%20Cantone%20dei%20Grigioni.md) | Ordinanza sulle ispezioni scolastiche nel Cantone dei Grigioni |  | 2004-08-01 | 2004-08-01 |
+| [421.400](421.400%20Ordinanza%20sulle%20ispezioni%20scolastiche%20nel%20Cantone%20dei%20Grigioni.md) | Ordinanza sulle ispezioni scolastiche nel Cantone dei Grigioni |  | 2004-08-01 | 2009-01-01 |
 | [421.600](421.600%20Ordinanza%20sulle%20prestazioni%20assicurative%20per%20scolare%20e%20scolari%20e%20per%20il%20personale%20insegnante.md) | Ordinanza sulle prestazioni assicurative per scolare e scolari e per il personale insegnante |  | 2001-08-01 | 2001-08-01 |
 | [421.800](421.800%20Ordinanza%20sul%20servizio%20medico%20scolastico.md) | Ordinanza sul servizio medico scolastico |  | 2005-08-01 | 2007-01-01 |
 | [421.850](421.850%20Ordinanza%20sul%20servizio%20dentistico%20scolastico.md) | Ordinanza sul servizio dentistico scolastico |  | 2002-05-21 | 2007-08-01 |
