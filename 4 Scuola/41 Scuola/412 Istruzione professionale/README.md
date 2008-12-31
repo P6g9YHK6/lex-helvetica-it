@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 84](https://img.shields.io/badge/Atti-84-A3261F)
+![Atti: 85](https://img.shields.io/badge/Atti-85-A3261F)
 
 ## Atti
 
@@ -84,6 +84,7 @@
 | [412.101.220.83](412.101.220.83%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Campo%20professionale%20agricoltura%20e%20professioni%E2%80%A6.md) | Ordinanza sulla formazione professionale di base Campo professionale agricoltura e professioni agricole |  | 2009-01-01 | 2009-01-01 ([RU 2008 4027](https://fedlex.data.admin.ch/eli/oc/2008/547)) |
 | [412.101.220.84](412.101.220.84%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Ortopedica-Ortopedico%20con%20attestato%20federale%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Ortopedica/Ortopedico con attestato federale di capacità (AFC) |  | 2009-01-01 | 2009-01-01 ([RU 2008 4029](https://fedlex.data.admin.ch/eli/oc/2008/548)) |
 | [412.101.220.85](412.101.220.85%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Gestrice%20dell%27informazione%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 19 settembre 2008 sulla formazione professionale di base Gestrice dell'informazione e della documentazione/Gestore dell'informazione e della documentazione con attestato federale di capacità (AFC) |  | 2009-01-01 | 2009-01-01 ([RU 2008 5487](https://fedlex.data.admin.ch/eli/oc/2008/761)) |
+| [412.101.220.86](412.101.220.86%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Progettista%20meccanica-Progettista%20meccanico%20con%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Progettista meccanica/Progettista meccanico con attestato federale di capacità (AFC) |  | 2009-01-01 | 2009-01-01 ([RU 2008 5489](https://fedlex.data.admin.ch/eli/oc/2008/762)) |
 | [412.101.241](412.101.241%20Ordinanza%20dell%E2%80%99UFFT%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza dell’UFFT sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DFE%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%20di%20formazione%E2%80%A6.md) | Ordinanza del DFE concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori |  | 2005-04-01 | 2005-04-01 ([RU 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale.md) | Ordinanza del 30 novembre 1998 sulla maturità professionale |  | 1999-01-01 | 2005-01-01 ([RU 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
