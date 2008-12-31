@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [956.1](956.1%20Legge%20federale%20concernente%20l%27Autorit%C3%A0%20federale%20di%20vigilanza%20sui%20mercati%20finanziari%20%28Legge%E2%80%A6.md) | Legge federale del 22 giugno 2007 concernente l'Autorità federale di vigilanza sui mercati finanziari (Legge sulla vigilanza dei mercati finanziari, LFINMA) | LFINMA | 2009-01-01 | 2009-01-01 ([RU 2008 5205](https://fedlex.data.admin.ch/eli/oc/2008/735)) |
 | [956.121](956.121%20Ordinanza%20della%20FINMA%20sul%20suo%20personale%20%28Ordinanza%20sul%20personale%20FINMA%29.md) | Ordinanza della FINMA dell' 11 agosto 2008 sul suo personale (Ordinanza sul personale FINMA) |  | 2009-01-01 | 2009-01-01 ([RU 2008 5331](https://fedlex.data.admin.ch/eli/oc/2008/748)) |
+| [956.122](956.122%20Ordinanza%20sulla%20riscossione%20di%20emolumenti%20e%20tasse%20da%20parte%20dell%27Autorit%C3%A0%20federale%20di%20vigilanza%20sui%E2%80%A6.md) | Ordinanza del 15 ottobre 2008 sulla riscossione di emolumenti e tasse da parte dell'Autorità federale di vigilanza sui mercati finanziari (Ordinanza sugli emolumenti e sulle tasse della FINMA, Oem-FINMA) | Oem-FINMA | 2009-01-01 | 2009-01-01 ([RU 2008 5343](https://fedlex.data.admin.ch/eli/oc/2008/749)) |
 | [956.161](956.161%20Ordinanza%20sugli%20audit%20dei%20mercati%20finanziari%20%28OA-FINMA%29.md) | Ordinanza del 15 ottobre 2008 sugli audit dei mercati finanziari (OA-FINMA) | OA-FINMA | 2009-01-01 | 2009-01-01 ([RU 2008 5363](https://fedlex.data.admin.ch/eli/oc/2008/750)) |
