@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [850.100](850.100%20Legge%20sulle%20valutazioni%20immobiliari%20ufficiali%20%28LVI%29.md) | Legge sulle valutazioni immobiliari ufficiali | LVI | 2004-01-01 | 2007-01-01 |
-| [850.110](850.110%20Ordinanza%20sulle%20valutazioni%20immobiliari%20ufficiali%20%28OVI%29.md) | Ordinanza sulle valutazioni immobiliari ufficiali | OVI | 2004-07-01 | 2008-01-01 |
+| [850.110](850.110%20Ordinanza%20sulle%20valutazioni%20immobiliari%20ufficiali%20%28OVI%29.md) | Ordinanza sulle valutazioni immobiliari ufficiali | OVI | 2004-07-01 | 2009-01-01 |
