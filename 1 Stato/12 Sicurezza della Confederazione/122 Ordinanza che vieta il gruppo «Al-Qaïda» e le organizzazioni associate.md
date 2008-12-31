@@ -2,8 +2,8 @@
 sr: "122"
 title: "Ordinanza del 7 novembre 2001 che vieta il gruppo «Al-Qaïda» e le organizzazioni associate"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20070101/it"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20090101/it"
+version_date: "2009-01-01"
 type: "Ordinanza del Consiglio federale"
 adopted: "2001-11-07"
 in_force_since: "2001-11-08"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Ordinanza che vieta il gruppo «Al-Qaïda» e le organizzazioni associate[^preamble-1] 
 
-del 7 novembre 2001 (Stato 1° gennaio 2007)
+del 7 novembre 2001 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 
@@ -35,9 +35,9 @@ ordina:
 
 <sup>2</sup> È punibile anche chi commette il reato all’estero, se è arrestato in Svizzera e non è estradato. È applicabile l’articolo 7 capoversi 4 e 5 del Codice penale[^art_2-2].[^art_2-3]
 
-[^art_2-1]: Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459). 
+[^art_2-1]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459). 
 [^art_2-2]: RS 311.0 
-[^art_2-3]: Nuovo testo del per. giusta l'art. 334 del Codice penale (RS 311.0), nel testo della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459). 
+[^art_2-3]: Nuovo testo del per. giusta l’art. 334 del Codice penale (RS 311.0), nel testo della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459). 
 
 ## Art. 3 Confisca di valori patrimoniali <a id="art-3"></a>
 
@@ -45,9 +45,13 @@ Sono applicabili le disposizioni generali del Codice penale[^art_3-1], segnatame
 
 [^art_3-1]: RS 311.0 
 
-## Art. 4 Comunicazione delle decisioni <a id="art-4"></a>
+## Art. 4[^art_4-1] <a id="art-4"></a>
 
-Le autorità competenti comunicano senza indugio e gratuitamente al Ministero pubblico della Confederazione e all’Ufficio federale di polizia le copie integrali di tutte le sentenze, decisioni di carattere penale e decisioni di non luogo a procedere.
+Comunicazione delle decisioni
+
+Le autorità competenti comunicano senza indugio e gratuitamente al Ministero pubblico della Confederazione, al Servizio di analisi e prevenzione e all’Ufficio federale di polizia le copie integrali di tutte le sentenze, decisioni di carattere penale e decisioni di non luogo a procedere.
+
+[^art_4-1]: Nuovo testo giusta il n. 7 dell'all. all'O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305). 
 
 ## Art. 5 Entrata in vigore e durata di validità <a id="art-5"></a>
 
@@ -57,5 +61,8 @@ Le autorità competenti comunicano senza indugio e gratuitamente al Ministero pu
 
 <sup>3</sup> La validità della presente ordinanza è prorogata fino al 31 dicembre 2008.[^art_5-2]
 
+<sup>4</sup> La validità della presente ordinanza è prorogata fino al 31 dicembre 2011.[^art_5-3]
+
 [^art_5-1]: Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 4485). 
 [^art_5-2]: Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5425). 
+[^art_5-3]: Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6271). 
