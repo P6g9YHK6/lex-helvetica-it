@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [173.71](173.71%20Legge%20sul%20Tribunale%20penale%20federale%20%28LTPF%29.md) | Legge del 4 ottobre 2002 sul Tribunale penale federale (LTPF) | LTPF | 2003-08-01 | 2007-01-01 ([RU 2006 1205](https://fedlex.data.admin.ch/eli/oc/2006/218)) |
+| [173.71](173.71%20Legge%20sul%20Tribunale%20penale%20federale%20%28LTPF%29.md) | Legge del 4 ottobre 2002 sul Tribunale penale federale (LTPF) | LTPF | 2003-08-01 | 2009-01-01 ([RU 2008 5207](https://fedlex.data.admin.ch/eli/oc/2008/736)) |
 | [173.710](173.710%20Regolamento%20del%20Tribunale%20penale%20federale.md) | Regolamento del 20 giugno 2006 del Tribunale penale federale |  | 2007-01-01 | 2008-01-01 ([RU 2008 2115](https://fedlex.data.admin.ch/eli/oc/2008/304)) |
 | [173.711.2](173.711.2%20Ordinanza%20dell%E2%80%99Assemblea%20federale%20concernente%20i%20rapporti%20di%20lavoro%E2%80%A6%20%28Ordinanza%20sui%20giudici%29.md) | Ordinanza dell’Assemblea federale concernente i rapporti di lavoro e la retribuzione dei giudici del Tribunale penale federale (Ordinanza sui giudici) |  | 2003-08-01 | 2007-01-01 ([RU 2006 2627](https://fedlex.data.admin.ch/eli/oc/2006/400)) |
 | [173.711.31](173.711.31%20Regolamento%20sulle%20ripetibili%20nei%20procedimenti%20davanti%20al%20Tribunale%20penale%20federale.md) | Regolamento del 26 settembre 2006 sulle ripetibili nei procedimenti davanti al Tribunale penale federale |  | 2007-01-01 | 2007-01-01 ([RU 2006 4467](https://fedlex.data.admin.ch/eli/oc/2006/686)) |
