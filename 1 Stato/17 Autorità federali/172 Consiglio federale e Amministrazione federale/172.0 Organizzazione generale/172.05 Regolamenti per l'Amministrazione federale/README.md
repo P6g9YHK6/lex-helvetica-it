@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.056.1](172.056.1%20Legge%20federale%20sugli%20acquisti%20pubblici%20%28LAPub%29.md) | Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub) | LAPub | 1996-01-01 | 2008-01-01 ([RU 2007 5635](https://fedlex.data.admin.ch/eli/oc/2007/775)) |
+| [172.056.1](172.056.1%20Legge%20federale%20sugli%20acquisti%20pubblici%20%28LAPub%29.md) | Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub) | LAPub | 1996-01-01 | 2009-01-01 ([RU 2007 5635](https://fedlex.data.admin.ch/eli/oc/2007/775)) |
 | [172.056.11](172.056.11%20Ordinanza%20sugli%20acquisti%20pubblici%20%28OAPub%29.md) | Ordinanza dell'11 dicembre 1995 sugli acquisti pubblici (OAPub) | OAPub | 1996-01-01 | 2007-01-01 ([RU 2006 5613](https://fedlex.data.admin.ch/eli/oc/2006/829)) |
 | [172.056.111](172.056.111%20Ordinanza%20del%20DATEC%20sull%27esenzione%20dall%27assoggettamento%20al%20diritto%20sugli%20acquisti%20pubblici.md) | Ordinanza del DATEC del 18 luglio 2002 sull'esenzione dall'assoggettamento al diritto sugli acquisti pubblici |  | 2002-09-01 | 2007-10-01 ([RU 2007 4519](https://fedlex.data.admin.ch/eli/oc/2007/634)) |
 | [172.056.12](172.056.12%20Ordinanza%20del%20DFE%20sull%27adeguamento%20dei%20valori%20soglia%20degli%20acquisti%20pubblici%20per%20il%202008.md) | Ordinanza del DFE del 26 novembre 2007 sull'adeguamento dei valori soglia degli acquisti pubblici per il 2008 |  | 2008-01-01 | 2008-01-01 ([RU 2007 6627](https://fedlex.data.admin.ch/eli/oc/2007/856)) |
