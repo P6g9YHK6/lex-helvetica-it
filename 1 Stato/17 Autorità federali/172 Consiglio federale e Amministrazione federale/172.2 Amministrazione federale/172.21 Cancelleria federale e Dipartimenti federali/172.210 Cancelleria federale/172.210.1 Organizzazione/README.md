@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.210.10](172.210.10%20Ordinanza%20sull%27organizzazione%20della%20Cancelleria%20federale%20%28OrgCaF%29.md) | Ordinanza del 5 maggio 1999 sull'organizzazione della Cancelleria federale (OrgCaF) | OrgCaF | 1999-06-01 | 2007-02-01 ([RU 2007 349](https://fedlex.data.admin.ch/eli/oc/2007/67)) |
+| [172.210.10](172.210.10%20Ordinanza%20sull%27organizzazione%20della%20Cancelleria%20federale%20%28OrgCaF%29.md) | Ordinanza del 29 ottobre 2008 sull'organizzazione della Cancelleria federale (OrgCaF) | OrgCaF | 2009-01-01 | 2009-01-01 ([RU 2008 5153](https://fedlex.data.admin.ch/eli/oc/2008/719)) |
