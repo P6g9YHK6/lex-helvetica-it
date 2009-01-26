@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [340.100](340.100%20Legge%20sull%E2%80%99esercizio%20del%20diritto%20di%20grazia.md) | Legge sull’esercizio del diritto di grazia |  | 1945-12-11 | 2007-01-01 |
+| [340.100](340.100%20Legge%20sull%E2%80%99esercizio%20del%20diritto%20di%20grazia.md) | Legge sull’esercizio del diritto di grazia |  | 1945-12-11 | 2009-01-27 |
