@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [672.201.3](672.201.3%20Ordinanza%202%20concernente%20il%20computo%20globale%20d%27imposta.md) | Ordinanza 2 del 12 febbraio 1973 concernente il computo globale d'imposta |  | 1973-03-01 | 1982-01-01 ([RU 1981 1999](https://fedlex.data.admin.ch/eli/oc/1981/1999_1999_1999)) |
 | [672.202](672.202%20Ordinanza%20concernente%20i%20provvedimenti%20contro%20l%27uso%20senza%20causa%20legittima%20delle%20convenzioni%20conchiuse%E2%80%A6.md) | Ordinanza del 14 dicembre 1962 concernente i provvedimenti contro l'uso senza causa legittima delle convenzioni conchiuse dalla Confederazione per evitare le doppie imposizioni |  | 1962-12-31 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [672.203](672.203%20Ordinanza%20concernente%20lo%20sgravio%20fiscale%20dei%20dividendi%20svizzeri%20da%20partecipazioni%20determinanti%E2%80%A6.md) | Ordinanza del 22 dicembre 2004 concernente lo sgravio fiscale dei dividendi svizzeri da partecipazioni determinanti di società straniere |  | 2005-01-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
+| [672.911.81](672.911.81%20Ordinanza%20concernente%20la%20convenzione%20svizzero-sudafricana%20di%20doppia%20imposizione.md) | Ordinanza del 14 novembre 2007 concernente la convenzione svizzero-sudafricana di doppia imposizione |  | 2009-01-27 | 2009-01-27 ([RU 2009 867](https://fedlex.data.admin.ch/eli/oc/2009/146)) |
 | [672.913.610](672.913.610%20Ordinanza%20concernente%20la%20convenzione%20germano-svizzera%20di%20doppia%20imposizione.md) | Ordinanza del 30 aprile 2003 concernente la convenzione germano-svizzera di doppia imposizione |  | 2003-07-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [672.916.31](672.916.31%20Ordinanza%20sulla%20convenzione%20con%20la%20Repubblica%20d%27Austria%20intesa%20a%20evitare%E2%80%A6%20%28Imposizione%20dei%20confinanti%29.md) | Ordinanza del 18 dicembre 1974 sulla convenzione tra la Confederazione Svizzera e la Repubblica d'Austria intesa a evitare i casi di doppia imposizione in materia d'imposta sul reddito e sulla sostanza (Imposizione dei confinanti) |  | 1975-01-01 | 1975-01-01 ([RU 1974 2131](https://fedlex.data.admin.ch/eli/oc/1974/2131_2131_2131)) |
 | [672.931.41](672.931.41%20Ordinanza%20sulla%20convenzione%20di%20doppia%20imposizione%20con%E2%80%A6%20%28Imposta%20sul%20reddito%20e%20sulla%20sostanza%29.md) | Ordinanza del 18 dicembre 1974 sulla convenzione di doppia imposizione tra la Svizzera e la Danimarca (Imposta sul reddito e sulla sostanza) |  | 1975-01-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
