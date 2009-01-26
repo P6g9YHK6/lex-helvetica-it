@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 85](https://img.shields.io/badge/Atti-85-A3261F)
+![Atti: 86](https://img.shields.io/badge/Atti-86-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.672.911.82](0.672.911.82%20Convenzione%20con%20la%20Repubblica%20del%20Sudafrica%20intesa%20a%20evitare%20la%20doppia%20imposizione%E2%80%A6%20%28con%20prot.%29.md) | Convenzione dell' 8 maggio 2007 tra la Confederazione Svizzera e la Repubblica del Sudafrica intesa a evitare la doppia imposizione in materia di imposte sul reddito (con prot.) |  | 2009-01-27 | 2009-01-27 ([RU 2009 991](https://fedlex.data.admin.ch/eli/oc/2009/152)) |
 | [0.672.912.31](0.672.912.31%20Convenzione%20con%20la%20Repubblica%20di%20Albania%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%E2%80%A6%20%28con%20prot.%29.md) | Convenzione del 12 novembre 1999 tra la Confederazione Svizzera e la Repubblica di Albania per evitare le doppie imposizioni in materia d'imposte sul reddito e sul patrimonio (con prot.) |  | 2000-12-21 | 2000-12-21 ([RU 2001 2518](https://fedlex.data.admin.ch/eli/oc/2001/375)) |
 | [0.672.913.61](0.672.913.61%20Convenzione%20con%20la%20Repubblica%20federale%20di%20Germania%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%E2%80%A6%20%281978%29.md) | Convenzione del 30 novembre 1978 tra la Confederazione Svizzera e la Repubblica federale di Germania per evitare le doppie imposizioni in materia di imposte sulle successioni |  | 1980-09-28 | 1980-09-28 ([RU 1980 1416](https://fedlex.data.admin.ch/eli/oc/1980/1416_1416_1416)) |
 | [0.672.913.62](0.672.913.62%20Convenzione%20con%20la%20Repubblica%20federale%20di%20Germania%20per%20evitare%20la%20doppia%20imposizione%20in%20materia%E2%80%A6%20%281971%29.md) | Convenzione dell'11 agosto 1971 tra la Confederazione Svizzera e la Repubblica federale di Germania per evitare la doppia imposizione in materia di imposte sul reddito e sulla sostanza (con scambio di lettere, di note, protocolli e acc. amichevole) |  | 1972-12-29 | 2003-03-24 ([RU 2003 2530](https://fedlex.data.admin.ch/eli/oc/2003/387)) |
