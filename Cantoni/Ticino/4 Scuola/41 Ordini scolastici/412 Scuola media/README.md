@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [412.100](412.100%20Legge%20sulla%20scuola%20media.md) | Legge sulla scuola media |  | 2005-12-17 | 2005-12-17 |
+| [412.100](412.100%20Legge%20sulla%20scuola%20media.md) | Legge sulla scuola media |  | 2005-12-17 | 2009-01-27 |
 | [412.110](412.110%20Regolamento%20della%20scuola%20media.md) | Regolamento della scuola media |  | 2006-08-01 | 2007-09-01 |
