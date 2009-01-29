@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -29,3 +29,4 @@
 | [0.362.380.013](0.362.380.013%20Scambio%20di%20note%20con%20la%20Comunit%C3%A0%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 24 ottobre 2008 tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 296/2008 del Parlamento europeo e del Consiglio, dell'11 marzo 2008, che modifica il codice frontiere Schengen (Sviluppo dell'acquis di Schengen) |  | 2008-10-24 | 2008-10-24 ([RU 2008 5639](https://fedlex.data.admin.ch/eli/oc/2008/783)) |
 | [0.362.380.014](0.362.380.014%20Scambio%20di%20note%20con%20Comunit%C3%A0%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 19 dicembre 2008 tra la Svizzera e Comunità europea concernente il recepimento della decisione 2008/859/CE del Consiglio, del 4 novembre 2008, che modifica l'allegato 3, parte I, dell'Istruzione consolare comune relativamente all'obbligo del visto aeroportuale per i cittadini di paesi terzi (Sviluppo dell'acquis di Schengen) |  | 2008-12-19 | 2008-12-19 ([RU 2009 289](https://fedlex.data.admin.ch/eli/oc/2009/49)) |
 | [0.362.380.015](0.362.380.015%20Scambio%20di%20note%20con%20la%20Comunit%C3%A0%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 14 gennaio 2009 tra la Svizzera e la Comunità europea concernente il recepimento della decisione del Consiglio 2008/905/CE del 27 novembre 2008 che modifica l'allegato 13 dell'Istruzione consolare comune relativamente alle modalità del visto adesivo (Sviluppo dell'acquis di Schengen) |  | 2009-01-14 | 2009-01-14 ([RU 2009 511](https://fedlex.data.admin.ch/eli/oc/2009/91)) |
+| [0.362.380.018](0.362.380.018%20Scambio%20di%20note%20con%20la%20Comunit%C3%A0%20europea%20relativo%20al%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 28 marzo 2008 tra la Svizzera e la Comunità europea relativo al recepimento del regolamento (CE) n. 2007/2004 del 26 ottobre 2004 che istituisce FRONTEX (Sviluppo dell'acquis di Schengen) |  | 2009-01-30 | 2009-01-30 ([RU 2009 4583](https://fedlex.data.admin.ch/eli/oc/2009/543)) |
