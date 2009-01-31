@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 99](https://img.shields.io/badge/Atti-99-A3261F)
+![Atti: 100](https://img.shields.io/badge/Atti-100-A3261F)
 
 ## Atti
 
@@ -96,6 +96,7 @@
 | [412.101.220.95](412.101.220.95%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alle%20attivit%C3%A0%20agricole-Addetto%20alle%E2%80%A6%20%28CFP%29.md) | Ordinanza sulla formazione professionale di base Addetta alle attività agricole/Addetto alle attività agricole con certificato federale di formazione pratica (CFP) |  | 2009-01-01 | 2009-01-01 ([RU 2008 5961](https://fedlex.data.admin.ch/eli/oc/2008/823)) |
 | [412.101.220.96](412.101.220.96%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Operatrice%20sociosanitaria-operatore%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Operatrice sociosanitaria/operatore sociosanitario con attestato federale di capacità (AFC) |  | 2009-01-01 | 2009-01-01 ([RU 2008 5963](https://fedlex.data.admin.ch/eli/oc/2008/824)) |
 | [412.101.220.97](412.101.220.97%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alla%20lavorazione%20di%20materie%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 24 novembre 2008 sulla formazione professionale di base Addetta alla lavorazione di materie sintetiche/Addetto alla lavorazione di materie sintetiche con certificato federale di formazione pratica (CFP) |  | 2009-01-01 | 2009-01-01 ([RU 2008 6435](https://fedlex.data.admin.ch/eli/oc/2008/871)) |
+| [412.101.220.98](412.101.220.98%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Scultrice%20su%20legno-Scultore%20su%20legno%20con%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Scultrice su legno/Scultore su legno con attestato federale di capacità (AFC) |  | 2009-02-01 | 2009-02-01 ([RU 2009 237](https://fedlex.data.admin.ch/eli/oc/2009/40)) |
 | [412.101.221.00](412.101.221.00%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Intrecciatrice-Intrecciatore%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Intrecciatrice/Intrecciatore con attestato federale di capacità (AFC) |  | 2009-01-01 | 2009-01-01 ([RU 2009 369](https://fedlex.data.admin.ch/eli/oc/2009/65)) |
 | [412.101.221.01](412.101.221.01%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Bottaia-Bottaio%20con%20attestato%20federale%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Bottaia/Bottaio con attestato federale di capacità (AFC) |  | 2009-01-01 | 2009-01-01 ([RU 2009 371](https://fedlex.data.admin.ch/eli/oc/2009/66)) |
 | [412.101.221.03](412.101.221.03%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Tecnologa%20di%20stampa-Tecnologo%20di%20stampa%20con%E2%80%A6%20%28EFZ%29.md) | Ordinanza sulla formazione professionale di base Tecnologa di stampa/Tecnologo di stampa con attestato federale di capacità (EFZ) | EFZ | 2009-01-01 | 2009-01-01 ([RU 2009 375](https://fedlex.data.admin.ch/eli/oc/2009/68)) |
