@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 86](https://img.shields.io/badge/Atti-86-A3261F)
+![Atti: 87](https://img.shields.io/badge/Atti-87-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.672.911.82](0.672.911.82%20Convenzione%20con%20la%20Repubblica%20del%20Sudafrica%20intesa%20a%20evitare%20la%20doppia%20imposizione%E2%80%A6%20%28con%20prot.%29.md) | Convenzione dell' 8 maggio 2007 tra la Confederazione Svizzera e la Repubblica del Sudafrica intesa a evitare la doppia imposizione in materia di imposte sul reddito (con prot.) |  | 2009-01-27 | 2009-01-27 ([RU 2009 991](https://fedlex.data.admin.ch/eli/oc/2009/152)) |
 | [0.672.912.31](0.672.912.31%20Convenzione%20con%20la%20Repubblica%20di%20Albania%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%E2%80%A6%20%28con%20prot.%29.md) | Convenzione del 12 novembre 1999 tra la Confederazione Svizzera e la Repubblica di Albania per evitare le doppie imposizioni in materia d'imposte sul reddito e sul patrimonio (con prot.) |  | 2000-12-21 | 2000-12-21 ([RU 2001 2518](https://fedlex.data.admin.ch/eli/oc/2001/375)) |
+| [0.672.912.71](0.672.912.71%20Convenzione%20con%20la%20Repubblica%20Algerina%20Democratica%20e%20Popolare%20intesa%20a%20evitare%20la%20doppia%E2%80%A6%20%28con%20prot.%29.md) | Convenzione del 3 giugno 2006 tra la Confederazione Svizzera e la Repubblica Algerina Democratica e Popolare intesa a evitare la doppia imposizione in materia di imposte sul reddito e sul patrimonio (con prot.) |  | 2009-02-09 | 2009-02-09 ([RU 2009 1713](https://fedlex.data.admin.ch/eli/oc/2009/254)) |
 | [0.672.913.61](0.672.913.61%20Convenzione%20con%20la%20Repubblica%20federale%20di%20Germania%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%E2%80%A6%20%281978%29.md) | Convenzione del 30 novembre 1978 tra la Confederazione Svizzera e la Repubblica federale di Germania per evitare le doppie imposizioni in materia di imposte sulle successioni |  | 1980-09-28 | 1980-09-28 ([RU 1980 1416](https://fedlex.data.admin.ch/eli/oc/1980/1416_1416_1416)) |
 | [0.672.913.62](0.672.913.62%20Convenzione%20con%20la%20Repubblica%20federale%20di%20Germania%20per%20evitare%20la%20doppia%20imposizione%20in%20materia%E2%80%A6%20%281971%29.md) | Convenzione dell'11 agosto 1971 tra la Confederazione Svizzera e la Repubblica federale di Germania per evitare la doppia imposizione in materia di imposte sul reddito e sulla sostanza (con scambio di lettere, di note, protocolli e acc. amichevole) |  | 1972-12-29 | 2003-03-24 ([RU 2003 2530](https://fedlex.data.admin.ch/eli/oc/2003/387)) |
 | [0.672.914.95](0.672.914.95%20Accordo%20con%20il%20Governo%20del%20Regno%20d%27Arabia%20Saudita%20per%20l%27esonero%20reciproco%20dalle%20imposte%20sulle%E2%80%A6%20%281999%29.md) | Accordo del 20 febbraio 1999 fra il Consiglio federale svizzero e il Governo del Regno d'Arabia Saudita per l'esonero reciproco dalle imposte sulle attività collegate al trasporto aereo internazionale |  | 2000-09-27 | 2000-09-27 ([RU 2001 2193](https://fedlex.data.admin.ch/eli/oc/2001/317)) |
