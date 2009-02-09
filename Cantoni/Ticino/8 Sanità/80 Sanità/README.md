@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Settori
 
@@ -13,3 +13,4 @@
 | [803](803%20Comitato%20etico/) | Comitato etico | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="803%20Comitato%20etico/803.150%20Regolamento%20del%20Comitato%20etico.md">803.150</a> Regolamento del Comitato etico</details> |
 | [805](805%20Servizi%20medici/) | Servizi medici | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="805%20Servizi%20medici/805.100%20Legge%20sul%20servizio%20medico%20nelle%20zone%20di%20montagna%20%28LMont.%29.md">805.100</a> Legge sul servizio medico nelle zone di montagna<br>📄 <a href="805%20Servizi%20medici/805.110%20Regolamento%20del%20Consiglio%20di%20Stato%20sul%20servizio%20medico%20nelle%20zone%20di%20montagna%20%28RMont%29.md">805.110</a> Regolamento del Consiglio di Stato sul servizio medico nelle zone di montagna<br>📄 <a href="805%20Servizi%20medici/805.210%20Decreto%20esecutivo%20concernente%20le%20tasse%20per%20decisioni%20amministrative%2C%20controlli%2C%20visite%20e%20ispezioni%E2%80%A6.md">805.210</a> Decreto esecutivo concernente le tasse per decisioni amministrative, controlli, visite e ispezioni previste dalla legislazione sanitaria federale e cantonale</details> |
 | [806](806%20Servizi%20psichiatrici/) | Servizi psichiatrici | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="806%20Servizi%20psichiatrici/806.100%20Legge%20sull%E2%80%99assistenza%20sociopsichiatrica%20%28LASP%29.md">806.100</a> Legge sull’assistenza sociopsichiatrica<br>📄 <a href="806%20Servizi%20psichiatrici/806.110%20Regolamento%20d%E2%80%99applicazione%20della%20legge%20sull%E2%80%99assistenza%20sociopsichiatrica.md">806.110</a> Regolamento d’applicazione della legge sull’assistenza sociopsichiatrica<br>📄 <a href="806%20Servizi%20psichiatrici/806.150%20Regolamento%20sull%E2%80%99uso%20della%20sala%20polivalente%20dell%E2%80%99Organizzazione%20sociopsichiatrica%20cantonale%E2%80%A6.md">806.150</a> Regolamento sull’uso della sala polivalente dell’Organizzazione sociopsichiatrica cantonale a Mendrisio</details> |
+| [809](809%20Convenzioni%20intercantonali/) | Convenzioni intercantonali | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="809%20Convenzioni%20intercantonali/809.100%20Convenzione%20intercantonale%20sulla%20medicina%20altamente%20specializzata.md">809.100</a> Convenzione intercantonale sulla medicina altamente specializzata</details> |
