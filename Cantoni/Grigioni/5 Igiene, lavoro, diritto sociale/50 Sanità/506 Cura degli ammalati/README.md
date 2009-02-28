@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [506.000](506.000%20Legge%20sulla%20promozione%20della%20cura%20degli%20ammalati%E2%80%A6%20%28Legge%20sulla%20cura%20degli%20ammalati%2C%20LCA%29.md) | Legge sulla promozione della cura degli ammalati e dell'assistenza alle persone anziane e bisognose di cure | Legge sulla cura degli ammalati, LCA | 2006-01-01 | 2008-01-01 |
+| [506.000](506.000%20Legge%20sulla%20promozione%20della%20cura%20degli%20ammalati%E2%80%A6%20%28Legge%20sulla%20cura%20degli%20ammalati%2C%20LCA%29.md) | Legge sulla promozione della cura degli ammalati e dell'assistenza alle persone anziane e bisognose di cure | Legge sulla cura degli ammalati, LCA | 2006-01-01 | 2009-03-01 |
 | [506.060](506.060%20Ordinanza%20della%20legge%20sulla%20promozione%20della%20cura%20degli%20ammalati%20e%20dell%27assistenza%20alle%20persone%E2%80%A6.md) | Ordinanza della legge sulla promozione della cura degli ammalati e dell'assistenza alle persone anziane e bisognose di cure | Ordinanza della legge sulla cura degli ammalati, OLCA | 2006-01-01 | 2009-01-01 |
 | [506.160](506.160%20Disposizioni%20esecutive%20sull%27organizzazione%20del%20servizio%20di%20salvataggio.md) | Disposizioni esecutive sull'organizzazione del servizio di salvataggio |  | 2005-01-01 | 2007-01-01 |
 | [506.700](506.700%20Ordinanza%20sulle%20condizioni%20d%27assunzione%20per%20i%20primari%20e%20i%20direttori%20medici%20negli%20ospedali%20aventi%E2%80%A6.md) | Ordinanza sulle condizioni d'assunzione per i primari e i direttori medici negli ospedali aventi diritto a sussidio nel Cantone dei Grigioni |  | 2004-01-01 | 2007-01-01 |
