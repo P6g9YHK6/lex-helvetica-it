@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [321.0](321.0%20Codice%20penale%20militare%20%28CPM%29.md) | Codice penale militare del 13 giugno 1927 (CPM) | CPM | 1928-01-01 | 2007-02-01 ([RU 2007 185](https://fedlex.data.admin.ch/eli/oc/2007/37)) |
+| [321.0](321.0%20Codice%20penale%20militare%20%28CPM%29.md) | Codice penale militare del 13 giugno 1927 (CPM) | CPM | 1928-01-01 | 2009-03-01 ([RU 2009 701](https://fedlex.data.admin.ch/eli/oc/2009/117)) |
