@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -16,8 +16,9 @@
 | [631.016](631.016%20Ordinanza%20del%20DFF%20concernente%20il%20traffico%20di%20perfezionamento.md) | Ordinanza del DFF del 4 aprile 2007 concernente il traffico di perfezionamento |  | 2007-05-01 | 2007-05-01 ([RU 2007 1687](https://fedlex.data.admin.ch/eli/oc/2007/254)) |
 | [631.035](631.035%20Ordinanza%20sugli%20emolumenti%20dell%E2%80%99Amministrazione%20federale%20delle%20dogane.md) | Ordinanza sugli emolumenti dell’Amministrazione federale delle dogane |  | 2007-05-01 | 2008-07-01 ([RU 2008 583](https://fedlex.data.admin.ch/eli/oc/2008/133)) |
 | [631.051](631.051%20Ordinanza%20sulla%20Cassa%20di%20previdenza%20del%20personale%20delle%20dogane.md) | Ordinanza del 18 ottobre 2006 sulla Cassa di previdenza del personale delle dogane |  | 2007-05-01 | 2007-05-01 ([RU 2007 1705](https://fedlex.data.admin.ch/eli/oc/2007/256)) |
+| [631.052](631.052%20Ordinanza%20concernente%20il%20controllo%20dei%20movimenti%20transfrontalieri%20di%20liquidit%C3%A0.md) | Ordinanza dell' 11 febbraio 2009 concernente il controllo dei movimenti transfrontalieri di liquidità |  | 2009-03-01 | 2009-03-01 ([RU 2009 709](https://fedlex.data.admin.ch/eli/oc/2009/118)) |
 | [631.053](631.053%20Ordinanza%20sull%E2%80%99impiego%20di%20telecamere%2C%20videoregistratori%20e%20altri%20apparecchi%20di%20sorveglianza%20da%20parte%E2%80%A6.md) | Ordinanza sull’impiego di telecamere, videoregistratori e altri apparecchi di sorveglianza da parte dell’Amministrazione federale delle dogane |  | 2007-05-01 | 2007-05-01 ([RU 2007 1711](https://fedlex.data.admin.ch/eli/oc/2007/257)) |
-| [631.061](631.061%20Ordinanza%20sul%20trattamento%20dei%20dati%20personali%20nell%27Amministrazione%20federale%20delle%20dogane%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 4 aprile 2007 sul trattamento dei dati personali nell'Amministrazione federale delle dogane (Ordinanza sul trattamento dei dati nell'AFD) |  | 2007-05-01 | 2008-07-01 ([RU 2008 583](https://fedlex.data.admin.ch/eli/oc/2008/133)) |
+| [631.061](631.061%20Ordinanza%20sul%20trattamento%20dei%20dati%20personali%20nell%27Amministrazione%20federale%20delle%20dogane%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 4 aprile 2007 sul trattamento dei dati personali nell'Amministrazione federale delle dogane (Ordinanza sul trattamento dei dati nell'AFD) |  | 2007-05-01 | 2009-03-01 ([RU 2009 709](https://fedlex.data.admin.ch/eli/oc/2009/118)) |
 | [631.09](631.09%20Ordinanza%20sulle%20competenze%20penali%20dell%27Amministrazione%20federale%20delle%20dogane.md) | Ordinanza del 4 aprile 2007 sulle competenze penali dell'Amministrazione federale delle dogane |  | 2007-05-01 | 2007-05-01 ([RU 2007 1793](https://fedlex.data.admin.ch/eli/oc/2007/259)) |
 | [631.144.0](631.144.0%20Ordinanza%20concernente%20i%20privilegi%20doganali%20delle%20missioni%20diplomatiche%20a%20Berna%20e%20dei%20posti%20consolari%E2%80%A6.md) | Ordinanza del 23 agosto 1989 concernente i privilegi doganali delle missioni diplomatiche a Berna e dei posti consolari in Svizzera |  | 1990-01-01 | 2007-05-01 ([RU 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
 | [631.145.0](631.145.0%20Ordinanza%20concernente%20i%20privilegi%20doganali%20delle%20organizzazioni%20internazionali%2C%20degli%20Stati%20nelle%E2%80%A6.md) | Ordinanza del 13 novembre 1985 concernente i privilegi doganali delle organizzazioni internazionali, degli Stati nelle loro relazioni con tali organizzazioni e delle missioni speciali di Stati esteri |  | 1985-12-01 | 2008-01-01 ([RU 2007 6657](https://fedlex.data.admin.ch/eli/oc/2007/861)) |
