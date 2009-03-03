@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.111](0.111%20Convenzione%20di%20Vienna%20sul%20diritto%20dei%20trattati%20%28con.%20All.%29.md) | Convenzione di Vienna del 23 maggio 1969 sul diritto dei trattati (con. All.) |  | 1990-06-06 | 2006-01-26 ([RU 2006 1147](https://fedlex.data.admin.ch/eli/oc/2006/204)) |
+| [0.111](0.111%20Convenzione%20di%20Vienna%20sul%20diritto%20dei%20trattati%20%28con.%20All.%29.md) | Convenzione di Vienna del 23 maggio 1969 sul diritto dei trattati (con. All.) |  | 1990-06-06 | 2009-03-04 ([RU 2009 1293](https://fedlex.data.admin.ch/eli/oc/2009/208)) |
