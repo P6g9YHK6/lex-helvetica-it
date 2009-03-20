@@ -3,30 +3,31 @@ sr: "843"
 title: "Legge federale del 4 ottobre 1974 che promuove la costruzione d'abitazioni e l'accesso alla loro proprietà (LCAP)"
 short: "LCAP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20080801/it"
-version_date: "2008-08-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20090321/it"
+version_date: "2009-03-21"
 type: "Legge federale"
 adopted: "1974-10-04"
 in_force_since: "1975-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Legge federale che promuove la costruzione d’abitazioni e l’accesso alla loro proprietà 
+# Legge federale che promuove la costruzione d’abitazioni e l’accesso alla loro proprietà
 
-## (LCAP)[^lcap_1-1]
+(LCAP)[^preface-1]
 
-del 4 ottobre 1974 (Stato 1° agosto 2008)
+del 4 ottobre 1974 (Stato 21 marzo 2009)
+
+[^preface-1]: Abbreviazione introdotta dal n. I della LF dell’8 ott. 1999, in vigore dal 15 mar. 2000 ([RU **2000** 618](https://fedlex.data.admin.ch/eli/oc/2000/106)619; FF **1999** 2860).
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto l’articolo 34<sup>sexies</sup> della Costituzione federale[^lcap_1-2];[^lcap_1-3] visto il messaggio del Consiglio federale del 17 settembre 1973[^lcap_1-4],
+visto l’articolo 34<sup>sexies</sup> della Costituzione federale (Stato 21 marzo 2009)[^preamble-1];[^preamble-2] visto il messaggio del Consiglio federale del 17 settembre 1973[^preamble-3],
 
 decreta:
 
-[^lcap_1-1]: Abbreviazione introdotta dal n. I della LF dell’8 ott. 1999. in vigore dal 15 mar. 2000 (RU 2000 618 619; FF 1999 2860). 
-[^lcap_1-2]: [CS 1 3; RU 1972 1681]. Questa disposizione corrisponde ora all’art. 108 della Cost. federale del 18 apr. 1999 (RS 101). 
-[^lcap_1-3]: Nuovo testo giusta il n. I della LF dell’8 ott. 1999. in vigore dal 15 mar. 2000 (RU 2000 618 619; FF 1999 2860). 
-[^lcap_1-4]: FF 1973 II 533 
+[^preamble-1]: [CS **1** 3; [RU **1972** 1681](https://fedlex.data.admin.ch/eli/oc/1972/1481_1509_1681)]. Questa disposizione corrisponde ora all’art. 108 della Cost. federale del 18 apr. 1999 ([RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)).
+[^preamble-2]: Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 15 mar. 2000 ([RU **2000** 618](https://fedlex.data.admin.ch/eli/oc/2000/106)619; FF **1999** 2860).
+[^preamble-3]: [FF **1973** II 533](https://fedlex.data.admin.ch/eli/fga/1973/2_679_663_533)
 
 ## Introduzione
 
@@ -48,31 +49,33 @@ decreta:
 
 <sup>4</sup> La legge si applica a ostelli e ricoveri soltanto per quanto concerne l’urbanizzazione e la riservazione di terreni per la costruzione d’abitazioni nonché la ricerca sul mercato delle abitazioni, la ricerca edilizia e la razionalizzazione della costruzione.
 
-## Parte prima: Promovimento della costruzione di abitazioni in generale Titolo primo: Urbanizzazione e riservazione di terreni per la costruzione di abitazioni 
+## Parte prima: Promovimento della costruzione di abitazioni in generale
 
-### Art. 3 <a id="art-3"></a>
+### Titolo primo: Urbanizzazione e riservazione di terreni per la costruzione di abitazioni
 
-Rapporto con la pianificazione del territorio e la protezione dell’ambiente
+#### Art. 3 Rapporto con la pianificazione del territorio e la protezione dell’ambiente <a id="art-3"></a>
 
 La Confederazione promuove l’urbanizzazione di terreni edificabili adeguata alla pianificazione del territorio e alla protezione dell’ambiente. Essa prende conformemente alle disposizioni seguenti provvedimenti completivi per promuovere e garantire tale urbanizzazione come anche per procurare i terreni per la costruzione d’abitazioni e può prestare a tale scopo aiuti speciali.[^art_3-1]
 
-[^art_3-1]: Nuovo testo del per. 2 giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1). 
+[^art_3-1]: Nuovo testo del per. 2 giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 ([RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)).
 
-## Capitolo primo: Diritto disciplinante l’urbanizzazione Sezione 1. In generale 
+#### Capitolo primo: Diritto disciplinante l’urbanizzazione
 
-### Art. 4 Definizione <a id="art-4"></a>
+##### Sezione 1. In generale
+
+###### Art. 4 Definizione <a id="art-4"></a>
 
 <sup>1</sup> Per urbanizzazione generale si intende l’allacciamento di un territorio edificabile ai rami principali degli impianti di urbanizzazione segnatamente alle condotte dell’acqua, dell’approvvigionamento energetico e delle acque di rifiuto nonché a strade ed accessi che servono direttamente il territorio urbanizzabile.
 
 <sup>2</sup> L’urbanizzazione particolare comprende il raccordo dei singoli fondi ai rami principali degli impianti di urbanizzazione, nonché alle strade di quartiere aperte al pubblico e alle canalizzazioni pubbliche.
 
-### Art. 5 Obbligo d’urbanizzazione <a id="art-5"></a>
+###### Art. 5 Obbligo d’urbanizzazione <a id="art-5"></a>
 
 <sup>1</sup> L’urbanizzazione generale e quella particolare nelle zone edilizie destinate alla costruzione di abitazioni dev’essere eseguita conformemente al bisogno, in fasi adeguate, in un termine massimo di 10 a 15 anni.
 
 <sup>2</sup> Il diritto cantonale designa gli enti di diritto pubblico responsabili per l’urbanizzazione. Può affidare l’urbanizzazione generale ai proprietari e prevedere in tal caso l’esecuzione sussidiaria da parte degli enti di diritto pubblico.
 
-### Art. 6 Contributi d’urbanizzazione <a id="art-6"></a>
+###### Art. 6 Contributi d’urbanizzazione <a id="art-6"></a>
 
 <sup>1</sup> Gli enti di diritto pubblico competenti secondo il diritto cantonale, riscuotono dai proprietari dei fondi contributi, adeguati e esigibili entro breve tempo dopo l’ultimazione degli impianti, per i costi dell’urbanizzazione generale.
 
@@ -80,25 +83,25 @@ La Confederazione promuove l’urbanizzazione di terreni edificabili adeguata al
 
 <sup>3</sup> Il Consiglio federale emana disposizioni quadro, segnatamente riguardo all’ammontare ed all’esigibilità delle prestazioni contributive. Si deve tener conto dei casi di rigore e delle circostanze speciali.
 
-## Sezione 2. Raggruppamento di terreni da costruzione e correzione di confini 
+##### Sezione 2. Raggruppamento di terreni da costruzione e correzione di confini
 
-### Art. 7 Principio <a id="art-7"></a>
+###### Art. 7 Principio <a id="art-7"></a>
 
 Se l’urbanizzazione e l’edificazione di un territorio per la costruzione d’abitazioni o se il rinnovo di quartieri abitati sono resi difficili dall’inadeguatezza delle superfici dei fondi e dei rispettivi confini deve essere resa possibile un’edificazione razionale mediante riordinamento dei fondi secondo forma, superficie e fusione oppure mediante correzione dei confini.
 
-### Art. 8 Raggruppamento per l’urbanizzazione e per la ristrutturazione <a id="art-8"></a>
+###### Art. 8 Raggruppamento per l’urbanizzazione e per la ristrutturazione <a id="art-8"></a>
 
 <sup>1</sup> Il raggruppamento di fondi edificati e non edificati è avviato per decisione delle autorità cantonali competenti o della maggioranza dei proprietari interessati cui appartiene più della metà del territorio colpito.
 
 <sup>2</sup> I Cantoni possono affidare ai Comuni la facoltà di ordinare d’ufficio il raggruppamento; essi possono inoltre mitigare le esigenze cui è subordinata la decisione dei proprietari fondiari di avviare il raggruppamento.
 
-### Art. 9 Obbligo di costruire <a id="art-9"></a>
+###### Art. 9 Obbligo di costruire <a id="art-9"></a>
 
 <sup>1</sup> Se i rapporti di proprietà sono ridisciplinati conformemente all’articolo 8, l’assegnazione dei fondi può essere vincolata all’obbligo da parte del proprietario di edificarli entro un congruo termine oppure di metterli a disposizione per scopi utili all’edificazione (obbligo di costruire).
 
 <sup>2</sup> L’obbligo di costruire dev’essere menzionato a registro fondiario.
 
-### Art. 10 Correzione dei confini <a id="art-10"></a>
+###### Art. 10 Correzione dei confini <a id="art-10"></a>
 
 <sup>1</sup> Se l’edificazione razionale di un fondo o di un gruppo di fondi è resa difficile o impossibile dallo sfavorevole tracciato dei confini, i proprietari interessati possono esigere, per la correzione dei confini, la collaborazione dei proprietari dei fondi confinanti.
 
@@ -106,53 +109,55 @@ Se l’urbanizzazione e l’edificazione di un territorio per la costruzione d�
 
 <sup>3</sup> I Cantoni possono ordinare d’ufficio l’esecuzione di correzioni del confine. Essi possono delegare tale facoltà ai Comuni.
 
-### Art. 11 Competenza e procedura <a id="art-11"></a>
+###### Art. 11 Competenza e procedura <a id="art-11"></a>
 
 <sup>1</sup> Il diritto cantonale disciplina la competenza e la procedura come anche, nell’ambito del diritto federale, i principi materiali per il raggruppamento di terreni da costruzione e la correzione dei confini. Esso assicura segnatamente l’esecuzione dell’obbligo di costruire e ne disciplina la protezione giuridica.
 
 <sup>2</sup> Per il raggruppamento di terreni da costruzione e la correzione di confini secondo gli articoli 8 a 10 non possono essere riscosse tasse di mutazione o contributi analoghi.
 
-## Capitolo secondo: Aiuto all’urbanizzazione Sezione 1. Genere 
+#### Capitolo secondo: Aiuto all’urbanizzazione
 
-### Art. 12 <a id="art-12"></a>
+##### Sezione 1. Genere
+
+###### Art. 12 <a id="art-12"></a>
 
 Per mutui intesi all’urbanizzazione di terreno edilizio, la Confederazione può fare da mediatore o da fideiussore verso enti di diritto pubblico, nonché imprenditori e organizzazioni che si occupano della costruzione d’abitazioni.[^art_12-1] Essa può, se il finanziamento è reso difficile dalla rarefazione di mezzi sul mercato dei capitali, accordare direttamente mutui.
 
-[^art_12-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1). 
+[^art_12-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 ([RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)).
 
-## Sezione 2. Entità
+##### Sezione 2. Entità
 
-### Art. 13 <a id="art-13"></a>
+###### Art. 13 <a id="art-13"></a>
 
 <sup>1</sup> L’aiuto della Confederazione si estende ai costi dell’urbanizzazione generale.
 
 <sup>2</sup> L’aiuto della Confederazione ai costi dell’urbanizzazione particolare è dato soltanto se e in quanto il terreno urbanizzabile con l’aiuto pubblico sia destinato alla costruzione di abitazioni a buon mercato.
 
-## Sezione 3. Presupposti, condizioni e oneri
+##### Sezione 3. Presupposti, condizioni e oneri
 
-### Art. 14 Pianificazione del territorio <a id="art-14"></a>
+###### Art. 14 Pianificazione del territorio <a id="art-14"></a>
 
 Gli impianti d’urbanizzazione per la cui realizzazione è chiesto l’aiuto della Confederazione devono essere rispondenti ai piani direttori e piani di utilizzazione.
 
-### Art. 15 Contributi <a id="art-15"></a>
+###### Art. 15 Contributi <a id="art-15"></a>
 
-L’aiuto della Confederazione presuppone che per le spese di urbanizzazione i pro-prietari siano tenuti a versare, conformemente all’articolo 6 della presente legge, contributi adeguati e esigibili entro breve tempo dopo l’ultimazione degli impianti.
+L’aiuto della Confederazione presuppone che per le spese di urbanizzazione i proprietari siano tenuti a versare, conformemente all’articolo 6 della presente legge, contributi adeguati e esigibili entro breve tempo dopo l’ultimazione degli impianti.
 
-### Art. 16 Condizioni e oneri nel caso singolo <a id="art-16"></a>
+###### Art. 16 Condizioni e oneri nel caso singolo <a id="art-16"></a>
 
 <sup>1</sup> Per tutelare la finalità dell’aiuto, le autorità federali competenti possono stabilire condizioni e oneri quali una sistemazione razionale dei fondi, misure garantenti, entro un termine adeguato, l’urbanizzazione particolare e l’edificazione.
 
 <sup>2</sup> Gli impianti d’urbanizzazione conformi ai piani esecutori di sistemazione regionale e locale sono considerati razionali a tenore del capoverso 1.
 
-## Sezione 4. Mutui
+##### Sezione 4. Mutui
 
-### Art. 17 Entità <a id="art-17"></a>
+###### Art. 17 Entità <a id="art-17"></a>
 
 <sup>1</sup> I mutui ammontano di norma al 100 per cento dei costi che entrano in considerazione per l’aiuto della Confederazione.
 
 <sup>2</sup> Nello stabilirne l’entità vanno considerati i contributi forniti da Confederazione, Cantoni o terzi fino al momento del pagamento del mutuo.
 
-### Art. 18 Ammortamento e interessi <a id="art-18"></a>
+###### Art. 18 Ammortamento e interessi <a id="art-18"></a>
 
 <sup>1</sup> Il mutuo deve essere rimborsato entro 20 anni, eccezionalmente 25 al massimo dal pagamento.
 
@@ -160,25 +165,23 @@ L’aiuto della Confederazione presuppone che per le spese di urbanizzazione i p
 
 <sup>3</sup> Il Consiglio federale disciplina i particolari.
 
-### Art. 19 Mutui di terzi e fideiussione <a id="art-19"></a>
+###### Art. 19 Mutui di terzi e fideiussione <a id="art-19"></a>
 
 I mutui mediati dalla Confederazione o garantiti da una fideiussione sono equiparati riguardo all’interesse e all’ammortamento a quelli federali diretti. Un’eventuale differenza d’interesse è sopportata dalla Confederazione. Per quanto necessario, la Confederazione anticipa gli ammortamenti.
 
-### Art. 20 Disposizioni cautelative <a id="art-20"></a>
+###### Art. 20 Disposizioni cautelative <a id="art-20"></a>
 
 L’inosservanza dei presupposti generali, nonché delle condizioni e oneri speciali, determina l’obbligo di rimunerare i mutui al saggio d’interesse usualmente praticato sul mercato. Per le agevolazioni di interesse ottenute abusivamente dev’essere versata la corrispondente differenza. L’ufficio federale competente può inoltre ridurre la durata del mutuo e ordinarne il rimborso completo o parziale.
 
-## Capitolo terzo: Acquisto di terreni di riserva
+#### Capitolo terzo: Acquisto di terreni di riserva
 
-### Art. 21[^art_21-1] <a id="art-21"></a>
-
-In generale
+##### Art. 21[^art_21-1] In generale <a id="art-21"></a>
 
 La Confederazione può promuovere l’acquisto di terreni di riserva per la costruzione d’abitazioni.
 
-[^art_21-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi. in vigore dal 1° apr. 1991 (RS 616.1). 
+[^art_21-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi. in vigore dal 1° apr. 1991 ([RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)).
 
-### Art. 22 Genere e portata <a id="art-22"></a>
+##### Art. 22 Genere e portata <a id="art-22"></a>
 
 <sup>1</sup> Per i mutui intesi all’acquisto di terreni di riserva, la Confederazione può fare da mediatore e da fideiussore verso enti di diritto pubblico, nonché imprenditori e organizzazioni che si occupano della costruzione d’abitazioni di utilità pubblica.[^art_22-1] Essa può, se il finanziamento è reso difficile dalla rarefazione di mezzi sul mercato dei capitali, accordare direttamente mutui.
 
@@ -188,17 +191,17 @@ La Confederazione può promuovere l’acquisto di terreni di riserva per la cost
 
 <sup>4</sup> Il Consiglio federale stabilisce i presupposti generali dell’aiuto e definisce gli oneri e le condizioni cui può essere vincolato.
 
-[^art_22-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi. in vigore dal 1° apr. 1991 (RS 616.1). 
+[^art_22-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi. in vigore dal 1° apr. 1991 ([RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)).
 
-### Art. 23 Diritto di superficie <a id="art-23"></a>
+##### Art. 23 Diritto di superficie <a id="art-23"></a>
 
 L’aiuto della Confederazione per l’acquisto del terreno di riserva può essere concesso anche per l’anticipo dei canoni sul diritto di superficie in quanto:
 
-- il diritto di superficie sia concesso da un ente di diritto pubblico o da un’istituzione di utilità pubblica,
-- esso sia concesso al superficiario a condizioni dimostrabili come notevolmente a lui più vantaggiose dell’acquisto del terreno e
-- sia garantito che l’edificazione avvenga di regola entro 5 anni al massimo.
+- – il diritto di superficie sia concesso da un ente di diritto pubblico o da un’istituzione di utilità pubblica,
+- – esso sia concesso al superficiario a condizioni dimostrabili come notevolmente a lui più vantaggiose dell’acquisto del terreno e
+- – sia garantito che l’edificazione avvenga di regola entro 5 anni al massimo.
 
-### Art. 24 Provvedimenti cautelativi <a id="art-24"></a>
+##### Art. 24 Provvedimenti cautelativi <a id="art-24"></a>
 
 <sup>1</sup> Per la durata del mutuo o della fideiussione come anche per il decennio successivo, la Confederazione ha il diritto di prelazione sui fondi acquistati con il suo aiuto.
 
@@ -214,27 +217,31 @@ L’aiuto della Confederazione per l’acquisto del terreno di riserva può esse
 
 <sup>7</sup> Il Consiglio federale disciplina gli ulteriori particolari.
 
-## Titolo secondo: Ricerca sul mercato delle abitazioni, ricerca edilizia e razionalizzazione delle costruzioni Capitolo primo: Ricerca sul mercato delle abitazioni 
+### Titolo secondo: Ricerca sul mercato delle abitazioni, ricerca edilizia e razionalizzazione delle costruzioni
 
-### Art. 25 Principio <a id="art-25"></a>
+#### Capitolo primo: Ricerca sul mercato delle abitazioni
+
+##### Art. 25 Principio <a id="art-25"></a>
 
 <sup>1</sup> La Confederazione può promuovere la ricerca sul mercato delle abitazioni.[^art_25-1] Quest’ultima deve segnatamente migliorare la conoscenza delle condizioni di mercato, accertare le tendenze dell’offerta e della domanda e chiarire il bisogno di abitazione.
 
 <sup>2</sup> La Confederazione coordina l’attività di ricerca e i rilevamenti statistici.
 
-[^art_25-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1). 
+[^art_25-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 ([RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)).
 
-### Art. 26 Esecuzione <a id="art-26"></a>
+##### Art. 26 Esecuzione <a id="art-26"></a>
 
 In quanto la Confederazione non provveda da sé alla ricerca sul mercato delle abitazioni può affidare l’incarico a istituzioni competenti pubbliche e private e a specialisti oppure partecipare finanziariamente ai lavori di terzi.
 
-### Art. 27 Obbligo d’informare <a id="art-27"></a>
+##### Art. 27 Obbligo d’informare <a id="art-27"></a>
 
 Ognuno è tenuto a mettere a disposizione le indicazioni necessarie per la ricerca e i rilevamenti secondo l’articolo 25. Dev’essere serbato il segreto d’ufficio.
 
-## Capitolo secondo: Ricerca edilizia e razionalizzazione delle costruzioni Sezione 1. Principio 
+#### Capitolo secondo: Ricerca edilizia e razionalizzazione delle costruzioni
 
-### Art. 28 <a id="art-28"></a>
+##### Sezione 1. Principio
+
+###### Art. 28 <a id="art-28"></a>
 
 <sup>1</sup> La Confederazione può promuovere, soprattutto nell’interesse della razionalizzazione delle costruzioni, i lavori di ricerca e di sviluppo nel campo dell’edilizia.[^art_28-1] Essa coordina i lavori di ricerca e di sviluppo e provvede alla divulgazione dei risultati conseguiti.
 
@@ -242,30 +249,30 @@ Ognuno è tenuto a mettere a disposizione le indicazioni necessarie per la ricer
 
 <sup>3</sup> La Confederazione può promuovere l’applicazione di sistemi di costruzione e metodi di lavorazione razionali.
 
-[^art_28-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1). 
-[^art_28-2]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1). 
+[^art_28-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 ([RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)).
+[^art_28-2]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 ([RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)).
 
-## Sezione 2. Esecuzione
+##### Sezione 2. Esecuzione
 
-### Art. 29 Promovimento in generale <a id="art-29"></a>
+###### Art. 29 Promovimento in generale <a id="art-29"></a>
 
 <sup>1</sup> La Confederazione allestisce piani di ricerca e di sviluppo nonché ordini di priorità.
 
 <sup>2</sup> Il promovimento avviene mediante l’assegnazione di lavori di ricerca e di sviluppo a istituzioni competenti pubbliche o private, a specialisti oppure mediante la partecipazione finanziaria ai lavori di terzi.
 
-### Art. 30 Importanza della partecipazione <a id="art-30"></a>
+###### Art. 30 Importanza della partecipazione <a id="art-30"></a>
 
 La Confederazione partecipa di norma fino al 40 per cento dei costi di ricerca e di sviluppo, in quanto non conferisca mandati diretti.
 
-### Art. 31 Direttive sulla razionalizzazione della costruzione <a id="art-31"></a>
+###### Art. 31 Direttive sulla razionalizzazione della costruzione <a id="art-31"></a>
 
 <sup>1</sup> Il Consiglio federale emana direttive riguardanti la razionalizzazione della costruzione.
 
 <sup>2</sup> Esso tiene conto dello stato della ricerca e della tecnica, delle particolarità regionali, della conservazione dei luoghi e paesaggi, nonché del modo di vita della popolazione.
 
-## Sezione 3. Prescrizioni edilizie
+##### Sezione 3. Prescrizioni edilizie
 
-### Art. 32 <a id="art-32"></a>
+###### Art. 32 <a id="art-32"></a>
 
 <sup>1</sup> Il Consiglio federale emana per quanto necessario le prescrizioni legali indispensabili per la razionalizzazione della costruzione.
 
@@ -273,13 +280,13 @@ La Confederazione partecipa di norma fino al 40 per cento dei costi di ricerca e
 
 <sup>3</sup> I Cantoni e le organizzazioni interessate devono essere dapprima uditi.
 
-## Titolo terzo: Procacciamento dei capitali
+### Titolo terzo: Procacciamento dei capitali
 
-### Art. 33 Principio <a id="art-33"></a>
+#### Art. 33 Principio <a id="art-33"></a>
 
 Se non è garantito il finanziamento di un numero sufficiente d’abitazioni la Confederazione può assumersi la mediazione e la fideiussione di mutui. Essa può, se il finanziamento è reso difficile dalla rarefazione dei mezzi sul mercato dei capitali, accordare direttamente mutui.
 
-### Art. 34 Esecuzione <a id="art-34"></a>
+#### Art. 34 Esecuzione <a id="art-34"></a>
 
 <sup>1</sup> I mutui sono messi a disposizione degli istituti finanziari o degli enti di diritto pubblico e sono rimunerati al saggio d’interesse usualmente praticato sul mercato.
 
@@ -287,9 +294,11 @@ Se non è garantito il finanziamento di un numero sufficiente d’abitazioni la 
 
 <sup>3</sup> Esso stabilisce le condizioni alle quali i mezzi devono essere trasmessi ai richiedenti.
 
-## Parte seconda: Provvedimenti speciali per ridurre le pigioni (costruzione d’abitazioni d’utilità pubblica) Titolo primo: Principio 
+## Parte seconda: Provvedimenti speciali per ridurre le pigioni (costruzione d’abitazioni d’utilità pubblica)
 
-### Art. 35 <a id="art-35"></a>
+### Titolo primo: Principio
+
+#### Art. 35 <a id="art-35"></a>
 
 <sup>1</sup> La Confederazione sostiene, mediante provvedimenti appropriati secondo le disposizioni seguenti, la costruzione di abitazioni a pigione particolarmente vantaggiosa.
 
@@ -301,13 +310,13 @@ Se non è garantito il finanziamento di un numero sufficiente d’abitazioni la 
 
 <sup>3</sup> Il numero annuo delle abitazioni le cui pigioni sono destinate ad essere ridotte mediante l’aiuto federale è stabilito secondo i bisogni del mercato e i mezzi a disposizione.
 
-## Titolo secondo: Riduzione di base
+### Titolo secondo: Riduzione di base
 
-### Art. 36 Finanziamento <a id="art-36"></a>
+#### Art. 36 Finanziamento <a id="art-36"></a>
 
 Per attuare la riduzione di base la Confederazione assume la mediazione e la fideiussione di mutui da garantire con pegno immobiliare di norma in ragione del 90 per cento dei costi d’impianto ammissibili. Essa può, se il finanziamento è reso difficile dalla rarefazione dei mezzi sul mercato dei capitali, accordare direttamente mutui.
 
-### Art. 37 Anticipazioni <a id="art-37"></a>
+#### Art. 37 Anticipazioni <a id="art-37"></a>
 
 <sup>1</sup> Per coprire la differenza fra gli oneri dei proprietari e la pigione con riduzione di base, la Confederazione concede anticipazioni fruttifere d’interesse, rimborsabili e garantite da pegno immobiliare.
 
@@ -317,9 +326,9 @@ Per attuare la riduzione di base la Confederazione assume la mediazione e la fid
 
 <sup>4</sup> Le anticipazioni devono essere rimunerate al massimo all’interesse usuale per le ipoteche di secondo grado. Se il rimborso delle anticipazioni o il pagamento degli interessi non avvengono in tempo utile, è aggiunto un interesse di mora al tasso usualmente praticato sul mercato.[^art_37-1]
 
-[^art_37-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 1999. in vigore dal 15 mar. 2000 (RU 2000 618 619; FF 1999 2860). 
+[^art_37-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 15 mar. 2000 ([RU **2000** 618](https://fedlex.data.admin.ch/eli/oc/2000/106)619; FF **1999** 2860).
 
-### Art. 38 Spese di manutenzione e d’amministrazione; spese accessorie <a id="art-38"></a>
+#### Art. 38 Spese di manutenzione e d’amministrazione; spese accessorie <a id="art-38"></a>
 
 <sup>1</sup> Le spese di manutenzione e d’amministrazione devono essere adeguate all’evoluzione dei costi.
 
@@ -327,35 +336,37 @@ Per attuare la riduzione di base la Confederazione assume la mediazione e la fid
 
 <sup>3</sup> Il Consiglio federale disciplina i particolari.
 
-### Art. 39 Condizioni <a id="art-39"></a>
+#### Art. 39 Condizioni <a id="art-39"></a>
 
 L’aiuto al finanziamento residuo è concesso al proprietario che si obbliga a rimborsare i mutui secondo il piano di finanziamento e si assoggetta alla vigilanza sulle pigioni (art. 45).
 
-### Art. 40 Perdita di pigioni, modificazione del piano delle pigioni <a id="art-40"></a>
+#### Art. 40 Perdita di pigioni, modificazione del piano delle pigioni <a id="art-40"></a>
 
 <sup>1</sup> Se, in seguito a circostanze particolari, sorgono perdite di pigioni oppure il piano di quest’ultime è modificato in sfavore del proprietario, la Confederazione può concedere a quest’ultimo, per adempiere gli obblighi inerenti al piano di finanziamento e di ammortamento, ulteriori anticipazioni oppure, se le circostanze lo giustificano, contributi a fondo perso. Se necessario possono essere differiti i rimborsi di anticipazioni.
 
 <sup>2</sup> Le anticipazioni e gli interessi ancora dovuti dopo 30 anni sono condonati dalla Confederazione, sempre che:
 
-- a. a quel momento non ne sia esigibile il rimborso come previsto nel piano di finanziamento e di ammortamento; e
-- b. le anticipazioni e gli interessi esigibili siano stati pagati.[^art_40-1]
+a quel momento non ne sia esigibile il rimborso come previsto nel piano di finanziamento e di ammortamento; e
+
+le anticipazioni e gli interessi esigibili siano stati pagati.[^art_40-1]
 
 <sup>2bis</sup> Un condono prima dei 30 anni è possibile se le condizioni di mercato lo richiedono e se si possono ridurre o evitare perdite da fideiussioni o impegni debitori oppure in caso di realizzazione forzata di immobili.[^art_40-2]
 
+<sup>2ter</sup> Un condono prima dei 30 anni è pure possibile in caso di risanamento energetico sostanziale di edifici costruiti oltre 20 anni prima.[^art_40-3]
+
 <sup>3</sup> Il Consiglio federale disciplina i particolari.
 
-[^art_40-1]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 (RU 2003 3098 3099; FF 2002 2543). 
-[^art_40-2]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 (RU 2003 3098 3099; FF 2002 2543). 
+[^art_40-1]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 ([RU **2003** 3098](https://fedlex.data.admin.ch/eli/oc/2003/424)3099; [FF **2002** 2543](https://fedlex.data.admin.ch/eli/fga/2002/399)).
+[^art_40-2]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 ([RU **2003** 3098](https://fedlex.data.admin.ch/eli/oc/2003/424)3099; [FF **2002** 2543](https://fedlex.data.admin.ch/eli/fga/2002/399)).
+[^art_40-3]: Introdotto dal n. I della LF del 20 mar. 2009, in vigore dal 21 mar. 2009 con effetto sino al 31 dic. 2012 ([RU **2009** 1171](https://fedlex.data.admin.ch/eli/oc/2009/190); [FF **2009** 843](https://fedlex.data.admin.ch/eli/fga/2009/226)).
 
-### Art. 41 <a id="art-41"></a>
-
-Garanzia riguardante il differimento della riscossione dell’interesse sul capitale proprio
+#### Art. 41 Garanzia riguardante il differimento della riscossione dell’interesse sul capitale proprio <a id="art-41"></a>
 
 Ai proprietari di case che, per ridurre ulteriormente le pigioni, hanno differito la riscossione dell’interesse sul capitale proprio e, per motivi gravi sono costretti a vendere l’immobile o l’abitazione la Confederazione garantisce un prezzo di vendita corrispondente a quello cui essa potrebbe acquistare l’immobile o l’abitazione se esercitasse il diritto di compera e prelazione giusta l’articolo 50 capoverso 2. Il capitale proprio computabile è aumentato degli interessi differiti.
 
-## Titolo terzo: Riduzione suppletiva
+### Titolo terzo: Riduzione suppletiva
 
-### Art. 42 <a id="art-42"></a>
+#### Art. 42 <a id="art-42"></a>
 
 <sup>1</sup> La riduzione suppletiva consiste in un contributo annuo costante non rimborsabile versato dalla Confederazione.
 
@@ -365,29 +376,27 @@ Ai proprietari di case che, per ridurre ulteriormente le pigioni, hanno differit
 
 <sup>4</sup> Il Consiglio federale stabilisce le altre condizioni per la riduzione suppletiva.
 
-## Titolo quarto: Altre disposizioni
+### Titolo quarto: Altre disposizioni
 
-### Art. 43 Rinnovo di abitazioni <a id="art-43"></a>
+#### Art. 43 Rinnovo di abitazioni <a id="art-43"></a>
 
 Il Consiglio federale disciplina le condizioni per l’aiuto federale al rinnovo di abitazioni. Il costo complessivo non può superare quello di nuove abitazioni equiparabili.
 
-### Art. 44 Esigenze riguardanti i progetti <a id="art-44"></a>
+#### Art. 44 Esigenze riguardanti i progetti <a id="art-44"></a>
 
 I progetti devono essere rispondenti alle esigenze della pianificazione nazionale regionale e locale; alle prescrizioni minime riguardanti la grandezza e l’attrezzatura, come anche alle esigenze della razionalizzazione della costruzione; essi devono rispettare le vigenti limitazioni di costo dei terreni e dell’edilizia e tener conto del bisogno di abitazione esistente nella rispettiva regione, segnatamente comprendente abitazioni per anziani, invalidi, famiglie con prole numerosa e persone con possibilità limitate di guadagno.
 
-### Art. 45[^art_45-1] <a id="art-45"></a>
-
-Vigilanza sulle pigioni
+#### Art. 45[^art_45-1] Vigilanza sulle pigioni <a id="art-45"></a>
 
 <sup>1</sup> Le pigioni ridotte in virtù della presente legge soggiacciono a vigilanza ufficiale fino a completo rimborso delle anticipazioni federali e degli interessi, ma almeno durante 25 anni. È possibile porre fine anticipatamente alla vigilanza ufficiale al momento del condono delle anticipazioni e degli interessi (art. 40) o in presenza di un contratto d’annullamento di diritto pubblico.
 
 <sup>2</sup> Per tutta la durata della vigilanza ufficiale, le pigioni stabilite dalle autorità competenti possono essere modificate soltanto nell’ambito degli adeguamenti di pigione ordinati dal Consiglio federale.
 
-[^art_45-1]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 (RU 2003 3098 3099; FF 2002 2543). 
+[^art_45-1]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 ([RU **2003** 3098](https://fedlex.data.admin.ch/eli/oc/2003/424)3099; [FF **2002** 2543](https://fedlex.data.admin.ch/eli/fga/2002/399)).
 
-### Art. 46 Conservazione della destinazione <a id="art-46"></a>
+#### Art. 46 Conservazione della destinazione <a id="art-46"></a>
 
-<sup>1</sup> Le abitazioni costruite o rinnovate con l’aiuto dei provvedimenti speciali per la riduzione delle pigioni devono essere destinate soltanto all’abitazione fino a completo rimborso delle anticipazioni federali e degli interessi, almeno però durante 25 anni rispettivamente fino al momento del condono delle anticipazioni e degli interessi (art. 40). È possibile porre fine anticipatamente all’aiuto federale e all’obbligo di mantenimento della destinazione mediante un contratto d’annullamento di diritto pubblico dopo un periodo di 15 anni almeno dall’inizio dell’aiuto federale. La condizione è che a quel momento nessuna economia domestica abbia più diritto alla riduzione suppletiva II secondo l’ordinanza relativa alla legge federale del 30 novembre 1981[^art_46-1] che promuove la costruzione d’abitazioni e l’accesso alla loro pro-prietà, le anticipazioni e gli interessi siano stati rimborsati e la Confederazione sia stata liberata dalla fideiussione.[^art_46-2]
+<sup>1</sup> Le abitazioni costruite o rinnovate con l’aiuto dei provvedimenti speciali per la riduzione delle pigioni devono essere destinate soltanto all’abitazione fino a completo rimborso delle anticipazioni federali e degli interessi, almeno però durante 25 anni rispettivamente fino al momento del condono delle anticipazioni e degli interessi (art. 40). È possibile porre fine anticipatamente all’aiuto federale e all’obbligo di mantenimento della destinazione mediante un contratto d’annullamento di diritto pubblico dopo un periodo di 15 anni almeno dall’inizio dell’aiuto federale. La condizione è che a quel momento nessuna economia domestica abbia più diritto alla riduzione suppletiva II secondo l’ordinanza relativa alla legge federale del 30 novembre 1981[^art_46-1] che promuove la costruzione d’abitazioni e l’accesso alla loro proprietà, le anticipazioni e gli interessi siano stati rimborsati e la Confederazione sia stata liberata dalla fideiussione.[^art_46-2]
 
 <sup>2</sup> Al fine di garantire il divieto di distrazione dalla destinazione, la Confederazione ha il diritto legale di compera e di prelazione al prezzo di costo, fino al completo rimborso delle anticipazioni federali e degli interessi, almeno però durante 25 anni rispettivamente fino al momento del condono delle anticipazioni e degli interessi (art. 40).
 
@@ -397,8 +406,8 @@ Vigilanza sulle pigioni
 
 <sup>5</sup> Il Consiglio federale disciplina gli ulteriori particolari.
 
-[^art_46-1]: 843.1 
-[^art_46-2]: Secondo e terzo per. introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 (RU 2003 3098 3099; FF 2002 2543). 
+[^art_46-1]: **843.1**
+[^art_46-2]: Secondo e terzo per. introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 ([RU **2003** 3098](https://fedlex.data.admin.ch/eli/oc/2003/424)3099; [FF **2002** 2543](https://fedlex.data.admin.ch/eli/fga/2002/399)).
 
 ## Parte terza: Promovimento dell’accesso alla proprietà di abitazioni
 
@@ -410,7 +419,7 @@ Vigilanza sulle pigioni
 
 <sup>3</sup> Il promovimento presuppone da parte del proprietario, la prestazione di una garanzia adeguata contro i rischi inerenti al servizio degli interessi e all’ammortamento delle ipoteche di grado inferiore.
 
-[^art_47-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1). 
+[^art_47-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 ([RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)).
 
 ### Art. 48 Genere dell’aiuto <a id="art-48"></a>
 
@@ -434,7 +443,7 @@ Vigilanza sulle pigioni
 
 <sup>4</sup> Nel rimanente, il Consiglio federale disciplina i particolari, segnatamente definisce le condizioni cui deve essere permessa la libera alienazione.
 
-## Parte quarta: Misure di promovimento in favore di imprenditori e di organizzazioni della costruzione d’abitazioni di pubblica utilità 
+## Parte quarta: Misure di promovimento in favore di imprenditori e di organizzazioni della costruzione d’abitazioni di pubblica utilità
 
 ### Art. 51 In generale <a id="art-51"></a>
 
@@ -456,11 +465,11 @@ Il promovimento presuppone che gli imprenditori e le organizzazioni rispondano a
 
 <sup>3</sup> L’Assemblea federale può prevedere, mediante decreto federale semplice, che le prestazioni della Confederazione secondo l’articolo 37 siano addebitate direttamente al conto capitale.[^art_53-2]
 
-<sup>4</sup> Stanzia, a partire dal 2001, crediti di pagamento annui per il versamento delle anti-cipazioni relative alla riduzione di base.[^art_53-3]
+<sup>4</sup> Stanzia, a partire dal 2001, crediti di pagamento annui per il versamento delle anticipazioni relative alla riduzione di base.[^art_53-3]
 
-[^art_53-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1). 
-[^art_53-2]: Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 15 mar. 2000 (RU 2000 618 619; FF 1999 2860). 
-[^art_53-3]: Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 15 mar. 2000 (RU 2000 618 619; FF 1999 2860). 
+[^art_53-1]: Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 ([RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)).
+[^art_53-2]: Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 15 mar. 2000 ([RU **2000** 618](https://fedlex.data.admin.ch/eli/oc/2000/106)619; FF **1999** 2860).
+[^art_53-3]: Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 15 mar. 2000 ([RU **2000** 618](https://fedlex.data.admin.ch/eli/oc/2000/106)619; FF **1999** 2860).
 
 ### Art. 54 Ufficio federale per l’abitazione <a id="art-54"></a>
 
@@ -472,7 +481,7 @@ Il promovimento presuppone che gli imprenditori e le organizzazioni rispondano a
 
 ### Art. 55[^art_55-1] <a id="art-55"></a>
 
-[^art_55-1]: Abrogato dal n. II 47 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575). 
+[^art_55-1]: Abrogato dal n. II 47 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 ([RU **2008** 3437](https://fedlex.data.admin.ch/eli/oc/2008/447)3453; [FF **2007** 5575](https://fedlex.data.admin.ch/eli/fga/2007/885)).
 
 ### Art. 56 Competenza e procedura per le domande di aiuto creditizio <a id="art-56"></a>
 
@@ -500,14 +509,14 @@ Il diritto all’aiuto federale sorge soltanto con la decisione definitiva della
 
 ### Art. 59[^art_59-1] <a id="art-59"></a>
 
-[^art_59-1]: Abrogato dal n. 117 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32). 
+[^art_59-1]: Abrogato dal n. 117 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 ([RS **173.32**](https://fedlex.data.admin.ch/eli/cc/2006/352)).
 
 ### Art. 60 Diritto completivo <a id="art-60"></a>
 
-Le disposizioni del diritto civile (CC[^art_60-1] e CO[^art_60-2] si applicano a titolo suppletivo ai problemi non risolti dalla presente legge o dalle sue disposizioni esecutive e concernenti i rapporti giuridici tra Confederazione, richiedenti e terzi quali mutui, fideiussioni e costituzioni in pegno.
+Le disposizioni del diritto civile (CC[^art_60-1] e CO[^art_60-2]) si applicano a titolo suppletivo ai problemi non risolti dalla presente legge o dalle sue disposizioni esecutive e concernenti i rapporti giuridici tra Confederazione, richiedenti e terzi quali mutui, fideiussioni e costituzioni in pegno.
 
-[^art_60-1]: RS 210 
-[^art_60-2]: RS 220 
+[^art_60-1]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_60-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ## Parte sesta: Disposizioni finali
 
@@ -525,11 +534,9 @@ Le menzioni a registro fondiario previste dalla presente legge sono esenti da ta
 
 <sup>4</sup> Resta riservata l’applicazione dell’articolo 292 del Codice penale svizzero[^art_62-1].
 
-[^art_62-1]: RS 311.0 
+[^art_62-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
-### Art. 62a[^art_62a-1] <a id="art-62a"></a>
-
-Trattamento dei dati
+### Art. 62*a*[^art_62a-1] Trattamento dei dati <a id="art-62a"></a>
 
 <sup>1</sup> L’Ufficio federale gestisce un sistema d’informazione. Esso può contenere dati personali degni di particolare protezione concernenti la salute o misure d’assistenza sociale. I dati servono a esaminare il diritto all’aiuto federale.
 
@@ -539,7 +546,7 @@ Trattamento dei dati
 
 <sup>4</sup> Il Consiglio federale disciplina in particolare la gestione del sistema d’informazione, la responsabilità per il trattamento dei dati, le categorie di dati da rilevare e la loro durata di conservazione, il diritto di accesso e di trattamento e la sicurezza dei dati.
 
-[^art_62a-1]: Introdotto dal n. VII 2 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979). 
+[^art_62a-1]: Introdotto dal n. VII 2 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 ([RU **2000** 1891](https://fedlex.data.admin.ch/eli/oc/2000/293)1913; [FF **1999** 7979](https://fedlex.data.admin.ch/eli/fga/1999/1_9005_8381_7979)).
 
 ### Art. 63 Indicazioni fallaci <a id="art-63"></a>
 
@@ -567,10 +574,10 @@ Trattamento dei dati
 
 <sup>5</sup> Con l’entrata in vigore della legge del 21 marzo 2003[^art_65-3] sulla promozione dell’alloggio, l’aiuto federale è assegnato solo in base al nuovo diritto.[^art_65-4]
 
-[^art_65-1]: [RU 1966 449, 1970 891, 1973 448 1115, 1977 2249 I 622, 1991 362 II 415, 1992 288 all. n. 40. RU 2003 3083 art. 58 n. 1]. Vedi ora la L del 21 mar. 2003 sulla promozione dell’alloggio (RS 842). 
-[^art_65-2]: RS 700 
-[^art_65-3]: RS 842 
-[^art_65-4]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 (RU 2003 3098 3099; FF 2002 2543). 
+[^art_65-1]: [[RU **1966** 449](https://fedlex.data.admin.ch/eli/oc/1966/433_449_449), [**1970** 891](https://fedlex.data.admin.ch/eli/oc/1970/891_891_891), [**1973** 448](https://fedlex.data.admin.ch/eli/oc/1973/448_448_448)[1115](https://fedlex.data.admin.ch/eli/oc/1973/1116_1116_1115), [**1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)I 622, [**1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362)II 415, [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)all. n. 40. [RU **2003** 3083](https://fedlex.data.admin.ch/eli/oc/2003/423)art. 58 n. 1]. Vedi ora la L del 21 mar. 2003 sulla promozione dell’alloggio ([RS **842**](https://fedlex.data.admin.ch/eli/cc/2003/423))**.**
+[^art_65-2]: [RS **700**](https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573)
+[^art_65-3]: [RS **842**](https://fedlex.data.admin.ch/eli/cc/2003/423)
+[^art_65-4]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003 ([RU **2003** 3098](https://fedlex.data.admin.ch/eli/oc/2003/424)3099; [FF **2002** 2543](https://fedlex.data.admin.ch/eli/fga/2002/399)).
 
 ### Art. 66 Cooperazione dei Cantoni <a id="art-66"></a>
 
@@ -578,7 +585,7 @@ Trattamento dei dati
 
 <sup>2</sup> …[^art_66-1]
 
-[^art_66-1]: Abrogato dal n. II 416 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149). 
+[^art_66-1]: Abrogato dal n. II 416 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione ([RU **1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362); [FF **1988** II 1149](https://fedlex.data.admin.ch/eli/fga/1988/2_1333_1293_1149)).
 
 ### Art. 67 Esecuzione <a id="art-67"></a>
 
@@ -589,3 +596,7 @@ Il Consiglio federale è incaricato dell’esecuzione della presente legge. Esso
 <sup>1</sup> La presente legge soggiace al referendum facoltativo.
 
 <sup>2</sup> Il Consiglio federale stabilisce la data d’entrata in vigore.
+
+Data dell’entrata in vigore: 1° gennaio 1975[^art_68-1]
+
+[^art_68-1]: DCF del 10 mar. 1975 (RU **1975** 518).
