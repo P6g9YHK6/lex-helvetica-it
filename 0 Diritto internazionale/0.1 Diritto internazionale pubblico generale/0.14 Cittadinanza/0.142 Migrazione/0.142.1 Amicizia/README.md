@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 169](https://img.shields.io/badge/Atti-169-A3261F)
+![Atti: 170](https://img.shields.io/badge/Atti-170-A3261F)
 
 ## Settori
 
@@ -54,6 +54,7 @@
 | [0.142.112.142](0.142.112.142%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Bulgaria%20concernente%20la%20soppressione%20reciproca%E2%80%A6%20%282003%29.md) | Accordo del 30 ottobre 2003 tra il Consiglio federale svizzero e il Governo della Repubblica di Bulgaria concernente la soppressione reciproca dell'obbligo del visto (con allegato) |  | 2003-11-29 | 2003-11-29 ([RU 2004 757](https://fedlex.data.admin.ch/eli/oc/2004/78)) |
 | [0.142.112.142.1](0.142.112.142.1%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20di%20Bulgaria%E2%80%A6%20%281994%29.md) | Accordo del 18 luglio 1994 tra il Governo della Confederazione Svizzera e il Governo della Repubblica di Bulgaria sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico, di servizio o speciale |  | 1994-09-01 | 2003-11-29 ([RU 2004 757](https://fedlex.data.admin.ch/eli/oc/2004/78)) |
 | [0.142.112.147](0.142.112.147%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20di%20Bulgaria%E2%80%A6%20%281995%29.md) | Accordo del 5 aprile 1995 tra il Governo della Confederazione Svizzera e il Governo della Repubblica di Bulgaria relativo allo scambio di tirocinanti |  | 1995-07-10 | 2002-01-07 ([RU 2003 2500](https://fedlex.data.admin.ch/eli/oc/2003/376)) |
+| [0.142.112.149](0.142.112.149%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Bulgaria%20sulla%20riammissione%20di%20persone%20senza%E2%80%A6%20%28con%20prot.%29.md) | Accordo del 21 novembre 2008 tra il Consiglio federale svizzero e il Governo della Repubblica di Bulgaria sulla riammissione di persone senza soggiorno autorizzato (con prot.) |  | 2009-03-29 | 2009-03-29 ([RU 2009 2469](https://fedlex.data.admin.ch/eli/oc/2009/306)) |
 | [0.142.112.327](0.142.112.327%20Protocollo%20d%27intesa%20tra%20il%20Consiglio%20federale%20svizzero%2C%20da%20un%20lato%2C%20e%20il%20Ministero%20degli%20Affari%E2%80%A6%20%282007%29.md) | Protocollo d'intesa del 6 febbraio 2007 tra il Consiglio federale svizzero, da un lato, e il Ministero degli Affari esteri e del Commercio internazionale, del Canada, dall'altro, relativo a un programma di mobilità dei giovani |  | 2007-02-06 | 2007-02-06 ([RU 2007 705](https://fedlex.data.admin.ch/eli/oc/2007/140)) |
 | [0.142.112.452](0.142.112.452%20Scambio%20di%20lettere%20con%20il%20Cile%20concernente%20la%20soppressione%20reciproca%20dei%20visti%20%281948%29.md) | Scambio di lettere del 17 novembre 1948 tra la Svizzera e il Cile concernente la soppressione reciproca dei visti |  | 1949-01-01 | 1990-07-01 ([RU 1990 903](https://fedlex.data.admin.ch/eli/oc/1990/903_903_903)) |
 | [0.142.112.491](0.142.112.491%20Trattato%20di%20amicizia%20con%20la%20Repubblica%20della%20Cina%20%281918%29.md) | Trattato di amicizia del 13 giugno 1918 fra la Svizzera e la Repubblica della Cina |  | 1919-10-08 | 1919-10-08 ([RU 37 73](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
