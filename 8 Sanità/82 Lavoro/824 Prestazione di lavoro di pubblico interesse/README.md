@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -11,7 +11,6 @@
 | [824.0](824.0%20Legge%20federale%20sul%20servizio%20civile%20sostitutivo%20%28Legge%20sul%20servizio%20civile%2C%20LSC%29.md) | Legge federale del 6 ottobre 1995 sul servizio civile sostitutivo (Legge sul servizio civile, LSC) | LSC | 1996-10-01 | 2009-04-01 ([RU 2009 1093](https://fedlex.data.admin.ch/eli/oc/2009/172)) |
 | [824.01](824.01%20Ordinanza%20sul%20servizio%20civile%20%28OSCi%29.md) | Ordinanza dell'11 settembre 1996 sul servizio civile (OSCi) | OSCi | 1996-10-01 | 2009-04-01 ([RU 2009 1101](https://fedlex.data.admin.ch/eli/oc/2009/173)) |
 | [824.014](824.014%20Ordinanza%20del%20DFE%20sulle%20indennit%C3%A0%20ai%20membri%20delle%20commissioni%20del%20servizio%20civile.md) | Ordinanza del DFE del 22 dicembre 2003 sulle indennità ai membri delle commissioni del servizio civile |  | 2004-01-01 | 2008-05-01 ([RU 2008 1795](https://fedlex.data.admin.ch/eli/oc/2008/264)) |
-| [824.016](824.016%20Ordinanza%20sulla%20procedura%20d%27ammissione%20al%20servizio%20civile.md) | Ordinanza del 5 dicembre 2003 sulla procedura d'ammissione al servizio civile |  | 2004-01-01 | 2007-08-01 ([RU 2007 3467](https://fedlex.data.admin.ch/eli/oc/2007/426)) |
 | [824.091](824.091%20Ordinanza%20sulla%20delega%20a%20terzi%20di%20compiti%20esecutivi%20del%20servizio%20civile%20%28Ordinanza%20sulla%20delega%2C%20ODSC%29.md) | Ordinanza del 22 maggio 1996 sulla delega a terzi di compiti esecutivi del servizio civile (Ordinanza sulla delega, ODSC) | ODSC | 1996-06-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [824.095](824.095%20Ordinanza%20sul%20sistema%20d%27informazione%20del%20servizio%20civile.md) | Ordinanza del 30 giugno 2004 sul sistema d'informazione del servizio civile |  | 2004-09-01 | 2008-12-05 ([RU 2008 4943](https://fedlex.data.admin.ch/eli/oc/2008/694)) |
 | [824.11](824.11%20Ordinanza%20del%20DFE%20sulle%20prestazioni%20in%20denaro%20a%20favore%20delle%20persone%20che%20prestano%20servizio%20civile.md) | Ordinanza del DFE sulle prestazioni in denaro a favore delle persone che prestano servizio civile |  | 2004-05-01 | 2007-09-01 ([RU 2007 3783](https://fedlex.data.admin.ch/eli/oc/2007/491)) |
