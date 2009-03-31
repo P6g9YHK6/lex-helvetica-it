@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -18,6 +18,7 @@
 | [361.4](361.4%20Ordinanza%20sul%20Registro%20nazionale%20di%20polizia.md) | Ordinanza del 15 ottobre 2008 sul Registro nazionale di polizia |  | 2008-12-05 | 2009-01-01 ([RU 2008 6305](https://fedlex.data.admin.ch/eli/oc/2008/858)) |
 | [362](362%20Decreto%20federale%20che%20approva%20e%20traspone%20nel%20diritto%20svizzero%20gli%20accordi%20bilaterali%20con%20l%27UE%E2%80%A6.md) | Decreto federale del 17 dicembre 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l'UE per l'associazione della Svizzera alla normativa di Schengen e Dublino |  | 2008-03-01 | 2008-12-12 ([RU 2008 447](https://fedlex.data.admin.ch/eli/oc/2008/112)) |
 | [362.0](362.0%20Ordinanza%20sulla%20parte%20nazionale%20del%20Sistema%20d%27informazione%20di%20Schengen%20%28N-SIS%29%E2%80%A6%20%28Ordinanza%20N-SIS%29.md) | Ordinanza del 7 maggio 2008 sulla parte nazionale del Sistema d'informazione di Schengen (N-SIS) e sull'ufficio SIRENE (Ordinanza N-SIS) |  | 2008-06-01 | 2009-01-01 ([RU 2008 6305](https://fedlex.data.admin.ch/eli/oc/2008/858)) |
+| [362.1](362.1%20Convenzione%20tra%20la%20Confederazione%20e%20i%20Cantoni%20concernente%20la%20trasposizione%2C%20l%27applicazione%E2%80%A6.md) | Convenzione del 20 marzo 2009 tra la Confederazione e i Cantoni concernente la trasposizione, l'applicazione e lo sviluppo dell'acquis di Schengen e Dublino |  | 2009-04-01 | 2009-04-01 ([RU 2009 1139](https://fedlex.data.admin.ch/eli/oc/2009/185)) |
 | [363](363%20Legge%20federale%20sull%27utilizzo%20di%20profili%20del%20DNA%20nel%20procedimento%20penale%E2%80%A6%20%28Legge%20sui%20profili%20del%20DNA%29.md) | Legge federale del 20 giugno 2003 sull'utilizzo di profili del DNA nel procedimento penale e per l'identificazione di persone sconosciute o scomparse (Legge sui profili del DNA) |  | 2005-01-01 | 2005-01-01 ([RU 2004 5269](https://fedlex.data.admin.ch/eli/oc/2004/811)) |
 | [363.1](363.1%20Ordinanza%20sull%27utilizzo%20di%20profili%20del%20DNA%20nel%20procedimento%20penale%E2%80%A6%20%28Ordinanza%20sui%20profili%20del%20DNA%29.md) | Ordinanza del 3 dicembre 2004 sull'utilizzo di profili del DNA nel procedimento penale e per l'identificazione di persone sconosciute o scomparse (Ordinanza sui profili del DNA) |  | 2005-01-01 | 2008-12-05 ([RU 2008 4943](https://fedlex.data.admin.ch/eli/oc/2008/694)) |
 | [363.11](363.11%20Ordinanza%20del%20DFGP%20sulle%20prestazioni%20e%20le%20caratteristiche%20qualitative%20per%20i%20laboratori%20di%20analisi%E2%80%A6.md) | Ordinanza del DFGP del 29 giugno 2005 sulle prestazioni e le caratteristiche qualitative per i laboratori di analisi forense del DNA (Ordinanza del DFGP sui laboratori di analisi del DNA) |  | 2005-08-01 | 2005-08-01 ([RU 2005 3341](https://fedlex.data.admin.ch/eli/oc/2005/486)) |
