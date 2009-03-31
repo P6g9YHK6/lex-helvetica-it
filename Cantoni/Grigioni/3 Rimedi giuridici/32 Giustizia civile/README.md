@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [320.000](320.000%20Codice%20di%20procedura%20civile%20del%20Cantone%20dei%20Grigioni%20%28CPC%29.md) | Codice di procedura civile del Cantone dei Grigioni | CPC | 2006-07-01 | 2008-01-01 |
+| [320.000](320.000%20Codice%20di%20procedura%20civile%20del%20Cantone%20dei%20Grigioni%20%28CPC%29.md) | Codice di procedura civile del Cantone dei Grigioni | CPC | 2006-07-01 | 2009-04-01 |
 | [320.030](320.030%20Adesione%20del%20Cantone%20dei%20Grigioni%20al%20concordato%20sull%27esecuzione%20delle%20sentenze%20in%20materia%20civile.md) | Adesione del Cantone dei Grigioni al concordato sull'esecuzione delle sentenze in materia civile |  | 2005-11-01 | 2005-11-01 |
 | [320.035](320.035%20Concordato%20sull%27esecuzione%20delle%20sentenze%20in%20materia%20civile.md) | Concordato sull'esecuzione delle sentenze in materia civile |  | 1988-01-26 | 1988-01-26 |
 | [320.050](320.050%20Adesione%20del%20Cantone%20dei%20Grigioni%20al%20concordato%20sull%27arbitrato.md) | Adesione del Cantone dei Grigioni al concordato sull'arbitrato del 27 marzo 1969 |  | 2005-11-01 | 2005-11-01 |
