@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [310.100](310.100%20Legge%20sugli%20avvocati%20%28LAvv%29.md) | Legge sugli avvocati | LAvv | 2006-07-01 | 2007-01-01 |
+| [310.100](310.100%20Legge%20sugli%20avvocati%20%28LAvv%29.md) | Legge sugli avvocati | LAvv | 2006-07-01 | 2009-04-01 |
 | [310.200](310.200%20Ordinanza%20sugli%20avvocati%20%28OAvv%29.md) | Ordinanza sugli avvocati | OAvv | 2006-07-01 | 2007-01-01 |
