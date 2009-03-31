@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [120](120%20Legge%20federale%20sulle%20misure%20per%20la%20salvaguardia%20della%20sicurezza%20interna%20%28LMSI%29.md) | Legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna (LMSI) | LMSI | 1998-07-01 | 2009-01-01 ([RU 2008 5463](https://fedlex.data.admin.ch/eli/oc/2008/759)) |
 | [120.1](120.1%20Ordinanza%20concernente%20l%27estensione%20degli%20obblighi%20di%20informazione%20e%20del%20diritto%20di%20comunicazione%E2%80%A6.md) | Ordinanza del 7 novembre 2001 concernente l'estensione degli obblighi di informazione e del diritto di comunicazione di autorità, servizi e organizzazioni a tutela della sicurezza interna ed esterna |  | 2001-11-08 | 2006-01-01 ([RU 2005 5423](https://fedlex.data.admin.ch/eli/oc/2005/738)) |
 | [120.2](120.2%20Ordinanza%20sulle%20misure%20per%20la%20salvaguardia%20della%20sicurezza%20interna%20%28OMSI%29.md) | Ordinanza del 27 giugno 2001 sulle misure per la salvaguardia della sicurezza interna (OMSI) | OMSI | 2001-08-01 | 2009-01-01 ([RU 2008 5747](https://fedlex.data.admin.ch/eli/oc/2008/794)) |
+| [120.253](120.253%20Ordinanza%20del%20DFGP%20sui%20diritti%20d%27accesso%20al%20sistema%20d%27informazione%20HOOGAN.md) | Ordinanza del DFGP del 14 marzo 2009 sui diritti d'accesso al sistema d'informazione HOOGAN |  | 2009-04-01 | 2009-04-01 ([RU 2009 1067](https://fedlex.data.admin.ch/eli/oc/2009/164)) |
 | [120.3](120.3%20Ordinanza%20sul%20sistema%20per%20il%20trattamento%20dei%20dati%20relativi%20alla%20protezione%20dello%20Stato%20%28Ordinanza%20ISIS%29.md) | Ordinanza del 30 novembre 2001 sul sistema per il trattamento dei dati relativi alla protezione dello Stato (Ordinanza ISIS) |  | 2002-01-01 | 2009-01-01 ([RU 2008 6305](https://fedlex.data.admin.ch/eli/oc/2008/858)) |
 | [120.31](120.31%20Ordinanza%20del%20DFGP%20sui%20campi%20di%20dati%20e%20i%20diritti%20d%27accesso%20di%20ISIS.md) | Ordinanza del DFGP del 16 gennaio 2007 sui campi di dati e i diritti d'accesso di ISIS |  | 2007-02-15 | 2007-02-15 ([RU 2007 269](https://fedlex.data.admin.ch/eli/oc/2007/51)) |
 | [120.4](120.4%20Ordinanza%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP%29.md) | Ordinanza del 19 dicembre 2001 sui controlli di sicurezza relativi alle persone (OCSP) | OCSP | 2002-01-01 | 2009-01-01 ([RU 2008 5747](https://fedlex.data.admin.ch/eli/oc/2008/794)) |
