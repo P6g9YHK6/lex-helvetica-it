@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Settori
 
@@ -23,6 +23,7 @@
 | [0.351.915.8](0.351.915.8%20Trattato%20con%20l%27Australia%20sull%27assistenza%20giudiziaria%20in%20materia%20penale%20%281991%29.md) | Trattato del 25 novembre 1991 tra la Svizzera e l'Australia sull'assistenza giudiziaria in materia penale |  | 1994-07-31 | 1994-07-31 ([RU 1994 849](https://fedlex.data.admin.ch/eli/oc/1994/849_849_849)) |
 | [0.351.916.32](0.351.916.32%20Accordo%20con%20la%20Repubblica%20d%27Austria%20che%20completa%20la%20Convenzione%20europea%20di%20assistenza%E2%80%A6%20%28con%20Elenco%29.md) | Accordo del 13 giugno 1972 tra la Confederazione Svizzera e la Repubblica d'Austria che completa la Convenzione europea di assistenza giudiziaria in materia penale del 20 aprile 1959 e ne agevola l'applicazione (con Elenco) |  | 1974-12-14 | 2001-09-01 ([RU 2001 2611](https://fedlex.data.admin.ch/eli/oc/2001/393)) |
 | [0.351.923.2](0.351.923.2%20Trattato%20di%20assistenza%20giudiziaria%20in%20materia%20penale%20con%20il%20Canada%20%281993%29.md) | Trattato di assistenza giudiziaria in materia penale del 7 ottobre 1993 tra la Svizzera e il Canada |  | 1995-11-17 | 1995-11-17 ([RU 1996 317](https://fedlex.data.admin.ch/eli/oc/1996/317_317_317)) |
+| [0.351.926.81](0.351.926.81%20Accordo%20di%20cooperazione%20fra%20la%20Confederazione%20Svizzera%2C%20da%20un%20lato%2C%20e%20la%20Comunit%C3%A0%E2%80%A6%20%28con%20Atto%20finale%29.md) | Accordo del 26 ottobre 2004 di cooperazione fra la Confederazione Svizzera, da un lato, e la Comunità europea e i suoi Stati membri dall'altro, per lottare contro la frode e ogni altra attività illecita che leda i loro interessi finanziari (con Atto finale) |  | 2009-04-08 | 2009-04-08 ([RU 2009 1299](https://fedlex.data.admin.ch/eli/oc/2009/211)) |
 | [0.351.932.1](0.351.932.1%20Trattato%20di%20assistenza%20giudiziaria%20in%20materia%20penale%20con%20la%20Repubblica%20Araba%20d%27Egitto%20%282000%29.md) | Trattato di assistenza giudiziaria in materia penale del 7 ottobre 2000 tra la Confederazione Svizzera e la Repubblica Araba d'Egitto |  | 2002-09-23 | 2002-09-23 ([RU 2003 903](https://fedlex.data.admin.ch/eli/oc/2003/163)) |
 | [0.351.932.7](0.351.932.7%20Trattato%20di%20assistenza%20giudiziaria%20in%20materia%20penale%20con%20la%20Repubblica%20dell%27Ecuador%20%281997%29.md) | Trattato di assistenza giudiziaria in materia penale del 4 luglio 1997 tra la Confederazione Svizzera e la Repubblica dell'Ecuador |  | 1999-01-19 | 1999-01-19 ([RU 2000 817](https://fedlex.data.admin.ch/eli/oc/2000/131)) |
 | [0.351.933.6](0.351.933.6%20Trattato%20con%20gli%20Stati%20Uniti%20d%27America%20sull%27assistenza%20giudiziaria%20in%20materia%E2%80%A6%20%28con%20Scambio%20di%20lettere%29.md) | Trattato del 25 maggio 1973 fra la Confederazione Svizzera e gli Stati Uniti d'America sull'assistenza giudiziaria in materia penale (con Scambio di lettere) |  | 1977-01-23 | 1977-01-23 ([RU 1977 41](https://fedlex.data.admin.ch/eli/oc/1977/41_41_41)) |
