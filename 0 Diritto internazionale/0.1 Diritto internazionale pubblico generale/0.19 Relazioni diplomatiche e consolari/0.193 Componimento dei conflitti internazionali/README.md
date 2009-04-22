@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.193.211](0.193.211%20Convenzione%20per%20il%20regolamento%20pacifico%20dei%20conflitti%20internazionali%20%28con%20Atto%20finale%29.md) | Convenzione del 29 luglio 1899 per il regolamento pacifico dei conflitti internazionali (con Atto finale) |  | 1900-12-29 | 2006-01-09 ([RU 2006 621](https://fedlex.data.admin.ch/eli/oc/2006/88)) |
+| [0.193.211](0.193.211%20Convenzione%20per%20il%20regolamento%20pacifico%20dei%20conflitti%20internazionali%20%28con%20Atto%20finale%29.md) | Convenzione del 29 luglio 1899 per il regolamento pacifico dei conflitti internazionali (con Atto finale) |  | 1900-12-29 | 2009-04-23 ([RU 2009 3143](https://fedlex.data.admin.ch/eli/oc/2009/388)) |
 | [0.193.212](0.193.212%20Convenzione%20per%20la%20risoluzione%20pacifica%20dei%20conflitti%20internazionali%20%28con%20Atto%20finale%29.md) | Convenzione del 18 ottobre 1907 per la risoluzione pacifica dei conflitti internazionali (con Atto finale) |  | 1910-07-11 | 2006-01-09 ([RU 2006 749](https://fedlex.data.admin.ch/eli/oc/2006/102)) |
 | [0.193.213](0.193.213%20Atto%20generale%20per%20il%20regolamento%20pacifico%20delle%20controversie%20internazionali%20%281928%29.md) | Atto generale del 26 settembre 1928 per il regolamento pacifico delle controversie internazionali |  | 1935-03-07 | 2006-06-01 ([RU 2006 3325](https://fedlex.data.admin.ch/eli/oc/2006/517)) |
 | [0.193.231](0.193.231%20Convenzione%20europea%20per%20il%20regolamento%20pacifico%20delle%20controversie%20%281957%29.md) | Convenzione europea del 29 aprile 1957 per il regolamento pacifico delle controversie |  | 1965-11-29 | 2006-06-01 ([RU 2006 3327](https://fedlex.data.admin.ch/eli/oc/2006/518)) |
