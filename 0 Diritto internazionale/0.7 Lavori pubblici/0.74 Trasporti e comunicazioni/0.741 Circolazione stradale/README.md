@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 88](https://img.shields.io/badge/Atti-88-A3261F)
+![Atti: 89](https://img.shields.io/badge/Atti-89-A3261F)
 
 ## Atti
 
@@ -47,6 +47,7 @@
 | [0.741.611.1](0.741.611.1%20Protocollo%20alla%20Convenzione%20relativa%20al%20contratto%20di%20trasporto%20internazionale%20di%20merci%20su%20strada%20%28CMR%29.md) | Protocollo del 5 luglio 1978 alla Convenzione relativa al contratto di trasporto internazionale di merci su strada (CMR) |  | 1984-01-08 | 2008-01-22 ([RU 2008 1645](https://fedlex.data.admin.ch/eli/oc/2008/237)) |
 | [0.741.612](0.741.612%20Comunicazione%20della%20Cancelleria%20federale%20relativa%20agli%20accordi%20concernenti%20la%20soppressione%20delle%E2%80%A6%20%281951%29.md) | Comunicazione della Cancelleria federale del 6 giugno 1951 relativa agli accordi concernenti la soppressione delle restrizioni alla libertà della circolazione stradale |  | 1951-06-06 | 1954-09-08 ([RU 1954 960](https://fedlex.data.admin.ch/eli/oc/1954/1040_1064_960)) |
 | [0.741.618](0.741.618%20Accordo%20relativo%20ai%20servizi%20occasionali%20internazionali%20di%20trasporto%E2%80%A6%20%28con%20All.%20e%20Atto%20finale%29.md) | Accordo del 26 maggio 1982 relativo ai servizi occasionali internazionali di trasporto di viaggiatori su strada effettuati con autobus (ASOR) (con All. e Atto finale) |  | 1987-01-01 | 1987-01-01 ([RU 1986 2263](https://fedlex.data.admin.ch/eli/oc/1986/2263_2263_2263)) |
+| [0.741.619.123](0.741.619.123%20Accordo%20con%20il%20Consiglio%20dei%20ministri%20della%20Repubblica%20d%27Albania%20relativo%20ai%20trasporti%E2%80%A6%20%28con%20Prot.%29.md) | Accordo del 30 settembre 2008 tra il Consiglio federale svizzero e il Consiglio dei ministri della Repubblica d'Albania relativo ai trasporti internazionali su strada di persone e di merci (con Prot.) |  | 2009-05-04 | 2009-05-04 ([RU 2009 2509](https://fedlex.data.admin.ch/eli/oc/2009/316)) |
 | [0.741.619.127](0.741.619.127%20Accordo%20con%20il%20Governo%20della%20Repubblica%20algerina%20democratica%20e%20popolare%20relativo%20ai%20trasporti%E2%80%A6%20%282004%29.md) | Accordo del 23 giugno 2004 tra il Consiglio federale svizzero e il Governo della Repubblica algerina democratica e popolare relativo ai trasporti internazionali su strada di persone e merci |  | 2005-05-30 | 2005-05-30 ([RU 2005 2457](https://fedlex.data.admin.ch/eli/oc/2005/418)) |
 | [0.741.619.136](0.741.619.136%20Accordo%20tra%20il%20Dipartimento%20federale%20delle%20poste%20e%20delle%20ferrovie%20e%20il%20Ministro%E2%80%A6%20%28con%20All.%29.md) | Accordo del 17 dicembre 1953 tra il Dipartimento federale delle poste e delle ferrovie e il Ministro dei trasporti della Repubblica federale di Germania concernente il trasporto professionale di persone e di cose con autoveicoli (con All.) |  | 1954-02-01 | 1954-02-01 ([RU 1954 333](https://fedlex.data.admin.ch/eli/oc/1954/434_449_333)) |
 | [0.741.619.163](0.741.619.163%20Accordo%20con%20l%27Austria%20concernente%20gli%20autotrasporti%20internazionali%20%281958%29.md) | Accordo del 22 ottobre 1958 tra la Svizzera e l'Austria concernente gli autotrasporti internazionali |  | 1959-04-04 | 1980-08-01 ([RU 1980 1018](https://fedlex.data.admin.ch/eli/oc/1980/1018_1018_1018)) |
