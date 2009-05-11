@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [173.100](173.100%20Legge%20sull%E2%80%99ordinamento%20degli%20impiegati%20dello%20Stato%20e%20dei%20docenti%20%28LORD%29.md) | Legge sull’ordinamento degli impiegati dello Stato e dei docenti | LORD | 2006-02-01 | 2009-01-27 |
+| [173.100](173.100%20Legge%20sull%E2%80%99ordinamento%20degli%20impiegati%20dello%20Stato%20e%20dei%20docenti%20%28LORD%29.md) | Legge sull’ordinamento degli impiegati dello Stato e dei docenti | LORD | 2006-02-01 | 2009-05-12 |
 | [173.110](173.110%20Regolamento%20dei%20dipendenti%20dello%20Stato%20%28RDSt%29.md) | Regolamento dei dipendenti dello Stato | RDSt | 2006-09-01 | 2008-01-01 |
 | [173.120](173.120%20Regolamento%20sul%20rapporto%20d%27%20impiego%20dei%20collaboratori%20personali%20dei%20Consiglieri%20di%20Stato.md) | Regolamento sul rapporto d' impiego dei collaboratori personali dei Consiglieri di Stato |  | 1999-12-10 | 1999-12-10 |
 | [173.170](173.170%20Regolamento%20sul%20personale%20ausiliario%20dello%20Stato%20%28RPASt%29.md) | Regolamento sul personale ausiliario dello Stato | RPASt | 1999-01-01 | 1999-01-01 |
