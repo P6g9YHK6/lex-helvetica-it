@@ -14,7 +14,7 @@
 | [813.455](813.455%20Statuto%20dell%E2%80%99Ordine%20dei%20farmacisti.md) | Statuto dell’Ordine dei farmacisti |  | 2002-03-15 | 2002-03-15 |
 | [813.555](813.555%20Statuti%20dell%E2%80%99Ordine%20dei%20veterinari%20del%20Cantone%20Ticino.md) | Statuti dell’Ordine dei veterinari del Cantone Ticino |  | 2002-03-15 | 2006-05-11 |
 | [813.610](813.610%20Regolamento%20concernente%20l%E2%80%99esercizio%20dell%E2%80%99ottica.md) | Regolamento concernente l’esercizio dell’ottica |  | 2003-11-25 | 2003-11-25 |
-| [813.620](813.620%20Regolamento%20concernente%20l%E2%80%99%20esercizio%20della%20professione%20di%20psicologo%20e%20di%20psicoterapeuta.md) | Regolamento concernente l’ esercizio della professione di psicologo e di psicoterapeuta |  | 2002-03-15 | 2002-03-15 |
+| [813.620](813.620%20Regolamento%20concernente%20l%27esercizio%20della%20professione%20di%20psicologo%20e%20di%20psicoterapeuta.md) | Regolamento concernente l'esercizio della professione di psicologo e di psicoterapeuta |  | 2002-03-15 | 2009-05-15 |
 | [813.630](813.630%20Regolamento%20concernente%20l%E2%80%99esame%20per%20l%E2%80%99ottenimento%20dell%E2%80%99autorizzazione%20d%E2%80%99esercizio%20quale%20terapista%E2%80%A6.md) | Regolamento concernente l’esame per l’ottenimento dell’autorizzazione d’esercizio quale terapista complementare |  | 2004-03-01 | 2004-03-01 |
 | [813.640](813.640%20Regolamento%20concernente%20l%E2%80%99esercizio%20della%20podologia.md) | Regolamento concernente l’esercizio della podologia |  | 2003-11-25 | 2003-11-25 |
 | [813.650](813.650%20Regolamento%20concernente%20l%E2%80%99esercizio%20della%20professione%20di%20estetista.md) | Regolamento concernente l’esercizio della professione di estetista |  | 1995-07-11 | 1995-07-11 |
