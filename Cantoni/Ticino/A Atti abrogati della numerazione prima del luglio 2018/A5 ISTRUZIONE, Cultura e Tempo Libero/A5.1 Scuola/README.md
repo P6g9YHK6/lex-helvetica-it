@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
+![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
 
 ## Atti
 
@@ -11,7 +11,6 @@
 | [5.1.2.4](5.1.2.4%20Regolamento%20della%20radiotelescuola.md) | Regolamento della radiotelescuola |  | 2002-07-12 | 2002-07-12 |
 | [5.1.2.6](5.1.2.6%20Legge%20concernente%20l%27assicurazione%20sulla%20responsabilit%C3%A0%20civile%20e%20sugli%20infortuni%20scolastici.md) | Legge concernente l'assicurazione sulla responsabilità civile e sugli infortuni scolastici |  | 1997-02-07 | 1997-02-07 |
 | [5.1.4.1](5.1.4.1%20Regolamento%20dell%E2%80%99Istituto%20cantonale%20per%20l%E2%80%99abilitazione%20e%20l%E2%80%99aggiornamento%20dei%20docenti.md) | Regolamento dell’Istituto cantonale per l’abilitazione e l’aggiornamento dei docenti |  | 2002-09-01 | 2002-09-01 |
-| [5.1.4.3.4](5.1.4.3.4%20Regolamento%20sul%20riconoscimento%20dei%20titoli%20di%20studio%20e%20sulle%20procedure%20d%E2%80%99assunzione%20nelle%20scuole%E2%80%A6.md) | Regolamento sul riconoscimento dei titoli di studio e sulle procedure d’assunzione nelle scuole medie, nelle scuole medie superiori e in altri gradi di scuole |  | 2004-12-03 | 2004-12-03 |
 | [5.1.5.3](5.1.5.3%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20delle%20scuole%20universitarie%20per%20i%20docenti%E2%80%A6.md) | Regolamento concernente il riconoscimento dei diplomi delle scuole universitarie per i docenti e le docenti del settore prescolastico e del settore elementare |  | 1999-08-01 | 2008-01-01 |
 | [5.1.5.5](5.1.5.5%20Regolamento%20concernente%20il%20sussidio%20delle%20spese%20dell%27edilizia%20scolastica%20dei%20Comuni%20e%20dei%20consorzi.md) | Regolamento concernente il sussidio delle spese dell'edilizia scolastica dei Comuni e dei consorzi |  | 2005-04-29 | 2005-04-29 |
 | [5.1.7.2](5.1.7.2%20Regolamento%20degli%20studi%20liceali.md) | Regolamento degli studi liceali |  | 2006-09-01 | 2008-08-01 |
