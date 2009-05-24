@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
+![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
 
 ## Atti
 
@@ -31,6 +31,7 @@
 | [817.023.41](817.023.41%20Ordinanza%20del%20DFI%20sugli%20oggetti%20che%20vengono%20a%20contatto%20con%20le%20mucose%2C%20la%20pelle%20e%20i%20capelli%20nonch%C3%A9%E2%80%A6.md) | Ordinanza del DFI del 23 novembre 2005 sugli oggetti che vengono a contatto con le mucose, la pelle e i capelli nonché sulle candele, sui fiammiferi, sugli accendini e sugli articoli per scherzi (Ordinanza sugli oggetti che vengono a contatto con il corpo umano, OCCU) |  | 2006-01-01 | 2009-05-25 ([RU 2009 2391](https://fedlex.data.admin.ch/eli/oc/2009/289)) |
 | [817.023.61](817.023.61%20Ordinanza%20del%20DFI%20concernente%20i%20generatori%20aerosol.md) | Ordinanza del DFI del 23 novembre 2005 concernente i generatori aerosol |  | 2006-01-01 | 2007-01-01 ([RU 2006 5127](https://fedlex.data.admin.ch/eli/oc/2006/780)) |
 | [817.024.1](817.024.1%20Ordinanza%20del%20DFI%20sui%20requisiti%20igienici%20%28ORI%29.md) | Ordinanza del DFI del 23 novembre 2005 sui requisiti igienici (ORI) | ORI | 2006-01-01 | 2009-05-25 ([RU 2009 2393](https://fedlex.data.admin.ch/eli/oc/2009/290)) |
+| [817.024.2](817.024.2%20Ordinanza%20del%20DFI%20concernente%20la%20trasformazione%20igienica%20del%20latte%20nelle%20aziende%20di%20estivazione.md) | Ordinanza del DFI dell' 11 maggio 2009 concernente la trasformazione igienica del latte nelle aziende di estivazione |  | 2009-05-25 | 2009-05-25 ([RU 2009 2395](https://fedlex.data.admin.ch/eli/oc/2009/291)) |
 | [817.025.21](817.025.21%20Ordinanza%20del%20DFI%20concernente%20l%27esecuzione%20della%20legislazione%20sulle%20derrate%20alimentari.md) | Ordinanza del DFI del 23 novembre 2005 concernente l'esecuzione della legislazione sulle derrate alimentari |  | 2006-01-01 | 2008-04-01 ([RU 2008 1181](https://fedlex.data.admin.ch/eli/oc/2008/211)) |
 | [817.026.1](817.026.1%20Ordinanza%20dell%27UFSP%20sulla%20gomma%20di%20guar%20originaria%20o%20proveniente%20dall%27India.md) | Ordinanza dell'UFSP del 17 settembre 2008 sulla gomma di guar originaria o proveniente dall'India |  | 2008-10-01 | 2008-10-01 ([RU 2008 4477](https://fedlex.data.admin.ch/eli/oc/2008/624)) |
 | [817.044.1](817.044.1%20Ordinanza%20del%20DFI%20concernente%20la%20sicurezza%20dei%20giocattoli%20%28Ordinanza%20sui%20giocattoli%2C%20OSG%29.md) | Ordinanza del DFI del 27 marzo 2002 concernente la sicurezza dei giocattoli (Ordinanza sui giocattoli, OSG) | OSG | 2002-05-01 | 2008-11-01 ([RU 2008 4647](https://fedlex.data.admin.ch/eli/oc/2008/649)) |
