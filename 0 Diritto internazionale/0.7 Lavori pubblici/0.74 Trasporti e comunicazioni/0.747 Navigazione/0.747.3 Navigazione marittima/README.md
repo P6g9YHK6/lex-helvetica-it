@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
+![Atti: 35](https://img.shields.io/badge/Atti-35-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [0.747.305.12](0.747.305.12%20Convenzione%20internazionale%20concernente%20l%27alto%20mare%20%28con%20all.%29.md) | Convenzione internazionale del 29 aprile 1958 concernente l'alto mare (con all.) |  | 1966-06-17 | 2004-06-24 ([RU 2005 1293](https://fedlex.data.admin.ch/eli/oc/2005/191)) |
 | [0.747.305.13](0.747.305.13%20Convenzione%20internazionale%20concernente%20gli%20zoccoli%20continentali%20%281958%29.md) | Convenzione internazionale del 29 aprile 1958 concernente gli zoccoli continentali |  | 1966-06-17 | 2007-08-29 ([RU 2007 4453](https://fedlex.data.admin.ch/eli/oc/2007/621)) |
 | [0.747.305.14](0.747.305.14%20Protocollo%20facoltativo%20concernente%20la%20composizione%20obbligatoria%20delle%20controversie%20%281958%29.md) | Protocollo facoltativo del 29 aprile 1958 concernente la composizione obbligatoria delle controversie |  | 1966-06-17 | 2006-06-16 ([RU 2006 3341](https://fedlex.data.admin.ch/eli/oc/2006/525)) |
+| [0.747.305.15](0.747.305.15%20Convenzione%20delle%20Nazioni%20Unite%20sul%20diritto%20del%20mare%20%281982%29.md) | Convenzione delle Nazioni Unite del 10 dicembre 1982 sul diritto del mare (con allegati) |  | 2009-05-31 | 2009-05-31 ([RU 2009 3209](https://fedlex.data.admin.ch/eli/oc/2009/416)) |
 | [0.747.305.21](0.747.305.21%20Convenzione%20sul%20regime%20internazionale%20dei%20porti%20marittimi%20%28con%20All.%20e%20Protocollo%20di%20firma%29.md) | Convenzione del 9 dicembre 1923 sul regime internazionale dei porti marittimi (con All. e Protocollo di firma) |  | 1927-01-21 | 2004-06-25 ([RU 2005 1295](https://fedlex.data.admin.ch/eli/oc/2005/192)) |
 | [0.747.305.31](0.747.305.31%20Convenzione%20intesa%20ad%20agevolare%20il%20traffico%20marittimo%20internazionale%20%28con%20All.%29.md) | Convenzione del 9 aprile 1965 intesa ad agevolare il traffico marittimo internazionale (con All.) |  | 1968-06-22 | 2008-05-28 ([RU 2008 3975](https://fedlex.data.admin.ch/eli/oc/2008/539)) |
 | [0.747.305.411](0.747.305.411%20Convenzione%20internazionale%20sulle%20linee%20di%20carico%20%28con%20All.%29.md) | Convenzione internazionale del 5 aprile 1966 sulle linee di carico (con All.) |  | 1968-07-23 | 2008-01-17 ([RU 2008 669](https://fedlex.data.admin.ch/eli/oc/2008/165)) |
