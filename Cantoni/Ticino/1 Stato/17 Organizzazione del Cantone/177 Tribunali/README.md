@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [177.100](177.100%20Legge%20sull%E2%80%99organizzazione%20giudiziaria%20%28LOG%29.md) | Legge sull’organizzazione giudiziaria | LOG | 2005-02-11 | 2008-05-09 |
-| [177.110](177.110%20Regolamento%20delle%20Giudicature%20di%20pace.md) | Regolamento delle Giudicature di pace |  | 2003-11-21 | 2003-11-21 |
+| [177.110](177.110%20Regolamento%20delle%20Giudicature%20di%20pace.md) | Regolamento delle Giudicature di pace |  | 2003-11-21 | 2009-06-01 |
 | [177.120](177.120%20Regolamento%20delle%20Preture.md) | Regolamento delle Preture |  | 2004-04-05 | 2004-04-05 |
 | [177.130](177.130%20Regolamento%20del%20Tribunale%20d%E2%80%99appello%20%28RTA%29.md) | Regolamento del Tribunale d’appello | RTA | 1966-08-01 | 1966-08-01 |
 | [177.200](177.200%20Legge%20sugli%20onorari%20dei%20magistrati%20%28LOM%29.md) | Legge sugli onorari dei magistrati | LOM | 2003-01-01 | 2007-01-01 |
