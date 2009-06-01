@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.740.1](0.740.1%20Protocollo%20concernente%20la%20Conferenza%20europea%20dei%20Ministri%20dei%20trasporti%20%28con%20R%20interno%29.md) | Protocollo del 17 ottobre 1953 concernente la Conferenza europea dei Ministri dei trasporti (con R interno) |  | 1953-12-31 | 2004-08-10 ([RU 2005 1229](https://fedlex.data.admin.ch/eli/oc/2005/177)) |
+| [0.740.1](0.740.1%20Protocollo%20concernente%20la%20Conferenza%20europea%20dei%20Ministri%20dei%20trasporti%20%28con%20R%20interno%29.md) | Protocollo del 17 ottobre 1953 concernente la Conferenza europea dei Ministri dei trasporti (con R interno) |  | 1953-12-31 | 2009-06-02 ([RU 2009 3711](https://fedlex.data.admin.ch/eli/oc/2009/466)) |
 | [0.740.4](0.740.4%20Convenzione%20sulla%20libert%C3%A0%20di%20transito%20%281921%29.md) | Convenzione del 20 aprile 1921 sulla libertà di transito |  | 1924-10-12 | 2008-10-27 ([RU 2009 71](https://fedlex.data.admin.ch/eli/oc/2009/14)) |
 | [0.740.41](0.740.41%20Statuto%20sulla%20libert%C3%A0%20di%20transito%20%281921%29.md) | Statuto del 14 aprile 1921 sulla libertà di transito |  | 1924-10-12 | 1924-10-12 ([RU 1973 1773](https://fedlex.data.admin.ch/eli/oc/1973/1773_1773_1773)) |
 | [0.740.716](0.740.716%20Convenzione%20amministrativa%20sull%27applicazione%20del%20sistema%20delle%20eccedenze%20previsto%E2%80%A6%20%28con%20All.%29.md) | Convenzione amministrativa del 23 dicembre 1992 sull'applicazione del sistema delle eccedenze previsto nell'accordo tra la Comunità europea e la Svizzera relativo al trasporto di merci su strada e per ferrovia (con All.) |  | 1993-01-22 | 1993-01-22 ([RU 1993 1223](https://fedlex.data.admin.ch/eli/oc/1993/1223_1223_1223)) |
