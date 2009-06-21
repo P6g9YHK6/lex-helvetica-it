@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.440.1](0.440.1%20Convenzione%20culturale%20europea%20%281954%29.md) | Convenzione culturale europea, del 19 dicembre 1954 |  | 1962-07-13 | 2003-08-27 ([RU 2003 3429](https://fedlex.data.admin.ch/eli/oc/2003/485)) |
+| [0.440.1](0.440.1%20Convenzione%20culturale%20europea%20%281954%29.md) | Convenzione culturale europea, del 19 dicembre 1954 |  | 1962-07-13 | 2009-06-22 ([RU 2009 3953](https://fedlex.data.admin.ch/eli/oc/2009/503)) |
 | [0.440.3](0.440.3%20Statuti%20del%20Centro%20internazionale%20di%20studi%20per%20la%20conservazione%20e%20il%20restauro%20di%20beni%20culturali%E2%80%A6%20%281956%29.md) | Statuti del Centro internazionale di studi per la conservazione e il restauro di beni culturali del dicembre 1956 |  | 1959-03-27 | 2008-07-08 ([RU 2008 4063](https://fedlex.data.admin.ch/eli/oc/2008/562)) |
 | [0.440.4](0.440.4%20Convenzione%20europea%20per%20la%20salvaguardia%20del%20patrimonio%20architettonico%20%281985%29.md) | Convenzione europea del 3 ottobre 1985 per la salvaguardia del patrimonio architettonico |  | 1996-07-01 | 2007-03-20 ([RU 2007 1395](https://fedlex.data.admin.ch/eli/oc/2007/241)) |
 | [0.440.5](0.440.5%20Convenzione%20europea%20per%20la%20salvaguardia%20del%20patrimonio%20archeologico%20%28riveduta%29.md) | Convenzione europea del 16 gennaio 1992 per la salvaguardia del patrimonio archeologico (riveduta) |  | 1996-09-28 | 2006-01-05 ([RU 2006 789](https://fedlex.data.admin.ch/eli/oc/2006/116)) |
