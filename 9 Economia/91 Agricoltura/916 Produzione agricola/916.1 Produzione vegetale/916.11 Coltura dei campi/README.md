@@ -8,7 +8,7 @@
 
 | RS | Settore | Atti |
 |---|---|---|
-| [916.112](916.112%20Altri%20cereali%2C%20foraggi%20e%20paglie/) | Altri cereali, foraggi e paglie | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="916.112%20Altri%20cereali%2C%20foraggi%20e%20paglie/916.112.231%20Ordinanza%20del%20DFE%20concernente%20le%20agevolazioni%20doganali%20applicabili%20agli%20alimenti%20per%20animali%20e%20ai%E2%80%A6.md">916.112.231</a> Ordinanza del DFE concernente le agevolazioni doganali applicabili agli alimenti per animali e ai semi oleosi</details> |
+| [916.112](916.112%20Altri%20cereali%2C%20foraggi%20e%20paglie/) | Altri cereali, foraggi e paglie | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="916.112%20Altri%20cereali%2C%20foraggi%20e%20paglie/916.112.231%20Ordinanza%20del%20DFE%20concernente%20le%20agevolazioni%20doganali%2C%20i%20valori%20di%20resa%20e%20le%20ricette%20standard.md">916.112.231</a> Ordinanza del DFE concernente le agevolazioni doganali, i valori di resa e le ricette standard</details> |
 | [916.116](916.116%20Tabacco/) | Tabacco | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="916.116%20Tabacco/916.116.4%20Ordinanza%20che%20fissa%20i%20prezzi%20alla%20produzione%20e%20i%20prezzi%20per%20i%20fabbricanti%20per%20il%20tabacco%20indigeno.md">916.116.4</a> Ordinanza del 18 dicembre 1996 che fissa i prezzi alla produzione e i prezzi per i fabbricanti per il tabacco indigeno</details> |
 
 ## Atti
