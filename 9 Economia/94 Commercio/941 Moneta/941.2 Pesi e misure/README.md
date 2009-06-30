@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [941.212](941.212%20Ordinanza%20del%20DFGP%20sugli%20impianti%20di%20misurazione%20di%20liquidi%20diversi%20dall%E2%80%99acqua.md) | Ordinanza del DFGP sugli impianti di misurazione di liquidi diversi dall’acqua |  | 2006-10-30 | 2006-10-30 ([RU 2006 1533](https://fedlex.data.admin.ch/eli/oc/2006/247)) |
 | [941.213](941.213%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20per%20pesare%20a%20funzionamento%20non%20automatico%20%28OSPNA%29.md) | Ordinanza del DFGP del 16 aprile 2004 sugli strumenti per pesare a funzionamento non automatico (OSPNA) |  | 2004-05-01 | 2006-10-30 ([RU 2006 4189](https://fedlex.data.admin.ch/eli/oc/2006/625)) |
 | [941.214](941.214%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20per%20pesare%20a%20funzionamento%20automatico%20%28OSPA%29.md) | Ordinanza del DFGP del 19 marzo 2006 sugli strumenti per pesare a funzionamento automatico (OSPA) |  | 2006-10-30 | 2006-10-30 ([RU 2006 1545](https://fedlex.data.admin.ch/eli/oc/2006/248)) |
+| [941.215](941.215%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20del%20radon.md) | Ordinanza del DFGP del 29 novembre 2008 sugli strumenti di misurazione del radon |  | 2009-07-01 | 2009-07-01 ([RU 2009 179](https://fedlex.data.admin.ch/eli/oc/2009/28)) |
 | [941.221.2](941.221.2%20Ordinanza%20del%20DFGP%20sui%20pesi.md) | Ordinanza del DFGP del 15 agosto 1986 sui pesi |  | 1987-01-01 | 2006-10-30 ([RU 2006 4193](https://fedlex.data.admin.ch/eli/oc/2006/626)) |
 | [941.231](941.231%20Ordinanza%20del%20DFGP%20sui%20misuratori%20di%20energia%20termica.md) | Ordinanza del DFGP sui misuratori di energia termica |  | 2006-10-30 | 2006-10-30 ([RU 2006 1569](https://fedlex.data.admin.ch/eli/oc/2006/249)) |
 | [941.241](941.241%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20delle%20quantit%C3%A0%20di%20gas.md) | Ordinanza del DFGP del 19 marzo 2006 sugli strumenti di misurazione delle quantità di gas |  | 2006-10-30 | 2006-10-30 ([RU 2006 1591](https://fedlex.data.admin.ch/eli/oc/2006/250)) |
