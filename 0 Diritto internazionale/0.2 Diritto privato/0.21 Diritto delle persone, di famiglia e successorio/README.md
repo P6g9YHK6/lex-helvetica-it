@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
+![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
 
 ## Atti
 
@@ -35,5 +35,6 @@
 | [0.211.230.02](0.211.230.02%20Convenzione%20sugli%20aspetti%20civili%20del%20rapimento%20internazionale%20dei%20minori%20%28con%20all.%20e%20lista%29.md) | Convenzione del 25 ottobre 1980 sugli aspetti civili del rapimento internazionale dei minori (con all. e lista) |  | 1984-01-01 | 2008-02-28 ([RU 2008 1643](https://fedlex.data.admin.ch/eli/oc/2008/236)) |
 | [0.211.230.489](0.211.230.489%20Accordo%20con%20la%20Repubblica%20libanese%20concernente%20la%20cooperazione%20per%20determinate%20questioni%E2%80%A6%20%282005%29.md) | Accordo del 31 ottobre 2005 tra la Confederazione svizzera e la Repubblica libanese concernente la cooperazione per determinate questioni familiari |  | 2006-03-01 | 2006-03-01 ([RU 2006 623](https://fedlex.data.admin.ch/eli/oc/2006/89)) |
 | [0.211.231.01](0.211.231.01%20Convenzione%20concernente%20la%20competenza%20delle%20autorit%C3%A0%20e%20la%20legge%20applicabile%20in%20materia%E2%80%A6%20%281961%29.md) | Convenzione del 5 ottobre 1961 concernente la competenza delle autorità e la legge applicabile in materia di protezione di minorenni |  | 1969-02-04 | 2005-09-20 ([RU 2005 4759](https://fedlex.data.admin.ch/eli/oc/2005/629)) |
+| [0.211.231.011](0.211.231.011%20Convenzione%20concernente%20la%20competenza%2C%20la%20legge%20applicabile%2C%20il%20riconoscimento%2C%20l%27esecuzione%E2%80%A6%20%281996%29.md) | Convenzione del 19 ottobre 1996 concernente la competenza, la legge applicabile, il riconoscimento, l'esecuzione e la cooperazione in materia di responsabilità genitoriale e di misure di protezione dei minori (Convenzione dell'Aia sulla protezione dei minori) |  | 2009-07-01 | 2009-07-01 ([RU 2009 3077](https://fedlex.data.admin.ch/eli/oc/2009/379)) |
 | [0.211.231.022](0.211.231.022%20Dichiarazione%20con%20la%20Germania%20sulla%20corrispondenza%20in%20materia%20di%20tutela%20%281914%29.md) | Dichiarazione del 26 giugno 1914 fra la Svizzera e la Germania sulla corrispondenza in materia di tutela |  | 1914-10-01 | 1914-10-01 ([RU 30 263](https://fedlex.data.admin.ch/eli/oc/30/277_275_263)) |
 | [0.211.312.1](0.211.312.1%20Convenzione%20sui%20conflitti%20di%20leggi%20relativi%20alla%20forma%20delle%20disposizioni%20testamentarie%20%281961%29.md) | Convenzione del 5 ottobre 1961 sui conflitti di leggi relativi alla forma delle disposizioni testamentarie |  | 1971-10-17 | 2009-05-12 ([RU 2009 3149](https://fedlex.data.admin.ch/eli/oc/2009/391)) |
