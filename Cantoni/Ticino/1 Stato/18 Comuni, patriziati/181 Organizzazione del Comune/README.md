@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [181.100](181.100%20Legge%20organica%20comunale%20%28LOC%29.md) | Legge organica comunale | LOC | 2006-01-01 | 2009-01-27 |
+| [181.100](181.100%20Legge%20organica%20comunale%20%28LOC%29.md) | Legge organica comunale | LOC | 2006-01-01 | 2009-07-01 |
 | [181.110](181.110%20Regolamento%20di%20applicazione%20della%20Legge%20organica%20comunale%20%28RALOC%29.md) | Regolamento di applicazione della Legge organica comunale | RALOC | 2000-01-01 | 2009-01-01 |
 | [181.200](181.200%20Legge%20sulla%20municipalizzazione%20dei%20servizi%20pubblici.md) | Legge sulla municipalizzazione dei servizi pubblici |  | 2001-05-01 | 2009-01-01 |
 | [181.210](181.210%20Regolamento%20per%20un%20modello%20unico%20di%20tariffa.md) | Regolamento per un modello unico di tariffa |  | 2003-12-30 | 2003-12-30 |
