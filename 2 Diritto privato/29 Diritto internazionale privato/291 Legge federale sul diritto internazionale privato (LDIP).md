@@ -3,8 +3,8 @@ sr: "291"
 title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20080701/it"
-version_date: "2008-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20090701/it"
+version_date: "2009-07-01"
 type: "Legge federale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LDIP)
 
-del 18 dicembre 1987 (Stato 1° luglio 2008)
+del 18 dicembre 1987 (Stato 1° luglio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -843,15 +843,19 @@ I tribunali svizzeri competenti giusta gli articoli 79 e 80 decidono parimente s
 
 ## Capitolo 5: Tutela e altri provvedimenti protettivi
 
-### Art. 85 <a id="art-85"></a>
+### Art. 85[^art_85-1] <a id="art-85"></a>
 
-<sup>1</sup> In materia di protezione dei minori, la competenza dei tribunali o delle autorità svizzeri, il diritto applicabile e il riconoscimento di decisioni o provvedimenti stranieri sono regolati dalla convenzione dell’Aia del 5 ottobre 1961[^art_85-1] concernente la competenza delle autorità e la legge applicabile in materia di protezione dei minorenni.
+<sup>1</sup> In materia di protezione dei minori, la competenza dei tribunali o delle autorità svizzeri, il diritto applicabile, il riconoscimento e l’esecuzione di decisioni o provvedimenti stranieri sono regolati dalla Convenzione dell’Aia del 19 ottobre 1996[^art_85-2] sulla competenza, la legge applicabile, il riconoscimento, l’esecuzione e la cooperazione in materia di responsabilità genitoriale e di misure di protezione dei minori.
 
-<sup>2</sup> La convenzione si applica per analogia ai maggiorenni e alle persone considerate minori soltanto dal diritto svizzero, nonché alle persone che non hanno la dimora abituale in uno Stato contraente.
+<sup>2</sup> In materia di protezione degli adulti, la competenza dei tribunali o delle autorità svizzeri, il diritto applicabile, il riconoscimento e l’esecuzione di decisioni o provvedimenti stranieri sono regolati dalla Convenzione dell’Aia del 13 gennaio 2000[^art_85-3] sulla protezione internazionale degli adulti.
 
 <sup>3</sup> I tribunali o le autorità svizzeri sono inoltre competenti se lo esige la protezione di una persona o dei suoi beni.
 
-[^art_85-1]: RS 0.211.231.01 
+<sup>4</sup> I provvedimenti adottati in uno Stato che non è parte alle Convenzioni menzionate nei capoversi 1 e 2 sono riconosciuti se sono stati adottati o riconosciuti nello Stato di dimora abituale del minore o dell’adulto.
+
+[^art_85-1]: Nuovo testo giusta l'art. 15 della LF del 21 dic. 2007 sul rapimento internazionale dei minori e sulle Conv. dell’Aia sulla protezione dei minori e degli adulti, in vigore dal 1° lug. 2009 (RS 211.222.32). 
+[^art_85-2]: RS 0.211.231.011 
+[^art_85-3]: RS 0.211.232.1 
 
 ## Capitolo 6: Diritto successorio
 
@@ -1291,9 +1295,12 @@ Per le azioni derivanti da indebito arricchimento sono competenti i tribunali sv
 
 ### Art. 129 <a id="art-129"></a>
 
-giudice competente; il primo giudice adito è esclusivamente competente.[^art_129-1]
+una stabile organizzazione in Svizzera, i tribunali della sede di tale organizzazione.[^art_129-1]
 
-[^art_129-1]: Originario cpv. 3. 
+<sup>2</sup> Se più persone possono essere convenute in Svizzera e se le pretese si fondano essenzialmente sugli stessi fatti e sugli stessi titoli giuridici, tutte possono essere convenute congiuntamente innanzi a qualsiasi giudice competente; il primo giudice adito è esclusivamente competente.[^art_129-2]
+
+[^art_129-1]: Nuovo testo giusta il n. 5 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551 2567; FF 2006 1). 
+[^art_129-2]: Originario cpv. 3. 
 
 ### 2. In particolare
 
@@ -1318,17 +1325,13 @@ Per le azioni fondate su un diritto di credito diretto nei confronti dell’assi
 
 ### II. Diritto applicabile
 
-#### 1. In genere
-
-##### a. Per scelta delle parti
-
-###### Art. 132 <a id="art-132"></a>
+#### Art. 132 <a id="art-132"></a>
 
 Verificatosi l’evento dannoso, le parti possono sempre pattuire l’applicazione del diritto del foro.
 
-##### b. Senza scelta delle parti
+#### b. Senza scelta delle parti
 
-###### Art. 133 <a id="art-133"></a>
+##### Art. 133 <a id="art-133"></a>
 
 <sup>1</sup> Se danneggiatore e danneggiato hanno la dimora abituale nel medesimo Stato, le pretese derivanti da atto illecito sono regolate dal diritto di questo Stato.
 
@@ -1399,7 +1402,7 @@ Le pretese derivanti da immissioni nocive da un fondo sono regolate, a scelta de
 
 #### 3. Disposizioni speciali
 
-##### a. Responsabilità di più persone
+##### a. Responsabilità
 
 ###### Art. 140 <a id="art-140"></a>
 
@@ -1500,9 +1503,9 @@ Se il creditore ha pretese contro più debitori, le conseguenze giuridiche sotto
 - e. concerne pretese derivanti da indebito arricchimento, è stata pronunciata nel luogo di commissione o di effetto dell’atto e il convenuto non era domiciliato in Svizzera o
 - f. concerne pretese derivanti da atto illecito, è stata pronunciata nel luogo di commissione o di effetto dell’atto e il convenuto non era domiciliato in Svizzera.
 
-## Capitolo 9a:[^capitolo_9a_29_trust-1] Trust
+## Capitolo 9a:[^capitolo_9a_31_trust-1] Trust
 
-[^capitolo_9a_29_trust-1]: Introdotto dall’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore dal 1° lug. 2007 (RU 2007 2849 2853; FF 2006 517). 
+[^capitolo_9a_31_trust-1]: Introdotto dall’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore dal 1° lug. 2007 (RU 2007 2849 2853; FF 2006 517). 
 
 ### I. Definizione
 
@@ -1518,9 +1521,8 @@ Per trust s’intendono i trust istituiti con atto giuridico ai sensi della Conv
 
 <sup>1</sup> In materia di trust è determinante la proroga di foro conformemente alle disposizioni del trust. La scelta o una relativa abilitazione contenuta in tali disposizioni va osservata soltanto se effettuata in forma scritta o altra forma che ne consenta la prova per testo. Salvo diversa stipulazione, il foro prorogato è esclusivo. L’articolo 5 capoverso 2 si applica per analogia.
 
-<sup>2</sup> Il tribunale pattuito non può declinare la propria competenza se:
+<sup>2</sup> Il tribunale pattuito non può declinare la propria competenza se: a. una parte, il trust o un trustee ha il domicilio, la dimora abituale o una stabile organizzazione nel Cantone del tribunale pattuito; o
 
-- a. una parte, il trust o un trustee ha il domicilio, la dimora abituale o una stabile organizzazione nel Cantone del tribunale pattuito; o
 - b. una parte rilevante dei beni posti in trust si trova in Svizzera.
 
 <sup>3</sup> In assenza di una proroga di foro valida o se in base a quest’ultima al tribunale pattuito non spetta la competenza esclusiva, sono competenti i tribunali svizzeri:
@@ -1591,9 +1593,8 @@ Per trust s’intendono i trust istituiti con atto giuridico ai sensi della Conv
 
 ##### Art. 152 <a id="art-152"></a>
 
-Per le azioni contro le persone responsabili giusta l’articolo 159, come anche contro la società estera per la quale esse agiscono, sono competenti:
+Per le azioni contro le persone responsabili giusta l’articolo 159, come anche contro la società estera per la quale esse agiscono, sono competenti: a. i tribunali svizzeri del domicilio o, mancanza di domicilio, della dimora abituale del convenuto o
 
-- a. i tribunali svizzeri del domicilio o, mancanza di domicilio, della dimora abituale del convenuto o
 - b. i tribunali svizzeri del luogo in cui la società è amministrata effettivamente.
 
 #### 3. Misure protettive
@@ -2170,7 +2171,7 @@ Sono abrogati:
 - d. l’articolo 85 della legge federale del 19 dicembre 1958[^i_abrogazioni-3] sulla circolazione stradale;
 - e. l’articolo 30 della legge federale 26 settembre 1890[^i_abrogazioni-4] sulla protezione delle marche di fabbrica e di commercio, delle indicazioni di provenienza di merci e delle distinzioni industriali;
 - f. l’articolo 14 capoverso 3 della legge federale del 30 marzo 1900[^i_abrogazioni-5] sui disegni e modelli industriali;
-- g. l’articolo 41 capoverso 2 della legge federale del 20 marzo 1975<sup>71</sup> sulla pro-tezione delle nuove piante.
+- g. l’articolo 41 capoverso 2 della legge federale del 20 marzo 1975<sup>73</sup> sulla pro-tezione delle nuove piante.
 
 [^i_abrogazioni-1]: [CS 2 723; RU 1972 2653 n. II 1, 1977 237 n. II 1, 1986 122 n. II 1] 
 [^i_abrogazioni-2]: RS 220 
@@ -2180,9 +2181,9 @@ Sono abrogati:
 
 ## II. Modifiche
 
-### 1. Legge federale del 16 dicembre 1943[^1_legge_federale_del_16_dicembre_194372_-1] sull’organizzazione giudiziaria
+### 1. Legge federale del 16 dicembre 1943[^1_legge_federale_del_16_dicembre_194374_-1] sull’organizzazione giudiziaria
 
-[^1_legge_federale_del_16_dicembre_194372_-1]: [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1] 
+[^1_legge_federale_del_16_dicembre_194374_-1]: [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1] 
 
 #### Art. 43 titolo marginale e cpv. 1 <a id="art-43-2"></a>
 
@@ -2222,24 +2223,22 @@ Sono abrogati:
 
 …
 
-### 2. Legge federale del 25 giugno 1954[^2_legge_federale_del_25_giugno_195473_su-1] sui brevetti d’invenzione
+### 2. Legge federale del 25 giugno 1954[^2_legge_federale_del_25_giugno_195475_su-1] sui brevetti d’invenzione
 
-[^2_legge_federale_del_25_giugno_195473_su-1]: RS 232.14. La modifica qui appresso é inserita nella LF menzionata. RS 273. La modifica qui appresso é inserita nella L menzionata. 
+[^2_legge_federale_del_25_giugno_195475_su-1]: RS 232.14. La modifica qui appresso é inserita nella LF menzionata. RS 273. La modifica qui appresso é inserita nella L menzionata. 
 
 #### Art. 75 cpv. 1 lett. b <a id="art-75-2"></a>
 
 …
 
-### 3. Legge federale del 4 dicembre 1947<sup>74</sup> di procedura civile
+### 3. Legge federale del 4 dicembre 1947<sup>76</sup> di procedura civile
 
 #### Art. 2 cpv. 2 <a id="art-2-2"></a>
 
 …
 
-<sup>1</sup> Per le azioni derivanti da atto illecito sono competenti i tribunali 1. Principio svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale del convenuto. Inoltre sono competenti i tribunali svizzeri del luogo dell’atto o dell’evento e, per le azioni concernenti l’attività di una stabile organizzazione in Svizzera, i tribunali della sede di tale organizzazione.24 
+<sup>1</sup> Per le azioni derivanti da atto illecito sono competenti i tribunali 1. Principio svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale del convenuto. Inoltre sono competenti i tribunali svizzeri del luogo dell’atto o dell’evento e, per le azioni concernenti l’attività di 
 
-<sup>2</sup> Se più persone possono essere convenute in Svizzera e se le pretese si fondano essenzialmente sugli stessi fatti e sugli stessi titoli giuridici, tutte possono essere convenute congiuntamente innanzi a qualsiasi 
+Data dell’entrata in vigore: 1° gennaio 198967
 
-Data dell’entrata in vigore: 1° gennaio 198965
-
-<sup>65</sup> DCF del 27 ott. 1988 (RU 1988 1827) 
+<sup>67</sup> DCF del 27 ott. 1988 (RU 1988 1827) 
