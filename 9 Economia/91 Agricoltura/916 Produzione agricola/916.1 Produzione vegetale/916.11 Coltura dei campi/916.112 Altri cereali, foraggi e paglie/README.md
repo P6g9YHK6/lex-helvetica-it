@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [916.112.231](916.112.231%20Ordinanza%20del%20DFE%20concernente%20le%20agevolazioni%20doganali%20applicabili%20agli%20alimenti%20per%20animali%20e%20ai%E2%80%A6.md) | Ordinanza del DFE concernente le agevolazioni doganali applicabili agli alimenti per animali e ai semi oleosi |  | 1999-01-01 | 2008-01-01 ([RU 2007 6261](https://fedlex.data.admin.ch/eli/oc/2007/830)) |
+| [916.112.231](916.112.231%20Ordinanza%20del%20DFE%20concernente%20le%20agevolazioni%20doganali%2C%20i%20valori%20di%20resa%20e%20le%20ricette%20standard.md) | Ordinanza del DFE concernente le agevolazioni doganali, i valori di resa e le ricette standard |  | 1999-01-01 | 2009-07-01 ([RU 2008 3827](https://fedlex.data.admin.ch/eli/oc/2008/516)) |
