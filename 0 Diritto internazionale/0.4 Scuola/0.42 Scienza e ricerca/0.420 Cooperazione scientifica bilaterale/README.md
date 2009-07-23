@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.420.118](0.420.118%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Sudafrica%20sulla%20cooperazione%20scientifica%E2%80%A6%20%282007%29.md) | Accordo del 7 dicembre 2007 tra il Consiglio federale svizzero e il Governo della Repubblica del Sudafrica sulla cooperazione scientifica e tecnologica |  | 2007-12-07 | 2007-12-07 ([RU 2008 15](https://fedlex.data.admin.ch/eli/oc/2008/7)) |
 | [0.420.281.1](0.420.281.1%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Corea%20sulla%20cooperazione%20scientifica%20e%20tecnologica%20%282008%29.md) | Accordo del 6 maggio 2008 tra il Consiglio federale svizzero e il Governo della Repubblica di Corea sulla cooperazione scientifica e tecnologica |  | 2008-05-26 | 2008-05-26 ([RU 2008 3671](https://fedlex.data.admin.ch/eli/oc/2008/478)) |
+| [0.420.336.1](0.420.336.1%20Accordo%20con%20il%20Governo%20degli%20Stati%20Uniti%20d%27America%20sulla%20cooperazione%20scientifica%E2%80%A6%20%28con%20all.%29.md) | Accordo del 1° aprile 2009 tra il Consiglio federale svizzero e il Governo degli Stati Uniti d'America sulla cooperazione scientifica e tecnologica (con all.) |  | 2009-07-24 | 2009-07-24 ([RU 2009 5049](https://fedlex.data.admin.ch/eli/oc/2009/587)) |
 | [0.420.341.1](0.420.341.1%20Accordo%20con%20il%20Governo%20della%20Repubblica%20federale%20e%20democratica%20di%20Etiopia%20concernente%E2%80%A6%20%282008%29.md) | Accordo del 27 novembre 2008 tra il Consiglio federale svizzero e il Governo della Repubblica federale e democratica di Etiopia concernente la costituzione di capacità e i partenariati di ricerca tra istituzioni svizzere e etiopi in campo scientifico e tecnologico |  | 2008-12-27 | 2008-12-27 ([RU 2009 291](https://fedlex.data.admin.ch/eli/oc/2009/50)) |
 | [0.420.454.1](0.420.454.1%20Accordo%20di%20collaborazione%20scientifica%20e%20tecnologica%20con%20il%20Governo%20della%20Repubblica%20Italiana%20%28con%20all.%29.md) | Accordo del 14 maggio 2003 di collaborazione scientifica e tecnologica tra il Consiglio federale svizzero ed il Governo della Repubblica Italiana (con all.) |  | 2006-05-16 | 2006-05-16 ([RU 2009 1191](https://fedlex.data.admin.ch/eli/oc/2009/194)) |
 | [0.420.463.1](0.420.463.1%20Accordo%20con%20il%20Governo%20del%20Giappone%20concernente%20la%20cooperazione%20scientifica%20e%20tecnologica%20%282007%29.md) | Accordo del 10 luglio 2007 tra il Consiglio federale svizzero e il Governo del Giappone concernente la cooperazione scientifica e tecnologica |  | 2007-07-10 | 2007-07-10 ([RU 2007 3851](https://fedlex.data.admin.ch/eli/oc/2007/503)) |
