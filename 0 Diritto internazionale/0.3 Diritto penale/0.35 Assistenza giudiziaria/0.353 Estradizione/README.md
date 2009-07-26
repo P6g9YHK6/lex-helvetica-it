@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 47](https://img.shields.io/badge/Atti-47-A3261F)
+![Atti: 48](https://img.shields.io/badge/Atti-48-A3261F)
 
 ## Settori
 
@@ -28,6 +28,7 @@
 | [0.353.916.5](0.353.916.5%20Scambio%20di%20note%20con%20le%20Bahamas%20concernente%20l%27applicazione%20alle%20Bahamas%20del%20trattato%E2%80%A6%20%281992%29.md) | Scambio di note del 9/14 settembre 1992 tra la Svizzera e le Bahamas concernente l'applicazione alle Bahamas del trattato d'estradizione del 26 novembre 1880 tra la Svizzera e la Gran-Bretagna |  | 1992-09-14 | 1992-09-14 ([RU 1992 1846](https://fedlex.data.admin.ch/eli/oc/1992/1846_1846_1846)) |
 | [0.353.917.2](0.353.917.2%20Trattato%20con%20il%20Belgio%20per%20la%20reciproca%20estradizione%20dei%20delinquenti%20%281874%29.md) | Trattato del 13 maggio 1874 tra la Svizzera e il Belgio per la reciproca estradizione dei delinquenti |  | 1874-07-20 | 1984-11-01 ([RU 1984 1231](https://fedlex.data.admin.ch/eli/oc/1984/1231_1231_1231)) |
 | [0.353.917.21](0.353.917.21%20Scambio%20di%20note%20concernente%20l%27applicazione%20del%20Trattato%20belga-svizzero%20di%20estradizione%20al%20Congo%E2%80%A6%20%281938%29.md) | Scambio di note del 13/14 maggio 1938 concernente l'applicazione del Trattato belga-svizzero di estradizione al Congo belga e ai territori di Ruanda Urundi |  | 1938-08-13 | 1938-08-13 ([RU 54 391](https://fedlex.data.admin.ch/eli/oc/54/378_378_391)) |
+| [0.353.919.8](0.353.919.8%20Trattato%20d%27estradizione%20con%20il%20Brasile%20%281932%29.md) | Trattato d'estradizione del 23 luglio 1932 tra la Svizzera e il Brasile |  | 1934-02-24 | 2009-07-27 ([RU 2009 3645](https://fedlex.data.admin.ch/eli/oc/2009/458)) |
 | [0.353.923.2](0.353.923.2%20Trattato%20di%20estradizione%20con%20il%20Canada%20%281993%29.md) | Trattato di estradizione del 7 ottobre 1993 tra la Svizzera e il Canada |  | 1996-03-19 | 1996-03-19 ([RU 1996 317](https://fedlex.data.admin.ch/eli/oc/1996/317_317_317)) |
 | [0.353.928.9](0.353.928.9%20Scambio%20di%20note%20concernente%20l%27applicazione%20con%20la%20Costa%20d%27Avorio%20del%20trattato%20concluso%20con%E2%80%A6%20%281988%29.md) | Scambio di note del 24 maggio/6 giugno 1988 concernente l'applicazione tra la Svizzera e la Costa d'Avorio del trattato del 9 luglio 1869 concluso tra la Svizzera e la Francia per la reciproca estradizione dei delinquenti |  | 1960-08-07 | 1960-08-07 ([RU 1988 1297](https://fedlex.data.admin.ch/eli/oc/1988/1297_1297_1297)) |
 | [0.353.932.3](0.353.932.3%20Convenzione%20con%20il%20Salvador%20per%20l%27estradizione%20reciproca%20dei%20delinquenti%20%281883%29.md) | Convenzione del 30 ottobre 1883 tra la Svizzera e il Salvador per l'estradizione reciproca dei delinquenti |  | 1885-07-01 | 1885-07-01 ([RU 7 694](https://fedlex.data.admin.ch/eli/oc/7/694_637_694)) |
