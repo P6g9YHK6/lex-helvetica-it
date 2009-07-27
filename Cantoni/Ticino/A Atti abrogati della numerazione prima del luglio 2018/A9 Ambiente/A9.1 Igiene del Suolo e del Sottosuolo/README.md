@@ -2,14 +2,17 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [9.1.7.1.1](9.1.7.1.1%20Decreto%20esecutivo%20che%20fissa%20le%20condizioni%20e%20le%20modalit%C3%A0%20di%20assegnazione%20dei%20sussidi%E2%80%A6.md) | Decreto esecutivo che fissa le condizioni e le modalità di assegnazione dei sussidi per la promozione di impianti fotovoltaici allacciati alla rete di distribuzione dell’energia elettrica |  | 2002-07-05 | 2002-07-05 |
+| [9.1.7.1.10](9.1.7.1.10%20Decreto%20legislativo%20concernente%20lo%20stanziamento%20di%20un%20credito%20quadro%20di%20franchi%203%E2%80%99000%E2%80%99000.--%20allo%E2%80%A6.md) | Decreto legislativo concernente lo stanziamento di un credito quadro di franchi 3’000’000.-- allo scopo di promuovere la realizzazione di edifici secondo lo standard Minergie P e Minergie ECO e il risanamento di edifici secondo lo standard Minergie |  | 2009-07-28 | 2009-07-28 |
+| [9.1.7.1.11](9.1.7.1.11%20Decreto%20legislativo%20concernente%20lo%20stanziamento%20di%20un%20credito%20quadro%20di%20franchi%202%E2%80%99000%E2%80%99000.%E2%80%A6.md) | Decreto legislativo concernente lo stanziamento di un credito quadro di franchi 2’000’000.-- per la promozione di teleriscaldamenti a legna |  | 2009-07-28 | 2009-07-28 |
 | [9.1.7.1.2](9.1.7.1.2%20Decreto%20legislativo%20concernente%20lo%20stanziamento%20di%20un%20credito%20quadro%20di%20fr.%204%E2%80%99800%E2%80%99000.%E2%80%A6.md) | Decreto legislativo concernente lo stanziamento di un credito quadro di fr. 4’800’000.--, per il periodo 2006-2009, allo scopo di promuovere il risanamento e la costruzione di edifici secondo gli standard Minergie e lo sfruttamento delle energie rinnovabili indigene |  | 2006-05-12 | 2006-05-12 |
 | [9.1.7.1.3](9.1.7.1.3%20Decreto%20esecutivo%20concernente%20le%20condizioni%20per%20l%E2%80%99ottenimento%20dei%20sussidi%20per%20la%20promozione%E2%80%A6.md) | Decreto esecutivo concernente le condizioni per l’ottenimento dei sussidi per la promozione del risanamento e della costruzione di edifici secondo gli standard MINERGIE e dello sfruttamento delle energie rinnovabili indigene |  | 2006-08-25 | 2008-11-28 |
 | [9.1.7.1.5](9.1.7.1.5%20Decreto%20esecutivo%20concernente%20le%20condizioni%20per%20l%E2%80%99ottenimento%20degli%20incentivi%20stanziati%20nel%20quadro%E2%80%A6.md) | Decreto esecutivo concernente le condizioni per l’ottenimento degli incentivi stanziati nel quadro del credito per il rilancio economico 2007-2010 e destinati al risanamento del parco immobiliare secondo gli standard Minergie ®, all’energia solare fotovoltaica, al recupero di calore residuo tramite teleriscaldamento e alla produzione di biogas |  | 2007-09-28 | 2008-03-21 |
+| [9.1.7.1.9](9.1.7.1.9%20Decreto%20legislativo%20concernente%20lo%20stanziamento%20di%20un%20credito%20di%20franchi%203%E2%80%99000%E2%80%99000.--%20allo%20scopo%E2%80%A6.md) | Decreto legislativo concernente lo stanziamento di un credito di franchi 3’000’000.-- allo scopo di promuovere lo sfruttamento dell’energia solare termica mediante la realizzazione di impianti solari termici per la produzione di acqua calda sanitaria e per l’appoggio ai sistemi di riscaldamento di edifici pubblici e privati e di piscine |  | 2009-07-28 | 2009-07-28 |
 | [9.1.7.2.1](9.1.7.2.1%20Decreto%20legislativo%20concernente%20l%27%20aumento%20del%20capitale%20di%20dotazione%20dell%27%20Azienda%20Elettrica%E2%80%A6.md) | Decreto legislativo concernente l' aumento del capitale di dotazione dell' Azienda Elettrica Ticinese da 20 a 40 milioni di franchi |  | 1972-09-08 | 1972-09-08 |
