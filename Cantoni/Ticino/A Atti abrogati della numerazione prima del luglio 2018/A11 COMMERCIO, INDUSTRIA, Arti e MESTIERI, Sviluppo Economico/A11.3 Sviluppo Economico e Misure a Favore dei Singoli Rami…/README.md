@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -12,4 +12,5 @@
 | [11.3.2.1.2](11.3.2.1.2%20Regolamento%20sulla%20formazione%20professionale%20degli%20esercenti.md) | Regolamento sulla formazione professionale degli esercenti |  | 2002-07-12 | 2006-11-17 |
 | [11.3.3.3](11.3.3.3%20Legge%20sull%27%20artigianato.md) | Legge sull' artigianato |  | 1986-05-16 | 1986-05-16 |
 | [11.3.3.3.1](11.3.3.3.1%20Regolamento%20d%E2%80%99applicazione%20della%20Legge%20sull%E2%80%99artigianato.md) | Regolamento d’applicazione della Legge sull’artigianato |  | 2004-10-29 | 2008-04-18 |
+| [11.3.3.3.2](11.3.3.3.2%20Decreto%20legislativo%20concernente%20lo%20stanziamento%20di%20un%20credito%20complessivo%20di%20franchi%202%E2%80%99700%E2%80%99000.%E2%80%A6.md) | Decreto legislativo concernente lo stanziamento di un credito complessivo di franchi 2’700’000.-- da destinare a interventi straordinari nel settore della promozione economica |  | 2009-07-28 | 2009-07-28 |
 | [11.3.4.2](11.3.4.2%20Decreto%20legislativo%20concernente%20l%E2%80%99adesione%20del%20Cantone%20Ticino%20al%20Concordato%20intercantonale%E2%80%A6%20%28CIOTC%29.md) | Decreto legislativo concernente l’adesione del Cantone Ticino al Concordato intercantonale sull’eliminazione degli ostacoli tecnici al commercio (CIOTC) |  | 2001-12-28 | 2001-12-28 |
