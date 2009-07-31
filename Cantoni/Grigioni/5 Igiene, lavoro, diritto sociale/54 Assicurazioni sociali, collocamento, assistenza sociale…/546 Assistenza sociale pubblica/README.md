@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [546.100](546.100%20Legge%20sull%27assistenza%20sociale%20pubblica%20nel%20Cantone%20dei%20Grigioni.md) | Legge sull'assistenza sociale pubblica nel Cantone dei Grigioni | Legge sull'assistenza sociale | 1987-01-01 | 1987-01-01 |
 | [546.210](546.210%20Disposizioni%20di%20attuazione%20della%20legge%20sull%27assistenza%20sociale%20pubblica%20nel%20Cantone%20dei%20Grigioni.md) | Disposizioni di attuazione della legge sull'assistenza sociale pubblica nel Cantone dei Grigioni |  | 1998-12-01 | 1998-12-01 |
-| [546.250](546.250%20Legge%20sull%27assistenza%20alle%20persone%20nel%20bisogno%20%28Legge%20cantonale%20sull%27assistenza%2C%20LCAss%29.md) | Legge sull'assistenza alle persone nel bisogno | Legge cantonale sull'assistenza, LCAss | 1994-06-12 | 1994-06-12 |
+| [546.250](546.250%20Legge%20sull%27assistenza%20alle%20persone%20nel%20bisogno%20%28Legge%20cantonale%20sull%27assistenza%2C%20LCAss%29.md) | Legge sull'assistenza alle persone nel bisogno | Legge cantonale sull'assistenza, LCAss | 1994-06-12 | 2009-08-01 |
 | [546.260](546.260%20Ordinanza%20d%27esecuzione%20della%20legge%20cantonale%20sull%27assistenza%20alle%20persone%20nel%20bisogno.md) | Ordinanza d'esecuzione della legge cantonale sull'assistenza alle persone nel bisogno |  | 1979-01-01 | 2009-01-01 |
 | [546.270](546.270%20Disposizioni%20esecutive%20della%20legge%20cantonale%20sull%27assistenza%20%28DELCAss%29.md) | Disposizioni esecutive della legge cantonale sull'assistenza | DELCAss | 2006-01-01 | 2008-01-01 |
 | [546.300](546.300%20Legge%20sul%20conguaglio%20degli%20oneri%20per%20determinate%20prestazioni%20sociali.md) | Legge sul conguaglio degli oneri per determinate prestazioni sociali |  | 1994-10-01 | 1994-10-01 |
