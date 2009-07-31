@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [510.211.2](510.211.2%20Ordinanza%20concernente%20l%27informatica%20nel%20Dipartimento%20federale%20della%20difesa%E2%80%A6%20%28Ordinanza%20INF%20DDPS%29.md) | Ordinanza del 15 settembre 1997 concernente l'informatica nel Dipartimento federale della difesa, della protezione della popolazione e dello sport (Ordinanza INF DDPS) |  | 1997-10-15 | 1997-10-15 ([RU 1997 2260](https://fedlex.data.admin.ch/eli/oc/1997/2260_2260_2260)) |
 | [510.211.3](510.211.3%20Ordinanza%20del%20DDPS%20concernente%20il%20servizio%20di%20volo%20dell%27Aggruppamento%20dell%27armamento.md) | Ordinanza del DDPS del 15 maggio 2003 concernente il servizio di volo dell'Aggruppamento dell'armamento |  | 2003-06-01 | 2003-06-01 ([RU 2003 1297](https://fedlex.data.admin.ch/eli/oc/2003/223)) |
+| [510.215](510.215%20Ordinanza%20sui%20contatti%20militari%20internazionali%20%28OCMI%29.md) | Ordinanza del 24 giugno 2009 sui contatti militari internazionali (OCMI) | OCMI | 2009-08-01 | 2009-08-01 ([RU 2009 3461](https://fedlex.data.admin.ch/eli/oc/2009/425)) |
 | [510.291](510.291%20Ordinanza%20sui%20servizi%20d%27informazione%20del%20Dipartimento%20federale%20della%20difesa%2C%20della%20protezione%E2%80%A6.md) | Ordinanza del 26 settembre 2003 sui servizi d'informazione del Dipartimento federale della difesa, della protezione della popolazione e dello sport (Ordinanza sui servizi d'informazione del DDPS, OSINF) | OSINF | 2004-01-01 | 2007-10-01 ([RU 2007 4307](https://fedlex.data.admin.ch/eli/oc/2007/573)) |
 | [510.292](510.292%20Ordinanza%20concernente%20la%20guerra%20elettronica%20%28OGEL%29.md) | Ordinanza del 15 ottobre 2003 concernente la guerra elettronica (OGEL) | OGEL | 2003-11-01 | 2009-01-01 ([RU 2008 6305](https://fedlex.data.admin.ch/eli/oc/2008/858)) |
