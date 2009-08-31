@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [742.140](742.140%20Ordinanza%20dell%27Assemblea%20federale%20relativa%20al%20regolamento%20del%20fondo%20per%20i%20grandi%20progetti%20ferroviari.md) | Ordinanza dell'Assemblea federale del 9 ottobre 1998 relativa al regolamento del fondo per i grandi progetti ferroviari |  | 1998-11-29 | 2005-01-01 ([RU 2005 2517](https://fedlex.data.admin.ch/eli/oc/2005/430)) |
+| [742.140.2](742.140.2%20Legge%20federale%20sullo%20sviluppo%20futuro%20dell%27infrastruttura%20ferroviaria%20%28LSIF%29.md) | Legge federale del 20 marzo 2009 sullo sviluppo futuro dell'infrastruttura ferroviaria (LSIF) | LSIF | 2009-09-01 | 2009-09-01 ([RU 2009 4219](https://fedlex.data.admin.ch/eli/oc/2009/513)) |
 | [742.140.3](742.140.3%20Legge%20federale%20sul%20raccordo%20della%20Svizzera%20orientale%20e%20della%20Svizzera%E2%80%A6%20%28Legge%20sul%20raccordo%20RAV%2C%20LRAV%29.md) | Legge federale del 18 marzo 2005 sul raccordo della Svizzera orientale e della Svizzera occidentale alla rete ferroviaria europea ad alta velocità (Legge sul raccordo RAV, LRAV) | LRAV | 2005-09-01 | 2005-09-01 ([RU 2005 4239](https://fedlex.data.admin.ch/eli/oc/2005/555)) |
 | [742.141.1](742.141.1%20Ordinanza%20sulla%20costruzione%20e%20l%27esercizio%20delle%20ferrovie%20%28Ordinanza%20sulle%20ferrovie%2C%20Oferr%29.md) | Ordinanza del 23 novembre 1983 sulla costruzione e l'esercizio delle ferrovie (Ordinanza sulle ferrovie, Oferr) | Oferr | 1984-01-01 | 2008-07-01 ([RU 2008 2745](https://fedlex.data.admin.ch/eli/oc/2008/385)) |
 | [742.141.11](742.141.11%20Disposizioni%20d%27esecuzione%20dell%27ordinanza%20sulle%20ferrovie%20%28DE-Oferr%29.md) | Disposizioni d'esecuzione del 15 dicembre 1983 dell'ordinanza sulle ferrovie (DE-Oferr) | DE-Oferr | 1984-01-01 | 2006-07-02 ([RU 2006 2357](https://fedlex.data.admin.ch/eli/oc/2006/361)) |
