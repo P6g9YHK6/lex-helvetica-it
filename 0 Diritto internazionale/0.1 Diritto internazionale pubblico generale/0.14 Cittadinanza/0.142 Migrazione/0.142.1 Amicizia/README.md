@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 174](https://img.shields.io/badge/Atti-174-A3261F)
+![Atti: 175](https://img.shields.io/badge/Atti-175-A3261F)
 
 ## Settori
 
@@ -111,6 +111,7 @@
 | [0.142.114.548](0.142.114.548%20Accordo%20con%20l%27Italia%20relativo%20all%27emigrazione%20dei%20lavoratori%20italiani%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Accordo del 10 agosto 1964 fra la Svizzera e l'Italia relativo all'emigrazione dei lavoratori italiani in Svizzera (con Protocollo finale) |  | 1965-04-22 | 1965-04-22 ([RU 1965 399](https://fedlex.data.admin.ch/eli/oc/1965/397_405_399)) |
 | [0.142.114.549](0.142.114.549%20Accordo%20con%20la%20Repubblica%20italiana%20sulla%20riammissione%20delle%20persone%E2%80%A6%20%28con%20annesso%20e%20allegati%29.md) | Accordo del 10 settembre 1998 tra la Confederazione Svizzera e la Repubblica italiana sulla riammissione delle persone in situazione irregolare (con annesso e allegati) |  | 2000-05-01 | 2000-05-01 ([RU 2001 1524](https://fedlex.data.admin.ch/eli/oc/2001/224)) |
 | [0.142.114.631](0.142.114.631%20Trattato%20di%20domicilio%20e%20di%20commercio%20con%20il%20Giappone%20%28con%20Protocollo%20verbale%20di%20firma%29.md) | Trattato di domicilio e di commercio del 21 giugno 1911 fra la Svizzera e il Giappone (con Protocollo verbale di firma) |  | 1911-12-21 | 1911-12-21 ([RU 28 63](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
+| [0.142.114.637](0.142.114.637%20Convenzione%20con%20il%20Governo%20del%20Giappone%20relativa%20allo%20scambio%20di%20giovani%20professionisti%20%282009%29.md) | Convenzione del 1° settembre 2009 tra il Consiglio federale svizzero e il Governo del Giappone relativa allo scambio di giovani professionisti |  | 2009-09-01 | 2009-09-01 ([RU 2021 123](https://fedlex.data.admin.ch/eli/oc/2021/123)) |
 | [0.142.114.749](0.142.114.749%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Kirghizistan%20concernente%20la%20riammissione%20di%20persone%E2%80%A6%20%282002%29.md) | Accordo del 23 ottobre 2002 tra il Consiglio federale svizzero e il Governo della Repubblica del Kirghizistan concernente la riammissione di persone senza dimora autorizzata (con allegato) |  | 2003-08-15 | 2003-08-15 ([RU 2004 1117](https://fedlex.data.admin.ch/eli/oc/2004/127)) |
 | [0.142.114.872](0.142.114.872%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Lettonia%20concernente%20la%20soppressione%20reciproca%E2%80%A6%20%281997%29.md) | Accordo del 23 dicembre 1997 tra il Consiglio federale svizzero e il Governo della Repubblica di Lettonia concernente la soppressione reciproca dell'obbligo del visto |  | 1998-01-22 | 2002-07-01 ([RU 2003 2679](https://fedlex.data.admin.ch/eli/oc/2003/413)) |
 | [0.142.114.879](0.142.114.879%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Lettonia%20concernente%20la%20riammissione%20di%20persone%E2%80%A6%20%28con%20prot.%29.md) | Accordo del 23 dicembre 1997 tra il Consiglio federale svizzero e il Governo della Repubblica di Lettonia concernente la riammissione di persone senza dimora autorizzata (Accordo sulla riammissione) (con prot.) |  | 1998-01-22 | 1998-01-22 ([RU 2001 406](https://fedlex.data.admin.ch/eli/oc/2001/79)) |
