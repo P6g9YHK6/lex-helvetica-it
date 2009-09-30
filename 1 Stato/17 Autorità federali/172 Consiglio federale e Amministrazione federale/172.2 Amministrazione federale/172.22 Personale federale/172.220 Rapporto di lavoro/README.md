@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
+![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
 
 ## Atti
 
@@ -27,6 +27,7 @@
 | [172.220.111.7](172.220.111.7%20Ordinanza%20sul%20personale%20dei%20servizi%20di%20pulizia.md) | Ordinanza sul personale dei servizi di pulizia |  | 2002-01-01 | 2009-02-01 ([RU 2008 5643](https://fedlex.data.admin.ch/eli/oc/2008/785)) |
 | [172.220.111.71](172.220.111.71%20Ordinanza%20del%20DFF%20sulla%20valutazione%20del%20personale%20e%20sullo%E2%80%A6%20%28Ordinanza%20DFF%20sul%20personale%20di%20pulizia%29.md) | Ordinanza del DFF sulla valutazione del personale e sullo stipendio del personale dei servizi di pulizia (Ordinanza DFF sul personale di pulizia) |  | 2002-07-01 | 2009-02-01 ([RU 2009 351](https://fedlex.data.admin.ch/eli/oc/2009/61)) |
 | [172.220.111.9](172.220.111.9%20Ordinanza%20sul%20personale%20impiegato%20per%20la%20promozione%20della%20pace%2C%20il%20rafforzamento%E2%80%A6%20%28OPers-PRA%29.md) | Ordinanza del 2 dicembre 2005 sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell'uomo e l'aiuto umanitario (OPers-PRA) | OPers-PRA | 2006-01-01 | 2009-02-01 ([RU 2008 5643](https://fedlex.data.admin.ch/eli/oc/2008/785)) |
+| [172.220.111.91](172.220.111.91%20Ordinanza%20del%20DDPS%20sul%20personale%20impiegato%20per%20la%20promozione%20della%20pace%E2%80%A6%20%28OPers-PRA-DDPS%29.md) | Ordinanza del DDPS del 25 agosto 2009 sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell'uomo e l'aiuto umanitario (OPers-PRA-DDPS) | OPers-PRA-DDPS | 2009-10-01 | 2009-10-01 ([RU 2009 4773](https://fedlex.data.admin.ch/eli/oc/2009/565)) |
 | [172.220.113](172.220.113%20Ordinanza%20del%20Consiglio%20dei%20PF%20sul%20personale%20del%20settore%20dei%20politecnici%20federali%20%28Ordinanza%E2%80%A6.md) | Ordinanza del Consiglio dei PF del 15 marzo 2001 sul personale del settore dei politecnici federali (Ordinanza sul personale del settore dei PF, OPers PF) | OPers PF | 2002-01-01 | 2009-01-01 ([RU 2009 809](https://fedlex.data.admin.ch/eli/oc/2009/134)) |
 | [172.220.113.11](172.220.113.11%20Ordinanza%20sul%20personale%20scientifico%20del%20Politecnico%20federale%20di%20Zurigo.md) | Ordinanza del 12 dicembre 2005 sul personale scientifico del Politecnico federale di Zurigo |  | 2006-01-01 | 2008-08-01 ([RU 2008 4297](https://fedlex.data.admin.ch/eli/oc/2008/607)) |
 | [172.220.113.40](172.220.113.40%20Ordinanza%20del%20Consiglio%20dei%20PF%20sul%20corpo%20professorale%E2%80%A6%20%28Ordinanza%20sul%20corpo%20professorale%20dei%20PF%29.md) | Ordinanza del Consiglio dei PF del 18 settembre 2003 sul corpo professorale dei politecnici federali (Ordinanza sul corpo professorale dei PF) |  | 2004-01-01 | 2009-01-01 ([RU 2009 809](https://fedlex.data.admin.ch/eli/oc/2009/134)) |
