@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
@@ -16,4 +16,3 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [916.113.11](916.113.11%20Ordinanza%20concernente%20la%20valorizzazione%2C%20l%27importazione%20e%20l%27esportazione%E2%80%A6%20%28Ordinanza%20sulle%20patate%29.md) | Ordinanza del 7 dicembre 1998 concernente la valorizzazione, l'importazione e l'esportazione di patate (Ordinanza sulle patate) |  | 1999-01-01 | 2009-07-01 ([RU 2008 3831](https://fedlex.data.admin.ch/eli/oc/2008/517)) |
-| [916.114.11](916.114.11%20Ordinanza%20concernente%20la%20coltivazione%20e%20la%20trasformazione%20di%20barbabietole%E2%80%A6%20%28Ordinanza%20sullo%20zucchero%29.md) | Ordinanza del 7 dicembre 1998 concernente la coltivazione e la trasformazione di barbabietole da zucchero (Ordinanza sullo zucchero) |  | 1999-01-01 | 2007-10-01 ([RU 2007 6263](https://fedlex.data.admin.ch/eli/oc/2007/831)) |
