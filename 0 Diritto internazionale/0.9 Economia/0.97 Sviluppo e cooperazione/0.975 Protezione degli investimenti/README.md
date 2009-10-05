@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 91](https://img.shields.io/badge/Atti-91-A3261F)
+![Atti: 92](https://img.shields.io/badge/Atti-92-A3261F)
 
 ## Atti
 
@@ -25,6 +25,7 @@
 | [0.975.222.3](0.975.222.3%20Accordo%20con%20il%20Regno%20della%20Cambogia%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281996%29.md) | Accordo del 12 ottobre 1996 tra la Confederazione Svizzera e il Regno della Cambogia concernente la promozione e la protezione reciproche degli investimenti |  | 2000-03-28 | 2000-03-28 ([RU 2001 500](https://fedlex.data.admin.ch/eli/oc/2001/99)) |
 | [0.975.223.4](0.975.223.4%20Accordo%20con%20la%20Repubblica%20di%20Capo%20Verde%20concernente%20la%20promozione%20e%20la%20tutela%20reciproche%E2%80%A6%20%281991%29.md) | Accordo del 28 ottobre 1991 tra la Confederazione Svizzera e la Repubblica di Capo Verde concernente la promozione e la tutela reciproche degli investimenti |  | 1992-05-06 | 1992-05-06 ([RU 1993 1253](https://fedlex.data.admin.ch/eli/oc/1993/1253_1253_1253)) |
 | [0.975.224.5](0.975.224.5%20Accordo%20con%20la%20Repubblica%20del%20Cile%20concernente%20la%20promozione%20e%20la%20protezione%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 24 settembre 1999 tra la Confederazione Svizzera e la Repubblica del Cile concernente la promozione e la protezione reciproche degli investimenti (con Protocollo) |  | 2002-05-02 | 2002-05-02 ([RU 2003 753](https://fedlex.data.admin.ch/eli/oc/2003/146)) |
+| [0.975.226.3](0.975.226.3%20Accordo%20con%20la%20Repubblica%20di%20Colombia%20concernente%20la%20promozione%20e%20la%20protezione%20reciproca%E2%80%A6%20%28con%20Prot.%29.md) | Accordo del 17 maggio 2006 tra la Confederazione Svizzera e la Repubblica di Colombia concernente la promozione e la protezione reciproca degli investimenti (con Prot.) |  | 2009-10-06 | 2009-10-06 ([RU 2009 5077](https://fedlex.data.admin.ch/eli/oc/2009/590)) |
 | [0.975.227.6](0.975.227.6%20Accordo%20con%20la%20Repubblica%20democratica%20popolare%20di%20Corea%20concernente%20la%20promozione%E2%80%A6%20%281998%29.md) | Accordo del 14 dicembre 1998 tra la Confederazione Svizzera e la Repubblica democratica popolare di Corea concernente la promozione e la protezione reciproca degli investimenti |  | 2000-11-15 | 2000-11-15 ([RU 2012 673](https://fedlex.data.admin.ch/eli/oc/2012/102)) |
 | [0.975.228.1](0.975.228.1%20Accordo%20sugli%20investimenti%20tra%20la%20Repubblica%20d%27Islanda%2C%20il%20Principato%20del%20Liechtenstein%E2%80%A6%20%28con%20all.%29.md) | Accordo del 15 dicembre 2005 sugli investimenti tra la Repubblica d'Islanda, il Principato del Liechtenstein, la Confederazione Svizzera e la Repubblica di Corea (con all.) |  | 2006-09-01 | 2006-09-28 ([RU 2006 3729](https://fedlex.data.admin.ch/eli/oc/2006/570)) |
 | [0.975.228.5](0.975.228.5%20Accordo%20con%20la%20Repubblica%20di%20Costa%20Rica%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%282000%29.md) | Accordo del 1° agosto 2000 tra la Confederazione svizzera e la Repubblica di Costa Rica concernente la promozione e la protezione reciproche degli investimenti |  | 2002-11-19 | 2002-11-19 ([RU 2004 3927](https://fedlex.data.admin.ch/eli/oc/2004/556)) |
