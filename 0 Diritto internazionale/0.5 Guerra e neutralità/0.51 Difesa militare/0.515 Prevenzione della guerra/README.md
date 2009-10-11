@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
+![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
 
 ## Atti
 
@@ -24,6 +24,7 @@
 | [0.515.091.4](0.515.091.4%20Protocollo%20relativo%20ai%20residuati%20bellici%20esplosivi%20allegato%20alla%20Convenzione%20sul%20divieto%E2%80%A6%20%28con%20all.%29.md) | Protocollo del 28 novembre 2003 relativo ai residuati bellici esplosivi allegato alla Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato (Protocollo V) (con all.) |  | 2006-11-12 | 2009-05-27 ([RU 2009 3199](https://fedlex.data.admin.ch/eli/oc/2009/412)) |
 | [0.515.092](0.515.092%20Convenzione%20sul%20divieto%20dell%27impiego%2C%20del%20deposito%2C%20della%20fabbricazione%20e%20del%20trasferimento%E2%80%A6%20%281997%29.md) | Convenzione del 18 settembre 1997 sul divieto dell'impiego, del deposito, della fabbricazione e del trasferimento delle mine antiuomo e sulla loro distruzione |  | 1999-03-01 | 2007-04-23 ([RU 2007 3755](https://fedlex.data.admin.ch/eli/oc/2007/481)) |
 | [0.515.10](0.515.10%20Convenzione%20concernente%20l%27apertura%20delle%20ostilit%C3%A0%20%281907%29.md) | Convenzione del 18 ottobre 1907 concernente l'apertura delle ostilità |  | 1910-07-11 | 1979-06-01 ([RU 1979 957](https://fedlex.data.admin.ch/eli/oc/1979/957_957_957)) |
+| [0.515.102](0.515.102%20Dichiarazione%20circa%20l%27uso%20di%20proiettili%20che%20spandono%20gas%20asfissianti%20o%20deleteri%20%281899%29.md) | Dichiarazione del 29 luglio 1899 circa l'uso di proiettili che spandono gas asfissianti o deleteri |  | 1900-12-29 | 2009-10-12 ([RU 2009 5379](https://fedlex.data.admin.ch/eli/oc/2009/644)) |
 | [0.515.104](0.515.104%20Dichiarazione%20concernente%20la%20proibizione%20di%20lanciare%20proiettili%20esplodenti%20dall%27alto%20dei%20palloni%20%281907%29.md) | Dichiarazione del 18 ottobre 1907 concernente la proibizione di lanciare proiettili esplodenti dall'alto dei palloni |  | 1910-05-12 | 1985-11-01 ([RU 1985 1604](https://fedlex.data.admin.ch/eli/oc/1985/1604_1604_1604)) |
 | [0.515.105](0.515.105%20Protocollo%20concernente%20la%20proibizione%20di%20usare%20in%20guerra%20gas%20asfissianti%2C%20tossici%20o%20simili%E2%80%A6%20%281925%29.md) | Protocollo del 17 giugno 1925 concernente la proibizione di usare in guerra gas asfissianti, tossici o simili e mezzi batteriologici |  | 1932-07-12 | 2009-10-09 ([RU 2010 27](https://fedlex.data.admin.ch/eli/oc/2010/10)) |
 | [0.515.111](0.515.111%20Convenzione%20internazionale%20concernente%20le%20leggi%20e%20gli%20usi%20della%20guerra%20terrestre%20%28con%20R%29.md) | Convenzione internazionale del 29 luglio 1899 concernente le leggi e gli usi della guerra terrestre (con R) |  | 1907-06-28 | 1979-06-01 ([RU 1972 1776](https://fedlex.data.admin.ch/eli/oc/1972/1572_1604_1776)) |
