@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -17,3 +17,4 @@
 | [0.725.141](0.725.141%20Accordo%20con%20il%20Governo%20della%20Repubblica%20francese%20sul%20raccordo%20autostradale%20tra%20Bardonnex%E2%80%A6%20%28con%20All.%29.md) | Accordo del 27 settembre 1984 tra il Consiglio federale svizzero e il Governo della Repubblica francese sul raccordo autostradale tra Bardonnex (Ginevra) e Saint Julien-en-Genevois (Alta Savoia) (con All.) |  | 1986-04-01 | 1986-04-01 ([RU 1986 451](https://fedlex.data.admin.ch/eli/oc/1986/451_451_451)) |
 | [0.725.142](0.725.142%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Francese%20concernente%20il%20raccordo%20della%20strada%20nazionale%E2%80%A6%20%282004%29.md) | Accordo del 13 luglio 2004 tra il Consiglio federale svizzero e il Governo della Repubblica Francese concernente il raccordo della strada nazionale N2 all'autostrada A35 tra Basilea e Saint-Louis |  | 2006-12-06 | 2006-12-06 ([RU 2007 135](https://fedlex.data.admin.ch/eli/oc/2007/31)) |
 | [0.725.151](0.725.151%20Convenzione%20con%20la%20Repubblica%20Italiana%20su%20la%20costruzione%20e%20l%27esercizio%20d%27una%20galleria%20stradale%E2%80%A6%20%281958%29.md) | Convenzione del 23 maggio 1958 tra la Confederazione Svizzera e la Repubblica Italiana su la costruzione e l'esercizio d'una galleria stradale sotto il Gran San Bernardo |  | 1959-06-13 | 1959-06-13 ([RU 1959 1385](https://fedlex.data.admin.ch/eli/oc/1959/1331_1385_1385)) |
+| [0.725.151.1](0.725.151.1%20Scambio%20di%20lettere%20con%20l%27Italia%20per%20l%27applicazione%20alla%20galleria%20stradale%20del%20Gran%20San%20Bernardo%E2%80%A6%20%282009%29.md) | Scambio di lettere del 7 agosto e 7 settembre 2009 tra la Svizzera e l'Italia per l'applicazione alla galleria stradale del Gran San Bernardo della direttiva europea relativa ai requisiti minimi di sicurezza per le gallerie della rete stradale transeuropea |  | 2009-10-13 | 2009-10-13 ([RU 2010 2143](https://fedlex.data.admin.ch/eli/oc/2010/285)) |
