@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
+![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
 
 ## Atti
 
@@ -34,3 +34,4 @@
 | [0.362.380.018](0.362.380.018%20Scambio%20di%20note%20con%20la%20Comunit%C3%A0%20europea%20relativo%20al%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 28 marzo 2008 tra la Svizzera e la Comunità europea relativo al recepimento del regolamento (CE) n. 2007/2004 del 26 ottobre 2004 che istituisce FRONTEX (Sviluppo dell'acquis di Schengen) |  | 2009-01-30 | 2009-01-30 ([RU 2009 4583](https://fedlex.data.admin.ch/eli/oc/2009/543)) |
 | [0.362.380.019](0.362.380.019%20Scambio%20di%20note%20con%20la%20Comunit%C3%A0%20europea%20relativo%20al%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 28 marzo 2008 tra la Svizzera e la Comunità europea relativo al recepimento del regolamento (CE) n. 863/2007 che istituisce RABIT (Sviluppo dell'acquis di Schengen) |  | 2009-01-30 | 2009-01-30 ([RU 2009 4583](https://fedlex.data.admin.ch/eli/oc/2009/543)) |
 | [0.362.380.020](0.362.380.020%20Scambio%20di%20note%20con%20la%20Comunit%C3%A0%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 23 settembre 2009 tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 810/2009 del Parlamento europeo e del Consiglio, del 13 luglio 2009, che istituisce un codice comunitario dei visti (codice dei visti) (Sviluppo dell'acquis di Schengen) |  | 2009-09-23 | 2009-09-23 ([RU 2009 5281](https://fedlex.data.admin.ch/eli/oc/2009/624)) |
+| [0.362.380.024](0.362.380.024%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 28 marzo 2008 tra la Svizzera e l'Unione europea concernente il recepimento della decisione quadro 2006/960/GAI del Consiglio, del 18 dicembre 2006, relativa alla semplificazione dello scambio di informazioni e intelligence tra le autorità degli Stati membri dell'Unione europea incaricate dell'applicazione della legge (Sviluppo dell'acquis di Schengen) |  | 2009-10-21 | 2009-10-21 ([RU 2009 6915](https://fedlex.data.admin.ch/eli/oc/2009/843)) |
