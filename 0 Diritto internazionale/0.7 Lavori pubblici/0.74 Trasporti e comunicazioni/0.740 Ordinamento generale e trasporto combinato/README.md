@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -16,3 +16,4 @@
 | [0.740.722](0.740.722%20Decisione%20n.%201-2006%20del%20Comitato%20dei%20trasporti%20terrestri%20Comunit%C3%A0-Svizzera%20riguardante%E2%80%A6%20%282006%29.md) | Decisione n. 1/2006 del Comitato dei trasporti terrestri Comunità/Svizzera del 22 giugno 2006 riguardante la creazione di un Osservatorio comune di rilevamento del traffico nella regione alpina |  | 2006-07-01 | 2006-07-01 ([RU 2006 5963](https://fedlex.data.admin.ch/eli/oc/2006/869)) |
 | [0.740.723](0.740.723%20Decisione%20n.%201-2007%20del%20Comitato%20dei%20trasporti%20terrestri%20Comunit%C3%A0-Svizzera%20riguardante%E2%80%A6%20%282007%29.md) | Decisione n. 1/2007 del Comitato dei trasporti terrestri Comunità/Svizzera del 22 giugno 2007 riguardante il sistema di tassazione dei veicoli applicabile in Svizzera dal 1<sup>o</sup> gennaio 2008 |  | 2008-01-01 | 2008-01-01 ([RU 2008 341](https://fedlex.data.admin.ch/eli/oc/2008/90)) |
 | [0.740.81](0.740.81%20Accordo%20europeo%20sulle%20grandi%20linee%20internazionali%20di%20trasporto%20combinato%20e%20sulle%E2%80%A6%20%28con%20All.%29.md) | Accordo europeo del 1<sup>o</sup> febbraio 1991 sulle grandi linee internazionali di trasporto combinato e sulle installazioni connesse (AGTC) (con All.) | AGTC | 1993-10-20 | 2008-06-04 ([RU 2008 3971](https://fedlex.data.admin.ch/eli/oc/2008/537)) |
+| [0.740.811](0.740.811%20Protocollo%20aggiuntivo%20all%27accordo%20europeo%20del%201991%20sulle%20grandi%20linee%20internazionali%E2%80%A6%20%281997%29.md) | Protocollo del 17 gennaio 1997 aggiuntivo all'accordo europeo del 1991 sulle grandi linee internazionali di trasporto combinato e sulle installazioni connesse (AGTC) concernente il trasporto combinato per idrovia (con allegati) |  | 2009-10-29 | 2009-10-29 ([RU 2010 4447](https://fedlex.data.admin.ch/eli/oc/2010/628)) |
