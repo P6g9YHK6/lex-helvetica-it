@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -15,3 +15,4 @@
 | [173.320.3](173.320.3%20Regolamento%20sulle%20tasse%20amministrative%20del%20Tribunale%20amministrativo%20federale%20%28TA-TAF%29.md) | Regolamento del 21 febbraio 2008 sulle tasse amministrative del Tribunale amministrativo federale (TA-TAF) | TA-TAF | 2008-06-01 | 2008-06-01 ([RU 2008 2217](https://fedlex.data.admin.ch/eli/oc/2008/322)) |
 | [173.320.4](173.320.4%20Regolamento%20del%20Tribunale%20amministrativo%20federale%20concernente%20l%27informazione.md) | Regolamento del 21 febbraio 2008 del Tribunale amministrativo federale concernente l'informazione |  | 2008-06-01 | 2008-06-01 ([RU 2008 2221](https://fedlex.data.admin.ch/eli/oc/2008/323)) |
 | [173.321](173.321%20Ordinanza%20dell%27Assemblea%20federale%20sui%20posti%20di%20giudice%20presso%20il%20Tribunale%20amministrativo%20federale.md) | Ordinanza dell'Assemblea federale del 17 giugno 2005 sui posti di giudice presso il Tribunale amministrativo federale |  | 2007-01-01 | 2009-07-01 ([RU 2009 2797](https://fedlex.data.admin.ch/eli/oc/2009/364)) |
+| [173.322](173.322%20Ordinanza%20dell%27Assemblea%20federale%20concernente%20l%27aumento%20temporaneo%20del%20numero%20dei%20posti%20di%20giudice%E2%80%A6.md) | Ordinanza dell'Assemblea federale del 25 settembre 2009 concernente l'aumento temporaneo del numero dei posti di giudice nel Tribunale amministrativo federale |  | 2009-11-01 | 2009-11-01 ([RU 2009 5023](https://fedlex.data.admin.ch/eli/oc/2009/579)) |
