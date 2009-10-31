@@ -9,5 +9,5 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [942.100](942.100%20Legge%20sugli%20esercizi%20pubblici%20%28LEAR%29.md) | Legge sugli esercizi pubblici | LEAR | 2006-04-12 | 2009-01-27 |
-| [942.110](942.110%20Regolamento%20della%20legge%20sugli%20esercizi%20pubblici%20%28RLEAR%29.md) | Regolamento della legge sugli esercizi pubblici | RLEAR | 2006-04-12 | 2009-01-01 |
+| [942.110](942.110%20Regolamento%20della%20legge%20sugli%20esercizi%20pubblici%20%28RLEAR%29.md) | Regolamento della legge sugli esercizi pubblici | RLEAR | 2006-04-12 | 2009-11-01 |
 | [942.120](942.120%20Regolamento%20che%20disciplina%20le%20notifiche%20degli%20ospiti%20alla%20Polizia.md) | Regolamento che disciplina le notifiche degli ospiti alla Polizia |  | 2003-11-21 | 2009-07-14 |
