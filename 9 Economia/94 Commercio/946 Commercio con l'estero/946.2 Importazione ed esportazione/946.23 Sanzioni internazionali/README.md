@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -20,5 +20,4 @@
 | [946.231.157.5](946.231.157.5%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20del%20Myanmar.md) | Ordinanza del 28 giugno 2006 che istituisce provvedimenti nei confronti del Myanmar |  | 2006-06-29 | 2008-09-27 ([RU 2008 4549](https://fedlex.data.admin.ch/eli/oc/2008/637)) |
 | [946.231.16](946.231.16%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Liberia.md) | Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Liberia |  | 2005-01-20 | 2009-09-29 ([RU 2009 4805](https://fedlex.data.admin.ch/eli/oc/2009/572)) |
 | [946.231.169.4](946.231.169.4%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Somalia.md) | Ordinanza del 13 maggio 2009 che istituisce provvedimenti nei confronti della Somalia |  | 2009-05-25 | 2009-05-25 ([RU 2009 2405](https://fedlex.data.admin.ch/eli/oc/2009/295)) |
-| [946.231.17](946.231.17%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20dell%27Uzbekistan.md) | Ordinanza del 18 gennaio 2006 che istituisce provvedimenti nei confronti dell'Uzbekistan |  | 2006-01-31 | 2007-11-13 ([RU 2007 5191](https://fedlex.data.admin.ch/eli/oc/2007/728)) |
 | [946.231.18](946.231.18%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20del%20Sudan.md) | Ordinanza del 25 maggio 2005 che istituisce provvedimenti nei confronti del Sudan |  | 2005-05-26 | 2007-10-23 ([RU 2007 4769](https://fedlex.data.admin.ch/eli/oc/2007/679)) |
