@@ -2,13 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 35](https://img.shields.io/badge/Atti-35-A3261F)
+![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.274.11](0.274.11%20Convenzione%20relativa%20alla%20procedura%20civile%20%281905%29.md) | Convenzione del 17 luglio 1905 relativa alla procedura civile |  | 1909-04-27 | 2001-09-14 ([RU 2001 3037](https://fedlex.data.admin.ch/eli/oc/2001/449)) |
 | [0.274.12](0.274.12%20Convenzione%20relativa%20alla%20procedura%20civile%20%281954%29.md) | Convenzione del 1<sup>o</sup> marzo 1954 relativa alla procedura civile |  | 1957-07-05 | 2009-06-15 ([RU 2009 3637](https://fedlex.data.admin.ch/eli/oc/2009/454)) |
 | [0.274.131](0.274.131%20Convenzione%20relativa%20alla%20notificazione%20e%20alla%20comunicazione%20all%27estero%20degli%20atti%20giudiziari%E2%80%A6%20%281965%29.md) | Convenzione del 15 novembre 1965 relativa alla notificazione e alla comunicazione all'estero degli atti giudiziari e extragiudiziari in materia civile o commerciale |  | 1995-01-01 | 2009-06-15 ([RU 2009 3639](https://fedlex.data.admin.ch/eli/oc/2009/455)) |
 | [0.274.132](0.274.132%20Convenzione%20sull%27assunzione%20all%27estero%20delle%20prove%20in%20materia%20civile%20o%20commerciale%20%281970%29.md) | Convenzione del 18 marzo 1970 sull'assunzione all'estero delle prove in materia civile o commerciale |  | 1995-01-01 | 2005-09-30 ([RU 2005 4989](https://fedlex.data.admin.ch/eli/oc/2005/680)) |
