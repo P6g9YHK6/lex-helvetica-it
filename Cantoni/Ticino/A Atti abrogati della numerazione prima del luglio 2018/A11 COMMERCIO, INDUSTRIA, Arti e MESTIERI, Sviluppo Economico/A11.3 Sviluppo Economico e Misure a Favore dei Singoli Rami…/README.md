@@ -2,13 +2,15 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [11.3.1.1.2](11.3.1.1.2%20Decreto%20esecutivo%20concernente%20lo%20stanziamento%20di%20un%20credito%20complessivo%20di%20fr.%204%E2%80%99500%E2%80%99000.--%20quale%E2%80%A6.md) | Decreto esecutivo concernente lo stanziamento di un credito complessivo di fr. 4’500’000.-- quale contributo a fondo perso a parziale copertura dei costi di manutenzione ordinaria degli impianti di risalita di alcune stazioni turistiche per le stagioni invernali dal 2009 al 2014 |  | 2009-11-27 | 2009-11-27 |
 | [11.3.1.3](11.3.1.3%20Decreto%20legislativo%20concernente%20lo%20stanziamento%20di%20un%20credito%20complessivo%20di%20fr.%204%E2%80%99500%E2%80%99000.--%20quale%E2%80%A6.md) | Decreto legislativo concernente lo stanziamento di un credito complessivo di fr. 4’500’000.-- quale contributo a fondo perso a parziale copertura dei costi di manutenzione ordinaria degli impianti di risalita di alcune stazioni turistiche per le stagioni invernali dal 2009 al 2014 |  | 2009-07-01 | 2009-07-01 |
+| [11.3.1.3.1](11.3.1.3.1%20Decreto%20esecutivo%20concernente%20lo%20stanziamento%20di%20un%20credito%20complessivo%20di%20fr.%204%E2%80%99500%E2%80%99000.--%20quale%E2%80%A6.md) | Decreto esecutivo concernente lo stanziamento di un credito complessivo di fr. 4’500’000.-- quale contributo a fondo perso a parziale copertura dei costi di manutenzione ordinaria degli impianti di risalita di alcune stazioni turistiche per le stagioni invernali dal 2009 al 2014 |  | 2009-11-27 | 2009-11-27 |
 | [11.3.2.1.2](11.3.2.1.2%20Regolamento%20sulla%20formazione%20professionale%20degli%20esercenti.md) | Regolamento sulla formazione professionale degli esercenti |  | 2002-07-12 | 2006-11-17 |
 | [11.3.3.3](11.3.3.3%20Legge%20sull%27%20artigianato.md) | Legge sull' artigianato |  | 1986-05-16 | 1986-05-16 |
 | [11.3.3.3.1](11.3.3.3.1%20Regolamento%20d%E2%80%99applicazione%20della%20Legge%20sull%E2%80%99artigianato.md) | Regolamento d’applicazione della Legge sull’artigianato |  | 2004-10-29 | 2008-04-18 |
