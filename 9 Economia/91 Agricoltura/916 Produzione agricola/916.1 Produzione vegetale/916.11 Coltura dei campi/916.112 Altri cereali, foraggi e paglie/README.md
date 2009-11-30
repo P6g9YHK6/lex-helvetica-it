@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [916.112.231](916.112.231%20Ordinanza%20del%20DFE%20concernente%20le%20agevolazioni%20doganali%2C%20i%20valori%20di%20resa%20e%20le%20ricette%20standard.md) | Ordinanza del DFE concernente le agevolazioni doganali, i valori di resa e le ricette standard |  | 1999-01-01 | 2009-07-01 ([RU 2008 3827](https://fedlex.data.admin.ch/eli/oc/2008/516)) |
+| [916.112.231](916.112.231%20Ordinanza%20del%20DFE%20concernente%20le%20agevolazioni%20doganali%2C%20i%20valori%20di%20resa%20e%20le%20ricette%20standard.md) | Ordinanza del DFE concernente le agevolazioni doganali, i valori di resa e le ricette standard |  | 1999-01-01 | 2009-12-01 ([RU 2009 5881](https://fedlex.data.admin.ch/eli/oc/2009/717)) |
