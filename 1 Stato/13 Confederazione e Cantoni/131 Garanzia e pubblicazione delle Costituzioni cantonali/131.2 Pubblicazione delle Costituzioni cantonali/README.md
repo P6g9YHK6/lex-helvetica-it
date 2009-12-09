@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [131.212](131.212%20Costituzione%20del%20Cantone%20di%20Berna%20%28CostC%29.md) | Costituzione del Cantone di Berna, del 6 giugno 1993 (CostC) | CostC | 1995-01-01 | 2009-12-10 |
 | [131.213](131.213%20Costituzione%20del%20Cantone%20di%20Lucerna.md) | Costituzione del Cantone di Lucerna, del 17 giugno 2007 |  | 2008-01-01 | 2008-01-01 ([fga/2008/359](https://fedlex.data.admin.ch/eli/fga/2008/359)) |
 | [131.218](131.218%20Costituzione%20del%20Cantone%20di%20Zugo.md) | Costituzione del Cantone di Zugo, del 31 gennaio 1894 |  | 1894-07-28 | 2008-03-06 |
 | [131.222.1](131.222.1%20Costituzione%20del%20Cantone%20di%20Basilea%20Citt%C3%A0.md) | Costituzione del Cantone di Basilea Città, del 23 marzo 2005 |  | 2006-07-13 | 2006-07-13 ([fga/2006/614](https://fedlex.data.admin.ch/eli/fga/2006/614)) |
