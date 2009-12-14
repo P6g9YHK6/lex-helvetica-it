@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [701.100](701.100%20Legge%20cantonale%20di%20applicazione%20della%20legge%20federale%20sulla%20pianificazione%20del%20territorio%20%28LST%29.md) | Legge cantonale di applicazione della legge federale sulla pianificazione del territorio | LST | 2006-01-01 | 2009-01-27 |
+| [701.100](701.100%20Legge%20cantonale%20di%20applicazione%20della%20legge%20federale%20sulla%20pianificazione%20del%20territorio%20%28LST%29.md) | Legge cantonale di applicazione della legge federale sulla pianificazione del territorio | LST | 2006-01-01 | 2009-12-15 |
 | [701.110](701.110%20Regolamento%20della%20legge%20cantonale%20di%20applicazione%20della%20legge%20federale%20sulla%20pianificazione%E2%80%A6%20%28RLALPT%29.md) | Regolamento della legge cantonale di applicazione della legge federale sulla pianificazione del territorio | RLALPT | 1997-06-27 | 2006-06-02 |
 | [701.200](701.200%20Decreto%20legislativo%20concernente%20l%E2%80%99adozione%20degli%20Obiettivi%20pianificatori%20cantonali%20del%20Piano%E2%80%A6.md) | Decreto legislativo concernente l’adozione degli Obiettivi pianificatori cantonali del Piano direttore |  | 1991-01-25 | 2007-06-26 |
 | [701.300](701.300%20Legge%20sul%20coordinamento%20delle%20procedure%20%28Lcoord%29.md) | Legge sul coordinamento delle procedure | Lcoord | 2007-01-01 | 2007-01-01 |
