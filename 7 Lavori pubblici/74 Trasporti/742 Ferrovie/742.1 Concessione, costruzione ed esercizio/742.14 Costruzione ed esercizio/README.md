@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -23,4 +23,3 @@
 | [742.144.1](742.144.1%20Ordinanza%20concernente%20il%20risanamento%20fonico%20delle%20ferrovie%20%28ORFF%29.md) | Ordinanza del 14 novembre 2001 concernente il risanamento fonico delle ferrovie (ORFF) | ORFF | 2001-12-15 | 2005-03-01 ([RU 2005 1053](https://fedlex.data.admin.ch/eli/oc/2005/134)) |
 | [742.147.2](742.147.2%20Ordinanza%20concernente%20la%20videosorveglianza%20delle%20Ferrovie%20federali%20svizzere%20%28FFS%29%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 5 dicembre 2003 concernente la videosorveglianza delle Ferrovie federali svizzere (FFS) (Ordinanza sulla videosorveglianza FFS, OVsor-FFS) | OVsor-FFS | 2004-01-01 | 2004-01-01 ([RU 2003 4751](https://fedlex.data.admin.ch/eli/oc/2003/691)) |
 | [742.149.1](742.149.1%20Protocollo%20d%27intesa%20tra%20la%20Confederazione%20Svizzera%2C%20la%20Repubblica%20e%20il%20Cantone%20di%20Ginevra%E2%80%A6.md) | Protocollo d'intesa del 26 aprile 2002 tra la Confederazione Svizzera, la Repubblica e il Cantone di Ginevra e le Ferrovie federali svizzere relativo all'interpretazione e all'esecuzione della Convenzione del 7 maggio 1912 concernente la costruzione e l'esercizio di una linea di congiunzione tra la stazione di Cornavin e quella di Eaux-Vives e la cessione alle Strade ferrate federali della ferrovia da Eaux-Vives alla frontiera nazionale presso Annemasse |  | 2002-08-14 | 2002-08-14 ([RU 2012 7](https://fedlex.data.admin.ch/eli/oc/2012/3)) |
-| [742.149.4](742.149.4%20Ordinanza%20del%20DATEC%20concernente%20il%20calcolo%20della%20riduzione%20dei%20prezzi%20dei%20tracciati%20nel%20trasporto%E2%80%A6.md) | Ordinanza del DATEC del 16 febbraio 2000 concernente il calcolo della riduzione dei prezzi dei tracciati nel trasporto combinato |  | 2000-01-01 | 2002-01-01 ([RU 2002 227](https://fedlex.data.admin.ch/eli/oc/2002/48)) |
