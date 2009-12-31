@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -19,6 +19,7 @@
 | [120.6](120.6%20Ordinanza%20sulle%20prestazioni%20finanziarie%20ai%20Cantoni%20per%20la%20salvaguardia%20della%20sicurezza%20interna%E2%80%A6.md) | Ordinanza del 1° dicembre 1999 sulle prestazioni finanziarie ai Cantoni per la salvaguardia della sicurezza interna (Ordinanza LMSI sulle prestazioni finanziarie) |  | 2000-01-01 | 2009-01-01 ([RU 2008 6305](https://fedlex.data.admin.ch/eli/oc/2008/858)) |
 | [120.71](120.71%20Ordinanza%20sull%27organizzazione%20della%20condotta%20in%20materia%20di%20politica%20di%20sicurezza%20del%20Consiglio%E2%80%A6.md) | Ordinanza del 24 ottobre 2007 sull'organizzazione della condotta in materia di politica di sicurezza del Consiglio federale |  | 2007-12-01 | 2009-01-01 ([RU 2008 6305](https://fedlex.data.admin.ch/eli/oc/2008/858)) |
 | [120.72](120.72%20Ordinanza%20sui%20Servizi%20di%20sicurezza%20di%20competenza%20federale%20%28OSF%29.md) | Ordinanza del 27 giugno 2001 sui Servizi di sicurezza di competenza federale (OSF) | OSF | 2001-08-01 | 2008-10-01 ([RU 2008 4295](https://fedlex.data.admin.ch/eli/oc/2008/606)) |
+| [121](121%20Legge%20federale%20sul%20servizio%20informazioni%20civile%20%28LSIC%29.md) | Legge federale del 3 ottobre 2008 sul servizio informazioni civile (LSIC) | LSIC | 2010-01-01 | 2010-01-01 ([RU 2009 6565](https://fedlex.data.admin.ch/eli/oc/2009/809)) |
 | [122](122%20Ordinanza%20che%20vieta%20il%20gruppo%20%C2%ABAl-Qa%C3%AFda%C2%BB%20e%20le%20organizzazioni%20associate.md) | Ordinanza del 7 novembre 2001 che vieta il gruppo «Al-Qaïda» e le organizzazioni associate |  | 2001-11-08 | 2009-01-01 ([RU 2008 6271](https://fedlex.data.admin.ch/eli/oc/2008/855)) |
 | [124](124%20Ordinanza%20sull%27impiego%20di%20societ%C3%A0%20di%20sicurezza%20private%20da%20parte%20della%20Confederazione%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 31 ottobre 2007 sull'impiego di società di sicurezza private da parte della Confederazione (Ordinanza sull'impiego di società di sicurezza, OISS) | OISS | 2007-12-01 | 2007-12-01 ([RU 2007 5225](https://fedlex.data.admin.ch/eli/oc/2007/739)) |
 | [125](125%20Ordinanza%20concernente%20il%20porto%20di%20uniformi%20straniere%20in%20Svizzera%20e%20dell%27uniforme%20militare%20svizzera%E2%80%A6.md) | Ordinanza del 4 novembre 1970 concernente il porto di uniformi straniere in Svizzera e dell'uniforme militare svizzera all'estero |  | 1971-01-01 | 2001-10-01 ([RU 2001 2323](https://fedlex.data.admin.ch/eli/oc/2001/338)) |
