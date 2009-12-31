@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [742.141.1](742.141.1%20Ordinanza%20sulla%20costruzione%20e%20l%27esercizio%20delle%20ferrovie%20%28Ordinanza%20sulle%20ferrovie%2C%20Oferr%29.md) | Ordinanza del 23 novembre 1983 sulla costruzione e l'esercizio delle ferrovie (Ordinanza sulle ferrovie, Oferr) | Oferr | 1984-01-01 | 2010-01-01 ([RU 2009 5959](https://fedlex.data.admin.ch/eli/oc/2009/729)) |
 | [742.141.11](742.141.11%20Disposizioni%20d%27esecuzione%20dell%27ordinanza%20sulle%20ferrovie%20%28DE-Oferr%29.md) | Disposizioni d'esecuzione del 15 dicembre 1983 dell'ordinanza sulle ferrovie (DE-Oferr) | DE-Oferr | 1984-01-01 | 2006-07-02 ([RU 2006 2357](https://fedlex.data.admin.ch/eli/oc/2006/361)) |
 | [742.141.142.1](742.141.142.1%20Ordinanza%20del%20DATEC%20concernente%20l%27abilitazione%20alla%20guida%20di%20veicoli%20motore%20delle%20ferrovie%20%28OVF%29.md) | Ordinanza del DATEC del 30 ottobre 2003 concernente l'abilitazione alla guida di veicoli motore delle ferrovie (OVF) | OVF | 2003-12-14 | 2005-09-15 ([RU 2005 4525](https://fedlex.data.admin.ch/eli/oc/2005/586)) |
+| [742.141.2](742.141.2%20Ordinanza%20sulle%20attivit%C3%A0%20rilevanti%20per%20la%20sicurezza%20nel%20settore%20ferroviario%20%28OASF%29.md) | Ordinanza del 4 novembre 2009 sulle attività rilevanti per la sicurezza nel settore ferroviario (OASF) | OASF | 2010-01-01 | 2010-01-01 ([RU 2009 5997](https://fedlex.data.admin.ch/eli/oc/2009/734)) |
 | [742.141.3](742.141.3%20Ordinanza%20concernente%20l%27unit%C3%A0%20tecnica%20delle%20ferrovie.md) | Ordinanza del 16 dicembre 1938 concernente l'unità tecnica delle ferrovie |  | 1939-01-01 | 1956-07-01 ([RU 1956 799](https://fedlex.data.admin.ch/eli/oc/1956/735_791_799)) |
 | [742.141.5](742.141.5%20Legge%20federale%20sui%20binari%20di%20raccordo%20ferroviario.md) | Legge federale del 5 ottobre 1990 sui binari di raccordo ferroviario |  | 1992-03-15 | 2010-01-01 ([RU 2009 5597](https://fedlex.data.admin.ch/eli/oc/2009/679)) |
 | [742.141.51](742.141.51%20Ordinanza%20sui%20binari%20di%20raccordo%20%28OBR%29.md) | Ordinanza del 26 febbraio 1992 sui binari di raccordo (OBR) | OBR | 1992-03-15 | 2000-03-01 ([RU 2000 741](https://fedlex.data.admin.ch/eli/oc/2000/124)) |
