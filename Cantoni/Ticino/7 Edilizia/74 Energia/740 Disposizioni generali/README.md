@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [740.100](740.100%20Legge%20cantonale%20sull%E2%80%99energia%20%28LEn%29.md) | Legge cantonale sull’energia | LEn | 2004-11-12 | 2009-01-27 |
+| [740.100](740.100%20Legge%20cantonale%20sull%E2%80%99energia%20%28LEn%29.md) | Legge cantonale sull’energia | LEn | 2004-11-12 | 2010-01-01 |
 | [740.110](740.110%20Regolamento%20sull%27utilizzazione%20dell%27energia%20%28RUEn%29.md) | Regolamento sull'utilizzazione dell'energia | RUEn | 2008-09-19 | 2008-12-12 |
