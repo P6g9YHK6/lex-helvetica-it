@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 108](https://img.shields.io/badge/Atti-108-A3261F)
+![Atti: 109](https://img.shields.io/badge/Atti-109-A3261F)
 
 ## Atti
 
@@ -108,6 +108,7 @@
 | [412.101.221.03](412.101.221.03%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Tecnologa%20di%20stampa-Tecnologo%20di%20stampa%20con%E2%80%A6%20%28EFZ%29.md) | Ordinanza sulla formazione professionale di base Tecnologa di stampa/Tecnologo di stampa con attestato federale di capacità (EFZ) | EFZ | 2009-01-01 | 2009-01-01 ([RU 2009 375](https://fedlex.data.admin.ch/eli/oc/2009/68)) |
 | [412.101.221.04](412.101.221.04%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Operatrice%20di%20linee%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 12 dicembre 2008 sulla formazione professionale di base Operatrice di linee di produzione/Operatore di linee di produzione con attestato federale di capacità (AFC) |  | 2009-02-01 | 2009-02-01 ([RU 2009 563](https://fedlex.data.admin.ch/eli/oc/2009/98)) |
 | [412.101.221.05](412.101.221.05%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Doratrice%20corniciaia-Doratore%20corniciaio%20con%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Doratrice corniciaia/Doratore corniciaio con attestato federale di capacità (AFC) |  | 2010-01-01 | 2010-01-01 ([RU 2009 3443](https://fedlex.data.admin.ch/eli/oc/2009/421)) |
+| [412.101.221.06](412.101.221.06%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Cuoca-Cuoco%20con%20attestato%20federale%20di%20capacit%C3%A0%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Cuoca/Cuoco con attestato federale di capacità (AFC) |  | 2010-01-01 | 2010-01-01 ([RU 2009 3445](https://fedlex.data.admin.ch/eli/oc/2009/422)) |
 | [412.101.241](412.101.241%20Ordinanza%20dell%E2%80%99UFFT%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza dell’UFFT sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DFE%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%20di%20formazione%E2%80%A6.md) | Ordinanza del DFE concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori |  | 2005-04-01 | 2005-04-01 ([RU 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale%20federale%20%28Ordinanza%20sulla%20maturit%C3%A0%20professionale%2C%20OMPr%29.md) | Ordinanza del 24 giugno 2009 sulla maturità professionale federale (Ordinanza sulla maturità professionale, OMPr) | OMPr | 2009-08-01 | 2009-08-01 ([RU 2009 3447](https://fedlex.data.admin.ch/eli/oc/2009/423)) |
