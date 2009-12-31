@@ -16,7 +16,7 @@
 | [350.100](350.100%20Legge%20d%27applicazione%20del%20Codice%20di%20diritto%20processuale%20penale%20svizzero%20%28LACPP%29.md) | Legge d'applicazione del Codice di diritto processuale penale svizzero | LACPP | 2008-05-01 | 2008-05-01 |
 | [350.100](350.100%20Ordinanza%20concernente%20la%20riscossione%20di%20multe%20regolamentari%20sul%20posto%20%281998%29.md) | Ordinanza concernente la riscossione di multe regolamentari sul posto |  | 1998-10-27 | 2008-05-01 |
 | [350.140](350.140%20Ordinanza%20sui%20certificati%20di%20buona%20condotta.md) | Ordinanza sui certificati di buona condotta |  | 1992-09-01 | 2007-04-01 |
-| [350.150](350.150%20Ordinanza%20relativa%20alla%20legislazione%20federale%20sui%20profili%20del%20DNA.md) | Ordinanza relativa alla legislazione federale sui profili del DNA |  | 2008-01-01 | 2008-01-01 |
+| [350.150](350.150%20Ordinanza%20relativa%20alla%20legislazione%20federale%20sui%20profili%20del%20DNA.md) | Ordinanza relativa alla legislazione federale sui profili del DNA |  | 2008-01-01 | 2010-01-01 |
 | [350.200](350.200%20Ordinanza%20sulle%20spese%20della%20procedura%20penale.md) | Ordinanza sulle spese della procedura penale |  | 2001-01-01 | 2001-01-01 |
 | [350.230](350.230%20Ordinanza%20sulle%20tasse%20e%20indennit%C3%A0%20delle%20persone%20cooperanti%20alla%20procedura%20penale%20e%20la%20contabilit%C3%A0%E2%80%A6.md) | Ordinanza sulle tasse e indennità delle persone cooperanti alla procedura penale e la contabilità della procedura penale |  | 2002-08-13 | 2009-04-01 |
 | [350.250](350.250%20Ordinanza%20sulla%20comunicazione%20scritta%20delle%20decisioni%20penali.md) | Ordinanza sulla comunicazione scritta delle decisioni penali |  | 2004-02-15 | 2010-01-01 |
