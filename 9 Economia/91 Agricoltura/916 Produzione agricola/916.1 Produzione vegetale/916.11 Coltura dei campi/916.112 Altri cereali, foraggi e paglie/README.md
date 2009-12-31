@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [916.112.231](916.112.231%20Ordinanza%20del%20DEFR%20concernente%20le%20agevolazioni%20doganali%2C%20i%20valori%20di%20resa%20e%20le%20ricette%20standard.md) | Ordinanza del DEFR del 7 dicembre 1998 concernente le agevolazioni doganali, i valori di resa e le ricette standard |  | 1999-01-01 | 2009-12-01 ([RU 2009 5881](https://fedlex.data.admin.ch/eli/oc/2009/717)) |
+| [916.112.231](916.112.231%20Ordinanza%20del%20DEFR%20concernente%20le%20agevolazioni%20doganali%2C%20i%20valori%20di%20resa%20e%20le%20ricette%20standard.md) | Ordinanza del DEFR del 7 dicembre 1998 concernente le agevolazioni doganali, i valori di resa e le ricette standard |  | 1999-01-01 | 2010-01-01 ([RU 2009 6359](https://fedlex.data.admin.ch/eli/oc/2009/774)) |
