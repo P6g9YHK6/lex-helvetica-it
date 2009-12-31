@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
@@ -27,3 +27,4 @@
 | [350.395](350.395%20Adesione%20del%20Cantone%20dei%20Grigioni%20al%20Concordato%20dei%20Cantoni%20della%20Svizzera%20orientale%20sull%27esecuzione%E2%80%A6.md) | Adesione del Cantone dei Grigioni al Concordato del 29 ottobre 2004 dei Cantoni della Svizzera orientale sull'esecuzione delle pene e delle misure |  | 2007-01-01 | 2007-01-01 ([GR 2006-072](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1399/pdf_file)) |
 | [350.400](350.400%20Concordato%20dei%20Cantoni%20della%20Svizzera%20orientale%20sull%27esecuzione%20delle%20pene%20e%20delle%20misure.md) | Concordato del 29 ottobre 2004 dei Cantoni della Svizzera orientale sull'esecuzione delle pene e delle misure |  | 1989-01-01 | 2007-01-01 ([GR 2006-072](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1399/pdf_file)) |
 | [350.490](350.490%20Ordinanza%20sulla%20procedura%20penale%20amministrativa.md) | Ordinanza sulla procedura penale amministrativa |  | 2000-04-01 | 2000-04-01 |
+| [350.500](350.500%20Legge%20sull%27esecuzione%20giudiziaria%20nel%20Cantone%20dei%20Grigioni.md) | Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni | LEG | 2010-01-01 | 2010-01-01 |
