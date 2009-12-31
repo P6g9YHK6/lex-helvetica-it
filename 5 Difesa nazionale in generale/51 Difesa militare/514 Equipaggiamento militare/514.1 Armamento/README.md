@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [514.10](514.10%20Ordinanza%20sull%27equipaggiamento%20personale%20dei%20militari%20%28OEPM%29.md) | Ordinanza del 5 dicembre 2003 sull'equipaggiamento personale dei militari (OEPM) | OEPM | 2004-01-01 | 2010-01-01 ([RU 2006 4791](https://fedlex.data.admin.ch/eli/oc/2006/733)) |
-| [514.101](514.101%20Ordinanza%20del%20DDPS%20sull%27equipaggiamento%20personale%20dei%20militari%20%28OEPM-DDPS%2C%20OEPer-DDPS%29.md) | Ordinanza del DDPS del 9 dicembre 2003 sull'equipaggiamento personale dei militari(OEPM-DDPS) | OEPer-DDPS | 2004-01-01 | 2008-01-01 ([RU 2008 69](https://fedlex.data.admin.ch/eli/oc/2008/28)) |
+| [514.101](514.101%20Ordinanza%20del%20DDPS%20sull%27equipaggiamento%20personale%20dei%20militari%20%28OEPM-DDPS%2C%20OEPer-DDPS%29.md) | Ordinanza del DDPS del 9 dicembre 2003 sull'equipaggiamento personale dei militari(OEPM-DDPS) | OEPer-DDPS | 2004-01-01 | 2010-01-01 ([RU 2009 6735](https://fedlex.data.admin.ch/eli/oc/2009/826)) |
