@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -19,4 +19,5 @@
 | [831.143.15](831.143.15%20Regolamento%20del%20Tribunale%20arbitrale%20della%20Commissione%20federale%20dell%27assicurazione%20per%20la%20vecchiaia%E2%80%A6.md) | Regolamento dell'11 ottobre 1972 del Tribunale arbitrale della Commissione federale dell'assicurazione per la vecchiaia, i superstiti e l'invalidità |  | 1973-01-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [831.143.32](831.143.32%20Ordinanza%20del%20DFF%20sull%27Ufficio%20centrale%20di%20compensazione%20%28Ordinanza%20UCC%29.md) | Ordinanza del DFF del 3 dicembre 2008 sull'Ufficio centrale di compensazione (Ordinanza UCC) |  | 2009-01-01 | 2009-01-01 ([RU 2008 6485](https://fedlex.data.admin.ch/eli/oc/2008/883)) |
 | [831.143.41](831.143.41%20Ordinanza%20del%20DFI%20sulle%20aliquote%20massime%20dei%20contributi%20alle%20spese%20di%20amministrazione%20nell%27AVS.md) | Ordinanza del DFI del 21 ottobre 2009 sulle aliquote massime dei contributi alle spese di amministrazione nell'AVS |  | 2010-01-01 | 2010-01-01 ([RU 2009 5333](https://fedlex.data.admin.ch/eli/oc/2009/636)) |
+| [831.143.42](831.143.42%20Ordinanza%20del%20DFI%20sui%20sussidi%20per%20le%20spese%20di%20amministrazione%20destinati%20alle%20casse%20cantonali%E2%80%A6.md) | Ordinanza del DFI del 21 ottobre 2009 sui sussidi per le spese di amministrazione destinati alle casse cantonali di compensazione dell'AVS |  | 2010-01-01 | 2010-01-01 ([RU 2009 5335](https://fedlex.data.admin.ch/eli/oc/2009/637)) |
 | [831.192.1](831.192.1%20Ordinanza%20concernente%20l%27amministrazione%20dei%20fondi%20di%20compensazione%20dell%27assicurazione%E2%80%A6.md) | Ordinanza del 2 dicembre 1996 concernente l'amministrazione dei fondi di compensazione dell'assicurazione per la vecchiaia e per i superstiti, dell'assicurazione per l'invalidità e dell'ordinamento delle indennità per perdita di guadagno (Ordinanza concernente l'amministrazione dei fondi di compensazione dell'AVS, dell'AI e delle IPG) |  | 1997-01-01 | 2008-01-01 ([RU 2007 4525](https://fedlex.data.admin.ch/eli/oc/2007/637)) |
