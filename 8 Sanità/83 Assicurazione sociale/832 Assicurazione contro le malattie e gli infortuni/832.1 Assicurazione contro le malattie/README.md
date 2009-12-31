@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -27,4 +27,5 @@
 | [832.112.51](832.112.51%20Ordinanza%20del%20DFI%20concernente%20gli%20indici%20del%20livello%20dei%20prezzi%20ed%20i%20premi%20minimi%202007%E2%80%A6%20%282006-857%29.md) | Ordinanza del DFI del 20 novembre 2006 concernente gli indici del livello dei prezzi ed i premi minimi 2007 per il diritto alla riduzione dei premi nella Comunità europea, in Islanda e in Norvegia |  | 2007-01-01 | 2007-01-01 ([RU 2006 5781](https://fedlex.data.admin.ch/eli/oc/2006/857)) |
 | [832.112.51](832.112.51%20Ordinanza%20del%20DFI%20concernente%20gli%20indici%20del%20livello%20dei%20prezzi%20ed%20i%20premi%20minimi%202008%E2%80%A6%20%282007%29.md) | Ordinanza del DFI del 22 novembre 2007 concernente gli indici del livello dei prezzi ed i premi minimi 2008 per il diritto alla riduzione dei premi nella Comunità europea, in Islanda e in Norvegia |  | 2008-01-01 | 2008-01-01 ([RU 2007 6857](https://fedlex.data.admin.ch/eli/oc/2007/883)) |
 | [832.112.51](832.112.51%20Ordinanza%20del%20DFI%20concernente%20gli%20indici%20del%20livello%20dei%20prezzi%20ed%20i%20premi%20minimi%202009%E2%80%A6%20%282009-371%29.md) | Ordinanza del DFI del 27 maggio 2009 concernente gli indici del livello dei prezzi ed i premi minimi 2009 per il diritto alla riduzione dei premi nella Comunità europea, in Islanda e in Norvegia |  | 2009-06-01 | 2009-06-01 ([RU 2009 2837](https://fedlex.data.admin.ch/eli/oc/2009/371)) |
+| [832.112.51](832.112.51%20Ordinanza%20del%20DFI%20concernente%20gli%20indici%20del%20livello%20dei%20prezzi%20ed%20i%20premi%20minimi%202010%E2%80%A6%20%282009-806%29.md) | Ordinanza del DFI del 20 novembre 2009 concernente gli indici del livello dei prezzi ed i premi minimi 2010 per il diritto alla riduzione dei premi nella Comunità europea, in Islanda e in Norvegia |  | 2010-01-01 | 2010-01-01 ([RU 2009 6557](https://fedlex.data.admin.ch/eli/oc/2009/806)) |
 | [832.14](832.14%20Legge%20federale%20sull%27adeguamento%20dei%20contributi%20cantonali%20per%20le%20cure%20stazionarie%20all%27interno%E2%80%A6.md) | Legge federale del 21 giugno 2002 sull'adeguamento dei contributi cantonali per le cure stazionarie all'interno dei Cantoni in base alla legge federale sull'assicurazione malattie |  | 2002-01-01 | 2008-01-01 ([RU 2008 9](https://fedlex.data.admin.ch/eli/oc/2008/5)) |
