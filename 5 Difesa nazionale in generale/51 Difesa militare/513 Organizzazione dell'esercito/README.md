@@ -17,7 +17,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [513.1](513.1%20Ordinanza%20dell%27Assemblea%20federale%20sull%27organizzazione%20dell%27esercito%20%28Organizzazione%20dell%27esercito%2C%20OEs%29.md) | Ordinanza dell'Assemblea federale del 4 ottobre 2002 sull'organizzazione dell'esercito (Organizzazione dell'esercito, OEs) | OEs | 2004-01-01 | 2009-07-01 ([RU 2009 3131](https://fedlex.data.admin.ch/eli/oc/2009/383)) |
+| [513.1](513.1%20Ordinanza%20dell%27Assemblea%20federale%20sull%27organizzazione%20dell%27esercito%20%28Organizzazione%20dell%27esercito%2C%20OEs%29.md) | Ordinanza dell'Assemblea federale del 4 ottobre 2002 sull'organizzazione dell'esercito (Organizzazione dell'esercito, OEs) | OEs | 2004-01-01 | 2010-01-01 ([RU 2009 6921](https://fedlex.data.admin.ch/eli/oc/2009/846)) |
 | [513.11](513.11%20Ordinanza%20sull%27organizzazione%20dell%27esercito%20%28OOE%29.md) | Ordinanza del 26 novembre 2003 sull'organizzazione dell'esercito (OOE) | OOE | 2004-01-01 | 2010-01-01 ([RU 2009 6499](https://fedlex.data.admin.ch/eli/oc/2009/794)) |
 | [513.111](513.111%20Ordinanza%20del%20DDPS%20sull%27organizzazione%20dell%27esercito%20%28OOE-DDPS%29.md) | Ordinanza del DDPS del 28 novembre 2003 sull'organizzazione dell'esercito (OOE-DDPS) | OOE-DDPS | 2004-01-01 | 2010-01-01 ([RU 2009 6501](https://fedlex.data.admin.ch/eli/oc/2009/795)) |
 | [513.12](513.12%20Ordinanza%20sullo%20stato%20maggiore%20del%20Consiglio%20federale%20Centrale%20nazionale%20d%27allarme%20%28OSMCN%29.md) | Ordinanza del 21 maggio 2008 sullo stato maggiore del Consiglio federale Centrale nazionale d'allarme (OSMCN) | OSMCN | 2008-06-15 | 2008-06-15 ([RU 2008 2441](https://fedlex.data.admin.ch/eli/oc/2008/351)) |
