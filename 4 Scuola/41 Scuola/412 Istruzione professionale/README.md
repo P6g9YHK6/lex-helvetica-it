@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 116](https://img.shields.io/badge/Atti-116-A3261F)
+![Atti: 117](https://img.shields.io/badge/Atti-117-A3261F)
 
 ## Atti
 
@@ -116,6 +116,7 @@
 | [412.101.221.11](412.101.221.11%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Decoratrice%203D-Decoratore%203D%20con%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 13 agosto 2009 sulla formazione professionale di base Decoratrice 3D/Decoratore 3D con attestato federale di capacità (AFC) |  | 2010-01-01 | 2010-01-01 ([RU 2009 5173](https://fedlex.data.admin.ch/eli/oc/2009/605)) |
 | [412.101.221.12](412.101.221.12%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Assistente%20dentale%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 20 agosto 2009 sulla formazione professionale di base Assistente dentale con attestato federale di capacità (AFC) |  | 2010-01-01 | 2010-01-01 ([RU 2009 5197](https://fedlex.data.admin.ch/eli/oc/2009/613)) |
 | [412.101.221.13](412.101.221.13%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Fabbro%20di%20veicoli%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 25 agosto 2009 sulla formazione professionale di base Fabbro di veicoli con attestato federale di capacità (AFC) |  | 2010-01-01 | 2010-01-01 ([RU 2009 5331](https://fedlex.data.admin.ch/eli/oc/2009/635)) |
+| [412.101.221.14](412.101.221.14%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Pittrice%20su%20vetro-Pittore%20su%20vetro%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 28 agosto 2009 sulla formazione professionale di base Pittrice su vetro/Pittore su vetro con attestato federale di capacità (AFC) |  | 2010-01-01 | 2010-01-01 ([RU 2009 5395](https://fedlex.data.admin.ch/eli/oc/2009/652)) |
 | [412.101.241](412.101.241%20Ordinanza%20della%20SEFRI%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DEFR%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29.md) | Ordinanza del DEFR dell' 11 marzo 2005 concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2005-04-01 | 2005-04-01 ([RU 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale%20federale%20%28Ordinanza%20sulla%20maturit%C3%A0%20professionale%2C%20OMPr%29.md) | Ordinanza del 24 giugno 2009 sulla maturità professionale federale (Ordinanza sulla maturità professionale, OMPr) | OMPr | 2009-08-01 | 2009-08-01 ([RU 2009 3447](https://fedlex.data.admin.ch/eli/oc/2009/423)) |
