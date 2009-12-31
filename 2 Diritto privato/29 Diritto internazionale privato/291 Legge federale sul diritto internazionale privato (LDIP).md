@@ -3,8 +3,8 @@ sr: "291"
 title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20090701/it"
-version_date: "2009-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20100101/it"
+version_date: "2010-01-01"
 type: "Legge federale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LDIP)
 
-del 18 dicembre 1987 (Stato 1° luglio 2009)
+del 18 dicembre 1987 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1072,8 +1072,49 @@ Sono fatte salve le disposizioni di altre leggi federali in materia di diritti r
 <sup>2</sup> Le decisioni straniere concernenti diritti reali su cose mobili sono riconosciute in Svizzera se pronunciate:
 
 - a. nello Stato di domicilio del convenuto;
-- b. nello Stato di situazione della cosa, sempreché il convenuto vi dimori abitualmente, o
-- c. nello Stato del foro prorogato.
+- b. nello Stato di situazione della cosa, sempreché il convenuto vi dimori abitualmente.
+- c. ...[^art_108-1]
+
+[^art_108-1]: Abrogata dall'art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario, con effetto dal 1° gen. 2010 (RU 2009 6579 6581; FF 2006 8533). 
+
+## Capitolo 7a:[^capitolo_7a_22-1]
+
+[^capitolo_7a_22-1]: Introdotto dall'art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario, in vigore dal 1° gen. 2010 (RU 2009 6579 6581; FF 2006 8533). 
+
+## Strumenti finanziari detenuti presso un intermediario
+
+### I. Definizione
+
+#### Art. 108a <a id="art-108a"></a>
+
+Per strumenti finanziari detenuti presso un intermediario finanziario si intendono quelli ai sensi della Convenzione dell’Aia del 5 luglio 2006[^art_108a-1] sulla legge applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario.
+
+[^art_108a-1]: RS 0.957.1; FF 2006 8655 
+
+### II. Competenza
+
+#### Art. 108b <a id="art-108b"></a>
+
+<sup>1</sup> Per le azioni derivanti da strumenti finanziari detenuti presso un intermediario finanziario sono competenti i tribunali svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale del convenuto.
+
+<sup>2</sup> Per le azioni derivanti da strumenti finanziari detenuti presso un intermediario finanziario fondate sull’attività di una stabile organizzazione in Svizzera sono inoltre competenti i tribunali del luogo dell’organizzazione medesima.
+
+### III. Diritto applicabile
+
+#### Art. 108c <a id="art-108c"></a>
+
+Agli strumenti finanziari detenuti presso un intermediario finanziario si applica la Convenzione dell’Aia del 5 luglio 2006[^art_108c-1] sulla legge applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario.
+
+[^art_108c-1]: RS 0.957.1; FF 2006 8655 
+
+### IV. Decisioni straniere
+
+#### Art. 108d <a id="art-108d"></a>
+
+Le decisioni straniere in materia di strumenti finanziari detenuti presso un intermediario finanziario sono riconosciute in Svizzera se pronunciate:
+
+- a. nello Stato in cui il convenuto era domiciliato o dimorava abitualmente; o
+- b. nello Stato in cui il convenuto aveva la stabile organizzazione, qualora concernano le pretese derivanti dalla gestione di tale organizzazione.
 
 ## Capitolo 8: Diritti immateriali
 
@@ -1494,18 +1535,17 @@ Se il creditore ha pretese contro più debitori, le conseguenze giuridiche sotto
 - b. nello Stato in cui il convenuto dimorava abitualmente, sempreché le pretese siano connesse con un’attività svolta in tale Sta-
 - to.
 
-<sup>2</sup> La decisione straniera è inoltre riconosciuta se:
+<sup>2</sup> La decisione straniera è inoltre riconosciuta se: a. concerne una prestazione contrattuale, è stata pronunciata nello Stato di adempimento della medesima e il convenuto non era domiciliato in Svizzera;
 
-- a. concerne una prestazione contrattuale, è stata pronunciata nello Stato di adempimento della medesima e il convenuto non era domiciliato in Svizzera;
 - b. concerne pretese derivanti da contratti con consumatori, è stata pronunciata nel domicilio o nella dimora abituale del consumatore e sono adempiute le condizioni di cui all’articolo 120 capoverso 1;
 - c. concerne pretese derivanti da un contratto di lavoro, è stata pronunciata nel luogo di lavoro o dell’azienda e il lavoratore non era domiciliato in Svizzera;
 - d. concerne pretese derivanti dall’esercizio di una stabile organizzazione ed è stata pronunciata nella sede della medesima;
 - e. concerne pretese derivanti da indebito arricchimento, è stata pronunciata nel luogo di commissione o di effetto dell’atto e il convenuto non era domiciliato in Svizzera o
 - f. concerne pretese derivanti da atto illecito, è stata pronunciata nel luogo di commissione o di effetto dell’atto e il convenuto non era domiciliato in Svizzera.
 
-## Capitolo 9a:[^capitolo_9a_31_trust-1] Trust
+## Capitolo 9a:[^capitolo_9a_35_trust-1] Trust
 
-[^capitolo_9a_31_trust-1]: Introdotto dall’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore dal 1° lug. 2007 (RU 2007 2849 2853; FF 2006 517). 
+[^capitolo_9a_35_trust-1]: Introdotto dall’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore dal 1° lug. 2007 (RU 2007 2849 2853; FF 2006 517). 
 
 ### I. Definizione
 
@@ -1521,8 +1561,9 @@ Per trust s’intendono i trust istituiti con atto giuridico ai sensi della Conv
 
 <sup>1</sup> In materia di trust è determinante la proroga di foro conformemente alle disposizioni del trust. La scelta o una relativa abilitazione contenuta in tali disposizioni va osservata soltanto se effettuata in forma scritta o altra forma che ne consenta la prova per testo. Salvo diversa stipulazione, il foro prorogato è esclusivo. L’articolo 5 capoverso 2 si applica per analogia.
 
-<sup>2</sup> Il tribunale pattuito non può declinare la propria competenza se: a. una parte, il trust o un trustee ha il domicilio, la dimora abituale o una stabile organizzazione nel Cantone del tribunale pattuito; o
+<sup>2</sup> Il tribunale pattuito non può declinare la propria competenza se:
 
+- a. una parte, il trust o un trustee ha il domicilio, la dimora abituale o una stabile organizzazione nel Cantone del tribunale pattuito; o
 - b. una parte rilevante dei beni posti in trust si trova in Svizzera.
 
 <sup>3</sup> In assenza di una proroga di foro valida o se in base a quest’ultima al tribunale pattuito non spetta la competenza esclusiva, sono competenti i tribunali svizzeri:
@@ -1557,9 +1598,8 @@ Per trust s’intendono i trust istituiti con atto giuridico ai sensi della Conv
 
 #### Art. 149e <a id="art-149e"></a>
 
-<sup>1</sup> Le decisioni straniere in materia di trust sono riconosciute in Svizzera se:
+<sup>1</sup> Le decisioni straniere in materia di trust sono riconosciute in Svizzera se: a. sono state pronunciate da un tribunale validamente pattuito ai sensi dell’articolo 149b capoverso 1;
 
-- a. sono state pronunciate da un tribunale validamente pattuito ai sensi dell’articolo 149b capoverso 1;
 - b. sono state pronunciate nello Stato di domicilio, di dimora abituale o della stabile organizzazione del convenuto;
 - c. sono state pronunciate nello Stato di sede del trust;
 - d. sono state pronunciate nello Stato al cui diritto è assoggettato il trust; o
@@ -1593,8 +1633,9 @@ Per trust s’intendono i trust istituiti con atto giuridico ai sensi della Conv
 
 ##### Art. 152 <a id="art-152"></a>
 
-Per le azioni contro le persone responsabili giusta l’articolo 159, come anche contro la società estera per la quale esse agiscono, sono competenti: a. i tribunali svizzeri del domicilio o, mancanza di domicilio, della dimora abituale del convenuto o
+Per le azioni contro le persone responsabili giusta l’articolo 159, come anche contro la società estera per la quale esse agiscono, sono competenti:
 
+- a. i tribunali svizzeri del domicilio o, mancanza di domicilio, della dimora abituale del convenuto o
 - b. i tribunali svizzeri del luogo in cui la società è amministrata effettivamente.
 
 #### 3. Misure protettive
@@ -2070,7 +2111,8 @@ Salvo diversa pattuizione delle parti, il tribunale arbitrale può emettere deci
 <sup>2</sup> Il lodo può essere impugnato soltanto se:
 
 - a. l’arbitro unico è stato nominato irregolarmente o il tribunale arbitrale è stato costituito irregolarmente;
-- b. il tribunale arbitrale si è dichiarato, a torto, competente o incompetente; c. il tribunale arbitrale ha deciso punti litigiosi che non gli erano stati sottoposti o ha omesso di giudicare determinate conclusioni;
+- b. il tribunale arbitrale si è dichiarato, a torto, competente o incompetente;
+- c. il tribunale arbitrale ha deciso punti litigiosi che non gli erano stati sottoposti o ha omesso di giudicare determinate conclusioni;
 - d. è stato violato il principio della parità di trattamento delle parti o il loro diritto di essere sentite;
 - e. è incompatibile con l’ordine pubblico.
 
@@ -2171,7 +2213,7 @@ Sono abrogati:
 - d. l’articolo 85 della legge federale del 19 dicembre 1958[^i_abrogazioni-3] sulla circolazione stradale;
 - e. l’articolo 30 della legge federale 26 settembre 1890[^i_abrogazioni-4] sulla protezione delle marche di fabbrica e di commercio, delle indicazioni di provenienza di merci e delle distinzioni industriali;
 - f. l’articolo 14 capoverso 3 della legge federale del 30 marzo 1900[^i_abrogazioni-5] sui disegni e modelli industriali;
-- g. l’articolo 41 capoverso 2 della legge federale del 20 marzo 1975<sup>73</sup> sulla pro-tezione delle nuove piante.
+- g. l’articolo 41 capoverso 2 della legge federale del 20 marzo 1975<sup>77</sup> sulla pro-tezione delle nuove piante.
 
 [^i_abrogazioni-1]: [CS 2 723; RU 1972 2653 n. II 1, 1977 237 n. II 1, 1986 122 n. II 1] 
 [^i_abrogazioni-2]: RS 220 
@@ -2181,9 +2223,9 @@ Sono abrogati:
 
 ## II. Modifiche
 
-### 1. Legge federale del 16 dicembre 1943[^1_legge_federale_del_16_dicembre_194374_-1] sull’organizzazione giudiziaria
+### 1. Legge federale del 16 dicembre 1943[^1_legge_federale_del_16_dicembre_194378_-1] sull’organizzazione giudiziaria
 
-[^1_legge_federale_del_16_dicembre_194374_-1]: [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1] 
+[^1_legge_federale_del_16_dicembre_194378_-1]: [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1] 
 
 #### Art. 43 titolo marginale e cpv. 1 <a id="art-43-2"></a>
 
@@ -2223,15 +2265,15 @@ Sono abrogati:
 
 …
 
-### 2. Legge federale del 25 giugno 1954[^2_legge_federale_del_25_giugno_195475_su-1] sui brevetti d’invenzione
+### 2. Legge federale del 25 giugno 1954[^2_legge_federale_del_25_giugno_195479_su-1] sui brevetti d’invenzione
 
-[^2_legge_federale_del_25_giugno_195475_su-1]: RS 232.14. La modifica qui appresso é inserita nella LF menzionata. RS 273. La modifica qui appresso é inserita nella L menzionata. 
+[^2_legge_federale_del_25_giugno_195479_su-1]: RS 232.14. La modifica qui appresso é inserita nella LF menzionata. RS 273. La modifica qui appresso é inserita nella L menzionata. 
 
 #### Art. 75 cpv. 1 lett. b <a id="art-75-2"></a>
 
 …
 
-### 3. Legge federale del 4 dicembre 1947<sup>76</sup> di procedura civile
+### 3. Legge federale del 4 dicembre 1947<sup>80</sup> di procedura civile
 
 #### Art. 2 cpv. 2 <a id="art-2-2"></a>
 
@@ -2239,6 +2281,6 @@ Sono abrogati:
 
 <sup>1</sup> Per le azioni derivanti da atto illecito sono competenti i tribunali 1. Principio svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale del convenuto. Inoltre sono competenti i tribunali svizzeri del luogo dell’atto o dell’evento e, per le azioni concernenti l’attività di 
 
-Data dell’entrata in vigore: 1° gennaio 198967
+Data dell’entrata in vigore: 1° gennaio 198971
 
-<sup>67</sup> DCF del 27 ott. 1988 (RU 1988 1827) 
+<sup>71</sup> DCF del 27 ott. 1988 (RU 1988 1827) 
