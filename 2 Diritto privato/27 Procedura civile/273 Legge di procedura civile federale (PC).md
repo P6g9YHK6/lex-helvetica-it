@@ -3,8 +3,8 @@ sr: "273"
 title: "Legge del 4 dicembre 1947 di procedura civile federale"
 short: "PC"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421/20070101/it"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421/20100101/it"
+version_date: "2010-01-01"
 type: "Legge federale"
 adopted: "1947-12-04"
 in_force_since: "1948-07-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Legge di procedura civile federale
 
-del 4 dicembre 1947 (Stato 18  aprile 2006)
+del 4 dicembre 1947 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -60,9 +60,11 @@ Competenza [^art_2-1] L’azione può essere promossa al Tribunale federale solo
 
 #### Art. 4 <a id="art-4"></a>
 
-<sup>1</sup> Il giudice e le parti devono servirsi di una delle lingue nazionali della Confederazione.
+<sup>1</sup> Il giudice e le parti devono servirsi di una delle lingue ufficiali della Confederazione.[^art_4-1]
 
 <sup>2</sup> Ove occorra, il giudice ordina la traduzione.
+
+[^art_4-1]: Nuovo testo giusta il n. II 2 dell’all. alla legge del 5 ott. 2007 sulle lingue, in vigore dal 1° gen. 2010 (RS 441.1). 
 
 ### Giudice delegato
 
@@ -306,7 +308,7 @@ Per accertare l’esistenza o l’inesistenza di un rapporto di diritto può ess
 
 <sup>1</sup> La petizione è notificata al convenuto fissandogli un termine per la risposta.
 
-<sup>2</sup> Se il convenuto richiede che siano fornite garanzie per le spese ripetibili, giusta l’articolo 62 capoverso 2 LTF<sup>13</sup>, il termine è sospeso.<sup>14</sup> Se la richiesta è respinta o se le garanzie sono state fornite, il giudice fissa un nuovo termine per la risposta.
+<sup>2</sup> Se il convenuto richiede che siano fornite garanzie per le spese ripetibili, giusta l’articolo 62 capoverso 2 LTF<sup>14</sup>, il termine è sospeso.<sup>15</sup> Se la richiesta è respinta o se le garanzie sono state fornite, il giudice fissa un nuovo termine per la risposta.
 
 #### Risposta alla petizione
 
@@ -332,7 +334,7 @@ La risposta deve contenere:
 
 #### Domanda riconvenzionale
 
-#### 13 RS 173.110 14 Nuovo testo giusta il n. 5 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RS 173.110).
+#### 14 RS 173.110 15 Nuovo testo giusta il n. 5 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RS 173.110).
 
 ##### Art. 31 <a id="art-31"></a>
 
@@ -439,15 +441,15 @@ Il giudice delegato prende le misure idonee ad assicurare le prove in pericolo d
 - a.[^art_42-1] la persona interrogata su fatti la cui rivelazione esporrebbe a procedimento penale, a grave disonore o a un danno pecuniario immediato lei stessa o:
 - 1. il suo coniuge, il suo partner registrato o la persona con cui convive di fatto,
 - 2. i suoi parenti o affini in linea retta e in secondo grado della linea collaterale;
-- a.<sup>bis 17</sup> le persone nei confronti delle quali, secondo l’articolo 27<sup>bis</sup> del Codice penale[^art_42-2], non possono essere inflitte pene né presi provvedimenti processuali qualora rifiutino di testimoniare;
-- b. le persone menzionate nell’articolo 321 numero 1 del Codice penale svizzero, se si tratta di fatti che, secondo quest’articolo, concernono il segreto professionale, salvo che l’interessato abbia dato il suo consenso alla rivelazione del segreto.
+- a.<sup>bis 18</sup> le persone nei confronti delle quali, secondo l’articolo 27<sup>bis</sup> del Codice penale[^art_42-2], non possono essere inflitte pene né presi provvedimenti processuali qualora rifiutino di testimoniare;
+- b. le persone menzionate nell’articolo 321 numero 1 del Codice penale, se si tratta di fatti che, secondo quest’articolo, concernono il segreto professionale, salvo che l’interessato abbia dato il suo consenso alla rivelazione del segreto.
 
 <sup>2</sup> Il giudice può dispensare il testimonio dalla rivelazione di altri segreti professionali, come pure di un segreto d’affari quando, anche tenuto conto delle misure precauzionali dell’articolo 38, l’interesse del testimonio a mantenere il segreto supera l’interesse della parte a rivelarlo.
 
 <sup>3</sup> Per quanto concerne l’obbligo dei funzionari di deporre su fatti di cui hanno avuto notizia nell’esercizio delle loro funzioni, sono applicabili le disposizioni restrittive del diritto amministrativo federale o cantonale.
 
 [^art_42-1]: Nuovo testo giusta il n. 15 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231). 
-[^art_42-2]: RS 311.0 
+[^art_42-2]: RS 311.0. Ora: l’art. 28a. 
 
 #### Citazione
 
@@ -463,9 +465,11 @@ La citazione deve enunciare sommariamente i fatti sui quali il testimonio sarà 
 
 <sup>2</sup> Il testimonio non comparso senza sufficiente giustificazione è condannato al pagamento delle spese causate dalla sua assenza. Egli può essere condotto con la forza all’udienza.
 
-<sup>3</sup> Il testimonio che, citato una seconda volta, non compare senza giustificazione sufficiente o, nonostante la comminatoria di sanzioni penali, rifiuta senza legittimo motivo di deporre è punito con l’arresto sino a dieci giorni o con la multa sino a 300 franchi.
+<sup>3</sup> Il testimonio che, citato una seconda volta, non compare senza giustificazione sufficiente o, nonostante la comminatoria di sanzioni penali, rifiuta senza legittimo motivo di deporre è punito con l’arresto sino a dieci giorni o con la multa sino a 300 franchi.[^art_44-1]
 
 <sup>4</sup> Sul diritto di non deporre e sull’inflizione della pena per disobbedienza decide il giudice delegato; in sede di dibattimento principale, il tribunale.
+
+[^art_44-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2−6 del Codice penale (RS 311.0), nel testo della LF del 13 dic. 2002 (RU 2006 3459). 
 
 #### Audizione
 
@@ -473,7 +477,7 @@ La citazione deve enunciare sommariamente i fatti sui quali il testimonio sarà 
 
 <sup>1</sup> Ciascun testimonio è esaminato in modo che gli altri testi da sentire non siano presenti. Se le sue dichiarazioni sono in contraddizione con quelle d’altri testimoni, egli può essere messo a confronto con essi.
 
-<sup>2</sup> Al testimonio dev’essere richiamato, quando occorre, il suo diritto di non deporre; egli sarà esortato a dire la verità e ammonito sulle sanzioni che l’articolo 307 del Codice penale svizzero[^art_45-1] prevede per la falsa testimonianza.
+<sup>2</sup> Al testimonio dev’essere richiamato, quando occorre, il suo diritto di non deporre; egli sarà esortato a dire la verità e ammonito sulle sanzioni che l’articolo 307 del Codice penale[^art_45-1] prevede per la falsa testimonianza.
 
 [^art_45-1]: RS 311.0 
 
@@ -641,7 +645,7 @@ Il perito ha diritto al rimborso delle sue spese, come pure ad un onorario secon
 
 <sup>1</sup> Se lo reputa opportuno in base al risultato dell’interrogatorio delle parti, il giudice può obbligare una di esse, sotto comminatoria di pena, a ripetere le sue dichiarazioni su fatti determinati.
 
-<sup>2</sup> Prima di procedere al nuovo interrogatorio, egli deve esortare la parte a dire la verità ed ammonirla sulle sanzioni che l’articolo 306 del Codice penale svizzero[^art_64-1] prevede per la falsa dichiarazione in giudizio.
+<sup>2</sup> Prima di procedere al nuovo interrogatorio, egli deve esortare la parte a dire la verità ed ammonirla sulle sanzioni che l’articolo 306 del Codice penale[^art_64-1] prevede per la falsa dichiarazione in giudizio.
 
 [^art_64-1]: RS 311.0 
 
@@ -758,13 +762,14 @@ La sentenza che condanna una parte al pagamento di una somma di denaro o alla pr
 
 #### Art. 76 <a id="art-76"></a>
 
-<sup>1</sup> La sentenza che condanna dei privati a compiere un atto prevede d’ufficio la comminatoria che, nel caso in cui non ottemperassero all’ingiunzione entro il termine fissato, essi incorrono nelle pene per la disobbedienza, previste dall’articolo 292 del Codice penale svizzero[^art_76-1]. La sentenza che ingiunge ad una parte di astenersi da un atto commina la stessa pena per ogni contravvenzione a questo divieto.
+<sup>1</sup> La sentenza che condanna dei privati a compiere un atto prevede d’ufficio la comminatoria che, nel caso in cui non ottemperassero all’ingiunzione entro il termine fissato, essi incorrono nelle pene per la disobbedienza, previste dall’articolo 292 del Codice penale[^art_76-1]. La sentenza che ingiunge ad una parte di astenersi da un atto commina la stessa pena per ogni contravvenzione a questo divieto.
 
-<sup>2</sup> Il procedimento penale ha luogo a querela dell’avente diritto conformemente agli articoli 28 a 31 del Codice penale svizzero. È impregiudicato il diritto di ottenere l’esecuzione della sentenza.
+<sup>2</sup> Il procedimento penale ha luogo a querela dell’avente diritto conformemente agli articoli 28 a 31[^art_76-2] del Codice penale. È impregiudicato il diritto di ottenere l’esecuzione della sentenza.
 
 <sup>3</sup> Invece di iniziare o proseguire in via forzata l’esecuzione o nel caso in cui l’esecuzione non ha esito, l’avente diritto può richiedere il risarcimento del danno per inadempimento.
 
 [^art_76-1]: RS 311.0 
+[^art_76-2]: Ora: gli art. 30-33. 
 
 ### Esecuzione effettiva
 
