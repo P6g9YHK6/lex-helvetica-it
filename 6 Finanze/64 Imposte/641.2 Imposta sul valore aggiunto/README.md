@@ -2,13 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [641.201](641.201%20Ordinanza%20relativa%20alla%20legge%20federale%20concernente%20l%27imposta%20sul%20valore%20aggiunto%20%28OLIVA%29.md) | Ordinanza del 29 marzo 2000 relativa alla legge federale concernente l'imposta sul valore aggiunto (OLIVA) | OLIVA | 2001-01-01 | 2008-01-01 ([RU 2007 6657](https://fedlex.data.admin.ch/eli/oc/2007/861)) |
 | [641.201.511](641.201.511%20Ordinanza%20del%20DFF%20concernente%20dati%20ed%20informazioni%20elettronici%20%28OelDI%29.md) | Ordinanza del DFF dell' 11 dicembre 2009 concernente dati ed informazioni elettronici (OelDI) | OelDI | 2010-01-01 | 2010-01-01 ([RU 2009 6803](https://fedlex.data.admin.ch/eli/oc/2009/829)) |
 | [641.201.511.1](641.201.511.1%20Ordinanza%20dell%27AFC%20concernente%20i%20servizi%20di%20certificazione%20nel%20campo%20dell%27OelDI.md) | Ordinanza dell'AFC del 14 dicembre 2009 concernente i servizi di certificazione nel campo dell'OelDI |  | 2010-01-01 | 2010-01-01 ([RU 2009 6811](https://fedlex.data.admin.ch/eli/oc/2009/830)) |
 | [641.202.62](641.202.62%20Ordinanza%20dell%27AFC%20concernente%20i%20valori%20delle%20aliquote%20saldo%20per%20settore%20e%20attivit%C3%A0.md) | Ordinanza dell'AFC dell' 8 dicembre 2009 concernente i valori delle aliquote saldo per settore e attività |  | 2010-01-01 | 2010-01-01 ([RU 2009 6815](https://fedlex.data.admin.ch/eli/oc/2009/832)) |
