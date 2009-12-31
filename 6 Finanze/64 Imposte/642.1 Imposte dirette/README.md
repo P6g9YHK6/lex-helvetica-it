@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [642.113](642.113%20Ordinanza%20concernente%20l%27apertura%20d%27inventario%20della%20successione%20ai%20fini%20dell%27imposta%20federale%E2%80%A6%20%28Oinv%29.md) | Ordinanza del 16 novembre 1994 concernente l'apertura d'inventario della successione ai fini dell'imposta federale diretta (Oinv) | Oinv | 1995-01-01 | 1995-01-01 ([RU 1994 2997](https://fedlex.data.admin.ch/eli/oc/1994/2997_2997_2997)) |
 | [642.116](642.116%20Ordinanza%20concernente%20la%20deduzione%20dei%20costi%20di%20immobili%E2%80%A6%20%28Ordinanza%20sui%20costi%20di%20immobili%29.md) | Ordinanza del 24 agosto 1992 concernente la deduzione dei costi di immobili del patrimonio privato in materia di imposta federale diretta (Ordinanza sui costi di immobili) |  | 1995-01-01 | 2010-01-01 ([RU 2009 1517](https://fedlex.data.admin.ch/eli/oc/2009/219)) |
 | [642.116.1](642.116.1%20Ordinanza%20concernente%20i%20provvedimenti%20per%20l%27utilizzazione%20razionale%20dell%27energia%20e%20per%20l%27impiego%E2%80%A6.md) | Ordinanza del 24 agosto 1992 concernente i provvedimenti per l'utilizzazione razionale dell'energia e per l'impiego di energie rinnovabili |  | 1995-01-01 | 1995-01-01 ([RU 1992 1793](https://fedlex.data.admin.ch/eli/oc/1992/1795_1795_1793)) |
+| [642.116.2](642.116.2%20Ordinanza%20dell%27AFC%20concernente%20i%20costi%20deducibili%E2%80%A6%20%28Ordinanza%20dell%27AFC%20sui%20costi%20di%20immobili%29.md) | Ordinanza dell'AFC del 24 agosto 1992 concernente i costi deducibili di immobili del patrimonio privato in materia di imposta federale diretta (Ordinanza dell'AFC sui costi di immobili) |  | 1995-01-01 | 2010-01-01 ([RU 2009 1519](https://fedlex.data.admin.ch/eli/oc/2009/220)) |
 | [642.117.1](642.117.1%20Ordinanza%20sulle%20basi%20temporali%20dell%27imposta%20federale%20diretta%20per%20le%20persone%20fisiche.md) | Ordinanza del 16 settembre 1992 sulle basi temporali dell'imposta federale diretta per le persone fisiche |  | 1995-01-01 | 2001-01-01 ([RU 2001 1022](https://fedlex.data.admin.ch/eli/oc/2001/147)) |
 | [642.118](642.118%20Ordinanza%20su%20deleghe%20di%20competenza%20al%20Dipartimento%20delle%20finanze%20per%20quanto%20concerne%20l%27imposta%E2%80%A6.md) | Ordinanza del 18 dicembre 1991 su deleghe di competenza al Dipartimento delle finanze per quanto concerne l'imposta federale diretta |  | 1995-01-01 | 1995-01-01 ([RU 1992 468](https://fedlex.data.admin.ch/eli/oc/1992/468_468_468)) |
 | [642.118.1](642.118.1%20Ordinanza%20del%20DFF%20sulla%20deduzione%20delle%20spese%20professionali%20delle%E2%80%A6%20%28Ordinanza%20sulle%20spese%20professionali%29.md) | Ordinanza del DFF del 10 febbraio 1993 sulla deduzione delle spese professionali delle persone esercitanti un'attività lucrativa dipendente ai fini dell'imposta federale diretta (Ordinanza sulle spese professionali) |  | 1995-01-01 | 2009-01-01 ([RU 2008 4077](https://fedlex.data.admin.ch/eli/oc/2008/567)) |
