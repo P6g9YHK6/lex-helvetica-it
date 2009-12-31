@@ -3,8 +3,8 @@ sr: "361"
 title: "Legge federale del 13 giugno 2008 sui sistemi d'informazione di polizia della Confederazione (LSIP)"
 short: "LSIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20090101/it"
-version_date: "2009-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20100101/it"
+version_date: "2010-01-01"
 type: "Legge federale"
 adopted: "2008-06-13"
 in_force_since: "2008-12-05"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LSIP)
 
-del 13 giugno 2008 (Stato 1° gennaio 2009)
+del 13 giugno 2008 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -150,13 +150,14 @@ Sistema di sostegno alle indagini di polizia giudiziaria della Confederazione
 - a.[^art_10-2] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
 - b. il Ministero pubblico della Confederazione;
 - c. le autorità di polizia e di perseguimento penale dei Cantoni;
-- d.[^art_10-3] fedpol e il Servizio di analisi e prevenzione (SAP), per elaborare analisi e per pronunciare o revocare misure di allontanamento nei confronti di stranieri che minacciano la sicurezza interna o esterna della Svizzera.
+- d.[^art_10-3] fedpol e il Servizio delle attività informative della Confederazione (SIC)[^art_10-4], per elaborare analisi e per pronunciare o revocare misure di allontanamento nei confronti di stranieri che minacciano la sicurezza interna o esterna della Svizzera.
 
 <sup>5</sup> L’accesso ai dati concernenti un determinato procedimento penale può essere limitato per decisione del Ministero pubblico della Confederazione.
 
 [^art_10-1]: RS 312.0 
 [^art_10-2]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). 
 [^art_10-3]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). 
+[^art_10-4]: Nuova espr. giusta il n. I 5 dell'O del 4 dic. 2009 sull’adeguamento di disposizioni legali in seguito all’istituzione del Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6921). Di detta modifica é stato tenuto conto in tutto il presente testo. 
 
 ### Art. 11 Sistema di trattamento dei dati relativi ai reati federali <a id="art-11"></a>
 
@@ -177,8 +178,7 @@ Sistema di sostegno alle indagini di polizia giudiziaria della Confederazione
 
 - a.[^art_11-2] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
 - b. l’Ufficio centrale nazionale Interpol Berna, l’Ufficio SIRENE, il centro nazionale di contatto con Europol e l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^art_11-3] sull’assistenza internazionale in materia penale;
-- c. i servizi di polizia dei Cantoni e i servizi della Confederazione designati dal Consiglio federale che, nell’ambito dei loro compiti legali, collaborano con la PGF;
-- d.[^art_11-4] fedpol e il SAP, per elaborare analisi e per pronunciare o revocare misure di allontanamento nei confronti di stranieri che minacciano la sicurezza interna o esterna della Svizzera.
+- c. i servizi di polizia dei Cantoni e i servizi della Confederazione designati dal Consiglio federale che, nell’ambito dei loro compiti legali, collaborano con la PGF; d.[^art_11-4] fedpol e il SIC, per elaborare analisi e per pronunciare o revocare misure di allontanamento nei confronti di stranieri che minacciano la sicurezza interna o esterna della Svizzera.
 
 <sup>6</sup> I dati personali possono essere raccolti all’insaputa dell’interessato se ciò è necessario per non compromettere importanti interessi inerenti al procedimento penale. Se la PGF raccoglie i dati all’insaputa dell’interessato, quest’ultimo ne è informato quando la necessità di mantenere il segreto non sussiste più, purché ciò non comporti un onere di lavoro eccessivo. È tuttavia possibile differire l’informazione o rinunciarvi se:
 
@@ -284,10 +284,10 @@ Sistema d’informazione per l’identificazione di persone nell’ambito di pro
 - a. fedpol, per l’adempimento dei compiti secondo il capoverso 1;
 - b. la Commissione federale delle case da gioco, per l’adempimento dei compiti secondo il capoverso 1 lettere a e g;
 - c. il Ministero pubblico della Confederazione, per l’adempimento dei compiti secondo il capoverso 1 lettera a;
-- d. l’Autorità centrale in materia di rapimento internazionale dei minori secondo la Convenzione del 25 ottobre 1980[^art_15-5] sugli aspetti civili del rapimento inter-nazionale dei minori, per l’adempimento dei compiti secondo il capoverso 1 lettere c ed i;
-- e. l’Ufficio federale di giustizia, nell’ambito dell’applicazione dalla legge federale del 20 marzo 1981[^art_15-6] sull’assistenza internazionale in materia penale, per l’adempimento dei compiti secondo il capoverso 1 lettere a e g;
+- d. l’Autorità centrale in materia di rapimento internazionale dei minori secondo la Convenzione del 25 ottobre 1980[^art_15-5] sugli aspetti civili del rapimento inter-nazionale dei minori, per l’adempimento dei compiti secondo il capoverso 1 lettere c ed i; e. l’Ufficio federale di giustizia, nell’ambito dell’applicazione dalla legge federale del 20 marzo 1981[^art_15-6] sull’assistenza internazionale in materia penale, per l’adempimento dei compiti secondo il capoverso 1 lettere a e g;
 - f. l’Ufficio federale della migrazione, per l’adempimento dei compiti secondo il capoverso 1 lettera d;
-- g. la Direzione generale delle dogane, per l’adempimento dei compiti secondo il capoverso 1 lettere a e g; h. le autorità della giustizia militare, per l’adempimento dei compiti secondo il capoverso 1 lettera a;
+- g. la Direzione generale delle dogane, per l’adempimento dei compiti secondo il capoverso 1 lettere a e g;
+- h. le autorità della giustizia militare, per l’adempimento dei compiti secondo il capoverso 1 lettera a;
 - i. le autorità cantonali di polizia, per l’adempimento dei compiti secondo il capoverso 1;
 - j. le altre autorità civili cantonali designate mediante ordinanza dal Consiglio federale, per l’adempimento dei compiti secondo il capoverso 1 lettere b, c, e, f, g ed i.
 
@@ -301,7 +301,7 @@ Sistema d’informazione per l’identificazione di persone nell’ambito di pro
 - f. l’autorità incaricata di effettuare i controlli di sicurezza conformemente all’articolo 21 capoverso 1 LMSI;
 - g. la Segreteria di Stato dell’economia e le autorità cantonali e comunali competenti nel settore della migrazione e del mercato del lavoro, per verificare se uno straniero è iscritto nel sistema d’informazione;
 - h. le autorità di rilascio di cui all’articolo 4 della legge del 22 giugno 2001[^art_15-7] sui documenti d’identità, per accertare se esistono eventuali motivi per rifiutare il rilascio di documenti d’identità;
-- i.[^art_15-8] il SAP, per la ricerca del luogo di dimora di persone e per la ricerca di veicoli conformemente alla LMSI;
+- i.[^art_15-8] il SIC, per la ricerca del luogo di dimora di persone e per la ricerca di veicoli conformemente alla LMSI;
 - j. le altre autorità giudiziarie e amministrative designate mediante ordinanza dal Consiglio federale.
 
 <sup>5</sup> Il sistema di ricerca informatizzato di persone e oggetti può essere collegato con altri sistemi d’informazione per consentire agli utenti menzionati al capoverso 4 di consultare gli altri sistemi d’informazione con un’unica interrogazione, sempre che essi dispongano dei necessari diritti d’accesso.
@@ -338,7 +338,8 @@ Sistema d’informazione per l’identificazione di persone nell’ambito di pro
 - b. il Ministero pubblico della Confederazione;
 - c. l’Ufficio federale di giustizia;
 - d. le autorità di polizia e di perseguimento penale dei Cantoni;
-- e. le autorità preposte all’esecuzione delle pene; f.[^art_16-2] le autorità della giustizia militare e il SAP;
+- e. le autorità preposte all’esecuzione delle pene;
+- f.[^art_16-2] le autorità della giustizia militare e il SIC;
 - g. l’Ufficio federale della migrazione;
 - h. le rappresentanze svizzere all’estero;
 - i. le autorità cantonali e comunali competenti nel settore della migrazione;
@@ -347,7 +348,7 @@ Sistema d’informazione per l’identificazione di persone nell’ambito di pro
 
 <sup>5</sup> I seguenti uffici possono accedere, per mezzo di una procedura di richiamo, ai dati che figurano nel N-SIS per svolgere i compiti di cui al capoverso 2:
 
-- a.[^art_16-3] fedpol, il SAP, il Ministero pubblico della Confederazione, l’Ufficio federale di giustizia, le autorità di polizia e di perseguimento penale dei Cantoni nonché le autorità doganali e di confine;
+- a.[^art_16-3] fedpol, il SIC, il Ministero pubblico della Confederazione, l’Ufficio federale di giustizia, le autorità di polizia e di perseguimento penale dei Cantoni non-ché le autorità doganali e di confine;
 - b. l’Ufficio federale della migrazione, le rappresentanze diplomatiche svizzere all’estero nonché le autorità cantonali e comunali competenti nel settore della migrazione, nella misura in cui necessitano di tali dati per controllare le segnalazioni di cui al capoverso 2 lettera b;
 - c. gli uffici cantonali della circolazione stradale.
 
@@ -370,7 +371,7 @@ Sistema d’informazione per l’identificazione di persone nell’ambito di pro
 
 <sup>9</sup> Per quanto attiene ai diritti di cui al capoverso 8 lettere e ed f, sono fatti salvi l’articolo 18 LMSI[^art_16-5] e l’articolo 8 della presente legge.
 
-[^art_16-1]: Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.360.268.1); Acc. del 28 apr. 2005 tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea (RS 0.360.314.1); Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.360.598.1). 
+[^art_16-1]: Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.362.31); Acc. del 28 apr. 2005 tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea (RS 0.362.33); Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.362.32). 
 [^art_16-2]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). 
 [^art_16-3]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). 
 [^art_16-4]: RS 142.51 
@@ -391,23 +392,23 @@ Sistema d’informazione per l’identificazione di persone nell’ambito di pro
 
 - a. l’identità completa della persona i cui dati sono trattati (in particolare cognome, nome, pseudonimo, cognome(i) d’affinità, cognome dei genitori, luogo e data di nascita, numero di controllo);
 - b. la data dell’iscrizione;
-- c. il motivo dell’iscrizione, se sono stati rilevati i dati segnaletici di una persona;
-- d. l’indicazione dell’autorità alla quale richiedere ulteriori informazioni in applicazione dei principi sull’assistenza giudiziaria e amministrativa;
+- c. il motivo dell’iscrizione, se sono stati rilevati i dati segnaletici di una persona; d. l’indicazione dell’autorità alla quale richiedere ulteriori informazioni in applicazione dei principi sull’assistenza giudiziaria e amministrativa;
 - e. la designazione del sistema d’informazione o del tipo di sistema da cui pro-vengono i dati.
 
 <sup>4</sup> Hanno accesso a questi dati mediante procedura di richiamo informatizzata:
 
 - a. la PGF;
-- b. il Ministero pubblico della Confederazione e le autorità cantonali di perseguimento penale; c.[^art_17-1] il SAP;
+- b. il Ministero pubblico della Confederazione e le autorità cantonali di perseguimento penale;
+- c. il SIC;
 - d. il Servizio federale di sicurezza;
 - e. l’Ufficio di comunicazione in materia di riciclaggio di denaro;
 - f. le autorità cantonali di polizia;
 - g. il servizio incaricato della gestione del sistema di ricerca informatizzato di polizia;
-- h. l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^art_17-2] sull’assistenza internazionale in materia penale;
+- h. l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^art_17-1] sull’assistenza internazionale in materia penale;
 - i. il Corpo delle guardie di confine e i servizi antifrode doganale;
 - j. la sicurezza militare;
 - k. le autorità della giustizia militare;
-- l. l’autorità incaricata di effettuare i controlli di sicurezza conformemente all’articolo 21 capoverso 1 LMSI[^art_17-3].
+- l. l’autorità incaricata di effettuare i controlli di sicurezza conformemente all’articolo 21 capoverso 1 LMSI[^art_17-2].
 
 <sup>5</sup> Il Consiglio federale può limitare l’accesso al registro da parte degli utenti menzionati nel capoverso 4. La limitazione può concernere sia la quantità dei dati di cui al capoverso 3, sia i sistemi di cui al capoverso 1.
 
@@ -420,9 +421,8 @@ Sistema d’informazione per l’identificazione di persone nell’ambito di pro
 - a. i criteri stabiliti dalla Confederazione per il genere di reati da inserire nel registro; e
 - b. gli standard tecnici stabiliti dalla Confederazione per facilitare lo scambio di dati.
 
-[^art_17-1]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). 
-[^art_17-2]: RS 351.1 
-[^art_17-3]: RS 120 
+[^art_17-1]: RS 351.1 
+[^art_17-2]: RS 120 
 
 ### Art. 18 Sistema di gestione delle pratiche e degli atti di fedpol <a id="art-18"></a>
 
@@ -450,8 +450,7 @@ Per ogni sistema d’informazione di polizia il Consiglio federale disciplina:
 - b. il catalogo dei dati trattati;
 - c. l’estensione dei diritti d’accesso mediante procedura di richiamo;
 - d. la durata di conservazione dei dati e la procedura per la loro cancellazione;
-- e. la collaborazione con i Cantoni;
-- f. la comunicazione, nei singoli casi, dei dati dei sistemi d’informazione di polizia a terzi, quando questi ne hanno bisogno per l’adempimento dei loro compiti;
+- e. la collaborazione con i Cantoni; f. la comunicazione, nei singoli casi, dei dati dei sistemi d’informazione di polizia a terzi, quando questi ne hanno bisogno per l’adempimento dei loro compiti;
 - g. le modalità per garantire la sicurezza dei dati.
 
 ### Art. 20 Modifica del diritto vigente <a id="art-20"></a>
