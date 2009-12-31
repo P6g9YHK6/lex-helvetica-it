@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [823.20](823.20%20Legge%20federale%20concernente%20le%20misure%20collaterali%E2%80%A6%20%28Legge%20sui%20lavoratori%20distaccati%2C%20LDist%29.md) | Legge federale dell' 8 ottobre 1999 concernente le misure collaterali per i lavoratori distaccati e il controllo dei salari minimi previsti nei contratti normali di lavoro (Legge sui lavoratori distaccati, LDist) | LDist | 2003-06-01 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
-| [823.201](823.201%20Ordinanza%20sui%20lavoratori%20distaccati%20in%20Svizzera%20%28ODist%29.md) | Ordinanza del 21 maggio 2003 sui lavoratori distaccati in Svizzera (ODist) | ODist | 2003-06-01 | 2008-01-01 ([RU 2007 5755](https://fedlex.data.admin.ch/eli/oc/2007/781)) |
+| [823.201](823.201%20Ordinanza%20sui%20lavoratori%20distaccati%20in%20Svizzera%20%28ODist%29.md) | Ordinanza del 21 maggio 2003 sui lavoratori distaccati in Svizzera (ODist) | ODist | 2003-06-01 | 2010-01-01 ([RU 2009 5655](https://fedlex.data.admin.ch/eli/oc/2009/682)) |
