@@ -3,8 +3,8 @@ sr: "661"
 title: "Legge federale del 12 giugno 1959 sulla tassa d'esenzione dall'obbligo militare (LTEO)"
 short: "LTEO"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20071201/it"
-version_date: "2007-12-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20100101/it"
+version_date: "2010-01-01"
 type: "Legge federale"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Legge federale sulla tassa d’esenzione dall’obbligo militare (LTEO)<sup>1</sup> 
 
-del 12 giugno 1959 (Stato 1° dicembre 2007)
+del 12 giugno 1959 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -21,7 +21,7 @@ visti gli articoli 18 capoverso 4 e 45<sup>bis</sup> capoverso 2 della Costituzi
 
 decreta:
 
-[^preamble-1]: ...39
+[^preamble-1]: …39
 
 ## Capitolo primo:<sup>4</sup> Assoggettamento<sup>5</sup> alla tassa[^capitolo_primo_4_assoggettamento5_alla_t-1]
 
@@ -54,7 +54,7 @@ RU 1959 2125
 <sup>5</sup> Nuova espr. giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768). Di detta modifica é stato tenuto conto in tutto il presente testo.
 
 - a.[^art_2-3] non sono incorporati per più di sei mesi in una formazione dell’esercito e non sono soggetti all’obbligo di prestare servizio civile;
-- b. ...[^art_2-4]
+- b. …[^art_2-4]
 - c.[^art_2-5] non prestano il servizio militare o il servizio civile cui sono tenuti come obbligati al servizio.
 
 <sup>2</sup> Non è sottoposto alla tassa chiunque, nell’anno di assoggettamento, ha effettivamente assolto il suo servizio militare[^art_2-6], benché non sia stato incorporato durante l’intero anno come obbligato al servizio.
@@ -163,12 +163,9 @@ Esenzione degli Svizzeri all’estero dalla tassa militare[^art_4a-2]
 
 Servizio militare o civile non prestato[^art_8-2]
 
-<sup>1</sup> Secondo la presente legge, si considera che il servizio militare non è prestato quando l’obbligato al servizio non compie più della metà del servizio militare cui sono tenuti gli obbligati al servizio che hanno uguale incorporazione, grado, funzione ed età.
+<sup>1</sup> Secondo la presente legge, si considera che il servizio militare non è prestato quando l’obbligato al servizio non compie il servizio militare cui sono tenuti gli obbligati al servizio che hanno uguale incorporazione, grado, funzione ed età.[^art_8-3]
 
-<sup>1bis</sup> Si considera che il servizio civile non è prestato quando la persona che deve prestarlo:
-
-- a. nell’anno civile che segue quello in cui la domanda d’ammissione è stata accettata, non presta un periodo di servizio di almeno 30 giorni computabili;
-- b. in caso di frazionamento del servizio, non presta almeno ogni due anni un periodo di servizio di almeno 30 giorni computabili e non ha ancora raggiunto la durata totale dei giorni da prestare.[^art_8-3]
+<sup>1bis</sup> Si considera che il servizio civile non è prestato quando l’obbligato al servizio non presta annualmente almeno 26 giorni computabili di servizio a partire dall’anno che segue l’anno civile in cui la decisione d’ammissione è passata in giudicato.[^art_8-4]
 
 <sup>2</sup> L’obbligato al servizio non deve la tassa per un servizio che non ha potuto compiere per motivi militari, per misure di polizia contro le epidemie o per altri motivi non inerenti alla sua persona.
 
@@ -176,7 +173,8 @@ Servizio militare o civile non prestato[^art_8-2]
 
 [^art_8-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639). 
 [^art_8-2]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RS 824.0). 
-[^art_8-3]: Introdotto dal n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RS 824.0). 
+[^art_8-3]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 1087; FF 2008 2255).  
+[^art_8-4]: Introdotto dal n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile (RS 824.0). Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 1085 1087; FF 2008 2255). 
 
 ### Art. 9 Anno di assoggettamento <a id="art-9"></a>
 
@@ -208,14 +206,16 @@ Deduzioni
 
 <sup>1</sup> Sono dedotti dal reddito netto:
 
-- a.[^art_12-2] 5500 franchi per gli assoggettati coniugati che vivono in comunione domestica, nonché per gli assoggettati vedovi, separati legalmente o di fatto, divorziati e celibi, che vivono nella medesima economia domestica con figli o persone bisognose al cui sostentamento provvedono in modo essenziale;
+- a. …[^art_12-2]
 - b. le deduzioni sociali secondo le disposizioni vigenti per l’imposta federale diretta, nell’anno di assoggettamento;
-- c. le prestazioni imponibili che l’assoggettato riceve dall’assicurazione militare, dall’assicurazione per l’invalidità, dall’Istituto nazionale svizzero d’assicurazione contro gli infortuni o da un altro istituto d’assicurazione infortuni, malattie o invalidità di diritto pubblico o privato; d. le spese di sostentamento provate causate da invalidità, qualora l’assoggettato non benefici per le medesime di alcuna prestazione di assicurazioni di diritto pubblico o privato.
+- c. le prestazioni imponibili che l’assoggettato riceve dall’assicurazione militare, dall’assicurazione per l’invalidità, dall’Istituto nazionale svizzero d’assicurazione contro gli infortuni o da un altro istituto d’assicurazione infortuni, malattie o invalidità di diritto pubblico o privato;
+- d. …[^art_12-3]
 
 <sup>2</sup> È determinante la situazione dell’assoggettato nel periodo di tassazione dell’imposta su cui si fonda il calcolo della tassa. Se la tassa è fissata su dichiarazione speciale, è determinante la situazione in cui si trovava l’assoggettato alla fine dell’anno di assoggettamento.
 
 [^art_12-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639). 
-[^art_12-2]: Nuovo testo giusta l’art. 1 dell’O del DFF del 14 lug. 2005 concernente l’adeguamento della deduzione per i coniugati e per gli assoggettati ad essi equiparati in ambito di tassa d’esenzione dell’obbligo militare, in vigore dal 1° gen. 2006 (RU 2005 3585). È applicabile per la prima volta all’anno di assoggettamento 2006 (art. 2 di detta O). 
+[^art_12-2]: Nuovo testo giusta l’art. 1 dell’O del DFF del 14 lug. 2005 concernente l’adeguamento della deduzione per i coniugati e per gli assoggettati ad essi equiparati in ambito di tassa d’esenzione dell’obbligo militare (RU 2005 3585). Abrogata dal n. I della LF del 3 ott. 2008, con effetto dal 1° gen. 2010 (RU 2009 1085 1087; FF 2008 2255). 
+[^art_12-3]: Abrogata dal n. I della LF del 3 ott. 2008, con effetto dal 1° gen. 2010 (RU 2009 1085 1087; FF 2008 2255). 
 
 ## Capoverso terzo: Calcolo della tassa
 
@@ -223,12 +223,12 @@ Deduzioni
 
 Aliquota
 
-<sup>1</sup> La tassa ammonta a 3 franchi per ogni 100 franchi di reddito soggetto alla tassa, ma almeno a 200 franchi.[^art_13-2]
+<sup>1</sup> La tassa ammonta a 3 franchi per ogni 100 franchi di reddito soggetto alla tassa, ma almeno a 400 franchi.[^art_13-2]
 
 <sup>2</sup> Per gli invalidi che non sono esentati dalla tassa militare[^art_13-3] giusta l’articolo 4 capoverso 1 lettera a, la tassa è dimezzata.
 
 [^art_13-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639). 
-[^art_13-2]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768). 
+[^art_13-2]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 1085 1087; FF 2008 2255). 
 [^art_13-3]: Ora: «tassa». 
 
 ### Art. 14[^art_14-1] <a id="art-14"></a>
@@ -237,13 +237,13 @@ Aliquota
 
 ### Art. 15[^art_15-1] <a id="art-15"></a>
 
-Graduazione in caso di prestazione parziale del servizio
+Riduzione in funzione dei giorni di servizio prestati nell’anno di assoggettamento
 
-<sup>1</sup> L’obbligato al servizio militare che nel corso dell’anno di assoggettamento non presta più della metà, ma almeno tre giorni, del servizio militare cui è tenuto, deve la metà della tassa.
+<sup>1</sup> L’obbligato al servizio militare che nel corso dell’anno di assoggettamento ha prestato più della metà del servizio militare cui è tenuto deve la metà della tassa.
 
-<sup>2</sup> L’obbligato al servizio civile che nel corso dell’anno di assoggettamento ha prestato meno di 30 giorni, ma almeno 5 giorni computabili di servizio, deve la metà della tassa.
+<sup>2</sup> L’obbligato al servizio civile che nel corso dell’anno di assoggettamento ha prestato meno di 26, ma almeno 14 giorni computabili di servizio, deve la metà della tassa.
 
-[^art_15-1]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RS 824.0). 
+[^art_15-1]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 1085 1087; FF 2008 2255). 
 
 ### Art. 16[^art_16-1] <a id="art-16"></a>
 
@@ -259,14 +259,15 @@ Graduazione in caso di prestazione parziale del servizio
 
 ### Art. 19[^art_19-1] <a id="art-19"></a>
 
-Graduazione in funzione dei giorni di servizio
+Riduzione in funzione del numero totale dei giorni di servizio prestati[^art_19-2]
 
 <sup>1</sup> La tassa è ridotta a ragione del numero totale dei giorni di servizio che l’assoggettato ha prestato sino alle fine dell’anno di assoggettamento.
 
-<sup>2</sup> La riduzione è di un decimo per 50–99 giorni di servizio militare (75–149 giorni di servizio civile) e di un altro decimo per ogni 50 giorni di servizio militare (75 giorni di servizio civile) in più o per una frazione degli stessi.[^art_19-2]
+<sup>2</sup> La riduzione è di un decimo per 50–99 giorni di servizio militare (75–149 giorni di servizio civile) e di un altro decimo per ogni 50 giorni di servizio militare (75 giorni di servizio civile) in più o per una frazione degli stessi.[^art_19-3]
 
 [^art_19-1]: Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980 (RU 1979 1733 1739; FF 1978 II 913). 
-[^art_19-2]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RS 824.0). 
+[^art_19-2]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 1085 1087; FF 2008 2255). 
+[^art_19-3]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RS 824.0). 
 
 ### Art. 20[^art_20-1] <a id="art-20"></a>
 
@@ -325,24 +326,25 @@ Competenza
 - f. l’assicurazione militare[^art_24-1];
 - g. i rappresentanti dell’assicurazione obbligatoria contro gli infortuni secondo la legge del 20 marzo 1981[^art_24-2] sull’assicurazione contro gli infortuni;
 - h. i servizi della protezione civile dei Comuni;
-- i. le istanze cantonali, regionali e comunali dei vigili del fuoco;
-- j. gli uffici cantonali delle esecuzioni e dei fallimenti.[^art_24-3]
+- i. …[^art_24-3]
+- j. gli uffici cantonali delle esecuzioni e dei fallimenti.[^art_24-4]
 
-<sup>3</sup> Il Consiglio federale può vincolare altri uffici a fornire l’assistenza amministrativa di cui al capoverso 2.[^art_24-4]
+<sup>3</sup> Il Consiglio federale può vincolare altri uffici a fornire l’assistenza amministrativa di cui al capoverso 2.[^art_24-5]
 
-<sup>4</sup> Devono essere trasmessi tutti i dati necessari a stabilire l’assoggettamento alla tassa, l’esenzione dalla tassa, la riscossione, l’esazione e il rimborso della tassa, in particolare l’identità, le indicazioni dei controlli militari e del servizio civile, i dati fiscali, le indicazioni per la riduzione della tassa e le indicazioni sulla salute.[^art_24-5]
+<sup>4</sup> Devono essere trasmessi tutti i dati necessari a stabilire l’assoggettamento alla tassa, l’esenzione dalla tassa, la riscossione, l’esazione e il rimborso della tassa, in particolare l’identità, le indicazioni dei controlli militari e del servizio civile, i dati fiscali, le indicazioni per la riduzione della tassa e le indicazioni sulla salute.[^art_24-6]
 
-<sup>5</sup> I dati possono essere trasmessi singolarmente, mediante liste o su supporti elettronici di dati.[^art_24-6]
+<sup>5</sup> I dati possono essere trasmessi singolarmente, mediante liste o su supporti elettronici di dati.[^art_24-7]
 
-<sup>6</sup> I dati personali e i dispositivi utilizzati per il loro trattamento, quali i supporti di dati, i programmi informatici e la relativa documentazione devono essere protetti da qualsiasi manipolazione, modifica e distruzione non autorizzata nonché dal furto.[^art_24-7]
+<sup>6</sup> I dati personali e i dispositivi utilizzati per il loro trattamento, quali i supporti di dati, i programmi informatici e la relativa documentazione devono essere protetti da qualsiasi manipolazione, modifica e distruzione non autorizzata nonché dal furto.[^art_24-8]
 
 [^art_24-1]: Nuova espr. giusta in n. II cpv. 1 lett. d della LF del 18 mar. 2005 sul trasferimento della gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881 2883; FF 2004 2493). 
 [^art_24-2]: RS 832.20 
-[^art_24-3]: Nuovo testo giusta il n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979). 
-[^art_24-4]: Introdotto dal n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979). 
+[^art_24-3]: Abrogata dal n. I della LF del 3 ott. 2008, con effetto dal 1° gen. 2010 (RU 2009 1085 1087; FF 2008 2255). 
+[^art_24-4]: Nuovo testo giusta il n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979). 
 [^art_24-5]: Introdotto dal n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979). 
 [^art_24-6]: Introdotto dal n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979). 
 [^art_24-7]: Introdotto dal n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979). 
+[^art_24-8]: Introdotto dal n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891 1913; FF 1999 7979). 
 
 ## Capoverso quinto: Tassazione e rimedi giuridici
 
@@ -495,13 +497,11 @@ Interesse di mora
 
 ### Art. 33[^art_33-1] <a id="art-33"></a>
 
-Richiamo e diffida
+Diffida
 
-<sup>1</sup> Se la tassa, divenuta esecutoria, non è pagata alla scadenza, l’assoggettato riceve un richiamo che gli assegna un termine suppletivo di 15 giorni. Se non vi ottempera, gli viene intimata una diffida.
+Se la tassa, divenuta esecutoria, non è pagata alla scadenza, all’assoggettato viene intimata una diffida nella quale gli è assegnato un termine suppletivo di 15 giorni.
 
-<sup>2</sup> Per la diffida l’autorità può percepire un emolumento.
-
-[^art_33-1]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768). 
+[^art_33-1]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 1085 1087; FF 2008 2255). 
 
 ### Art. 34[^art_34-1] <a id="art-34"></a>
 
@@ -516,7 +516,7 @@ Esecuzione forzata
 <sup>4</sup> Non è necessario indicare i crediti di tassa negli inventari pubblici, né insinuarli in caso di diffida pubblica ai creditori.
 
 [^art_34-1]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768). 
-[^art_34-2]: RS 281.1 
+[^art_34-2]: RS 281.1
 
 ### Art. 34a[^art_34a-1] <a id="art-34a"></a>
 
@@ -596,9 +596,9 @@ In ogni caso d’interruzione, incomincia a decorrere una nuova prescrizione.
 
 ### Art. 39 <a id="art-39"></a>
 
-<sup>1</sup> Chiunque compensa con un servizio di sostituzione il servizio militare cui sarebbe stato tenuto durante l’anno di assoggettamento nella classe corrispondente alla sua età, ha diritto al rimborso della tassa pagata per quell’anno. Chiunque compensa il servizio civile cui sarebbe stato tenuto durante l’anno di assoggettamento ha pure diritto, dopo aver prestato tutti i servizi regolamentari, al rimborso della tassa corrispondente.[^art_39-1]
+<sup>1</sup> Chi recupera il servizio militare o il servizio civile ha diritto al rimborso della tassa dopo aver prestato l’intero servizio obbligatorio.[^art_39-1]
 
-<sup>2</sup> La tassa dovuta per compimento tardivo della scuola reclute è rimborsata non appena l’obbligo regolamentare di prestare servizio è stato adempiuto.[^art_39-2]
+<sup>2</sup> …[^art_39-2]
 
 <sup>3</sup> La domanda di rimborso dev’essere presentata all’autorità della tassa del Cantone per conto del quale la tassa è stata riscossa. La decisione di detta autorità è impugnabile conformemente agli articoli 30 e 31.[^art_39-3]
 
@@ -606,21 +606,21 @@ In ogni caso d’interruzione, incomincia a decorrere una nuova prescrizione.
 
 <sup>5</sup> Nessun interesse è corrisposto per le somme rimborsate.[^art_39-5]
 
-[^art_39-1]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RS 824.0). 
-[^art_39-2]: Abrogato dal n. I della LF del 22 giu. 1979 (RU 1979 1733; FF 1978 II 913). Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768). 
+[^art_39-1]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 1085 1087; FF 2008 2255). 
+[^art_39-2]: Abrogato dal n. I della LF del 3 ott. 2008, con effetto dal 1° gen. 2010 (RU 2009 1085 1087; FF 2008 2255). 
 [^art_39-3]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768). 
 [^art_39-4]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639). 
 [^art_39-5]: Introdotto dal n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707 3712; FF 2002 768). 
 
-## Capoverso ottavo:[^capoverso_ottavo_119_disposizioni_penali-1] Disposizioni penali
+## Capoverso ottavo: Disposizioni penali
 
-[^capoverso_ottavo_119_disposizioni_penali-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459). 
+### Art. 40[^art_40-1] <a id="art-40"></a>
 
-### Art. 40 Frode[^art_40-1] <a id="art-40"></a>
+Frode
 
-Chiunque, al fine di sottrarsi al pagamento di una tassa o di procacciare a sé o a un terzo un altro indebito profitto pecuniario, forma un documento falso od altera un documento vero o forma un documento suppositizio, o fa uso, a scopo d’inganno, di un tale documento formato od alterato da un terzo, è punito con la detenzione o la multa.
+Chiunque, al fine di sottrarsi al pagamento di una tassa o di procacciare a sé o a un terzo un altro indebito profitto pecuniario, forma un documento falso o altera un documento vero o forma un documento suppositizio, o fa uso, a scopo d’inganno, di un tale documento formato o alterato da un terzo, è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.
 
-[^art_40-1]: Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980 (RU 1979 1733 1739; FF 1978 II 913). 
+[^art_40-1]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 1085 1087; FF 2008 2255). 
 
 ### Art. 41 Sottrazione <a id="art-41"></a>
 
@@ -630,9 +630,11 @@ Chiunque, al fine di sottrarsi al pagamento di una tassa o di procacciare a sé 
 
 <sup>3</sup> Il tentativo di sottrazione e la complicità sono punibili.
 
-<sup>4</sup> La sottrazione e la pena applicabile in caso di sottrazione si prescrivono in cinque anni.
+<sup>4</sup> La sottrazione e la pena applicabile in caso di sottrazione si prescrivono in cinque anni.[^art_41-1]
 
 <sup>5</sup> L’assoggettato, indipendentemente dalla punibilità di una data persona, è tenuto a pagare o a restituire la tassa non riscossa o rimborsata o condonata a torto. L’esazione complementare è fatta valere mediante decisione di tassazione, con riserva del reclamo e del ricorso.
+
+[^art_41-1]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 1085 1087; FF 2008 2255). 
 
 ### Art. 42[^art_42-1] <a id="art-42"></a>
 
@@ -685,13 +687,13 @@ L’uso di documenti nella procedura d’applicazione della presente legge non c
 
 <sup>2</sup> Il Consiglio federale può estendere l’applicazione della presente legge ai cittadini di uno Stato straniero, domiciliati in Svizzera, qualora quello Stato sottoponga i cittadini svizzeri a un servizio militare o civile personale o al pagamento di una tassa d’esenzione.[^art_47-4]
 
-<sup>3</sup> Il Consiglio federale adegua di volta in volta la deduzione per assoggettati coniugati di cui all’articolo 12 capoverso 1 lettera a ai principi vigenti in materia di rincaro per l’imposta federale diretta.[^art_47-5]
+<sup>3</sup> …[^art_47-5]
 
 [^art_47-1]: Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980 (RU 1979 1733 1739; FF 1978 II 913). 
 [^art_47-2]: Ora: «tassa». 
 [^art_47-3]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639). 
 [^art_47-4]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RS 824.0). 
-[^art_47-5]: Introdotto dal n. I della LF del 22 giu. 1979 (RU 1979 1733; FF 1978 II 913). Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 6399). 
+[^art_47-5]: Introdotto dal n. I della LF del 22 giu. 1979 (RU 1979 1733; FF 1978 II 913). Abrogato dal n. I della LF del 3 ott. 2008, con effetto dal 1° gen. 2010 (RU 2009 1085 1087; FF 2008 2255). 
 
 ### Art. 48 Abrogazioni <a id="art-48"></a>
 
@@ -701,7 +703,8 @@ L’uso di documenti nella procedura d’applicazione della presente legge non c
 
 - a. la legge federale del 28 giugno 1878[^art_48-1] sulla tassa d’esenzione dal servizio militare;
 - b. la legge federale del 29 marzo 1901[^art_48-2] che completa quella del 28 giugno 1878 sulla tassa d’esenzione dal servizio militare;
-- c. il decreto federale del 4 aprile 1946[^art_48-3] concernente il computo del servizio militare prestato pel calcolo della tassa militare; d. l’articolo 166 dell’Organizzazione militare del 12 aprile 1907[^art_48-4].
+- c. il decreto federale del 4 aprile 1946[^art_48-3] concernente il computo del servizio militare prestato pel calcolo della tassa militare;
+- d. l’articolo 166 dell’Organizzazione militare del 12 aprile 1907[^art_48-4].
 
 [^art_48-1]: [CS 5 151] 
 [^art_48-2]: [CS 5 155] 
@@ -716,30 +719,26 @@ L’uso di documenti nella procedura d’applicazione della presente legge non c
 
 <sup>3</sup> La competenza, la procedura e i rimedi giuridici sono disciplinati dalla presente legge, in tutti i casi in cui il procedimento sia iniziato più di un anno dopo l’entrata in vigore della medesima.
 
-Data dell’entrata in vigore: 1° gennaio 1960[^art_49-1]
-
-[^art_49-1]: DCF del 14 dic. 1959 (RU 1959 2142). 
-
-## Disposizioni finali della modificazione del 22 giugno 1979[^disposizioni_finali_della_modificazione_-1]
+## Disposizioni finali della modifica del 22 giugno 1979[^disposizioni_finali_della_modifica_del_2-1]
 
 II
 
-<sup>1</sup> Il decreto federale del 9 ottobre 1964[^disposizioni_finali_della_modificazione_-2] sulla tassa d’esenzione dal servizio militare per le classi di landsturm è abrogato.
+<sup>1</sup> Il decreto federale del 9 ottobre 1964[^disposizioni_finali_della_modifica_del_2-2] sulla tassa d’esenzione dal servizio militare per le classi di landsturm è abrogato.
 
-<sup>2</sup> …[^disposizioni_finali_della_modificazione_-3]
+<sup>2</sup> …[^disposizioni_finali_della_modifica_del_2-3]
 
 III
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore e l’anno di assoggettamento a cui essa è applicabile per la prima volta.[^disposizioni_finali_della_modificazione_-4]
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore e l’anno di assoggettamento a cui essa è applicabile per la prima volta.[^disposizioni_finali_della_modifica_del_2-4]
 
-[^disposizioni_finali_della_modificazione_-1]: RU 1979 1733; FF 1978 II 913. 
-[^disposizioni_finali_della_modificazione_-2]: [RU 1964 914] 
-[^disposizioni_finali_della_modificazione_-3]: Abrogato dal n. 8 dell’all. alla LF del 22 giu. 1990 (RU 1990 1882; FF 1989 II 942). 
-[^disposizioni_finali_della_modificazione_-4]: Essa si applica per la prima volta per l’anno 1979 (cpv. 2 del DCF del 7 nov. 1979 – RU 1979 1739). 
+[^disposizioni_finali_della_modifica_del_2-1]: RU 1979 1733; FF 1978 II 913. 
+[^disposizioni_finali_della_modifica_del_2-2]: [RU 1964 914] 
+[^disposizioni_finali_della_modifica_del_2-3]: Abrogato dal n. 8 dell’all. alla LF del 22 giu. 1990 (RU 1990 1882; FF 1989 II 942). 
+[^disposizioni_finali_della_modifica_del_2-4]: Essa si applica per la prima volta per l’anno 1979 (cpv. 2 del DCF del 7 nov. 1979 – RU 1979 1739). 
 
-## Disposizioni finali della modificazione del 17 giugno 1994[^disposizioni_finali_della_modificazione_-5]
+## Disposizioni finali della modifica del 17 giugno 1994[^disposizioni_finali_della_modifica_del_1-1]
 
 III
 
@@ -751,7 +750,7 @@ IV
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-<sup>2</sup> Il Consiglio federale determina l’entrata in vigore della presente legge e l’anno di assoggettamento cui essa si applica per la prima volta.[^disposizioni_finali_della_modificazione_-6]
+<sup>2</sup> Il Consiglio federale determina l’entrata in vigore della presente legge e l’anno di assoggettamento cui essa si applica per la prima volta.[^disposizioni_finali_della_modifica_del_1-2]
 
-[^disposizioni_finali_della_modificazione_-5]: RU 1994 2777; FF 1993 II 639 
-[^disposizioni_finali_della_modificazione_-6]: Essa si applica per la prima volta per l’anno 1995 (art. 1 dell’O del 9 nov. 1994 – RS 661.0). 
+[^disposizioni_finali_della_modifica_del_1-1]: RU 1994 2777; FF 1993 II 639 
+[^disposizioni_finali_della_modifica_del_1-2]: Essa si applica per la prima volta per l’anno 1995 (art. 1 dell’O del 9 nov. 1994 – RS 661.0). 
