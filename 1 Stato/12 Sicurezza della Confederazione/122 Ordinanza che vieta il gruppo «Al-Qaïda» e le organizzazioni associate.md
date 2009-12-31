@@ -2,8 +2,8 @@
 sr: "122"
 title: "Ordinanza del 7 novembre 2001 che vieta il gruppo «Al-Qaïda» e le organizzazioni associate"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20090101/it"
-version_date: "2009-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20100101/it"
+version_date: "2010-01-01"
 type: "Ordinanza del Consiglio federale"
 adopted: "2001-11-07"
 in_force_since: "2001-11-08"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Ordinanza che vieta il gruppo «Al-Qaïda» e le organizzazioni associate[^preamble-1] 
 
-del 7 novembre 2001 (Stato 1° gennaio 2009)
+del 7 novembre 2001 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 
@@ -49,9 +49,9 @@ Sono applicabili le disposizioni generali del Codice penale[^art_3-1], segnatame
 
 Comunicazione delle decisioni
 
-Le autorità competenti comunicano senza indugio e gratuitamente al Ministero pubblico della Confederazione, al Servizio di analisi e prevenzione e all’Ufficio federale di polizia le copie integrali di tutte le sentenze, decisioni di carattere penale e decisioni di non luogo a procedere.
+Le autorità competenti comunicano senza indugio e gratuitamente al Ministero pubblico della Confederazione, al Servizio delle attività informative della Confederazione e all’Ufficio federale di polizia le copie integrali di tutte le sentenze, i decreti penali e le decisioni di abbandono.
 
-[^art_4-1]: Nuovo testo giusta il n. 7 dell'all. all'O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305). 
+[^art_4-1]: Nuovo testo giusta il n. II 5 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1). 
 
 ## Art. 5 Entrata in vigore e durata di validità <a id="art-5"></a>
 
