@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [812.121.2](812.121.2%20Ordinanza%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20sugli%20stupefacenti%20e%20le%20sostanze%E2%80%A6.md) | Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 12 dicembre 1996 sugli stupefacenti e le sostanze psicotrope (Ordinanza di Swissmedic sugli stupefacenti, OStup-Swissmedic) | OStup-Swissmedic | 1997-02-01 | 2006-01-01 ([RU 2005 4961](https://fedlex.data.admin.ch/eli/oc/2005/678)) |
 | [812.121.3](812.121.3%20Ordinanza%20sui%20precursori%20e%20altre%20sostanze%20chimiche%20utilizzate%E2%80%A6%20%28Ordinanza%20sui%20precursori%2C%20OPrec%29.md) | Ordinanza del 29 maggio 1996 sui precursori e altre sostanze chimiche utilizzate per la fabbricazione di stupefacenti e sostanze psicotrope (Ordinanza sui precursori, OPrec) | OPrec | 1996-07-01 | 2007-05-01 ([RU 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
 | [812.121.31](812.121.31%20Ordinanza%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20sui%20precursori%20e%20altre%20sostanze%20chimiche%E2%80%A6.md) | Ordinanza dell'Istituto svizzero per gli agenti terapeutici dell'8 novembre 1996 sui precursori e altre sostanze chimiche utilizzate per la fabbricazione di stupefacenti e sostanze psicotrope (Ordinanza Swissmedic sui precursori, OPrec-Swissmedic) | OPrec-Swissmedic | 1997-02-01 | 2006-01-01 ([RU 2005 4839](https://fedlex.data.admin.ch/eli/oc/2005/653)) |
+| [812.121.6](812.121.6%20Ordinanza%20concernente%20la%20prescrizione%20medica%20di%20eroina.md) | Ordinanza dell' 8 marzo 1999 concernente la prescrizione medica di eroina |  | 1999-04-01 | 2010-01-01 ([RU 2009 2641](https://fedlex.data.admin.ch/eli/oc/2009/353)) |
