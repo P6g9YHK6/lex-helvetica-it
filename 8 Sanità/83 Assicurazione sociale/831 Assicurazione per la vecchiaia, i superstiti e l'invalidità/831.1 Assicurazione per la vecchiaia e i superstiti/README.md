@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -18,4 +18,5 @@
 | [831.135.1](831.135.1%20Ordinanza%20sulla%20consegna%20di%20mezzi%20ausiliari%20da%20parte%20dell%27assicurazione%20per%20la%20vecchiaia%20%28OMAV%29.md) | Ordinanza del 28 agosto 1978 sulla consegna di mezzi ausiliari da parte dell'assicurazione per la vecchiaia (OMAV) | OMAV | 1979-01-01 | 2007-01-01 ([RU 2006 5765](https://fedlex.data.admin.ch/eli/oc/2006/854)) |
 | [831.143.15](831.143.15%20Regolamento%20del%20Tribunale%20arbitrale%20della%20Commissione%20federale%20dell%27assicurazione%20per%20la%20vecchiaia%E2%80%A6.md) | Regolamento dell'11 ottobre 1972 del Tribunale arbitrale della Commissione federale dell'assicurazione per la vecchiaia, i superstiti e l'invalidità |  | 1973-01-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [831.143.32](831.143.32%20Ordinanza%20del%20DFF%20sull%27Ufficio%20centrale%20di%20compensazione%20%28Ordinanza%20UCC%29.md) | Ordinanza del DFF del 3 dicembre 2008 sull'Ufficio centrale di compensazione (Ordinanza UCC) |  | 2009-01-01 | 2009-01-01 ([RU 2008 6485](https://fedlex.data.admin.ch/eli/oc/2008/883)) |
+| [831.143.41](831.143.41%20Ordinanza%20del%20DFI%20sulle%20aliquote%20massime%20dei%20contributi%20alle%20spese%20di%20amministrazione%20nell%27AVS.md) | Ordinanza del DFI del 21 ottobre 2009 sulle aliquote massime dei contributi alle spese di amministrazione nell'AVS |  | 2010-01-01 | 2010-01-01 ([RU 2009 5333](https://fedlex.data.admin.ch/eli/oc/2009/636)) |
 | [831.192.1](831.192.1%20Ordinanza%20concernente%20l%E2%80%99amministrazione%20del%20Fondo%20di%20compensazione%20dell%E2%80%99assicurazione%E2%80%A6.md) | Ordinanza concernente l’amministrazione del Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti |  | 1997-01-01 | 2008-01-01 ([RU 2007 4525](https://fedlex.data.admin.ch/eli/oc/2007/637)) |
