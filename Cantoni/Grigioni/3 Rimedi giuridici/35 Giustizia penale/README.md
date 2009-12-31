@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [350.000](350.000%20Legge%20sulla%20giustizia%20penale%20%28LGP%29.md) | Legge sulla giustizia penale | LGP | 2007-01-01 | 2008-01-01 |
+| [350.000](350.000%20Legge%20sulla%20giustizia%20penale%20%28LGP%29.md) | Legge sulla giustizia penale | LGP | 2007-01-01 | 2010-01-01 |
 | [350.030](350.030%20Adesione%20del%20Cantone%20dei%20Grigioni%20al%20Concordato%20sull%27assistenza%20giudiziaria%20e%20la%20cooperazione%E2%80%A6.md) | Adesione del Cantone dei Grigioni al Concordato sull'assistenza giudiziaria e la cooperazione intercantonale in materia penale del 5 novembre 1992 |  | 2005-11-01 | 2005-11-01 |
 | [350.035](350.035%20Concordato%20sull%27assistenza%20giudiziaria%20e%20la%20cooperazione%20intercantonale%20in%20materia%20penale.md) | Concordato sull'assistenza giudiziaria e la cooperazione intercantonale in materia penale |  | 1996-08-06 | 1996-08-06 |
 | [350.050](350.050%20Ordinanza%20sull%27organizzazione%20e%20la%20gestione%20della%20Procura%20pubblica.md) | Ordinanza sull'organizzazione e la gestione della Procura pubblica |  | 1998-10-27 | 2008-01-01 |
@@ -19,12 +19,11 @@
 | [350.150](350.150%20Ordinanza%20relativa%20alla%20legislazione%20federale%20sui%20profili%20del%20DNA.md) | Ordinanza relativa alla legislazione federale sui profili del DNA |  | 2008-01-01 | 2008-01-01 |
 | [350.200](350.200%20Ordinanza%20sulle%20spese%20della%20procedura%20penale.md) | Ordinanza sulle spese della procedura penale |  | 2001-01-01 | 2001-01-01 |
 | [350.230](350.230%20Ordinanza%20sulle%20tasse%20e%20indennit%C3%A0%20delle%20persone%20cooperanti%20alla%20procedura%20penale%20e%20la%20contabilit%C3%A0%E2%80%A6.md) | Ordinanza sulle tasse e indennità delle persone cooperanti alla procedura penale e la contabilità della procedura penale |  | 2002-08-13 | 2009-04-01 |
-| [350.250](350.250%20Ordinanza%20sulla%20comunicazione%20scritta%20delle%20decisioni%20penali.md) | Ordinanza sulla comunicazione scritta delle decisioni penali |  | 2004-02-15 | 2008-01-01 |
+| [350.250](350.250%20Ordinanza%20sulla%20comunicazione%20scritta%20delle%20decisioni%20penali.md) | Ordinanza sulla comunicazione scritta delle decisioni penali |  | 2004-02-15 | 2010-01-01 |
 | [350.320](350.320%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sugli%20esplosivi.md) | Ordinanza d'esecuzione della legge federale sugli esplosivi del 25 marzo 1977 | OE del Gran Consiglio della legge sugli esplosivi | 1995-02-28 | 2007-01-01 |
 | [350.325](350.325%20Ordinanza%20d%27esecuzione%20del%20diritto%20federale%20sugli%20esplosivi.md) | Ordinanza d'esecuzione del diritto federale sugli esplosivi | Ordinanza cantonale sugli esplosivi, OCEspl | 1998-10-27 | 2007-01-01 |
 | [350.340](350.340%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sulle%20armi%E2%80%A6%20%28Legge%20sulle%20armi%2C%20LArm%2C%20OE%20della%20LArm%29.md) | Ordinanza d'esecuzione della legge federale sulle armi, gli accessori di armi e le munizioni (Legge sulle armi, LArm) del 20 giugno 1997 | OE della LArm | 1999-01-01 | 2007-01-01 |
 | [350.345](350.345%20Disposizioni%20di%20attuazione%20della%20legge%20federale%20sulle%20armi%2C%20gli%20accessori%20di%20armi%E2%80%A6%20%28DA%20della%20Larm%29.md) | Disposizioni di attuazione della legge federale sulle armi, gli accessori di armi e le munizioni | DA della Larm | 1999-01-01 | 2007-01-01 |
 | [350.395](350.395%20Adesione%20del%20Cantone%20dei%20Grigioni%20al%20Concordato%20dei%20Cantoni%20della%20Svizzera%20orientale%20sull%27esecuzione%E2%80%A6.md) | Adesione del Cantone dei Grigioni al Concordato del 29 ottobre 2004 dei Cantoni della Svizzera orientale sull'esecuzione delle pene e delle misure |  | 2007-01-01 | 2007-01-01 ([GR 2006-072](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1399/pdf_file)) |
 | [350.400](350.400%20Concordato%20dei%20Cantoni%20della%20Svizzera%20orientale%20sull%27esecuzione%20delle%20pene%20e%20delle%20misure.md) | Concordato del 29 ottobre 2004 dei Cantoni della Svizzera orientale sull'esecuzione delle pene e delle misure |  | 1989-01-01 | 2007-01-01 ([GR 2006-072](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1399/pdf_file)) |
-| [350.450](350.450%20Ordinanza%20sulla%20custodia%20e%20il%20trattamento%20degli%20imputati%20in%20carcere%20preventivo.md) | Ordinanza sulla custodia e il trattamento degli imputati in carcere preventivo |  | 1995-05-01 | 2007-04-01 |
 | [350.490](350.490%20Ordinanza%20sulla%20procedura%20penale%20amministrativa.md) | Ordinanza sulla procedura penale amministrativa |  | 2000-04-01 | 2000-04-01 |
