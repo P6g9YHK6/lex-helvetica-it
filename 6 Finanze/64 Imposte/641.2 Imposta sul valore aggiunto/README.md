@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [641.201](641.201%20Ordinanza%20relativa%20alla%20legge%20federale%20concernente%20l%27imposta%20sul%20valore%20aggiunto%20%28OLIVA%29.md) | Ordinanza del 29 marzo 2000 relativa alla legge federale concernente l'imposta sul valore aggiunto (OLIVA) | OLIVA | 2001-01-01 | 2008-01-01 ([RU 2007 6657](https://fedlex.data.admin.ch/eli/oc/2007/861)) |
 | [641.201.31](641.201.31%20Ordinanza%20del%20DFF%20concernente%20l%27importazione%20esente%20dall%27imposta%20di%20beni%20in%20piccole%20quantit%C3%A0%E2%80%A6.md) | Ordinanza del DFF del 4 aprile 2007 concernente l'importazione esente dall'imposta di beni in piccole quantità, di valore minimo o il cui ammontare d'imposta è irrilevante |  | 2007-05-01 | 2007-05-01 ([RU 2007 1797](https://fedlex.data.admin.ch/eli/oc/2007/260)) |
-| [641.201.41](641.201.41%20Ordinanza%20del%20DFF%20concernente%20l%27esenzione%20fiscale%20per%20forniture%20sul%20territorio%20svizzero%20in%20vista%E2%80%A6.md) | Ordinanza del DFF del 4 aprile 2007 concernente l'esenzione fiscale per forniture sul territorio svizzero in vista dell'esportazione nel traffico turistico |  | 2007-05-01 | 2007-05-01 ([RU 2007 1799](https://fedlex.data.admin.ch/eli/oc/2007/261)) |
 | [641.201.49](641.201.49%20Ordinanza%20del%20DFF%20concernente%20l%27interesse%20moratorio%20e%20rimuneratorio.md) | Ordinanza del DFF del 4 aprile 2007 concernente l'interesse moratorio e rimuneratorio |  | 2007-05-01 | 2007-05-01 ([RU 2007 1801](https://fedlex.data.admin.ch/eli/oc/2007/262)) |
 | [641.201.511](641.201.511%20Ordinanza%20del%20DFF%20concernente%20dati%20ed%20informazioni%20elettronici%20%28OelDI%29.md) | Ordinanza del DFF dell' 11 dicembre 2009 concernente dati ed informazioni elettronici (OelDI) | OelDI | 2010-01-01 | 2010-01-01 ([RU 2009 6803](https://fedlex.data.admin.ch/eli/oc/2009/829)) |
 | [641.201.511.1](641.201.511.1%20Ordinanza%20dell%27AFC%20concernente%20i%20servizi%20di%20certificazione%20nel%20campo%20dell%27OelDI.md) | Ordinanza dell'AFC del 14 dicembre 2009 concernente i servizi di certificazione nel campo dell'OelDI |  | 2010-01-01 | 2010-01-01 ([RU 2009 6811](https://fedlex.data.admin.ch/eli/oc/2009/830)) |
