@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Settori
 
@@ -10,9 +10,3 @@
 |---|---|---|
 | [916.112](916.112%20Altri%20cereali%2C%20foraggi%20e%20paglie/) | Altri cereali, foraggi e paglie | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="916.112%20Altri%20cereali%2C%20foraggi%20e%20paglie/916.112.231%20Ordinanza%20del%20DEFR%20concernente%20le%20agevolazioni%20doganali%2C%20i%20valori%20di%20resa%20e%20le%20ricette%20standard.md">916.112.231</a> Ordinanza del DEFR del 7 dicembre 1998 concernente le agevolazioni doganali, i valori di resa e le ricette standard</details> |
 | [916.116](916.116%20Tabacco/) | Tabacco | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="916.116%20Tabacco/916.116.4%20Ordinanza%20che%20fissa%20i%20prezzi%20alla%20produzione%20e%20i%20prezzi%20per%20i%20fabbricanti%20per%20il%20tabacco%20indigeno.md">916.116.4</a> Ordinanza del 18 dicembre 1996 che fissa i prezzi alla produzione e i prezzi per i fabbricanti per il tabacco indigeno</details> |
-
-## Atti
-
-| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
-|---|---|---|---|---|
-| [916.113.11](916.113.11%20Ordinanza%20concernente%20la%20valorizzazione%2C%20l%27importazione%20e%20l%27esportazione%E2%80%A6%20%28Ordinanza%20sulle%20patate%29.md) | Ordinanza del 7 dicembre 1998 concernente la valorizzazione, l'importazione e l'esportazione di patate (Ordinanza sulle patate) |  | 1999-01-01 | 2009-07-01 ([RU 2008 3831](https://fedlex.data.admin.ch/eli/oc/2008/517)) |
