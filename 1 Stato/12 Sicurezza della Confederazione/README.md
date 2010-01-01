@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [120](120%20Legge%20federale%20sulle%20misure%20per%20la%20salvaguardia%20della%20sicurezza%20interna%20%28LMSI%29.md) | Legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna (LMSI) | LMSI | 1998-07-01 | 2010-01-01 ([RU 2009 5091](https://fedlex.data.admin.ch/eli/oc/2009/592)) |
 | [120.1](120.1%20Ordinanza%20concernente%20l%27estensione%20degli%20obblighi%20di%20informazione%20e%20del%20diritto%20di%20comunicazione%E2%80%A6.md) | Ordinanza del 7 novembre 2001 concernente l'estensione degli obblighi di informazione e del diritto di comunicazione di autorità, servizi e organizzazioni a tutela della sicurezza interna ed esterna |  | 2001-11-08 | 2010-01-01 ([RU 2009 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)) |
-| [120.2](120.2%20Ordinanza%20sulle%20misure%20per%20la%20salvaguardia%20della%20sicurezza%20interna%20%28OMSI%29.md) | Ordinanza del 27 giugno 2001 sulle misure per la salvaguardia della sicurezza interna (OMSI) | OMSI | 2001-08-01 | 2010-01-01 ([RU 2009 5093](https://fedlex.data.admin.ch/eli/oc/2009/593)) |
 | [120.253](120.253%20Ordinanza%20del%20DFGP%20sui%20diritti%20d%27accesso%20al%20sistema%20d%27informazione%20HOOGAN.md) | Ordinanza del DFGP del 14 marzo 2009 sui diritti d'accesso al sistema d'informazione HOOGAN |  | 2009-04-01 | 2009-04-01 ([RU 2009 1067](https://fedlex.data.admin.ch/eli/oc/2009/164)) |
 | [120.31](120.31%20Ordinanza%20del%20DFGP%20sui%20campi%20di%20dati%20e%20i%20diritti%20d%27accesso%20di%20ISIS.md) | Ordinanza del DFGP del 16 gennaio 2007 sui campi di dati e i diritti d'accesso di ISIS |  | 2007-02-15 | 2009-06-02 ([RU 2009 2433](https://fedlex.data.admin.ch/eli/oc/2009/298)) |
 | [120.32](120.32%20Ordinanza%20del%20DDPS%20sui%20campi%20di%20dati%20e%20i%20diritti%20d%27accesso%20dell%27ISIS.md) | Ordinanza del DDPS del 20 maggio 2009 sui campi di dati e i diritti d'accesso dell'ISIS |  | 2009-06-02 | 2009-06-02 ([RU 2009 2435](https://fedlex.data.admin.ch/eli/oc/2009/299)) |
