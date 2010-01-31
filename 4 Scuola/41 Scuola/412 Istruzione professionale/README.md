@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 128](https://img.shields.io/badge/Atti-128-A3261F)
+![Atti: 129](https://img.shields.io/badge/Atti-129-A3261F)
 
 ## Atti
 
@@ -128,6 +128,7 @@
 | [412.101.221.23](412.101.221.23%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Costruttrice%20di%20modelli%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 30 ottobre 2009 sulla formazione professionale di base Costruttrice di modelli e stampi/Costruttore di modelli e stampi con attestato federale di capacità (AFC) |  | 2010-01-01 | 2010-01-01 ([RU 2009 6601](https://fedlex.data.admin.ch/eli/oc/2009/819)) |
 | [412.101.221.24](412.101.221.24%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Aiuto%20costruttrice%20di%20modelli%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 30 ottobre 2009 sulla formazione professionale di base Aiuto costruttrice di modelli e stampi/Aiuto costruttore di modelli e stampi con certificato federale di formazione pratica (CFP) |  | 2010-01-01 | 2010-01-01 ([RU 2009 6603](https://fedlex.data.admin.ch/eli/oc/2009/820)) |
 | [412.101.221.25](412.101.221.25%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Operatrice%20in%20orologeria-Operatore%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 18 dicembre 2009 sulla formazione professionale di base Operatrice in orologeria/Operatore in orologeria con certificato federale di formazione pratica (CFP) |  | 2010-02-01 | 2010-02-01 ([RU 2010 441](https://fedlex.data.admin.ch/eli/oc/2010/54)) |
+| [412.101.221.26](412.101.221.26%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Meccatronica-Meccatronico%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 18 dicembre 2009 sulla formazione professionale di base Meccatronica/Meccatronico degli impianti di trasporto a fune con attestato federale di capacità (AFC) |  | 2010-02-01 | 2010-02-01 ([RU 2010 443](https://fedlex.data.admin.ch/eli/oc/2010/55)) |
 | [412.101.241](412.101.241%20Ordinanza%20della%20SEFRI%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DEFR%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29.md) | Ordinanza del DEFR dell' 11 marzo 2005 concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2005-04-01 | 2005-04-01 ([RU 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale%20federale%20%28Ordinanza%20sulla%20maturit%C3%A0%20professionale%2C%20OMPr%29.md) | Ordinanza del 24 giugno 2009 sulla maturità professionale federale (Ordinanza sulla maturità professionale, OMPr) | OMPr | 2009-08-01 | 2009-08-01 ([RU 2009 3447](https://fedlex.data.admin.ch/eli/oc/2009/423)) |
