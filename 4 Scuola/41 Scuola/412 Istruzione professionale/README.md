@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 129](https://img.shields.io/badge/Atti-129-A3261F)
+![Atti: 130](https://img.shields.io/badge/Atti-130-A3261F)
 
 ## Atti
 
@@ -29,6 +29,7 @@
 | [412.101.220.17](412.101.220.17%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Carrozziera%20verniciatrice-Carrozziere%E2%80%A6.md) | Ordinanza della SEFRI del 31 marzo 2005 sulla formazione professionale di base Carrozziera verniciatrice/Carrozziere verniciatore |  | 2006-01-01 | 2006-01-01 ([RU 2005 3353](https://fedlex.data.admin.ch/eli/oc/2005/488)) |
 | [412.101.220.18](412.101.220.18%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20verniciatrice%20industriale-verniciatore%E2%80%A6.md) | Ordinanza della SEFRI del 1° dicembre 2005 sulla formazione professionale di base verniciatrice industriale/verniciatore industriale |  | 2006-01-01 | 2006-01-01 ([RU 2006 367](https://fedlex.data.admin.ch/eli/oc/2006/58)) |
 | [412.101.220.19](412.101.220.19%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Falegname%20con%20certificato%20federale%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 1° dicembre 2005 sulla formazione professionale di base Falegname con certificato federale di formazione pratica (CFP) |  | 2006-01-01 | 2006-01-01 ([RU 2006 201](https://fedlex.data.admin.ch/eli/oc/2006/36)) |
+| [412.101.220.23](412.101.220.23%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta-Addetto%20degli%20impianti%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 18 dicembre 2009 sulla formazione professionale di base Addetta/Addetto degli impianti di trasporto a fune con certificato federale di formazione pratica (CFP) |  | 2010-02-01 | 2010-02-01 ([RU 2010 3383](https://fedlex.data.admin.ch/eli/oc/2010/462)) |
 | [412.101.220.26](412.101.220.26%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Operatrice%20pubblicitaria-Operatore%E2%80%A6.md) | Ordinanza della SEFRI del 20 dicembre 2005 sulla formazione professionale di base Operatrice pubblicitaria/Operatore pubblicitario con attestato federale di capacità |  | 2006-01-01 | 2006-01-01 ([RU 2006 581](https://fedlex.data.admin.ch/eli/oc/2006/79)) |
 | [412.101.220.27](412.101.220.27%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta-Addetto%20d%27economia%20domestica%E2%80%A6.md) | Ordinanza della SEFRI del 20 dicembre 2005 sulla formazione professionale di base Addetta/Addetto d'economia domestica con certificato federale di formazione pratica |  | 2006-01-01 | 2006-01-01 ([RU 2006 583](https://fedlex.data.admin.ch/eli/oc/2006/80)) |
 | [412.101.220.29](412.101.220.29%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Flessografa-Flessografo%20con%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 1° novembre 2006 sulla formazione professionale di base Flessografa/Flessografo con attestato federale di capacità (AFC) |  | 2007-01-01 | 2007-01-01 ([RU 2006 4879](https://fedlex.data.admin.ch/eli/oc/2006/758)) |
