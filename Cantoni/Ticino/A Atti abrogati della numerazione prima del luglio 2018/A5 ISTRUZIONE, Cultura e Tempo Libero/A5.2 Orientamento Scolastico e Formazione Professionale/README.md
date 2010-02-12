@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
@@ -24,6 +24,5 @@
 | [5.2.3.1](5.2.3.1%20Regolamento%20delle%20scuole%20sociosanitarie%20cantonali.md) | Regolamento delle scuole sociosanitarie cantonali |  | 2003-11-25 | 2009-09-25 |
 | [5.2.3.1.1](5.2.3.1.1%20Decreto%20legislativo%20concernente%20la%20ratifica%20del%20nuovo%20Accordo%20intercantonale%20sui%20contributi%20alle%E2%80%A6.md) | Decreto legislativo concernente la ratifica del nuovo Accordo intercantonale sui contributi alle spese di formazione nelle scuole professionali di base (Accordo sulle scuole professionali di base, ASPr), del 22 giugno 2006 |  | 2007-03-23 | 2007-03-23 |
 | [5.2.3.1.1](5.2.3.1.1%20Regolamento%20della%20Scuola%20cantonale%20di%20diploma%20%282002%29.md) | Regolamento della Scuola cantonale di diploma |  | 2002-07-12 | 2009-07-07 |
-| [5.2.4.2](5.2.4.2%20Convention%20pour%20l%E2%80%99%20exploitation%20de%20l%E2%80%99%20Ecole%20d%E2%80%99%20%C3%A9tudes%20sociales%20et%20p%C3%A9dagogiques%2C%20Lausanne.md) | Convention pour l’ exploitation de l’ Ecole d’ études sociales et pédagogiques, Lausanne |  | 1972-07-01 | 1972-07-01 |
 | [5.2.4.3](5.2.4.3%20Convention%20pour%20l%E2%80%99exploitation%20de%20l%E2%80%99Ecole%20d%E2%80%99%C3%A9tudes%20sociales%20et%20p%C3%A9dagogiques%2C%20Lausanne.md) | Convention pour l’exploitation de l’Ecole d’études sociales et pédagogiques, Lausanne |  | 1972-07-01 | 1972-07-01 |
 | [5.2.4.3.1](5.2.4.3.1%20Decreto%20legislativo%20concernente%20l%E2%80%99adesione%20del%20Cantone%20Ticino%20alla%20Convenzione%20per%20il%20finanziamento%E2%80%A6.md) | Decreto legislativo concernente l’adesione del Cantone Ticino alla Convenzione per il finanziamento della Scuola di studi sociali e pedagogici di Losanna |  | 1972-07-01 | 2002-03-15 |
