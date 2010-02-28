@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [615.100](615.100%20Ordinanza%20sul%20rilascio%20di%20documenti%20d%27identit%C3%A0%20dei%20cittadini%20svizzeri.md) | Ordinanza sul rilascio di documenti d'identità dei cittadini svizzeri |  | 2005-01-01 | 2005-01-01 ([GR 2010-004](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2119/pdf_file)) |
+| [615.100](615.100%20Ordinanza%20sul%20rilascio%20di%20documenti%20d%27identit%C3%A0%20dei%20cittadini%20svizzeri.md) | Ordinanza sul rilascio di documenti d'identità dei cittadini svizzeri |  | 2005-01-01 | 2010-03-01 |
