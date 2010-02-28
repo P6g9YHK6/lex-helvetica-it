@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -21,6 +21,7 @@
 | [812.213.6](812.213.6%20Ordinanza%20concernente%20la%20lista%20dei%20dispositivi%20medici%20soggetti%20a%20prescrizione%20medica%20%28OLDp%29.md) | Ordinanza del 22 giugno 2006 concernente la lista dei dispositivi medici soggetti a prescrizione medica (OLDp) | OLDp | 2006-10-01 | 2006-10-01 ([RU 2006 3679](https://fedlex.data.admin.ch/eli/oc/2006/560)) |
 | [812.214.11](812.214.11%20Ordinanza%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20concernente%20l%27emanazione%E2%80%A6.md) | Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee |  | 2002-01-01 | 2010-01-01 ([RU 2009 4563](https://fedlex.data.admin.ch/eli/oc/2009/539)) |
 | [812.214.2](812.214.2%20Ordinanza%20sulle%20sperimentazioni%20cliniche%20con%20agenti%20terapeutici%20%28OClin%29.md) | Ordinanza del 17 ottobre 2001 sulle sperimentazioni cliniche con agenti terapeutici (OClin) | OClin | 2002-01-01 | 2008-01-01 ([RU 2007 5651](https://fedlex.data.admin.ch/eli/oc/2007/778)) |
-| [812.214.5](812.214.5%20Ordinanza%20sugli%20emolumenti%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20%28Ordinanza%20sugli%E2%80%A6.md) | Ordinanza del 22 giugno 2006 sugli emolumenti dell'Istituto svizzero per gli agenti terapeutici (Ordinanza sugli emolumenti per gli agenti terapeutici, OEAT) | OEAT | 2006-10-01 | 2007-07-01 ([RU 2007 2041](https://fedlex.data.admin.ch/eli/oc/2007/285)) |
+| [812.214.5](812.214.5%20Ordinanza%20sugli%20emolumenti%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20%28Ordinanza%20sugli%E2%80%A6.md) | Ordinanza del 22 giugno 2006 sugli emolumenti dell'Istituto svizzero per gli agenti terapeutici (Ordinanza sugli emolumenti per gli agenti terapeutici, OEAT) | OEAT | 2006-10-01 | 2010-03-01 ([RU 2010 459](https://fedlex.data.admin.ch/eli/oc/2010/61)) |
 | [812.215.4](812.215.4%20Ordinanza%20sul%20personale%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici.md) | Ordinanza del 28 settembre 2001 sul personale dell'Istituto svizzero per gli agenti terapeutici |  | 2002-01-01 | 2008-07-01 ([RU 2008 1919](https://fedlex.data.admin.ch/eli/oc/2008/283)) |
 | [812.216](812.216%20Ordinanza%20concernente%20l%27organizzazione%20dell%27Istituto%20svizzero%20degli%20agenti%20terapeutici.md) | Ordinanza del 28 settembre 2001 concernente l'organizzazione dell'Istituto svizzero degli agenti terapeutici |  | 2002-01-01 | 2002-01-01 ([RU 2001 3025](https://fedlex.data.admin.ch/eli/oc/2001/445)) |
+| [812.216.2](812.216.2%20Ordinanza%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%E2%80%A6%20%28Ordinanza%20sugli%20allergeni%2C%20OAllerg%29.md) | Ordinanza dell' 11 dicembre 2009 dell'Istituto svizzero per gli agenti terapeutici concernente l'omologazione semplificata di preparati di allergeni (Ordinanza sugli allergeni, OAllerg) | OAllerg | 2010-03-01 | 2010-03-01 ([RU 2010 459](https://fedlex.data.admin.ch/eli/oc/2010/61)) |
