@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -12,3 +12,4 @@
 | [0.810.11](0.810.11%20Protocollo%20concernente%20l%27Ufficio%20internazionale%20dell%27Igiene%20Pubblica%20%281946%29.md) | Protocollo del 22 luglio 1946 concernente l'Ufficio internazionale dell'Igiene Pubblica |  | 1947-10-20 | 2005-12-14 ([RU 2006 831](https://fedlex.data.admin.ch/eli/oc/2006/137)) |
 | [0.810.2](0.810.2%20Convenzione%20per%20la%20protezione%20dei%20diritti%20dell%27uomo%20e%20della%20dignit%C3%A0%20dell%27essere%20umano%20riguardo%E2%80%A6%20%281997%29.md) | Convenzione del 4 aprile 1997 per la protezione dei diritti dell'uomo e della dignità dell'essere umano riguardo alle applicazioni della biologia e della medicina (Convenzione sui diritti dell'uomo e la biomedicina) |  | 2008-11-01 | 2008-11-01 ([RU 2008 5137](https://fedlex.data.admin.ch/eli/oc/2008/718)) |
 | [0.810.21](0.810.21%20Protocollo%20aggiuntivo%20alla%20Convenzione%20per%20la%20protezione%20dei%20diritti%20dell%27uomo%20e%20della%20dignit%C3%A0%E2%80%A6%20%281998%29.md) | Protocollo aggiuntivo del 12 gennaio 1998 alla Convenzione per la protezione dei diritti dell'uomo e della dignità dell'essere umano riguardo alle applicazioni della biologia e della medicina sul divieto di clonazione di esseri umani (Protocollo aggiuntivo sul divieto di clonazione di esseri umani) |  | 2008-11-01 | 2008-11-01 ([RU 2009 83](https://fedlex.data.admin.ch/eli/oc/2009/20)) |
+| [0.810.22](0.810.22%20Protocollo%20aggiuntivo%20alla%20Convenzione%20sui%20diritti%20dell%27uomo%20e%20la%20biomedicina%2C%20relativo%20al%E2%80%A6%20%282002%29.md) | Protocollo aggiuntivo del 24 gennaio 2002 alla Convenzione sui diritti dell'uomo e la biomedicina, relativo al trapianto di organi e di tessuti di origine umana |  | 2010-03-01 | 2010-03-01 ([RU 2010 867](https://fedlex.data.admin.ch/eli/oc/2010/136)) |
