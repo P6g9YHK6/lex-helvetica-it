@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.220.1](172.220.1%20Legge%20sul%20personale%20federale%20%28LPers%29.md) | Legge del 24 marzo 2000 sul personale federale (LPers) | LPers | 2001-01-01 | 2009-01-01 ([RU 2008 131](https://fedlex.data.admin.ch/eli/oc/2008/51)) |
+| [172.220.1](172.220.1%20Legge%20sul%20personale%20federale%20%28LPers%29.md) | Legge del 24 marzo 2000 sul personale federale (LPers) | LPers | 2001-01-01 | 2010-03-01 ([RU 2010 513](https://fedlex.data.admin.ch/eli/oc/2010/72)) |
 | [172.220.11](172.220.11%20Ordinanza%20quadro%20relativa%20alla%20legge%20sul%20personale%20federale%20%28Ordinanza%20quadro%20LPers%29.md) | Ordinanza quadro del 20 dicembre 2000 relativa alla legge sul personale federale (Ordinanza quadro LPers) |  | 2001-01-01 | 2010-01-01 ([RU 2009 4289](https://fedlex.data.admin.ch/eli/oc/2009/526)) |
 | [172.220.111.3](172.220.111.3%20Ordinanza%20sul%20personale%20federale%20%28OPers%29.md) | Ordinanza del 3 luglio 2001 sul personale federale (OPers) | OPers | 2002-01-01 | 2010-01-01 ([RU 2009 6417](https://fedlex.data.admin.ch/eli/oc/2009/785)) |
 | [172.220.111.31](172.220.111.31%20Ordinanza%20del%20DFF%20concernente%20l%27ordinanza%20sul%20personale%20federale%20%28O-OPers%29.md) | Ordinanza del DFF del 6 dicembre 2001 concernente l'ordinanza sul personale federale (O-OPers) | O-OPers | 2002-01-01 | 2010-01-01 ([RU 2009 6575](https://fedlex.data.admin.ch/eli/oc/2009/812)) |
