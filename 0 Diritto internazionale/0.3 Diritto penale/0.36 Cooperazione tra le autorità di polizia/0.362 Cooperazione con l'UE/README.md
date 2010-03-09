@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
+![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
 
 ## Atti
 
@@ -41,3 +41,4 @@
 | [0.362.380.025](0.362.380.025%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 17 dicembre 2009 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (CE) n. 1244/2009 del Consiglio del 30 novembre 2009 che modifica il regolamento (CE) n. 539/2001 che adotta l'elenco dei paesi terzi i cui cittadini devono essere in possesso del visto all'atto dell'attraversamento delle frontiere esterne e l'elenco dei paesi terzi i cui cittadini sono esenti da tale obbligo (Sviluppo dell'acquis di Schengen) |  | 2009-12-17 | 2009-12-17 ([RU 2010 479](https://fedlex.data.admin.ch/eli/oc/2010/65)) |
 | [0.362.380.026](0.362.380.026%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 18 febbraio 2010 tra la Svizzera e l'Unione europea concernente il recepimento della decisione 2009/1015/UE che modifica l'allegato 3, parte I, dell'Istruzione consolare comune relativamente all'obbligo del visto aeroportuale per i cittadini di paesi terzi (Sviluppo dell'acquis di Schengen) |  | 2010-02-18 | 2010-02-18 ([RU 2010 1187](https://fedlex.data.admin.ch/eli/oc/2010/165)) |
 | [0.362.380.027](0.362.380.027%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 10 marzo 2010 tra la Svizzera e l'Unione europea concernente il recepimento della decisione 2010/50/UE che modifica l'allegato 2, inventario A, dell'istruzione consolare comune diretta alle rappresentanze diplomatiche e consolari di prima categoria relativamente all'obbligo del visto dei titolari di passaporti diplomatici sauditi (Sviluppo dell'acquis di Schengen) |  | 2010-03-10 | 2010-03-10 ([RU 2010 1245](https://fedlex.data.admin.ch/eli/oc/2010/175)) |
+| [0.362.380.028](0.362.380.028%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 10 marzo 2010 tra la Svizzera e l'Unione europea concernente il recepimento della decisione 2010/69/UE che modifica la decisione 2008/456/CE recante modalità di applicazione relative al Fondo per le frontiere esterne (Sviluppo dell'acquis di Schengen) |  | 2010-03-10 | 2010-03-10 ([RU 2010 1247](https://fedlex.data.admin.ch/eli/oc/2010/176)) |
