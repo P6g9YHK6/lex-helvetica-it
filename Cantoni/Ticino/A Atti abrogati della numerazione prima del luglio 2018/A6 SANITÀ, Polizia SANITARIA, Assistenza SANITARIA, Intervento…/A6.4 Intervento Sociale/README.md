@@ -2,14 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [6.4.1.1.5](6.4.1.1.5%20Decreto%20legislativo%20nel%20settore%20degli%20assegni%20familiari%20di%20complemento.md) | Decreto legislativo nel settore degli assegni familiari di complemento |  | 2010-01-01 | 2010-01-01 |
-| [6.4.10.1.2](6.4.10.1.2%20Decreto%20legislativo%20concernente%20l%E2%80%99%20allestimento%20di%20un%20censimento%20sulle%20abitazioni%20vuote.md) | Decreto legislativo concernente l’ allestimento di un censimento sulle abitazioni vuote |  | 2003-12-30 | 2003-12-30 |
 | [6.4.10.1.3](6.4.10.1.3%20Decreto%20legislativo%20concernente%20la%20protrazione%20dei%20sussidi%20per%20l%E2%80%99alloggio%20che%20scadono%20nel%20periodo%E2%80%A6.md) | Decreto legislativo concernente la protrazione dei sussidi per l’alloggio che scadono nel periodo 2009-2011 |  | 2009-01-01 | 2009-01-01 |
 | [6.4.11.1.2](6.4.11.1.2%20Regolamento%20concernente%20l%E2%80%99%20inserimento%20sociale%20e%20professionale.md) | Regolamento concernente l’ inserimento sociale e professionale |  | 2003-11-25 | 2003-11-25 |
 | [6.4.2.1.2](6.4.2.1.2%20Divisione%20dell%E2%80%99Azione%20sociale%20e%20delle%20famiglie%20Direttive%20sui%20costi%20massimi%20riconosciuti%20dei%20centri%E2%80%A6.md) | Divisione dell’Azione sociale e delle famiglie Direttive sui costi massimi riconosciuti dei centri che organizzano attività extrascolastiche (art. 47 Regolamento della Legge per le famiglie del 15 settembre 2003, del 20 dicembre 2005) |  | 2006-07-01 | 2010-01-01 |
