@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 55](https://img.shields.io/badge/Atti-55-A3261F)
+![Atti: 57](https://img.shields.io/badge/Atti-57-A3261F)
 
 ## Settori
 
@@ -13,4 +13,5 @@
 | [42](42%20Universit%C3%A0/) | Università | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="42%20Universit%C3%A0/421%20Universit%C3%A0/">421</a> Università (2)<br>📂 <a href="42%20Universit%C3%A0/422%20Convenzioni%20intercantonali/">422</a> Convenzioni intercantonali (2)</details> |
 | [43](43%20Aiuti%20allo%20studio/) | Aiuti allo studio | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="43%20Aiuti%20allo%20studio/431%20Prestiti%2C%20sussidi%20e%20borse%20di%20studio/">431</a> Prestiti, sussidi e borse di studio (1)</details> |
 | [44](44%20Cultura/) | Cultura | <details><summary>13 atti, mostra il contenuto</summary>📂 <a href="44%20Cultura/441%20Biblioteche/">441</a> Biblioteche (2)<br>📂 <a href="44%20Cultura/442%20Musei/">442</a> Musei (4)<br>📂 <a href="44%20Cultura/443%20Cinema/">443</a> Cinema (2)<br>📂 <a href="44%20Cultura/444%20Musica/">444</a> Musica (1)<br>📂 <a href="44%20Cultura/445%20Beni%20culturali/">445</a> Beni culturali (4)</details> |
+| [45](45%20Statistica/) | Statistica | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="45%20Statistica/451.100%20Legge%20sulla%20statistica%20cantonale%20%28LStaC%29.md">451.100</a> Legge sulla statistica cantonale<br>📄 <a href="45%20Statistica/451.110%20Regolamento%20della%20legge%20sulla%20statistica%20cantonale%20%28RLStaC%29.md">451.110</a> Regolamento della legge sulla statistica cantonale</details> |
 | [48](48%20Natura%20e%20paesaggio/) | Natura e paesaggio | <details><summary>6 atti, mostra il contenuto</summary>📂 <a href="48%20Natura%20e%20paesaggio/482%20Protezione%20degli%20animali/">482</a> Protezione degli animali (4)<br>📂 <a href="48%20Natura%20e%20paesaggio/483%20Funghi/">483</a> Funghi (1)<br>📂 <a href="48%20Natura%20e%20paesaggio/484%20Zone%20protette/">484</a> Zone protette (1)</details> |
