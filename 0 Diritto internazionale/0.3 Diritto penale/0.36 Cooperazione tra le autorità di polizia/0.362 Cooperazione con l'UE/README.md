@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 36](https://img.shields.io/badge/Atti-36-A3261F)
+![Atti: 37](https://img.shields.io/badge/Atti-37-A3261F)
 
 ## Atti
 
@@ -44,3 +44,4 @@
 | [0.362.380.028](0.362.380.028%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 10 marzo 2010 tra la Svizzera e l'Unione europea concernente il recepimento della decisione 2010/69/UE che modifica la decisione 2008/456/CE recante modalità di applicazione relative al Fondo per le frontiere esterne (Sviluppo dell'acquis di Schengen) |  | 2010-03-10 | 2010-03-10 ([RU 2010 1247](https://fedlex.data.admin.ch/eli/oc/2010/176)) |
 | [0.362.380.033](0.362.380.033%20Scambio%20di%20note%20con%20la%20Comunit%C3%A0%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 28 marzo 2008 tra la Svizzera e la Comunità europea concernente il recepimento della decisione 2007/599/CE per quanto riguarda l'adozione degli orientamenti strategici per il Fondo delle frontiere esterne (Sviluppo dell'acquis di Schengen) |  | 2011-02-09 | 2010-03-20 ([RU 2010 3019](https://fedlex.data.admin.ch/eli/oc/2010/402)) |
 | [0.362.380.034](0.362.380.034%20Scambio%20di%20note%20con%20la%20Comunit%C3%A0%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note dell'8 luglio 2008 tra la Svizzera e la Comunità europea concernente il recepimento della decisione 2008/456/CE recante modalità di applicazione del Fondo per le frontiere esterne (Sviluppo dell'acquis di Schengen) |  | 2011-02-09 | 2010-03-20 ([RU 2010 3021](https://fedlex.data.admin.ch/eli/oc/2010/403)) |
+| [0.362.380.035](0.362.380.035%20Scambio%20di%20note%20con%20la%20Comunit%C3%A0%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 19 agosto 2009 tra la Svizzera e la Comunità europea concernente il recepimento della decisione della Commissione 2009/538/CE del 10 luglio 2009 che modifica la decisione 2008/456/CE che istituisce il Fondo per le frontiere esterne (Sviluppo dell'acquis di Schengen) |  | 2011-02-09 | 2010-03-20 ([RU 2010 3023](https://fedlex.data.admin.ch/eli/oc/2010/404)) |
