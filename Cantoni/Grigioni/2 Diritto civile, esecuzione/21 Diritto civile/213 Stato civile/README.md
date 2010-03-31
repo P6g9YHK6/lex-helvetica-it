@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [213.500](213.500%20Ordinanza%20sullo%20stato%20civile%20del%20Cantone%20dei%20Grigioni%20%28OSCC%29.md) | Ordinanza sullo stato civile del Cantone dei Grigioni | OSCC | 2006-10-01 | 2008-05-01 |
+| [213.500](213.500%20Ordinanza%20sullo%20stato%20civile%20del%20Cantone%20dei%20Grigioni%20%28OSCC%29.md) | Ordinanza sullo stato civile del Cantone dei Grigioni | OSCC | 2006-10-01 | 2010-04-01 |
