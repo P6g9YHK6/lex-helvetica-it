@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 36](https://img.shields.io/badge/Atti-36-A3261F)
+![Atti: 37](https://img.shields.io/badge/Atti-37-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [748.0](748.0%20Legge%20federale%20sulla%20navigazione%20aerea%20%28LNA%29.md) | Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA) | LNA | 1950-06-15 | 2009-01-01 ([RU 2008 5463](https://fedlex.data.admin.ch/eli/oc/2008/759)) |
 | [748.01](748.01%20Ordinanza%20sulla%20navigazione%20aerea%20%28ONA%29.md) | Ordinanza del 14 novembre 1973 sulla navigazione aerea (ONA) | ONA | 1974-01-01 | 2009-10-15 ([RU 2009 5027](https://fedlex.data.admin.ch/eli/oc/2009/581)) |
 | [748.111.1](748.111.1%20Ordinanza%20concernente%20la%20salvaguardia%20della%20sovranit%C3%A0%20sullo%20spazio%20aereo%20%28OSS%29.md) | Ordinanza del 23 marzo 2005 concernente la salvaguardia della sovranità sullo spazio aereo (OSS) | OSS | 2005-05-01 | 2005-05-01 ([RU 2005 1757](https://fedlex.data.admin.ch/eli/oc/2005/284)) |
+| [748.111.2](748.111.2%20Ordinanza%20sui%20voli%20di%20collaudo%20nell%27ambito%20del%20progetto%20%C2%ABSolar%20Impulse%C2%BB.md) | Ordinanza del 17 febbraio 2010 sui voli di collaudo nell'ambito del progetto «Solar Impulse» |  | 2010-04-01 | 2010-04-01 ([RU 2010 723](https://fedlex.data.admin.ch/eli/oc/2010/112)) |
 | [748.112.11](748.112.11%20Ordinanza%20sugli%20emolumenti%20dell%27Ufficio%20federale%20dell%27aviazione%20civile%20%28OEm-UFAC%29.md) | Ordinanza del 28 settembre 2007 sugli emolumenti dell'Ufficio federale dell'aviazione civile (OEm-UFAC) | OEm-UFAC | 2008-01-01 | 2008-01-01 ([RU 2007 5101](https://fedlex.data.admin.ch/eli/oc/2007/720)) |
 | [748.121.11](748.121.11%20Ordinanza%20del%20DATEC%20concernente%20le%20norme%20di%20circolazione%20per%20aeromobili%20%28ONCA%29.md) | Ordinanza del DATEC del 4 maggio 1981 concernente le norme di circolazione per aeromobili (ONCA) | ONCA | 1981-09-01 | 2008-03-13 ([RU 2008 639](https://fedlex.data.admin.ch/eli/oc/2008/150)) |
 | [748.122](748.122%20Ordinanza%20del%20DATEC%20sulle%20misure%20di%20sicurezza%20nell%27aviazione%20%28OMSA%29.md) | Ordinanza del DATEC del 20 luglio 2009 sulle misure di sicurezza nell'aviazione (OMSA) | OMSA | 2009-08-01 | 2009-08-01 ([RU 2009 3699](https://fedlex.data.admin.ch/eli/oc/2009/463)) |
