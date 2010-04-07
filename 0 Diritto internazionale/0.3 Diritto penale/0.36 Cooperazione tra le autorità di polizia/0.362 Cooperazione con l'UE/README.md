@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 45](https://img.shields.io/badge/Atti-45-A3261F)
+![Atti: 46](https://img.shields.io/badge/Atti-46-A3261F)
 
 ## Atti
 
@@ -53,3 +53,4 @@
 | [0.362.380.036](0.362.380.036%20Scambio%20di%20note%20con%20la%20Comunit%C3%A0%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 18 febbraio 2009 tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 81/2009 del Parlamento europeo e del Consiglio, del 14 gennaio 2009, che modifica il regolamento (CE) n. 562/2006 per quanto riguarda l'uso del sistema di informazione visti (VIS) a norma del codice frontiere Schengen (Sviluppo dell'acquis di Schengen) |  | 2010-04-08 | 2010-04-08 ([RU 2010 3025](https://fedlex.data.admin.ch/eli/oc/2010/405)) |
 | [0.362.380.037](0.362.380.037%20Scambio%20di%20note%20con%20la%20Comunit%C3%A0%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 28 marzo 2008 tra la Svizzera e la Comunità europea concernente il recepimento della decisione n. 574/2007/CE che istituisce il Fondo per le frontiere esterne per il periodo 2007-2013 (Sviluppo dell'acquis di Schengen) |  | 2011-02-09 | 2010-03-20 ([RU 2010 3027](https://fedlex.data.admin.ch/eli/oc/2010/406)) |
 | [0.362.380.038](0.362.380.038%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 17 dicembre 2009 tra la Svizzera e l'Unione europea concernente il recepimento della decisione C(2009)8542 definitivo della Commissione del 30 novembre 2009 che determina le prime regioni per l'inizio delle attività del sistema d'informazione visti (VIS) (Sviluppo dell'acquis di Schengen) |  | 2010-04-08 | 2010-04-08 ([RU 2010 3029](https://fedlex.data.admin.ch/eli/oc/2010/407)) |
+| [0.362.380.039](0.362.380.039%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 17 dicembre 2009 tra la Svizzera e l'Unione europea concernente il recepimento della decisione 2009/876/CE della Commissione del 30 novembre 2009 che adotta le misure necessarie alla realizzazione tecnica nell'ambito del sistema d'informazione visti (Sviluppo dell'acquis di Schengen) |  | 2010-04-08 | 2010-04-08 ([RU 2010 3121](https://fedlex.data.admin.ch/eli/oc/2010/418)) |
