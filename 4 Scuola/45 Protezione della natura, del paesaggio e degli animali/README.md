@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -28,3 +28,4 @@
 | [455.1](455.1%20Ordinanza%20sulla%20protezione%20degli%20animali%20%28OPAn%29.md) | Ordinanza del 23 aprile 2008 sulla protezione degli animali (OPAn) | OPAn | 2008-09-01 | 2009-03-01 ([RU 2009 565](https://fedlex.data.admin.ch/eli/oc/2009/99)) |
 | [455.109.1](455.109.1%20Ordinanza%20del%20DFE%20concernente%20le%20formazioni%20per%20la%20detenzione%20e%20il%20trattamento%20degli%20animali.md) | Ordinanza del DFE concernente le formazioni per la detenzione e il trattamento degli animali |  | 2008-10-01 | 2008-10-01 ([RU 2008 4303](https://fedlex.data.admin.ch/eli/oc/2008/609)) |
 | [455.110.1](455.110.1%20Ordinanza%20dell%E2%80%99UFV%20sulla%20detenzione%20di%20animali%20da%20reddito%20e%20di%20animali%20domestici.md) | Ordinanza dell’UFV sulla detenzione di animali da reddito e di animali domestici |  | 2008-10-01 | 2008-10-01 ([RU 2008 4325](https://fedlex.data.admin.ch/eli/oc/2008/610)) |
+| [455.163](455.163%20Ordinanza%20dell%27USAV%20concernente%20la%20detenzione%20di%20animali%E2%80%A6%20%28Ordinanza%20sulla%20sperimentazione%20animale%29.md) | Ordinanza dell'USAV del 12 aprile 2010 concernente la detenzione di animali da laboratorio, la produzione di animali geneticamente modificati e i metodi utilizzati nella sperimentazione animale (Ordinanza sulla sperimentazione animale) |  | 2010-05-01 | 2010-05-01 ([RU 2010 1479](https://fedlex.data.admin.ch/eli/oc/2010/207)) |
