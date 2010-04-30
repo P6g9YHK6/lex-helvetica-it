@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 111](https://img.shields.io/badge/Atti-111-A3261F)
+![Atti: 112](https://img.shields.io/badge/Atti-112-A3261F)
 
 ## Atti
 
@@ -75,6 +75,7 @@
 | [0.946.294.542.1](0.946.294.542.1%20Scambio%20di%20lettere%20con%20l%27Italia%20concernente%20l%27aumento%20del%20contingente%20dei%20vini%20della%20Valtellina%20%281969%29.md) | Scambio di lettere del 18 luglio 1969 tra la Svizzera e l'Italia concernente l'aumento del contingente dei vini della Valtellina |  | 1968-11-01 | 1968-11-01 ([RU 1970 475](https://fedlex.data.admin.ch/eli/oc/1970/475_475_475)) |
 | [0.946.294.545](0.946.294.545%20Accordo%20con%20la%20Repubblica%20Italiana%20concernente%20il%20regolamento%20dei%20rapporti%20d%27assicurazione%E2%80%A6%20%281947%29.md) | Accordo del 9 luglio 1947 tra la Confederazione Svizzera e la Repubblica Italiana concernente il regolamento dei rapporti d'assicurazione e di riassicurazione tra i due Paesi |  | 1947-07-09 | 1947-07-09 ([RU 63 822](https://fedlex.data.admin.ch/eli/oc/63/816_822_822)) |
 | [0.946.294.632](0.946.294.632%20Accordo%20di%20libero%20scambio%20e%20di%20partenariato%20economico%20con%20il%20Giappone%20%28con%20all.%20e%20acc.%20di%20attuazione%29.md) | Accordo del 19 febbraio 2009 di libero scambio e di partenariato economico tra la Confederazione Svizzera e il Giappone (con all. e acc. di attuazione) |  | 2009-09-01 | 2009-09-01 ([RU 2009 4351](https://fedlex.data.admin.ch/eli/oc/2009/533)) |
+| [0.946.294.632.1](0.946.294.632.1%20Scambio%20di%20lettere%20con%20il%20Giappone%20relativo%20alla%20dichiarazione%20unilaterale%20della%20Svizzera%E2%80%A6%20%282010%29.md) | Scambio di lettere del 22 e 26 aprile 2010 tra la Svizzera e il Giappone relativo alla dichiarazione unilaterale della Svizzera concernente l'importazione in franchigia doganale di vino giapponese destinato a manifestazioni pubbliche |  | 2010-05-01 | 2010-05-01 ([RU 2010 3173](https://fedlex.data.admin.ch/eli/oc/2010/426)) |
 | [0.946.294.671](0.946.294.671%20Accordo%20di%20commercio%20e%20cooperazione%20economica%20con%20il%20Regno%20Hascemita%20di%20Giordania%20%281976%29.md) | Accordo di commercio e cooperazione economica dell'11 novembre 1976 tra la Confederazione Svizzera e il Regno Hascemita di Giordania |  | 1977-04-28 | 1977-04-28 ([RU 1977 804](https://fedlex.data.admin.ch/eli/oc/1977/804_804_804)) |
 | [0.946.294.701](0.946.294.701%20Accordo%20di%20commercio%20e%20di%20cooperazione%20economica%20con%20il%20Governo%20della%20Repubblica%20del%20Kazakistan%20%281994%29.md) | Accordo di commercio e di cooperazione economica del 12 maggio 1994 tra il Consiglio federale svizzero e il Governo della Repubblica del Kazakistan |  | 1997-07-01 | 1997-07-01 ([RU 1995 3973](https://fedlex.data.admin.ch/eli/oc/1995/3973_3973_3973)) |
 | [0.946.294.741](0.946.294.741%20Accordo%20di%20commercio%20e%20di%20cooperazione%20economica%20con%20la%20Repubblica%20del%20Kirghizistan%20%281997%29.md) | Accordo del 10 maggio 1997 di commercio e di cooperazione economica tra la Confederazione Svizzera e la Repubblica del Kirghizistan |  | 1998-05-01 | 1998-05-01 ([RU 2001 2544](https://fedlex.data.admin.ch/eli/oc/2001/377)) |
