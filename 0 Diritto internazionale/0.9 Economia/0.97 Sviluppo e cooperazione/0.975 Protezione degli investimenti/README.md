@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 93](https://img.shields.io/badge/Atti-93-A3261F)
+![Atti: 94](https://img.shields.io/badge/Atti-94-A3261F)
 
 ## Atti
 
@@ -53,6 +53,7 @@
 | [0.975.247.4](0.975.247.4%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Kirghizistan%20concernente%20la%20promozione%E2%80%A6%20%281999%29.md) | Accordo del 29 gennaio 1999 tra il Consiglio federale svizzero e il Governo della Repubblica del Kirghizistan concernente la promozione e la protezione reciproca degli investimenti |  | 2003-04-17 | 2003-04-17 ([RU 2010 265](https://fedlex.data.admin.ch/eli/oc/2010/34)) |
 | [0.975.247.6](0.975.247.6%20Accordo%20con%20lo%20Stato%20del%20Kuwait%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%28con%20protocollo%29.md) | Accordo del 31 ottobre 1998 tra la Confederazione Svizzera e lo Stato del Kuwait concernente la promozione e la protezione reciproche degli investimenti di capitali (con protocollo) |  | 2000-12-17 | 2000-12-17 ([RU 2002 1385](https://fedlex.data.admin.ch/eli/oc/2002/215)) |
 | [0.975.248.1](0.975.248.1%20Accordo%20con%20la%20Repubblica%20democratica%20popolare%20del%20Laos%20concernente%20la%20promozione%E2%80%A6%20%281996%29.md) | Accordo del 4 dicembre 1996 tra la Confederazione Svizzera e la Repubblica democratica popolare del Laos concernente la promozione e la protezione reciproche degli investimenti |  | 1996-12-04 | 1996-12-04 ([RU 1999 643](https://fedlex.data.admin.ch/eli/oc/1999/95)) |
+| [0.975.248.5](0.975.248.5%20Accordo%20con%20il%20Regno%20del%20Lesotho%20concernente%20la%20promozione%20e%20la%20protezione%20reciproca%E2%80%A6%20%282004%29.md) | Accordo del 16 giugno 2004 tra la Confederazione Svizzera e il Regno del Lesotho concernente la promozione e la protezione reciproca degli investimenti |  | 2010-05-07 | 2010-05-07 ([RU 2010 1727](https://fedlex.data.admin.ch/eli/oc/2010/259)) |
 | [0.975.248.7](0.975.248.7%20Accordo%20con%20la%20Repubblica%20di%20Lettonia%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281992%29.md) | Accordo del 22 dicembre 1992 tra la Confederazione Svizzera e la Repubblica di Lettonia concernente la promozione e la protezione reciproche degli investimenti |  | 1993-04-16 | 1993-04-16 ([RU 1999 2155](https://fedlex.data.admin.ch/eli/oc/1999/336)) |
 | [0.975.248.9](0.975.248.9%20Accordo%20con%20la%20Repubblica%20libanese%20concernente%20la%20promozione%20e%20la%20protezione%20reciproca%E2%80%A6%20%282000%29.md) | Accordo del 3 marzo 2000 tra la Confederazione Svizzera e la Repubblica libanese concernente la promozione e la protezione reciproca degli investimenti |  | 2001-04-20 | 2001-04-20 ([RU 2006 2987](https://fedlex.data.admin.ch/eli/oc/2006/463)) |
 | [0.975.249.8](0.975.249.8%20Accordo%20con%20la%20Gran%20Jamahiriya%20araba%20libica%20popolare%20socialista%20sulla%20promozione%20e%20la%20protezione%E2%80%A6%20%282003%29.md) | Accordo dell' 8 dicembre 2003 tra la Confederazione svizzera e la Gran Jamahiriya araba libica popolare socialista sulla promozione e la protezione reciproca degli investimenti |  | 2004-05-28 | 2004-05-28 ([RU 2006 3229](https://fedlex.data.admin.ch/eli/oc/2006/487)) |
