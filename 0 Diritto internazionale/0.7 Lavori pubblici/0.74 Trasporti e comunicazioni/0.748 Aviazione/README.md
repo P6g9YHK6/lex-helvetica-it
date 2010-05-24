@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 166](https://img.shields.io/badge/Atti-166-A3261F)
+![Atti: 167](https://img.shields.io/badge/Atti-167-A3261F)
 
 ## Atti
 
@@ -52,6 +52,7 @@
 | [0.748.127.192.73](0.748.127.192.73%20Accordo%20con%20la%20Repubblica%20democratica%20del%20Congo%20concernente%20i%20trasporti%20aerei%20regolari%20%281970%29.md) | Accordo del 21 gennaio 1970 tra la Svizzera e la Repubblica democratica del Congo concernente i trasporti aerei regolari |  | 1971-09-13 | 1975-02-03 ([RU 1975 549](https://fedlex.data.admin.ch/eli/oc/1975/549_549_549)) |
 | [0.748.127.192.76](0.748.127.192.76%20Accordo%20con%20la%20Repubblica%20popolare%20democratica%20di%20Corea%20concernente%20il%20traffico%20aereo%20di%20linea%20%281995%29.md) | Accordo del 16 giugno 1995 tra la Confederazione svizzera e la Repubblica popolare democratica di Corea concernente il traffico aereo di linea (con allegato) |  | 1997-03-20 | 2003-10-30 ([RU 2004 1301](https://fedlex.data.admin.ch/eli/oc/2004/155)) |
 | [0.748.127.192.81](0.748.127.192.81%20Accordo%20con%20la%20Repubblica%20di%20Corea%20concernente%20i%20trasporti%20aerei%20regolari%20%281975%29.md) | Accordo del 15 dicembre 1975 tra la Confederazione Svizzera e la Repubblica di Corea concernente i trasporti aerei regolari |  | 1976-11-20 | 1990-08-20 ([RU 1976 2745](https://fedlex.data.admin.ch/eli/oc/1976/2745_2745_2745)) |
+| [0.748.127.192.91](0.748.127.192.91%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Croazia%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 21 gennaio 2010 tra il Consiglio federale svizzero e il Governo della Repubblica di Croazia concernente il traffico aereo di linea (con all.) |  | 2010-05-25 | 2010-05-25 ([RU 2010 3151](https://fedlex.data.admin.ch/eli/oc/2010/422)) |
 | [0.748.127.192.94](0.748.127.192.94%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Cuba%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 19 ottobre 2000 tra il Consiglio federale svizzero e il Governo della Repubblica di Cuba concernente il traffico aereo di linea (con all.) |  | 2005-11-14 | 2005-11-14 ([RU 2006 2139](https://fedlex.data.admin.ch/eli/oc/2006/346)) |
 | [0.748.127.193.14](0.748.127.193.14%20Accordo%20concernente%20i%20servizi%20aerei%20con%20la%20Danimarca%20%281950%29.md) | Accordo del 22 giugno 1950 concernente i servizi aerei tra la Svizzera e la Danimarca |  | 1951-05-11 | 1997-02-12 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.193.16](0.748.127.193.16%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Gibuti%20concernente%20il%20traffico%20aereo%20di%20linea%20%281999%29.md) | Accordo del 25 marzo 1999 tra il Consiglio federale svizzero e il Governo della Repubblica di Gibuti concernente il traffico aereo di linea (con allegato) |  | 2000-07-08 | 2000-07-08 ([RU 2002 2698](https://fedlex.data.admin.ch/eli/oc/2002/388)) |
