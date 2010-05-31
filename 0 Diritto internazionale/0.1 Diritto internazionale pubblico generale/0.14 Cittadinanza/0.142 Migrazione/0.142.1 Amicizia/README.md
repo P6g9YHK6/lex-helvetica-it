@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 178](https://img.shields.io/badge/Atti-178-A3261F)
+![Atti: 179](https://img.shields.io/badge/Atti-179-A3261F)
 
 ## Settori
 
@@ -115,6 +115,7 @@
 | [0.142.114.631](0.142.114.631%20Trattato%20di%20domicilio%20e%20di%20commercio%20con%20il%20Giappone%20%28con%20Protocollo%20verbale%20di%20firma%29.md) | Trattato di domicilio e di commercio del 21 giugno 1911 fra la Svizzera e il Giappone (con Protocollo verbale di firma) |  | 1911-12-21 | 1911-12-21 ([RU 28 63](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
 | [0.142.114.637](0.142.114.637%20Convenzione%20con%20il%20Governo%20del%20Giappone%20relativa%20allo%20scambio%20di%20giovani%20professionisti%20%282009%29.md) | Convenzione del 1° settembre 2009 tra il Consiglio federale svizzero e il Governo del Giappone relativa allo scambio di giovani professionisti |  | 2009-09-01 | 2009-09-01 ([RU 2021 123](https://fedlex.data.admin.ch/eli/oc/2021/123)) |
 | [0.142.114.749](0.142.114.749%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Kirghizistan%20concernente%20la%20riammissione%20di%20persone%E2%80%A6%20%282002%29.md) | Accordo del 23 ottobre 2002 tra il Consiglio federale svizzero e il Governo della Repubblica del Kirghizistan concernente la riammissione di persone senza dimora autorizzata (con allegato) |  | 2003-08-15 | 2003-08-15 ([RU 2004 1117](https://fedlex.data.admin.ch/eli/oc/2004/127)) |
+| [0.142.114.759](0.142.114.759%20Accordo%20di%20riammissione%20delle%20persone%20in%20posizione%20irregolare%20con%20il%20Governo%E2%80%A6%20%28con%20prot.%20e%20all.%29.md) | Accordo del 3 febbraio 2010 di riammissione delle persone in posizione irregolare fra il Consiglio federale svizzero e il Governo della Repubblica del Kosovo (con prot. e all.) |  | 2010-06-01 | 2010-06-01 ([RU 2010 2107](https://fedlex.data.admin.ch/eli/oc/2010/280)) |
 | [0.142.114.872](0.142.114.872%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Lettonia%20concernente%20la%20soppressione%20reciproca%E2%80%A6%20%281997%29.md) | Accordo del 23 dicembre 1997 tra il Consiglio federale svizzero e il Governo della Repubblica di Lettonia concernente la soppressione reciproca dell'obbligo del visto |  | 1998-01-22 | 2002-07-01 ([RU 2003 2679](https://fedlex.data.admin.ch/eli/oc/2003/413)) |
 | [0.142.114.879](0.142.114.879%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Lettonia%20concernente%20la%20riammissione%20di%20persone%E2%80%A6%20%28con%20prot.%29.md) | Accordo del 23 dicembre 1997 tra il Consiglio federale svizzero e il Governo della Repubblica di Lettonia concernente la riammissione di persone senza dimora autorizzata (Accordo sulla riammissione) (con prot.) |  | 1998-01-22 | 1998-01-22 ([RU 2001 406](https://fedlex.data.admin.ch/eli/oc/2001/79)) |
 | [0.142.114.891](0.142.114.891%20Scambio%20di%20note%20concernente%20il%20riconoscimento%20del%20Libano%20%281945%29.md) | Scambio di note del 3 dicembre 1945 concernente il riconoscimento del Libano |  | 1945-12-03 | 1945-12-03 ([RU 62 602](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
