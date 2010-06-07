@@ -15,6 +15,6 @@
 | [131.222.1](131.222.1%20Costituzione%20del%20Cantone%20di%20Basilea%20Citt%C3%A0.md) | Costituzione del Cantone di Basilea Città, del 23 marzo 2005 |  | 2006-07-13 | 2006-07-13 ([fga/2006/614](https://fedlex.data.admin.ch/eli/fga/2006/614)) |
 | [131.224.2](131.224.2%20Costituzione%20del%20Cantone%20di%20Appenzello%20Interno.md) | Costituzione del Cantone di Appenzello Interno, del 24 novembre 1872 |  | 1873-04-27 | 2009-05-28 |
 | [131.225](131.225%20Costituzione%20del%20Cantone%20di%20San%20Gallo.md) | Costituzione del Cantone di San Gallo, del 10 giugno 2001 |  | 2003-01-01 | 2010-06-08 |
-| [131.226](131.226%20Costituzione%20del%20Cantone%20dei%20Grigioni.md) | Costituzione del Cantone dei Grigioni, del 14 settembre 2003 |  | 2004-01-01 | 2008-03-06 |
+| [131.226](131.226%20Costituzione%20del%20Cantone%20dei%20Grigioni.md) | Costituzione del Cantone dei Grigioni, del 14 settembre 2003 |  | 2004-01-01 | 2010-06-08 |
 | [131.229](131.229%20Costituzione%20della%20Repubblica%20e%20Cantone%20Ticino.md) | Costituzione della Repubblica e Cantone Ticino, del 14 dicembre 1997 |  | 1998-01-01 | 2006-06-12 |
 | [131.232](131.232%20Costituzione%20del%20Cantone%20del%20Vallese.md) | Costituzione del Cantone del Vallese, dell'8 marzo 1907 |  | 1907-06-02 | 2008-06-12 |
