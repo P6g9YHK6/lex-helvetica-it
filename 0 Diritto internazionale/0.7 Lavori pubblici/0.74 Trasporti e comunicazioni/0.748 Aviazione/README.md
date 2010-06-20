@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 167](https://img.shields.io/badge/Atti-167-A3261F)
+![Atti: 168](https://img.shields.io/badge/Atti-168-A3261F)
 
 ## Atti
 
@@ -63,6 +63,7 @@
 | [0.748.127.193.29](0.748.127.193.29%20Accordo%20con%20lo%20Stato%20di%20Eritrea%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 2 aprile 1998 tra il Consiglio federale svizzero e lo Stato di Eritrea concernente il traffico aereo di linea (con all.) |  | 1999-06-08 | 1999-06-08 ([RU 2002 512](https://fedlex.data.admin.ch/eli/oc/2002/118)) |
 | [0.748.127.193.32](0.748.127.193.32%20Accordo%20concernente%20i%20servizi%20aerei%20con%20la%20Spagna%20%281950%29.md) | Accordo del 3 agosto 1950 concernente i servizi aerei tra la Svizzera e la Spagna |  | 1950-08-03 | 1990-01-17 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.193.34](0.748.127.193.34%20Accordo%20con%20la%20Repubblica%20d%27Estonia%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 20 ottobre 1998 tra la Confederazione Svizzera e la Repubblica d'Estonia concernente il traffico aereo di linea (con all.) |  | 1999-04-21 | 1999-04-21 ([RU 2001 2051](https://fedlex.data.admin.ch/eli/oc/2001/303)) |
+| [0.748.127.193.36](0.748.127.193.36%20Accordo%20sui%20trasporti%20aerei%20con%20gli%20Stati%20Uniti%20d%27America%20%282010%29.md) | Accordo del 21 giugno 2010 sui trasporti aerei tra la Confederazione svizzera e gli Stati Uniti d'America (con allegati) |  | 2010-06-21 | 2010-06-21 ([RU 2010 4215](https://fedlex.data.admin.ch/eli/oc/2010/608)) |
 | [0.748.127.193.41](0.748.127.193.41%20Accordo%20con%20la%20Repubblica%20federale%20democratica%20d%27Etiopia%20concernente%20i%20trasporti%20aerei%20%282000%29.md) | Accordo del 10 febbraio 2000 tra il Consiglio federale svizzero e la Repubblica federale democratica d'Etiopia concernente i trasporti aerei (con Allegato) |  | 2003-06-05 | 2003-06-05 ([RU 2003 3495](https://fedlex.data.admin.ch/eli/oc/2003/496)) |
 | [0.748.127.193.45](0.748.127.193.45%20Accordo%20con%20la%20Finlandia%20concernente%20i%20trasporti%20aerei%20%281959%29.md) | Accordo del 7 gennaio 1959 tra la Svizzera e la Finlandia concernente i trasporti aerei |  | 1961-09-13 | 1979-11-19 ([RU 1961 919](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
 | [0.748.127.193.54](0.748.127.193.54%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Gabonese%20concernente%20i%20trasporti%20aerei%20%282005%29.md) | Accordo del 21 febbraio 2005 tra il Consiglio federale svizzero e il Governo della Repubblica Gabonese concernente i trasporti aerei (con allegati) |  | 2005-02-21 | 2005-02-21 ([RU 2006 3279](https://fedlex.data.admin.ch/eli/oc/2006/505)) |
