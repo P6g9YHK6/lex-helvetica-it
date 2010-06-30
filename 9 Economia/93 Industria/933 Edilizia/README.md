@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [933.0](933.0%20Legge%20federale%20concernente%20i%20prodotti%20da%20costruzione%20%28Legge%20sui%20prodotti%20da%20costruzione%2C%20LProdC%29.md) | Legge federale dell' 8 ottobre 1999 concernente i prodotti da costruzione (Legge sui prodotti da costruzione, LProdC) | LProd | 2001-01-01 | 2008-08-01 ([RU 2008 3437](https://fedlex.data.admin.ch/eli/oc/2008/447)) |
+| [933.0](933.0%20Legge%20federale%20concernente%20i%20prodotti%20da%20costruzione%20%28Legge%20sui%20prodotti%20da%20costruzione%2C%20LProdC%29.md) | Legge federale dell' 8 ottobre 1999 concernente i prodotti da costruzione (Legge sui prodotti da costruzione, LProdC) | LProd | 2001-01-01 | 2010-07-01 ([RU 2010 2573](https://fedlex.data.admin.ch/eli/oc/2010/347)) |
 | [933.01](933.01%20Ordinanza%20sui%20prodotti%20da%20costruzione%20%28OProdC%29.md) | Ordinanza del 27 novembre 2000 sui prodotti da costruzione (OProdC) | OProdC | 2001-01-01 | 2007-01-01 ([RU 2006 4291](https://fedlex.data.admin.ch/eli/oc/2006/657)) |
