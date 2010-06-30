@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.215.1](172.215.1%20Ordinanza%20sull%27organizzazione%20del%20Dipartimento%20federale%20delle%20finanze%20%28Org-DFF%29.md) | Ordinanza del 17 febbraio 2010 sull'organizzazione del Dipartimento federale delle finanze (Org-DFF) | Org-DFF | 2010-03-01 | 2010-03-01 ([RU 2010 943](https://fedlex.data.admin.ch/eli/oc/2010/149)) |
+| [172.215.1](172.215.1%20Ordinanza%20sull%27organizzazione%20del%20Dipartimento%20federale%20delle%20finanze%20%28Org-DFF%29.md) | Ordinanza del 17 febbraio 2010 sull'organizzazione del Dipartimento federale delle finanze (Org-DFF) | Org-DFF | 2010-03-01 | 2010-07-01 ([RU 2010 2653](https://fedlex.data.admin.ch/eli/oc/2010/355)) |

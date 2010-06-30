@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.081](172.081%20Ordinanza%20sulla%20traduzione%20nell%27amministrazione%20generale%20della%20Confederazione.md) | Ordinanza del 19 giugno 1995 sulla traduzione nell'amministrazione generale della Confederazione |  | 1995-07-01 | 2009-01-01 ([RU 2008 5153](https://fedlex.data.admin.ch/eli/oc/2008/719)) |
+| [172.081](172.081%20Ordinanza%20sulla%20traduzione%20nell%27amministrazione%20generale%20della%20Confederazione.md) | Ordinanza del 19 giugno 1995 sulla traduzione nell'amministrazione generale della Confederazione |  | 1995-07-01 | 2010-07-01 ([RU 2010 2653](https://fedlex.data.admin.ch/eli/oc/2010/355)) |
