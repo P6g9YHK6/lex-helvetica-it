@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [212.150](212.150%20Regolamento%20sullo%20stato%20civile%20%28RSC%29.md) | Regolamento sullo stato civile | RSC | 2006-03-14 | 2009-11-01 |
+| [212.150](212.150%20Regolamento%20sullo%20stato%20civile%20%28RSC%29.md) | Regolamento sullo stato civile | RSC | 2006-03-14 | 2010-07-01 |
