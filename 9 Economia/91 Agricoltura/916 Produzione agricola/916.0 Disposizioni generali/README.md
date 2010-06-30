@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -14,4 +14,3 @@
 | [916.013](916.013%20Ordinanza%20sugli%20aiuti%20finanziari%20concessi%20per%20le%20indennit%C3%A0%20versate%20in%20virt%C3%B9%20della%20legge%E2%80%A6.md) | Ordinanza del 6 dicembre 1994 sugli aiuti finanziari concessi per le indennità versate in virtù della legge sull'agricoltura (Ordinanza sulle indennità nell'agricoltura) |  | 1995-01-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [916.020](916.020%20Ordinanza%20concernente%20la%20produzione%20primaria%20%28OPPrim%29.md) | Ordinanza del 23 novembre 2005 concernente la produzione primaria (OPPrim) | OPPrim | 2006-01-01 | 2009-01-01 ([RU 2008 5169](https://fedlex.data.admin.ch/eli/oc/2008/723)) |
 | [916.020.1](916.020.1%20Ordinanza%20del%20DFE%20concernente%20l%E2%80%99igiene%20nella%20produzione%20primaria%20%28OIPPrim%29.md) | Ordinanza del DFE concernente l’igiene nella produzione primaria (OIPPrim) | OIPPrim | 2006-01-01 | 2006-01-01 ([RU 2005 6651](https://fedlex.data.admin.ch/eli/oc/2005/821)) |
-| [916.052](916.052%20Manuale%20delle%20materie%20ausiliarie%20dell%27agricoltura.md) | Manuale delle materie ausiliarie dell'agricoltura del 5 febbraio 1955 |  | 1955-02-15 | 2005-05-10 ([RU 1974 1145](https://fedlex.data.admin.ch/eli/oc/1974/1146_1145_1145)) |
