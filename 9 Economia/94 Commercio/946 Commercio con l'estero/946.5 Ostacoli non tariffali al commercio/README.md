@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -12,3 +12,4 @@
 | [946.511](946.511%20Ordinanza%20sulla%20notificazione%20delle%20prescrizioni%20e%20norme%20tecniche%E2%80%A6%20%28Ordinanza%20sulla%20notificazione%2C%20ON%29.md) | Ordinanza del 17 giugno 1996 sulla notificazione delle prescrizioni e norme tecniche nonché sui compiti dell'Associazione Svizzera di Normazione (Ordinanza sulla notificazione, ON) | ON | 1996-07-01 | 2002-06-01 ([RU 2002 2139](https://fedlex.data.admin.ch/eli/oc/2002/321)) |
 | [946.512](946.512%20Ordinanza%20sul%20sistema%20svizzero%20di%20accreditamento%20e%20la%20designazione%20di%20laboratori%20di%20prova%E2%80%A6.md) | Ordinanza del 17 giugno 1996 sul sistema svizzero di accreditamento e la designazione di laboratori di prova e di organismi di valutazione della conformità, di registrazione e d'omologazione (Ordinanza sull'accreditamento e sulla designazione, OAccD) | OAccD | 1996-07-01 | 2007-12-01 ([RU 2007 5757](https://fedlex.data.admin.ch/eli/oc/2007/782)) |
 | [946.513.7](946.513.7%20Ordinanza%20sugli%20emolumenti%20del%20Servizio%20di%20accreditamento%20svizzero%20%28OEm-Acc%29.md) | Ordinanza del 10 marzo 2006 sugli emolumenti del Servizio di accreditamento svizzero (OEm-Acc) | OEm-Acc | 2006-04-01 | 2007-12-01 ([RU 2007 5757](https://fedlex.data.admin.ch/eli/oc/2007/782)) |
+| [946.513.8](946.513.8%20Ordinanza%20concernente%20l%27immissione%20in%20commercio%20di%20prodotti%20fabbricati%20conformemente%20a%20prescrizioni%E2%80%A6.md) | Ordinanza del 19 maggio 2010 concernente l'immissione in commercio di prodotti fabbricati conformemente a prescrizioni tecniche estere e la loro sorveglianza sul mercato (Ordinanza sull'immissione in commercio di prodotti conformi a prescrizioni tecniche estere, OIPPE) | OIPPE | 2010-07-01 | 2010-07-01 ([RU 2010 2631](https://fedlex.data.admin.ch/eli/oc/2010/350)) |
