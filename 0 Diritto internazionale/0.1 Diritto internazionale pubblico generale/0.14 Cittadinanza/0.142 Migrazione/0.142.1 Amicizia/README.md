@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 180](https://img.shields.io/badge/Atti-180-A3261F)
+![Atti: 181](https://img.shields.io/badge/Atti-181-A3261F)
 
 ## Settori
 
@@ -86,6 +86,7 @@
 | [0.142.113.411](0.142.113.411%20Trattato%20d%27amicizia%20e%20di%20commercio%20con%20l%27Etiopia%20%28con%20Protocollo%20finale%29.md) | Trattato d'amicizia e di commercio del 24 maggio 1933 tra la Svizzera e l'Etiopia (con Protocollo finale) |  | 1934-09-21 | 1934-09-21 ([RU 50 704](https://fedlex.data.admin.ch/eli/oc/50/624_644_704)) |
 | [0.142.113.451](0.142.113.451%20Trattato%20con%20la%20Finlandia%20concernente%20il%20trattamento%20reciproco%20dei%20cittadini%E2%80%A6%20%28con%20Protocollo%20add.%29.md) | Trattato del 7 maggio 1935 fra la Svizzera e la Finlandia concernente il trattamento reciproco dei cittadini e delle società, cooperative e associazioni (con Protocollo add.) |  | 1936-01-28 | 1936-01-28 ([RU 52 54](https://fedlex.data.admin.ch/eli/oc/52/54_54_54)) |
 | [0.142.113.457](0.142.113.457%20Accordo%20con%20la%20Finlandia%20sullo%20scambio%20di%20stagisti%20%281951%29.md) | Accordo del 7 dicembre 1951 tra la Svizzera e la Finlandia sullo scambio di stagisti |  | 1951-12-07 | 1951-12-07 ([RU 1985 1239](https://fedlex.data.admin.ch/eli/oc/1985/1239_1239_1239)) |
+| [0.142.113.459](0.142.113.459%20Accordo%20con%20la%20Repubblica%20di%20Finlandia%20concernente%20la%20riammissione%E2%80%A6%20%28con%20Prot.%20d%27applicazione%29.md) | Accordo del 30 marzo 2009 tra la Confederazione Svizzera e la Repubblica di Finlandia concernente la riammissione di persone residenti senza autorizzazione (con Prot. d'applicazione) |  | 2010-07-02 | 2010-07-02 ([RU 2010 2989](https://fedlex.data.admin.ch/eli/oc/2010/400)) |
 | [0.142.113.491](0.142.113.491%20Trattato%20di%20domicilio%20con%20la%20Francia%20%281882%29.md) | Trattato di domicilio del 23 febbraio 1882 tra la Svizzera e la Francia |  | 1882-05-16 | 1882-05-16 ([RU 6 395](https://fedlex.data.admin.ch/eli/oc/6/395_362_395)) |
 | [0.142.113.494](0.142.113.494%20Trattato%20di%20lavoro%20con%20la%20Francia%20%28con%20Protocollo%29.md) | Trattato di lavoro del 1<sup>o</sup> agosto 1946 tra la Svizzera e la Francia (con Protocollo) |  | 1947-02-03 | 1947-02-03 ([RU 63 438](https://fedlex.data.admin.ch/eli/oc/63/434_436_438)) |
 | [0.142.113.495](0.142.113.495%20Accordo%20relativo%20all%27immigrazione%20e%20al%20domicilio%20in%20Francia%20di%20agricoltori%20svizzeri%20%281946%29.md) | Accordo del 1<sup>o</sup> agosto 1946 relativo all'immigrazione e al domicilio in Francia di agricoltori svizzeri |  | 1946-08-01 | 1946-08-01 ([RU 63 443](https://fedlex.data.admin.ch/eli/oc/63/439_441_443)) |
