@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.343](0.343%20Convenzione%20sul%20trasferimento%20dei%20condannati%20%281983%29.md) | Convenzione del 21 marzo 1983 sul trasferimento dei condannati |  | 1988-05-01 | 2007-02-23 ([RU 2007 1373](https://fedlex.data.admin.ch/eli/oc/2007/230)) |
+| [0.343](0.343%20Convenzione%20sul%20trasferimento%20dei%20condannati%20%281983%29.md) | Convenzione del 21 marzo 1983 sul trasferimento dei condannati |  | 1988-05-01 | 2010-07-19 ([RU 2010 3455](https://fedlex.data.admin.ch/eli/oc/2010/486)) |
 | [0.343.1](0.343.1%20Protocollo%20addizionale%20alla%20Convenzione%20sul%20trasferimento%20dei%20condannati%20%281997%29.md) | Protocollo addizionale del 18 dicembre 1997 alla Convenzione sul trasferimento dei condannati |  | 2004-10-01 | 2007-02-27 ([RU 2007 1375](https://fedlex.data.admin.ch/eli/oc/2007/231)) |
 | [0.344.168](0.344.168%20Accordo%20di%20reciprocit%C3%A0%20con%20le%20Barbados%20concernente%20la%20cooperazione%E2%80%A6%20%28sotto%20forma%20di%20uno%20scambio%20di%20note%29.md) | Accordo di reciprocità del 23 febbraio 2004 tra la Svizzera e le Barbados concernente la cooperazione nell'ambito del trasferimento dei condannati (sotto forma di uno scambio di note) |  | 2004-02-23 | 2004-02-23 ([RU 2004 3893](https://fedlex.data.admin.ch/eli/oc/2004/544)) |
 | [0.344.549](0.344.549%20Convenzione%20con%20il%20Regno%20del%20Marocco%20sul%20trasferimento%20dei%20condannati%20%282000%29.md) | Convenzione del 14 luglio 2000 tra la Svizzera e il Regno del Marocco sul trasferimento dei condannati |  | 2002-10-01 | 2002-10-01 ([RU 2003 1184](https://fedlex.data.admin.ch/eli/oc/2003/202)) |
