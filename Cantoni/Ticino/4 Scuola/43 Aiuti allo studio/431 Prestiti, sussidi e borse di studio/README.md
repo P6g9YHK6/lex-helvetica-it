@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [431.100](431.100%20Legge%20sugli%20aiuti%20allo%20studio%20%28LASt%29.md) | Legge sugli aiuti allo studio | LASt | 2005-05-06 | 2009-05-29 |
+| [431.100](431.100%20Legge%20sugli%20aiuti%20allo%20studio%20%28LASt%29.md) | Legge sugli aiuti allo studio | LASt | 2005-05-06 | 2010-08-01 |
