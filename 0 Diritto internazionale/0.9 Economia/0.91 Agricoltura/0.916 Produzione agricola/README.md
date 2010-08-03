@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Atti
 
@@ -23,6 +23,7 @@
 | [0.916.21](0.916.21%20Convenzione%20di%20Rotterdam%20concernente%20la%20procedura%20di%20assenso%20preliminare%20con%20conoscenza%E2%80%A6%20%28con%20all.%29.md) | Convenzione di Rotterdam del 10 settembre 1998 concernente la procedura di assenso preliminare con conoscenza di causa per taluni prodotti chimici e pesticidi nel commercio internazionale (con all.) |  | 2004-02-24 | 2009-04-22 ([RU 2009 3167](https://fedlex.data.admin.ch/eli/oc/2009/398)) |
 | [0.916.225.14](0.916.225.14%20Scambio%20di%20note%20con%20il%20Liechtenstein%20sull%27omologazione%20di%20prodotti%20fitosanitari%20contenenti%20nuove%E2%80%A6%20%282009%29.md) | Scambio di note del 25 maggio 2009 tra la Svizzera e il Liechtenstein sull'omologazione di prodotti fitosanitari contenenti nuove sostanze attive |  | 2009-06-01 | 2009-06-01 ([RU 2009 3935](https://fedlex.data.admin.ch/eli/oc/2009/496)) |
 | [0.916.40](0.916.40%20Accordo%20internazionale%20che%20istituisce%20un%20Ufficio%20internazionale%20delle%20epizoozie%20a%20Parigi%20%28con%20statuti%29.md) | Accordo internazionale del 25 gennaio 1924 che istituisce un Ufficio internazionale delle epizoozie a Parigi (con statuti) |  | 1926-07-06 | 2005-01-05 ([RU 2005 1865](https://fedlex.data.admin.ch/eli/oc/2005/316)) |
+| [0.916.421.30](0.916.421.30%20Atto%20istitutivo%20della%20Commissione%20europea%20per%20la%20lotta%20antiaftosa-12%20giugno%201957%20%281953%29.md) | Atto istitutivo della Commissione europea per la lotta antiaftosa, dell'11 dicembre 1953/12 giugno 1957 |  | 1961-02-23 | 2010-08-04 ([RU 2010 3617](https://fedlex.data.admin.ch/eli/oc/2010/523)) |
 | [0.916.443.916.31](0.916.443.916.31%20Convenzione%20con%20l%27Austria%20sulla%20polizia%20delle%20epizoozie%20%281947%29.md) | Convenzione del 30 aprile 1947 tra la Svizzera e l'Austria sulla polizia delle epizoozie |  | 1948-02-25 | 1948-02-25 ([RU 1948 153](https://fedlex.data.admin.ch/eli/oc/1948/193_181_153)) |
 | [0.916.443.934.92](0.916.443.934.92%20Convenzione%20che%20regola%20il%20servizio%20di%20polizia%20veterinaria%20%28epizoozie%29%20nella%20stazione%E2%80%A6%20%281914%29.md) | Convenzione dell'11 luglio 1914 che regola il servizio di polizia veterinaria (epizoozie) nella stazione internazionale di Vallorbe |  | 1915-04-26 | 1915-04-26 ([RU 31 134](https://fedlex.data.admin.ch/eli/oc/31/135_134_134)) |
 | [0.916.443.945.41](0.916.443.945.41%20Convenzione%20veterinaria%20tra%20la%20Repubblica%20Italiana%20e%20la%20Confederazione%20Svizzera%20%281956%29.md) | Convenzione veterinaria del 2 febbraio 1956 tra la Repubblica Italiana e la Confederazione Svizzera |  | 1958-02-15 | 1958-02-15 ([RU 1958 167](https://fedlex.data.admin.ch/eli/oc/1958/155_161_167)) |
