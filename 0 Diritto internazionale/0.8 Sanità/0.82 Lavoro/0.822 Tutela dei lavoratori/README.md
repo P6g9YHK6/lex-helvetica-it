@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 35](https://img.shields.io/badge/Atti-35-A3261F)
+![Atti: 36](https://img.shields.io/badge/Atti-36-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.822.15](0.822.15%20Convenzione%20internazionale%20sulla%20proibizione%20dell%27uso%20del%20fosforo%20bianco%20%28giallo%29%20nell%27industria%E2%80%A6%20%281906%29.md) | Convenzione internazionale del 26 settembre 1906 sulla proibizione dell'uso del fosforo bianco (giallo) nell'industria dei fiammiferi |  | 1912-01-01 | 2010-08-11 ([RU 2010 3809](https://fedlex.data.admin.ch/eli/oc/2010/536)) |
 | [0.822.711.6](0.822.711.6%20Convenzione%20n.%206%20concernente%20il%20lavoro%20notturno%20dei%20fanciulli%20nell%27industria%20%281919%29.md) | Convenzione n. 6 del 28 novembre 1919 concernente il lavoro notturno dei fanciulli nell'industria |  | 1923-10-01 | 2005-04-29 ([RU 2005 2241](https://fedlex.data.admin.ch/eli/oc/2005/377)) |
 | [0.822.712.1](0.822.712.1%20Convenzione%20n.%2011%20concernente%20il%20diritto%20d%27associazione%20e%20di%20coalizione%20dei%20lavoratori%20agricoli%20%281921%29.md) | Convenzione n. 11 del 12 novembre 1921 concernente il diritto d'associazione e di coalizione dei lavoratori agricoli |  | 1940-05-23 | 2010-05-21 ([RU 2010 3257](https://fedlex.data.admin.ch/eli/oc/2010/439)) |
 | [0.822.712.4](0.822.712.4%20Convenzione%20n.%2014%20concernente%20l%27applicazione%20del%20riposo%20settimanale%20negli%20stabilimenti%E2%80%A6%20%281921%29.md) | Convenzione n. 14 del 17 novembre 1921 concernente l'applicazione del riposo settimanale negli stabilimenti industriali |  | 1935-01-16 | 2010-05-21 ([RU 2010 3259](https://fedlex.data.admin.ch/eli/oc/2010/440)) |
