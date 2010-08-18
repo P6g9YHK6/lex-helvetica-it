@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.192.110.01](0.192.110.01%20Convenzione%20sulla%20sicurezza%20del%20personale%20delle%20Nazioni%20Unite%20e%20del%20personale%20associato%20%281994%29.md) | Convenzione del 9 dicembre 1994 sulla sicurezza del personale delle Nazioni Unite e del personale associato |  | 2007-12-09 | 2009-05-18 ([RU 2009 3189](https://fedlex.data.admin.ch/eli/oc/2009/408)) |
+| [0.192.110.011](0.192.110.011%20Protocollo%20facoltativo%20relativo%20alla%20Convenzione%20sulla%20sicurezza%20del%20personale%20delle%20Nazioni%E2%80%A6%20%282005%29.md) | Protocollo facoltativo dell' 8 dicembre 2005 relativo alla Convenzione sulla sicurezza del personale delle Nazioni Unite e del personale associato |  | 2010-08-19 | 2010-08-19 ([RU 2010 3449](https://fedlex.data.admin.ch/eli/oc/2010/484)) |
 | [0.192.110.127.32](0.192.110.127.32%20Accordo%20su%20i%20privilegi%20e%20le%20immunit%C3%A0%20dell%27Agenzia%20internazionale%20dell%27energia%20nucleare%20%281959%29.md) | Accordo del 1<sup>o</sup> luglio 1959 su i privilegi e le immunità dell'Agenzia internazionale dell'energia nucleare |  | 1969-09-16 | 2007-06-06 ([RU 2007 4391](https://fedlex.data.admin.ch/eli/oc/2007/598)) |
 | [0.192.110.3](0.192.110.3%20Accordo%20generale%20concernente%20i%20privilegi%20e%20le%20immunit%C3%A0%20del%20Consiglio%20d%27Europa%20%281949%29.md) | Accordo generale del 2 settembre 1949 concernente i privilegi e le immunità del Consiglio d'Europa |  | 1965-11-29 | 2006-06-22 ([RU 2006 3253](https://fedlex.data.admin.ch/eli/oc/2006/494)) |
 | [0.192.110.31](0.192.110.31%20Protocollo%20addizionale%20all%27accordo%20generale%20sui%20privilegi%20e%20le%20immunit%C3%A0%20del%20Consiglio%20d%27Europa%20%281952%29.md) | Protocollo addizionale del 6 novembre 1952 all'accordo generale sui privilegi e le immunità del Consiglio d'Europa |  | 1965-11-29 | 2006-06-22 ([RU 1966 795](https://fedlex.data.admin.ch/eli/oc/1966/777_803_795)) |
