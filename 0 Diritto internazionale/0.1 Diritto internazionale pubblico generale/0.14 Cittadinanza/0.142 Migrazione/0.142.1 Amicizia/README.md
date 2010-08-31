@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 183](https://img.shields.io/badge/Atti-183-A3261F)
+![Atti: 184](https://img.shields.io/badge/Atti-184-A3261F)
 
 ## Settori
 
@@ -18,6 +18,7 @@
 | [0.142.103](0.142.103%20Accordo%20europeo%20sulla%20circolazione%20delle%20persone%20fra%20i%20Paesi%20membri%20del%20Consiglio%20d%27Europa%20%28con%20All.%29.md) | Accordo europeo del 13 dicembre 1957 sulla circolazione delle persone fra i Paesi membri del Consiglio d'Europa (con All.) |  | 1967-01-01 | 2007-12-20 ([RU 2008 651](https://fedlex.data.admin.ch/eli/oc/2008/156)) |
 | [0.142.104](0.142.104%20Accordo%20europeo%20sulla%20circolazione%20dei%20giovani%20con%20passaporto%20collettivo%20fra%20i%20paesi%E2%80%A6%20%28con%20Modello%29.md) | Accordo europeo del 16 dicembre 1961 sulla circolazione dei giovani con passaporto collettivo fra i paesi membri del Consiglio d'Europa (con Modello) |  | 1967-01-21 | 2004-07-19 ([RU 1967 839](https://fedlex.data.admin.ch/eli/oc/1967/805_845_839)) |
 | [0.142.111.141](0.142.111.141%20Convenzione%20con%20l%27Afghanistan%20%28con%20Protocollo%20finale%29.md) | Convenzione del 17 febbraio 1928 fra la Svizzera e l'Afghanistan (con Protocollo finale) |  | 1928-04-20 | 1928-04-20 ([RU 44 232](https://fedlex.data.admin.ch/eli/oc/44/232_236_232)) |
+| [0.142.111.182](0.142.111.182%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Sudafrica%20sull%27esenzione%20dall%27obbligo%20del%20visto%E2%80%A6%20%282010%29.md) | Accordo del 3 giugno 2010 tra il Consiglio federale svizzero e il Governo della Repubblica del Sudafrica sull'esenzione dall'obbligo del visto per i titolari di un passaporto diplomatico o di servizio valido |  | 2010-09-01 | 2010-09-01 ([RU 2010 3519](https://fedlex.data.admin.ch/eli/oc/2010/498)) |
 | [0.142.111.187](0.142.111.187%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Sudafrica%20relativo%20allo%20scambio%20di%20tirocinanti%20%281998%29.md) | Accordo del 15 giugno 1998 tra il Consiglio federale svizzero e il Governo della Repubblica del Sudafrica relativo allo scambio di tirocinanti |  | 1998-06-15 | 1998-06-15 ([RU 2001 24](https://fedlex.data.admin.ch/eli/oc/2001/7)) |
 | [0.142.111.231](0.142.111.231%20Convenzione%20di%20domicilio%20e%20di%20commercio%20con%20l%27Albania%20%28con%20Protocollo%20finale%29.md) | Convenzione di domicilio e di commercio del 10 giugno 1929 tra la Svizzera e l'Albania (con Protocollo finale) |  | 1930-03-03 | 1930-03-03 ([RU 46 88](https://fedlex.data.admin.ch/eli/oc/46/82_82_88)) |
 | [0.142.111.232](0.142.111.232%20Accordo%20con%20il%20Governo%20della%20Repubblica%20d%27Albania%20sulla%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%282004%29.md) | Accordo del 19 marzo 2004 tra il Consiglio federale svizzero e il Governo della Repubblica d'Albania sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico |  | 2004-07-01 | 2004-07-01 ([RU 2004 3945](https://fedlex.data.admin.ch/eli/oc/2004/562)) |
