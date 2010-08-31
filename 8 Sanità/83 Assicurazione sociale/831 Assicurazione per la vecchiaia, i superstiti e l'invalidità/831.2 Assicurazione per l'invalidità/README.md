@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [831.20](831.20%20Legge%20federale%20su%20l%E2%80%99assicurazione%20per%20l%E2%80%99invalidit%C3%A0%20%28LAI%29.md) | Legge federale su l’assicurazione per l’invalidità (LAI) | LAI | 1959-10-15 | 2009-06-01 ([RU 2009 2411](https://fedlex.data.admin.ch/eli/oc/2009/296)) |
 | [831.201](831.201%20Ordinanza%20sull%27assicurazione%20per%20l%27invalidit%C3%A0%20%28OAI%29.md) | Ordinanza del 17 gennaio 1961 sull'assicurazione per l'invalidità (OAI) | OAI | 1961-01-01 | 2009-01-01 ([RU 2008 4721](https://fedlex.data.admin.ch/eli/oc/2008/661)) |
 | [831.201.7](831.201.7%20Ordinanza%20dell%27UFAS%20concernente%20i%20progetti%20pilota%20secondo%20la%20legge%20federale%20su%20l%27assicurazione%E2%80%A6.md) | Ordinanza dell'UFAS del 9 giugno 2008 concernente i progetti pilota secondo la legge federale su l'assicurazione per l'invalidità |  | 2008-07-01 | 2008-07-01 ([RU 2008 2905](https://fedlex.data.admin.ch/eli/oc/2008/399)) |
+| [831.201.71](831.201.71%20Ordinanza%20dell%27UFAS%20concernente%20il%20progetto%20pilota%20%C2%ABCapitale%20di%20partenza%C2%BB.md) | Ordinanza dell'UFAS del 16 agosto 2010 concernente il progetto pilota «Capitale di partenza» |  | 2010-09-01 | 2010-09-01 ([RU 2010 3555](https://fedlex.data.admin.ch/eli/oc/2010/512)) |
 | [831.203](831.203%20Ordinanza%20concernente%20il%20progetto%20pilota%20%C2%ABBudget%20di%20assistenza%C2%BB.md) | Ordinanza del 10 giugno 2005 concernente il progetto pilota «Budget di assistenza» |  | 2005-08-01 | 2010-01-01 ([RU 2009 3171](https://fedlex.data.admin.ch/eli/oc/2009/400)) |
 | [831.232.21](831.232.21%20Ordinanza%20sulle%20infermit%C3%A0%20congenite%20%28OIC%29.md) | Ordinanza del 9 dicembre 1985 sulle infermità congenite (OIC) | OIC | 1986-01-01 | 2010-01-01 ([RU 2009 6553](https://fedlex.data.admin.ch/eli/oc/2009/804)) |
 | [831.232.51](831.232.51%20Ordinanza%20sulla%20consegna%20di%20mezzi%20ausiliari%20da%20parte%20dell%E2%80%99assicurazione%20per%20l%E2%80%99invalidit%C3%A0%20%28OMAI%29.md) | Ordinanza sulla consegna di mezzi ausiliari da parte dell’assicurazione per l’invalidità (OMAI) | OMAI | 1977-01-01 | 2010-04-01 ([RU 2010 1053](https://fedlex.data.admin.ch/eli/oc/2010/160)) |
