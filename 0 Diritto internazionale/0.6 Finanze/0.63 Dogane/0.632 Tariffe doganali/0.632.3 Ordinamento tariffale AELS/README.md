@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 37](https://img.shields.io/badge/Atti-37-A3261F)
+![Atti: 38](https://img.shields.io/badge/Atti-38-A3261F)
 
 ## Atti
 
@@ -39,6 +39,7 @@
 | [0.632.316.251](0.632.316.251%20Accordo%20interinale%20tra%20gli%20Stati%20dell%27AELS%20e%20l%27OLP%20per%20conto%E2%80%A6%20%28con%20prot.%2C%20prot.%20d%27intesa%20e%20all.%29.md) | Accordo interinale del 30 novembre 1998 tra gli Stati dell'AELS e l'OLP per conto dell'Autorità palestinese (con prot., prot. d'intesa e all.) |  | 1999-07-01 | 1999-07-01 ([RU 2004 3731](https://fedlex.data.admin.ch/eli/oc/2004/525)) |
 | [0.632.316.251.1](0.632.316.251.1%20Accordo%20in%20forma%20di%20scambio%20di%20lettere%20con%20l%27Autorit%C3%A0%20palestinese%20relativo%20al%20commercio%E2%80%A6%20%28con%20all.%29.md) | Accordo in forma di scambio di lettere del 30 novembre 1998 tra la Confederazione Svizzera e l'Autorità palestinese relativo al commercio dei prodotti agricoli (con all.) |  | 1999-07-01 | 1999-07-01 ([RU 2004 3729](https://fedlex.data.admin.ch/eli/oc/2004/524)) |
 | [0.632.316.821](0.632.316.821%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20la%20Repubblica%20di%20Serbia%20%282009%29.md) | Accordo di libero scambio del 17 dicembre 2009 tra gli Stati dell'AELS e la Repubblica di Serbia (con allegati, protocolli e dich.) |  | 2010-10-01 | 2010-10-01 ([RU 2010 4137](https://fedlex.data.admin.ch/eli/oc/2010/605)) |
+| [0.632.316.821.1](0.632.316.821.1%20Accordo%20agricolo%20con%20la%20Repubblica%20di%20Serbia%20%282009%29.md) | Accordo agricolo del 17 dicembre 2009 tra la Confederazione Svizzera e la Repubblica di Serbia (con allegati) |  | 2010-10-01 | 2010-10-01 ([RU 2010 4159](https://fedlex.data.admin.ch/eli/oc/2010/606)) |
 | [0.632.316.891.1](0.632.316.891.1%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20la%20Repubblica%20di%20Singapore%20%28con%20Prot.%20e%20all.%29.md) | Accordo di libero scambio del 26 giugno 2002 tra gli Stati dell'AELS e la Repubblica di Singapore (con Prot. e all.) |  | 2003-01-01 | 2003-01-01 ([RU 2003 2019](https://fedlex.data.admin.ch/eli/oc/2003/308)) |
 | [0.632.316.891.11](0.632.316.891.11%20Accordo%20agricolo%20con%20la%20Repubblica%20di%20Singapore%20%28con%20All.%29.md) | Accordo agricolo del 26 giugno 2002 fra la Confederazione Svizzera e la Repubblica di Singapore (con All.) |  | 2003-01-01 | 2003-01-01 ([RU 2003 2018](https://fedlex.data.admin.ch/eli/oc/2003/307)) |
 | [0.632.317.581](0.632.317.581%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20la%20Repubblica%20Tunisina%20%28con%20prot.%20e%20all.%29.md) | Accordo di libero scambio del 17 dicembre 2004 tra gli Stati dell'AELS e la Repubblica Tunisina (con prot. e all.) |  | 2005-06-01 | 2005-06-01 ([RU 2005 5387](https://fedlex.data.admin.ch/eli/oc/2005/737)) |
