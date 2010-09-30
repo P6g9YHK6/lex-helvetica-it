@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [812.21](812.21%20Legge%20federale%20sui%20medicamenti%20e%20i%20dispositivi%20medici%20%28Legge%20sugli%20agenti%20terapeutici%2C%20LATer%29.md) | Legge federale del 15 dicembre 2000 sui medicamenti e i dispositivi medici (Legge sugli agenti terapeutici, LATer) | LATer | 2002-01-01 | 2009-07-01 ([RU 2009 2615](https://fedlex.data.admin.ch/eli/oc/2009/349)) |
+| [812.21](812.21%20Legge%20federale%20sui%20medicamenti%20e%20i%20dispositivi%20medici%20%28Legge%20sugli%20agenti%20terapeutici%2C%20LATer%29.md) | Legge federale del 15 dicembre 2000 sui medicamenti e i dispositivi medici (Legge sugli agenti terapeutici, LATer) | LATer | 2002-01-01 | 2010-10-01 ([RU 2010 4027](https://fedlex.data.admin.ch/eli/oc/2010/582)) |
 | [812.211](812.211%20Ordinanza%20sulla%20farmacopea%20%28OFarm%29.md) | Ordinanza del 17 ottobre 2001 sulla farmacopea (OFarm) | OFarm | 2002-01-01 | 2002-01-01 ([RU 2001 3005](https://fedlex.data.admin.ch/eli/oc/2001/442)) |
 | [812.212.1](812.212.1%20Ordinanza%20sulle%20autorizzazioni%20nel%20settore%20dei%20medicamenti%20%28Ordinanza%20sull%27autorizzazione%E2%80%A6.md) | Ordinanza del 17 ottobre 2001 sulle autorizzazioni nel settore dei medicamenti (Ordinanza sull'autorizzazione dei medicamenti, OAMed) | OAMed | 2002-01-01 | 2008-01-01 ([RU 2007 5651](https://fedlex.data.admin.ch/eli/oc/2007/778)) |
 | [812.212.21](812.212.21%20Ordinanza%20sui%20medicamenti%20%28OM%29.md) | Ordinanza del 17 ottobre 2001 sui medicamenti (OM) | OM | 2002-01-01 | 2010-07-01 ([RU 2010 1295](https://fedlex.data.admin.ch/eli/oc/2010/187)) |
