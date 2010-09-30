@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
@@ -20,6 +20,7 @@
 | [916.408](916.408%20Ordinanza%20concernente%20il%20Sistema%20d%27informazione%20per%20il%20Servizio%20veterinario%20pubblico%20%28O-SISVet%29.md) | Ordinanza del 29 ottobre 2008 concernente il Sistema d'informazione per il Servizio veterinario pubblico (O-SISVet) | O-SISVet | 2009-01-01 | 2009-01-01 ([RU 2008 5589](https://fedlex.data.admin.ch/eli/oc/2008/775)) |
 | [916.441.22](916.441.22%20Ordinanza%20concernente%20l%27eliminazione%20dei%20sottoprodotti%20di%20origine%20animale%20%28OESA%29.md) | Ordinanza del 23 giugno 2004 concernente l'eliminazione dei sottoprodotti di origine animale (OESA) | OESA | 2004-07-01 | 2008-07-01 ([RU 2008 1189](https://fedlex.data.admin.ch/eli/oc/2008/214)) |
 | [916.443.10](916.443.10%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20e%20prodotti%20animali%20%28OITE%29.md) | Ordinanza del 18 aprile 2007 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali (OITE) | OITE | 2007-05-01 | 2009-05-01 ([RU 2009 1567](https://fedlex.data.admin.ch/eli/oc/2009/227)) |
+| [916.443.105](916.443.105%20Ordinanza%20dell%E2%80%99UFV%20concernente%20i%20provvedimenti%20di%20lotta%20contro%20l%E2%80%99anemia%20infettiva%20equina%20in%20equidi%E2%80%A6.md) | Ordinanza dell’UFV concernente i provvedimenti di lotta contro l’anemia infettiva equina in equidi provenienti dalla Romania |  | 2010-10-01 | 2010-10-01 ([RU 2010 4045](https://fedlex.data.admin.ch/eli/oc/2010/587)) |
 | [916.443.106](916.443.106%20Ordinanza%20del%20DFE%20sul%20controllo%20dell%E2%80%99importazione%20e%20del%20transito%E2%80%A6%20%28Ordinanza%20sui%20controlli%20OITE%29.md) | Ordinanza del DFE sul controllo dell’importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE) |  | 2007-07-01 | 2010-09-28 ([RU 2010 4053](https://fedlex.data.admin.ch/eli/oc/2010/589)) |
 | [916.443.12](916.443.12%20Ordinanza%20concernente%20l%27importazione%20e%20il%20transito%20per%20via%20aerea%20di%20animali%20provenienti%20da%20Paesi%E2%80%A6%20%28OITA%29.md) | Ordinanza del 18 aprile 2007 concernente l'importazione e il transito per via aerea di animali provenienti da Paesi terzi (OITA) | OITA | 2007-07-01 | 2008-10-01 ([RU 2008 4167](https://fedlex.data.admin.ch/eli/oc/2008/593)) |
 | [916.443.13](916.443.13%20Ordinanza%20concernente%20l%27importazione%20e%20il%20transito%20per%20via%20aerea%20di%20prodotti%20animali%E2%80%A6%20%28OITPA%29.md) | Ordinanza del 27 agosto 2008 concernente l'importazione e il transito per via aerea di prodotti animali provenienti da Paesi terzi (OITPA) | OITPA | 2008-10-01 | 2009-05-01 ([RU 2009 1569](https://fedlex.data.admin.ch/eli/oc/2009/228)) |
