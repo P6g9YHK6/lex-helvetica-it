@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.641.294.541](0.641.294.541%20Accordo%20con%20il%20Governo%20della%20Repubblica%20italiana%20relativo%20alla%20non%20imponibilit%C3%A0%20all%27imposta%E2%80%A6%20%282006%29.md) | Accordo del 31 ottobre 2006 tra il Consiglio federale svizzero e il Governo della Repubblica italiana relativo alla non imponibilità all'imposta sul valore aggiunto dei pedaggi riscossi al traforo del Gran San Bernardo |  | 2010-10-04 | 2010-10-04 ([RU 2010 5043](https://fedlex.data.admin.ch/eli/oc/2010/719)) |
 | [0.641.295.141](0.641.295.141%20Accordo%20con%20il%20Governo%20del%20Principato%20del%20Liechtenstein%20concernente%20la%20modifica%20del%20modo%E2%80%A6%20%281964%29.md) | Accordo del 24 settembre 1964 tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein concernente la modifica del modo di computo della quota del Principato del Liechtenstein nel ricavo della imposta federale sulla cifra d'affari |  | 1962-01-01 | 1962-01-01 ([RU 1964 869](https://fedlex.data.admin.ch/eli/oc/1964/853_849_869)) |
 | [0.641.295.142](0.641.295.142%20Trattato%20con%20il%20Principato%20del%20Liechtenstein%20concernente%20l%27IVA%20nel%20Principato%20del%20Liechtenstein%20%281994%29.md) | Trattato del 28 ottobre 1994 tra la Confederazione Svizzera e il Principato del Liechtenstein concernente l'IVA nel Principato del Liechtenstein |  | 1995-01-01 | 1995-01-01 ([RU 1995 784](https://fedlex.data.admin.ch/eli/oc/1995/784_784_784)) |
 | [0.641.295.142.1](0.641.295.142.1%20Accordo%20con%20il%20Principato%20del%20Liechtenstein%20relativo%20al%20Trattato%20concernente%20l%27IVA%E2%80%A6%20%28con%20All.%20e%20Lettere%29.md) | Accordo del 28 novembre 1994 tra la Confederazione Svizzera e il Principato del Liechtenstein relativo al Trattato concernente l'IVA nel Principato del Liechtenstein (con All. e Lettere) |  | 1995-01-01 | 2010-01-01 ([RU 2009 7107](https://fedlex.data.admin.ch/eli/oc/2009/861)) |
