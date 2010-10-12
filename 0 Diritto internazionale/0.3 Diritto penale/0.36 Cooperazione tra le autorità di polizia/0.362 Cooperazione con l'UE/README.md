@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 50](https://img.shields.io/badge/Atti-50-A3261F)
+![Atti: 51](https://img.shields.io/badge/Atti-51-A3261F)
 
 ## Atti
 
@@ -58,3 +58,4 @@
 | [0.362.380.040](0.362.380.040%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 26 maggio 2010 tra la Svizzera e l'Unione europea concernente il recepimento della decisione 2010/252/UE che integra il codice frontiere Schengen per quanto riguarda la sorveglianza delle frontiere marittime esterne nel contesto della cooperazione operativa coordinata da FRONTEX (Sviluppo dell'acquis di Schengen) |  | 2010-05-26 | 2010-05-26 ([RU 2010 3123](https://fedlex.data.admin.ch/eli/oc/2010/419)) |
 | [0.362.380.041](0.362.380.041%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 14 gennaio 2009 tra la Svizzera e l'Unione europea concernente il recepimento della decisione quadro 2008/977/GAI del 27 novembre 2008 sulla protezione dei dati personali trattati nell'ambito della cooperazione giudiziaria e di polizia in materia penale (Sviluppo dell'acquis di Schengen) |  | 2010-07-22 | 2010-07-22 ([RU 2010 3417](https://fedlex.data.admin.ch/eli/oc/2010/473)) |
 | [0.362.380.042](0.362.380.042%20Scambio%20di%20note%20con%20la%20Comunit%C3%A0%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 30 gennaio 2009 tra la Svizzera e la Comunità europea concernente il recepimento della direttiva 2008/115/CE del Parlamento europeo e del Consiglio del 16 dicembre 2008 recante norme e procedure comuni applicabili negli Stati membri al rimpatrio di cittadini di paesi terzi il cui soggiorno è irregolare (Sviluppo dell'acquis di Schengen) |  | 2010-10-13 | 2010-10-13 ([RU 2010 5925](https://fedlex.data.admin.ch/eli/oc/2010/848)) |
+| [0.362.380.043](0.362.380.043%20Scambio%20di%20note%20con%20la%20Comunit%C3%A0%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 30 giugno 2008 tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 380/2008 che modifica il regolamento (CE) n. 1030/2002 che istituisce un modello uniforme per i permessi di soggiorno rilasciati a cittadini di paesi terzi (Sviluppo dell'acquis di Schengen) |  | 2010-10-13 | 2010-10-13 ([RU 2011 175](https://fedlex.data.admin.ch/eli/oc/2011/25)) |
