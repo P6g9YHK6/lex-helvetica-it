@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 38](https://img.shields.io/badge/Atti-38-A3261F)
+![Atti: 39](https://img.shields.io/badge/Atti-39-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [0.632.31](0.632.31%20Convenzione%20istitutiva%20dell%27Associazione%20europea%20di%20libero%20scambio%20%28AELS%29.md) | Convenzione del 4 gennaio 1960 istitutiva dell'Associazione europea di libero scambio (AELS) (con allegati, Alto finale e Dichiarazioni) |  | 1960-05-03 | 2010-09-20 ([RU 2011 1551](https://fedlex.data.admin.ch/eli/oc/2011/224)) |
 | [0.632.311.181](0.632.311.181%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20gli%20Stati%20della%20SACU%20%282006%29.md) | Accordo di libero scambio del 7 agosto 2006 tra gli Stati dell'AELS e gli Stati della SACU (con Allegati) |  | 2008-05-01 | 2008-05-01 ([RU 2008 2309](https://fedlex.data.admin.ch/eli/oc/2008/336)) |
 | [0.632.311.181.1](0.632.311.181.1%20Accordo%20agricolo%20con%20gli%20Stati%20della%20SACU%20%282006%29.md) | Accordo agricolo del 7 agosto 2006 tra la Svizzera e gli Stati della SACU (con Allegati) |  | 2008-05-01 | 2008-05-01 ([RU 2008 2333](https://fedlex.data.admin.ch/eli/oc/2008/338)) |
+| [0.632.311.231](0.632.311.231%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20la%20Repubblica%20di%20Albania%20%28con%20all.%20e%20prot.%29.md) | Accordo di libero scambio del 17 dicembre 2009 tra gli Stati dell'AELS e la Repubblica di Albania (con all. e prot.) |  | 2010-11-01 | 2010-11-01 ([RU 2010 4805](https://fedlex.data.admin.ch/eli/oc/2010/685)) |
 | [0.632.312.32](0.632.312.32%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20il%20Canada%20%28con%20Prot.%20d%27intesa%20e%20all.%29.md) | Accordo di libero scambio del 26 gennaio 2008 tra gli Stati dell'AELS e il Canada (con Prot. d'intesa e all.) |  | 2009-07-01 | 2009-07-01 ([RU 2009 3883](https://fedlex.data.admin.ch/eli/oc/2009/489)) |
 | [0.632.312.321](0.632.312.321%20Accordo%20agricolo%20con%20il%20Canada%20%28con%20all.%29.md) | Accordo agricolo del 26 gennaio 2008 tra la Confederazione Svizzera e il Canada (con all.) |  | 2009-07-01 | 2009-07-01 ([RU 2009 3883](https://fedlex.data.admin.ch/eli/oc/2009/489)) |
 | [0.632.312.451](0.632.312.451%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20la%20Repubblica%20del%20Cile%20%282003%29.md) | Accordo di libero scambio del 26 giugno 2003 tra gli Stati dell'AELS e la Repubblica del Cile (con allegati) |  | 2004-12-01 | 2010-10-01 ([RU 2011 2231](https://fedlex.data.admin.ch/eli/oc/2011/301)) |
