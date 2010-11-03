@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -23,6 +23,7 @@
 | [672.933.21](672.933.21%20Ordinanza%20concernente%20la%20convenzione%20svizzero-spagnola%20di%20doppia%20imposizione.md) | Ordinanza del 6 settembre 2006 concernente la convenzione svizzero-spagnola di doppia imposizione |  | 2007-06-01 | 2007-06-01 ([RU 2007 2075](https://fedlex.data.admin.ch/eli/oc/2007/295)) |
 | [672.933.61](672.933.61%20Ordinanza%20concernente%20la%20convenzione%20svizzero-americana%20di%20doppia%20imposizione.md) | Ordinanza del 15 giugno 1998 concernente la convenzione svizzero-americana di doppia imposizione |  | 1998-02-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [672.934.51](672.934.51%20Ordinanza%20concernente%20la%20convenzione%20svizzero-finlandese%20di%20doppia%20imposizione.md) | Ordinanza del 23 agosto 2006 concernente la convenzione svizzero-finlandese di doppia imposizione |  | 2007-01-01 | 2007-01-01 ([RU 2006 3931](https://fedlex.data.admin.ch/eli/oc/2006/590)) |
+| [672.934.9](672.934.9%20Decreto%20federale%20che%20approva%20un%20nuovo%20Accordo%20aggiuntivo%20alla%20Convenzione%20con%20la%20Francia%20per%20evitare%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un nuovo Accordo aggiuntivo alla Convenzione tra la Svizzera e la Francia per evitare la doppia imposizione |  | 2010-11-04 | 2010-11-04 ([RU 2010 5681](https://fedlex.data.admin.ch/eli/oc/2010/804)) |
 | [672.936.71](672.936.71%20Ordinanza%20concernente%20la%20Convenzione%20svizzero-britannica%20di%20doppia%20imposizione.md) | Ordinanza del 15 ottobre 2008 concernente la Convenzione svizzero-britannica di doppia imposizione |  | 2008-12-22 | 2008-12-22 ([RU 2009 831](https://fedlex.data.admin.ch/eli/oc/2009/137)) |
 | [672.959.81](672.959.81%20Ordinanza%20concernente%20la%20convenzione%20svizzero-norvegese%20di%20doppia%20imposizione.md) | Ordinanza del 19 ottobre 2005 concernente la convenzione svizzero-norvegese di doppia imposizione |  | 2006-01-01 | 2007-01-01 ([RU 2005 4915](https://fedlex.data.admin.ch/eli/oc/2005/662)) |
 | [672.963.61](672.963.61%20Decreto%20del%20Consiglio%20federale%20concernente%20l%27esecuzione%20della%20convenzione%20con%20il%20Regno%20dei%20Paesi%E2%80%A6.md) | Decreto del Consiglio federale del 28 marzo 1952 concernente l'esecuzione della convenzione tra la Confederazione Svizzera e il Regno dei Paesi Bassi intesa a evitare i casi di doppia imposizione in materia d'imposte sul reddito e sulla sostanza (Rimborso delle imposte alla fonte riscosse sui redditi di capitali) |  | 1952-04-10 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
