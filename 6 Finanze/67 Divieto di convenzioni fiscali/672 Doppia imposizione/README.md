@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -20,6 +20,7 @@
 | [672.916.31](672.916.31%20Ordinanza%20sulla%20convenzione%20con%20la%20Repubblica%20d%27Austria%20intesa%20a%20evitare%E2%80%A6%20%28Imposizione%20dei%20confinanti%29.md) | Ordinanza del 18 dicembre 1974 sulla convenzione tra la Confederazione Svizzera e la Repubblica d'Austria intesa a evitare i casi di doppia imposizione in materia d'imposta sul reddito e sulla sostanza (Imposizione dei confinanti) |  | 1975-01-01 | 1975-01-01 ([RU 1974 2131](https://fedlex.data.admin.ch/eli/oc/1974/2131_2131_2131)) |
 | [672.924.51](672.924.51%20Ordinanza%20concernente%20la%20Convenzione%20di%20doppia%20imposizione%20con%20il%20Cile.md) | Ordinanza del 29 ottobre 2008 concernente la Convenzione di doppia imposizione tra la Svizzera e il Cile |  | 2010-05-05 | 2010-05-05 ([RU 2010 2213](https://fedlex.data.admin.ch/eli/oc/2010/314)) |
 | [672.931.4](672.931.4%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20la%20Danimarca%20intesa%20ad%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un Protocollo che modifica la Convenzione tra la Svizzera e la Danimarca intesa ad evitare la doppia imposizione |  | 2010-11-22 | 2010-11-22 ([RU 2010 5937](https://fedlex.data.admin.ch/eli/oc/2010/850)) |
+| [672.931.40](672.931.40%20Decreto%20federale%20che%20completa%20la%20Convenzione%20con%20la%20Danimarca%20per%20evitare%20la%20doppia%20imposizione.md) | Decreto federale del 23 dicembre 2011 che completa la Convenzione tra la Svizzera e la Danimarca per evitare la doppia imposizione |  | 2010-11-22 | 2010-11-22 ([RU 2012 6529](https://fedlex.data.admin.ch/eli/oc/2012/779)) |
 | [672.931.41](672.931.41%20Ordinanza%20sulla%20convenzione%20di%20doppia%20imposizione%20con%E2%80%A6%20%28Imposta%20sul%20reddito%20e%20sulla%20sostanza%29.md) | Ordinanza del 18 dicembre 1974 sulla convenzione di doppia imposizione tra la Svizzera e la Danimarca (Imposta sul reddito e sulla sostanza) |  | 1975-01-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [672.933.21](672.933.21%20Ordinanza%20concernente%20la%20convenzione%20svizzero-spagnola%20di%20doppia%20imposizione.md) | Ordinanza del 6 settembre 2006 concernente la convenzione svizzero-spagnola di doppia imposizione |  | 2007-06-01 | 2007-06-01 ([RU 2007 2075](https://fedlex.data.admin.ch/eli/oc/2007/295)) |
 | [672.933.61](672.933.61%20Ordinanza%20concernente%20la%20convenzione%20svizzero-americana%20di%20doppia%20imposizione.md) | Ordinanza del 15 giugno 1998 concernente la convenzione svizzero-americana di doppia imposizione |  | 1998-02-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
