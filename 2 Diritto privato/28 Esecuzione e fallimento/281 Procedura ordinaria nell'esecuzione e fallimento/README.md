@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [281.1](281.1%20Legge%20federale%20sulla%20esecuzione%20e%20sul%20fallimento%20%28LEF%29.md) | Legge federale dell'11 aprile 1889 sulla esecuzione e sul fallimento (LEF) | LEF | 1892-01-01 | 2010-01-01 ([RU 2009 3577](https://fedlex.data.admin.ch/eli/oc/2009/450)) |
+| [281.1](281.1%20Legge%20federale%20sulla%20esecuzione%20e%20sul%20fallimento%20%28LEF%29.md) | Legge federale dell'11 aprile 1889 sulla esecuzione e sul fallimento (LEF) | LEF | 1892-01-01 | 2010-12-01 ([RU 2010 4921](https://fedlex.data.admin.ch/eli/oc/2010/688)) |
 | [281.11](281.11%20Ordinanza%20concernente%20l%27alta%20vigilanza%20sulla%20esecuzione%20e%20sul%20fallimento%20%28OAV-LEF%29.md) | Ordinanza del 22 novembre 2006 concernente l'alta vigilanza sulla esecuzione e sul fallimento (OAV-LEF) | OAV-LEF | 2007-01-01 | 2007-01-01 ([RU 2006 5327](https://fedlex.data.admin.ch/eli/oc/2006/804)) |
 | [281.31](281.31%20Regolamento%20sui%20formulari%20e%20registri%20da%20impiegare%20in%20tema%20d%27esecuzione%20e%20di%20fallimento%E2%80%A6%20%28Rform%29.md) | Regolamento del 5 giugno 1996 sui formulari e registri da impiegare in tema d'esecuzione e di fallimento e sulla contabilità (Rform) | Rform | 1997-01-01 | 1997-01-01 ([RU 1996 2877](https://fedlex.data.admin.ch/eli/oc/1996/2877_2877_2877)) |
 | [281.32](281.32%20Regolamento%20concernente%20l%27amministrazione%20degli%20uffici%20dei%20fallimenti%20%28RUF%29.md) | Regolamento del 13 luglio 1911 concernente l'amministrazione degli uffici dei fallimenti (RUF) | RUF | 1912-01-01 | 1997-01-01 ([RU 1996 2884](https://fedlex.data.admin.ch/eli/oc/1996/2884_2884_2884)) |
