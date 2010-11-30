@@ -2,11 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [171.100](171.100%20Legge%20cantonale%20sulla%20protezione%20dei%20dati%20%28LCPD%29.md) | Legge cantonale sulla protezione dei dati | LCPD | 2002-05-01 | 2008-10-01 ([GR 2008-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1819/pdf_file)) |
+| [171.200](171.200%20Legge%20sui%20registri%20degli%20abitanti%20%28LRAb%29.md) | Legge sui registri degli abitanti | LRAb | 2010-12-01 | 2010-12-01 ([GR 2010-021](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2197/pdf_file)) |
 | [171.210](171.210%20Ordinanza%20relativa%20alla%20legge%20sui%20registri%20degli%20abitanti%20e%20su%20altri%20registri%20delle%20persone%E2%80%A6.md) | Ordinanza relativa alla legge sui registri degli abitanti e su altri registri delle persone e degli oggetti | ordinanza sui registri degli abitanti, ORAb | 2008-10-01 | 2008-10-01 |
