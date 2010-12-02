@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 186](https://img.shields.io/badge/Atti-186-A3261F)
+![Atti: 187](https://img.shields.io/badge/Atti-187-A3261F)
 
 ## Settori
 
@@ -116,6 +116,7 @@
 | [0.142.114.547](0.142.114.547%20Accordo%20con%20l%27Italia%20concernente%20l%27esercizio%20delle%20professioni%20di%20ingegnere%20e%20d%27architetto%20%281934%29.md) | Accordo del 5 maggio 1934 fra la Svizzera e l'Italia concernente l'esercizio delle professioni di ingegnere e d'architetto |  | 1938-01-11 | 1938-01-11 ([RU 54 23](https://fedlex.data.admin.ch/eli/oc/54/31_31_23)) |
 | [0.142.114.548](0.142.114.548%20Accordo%20con%20l%27Italia%20relativo%20all%27emigrazione%20dei%20lavoratori%20italiani%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Accordo del 10 agosto 1964 fra la Svizzera e l'Italia relativo all'emigrazione dei lavoratori italiani in Svizzera (con Protocollo finale) |  | 1965-04-22 | 1965-04-22 ([RU 1965 399](https://fedlex.data.admin.ch/eli/oc/1965/397_405_399)) |
 | [0.142.114.549](0.142.114.549%20Accordo%20con%20la%20Repubblica%20italiana%20sulla%20riammissione%20delle%20persone%E2%80%A6%20%28con%20annesso%20e%20allegati%29.md) | Accordo del 10 settembre 1998 tra la Confederazione Svizzera e la Repubblica italiana sulla riammissione delle persone in situazione irregolare (con annesso e allegati) |  | 2000-05-01 | 2000-05-01 ([RU 2001 1524](https://fedlex.data.admin.ch/eli/oc/2001/224)) |
+| [0.142.114.582](0.142.114.582%20Accordo%20con%20il%20Governo%20della%20Giamaica%20sulla%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%E2%80%A6%20%282010%29.md) | Accordo del 3 novembre 2010 tra il Consiglio federale svizzero e il Governo della Giamaica sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico, ufficiale o di servizio |  | 2010-12-03 | 2010-12-03 ([RU 2010 5911](https://fedlex.data.admin.ch/eli/oc/2010/845)) |
 | [0.142.114.631](0.142.114.631%20Trattato%20di%20domicilio%20e%20di%20commercio%20con%20il%20Giappone%20%28con%20Protocollo%20verbale%20di%20firma%29.md) | Trattato di domicilio e di commercio del 21 giugno 1911 fra la Svizzera e il Giappone (con Protocollo verbale di firma) |  | 1911-12-21 | 1911-12-21 ([RU 28 63](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
 | [0.142.114.637](0.142.114.637%20Convenzione%20con%20il%20Governo%20del%20Giappone%20relativa%20allo%20scambio%20di%20giovani%20professionisti%20%282009%29.md) | Convenzione del 1° settembre 2009 tra il Consiglio federale svizzero e il Governo del Giappone relativa allo scambio di giovani professionisti |  | 2009-09-01 | 2009-09-01 ([RU 2021 123](https://fedlex.data.admin.ch/eli/oc/2021/123)) |
 | [0.142.114.749](0.142.114.749%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Kirghizistan%20concernente%20la%20riammissione%20di%20persone%E2%80%A6%20%282002%29.md) | Accordo del 23 ottobre 2002 tra il Consiglio federale svizzero e il Governo della Repubblica del Kirghizistan concernente la riammissione di persone senza dimora autorizzata (con allegato) |  | 2003-08-15 | 2003-08-15 ([RU 2004 1117](https://fedlex.data.admin.ch/eli/oc/2004/127)) |
