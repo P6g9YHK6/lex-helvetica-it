@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -18,3 +18,4 @@
 | [131.226](131.226%20Costituzione%20del%20Cantone%20dei%20Grigioni.md) | Costituzione del Cantone dei Grigioni, del 14 settembre 2003 |  | 2004-01-01 | 2010-06-08 |
 | [131.229](131.229%20Costituzione%20della%20Repubblica%20e%20Cantone%20Ticino.md) | Costituzione della Repubblica e Cantone Ticino, del 14 dicembre 1997 |  | 1998-01-01 | 2006-06-12 |
 | [131.232](131.232%20Costituzione%20del%20Cantone%20del%20Vallese.md) | Costituzione del Cantone del Vallese, dell'8 marzo 1907 |  | 1907-06-02 | 2008-06-12 |
+| [131.234](131.234%20Costituzione%20della%20Repubblica%20e%20Cantone%20di%20Ginevra.md) | Costituzione della Repubblica e Cantone di Ginevra, del 24 maggio 1847 |  | 1847-05-25 | 2010-12-08 |
