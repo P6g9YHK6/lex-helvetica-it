@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -19,6 +19,7 @@
 | [131.227](131.227%20Costituzione%20del%20Cantone%20di%20Argovia.md) | Costituzione del Cantone di Argovia, del 25 giugno 1980 |  | 1982-01-01 | 2010-12-08 |
 | [131.228](131.228%20Costituzione%20del%20Cantone%20di%20Turgovia.md) | Costituzione del Cantone di Turgovia, del 16 marzo 1987 |  | 1990-01-01 | 2010-12-08 |
 | [131.229](131.229%20Costituzione%20della%20Repubblica%20e%20Cantone%20Ticino.md) | Costituzione della Repubblica e Cantone Ticino, del 14 dicembre 1997 |  | 1998-01-01 | 2006-06-12 |
+| [131.231](131.231%20Constitution%20du%20canton%20de%20Vaud.md) | Constitution du canton de Vaud |  | 2003-04-14 | 2010-12-08 |
 | [131.232](131.232%20Costituzione%20del%20Cantone%20del%20Vallese.md) | Costituzione del Cantone del Vallese, dell'8 marzo 1907 |  | 1907-06-02 | 2008-06-12 |
 | [131.234](131.234%20Costituzione%20della%20Repubblica%20e%20Cantone%20di%20Ginevra.md) | Costituzione della Repubblica e Cantone di Ginevra, del 24 maggio 1847 |  | 1847-05-25 | 2010-12-08 |
 | [131.235](131.235%20Costituzione%20della%20Repubblica%20e%20Cantone%20del%20Giura.md) | Costituzione della Repubblica e Cantone del Giura, del 20 marzo 1977 |  | 1977-03-20 | 2010-12-08 |
