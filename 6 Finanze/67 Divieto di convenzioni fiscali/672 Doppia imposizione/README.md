@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Atti
 
@@ -26,6 +26,7 @@
 | [672.933.61](672.933.61%20Ordinanza%20concernente%20la%20convenzione%20svizzero-americana%20di%20doppia%20imposizione.md) | Ordinanza del 15 giugno 1998 concernente la convenzione svizzero-americana di doppia imposizione |  | 1998-02-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [672.934.51](672.934.51%20Ordinanza%20concernente%20la%20convenzione%20svizzero-finlandese%20di%20doppia%20imposizione.md) | Ordinanza del 23 agosto 2006 concernente la convenzione svizzero-finlandese di doppia imposizione |  | 2007-01-01 | 2007-01-01 ([RU 2006 3931](https://fedlex.data.admin.ch/eli/oc/2006/590)) |
 | [672.934.9](672.934.9%20Decreto%20federale%20che%20approva%20un%20nuovo%20Accordo%20aggiuntivo%20alla%20Convenzione%20con%20la%20Francia%20per%20evitare%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un nuovo Accordo aggiuntivo alla Convenzione tra la Svizzera e la Francia per evitare la doppia imposizione |  | 2010-11-04 | 2010-11-04 ([RU 2010 5681](https://fedlex.data.admin.ch/eli/oc/2010/804)) |
+| [672.936.7](672.936.7%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20il%20Regno%20Unito%20della%20Gran%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un Protocollo che modifica la Convenzione tra la Svizzera e il Regno Unito della Gran Bretagna e dell'Irlanda del Nord per evitare le doppie imposizioni |  | 2010-12-15 | 2010-12-15 ([RU 2011 51](https://fedlex.data.admin.ch/eli/oc/2011/11)) |
 | [672.936.71](672.936.71%20Ordinanza%20concernente%20la%20Convenzione%20svizzero-britannica%20di%20doppia%20imposizione.md) | Ordinanza del 15 ottobre 2008 concernente la Convenzione svizzero-britannica di doppia imposizione |  | 2008-12-22 | 2008-12-22 ([RU 2009 831](https://fedlex.data.admin.ch/eli/oc/2009/137)) |
 | [672.951.8](672.951.8%20Decreto%20federale%20che%20approva%20un%20Accordo%20aggiuntivo%20che%20modifica%20la%20Convenzione%20con%20il%20Lussemburgo%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un Accordo aggiuntivo che modifica la Convenzione tra la Svizzera e il Lussemburgo per evitare le doppie imposizioni |  | 2010-11-19 | 2010-11-19 ([RU 2010 5691](https://fedlex.data.admin.ch/eli/oc/2010/806)) |
 | [672.959.81](672.959.81%20Ordinanza%20concernente%20la%20convenzione%20svizzero-norvegese%20di%20doppia%20imposizione.md) | Ordinanza del 19 ottobre 2005 concernente la convenzione svizzero-norvegese di doppia imposizione |  | 2006-01-01 | 2007-01-01 ([RU 2005 4915](https://fedlex.data.admin.ch/eli/oc/2005/662)) |
