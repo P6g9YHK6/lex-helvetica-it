@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 48](https://img.shields.io/badge/Atti-48-A3261F)
+![Atti: 49](https://img.shields.io/badge/Atti-49-A3261F)
 
 ## Settori
 
@@ -43,6 +43,7 @@
 | [0.974.242.7](0.974.242.7%20Accordo%20di%20cooperazione%20tecnica%20tra%20la%20Repubblica%20d%27Indonesia%20e%20la%20Confederazione%20Svizzera%20%281971%29.md) | Accordo di cooperazione tecnica del 21 gennaio 1971 tra la Repubblica d'Indonesia e la Confederazione Svizzera |  | 1972-07-22 | 1972-07-22 ([RU 1972 2941](https://fedlex.data.admin.ch/eli/oc/1972/3106_3159_2941)) |
 | [0.974.247.2](0.974.247.2%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20del%20Kenya%20%281970%29.md) | Accordo di cooperazione tecnica e scientifica del 5 maggio 1970 tra la Confederazione Svizzera e la Repubblica del Kenya |  | 1970-05-05 | 1970-05-05 ([RU 1970 927](https://fedlex.data.admin.ch/eli/oc/1970/927_927_927)) |
 | [0.974.247.4](0.974.247.4%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Kirghizistan%20concernente%20la%20cooperazione%20tecnica%E2%80%A6%20%282002%29.md) | Accordo del 23 ottobre 2002 tra il Consiglio federale svizzero e il Governo della Repubblica del Kirghizistan concernente la cooperazione tecnica e finanziaria e l'aiuto umanitario |  | 2003-08-05 | 2003-08-05 ([RU 2004 1349](https://fedlex.data.admin.ch/eli/oc/2004/160)) |
+| [0.974.247.5](0.974.247.5%20Accordo%20quadro%20con%20il%20Governo%20della%20Repubblica%20del%20Kosovo%20concernente%20la%20cooperazione%20tecnica%E2%80%A6%20%282010%29.md) | Accordo quadro del 6 ottobre 2010 tra il Consiglio federale svizzero e il Governo della Repubblica del Kosovo concernente la cooperazione tecnica e finanziaria e l'aiuto umanitario |  | 2010-12-16 | 2010-12-16 ([RU 2011 625](https://fedlex.data.admin.ch/eli/oc/2011/95)) |
 | [0.974.254.12](0.974.254.12%20Accordo%20di%20cooperazione%20tecnica%20con%20la%20Repubblica%20del%20Mali%20%28con%20Scambio%20di%20lettere%29.md) | Accordo di cooperazione tecnica del 6 ottobre 1977 tra la Confederazione Svizzera e la Repubblica del Mali (con Scambio di lettere) |  | 1977-10-06 | 1977-10-06 ([RU 1978 477](https://fedlex.data.admin.ch/eli/oc/1978/477_477_477)) |
 | [0.974.256.5](0.974.256.5%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20di%20Moldova%E2%80%A6%20%282001%29.md) | Accordo del 20 settembre 2001 tra il Governo della Confederazione Svizzera e il Governo della Repubblica di Moldova concernente l'aiuto umanitario e la cooperazione tecnica |  | 2002-01-30 | 2002-01-30 ([RU 2003 2667](https://fedlex.data.admin.ch/eli/oc/2003/408)) |
 | [0.974.257.2](0.974.257.2%20Accordo%20fra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Mongolia%20concernente%E2%80%A6%20%282006%29.md) | Accordo del 16 maggio 2006 fra il Governo della Confederazione Svizzera e il Governo della Mongolia concernente l'aiuto umanitario e la cooperazione tecnica |  | 2006-11-10 | 2006-11-10 ([RU 2007 457](https://fedlex.data.admin.ch/eli/oc/2007/93)) |
