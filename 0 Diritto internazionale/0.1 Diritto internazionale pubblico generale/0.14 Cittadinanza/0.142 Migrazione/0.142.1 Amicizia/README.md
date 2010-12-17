@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 187](https://img.shields.io/badge/Atti-187-A3261F)
+![Atti: 188](https://img.shields.io/badge/Atti-188-A3261F)
 
 ## Settori
 
@@ -62,6 +62,7 @@
 | [0.142.112.149](0.142.112.149%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Bulgaria%20sulla%20riammissione%20di%20persone%20senza%E2%80%A6%20%28con%20prot.%29.md) | Accordo del 21 novembre 2008 tra il Consiglio federale svizzero e il Governo della Repubblica di Bulgaria sulla riammissione di persone senza soggiorno autorizzato (con prot.) |  | 2009-03-29 | 2009-03-29 ([RU 2009 2469](https://fedlex.data.admin.ch/eli/oc/2009/306)) |
 | [0.142.112.327](0.142.112.327%20Protocollo%20d%27intesa%20tra%20il%20Consiglio%20federale%20svizzero%2C%20da%20un%20lato%2C%20e%20il%20Ministero%20degli%20Affari%E2%80%A6%20%282007%29.md) | Protocollo d'intesa del 6 febbraio 2007 tra il Consiglio federale svizzero, da un lato, e il Ministero degli Affari esteri e del Commercio internazionale, del Canada, dall'altro, relativo a un programma di mobilità dei giovani |  | 2007-02-06 | 2007-02-06 ([RU 2007 705](https://fedlex.data.admin.ch/eli/oc/2007/140)) |
 | [0.142.112.452](0.142.112.452%20Scambio%20di%20lettere%20con%20il%20Cile%20concernente%20la%20soppressione%20reciproca%20dei%20visti%20%281948%29.md) | Scambio di lettere del 17 novembre 1948 tra la Svizzera e il Cile concernente la soppressione reciproca dei visti |  | 1949-01-01 | 1990-07-01 ([RU 1990 903](https://fedlex.data.admin.ch/eli/oc/1990/903_903_903)) |
+| [0.142.112.457](0.142.112.457%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Cile%20relativo%20allo%20scambio%20di%20tirocinanti%20%282008%29.md) | Accordo del 22 dicembre 2008 tra il Consiglio federale svizzero e il Governo della Repubblica del Cile relativo allo scambio di tirocinanti |  | 2010-12-18 | 2010-12-18 ([RU 2010 5907](https://fedlex.data.admin.ch/eli/oc/2010/844)) |
 | [0.142.112.491](0.142.112.491%20Trattato%20di%20amicizia%20con%20la%20Repubblica%20della%20Cina%20%281918%29.md) | Trattato di amicizia del 13 giugno 1918 fra la Svizzera e la Repubblica della Cina |  | 1919-10-08 | 1919-10-08 ([RU 37 73](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
 | [0.142.112.491.1](0.142.112.491.1%20Scambio%20di%20note%20concernente%20la%20rinuncia%20ai%20diritti%20di%20extraterritorialit%C3%A0%20in%20Cina%20%281946%29.md) | Scambio di note del 13 marzo 1946 concernente la rinuncia ai diritti di extraterritorialità in Cina |  | 1946-03-13 | 1946-03-13 ([RU 62 445](https://fedlex.data.admin.ch/eli/oc/62/423_423_445)) |
 | [0.142.112.631](0.142.112.631%20Trattato%20d%27amicizia%2C%20di%20domicilio%20e%20di%20commercio%20con%20la%20Colombia%20%281908%29.md) | Trattato d'amicizia, di domicilio e di commercio del 14 marzo 1908 tra la Svizzera e la Colombia |  | 1909-10-02 | 1909-10-02 ([RU 25 563](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
