@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [500.000](500.000%20Legge%20sulla%20tutela%20della%20salute%20nel%20Cantone%20dei%20Grigioni%20%28Legge%20sanitaria%29.md) | Legge sulla tutela della salute nel Cantone dei Grigioni | Legge sanitaria | 2006-07-01 | 2011-01-01 ([GR 2010-046](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2272/pdf_file)) |
-| [500.010](500.010%20Ordinanza%20relativa%20alla%20legge%20sanitaria%20%28OLSan%29.md) | Ordinanza relativa alla legge sanitaria | OLSan | 2006-04-01 | 2010-05-01 |
+| [500.010](500.010%20Ordinanza%20relativa%20alla%20legge%20sanitaria%20%28OLSan%29.md) | Ordinanza relativa alla legge sanitaria | OLSan | 2006-04-01 | 2011-01-01 ([GR 2010-066](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2335/pdf_file)) |
 | [500.040](500.040%20Regolamento%20per%20la%20Commissione%20d%27igiene.md) | Regolamento per la Commissione d'igiene |  | 1994-09-01 | 2007-01-01 |
 | [500.050](500.050%20Regolamento%20per%20la%20Commissione%20cantonale%20sulla%20psichiatria.md) | Regolamento per la Commissione cantonale sulla psichiatria |  | 1997-01-01 | 2007-01-01 |
 | [500.100](500.100%20Ordinanza%20sulle%20tasse%20in%20campo%20sanitario.md) | Ordinanza sulle tasse in campo sanitario |  | 2004-01-01 | 2009-01-01 |
