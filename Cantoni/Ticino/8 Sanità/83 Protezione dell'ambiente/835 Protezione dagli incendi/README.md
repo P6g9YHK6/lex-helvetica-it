@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [835.100](835.100%20Legge%20sull%27organizzazione%20della%20lotta%20contro%20gli%20incendi%2C%20gli%20inquinamenti%20e%20i%20danni%20della%20natura%20%28LLI%29.md) | Legge sull'organizzazione della lotta contro gli incendi, gli inquinamenti e i danni della natura | LLI | 1997-01-01 | 2009-01-27 |
+| [835.100](835.100%20Legge%20sull%27organizzazione%20della%20lotta%20contro%20gli%20incendi%2C%20gli%20inquinamenti%20e%20i%20danni%20della%20natura%20%28LLI%29.md) | Legge sull'organizzazione della lotta contro gli incendi, gli inquinamenti e i danni della natura | LLI | 1997-01-01 | 2011-01-01 |
 | [835.110](835.110%20Regolamento%20sull%E2%80%99organizzazione%20della%20lotta%20contro%20gli%20incendi%2C%20gli%20inquinamenti%20ed%20i%20danni%E2%80%A6.md) | Regolamento sull’organizzazione della lotta contro gli incendi, gli inquinamenti ed i danni della natura |  | 1998-08-11 | 1998-08-11 |
 | [835.120](835.120%20Decreto%20esecutivo%20che%20stabilisce%20le%20indennit%C3%A0%20ai%20corpi%20pompieri.md) | Decreto esecutivo che stabilisce le indennità ai corpi pompieri |  | 2004-01-01 | 2009-01-01 |
 | [835.130](835.130%20Decreto%20esecutivo%20concernente%20la%20pulizia%20periodica%20degli%20impianti%20calorici%20a%20combustione%20%28RICC%29.md) | Decreto esecutivo concernente la pulizia periodica degli impianti calorici a combustione | RICC | 2006-01-01 | 2006-01-01 |
