@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [311.0](311.0%20Codice%20penale%20svizzero%20%28CP%29.md) | Codice penale svizzero del 21 dicembre 1937 | CP | 1942-01-01 | 2010-12-01 ([RU 2010 3387](https://fedlex.data.admin.ch/eli/oc/2010/464)) |
+| [311.0](311.0%20Codice%20penale%20svizzero%20%28CP%29.md) | Codice penale svizzero del 21 dicembre 1937 | CP | 1942-01-01 | 2011-01-01 ([RU 2010 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)) |
 | [311.01](311.01%20Ordinanza%20sul%20Codice%20penale%2C%20sul%20Codice%20penale%20militare%20e%20sul%20diritto%20penale%20minorile%20%28OCP-CPM-DPMin%29.md) | Ordinanza del 19 settembre 2006 sul Codice penale, sul Codice penale militare e sul diritto penale minorile (OCP-CPM-DPMin) | OCP-CPM-DPMin | 2007-01-01 | 2007-01-01 ([RU 2006 4495](https://fedlex.data.admin.ch/eli/oc/2006/693)) |
 | [311.039.1](311.039.1%20Ordinanza%20sui%20provvedimenti%20per%20la%20protezione%20dei%20fanciulli%20e%20dei%20giovani%20e%20il%20rafforzamento%E2%80%A6.md) | Ordinanza dell' 11 giugno 2010 sui provvedimenti per la protezione dei fanciulli e dei giovani e il rafforzamento dei diritti del fanciullo |  | 2010-08-01 | 2010-08-01 ([RU 2010 2947](https://fedlex.data.admin.ch/eli/oc/2010/390)) |
 | [311.1](311.1%20Legge%20federale%20sul%20diritto%20penale%20minorile%20%28Diritto%20penale%20minorile%2C%20DPMin%29.md) | Legge federale del 20 giugno 2003 sul diritto penale minorile (Diritto penale minorile, DPMin) | DPMin | 2007-01-01 | 2011-01-01 ([RU 2010 1573](https://fedlex.data.admin.ch/eli/oc/2010/226)) |
