@@ -3,8 +3,8 @@ sr: "251"
 title: "Legge federale del 6 ottobre 1995 sui cartelli e altre limitazioni della concorrenza (Legge sui cartelli, LCart)"
 short: "LCart"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20090101/it"
-version_date: "2009-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20110101/it"
+version_date: "2011-01-01"
 type: "Legge federale"
 adopted: "1995-10-06"
 in_force_since: "1996-02-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sui cartelli, LCart)
 
-del 6 ottobre 1995 (Stato 1° gennaio 2009)
+del 6 ottobre 1995 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -23,10 +23,10 @@ visti gli articoli 27 capoverso 1, 96[^legge_sui_cartelli_lcart-1], 97 capoverso
 
 decreta:
 
-[^legge_sui_cartelli_lcart-1]: A questa disposizione corrisponde l’articolo 31bis della Costituzione federale del 29 mag. 1874 (CS 1 3) 
-[^legge_sui_cartelli_lcart-2]: A questa disposizione corrisponde l’articolo 64 della Costituzione federale del 29 mag. 1874 (CS 1 3) 
+[^legge_sui_cartelli_lcart-1]: A questa disp. corrisponde l’art. 31bis della Cost. federale del 29 mag. 1874 (CS 1 3) 
+[^legge_sui_cartelli_lcart-2]: A questa disp. corrisponde l’art. 64 della Cost. federale del 29 mag. 1874 (CS 1 3) 
 [^legge_sui_cartelli_lcart-3]: RS 101 
-[^legge_sui_cartelli_lcart-4]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
+[^legge_sui_cartelli_lcart-4]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
 [^legge_sui_cartelli_lcart-5]: FF 1995 I 389 
 
 ## Capitolo 1: Disposizioni generali
@@ -47,7 +47,7 @@ Campo d’applicazione
 
 <sup>2</sup> Essa è applicabile a fattispecie che esplicano i loro effetti in Svizzera, anche se si sono verificate all’estero.
 
-[^art_2-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
+[^art_2-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
 
 ### Art. 3 <a id="art-3"></a>
 
@@ -62,7 +62,7 @@ Relazioni con altre prescrizioni legali
 
 <sup>3</sup> Le procedure previste dalla presente legge in vista della valutazione delle limitazioni della concorrenza hanno il primato su quelle previste dalla legge federale del 20 dicembre 1985[^art_3-2] sulla sorveglianza dei prezzi, salvo disposizione contraria pattuita tra la Commissione della concorrenza e il Sorvegliante dei prezzi.
 
-[^art_3-1]: Per. introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
+[^art_3-1]: Per. introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
 [^art_3-2]: RS 942.20 
 
 ### Art. 4 <a id="art-4"></a>
@@ -78,7 +78,7 @@ Definizioni
 - a. la fusione di due o più imprese fino allora indipendenti le une dalle altre;
 - b. ogni operazione mediante la quale una o più imprese assumono, in particolare con l’acquisto di una partecipazione al capitale o con la conclusione di un contratto, il controllo diretto o indiretto di una o più imprese fino allora indipendenti o di una parte di esse.
 
-[^art_4-1]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
+[^art_4-1]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
 
 ## Capitolo 2: Disposizioni di diritto materiale Sezione 1: Limitazioni illecite della concorrenza 
 
@@ -101,7 +101,7 @@ Accordi illeciti
 
 <sup>4</sup> La soppressione di una concorrenza efficace è pure presunta in caso di accordi mediante i quali imprese collocate ai diversi livelli di mercato convengono prezzi minimi o fissi, nonché in caso di accordi relativi all’assegnazione di zone nell’ambito di contratti di distribuzione, per quanto vi si escludano vendite da parte di distributori esterni.[^art_5-1]
 
-[^art_5-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
+[^art_5-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
 
 ### Art. 6 <a id="art-6"></a>
 
@@ -119,7 +119,7 @@ Tipi di accordi giustificati
 
 <sup>3</sup> Le comunicazioni vengono pubblicate nel Foglio federale da parte della Commissione della concorrenza. Il Consiglio federale emana le ordinanze di cui ai capoversi 1 e 2.
 
-[^art_6-1]: Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
+[^art_6-1]: Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
 
 ### Art. 7 <a id="art-7"></a>
 
@@ -164,9 +164,9 @@ Annuncio di progetti di concentrazione
 - a. adeguare alle circostanze gli importi stabiliti dai capoversi 1–3;
 - b. vincolare a speciali esigenze l’obbligo dell’annuncio per le concentrazioni di imprese in determinati settori economici.
 
-[^art_9-1]: Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
+[^art_9-1]: Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
 [^art_9-2]: RS 952.0 
-[^art_9-3]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
+[^art_9-3]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
 
 ### Art. 10 <a id="art-10"></a>
 
@@ -184,7 +184,7 @@ Valutazione delle concentrazioni
 <sup>4</sup> Nella valutazione delle ripercussioni di una concentrazione sull’efficacia della concorrenza, la Commissione della concorrenza tiene parimenti conto dell’evoluzione del mercato nonché della posizione dell’impresa nella concorrenza internazionale.
 
 [^art_10-1]: RS 952.0 
-[^art_10-2]: Nuovo testo giusta il n. 8 dell'all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1). 
+[^art_10-2]: Nuovo testo giusta il n. 8 dell'all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).  
 
 ### Art. 11 <a id="art-11"></a>
 
@@ -214,19 +214,14 @@ Azioni per limitazioni della concorrenza
 
 Esercizio dell’azione di soppressione e di cessazione
 
-Per garantire il diritto alla soppressione o alla cessazione della limitazione della concorrenza, il giudice può, su richiesta dell’attore, ordinare in particolare che: a. i contratti sono in tutto o in parte nulli;
+Per garantire il diritto alla soppressione o alla cessazione della limitazione della concorrenza, il giudice può, su richiesta dell’attore, ordinare in particolare che:
 
+- a. i contratti sono in tutto o in parte nulli;
 - b. il responsabile della limitazione della concorrenza deve concludere con la persona impedita contratti conformi al mercato e alle condizioni usuali del settore economico.
 
-### Art. 14 <a id="art-14"></a>
+### Art. 14[^art_14-1] <a id="art-14"></a>
 
-Foro
-
-<sup>1</sup> I Cantoni designano per il loro territorio un giudice competente per esaminare come istanza cantonale unica le azioni per limitazioni della concorrenza. Il giudice è anche competente per esaminare altre azioni civili proposte contemporaneamente all’azione per limitazione della concorrenza e connesse materialmente con quest’ultima.
-
-<sup>2</sup> …[^art_14-1]
-
-[^art_14-1]: Abrogato dal n. 15 dell’all. alla L del 24 mar. 2000 sul foro (RS 272). 
+[^art_14-1]: Abrogato dal n. II 16 dell'all. 1 al codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 
 ### Art. 15 <a id="art-15"></a>
 
@@ -236,23 +231,9 @@ Valutazione della liceità di una limitazione della concorrenza
 
 <sup>2</sup> Se una limitazione della concorrenza solitamente considerata illecita è presentata come necessaria per la tutela di interessi pubblici preponderanti, la causa è trasmessa al Consiglio federale per decisione.
 
-### Art. 16 <a id="art-16"></a>
+### Art. 16 e 17[^art_16-1] <a id="art-16"></a>
 
-Tutela di segreti d’affari
-
-<sup>1</sup> Nelle contestazioni per limitazioni della concorrenza devono essere tutelati i segreti di fabbricazione e d’affari delle parti.
-
-<sup>2</sup> La parte avversa ha accesso ai mezzi di prova che potrebbero rivelare tali segreti soltanto nella misura compatibile con la tutela di questi ultimi.
-
-### Art. 17 <a id="art-17"></a>
-
-Misure cautelari
-
-<sup>1</sup> Per garantire le pretese derivanti da una limitazione della concorrenza, il giudice può ordinare le misure cautelari necessarie, su richiesta di una delle parti.
-
-<sup>2</sup> Gli articoli 28c a 28f del Codice civile svizzero[^art_17-1] si applicano per analogia alle misure cautelari.
-
-[^art_17-1]: RS 210 
+[^art_16-1]: Abrogati dal n. II 16 dell'all. 1 al codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 
 ## Capitolo 4: Disposizioni di procedura amministrativa Sezione 1: Autorità in materia di concorrenza 
 
@@ -268,8 +249,8 @@ Commissione della concorrenza
 
 <sup>3</sup> La Commissione prende tutte le decisioni che non sono espressamente riservate ad altre autorità. Emana raccomandazioni (art. 45 cpv. 2) e preavvisi (art. 46 cpv. 2) all’indirizzo delle autorità politiche e fornisce pareri (art. 47 cpv. 1).
 
-[^art_18-1]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
-[^art_18-2]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
+[^art_18-1]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
+[^art_18-2]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
 
 ### Art. 19 <a id="art-19"></a>
 
@@ -397,8 +378,8 @@ Autorizzazione eccezionale
 
 <sup>4</sup> Su richiesta degli interessati, il Consiglio federale può prorogare l’autorizzazione se i requisiti del suo rilascio permangono adempiti.
 
-[^art_31-1]: Nuovo testo del per. giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
-[^art_31-2]: Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_31-1]: Nuovo testo del per. giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764). 
+[^art_31-2]: Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764). 
 
 ## Sezione 3: Esame delle concentrazioni di imprese
 
@@ -442,8 +423,8 @@ Procedura di autorizzazione eccezionale
 
 <sup>3</sup> Il Consiglio federale decide in merito alla richiesta possibilmente entro quattro mesi dalla sua presentazione.
 
-[^art_36-1]: Nuovo testo del per. giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
-[^art_36-2]: Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_36-1]: Nuovo testo del per. giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764). 
+[^art_36-2]: Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764). 
 
 ### Art. 37 <a id="art-37"></a>
 
@@ -505,7 +486,7 @@ Misure di inchiesta
 
 <sup>2</sup> Le autorità in materia di concorrenza possono ordinare perquisizioni e sequestrare mezzi di prova. A questi provvedimenti coercitivi sono applicabili per analogia gli articoli 45–50 della legge federale del 22 marzo 1974[^art_42-3] sul diritto penale amministrativo. Le perquisizioni domiciliari e i sequestri sono ordinati, su domanda della segreteria, da un membro della presidenza.
 
-[^art_42-1]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
+[^art_42-1]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
 [^art_42-2]: RS 273 
 [^art_42-3]: RS 313.0 
 
@@ -517,7 +498,7 @@ Inchieste nelle procedure secondo l’Accordo sul trasporto aereo tra la Svizzer
 
 <sup>2</sup> Un’impresa che si oppone alla verifica effettuata nell’ambito di una procedura basata sull’articolo 11 dell’Accordo può essere sottoposta, su richiesta della Commissione della Comunità europea, a misure di inchiesta secondo l’articolo 42; è applicabile l’articolo 44
 
-[^art_42a-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
+[^art_42a-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
 [^art_42a-2]: RS 0.748.127.192.68 
 
 ### Art. 43 <a id="art-43"></a>
@@ -540,7 +521,7 @@ Partecipazione di terzi all’inchiesta
 
 ### Art. 44[^art_44-1] <a id="art-44"></a>
 
-[^art_44-1]: Abrogato dal n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32). 
+[^art_44-1]: Abrogato dal n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764). 
 
 ## Sezione 5: Altri compiti e competenze delle autorità in materia di concorrenza 
 
@@ -565,6 +546,10 @@ Preavvisi
 Pareri
 
 <sup>1</sup> La Commissione redige pareri per altre autorità su questioni di concorrenza di importanza sostanziale. Nelle questioni di importanza secondaria può incaricarne la segreteria.
+
+<sup>2</sup> …[^art_47-1]
+
+[^art_47-1]: Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
 
 ### Art. 48 <a id="art-48"></a>
 
@@ -600,7 +585,7 @@ Sanzione in caso di limitazioni illecite della concorrenza
 - b. la limitazione della concorrenza ha cessato di esplicare i suoi effetti da oltre cinque anni prima dell’apertura dell’inchiesta;
 - c. il Consiglio federale ha autorizzato una limitazione della concorrenza in virtù dell’articolo 8.
 
-[^art_49a-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). Vedi anche la disp. fin. di detta modifica alla fine del presente testo. 
+[^art_49a-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). Vedi anche la disp. fin. di detta modifica alla fine del presente testo. 
 
 ### Art. 50[^art_50-1] <a id="art-50"></a>
 
@@ -608,7 +593,7 @@ Infrazioni in relazione con conciliazioni e decisioni dell’autorità
 
 All’impresa che a proprio vantaggio contravviene a una conciliazione, a una decisione passata in giudicato delle autorità in materia di concorrenza o a una decisione di un’autorità di ricorso è addossato un importo sino al 10 per cento della cifra d’affari realizzata in Svizzera nei tre ultimi esercizi. L’articolo 9 capoverso 3 è applicabile per analogia. Nella determinazione dell’importo è tenuto adeguatamente conto del presunto guadagno che l’impresa ha conseguito con le pratiche illecite.
 
-[^art_50-1]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
+[^art_50-1]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
 
 ### Art. 51 <a id="art-51"></a>
 
@@ -632,12 +617,12 @@ Procedura[^art_53-1]
 
 <sup>2</sup> …[^art_53-2]
 
-[^art_53-1]: Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
-[^art_53-2]: Abrogato dal n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32). 
+[^art_53-1]: Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764). 
+[^art_53-2]: Abrogato dal n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764). 
 
 ## Sezione 7:[^sezione_7_43_emolumenti-1] Emolumenti
 
-[^sezione_7_43_emolumenti-1]: Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
+[^sezione_7_43_emolumenti-1]: Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
 
 ### Art. 53a <a id="art-53a"></a>
 
@@ -703,7 +688,7 @@ Soppressione delle incompatibilità
 
 ## Capitolo 6a:[^capitolo_6a_45_valutazione-1] Valutazione
 
-[^capitolo_6a_45_valutazione-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385 1390; FF 2002 1835 4927). 
+[^capitolo_6a_45_valutazione-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
 
 ### Art. 59a <a id="art-59a"></a>
 
@@ -747,11 +732,6 @@ Referendum ed entrata in vigore
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: art. 18 a 25: 1° febbraio 1996[^art_63-1] le disposizioni rimanenti: 1° luglio 1996[^art_63-2]
-
-[^art_63-1]: DCF del 26 gen. 1996 (RU 1996 562) 
-[^art_63-2]: O del 17 giu. 1996 (RU 1996 1805) 
-
 ## Disposizione finale della modifica del 20 giugno 2003[^disposizione_finale_della_modifica_del_2-1]
 
 Se una limitazione attuale della concorrenza è annunciata o eliminata entro un anno dall’entrata in vigore dell’articolo 49a, non saranno prese sanzioni in virtù di tale disposizione. Allegato
@@ -760,56 +740,6 @@ Se una limitazione attuale della concorrenza è annunciata o eliminata entro un 
 
 ## Modifica del diritto federale vigente
 
-## 1. Legge del 19 settembre 1978[^1_legge_del_19_settembre_197851_sull_org-1] sull’organizzazione
+…<sup>51</sup>
 
-[^1_legge_del_19_settembre_197851_sull_org-1]: [RU 1979 114, 1983 170, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510, 1993 1770, 1995 978 4362 art. 1, 1996 1486; RU 1983 931 art. 59 n. 2, 1995 4093 all. n. 2 5050 all. n. 1, 1996 546 all. n. 1 1498 all. n. 1, 1997 2187 all. n. 2. RU 1997 2022 art. 63] 
-
-## dell’amministrazione
-
-Art. 58 cpv. 1 lett. D
-
-…
-
-## 2. Legge federale del 20 dicembre 1968[^2_legge_federale_del_20_dicembre_196852_-1] sulla procedura
-
-[^2_legge_federale_del_20_dicembre_196852_-1]: RS 172.021. La modifica qui appresso é inserita nella L menzionata. 
-
-## amministrativa
-
-Art. 14 cpv. 1 lett. d e cpv. 2
-
-…
-
-## 3. Legge federale del 20 dicembre 1985[^3_legge_federale_del_20_dicembre_198553_-1] sulla sorveglianza dei prezzi
-
-Art. 5 cpv. 2, 3 e 4, nonché sezione 7 (titolo)
-
-…
-
-Art. 2
-
-…
-
-Art. 6 primo periodo
-
-…
-
-Art. 14 cpv. 1 primo periodo
-
-…
-
-Art. 15 cpv. 1
-
-… Art. 16
-
-…
-
-Art. 17 primo periodo
-
-…
-
-Art. 20 primo periodo
-
-…
-
-[^3_legge_federale_del_20_dicembre_198553_-1]: RS 942.20. Le modifiche qui appresso sono inserite nella LF menzionata. 
+<sup>51</sup> Le modifiche possono essere consultate alla RU 1996 546.
