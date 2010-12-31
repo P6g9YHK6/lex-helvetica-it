@@ -9,6 +9,6 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [535.100](535.100%20Conferimento%20del%20carattere%20obbligatorio%20generale%20al%20contratto%20collettivo%20di%20lavoro.md) | Conferimento del carattere obbligatorio generale al contratto collettivo di lavoro |  | 1998-10-27 | 2007-01-01 |
-| [535.200](535.200%20Contratto%20normale%20di%20lavoro%20per%20il%20personale%20domestico.md) | Contratto normale di lavoro per il personale domestico |  | 1987-09-07 | 2008-01-01 |
+| [535.200](535.200%20Contratto%20normale%20di%20lavoro%20per%20l%27economia%20domestica.md) | Contratto normale di lavoro per l'economia domestica |  | 1987-09-07 | 2011-01-01 ([GR 2010-056](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2305/pdf_file)) |
 | [535.230](535.230%20Contratto%20normale%20di%20lavoro%20per%20l%27agricoltura%20%28CNL%20agr%29.md) | Contratto normale di lavoro per l'agricoltura | CNL agr | 1998-12-01 | 2009-07-01 ([GR 2009-025](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1966/pdf_file)) |
 | [535.250](535.250%20Contratto%20normale%20di%20lavoro%20per%20l%27alpeggio%20e%20la%20pastorizia%20%28CNL%20alpe%29.md) | Contratto normale di lavoro per l'alpeggio e la pastorizia | CNL alpe | 1998-12-01 | 1998-12-01 |
