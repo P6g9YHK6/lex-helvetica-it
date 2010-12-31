@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -17,4 +17,5 @@
 | [173.712.243](173.712.243%20Regolamento%20dell%27autorit%C3%A0%20di%20vigilanza%20sul%20Ministero%20pubblico%20della%20Confederazione.md) | Regolamento del 4 novembre 2010 dell'autorità di vigilanza sul Ministero pubblico della Confederazione |  | 2011-01-01 | 2011-01-01 ([RU 2010 5801](https://fedlex.data.admin.ch/eli/oc/2010/823)) |
 | [173.713.1](173.713.1%20Regolamento%20sui%20giudici%20istruttori%20federali.md) | Regolamento del 25 maggio 2004 sui giudici istruttori federali |  | 2004-08-01 | 2004-08-01 ([RU 2004 3305](https://fedlex.data.admin.ch/eli/oc/2004/428)) |
 | [173.713.151](173.713.151%20Regolamento%20del%20Tribunale%20penale%20federale%20sulle%20occupazioni%20accessorie%20e%20le%20cariche%20pubbliche%E2%80%A6.md) | Regolamento del Tribunale penale federale del 28 settembre 2010 sulle occupazioni accessorie e le cariche pubbliche dei suoi membri (Regolamento del Tribunale penale federale sulle occupazioni accessorie, ROATPF) | ROATPF | 2011-01-01 | 2011-01-01 ([RU 2010 5805](https://fedlex.data.admin.ch/eli/oc/2010/824)) |
+| [173.713.161](173.713.161%20Regolamento%20sull%27organizzazione%20del%20Tribunale%20penale%20federale%20%28Regolamento%20sull%27organizzazione%E2%80%A6.md) | Regolamento del 31 agosto 2010 sull'organizzazione del Tribunale penale federale (Regolamento sull'organizzazione del TPF, ROTPF) | ROTPF | 2011-01-01 | 2011-01-01 ([RU 2010 5809](https://fedlex.data.admin.ch/eli/oc/2010/825)) |
 | [173.713.162](173.713.162%20Regolamento%20del%20Tribunale%20penale%20federale%20sulle%20spese%2C%20gli%20emolumenti%2C%20le%20ripetibili%E2%80%A6%20%28RSPPF%29.md) | Regolamento del Tribunale penale federale del 31 agosto 2010 sulle spese, gli emolumenti, le ripetibili e le indennità della procedura penale federale (RSPPF) | RSPPF | 2011-01-01 | 2011-01-01 ([RU 2010 5817](https://fedlex.data.admin.ch/eli/oc/2010/826)) |
