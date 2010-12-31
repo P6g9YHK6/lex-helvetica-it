@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 146](https://img.shields.io/badge/Atti-146-A3261F)
+![Atti: 147](https://img.shields.io/badge/Atti-147-A3261F)
 
 ## Atti
 
@@ -144,6 +144,7 @@
 | [412.101.221.38](412.101.221.38%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Fumista%20con%20attestato%20federale%20di%20capacit%C3%A0%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Fumista con attestato federale di capacità (AFC) |  | 2011-01-01 | 2011-01-01 ([RU 2010 5381](https://fedlex.data.admin.ch/eli/oc/2010/760)) |
 | [412.101.221.39](412.101.221.39%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Aiuto%20piastrellista%20con%20certificato%20federale%E2%80%A6%20%28CFP%29.md) | Ordinanza sulla formazione professionale di base Aiuto piastrellista con certificato federale di formazione pratica (CFP) |  | 2011-01-01 | 2011-01-01 ([RU 2010 5383](https://fedlex.data.admin.ch/eli/oc/2010/761)) |
 | [412.101.221.40](412.101.221.40%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Addetta%20all%E2%80%99informatica-Addetto%20all%E2%80%99informatica%E2%80%A6%20%28CFP%29.md) | Ordinanza sulla formazione professionale di base Addetta all’informatica/Addetto all’informatica con certificato federale di formazione pratica (CFP) |  | 2011-01-01 | 2011-01-01 ([RU 2010 5385](https://fedlex.data.admin.ch/eli/oc/2010/762)) |
+| [412.101.221.41](412.101.221.41%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Operatrice%20per%20la%20pulizia%20ordinaria%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 15 settembre 2010 sulla formazione professionale di base Operatrice per la pulizia ordinaria e manutentiva/Operatore per la pulizia ordinaria e manutentiva con certificato federale di formazione pratica (CFP) |  | 2011-01-01 | 2011-01-01 ([RU 2010 5451](https://fedlex.data.admin.ch/eli/oc/2010/779)) |
 | [412.101.221.43](412.101.221.43%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Piastrellista%20con%20attestato%20federale%20di%20capacit%C3%A0%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Piastrellista con attestato federale di capacità (AFC) |  | 2011-01-01 | 2011-01-01 ([RU 2010 5387](https://fedlex.data.admin.ch/eli/oc/2010/763)) |
 | [412.101.221.57](412.101.221.57%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alle%20cure%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 20 dicembre 2010 sulla formazione professionale di base Addetta alle cure sociosanitarie/Addetto alle cure sociosanitarie con certificato federale di formazione pratica (CFP) |  | 2010-08-01 | 2010-08-01 ([RU 2011 531](https://fedlex.data.admin.ch/eli/oc/2011/80)) |
 | [412.101.241](412.101.241%20Ordinanza%20dell%E2%80%99UFFT%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza dell’UFFT sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
