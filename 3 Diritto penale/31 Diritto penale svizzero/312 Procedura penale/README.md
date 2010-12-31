@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [312.0](312.0%20Codice%20di%20diritto%20processuale%20penale%20svizzero%20%28Codice%20di%20procedura%20penale%2C%20CPP%29.md) | Codice di diritto processuale penale svizzero del 5 ottobre 2007 (Codice di procedura penale, CPP) | CPP | 2011-01-01 | 2011-01-01 ([RU 2010 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)) |
 | [312.057](312.057%20Ordinanza%20sul%20collocamento%20di%20valori%20patrimoniali%20sequestrati.md) | Ordinanza del 3 dicembre 2010 sul collocamento di valori patrimoniali sequestrati |  | 2011-01-01 | 2011-01-01 ([RU 2010 6003](https://fedlex.data.admin.ch/eli/oc/2010/863)) |
 | [312.1](312.1%20Legge%20federale%20di%20diritto%20processuale%20penale%20minorile%20%28Procedura%20penale%20minorile%2C%20PPMin%29.md) | Legge federale del 20 marzo 2009 di diritto processuale penale minorile (Procedura penale minorile, PPMin) | PPMin | 2011-01-01 | 2011-01-01 ([RU 2010 1573](https://fedlex.data.admin.ch/eli/oc/2010/226)) |
 | [312.3](312.3%20Ordinanza%20concernente%20la%20comunicazione%20di%20decisioni%20penali%20cantonali.md) | Ordinanza del 10 novembre 2004 concernente la comunicazione di decisioni penali cantonali |  | 2005-01-01 | 2011-01-01 ([RU 2010 5999](https://fedlex.data.admin.ch/eli/oc/2010/862)) |
