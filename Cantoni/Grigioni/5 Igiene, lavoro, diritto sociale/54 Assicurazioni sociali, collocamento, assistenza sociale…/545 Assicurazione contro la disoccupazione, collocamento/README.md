@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [545.100](545.100%20Legge%20d%27applicazione%20sul%20collocamento%20e%20sull%27assicurazione%20contro%20la%20disoccupazione%20%28LAdLC-LADI%29.md) | Legge d'applicazione sul collocamento e sull'assicurazione contro la disoccupazione | LAdLC/LADI | 1996-01-01 | 2010-01-01 |
+| [545.100](545.100%20Legge%20d%27applicazione%20sul%20collocamento%20e%20sull%27assicurazione%20contro%20la%20disoccupazione%20%28LAdLC-LADI%29.md) | Legge d'applicazione sul collocamento e sull'assicurazione contro la disoccupazione | LAdLC/LADI | 1996-01-01 | 2011-01-01 ([GR 2010-045](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2269/pdf_file)) |
 | [545.200](545.200%20Ordinanza%20della%20legge%20federale%20concernente%20i%20provvedimenti%20in%20materia%20di%20lotta%20contro%20il%20lavoro%20nero.md) | Ordinanza della legge federale concernente i provvedimenti in materia di lotta contro il lavoro nero |  | 2008-01-01 | 2008-01-01 ([GR 2007-087](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1681/pdf_file)) |
 | [545.265](545.265%20Regolamento%20della%20Commissione%20tripartita.md) | Regolamento della Commissione tripartita |  | 1998-12-01 | 1998-12-01 |
 | [545.270](545.270%20Ordinanza%20della%20legge%20d%27applicazione%20sul%20collocamento%20e%20sull%27assicurazione%20contro%E2%80%A6%20%28OLAdLC-LADI%29.md) | Ordinanza della legge d'applicazione sul collocamento e sull'assicurazione contro la disoccupazione | OLAdLC/LADI | 2002-03-01 | 2010-01-01 ([GR 2009-048](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2035/pdf_file)) |
