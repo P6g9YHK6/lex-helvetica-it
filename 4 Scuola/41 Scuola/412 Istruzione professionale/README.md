@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [412.10](412.10%20Legge%20federale%20sulla%20formazione%20professionale%20%28Legge%20sulla%20formazione%20professionale%2C%20LFPr%29.md) | Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione professionale, LFPr) | LFPr | 2004-01-01 | 2008-01-01 ([RU 2007 5779](https://fedlex.data.admin.ch/eli/oc/2007/787)) |
+| [412.10](412.10%20Legge%20federale%20sulla%20formazione%20professionale%20%28Legge%20sulla%20formazione%20professionale%2C%20LFPr%29.md) | Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione professionale, LFPr) | LFPr | 2004-01-01 | 2011-01-01 ([RU 2010 5003](https://fedlex.data.admin.ch/eli/oc/2010/708)) |
 | [412.101](412.101%20Ordinanza%20sulla%20formazione%20professionale%20%28OFPr%29.md) | Ordinanza del 19 novembre 2003 sulla formazione professionale (OFPr) | OFPr | 2004-01-01 | 2009-08-01 ([RU 2009 3447](https://fedlex.data.admin.ch/eli/oc/2009/423)) |
 | [412.101.220.01](412.101.220.01%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Specialista%20in%20fotografia.md) | Ordinanza sulla formazione professionale di base Specialista in fotografia |  | 2005-01-01 | 2005-01-01 ([RU 2005 13](https://fedlex.data.admin.ch/eli/oc/2005/5)) |
 | [412.101.220.02](412.101.220.02%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Assistente%20del%20commercio%20al%20dettaglio%20con%E2%80%A6%20%28CFP%29.md) | Ordinanza sulla formazione professionale di base Assistente del commercio al dettaglio con certificato federale di formazione pratica (CFP) | CFP | 2005-01-01 | 2010-04-20 ([RU 2010 1451](https://fedlex.data.admin.ch/eli/oc/2010/195)) |
