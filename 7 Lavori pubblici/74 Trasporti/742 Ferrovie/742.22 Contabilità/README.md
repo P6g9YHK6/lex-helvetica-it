@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [742.221](742.221%20Ordinanza%20del%20DFTCE%20sulla%20contabilit%C3%A0%20delle%20imprese%20di%20trasporto%20concessionarie%20%28OCITC%29.md) | Ordinanza del DFTCE del 18 dicembre 1995 sulla contabilità delle imprese di trasporto concessionarie (OCITC) | OCITC | 1996-01-01 | 1999-01-01 ([RU 1999 1425](https://fedlex.data.admin.ch/eli/oc/1999/212)) |
+| [742.221](742.221%20Ordinanza%20del%20DATEC%20sulla%20contabilit%C3%A0%20delle%20imprese%20concessionarie%20%28OCIC%29.md) | Ordinanza del DATEC del 18 gennaio 2011 sulla contabilità delle imprese concessionarie (OCIC) | OCIC | 2011-01-01 | 2011-01-01 ([RU 2011 351](https://fedlex.data.admin.ch/eli/oc/2011/58)) |
