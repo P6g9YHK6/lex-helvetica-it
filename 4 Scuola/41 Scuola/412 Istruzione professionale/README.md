@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 153](https://img.shields.io/badge/Atti-153-A3261F)
+![Atti: 154](https://img.shields.io/badge/Atti-154-A3261F)
 
 ## Atti
 
@@ -150,6 +150,7 @@
 | [412.101.221.44](412.101.221.44%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Calzolaia%20ortopedica-Calzolaio%20ortopedico%20con%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Calzolaia ortopedica/Calzolaio ortopedico con attestato federale di capacità (AFC) |  | 2011-01-01 | 2011-01-01 ([RU 2010 5455](https://fedlex.data.admin.ch/eli/oc/2010/781)) |
 | [412.101.221.45](412.101.221.45%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Calzolaia-Calzolaio%20con%20attestato%20federale%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Calzolaia/Calzolaio con attestato federale di capacità (AFC) |  | 2011-01-01 | 2011-01-01 ([RU 2010 5457](https://fedlex.data.admin.ch/eli/oc/2010/782)) |
 | [412.101.221.46](412.101.221.46%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Riparatrice%20di%20calzature-Riparatore%20di%20calzature%E2%80%A6%20%28CFP%29.md) | Ordinanza sulla formazione professionale di base Riparatrice di calzature/Riparatore di calzature con certificato federale di formazione pratica (CFP) |  | 2011-01-01 | 2011-01-01 ([RU 2010 5459](https://fedlex.data.admin.ch/eli/oc/2010/783)) |
+| [412.101.221.47](412.101.221.47%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 27 ottobre 2010 sulla formazione professionale di base Panettiera-pasticciera-confettiera/Panettiere-pasticciere-confettiere con attestato federale di capacità (AFC) |  | 2011-01-01 | 2011-01-01 ([RU 2010 6007](https://fedlex.data.admin.ch/eli/oc/2010/865)) |
 | [412.101.221.48](412.101.221.48%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Riciclatrice-Riciclatore%20con%20attestato%20federale%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Riciclatrice/Riciclatore con attestato federale di capacità (AFC) |  | 2011-01-01 | 2011-01-01 ([RU 2010 5827](https://fedlex.data.admin.ch/eli/oc/2010/827)) |
 | [412.101.221.49](412.101.221.49%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Ceramista%20industriale%20con%20attestato%20federale%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Ceramista industriale con attestato federale di capacità (AFC) |  | 2011-01-01 | 2011-01-01 ([RU 2010 5829](https://fedlex.data.admin.ch/eli/oc/2010/828)) |
 | [412.101.221.57](412.101.221.57%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alle%20cure%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 20 dicembre 2010 sulla formazione professionale di base Addetta alle cure sociosanitarie/Addetto alle cure sociosanitarie con certificato federale di formazione pratica (CFP) |  | 2010-08-01 | 2010-08-01 ([RU 2011 531](https://fedlex.data.admin.ch/eli/oc/2011/80)) |
