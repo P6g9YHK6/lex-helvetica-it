@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [142.31](142.31%20Legge%20sull%27asilo%20%28LAsi%29.md) | Legge del 26 giugno 1998 sull'asilo (LAsi) | LAsi | 1999-10-01 | 2010-12-01 ([RU 2010 3387](https://fedlex.data.admin.ch/eli/oc/2010/464)) |
+| [142.31](142.31%20Legge%20sull%27asilo%20%28LAsi%29.md) | Legge del 26 giugno 1998 sull'asilo (LAsi) | LAsi | 1999-10-01 | 2011-01-01 ([RU 2010 5755](https://fedlex.data.admin.ch/eli/oc/2010/813)) |
 | [142.311](142.311%20Ordinanza%201%20sull%27asilo%20relativa%20a%20questioni%20procedurali%20%28Ordinanza%201%20sull%27asilo%2C%20OAsi%201%29.md) | Ordinanza 1 dell' 11 agosto 1999 sull'asilo relativa a questioni procedurali (Ordinanza 1 sull'asilo, OAsi 1) | OAsi 1 | 1999-10-01 | 2008-12-12 ([RU 2008 5421](https://fedlex.data.admin.ch/eli/oc/2008/757)) |
 | [142.311.23](142.311.23%20Ordinanza%20del%20DFGP%20sulla%20gestione%20degli%20alloggi%20della%20Confederazione%20nel%20settore%20dell%27asilo.md) | Ordinanza del DFGP del 24 novembre 2007 sulla gestione degli alloggi della Confederazione nel settore dell'asilo |  | 2008-01-01 | 2008-01-01 ([RU 2007 6621](https://fedlex.data.admin.ch/eli/oc/2007/855)) |
 | [142.312](142.312%20Ordinanza%202%20sull%27asilo%20relativa%20alle%20questioni%20finanziarie%20%28Ordinanza%202%20sull%27asilo%2C%20OAsi%202%29.md) | Ordinanza 2 dell' 11 agosto 1999 sull'asilo relativa alle questioni finanziarie (Ordinanza 2 sull'asilo, OAsi 2) | OAsi 2 | 1999-10-01 | 2009-01-01 ([RU 2009 1563](https://fedlex.data.admin.ch/eli/oc/2009/225)) |
