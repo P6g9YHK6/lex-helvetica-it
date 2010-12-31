@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -20,7 +20,6 @@
 | [642.118.1](642.118.1%20Ordinanza%20del%20DFF%20sulla%20deduzione%20delle%20spese%20professionali%20delle%E2%80%A6%20%28Ordinanza%20sulle%20spese%20professionali%29.md) | Ordinanza del DFF del 10 febbraio 1993 sulla deduzione delle spese professionali delle persone esercitanti un'attività lucrativa dipendente ai fini dell'imposta federale diretta (Ordinanza sulle spese professionali) |  | 1995-01-01 | 2009-01-01 ([RU 2008 4077](https://fedlex.data.admin.ch/eli/oc/2008/567)) |
 | [642.118.2](642.118.2%20Ordinanza%20sull%E2%80%99imposta%20alla%20fonte%20nel%20quadro%20dell%E2%80%99imposta%20federale%20diretta.md) | Ordinanza sull’imposta alla fonte nel quadro dell’imposta federale diretta |  | 1995-01-01 | 2008-08-01 ([RU 2008 3163](https://fedlex.data.admin.ch/eli/oc/2008/420)) |
 | [642.118.3](642.118.3%20Ordinanza%20del%20DFF%20sulla%20deduzione%20di%20spese%20professionali%20particolari%20di%20espatriati%20ai%20fini%E2%80%A6.md) | Ordinanza del DFF del 3 ottobre 2000 sulla deduzione di spese professionali particolari di espatriati ai fini dell'imposta federale diretta (Ordinanza concernente gli espatriati, Oespa) | Oespa | 2001-01-01 | 2001-01-01 ([RU 2000 2792](https://fedlex.data.admin.ch/eli/oc/2000/471)) |
-| [642.119.2](642.119.2%20Ordinanza%20sulla%20compensazione%20degli%20effetti%20della%20progressione%20a%20freddo%20per%20le%20persone%20fisiche%E2%80%A6.md) | Ordinanza del 4 marzo 1996 sulla compensazione degli effetti della progressione a freddo per le persone fisiche in materia di imposta federale diretta (Ordinanza sulla progressione a freddo, OPFr) | OPFr | 1996-01-01 | 2007-01-01 ([RU 2006 1791](https://fedlex.data.admin.ch/eli/oc/2006/280)) |
 | [642.121](642.121%20Ordinanza%20del%20DFF%20concernente%20l%27esame%20delle%20domande%20di%20condono%E2%80%A6%20%28Ordinanza%20sul%20condono%20dell%27imposta%29.md) | Ordinanza del DFF del 19 dicembre 1994 concernente l'esame delle domande di condono dell'imposta federale diretta (Ordinanza sul condono dell'imposta) |  | 1995-01-01 | 2009-07-01 ([RU 2009 2621](https://fedlex.data.admin.ch/eli/oc/2009/351)) |
 | [642.124](642.124%20Ordinanza%20sulla%20scadenza%20e%20gli%20interessi%20nell%E2%80%99imposta%20federale%20diretta.md) | Ordinanza sulla scadenza e gli interessi nell’imposta federale diretta |  | 1995-01-01 | 2010-01-01 ([RU 2009 5397](https://fedlex.data.admin.ch/eli/oc/2009/653)) |
 | [642.132](642.132%20Ordinanza%20sui%20provvedimenti%20speciali%20d%27inchiesta%20dell%27Amministrazione%20federale%20delle%20contribuzioni.md) | Ordinanza del 31 agosto 1992 sui provvedimenti speciali d'inchiesta dell'Amministrazione federale delle contribuzioni |  | 1995-01-01 | 1995-01-01 ([RU 1992 1799](https://fedlex.data.admin.ch/eli/oc/1992/1799_1799_1799)) |
