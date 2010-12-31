@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [837.0](837.0%20Legge%20federale%20su%20l%E2%80%99assicurazione%20obbligatoria%20contro%20la%20disoccupazione%20e%20l%E2%80%99indennit%C3%A0%20per%20insolvenza.md) | Legge federale su l’assicurazione obbligatoria contro la disoccupazione e l’indennità per insolvenza |  | 1983-01-01 | 2011-01-01 ([RU 2010 5247](https://fedlex.data.admin.ch/eli/oc/2010/752)) |
 | [837.02](837.02%20Ordinanza%20sull%27assicurazione%20obbligatoria%20contro%20la%20disoccupazione%20e%20l%27indennit%C3%A0%20per%20insolvenza%E2%80%A6.md) | Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI) | OADI | 1984-01-01 | 2010-12-01 ([RU 2010 5245](https://fedlex.data.admin.ch/eli/oc/2010/751)) |
 | [837.022.531](837.022.531%20Ordinanza%20del%20DFE%20sul%20rimborso%20dei%20provvedimenti%20inerenti%20al%20mercato%20del%20lavoro.md) | Ordinanza del DFE sul rimborso dei provvedimenti inerenti al mercato del lavoro |  | 2009-01-01 | 2009-01-01 ([RU 2008 4887](https://fedlex.data.admin.ch/eli/oc/2008/684)) |
+| [837.023.211](837.023.211%20Ordinanza%20del%20DFE%20sull%E2%80%99indennit%C3%A0%20per%20il%20rischio%20di%20responsabilit%C3%A0%20ai%20titolari%20delle%20casse%E2%80%A6.md) | Ordinanza del DFE sull’indennità per il rischio di responsabilità ai titolari delle casse di disoccupazione |  | 2011-01-01 | 2011-01-01 ([RU 2010 5531](https://fedlex.data.admin.ch/eli/oc/2010/792)) |
 | [837.023.3](837.023.3%20Ordinanza%20concernente%20l%27indennizzo%20dei%20Cantoni%20per%20l%27esecuzione%20della%20legge%20sull%27assicurazione%E2%80%A6.md) | Ordinanza del 29 giugno 2001 concernente l'indennizzo dei Cantoni per l'esecuzione della legge sull'assicurazione contro la disoccupazione (Ordinanza sull'indennizzo delle spese d'esecuzione della LADI) |  | 2002-01-01 | 2002-01-01 ([RU 2001 2269](https://fedlex.data.admin.ch/eli/oc/2001/326)) |
 | [837.051](837.051%20Ordinanza%20concernente%20le%20aliquote%20di%20contribuzione%20all%27assicurazione%20contro%20la%20disoccupazione.md) | Ordinanza del 20 ottobre 2010 concernente le aliquote di contribuzione all'assicurazione contro la disoccupazione |  | 2011-01-01 | 2011-01-01 ([RU 2010 5247](https://fedlex.data.admin.ch/eli/oc/2010/752)) |
 | [837.056.2](837.056.2%20Ordinanza%20del%20DFE%20concernente%20le%20tariffe%20di%20rimborso%20delle%20spese%20causate%20dalla%20frequentazione%E2%80%A6.md) | Ordinanza del DFE concernente le tariffe di rimborso delle spese causate dalla frequentazione di corsi organizzati nell’ambito dell’assicurazione contro la disoccupazione |  | 2003-07-01 | 2003-07-01 ([RU 2003 1852](https://fedlex.data.admin.ch/eli/oc/2003/275)) |
