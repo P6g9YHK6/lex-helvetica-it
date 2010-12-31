@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -19,4 +19,5 @@
 | [320.075](320.075%20Tariffa%20delle%20procedure%20giudiziarie%20civili.md) | Tariffa delle procedure giudiziarie civili |  | 2002-08-13 | 2008-01-01 |
 | [320.100](320.100%20Legge%20d%27applicazione%20del%20Codice%20di%20diritto%20processuale%20civile%20svizzero%20%28LACPC%29.md) | Legge d'applicazione del Codice di diritto processuale civile svizzero | LACPC | 2008-01-01 | 2011-01-01 ([GR 2010-046](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2272/pdf_file)) |
 | [320.100](320.100%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20contro%20la%20concorrenza%20sleale%20%28OLCSI%29%20%281999%29.md) | Ordinanza d'esecuzione della legge federale contro la concorrenza sleale | OLCSI | 1999-10-05 | - |
+| [320.110](320.110%20Ordinanza%20della%20legge%20d%27applicazione%20del%20Codice%20di%20diritto%20processuale%20civile%20svizzero%20%28OLACPC%29.md) | Ordinanza della legge d'applicazione del Codice di diritto processuale civile svizzero | OLACPC | 2011-01-01 | 2011-01-01 ([GR 2010-056](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2305/pdf_file)) |
 | [320.400](320.400%20Concordato%20relativo%20all%27esenzione%20dall%27obbligo%20di%20prestar%20cauzione%20per%20le%20spese%20processuali.md) | Concordato relativo all'esenzione dall'obbligo di prestar cauzione per le spese processuali |  | 1904-03-23 | 1904-03-23 |
