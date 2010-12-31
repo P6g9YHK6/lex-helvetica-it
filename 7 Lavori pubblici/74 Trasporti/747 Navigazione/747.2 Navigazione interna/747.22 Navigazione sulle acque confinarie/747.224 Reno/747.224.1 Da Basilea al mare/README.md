@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -19,5 +19,4 @@
 | [747.224.131.2](747.224.131.2%20Regolamento%20per%20l%27ispezione%20dei%20battelli%20del%20Reno.md) | Regolamento per l'ispezione dei battelli del Reno |  | 1995-10-01 | 2006-10-01 ([RU 2006 3045](https://fedlex.data.admin.ch/eli/oc/2006/473)) |
 | [747.224.132](747.224.132%20Regolamento%20concernente%20il%20personale%20addetto%20alla%20sicurezza%20nella%20navigazione%20per%20passeggeri%20%28RSP%29.md) | Regolamento del 25 novembre 2004 concernente il personale addetto alla sicurezza nella navigazione per passeggeri (RSP) | RSP | 2006-01-01 | 2006-01-01 ([RU 2005 1829](https://fedlex.data.admin.ch/eli/oc/2005/303)) |
 | [747.224.132.1](747.224.132.1%20Ordinanza%20del%20DATEC%20sulla%20messa%20in%20vigore%20del%20regolamento%20concernente%20il%20personale%20addetto%20alla%E2%80%A6.md) | Ordinanza del DATEC del 14 febbraio 2005 sulla messa in vigore del regolamento concernente il personale addetto alla sicurezza nella navigazione per passeggeri |  | 2006-01-01 | 2008-01-01 ([RU 2007 7069](https://fedlex.data.admin.ch/eli/oc/2007/924)) |
-| [747.224.141](747.224.141%20Regolamento%20per%20il%20trasporto%20di%20materie%20pericolose%20sul%20Reno%20%28ADNR%29%20%282001%29.md) | Regolamento del 29 novembre 2001 per il trasporto di materie pericolose sul Reno (ADNR) | ADNR | 2003-01-01 | 2009-01-01 ([RU 2008 4031](https://fedlex.data.admin.ch/eli/oc/2008/549)) |
-| [747.224.141.1](747.224.141.1%20Ordinanza%20del%20DATEC%20sulla%20messa%20in%20vigore%20del%20regolamento%20per%20il%20trasporto%20di%20materie%20pericolose%E2%80%A6%20%28ADNR%29.md) | Ordinanza del DATEC del 26 settembre 2002 sulla messa in vigore del regolamento per il trasporto di materie pericolose sul Reno (ADNR) | ADNR | 2003-01-01 | 2009-01-01 ([RU 2008 5747](https://fedlex.data.admin.ch/eli/oc/2008/794)) |
+| [747.224.141](747.224.141%20Ordinanza%20del%20DATEC%20sulla%20messa%20in%20vigore%20dell%27Accordo%20europeo%20sul%20trasporto%20internazionale%20di%20merci%E2%80%A6.md) | Ordinanza del DATEC del 2 marzo 2010 sulla messa in vigore dell'Accordo europeo sul trasporto internazionale di merci pericolose per via navigabile interna |  | 2011-01-01 | 2011-01-01 ([RU 2010 1667](https://fedlex.data.admin.ch/eli/oc/2010/251)) |
