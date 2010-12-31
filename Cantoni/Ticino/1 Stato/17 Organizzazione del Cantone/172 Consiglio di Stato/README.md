@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.100](172.100%20Legge%20concernente%20le%20competenze%20organizzative%20del%20Consiglio%20di%20Stato%20e%20dei%20suoi%20dipartimenti.md) | Legge concernente le competenze organizzative del Consiglio di Stato e dei suoi dipartimenti |  | 2006-04-04 | 2009-07-01 |
+| [172.100](172.100%20Legge%20concernente%20le%20competenze%20organizzative%20del%20Consiglio%20di%20Stato%20e%20dei%20suoi%20dipartimenti.md) | Legge concernente le competenze organizzative del Consiglio di Stato e dei suoi dipartimenti |  | 2006-04-04 | 2011-01-01 |
 | [172.210](172.210%20Regolamento%20sull%E2%80%99organizzazione%20del%20Consiglio%20di%20Stato%20e%20dell%E2%80%99Amministrazione.md) | Regolamento sull’organizzazione del Consiglio di Stato e dell’Amministrazione |  | 2001-05-04 | 2001-05-04 |
 | [172.220](172.220%20Regolamento%20sulle%20deleghe%20di%20competenze%20decisionali.md) | Regolamento sulle deleghe di competenze decisionali |  | 2006-03-17 | 2010-07-04 |
 | [172.230](172.230%20Regolamento%20concernente%20il%20Servizio%20dei%20ricorsi%20del%20Consiglio%20di%20Stato%20ed%20i%20suoi%20rapporti%20con%E2%80%A6.md) | Regolamento concernente il Servizio dei ricorsi del Consiglio di Stato ed i suoi rapporti con il Collegio governativo e l’Amministrazione cantonale |  | 1992-07-01 | 2009-07-01 |
