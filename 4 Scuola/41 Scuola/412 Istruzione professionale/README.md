@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 142](https://img.shields.io/badge/Atti-142-A3261F)
+![Atti: 143](https://img.shields.io/badge/Atti-143-A3261F)
 
 ## Atti
 
@@ -141,6 +141,7 @@
 | [412.101.221.36](412.101.221.36%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Droghiera-Droghiere%20con%20attestato%20federale%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Droghiera/Droghiere con attestato federale di capacità (AFC) |  | 2011-01-01 | 2011-01-01 ([RU 2010 5377](https://fedlex.data.admin.ch/eli/oc/2010/758)) |
 | [412.101.221.37](412.101.221.37%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Aiuto%20muratrice-Aiuto%20muratore%20con%20certificato%E2%80%A6%20%28CFP%29.md) | Ordinanza sulla formazione professionale di base Aiuto muratrice/Aiuto muratore con certificato federale di formazione pratica (CFP) |  | 2011-01-01 | 2011-01-01 ([RU 2010 5379](https://fedlex.data.admin.ch/eli/oc/2010/759)) |
 | [412.101.221.38](412.101.221.38%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Fumista%20con%20attestato%20federale%20di%20capacit%C3%A0%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Fumista con attestato federale di capacità (AFC) |  | 2011-01-01 | 2011-01-01 ([RU 2010 5381](https://fedlex.data.admin.ch/eli/oc/2010/760)) |
+| [412.101.221.39](412.101.221.39%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Aiuto%20piastrellista%20con%20certificato%20federale%E2%80%A6%20%28CFP%29.md) | Ordinanza sulla formazione professionale di base Aiuto piastrellista con certificato federale di formazione pratica (CFP) |  | 2011-01-01 | 2011-01-01 ([RU 2010 5383](https://fedlex.data.admin.ch/eli/oc/2010/761)) |
 | [412.101.221.57](412.101.221.57%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alle%20cure%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 20 dicembre 2010 sulla formazione professionale di base Addetta alle cure sociosanitarie/Addetto alle cure sociosanitarie con certificato federale di formazione pratica (CFP) |  | 2010-08-01 | 2010-08-01 ([RU 2011 531](https://fedlex.data.admin.ch/eli/oc/2011/80)) |
 | [412.101.241](412.101.241%20Ordinanza%20dell%E2%80%99UFFT%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza dell’UFFT sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DFE%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29.md) | Ordinanza del DFE concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2005-04-01 | 2010-11-01 ([RU 2010 4555](https://fedlex.data.admin.ch/eli/oc/2010/653)) |
