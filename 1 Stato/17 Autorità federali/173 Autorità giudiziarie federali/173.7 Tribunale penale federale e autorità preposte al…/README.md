@@ -2,14 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [173.71](173.71%20Legge%20federale%20sull%27organizzazione%20delle%20autorit%C3%A0%20penali%20della%20Confederazione%20%28Legge%E2%80%A6.md) | Legge federale del 19 marzo 2010 sull'organizzazione delle autorità penali della Confederazione (Legge sull'organizzazione delle autorità penali, LOAP) | LOAP | 2011-01-01 | 2011-01-01 ([RU 2010 3267](https://fedlex.data.admin.ch/eli/oc/2010/444)) |
-| [173.710](173.710%20Regolamento%20del%20Tribunale%20penale%20federale.md) | Regolamento del 20 giugno 2006 del Tribunale penale federale |  | 2007-01-01 | 2008-01-01 ([RU 2008 2115](https://fedlex.data.admin.ch/eli/oc/2008/304)) |
 | [173.711.2](173.711.2%20Ordinanza%20dell%E2%80%99Assemblea%20federale%20concernente%20i%20rapporti%20di%20lavoro%E2%80%A6%20%28Ordinanza%20sui%20giudici%29.md) | Ordinanza dell’Assemblea federale concernente i rapporti di lavoro e la retribuzione dei giudici del Tribunale penale federale (Ordinanza sui giudici) |  | 2003-08-01 | 2010-04-01 ([RU 2010 1213](https://fedlex.data.admin.ch/eli/oc/2010/169)) |
 | [173.711.31](173.711.31%20Regolamento%20sulle%20ripetibili%20nei%20procedimenti%20davanti%20al%20Tribunale%20penale%20federale.md) | Regolamento del 26 settembre 2006 sulle ripetibili nei procedimenti davanti al Tribunale penale federale |  | 2007-01-01 | 2009-01-01 ([RU 2008 5959](https://fedlex.data.admin.ch/eli/oc/2008/822)) |
 | [173.711.32](173.711.32%20Regolamento%20sulle%20tasse%20di%20giustizia%20del%20Tribunale%20penale%20federale.md) | Regolamento dell' 11 febbraio 2004 sulle tasse di giustizia del Tribunale penale federale |  | 2004-04-01 | 2004-04-01 ([RU 2004 1585](https://fedlex.data.admin.ch/eli/oc/2004/189)) |
