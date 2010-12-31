@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [312.400](312.400%20Legge%20di%20applicazione%20e%20complemento%20della%20legge%20federale%20concernente%20l%E2%80%99aiuto%20alle%20vittime%E2%80%A6%20%28LAV%29.md) | Legge di applicazione e complemento della legge federale concernente l’aiuto alle vittime di reati | LAV | 1996-08-01 | 2008-10-01 |
+| [312.400](312.400%20Legge%20di%20applicazione%20e%20complemento%20della%20legge%20federale%20concernente%20l%E2%80%99aiuto%20alle%20vittime%E2%80%A6%20%28LAV%29.md) | Legge di applicazione e complemento della legge federale concernente l’aiuto alle vittime di reati | LAV | 1996-08-01 | 2011-01-01 |
 | [312.410](312.410%20Regolamento%20della%20Legge%20di%20applicazione%20e%20complemento%20della%20Legge%20federale%20concernente%E2%80%A6%20%28RLACLAV%29.md) | Regolamento della Legge di applicazione e complemento della Legge federale concernente l’aiuto alle vittime di reati | RLACLAV | 2002-03-15 | 2010-12-24 |
