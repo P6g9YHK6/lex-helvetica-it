@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
+![Atti: 35](https://img.shields.io/badge/Atti-35-A3261F)
 
 ## Atti
 
@@ -39,6 +39,7 @@
 | [817.064](817.064%20Ordinanza%20del%20DFI%20concernente%20le%20avvertenze%20combinate%20sui%20prodotti%20del%20tabacco.md) | Ordinanza del DFI del 10 dicembre 2007 concernente le avvertenze combinate sui prodotti del tabacco |  | 2008-01-01 | 2008-01-01 ([RU 2007 7111](https://fedlex.data.admin.ch/eli/oc/2007/930)) |
 | [817.190](817.190%20Ordinanza%20concernente%20la%20macellazione%20e%20il%20controllo%20delle%20carni%20%28OMCC%29.md) | Ordinanza del 23 novembre 2005 concernente la macellazione e il controllo delle carni (OMCC) | OMCC | 2006-01-01 | 2011-01-01 ([RU 2010 2313](https://fedlex.data.admin.ch/eli/oc/2010/333)) |
 | [817.190.1](817.190.1%20Ordinanza%20del%20DFE%20concernente%20l%E2%80%99igiene%20nella%20macellazione%20%28OIgM%29.md) | Ordinanza del DFE concernente l’igiene nella macellazione (OIgM) | OIgM | 2006-01-01 | 2009-01-01 ([RU 2008 5173](https://fedlex.data.admin.ch/eli/oc/2008/724)) |
+| [817.190.4](817.190.4%20Ordinanza%20del%20DFE%20sulla%20pesatura%20degli%20animali%20macellati%20%28OPeA%29.md) | Ordinanza del DFE sulla pesatura degli animali macellati (OPeA) | OPeA | 1995-07-01 | 2011-01-01 ([RU 2010 5511](https://fedlex.data.admin.ch/eli/oc/2010/788)) |
 | [817.45](817.45%20Ordinanza%20sul%20controllo%20delle%20derrate%20alimentari%20nell%27esercito%20%28OCDAE%29.md) | Ordinanza dell'8 dicembre 1997 sul controllo delle derrate alimentari nell'esercito (OCDAE) |  | 1998-01-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [817.451](817.451%20Ordinanza%20concernente%20il%20controllo%20autonomo%20delle%20derrate%20alimentari%20dell%27esercito%20e%20la%20sua%20verifica.md) | Ordinanza del 22 gennaio 1998 concernente il controllo autonomo delle derrate alimentari dell'esercito e la sua verifica |  | 1998-02-01 | 1998-02-01 ([RU 1998 748](https://fedlex.data.admin.ch/eli/oc/1998/748_748_748)) |
 | [817.49](817.49%20Ordinanza%20del%20DFI%20sui%20requisiti%20per%20micologi%20provvisti%20di%20attestato%20%28Ordinanza%20sui%20micologi%2C%20OCfung%29.md) | Ordinanza del DFI del 26 giugno 1995 sui requisiti per micologi provvisti di attestato (Ordinanza sui micologi) | OCfung | 1995-07-01 | 2006-01-01 ([RU 2005 6641](https://fedlex.data.admin.ch/eli/oc/2005/817)) |
