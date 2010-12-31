@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -19,6 +19,7 @@
 | [832.112.31](832.112.31%20Ordinanza%20del%20DFI%20sulle%20prestazioni%20dell%27assicurazione%20obbligatoria%E2%80%A6%20%28Ordinanza%20sulle%20prestazioni%2C%20OPre%29.md) | Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre) | OPre | 1996-01-01 | 2011-01-01 ([RU 2009 6849](https://fedlex.data.admin.ch/eli/oc/2009/837)) |
 | [832.112.4](832.112.4%20Ordinanza%20concernente%20il%20sussidio%20della%20Confederazione%20per%20la%20riduzione%20dei%20premi%E2%80%A6%20%28ORPM%29%20%282007%29.md) | Ordinanza del 7 novembre 2007 concernente il sussidio della Confederazione per la riduzione dei premi nell'assicurazione malattie (ORPM) | ORPM | 2008-01-01 | 2008-01-01 ([RU 2007 6071](https://fedlex.data.admin.ch/eli/oc/2007/805)) |
 | [832.112.5](832.112.5%20Ordinanza%20sulla%20riduzione%20dei%20premi%20nell%E2%80%99assicurazione%20malattie%20per%20beneficiari%20di%20rendite%E2%80%A6%20%28ORPMUE%29.md) | Ordinanza del 3 luglio 2001 sulla riduzione dei premi nell’assicurazione malattie per beneficiari di rendite residenti in uno Stato membro dell’Unione europea, in Islanda, in Norvegia o nel Regno Unito (ORPMUE) | ORPMUE | 2002-06-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
+| [832.112.51](832.112.51%20Ordinanza%20del%20DFI%20concernente%20gli%20indici%20del%20livello%20dei%20prezzi%20ed%20i%20premi%20medi%202011%20per%20il%20diritto%E2%80%A6%20%282010%29.md) | Ordinanza del DFI dell' 11 novembre 2010 concernente gli indici del livello dei prezzi ed i premi medi 2011 per il diritto alla riduzione dei premi nella Comunità europea, in Islanda e in Norvegia |  | 2011-01-01 | 2011-01-01 ([RU 2010 5847](https://fedlex.data.admin.ch/eli/oc/2010/832)) |
 | [832.112.51](832.112.51%20Ordinanza%20del%20DFI%20concernente%20gli%20indici%20del%20livello%20dei%20prezzi%20ed%20i%20premi%20minimi%202002%E2%80%A6%20%282002-493%29.md) | Ordinanza del DFI del 4 settembre 2002 concernente gli indici del livello dei prezzi ed i premi minimi 2002 per il diritto alla riduzione dei premi nella Comunità europea, in Islanda e in Norvegia |  | 2002-06-01 | 2002-06-01 ([RU 2002 3325](https://fedlex.data.admin.ch/eli/oc/2002/493)) |
 | [832.112.51](832.112.51%20Ordinanza%20del%20DFI%20concernente%20gli%20indici%20del%20livello%20dei%20prezzi%20ed%20i%20premi%20minimi%202003%E2%80%A6%20%282003-9%29.md) | Ordinanza del DFI del 16 dicembre 2002 concernente gli indici del livello dei prezzi ed i premi minimi 2003 per il diritto alla riduzione dei premi nella Comunità europea, in Islanda e in Norvegia |  | 2003-01-01 | 2003-01-01 ([RU 2003 125](https://fedlex.data.admin.ch/eli/oc/2003/9)) |
 | [832.112.51](832.112.51%20Ordinanza%20del%20DFI%20concernente%20gli%20indici%20del%20livello%20dei%20prezzi%20ed%20i%20premi%20minimi%202004%E2%80%A6%20%282003%29.md) | Ordinanza del DFI del 17 novembre 2003 concernente gli indici del livello dei prezzi ed i premi minimi 2004 per il diritto alla riduzione dei premi nella Comunità europea, in Islanda e in Norvegia |  | 2004-01-01 | 2004-01-01 ([RU 2003 4859](https://fedlex.data.admin.ch/eli/oc/2003/713)) |
