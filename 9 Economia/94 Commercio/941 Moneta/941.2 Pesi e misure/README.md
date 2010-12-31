@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [941.20](941.20%20Legge%20federale%20sulla%20metrologia.md) | Legge federale del 9 giugno 1977 sulla metrologia |  | 1978-01-01 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
+| [941.20](941.20%20Legge%20federale%20sulla%20metrologia.md) | Legge federale del 9 giugno 1977 sulla metrologia |  | 1978-01-01 | 2011-01-01 ([RU 2010 5003](https://fedlex.data.admin.ch/eli/oc/2010/708)) |
 | [941.201](941.201%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20della%20lunghezza%20%28OSML%29.md) | Ordinanza del DFGP del 19 marzo 2006 sugli strumenti di misurazione della lunghezza (OSML) | OSML | 2006-10-30 | 2006-10-30 ([RU 2006 1433](https://fedlex.data.admin.ch/eli/oc/2006/244)) |
 | [941.210](941.210%20Ordinanza%20sugli%20strumenti%20di%20misurazione%20%28OStrM%29.md) | Ordinanza del 15 febbraio 2006 sugli strumenti di misurazione (OStrM) | OStrM | 2006-10-30 | 2011-01-01 ([RU 2010 4489](https://fedlex.data.admin.ch/eli/oc/2010/635)) |
 | [941.210.1](941.210.1%20Ordinanza%20del%20DFGP%20concernente%20gli%20strumenti%20di%20misurazione%20del%20livello%20sonoro.md) | Ordinanza del DFGP del 24 settembre 2010 concernente gli strumenti di misurazione del livello sonoro |  | 2011-01-01 | 2011-01-01 ([RU 2010 4501](https://fedlex.data.admin.ch/eli/oc/2010/639)) |
