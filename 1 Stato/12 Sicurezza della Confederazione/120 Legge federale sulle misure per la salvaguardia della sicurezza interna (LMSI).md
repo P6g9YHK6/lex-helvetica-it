@@ -3,8 +3,8 @@ sr: "120"
 title: "Legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna (LMSI)"
 short: "LMSI"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20100101/it"
-version_date: "2010-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20110101/it"
+version_date: "2011-01-01"
 type: "Legge federale"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LMSI)
 
-del 21 marzo 1997 (Stato 1° gennaio 2010)
+del 21 marzo 1997 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -25,7 +25,7 @@ decreta:
 
 [^preamble-1]: RS 101
 [^preamble-2]: FF 1994 II 1004
-[^preamble-3]: Nuovo testo giusta il n. n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703 3709; FF 2005 5009).
+[^preamble-3]: Nuovo testo giusta il n. n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703; FF 2005 5009).
 
 ## Sezione 1: Scopo, compiti e limiti
 
@@ -50,9 +50,9 @@ La presente legge ha lo scopo di garantire i fondamenti democratici e costituzio
 - e. [^art_2compiti-2] la messa al sicuro, il sequestro e la confisca di materiale di propaganda con contenuti che incitano alla violenza;
 - f. [^art_2compiti-3] le misure atte a prevenire la violenza in occasione di manifestazioni sportive, secondo gli articoli 24*a* e 24*c*.
 
-[^art_2compiti-1]: Nuovo testo giusta il n. n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703 3709; FF 2005 5009).
-[^art_2compiti-2]: Introdotta dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703 3709; FF 2005 5009).
-[^art_2compiti-3]: Introdotta dal n. I della LF del 24 mar. 2006 (RU 2006 3703; FF 2005 5009). Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 5091 5092; FF 2007 5875).
+[^art_2compiti-1]: Nuovo testo giusta il n. n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703; FF 2005 5009).
+[^art_2compiti-2]: Introdotta dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703; FF 2005 5009).
+[^art_2compiti-3]: Introdotta dal n. I della LF del 24 mar. 2006 (RU 2006 3703; FF 2005 5009). Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 5091; FF 2007 5875).
 
 ### Art. 3 Limiti <a id="art-3"></a>
 
@@ -84,9 +84,9 @@ La presente legge ha lo scopo di garantire i fondamenti democratici e costituzio
 
 <sup>3</sup> Il SIC e fedpol adempiono i compiti federali definiti dalla presente legge, nella misura in cui non siano attribuiti ad altro organo.[^art_5adempimento-5]
 
-[^art_5adempimento-1]: Nuovo testo giusta il n. II 1 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RS 192.12).
+[^art_5adempimento-1]: Nuovo testo giusta il n. II 1 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
 [^art_5adempimento-2]: RS 192.12
-[^art_5adempimento-3]: Nuova espr. giusta il n. I 1 dell'O del 4 dic. 2009 sull’adeguamento di disposizioni legali in seguito all’istituzione del Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6921). Di detta modifica é stato tenuto conto in tutto il presente testo.
+[^art_5adempimento-3]: Nuova espr. giusta il n. I 1 dell'O del 4 dic. 2009 sull’adeguamento di disposizioni legali in seguito all’istituzione del Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6921). Di detta mod. é tenuto conto in tutto il presente testo.
 [^art_5adempimento-4]: Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 [^art_5adempimento-5]: Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 
@@ -122,7 +122,7 @@ La presente legge ha lo scopo di garantire i fondamenti democratici e costituzio
 
 ### Art. 9[^art_9-1] <a id="art-9"></a>
 
-[^art_9-1]: Abrogato dal n. II 1 dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941 5944; FF 2007 6027).
+[^art_9-1]: Abrogato dal n. II 1 dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
 
 ### Art. 10[^art_10obbligo-1] Obbligo d’informazione del SIC e di fedpol <a id="art-10"></a>
 
@@ -141,7 +141,7 @@ Il SIC e fedpol informano gli altri organi di sicurezza della Confederazione e i
 
 <sup>3</sup> Il DDPS sottopone la lista una volta all’anno all’approvazione del Consiglio federale e in seguito alla Delegazione delle commissioni della gestione per conoscenza.
 
-[^art_11mandati-1]: Nuova espressione giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). Di detta modifica è tenuto conto in tutto il presente testo.
+[^art_11mandati-1]: Nuova espr. giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). Di detta mod. è tenuto conto in tutto il presente testo.
 
 ### Art. 12 Obbligo d’informazione dei Cantoni <a id="art-12"></a>
 
@@ -165,7 +165,7 @@ I Cantoni informano spontaneamente il SIC quando vengono a conoscenza di minacce
 
 <sup>4</sup> Il Dipartimento preposto o il Consiglio federale dirime le contestazioni in seno all’Amministrazione federale; la Corte dei reclami penali del Tribunale penale federale dirime le contestazioni tra organi della Confederazione e dei Cantoni.[^art_13comunicazioni-1]
 
-[^art_13comunicazioni-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RS 173.71).
+[^art_13comunicazioni-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133; FF 2001 3764).
 
 ### Art. 13*a*[^art_13amessa-1] Messa al sicuro, sequestro e confisca di materiale di propaganda <a id="art-13a"></a>
 
@@ -182,7 +182,7 @@ I Cantoni informano spontaneamente il SIC quando vengono a conoscenza di minacce
 - a. ordinare la cancellazione del sito Internet in questione, se il materiale di propaganda si trova su un server svizzero;
 - b. raccomandare il blocco ai provider svizzeri, se il materiale di propaganda non si trova su un server svizzero.[^art_13amessa-5]
 
-[^art_13amessa-1]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703 3709; FF 2005 5009).
+[^art_13amessa-1]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703; FF 2005 5009).
 [^art_13amessa-2]: RS 172.021
 [^art_13amessa-3]: Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 [^art_13amessa-4]: Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
@@ -223,7 +223,7 @@ I Cantoni informano spontaneamente il SIC quando vengono a conoscenza di minacce
 - c. i dati raccolti in modo riconoscibile per le persone interessate.[^art_15trattamento-4]
 
 [^art_15trattamento-1]: Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^art_15trattamento-2]: Nuovo testo giusta il n. 1 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RS 361).
+[^art_15trattamento-2]: Nuovo testo giusta il n. II 1 dell'all. 1 del codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1°gen. 2011 (RU 2010 1881; FF 2006 989).
 [^art_15trattamento-3]: RS 311.0
 [^art_15trattamento-4]: Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 
@@ -261,7 +261,7 @@ I Cantoni informano spontaneamente il SIC quando vengono a conoscenza di minacce
 <sup>7</sup> …[^art_17comunicazione-2]
 
 [^art_17comunicazione-1]: RS 0.101
-[^art_17comunicazione-2]: Abrogato dal n. 1 dell’all. alla LF del 3 ott. 2008 sul servizio informazioni civile, con effetto dal 1° gen. 2010 (RS 121).
+[^art_17comunicazione-2]: Abrogato dal n. 1 dell’all. alla LF del 3 ott. 2008 sul servizio informazioni civile, con effetto dal 1° gen. 2010 (RU 2009 6565; FF 2008 3439 3457).
 
 ### Art. 18 Diritto d’essere informati <a id="art-18"></a>
 
@@ -275,14 +275,14 @@ I Cantoni informano spontaneamente il SIC quando vengono a conoscenza di minacce
 
 <sup>5</sup> Dopo la richiesta di informazioni, il SIC esamina, indipendentemente dalle scadenze fissate a tale scopo, se le informazioni esistenti siano ancora necessarie. Tutti i dati del sistema d’informazione non più necessari sono cancellati.
 
-<sup>6</sup> Le persone registrate che hanno presentato una richiesta d'informazioni saranno informate non appena gli interessi connessi al mantenimento della sicurezzza interna non esigano più il segreto, al più tardi alla scadenza dell'obbligo di conservare i dati, conformemente alla legge federale del 19 giugno 1992 sulla protezione dei dati, sempre che questo non determini un volume di lavoro eccessivo.
+<sup>6</sup> Le persone registrate che hanno presentato una richiesta d’informazioni saranno informate non appena gli interessi connessi al mantenimento della sicurezza interna non esigano più il segreto, al più tardi alla scadenza dell’obbligo di conservare i dati, conformemente alla legge sulla protezione dei dati, sempre che questo non determini un volume di lavoro eccessivo.
 
-[^art_18diritto-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RS 152.3).
+[^art_18diritto-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RU 2006 2319; FF 2003 1783).
 [^art_18diritto-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-[^art_18diritto-3]: Nuovo testo del secondo e del terzo per. giusta il n. 1 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+[^art_18diritto-3]: Nuovo testo del secondo e del terzo per. giusta il n. 1 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 [^art_18diritto-4]: RS 235.1
-[^art_18diritto-5]: Nuovo testo giusta il n. 1 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RS 152.3).
-[^art_18diritto-6]: Nuovo testo giusta il n. 1 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RS 152.3).
+[^art_18diritto-5]: Nuovo testo giusta il n. 1 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RU 2006 2319; FF 2003 1783).
+[^art_18diritto-6]: Nuovo testo giusta il n. 1 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RU 2006 2319; FF 2003 1783).
 
 ## Sezione 4: Controlli di sicurezza relativi alle persone
 
@@ -298,9 +298,12 @@ I Cantoni informano spontaneamente il SIC quando vengono a conoscenza di minacce
 
 <sup>2</sup> I Cantoni possono ugualmente introdurre un controllo di sicurezza per i loro agenti che cooperano direttamente a compiti della Confederazione secondo la presente legge. Essi possono richiedere la collaborazione del SIC.
 
-<sup>3</sup> Il controllo di sicurezza è effettuato prima dell’elezione alla carica o funzione o dell’attribuzione del mandato. La persona sottoposta al controllo deve essere consenziente. In casi speciali il Consiglio federale può prevedere la ripetizione periodica del controllo.
+<sup>3</sup> Il controllo di sicurezza è effettuato prima dell’elezione alla carica o funzione o dell’attribuzione del mandato. La persona sottoposta al controllo deve essere consenziente; rimane salvo l’articolo 113 capoverso 1 lettera d della legge militare del 3 febbraio 1995[^art_19cerchia-1]. In casi speciali il Consiglio federale può prevedere la ripetizione periodica del controllo.[^art_19cerchia-2]
 
 <sup>4</sup> Il Consiglio federale emana una lista degli uffici dell’Amministrazione federale e delle funzioni dell’esercito per i quali è necessario il controllo di sicurezza. I capi dei Dipartimenti e il cancelliere della Confederazione possono in casi eccezionali fare controllare le persone il cui ufficio o la cui funzione non figurano ancora nella lista, ma che rispondono alle esigenze secondo il capoverso 1.
+
+[^art_19cerchia-1]: RS 510.10
+[^art_19cerchia-2]: Nuovo testo giusta il n. 1 dell'all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011 (RU 2010 6015; FF 2009 5137).
 
 ### Art. 20 Contenuto del controllo di sicurezza <a id="art-20"></a>
 
@@ -328,8 +331,8 @@ I Cantoni informano spontaneamente il SIC quando vengono a conoscenza di minacce
 <sup>5</sup> Il Consiglio federale disciplina i dettagli del controllo di sicurezza, segnatamente i diritti di consultazione delle persone interessate e dell’autorità di nomina nonché la conservazione, l’ulteriore utilizzazione e la distruzione dei dati. …[^art_21esecuzione-3]
 
 [^art_21esecuzione-1]: RS 235.1
-[^art_21esecuzione-2]: Nuovo testo giusta il n. II 1 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
-[^art_21esecuzione-3]: Per. abrogato dal n. II 1 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+[^art_21esecuzione-2]: Nuovo testo giusta il n. II 1 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^art_21esecuzione-3]: Per. abrogato dal n. II 1 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 
 ## Sezione 5: Compiti relativi alla protezione di persone ed edifici
 
@@ -343,9 +346,9 @@ I Cantoni informano spontaneamente il SIC quando vengono a conoscenza di minacce
 
 <sup>4</sup> Il personale incaricato della protezione delle persone, delle autorità e degli edifici secondo la presente legge può applicare la coercizione di polizia e misure di polizia se il suo mandato lo richiede e per quanto i beni giuridici da proteggere lo giustifichino. La legge del 20 marzo 2008[^art_22principi-2] sulla coercizione è applicabile.[^art_22principi-3]
 
-[^art_22principi-1]: Nuova espressione giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). Di detta modifica è tenuto conto in tutto il presente testo.
+[^art_22principi-1]: Nuova espr. giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). Di detta mod. è tenuto conto in tutto il presente testo.
 [^art_22principi-2]: RS 364
-[^art_22principi-3]: Introdotto dal n. 1 dell’all. alla L del 20 marzo 2008 sulla coercizione, in vigore dal 1° gen. 2009 (RS 364).
+[^art_22principi-3]: Introdotto dal n. 1 dell’all. alla L del 20 marzo 2008 sulla coercizione, in vigore dal 1° gen. 2009 (RU 2008 5463; FF 2006 2327).
 
 ### Art. 23 Protezione delle autorità federali <a id="art-23"></a>
 
@@ -372,7 +375,7 @@ D’intesa con il fedpol, i Cantoni prendono sul loro territorio le misure neces
 
 ## Sezione 5*a*:[^sezione_5a_misure_contro_la_violenza_in_-1] Misure contro la violenza in occasione di manifestazioni sportive
 
-[^sezione_5a_misure_contro_la_violenza_in_-1]: Introdotta dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 RU 2006 3703 3709; FF 2005 5009).
+[^sezione_5a_misure_contro_la_violenza_in_-1]: Introdotta dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703; FF 2005 5009).
 
 ### Art. 24*a* Informazioni su atti violenti commessi in occasione di manifestazioni sportive <a id="art-24a"></a>
 
@@ -400,12 +403,12 @@ D’intesa con il fedpol, i Cantoni prendono sul loro territorio le misure neces
 
 <sup>10</sup> Il diritto di ottenere informazioni relative ai dati che figurano nel sistema d’informazione e il diritto di farli rettificare sono retti dagli articoli 5 e 8 della legge federale del 19 giugno 1992[^art_24ainformazioni-2] sulla protezione dei dati. Il fedpol comunica alla persona interessata la registrazione e la cancellazione dei dati che la riguardano nel sistema d’informazione.
 
-[^art_24ainformazioni-1]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 5091 5092; FF 2007 5875).
+[^art_24ainformazioni-1]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 5091; FF 2007 5875).
 [^art_24ainformazioni-2]: RS 235.1
 
 ### Art. 24*b*[^art_24b-1] <a id="art-24b"></a>
 
-[^art_24b-1]: Abrogato n. I della LF del 3 ott. 2008, con effetto dal 1° gen. 2010 (RU 2009 5091 5092; FF 2007 5875).
+[^art_24b-1]: Abrogato n. I della LF del 3 ott. 2008, con effetto dal 1° gen. 2010 (RU 2009 5091; FF 2007 5875).
 
 ### Art. 24*c* Divieto di recarsi in un Paese determinato <a id="art-24c"></a>
 
@@ -424,31 +427,31 @@ D’intesa con il fedpol, i Cantoni prendono sul loro territorio le misure neces
 
 <sup>6</sup> Il divieto è segnalato nel Sistema di ricerca informatizzato di polizia (RIPOL; art. 15 della LF del 13 giu. 2008[^art_24cdivieto-2] sui sistemi d’informazione di polizia della Confederazione).[^art_24cdivieto-3]
 
-[^art_24cdivieto-1]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 5091 5092; FF 2007 5875).
+[^art_24cdivieto-1]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 5091; FF 2007 5875).
 [^art_24cdivieto-2]: RS 361
-[^art_24cdivieto-3]: Nuovo testo giusta il n. 1 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RS 361).
+[^art_24cdivieto-3]: Nuovo testo giusta il n. 1 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
 
 ### Art. 24*d* e 24*e*[^art_24d-1] <a id="art-24d"></a> <a id="art-24e"></a>
 
-[^art_24d-1]: Abrogati dal n. I della LF del 3 ott. 2008, con effetto dal 1° gen. 2010 (RU 2009 5091 5092; FF 2007 5875).
+[^art_24d-1]: Abrogati dal n. I della LF del 3 ott. 2008, con effetto dal 1° gen. 2010 (RU 2009 5091; FF 2007 5875).
 
 ### Art. 24*f*[^art_2-1] Età minima <a id="art-24f"></a>
 
 Le misure secondo l’articolo 24*c* sono pronunciate solo contro persone che hanno compiuto i dodici anni.
 
-[^art_2-1]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 5091 5092; FF 2007 5875).
+[^art_2-1]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 5091; FF 2007 5875).
 
 ### Art. 24*g*[^art_24geffetto-1] Effetto sospensivo <a id="art-24g"></a>
 
 Il ricorso contro una decisione sulle misure secondo l’articolo 24*c* ha effetto sospensivo solo se non ne risulta pregiudicato lo scopo della misura e se l’autorità di ricorso o il giudice lo accorda espressamente in una decisione incidentale.
 
-[^art_24geffetto-1]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 5091 5092; FF 2007 5875).
+[^art_24geffetto-1]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 5091; FF 2007 5875).
 
 ## Sezione 6: Disposizioni organizzative
 
 ### Art. 24*h*[^art_24h-1] <a id="art-24h"></a>
 
-[^art_24h-1]: Abrogato n. I della LF del 3 ott. 2008, con effetto dal 1° gen. 2010 (RU 2009 5091 5092; FF 2007 5875).
+[^art_24h-1]: Abrogato n. I della LF del 3 ott. 2008, con effetto dal 1° gen. 2010 (RU 2009 5091; FF 2007 5875).
 
 ### Art. 25 Controllo parlamentare <a id="art-25"></a>
 
@@ -492,13 +495,9 @@ Il Consiglio federale è incaricato dell’esecuzione della presente legge. Esso
 
 ### Art. 31 Modifica del diritto vigente <a id="art-31"></a>
 
-La legge federale del 19 giugno 1992[^art_31modifica-1] sulla protezione dei dati è modificata come segue:
+…[^art_31modifica-1]
 
-Art. 24
-
-Abrogato
-
-[^art_31modifica-1]: RS 235.1
+[^art_31modifica-1]: La modifica può essere consultata alla RU 1998 1546.
 
 ### Art. 32 Referendum ed entrata in vigore <a id="art-32"></a>
 
@@ -508,4 +507,4 @@ Abrogato
 
 Data dell’entrata in vigore:[^art_32referendum-1] Sezione 4: 1o gennaio 1999 Rimanenti disposizioni: 1o luglio 1998
 
-[^art_32referendum-1]: DCF del 15 giu. 1998 (RU 1998 1558)
+[^art_32referendum-1]: DCF del 15 giu. 1998.
