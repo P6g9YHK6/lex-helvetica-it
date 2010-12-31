@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.221.122.3](0.221.122.3%20Convenzione%20europea%20sul%20computo%20dei%20termini%20%281972%29.md) | Convenzione europea del 16 maggio 1972 sul computo dei termini |  | 1983-04-28 | 2007-01-23 ([RU 2007 591](https://fedlex.data.admin.ch/eli/oc/2007/118)) |
+| [0.221.122.3](0.221.122.3%20Convenzione%20europea%20sul%20computo%20dei%20termini%20%281972%29.md) | Convenzione europea del 16 maggio 1972 sul computo dei termini |  | 1983-04-28 | 2011-01-01 ([RU 1981 217](https://fedlex.data.admin.ch/eli/oc/1981/217_217_217)) |
 | [0.221.211.1](0.221.211.1%20Convenzione%20delle%20Nazioni%20Unite%20sui%20contratti%20di%20compravendita%20internazionale%20di%20merci%20%281980%29.md) | Convenzione delle Nazioni Unite dell'11 aprile 1980 sui contratti di compravendita internazionale di merci |  | 1991-03-01 | 2009-03-04 ([RU 2009 1659](https://fedlex.data.admin.ch/eli/oc/2009/242)) |
 | [0.221.211.4](0.221.211.4%20Convenzione%20concernente%20la%20legge%20applicabile%20ai%20contratti%20di%20compravendita%20a%20carattere%E2%80%A6%20%281955%29.md) | Convenzione del 15 giugno 1955 concernente la legge applicabile ai contratti di compravendita a carattere internazionale di cose mobili corporee |  | 1972-10-27 | 2006-01-12 ([RU 1972 2086](https://fedlex.data.admin.ch/eli/oc/1972/1881_1905_2086)) |
 | [0.221.222.32](0.221.222.32%20Convenzione%20di%20Budapest%20concernente%20il%20contratto%20di%20trasporto%20di%20merci%20per%20navigazione%20interna%20%28CMNI%29.md) | Convenzione di Budapest del 22 giugno 2001 concernente il contratto di trasporto di merci per navigazione interna (CMNI) | CMNI | 2005-04-01 | 2008-10-01 ([RU 2008 4897](https://fedlex.data.admin.ch/eli/oc/2008/687)) |
