@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
 
 ## Atti
 
@@ -16,7 +16,6 @@
 | [172.220.111.310.2](172.220.111.310.2%20Ordinanza%20del%20DDPS%20concernente%20il%20personale%20militare%20%28OPers%20mil%29.md) | Ordinanza del DDPS del 9 dicembre 2003 concernente il personale militare (OPers mil) | OPers mil | 2004-01-01 | 2009-01-01 ([RU 2009 5171](https://fedlex.data.admin.ch/eli/oc/2009/604)) |
 | [172.220.111.341](172.220.111.341%20Ordinanza%20sull%27aumento%20reale%20dello%20stipendio%20del%20personale%20federale.md) | Ordinanza del 18 giugno 2008 sull'aumento reale dello stipendio del personale federale |  | 2008-07-01 | 2008-07-01 ([RU 2008 2919](https://fedlex.data.admin.ch/eli/oc/2008/402)) |
 | [172.220.111.342.1](172.220.111.342.1%20Ordinanza%20del%20DDPS%20sulle%20indennit%C3%A0%20per%20il%20servizio%20di%20volo%20e%20il%20servizio%20di%20lancio%20con%20il%20paracadute%E2%80%A6.md) | Ordinanza del DDPS del 15 maggio 2003 sulle indennità per il servizio di volo e il servizio di lancio con il paracadute del DDPS (Ordinanza sulle indennità di volo del DDPS) |  | 2003-06-01 | 2008-07-01 ([RU 2008 2741](https://fedlex.data.admin.ch/eli/oc/2008/383)) |
-| [172.220.111.342.2](172.220.111.342.2%20Ordinanza%20del%20DDPS%20concernente%20le%20misure%20salariali%20a%20favore%20del%20personale%20militare%20negli%20anni%E2%80%A6.md) | Ordinanza del DDPS dell' 11 novembre 2005 concernente le misure salariali a favore del personale militare negli anni 20062010 |  | 2006-01-01 | 2008-07-01 ([RU 2008 2743](https://fedlex.data.admin.ch/eli/oc/2008/384)) |
 | [172.220.111.342.3](172.220.111.342.3%20Ordinanza%20del%20DDPS%20sull%27indennizzo%20dei%20servizi%20pompieri%20di%20stabilimento%20degli%20impiegati%20del%20DDPS.md) | Ordinanza del DDPS del 5 settembre 2006 sull'indennizzo dei servizi pompieri di stabilimento degli impiegati del DDPS |  | 2006-10-01 | 2006-10-01 ([RU 2006 3855](https://fedlex.data.admin.ch/eli/oc/2006/574)) |
 | [172.220.111.343.1](172.220.111.343.1%20Ordinanza%20del%20DDPS%20sulla%20valutazione%20delle%20funzioni%20particolari%20nel%20DDPS%20%28Ordinanza%E2%80%A6.md) | Ordinanza del DDPS del 21 giugno 2005 sulla valutazione delle funzioni particolari nel DDPS (Ordinanza sulla valutazione delle funzioni nel DDPS) |  | 2005-07-01 | 2007-01-01 ([RU 2006 5275](https://fedlex.data.admin.ch/eli/oc/2006/798)) |
 | [172.220.111.343.2](172.220.111.343.2%20Ordinanza%20del%20DFI%20sulla%20valutazione%20delle%20funzioni%20speciali%20nel%20DFI%20%28Ordinanza%20del%20DFI%E2%80%A6.md) | Ordinanza del DFI del 28 marzo 2002 sulla valutazione delle funzioni speciali nel DFI (Ordinanza del DFI sulla valutazione delle funzioni) |  | 2002-04-01 | 2003-07-01 ([RU 2003 2128](https://fedlex.data.admin.ch/eli/oc/2003/312)) |
