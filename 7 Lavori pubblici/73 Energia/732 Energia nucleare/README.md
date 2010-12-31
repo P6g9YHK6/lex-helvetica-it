@@ -2,14 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [732.1](732.1%20Legge%20federale%20sull%27energia%20nucleare%20%28LENu%29.md) | Legge federale del 21 marzo 2003 sull'energia nucleare (LENu) | LENu | 2005-01-01 | 2009-01-01 ([RU 2007 5635](https://fedlex.data.admin.ch/eli/oc/2007/775)) |
-| [732.11](732.11%20Ordinanza%20sull%27energia%20nucleare%20%28OENu%29.md) | Ordinanza del 10 dicembre 2004 sull'energia nucleare (OENu) | OENu | 2005-02-01 | 2010-01-01 ([RU 2009 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)) |
+| [732.11](732.11%20Ordinanza%20sull%27energia%20nucleare%20%28OENu%29.md) | Ordinanza del 10 dicembre 2004 sull'energia nucleare (OENu) | OENu | 2005-02-01 | 2011-01-01 ([RU 2010 5191](https://fedlex.data.admin.ch/eli/oc/2010/748)) |
 | [732.112.1](732.112.1%20Ordinanza%20del%20DATEC%20sulle%20ipotesi%20di%20pericolo%20e%20le%20misure%20di%20sicurezza%20per%20impianti%20nucleari%E2%80%A6.md) | Ordinanza del DATEC del 16 aprile 2008 sulle ipotesi di pericolo e le misure di sicurezza per impianti nucleari e materiali nucleari |  | 2008-05-01 | 2008-05-01 ([RU 2008 1813](https://fedlex.data.admin.ch/eli/oc/2008/268)) |
 | [732.112.2](732.112.2%20Ordinanza%20del%20DATEC%20sulle%20ipotesi%20di%20pericolo%20e%20la%20valutazione%20della%20protezione%20contro%20gli%20incidenti%E2%80%A6.md) | Ordinanza del DATEC del 17 giugno 2009 sulle ipotesi di pericolo e la valutazione della protezione contro gli incidenti negli impianti nucleari |  | 2009-08-01 | 2009-08-01 ([RU 2009 3551](https://fedlex.data.admin.ch/eli/oc/2009/444)) |
 | [732.114.5](732.114.5%20Ordinanza%20del%20DATEC%20sulla%20metodica%20e%20le%20condizioni%20marginali%20per%20la%20verifica%20dei%20criteri%E2%80%A6.md) | Ordinanza del DATEC del 16 aprile 2008 sulla metodica e le condizioni marginali per la verifica dei criteri per la messa fuori servizio temporanea di centrali nucleari |  | 2008-05-01 | 2008-05-01 ([RU 2008 1817](https://fedlex.data.admin.ch/eli/oc/2008/269)) |
@@ -24,7 +24,6 @@
 | [732.21](732.21%20Ordinanza%20sull%27Ispettorato%20federale%20della%20sicurezza%20nucleare%20%28OIFSN%29.md) | Ordinanza del 12 novembre 2008 sull'Ispettorato federale della sicurezza nucleare (OIFSN) | OIFSN | 2009-01-01 | 2009-01-01 ([RU 2008 5747](https://fedlex.data.admin.ch/eli/oc/2008/794)) |
 | [732.221](732.221%20Regolamento%20del%20personale%20dell%27Ispettorato%20federale%E2%80%A6%20%28Regolamento%20del%20personale%20dell%27IFSN%29.md) | Regolamento del personale del 17 ottobre 2008 dell'Ispettorato federale della sicurezza nucleare (Regolamento del personale dell'IFSN) |  | 2009-01-01 | 2009-01-01 ([RU 2008 5785](https://fedlex.data.admin.ch/eli/oc/2008/795)) |
 | [732.222](732.222%20Ordinanza%20sugli%20emolumenti%20dell%27Ispettorato%20federale%20della%20sicurezza%E2%80%A6%20%28Ordinanza%20sugli%20emolumenti%20IFSN%29.md) | Ordinanza del 9 settembre 2008 sugli emolumenti dell'Ispettorato federale della sicurezza nucleare (Ordinanza sugli emolumenti IFSN) |  | 2009-01-01 | 2009-01-01 ([RU 2008 5797](https://fedlex.data.admin.ch/eli/oc/2008/796)) |
-| [732.33](732.33%20Ordinanza%20sulla%20protezione%20d%27emergenza%20in%20prossimit%C3%A0%20degli%20impianti%20nucleari.md) | Ordinanza del 28 novembre 1983 sulla protezione d'emergenza in prossimità degli impianti nucleari |  | 1984-01-01 | 2009-01-01 ([RU 2008 5747](https://fedlex.data.admin.ch/eli/oc/2008/794)) |
 | [732.44](732.44%20Legge%20federale%20sulla%20responsabilit%C3%A0%20civile%20in%20materia%20nucleare%20%28LRCN%29.md) | Legge federale del 18 marzo 1983 sulla responsabilità civile in materia nucleare (LRCN) | LRCN | 1984-01-01 | 2011-01-01 ([RU 2004 4719](https://fedlex.data.admin.ch/eli/oc/2004/723)) |
 | [732.441](732.441%20Ordinanza%20sulla%20responsabilit%C3%A0%20civile%20in%20materia%20nucleare%20%28ORCN%29.md) | Ordinanza del 5 dicembre 1983 sulla responsabilità civile in materia nucleare (ORCN) | ORCN | 1984-01-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [732.91](732.91%20Ordinanza%20sulle%20convenzioni%20aggiuntive%20all%27Accordo%20di%20garanzia%20conchiuso%20conformemente%20al%20Trattato%E2%80%A6.md) | Ordinanza del 23 agosto 1978 sulle convenzioni aggiuntive all'Accordo di garanzia conchiuso conformemente al Trattato di non proliferazione |  | 1978-10-01 | 1978-10-01 ([RU 1978 1698](https://fedlex.data.admin.ch/eli/oc/1978/1698_1698_1698)) |
