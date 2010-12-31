@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
+![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
 
 ## Atti
 
@@ -35,3 +35,4 @@
 | [5.1.8.4.9](5.1.8.4.9%20Regolamento%20concernente%20le%20tasse%20della%20Conferenza%20svizzera%20dei%20direttori%20cantonali%E2%80%A6%20%28Regolamento%20tasse%29.md) | Regolamento concernente le tasse della Conferenza svizzera dei direttori cantonali della pubblica educazione | Regolamento tasse | 2006-01-01 | 2010-09-30 |
 | [5.1.8.5](5.1.8.5%20Convenzione%20tra%20la%20Repubblica%20e%20Cantone%20del%20Ticino%20e%20il%20Conservatorio%20della%20Svizzera%20italiana%E2%80%A6.md) | Convenzione tra la Repubblica e Cantone del Ticino e il Conservatorio della Svizzera italiana concernente il sussidio cantonale alla sezione professionale dell’ Istituto |  | 2002-07-12 | 2002-07-12 |
 | [5.1.8.5.1](5.1.8.5.1%20Decreto%20legislativo%20concernente%20la%20modifica%20della%20convenzione%20di%20sussidio%20del%20Conservatorio%E2%80%A6.md) | Decreto legislativo concernente la modifica della convenzione di sussidio del Conservatorio della Svizzera italiana |  | 2002-07-12 | 2002-07-12 |
+| [5.1.8.6.1](5.1.8.6.1%20Decreto%20legislativo%20concernente%20la%20ratifica%20dell%E2%80%99Accordo%20intercantonale%20sulla%20collaborazione%20nel%E2%80%A6.md) | Decreto legislativo concernente la ratifica dell’Accordo intercantonale sulla collaborazione nel settore della pedagogia speciale |  | 2011-01-01 | 2011-01-01 |
