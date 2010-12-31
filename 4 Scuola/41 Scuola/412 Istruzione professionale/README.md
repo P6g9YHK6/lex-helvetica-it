@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 148](https://img.shields.io/badge/Atti-148-A3261F)
+![Atti: 149](https://img.shields.io/badge/Atti-149-A3261F)
 
 ## Atti
 
@@ -147,6 +147,7 @@
 | [412.101.221.41](412.101.221.41%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Operatrice%20per%20la%20pulizia%20ordinaria%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 15 settembre 2010 sulla formazione professionale di base Operatrice per la pulizia ordinaria e manutentiva/Operatore per la pulizia ordinaria e manutentiva con certificato federale di formazione pratica (CFP) |  | 2011-01-01 | 2011-01-01 ([RU 2010 5451](https://fedlex.data.admin.ch/eli/oc/2010/779)) |
 | [412.101.221.42](412.101.221.42%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Operatrice%20per%20la%20pulizia%20ordinaria%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 15 settembre 2010 sulla formazione professionale di base Operatrice per la pulizia ordinaria e manutentiva/Operatore per la pulizia ordinaria e manutentiva con attestato federale di capacità (AFC) |  | 2011-01-01 | 2011-01-01 ([RU 2010 5453](https://fedlex.data.admin.ch/eli/oc/2010/780)) |
 | [412.101.221.43](412.101.221.43%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Piastrellista%20con%20attestato%20federale%20di%20capacit%C3%A0%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Piastrellista con attestato federale di capacità (AFC) |  | 2011-01-01 | 2011-01-01 ([RU 2010 5387](https://fedlex.data.admin.ch/eli/oc/2010/763)) |
+| [412.101.221.44](412.101.221.44%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Calzolaia%20ortopedica-Calzolaio%20ortopedico%20con%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Calzolaia ortopedica/Calzolaio ortopedico con attestato federale di capacità (AFC) |  | 2011-01-01 | 2011-01-01 ([RU 2010 5455](https://fedlex.data.admin.ch/eli/oc/2010/781)) |
 | [412.101.221.57](412.101.221.57%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alle%20cure%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 20 dicembre 2010 sulla formazione professionale di base Addetta alle cure sociosanitarie/Addetto alle cure sociosanitarie con certificato federale di formazione pratica (CFP) |  | 2010-08-01 | 2010-08-01 ([RU 2011 531](https://fedlex.data.admin.ch/eli/oc/2011/80)) |
 | [412.101.241](412.101.241%20Ordinanza%20dell%E2%80%99UFFT%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza dell’UFFT sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DFE%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29.md) | Ordinanza del DFE concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2005-04-01 | 2010-11-01 ([RU 2010 4555](https://fedlex.data.admin.ch/eli/oc/2010/653)) |
