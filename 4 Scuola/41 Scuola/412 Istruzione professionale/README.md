@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 134](https://img.shields.io/badge/Atti-134-A3261F)
+![Atti: 135](https://img.shields.io/badge/Atti-135-A3261F)
 
 ## Atti
 
@@ -133,6 +133,7 @@
 | [412.101.221.27](412.101.221.27%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Ottico%20con%20attestato%20federale%E2%80%A6%20%28AFC%29%20%282010%29.md) | Ordinanza della SEFRI del 10 maggio 2010 sulla formazione professionale di base Ottico con attestato federale di capacità (AFC) |  | 2011-01-01 | 2011-01-01 ([RU 2010 2651](https://fedlex.data.admin.ch/eli/oc/2010/354)) |
 | [412.101.221.28](412.101.221.28%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Creatrice%20di%20tessuti-Creatore%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 26 maggio 2010 sulla formazione professionale di base Creatrice di tessuti/Creatore di tessuti con attestato federale di capacità (AFC) |  | 2011-01-01 | 2011-01-01 ([RU 2010 3441](https://fedlex.data.admin.ch/eli/oc/2010/481)) |
 | [412.101.221.29](412.101.221.29%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Ceramista%20con%20attestato%20federale%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 1° giugno 2010 sulla formazione professionale di base Ceramista con attestato federale di capacità (AFC) |  | 2011-01-01 | 2011-01-01 ([RU 2010 2953](https://fedlex.data.admin.ch/eli/oc/2010/391)) |
+| [412.101.221.31](412.101.221.31%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Cucitrice%20d%27interni-Cucitore%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 31 maggio 2010 sulla formazione professionale di base Cucitrice d'interni/Cucitore d'interni con certificato federale di formazione pratica (CFP) |  | 2011-01-01 | 2011-01-01 ([RU 2010 3625](https://fedlex.data.admin.ch/eli/oc/2010/527)) |
 | [412.101.221.57](412.101.221.57%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alle%20cure%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 20 dicembre 2010 sulla formazione professionale di base Addetta alle cure sociosanitarie/Addetto alle cure sociosanitarie con certificato federale di formazione pratica (CFP) |  | 2010-08-01 | 2010-08-01 ([RU 2011 531](https://fedlex.data.admin.ch/eli/oc/2011/80)) |
 | [412.101.241](412.101.241%20Ordinanza%20della%20SEFRI%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6%20%282006%29.md) | Ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DEFR%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29%20%282005%29.md) | Ordinanza del DEFR dell' 11 marzo 2005 concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2005-04-01 | 2010-11-01 ([RU 2010 4555](https://fedlex.data.admin.ch/eli/oc/2010/653)) |
