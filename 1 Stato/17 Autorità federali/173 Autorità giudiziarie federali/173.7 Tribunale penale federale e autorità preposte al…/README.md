@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -18,3 +18,4 @@
 | [173.712.24](173.712.24%20Ordinanza%20dell%27Assemblea%20federale%20sull%27organizzazione%20e%20i%20compiti%20dell%27autorit%C3%A0%20di%20vigilanza%E2%80%A6.md) | Ordinanza dell'Assemblea federale del 1° ottobre 2010 sull'organizzazione e i compiti dell'autorità di vigilanza sul Ministero pubblico della Confederazione |  | 2011-01-01 | 2011-01-01 ([RU 2010 4549](https://fedlex.data.admin.ch/eli/oc/2010/652)) |
 | [173.712.243](173.712.243%20Regolamento%20dell%27autorit%C3%A0%20di%20vigilanza%20sul%20Ministero%20pubblico%20della%20Confederazione.md) | Regolamento del 4 novembre 2010 dell'autorità di vigilanza sul Ministero pubblico della Confederazione |  | 2011-01-01 | 2011-01-01 ([RU 2010 5801](https://fedlex.data.admin.ch/eli/oc/2010/823)) |
 | [173.713.1](173.713.1%20Regolamento%20sui%20giudici%20istruttori%20federali.md) | Regolamento del 25 maggio 2004 sui giudici istruttori federali |  | 2004-08-01 | 2004-08-01 ([RU 2004 3305](https://fedlex.data.admin.ch/eli/oc/2004/428)) |
+| [173.713.151](173.713.151%20Regolamento%20del%20Tribunale%20penale%20federale%20sulle%20occupazioni%20accessorie%20e%20le%20cariche%20pubbliche%E2%80%A6.md) | Regolamento del Tribunale penale federale del 28 settembre 2010 sulle occupazioni accessorie e le cariche pubbliche dei suoi membri (Regolamento del Tribunale penale federale sulle occupazioni accessorie, ROATPF) | ROATPF | 2011-01-01 | 2011-01-01 ([RU 2010 5805](https://fedlex.data.admin.ch/eli/oc/2010/824)) |
