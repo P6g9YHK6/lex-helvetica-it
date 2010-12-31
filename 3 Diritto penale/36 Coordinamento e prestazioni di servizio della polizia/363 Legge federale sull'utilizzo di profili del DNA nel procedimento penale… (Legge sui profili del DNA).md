@@ -2,8 +2,8 @@
 sr: "363"
 title: "Legge federale del 20 giugno 2003 sull'utilizzo di profili del DNA nel procedimento penale e per l'identificazione di persone sconosciute o scomparse (Legge sui profili del DNA)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2004/811/20050101/it"
-version_date: "2005-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2004/811/20110101/it"
+version_date: "2011-01-01"
 type: "Legge federale"
 adopted: "2003-06-20"
 in_force_since: "2005-01-01"
@@ -14,7 +14,7 @@ source_format: "pdf-a"
 
 ## (Legge sui profili del DNA)
 
-del 20 giugno 2003 (Stato 28  dicembre 2004)
+del 20 giugno 2003 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -29,10 +29,11 @@ decreta:
 
 ### Art. 1 Oggetto e scopo <a id="art-1"></a>
 
-<sup>1</sup> La presente legge determina a quali condizioni profili del DNA:
+<sup>1</sup> La presente legge disciplina:
 
-- a. possono essere utilizzati nel procedimento penale;
-- b. possono essere trattati in un sistema d’informazione della Confederazione.
+- a. l’utilizzazione di profili del DNA nel procedimento penale;
+- b. il trattamento di profili del DNA in un sistema d’informazione della Confederazione;
+- c. l’identificazione al di fuori del procedimento penale, mediante il confronto di profili del DNA, di persone sconosciute, scomparse o decedute.[^art_1-1]
 
 <sup>2</sup> La presente legge ha in particolare lo scopo di accrescere l’efficacia del perseguimento penale; tale maggior efficacia va in particolare raggiunta facendo sì che:
 
@@ -41,7 +42,19 @@ decreta:
 - 3. si agevoli l’assunzione delle prove;
 - b. i profili del DNA possano essere confrontati nell’ambito dell’assistenza giudiziaria e dell’assistenza amministrativa in materia di polizia.
 
-<sup>3</sup> La presente legge disciplina inoltre l’identificazione al di fuori del procedimento penale, mediante il confronto di profili del DNA, di persone sconosciute, scomparse o decedute.
+<sup>3</sup> …[^art_1-2]
+
+[^art_1-1]: Nuovo testo giusta il n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_1-2]: Abrogato dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, con effetto dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+
+### Art. 1a[^art_1a-1] <a id="art-1a"></a>
+
+Campo d’applicazione
+
+Le disposizioni della sezione 2 della presente legge concernenti il procedimento penale non sono applicabili laddove il perseguimento o il giudizio di un reato sia disciplinato dal Codice di procedura penale del 5 ottobre 2007[^art_1a-2].
+
+[^art_1a-1]: Introdotto dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_1a-2]: RS 312.0; 
 
 ### Art. 2 Profilo del DNA e uso previsto <a id="art-2"></a>
 
@@ -72,9 +85,14 @@ Un profilo del DNA può essere allestito a partire da materiale biologico pertin
 
 Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’allestimento di un profilo del DNA si può prelevare un campione su persone:
 
-- a. che sono state condannate a una pena detentiva superiore a un anno per aver commesso intenzionalmente un crimine;
+- a.[^art_5-1] che sono state condannate a una pena detentiva o a una privazione della libertà superiore a un anno per aver commesso intenzionalmente un crimine;
 - b. che sono state condannate per un crimine o delitto intenzionale contro la vita o l’integrità della persona o contro l’integrità sessuale; oppure
-- c. nei cui confronti è stata ordinata una misura o l’internamento.
+- c.[^art_5-2] nei cui confronti sono stati ordinati una misura terapeutica (art. 59–63 CP[^art_5-3], l’internamento (art. 64 CP) o un collocamento (art. 15 della L del 20 giu. 2003[^art_5-4] sul diritto penale minorile, DPMin).
+
+[^art_5-1]: Nuovo testo giusta il n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_5-2]: Nuovo testo giusta il n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_5-3]: RS 311.0 
+[^art_5-4]: RS 311.1 
 
 ### Art. 6 Identificazione al di fuori del procedimento penale <a id="art-6"></a>
 
@@ -142,7 +160,8 @@ Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’all
 
 <sup>1</sup> Nel sistema d’informazione sono registrati i profili del DNA concernenti:
 
-- a. persone sospettate di essere gli autori di crimini o delitti oppure di avervi partecipato (art. 3); b. persone condannate (art. 5);
+- a. persone sospettate di essere gli autori di crimini o delitti oppure di avervi partecipato (art. 3);
+- b. persone condannate (art. 5);
 - c. tracce e persone defunte (art. 4).
 
 <sup>2</sup> Nel sistema d’informazione sono inoltre registrati i profili del DNA di:
@@ -204,11 +223,15 @@ Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’all
 <sup>1</sup> L’Ufficio federale cancella i profili del DNA di persone allestiti giusta gli articoli 3 e 5:
 
 - a. non appena, nel corso del procedimento, si è potuto scagionare la persona implicata;
-- b. dopo la morte della persona implicata;
-- c. non appena il procedimento in corso si è concluso con una sentenza d’assoluzione passata in giudicato;
+- b. dopo la morte della persona implicata; c. non appena il procedimento in corso si è concluso con una sentenza d’assoluzione passata in giudicato;
 - d. un anno dopo l’abbandono definitivo del procedimento;
-- e. cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale della pena;
-- f. cinque anni dopo il pagamento di una pena pecuniaria o dopo la fine di un lavoro di pubblica utilità.
+- e.[^art_16-1] cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale totale o parziale della pena;
+- f.[^art_16-2] cinque anni dopo il pagamento di una pena pecuniaria, dopo la fine di un lavoro di pubblica utilità o dopo l’esecuzione di una corrispondente pena da commutazione;
+- g.[^art_16-3] cinque anni dopo un’ammonizione, dopo il pagamento di una multa o dopo la fine di una prestazione personale ai sensi degli articoli 22–24 DPMin[^art_16-4];
+- h.[^art_16-5] cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale di una multa, di una prestazione personale o di una privazione della libertà ai sensi dell’articolo 35 DPMin;
+- i.[^art_16-6] cinque anni dopo l’esecuzione di una misura protettiva ai sensi degli articoli 12–14 DPMin;
+- j.[^art_16-7] dieci anni dopo l’esecuzione di una privazione della libertà ai sensi dell’articolo 25 DPMin;
+- k.[^art_16-8] dieci anni dopo la fine dell’esecuzione di un collocamento ai sensi dell’articolo 15 DPMin.
 
 <sup>2</sup> Nei casi di cui al capoverso 1 lettere c e d, il profilo del DNA non viene cancellato se l’assoluzione o l’abbandono del procedimento sono avvenuti per non imputabilità dell’autore.
 
@@ -216,11 +239,22 @@ Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’all
 
 <sup>4</sup> In caso di esecuzione di una pena detentiva, di internamento o di misure terapeutiche, l’Ufficio federale cancella il profilo del DNA 20 anni dopo la liberazione dalla pena detentiva o dall’internamento o dopo l’esecuzione della misura.
 
+[^art_16-1]: Nuovo testo giusta il n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_16-2]: Nuovo testo giusta il n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_16-3]: Introdotta dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_16-4]: RS 311.1 
+[^art_16-5]: Introdotta dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_16-6]: Introdotta dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_16-7]: Introdotta dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_16-8]: Introdotta dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+
 ### Art. 17 Cancellazioni subordinate a consenso <a id="art-17"></a>
 
-<sup>1</sup> Nei casi di cui all’articolo 16 capoversi 1, lettere e ed f, e 4, l’Ufficio federale chiede il consenso dell’autorità giudiziaria competente. Questa può negare il consenso se sussiste il sospetto concreto di un crimine o delitto non caduto in prescrizione o si teme una recidiva.
+<sup>1</sup> Nei casi di cui all’articolo 16 capoversi 1 lettere e–k e 4, l’Ufficio federale chiede il consenso dell’autorità giudiziaria competente.[^art_17-1] Questa può negare il consenso se sussiste il sospetto concreto di un crimine o delitto non caduto in prescrizione o si teme una recidiva.
 
 <sup>2</sup> Si può prescindere dal chiedere il consenso a un’autorità estera.
+
+[^art_17-1]: Nuovo testo giusta il n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
 
 ### Art. 18 <a id="art-18"></a>
 
@@ -268,10 +302,10 @@ Il Consiglio federale emana le disposizioni d’esecuzione; vi disciplina in par
 
 <sup>2</sup> Il riconoscimento provvisorio dei laboratori secondo l’articolo 20 dell’ordinanza SIDNA permane valido per due anni dopo l’entrata in vigore della presente legge.
 
-<sup>3</sup> Nei confronti di persone che, prima dell’entrata in vigore della presente legge, sono state condannate senza condizionale a una pena detentiva superiore a un anno o contro le quali è stata ordinata una misura privativa della libertà secondo gli articoli 42, 43 o 100<sup>bis</sup> CP[^art_23-2], può essere prelevato un campione, nonché allestito e registrato nel sistema d’informazione un profilo del DNA, fintanto che dura la pena o la misura, ma comunque non oltre un anno dopo l’entrata in vigore della presente legge.
+<sup>3</sup> Nei confronti di persone che, prima dell’entrata in vigore della presente legge, sono state condannate senza condizionale a una pena detentiva superiore a un anno o contro le quali è stata ordinata una misura privativa della libertà secondo gli articoli secondo gli articoli 59, 61 o 64 CP[^art_23-2], può essere prelevato un campione, nonché allestito e registrato nel sistema d’informazione un profilo del DNA, fintanto che dura la pena o la misura, ma comunque non oltre un anno dopo l’entrata in vigore della presente legge.
 
 [^art_23-1]: RS 361.1 
-[^art_23-2]: RS 311.0; con l’entrata in vigore della mod. del 13 dic. 2002 del CP (FF 2002 7351) l’espr. «secondo gli articoli 42, 43 o 100bis» sarà sostituita da «secondo gli articoli 59, 61 o 64». 
+[^art_23-2]: RS 311.0 
 
 ### Art. 24 Referendum ed entrata in vigore <a id="art-24"></a>
 
