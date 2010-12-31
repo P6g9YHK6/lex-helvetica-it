@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [172.327.1](172.327.1%20Ordinanza%20concernente%20la%20commissione%20di%20conciliazione%20secondo%20la%20legge%20sulla%20parit%C3%A0%20dei%20sessi.md) | Ordinanza del 10 dicembre 2004 concernente la commissione di conciliazione secondo la legge sulla parità dei sessi |  | 2005-03-01 | 2005-03-01 ([RU 2005 1025](https://fedlex.data.admin.ch/eli/oc/2005/124)) |
 | [172.327.4](172.327.4%20Ordinanza%20del%20DFI%20concernente%20la%20Commissione%20federale%20dello%20sport.md) | Ordinanza del DFI del 13 novembre 1996 concernente la Commissione federale dello sport |  | 1997-01-01 | 2001-01-01 ([RU 2000 2962](https://fedlex.data.admin.ch/eli/oc/2000/531)) |
+| [172.327.7](172.327.7%20Ordinanza%20del%20DFE%20sull%E2%80%99indennit%C3%A0%20dei%20membri%20della%20CTI.md) | Ordinanza del DFE sull’indennità dei membri della CTI |  | 2011-01-01 | 2011-01-01 ([RU 2010 5989](https://fedlex.data.admin.ch/eli/oc/2010/860)) |
 | [172.327.9](172.327.9%20Ordinanza%20relativa%20alla%20Commissione%20per%20la%20politica%20economica.md) | Ordinanza del 9 dicembre 2005 relativa alla Commissione per la politica economica |  | 2006-01-15 | 2006-01-15 ([RU 2006 1](https://fedlex.data.admin.ch/eli/oc/2006/1)) |
