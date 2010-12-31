@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [414.131.1](414.131.1%20Ordinanza%20concernente%20l%27Accademia%20militare%20presso%20il%20Politecnico%20federale%20di%20Zurigo%20%28OACMIL%29.md) | Ordinanza del 24 settembre 2004 concernente l'Accademia militare presso il Politecnico federale di Zurigo (OACMIL) | OACMIL | 2004-10-01 | 2007-01-01 ([RU 2006 5337](https://fedlex.data.admin.ch/eli/oc/2006/809)) |
 | [414.131.51](414.131.51%20Ordinanza%20concernente%20l%27ammissione%20ai%20cicli%20di%20studi%20non%20articolati%20del%20Politecnico%20federale%E2%80%A6.md) | Ordinanza del 24 marzo 1998 concernente l'ammissione ai cicli di studi non articolati del Politecnico federale di Zurigo (Ordinanza di ammissione ai cicli di studi non articolati del PFZ) |  | 1998-04-01 | 2003-01-01 ([RU 2000 2193](https://fedlex.data.admin.ch/eli/oc/2000/340)) |
+| [414.131.52](414.131.52%20Ordinanza%20del%20PF%20di%20Zurigo%20sull%27ammissione%20agli%20studi%20del%20PF%20di%20Zurigo%20%28Ordinanza%20sull%27ammissione%20al%E2%80%A6.md) | Ordinanza del PF di Zurigo del 30 novembre 2010 sull'ammissione agli studi del PF di Zurigo (Ordinanza sull'ammissione al PF di Zurigo) |  | 2011-01-01 | 2011-01-01 ([RU 2011 1641](https://fedlex.data.admin.ch/eli/oc/2011/249)) |
 | [414.131.7](414.131.7%20Ordinanza%20del%20Consiglio%20dei%20PF%20sulle%20tasse%20riscosse%20nel%E2%80%A6%20%28Ordinanza%20sulle%20tasse%20nel%20settore%20dei%20PF%29.md) | Ordinanza del Consiglio dei PF del 31 maggio 1995 sulle tasse riscosse nel settore dei Politecnici federali (Ordinanza sulle tasse nel settore dei PF) |  | 1995-10-01 | 2008-08-01 ([RU 2008 2263](https://fedlex.data.admin.ch/eli/oc/2008/326)) |
 | [414.132.1](414.132.1%20Ordinanza%20generale%20relativa%20al%20sistema%20d%27esami%20presso%20il%20Politecnico%20federale%20di%20Zurigo%20%28OGEs%20PFZ%29.md) | Ordinanza generale dell'8 ottobre 1996 relativa al sistema d'esami presso il Politecnico federale di Zurigo (OGEs PFZ) | OGEs PFZ | 1996-10-21 | 2009-02-01 ([RU 2009 3135](https://fedlex.data.admin.ch/eli/oc/2009/384)) |
 | [414.132.2](414.132.2%20Ordinanza%20sulla%20verifica%20degli%20studi%20che%20portano%20al%20bachelor%20e%20al%20master%20presso%20il%20Politecnico%E2%80%A6.md) | Ordinanza del 14 giugno 2004 sulla verifica degli studi che portano al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla verifica degli studi al PFL) |  | 2004-10-18 | 2008-09-01 ([RU 2008 3721](https://fedlex.data.admin.ch/eli/oc/2008/495)) |
