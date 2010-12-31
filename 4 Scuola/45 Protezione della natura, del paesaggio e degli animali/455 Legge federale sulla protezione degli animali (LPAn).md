@@ -3,8 +3,8 @@ sr: "455"
 title: "Legge federale del 16 dicembre 2005 sulla protezione degli animali (LPAn)"
 short: "LPAn"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20080901/it"
-version_date: "2008-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20110101/it"
+version_date: "2011-01-01"
 type: "Legge federale"
 adopted: "2005-12-16"
 in_force_since: "2008-09-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LPAn)
 
-del 16 dicembre 2005 (Stato 1° settembre 2008)
+del 16 dicembre 2005 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -243,7 +243,7 @@ Gli esperimenti che provocano all’animale dolori, sofferenze o lesioni, lo pon
 
 ## Capitolo 5: Disposizioni penali[^capitolo_5_disposizioni_penali9-1]
 
-[^capitolo_5_disposizioni_penali9-1]: Le pene devono essere interpretate in applicazione dell’art. 333 cpv. 2–5 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459). 
+[^capitolo_5_disposizioni_penali9-1]: Le pene devono essere interpretate in applicazione dell’art. 333 cpv. 2–5 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669). 
 
 ### Art. 26 Maltrattamento di animali <a id="art-26"></a>
 
@@ -296,13 +296,13 @@ L’articolo 6 della legge federale del 22 marzo 1974[^art_30-1] sul diritto pen
 
 ### Art. 31 Azione penale <a id="art-31"></a>
 
-<sup>1</sup> L’azione penale e il giudizio dei reati incombono ai Cantoni. L’autorità federale competente può promuovere un’azione d’ufficio ai sensi dell’articolo 258 della legge federale del 15 giugno 1934[^art_31-1] sulla procedura penale.
+<sup>1</sup> L’azione penale e il giudizio dei reati incombono ai Cantoni. ...[^art_31-1]
 
 <sup>2</sup> L’autorità federale competente persegue e giudica le infrazioni di cui all’articolo 27. Se vi è simultaneamente un’infrazione alla legge federale del 18 marzo 2005[^art_31-2] sulle dogane, l’inchiesta è condotta dall’Amministrazione federale delle dogane, che emana pure il decreto penale.
 
 <sup>3</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 2 e un’infrazione perseguibile dall’autorità federale secondo la legge federale del 18 marzo 2005 sulle dogane, la legge federale del 9 ottobre 1992[^art_31-3] sulle derrate alimentari, la legge federale del 1° luglio 1966[^art_31-4] sulle epizoozie, la legge federale del 20 giugno 1986[^art_31-5] sulla caccia o la legge federale del 21 giugno 1991[^art_31-6] sulla pesca, è applicata la pena prevista per l’infrazione più grave; questa pena può essere aumentata in misura adeguata.
 
-[^art_31-1]: RS 312.0 
+[^art_31-1]: Per. abrogato dal n. II 12 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità penali, con effetto dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093). 
 [^art_31-2]: RS 631.0 
 [^art_31-3]: RS 817.0 
 [^art_31-4]: RS 916.40 
@@ -387,7 +387,7 @@ L’alta vigilanza della Confederazione sull’esecuzione della presente legge d
 
 La legge del 9 marzo 1978[^art_43-1] sulla protezione degli animali è abrogata.
 
-[^art_43-1]: [RU 1981 562 1064, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 allegato n. 3, 2006 2197 allegato n. 45] 
+[^art_43-1]: [RU 1981 562 1064, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 all. n. 3, 2006 2197 all. n. 45] 
 
 ### Art. 44 Disposizione transitoria dell’articolo 16 <a id="art-44"></a>
 

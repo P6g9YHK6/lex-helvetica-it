@@ -3,8 +3,8 @@ sr: "364"
 title: "Legge federale del 20 marzo 2008 sulla coercizione di polizia e le misure di polizia negli ambiti di competenza della Confederazione (Legge sulla coercizione, LCoe)"
 short: "LCoe"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20090101/it"
-version_date: "2009-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20110101/it"
+version_date: "2011-01-01"
 type: "Legge federale"
 adopted: "2008-03-20"
 in_force_since: "2009-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sulla coercizione, LCoe)
 
-del 20 marzo 2008 (Stato 1° gennaio 2009)
+del 20 marzo 2008 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -38,11 +38,13 @@ La presente legge disciplina i principi della coercizione di polizia e delle mis
 
 - a. a tutte le autorità federali che nell’adempimento dei loro compiti devono far ricorso alla coercizione di polizia o a misure di polizia;
 - b. a tutte le autorità cantonali che nell’ambito della legislazione sugli stranieri e sull’asilo devono far ricorso alla coercizione di polizia o a misure di polizia;
-- c. a tutte le autorità cantonali che, in collaborazione con gli organi di polizia della Confederazione, adempiono compiti della polizia giudiziaria della Confederazione;
+- c.[^art_2-1] a tutte le autorità cantonali che, in collaborazione con le autorità penali della Confederazione, adempiono compiti di polizia nell’ambito della giurisdizione federale;
 - d. a tutte le autorità cantonali che su mandato di un’autorità federale effettuano trasporti di persone sottoposte a restrizioni della libertà;
 - e. ai privati di cui queste autorità si avvalgono per l’adempimento dei loro compiti.
 
 <sup>2</sup> La presente legge si applica all’esercito solo per quanto presti servizio d’appoggio in Svizzera a favore delle autorità civili della Confederazione.
+
+[^art_2-1]: Nuovo testo giusta il n. II 11 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093). 
 
 ### Art. 3 Rapporto con il diritto procedurale federale <a id="art-3"></a>
 
@@ -294,52 +296,6 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 Le leggi federali qui appresso sono modificate come segue:
 
-### 1. Legge federale del 21 marzo 1997[^1_legge_federale_del_21_marzo_19976_sull-1] sulle misure per la salvaguardia
+…[^modifica_del_diritto_vigente-1]
 
-[^1_legge_federale_del_21_marzo_19976_sull-1]: RS 120. La modifica qui appresso é inserita nella LF menzionata. 
-
-## della sicurezza interna
-
-Art. 22 cpv. 4
-
-…
-
-### 2. Legge federale del 16 dicembre 2005[^2_legge_federale_del_16_dicembre_20057_s-1] sugli stranieri
-
-Art. 98a
-
-…
-
-[^2_legge_federale_del_16_dicembre_20057_s-1]: RS 142.20. La modifica qui appresso é inserita nella LF menzionata. 
-
-### 3. Legge federale del 15 giugno 1934[^3_legge_federale_del_15_giugno_19348_sul-1] sulla procedura penale
-
-Art. 103 cpv. 3
-
-…
-
-[^3_legge_federale_del_15_giugno_19348_sul-1]: RS 312.0. La modifica qui appresso é inserita nella LF menzionata. 
-
-### 4. Legge militare del 3 febbraio 1995[^4_legge_militare_del_3_febbraio_19959-1]
-
-Art. 92 cpv. 3<sup>bis</sup>
-
-…
-
-[^4_legge_militare_del_3_febbraio_19959-1]: RS 510.10. La modifica qui appresso é inserita nella L menzionata. 
-
-### 5. Legge del 18 marzo 2005[^5_legge_del_18_marzo_200510_sulle_dogane-1] sulle dogane
-
-Art. 100 cpv. 1<sup>bis</sup> e 2
-
-…
-
-[^5_legge_del_18_marzo_200510_sulle_dogane-1]: RS 631.0. La modifica qui appresso é inserita nella L menzionata. 
-
-### 6. Legge federale del 21 dicembre 1948[^6_legge_federale_del_21_dicembre_194811_-1] sulla navigazione aerea
-
-Art. 21 cpv. 1<sup>bis</sup>
-
-…
-
-[^6_legge_federale_del_21_dicembre_194811_-1]: RS 748. La modifica qui appresso é inserita nella LF menzionata. 
+[^modifica_del_diritto_vigente-1]: 
