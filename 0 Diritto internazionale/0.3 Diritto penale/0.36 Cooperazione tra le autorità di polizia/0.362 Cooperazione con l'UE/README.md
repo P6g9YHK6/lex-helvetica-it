@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 52](https://img.shields.io/badge/Atti-52-A3261F)
+![Atti: 53](https://img.shields.io/badge/Atti-53-A3261F)
 
 ## Atti
 
@@ -60,3 +60,4 @@
 | [0.362.380.042](0.362.380.042%20Scambio%20di%20note%20con%20la%20Comunit%C3%A0%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 30 gennaio 2009 tra la Svizzera e la Comunità europea concernente il recepimento della direttiva 2008/115/CE del Parlamento europeo e del Consiglio del 16 dicembre 2008 recante norme e procedure comuni applicabili negli Stati membri al rimpatrio di cittadini di paesi terzi il cui soggiorno è irregolare (Sviluppo dell'acquis di Schengen) |  | 2010-10-13 | 2010-10-13 ([RU 2010 5925](https://fedlex.data.admin.ch/eli/oc/2010/848)) |
 | [0.362.380.043](0.362.380.043%20Scambio%20di%20note%20con%20la%20Comunit%C3%A0%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 30 giugno 2008 tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 380/2008 che modifica il regolamento (CE) n. 1030/2002 che istituisce un modello uniforme per i permessi di soggiorno rilasciati a cittadini di paesi terzi (Sviluppo dell'acquis di Schengen) |  | 2010-10-13 | 2010-10-13 ([RU 2011 175](https://fedlex.data.admin.ch/eli/oc/2011/25)) |
 | [0.362.380.046](0.362.380.046%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 15 dicembre 2010 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) n. 1091/2010 che modifica il regolamento (CE) n. 539/2001 che adotta l'elenco dei paesi terzi i cui cittadini devono essere in possesso del visto (Sviluppo dell'acquis di Schengen) |  | 2010-12-15 | 2010-12-15 ([RU 2011 337](https://fedlex.data.admin.ch/eli/oc/2011/51)) |
+| [0.362.380.047](0.362.380.047%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 4 gennaio 2011 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) n. 1211/2010 che modifica il regolamento (CE) n. 539/2001 che adotta l'elenco dei paesi terzi i cui cittadini devono essere in possesso del visto (Sviluppo dell'acquis di Schengen) |  | 2011-01-04 | 2011-01-04 ([RU 2011 525](https://fedlex.data.admin.ch/eli/oc/2011/77)) |
