@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [946.231.116.9](946.231.116.9%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Bielorussia.md) | Ordinanza del 28 giugno 2006 che istituisce provvedimenti nei confronti della Bielorussia |  | 2006-06-29 | 2008-11-25 ([RU 2008 5275](https://fedlex.data.admin.ch/eli/oc/2008/744)) |
 | [946.231.12](946.231.12%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20democratica%20del%20Congo.md) | Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo |  | 2005-06-23 | 2010-10-18 ([RU 2010 4505](https://fedlex.data.admin.ch/eli/oc/2010/640)) |
 | [946.231.127.6](946.231.127.6%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20popolare%20democratica%20di%20Corea.md) | Ordinanza del 25 ottobre 2006 che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea |  | 2006-10-26 | 2009-07-30 ([RU 2009 3857](https://fedlex.data.admin.ch/eli/oc/2009/479)) |
+| [946.231.128.9](946.231.128.9%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20di%20talune%20persone%20originarie%20della%20Costa%E2%80%A6.md) | Ordinanza del 19 gennaio 2011 che istituisce provvedimenti nei confronti di talune persone originarie della Costa d'Avorio |  | 2011-01-19 | 2011-01-19 ([RU 2011 367](https://fedlex.data.admin.ch/eli/oc/2011/60)) |
 | [946.231.13](946.231.13%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Costa%20d%27Avorio.md) | Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Costa d'Avorio |  | 2005-01-20 | 2007-01-30 ([RU 2007 233](https://fedlex.data.admin.ch/eli/oc/2007/47)) |
 | [946.231.132.9](946.231.132.9%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20dell%27Eritrea.md) | Ordinanza del 3 febbraio 2010 che istituisce provvedimenti nei confronti dell'Eritrea |  | 2010-02-04 | 2010-02-04 ([RU 2010 559](https://fedlex.data.admin.ch/eli/oc/2010/79)) |
 | [946.231.138.1](946.231.138.1%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Guinea.md) | Ordinanza del 24 febbraio 2010 che istituisce provvedimenti nei confronti della Guinea |  | 2010-02-25 | 2010-04-22 ([RU 2010 1611](https://fedlex.data.admin.ch/eli/oc/2010/232)) |
