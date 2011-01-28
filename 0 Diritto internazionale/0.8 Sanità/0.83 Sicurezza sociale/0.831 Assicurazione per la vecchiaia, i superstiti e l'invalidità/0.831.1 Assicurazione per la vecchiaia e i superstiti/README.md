@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 98](https://img.shields.io/badge/Atti-98-A3261F)
+![Atti: 99](https://img.shields.io/badge/Atti-99-A3261F)
 
 ## Atti
 
@@ -58,6 +58,7 @@
 | [0.831.109.372.11](0.831.109.372.11%20Accordo%20amministrativo%20sull%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%E2%80%A6%20%28con%20appendici%29.md) | Accordo amministrativo del 24 ottobre 1980 sull'applicazione della Convenzione di sicurezza sociale conclusa tra la Svizzera e la Grecia il 1<sup>o</sup> giugno 1973 (con appendici) |  | 1974-12-01 | 1974-12-01 ([RU 1981 184](https://fedlex.data.admin.ch/eli/oc/1981/184_184_184)) |
 | [0.831.109.418.1](0.831.109.418.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20di%20Ungheria%20%281996%29.md) | Convenzione di sicurezza sociale del 4 giugno 1996 tra la Confederazione Svizzera e la Repubblica di Ungheria |  | 1998-01-01 | 1998-01-01 ([RU 2000 1207](https://fedlex.data.admin.ch/eli/oc/2000/195)) |
 | [0.831.109.418.11](0.831.109.418.11%20Accordo%20amministrativo%20concernente%20l%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20con%E2%80%A6%20%281998%29.md) | Accordo amministrativo del 20 febbraio 1998 concernente l'applicazione della Convenzione di sicurezza sociale del 4 giugno 1996 tra la Confederazione Svizzera e la Repubblica di Ungheria |  | 1998-01-01 | 1998-01-01 ([RU 2000 1221](https://fedlex.data.admin.ch/eli/oc/2000/197)) |
+| [0.831.109.423.1](0.831.109.423.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20Indiana%20%282009%29.md) | Convenzione del 3 settembre 2009 di sicurezza sociale fra la Confederazione Svizzera e la Repubblica Indiana |  | 2011-01-29 | 2011-01-29 ([RU 2011 1559](https://fedlex.data.admin.ch/eli/oc/2011/226)) |
 | [0.831.109.441.1](0.831.109.441.1%20Convenzione%20di%20sicurezza%20sociale%20con%20l%27Irlanda%20%281997%29.md) | Convenzione di sicurezza sociale dell' 11 dicembre 1997 tra la Confederazione Svizzera e l'Irlanda |  | 1999-07-01 | 1999-07-01 ([RU 2000 2337](https://fedlex.data.admin.ch/eli/oc/2000/371)) |
 | [0.831.109.441.11](0.831.109.441.11%20Accordo%20amministrativo%20concernente%20l%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20con%E2%80%A6%20%282000%29.md) | Accordo amministrativo del 12 maggio 2000 concernente l'applicazione della Convenzione di sicurezza sociale dell'11 dicembre 1997 tra la Confederazione Svizzera e l'Irlanda |  | 1999-07-01 | 1999-07-01 ([RU 2001 2698](https://fedlex.data.admin.ch/eli/oc/2001/400)) |
 | [0.831.109.449.1](0.831.109.449.1%20Convenzione%20di%20sicurezza%20sociale%20con%20lo%20Stato%20d%27Israele%20%28con%20Scambio%20di%20lettere%29.md) | Convenzione di sicurezza sociale del 23 marzo 1984 tra la Confederazione Svizzera e lo Stato d'Israele (con Scambio di lettere) |  | 1985-10-01 | 1985-10-01 ([RU 1985 1350](https://fedlex.data.admin.ch/eli/oc/1985/1350_1350_1350)) |
