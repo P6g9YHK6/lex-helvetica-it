@@ -2,12 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [61](61%20Polizia/) | Polizia | <details><summary>13 atti, mostra il contenuto</summary>📂 <a href="61%20Polizia/613%20Corpo%20di%20polizia/">613</a> Corpo di polizia (7)<br>📂 <a href="61%20Polizia/615%20Passaporti/">615</a> Passaporti (1)<br>📂 <a href="61%20Polizia/618%20Diritto%20degli%20stranieri/">618</a> Diritto degli stranieri (5)</details> |
+| [61](61%20Polizia/) | Polizia | <details><summary>14 atti, mostra il contenuto</summary>📂 <a href="61%20Polizia/613%20Corpo%20di%20polizia/">613</a> Corpo di polizia (7)<br>📂 <a href="61%20Polizia/615%20Passaporti/">615</a> Passaporti (1)<br>📂 <a href="61%20Polizia/618%20Diritto%20degli%20stranieri/">618</a> Diritto degli stranieri (6)</details> |
 | [62](62%20Militare/) | Militare | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="62%20Militare/620.200%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sulla%20tassa%20d%27esenzione%20dal%20servizio%20militare.md">620.200</a> Ordinanza d&#x27;esecuzione della legge federale sulla tassa d&#x27;esenzione dal servizio militare</details> |
 | [63](63%20Protezione%20della%20popolazione/) | Protezione della popolazione | <details><summary>4 atti, mostra il contenuto</summary>📄 <a href="63%20Protezione%20della%20popolazione/630.100%20Legge%20sull%27aiuto%20in%20caso%20di%20catastrofi%20%28LAC%29.md">630.100</a> Legge sull&#x27;aiuto in caso di catastrofi<br>📄 <a href="63%20Protezione%20della%20popolazione/630.120%20Disposizioni%20esecutive%20della%20legge%20sull%27aiuto%20in%20caso%20di%20catastrofi.md">630.120</a> Disposizioni esecutive della legge sull&#x27;aiuto in caso di catastrofi<br>📄 <a href="63%20Protezione%20della%20popolazione/630.150%20Ordinanza%20sulle%20tasse%20relative%20alla%20costruzione%20obbligatoria%20di%20rifugi%20della%20protezione%20civile.md">630.150</a> Ordinanza sulle tasse relative alla costruzione obbligatoria di rifugi della protezione civile<br>📄 <a href="63%20Protezione%20della%20popolazione/630.200%20Legge%20cantonale%20d%27applicazione%20sull%27approvvigionamento%20economico%20del%20Paese.md">630.200</a> Legge cantonale d&#x27;applicazione sull&#x27;approvvigionamento economico del Paese</details> |
