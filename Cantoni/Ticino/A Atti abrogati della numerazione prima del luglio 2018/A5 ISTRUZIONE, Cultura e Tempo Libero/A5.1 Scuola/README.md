@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
+![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
 
 ## Atti
 
@@ -28,7 +28,9 @@
 | [5.1.8.4.2](5.1.8.4.2%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20d%E2%80%99insegnamento%20per%20le%20scuole%20di%20maturit%C3%A0.md) | Regolamento concernente il riconoscimento dei diplomi d’insegnamento per le scuole di maturità |  | 2006-01-01 | 2006-01-01 |
 | [5.1.8.4.3](5.1.8.4.3%20Regolamento%20concernente%20il%20riconoscimento%20dell%E2%80%99attestato%20di%20maturit%C3%A0%E2%80%A6%20%28Regolamento%20Passerella%29%20%282004%29.md) | Regolamento concernente il riconoscimento dell’attestato di maturità professionale per l’ammissione alle scuole universitarie | Regolamento Passerella | 2004-04-01 | - |
 | [5.1.8.4.4](5.1.8.4.4%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20delle%20scuole%20universitarie%20per%20i%20docenti%E2%80%A6.md) | Regolamento concernente il riconoscimento dei diplomi delle scuole universitarie per i docenti e le docenti del livello prescolastico e del livello elementare |  | 2006-01-01 | 2010-10-28 |
+| [5.1.8.4.4.1](5.1.8.4.4.1%20Direttive%20concernenti%20il%20riconoscimento%20delle%20abilitazioni%20all%E2%80%99insegnamento%20di%20materie%20o%20in%20cicli%E2%80%A6.md) | Direttive concernenti il riconoscimento delle abilitazioni all’insegnamento di materie o in cicli supplementari nel livello prescolastico e elementare, nonché di materie supplementari nel livello secondario I |  | 2011-02-01 | 2011-02-01 |
 | [5.1.8.4.5](5.1.8.4.5%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20delle%20scuole%20universitarie%20per%20i%20docenti%E2%80%A6.md) | Regolamento concernente il riconoscimento dei diplomi delle scuole universitarie per i docenti e le docenti del livello secondario I |  | 2006-01-01 | 2010-10-28 |
+| [5.1.8.4.5.1](5.1.8.4.5.1%20Direttive%20concernenti%20il%20riconoscimento%20di%20un%20ciclo%20master%20per%20l%E2%80%99abilitazione%20dei%20docenti%20e%20delle%E2%80%A6.md) | Direttive concernenti il riconoscimento di un ciclo master per l’abilitazione dei docenti e delle docenti del livello prescolastico e elementare o del livello elementare all’insegnamento nel livello secondario I |  | 2011-02-01 | 2011-02-01 |
 | [5.1.8.4.6](5.1.8.4.6%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20delle%20scuole%20universitarie%20in%20logopedia%E2%80%A6.md) | Regolamento concernente il riconoscimento dei diplomi delle scuole universitarie in logopedia e dei diplomi delle scuole universitarie in terapia psicomotoria |  | 2006-01-01 | 2008-01-01 |
 | [5.1.8.4.7](5.1.8.4.7%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20scolastici%20e%20professionali%20esteri.md) | Regolamento concernente il riconoscimento dei diplomi scolastici e professionali esteri |  | 2008-01-01 | 2008-01-01 |
 | [5.1.8.4.8](5.1.8.4.8%20Regolamento%20sulla%20Commissione%20di%20ricorso%20della%20CDPE%20e%20della%20CDS.md) | Regolamento sulla Commissione di ricorso della CDPE e della CDS |  | 2006-01-01 | 2009-09-10 |
