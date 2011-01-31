@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [872.120](872.120%20Regolamento%20sui%20requisiti%20essenziali%20di%20qualit%C3%A0%20per%20i%20servizi%20di%20assistenza%20e%20cura%20a%20domicilio.md) | Regolamento sui requisiti essenziali di qualità per i servizi di assistenza e cura a domicilio |  | 2007-05-25 | 2007-05-25 |
 | [872.130](872.130%20Decreto%20esecutivo%20concernente%20la%20definizione%20dei%20comprensori%20di%20attivit%C3%A0%20dei%20servizi%E2%80%A6%20%28SACD%29.md) | Decreto esecutivo concernente la definizione dei comprensori di attività dei servizi di assistenza e cura a domicilio (SACD) |  | 2004-04-05 | 2004-04-05 |
 | [872.151](872.151%20Aiuti%20diretti%20Direttive%20concernenti%20le%20prestazioni%20cantonali%20per%20il%20mantenimento%20a%20domicilio%E2%80%A6.md) | Aiuti diretti Direttive concernenti le prestazioni cantonali per il mantenimento a domicilio di persone anziane o invalide non autosufficienti |  | 2006-12-12 | 2006-12-12 |
+| [872.152](872.152%20Aiuti%20diretti%20Direttive%20concernenti%20il%20contributo%20destinato%20all%27organizzazione%20di%20soluzioni%E2%80%A6.md) | Aiuti diretti Direttive concernenti il contributo destinato all'organizzazione di soluzioni individuali d'abitazione |  | 2011-02-01 | 2011-02-01 |
