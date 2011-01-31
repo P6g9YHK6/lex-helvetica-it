@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 190](https://img.shields.io/badge/Atti-190-A3261F)
+![Atti: 191](https://img.shields.io/badge/Atti-191-A3261F)
 
 ## Settori
 
@@ -176,6 +176,7 @@
 | [0.142.116.639](0.142.116.639%20Accordo%20con%20il%20Governo%20della%20Romania%20sulla%20riammissione%20di%20persone%20%28con%20Protocollo%29.md) | Accordo del 13 giugno 2008 tra il Consiglio federale svizzero e il Governo della Romania sulla riammissione di persone (con Protocollo) |  | 2009-01-18 | 2009-01-18 ([RU 2009 1771](https://fedlex.data.admin.ch/eli/oc/2009/264)) |
 | [0.142.116.652](0.142.116.652%20Accordo%20tra%20il%20Consiglio%20federale%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Federazione%E2%80%A6%20%282009%29.md) | Accordo del 21 settembre 2009 tra il Consiglio federale della Confederazione Svizzera e il Governo della Federazione russa di facilitazione del rilascio di visti ai cittadini della Federazione russa e della Confederazione Svizzera |  | 2011-02-01 | 2011-02-01 ([RU 2011 513](https://fedlex.data.admin.ch/eli/oc/2011/75)) |
 | [0.142.116.657](0.142.116.657%20Accordo%20fra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Federazione%20di%20Russia%E2%80%A6%20%281993%29.md) | Accordo del 2 settembre 1993 fra il Governo della Confederazione Svizzera e il Governo della Federazione di Russia relativo allo scambio di tirocinanti |  | 1993-09-02 | 1993-09-02 ([RU 1993 2900](https://fedlex.data.admin.ch/eli/oc/1993/2900_2900_2900)) |
+| [0.142.116.659](0.142.116.659%20Accordo%20tra%20il%20Consiglio%20federale%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%28con%20All.%20e%20Prot.%29.md) | Accordo del 21 settembre 2009 tra il Consiglio federale della Confederazione Svizzera e il Governo della Federazione russa sulla riammissione (con All. e Prot.) |  | 2011-02-01 | 2011-02-01 ([RU 2011 575](https://fedlex.data.admin.ch/eli/oc/2011/88)) |
 | [0.142.116.822](0.142.116.822%20Accordo%20con%20la%20Repubblica%20di%20Serbia%20di%20facilitazione%20del%20rilascio%20di%20visti%20%282009%29.md) | Accordo del 30 giugno 2009 tra la Confederazione Svizzera e la Repubblica di Serbia di facilitazione del rilascio di visti |  | 2010-07-01 | 2010-07-01 ([RU 2010 3007](https://fedlex.data.admin.ch/eli/oc/2010/401)) |
 | [0.142.116.829](0.142.116.829%20Accordo%20con%20la%20Repubblica%20di%20Serbia%20sulla%20riammissione%20delle%20persone%E2%80%A6%20%28con%20Prot.%20d%27applicazione%20e%20all.%29.md) | Accordo del 30 giugno 2009 tra la Confederazione Svizzera e la Repubblica di Serbia sulla riammissione delle persone in situazione irregolare (con Prot. d'applicazione e all.) |  | 2010-05-01 | 2010-05-01 ([RU 2010 1685](https://fedlex.data.admin.ch/eli/oc/2010/254)) |
 | [0.142.116.859](0.142.116.859%20Verbale%20dell%27incontro%20sulla%20migrazione%20tenutosi%20tra%20i%20rappresentanti%20della%20Svizzera%E2%80%A6%20%282004%29.md) | Verbale del 28 ottobre 2004 dell'incontro sulla migrazione tenutosi tra i rappresentanti della Svizzera e della Sierra Leone dal 26 al 28 ottobre 2004 a Freetown |  | 2004-10-28 | 2004-10-28 ([RU 2006 1153](https://fedlex.data.admin.ch/eli/oc/2006/207)) |
