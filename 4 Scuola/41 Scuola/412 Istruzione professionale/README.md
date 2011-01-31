@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 158](https://img.shields.io/badge/Atti-158-A3261F)
+![Atti: 159](https://img.shields.io/badge/Atti-159-A3261F)
 
 ## Atti
 
@@ -157,6 +157,7 @@
 | [412.101.221.52](412.101.221.52%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Imbottitrice%20di%20mobili-Imbottitore%20di%20mobili%20con%E2%80%A6%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Imbottitrice di mobili/Imbottitore di mobili con attestato federale di capacità (AFC) |  | 2011-01-01 | 2011-01-01 ([RU 2010 6013](https://fedlex.data.admin.ch/eli/oc/2010/868)) |
 | [412.101.221.53](412.101.221.53%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Incisore%20con%20attestato%20federale%20di%20capacit%C3%A0%20%28AFC%29.md) | Ordinanza sulla formazione professionale di base Incisore con attestato federale di capacità (AFC) |  | 2011-02-01 | 2011-02-01 ([RU 2011 185](https://fedlex.data.admin.ch/eli/oc/2011/28)) |
 | [412.101.221.54](412.101.221.54%20Ordinanza%20della%20SEFRI%20sull%27abrogazione%20del%20regolamento%20concernente%20il%20tirocinio%20e%20l%27esame%20finale%E2%80%A6.md) | Ordinanza della SEFRI del 27 dicembre 2010 sull'abrogazione del regolamento concernente il tirocinio e l'esame finale di tirocinio per conduttori di macchine per buste e del relativo programma d'insegnamento professionale |  | 2011-02-01 | 2011-02-01 ([RU 2011 187](https://fedlex.data.admin.ch/eli/oc/2011/29)) |
+| [412.101.221.55](412.101.221.55%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20Politrice-Politore%20con%20certificato%20federale%E2%80%A6%20%28CFP%29.md) | Ordinanza sulla formazione professionale di base Politrice/Politore con certificato federale di formazione pratica (CFP) |  | 2011-02-01 | 2011-02-01 ([RU 2011 285](https://fedlex.data.admin.ch/eli/oc/2011/40)) |
 | [412.101.221.57](412.101.221.57%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alle%20cure%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 20 dicembre 2010 sulla formazione professionale di base Addetta alle cure sociosanitarie/Addetto alle cure sociosanitarie con certificato federale di formazione pratica (CFP) |  | 2010-08-01 | 2010-08-01 ([RU 2011 531](https://fedlex.data.admin.ch/eli/oc/2011/80)) |
 | [412.101.241](412.101.241%20Ordinanza%20dell%E2%80%99UFFT%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza dell’UFFT sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DFE%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29.md) | Ordinanza del DFE concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2005-04-01 | 2010-11-01 ([RU 2010 4555](https://fedlex.data.admin.ch/eli/oc/2010/653)) |
