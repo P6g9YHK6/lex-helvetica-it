@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
+![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
 
 ## Atti
 
@@ -17,6 +17,7 @@
 | [672.204](672.204%20Ordinanza%20sull%27assistenza%20amministrativa%20secondo%20le%20convenzioni%20per%20evitare%20le%20doppie%E2%80%A6%20%28OACDI%29.md) | Ordinanza del 1° settembre 2010 sull'assistenza amministrativa secondo le convenzioni per evitare le doppie imposizioni (OACDI) | OACDI | 2010-10-01 | 2010-10-01 ([RU 2010 4017](https://fedlex.data.admin.ch/eli/oc/2010/580)) |
 | [672.911.81](672.911.81%20Ordinanza%20concernente%20la%20convenzione%20svizzero-sudafricana%20di%20doppia%20imposizione.md) | Ordinanza del 14 novembre 2007 concernente la convenzione svizzero-sudafricana di doppia imposizione |  | 2009-01-27 | 2009-01-27 ([RU 2009 867](https://fedlex.data.admin.ch/eli/oc/2009/146)) |
 | [672.913.610](672.913.610%20Ordinanza%20concernente%20la%20convenzione%20germano-svizzera%20di%20doppia%20imposizione.md) | Ordinanza del 30 aprile 2003 concernente la convenzione germano-svizzera di doppia imposizione |  | 2003-07-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
+| [672.916.3](672.916.3%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20l%27Austria%20intesa%20ad%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un Protocollo che modifica la Convenzione tra la Svizzera e l'Austria intesa ad evitare la doppia imposizione |  | 2011-03-01 | 2011-03-01 ([RU 2011 821](https://fedlex.data.admin.ch/eli/oc/2011/121)) |
 | [672.916.31](672.916.31%20Ordinanza%20sulla%20convenzione%20con%20la%20Repubblica%20d%27Austria%20intesa%20a%20evitare%E2%80%A6%20%28Imposizione%20dei%20confinanti%29.md) | Ordinanza del 18 dicembre 1974 sulla convenzione tra la Confederazione Svizzera e la Repubblica d'Austria intesa a evitare i casi di doppia imposizione in materia d'imposta sul reddito e sulla sostanza (Imposizione dei confinanti) |  | 1975-01-01 | 1975-01-01 ([RU 1974 2131](https://fedlex.data.admin.ch/eli/oc/1974/2131_2131_2131)) |
 | [672.924.51](672.924.51%20Ordinanza%20concernente%20la%20Convenzione%20di%20doppia%20imposizione%20con%20il%20Cile.md) | Ordinanza del 29 ottobre 2008 concernente la Convenzione di doppia imposizione tra la Svizzera e il Cile |  | 2010-05-05 | 2010-05-05 ([RU 2010 2213](https://fedlex.data.admin.ch/eli/oc/2010/314)) |
 | [672.931.4](672.931.4%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20la%20Danimarca%20intesa%20ad%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un Protocollo che modifica la Convenzione tra la Svizzera e la Danimarca intesa ad evitare la doppia imposizione |  | 2010-11-22 | 2010-11-22 ([RU 2010 5937](https://fedlex.data.admin.ch/eli/oc/2010/850)) |
