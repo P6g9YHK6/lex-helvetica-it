@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [131.213](131.213%20Costituzione%20del%20Cantone%20di%20Lucerna.md) | Costituzione del Cantone di Lucerna, del 17 giugno 2007 |  | 2008-01-01 | 2008-01-01 ([fga/2008/359](https://fedlex.data.admin.ch/eli/fga/2008/359)) |
+| [131.216.2](131.216.2%20Costituzione%20del%20Cantone%20di%20Nidvaldo.md) | Costituzione del Cantone di Nidvaldo, del 10 ottobre 1965 |  | 1965-10-10 | 2011-03-02 |
 | [131.219](131.219%20Costituzione%20del%20Cantone%20di%20Friburgo.md) | Costituzione del Cantone di Friburgo, del 16 maggio 2004 |  | 2005-01-01 | 2010-06-08 ([fga/2005/51](https://fedlex.data.admin.ch/eli/fga/2005/51)) |
 | [131.222.1](131.222.1%20Costituzione%20del%20Cantone%20di%20Basilea%20Citt%C3%A0.md) | Costituzione del Cantone di Basilea Città, del 23 marzo 2005 |  | 2006-07-13 | 2006-07-13 ([fga/2006/614](https://fedlex.data.admin.ch/eli/fga/2006/614)) |
 | [131.224.2](131.224.2%20Costituzione%20del%20Cantone%20di%20Appenzello%20Interno.md) | Costituzione del Cantone di Appenzello Interno, del 24 novembre 1872 |  | 1873-04-27 | 2009-05-28 |
