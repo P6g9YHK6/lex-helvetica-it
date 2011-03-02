@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [171.10](171.10%20Legge%20federale%20sull%27Assemblea%20federale%20%28Legge%20sul%20Parlamento%2C%20LParl%29.md) | Legge federale del 13 dicembre 2002 sull'Assemblea federale (Legge sul Parlamento, LParl) | LParl | 2003-12-01 | 2011-01-01 ([RU 2010 3267](https://fedlex.data.admin.ch/eli/oc/2010/444)) |
+| [171.104.3](171.104.3%20Principi%20operativi%20della%20Commissione%20giudiziaria%20relativi%20alla%20procedura%20della%20Commissione%20in%20vista%E2%80%A6.md) | Principi operativi della Commissione giudiziaria del 3 marzo 2011 relativi alla procedura della Commissione in vista di una destituzione o di una non rielezione |  | 2011-03-03 | 2011-03-03 ([RU 2011 5221](https://fedlex.data.admin.ch/eli/oc/2011/751)) |
 | [171.105](171.105%20Ordinanza%20dell%27Assemblea%20federale%20sulla%20Commissione%20di%20redazione.md) | Ordinanza dell'Assemblea federale del 3 ottobre 2003 sulla Commissione di redazione |  | 2003-12-01 | 2003-12-01 ([RU 2003 3601](https://fedlex.data.admin.ch/eli/oc/2003/511)) |
 | [171.115](171.115%20Ordinanza%20dell%27Assemblea%20federale%20relativa%20alla%20legge%20sul%20Parlamento%20e%20all%27amministrazione%E2%80%A6.md) | Ordinanza dell'Assemblea federale del 3 ottobre 2003 relativa alla legge sul Parlamento e all'amministrazione parlamentare (Ordinanza sull'amministrazione parlamentare, Oparl) | Oparl | 2003-12-01 | 2009-07-01 ([RU 2009 2795](https://fedlex.data.admin.ch/eli/oc/2009/363)) |
 | [171.117](171.117%20Ordinanza%20dell%27Assemblea%20federale%20concernente%20le%20sue%20delegazioni%20in%20assemblee%20parlamentari%E2%80%A6.md) | Ordinanza dell'Assemblea federale del 3 ottobre 2003 concernente le sue delegazioni in assemblee parlamentari internazionali e per la cura delle relazioni con parlamenti di altri Stati (Ordinanza sulle delegazioni parlamentari, ODelP) | ODelP | 2003-12-01 | 2003-12-01 ([RU 2003 3617](https://fedlex.data.admin.ch/eli/oc/2003/513)) |
