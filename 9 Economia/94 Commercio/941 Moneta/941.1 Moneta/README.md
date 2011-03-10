@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -17,3 +17,4 @@
 | [941.11](941.11%20Ordinanza%20sugli%20emolumenti%20dell%27Amministrazione%20federale%20delle%20finanze%20per%20perizie%20di%20monete%E2%80%A6.md) | Ordinanza del 28 ottobre 1992 sugli emolumenti dell'Amministrazione federale delle finanze per perizie di monete svizzere |  | 1993-01-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [941.13](941.13%20Legge%20federale%20sull%27aiuto%20monetario%20internazionale%20%28Legge%20sull%27aiuto%20monetario%2C%20LAMO%29.md) | Legge federale del 19 marzo 2004 sull'aiuto monetario internazionale (Legge sull'aiuto monetario, LAMO) | LAMO | 2004-10-01 | 2004-10-01 ([RU 2004 4177](https://fedlex.data.admin.ch/eli/oc/2004/625)) |
 | [941.15](941.15%20Decreto%20federale%20che%20approva%20l%27adesione%20della%20Svizzera%20agli%20Accordi%20generali%20di%20credito%20del%20Fondo%E2%80%A6.md) | Decreto federale del 14 dicembre 1983 che approva l'adesione della Svizzera agli Accordi generali di credito del Fondo monetario internazionale |  | 1983-12-14 | 1983-12-14 ([RU 1984 845](https://fedlex.data.admin.ch/eli/oc/1984/845_845_845)) |
+| [941.16](941.16%20Decreto%20federale%20che%20approva%20l%27adesione%20della%20Svizzera%20ai%20Nuovi%20accordi%20di%20credito%20modificati%E2%80%A6.md) | Decreto federale del 1° marzo 2011 che approva l'adesione della Svizzera ai Nuovi accordi di credito modificati del Fondo monetario internazionale |  | 2011-03-11 | 2011-03-11 ([RU 2011 2305](https://fedlex.data.admin.ch/eli/oc/2011/323)) |
