@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 35](https://img.shields.io/badge/Atti-35-A3261F)
+![Atti: 36](https://img.shields.io/badge/Atti-36-A3261F)
 
 ## Atti
 
@@ -34,6 +34,7 @@
 | [817.024.2](817.024.2%20Ordinanza%20del%20DFI%20concernente%20la%20trasformazione%20igienica%20del%20latte%20nelle%20aziende%20di%20estivazione.md) | Ordinanza del DFI dell' 11 maggio 2009 concernente la trasformazione igienica del latte nelle aziende di estivazione |  | 2009-05-25 | 2009-05-25 ([RU 2009 2395](https://fedlex.data.admin.ch/eli/oc/2009/291)) |
 | [817.025.21](817.025.21%20Ordinanza%20del%20DFI%20concernente%20l%27esecuzione%20della%20legislazione%20sulle%20derrate%20alimentari.md) | Ordinanza del DFI del 23 novembre 2005 concernente l'esecuzione della legislazione sulle derrate alimentari |  | 2006-01-01 | 2010-11-01 ([RU 2010 4783](https://fedlex.data.admin.ch/eli/oc/2010/680)) |
 | [817.026.1](817.026.1%20Ordinanza%20dell%27UFSP%20sulla%20gomma%20di%20guar%20originaria%20o%20proveniente%20dall%27India.md) | Ordinanza dell'UFSP del 12 maggio 2010 sulla gomma di guar originaria o proveniente dall'India |  | 2010-05-15 | 2010-05-15 ([RU 2010 2077](https://fedlex.data.admin.ch/eli/oc/2010/275)) |
+| [817.026.2](817.026.2%20Ordinanza%20dell%E2%80%99UFSP%20sull%E2%80%99importazione%20di%20derrate%20alimentari%20originarie%20o%20provenienti%20dal%20Giappone.md) | Ordinanza dell’UFSP sull’importazione di derrate alimentari originarie o provenienti dal Giappone |  | 2011-03-31 | 2011-03-31 ([RU 2011 1295](https://fedlex.data.admin.ch/eli/oc/2011/199)) |
 | [817.044.1](817.044.1%20Ordinanza%20del%20DFI%20concernente%20la%20sicurezza%20dei%20giocattoli%20%28Ordinanza%20sui%20giocattoli%2C%20OSG%29.md) | Ordinanza del DFI del 27 marzo 2002 concernente la sicurezza dei giocattoli (Ordinanza sui giocattoli, OSG) | OSG | 2002-05-01 | 2011-02-01 ([RU 2011 303](https://fedlex.data.admin.ch/eli/oc/2011/46)) |
 | [817.06](817.06%20Ordinanza%20sui%20prodotti%20del%20tabacco%20e%20gli%20articoli%20per%20fumatori%20con%E2%80%A6%20%28Ordinanza%20sul%20tabacco%2C%20OTab%29.md) | Ordinanza del 27 ottobre 2004 sui prodotti del tabacco e gli articoli per fumatori con succedanei del tabacco (Ordinanza sul tabacco, OTab) | OTab | 2004-11-01 | 2009-01-01 ([RU 2008 6141](https://fedlex.data.admin.ch/eli/oc/2008/843)) |
 | [817.064](817.064%20Ordinanza%20del%20DFI%20concernente%20le%20avvertenze%20combinate%20sui%20prodotti%20del%20tabacco.md) | Ordinanza del DFI del 10 dicembre 2007 concernente le avvertenze combinate sui prodotti del tabacco |  | 2008-01-01 | 2008-01-01 ([RU 2007 7111](https://fedlex.data.admin.ch/eli/oc/2007/930)) |
