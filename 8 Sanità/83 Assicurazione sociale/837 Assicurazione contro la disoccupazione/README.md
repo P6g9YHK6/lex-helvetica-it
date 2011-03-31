@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -14,7 +14,6 @@
 | [837.023.211](837.023.211%20Ordinanza%20del%20DFE%20sull%E2%80%99indennit%C3%A0%20per%20il%20rischio%20di%20responsabilit%C3%A0%20ai%20titolari%20delle%20casse%E2%80%A6.md) | Ordinanza del DFE sull’indennità per il rischio di responsabilità ai titolari delle casse di disoccupazione |  | 2011-01-01 | 2011-01-01 ([RU 2010 5531](https://fedlex.data.admin.ch/eli/oc/2010/792)) |
 | [837.023.212](837.023.212%20Ordinanza%20del%20DFE%20sull%E2%80%99indennit%C3%A0%20per%20il%20rischio%20di%20responsabilit%C3%A0%20ai%20Cantoni.md) | Ordinanza del DFE sull’indennità per il rischio di responsabilità ai Cantoni |  | 2011-01-01 | 2011-01-01 ([RU 2010 5533](https://fedlex.data.admin.ch/eli/oc/2010/793)) |
 | [837.023.3](837.023.3%20Ordinanza%20concernente%20l%27indennizzo%20dei%20Cantoni%20per%20l%27esecuzione%20della%20legge%20sull%27assicurazione%E2%80%A6.md) | Ordinanza del 29 giugno 2001 concernente l'indennizzo dei Cantoni per l'esecuzione della legge sull'assicurazione contro la disoccupazione (Ordinanza sull'indennizzo delle spese d'esecuzione della LADI) |  | 2002-01-01 | 2002-01-01 ([RU 2001 2269](https://fedlex.data.admin.ch/eli/oc/2001/326)) |
-| [837.051](837.051%20Ordinanza%20concernente%20le%20aliquote%20di%20contribuzione%20all%27assicurazione%20contro%20la%20disoccupazione.md) | Ordinanza del 20 ottobre 2010 concernente le aliquote di contribuzione all'assicurazione contro la disoccupazione |  | 2011-01-01 | 2011-01-01 ([RU 2010 5247](https://fedlex.data.admin.ch/eli/oc/2010/752)) |
 | [837.056.2](837.056.2%20Ordinanza%20del%20DFE%20concernente%20le%20tariffe%20di%20rimborso%20delle%20spese%20causate%20dalla%20frequentazione%E2%80%A6.md) | Ordinanza del DFE concernente le tariffe di rimborso delle spese causate dalla frequentazione di corsi organizzati nell’ambito dell’assicurazione contro la disoccupazione |  | 2003-07-01 | 2003-07-01 ([RU 2003 1852](https://fedlex.data.admin.ch/eli/oc/2003/275)) |
 | [837.063.1](837.063.1%20Ordinanza%20sui%20sistemi%20d%27informazione%20e%20di%20pagamento%20dell%27assicurazione%20contro%20la%20disoccupazione.md) | Ordinanza del 28 novembre 1983 sui sistemi d'informazione e di pagamento dell'assicurazione contro la disoccupazione |  | 1984-01-01 | 2003-01-01 ([RU 2002 3949](https://fedlex.data.admin.ch/eli/oc/2002/621)) |
 | [837.063.2](837.063.2%20Ordinanza%20sul%20sistema%20d%27informazione%20della%20SECO%20per%20l%27analisi%20dei%20dati%20del%20mercato%E2%80%A6%20%28Ordinanza%20LAMDA%29.md) | Ordinanza del 7 giugno 2004 sul sistema d'informazione della SECO per l'analisi dei dati del mercato del lavoro (Ordinanza LAMDA) |  | 2004-07-01 | 2004-07-01 ([RU 2004 3051](https://fedlex.data.admin.ch/eli/oc/2004/394)) |
