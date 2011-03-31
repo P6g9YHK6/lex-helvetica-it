@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [431.903](431.903%20Ordinanza%20sul%20Registro%20delle%20imprese%20e%20degli%20stabilimenti%20%28ORIS%29.md) | Ordinanza del 30 giugno 1993 sul Registro delle imprese e degli stabilimenti (ORIS) | ORIS | 1993-08-01 | 2010-10-01 ([RU 2010 3945](https://fedlex.data.admin.ch/eli/oc/2010/562)) |
+| [431.903](431.903%20Ordinanza%20sul%20Registro%20delle%20imprese%20e%20degli%20stabilimenti%20%28ORIS%29.md) | Ordinanza del 30 giugno 1993 sul Registro delle imprese e degli stabilimenti (ORIS) | ORIS | 1993-08-01 | 2011-04-01 ([RU 2011 533](https://fedlex.data.admin.ch/eli/oc/2011/81)) |
