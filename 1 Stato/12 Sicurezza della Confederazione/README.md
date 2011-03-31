@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [120.1](120.1%20Ordinanza%20concernente%20l%27estensione%20degli%20obblighi%20di%20informazione%20e%20del%20diritto%20di%20comunicazione%E2%80%A6.md) | Ordinanza del 7 novembre 2001 concernente l'estensione degli obblighi di informazione e del diritto di comunicazione di autorità, servizi e organizzazioni a tutela della sicurezza interna ed esterna |  | 2001-11-08 | 2010-01-01 ([RU 2009 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)) |
 | [120.253](120.253%20Ordinanza%20del%20DFGP%20sui%20diritti%20d%27accesso%20al%20sistema%20d%27informazione%20HOOGAN.md) | Ordinanza del DFGP del 14 marzo 2009 sui diritti d'accesso al sistema d'informazione HOOGAN |  | 2009-04-01 | 2009-04-01 ([RU 2009 1067](https://fedlex.data.admin.ch/eli/oc/2009/164)) |
 | [120.31](120.31%20Ordinanza%20del%20DFGP%20sui%20campi%20di%20dati%20e%20i%20diritti%20d%27accesso%20di%20ISIS.md) | Ordinanza del DFGP del 16 gennaio 2007 sui campi di dati e i diritti d'accesso di ISIS |  | 2007-02-15 | 2009-06-02 ([RU 2009 2433](https://fedlex.data.admin.ch/eli/oc/2009/298)) |
+| [120.4](120.4%20Ordinanza%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP%29.md) | Ordinanza del 4 marzo 2011 sui controlli di sicurezza relativi alle persone (OCSP) | OCSP | 2011-04-01 | 2011-04-01 ([RU 2011 1031](https://fedlex.data.admin.ch/eli/oc/2011/155)) |
 | [120.52](120.52%20Ordinanza%20sulle%20misure%20di%20polizia%20amministrativa%20e%20i%20sistemi%20d%E2%80%99informazione%20dell%E2%80%99Ufficio%20federale%E2%80%A6.md) | Ordinanza sulle misure di polizia amministrativa e i sistemi d’informazione dell’Ufficio federale di polizia |  | 2010-01-01 | 2010-01-01 ([RU 2009 6925](https://fedlex.data.admin.ch/eli/oc/2009/847)) |
 | [120.6](120.6%20Ordinanza%20sulle%20prestazioni%20finanziarie%20ai%20Cantoni%20per%20la%20salvaguardia%20della%20sicurezza%20interna%E2%80%A6.md) | Ordinanza del 1° dicembre 1999 sulle prestazioni finanziarie ai Cantoni per la salvaguardia della sicurezza interna (Ordinanza LMSI sulle prestazioni finanziarie) |  | 2000-01-01 | 2010-01-01 ([RU 2009 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)) |
 | [120.71](120.71%20Ordinanza%20sull%27organizzazione%20della%20condotta%20in%20materia%20di%20politica%20di%20sicurezza%20del%20Consiglio%E2%80%A6.md) | Ordinanza del 24 ottobre 2007 sull'organizzazione della condotta in materia di politica di sicurezza del Consiglio federale |  | 2007-12-01 | 2011-01-01 ([RU 2010 5395](https://fedlex.data.admin.ch/eli/oc/2010/765)) |
