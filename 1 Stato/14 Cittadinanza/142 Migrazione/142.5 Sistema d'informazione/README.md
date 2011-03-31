@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [142.51](142.51%20Legge%20federale%20sul%20sistema%20d%27informazione%20per%20il%20settore%20degli%20stranieri%20e%20dell%27asilo%20%28LSISA%29.md) | Legge federale del 20 giugno 2003 sul sistema d'informazione per il settore degli stranieri e dell'asilo (LSISA) | LSISA | 2006-05-29 | 2011-01-24 ([RU 2011 95](https://fedlex.data.admin.ch/eli/oc/2011/17)) |
-| [142.513](142.513%20Ordinanza%20concernente%20il%20sistema%20d%27informazione%20centrale%20sulla%20migrazione%20%28Ordinanza%20SIMIC%29.md) | Ordinanza del 12 aprile 2006 concernente il sistema d'informazione centrale sulla migrazione (Ordinanza SIMIC) |  | 2006-05-29 | 2011-01-24 ([RU 2011 99](https://fedlex.data.admin.ch/eli/oc/2011/18)) |
+| [142.513](142.513%20Ordinanza%20concernente%20il%20sistema%20d%27informazione%20centrale%20sulla%20migrazione%20%28Ordinanza%20SIMIC%29.md) | Ordinanza del 12 aprile 2006 concernente il sistema d'informazione centrale sulla migrazione (Ordinanza SIMIC) |  | 2006-05-29 | 2011-04-01 ([RU 2011 533](https://fedlex.data.admin.ch/eli/oc/2011/81)) |
