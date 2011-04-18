@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [822.200](822.200%20Legge%20sulla%20coltivazione%20della%20canapa%20e%20sulla%20vendita%20al%20dettaglio%20dei%20suoi%20prodotti%20%28Lcan%29.md) | Legge sulla coltivazione della canapa e sulla vendita al dettaglio dei suoi prodotti | Lcan | 2004-02-01 | 2011-01-01 |
 | [822.210](822.210%20Regolamento%20sulla%20coltivazione%20della%20canapa%20e%20sulla%20vendita%20al%20dettaglio%20dei%20suoi%20prodotti%20%28Rcan%29.md) | Regolamento sulla coltivazione della canapa e sulla vendita al dettaglio dei suoi prodotti | Rcan | 2004-02-20 | 2009-05-01 |
 | [822.310](822.310%20Regolamento%20concernente%20il%20trattamento%20dei%20tossicomani%20con%E2%80%A6%20%28Regolamento%20sulle%20terapie%20sostitutive%29.md) | Regolamento concernente il trattamento dei tossicomani con stupefacenti | Regolamento sulle terapie sostitutive | 2002-03-15 | 2011-04-08 |
+| [822.325](822.325%20Direttiva%20concernente%20la%20prescrizione%2C%20la%20somministrazione%20e%20la%20consegna%20di%20stupefacenti%E2%80%A6.md) | Direttiva concernente la prescrizione, la somministrazione e la consegna di stupefacenti per il trattamento di persone tossicodipendenti |  | 2011-04-19 | 2011-04-19 |
