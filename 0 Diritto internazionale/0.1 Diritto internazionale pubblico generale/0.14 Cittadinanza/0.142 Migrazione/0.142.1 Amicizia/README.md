@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 191](https://img.shields.io/badge/Atti-191-A3261F)
+![Atti: 192](https://img.shields.io/badge/Atti-192-A3261F)
 
 ## Settori
 
@@ -108,6 +108,7 @@
 | [0.142.114.182](0.142.114.182%20Scambio%20di%20note%20con%20l%27Ungheria%20concernente%20la%20soppressione%20reciproca%20del%20visto%20%281990%29.md) | Scambio di note del 7 agosto 1990 tra la Svizzera e l'Ungheria concernente la soppressione reciproca del visto |  | 1990-08-22 | 2000-04-08 ([RU 2003 626](https://fedlex.data.admin.ch/eli/oc/2003/126)) |
 | [0.142.114.189](0.142.114.189%20Convenzione%20tra%20il%20Governo%20federale%20svizzero%20e%20il%20Governo%20della%20Repubblica%20di%20Ungheria%E2%80%A6%20%28con%20Acc.%29.md) | Convenzione del 4 febbraio 1994 tra il Governo federale svizzero e il Governo della Repubblica di Ungheria concernente la riaccettazione e la consegna di persone al confine nazionale  (con Acc.) |  | 1995-06-08 | 1995-06-08 ([RU 1995 3958](https://fedlex.data.admin.ch/eli/oc/1995/3958_3958_3958)) |
 | [0.142.114.231](0.142.114.231%20Trattato%20di%20amicizia%20e%20di%20domicilio%20con%20Sua%20Maest%C3%A0%20il%20Re%20del%20Regno%20Unito%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Trattato di amicizia e di domicilio del 14 agosto 1948 tra la Confederazione Svizzera e Sua Maestà il Re del Regno Unito di Gran Bretagna, dell'Irlanda e dei Dominî Britannici d'oltre mare, in nome del dominio dell'India (con Protocollo finale) |  | 1949-05-05 | 1949-05-05 ([RU 1949 433](https://fedlex.data.admin.ch/eli/oc/1949/429_429_433)) |
+| [0.142.114.272](0.142.114.272%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Indonesia%20sulla%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%282010%29.md) | Accordo del 7 luglio 2010 tra il Consiglio federale svizzero e il Governo della Repubblica di Indonesia sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico o di servizio |  | 2011-04-22 | 2011-04-22 ([RU 2011 1329](https://fedlex.data.admin.ch/eli/oc/2011/204)) |
 | [0.142.114.361](0.142.114.361%20Trattato%20di%20amicizia%20con%20l%27Impero%20di%20Persia%20%28Iran%29%20%28con%20Protocollo%20finale%29.md) | Trattato di amicizia del 25 aprile 1934 tra la Confederazione Svizzera e l'Impero di Persia (Iran) (con Protocollo finale) |  | 1935-06-01 | 1935-06-01 ([RU 51 506](https://fedlex.data.admin.ch/eli/oc/51/410_422_506)) |
 | [0.142.114.362](0.142.114.362%20Convenzione%20di%20domicilio%20con%20l%27Impero%20di%20Persia%20%28Iran%29%20%28con%20All.%29.md) | Convenzione di domicilio del 25 aprile 1934 tra la Confederazione Svizzera e l'Impero di Persia (Iran) (con All.) |  | 1935-07-02 | 1935-07-02 ([RU 51 511](https://fedlex.data.admin.ch/eli/oc/51/415_427_511)) |
 | [0.142.114.417](0.142.114.417%20Accordo%20con%20l%27Irlanda%20sullo%20scambio%20di%20stagisti%20%281949%29.md) | Accordo del 14 marzo 1949 tra la Svizzera e l'Irlanda sullo scambio di stagisti |  | 1949-03-14 | 1949-03-14 ([RU 1985 1242](https://fedlex.data.admin.ch/eli/oc/1985/1242_1242_1242)) |
