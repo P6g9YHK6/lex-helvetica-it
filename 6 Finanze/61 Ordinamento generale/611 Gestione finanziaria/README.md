@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [611.0](611.0%20Legge%20federale%20sulle%20finanze%20della%20Confederazione%20%28LFC%29.md) | Legge federale del 7 ottobre 2005 sulle finanze della Confederazione (LFC) | LFC | 2006-05-01 | 2011-05-01 ([RU 2011 1381](https://fedlex.data.admin.ch/eli/oc/2011/210)) |
-| [611.01](611.01%20Ordinanza%20sulle%20finanze%20della%20Confederazione%20%28OFC%29.md) | Ordinanza del 5 aprile 2006 sulle finanze della Confederazione (OFC) | OFC | 2006-05-01 | 2011-01-01 ([RU 2010 5013](https://fedlex.data.admin.ch/eli/oc/2010/710)) |
+| [611.01](611.01%20Ordinanza%20sulle%20finanze%20della%20Confederazione%20%28OFC%29.md) | Ordinanza del 5 aprile 2006 sulle finanze della Confederazione (OFC) | OFC | 2006-05-01 | 2011-05-01 ([RU 2011 1387](https://fedlex.data.admin.ch/eli/oc/2011/212)) |
 | [611.010](611.010%20Legge%20federale%20a%20sostegno%20di%20provvedimenti%20per%20migliorare%20le%20finanze%20federali.md) | Legge federale del 4 ottobre 1974 a sostegno di provvedimenti per migliorare le finanze federali |  | 1975-01-01 | 2009-01-01 ([RU 2008 2117](https://fedlex.data.admin.ch/eli/oc/2008/305)) |
 | [611.021](611.021%20Ordinanza%20sul%20Fondo%20sociale%20per%20la%20difesa%20e%20la%20protezione%20della%20popolazione.md) | Ordinanza del 5 maggio 1999 sul Fondo sociale per la difesa e la protezione della popolazione |  | 1999-06-01 | 1999-10-12 ([RU 1999 2514](https://fedlex.data.admin.ch/eli/oc/1999/396)) |
 | [611.032](611.032%20Regolamento%20della%20Fondazione%20Gleyre%20%28Legato%20Strohl-Fern%29.md) | Regolamento della Fondazione Gleyre (Legato Strohl-Fern) del 25 gennaio 1949 |  | 1949-01-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
