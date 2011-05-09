@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [7.1.1.1.4](7.1.1.1.4%20Decreto%20legislativo%20concernente%20il%20recupero%20di%20rustici%20da%20locare%20quali%20alloggi%20turistici.md) | Decreto legislativo concernente il recupero di rustici da locare quali alloggi turistici |  | 2008-07-25 | 2009-07-28 |
+| [7.1.1.1.4](7.1.1.1.4%20Decreto%20legislativo%20concernente%20il%20recupero%20di%20rustici%20da%20locare%20quali%20alloggi%20turistici.md) | Decreto legislativo concernente il recupero di rustici da locare quali alloggi turistici |  | 2008-07-25 | 2011-05-10 |
 | [7.1.1.1.5](7.1.1.1.5%20Regolamento%20cantonale%20posteggi%20privati%20%28Rcpp%29.md) | Regolamento cantonale posteggi privati | Rcpp | 2006-01-01 | 2009-05-15 |
 | [7.1.1.1.6](7.1.1.1.6%20Decreto%20esecutivo%20concernente%20il%20recupero%20di%20rustici%20da%20locare%20quali%20alloggi%20turistici.md) | Decreto esecutivo concernente il recupero di rustici da locare quali alloggi turistici |  | 2009-01-09 | 2009-01-09 |
 | [7.1.2.1.3](7.1.2.1.3%20Decreto%20esecutivo%20Tariffario%20per%20le%20prestazioni%20del%20Dipartimento%20del%20territorio%20ai%E2%80%A6%20%28art.%203%20cpv.%202%20LE%29.md) | Decreto esecutivo Tariffario per le prestazioni del Dipartimento del territorio ai Comuni (art. 3 cpv. 2 LE) |  | 1993-03-15 | 1993-03-15 |
