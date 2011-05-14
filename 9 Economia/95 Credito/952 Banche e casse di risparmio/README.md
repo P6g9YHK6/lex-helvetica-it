@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -12,4 +12,5 @@
 | [952.02](952.02%20Ordinanza%20su%20le%20banche%20e%20le%20casse%20di%20risparmio.md) | Ordinanza su le banche e le casse di risparmio |  | 1972-07-01 | 2010-01-01 ([RU 2009 5279](https://fedlex.data.admin.ch/eli/oc/2009/623)) |
 | [952.03](952.03%20Ordinanza%20sui%20fondi%20propri%20e%20la%20ripartizione%20dei%20rischi%20delle%20banche%E2%80%A6%20%28Ordinanza%20sui%20fondi%20propri%2C%20OFoP%29.md) | Ordinanza del 29 settembre 2006 sui fondi propri e la ripartizione dei rischi delle banche e dei commercianti di valori mobiliari (Ordinanza sui fondi propri, OFoP) | OFoP | 2007-01-01 | 2011-01-01 ([RU 2010 5429](https://fedlex.data.admin.ch/eli/oc/2010/770)) |
 | [952.111](952.111%20Ordinanza%20dell%27Autorit%C3%A0%20federale%20di%20vigilanza%20sui%20mercati%20finanziari%20sulle%20banche%20estere%20in%20Svizzera%E2%80%A6.md) | Ordinanza dell'Autorità federale di vigilanza sui mercati finanziari del 21 ottobre 1996 sulle banche estere in Svizzera (Ordinanza FINMA sulle banche estere, OBE-FINMA) | OBE-FINMA | 1997-01-01 | 2009-01-01 ([RU 2008 5613](https://fedlex.data.admin.ch/eli/oc/2008/776)) |
+| [952.2](952.2%20Decreto%20federale%20che%20addossa%20a%20UBS%20SA%20le%20spese%20per%20il%20trattamento%20di%20due%20domande%20di%20assistenza%E2%80%A6.md) | Decreto federale del 17 dicembre 2010 che addossa a UBS SA le spese per il trattamento di due domande di assistenza amministrativa dell'Internal Revenue Service degli Stati Uniti d'America |  | 2011-05-15 | 2011-05-15 ([RU 2011 1707](https://fedlex.data.admin.ch/eli/oc/2011/255)) |
 | [952.812.32](952.812.32%20Ordinanza%20dell%27Autorit%C3%A0%20federale%20di%20vigilanza%20sui%20mercati%20finanziari%20sul%20fallimento%20di%20banche%E2%80%A6.md) | Ordinanza dell'Autorità federale di vigilanza sui mercati finanziari del 30 giugno 2005 sul fallimento di banche e di commercianti di valori mobiliari (Ordinanza FINMA sul fallimento bancario, OFB-FINMA) | OFB-FINMA | 2005-08-01 | 2009-06-01 ([RU 2009 1769](https://fedlex.data.admin.ch/eli/oc/2009/263)) |
