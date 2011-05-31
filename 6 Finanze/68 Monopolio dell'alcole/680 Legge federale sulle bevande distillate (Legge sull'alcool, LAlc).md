@@ -3,8 +3,8 @@ sr: "680"
 title: "Legge federale del 21 giugno 1932 sulle bevande distillate (Legge sull'alcool, LAlc)"
 short: "LAlc"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20100701/it"
-version_date: "2010-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20110601/it"
+version_date: "2011-06-01"
 type: "Legge federale"
 adopted: "1932-06-21"
 in_force_since: "1933-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sull’alcool)
 
-del 21 giugno 1932 (Stato 1° luglio 2010)
+del 21 giugno 1932 (Stato 1° giugno 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -475,7 +475,7 @@ Gli alcool come pure i prodotti alcoolici impropri al consumo come bevande o gen
 
 #### Art. 36 <a id="art-36"></a>
 
-<sup>1</sup> Chiunque esporta prodotti fabbricati con bevande distillate, per le quali sono state pagate le tasse fiscali, ha diritto ad un rimborso pro-porzionato alla quantità adoperata.
+<sup>1</sup> Chiunque esporta prodotti fabbricati con bevande distillate, per le quali sono state pagate le tasse fiscali, ha diritto ad un rimborso pro-porzionato alla quantità adoperata. È considerata esportazione anche l’introduzione in un negozio in Svizzera in zona franca di tasse secondo l’articolo 17 capoverso 1<sup>bis</sup> della legge del 18 marzo 2005[^art_36-1] sulle dogane.[^art_36-2]
 
 <sup>2</sup> L’aliquota del rimborso è calcolata sulla base delle tasse fiscali previste nella presente legge e gravanti i prodotti esportati. Se non è possibile determinare l’importo esatto di queste tasse, il rimborso si farà secondo l’aliquota più bassa.
 
@@ -483,9 +483,11 @@ Gli alcool come pure i prodotti alcoolici impropri al consumo come bevande o gen
 
 <sup>4</sup> Nessun rimborso sarà eseguito sulle esportazioni di quantità inferiori a cinque chilogrammi lordi.
 
-<sup>5</sup> Il transito dell’alcool e dei prodotti contenenti alcool è esentato da qualsiasi onere fiscale previsto dalla presente legge. Per quanto concerne la garanzia delle tasse previste dalla presente legge, si applicano le disposizioni della legislazione doganale.[^art_36-1]
+<sup>5</sup> Il transito dell’alcool e dei prodotti contenenti alcool è esentato da qualsiasi onere fiscale previsto dalla presente legge. Per quanto concerne la garanzia delle tasse previste dalla presente legge, si applicano le disposizioni della legislazione doganale.[^art_36-3]
 
-[^art_36-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 (RU 1997 379 1999 1730; FF 1996 I 329). 
+[^art_36-1]: RS 631.0 
+[^art_36-2]: Per. introdotto dal n. I 4 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010 1921). 
+[^art_36-3]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 (RU 1997 379 1999 1730; FF 1996 I 329). 
 
 ## Capo quarto: Vendita da parte della Regìa federale degli alcool 
 
@@ -614,7 +616,7 @@ Gli alcool come pure i prodotti alcoolici impropri al consumo come bevande o gen
 
 [^art_41-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694; FF 1979 I 53). 
 
-#### 2. Commercio al minuto entro i confini cantonali
+#### 2. Commercio al minuto entro
 
 ##### Art. 41a[^art_41a-1] <a id="art-41a"></a>
 
@@ -750,10 +752,10 @@ Contro le decisioni prese dagli organi doganali in applicazione della presente l
 
 [^art_50-1]: Abrogati dal n. II 4 della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391; FF 1976 III 1). 
 
-## Capo ottavo:[^capo_ottavo_85_disposizioni_penali86-1] Disposizioni penali[^capo_ottavo_85_disposizioni_penali86-2]
+## Capo ottavo:[^capo_ottavo_87_disposizioni_penali88-1] Disposizioni penali[^capo_ottavo_87_disposizioni_penali88-2]
 
-[^capo_ottavo_85_disposizioni_penali86-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459). 
-[^capo_ottavo_85_disposizioni_penali86-2]: Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).  
+[^capo_ottavo_87_disposizioni_penali88-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459). 
+[^capo_ottavo_87_disposizioni_penali88-2]: Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).  
 
 ### A. Infrazioni
 
