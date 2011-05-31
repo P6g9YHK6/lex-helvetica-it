@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [641.20](641.20%20Legge%20federale%20concernente%20l%27imposta%20sul%20valore%20aggiunto%20%28Legge%20sull%27IVA%2C%20LIVA%29.md) | Legge federale del 12 giugno 2009 concernente l'imposta sul valore aggiunto (Legge sull'IVA, LIVA) | LIVA | 2010-01-01 | 2011-04-01 ([RU 2011 1167](https://fedlex.data.admin.ch/eli/oc/2011/171)) |
+| [641.20](641.20%20Legge%20federale%20concernente%20l%27imposta%20sul%20valore%20aggiunto%20%28Legge%20sull%27IVA%2C%20LIVA%29.md) | Legge federale del 12 giugno 2009 concernente l'imposta sul valore aggiunto (Legge sull'IVA, LIVA) | LIVA | 2010-01-01 | 2011-06-01 ([RU 2011 1743](https://fedlex.data.admin.ch/eli/oc/2011/263)) |
 | [641.201](641.201%20Ordinanza%20concernente%20l%27imposta%20sul%20valore%20aggiunto%20%28Ordinanza%20sull%27IVA%2C%20OIVA%29.md) | Ordinanza del 27 novembre 2009 concernente l'imposta sul valore aggiunto (Ordinanza sull'IVA, OIVA) | OIVA | 2010-01-01 | 2010-07-01 ([RU 2010 2833](https://fedlex.data.admin.ch/eli/oc/2010/371)) |
 | [641.201.511](641.201.511%20Ordinanza%20del%20DFF%20concernente%20dati%20ed%20informazioni%20elettronici%20%28OelDI%29.md) | Ordinanza del DFF dell' 11 dicembre 2009 concernente dati ed informazioni elettronici (OelDI) | OelDI | 2010-01-01 | 2010-01-01 ([RU 2009 6803](https://fedlex.data.admin.ch/eli/oc/2009/829)) |
 | [641.201.511.1](641.201.511.1%20Ordinanza%20dell%27AFC%20concernente%20i%20servizi%20di%20certificazione%20nel%20campo%20dell%27OelDI.md) | Ordinanza dell'AFC del 14 dicembre 2009 concernente i servizi di certificazione nel campo dell'OelDI |  | 2010-01-01 | 2010-01-01 ([RU 2009 6811](https://fedlex.data.admin.ch/eli/oc/2009/830)) |
