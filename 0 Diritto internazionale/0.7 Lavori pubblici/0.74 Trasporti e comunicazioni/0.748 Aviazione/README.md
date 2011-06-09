@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 173](https://img.shields.io/badge/Atti-173-A3261F)
+![Atti: 174](https://img.shields.io/badge/Atti-174-A3261F)
 
 ## Atti
 
@@ -45,6 +45,7 @@
 | [0.748.127.192.34](0.748.127.192.34%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Capo%20Verde%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20All.%29.md) | Accordo del 14 dicembre 1998 tra il Consiglio federale svizzero e il Governo della Repubblica di Capo Verde concernente il traffico aereo di linea (con All.) |  | 1998-12-14 | 1998-12-14 ([RU 2006 485](https://fedlex.data.admin.ch/eli/oc/2006/72)) |
 | [0.748.127.192.36](0.748.127.192.36%20Accordo%20con%20la%20Repubblica%20Centro%20Africana%20concernente%20i%20trasporti%20aerei%20regolari%20%281973%29.md) | Accordo del 9 marzo 1973 tra la Confederazione Svizzera e la Repubblica Centro Africana concernente i trasporti aerei regolari |  | 1976-07-20 | 1976-07-20 ([RU 1975 565](https://fedlex.data.admin.ch/eli/oc/1975/565_565_565)) |
 | [0.748.127.192.45](0.748.127.192.45%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Cile%20concernente%20il%20traffico%20aereo%20%28con%20all.%29.md) | Accordo del 22 luglio 2004 tra il Consiglio federale svizzero e il Governo della Repubblica del Cile concernente il traffico aereo (con all.) |  | 2005-09-29 | 2005-09-29 ([RU 2006 2127](https://fedlex.data.admin.ch/eli/oc/2006/345)) |
+| [0.748.127.192.49](0.748.127.192.49%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Popolare%20Cinese%20concernente%20il%20traffico%20aereo%20%28con%20All.%29.md) | Accordo del 1° marzo 2011 tra il Consiglio federale svizzero e il Governo della Repubblica Popolare Cinese concernente il traffico aereo (con All.) |  | 2011-06-10 | 2011-06-10 ([RU 2015 833](https://fedlex.data.admin.ch/eli/oc/2015/158)) |
 | [0.748.127.192.491](0.748.127.192.491%20Scambio%20di%20note%20con%20la%20Cina%20concernente%20le%20formalit%C3%A0%20dei%20visti%20per%20il%20personale%20delle%20compagnie%E2%80%A6%20%281988%29.md) | Scambio di note del 29 aprile 1988 tra la Svizzera e la Cina concernente le formalità dei visti per il personale delle compagnie aeree |  | 1988-05-29 | 2002-06-10 ([RU 2004 3293](https://fedlex.data.admin.ch/eli/oc/2004/423)) |
 | [0.748.127.192.58](0.748.127.192.58%20Accordo%20con%20la%20Repubblica%20di%20Cipro%20concernente%20i%20trasporti%20aerei%20%281966%29.md) | Accordo del 12 marzo 1966 tra la Confederazione Svizzera e la Repubblica di Cipro concernente i trasporti aerei |  | 1967-07-03 | 1986-03-25 ([RU 1967 1015](https://fedlex.data.admin.ch/eli/oc/1967/981_1021_1015)) |
 | [0.748.127.192.63](0.748.127.192.63%20Accordo%20con%20la%20Repubblica%20di%20Colombia%20concernente%20i%20trasporti%20aerei%20regolari%20%281971%29.md) | Accordo del 29 novembre 1971 fra la Confederazione Svizzera e la Repubblica di Colombia concernente i trasporti aerei regolari |  | 1974-11-21 | 1974-11-21 ([RU 1974 2236](https://fedlex.data.admin.ch/eli/oc/1974/2236_2236_2236)) |
