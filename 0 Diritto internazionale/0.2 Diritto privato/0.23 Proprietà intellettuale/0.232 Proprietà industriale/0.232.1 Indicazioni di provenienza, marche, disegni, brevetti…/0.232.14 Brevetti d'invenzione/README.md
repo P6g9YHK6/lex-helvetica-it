@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.232.141.1](0.232.141.1%20Trattato%20di%20cooperazione%20in%20materia%20di%20brevetti%20%28PCT%29.md) | Trattato di cooperazione del 19 giugno 1970 in materia di brevetti (PCT) | PCT | 1978-01-24 | 2009-03-30 ([RU 2009 2537](https://fedlex.data.admin.ch/eli/oc/2009/322)) |
+| [0.232.141.1](0.232.141.1%20Trattato%20di%20cooperazione%20in%20materia%20di%20brevetti%20%28PCT%29.md) | Trattato di cooperazione del 19 giugno 1970 in materia di brevetti (PCT) | PCT | 1978-01-24 | 2011-06-23 ([RU 2011 3545](https://fedlex.data.admin.ch/eli/oc/2011/481)) |
 | [0.232.141.2](0.232.141.2%20Trattato%20sul%20diritto%20dei%20brevetti%20%282000%29.md) | Trattato del 1° giugno 2000 sul diritto dei brevetti |  | 2008-07-01 | 2010-03-25 ([RU 2010 1521](https://fedlex.data.admin.ch/eli/oc/2010/216)) |
 | [0.232.141.21](0.232.141.21%20Regolamento%20di%20esecuzione%20del%20trattato%20sul%20diritto%20dei%20brevetti%20%282000%29.md) | Regolamento di esecuzione del 1° giugno 2000 del trattato sul diritto dei brevetti |  | 2008-07-01 | 2008-07-01 ([RU 2008 2677](https://fedlex.data.admin.ch/eli/oc/2008/374)) |
 | [0.232.141.22](0.232.141.22%20Dichiarazioni%20comuni%20della%20conferenza%20diplomatica%20concernente%20il%20trattato%20sul%20diritto%E2%80%A6%20%282000%29.md) | Dichiarazioni comuni della conferenza diplomatica del 1° giugno 2000 concernente il trattato sul diritto dei brevetti e il regolamento di esecuzione del trattato sul diritto dei brevetti |  | 2008-07-01 | 2008-07-01 ([RU 2008 2677](https://fedlex.data.admin.ch/eli/oc/2008/374)) |
