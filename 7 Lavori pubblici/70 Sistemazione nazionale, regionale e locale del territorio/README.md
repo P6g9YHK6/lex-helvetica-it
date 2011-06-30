@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [700](700%20Legge%20federale%20sulla%20pianificazione%20del%20territorio%20%28Legge%20sulla%20pianificazione%20del%20territorio%2C%20LPT%29.md) | Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT) | LPT | 1980-01-01 | 2008-08-01 ([RU 2008 3437](https://fedlex.data.admin.ch/eli/oc/2008/447)) |
+| [700](700%20Legge%20federale%20sulla%20pianificazione%20del%20territorio%20%28Legge%20sulla%20pianificazione%20del%20territorio%2C%20LPT%29.md) | Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT) | LPT | 1980-01-01 | 2011-07-01 ([RU 2011 2913](https://fedlex.data.admin.ch/eli/oc/2011/377)) |
 | [700.1](700.1%20Ordinanza%20sulla%20pianificazione%20del%20territorio%20%28OPT%29.md) | Ordinanza del 28 giugno 2000 sulla pianificazione del territorio (OPT) | OPT | 2000-09-01 | 2009-09-01 ([RU 2009 3507](https://fedlex.data.admin.ch/eli/oc/2009/429)) |
 | [704](704%20Legge%20federale%20sui%20percorsi%20pedonali%20e%20i%20sentieri%20%28LPS%29.md) | Legge federale del 4 ottobre 1985 sui percorsi pedonali e i sentieri (LPS) | LPS | 1987-01-01 | 1996-02-01 ([RU 1996 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214)) |
 | [704.1](704.1%20Ordinanza%20sui%20percorsi%20pedonali%20ed%20i%20sentieri%20%28OPS%29.md) | Ordinanza del 26 novembre 1986 sui percorsi pedonali ed i sentieri (OPS) | OPS | 1987-01-01 | 2008-07-01 |
