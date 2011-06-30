@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Atti
 
@@ -22,6 +22,7 @@
 | [916.405.4](916.405.4%20Ordinanza%20sull%27aiuto%20al%20Servizio%20consultivo%20e%20sanitario%20in%20materia%20di%20allevamento%20di%20piccoli%E2%80%A6%20%28OSSPR%29.md) | Ordinanza del 13 gennaio 1999 sull'aiuto al Servizio consultivo e sanitario in materia di allevamento di piccoli ruminanti (OSSPR) | OSSPR | 1999-02-01 | 2008-01-01 ([RU 2007 4525](https://fedlex.data.admin.ch/eli/oc/2007/637)) |
 | [916.407](916.407%20Ordinanza%20concernente%20l%27assegnazione%20di%20contributi%20ai%20costi%20per%20l%27eliminazione%20dei%20sottoprodotti%E2%80%A6.md) | Ordinanza del 10 novembre 2004 concernente l'assegnazione di contributi ai costi per l'eliminazione dei sottoprodotti di origine animale |  | 2005-01-01 | 2011-07-01 ([RU 2011 2699](https://fedlex.data.admin.ch/eli/oc/2011/372)) |
 | [916.408](916.408%20Ordinanza%20concernente%20il%20Sistema%20d%27informazione%20per%20il%20Servizio%20veterinario%20pubblico%20%28O-SISVet%29%20%282008%29.md) | Ordinanza del 29 ottobre 2008 concernente il Sistema d'informazione per il Servizio veterinario pubblico (O-SISVet) | O-SISVet | 2009-01-01 | 2009-01-01 ([RU 2008 5589](https://fedlex.data.admin.ch/eli/oc/2008/775)) |
+| [916.441.22](916.441.22%20Ordinanza%20concernente%20i%20sottoprodotti%20di%20origine%20animale%20%28OSOAn%29.md) | Ordinanza del 25 maggio 2011 concernente i sottoprodotti di origine animale (OSOAn) | OSOAn | 2011-07-01 | 2011-07-01 ([RU 2011 2699](https://fedlex.data.admin.ch/eli/oc/2011/372)) |
 | [916.443.10](916.443.10%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20e%20prodotti%20animali%20%28OITE%29%20%282007%29.md) | Ordinanza del 18 aprile 2007 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali (OITE) | OITE | 2007-05-01 | 2011-07-01 ([RU 2011 2699](https://fedlex.data.admin.ch/eli/oc/2011/372)) |
 | [916.443.103](916.443.103%20Ordinanza%20dell%27UFV%20che%20istituisce%20misure%20per%20impedire%20l%27introduzione%20dell%27afta%20epizootica%20dalla%E2%80%A6.md) | Ordinanza dell'UFV del 27 gennaio 2011 che istituisce misure per impedire l'introduzione dell'afta epizootica dalla Bulgaria |  | 2011-01-28 | 2011-01-28 ([RU 2011 499](https://fedlex.data.admin.ch/eli/oc/2011/71)) |
 | [916.443.105](916.443.105%20Ordinanza%20dell%27USAV%20concernente%20i%20provvedimenti%20di%20lotta%20contro%20l%27anemia%20infettiva%20equina%20in%20equidi%E2%80%A6%20%282010%29.md) | Ordinanza dell'USAV del 13 settembre 2010 concernente i provvedimenti di lotta contro l'anemia infettiva equina in equidi provenienti dalla Romania |  | 2010-10-01 | 2010-10-01 ([RU 2010 4045](https://fedlex.data.admin.ch/eli/oc/2010/587)) |
