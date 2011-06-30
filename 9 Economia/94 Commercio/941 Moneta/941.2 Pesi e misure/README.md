@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
+![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [941.210](941.210%20Ordinanza%20sugli%20strumenti%20di%20misurazione%20%28OStrM%29.md) | Ordinanza del 15 febbraio 2006 sugli strumenti di misurazione (OStrM) | OStrM | 2006-10-30 | 2011-01-01 ([RU 2010 4489](https://fedlex.data.admin.ch/eli/oc/2010/635)) |
 | [941.210.1](941.210.1%20Ordinanza%20del%20DFGP%20concernente%20gli%20strumenti%20di%20misurazione%20del%20livello%20sonoro.md) | Ordinanza del DFGP del 24 settembre 2010 concernente gli strumenti di misurazione del livello sonoro |  | 2011-01-01 | 2011-01-01 ([RU 2010 4501](https://fedlex.data.admin.ch/eli/oc/2010/639)) |
 | [941.210.2](941.210.2%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20utilizzati%20per%20determinare%20il%20tenore%20alcolico%E2%80%A6.md) | Ordinanza del DFGP del 5 ottobre 2010 sugli strumenti di misurazione utilizzati per determinare il tenore alcolico e la quantità di alcol (Ordinanza sulla determinazione del tenore alcolico, OTAl) | OTAl | 2011-01-01 | 2011-01-01 ([RU 2010 4595](https://fedlex.data.admin.ch/eli/oc/2010/664)) |
+| [941.210.3](941.210.3%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20dei%20gas%20di%20scarico%20degli%20impianti%E2%80%A6%20%28OMGC%29.md) | Ordinanza del DFGP del 22 aprile 2011 sugli strumenti di misurazione dei gas di scarico degli impianti a combustione (OMGC) | OMGC | 2011-07-01 | 2011-07-01 ([RU 2011 2177](https://fedlex.data.admin.ch/eli/oc/2011/296)) |
 | [941.211](941.211%20Ordinanza%20del%20DFGP%20sulle%20misure%20di%20volume.md) | Ordinanza del DFGP del 19 marzo 2006 sulle misure di volume |  | 2006-10-30 | 2006-10-30 ([RU 2006 1525](https://fedlex.data.admin.ch/eli/oc/2006/246)) |
 | [941.212](941.212%20Ordinanza%20del%20DFGP%20sugli%20impianti%20di%20misurazione%20di%20liquidi%20diversi%20dall%E2%80%99acqua.md) | Ordinanza del DFGP sugli impianti di misurazione di liquidi diversi dall’acqua |  | 2006-10-30 | 2011-01-01 ([RU 2010 4595](https://fedlex.data.admin.ch/eli/oc/2010/664)) |
 | [941.213](941.213%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20per%20pesare%20a%20funzionamento%20non%20automatico%20%28OSPNA%29.md) | Ordinanza del DFGP del 16 aprile 2004 sugli strumenti per pesare a funzionamento non automatico (OSPNA) |  | 2004-05-01 | 2006-10-30 ([RU 2006 4189](https://fedlex.data.admin.ch/eli/oc/2006/625)) |
