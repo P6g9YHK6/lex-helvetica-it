@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [916.171](916.171%20Ordinanza%20sulla%20messa%20in%20commercio%20di%20concimi%20%28Ordinanza%20sui%20concimi%2C%20OCon%29.md) | Ordinanza del 10 gennaio 2001 sulla messa in commercio di concimi (Ordinanza sui concimi, OCon) | OCon | 2001-03-01 | 2010-07-01 ([RU 2010 2631](https://fedlex.data.admin.ch/eli/oc/2010/350)) |
+| [916.171](916.171%20Ordinanza%20sulla%20messa%20in%20commercio%20di%20concimi%20%28Ordinanza%20sui%20concimi%2C%20OCon%29.md) | Ordinanza del 10 gennaio 2001 sulla messa in commercio di concimi (Ordinanza sui concimi, OCon) | OCon | 2001-03-01 | 2011-07-01 ([RU 2011 2403](https://fedlex.data.admin.ch/eli/oc/2011/348)) |
 | [916.171.1](916.171.1%20Ordinanza%20del%20DFE%20sulla%20messa%20in%20commercio%20di%20concimi%20%28Ordinanza%20DFE%20sul%20libro%20dei%20concimi%2C%20OLCon%29.md) | Ordinanza del DFE sulla messa in commercio di concimi (Ordinanza DFE sul libro dei concimi, OLCon) | OLCon | 2008-01-01 | 2009-01-01 ([RU 2008 5847](https://fedlex.data.admin.ch/eli/oc/2008/807)) |
