@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [825.150](825.150%20Regolamento%20sull%E2%80%99igiene%20delle%20acque%20balneabili.md) | Regolamento sull’igiene delle acque balneabili |  | 2004-12-03 | 2004-12-03 |
+| [825.150](825.150%20Regolamento%20sull%E2%80%99igiene%20delle%20acque%20balneabili.md) | Regolamento sull’igiene delle acque balneabili |  | 2004-12-03 | 2011-07-15 |
