@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -11,7 +11,6 @@
 | [822.11](822.11%20Legge%20federale%20sul%20lavoro%20nell%27industria%2C%20nell%27artigianato%20e%20nel%20commercio%20%28Legge%20sul%20lavoro%2C%20LL%29.md) | Legge federale del 13 marzo 1964 sul lavoro nell'industria, nell'artigianato e nel commercio (Legge sul lavoro, LL) | LL | 1966-02-01 | 2008-08-01 ([RU 2008 3437](https://fedlex.data.admin.ch/eli/oc/2008/447)) |
 | [822.111](822.111%20Ordinanza%201%20concernente%20la%20legge%20sul%20lavoro%20%28OLL%201%29.md) | Ordinanza 1 del 10 maggio 2000 concernente la legge sul lavoro (OLL 1) | OLL 1 | 2000-08-01 | 2011-08-01 ([RU 2011 3381](https://fedlex.data.admin.ch/eli/oc/2011/455)) |
 | [822.111.52](822.111.52%20Ordinanza%20del%20DFE%20sui%20lavori%20pericolosi%20o%20gravosi%20durante%20la%20gravidanza%20e%20la%20maternit%C3%A0%20%28Ordinanza%E2%80%A6.md) | Ordinanza del DFE sui lavori pericolosi o gravosi durante la gravidanza e la maternità (Ordinanza sulla protezione della maternità) |  | 2001-04-01 | 2008-10-01 ([RU 2008 4487](https://fedlex.data.admin.ch/eli/oc/2008/625)) |
-| [822.111.71](822.111.71%20Ordinanza%20del%20DFE%20concernente%20la%20competenza%20territoriale%20degli%20organi%20dell%27ispezione%20federale%E2%80%A6.md) | Ordinanza del DFE del 7 agosto 2002 concernente la competenza territoriale degli organi dell'ispezione federale del lavoro |  | 2002-09-01 | 2002-09-01 ([RU 2002 2676](https://fedlex.data.admin.ch/eli/oc/2002/377)) |
 | [822.112](822.112%20Ordinanza%202%20concernente%20la%20legge%20sul%20lavoro%20%28OLL%202%29%20%28Disposizioni%20speciali%20per%20determinate%20categorie%E2%80%A6.md) | Ordinanza 2 del 10 maggio 2000 concernente la legge sul lavoro (OLL 2) (Disposizioni speciali per determinate categorie di aziende e di lavoratori) | OLL 2 | 2000-08-01 | 2010-01-01 ([RU 2009 6549](https://fedlex.data.admin.ch/eli/oc/2009/803)) |
 | [822.112.1](822.112.1%20Ordinanza%20del%20DFE%20per%20la%20designazione%20di%20stazioni%20e%20aeroporti%20secondo%20l%E2%80%99articolo%2026a%20capoverso%202%E2%80%A6.md) | Ordinanza del DFE per la designazione di stazioni e aeroporti secondo l’articolo 26a capoverso 2 dell’ordinanza 2 concernente la legge sul lavoro |  | 2006-07-01 | 2011-04-01 ([RU 2011 943](https://fedlex.data.admin.ch/eli/oc/2011/140)) |
 | [822.113](822.113%20Ordinanza%203%20concernente%20la%20legge%20sul%20lavoro%20%28OLL%203%29%20%28Tutela%20della%20salute%29.md) | Ordinanza 3 del 18 agosto 1993 concernente la legge sul lavoro (OLL 3) (Tutela della salute) | OLL 3 | 1993-10-01 | 2010-05-01 ([RU 2009 6289](https://fedlex.data.admin.ch/eli/oc/2009/767)) |
