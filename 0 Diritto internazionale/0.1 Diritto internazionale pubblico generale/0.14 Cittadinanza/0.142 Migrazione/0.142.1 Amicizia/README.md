@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 193](https://img.shields.io/badge/Atti-193-A3261F)
+![Atti: 194](https://img.shields.io/badge/Atti-194-A3261F)
 
 ## Settori
 
@@ -155,6 +155,7 @@
 | [0.142.116.147](0.142.116.147%20Accordo%20con%20la%20Nuova%20Zelanda%20sullo%20scambio%20di%20stagisti%20%281984%29.md) | Accordo del 28 giugno 1984 tra la Svizzera e la Nuova Zelanda sullo scambio di stagisti |  | 1984-05-01 | 1984-05-01 ([RU 1985 1642](https://fedlex.data.admin.ch/eli/oc/1985/1642_1642_1642)) |
 | [0.142.116.162](0.142.116.162%20Accordo%20tra%20Consiglio%20federale%20svizzero%20e%20il%20Governo%20del%20Sultanato%20dell%27Oman%20sulla%20soppressione%E2%80%A6%20%282010%29.md) | Accordo del 6 agosto 2010 tra Consiglio federale svizzero e il Governo del Sultanato dell'Oman sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico, di servizio o speciale |  | 2010-11-18 | 2010-11-18 ([RU 2010 5031](https://fedlex.data.admin.ch/eli/oc/2010/717)) |
 | [0.142.116.211](0.142.116.211%20Scambio%20di%20note%20con%20il%20Governo%20della%20Repubblica%20dell%27Uzbekistan%20concernente%20la%20libert%C3%A0%E2%80%A6%20%281996%29.md) | Scambio di note del 31 ottobre 1996 tra il Consiglio federale svizzero e il Governo della Repubblica dell'Uzbekistan concernente la libertà di viaggio |  | 1996-12-14 | 1996-12-14 ([RU 1997 925](https://fedlex.data.admin.ch/eli/oc/1997/925_925_925)) |
+| [0.142.116.242](0.142.116.242%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Palau%20sulla%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%282011%29.md) | Accordo del 2 maggio 2011 tra il Consiglio federale svizzero e il Governo della Repubblica di Palau sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico, ufficiale o di servizio |  | 2011-08-14 | 2011-08-14 ([RU 2011 3661](https://fedlex.data.admin.ch/eli/oc/2011/512)) |
 | [0.142.116.361](0.142.116.361%20Trattato%20d%27amicizia%2C%20di%20commercio%20e%20di%20domicilio%20con%20il%20Regno%20dei%20Paesi%20Bassi%20%28con%20Protocollo%20add.%29.md) | Trattato d'amicizia, di commercio e di domicilio del 19 agosto 1875 fra la Confederazione Svizzera e il Regno dei Paesi Bassi (con Protocollo add.) |  | 1878-10-01 | 1997-01-10 ([RU 1998 2316](https://fedlex.data.admin.ch/eli/oc/1998/2316_2316_2316)) |
 | [0.142.116.361.1](0.142.116.361.1%20Scambio%20di%20note%20che%20modifica%20il%20Trattato%20d%27amicizia%2C%20di%20commercio%20e%20di%20domicilio%20con%20il%20Regno%E2%80%A6%20%281996%29.md) | Scambio di note del 13 e 24 giugno 1996 che modifica il Trattato d'amicizia, di commercio e di domicilio fra la Confederazione Svizzera e il Regno dei Paesi Bassi |  | 1997-01-10 | 1997-01-10 ([RU 1998 2316](https://fedlex.data.admin.ch/eli/oc/1998/2316_2316_2316)) |
 | [0.142.116.363](0.142.116.363%20Dichiarazione%20con%20il%20Regno%20dei%20Paesi%20Bassi%20concernente%20l%27avviso%20reciproco%20dell%27ammissione%E2%80%A6%20%281909%29.md) | Dichiarazione del 25 marzo/17 aprile 1909 fra la Confederazione Svizzera e il Regno dei Paesi Bassi concernente l'avviso reciproco dell'ammissione degli alienati d'uno dei due Stati negli asili dell'altro Stato e della loro uscita da questi istituti |  | 1909-04-17 | 1909-04-17 ([RU 25 414](https://fedlex.data.admin.ch/eli/oc/25/414_475_414)) |
