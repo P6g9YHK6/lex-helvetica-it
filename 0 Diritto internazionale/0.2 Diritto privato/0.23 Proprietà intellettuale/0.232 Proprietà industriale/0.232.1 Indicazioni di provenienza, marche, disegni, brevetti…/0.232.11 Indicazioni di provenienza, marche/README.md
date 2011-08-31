@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -17,6 +17,7 @@
 | [0.232.111.193.49](0.232.111.193.49%20Trattato%20con%20la%20Repubblica%20Francese%20sulla%20protezione%20delle%E2%80%A6%20%28con%20Protocollo%2C%20All.%20e%20Scambio%20di%20lett.%29.md) | Trattato del 14 maggio 1974 tra la Confederazione Svizzera e la Repubblica Francese sulla protezione delle indicazioni di provenienza, delle denominazioni d'origine e di altre denominazioni geografiche (con Protocollo, All. e Scambio di lett.) |  | 1975-10-10 | 1975-10-10 ([RU 1975 1657](https://fedlex.data.admin.ch/eli/oc/1975/1657_1657_1657)) |
 | [0.232.111.194.18](0.232.111.194.18%20Trattato%20con%20la%20Repubblica%20popolare%20ungherese%20sulla%20protezione%20delle%E2%80%A6%20%28con%20Protocollo%20e%20All.%29.md) | Trattato del 14 dicembre 1979 tra la Confederazione Svizzera e la Repubblica popolare ungherese sulla protezione delle indicazioni di provenienza, delle denominazioni d'origine e di altre denominazioni geografiche (con Protocollo e All.) |  | 1981-08-14 | 1981-08-14 ([RU 1981 1027](https://fedlex.data.admin.ch/eli/oc/1981/1027_1027_1027)) |
 | [0.232.111.196.54](0.232.111.196.54%20Trattato%20con%20la%20Repubblica%20portoghese%20sulla%20protezione%20delle%20indicazioni%E2%80%A6%20%28con%20Protocollo%20e%20All.%29.md) | Trattato del 16 settembre 1977 tra la Confederazione Svizzera e la Repubblica portoghese sulla protezione delle indicazioni di provenienza, delle denominazioni d'origine e delle denominazioni analoghe (con Protocollo e All.) |  | 1980-05-14 | 1980-05-14 ([RU 1980 477](https://fedlex.data.admin.ch/eli/oc/1980/477_477_477)) |
+| [0.232.111.196.65](0.232.111.196.65%20Accordo%20tra%20il%20Consiglio%20federale%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%28con%20app.%29.md) | Accordo del 29 aprile 2010 tra il Consiglio federale della Confederazione Svizzera e il Governo della Federazione Russa sulla protezione delle indicazioni geografiche e delle denominazioni di origine (con app.) |  | 2011-09-01 | 2011-09-01 ([RU 2011 3731](https://fedlex.data.admin.ch/eli/oc/2011/526)) |
 | [0.232.111.197.41](0.232.111.197.41%20Trattato%20con%20la%20Repubblica%20Socialista%20Cecoslovacca%20sulla%20protezione%20delle%E2%80%A6%20%28con%20Protocollo%20e%20All.%29.md) | Trattato del 16 novembre 1973 tra la Confederazione Svizzera e la Repubblica Socialista Cecoslovacca sulla protezione delle indicazioni di provenienza, delle denominazioni d'origine e di altre denominazioni geografiche (con Protocollo e All.) |  | 1976-01-14 | 1976-01-14 ([RU 1975 1657](https://fedlex.data.admin.ch/eli/oc/1975/1657_1657_1657)) |
 | [0.232.112.1](0.232.112.1%20Trattato%20sul%20diritto%20dei%20marchi%20%28con%20RE%29.md) | Trattato del 27 ottobre 1994 sul diritto dei marchi (con RE) |  | 1997-05-01 | 2009-09-03 ([RU 2009 5125](https://fedlex.data.admin.ch/eli/oc/2009/600)) |
 | [0.232.112.11](0.232.112.11%20Trattato%20di%20Singapore%20sul%20diritto%20dei%20marchi%20%28con%20RE%29.md) | Trattato di Singapore sul diritto dei marchi del 27 marzo 2006 (con RE) |  | 2009-03-16 | 2011-04-21 ([RU 2011 2289](https://fedlex.data.admin.ch/eli/oc/2011/316)) |
