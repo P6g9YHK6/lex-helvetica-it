@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -15,10 +15,6 @@
 | [5.3.1.5](5.3.1.5%20Accordo%20intercantonale%20sulle%20scuole%20universitarie%20professionali%20%28ASUP%29.md) | Accordo intercantonale sulle scuole universitarie professionali | ASUP | 2004-12-03 | 2005-10-01 |
 | [5.3.1.5.1](5.3.1.5.1%20Decreto%20legislativo%20concernente%20l%E2%80%99adesione%20all%E2%80%99accordo%20intercantonale%20sulle%20scuole%20universitarie%E2%80%A6%20%28ASUP%29.md) | Decreto legislativo concernente l’adesione all’accordo intercantonale sulle scuole universitarie professionali (ASUP), del 4 giugno 1998 |  | 2002-07-12 | 2002-07-12 |
 | [5.3.1.5.2](5.3.1.5.2%20Decreto%20legislativo%20concernente%20la%20ratifica%20della%20revisione%20dell%E2%80%99Accordo%20intercantonale%20sulle%E2%80%A6%20%28ASUP%29.md) | Decreto legislativo concernente la ratifica della revisione dell’Accordo intercantonale sulle scuole universitarie professionali (ASUP) del 12 giugno 2003 |  | 2004-12-03 | 2004-12-03 |
-| [5.3.1.6.1](5.3.1.6.1%20Regolamento%20della%20formazione%20di%20base%20dei%20docenti%20titolari%20di%20scuola%20dell%E2%80%99infanzia%20e%20di%20scuola%E2%80%A6.md) | Regolamento della formazione di base dei docenti titolari di scuola dell’infanzia e di scuola elementare dell’Alta scuola pedagogica |  | 2006-05-01 | 2006-05-01 |
-| [5.3.1.6.2](5.3.1.6.2%20Regolamento%20concernente%20la%20formazione%20complementare%20dei%20docenti%20di%20scuola%20dell%E2%80%99infanzia%20o%20di%20scuola%E2%80%A6.md) | Regolamento concernente la formazione complementare dei docenti di scuola dell’infanzia o di scuola elementare che intendono insegnare nella scuola media |  | 2004-09-01 | 2008-02-29 |
-| [5.3.1.6.3](5.3.1.6.3%20Regolamento%20della%20formazione%20pedagogica%20dei%20docenti%20di%20scuola%20media%20dell%E2%80%99Alta%20scuola%20pedagogica.md) | Regolamento della formazione pedagogica dei docenti di scuola media dell’Alta scuola pedagogica |  | 2006-05-01 | 2009-02-01 |
-| [5.3.1.6.4](5.3.1.6.4%20Regolamento%20della%20formazione%20pedagogica%20dei%20docenti%20di%20Scuola%20media%20e%20Scuola%20media%20superiore%E2%80%A6.md) | Regolamento della formazione pedagogica dei docenti di Scuola media e Scuola media superiore dell’Alta scuola pedagogica |  | 2008-09-01 | 2008-09-01 |
 | [5.3.2.1.1](5.3.2.1.1%20Regolamento%20del%20Corso%20di%20giornalismo%20della%20Svizzera%20italiana.md) | Regolamento del Corso di giornalismo della Svizzera italiana |  | 2002-07-12 | 2002-07-12 |
 | [5.3.2.2.1](5.3.2.2.1%20Regolamento%20della%20Scuola%20superiore%20di%20informatica%20di%20gestione%20%28SSIG%29.md) | Regolamento della Scuola superiore di informatica di gestione (SSIG) |  | 2005-04-08 | 2011-06-03 |
 | [5.3.2.3.1](5.3.2.3.1%20Regolamento%20sulla%20Scuola%20superiore%20alberghiera%20e%20del%20turismo%20%28SSAT%29.md) | Regolamento sulla Scuola superiore alberghiera e del turismo (SSAT) |  | 2002-07-12 | 2006-09-29 |
