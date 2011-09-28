@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [131.211](131.211%20Costituzione%20del%20Cantone%20di%20Zurigo.md) | Costituzione del Cantone di Zurigo, del 27 febbraio 2005 |  | 2006-01-01 | 2011-09-29 |
 | [131.213](131.213%20Costituzione%20del%20Cantone%20di%20Lucerna.md) | Costituzione del Cantone di Lucerna, del 17 giugno 2007 |  | 2008-01-01 | 2008-01-01 ([fga/2008/359](https://fedlex.data.admin.ch/eli/fga/2008/359)) |
 | [131.214](131.214%20Costituzione%20del%20Cantone%20di%20Uri.md) | Costituzione del Cantone di Uri, del 28 ottobre 1984 |  | 1985-01-01 | 2011-09-29 |
 | [131.216.1](131.216.1%20Costituzione%20del%20Cantone%20di%20Obvaldo.md) | Costituzione del Cantone di Obvaldo, del 19 maggio 1968 |  | 1969-04-27 | 2011-09-29 |
