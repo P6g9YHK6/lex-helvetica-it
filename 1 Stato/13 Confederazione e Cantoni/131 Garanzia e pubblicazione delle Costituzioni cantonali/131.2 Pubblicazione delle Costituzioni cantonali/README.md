@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [131.216.1](131.216.1%20Costituzione%20del%20Cantone%20di%20Obvaldo.md) | Costituzione del Cantone di Obvaldo, del 19 maggio 1968 |  | 1969-04-27 | 2011-09-29 |
 | [131.216.2](131.216.2%20Costituzione%20del%20Cantone%20di%20Nidvaldo.md) | Costituzione del Cantone di Nidvaldo, del 10 ottobre 1965 |  | 1965-10-10 | 2011-03-02 |
 | [131.219](131.219%20Costituzione%20del%20Cantone%20di%20Friburgo.md) | Costituzione del Cantone di Friburgo, del 16 maggio 2004 |  | 2005-01-01 | 2010-06-08 ([fga/2005/51](https://fedlex.data.admin.ch/eli/fga/2005/51)) |
+| [131.221](131.221%20Costituzione%20del%20Cantone%20di%20Soletta.md) | Costituzione del Cantone di Soletta, dell'8 giugno 1986 |  | 1988-01-01 | 2011-09-29 |
 | [131.222.1](131.222.1%20Costituzione%20del%20Cantone%20di%20Basilea%20Citt%C3%A0.md) | Costituzione del Cantone di Basilea Città, del 23 marzo 2005 |  | 2006-07-13 | 2006-07-13 ([fga/2006/614](https://fedlex.data.admin.ch/eli/fga/2006/614)) |
 | [131.223](131.223%20Costituzione%20del%20Cantone%20di%20Sciaffusa.md) | Costituzione del Cantone di Sciaffusa, del 17 giugno 2002 |  | 2003-01-01 | 2011-03-02 |
 | [131.224.1](131.224.1%20Costituzione%20del%20Cantone%20di%20Appenzello%20Esterno.md) | Costituzione del Cantone di Appenzello Esterno, del 30 aprile 1995 |  | 1996-05-01 | 2011-09-29 ([fga/1996/1_1021_965_841](https://fedlex.data.admin.ch/eli/fga/1996/1_1021_965_841)) |
