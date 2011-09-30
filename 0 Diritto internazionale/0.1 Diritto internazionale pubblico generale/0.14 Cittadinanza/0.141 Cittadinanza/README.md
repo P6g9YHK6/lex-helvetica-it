@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.141.0](0.141.0%20Convenzione%20intesa%20a%20ridurre%20il%20numero%20dei%20casi%20di%20apolidia%20%281973%29.md) | Convenzione del 13 settembre 1973 intesa a ridurre il numero dei casi di apolidia |  | 1992-06-18 | 2001-09-13 ([RU 1992 1778](https://fedlex.data.admin.ch/eli/oc/1992/1778_1778_1778)) |
+| [0.141.113.6](0.141.113.6%20Convenzione%20con%20la%20Repubblica%20federale%20di%20Germania%20concernente%20l%27obbligo%20di%20prestare%E2%80%A6%20%28con%20all.%20e%20prot.%29.md) | Convenzione del 20 agosto 2009 tra la Confederazione Svizzera e la Repubblica federale di Germania concernente l'obbligo di prestare servizio militare delle persone con doppia cittadinanza (con all. e prot.) |  | 2011-10-01 | 2011-10-01 ([RU 2011 4367](https://fedlex.data.admin.ch/eli/oc/2011/598)) |
 | [0.141.116.3](0.141.116.3%20Convenzione%20con%20la%20Repubblica%20d%27Austria%20relativa%20al%20servizio%20militare%20delle%20persone%20con%E2%80%A6%20%28con%20formulari%29.md) | Convenzione del 19 marzo 1999 tra la Confederazione Svizzera e la Repubblica d'Austria relativa al servizio militare delle persone con doppia cittadinanza (con formulari) |  | 2001-01-01 | 2001-01-01 ([RU 2002 13](https://fedlex.data.admin.ch/eli/oc/2002/4)) |
 | [0.141.126.3](0.141.126.3%20Convenzione%20con%20la%20Colombia%20concernente%20il%20servizio%20militare%20%281959%29.md) | Convenzione del 15 gennaio 1959 tra la Svizzera e la Colombia concernente il servizio militare |  | 1963-02-06 | 1963-02-06 ([RU 1963 149](https://fedlex.data.admin.ch/eli/oc/1963/145_141_149)) |
 | [0.141.133.6](0.141.133.6%20Convenzione%20con%20gli%20Stati%20Uniti%20d%27America%20concernente%20gli%20obblighi%20militari%20delle%20persone%20aventi%E2%80%A6%20%281937%29.md) | Convenzione dell'11 novembre 1937 tra la Svizzera e gli Stati Uniti d'America concernente gli obblighi militari delle persone aventi la doppia nazionalità |  | 1938-12-07 | 1938-12-07 ([RU 54 896](https://fedlex.data.admin.ch/eli/oc/54/854_878_896)) |
