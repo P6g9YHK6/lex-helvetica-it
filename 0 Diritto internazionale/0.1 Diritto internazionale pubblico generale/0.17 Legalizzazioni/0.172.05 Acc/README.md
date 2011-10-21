@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.172.052.68](0.172.052.68%20Accordo%20con%20la%20Comunit%C3%A0%20europea%20su%20alcuni%20aspetti%20relativi%20agli%20appalti%20pubblici%20%281999%29.md) | Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea su alcuni aspetti relativi agli appalti pubblici (con allegati e atto finale) |  | 2002-06-01 | 2002-06-01 ([RU 2002 1951](https://fedlex.data.admin.ch/eli/oc/2002/296)) |
+| [0.172.052.68](0.172.052.68%20Accordo%20con%20la%20Comunit%C3%A0%20europea%20su%20alcuni%20aspetti%20relativi%20agli%20appalti%20pubblici%20%281999%29.md) | Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea su alcuni aspetti relativi agli appalti pubblici (con allegati e atto finale) |  | 2002-06-01 | 2011-10-22 ([RU 2002 1527](https://fedlex.data.admin.ch/eli/oc/2002/242)) |
