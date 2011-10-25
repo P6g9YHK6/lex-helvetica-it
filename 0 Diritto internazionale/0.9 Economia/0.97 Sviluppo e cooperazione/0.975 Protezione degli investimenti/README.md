@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 94](https://img.shields.io/badge/Atti-94-A3261F)
+![Atti: 95](https://img.shields.io/badge/Atti-95-A3261F)
 
 ## Atti
 
@@ -89,6 +89,7 @@
 | [0.975.269.8](0.975.269.8%20Convenzione%20con%20la%20Repubblica%20Democratica%20del%20Sudan%20per%20l%27incremento%E2%80%A6%20%28con%20Scambio%20di%20lettere%29.md) | Convenzione del 17 febbraio 1974 tra la Confederazione Svizzera e la Repubblica Democratica del Sudan per l'incremento e la protezione reciproca degli investimenti (con Scambio di lettere) |  | 1974-12-14 | 1974-12-14 ([RU 1975 97](https://fedlex.data.admin.ch/eli/oc/1975/97_97_97)) |
 | [0.975.271.2](0.975.271.2%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%28con%20Scambio%20di%20lettere%29.md) | Accordo del 23 settembre 1981 tra il Governo della Confederazione Svizzera e il Governo della Repubblica democratica Socialista dello Sri Lanka concernente il promovimento e la protezione reciproca degli investimenti (con Scambio di lettere) |  | 1982-02-12 | 1982-02-12 ([RU 1982 929](https://fedlex.data.admin.ch/eli/oc/1982/929_929_929)) |
 | [0.975.272.7](0.975.272.7%20Accordo%20con%20la%20Repubblica%20Araba%20Siriana%20concernente%20la%20promozione%20e%20la%20protezione%20reciproca%E2%80%A6%20%282007%29.md) | Accordo del 9 maggio 2007 tra la Confederazione Svizzera e la Repubblica Araba Siriana concernente la promozione e la protezione reciproca degli investimenti |  | 2008-07-01 | 2008-07-01 ([RU 2009 335](https://fedlex.data.admin.ch/eli/oc/2009/56)) |
+| [0.975.272.9](0.975.272.9%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Tagikistan%20concernente%20la%20promozione%20e%20la%20protezione%E2%80%A6%20%282009%29.md) | Accordo dell' 11 giugno 2009 tra il Consiglio federale svizzero e il Governo della Repubblica del Tagikistan concernente la promozione e la protezione reciproca degli investimenti |  | 2011-10-26 | 2011-10-26 ([RU 2011 5535](https://fedlex.data.admin.ch/eli/oc/2011/780)) |
 | [0.975.273.2](0.975.273.2%20Accordo%20con%20la%20Repubblica%20Unita%20della%20Tanzania%20concernente%20la%20promozione%20e%20la%20protezione%E2%80%A6%20%282004%29.md) | Accordo dell' 8 aprile 2004 tra la Confederazione Svizzera e la Repubblica Unita della Tanzania concernente la promozione e la protezione reciproca degli investimenti |  | 2006-04-06 | 2006-04-06 ([RU 2006 3235](https://fedlex.data.admin.ch/eli/oc/2006/488)) |
 | [0.975.274.1](0.975.274.1%20Accordo%20con%20la%20Repubblica%20Federativa%20Ceca%20e%20Slovacca%20concernente%20la%20promozione%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 5 ottobre 1990 tra la Confederazione Svizzera e la Repubblica Federativa Ceca e Slovacca concernente la promozione e la tutela reciproche degli investimenti (con Protocollo) |  | 1991-08-07 | 1991-08-07 ([RU 1991 2079](https://fedlex.data.admin.ch/eli/oc/1991/2079_2079_2079)) |
 | [0.975.274.5](0.975.274.5%20Accordo%20con%20il%20Regno%20di%20Thailandia%20concernente%20la%20promozione%20e%20la%20protezione%20reciproca%E2%80%A6%20%28con%20prot.%29.md) | Accordo del 17 novembre 1997 tra la Confederazione Svizzera e il Regno di Thailandia concernente la promozione e la protezione reciproca degli investimenti (con prot.) |  | 1999-07-21 | 1999-07-21 ([RU 2002 2529](https://fedlex.data.admin.ch/eli/oc/2002/341)) |
