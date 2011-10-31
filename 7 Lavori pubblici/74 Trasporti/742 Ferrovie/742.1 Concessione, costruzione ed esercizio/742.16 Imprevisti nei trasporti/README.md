@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [742.161](742.161%20Ordinanza%20sulla%20notifica%20e%20l%27inchiesta%20relative%20a%20infortuni%20e%20incidenti%20gravi%20nell%27esercizio%E2%80%A6.md) | Ordinanza del 28 giugno 2000 sulla notifica e l'inchiesta relative a infortuni e incidenti gravi nell'esercizio dei mezzi pubblici di trasporto (Ordinanza concernente le inchieste sugli infortuni, OII) | OII | 2000-10-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
+| [742.161](742.161%20Ordinanza%20sulla%20notifica%20e%20l%27inchiesta%20relative%20a%20infortuni%20e%20incidenti%20gravi%20nell%27esercizio%E2%80%A6.md) | Ordinanza del 28 giugno 2000 sulla notifica e l'inchiesta relative a infortuni e incidenti gravi nell'esercizio dei mezzi pubblici di trasporto (Ordinanza concernente le inchieste sugli infortuni, OII) | OII | 2000-10-01 | 2011-11-01 ([RU 2011 4573](https://fedlex.data.admin.ch/eli/oc/2011/648)) |
