@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
+![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
 
 ## Atti
 
@@ -36,6 +36,7 @@
 | [672.956.3](672.956.3%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20il%20Messico%20per%20evitare%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un Protocollo che modifica la Convenzione tra la Svizzera e il Messico per evitare le doppie imposizioni |  | 2010-12-23 | 2010-12-23 ([RU 2010 6367](https://fedlex.data.admin.ch/eli/oc/2010/891)) |
 | [672.959.8](672.959.8%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20la%20Norvegia%20per%20evitare%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un Protocollo che modifica la Convenzione tra la Svizzera e la Norvegia per evitare le doppie imposizioni e il relativo scambio di note |  | 2010-12-22 | 2010-12-22 ([RU 2011 195](https://fedlex.data.admin.ch/eli/oc/2011/31)) |
 | [672.959.81](672.959.81%20Ordinanza%20concernente%20la%20convenzione%20svizzero-norvegese%20di%20doppia%20imposizione.md) | Ordinanza del 19 ottobre 2005 concernente la convenzione svizzero-norvegese di doppia imposizione |  | 2006-01-01 | 2007-01-01 ([RU 2005 4915](https://fedlex.data.admin.ch/eli/oc/2005/662)) |
+| [672.963.6](672.963.6%20Decreto%20federale%20che%20approva%20una%20Convenzione%20con%20i%20Paesi%20Bassi%20per%20evitare%20la%20doppia%20imposizione.md) | Decreto federale del 17 giugno 2011 che approva una Convenzione tra la Svizzera e i Paesi Bassi per evitare la doppia imposizione |  | 2011-11-09 | 2011-11-09 ([RU 2011 4965](https://fedlex.data.admin.ch/eli/oc/2011/723)) |
 | [672.963.61](672.963.61%20Decreto%20del%20Consiglio%20federale%20concernente%20l%27esecuzione%20della%20convenzione%20con%20il%20Regno%20dei%20Paesi%E2%80%A6.md) | Decreto del Consiglio federale del 28 marzo 1952 concernente l'esecuzione della convenzione tra la Confederazione Svizzera e il Regno dei Paesi Bassi intesa a evitare i casi di doppia imposizione in materia d'imposte sul reddito e sulla sostanza (Rimborso delle imposte alla fonte riscosse sui redditi di capitali) |  | 1952-04-10 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [672.964.9](672.964.9%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20la%20Polonia%20per%20evitare%E2%80%A6.md) | Decreto federale del 17 giugno 2011 che approva un Protocollo che modifica la Convenzione tra la Svizzera e la Polonia per evitare le doppie imposizioni |  | 2011-10-17 | 2011-10-17 ([RU 2011 4891](https://fedlex.data.admin.ch/eli/oc/2011/698)) |
 | [672.965.6](672.965.6%20Decreto%20federale%20che%20approva%20una%20Convenzione%20con%20il%20Qatar%20per%20evitare%20le%20doppie%20imposizioni.md) | Decreto federale del 18 giugno 2010 che approva una Convenzione tra la Svizzera e il Qatar per evitare le doppie imposizioni |  | 2010-12-15 | 2010-12-15 ([RU 2011 61](https://fedlex.data.admin.ch/eli/oc/2011/13)) |
