@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [672.202](672.202%20Ordinanza%20concernente%20i%20provvedimenti%20contro%20l%27uso%20senza%20causa%20legittima%20delle%20convenzioni%20conchiuse%E2%80%A6.md) | Ordinanza del 14 dicembre 1962 concernente i provvedimenti contro l'uso senza causa legittima delle convenzioni conchiuse dalla Confederazione per evitare le doppie imposizioni |  | 1962-12-31 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [672.203](672.203%20Ordinanza%20concernente%20lo%20sgravio%20fiscale%20dei%20dividendi%20svizzeri%20da%20partecipazioni%20determinanti%E2%80%A6.md) | Ordinanza del 22 dicembre 2004 concernente lo sgravio fiscale dei dividendi svizzeri da partecipazioni determinanti di società straniere |  | 2005-01-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [672.204](672.204%20Ordinanza%20sull%27assistenza%20amministrativa%20secondo%20le%20convenzioni%20per%20evitare%20le%20doppie%E2%80%A6%20%28OACDI%29.md) | Ordinanza del 1° settembre 2010 sull'assistenza amministrativa secondo le convenzioni per evitare le doppie imposizioni (OACDI) | OACDI | 2010-10-01 | 2010-10-01 ([RU 2010 4017](https://fedlex.data.admin.ch/eli/oc/2010/580)) |
+| [672.3](672.3%20Legge%20federale%20sul%20riconoscimento%20di%20convenzioni%20private%20per%20evitare%20le%20doppie%20imposizioni%E2%80%A6.md) | Legge federale del 17 giugno 2011 sul riconoscimento di convenzioni private per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio |  | 2011-11-15 | 2011-11-15 ([RU 2011 4797](https://fedlex.data.admin.ch/eli/oc/2011/685)) |
 | [672.911.81](672.911.81%20Ordinanza%20concernente%20la%20convenzione%20svizzero-sudafricana%20di%20doppia%20imposizione.md) | Ordinanza del 14 novembre 2007 concernente la convenzione svizzero-sudafricana di doppia imposizione |  | 2009-01-27 | 2009-01-27 ([RU 2009 867](https://fedlex.data.admin.ch/eli/oc/2009/146)) |
 | [672.913.610](672.913.610%20Ordinanza%20concernente%20la%20convenzione%20germano-svizzera%20di%20doppia%20imposizione.md) | Ordinanza del 30 aprile 2003 concernente la convenzione germano-svizzera di doppia imposizione |  | 2003-07-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [672.916.3](672.916.3%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20l%27Austria%20intesa%20ad%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un Protocollo che modifica la Convenzione tra la Svizzera e l'Austria intesa ad evitare la doppia imposizione |  | 2011-03-01 | 2011-03-01 ([RU 2011 821](https://fedlex.data.admin.ch/eli/oc/2011/121)) |
