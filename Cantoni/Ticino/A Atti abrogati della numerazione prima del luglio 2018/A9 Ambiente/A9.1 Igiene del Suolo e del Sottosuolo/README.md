@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -13,6 +13,5 @@
 | [9.1.7.1.11](9.1.7.1.11%20Decreto%20legislativo%20concernente%20lo%20stanziamento%20di%20un%20credito%20quadro%20di%20franchi%202%E2%80%99000%E2%80%99000.%E2%80%A6.md) | Decreto legislativo concernente lo stanziamento di un credito quadro di franchi 2’000’000.-- per la promozione di teleriscaldamenti a legna |  | 2009-07-28 | 2009-07-28 |
 | [9.1.7.1.2](9.1.7.1.2%20Decreto%20legislativo%20concernente%20lo%20stanziamento%20di%20un%20credito%20quadro%20di%20fr.%204%E2%80%99800%E2%80%99000.%E2%80%A6.md) | Decreto legislativo concernente lo stanziamento di un credito quadro di fr. 4’800’000.--, per il periodo 2006-2009, allo scopo di promuovere il risanamento e la costruzione di edifici secondo gli standard Minergie e lo sfruttamento delle energie rinnovabili indigene |  | 2006-05-12 | 2006-05-12 |
 | [9.1.7.1.3](9.1.7.1.3%20Decreto%20esecutivo%20concernente%20le%20condizioni%20per%20l%E2%80%99ottenimento%20dei%20sussidi%20per%20la%20promozione%E2%80%A6.md) | Decreto esecutivo concernente le condizioni per l’ottenimento dei sussidi per la promozione del risanamento e della costruzione di edifici secondo gli standard MINERGIE e dello sfruttamento delle energie rinnovabili indigene |  | 2006-08-25 | 2008-11-28 |
-| [9.1.7.1.7](9.1.7.1.7%20Decreto%20esecutivo%20concernente%20le%20condizioni%20per%20l%E2%80%99ottenimento%20dei%20sussidi%20e%20dei%20crediti%E2%80%A6.md) | Decreto esecutivo concernente le condizioni per l’ottenimento dei sussidi e dei crediti per la promozione dell’energia del legno, in particolare dei teleriscaldamenti di quartiere a legna per il periodo 2009-2011 |  | 2009-08-01 | 2009-08-01 |
 | [9.1.7.1.9](9.1.7.1.9%20Decreto%20legislativo%20concernente%20l%E2%80%99approvazione%20della%20seconda%20tranche%20di%20fr.%2030%E2%80%99000%E2%80%99000.%E2%80%93%20del%20credito%E2%80%A6.md) | Decreto legislativo concernente l’approvazione della seconda tranche di fr. 30’000’000.– del credito quadro complessivo, per il periodo 2011-2020, di fr. 65’000’000.– , in conformità al decreto legislativo del 17 marzo 2011 concernente l’attuazione di una politica energetica integrata attraverso un programma di incentivi per l’impiego parsimonioso e razionale dell’energia (efficienza energetica), la produzione e l’utilizzazione di energia da fonti indigene rinnovabili e la distribuzione di energia termica tramite reti di teleriscaldamento, nonché attraverso il sostegno e la promozione della formazione, della postformazione e della consulenza nel settore dell’energia |  | 2009-07-28 | 2011-05-10 |
 | [9.1.7.2.1](9.1.7.2.1%20Decreto%20legislativo%20concernente%20l%27%20aumento%20del%20capitale%20di%20dotazione%20dell%27%20Azienda%20Elettrica%E2%80%A6.md) | Decreto legislativo concernente l' aumento del capitale di dotazione dell' Azienda Elettrica Ticinese da 20 a 40 milioni di franchi |  | 1972-09-08 | 1972-09-08 |
