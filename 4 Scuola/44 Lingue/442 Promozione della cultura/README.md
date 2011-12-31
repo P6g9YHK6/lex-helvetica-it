@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [442.11](442.11%20Ordinanza%20sulla%20tutela%20delle%20belle%20arti%20da%20parte%20della%20Confederazione%20%281924%29.md) | Ordinanza del 29 settembre 1924 sulla tutela delle belle arti da parte della Confederazione |  | 1924-10-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [442.13](442.13%20Regolamento%20della%20Fondazione%20Goffredo%20Keller.md) | Regolamento della Fondazione Goffredo Keller, del 1° giugno 1948 |  | 1948-06-05 | 2007-09-01 ([RU 2007 3989](https://fedlex.data.admin.ch/eli/oc/2007/534)) |
+| [442.132.3](442.132.3%20Ordinanza%20del%2027%20ottobre%20del%20Consiglio%20di%20fondazione%E2%80%A6%20%28Ordinanza%20sul%20personale%20di%20Pro%20Helvetia%29.md) | Ordinanza del 27 ottobre del Consiglio di fondazione sul personale della Fondazione Pro Helvetia (Ordinanza sul personale di Pro Helvetia) |  | 2012-01-01 | 2012-01-01 ([RU 2011 5629](https://fedlex.data.admin.ch/eli/oc/2011/790)) |
 | [442.21](442.21%20Ordinanza%20sulla%20promozione%20del%20design%20e%20della%20fotografia%20%28Ordinanza%20sulla%20promozione%20del%20design%29.md) | Ordinanza del 7 dicembre 2007 sulla promozione del design e della fotografia (Ordinanza sulla promozione del design) |  | 2008-01-01 | 2008-01-01 ([RU 2007 7043](https://fedlex.data.admin.ch/eli/oc/2007/919)) |
