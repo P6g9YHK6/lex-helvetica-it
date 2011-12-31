@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [832.20](832.20%20Legge%20federale%20sull%27assicurazione%20contro%20gli%20infortuni%20%28LAINF%29.md) | Legge federale del 20 marzo 1981 sull'assicurazione contro gli infortuni (LAINF) | LAINF | 1984-01-01 | 2009-06-01 ([RU 2009 2411](https://fedlex.data.admin.ch/eli/oc/2009/296)) |
+| [832.20](832.20%20Legge%20federale%20sull%27assicurazione%20contro%20gli%20infortuni%20%28LAINF%29.md) | Legge federale del 20 marzo 1981 sull'assicurazione contro gli infortuni (LAINF) | LAINF | 1984-01-01 | 2012-01-01 ([RU 2011 4745](https://fedlex.data.admin.ch/eli/oc/2011/673)) |
 | [832.202](832.202%20Ordinanza%20sull%27assicurazione%20contro%20gli%20infortuni%20%28OAINF%29.md) | Ordinanza del 20 dicembre 1982 sull'assicurazione contro gli infortuni (OAINF) | OAINF | 1984-01-01 | 2008-01-01 ([RU 2007 3667](https://fedlex.data.admin.ch/eli/oc/2007/457)) |
 | [832.205.12](832.205.12%20Ordinanza%20sulla%20consegna%20di%20mezzi%20ausiliari%20da%20parte%20dell%27assicurazione%20contro%20gli%20infortuni%20%28OMAINF%29.md) | Ordinanza del 18 ottobre 1984 sulla consegna di mezzi ausiliari da parte dell'assicurazione contro gli infortuni (OMAINF) | OMAINF | 1984-01-01 | 1984-01-01 ([RU 1984 1227](https://fedlex.data.admin.ch/eli/oc/1984/1227_1227_1227)) |
 | [832.205.27](832.205.27%20Ordinanza%2009%20sulle%20indennit%C3%A0%20di%20rincaro%20ai%20beneficiari%20di%20rendite%20dell%27assicurazione%20infortuni%E2%80%A6%20%282008%29.md) | Ordinanza 09 del 29 ottobre 2008 sulle indennità di rincaro ai beneficiari di rendite dell'assicurazione infortuni obbligatoria |  | 2009-01-01 | 2009-01-01 ([RU 2008 5191](https://fedlex.data.admin.ch/eli/oc/2008/729)) |
