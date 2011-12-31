@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -16,7 +16,6 @@
 | [831.425.4](831.425.4%20Ordinanza%20del%20DFI%20concernente%20le%20tabelle%20di%20calcolo%20della%20prestazione%20d%27uscita%20secondo%20l%27articolo%E2%80%A6.md) | Ordinanza del DFI del 24 novembre 1999 concernente le tabelle di calcolo della prestazione d'uscita secondo l'articolo 22<i>b</i> della legge sul libero passaggio |  | 2000-01-01 | 2000-01-01 ([RU 1999 3605](https://fedlex.data.admin.ch/eli/oc/1999/521)) |
 | [831.426.3](831.426.3%20Ordinanza%20sull%27adeguamento%20delle%20rendite%20superstiti%20e%20invalidit%C3%A0%20all%27evoluzione%20dei%20prezzi.md) | Ordinanza del 16 settembre 1987 sull'adeguamento delle rendite superstiti e invalidità all'evoluzione dei prezzi |  | 1988-01-01 | 1992-01-01 ([RU 1992 1289](https://fedlex.data.admin.ch/eli/oc/1992/1289_1289_1289)) |
 | [831.432.1](831.432.1%20Ordinanza%20sul%20%C2%ABFondo%20di%20garanzia%20LPP%C2%BB%20%28OFG%29.md) | Ordinanza del 22 giugno 1998 sul «Fondo di garanzia LPP» (OFG) | OFG | 1998-07-01 | 2012-01-01 ([RU 2011 3435](https://fedlex.data.admin.ch/eli/oc/2011/461)) |
-| [831.432.2](831.432.2%20Regolamento%20sull%27organizzazione%20del%20%C2%ABFondo%20di%20garanzia%20LPP%C2%BB.md) | Regolamento del 17 maggio 1985 sull'organizzazione del «Fondo di garanzia LPP» |  | 1986-01-15 | 1999-11-03 ([RU 1999 3045](https://fedlex.data.admin.ch/eli/oc/1999/466)) |
 | [831.434](831.434%20Ordinanza%20concernente%20i%20diritti%20dell%27istituto%20collettore%20in%20materia%20di%20previdenza%20professionale.md) | Ordinanza del 28 agosto 1985 concernente i diritti dell'istituto collettore in materia di previdenza professionale |  | 1985-01-01 | 1985-01-01 ([RU 1985 1256](https://fedlex.data.admin.ch/eli/oc/1985/1256_1256_1256)) |
 | [831.435.1](831.435.1%20Ordinanza%20concernente%20la%20vigilanza%20nella%20previdenza%20professionale%20%28OPP%201%29.md) | Ordinanza del 22 giugno 2011 concernente la vigilanza nella previdenza professionale (OPP 1) | OPP 1 | 2012-01-01 | 2012-01-01 ([RU 2011 3425](https://fedlex.data.admin.ch/eli/oc/2011/460)) |
 | [831.435.2](831.435.2%20Ordinanza%20sulle%20tasse%20per%20la%20vigilanza%20di%20istituti%20della%20previdenza%20professionale%20%28OTPP%29.md) | Ordinanza del 17 ottobre 1984 sulle tasse per la vigilanza di istituti della previdenza professionale (OTPP) | OTPP | 1984-10-17 | 2005-01-01 ([RU 2004 4279](https://fedlex.data.admin.ch/eli/oc/2004/644)) |
