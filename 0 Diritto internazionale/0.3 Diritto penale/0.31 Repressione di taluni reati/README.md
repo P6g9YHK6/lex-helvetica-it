@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -18,6 +18,7 @@
 | [0.311.371](0.311.371%20Accordo%20addizionale%20concernente%20l%27abolizione%20della%20schiavit%C3%B9%2C%20della%20tratta%20degli%20schiavi%20e%20delle%E2%80%A6%20%281956%29.md) | Accordo addizionale del 7 settembre 1956 concernente l'abolizione della schiavitù, della tratta degli schiavi e delle istituzioni e pratiche analoghe alla schiavitù |  | 1964-07-28 | 2008-04-15 ([RU 2008 3745](https://fedlex.data.admin.ch/eli/oc/2008/501)) |
 | [0.311.41](0.311.41%20Accordo%20internazionale%20per%20reprimere%20la%20diffusione%20delle%20pubblicazioni%20oscene%20%281910%29.md) | Accordo internazionale del 4 maggio 1910 per reprimere la diffusione delle pubblicazioni oscene |  | 1911-09-15 | 2011-07-27 ([RU 2011 3665](https://fedlex.data.admin.ch/eli/oc/2011/513)) |
 | [0.311.42](0.311.42%20Convenzione%20internazionale%20per%20la%20repressione%20della%20circolazione%20e%20del%20traffico%20delle%E2%80%A6%20%28con%20Atto%20finale%29.md) | Convenzione internazionale del 12 settembre 1923 per la repressione della circolazione e del traffico delle pubblicazioni oscene (con Atto finale) |  | 1926-02-01 | 2011-07-26 ([RU 2011 3573](https://fedlex.data.admin.ch/eli/oc/2011/493)) |
+| [0.311.43](0.311.43%20Convenzione%20sulla%20cibercriminalit%C3%A0%20%282001%29.md) | Convenzione del 23 novembre 2001 sulla cibercriminalità |  | 2012-01-01 | 2012-01-01 ([RU 2011 6293](https://fedlex.data.admin.ch/eli/oc/2011/887)) |
 | [0.311.51](0.311.51%20Convenzione%20internazionale%20per%20la%20lotta%20contro%20la%20falsificazione%20delle%20monete%20%28con%20Protocollo%29.md) | Convenzione internazionale del 20 aprile 1929 per la lotta contro la falsificazione delle monete (con Protocollo) |  | 1949-04-01 | 2008-06-18 ([RU 2008 4055](https://fedlex.data.admin.ch/eli/oc/2008/558)) |
 | [0.311.53](0.311.53%20Convenzione%20sul%20riciclaggio%2C%20la%20ricerca%2C%20il%20sequestro%20e%20la%20confisca%20dei%20proventi%20di%20reato%20%281990%29.md) | Convenzione dell'8 novembre 1990 sul riciclaggio, la ricerca, il sequestro e la confisca dei proventi di reato |  | 1993-09-01 | 2009-06-23 ([RU 2009 3951](https://fedlex.data.admin.ch/eli/oc/2009/502)) |
 | [0.311.54](0.311.54%20Convenzione%20delle%20Nazioni%20Unite%20contro%20la%20criminalit%C3%A0%20organizzata%20transnazionale%20%282000%29.md) | Convenzione delle Nazioni Unite del 15 novembre 2000 contro la criminalità organizzata transnazionale |  | 2006-11-26 | 2011-06-17 ([RU 2011 3309](https://fedlex.data.admin.ch/eli/oc/2011/442)) |
