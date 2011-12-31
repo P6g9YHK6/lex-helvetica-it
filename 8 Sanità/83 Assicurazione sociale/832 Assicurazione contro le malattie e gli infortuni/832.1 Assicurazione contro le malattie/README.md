@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [832.10](832.10%20Legge%20federale%20sull%27assicurazione%20malattie%20%28LAMal%29.md) | Legge federale del 18 marzo 1994 sull'assicurazione malattie (LAMal) | LAMal | 1996-01-01 | 2011-01-01 ([RU 2009 3517](https://fedlex.data.admin.ch/eli/oc/2009/432)) |
+| [832.10](832.10%20Legge%20federale%20sull%27assicurazione%20malattie%20%28LAMal%29.md) | Legge federale del 18 marzo 1994 sull'assicurazione malattie (LAMal) | LAMal | 1996-01-01 | 2012-01-01 ([RU 2009 4755](https://fedlex.data.admin.ch/eli/oc/2009/559)) |
 | [832.102](832.102%20Ordinanza%20sull%27assicurazione%20malattie%20%28OAMal%29.md) | Ordinanza del 27 giugno 1995 sull'assicurazione malattie (OAMal) | OAMal | 1996-01-01 | 2011-12-01 ([RU 2011 5037](https://fedlex.data.admin.ch/eli/oc/2011/738)) |
 | [832.102.4](832.102.4%20Ordinanza%20sulla%20garanzia%20della%20qualit%C3%A0%20dei%20programmi%20di%20diagnosi%20precoce%20del%20cancro%20del%20seno%E2%80%A6.md) | Ordinanza del 23 giugno 1999 sulla garanzia della qualità dei programmi di diagnosi precoce del cancro del seno mediante mammografia |  | 1999-07-01 | 1999-07-01 ([RU 1999 2168](https://fedlex.data.admin.ch/eli/oc/1999/341)) |
 | [832.103](832.103%20Ordinanza%20che%20limita%20il%20numero%20di%20fornitori%20di%20prestazioni%20ammessi%20ad%20esercitare%20la%20propria%E2%80%A6%20%28OLNF%29.md) | Ordinanza del 3 luglio 2002 che limita il numero di fornitori di prestazioni ammessi ad esercitare la propria attività a carico dell'assicurazione obbligatoria contro le malattie (OLNF) | OLNF | 2002-07-04 | 2010-01-01 ([RU 2009 5339](https://fedlex.data.admin.ch/eli/oc/2009/638)) |
