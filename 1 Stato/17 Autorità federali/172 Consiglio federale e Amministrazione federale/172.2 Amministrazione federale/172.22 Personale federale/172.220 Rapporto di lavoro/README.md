@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
+![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
 
 ## Atti
 
@@ -41,3 +41,4 @@
 | [172.220.141.1](172.220.141.1%20Regolamento%20di%20previdenza%20per%20gli%20impiegati%20e%20i%20beneficiari%20di%20rendite%20della%20Cassa%20di%20previdenza%E2%80%A6%20%28RPIC%29.md) | Regolamento di previdenza del 15 giugno 2007 per gli impiegati e i beneficiari di rendite della Cassa di previdenza della Confederazione (RPIC) | RPIC | 2012-01-01 | 2012-01-01 ([RU 2012 1281](https://fedlex.data.admin.ch/eli/oc/2012/190)) |
 | [172.220.142](172.220.142%20Ordinanza%20sull%27organo%20paritetico%20della%20cassa%20di%20previdenza%20del%20settore%20dei%20PF%20%28OOP-PF%29.md) | Ordinanza del 4 luglio 2007 sull'organo paritetico della cassa di previdenza del settore dei PF (OOP-PF) | OOP-PF | 2007-09-01 | 2009-01-01 ([RU 2008 2923](https://fedlex.data.admin.ch/eli/oc/2008/404)) |
 | [172.220.142.1](172.220.142.1%20Regolamento%20di%20previdenza%20della%20Cassa%20di%20previdenza%20del%20Settore%20dei%20PF%20per%20i%20collaboratori%E2%80%A6%20%28RP-PF%201%29.md) | Regolamento di previdenza del 3 dicembre 2007 della Cassa di previdenza del Settore dei PF per i collaboratori del Settore dei PF (RP-PF 1) | RP-PF 1 | 2012-01-01 | 2012-01-01 ([RU 2012 1347](https://fedlex.data.admin.ch/eli/oc/2012/191)) |
+| [172.220.142.2](172.220.142.2%20Regolamento%20di%20previdenza%20della%20Cassa%20di%20previdenza%20del%20Settore%20dei%20PF%20per%20i%20professori%E2%80%A6%20%28RP-PF%202%29.md) | Regolamento di previdenza del 3 dicembre 2007 della Cassa di previdenza del Settore dei PF per i professori dei PF (RP-PF 2) | RP-PF 2 | 2012-01-01 | 2012-01-01 ([RU 2012 1405](https://fedlex.data.admin.ch/eli/oc/2012/192)) |
