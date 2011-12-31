@@ -1,33 +1,31 @@
 ---
 sr: "711"
-title: "Legge federale sulla espropriazione (LEspr)"
+title: "Legge federale del 20 giugno 1930 sull'espropriazione (LEspr)"
 short: "LEspr"
 eli: "https://fedlex.data.admin.ch/eli/cc/47/689_701_723"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/47/689_701_723/20070101/it"
-version_date: "2007-01-01"
-stale: true
-current_version_date: "2008-08-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/47/689_701_723/20120101/it"
+version_date: "2012-01-01"
 type: "Legge federale"
 adopted: "1930-06-20"
 in_force_since: "1932-01-01"
 source_format: "pdf-a"
 ---
 
-# Legge federale sulla espropriazione 
+# Legge federale sull’espropriazione 
 
 ## (LEspr)[^lespr_1-1]
 
-del 20 giugno 1930 (Stato 13  giugno 2006)
+del 20 giugno 1930 (Stato 1° gennaio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto gli articoli 22<sup>ter</sup> e 23 della Costituzione federale[^lespr_1-2];[^lespr_1-3] visto il messaggio del Consiglio federale del 21 giugno 1926[^lespr_1-4],
+visti gli articoli 22<sup>ter</sup> e 23 della Costituzione federale[^lespr_1-2];[^lespr_1-3] visto il messaggio del Consiglio federale del 21 giugno 1926[^lespr_1-4],
 
 decreta:
 
-[^lespr_1-1]: Introdotto dal n. I 5 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). 
-[^lespr_1-2]: [CS 1 3; RU 1969 1267]. Vedi ora gli art. 26, 36 e 81 della Cost. federale del 18 apr. 1999 (RS 101). 
-[^lespr_1-3]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^lespr_1-1]: Introdotto dal n. I 5 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). 
+[^lespr_1-2]: [CS 1 3; RU 1969 1267]. Vedi ora gli art. 26, 36 e 81 della Cost. del 18 apr. 1999 (RS 101). 
+[^lespr_1-3]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 [^lespr_1-4]: FF 1926 391 
 
 ## Capo I. Diritto d’espropriazione
@@ -38,7 +36,7 @@ I. Requisiti [^art_1-1] Il diritto d’espropriazione può essere conferito per 
 
 <sup>2</sup> Esso non può essere esercitato che nella misura necessaria allo scopo prefisso.
 
-[^art_1-1]: Introdotto dal n. I 5 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). 
+[^art_1-1]: Introdotto dal n. I 5 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). 
 
 ### Art. 2 <a id="art-2"></a>
 
@@ -55,8 +53,8 @@ II. Esercizio La Confederazione può esercitare essa medesima il diritto di espr
 
 <sup>3</sup> Se il diritto d’espropriazione, nel caso del capoverso 2, deve essere ancora espressamente conferito, la decisione spetta al Dipartimento competente. Qualora trattisi di concessioni, rimane riservato il conferimento del diritto d’espropriazione da parte dell’autorità concedente.[^art_3-2]
 
-[^art_3-1]: Introdotto dal n. I 5 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). 
-[^art_3-2]: Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^art_3-1]: Introdotto dal n. I 5 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). 
+[^art_3-2]: Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 
 ### III. Estensione
 
@@ -64,13 +62,13 @@ II. Esercizio La Confederazione può esercitare essa medesima il diritto di espr
 
 Il diritto d’espropriazione può essere esercitato:
 
-- a. per la costruzione, la trasformazione, la manutenzione e l’esercizio di un’opera nonchè per il futuro ampliamento di essa;
+- a. per la costruzione, la trasformazione, la manutenzione e l’esercizio di un’opera nonché per il futuro ampliamento di essa;
 - b. per il trasporto ed il deposito del materiale da costruzione occorrente;
 - c. per l’acquisto di esso materiale qualora non sia possibile ottenerlo altrimenti che a condizioni molto onerose;
 - d.[^art_4-1] in rapporto con un’opera per i provvedimenti di protezione, ripristino e sostituzione secondo le prescrizioni del diritto federale sulla protezione dell’ambiente, della natura e del paesaggio;
 - e.[^art_4-2] per l’esecuzione dei provvedimenti necessari alla sostituzione di diritti espropriati con prestazioni reali o necessari alla tutela di interessi pubblici.
 
-[^art_4-1]: Nuovo testo giusta il n. I 5 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). 
+[^art_4-1]: Nuovo testo giusta il n. I 5 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). 
 [^art_4-2]: Originaria lett. d. 
 
 ### IV. Oggetto
@@ -83,11 +81,11 @@ Il diritto d’espropriazione può essere esercitato:
 
 ### V. Limitazioni
 
-#### 1. Quanto alla
+#### 1. Quanto alla durata
 
 ##### Art. 6 <a id="art-6"></a>
 
-<sup>1</sup> L’espropriazione a titolo temporaneo è limitata nella sua durata a cinque anni al più, semprechè la legge, la risoluzione del Consiglio federale od una convenzione non disponga diversamente. Il termine decorre dalla immissione in possesso e scade in ogni caso tre mesi dopo il compimento dell’opera.
+<sup>1</sup> L’espropriazione a titolo temporaneo è limitata nella sua durata a cinque anni al più, sempreché la legge, la risoluzione del Consiglio federale od una convenzione non disponga diversamente. Il termine decorre dalla immissione in possesso e scade in ogni caso tre mesi dopo il compimento dell’opera.
 
 <sup>2</sup> Se l’espropriazione a titolo temporaneo fa perdere ad un diritto il suo valore essenziale per l’espropriato, questi può pretendere l’espropriazione a titolo permanente.
 
@@ -113,7 +111,7 @@ Ove l’esecuzione dell’opera abbia per effetto di far perdere grandi estensio
 
 <sup>1</sup> Le bellezze naturali devono essere conservate nella misura del possibile.
 
-<sup>2</sup> Gli impianti devono essere eseguiti in modo da deturpare il meno posibile il paesaggio.
+<sup>2</sup> Gli impianti devono essere eseguiti in modo da deturpare il meno possibile il paesaggio.
 
 #### 5. Fontane e sorgenti
 
@@ -121,7 +119,7 @@ Ove l’esecuzione dell’opera abbia per effetto di far perdere grandi estensio
 
 I diritti sulle fontane, sorgenti e sui corsi d’acqua indispensabili ad un fondo, ad un servizio di fornitura d’acqua o ad un altro impianto idraulico d’utilità pubblica non possono essere espropriati se non quando l’espropriante fornisca un equivalente d’acqua bastevole.
 
-#### 6. Parti costitutive e accessori
+#### 6. Parti costitutive e
 
 ##### Art. 11 <a id="art-11"></a>
 
@@ -153,9 +151,9 @@ a richiesta dell’espropriante, se l’espropriato può usarne in modo profitte
 
 <sup>2</sup> La richiesta d’ampliamento dev’essere presentata al momento della discussione sulla stima, esigendo una duplice stima (art. 71); in caso di ricorso al Tribunale amministrativo federale contro la decisione della commissione di stima relativa all’espropriazione parziale, la richiesta d’ampliamento può essere presentata insieme con detto ricorso. L’espropriante deve dichiarare entro il termine di 20 giorni dalla fissazione definitiva dell’indennità se egli opta per l’espropriazione parziale o per l’espropriazione totale.[^art_13-1]
 
-[^art_13-1]: Nuovo testo giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_13-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
-### VII. Rinunzia all’espropriazione
+### VII. Rinunzia all’espropria-
 
 #### Art. 14 <a id="art-14"></a>
 
@@ -173,8 +171,8 @@ a richiesta dell’espropriante, se l’espropriato può usarne in modo profitte
 
 <sup>2</sup> Il danno derivante da questi atti preparatori dà diritto ad un pieno risarcimento, il cui importo è fissato definitivamente, a spese dell’espropriante, dall’autorità designata dal Governo cantonale. Il Consiglio federale regola la procedura.[^art_15-2]
 
-[^art_15-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
-[^art_15-2]: Nuovo testo del per. giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_15-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_15-2]: Nuovo testo del per. giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
 ## Capo II. Indennità
 
@@ -226,12 +224,12 @@ Nel fissare l’indennità devono essere tenuti in conto tutti i pregiudizi subi
 
 <sup>4</sup> Se l’indennità definitiva supera l’importo già pagato, l’eccedenza deve fruttare interesse, al saggio usuale, dal giorno del trasferimento della proprietà fino a quello del pagamento. Un importo ricevuto in più dev’essere restituito.
 
-[^art_19-1]: Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). Vedi anche il n. II di quest’ultima legge (RS 711 in fine, disp. fin. mod. 18 mar. 1971). 
-[^art_19-2]: Nuovo testo del per. giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_19-1]: Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). Vedi anche il n. II di quest’ultima legge (RS 711 in fine, disp. fin. mod. 18 mar. 1971). 
+[^art_19-2]: Nuovo testo del per. giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
 #### 1bis.[^1bis_stima_in_generale-1] Stima in generale
 
-[^1bis_stima_in_generale-1]: Nuova numerazione giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^1bis_stima_in_generale-1]: Nuova numerazione giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 
 ##### Art. 20 <a id="art-20"></a>
 
@@ -245,7 +243,7 @@ Nel fissare l’indennità devono essere tenuti in conto tutti i pregiudizi subi
 
 ##### Art. 21 <a id="art-21"></a>
 
-<sup>1</sup> Nella stima del valore venale di fondi devesi tener conto anche delle servitù che esistono al momento del deposito del piano di espropriazione, eccettuati gli usufrutti, nonchè dei diritti annotati nel registro fondiario derivanti da contratti di pigione e di affitto.
+<sup>1</sup> Nella stima del valore venale di fondi devesi tener conto anche delle servitù che esistono al momento del deposito del piano di espropriazione, eccettuati gli usufrutti, nonché dei diritti annotati nel registro fondiario derivanti da contratti di pigione e di affitto.
 
 <sup>2</sup> Se nel registro fondiario sono annotati altri diritti personali, come diritti di prelazione, ricupera o compera, si dedurrà l’importo dell’indennità da corrispondere ai titolari di tali diritti in conformità dell’articolo 23.
 
@@ -301,9 +299,9 @@ Non è dovuta alcuna indennità per diritti e pretese che derivino da atti illec
 
 #### Art. 27 <a id="art-27"></a>
 
-<sup>1</sup> L’espropriante deve allestire, per ogni Comune toccato dall’opera, un piano da cui risultino la natura, l’estensione e l’ubicazione dell’opera stessa, le zone di sicurezza necessarie, nonchè i provvedimenti previsti a tutela dell’interesse pubblico.
+<sup>1</sup> L’espropriante deve allestire, per ogni Comune toccato dall’opera, un piano da cui risultino la natura, l’estensione e l’ubicazione dell’opera stessa, le zone di sicurezza necessarie, nonché i provvedimenti previsti a tutela dell’interesse pubblico.
 
-<sup>2</sup> Deve inoltre allestire, per ogni Comune, un piano d’espropriazione ed una tabella dei fondi di cui si chiede l’espropriazione, con indicazione dei proprietari dei fondi e delle superfici nonchè dei diritti reali limitati da espropriare (tabella dei diritti da espropriare) risultanti dal registro fondiario o dagli altri registri pubblici.
+<sup>2</sup> Deve inoltre allestire, per ogni Comune, un piano d’espropriazione ed una tabella dei fondi di cui si chiede l’espropriazione, con indicazione dei proprietari dei fondi e delle superfici nonché dei diritti reali limitati da espropriare (tabella dei diritti da espropriare) risultanti dal registro fondiario o dagli altri registri pubblici.
 
 <sup>3</sup> Nel caso d’espropriazione per futuri ampliamenti di opere pubbliche già esistenti, bastano il piano d’espropriazione e la tabella dei diritti da espropriare.
 
@@ -313,7 +311,7 @@ Non è dovuta alcuna indennità per diritti e pretese che derivino da atti illec
 
 #### Art. 28 <a id="art-28"></a>
 
-Prima del deposito pubblico dei piani (art. 30), le modificazioni dello stato dei luoghi rese necessarie dall’opera da costruire devono essere tracciate sul terreno mediante picchettamenti. Si devono inoltre stabilire dei profili, quando non riesca altrimenti facile di rendersi conto delle conseguenze che derivano dall’opera alle particelle non espropriate e a fondi vicini, nonchè alle strade e ad altre opere pubbliche.
+Prima del deposito pubblico dei piani (art. 30), le modificazioni dello stato dei luoghi rese necessarie dall’opera da costruire devono essere tracciate sul terreno mediante picchettamenti. Si devono inoltre stabilire dei profili, quando non riesca altrimenti facile di rendersi conto delle conseguenze che derivano dall’opera alle particelle non espropriate e a fondi vicini, nonché alle strade e ad altre opere pubbliche.
 
 ### III. Complementi
 
@@ -327,7 +325,7 @@ Prima del deposito pubblico dei piani (art. 30), le modificazioni dello stato de
 
 <sup>4</sup> Un esemplare dei piani rimane depositato presso l’ufficio municipale fino a che sia compiuta l’opera.
 
-<sup>5</sup> Quando si tratti d’impianti elettrici a corrente forte, il presidente della commissione di stima comunica all’Ispettorato federale degli impianti a corrente forte i piani destinati ad essere depositati nei Comuni.
+<sup>5</sup> Quando si tratti d’impianti elettrici a corrente forte, il presidente della commissione di stima comunica all’Ispettorato federale degli impianti a corrente forte i piani destinati ad essere depositati nei Co-muni.
 
 ### IV. Avvisi
 
@@ -417,7 +415,7 @@ Entro il termine per le notificazioni e nello stesso modo si devono pure present
 
 ###### Art. 37 <a id="art-37"></a>
 
-Hanno l’obbligo di notificare le loro pretese i conduttori e gli affittuari nonchè i titolari di servitù e di diritti personali annotati (art. 23 e 24 cpv. 2). I diritti di pegno e gli oneri fondiari gravanti un fondo di cui è chiesta l’espropriazione non devono essere notificati; i diritti d’usufrutto lo devono essere solo in quanto si affermi che dalla privazione dell’oggetto dell’usufrutto derivi un danno (art. 24).
+Hanno l’obbligo di notificare le loro pretese i conduttori e gli affittuari nonché i titolari di servitù e di diritti personali annotati (art. 23 e 24 cpv. 2). I diritti di pegno e gli oneri fondiari gravanti un fondo di cui è chiesta l’espropriazione non devono essere notificati; i diritti d’usufrutto lo devono essere solo in quanto si affermi che dalla privazione dell’oggetto dell’usufrutto derivi un danno (art. 24).
 
 #### 3. Diritti notori
 
@@ -448,14 +446,14 @@ Ove l’espropriato sia stato impedito, senza sua colpa, di presentare entro il 
 <sup>1</sup> Le pretese d’indennità si possono far valere anche dopo trascorso il termine per le notificazioni e dopo la procedura di stima:
 
 - a. quando un interessato fornisca la prova che egli od il suo rappresentante sono stati, senza loro colpa, impediti di far valere la pretesa oppure che ha avuto solo più tardi contezza dell’esistenza di un tale diritto;
-- b. quando l’espropriante pretenda sopprimere o menomare un diritto, contrariamente a quanto prevedono i piani depositati e la tabella dei diritti da espropriare o l’avviso personale, oppure quando un danno dell’espropriato, che al momento del deposito dei piani o della comunicazione dell’avviso personale non era prevedibile o non lo era in quella misura, si riveli solo durante la costruzione dell’opera o dopo la sua esecuzione o come conseguenza dell’uso dell’opera stessa.
+- b. quando l’espropriante pretenda sopprimere o menomare un diritto, contrariamente a quanto prevedono i piani depositati e la tabella dei diritti da espropriare o l’avviso personale, oppure quando un danno dell’espropriato, che al momento del deposito dei piani o della comunicazione dell’avviso personale non era prevedibile o non lo era in quella misura, si riveli solo durante la costruzione dell’opera o dopo la sua esecuzione o co-me conseguenza dell’uso dell’opera stessa.
 
 <sup>2</sup> Sono da considerare come perente le pretese d’indennità che non vengono fatte valere davanti al presidente della commissione di stima:
 
 - a. nel caso del capoverso 1 lettera a, entro trenta giorni dalla cessazione dell’impedimento oppure dacché l’espropriato ha avuto contezza dell’esistenza del suo diritto, e
 - b. nel caso del capoverso 1 lettera b, entro sei mesi dacché l’espropriato ha avuto contezza della soppressione del diritto, della sua menomazione o del danno.
 
-[^art_41-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^art_41-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 
 ### VII. Bando di espropriazione
 
@@ -465,13 +463,17 @@ Ove l’espropriato sia stato impedito, senza sua colpa, di presentare entro il 
 
 Dal giorno in cui è stato reso pubblicamente noto il deposito dei piani e, nella procedura abbreviata, da quello in cui l’avviso è stato notificato all’espropriato, non è più lecito compiere senza il consenso dell’espropriante degli atti di disposizione, di diritto o di fatto, che rendano l’espropriazione più gravosa.
 
-#### 2. Annotazione nel registro fondiario
+#### 2. Menzione nel registro fondiario[^2_menzione_nel_registro_fondiario-1]
+
+[^2_menzione_nel_registro_fondiario-1]: Nuovo testo giusta il n. II 5 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845). 
 
 ##### Art. 43 <a id="art-43"></a>
 
-<sup>1</sup> Producendo un attestato dell’ufficio municipale da cui risulti che i piani sono stati depositati, l’espropriante può far annotare nel registro fondiario una limitazione del diritto di disporre.
+<sup>1</sup> Producendo un attestato dell’ufficio municipale da cui risulti che i piani sono stati depositati, l’espropriante può far menzionare nel registro fondiario una limitazione del diritto di disporre.[^art_43-1]
 
 <sup>2</sup> Nella procedura abbreviata basta l’attestazione che l’espropriato è stato avvertito.
+
+[^art_43-1]: Nuovo testo giusta il n. II 5 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845). 
 
 #### 3. Obbligo di risarcire il danno
 
@@ -499,14 +501,14 @@ Dal giorno in cui è stato reso pubblicamente noto il deposito dei piani e, nell
 
 <sup>4</sup> …[^art_45-2]
 
-[^art_45-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
-[^art_45-2]: Abrogato dal n. I della LF del 18 mar. 1971 (RU 1972 1076; FF 1970 I 774). 
+[^art_45-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_45-2]: Abrogato dal n. I della LF del 18 mar. 1971, con effetto dal 1° ago. 1972  (RU 1972 1076; FF 1970 I 774). 
 
-#### 2. ...
+#### 2. …
 
 ##### Art. 46[^art_46-1] <a id="art-46"></a>
 
-[^art_46-1]: Abrogato dal n. I 5 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). 
+[^art_46-1]: Abrogato dal n. I 5 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). 
 
 #### 3. Dei cointeressati
 
@@ -527,7 +529,7 @@ All’udienza si discuteranno le opposizioni all’espropriazione, le domande fo
 È steso processo verbale dell’udienza di conciliazione. Questo verbale contiene:
 
 - a. i nomi degli interessati che sono comparsi;
-- b. gli accordi, nonchè le dichiarazioni delle parti circa riconoscimenti, rinunzie o riserve;
+- b. gli accordi, nonché le dichiarazioni delle parti circa riconoscimenti, rinunzie o riserve;
 - c. la firma del presidente della commissione di stima.
 
 Gli accordi e le dichiarazioni di cui alla lettera b, devono essere firmati dalle parti.
@@ -540,7 +542,7 @@ Gli accordi e le dichiarazioni di cui alla lettera b, devono essere firmati dall
 
 Il presidente della commissione di stima trasmette al Dipartimento competente, dato il caso con il suo preavviso, le opposizioni all’espropriazione come anche le domande fondate sugli articoli 7 a 10, che fossero rimaste controverse.
 
-[^art_50-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^art_50-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 
 #### 2. Modificazioni del piano
 
@@ -554,7 +556,7 @@ Quando sia da prevedere che certe opposizioni avranno per effetto notevoli modif
 
 Qualora la procedura di conciliazione non conduca alla liquidazione bonale di un’opposizione all’espropriazione oppure di una domanda fondata sugli articoli 7 a 10, la commissione di stima continua, se possibile, la procedura sulle pretese d’indennità che vi si riferiscono.
 
-[^art_52-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^art_52-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 
 #### 4. Effetti
 
@@ -572,9 +574,9 @@ Qualora la procedura di conciliazione non conduca alla liquidazione bonale di un
 
 <sup>2</sup> Questo accordo vincola pure i titolari di diritti di pegno immobiliare, di oneri fondiari e d’usufrutti a cui esso cagiona una perdita, se ne sono stati informati personalmente mediante avviso del presidente della commissione di stima e se non chiedono a quest’ultimo, entro il termine di trenta giorni, che la procedura di stima segua il suo corso.
 
-## Capo V. Decisione sull’opposizione[^capo_v_decisione_sull_opposizione22-1]
+## Capo V. Decisione sull’opposizione[^capo_v_decisione_sull_opposizione24-1]
 
-[^capo_v_decisione_sull_opposizione22-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^capo_v_decisione_sull_opposizione24-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 
 ### I. Decisione
 
@@ -584,7 +586,7 @@ Qualora la procedura di conciliazione non conduca alla liquidazione bonale di un
 
 <sup>2</sup> Nel caso di espropriazione in favore d’impianti idraulici, decide l’autorità cantonale competente conformemente all’articolo 46 capoverso 2 della legge federale del 22 dicembre 1916[^art_55-2] sulla utilizzazione delle forze idrauliche oppure il Dipartimento federale competente.
 
-[^art_55-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^art_55-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 [^art_55-2]: RS 721.80. Ora: LF sull’utilizzazione delle forze idriche. 
 
 ### II. Nuova presentazione dei piani
@@ -593,7 +595,7 @@ Qualora la procedura di conciliazione non conduca alla liquidazione bonale di un
 
 Se la liquidazione definitiva delle opposizioni ha reso necessaria una modificazione dei piani, l’espropriante deve depositare senza indugio i nuovi piani oppure darne avviso agli interessati conformemente all’articolo 34, purché non trattisi di modificazioni senza oneri nuovi per gli espropriati o i terzi.
 
-[^art_56-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^art_56-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 
 ## Capo VI. Stima
 
@@ -609,7 +611,7 @@ Ove non si raggiunga un accordo sulle indennità, dev’essere iniziata la proce
 
 Il Consiglio federale mediante ordinanza ripartisce il territorio della Confederazione in circondari di stima.
 
-[^art_58-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^art_58-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 
 ### III. Commissioni di stima
 
@@ -625,9 +627,9 @@ Il Consiglio federale mediante ordinanza ripartisce il territorio della Confeder
 
 <sup>2</sup> I membri nominati dal Consiglio federale e dai Governi cantonali devono appartenere a diversi gruppi professionali ed avere le conoscenze necessarie in materia di stima.
 
-[^art_59-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
-[^art_59-2]: Nuovo testo giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
-[^art_59-3]: Nuovo testo giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_59-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_59-2]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+[^art_59-3]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
 #### 2. Composizione
 
@@ -641,8 +643,8 @@ Il Consiglio federale mediante ordinanza ripartisce il territorio della Confeder
 
 <sup>4</sup> Se le parti si dichiarano d’accordo, il presidente o il supplente da lui designato decide al termine della procedura di conciliazione, senza la partecipazione degli altri membri. Rimane salvo il ricorso (art. 77 segg.).[^art_60-2]
 
-[^art_60-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
-[^art_60-2]: Nuovo testo del per. giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_60-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_60-2]: Nuovo testo del per. giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
 #### 3. Durata in carica; responsabilità
 
@@ -650,8 +652,8 @@ Il Consiglio federale mediante ordinanza ripartisce il territorio della Confeder
 
 I presidenti, i loro supplenti e i membri delle commissioni di stima sono nominati per un periodo di sei anni, che coincide con quello dei membri del Tribunale amministrativo federale.[^art_61-2] Le disposizioni della legislazione federale sulla responsabilità civile e penale delle autorità e dei funzionari della Confederazione sono loro applicabili come anche al segretario cui fa capo la commissione.
 
-[^art_61-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
-[^art_61-2]: Nuovo testo giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_61-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_61-2]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
 #### 4. Ricusa
 
@@ -659,7 +661,7 @@ I presidenti, i loro supplenti e i membri delle commissioni di stima sono nomina
 
 Per ciò che concerne la ricusa, i presidenti, i loro supplenti e i membri delle commissioni di stima sono sottoposti alle stesse condizioni come i membri del Tribunale federale. Le contestazioni a ciò relative sono decise in prima istanza dalla commissione stessa, senza il concorso dei membri in questione.
 
-[^art_62-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^art_62-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 
 #### 5. Sorveglianza
 
@@ -669,7 +671,7 @@ Per ciò che concerne la ricusa, i presidenti, i loro supplenti e i membri delle
 
 <sup>2</sup> Il Consiglio federale emana le disposizioni esecutive occorrenti in merito alla procedura da seguire.
 
-[^art_63-1]: Nuovo testo giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_63-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
 #### 6. Competenza
 
@@ -685,16 +687,16 @@ Per ciò che concerne la ricusa, i presidenti, i loro supplenti e i membri delle
 - d. sui nuovi rapporti di proprietà e sulle maggiori spese cagionate dalla manutenzione dei nuovi impianti (art. 26);
 - e. sulle domande d’indennità derivanti dalla rinunzia all’espropriazione (art. 14);
 - f. sulle domande d’indennità derivanti dal bando d’espropriazione (art. 44);
-- g.[^art_64-2] sulle domande concernenti l’anticipata immissione in possesso e le prestazioni da fornire a questo proposito, semprechè per la decisione non sia competente il presidente conformemente all’articolo 76 capoverso 2;
+- g.[^art_64-2] sulle domande concernenti l’anticipata immissione in possesso e le prestazioni da fornire a questo proposito, sempreché per la decisione non sia competente il presidente conformemente all’articolo 76 capoverso 2;
 - h. sulle conseguenze della mora per il pagamento dell’indennità di espropriazione (art. 88);
 - i. sul diritto dell’espropriato di ottenere la retrocessione e sulle pretese che vi si connettono (art. 108);
 - k. sulle domande concernenti la rinnovazione di diritti di durata limitata concessi per il trasporto d’energia elettrica (art. 121 lett. e).
 
 <sup>2</sup> La commissione di stima decide sulla propria competenza.[^art_64-3]
 
-[^art_64-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
-[^art_64-2]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
-[^art_64-3]: Nuovo testo giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_64-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_64-2]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_64-3]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
 ##### b. Per territorio
 
@@ -704,7 +706,7 @@ Per ciò che concerne la ricusa, i presidenti, i loro supplenti e i membri delle
 
 <sup>2</sup> A richiesta d’una delle parti o del presidente d’una commissione di stima, il Tribunale amministrativo federale può eccezionalmente dichiarare competente una commissione di stima anche per decidere su casi d’espropriazione fuori del proprio circondario, quando ciò consenta di conseguire una stima uniforme o di risparmiare spese.[^art_65-1]
 
-[^art_65-1]: Nuovo testo giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_65-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
 ### IV. Procedura
 
@@ -735,7 +737,7 @@ La commissione di stima è convocata dal suo presidente:
 
 <sup>2</sup> Prima di decisioni particolarmente difficili, il presidente può ordinare un altro scambio di allegati.[^art_68-1]
 
-[^art_68-1]: Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^art_68-1]: Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 
 #### 4. Diritti contestati
 
@@ -745,7 +747,7 @@ La commissione di stima è convocata dal suo presidente:
 
 <sup>2</sup> Le parti possono però, con esplicita dichiarazione, deferire alla commissione di stima la decisione sull’esistenza del diritto; rimane salvo, anche su questo punto, il ricorso (art. 77 segg.).[^art_69-1]
 
-[^art_69-1]: Nuovo testo giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_69-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
 #### 5. Duplice stima
 
@@ -804,11 +806,11 @@ Ove l’espropriato domandi che l’espropriazione venga ampliata la commissione
 
 In quanto non venga impugnata mediante ricorso, la decisione della commissione di stima ha l’efficacia di una sentenza passata in giudicato del Tribunale amministrativo federale; essa può essere impugnata con gli stessi rimedi giuridici.
 
-[^art_75-1]: Nuovo testo giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_75-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
 ## Capo VI.<sup>bis</sup> Anticipata immissione in possesso[^capo_vi_bis_anticipata_immissione_in_pos-1]
 
-[^capo_vi_bis_anticipata_immissione_in_pos-1]: Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^capo_vi_bis_anticipata_immissione_in_pos-1]: Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 
 ### Presupposti, competenza, procedura
 
@@ -824,12 +826,12 @@ In quanto non venga impugnata mediante ricorso, la decisione della commissione d
 
 <sup>5</sup> A richiesta dell’espropriato, l’espropriante può venir costretto a fornire anticipatamente delle garanzie per una congrua somma od a pagare degli acconti, o all’una e all’altra prestazione. Per la ripartizione degli acconti si procede secondo l’articolo 94. In tutti i casi l’indennità definitiva frutta interesse al saggio usuale dal giorno dell’immissione in possesso, e l’espropriato dev’essere indennizzato di ogni altro danno che gli è cagionato dall’anticipata immissione in possesso.
 
-[^art_76-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
-[^art_76-2]: Nuovo testo giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_76-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_76-2]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
-## Capo VII. Ricorso[^capo_vii_ricorso47-1]
+## Capo VII. Ricorso[^capo_vii_ricorso49-1]
 
-[^capo_vii_ricorso47-1]: Nuovo testo giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^capo_vii_ricorso49-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
 ### I. Principio
 
@@ -841,23 +843,25 @@ In quanto non venga impugnata mediante ricorso, la decisione della commissione d
 
 <sup>3</sup> Nella procedura di ricorso davanti al Tribunale amministrativo fedeale contro decisioni sulla determinazione dell’indennità sono ammesse nuove conclusioni, se è provato che esse non potevano essere presentate già davanti alla commissione di stima.
 
-[^art_77-1]: Nuovo testo giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_77-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 [^art_77-2]: RS 173.32 
 
 ### II. Facoltà di ricorrere; ricorso adesivo
 
 #### Art. 78 <a id="art-78"></a>
 
-<sup>1</sup> Sono legittimati a ricorrere le parti principali nonchè i titolari di diritti di pegno immobiliare, di oneri fondiari e di usufrutti, nella misura in cui la decisione della commissione di stima loro cagioni una perdita.
+<sup>1</sup> Sono legittimati a ricorrere le parti principali nonché i titolari di diritti di pegno immobiliare, di oneri fondiari e di usufrutti, nella misura in cui la decisione della commissione di stima loro cagioni una perdita.
 
 <sup>2</sup> La controparte può, entro il termine di dieci giorni dal ricevimento della dichiarazione di ricorso, dichiarare al Tribunale amministrativo federale di aderire a quest’ultimo e presentare conclusioni indipendenti.[^art_78-1] Nello stesso tempo, essa deve motivarle. L’adesione al ricorso cade se il medesimo è ritirato o dichiarato inammissibile.[^art_78-2]
 
-[^art_78-1]: Nuovo testo giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
-[^art_78-2]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^art_78-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+[^art_78-2]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+
+### III. …
 
 #### Art. 79[^art_79-1] <a id="art-79"></a>
 
-[^art_79-1]: Abrogato dal n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32). 
+[^art_79-1]: Abrogato dall’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
 ### IV. Commissione superiore di stima
 
@@ -869,8 +873,8 @@ In quanto non venga impugnata mediante ricorso, la decisione della commissione d
 
 <sup>2</sup> Sono applicabili ai membri della commissione superiore di stima gli articoli 61 e 62. In caso di contestazione, spetta al Tribunale amministrativo federale di decidere sulla ricusa o, in caso di ricorso al Tribunale federale, a quest’ultimo.[^art_80-2]
 
-[^art_80-1]: Nuovo testo giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
-[^art_80-2]: Nuovo testo del per. giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_80-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+[^art_80-2]: Nuovo testo del per. giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
 #### 2. Sedute plenarie
 
@@ -878,13 +882,11 @@ In quanto non venga impugnata mediante ricorso, la decisione della commissione d
 
 Il Tribunale amministrativo federale può convocare la commissione superiore di stima in seduta plenaria, sotto la presidenza di uno dei suoi giudici, per discutere sui criteri generali applicabili alle stime.
 
-[^art_81-1]: Nuovo testo giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_81-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
 #### 3. Cooperazione in caso di ricorso
 
-### V. a VII. ...
-
-#### Art. 82 <a id="art-82"></a>
+##### Art. 82 <a id="art-82"></a>
 
 <sup>1</sup> Per ogni singolo caso, il giudice inquirente designa da uno a tre membri della commissione superiore di stima per funzionare da periti e dirige le loro deliberazioni.
 
@@ -892,9 +894,11 @@ Il Tribunale amministrativo federale può convocare la commissione superiore di 
 
 <sup>3</sup> Di regola, quando la stessa opera dia luogo a parecchi ricorsi, il giudice inquirente designa i medesimi membri della commissione superiore di stima e i medesimi periti.
 
+### V. a VII. …
+
 #### Art. 83 a 85[^art_83-1] <a id="art-83"></a>
 
-[^art_83-1]: Abrogati dal n. I della LF del 18 mar. 1971 (RU 1972 1076; FF 1970 I 774). 
+[^art_83-1]: Abrogati dal n. I della LF del 18 mar. 1971, con effetto dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 
 ### VIII. Esecuzione provvisoria
 
@@ -912,7 +916,7 @@ Il Tribunale amministrativo federale può convocare la commissione superiore di 
 
 <sup>2</sup> Il diritto di ricorrere è retto dall’articolo 78 capoverso 1. Per il rimanente, la procedura di ricorso è retta della legge del 17 giugno 2005 sul Tribunale federale.
 
-[^art_87-1]: Abrogato dal n. I della LF del 18 mar. 1971 (RU 1972 1076; FF 1970 I 774). Nuovo testo giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_87-1]: Abrogato dal n. I della LF del 18 mar. 1971 (RU 1972 1076; FF 1970 I 774). Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 [^art_87-2]: RS 173.110 
 
 ## Capo VIII. Esecuzione
@@ -949,11 +953,11 @@ Il Tribunale amministrativo federale può convocare la commissione superiore di 
 
 ##### Art. 91 <a id="art-91"></a>
 
-<sup>1</sup> Per effetto del pagamento delle indennità o dell’importo fissato secondo l’articolo 19<sup>bis</sup> capoverso 2, l’espropriante acquista la proprietà del fondo espropriato o il diritto che la espropriazione costituisce sul fondo in suo favore. In mancanza d’intesa contraria delle parti, i diritti reali limitati nonchè i diritti personali annotati nel registro fondiario che gravano il fondo espropriato si estinguono anche se, nonostante l’avvenuta diffida, essi non sono stati notificati e stimati dalla commissione di stima. Rimane riservato il diritto di far valere posticipatamente una pretesa d’indennità in conformità dell’articolo 41.[^art_91-1]
+<sup>1</sup> Per effetto del pagamento delle indennità o dell’importo fissato secondo l’articolo 19<sup>bis</sup> capoverso 2, l’espropriante acquista la proprietà del fondo espropriato o il diritto che la espropriazione costituisce sul fondo in suo favore. In mancanza d’intesa contraria delle parti, i diritti reali limitati nonché i diritti personali annotati nel registro fondiario che gravano il fondo espropriato si estinguono anche se, nonostante l’avvenuta diffida, essi non sono stati notificati e stimati dalla commissione di stima. Rimane riservato il diritto di far valere posticipatamente una pretesa d’indennità in conformità dell’articolo 41.[^art_91-1]
 
 <sup>2</sup> Il pagamento produce i medesimi effetti nel caso in cui la indennità sia stata fissata dopo l’inizio della procedura d’espropriazione mediante un accordo fra le parti.
 
-[^art_91-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^art_91-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 
 ### III. Tasse
 
@@ -967,7 +971,11 @@ Non possono essere richieste tasse di mutazione per il trasferimento della propr
 
 <sup>1</sup> L’espropriante può richiedere che l’acquisto di proprietà derivante dall’espropriazione sia iscritto nel registro fondiario immediatamente dopo il pagamento riconosciuto valido dell’indennità e la misurazione necessaria.
 
-<sup>2</sup> Il presidente della commissione di stima può, a richiesta dell’espropriante, autorizzare l’iscrizione anche prima della misurazione definitiva, semprechè questi giustifichi di avervi un interesse e fornisca sufficienti garanzie per l’adempimento delle sue prestazioni.
+<sup>2</sup> Il presidente della commissione di stima può, a richiesta dell’espropriante, autorizzare l’iscrizione anche prima della misurazione definitiva, sempreché questi giustifichi di avervi un interesse e fornisca sufficienti garanzie per l’adempimento delle sue prestazioni.
+
+<sup>3</sup> A richiesta dell’espropriante, la commissione di stima ordina che l’avvenuto pagamento di un’indennità per l’espropriazione di diritti di vicinato sia menzionato nel registro fondiario.[^art_93-1]
+
+[^art_93-1]: Introdotto dal n. II 5 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845). 
 
 ### V. Ripartizione
 
@@ -1007,7 +1015,7 @@ Non possono essere richieste tasse di mutazione per il trasferimento della propr
 
 ###### Art. 97 <a id="art-97"></a>
 
-<sup>1</sup> Trascorso il termine per le notificazioni, l’ufficio competente allestisce lo stato di ripartizione. Fondandosi sulle iscrizioni nel registro fondiario e negli altri registri pubblici, nonchè sulle notificazioni che completano o rettificano queste iscrizioni, esso indica esattamente il grado e l’importo di ciascun credito nonchè i rispettivi dividendi. Per il grado valgono le norme del Codice civile svizzero[^art_97-1].
+<sup>1</sup> Trascorso il termine per le notificazioni, l’ufficio competente allestisce lo stato di ripartizione. Fondandosi sulle iscrizioni nel registro fondiario e negli altri registri pubblici, nonché sulle notificazioni che completano o rettificano queste iscrizioni, esso indica esattamente il grado e l’importo di ciascun credito nonché i rispettivi dividendi. Per il grado valgono le norme del Codice civile svizzero[^art_97-1].
 
 <sup>2</sup> Nei limiti in cui i pagamenti abbiano per effetto l’estinzione di diritti di pegno, i diritti dei titolari di grado posteriore avanzano nei posti divenuti liberi.
 
@@ -1043,7 +1051,7 @@ Le indennità pagate per l’estinzione di servitù sono devolute ai titolari di
 
 #### Art. 101 <a id="art-101"></a>
 
-<sup>1</sup> Operata la ripartizione, l’ufficio provvede alle modificazioni e cancellazioni divenute necessarie nel registro fondiario, nonchè alla rettifica o alla cancellazione dei titoli di pegno.
+<sup>1</sup> Operata la ripartizione, l’ufficio provvede alle modificazioni e cancellazioni divenute necessarie nel registro fondiario, nonché alla rettifica o alla cancellazione dei titoli di pegno.
 
 <sup>2</sup> Ove un titolo di pegno non sia stato prodotto, si faranno nondimeno le necessarie modificazioni e cancellazioni nel registro fondiario; esse saranno portate a notizia degli interessati mediante pubblico avviso e, se il loro nome e domicilio sono conosciuti, anche mediante lettera raccomandata; sarà aggiunta l’avvertenza che la alienazione o la costituzione in pegno del titolo senza indicazione della parte scoperta è punibile.
 
@@ -1055,13 +1063,12 @@ Le indennità pagate per l’estinzione di servitù sono devolute ai titolari di
 
 <sup>1</sup> L’espropriato, che non vi abbia rinunziato espressamente per iscritto, può pretendere la retrocessione di un diritto espropriato, verso rimborso del prezzo che gli è stato pagato e, dato il caso, dell’indennità di deprezzamento:
 
-- a.[^art_102-1] quando, entro il termine di cinque anni dal suo acquisto da parte dell’espropriante, il diritto in questione non sia stato utilizzato allo scopo per il quale l’espropriazione ha avuto luogo. Il Dipartimento competente può prorogare questo termine se l’espropriante è stato senza sua colpa nell’impossibilità di eseguire i lavori;
-- b. quando, entro il termine di venticinque anni, il diritto espropriato in vista di un futuro ampliamento di un’opera esistente non sia stato utilizzato a questo scopo;
+- a.[^art_102-1] quando, entro il termine di cinque anni dal suo acquisto da parte dell’espropriante, il diritto in questione non sia stato utilizzato allo scopo per il quale l’espropriazione ha avuto luogo. Il Dipartimento competente può prorogare questo termine se l’espropriante è stato senza sua colpa nell’impossibilità di eseguire i lavori; b. quando, entro il termine di venticinque anni, il diritto espropriato in vista di un futuro ampliamento di un’opera esistente non sia stato utilizzato a questo scopo;
 - c. quando, senza che tale diritto sia stato utilizzato ad uno scopo di utilità pubblica, s’intenda alienarlo o adibirlo ad un uso per il quale l’espropriazione non è stata concessa.
 
 <sup>2</sup> Nel caso d’ampliamento dell’espropriazione giusta gli articoli 12 e 13, il diritto di ottenere la retrocessione esiste solo quando i requisiti per esercitarlo ricorrano in confronto dell’intiero oggetto espropriato, e non può essere fatto valere che per la totalità.
 
-[^art_102-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^art_102-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 
 ### II. Aventi diritto
 
@@ -1103,10 +1110,10 @@ Chi pretende la retrocessione è tenuto a pagare il controvalore entro il termin
 
 #### Art. 108[^art_108-1] <a id="art-108"></a>
 
-Qualora il diritto di ottenere la retrocessione sia contestato o le parti non possono intendersi sull’importo della controprestazione, spetta alla commissione di stima decidere. ...[^art_108-2]
+Qualora il diritto di ottenere la retrocessione sia contestato o le parti non possono intendersi sull’importo della controprestazione, spetta alla commissione di stima decidere. …[^art_108-2]
 
-[^art_108-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
-[^art_108-2]: Per. abrogato dal n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32). 
+[^art_108-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_108-2]: Per. abrogato dall’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
 ## Capo X. Disposizioni diverse
 
@@ -1116,11 +1123,11 @@ Qualora il diritto di ottenere la retrocessione sia contestato o le parti non po
 
 <sup>1</sup> Le notificazioni e comunicazioni ufficiali prescritte dalla presente legge si fanno o per lettera raccomandata o per mezzo dell’autorità competente. Se il destinatario non è domiciliato nella Svizzera e se, diffidato a designarvi un rappresentante, non l’ha fatto, o se la sua dimora è ignota, l’atto da notificare viene depositato presso l’ufficio municipale del Comune in cui si trova l’oggetto dell’espropriazione. Questo deposito è reso pubblicamente noto.
 
-<sup>2</sup> Le pubblicazioni sono inserite nel foglio officiale cantonale o, se ne esistono, nei fogli officiali d’annunci del Comune, nonchè in almeno due altri giornali diffusi. Per il computo dei termini fa norma la prima pubblicazione nei fogli officiali.
+<sup>2</sup> Le pubblicazioni sono inserite nel foglio officiale cantonale o, se ne esistono, nei fogli officiali d’annunci del Comune, nonché in almeno due altri giornali diffusi. Per il computo dei termini fa norma la prima pubblicazione nei fogli officiali.
 
 <sup>3</sup> Se esse concernono organizzazioni legittimate a ricorrere secondo la legislazione sulla protezione della natura e del paesaggio, sui percorsi pedonali e i sentieri o sulla protezione dell’ambiente, le pubblicazioni avvengono nel Foglio federale o nel foglio officiale cantonale.[^art_109-1]
 
-[^art_109-1]: Introdotto dal n. II 3 della LF del 24 mar. 1995, in vigore dal 1° gen. 1996 (RU 1996 214 224; FF 1991 897). 
+[^art_109-1]: Introdotto dal n. II 3 della LF del 24 mar. 1995, in vigore dal 1° gen. 1996 (RU 1996 214; FF 1991 897). 
 
 ### II. Termini
 
@@ -1128,7 +1135,7 @@ Qualora il diritto di ottenere la retrocessione sia contestato o le parti non po
 
 Nella procedura davanti alla commissione di stima, i termini sono stabiliti secondo gli articoli 20 a 24 della legge federale del 20 dicembre 1968[^art_110-2] sulla procedura amministrativa.
 
-[^art_110-1]: Abrogato dal n. II cpv. 1 n. 10 della LF del 20 dic. 1968 che modifica l’OG (RS 173.110 in fine, disp. fin. mod. 20 dic. 1968). Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^art_110-1]: Abrogato dal n. II cpv. 1 n. 10 della LF del 20 dic. 1968 che modifica l’OG (RU 2006 1205; FF 2001 3764 in fine, disp. fin. mod. 20 dic. 1968). Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 [^art_110-2]: RS 172.021 
 
 ### III. Allegati delle parti
@@ -1137,7 +1144,7 @@ Nella procedura davanti alla commissione di stima, i termini sono stabiliti seco
 
 Gli allegati prescritti dalla presente legge per la commissione di stima devono essere presentati almeno con i duplicati necessari per la trasmissione alle controparti.
 
-[^art_111-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^art_111-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 
 ### IV. Dispensa dal bollo
 
@@ -1145,11 +1152,11 @@ Gli allegati prescritti dalla presente legge per la commissione di stima devono 
 
 Gli atti prodotti dalle parti e quelli emanati dalla commissione di stima e dal suo presidente sono dispensati dal bollo.[^art_112-1]
 
-[^art_112-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^art_112-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 
 ### V. Spese 1.[^v_spese_1_ordinanza_del_consiglio_federa-1] Ordinanza del Consiglio federale
 
-[^v_spese_1_ordinanza_del_consiglio_federa-1]: Nuovo testo giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^v_spese_1_ordinanza_del_consiglio_federa-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
 #### Art. 113 <a id="art-113"></a>
 
@@ -1157,7 +1164,7 @@ Gli atti prodotti dalle parti e quelli emanati dalla commissione di stima e dal 
 
 <sup>2</sup> …[^art_113-1]
 
-[^art_113-1]: Abrogato dal n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32). 
+[^art_113-1]: Abrogato dall’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
 #### 2. Ripartizione, competenza
 
@@ -1171,7 +1178,7 @@ Gli atti prodotti dalle parti e quelli emanati dalla commissione di stima e dal 
 
 <sup>4</sup> Nella procedura d’opposizione (art. 55) decide, circa le spese, il Dipartimento competente oppure l’autorità cantonale competente giusta l’articolo 46 capoverso 2 della legge federale del 22 dicembre 1916[^art_114-3] sull’utilizzazione delle forze idrauliche. Se la procedura si chiude con l’udienza di conciliazione oppure se la decisione è presa dal solo presidente, questi decide sulle spese; negli altri casi, la decisione spetta alla commissione di stima.
 
-[^art_114-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^art_114-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 [^art_114-2]: RS 273 
 [^art_114-3]: RS 721.80. Ora: LF sull’utilizzazione delle forze idriche. 
 
@@ -1187,11 +1194,11 @@ Gli atti prodotti dalle parti e quelli emanati dalla commissione di stima e dal 
 
 <sup>4</sup> L’articolo 114 capoversi 3 e 4 è applicabile per analogia.
 
-[^art_115-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^art_115-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 
 #### 4.[^4_nella_procedura_davanti_al_tribunale_a-1] Nella procedura davanti al Tribunale amministrativo federale e al Tribunale federale
 
-[^4_nella_procedura_davanti_al_tribunale_a-1]: Nuovo testo giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^4_nella_procedura_davanti_al_tribunale_a-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
 ##### Art. 116[^art_116-1] <a id="art-116"></a>
 
@@ -1201,11 +1208,11 @@ Gli atti prodotti dalle parti e quelli emanati dalla commissione di stima e dal 
 
 <sup>3</sup> Nella procedura davanti al Tribunale federale, la ripartizione delle spese è retta della legge del 17 giugno 2005[^art_116-4] sul Tribunale federale.[^art_116-5]
 
-[^art_116-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
-[^art_116-2]: Nuovo testo giusta il n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_116-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_116-2]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 [^art_116-3]: RS 273 
 [^art_116-4]: RS 173.110 
-[^art_116-5]: Introdotto dal n. 65 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_116-5]: Introdotto dall’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
 ### VI. Garanzie
 
@@ -1219,7 +1226,7 @@ Quando il diritto d’espropriazione sia esercitato dalla Confederazione, dai Ca
 
 Chiunque tolga, danneggi o sposti i segnali, i paletti o altri segni adoperati per una misurazione, un picchettamento o un profilo eseguiti in vista di un’espropriazione da fare secondo la presente legge, è punito con la multa fino a 300 franchi, salvo che non sia comminata una pena più grave giusta il Codice penale svizzero[^art_118-2].
 
-[^art_118-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076 1086; FF 1970 I 774). 
+[^art_118-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
 [^art_118-2]: RS 311.0 
 
 ## Capo XI. Disposizioni transitorie e finali
@@ -1248,36 +1255,13 @@ A contare dall’attuazione della presente legge sono abrogati:
 [^art_120-2]: [RU 19 320] 
 [^art_120-3]: [RU 19 354] 
 
-### III. Modificazione della legge sugli impianti elettrici
+### III. Modifica della legge sugli impianti elettrici
 
 #### Art. 121 <a id="art-121"></a>
 
-A contare dall’attuazione della presente legge, la legge federale del 24 giugno 1902[^art_121-1] concernente gl’impianti a corrente forte e a corrente debole è modificata come segue:
+…[^art_121-1]
 
-- a. All’articolo 43 è aggiunto il seguente nuovo capoverso 2:[^art_121-2]
-
-…
-
-- b. Gli articoli 48 capoverso 2 periodo 2, 49 e 50 capoverso 2 ricevono il tenore seguente:[^art_121-3]
-
-…
-
-- c. Gli articoli 51 e 52 sono abrogati.
-- d. L’articolo 53 riceve il tenore seguente:[^art_121-4]
-
-…
-
-- e. È aggiunto un nuovo articolo 53<sup>bis</sup>:[^art_121-5]
-
-…
-
-- f. L’articolo 54 è abrogato.
-
-[^art_121-1]: RS 734.0. Le modifiche qui appresso sono inserite nella L menzionata. 
-[^art_121-2]: Questo art. ha ora un nuovo testo. 
-[^art_121-3]: Questi art. sono ora abrogati. 
-[^art_121-4]: Questo art. è ora abrogato. 
-[^art_121-5]: Questo art. è ora abrogato. 
+[^art_121-1]: Le mod. possono essere consultate alla RU 47 723. 
 
 ### IV. Attuazione
 
@@ -1297,9 +1281,7 @@ Data dell’entrata in vigore: 1° gennaio 1932[^art_122-1]
 
 II
 
-L’articolo 19<sup>bis</sup> è applicabile a tutte le procedure d’espropriazione, per le quali il termine d’opposizione secondo gli articoli 30 e 31 non è ancora scaduto al momento dell’entrata in vigore di detta disposizione.
-
-III
+L’articolo 19<sup>bis</sup> è applicabile a tutte le procedure d’espropriazione, per le quali il termine d’opposizione secondo gli articoli 30 e 31 non è ancora scaduto al momento dell’entrata in vigore di detta disposizione. III
 
 Il Consiglio federale stabilisce la data dell’entrata in vigore della presente legge[^disposizioni_finali_della_modifica_del_1-2].
 
