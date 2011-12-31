@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [632.10](632.10%20Legge%20sulla%20tariffa%20delle%20dogane%20%28LTD%29.md) | Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD) | LTD | 1988-01-01 | 2011-01-01 ([RU 2010 5057](https://fedlex.data.admin.ch/eli/oc/2010/725)) |
+| [632.10](632.10%20Legge%20sulla%20tariffa%20delle%20dogane%20%28LTD%29.md) | Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD) | LTD | 1988-01-01 | 2012-01-01 ([RU 2011 3331](https://fedlex.data.admin.ch/eli/oc/2011/451)) |
 | [632.104](632.104%20Ordinanza%20sull%27entrata%20in%20vigore%20delle%20aliquote%20di%20dazio%20della%20tariffa%20generale%20convenute%E2%80%A6.md) | Ordinanza del 7 dicembre 1998 sull'entrata in vigore delle aliquote di dazio della tariffa generale convenute nell'ambito dell'Accordo OMC |  | 1999-01-01 | 2002-01-01 ([RU 2001 2409](https://fedlex.data.admin.ch/eli/oc/2001/347)) |
 | [632.111.72](632.111.72%20Legge%20federale%20su%20l%27importazione%20e%20l%27esportazione%20dei%20prodotti%20agricoli%20trasformati.md) | Legge federale del 13 dicembre 1974 su l'importazione e l'esportazione dei prodotti agricoli trasformati |  | 1976-06-01 | 2007-01-01 ([RU 2006 4097](https://fedlex.data.admin.ch/eli/oc/2006/599)) |
 | [632.111.722](632.111.722%20Ordinanza%20concernente%20gli%20elementi%20di%20protezione%20industriale%20e%20gli%20elementi%20mobili%20applicabili%E2%80%A6.md) | Ordinanza del 22 dicembre 2004 concernente gli elementi di protezione industriale e gli elementi mobili applicabili all'importazione di prodotti agricoli trasformati |  | 2005-02-01 | 2012-01-01 ([RU 2011 3331](https://fedlex.data.admin.ch/eli/oc/2011/451)) |
