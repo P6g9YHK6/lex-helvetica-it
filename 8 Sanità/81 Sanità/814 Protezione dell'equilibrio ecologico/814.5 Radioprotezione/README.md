@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Settori
 
@@ -16,9 +16,7 @@
 |---|---|---|---|---|
 | [814.50](814.50%20Legge%20sulla%20radioprotezione%20%28LRaP%29.md) | Legge del 22 marzo 1991 sulla radioprotezione (LRaP) | LRaP | 1994-10-01 | 2007-01-01 ([RU 2006 3459](https://fedlex.data.admin.ch/eli/oc/2006/549)) |
 | [814.501](814.501%20Ordinanza%20sulla%20radioprotezione%20%28ORaP%29.md) | Ordinanza del 22 giugno 1994 sulla radioprotezione (ORaP) | ORaP | 1994-10-01 | 2012-01-01 ([RU 2011 5227](https://fedlex.data.admin.ch/eli/oc/2011/752)) |
-| [814.501.1](814.501.1%20Ordinanza%20del%20DFI%20concernente%20la%20Commissione%20federale%20della%20radioprotezione%20e%20della%20sorveglianza%E2%80%A6%20%28CFR%29.md) | Ordinanza del DFI del 31 ottobre 2001 concernente la Commissione federale della radioprotezione e della sorveglianza della radioattività (CFR) | CFR | 2002-01-01 | 2009-01-01 ([RU 2008 5747](https://fedlex.data.admin.ch/eli/oc/2008/794)) |
 | [814.501.261](814.501.261%20Ordinanza%20concernente%20le%20formazioni%20e%20le%20attivit%C3%A0%20permesse%20in%20materia%20di%20radioprotezione%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 15 settembre 1998 concernente le formazioni e le attività permesse in materia di radioprotezione (Ordinanza sulla formazione in radioprotezione) |  | 1999-01-01 | 2009-01-01 ([RU 2008 5747](https://fedlex.data.admin.ch/eli/oc/2008/794)) |
-| [814.501.33](814.501.33%20Ordinanza%20del%20DFI%20sulla%20Commissione%20tecnica%20per%20i%20radiofarmaci%20%28CTRF%29.md) | Ordinanza del DFI del 18 febbraio 2008 sulla Commissione tecnica per i radiofarmaci | CTRF | 2008-03-01 | 2008-03-01 ([RU 2008 557](https://fedlex.data.admin.ch/eli/oc/2008/123)) |
 | [814.501.43](814.501.43%20Ordinanza%20sulla%20dosimetria%20individuale%20%28Ordinanza%20sulla%20dosimetria%29.md) | Ordinanza del 7 ottobre 1999 sulla dosimetria individuale (Ordinanza sulla dosimetria) |  | 2000-01-01 | 2008-01-01 ([RU 2007 5699](https://fedlex.data.admin.ch/eli/oc/2007/780)) |
 | [814.501.51](814.501.51%20Ordinanza%20sulla%20radioprotezione%20applicata%20agli%20impianti%20generatori%20di%20radiazioni%20ionizzanti%E2%80%A6.md) | Ordinanza del 31 gennaio 2001 sulla radioprotezione applicata agli impianti generatori di radiazioni ionizzanti utilizzati a scopi non medici (Ordinanza sulla radioprotezione degli impianti) |  | 2001-04-01 | 2001-04-01 ([RU 2001 922](https://fedlex.data.admin.ch/eli/oc/2001/126)) |
 | [814.501.512](814.501.512%20Ordinanza%20concernente%20la%20manipolazione%20di%20sorgenti%20radioattive%20sigillate%20in%20medicina%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 15 novembre 2001 concernente la manipolazione di sorgenti radioattive sigillate in medicina (Ordinanza sulle sorgenti radioattive in medicina, OSRM) | OSRM | 2001-12-01 | 2001-12-01 ([RU 2001 2848](https://fedlex.data.admin.ch/eli/oc/2001/424)) |
