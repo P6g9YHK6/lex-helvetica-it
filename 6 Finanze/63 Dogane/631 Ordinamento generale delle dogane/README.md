@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [631.0](631.0%20Legge%20sulle%20dogane%20%28LD%29.md) | Legge del 18 marzo 2005 sulle dogane (LD) | LD | 2007-05-01 | 2011-06-01 ([RU 2011 1743](https://fedlex.data.admin.ch/eli/oc/2011/263)) |
+| [631.0](631.0%20Legge%20sulle%20dogane%20%28LD%29.md) | Legge del 18 marzo 2005 sulle dogane (LD) | LD | 2007-05-01 | 2012-01-01 ([RU 2011 5891](https://fedlex.data.admin.ch/eli/oc/2011/816)) |
 | [631.01](631.01%20Ordinanza%20sulle%20dogane%20%28OD%29.md) | Ordinanza del 1° novembre 2006 sulle dogane (OD) | OD | 2007-05-01 | 2011-06-01 ([RU 2011 1747](https://fedlex.data.admin.ch/eli/oc/2011/264)) |
 | [631.011](631.011%20Ordinanza%20del%20DFF%20sulle%20dogane%20%28OD-DFF%29.md) | Ordinanza del DFF del 4 aprile 2007 sulle dogane (OD-DFF) | OD-DFF | 2007-05-01 | 2011-04-01 ([RU 2011 1073](https://fedlex.data.admin.ch/eli/oc/2011/159)) |
 | [631.012](631.012%20Ordinanza%20del%20DFF%20sulle%20agevolazioni%20doganali%20per%20le%20merci%20in%20base%20allo%20scopo%20d%27impiego%20%28Ordinanza%E2%80%A6.md) | Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo) | OADo | 2007-05-01 | 2011-12-01 ([RU 2011 5917](https://fedlex.data.admin.ch/eli/oc/2011/818)) |
