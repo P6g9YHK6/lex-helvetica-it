@@ -3,8 +3,8 @@ sr: "120"
 title: "Legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna (LMSI)"
 short: "LMSI"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20110101/it"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20120101/it"
+version_date: "2012-01-01"
 type: "Legge federale"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LMSI)
 
-del 21 marzo 1997 (Stato 1° gennaio 2011)
+del 21 marzo 1997 (Stato 1° gennaio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -86,7 +86,7 @@ La presente legge ha lo scopo di garantire i fondamenti democratici e costituzio
 
 [^art_5adempimento-1]: Nuovo testo giusta il n. II 1 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
 [^art_5adempimento-2]: RS 192.12
-[^art_5adempimento-3]: Nuova espr. giusta il n. I 1 dell'O del 4 dic. 2009 sull’adeguamento di disposizioni legali in seguito all’istituzione del Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6921). Di detta mod. é tenuto conto in tutto il presente testo.
+[^art_5adempimento-3]: Nuova espr. giusta il n. I 1 dell’O del 4 dic. 2009 sull’adeguamento di disposizioni legali in seguito all’istituzione del Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6921). Di detta mod. é tenuto conto in tutto il presente testo.
 [^art_5adempimento-4]: Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 [^art_5adempimento-5]: Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 
@@ -223,7 +223,7 @@ I Cantoni informano spontaneamente il SIC quando vengono a conoscenza di minacce
 - c. i dati raccolti in modo riconoscibile per le persone interessate.[^art_15trattamento-4]
 
 [^art_15trattamento-1]: Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^art_15trattamento-2]: Nuovo testo giusta il n. II 1 dell'all. 1 del codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1°gen. 2011 (RU 2010 1881; FF 2006 989).
+[^art_15trattamento-2]: Nuovo testo giusta il n. II 1 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1°gen. 2011 (RU 2010 1881; FF 2006 989).
 [^art_15trattamento-3]: RS 311.0
 [^art_15trattamento-4]: Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 
@@ -288,22 +288,24 @@ I Cantoni informano spontaneamente il SIC quando vengono a conoscenza di minacce
 
 ### Art. 19 Cerchia delle persone sottoposte a controllo <a id="art-19"></a>
 
-<sup>1</sup> Il Consiglio federale può prevedere controlli di sicurezza per agenti della Confederazione, militari e terzi che collaborano a progetti classificati nell’ambito della sicurezza interna ed esterna e nell’esercizio dell’attività:
+<sup>1</sup> Il Consiglio federale può prevedere controlli di sicurezza per agenti della Confederazione, militari, militi della protezione civile e terzi che collaborano a progetti classificati nell’ambito della sicurezza interna ed esterna e che nell’esercizio della loro attività:[^art_19cerchia-1]
 
 - a. hanno conoscenza, in modo regolare e approfondito, dell’attività governativa o di importanti affari di politica della sicurezza e possono avere influsso sugli stessi;
 - b. hanno regolarmente accesso a segreti concernenti la sicurezza interna o esterna o ad informazioni che, se svelate, potrebbero minacciare l’adempimento di compiti importanti della Confederazione;
-- c. hanno, in quanto militari, accesso a informazioni, materiali o impianti classificati;
+- c. [^art_19cerchia-2] hanno, in quanto militari o militi della protezione civile, accesso a informazioni, materiali o impianti classificati;
 - d. collaborano, in quanto partner contrattuali o impiegati di questi ultimi, a progetti classificati della Confederazione o devono essere oggetto di controllo in virtù di convenzioni sulla protezione di segreti;
 - e. hanno regolarmente accesso a dati personali degni di particolare protezione, la cui divulgazione potrebbe gravemente pregiudicare i diritti individuali delle persone interessate.
 
 <sup>2</sup> I Cantoni possono ugualmente introdurre un controllo di sicurezza per i loro agenti che cooperano direttamente a compiti della Confederazione secondo la presente legge. Essi possono richiedere la collaborazione del SIC.
 
-<sup>3</sup> Il controllo di sicurezza è effettuato prima dell’elezione alla carica o funzione o dell’attribuzione del mandato. La persona sottoposta al controllo deve essere consenziente; rimane salvo l’articolo 113 capoverso 1 lettera d della legge militare del 3 febbraio 1995[^art_19cerchia-1]. In casi speciali il Consiglio federale può prevedere la ripetizione periodica del controllo.[^art_19cerchia-2]
+<sup>3</sup> Il controllo di sicurezza è effettuato prima dell’elezione alla carica o funzione o dell’attribuzione del mandato. La persona sottoposta al controllo deve essere consenziente; rimane salvo l’articolo 113 capoverso 1 lettera d della legge militare del 3 febbraio 1995[^art_19cerchia-3]. In casi speciali il Consiglio federale può prevedere la ripetizione periodica del controllo.[^art_19cerchia-4]
 
 <sup>4</sup> Il Consiglio federale emana una lista degli uffici dell’Amministrazione federale e delle funzioni dell’esercito per i quali è necessario il controllo di sicurezza. I capi dei Dipartimenti e il cancelliere della Confederazione possono in casi eccezionali fare controllare le persone il cui ufficio o la cui funzione non figurano ancora nella lista, ma che rispondono alle esigenze secondo il capoverso 1.
 
-[^art_19cerchia-1]: RS 510.10
-[^art_19cerchia-2]: Nuovo testo giusta il n. 1 dell'all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011 (RU 2010 6015; FF 2009 5137).
+[^art_19cerchia-1]: Nuovo testo giusta il n. II 1 della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891; FF 2010 5293).
+[^art_19cerchia-2]: Nuovo testo giusta il n. II 1 della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891; FF 2010 5293).
+[^art_19cerchia-3]: RS 510.10
+[^art_19cerchia-4]: Nuovo testo giusta il n. 1 dell’all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011 (RU 2010 6015; FF 2009 5137).
 
 ### Art. 20 Contenuto del controllo di sicurezza <a id="art-20"></a>
 
@@ -497,7 +499,7 @@ Il Consiglio federale è incaricato dell’esecuzione della presente legge. Esso
 
 …[^art_31modifica-1]
 
-[^art_31modifica-1]: La modifica può essere consultata alla RU 1998 1546.
+[^art_31modifica-1]: La mod. può essere consultata alla RU 1998 1546.
 
 ### Art. 32 Referendum ed entrata in vigore <a id="art-32"></a>
 
