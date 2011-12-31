@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 170](https://img.shields.io/badge/Atti-170-A3261F)
+![Atti: 171](https://img.shields.io/badge/Atti-171-A3261F)
 
 ## Atti
 
@@ -170,6 +170,7 @@
 | [412.101.221.65](412.101.221.65%20Ordinanza%20dell%E2%80%99UFFT%20sulla%20formazione%20professionale%20di%20base%20Vetraia-Vetraio%20con%20attestato%20federale%E2%80%A6%20%28AFC%29.md) | Ordinanza dell’UFFT sulla formazione professionale di base Vetraia/Vetraio con attestato federale di capacità (AFC) |  | 2012-01-01 | 2012-01-01 ([RU 2011 4915](https://fedlex.data.admin.ch/eli/oc/2011/705)) |
 | [412.101.221.66](412.101.221.66%20Ordinanza%20dell%E2%80%99UFFT%20sulla%20formazione%20professionale%20di%20base%20Ottico%20per%20strumenti%20di%20precisione%20con%E2%80%A6%20%28AFC%29.md) | Ordinanza dell’UFFT sulla formazione professionale di base Ottico per strumenti di precisione con attestato federale di capacità (AFC) |  | 2012-01-01 | 2012-01-01 ([RU 2011 4917](https://fedlex.data.admin.ch/eli/oc/2011/706)) |
 | [412.101.221.67](412.101.221.67%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Operatrice-Operatore%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 16 agosto 2011 sulla formazione professionale di base Operatrice/Operatore per la promozione dell'attività fisica e della salute AFC con attestato federale di capacità (AFC) |  | 2012-01-01 | 2012-01-01 ([RU 2011 4787](https://fedlex.data.admin.ch/eli/oc/2011/682)) |
+| [412.101.221.68](412.101.221.68%20Ordinanza%20dell%E2%80%99UFFT%20sulla%20formazione%20professionale%20di%20base%20Parrucchiera-Parrucchiere%20con%E2%80%A6%20%28CFP%29.md) | Ordinanza dell’UFFT sulla formazione professionale di base Parrucchiera/Parrucchiere con certificato federale di formazione pratica (CFP) |  | 2012-01-01 | 2012-01-01 ([RU 2011 4919](https://fedlex.data.admin.ch/eli/oc/2011/707)) |
 | [412.101.241](412.101.241%20Ordinanza%20dell%E2%80%99UFFT%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza dell’UFFT sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DFE%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29.md) | Ordinanza del DFE concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2005-04-01 | 2010-11-01 ([RU 2010 4555](https://fedlex.data.admin.ch/eli/oc/2010/653)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale%20federale%20%28Ordinanza%20sulla%20maturit%C3%A0%20professionale%2C%20OMPr%29.md) | Ordinanza del 24 giugno 2009 sulla maturità professionale federale (Ordinanza sulla maturità professionale, OMPr) | OMPr | 2009-08-01 | 2009-08-01 ([RU 2009 3447](https://fedlex.data.admin.ch/eli/oc/2009/423)) |
