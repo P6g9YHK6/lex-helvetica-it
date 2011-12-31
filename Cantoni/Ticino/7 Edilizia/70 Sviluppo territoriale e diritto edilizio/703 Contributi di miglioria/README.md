@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [703.100](703.100%20Legge%20sui%20contributi%20di%20miglioria.md) | Legge sui contributi di miglioria |  | 2001-01-01 | 2010-05-18 |
+| [703.100](703.100%20Legge%20sui%20contributi%20di%20miglioria.md) | Legge sui contributi di miglioria |  | 2001-01-01 | 2012-01-01 |
