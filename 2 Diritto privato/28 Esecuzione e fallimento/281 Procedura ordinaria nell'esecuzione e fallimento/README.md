@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -16,5 +16,6 @@
 | [281.33](281.33%20Regolamento%20sulla%20conservazione%20dei%20documenti%20relativi%20alle%20esecuzioni%20e%20ai%20fallimenti%20%28RCDoc%29.md) | Regolamento del 5 giugno 1996 sulla conservazione dei documenti relativi alle esecuzioni e ai fallimenti (RCDoc) | RCDoc | 1997-01-01 | 1997-01-01 ([RU 1996 2895](https://fedlex.data.admin.ch/eli/oc/1996/2895_2895_2895)) |
 | [281.35](281.35%20Ordinanza%20sulle%20tasse%20riscosse%20in%20applicazione%20della%20legge%20federale%20sulla%20esecuzione%E2%80%A6%20%28OTLEF%29.md) | Ordinanza del 23 settembre 1996 sulle tasse riscosse in applicazione della legge federale sulla esecuzione e sul fallimento (OTLEF) | OTLEF | 1997-01-01 | 2011-01-01 ([RU 2010 3053](https://fedlex.data.admin.ch/eli/oc/2010/410)) |
 | [281.41](281.41%20Regolamento%20del%20Tribunale%20federale%20concernente%20il%20pignoramento%20e%20la%20realizzazione%20di%20diritti%E2%80%A6%20%28RDC%29.md) | Regolamento del Tribunale federale concernente il pignoramento e la realizzazione di diritti in comunione (RDC) | RDC | 1923-04-01 | 1997-01-01 ([RU 1996 2897](https://fedlex.data.admin.ch/eli/oc/1996/2897_2897_2897)) |
+| [281.42](281.42%20Regolamento%20del%20Tribunale%20federale%20concernente%20la%20realizzazione%20forzata%20dei%20fondi%20%28RFF%29.md) | Regolamento del Tribunale federale del 23 aprile 1920 concernente la realizzazione forzata dei fondi (RFF) | RFF | 1921-01-01 | 2012-01-01 ([AS 1976 2420](https://fedlex.data.admin.ch/eli/oc/1976/2420_2420_)) |
 | [281.51](281.51%20Regolamento%20concernente%20il%20pignoramento%2C%20il%20sequestro%20e%20la%20realizzazione%20di%20diritti%20derivanti%E2%80%A6%20%28RPAss%29.md) | Regolamento del 10 maggio 1910 concernente il pignoramento, il sequestro e la realizzazione di diritti derivanti da polizze d'assicurazione, a termini della legge federale del  2 aprile 1908 sui contratti d'assicurazione (RPAss) | RPAss | 1910-07-01 | 1997-01-01 ([RU 1996 2917](https://fedlex.data.admin.ch/eli/oc/1996/2917_2917_2917)) |
 | [281.52](281.52%20Regolamento%20del%20Tribunale%20federale%20sul%20fallimento%20della%20societ%C3%A0%20cooperativa%20%28RFCoop%29.md) | Regolamento del Tribunale federale del 20 dicembre 1937 sul fallimento della società cooperativa (RFCoop) | RFCoop | 1938-01-12 | 1997-01-01 ([RU 1996 2920](https://fedlex.data.admin.ch/eli/oc/1996/2920_2920_2920)) |
