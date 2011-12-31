@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [632.231](632.231%20Ordinanza%20concernente%20l%27esecuzione%20dell%27accordo%20del%20GATT%20sul%20commercio%20di%20aeromobili%20civili.md) | Ordinanza del 3 dicembre 1984 concernente l'esecuzione dell'accordo del GATT sul commercio di aeromobili civili |  | 1985-01-01 | 2007-01-01 ([RU 2006 2995](https://fedlex.data.admin.ch/eli/oc/2006/464)) |
+| [632.231](632.231%20Ordinanza%20concernente%20l%27esecuzione%20dell%27accordo%20del%20GATT%20sul%20commercio%20di%20aeromobili%20civili.md) | Ordinanza del 3 dicembre 1984 concernente l'esecuzione dell'accordo del GATT sul commercio di aeromobili civili |  | 1985-01-01 | 2012-01-01 ([RU 2011 3331](https://fedlex.data.admin.ch/eli/oc/2011/451)) |
