@@ -2,8 +2,8 @@
 sr: "331"
 title: "Ordinanza del 29 settembre 2006 sul casellario giudiziale (Ordinanza VOSTRA)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20110401/it"
-version_date: "2011-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20120101/it"
+version_date: "2012-01-01"
 type: "Ordinanza del Consiglio federale"
 adopted: "2006-09-29"
 in_force_since: "2007-01-01"
@@ -14,7 +14,7 @@ source_format: "pdf-a"
 
 ## (Ordinanza VOSTRA)
 
-del 29 settembre 2006 (Stato 1° aprile 2011)
+del 29 settembre 2006 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 
@@ -309,7 +309,7 @@ Gli uffici di stato civile e del controllo degli abitanti sono tenuti a fornire 
 [^art_21-4]: RS 101 
 [^art_21-5]: Abrogata dal n. 13 dell’all. all’O del 12 dic. 2008, con effetto dal 1° gen. 2009 (RU 2008 6305). 
 [^art_21-6]: Introdotto dal n. I dell’O del 14 dic. 2007, in vigore dal 15 feb. 2008 (RU 2008 51). 
-[^art_21-7]: Nuovo testo giusta il n. II 13 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937). 
+[^art_21-7]: Nuovo testo giusta il n. II 13 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937). 
 [^art_21-8]: Introdotto dal n. 13 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305). 
 
 ### Art. 22 Estratti rilasciati ad autorità svizzere su richiesta scritta <a id="art-22"></a>
@@ -327,10 +327,16 @@ Gli uffici di stato civile e del controllo degli abitanti sono tenuti a fornire 
 | h.  ...[^art_22-2] |  |
 | i.  il servizio federale competente per la protezione delle persone conformemente all’articolo 22 capoverso 1 LMSI: | per la valutazione dei rischi rappresentati da persone nei confronti delle quali sussistono indizi secondo cui potrebbero costituire un pericolo per persone degne di protezione giusta l’articolo 22 capoverso 1 LMSI. |
 
-<sup>2</sup> A tale scopo presentano richiesta scritta all’UFG o al servizio di coordinamento cantonale.
+<sup>1bis</sup> L’autorità cantonale secondo l’articolo 316 capoverso 1<sup>bis</sup> del Codice civile[^art_22-3] può richiedere, sotto forma di un estratto di VOSTRA, i dati concernenti sentenze e procedimenti penali pendenti ai fini della verifica dell’idoneità dei futuri genitori adottivi secondo l’articolo 5 capoverso 6 dell’ordinanza del 29 giugno 2011[^art_22-4] sull’adozione.[^art_22-5]
+
+<sup>2</sup> A tale scopo le autorità presentano richiesta scritta all’UFG o al servizio di coordinamento cantonale.[^art_22-6]
 
 [^art_22-1]: RS 120 
 [^art_22-2]: Abrogata dal n. I dell’O del n. I dell’O del 14 dic. 2007, con effetto dal 15 feb. 2008 (RU 2008 51). 
+[^art_22-3]: RS 210 
+[^art_22-4]: RS 211.221.36 
+[^art_22-5]: Introdotto dal n. II 2 dell’all. all’O del 29 giu. 2011 sull’adozione, in vigore dal 1° gen. 2012 (RU 2011 3637). 
+[^art_22-6]: Nuovo testo giusta il n. II 2 dell’all. all’O del 29 giu. 2011 sull’adozione, in vigore dal 1° gen. 2012 (RU 2011 3637). 
 
 ### Art. 23 Estratti rilasciati ad autorità estere <a id="art-23"></a>
 
@@ -367,13 +373,13 @@ Gli uffici di stato civile e del controllo degli abitanti sono tenuti a fornire 
 - 8. ammontare e valuta delle multe, pene detentive sostitutive (n. 4.14);
 - 9. durata del periodo di prova (n. 4.15);
 - 10. tipo di misura (n. 4.16);
-- 11. in caso di interdizione all’esercizio di una professione: durata, tipo di attività vietata nonché portata dell’interdizione (interdizione totale dell’esercizio dell’attività o interdizione di esercitare autonomamente l’attività) (n. 4.17);
-- 12. menzione di un’eventuale norma di condotta o assistenza riabilitativa (n. 4.19);
+- 11. in caso di interdizione all’esercizio di una professione: durata, tipo di attività vietata nonché portata dell’interdizione (interdizione totale dell’esercizio dell’attività o interdizione di esercitare autonomamente l’attività) (n. 4.17); 12. menzione di un’eventuale norma di condotta o assistenza riabilitativa (n. 4.19);
 - 13. pene accessorie (n. 4.20);
 - 14. data della decisione (n. 5.2);
 - 15. autorità giudicante (n. 5.3);
 - 16. tipo di decisione (n. 5.4);
-- 17. data della liberazione (n. 5.5); 18. pena eseguita, non eseguita (n. 5.6);
+- 17. data della liberazione (n. 5.5);
+- 18. pena eseguita, non eseguita (n. 5.6);
 - 19. misura (revoca, modifica o nuova misura) (n. 5.7);
 - 20. durata del periodo di prova prorogato (n. 5.8);
 - 21. menzione di un’eventuale norma di condotta o assistenza riabilitativa (n. 5.9);
@@ -552,7 +558,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2007. Allegato 1 (art. 10 c
 
 Allegato 2[^dati_e_campi_di_dati-1] (art. 8 cpv. 3 e 10 cpv. 2)
 
-[^dati_e_campi_di_dati-1]: Nuovo testo giusta il n. II 13 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione (RU 2009 6937). Aggiornato dal n. 3 dell'all. 3 dell'O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone, in vigore dal 1° apr. 2011 (RU 2011 1031). 
+[^dati_e_campi_di_dati-1]: Nuovo testo giusta il n. II 13 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione (RU 2009 6937). Aggiornato dal n. 3 dell’all. 3 dell’O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone, in vigore dal 1° apr. 2011 (RU 2011 1031). 
 
 ## Diritto di trattamento dei dati del casellario giudiziale da parte di autorità federali
 
@@ -666,7 +672,7 @@ A = Consultazione E = Iscrizione (prima iscrizione o mutazione), consultazione i
 
 Allegato 3[^diritto_di_trattamento_dei_dati_del_case-1] (art. 8 cpv. 3 e 10 cpv. 2)
 
-[^diritto_di_trattamento_dei_dati_del_case-1]: Nuovo testo giusta il n. II dell’O del 14 dic. 2007, in vigore dal 15 feb. 2008 (RU 2008 51). 
+[^diritto_di_trattamento_dei_dati_del_case-1]: Nuovo testo giusta il n. II dell’O del 14 dic. 2007 (RU 2008 51). Aggiornato dal n. II 2 dell’all. all’O del 29 giu. 2011 sull’adozione, in vigore dal 1° gen. 2012 (RU 2011 3637). 
 
 ## Diritto di trattamento dei dati del casellario giudiziale da parte di autorità cantonali
 
@@ -674,7 +680,7 @@ A = Consultazione E = Iscrizione (prima iscrizione o mutazione), consultazione i
 
 |  | Con accesso | diretto (on line) |  |  |  |  | Previa richiesta | scritta |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Nome del campo di dati | Servizi di coordinamento (SCC) | Autorità della giustizia penale | Autorità preposte all’esecuzione penale | Polizia degli stranieri | Autorità competenti per la naturalizzazione a livello cantonale | Uffici della circolazione | Autorità tutorie | Autorità competenti per la privazione della libertà personale a fini assistenziali | Autorità competenti in materia di controlli di sicurezza relativi alle persone secondo la LMSI[^diritto_di_trattamento_dei_dati_del_case-2] | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+| Nome del campo di dati | Servizi di coordinamento (SCC) | Autorità della giustizia penale | Autorità preposte all’esecuzione penale | Polizia degli stranieri | Autorità competenti per la naturalizzazione a livello cantonale | Uffici della circolazione | Autorità tutorie e autorità competenti in materia di adozione | Autorità competenti per la privazione della libertà personale a fini assistenziali | Autorità competenti in materia di controlli di sicurezza relativi alle persone secondo la LMSI[^diritto_di_trattamento_dei_dati_del_case-2] | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
 | 1. Dati personali |  |  |  |  |  |  |  |  |  |  |  |
 | Numero d’identità (numero sistematico progressivo) | A | A | A | A | A | A | A | A | A | A | – |
 | Cognome, cognome di nascita, nome | E | E | A | A | A | A | A | A | A | A | – |
@@ -682,7 +688,7 @@ A = Consultazione E = Iscrizione (prima iscrizione o mutazione), consultazione i
 | Data, luogo e Paese di nascita | E | E | A | A | A | A | A | A | A | A | – |
 | Sesso | E | E | A | A | A | A | A | A | A | A | – |
 |  | Con accesso | diretto (on line) |  |  |  |  | Previa richiesta | scritta |  |  |  |
-| Nome del campo di dati | Servizi di coordinamento (SCC) | Autorità della giustizia penale | Autorità preposte all’esecuzione penale | Polizia degli stranieri | Autorità competenti per la naturalizzazione a livello cantonale | Uffici della circolazione | Autorità tutorie | Autorità competenti per la privazione della libertà personale a fini assistenziali | Autorità competenti in materia di controlli di sicurezza relativi alle persone secondo la LMSI | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+| Nome del campo di dati | Servizi di coordinamento (SCC) | Autorità della giustizia penale | Autorità preposte all’esecuzione penale | Polizia degli stranieri | Autorità competenti per la naturalizzazione a livello cantonale | Uffici della circolazione | Autorità tutorie e autorità competenti in materia di adozione | Autorità competenti per la privazione della libertà personale a fini assistenziali | Autorità competenti in materia di controlli di sicurezza relativi alle persone secondo la LMSI | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
 | Attinenza, nazionalità | E | E | A | A | A | A | A | A | A | A | – |
 | Genitori | E | E | A | A | A | A | A | A | A | A | – |
 | Stato civile, coniuge | E | E | A | A | A | A | A | A | A | A | – |
@@ -695,7 +701,7 @@ A = Consultazione E = Iscrizione (prima iscrizione o mutazione), consultazione i
 | Menzione di un’eventuale domanda pendente al casellario giudiziale straniero | A | A | A | A | A |  | – A | A | A | A | – |
 | Data della prima iscrizione e dell’ultima mutazione | A | A | A | A | A | A | A | A | A | A | – |
 |  | Con accesso | diretto (on line) |  |  |  |  | Previa richiesta | scritta |  |  |  |
-| Nome del campo di dati | Servizi di coordinamento (SCC) | Autorità della giustizia penale | Autorità preposte all’esecuzione penale | Polizia degli stranieri | Autorità competenti per la naturalizzazione a livello cantonale | Uffici della circolazione | Autorità tutorie | Autorità competenti per la privazione della libertà personale a fini assistenziali | Autorità competenti in materia di controlli di sicurezza relativi alle persone secondo la LMSI | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+| Nome del campo di dati | Servizi di coordinamento (SCC) | Autorità della giustizia penale | Autorità preposte all’esecuzione penale | Polizia degli stranieri | Autorità competenti per la naturalizzazione a livello cantonale | Uffici della circolazione | Autorità tutorie e autorità competenti in materia di adozione | Autorità competenti per la privazione della libertà personale a fini assistenziali | Autorità competenti in materia di controlli di sicurezza relativi alle persone secondo la LMSI | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
 
 2\. Dati concernenti false identità
 
@@ -715,7 +721,7 @@ A = Consultazione E = Iscrizione (prima iscrizione o mutazione), consultazione i
 | Numero della sentenza | A | A | A | A | A | A | A | A | A | A | – |
 | (numero sistematico progressivo) |  |  |  |  |  |  |  |  |  |  |  |
 |  | Con accesso | diretto (on line) |  |  |  |  | Previa richiesta | scritta |  |  |  |
-| Nome del campo di dati | Servizi di coordinamento (SCC) | Autorità della giustizia penale | Autorità preposte all’esecuzione penale | Polizia degli stranieri | Autorità competenti per la naturalizzazione a livello cantonale | Uffici della circolazione | Autorità tutorie | Autorità competenti per la privazione della libertà personale a fini assistenziali | Autorità competenti in materia di controlli di sicurezza relativi alle persone secondo la LMSI | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+| Nome del campo di dati | Servizi di coordinamento (SCC) | Autorità della giustizia penale | Autorità preposte all’esecuzione penale | Polizia degli stranieri | Autorità competenti per la naturalizzazione a livello cantonale | Uffici della circolazione | Autorità tutorie e autorità competenti in materia di adozione | Autorità competenti per la privazione della libertà personale a fini assistenziali | Autorità competenti in materia di controlli di sicurezza relativi alle persone secondo la LMSI | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
 | Data della sentenza, della notifica e del passaggio in giudicato nonché autorità giudicante | E | E | E | A | A | A | A | A | A | A | – |
 | Data della sentenza di grado inferiore e autorità di grado inferiore | E | E | E | A | A | A | A | A | A | A | – |
 | Numero di riferimento utilizzato dall’autorità giudicante | E | E | A | A | A | A | A | A | A | A | – |
@@ -728,7 +734,7 @@ A = Consultazione E = Iscrizione (prima iscrizione o mutazione), consultazione i
 | Data della perpetrazione | E | E | E | A | A | A | A | A | A | A | – |
 | (data o periodo) |  |  |  |  |  |  |  |  |  |  |  |
 |  | Con accesso | diretto (on line) |  |  |  |  | Previa richiesta | scritta |  |  |  |
-| Nome del campo di dati | Servizi di coordinamento (SCC) | Autorità della giustizia penale | Autorità preposte all’esecuzione penale | Polizia degli stranieri | Autorità competenti per la naturalizzazione a livello cantonale | Uffici della circolazione | Autorità tutorie | Autorità competenti per la privazione della libertà personale a fini assistenziali | Autorità competenti in materia di controlli di sicurezza relativi alle persone secondo la LMSI | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+| Nome del campo di dati | Servizi di coordinamento (SCC) | Autorità della giustizia penale | Autorità preposte all’esecuzione penale | Polizia degli stranieri | Autorità competenti per la naturalizzazione a livello cantonale | Uffici della circolazione | Autorità tutorie e autorità competenti in materia di adozione | Autorità competenti per la privazione della libertà personale a fini assistenziali | Autorità competenti in materia di controlli di sicurezza relativi alle persone secondo la LMSI | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
 | Tipo e gravità della pena principale nonché forma dell’esecuzione (senza condizionale, con la condizionale parziale, con la condizionale) | E | E | A | A | A | A | A | A | A | A | – |
 | In caso di pena pecuniaria, numero di aliquote giornaliere nonché ammontare | E | E | A | A | A | A | A | A | A | A | – |
 | (valuta) della singola aliquota giornaliera |  |  |  |  |  |  |  |  |  |  |  |
@@ -737,7 +743,7 @@ A = Consultazione E = Iscrizione (prima iscrizione o mutazione), consultazione i
 | Durata del periodo di prova E |  | E | A | A | A | A | A | A | A | A | – |
 | Tipo di misura | E | E | A | A | A | A | A | A | A | A | – |
 |  | Con accesso | diretto (on line) |  |  |  |  | Previa richiesta | scritta |  |  |  |
-| Nome del campo di dati | Servizi di coordinamento (SCC) | Autorità della giustizia penale | Autorità preposte all’esecuzione penale | Polizia degli stranieri | Autorità competenti per la naturalizzazione a livello cantonale | Uffici della circolazione | Autorità tutorie | Autorità competenti per la privazione della libertà personale a fini assistenziali | Autorità competenti in materia di controlli di sicurezza relativi alle persone secondo la LMSI | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+| Nome del campo di dati | Servizi di coordinamento (SCC) | Autorità della giustizia penale | Autorità preposte all’esecuzione penale | Polizia degli stranieri | Autorità competenti per la naturalizzazione a livello cantonale | Uffici della circolazione | Autorità tutorie e autorità competenti in materia di adozione | Autorità competenti per la privazione della libertà personale a fini assistenziali | Autorità competenti in materia di controlli di sicurezza relativi alle persone secondo la LMSI | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
 | In caso di interdizione dell’esercizio di una professione, durata, tipo di attività vietata nonché portata dell’interdizione | E | E | A | A | A | A | A | A | A | A |  |
 | (interdizione totale dell’esercizio dell’attività interdizione di esercitare autonomamente l’attività) |  |  |  |  |  |  |  |  |  |  |  |
 | Durata in giorni del carcere preventivo computato | E | E | A | A | A | A | A | A | A | A | – |
@@ -754,7 +760,7 @@ A = Consultazione E = Iscrizione (prima iscrizione o mutazione), consultazione i
 
 |  | Con accesso | diretto (on line) |  |  |  |  | Previa richiesta | scritta |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Nome del campo di dati | Servizi di coordinamento (SCC) | Autorità della giustizia penale | Autorità preposte all’esecuzione penale | Polizia degli stranieri | Autorità competenti per la naturalizzazione a livello cantonale | Uffici della circolazione | Autorità tutorie | Autorità competenti per la privazione della libertà personale a fini assistenziali | Autorità competenti in materia di controlli di sicurezza relativi alle persone secondo la LMSI | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+| Nome del campo di dati | Servizi di coordinamento (SCC) | Autorità della giustizia penale | Autorità preposte all’esecuzione penale | Polizia degli stranieri | Autorità competenti per la naturalizzazione a livello cantonale | Uffici della circolazione | Autorità tutorie e autorità competenti in materia di adozione | Autorità competenti per la privazione della libertà personale a fini assistenziali | Autorità competenti in materia di controlli di sicurezza relativi alle persone secondo la LMSI | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
 | Data della decisione, della notifica e del passaggio in giudicato | E | E | E | A | A | A | A | A | A | E | M |
 | Autorità giudicante | E | E | E | A | A | A | A | A | A | E | M |
 | Tipo di decisione | E | E | E | A | A | A | A | A | A | E | M |
@@ -768,7 +774,7 @@ A = Consultazione E = Iscrizione (prima iscrizione o mutazione), consultazione i
 | Menzione se vi è stato o no un ripristino della misura | E | E | E | A | A | A | A | A | A | E | M |
 | Pena residua | E | E | E | A | A | A | A | A | A | E | M |
 |  | Con accesso | diretto (on line) |  |  |  |  | Previa richiesta | scritta |  |  |  |
-| Nome del campo di dati | Servizi di coordinamento (SCC) | Autorità della giustizia penale | Autorità preposte all’esecuzione penale | Polizia degli stranieri | Autorità competenti per la naturalizzazione a livello cantonale | Uffici della circolazione | Autorità tutorie | Autorità competenti per la privazione della libertà personale a fini assistenziali | Autorità competenti in materia di controlli di sicurezza relativi alle persone secondo la LMSI | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+| Nome del campo di dati | Servizi di coordinamento (SCC) | Autorità della giustizia penale | Autorità preposte all’esecuzione penale | Polizia degli stranieri | Autorità competenti per la naturalizzazione a livello cantonale | Uffici della circolazione | Autorità tutorie e autorità competenti in materia di adozione | Autorità competenti per la privazione della libertà personale a fini assistenziali | Autorità competenti in materia di controlli di sicurezza relativi alle persone secondo la LMSI | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
 | Esecuzione successiva della pena con la condizionale | E | E | E | A | A | A | A | A | A | E | M |
 | Grazia e amnistia | E | A | A | A | A | A | A | A | A | E | M |
 
