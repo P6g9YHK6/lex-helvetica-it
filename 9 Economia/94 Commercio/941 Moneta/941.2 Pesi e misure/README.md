@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
+![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
 
 ## Atti
 
@@ -28,6 +28,7 @@
 | [941.251](941.251%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20dell%27energia%20e%20della%20potenza%20elettriche.md) | Ordinanza del DFGP del 19 marzo 2006 sugli strumenti di misurazione dell'energia e della potenza elettriche |  | 2006-10-30 | 2006-10-30 ([RU 2006 1613](https://fedlex.data.admin.ch/eli/oc/2006/252)) |
 | [941.261](941.261%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20per%20i%20controlli%20della%20velocit%C3%A0%20e%20la%20sorveglianza%E2%80%A6.md) | Ordinanza del DFGP del 28 novembre 2008 sugli strumenti di misurazione per i controlli della velocità e la sorveglianza della fase rossa ai semafori nella circolazione stradale (Ordinanza sugli strumenti di misurazione della velocità) |  | 2009-03-31 | 2009-03-31 ([RU 2009 183](https://fedlex.data.admin.ch/eli/oc/2009/29)) |
 | [941.27](941.27%20Legge%20federale%20sull%27Istituto%20federale%20di%20metrologia%20%28LIFM%29.md) | Legge federale del 17 giugno 2011 sull'Istituto federale di metrologia (LIFM) | LIFM | 2012-01-01 | 2012-01-01 ([RU 2011 6515](https://fedlex.data.admin.ch/eli/oc/2011/902)) |
+| [941.271](941.271%20Ordinanza%20sulla%20preparazione%20dell%27avviamento%20dell%27Istituto%20federale%20di%20metrologia.md) | Ordinanza del 16 dicembre 2011 sulla preparazione dell'avviamento dell'Istituto federale di metrologia |  | 2012-01-01 | 2012-01-01 ([RU 2011 6525](https://fedlex.data.admin.ch/eli/oc/2011/903)) |
 | [941.281](941.281%20Ordinanza%20sulla%20misurazione%20e%20indicazione%20della%20quantit%C3%A0%20delle%20merci%E2%80%A6%20%28Ordinanza%20sulle%20dichiarazioni%29.md) | Ordinanza dell'8 giugno 1998 sulla misurazione e indicazione della quantità delle merci misurabili nelle transazioni commerciali (Ordinanza sulle dichiarazioni) |  | 1998-07-01 | 2010-07-01 ([RU 2010 2631](https://fedlex.data.admin.ch/eli/oc/2010/350)) |
 | [941.281.1](941.281.1%20Ordinanza%20sulle%20prescrizioni%20tecniche%20concernenti%20le%20indicazioni%20di%20quantit%C3%A0%20che%20figurano%20sugli%E2%80%A6.md) | Ordinanza del 12 giugno 1998 sulle prescrizioni tecniche concernenti le indicazioni di quantità che figurano sugli imballaggi preconfezionati industriali |  | 1998-07-01 | 2003-08-03 ([RU 2003 1762](https://fedlex.data.admin.ch/eli/oc/2003/265)) |
 | [941.291.4](941.291.4%20Ordinanza%20del%20DFE%20sulla%20Commissione%20federale%20d%27accreditamento.md) | Ordinanza del DFE del 27 febbraio 1992 sulla Commissione federale d'accreditamento |  | 1992-03-01 | 2006-04-01 ([RU 2006 1089](https://fedlex.data.admin.ch/eli/oc/2006/194)) |
