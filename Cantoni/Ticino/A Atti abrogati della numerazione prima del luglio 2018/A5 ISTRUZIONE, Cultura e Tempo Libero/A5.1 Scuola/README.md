@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
+![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
 
 ## Atti
 
@@ -25,6 +25,7 @@
 | [5.1.8.4.1](5.1.8.4.1%20Decreto%20legislativo%20concernente%20l%E2%80%99adesione%20del%20Canton%20Ticino%20all%E2%80%99Accordo%20intercantonale%E2%80%A6.md) | Decreto legislativo concernente l’adesione del Canton Ticino all’Accordo intercantonale del 18 febbraio 1993 sul riconoscimento dei diplomi scolastici e professionali |  | 1995-03-17 | 2007-03-23 |
 | [5.1.8.4.10](5.1.8.4.10%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20d%27insegnamento%20per%20le%20scuole%20di%20maturit%C3%A0.md) | Regolamento concernente il riconoscimento dei diplomi d'insegnamento per le scuole di maturità |  | 2008-04-01 | 2008-04-01 |
 | [5.1.8.4.11](5.1.8.4.11%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20nel%20settore%20della%20pedagogia%20specializzata%E2%80%A6.md) | Regolamento concernente il riconoscimento dei diplomi nel settore della pedagogia specializzata (orientamento educazione speciale precoce e orientamento insegnamento speciale) |  | 2008-08-01 | 2008-08-01 |
+| [5.1.8.4.12](5.1.8.4.12%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20scolastici%20e%20professionali%20esteri.md) | Regolamento concernente il riconoscimento dei diplomi scolastici e professionali esteri |  | 2012-01-01 | 2012-01-01 |
 | [5.1.8.4.2](5.1.8.4.2%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20d%E2%80%99insegnamento%20per%20le%20scuole%20di%20maturit%C3%A0.md) | Regolamento concernente il riconoscimento dei diplomi d’insegnamento per le scuole di maturità |  | 2006-01-01 | 2006-01-01 |
 | [5.1.8.4.3](5.1.8.4.3%20Regolamento%20concernente%20il%20riconoscimento%20dell%E2%80%99attestato%20di%20maturit%C3%A0%E2%80%A6%20%28Regolamento%20Passerella%29%20%282004%29.md) | Regolamento concernente il riconoscimento dell’attestato di maturità professionale per l’ammissione alle scuole universitarie | Regolamento Passerella | 2004-04-01 | - |
 | [5.1.8.4.4](5.1.8.4.4%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20delle%20scuole%20universitarie%20per%20i%20docenti%E2%80%A6.md) | Regolamento concernente il riconoscimento dei diplomi delle scuole universitarie per i docenti e le docenti del livello prescolastico e del livello elementare |  | 2006-01-01 | 2010-10-28 |
