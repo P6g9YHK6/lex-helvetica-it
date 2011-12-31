@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 167](https://img.shields.io/badge/Atti-167-A3261F)
+![Atti: 168](https://img.shields.io/badge/Atti-168-A3261F)
 
 ## Atti
 
@@ -166,6 +166,7 @@
 | [412.101.221.60](412.101.221.60%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Marinaia-Marinaio%20della%20navigazione%E2%80%A6%20%28AFC%29%20%282011%29.md) | Ordinanza della SEFRI del 21 aprile 2011 sulla formazione professionale di base Marinaia/Marinaio della navigazione interna con attestato federale di capacità (AFC) |  | 2011-06-01 | 2011-06-01 ([RU 2011 1943](https://fedlex.data.admin.ch/eli/oc/2011/286)) |
 | [412.101.221.61](412.101.221.61%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Assistente%20alla%20stampa%E2%80%A6%20%28CFP%29%20%282011%29.md) | Ordinanza della SEFRI del 3 maggio 2011 sulla formazione professionale di base Assistente alla stampa e all'allestimento con certificato federale di formazione pratica (CFP) |  | 2012-01-01 | 2012-01-01 ([RU 2011 3649](https://fedlex.data.admin.ch/eli/oc/2011/506)) |
 | [412.101.221.62](412.101.221.62%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Artigiana%20del%20cuoio%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 5 maggio 2011 sulla formazione professionale di base Artigiana del cuoio e dei tessili/Artigiano del cuoio e dei tessili con attestato federale di capacità (AFC) |  | 2012-01-01 | 2012-01-01 ([RU 2011 3561](https://fedlex.data.admin.ch/eli/oc/2011/489)) |
+| [412.101.221.63](412.101.221.63%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Tecnologa%20del%20latte-Tecnologo%E2%80%A6%20%28AFC%29%20%282011%29.md) | Ordinanza della SEFRI del 24 agosto 2011 sulla formazione professionale di base Tecnologa del latte/Tecnologo del latte con attestato federale di capacità (AFC) |  | 2012-01-01 | 2012-01-01 ([RU 2011 4785](https://fedlex.data.admin.ch/eli/oc/2011/681)) |
 | [412.101.221.64](412.101.221.64%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Cartaia-Cartaio%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 17 agosto 2011 sulla formazione professionale di base Cartaia/Cartaio con attestato federale di capacità (AFC) |  | 2012-01-01 | 2012-01-01 ([RU 2011 4567](https://fedlex.data.admin.ch/eli/oc/2011/645)) |
 | [412.101.241](412.101.241%20Ordinanza%20della%20SEFRI%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6%20%282006%29.md) | Ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2006-05-01 ([RU 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DEFR%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29%20%282005%29.md) | Ordinanza del DEFR dell' 11 marzo 2005 concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2005-04-01 | 2010-11-01 ([RU 2010 4555](https://fedlex.data.admin.ch/eli/oc/2010/653)) |
