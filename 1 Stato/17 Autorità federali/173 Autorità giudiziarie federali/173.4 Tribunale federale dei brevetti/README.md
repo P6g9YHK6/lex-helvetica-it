@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -11,3 +11,4 @@
 | [173.41](173.41%20Legge%20sul%20Tribunale%20federale%20dei%20brevetti%20%28LTFB%29.md) | Legge del 20 marzo 2009 sul Tribunale federale dei brevetti (LTFB) | LTFB | 2010-03-01 | 2012-01-01 ([RU 2011 2241](https://fedlex.data.admin.ch/eli/oc/2011/306)) |
 | [173.411](173.411%20Ordinanza%20dell%27Assemblea%20federale%20sulle%20diarie%20e%20le%20indennit%C3%A0%20dei%20giudici%20non%20di%20carriera%E2%80%A6.md) | Ordinanza dell'Assemblea federale del 20 marzo 2009 sulle diarie e le indennità dei giudici non di carriera del Tribunale federale dei brevetti |  | 2010-03-01 | 2010-03-01 ([RU 2010 529](https://fedlex.data.admin.ch/eli/oc/2010/73)) |
 | [173.413.1](173.413.1%20Regolamento%20del%20Tribunale%20federale%20dei%20brevetti%20%28RTFB%29.md) | Regolamento del 28 settembre 2011 del Tribunale federale dei brevetti (RTFB) | RTFB | 2012-01-01 | 2012-01-01 ([RU 2011 6411](https://fedlex.data.admin.ch/eli/oc/2011/892)) |
+| [173.413.2](173.413.2%20Regolamento%20sulle%20spese%20giudiziarie%20presso%20il%20Tribunale%20federale%20dei%20brevetti%20%28SpG-TFB%29.md) | Regolamento del 28 settembre 2011 sulle spese giudiziarie presso il Tribunale federale dei brevetti (SpG-TFB) | SpG-TFB | 2012-01-01 | 2012-01-01 ([RU 2011 6417](https://fedlex.data.admin.ch/eli/oc/2011/893)) |
