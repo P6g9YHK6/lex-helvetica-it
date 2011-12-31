@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [723.100](723.100%20Legge%20sui%20Consorzi.md) | Legge sui Consorzi |  | 1995-09-04 | 2009-01-27 |
+| [723.100](723.100%20Legge%20sui%20Consorzi.md) | Legge sui Consorzi |  | 1995-09-04 | 2012-01-01 |
 | [723.110](723.110%20Decreto%20legislativo%20in%20aggiunta%20e%20a%20complemento%20della%20legge%20sui%20consorzi.md) | Decreto legislativo in aggiunta e a complemento della legge sui consorzi |  | 1921-07-26 | 1921-07-26 |
 | [723.200](723.200%20Legge%20sul%20finanziamento%20della%20rinaturazione%20dei%20corsi%20d%E2%80%99acqua%20e%20delle%20rive%20lacustri.md) | Legge sul finanziamento della rinaturazione dei corsi d’acqua e delle rive lacustri |  | 2006-01-01 | 2008-01-01 |
 | [723.300](723.300%20Legge%20regolante%20gli%20scavi%20all%E2%80%99alveo%20dei%20laghi%2C%20fiumi%20e%20torrenti.md) | Legge regolante gli scavi all’alveo dei laghi, fiumi e torrenti |  | 2004-11-12 | 2011-01-01 |
