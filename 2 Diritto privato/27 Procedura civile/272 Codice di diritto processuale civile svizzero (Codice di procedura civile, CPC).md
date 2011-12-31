@@ -3,8 +3,8 @@ sr: "272"
 title: "Codice di diritto processuale civile svizzero del 19 dicembre 2008 (Codice di procedura civile, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20110101/it"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20120101/it"
+version_date: "2012-01-01"
 type: "Legge federale"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Codice di procedura civile, CPC)
 
-del 19 dicembre 2008 (Stato 1° gennaio 2011)
+del 19 dicembre 2008 (Stato 1° gennaio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -2079,11 +2079,13 @@ La procedura sommaria si applica segnatamente nelle seguenti questioni:
 - 6. fissazione del termine per la prestazione di garanzie in caso di usufrutto e revoca del possesso (art. 760 e 762 CC),
 - 7. domanda di liquidazione della sostanza oggetto di usufrutto (art. 766 CC),
 - 8. provvedimenti a garanzia dei creditori garantiti da pegno immobiliare (art. 808 cpv. 1 e 2 come pure 809–811 CC),
-- 9. designazione del rappresentante di cartelle ipotecarie (art. 860 cpv. 3 CC),
-- 10. annullamento di cartelle ipotecarie (art. 870 e 871 CC),
+- 9.[^art_249-2] designazione del rappresentante di cartelle ipotecarie (art. 850 cpv. 3 CC),
+- 10.[^art_249-3] annullamento di cartelle ipotecarie (art. 856 e 865 CC),
 - 11. annotazione di restrizioni della facoltà di disporre e iscrizioni provvisorie, se contenziose (art. 960 cpv. 1 n. 1, 961 cpv. 1 n. 1 e 966 cpv. 2 CC).
 
 [^art_249-1]: RS 210 
+[^art_249-2]: Nuovo testo giusta il n. II 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845). 
+[^art_249-3]: Nuovo testo giusta il n. II 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845). 
 
 ### Art. 250 Codice delle obbligazioni <a id="art-250"></a>
 
@@ -2567,8 +2569,8 @@ La decisione è comunicata:
 
 <sup>1</sup> La procedura sommaria è applicabile segnatamente per:
 
-- a. le decisioni previste dalla Convenzione dell’Aia del 25 ottobre 1980<sup>69</sup> sugli aspetti civili del rapimento internazionale dei minori e dalla Convenzione europea del 20 maggio 1980<sup>70</sup> sul riconoscimento e l’esecuzione delle decisioni in materia di affidamento di minori e sul ristabilimento dell’affidamento;
-- b. il versamento di un contributo speciale per bisogni straordinari e imprevisti del figlio (art. 286 cpv. 3 CC<sup>71</sup>);
+- a. le decisioni previste dalla Convenzione dell’Aia del 25 ottobre 1980<sup>71</sup> sugli aspetti civili del rapimento internazionale dei minori e dalla Convenzione europea del 20 maggio 1980<sup>72</sup> sul riconoscimento e l’esecuzione delle decisioni in materia di affidamento di minori e sul ristabilimento dell’affidamento;
+- b. il versamento di un contributo speciale per bisogni straordinari e imprevisti del figlio (art. 286 cpv. 3 CC<sup>73</sup>);
 - c. la diffida ai debitori e la prestazione di garanzie per il mantenimento del figlio, al di fuori di un processo concernente l’obbligo di mantenimento da parte dei genitori (art. 291 e 292 CC).
 
 <sup>2</sup> Sono fatte salve le disposizioni della legge federale del 21 dicembre 2007[^art_302-1] sul rapimento internazionale dei minori e sulle Convenzioni dell’Aia sulla protezione dei minori e degli adulti.
@@ -2583,11 +2585,11 @@ La decisione è comunicata:
 
 <sup>2</sup> Se l’azione di mantenimento è stata promossa assieme a quella di paternità, il convenuto, ad istanza dell’attore:
 
-<sup>69</sup> RS 0.211.230.02
+<sup>71</sup> RS 0.211.230.02
 
-<sup>70</sup> RS 0.211.230.01
+<sup>72</sup> RS 0.211.230.01
 
-<sup>71</sup> RS 210
+<sup>73</sup> RS 210
 
 - a. deve depositare la somma per le spese del parto e adeguati contributi per il mantenimento della madre e del figlio qualora la paternità sia resa verosimile;
 - b. deve pagare adeguati contributi per il mantenimento del figlio qualora la paternità sia presunta e la presunzione non sia infirmata dai mezzi di prova immediatamente disponibili.
@@ -3490,7 +3492,7 @@ La validità di una proroga di foro si determina in base al diritto in vigore al
 
 La legge del 24 marzo 2000[^i_abrogazione-1] sul foro è abrogata.
 
-[^i_abrogazione-1]: [RU 2000 2355, 2004 2617 all. n. 3, 2005 5685 all. n. 14, 2006 5379 all. n. II 2] Le modifiche possono essere consultate alla RU 2010 1739. 
+[^i_abrogazione-1]: [RU 2000 2355, 2004 2617 all. n. 3, 2005 5685 all. n. 14, 2006 5379 all. n. II 2] Le mod. possono essere consultate alla RU 2010 1739. 
 
 ## II. Modifica
 
@@ -3559,7 +3561,7 @@ Art. 299 cpv. 2 lett. b
 
 - b. l’autorità di protezione dei minori o un genitore la chiede;
 
-[^3_coordinamento_con_la_modifica_del_cc_d-1]: RS 210; FF 2009 141 
+[^3_coordinamento_con_la_modifica_del_cc_d-1]: RS 210; FF 2009 141
 
 ## Indice
 
