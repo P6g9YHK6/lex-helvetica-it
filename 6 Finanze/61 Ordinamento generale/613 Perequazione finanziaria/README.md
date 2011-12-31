@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -12,4 +12,5 @@
 | [613.2](613.2%20Legge%20federale%20concernente%20la%20perequazione%20finanziaria%20e%20la%20compensazione%20degli%20oneri%20%28LPFC%29.md) | Legge federale del 3 ottobre 2003 concernente la perequazione finanziaria e la compensazione degli oneri (LPFC) | LPFC | 2005-04-01 | 2012-01-01 ([RU 2011 5633](https://fedlex.data.admin.ch/eli/oc/2011/792)) |
 | [613.21](613.21%20Ordinanza%20concernente%20la%20perequazione%20finanziaria%20e%20la%20compensazione%20degli%20oneri%20%28OPFC%29.md) | Ordinanza del 7 novembre 2007 concernente la perequazione finanziaria e la compensazione degli oneri (OPFC) | OPFC | 2008-01-01 | 2011-01-01 ([RU 2010 5481](https://fedlex.data.admin.ch/eli/oc/2010/786)) |
 | [613.22](613.22%20Decreto%20federale%20che%20determina%20i%20contributi%20di%20base%20alla%20perequazione%20delle%20risorse%20per%20il%20periodo%E2%80%A6.md) | Decreto federale del 17 giugno 2011 che determina i contributi di base alla perequazione delle risorse per il periodo di contribuzione 20122015 |  | 2012-01-01 | 2012-01-01 ([RU 2011 5635](https://fedlex.data.admin.ch/eli/oc/2011/793)) |
+| [613.23](613.23%20Decreto%20federale%20he%20determina%20i%20contributi%20di%20base%20alla%20compensazione%20degli%20oneri%20per%20il%20periodo%E2%80%A6.md) | Decreto federale del 17 giugno 2011 he determina i contributi di base alla compensazione degli oneri per il periodo di contribuzione 20122015 |  | 2012-01-01 | 2012-01-01 ([RU 2011 5637](https://fedlex.data.admin.ch/eli/oc/2011/794)) |
 | [613.26](613.26%20Decreto%20federale%20sulla%20compensazione%20dei%20casi%20di%20rigore.md) | Decreto federale del 22 giugno 2007 sulla compensazione dei casi di rigore |  | 2008-01-01 | 2008-01-01 ([RU 2007 5949](https://fedlex.data.admin.ch/eli/oc/2007/794)) |
