@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [181.100](181.100%20Legge%20organica%20comunale%20%28LOC%29.md) | Legge organica comunale | LOC | 2006-01-01 | 2011-01-01 |
+| [181.100](181.100%20Legge%20organica%20comunale%20%28LOC%29.md) | Legge organica comunale | LOC | 2006-01-01 | 2012-01-01 |
 | [181.110](181.110%20Regolamento%20di%20applicazione%20della%20Legge%20organica%20comunale%20%28RALOC%29.md) | Regolamento di applicazione della Legge organica comunale | RALOC | 2000-01-01 | 2010-01-01 |
 | [181.130](181.130%20Regolamento%20concernente%20la%20banca%20dati%20degli%20Enti%20locali.md) | Regolamento concernente la banca dati degli Enti locali |  | 2010-04-16 | 2010-04-16 |
 | [181.200](181.200%20Legge%20sulla%20municipalizzazione%20dei%20servizi%20pubblici.md) | Legge sulla municipalizzazione dei servizi pubblici |  | 2001-05-01 | 2010-01-01 |
