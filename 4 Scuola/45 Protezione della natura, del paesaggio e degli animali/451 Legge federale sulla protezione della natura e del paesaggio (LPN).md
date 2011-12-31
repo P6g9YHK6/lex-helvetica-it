@@ -3,8 +3,8 @@ sr: "451"
 title: "Legge federale del 1<sup>o</sup> luglio 1966 sulla protezione della natura e del paesaggio (LPN)"
 short: "LPN"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20080101/it"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20120101/it"
+version_date: "2012-01-01"
 type: "Legge federale"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,22 +15,22 @@ source_format: "pdf-a"
 
 ## (LPN)[^lpn_1-1]
 
-del 1° luglio 1966 (Stato 1° gennaio 2008)
+del 1° luglio 1966 (Stato 1° gennaio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto l’articolo 24<sup>sexies</sup> della Costituzione federale[^lpn_1-2];[^lpn_1-3] visto il messaggio del Consiglio federale del 12 novembre 1965[^lpn_1-4],
+visto l’articolo 24<sup>sexies</sup> della Costituzione federale[^lpn_1-2] (Cost.);[^lpn_1-3] visto il messaggio del Consiglio federale del 12 novembre 1965[^lpn_1-4],
 
 decreta:
 
-[^lpn_1-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
-[^lpn_1-2]: [CS 1 3; RU 1962 803, 1988 352]. A questa disposizione corrisponde ora l’art. 78 della Cost. federale del 18 apr. 1999 (RS 101). 
-[^lpn_1-3]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^lpn_1-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
+[^lpn_1-2]: [CS 1 3; RU 1962 803, 1988 352]. A questa disp. corrisponde ora l’art. 78 della Cost. del 18 apr. 1999 (RS 101). 
+[^lpn_1-3]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 [^lpn_1-4]: FF 1965 III 77 
 
 ### Art. 1[^art_1-1] <a id="art-1"></a>
 
-Scopo La presente legge è, nei limiti della competenza conferita alla Confederazione dall’articolo 24<sup>sexies</sup> capoversi 2–5 della Costituzione federale[^art_1-2], intesa a:[^art_1-3]
+La presente legge è, nei limiti della competenza conferita alla Confe- Scopo derazione dall’articolo 24<sup>sexies</sup> capoversi 2–5 della Costituzione federale[^art_1-2], intesa a:[^art_1-3]
 
 - a. rispettare e proteggere le caratteristiche del paesaggio, l’aspetto degli abitati, i luoghi storici, le rarità naturali e i monumenti culturali del Paese e a promuoverne la conservazione e la tutela;
 - b. sostenere i Cantoni e assicurare la collaborazione con gli stessi nell’adempimento dei loro compiti di protezione della natura e del paesaggio e di conservazione dei monumenti storici;
@@ -38,14 +38,14 @@ Scopo La presente legge è, nei limiti della competenza conferita alla Confedera
 - d.[^art_1-4] proteggere la fauna e la flora indigene, nonché la loro diversità biologica e il loro spazio vitale naturale;
 - e. promuovere l’insegnamento e la ricerca nell’ambito della pro-tezione della natura e del paesaggio e della conservazione dei monumenti storici, nonché la formazione e il perfezionamento di specialisti.
 
-[^art_1-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
-[^art_1-2]: [CS 1 3; RU 1962 803, 1988 352]. Questa disposizione corrisponde all’art. 78 cpv. 2–5 della Cost. federale del 18 apr. 1999 (RS 101). 
-[^art_1-3]: Nuovo testo giusta il n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RS 814.91). 
-[^art_1-4]: Nuovo testo giusta il n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RS 814.91). 
+[^art_1-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
+[^art_1-2]: [CS 1 3; RU 1962 803, 1988 352]. Questa disp. corrisponde all’art. 78 cpv. 2–5 della Cost. del 18 apr. 1999 (RS 101). 
+[^art_1-3]: Nuovo testo giusta il n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).  
+[^art_1-4]: Nuovo testo giusta il n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145). 
 
 ## Capo I: Protezione della natura, protezione del paesaggio e conservazione dei monumenti storici nell’adempimento dei compiti della Confederazione[^capo_i-1] 
 
-[^capo_i-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^capo_i-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
 ### Adempimento dei compiti della Confederazione
 
@@ -59,14 +59,14 @@ Scopo La presente legge è, nei limiti della competenza conferita alla Confedera
 
 <sup>2</sup> Le decisioni delle autorità cantonali riguardo a progetti verosimilmente realizzabili solo con contributi di cui al capoverso 1 lettera c sono equiparate all’adempimento di compiti della Confederazione.[^art_2-4]
 
-[^art_2-1]: Questa disposizione corrisponde all’art. 78 cpv. 2 della Cost. federale del 18 apr. 1999 (RS 101). 
-[^art_2-2]: Nuovo testo giusta il n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RS 814.91). 
-[^art_2-3]: Nuovo testo giusta il n. 7 dell’all alla LF del 30 apr. 1997 sull’organizzazione dell’azienda delle telecomunicazioni della Confederazione, in vigore dal 1° gen. 1998 (RS 784.11). 
-[^art_2-4]: Introdotto dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). 
+[^art_2-1]: Questa disp. corrisponde all’art. 78 cpv. 2 della Cost. del 18 apr. 1999 (RS 101). 
+[^art_2-2]: Nuovo testo giusta il n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145). 
+[^art_2-3]: Nuovo testo giusta il n. 7 dell’all alla LF del 30 apr. 1997 sull’organizzazione dell’azienda delle telecomunicazioni della Confederazione, in vigore dal 1° gen. 1998 (RU 1997 2480; FF 1996 III 1201). 
+[^art_2-4]: Introdotto dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). 
 
 ### Obblighi della Confederazione e dei Cantoni[^obblighi_della_confederazione_e_dei_cant-1]
 
-[^obblighi_della_confederazione_e_dei_cant-1]: Nuovo testo giusta il n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). 
+[^obblighi_della_confederazione_e_dei_cant-1]: Nuovo testo giusta il n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). 
 
 #### Art. 3 <a id="art-3"></a>
 
@@ -82,11 +82,11 @@ Scopo La presente legge è, nei limiti della competenza conferita alla Confedera
 
 <sup>4</sup> Le autorità federali sentono i Cantoni interessati prima di prendere una decisione. L’Ufficio federale dell’ambiente (UFAM)[^art_3-2], l’Ufficio federale della cultura (UFC), l’Ufficio federale delle strade (USTRA)[^art_3-3] nonché gli altri servizi federali interessati partecipano all’esecuzione della presente legge conformemente agli articoli 62a e 62b della legge federale sull’organizzazione del 21 marzo 1997[^art_3-4] del Governo e dell’Amministrazione.[^art_3-5]
 
-[^art_3-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
-[^art_3-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato tenuto conto in tutto il presente testo. 
-[^art_3-3]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato tenuto conto in tutto il presente testo. 
+[^art_3-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
+[^art_3-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto conto in tutto il presente testo. 
+[^art_3-3]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto conto in tutto il presente testo. 
 [^art_3-4]: RS 172.010 
-[^art_3-5]: Introdotto dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). 
+[^art_3-5]: Introdotto dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). 
 
 ### Classificazione degli oggetti
 
@@ -97,7 +97,7 @@ Nel caso di paesaggi e abitati caratteristici, luoghi storici, rarità naturali 
 - a. gli oggetti d’importanza nazionale;
 - b. gli oggetti d’importanza regionale e locale.
 
-[^art_4-1]: [CS 1 3; RU 1962 803]. Vedi ora l’art. 78 cpv. 2 della Cost. federale del 18 apr. 1999 (RS 101). 
+[^art_4-1]: [CS 1 3; RU 1962 803]. Vedi ora l’art. 78 cpv. 2 della Cost. del 18 apr. 1999 (RS 101). 
 
 ### Inventari federali degli oggetti d’importanza nazionale
 
@@ -114,7 +114,7 @@ Nel caso di paesaggi e abitati caratteristici, luoghi storici, rarità naturali 
 
 <sup>2</sup> Gl’inventari non sono definitivi. Essi devono essere esaminati e aggiornati regolarmente; circa l’iscrizione, la modificazione o la cancellazione d’oggetti risolve il Consiglio federale dopo aver sentito i Cantoni. Questi possono proporre di moto proprio un riesame.
 
-[^art_5-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^art_5-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
 ### Importanza dell’inventario
 
@@ -124,7 +124,7 @@ Nel caso di paesaggi e abitati caratteristici, luoghi storici, rarità naturali 
 
 <sup>2</sup> Il principio secondo il quale un oggetto dev’essere conservato intatto nelle condizioni stabilite nell’inventario non soffre deroghe nell’adempimento dei compiti della Confederazione, sempreché non s’opponga un interesse equivalente o maggiore, parimente d’importanza nazionale.
 
-[^art_6-1]: Nuovo testo giusta il n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). 
+[^art_6-1]: Nuovo testo giusta il n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). 
 
 ### Perizia della commissione
 
@@ -134,7 +134,7 @@ Nel caso di paesaggi e abitati caratteristici, luoghi storici, rarità naturali 
 
 <sup>2</sup> Se nell’adempimento di un compito della Confederazione un oggetto iscritto in un inventario federale ai sensi dell’articolo 5 può subire un danno rilevante oppure se sorgono questioni d’importanza fondamentale al riguardo, la commissione redige una perizia a destinazione dell’autorità cui spetta la decisione. La perizia indica se l’oggetto deve essere conservato intatto oppure la maniera per salvaguardarlo.
 
-[^art_7-1]: Nuovo testo giusta il n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). 
+[^art_7-1]: Nuovo testo giusta il n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). 
 
 ### Perizia facoltativa
 
@@ -142,7 +142,7 @@ Nel caso di paesaggi e abitati caratteristici, luoghi storici, rarità naturali 
 
 La commissione competente può, in casi gravi, dare di moto proprio e in qualsiasi fase della procedura un parere sulla maniera di rispettare o conservare intatto un oggetto. Il parere deve nondimeno essere dato il più presto possibile. A richiesta, le saranno forniti tutti i documenti necessari.
 
-[^art_8-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^art_8-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
 ### Altre perizie
 
@@ -150,7 +150,7 @@ La commissione competente può, in casi gravi, dare di moto proprio e in qualsia
 
 L’ufficio federale competente può chiedere una perizia anche al servizio tecnico cantonale (art. 25 cpv. 2), alla commissione cantonale di protezione della natura e del paesaggio o di conservazione dei monumenti storici o ad altro organismo designato dal Cantone oppure chiedere il parere di associazioni che si occupano della protezione della natura e del paesaggio o della conservazione dei monumenti storici.
 
-[^art_9-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^art_9-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
 ### Parere dei Cantoni
 
@@ -158,7 +158,7 @@ L’ufficio federale competente può chiedere una perizia anche al servizio tecn
 
 Nei casi di cui agli articoli 7, 8 e 9 deve sempre essere chiesto il parere dei governi cantonali. Questi invitano i Comuni interessati a presentare le loro osservazioni.
 
-[^art_10-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^art_10-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
 ### Riserva delle opere militari
 
@@ -167,7 +167,7 @@ Nei casi di cui agli articoli 7, 8 e 9 deve sempre essere chiesto il parere dei 
 Per le costruzioni e gli impianti militari esentati dall’obbligo d’autorizzazione giusta l’articolo 126 capoverso 4 della legge militare del 3 febbraio 1995[^art_11-1], l’autorità federale competente non è tenuta a chiedere una perizia.[^art_11-2] Nemmeno è tenuto a fornire documenti per le perizie facoltative.
 
 [^art_11-1]: RS 510.10 
-[^art_11-2]: Nuovo testo giusta il n. 6 dell’all. alla L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 (RS 510.10). 
+[^art_11-2]: Nuovo testo giusta il n. 6 dell’all. alla L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 (RU 1995 4093; FF 1993 IV 1). 
 
 ### Diritto di ricorso dei Comuni e delle organizzazioni
 
@@ -192,7 +192,7 @@ premo dell’organizzazione.
 
 <sup>5</sup> Le organizzazioni possono abilitare le loro sottoorganizzazioni cantonali e sovracantonali giuridicamente autonome a fare opposizione in generale e a presentare ricorso in singoli casi nell’ambito locale d’attività.
 
-[^art_12-1]: Nuovo testo giusta il n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701 2708; FF 2005 4777 4817)e dal 1° lug. 2010 per le attività economiche di cui alla lett. b n. 2 (n. III cpv. 3 di detta mod.). 
+[^art_12-1]: Nuovo testo giusta il n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701; FF 2005 4777 4817) e dal 1° lug. 2010 per le attività economiche di cui alla lett. b n. 2 (n. III cpv. 3 di detta mod.). 
 
 ### 2. Inammissibilità del ricorso contro decisioni concernenti la concessione di sussidi federali
 
@@ -200,7 +200,7 @@ premo dell’organizzazione.
 
 Il ricorso contro una decisione concernente la concessione di un sussidio federale non è ammissibile qualora la progettazione, le opere o gli impianti siano già stati altrimenti oggetto, nell’adempimento di compiti della Confederazione, di una decisione ai sensi dell’articolo 12 capoverso 1.
 
-[^art_12a-1]: Introdotto dal n. I della LF del 24 mar. 1995 (RU 1996 214 224; FF 1991 III 897). Nuovo testo giusta il n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701 2708; FF 2005 4777 4817). 
+[^art_12a-1]: Introdotto dal n. I della LF del 24 mar. 1995 (RU 1996 224; FF 1991 III 897). Nuovo testo giusta il n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007(RU 2007 2701; FF 2005 4777 4817). 
 
 ### 3. Comunicazione della decisione
 
@@ -210,7 +210,7 @@ Il ricorso contro una decisione concernente la concessione di un sussidio federa
 
 <sup>2</sup> Nelle procedure di opposizione previste dal diritto federale o cantonale, anche le domande devono essere pubblicate secondo il capoverso 1.
 
-[^art_12b-1]: Introdotto dal n. I della LF del 24 mar. 1995 (RU 1996 214; FF 1991 III 897). Nuovo testo giusta il n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701 2708; FF 2005 4777 4817). 
+[^art_12b-1]: Introdotto dal n. I della LF del 24 mar. 1995 (RU 1996 214; FF 1991 III 897). Nuovo testo giusta il n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701; FF 2005 4777 4817). 
 
 ### 4. Perdita della legittimazione a ricorrere
 
@@ -224,7 +224,7 @@ Il ricorso contro una decisione concernente la concessione di un sussidio federa
 
 <sup>4</sup> In materia di piani di utilizzazione i capoversi 2 e 3 si applicano anche alle opposizioni e ai ricorsi interposti secondo il diritto cantonale.
 
-[^art_12c-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701 2708; FF 2005 4777 4817). 
+[^art_12c-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701; FF 2005 4777 4817). 
 [^art_12c-2]: RS 711 
 
 ### 5. Accordi fra richiedenti e organizzazioni
@@ -241,7 +241,7 @@ Il ricorso contro una decisione concernente la concessione di un sussidio federa
 
 <sup>3</sup> L’autorità di ricorso non entra nel merito dei ricorsi che configurano un abuso di diritto o qualora l’organizzazione abbia chiesto prestazioni illecite ai sensi del capoverso 2.
 
-[^art_12d-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701 2708; FF 2005 4777 4817). 
+[^art_12d-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701; FF 2005 4777 4817). 
 [^art_12d-2]: RS 172.021 
 
 ### 6. Inizio anticipato dei lavori
@@ -250,7 +250,7 @@ Il ricorso contro una decisione concernente la concessione di un sussidio federa
 
 I lavori di costruzione possono essere cominciati prima della fine della procedura, a condizione che il suo esito non possa influire su di essi.
 
-[^art_12e-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701 2708; FF 2005 4777 4817). 
+[^art_12e-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701; FF 2005 4777 4817). 
 
 ### 7. Spese procedurali
 
@@ -258,7 +258,7 @@ I lavori di costruzione possono essere cominciati prima della fine della procedu
 
 Le spese della procedura di ricorso dinnanzi alle autorità federali sono a carico dell’organizzazione soccombente.
 
-[^art_12f-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701 2708; FF 2005 4777 4817). 
+[^art_12f-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701; FF 2005 4777 4817). 
 
 #### Diritto di ricorso dei Cantoni e dell’ufficio federale competente
 
@@ -268,11 +268,11 @@ Le spese della procedura di ricorso dinnanzi alle autorità federali sono a cari
 
 <sup>2</sup> L’Ufficio federale competente è legittimato a ricorrere contro le decisioni cantonali conformemente all’articolo 12 capoverso 1; può avvalersi dei rimedi giuridici del diritto federale e cantonale.
 
-[^art_12g-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701 2708; FF 2005 4777 4817). 
+[^art_12g-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701; FF 2005 4777 4817). 
 
 ## Capo II: Promovimento della protezione della natura, della protezione del paesaggio e della conservazione dei monumenti storici da parte della Confederazione e provvedimenti federali[^capo_ii-1] 
 
-[^capo_ii-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^capo_ii-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
 ### Aiuti finanziari per la conservazione d’oggetti meritevoli di protezione
 
@@ -288,7 +288,7 @@ Le spese della procedura di ricorso dinnanzi alle autorità federali sono a cari
 
 <sup>5</sup> I provvedimenti di protezione e di manutenzione prescritti costituiscono restrizioni di diritto pubblico della proprietà (art. 702 CC[^art_13-2]. Essi vincolano i proprietari fondiari interessati e devono essere menzionati nel registro fondiario su notificazione del Cantone. Il Consiglio federale disciplina le deroghe all’obbligo della menzione.
 
-[^art_13-1]: Nuovo testo giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349). 
+[^art_13-1]: Nuovo testo giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). 
 [^art_13-2]: RS 210 
 
 ### Sussidi alle associazioni
@@ -297,7 +297,7 @@ Le spese della procedura di ricorso dinnanzi alle autorità federali sono a cari
 
 La Confederazione può assegnare sussidi alle associazioni di protezione della natura, di protezione del paesaggio o di conservazione dei monumenti storici aventi un’importanza nazionale, per le spese cagionate dalla loro opera nell’interesse pubblico.
 
-[^art_14-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^art_14-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
 ### Ricerca, formazione, relazioni pubbliche
 
@@ -311,7 +311,7 @@ La Confederazione può assegnare sussidi alle associazioni di protezione della n
 
 <sup>2</sup> La Confederazione può svolgere direttamente queste attività o farle eseguire a sue spese se l’interesse nazionale lo richiede.
 
-[^art_14a-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^art_14a-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
 ### Acquisto e tutela d’oggetti meritevoli di protezione
 
@@ -321,7 +321,7 @@ La Confederazione può assegnare sussidi alle associazioni di protezione della n
 
 <sup>2</sup> Per l’espropriazione è applicabile la legge federale del 20 giugno 1930[^art_15-2] sull’espropriazione.
 
-[^art_15-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^art_15-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 [^art_15-2]: RS 711 
 
 ### Provvedimenti conservativi
@@ -330,16 +330,20 @@ La Confederazione può assegnare sussidi alle associazioni di protezione della n
 
 Allorché un pericolo imminente minacci un sito naturale secondo l’articolo 15, un luogo storico o un monumento culturale d’importanza nazionale, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni oppure il Dipartimento federale dell’interno[^art_16-1] possono, con provvedimenti temporanei, sottoporlo alla protezione della Confederazione e far prendere le disposizioni conservative necessarie.[^art_16-2]
 
-[^art_16-1]: Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254 257; FF 1985 II 1261). 
+[^art_16-1]: Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254; FF 1985 II 1261). 
 [^art_16-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). 
 
 ### Stanziamento dei sussidi
 
 #### Art. 16a[^art_16a-1] <a id="art-16a"></a>
 
-L’Assemblea federale stanzia mediante decreto federale semplice crediti quadro di durata limitata per l’assegnazione di sussidi.
+<sup>1</sup> L’Assemblea federale stanzia mediante decreto federale semplice crediti quadro di durata limitata per l’assegnazione di sussidi.
 
-[^art_16a-1]: Introdotto dal n. 9 dell’all. della LF del 5 ott. 1990 sui sussidi (RS 616.1). Nuovo testo giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349). 
+<sup>2</sup> Il finanziamento dei settori della protezione del paesaggio e della conservazione dei monumenti storici è retto dall’articolo 27 della legge dell’11 dicembre 2009[^art_16a-2] sulla promozione della cultura.[^art_16a-3]
+
+[^art_16a-1]: Introdotto dal n. 9 dell’all. della LF del 5 ott. 1990 sui sussidi (RU 1991 857; FF 1987 I 297). Nuovo testo giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). 
+[^art_16a-2]: RS 442.1 
+[^art_16a-3]: Introdotto dal n. II 5 dell’all. alla LF dell’11 dic. 2009 sulla promozione della cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459). 
 
 ### Restituzione di sussidi
 
@@ -347,7 +351,7 @@ L’Assemblea federale stanzia mediante decreto federale semplice crediti quadro
 
 Se un oggetto non è più meritevole di protezione, può essere chiesta la restituzione totale o parziale dei sussidi concessi.
 
-[^art_17-1]: Nuovo testo giusta il n. 9 dell’all. della LF del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1). 
+[^art_17-1]: Nuovo testo giusta il n. 9 dell’all. della LF del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RU 1991 857; FF 1987 I 297). 
 
 ### Perizie speciali
 
@@ -355,7 +359,7 @@ Se un oggetto non è più meritevole di protezione, può essere chiesta la resti
 
 Il Consiglio federale fissa i casi nei quali la commissione competente può effettuare una perizia di propria iniziativa o a richiesta di terzi, previo consenso dell’autorità cantonale competente.
 
-[^art_17a-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^art_17a-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
 ## Capo III: Protezione della fauna e della flora indigene
 
@@ -375,8 +379,8 @@ Il Consiglio federale fissa i casi nei quali la commissione competente può effe
 
 <sup>4</sup> Sono riservate la legislazione federale sulla caccia e la protezione degli uccelli e quella sulla pesca.
 
-[^art_18-1]: Introdotto dall’art. 66 n. 1 della L del 7 ott. 1983 sulla protezione dell’ambiente, in vigore dal 1° gen. 1985 (RS 814.01). 
-[^art_18-2]: Introdotto dall’art. 66 n. 1 della L del 7 ott. 1983 sulla protezione dell’ambiente, in vigore dal 1° gen. 1985 (RS 814.01). 
+[^art_18-1]: Introdotto dall’art. 66 n. 1 della L del 7 ott. 1983 sulla protezione dell’ambiente, in vigore dal 1° gen. 1985 (RU 1984 1122; FF 1979 III 713). 
+[^art_18-2]: Introdotto dall’art. 66 n. 1 della L del 7 ott. 1983 sulla protezione dell’ambiente, in vigore dal 1° gen. 1985 (RU 1984 1122; FF 1979 III 713). 
 
 ### Biotopi d’importanza nazionale
 
@@ -388,7 +392,7 @@ Il Consiglio federale fissa i casi nei quali la commissione competente può effe
 
 <sup>3</sup> Sentiti i Cantoni, il Consiglio federale può fissare termini per ordinare i provvedimenti protettivi. Se un Cantone, nonostante diffida, non ordina tempestivamente i provvedimenti di protezione richiesti, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni[^art_18a-2] può attuare direttamente i provvedimenti necessari e addossare al Cantone una parte adeguata dei costi.
 
-[^art_18a-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254 257; FF 1985 II 1261). 
+[^art_18a-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254; FF 1985 II 1261). 
 [^art_18a-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). 
 
 ### Biotopi d’importanza regionale e locale e compensazione ecologica
@@ -399,7 +403,7 @@ Il Consiglio federale fissa i casi nei quali la commissione competente può effe
 
 <sup>2</sup> Nelle regioni sfruttate intensivamente all’interno e all’esterno degli insediamenti, i Cantoni provvedono a una compensazione ecologica con boschetti campestri, siepi, cespugli ripuali o altra vegetazione conforme alla natura e al sito. Deve essere tenuto conto degli interessi dell’utilizzazione agricola.
 
-[^art_18b-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254 257; FF 1985 II 1261). 
+[^art_18b-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254; FF 1985 II 1261). 
 
 ### Situazione dei proprietari fondiari e dei gestori
 
@@ -413,7 +417,7 @@ Il Consiglio federale fissa i casi nei quali la commissione competente può effe
 
 <sup>4</sup> Se per conseguire la protezione perseguita è necessario acquistare terreni, i Cantoni hanno la facoltà d’espropriare. Nelle loro disposizioni d’esecuzione, possono dichiarare applicabile la legge federale del 20 giugno 1930[^art_18c-2] sull’espropriazione, fermo stante che le opposizioni rimaste controverse sono decise dal governo cantonale. Se l’oggetto da proteggere si estende sul territorio di più Cantoni, è applicabile la legge federale sull’espropriazione.
 
-[^art_18c-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254 257; FF 1985 II 1261). 
+[^art_18c-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254; FF 1985 II 1261). 
 [^art_18c-2]: RS 711 
 
 ### Finanziamento
@@ -430,7 +434,7 @@ Il Consiglio federale fissa i casi nei quali la commissione competente può effe
 
 <sup>5</sup> La Confederazione assume le spese per la designazione dei biotopi d’importanza nazionale.
 
-[^art_18d-1]: Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo testo giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349). 
+[^art_18d-1]: Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo testo giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). 
 
 ### Raccolta di piante selvatiche e cattura d’animali; obbligo d’un permesso
 
@@ -448,8 +452,8 @@ La raccolta, a scopo di lucro, di piante selvatiche e la cattura d’animali viv
 
 <sup>3</sup> Per motivi di protezione delle specie, il Consiglio federale può inoltre vincolare a condizioni, limitare o vietare la produzione, la messa in commercio, l’importazione, l’esportazione e il transito di piante o pro-dotti vegetali.[^art_20-2]
 
-[^art_20-1]: Nuovo testo del per. giusta il n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RS 814.91). 
-[^art_20-2]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 (RU 1997 1152 1153; FF 1995 IV 589). 
+[^art_20-1]: Nuovo testo del per. giusta il n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145). 
+[^art_20-2]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 (RU 1997 1152; FF 1995 IV 589). 
 
 ### Vegetazione ripuale
 
@@ -459,8 +463,8 @@ La raccolta, a scopo di lucro, di piante selvatiche e la cattura d’animali viv
 
 <sup>2</sup> Nella misura consentita dalle circostanze, i Cantoni provvedono alla messa a dimora di vegetazione ripuale sulle rive che ne sono sprovviste o, per lo meno, alla realizzazione delle condizioni necessarie alla sua crescita.[^art_21-2]
 
-[^art_21-1]: Nuovo testo giusta l’art. 66 n. 1 della L del 7 ott. 1983 sulla protezione dell’ambiente, in vigore dal 1° gen. 1985 (RS 814.01). 
-[^art_21-2]: Introdotto dall’art 75 n. 2 della LF del 24 gen. 1991 sulla protezione delle acque (RS 814.20). Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^art_21-1]: Nuovo testo giusta l’art. 66 n. 1 della L del 7 ott. 1983 sulla protezione dell’ambiente, in vigore dal 1° gen. 1985 (RU 1984 1122; FF 1979 III 713). 
+[^art_21-2]: Introdotto dall’art 75 n. 2 della LF del 24 gen. 1991 sulla protezione delle acque (RU 1992 1860; FF 1987 II 905). Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
 ### Permessi straordinari
 
@@ -472,9 +476,9 @@ La raccolta, a scopo di lucro, di piante selvatiche e la cattura d’animali viv
 
 <sup>3</sup> Qualora un altro atto normativo federale fondi la competenza di un’autorità federale di decidere circa un progetto, l’autorizzazione è rilasciata da questa autorità....[^art_22-2].[^art_22-3]
 
-[^art_22-1]: Nuovo testo giusta l’art. 75 n. 2 della LF del 24 gen. 1991 sulla protezione delle acque, in vigore dal 1° nov. 1992 (RS 814.20). 
+[^art_22-1]: Nuovo testo giusta l’art. 75 n. 2 della LF del 24 gen. 1991 sulla protezione delle acque, in vigore dal 1° nov. 1992 (RU 1992 1860; FF 1987 II 905). 
 [^art_22-2]: Per. abrogato dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). 
-[^art_22-3]: Nuovo testo giusta il n. 6 dell’all. alla L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 (RS 510.10). 
+[^art_22-3]: Nuovo testo giusta il n. 6 dell’all. alla L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 (RU 1995 4093; FF 1993 IV 1). 
 
 ### Specie animali e vegetali estranee: autorizzazione obbligatoria
 
@@ -482,11 +486,11 @@ La raccolta, a scopo di lucro, di piante selvatiche e la cattura d’animali viv
 
 Per l’acclimazione di specie, sottospecie e razze animali e vegetali forestiere a un luogo o al Paese è necessario un permesso del Consiglio federale. Questa disposizione non concerne i chiusi, i giardini, i parchi né le aziende agricole e forestali.
 
-[^art_23-1]: Nuovo testo giusta l’art. 27 n. 2 della LF del 20 giu. 1986 su la caccia e la protezione dei mammiferi e degli uccelli selvatici, in vigore dal 1° apr. 1988 (RS 922.0). 
+[^art_23-1]: Nuovo testo giusta l’art. 27 n. 2 della LF del 20 giu. 1986 su la caccia e la protezione dei mammiferi e degli uccelli selvatici, in vigore dal 1° apr. 1988 (RU 1988 506; FF 1983 II 1169). 
 
-## Capo IIIa:[^capo_iiia_67-1]
+## Capo IIIa:[^capo_iiia_69-1]
 
-[^capo_iiia_67-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^capo_iiia_69-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
 ## Paludi e zone palustri di particolare bellezza e d’importanza nazionale 
 
@@ -527,10 +531,10 @@ La protezione delle paludi di particolare bellezza e d’importanza nazionale è
 
 <sup>6</sup> Le indennità sono accordate soltanto se i provvedimenti sono attuati in modo economico e competente.[^art_23c-4]
 
-[^art_23c-1]: Nuovo testo giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349). 
-[^art_23c-2]: Introdotto dal n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349). 
-[^art_23c-3]: Introdotto dal n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349). 
-[^art_23c-4]: Introdotto dal n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349). 
+[^art_23c-1]: Nuovo testo giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). 
+[^art_23c-2]: Introdotto dal n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). 
+[^art_23c-3]: Introdotto dal n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). 
+[^art_23c-4]: Introdotto dal n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). 
 
 ### Interventi di configurazione e utilizzazione delle zone palustri
 
@@ -541,12 +545,12 @@ La protezione delle paludi di particolare bellezza e d’importanza nazionale è
 <sup>2</sup> Fermo restando il presupposto del capoverso 1, sono segnatamente ammissibili:
 
 - a. l’utilizzazione agricola e forestale;
-- b. la manutenzione e il rinnovo di costruzioni e impianti edificati lecitamente;
-- c. misure per proteggere l’uomo da catastrofi naturali; d. gli impianti infrastrutturali occorrenti per l’applicazione delle lettere a a c.
+- b. la manutenzione e il rinnovo di costruzioni e impianti edificati lecitamente; c. misure per proteggere l’uomo da catastrofi naturali;
+- d. gli impianti infrastrutturali occorrenti per l’applicazione delle lettere a a c.
 
-## Capo IIIb:[^capo_iiib_72_parchi_d_importanza_naziona-1] Parchi d’importanza nazionale
+## Capo IIIb:[^capo_iiib_74_parchi_d_importanza_naziona-1] Parchi d’importanza nazionale
 
-[^capo_iiib_72_parchi_d_importanza_naziona-1]: Introdotto dal n. I della LF del 6 ott. 2006, in vigore dal 1° dic. 2007 (RU 2007 5237 5240; FF 2005 1945). 
+[^capo_iiib_74_parchi_d_importanza_naziona-1]: Introdotto dal n. I della LF del 6 ott. 2006, in vigore dal 1° dic. 2007 (RU 2007 5237; FF 2005 1945). 
 
 ### Definizione e categorie
 
@@ -657,30 +661,30 @@ Il Consiglio federale emana prescrizioni per quanto concerne:
 
 [^art_23m-1]: RS 454 
 
-## Capo IV:[^capo_iv_74_disposizioni_penali-1] Disposizioni penali
-
-[^capo_iv_74_disposizioni_penali-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459). 
+## Capo IV: Disposizioni penali
 
 ### Delitti
 
 #### Art. 24[^art_24-1] <a id="art-24"></a>
 
-<sup>1</sup> È punito con la detenzione fino a un anno o con la multa fino a 100 000 franchi chiunque intenzionalmente e senza averne il diritto:
+<sup>1</sup> È punito con una pena detentiva sino a un anno o con una pena pecuniaria chiunque intenzionalmente e senza averne il diritto:[^art_24-2]
 
-- a.[^art_24-2] distrugge o danneggia in modo grave una rarità naturale o un monumento protetti giusta la presente legge, un luogo storico protetto, un paesaggio naturale protetto oppure un biotopo pro-tetto;
+- a.[^art_24-3] distrugge o danneggia in modo grave una rarità naturale o un monumento protetti giusta la presente legge, un luogo storico protetto, un paesaggio naturale protetto oppure un biotopo pro-tetto;
 - b. dissoda, sotterra o annienta altrimenti la vegetazione ripuale ai sensi dell’articolo 21.
-- c.[^art_24-3] distrugge o danneggia in modo grave una rarità naturale o anti-chità sotterrate di pregio scientifico[^art_24-4] (art. 724 cpv. 1 Codice civile svizzero, CC[^art_24-5].
-- d.[^art_24-6] importa o esporta, fa transitare nel Paese o entra in possesso di piante o prodotti vegetali menzionati negli allegati I–III della Convenzione del 3 marzo 1973[^art_24-7] sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione violandone le disposizioni.
+- c.[^art_24-4] distrugge o danneggia in modo grave una rarità naturale o anti-chità sotterrate di pregio scientifico[^art_24-5] (art. 724 cpv. 1 Codice civile svizzero, CC[^art_24-6].
+- d.[^art_24-7] importa o esporta, fa transitare nel Paese o entra in possesso di piante o prodotti vegetali menzionati negli allegati I–III della Convenzione del 3 marzo 1973[^art_24-8] sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione violandone le disposizioni.
 
-<sup>2</sup> Se l’autore ha agito per negligenza, la pena è dell’arresto o della multa fino a 40 000 franchi.
+<sup>2</sup> Se l’autore ha agito per negligenza, la pena è della multa sino a 40 000 franchi.[^art_24-9]
 
-[^art_24-1]: Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254 257; FF 1985 II 1261). 
-[^art_24-2]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
-[^art_24-3]: Introdotta dal n. I della LF del 24 mar. 1995 (RU 1996 214; FF 1991 III 897). Nuovo testo giusta l’art. 32 n. 4 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RS 444.1). 
-[^art_24-4]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 58 cpv. 1 LParl; RS 171.10). 
-[^art_24-5]: RS 210 
-[^art_24-6]: Introdotta dal n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 (RU 1997 1152 1153; FF 1995 IV 589) 
-[^art_24-7]: RS 0.453 
+[^art_24-1]: Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254; FF 1985 II 1261). 
+[^art_24-2]: Nuovo testo giusta l'art. 333 del Codice penale (RU 54 799, 57 1408 e CS 3 187; FF 1918 II 1), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
+[^art_24-3]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
+[^art_24-4]: Introdotta dal n. I della LF del 24 mar. 1995 (RU 1996 214; FF 1991 III 897). Nuovo testo giusta l’art. 32 n. 4 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457). 
+[^art_24-5]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10). 
+[^art_24-6]: RS 210 
+[^art_24-7]: Introdotta dal n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 (RU 1997 1152; FF 1995 IV 589) 
+[^art_24-8]: RS 0.453 
+[^art_24-9]: Nuovo testo giusta l'art. 333 del Codice penale (RU 54 799, 57 1408 e CS 3 187; FF 1918 II 1), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
 
 ### Contravvenzioni
 
@@ -688,11 +692,12 @@ Il Consiglio federale emana prescrizioni per quanto concerne:
 
 È punito con la multa fino a 20 000 franchi chiunque:
 
-- a. disattende una condizione o un onere che, richiamata la presente disposizione penale, gli sono imposti nell’assegnazione di un sussidio federale; b.[^art_24a-2] contravviene a una disposizione esecutiva emanata in virtù degli articoli 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d e 25a e la cui violazione è stata dichiarata punibile.
+- a. disattende una condizione o un onere che, richiamata la presente disposizione penale, gli sono imposti nell’assegnazione di un sussidio federale;
+- b.[^art_24a-2] contravviene a una disposizione esecutiva emanata in virtù degli articoli 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d e 25a e la cui violazione è stata dichiarata punibile.
 - c. senza averne diritto compie un atto sottoposto all’obbligo di un permesso giusta gli articoli 19, 22 capoverso 1 o 23.
 
-[^art_24a-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254 257; FF 1985 II 1261). 
-[^art_24a-2]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 (RU 1997 1152 1153; FF 1995 IV 589) 
+[^art_24a-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254; FF 1985 II 1261). 
+[^art_24a-2]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 (RU 1997 1152; FF 1995 IV 589) 
 
 ### Applicazione a persone giuridiche e a società commerciali
 
@@ -700,30 +705,30 @@ Il Consiglio federale emana prescrizioni per quanto concerne:
 
 Sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974[^art_24b-2] sul diritto penale amministrativo.
 
-[^art_24b-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254 257; FF 1985 II 1261). 
+[^art_24b-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254; FF 1985 II 1261). 
 [^art_24b-2]: RS 313.0 
 
 ### Confisca
 
 #### Art. 24c[^art_24c-1] <a id="art-24c"></a>
 
-È applicabile l’articolo 58 del Codice penale svizzero[^art_24c-2] sulla confisca degli oggetti e dei vantaggi pecuniari illecitamente ottenuti.
+È applicabile l’articolo 69 del Codice penale svizzero[^art_24c-2] sulla confisca degli oggetti e dei vantaggi pecuniari illecitamente ottenuti.
 
-[^art_24c-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254 257; FF 1985 II 1261). 
-[^art_24c-2]: RS 311.0. Ora: art. 69. 
+[^art_24c-1]: Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo testo giusta l'art. 334 del Codice penale (RU 54 799, 57 1408 e CS 3 187; FF 1918 II 1), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
+[^art_24c-2]: RS 311.0 
 
 ### Azione penale
 
-#### Art. 24d[^art_24d-1] <a id="art-24d"></a>
+#### Art. 24 d [^art_24d-1] <a id="art-24-2"></a>
 
 <sup>1</sup> L’azione penale spetta ai Cantoni.
 
 <sup>2</sup> L’Ufficio federale di veterinaria[^art_24d-2] persegue e punisce i reati di cui all’articolo 24 capoverso 1 lettera d conformemente alla legge federale del 22 marzo 1974[^art_24d-3] sul diritto penale amministrativo. Se, nel contempo, vi è infrazione doganale, l’inchiesta è condotta dall’Amministrazione delle dogane che emana anche il decreto penale con procedura abbreviata.[^art_24d-4]
 
-[^art_24d-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254 257; FF 1985 II 1261). 
+[^art_24d-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254; FF 1985 II 1261). 
 [^art_24d-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). 
 [^art_24d-3]: RS 313.0 
-[^art_24d-4]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 (RU 1997 1152 1153; FF 1995 IV 589). 
+[^art_24d-4]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 (RU 1997 1152; FF 1995 IV 589). 
 
 ### Ripristino
 
@@ -735,15 +740,15 @@ Indipendentemente da un procedimento penale, chiunque danneggia una rarità natu
 - b. assumersi i costi per la riparazione dei danni;
 - c. fornire un adeguato risarcimento se i danni non possono essere riparati.
 
-[^art_24e-1]: Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^art_24e-1]: Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
-## Capo V: Organizzazione e informazione[^capo_v_organizzazione_e_informazione93-1]
+## Capo V: Organizzazione e informazione[^capo_v_organizzazione_e_informazione96-1]
 
-[^capo_v_organizzazione_e_informazione93-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155 1176; FF 1993 II 1213). 
+[^capo_v_organizzazione_e_informazione96-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213). 
 
 ### Organizzazione[^organizzazione-1]
 
-[^organizzazione-1]: Introdotto dal n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155 1176; FF 1993 II 1213).  
+[^organizzazione-1]: Introdotto dal n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).  
 
 #### Art. 25[^art_25-1] <a id="art-25"></a>
 
@@ -751,7 +756,7 @@ Indipendentemente da un procedimento penale, chiunque danneggia una rarità natu
 
 <sup>2</sup> I Cantoni designano i servizi incaricati della protezione della natura e del paesaggio e della conservazione dei monumenti storici.
 
-[^art_25-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^art_25-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
 ### Informazione e consulenza
 
@@ -761,7 +766,7 @@ Indipendentemente da un procedimento penale, chiunque danneggia una rarità natu
 
 <sup>2</sup> Essi raccomandano misure appropriate di protezione e conservazione.
 
-[^art_25a-1]: Introdotto dal n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155 1176; FF 1993 II 1213).  
+[^art_25a-1]: Introdotto dal n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).  
 
 ## Capo VI: Disposizioni finali
 
@@ -775,17 +780,17 @@ Indipendentemente da un procedimento penale, chiunque danneggia una rarità natu
 
 <sup>3</sup> Il ripristino dello stato originario è disposto dall’autorità cantonale o federale che sarebbe competente per decidere circa l’autorizzazione o l’esecuzione di corrispondenti progetti. In caso di ripristino dello stato originario dev’essere osservato il principio della proporzionalità.
 
-[^art_25b-1]: Originariamente art. 25a. Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^art_25b-1]: Originariamente art. 25a. Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 [^art_25b-2]: RS 700 
-[^art_25b-3]: [CS 1 3; RU 1962 803, 1988 352]. Vedi ora l’art. 78 cpv. 5 della Cost. federale del 18 apr. 1999 (RS 101). 
+[^art_25b-3]: [CS 1 3; RU 1962 803, 1988 352]. Vedi ora l’art. 78 cpv. 5 della Cost. del 18 apr. 1999 (RS 101). 
 
 #### Art. 25c[^art_25c-1] <a id="art-25c"></a>
 
-[^art_25c-1]: Introdotto dal n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica (RS 814.91). Abrogato dal n. 43 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32).  
+[^art_25c-1]: Introdotto dal n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica (RU 2003 4803; FF 2000 2145). Abrogato dal n. 43 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).  
 
 ### Entrata in vigore[^entrata_in_vigore-1]
 
-[^entrata_in_vigore-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897). 
+[^entrata_in_vigore-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
 #### Art. 26 <a id="art-26"></a>
 
