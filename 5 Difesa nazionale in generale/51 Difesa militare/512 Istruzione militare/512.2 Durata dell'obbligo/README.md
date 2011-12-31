@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [512.21](512.21%20Ordinanza%20concernente%20l%27obbligo%20di%20prestare%20servizio%20militare%20%28OOPSM%29%20%282003%29.md) | Ordinanza del 19 novembre 2003 concernente l'obbligo di prestare servizio militare (OOPSM) | OOPSM | 2004-01-01 | 2011-01-01 ([RU 2010 5971](https://fedlex.data.admin.ch/eli/oc/2010/858)) |
+| [512.21](512.21%20Ordinanza%20concernente%20l%27obbligo%20di%20prestare%20servizio%20militare%20%28OOPSM%29%20%282003%29.md) | Ordinanza del 19 novembre 2003 concernente l'obbligo di prestare servizio militare (OOPSM) | OOPSM | 2004-01-01 | 2012-01-01 ([RU 2011 6183](https://fedlex.data.admin.ch/eli/oc/2011/864)) |
 | [512.22](512.22%20Ordinanza%20concernente%20l%27obbligo%20di%20prestare%20servizio%20militare%20durante%20il%20passaggio%20da%20Esercito%E2%80%A6%20%28OSMPEs%29.md) | Ordinanza del 26 febbraio 2003 concernente l'obbligo di prestare servizio militare durante il passaggio da Esercito 95 a Esercito XXI (OSMPEs) | OSMPEs | 2003-03-15 | 2003-03-15 ([RU 2003 387](https://fedlex.data.admin.ch/eli/oc/2003/90)) |
 | [512.26](512.26%20Ordinanza%20concernente%20l%E2%80%99istruzione%20della%20truppa%20in%20caso%20di%20impieghi%20di%20polizia%20%28OITIP%29.md) | Ordinanza del 14 aprile 1999 concernente l’istruzione della truppa in caso di impieghi di polizia (OITIP) | OITIP | 1999-05-01 | 1999-05-01 ([RU 1999 1511](https://fedlex.data.admin.ch/eli/oc/1999/225)) |
 | [512.271](512.271%20Ordinanza%20sul%20servizio%20di%20volo%20militare%20%28OSVM%29%20%282003-682%29.md) | Ordinanza del 19 novembre 2003 sul servizio di volo militare (OSVM) | OSVM | 2004-01-01 | 2011-05-01 ([RU 2011 1385](https://fedlex.data.admin.ch/eli/oc/2011/211)) |
