@@ -9,5 +9,5 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [916.20](916.20%20Ordinanza%20sulla%20protezione%20dei%20vegetali%20%28OPV%29.md) | Ordinanza del 27 ottobre 2010 sulla protezione dei vegetali (OPV) | OPV | 2011-01-01 | 2012-01-01 ([RU 2011 3331](https://fedlex.data.admin.ch/eli/oc/2011/451)) |
-| [916.202.1](916.202.1%20Ordinanza%20dell%27UFAG%20concernente%20le%20misure%20fitosanitarie%20a%20carattere%20temporaneo%20%28OMFT%29.md) | Ordinanza dell'UFAG del 25 febbraio 2004 concernente le misure fitosanitarie a carattere temporaneo (OMFT) | OMFT | 2004-04-01 | 2011-01-15 ([RU 2011 25](https://fedlex.data.admin.ch/eli/oc/2011/8)) |
+| [916.202.1](916.202.1%20Ordinanza%20dell%27UFAG%20concernente%20le%20misure%20fitosanitarie%20a%20carattere%20temporaneo%20%28OMFT%29.md) | Ordinanza dell'UFAG del 25 febbraio 2004 concernente le misure fitosanitarie a carattere temporaneo (OMFT) | OMFT | 2004-04-01 | 2012-01-03 ([RU 2011 6505](https://fedlex.data.admin.ch/eli/oc/2011/901)) |
 | [916.205.1](916.205.1%20Ordinanza%20del%20DFE%20sui%20vegetali%20vietati.md) | Ordinanza del DFE sui vegetali vietati |  | 2002-05-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
