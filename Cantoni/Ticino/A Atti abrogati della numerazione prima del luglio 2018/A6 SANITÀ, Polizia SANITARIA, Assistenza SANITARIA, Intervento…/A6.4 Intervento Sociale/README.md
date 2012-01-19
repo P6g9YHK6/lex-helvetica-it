@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -18,3 +18,4 @@
 | [6.4.6.1.7.1](6.4.6.1.7.1%20Decreto%20esecutivo%20concernente%20l%E2%80%99applicazione%20del%20Decreto%20legislativo%20concernente%20l%E2%80%99applicazione%E2%80%A6.md) | Decreto esecutivo concernente l’applicazione del Decreto legislativo concernente l’applicazione dell’art. 55a della Legge federale del 18 marzo 1994 sull’a ssicurazione contro le malattie per il periodo dal 1° gennaio 2010 al 31 dicembre 2011, del 26 gennaio 2010 |  | 2009-07-03 | 2011-04-08 |
 | [6.4.6.1.9](6.4.6.1.9%20Decreto%20esecutivo%20concernente%20il%20premio%20riconosciuto%20ai%20singoli%20assicuratori%20malattie%E2%80%A6.md) | Decreto esecutivo concernente il premio riconosciuto ai singoli assicuratori malattie per l’applicazione delle riduzioni individuali di premio LAMal per l’anno 2010 |  | 2010-01-01 | 2010-01-01 |
 | [6.4.7.1.2](6.4.7.1.2%20Direttive%20per%20l%E2%80%99applicazione%20e%20il%20computo%20delle%20rette%20negli%20Istituti%20per%20invalidi%20adulti%E2%80%A6.md) | Direttive per l’applicazione e il computo delle rette negli Istituti per invalidi adulti riconosciuti e sussidiati dallo Stato |  | 2004-01-01 | 2004-01-01 |
+| [6.4.8.1.2](6.4.8.1.2%20Decreto%20legislativo%20sull%E2%80%99approvazione%20dell%E2%80%99accordo%20tra%20il%20Cantone%20Ticino%20e%20la%20Vigilanza%20sulle%E2%80%A6.md) | Decreto legislativo sull’approvazione dell’accordo tra il Cantone Ticino e la Vigilanza sulle fondazioni e LPP della Svizzera orientale (Ostschweizer BVG- und Stiftungsaufsicht) concernente la vigilanza sugli istituti di previdenza professionale e sulle fondazioni |  | 2012-01-20 | 2012-01-20 |
