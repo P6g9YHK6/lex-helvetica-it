@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 91](https://img.shields.io/badge/Atti-91-A3261F)
+![Atti: 92](https://img.shields.io/badge/Atti-92-A3261F)
 
 ## Atti
 
@@ -71,6 +71,7 @@
 | [0.741.619.418](0.741.619.418%20Accordo%20con%20il%20Governo%20della%20Repubblica%20popolare%20d%27Ungheria%20concernente%20i%20trasporti%E2%80%A6%20%281980%29.md) | Accordo del 16 gennaio 1980 tra il Consiglio federale svizzero e il Governo della Repubblica popolare d'Ungheria concernente i trasporti internazionali su strada |  | 1980-08-24 | 1992-07-30 ([RU 1999 1865](https://fedlex.data.admin.ch/eli/oc/1999/307)) |
 | [0.741.619.467](0.741.619.467%20Accordo%20con%20il%20Governo%20ascemita%20di%20Giordania%20relativo%20ai%20trasporti%20internazionali%20stradali%E2%80%A6%20%281984%29.md) | Accordo del 3 settembre 1984 tra il Consiglio federale svizzero e il Governo ascemita di Giordania relativo ai trasporti internazionali stradali di viaggiatori e di merci |  | 1987-11-23 | 1987-11-23 ([RU 1988 279](https://fedlex.data.admin.ch/eli/oc/1988/279_279_279)) |
 | [0.741.619.470](0.741.619.470%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Kazakistan%20relativo%20ai%20trasporti%20internazionali%20su%E2%80%A6%20%282003%29.md) | Accordo del 20 gennaio 2003 tra il Consiglio federale svizzero e il Governo della Repubblica del Kazakistan relativo ai trasporti internazionali su strada di persone e merci |  | 2003-11-28 | 2003-11-28 ([RU 2004 801](https://fedlex.data.admin.ch/eli/oc/2004/86)) |
+| [0.741.619.475](0.741.619.475%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Kosovo%20relativo%20ai%20trasporti%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo dell' 11 novembre 2011 tra il Consiglio federale svizzero e il Governo della Repubblica del Kosovo relativo ai trasporti internazionali su strada di persone e di merci (con Protocollo) |  | 2012-02-19 | 2012-02-19 ([RU 2012 755](https://fedlex.data.admin.ch/eli/oc/2012/112)) |
 | [0.741.619.487](0.741.619.487%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Lettonia%20relativo%20ai%20trasporti%20transfrontalieri%20su%E2%80%A6%20%281998%29.md) | Accordo del 28 aprile 1998 tra il Consiglio federale svizzero e il Governo della Repubblica di Lettonia relativo ai trasporti transfrontalieri su strada di persone e merci |  | 1998-12-13 | 1998-12-13 ([RU 2001 1534](https://fedlex.data.admin.ch/eli/oc/2001/226)) |
 | [0.741.619.514.1](0.741.619.514.1%20Accordo%20con%20il%20Governo%20del%20Principato%20del%20Liechtenstein%20relativo%20ai%20trasporti%20transfrontalieri%E2%80%A6%20%281999%29.md) | Accordo del 4 marzo 1999 tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein relativo ai trasporti transfrontalieri stradali di viaggiatori |  | 1999-04-23 | 1999-04-23 ([RU 2003 679](https://fedlex.data.admin.ch/eli/oc/2003/135)) |
 | [0.741.619.514.36](0.741.619.514.36%20Scambio%20di%20lettere%20concernente%20l%27estensione%20al%20Principato%20del%20Liechtenstein%20dell%27Accordo%20con%E2%80%A6%20%281979%29.md) | Scambio di lettere del 5 febbraio/10 luglio 1979 concernente l'estensione al Principato del Liechtenstein dell'Accordo del 20 dicembre 1974 tra la Svizzera e la Gran Bretagna concernente i trasporti internazionali di merci |  | 1979-07-10 | 1979-07-10 ([RU 1979 1157](https://fedlex.data.admin.ch/eli/oc/1979/1157_1157_1157)) |
