@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 99](https://img.shields.io/badge/Atti-99-A3261F)
+![Atti: 100](https://img.shields.io/badge/Atti-100-A3261F)
 
 ## Atti
 
@@ -72,6 +72,7 @@
 | [0.831.109.454.23](0.831.109.454.23%20Accordo%20amministrativo%20concernente%20le%20modalit%C3%A0%20di%20applicazione%20della%20convenzione%20relativa%20alla%E2%80%A6%20%281963%29.md) | Accordo amministrativo del 18 dicembre 1963 concernente le modalità di applicazione della convenzione relativa alla sicurezza sociale tra la Confederazione Svizzera e la Repubblica Italiana |  | 1964-09-01 | 1982-02-01 ([RU 1982 547](https://fedlex.data.admin.ch/eli/oc/1982/547_547_547)) |
 | [0.831.109.454.24](0.831.109.454.24%20Secondo%20Accordo%20aggiuntivo%20alla%20Convenzione%20con%20la%20Repubblica%20Italiana%20relativa%20alla%20sicurezza%E2%80%A6%20%281980%29.md) | Secondo Accordo aggiuntivo del 2 aprile 1980 alla Convenzione tra la Confederazione Svizzera e la Repubblica Italiana relativa alla sicurezza sociale del 14 dicembre 1962 |  | 1982-02-01 | 1982-02-01 ([RU 1982 97](https://fedlex.data.admin.ch/eli/oc/1982/97_97_97)) |
 | [0.831.109.454.241](0.831.109.454.241%20Accordo%20amministrativo%20concernente%20l%27applicazione%20del%20Secondo%20Accordo%20Aggiuntivo%20di%20sicurezza%E2%80%A6%20%281982%29.md) | Accordo amministrativo del 30 gennaio 1982 concernente l'applicazione del Secondo Accordo Aggiuntivo di sicurezza sociale del 2 aprile 1980 e la revisione dell'Accordo amministrativo del 18 dicembre 1963 |  | 1982-02-01 | 1982-02-01 ([RU 1982 547](https://fedlex.data.admin.ch/eli/oc/1982/547_547_547)) |
+| [0.831.109.463.1](0.831.109.463.1%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Giappone%20%282010%29.md) | Convenzione del 22 ottobre 2010 di sicurezza sociale tra la Confederazione Svizzera e il Giappone |  | 2012-03-01 | 2012-03-01 ([RU 2012 1577](https://fedlex.data.admin.ch/eli/oc/2012/227)) |
 | [0.831.109.514.1](0.831.109.514.1%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Principato%20del%20Liechtenstein%20%28con%20Protocollo%20finale%29.md) | Convenzione dell'8 marzo 1989 di sicurezza sociale tra la Confederazione Svizzera e il Principato del Liechtenstein (con Protocollo finale) |  | 1990-05-01 | 2002-08-14 ([RU 1990 637](https://fedlex.data.admin.ch/eli/oc/1990/637_637_637)) |
 | [0.831.109.514.11](0.831.109.514.11%20Primo%20Accordo%20aggiuntivo%20alla%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Principato%E2%80%A6%20%281996%29.md) | Primo Accordo aggiuntivo del 9 febbraio 1996 alla Convenzione di sicurezza sociale dell'8 marzo 1989 tra la Confederazione Svizzera e il Principato del Liechtenstein |  | 1996-11-01 | 2002-08-14 ([RU 1997 1569](https://fedlex.data.admin.ch/eli/oc/1997/1569_1569_1569)) |
 | [0.831.109.514.12](0.831.109.514.12%20Accordo%20amministrativo%20concernente%20le%20modalit%C3%A0%20di%20applicazione%20della%20Convenzione%20di%20sicurezza%E2%80%A6%20%281990%29.md) | Accordo amministrativo del 16 marzo 1990 concernente le modalità di applicazione della Convenzione di sicurezza sociale tra la Confederazione Svizzera e il Principato del Liechtenstein |  | 1990-05-01 | 1990-05-01 ([RU 1990 656](https://fedlex.data.admin.ch/eli/oc/1990/656_656_656)) |
