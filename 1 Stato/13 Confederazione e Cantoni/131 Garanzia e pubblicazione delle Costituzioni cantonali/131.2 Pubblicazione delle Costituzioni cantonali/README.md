@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Atti
 
@@ -25,6 +25,7 @@
 | [131.225](131.225%20Costituzione%20del%20Cantone%20di%20San%20Gallo.md) | Costituzione del Cantone di San Gallo, del 10 giugno 2001 |  | 2003-01-01 | 2010-06-08 |
 | [131.226](131.226%20Costituzione%20del%20Cantone%20dei%20Grigioni.md) | Costituzione del Cantone dei Grigioni, del 14 settembre 2003 |  | 2004-01-01 | 2010-06-08 |
 | [131.227](131.227%20Costituzione%20del%20Cantone%20di%20Argovia.md) | Costituzione del Cantone di Argovia, del 25 giugno 1980 |  | 1982-01-01 | 2012-03-06 |
+| [131.228](131.228%20Costituzione%20del%20Cantone%20di%20Turgovia.md) | Costituzione del Cantone di Turgovia, del 16 marzo 1987 |  | 1990-01-01 | 2012-03-06 |
 | [131.229](131.229%20Costituzione%20della%20Repubblica%20e%20Cantone%20Ticino.md) | Costituzione della Repubblica e Cantone Ticino, del 14 dicembre 1997 |  | 1998-01-01 | 2006-06-12 |
 | [131.232](131.232%20Costituzione%20del%20Cantone%20del%20Vallese.md) | Costituzione del Cantone del Vallese, dell'8 marzo 1907 |  | 1907-06-02 | 2008-06-12 |
 | [131.233](131.233%20Costituzione%20della%20Repubblica%20e%20Cantone%20di%20Neuch%C3%A2tel.md) | Costituzione della Repubblica e Cantone di Neuchâtel, del 24 settembre 2000 |  | 2002-01-01 | 2011-09-29 |
