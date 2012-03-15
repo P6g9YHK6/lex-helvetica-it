@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.142.40](0.142.40%20Convenzione%20sullo%20statuto%20degli%20apolidi%20%28con.%20All.%20e%20Modello%29.md) | Convenzione del 28 settembre 1954 sullo statuto degli apolidi (con. All. e Modello) |  | 1972-10-01 | 2011-06-08 ([RU 2011 3289](https://fedlex.data.admin.ch/eli/oc/2011/433)) |
+| [0.142.40](0.142.40%20Convenzione%20sullo%20statuto%20degli%20apolidi%20%28con.%20All.%20e%20Modello%29.md) | Convenzione del 28 settembre 1954 sullo statuto degli apolidi (con. All. e Modello) |  | 1972-10-01 | 2012-03-16 ([RU 2012 1551](https://fedlex.data.admin.ch/eli/oc/2012/215)) |
