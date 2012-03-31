@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -16,5 +16,6 @@
 | [172.010.311](172.010.311%20Ordinanza%20sull%27organizzazione%20dell%27Istituto%20federale%20della%20propriet%C3%A0%20intellettuale%20%28OIPI%29.md) | Ordinanza del 25 ottobre 1995 sull'organizzazione dell'Istituto  federale della proprietà intellettuale (OIPI) | OIPI | 1996-01-01 | 2010-10-01 ([RU 2010 3867](https://fedlex.data.admin.ch/eli/oc/2010/559)) |
 | [172.010.321](172.010.321%20Ordinanza%20sullo%20statuto%20del%20personale%20dell%27Istituto%20federale%20della%20propriet%C3%A0%20intellettuale%20%28OPer-IPI%29.md) | Ordinanza del 30 settembre 1996 sullo statuto del personale  dell'Istituto federale della proprietà intellettuale (OPer-IPI) | OPer-IPI | 1997-01-01 | 2010-10-01 ([RU 2010 3867](https://fedlex.data.admin.ch/eli/oc/2010/559)) |
 | [172.010.331](172.010.331%20Ordinanza%20sul%20Servizio%20di%20trasporto%20aereo%20della%20Confederazione%20%28O-STAC%29.md) | Ordinanza del 24 giugno 2009 sul Servizio di trasporto aereo della Confederazione (O-STAC) | O-STAC | 2010-01-01 | 2010-05-01 ([RU 2010 1571](https://fedlex.data.admin.ch/eli/oc/2010/225)) |
+| [172.010.442](172.010.442%20Ordinanza%20sul%20trattamento%20di%20dati%20personali%20derivanti%20dall%E2%80%99utilizzazione%20dell%E2%80%99infrastruttura%E2%80%A6.md) | Ordinanza sul trattamento di dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica della Confederazione |  | 2012-04-01 | 2012-04-01 ([RU 2012 947](https://fedlex.data.admin.ch/eli/oc/2012/160)) |
 | [172.010.58](172.010.58%20Ordinanza%20concernente%20l%27informatica%20e%20la%20telecomunicazione%20nell%27Amministrazione%20federale%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 9 dicembre 2011 concernente l'informatica e la telecomunicazione nell'Amministrazione federale (Ordinanza sull'informatica nell'Amministrazione federale, OIAF) | OIAF | 2012-01-01 | 2012-01-01 ([RU 2011 6093](https://fedlex.data.admin.ch/eli/oc/2011/844)) |
 | [172.018](172.018%20Ordinanza%20sull%27attuazione%20di%20programmi%20e%20progetti%20ecologici%20d%27importanza%20globale%20nei%20Paesi%E2%80%A6.md) | Ordinanza del 14 agosto 1991 sull'attuazione di programmi e progetti ecologici d'importanza globale nei Paesi in sviluppo |  | 1991-08-15 | 1999-07-01 ([RU 2000 187](https://fedlex.data.admin.ch/eli/oc/2000/34)) |
