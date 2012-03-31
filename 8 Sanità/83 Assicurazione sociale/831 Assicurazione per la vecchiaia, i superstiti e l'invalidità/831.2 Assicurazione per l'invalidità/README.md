@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [831.201.26](831.201.26%20Ordinanza%20del%20DFI%20sull%27abilitazione%20degli%20audioprotesisti%20specializzati%20in%20acustica%20pediatrica.md) | Ordinanza del DFI del 25 maggio 2011 sull'abilitazione degli audioprotesisti specializzati in acustica pediatrica |  | 2011-07-01 | 2011-07-01 ([RU 2011 2661](https://fedlex.data.admin.ch/eli/oc/2011/368)) |
 | [831.201.7](831.201.7%20Ordinanza%20dell%27UFAS%20concernente%20i%20progetti%20pilota%20secondo%20la%20legge%20federale%20su%20l%27assicurazione%E2%80%A6.md) | Ordinanza dell'UFAS del 9 giugno 2008 concernente i progetti pilota secondo la legge federale su l'assicurazione per l'invalidità |  | 2008-07-01 | 2008-07-01 ([RU 2008 2905](https://fedlex.data.admin.ch/eli/oc/2008/399)) |
 | [831.201.71](831.201.71%20Ordinanza%20dell%27UFAS%20concernente%20il%20progetto%20pilota%20%C2%ABCapitale%20di%20partenza%C2%BB.md) | Ordinanza dell'UFAS del 16 agosto 2010 concernente il progetto pilota «Capitale di partenza» |  | 2010-09-01 | 2010-09-01 ([RU 2010 3555](https://fedlex.data.admin.ch/eli/oc/2010/512)) |
+| [831.201.72](831.201.72%20Ordinanza%20dell%27UFAS%20concernente%20il%20progetto%20pilota%20%C2%ABSportello%20unico%20per%20il%20mercato%20del%20lavoro%C2%BB.md) | Ordinanza dell'UFAS del 9 febbraio 2012 concernente il progetto pilota «Sportello unico per il mercato del lavoro» |  | 2012-04-01 | 2012-04-01 ([RU 2012 799](https://fedlex.data.admin.ch/eli/oc/2012/121)) |
 | [831.232.21](831.232.21%20Ordinanza%20sulle%20infermit%C3%A0%20congenite%20%28OIC%29.md) | Ordinanza del 9 dicembre 1985 sulle infermità congenite (OIC) | OIC | 1986-01-01 | 2012-03-01 ([RU 2012 801](https://fedlex.data.admin.ch/eli/oc/2012/122)) |
 | [831.232.51](831.232.51%20Ordinanza%20sulla%20consegna%20di%20mezzi%20ausiliari%20da%20parte%20dell%E2%80%99assicurazione%20per%20l%E2%80%99invalidit%C3%A0%20%28OMAI%29.md) | Ordinanza sulla consegna di mezzi ausiliari da parte dell’assicurazione per l’invalidità (OMAI) | OMAI | 1977-01-01 | 2011-07-01 ([RU 2011 2665](https://fedlex.data.admin.ch/eli/oc/2011/369)) |
 | [831.26](831.26%20Legge%20federale%20sulle%20istituzioni%20che%20promuovono%20l%27integrazione%20degli%20invalidi%20%28LIPIn%29.md) | Legge federale del 6 ottobre 2006 sulle istituzioni che promuovono l'integrazione degli invalidi (LIPIn) | LIPIn | 2008-01-01 | 2008-01-01 ([RU 2007 6049](https://fedlex.data.admin.ch/eli/oc/2007/802)) |
