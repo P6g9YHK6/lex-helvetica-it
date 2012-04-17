@@ -2,13 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [9.3.1.1.1](9.3.1.1.1%20Regolamento%20d%E2%80%99%20applicazione%20del%20decreto%20legislativo%2016%20gennaio%201940%20sulla%20protezione%20delle%20bellezze%E2%80%A6.md) | Regolamento d’ applicazione del decreto legislativo 16 gennaio 1940 sulla protezione delle bellezze naturali e del paesaggio |  | 1995-01-01 | 1995-01-01 |
 | [9.3.1.2](9.3.1.2%20Regolamento%20sulle%20guardie%20della%20natura.md) | Regolamento sulle guardie della natura |  | 2003-07-04 | 2006-06-02 |
 | [9.3.1.3](9.3.1.3%20Regolamento%20sulla%20protezione%20della%20flora%2C%20della%20fauna%20e%20dei%20funghi.md) | Regolamento sulla protezione della flora, della fauna e dei funghi |  | 2005-09-01 | 2009-06-01 |
 | [9.3.1.3.1](9.3.1.3.1%20Legge%20concernente%20la%20raccolta%20di%20funghi%20--%209.3.1.3-483.100.md) | Legge concernente la raccolta di funghi --> 9.3.1.3 / 483.100 |  | 2005-09-01 | 2009-06-01 |
