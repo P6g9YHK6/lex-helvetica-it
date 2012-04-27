@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 50](https://img.shields.io/badge/Atti-50-A3261F)
+![Atti: 51](https://img.shields.io/badge/Atti-51-A3261F)
 
 ## Settori
 
@@ -61,5 +61,6 @@
 | [0.974.273.2](0.974.273.2%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20Unita%20di%20Tanzania%20%281966%29.md) | Accordo di cooperazione tecnica e scientifica del 21 ottobre 1966 tra la Confederazione Svizzera e la Repubblica Unita di Tanzania |  | 1966-10-21 | 1966-10-21 ([RU 1967 1189](https://fedlex.data.admin.ch/eli/oc/1967/1155_1195_1189)) |
 | [0.974.275.8](0.974.275.8%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20tunisina%20%281972%29.md) | Accordo di cooperazione tecnica e scientifica del 27 ottobre 1972 tra la Confederazione Svizzera e la Repubblica tunisina |  | 1973-09-11 | 1973-09-11 ([RU 1973 1722](https://fedlex.data.admin.ch/eli/oc/1973/1722_1722_1722)) |
 | [0.974.278.9](0.974.278.9%20Accordo%20quadro%20fra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%E2%80%A6%20%282002%29.md) | Accordo quadro del 7 giugno 2002 fra il Governo della Confederazione Svizzera e il Governo della Repubblica socialista del Vietnam concernente la cooperazione allo sviluppo |  | 2002-09-12 | 2002-09-12 ([RU 2003 3300](https://fedlex.data.admin.ch/eli/oc/2003/457)) |
+| [0.974.279.8](0.974.279.8%20Accordo%20quadro%20con%20il%20Governo%20della%20Repubblica%20dello%20Yemen%20concernente%20la%20cooperazione%20tecnica%E2%80%A6%20%282012%29.md) | Accordo quadro del 28 aprile 2012 tra il Consiglio federale svizzero e il Governo della Repubblica dello Yemen concernente la cooperazione tecnica e finanziaria |  | 2012-04-28 | 2012-04-28 ([RU 2012 3929](https://fedlex.data.admin.ch/eli/oc/2012/455)) |
 | [0.974.281.81](0.974.281.81%20Accordo%20di%20cooperazione%20tecnica%20con%20la%20Repubblica%20socialista%20federale%20di%20Jugoslavia%20%281966%29.md) | Accordo di cooperazione tecnica del 1<sup>o</sup> dicembre 1966 tra la Confederazione Svizzera e la Repubblica socialista federale di Jugoslavia |  | 1966-12-01 | 2003-08-15 ([RU 2004 2599](https://fedlex.data.admin.ch/eli/oc/2004/315)) |
 | [0.974.281.82](0.974.281.82%20Accordo%20con%20la%20Repubblica%20federale%20di%20Iugoslavia%20concernente%20la%20cooperazione%20tecnica%E2%80%A6%20%282003%29.md) | Accordo del 21 febbraio 2003 tra la Confederazione svizzera e la Repubblica federale di Iugoslavia concernente la cooperazione tecnica e finanziaria |  | 2003-08-15 | 2003-08-15 ([RU 2004 2599](https://fedlex.data.admin.ch/eli/oc/2004/315)) |
