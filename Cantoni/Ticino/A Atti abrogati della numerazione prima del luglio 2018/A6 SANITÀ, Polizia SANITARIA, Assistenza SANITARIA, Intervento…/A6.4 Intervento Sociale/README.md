@@ -2,13 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [6.4.11.1.2](6.4.11.1.2%20Regolamento%20concernente%20l%E2%80%99%20inserimento%20sociale%20e%20professionale.md) | Regolamento concernente l’ inserimento sociale e professionale |  | 2003-11-25 | 2003-11-25 |
 | [6.4.2.1.2](6.4.2.1.2%20Direttive%20della%20Divisione%20dell%E2%80%99azione%20sociale%20e%20delle%20famiglie%20sui%20costi%20massimi%20riconosciuti%E2%80%A6.md) | Direttive della Divisione dell’azione sociale e delle famiglie sui costi massimi riconosciuti dei centri che organizzano attività extrascolastiche (art. 47 Regolamento della Legge per le famiglie del 15 settembre 2003, del 20 dicembre 2005) |  | 2006-07-01 | 2010-01-01 |
 | [6.4.2.1.3](6.4.2.1.3%20Direttive%20concernenti%20l%E2%80%99ammontare%20della%20retta%20uniforme%20mensile%20dei%20centri%20educativi%20riconosciuti%20ai%E2%80%A6.md) | Direttive concernenti l’ammontare della retta uniforme mensile dei centri educativi riconosciuti ai fini del sussidiamento --> 874.154 |  | 2007-01-01 | 2010-01-01 |
 | [6.4.2.1.4](6.4.2.1.4%20Raccomandazioni%20relative%20al%20compenso%20dei%20genitori%20affilianti%20ai%20sensi%20dell%E2%80%99art.%20294%20CC%20%E2%80%A6.md) | Raccomandazioni relative al compenso dei genitori affilianti ai sensi dell’art. 294 CC --> 6.4.2.1.1.5 / 874.155 |  | 2007-01-01 | 2012-01-01 |

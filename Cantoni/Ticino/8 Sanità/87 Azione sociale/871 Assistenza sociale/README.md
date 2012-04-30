@@ -9,5 +9,5 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [871.100](871.100%20Legge%20sull%E2%80%99assistenza%20sociale.md) | Legge sull’assistenza sociale |  | 2006-01-01 | 2011-01-01 |
-| [871.110](871.110%20Regolamento%20sull%E2%80%99assistenza%20sociale.md) | Regolamento sull’assistenza sociale |  | 2005-01-01 | 2007-12-07 |
+| [871.110](871.110%20Regolamento%20sull%E2%80%99assistenza%20sociale.md) | Regolamento sull’assistenza sociale |  | 2005-01-01 | 2012-05-01 |
 | [871.115](871.115%20Direttive%20riguardanti%20gli%20importi%20delle%20prestazioni%20assistenziali%20per%20il%202021.md) | Direttive riguardanti gli importi delle prestazioni assistenziali per il 2021 |  | 2006-01-01 | 2012-01-01 |
