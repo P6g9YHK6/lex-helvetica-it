@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [611.0](611.0%20Legge%20federale%20sulle%20finanze%20della%20Confederazione%20%28LFC%29.md) | Legge federale del 7 ottobre 2005 sulle finanze della Confederazione (LFC) | LFC | 2006-05-01 | 2011-05-01 ([RU 2011 1381](https://fedlex.data.admin.ch/eli/oc/2011/210)) |
-| [611.01](611.01%20Ordinanza%20sulle%20finanze%20della%20Confederazione%20%28OFC%29.md) | Ordinanza del 5 aprile 2006 sulle finanze della Confederazione (OFC) | OFC | 2006-05-01 | 2012-01-01 ([RU 2011 6093](https://fedlex.data.admin.ch/eli/oc/2011/844)) |
+| [611.01](611.01%20Ordinanza%20sulle%20finanze%20della%20Confederazione%20%28OFC%29.md) | Ordinanza del 5 aprile 2006 sulle finanze della Confederazione (OFC) | OFC | 2006-05-01 | 2012-05-01 ([RU 2012 1599](https://fedlex.data.admin.ch/eli/oc/2012/230)) |
 | [611.010](611.010%20Legge%20federale%20a%20sostegno%20di%20provvedimenti%20per%20migliorare%20le%20finanze%20federali.md) | Legge federale del 4 ottobre 1974 a sostegno di provvedimenti per migliorare le finanze federali |  | 1975-01-01 | 2009-01-01 ([RU 2008 2117](https://fedlex.data.admin.ch/eli/oc/2008/305)) |
 | [611.021](611.021%20Ordinanza%20sul%20Fondo%20sociale%20per%20la%20difesa%20e%20la%20protezione%20della%20popolazione.md) | Ordinanza del 5 maggio 1999 sul Fondo sociale per la difesa e la protezione della popolazione |  | 1999-06-01 | 1999-10-12 ([RU 1999 2514](https://fedlex.data.admin.ch/eli/oc/1999/396)) |
 | [611.031](611.031%20Ordinanza%20concernente%20la%20Fondazione%20Gottfried%20Keller.md) | Ordinanza del 23 novembre 2011 concernente la Fondazione Gottfried Keller |  | 2012-01-01 | 2012-01-01 ([RU 2011 6199](https://fedlex.data.admin.ch/eli/oc/2011/868)) |
