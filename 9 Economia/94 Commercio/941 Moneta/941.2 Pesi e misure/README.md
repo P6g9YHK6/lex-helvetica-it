@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
+![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
 
 ## Atti
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [941.20](941.20%20Legge%20federale%20sulla%20metrologia%20%281977%29.md) | Legge federale del 9 giugno 1977 sulla metrologia |  | 1978-01-01 | 2011-01-01 ([RU 2010 5003](https://fedlex.data.admin.ch/eli/oc/2010/708)) |
 | [941.201](941.201%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20della%20lunghezza%20%28OSML%29.md) | Ordinanza del DFGP del 19 marzo 2006 sugli strumenti di misurazione della lunghezza (OSML) | OSML | 2006-10-30 | 2006-10-30 ([RU 2006 1433](https://fedlex.data.admin.ch/eli/oc/2006/244)) |
-| [941.210](941.210%20Ordinanza%20sugli%20strumenti%20di%20misurazione%20%28OStrM%29.md) | Ordinanza del 15 febbraio 2006 sugli strumenti di misurazione (OStrM) | OStrM | 2006-10-30 | 2011-01-01 ([RU 2010 4489](https://fedlex.data.admin.ch/eli/oc/2010/635)) |
+| [941.210](941.210%20Ordinanza%20sugli%20strumenti%20di%20misurazione%20%28OStrM%29.md) | Ordinanza del 15 febbraio 2006 sugli strumenti di misurazione (OStrM) | OStrM | 2006-10-30 | 2012-06-01 ([RU 2012 2887](https://fedlex.data.admin.ch/eli/oc/2012/343)) |
 | [941.210.1](941.210.1%20Ordinanza%20del%20DFGP%20concernente%20gli%20strumenti%20di%20misurazione%20del%20livello%20sonoro.md) | Ordinanza del DFGP del 24 settembre 2010 concernente gli strumenti di misurazione del livello sonoro |  | 2011-01-01 | 2012-03-15 ([RU 2012 929](https://fedlex.data.admin.ch/eli/oc/2012/154)) |
 | [941.210.2](941.210.2%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20utilizzati%20per%20determinare%20il%20tenore%20alcolico%E2%80%A6.md) | Ordinanza del DFGP del 5 ottobre 2010 sugli strumenti di misurazione utilizzati per determinare il tenore alcolico e la quantità di alcol (Ordinanza sulla determinazione del tenore alcolico, OTAl) | OTAl | 2011-01-01 | 2011-01-01 ([RU 2010 4595](https://fedlex.data.admin.ch/eli/oc/2010/664)) |
 | [941.210.3](941.210.3%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20dei%20gas%20di%20scarico%20degli%20impianti%E2%80%A6%20%28OMGC%29.md) | Ordinanza del DFGP del 22 aprile 2011 sugli strumenti di misurazione dei gas di scarico degli impianti a combustione (OMGC) | OMGC | 2011-07-01 | 2011-07-01 ([RU 2011 2177](https://fedlex.data.admin.ch/eli/oc/2011/296)) |
@@ -31,7 +31,6 @@
 | [941.271](941.271%20Ordinanza%20sulla%20preparazione%20dell%27avviamento%20dell%27Istituto%20federale%20di%20metrologia.md) | Ordinanza del 16 dicembre 2011 sulla preparazione dell'avviamento dell'Istituto federale di metrologia |  | 2012-01-01 | 2012-01-01 ([RU 2011 6525](https://fedlex.data.admin.ch/eli/oc/2011/903)) |
 | [941.281](941.281%20Ordinanza%20sulla%20misurazione%20e%20indicazione%20della%20quantit%C3%A0%20delle%20merci%E2%80%A6%20%28Ordinanza%20sulle%20dichiarazioni%29.md) | Ordinanza dell'8 giugno 1998 sulla misurazione e indicazione della quantità delle merci misurabili nelle transazioni commerciali (Ordinanza sulle dichiarazioni) |  | 1998-07-01 | 2010-07-01 ([RU 2010 2631](https://fedlex.data.admin.ch/eli/oc/2010/350)) |
 | [941.281.1](941.281.1%20Ordinanza%20sulle%20prescrizioni%20tecniche%20concernenti%20le%20indicazioni%20di%20quantit%C3%A0%20che%20figurano%20sugli%E2%80%A6.md) | Ordinanza del 12 giugno 1998 sulle prescrizioni tecniche concernenti le indicazioni di quantità che figurano sugli imballaggi preconfezionati industriali |  | 1998-07-01 | 2003-08-03 ([RU 2003 1762](https://fedlex.data.admin.ch/eli/oc/2003/265)) |
-| [941.291.4](941.291.4%20Ordinanza%20del%20DFE%20sulla%20Commissione%20federale%20d%27accreditamento.md) | Ordinanza del DFE del 27 febbraio 1992 sulla Commissione federale d'accreditamento |  | 1992-03-01 | 2006-04-01 ([RU 2006 1089](https://fedlex.data.admin.ch/eli/oc/2006/194)) |
 | [941.292](941.292%20Ordinanza%20che%20definisce%20i%20compiti%20e%20le%20competenze%20dei%20Cantoni%20in%20materia%20di%20metrologia.md) | Ordinanza del 15 febbraio 2006 che definisce i compiti e le competenze dei Cantoni in materia di metrologia |  | 2006-10-30 | 2006-10-30 ([RU 2006 1637](https://fedlex.data.admin.ch/eli/oc/2006/253)) |
 | [941.293](941.293%20Ordinanza%20sui%20laboratori%20di%20verificazione.md) | Ordinanza del 15 febbraio 2006 sui laboratori di verificazione |  | 2006-10-30 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [941.298.1](941.298.1%20Ordinanza%20sugli%20emolumenti%20di%20verificazione%20e%20di%20controllo%20in%20materia%20di%20metrologia%20%28Ordinanza%20sugli%E2%80%A6.md) | Ordinanza del 23 novembre 2005 sugli emolumenti di verificazione e di controllo in materia di metrologia (Ordinanza sugli emolumenti di verificazione, OEm-V) | OEm-V | 2006-01-01 | 2011-07-01 ([RU 2011 2191](https://fedlex.data.admin.ch/eli/oc/2011/297)) |
