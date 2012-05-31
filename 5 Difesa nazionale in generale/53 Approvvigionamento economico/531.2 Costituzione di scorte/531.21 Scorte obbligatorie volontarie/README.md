@@ -14,4 +14,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [531.211](531.211%20Ordinanza%20sui%20principi%20generali%20della%20costituzione%20di%20scorte%20%28Ordinanza%20sulla%20costituzione%20di%20scorte%29.md) | Ordinanza del 6 luglio 1983 sui principi generali della costituzione di scorte (Ordinanza sulla costituzione di scorte) |  | 1983-09-01 | 2007-02-01 ([RU 2006 5341](https://fedlex.data.admin.ch/eli/oc/2006/811)) |
+| [531.211](531.211%20Ordinanza%20sui%20principi%20generali%20della%20costituzione%20di%20scorte%20%28Ordinanza%20sulla%20costituzione%20di%20scorte%29.md) | Ordinanza del 6 luglio 1983 sui principi generali della costituzione di scorte (Ordinanza sulla costituzione di scorte) |  | 1983-09-01 | 2012-06-01 ([RU 2012 2579](https://fedlex.data.admin.ch/eli/oc/2012/311)) |
