@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 45](https://img.shields.io/badge/Atti-45-A3261F)
+![Atti: 46](https://img.shields.io/badge/Atti-46-A3261F)
 
 ## Atti
 
@@ -53,3 +53,4 @@
 | [0.632.317.631](0.632.317.631%20Accordo%20tra%20i%20Paesi%20dell%27AELS%20e%20la%20Turchia%20%28con%20Prot.%20d%27intesa%2C%20Prot.%20e%20All.%29.md) | Accordo del 10 dicembre 1991 tra i Paesi dell'AELS e la Turchia (con Prot. d'intesa, Prot. e All.) |  | 1992-04-01 | 2011-08-15 ([RU 2011 4963](https://fedlex.data.admin.ch/eli/oc/2011/722)) |
 | [0.632.317.631.1](0.632.317.631.1%20Accordo%20in%20forma%20di%20scambio%20di%20lettere%20con%20la%20Turchia%20relativo%20al%20commercio%20dei%20prodotti%E2%80%A6%20%28con%20all.%29.md) | Accordo in forma di scambio di lettere del 10 dicembre 1991 tra la Confederazione Svizzera e la Turchia relativo al commercio dei prodotti agricoli (con all.) |  | 1992-04-01 | 1992-04-01 ([RU 1993 170](https://fedlex.data.admin.ch/eli/oc/1993/171_171_170)) |
 | [0.632.317.671](0.632.317.671%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20l%27Ucraina%20%28con%20all.%20e%20regolamento%20interno%29.md) | Accordo di libero scambio del 24 giugno 2010 tra gli Stati dell'AELS e l'Ucraina (con all. e regolamento interno) |  | 2012-06-01 | 2012-06-01 ([RU 2012 3009](https://fedlex.data.admin.ch/eli/oc/2012/354)) |
+| [0.632.317.671.1](0.632.317.671.1%20Accordo%20agricolo%20con%20l%27Ucraina%20%282010%29.md) | Accordo agricolo del 24 giugno 2010 tra la Confederazione Svizzera e l'Ucraina (con allegati) |  | 2012-06-01 | 2012-06-01 ([RU 2012 3007](https://fedlex.data.admin.ch/eli/oc/2012/353)) |
