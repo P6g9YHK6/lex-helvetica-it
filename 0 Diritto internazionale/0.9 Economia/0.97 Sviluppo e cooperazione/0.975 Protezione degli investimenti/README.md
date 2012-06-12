@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 96](https://img.shields.io/badge/Atti-96-A3261F)
+![Atti: 97](https://img.shields.io/badge/Atti-97-A3261F)
 
 ## Atti
 
@@ -52,6 +52,7 @@
 | [0.975.247.0](0.975.247.0%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Kazakhstan%20concernente%20la%20promozione%20e%20la%20protezione%E2%80%A6%20%281994%29.md) | Accordo del 12 maggio 1994 tra il Consiglio federale svizzero e il Governo della Repubblica del Kazakhstan concernente la promozione e la protezione reciproca degli investimenti |  | 1998-05-13 | 1998-05-13 ([RU 2010 4951](https://fedlex.data.admin.ch/eli/oc/2010/700)) |
 | [0.975.247.2](0.975.247.2%20Accordo%20con%20la%20Repubblica%20del%20Kenya%20concernente%20la%20promozione%20e%20la%20protezione%20reciproca%E2%80%A6%20%282006%29.md) | Accordo del 14 novembre 2006 tra la Confederazione Svizzera e la Repubblica del Kenya concernente la promozione e la protezione reciproca degli investimenti |  | 2009-07-10 | 2009-07-10 ([RU 2009 4279](https://fedlex.data.admin.ch/eli/oc/2009/524)) |
 | [0.975.247.4](0.975.247.4%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Kirghizistan%20concernente%20la%20promozione%E2%80%A6%20%281999%29.md) | Accordo del 29 gennaio 1999 tra il Consiglio federale svizzero e il Governo della Repubblica del Kirghizistan concernente la promozione e la protezione reciproca degli investimenti |  | 2003-04-17 | 2003-04-17 ([RU 2010 265](https://fedlex.data.admin.ch/eli/oc/2010/34)) |
+| [0.975.247.5](0.975.247.5%20Accordo%20con%20la%20Repubblica%20del%20Kosovo%20concernente%20la%20promozione%20e%20la%20protezione%20reciproca%E2%80%A6%20%282011%29.md) | Accordo del 27 ottobre 2011 tra la Confederazione Svizzera e la Repubblica del Kosovo concernente la promozione e la protezione reciproca degli investimenti |  | 2012-06-13 | 2012-06-13 ([RU 2012 3731](https://fedlex.data.admin.ch/eli/oc/2012/425)) |
 | [0.975.247.6](0.975.247.6%20Accordo%20con%20lo%20Stato%20del%20Kuwait%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%28con%20protocollo%29.md) | Accordo del 31 ottobre 1998 tra la Confederazione Svizzera e lo Stato del Kuwait concernente la promozione e la protezione reciproche degli investimenti di capitali (con protocollo) |  | 2000-12-17 | 2000-12-17 ([RU 2002 1385](https://fedlex.data.admin.ch/eli/oc/2002/215)) |
 | [0.975.248.1](0.975.248.1%20Accordo%20con%20la%20Repubblica%20democratica%20popolare%20del%20Laos%20concernente%20la%20promozione%E2%80%A6%20%281996%29.md) | Accordo del 4 dicembre 1996 tra la Confederazione Svizzera e la Repubblica democratica popolare del Laos concernente la promozione e la protezione reciproche degli investimenti |  | 1996-12-04 | 1996-12-04 ([RU 1999 643](https://fedlex.data.admin.ch/eli/oc/1999/95)) |
 | [0.975.248.5](0.975.248.5%20Accordo%20con%20il%20Regno%20del%20Lesotho%20concernente%20la%20promozione%20e%20la%20protezione%20reciproca%E2%80%A6%20%282004%29.md) | Accordo del 16 giugno 2004 tra la Confederazione Svizzera e il Regno del Lesotho concernente la promozione e la protezione reciproca degli investimenti |  | 2010-05-07 | 2010-05-07 ([RU 2010 1727](https://fedlex.data.admin.ch/eli/oc/2010/259)) |
