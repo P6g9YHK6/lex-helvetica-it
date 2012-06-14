@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.420.118](0.420.118%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Sudafrica%20sulla%20cooperazione%20scientifica%E2%80%A6%20%282007%29.md) | Accordo del 7 dicembre 2007 tra il Consiglio federale svizzero e il Governo della Repubblica del Sudafrica sulla cooperazione scientifica e tecnologica |  | 2007-12-07 | 2007-12-07 ([RU 2008 15](https://fedlex.data.admin.ch/eli/oc/2008/7)) |
+| [0.420.198.1](0.420.198.1%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Federativa%20del%20Brasile%20concernente%20la%20cooperazione%E2%80%A6%20%282009%29.md) | Accordo del 29 settembre 2009 tra il Consiglio federale svizzero e il Governo della Repubblica Federativa del Brasile concernente la cooperazione scientifica e tecnologica |  | 2012-06-15 | 2012-06-15 ([RU 2012 3693](https://fedlex.data.admin.ch/eli/oc/2012/423)) |
 | [0.420.281.1](0.420.281.1%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Corea%20sulla%20cooperazione%20scientifica%20e%20tecnologica%20%282008%29.md) | Accordo del 6 maggio 2008 tra il Consiglio federale svizzero e il Governo della Repubblica di Corea sulla cooperazione scientifica e tecnologica |  | 2008-05-26 | 2008-05-26 ([RU 2008 3671](https://fedlex.data.admin.ch/eli/oc/2008/478)) |
 | [0.420.336.1](0.420.336.1%20Accordo%20con%20il%20Governo%20degli%20Stati%20Uniti%20d%27America%20sulla%20cooperazione%20scientifica%E2%80%A6%20%28con%20all.%29.md) | Accordo del 1° aprile 2009 tra il Consiglio federale svizzero e il Governo degli Stati Uniti d'America sulla cooperazione scientifica e tecnologica (con all.) |  | 2009-07-24 | 2009-07-24 ([RU 2009 5049](https://fedlex.data.admin.ch/eli/oc/2009/587)) |
 | [0.420.341.1](0.420.341.1%20Accordo%20con%20il%20Governo%20della%20Repubblica%20federale%20e%20democratica%20di%20Etiopia%20concernente%E2%80%A6%20%282008%29.md) | Accordo del 27 novembre 2008 tra il Consiglio federale svizzero e il Governo della Repubblica federale e democratica di Etiopia concernente la costituzione di capacità e i partenariati di ricerca tra istituzioni svizzere e etiopi in campo scientifico e tecnologico |  | 2008-12-27 | 2008-12-27 ([RU 2009 291](https://fedlex.data.admin.ch/eli/oc/2009/50)) |
