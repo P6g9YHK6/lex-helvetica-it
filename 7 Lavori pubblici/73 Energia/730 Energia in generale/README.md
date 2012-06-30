@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [730.0](730.0%20Legge%20sull%27energia%20%28LEne%29%20%281998%29.md) | Legge sull'energia del 26 giugno 1998 (LEne) | LEne | 1999-01-01 | 2011-01-01 ([RU 2010 4285](https://fedlex.data.admin.ch/eli/oc/2010/620)) |
+| [730.0](730.0%20Legge%20sull%27energia%20%28LEne%29%20%281998%29.md) | Legge sull'energia del 26 giugno 1998 (LEne) | LEne | 1999-01-01 | 2012-07-01 ([RU 2012 3231](https://fedlex.data.admin.ch/eli/oc/2012/370)) |
 | [730.01](730.01%20Ordinanza%20sull%27energia%20%28OEn%29%20%281998%29.md) | Ordinanza sull'energia del 7 dicembre 1998 (OEn) | OEn | 1999-01-01 | 2012-03-01 ([RU 2012 607](https://fedlex.data.admin.ch/eli/oc/2012/88)) |
 | [730.010.1](730.010.1%20Ordinanza%20del%20DATEC%20sulla%20prova%20del%20metodo%20di%20produzione%E2%80%A6%20%28Ordinanza%20sulla%20garanzia%20di%20origine%2C%20OGO%29%20%282006%29.md) | Ordinanza del DATEC del 24 novembre 2006 sulla prova del metodo di produzione e dell'origine dell'elettricità (Ordinanza sulla garanzia di origine, OGO) | OGO | 2006-12-20 | 2011-10-01 ([RU 2011 4103](https://fedlex.data.admin.ch/eli/oc/2011/576)) |
 | [730.011.1](730.011.1%20Ordinanza%20del%20DATEC%20concernente%20le%20indicazioni%20dell%27etichettaEnergia%20per%20le%20automobili%20nuove%20%28OEEA%29%20%282011%29.md) | Ordinanza del DATEC del 5 luglio 2011 concernente le indicazioni dell'etichettaEnergia per le automobili nuove (OEEA) | OEEA | 2011-08-01 | 2011-08-01 ([RU 2011 3499](https://fedlex.data.admin.ch/eli/oc/2011/472)) |
