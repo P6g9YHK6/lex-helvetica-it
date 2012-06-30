@@ -3,8 +3,8 @@ sr: "241"
 title: "Legge federale del 19 dicembre 1986 contro la concorrenza sleale (LCSl)"
 short: "LCSl"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20120401/it"
-version_date: "2012-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20120701/it"
+version_date: "2012-07-01"
 type: "Legge federale"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LCSl)
 
-del 19 dicembre 1986 (Stato 1° aprile 2012)
+del 19 dicembre 1986 (Stato 1° luglio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -147,16 +147,17 @@ Agisce in modo sleale, segnatamente, chiunque sfrutta o comunica ad altri segret
 
 Agisce in modo sleale, segnatamente, chiunque non rispetta condizioni di lavoro imposte anche al concorrente da norme giuridiche o per contratto o conformi agli usi professionali o locali.
 
-### Art. 8 Utilizzazione di condizioni commerciali abusive <a id="art-8"></a>
+### Art. 8[^art_8-1] <a id="art-8"></a>
 
-Agisce in modo sleale, segnatamente, chiunque utilizza, a detrimento di una parte contraente, condizioni commerciali generali preformulate che, in modo fallace:
+Utilizzazione di condizioni commerciali abusive
 
-- a. derogano notevolmente all’ordinamento legale applicabile direttamente o per analogia, o
-- b. prevedono una ripartizione dei diritti e dei doveri notevolmente in contrasto con quella risultante dalla natura del contratto.
+Agisce segnatamente in modo sleale chiunque utilizza condizioni commerciali generali che, violando il principio della buona fede, comportano a detrimento dei consumatori un notevole e ingiustificato squilibrio tra i diritti e gli obblighi contrattuali.
 
-## Sezione 2: Disposizioni di procedura[^sezione_2_disposizioni_di_procedura20-1]
+[^art_8-1]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° lug. 2012 (RU 2011 4909; FF 2009 5337). 
 
-[^sezione_2_disposizioni_di_procedura20-1]: Nuovo testo giusta il n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+## Sezione 2: Disposizioni di procedura[^sezione_2_disposizioni_di_procedura21-1]
+
+[^sezione_2_disposizioni_di_procedura21-1]: Nuovo testo giusta il n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 
 ### Art. 9 Legittimazione attiva[^art_9-1] <a id="art-9"></a>
 
@@ -369,6 +370,6 @@ La legge federale del 30 settembre 1943[^art_28-1] sulla concorrenza sleale è a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° marzo 198850
+Data dell’entrata in vigore: 1° marzo 198851
 
-<sup>50</sup> DCF del 14 dic. 1987 
+<sup>51</sup> DCF del 14 dic. 1987 
