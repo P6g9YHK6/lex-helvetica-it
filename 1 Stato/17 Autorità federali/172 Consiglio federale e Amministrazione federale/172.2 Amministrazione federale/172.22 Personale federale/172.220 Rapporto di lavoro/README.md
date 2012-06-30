@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 49](https://img.shields.io/badge/Atti-49-A3261F)
+![Atti: 50](https://img.shields.io/badge/Atti-50-A3261F)
 
 ## Atti
 
@@ -57,3 +57,4 @@
 | [172.220.143.4](172.220.143.4%20Regolamento%20di%20previdenza%20per%20gli%20impiegati%20e%20i%20beneficiari%20di%20rendite%20della%20Cassa%E2%80%A6%20%28RP-IUFFP%29.md) | Regolamento di previdenza del 20 novembre 2007 per gli impiegati e i beneficiari di rendite della Cassa di previdenza dell'Istituto universitario federale per la formazione professionale IUFFP (RP-IUFFP) | RP-IUFFP | 2008-07-01 | 2012-07-01 ([RU 2012 885](https://fedlex.data.admin.ch/eli/oc/2012/139)) |
 | [172.220.143.5](172.220.143.5%20Regolamento%20di%20previdenza%20per%20gli%20impiegati%20e%20i%20beneficiari%20di%20rendite%20della%20Cassa%E2%80%A6%20%28RP-FINMA%29.md) | Regolamento di previdenza del 12 dicembre 2008 per gli impiegati e i beneficiari di rendite della Cassa di previdenza dell'Autorità federale di vigilanza sui mercati finanziari FINMA (RP-FINMA) | RP-FINMA | 2009-01-01 | 2012-07-01 ([RU 2012 887](https://fedlex.data.admin.ch/eli/oc/2012/140)) |
 | [172.220.143.6](172.220.143.6%20Regolamento%20di%20previdenza%20per%20gli%20impiegati%20e%20i%20beneficiari%20di%20rendite%20della%20Cassa%E2%80%A6%20%28RP-IFSN%29.md) | Regolamento di previdenza del 29 ottobre 2008 per gli impiegati e i beneficiari di rendite della Cassa di previdenza dell'Ispettorato federale della sicurezza nucleare (IFSN) (RP-IFSN) | RP-IFSN | 2009-01-01 | 2012-07-01 ([RU 2012 889](https://fedlex.data.admin.ch/eli/oc/2012/141)) |
+| [172.220.143.7](172.220.143.7%20Regolamento%20di%20previdenza%20per%20gli%20impiegati%20e%20i%20beneficiari%20di%20rendite%20della%20Cassa%E2%80%A6%20%28RP-PUBLICA%29.md) | Regolamento di previdenza del 27 novembre 2008 per gli impiegati e i beneficiari di rendite della Cassa di previdenza PUBLICA (RP-PUBLICA) | RP-PUBLICA | 2010-01-01 | 2012-07-01 ([RU 2012 891](https://fedlex.data.admin.ch/eli/oc/2012/142)) |
