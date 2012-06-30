@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 38](https://img.shields.io/badge/Atti-38-A3261F)
+![Atti: 39](https://img.shields.io/badge/Atti-39-A3261F)
 
 ## Atti
 
@@ -46,3 +46,4 @@
 | [172.220.143.1](172.220.143.1%20Regolamento%20di%20previdenza%20per%20gli%20impiegati%20e%20i%20beneficiari%20di%20rendite%20della%20Cassa%E2%80%A6%20%28RP-Swissmedic%29.md) | Regolamento di previdenza del 26 settembre 2007 per gli impiegati e i beneficiari di rendite della Cassa di previdenza Swissmedic (RP-Swissmedic) | RP-Swissmedic | 2008-07-01 | 2012-07-01 ([RU 2012 879](https://fedlex.data.admin.ch/eli/oc/2012/136)) |
 | [172.220.143.2](172.220.143.2%20Regolamento%20di%20previdenza%20per%20gli%20impiegati%20e%20i%20beneficiari%20di%20rendite%20della%20Cassa%E2%80%A6%20%28RP-IPI%29.md) | Regolamento di previdenza del 21 novembre 2007 per gli impiegati e i beneficiari di rendite della Cassa di previdenza dell'Istituto Federale della Proprietà Intellettuale (IPI) (RP-IPI) | RP-IPI | 2008-07-01 | 2012-07-01 ([RU 2012 881](https://fedlex.data.admin.ch/eli/oc/2012/137)) |
 | [172.220.143.3](172.220.143.3%20Regolamento%20di%20previdenza%20per%20gli%20impiegati%20e%20i%20beneficiari%20di%20rendite%20della%20Cassa%E2%80%A6%20%28RP-ASR%29.md) | Regolamento di previdenza del 20 novembre 2007 per gli impiegati e i beneficiari di rendite della Cassa di previdenza dell'Autorità federale di sorveglianza dei revisori (ASR) (RP-ASR) | RP-ASR | 2008-07-01 | 2012-07-01 ([RU 2012 883](https://fedlex.data.admin.ch/eli/oc/2012/138)) |
+| [172.220.143.4](172.220.143.4%20Regolamento%20di%20previdenza%20per%20gli%20impiegati%20e%20i%20beneficiari%20di%20rendite%20della%20Cassa%E2%80%A6%20%28RP-IUFFP%29.md) | Regolamento di previdenza del 20 novembre 2007 per gli impiegati e i beneficiari di rendite della Cassa di previdenza dell'Istituto universitario federale per la formazione professionale IUFFP (RP-IUFFP) | RP-IUFFP | 2008-07-01 | 2012-07-01 ([RU 2012 885](https://fedlex.data.admin.ch/eli/oc/2012/139)) |
