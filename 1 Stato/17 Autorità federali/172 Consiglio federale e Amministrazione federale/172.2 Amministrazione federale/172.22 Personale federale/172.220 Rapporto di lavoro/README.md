@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 45](https://img.shields.io/badge/Atti-45-A3261F)
+![Atti: 46](https://img.shields.io/badge/Atti-46-A3261F)
 
 ## Atti
 
@@ -53,3 +53,4 @@
 | [172.220.142.2](172.220.142.2%20Regolamento%20di%20previdenza%20della%20Cassa%20di%20previdenza%20del%20Settore%20dei%20PF%20per%20i%20professori%E2%80%A6%20%28RP-PF%202%29.md) | Regolamento di previdenza del 3 dicembre 2007 della Cassa di previdenza del Settore dei PF per i professori dei PF (RP-PF 2) | RP-PF 2 | 2012-01-01 | 2012-01-01 ([RU 2012 1405](https://fedlex.data.admin.ch/eli/oc/2012/192)) |
 | [172.220.143.1](172.220.143.1%20Regolamento%20di%20previdenza%20per%20gli%20impiegati%20e%20i%20beneficiari%20di%20rendite%20della%20Cassa%E2%80%A6%20%28RP-Swissmedic%29%20%282007%29.md) | Regolamento di previdenza del 26 settembre 2007 per gli impiegati e i beneficiari di rendite della Cassa di previdenza Swissmedic (RP-Swissmedic) | RP-Swissmedic | 2008-07-01 | 2012-07-01 ([RU 2012 879](https://fedlex.data.admin.ch/eli/oc/2012/136)) |
 | [172.220.143.2](172.220.143.2%20Regolamento%20di%20previdenza%20per%20gli%20impiegati%20e%20i%20beneficiari%20di%20rendite%20della%20Cassa%E2%80%A6%20%28RP-IPI%29.md) | Regolamento di previdenza del 21 novembre 2007 per gli impiegati e i beneficiari di rendite della Cassa di previdenza dell'Istituto Federale della Proprietà Intellettuale (IPI) (RP-IPI) | RP-IPI | 2008-07-01 | 2012-07-01 ([RU 2012 881](https://fedlex.data.admin.ch/eli/oc/2012/137)) |
+| [172.220.143.3](172.220.143.3%20Regolamento%20di%20previdenza%20per%20gli%20impiegati%20e%20i%20beneficiari%20di%20rendite%20della%20Cassa%E2%80%A6%20%28RP-ASR%29.md) | Regolamento di previdenza del 20 novembre 2007 per gli impiegati e i beneficiari di rendite della Cassa di previdenza dell'Autorità federale di sorveglianza dei revisori (ASR) (RP-ASR) | RP-ASR | 2008-07-01 | 2012-07-01 ([RU 2012 883](https://fedlex.data.admin.ch/eli/oc/2012/138)) |
