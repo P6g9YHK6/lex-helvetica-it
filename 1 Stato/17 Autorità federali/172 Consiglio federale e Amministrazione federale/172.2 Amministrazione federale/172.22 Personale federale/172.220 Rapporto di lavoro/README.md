@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 47](https://img.shields.io/badge/Atti-47-A3261F)
+![Atti: 48](https://img.shields.io/badge/Atti-48-A3261F)
 
 ## Atti
 
@@ -55,3 +55,4 @@
 | [172.220.143.2](172.220.143.2%20Regolamento%20di%20previdenza%20per%20gli%20impiegati%20e%20i%20beneficiari%20di%20rendite%20della%20Cassa%E2%80%A6%20%28RP-IPI%29.md) | Regolamento di previdenza del 21 novembre 2007 per gli impiegati e i beneficiari di rendite della Cassa di previdenza dell'Istituto Federale della Proprietà Intellettuale (IPI) (RP-IPI) | RP-IPI | 2008-07-01 | 2012-07-01 ([RU 2012 881](https://fedlex.data.admin.ch/eli/oc/2012/137)) |
 | [172.220.143.3](172.220.143.3%20Regolamento%20di%20previdenza%20per%20gli%20impiegati%20e%20i%20beneficiari%20di%20rendite%20della%20Cassa%E2%80%A6%20%28RP-ASR%29.md) | Regolamento di previdenza del 20 novembre 2007 per gli impiegati e i beneficiari di rendite della Cassa di previdenza dell'Autorità federale di sorveglianza dei revisori (ASR) (RP-ASR) | RP-ASR | 2008-07-01 | 2012-07-01 ([RU 2012 883](https://fedlex.data.admin.ch/eli/oc/2012/138)) |
 | [172.220.143.4](172.220.143.4%20Regolamento%20di%20previdenza%20per%20gli%20impiegati%20e%20i%20beneficiari%20di%20rendite%20della%20Cassa%E2%80%A6%20%28RP-IUFFP%29.md) | Regolamento di previdenza del 20 novembre 2007 per gli impiegati e i beneficiari di rendite della Cassa di previdenza dell'Istituto universitario federale per la formazione professionale IUFFP (RP-IUFFP) | RP-IUFFP | 2008-07-01 | 2012-07-01 ([RU 2012 885](https://fedlex.data.admin.ch/eli/oc/2012/139)) |
+| [172.220.143.5](172.220.143.5%20Regolamento%20di%20previdenza%20per%20gli%20impiegati%20e%20i%20beneficiari%20di%20rendite%20della%20Cassa%E2%80%A6%20%28RP-FINMA%29.md) | Regolamento di previdenza del 12 dicembre 2008 per gli impiegati e i beneficiari di rendite della Cassa di previdenza dell'Autorità federale di vigilanza sui mercati finanziari FINMA (RP-FINMA) | RP-FINMA | 2009-01-01 | 2012-07-01 ([RU 2012 887](https://fedlex.data.admin.ch/eli/oc/2012/140)) |
