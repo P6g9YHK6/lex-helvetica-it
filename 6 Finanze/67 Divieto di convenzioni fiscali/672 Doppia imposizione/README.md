@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 39](https://img.shields.io/badge/Atti-39-A3261F)
+![Atti: 40](https://img.shields.io/badge/Atti-40-A3261F)
 
 ## Atti
 
@@ -38,6 +38,7 @@
 | [672.942.3](672.942.3%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20l%27India%20per%20evitare%E2%80%A6.md) | Decreto federale del 17 giugno 2011 che approva un Protocollo che modifica la Convenzione tra la Svizzera e l'India per evitare le doppie imposizioni |  | 2011-10-07 | 2011-10-07 ([RU 2011 4615](https://fedlex.data.admin.ch/eli/oc/2011/660)) |
 | [672.946.3](672.946.3%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20il%20Giappone%20per%20evitare%E2%80%A6.md) | Decreto federale del 17 giugno 2011 che approva un Protocollo che modifica la Convenzione tra la Svizzera e il Giappone per evitare la doppia imposizione |  | 2011-12-30 | 2011-12-30 ([RU 2011 6379](https://fedlex.data.admin.ch/eli/oc/2011/890)) |
 | [672.951.8](672.951.8%20Decreto%20federale%20che%20approva%20un%20Accordo%20aggiuntivo%20che%20modifica%20la%20Convenzione%20con%20il%20Lussemburgo%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un Accordo aggiuntivo che modifica la Convenzione tra la Svizzera e il Lussemburgo per evitare le doppie imposizioni |  | 2010-11-19 | 2010-11-19 ([RU 2010 5691](https://fedlex.data.admin.ch/eli/oc/2010/806)) |
+| [672.954.5](672.954.5%20Decreto%20federale%20che%20approva%20una%20Convenzione%20con%20Malta%20per%20evitare%20le%20doppie%20imposizioni.md) | Decreto federale del 16 marzo 2012 che approva una Convenzione tra la Svizzera e Malta per evitare le doppie imposizioni |  | 2012-07-06 | 2012-07-06 ([RU 2012 4107](https://fedlex.data.admin.ch/eli/oc/2012/480)) |
 | [672.956.3](672.956.3%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20il%20Messico%20per%20evitare%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un Protocollo che modifica la Convenzione tra la Svizzera e il Messico per evitare le doppie imposizioni |  | 2010-12-23 | 2010-12-23 ([RU 2010 6367](https://fedlex.data.admin.ch/eli/oc/2010/891)) |
 | [672.959.8](672.959.8%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20la%20Norvegia%20per%20evitare%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un Protocollo che modifica la Convenzione tra la Svizzera e la Norvegia per evitare le doppie imposizioni e il relativo scambio di note |  | 2010-12-22 | 2010-12-22 ([RU 2011 195](https://fedlex.data.admin.ch/eli/oc/2011/31)) |
 | [672.959.81](672.959.81%20Ordinanza%20concernente%20la%20convenzione%20svizzero-norvegese%20di%20doppia%20imposizione.md) | Ordinanza del 19 ottobre 2005 concernente la convenzione svizzero-norvegese di doppia imposizione |  | 2006-01-01 | 2007-01-01 ([RU 2005 4915](https://fedlex.data.admin.ch/eli/oc/2005/662)) |
