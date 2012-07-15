@@ -3,8 +3,8 @@ sr: "120"
 title: "Legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna (LMSI)"
 short: "LMSI"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20120101/it"
-version_date: "2012-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20120716/it"
+version_date: "2012-07-16"
 type: "Legge federale"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LMSI)
 
-del 21 marzo 1997 (Stato 1° gennaio 2012)
+del 21 marzo 1997 (Stato 16 luglio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -56,13 +56,16 @@ La presente legge ha lo scopo di garantire i fondamenti democratici e costituzio
 
 ### Art. 3 Limiti <a id="art-3"></a>
 
-<sup>1</sup> Gli organi di sicurezza della Confederazione e dei Cantoni non possono trattare informazioni relative alle attività politiche e all’esercizio dei diritti inerenti alla libertà d’opinione, d’associazione e di riunione. Il trattamento di tali informazioni è tuttavia lecito qualora un indizio fondato permetta di sospettare un’organizzazione o persone che ne fanno parte di servirsi dell’esercizio dei diritti politici o dei diritti fondamentali per dissimulare la preparazione o l’esecuzione di attività terroristiche, di spionaggio o di estremismo violento.
+<sup>1</sup> Gli organi di sicurezza della Confederazione e dei Cantoni non possono trattare informazioni relative alle attività politiche e all’esercizio dei diritti inerenti alla libertà d’opinione, d’associazione e di riunione. Il trattamento di tali informazioni è tuttavia lecito qualora un indizio fondato permetta di sospettare un’organizzazione o persone che ne fanno parte di servirsi dell’esercizio dei diritti politici o dei diritti fondamentali per dissimulare la preparazione o l’esecuzione di attività terroristiche, di estremismo violento o di spionaggio vietato.[^art_3limiti-1]
 
-<sup>2</sup> Se vengono raccolte informazioni sulla base del capoverso 1 e se i sospetti relativi a un comportamento punibile non sono confermati dalle attività osservate, le informazioni non possono essere registrate con riferimento alle persone interessate. Le registrazioni visive e sonore devono essere distrutte entro 30 giorni il più tardi.
+<sup>2</sup> Le informazioni di cui al capoverso 1 sono registrate con riferimento alle persone interessate. Se entro un anno dalla registrazione non è fornita la prova che le attività osservate servono alla preparazione o all’esecuzione di attività terroristiche, di estremismo violento o di spionaggio vietato o se tale ipotesi ha potuto essere scartata già in precedenza, tutti i riferimenti alle persone interessate contenuti nei dati raccolti conformemente al capoverso 1 e tutte le registrazioni di immagini e suoni devono essere cancellati immediatamente.[^art_3limiti-2]
 
 <sup>3</sup> Il segreto di voto, delle petizioni e delle statistiche è inviolabile.
 
 <sup>4</sup> Gli organi di sicurezza possono inoltre, in vista delle misure di protezione di persone ed edifici ai sensi della sezione 5, trattare le informazioni necessarie a garantire la protezione di persone, organizzazioni o manifestazioni minacciate.
+
+[^art_3limiti-1]: Nuovo testo giusta il n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_3limiti-2]: Nuovo testo giusta il n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
 
 ## Sezione 2: Ripartizione dei compiti
 
@@ -89,6 +92,19 @@ La presente legge ha lo scopo di garantire i fondamenti democratici e costituzio
 [^art_5adempimento-3]: Nuova espr. giusta il n. I 1 dell’O del 4 dic. 2009 sull’adeguamento di disposizioni legali in seguito all’istituzione del Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6921). Di detta mod. é tenuto conto in tutto il presente testo.
 [^art_5adempimento-4]: Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 [^art_5adempimento-5]: Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+
+### Art. 5*a*[^art_5aimpiego-1] Impiego di armi di servizio <a id="art-5a"></a>
+
+<sup>1</sup> Il Consiglio federale stabilisce quali collaboratori del SIC prestano servizio con l’arma e ne disciplina l’istruzione. A tal fine tiene conto in particolare della situazione di pericolo individuale nel quadro dei compiti di servizio.
+
+<sup>2</sup> L’impiego dell’arma dev’essere adeguato alle circostanze ed è consentito soltanto in caso di:
+
+- a. legittima difesa;
+- b. stato di necessità.
+
+<sup>3</sup> Una persona ferita deve ricevere la necessaria assistenza.
+
+[^art_5aimpiego-1]: Introdotto dal n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
 
 ### Art. 6 Adempimento dei compiti da parte dei Cantoni <a id="art-6"></a>
 
@@ -118,11 +134,19 @@ La presente legge ha lo scopo di garantire i fondamenti democratici e costituzio
 
 <sup>2</sup> Per le questioni di sicurezza i Cantoni possono cooperare con le autorità straniere di polizia competenti per la regione di frontiera.
 
+### Art. 9[^art_9divieto-1] Divieto di svolgere un’attività <a id="art-9"></a>
+
+<sup>1</sup> Previa consultazione del SIC, il Consiglio federale può vietare a una persona fisica, a un’organizzazione o a un gruppo di svolgere un’attività volta direttamente o indirettamente a propugnare, appoggiare o favorire in altro modo operazioni terroristiche o di estremismo violento e che costituisca una minaccia concreta per la sicurezza interna o esterna della Svizzera. La portata e il tenore del divieto sono specificati con la massima precisione possibile.
+
+<sup>2</sup> Il divieto può essere disposto per un periodo di cinque anni al massimo. Può essere prorogato di volta in volta di cinque anni se sono adempiuti i presupposti di cui al capoverso 1. Il Consiglio federale verifica periodicamente se i presupposti sono ancora adempiuti. Se non lo sono più, revoca il divieto.
+
+<sup>3</sup> Contro il divieto di svolgere un’attività può essere interposto ricorso al Tribunale amministrativo federale. La decisione sul ricorso può essere impugnata dinanzi al Tribunale federale.
+
+<sup>4</sup> Del rimanente, la procedura è retta dalle disposizioni generali sull’amministrazione della giustizia federale.
+
+[^art_9divieto-1]: Nuovo testo giusta il n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+
 ## Sezione 3: Trattamento delle informazioni
-
-### Art. 9[^art_9-1] <a id="art-9"></a>
-
-[^art_9-1]: Abrogato dal n. II 1 dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
 
 ### Art. 10[^art_10obbligo-1] Obbligo d’informazione del SIC e di fedpol <a id="art-10"></a>
 
@@ -130,18 +154,45 @@ Il SIC e fedpol informano gli altri organi di sicurezza della Confederazione e i
 
 [^art_10obbligo-1]: Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 
+### Art. 10*a*[^art_10arappresentazione-1] Rappresentazione della situazione <a id="art-10a"></a>
+
+<sup>1</sup> Per rappresentare la situazione in materia di sicurezza interna (rappresentazione della situazione), il SIC gestisce un sistema d’informazione elettronico in cui tratta dati su avvenimenti e misure per la salvaguardia della sicurezza interna. Il SIC può registrare nel sistema dati personali e dati personali degni di particolare protezione in quanto siano indispensabili per la rappresentazione della situazione.
+
+<sup>2</sup> Il sistema serve alle competenti autorità della Confederazione e dei Cantoni per dirigere le attività e diffondere le informazioni in vista della definizione e dell’attuazione di misure di polizia di sicurezza, segnatamente in occasione di avvenimenti in cui si prevedono atti violenti.
+
+<sup>3</sup> In quanto necessario per lo svolgimento dei loro compiti, i dati sono trattati dai servizi del SIC responsabili dell’esecuzione della presente legge e dalle autorità competenti dei Cantoni. Il SIC controlla l’esattezza e la rilevanza dei dati utilizzati e rettifica o cancella i dati inesatti o irrilevanti.
+
+<sup>4</sup> Nei limiti stabiliti dall’articolo 17 e per gli scopi di cui al capoverso 2, il sistema è a disposizione delle autorità di sicurezza e di polizia svizzere mediante una procedura di richiamo. Nei limiti stabiliti dall’articolo 17 capoversi 2–5 e per gli scopi di cui al capoverso 2, in caso di avvenimenti particolari il SIC può eccezionalmente concedere l’accesso a tempo determinato anche a enti privati e ad autorità di sicurezza e di polizia estere. L’accesso è limitato ai dati del sistema necessari a tali enti e autorità per l’adempimento dei loro compiti in relazione con la gestione dell’evento particolare.
+
+<sup>5</sup> Il Consiglio federale disciplina i diritti d’accesso e i principi per la conservazione e la cancellazione dei dati.
+
+[^art_10arappresentazione-1]: Introdotto dal n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+
 ### Art. 11 Mandati generali di informazione <a id="art-11"></a>
 
 <sup>1</sup> Il Consiglio federale disciplina per ordinanza i fatti e le contestazioni che i Cantoni nonché le autorità e gli uffici di cui all’articolo 13 sono tenuti ad annunciare spontaneamente. Fissa l’estensione dell’obbligo d’informazione e la procedura per la comunicazione delle informazioni.
 
-<sup>2</sup> Il DDPS[^art_11mandati-1] determina in una lista confidenziale:
+<sup>2</sup> Il DDPS determina in una lista confidenziale i fatti che devono essere comunicati al SIC, ma che, in virtù dell’obbligo di mantenere il segreto, non possono essere pubblicati.[^art_11mandati-1]
 
-- a. i fatti che devono essere annunciati al SIC ma che, in virtù dell’obbligo di mantenere il segreto, non possono essere pubblicati;
-- b. le organizzazioni e i gruppi in merito alla cui attività e ai cui esponenti occorre comunicare tutte le informazioni se è dato il sospetto concreto che mettano in pericolo la sicurezza interna o esterna.
+<sup>3</sup> Il DDPS designa in una lista d’osservazione confidenziale le organizzazioni e i gruppi in merito a cui sussiste il sospetto concreto che mettano in pericolo la sicurezza interna o esterna. Il sospetto è dato anche qualora e fintantoché un’organizzazione o un gruppo siano iscritti in una lista allestita da un’organizzazione internazionale di sicurezza collettiva quale l’Organizzazione delle Nazioni Unite o da una comunità sovranazionale quale l’Unione europea.[^art_11mandati-2]
 
-<sup>3</sup> Il DDPS sottopone la lista una volta all’anno all’approvazione del Consiglio federale e in seguito alla Delegazione delle commissioni della gestione per conoscenza.
+<sup>4</sup> Al SIC devono essere comunicate tutte le informazioni concernenti attività o esponenti di organizzazioni o gruppi di cui al capoverso 3.[^art_11mandati-3]
 
-[^art_11mandati-1]: Nuova espr. giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). Di detta mod. è tenuto conto in tutto il presente testo.
+<sup>5</sup> Le organizzazioni e i gruppi sono cancellati dalla lista d’osservazione se non figurano più in alcuna lista internazionale secondo il capoverso 3 e se non sussiste più alcun sospetto concreto che mettano in pericolo la sicurezza interna o esterna della Svizzera.[^art_11mandati-4]
+
+<sup>6</sup> Il Consiglio federale designa in un’ordinanza:
+
+- a. le organizzazioni internazionali e le comunità sovranazionali le cui liste devono essere considerate ai fini dell’iscrizione nella lista d’osservazione di cui al capoverso 3; e
+- b. i criteri secondo cui è periodicamente verificato il contenuto della lista d’osservazione.[^art_11mandati-5]
+
+<sup>7</sup> Il DDPS sottopone le liste di cui ai capoversi 2 e 3 una volta all’anno all’approvazione del Consiglio federale e in seguito alla Delegazione delle Commissioni della gestione per conoscenza.[^art_11mandati-6]
+
+[^art_11mandati-1]: Nuovo testo giusta il n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_11mandati-2]: Nuovo testo giusta il n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_11mandati-3]: Introdotto dal n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_11mandati-4]: Introdotto dal n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_11mandati-5]: Introdotto dal n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_11mandati-6]: Introdotto dal n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
 
 ### Art. 12 Obbligo d’informazione dei Cantoni <a id="art-12"></a>
 
@@ -159,34 +210,85 @@ I Cantoni informano spontaneamente il SIC quando vengono a conoscenza di minacce
 - f. autorità responsabili delle relazioni diplomatiche e consolari;
 - g. autorità competenti per il rilascio dei permessi di trasporto di determinati beni.
 
+<sup>1bis</sup> Il servizio di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni comunica al SIC, conformemente all’articolo 14 capoverso 2bis della legge federale del 6 ottobre 2000[^art_13comunicazioni-1] sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, informazioni sugli utenti di collegamenti di telecomunicazione, sugli elementi d’indirizzo e sui generi di collegamento.[^art_13comunicazioni-2]
+
 <sup>2</sup> Queste autorità informano spontaneamente il SIC quando vengono a conoscenza di minacce concrete per la sicurezza interna o esterna. Forniscono inoltre informazioni in virtù dei mandati generali di informazione (art. 11) o di mandati in casi specifici.
 
-<sup>3</sup> Il Consiglio federale può obbligare, per un periodo limitato, altre autorità, uffici o organizzazioni che esercitano funzioni pubbliche a comunicare informazioni o fornire dettagli necessari alla scoperta e alla soppressione di una minaccia concreta per la sicurezza interna o esterna.
+<sup>3</sup> Il Consiglio federale può obbligare, per un periodo limitato, altre autorità, servizi o organizzazioni che esercitano funzioni pubbliche a comunicare le informazioni o a fornire i dettagli necessari per scoprire o sventare una minaccia concreta per la sicurezza interna o esterna derivante dall’estremismo violento o dallo spionaggio economico.[^art_13comunicazioni-3]
 
-<sup>4</sup> Il Dipartimento preposto o il Consiglio federale dirime le contestazioni in seno all’Amministrazione federale; la Corte dei reclami penali del Tribunale penale federale dirime le contestazioni tra organi della Confederazione e dei Cantoni.[^art_13comunicazioni-1]
+<sup>4</sup> …[^art_13comunicazioni-4]
 
-[^art_13comunicazioni-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133; FF 2001 3764).
+[^art_13comunicazioni-1]: RS 780.1
+[^art_13comunicazioni-2]: Introdotto dal n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_13comunicazioni-3]: Nuovo testo giusta il n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_13comunicazioni-4]: Abrogato dal n. I della LF 23 dic. 2011, con effetto dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
 
-### Art. 13*a*[^art_13amessa-1] Messa al sicuro, sequestro e confisca di materiale di propaganda <a id="art-13a"></a>
+### Art. 13*a*[^art_13aobbligo-1] Obbligo d’informazione speciale delle autorità <a id="art-13a"></a>
 
-<sup>1</sup> Le autorità di polizia e doganali mettono al sicuro, indipendentemente da quantità, natura e tipo, il materiale che può servire a scopi propagandistici e il cui contenuto incita concretamente e seriamente a utilizzare la violenza contro persone o cose.
+<sup>1</sup> Le autorità e i servizi non menzionati nell’articolo 13 capoverso 1 e le organizzazioni che esercitano funzioni pubbliche sono tenuti, in casi specifici, a comunicare al SIC o agli organi di sicurezza dei Cantoni, a destinazione del SIC, le informazioni necessarie per scoprire o sventare una minaccia concreta per la sicurezza interna o esterna se detta minaccia:
 
-<sup>2</sup> Esse trasmettono il materiale al SIC. Fedpol decide in merito al sequestro e alla confisca dopo aver consultato il SIC. È applicabile la legge federale del 20 dicembre 1968[^art_13amessa-2] sulla procedura amministrativa.[^art_13amessa-3]
+- a. rischia di ledere un importante bene giuridico quale l’integrità fisica, la vita o la libertà oppure la stabilità e il funzionamento dello Stato; e
+- b. deriva:
+  - 1. da attività terroristiche, vale a dire mene tendenti a influire o a modificare lo Stato e la società, da attuare o favorire commettendo o minacciando di commettere gravi reati nonché propagando paura e timore,
+  - 2. da spionaggio politico o militare ai sensi degli articoli 272, 274 e 301 del Codice penale[^art_13aobbligo-2],
+  - 3. dalla proliferazione di armi nucleari, chimiche e biologiche, dei loro vettori e di qualsivoglia bene a duplice impiego civile e militare necessario per la fabbricazione di dette armi.
 
-<sup>3</sup> Se trovano materiale di tal genere, i collaboratori competenti del SIC o di fedpol possono metterlo al sicuro anche direttamente.[^art_13amessa-4]
+<sup>2</sup> Anche le autorità fiscali sottostanti a obblighi legali di segreto sono tenute a fornire informazioni ai sensi del capoverso 1. Il SIC informa tuttavia sommariamente la competente autorità fiscale, indicando in che cosa consiste la minaccia concreta da scoprire o sventare e in che modo le informazioni sulla situazione fiscale della persona interessata dalla soppressione del segreto fiscale possono contribuire a scoprire o sventare la minaccia. Il SIC specifica in una richiesta scritta segnatamente la persona fisica o giuridica interessata, l’informazione necessaria e il periodo cui questa si riferisce. L’autorità interpellata è tenuta a serbare il segreto nei confronti di terzi sulla richiesta e sulle eventuali informazioni fornite.
 
-<sup>4</sup> In caso di sospetto di reato, l’autorità che ha messo al sicuro il materiale lo trasmette alla competente autorità penale.
+<sup>3</sup> Il Consiglio federale designa mediante ordinanza le organizzazioni tenute a fornire informazioni. Tra queste figurano segnatamente le organizzazioni di diritto pubblico o privato esterne all’Amministrazione federale, in quanto emanino atti normativi o decisioni di prima istanza ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^art_13aobbligo-3] sulla procedura amministrativa oppure svolgano compiti federali d’esecuzione loro attribuiti; sono eccettuati i Cantoni.
+
+<sup>4</sup> Se, mediante informazioni secondo i capoversi 1 e 2, il SIC viene a conoscenza di reati commessi dalla persona al cui riguardo sono state richieste le informazioni o da terzi, le informazioni possono essere messe a disposizione delle autorità di perseguimento penale soltanto per far luce su gravi reati (art. 141 cpv. 2 del Codice di procedura penale[^art_13aobbligo-4]).
+
+<sup>5</sup> Le autorità e i servizi non menzionati nell’articolo 13 capoverso 1 nonché le organizzazioni che esercitano funzioni pubbliche possono informare spontaneamente il SIC o gli organi di sicurezza dei Cantoni, a destinazione del SIC, allorché vengono a conoscenza di una minaccia concreta per la sicurezza interna o esterna secondo il capoverso 1.
+
+[^art_13aobbligo-1]: Introdotto dal n. I della LF del 24 mar. 20067 (RU 2006 3703; FF 2005 5009). Nuovo testo giusta il n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_13aobbligo-2]: RS 311.0
+[^art_13aobbligo-3]: RS 172.021
+[^art_13aobbligo-4]: RS 312.0
+
+### Art. 13*b*[^art_13bcontroversie-1] Controversie in merito all’obbligo d’informazione <a id="art-13b"></a>
+
+<sup>1</sup> L’autorità di vigilanza comune decide sulle controversie tra il SIC e un’unità dell’Amministrazione federale centrale in merito all’obbligo d’informazione secondo gli articoli 13 e 13*a*. La sua decisione è definitiva.
+
+<sup>2</sup> In caso di controversie in merito all’obbligo d’informazione secondo gli articoli 13 e 13*a* tra il SIC o gli organi di sicurezza dei Cantoni e un’autorità, un’unità amministrativa dell’Amministrazione federale decentralizzata, un’unità amministrativa cantonale o un’organizzazione che esercita funzioni pubbliche, la procedura è retta dall’articolo 36*a* della legge del 17 giugno 2005[^art_13bcontroversie-2] sul Tribunale amministrativo federale.
+
+[^art_13bcontroversie-1]: Introdotto dal n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_13bcontroversie-2]: RS 173.32
+
+### Art. 13*c*[^art_13cobbligo-1] Obbligo d’informazione dei trasportatori commerciali <a id="art-13c"></a>
+
+<sup>1</sup> In casi specifici, il SIC o gli organi di sicurezza dei Cantoni che operano su mandato del SIC possono chiedere a persone fisiche o giuridiche che effettuano trasporti a titolo professionale o che mettono a disposizione o procurano mezzi di trasporto di fornire le informazioni relative a una determinata prestazione, necessarie per scoprire o sventare una minaccia concreta per la sicurezza interna o esterna di cui all’articolo 13*a* capoverso 1.
+
+<sup>2</sup> Contro le decisioni del SIC aventi per oggetto la fornitura di informazioni di cui al capoverso 1 può essere interposto ricorso al Tribunale amministrativo federale. La decisione sul ricorso può essere impugnata dinanzi al Tribunale federale.
+
+<sup>3</sup> Se, mediante informazioni di cui al capoverso 1, il SIC viene a conoscenza di reati commessi dalla persona al cui riguardo sono state richieste le informazioni o da terzi, le informazioni possono essere messe a disposizione delle autorità di perseguimento penale soltanto per far luce su gravi reati (art. 141 cpv. 2 del Codice di procedura penale[^art_13cobbligo-2]).
+
+[^art_13cobbligo-1]: Introdotto dal n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_13cobbligo-2]: RS 312.0
+
+### Art. 13d*b*[^art_13dbsegreto-1] Segreto professionale <a id="art-13db"></a>
+
+Il segreto professionale tutelato dalla legge è garantito.
+
+[^art_13dbsegreto-1]: Introdotto dal n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+
+### Art. 13*e*[^art_13emessa-1] Messa al sicuro, sequestro e confisca di materiale di propaganda <a id="art-13e"></a>
+
+<sup>1</sup> Le autorità di polizia e doganali mettono al sicuro, indipendentemente da quantità, natura e tipo, il materiale che può servire a scopi propagandistici e il cui contenuto incita concretamente e seriamente alla violenza contro persone o cose.
+
+<sup>2</sup> Esse trasmettono il materiale al SIC. Fedpol decide in merito al sequestro e alla confisca dopo aver consultato il SIC. È applicabile la legge federale del 20 dicembre 1968[^art_13emessa-2] sulla procedura amministrativa.
+
+<sup>3</sup> Se trovano materiale di tal genere, i collaboratori competenti del SIC o di fedpol possono metterlo al sicuro anche direttamente.
+
+<sup>4</sup> In caso di sospetto di reato, l’autorità che ha messo al sicuro il materiale lo trasmette all’autorità penale competente.
 
 <sup>5</sup> In caso di diffusione via Internet di materiale di propaganda ai sensi del capoverso 1, fedpol, previa consultazione del SIC, può:
 
-- a. ordinare la cancellazione del sito Internet in questione, se il materiale di propaganda si trova su un server svizzero;
-- b. raccomandare il blocco ai provider svizzeri, se il materiale di propaganda non si trova su un server svizzero.[^art_13amessa-5]
+- a. ordinare la cancellazione del sito Internet in questione, se il materiale di pro-paganda si trova su un server svizzero;
+- b. raccomandare ai fornitori svizzeri di accesso Internet (provider) il blocco del sito Internet, se il materiale di propaganda non si trova su un server svizzero.
 
-[^art_13amessa-1]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703; FF 2005 5009).
-[^art_13amessa-2]: RS 172.021
-[^art_13amessa-3]: Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^art_13amessa-4]: Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^art_13amessa-5]: Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^art_13emessa-1]: Introdotto dal n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_13emessa-2]: RS 172.021
 
 ### Art. 14 Ricerca di informazioni <a id="art-14"></a>
 
@@ -204,6 +306,71 @@ I Cantoni informano spontaneamente il SIC quando vengono a conoscenza di minacce
 
 <sup>3</sup> L’impiego di misure coercitive procedurali penali è ammissibile soltanto nel quadro di una procedura delle indagini preliminari della polizia giudiziaria o di un’istruzione preparatoria. Lo stesso dicasi per l’osservazione di fatti in ambienti privati.
 
+### Art. 14*a*[^art_14ainformatori-1] Informatori <a id="art-14a"></a>
+
+<sup>1</sup> È un informatore chiunque, regolarmente o in casi specifici, trasmetta al SIC informazioni utili all’adempimento dei compiti secondo la presente legge.
+
+<sup>2</sup> Il SIC può rimborsare le spese sostenute dagli informatori per la ricerca delle informazioni e ricompensare le segnalazioni particolarmente utili.
+
+<sup>3</sup> Se la protezione delle fonti e l’ulteriore ricerca di informazioni lo esigono, tali indennità o ricompense non sono considerate né come reddito imponibile né come reddito ai sensi della legge federale del 20 dicembre 1946[^art_14ainformatori-2] sull’assicurazione per la vecchiaia e per i superstiti.
+
+[^art_14ainformatori-1]: Introdotto dal n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_14ainformatori-2]: RS 831.10
+
+### Art. 14*b*[^art_14bprotezione-1] Protezione degli informatori <a id="art-14b"></a>
+
+<sup>1</sup> Per proteggere l’integrità fisica e la vita degli informatori, il SIC adotta o finanzia misure di protezione o di trasferimento. Può altresì adottare provvedimenti che consentano agli informatori di prendere la dimora o il domicilio in Svizzera o all’estero.
+
+<sup>2</sup> Le misure possono essere adottate anche a favore di persone vicine agli informatori.
+
+<sup>3</sup> Il capo del DDPS può autorizzare il SIC a fornire agli informatori un’identità fittizia dopo la conclusione della collaborazione, se ciò è indispensabile per proteggerne l’integrità fisica e la vita. D’intesa con gli interessati, il SIC stabilisce le condizioni per l’uso dell’identità fittizia.
+
+<sup>4</sup> Le misure di cui ai capoversi 1–3 sono limitate nel tempo. In via eccezionale, se i rischi per gli interessati sono particolarmente gravi e vi è da presupporre che perdurino, il capo del DDPS può rinunciare a stabilire un limite temporale oppure commutare una misura limitata nel tempo in una misura a tempo indeterminato. In caso di misure a tempo indeterminato, il DDPS verifica periodicamente se i presupposti sono ancora adempiuti. Se non lo sono più, revoca le misure entro un congruo termine.
+
+[^art_14bprotezione-1]: Introdotto dal n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+
+### Art. 14*c*[^art_14cidentit-1] Identità fittizie <a id="art-14c"></a>
+
+<sup>1</sup> Su richiesta, il capo del DDPS può autorizzare il SIC a fornire un’identità fittizia alle seguenti persone, al fine di garantire la loro sicurezza o la ricerca di informazioni:
+
+- a. i collaboratori del SIC;
+- b. i collaboratori degli organi di sicurezza dei Cantoni operanti su mandato della Confederazione;
+- c. gli informatori del SIC nell’ambito di una determinata operazione.
+
+<sup>2</sup> L’autorizzazione è limitata a:
+
+- a. cinque anni al massimo, per i collaboratori del SIC o degli organi di sicurezza dei Cantoni; se necessario, il termine può essere prorogato di volta in volta di tre anni al massimo;
+- b. dodici mesi al massimo, per gli informatori del SIC; se necessario, il termine può essere prorogato di volta in volta di sei mesi al massimo.
+
+<sup>3</sup> L’impiego di un’identità fittizia è consentito soltanto se la prevista ricerca di informazioni:
+
+- a. si riferisce a una minaccia concreta per la sicurezza interna ed esterna della Svizzera;
+- b. concerne uno dei seguenti settori:
+  - 1. attività terroristiche,
+  - 2. spionaggio politico, economico o militare ai sensi degli articoli 272–274 e 301 del Codice penale[^art_14cidentit-2],
+  - 3. proliferazione di armi nucleari, chimiche e biologiche, dei loro vettori e di qualsivoglia bene a duplice impiego civile e militare necessario per la fabbricazione di dette armi,
+  - 4. estremismo violento, vale a dire mene di organizzazioni i cui esponenti negano la democrazia, i diritti dell’uomo o lo Stato di diritto e che allo scopo di raggiungere i loro obiettivi commettono, approvano o incoraggiano atti violenti;
+- c. è adeguata e necessaria perché:
+  - 1. la ricerca di informazioni secondo l’articolo 14 non ha dato frutti oppure perché, senza l’impiego di un’identità fittizia, la ricerca di informazioni risulterebbe vana o eccessivamente difficile, o
+  - 2. la gravità e la natura della minaccia per le persone incaricate della ricerca di informazioni conformemente al capoverso 1 la giustificano poiché rischia di essere leso un loro bene giuridico importante quale la salute, la vita o l’integrità fisica; e
+- d. non è sproporzionata rispetto al valore delle informazioni.
+
+<sup>4</sup> Il direttore del SIC verifica se sono adempiuti i presupposti per l’impiego di un’identità fittizia. In caso affermativo, presenta al capo del DDPS la richiesta di cui al capoverso 1; questi può:
+
+- a. accogliere la richiesta;
+- b. accogliere la richiesta vincolandola a limitazioni o condizioni supplementari;
+- c. respingere la richiesta; o
+- d. rinviare la richiesta al SIC perché la completi.
+
+<sup>5</sup> La procedura per la proroga di cui al capoverso 2 è retta dai capoversi 3 e 4.
+
+<sup>6</sup> Per creare e conservare identità fittizie possono essere allestiti o modificati secondo le necessità del SIC documenti d’identità, atti e altri documenti. Le competenti autorità federali, cantonali e comunali sono tenute a collaborare con il SIC.
+
+<sup>7</sup> Il SIC adotta le misure necessarie a prevenire uno smascheramento.
+
+[^art_14cidentit-1]: Introdotto dal n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_14cidentit-2]: RS 311.0
+
 ### Art. 15 Trattamento dei dati personali <a id="art-15"></a>
 
 <sup>1</sup> Gli organi di sicurezza valutano le informazioni in merito a esattezza e rilevanza. Distruggono le informazioni inesatte o inutili e, se si tratta di comunicazioni di altri organi di sicurezza, ne informano il servizio che le ha comunicate.
@@ -216,28 +383,29 @@ I Cantoni informano spontaneamente il SIC quando vengono a conoscenza di minacce
 
 <sup>5</sup> Il Consiglio federale definisce le diverse categorie di dati, fissa le durate massime di conservazione dei dati e veglia segnatamente affinché i dati poco affidabili siano verificati periodicamente al fine di determinare se essi siano ancora necessari all’adempimento dei compiti definiti nella presente legge. In caso contrario essi devono essere cancellati nel sistema d’informazione. Un controllo interno della protezione dei dati garantisce la qualità e la rilevanza dei dati.
 
-<sup>6</sup> Nei singoli casi, la Polizia giudiziaria federale comunica al SIC, informandone simultaneamente l’autorità penale competente, i seguenti dati risultanti da procedure delle indagini preliminari che possono essere trattati nel sistema d’informazione:
-
-- a. i dati relativi a persone incolpate, se esistono indizi che esse possano fornire informazioni concernenti una messa in pericolo della sicurezza interna o esterna;
-- b. i dati relativi a persone non incolpate, se esistono indizi concreti che esse hanno contatti, in conoscenza di causa o meno, con membri di un’organizzazione terrorista, di un’organizzazione estremista che ricorre alla violenza, di un’organizzazione di spionaggio o di un’organizzazione criminale ai sensi dell’articolo 260ter del Codice penale[^art_15trattamento-3];
-- c. i dati raccolti in modo riconoscibile per le persone interessate.[^art_15trattamento-4]
+<sup>6</sup> …[^art_15trattamento-3]
 
 [^art_15trattamento-1]: Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 [^art_15trattamento-2]: Nuovo testo giusta il n. II 1 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1°gen. 2011 (RU 2010 1881; FF 2006 989).
-[^art_15trattamento-3]: RS 311.0
-[^art_15trattamento-4]: Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^art_15trattamento-3]: Abrogato dal n. I della LF 23 dic. 2011, con effetto dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
 
 ### Art. 16 Trattamento da parte dei Cantoni <a id="art-16"></a>
 
 <sup>1</sup> I Cantoni trattano, secondo le disposizioni della Confederazione, i dati che ricevono durante l’esecuzione della presente legge. Essi li conservano separati dai dati cantonali.
 
-<sup>2</sup> Nella misura in cui gli organi di sicurezza dei Cantoni gestiscono un proprio sistema d’informazione automatizzato, le prescrizioni relative al sistema d’informazione della Confederazione sono applicabili per analogia. Il regolamento di gestione del sistema cantonale dev’essere approvato dal DDPS.
+<sup>2</sup> Nella misura in cui gli organi di sicurezza dei Cantoni gestiscono un proprio sistema d’informazione automatizzato, le prescrizioni relative al sistema d’informazione della Confederazione sono applicabili per analogia. Il regolamento di gestione del sistema cantonale dev’essere approvato dal DDPS[^art_16trattamento-1].
 
 <sup>3</sup> Nella misura in cui trattano dati secondo la presente legge, gli organi di sicurezza dei Cantoni sottostanno al diritto federale sulla protezione dei dati. Sono fatti salvi i diritti di sorveglianza previsti dal diritto cantonale.
 
+[^art_16trattamento-1]: Nuova espr. giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). Di detta mod. è tenuto conto in tutto il presente testo.
+
 ### Art. 17 Comunicazione di dati personali <a id="art-17"></a>
 
-<sup>1</sup> Il Consiglio federale determina per ordinanza i destinatari con funzioni pubbliche residenti in Svizzera, ai quali il SIC è autorizzato nel singolo caso a comunicare dati personali, nella misura necessaria per la salvaguardia della sicurezza interna ed esterna o il controllo dell’adempimento dei compiti. Le informazioni ottenute, ugualmente utili per il perseguimento penale o la lotta contro la criminalità organizzata, sono messe tempestivamente a disposizione delle autorità competenti.
+<sup>1</sup> Il Consiglio federale determina per ordinanza i destinatari con funzioni pubbliche residenti in Svizzera, ai quali il SIC è autorizzato nel singolo caso a comunicare dati personali, nella misura necessaria per la salvaguardia della sicurezza interna ed esterna o il controllo dell’adempimento dei compiti. ...[^art_17comunicazione-1]
+
+<sup>1bis</sup> Le informazioni sono messe senza indugio a disposizione di altre autorità se possono essere utili per il perseguimento penale o la lotta contro la criminalità organizzata, se vi sono sufficienti indizi di reato e se per perseguire il reato avrebbe potuto essere disposta la sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (art. 269 del Codice di procedura penale[^art_17comunicazione-2]).[^art_17comunicazione-3]
+
+<sup>1ter</sup> In tutti gli altri casi la comunicazione può essere rinviata se e nella misura in cui un interesse pubblico preponderante alla salvaguardia della sicurezza interna ed esterna della Svizzera o alla protezione di interessi privati prevale sull’interesse all’azione penale.[^art_17comunicazione-4]
 
 <sup>2</sup> La comunicazione di dati personali a privati è autorizzata soltanto se:
 
@@ -250,39 +418,59 @@ I Cantoni informano spontaneamente il SIC quando vengono a conoscenza di minacce
 - a. l’informazione è necessaria per prevenire o chiarire un crimine o un delitto punibile anche in Svizzera;
 - b. una domanda svizzera d’informazioni dev’essere motivata;
 - c. la comunicazione avviene nell’interesse della persona di cui si tratta e quest’ultima vi ha acconsentito oppure se le circostanze permettono di presumerne l’accordo;
-- d. la comunicazione è indispensabile alla salvaguardia di interessi considerevoli inerenti alla sicurezza della Svizzera o dello Stato destinatario.
+- d. la comunicazione è indispensabile alla salvaguardia di interessi considerevoli inerenti alla sicurezza della Svizzera o dello Stato destinatario;
+- e. [^art_17comunicazione-5] lo Stato richiedente garantisce per scritto di avere il consenso della persona interessata e che i dati personali comunicati gli consentono di valutare se tale persona possa collaborare a progetti esteri classificati nell’ambito della sicurezza interna o esterna oppure accedere a informazioni, materiali o impianti esteri classificati.
 
-<sup>4</sup> La comunicazione all’estero non può avvenire se la persona interessata dovesse, in ragione della trasmissione dei dati, essere esposta al pericolo di una doppia punizione o a pregiudizi gravi per la salute, la vita, o la libertà ai sensi della Convenzione del 4 novembre 1950[^art_17comunicazione-1] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali.
+<sup>4</sup> La comunicazione all’estero non può avvenire se la persona interessata dovesse, in ragione della trasmissione dei dati, essere esposta al pericolo di una doppia punizione o a pregiudizi gravi per la salute, la vita, o la libertà ai sensi della Convenzione del 4 novembre 1950[^art_17comunicazione-6] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali.
 
-<sup>5</sup> Se i dati personali sono richiesti nel quadro di una procedura, si applicano le disposizioni determinanti in materia di assistenza giudiziaria.
+<sup>5</sup> Se i dati personali sono richiesti nel quadro di un procedimento, si applicano le disposizioni determinanti in materia di assistenza giudiziaria. La protezione della fonte informativa deve essere garantita. L’identità di una fonte in Svizzera può essere resa nota alle autorità svizzere di perseguimento penale soltanto se la persona in questione è sospettata di un reato perseguibile d’ufficio o se ciò è indispensabile per fare luce su un reato grave. In caso di contestazione, decide il Tribunale penale federale.[^art_17comunicazione-7]
 
 <sup>6</sup> Gli organi di sicurezza dei Cantoni possono comunicare i dati che hanno ricevuto dalla Confederazione soltanto ad altri servizi cantonali e unicamente nel rispetto dei principi emanati dal Consiglio federale.
 
-<sup>7</sup> …[^art_17comunicazione-2]
+<sup>7</sup> …[^art_17comunicazione-8]
 
-[^art_17comunicazione-1]: RS 0.101
-[^art_17comunicazione-2]: Abrogato dal n. 1 dell’all. alla LF del 3 ott. 2008 sul servizio informazioni civile, con effetto dal 1° gen. 2010 (RU 2009 6565; FF 2008 3439 3457).
+[^art_17comunicazione-1]: Per. abrogato dal n. I della LF 23 dic. 2011, con effetto dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_17comunicazione-2]: RS 312.0
+[^art_17comunicazione-3]: Introdotto dal n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_17comunicazione-4]: Introdotto dal n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_17comunicazione-5]: Introdotta dal n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_17comunicazione-6]: RS 0.101
+[^art_17comunicazione-7]: Nuovo testo giusta il n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_17comunicazione-8]: Abrogato dal n. 1 dell’all. alla LF del 3 ott. 2008 sul servizio informazioni civile, con effetto dal 1° gen. 2010 (RU 2009 6565; FF 2008 3439 3457).
 
-### Art. 18 Diritto d’essere informati <a id="art-18"></a>
+### Art. 18[^art_18diritto-1] Diritto d’accesso <a id="art-18"></a>
 
-<sup>1</sup> Chiunque può chiedere all’Incaricato federale della protezione dei dati e della trasparenza di verificare se nel sistema d’informazione del SIC vengono trattati, in conformità con la legge, dati che lo concernono. L’Incaricato federale della protezione dei dati e della trasparenza comunica al richiedente, con una risposta standard, che in modo non conforme alla legge non è stato trattato alcun dato che lo concerne o che, nel caso di eventuali errori nel trattamento dei dati, ha indirizzato al SIC una raccomandazione volta a correggerli.[^art_18diritto-1]
+<sup>1</sup> Il diritto d’accesso è retto dagli articoli 8 e 9 della legge federale del 19 giugno 1992[^art_18diritto-2] sulla protezione dei dati (LPD); sono fatti salvi i capoversi 2–8.
 
-<sup>2</sup> Contro detta comunicazione non sono ammessi rimedi giuridici. La persona interessata può chiedere che il presidente della corte del Tribunale amministrativo federale competente in materia di protezione dei dati esamini la comunicazione dell’Incaricato federale della protezione dei dati e della trasparenza[^art_18diritto-2] o l’esecuzione della raccomandazione da lui emanata. Il presidente comunica alla persona interessata, con una risposta standard, che l’esame ha avuto luogo conformemente al senso della richiesta.[^art_18diritto-3]
+<sup>2</sup> Qualora una persona domandi al SIC se stia trattando dati che la concernono nel sistema di cui all’articolo 15 capoverso 3, il SIC differisce tale informazione:
 
-<sup>3</sup> L’Incaricato federale della protezione dei dati e della trasparenza, eccezionalmente e secondo i disposti della legge federale del 19 giugno 1992[^art_18diritto-4] sulla protezione dei dati, può informare il richiedente in modo adeguato, se ciò non pregiudica la sicurezza interna o esterna e se altrimenti il richiedente dovesse subire un danno rilevante e irreparabile.[^art_18diritto-5]
+- a. se e nella misura in cui interessi preponderanti, debitamente motivati negli atti, esigono il mantenimento del segreto riguardo ai dati concernenti il richiedente, sempre che tali interessi siano riferibili:
+  - 1. al rilevamento e alla lotta alle minacce derivanti da:
+    - a. terrorismo,
+    - b. spionaggio,
+    - c. estremismo violento,
+    - d. atti preparatori relativi al commercio illecito di armi e materiali radioattivi,
+    - e. trasferimento illegale di tecnologia;
+  - 2. al perseguimento penale o a un altro procedimento istruttorio;
+- b. se e nella misura in cui interessi preponderanti di terzi lo rendono necessario; o
+- c. se non sono trattati dati concernenti il richiedente.
 
-<sup>4</sup> I Cantoni trasmettono all’Incaricato federale della protezione dei dati e della trasparenza le richieste relative a documenti della Confederazione.[^art_18diritto-6]
+<sup>3</sup> Il SIC comunica al richiedente il differimento dell’informazione rendendolo attento al fatto che può domandare all’Incaricato federale della protezione dei dati e della trasparenza (IFPDT) di verificare se dati che lo concernono sono trattati in modo lecito e se interessi preponderanti al mantenimento del segreto giustificano il differimento.
 
-<sup>5</sup> Dopo la richiesta di informazioni, il SIC esamina, indipendentemente dalle scadenze fissate a tale scopo, se le informazioni esistenti siano ancora necessarie. Tutti i dati del sistema d’informazione non più necessari sono cancellati.
+<sup>4</sup> Su domanda del richiedente, l’IFPDT effettua la verifica e gli comunica che nessun dato che lo concerne è trattato in modo illecito oppure, se ha riscontrato errori nel trattamento dei dati o relativi al differimento dell’informazione, che ha inviato al SIC una raccomandazione ai sensi dell’articolo 27 LPD affinché tali errori vengano corretti. Rende attento il richiedente al fatto che può domandare al Tribunale amministrativo federale di verificare tale comunicazione o l’esecuzione della raccomandazione.
 
-<sup>6</sup> Le persone registrate che hanno presentato una richiesta d’informazioni saranno informate non appena gli interessi connessi al mantenimento della sicurezza interna non esigano più il segreto, al più tardi alla scadenza dell’obbligo di conservare i dati, conformemente alla legge sulla protezione dei dati, sempre che questo non determini un volume di lavoro eccessivo.
+<sup>5</sup> Alla raccomandazione dell’IFPDT di cui al capoverso 4 si applica per analogia l’articolo 27 capoversi 4–6 LPD.
 
-[^art_18diritto-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RU 2006 2319; FF 2003 1783).
-[^art_18diritto-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-[^art_18diritto-3]: Nuovo testo del secondo e del terzo per. giusta il n. 1 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^art_18diritto-4]: RS 235.1
-[^art_18diritto-5]: Nuovo testo giusta il n. 1 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RU 2006 2319; FF 2003 1783).
-[^art_18diritto-6]: Nuovo testo giusta il n. 1 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal 1° lug. 2006 (RU 2006 2319; FF 2003 1783).
+<sup>6</sup> Su domanda del richiedente, il Tribunale amministrativo federale effettua la verifica e gli comunica che la stessa ha avuto luogo. Se riscontra errori nel trattamento dei dati o relativi al differimento dell’informazione, invia al SIC una decisione in cui dispone che tali errori vengano corretti. Lo stesso vale in caso di inosservanza della raccomandazione dell’IFPDT. Il SIC può impugnare tale decisione con ricorso al Tribunale federale.
+
+<sup>7</sup> Le comunicazioni di cui ai capoversi 3–6 hanno sempre lo stesso tenore e non vengono motivate. Non sono impugnabili.
+
+<sup>8</sup> Il SIC fornisce le informazioni al richiedente conformemente alla LPD appena viene meno l’interesse al mantenimento del segreto, ma al più tardi allo scadere della durata di conservazione dei dati, purché ciò non comporti un onere di lavoro eccessivo. Le persone di cui non sono stati trattati dati ne sono informate dal SIC entro tre anni dal ricevimento della loro domanda.
+
+<sup>9</sup> L’IFPDT può raccomandare che, a titolo eccezionale, il SIC fornisca immediatamente le informazioni richieste, se e nella misura in cui ciò non pregiudichi la sicurezza interna o esterna.
+
+[^art_18diritto-1]: Nuovo testo giusta il n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_18diritto-2]: RS 235.1
 
 ## Sezione 4: Controlli di sicurezza relativi alle persone
 
@@ -298,14 +486,14 @@ I Cantoni informano spontaneamente il SIC quando vengono a conoscenza di minacce
 
 <sup>2</sup> I Cantoni possono ugualmente introdurre un controllo di sicurezza per i loro agenti che cooperano direttamente a compiti della Confederazione secondo la presente legge. Essi possono richiedere la collaborazione del SIC.
 
-<sup>3</sup> Il controllo di sicurezza è effettuato prima dell’elezione alla carica o funzione o dell’attribuzione del mandato. La persona sottoposta al controllo deve essere consenziente; rimane salvo l’articolo 113 capoverso 1 lettera d della legge militare del 3 febbraio 1995[^art_19cerchia-3]. In casi speciali il Consiglio federale può prevedere la ripetizione periodica del controllo.[^art_19cerchia-4]
+<sup>3</sup> Il controllo di sicurezza è effettuato prima dell’elezione alla carica o funzione o dell’attribuzione del mandato; in caso di nomina da parte del Consiglio federale, prima che la persona sia proposta per la nomina o per l’elezione alla funzione. La persona sottoposta al controllo deve essere consenziente; è fatto salvo l’articolo 113 capoverso 1 lettera d della legge militare del 3 febbraio 1995[^art_19cerchia-3]. Il Consiglio federale può prevedere la ripetizione periodica del controllo.[^art_19cerchia-4]
 
 <sup>4</sup> Il Consiglio federale emana una lista degli uffici dell’Amministrazione federale e delle funzioni dell’esercito per i quali è necessario il controllo di sicurezza. I capi dei Dipartimenti e il cancelliere della Confederazione possono in casi eccezionali fare controllare le persone il cui ufficio o la cui funzione non figurano ancora nella lista, ma che rispondono alle esigenze secondo il capoverso 1.
 
 [^art_19cerchia-1]: Nuovo testo giusta il n. II 1 della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891; FF 2010 5293).
 [^art_19cerchia-2]: Nuovo testo giusta il n. II 1 della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891; FF 2010 5293).
 [^art_19cerchia-3]: RS 510.10
-[^art_19cerchia-4]: Nuovo testo giusta il n. 1 dell’all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011 (RU 2010 6015; FF 2009 5137).
+[^art_19cerchia-4]: Nuovo testo giusta il n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
 
 ### Art. 20 Contenuto del controllo di sicurezza <a id="art-20"></a>
 
@@ -315,26 +503,32 @@ I Cantoni informano spontaneamente il SIC quando vengono a conoscenza di minacce
 
 - a. tramite il SIC, dai registri degli organi federali e cantonali preposti alla sicurezza e al perseguimento penale nonché dal casellario giudiziale;
 - b. dai registri degli uffici cantonali d’esecuzione e fallimento nonché dai controlli degli abitanti;
-- c. su incarico del servizio specializzato (art. 21 cpv. 1), tramite inchieste condotte dalla polizia cantonale competente in merito alla persona soggetta al controllo;
-- d. tramite richiesta di informazioni relative a procedure penali in corso ai competenti organi incaricati del perseguimento penale;
+- c. [^art_20contenuto-1] su incarico delle autorità di controllo (art. 21 cpv. 1), tramite inchieste condotte dalla polizia cantonale competente in merito alla persona soggetta al controllo;
+- d. [^art_20contenuto-2] tramite richiesta, ai competenti organi incaricati del perseguimento penale, di informazioni concernenti procedimenti penali in corso, conclusi o abbandonati nonché dei relativi atti giudiziari e istruttori;
 - e. mediante interrogazione di terze persone, se l’interessato è consenziente;
 - f. mediante interrogazione personale dell’interessato.
 
+[^art_20contenuto-1]: Nuovo testo giusta il n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_20contenuto-2]: Nuovo testo giusta il n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+
 ### Art. 21 Esecuzione del controllo di sicurezza <a id="art-21"></a>
 
-<sup>1</sup> Il Consiglio federale designa un servizio specializzato che procede ai controlli di sicurezza in collaborazione con il SIC.
+<sup>1</sup> Il Consiglio federale designa le autorità di controllo che procedono ai controlli di sicurezza in collaborazione con il SIC. Le autorità di controllo non sono vincolate da istruzioni.[^art_21esecuzione-1]
 
-<sup>2</sup> Il servizio specializzato comunica alla persona controllata il risultato delle indagini e della valutazione del rischio per la sicurezza. La persona controllata può, entro dieci giorni, consultare i documenti del controllo e chiedere la rettificazione dei dati errati nonché, se si tratta di documenti della Confederazione, esigere la distruzione dei dati superati o l’apposizione di una nota di contestazione. Alla limitazione dell’informazione si applica l’articolo 9 della legge federale del 19 giugno 1992[^art_21esecuzione-1] sulla protezione dei dati.
+<sup>2</sup> L’autorità di controllo comunica alla persona controllata il risultato delle indagini e della valutazione del rischio per la sicurezza. La persona controllata può, entro dieci giorni, consultare i documenti del controllo e chiedere la rettificazione dei dati errati nonché, se si tratta di documenti della Confederazione, esigere la distruzione dei dati superati o l’apposizione di una nota di contestazione. Alla restrizione del diritto d’accesso si applica l’articolo 9 LPD[^art_21esecuzione-2].[^art_21esecuzione-3]
 
-<sup>3</sup> Se la dichiarazione di sicurezza non viene rilasciata o è vincolata a riserve, la persona interessata può ricorrere al Tribunale amministrativo federale.[^art_21esecuzione-2]
+<sup>3</sup> Se la dichiarazione di sicurezza non viene rilasciata o è vincolata a riserve, la persona interessata può ricorrere al Tribunale amministrativo federale.[^art_21esecuzione-4]
 
-<sup>4</sup> Il servizio specializzato sottopone per scritto la valutazione del rischio per la sicurezza all’autorità competente in merito alla nomina o al conferimento della funzione. L’autorità non è vincolata dalla valutazione fornita dal servizio specializzato. Il Consiglio federale disciplina le competenze in merito ai controlli giusta l’articolo 19 capoverso 1 lettera d.
+<sup>4</sup> L’autorità di controllo sottopone per scritto la valutazione del rischio per la sicurezza all’autorità decisionale competente per la nomina o il conferimento della funzione. L’autorità decisionale non è vincolata dalla valutazione fornita dall’autorità di controllo. Il Consiglio federale disciplina le competenze in merito ai controlli di sicurezza giusta l’articolo 19 capoverso 1 lettera d.[^art_21esecuzione-5]
 
-<sup>5</sup> Il Consiglio federale disciplina i dettagli del controllo di sicurezza, segnatamente i diritti di consultazione delle persone interessate e dell’autorità di nomina nonché la conservazione, l’ulteriore utilizzazione e la distruzione dei dati. …[^art_21esecuzione-3]
+<sup>5</sup> Il Consiglio federale disciplina i dettagli del controllo di sicurezza, segnatamente i diritti di consultazione delle persone interessate e dell’autorità di nomina nonché la conservazione, l’ulteriore utilizzazione e la distruzione dei dati. …[^art_21esecuzione-6]
 
-[^art_21esecuzione-1]: RS 235.1
-[^art_21esecuzione-2]: Nuovo testo giusta il n. II 1 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^art_21esecuzione-3]: Per. abrogato dal n. II 1 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^art_21esecuzione-1]: Nuovo testo giusta il n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_21esecuzione-2]: RS 235.1
+[^art_21esecuzione-3]: Nuovo testo giusta il n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_21esecuzione-4]: Nuovo testo giusta il n. II 1 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^art_21esecuzione-5]: Nuovo testo giusta il n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_21esecuzione-6]: Per. abrogato dal n. II 1 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 
 ## Sezione 5: Compiti relativi alla protezione di persone ed edifici
 
@@ -473,9 +667,20 @@ Il controllo parlamentare è assicurato dalla Delegazione delle Commissioni dell
 
 <sup>1</sup> Il Consiglio federale informa annualmente, o secondo necessità, l’Assemblea federale, i Cantoni e l’opinione pubblica sulla valutazione che fa dello stato della minaccia nonché sulle attività degli organi di sicurezza della Confederazione.
 
+<sup>1bis</sup> Il DDPS informa annualmente, o secondo necessità, il Consiglio federale e la Delegazione delle Commissioni della gestione in merito:
+
+- a. al numero di nuove identità fittizie create per i collaboratori del SIC o per gli organi di sicurezza dei Cantoni che operano su mandato del SIC e già impiegate;
+- b. al numero e allo scopo di impiego delle identità fittizie utilizzate dagli informatori del SIC.[^art_27rapporti-1]
+
+<sup>1ter</sup> Il Consiglio federale informa annualmente, o secondo necessità, la Delegazione delle Commissioni della gestione in merito ai divieti di svolgere un’attività e ai risultati della verifica periodica di cui all’articolo 9 capoverso 2.[^art_27rapporti-2][^art_27rapporti-3]
+
 <sup>2</sup> Il DDPS informa i governi cantonali sull’evoluzione della minaccia.
 
 <sup>3</sup> Il SIC informa costantemente i direttori dei dipartimenti cantonali di polizia e gli organi di sicurezza sulle misure prese o previste in virtù della presente legge.
+
+[^art_27rapporti-1]: Introdotto dal n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_27rapporti-2]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^art_27rapporti-3]: Introdotto dal n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
 
 ### Art. 28 Prestazioni finanziarie ai Cantoni <a id="art-28"></a>
 
