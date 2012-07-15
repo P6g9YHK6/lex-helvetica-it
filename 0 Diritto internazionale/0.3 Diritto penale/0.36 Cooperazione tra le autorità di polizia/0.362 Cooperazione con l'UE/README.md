@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 59](https://img.shields.io/badge/Atti-59-A3261F)
+![Atti: 60](https://img.shields.io/badge/Atti-60-A3261F)
 
 ## Atti
 
@@ -67,3 +67,4 @@
 | [0.362.380.049](0.362.380.049%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 16 maggio 2011 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) n. 493/2011 che modifica il regolamento (CE) n. 377/2004 relativo alla creazione di una rete di funzionari di collegamento incaricati dell'immigrazione (Sviluppo dell'acquis di Schengen) |  | 2011-05-16 | 2011-05-16 ([RU 2011 2341](https://fedlex.data.admin.ch/eli/oc/2011/328)) |
 | [0.362.380.050](0.362.380.050%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 13 dicembre 2011 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) n. 1168/2011 recante modifica del regolamento (CE) n. 2007/2004 che istituisce FRONTEX (Sviluppo dell'acquis di Schengen) |  | 2011-12-13 | 2011-12-13 ([RU 2012 905](https://fedlex.data.admin.ch/eli/oc/2012/148)) |
 | [0.362.380.051](0.362.380.051%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 24 maggio 2012 tra la Svizzera e l'Unione europea concernente il recepimento della decisione di esecuzione C(2012) 2505 definitivo che determina il secondo gruppo di regioni per l'inizio delle attività del sistema d'informazione visti (VIS) (Sviluppo dell'acquis di Schengen) |  | 2012-05-24 | 2012-05-24 ([RU 2012 3261](https://fedlex.data.admin.ch/eli/oc/2012/376)) |
+| [0.362.380.052](0.362.380.052%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 16 luglio 2012 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) n. 154/2012 recante modifica del regolamento (CE) n. 810/2009 che istituisce un codice comunitario dei visti (codice dei visti) (Sviluppo dell'acquis di Schengen) |  | 2012-07-16 | 2012-07-16 ([RU 2012 4097](https://fedlex.data.admin.ch/eli/oc/2012/476)) |
