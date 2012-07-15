@@ -3,8 +3,8 @@ sr: "121"
 title: "Legge federale del 3 ottobre 2008 sul servizio informazioni civile (LSIC)"
 short: "LSIC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/809"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2009/809/20100101/it"
-version_date: "2010-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2009/809/20120716/it"
+version_date: "2012-07-16"
 type: "Legge federale"
 adopted: "2008-10-03"
 in_force_since: "2010-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LSIC)
 
-del 3 ottobre 2008 (Stato 1° gennaio 2010)
+del 3 ottobre 2008 (Stato 16  luglio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -78,9 +78,15 @@ Le disposizioni della LMSI[^art_6-1] sono applicabili al trattamento e alla tras
 
 [^art_6-1]: RS 120 
 
-### Art. 7 Protezione delle fonti <a id="art-7"></a>
+### Art. 7 Protezione delle fonti, indennità e ricompense[^art_7-1] <a id="art-7"></a>
 
-Il Consiglio federale disciplina la protezione delle fonti tenendo conto delle esigenze di protezione delle singole fonti. Vanno in ogni caso protette le persone che sono esposte a pericolo a causa della loro attività informativa sull’estero.
+<sup>1</sup> Il Consiglio federale disciplina la protezione delle fonti tenendo conto delle esigenze di protezione delle singole fonti. Vanno in ogni caso protette le persone che sono esposte a pericolo a causa della loro attività informativa sull’estero.
+
+<sup>2</sup> Alle indennità e ricompense versate agli informatori per la raccolta di informazioni di cui all’articolo 1 lettera a si applica l’articolo 14a capoversi 2 e 3 LMSI[^art_7-2].[^art_7-3]
+
+[^art_7-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923). 
+[^art_7-2]: RS 120 
+[^art_7-3]: Introdotto dal n. 1 dell’all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923). 
 
 ### Art. 8 Controllo <a id="art-8"></a>
 
@@ -102,32 +108,6 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 Le leggi federali qui appresso sono modificate come segue:
 
-### 1. Legge federale del 21 marzo 1997[^1_legge_federale_del_21_marzo_19978_sull-1]sulle misure per la salvaguardia
+…[^modifica_del_diritto_vigente-1]
 
-[^1_legge_federale_del_21_marzo_19978_sull-1]: RS 120 
-
-## della sicurezza interna
-
-Sostituzione di un’espressione
-
-…
-
-Art. 5 cpv. 2 e 3
-
-…
-
-Art. 7 cpv. 1
-
-…
-
-Art. 17 cpv. 7
-
-Abrogato
-
-### 2. Legge militare del 3 febbraio 1995[^2_legge_militare_del_3_febbraio_19959-1]
-
-Art. 99 cpv. 1, 2<sup>bis</sup>, 3 lett. c, 4 e 5
-
-…
-
-[^2_legge_militare_del_3_febbraio_19959-1]: RS 510.10 
+[^modifica_del_diritto_vigente-1]: Le mod. possono essere consultate alla RU 2009 6565. 
