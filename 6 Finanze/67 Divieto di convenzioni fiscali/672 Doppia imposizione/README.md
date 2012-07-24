@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 41](https://img.shields.io/badge/Atti-41-A3261F)
+![Atti: 42](https://img.shields.io/badge/Atti-42-A3261F)
 
 ## Atti
 
@@ -24,6 +24,7 @@
 | [672.923.2](672.923.2%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20il%20Canada%20per%20evitare%E2%80%A6.md) | Decreto federale del 17 giugno 2011 che approva un Protocollo che modifica la Convenzione tra la Svizzera e il Canada per evitare le doppie imposizioni |  | 2011-12-16 | 2011-12-16 ([RU 2012 415](https://fedlex.data.admin.ch/eli/oc/2012/46)) |
 | [672.924.51](672.924.51%20Ordinanza%20concernente%20la%20Convenzione%20di%20doppia%20imposizione%20con%20il%20Cile.md) | Ordinanza del 29 ottobre 2008 concernente la Convenzione di doppia imposizione tra la Svizzera e il Cile |  | 2010-05-05 | 2010-05-05 ([RU 2010 2213](https://fedlex.data.admin.ch/eli/oc/2010/314)) |
 | [672.926.31](672.926.31%20Ordinanza%20concernente%20la%20Convenzione%20di%20doppia%20imposizione%20con%20la%20Colombia.md) | Ordinanza del 21 maggio 2008 concernente la Convenzione di doppia imposizione tra la Svizzera e la Colombia |  | 2011-09-11 | 2011-09-11 ([RU 2011 3899](https://fedlex.data.admin.ch/eli/oc/2011/552)) |
+| [672.928.1](672.928.1%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20la%20Repubblica%20di%20Corea%E2%80%A6.md) | Decreto federale del 16 marzo 2012 che approva un Protocollo che modifica la Convenzione tra la Svizzera e la Repubblica di Corea per evitare le doppie imposizioni |  | 2012-07-25 | 2012-07-25 ([RU 2012 4067](https://fedlex.data.admin.ch/eli/oc/2012/467)) |
 | [672.931.4](672.931.4%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20la%20Danimarca%20intesa%20ad%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un Protocollo che modifica la Convenzione tra la Svizzera e la Danimarca intesa ad evitare la doppia imposizione |  | 2010-11-22 | 2010-11-22 ([RU 2010 5937](https://fedlex.data.admin.ch/eli/oc/2010/850)) |
 | [672.931.40](672.931.40%20Decreto%20federale%20che%20completa%20la%20Convenzione%20con%20la%20Danimarca%20per%20evitare%20la%20doppia%20imposizione.md) | Decreto federale del 23 dicembre 2011 che completa la Convenzione tra la Svizzera e la Danimarca per evitare la doppia imposizione |  | 2010-11-22 | 2010-11-22 ([RU 2012 6529](https://fedlex.data.admin.ch/eli/oc/2012/779)) |
 | [672.931.41](672.931.41%20Ordinanza%20sulla%20convenzione%20di%20doppia%20imposizione%20con%E2%80%A6%20%28Imposta%20sul%20reddito%20e%20sulla%20sostanza%29.md) | Ordinanza del 18 dicembre 1974 sulla convenzione di doppia imposizione tra la Svizzera e la Danimarca (Imposta sul reddito e sulla sostanza) |  | 1975-01-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
