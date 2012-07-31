@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [170.050](170.050%20Legge%20sulla%20responsabilit%C3%A0%20dello%20Stato%20%28LRS%29.md) | Legge sulla responsabilità dello Stato | LRS | 2005-05-01 | 2011-01-01 ([GR 2010-045](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2269/pdf_file)) |
-| [170.100](170.100%20Legge%20sul%20Gran%20Consiglio%20%28LGC%29.md) | Legge sul Gran Consiglio | LGC | 2006-06-01 | 2008-01-01 |
+| [170.100](170.100%20Legge%20sul%20Gran%20Consiglio%20%28LGC%29.md) | Legge sul Gran Consiglio | LGC | 2006-06-01 | 2012-08-01 ([GR 2012-017](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2578/pdf_file)) |
 | [170.140](170.140%20Regolamento%20organico%20del%20Gran%20Consiglio%20%28ROGC%29.md) | Regolamento organico del Gran Consiglio | ROGC | 2006-06-01 | 2011-01-01 ([GR 2010-055](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2302/pdf_file)) |
 | [170.300](170.300%20Legge%20sull%27organizzazione%20del%20Governo%20e%20dell%27Amministrazione%20%28LCOGA%29.md) | Legge sull'organizzazione del Governo e dell'Amministrazione | LCOGA | 2007-01-01 | 2011-01-01 ([GR 2010-047](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2275/pdf_file)) |
 | [170.310](170.310%20Ordinanza%20sull%27organizzazione%20del%20Governo%20e%20dell%27Amministrazione%20%28OOGA%29.md) | Ordinanza sull'organizzazione del Governo e dell'Amministrazione | OOGA | 2007-01-01 | 2011-08-01 ([GR 2011-035](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2452/pdf_file)) |
