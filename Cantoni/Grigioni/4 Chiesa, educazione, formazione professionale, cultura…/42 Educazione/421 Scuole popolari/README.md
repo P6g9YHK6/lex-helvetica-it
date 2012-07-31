@@ -27,5 +27,5 @@
 | [421.400](421.400%20Ordinanza%20sulle%20ispezioni%20scolastiche%20nel%20Cantone%20dei%20Grigioni.md) | Ordinanza sulle ispezioni scolastiche nel Cantone dei Grigioni |  | 2004-08-01 | 2009-01-01 |
 | [421.600](421.600%20Ordinanza%20sulle%20prestazioni%20assicurative%20per%20scolare%20e%20scolari%20e%20per%20il%20personale%20insegnante.md) | Ordinanza sulle prestazioni assicurative per scolare e scolari e per il personale insegnante |  | 2001-08-01 | 2001-08-01 |
 | [421.800](421.800%20Ordinanza%20sul%20servizio%20medico%20scolastico.md) | Ordinanza sul servizio medico scolastico |  | 2005-08-01 | 2007-01-01 |
-| [421.850](421.850%20Ordinanza%20sul%20servizio%20dentistico%20scolastico.md) | Ordinanza sul servizio dentistico scolastico |  | 2002-05-21 | 2007-08-01 |
+| [421.850](421.850%20Ordinanza%20sul%20servizio%20dentistico%20scolastico.md) | Ordinanza sul servizio dentistico scolastico |  | 2002-05-21 | 2012-08-01 ([GR 2012-013](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2551/pdf_file)) |
 | [421.900](421.900%20Ordinanza%20sul%20promovimento%20linguistico%20di%20bambini%20alloglotti%20nelle%20scuole%20dell%27infanzia%20e%20nelle%E2%80%A6.md) | Ordinanza sul promovimento linguistico di bambini alloglotti nelle scuole dell'infanzia e nelle scuole popolari del Cantone dei Grigioni |  | 2001-04-24 | 2009-08-01 |
