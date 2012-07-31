@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [631.0](631.0%20Legge%20sulle%20dogane%20%28LD%29.md) | Legge del 18 marzo 2005 sulle dogane (LD) | LD | 2007-05-01 | 2012-01-01 ([RU 2011 5891](https://fedlex.data.admin.ch/eli/oc/2011/816)) |
 | [631.01](631.01%20Ordinanza%20sulle%20dogane%20%28OD%29.md) | Ordinanza del 1° novembre 2006 sulle dogane (OD) | OD | 2007-05-01 | 2012-08-01 ([RU 2012 3837](https://fedlex.data.admin.ch/eli/oc/2012/447)) |
-| [631.011](631.011%20Ordinanza%20del%20DFF%20sulle%20dogane%20%28OD-DFF%29.md) | Ordinanza del DFF del 4 aprile 2007 sulle dogane (OD-DFF) | OD-DFF | 2007-05-01 | 2011-04-01 ([RU 2011 1073](https://fedlex.data.admin.ch/eli/oc/2011/159)) |
+| [631.011](631.011%20Ordinanza%20del%20DFF%20sulle%20dogane%20%28OD-DFF%29.md) | Ordinanza del DFF del 4 aprile 2007 sulle dogane (OD-DFF) | OD-DFF | 2007-05-01 | 2012-08-01 ([RU 2012 3845](https://fedlex.data.admin.ch/eli/oc/2012/448)) |
 | [631.012](631.012%20Ordinanza%20del%20DFF%20sulle%20agevolazioni%20doganali%20per%20le%20merci%20in%20base%20allo%20scopo%20d%27impiego%20%28Ordinanza%E2%80%A6.md) | Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo) | OADo | 2007-05-01 | 2012-07-01 ([RU 2012 3779](https://fedlex.data.admin.ch/eli/oc/2012/434)) |
 | [631.013](631.013%20Ordinanza%20dell%E2%80%99AFD%20sulle%20dogane%20%28OD-AFD%29.md) | Ordinanza dell’AFD sulle dogane (OD-AFD) | OD-AFD | 2007-05-01 | 2012-01-01 |
 | [631.016](631.016%20Ordinanza%20del%20DFF%20concernente%20il%20traffico%20di%20perfezionamento.md) | Ordinanza del DFF del 4 aprile 2007 concernente il traffico di perfezionamento |  | 2007-05-01 | 2012-03-01 ([RU 2012 787](https://fedlex.data.admin.ch/eli/oc/2012/117)) |
