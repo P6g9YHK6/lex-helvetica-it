@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 45](https://img.shields.io/badge/Atti-45-A3261F)
+![Atti: 46](https://img.shields.io/badge/Atti-46-A3261F)
 
 ## Atti
 
@@ -50,6 +50,7 @@
 | [672.965.6](672.965.6%20Decreto%20federale%20che%20approva%20una%20Convenzione%20con%20il%20Qatar%20per%20evitare%20le%20doppie%20imposizioni.md) | Decreto federale del 18 giugno 2010 che approva una Convenzione tra la Svizzera e il Qatar per evitare le doppie imposizioni |  | 2010-12-15 | 2010-12-15 ([RU 2011 61](https://fedlex.data.admin.ch/eli/oc/2011/13)) |
 | [672.966.3](672.966.3%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20la%20Romania%20per%20evitare%E2%80%A6.md) | Decreto federale del 16 marzo 2012 che approva un Protocollo che modifica la Convenzione tra la Svizzera e la Romania per evitare le doppie imposizioni |  | 2012-07-06 | 2012-07-06 ([RU 2012 4131](https://fedlex.data.admin.ch/eli/oc/2012/482)) |
 | [672.968.9](672.968.9%20Decreto%20federale%20che%20approva%20una%20Convenzione%20con%20Singapore%20per%20evitare%20le%20doppie%20imposizioni.md) | Decreto federale del 16 marzo 2012 che approva una Convenzione tra la Svizzera e Singapore per evitare le doppie imposizioni |  | 2012-08-01 | 2012-08-01 ([RU 2012 4507](https://fedlex.data.admin.ch/eli/oc/2012/534)) |
+| [672.969.0](672.969.0%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20la%20Slovacchia%20per%20evitare%E2%80%A6.md) | Decreto federale del 16 marzo 2012 che approva un Protocollo che modifica la Convenzione tra la Svizzera e la Slovacchia per evitare le doppie imposizioni |  | 2012-08-08 | 2012-08-08 ([RU 2012 4225](https://fedlex.data.admin.ch/eli/oc/2012/503)) |
 | [672.971.4](672.971.4%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20la%20Svezia%20per%20evitare%E2%80%A6.md) | Decreto federale del 16 marzo 2012 che approva un Protocollo che modifica la Convenzione tra la Svizzera e la Svezia per evitare la doppia imposizione |  | 2012-08-05 | 2012-08-05 ([RU 2012 4153](https://fedlex.data.admin.ch/eli/oc/2012/487)) |
 | [672.976.3](672.976.3%20Decreto%20federale%20che%20approva%20la%20Convenzione%20con%20la%20Turchia%20per%20evitare%20la%20doppia%20imposizione.md) | Decreto federale del 17 giugno 2011 che approva la Convenzione tra la Svizzera e la Turchia per evitare la doppia imposizione |  | 2012-02-08 | 2012-02-08 ([RU 2012 1249](https://fedlex.data.admin.ch/eli/oc/2012/184)) |
 | [672.977.6](672.977.6%20Decreto%20federale%20che%20approva%20la%20Convenzione%20con%20l%27Uruguay%20per%20evitare%20le%20doppie%20imposizioni.md) | Decreto federale del 17 giugno 2011 che approva la Convenzione tra la Svizzera e l'Uruguay per evitare le doppie imposizioni |  | 2011-12-28 | 2011-12-28 ([RU 2012 645](https://fedlex.data.admin.ch/eli/oc/2012/99)) |
