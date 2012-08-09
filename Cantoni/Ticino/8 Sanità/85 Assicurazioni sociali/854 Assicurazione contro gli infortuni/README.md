@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [854.100](854.100%20Legge%20sull%27assicurazione%20contro%20gli%20infortuni.md) | Legge sull'assicurazione contro gli infortuni |  | 2004-11-12 | 2011-01-01 |
+| [854.100](854.100%20Legge%20sull%E2%80%99assicurazione%20contro%20gli%20infortuni.md) | Legge sull’assicurazione contro gli infortuni |  | 2004-11-12 | 2012-08-10 |
