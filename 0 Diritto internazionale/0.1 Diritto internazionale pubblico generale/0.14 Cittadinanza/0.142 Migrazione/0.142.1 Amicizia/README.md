@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 193](https://img.shields.io/badge/Atti-193-A3261F)
+![Atti: 194](https://img.shields.io/badge/Atti-194-A3261F)
 
 ## Settori
 
@@ -54,6 +54,7 @@
 | [0.142.111.723](0.142.111.723%20Scambio%20di%20lettere%20con%20il%20Belgio%20relativo%20al%20permesso%20di%20domicilio%20accordato%20ai%20cittadini%E2%80%A6%20%281935%29.md) | Scambio di lettere del 30 marzo 1935 tra la Svizzera e il Belgio relativo al permesso di domicilio accordato ai cittadini dei due Stati dopo 5 anni di residenza regolare e ininterrotta sul territorio dell'altro Stato |  | 1935-03-30 | 1935-03-30 ([RU 1983 1080](https://fedlex.data.admin.ch/eli/oc/1983/1080_1080_1080)) |
 | [0.142.111.727](0.142.111.727%20Accordo%20con%20il%20Belgio%20sull%27ammissione%20di%20stagisti%20%281935%29.md) | Accordo del 30 marzo 1935 tra la Svizzera e il Belgio sull'ammissione di stagisti |  | 1935-03-30 | 1935-03-30 ([RU 1985 1640](https://fedlex.data.admin.ch/eli/oc/1985/1640_1640_1640)) |
 | [0.142.111.729](0.142.111.729%20Accordo%20con%20gli%20Stati%20del%20Benelux%20%28il%20Regno%20del%20Belgio%2C%20il%20Granducato%20di%20Lussemburgo%E2%80%A6%20%28con%20Prot.%20e%20all.%29.md) | Accordo del 12 dicembre 2003 tra la Confederazione Svizzera e gli Stati del Benelux (il Regno del Belgio, il Granducato di Lussemburgo e il Regno dei Paesi Bassi) sulla riammissione delle persone in situazione irregolare (con Prot. e all.) |  | 2007-03-01 | 2007-03-01 ([RU 2007 1877](https://fedlex.data.admin.ch/eli/oc/2007/270)) |
+| [0.142.111.742](0.142.111.742%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Benin%20sulla%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%282010%29.md) | Accordo del 22 ottobre 2010 tra il Consiglio federale svizzero e il Governo della Repubblica del Benin sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico o di servizio |  | 2012-08-11 | 2012-08-11 ([RU 2012 4189](https://fedlex.data.admin.ch/eli/oc/2012/495)) |
 | [0.142.111.912](0.142.111.912%20Accordo%20con%20la%20Bosnia%20e%20Erzegovina%20sulla%20facilitazione%20del%20rilascio%20di%20visti%20%282008%29.md) | Accordo del 3 novembre 2008 tra la Svizzera e la Bosnia e Erzegovina sulla facilitazione del rilascio di visti |  | 2009-07-01 | 2009-07-01 ([RU 2009 3595](https://fedlex.data.admin.ch/eli/oc/2009/451)) |
 | [0.142.111.919](0.142.111.919%20Accordo%20con%20la%20Bosnia%20e%20Erzegovina%20sulla%20riammissione%20delle%E2%80%A6%20%28con%20Protocollo%20d%27applicazione%20e%20all.%29.md) | Accordo del 3 novembre 2008 tra la Svizzera e la Bosnia e Erzegovina sulla riammissione delle persone in posizione irregolare (con Protocollo d'applicazione e all.) |  | 2009-07-01 | 2009-07-01 ([RU 2009 3607](https://fedlex.data.admin.ch/eli/oc/2009/452)) |
 | [0.142.112.142](0.142.112.142%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Bulgaria%20concernente%20la%20soppressione%20reciproca%E2%80%A6%20%282003%29.md) | Accordo del 30 ottobre 2003 tra il Consiglio federale svizzero e il Governo della Repubblica di Bulgaria concernente la soppressione reciproca dell'obbligo del visto (con allegato) |  | 2003-11-29 | 2003-11-29 ([RU 2004 757](https://fedlex.data.admin.ch/eli/oc/2004/78)) |
