@@ -2,13 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [11.3.1.2.1](11.3.1.2.1%20Decreto%20esecutivo%20di%20applicazione%20del%20decreto%20legislativo%20concernente%20lo%20stanziamento%20di%20un%20credito%E2%80%A6.md) | Decreto esecutivo di applicazione del decreto legislativo concernente lo stanziamento di un credito quadro di fr. 19’500’000.-- per attuare misure di politica regionale cantonale complementari alla politica regionale della Confederazione per il quadriennio 2008-2011 |  | 2010-04-23 | 2010-04-23 |
 | [11.3.1.3](11.3.1.3%20Decreto%20legislativo%20concernente%20lo%20stanziamento%20di%20un%20credito%20complessivo%20di%20fr.%201%E2%80%99617%E2%80%99000.%E2%80%93%20quale%E2%80%A6.md) | Decreto legislativo concernente lo stanziamento di un credito complessivo di fr. 1’617’000.– quale contributo a fondo perso a parziale copertura dei costi di manutenzione ordinaria degli impianti di risalita di Carì, Bosco Gurin, Campo Blenio e Nara per le stagioni invernali dal 2014/2015 al 2016/2017 |  | 2009-07-01 | 2009-07-01 |
 | [11.3.1.3.1](11.3.1.3.1%20Decreto%20esecutivo%20concernente%20lo%20stanziamento%20di%20un%20credito%20complessivo%20di%20fr.%201%E2%80%99617%E2%80%99000.%E2%80%93%20quale%E2%80%A6.md) | Decreto esecutivo concernente lo stanziamento di un credito complessivo di fr. 1’617’000.– quale contributo a fondo perso a parziale copertura dei costi di manutenzione ordinaria degli impianti di risalita di Carì, B osco Gurin, Campo Blenio e Nara per le stagioni invernali dal 2014/15 al 2016/17 |  | 2009-11-27 | 2011-05-13 |
 | [11.3.3.3](11.3.3.3%20Legge%20sull%27%20artigianato.md) | Legge sull' artigianato |  | 1986-05-16 | 1986-05-16 |
