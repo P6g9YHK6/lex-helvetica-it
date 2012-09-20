@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [178.200](178.200%20Legge%20sulla%20tariffa%20giudiziaria%20%28LTG%29.md) | Legge sulla tariffa giudiziaria | LTG | 2003-01-01 | 2012-08-10 |
 | [178.300](178.300%20Legge%20sull%E2%80%99assistenza%20giudiziaria%20e%20sul%20patrocinio%20d%E2%80%99ufficio%20%28LAG%29.md) | Legge sull’assistenza giudiziaria e sul patrocinio d’ufficio | LAG | 2002-07-30 | 2011-01-01 |
 | [178.310](178.310%20Regolamento%20sulla%20tariffa%20per%20i%20casi%20di%20patrocinio%20d%E2%80%99ufficio%20e%20di%20assistenza%20giudiziaria%E2%80%A6.md) | Regolamento sulla tariffa per i casi di patrocinio d’ufficio e di assistenza giudiziaria e per la fissazione delle ripetibili |  | 2008-01-01 | 2011-01-01 |
+| [178.320](178.320%20Regolamento%20di%20applicazione%20della%20legge%20sulla%20tariffa%20giudiziaria%20e%20della%20legge%20sull%E2%80%99assistenza%E2%80%A6.md) | Regolamento di applicazione della legge sulla tariffa giudiziaria e della legge sull’assistenza giudiziaria e sul patrocinio d’ufficio |  | 2012-09-21 | 2012-09-21 |
