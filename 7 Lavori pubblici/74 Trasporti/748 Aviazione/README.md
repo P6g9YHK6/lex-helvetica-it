@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [748.0](748.0%20Legge%20federale%20sulla%20navigazione%20aerea%20%28LNA%29.md) | Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA) | LNA | 1950-06-15 | 2012-06-01 ([RU 2012 2751](https://fedlex.data.admin.ch/eli/oc/2012/327)) |
+| [748.0](748.0%20Legge%20federale%20sulla%20navigazione%20aerea%20%28LNA%29.md) | Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA) | LNA | 1950-06-15 | 2012-10-01 ([RU 2012 4993](https://fedlex.data.admin.ch/eli/oc/2012/585)) |
 | [748.01](748.01%20Ordinanza%20sulla%20navigazione%20aerea%20%28ONA%29.md) | Ordinanza del 14 novembre 1973 sulla navigazione aerea (ONA) | ONA | 1974-01-01 | 2011-04-01 ([RU 2011 1139](https://fedlex.data.admin.ch/eli/oc/2011/166)) |
 | [748.111.1](748.111.1%20Ordinanza%20concernente%20la%20salvaguardia%20della%20sovranit%C3%A0%20sullo%20spazio%20aereo%20%28OSS%29.md) | Ordinanza del 23 marzo 2005 concernente la salvaguardia della sovranità sullo spazio aereo (OSS) | OSS | 2005-05-01 | 2005-05-01 ([RU 2005 1757](https://fedlex.data.admin.ch/eli/oc/2005/284)) |
 | [748.111.2](748.111.2%20Ordinanza%20sui%20voli%20di%20collaudo%20nell%27ambito%20del%20progetto%20%C2%ABSolar%20Impulse%C2%BB.md) | Ordinanza del 17 febbraio 2010 sui voli di collaudo nell'ambito del progetto «Solar Impulse» |  | 2010-04-01 | 2010-04-01 ([RU 2010 723](https://fedlex.data.admin.ch/eli/oc/2010/112)) |
