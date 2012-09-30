@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [0.916.111.311](0.916.111.311%20Accordo%20internazionale%20sui%20cereali%20del%201995%20%281994%29.md) | Accordo internazionale sui cereali del 1995 |  | 1995-07-01 | 2012-07-01 ([RU 2012 7485](https://fedlex.data.admin.ch/eli/oc/2012/898)) |
 | [0.916.113.1](0.916.113.1%20Accordo%20internazionale%20sullo%20zucchero%20del%201992%20%28con%20All.%29.md) | Accordo internazionale sullo zucchero del 1992, del 20 marzo 1992 (con All.) |  | 1993-01-20 | 2009-06-08 ([RU 2009 3435](https://fedlex.data.admin.ch/eli/oc/2009/418)) |
 | [0.916.117.1](0.916.117.1%20Accordo%20internazionale%20del%202007%20sul%20caff%C3%A8%20%28con%20all.%20e%20Risoluzione%29.md) | Accordo internazionale del 2007 sul caffè del 28 settembre 2007 (con all. e Risoluzione) |  | 2011-02-02 | 2011-02-02 ([RU 2011 4421](https://fedlex.data.admin.ch/eli/oc/2011/608)) |
+| [0.916.118.1](0.916.118.1%20Accordo%20internazionale%20del%202010%20sul%20cacao%20%282010%29.md) | Accordo internazionale del 2010 sul cacao del 25 giugno 2010 (con allegati) |  | 2012-10-01 | 2012-10-01 ([RU 2012 5859](https://fedlex.data.admin.ch/eli/oc/2012/690)) |
 | [0.916.148](0.916.148%20Accordo%20che%20istituisce%20l%27Organizzazione%20internazionale%20della%20vigna%20e%20del%20vino%20%28con%20all.%29.md) | Accordo del 3 aprile 2001 che istituisce l'Organizzazione internazionale della vigna e del vino (con all.) |  | 2004-01-01 | 2008-05-02 ([RU 2008 4021](https://fedlex.data.admin.ch/eli/oc/2008/544)) |
 | [0.916.20](0.916.20%20Convenzione%20internazionale%20per%20la%20protezione%20dei%20vegetali%20%28con%20all.%29.md) | Convenzione internazionale del 6 dicembre 1951 per la protezione dei vegetali (con all.) |  | 1996-09-26 | 2011-05-03 ([RU 2011 2303](https://fedlex.data.admin.ch/eli/oc/2011/322)) |
 | [0.916.202](0.916.202%20Convenzione%20per%20l%27istituzione%20dell%27Organizzazione%20europea%20e%20mediterranea%20per%20la%20protezione%E2%80%A6%20%28con%20all.%29.md) | Convenzione del 18 aprile 1951 per l'istituzione dell'Organizzazione europea e mediterranea per la protezione delle piante (con all.) |  | 1951-04-18 | 2011-03-02 ([RU 2011 1239](https://fedlex.data.admin.ch/eli/oc/2011/183)) |
