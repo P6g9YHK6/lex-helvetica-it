@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [415.011.2](415.011.2%20Ordinanza%20dell%27UFSPO%20concernente%20%C2%ABGiovent%C3%B9%20e%20Sport%C2%BB%20%28O-G%2BS-UFSPO%29.md) | Ordinanza dell'UFSPO del 12 luglio 2012 concernente «Gioventù e Sport» (O-G+S-UFSPO) | O-G+S-UFSPO | 2012-10-01 | 2012-10-01 ([RU 2012 4035](https://fedlex.data.admin.ch/eli/oc/2012/463)) |
 | [415.012](415.012%20Ordinanza%20del%20DDPS%20sulla%20Scuola%20universitaria%20federale%20dello%20sport%E2%80%A6%20%28Ordinanza%20SUFSM%2C%20O-SUFSM%29.md) | Ordinanza del DDPS del 3 agosto 2012 sulla Scuola universitaria federale dello sport di Macolin (Ordinanza SUFSM, O-SUFSM) | O-SUFSM | 2012-10-01 | 2012-10-01 ([RU 2012 4623](https://fedlex.data.admin.ch/eli/oc/2012/566)) |
 | [415.051.1](415.051.1%20Ordinanza%20sulla%20banca%20dati%20nazionale%20per%20lo%20sport%20%28OBDNS%29.md) | Ordinanza del 30 ottobre 2002 sulla banca dati nazionale per lo sport (OBDNS) | OBDNS | 2003-01-01 | 2003-01-01 ([RU 2002 4023](https://fedlex.data.admin.ch/eli/oc/2002/643)) |
+| [415.1](415.1%20Legge%20federale%20sui%20sistemi%20d%27informazione%20della%20Confederazione%20nel%20campo%20dello%20sport%20%28LSISpo%29.md) | Legge federale del 17 giugno 2011 sui sistemi d'informazione della Confederazione nel campo dello sport (LSISpo) | LSISpo | 2012-10-01 | 2012-10-01 ([RU 2012 4639](https://fedlex.data.admin.ch/eli/oc/2012/567)) |
