@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -13,5 +13,6 @@
 | [415.011](415.011%20Ordinanza%20del%20DDPS%20su%20programmi%20e%20progetti%20per%20la%20promozione%20dello%20sport%20%28OPPSpo%29.md) | Ordinanza del DDPS del 25 maggio 2012 su programmi e progetti per la promozione dello sport (OPPSpo) | OPPSpo | 2012-10-01 | 2012-10-01 ([RU 2012 3999](https://fedlex.data.admin.ch/eli/oc/2012/462)) |
 | [415.011.2](415.011.2%20Ordinanza%20dell%27UFSPO%20concernente%20%C2%ABGiovent%C3%B9%20e%20Sport%C2%BB%20%28O-G%2BS-UFSPO%29.md) | Ordinanza dell'UFSPO del 12 luglio 2012 concernente «Gioventù e Sport» (O-G+S-UFSPO) | O-G+S-UFSPO | 2012-10-01 | 2012-10-01 ([RU 2012 4035](https://fedlex.data.admin.ch/eli/oc/2012/463)) |
 | [415.012](415.012%20Ordinanza%20del%20DDPS%20sulla%20Scuola%20universitaria%20federale%20dello%20sport%E2%80%A6%20%28Ordinanza%20SUFSM%2C%20O-SUFSM%29.md) | Ordinanza del DDPS del 3 agosto 2012 sulla Scuola universitaria federale dello sport di Macolin (Ordinanza SUFSM, O-SUFSM) | O-SUFSM | 2012-10-01 | 2012-10-01 ([RU 2012 4623](https://fedlex.data.admin.ch/eli/oc/2012/566)) |
+| [415.013](415.013%20Ordinanza%20del%20DDPS%20sugli%20emolumenti%20dell%27Ufficio%20federale%20dello%20sport%20%28OEm%20UFSPO%29.md) | Ordinanza del DDPS del 14 settembre 2012 sugli emolumenti dell'Ufficio federale dello sport (OEm UFSPO) | OEm UFSPO | 2012-10-01 | 2012-10-01 ([RU 2012 4901](https://fedlex.data.admin.ch/eli/oc/2012/583)) |
 | [415.1](415.1%20Legge%20federale%20sui%20sistemi%20d%27informazione%20della%20Confederazione%20nel%20campo%20dello%20sport%20%28LSISpo%29.md) | Legge federale del 17 giugno 2011 sui sistemi d'informazione della Confederazione nel campo dello sport (LSISpo) | LSISpo | 2012-10-01 | 2012-10-01 ([RU 2012 4639](https://fedlex.data.admin.ch/eli/oc/2012/567)) |
 | [415.11](415.11%20Ordinanza%20sui%20sistemi%20d%27informazione%20della%20Confederazione%20nel%20campo%20dello%20sport%20%28OSISpo%29.md) | Ordinanza del 5 settembre 2012 sui sistemi d'informazione della Confederazione nel campo dello sport (OSISpo) | OSISpo | 2012-10-01 | 2012-10-01 ([RU 2012 4645](https://fedlex.data.admin.ch/eli/oc/2012/568)) |
