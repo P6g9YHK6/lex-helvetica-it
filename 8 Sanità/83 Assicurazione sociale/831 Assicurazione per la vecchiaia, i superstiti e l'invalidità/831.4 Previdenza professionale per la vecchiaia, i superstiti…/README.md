@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [831.40](831.40%20Legge%20federale%20sulla%20previdenza%20professionale%20per%20la%20vecchiaia%2C%20i%20superstiti%20e%20l%27invalidit%C3%A0%20%28LPP%29.md) | Legge federale del 25 giugno 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (LPP) | LPP | 1985-01-01 | 2012-07-16 ([RU 2012 3745](https://fedlex.data.admin.ch/eli/oc/2012/428)) |
 | [831.403.2](831.403.2%20Ordinanza%20sulle%20fondazioni%20d%27investimento%20%28OFond%29.md) | Ordinanza del 22 giugno 2011 sulle fondazioni d'investimento (OFond) | OFond | 2012-01-01 | 2012-01-01 ([RU 2011 3407](https://fedlex.data.admin.ch/eli/oc/2011/459)) |
+| [831.403.42](831.403.42%20Regolamento%20di%20organizzazione%20e%20di%20gestione%20della%20Commissione%20di%20alta%20vigilanza%20della%20previdenza%E2%80%A6.md) | Regolamento di organizzazione e di gestione della Commissione di alta vigilanza della previdenza professionale del 21 agosto 2012 |  | 2012-11-01 | 2012-11-01 ([RU 2012 5563](https://fedlex.data.admin.ch/eli/oc/2012/646)) |
 | [831.411](831.411%20Ordinanza%20sulla%20promozione%20della%20propriet%C3%A0%20d%27abitazioni%20mediante%20i%20fondi%20della%20previdenza%E2%80%A6%20%28OPPA%29.md) | Ordinanza del 3 ottobre 1994 sulla promozione della proprietà d'abitazioni mediante i fondi della previdenza professionale (OPPA) | OPPA | 1995-01-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [831.42](831.42%20Legge%20federale%20sul%20libero%20passaggio%20nella%20previdenza%20professionale%E2%80%A6%20%28Legge%20sul%20libero%20passaggio%2C%20LFLP%29.md) | Legge federale del 17 dicembre 1993 sul libero passaggio nella  previdenza professionale per la vecchiaia, i superstiti e l'invalidità (Legge sul libero passaggio, LFLP) | LFLP | 1995-01-01 | 2012-01-01 ([RU 2011 3385](https://fedlex.data.admin.ch/eli/oc/2011/457)) |
 | [831.425](831.425%20Ordinanza%20sul%20libero%20passaggio%20nella%20previdenza%20professionale%E2%80%A6%20%28Ordinanza%20sul%20libero%20passaggio%2C%20OLP%29.md) | Ordinanza del 3 ottobre 1994 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità (Ordinanza sul libero passaggio, OLP) | OLP | 1995-01-01 | 2012-01-01 ([RU 2011 3435](https://fedlex.data.admin.ch/eli/oc/2011/461)) |
