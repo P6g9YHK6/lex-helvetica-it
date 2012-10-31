@@ -2,11 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [431](431%20Statistica/) | Statistica | <details><summary>12 atti, mostra il contenuto</summary>📂 <a href="431%20Statistica/431.0%20Ordinamento/">431.0</a> Ordinamento (8)<br>📂 <a href="431%20Statistica/431.11%20Statistica%20demografica/">431.11</a> Statistica demografica (2)<br>📂 <a href="431%20Statistica/431.8%20Statistica%20dell%27ambiente%2C%20sanitaria%20e%20sociale/">431.8</a> Statistica dell&#x27;ambiente, sanitaria e sociale (1)<br>📂 <a href="431%20Statistica/431.9%20Statistica%20economica/">431.9</a> Statistica economica (1)</details> |
+| [431](431%20Statistica/) | Statistica | <details><summary>13 atti, mostra il contenuto</summary>📂 <a href="431%20Statistica/431.0%20Ordinamento/">431.0</a> Ordinamento (8)<br>📂 <a href="431%20Statistica/431.11%20Statistica%20demografica/">431.11</a> Statistica demografica (2)<br>📂 <a href="431%20Statistica/431.8%20Statistica%20dell%27ambiente%2C%20sanitaria%20e%20sociale/">431.8</a> Statistica dell&#x27;ambiente, sanitaria e sociale (2)<br>📂 <a href="431%20Statistica/431.9%20Statistica%20economica/">431.9</a> Statistica economica (1)</details> |
 | [432](432%20Archivi/) | Archivi. Biblioteche-Musei | <details><summary>10 atti, mostra il contenuto</summary>📂 <a href="432%20Archivi/432.2%20Biblioteche/">432.2</a> Biblioteche (4)<br>📂 <a href="432%20Archivi/432.3%20Museo%20nazionale%20svizzero/">432.3</a> Museo nazionale svizzero (4)<br>📄 <a href="432%20Archivi/432.51%20Decreto%20federale%20sul%20versamento%20di%20un%20aiuto%20finanziario%20al%20Museo%20svizzero%20dei%20trasporti%20%281998%29.md">432.51</a> Decreto federale del 18 dicembre 1998 sul versamento di un aiuto finanziario al Museo svizzero dei trasporti<br>📄 <a href="432%20Archivi/432.51%20Legge%20federale%20sull%27erogazione%20di%20aiuti%20finanziari%20al%20Museo%20svizzero%20dei%20trasporti%20%282003%29.md">432.51</a> Legge federale del 19 dicembre 2003 sull&#x27;erogazione di aiuti finanziari al Museo svizzero dei trasporti</details> |
