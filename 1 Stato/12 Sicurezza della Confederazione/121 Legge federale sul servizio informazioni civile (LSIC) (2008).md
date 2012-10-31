@@ -3,8 +3,8 @@ sr: "121"
 title: "Legge federale del 3 ottobre 2008 sul servizio informazioni civile (LSIC)"
 short: "LSIC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/809"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2009/809/20120716/it"
-version_date: "2012-07-16"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2009/809/20121101/it"
+version_date: "2012-11-01"
 type: "Legge federale"
 adopted: "2008-10-03"
 in_force_since: "2010-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LSIC)
 
-del 3 ottobre 2008 (Stato 16  luglio 2012)
+del 3 ottobre 2008 (Stato 1° novembre 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -68,6 +68,43 @@ Informazione di altri servizi
 
 <sup>2</sup> Il Consiglio federale disciplina la collaborazione.
 
+### Art. 4a[^art_4a-1] <a id="art-4a"></a>
+
+Esplorazione radio
+
+<sup>1</sup> La Confederazione può istituire un servizio incaricato di rilevare le emissioni elettromagnetiche di sistemi di telecomunicazione all’estero (esplorazione radio).
+
+<sup>2</sup> L’esplorazione radio serve ad acquisire informazioni su avvenimenti all’estero che hanno rilevanza sotto il profilo della politica di sicurezza, in particolare in materia di terrorismo, proliferazione delle armi di distruzione di massa e conflitti esteri con ripercussioni sulla Svizzera. Il Consiglio federale definisce mediante ordinanza i settori d’esplorazione.
+
+<sup>3</sup> Il Consiglio federale disciplina nel dettaglio l’organizzazione e la procedura dell’esplorazione radio e stabilisce per quanto tempo il servizio incaricato possa memorizzare le comunicazioni e i dati di collegamento.
+
+<sup>4</sup> Il Consiglio federale assicura in particolare che, una volta rilevate le comunicazioni, il servizio incaricato:
+
+- a. comunichi unicamente le informazioni concernenti avvenimenti all’estero che hanno rilevanza sotto il profilo della politica di sicurezza;
+- b. comunichi informazioni su persone in Svizzera soltanto se sono necessarie alla comprensione di un avvenimento all’estero e sono state preventivamente anonimizzate.
+
+<sup>5</sup> Rilevate le comunicazioni, il servizio incaricato comunica le informazioni su avvenimenti all’estero che contengono indizi di una minaccia concreta per la sicurezza interna. Alle informazioni comunicate si applicano le disposizioni della LMSI[^art_4a-2].
+
+<sup>6</sup> Il servizio incaricato cancella il più presto possibile le comunicazioni rilevate che non contengono informazioni su avvenimenti all’estero rilevanti sotto il profilo della politica di sicurezza né indizi di una minaccia concreta per la sicurezza interna.
+
+[^art_4a-1]: Introdotto dal n. 1 dell’all. alla LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 3745 5525; FF 2007 4613, 2010 6923). 
+[^art_4a-2]: RS 120 
+
+### Art. 4b[^art_4b-1][^art_4b-2] <a id="art-4b"></a>
+
+Autorità di controllo indipendente
+
+<sup>1</sup> Il Consiglio federale designa un’autorità di controllo indipendente, composta di esperti, incaricata di verificare la legalità dell’esplorazione radio. L’autorità di controllo adempie ai suoi compiti senza essere vincolata da istruzioni. La durata del mandato è di quattro anni.
+
+<sup>2</sup> L’autorità di controllo verifica i mandati assegnati al servizio incaricato e il trattamento delle informazioni rilevate prima e dopo la loro comunicazione.
+
+<sup>3</sup> A seguito della verifica, l’autorità di controllo può impartire raccomandazioni scritte e chiedere al dipartimento competente di sospendere mandati assegnati al servizio incaricato e di cancellare le informazioni comunicate.
+
+<sup>4</sup> Il Consiglio federale disciplina la composizione e l’organizzazione dell’autorità di controllo, l’indennizzo dei suoi membri e l’organizzazione del suo segretariato.
+
+[^art_4b-1]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10). 
+[^art_4b-2]: Introdotto dal n. 1 dell’all. alla LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 3745 5525; FF 2007 4613, 2010 6923). 
+
 ### Art. 5 <a id="art-5"></a>
 
 Trattamento dei dati personali
@@ -78,7 +115,7 @@ Trattamento dei dati personali
 
 <sup>3</sup> In singoli casi possono trasmettere all’estero, in deroga alle disposizioni in materia di protezione dei dati, i dati personali raccolti in virtù dell’articolo 1 lettera a.
 
-<sup>4</sup> Il Consiglio federale disciplina il trattamento e la protezione dei dati personali raccolti in virtù dell’articolo 1 lettera a; può prevedere eccezioni alle prescrizioni concernenti la registrazione delle collezioni di dati, quando questa pregiudicasse la raccolta d’informazioni. Servizio informazioni civile. LF
+<sup>4</sup> Il Consiglio federale disciplina il trattamento e la protezione dei dati personali raccolti in virtù dell’articolo 1 lettera a; può prevedere eccezioni alle prescrizioni concernenti la registrazione delle collezioni di dati, quando questa pregiudicasse la raccolta d’informazioni.
 
 ### Art. 6 <a id="art-6"></a>
 
