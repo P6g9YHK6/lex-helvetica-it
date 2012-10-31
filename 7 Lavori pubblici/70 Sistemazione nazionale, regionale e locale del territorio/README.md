@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [700](700%20Legge%20federale%20sulla%20pianificazione%20del%20territorio%20%28Legge%20sulla%20pianificazione%20del%20territorio%2C%20LPT%29.md) | Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT) | LPT | 1980-01-01 | 2011-07-01 ([RU 2011 2913](https://fedlex.data.admin.ch/eli/oc/2011/377)) |
+| [700](700%20Legge%20federale%20sulla%20pianificazione%20del%20territorio%20%28Legge%20sulla%20pianificazione%20del%20territorio%2C%20LPT%29.md) | Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT) | LPT | 1980-01-01 | 2012-11-01 ([RU 2012 5535](https://fedlex.data.admin.ch/eli/oc/2012/640)) |
 | [700.1](700.1%20Ordinanza%20sulla%20pianificazione%20del%20territorio%20%28OPT%29.md) | Ordinanza del 28 giugno 2000 sulla pianificazione del territorio (OPT) | OPT | 2000-09-01 | 2009-09-01 ([RU 2009 3507](https://fedlex.data.admin.ch/eli/oc/2009/429)) |
 | [701](701%20Convenzione%20tra%20Confederazione%2C%20Cantoni%2C%20citt%C3%A0%20e%20Comuni%20concernente%20il%20proseguimento%E2%80%A6%20%28CTA%29.md) | Convenzione del 30 dicembre 2011 tra Confederazione, Cantoni, città e Comuni concernente il proseguimento della Conferenza tripartita sugli agglomerati (CTA) |  | 2011-12-30 | 2011-12-30 ([RU 2012 601](https://fedlex.data.admin.ch/eli/oc/2012/87)) |
 | [704](704%20Legge%20federale%20sui%20percorsi%20pedonali%20e%20i%20sentieri%20%28LPS%29.md) | Legge federale del 4 ottobre 1985 sui percorsi pedonali e i sentieri (LPS) | LPS | 1987-01-01 | 1996-02-01 ([RU 1996 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214)) |
