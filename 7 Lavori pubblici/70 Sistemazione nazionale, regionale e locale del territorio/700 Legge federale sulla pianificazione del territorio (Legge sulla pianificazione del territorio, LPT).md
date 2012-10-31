@@ -3,8 +3,8 @@ sr: "700"
 title: "Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT)"
 short: "LPT"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20110701/it"
-version_date: "2011-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20121101/it"
+version_date: "2012-11-01"
 type: "Legge federale"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sulla pianificazione del territorio, LPT)[^legge_sulla_pianificazione_del_territori-1]
 
-del 22 giugno 1979 (Stato 1° luglio 2011)
+del 22 giugno 1979 (Stato 1° novembre 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -151,7 +151,7 @@ Contenuto minimo dei piani direttori
 - c. migliorare il tasso di occupazione delle abitazioni secondarie.[^art_8-2]
 
 [^art_8-1]: Introdotto dal n. I della LF del 17 dic. 2010, in vigore dal 1° lug. 2011 (RU 2011 2913; FF 2007 5293). 
-[^art_8-2]: Introdotto dal n. I della LF del 17 dic. 2010, in vigore dal 1° lug. 2011 (RU 2011 2913; 777FF 2007 5293). 
+[^art_8-2]: Introdotto dal n. I della LF del 17 dic. 2010, in vigore dal 1° lug. 2011 (RU 2011 2913; FF 2007 5293). 
 
 ### Art. 9 <a id="art-9"></a>
 
@@ -261,7 +261,7 @@ Divieto d’utilizzazione e demolizione[^art_16b-2]
 
 <sup>2</sup> Se l’autorizzazione è stata limitata nel tempo o vincolata a una condizione risolutiva, al decadere dell’autorizzazione gli edifici e gli impianti devono essere demoliti e deve essere ripristinato lo stato anteriore.[^art_16b-3]
 
-[^art_16b-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000(RU 2000 2042; FF 1996 III 457). 
+[^art_16b-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457). 
 [^art_16b-2]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
 [^art_16b-3]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
 
@@ -403,9 +403,19 @@ Aziende accessorie non agricole fuori delle zone edificabili
 
 <sup>1</sup> Fuori delle zone edificabili, gli edifici e impianti utilizzabili in base alla loro destinazione ma non più conformi alla destinazione della zona, sono per principio protetti nella propria situazione di fatto.
 
-<sup>2</sup> Con l’autorizzazione dell’autorità competente, tali edifici e impianti possono essere rinnovati, trasformati parzialmente, ampliati con moderazione o ricostruiti, purché siano stati eretti o modificati legalmente. In ogni caso è fatta salva la compatibilità con le importanti esigenze della pianificazione territoriale.
+<sup>2</sup> Con l’autorizzazione dell’autorità competente, tali edifici e impianti possono essere rinnovati, trasformati parzialmente, ampliati con moderazione o ricostruiti, purché siano stati eretti o modificati legalmente.[^art-2]
+
+<sup>3</sup> Lo stesso vale per gli edifici abitativi agricoli e gli edifici annessi utilizzati a scopo di sfruttamento agricolo, eretti o trasformati legalmente prima che il fondo in questione diventasse parte della zona non edificabile ai sensi del diritto federale. Il Consiglio federale emana disposizioni al fine di evitare ripercussioni negative per l’agricoltura.[^art-3]
+
+<sup>4</sup> L’aspetto esterno di un edificio può essere modificato soltanto se ciò è necessario per un’utilizzazione a scopo abitativo conforme agli standard attuali o per un risanamento energetico, oppure per migliorare l’integrazione dell’edificio nel paesaggio.[^art-4]
+
+<sup>5</sup> In ogni caso è fatta salva la compatibilità con le importanti esigenze della pianificazione territoriale.[^art-5]
 
 [^art-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457). 
+[^art-2]: Nuovo testo giusta il n. I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 5535; FF 2011 6315 6329). 
+[^art-3]: Introdotto dal n. I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 5535; FF 2011 6315 6329). 
+[^art-4]: Introdotto dal n. I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 5535; FF 2011 6315 6329). 
+[^art-5]: Introdotto dal n. I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 5535; FF 2011 6315 6329). 
 
 ### Art. 24d[^art_24d-1] <a id="art-24d"></a>
 
@@ -491,15 +501,15 @@ Zone di pianificazione
 
 Restrizioni dei Cantoni per costruzioni fuori delle zone edificabili
 
-La legislazione cantonale può prevedere restrizioni alle disposizioni degli articoli 16a capoverso 2, 24b, 24c capoverso 2 e 24d.
+La legislazione cantonale può prevedere restrizioni alle disposizioni degli articoli 16a capoverso 2, 24b, 24c e 24d.
 
-[^art_27a-1]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
+[^art_27a-1]: Introdotto dal n. I della LF del 23 mar. 2007 (RU 2007 3637; FF 2005 6303). Nuovo testo giusta il n. I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 5535; FF 2011 6315 6329). 
 
 ## Titolo terzo: Sussidi federali
 
 ### Art. 28[^art_28-1] <a id="art-28"></a>
 
-[^art_28-1]: Abrogato dal n. I della LF del 13 dic. 2002 (RU 2003 1021; FF 2002 6208). 
+[^art_28-1]: Abrogato dal n. I della LF del 13 dic. 2002, con effetto dal 1° giu. 2003 (RU 2003 1021; FF 2002 6208). 
 
 ### Art. 29 <a id="art-29"></a>
 
@@ -546,7 +556,7 @@ Diritto cantonale
 
 <sup>4</sup> Per l’impugnazione di decisioni pronunciate da autorità cantonali e alle quali è applicabile l’articolo 25a capoverso 1, occorre prevedere autorità di ricorso uniche.[^art_33-2]
 
-[^art_33-1]: Nuovo testo giusta il n. 64 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+[^art_33-1]: Nuovo testo giusta il n. 64 dell'all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 [^art_33-2]: Introdotto dal n. I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997 (RU 1996 965; FF 1994 III 971). 
 
 ### Art. 34[^art_34-1] <a id="art-34"></a>
@@ -561,7 +571,7 @@ Diritto federale
 - b. la conformità alla destinazione della zona di edifici o impianti fuori della zona edificabile;
 - c. le autorizzazioni ai sensi degli articoli 24–24d e 37a.[^art_34-2]
 
-[^art_34-1]: Nuovo testo giusta il n. 64 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764). 
+[^art_34-1]: Nuovo testo giusta il n. 64 dell'all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764). 
 [^art_34-2]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
 
 ## Titolo sesto: Disposizioni finali
@@ -572,17 +582,17 @@ Termini per i piani d’utilizzazione[^art_35-1]
 
 <sup>1</sup> I Cantoni provvedono affinché:
 
-- a.[^art_35-2] ...
+- a. ...[^art_35-2]
 - b. i piani d’utilizzazione siano elaborati in tempo utile, o comunque presenti otto anni dopo l’entrata in vigore della legge.
 
 <sup>2</sup> …[^art_35-3]
 
 <sup>3</sup> I piani d’utilizzazione vigenti al momento dell’entrata in vigore della presente legge rimangono validi secondo il diritto cantonale fintanto che non saranno approvati dall’autorità competente.[^art_35-4]
 
-[^art_35-1]: Nuovo testo giusta il n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575). 
-[^art_35-2]: Abgrogata dal n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575). 
-[^art_35-3]: Abgrogato dal n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575). 
-[^art_35-4]: Nuovo testo giusta il n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575). 
+[^art_35-1]: Nuovo testo giusta il n. II 27 della LF del 20 mar. 2008 concernente l'aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575). 
+[^art_35-2]: Abrogata dal n. II 27 della LF del 20 mar. 2008 concernente l'aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575). 
+[^art_35-3]: Abrogato dal n. II 27 della LF del 20 mar. 2008 concernente l'aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575). 
+[^art_35-4]: Nuovo testo giusta il n. II 27 della LF del 20 mar. 2008 concernente l'aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575). 
 
 ### Art. 36 <a id="art-36"></a>
 
@@ -614,7 +624,7 @@ Il Consiglio federale stabilisce a quali condizioni sono autorizzati i cambiamen
 
 ### Art. 38[^art_38-1] <a id="art-38"></a>
 
-[^art_38-1]: Abgrogato dal n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575). 
+[^art_38-1]: Abrogato dal n. II 27 della LF del 20 mar. 2008 concernente l'aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575). 
 
 ### Art. 39 <a id="art-39"></a>
 
@@ -623,6 +633,10 @@ Referendum e entrata in vigore
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
+
+Data dell’entrata in vigore: 1° gennaio 1980[^art_39-1]
+
+[^art_39-1]: DCF del 14 nov. 1979 
 
 ## Disposizioni transitorie della modifica del 17 dicembre 2010[^disposizioni_transitorie_della_modifica_-1]
 
