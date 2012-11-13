@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 46](https://img.shields.io/badge/Atti-46-A3261F)
+![Atti: 47](https://img.shields.io/badge/Atti-47-A3261F)
 
 ## Atti
 
@@ -20,6 +20,7 @@
 | [672.913.6](672.913.6%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20la%20Germania%20per%20evitare%E2%80%A6.md) | Decreto federale del 17 giugno 2011 che approva un Protocollo che modifica la Convenzione tra la Svizzera e la Germania per evitare la doppia imposizione in materia di imposte sul reddito e sulla sostanza |  | 2011-12-21 | 2011-12-21 ([RU 2012 823](https://fedlex.data.admin.ch/eli/oc/2012/128)) |
 | [672.913.610](672.913.610%20Ordinanza%20concernente%20la%20convenzione%20germano-svizzera%20di%20doppia%20imposizione.md) | Ordinanza del 30 aprile 2003 concernente la convenzione germano-svizzera di doppia imposizione |  | 2003-07-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [672.916.3](672.916.3%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20l%27Austria%20intesa%20ad%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un Protocollo che modifica la Convenzione tra la Svizzera e l'Austria intesa ad evitare la doppia imposizione |  | 2011-03-01 | 2011-03-01 ([RU 2011 821](https://fedlex.data.admin.ch/eli/oc/2011/121)) |
+| [672.916.30](672.916.30%20Decreto%20federale%20che%20completa%20la%20Convenzione%20con%20l%27Austria%20per%20evitare%20la%20doppia%20imposizione.md) | Decreto federale del 23 dicembre 2011 che completa la Convenzione tra la Svizzera e l'Austria per evitare la doppia imposizione |  | 2012-11-14 | 2012-11-14 ([RU 2012 6939](https://fedlex.data.admin.ch/eli/oc/2012/837)) |
 | [672.916.31](672.916.31%20Ordinanza%20sulla%20convenzione%20con%20la%20Repubblica%20d%27Austria%20intesa%20a%20evitare%E2%80%A6%20%28Imposizione%20dei%20confinanti%29.md) | Ordinanza del 18 dicembre 1974 sulla convenzione tra la Confederazione Svizzera e la Repubblica d'Austria intesa a evitare i casi di doppia imposizione in materia d'imposta sul reddito e sulla sostanza (Imposizione dei confinanti) |  | 1975-01-01 | 1975-01-01 ([RU 1974 2131](https://fedlex.data.admin.ch/eli/oc/1974/2131_2131_2131)) |
 | [672.923.2](672.923.2%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20il%20Canada%20per%20evitare%E2%80%A6.md) | Decreto federale del 17 giugno 2011 che approva un Protocollo che modifica la Convenzione tra la Svizzera e il Canada per evitare le doppie imposizioni |  | 2011-12-16 | 2011-12-16 ([RU 2012 415](https://fedlex.data.admin.ch/eli/oc/2012/46)) |
 | [672.924.51](672.924.51%20Ordinanza%20concernente%20la%20Convenzione%20di%20doppia%20imposizione%20con%20il%20Cile.md) | Ordinanza del 29 ottobre 2008 concernente la Convenzione di doppia imposizione tra la Svizzera e il Cile |  | 2010-05-05 | 2010-05-05 ([RU 2010 2213](https://fedlex.data.admin.ch/eli/oc/2010/314)) |
