@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -22,5 +22,6 @@
 | [0.512.159.81](0.512.159.81%20Accordo%20tra%20il%20Dipartimento%20federale%20della%20difesa%2C%20della%20protezione%20della%20popolazione%20e%20dello%E2%80%A6%20%282005%29.md) | Accordo del 31 gennaio 2005 tra il Dipartimento federale della difesa, della protezione della popolazione e dello sport, che agisce per conto del Consiglio federale svizzero, e il Ministero della difesa del Regno di Norvegia concernente le esercitazioni, l'addestramento e l'istruzione militari |  | 2005-01-31 | 2005-01-31 ([RU 2005 5219](https://fedlex.data.admin.ch/eli/oc/2005/721)) |
 | [0.512.163.61](0.512.163.61%20Accordo%20tra%20il%20capo%20del%20Dipartimento%20federale%20della%20difesa%2C%20della%20protezione%20della%20popolazione%E2%80%A6%20%282004%29.md) | Accordo del 26 maggio 2004 tra il capo del Dipartimento federale della difesa, della protezione della popolazione e dello sport, per conto del Consiglio federale svizzero, e il ministro della Difesa del Regno dei Paesi Bassi concernente le attività comuni delle Forze aeree svizzere e delle Forze aeree reali olandesi |  | 2004-05-26 | 2004-05-26 ([RU 2006 637](https://fedlex.data.admin.ch/eli/oc/2006/91)) |
 | [0.512.163.62](0.512.163.62%20Accordo%20con%20il%20Governo%20del%20Regno%20dei%20Paesi%20Bassi%20concernente%20le%20esercitazioni%2C%20l%27addestramento%E2%80%A6%20%282007%29.md) | Accordo del 12 aprile 2007 tra il Consiglio federale svizzero e il Governo del Regno dei Paesi Bassi concernente le esercitazioni, l'addestramento e l'istruzione militari |  | 2008-06-03 | 2008-06-03 ([RU 2008 3199](https://fedlex.data.admin.ch/eli/oc/2008/427)) |
+| [0.512.164.91](0.512.164.91%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Polonia%20sulla%20cooperazione%20bilaterale%20nell%27ambito%E2%80%A6%20%282012%29.md) | Accordo del 9 giugno 2012 tra il Consiglio federale svizzero e il Governo della Repubblica di Polonia sulla cooperazione bilaterale nell'ambito dell'istruzione militare |  | 2012-11-28 | 2012-11-28 ([RU 2012 6637](https://fedlex.data.admin.ch/eli/oc/2012/800)) |
 | [0.512.166.51](0.512.166.51%20Accordo%20con%20il%20Governo%20della%20Federazione%20Russa%20sulla%20cooperazione%20bilaterale%20nell%27ambito%E2%80%A6%20%282011%29.md) | Accordo dell' 11 aprile 2011 tra il Consiglio federale svizzero e il Governo della Federazione Russa sulla cooperazione bilaterale nell'ambito dell'istruzione militare |  | 2011-04-11 | 2011-04-11 ([RU 2011 3753](https://fedlex.data.admin.ch/eli/oc/2011/528)) |
 | [0.512.176.71](0.512.176.71%20Accordo%20di%20cooperazione%20tra%20il%20Dipartimento%20federale%20della%20difesa%2C%20della%20protezione%E2%80%A6%20%282002%29.md) | Accordo di cooperazione del 2 settembre 2002 tra il Dipartimento federale della difesa, della protezione della popolazione e dello sport della Confederazione Svizzera e il Ministero della difesa dell'Ucraina |  | 2002-09-02 | 2002-09-02 ([RU 2003 2681](https://fedlex.data.admin.ch/eli/oc/2003/414)) |
