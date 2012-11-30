@@ -10,5 +10,5 @@
 |---|---|---|---|---|
 | [784.40](784.40%20Legge%20federale%20sulla%20radiotelevisione%20%28LRTV%29.md) | Legge federale del 24 marzo 2006 sulla radiotelevisione (LRTV) | LRTV | 2007-04-01 | 2010-02-01 ([RU 2010 371](https://fedlex.data.admin.ch/eli/oc/2010/41)) |
 | [784.401](784.401%20Ordinanza%20sulla%20radiotelevisione%20%28ORTV%29.md) | Ordinanza del 9 marzo 2007 sulla radiotelevisione (ORTV) | ORTV | 2007-04-01 | 2012-08-01 ([RU 2012 3667](https://fedlex.data.admin.ch/eli/oc/2012/420)) |
-| [784.401.11](784.401.11%20Ordinanza%20del%20DATEC%20sulla%20radiotelevisione.md) | Ordinanza del DATEC del 5 ottobre 2007 sulla radiotelevisione |  | 2007-11-01 | 2011-02-01 ([RU 2011 297](https://fedlex.data.admin.ch/eli/oc/2011/44)) |
+| [784.401.11](784.401.11%20Ordinanza%20del%20DATEC%20sulla%20radiotelevisione.md) | Ordinanza del DATEC del 5 ottobre 2007 sulla radiotelevisione |  | 2007-11-01 | 2012-12-01 ([RU 2012 6095](https://fedlex.data.admin.ch/eli/oc/2012/722)) |
 | [784.409](784.409%20Regolamento%20dell%27autorit%C3%A0%20indipendente%20di%20ricorso%20in%20materia%20radiotelevisiva%20%28Regolamento%20AIRR%29.md) | Regolamento del 1° marzo 2007 dell'autorità indipendente di ricorso in materia radiotelevisiva (Regolamento AIRR) |  | 2007-04-01 | 2012-01-01 ([RU 2011 6249](https://fedlex.data.admin.ch/eli/oc/2011/875)) |
