@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [910.000](910.000%20Legge%20sulla%20conservazione%20e%20il%20promovimento%20dell%27agricoltura%20%28Legge%20sull%27agricoltura%29.md) | Legge sulla conservazione e il promovimento dell'agricoltura | Legge sull'agricoltura | 2000-11-26 | 2011-01-01 ([GR 2010-045](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2269/pdf_file)) |
+| [910.000](910.000%20Legge%20sulla%20conservazione%20e%20il%20promovimento%20dell%27agricoltura%20%28Legge%20sull%27agricoltura%29.md) | Legge sulla conservazione e il promovimento dell'agricoltura | Legge sull'agricoltura | 2000-11-26 | 2012-12-01 ([GR 2012-032](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2608/pdf_file)) |
 | [910.050](910.050%20Ordinanza%20sull%27agricoltura.md) | Ordinanza sull'agricoltura |  | 2004-04-01 | 2011-01-01 ([GR 2010-055](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2302/pdf_file)) |
 | [910.175](910.175%20Regolamento%20sulla%20riscossione%20di%20tasse%20per%20consulenze%20del%20Centro%20di%20formazione%20e%20consulenza%20agraria%E2%80%A6.md) | Regolamento sulla riscossione di tasse per consulenze del Centro di formazione e consulenza agraria (CFCA) Plantahof |  | 2003-09-01 | 2003-09-01 ([GR 2003-030](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/580/pdf_file)) |
 | [910.400](910.400%20Disposizioni%20esecutive%20per%20la%20Cooperativa%20grigionese%20di%20credito%20agrario%20%28DEdCCA%29.md) | Disposizioni esecutive per la Cooperativa grigionese di credito agrario | DEdCCA | 2001-05-31 | 2001-05-31 ([GR 2001-016](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/157/pdf_file)) |
