@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [549.100](549.100%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20concernente%20l%27aiuto%20alle%20vittime%20di%20reati%20%28OE%20della%20LAV%29.md) | Ordinanza d'esecuzione della legge federale concernente l'aiuto alle vittime di reati | OE della LAV | 1993-01-01 | 2011-01-01 ([GR 2010-053](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2296/pdf_file)) |
+| [549.100](549.100%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20concernente%20l%27aiuto%20alle%20vittime%20di%20reati%20%28OE%20della%20LAV%29.md) | Ordinanza d'esecuzione della legge federale concernente l'aiuto alle vittime di reati | OE della LAV | 1993-01-01 | 2012-12-01 ([GR 2012-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2614/pdf_file)) |
