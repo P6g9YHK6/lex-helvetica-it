@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [941.10](941.10%20Legge%20federale%20sull%27unit%C3%A0%20monetaria%20e%20i%20mezzi%20di%20pagamento%20%28LUMP%29.md) | Legge federale del 22 dicembre 1999 sull'unità monetaria e i mezzi di pagamento (LUMP) | LUMP | 2000-05-01 | 2007-01-01 ([RU 2006 3459](https://fedlex.data.admin.ch/eli/oc/2006/549)) |
-| [941.101](941.101%20Ordinanza%20sulle%20monete%20%28OMon%29.md) | Ordinanza del 12 aprile 2000 sulle monete (OMon) | OMon | 2000-05-01 | 2007-01-01 ([RU 2006 1799](https://fedlex.data.admin.ch/eli/oc/2006/283)) |
+| [941.101](941.101%20Ordinanza%20sulle%20monete%20%28OMon%29.md) | Ordinanza del 12 aprile 2000 sulle monete (OMon) | OMon | 2000-05-01 | 2012-12-01 ([RU 2012 6089](https://fedlex.data.admin.ch/eli/oc/2012/721)) |
 | [941.103.1](941.103.1%20Tariffa%20delle%20monete%20messe%20fuori%20corso.md) | Tariffa del 7 aprile 2006 delle monete messe fuori corso |  | 2007-01-01 | 2007-01-01 ([RU 2006 1797](https://fedlex.data.admin.ch/eli/oc/2006/282)) |
 | [941.103.2](941.103.2%20Ordinanza%20sulla%20messa%20fuori%20corso%20di%20monete%20circolanti.md) | Ordinanza del 26 novembre 2003 sulla messa fuori corso di monete circolanti |  | 2004-01-01 | 2004-01-01 ([RU 2003 4401](https://fedlex.data.admin.ch/eli/oc/2003/659)) |
 | [941.103.3](941.103.3%20Ordinanza%20concernente%20la%20messa%20fuori%20corso%20delle%20monete%20da%20un%20centesimo.md) | Ordinanza del 12 aprile 2006 concernente la messa fuori corso delle monete da un centesimo |  | 2007-01-01 | 2007-01-01 ([RU 2006 1799](https://fedlex.data.admin.ch/eli/oc/2006/283)) |
