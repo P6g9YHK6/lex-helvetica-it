@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -24,6 +24,7 @@
 | [0.311.54](0.311.54%20Convenzione%20delle%20Nazioni%20Unite%20contro%20la%20criminalit%C3%A0%20organizzata%20transnazionale%20%282000%29.md) | Convenzione delle Nazioni Unite del 15 novembre 2000 contro la criminalità organizzata transnazionale |  | 2006-11-26 | 2012-10-03 ([RU 2012 5605](https://fedlex.data.admin.ch/eli/oc/2012/653)) |
 | [0.311.541](0.311.541%20Protocollo%20addizionale%20della%20Convenzione%20delle%20Nazioni%20Unite%20contro%20la%20Criminalit%C3%A0%20organizzata%E2%80%A6%20%282000%29.md) | Protocollo addizionale del 15 novembre 2000 della Convenzione delle Nazioni Unite contro la Criminalità organizzata transnazionale per combattere il traffico di migranti via terra, via mare e via aria |  | 2006-11-26 | 2012-11-09 ([RU 2013 273](https://fedlex.data.admin.ch/eli/oc/2013/37)) |
 | [0.311.542](0.311.542%20Protocollo%20addizionale%20della%20Convenzione%20delle%20Nazioni%20Unite%20contro%20la%20criminalit%C3%A0%20organizzata%E2%80%A6%20%282000%29.md) | Protocollo addizionale del 15 novembre 2000 della Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la tratta di persone, in particolare di donne e bambini |  | 2006-11-26 | 2012-07-24 ([RU 2012 4145](https://fedlex.data.admin.ch/eli/oc/2012/485)) |
+| [0.311.544](0.311.544%20Protocollo%20addizionale%20della%20Convenzione%20delle%20Nazioni%20Unite%20contro%20la%20criminalit%C3%A0%20organizzata%E2%80%A6%20%282001%29.md) | Protocollo addizionale del 31 maggio 2001 della Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la fabbricazione e il traffico illeciti di armi da fuoco, loro parti, elementi e munizioni |  | 2012-12-27 | 2012-12-27 ([RU 2013 65](https://fedlex.data.admin.ch/eli/oc/2013/14)) |
 | [0.311.55](0.311.55%20Convenzione%20penale%20sulla%20corruzione%20%281999%29.md) | Convenzione penale del 27 gennaio 1999 sulla corruzione |  | 2006-07-01 | 2010-02-16 ([RU 2010 789](https://fedlex.data.admin.ch/eli/oc/2010/122)) |
 | [0.311.551](0.311.551%20Protocollo%20aggiuntivo%20alla%20Convenzione%20penale%20sulla%20corruzione%20%282003%29.md) | Protocollo aggiuntivo del 15 maggio 2003 alla Convenzione penale sulla corruzione |  | 2006-07-01 | 2012-01-05 ([RU 2012 467](https://fedlex.data.admin.ch/eli/oc/2012/64)) |
 | [0.311.56](0.311.56%20Convenzione%20delle%20Nazioni%20Unite%20contro%20la%20corruzione%20%282003%29.md) | Convenzione del 31 ottobre 2003 delle Nazioni Unite contro la corruzione |  | 2009-10-24 | 2012-02-08 ([RU 2012 903](https://fedlex.data.admin.ch/eli/oc/2012/147)) |
