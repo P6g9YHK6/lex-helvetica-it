@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
+![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [941.20](941.20%20Legge%20federale%20sulla%20metrologia%20%28LMetr%29.md) | Legge federale del 17 giugno 2011 sulla metrologia (LMetr) | LMetr | 2013-01-01 | 2013-01-01 ([RU 2012 6235](https://fedlex.data.admin.ch/eli/oc/2012/734)) |
 | [941.201](941.201%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20della%20lunghezza%20%28OSML%29.md) | Ordinanza del DFGP del 19 marzo 2006 sugli strumenti di misurazione della lunghezza (OSML) | OSML | 2006-10-30 | 2013-01-01 ([RU 2012 7183](https://fedlex.data.admin.ch/eli/oc/2012/874)) |
+| [941.202](941.202%20Ordinanza%20sulle%20unit%C3%A0.md) | Ordinanza del 23 novembre 1994 sulle unità |  | 1995-01-01 | 2013-01-01 ([RU 2012 7193](https://fedlex.data.admin.ch/eli/oc/2012/875)) |
 | [941.204](941.204%20Ordinanza%20sulle%20indicazioni%20di%20quantit%C3%A0%20nella%20vendita%20di%20merce%20sfusa%20e%20sugli%20imballaggi%E2%80%A6.md) | Ordinanza del 5 settembre 2012 sulle indicazioni di quantità nella vendita di merce sfusa e sugli imballaggi preconfezionati (Ordinanza sulle indicazioni di quantità, OIQ) | OIQ | 2013-01-01 | 2013-01-01 ([RU 2012 5275](https://fedlex.data.admin.ch/eli/oc/2012/607)) |
 | [941.204.1](941.204.1%20Ordinanza%20del%20DFGP%20sulle%20indicazioni%20di%20quantit%C3%A0%20nella%20vendita%20di%20merce%20sfusa%20e%20sugli%E2%80%A6%20%28OIQ-DFGP%29.md) | Ordinanza del DFGP del 10 settembre 2012 sulle indicazioni di quantità nella vendita di merce sfusa e sugli imballaggi preconfezionati (OIQ-DFGP) | OIQ-DFGP | 2013-01-01 | 2013-01-01 ([RU 2012 5301](https://fedlex.data.admin.ch/eli/oc/2012/608)) |
 | [941.210](941.210%20Ordinanza%20sugli%20strumenti%20di%20misurazione%20%28OStrM%29.md) | Ordinanza del 15 febbraio 2006 sugli strumenti di misurazione (OStrM) | OStrM | 2006-10-30 | 2012-06-01 ([RU 2012 2887](https://fedlex.data.admin.ch/eli/oc/2012/343)) |
