@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [920.100](920.100%20Legge%20cantonale%20sulle%20foreste%20%28LCFo%29.md) | Legge cantonale sulle foreste | LCFo | 2000-11-26 | 2011-01-01 ([GR 2010-045](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2269/pdf_file)) |
+| [920.100](920.100%20Legge%20cantonale%20sulle%20foreste%20%28LCFo%29.md) | Legge cantonale sulle foreste | LCFo | 2000-11-26 | 2013-01-01 ([GR 2012-045](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2647/pdf_file)) |
 | [920.110](920.110%20Ordinanza%20cantonale%20sulle%20foreste%20%28OCFo%29.md) | Ordinanza cantonale sulle foreste | OCFo | 2005-11-01 | 2008-01-01 ([GR 2007-070](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1630/pdf_file)) |
 | [920.120](920.120%20Disposizioni%20d%27attuazione%20della%20legge%20cantonale%20forestale%20%28DALCFo%29.md) | Disposizioni d'attuazione della legge cantonale forestale | DALCFo | 2000-09-12 | 2007-01-01 |
 | [920.130](920.130%20Disposizioni%20d%27attuazione%20concernenti%20l%27accertamento%20del%20carattere%20forestale.md) | Disposizioni d'attuazione concernenti l'accertamento del carattere forestale |  | 1998-10-27 | 2007-01-01 |
