@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [832.10](832.10%20Legge%20federale%20sull%27assicurazione%20malattie%20%28LAMal%29.md) | Legge federale del 18 marzo 1994 sull'assicurazione malattie (LAMal) | LAMal | 1996-01-01 | 2012-07-16 ([RU 2012 3745](https://fedlex.data.admin.ch/eli/oc/2012/428)) |
+| [832.10](832.10%20Legge%20federale%20sull%27assicurazione%20malattie%20%28LAMal%29.md) | Legge federale del 18 marzo 1994 sull'assicurazione malattie (LAMal) | LAMal | 1996-01-01 | 2013-01-01 ([RU 2011 725](https://fedlex.data.admin.ch/eli/oc/2011/114)) |
 | [832.102](832.102%20Ordinanza%20sull%27assicurazione%20malattie%20%28OAMal%29.md) | Ordinanza del 27 giugno 1995 sull'assicurazione malattie (OAMal) | OAMal | 1996-01-01 | 2012-05-01 ([RU 2012 1767](https://fedlex.data.admin.ch/eli/oc/2012/246)) |
 | [832.102.15](832.102.15%20Ordinanza%20del%20DFI%20concernente%20le%20riserve%20nell%27assicurazione%20sociale%20malattie%20%28ORAMal-DFI%29.md) | Ordinanza del DFI del 18 ottobre 2011 concernente le riserve nell'assicurazione sociale malattie (ORAMal-DFI) | ORAMal-DFI | 2012-01-01 | 2012-01-01 ([RU 2011 4767](https://fedlex.data.admin.ch/eli/oc/2011/676)) |
 | [832.102.4](832.102.4%20Ordinanza%20sulla%20garanzia%20della%20qualit%C3%A0%20dei%20programmi%20di%20diagnosi%20precoce%20del%20cancro%20del%20seno%E2%80%A6.md) | Ordinanza del 23 giugno 1999 sulla garanzia della qualità dei programmi di diagnosi precoce del cancro del seno mediante mammografia |  | 1999-07-01 | 1999-07-01 ([RU 1999 2168](https://fedlex.data.admin.ch/eli/oc/1999/341)) |
