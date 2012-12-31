@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
+![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
 
 ## Atti
 
@@ -31,6 +31,7 @@
 | [941.27](941.27%20Legge%20federale%20sull%27Istituto%20federale%20di%20metrologia%20%28LIFM%29.md) | Legge federale del 17 giugno 2011 sull'Istituto federale di metrologia (LIFM) | LIFM | 2012-01-01 | 2013-01-01 ([RU 2011 6515](https://fedlex.data.admin.ch/eli/oc/2011/902)) |
 | [941.271](941.271%20Ordinanza%20sulla%20preparazione%20dell%27avviamento%20dell%27Istituto%20federale%20di%20metrologia.md) | Ordinanza del 16 dicembre 2011 sulla preparazione dell'avviamento dell'Istituto federale di metrologia |  | 2012-01-01 | 2012-01-01 ([RU 2011 6525](https://fedlex.data.admin.ch/eli/oc/2011/903)) |
 | [941.272](941.272%20Ordinanza%20sull%27Istituto%20federale%20di%20metrologia%20%28OIFM%29.md) | Ordinanza del 21 novembre 2012 sull'Istituto federale di metrologia (OIFM) | OIFM | 2013-01-01 | 2013-01-01 ([RU 2012 6887](https://fedlex.data.admin.ch/eli/oc/2012/832)) |
+| [941.273](941.273%20Ordinanza%20del%20METAS%20sul%20suo%20personale%20%28OPers-METAS%29.md) | Ordinanza del METAS del 24 ottobre 2012 sul suo personale (OPers-METAS) | OPers-METAS | 2013-01-01 | 2013-01-01 ([RU 2012 6893](https://fedlex.data.admin.ch/eli/oc/2012/833)) |
 | [941.281.1](941.281.1%20Ordinanza%20sulle%20prescrizioni%20tecniche%20concernenti%20le%20indicazioni%20di%20quantit%C3%A0%20che%20figurano%20sugli%E2%80%A6.md) | Ordinanza del 12 giugno 1998 sulle prescrizioni tecniche concernenti le indicazioni di quantità che figurano sugli imballaggi preconfezionati industriali |  | 1998-07-01 | 2003-08-03 ([RU 2003 1762](https://fedlex.data.admin.ch/eli/oc/2003/265)) |
 | [941.292](941.292%20Ordinanza%20che%20definisce%20i%20compiti%20e%20le%20competenze%20dei%20Cantoni%20in%20materia%20di%20metrologia.md) | Ordinanza del 15 febbraio 2006 che definisce i compiti e le competenze dei Cantoni in materia di metrologia |  | 2006-10-30 | 2006-10-30 ([RU 2006 1637](https://fedlex.data.admin.ch/eli/oc/2006/253)) |
 | [941.293](941.293%20Ordinanza%20sui%20laboratori%20di%20verificazione.md) | Ordinanza del 15 febbraio 2006 sui laboratori di verificazione |  | 2006-10-30 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
