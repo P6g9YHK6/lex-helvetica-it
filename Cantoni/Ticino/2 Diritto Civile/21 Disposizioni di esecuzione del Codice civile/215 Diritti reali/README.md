@@ -12,4 +12,4 @@
 | [215.310](215.310%20Regolamento%20sul%20prestito%20a%20pegno.md) | Regolamento sul prestito a pegno |  | 2001-02-23 | 2009-05-15 |
 | [215.400](215.400%20Legge%20cantonale%20di%20applicazione%20alla%20Legge%20federale%20sull%E2%80%99acquisto%20di%20fondi%20da%20parte%20di%20persone%E2%80%A6%20%28LAFE%29.md) | Legge cantonale di applicazione alla Legge federale sull’acquisto di fondi da parte di persone all’estero | LAFE | 2004-11-12 | 2012-08-10 |
 | [215.600](215.600%20Legge%20sulla%20stima%20ufficiale%20della%20sostanza%20immobiliare.md) | Legge sulla stima ufficiale della sostanza immobiliare |  | 2005-01-01 | 2011-01-01 |
-| [215.610](215.610%20Regolamento%20di%20applicazione%20della%20legge%20sulla%20stima%20ufficiale%20della%20sostanza%20immobiliare.md) | Regolamento di applicazione della legge sulla stima ufficiale della sostanza immobiliare |  | 1997-12-30 | 1997-12-30 |
+| [215.610](215.610%20Regolamento%20di%20applicazione%20della%20legge%20sulla%20stima%20ufficiale%20della%20sostanza%20immobiliare.md) | Regolamento di applicazione della legge sulla stima ufficiale della sostanza immobiliare |  | 1997-12-30 | 2013-01-01 |
