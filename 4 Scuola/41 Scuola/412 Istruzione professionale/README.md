@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 192](https://img.shields.io/badge/Atti-192-A3261F)
+![Atti: 193](https://img.shields.io/badge/Atti-193-A3261F)
 
 ## Atti
 
@@ -191,6 +191,7 @@
 | [412.101.221.80](412.101.221.80%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Posatrice%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 16 dicembre 2011 sulla formazione professionale di base Posatrice di pavimenti-parquet/Posatore di pavimenti-parquet con attestato federale di capacità (AFC) |  | 2012-02-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.81](412.101.221.81%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Armaiola-Armaiolo%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI dell' 11 luglio 2012 sulla formazione professionale di base Armaiola/Armaiolo con attestato federale di capacità (AFC) |  | 2013-01-01 | 2013-01-01 ([RU 2012 4621](https://fedlex.data.admin.ch/eli/oc/2012/565)) |
 | [412.101.221.82](412.101.221.82%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Fotografa-Fotografo%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 31 luglio 2012 sulla formazione professionale di base Fotografa/Fotografo con attestato federale di capacità (AFC) |  | 2013-01-01 | 2013-01-01 ([RU 2012 5267](https://fedlex.data.admin.ch/eli/oc/2012/603)) |
+| [412.101.221.83](412.101.221.83%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Coltellinaia-Coltellinaio%20con%E2%80%A6%20%28AFC%29%20%282012%29.md) | Ordinanza della SEFRI del 18 luglio 2012 sulla formazione professionale di base Coltellinaia/Coltellinaio con attestato federale di capacità (AFC) |  | 2013-01-01 | 2013-01-01 ([RU 2012 5269](https://fedlex.data.admin.ch/eli/oc/2012/604)) |
 | [412.101.241](412.101.241%20Ordinanza%20della%20SEFRI%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6%20%282006%29.md) | Ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DEFR%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29%20%282005%29.md) | Ordinanza del DEFR dell' 11 marzo 2005 concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2005-04-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale%20federale%20%28Ordinanza%20sulla%20maturit%C3%A0%20professionale%2C%20OMPr%29%20%282009%29.md) | Ordinanza del 24 giugno 2009 sulla maturità professionale federale (Ordinanza sulla maturità professionale, OMPr) | OMPr | 2009-08-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
