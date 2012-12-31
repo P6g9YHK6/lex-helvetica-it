@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -18,3 +18,4 @@
 | [0.423.91](0.423.91%20Accordo%20d%27esecuzione%20concernente%20un%20programma%20di%20ricerca%20e%20sviluppo%20per%20l%27impiego%20razionale%E2%80%A6%20%28con%20All.%29.md) | Accordo d'esecuzione del 16 marzo 1977 concernente un programma di ricerca e sviluppo per l'impiego razionale dell'energia mediante lo sfruttamento in cascata (con All.) |  | 1980-02-22 | 2013-01-01 ([RU 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
 | [0.423.92](0.423.92%20Accordo%20d%27esecuzione%20concernente%20un%20programma%20di%20ricerca%20e%20sviluppo%20in%20tema%20d%27impiego%E2%80%A6%20%28con%20All.%29.md) | Accordo d'esecuzione del 16 marzo 1977 concernente un programma di ricerca e sviluppo in tema d'impiego razionale dell'energia negli edifici (con All.) |  | 1980-02-22 | 2013-01-01 ([RU 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
 | [0.423.93](0.423.93%20Accordo%20d%27esecuzione%20concernente%20un%20programma%20di%20ricerca%20e%20sviluppo%20di%20pompe%20termiche%E2%80%A6%20%28con%20All.%29.md) | Accordo d'esecuzione del 16 marzo 1977 concernente un programma di ricerca e sviluppo di pompe termiche per l'impiego razionale dell'energia (con All.) |  | 1980-02-22 | 1980-02-22 ([RU 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
+| [0.423.94](0.423.94%20Accordo%20d%27esecuzione%20concernente%20un%20programma%20di%20ricerca%20e%20sviluppo%20in%20tema%20di%20impiego%E2%80%A6%20%28con%20All.%29.md) | Accordo d'esecuzione del 28 giugno 1977 concernente un programma di ricerca e sviluppo in tema di impiego razionale dell'energia nel trasferimento e lo scambio termico (con All.) |  | 1980-02-22 | 2013-01-01 ([RU 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
