@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [760.100](760.100%20Legge%20cantonale%20sulla%20pesca%20%28LCP%29.md) | Legge cantonale sulla pesca | LCP | 2004-02-01 | 2011-01-01 ([GR 2010-045](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2269/pdf_file)) |
+| [760.100](760.100%20Legge%20cantonale%20sulla%20pesca%20%28LCP%29.md) | Legge cantonale sulla pesca | LCP | 2004-02-01 | 2013-01-01 ([GR 2012-055](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2677/pdf_file)) |
 | [760.150](760.150%20Ordinanza%20cantonale%20sulla%20pesca%20%28OPe%29.md) | Ordinanza cantonale sulla pesca | OPe | 2005-01-01 | 2011-01-01 ([GR 2010-054](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2299/pdf_file)) |
 | [760.160](760.160%20Ordinanza%20sulla%20riscossione%20di%20multe%20disciplinari%20per%20contravvenzioni%20alla%20legislazione%E2%80%A6%20%28OMDP%29.md) | Ordinanza sulla riscossione di multe disciplinari per contravvenzioni alla legislazione sulla pesca | OMDP | 2004-02-01 | 2011-01-01 ([GR 2010-054](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2299/pdf_file)) |
 | [760.180](760.180%20Ordinanza%20sulle%20tasse%20per%20le%20licenze%20di%20pesca%20%28OTP%29.md) | Ordinanza sulle tasse per le licenze di pesca | OTP | 2002-01-01 | 2002-01-01 ([GR 2001-061](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/322/pdf_file)) |
