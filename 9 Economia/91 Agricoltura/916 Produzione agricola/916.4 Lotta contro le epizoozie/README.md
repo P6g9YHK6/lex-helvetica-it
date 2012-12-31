@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -17,6 +17,7 @@
 | [916.403.1](916.403.1%20Ordinanza%20che%20istituisce%20misure%20preventive%20destinate%20a%20impedire%20l%27introduzione%20della%20peste%20aviaria%E2%80%A6%20%282006-601%29.md) | Ordinanza del 29 settembre 2006 che istituisce misure preventive destinate a impedire l'introduzione della peste aviaria in Svizzera |  | 2006-10-15 | 2006-10-15 ([RU 2006 4101](https://fedlex.data.admin.ch/eli/oc/2006/601)) |
 | [916.403.1](916.403.1%20Ordinanza%20che%20istituisce%20misure%20preventive%20destinate%20a%20impedire%20l%27introduzione%20della%20peste%20aviaria%E2%80%A6%20%282007%29.md) | Ordinanza del 28 settembre 2007 che istituisce misure preventive destinate a impedire l'introduzione della peste aviaria in Svizzera |  | 2007-10-15 | 2007-10-15 ([RU 2007 4547](https://fedlex.data.admin.ch/eli/oc/2007/642)) |
 | [916.403.1](916.403.1%20Ordinanza%20che%20istituisce%20misure%20preventive%20urgenti%20destinate%20a%20impedire%20l%27introduzione%20della%20peste%E2%80%A6%20%282005%29.md) | Ordinanza del 21 ottobre 2005 che istituisce misure preventive urgenti destinate a impedire l'introduzione della peste aviaria |  | 2005-10-25 | 2005-10-25 ([RU 2005 4845](https://fedlex.data.admin.ch/eli/oc/2005/655)) |
+| [916.403.2](916.403.2%20Ordinanza%20sul%20sostegno%20al%20Servizio%20sanitario%20apicolo%20%28OSSA%29.md) | Ordinanza del 23 maggio 2012 sul sostegno al Servizio sanitario apicolo (OSSA) | OSSA | 2013-01-01 | 2013-01-01 ([RU 2012 3143](https://fedlex.data.admin.ch/eli/oc/2012/363)) |
 | [916.404.1](916.404.1%20Ordinanza%20concernente%20la%20banca%20dati%20sul%20traffico%20di%20animali%20%28Ordinanza%20BDTA%29%20%282011%29.md) | Ordinanza del 26 ottobre 2011 concernente la banca dati sul traffico di animali (Ordinanza BDTA) |  | 2012-01-01 | 2012-01-01 ([RU 2011 5453](https://fedlex.data.admin.ch/eli/oc/2011/775)) |
 | [916.404.2](916.404.2%20Ordinanza%20sugli%20emolumenti%20per%20il%20traffico%20di%20animali%20%28OEm-BDTA%29%20%282006%29.md) | Ordinanza del 16 giugno 2006 sugli emolumenti per il traffico di animali (OEm-BDTA) | OEm-BDTA | 2006-08-01 | 2012-01-01 ([RU 2011 5475](https://fedlex.data.admin.ch/eli/oc/2011/776)) |
 | [916.405.4](916.405.4%20Ordinanza%20sull%27aiuto%20al%20Servizio%20consultivo%20e%20sanitario%20in%20materia%20di%20allevamento%20di%20piccoli%E2%80%A6%20%28OSSPR%29.md) | Ordinanza del 13 gennaio 1999 sull'aiuto al Servizio consultivo e sanitario in materia di allevamento di piccoli ruminanti (OSSPR) | OSSPR | 1999-02-01 | 2008-01-01 ([RU 2007 4525](https://fedlex.data.admin.ch/eli/oc/2007/637)) |
