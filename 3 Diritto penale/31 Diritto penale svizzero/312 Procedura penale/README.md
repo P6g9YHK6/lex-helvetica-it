@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [312.0](312.0%20Codice%20di%20diritto%20processuale%20penale%20svizzero%20%28Codice%20di%20procedura%20penale%2C%20CPP%29.md) | Codice di diritto processuale penale svizzero del 5 ottobre 2007 (Codice di procedura penale, CPP) | CPP | 2011-01-01 | 2012-10-01 ([RU 2012 3953](https://fedlex.data.admin.ch/eli/oc/2012/460)) |
 | [312.057](312.057%20Ordinanza%20sul%20collocamento%20di%20valori%20patrimoniali%20sequestrati.md) | Ordinanza del 3 dicembre 2010 sul collocamento di valori patrimoniali sequestrati |  | 2011-01-01 | 2011-01-01 ([RU 2010 6003](https://fedlex.data.admin.ch/eli/oc/2010/863)) |
 | [312.1](312.1%20Legge%20federale%20di%20diritto%20processuale%20penale%20minorile%20%28Procedura%20penale%20minorile%2C%20PPMin%29.md) | Legge federale del 20 marzo 2009 di diritto processuale penale minorile (Procedura penale minorile, PPMin) | PPMin | 2011-01-01 | 2011-01-01 ([RU 2010 1573](https://fedlex.data.admin.ch/eli/oc/2010/226)) |
+| [312.2](312.2%20Legge%20federale%20sulla%20protezione%20extraprocessuale%20dei%20testimoni%20%28LPTes%29.md) | Legge federale del 23 dicembre 2011 sulla protezione extraprocessuale dei testimoni (LPTes) | LPTes | 2013-01-01 | 2013-01-01 ([RU 2012 6715](https://fedlex.data.admin.ch/eli/oc/2012/814)) |
 | [312.3](312.3%20Ordinanza%20concernente%20la%20comunicazione%20di%20decisioni%20penali%20cantonali%20%28Ordinanza%20sulla%20comunicazione%29%20%281999%29.md) | Ordinanza del 1° dicembre 1999 concernente la comunicazione di decisioni penali cantonali (Ordinanza sulla comunicazione) |  | 2000-01-01 | 2002-01-01 ([RU 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
 | [312.3](312.3%20Ordinanza%20concernente%20la%20comunicazione%20di%20decisioni%20penali%20cantonali.md) | Ordinanza del 10 novembre 2004 concernente la comunicazione di decisioni penali cantonali |  | 2005-01-01 | 2012-01-01 ([RU 2011 4759](https://fedlex.data.admin.ch/eli/oc/2011/674)) |
 | [312.4](312.4%20Legge%20federale%20sulla%20ripartizione%20dei%20valori%20patrimoniali%20confiscati%20%28LRVC%29.md) | Legge federale del 19 marzo 2004 sulla ripartizione dei valori patrimoniali confiscati (LRVC) | LRVC | 2004-08-01 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
