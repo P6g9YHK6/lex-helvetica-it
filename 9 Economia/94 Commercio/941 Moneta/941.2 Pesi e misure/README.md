@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [941.20](941.20%20Legge%20federale%20sulla%20metrologia%20%281977%29.md) | Legge federale del 9 giugno 1977 sulla metrologia |  | 1978-01-01 | 2011-01-01 ([RU 2010 5003](https://fedlex.data.admin.ch/eli/oc/2010/708)) |
+| [941.20](941.20%20Legge%20federale%20sulla%20metrologia%20%28LMetr%29.md) | Legge federale del 17 giugno 2011 sulla metrologia (LMetr) | LMetr | 2013-01-01 | 2013-01-01 ([RU 2012 6235](https://fedlex.data.admin.ch/eli/oc/2012/734)) |
 | [941.201](941.201%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20della%20lunghezza%20%28OSML%29.md) | Ordinanza del DFGP del 19 marzo 2006 sugli strumenti di misurazione della lunghezza (OSML) | OSML | 2006-10-30 | 2006-10-30 ([RU 2006 1433](https://fedlex.data.admin.ch/eli/oc/2006/244)) |
 | [941.204.1](941.204.1%20Ordinanza%20del%20DFGP%20sulle%20indicazioni%20di%20quantit%C3%A0%20nella%20vendita%20di%20merce%20sfusa%20e%20sugli%E2%80%A6%20%28OIQ-DFGP%29.md) | Ordinanza del DFGP del 10 settembre 2012 sulle indicazioni di quantità nella vendita di merce sfusa e sugli imballaggi preconfezionati (OIQ-DFGP) | OIQ-DFGP | 2013-01-01 | 2013-01-01 ([RU 2012 5301](https://fedlex.data.admin.ch/eli/oc/2012/608)) |
 | [941.210](941.210%20Ordinanza%20sugli%20strumenti%20di%20misurazione%20%28OStrM%29.md) | Ordinanza del 15 febbraio 2006 sugli strumenti di misurazione (OStrM) | OStrM | 2006-10-30 | 2012-06-01 ([RU 2012 2887](https://fedlex.data.admin.ch/eli/oc/2012/343)) |
