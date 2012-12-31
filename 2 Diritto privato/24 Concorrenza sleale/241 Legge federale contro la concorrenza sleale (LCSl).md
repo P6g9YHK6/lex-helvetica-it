@@ -3,8 +3,8 @@ sr: "241"
 title: "Legge federale del 19 dicembre 1986 contro la concorrenza sleale (LCSl)"
 short: "LCSl"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20120701/it"
-version_date: "2012-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20130101/it"
+version_date: "2013-01-01"
 type: "Legge federale"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LCSl)
 
-del 19 dicembre 1986 (Stato 1° luglio 2012)
+del 19 dicembre 1986 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -195,7 +195,7 @@ Legittimazione attiva di clienti e di organizzazioni, nonché della Confederazio
 <sup>2</sup> Le azioni previste nell’articolo 9 capoversi 1 e 2 possono inoltre essere proposte da:[^art_10-2]
 
 - a. associazioni professionali ed economiche autorizzate dai loro statuti a difendere gli interessi economici dei loro membri; b. organizzazioni d’importanza nazionale o regionale che per statuto si dedicano alla protezione dei consumatori.
-- c. ...[^art_10-3]
+- c. …[^art_10-3]
 
 <sup>3</sup> Le azioni previste nell’articolo 9 capoversi 1 e 2 possono essere proposte anche dalla Confederazione, se essa ritiene necessario tutelare l’interesse pubblico, segnatamente se:
 
@@ -218,9 +218,7 @@ Legittimazione attiva di clienti e di organizzazioni, nonché della Confederazio
 
 Azioni contro il datore di lavoro
 
-Se la concorrenza sleale è stata fatta da un lavoratore o da un altro ausiliario nell’esercizio delle sue incombenze di servizio o d’affari, le azioni previste nell’articolo 9 capoversi 1 e 2 possono essere proposte anche contro il datore di lavoro. … [^art_11-1]
-
-[^art_11-1]: Abrogato dal n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+Se la concorrenza sleale è stata fatta da un lavoratore o da un altro ausiliario nell’esercizio delle sue incombenze di servizio o d’affari, le azioni previste nell’articolo 9 capoversi 1 e 2 possono essere proposte anche contro il datore di lavoro.
 
 ### Art. 12 e 13[^art_12-1] <a id="art-12"></a>
 
@@ -249,13 +247,24 @@ Inversione dell’onere della prova
 
 Obbligo d’indicare i prezzi
 
-<sup>1</sup> Per le merci offerte ai consumatori devono essere indicati i prezzi da pagare effettivamente, salve le eccezioni previste dal Consiglio federale. Eccezioni sono in particolare ammissibili per motivi tecnici o di sicurezza. Lo stesso obbligo sussiste per le prestazioni di servizi designate dal Consiglio federale.
+<sup>1</sup> Per le merci offerte in vendita ai consumatori devono essere indicati i prezzi da pagare effettivamente, salvo le eccezioni previste dal Consiglio federale.[^art_16-1] Eccezioni sono in particolare ammissibili per motivi tecnici o di sicurezza. Lo stesso obbligo sussiste per le prestazioni di servizi designate dal Consiglio federale.
 
 <sup>2</sup> Il Consiglio federale disciplina l’indicazione dei prezzi e delle mance.
 
-<sup>3</sup> Ai beni e servizi misurabili sono inoltre applicabili le disposizioni dell’articolo 11 della legge federale del 9 giugno 1977[^art_16-1] sulla metrologia.
+<sup>3</sup> …[^art_16-2]
 
-[^art_16-1]: RS 941.20 
+[^art_16-1]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073). 
+[^art_16-2]: Abrogato dall’art. 26 della LF del 17 giu. 2011 sulla metrologia, con effetto dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073). 
+
+### Art. 16a[^art_16a-1] <a id="art-16a"></a>
+
+Indicazione del prezzo unitario per merci e servizi misurabili
+
+<sup>1</sup> Per merci e servizi misurabili offerti in vendita ai consumatori devono essere indicati la quantità e il prezzo, nonché il prezzo unitario per permettere di fare confronti.
+
+<sup>2</sup> Il Consiglio federale può emanare disposizioni, la cui osservanza esonera dall’obbligo d’indicare il prezzo unitario.
+
+[^art_16a-1]: Introdotto dall’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073). 
 
 ### Art. 17 <a id="art-17"></a>
 
@@ -270,8 +279,7 @@ Indicazioni fallaci di prezzi
 È vietato, usando procedimenti che possono indurre in errore:
 
 - a. indicare prezzi;
-- b. annunciare riduzioni di prezzo o
-- c. menzionare altri prezzi oltre a quelli pagabili effettivamente.
+- b. annunciare riduzioni di prezzo; o c. menzionare altri prezzi oltre a quelli pagabili effettivamente.
 
 ### Art. 19 <a id="art-19"></a>
 
@@ -281,18 +289,19 @@ Obbligo d’informare
 
 <sup>2</sup> Sottostanno all’obbligo d’informare:
 
-- a. le persone e le ditte che offrono merci al consumatore o le producono, ne fanno commercio o le acquistano;
+- a.[^art_19-1] le persone e le ditte che offrono in vendita merci al consumatore o le producono, ne fanno commercio o le acquistano;
 - b. le persone e le ditte che offrono servizi, li forniscono, li procurano o ne fanno uso;
 - c. le organizzazioni dell’economia;
 - d. le organizzazioni d’importanza nazionale o regionale che per statuto si dedicano alla protezione dei consumatori.
 
-<sup>3</sup> L’obbligo d’informare decade se la deposizione può essere rifiutata giusta l’articolo 42 della legge del 4 dicembre 1947[^art_19-1] di procedura civile federale.
+<sup>3</sup> L’obbligo d’informare decade se la deposizione può essere rifiutata giusta l’articolo 42 della legge del 4 dicembre 1947[^art_19-2] di procedura civile federale.
 
-<sup>4</sup> Rimangono salve le disposizioni del Codice di procedura penale del 5 ottobre 2007[^art_19-2] e le disposizioni cantonali di procedura amministrativa.[^art_19-3]
+<sup>4</sup> Rimangono salve le disposizioni del Codice di procedura penale del 5 ottobre 2007[^art_19-3] e le disposizioni cantonali di procedura amministrativa.[^art_19-4]
 
-[^art_19-1]: RS 273 
-[^art_19-2]: RS 312.0 
-[^art_19-3]: Nuovo testo giusta il n. II 7 dell’all. 1 al Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
+[^art_19-1]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073). 
+[^art_19-2]: RS 273 
+[^art_19-3]: RS 312.0 
+[^art_19-4]: Nuovo testo giusta il n. II 7 dell’all. 1 al Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
 
 ### Art. 20 <a id="art-20"></a>
 
@@ -347,30 +356,33 @@ Concorrenza sleale
 <sup>3</sup> La Confederazione ha i diritti procedurali di un accusatore privato.[^art_23-3]
 
 [^art_23-1]: Nuovo testo giusta il n. 1 dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189). 
-[^art_23-2]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459). 
+[^art_23-2]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
 [^art_23-3]: Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
 
 ### Art. 24 <a id="art-24"></a>
 
 Violazione dell’obbligo d’indicare i prezzi al consumatore
 
-<sup>1</sup> Chiunque, intenzionalmente,
+<sup>1</sup> Chiunque, intenzionalmente:[^art_24-1]
 
-- a. disattende l’obbligo di indicare i prezzi (art. 16);
+- a.[^art_24-2] viola l’obbligo di indicare i prezzi (art. 16) o il prezzo unitario (art. 16a);
 - b. contravviene alle prescrizioni sull’indicazione dei prezzi nella pubblicità (art. 17);
 - c. indica prezzi in modo fallace (art. 18);
 - d. disattende l’obbligo di informare in materia d’indicazione dei prezzi (art. 19);
-- e. contravviene alle prescrizioni esecutive del Consiglio federale in merito all’indicazione dei prezzi (art. 16 e 20),
+- e.[^art_24-3] contravviene alle disposizioni esecutive del Consiglio federale in merito all’indicazione dei prezzi e all’indicazione del prezzo unitario (art. 16, 16a e 20),
 
-è punito con una multa sino a 20 000 franchi.[^art_24-1]
+è punito con una multa sino a 20 000 franchi.[^art_24-4]
 
 <sup>2</sup> Se l’autore ha agito per negligenza, la pena è della multa.
 
-[^art_24-1]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459). 
+[^art_24-1]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073). 
+[^art_24-2]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073). 
+[^art_24-3]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073). 
+[^art_24-4]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
 
 ### Art. 25[^art_25-1] <a id="art-25"></a>
 
-[^art_25-1]: Abrogato dal n. I della LF del 24 mar. 1995 (RU 1995 4086; FF 1994 III 403). 
+[^art_25-1]: Abrogato dal n. I della LF del 24 mar. 1995, con effetto dal 1° nov. 1995 (RU 1995 4086; FF 1994 III 403). 
 
 ### Art. 26 <a id="art-26"></a>
 
@@ -386,9 +398,10 @@ Perseguimento penale
 
 <sup>1</sup> Il perseguimento penale spetta ai Cantoni.
 
-<sup>2</sup> Le autorità cantonali comunicano al Ministero pubblico della Confederazione e al Dipartimento federale dell’economia, in copia integrale, immediatamente e gratuitamente, tutte le sentenze, tutti i decreti penali e tutte le decisioni di non doversi procedere.[^art_27-1]
+<sup>2</sup> Le autorità cantonali comunicano al Ministero pubblico della Confederazione e al Dipartimento federale dell’economia, della formazione e della ricerca[^art_27-1], in copia integrale, immediatamente e gratuitamente, tutte le sentenze, tutti i decreti penali e tutte le decisioni di non doversi procedere.[^art_27-2]
 
-[^art_27-1]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
+[^art_27-1]: Nuova espr. giusta il n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). 
+[^art_27-2]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
 
 ## Capitolo 5: Disposizioni finali
 
