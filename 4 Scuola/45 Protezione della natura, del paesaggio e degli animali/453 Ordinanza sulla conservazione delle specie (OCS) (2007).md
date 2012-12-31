@@ -3,8 +3,8 @@ sr: "453"
 title: "Ordinanza del 18 aprile 2007 sulla conservazione delle specie (OCS)"
 short: "OCS"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/351"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2007/351/20110301/it"
-version_date: "2011-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2007/351/20130101/it"
+version_date: "2013-01-01"
 type: "Ordinanza del Consiglio federale"
 adopted: "2007-04-18"
 in_force_since: "2007-07-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (OCS)
 
-del 18 aprile 2007 (Stato 1° marzo 2011)
+del 18 aprile 2007 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 
@@ -47,9 +47,10 @@ Campo d’applicazione
 - f. animali, piante e prodotti che possono essere facilmente confusi con animali, piante e prodotti di cui alle lettere a–d; e
 - g. ibridi fino alla quarta generazione (F4) di animali elencati negli allegati I–III della CITES.
 
-<sup>2</sup> Il Dipartimento federale dell’economia (DFE) compila un elenco di animali, piante e prodotti secondo il capoverso 1.
+<sup>2</sup> Il Dipartimento federale dell’interno (DFI)[^art_1-2] compila un elenco di animali, piante e prodotti secondo il capoverso 1.
 
 [^art_1-1]: Nuova espr. giusta il n. I dell’O del 26 gen. 2011, in vigore dal 1° mar. 2011 (RU 2011 553). Di detta mod. é tenuto conto in tutto il presente testo. 
+[^art_1-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo. 
 
 ### Art. 2 <a id="art-2"></a>
 
@@ -60,7 +61,7 @@ Deroghe al campo d’applicazione
 - a. gli uomini di scienza e le istituzioni scientifiche siano riconosciuti dall’Ufficio federale di veterinaria (UFV); e
 - b. gli esemplari siano muniti di un’etichetta rilasciata dall’autorità competente.
 
-<sup>2</sup> Il DFE stabilisce le condizioni per il riconoscimento degli uomini di scienza e delle istituzioni scientifiche secondo il capoverso 1 lettera a.
+<sup>2</sup> Il DFI stabilisce le condizioni per il riconoscimento degli uomini di scienza e delle istituzioni scientifiche secondo il capoverso 1 lettera a.
 
 ### Art. 3 <a id="art-3"></a>
 
@@ -71,8 +72,8 @@ Definizioni
 - a. servizio fitosanitario: il Servizio fitosanitario federale (art. 43 dell’O del 28 feb. 2001[^art_3-1] sulla protezione dei vegetali);
 - b. servizio di controllo CITES: l’organo dell’UFV competente per l’esecuzione dei controlli previsti dalla CITES;
 - c. commissione scientifica: l’autorità scientifica secondo l’articolo IX paragrafo 1 lettera b della CITES;
-- d. centro di salvaguardia: un’istituzione designata dall’UFV dove sono custoditi a tempo determinato o indeterminato animali vivi o piante oggetto di sequestro o di confisca.
-- e. persona soggetta all’obbligo di dichiarazione: persona di cui all’articolo 26 della legge del 18 marzo 2005[^art_3-2] sulle dogane; f. importazione: l’introduzione di esemplari nel territorio svizzero, incluse le enclavi doganali svizzere (Samnaun e Sampoir) e le enclavi doganali estere (principato del Liechtenstein, Büsingen e Campione);
+- d. centro di salvaguardia: un’istituzione designata dall’UFV dove sono custoditi a tempo determinato o indeterminato animali vivi o piante oggetto di sequestro o di confisca. e. persona soggetta all’obbligo di dichiarazione: persona di cui all’articolo 26 della legge del 18 marzo 2005[^art_3-2] sulle dogane;
+- f. importazione: l’introduzione di esemplari nel territorio svizzero, incluse le enclavi doganali svizzere (Samnaun e Sampoir) e le enclavi doganali estere (principato del Liechtenstein, Büsingen e Campione);
 - g. transito: il trasporto di esemplari attraverso il territorio doganale della Svizzera;
 - h. esportazione: il trasferimento di esemplari nel territorio doganale estero;
 - i. Ufficio doganale: l’ufficio doganale designato dall’UFV d’intesa con l’Amministrazione federale delle dogane.
@@ -140,11 +141,11 @@ Obbligo del permesso
 
 - a. l’importazione, il transito e l’esportazione di esemplari delle specie animali menzionate negli allegati I–III della CITES;
 - b. l’importazione, il transito e l’esportazione di esemplari delle specie vegetali menzionate nell’allegato I della CITES;
-- c. l’esportazione di esemplari delle specie vegetali menzionate negli allegati II e III della CITES;
-- d. l’importazione, il transito e l’esportazione di esemplari delle specie di uccelli e di mammiferi protetti in virtù della legge del 20 giugno 1986 sulla caccia;
-- e. l’importazione di esemplari vivi delle specie non addomesticate di mammiferi, uccelli, rettili e anfibi di cui all’articolo 1 capoverso 1 lettera f; f. l’importazione di pesci e gamberi, incluse le loro uova, che secondo l’articolo 6 dell’ordinanza del 24 novembre 1993[^art_8-1] concernente la legge federale sulla pesca (OLFP) sono considerate specie di altri Paesi o di altre regioni, salvo esenzioni dall’obbligo di autorizzazione di cui all’articolo 8 OLFP.
+- c. l’esportazione di esemplari delle specie vegetali menzionate negli allegati II e III della CITES; d. l’importazione, il transito e l’esportazione di esemplari delle specie di uccelli e di mammiferi protetti in virtù della legge del 20 giugno 1986 sulla caccia;
+- e. l’importazione di esemplari vivi delle specie non addomesticate di mammiferi, uccelli, rettili e anfibi di cui all’articolo 1 capoverso 1 lettera f;
+- f. l’importazione di pesci e gamberi, incluse le loro uova, che secondo l’articolo 6 dell’ordinanza del 24 novembre 1993[^art_8-1] concernente la legge federale sulla pesca (OLFP) sono considerate specie di altri Paesi o di altre regioni, salvo esenzioni dall’obbligo di autorizzazione di cui all’articolo 8 OLFP.
 
-<sup>2</sup> Il DFE può:
+<sup>2</sup> Il DFI può:
 
 - a. prevedere l’obbligo del permesso per l’importazione di esemplari delle specie vegetali menzionate negli allegati II e III della CITES se la loro identificazione causa difficoltà agli organi esecutivi.
 - b. prescindere dall’obbligo del permesso per l’importazione di esemplari delle specie animali menzionate negli allegati II e III della CITES se i controlli richiesti possono essere effettuati nel territorio nazionale.
@@ -161,7 +162,7 @@ Deroghe per il trasloco di masserizie e l’uso personale
 - b. che sono stati acquistati nel Paese di dimora abituale del proprietario; e
 - c. nel caso di specie menzionate nell’allegato II della CITES, che non sono stati acquistati in uno dei possibili Paesi d’origine di detta specie.
 
-<sup>2</sup> Dietro raccomandazione della Conferenza delle Parti secondo l’articolo XI della CITES, il DFE può stabilire che per determinati esemplari morti non sono necessari i documenti di cui all’articolo 7, le autorizzazioni di cui all’articolo 8 né le dichiarazioni di cui all’articolo 22 se vengono importati ad uso privato nel traffico turistico. Il DFE stabilisce i quantitativi massimi.
+<sup>2</sup> Dietro raccomandazione della Conferenza delle Parti secondo l’articolo XI della CITES, il DFI può stabilire che per determinati esemplari morti non sono necessari i documenti di cui all’articolo 7, le autorizzazioni di cui all’articolo 8 né le dichiarazioni di cui all’articolo 22 se vengono importati ad uso privato nel traffico turistico. Il DFI stabilisce i quantitativi massimi.
 
 ### Art. 10 <a id="art-10"></a>
 
@@ -270,7 +271,7 @@ Caviale
 
 <sup>2</sup> I contenitori di caviale devono essere muniti di un’etichetta non riutilizzabile che consenta una tracciabilità completa del prodotto.
 
-<sup>3</sup> Il DFE può stabilire le caratteristiche dell’etichetta e dell’iscrizione.
+<sup>3</sup> Il DFI può stabilire le caratteristiche dell’etichetta e dell’iscrizione.
 
 <sup>4</sup> Sono fatte salve le disposizioni della legislazione sulle derrate alimentari.
 
@@ -280,9 +281,9 @@ Caviale
 
 Limitazione o divieto d’importazione
 
-<sup>1</sup> Il DFE può limitare l’importazione di animali vivi a determinate fasce di età e stagioni se tali restrizioni contribuiscono alla conservazione della specie.
+<sup>1</sup> Il DFI può limitare l’importazione di animali vivi a determinate fasce di età e stagioni se tali restrizioni contribuiscono alla conservazione della specie.
 
-<sup>2</sup> In seguito a violazioni comprovate alla CITES e dietro raccomandazione del comitato permanente della stessa, il DFE può vietare temporaneamente l’importazione:
+<sup>2</sup> In seguito a violazioni comprovate alla CITES e dietro raccomandazione del comitato permanente della stessa, il DFI può vietare temporaneamente l’importazione:
 
 - a. degli esemplari di alcune specie provenienti da determinati Paesi;
 - b. di tutti gli esemplari provenienti da determinati Paesi; o
@@ -292,7 +293,7 @@ Limitazione o divieto d’importazione
 
 Dichiarazione all’ufficio doganale
 
-<sup>1</sup> Chiunque importi o esporti esemplari menzionati nella lista del DFE (art. 1 cpv. 2) è tenuto a dichiararli all’ufficio doganale.
+<sup>1</sup> Chiunque importi o esporti esemplari menzionati nella lista del DFI (art. 1 cpv. 2) è tenuto a dichiararli all’ufficio doganale.
 
 <sup>2</sup> All’atto di dichiarazione i documenti necessari secondo l’articolo 7 devono essere presentati all’ufficio doganale e annotati nella dichiarazione doganale.
 
@@ -304,9 +305,9 @@ Dichiarazione all’ufficio doganale
 
 ### Art. 22a[^art_22a-1] <a id="art-22a"></a>
 
-DFE
+DFI
 
-<sup>1</sup> Il DFE decide sulle modifiche degli allegati I e II della CITES nonché sul deposito, sul ritiro e sulla modifica di riserve agli allegati I e II della CITES.
+<sup>1</sup> Il DFI decide sulle modifiche degli allegati I e II della CITES nonché sul deposito, sul ritiro e sulla modifica di riserve agli allegati I e II della CITES.
 
 <sup>2</sup> Esso decide sulle modifiche dell’allegato della Convenzione internazionale del 2 dicembre 1946 che regola la caccia alla balena nonché sul deposito e sul ritiro di obiezioni alle modifiche dell’allegato.
 
@@ -398,7 +399,7 @@ Compiti degli uffici doganali
 
 Controllo delle partite d’importazione
 
-<sup>1</sup> Il DFE stabilisce per quali animali, piante e prodotti sono sempre obbligatori un controllo documentale, un controllo d’identità e un controllo fisico. In tutti gli altri casi l’UFV o un organo di controllo da esso incaricato esegue un controllo documentale.
+<sup>1</sup> Il DFI stabilisce per quali animali, piante e prodotti sono sempre obbligatori un controllo documentale, un controllo d’identità e un controllo fisico. In tutti gli altri casi l’UFV o un organo di controllo da esso incaricato esegue un controllo documentale.
 
 <sup>2</sup> Nel caso specifico l’UFV può disporre che gli esemplari di animali morti menzionati negli allegati II e III siano esaminati dal servizio di controllo CITES soltanto a campiona se:
 
@@ -501,7 +502,7 @@ Confisca
 <sup>3</sup> Qualora gli esemplari confiscati debbano essere eliminati, si deve tener conto delle disposizioni dell’ordinanza del 23 giugno 2004[^art_36-2] concernente l’eliminazione dei sottoprodotti di origine animale.
 
 [^art_36-1]: Introdotta dal n. I dell’O del 26 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4619). 
-[^art_36-2]: RS 916.441.22 
+[^art_36-2]: [RU 2004 3079, 2005 709 4199 all. 3 n. II 9, 2006 5217 all. n. 6, 2007 2711 n. II 2, 2008 1189. RU 2011 2699 all. 8 n. I]. Vedi ora l’O del 25 mag. 2011 (RS 916.441.22). 
 
 ### Art. 37 <a id="art-37"></a>
 
