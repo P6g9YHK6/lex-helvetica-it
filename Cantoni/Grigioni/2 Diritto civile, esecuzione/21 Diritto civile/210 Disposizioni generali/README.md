@@ -12,4 +12,4 @@
 | [210.200](210.200%20Legge%20d%27introduzione%20al%20Codice%20svizzero%20delle%20obbligazioni%20%28LICO%29.md) | Legge d'introduzione al Codice svizzero delle obbligazioni | LICO | 2005-01-01 | 2011-01-01 ([GR 2010-046](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2272/pdf_file)) |
 | [210.300](210.300%20Legge%20sul%20notariato%20%28LNot%29.md) | Legge sul notariato | LNot | 2005-01-01 | 2008-01-01 |
 | [210.350](210.350%20Ordinanza%20sul%20notariato%20%28ONot%29.md) | Ordinanza sul notariato | ONot | 2005-05-01 | 2007-01-01 |
-| [210.370](210.370%20Ordinanza%20sulle%20tasse%20notarili%20%28OTNot%29.md) | Ordinanza sulle tasse notarili | OTNot | 2005-05-01 | 2007-04-01 ([GR 2007-013](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1465/pdf_file)) |
+| [210.370](210.370%20Ordinanza%20sulle%20tasse%20notarili%20%28OTNot%29.md) | Ordinanza sulle tasse notarili | OTNot | 2005-05-01 | 2013-01-01 ([GR 2012-050](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2662/pdf_file)) |
