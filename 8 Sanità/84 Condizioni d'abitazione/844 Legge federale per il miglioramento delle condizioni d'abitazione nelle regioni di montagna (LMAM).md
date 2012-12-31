@@ -3,8 +3,8 @@ sr: "844"
 title: "Legge federale del 20 marzo 1970 per il miglioramento delle condizioni d'abitazione nelle regioni di montagna"
 short: "LMAM"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176/20070101/it"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176/20130101/it"
+version_date: "2013-01-01"
 type: "Legge federale"
 adopted: "1970-03-20"
 in_force_since: "1971-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Legge federale per il miglioramento delle condizioni d’abitazione nelle regioni di montagna 
 
-del 20 marzo 1970 (Stato 13  giugno 2006)
+del 20 marzo 1970 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -21,8 +21,8 @@ visto l’articolo 34<sup>sexies</sup> capoverso 2 lettera b della Costituzione 
 
 decreta:
 
-[^preamble-1]: [CS 3 1; RU 1972 1681]. A questa disposizione corrisponde ora l’art. 108 della Cost. federale del 18 apr. 1999 (RS 101). 
-[^preamble-2]: Nuovo testo giusta il n. I della LF del 15 dic. 2000, in vigore dal 15 mag. 2001 (RU 2001 1406 1407; FF 2000 4315). 
+[^preamble-1]: [CS 3 1; RU 1972 1681]. A questa disp. corrisponde ora l’art. 108 della Cost. federale del 18 apr. 1999 (RS 101). 
+[^preamble-2]: Nuovo testo giusta il n. I della LF del 15 dic. 2000, in vigore dal 15 mag. 2001 (RU 2001 1406; FF 2000 4315). 
 [^preamble-3]: FF 1969 I 798 
 
 ## I. Disposizioni generali
@@ -35,8 +35,8 @@ Massima [^art_1-2] La Confederazione sostiene, mediante l’assegnazione di aiut
 
 <sup>3</sup> La Confederazione assegna il sussidio anche se l’abitazione migliorata o suppletiva sarà abitata da famiglie o persone di condizioni finanziarie modeste soltanto all’atto del rendiconto.
 
-[^art_1-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1990. in vigore dal 1° feb. 1991 (RU 1991 202 204; FF 1989 III 362). 
-[^art_1-2]: [CS 3 1; RU 1972 1681]. A questa disposizione corrisponde ora l’art. 108 della Cost. federale del 18 apr. 1999 (RS 101). 
+[^art_1-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991 202; FF 1989 III 362). 
+[^art_1-2]: [CS 3 1; RU 1972 1681]. A questa disp. corrisponde ora l’art. 108 della Cost. federale del 18 apr. 1999 (RS 101). 
 
 ### Art. 2 <a id="art-2"></a>
 
@@ -44,8 +44,8 @@ Delimitazione [^art_2-1] Il catasto federale della produzione agricola serve per
 
 <sup>2</sup> Non sono compresi nelle regioni di montagna nel senso della presente legge i Comuni o le frazioni di Comuni di carattere urbano.[^art_2-2]
 
-[^art_2-1]: [CS 3 1; RU 1972 1681]. A questa disposizione corrisponde ora l’art. 108 della Cost. federale del 18 apr. 1999 (RS 101). 
-[^art_2-2]: Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981 96 98; FF 1980 II 221). 
+[^art_2-1]: [CS 3 1; RU 1972 1681]. A questa disp. corrisponde ora l’art. 108 della Cost. federale del 18 apr. 1999 (RS 101). 
+[^art_2-2]: Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981 96; FF 1980 II 221). 
 
 ## II. Sussidi federali
 
@@ -70,11 +70,11 @@ Delimitazione [^art_2-1] Il catasto federale della produzione agricola serve per
 - e. progetti il cui finanziamento è previsto a saggi d’interesse superiori a quelli usuali;
 - f.[^art_3-5] progetti di risanamento di abitazioni per le quali sono stati concessi sussidi a favore di nuove costruzioni sostitutive (cpv. 1 lett. d).
 
-[^art_3-1]: Introdotta dal n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991 202 204; FF 1989 III 362). 
-[^art_3-2]: Introdotta dal n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991 202 204; FF 1989 III 362). 
+[^art_3-1]: Introdotta dal n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991 202; FF 1989 III 362). 
+[^art_3-2]: Introdotta dal n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991 202; FF 1989 III 362). 
 [^art_3-3]: [RU 1962 1323, 1966 1334, 1967 806, 1972 2532, 1977 2249, 1987 1069, 1991 362, 1991 362 857, 1992 288. RU 1998 3033 all. lett. f]. Vedi ora la L del 29 apr. 1998 sull’agricoltura (RS 910.1). 
-[^art_3-4]: Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991 202 204; FF 1989 III 362). 
-[^art_3-5]: Introdotta dal n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981 96 98; FF 1980 II 221). 
+[^art_3-4]: Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991 202; FF 1989 III 362). 
+[^art_3-5]: Introdotta dal n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981 96; FF 
 
 ### Assegnazione di sussidi
 
@@ -82,7 +82,7 @@ Delimitazione [^art_2-1] Il catasto federale della produzione agricola serve per
 
 L’Assemblea federale stabilisce, con il bilancio di previsione, l’importo massimo dei sussidi che possono essere assegnati durante l’anno di preventivo.
 
-[^art_3a-1]: Introdotto giusta il n. 23 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1). 
+[^art_3a-1]: Introdotto giusta il n. 23 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RU 1991 857; FF 1987 I 297). 
 
 ### Esigenze edilizie
 
@@ -90,7 +90,7 @@ L’Assemblea federale stabilisce, con il bilancio di previsione, l’importo ma
 
 La Confederazione accorda il sussidio soltanto se i lavori sono conformi alle esigenze della pianificazione del territorio, della protezione della natura e del paesaggio e dell’ambiente.
 
-[^art_4-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991 202 204; FF 1989 II 362). 
+[^art_4-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991 202; FF 1989 II 362). 
 
 ### Entità del sussidio federale
 
@@ -102,7 +102,7 @@ La Confederazione accorda il sussidio soltanto se i lavori sono conformi alle es
 
 <sup>3</sup> Il sussidio federale può essere vincolato alla condizione che sia assicurato il finanziamento delle spese da esso non coperte, tenuto conto delle prestazioni del committente.
 
-[^art_5-1]: Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981 96 98; FF 1980 II 221). 
+[^art_5-1]: Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981 96; FF 1980 II 221). 
 
 ### Sussidio maggiorato
 
@@ -110,7 +110,7 @@ La Confederazione accorda il sussidio soltanto se i lavori sono conformi alle es
 
 Il sussidio può, secondo la capacità finanziaria del Cantone, essere aumentato del 5 al 15 per cento delle spese computabili se il miglioramento delle condizioni d’abitazione impone al richiedente un onere eccessivo nonostante i sussidi ordinari della Confederazione e del Cantone.
 
-[^art_6-1]: Introdotto giusta il n. 23 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RS 616.1). 
+[^art_6-1]: Introdotto giusta il n. 23 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RU 1991 857; FF 1987 I 297). 
 
 ### Prestazione cantonale
 
@@ -120,7 +120,7 @@ Il sussidio può, secondo la capacità finanziaria del Cantone, essere aumentato
 
 <sup>2</sup> Tale prestazione è stabilita secondo il diritto cantonale entro i limiti della presente legge.
 
-[^art_7-1]: Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981 96 98; FF 1980 II 221). 
+[^art_7-1]: Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981 96; FF 1980 II 221). 
 
 ### Ammontare della prestazione cantonale
 
@@ -132,7 +132,7 @@ Il sussidio può, secondo la capacità finanziaria del Cantone, essere aumentato
 
 <sup>3</sup> Il Cantone può subordinare la sua prestazione alla condizione che il Comune ne assuma una parte.
 
-[^art_8-1]: Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981 96 98; FF 1980 II 221). 
+[^art_8-1]: Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981 96; FF 1980 II 221). 
 
 ### Prestazioni di terzi
 
@@ -142,7 +142,7 @@ Il sussidio può, secondo la capacità finanziaria del Cantone, essere aumentato
 
 <sup>2</sup> Le prestazioni di terzi conformemente al capoverso 1 sono computate nell’importo della prestazione cantonale soltanto ove il terzo consenta agli organi di controllo federali e cantonali, in ogni momento e nel modo che essi preferiscono, di verificare se la prestazione dei terzi sia stata effettivamente fornita e se essa non sia stata successivamente restituita.
 
-[^art_9-1]: Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981 96 98; FF 1980 II 221). 
+[^art_9-1]: Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981 96; FF 1980 II 221). 
 
 ### Carattere della prestazione cantonale
 
@@ -184,11 +184,11 @@ Il sussidio federale assegnato o versato in virtù della presente legge non può
 
 <sup>6</sup> In caso di contestazioni relative alla restituzione di sussidi federali, l’autorità federale competente emana una decisione. In caso di contestazione sul rapporto tra Confederazione e Cantoni è fatta salva l’azione di diritto amministrativo in virtù dell’articolo 116 lettera a della legge federale del 16 dicembre 1943[^art_13-4] sull’organizzazione giudiziaria.[^art_13-5]
 
-[^art_13-1]: Nuovo testo giusta il n. I della LF del 9 mar. 1978, in vigore dal 1° feb. 1979 (RU 1979 149 151: FF 1977 III 73). 
-[^art_13-2]: Nuovo testo giusta il n. I della LF del 9 mar. 1978, in vigore dal 1° feb. 1979 (RU 1979 149 151: FF 1977 III 73). 
+[^art_13-1]: Nuovo testo giusta il n. I della LF del 9 mar. 1978, in vigore dal 1° feb. 1979 (RU 1979 149; FF 1977 III 73). 
+[^art_13-2]: Nuovo testo giusta il n. I della LF del 9 mar. 1978, in vigore dal 1° feb. 1979 (RU 1979 149; FF 1977 III 73). 
 [^art_13-3]: RS 210 
 [^art_13-4]: [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784, 
-[^art_13-5]: Introdotto dal n. I della LF del 9 mar. 1978 (RU 1979 149; FF 1977 III 73). Nuovo testo giusta il. n. 23 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in vigore dal 1° gen. 1994 (RS 173.51). 
+[^art_13-5]: Introdotto dal n. I della LF del 9 mar. 1978 (RU 1979 149; FF 1977 III 73). Nuovo testo giusta il. n. 23 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in vigore dal 1° gen. 1994 (RU 1993 901). 
 
 ### Prescrizione
 
@@ -224,7 +224,7 @@ Se più diritti di pegno sono fatti valere in tempo utile, secondo l’articolo 
 
 ## IV. Obbligo d’informare, sanzioni, disposizioni penali e protezione giuridica[^iv_obbligo_d_informare_sanzioni_disposiz-1] 
 
-[^iv_obbligo_d_informare_sanzioni_disposiz-1]: Nuovo testo giusta il n. 42 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413). 
+[^iv_obbligo_d_informare_sanzioni_disposiz-1]: Nuovo testo giusta il n. 42 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413). 
 
 ### Obbligo d’informare
 
@@ -246,17 +246,17 @@ Se più diritti di pegno sono fatti valere in tempo utile, secondo l’articolo 
 
 <sup>2</sup> È fatto salvo il procedimento penale.
 
-[^art_18-1]: Nuovo testo giusta il n. 23 dell’all. della L del 5 ott. 1990, in vigore dal 1° apr. 1991 (RS 616.1). 
+[^art_18-1]: Nuovo testo giusta il n. 23 dell’all. della L del 5 ott. 1990, in vigore dal 1° apr. 1991 (RU 1991 857; FF 1987 I 297). 
 
 #### Art. 18a[^art_18a-1] <a id="art-18a"></a>
 
-[^art_18a-1]: Introdotto dal n. 42 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Abrogato dal n. 118 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32). 
+[^art_18a-1]: Introdotto dal n. 42 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Abrogato dal n. 118 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).  
 
 ## V. Finanziamento
 
 ### Art. 19[^art_19-1] <a id="art-19"></a>
 
-[^art_19-1]: Abrogato dal n. I della LF del 10 ott. 1980 (RU 1981 96; FF 1980 II 221). 
+[^art_19-1]: Abrogato dal n. I della LF del 10 ott. 1980, con effetto dal 15 feb. 1981 (RU 1981 96; FF 1980 II 221). 
 
 ## VI. Disposizioni transitorie e finali
 
@@ -274,21 +274,22 @@ Se più diritti di pegno sono fatti valere in tempo utile, secondo l’articolo 
 
 Gli aiuti finanziari previsti dalla presente legge possono essere assegnati fino all’entrata in vigore del decreto federale del 3 ottobre 2003[^art_21-2] concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni.
 
-[^art_21-1]: Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 18 apr. 2006 (RU 2006 1259 1260; FF 2005 4715). 
+[^art_21-1]: Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 18 apr. 2006 (RU 2006 1259; FF 2005 4715). 
 [^art_21-2]: FF 2003 5745 
 
 ### Esecuzione
 
 #### Art. 22 <a id="art-22"></a>
 
-<sup>1</sup> Il Consiglio federale è incaricato dell’esecuzione ed emana le necessarie disposizioni. Esso può delegare le sue competenze al Dipartimento federale dell’economia pubblica e ai servizi che ne dipendono.
+<sup>1</sup> Il Consiglio federale è incaricato dell’esecuzione ed emana le necessarie disposizioni. Esso può delegare le sue competenze al Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^art_22-1] e ai servizi che ne dipendono.
 
-<sup>2</sup> I Cantoni emanano, nel quadro del diritto federale, le prescrizioni esecutive. Essi le comunicano al Dipartimento federale dell’economia pubblica.[^art_22-1]
+<sup>2</sup> I Cantoni emanano, nel quadro del diritto federale, le prescrizioni esecutive. Essi le comunicano al DEFR.[^art_22-2]
 
-<sup>3</sup> a <sup>5</sup> ...[^art_22-2]
+<sup>3</sup> a <sup>5</sup> ...[^art_22-3]
 
-[^art_22-1]: Nuovo testo del per. 2 giusta il n. II 417 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362 369, FF 1988 II 1149). 
-[^art_22-2]: Abrogati dal n. I della LF del 9 mar. 1978 (RU 1979 149; FF 1977 III 73). 
+[^art_22-1]: Nuova espr. giusta il n. I 25 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo. 
+[^art_22-2]: Nuovo testo del per. 2 giusta il n. II 417 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149). 
+[^art_22-3]: Abrogati dal n. I della LF del 9 mar. 1978 (RU 1979 149; FF 1977 III 73). 
 
 ### Entrata in vigore
 
