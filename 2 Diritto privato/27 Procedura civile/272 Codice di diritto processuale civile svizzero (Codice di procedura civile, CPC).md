@@ -3,8 +3,8 @@ sr: "272"
 title: "Codice di diritto processuale civile svizzero del 19 dicembre 2008 (Codice di procedura civile, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20120101/it"
-version_date: "2012-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20130101/it"
+version_date: "2013-01-01"
 type: "Legge federale"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Codice di procedura civile, CPC)
 
-del 19 dicembre 2008 (Stato 1° gennaio 2012)
+del 19 dicembre 2008 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -684,7 +684,9 @@ Parte incapace di condurre la propria causa
 
 <sup>1</sup> Se una parte non è manifestamente in grado di condurre la propria causa, il giudice può ingiungerle di far capo a un rappresentante. Se la parte non ottempera a tale ingiunzione entro il termine impartito, il giudice le designa un rappresentante d’ufficio.
 
-<sup>2</sup> Il giudice avvisa l’autorità tutoria se reputa che si debbano adottare misure tutelari.
+<sup>2</sup> Il giudice avvisa l’autorità di protezione degli adulti e quella di protezione dei minori se reputa che si debbano adottare misure protettive.[^art_69-1]
+
+[^art_69-1]: Nuovo testo giusta il n. 3 dell'all. 2 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
 
 ## Capitolo 3: Litisconsorzio
 
@@ -1626,11 +1628,13 @@ Diritto assoluto di rifiuto
 - b. chi ha figli in comune con una parte;
 - c. chi è in rapporto di parentela o affinità in linea retta, o in linea collaterale fino al terzo grado incluso, con una parte;
 - d. i genitori affilianti, gli affiliati e i fratelli o sorelle affiliati di una parte;
-- e. il tutore, curatore o assistente di una parte.
+- e.[^art_165-1] il tutore o curatore di una parte.
 
 <sup>2</sup> L’unione domestica registrata è equiparata al matrimonio.
 
 <sup>3</sup> I fratellastri e sorellastre sono equiparati ai fratelli e sorelle.
+
+[^art_165-1]: Nuovo testo giusta il n. 3 dell'all. 2 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
 
 ### Art. 166 <a id="art-166"></a>
 
@@ -1640,7 +1644,8 @@ Diritto relativo di rifiuto
 
 - a. all’accertamento di fatti che potessero esporre lui stesso oppure una persona a lui vicina ai sensi dell’articolo 165 al rischio di essere sottoposto a un procedimento penale o di dover rispondere civilmente;
 - b. nella misura in cui si rendesse colpevole della violazione di un segreto secondo l’articolo 321 CP[^art_166-1]; sono eccettuati i revisori; tranne gli avvocati e gli ecclesiastici, è tuttavia tenuto a cooperare il terzo che sottostà a un obbligo di denuncia o è stato liberato dal segreto, salvo che renda verosimile che l’interesse al mantenimento del segreto prevale su quello all’accertamento della verità;
-- c. all’accertamento di fatti confidatigli nella sua qualità ufficiale o di cui è venuto a conoscenza nell’esercizio della sua funzione, se è un funzionario ai sensi dell’articolo 110 capoverso 3[^art_166-2] CP o membro di un’autorità; egli è però tenuto a deporre se sottostà a un obbligo di denuncia o è stato autorizzato a deporre dall’autorità a lui preposta; d. quando fosse chiamato a deporre in merito a fatti di cui è venuto a conoscenza nell’ambito della sua attività di difensore civico o mediatore;
+- c. all’accertamento di fatti confidatigli nella sua qualità ufficiale o di cui è venuto a conoscenza nell’esercizio della sua funzione, se è un funzionario ai sensi dell’articolo 110 capoverso 3[^art_166-2] CP o membro di un’autorità; egli è però tenuto a deporre se sottostà a un obbligo di denuncia o è stato autorizzato a deporre dall’autorità a lui preposta;
+- d. quando fosse chiamato a deporre in merito a fatti di cui è venuto a conoscenza nell’ambito della sua attività di difensore civico o mediatore;
 - e. all’accertamento dell’identità dell’autore o all’accertamento del contenuto e delle fonti delle sue proprie informazioni, se è una persona che si occupa professionalmente della pubblicazione di informazioni nella parte redazionale di un periodico oppure un suo ausiliare.
 
 <sup>2</sup> I detentori di altri segreti protetti dalla legge possono rifiutarsi di cooperare se rendono verosimile che l’interesse al mantenimento del segreto prevale su quello all’accertamento della verità.
@@ -1648,7 +1653,7 @@ Diritto relativo di rifiuto
 <sup>3</sup> Sono fatte salve le disposizioni speciali concernenti la comunicazione di dati previste dalla legislazione in materia di assicurazioni sociali.
 
 [^art_166-1]: RS 311.0 
-[^art_166-2]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10). 
+[^art_166-2]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10). 
 
 ### Art. 167 <a id="art-167"></a>
 
@@ -1914,7 +1919,9 @@ Principio
 
 <sup>1</sup> I tribunali sono tenuti a prestarsi assistenza giudiziaria.
 
-<sup>2</sup> Essi comunicano direttamente tra loro.
+<sup>2</sup> Essi comunicano direttamente tra loro[^art_194-1].
+
+[^art_194-1]: L’autorità giudiziaria svizzera territorialmente competente per le commissioni rogatorie può essere trovata in internet al seguente indirizzo: www.elorge.admin.ch 
 
 ### Art. 195 <a id="art-195"></a>
 
@@ -2535,27 +2542,30 @@ Codice civile
 
 La procedura sommaria si applica segnatamente nelle seguenti questioni:
 
-- a. diritto delle persone: 1. diritto di risposta (art. 28l CC[^art_249-1]),
-- 2. dichiarazione di scomparsa (art. 35–38 CC),
-- 3. rettificazione di un’iscrizione nel registro dello stato civile (art. 42 CC);
-- b. diritto di famiglia: fissazione di un termine per la ratifica di un negozio giuridico di un minorenne o interdetto (art. 410 CC);
+- a. diritto delle persone: 1. fissazione di un termine per la ratifica di un negozio giuridico di un minorenne o di una persona sotto curatela generale (art. 19a CC),
+- 2. diritto di risposta (art. 28l CC),
+- 3. dichiarazione di scomparsa (art. 35–38 CC),
+- 4. rettificazione di un’iscrizione nel registro dello stato civile (art. 42 CC);[^art_249-1]
+- b. ...[^art_249-2]
 - c. diritto successorio: 1. ricezione di un testamento orale (art. 507 CC),
 - 2. richiesta di garanzie in caso di successione di una persona scomparsa (art. 546 CC),
 - 3. sospensione della divisione dell’eredità e provvedimenti conservativi a salvaguardia dei diritti dei coeredi di un erede insolvente (art. 604 cpv. 2 e 3 CC);
 - d. diritti reali: 1. provvedimenti per il mantenimento del valore e dell’idoneità all’uso della cosa in comproprietà (art. 647 cpv. 2 n. 1 CC),
-- 2. iscrizione di diritti reali su fondi in caso di prescrizione straordinaria (art. 662 CC), 3. contestazione dell’opposizione ad atti di disposizione concernenti un piano o una porzione di un piano (art. 712c cpv. 3 CC),
+- 2. iscrizione di diritti reali su fondi in caso di prescrizione straordinaria (art. 662 CC),
+- 3. contestazione dell’opposizione ad atti di disposizione concernenti un piano o una porzione di un piano (art. 712c cpv. 3 CC),
 - 4. nomina e revoca dell’amministratore nella proprietà per piani (art. 712q e 712r CC),
 - 5. iscrizione provvisoria di un’ipoteca legale (art. 712i, 779d, 779k e 837–839 CC),
 - 6. fissazione del termine per la prestazione di garanzie in caso di usufrutto e revoca del possesso (art. 760 e 762 CC),
 - 7. domanda di liquidazione della sostanza oggetto di usufrutto (art. 766 CC),
 - 8. provvedimenti a garanzia dei creditori garantiti da pegno immobiliare (art. 808 cpv. 1 e 2 come pure 809–811 CC),
-- 9.[^art_249-2] designazione del rappresentante di cartelle ipotecarie (art. 850 cpv. 3 CC),
-- 10.[^art_249-3] annullamento di cartelle ipotecarie (art. 856 e 865 CC),
+- 9.[^art_249-3] designazione del rappresentante di cartelle ipotecarie (art. 850 cpv. 3 CC),
+- 10.[^art_249-4] annullamento di cartelle ipotecarie (art. 856 e 865 CC),
 - 11. annotazione di restrizioni della facoltà di disporre e iscrizioni provvisorie, se contenziose (art. 960 cpv. 1 n. 1, 961 cpv. 1 n. 1 e 966 cpv. 2 CC).
 
-[^art_249-1]: RS 210 
-[^art_249-2]: Nuovo testo giusta il n. II 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845). 
+[^art_249-1]: Nuovo testo giusta il n. 3 dell'all. 2 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
+[^art_249-2]: Abrogato dal n. 3 dell'all. 2 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
 [^art_249-3]: Nuovo testo giusta il n. II 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845). 
+[^art_249-4]: Nuovo testo giusta il n. II 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845). 
 
 ### Art. 250 <a id="art-250"></a>
 
@@ -2569,7 +2579,9 @@ La procedura sommaria si applica segnatamente nelle seguenti questioni:
 - 4. autorizzazione a eseguire la prestazione a spese del debitore (art. 98 CO),
 - 5. fissazione del termine per l’adempimento del contratto (art. 107 cpv. 1[^art_250-2] CO),
 - 6. deposito dell’importo contestato in caso di cessione (art. 168 cpv. 1 CO);
-- b. singoli contratti: 1. designazione di un perito per l’esame del risultato d’esercizio o del conteggio delle provvigioni (art. 322a cpv. 2 e 322c cpv. 2 CO),
+
+b. singoli contratti: 1. designazione di un perito per l’esame del risultato d’esercizio o del conteggio delle provvigioni (art. 322a cpv. 2 e 322c cpv. 2 CO),
+
 - 2. fissazione del termine per prestare garanzia in caso di insolvenza del datore di lavoro (art. 337a CO),
 - 3. fissazione del termine in caso di esecuzione di un’opera non conforme al contratto (art. 366 cpv. 2 CO),
 - 4. designazione di un perito per la verificazione dell’opera (art. 367 CO),
@@ -2589,16 +2601,16 @@ c. diritto societario: 1. revoca provvisoria della facoltà di rappresentanza (a
 - 7. fornitura di ragguagli ad azionisti e creditori di una società anonima, a soci di una società a garanzia limitata e a soci di una società cooperativa (art. 697 cpv. 4, 697h cpv. 2, 802 cpv. 4 e 857 cpv. 3 CO),
 - 8. verifica speciale della società anonima (art. 697a–697g CO),
 - 9. convocazione dell’assemblea generale di una società anonima o di una società cooperativa, iscrizione di un oggetto all’ordine del giorno e convocazione dell’assemblea dei soci di una società a garanzia limitata (art. 699 cpv. 4, 805 cpv. 5 n. 2 e 881 cpv. 3 CO),
-- 10. designazione di un rappresentante della società in caso di contestazione delle deliberazioni assembleari da parte dell’amministrazione (art. 706a cpv. 2, 808c e 891 cpv. 1 CO),
-- 11. nomina e revoca dell’ufficio di revisione (art. 731b CO),
+- 10. designazione di un rappresentante della società in caso di contestazione delle deliberazioni assembleari da parte dell’amministrazione (art. 706a cpv. 2, 808c e 891 cpv. 1 CO), 11. nomina e revoca dell’ufficio di revisione (art. 731b CO),
 - 12. deposito degli importi dovuti in caso di liquidazione (art. 744, 770, 826 cpv. 2 e 913 CO),
-- 13. revoca dell’amministrazione e dell’ufficio di revisione di una società cooperativa (art. 890 cpv. 2 CO); d. titoli di credito: 1. ammortamento di titoli (art. 981 CO),
+- 13. revoca dell’amministrazione e dell’ufficio di revisione di una società cooperativa (art. 890 cpv. 2 CO);
+- d. titoli di credito: 1. ammortamento di titoli (art. 981 CO),
 - 2. divieto del pagamento di una cambiale e deposito della somma della cambiale (art. 1072 CO),
 - 3. estinzione della procura conferita a un rappresentante dell’assemblea degli obbligazionisti in materia di prestiti in obbligazioni (art. 1162 cpv. 4 CO),
 - 4. convocazione dell’assemblea degli obbligazionisti su istanza degli obbligazionisti medesimi (art. 1165 cpv. 3 e 4 CO).
 
 [^art_250-1]: RS 220 
-[^art_250-2]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10). 
+[^art_250-2]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10). 
 
 ### Art. 251 <a id="art-251"></a>
 
@@ -3099,11 +3111,13 @@ Rappresentanza del figlio
 <sup>2</sup> Il giudice esamina se occorra disporre una rappresentanza in particolare nei seguenti casi:
 
 - a. i genitori propongono conclusioni differenti in merito all’attribuzione della custodia o dell’autorità parentali o in merito a questioni importanti concernenti le relazioni personali;
-- b. l’autorità tutoria o un genitore la chiede;
+- b.[^art_299-1] l’autorità di protezione dei minori o un genitore la chiede;
 - c. l’audizione dei genitori o del figlio oppure altri motivi: 1. fanno sorgere notevoli dubbi sull’adeguatezza delle conclusioni comuni dei genitori circa l’attribuzione della custodia o dell’autorità parentali o circa le relazioni personali, oppure
 - 2. inducono a prospettare misure di protezione del figlio.
 
 <sup>3</sup> La rappresentanza è ordinata in ogni caso se il figlio capace di discernimento la chiede. Il figlio può interporre reclamo contro il diniego di istituirla.
+
+[^art_299-1]: Nuovo testo giusta il n. 3 dell'all. 2 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
 
 ### Art. 300 <a id="art-300"></a>
 
@@ -4255,7 +4269,7 @@ Giurisdizione arbitrale
 
 La legge del 24 marzo 2000[^i_abrogazione-1] sul foro è abrogata.
 
-[^i_abrogazione-1]: [RU 2000 2355, 2004 2617 all. n. 3, 2005 5685 all. n. 14, 2006 5379 all. n. II 2] Le mod. possono essere consultate alla RU 2010 1739. 
+[^i_abrogazione-1]: [RU 2000 2355, 2004 2617 all. n. 3, 2005 5685 all. n. 14, 2006 5379 all. n. II 2] 
 
 ## II. Modifica
 
@@ -4273,8 +4287,8 @@ Art. 5 cpv. 1 lett. e
 
 - e. controversie secondo la legge federale del 13 giugno 2008[^1_coordinamento_del_codice_di_procedura_-2] sulla responsabilità civile in materia nucleare;
 
-[^1_coordinamento_del_codice_di_procedura_-1]: RS 732.44; FF 2008 4673 
-[^1_coordinamento_del_codice_di_procedura_-2]: RS 732.44; FF 2008 4673 
+[^1_coordinamento_del_codice_di_procedura_-1]: RS 732.44; FF 2008 4673
+[^1_coordinamento_del_codice_di_procedura_-2]: RS 732.44; FF 2008 4673
 
 ### Art. 38a <a id="art-38a"></a>
 
@@ -4290,43 +4304,14 @@ Danni nucleari
 
 Indipendentemente dal fatto che entri prima in vigore la nuova LRCN[^2_coordinamento_del_numero_19_dell_alleg-1] o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il numero 19 dell’allegato 1 CPC diverrà privo d’oggetto e la nuova LRCN risulterà modificata conformemente al numero 20 dell’allegato 1 CPC.
 
-[^2_coordinamento_del_numero_19_dell_alleg-1]: RS 732.44; FF 2008 4673 
+[^2_coordinamento_del_numero_19_dell_alleg-1]: RS 732.44; FF 2008 4673
 
 ## 3. Coordinamento con la modifica del CC del 19 dicembre 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione) 
 
-Indipendentemente dal fatto che entri prima in vigore la modifica del CC del 19 dicembre 2008[^3_coordinamento_con_la_modifica_del_cc_d-1] (Protezione degli adulti, diritto delle persone e diritto della filiazione) o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue:
+Indipendentemente dal fatto che entri prima in vigore la modifica del CC del 19 dicembre 2008[^3_coordinamento_con_la_modifica_del_cc_d-1] (Protezione degli adulti, diritto delle persone e diritto della filiazione) o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue: ... [^3_coordinamento_con_la_modifica_del_cc_d-2]
 
-Art. 69 cpv. 2
-
-<sup>2</sup> Il giudice avvisa l’autorità di protezione degli adulti e quella di protezione dei minori se reputa che si debbano adottare misure protettive.
-
-Art. 160 cpv. 2, primo periodo
-
-Concerne soltanto il testo tedesco.
-
-Art. 165 cpv. 1 lett. e
-
-<sup>1</sup> Possono rifiutarsi di prestare qualsivoglia cooperazione:
-
-- e. il tutore o curatore di una parte.
-
-Art. 249 lett. a e b
-
-La procedura sommaria si applica segnatamente nelle seguenti questioni:
-
-- a. diritto delle persone: 1. fissazione di un termine per la ratifica di un negozio giuridico di un minorenne o di una persona sotto curatela generale (art. 19a CC),
-- 2. diritto di risposta (art. 28l CC),
-- 3. dichiarazione di scomparsa (art. 35–38 CC),
-- 4. rettificazione di un’iscrizione nel registro dello stato civile (art. 42 CC);
-- b. abrogata
-
-Art. 299 cpv. 2 lett. b
-
-<sup>2</sup> Il giudice esamina se occorra disporre una rappresentanza in particolare nei seguenti casi:
-
-- b. l’autorità di protezione dei minori o un genitore la chiede;
-
-[^3_coordinamento_con_la_modifica_del_cc_d-1]: RS 210; FF 2009 141
+[^3_coordinamento_con_la_modifica_del_cc_d-1]: RS 210
+[^3_coordinamento_con_la_modifica_del_cc_d-2]: Le modifiche possono essere consultate alla RU 2010 1739.
 
 ## Indice
 
