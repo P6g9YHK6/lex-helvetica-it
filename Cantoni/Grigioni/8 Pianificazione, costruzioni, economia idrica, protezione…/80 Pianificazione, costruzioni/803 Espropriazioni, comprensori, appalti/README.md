@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [803.100](803.100%20Legge%20sulle%20espropriazioni%20del%20Cantone%20dei%20Grigioni.md) | Legge sulle espropriazioni del Cantone dei Grigioni |  | 2005-11-01 | 2011-01-01 ([GR 2010-047](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2275/pdf_file)) |
-| [803.110](803.110%20Ordinanza%20d%27esecuzione%20della%20legge%20sulle%20espropriazioni%20del%20Cantone%20dei%20Grigioni.md) | Ordinanza d'esecuzione della legge sulle espropriazioni del Cantone dei Grigioni |  | 2000-03-28 | 2009-01-01 ([GR 2008-053](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1867/pdf_file)) |
+| [803.110](803.110%20Ordinanza%20d%27esecuzione%20della%20legge%20sulle%20espropriazioni%20del%20Cantone%20dei%20Grigioni.md) | Ordinanza d'esecuzione della legge sulle espropriazioni del Cantone dei Grigioni |  | 2000-03-28 | 2013-01-01 ([GR 2012-042](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2638/pdf_file)) |
 | [803.200](803.200%20Legge%20sui%20comprensori%20del%20Cantone%20dei%20Grigioni.md) | Legge sui comprensori del Cantone dei Grigioni |  | 2005-11-01 | 2011-01-01 ([GR 2010-047](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2275/pdf_file)) |
 | [803.210](803.210%20Direttive%20per%20le%20commissioni%20dei%20comprensori%20nominate%20dal%20Governo.md) | Direttive per le commissioni dei comprensori nominate dal Governo |  | 1981-01-01 | 2008-01-01 |
 | [803.300](803.300%20Legge%20sugli%20appalti%20pubblici%20%28Lap%29.md) | Legge sugli appalti pubblici | Lap | 2004-07-01 | 2011-01-01 |
