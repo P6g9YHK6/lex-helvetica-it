@@ -3,8 +3,8 @@ sr: "251"
 title: "Legge federale del 6 ottobre 1995 sui cartelli e altre limitazioni della concorrenza (Legge sui cartelli, LCart)"
 short: "LCart"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20110101/it"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20130101/it"
+version_date: "2013-01-01"
 type: "Legge federale"
 adopted: "1995-10-06"
 in_force_since: "1996-02-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sui cartelli, LCart)
 
-del 6 ottobre 1995 (Stato 1° gennaio 2011)
+del 6 ottobre 1995 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -23,8 +23,8 @@ visti gli articoli 27 capoverso 1, 96[^legge_sui_cartelli_lcart-1], 97 capoverso
 
 decreta:
 
-[^legge_sui_cartelli_lcart-1]: A questa disp. corrisponde l’art. 31bis della Cost. federale del 29 mag. 1874 (CS 1 3) 
-[^legge_sui_cartelli_lcart-2]: A questa disp. corrisponde l’art. 64 della Cost. federale del 29 mag. 1874 (CS 1 3) 
+[^legge_sui_cartelli_lcart-1]: A questa disp. corrisponde l’art. 31bis della Cost. federale del 29 mag. 18 [CS 1 3]. 
+[^legge_sui_cartelli_lcart-2]: A questa disp. corrisponde l’art. 64 della Cost. federale del 29 mag. 1874 [CS 1 3]. 
 [^legge_sui_cartelli_lcart-3]: RS 101 
 [^legge_sui_cartelli_lcart-4]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
 [^legge_sui_cartelli_lcart-5]: FF 1995 I 389 
@@ -258,9 +258,9 @@ Organizzazione
 
 <sup>1</sup> La Commissione è indipendente dalle autorità amministrative. Essa può strutturarsi in Camere dotate di competenze decisionali autonome. In singoli casi può autorizzare un membro della presidenza a sbrigare direttamente casi urgenti o di secondaria importanza.
 
-<sup>2</sup> La Commissione è aggregata amministrativamente al Dipartimento federale dell’economia[^art_19-1] (Dipartimento).
+<sup>2</sup> La Commissione è aggregata amministrativamente al Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^art_19-1].
 
-[^art_19-1]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.  
+[^art_19-1]: Nuova espr. giusta il n. I 6 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo. 
 
 ### Art. 20 <a id="art-20"></a>
 
@@ -334,7 +334,7 @@ Inchiesta preliminare
 
 Apertura di un’inchiesta
 
-<sup>1</sup> Se esistono indizi di una limitazione illecita della concorrenza, la segreteria apre un’inchiesta d’intesa con un membro della presidenza. L’inchiesta viene aperta in ogni caso se la segreteria vi è invitata dalla Commissione o dal Dipartimento.
+<sup>1</sup> Se esistono indizi di una limitazione illecita della concorrenza, la segreteria apre un’inchiesta d’intesa con un membro della presidenza. L’inchiesta viene aperta in ogni caso se la segreteria vi è invitata dalla Commissione o dal DEFR.
 
 <sup>2</sup> La Commissione decide quali delle inchieste aperte devono essere trattate prioritariamente.
 
@@ -370,7 +370,7 @@ Decisione
 
 Autorizzazione eccezionale
 
-<sup>1</sup> Qualora la Commissione della concorrenza abbia deciso che una limitazione della concorrenza è illecita, le parti possono chiedere entro 30 giorni per il tramite del Dipartimento un’autorizzazione eccezionale del Consiglio federale per motivi preponderanti di interesse pubblico. In caso di presentazione di una simile richiesta, il termine per interporre ricorso al Tribunale amministrativo federale decorre soltanto dalla notificazione della decisione del Consiglio federale.[^art_31-1]
+<sup>1</sup> Qualora la Commissione della concorrenza abbia deciso che una limitazione della concorrenza è illecita, le parti possono chiedere entro 30 giorni per il tramite del DEFR un’autorizzazione eccezionale del Consiglio federale per motivi preponderanti di interesse pubblico. In caso di presentazione di una simile richiesta, il termine per interporre ricorso al Tribunale amministrativo federale decorre soltanto dalla notificazione della decisione del Consiglio federale.[^art_31-1]
 
 <sup>2</sup> La richiesta di un’autorizzazione eccezionale da parte del Consiglio federale può anche essere presentata entro 30 giorni dal momento in cui è passata in giudicato una decisione del Tribunale amministrativo federale o del Tribunale federale.[^art_31-2]
 
@@ -417,7 +417,7 @@ Se una concentrazione di imprese soggetta ad autorizzazione viene effettuata sen
 
 Procedura di autorizzazione eccezionale
 
-<sup>1</sup> Qualora la Commissione della concorrenza abbia vietato la concentrazione, le imprese partecipanti possono chiedere entro 30 giorni per il tramite del Dipartimento un’autorizzazione eccezionale del Consiglio federale per motivi preponderanti di interesse pubblico. In caso di presentazione di una simile richiesta, il termine per interporre ricorso al Tribunale amministrativo federale decorre soltanto dalla notificazione della decisione del Consiglio federale.[^art_36-1]
+<sup>1</sup> Qualora la Commissione della concorrenza abbia vietato la concentrazione, le imprese partecipanti possono chiedere entro 30 giorni per il tramite del DEFR un’autorizzazione eccezionale del Consiglio federale per motivi preponderanti di interesse pubblico. In caso di presentazione di una simile richiesta, il termine per interporre ricorso al Tribunale amministrativo federale decorre soltanto dalla notificazione della decisione del Consiglio federale.[^art_36-1]
 
 <sup>2</sup> La richiesta di un’autorizzazione eccezionale da parte del Consiglio federale può anche essere presentata entro 30 giorni dal momento in cui è passata in giudicato una decisione del Tribunale amministrativo federale o del Tribunale federale.[^art_36-2]
 
@@ -585,7 +585,7 @@ Sanzione in caso di limitazioni illecite della concorrenza
 - b. la limitazione della concorrenza ha cessato di esplicare i suoi effetti da oltre cinque anni prima dell’apertura dell’inchiesta;
 - c. il Consiglio federale ha autorizzato una limitazione della concorrenza in virtù dell’articolo 8.
 
-[^art_49a-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). Vedi anche la disp. fin. di detta modifica alla fine del presente testo. 
+[^art_49a-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). Vedi anche la disp. fin. di detta mod. alla fine del presente testo. 
 
 ### Art. 50[^art_50-1] <a id="art-50"></a>
 
@@ -674,17 +674,17 @@ Procedura e rimedi giuridici
 
 Accertamento dei fatti
 
-<sup>1</sup> Se una parte contraente di un accordo internazionale fa valere che determinate limitazioni della concorrenza sono incompatibili con l’accordo, il Dipartimento può incaricare la segreteria di avviare una corrispondente inchiesta preliminare.
+<sup>1</sup> Se una parte contraente di un accordo internazionale fa valere che determinate limitazioni della concorrenza sono incompatibili con l’accordo, il DEFR può incaricare la segreteria di avviare una corrispondente inchiesta preliminare.
 
-<sup>2</sup> Il Dipartimento decide su proposta della segreteria circa il seguito della procedura. Esso sente dapprima gli interessati.
+<sup>2</sup> Il DEFR decide su proposta della segreteria circa il seguito della procedura. Esso sente dapprima gli interessati.
 
 ### Art. 59 <a id="art-59"></a>
 
 Soppressione delle incompatibilità
 
-<sup>1</sup> Se nell’esecuzione di un accordo internazionale si constata che una limitazione della concorrenza è incompatibile con l’accordo, il Dipartimento può, d’intesa con il Dipartimento federale degli affari esteri, proporre alle parti interessate una conciliazione in vista della soppressione delle incompatibilità.
+<sup>1</sup> Se nell’esecuzione di un accordo internazionale si constata che una limitazione della concorrenza è incompatibile con l’accordo, il DEFR può, d’intesa con il Dipartimento federale degli affari esteri, proporre alle parti interessate una conciliazione in vista della soppressione delle incompatibilità.
 
-<sup>2</sup> Se una conciliazione non può essere attuata tempestivamente e se la parte contraente dell’accordo minaccia di prendere misure nei confronti della Svizzera, il Dipartimento può prendere, d’intesa con il Dipartimento federale degli affari esteri, le misure necessarie per sopprimere la limitazione della concorrenza.
+<sup>2</sup> Se una conciliazione non può essere attuata tempestivamente e se la parte contraente dell’accordo minaccia di prendere misure nei confronti della Svizzera, il DEFR può prendere, d’intesa con il Dipartimento federale degli affari esteri, le misure necessarie per sopprimere la limitazione della concorrenza.
 
 ## Capitolo 6a:[^capitolo_6a_45_valutazione-1] Valutazione
 
@@ -732,6 +732,11 @@ Referendum ed entrata in vigore
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
+Data dell’entrata in vigore: art. 18 a 25: 1° febbraio 1996[^art_63-1] le disposizioni rimanenti: 1° luglio 1996[^art_63-2]
+
+[^art_63-1]: DCF del 26 gen. 1996 
+[^art_63-2]: O del 17 giu. 1996 (RU 1996 1805) 
+
 ## Disposizione finale della modifica del 20 giugno 2003[^disposizione_finale_della_modifica_del_2-1]
 
 Se una limitazione attuale della concorrenza è annunciata o eliminata entro un anno dall’entrata in vigore dell’articolo 49a, non saranno prese sanzioni in virtù di tale disposizione. Allegato
@@ -742,4 +747,4 @@ Se una limitazione attuale della concorrenza è annunciata o eliminata entro un 
 
 …<sup>51</sup>
 
-<sup>51</sup> Le modifiche possono essere consultate alla RU 1996 546.
+<sup>51</sup> Le mod. possono essere consultate alla RU 1996 546.
