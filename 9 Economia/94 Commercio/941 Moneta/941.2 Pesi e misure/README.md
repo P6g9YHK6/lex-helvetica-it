@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
+![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
 
 ## Atti
 
@@ -35,7 +35,6 @@
 | [941.271](941.271%20Ordinanza%20sulla%20preparazione%20dell%27avviamento%20dell%27Istituto%20federale%20di%20metrologia.md) | Ordinanza del 16 dicembre 2011 sulla preparazione dell'avviamento dell'Istituto federale di metrologia |  | 2012-01-01 | 2012-01-01 ([RU 2011 6525](https://fedlex.data.admin.ch/eli/oc/2011/903)) |
 | [941.272](941.272%20Ordinanza%20sull%27Istituto%20federale%20di%20metrologia%20%28OIFM%29.md) | Ordinanza del 21 novembre 2012 sull'Istituto federale di metrologia (OIFM) | OIFM | 2013-01-01 | 2013-01-01 ([RU 2012 6887](https://fedlex.data.admin.ch/eli/oc/2012/832)) |
 | [941.273](941.273%20Ordinanza%20del%20METAS%20sul%20suo%20personale%20%28OPers-METAS%29.md) | Ordinanza del METAS del 24 ottobre 2012 sul suo personale (OPers-METAS) | OPers-METAS | 2013-01-01 | 2013-01-01 ([RU 2012 6893](https://fedlex.data.admin.ch/eli/oc/2012/833)) |
-| [941.281.1](941.281.1%20Ordinanza%20sulle%20prescrizioni%20tecniche%20concernenti%20le%20indicazioni%20di%20quantit%C3%A0%20che%20figurano%20sugli%E2%80%A6.md) | Ordinanza del 12 giugno 1998 sulle prescrizioni tecniche concernenti le indicazioni di quantità che figurano sugli imballaggi preconfezionati industriali |  | 1998-07-01 | 2003-08-03 ([RU 2003 1762](https://fedlex.data.admin.ch/eli/oc/2003/265)) |
 | [941.298.1](941.298.1%20Ordinanza%20sugli%20emolumenti%20di%20verificazione%20e%20di%20controllo%20in%20materia%20di%20metrologia%20%28Ordinanza%20sugli%E2%80%A6.md) | Ordinanza del 23 novembre 2005 sugli emolumenti di verificazione e di controllo in materia di metrologia (Ordinanza sugli emolumenti di verificazione, OEm-V) | OEm-V | 2006-01-01 | 2013-01-01 ([RU 2012 7243](https://fedlex.data.admin.ch/eli/oc/2012/879)) |
 | [941.298.2](941.298.2%20Ordinanza%20sugli%20emolumenti%20dell%27Istituto%20federale%20di%20metrologia%20%28Oem-METAS%29.md) | Ordinanza del 5 luglio 2006 sugli emolumenti dell'Istituto federale di metrologia (Oem-METAS) | Oem-METAS | 2007-01-01 | 2013-01-01 ([RU 2012 7245](https://fedlex.data.admin.ch/eli/oc/2012/880)) |
 | [941.299.1](941.299.1%20Ordinanza%20sull%27ora%20estiva.md) | Ordinanza del 24 settembre 1984 sull'ora estiva |  | 1985-01-01 | 2013-01-01 ([RU 2012 7247](https://fedlex.data.admin.ch/eli/oc/2012/881)) |
