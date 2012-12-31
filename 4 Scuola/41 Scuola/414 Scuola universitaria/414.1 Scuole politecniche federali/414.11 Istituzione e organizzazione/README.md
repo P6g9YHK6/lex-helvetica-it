@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -19,4 +19,3 @@
 | [414.110.372.1](414.110.372.1%20Ordinanza%20sull%27organizzazione%20del%20Politecnico%20federale%E2%80%A6%20%28Ordinanza%20sull%27organizzazione%20del%20PFL%29.md) | Ordinanza del 1° marzo 2004 sull'organizzazione del Politecnico federale di Losanna (Ordinanza sull'organizzazione del PFL) |  | 2004-10-01 | 2004-10-01 ([RU 2005 4723](https://fedlex.data.admin.ch/eli/oc/2005/624)) |
 | [414.110.373.1](414.110.373.1%20Ordinanza%20sull%27abilitazione%20al%20Politecnico%20federale%20di%20Zurigo%20%28Ordinanza%20sull%27abilitazione%20al%20PF%E2%80%A6.md) | Ordinanza del 2 giugno 2004 sull'abilitazione al Politecnico federale di Zurigo (Ordinanza sull'abilitazione al PF di Zurigo) |  | 2004-07-01 | 2008-08-01 ([RU 2008 4503](https://fedlex.data.admin.ch/eli/oc/2008/632)) |
 | [414.110.422.3](414.110.422.3%20Ordinanza%20sull%27ammissione%20al%20Politecnico%20federale%20di%20Losanna.md) | Ordinanza dell' 8 maggio 1995 sull'ammissione al Politecnico federale di Losanna |  | 1995-10-01 | 2012-08-01 ([RU 2012 3777](https://fedlex.data.admin.ch/eli/oc/2012/433)) |
-| [414.119](414.119%20Ordinanza%20sulla%20gestione%20immobiliare%20nel%20settore%20dei%20Politecnici%20federali%20%28Ordinanza%20immobiliare%20PF%29.md) | Ordinanza del 18 marzo 1999 sulla gestione immobiliare nel settore dei Politecnici federali (Ordinanza immobiliare PF) |  | 1999-01-01 | 1999-01-01 ([RU 1999 2161](https://fedlex.data.admin.ch/eli/oc/1999/337)) |
