@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [642.110.8](642.110.8%20Ordinanza%20sull%27imposizione%20delle%20persone%20fisiche%20che%20svolgono%20all%27estero%20un%27attivit%C3%A0%20per%20conto%E2%80%A6.md) | Ordinanza del 20 ottobre 1993 sull'imposizione delle persone fisiche che svolgono all'estero un'attività per conto della Confederazione o di altre corporazioni o stabilimenti svizzeri di diritto pubblico |  | 1995-01-01 | 2002-01-01 ([RU 2002 207](https://fedlex.data.admin.ch/eli/oc/2002/40)) |
 | [642.113](642.113%20Ordinanza%20concernente%20l%27apertura%20d%27inventario%20della%20successione%20ai%20fini%20dell%27imposta%20federale%E2%80%A6%20%28Oinv%29.md) | Ordinanza del 16 novembre 1994 concernente l'apertura d'inventario della successione ai fini dell'imposta federale diretta (Oinv) | Oinv | 1995-01-01 | 1995-01-01 ([RU 1994 2997](https://fedlex.data.admin.ch/eli/oc/1994/2997_2997_2997)) |
 | [642.114](642.114%20Ordinanza%20concernente%20l%27imposizione%20degli%20utili%20di%20liquidazione%20in%20caso%20di%20cessazione%E2%80%A6%20%28OULiq%29.md) | Ordinanza del 17 febbraio 2010 concernente l'imposizione degli utili di liquidazione in caso di cessazione definitiva dell'attività lucrativa indipendente (OULiq) | OULiq | 2011-01-01 | 2011-01-01 ([RU 2010 717](https://fedlex.data.admin.ch/eli/oc/2010/111)) |
+| [642.115.325.1](642.115.325.1%20Ordinanza%20sugli%20obblighi%20di%20attestazione%20per%20le%20partecipazioni%20di%20collaboratore%20%28Ordinanza%20sulle%E2%80%A6.md) | Ordinanza del 27 giugno 2012 sugli obblighi di attestazione per le partecipazioni di collaboratore (Ordinanza sulle partecipazioni di collaboratore, OParC) | OParC | 2013-01-01 | 2013-01-01 ([RU 2012 3847](https://fedlex.data.admin.ch/eli/oc/2012/449)) |
 | [642.116](642.116%20Ordinanza%20concernente%20la%20deduzione%20dei%20costi%20di%20immobili%E2%80%A6%20%28Ordinanza%20sui%20costi%20di%20immobili%29%20%281992%29.md) | Ordinanza del 24 agosto 1992 concernente la deduzione dei costi di immobili del patrimonio privato in materia di imposta federale diretta (Ordinanza sui costi di immobili) |  | 1995-01-01 | 2010-01-01 ([RU 2009 1517](https://fedlex.data.admin.ch/eli/oc/2009/219)) |
 | [642.116.1](642.116.1%20Ordinanza%20concernente%20i%20provvedimenti%20per%20l%27utilizzazione%20razionale%20dell%27energia%20e%20per%20l%27impiego%E2%80%A6.md) | Ordinanza del 24 agosto 1992 concernente i provvedimenti per l'utilizzazione razionale dell'energia e per l'impiego di energie rinnovabili |  | 1995-01-01 | 1995-01-01 ([RU 1992 1793](https://fedlex.data.admin.ch/eli/oc/1992/1795_1795_1793)) |
 | [642.116.2](642.116.2%20Ordinanza%20dell%27AFC%20concernente%20i%20costi%20deducibili%E2%80%A6%20%28Ordinanza%20dell%27AFC%20sui%20costi%20di%20immobili%29.md) | Ordinanza dell'AFC del 24 agosto 1992 concernente i costi deducibili di immobili del patrimonio privato in materia di imposta federale diretta (Ordinanza dell'AFC sui costi di immobili) |  | 1995-01-01 | 2010-01-01 ([RU 2009 1519](https://fedlex.data.admin.ch/eli/oc/2009/220)) |
