@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [941.202](941.202%20Ordinanza%20sulle%20unit%C3%A0.md) | Ordinanza del 23 novembre 1994 sulle unità |  | 1995-01-01 | 2013-01-01 ([RU 2012 7193](https://fedlex.data.admin.ch/eli/oc/2012/875)) |
 | [941.204](941.204%20Ordinanza%20sulle%20indicazioni%20di%20quantit%C3%A0%20nella%20vendita%20di%20merce%20sfusa%20e%20sugli%20imballaggi%E2%80%A6.md) | Ordinanza del 5 settembre 2012 sulle indicazioni di quantità nella vendita di merce sfusa e sugli imballaggi preconfezionati (Ordinanza sulle indicazioni di quantità, OIQ) | OIQ | 2013-01-01 | 2013-01-01 ([RU 2012 5275](https://fedlex.data.admin.ch/eli/oc/2012/607)) |
 | [941.204.1](941.204.1%20Ordinanza%20del%20DFGP%20sulle%20indicazioni%20di%20quantit%C3%A0%20nella%20vendita%20di%20merce%20sfusa%20e%20sugli%E2%80%A6%20%28OIQ-DFGP%29.md) | Ordinanza del DFGP del 10 settembre 2012 sulle indicazioni di quantità nella vendita di merce sfusa e sugli imballaggi preconfezionati (OIQ-DFGP) | OIQ-DFGP | 2013-01-01 | 2013-01-01 ([RU 2012 5301](https://fedlex.data.admin.ch/eli/oc/2012/608)) |
+| [941.206](941.206%20Ordinanza%20sulle%20competenze%20in%20materia%20di%20metrologia%20%28OCMetr%29.md) | Ordinanza del 7 dicembre 2012 sulle competenze in materia di metrologia (OCMetr) | OCMetr | 2013-01-01 | 2013-01-01 ([RU 2012 7197](https://fedlex.data.admin.ch/eli/oc/2012/876)) |
 | [941.210](941.210%20Ordinanza%20sugli%20strumenti%20di%20misurazione%20%28OStrM%29.md) | Ordinanza del 15 febbraio 2006 sugli strumenti di misurazione (OStrM) | OStrM | 2006-10-30 | 2012-06-01 ([RU 2012 2887](https://fedlex.data.admin.ch/eli/oc/2012/343)) |
 | [941.210.1](941.210.1%20Ordinanza%20del%20DFGP%20concernente%20gli%20strumenti%20di%20misurazione%20del%20livello%20sonoro.md) | Ordinanza del DFGP del 24 settembre 2010 concernente gli strumenti di misurazione del livello sonoro |  | 2011-01-01 | 2013-01-01 ([RU 2012 7183](https://fedlex.data.admin.ch/eli/oc/2012/874)) |
 | [941.210.2](941.210.2%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20utilizzati%20per%20determinare%20il%20tenore%20alcolico%E2%80%A6.md) | Ordinanza del DFGP del 5 ottobre 2010 sugli strumenti di misurazione utilizzati per determinare il tenore alcolico e la quantità di alcol (Ordinanza sulla determinazione del tenore alcolico, OTAl) | OTAl | 2011-01-01 | 2013-01-01 ([RU 2012 7183](https://fedlex.data.admin.ch/eli/oc/2012/874)) |
@@ -35,8 +36,6 @@
 | [941.272](941.272%20Ordinanza%20sull%27Istituto%20federale%20di%20metrologia%20%28OIFM%29.md) | Ordinanza del 21 novembre 2012 sull'Istituto federale di metrologia (OIFM) | OIFM | 2013-01-01 | 2013-01-01 ([RU 2012 6887](https://fedlex.data.admin.ch/eli/oc/2012/832)) |
 | [941.273](941.273%20Ordinanza%20sul%20personale%20del%20METAS%20%28OPers-METAS%29.md) | Ordinanza sul personale del METAS (OPers-METAS) | OPers-METAS | 2013-01-01 | 2013-01-01 ([RU 2012 6893](https://fedlex.data.admin.ch/eli/oc/2012/833)) |
 | [941.281.1](941.281.1%20Ordinanza%20sulle%20prescrizioni%20tecniche%20concernenti%20le%20indicazioni%20di%20quantit%C3%A0%20che%20figurano%20sugli%E2%80%A6.md) | Ordinanza del 12 giugno 1998 sulle prescrizioni tecniche concernenti le indicazioni di quantità che figurano sugli imballaggi preconfezionati industriali |  | 1998-07-01 | 2003-08-03 ([RU 2003 1762](https://fedlex.data.admin.ch/eli/oc/2003/265)) |
-| [941.292](941.292%20Ordinanza%20che%20definisce%20i%20compiti%20e%20le%20competenze%20dei%20Cantoni%20in%20materia%20di%20metrologia.md) | Ordinanza del 15 febbraio 2006 che definisce i compiti e le competenze dei Cantoni in materia di metrologia |  | 2006-10-30 | 2006-10-30 ([RU 2006 1637](https://fedlex.data.admin.ch/eli/oc/2006/253)) |
-| [941.293](941.293%20Ordinanza%20sui%20laboratori%20di%20verificazione.md) | Ordinanza del 15 febbraio 2006 sui laboratori di verificazione |  | 2006-10-30 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [941.298.1](941.298.1%20Ordinanza%20sugli%20emolumenti%20di%20verificazione%20e%20di%20controllo%20in%20materia%20di%20metrologia%20%28Ordinanza%20sugli%E2%80%A6.md) | Ordinanza del 23 novembre 2005 sugli emolumenti di verificazione e di controllo in materia di metrologia (Ordinanza sugli emolumenti di verificazione, OEm-V) | OEm-V | 2006-01-01 | 2011-07-01 ([RU 2011 2191](https://fedlex.data.admin.ch/eli/oc/2011/297)) |
 | [941.298.2](941.298.2%20Ordinanza%20sugli%20emolumenti%20dell%E2%80%99Ufficio%20federale%20di%20metrologia%20%28Oem-METAS%29.md) | Ordinanza sugli emolumenti dell’Ufficio federale di metrologia (Oem-METAS) | Oem-METAS | 2007-01-01 | 2011-01-01 ([RU 2009 4803](https://fedlex.data.admin.ch/eli/oc/2009/571)) |
 | [941.299.1](941.299.1%20Ordinanza%20sull%27ora%20estiva.md) | Ordinanza del 24 settembre 1984 sull'ora estiva |  | 1985-01-01 | 2001-11-01 ([RU 2001 2435](https://fedlex.data.admin.ch/eli/oc/2001/351)) |
