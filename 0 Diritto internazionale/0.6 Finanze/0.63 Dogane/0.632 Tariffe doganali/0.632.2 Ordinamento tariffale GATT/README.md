@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 61](https://img.shields.io/badge/Atti-61-A3261F)
+![Atti: 62](https://img.shields.io/badge/Atti-62-A3261F)
 
 ## Atti
 
@@ -24,6 +24,7 @@
 | [0.632.231.2](0.632.231.2%20Accordo%20relativo%20all%27applicazione%20dell%27articolo%20VI%20dell%27Accordo%20generale%20sulle%20tariffe%20doganali%E2%80%A6%20%281979%29.md) | Accordo del 12 aprile 1979 relativo all'applicazione dell'articolo VI dell'Accordo generale sulle tariffe doganali e il commercio |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.3](0.632.231.3%20Accordo%20relativo%20all%27applicazione%20dell%27articolo%20VII%20dell%27Accordo%20generale%20sulle%20tariffe%E2%80%A6%20%28con%20All.%29.md) | Accordo del 12 aprile 1979 relativo all'applicazione dell'articolo VII dell'Accordo generale sulle tariffe doganali e il commercio (con All.) |  | 1981-01-01 | 1981-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.41](0.632.231.41%20Accordo%20sugli%20ostacoli%20tecnici%20agli%20scambi%20%28con%20All.%29.md) | Accordo del 12 aprile 1979 sugli ostacoli tecnici agli scambi (con All.) |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
+| [0.632.231.422](0.632.231.422%20Accordo%20riveduto%20sugli%20appalti%20pubblici%20%281994%29.md) | Accordo riveduto del 15 aprile 1994 sugli appalti pubblici |  | 1996-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [0.632.231.43](0.632.231.43%20Accordo%20relativo%20alle%20procedure%20in%20materia%20di%20licenze%20d%27importazione%20%281979%29.md) | Accordo del 12 aprile 1979 relativo alle procedure in materia di licenze d'importazione |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.44](0.632.231.44%20Dichiarazione%20concernente%20le%20misure%20commerciali%20per%20proteggere%20la%20bilancia%20dei%20pagamenti%20%281979%29.md) | Dichiarazione concernente le misure commerciali per proteggere la bilancia dei pagamenti |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.53](0.632.231.53%20Obblighi%20assunti%20dalla%20Svizzera%20in%20materia%20d%27importazione%20di%20carne%20bovina%20%281979%29.md) | Obblighi assunti dalla Svizzera in materia d'importazione di carne bovina |  | 1980-01-01 | 1980-01-01 ([RU 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
