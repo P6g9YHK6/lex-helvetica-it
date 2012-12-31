@@ -3,8 +3,8 @@ sr: "531"
 title: "Legge federale dell'8 ottobre 1982 sull'approvvigionamento economico del Paese (Legge sull'approvvigionamento del Paese, LAP)"
 short: "LAP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931/20110101/it"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931/20130101/it"
+version_date: "2013-01-01"
 type: "Legge federale"
 adopted: "1982-10-08"
 in_force_since: "1983-09-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sull’approvvigionamento del Paese, LAP)
 
-dell’8 ottobre 1982 (Stato 1° gennaio 2011)
+dell’8 ottobre 1982 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -71,7 +71,7 @@ In generale
 
 <sup>4</sup> Il Consiglio federale provvede per un’informazione adeguata del pubblico, segnatamente al fine di promuovere la costituzione di scorte domestiche e di prevenire l’accaparramento.
 
-[^art_4-1]: Abgrogato dal n. I della LF del 24 mar. 2000 (RU 2001 1439; FF 1999 8173). 
+[^art_4-1]: Abgrogato dal n. I della LF del 24 mar. 2000, con effetto dal 1° lug. 2001 (RU 2001 1439; FF 1999 8173). 
 
 ### Art. 5 <a id="art-5"></a>
 
@@ -145,22 +145,22 @@ Fondi di garanzia e istituzioni analoghe
 
 <sup>1</sup> I contratti per la costituzione di scorte obbligatorie possono prevedere che i proprietari delle scorte debbano contribuire ad alimentare fondi di garanzia od altre istituzioni analoghe della loro categoria per sopperire alle spese di deposito e alle perdite conseguenti a un ribasso dei prezzi delle scorte obbligatorie.
 
-<sup>2</sup> La costituzione, la modifica e la soppressione di tali istituzioni sottostanno all’approvazione del Dipartimento federale dell’economia (DFE). Qualora, per garantire l’esecuzione, i rami economici interessati ricorrano a corporazioni o ne costituiscano, gli statuti di dette corporazioni devono essere approvati dal DFE.[^art_10-1]
+<sup>2</sup> La costituzione, la modifica e la soppressione di tali istituzioni sottostanno all’approvazione del Dipartimento federale dell’economia, della formazione e della ricerca (DEFR). Qualora, per garantire l’esecuzione, i rami economici interessati ricorrano a corporazioni o ne costituiscano, gli statuti di dette corporazioni devono essere approvati dal DEFR.[^art_10-1]
 
 <sup>3</sup> Se l’interesse pubblico lo esige, gli statuti possono derogare alle disposizioni di diritto privato riguardanti l’acquisto e la perdita della qualità di membro, nonché l’ottenimento e l’utilizzazione delle risorse.
 
-[^art_10-1]: Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001 (RU 2001 1439; FF 1999 8173). 
+[^art_10-1]: Nuovo testo giusta il n. I 15 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). 
 
 ### Art. 10a[^art_10a-1] <a id="art-10a"></a>
 
 Rispetto degli impegni internazionali
 
-<sup>1</sup> Per garantire il rispetto degli impegni internazionali, il Consiglio federale può prescrivere ai fondi di garanzia e a istituzioni simili l’ammontare massimo consentito dei contributi. Può delegare tale competenza al DFE[^art_10a-2].
+<sup>1</sup> Per garantire il rispetto degli impegni internazionali, il Consiglio federale può prescrivere ai fondi di garanzia e a istituzioni simili l’ammontare massimo consentito dei contributi. Può delegare tale competenza al DEFR[^art_10a-2].
 
 <sup>2</sup> Se l’importo massimo consentito dei contributi viene ridotto in base ad accordi internazionali, la riduzione avviene nella stessa proporzione dei dazi. In casi giustificati, sono consentite deroghe a tale norma.
 
 [^art_10a-1]: Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1794; FF 1994 IV 923) 
-[^art_10a-2]: Nuova denominazione giusta il DCF non pubblicato del 19 dic 1997. Di detta modifica è stato tenuto conto in tutto il presente testo. 
+[^art_10a-2]: Nuova espr. giusta il n. I 15 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo. 
 
 ### Art. 11 <a id="art-11"></a>
 
@@ -229,7 +229,7 @@ Imposte e tasse
 
 Depositi
 
-Ove i terreni necessari alla costruzione di locali o impianti destinati al deposito di scorte obbligatorie oppure i locali o gli impianti necessari al deposito di queste scorte non possano essere ottenuti a condizioni ragionevoli e in via amichevole, il DFE può esercitare il diritto d’espropriazione conformemente alla legge federale del 20 giugno 1930[^art_17-1] sull’espropriazione.
+Ove i terreni necessari alla costruzione di locali o impianti destinati al deposito di scorte obbligatorie oppure i locali o gli impianti necessari al deposito di queste scorte non possano essere ottenuti a condizioni ragionevoli e in via amichevole, il DEFR può esercitare il diritto d’espropriazione conformemente alla legge federale del 20 giugno 1930[^art_17-1] sull’espropriazione.
 
 [^art_17-1]: RS 711 
 
@@ -283,9 +283,9 @@ Provvedimenti
 
 - a. intensificare e adeguare la produzione indigena nel campo dell’agricoltura (esecuzione di programmi di estensione e di sfruttamento, instaurazione di un regime di coltura e di fornitura obbligatorio ecc.) come anche in quelli dell’economia energetica e dello sfruttamento dei giacimenti e dei succedanei;
 - b. acquistare merci (conclusione di negozi giuridici, azione comune degli importatori, finanziamento di queste azioni, copertura dei rischi di prezzo e dei rischi inassicurabili, obbligo di fornitura ecc.);
-- c. istituire e conservare i luoghi di produzione;
-- d. orientare la lavorazione (determinazione di procedimenti produttivi, di modi d’utilizzazione e delle quantità ecc.);
-- e. limitare le esportazioni; f. intensificare la costituzione di scorte e spostare scorte;
+- c. istituire e conservare i luoghi di produzione; d. orientare la lavorazione (determinazione di procedimenti produttivi, di modi d’utilizzazione e delle quantità ecc.);
+- e. limitare le esportazioni;
+- f. intensificare la costituzione di scorte e spostare scorte;
 - g. garantire una ripartizione equa dei beni (attribuzione, contingentamento, razionamento, blocco, antiaccaparramento ecc.);
 - h. ridurre il consumo;
 - i. garantire la prestazione di servizi, segnatamente i trasporti (obbligo di prestare il servizio, garanzia della disponibilità dei mezzi di trasporto, modificazione o abrogazione di prescrizioni concernenti l’obbligo di garantire l’esercizio, i trasporti, l’orario e il piano di volo, autorizzazione per l’alienazione e l’immobilizzazione di mezzi di trasporto ecc.).
@@ -348,7 +348,7 @@ Altri provvedimenti
 
 <sup>3</sup> Durante la validità delle prescrizioni previste nel presente articolo, il Consiglio federale può, riguardo ai beni e ai servizi di cui si tratta, ordinare la sorveglianza dei prezzi. All’occorrenza esso può stabilire prezzi massimi.
 
-<sup>4</sup> Per rimediare a situazioni di penuria, il Consiglio federale può delegare al DFE la competenza di liberare le scorte obbligatorie a titolo cautelare già nell’ambito dello stato di preparazione permanente.[^art_28-2]
+<sup>4</sup> Per rimediare a situazioni di penuria, il Consiglio federale può delegare al DEFR la competenza di liberare le scorte obbligatorie a titolo cautelare già nell’ambito dello stato di preparazione permanente.[^art_28-2]
 
 [^art_28-1]: Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001 (RU 2001 1439; FF 1999 8173). 
 [^art_28-2]: Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001 (RU 2001 1439; FF 1999 8173). 
@@ -600,7 +600,9 @@ Delitti contro provvedimenti in caso d’aggravamento della minaccia
 <sup>2</sup> Incorre nella stessa pena chiunque, intenzionalmente e nonostante comminatoria delle pene previste nel presente articolo,
 
 - a. non si attiene a una decisione notificatagli;
-- b. viola un contratto che ha concluso, se la decisione o il contratto si fondano sugli articoli 23 a 25 o su una disposizione emanata in virtù dei medesimi articoli.
+- b. viola un contratto che ha concluso,
+
+se la decisione o il contratto si fondano sugli articoli 23 a 25 o su una disposizione emanata in virtù dei medesimi articoli.
 
 <sup>3</sup> Se l’autore ha agito per negligenza, è punito con l’arresto o con la multa sino a 50 000 franchi.[^art_48-2]
 
@@ -636,7 +638,7 @@ Applicazione della legge sulle dogane
 
 Le infrazioni alle disposizioni della presente legge concernenti l’obbligo del permesso d’importazione (art. 8) e la limitazione delle importazioni (art. 23 e 28) sono punite giusta la legge federale del 1° ottobre 1925[^art_51-1] sulle dogane.
 
-[^art_51-1]: RS 631.0 
+[^art_51-1]: [CS 6 475; RU 1956 639, 1959 1397 art. 11 n. III, 1973 644, 1974 1857 all. n. 7, 1980 1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763 all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del 18 mar. 2005 sulle dogane (RS 631.0). 
 
 ## Titolo settimo: Disposizioni d’esecuzione
 
@@ -666,13 +668,12 @@ Il Consiglio federale può adottare i provvedimenti di cui agli articoli 23, 24 
 
 Organi della Confederazione
 
-<sup>1</sup> Il Consiglio federale nomina un delegato all’approvvigionamento economico del Paese proveniente dagli ambienti economici, il quale è subordinato al DFE. Il delegato dirige l’intera organizzazione dell’approvvigionamento economico del Paese. È responsabile di tutti i provvedimenti preparatori conformemente alla presente legge.[^art_53-1]
+<sup>1</sup> Il Consiglio federale nomina un delegato all’approvvigionamento economico del Paese proveniente dagli ambienti economici, il quale è subordinato al DEFR. Il delegato dirige l’intera organizzazione dell’approvvigionamento economico del Paese. È responsabile di tutti i provvedimenti preparatori conformemente alla presente legge.[^art_53-1]
 
 <sup>2</sup> L’esecuzione della presente legge incombe al delegato, all’Ufficio federale e ai seguenti settori dell’approvvigionamento economico del Paese:
 
 - a. settore dell’alimentazione;
-- b. settore dell’industria;
-- c. settore dei trasporti;
+- b. settore dell’industria; c. settore dei trasporti;
 - d. settore del lavoro.[^art_53-2]
 
 <sup>3</sup> I settori constano, oltre che di funzionari federali, di specialisti che esercitano la propria funzione a titolo accessorio e che fanno parte dell’economia e delle amministrazioni cantonali e comunali.[^art_53-3] Gli uffici possono avere una segreteria permanente.
@@ -731,7 +732,7 @@ Obbligo del segreto
 
 Chiunque cooperi nell’attività di un settore o di un’organizzazione economica che partecipa all’esecuzione della presente legge è tenuto al segreto d’ufficio.
 
-[^art_58-1]: Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001 (RU 2001 1439; FF 1999 8173). Le modifiche possono essere consultate alla RU 1983 931. 
+[^art_58-1]: Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001 (RU 2001 1439; FF 1999 8173). Le mod. possono essere consultate alla RU 1983 931. 
 
 ## Titolo ottavo: Disposizioni finali
 
@@ -752,7 +753,7 @@ Abrogazioni
 <sup>2</sup> Con l’entrata in vigore della presente legge è abrogato il decreto federale del 19 giugno 1981[^art_60-3] sull’approvvigionamento elettrico.
 
 [^art_60-1]: [RU 1956 89. RU 1983 949 art. 1, 1986 811 art. 1 cpv. 2] 
-[^art_60-2]: Vedi RS 531.02 
+[^art_60-2]: Vedi RU 1983 949 
 [^art_60-3]: [RU 1981 1801] 
 
 ### Art. 61 <a id="art-61"></a>

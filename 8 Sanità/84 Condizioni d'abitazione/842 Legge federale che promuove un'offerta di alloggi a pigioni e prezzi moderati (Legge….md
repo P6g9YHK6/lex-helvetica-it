@@ -3,58 +3,50 @@ sr: "842"
 title: "Legge federale del 21 marzo 2003 che promuove un'offerta di alloggi a pigioni e prezzi moderati (Legge sulla promozione dell'alloggio, LPrA) "
 short: "LPrA"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/423"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/423/20070101/it"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/423/20130101/it"
+version_date: "2013-01-01"
 type: "Legge federale"
 adopted: "2003-03-21"
 in_force_since: "2003-10-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Legge federale che promuove un’offerta di alloggi a pigioni e prezzi moderati 
+# Legge federale che promuove un’offerta di alloggi a pigioni e prezzi moderati
 
-## (Legge sulla promozione dell’alloggio, LPrA)
+(Legge sulla promozione dell’alloggio, LPrA)
 
-del 21 marzo 2003 (Stato 13  giugno 2006)
+del 21 marzo 2003 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto l’articolo 108 della Costituzione federale[^legge_sulla_promozione_dell_alloggio_lpr-1]; visto il messaggio del Consiglio federale del 27 febbraio 2002[^legge_sulla_promozione_dell_alloggio_lpr-2],
+visto l’articolo 108 della Costituzione federale[^preamble-1];<br>visto il messaggio del Consiglio federale del 27 febbraio 2002[^preamble-2],
 
 decreta:
 
-[^legge_sulla_promozione_dell_alloggio_lpr-1]: RS 101 
-[^legge_sulla_promozione_dell_alloggio_lpr-2]: FF 2002 2543 
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [FF **2002** 2543](https://fedlex.data.admin.ch/eli/fga/2002/399)
 
 ## Sezione 1: Disposizioni generali
 
-### Art. 1 <a id="art-1"></a>
-
-Scopo
+### Art. 1 Scopo <a id="art-1"></a>
 
 <sup>1</sup> La presente legge si prefigge di promuovere gli alloggi destinati alle economie domestiche a basso reddito nonché l’accesso alla proprietà di abitazioni.
 
 <sup>2</sup> In particolare essa intende tener conto degli interessi delle famiglie, dei nuclei monoparentali, dei disabili, degli anziani bisognosi e delle persone in formazione.
 
-### Art. 2 <a id="art-2"></a>
-
-Promozione dell’alloggio
+### Art. 2 Promozione dell’alloggio <a id="art-2"></a>
 
 <sup>1</sup> La Confederazione promuove la costruzione, il rinnovo e l’acquisto di alloggi a pigioni e prezzi moderati e sostiene l’attività delle organizzazioni di utilità pubblica attive nella costruzione di abitazioni.
 
 <sup>2</sup> Essa sostiene forme innovative di costruzione e abitazione, come pure il rinnovo degli insediamenti.
 
-### Art. 3 <a id="art-3"></a>
-
-Campo d’applicazione
+### Art. 3 Campo d’applicazione <a id="art-3"></a>
 
 <sup>1</sup> La presente legge si applica a tutti i tipi di alloggi, segnatamente alle abitazioni in locazione e in proprietà e alle case unifamiliari.
 
 <sup>2</sup> Essa non si applica alle residenze secondarie e di vacanza.
 
-### Art. 4 <a id="art-4"></a>
-
-Definizioni
+### Art. 4 Definizioni <a id="art-4"></a>
 
 <sup>1</sup> Per «alloggio» s’intende l’insieme dei locali che fungono durevolmente da abitazione.
 
@@ -62,9 +54,7 @@ Definizioni
 
 <sup>3</sup> È ritenuta «di utilità pubblica» un’attività che non ha scopo lucrativo e che serve a coprire il fabbisogno di alloggi a pigioni e prezzi moderati.
 
-### Art. 5 <a id="art-5"></a>
-
-Principi della promozione
+### Art. 5 Principi della promozione <a id="art-5"></a>
 
 La promozione si basa su:
 
@@ -73,58 +63,46 @@ La promozione si basa su:
 - c. un’organizzazione dell’alloggio e dell’ambiente circostante attenta alle esigenze delle famiglie, dei bambini e degli adolescenti, degli anziani e dei disabili;
 - d. una composizione sociale equilibrata degli abitanti.
 
-### Art. 6 <a id="art-6"></a>
-
-Fabbisogno e priorità
+### Art. 6 Fabbisogno e priorità <a id="art-6"></a>
 
 <sup>1</sup> Nei limiti dei crediti stanziati, la promozione avviene in funzione del fabbisogno dimostrato di alloggi a pigioni e prezzi moderati.
 
-<sup>2</sup> Il Dipartimento federale dell’economia (Dipartimento) può definire priorità secondo le esigenze del mercato dell’alloggio.
+<sup>2</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^art_6-1] può definire priorità secondo le esigenze del mercato dell’alloggio.
 
-### Art. 7 <a id="art-7"></a>
+[^art_6-1]: Nuova espr. giusta il n. I 24 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 ([RU **2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)). Di detta mod. é tenuto conto in tutto il presente testo.
 
-Rinnovo di alloggi esistenti
+### Art. 7 Rinnovo di alloggi esistenti <a id="art-7"></a>
 
 Il Consiglio federale stabilisce le condizioni particolari alle quali l’aiuto federale è accordato per il rinnovo di alloggi esistenti.
 
-### Art. 8 <a id="art-8"></a>
-
-Limiti dei costi
+### Art. 8 Limiti dei costi <a id="art-8"></a>
 
 <sup>1</sup> La costruzione, il rinnovo e l’acquisto di alloggi soggiacciono a limiti di costi. I locali secondari sono adeguatamente considerati.
 
 <sup>2</sup> L’Ufficio federale delle abitazioni (Ufficio federale) stabilisce i limiti dei costi.
 
-### Art. 9 <a id="art-9"></a>
-
-Obbligo d’informare
+### Art. 9 Obbligo d’informare <a id="art-9"></a>
 
 <sup>1</sup> Le persone che chiedono od ottengono l’aiuto federale devono fornire le informazioni necessarie secondo l’articolo 11 capoversi 2 e 3 della legge federale del 5 ottobre 1990[^art_9-1] sui sussidi.
 
 <sup>2</sup> In caso di violazione dell’obbligo d’informare, sono applicabili le sanzioni di diritto amministrativo previste nell’articolo 40 della legge del 5 ottobre 1990 sui sussidi.
 
-[^art_9-1]: RS 616.1 
+[^art_9-1]: [RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)
 
 ## Sezione 2: Abitazioni a pigioni moderate
 
-### Art. 10 <a id="art-10"></a>
-
-Principio
+### Art. 10 Principio <a id="art-10"></a>
 
 La Confederazione promuove l’offerta di abitazioni a pigioni moderate per persone economicamente o socialmente sfavorite.
 
-### Art. 11 <a id="art-11"></a>
-
-Strumenti
+### Art. 11 Strumenti <a id="art-11"></a>
 
 Ai fini della promozione sono impiegati:
 
 - a. mutui senza interessi o a saggi d’interesse favorevoli;
 - b. fideiussioni.
 
-### Art. 12[^art_12-1] <a id="art-12"></a>
-
-Mutui senza interessi o a saggi d’interesse favorevoli
+### Art. 12[^art_12-1] Mutui senza interessi o a saggi d’interesse favorevoli <a id="art-12"></a>
 
 <sup>1</sup> L’Ufficio federale può versare mutui ai proprietari di abitazioni in locazione e ai titolari di un diritto di superficie su abitazioni in locazione, se:
 
@@ -147,31 +125,23 @@ Mutui senza interessi o a saggi d’interesse favorevoli
 
 <sup>5</sup> Essi devono essere ammortati.
 
-[^art_12-1]: L’applicazione di questo art. é sospesa fino al 31 dic. 2008 giusta n. I 14 della LF del 19 dic. 2003 sul programma di sgravio 2003, con effetto dal 1° gen. 2005 (RU 2004 1633 1647; FF 2003 4857). 
+[^art_12-1]: L’applicazione di questo art. é sospesa fino al 31 dic. 2008 giusta n. I 14 della LF del 19 dic. 2003 sul programma di sgravio 2003, con effetto dal 1° gen. 2005 ([RU **2004** 1633](https://fedlex.data.admin.ch/eli/oc/2004/200); [FF **2003** 4857](https://fedlex.data.admin.ch/eli/fga/2003/887)).
 
-### Art. 13 <a id="art-13"></a>
-
-Spese accessorie
+### Art. 13 Spese accessorie <a id="art-13"></a>
 
 Le spese accessorie possono essere fatturate separatamente ai locatari.
 
-### Art. 14 <a id="art-14"></a>
-
-Obbligo di riversare la riduzione degli interessi
+### Art. 14 Obbligo di riversare la riduzione degli interessi <a id="art-14"></a>
 
 I proprietari e i titolari di un diritto di superficie sono obbligati a riversare ai locatari, diminuendo le pigioni, la riduzione dei costi immobiliari conseguita grazie all’ottenimento di mutui senza interessi o a saggi d’interesse favorevoli.
 
-### Art. 15 <a id="art-15"></a>
-
-Verifica delle condizioni per la riduzione degli interessi
+### Art. 15 Verifica delle condizioni per la riduzione degli interessi <a id="art-15"></a>
 
 <sup>1</sup> I servizi competenti verificano il rispetto delle prescrizioni determinanti in materia di reddito, sostanza e occupazione delle abitazioni.
 
 <sup>2</sup> I locatari devono fornire loro le informazioni occorrenti.
 
-### Art. 16 <a id="art-16"></a>
-
-Calcolo dei mutui
+### Art. 16 Calcolo dei mutui <a id="art-16"></a>
 
 <sup>1</sup> I mutui sono accordati sotto forma di importi forfettari in funzione della grandezza dell’abitazione.
 
@@ -179,25 +149,19 @@ Calcolo dei mutui
 
 <sup>3</sup> Per gli alloggi esistenti ci si fonda sull’entità del rinnovo. Non possono però essere superati gli importi forfetari secondo il capoverso 1.
 
-### Art. 17 <a id="art-17"></a>
-
-Calcolo della riduzione degli interessi
+### Art. 17 Calcolo della riduzione degli interessi <a id="art-17"></a>
 
 <sup>1</sup> La riduzione degli interessi sui mutui è calcolata in modo da ottenere la diminuzione voluta delle pigioni.
 
 <sup>2</sup> L’Ufficio federale può adeguare il saggio d’interesse alla situazione economica e all’evoluzione generale dei redditi.
 
-### Art. 18 <a id="art-18"></a>
-
-Fideiussioni
+### Art. 18 Fideiussioni <a id="art-18"></a>
 
 <sup>1</sup> L’Ufficio federale può garantire mutui ipotecari di grado posteriore se i proprietari dispongono di una determinata somma di capitale proprio.
 
 <sup>2</sup> La pigione è stabilita in base ai costi immobiliari.
 
-### Art. 19 <a id="art-19"></a>
-
-Durata dell’aiuto federale
+### Art. 19 Durata dell’aiuto federale <a id="art-19"></a>
 
 <sup>1</sup> L’aiuto federale è accordato per 25 anni al massimo.
 
@@ -205,9 +169,7 @@ Durata dell’aiuto federale
 
 <sup>3</sup> Su domanda e con il consenso dell’Ufficio federale, è possibile porre fine anticipatamente all’aiuto federale se i mutui sono stati rimborsati e la Confederazione è stata liberata dalla fideiussione.
 
-### Art. 20 <a id="art-20"></a>
-
-Mantenimento della destinazione
+### Art. 20 Mantenimento della destinazione <a id="art-20"></a>
 
 <sup>1</sup> Gli alloggi che fruiscono delle misure di promozione devono essere utilizzati unicamente a scopo abitativo per tutta la durata dell’aiuto federale (divieto di cambiamento della destinazione).
 
@@ -217,32 +179,24 @@ Mantenimento della destinazione
 
 <sup>4</sup> I diritti di compera e di prelazione possono essere ceduti ai Cantoni, ai Comuni e alle organizzazioni di utilità pubblica attive nella costruzione di abitazioni.
 
-### Art. 21 <a id="art-21"></a>
-
-Realizzazione forzata
+### Art. 21 Realizzazione forzata <a id="art-21"></a>
 
 La realizzazione forzata di un oggetto in locazione che fruisce delle misure di promozione pone fine all’aiuto federale.
 
 ## Sezione 3: Abitazioni in proprietà a prezzi moderati
 
-### Art. 22 <a id="art-22"></a>
-
-Principio
+### Art. 22 Principio <a id="art-22"></a>
 
 La Confederazione promuove la costruzione, il rinnovo e l’acquisto di abitazioni in proprietà a prezzi moderati.
 
-### Art. 23 <a id="art-23"></a>
-
-Strumenti
+### Art. 23 Strumenti <a id="art-23"></a>
 
 Ai fini della promozione sono impiegati:
 
 - a. mutui senza interessi o a saggi d’interesse favorevoli;
 - b. fideiussioni al regresso.
 
-### Art. 24[^art_24-1] <a id="art-24"></a>
-
-Mutui senza interessi o a saggi d’interesse favorevoli
+### Art. 24[^art_24-1] Mutui senza interessi o a saggi d’interesse favorevoli <a id="art-24"></a>
 
 <sup>1</sup> L’Ufficio federale può accordare per abitazioni in proprietà mutui garantiti da pegno immobiliare.
 
@@ -252,19 +206,15 @@ Mutui senza interessi o a saggi d’interesse favorevoli
 
 <sup>4</sup> L’Ufficio federale determina gli importi forfettari.
 
-[^art_24-1]: L’applicazione di questo art. é sospesa fino al 31 dic. 2008 giusta n. I 14 della LF del 19 dic. 2003 sul programma di sgravio 2003, con effetto dal 1° gen. 2005 (RU 2004 1633 1647; FF 2003 4857). 
+[^art_24-1]: L’applicazione di questo art. é sospesa fino al 31 dic. 2008 giusta n. I 14 della LF del 19 dic. 2003 sul programma di sgravio 2003, con effetto dal 1° gen. 2005 ([RU **2004** 1633](https://fedlex.data.admin.ch/eli/oc/2004/200); [FF **2003** 4857](https://fedlex.data.admin.ch/eli/fga/2003/887)).
 
-### Art. 25 <a id="art-25"></a>
-
-Calcolo della riduzione degli interessi
+### Art. 25 Calcolo della riduzione degli interessi <a id="art-25"></a>
 
 <sup>1</sup> La riduzione degli interessi sui mutui è calcolata in modo che vi sia una diminuzione sostanziale dei costi d’abitazione per i gruppi d’abitanti interessati.
 
 <sup>2</sup> L’Ufficio federale può adeguare il saggio d’interesse alla situazione economica e all’evoluzione generale dei redditi.
 
-### Art. 26 <a id="art-26"></a>
-
-Fideiussioni al regresso
+### Art. 26 Fideiussioni al regresso <a id="art-26"></a>
 
 <sup>1</sup> L’Ufficio federale può concedere fideiussioni al regresso per garantire fideiussioni di istituti di fideiussione ipotecaria, se esse servono ad assicurare il finanziamento di abitazioni in proprietà a prezzi moderati.
 
@@ -272,17 +222,13 @@ Fideiussioni al regresso
 
 <sup>3</sup> Il Consiglio federale disciplina la ripartizione adeguata dei rischi fra gli istituti di fideiussione ipotecaria e la Confederazione.
 
-### Art. 27 <a id="art-27"></a>
-
-Beneficiari dell’aiuto federale
+### Art. 27 Beneficiari dell’aiuto federale <a id="art-27"></a>
 
 <sup>1</sup> L’aiuto federale è versato ai proprietari.
 
 <sup>2</sup> Sono equiparati ai proprietari i titolari di altri diritti reali o personali che conferiscono un diritto d’abitazione equivalente a quello derivante dalla proprietà.
 
-### Art. 28 <a id="art-28"></a>
-
-Condizioni per ottenere l’aiuto federale
+### Art. 28 Condizioni per ottenere l’aiuto federale <a id="art-28"></a>
 
 <sup>1</sup> Mutui o fideiussioni al regresso sono accordati se il proprietario:
 
@@ -300,49 +246,37 @@ Condizioni per ottenere l’aiuto federale
 - c. i limiti di reddito e di sostanza;
 - d. le condizioni alle quali è consentita in via eccezionale la locazione.
 
-### Art. 29 <a id="art-29"></a>
-
-Verifica delle condizioni per la riduzione degli interessi
+### Art. 29 Verifica delle condizioni per la riduzione degli interessi <a id="art-29"></a>
 
 <sup>1</sup> I servizi competenti verificano il rispetto dei limiti determinanti in materia di reddito, sostanza e occupazione delle abitazioni.
 
 <sup>2</sup> I proprietari devono fornire loro le informazioni occorrenti.
 
-### Art. 30 <a id="art-30"></a>
-
-Durata dell’aiuto federale
+### Art. 30 Durata dell’aiuto federale <a id="art-30"></a>
 
 <sup>1</sup> L’aiuto federale è accordato per 25 anni al massimo.
 
 <sup>2</sup> Su domanda e con il consenso dell’Ufficio federale, è possibile porre fine anticipatamente all’aiuto federale se i mutui sono stati rimborsati e la Confederazione è stata liberata dalla fideiussione al regresso.
 
-### Art. 31 <a id="art-31"></a>
-
-Mantenimento della destinazione
+### Art. 31 Mantenimento della destinazione <a id="art-31"></a>
 
 <sup>1</sup> Le abitazioni in proprietà che fruiscono delle misure di promozione devono essere utilizzate unicamente a scopo abitativo per tutta la durata dell’aiuto federale.
 
 <sup>2</sup> A garanzia del mantenimento della destinazione, il divieto di cambiamento della destinazione e la limitazione del diritto d’alienazione sono menzionati a registro fondiario quali restrizioni di diritto pubblico della proprietà.
 
-### Art. 32 <a id="art-32"></a>
-
-Realizzazione forzata
+### Art. 32 Realizzazione forzata <a id="art-32"></a>
 
 La realizzazione forzata di un oggetto in proprietà che fruisce delle misure di promozione pone fine all’aiuto federale.
 
-## Sezione 4: Organizzazioni di utilità pubblica attive nella costruzione di abitazioni 
+## Sezione 4: Organizzazioni di utilità pubblica attive nella costruzione di abitazioni
 
-### Art. 33 <a id="art-33"></a>
-
-Principio
+### Art. 33 Principio <a id="art-33"></a>
 
 <sup>1</sup> La Confederazione promuove l’attività di organizzazioni di utilità pubblica attive nella costruzione di abitazioni al fine di coprire il fabbisogno di alloggi a pigioni e prezzi moderati.
 
 <sup>2</sup> Il Consiglio federale stabilisce le esigenze minime che tali organizzazioni devono soddisfare quanto a definizione e garanzia dello scopo, gestione, presentazione dei conti e statuti.
 
-### Art. 34 <a id="art-34"></a>
-
-Strumenti
+### Art. 34 Strumenti <a id="art-34"></a>
 
 Ai fini della promozione sono impiegati:
 
@@ -351,18 +285,14 @@ Ai fini della promozione sono impiegati:
 - c. mutui senza interessi o a saggi d’interesse favorevoli;
 - d. partecipazioni al capitale.
 
-### Art. 35 <a id="art-35"></a>
-
-Fideiussioni
+### Art. 35 Fideiussioni <a id="art-35"></a>
 
 L’Ufficio federale può garantire i prestiti in obbligazioni di centrali d’emissione di utilità pubblica che, con i fondi raccolti, accordano mutui per la promozione di alloggi a pigioni e prezzi moderati a:
 
 - a. operatori che svolgono un’attività di utilità pubblica nella costruzione di abitazioni;
 - b. associazioni di proprietari costituite a fini di utilità pubblica che adempiono le norme di cui all’articolo 28 capoverso 1.
 
-### Art. 36 <a id="art-36"></a>
-
-Fideiussioni al regresso
+### Art. 36 Fideiussioni al regresso <a id="art-36"></a>
 
 <sup>1</sup> L’Ufficio federale può accordare fideiussioni al regresso per garantire fideiussioni di istituti di fideiussione ipotecaria, se esse servono ad assicurare il finanziamento di abitazioni a pigioni moderate di operatori che svolgono un’attività di utilità pubblica nella costruzione di abitazioni.
 
@@ -370,39 +300,29 @@ Fideiussioni al regresso
 
 <sup>3</sup> Il Consiglio federale disciplina la ripartizione adeguata dei rischi fra gli istituti di fideiussione ipotecaria e la Confederazione e fissa l’ammontare del capitale proprio necessario.
 
-### Art. 37 <a id="art-37"></a>
-
-Mutui senza interessi o a saggi d’interesse favorevoli a organizzazioni mantello
+### Art. 37 Mutui senza interessi o a saggi d’interesse favorevoli a organizzazioni mantello <a id="art-37"></a>
 
 <sup>1</sup> L’Ufficio federale può mettere risorse finanziarie a disposizione di organizzazioni mantello di operatori che svolgono un’attività di utilità pubblica nella costruzione di abitazioni, affinché tali organizzazioni possano accordare mutui senza interessi o a saggi d’interesse favorevoli ai committenti di utilità pubblica che costruiscono o rinnovano alloggi a pigioni e prezzi moderati.
 
 <sup>2</sup> Il Consiglio federale disciplina le modalità.
 
-### Art. 38 <a id="art-38"></a>
-
-Partecipazioni al capitale
+### Art. 38 Partecipazioni al capitale <a id="art-38"></a>
 
 L’Ufficio federale può partecipare in casi eccezionali al capitale di organizzazioni di utilità pubblica attive nella costruzione di abitazioni.
 
-### Art. 39 <a id="art-39"></a>
-
-Controllo
+### Art. 39 Controllo <a id="art-39"></a>
 
 <sup>1</sup> L’Ufficio federale controlla regolarmente l’attività delle organizzazioni mantello, delle centrali d’emissione, degli istituti di fideiussione ipotecaria e delle altre istituzioni.
 
 <sup>2</sup> Tali organismi sono tenuti a riferire all’Ufficio federale, in particolare sull’efficacia della loro attività.
 
-### Art. 40 <a id="art-40"></a>
-
-Sospensione straordinaria delle misure di promozione
+### Art. 40 Sospensione straordinaria delle misure di promozione <a id="art-40"></a>
 
 Le misure di promozione dell’attività di un’organizzazione di utilità pubblica attiva nella costruzione di abitazioni vengono sospese se l’organizzazione non soddisfa più i requisiti essenziali.
 
 ## Sezione 5: Ricerca
 
-### Art. 41 <a id="art-41"></a>
-
-Promozione della ricerca
+### Art. 41 Promozione della ricerca <a id="art-41"></a>
 
 <sup>1</sup> Nei limiti dei crediti stanziati, l’Ufficio federale può promuovere la ricerca nel settore dell’alloggio. Essa deve servire in particolare ad aumentare la trasparenza del mercato e a elaborare le basi per migliorare l’offerta di alloggi e l’habitat.
 
@@ -414,9 +334,7 @@ Promozione della ricerca
 
 <sup>3</sup> Esso può collaborare con organizzazioni internazionali.
 
-### Art. 42 <a id="art-42"></a>
-
-Obbligo d’informare
+### Art. 42 Obbligo d’informare <a id="art-42"></a>
 
 <sup>1</sup> Per quanto sia necessario alla ricerca e non vi si opponga alcun interesse preponderante privato o pubblico, le persone fisiche e giuridiche di diritto privato o pubblico sono obbligate a fornire entro un termine adeguato e gratuitamente informazioni veritiere.
 
@@ -424,26 +342,20 @@ Obbligo d’informare
 
 ## Sezione 6: Finanziamento ed emolumenti
 
-### Art. 43 <a id="art-43"></a>
-
-Approntamento delle risorse finanziarie
+### Art. 43 Approntamento delle risorse finanziarie <a id="art-43"></a>
 
 L’Assemblea federale decide mediante decreto federale semplice crediti d’impegno a termine per:
 
 - a. mutui senza interessi e a saggi d’interesse favorevoli secondo gli articoli 11 lettera a, 23 lettera a e 34 lettera c, nonché partecipazioni al capitale secondo l’articolo 34 lettera d;
 - b. fideiussioni e fideiussioni al regresso secondo gli articoli 11 lettera b, 23 lettera b e 34 lettere a e b.
 
-### Art. 44 <a id="art-44"></a>
-
-Emolumenti
+### Art. 44 Emolumenti <a id="art-44"></a>
 
 <sup>1</sup> Per decisioni e prestazioni in virtù della presente legge possono essere riscossi emolumenti.
 
 <sup>2</sup> Il Consiglio federale stabilisce le tariffe degli emolumenti.
 
-### Art. 45 <a id="art-45"></a>
-
-Esenzione dagli emolumenti
+### Art. 45 Esenzione dagli emolumenti <a id="art-45"></a>
 
 <sup>1</sup> Le menzioni nel registro fondiario previste dalla presente legge e le relative modifiche sono esenti da emolumenti.
 
@@ -451,9 +363,7 @@ Esenzione dagli emolumenti
 
 ## Sezione 7: Esecuzione
 
-### Art. 46 <a id="art-46"></a>
-
-Competenze
+### Art. 46 Competenze <a id="art-46"></a>
 
 <sup>1</sup> Il Consiglio federale emana le disposizione d’esecuzione.
 
@@ -461,9 +371,7 @@ Competenze
 
 <sup>3</sup> Esso coordina ed armonizza l’esecuzione con l’attività dei Cantoni, dei Comuni e delle organizzazioni di utilità pubblica attive nella costruzione di abitazioni.
 
-### Art. 47 <a id="art-47"></a>
-
-Delega di compiti d’esecuzione; mandati di prestazione
+### Art. 47 Delega di compiti d’esecuzione; mandati di prestazione <a id="art-47"></a>
 
 <sup>1</sup> L’Ufficio federale può delegare compiti inerenti all’esecuzione della presente legge a organizzazioni mantello, centrali d’emissione, istituti di fideiussione ipotecaria e altre istituzioni idonee.
 
@@ -474,15 +382,11 @@ Delega di compiti d’esecuzione; mandati di prestazione
 - a. genere, entità e indennizzo delle prestazioni che devono essere fornite dagli enti incaricati;
 - b. le modalità di presentazione di un rapporto periodico, del controllo di qualità, dell’allestimento del preventivo e della presentazione dei conti.
 
-### Art. 48 <a id="art-48"></a>
+### Art. 48 Valutazione <a id="art-48"></a>
 
-Valutazione
+Il Consiglio federale provvede affinché le misure adottate in virtù della presente legge siano valutate scientificamente. Una volta terminata la valutazione, il DEFR riferisce al Consiglio federale e presenta proposte per il seguito.
 
-Il Consiglio federale provvede affinché le misure adottate in virtù della presente legge siano valutate scientificamente. Una volta terminata la valutazione, il Dipartimento riferisce al Consiglio federale e presenta proposte per il seguito.
-
-### Art. 49 <a id="art-49"></a>
-
-Commissione federale dell’abitazione
+### Art. 49 Commissione federale dell’abitazione <a id="art-49"></a>
 
 <sup>1</sup> Il Consiglio federale istituisce la Commissione federale dell’abitazione (Commissione). Ne nomina i membri assicurando una rappresentanza paritetica delle cerchie interessate.
 
@@ -491,13 +395,11 @@ Commissione federale dell’abitazione
 - a. fornisce consulenza al Consiglio federale nelle questioni riguardanti l’alloggio;
 - b. segue le ripercussioni della presente legge;
 - c. osserva l’evoluzione del mercato dell’alloggio;
-- d. presenta al Consiglio federale e al Dipartimento proposte di modifiche di legge e misure d’esecuzione.
+- d. presenta al Consiglio federale e al DEFR proposte di modifiche di legge e misure d’esecuzione.
 
 <sup>3</sup> La segreteria della Commissione è tenuta dall’Ufficio federale.
 
-### Art. 50 <a id="art-50"></a>
-
-Protezione dei dati
+### Art. 50 Protezione dei dati <a id="art-50"></a>
 
 <sup>1</sup> L’Ufficio federale gestisce un sistema d’informazioni allo scopo di verificare se vi è diritto all’aiuto federale. Il sistema può contenere dati personali degni di particolare protezione su misure dell’assistenza sociale.
 
@@ -507,35 +409,27 @@ Protezione dei dati
 
 <sup>4</sup> Il Consiglio federale disciplina in particolare la gestione del sistema d’informazioni, la responsabilità del trattamento dei dati, le categorie di dati da rilevare nonché la loro durata di conservazione, l’autorizzazione per l’accesso e il trattamento e la sicurezza dei dati.
 
-### Art. 51 <a id="art-51"></a>
-
-Sanzioni di diritto amministrativo
+### Art. 51 Sanzioni di diritto amministrativo <a id="art-51"></a>
 
 <sup>1</sup> L’assegnazione o il versamento dell’aiuto federale è rifiutato a chiunque induca in errore o tenti di indurre in errore l’autorità fornendo indicazioni inesatte o alterando o dissimulando i fatti; le prestazioni già fornite devono essere restituite.
 
 <sup>2</sup> Chi viola il capoverso 1 o gli articoli 37 e 38 della legge federale del 5 ottobre 1990[^art_51-1] sui sussidi può essere escluso dalla concessione degli aiuti federali secondo la presente legge o secondo altri atti normativi della Confederazione o dall’aggiudicazione di lavori della Confederazione.
 
-[^art_51-1]: RS 616.1 
+[^art_51-1]: [RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)
 
-### Art. 52 <a id="art-52"></a>
-
-Disposizioni penali
+### Art. 52 Disposizioni penali <a id="art-52"></a>
 
 Ai delitti, al conseguimento fraudolento di un profitto e al perseguimento penale si applicano gli articoli 37–39 della legge federale del 5 ottobre 1990[^art_52-1] sui sussidi.
 
-[^art_52-1]: RS 616.1 
+[^art_52-1]: [RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)
 
-### Art. 53 <a id="art-53"></a>
-
-Misure straordinarie
+### Art. 53 Misure straordinarie <a id="art-53"></a>
 
 Se il beneficiario dell’aiuto federale non è più in grado di soddisfare gli impegni finanziari, l’Ufficio federale può rinunciare in tutto o in parte al rimborso dei mutui e onorare anticipatamente le fideiussioni escludendo il suo diritto di regresso quale garante, se in tal modo i rischi per la Confederazione vengono nel complesso ridotti.
 
 ## Sezione 8: Procedura e rimedi giuridici
 
-### Art. 54 <a id="art-54"></a>
-
-Controllo delle pigioni
+### Art. 54 Controllo delle pigioni <a id="art-54"></a>
 
 <sup>1</sup> Per tutta la durata dell’aiuto federale, l’Ufficio federale controlla le pigioni negli immobili che beneficiano delle misure di promozione secondo la sezione 2.
 
@@ -545,19 +439,15 @@ Controllo delle pigioni
 
 <sup>4</sup> Per la verifica delle spese accessorie sono competenti le autorità di conciliazione secondo il Codice delle obbligazioni[^art_54-1].
 
-[^art_54-1]: RS 220 
+[^art_54-1]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
-### Art. 55 <a id="art-55"></a>
-
-Trattamento delle domande da parte di terzi incaricati
+### Art. 55 Trattamento delle domande da parte di terzi incaricati <a id="art-55"></a>
 
 Alle domande secondo gli articoli 24, 26, 36 e 37 trattate da terzi incaricati è applicabile la procedura prevista dalle disposizioni della legge federale del 5 ottobre 1990[^art_55-1] sui sussidi.
 
-[^art_55-1]: RS 616.1 
+[^art_55-1]: [RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)
 
-### Art. 56 <a id="art-56"></a>
-
-Protezione giuridica
+### Art. 56 Protezione giuridica <a id="art-56"></a>
 
 <sup>1</sup> Le decisioni di istituti di fideiussione ipotecaria, organizzazioni mantello e altre istituzioni sono impugnabili mediante ricorso all’Ufficio federale.
 
@@ -565,29 +455,25 @@ Protezione giuridica
 
 <sup>3</sup> Per il rimanente si applicano le disposizioni generali sulla procedura federale.
 
-[^art_56-1]: Abrogato dal n. 116 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32). 
+[^art_56-1]: Abrogato dal n. 116 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ### Art. 57[^art_57-1] <a id="art-57"></a>
 
-[^art_57-1]: Abrogato dal n. 116 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32). 
+[^art_57-1]: Abrogato dal n. 116 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ## Sezione 9: Disposizioni finali
 
-### Art. 58 <a id="art-58"></a>
-
-Diritto previgente: abrogazione
+### Art. 58 Diritto previgente: abrogazione <a id="art-58"></a>
 
 I seguenti atti normativi sono abrogati:
 
 - 1. legge federale del 19 marzo 1965[^art_58-1] per promuovere la costruzione d’abitazioni;
 - 2. decreto federale dell’11 marzo 1971[^art_58-2] concernente il finanziamento suppletivo della costruzione d’abitazioni.
 
-[^art_58-1]: [RU 1966 449, 1970 891, 1973 448 1115, 1977 2249 I 622, 1991 362 II 415, 1992 288 all. n. 40] 
-[^art_58-2]: [RU 1971 348] 
+[^art_58-1]: [[RU **1966** 449](https://fedlex.data.admin.ch/eli/oc/1966/433_449_449), [**1970** 891](https://fedlex.data.admin.ch/eli/oc/1970/891_891_891), [**1973** 448](https://fedlex.data.admin.ch/eli/oc/1973/448_448_448)[1115](https://fedlex.data.admin.ch/eli/oc/1973/1116_1116_1115), [**1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)I 622, [**1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362)II 415, [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)all. n. 40]
+[^art_58-2]: [[RU **1971** 348](https://fedlex.data.admin.ch/eli/oc/1971/347_348_348)]
 
-### Art. 59 <a id="art-59"></a>
-
-Disposizioni transitorie
+### Art. 59 Disposizioni transitorie <a id="art-59"></a>
 
 <sup>1</sup> Le domande presentate in virtù della legge federale del 4 ottobre 1974[^art_59-1] che promuove la costruzione d’abitazioni e l’accesso alla loro proprietà (LCAP) e per le quali prima dell’entrata in vigore della presente legge non era stata emanata alcuna decisione sull’assegnazione di aiuti federali sono trattate conformemente al nuovo diritto.
 
@@ -605,20 +491,20 @@ Disposizioni transitorie
 - b. altri creditori interessati rinunciano in misura considerevole ai loro crediti;
 - c. il proprietario investe nuovi mezzi per il finanziamento.
 
-[^art_59-1]: RS 843 
+[^art_59-1]: [RS **843**](https://fedlex.data.admin.ch/eli/cc/1975/498_498_498)
 
-### Art. 60 <a id="art-60"></a>
-
-Mutui accordati secondo il diritto anteriore
+### Art. 60 Mutui accordati secondo il diritto anteriore <a id="art-60"></a>
 
 Con l’entrata in vigore della presente legge, l’Ufficio federale amministra i mutui accordati in virtù del decreto federale del 7 ottobre 1947[^art_60-1] inteso a promuovere la costruzione di alloggi per il personale della Confederazione.
 
-[^art_60-1]: [CS 10 945; RU 1958 97. FF 1994 III 821] 
+[^art_60-1]: [CS **10** 945; [RU **1958** 97](https://fedlex.data.admin.ch/eli/oc/1958/93_93_97). [FF **1994** III 821](https://fedlex.data.admin.ch/eli/fga/1994/3_895_884_821)]
 
-### Art. 61 <a id="art-61"></a>
-
-Referendum ed entrata in vigore
+### Art. 61 Referendum ed entrata in vigore <a id="art-61"></a>
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
+
+Data dell’entrata in vigore: 1° ottobre 2003[^art_61-1]
+
+[^art_61-1]: DCF del 19 ago. 2003.
