@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
+![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
 
 ## Atti
 
@@ -32,7 +32,6 @@
 | [941.251](941.251%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20dell%27energia%20e%20della%20potenza%20elettriche.md) | Ordinanza del DFGP del 19 marzo 2006 sugli strumenti di misurazione dell'energia e della potenza elettriche |  | 2006-10-30 | 2013-01-01 ([RU 2012 7183](https://fedlex.data.admin.ch/eli/oc/2012/874)) |
 | [941.261](941.261%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20per%20i%20controlli%20della%20velocit%C3%A0%20e%20la%20sorveglianza%E2%80%A6.md) | Ordinanza del DFGP del 28 novembre 2008 sugli strumenti di misurazione per i controlli della velocità e la sorveglianza della fase rossa ai semafori nella circolazione stradale (Ordinanza sugli strumenti di misurazione della velocità) |  | 2009-03-31 | 2013-01-01 ([RU 2012 7183](https://fedlex.data.admin.ch/eli/oc/2012/874)) |
 | [941.27](941.27%20Legge%20federale%20sull%27Istituto%20federale%20di%20metrologia%20%28LIFM%29.md) | Legge federale del 17 giugno 2011 sull'Istituto federale di metrologia (LIFM) | LIFM | 2012-01-01 | 2013-01-01 ([RU 2011 6515](https://fedlex.data.admin.ch/eli/oc/2011/902)) |
-| [941.271](941.271%20Ordinanza%20sulla%20preparazione%20dell%27avviamento%20dell%27Istituto%20federale%20di%20metrologia.md) | Ordinanza del 16 dicembre 2011 sulla preparazione dell'avviamento dell'Istituto federale di metrologia |  | 2012-01-01 | 2012-01-01 ([RU 2011 6525](https://fedlex.data.admin.ch/eli/oc/2011/903)) |
 | [941.272](941.272%20Ordinanza%20sull%27Istituto%20federale%20di%20metrologia%20%28OIFM%29.md) | Ordinanza del 21 novembre 2012 sull'Istituto federale di metrologia (OIFM) | OIFM | 2013-01-01 | 2013-01-01 ([RU 2012 6887](https://fedlex.data.admin.ch/eli/oc/2012/832)) |
 | [941.273](941.273%20Ordinanza%20sul%20personale%20del%20METAS%20%28OPers-METAS%29.md) | Ordinanza sul personale del METAS (OPers-METAS) | OPers-METAS | 2013-01-01 | 2013-01-01 ([RU 2012 6893](https://fedlex.data.admin.ch/eli/oc/2012/833)) |
 | [941.298.1](941.298.1%20Ordinanza%20sugli%20emolumenti%20di%20verificazione%20e%20di%20controllo%20in%20materia%20di%20metrologia%20%28Ordinanza%20sugli%E2%80%A6.md) | Ordinanza del 23 novembre 2005 sugli emolumenti di verificazione e di controllo in materia di metrologia (Ordinanza sugli emolumenti di verificazione, OEm-V) | OEm-V | 2006-01-01 | 2013-01-01 ([RU 2012 7243](https://fedlex.data.admin.ch/eli/oc/2012/879)) |
