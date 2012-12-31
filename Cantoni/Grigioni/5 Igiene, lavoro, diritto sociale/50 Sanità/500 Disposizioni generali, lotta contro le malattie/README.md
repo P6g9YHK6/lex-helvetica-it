@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [500.000](500.000%20Legge%20sulla%20tutela%20della%20salute%20nel%20Cantone%20dei%20Grigioni%20%28Legge%20sanitaria%29.md) | Legge sulla tutela della salute nel Cantone dei Grigioni | Legge sanitaria | 2006-07-01 | 2012-01-01 ([GR 2011-042](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2476/pdf_file)) |
+| [500.000](500.000%20Legge%20sull%27igiene%20pubblica%20del%20Cantone%20dei%20Grigioni.md) | Legge sull'igiene pubblica del Cantone dei Grigioni | Legge sull'igiene pubblica | 2006-07-01 | 2013-01-01 ([GR 2012-055](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2677/pdf_file)) |
 | [500.010](500.010%20Ordinanza%20relativa%20alla%20legge%20sanitaria%20%28OLSan%29.md) | Ordinanza relativa alla legge sanitaria | OLSan | 2006-04-01 | 2012-01-01 |
 | [500.100](500.100%20Ordinanza%20sulle%20tasse%20in%20campo%20sanitario.md) | Ordinanza sulle tasse in campo sanitario |  | 2004-01-01 | 2011-05-01 ([GR 2011-016](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2395/pdf_file)) |
 | [500.200](500.200%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20per%20la%20lotta%20contro%20le%20malattie%20trasmissibili%20dell%27uomo%E2%80%A6.md) | Ordinanza d'esecuzione della legge federale per la lotta contro le malattie trasmissibili dell'uomo (legge sulle epidemie) del 18 dicembre 1970 e delle relative ordinanze federali |  | 1995-02-28 | 2011-01-01 |
