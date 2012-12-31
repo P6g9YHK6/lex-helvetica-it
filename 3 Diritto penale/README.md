@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 53](https://img.shields.io/badge/Atti-53-A3261F)
+![Atti: 54](https://img.shields.io/badge/Atti-54-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [31](31%20Diritto%20penale%20svizzero/) | Diritto penale svizzero | <details><summary>16 atti, mostra il contenuto</summary>📂 <a href="31%20Diritto%20penale%20svizzero/311%20Codice%20penale%20svizzero/">311</a> Codice penale svizzero (4)<br>📂 <a href="31%20Diritto%20penale%20svizzero/312%20Procedura%20penale/">312</a> Procedura penale (9)<br>📂 <a href="31%20Diritto%20penale%20svizzero/313%20Diritto%20penale%20amministrativo/">313</a> Diritto penale amministrativo (3)</details> |
+| [31](31%20Diritto%20penale%20svizzero/) | Diritto penale svizzero | <details><summary>17 atti, mostra il contenuto</summary>📂 <a href="31%20Diritto%20penale%20svizzero/311%20Codice%20penale%20svizzero/">311</a> Codice penale svizzero (4)<br>📂 <a href="31%20Diritto%20penale%20svizzero/312%20Procedura%20penale/">312</a> Procedura penale (10)<br>📂 <a href="31%20Diritto%20penale%20svizzero/313%20Diritto%20penale%20amministrativo/">313</a> Diritto penale amministrativo (3)</details> |
 | [32](32%20Diritto%20penale%20militare/) | Diritto penale militare | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="32%20Diritto%20penale%20militare/321%20Codice%20penale%20militare/">321</a> Codice penale militare (2)<br>📂 <a href="32%20Diritto%20penale%20militare/322%20Giustizia%20penale%20militare/">322</a> Giustizia penale militare (2)</details> |
 | [33](33%20Casellario%20giudiziale/) | Casellario giudiziale | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="33%20Casellario%20giudiziale/331%20Ordinanza%20sul%20casellario%20giudiziale%20%28Ordinanza%20VOSTRA%29%20%282006%29.md">331</a> Ordinanza del 29 settembre 2006 sul casellario giudiziale (Ordinanza VOSTRA)</details> |
 | [34](34%20Esecuzione%20delle%20pene/) | Esecuzione delle pene | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="34%20Esecuzione%20delle%20pene/341%20Legge%20federale%20sulle%20prestazioni%20della%20Confederazione%20nel%20campo%20dell%27esecuzione%20delle%20pene%E2%80%A6%20%28LPPM%29.md">341</a> Legge federale del 5 ottobre 1984 sulle prestazioni della Confederazione nel campo dell&#x27;esecuzione delle pene e delle misure<br>📄 <a href="34%20Esecuzione%20delle%20pene/341.1%20Ordinanza%20sulle%20prestazioni%20della%20Confederazione%20nel%20campo%20dell%27esecuzione%20delle%20pene%20e%20delle%E2%80%A6%20%28OPPM%29.md">341.1</a> Ordinanza del 21 novembre 2007 sulle prestazioni della Confederazione nel campo dell&#x27;esecuzione delle pene e delle misure (OPPM)<br>📄 <a href="34%20Esecuzione%20delle%20pene/341.14%20Ordinanza%20del%20DFGP%20sui%20sussidi%20di%20costruzione%20della%20Confederazione%20agli%20istituti%20per%20l%27esecuzione%E2%80%A6.md">341.14</a> Ordinanza del DFGP del 19 novembre 2011 sui sussidi di costruzione della Confederazione agli istituti per l&#x27;esecuzione delle pene e delle misure</details> |
