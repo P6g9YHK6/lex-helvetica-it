@@ -2,11 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [A3.1](A3.1%20Organizzazione%20Giudiziaria/) | Organizzazione Giudiziaria | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="A3.1%20Organizzazione%20Giudiziaria/3.1.1.7.2%20Regolamento%20di%20applicazione%20della%20legge%20sull%E2%80%99assistenza%20giudiziaria.md">3.1.1.7.2</a> Regolamento di applicazione della legge sull’assistenza giudiziaria</details> |
 | [A3.2](A3.2%20Avvocatura%20e%20Notariato/) | Avvocatura e Notariato | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="A3.2%20Avvocatura%20e%20Notariato/3.2.1.1.4%20Codice%20professionale%20dell%E2%80%99Ordine%20degli%20avvocati%20del%20Cantone%20Ticino%20%28CAvv%29.md">3.2.1.1.4</a> Codice professionale dell’Ordine degli avvocati del Cantone Ticino</details> |
