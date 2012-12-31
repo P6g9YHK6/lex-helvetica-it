@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
 
 ## Atti
 
@@ -24,6 +24,7 @@
 | [0.515.091.3](0.515.091.3%20Emendamento%20all%27articolo%201%20della%20Convenzione%20sul%20divieto%20o%20la%20limitazione%20dell%27impiego%20di%20talune%E2%80%A6%20%282001%29.md) | Emendamento del 21 dicembre 2001 all'articolo 1 della Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato |  | 2004-07-19 | 2009-07-14 ([RU 2009 3879](https://fedlex.data.admin.ch/eli/oc/2009/487)) |
 | [0.515.091.4](0.515.091.4%20Protocollo%20relativo%20ai%20residuati%20bellici%20esplosivi%20allegato%20alla%20Convenzione%20sul%20divieto%E2%80%A6%20%28con%20all.%29.md) | Protocollo del 28 novembre 2003 relativo ai residuati bellici esplosivi allegato alla Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato (Protocollo V) (con all.) |  | 2006-11-12 | 2012-08-06 ([RU 2012 4217](https://fedlex.data.admin.ch/eli/oc/2012/499)) |
 | [0.515.092](0.515.092%20Convenzione%20sul%20divieto%20dell%27impiego%2C%20del%20deposito%2C%20della%20fabbricazione%20e%20del%20trasferimento%E2%80%A6%20%281997%29.md) | Convenzione del 18 settembre 1997 sul divieto dell'impiego, del deposito, della fabbricazione e del trasferimento delle mine antiuomo e sulla loro distruzione |  | 1999-03-01 | 2010-08-26 ([RU 2010 3985](https://fedlex.data.admin.ch/eli/oc/2010/567)) |
+| [0.515.093](0.515.093%20Convenzione%20sulle%20munizioni%20a%20grappolo%20%282008%29.md) | Convenzione del 30 maggio 2008 sulle munizioni a grappolo |  | 2013-01-01 | 2013-01-01 ([RU 2012 5383](https://fedlex.data.admin.ch/eli/oc/2012/616)) |
 | [0.515.10](0.515.10%20Convenzione%20concernente%20l%27apertura%20delle%20ostilit%C3%A0%20%281907%29.md) | Convenzione del 18 ottobre 1907 concernente l'apertura delle ostilità |  | 1910-07-11 | 1979-06-01 ([RU 1979 957](https://fedlex.data.admin.ch/eli/oc/1979/957_957_957)) |
 | [0.515.102](0.515.102%20Dichiarazione%20circa%20l%27uso%20di%20proiettili%20che%20spandono%20gas%20asfissianti%20o%20deleteri%20%281899%29.md) | Dichiarazione del 29 luglio 1899 circa l'uso di proiettili che spandono gas asfissianti o deleteri |  | 1900-12-29 | 2009-10-12 ([RU 2009 5379](https://fedlex.data.admin.ch/eli/oc/2009/644)) |
 | [0.515.103](0.515.103%20Dichiarazione%20circa%20l%27uso%20di%20palle%20che%20si%20dilatano%20o%20si%20schiacciano%20facilmente%20nel%20corpo%20umano%20%281899%29.md) | Dichiarazione del 29 luglio 1899 circa l'uso di palle che si dilatano o si schiacciano facilmente nel corpo umano |  | 1900-12-29 | 2009-10-12 ([RU 2010 25](https://fedlex.data.admin.ch/eli/oc/2010/9)) |
