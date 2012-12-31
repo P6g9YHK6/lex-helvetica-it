@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [832.10](832.10%20Legge%20federale%20sull%27assicurazione%20malattie%20%28LAMal%29.md) | Legge federale del 18 marzo 1994 sull'assicurazione malattie (LAMal) | LAMal | 1996-01-01 | 2013-01-01 ([RU 2011 725](https://fedlex.data.admin.ch/eli/oc/2011/114)) |
 | [832.102](832.102%20Ordinanza%20sull%27assicurazione%20malattie%20%28OAMal%29.md) | Ordinanza del 27 giugno 1995 sull'assicurazione malattie (OAMal) | OAMal | 1996-01-01 | 2013-01-01 ([RU 2012 4089](https://fedlex.data.admin.ch/eli/oc/2012/474)) |
 | [832.102.15](832.102.15%20Ordinanza%20del%20DFI%20concernente%20le%20riserve%20nell%27assicurazione%20sociale%20malattie%20%28ORAMal-DFI%29.md) | Ordinanza del DFI del 18 ottobre 2011 concernente le riserve nell'assicurazione sociale malattie (ORAMal-DFI) | ORAMal-DFI | 2012-01-01 | 2012-01-01 ([RU 2011 4767](https://fedlex.data.admin.ch/eli/oc/2011/676)) |
+| [832.102.2](832.102.2%20Ordinanza%20del%20DFI%20sullo%20scambio%20di%20dati%20relativi%20alla%20riduzione%20dei%20premi%20%28OSDRP-DFI%29%20%282012%29.md) | Ordinanza del DFI del 13 novembre 2012 sullo scambio di dati relativi alla riduzione dei premi (OSDRP-DFI) | OSDRP-DFI | 2013-01-01 | 2013-01-01 ([RU 2012 6853](https://fedlex.data.admin.ch/eli/oc/2012/828)) |
 | [832.102.4](832.102.4%20Ordinanza%20sulla%20garanzia%20della%20qualit%C3%A0%20dei%20programmi%20di%20diagnosi%20precoce%20del%20cancro%20del%20seno%E2%80%A6.md) | Ordinanza del 23 giugno 1999 sulla garanzia della qualità dei programmi di diagnosi precoce del cancro del seno mediante mammografia |  | 1999-07-01 | 1999-07-01 ([RU 1999 2168](https://fedlex.data.admin.ch/eli/oc/1999/341)) |
 | [832.103](832.103%20Ordinanza%20che%20limita%20il%20numero%20di%20fornitori%20di%20prestazioni%20ammessi%20ad%20esercitare%20la%20propria%E2%80%A6%20%28OLNF%29%20%282002%29.md) | Ordinanza del 3 luglio 2002 che limita il numero di fornitori di prestazioni ammessi ad esercitare la propria attività a carico dell'assicurazione obbligatoria contro le malattie (OLNF) | OLNF | 2002-07-04 | 2010-01-01 ([RU 2009 5339](https://fedlex.data.admin.ch/eli/oc/2009/638)) |
 | [832.104](832.104%20Ordinanza%20sul%20calcolo%20dei%20costi%20e%20la%20registrazione%20delle%20prestazioni%20da%20parte%20degli%20ospedali%E2%80%A6%20%28OCPre%29.md) | Ordinanza del 3 luglio 2002 sul calcolo dei costi e la registrazione delle prestazioni da parte degli ospedali, delle case per partorienti e delle case di cura nell'assicurazione malattie (OCPre) | OCPre | 2003-01-01 | 2009-01-01 ([RU 2008 5105](https://fedlex.data.admin.ch/eli/oc/2008/709)) |
