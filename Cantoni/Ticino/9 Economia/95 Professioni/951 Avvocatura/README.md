@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [951.100](951.100%20Legge%20sull%E2%80%99avvocatura%20%28LAvv%29.md) | Legge sull’avvocatura | LAvv | 2003-12-30 | 2011-01-01 |
-| [951.110](951.110%20Regolamento%20sull%E2%80%99avvocatura%20%28RAvv%29.md) | Regolamento sull’avvocatura | RAvv | 2002-11-08 | 2009-06-26 |
+| [951.100](951.100%20Legge%20sull%E2%80%99avvocatura%20%28LAvv%29.md) | Legge sull’avvocatura | LAvv | 2003-12-30 | 2013-01-01 |
+| [951.110](951.110%20Regolamento%20sull%E2%80%99avvocatura%20%28RAvv%29.md) | Regolamento sull’avvocatura | RAvv | 2002-11-08 | 2013-01-01 |
 | [951.205](951.205%20Statuto%20dell%27Ordine%20degli%20avvocati%20del%20Cantone%20Ticino.md) | Statuto dell'Ordine degli avvocati del Cantone Ticino |  | 2005-06-17 | 2008-05-29 |
 | [951.400](951.400%20Decreto%20legislativo%20concernente%20il%20finanziamento%20della%20formazione%20permanente%20dei%20giuristi.md) | Decreto legislativo concernente il finanziamento della formazione permanente dei giuristi |  | 1991-02-22 | 1991-02-22 |
