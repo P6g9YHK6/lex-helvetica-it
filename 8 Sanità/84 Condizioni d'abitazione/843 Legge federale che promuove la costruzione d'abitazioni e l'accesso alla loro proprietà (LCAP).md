@@ -3,8 +3,8 @@ sr: "843"
 title: "Legge federale del 4 ottobre 1974 che promuove la costruzione d'abitazioni e l'accesso alla loro proprietà (LCAP)"
 short: "LCAP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20090321/it"
-version_date: "2009-03-21"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20130101/it"
+version_date: "2013-01-01"
 type: "Legge federale"
 adopted: "1974-10-04"
 in_force_since: "1975-01-01"
@@ -15,13 +15,13 @@ source_format: "xml"
 
 (LCAP)[^preface-1]
 
-del 4 ottobre 1974 (Stato 21 marzo 2009)
+del 4 ottobre 1974 (Stato 1° gennaio 2013)
 
 [^preface-1]: Abbreviazione introdotta dal n. I della LF dell’8 ott. 1999, in vigore dal 15 mar. 2000 ([RU **2000** 618](https://fedlex.data.admin.ch/eli/oc/2000/106)619; FF **1999** 2860).
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto l’articolo 34<sup>sexies</sup> della Costituzione federale (Stato 21 marzo 2009)[^preamble-1];[^preamble-2] visto il messaggio del Consiglio federale del 17 settembre 1973[^preamble-3],
+visto l’articolo 34<sup>sexies</sup> della Costituzione federale (Stato 1° gennaio 2013)[^preamble-1];[^preamble-2] visto il messaggio del Consiglio federale del 17 settembre 1973[^preamble-3],
 
 decreta:
 
@@ -346,13 +346,12 @@ L’aiuto al finanziamento residuo è concesso al proprietario che si obbliga a 
 
 <sup>2</sup> Le anticipazioni e gli interessi ancora dovuti dopo 30 anni sono condonati dalla Confederazione, sempre che:
 
-a quel momento non ne sia esigibile il rimborso come previsto nel piano di finanziamento e di ammortamento; e
-
-le anticipazioni e gli interessi esigibili siano stati pagati.[^art_40-1]
+- a. quel momento non ne sia esigibile il rimborso come previsto nel piano di finanziamento e di ammortamento; e
+- b. le anticipazioni e gli interessi esigibili siano stati pagati.[^art_40-1]
 
 <sup>2bis</sup> Un condono prima dei 30 anni è possibile se le condizioni di mercato lo richiedono e se si possono ridurre o evitare perdite da fideiussioni o impegni debitori oppure in caso di realizzazione forzata di immobili.[^art_40-2]
 
-<sup>2ter</sup> Un condono prima dei 30 anni è pure possibile in caso di risanamento energetico sostanziale di edifici costruiti oltre 20 anni prima.[^art_40-3]
+<sup>2ter</sup> …[^art_40-3]
 
 <sup>3</sup> Il Consiglio federale disciplina i particolari.
 
