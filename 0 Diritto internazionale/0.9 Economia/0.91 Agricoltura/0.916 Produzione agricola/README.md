@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
+![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [0.916.026.812](0.916.026.812%20Accordo%20aggiuntivo%20fra%20la%20Confederazione%20Svizzera%2C%20la%20Comunit%C3%A0%20europea%20e%20il%20Principato%E2%80%A6%20%28con.%20all.%29.md) | Accordo aggiuntivo del 27 settembre 2007 fra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein che estende a quest'ultimo l'Accordo fra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (con. all.) |  | 2007-09-27 | 2011-12-01 ([RU 2011 5149](https://fedlex.data.admin.ch/eli/oc/2011/747)) |
 | [0.916.051.41](0.916.051.41%20Accordo%20sotto%20forma%20di%20uno%20scambio%20di%20note%20tra%20la%20Confederazione%20Svizzera%E2%80%A6%20%28con%20appendice%20e%20allegati%29%20%282003%29.md) | Accordo sotto forma di uno scambio di note del 31 gennaio 2003 tra la Confederazione Svizzera, da una parte, e il Principato del Liechtenstein, dall'altra, relativo al disciplinamento della partecipazione del Liechtenstein alle misure di sostegno del mercato e dei prezzi della politica agricola svizzera (con appendice e allegati) |  | 2003-12-23 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [0.916.111.311](0.916.111.311%20Accordo%20internazionale%20sui%20cereali%20del%201995%20%281994%29.md) | Accordo internazionale sui cereali del 1995 |  | 1995-07-01 | 2012-07-01 ([RU 2012 7485](https://fedlex.data.admin.ch/eli/oc/2012/898)) |
+| [0.916.111.312](0.916.111.312%20Convenzione%20sull%27assistenza%20alimentare%20%282012%29.md) | Convenzione del 25 aprile 2012 sull'assistenza alimentare |  | 2013-01-01 | 2013-01-01 ([RU 2012 7487](https://fedlex.data.admin.ch/eli/oc/2012/899)) |
 | [0.916.113.1](0.916.113.1%20Accordo%20internazionale%20sullo%20zucchero%20del%201992%20%28con%20All.%29.md) | Accordo internazionale sullo zucchero del 1992, del 20 marzo 1992 (con All.) |  | 1993-01-20 | 2012-12-18 ([RU 2013 197](https://fedlex.data.admin.ch/eli/oc/2013/21)) |
 | [0.916.117.1](0.916.117.1%20Accordo%20internazionale%20del%202007%20sul%20caff%C3%A8%20%28con%20all.%20e%20Risoluzione%29.md) | Accordo internazionale del 2007 sul caffè del 28 settembre 2007 (con all. e Risoluzione) |  | 2011-02-02 | 2011-02-02 ([RU 2011 4421](https://fedlex.data.admin.ch/eli/oc/2011/608)) |
 | [0.916.118.1](0.916.118.1%20Accordo%20internazionale%20del%202001%20sul%20cacao%20%282001%29.md) | Accordo internazionale del 2001 sul cacao del 2 marzo 2001 (con allegati) |  | 2005-11-02 | 2010-04-28 ([RU 2004 1309](https://fedlex.data.admin.ch/eli/oc/2004/158)) |
