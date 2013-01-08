@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.814.01](0.814.01%20Convenzione%20quadro%20delle%20Nazioni%20Unite%20sui%20cambiamenti%20climatici%20%28con%20All.%29.md) | Convenzione quadro delle Nazioni Unite del 9 maggio 1992 sui cambiamenti climatici (con All.) |  | 1994-03-21 | 2010-01-22 ([RU 2010 583](https://fedlex.data.admin.ch/eli/oc/2010/85)) |
+| [0.814.01](0.814.01%20Convenzione%20quadro%20delle%20Nazioni%20Unite%20sui%20cambiamenti%20climatici%20%28con%20All.%29.md) | Convenzione quadro delle Nazioni Unite del 9 maggio 1992 sui cambiamenti climatici (con All.) |  | 1994-03-21 | 2013-01-09 ([RU 2013 2037](https://fedlex.data.admin.ch/eli/oc/2013/424)) |
 | [0.814.011](0.814.011%20Protocollo%20di%20Kyoto%20della%20Convenzione%20quadro%20delle%20Nazioni%20Unite%20sui%20cambiamenti%20climatici%20%28con%20all.%29.md) | Protocollo di Kyoto dell' 11 dicembre 1997 della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici (con all.) |  | 2005-02-16 | 2011-01-10 ([RU 2011 469](https://fedlex.data.admin.ch/eli/oc/2011/64)) |
 | [0.814.02](0.814.02%20Convenzione%20di%20Vienna%20per%20la%20protezione%20dello%20strato%20d%27ozono%20%28con%20All.%29.md) | Convenzione di Vienna del 22 marzo 1985 per la protezione dello strato d'ozono (con All.) |  | 1988-09-22 | 2012-02-29 ([RU 2012 1275](https://fedlex.data.admin.ch/eli/oc/2012/187)) |
 | [0.814.021](0.814.021%20Protocollo%20di%20Montreal%20sulle%20sostanze%20che%20impoveriscono%20lo%20strato%20di%20ozono%20%28con%20all.%29.md) | Protocollo di Montreal del 16 settembre 1987 sulle sostanze che impoveriscono lo strato di ozono (con all.) |  | 1989-01-01 | 2012-03-01 ([RU 2012 1277](https://fedlex.data.admin.ch/eli/oc/2012/188)) |
