@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.972.0](0.972.0%20Accordo%20per%20l%27istituzione%20di%20un%20Fondo%20internazionale%20di%20sviluppo%20agricolo%20%28con%20All.%29.md) | Accordo del 13 giugno 1976 per l'istituzione di un Fondo internazionale di sviluppo agricolo (con All.) |  | 1977-11-30 | 2011-01-07 ([RU 2011 341](https://fedlex.data.admin.ch/eli/oc/2011/53)) |
+| [0.972.0](0.972.0%20Accordo%20per%20l%27istituzione%20di%20un%20Fondo%20internazionale%20di%20sviluppo%20agricolo%20%28con%20All.%29.md) | Accordo del 13 giugno 1976 per l'istituzione di un Fondo internazionale di sviluppo agricolo (con All.) |  | 1977-11-30 | 2013-01-15 ([RU 2013 541](https://fedlex.data.admin.ch/eli/oc/2013/100)) |
 | [0.972.1](0.972.1%20Accordo%20istitutivo%20della%20Banca%20europea%20per%20la%20ricostruzione%20e%20lo%20sviluppo%20%28con%20All.%20e%20lettera%29.md) | Accordo del 29 maggio 1990 istitutivo della Banca europea per la ricostruzione e lo sviluppo (con All. e lettera) |  | 1991-03-29 | 2012-08-22 ([RU 2013 3539](https://fedlex.data.admin.ch/eli/oc/2013/663)) |
 | [0.972.2](0.972.2%20Accordo%20di%20fondazione%20della%20Banca%20asiatica%20di%20sviluppo%20%281965%29.md) | Accordo di fondazione della Banca asiatica di sviluppo, del 4 dicembre 1965 |  | 1967-12-31 | 2006-05-11 ([RU 1971 860](https://fedlex.data.admin.ch/eli/oc/1971/858_859_860)) |
 | [0.972.31](0.972.31%20Accordo%20istitutivo%20della%20Banca%20africana%20di%20sviluppo%20%28con%20All.%29.md) | Accordo del 7 maggio 1982 istitutivo della Banca africana di sviluppo (con All.) |  | 1982-12-30 | 2002-07-05 ([RU 2007 4777](https://fedlex.data.admin.ch/eli/oc/2007/683)) |
