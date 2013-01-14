@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [783.0](783.0%20Legge%20sulle%20poste%20%28LPO%29.md) | Legge del 17 dicembre 2010 sulle poste (LPO) | LPO | 2012-10-01 | 2012-10-01 ([RU 2012 4993](https://fedlex.data.admin.ch/eli/oc/2012/585)) |
 | [783.01](783.01%20Ordinanza%20sulle%20poste%20%28OPO%29.md) | Ordinanza del 29 agosto 2012 sulle poste (OPO) | OPO | 2012-10-01 | 2012-10-01 ([RU 2012 5009](https://fedlex.data.admin.ch/eli/oc/2012/586)) |
+| [783.024](783.024%20Regolamento%20interno%20della%20Commissione%20delle%20poste.md) | Regolamento interno della Commissione delle poste dell' 11 ottobre 2012 |  | 2013-01-15 | 2013-01-15 ([RU 2012 7275](https://fedlex.data.admin.ch/eli/oc/2012/889)) |
 | [783.1](783.1%20Legge%20federale%20sull%27organizzazione%20della%20Posta%20Svizzera%20%28Legge%20sull%27organizzazione%20della%20Posta%2C%20LOP%29.md) | Legge federale del 17 dicembre 2010 sull'organizzazione della Posta Svizzera (Legge sull'organizzazione della Posta, LOP) | LOP | 2012-10-01 | 2012-10-01 ([RU 2012 5043](https://fedlex.data.admin.ch/eli/oc/2012/587)) |
 | [783.11](783.11%20Ordinanza%20sull%27organizzazione%20della%20Posta%20Svizzera%20%28OOP%29.md) | Ordinanza del 24 ottobre 2012 sull'organizzazione della Posta Svizzera (OOP) | OOP | 2012-12-01 | 2012-12-01 ([RU 2012 6089](https://fedlex.data.admin.ch/eli/oc/2012/721)) |
