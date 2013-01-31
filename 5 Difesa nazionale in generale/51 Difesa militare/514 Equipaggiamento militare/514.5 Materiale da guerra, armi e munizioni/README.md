@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [514.51](514.51%20Legge%20federale%20sul%20materiale%20bellico%20%28LMB%29.md) | Legge federale del 13 dicembre 1996 sul materiale bellico (LMB) | LMB | 1998-04-01 | 2010-01-01 ([RU 2009 6921](https://fedlex.data.admin.ch/eli/oc/2009/846)) |
+| [514.51](514.51%20Legge%20federale%20sul%20materiale%20bellico%20%28LMB%29.md) | Legge federale del 13 dicembre 1996 sul materiale bellico (LMB) | LMB | 1998-04-01 | 2013-02-01 ([RU 2008 447](https://fedlex.data.admin.ch/eli/oc/2008/112)) |
 | [514.511](514.511%20Ordinanza%20concernente%20il%20materiale%20bellico%20%28Ordinanza%20sul%20materiale%20bellico%2C%20OMB%29.md) | Ordinanza del 25 febbraio 1998 concernente il materiale bellico (Ordinanza sul materiale bellico, OMB) | OMB | 1998-04-01 | 2013-01-01 ([RU 2012 6781](https://fedlex.data.admin.ch/eli/oc/2012/820)) |
 | [514.54](514.54%20Legge%20federale%20sulle%20armi%2C%20gli%20accessori%20di%20armi%20e%20le%20munizioni%20%28Legge%20sulle%20armi%2C%20LArm%29.md) | Legge federale del 20 giugno 1997 sulle armi, gli accessori di armi e le munizioni (Legge sulle armi, LArm) | LArm | 1999-01-01 | 2013-01-01 ([RU 2011 725](https://fedlex.data.admin.ch/eli/oc/2011/114)) |
 | [514.541](514.541%20Ordinanza%20sulle%20armi%2C%20gli%20accessori%20di%20armi%20e%20le%20munizioni%20%28Ordinanza%20sulle%20armi%2C%20OArm%29.md) | Ordinanza del 2 luglio 2008 sulle armi, gli accessori di armi e le munizioni (Ordinanza sulle armi, OArm) | OArm | 2008-12-12 | 2013-01-01 ([RU 2012 6781](https://fedlex.data.admin.ch/eli/oc/2012/820)) |
