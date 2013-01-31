@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 50](https://img.shields.io/badge/Atti-50-A3261F)
+![Atti: 49](https://img.shields.io/badge/Atti-49-A3261F)
 
 ## Atti
 
@@ -14,7 +14,6 @@
 | [672.201.3](672.201.3%20Ordinanza%202%20concernente%20il%20computo%20globale%20d%27imposta.md) | Ordinanza 2 del 12 febbraio 1973 concernente il computo globale d'imposta |  | 1973-03-01 | 1982-01-01 ([RU 1981 1999](https://fedlex.data.admin.ch/eli/oc/1981/1999_1999_1999)) |
 | [672.202](672.202%20Ordinanza%20concernente%20i%20provvedimenti%20contro%20l%27uso%20senza%20causa%20legittima%20delle%20convenzioni%20conchiuse%E2%80%A6.md) | Ordinanza del 14 dicembre 1962 concernente i provvedimenti contro l'uso senza causa legittima delle convenzioni conchiuse dalla Confederazione per evitare le doppie imposizioni |  | 1962-12-31 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [672.203](672.203%20Ordinanza%20concernente%20lo%20sgravio%20fiscale%20dei%20dividendi%20svizzeri%20da%20partecipazioni%20determinanti%E2%80%A6.md) | Ordinanza del 22 dicembre 2004 concernente lo sgravio fiscale dei dividendi svizzeri da partecipazioni determinanti di società straniere |  | 2005-01-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
-| [672.204](672.204%20Ordinanza%20sull%27assistenza%20amministrativa%20secondo%20le%20convenzioni%20per%20evitare%20le%20doppie%E2%80%A6%20%28OACDI%29.md) | Ordinanza del 1° settembre 2010 sull'assistenza amministrativa secondo le convenzioni per evitare le doppie imposizioni (OACDI) | OACDI | 2010-10-01 | 2010-10-01 ([RU 2010 4017](https://fedlex.data.admin.ch/eli/oc/2010/580)) |
 | [672.3](672.3%20Legge%20federale%20sul%20riconoscimento%20di%20convenzioni%20private%20per%20evitare%20le%20doppie%20imposizioni%E2%80%A6.md) | Legge federale del 17 giugno 2011 sul riconoscimento di convenzioni private per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio |  | 2011-11-15 | 2011-11-15 ([RU 2011 4797](https://fedlex.data.admin.ch/eli/oc/2011/685)) |
 | [672.4](672.4%20Legge%20federale%20sull%27imposizione%20alla%20fonte%20in%20ambito%20internazionale%20%28LIFI%29.md) | Legge federale del 15 giugno 2012 sull'imposizione alla fonte in ambito internazionale (LIFI) | LIFI | 2012-12-20 | 2012-12-20 ([RU 2013 27](https://fedlex.data.admin.ch/eli/oc/2013/6)) |
 | [672.45](672.45%20Ordinanza%20del%20DFF%20concernente%20l%27interesse%20di%20mora%20nell%27imposizione%20alla%20fonte.md) | Ordinanza del DFF del 10 dicembre 2012 concernente l'interesse di mora nell'imposizione alla fonte |  | 2012-12-20 | 2012-12-20 ([RU 2013 45](https://fedlex.data.admin.ch/eli/oc/2013/7)) |
