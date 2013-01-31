@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 198](https://img.shields.io/badge/Atti-198-A3261F)
+![Atti: 199](https://img.shields.io/badge/Atti-199-A3261F)
 
 ## Atti
 
@@ -197,6 +197,7 @@
 | [412.101.221.89](412.101.221.89%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Costruttrice%20d%27impianti%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 5 novembre 2012 sulla formazione professionale di base Costruttrice d'impianti e apparecchi/Costruttore d'impianti e apparecchi con attestato federale di capacità (AFC) |  | 2013-01-01 | 2013-01-01 ([RU 2012 6981](https://fedlex.data.admin.ch/eli/oc/2012/851)) |
 | [412.101.221.90](412.101.221.90%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Micromeccanica-Micromeccanico%20con%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 13 novembre 2012 sulla formazione professionale di base Micromeccanica/Micromeccanico con attestato federale di capacità (AFC) |  | 2013-01-01 | 2013-01-01 ([RU 2012 6773](https://fedlex.data.admin.ch/eli/oc/2012/817)) |
 | [412.101.221.91](412.101.221.91%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Formatrice%20di%20fonderia-Formatore%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 27 novembre 2012 sulla formazione professionale di base Formatrice di fonderia/Formatore di fonderia con attestato federale di capacità (AFC) |  | 2013-02-01 | 2013-02-01 ([RU 2013 23](https://fedlex.data.admin.ch/eli/oc/2013/4)) |
+| [412.101.221.92](412.101.221.92%20Ordinanza%20della%20SEFRI%20sull%27abrogazione%20del%20regolamento%20concernente%20il%20tirocinio%20e%20l%27esame%20finale%E2%80%A6.md) | Ordinanza della SEFRI del 3 dicembre 2012 sull'abrogazione del regolamento concernente il tirocinio e l'esame finale di tirocinio per fotografi di laboratorio e del relativo programma per l'insegnamento professionale |  | 2013-02-01 | 2013-02-01 ([RU 2013 289](https://fedlex.data.admin.ch/eli/oc/2013/45)) |
 | [412.101.241](412.101.241%20Ordinanza%20della%20SEFRI%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DEFR%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29.md) | Ordinanza del DEFR dell' 11 marzo 2005 concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2005-04-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale%20federale%20%28Ordinanza%20sulla%20maturit%C3%A0%20professionale%2C%20OMPr%29.md) | Ordinanza del 24 giugno 2009 sulla maturità professionale federale (Ordinanza sulla maturità professionale, OMPr) | OMPr | 2009-08-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
