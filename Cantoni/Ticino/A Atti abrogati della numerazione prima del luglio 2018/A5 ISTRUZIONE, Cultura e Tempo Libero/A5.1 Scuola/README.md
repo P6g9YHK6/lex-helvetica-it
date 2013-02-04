@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
 
 ## Atti
 
@@ -13,7 +13,6 @@
 | [5.1.5.3](5.1.5.3%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20delle%20scuole%20universitarie%20per%20i%20docenti%E2%80%A6.md) | Regolamento concernente il riconoscimento dei diplomi delle scuole universitarie per i docenti e le docenti del settore prescolastico e del settore elementare |  | 1999-08-01 | 2008-01-01 |
 | [5.1.5.5](5.1.5.5%20Regolamento%20concernente%20il%20sussidio%20delle%20spese%20dell%E2%80%99edilizia%20scolastica%20dei%20Comuni%20e%20dei%20consorzi.md) | Regolamento concernente il sussidio delle spese dell’edilizia scolastica dei Comuni e dei consorzi |  | 2005-04-29 | 2012-09-01 |
 | [5.1.7.2](5.1.7.2%20Regolamento%20degli%20studi%20liceali.md) | Regolamento degli studi liceali |  | 2006-09-01 | 2011-07-01 |
-| [5.1.7.3](5.1.7.3%20Regolamento%20concernente%20i%20comprensori%20di%20frequenza%20dei%20licei%20cantonali.md) | Regolamento concernente i comprensori di frequenza dei licei cantonali |  | 2004-09-01 | 2012-08-01 |
 | [5.1.7.3.1](5.1.7.3.1%20Regolamento%20concernente%20il%20riconoscimento%20degli%20attestati%20liceali%20di%20maturit%C3%A0%20%28RRM%29.md) | Regolamento concernente il riconoscimento degli attestati liceali di maturità | RRM | 1995-08-01 | 2004-04-01 |
 | [5.1.7.3.2](5.1.7.3.2%20Regolamento%20concernente%20il%20riconoscimento%20dei%20diplomi%20d%27insegnamento%20per%20i%20licei.md) | Regolamento concernente il riconoscimento dei diplomi d'insegnamento per i licei |  | 1998-08-01 | 1998-08-01 |
 | [5.1.7.4](5.1.7.4%20Regolamento%20della%20Scuola%20cantonale%20di%20commercio.md) | Regolamento della Scuola cantonale di commercio |  | 2005-08-01 | 2012-08-01 |
