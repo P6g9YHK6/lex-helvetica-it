@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 200](https://img.shields.io/badge/Atti-200-A3261F)
+![Atti: 201](https://img.shields.io/badge/Atti-201-A3261F)
 
 ## Atti
 
@@ -207,4 +207,5 @@
 | [412.106.141](412.106.141%20Regolamento%20del%20Consiglio%20dello%20IUFFP%20concernente%20il%20personale%E2%80%A6%20%28Regolamento%20del%20personale%20IUFFP%29.md) | Regolamento del Consiglio dello IUFFP del 22 settembre 2006 concernente il personale dell'Istituto universitario federale per la formazione professionale (Regolamento del personale IUFFP) |  | 2007-01-01 | 2007-01-01 ([RU 2006 5689](https://fedlex.data.admin.ch/eli/oc/2006/845)) |
 | [412.106.16](412.106.16%20Regolamento%20del%20Consiglio%20dello%20IUFFP%20concernente%20gli%20emolumenti%E2%80%A6%20%28Regolamento%20degli%20emolumenti%20IUFFP%29.md) | Regolamento del Consiglio dello IUFFP concernente gli emolumenti dell’Istituto universitario federale per la formazione professionale (Regolamento degli emolumenti IUFFP) |  | 2011-08-01 | 2011-08-01 ([RU 2011 3255](https://fedlex.data.admin.ch/eli/oc/2011/426)) |
 | [412.109.3](412.109.3%20Ordinanza%20sugli%20emolumenti%20riguardanti%20il%20campo%20d%27attivit%C3%A0%20della%20Segreteria%20di%20Stato%E2%80%A6.md) | Ordinanza del 16 giugno 2006 sugli emolumenti riguardanti il campo d'attività della Segreteria di Stato per la formazione, la ricerca e l'innovazione (Ordinanza sugli emolumenti SEFRI, OEm-SEFRI) | OEm-SEFRI | 2006-08-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
-| [412.11](412.11%20Legge%20federale%20sul%20sostegno%20alle%20associazioni%20mantello%20della%20formazione%20continua.md) | Legge federale del 16 marzo 2012 sul sostegno alle associazioni mantello della formazione continua |  | 2012-03-17 | 2012-03-17 ([RU 2012 1469](https://fedlex.data.admin.ch/eli/oc/2012/195)) |
+| [412.11](412.11%20Legge%20federale%20sul%20sostegno%20alle%20associazioni%20mantello%20della%20formazione%20continua%20%282012-195%29.md) | Legge federale del 16 marzo 2012 sul sostegno alle associazioni mantello della formazione continua |  | 2012-03-17 | - |
+| [412.11](412.11%20Legge%20federale%20sul%20sostegno%20alle%20associazioni%20mantello%20della%20formazione%20continua.md) | Legge federale del 28 settembre 2012 sul sostegno alle associazioni mantello della formazione continua |  | 2013-02-15 | 2013-02-15 ([RU 2013 385](https://fedlex.data.admin.ch/eli/oc/2013/65)) |
