@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [870.100](870.100%20Legge%20sull%27armonizzazione%20e%20il%20coordinamento%20delle%20prestazioni%20sociali%20%28Laps%29.md) | Legge sull'armonizzazione e il coordinamento delle prestazioni sociali | Laps | 2005-12-12 | 2012-01-01 |
+| [870.100](870.100%20Legge%20sull%E2%80%99armonizzazione%20e%20il%20coordinamento%20delle%20prestazioni%20sociali%20%28Laps%29.md) | Legge sull’armonizzazione e il coordinamento delle prestazioni sociali | Laps | 2005-12-12 | 2013-02-15 |
 | [870.110](870.110%20Regolamento%20sull%E2%80%99armonizzazione%20e%20il%20coordinamento%20delle%20prestazioni%20sociali%20%28Laps%2C%20RLAPS%29.md) | Regolamento sull’armonizzazione e il coordinamento delle prestazioni sociali (Laps) del 5 giugno 2000 | RLAPS | 2004-04-04 | 2012-01-01 |
