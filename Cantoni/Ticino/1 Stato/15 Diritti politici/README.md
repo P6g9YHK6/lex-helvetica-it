@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [150.100](150.100%20Legge%20sull%27esercizio%20dei%20diritti%20politici%20%28LEDP%29.md) | Legge sull'esercizio dei diritti politici | LEDP | 2005-04-15 | 2012-06-22 |
+| [150.100](150.100%20Legge%20sull%E2%80%99esercizio%20dei%20diritti%20politici%20%28LEDP%29.md) | Legge sull’esercizio dei diritti politici | LEDP | 2005-04-15 | 2013-02-15 |
 | [150.110](150.110%20Regolamento%20di%20applicazione%20della%20Legge%20sull%E2%80%99esercizio%20dei%20diritti%20politici%20%28REDP%29.md) | Regolamento di applicazione della Legge sull’esercizio dei diritti politici | REDP | 2005-04-15 | 2012-07-13 |
