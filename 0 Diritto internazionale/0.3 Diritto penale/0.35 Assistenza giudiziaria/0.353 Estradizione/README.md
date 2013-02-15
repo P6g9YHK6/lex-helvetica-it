@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 48](https://img.shields.io/badge/Atti-48-A3261F)
+![Atti: 49](https://img.shields.io/badge/Atti-49-A3261F)
 
 ## Settori
 
@@ -23,6 +23,7 @@
 | [0.353.3](0.353.3%20Convenzione%20europea%20per%20la%20repressione%20del%20terrorismo%20%281977%29.md) | Convenzione europea del 27 gennaio 1977 per la repressione del terrorismo |  | 1983-08-20 | 2009-01-05 ([RU 2009 603](https://fedlex.data.admin.ch/eli/oc/2009/106)) |
 | [0.353.913.61](0.353.913.61%20Accordo%20con%20la%20Repubblica%20federale%20di%20Germania%20che%20completa%20la%20Convenzione%20europea%E2%80%A6%20%28con%20Osservazioni%29.md) | Accordo del 13 novembre 1969 tra la Confederazione Svizzera e la Repubblica federale di Germania che completa la Convenzione europea di estradizione del 13 dicembre 1957 e ne agevola l'applicazione (con Osservazioni) |  | 1977-01-01 | 2002-03-01 ([RU 1977 85](https://fedlex.data.admin.ch/eli/oc/1977/85_85_85)) |
 | [0.353.914.0](0.353.914.0%20Scambio%20di%20note-5%20dicembre%201994%20con%20Antigua%20e%20Barbuda%20che%20conferma%20la%20validit%C3%A0%20del%20Trattato%E2%80%A6%20%281994%29.md) | Scambio di note del 29 marzo 1993/5 dicembre 1994 tra la Svizzera e Antigua e Barbuda che conferma la validità del Trattato d'estradizione del 26 novembre 1880 e della Convenzione addizionale del 19 dicembre 1934 fra la Svizzera e la Gran Bretagna |  | 1994-12-05 | 1994-12-05 ([RU 1995 3703](https://fedlex.data.admin.ch/eli/oc/1995/3703_3703_3703)) |
+| [0.353.915.4](0.353.915.4%20Trattato%20d%27estradizione%20con%20la%20Repubblica%20Argentina%20%281906%29.md) | Trattato d'estradizione del 21 novembre 1906 fra la Svizzera e la Repubblica Argentina |  | 1912-01-09 | 2013-02-16 ([RU 2013 503](https://fedlex.data.admin.ch/eli/oc/2013/96)) |
 | [0.353.915.8](0.353.915.8%20Trattato%20d%27estradizione%20con%20l%27Australia%20%281988%29.md) | Trattato d'estradizione del 22 luglio 1988 tra la Svizzera e l'Australia |  | 1991-01-01 | 1991-01-01 ([RU 1990 1648](https://fedlex.data.admin.ch/eli/oc/1990/1648_1648_1648)) |
 | [0.353.916.31](0.353.916.31%20Accordo%20con%20la%20Repubblica%20d%27Austria%20che%20completa%20la%20Convenzione%20europea%20di%20estradizione%20e%20ne%E2%80%A6%20%281972%29.md) | Accordo del 13 giugno 1972 tra la Confederazione Svizzera e la Repubblica d'Austria che completa la Convenzione europea di estradizione del 13 dicembre 1957 e ne agevola l'applicazione |  | 1974-12-14 | 1974-12-14 ([RU 1974 1996](https://fedlex.data.admin.ch/eli/oc/1974/1996_1996_1996)) |
 | [0.353.916.5](0.353.916.5%20Scambio%20di%20note%20con%20le%20Bahamas%20concernente%20l%27applicazione%20alle%20Bahamas%20del%20trattato%E2%80%A6%20%281992%29.md) | Scambio di note del 9/14 settembre 1992 tra la Svizzera e le Bahamas concernente l'applicazione alle Bahamas del trattato d'estradizione del 26 novembre 1880 tra la Svizzera e la Gran-Bretagna |  | 1992-09-14 | 1992-09-14 ([RU 1992 1846](https://fedlex.data.admin.ch/eli/oc/1992/1846_1846_1846)) |
