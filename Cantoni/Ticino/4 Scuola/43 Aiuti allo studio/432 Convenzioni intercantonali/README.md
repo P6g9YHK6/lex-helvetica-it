@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [432.100](432.100%20Decreto%20legislativo%20concernente%20la%20ratifica%20del%20Cantone%20Ticino%20all%E2%80%99Accordo%20intercantonale%E2%80%A6.md) | Decreto legislativo concernente la ratifica del Cantone Ticino all’Accordo intercantonale sull’armonizzazione dei criteri per la concessione delle borse di studio del 18 giugno 2009 |  | 2011-11-22 | 2011-11-22 |
+| [432.100](432.100%20Accordo%20intercantonale%20sull%E2%80%99armonizzazione%20dei%20criteri%20per%20la%20concessione%20degli%20aiuti%20allo%20studio.md) | Accordo intercantonale sull’armonizzazione dei criteri per la concessione degli aiuti allo studio |  | 2011-11-22 | 2013-03-01 |
