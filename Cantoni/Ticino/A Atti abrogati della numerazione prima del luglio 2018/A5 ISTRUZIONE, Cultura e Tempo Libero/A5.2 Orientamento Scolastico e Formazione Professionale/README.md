@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -15,7 +15,6 @@
 | [5.2.1.1.6](5.2.1.1.6%20Regolamento%20sui%20corsi%20interaziendali.md) | Regolamento sui corsi interaziendali |  | 2010-09-10 | 2010-09-10 |
 | [5.2.2.2.2](5.2.2.2.2%20Regolamento%20della%20Scuola%20Specializzata%20Superiore%20di%20Economia%20Aziendale%20%28SSEA%29.md) | Regolamento della Scuola Specializzata Superiore di Economia Aziendale (SSEA) |  | 2008-12-19 | 2008-12-19 |
 | [5.2.2.3](5.2.2.3%20Regolamento%20delle%20Scuole%20d%E2%80%99arti%20e%20mestieri.md) | Regolamento delle Scuole d’arti e mestieri |  | 2003-11-25 | 2009-08-01 |
-| [5.2.2.4](5.2.2.4%20Regolamento%20delle%20Scuole%20specializzate%20superiori%20di%20tecnica%20e%20artistica%20--%205.3.2.3.2.md) | Regolamento delle Scuole specializzate superiori di tecnica e artistica --> 5.3.2.3.2 |  | 2003-11-25 | 2009-08-01 |
 | [5.2.2.5](5.2.2.5%20Regolamento%20delle%20Scuole%20medie%20di%20commercio%20e%20delle%20Scuole%20professionali%20commerciali.md) | Regolamento delle Scuole medie di commercio e delle Scuole professionali commerciali |  | 2005-09-30 | 2010-08-01 |
 | [5.2.2.6](5.2.2.6%20Convenzione%20tra%20la%20Repubblica%20e%20Cantone%20del%20Ticino%20e%20il%20Conservatorio%20della%20Svizzera%20italiana%E2%80%A6.md) | Convenzione tra la Repubblica e Cantone del Ticino e il Conservatorio della Svizzera italiana concernente il sussidio cantonale alla sezione professionale dell’Istituto |  | 2002-07-12 | 2002-07-12 |
 | [5.2.2.6.1](5.2.2.6.1%20Decreto%20legislativo%20concernente%20la%20modifica%20della%20convenzione%20di%20sussidio%20del%20Conservatorio%E2%80%A6.md) | Decreto legislativo concernente la modifica della convenzione di sussidio del Conservatorio della Svizzera italiana |  | 2002-07-12 | 2002-07-12 |
