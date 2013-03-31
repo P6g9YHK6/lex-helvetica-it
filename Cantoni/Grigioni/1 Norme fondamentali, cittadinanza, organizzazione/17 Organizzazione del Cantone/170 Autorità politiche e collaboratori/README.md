@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [170.310](170.310%20Ordinanza%20sull%27organizzazione%20del%20Governo%20e%20dell%27Amministrazione%20%28OOGA%29.md) | Ordinanza sull'organizzazione del Governo e dell'Amministrazione | OOGA | 2007-01-01 | 2013-01-01 ([GR 2012-050](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2662/pdf_file)) |
 | [170.340](170.340%20Ordinanza%20sulla%20delega%20di%20competenze%20del%20Governo%20ai%20dipartimenti%20e%20ai%20servizi.md) | Ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi |  | 1998-10-27 | 2012-11-01 ([GR 2012-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2599/pdf_file)) |
 | [170.360](170.360%20Ordinanza%20sulle%20tasse%20della%20Cancelleria%20di%20Stato.md) | Ordinanza sulle tasse della Cancelleria di Stato |  | 1998-07-01 | 1998-07-01 |
+| [170.375](170.375%20Ordinanza%20concernente%20il%20rimborso%20di%20spese%20e%20il%20divieto%20di%20accettare%20regali.md) | Ordinanza concernente il rimborso di spese e il divieto di accettare regali |  | 2013-04-01 | 2013-04-01 ([GR 2013-007](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2734/pdf_file)) |
 | [170.380](170.380%20Legge%20sugli%20stipendi%20e%20la%20previdenza%20professionale%20dei%20Consiglieri%20di%20Stato%20%28LSPC%29.md) | Legge sugli stipendi e la previdenza professionale dei Consiglieri di Stato | LSPC | 1994-09-29 | 2007-01-01 ([GR 2007-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1429/pdf_file)) |
 | [170.400](170.400%20Legge%20sul%20rapporto%20di%20lavoro%20dei%20collaboratori%20del%20Cantone%20dei%20Grigioni%20%28Legge%20sul%20personale%2C%20LCPers%29.md) | Legge sul rapporto di lavoro dei collaboratori del Cantone dei Grigioni | Legge sul personale, LCPers | 2006-01-01 | 2012-03-01 ([GR 2012-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2536/pdf_file)) |
 | [170.410](170.410%20Ordinanza%20sul%20personale%20%28OCPers%29.md) | Ordinanza sul personale | OCPers | 2006-01-01 | 2011-01-01 ([GR 2011-012](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2380/pdf_file)) |
