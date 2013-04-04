@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
+![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [0.211.112.112](0.211.112.112%20Convenzione%20relativa%20al%20rilascio%20di%20estratti%20plurilingue%20di%20atti%20di%20stato%20civile%20%281976%29.md) | Convenzione dell'8 settembre 1976 relativa al rilascio di estratti plurilingue di atti di stato civile |  | 1990-04-18 | 2009-05-06 ([RU 2009 3147](https://fedlex.data.admin.ch/eli/oc/2009/390)) |
 | [0.211.112.12](0.211.112.12%20Convenzione%20concernente%20il%20rilascio%20gratuito%20e%20la%20dispensa%20di%20legalizzazione%20degli%20atti%E2%80%A6%20%28con%20All.%29.md) | Convenzione del 26 settembre 1957 concernente il rilascio gratuito e la dispensa di legalizzazione degli atti di stato civile (con All.) |  | 1960-12-01 | 2013-04-04 ([RU 2013 1073](https://fedlex.data.admin.ch/eli/oc/2013/236)) |
 | [0.211.112.13](0.211.112.13%20Convenzione%20che%20estende%20la%20competenza%20delle%20autorit%C3%A0%20qualificate%20a%20ricevere%20i%20riconoscimenti%E2%80%A6%20%281961%29.md) | Convenzione del 14 settembre 1961 che estende la competenza delle autorità qualificate a ricevere i riconoscimenti di figli naturali |  | 1964-05-29 | 1990-04-01 ([RU 1990 603](https://fedlex.data.admin.ch/eli/oc/1990/603_603_603)) |
+| [0.211.112.14](0.211.112.14%20Convenzione%20concernente%20le%20decisioni%20di%20rettificazione%20degli%20atti%20dello%20stato%20civile%20%28con%20All.%29.md) | Convenzione del 10 settembre 1964 concernente le decisioni di rettificazione degli atti dello stato civile (con All.) |  | 1966-04-06 | 2013-04-05 ([RU 2013 1075](https://fedlex.data.admin.ch/eli/oc/2013/237)) |
 | [0.211.112.15](0.211.112.15%20Convenzione%20relativa%20al%20rilascio%20di%20un%20certificato%20di%20capacit%C3%A0%20matrimoniale%20%28con%20All.%29.md) | Convenzione del 5 settembre 1980 relativa al rilascio di un certificato di capacità matrimoniale (con All.) |  | 1990-06-01 | 2004-09-13 ([RU 2005 997](https://fedlex.data.admin.ch/eli/oc/2005/114)) |
 | [0.211.112.413.6](0.211.112.413.6%20Accordo%20con%20la%20Repubblica%20federale%20di%20Germania%20su%20l%27abolizione%E2%80%A6%20%28con%20Protocollo%20e%20All.%29.md) | Accordo del 4 novembre 1985 tra la Confederazione Svizzera e la Repubblica federale di Germania su l'abolizione della legalizzazione, lo scambio di atti dello stato civile e il rilascio di certificati di capacità al matrimonio (con Protocollo e All.) |  | 1988-07-01 | 1988-07-01 ([RU 1988 1179](https://fedlex.data.admin.ch/eli/oc/1988/1179_1179_1179)) |
 | [0.211.112.416.3](0.211.112.416.3%20Accordo%20con%20la%20Repubblica%20d%27Austria%20su%20l%27abolimento%20della%20legalizzazione%2C%20lo%20scambio%20di%20atti%E2%80%A6%20%28con%20All.%29.md) | Accordo del 26 aprile 1962 tra la Confederazione Svizzera e la Repubblica d'Austria su l'abolimento della legalizzazione, lo scambio di atti dello stato civile e il rilascio di certificati di capacità al matrimonio (con All.) |  | 1963-02-01 | 1976-08-24 ([RU 1976 1705](https://fedlex.data.admin.ch/eli/oc/1976/1705_1705_1705)) |
