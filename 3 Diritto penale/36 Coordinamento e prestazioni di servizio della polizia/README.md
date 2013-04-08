@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -17,6 +17,7 @@
 | [361.3](361.3%20Ordinanza%20sul%20trattamento%20dei%20dati%20segnaletici%20di%20natura%20biometrica.md) | Ordinanza del 21 novembre 2001 sul trattamento dei dati segnaletici di natura biometrica |  | 2002-01-01 | 2008-12-05 ([RU 2008 4943](https://fedlex.data.admin.ch/eli/oc/2008/694)) |
 | [361.4](361.4%20Ordinanza%20sul%20Registro%20nazionale%20di%20polizia.md) | Ordinanza del 15 ottobre 2008 sul Registro nazionale di polizia |  | 2008-12-05 | 2013-01-01 ([RU 2012 6731](https://fedlex.data.admin.ch/eli/oc/2012/815)) |
 | [362](362%20Decreto%20federale%20che%20approva%20e%20traspone%20nel%20diritto%20svizzero%20gli%20accordi%20bilaterali%20con%20l%27UE%E2%80%A6.md) | Decreto federale del 17 dicembre 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l'UE per l'associazione della Svizzera alla normativa di Schengen e Dublino |  | 2008-03-01 | 2008-12-12 ([RU 2008 447](https://fedlex.data.admin.ch/eli/oc/2008/112)) |
+| [362.0](362.0%20Ordinanza%20sulla%20parte%20nazionale%20del%20Sistema%20d%27informazione%20di%20Schengen%20%28N-SIS%29%E2%80%A6%20%28Ordinanza%20N-SIS%29.md) | Ordinanza dell' 8 marzo 2013 sulla parte nazionale del Sistema d'informazione di Schengen (N-SIS) e sull'ufficio SIRENE (Ordinanza N-SIS) |  | 2013-04-09 | 2013-04-09 ([RU 2013 855](https://fedlex.data.admin.ch/eli/oc/2013/179)) |
 | [362.1](362.1%20Convenzione%20tra%20la%20Confederazione%20e%20i%20Cantoni%20concernente%20la%20trasposizione%2C%20l%27applicazione%E2%80%A6.md) | Convenzione del 20 marzo 2009 tra la Confederazione e i Cantoni concernente la trasposizione, l'applicazione e lo sviluppo dell'acquis di Schengen e Dublino |  | 2009-04-01 | 2009-04-01 ([RU 2009 1139](https://fedlex.data.admin.ch/eli/oc/2009/185)) |
 | [362.2](362.2%20Legge%20federale%20sullo%20scambio%20di%20informazioni%20tra%20le%20autorit%C3%A0%20di%20perseguimento%20penale%E2%80%A6.md) | Legge federale del 12 giugno 2009 sullo scambio di informazioni tra le autorità di perseguimento penale della Confederazione e quelle degli altri Stati Schengen (Legge sullo scambio di informazioni con gli Stati Schengen, LSIS) | LSIS | 2010-01-01 | 2010-12-01 ([RU 2010 3387](https://fedlex.data.admin.ch/eli/oc/2010/464)) |
 | [363](363%20Legge%20federale%20sull%27utilizzo%20di%20profili%20del%20DNA%20nel%20procedimento%20penale%E2%80%A6%20%28Legge%20sui%20profili%20del%20DNA%29.md) | Legge federale del 20 giugno 2003 sull'utilizzo di profili del DNA nel procedimento penale e per l'identificazione di persone sconosciute o scomparse (Legge sui profili del DNA) |  | 2005-01-01 | 2011-01-01 ([RU 2010 1573](https://fedlex.data.admin.ch/eli/oc/2010/226)) |
