@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Atti
 
@@ -23,6 +23,7 @@
 | [0.192.110.923.2](0.192.110.923.2%20Protocollo%20sui%20privilegi%20e%20sulle%20immunit%C3%A0%20dell%27organizzazione%20europea%20dei%20brevetti%20%28Protocollo%E2%80%A6%20%281973%29.md) | Protocollo del 5 ottobre 1973 sui privilegi e sulle immunità dell'organizzazione europea dei brevetti (Protocollo sui privilegi e sulle immunità) |  | 1977-10-07 | 1977-10-07 ([RU 1977 1835](https://fedlex.data.admin.ch/eli/oc/1977/1834_1834_1835)) |
 | [0.192.110.931.2](0.192.110.931.2%20Convenzione%20sui%20privilegi%20e%20le%20immunit%C3%A0%20della%20Corte%20penale%20internazionale%20%282002%29.md) | Convenzione del 9 settembre 2002 sui privilegi e le immunità della Corte penale internazionale |  | 2012-10-25 | 2012-10-25 ([RU 2012 5735](https://fedlex.data.admin.ch/eli/oc/2012/665)) |
 | [0.192.110.942.6](0.192.110.942.6%20Protocollo%20relativo%20ai%20privilegi%20e%20alle%20immunit%C3%A0%20dell%27Organizzazione%20europea%20per%20l%27esercizio%E2%80%A6%20%28EUMETSAT%29.md) | Protocollo del 1<sup>o</sup> dicembre 1986 relativo ai privilegi e alle immunità dell'Organizzazione europea per l'esercizio di satelliti meteorologici (EUMETSAT) | EUMETSAT | 1992-04-22 | 2012-04-23 ([RU 2012 2551](https://fedlex.data.admin.ch/eli/oc/2012/302)) |
+| [0.192.110.942.7](0.192.110.942.7%20Protocollo%20su%20i%20privilegi%20e%20le%20immunit%C3%A0%20dell%27Organizzazione%20europea%20per%20le%20ricerche%20astronomiche%E2%80%A6%20%281974%29.md) | Protocollo del 12 luglio 1974 su i privilegi e le immunità dell'Organizzazione europea per le ricerche astronomiche nell'emisfero australe |  | 1982-03-01 | 2013-04-10 ([RU 2013 1239](https://fedlex.data.admin.ch/eli/oc/2013/273)) |
 | [0.192.110.942.9](0.192.110.942.9%20Protocollo%20sui%20privilegi%20e%20sulle%20immunit%C3%A0%20del%20Centro%20europeo%20per%20le%20previsioni%20meteorologiche%E2%80%A6%20%281973%29.md) | Protocollo dell'11 ottobre 1973 sui privilegi e sulle immunità del Centro europeo per le previsioni meteorologiche a medio termine |  | 1975-11-01 | 2010-06-06 ([RU 2011 4021](https://fedlex.data.admin.ch/eli/oc/2011/571)) |
 | [0.192.110.951.5](0.192.110.951.5%20Accordo%20con%20l%27Organizzazione%20per%20la%20proibizione%20delle%20armi%20chimiche%20%28OPAC%29%20relativo%20ai%20privilegi%E2%80%A6%20%282005%29.md) | Accordo del 20 luglio 2005 tra il Consiglio federale svizzero e l'Organizzazione per la proibizione delle armi chimiche (OPAC) relativo ai privilegi e alle immunità dell'OPAC |  | 2005-11-22 | 2005-11-22 ([RU 2006 453](https://fedlex.data.admin.ch/eli/oc/2006/68)) |
 | [0.192.110.978.4](0.192.110.978.4%20Protocollo%20relativo%20ai%20privilegi%2C%20esenzioni%20e%20immunit%C3%A0%20d%27INTELSAT%20%281978%29.md) | Protocollo del 19 maggio 1978 relativo ai privilegi, esenzioni e immunità d'INTELSAT |  | 1981-02-28 | 2004-09-23 ([RU 2005 989](https://fedlex.data.admin.ch/eli/oc/2005/110)) |
