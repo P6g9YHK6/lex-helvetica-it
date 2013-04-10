@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -26,6 +26,7 @@
 | [0.360.514.21](0.360.514.21%20Accordo%20con%20il%20Governo%20del%20Principato%20del%20Liechtenstein%20sulla%20cooperazione%20in%20materia%E2%80%A6%20%282008%29.md) | Accordo del 3 dicembre 2008 tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein sulla cooperazione in materia di soggiorno |  | 2011-12-19 | 2011-12-19 ([RU 2012 469](https://fedlex.data.admin.ch/eli/oc/2012/65)) |
 | [0.360.514.22](0.360.514.22%20Accordo%20con%20il%20Governo%20del%20Principato%20del%20Liechtenstein%20sulla%20cooperazione%20in%20materia%E2%80%A6%20%282008%29.md) | Accordo del 3 dicembre 2008 tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein sulla cooperazione in materia di rilascio del visto e di entrata |  | 2011-12-19 | 2011-12-19 ([RU 2012 471](https://fedlex.data.admin.ch/eli/oc/2012/66)) |
 | [0.360.514.23](0.360.514.23%20Accordo%20con%20il%20Principato%20del%20Liechtenstein%20sulla%20cooperazione%20di%20polizia%20nell%27area%E2%80%A6%20%28con%20all.%29.md) | Accordo del 3 dicembre 2008 tra il Consiglio federale svizzero e il Principato del Liechtenstein sulla cooperazione di polizia nell'area di confine (con all.) |  | 2011-12-19 | 2011-12-19 ([RU 2012 521](https://fedlex.data.admin.ch/eli/oc/2012/80)) |
+| [0.360.514.24](0.360.514.24%20Trattato%20con%20il%20Principato%20del%20Liechtenstein%20concernente%20la%20prassi%20in%20materia%20di%20circolazione%E2%80%A6%20%282011%29.md) | Trattato dell' 8 dicembre 2011 tra la Confederazione Svizzera e il Principato del Liechtenstein concernente la prassi in materia di circolazione transfrontaliera di armi da fuoco |  | 2013-04-11 | 2013-04-11 ([RU 2013 1127](https://fedlex.data.admin.ch/eli/oc/2013/254)) |
 | [0.360.520.1](0.360.520.1%20Accordo%20con%20la%20Repubblica%20di%20Macedonia%20sulla%20cooperazione%20di%20polizia%20nella%20lotta%20contro%E2%80%A6%20%282005%29.md) | Accordo del 20 settembre 2005 tra la Confederazione Svizzera e la Repubblica di Macedonia sulla cooperazione di polizia nella lotta contro la criminalità |  | 2009-01-19 | 2009-01-19 ([RU 2009 1697](https://fedlex.data.admin.ch/eli/oc/2009/251)) |
 | [0.360.663.1](0.360.663.1%20Accordo%20con%20la%20Romania%20sulla%20cooperazione%20nella%20lotta%20contro%20il%20terrorismo%2C%20la%20criminalit%C3%A0%E2%80%A6%20%282005%29.md) | Accordo del 19 settembre 2005 tra la Confederazione Svizzera e la Romania sulla cooperazione nella lotta contro il terrorismo, la criminalità organizzata, il traffico illecito di stupefacenti, sostanze psicotrope e precursori nonché altri reati transnazionali |  | 2007-07-16 | 2007-07-16 ([RU 2008 2063](https://fedlex.data.admin.ch/eli/oc/2008/294)) |
 | [0.360.682.1](0.360.682.1%20Accordo%20con%20la%20Repubblica%20serba%20sulla%20cooperazione%20di%20polizia%20nella%20lotta%20contro%20la%20criminalit%C3%A0%20%282009%29.md) | Accordo del 30 giugno 2009 tra la Confederazione Svizzera e la Repubblica serba sulla cooperazione di polizia nella lotta contro la criminalità |  | 2011-02-07 | 2011-02-07 ([RU 2011 809](https://fedlex.data.admin.ch/eli/oc/2011/119)) |
