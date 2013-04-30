@@ -3,8 +3,8 @@ sr: "251"
 title: "Legge federale del 6 ottobre 1995 sui cartelli e altre limitazioni della concorrenza (Legge sui cartelli, LCart)"
 short: "LCart"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20130101/it"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20130501/it"
+version_date: "2013-05-01"
 type: "Legge federale"
 adopted: "1995-10-06"
 in_force_since: "1996-02-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sui cartelli, LCart)
 
-del 6 ottobre 1995 (Stato 1° gennaio 2013)
+del 6 ottobre 1995 (Stato 1° maggio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -468,9 +468,10 @@ La legge federale del 20 dicembre 1968[^art_39-1] sulla procedura amministrativa
 
 Obbligo di fornire informazioni
 
-Le persone che partecipano a intese, le imprese che dominano il mercato, quelle che partecipano a concentrazioni di imprese nonché i terzi interessati devono fornire alla autorità in materia di concorrenza tutte le informazioni utili alle inchieste e presentare i documenti necessari. Il diritto di non fornire informazioni è disciplinato dall’articolo 16 della legge federale del 20 dicembre 1968[^art_40-1] sulla procedura amministrativa.
+Le persone che partecipano a intese, le imprese che dominano il mercato, quelle che partecipano a concentrazioni di imprese nonché i terzi interessati devono fornire alla autorità in materia di concorrenza tutte le informazioni utili alle inchieste e presentare i documenti necessari. Il diritto di non fornire informazioni è disciplinato dagli articoli 16 e 17 della legge federale del 20 dicembre 1968[^art_40-1] sulla procedura amministrativa.[^art_40-2]
 
 [^art_40-1]: RS 172.021 
+[^art_40-2]: Nuovo testo del per. giusta il n. I 3 della LF del 28 set. 2012 che adegua disposizioni di diritto procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 (RU 2013 847; FF 2011 7255). 
 
 ### Art. 41 <a id="art-41"></a>
 
@@ -567,9 +568,9 @@ Obbligo di informare
 
 <sup>2</sup> La Commissione riferisce annualmente al Consiglio federale circa le sue attività.
 
-## Sezione 6: Sanzioni amministrative[^sezione_6_sanzioni_amministrative38-1]
+## Sezione 6: Sanzioni amministrative[^sezione_6_sanzioni_amministrative39-1]
 
-[^sezione_6_sanzioni_amministrative38-1]: Originario avanti art. 50. 
+[^sezione_6_sanzioni_amministrative39-1]: Originario avanti art. 50. 
 
 ### Art. 49a[^art_49a-1] <a id="art-49a"></a>
 
@@ -620,9 +621,9 @@ Procedura[^art_53-1]
 [^art_53-1]: Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764). 
 [^art_53-2]: Abrogato dal n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764). 
 
-## Sezione 7:[^sezione_7_43_emolumenti-1] Emolumenti
+## Sezione 7:[^sezione_7_44_emolumenti-1] Emolumenti
 
-[^sezione_7_43_emolumenti-1]: Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
+[^sezione_7_44_emolumenti-1]: Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
 
 ### Art. 53a <a id="art-53a"></a>
 
@@ -686,9 +687,9 @@ Soppressione delle incompatibilità
 
 <sup>2</sup> Se una conciliazione non può essere attuata tempestivamente e se la parte contraente dell’accordo minaccia di prendere misure nei confronti della Svizzera, il DEFR può prendere, d’intesa con il Dipartimento federale degli affari esteri, le misure necessarie per sopprimere la limitazione della concorrenza.
 
-## Capitolo 6a:[^capitolo_6a_45_valutazione-1] Valutazione
+## Capitolo 6a:[^capitolo_6a_46_valutazione-1] Valutazione
 
-[^capitolo_6a_45_valutazione-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
+[^capitolo_6a_46_valutazione-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
 
 ### Art. 59a <a id="art-59a"></a>
 
@@ -745,6 +746,6 @@ Se una limitazione attuale della concorrenza è annunciata o eliminata entro un 
 
 ## Modifica del diritto federale vigente
 
-…<sup>51</sup>
+…<sup>52</sup>
 
-<sup>51</sup> Le mod. possono essere consultate alla RU 1996 546.
+<sup>52</sup> Le mod. possono essere consultate alla RU 1996 546.
