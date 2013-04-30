@@ -3,8 +3,8 @@ sr: "291"
 title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20130101/it"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20130501/it"
+version_date: "2013-05-01"
 type: "Legge federale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LDIP)
 
-del 18 dicembre 1987 (Stato 1° gennaio 2013)
+del 18 dicembre 1987 (Stato 1° maggio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -146,7 +146,7 @@ Sono competenti a prendere provvedimenti cautelari:
 - a. i tribunali e le autorità svizzeri competenti nel merito; oppure
 - b. i tribunali e le autorità svizzeri del luogo in cui dev’essere eseguito il provvedimento.
 
-[^art_10-1]: Nuovo testo giusta il n. II 18 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_10-1]: Nuovo testo giusta il n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 
 ### XIII. Assistenza giudiziaria
 
@@ -158,7 +158,7 @@ Sono competenti a prendere provvedimenti cautelari:
 
 L’assistenza giudiziaria da e verso la Svizzera avviene per il tramite dell’Ufficio federale di giustizia.
 
-[^art_11-1]: Nuovo testo giusta il n. II 18 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_11-1]: Nuovo testo giusta il n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 
 #### 2. Diritto applicabile
 
@@ -172,7 +172,7 @@ L’assistenza giudiziaria da e verso la Svizzera avviene per il tramite dell’
 
 <sup>4</sup> Alle rogatorie di notifica o di assunzioni di prove in Svizzera e dalla Svizzera è applicabile la Convenzione dell’Aia del 1° marzo 1954[^art_11a-2] relativa alla procedura civile.
 
-[^art_11a-1]: Introdotto dal n. II 18 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_11a-1]: Introdotto dal n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 [^art_11a-2]: RS 0.274.12 
 
 #### 3. Anticipazione delle spese e cauzione per le spese ripetibili
@@ -181,7 +181,7 @@ L’assistenza giudiziaria da e verso la Svizzera avviene per il tramite dell’
 
 L’anticipazione delle spese e la cauzione per le spese ripetibili sono regolate dal Codice di procedura civile del 19 dicembre 2008[^art_11b-2] (CPC).
 
-[^art_11b-1]: Introdotto dal n. II 18 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_11b-1]: Introdotto dal n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 [^art_11b-2]: RS 272 
 
 #### 4. Gratuito patrocinio
@@ -190,11 +190,11 @@ L’anticipazione delle spese e la cauzione per le spese ripetibili sono regolat
 
 Alle persone con domicilio all’estero è concesso il gratuito patrocinio alle stesse condizioni delle persone domiciliate in Svizzera.
 
-[^art_11c-1]: Introdotto dal n. II 18 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_11c-1]: Introdotto dal n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 
 ##### Art. 12[^art_12-1] <a id="art-12"></a>
 
-[^art_12-1]: Abrogato dal n. II 18 dell’all. 1 al codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_12-1]: Abrogato dal n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 
 ## Sezione 3: Diritto applicabile
 
@@ -1695,10 +1695,9 @@ Per trust s’intendono i trust istituiti con atto giuridico ai sensi della Conv
 
 <sup>3</sup> Per le azioni di responsabilità in seguito ad emissione pubblica di titoli di partecipazione e di prestiti sono inoltre competenti i tribunali svizzeri del luogo di emissione. Questa competenza non può essere esclusa con una proroga di foro.
 
-<sup>4</sup> Per le azioni di sospensione dell’esercizio del diritto di voto secondo la legge del 24 marzo 1995[^art_151-1] sulle borse sono competenti i tribunali svizzeri della sede della società mirata.[^art_151-2]
+<sup>4</sup> …[^art_151-1]
 
-[^art_151-1]: RS 954.1 
-[^art_151-2]: Introdotto dal n. II 18 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_151-1]: Introdotto dal n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008 (RU 2010 1739; FF 2006 6593). Abrogato dal n. II 2 della LF del 28 set. 2012, con effetto dal 1° mag. 2013 (RU 2013 1103; FF 2011 6109). 
 
 #### 2. Responsabilità per società estere
 
@@ -2048,7 +2047,7 @@ Se pronunciato dall’autorità competente, il decreto straniero che omologa il 
 <sup>3</sup> La sede del tribunale arbitrale è designata dalle parti o dall’istituzione arbitrale da loro indicata, altrimenti dagli arbitri medesimi.
 
 [^art_176-1]: RS 272 
-[^art_176-2]: Nuovo testo giusta il n. II 18 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_176-2]: Nuovo testo giusta il n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 
 ### II. Compromettibilità
 
@@ -2081,7 +2080,7 @@ Se pronunciato dall’autorità competente, il decreto straniero che omologa il 
 <sup>3</sup> Il giudice cui è stata affidata la nomina di un arbitro soddisfa tale richiesta eccetto che, da un esame sommario, risulti che le parti non sono legate da un patto d’arbitrato.
 
 [^art_179-1]: RS 272 
-[^art_179-2]: Nuovo testo giusta il n. II 18 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_179-2]: Nuovo testo giusta il n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 
 #### 2. Ricusa
 
@@ -2608,8 +2607,8 @@ Fatto all’Aia, il 5 luglio 2006, in francese e in inglese, entrambi i testi fa
 
 <sup>3</sup> Per le azioni intese a dare esecuzione al diritto d’accesso contro il titolare di una collezione di dati sono competenti i tribunali menzionati 
 
-Data dell’entrata in vigore: 1° gennaio 198997
+Data dell’entrata in vigore: 1° gennaio 198996
 
-<sup>97</sup> DCF del 27 ott. 1988. 
+<sup>96</sup> DCF del 27 ott. 1988. 
 
-<sup>104</sup> Le modifiche possono essere consultate alla RU 1988 1776.
+<sup>103</sup> Le modifiche possono essere consultate alla RU 1988 1776.
