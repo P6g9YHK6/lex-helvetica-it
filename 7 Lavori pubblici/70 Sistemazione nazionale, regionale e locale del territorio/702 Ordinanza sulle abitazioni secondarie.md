@@ -2,8 +2,8 @@
 sr: "702"
 title: "Ordinanza del 22 agosto 2012 sulle abitazioni secondarie"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/556"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2012/556/20130101/it"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2012/556/20130515/it"
+version_date: "2013-05-15"
 type: "Ordinanza del Consiglio federale"
 adopted: "2012-08-22"
 in_force_since: "2013-01-01"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Ordinanza sulle abitazioni secondarie 
 
-del 22 agosto 2012 (Stato 1° gennaio 2013)
+del 22 agosto 2012 (Stato 15  maggio 2013)
 
 Il Consiglio federale svizzero,
 
@@ -99,7 +99,9 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2013.
 
-<sup>2</sup> Si applica fino all’entrata in vigore della legislazione d’esecuzione relativa all’articolo 75b della Costituzione federale. Allegato (art. 1 cpv. 2)
+<sup>2</sup> Si applica fino all’entrata in vigore della legislazione d’esecuzione relativa all’articolo 75b della Costituzione federale. Allegato[^art_9-1] (art. 1 cpv. 2)
+
+[^art_9-1]: Aggiornato dal n. I dell’O dell’ARE del 2 mag. 2013, in vigore dal 15 mag. 2013 (RU 2013 1257). 
 
 ## Comuni che rientrano nel campo d’applicazione dell’ordinanza 
 
@@ -115,7 +117,6 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | BE | 497 | Lüscherz |
 | BE | 502 | Vinelz |
 | BE | 561 | Adelboden |
-| BE | 562 | Aeschi bei Spiez |
 | BE | 563 | Frutigen |
 | BE | 564 | Kandergrund |
 | BE | 565 | Kandersteg |
@@ -126,7 +127,6 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | BE | 574 | Brienzwiler |
 | BE | 575 | Därligen |
 | BE | 576 | Grindelwald |
-| BE | 577 | Gsteigwiler |
 | BE | 578 | Gündlischwand |
 | BE | 579 | Habkern |
 | BE | 580 | Hofstetten bei Brienz |
@@ -140,12 +140,10 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | Cantone | Numero del Comune | Nome del Comune |
 | BE | 591 | Saxeten |
 | BE | 592 | Schwanden bei Brienz |
-| BE | 594 | Wilderswil |
 | BE | 683 | Champoz |
 | BE | 691 | Crémines |
 | BE | 702 | Pontenet |
 | BE | 704 | Roches (BE) |
-| BE | 706 | Saicourt |
 | BE | 707 | Saules (BE) |
 | BE | 710 | Sornetan |
 | BE | 711 | Sorvilier |
@@ -153,11 +151,9 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | BE | 722 | Lamboing |
 | BE | 724 | Nods |
 | BE | 756 | Twann-Tüscherz |
-| BE | 761 | Därstetten |
 | BE | 762 | Diemtigen |
 | BE | 766 | Oberwil im Simmental |
 | BE | 781 | Gadmen |
-| BE | 782 | Guttannen |
 | BE | 783 | Hasliberg |
 | BE | 784 | Innertkirchen |
 | BE | 791 | Boltigen |
@@ -168,23 +164,19 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | BE | 842 | Lauenen |
 | BE | 843 | Saanen |
 | BE | 852 | Guggisberg |
-| BE | 853 | Rüschegg |
-| BE | 906 | Schangnau |
 | BE | 924 | Eriz |
 | BE | 927 | Heiligenschwendi |
 | BE | 932 | Horrenbach-Buchen |
 | BE | 934 | Oberhofen am Thunersee |
 | BE | 938 | Sigriswil |
 | BE | 975 | Farnern |
-| Cantone | Numero del Comune | Nome del Comune |
 | LU | 1004 | Flühli |
-| LU | 1006 | Marbach (LU) |
-| LU | 1007 | Romoos |
 | LU | 1068 | Vitznau |
 | LU | 1069 | Weggis |
 | UR | 1202 | Andermatt |
 | UR | 1204 | Bauen |
 | UR | 1208 | Göschenen |
+| Cantone | Numero del Comune | Nome del Comune |
 | UR | 1209 | Gurtnellen |
 | UR | 1210 | Hospental |
 | UR | 1211 | Isenthal |
@@ -192,7 +184,6 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | UR | 1215 | Seelisberg |
 | UR | 1216 | Silenen |
 | UR | 1218 | Spiringen |
-| UR | 1219 | Unterschächen |
 | UR | 1220 | Wassen |
 | SZ | 1311 | Gersau |
 | SZ | 1343 | Innerthal |
@@ -201,21 +192,16 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | SZ | 1368 | Oberiberg |
 | SZ | 1369 | Riemenstalden |
 | SZ | 1371 | Sattel |
-| SZ | 1375 | Unteriberg |
 | OW | 1402 | Engelberg |
-| OW | 1403 | Giswil |
-| OW | 1405 | Lungern |
 | NW | 1503 | Dallenwil |
 | NW | 1504 | Emmetten |
 | GL | 1631 | Glarus Süd |
 | FR | 2010 | Cheyres |
-| FR | 2015 | Estavayer-le-Lac |
 | FR | 2022 | Gletterens |
 | FR | 2038 | Prévondavaux |
 | FR | 2051 | Delley-Portalban |
 | FR | 2121 | Haut-Intyamon |
 | FR | 2126 | Cerniat (FR) |
-| Cantone | Numero del Comune | Nome del Comune |
 | FR | 2127 | Charmey |
 | FR | 2128 | Châtel-sur-Montsalvens |
 | FR | 2130 | Crésuz |
@@ -225,16 +211,13 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | FR | 2149 | La Roche |
 | FR | 2281 | Haut-Vully |
 | FR | 2299 | Plaffeien |
-| FR | 2325 | Châtel-Saint-Denis |
 | SO | 2423 | Gänsbrunnen |
-| SO | 2480 | Seewen |
 | BL | 2790 | Roggenburg |
 | BL | 2889 | Lauwil |
 | SH | 2936 | Merishausen |
+| Cantone | Numero del Comune | Nome del Comune |
 | AR | 3002 | Hundwil |
 | AR | 3003 | Schönengrund |
-| AR | 3004 | Schwellbrunn |
-| AR | 3006 | Urnäsch |
 | AR | 3025 | Trogen |
 | AR | 3035 | Reute (AR) |
 | AR | 3036 | Wald (AR) |
@@ -246,7 +229,6 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | SG | 3311 | Amden |
 | SG | 3314 | Rieden |
 | SG | 3333 | Goldingen |
-| SG | 3352 | Ebnat-Kappel |
 | SG | 3356 | Stein (SG) |
 | SG | 3358 | Nesslau-Krummenau |
 | SG | 3359 | Wildhaus-Alt St. Johann |
@@ -254,7 +236,6 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | SG | 3373 | Krinau |
 | SG | 3378 | Neckertal |
 | GR | 3501 | Alvaschein |
-| Cantone | Numero del Comune | Nome del Comune |
 | GR | 3502 | Mon |
 | GR | 3503 | Mutten |
 | GR | 3504 | Stierva |
@@ -273,6 +254,7 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | GR | 3534 | Mulegns |
 | GR | 3536 | Riom-Parsonz |
 | GR | 3538 | Salouf |
+| Cantone | Numero del Comune | Nome del Comune |
 | GR | 3539 | Savognin |
 | GR | 3540 | Sur |
 | GR | 3541 | Tinizong-Rona |
@@ -293,7 +275,6 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | GR | 3586 | Valendas |
 | GR | 3587 | Versam |
 | GR | 3592 | Cumbel |
-| Cantone | Numero del Comune | Nome del Comune |
 | GR | 3593 | Duvin |
 | GR | 3594 | Degen |
 | GR | 3595 | Lumbrein |
@@ -312,6 +293,7 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | GR | 3616 | Waltensburg/Vuorz |
 | GR | 3617 | Mundaun |
 | GR | 3633 | Fürstenau |
+| Cantone | Numero del Comune | Nome del Comune |
 | GR | 3651 | Safien |
 | GR | 3652 | Tenna |
 | GR | 3661 | Cazis |
@@ -332,7 +314,6 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | GR | 3712 | Zillis-Reischen |
 | GR | 3713 | Ferrera |
 | GR | 3732 | Flims |
-| Cantone | Numero del Comune | Nome del Comune |
 | GR | 3733 | Tamins |
 | GR | 3734 | Trin |
 | GR | 3741 | Ardez |
@@ -351,6 +332,7 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | GR | 3782 | Celerina/Schlarigna |
 | GR | 3783 | Madulain |
 | GR | 3784 | Pontresina |
+| Cantone | Numero del Comune | Nome del Comune |
 | GR | 3785 | La Punt-Chamues-ch |
 | GR | 3786 | Samedan |
 | GR | 3787 | St. Moritz |
@@ -367,11 +349,9 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | GR | 3808 | Rossa |
 | GR | 3810 | Santa Maria in Calanca |
 | GR | 3811 | Selma |
-| GR | 3821 | Lostallo |
 | GR | 3822 | Mesocco |
 | GR | 3823 | Soazza |
 | GR | 3831 | Cama |
-| Cantone | Numero del Comune | Nome del Comune |
 | GR | 3833 | Leggia |
 | GR | 3834 | Roveredo (GR) |
 | GR | 3835 | San Vittore |
@@ -391,6 +371,7 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | GR | 3923 | Castiel |
 | GR | 3924 | Langwies |
 | GR | 3925 | Lüen |
+| Cantone | Numero del Comune | Nome del Comune |
 | GR | 3927 | Molinis |
 | GR | 3929 | Peist |
 | GR | 3931 | St. Peter-Pagig |
@@ -410,7 +391,6 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | TI | 5009 | Isone |
 | TI | 5010 | Lumino |
 | TI | 5012 | Moleno |
-| Cantone | Numero del Comune | Nome del Comune |
 | TI | 5013 | Monte Carasso |
 | TI | 5014 | Pianezzo |
 | TI | 5015 | Preonzo |
@@ -430,6 +410,7 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | TI | 5079 | Quinto |
 | TI | 5081 | Sobrio |
 | TI | 5091 | Ascona |
+| Cantone | Numero del Comune | Nome del Comune |
 | TI | 5095 | Brione (Verzasca) |
 | TI | 5096 | Brione sopra Minusio |
 | TI | 5097 | Brissago |
@@ -439,7 +420,6 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | TI | 5108 | Gordola |
 | TI | 5109 | Gresso |
 | TI | 5112 | Lavertezzo |
-| TI | 5113 | Locarno |
 | TI | 5117 | Mergoscia |
 | TI | 5118 | Minusio |
 | TI | 5119 | Mosogno |
@@ -449,7 +429,6 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | TI | 5129 | Sonogno |
 | TI | 5130 | Tegna |
 | TI | 5131 | Tenero-Contra |
-| Cantone | Numero del Comune | Nome del Comune |
 | TI | 5132 | Vergeletto |
 | TI | 5133 | Verscio |
 | TI | 5135 | Vogorno |
@@ -464,13 +443,13 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | TI | 5155 | Bogno |
 | TI | 5160 | Brusino Arsizio |
 | TI | 5161 | Cademario |
-| TI | 5167 | Canobbio |
 | TI | 5170 | Carona |
 | TI | 5171 | Caslano |
 | TI | 5173 | Certara |
 | TI | 5174 | Cimadera |
 | TI | 5178 | Croglio |
 | TI | 5195 | Maroggia |
+| Cantone | Numero del Comune | Nome del Comune |
 | TI | 5198 | Melide |
 | TI | 5199 | Mezzovico-Vira |
 | TI | 5200 | Miglieglia |
@@ -488,7 +467,6 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | TI | 5224 | Sonvico |
 | TI | 5226 | Capriasca |
 | TI | 5229 | Valcolla |
-| Cantone | Numero del Comune | Nome del Comune |
 | TI | 5230 | Vernate |
 | TI | 5233 | Vico Morcote |
 | TI | 5236 | Collina d’Oro |
@@ -510,13 +488,13 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | TI | 5398 | Gambarogno |
 | VD | 5402 | Bex |
 | VD | 5404 | Corbeyrier |
+| Cantone | Numero del Comune | Nome del Comune |
 | VD | 5405 | Gryon |
 | VD | 5406 | Lavey-Morcles |
 | VD | 5407 | Leysin |
 | VD | 5409 | Ollon |
 | VD | 5410 | Ormont-Dessous |
 | VD | 5411 | Ormont-Dessus |
-| VD | 5414 | Villeneuve (VD) |
 | VD | 5429 | Longirod |
 | VD | 5434 | Saint-George |
 | VD | 5456 | Cudrefin |
@@ -525,14 +503,11 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | VD | 5552 | Bullet |
 | VD | 5554 | Concise |
 | VD | 5555 | Corcelles-près-Concise |
-| VD | 5560 | Grandevent |
 | VD | 5562 | Mauborget |
-| Cantone | Numero del Comune | Nome del Comune |
 | VD | 5566 | Provence |
 | VD | 5568 | Sainte-Croix |
 | VD | 5610 | Saint-Saphorin (Lavaux) |
 | VD | 5670 | Denezy |
-| VD | 5704 | Begnins |
 | VD | 5727 | Saint-Cergue |
 | VD | 5765 | Vaulion |
 | VD | 5813 | Chevroux |
@@ -548,11 +523,11 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | VS | 6004 | Eggerberg |
 | VS | 6006 | Mund |
 | VS | 6007 | Naters |
-| VS | 6008 | Ried-Brig |
 | VS | 6009 | Simplon |
 | VS | 6010 | Termen |
 | VS | 6011 | Zwischbergen |
 | VS | 6022 | Chamoson |
+| Cantone | Numero del Comune | Nome del Comune |
 | VS | 6024 | Nendaz |
 | VS | 6031 | Bagnes |
 | VS | 6032 | Bourg-Saint-Pierre |
@@ -566,7 +541,6 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | VS | 6056 | Ernen |
 | VS | 6057 | Fiesch |
 | VS | 6058 | Fieschertal |
-| Cantone | Numero del Comune | Nome del Comune |
 | VS | 6061 | Lax |
 | VS | 6064 | Niederwald |
 | VS | 6073 | Grafschaft |
@@ -592,12 +566,12 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | VS | 6117 | Guttet-Feschel |
 | VS | 6118 | Gampel-Bratsch |
 | VS | 6131 | Bovernier |
+| Cantone | Numero del Comune | Nome del Comune |
 | VS | 6134 | Isérables |
 | VS | 6135 | Leytron |
 | VS | 6137 | Martigny-Combe |
 | VS | 6139 | Riddes |
 | VS | 6140 | Saillon |
-| VS | 6141 | Saxon |
 | VS | 6142 | Trient |
 | VS | 6151 | Champéry |
 | VS | 6154 | Port-Valais |
@@ -605,7 +579,6 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | VS | 6156 | Troistorrents |
 | VS | 6157 | Val-d’Illiez |
 | VS | 6158 | Vionnaz |
-| Cantone | Numero del Comune | Nome del Comune |
 | VS | 6159 | Vouvry |
 | VS | 6171 | Betten |
 | VS | 6172 | Bister |
@@ -632,6 +605,7 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | VS | 6220 | Vérossaz |
 | VS | 6232 | Chalais |
 | VS | 6234 | Chermignon |
+| Cantone | Numero del Comune | Nome del Comune |
 | VS | 6238 | Grône |
 | VS | 6239 | Icogne |
 | VS | 6240 | Lens |
@@ -644,7 +618,6 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | VS | 6264 | Salins |
 | VS | 6267 | Veysonnaz |
 | VS | 6282 | Eisten |
-| Cantone | Numero del Comune | Nome del Comune |
 | VS | 6283 | Embd |
 | VS | 6285 | Grächen |
 | VS | 6287 | Randa |
@@ -669,9 +642,9 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | NE | 6483 | Le Pâquier (NE) |
 | NE | 6504 | La Côte-aux-Fées |
 | NE | 6511 | Les Verrières |
-| GE | 6615 | Collex-Bossy |
 | JU | 6713 | Ederswiler |
 | JU | 6716 | Mettembert |
+| Cantone | Numero del Comune | Nome del Comune |
 | JU | 6718 | Movelier |
 | JU | 6719 | Pleigne |
 | JU | 6725 | Undervelier |
@@ -683,7 +656,6 @@ Se in un Comune è già stata raggiunta la quota del 20 per cento di abitazioni 
 | JU | 6745 | Les Enfers |
 | JU | 6751 | Montfaucon |
 | JU | 6753 | Muriaux |
-| Cantone | Numero del Comune | Nome del Comune |
 | JU | 6758 | Saint-Brais |
 | JU | 6759 | Soubey |
 | JU | 6775 | Bonfol |
