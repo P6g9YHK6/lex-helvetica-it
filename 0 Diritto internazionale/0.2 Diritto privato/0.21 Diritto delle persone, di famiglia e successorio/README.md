@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
+![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
 
 ## Atti
 
@@ -26,6 +26,7 @@
 | [0.211.213.133.6](0.211.213.133.6%20Accordo%20con%20il%20Governo%20degli%20Stati%20Uniti%20d%27America%20sull%27esecuzione%20delle%20obbligazioni%20alimentari%20%282004%29.md) | Accordo del 31 agosto 2004 tra il Consiglio federale svizzero e il Governo degli Stati Uniti d'America sull'esecuzione delle obbligazioni alimentari |  | 2004-09-30 | 2004-09-30 ([RU 2004 4231](https://fedlex.data.admin.ch/eli/oc/2004/628)) |
 | [0.211.213.232.1](0.211.213.232.1%20Memorandum%20of%20understanding%20tra%20la%20Confederazione%20Svizzera%20%28di%20seguito%20la%20Svizzera%29%20e%20il%20Governo%E2%80%A6%20%282003%29.md) | Memorandum of understanding del 5 giugno 2003 tra la Confederazione Svizzera (di seguito la Svizzera) e il Governo della Provincia del Manitoba (di seguito il Manitoba) concernente il riconoscimento, l'esecuzione, la determinazione e la revisione delle obbligazioni alimentari |  | 2003-06-05 | 2003-06-05 ([RU 2004 3701](https://fedlex.data.admin.ch/eli/oc/2004/514)) |
 | [0.211.213.232.2](0.211.213.232.2%20Memorandum%20of%20Understanding%20tra%20la%20Confederazione%20Svizzera%20%28di%20seguito%20la%20Svizzera%29%20e%20il%20Governo%E2%80%A6%20%282003%29.md) | Memorandum of Understanding del 9 luglio 2003 tra la Confederazione Svizzera (di seguito la Svizzera) e il Governo della Provincia del Saskatchewan (di seguito il Saskatchewan) concernente il riconoscimento, l'esecuzione, la determinazione e la revisione delle obbligazioni alimentari |  | 2003-07-09 | 2003-07-09 ([RU 2004 3705](https://fedlex.data.admin.ch/eli/oc/2004/515)) |
+| [0.211.213.232.3](0.211.213.232.3%20Memorandum%20of%20Understanding%20tra%20la%20Confederazione%20Svizzera%20%28di%20seguito%20la%20Svizzera%29%20e%20il%20Governo%E2%80%A6%20%282013%29.md) | Memorandum of Understanding del 5 giugno 2013 tra la Confederazione Svizzera (di seguito la Svizzera) e il Governo della Provincia della Columbia Britannica (di seguito la Columbia Britannica) concernente il riconoscimento, l'esecuzione, la determinazione e la revisione delle obbligazioni alimentari |  | 2013-06-05 | 2013-06-05 ([RU 2013 2289](https://fedlex.data.admin.ch/eli/oc/2013/476)) |
 | [0.211.221.131](0.211.221.131%20Convenzione%20europea%20sullo%20statuto%20giuridico%20dei%20figli%20nati%20fuori%20matrimonio%20%281975%29.md) | Convenzione europea del 15 ottobre 1975 sullo statuto giuridico dei figli nati fuori matrimonio |  | 1978-08-11 | 2012-08-10 ([RU 2012 4497](https://fedlex.data.admin.ch/eli/oc/2012/530)) |
 | [0.211.221.310](0.211.221.310%20Convenzione%20europea%20sull%27adozione%20dei%20minori%20%28Elenco%29.md) | Convenzione europea del 24 aprile 1967 sull'adozione dei minori (Elenco) |  | 1973-04-01 | 2011-10-25 ([RU 2011 6531](https://fedlex.data.admin.ch/eli/oc/2011/906)) |
 | [0.211.221.311](0.211.221.311%20Convenzione%20sulla%20protezione%20dei%20minori%20e%20sulla%20cooperazione%20in%20materia%20di%20adozione%E2%80%A6%20%28Elenco%29.md) | Convenzione del 29 maggio 1993 sulla protezione dei minori e sulla cooperazione in materia di adozione internazionale (Elenco) |  | 2003-01-01 | 2011-06-21 ([RU 2011 3297](https://fedlex.data.admin.ch/eli/oc/2011/437)) |
