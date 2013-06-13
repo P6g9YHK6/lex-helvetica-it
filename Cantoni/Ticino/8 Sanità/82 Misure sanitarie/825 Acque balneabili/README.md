@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [825.150](825.150%20Regolamento%20sull%E2%80%99igiene%20delle%20acque%20balneabili%20lacustri%20e%20fluviali.md) | Regolamento sull’igiene delle acque balneabili lacustri e fluviali |  | 2004-12-03 | 2011-07-15 |
+| [825.150](825.150%20Regolamento%20sull%E2%80%99igiene%20delle%20acque%20balneabili%20lacustri%20e%20fluviali.md) | Regolamento sull’igiene delle acque balneabili lacustri e fluviali |  | 2004-12-03 | 2013-06-14 |
