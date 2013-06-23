@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -25,4 +25,5 @@
 | [0.420.519.19](0.420.519.19%20Accordo%20di%20cooperazione%20con%20la%20Comunit%C3%A0%20economica%20europea%20relativo%20ad%20un%20programma%E2%80%A6%20%28con%20All.%29.md) | Accordo di cooperazione dell'8 maggio 1991 tra la Confederazione Svizzera e la Comunità economica europea relativo ad un programma di ricerca e sviluppo per la Comunità economica europea nel settore della metrologia applicata e dell'analisi chimica (BCR) (con All.) |  | 1991-05-08 | 1991-05-08 ([RU 1993 2582](https://fedlex.data.admin.ch/eli/oc/1993/2582_2582_2582)) |
 | [0.420.526.121](0.420.526.121%20Accordo%20di%20cooperazione%20con%20la%20Comunit%C3%A0%20economica%20europea%20sulla%20ricerca%20e%20lo%20sviluppo%20nel%E2%80%A6%20%28con%20All.%29.md) | Accordo di cooperazione del 30 novembre 1988 tra la Confederazione Svizzera e la Comunità economica europea sulla ricerca e lo sviluppo nel settore del legno, compreso il sughero, come materia prima rinnovabile (con All.) |  | 1988-11-30 | 1988-11-30 ([RU 1989 2290](https://fedlex.data.admin.ch/eli/oc/1989/2290_2290_2290)) |
 | [0.420.527.121](0.420.527.121%20Accordo%20di%20cooperazione%20con%20la%20Comunit%C3%A0%20economica%20europea%20sulla%20ricerca%20e%20lo%20sviluppo%20nel%E2%80%A6%20%28con%20All.%29.md) | Accordo di cooperazione del 30 novembre 1988 tra la Confederazione Svizzera e la Comunità economica europea sulla ricerca e lo sviluppo nel settore dei materiali avanzati (EURAM) (con All.) |  | 1988-11-30 | 1988-11-30 ([RU 1989 2296](https://fedlex.data.admin.ch/eli/oc/1989/2296_2296_2296)) |
+| [0.420.665.1](0.420.665.1%20Accordo%20con%20il%20Governo%20della%20Federazione%20Russa%20sulla%20cooperazione%20scientifica%20e%20tecnologica%20%282012%29.md) | Accordo del 17 dicembre 2012 fra il Consiglio federale svizzero e il Governo della Federazione Russa sulla cooperazione scientifica e tecnologica (con allegato) |  | 2013-06-24 | 2013-06-24 ([RU 2013 3563](https://fedlex.data.admin.ch/eli/oc/2013/672)) |
 | [0.420.691.1](0.420.691.1%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Slovenia%20sulla%20cooperazione%20scientifica%20e%20tecnologica%20%282008%29.md) | Accordo del 2 marzo 2008 tra il Consiglio federale svizzero e il Governo della Repubblica di Slovenia sulla cooperazione scientifica e tecnologica |  | 2009-05-22 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
