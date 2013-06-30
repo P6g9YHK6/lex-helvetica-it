@@ -3,8 +3,8 @@ sr: "291"
 title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20130501/it"
-version_date: "2013-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20130701/it"
+version_date: "2013-07-01"
 type: "Legge federale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LDIP)
 
-del 18 dicembre 1987 (Stato 1° maggio 2013)
+del 18 dicembre 1987 (Stato 1° luglio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -483,13 +483,11 @@ La dichiarazione estera di scomparsa o di morte è riconosciuta in Svizzera se p
 
 ### II. Diritto applicabile
 
-#### Art. 44 <a id="art-44"></a>
+#### Art. 44[^art_44-1] <a id="art-44"></a>
 
-<sup>1</sup> I presupposti materiali della celebrazione del matrimonio in  Svizzera sono regolati dal diritto svizzero.
+La celebrazione del matrimonio in Svizzera è regolata dal diritto svizzero.
 
-<sup>2</sup> Se i presupposti giusta il diritto svizzero non sono adempiuti, il matrimonio tra stranieri può essere celebrato in Svizzera se conforme ai presupposti del diritto nazionale di uno degli sposi.
-
-<sup>3</sup> La forma della celebrazione del matrimonio in Svizzera è regolata dal diritto svizzero.
+[^art_44-1]: Nuovo testo giusta il n. I 5 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987). 
 
 ### III. Matrimonio celebrato all’estero
 
@@ -504,13 +502,19 @@ La dichiarazione estera di scomparsa o di morte è riconosciuta in Svizzera se p
 [^art_45-1]: Nuovo testo giusta il n. 3 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1). 
 [^art_45-2]: Introdotto dal n. 17 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165). 
 
-### IV. Maggiore età
+### IV. Nullità del matrimonio
 
 #### Art. 45a[^art_45a-1] <a id="art-45a"></a>
 
-I minorenni domiciliati in Svizzera raggiungono la maggiore età con la celebrazione di un matrimonio in Svizzera o con il riconoscimento di un matrimonio celebrato all’estero.
+<sup>1</sup> Per le azioni di nullità del matrimonio sono competenti i tribunali svizzeri del domicilio di uno dei coniugi o, se non è dato un domicilio in Svizzera, quelli del luogo di celebrazione del matrimonio o del luogo d’origine di uno dei coniugi.
 
-[^art_45a-1]: Introdotto dal n. II 2 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126; FF 1993 I 921). 
+<sup>2</sup> L’azione è regolata dal diritto svizzero.
+
+<sup>3</sup> Gli articoli 62–64 si applicano per analogia ai provvedimenti cautelari e agli effetti accessori.
+
+<sup>4</sup> Le decisioni straniere che constatano la nullità di un matrimonio sono riconosciute in Svizzera se sono state pronunciate nello Stato in cui è stato celebrato il matrimonio. L’articolo 65 si applica per analogia se l’azione è stata promossa da uno dei coniugi.
+
+[^art_45a-1]: Introdotto dal n. II 2 della LF del 7 ott. 1994 (RU 1995 1126; FF 1993 I 921). Nuovo testo giusta il n. I 5 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987). 
 
 ## Sezione 2: Effetti del matrimonio in generale
 
@@ -707,15 +711,17 @@ Se i coniugi non sono domiciliati in Svizzera ed uno di loro è cittadino svizze
 - b. il coniuge convenuto ha accettato incondizionatamente la competenza del tribunale straniero o
 - c. il coniuge convenuto è d’accordo con il riconoscimento della decisione in Svizzera.
 
-## Capitolo 3a:[^capitolo_3a_27_unione_domestica_registra-1] Unione domestica registrata
+## Capitolo 3a:[^capitolo_3a_28_unione_domestica_registra-1] Unione domestica registrata
 
-[^capitolo_3a_27_unione_domestica_registra-1]: Introdotto dal n. 17 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165). 
+[^capitolo_3a_28_unione_domestica_registra-1]: Introdotto dal n. 17 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165). 
 
 ### I. Applicazione del capitolo 3
 
-#### Art. 65a <a id="art-65a"></a>
+#### Art. 65a[^art_65a-1] <a id="art-65a"></a>
 
-Le disposizioni del capitolo 3, eccettuati gli articoli 43 capoverso 2 e 44 capoverso 2, si applicano per analogia all’unione domestica registrata.
+Le disposizioni del capitolo 3, eccettuato l’articolo 43 capoverso 2, si applicano per analogia all’unione domestica registrata.
+
+[^art_65a-1]: Nuovo testo giusta il n. I 5 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987). 
 
 ### II. Scioglimento; foro del luogo di registrazione
 
@@ -1145,13 +1151,13 @@ Sono fatte salve le disposizioni di altre leggi federali in materia di diritti r
 
 - a. nello Stato di domicilio del convenuto;
 - b. nello Stato di situazione della cosa, sempreché il convenuto vi dimori abitualmente.
-- c. …[^art_108-1]
+- c.[^art_108-1] …
 
 [^art_108-1]: Abrogata dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario, con effetto dal 1° gen. 2010 (RU 2009 6579; FF 2006 8533). 
 
-## Capitolo 7a:[^capitolo_7a_38-1]
+## Capitolo 7a:[^capitolo_7a_40-1]
 
-[^capitolo_7a_38-1]: Introdotto dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario, in vigore dal 1° gen. 2010 (RU 2009 6579; FF 2006 8533). 
+[^capitolo_7a_40-1]: Introdotto dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario, in vigore dal 1° gen. 2010 (RU 2009 6579; FF 2006 8533). 
 
 ## Strumenti finanziari detenuti presso un intermediario
 
@@ -1608,9 +1614,9 @@ Se il creditore ha pretese contro più debitori, le conseguenze giuridiche sotto
 
 [^art_149-1]: Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
 
-## Capitolo 9a:[^capitolo_9a_55_trust-1] Trust
+## Capitolo 9a:[^capitolo_9a_57_trust-1] Trust
 
-[^capitolo_9a_55_trust-1]: Introdotto dall’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore dal 1° lug. 2007 (RU 2007 2849; FF 2006 517). 
+[^capitolo_9a_57_trust-1]: Introdotto dall’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore dal 1° lug. 2007 (RU 2007 2849; FF 2006 517). 
 
 ### I. Definizione
 
@@ -1805,7 +1811,7 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 <sup>3</sup> Prima di farsi iscrivere nel registro di commercio, la società di capitali deve provare, mediante una relazione di un perito revisore abilitato ai sensi della legge del 16 dicembre 2005[^art_162-1] sui revisori, che il capitale sociale è coperto secondo il diritto svizzero.[^art_162-2]
 
 [^art_162-1]: RS 221.302 
-[^art_162-2]: Nuovo testo giusta il n. 4 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal  1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545). 
+[^art_162-2]: Nuovo testo giusta il n. 4 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545). 
 
 #### 2. Trasferimento della società dalla Svizzera all’estero
 
