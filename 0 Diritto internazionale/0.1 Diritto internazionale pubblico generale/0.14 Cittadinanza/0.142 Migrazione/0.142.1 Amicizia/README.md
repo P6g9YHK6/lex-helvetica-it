@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 198](https://img.shields.io/badge/Atti-198-A3261F)
+![Atti: 199](https://img.shields.io/badge/Atti-199-A3261F)
 
 ## Settori
 
@@ -105,6 +105,7 @@
 | [0.142.113.721](0.142.113.721%20Convenzione%20di%20domicilio%20e%20di%20protezione%20giuridica%20con%20la%20Grecia%20%281927%29.md) | Convenzione di domicilio e di protezione giuridica del 1<sup>o</sup> dicembre 1927 tra la Svizzera e la Grecia |  | 1928-11-30 | 1928-11-30 ([RU 44 854](https://fedlex.data.admin.ch/eli/oc/44/808_866_854)) |
 | [0.142.113.722](0.142.113.722%20Scambio%20di%20lettere%20con%20la%20Grecia%20concernente%20il%20trattamento%20amministrativo%20dei%20rispettivi%E2%80%A6%20%281992%29.md) | Scambio di lettere del 12 marzo 1992 tra la Svizzera e la Grecia concernente il trattamento amministrativo dei rispettivi cittadini dopo una dimora regolare e ininterrotta di cinque anni |  | 1992-07-01 | 1992-07-01 ([RU 1992 1550](https://fedlex.data.admin.ch/eli/oc/1992/1550_1550_1550)) |
 | [0.142.113.729](0.142.113.729%20Accordo%20con%20il%20Governo%20della%20Repubblica%20ellenica%20concernente%20la%20riammissione%20di%20persone%E2%80%A6%20%28con%20Prot.%29.md) | Accordo del 28 agosto 2006 tra il Consiglio federale svizzero e il Governo della Repubblica ellenica concernente la riammissione di persone in situazione irregolare (con Prot.) |  | 2009-02-12 | 2009-02-12 ([RU 2009 755](https://fedlex.data.admin.ch/eli/oc/2009/129)) |
+| [0.142.113.742](0.142.113.742%20Accordo%20con%20il%20Governo%20di%20Grenada%20sulla%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%E2%80%A6%20%282013%29.md) | Accordo del 10 maggio 2013 tra il Consiglio federale svizzero e il Governo di Grenada sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico, ufficiale o di servizio |  | 2013-07-10 | 2013-07-10 ([RU 2014 513](https://fedlex.data.admin.ch/eli/oc/2014/100)) |
 | [0.142.113.819](0.142.113.819%20Verbale%20del%20Comitato%20tecnico%20guineano-svizzero%20sul%20ritorno%20e%20la%20reintregrazione%20di%20cittadini%E2%80%A6%20%282004%29.md) | Verbale del Comitato tecnico guineano-svizzero del 4 novembre 2004 sul ritorno e la reintregrazione di cittadini guineani in situazione irregolare in Svizzera |  | 2004-11-04 | 2004-11-04 ([RU 2006 1373](https://fedlex.data.admin.ch/eli/oc/2006/235)) |
 | [0.142.113.892](0.142.113.892%20Accordo%20con%20il%20Governo%20della%20Repubblica%20della%20Guyana%20sulla%20soppressione%20dell%27obbligo%20del%20visto%E2%80%A6%20%282010%29.md) | Accordo del 15 giugno 2010 tra il Consiglio federale svizzero e il Governo della Repubblica della Guyana sulla soppressione dell'obbligo del visto per i titolari di un passaporto diplomatico o di servizio |  | 2010-07-15 | 2010-07-15 ([RU 2010 3333](https://fedlex.data.admin.ch/eli/oc/2010/453)) |
 | [0.142.114.162](0.142.114.162%20Accordo%20con%20il%20Governo%20della%20Regione%20amministrativa%20speciale%20di%20Hong%20Kong%20della%20Repubblica%E2%80%A6%20%282000%29.md) | Accordo del 31 marzo 2000 tra il Consiglio federale svizzero e il Governo della Regione amministrativa speciale di Hong Kong della Repubblica popolare cinese (HKSAR) concernente la soppressione reciproca dell'obbligo del visto |  | 2000-05-01 | 2000-05-01 ([RU 2001 145](https://fedlex.data.admin.ch/eli/oc/2001/37)) |
