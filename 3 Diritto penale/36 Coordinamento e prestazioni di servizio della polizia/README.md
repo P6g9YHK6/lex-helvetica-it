@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
@@ -25,3 +25,4 @@
 | [363.11](363.11%20Ordinanza%20del%20DFGP%20sulle%20prestazioni%20e%20le%20caratteristiche%20qualitative%20per%20i%20laboratori%20di%20analisi%E2%80%A6.md) | Ordinanza del DFGP del 29 giugno 2005 sulle prestazioni e le caratteristiche qualitative per i laboratori di analisi forense del DNA (Ordinanza del DFGP sui laboratori di analisi del DNA) |  | 2005-08-01 | 2005-08-01 ([RU 2005 3341](https://fedlex.data.admin.ch/eli/oc/2005/486)) |
 | [364](364%20Legge%20federale%20sulla%20coercizione%20di%20polizia%20e%20le%20misure%20di%20polizia%E2%80%A6%20%28Legge%20sulla%20coercizione%2C%20LCoe%29.md) | Legge federale del 20 marzo 2008 sulla coercizione di polizia e le misure di polizia negli ambiti di competenza della Confederazione (Legge sulla coercizione, LCoe) | LCoe | 2009-01-01 | 2011-01-01 ([RU 2010 3267](https://fedlex.data.admin.ch/eli/oc/2010/444)) |
 | [364.3](364.3%20Ordinanza%20sulla%20coercizione%20di%20polizia%20e%20le%20misure%20di%20polizia%20negli%E2%80%A6%20%28Ordinanza%20sulla%20coercizione%2C%20OCoe%29.md) | Ordinanza del 12 novembre 2008 sulla coercizione di polizia e le misure di polizia negli ambiti di competenza della Confederazione (Ordinanza sulla coercizione, OCoe) | OCoe | 2009-01-01 | 2009-01-01 ([RU 2008 5475](https://fedlex.data.admin.ch/eli/oc/2008/760)) |
+| [366.1](366.1%20Ordinanza%20sull%27Ufficio%20centrale%20nazionale%20Interpol%20Berna%20%28Ordinanza%20Interpol%29.md) | Ordinanza del 21 giugno 2013 sull'Ufficio centrale nazionale Interpol Berna (Ordinanza Interpol) |  | 2013-08-01 | 2013-08-01 ([RU 2013 2201](https://fedlex.data.admin.ch/eli/oc/2013/466)) |
