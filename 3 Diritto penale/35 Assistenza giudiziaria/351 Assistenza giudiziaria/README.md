@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -14,6 +14,5 @@
 | [351.20](351.20%20Legge%20federale%20concernente%20la%20cooperazione%20con%20i%20tribunali%20internazionali%20incaricati%E2%80%A6.md) | Legge federale del 21 dicembre 1995 concernente la cooperazione con i tribunali internazionali incaricati del perseguimento penale delle violazioni gravi del diritto internazionale umanitario |  | 1995-12-22 | 2012-07-01 ([RU 2012 3413](https://fedlex.data.admin.ch/eli/oc/2012/382)) |
 | [351.201.11](351.201.11%20Ordinanza%20che%20estende%20al%20Tribunale%20speciale%20per%20la%20Sierra%20Leone%20il%20campo%20d%27applicazione%20del%20decreto%E2%80%A6.md) | Ordinanza del 12 febbraio 2003 che estende al Tribunale speciale per la Sierra Leone il campo d'applicazione del decreto federale concernente la cooperazione con i tribunali internazionali incaricati del perseguimento penale delle violazioni gravi del diritto internazionale umanitario |  | 2003-03-01 | 2003-03-01 ([RU 2003 361](https://fedlex.data.admin.ch/eli/oc/2003/70)) |
 | [351.201.12](351.201.12%20Ordinanza%20sull%27estensione%20del%20campo%20d%27applicazione%20della%20legge%20federale%20concernente%20la%20cooperazione%E2%80%A6.md) | Ordinanza dell' 8 giugno 2012 sull'estensione del campo d'applicazione della legge federale concernente la cooperazione con i tribunali internazionali incaricati del perseguimento penale delle violazioni gravi del diritto internazionale umanitario al Meccanismo internazionale incaricato di esercitare le funzioni residuali dei tribunali penali |  | 2012-07-01 | 2012-07-01 ([RU 2012 3413](https://fedlex.data.admin.ch/eli/oc/2012/382)) |
-| [351.21](351.21%20Ordinanza%20sull%27Ufficio%20centrale%20nazionale%20Interpol%20Berna%20%28Ordinanza%20Interpol%29.md) | Ordinanza del 1<sup>o</sup> dicembre 1986 sull'Ufficio centrale nazionale Interpol Berna (Ordinanza Interpol) |  | 1987-01-01 | 2013-01-01 ([RU 2012 6731](https://fedlex.data.admin.ch/eli/oc/2012/815)) |
 | [351.6](351.6%20Legge%20federale%20sulla%20cooperazione%20con%20la%20Corte%20penale%20internazionale%20%28LCPI%29.md) | Legge federale del 22 giugno 2001 sulla cooperazione con la Corte penale internazionale (LCPI) | LCPI | 2002-07-01 | 2011-01-01 ([RU 2010 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)) |
 | [351.93](351.93%20Legge%20federale%20relativa%20al%20Trattato%20conchiuso%20con%20gli%20Stati%20Uniti%20d%27America%20sull%27assistenza%E2%80%A6%20%28LTAGSU%29.md) | Legge federale del 3 ottobre 1975 relativa al Trattato conchiuso con gli Stati Uniti d'America sull'assistenza giudiziaria in materia penale | LTAGSU | 1977-01-23 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
