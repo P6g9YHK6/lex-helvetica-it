@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [747.30](747.30%20Legge%20federale%20sulla%20navigazione%20marittima%20sotto%20bandiera%20svizzera%20%28LNM%29.md) | Legge federale del 23 settembre 1953 sulla navigazione marittima sotto bandiera svizzera | LNM | 1957-01-01 | 2011-01-01 ([RU 2010 1739](https://fedlex.data.admin.ch/eli/oc/2010/262)) |
+| [747.30](747.30%20Legge%20federale%20sulla%20navigazione%20marittima%20sotto%20bandiera%20svizzera%20%28LNM%29.md) | Legge federale del 23 settembre 1953 sulla navigazione marittima sotto bandiera svizzera | LNM | 1957-01-01 | 2013-08-20 ([RU 2013 2323](https://fedlex.data.admin.ch/eli/oc/2013/488)) |
 | [747.301](747.301%20Ordinanza%20sulla%20navigazione%20marittima.md) | Ordinanza del 20 novembre 1956 sulla navigazione marittima |  | 1957-01-01 | 2013-08-20 ([RU 2013 813](https://fedlex.data.admin.ch/eli/oc/2013/167)) |
 | [747.312.4](747.312.4%20Ordinanza%20sugli%20emolumenti%20nella%20navigazione%20marittima.md) | Ordinanza del 14 dicembre 2007 sugli emolumenti nella navigazione marittima |  | 2008-02-01 | 2009-07-01 ([RU 2009 2567](https://fedlex.data.admin.ch/eli/oc/2009/335)) |
 | [747.321.7](747.321.7%20Ordinanza%20sugli%20yacht%20marittimi%20svizzeri%20%28Ordinanza%20sugli%20yacht%29.md) | Ordinanza del 15 marzo 1971 sugli yacht marittimi svizzeri (Ordinanza sugli yacht) |  | 1971-04-01 | 2009-07-01 ([RO 1972 904](https://fedlex.data.admin.ch/eli/oc/1972/_904_)) |
