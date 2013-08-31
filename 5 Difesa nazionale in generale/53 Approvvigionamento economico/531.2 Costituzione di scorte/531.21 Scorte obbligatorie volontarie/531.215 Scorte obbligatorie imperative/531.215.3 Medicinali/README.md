@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [531.215.31](531.215.31%20Ordinanza%20concernente%20la%20costituzione%20di%20scorte%20obbligatorie%20di%20medicamenti.md) | Ordinanza del 6 luglio 1983 concernente la costituzione di scorte obbligatorie di medicamenti |  | 1983-09-01 | 2004-04-01 ([RU 2004 1361](https://fedlex.data.admin.ch/eli/oc/2004/162)) |
+| [531.215.31](531.215.31%20Ordinanza%20concernente%20la%20costituzione%20di%20scorte%20obbligatorie%20di%20medicamenti.md) | Ordinanza del 6 luglio 1983 concernente la costituzione di scorte obbligatorie di medicamenti |  | 1983-09-01 | 2013-09-01 ([RU 2013 1633](https://fedlex.data.admin.ch/eli/oc/2013/380)) |
