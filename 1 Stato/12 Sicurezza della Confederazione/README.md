@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
@@ -17,6 +17,7 @@
 | [120.424](120.424%20Ordinanza%20del%20DFAE%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP-DFAE%29.md) | Ordinanza del DFAE del 14 agosto 2012 sui controlli di sicurezza relativi alle persone (OCSP-DFAE) | OCSP-DFAE | 2012-09-01 | 2012-09-01 ([RU 2012 4241](https://fedlex.data.admin.ch/eli/oc/2012/505)) |
 | [120.425](120.425%20Ordinanza%20del%20DATEC%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP-DATEC%29.md) | Ordinanza del DATEC del 15 febbraio 2013 sui controlli di sicurezza relativi alle persone (OCSP-DATEC) | OCSP-DATEC | 2013-04-01 | 2013-04-01 ([RU 2013 765](https://fedlex.data.admin.ch/eli/oc/2013/153)) |
 | [120.426](120.426%20Ordinanza%20del%20DFGP%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP-DFGP%29.md) | Ordinanza del DFGP del 26 giugno 2013 sui controlli di sicurezza relativi alle persone (OCSP-DFGP) | OCSP-DFGP | 2013-09-01 | 2013-09-01 ([RU 2013 2633](https://fedlex.data.admin.ch/eli/oc/2013/531)) |
+| [120.427](120.427%20Ordinanza%20del%20DFI%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP-DFI%29.md) | Ordinanza del DFI del 12 agosto 2013 sui controlli di sicurezza relativi alle persone (OCSP-DFI) | OCSP-DFI | 2013-09-01 | 2013-09-01 ([RU 2013 2675](https://fedlex.data.admin.ch/eli/oc/2013/545)) |
 | [120.52](120.52%20Ordinanza%20sulle%20misure%20di%20polizia%20amministrativa%20dell%27Ufficio%20federale%20di%20polizia%20e%20sul%20sistema%E2%80%A6%20%28OMPAH%29.md) | Ordinanza del 4 dicembre 2009 sulle misure di polizia amministrativa dell'Ufficio federale di polizia e sul sistema d'informazione HOOGAN (OMPAH) | OMPAH | 2010-01-01 | 2013-02-01 ([RU 2013 1](https://fedlex.data.admin.ch/eli/oc/2013/1)) |
 | [120.6](120.6%20Ordinanza%20sulle%20prestazioni%20finanziarie%20ai%20Cantoni%20per%20la%20salvaguardia%20della%20sicurezza%20interna%E2%80%A6.md) | Ordinanza del 1° dicembre 1999 sulle prestazioni finanziarie ai Cantoni per la salvaguardia della sicurezza interna (Ordinanza LMSI sulle prestazioni finanziarie) |  | 2000-01-01 | 2010-01-01 ([RU 2009 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)) |
 | [120.72](120.72%20Ordinanza%20sui%20Servizi%20di%20sicurezza%20di%20competenza%20federale%20%28OSF%29.md) | Ordinanza del 27 giugno 2001 sui Servizi di sicurezza di competenza federale (OSF) | OSF | 2001-08-01 | 2008-10-01 ([RU 2008 4295](https://fedlex.data.admin.ch/eli/oc/2008/606)) |
