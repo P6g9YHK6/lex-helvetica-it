@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
@@ -21,6 +21,7 @@
 | [916.408](916.408%20Ordinanza%20concernente%20il%20Sistema%20d%27informazione%20per%20il%20Servizio%20veterinario%20pubblico%20%28O-SISVet%29.md) | Ordinanza del 29 ottobre 2008 concernente il Sistema d'informazione per il Servizio veterinario pubblico (O-SISVet) | O-SISVet | 2009-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [916.441.22](916.441.22%20Ordinanza%20concernente%20l%E2%80%99eliminazione%20dei%20sottoprodotti%20di%20origine%20animale%20%28OESA%29.md) | Ordinanza concernente l’eliminazione dei sottoprodotti di origine animale (OESA) | OESA | 2011-07-01 | 2012-06-01 ([RU 2012 2777](https://fedlex.data.admin.ch/eli/oc/2012/329)) |
 | [916.443.10](916.443.10%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20e%20prodotti%20animali%20%28OITE%29.md) | Ordinanza del 18 aprile 2007 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali (OITE) | OITE | 2007-05-01 | 2013-05-01 ([RU 2013 949](https://fedlex.data.admin.ch/eli/oc/2013/194)) |
+| [916.443.102](916.443.102%20Ordinanza%20dell%27UFV%20che%20istituisce%20provvedimenti%20per%20evitare%20l%27introduzione%20dell%27influenza%20aviaria%E2%80%A6.md) | Ordinanza dell'UFV del 12 settembre 2013 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria dall'Italia |  | 2013-09-13 | 2013-09-13 ([RU 2013 3195](https://fedlex.data.admin.ch/eli/oc/2013/609)) |
 | [916.443.105](916.443.105%20Ordinanza%20dell%27USAV%20concernente%20i%20provvedimenti%20di%20lotta%20contro%20l%27anemia%20infettiva%20equina%20in%20equidi%E2%80%A6.md) | Ordinanza dell'USAV del 13 settembre 2010 concernente i provvedimenti di lotta contro l'anemia infettiva equina in equidi provenienti dalla Romania |  | 2010-10-01 | 2013-07-01 ([RU 2013 2127](https://fedlex.data.admin.ch/eli/oc/2013/452)) |
 | [916.443.106](916.443.106%20Ordinanza%20del%20DFI%20sul%20controllo%20dell%27importazione%20e%20del%20transito%E2%80%A6%20%28Ordinanza%20sui%20controlli%20OITE%29.md) | Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE) |  | 2007-07-01 | 2013-09-04 ([RU 2013 2701](https://fedlex.data.admin.ch/eli/oc/2013/550)) |
 | [916.443.12](916.443.12%20Ordinanza%20concernente%20l%27importazione%20e%20il%20transito%20per%20via%20aerea%20di%20animali%20provenienti%20da%20Paesi%E2%80%A6%20%28OITA%29.md) | Ordinanza del 18 aprile 2007 concernente l'importazione e il transito per via aerea di animali provenienti da Paesi terzi (OITA) | OITA | 2007-07-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
