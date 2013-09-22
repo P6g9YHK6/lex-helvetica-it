@@ -25,7 +25,7 @@
 | [131.224.2](131.224.2%20Costituzione%20del%20Cantone%20di%20Appenzello%20Interno.md) | Costituzione del Cantone di Appenzello Interno, del 24 novembre 1872 |  | 1873-04-27 | 2013-03-11 |
 | [131.225](131.225%20Costituzione%20del%20Cantone%20di%20San%20Gallo.md) | Costituzione del Cantone di San Gallo, del 10 giugno 2001 |  | 2003-01-01 | 2010-06-08 |
 | [131.226](131.226%20Costituzione%20del%20Cantone%20dei%20Grigioni.md) | Costituzione del Cantone dei Grigioni, del 14 settembre 2003 |  | 2004-01-01 | 2013-03-11 |
-| [131.227](131.227%20Costituzione%20del%20Cantone%20di%20Argovia.md) | Costituzione del Cantone di Argovia, del 25 giugno 1980 |  | 1982-01-01 | 2013-03-11 |
+| [131.227](131.227%20Costituzione%20del%20Cantone%20di%20Argovia.md) | Costituzione del Cantone di Argovia, del 25 giugno 1980 |  | 1982-01-01 | 2013-09-23 |
 | [131.228](131.228%20Costituzione%20del%20Cantone%20di%20Turgovia.md) | Costituzione del Cantone di Turgovia, del 16 marzo 1987 |  | 1990-01-01 | 2013-03-11 |
 | [131.229](131.229%20Costituzione%20della%20Repubblica%20e%20Cantone%20Ticino.md) | Costituzione della Repubblica e Cantone Ticino, del 14 dicembre 1997 |  | 1998-01-01 | 2006-06-12 |
 | [131.231](131.231%20Constitution%20du%20canton%20de%20Vaud.md) | Constitution du canton de Vaud |  | 2003-04-14 | 2013-03-11 |
