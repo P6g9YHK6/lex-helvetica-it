@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [2.5.1.1.3.1](2.5.1.1.3.1%20Decreto%20legislativo%20concernente%20la%20creazione%20di%20quattro%20Unit%C3%A0%20Amministrative%20Autonome%20pilota.md) | Decreto legislativo concernente la creazione di quattro Unità Amministrative Autonome pilota |  | 2006-09-26 | 2006-09-26 |
 | [2.5.1.1.3.2](2.5.1.1.3.2%20Decreto%20legislativo%20concernente%20la%20trasformazione%20della%20Scuola%20Superiore%20Alberghiera%20e%20del%20Turismo%E2%80%A6.md) | Decreto legislativo concernente la trasformazione della Scuola Superiore Alberghiera e del Turismo di Bellinzona (SSAT) in Unità Amministrativa Autonoma pilota |  | 2007-12-21 | 2007-12-21 |
-| [2.5.2.1](2.5.2.1%20Organizzazione%20dei%20dipartimenti%20e%20altro.md) | Organizzazione dei dipartimenti e altro |  | 2004-04-20 | 2005-11-29 |
 | [2.5.4.4.2](2.5.4.4.2%20Regolamento%20concernente%20il%20contributo%20annuo%20forfetario%20per%20sezione%20di%20scuola%20dell%E2%80%99infanzia%E2%80%A6.md) | Regolamento concernente il contributo annuo forfetario per sezione di scuola dell’infanzia o di scuola elementare |  | 2010-01-01 | 2013-01-01 |
 | [2.5.4.5](2.5.4.5%20Legge%20concernente%20l%E2%80%99adeguamento%20degli%20stipendi%20statali%20al%20rincaro.md) | Legge concernente l’adeguamento degli stipendi statali al rincaro |  | 2005-01-01 | 2005-01-01 |
 | [2.5.4.5.2](2.5.4.5.2%20Decreto%20legislativo%20concernente%20l%E2%80%99introduzione%20di%20un%20contributo%20straordinario%20a%20carico%E2%80%A6.md) | Decreto legislativo concernente l’introduzione di un contributo straordinario a carico dei dipendenti dello Stato, dei Magistrati e dei Consiglieri di Stato |  | 2005-01-01 | 2013-01-01 |
