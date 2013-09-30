@@ -3,8 +3,8 @@ sr: "455"
 title: "Legge federale del 16 dicembre 2005 sulla protezione degli animali (LPAn)"
 short: "LPAn"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20130101/it"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20131001/it"
+version_date: "2013-10-01"
 type: "Legge federale"
 adopted: "2005-12-16"
 in_force_since: "2008-09-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LPAn)
 
-del 16 dicembre 2005 (Stato 1° gennaio 2013)
+del 16 dicembre 2005 (Stato 1° ottobre 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -163,12 +163,13 @@ Obbligo di autorizzazione e annuncio
 
 ### Art. 14 Condizioni, restrizioni e divieti[^art_14-1] <a id="art-14"></a>
 
-<sup>1</sup> Il Consiglio federale può, per motivi inerenti alla protezione degli animali e delle specie, vincolare a condizioni, limitare o vietare l’importazione, il transito e l’esportazione di animali e di prodotti animali. È fatta salva l’importazione di carne koscher e di carne halal, al fine di assicurare un approvvigionamento sufficiente di tale carne alle comunità ebraica e musulmana. Unicamente i membri di queste comunità non-ché le persone giuridiche e le società di persone loro appartenenti hanno diritto d’importare e acquistare carne koscher e carne halal.
+<sup>1</sup> Il Consiglio federale può, per motivi inerenti alla protezione degli animali, vincolare a condizioni, limitare o vietare l’importazione, il transito e l’esportazione di animali e di prodotti animali.[^art_14-2] È fatta salva l’importazione di carne koscher e di carne halal, al fine di assicurare un approvvigionamento sufficiente di tale carne alle comunità ebraica e musulmana. Unicamente i membri di queste comunità nonché le persone giuridiche e le società di persone loro appartenenti hanno diritto d’importare e acquistare carne koscher e carne halal.
 
-<sup>2</sup> L’importazione, il transito, l’esportazione e il commercio di pelli di cane e di gatto nonché di loro derivati sono vietati.[^art_14-2]
+<sup>2</sup> L’importazione, il transito, l’esportazione e il commercio di pelli di cane e di gatto nonché di loro derivati sono vietati.[^art_14-3]
 
 [^art_14-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). 
-[^art_14-2]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). 
+[^art_14-2]: Nuovo testo giusta il n. 2 dell’all 1 alla LF del 16 mar. 2012 sulla circolazione delle specie di fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3095; FF 2011 6219). 
+[^art_14-3]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). 
 
 ## Sezione 4: Trasporti di animali
 
@@ -238,9 +239,9 @@ Gli esperimenti che provocano all’animale dolori, sofferenze o lesioni, lo pon
 
 [^art_20a-1]: Non ancora in vigore. 
 
-## Sezione 6a:[^sezione_6a_23-1]
+## Sezione 6a:[^sezione_6a_24-1]
 
-[^sezione_6a_23-1]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). 
+[^sezione_6a_24-1]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). 
 
 ## Sistema d’informazione nell’ambito della sperimentazione animale
 
@@ -355,9 +356,7 @@ Ricorso delle autorità
 - b. uccide animali con crudeltà o per celia;
 - c. organizza combattimenti fra o con animali, nei quali gli stessi vengono maltrattati o uccisi;
 - d. durante lo svolgimento di esperimenti infligge dolori, sofferenze o lesioni a un animale, o lo pone in stato d’ansietà, senza che ciò sia indispensabile per conseguire lo scopo previsto;
-- e. abbandona o lascia andare un animale che teneva in casa o nell’azienda, nell’intento di disfarsene,
-
-è punito con la detenzione o con la multa.
+- e. abbandona o lascia andare un animale che teneva in casa o nell’azienda, nell’intento di disfarsene.
 
 <sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 aliquote giornaliere.[^art_26-2]
 
@@ -368,12 +367,12 @@ Ricorso delle autorità
 
 Infrazioni in materia di circolazione di animali e prodotti animali
 
-<sup>1</sup> È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, intenzionalmente, violando la Convenzione del 3 marzo 1973[^art_27-2] sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione, importa, fa transitare, esporta o prende in possesso animali o prodotti animali menzionati negli allegati I–III di detta Convenzione. Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 aliquote giornaliere.
+<sup>1</sup> …[^art_27-2]
 
 <sup>2</sup> È punito con la multa fino a 20 000 franchi chiunque, intenzionalmente, viola le condizioni, le restrizioni o i divieti in materia di circolazione di animali e di prodotti animali di cui all’articolo 14. Il tentativo, la complicità e l’istigazione sono punibili. Se l’autore ha agito per negligenza, la pena è della multa.
 
 [^art_27-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). 
-[^art_27-2]: RS 0.453 
+[^art_27-2]: Vedi art. 45a qui appresso. 
 
 ### Art. 28 Altre infrazioni <a id="art-28"></a>
 
@@ -387,9 +386,7 @@ Infrazioni in materia di circolazione di animali e prodotti animali
 - f. viola le prescrizioni sulla macellazione di animali;
 - g. intraprende con gli animali altre pratiche vietate dalla legge o dall’ordinanza;
 - h.[^art_28-2] viola le prescrizioni sul commercio professionale di animali;
-- i.[^art_28-3] viola le prescrizioni sull’utilizzazione di animali vivi per la pubblicità,
-
-è punito con l’arresto o con la multa, sempre che non sia applicabile l’articolo 26.
+- i.[^art_28-3] viola le prescrizioni sull’utilizzazione di animali vivi per la pubblicità.
 
 <sup>2</sup> Il tentativo, la complicità e l’istigazione sono punibili. Se l’autore ha agito per negligenza, la pena è della multa.[^art_28-4]
 
@@ -417,19 +414,20 @@ Perseguimento penale
 
 <sup>1</sup> Il perseguimento e il giudizio dei reati spettano ai Cantoni.
 
-<sup>2</sup> L’UFV persegue e giudica le infrazioni di cui all’articolo 27 capoverso 1. Inoltre, persegue e giudica le infrazioni di cui all’articolo 27 capoverso 2 commesse all’atto dell’importazione, del transito e dell’esportazione di animali e di prodotti animali e accertate presso i posti d’ispezione frontalieri riconosciuti. Se vi è simultaneamente un’infrazione alla legge del 18 marzo 2005[^art_31-2] sulle dogane o alla legge del 12 giugno 2009[^art_31-3] sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione federale delle dogane.
+<sup>2</sup> L’UFV persegue e giudica le infrazioni di cui all’articolo 27 capoverso 2 commesse all’atto dell’importazione, del transito e dell’esportazione di animali e di prodotti animali e accertate presso i posti d’ispezione frontalieri riconosciuti. Se vi è simultaneamente un’infrazione alla legge del 18 marzo 2005[^art_31-2] sulle dogane o alla legge del 12 giugno 2009[^art_31-3] sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione federale delle dogane.
 
 <sup>3</sup> Se in caso di importazione, transito ed esportazione di animali e di prodotti animali al di fuori dei posti d’ispezione frontalieri riconosciuti vi è simultaneamente un’infrazione alla legge del 18 marzo 2005 sulle dogane o alla legge del 12 giugno 2009 sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione federale delle dogane.
 
-<sup>4</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 1, 2 o 3 e un’infrazione alla legge del 18 marzo 2005 sulle dogane, alla legge del 12 giugno 2009 sull’IVA, alla legge del 9 ottobre 1992[^art_31-4] sulle derrate alimentari, alla legge del 1° luglio 1966[^art_31-5] sulle epizoozie, alla legge del 20 giugno 1986[^art_31-6] sulla caccia o alla legge federale del 21 giugno 1991[^art_31-7] sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena comminata per l’infrazione più grave; la pena può essere adeguatamente aumentata.
+<sup>4</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 1, 2 o 3 e un’infrazione alla legge federale del 16 marzo 2012[^art_31-4] sulla circolazione delle specie di fauna e di flora protette, alla legge del 18 marzo 2005 sulle dogane, alla legge del 12 giugno 2009 sull’IVA, alla legge del 9 ottobre 1992[^art_31-5] sulle derrate alimentari, alla legge del 1° luglio 1966[^art_31-6] sulle epizoozie, alla legge del 20 giugno 1986[^art_31-7] sulla caccia o alla legge federale del 21 giugno 1991[^art_31-8] sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena comminata per l’infrazione più grave; la pena può essere adeguatamente aumentata.
 
-[^art_31-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). 
+[^art_31-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). Vedi art. 45a qui appresso. 
 [^art_31-2]: RS 631.0 
 [^art_31-3]: RS 641.20 
-[^art_31-4]: RS 817.0 
-[^art_31-5]: RS 916.40 
-[^art_31-6]: RS 922.0 
-[^art_31-7]: RS 923.0 
+[^art_31-4]: FF 2012 3081 
+[^art_31-5]: RS 817.0 
+[^art_31-6]: RS 916.40 
+[^art_31-7]: RS 922.0 
+[^art_31-8]: RS 923.0 
 
 ## Capitolo 6: Disposizioni finali Sezione 1: Disposizioni esecutive 
 
@@ -445,13 +443,12 @@ Perseguimento penale
 
 <sup>4</sup> Il Consiglio federale disciplina la formazione e il perfezionamento delle persone che svolgono funzioni nell’ambito dell’esecuzione della presente legge.[^art_32-3]
 
-<sup>5</sup> L’esecuzione della procedura di autorizzazione secondo l’articolo 7 capoverso 2, la sorveglianza dell’importazione, del transito e dell’esportazione di animali e di pro-dotti animali presso i posti d’ispezione frontalieri riconosciuti, nonché la sorveglianza del commercio internazionale di animali e di piante di specie protette secondo la Convenzione del 3 marzo 1973[^art_32-4] sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione, sono di competenza della Confederazione.[^art_32-5]
+<sup>5</sup> L’esecuzione della procedura di autorizzazione secondo l’articolo 7 capoverso 2 e la sorveglianza dell’importazione, del transito e dell’esportazione di animali e di prodotti animali presso i posti d’ispezione frontalieri riconosciuti sono di competenza della Confederazione.[^art_32-4]
 
 [^art_32-1]: Nuovo testo del per. giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). 
 [^art_32-2]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). 
 [^art_32-3]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). 
-[^art_32-4]: RS 0.453 
-[^art_32-5]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). 
+[^art_32-4]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). Vedi art. 45a qui appresso. 
 
 ### Art. 32a[^art_32a-1] <a id="art-32a"></a>
 
@@ -538,7 +535,8 @@ L’alta vigilanza della Confederazione sull’esecuzione della presente legge d
 <sup>2</sup> I Cantoni sono autorizzati a riscuotere emolumenti per:
 
 - a. le autorizzazioni e le decisioni;
-- b. i controlli che hanno dato luogo a contestazioni; c. le prestazioni speciali che hanno causato un onere superiore all’ordinaria attività ufficiale.
+- b. i controlli che hanno dato luogo a contestazioni;
+- c. le prestazioni speciali che hanno causato un onere superiore all’ordinaria attività ufficiale.
 
 <sup>3</sup> Il Consiglio federale fissa il quadro tariffale degli emolumenti cantonali.
 
@@ -572,34 +570,11 @@ Disposizione di coordinamento
 
 Indipendentemente dal fatto che entri prima in vigore la legge federale del 16 marzo 2012[^art_45a-2] sulla circolazione delle specie di fauna e di flora protette (LF-CITES) o la modifica del 15 giugno 2012 della LPAn, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, gli articoli 27 capoverso 1, 31 e 32 capoverso 5 LPAn saranno modificati come segue:
 
+…[^art_45a-3]
+
 [^art_45a-1]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). 
 [^art_45a-2]: FF 2012 3081 
-
-### Art. 27 cpv. 1 <a id="art-27-2"></a>
-
-Abrogato
-
-### Art. 31 Perseguimento penale <a id="art-31-2"></a>
-
-<sup>1</sup> Il perseguimento e il giudizio dei reati spettano ai Cantoni.
-
-<sup>2</sup> L’UFV persegue e giudica le infrazioni di cui all’articolo 27 capoverso 2 commesse all’atto dell’importazione, del transito e dell’esportazione di animali e di prodotti animali e accertate presso i posti d’ispezione frontalieri riconosciuti. Se vi è simultaneamente un’infrazione alla legge del 18 marzo 2005[^art_31-8] sulle dogane o alla legge del 12 giugno 2009[^art_31-9] sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione federale delle dogane.
-
-<sup>3</sup> Se in caso di importazione, transito ed esportazione di animali e di prodotti animali al di fuori dei posti d’ispezione frontalieri riconosciuti vi è simultaneamente un’infrazione alla legge del 18 marzo 2005 sulle dogane o alla legge del 12 giugno 2009 sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione federale delle dogane.
-
-<sup>4</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 1, 2 o 3 e un’infrazione alla legge federale del 16 marzo 2012[^art_31-10] sulla circolazione delle specie di fauna e di flora protette, alla legge del 18 marzo 2005 sulle dogane, alla legge del 12 giugno 2009 sull’IVA, alla legge del 9 ottobre 1992[^art_31-11] sulle derrate alimentari, alla legge del 1° luglio 1966[^art_31-12] sulle epizoozie, alla legge del 20 giugno 1986[^art_31-13] sulla caccia o alla legge federale del 21 giugno 1991[^art_31-14] sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena comminata per l’infrazione più grave; la pena può essere adeguatamente aumentata.
-
-[^art_31-8]: RS 631.0 
-[^art_31-9]: RS 641.20 
-[^art_31-10]: FF 2012 3081 
-[^art_31-11]: RS 817.0 
-[^art_31-12]: RS 916.40 
-[^art_31-13]: RS 922.0 
-[^art_31-14]: RS 923.0 
-
-### Art. 32 cpv. 5 <a id="art-32-2"></a>
-
-<sup>5</sup> L’esecuzione della procedura di autorizzazione secondo l’articolo 7 capoverso 2 e la sorveglianza dell’importazione, del transito e dell’esportazione di animali e di prodotti animali presso i posti d’ispezione frontalieri riconosciuti sono di competenza della Confederazione.
+[^art_45a-3]: Le mod. possono essere consultate alla RU 2012 6279. 
 
 ## Sezione 3: Referendum ed entrata in vigore
 
@@ -613,6 +588,6 @@ Abrogato
 
 [^art_46-1]: L’iniziativa popolare è stata ritirata (vedi FF 2006 341). 
 
-Data dell’entrata in vigore: 1° settembre 200869
+Data dell’entrata in vigore: 1° settembre 200864
 
-<sup>69</sup> DCF del 23 apr. 2008. 
+<sup>64</sup> DCF del 23 apr. 2008. 
