@@ -3,8 +3,8 @@ sr: "451"
 title: "Legge federale del 1<sup>o</sup> luglio 1966 sulla protezione della natura e del paesaggio (LPN)"
 short: "LPN"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20120101/it"
-version_date: "2012-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20131001/it"
+version_date: "2013-10-01"
 type: "Legge federale"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LPN)[^lpn_1-1]
 
-del 1° luglio 1966 (Stato 1° gennaio 2012)
+del 1° luglio 1966 (Stato 1° ottobre 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -30,7 +30,7 @@ decreta:
 
 ### Art. 1[^art_1-1] <a id="art-1"></a>
 
-La presente legge è, nei limiti della competenza conferita alla Confe- Scopo derazione dall’articolo 24<sup>sexies</sup> capoversi 2–5 della Costituzione federale[^art_1-2], intesa a:[^art_1-3]
+Scopo La presente legge è, nei limiti della competenza conferita alla Confederazione dall’articolo 24<sup>sexies</sup> capoversi 2–5 della Costituzione federale[^art_1-2], intesa a:[^art_1-3]
 
 - a. rispettare e proteggere le caratteristiche del paesaggio, l’aspetto degli abitati, i luoghi storici, le rarità naturali e i monumenti culturali del Paese e a promuoverne la conservazione e la tutela;
 - b. sostenere i Cantoni e assicurare la collaborazione con gli stessi nell’adempimento dei loro compiti di protezione della natura e del paesaggio e di conservazione dei monumenti storici;
@@ -43,9 +43,9 @@ La presente legge è, nei limiti della competenza conferita alla Confe- Scopo de
 [^art_1-3]: Nuovo testo giusta il n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).  
 [^art_1-4]: Nuovo testo giusta il n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145). 
 
-## Capo I: Protezione della natura, protezione del paesaggio e conservazione dei monumenti storici nell’adempimento dei compiti della Confederazione[^capo_i-1] 
+## Capo 1: Protezione della natura, protezione del paesaggio e conservazione dei monumenti storici nell’adempimento dei compiti della Confederazione[^capo_1-1] 
 
-[^capo_i-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
+[^capo_1-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
 ### Adempimento dei compiti della Confederazione
 
@@ -192,7 +192,7 @@ premo dell’organizzazione.
 
 <sup>5</sup> Le organizzazioni possono abilitare le loro sottoorganizzazioni cantonali e sovracantonali giuridicamente autonome a fare opposizione in generale e a presentare ricorso in singoli casi nell’ambito locale d’attività.
 
-[^art_12-1]: Nuovo testo giusta il n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701; FF 2005 4777 4817) e dal 1° lug. 2010 per le attività economiche di cui alla lett. b n. 2 (n. III cpv. 3 di detta mod.). 
+[^art_12-1]: Nuovo testo giusta il n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 e dal 1° lug. 2010 per le attività economiche di cui alla lett. b n. 2 (RU 2007 2701; FF 2005 4777 4817). 
 
 ### 2. Inammissibilità del ricorso contro decisioni concernenti la concessione di sussidi federali
 
@@ -270,9 +270,9 @@ Le spese della procedura di ricorso dinnanzi alle autorità federali sono a cari
 
 [^art_12g-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701; FF 2005 4777 4817). 
 
-## Capo II: Promovimento della protezione della natura, della protezione del paesaggio e della conservazione dei monumenti storici da parte della Confederazione e provvedimenti federali[^capo_ii-1] 
+## Capo 2: Promovimento della protezione della natura, della protezione del paesaggio e della conservazione dei monumenti storici da parte della Confederazione e provvedimenti federali[^capo_2-1] 
 
-[^capo_ii-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
+[^capo_2-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
 ### Aiuti finanziari per la conservazione d’oggetti meritevoli di protezione
 
@@ -361,7 +361,7 @@ Il Consiglio federale fissa i casi nei quali la commissione competente può effe
 
 [^art_17a-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
-## Capo III: Protezione della fauna e della flora indigene
+## Capo 3: Protezione della fauna e della flora indigene
 
 ### Protezione di specie animali e vegetali
 
@@ -477,7 +477,7 @@ La raccolta, a scopo di lucro, di piante selvatiche e la cattura d’animali viv
 <sup>3</sup> Qualora un altro atto normativo federale fondi la competenza di un’autorità federale di decidere circa un progetto, l’autorizzazione è rilasciata da questa autorità....[^art_22-2].[^art_22-3]
 
 [^art_22-1]: Nuovo testo giusta l’art. 75 n. 2 della LF del 24 gen. 1991 sulla protezione delle acque, in vigore dal 1° nov. 1992 (RU 1992 1860; FF 1987 II 905). 
-[^art_22-2]: Per. abrogato dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). 
+[^art_22-2]: Per. abrogato dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). 
 [^art_22-3]: Nuovo testo giusta il n. 6 dell’all. alla L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 (RU 1995 4093; FF 1993 IV 1). 
 
 ### Specie animali e vegetali estranee: autorizzazione obbligatoria
@@ -488,9 +488,9 @@ Per l’acclimazione di specie, sottospecie e razze animali e vegetali forestier
 
 [^art_23-1]: Nuovo testo giusta l’art. 27 n. 2 della LF del 20 giu. 1986 su la caccia e la protezione dei mammiferi e degli uccelli selvatici, in vigore dal 1° apr. 1988 (RU 1988 506; FF 1983 II 1169). 
 
-## Capo IIIa:[^capo_iiia_69-1]
+## Capo 3a:[^capo_3a_69-1]
 
-[^capo_iiia_69-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
+[^capo_3a_69-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
 ## Paludi e zone palustri di particolare bellezza e d’importanza nazionale 
 
@@ -548,9 +548,9 @@ La protezione delle paludi di particolare bellezza e d’importanza nazionale è
 - b. la manutenzione e il rinnovo di costruzioni e impianti edificati lecitamente; c. misure per proteggere l’uomo da catastrofi naturali;
 - d. gli impianti infrastrutturali occorrenti per l’applicazione delle lettere a a c.
 
-## Capo IIIb:[^capo_iiib_74_parchi_d_importanza_naziona-1] Parchi d’importanza nazionale
+## Capo 3b:[^capo_3b_74_parchi_d_importanza_nazionale-1] Parchi d’importanza nazionale
 
-[^capo_iiib_74_parchi_d_importanza_naziona-1]: Introdotto dal n. I della LF del 6 ott. 2006, in vigore dal 1° dic. 2007 (RU 2007 5237; FF 2005 1945). 
+[^capo_3b_74_parchi_d_importanza_nazionale-1]: Introdotto dal n. I della LF del 6 ott. 2006, in vigore dal 1° dic. 2007 (RU 2007 5237; FF 2005 1945). 
 
 ### Definizione e categorie
 
@@ -661,7 +661,7 @@ Il Consiglio federale emana prescrizioni per quanto concerne:
 
 [^art_23m-1]: RS 454 
 
-## Capo IV: Disposizioni penali
+## Capo 4: Disposizioni penali
 
 ### Delitti
 
@@ -672,19 +672,18 @@ Il Consiglio federale emana prescrizioni per quanto concerne:
 - a.[^art_24-3] distrugge o danneggia in modo grave una rarità naturale o un monumento protetti giusta la presente legge, un luogo storico protetto, un paesaggio naturale protetto oppure un biotopo pro-tetto;
 - b. dissoda, sotterra o annienta altrimenti la vegetazione ripuale ai sensi dell’articolo 21.
 - c.[^art_24-4] distrugge o danneggia in modo grave una rarità naturale o anti-chità sotterrate di pregio scientifico[^art_24-5] (art. 724 cpv. 1 Codice civile svizzero, CC[^art_24-6].
-- d.[^art_24-7] importa o esporta, fa transitare nel Paese o entra in possesso di piante o prodotti vegetali menzionati negli allegati I–III della Convenzione del 3 marzo 1973[^art_24-8] sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione violandone le disposizioni.
+- d.[^art_24-7] ...
 
-<sup>2</sup> Se l’autore ha agito per negligenza, la pena è della multa sino a 40 000 franchi.[^art_24-9]
+<sup>2</sup> Se l’autore ha agito per negligenza, la pena è della multa sino a 40 000 franchi.[^art_24-8]
 
 [^art_24-1]: Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254; FF 1985 II 1261). 
-[^art_24-2]: Nuovo testo giusta l'art. 333 del Codice penale (RU 54 799, 57 1408 e CS 3 187; FF 1918 II 1), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
+[^art_24-2]: Nuovo testo giusta l’art. 333 del Codice penale (RU 54 799, 57 1408 e CS 3 187; FF 1918 II 1), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
 [^art_24-3]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 [^art_24-4]: Introdotta dal n. I della LF del 24 mar. 1995 (RU 1996 214; FF 1991 III 897). Nuovo testo giusta l’art. 32 n. 4 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457). 
 [^art_24-5]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10). 
 [^art_24-6]: RS 210 
-[^art_24-7]: Introdotta dal n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 (RU 1997 1152; FF 1995 IV 589) 
-[^art_24-8]: RS 0.453 
-[^art_24-9]: Nuovo testo giusta l'art. 333 del Codice penale (RU 54 799, 57 1408 e CS 3 187; FF 1918 II 1), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
+[^art_24-7]: Introdotta dal n. I della LF del 21 giu. 1996 (RU 1997 1152; FF 1995 IV 589). Abrogata dal n. 1 dell’all. 1 alla LF del 16 mar. 2012 sulla circolazione delle specie di fauna e di flora protette, con effetto dal 1° ott. 2013 (RU 2013 3095; FF 2011 6219). 
+[^art_24-8]: Nuovo testo giusta l’art. 333 del Codice penale (RU 54 799, 57 1408 e CS 3 187; FF 1918 II 1), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
 
 ### Contravvenzioni
 
@@ -692,8 +691,7 @@ Il Consiglio federale emana prescrizioni per quanto concerne:
 
 È punito con la multa fino a 20 000 franchi chiunque:
 
-- a. disattende una condizione o un onere che, richiamata la presente disposizione penale, gli sono imposti nell’assegnazione di un sussidio federale;
-- b.[^art_24a-2] contravviene a una disposizione esecutiva emanata in virtù degli articoli 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d e 25a e la cui violazione è stata dichiarata punibile.
+- a. disattende una condizione o un onere che, richiamata la presente disposizione penale, gli sono imposti nell’assegnazione di un sussidio federale; b.[^art_24a-2] contravviene a una disposizione esecutiva emanata in virtù degli articoli 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d e 25a e la cui violazione è stata dichiarata punibile.
 - c. senza averne diritto compie un atto sottoposto all’obbligo di un permesso giusta gli articoli 19, 22 capoverso 1 o 23.
 
 [^art_24a-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254; FF 1985 II 1261). 
@@ -714,7 +712,7 @@ Sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974[^art_
 
 È applicabile l’articolo 69 del Codice penale svizzero[^art_24c-2] sulla confisca degli oggetti e dei vantaggi pecuniari illecitamente ottenuti.
 
-[^art_24c-1]: Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo testo giusta l'art. 334 del Codice penale (RU 54 799, 57 1408 e CS 3 187; FF 1918 II 1), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
+[^art_24c-1]: Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo testo giusta l’art. 334 del Codice penale (RU 54 799, 57 1408 e CS 3 187; FF 1918 II 1), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
 [^art_24c-2]: RS 311.0 
 
 ### Azione penale
@@ -723,12 +721,10 @@ Sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974[^art_
 
 <sup>1</sup> L’azione penale spetta ai Cantoni.
 
-<sup>2</sup> L’Ufficio federale di veterinaria[^art_24d-2] persegue e punisce i reati di cui all’articolo 24 capoverso 1 lettera d conformemente alla legge federale del 22 marzo 1974[^art_24d-3] sul diritto penale amministrativo. Se, nel contempo, vi è infrazione doganale, l’inchiesta è condotta dall’Amministrazione delle dogane che emana anche il decreto penale con procedura abbreviata.[^art_24d-4]
+<sup>2</sup> …[^art_24d-2]
 
 [^art_24d-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254; FF 1985 II 1261). 
-[^art_24d-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). 
-[^art_24d-3]: RS 313.0 
-[^art_24d-4]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 (RU 1997 1152; FF 1995 IV 589). 
+[^art_24d-2]: Introdotto dal n. I della LF del 21 giu. 1996 (RU 1997 1152; FF 1995 IV 589). Abrogato dal n. 1 dell’all. 1 alla LF del 16 mar. 2012 sulla circolazione delle specie di fauna e di flora protette, con effetto dal 1° ott. 2013 (RU 2013 3095; FF 2011 6219). 
 
 ### Ripristino
 
@@ -742,9 +738,9 @@ Indipendentemente da un procedimento penale, chiunque danneggia una rarità natu
 
 [^art_24e-1]: Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
-## Capo V: Organizzazione e informazione[^capo_v_organizzazione_e_informazione96-1]
+## Capo 5: Organizzazione e informazione[^capo_5_organizzazione_e_informazione93-1]
 
-[^capo_v_organizzazione_e_informazione96-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213). 
+[^capo_5_organizzazione_e_informazione93-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213). 
 
 ### Organizzazione[^organizzazione-1]
 
@@ -768,7 +764,7 @@ Indipendentemente da un procedimento penale, chiunque danneggia una rarità natu
 
 [^art_25a-1]: Introdotto dal n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).  
 
-## Capo VI: Disposizioni finali
+## Capo 6: Disposizioni finali
 
 ### Ripristino di paludi e zone palustri
 
@@ -780,7 +776,7 @@ Indipendentemente da un procedimento penale, chiunque danneggia una rarità natu
 
 <sup>3</sup> Il ripristino dello stato originario è disposto dall’autorità cantonale o federale che sarebbe competente per decidere circa l’autorizzazione o l’esecuzione di corrispondenti progetti. In caso di ripristino dello stato originario dev’essere osservato il principio della proporzionalità.
 
-[^art_25b-1]: Originariamente art. 25a. Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
+[^art_25b-1]: Originario art. 25a. Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 [^art_25b-2]: RS 700 
 [^art_25b-3]: [CS 1 3; RU 1962 803, 1988 352]. Vedi ora l’art. 78 cpv. 5 della Cost. del 18 apr. 1999 (RS 101). 
 
@@ -796,6 +792,6 @@ Indipendentemente da un procedimento penale, chiunque danneggia una rarità natu
 
 Il Consiglio federale stabilisce il giorno dell’entrata in vigore della presente legge. Esso dà le disposizioni d’applicazione necessarie.
 
-Data dell’entrata in vigore: 1° gennaio 1967105
+Data dell’entrata in vigore: 1° gennaio 1967102
 
-<sup>105</sup> DCF del 27 dic. 1966. 
+<sup>102</sup> DCF del 27 dic. 1966. 
