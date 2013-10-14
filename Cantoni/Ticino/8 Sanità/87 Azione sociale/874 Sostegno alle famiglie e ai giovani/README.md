@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [874.100](874.100%20Legge%20sul%20sostegno%20alle%20attivit%C3%A0%20delle%20famiglie%20e%20di%20protezione%20dei%20minorenni%20%28Legge%20per%20le%20famiglie%29.md) | Legge sul sostegno alle attività delle famiglie e di protezione dei minorenni | Legge per le famiglie | 2004-12-01 | 2009-01-27 |
-| [874.110](874.110%20Regolamento%20della%20Legge%20per%20le%20famiglie%20%28RLFam%29.md) | Regolamento della Legge per le famiglie del 15 settembre 2003 | RLFam | 2006-01-01 | 2011-07-15 |
+| [874.110](874.110%20Regolamento%20della%20Legge%20per%20le%20famiglie%20%28RLFam%29.md) | Regolamento della Legge per le famiglie del 15 settembre 2003 | RLFam | 2006-01-01 | 2013-10-15 |
 | [874.152](874.152%20Divisione%20dell%E2%80%99Azione%20sociale%20e%20delle%20famiglie%20Direttive%20sui%20costi%20massimi%20riconosciuti%20e%20sul%20tasso%E2%80%A6.md) | Divisione dell’Azione sociale e delle famiglie Direttive sui costi massimi riconosciuti e sul tasso di occupazione dei nidi dell’infanzia (art. 28 Regolamento della Legge per le famiglie del 15 settembre 2003, del 20 dicembre 2005) |  | 2007-09-07 | 2010-01-01 |
 | [874.154](874.154%20Direttive%20concernenti%20l%E2%80%99ammontare%20della%20retta%20uniforme%20mensile%20dei%20centri%20educativi%20riconosciuti%20ai%E2%80%A6.md) | Direttive concernenti l’ammontare della retta uniforme mensile dei centri educativi riconosciuti ai fini del sussidiamento |  | 2010-01-01 | 2010-01-01 |
 | [874.200](874.200%20Legge%20sul%20sostegno%20e%20il%20coordinamento%20delle%20attivit%C3%A0%20giovanili%20%28legge%20giovani%29.md) | Legge sul sostegno e il coordinamento delle attività giovanili | legge giovani | 2006-01-01 | 2009-01-27 |
