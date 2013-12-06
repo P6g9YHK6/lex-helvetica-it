@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.632.20](0.632.20%20Accordo%20che%20istituisce%20l%27Organizzazione%20mondiale%20del%20commercio%20%281994%29.md) | Accordo del 15 aprile 1994 che istituisce l'Organizzazione mondiale del commercio (con allegati) |  | 1995-07-01 | 2013-10-15 ([RU 2013 3531](https://fedlex.data.admin.ch/eli/oc/2013/659)) |
+| [0.632.20](0.632.20%20Accordo%20che%20istituisce%20l%27Organizzazione%20mondiale%20del%20commercio%20%281994%29.md) | Accordo del 15 aprile 1994 che istituisce l'Organizzazione mondiale del commercio (con allegati) |  | 1995-07-01 | 2013-12-07 ([RU 2015 1603](https://fedlex.data.admin.ch/eli/oc/2015/316)) |
 | [0.632.205](0.632.205%20Quinto%20Protocollo%20allegato%20all%27Accordo%20generale%20sugli%20scambi%20di%20servizi%20%281998%29.md) | Quinto Protocollo del 27 febbraio 1998 allegato all'Accordo generale sugli scambi di servizi |  | 1999-03-01 | 1999-03-01 ([RU 1999 3457](https://fedlex.data.admin.ch/eli/oc/1999/484)) |
 | [0.632.209](0.632.209%20Accordo%20che%20istituisce%20il%20Centro%20di%20consulenza%20giuridica%20sulla%20legislazione%20dell%27OMC%20%28con%20all.%29.md) | Accordo del 30 novembre 1999 che istituisce il Centro di consulenza giuridica sulla legislazione dell'OMC (con all.) |  | 2004-12-05 | 2011-04-18 ([RU 2011 2299](https://fedlex.data.admin.ch/eli/oc/2011/320)) |
 | [0.632.21](0.632.21%20Accordo%20generale%20su%20le%20tariffe%20doganali%20e%20il%20commercio%20%28GATT%29%20%28con%20All.%20e%20Protocollo%29.md) | Accordo generale del 30 ottobre 1947 su le tariffe doganali e il commercio (GATT) (con All. e Protocollo) | GATT | 1966-08-01 | 2003-08-12 ([RU 1959 1805](https://fedlex.data.admin.ch/eli/oc/1959/1739_1801_1805)) |
