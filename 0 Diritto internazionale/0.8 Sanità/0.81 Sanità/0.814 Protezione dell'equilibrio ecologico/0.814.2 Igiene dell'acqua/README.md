@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
+![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
 
 ## Atti
 
@@ -33,3 +33,4 @@
 | [0.814.292](0.814.292%20Convenzione%20internazionale%20del%201992%20sull%27istituzione%20di%20un%20Fondo%20internazionale%E2%80%A6%20%281992%29.md) | Convenzione internazionale del 1992 del 27 novembre 1992 sull'istituzione di un Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento da idrocarburi (Convenzione del 1992 sull'istituzione del Fondo) |  | 2006-10-10 | 2012-09-27 ([RU 2012 5795](https://fedlex.data.admin.ch/eli/oc/2012/673)) |
 | [0.814.293](0.814.293%20Convenzione%20per%20la%20protezione%20dell%27ambiente%20marino%20dell%27Atlantico%20del%20Nord-Est%20%28con%20all.%20e%20app.%29.md) | Convenzione del 22 settembre 1992 per la protezione dell'ambiente marino dell'Atlantico del Nord-Est (con all. e app.) |  | 1998-03-25 | 1998-03-25 ([RU 2005 193](https://fedlex.data.admin.ch/eli/oc/2005/35)) |
 | [0.814.294](0.814.294%20Convenzione%20internazionale%20del%202001%20sulla%20responsabilit%C3%A0%20civile%20per%20i%20danni%20derivanti%E2%80%A6%20%28con%20all.%29.md) | Convenzione internazionale del 2001 del 23 marzo 2001 sulla responsabilità civile per i danni derivanti dall'inquinamento determinato dal carburante delle navi (con all.) |  | 2013-12-24 | 2013-12-24 ([RU 2013 5527](https://fedlex.data.admin.ch/eli/oc/2013/888)) |
+| [0.814.295](0.814.295%20Convenzione%20internazionale%20del%202001%20sul%20controllo%20dei%20sistemi%20antivegetativi%20nocivi%20sulle%E2%80%A6%20%28con%20all.%29.md) | Convenzione internazionale del 2001 del 5 ottobre 2001 sul controllo dei sistemi antivegetativi nocivi sulle navi (con all.) |  | 2013-12-24 | 2013-12-24 ([RU 2013 5543](https://fedlex.data.admin.ch/eli/oc/2013/889)) |
