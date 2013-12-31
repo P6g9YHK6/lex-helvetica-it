@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [734.1](734.1%20Ordinanza%20concernente%20gli%20impianti%20elettrici%20a%20corrente%20debole%20%28Ordinanza%20sulla%20corrente%20debole%29.md) | Ordinanza del 30 marzo 1994 concernente gli impianti elettrici a corrente debole (Ordinanza sulla corrente debole) |  | 1994-06-01 | 2012-07-01 ([RU 2011 6233](https://fedlex.data.admin.ch/eli/oc/2011/874)) |
 | [734.2](734.2%20Ordinanza%20sugli%20impianti%20elettrici%20a%20corrente%20forte%20%28Ordinanza%20sulla%20corrente%20forte%29.md) | Ordinanza del 30 marzo 1994 sugli impianti elettrici a corrente forte (Ordinanza sulla corrente forte) |  | 1994-06-01 | 2012-07-01 ([RU 2011 6233](https://fedlex.data.admin.ch/eli/oc/2011/874)) |
 | [734.24](734.24%20Ordinanza%20sull%27Ispettorato%20federale%20degli%20impianti%20a%20corrente%20forte%20%28Ordinanza%20ESTI%29.md) | Ordinanza del 7 dicembre 1992 sull'Ispettorato federale degli impianti a corrente forte (Ordinanza ESTI) |  | 1993-01-01 | 2013-12-01 ([RU 2013 3509](https://fedlex.data.admin.ch/eli/oc/2013/653)) |
+| [734.241](734.241%20Ordinanza%20del%20DATEC%20sul%20trasferimento%20di%20competenze%20di%20inchiesta%20nell%27ambito%20delle%20procedure%20penali%E2%80%A6.md) | Ordinanza del DATEC del 12 novembre 2013 sul trasferimento di competenze di inchiesta nell'ambito delle procedure penali amministrative all'Ispettorato federale degli impianti a corrente forte |  | 2014-01-01 | 2014-01-01 ([RU 2013 4075](https://fedlex.data.admin.ch/eli/oc/2013/743)) |
 | [734.25](734.25%20Ordinanza%20sulla%20procedura%20d%27approvazione%20dei%20piani%20di%20impianti%20elettrici%20%28OPIE%29.md) | Ordinanza del 2 febbraio 2000 sulla procedura d'approvazione dei piani di impianti elettrici (OPIE) | OPIE | 2000-03-01 | 2013-12-01 ([RU 2013 3509](https://fedlex.data.admin.ch/eli/oc/2013/653)) |
 | [734.26](734.26%20Ordinanza%20sui%20prodotti%20elettrici%20a%20bassa%20tensione%20%28OPBT%29.md) | Ordinanza del 9 aprile 1997 sui prodotti elettrici a bassa tensione (OPBT) | OPBT | 1997-05-01 | 2013-12-01 ([RU 2013 3509](https://fedlex.data.admin.ch/eli/oc/2013/653)) |
 | [734.27](734.27%20Ordinanza%20concernente%20gli%20impianti%20elettrici%20a%20bassa%20tensione%20%28Ordinanza%20sugli%20impianti%20a%20bassa%E2%80%A6.md) | Ordinanza del 7 novembre 2001 concernente gli impianti elettrici a bassa tensione (Ordinanza sugli impianti a bassa tensione, OIBT) | OIBT | 2002-01-01 | 2013-12-01 ([RU 2013 3509](https://fedlex.data.admin.ch/eli/oc/2013/653)) |
