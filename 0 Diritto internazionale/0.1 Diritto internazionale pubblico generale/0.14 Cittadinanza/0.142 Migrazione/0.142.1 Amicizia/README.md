@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 199](https://img.shields.io/badge/Atti-199-A3261F)
+![Atti: 200](https://img.shields.io/badge/Atti-200-A3261F)
 
 ## Settori
 
@@ -100,6 +100,7 @@
 | [0.142.113.497](0.142.113.497%20Accordo%20su%20l%27ammissione%20di%20praticanti%20%28%C2%ABstagiaires%C2%BB%29%20in%20Francia%20e%20in%20Svizzera%20%281946%29.md) | Accordo del 1<sup>o</sup> agosto 1946 su l'ammissione di praticanti («stagiaires») in Francia e in Svizzera |  | 1946-08-01 | 1946-08-01 ([RU 63 446](https://fedlex.data.admin.ch/eli/oc/63/442_444_446)) |
 | [0.142.113.498](0.142.113.498%20Accordo%20con%20la%20Francia%20sui%20lavoratori%20frontalieri%20%281958%29.md) | Accordo del 15 aprile 1958 tra la Svizzera e la Francia sui lavoratori frontalieri |  | 1958-04-15 | 1958-04-15 ([RU 1986 446](https://fedlex.data.admin.ch/eli/oc/1986/446_446_446)) |
 | [0.142.113.499](0.142.113.499%20Accordo%20con%20il%20Governo%20della%20Repubblica%20francese%20sulla%20riammissione%20delle%E2%80%A6%20%28con%20protocolo%20e%20allegati%29.md) | Accordo del 28 ottobre 1998 tra il Consiglio federale svizzero e il Governo della Repubblica francese sulla riammissione delle persone in situazione irregolare (con protocolo e allegati) |  | 2000-03-01 | 2000-03-01 ([RU 2003 2600](https://fedlex.data.admin.ch/eli/oc/2003/400)) |
+| [0.142.113.602](0.142.113.602%20Accordo%20con%20la%20Georgia%20di%20facilitazione%20del%20rilascio%20dei%20visti%20%282013%29.md) | Accordo del 13 settembre 2013 tra la Svizzera e la Georgia di facilitazione del rilascio dei visti |  | 2014-01-01 | 2014-01-01 ([RU 2014 439](https://fedlex.data.admin.ch/eli/oc/2014/73)) |
 | [0.142.113.609](0.142.113.609%20Accordo%20con%20il%20Governo%20della%20Georgia%20concernente%20la%20riammissione%20di%20persone%20senza%20dimora%E2%80%A6%20%28con%20prot.%29.md) | Accordo dell' 8 aprile 2005 tra il Consiglio federale svizzero e il Governo della Georgia concernente la riammissione di persone senza dimora autorizzata (con prot.) |  | 2005-09-01 | 2005-09-01 ([RU 2006 423](https://fedlex.data.admin.ch/eli/oc/2006/65)) |
 | [0.142.113.679](0.142.113.679%20Accordo%20con%20il%20Governo%20del%20Regno%20unito%20di%20Gran%20Bretagna%20e%20Irlanda%20del%20Nord%20concernente%E2%80%A6%20%28con%20prot.%29.md) | Accordo del 16 dicembre 2005 tra il Consiglio federale svizzero e il Governo del Regno unito di Gran Bretagna e Irlanda del Nord concernente la riammissione di persone in situazione irregolare (con prot.) |  | 2006-10-16 | 2006-10-16 ([RU 2006 4367](https://fedlex.data.admin.ch/eli/oc/2006/663)) |
 | [0.142.113.721](0.142.113.721%20Convenzione%20di%20domicilio%20e%20di%20protezione%20giuridica%20con%20la%20Grecia%20%281927%29.md) | Convenzione di domicilio e di protezione giuridica del 1<sup>o</sup> dicembre 1927 tra la Svizzera e la Grecia |  | 1928-11-30 | 1928-11-30 ([RU 44 854](https://fedlex.data.admin.ch/eli/oc/44/808_866_854)) |
