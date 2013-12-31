@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [161.1](161.1%20Legge%20federale%20sui%20diritti%20politici%20%28LDP%29.md) | Legge federale del 17 dicembre 1976 sui diritti politici (LDP) | LDP | 1978-07-01 | 2013-01-01 ([RU 2011 725](https://fedlex.data.admin.ch/eli/oc/2011/114)) |
 | [161.11](161.11%20Ordinanza%20sui%20diritti%20politici%20%28ODP%29.md) | Ordinanza del 24 maggio 1978 sui diritti politici (ODP) | ODP | 1978-07-01 | 2012-06-01 ([RU 2012 1699](https://fedlex.data.admin.ch/eli/oc/2012/243)) |
 | [161.12](161.12%20Ordinanza%20sulla%20ripartizione%20dei%20seggi%20per%20il%20rinnovo%20del%20Consiglio%20nazionale.md) | Ordinanza del 3 luglio 2002 sulla ripartizione dei seggi per il rinnovo del Consiglio nazionale |  | 2003-01-01 | 2003-01-01 ([RU 2002 2465](https://fedlex.data.admin.ch/eli/oc/2002/324)) |
+| [161.13](161.13%20Ordinanza%20sulla%20ripartizione%20dei%20seggi%20per%20il%20rinnovo%20integrale%20del%20Consiglio%20nazionale.md) | Ordinanza del 28 agosto 2013 sulla ripartizione dei seggi per il rinnovo integrale del Consiglio nazionale |  | 2014-01-01 | 2014-01-01 ([RU 2013 2797](https://fedlex.data.admin.ch/eli/oc/2013/577)) |
 | [161.15](161.15%20Ordinanza%20dell%27Assemblea%20federale%20sul%20registro%20dei%20partiti.md) | Ordinanza dell'Assemblea federale del 13 dicembre 2002 sul registro dei partiti |  | 2003-01-01 | 2003-01-01 ([RU 2002 4143](https://fedlex.data.admin.ch/eli/oc/2002/665)) |
 | [161.5](161.5%20Legge%20federale%20sui%20diritti%20politici%20degli%20Svizzeri%20all%27estero.md) | Legge federale del 19 dicembre 1975 sui diritti politici degli Svizzeri all'estero |  | 1977-01-01 | 2013-01-01 ([RU 2007 4635](https://fedlex.data.admin.ch/eli/oc/2007/649)) |
 | [161.51](161.51%20Ordinanza%20sui%20diritti%20politici%20degli%20Svizzeri%20all%27estero.md) | Ordinanza del 16 ottobre 1991 sui diritti politici degli Svizzeri all'estero |  | 1992-07-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
