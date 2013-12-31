@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 205](https://img.shields.io/badge/Atti-205-A3261F)
+![Atti: 206](https://img.shields.io/badge/Atti-206-A3261F)
 
 ## Atti
 
@@ -202,6 +202,7 @@
 | [412.101.221.94](412.101.221.94%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Elettricista%20per%20reti%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 30 maggio 2013 sulla formazione professionale di base Elettricista per reti di distribuzione con attestato federale di capacità (AFC) |  | 2014-01-01 | 2014-01-01 ([RU 2013 2395](https://fedlex.data.admin.ch/eli/oc/2013/503)) |
 | [412.101.221.95](412.101.221.95%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Falegname%20con%20attestato%20federale%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 14 agosto 2013 sulla formazione professionale di base Falegname con attestato federale di capacità (AFC) |  | 2014-01-01 | 2014-01-01 ([RU 2013 3211](https://fedlex.data.admin.ch/eli/oc/2013/615)) |
 | [412.101.221.96](412.101.221.96%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Carpentiera-Carpentiere%20con%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 5 agosto 2013 sulla formazione professionale di base Carpentiera/Carpentiere con attestato federale di capacità (AFC) |  | 2014-01-01 | 2014-01-01 ([RU 2013 3213](https://fedlex.data.admin.ch/eli/oc/2013/616)) |
+| [412.101.221.97](412.101.221.97%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Lattoniera%20isolatrice-Lattoniere%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 15 luglio 2013 sulla formazione professionale di base Lattoniera isolatrice/Lattoniere isolatore con attestato federale di capacità (AFC) |  | 2014-01-01 | 2014-01-01 ([RU 2013 3503](https://fedlex.data.admin.ch/eli/oc/2013/650)) |
 | [412.101.221.98](412.101.221.98%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Tecnologa%20per%20lo%20smaltimento%20delle%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 10 settembre 2013 sulla formazione professionale di base Tecnologa per lo smaltimento delle acque/Tecnologo per lo smaltimento delle acque con attestato federale di capacità (AFC) |  | 2014-01-01 | 2014-01-01 ([RU 2013 3273](https://fedlex.data.admin.ch/eli/oc/2013/627)) |
 | [412.101.221.99](412.101.221.99%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20allo%20smaltimento%20delle%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 10 settembre 2013 sulla formazione professionale di base Addetta allo smaltimento delle acque/Addetto allo smaltimento delle acque con certificato federale di formazione pratica (CFP) |  | 2014-01-01 | 2014-01-01 ([RU 2013 3275](https://fedlex.data.admin.ch/eli/oc/2013/628)) |
 | [412.101.241](412.101.241%20Ordinanza%20della%20SEFRI%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
