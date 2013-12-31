@@ -2,11 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [7.1.1.1.4](7.1.1.1.4%20Decreto%20legislativo%20concernente%20lo%20stanziamento%20di%20un%20credito%20quadro%20di%202%20milioni%20di%20franchi%E2%80%A6.md) | Decreto legislativo concernente lo stanziamento di un credito quadro di 2 milioni di franchi per il recupero di rustici da locare quali alloggi turistici per il periodo 2013-2016 |  | 2008-07-25 | 2013-02-08 |
-| [7.1.2.1.3](7.1.2.1.3%20Decreto%20esecutivo%20Tariffario%20per%20le%20prestazioni%20del%20Dipartimento%20del%20territorio%20ai%E2%80%A6%20%28art.%203%20cpv.%202%20LE%29.md) | Decreto esecutivo Tariffario per le prestazioni del Dipartimento del territorio ai Comuni (art. 3 cpv. 2 LE) |  | 1993-03-15 | 1993-03-15 |
