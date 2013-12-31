@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -16,6 +16,5 @@
 | [946.202.8](946.202.8%20Ordinanza%20sull%27esecuzione%20di%20ispezioni%20pre-imbarco.md) | Ordinanza del 17 maggio 1995 sull'esecuzione di ispezioni pre-imbarco |  | 1995-07-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [946.203](946.203%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20delle%20persone%20e%20delle%20organizzazioni%20legate%E2%80%A6.md) | Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban |  | 2000-10-03 | 2013-12-20 ([RU 2013 5493](https://fedlex.data.admin.ch/eli/oc/2013/876)) |
 | [946.206](946.206%20Ordinanza%20che%20istituisce%20misure%20economiche%20nei%20confronti%20della%20Repubblica%20dell%27Iraq.md) | Ordinanza del 7 agosto 1990 che istituisce misure economiche nei confronti della Repubblica dell'Iraq |  | 1990-08-07 | 2013-02-01 ([RU 2013 255](https://fedlex.data.admin.ch/eli/oc/2013/35)) |
-| [946.206.1](946.206.1%20Ordinanza%20concernente%20la%20confisca%20degli%20averi%20e%20delle%20risorse%20economiche%20iracheni%20congelati%E2%80%A6.md) | Ordinanza del 18 maggio 2004 concernente la confisca degli averi e delle risorse economiche iracheni congelati e il loro trasferimento al Development Fund for Iraq |  | 2004-07-01 | 2013-07-01 ([RU 2013 2151](https://fedlex.data.admin.ch/eli/oc/2013/457)) |
 | [946.207](946.207%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20di%20determinate%20persone%20della%20ex%20Repubblica%E2%80%A6.md) | Ordinanza del 23 giugno 1999 che istituisce provvedimenti nei confronti di determinate persone della ex Repubblica federale di Jugoslavia |  | 1999-07-16 | 2013-02-01 ([RU 2013 255](https://fedlex.data.admin.ch/eli/oc/2013/35)) |
 | [946.209.2](946.209.2%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20dello%20Zimbabwe.md) | Ordinanza del 19 marzo 2002 che istituisce provvedimenti nei confronti dello Zimbabwe |  | 2002-03-20 | 2013-10-10 ([RU 2013 3283](https://fedlex.data.admin.ch/eli/oc/2013/631)) |
