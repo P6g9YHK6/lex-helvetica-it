@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
+![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
 
 ## Atti
 
@@ -20,6 +20,7 @@
 | [941.210.3](941.210.3%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20dei%20gas%20di%20scarico%20degli%20impianti%E2%80%A6%20%28OMGC%29.md) | Ordinanza del DFGP del 22 aprile 2011 sugli strumenti di misurazione dei gas di scarico degli impianti a combustione (OMGC) | OMGC | 2011-07-01 | 2013-01-01 ([RU 2012 7183](https://fedlex.data.admin.ch/eli/oc/2012/874)) |
 | [941.210.4](941.210.4%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20dell%27alcol%20nell%27aria%20espirata%20%28OMAA%29.md) | Ordinanza del DFGP del 28 maggio 2011 sugli strumenti di misurazione dell'alcol nell'aria espirata (OMAA) | OMAA | 2012-01-01 | 2013-01-01 ([RU 2012 7183](https://fedlex.data.admin.ch/eli/oc/2012/874)) |
 | [941.210.5](941.210.5%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20di%20misurazione%20delle%20radiazioni%20ionizzanti%20%28OSMRI%29.md) | Ordinanza del DFGP del 7 dicembre 2012 sugli strumenti di misurazione delle radiazioni ionizzanti (OSMRI) | OSMRI | 2013-01-01 | 2013-01-01 ([RU 2012 7211](https://fedlex.data.admin.ch/eli/oc/2012/878)) |
+| [941.210.6](941.210.6%20Ordinanza%20del%20DFGP%20sui%20tassametri.md) | Ordinanza del DFGP del 5 novembre 2013 sui tassametri |  | 2014-01-01 | 2014-01-01 ([RU 2013 4333](https://fedlex.data.admin.ch/eli/oc/2013/769)) |
 | [941.211](941.211%20Ordinanza%20del%20DFGP%20sulle%20misure%20di%20volume.md) | Ordinanza del DFGP del 19 marzo 2006 sulle misure di volume |  | 2006-10-30 | 2013-01-01 ([RU 2012 7183](https://fedlex.data.admin.ch/eli/oc/2012/874)) |
 | [941.212](941.212%20Ordinanza%20del%20DFGP%20sugli%20impianti%20di%20misurazione%20e%20gli%20strumenti%20di%20misurazione%20di%20liquidi%E2%80%A6%20%28OLDDA%29.md) | Ordinanza del DFGP del 19 marzo 2006 sugli impianti di misurazione e gli strumenti di misurazione di liquidi diversi dall'acqua (OLDDA) | OLDDA | 2006-10-30 | 2013-01-01 ([RU 2012 7183](https://fedlex.data.admin.ch/eli/oc/2012/874)) |
 | [941.213](941.213%20Ordinanza%20del%20DFGP%20sugli%20strumenti%20per%20pesare%20a%20funzionamento%20non%20automatico%20%28OSPNA%29.md) | Ordinanza del DFGP del 16 aprile 2004 sugli strumenti per pesare a funzionamento non automatico (OSPNA) |  | 2004-05-01 | 2013-01-01 ([RU 2012 7183](https://fedlex.data.admin.ch/eli/oc/2012/874)) |
