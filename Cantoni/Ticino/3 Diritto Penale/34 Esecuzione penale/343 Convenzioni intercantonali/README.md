@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -16,4 +16,5 @@
 | [343.510](343.510%20Regolamento%20relativo%20alla%20concessione%20di%20autorizzazioni%20di%20uscita%20alle%20persone%20condannate%20adulte%E2%80%A6.md) | Regolamento relativo alla concessione di autorizzazioni di uscita alle persone condannate adulte e ai giovani adulti |  | 2008-11-01 | 2013-10-31 |
 | [343.520](343.520%20Regolamento%20relativo%20alla%20lista%20degli%20stabilimenti%20per%20l%E2%80%99esecuzione%20-%20anche%20anticipata%20-%20delle%E2%80%A6.md) | Regolamento relativo alla lista degli stabilimenti per l’esecuzione - anche anticipata - delle sanzioni penali privative di libertà |  | 2008-11-01 | 2008-11-01 |
 | [343.530](343.530%20Regolamento%20concordatario%20relativo%20alla%20concessione%20di%20autorizzazioni%20di%20uscita%20alle%20persone%E2%80%A6.md) | Regolamento concordatario relativo alla concessione di autorizzazioni di uscita alle persone condannate minorenni |  | 2013-10-31 | 2013-10-31 |
+| [343.540](343.540%20Decisione%20relativa%20alla%20remunerazione%20e%20alle%20indennit%C3%A0%20versate%20alle%20persone%20minorenni%20collocate%E2%80%A6.md) | Decisione relativa alla remunerazione e alle indennità versate alle persone minorenni collocate o detenute negli stabilimenti concordatari di detenzione |  | 2014-01-01 | 2014-01-01 |
 | [343.550](343.550%20Regolamento%20concordatario%20sul%20diritto%20disciplinare%20applicabile%20alle%20persone%20detenute%20penalmente%E2%80%A6.md) | Regolamento concordatario sul diritto disciplinare applicabile alle persone detenute penalmente o collocate in uno stabilimento chiuso per minorenni |  | 2013-10-31 | 2013-10-31 |
