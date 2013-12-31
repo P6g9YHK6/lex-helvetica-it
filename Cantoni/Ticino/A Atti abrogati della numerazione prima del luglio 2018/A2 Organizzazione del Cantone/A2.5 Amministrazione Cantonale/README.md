@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -13,4 +13,5 @@
 | [2.5.4.4.2](2.5.4.4.2%20Regolamento%20concernente%20il%20contributo%20annuo%20forfetario%20per%20sezione%20di%20scuola%20dell%E2%80%99infanzia%E2%80%A6.md) | Regolamento concernente il contributo annuo forfetario per sezione di scuola dell’infanzia o di scuola elementare |  | 2010-01-01 | 2013-01-01 |
 | [2.5.4.5](2.5.4.5%20Legge%20concernente%20l%E2%80%99adeguamento%20degli%20stipendi%20statali%20al%20rincaro.md) | Legge concernente l’adeguamento degli stipendi statali al rincaro |  | 2005-01-01 | 2005-01-01 |
 | [2.5.4.5.2](2.5.4.5.2%20Decreto%20legislativo%20concernente%20l%E2%80%99introduzione%20di%20un%20contributo%20straordinario%20a%20carico%E2%80%A6.md) | Decreto legislativo concernente l’introduzione di un contributo straordinario a carico dei dipendenti dello Stato, dei Magistrati e dei Consiglieri di Stato |  | 2005-01-01 | 2013-01-01 |
+| [2.5.4.5.3](2.5.4.5.3%20Decreto%20legislativo%20concernente%20l%27introduzione%20di%20un%20contributo%20straordinario%20a%20carico%E2%80%A6.md) | Decreto legislativo concernente l'introduzione di un contributo straordinario a carico dei Consiglieri di Stato |  | 2014-01-01 | 2014-01-01 |
 | [2.5.5.1.1](2.5.5.1.1%20Regolamento%20della%20Cassa%20pensioni%20dei%20dipendenti%20dello%20Stato.md) | Regolamento della Cassa pensioni dei dipendenti dello Stato |  | 2005-10-07 | 2008-11-28 |
