@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -19,4 +19,5 @@
 | [172.010.441](172.010.441%20Ordinanza%20sulla%20gestione%20elettronica%20degli%20affari%20nell%27Amministrazione%20federale%20%28Ordinanza%20GEVER%29.md) | Ordinanza del 30 novembre 2012 sulla gestione elettronica degli affari nell'Amministrazione federale (Ordinanza GEVER) |  | 2013-01-01 | 2013-01-01 ([RU 2012 6669](https://fedlex.data.admin.ch/eli/oc/2012/808)) |
 | [172.010.442](172.010.442%20Ordinanza%20sul%20trattamento%20di%20dati%20personali%20derivanti%20dall%E2%80%99utilizzazione%20dell%E2%80%99infrastruttura%E2%80%A6.md) | Ordinanza sul trattamento di dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica della Confederazione |  | 2012-04-01 | 2012-04-01 ([RU 2012 947](https://fedlex.data.admin.ch/eli/oc/2012/160)) |
 | [172.010.58](172.010.58%20Ordinanza%20concernente%20l%27informatica%20e%20la%20telecomunicazione%20nell%27Amministrazione%20federale%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 9 dicembre 2011 concernente l'informatica e la telecomunicazione nell'Amministrazione federale (Ordinanza sull'informatica nell'Amministrazione federale, OIAF) | OIAF | 2012-01-01 | 2012-01-01 ([RU 2011 6093](https://fedlex.data.admin.ch/eli/oc/2011/844)) |
+| [172.010.59](172.010.59%20Ordinanza%20sui%20servizi%20di%20elenchi%20della%20Confederazione%20gestiti%20dall%27UFIT%20%28OSEIC%29.md) | Ordinanza del 6 dicembre 2013 sui servizi di elenchi della Confederazione gestiti dall'UFIT (OSEIC) | OSEIC | 2014-01-01 | 2014-01-01 ([RU 2013 4553](https://fedlex.data.admin.ch/eli/oc/2013/811)) |
 | [172.018](172.018%20Ordinanza%20sull%27attuazione%20di%20programmi%20e%20progetti%20ecologici%20d%27importanza%20globale%20nei%20Paesi%E2%80%A6.md) | Ordinanza del 14 agosto 1991 sull'attuazione di programmi e progetti ecologici d'importanza globale nei Paesi in sviluppo |  | 1991-08-15 | 1999-07-01 ([RU 2000 187](https://fedlex.data.admin.ch/eli/oc/2000/34)) |
