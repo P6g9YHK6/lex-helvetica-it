@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 93](https://img.shields.io/badge/Atti-93-A3261F)
+![Atti: 94](https://img.shields.io/badge/Atti-94-A3261F)
 
 ## Atti
 
@@ -101,3 +101,4 @@
 | [0.741.619.767](0.741.619.767%20Accordo%20con%20il%20Gabinetto%20dei%20Ministri%20dell%27Ucraina%20relativo%20ai%20trasporti%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 30 ottobre 2000 tra il Consiglio federale svizzero e il Gabinetto dei Ministri dell'Ucraina relativo ai trasporti transfrontalieri su strada di persone e merci (con Protocollo) |  | 2002-02-18 | 2002-02-18 ([RU 2003 3224](https://fedlex.data.admin.ch/eli/oc/2003/435)) |
 | [0.741.621](0.741.621%20Accordo%20relativo%20al%20trasporto%20internazionale%20su%20strada%20delle%20merci%20pericolose%20%28ADR%29.md) | Accordo del 30 settembre 1957 relativo al trasporto internazionale su strada delle merci pericolose (ADR) | ADR | 1972-07-20 | 2013-01-01 ([RU 2012 6657](https://fedlex.data.admin.ch/eli/oc/2012/803)) |
 | [0.741.751.4](0.741.751.4%20Scambio%20di%20note-19%20febbraio%201996%20con%20il%20Liechtenstein%20concernente%20la%20riscossione%20di%20una%E2%80%A6%20%28con%20Lettera%29.md) | Scambio di note del 22 dicembre 1995/19 febbraio 1996 tra la Svizzera e il Liechtenstein concernente la riscossione di una tassa sul traffico pesante e di una tassa per l'utilizzazione delle strade nazionali (con Lettera) |  | 1996-02-19 | 2001-01-01 ([RU 2001 826](https://fedlex.data.admin.ch/eli/oc/2001/112)) |
+| [0.741.826.8](0.741.826.8%20Accordo%20di%20cooperazione%20tra%20la%20Confederazione%20svizzera%2C%20da%20una%20parte%2C%20e%20l%27Unione%20europea%E2%80%A6%20%282013%29.md) | Accordo di cooperazione del 18 dicembre 2013 tra la Confederazione svizzera, da una parte, e l'Unione europea e i suoi Stati membri, dall'altra, sui programmi europei di navigazione satellitare (con allegati) |  | 2014-01-01 | 2014-01-01 ([RU 2014 299](https://fedlex.data.admin.ch/eli/oc/2014/49)) |
