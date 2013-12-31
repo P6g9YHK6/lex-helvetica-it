@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [741.01](741.01%20Legge%20federale%20sulla%20circolazione%20stradale%20%28LCStr%29.md) | Legge federale del 19 dicembre 1958 sulla circolazione stradale (LCStr) | LCStr | 1959-10-01 | 2013-12-27 ([RU 2013 5577](https://fedlex.data.admin.ch/eli/oc/2013/891)) |
+| [741.01](741.01%20Legge%20federale%20sulla%20circolazione%20stradale%20%28LCStr%29.md) | Legge federale del 19 dicembre 1958 sulla circolazione stradale (LCStr) | LCStr | 1959-10-01 | 2014-01-01 ([RU 2013 4669](https://fedlex.data.admin.ch/eli/oc/2013/821)) |
 | [741.013](741.013%20Ordinanza%20sul%20controllo%20della%20circolazione%20stradale%20%28OCCS%29.md) | Ordinanza del 28 marzo 2007 sul controllo della circolazione stradale (OCCS) | OCCS | 2008-01-01 | 2013-01-01 ([RU 2012 7065](https://fedlex.data.admin.ch/eli/oc/2012/857)) |
 | [741.013.1](741.013.1%20Ordinanza%20dell%27USTRA%20concernente%20l%27ordinanza%20sul%20controllo%20della%20circolazione%20stradale%20%28OOCCS-USTRA%29.md) | Ordinanza dell'USTRA del 22 maggio 2008 concernente l'ordinanza sul controllo della circolazione stradale (OOCCS-USTRA) | OOCCS-USTR | 2008-10-01 | 2013-01-01 ([RU 2012 6801](https://fedlex.data.admin.ch/eli/oc/2012/822)) |
 | [741.03](741.03%20Legge%20sulle%20multe%20disciplinari%20%28LMD%29.md) | Legge del 24 giugno 1970 sulle multe disciplinari (LMD) | LMD | 1973-01-01 | 2014-01-01 ([RU 2012 6291](https://fedlex.data.admin.ch/eli/oc/2012/744)) |
