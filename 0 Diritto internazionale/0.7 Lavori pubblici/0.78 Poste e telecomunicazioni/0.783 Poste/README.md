@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [0.783.51](0.783.51%20Costituzione%20dell%27Unione%20postale%20universale%20%281964%29.md) | Costituzione dell'Unione postale universale del 10 luglio 1964 |  | 1966-01-01 | 2010-01-01 ([RU 2010 2191](https://fedlex.data.admin.ch/eli/oc/2010/305)) |
 | [0.783.511](0.783.511%20Regolamento%20generale%20dell%27Unione%20postale%20universale%20%282004%29.md) | Regolamento generale dell'Unione postale universale del 5 ottobre 2004 |  | 2006-01-01 | 2010-01-01 ([RU 2010 2193](https://fedlex.data.admin.ch/eli/oc/2010/306)) |
-| [0.783.52](0.783.52%20Convenzione%20postale%20universale%20%282008%29.md) | Convenzione postale universale del 12 agosto 2008 |  | 2010-01-01 | 2010-01-01 ([RU 2010 2195](https://fedlex.data.admin.ch/eli/oc/2010/307)) |
 | [0.783.523](0.783.523%20Accordo%20concernente%20il%20servizio%20di%20pagamento%20postale%20%282008%29.md) | Accordo del 12 agosto 2008 concernente il servizio di pagamento postale |  | 2010-01-01 | 2010-01-01 ([RU 2010 2197](https://fedlex.data.admin.ch/eli/oc/2010/308)) |
 | [0.783.53](0.783.53%20Accordo%20tra%20l%27Organizzazione%20delle%20Nazioni%20Unite%20e%20l%27Unione%20postale%20universale%20%281947%29.md) | Accordo del 4 luglio 1947 tra l'Organizzazione delle Nazioni Unite e l'Unione postale universale |  | 1948-07-01 | 1948-07-01 ([RU 1948 573](https://fedlex.data.admin.ch/eli/oc/1948/630_613_573)) |
 | [0.783.531](0.783.531%20Accordo%20addizionale%20all%27Accordo%20tra%20l%27Organizzazione%20delle%20Nazioni%20Unite%20e%20l%27Unione%20postale%E2%80%A6%20%281949%29.md) | Accordo addizionale del 13/27 luglio 1949 all'Accordo tra l'Organizzazione delle Nazioni Unite e l'Unione postale universale |  | 1949-10-22 | 1949-10-22 ([RU 1953 284](https://fedlex.data.admin.ch/eli/oc/1953/275_276_284)) |
