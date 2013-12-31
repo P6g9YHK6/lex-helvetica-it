@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -23,4 +23,3 @@
 | [832.112.4](832.112.4%20Ordinanza%20concernente%20il%20sussidio%20della%20Confederazione%20per%20la%20riduzione%20dei%20premi%E2%80%A6%20%28ORPM%29.md) | Ordinanza del 7 novembre 2007 concernente il sussidio della Confederazione per la riduzione dei premi nell'assicurazione malattie (ORPM) | ORPM | 2008-01-01 | 2008-01-01 ([RU 2007 6071](https://fedlex.data.admin.ch/eli/oc/2007/805)) |
 | [832.112.5](832.112.5%20Ordinanza%20sulla%20riduzione%20dei%20premi%20nell%E2%80%99assicurazione%20malattie%20per%20beneficiari%20di%20rendite%E2%80%A6%20%28ORPMCE%29.md) | Ordinanza sulla riduzione dei premi nell’assicurazione malattie per beneficiari di rendite residenti in uno Stato membro della Comunità europea, in Islanda o in Norvegia (ORPMCE) | ORPMCE | 2002-06-01 | 2012-01-01 ([RU 2011 3527](https://fedlex.data.admin.ch/eli/oc/2011/477)) |
 | [832.112.51](832.112.51%20Ordinanza%20del%20DFI%20concernente%20gli%20indici%20del%20livello%20dei%20prezzi%20e%20i%20premi%20medi%202014%20per%20il%20diritto%E2%80%A6.md) | Ordinanza del DFI dell' 8 novembre 2013 concernente gli indici del livello dei prezzi e i premi medi 2014 per il diritto alla riduzione dei premi nell'Unione europea, in Islanda e in Norvegia |  | 2014-01-01 | 2014-01-01 ([RU 2013 4527](https://fedlex.data.admin.ch/eli/oc/2013/802)) |
-| [832.112.51](832.112.51%20Ordinanza%20del%20DFI%20concernente%20gli%20indici%20del%20livello%20dei%20prezzi%20ed%20i%20premi%20medi%202013%20per%20il%20diritto%E2%80%A6%20%282012%29.md) | Ordinanza del DFI del 7 dicembre 2012 concernente gli indici del livello dei prezzi ed i premi medi 2013 per il diritto alla riduzione dei premi nell'Unione europea, in Islanda e in Norvegia |  | 2013-01-01 | - |
