@@ -14,4 +14,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [220](220%20Legge%20federale%20di%20complemento%20del%20Codice%20civile%20svizzero%20%28Libro%20quinto%20-%20Diritto%20delle%20obbligazioni%29.md) | Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni) | CO | 1912-01-01 | 2013-01-01 ([RU 2011 725](https://fedlex.data.admin.ch/eli/oc/2011/114)) |
+| [220](220%20Legge%20federale%20di%20complemento%20del%20Codice%20civile%20svizzero%20%28Libro%20quinto%20-%20Diritto%20delle%20obbligazioni%29.md) | Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni) | CO | 1912-01-01 | 2014-01-01 ([RU 2013 4111](https://fedlex.data.admin.ch/eli/oc/2013/757)) |
