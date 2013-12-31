@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -12,3 +12,4 @@
 | [443.11](443.11%20Ordinanza%20sulla%20cinematografia%20%28OCin%29.md) | Ordinanza del 3 luglio 2002 sulla cinematografia (OCin) | OCin | 2002-08-01 | 2002-08-01 ([RU 2002 1915](https://fedlex.data.admin.ch/eli/oc/2002/284)) |
 | [443.113](443.113%20Ordinanza%20del%20DFI%20sulla%20promozione%20cinematografica%20%28OPCin%29.md) | Ordinanza del DFI del 20 dicembre 2002 sulla promozione cinematografica (OPCin) | OPCin | 2003-01-01 | 2013-12-03 ([RU 2013 4357](https://fedlex.data.admin.ch/eli/oc/2013/775)) |
 | [443.116](443.116%20Ordinanza%20del%20DFI%20concernente%20il%20Premio%20del%20cinema%20svizzero.md) | Ordinanza del DFI del 30 settembre 2004 concernente il Premio del cinema svizzero |  | 2004-10-01 | 2013-08-01 ([RU 2013 3545](https://fedlex.data.admin.ch/eli/oc/2013/665)) |
+| [443.122](443.122%20Ordinanza%20del%20DFI%20sulle%20misure%20compensative%20MEDIA%20%28Ordinanza%20sulle%20misure%20compensative%20MEDIA%29.md) | Ordinanza del DFI del 16 giugno 2014 sulle misure compensative MEDIA (Ordinanza sulle misure compensative MEDIA) |  | 2014-01-01 | 2014-01-01 ([RU 2014 1429](https://fedlex.data.admin.ch/eli/oc/2014/308)) |
