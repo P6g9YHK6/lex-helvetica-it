@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 207](https://img.shields.io/badge/Atti-207-A3261F)
+![Atti: 206](https://img.shields.io/badge/Atti-206-A3261F)
 
 ## Atti
 
@@ -82,7 +82,6 @@
 | [412.101.220.76](412.101.220.76%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alla%20tecnica%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 12 dicembre 2007 sulla formazione professionale di base Addetta alla tecnica della costruzione/addetto alla tecnica della costruzione con certificato federale di formazione pratica (CFP) |  | 2008-02-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.77](412.101.220.77%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Professionista%20del%20cavallo%20con%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 4 novembre 2013 sulla formazione professionale di base Professionista del cavallo con attestato federale di capacità (AFC) |  | 2014-01-01 | 2014-01-01 ([RU 2013 5385](https://fedlex.data.admin.ch/eli/oc/2013/864)) |
 | [412.101.220.78](412.101.220.78%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Custode%20di%20cavalli%20con%20certificato%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 4 novembre 2013 sulla formazione professionale di base Custode di cavalli con certificato federale di formazione pratica (CFP) |  | 2014-01-01 | 2014-01-01 ([RU 2013 5387](https://fedlex.data.admin.ch/eli/oc/2013/865)) |
-| [412.101.220.79](412.101.220.79%20Ordinanza%20della%20SEFRI%20d%27abrogazione%20del%20regolamento%20concernente%20il%20tirocinio%20e%20l%27esame%20finale%E2%80%A6.md) | Ordinanza della SEFRI del 12 dicembre 2007 d'abrogazione del regolamento concernente il tirocinio e l'esame finale di tirocinio nella professione di lattoniere-installatore impianti sanitari e del relativo programma d'insegnamento professionale |  | 2008-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.80](412.101.220.80%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Campo%20professionale%20%C2%ABCostruzione%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 1° novembre 2013 sulla formazione professionale di base Campo professionale «Costruzione delle vie di traffico» con attestato federale di capacità (AFC) |  | 2014-01-01 | 2014-01-01 ([RU 2013 5389](https://fedlex.data.admin.ch/eli/oc/2013/866)) |
 | [412.101.220.81](412.101.220.81%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Campo%20professionale%20%C2%ABCostruzione%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 1° novembre 2013 sulla formazione professionale di base Campo professionale «Costruzione delle vie di traffico» con certificato federale di formazione pratica (CFP) |  | 2014-01-01 | 2014-01-01 ([RU 2013 5391](https://fedlex.data.admin.ch/eli/oc/2013/867)) |
 | [412.101.220.83](412.101.220.83%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Campo%20professionale%20agricoltura%E2%80%A6.md) | Ordinanza della SEFRI dell' 8 maggio 2008 sulla formazione professionale di base Campo professionale agricoltura e professioni agricole |  | 2009-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
