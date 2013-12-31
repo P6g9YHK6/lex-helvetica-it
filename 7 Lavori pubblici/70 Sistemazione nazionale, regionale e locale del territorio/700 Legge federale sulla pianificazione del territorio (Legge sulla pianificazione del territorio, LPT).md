@@ -3,8 +3,8 @@ sr: "700"
 title: "Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT)"
 short: "LPT"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20121101/it"
-version_date: "2012-11-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20140101/it"
+version_date: "2014-01-01"
 type: "Legge federale"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sulla pianificazione del territorio, LPT)[^legge_sulla_pianificazione_del_territori-1]
 
-del 22 giugno 1979 (Stato 1° novembre 2012)
+del 22 giugno 1979 (Stato 1° gennaio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -189,7 +189,7 @@ decreta:
 
 Le zone edificabili comprendono i terreni idonei all’edificazione:
 
-- a. già edificati in larga misura o
+- a. già edificati in larga misura; o
 - b. prevedibilmente necessari all’edificazione e urbanizzati entro quindici anni.
 
 ### Art. 16[^art_16-1] <a id="art-16"></a>
@@ -291,7 +291,7 @@ La ricomposizione particellare può essere ordinata d’ufficio ed anche eseguit
 
 <sup>2</sup> L’autorizzazione è rilasciata solo se:
 
-- a. gli edifici o gli impianti sono conformi alla funzione prevista per la zona d’utilizzazione e
+- a. gli edifici o gli impianti sono conformi alla funzione prevista per la zona d’utilizzazione; e
 - b. il fondo è urbanizzato.
 
 <sup>3</sup> Sono riservate le altre condizioni previste dal diritto federale e cantonale.
@@ -306,7 +306,7 @@ Eccezioni per edifici e impianti fuori delle zone edificabili
 
 In deroga all’articolo 22 capoverso 2 lettera a, possono essere rilasciate autorizzazioni per la costruzione o il cambiamento di destinazione di edifici o impianti, se:
 
-- a. la loro destinazione esige un’ubicazione fuori della zona edificabile, e
+- a. la loro destinazione esige un’ubicazione fuori della zona edificabile; e
 - b. non vi si oppongono interessi preponderanti.
 
 [^art_24-1]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457). 
@@ -513,8 +513,11 @@ Diritto federale
 - b. la conformità alla destinazione della zona di edifici o impianti fuori della zona edificabile;
 - c. le autorizzazioni ai sensi degli articoli 24–24d e 37a.[^art_34-2]
 
+<sup>3</sup> L’Ufficio federale dell’agricoltura è legittimato a ricorrere contro le decisioni riguardanti progetti che richiedono superfici per l’avvicendamento delle colture.[^art_34-3]
+
 [^art_34-1]: Nuovo testo giusta il n. 64 dell'all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764). 
 [^art_34-2]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
+[^art_34-3]: Introdotto dal n. 5 dell’all. alla LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013  3463 3863; FF 2012 1757). 
 
 ## Titolo sesto: Disposizioni finali
 
@@ -522,7 +525,7 @@ Diritto federale
 
 <sup>1</sup> I Cantoni provvedono affinché:
 
-- a. ...[^art_35-2]
+- a.[^art_35-2] ...
 - b. i piani d’utilizzazione siano elaborati in tempo utile, o comunque presenti otto anni dopo l’entrata in vigore della legge.
 
 <sup>2</sup> …[^art_35-3]
