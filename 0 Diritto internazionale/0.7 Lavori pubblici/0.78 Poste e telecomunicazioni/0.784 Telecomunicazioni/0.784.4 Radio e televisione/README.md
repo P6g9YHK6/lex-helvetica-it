@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Settori
 
@@ -26,4 +26,3 @@
 | [0.784.404](0.784.404%20Accordo%20europeo%20per%20la%20repressione%20di%20radiodiffusioni%20effettuate%20da%20stazioni%20fuori%20dei%20territori%E2%80%A6%20%281965%29.md) | Accordo europeo del 22 gennaio 1965 per la repressione di radiodiffusioni effettuate da stazioni fuori dei territori nazionali |  | 1976-09-19 | 2005-10-07 ([RU 1976 1948](https://fedlex.data.admin.ch/eli/oc/1976/1948_1948_1948)) |
 | [0.784.405](0.784.405%20Convenzione%20europea%20sulla%20televisione%20transfrontaliera%20%28con%20All.%29.md) | Convenzione europea del 5 maggio 1989 sulla televisione transfrontaliera (con All.) |  | 1989-05-05 | 2013-07-10 ([RU 1993 1076](https://fedlex.data.admin.ch/eli/oc/1993/1076_1076_1076)) |
 | [0.784.405.1](0.784.405.1%20Protocollo%20di%20emendamento%20della%20Convenzione%20europea%20sulla%20televisione%20transfrontaliera%20%281998%29.md) | Protocollo del 1° ottobre 1998 di emendamento della Convenzione europea sulla televisione transfrontaliera |  | 2002-03-01 | 2013-10-29 ([RU 2002 3129](https://fedlex.data.admin.ch/eli/oc/2002/463)) |
-| [0.784.405.226.8](0.784.405.226.8%20Accordo%20con%20la%20Comunit%C3%A0%20europea%20nel%20settore%20audiovisivo%20che%20stabilisce%E2%80%A6%20%28con%20all.%20e%20atto%20finale%29.md) | Accordo dell' 11 ottobre 2007 tra la Confederazione Svizzera e la Comunità europea nel settore audiovisivo che stabilisce le modalità e le condizioni della partecipazione della Confederazione Svizzera al programma comunitario MEDIA 2007 (con all. e atto finale) |  | 2007-09-01 | 2011-01-22 ([RU 2010 3497](https://fedlex.data.admin.ch/eli/oc/2010/491)) |
