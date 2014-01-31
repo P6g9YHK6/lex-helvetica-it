@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [875.100](875.100%20Legge%20sull%E2%80%99integrazione%20sociale%20e%20professionale%20degli%20invalidi.md) | Legge sull’integrazione sociale e professionale degli invalidi |  | 2006-01-01 | 2012-08-01 |
+| [875.100](875.100%20Legge%20sull%E2%80%99integrazione%20sociale%20e%20professionale%20degli%20invalidi.md) | Legge sull’integrazione sociale e professionale degli invalidi |  | 2006-01-01 | 2014-02-01 |
 | [875.110](875.110%20Regolamento%20della%20legge%20sull%E2%80%99integrazione%20sociale%20e%20professionale%20degli%20invalidi.md) | Regolamento della legge sull’integrazione sociale e professionale degli invalidi del 14 marzo 1979 |  | 2002-03-15 | 2012-06-22 |
