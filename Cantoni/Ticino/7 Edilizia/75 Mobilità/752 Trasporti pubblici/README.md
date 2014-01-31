@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [752.100](752.100%20Legge%20sui%20trasporti%20pubblici%20%28LTPub%29.md) | Legge sui trasporti pubblici | LTPub | 2005-01-01 | 2009-01-01 |
+| [752.100](752.100%20Legge%20sui%20trasporti%20pubblici%20%28LTPub%29.md) | Legge sui trasporti pubblici | LTPub | 2005-01-01 | 2014-02-01 |
 | [752.200](752.200%20Decreto%20legislativo%20concernente%20l%27istituzione%20di%20una%20Comunit%C3%A0%20tariffale%20nel%20Cantone%20Ticino%20e%20nel%E2%80%A6.md) | Decreto legislativo concernente l'istituzione di una Comunità tariffale nel Cantone Ticino e nel Moesano |  | 1997-02-07 | 1997-02-07 |
