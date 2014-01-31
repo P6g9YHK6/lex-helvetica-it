@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 68](https://img.shields.io/badge/Atti-68-A3261F)
+![Atti: 69](https://img.shields.io/badge/Atti-69-A3261F)
 
 ## Settori
 
@@ -14,5 +14,5 @@
 | [43](43%20Aiuti%20allo%20studio/) | Aiuti allo studio | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="43%20Aiuti%20allo%20studio/431%20Prestiti%2C%20sussidi%20e%20borse%20di%20studio/">431</a> Prestiti, sussidi e borse di studio (2)<br>📂 <a href="43%20Aiuti%20allo%20studio/432%20Convenzioni%20intercantonali/">432</a> Convenzioni intercantonali (1)</details> |
 | [44](44%20Cultura/) | Cultura | <details><summary>13 atti, mostra il contenuto</summary>📂 <a href="44%20Cultura/441%20Biblioteche/">441</a> Biblioteche (2)<br>📂 <a href="44%20Cultura/442%20Musei/">442</a> Musei (4)<br>📂 <a href="44%20Cultura/443%20Cinema/">443</a> Cinema (2)<br>📂 <a href="44%20Cultura/444%20Musica/">444</a> Musica (1)<br>📂 <a href="44%20Cultura/445%20Beni%20culturali/">445</a> Beni culturali (4)</details> |
 | [45](45%20Statistica/) | Statistica | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="45%20Statistica/451.100%20Legge%20sulla%20statistica%20cantonale%20%28LStaC%29.md">451.100</a> Legge sulla statistica cantonale<br>📄 <a href="45%20Statistica/451.110%20Regolamento%20della%20legge%20sulla%20statistica%20cantonale%20%28RLStaC%29.md">451.110</a> Regolamento della legge sulla statistica cantonale<br>📄 <a href="45%20Statistica/451.350%20Regolamento%20concernente%20l%E2%80%99allestimento%20di%20un%20censimento%20delle%20abitazioni%20vuote.md">451.350</a> Regolamento concernente l’allestimento di un censimento delle abitazioni vuote</details> |
-| [46](46%20Sport%20e%20tempo%20libero/) | Sport e tempo libero | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="46%20Sport%20e%20tempo%20libero/462%20Colonie%20di%20vacanza/">462</a> Colonie di vacanza (1)</details> |
+| [46](46%20Sport%20e%20tempo%20libero/) | Sport e tempo libero | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="46%20Sport%20e%20tempo%20libero/462%20Colonie%20di%20vacanza/">462</a> Colonie di vacanza (2)</details> |
 | [48](48%20Natura%20e%20paesaggio/) | Natura e paesaggio | <details><summary>9 atti, mostra il contenuto</summary>📂 <a href="48%20Natura%20e%20paesaggio/480%20Protezione%20della%20natura/">480</a> Protezione della natura (2)<br>📂 <a href="48%20Natura%20e%20paesaggio/482%20Protezione%20degli%20animali/">482</a> Protezione degli animali (5)<br>📂 <a href="48%20Natura%20e%20paesaggio/483%20Funghi/">483</a> Funghi (1)<br>📂 <a href="48%20Natura%20e%20paesaggio/484%20Zone%20protette/">484</a> Zone protette (1)</details> |
