@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 53](https://img.shields.io/badge/Atti-53-A3261F)
+![Atti: 54](https://img.shields.io/badge/Atti-54-A3261F)
 
 ## Settori
 
@@ -43,6 +43,7 @@
 | [0.974.242.3](0.974.242.3%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20il%20Governo%20dell%27India%20%281966%29.md) | Accordo di cooperazione tecnica e scientifica del 27 settembre 1966 tra la Confederazione Svizzera e il Governo dell'India |  | 1966-09-27 | 1966-09-27 ([RU 1966 1555](https://fedlex.data.admin.ch/eli/oc/1966/1517_1567_1555)) |
 | [0.974.242.31](0.974.242.31%20Accordo%20con%20il%20Governo%20della%20Repubblica%20dell%27India%20concernente%20la%20cooperazione%20scientifica%E2%80%A6%20%282003%29.md) | Accordo del 10 novembre 2003 tra il Consiglio federale svizzero e il Governo della Repubblica dell'India concernente la cooperazione scientifica e tecnologica |  | 2004-09-08 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [0.974.242.7](0.974.242.7%20Accordo%20di%20cooperazione%20tecnica%20tra%20la%20Repubblica%20d%27Indonesia%20e%20la%20Confederazione%20Svizzera%20%281971%29.md) | Accordo di cooperazione tecnica del 21 gennaio 1971 tra la Repubblica d'Indonesia e la Confederazione Svizzera |  | 1972-07-22 | 1972-07-22 ([RU 1972 2941](https://fedlex.data.admin.ch/eli/oc/1972/3106_3159_2941)) |
+| [0.974.246.7](0.974.246.7%20Accordo%20quadro%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20del%20Regno%20hascemita%E2%80%A6%20%282013%29.md) | Accordo quadro del 9 luglio 2013 tra il Governo della Confederazione Svizzera e il Governo del Regno hascemita di Giordania concernente l'aiuto umanitario e la cooperazione tecnica e finanziaria |  | 2014-02-06 | 2014-02-06 ([RU 2014 685](https://fedlex.data.admin.ch/eli/oc/2014/143)) |
 | [0.974.247.2](0.974.247.2%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20del%20Kenya%20%281970%29.md) | Accordo di cooperazione tecnica e scientifica del 5 maggio 1970 tra la Confederazione Svizzera e la Repubblica del Kenya |  | 1970-05-05 | 1970-05-05 ([RU 1970 927](https://fedlex.data.admin.ch/eli/oc/1970/927_927_927)) |
 | [0.974.247.4](0.974.247.4%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Kirghizistan%20concernente%20la%20cooperazione%20tecnica%E2%80%A6%20%282002%29.md) | Accordo del 23 ottobre 2002 tra il Consiglio federale svizzero e il Governo della Repubblica del Kirghizistan concernente la cooperazione tecnica e finanziaria e l'aiuto umanitario |  | 2003-08-05 | 2003-08-05 ([RU 2004 1349](https://fedlex.data.admin.ch/eli/oc/2004/160)) |
 | [0.974.247.5](0.974.247.5%20Accordo%20quadro%20con%20il%20Governo%20della%20Repubblica%20del%20Kosovo%20concernente%20la%20cooperazione%20tecnica%E2%80%A6%20%282010%29.md) | Accordo quadro del 6 ottobre 2010 tra il Consiglio federale svizzero e il Governo della Repubblica del Kosovo concernente la cooperazione tecnica e finanziaria e l'aiuto umanitario |  | 2010-12-16 | 2010-12-16 ([RU 2011 625](https://fedlex.data.admin.ch/eli/oc/2011/95)) |
