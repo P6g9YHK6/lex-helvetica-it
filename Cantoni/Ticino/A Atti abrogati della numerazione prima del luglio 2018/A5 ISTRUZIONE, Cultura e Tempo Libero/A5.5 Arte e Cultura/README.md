@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -12,4 +12,3 @@
 | [5.5.1.4](5.5.1.4%20Decreto%20legislativo%20concernente%20la%20partecipazione%20dello%20Stato%20per%20l%E2%80%99incremento%20del%20patrimonio%E2%80%A6.md) | Decreto legislativo concernente la partecipazione dello Stato per l’incremento del patrimonio artistico del Cantone |  | 1974-11-29 | 1974-11-29 |
 | [5.5.1.4.1](5.5.1.4.1%20Regolamento%20concernente%20la%20partecipazione%20dello%20Stato%20per%20l%E2%80%99incremento%20del%20patrimonio%20artistico.md) | Regolamento concernente la partecipazione dello Stato per l’incremento del patrimonio artistico |  | 2003-11-25 | 2003-11-25 |
 | [5.5.2.1](5.5.2.1%20Regolamento%20del%20Museo%20cantonale%20d%E2%80%99arte.md) | Regolamento del Museo cantonale d’arte |  | 2003-11-25 | 2003-11-25 |
-| [5.5.2.3](5.5.2.3%20Decreto%20esecutivo%20circa%20l%E2%80%99invio%20di%20pubblicazioni%20all%E2%80%99Archivio%20di%20Stato.md) | Decreto esecutivo circa l’invio di pubblicazioni all’Archivio di Stato |  | 2003-11-25 | 2003-11-25 |
