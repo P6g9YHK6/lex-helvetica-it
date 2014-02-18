@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 64](https://img.shields.io/badge/Atti-64-A3261F)
+![Atti: 65](https://img.shields.io/badge/Atti-65-A3261F)
 
 ## Atti
 
@@ -72,3 +72,4 @@
 | [0.362.380.055](0.362.380.055%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 20 giugno 2013 tra la Svizzera e l'Unione europea concernente il recepimento della decisione n. 259/2013/UE che modifica la decisione n. 574/2007/CE al fine di aumentare il tasso di cofinanziamento del Fondo per le frontiere esterne per alcuni Stati membri che si trovano o rischiano di trovarsi in gravi difficoltà di stabilità finanziaria (Sviluppo dell'acquis di Schengen) |  | 2013-06-20 | 2013-06-20 ([RU 2013 2161](https://fedlex.data.admin.ch/eli/oc/2013/461)) |
 | [0.362.380.056](0.362.380.056%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 21 agosto 2013 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) n. 610/2013 che modifica il codice frontiere Schengen (regolamento [CE] n. 562/2006), la Convenzione di applicazione dell'Accordo di Schengen e i regolamenti (CE) n. 1683/95, (CE) n. 539/2001, (CE) n. 767/2008 e (CE) n. 810/2009 (Sviluppo dell'acquis di Schengen) |  | 2013-08-21 | 2013-08-21 ([RU 2013 2827](https://fedlex.data.admin.ch/eli/oc/2013/582)) |
 | [0.362.380.057](0.362.380.057%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 31 ottobre 2013 tra la Svizzera e l'Unione europea concernente il recepimento della decisione di esecuzione 2013/493/UE che determina il terzo e ultimo gruppo di regioni per l'inizio delle attività del sistema d'informazione visti (VIS) (Sviluppo dell'acquis di Schengen) |  | 2013-10-31 | 2013-10-31 ([RU 2013 4029](https://fedlex.data.admin.ch/eli/oc/2013/736)) |
+| [0.362.380.058](0.362.380.058%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 19 febbraio 2014 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) n. 1289/2013 che modifica il regolamento (CE) n. 539/2001 che adotta l'elenco dei paesi terzi i cui cittadini devono essere in possesso del visto all'atto dell'attraversamento delle frontiere esterne (Sviluppo dell'acquis di Schengen) |  | 2014-02-19 | 2014-02-19 ([RU 2014 585](https://fedlex.data.admin.ch/eli/oc/2014/125)) |
