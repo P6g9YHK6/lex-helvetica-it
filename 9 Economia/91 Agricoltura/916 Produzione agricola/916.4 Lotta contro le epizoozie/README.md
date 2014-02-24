@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Atti
 
@@ -25,6 +25,7 @@
 | [916.408](916.408%20Ordinanza%20concernente%20il%20Sistema%20d%27informazione%20per%20il%20Servizio%20veterinario%20pubblico%20%28O-SISVet%29%20%282008%29.md) | Ordinanza del 29 ottobre 2008 concernente il Sistema d'informazione per il Servizio veterinario pubblico (O-SISVet) | O-SISVet | 2009-01-01 | 2014-01-01 ([RU 2013 3041](https://fedlex.data.admin.ch/eli/oc/2013/594)) |
 | [916.441.22](916.441.22%20Ordinanza%20concernente%20i%20sottoprodotti%20di%20origine%20animale%20%28OSOAn%29.md) | Ordinanza del 25 maggio 2011 concernente i sottoprodotti di origine animale (OSOAn) | OSOAn | 2011-07-01 | 2012-06-01 ([RU 2012 2777](https://fedlex.data.admin.ch/eli/oc/2012/329)) |
 | [916.443.10](916.443.10%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20e%20prodotti%20animali%20%28OITE%29%20%282007%29.md) | Ordinanza del 18 aprile 2007 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali (OITE) | OITE | 2007-05-01 | 2014-01-01 ([RU 2013 3041](https://fedlex.data.admin.ch/eli/oc/2013/594)) |
+| [916.443.101](916.443.101%20Ordinanza%20dell%26%23700%3BUSAV%20che%20istituisce%20provvedimenti%20per%20prevenire%20l%26%23700%3Bintroduzione%20della%20peste%E2%80%A6.md) | Ordinanza dell&#700;USAV del 21 febbraio 2014 che istituisce provvedimenti per prevenire l&#700;introduzione della peste suina africana dalla Lituania |  | 2014-02-25 | 2014-02-25 ([RU 2014 537](https://fedlex.data.admin.ch/eli/oc/2014/106)) |
 | [916.443.104](916.443.104%20Ordinanza%20dell%27UFV%20concernente%20i%20provvedimenti%20di%20lotta%20contro%20la%20sindrome%20riproduttiva%E2%80%A6.md) | Ordinanza dell'UFV del 5 dicembre 2012 concernente i provvedimenti di lotta contro la sindrome riproduttiva e respiratoria dei suini |  | 2012-12-05 | 2012-12-05 ([RU 2012 7177](https://fedlex.data.admin.ch/eli/oc/2012/872)) |
 | [916.443.105](916.443.105%20Ordinanza%20dell%27USAV%20concernente%20i%20provvedimenti%20di%20lotta%20contro%20l%27anemia%20infettiva%20equina%20in%20equidi%E2%80%A6%20%282010%29.md) | Ordinanza dell'USAV del 13 settembre 2010 concernente i provvedimenti di lotta contro l'anemia infettiva equina in equidi provenienti dalla Romania |  | 2010-10-01 | 2013-07-01 ([RU 2013 2127](https://fedlex.data.admin.ch/eli/oc/2013/452)) |
 | [916.443.106](916.443.106%20Ordinanza%20del%20DFI%20sul%20controllo%20dell%27importazione%20e%20del%20transito%E2%80%A6%20%28Ordinanza%20sui%20controlli%20OITE%29%20%282007%29.md) | Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE) |  | 2007-07-01 | 2014-02-20 ([RU 2014 509](https://fedlex.data.admin.ch/eli/oc/2014/98)) |
