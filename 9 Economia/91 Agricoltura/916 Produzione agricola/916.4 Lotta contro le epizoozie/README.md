@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -24,6 +24,7 @@
 | [916.443.101](916.443.101%20Ordinanza%20dell%CA%BCUSAV%20che%20istituisce%20provvedimenti%20per%20prevenire%20l%CA%BCintroduzione%20della%20peste%20suina%E2%80%A6.md) | Ordinanza dell&#700;USAV del 21 febbraio 2014 che istituisce provvedimenti per prevenire l&#700;introduzione della peste suina africana dalla Lituania |  | 2014-02-25 | 2014-02-25 ([RU 2014 537](https://fedlex.data.admin.ch/eli/oc/2014/106)) |
 | [916.443.105](916.443.105%20Ordinanza%20dell%27USAV%20concernente%20i%20provvedimenti%20di%20lotta%20contro%20l%27anemia%20infettiva%20equina%20in%20equidi%E2%80%A6.md) | Ordinanza dell'USAV del 13 settembre 2010 concernente i provvedimenti di lotta contro l'anemia infettiva equina in equidi provenienti dalla Romania |  | 2010-10-01 | 2013-07-01 ([RU 2013 2127](https://fedlex.data.admin.ch/eli/oc/2013/452)) |
 | [916.443.106](916.443.106%20Ordinanza%20del%20DFI%20sul%20controllo%20dell%27importazione%20e%20del%20transito%E2%80%A6%20%28Ordinanza%20sui%20controlli%20OITE%29.md) | Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE) |  | 2007-07-01 | 2014-02-20 ([RU 2014 509](https://fedlex.data.admin.ch/eli/oc/2014/98)) |
+| [916.443.107](916.443.107%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20prevenire%20l%27introduzione%20della%20peste%20suina%E2%80%A6.md) | Ordinanza dell'USAV del 26 febbraio 2014 che istituisce provvedimenti per prevenire l'introduzione della peste suina africana dalla Polonia |  | 2014-02-27 | 2014-02-27 ([RU 2014 569](https://fedlex.data.admin.ch/eli/oc/2014/120)) |
 | [916.443.12](916.443.12%20Ordinanza%20concernente%20l%27importazione%20e%20il%20transito%20per%20via%20aerea%20di%20animali%20provenienti%20da%20Paesi%E2%80%A6%20%28OITA%29.md) | Ordinanza del 18 aprile 2007 concernente l'importazione e il transito per via aerea di animali provenienti da Paesi terzi (OITA) | OITA | 2007-07-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [916.443.13](916.443.13%20Ordinanza%20concernente%20l%27importazione%20e%20il%20transito%20per%20via%20aerea%20di%20prodotti%20animali%E2%80%A6%20%28OITPA%29.md) | Ordinanza del 27 agosto 2008 concernente l'importazione e il transito per via aerea di prodotti animali provenienti da Paesi terzi (OITPA) | OITPA | 2008-10-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [916.443.14](916.443.14%20Ordinanza%20concernente%20l%27importazione%20di%20animali%20da%20compagnia%20%28OIAC%29.md) | Ordinanza del 18 aprile 2007 concernente l'importazione di animali da compagnia (OIAC) | OIAC | 2007-07-01 | 2013-10-01 ([RU 2013 3111](https://fedlex.data.admin.ch/eli/oc/2013/601)) |
