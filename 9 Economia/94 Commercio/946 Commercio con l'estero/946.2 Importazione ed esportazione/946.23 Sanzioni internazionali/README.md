@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -27,4 +27,5 @@
 | [946.231.169.4](946.231.169.4%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Somalia.md) | Ordinanza del 13 maggio 2009 che istituisce provvedimenti nei confronti della Somalia |  | 2009-05-25 | 2013-05-23 ([RU 2013 1545](https://fedlex.data.admin.ch/eli/oc/2013/359)) |
 | [946.231.172.7](946.231.172.7%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Siria.md) | Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria |  | 2012-06-09 | 2013-11-06 ([RU 2013 3675](https://fedlex.data.admin.ch/eli/oc/2013/685)) |
 | [946.231.175.8](946.231.175.8%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20di%20talune%20persone%20originarie%20della%20Tunisia.md) | Ordinanza del 19 gennaio 2011 che istituisce provvedimenti nei confronti di talune persone originarie della Tunisia |  | 2011-01-19 | 2014-01-19 ([RU 2013 5503](https://fedlex.data.admin.ch/eli/oc/2013/881)) |
+| [946.231.176.7](946.231.176.7%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20di%20talune%20persone%20originarie%20dell%27Ucraina.md) | Ordinanza del 26 febbraio 2014 che istituisce provvedimenti nei confronti di talune persone originarie dell'Ucraina |  | 2014-02-28 | 2014-02-28 ([RU 2014 573](https://fedlex.data.admin.ch/eli/oc/2014/121)) |
 | [946.231.18](946.231.18%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20del%20Sudan.md) | Ordinanza del 25 maggio 2005 che istituisce provvedimenti nei confronti del Sudan |  | 2005-05-26 | 2013-10-10 ([RU 2013 3289](https://fedlex.data.admin.ch/eli/oc/2013/634)) |
