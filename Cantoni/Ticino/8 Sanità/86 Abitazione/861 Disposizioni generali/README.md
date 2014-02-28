@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [861.100](861.100%20Legge%20sull%E2%80%99abitazione.md) | Legge sull’abitazione |  | 1998-03-31 | 2009-01-27 |
+| [861.100](861.100%20Legge%20sull%E2%80%99abitazione.md) | Legge sull’abitazione |  | 1998-03-31 | 2014-03-01 |
 | [861.110](861.110%20Regolamento%20di%20applicazione%20della%20legge%20sull%E2%80%99abitazione.md) | Regolamento di applicazione della legge sull’abitazione |  | 2005-09-01 | 2005-09-01 |
