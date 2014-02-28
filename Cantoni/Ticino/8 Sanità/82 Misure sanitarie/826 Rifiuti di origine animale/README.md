@@ -8,6 +8,6 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [826.100](826.100%20Legge%20di%20applicazione%20alla%20Ordinanza%20concernente%20l%E2%80%99eliminazione%20dei%20sottoprodotti%20di%20origine%20animale.md) | Legge di applicazione alla Ordinanza concernente l’eliminazione dei sottoprodotti di origine animale del 23 giugno 2004 |  | 1997-05-09 | 2010-11-12 |
+| [826.100](826.100%20Legge%20di%20applicazione%20alla%20ordinanza%20concernente%20l%E2%80%99eliminazione%20dei%20sottoprodotti%20di%20origine%20animale.md) | Legge di applicazione alla ordinanza concernente l’eliminazione dei sottoprodotti di origine animale |  | 1997-05-09 | 2014-03-01 |
 | [826.110](826.110%20Regolamento%20sull%E2%80%99eliminazione%20dei%20rifiuti%20di%20origine%20animale.md) | Regolamento sull’eliminazione dei rifiuti di origine animale |  | 2003-11-25 | 2003-11-25 |
 | [826.120](826.120%20Decreto%20esecutivo%20concernente%20i%20comprensori%20di%20raccolta%20dei%20rifiuti%20di%20origine%20animale.md) | Decreto esecutivo concernente i comprensori di raccolta dei rifiuti di origine animale |  | 2003-11-21 | 2013-05-21 |
