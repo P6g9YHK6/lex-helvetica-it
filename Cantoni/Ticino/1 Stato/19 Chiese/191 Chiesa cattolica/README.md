@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [191.100](191.100%20Legge%20sulla%20Chiesa%20cattolica%20%28LCCatt%29.md) | Legge sulla Chiesa cattolica | LCCatt | 2005-01-01 | 2012-08-10 |
+| [191.100](191.100%20Legge%20sulla%20Chiesa%20cattolica%20%28LCCatt%29.md) | Legge sulla Chiesa cattolica | LCCatt | 2005-01-01 | 2014-03-01 |
 | [191.110](191.110%20Regolamento%20della%20legge%20sulla%20Chiesa%20cattolica%20%28RCCatt%29.md) | Regolamento della legge sulla Chiesa cattolica | RCCatt | 2005-01-01 | 2013-05-01 |
 | [191.115](191.115%20Statuto%20diocesano.md) | Statuto diocesano |  | 2005-01-01 | 2005-01-01 |
 | [191.150](191.150%20Convenzione%20tra%20il%20Cantone%20Ticino%20e%20la%20Santa%20Sede%20per%20la%20istituzione%20di%20un%E2%80%99Amministrazione%E2%80%A6.md) | Convenzione tra il Cantone Ticino e la Santa Sede per la istituzione di un’Amministrazione apostolica nella Repubblica e Cantone del Ticino |  | 1884-12-02 | 1884-12-02 |
