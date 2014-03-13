@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
@@ -24,4 +24,5 @@
 | [0.512.163.62](0.512.163.62%20Accordo%20con%20il%20Governo%20del%20Regno%20dei%20Paesi%20Bassi%20concernente%20le%20esercitazioni%2C%20l%27addestramento%E2%80%A6%20%282007%29.md) | Accordo del 12 aprile 2007 tra il Consiglio federale svizzero e il Governo del Regno dei Paesi Bassi concernente le esercitazioni, l'addestramento e l'istruzione militari |  | 2008-06-03 | 2008-06-03 ([RU 2008 3199](https://fedlex.data.admin.ch/eli/oc/2008/427)) |
 | [0.512.164.91](0.512.164.91%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Polonia%20sulla%20cooperazione%20bilaterale%20nell%27ambito%E2%80%A6%20%282012%29.md) | Accordo del 9 giugno 2012 tra il Consiglio federale svizzero e il Governo della Repubblica di Polonia sulla cooperazione bilaterale nell'ambito dell'istruzione militare |  | 2012-11-28 | 2012-11-28 ([RU 2012 6637](https://fedlex.data.admin.ch/eli/oc/2012/800)) |
 | [0.512.166.51](0.512.166.51%20Accordo%20con%20il%20Governo%20della%20Federazione%20Russa%20sulla%20cooperazione%20bilaterale%20nell%27ambito%E2%80%A6%20%282011%29.md) | Accordo dell' 11 aprile 2011 tra il Consiglio federale svizzero e il Governo della Federazione Russa sulla cooperazione bilaterale nell'ambito dell'istruzione militare |  | 2011-04-11 | 2011-04-11 ([RU 2011 3753](https://fedlex.data.admin.ch/eli/oc/2011/528)) |
+| [0.512.171.41](0.512.171.41%20Accordo%20con%20il%20Governo%20del%20Regno%20di%20Svezia%20sulla%20cooperazione%20bilaterale%20nell%27ambito%E2%80%A6%20%282014%29.md) | Accordo del 14 marzo 2014 tra il Consiglio federale svizzero e il Governo del Regno di Svezia sulla cooperazione bilaterale nell'ambito dell'istruzione militare |  | 2014-03-14 | 2014-03-14 ([RU 2014 941](https://fedlex.data.admin.ch/eli/oc/2014/207)) |
 | [0.512.176.71](0.512.176.71%20Accordo%20di%20cooperazione%20tra%20il%20Dipartimento%20federale%20della%20difesa%2C%20della%20protezione%E2%80%A6%20%282002%29.md) | Accordo di cooperazione del 2 settembre 2002 tra il Dipartimento federale della difesa, della protezione della popolazione e dello sport della Confederazione Svizzera e il Ministero della difesa dell'Ucraina |  | 2002-09-02 | 2002-09-02 ([RU 2003 2681](https://fedlex.data.admin.ch/eli/oc/2003/414)) |
