@@ -2,14 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 137](https://img.shields.io/badge/Atti-137-A3261F)
+![Atti: 136](https://img.shields.io/badge/Atti-136-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [A1](A1%20Norme%20Generali/) | Norme Generali | <details><summary>3 atti, mostra il contenuto</summary>📂 <a href="A1%20Norme%20Generali/A1.2%20CITTADINANZA%2C%20DOMICILIO%2C%20Dimora%20e%20Libera%20Circolazione%20Delle%E2%80%A6/">A1.2</a> CITTADINANZA, DOMICILIO, Dimora e Libera Circolazione Delle Persone (2)<br>📂 <a href="A1%20Norme%20Generali/A1.4%20Ordine%20Pubblico/">A1.4</a> Ordine Pubblico (1)</details> |
-| [A10](A10%20Lavoro%20e%20Finanze/) | Lavoro e Finanze | <details><summary>9 atti, mostra il contenuto</summary>📂 <a href="A10%20Lavoro%20e%20Finanze/A10.1%20Diritto%20del%20Lavoro/">A10.1</a> Diritto del Lavoro (1)<br>📂 <a href="A10%20Lavoro%20e%20Finanze/A10.2%20FINANZE%20-%20Pubblici%20TRIBUTI%2C%20Plus%20VALORE%2C%20SUCCESSIONI%E2%80%A6/">A10.2</a> FINANZE: Pubblici TRIBUTI, Plus VALORE, SUCCESSIONI, DONAZIONI, Sussidi (8)</details> |
+| [A10](A10%20Lavoro%20e%20Finanze/) | Lavoro e Finanze | <details><summary>8 atti, mostra il contenuto</summary>📂 <a href="A10%20Lavoro%20e%20Finanze/A10.2%20FINANZE%20-%20Pubblici%20TRIBUTI%2C%20Plus%20VALORE%2C%20SUCCESSIONI%E2%80%A6/">A10.2</a> FINANZE: Pubblici TRIBUTI, Plus VALORE, SUCCESSIONI, DONAZIONI, Sussidi (8)</details> |
 | [A11](A11%20COMMERCIO%2C%20INDUSTRIA%2C%20Arti%20e%20MESTIERI%2C%20Sviluppo%20Economico/) | COMMERCIO, INDUSTRIA, Arti e MESTIERI, Sviluppo Economico | <details><summary>9 atti, mostra il contenuto</summary>📂 <a href="A11%20COMMERCIO%2C%20INDUSTRIA%2C%20Arti%20e%20MESTIERI%2C%20Sviluppo%20Economico/A11.1%20Polizia%20del%20Commercio%20e%20DELL%27INDUSTRIA/">A11.1</a> Polizia del Commercio e DELL&#x27;INDUSTRIA (1)<br>📂 <a href="A11%20COMMERCIO%2C%20INDUSTRIA%2C%20Arti%20e%20MESTIERI%2C%20Sviluppo%20Economico/A11.2%20Banche%20e%20Casse%20di%20Risparmio/">A11.2</a> Banche e Casse di Risparmio (3)<br>📂 <a href="A11%20COMMERCIO%2C%20INDUSTRIA%2C%20Arti%20e%20MESTIERI%2C%20Sviluppo%20Economico/A11.3%20Sviluppo%20Economico%20e%20Misure%20a%20Favore%20dei%20Singoli%20Rami%E2%80%A6/">A11.3</a> Sviluppo Economico e Misure a Favore dei Singoli Rami Economici (5)</details> |
 | [A2](A2%20Organizzazione%20del%20Cantone/) | Organizzazione del Cantone | <details><summary>10 atti, mostra il contenuto</summary>📂 <a href="A2%20Organizzazione%20del%20Cantone/A2.1%20Comune/">A2.1</a> Comune (2)<br>📂 <a href="A2%20Organizzazione%20del%20Cantone/A2.3%20Chiese/">A2.3</a> Chiese (1)<br>📂 <a href="A2%20Organizzazione%20del%20Cantone/A2.5%20Amministrazione%20Cantonale/">A2.5</a> Amministrazione Cantonale (7)</details> |
 | [A3](A3%20Organizzazione%20Giudiziaria%20e%20Procedura/) | Organizzazione Giudiziaria e Procedura | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="A3%20Organizzazione%20Giudiziaria%20e%20Procedura/A3.2%20Avvocatura%20e%20Notariato/">A3.2</a> Avvocatura e Notariato (1)</details> |
