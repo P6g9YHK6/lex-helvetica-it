@@ -3,8 +3,8 @@ sr: "455"
 title: "Legge federale del 16 dicembre 2005 sulla protezione degli animali (LPAn)"
 short: "LPAn"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20131001/it"
-version_date: "2013-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20140501/it"
+version_date: "2014-05-01"
 type: "Legge federale"
 adopted: "2005-12-16"
 in_force_since: "2008-09-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LPAn)
 
-del 16 dicembre 2005 (Stato 1° ottobre 2013)
+del 16 dicembre 2005 (Stato 1° maggio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -237,11 +237,25 @@ Gli esperimenti che provocano all’animale dolori, sofferenze o lesioni, lo pon
 
 ### Art. 20a[^art_20a-1] <a id="art-20a"></a>
 
-[^art_20a-1]: Non ancora in vigore. 
+Informazione del pubblico
 
-## Sezione 6a:[^sezione_6a_24-1]
+<sup>1</sup> A conclusione di un esperimento sugli animali, dell’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)[^art_20a-2] pubblica i dati seguenti:
 
-[^sezione_6a_24-1]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). 
+- a. il titolo dell’esperimento e il settore in cui è stato svolto;
+- b. lo scopo dell’esperimento;
+- c. il numero di animali impiegati per ogni specie;
+- d. il grado di aggravio per gli animali coinvolti.
+
+<sup>2</sup> Il Consiglio federale può prevedere la pubblicazione di ulteriori dati, sempre che non vi si oppongano interessi pubblici o privati preponderanti degni di protezione.
+
+<sup>3</sup> Il Consiglio federale disciplina i particolari, segnatamente il grado di precisione dei dati che le persone responsabili di un esperimento sono tenute a fornire. Tiene conto di interessi pubblici o privati preponderanti degni di protezione.
+
+[^art_20a-1]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2012 6279, 2013 3707; FF 2011 6287). 
+[^art_20a-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo. 
+
+## Sezione 6a:[^sezione_6a_25-1]
+
+[^sezione_6a_25-1]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). 
 
 ## Sistema d’informazione nell’ambito della sperimentazione animale
 
@@ -255,17 +269,17 @@ Gli esperimenti che provocano all’animale dolori, sofferenze o lesioni, lo pon
 - b. dati concernenti le autorizzazioni e la sorveglianza degli esperimenti su animali;
 - c. dati concernenti le autorizzazioni e la sorveglianza dei centri di custodia, allevamento e commercio di animali da laboratorio;
 - d. dati concernenti le notifiche di linee o ceppi animali con mutazioni patologiche;
-- e. dati concernenti la formazione, il perfezionamento e l’aggiornamento;
-- f. dati necessari per la pubblicazione della statistica degli esperimenti sugli animali;
+- e. dati concernenti la formazione, il perfezionamento e l’aggiornamento; f. dati necessari per la pubblicazione della statistica degli esperimenti sugli animali;
 - g. dati necessari per la gestione degli utenti e del sistema.
 
 ### Art. 20c Diritti di accesso <a id="art-20c"></a>
 
 <sup>1</sup> Nell’ambito dei loro compiti legali, possono trattare dati personali, in particolare dati personali degni di particolare protezione e profili della personalità, nonché accedere a tali dati mediante procedura di richiamo:
 
-- a. i collaboratori dell’Ufficio federale di veterinaria (UFV) che svolgono compiti di alta vigilanza;
+- a. i collaboratori dell’USAV che svolgono compiti di alta vigilanza;
 - b. i collaboratori delle autorità cantonali preposte al rilascio delle autorizzazioni, nel loro ambito di competenza;
-- c. i membri delle commissioni cantonali per gli esperimenti sugli animali, nel loro ambito di competenza; d. i collaboratori degli istituti, dei laboratori, dei centri di custodia, allevamento e commercio di animali da laboratorio, nel loro ambito di competenza.
+- c. i membri delle commissioni cantonali per gli esperimenti sugli animali, nel loro ambito di competenza;
+- d. i collaboratori degli istituti, dei laboratori, dei centri di custodia, allevamento e commercio di animali da laboratorio, nel loro ambito di competenza.
 
 <sup>2</sup> Nell’ambito dei loro compiti legali, i collaboratori delle autorità cantonali preposte al rilascio delle autorizzazioni e i membri delle commissioni cantonali per gli esperimenti sugli animali possono consultare mediante procedura di richiamo i dati relativi a domande e decisioni di autorizzazione di altri Cantoni.
 
@@ -316,7 +330,7 @@ Il Consiglio federale disciplina:
 
 <sup>2</sup> Il divieto pronunciato da un Cantone vale in tutta la Svizzera.
 
-<sup>3</sup> L’UFV tiene un registro dei divieti pronunciati. Il registro può essere consultato dai servizi specializzati cantonali di cui all’articolo 33 per l’adempimento dei loro compiti legali.[^art_23-1]
+<sup>3</sup> L’USAV tiene un registro dei divieti pronunciati. Il registro può essere consultato dai servizi specializzati cantonali di cui all’articolo 33 per l’adempimento dei loro compiti legali.[^art_23-1]
 
 <sup>4</sup> Il Consiglio federale può concludere trattati internazionali relativi allo scambio reciproco di informazioni sui divieti pronunciati. Può inoltre rendere applicabili in Svizzera divieti emanati all’estero.[^art_23-2]
 
@@ -340,9 +354,9 @@ Il Consiglio federale disciplina:
 
 Ricorso delle autorità
 
-<sup>1</sup> Le decisioni delle autorità cantonali in materia di esperimenti sugli animali possono essere impugnate dall’UFV con i rimedi giuridici previsti dal diritto cantonale e federale.
+<sup>1</sup> Le decisioni delle autorità cantonali in materia di esperimenti sugli animali possono essere impugnate dall’USAV con i rimedi giuridici previsti dal diritto cantonale e federale.
 
-<sup>2</sup> Le autorità cantonali notificano immediatamente le loro decisioni all’UFV.
+<sup>2</sup> Le autorità cantonali notificano immediatamente le loro decisioni all’USAV.
 
 [^art_25-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). 
 
@@ -414,7 +428,7 @@ Perseguimento penale
 
 <sup>1</sup> Il perseguimento e il giudizio dei reati spettano ai Cantoni.
 
-<sup>2</sup> L’UFV persegue e giudica le infrazioni di cui all’articolo 27 capoverso 2 commesse all’atto dell’importazione, del transito e dell’esportazione di animali e di prodotti animali e accertate presso i posti d’ispezione frontalieri riconosciuti. Se vi è simultaneamente un’infrazione alla legge del 18 marzo 2005[^art_31-2] sulle dogane o alla legge del 12 giugno 2009[^art_31-3] sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione federale delle dogane.
+<sup>2</sup> L’USAV persegue e giudica le infrazioni di cui all’articolo 27 capoverso 2 commesse all’atto dell’importazione, del transito e dell’esportazione di animali e di prodotti animali e accertate presso i posti d’ispezione frontalieri riconosciuti. Se vi è simultaneamente un’infrazione alla legge del 18 marzo 2005[^art_31-2] sulle dogane o alla legge del 12 giugno 2009[^art_31-3] sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione federale delle dogane.
 
 <sup>3</sup> Se in caso di importazione, transito ed esportazione di animali e di prodotti animali al di fuori dei posti d’ispezione frontalieri riconosciuti vi è simultaneamente un’infrazione alla legge del 18 marzo 2005 sulle dogane o alla legge del 12 giugno 2009 sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione federale delle dogane.
 
@@ -433,7 +447,7 @@ Perseguimento penale
 
 ### Art. 32 Esecuzione da parte di Confederazione e Cantoni <a id="art-32"></a>
 
-<sup>1</sup> Il Consiglio federale emana le prescrizioni d’esecuzione. Può autorizzare l’UFV a emanare prescrizioni esecutive di natura tecnica.[^art_32-1]
+<sup>1</sup> Il Consiglio federale emana le prescrizioni d’esecuzione. Può autorizzare l’USAV a emanare prescrizioni esecutive di natura tecnica.[^art_32-1]
 
 <sup>2</sup> L’esecuzione spetta ai Cantoni, se la presente legge non prevede altrimenti. I Cantoni possono prevedere un’esecuzione a livello regionale.
 
@@ -462,7 +476,7 @@ Il Consiglio federale può concludere trattati internazionali sulla formazione, 
 
 Opposizione
 
-<sup>1</sup> Le decisioni dell’UFV possono essere impugnate con opposizione.
+<sup>1</sup> Le decisioni dell’USAV possono essere impugnate con opposizione.
 
 <sup>2</sup> L’effetto sospensivo di un’opposizione può essere revocato.
 
@@ -482,7 +496,7 @@ Ogni Cantone istituisce un servizio specializzato sotto la responsabilità del v
 
 ### Art. 35 Commissione federale per gli esperimenti sugli animali <a id="art-35"></a>
 
-<sup>1</sup> Il Consiglio federale istituisce una commissione per gli esperimenti sugli animali composta di specialisti. La commissione presta consulenza all’UFV ed è a disposizione dei Cantoni per questioni di principio e per casi controversi.[^art_35-1]
+<sup>1</sup> Il Consiglio federale istituisce una commissione per gli esperimenti sugli animali composta di specialisti. La commissione presta consulenza all’USAV ed è a disposizione dei Cantoni per questioni di principio e per casi controversi.[^art_35-1]
 
 <sup>2</sup> La Commissione federale per gli esperimenti sugli animali collabora con la Commissione federale d’etica per la biotecnologia nel settore non umano.
 
@@ -502,7 +516,7 @@ Commissioni d’esame
 
 ### Art. 36 Statistica degli esperimenti sugli animali <a id="art-36"></a>
 
-L’UFV pubblica annualmente una statistica su tutti gli esperimenti sugli animali eseguiti in Svizzera.[^art_36-1] Informa il pubblico in merito alle questioni concernenti gli esperimenti sugli animali e alle modificazioni genetiche sugli animali.
+L’USAV pubblica annualmente una statistica su tutti gli esperimenti sugli animali eseguiti in Svizzera.[^art_36-1] Informa il pubblico in merito alle questioni concernenti gli esperimenti sugli animali e alle modificazioni genetiche sugli animali.
 
 [^art_36-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). 
 
@@ -535,8 +549,7 @@ L’alta vigilanza della Confederazione sull’esecuzione della presente legge d
 <sup>2</sup> I Cantoni sono autorizzati a riscuotere emolumenti per:
 
 - a. le autorizzazioni e le decisioni;
-- b. i controlli che hanno dato luogo a contestazioni;
-- c. le prestazioni speciali che hanno causato un onere superiore all’ordinaria attività ufficiale.
+- b. i controlli che hanno dato luogo a contestazioni; c. le prestazioni speciali che hanno causato un onere superiore all’ordinaria attività ufficiale.
 
 <sup>3</sup> Il Consiglio federale fissa il quadro tariffale degli emolumenti cantonali.
 
@@ -560,7 +573,7 @@ A partire dal 1° gennaio 2009 la castrazione chirurgica di porcellini è vietat
 
 ### Art. 45 Disposizione transitoria concernente la protezione giuridica <a id="art-45"></a>
 
-Fino all’entrata in vigore della legge del 17 giugno 2005[^art_45-1] sul Tribunale amministrativo federale, la protezione giuridica è disciplinata come segue, a complemento delle disposizioni generali della procedura federale: la Commissione di ricorso DFE giudica i ricorsi contro le decisioni dell’UFV.
+Fino all’entrata in vigore della legge del 17 giugno 2005[^art_45-1] sul Tribunale amministrativo federale, la protezione giuridica è disciplinata come segue, a complemento delle disposizioni generali della procedura federale: la Commissione di ricorso DFE giudica i ricorsi contro le decisioni dell’USAV.
 
 [^art_45-1]: RS 173.32. La L è entrata in vigore il 1° gen. 2007. 
 
@@ -588,6 +601,6 @@ Indipendentemente dal fatto che entri prima in vigore la legge federale del 16 m
 
 [^art_46-1]: L’iniziativa popolare è stata ritirata (vedi FF 2006 341). 
 
-Data dell’entrata in vigore: 1° settembre 200864
+Data dell’entrata in vigore: 1° settembre 200865
 
-<sup>64</sup> DCF del 23 apr. 2008. 
+<sup>65</sup> DCF del 23 apr. 2008 
