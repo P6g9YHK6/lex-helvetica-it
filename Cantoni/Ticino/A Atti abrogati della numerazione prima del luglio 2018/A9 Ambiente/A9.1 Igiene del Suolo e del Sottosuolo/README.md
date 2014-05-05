@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [9.1.7.1.11](9.1.7.1.11%20Decreto%20legislativo%20concernente%20lo%20stanziamento%20di%20un%20credito%20quadro%20di%20franchi%202%E2%80%99000%E2%80%99000.%E2%80%A6.md) | Decreto legislativo concernente lo stanziamento di un credito quadro di franchi 2’000’000.-- per la promozione di teleriscaldamenti a legna |  | 2009-07-28 | 2009-07-28 |
 | [9.1.7.1.9](9.1.7.1.9%20Decreto%20legislativo%20concernente%20lo%20stanziamento%20di%20un%20cred%20ito%20quadro%20di%20fr.%2065%E2%80%99000%E2%80%99000.%E2%80%93%E2%80%A6.md) | Decreto legislativo concernente lo stanziamento di un cred ito quadro di fr. 65’000’000.–, per il periodo 2011-2020, relativo all’attuazione di un a politica energetica integrata attra verso un programma di incentivi per l’impiego parsimonioso e razionale dell’energia (efficienza energetica), la produzione e l’utilizzazione di energia da fonti indigene rinnovabili e la distribuzione di energia termica tramite reti di teler iscaldamento, nonché attraverso il sostegno e la promozione della formazione , della postformazione e della consulenza nel settore dell’energia |  | 2009-07-28 | 2011-05-10 |
 | [9.1.7.2.1](9.1.7.2.1%20Decreto%20legislativo%20concernente%20l%27%20aumento%20del%20capitale%20di%20dotazione%20dell%27%20Azienda%20Elettrica%E2%80%A6.md) | Decreto legislativo concernente l' aumento del capitale di dotazione dell' Azienda Elettrica Ticinese da 20 a 40 milioni di franchi |  | 1972-09-08 | 1972-09-08 |
+| [9.1.7.2.3](9.1.7.2.3%20Regolamento%20sui%20criteri%20di%20nomina%20dei%20membri%20del%20Consiglio%20di%20amministrazione%20dell%E2%80%99Azienda%20elettrica%E2%80%A6.md) | Regolamento sui criteri di nomina dei membri del Consiglio di amministrazione dell’Azienda elettrica ticinese |  | 2014-05-06 | 2014-05-06 |
