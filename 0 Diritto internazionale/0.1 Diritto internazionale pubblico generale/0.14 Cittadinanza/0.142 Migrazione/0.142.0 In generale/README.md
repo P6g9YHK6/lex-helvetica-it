@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.142.01](0.142.01%20Costituzione%20dell%27Organizzazione%20internazionale%20per%20le%20migrazioni%20%281953%29.md) | Costituzione del 19 ottobre 1953 dell'Organizzazione internazionale per le migrazioni |  | 1954-11-30 | 2013-11-21 ([RU 2014 739](https://fedlex.data.admin.ch/eli/oc/2014/161)) |
+| [0.142.01](0.142.01%20Costituzione%20dell%27Organizzazione%20internazionale%20per%20le%20migrazioni%20%281953%29.md) | Costituzione del 19 ottobre 1953 dell'Organizzazione internazionale per le migrazioni |  | 1954-11-30 | 2014-05-09 ([RU 2014 1155](https://fedlex.data.admin.ch/eli/oc/2014/246)) |
