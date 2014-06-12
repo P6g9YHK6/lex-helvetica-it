@@ -8,6 +8,6 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [943.100](943.100%20Legge%20sui%20campeggi.md) | Legge sui campeggi |  | 2004-06-01 | 2014-03-01 |
+| [943.100](943.100%20Legge%20sui%20campeggi.md) | Legge sui campeggi |  | 2004-06-01 | 2014-06-13 |
 | [943.110](943.110%20Regolamento%20della%20legge%20sui%20campeggi.md) | Regolamento della legge sui campeggi |  | 2004-06-01 | 2004-06-01 |
 | [943.210](943.210%20Decreto%20esecutivo%20concernente%20gli%20stabilimenti%20balneari.md) | Decreto esecutivo concernente gli stabilimenti balneari |  | 2004-06-01 | 2014-03-01 |

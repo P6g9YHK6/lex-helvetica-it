@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [944.100](944.100%20Legge%20sulle%20lotterie%20e%20giochi%20d%E2%80%99azzardo.md) | Legge sulle lotterie e giochi d’azzardo |  | 2005-01-01 | 2014-03-01 |
+| [944.100](944.100%20Legge%20sulle%20lotterie%20e%20giochi%20d%E2%80%99azzardo.md) | Legge sulle lotterie e giochi d’azzardo |  | 2005-01-01 | 2014-06-13 |
 | [944.110](944.110%20Regolamento%20concernente%20le%20lotterie%20e%20giochi%20d%E2%80%99azzardo.md) | Regolamento concernente le lotterie e giochi d’azzardo |  | 2005-01-01 | 2011-01-01 |
 | [944.120](944.120%20Regolamento%20del%20Fondo%20Swisslos.md) | Regolamento del Fondo Swisslos |  | 2013-01-01 | 2013-01-01 |
 | [944.130](944.130%20Regolamento%20del%20Fondo%20Sport-toto.md) | Regolamento del Fondo Sport-toto |  | 2013-01-01 | 2014-04-01 |
