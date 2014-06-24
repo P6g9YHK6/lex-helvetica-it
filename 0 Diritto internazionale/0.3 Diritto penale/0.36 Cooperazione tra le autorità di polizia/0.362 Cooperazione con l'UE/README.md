@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 67](https://img.shields.io/badge/Atti-67-A3261F)
+![Atti: 68](https://img.shields.io/badge/Atti-68-A3261F)
 
 ## Atti
 
@@ -75,3 +75,4 @@
 | [0.362.380.058](0.362.380.058%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 19 febbraio 2014 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) n. 1289/2013 che modifica il regolamento (CE) n. 539/2001 che adotta l'elenco dei paesi terzi i cui cittadini devono essere in possesso del visto all'atto dell'attraversamento delle frontiere esterne (Sviluppo dell'acquis di Schengen) |  | 2014-02-19 | 2014-02-19 ([RU 2014 585](https://fedlex.data.admin.ch/eli/oc/2014/125)) |
 | [0.362.380.059](0.362.380.059%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 24 aprile 2014 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) n. 259/2014 che modifica il regolamento (CE) n. 539/2001 che adotta l'elenco dei paesi terzi i cui cittadini devono essere in possesso del visto all'atto dell'attraversamento delle frontiere esterne e l'elenco dei paesi terzi i cui cittadini sono esenti da tale obbligo (Sviluppo dell'acquis di Schengen) |  | 2014-04-24 | 2014-04-24 ([RU 2014 991](https://fedlex.data.admin.ch/eli/oc/2014/223)) |
 | [0.362.380.060](0.362.380.060%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 6 giugno 2014 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) n. 509/2014 che modifica il regolamento (CE) n. 539/2001 che adotta l'elenco dei paesi terzi i cui cittadini devono essere in possesso del visto all'atto dell'attraversamento delle frontiere esterne (Sviluppo dell'acquis di Schengen) |  | 2014-06-06 | 2014-06-06 ([RU 2014 1715](https://fedlex.data.admin.ch/eli/oc/2014/328)) |
+| [0.362.380.061](0.362.380.061%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 25 giugno 2014 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) n. 656/2014 recante norme per la sorveglianza delle frontiere marittime esterne nel contesto della cooperazione operativa coordinata da Frontex (Sviluppo dell'acquis di Schengen) |  | 2014-06-25 | 2014-06-25 ([RU 2014 2347](https://fedlex.data.admin.ch/eli/oc/2014/395)) |
