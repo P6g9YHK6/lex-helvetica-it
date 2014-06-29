@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 54](https://img.shields.io/badge/Atti-54-A3261F)
+![Atti: 55](https://img.shields.io/badge/Atti-55-A3261F)
 
 ## Atti
 
@@ -34,6 +34,7 @@
 | [672.931.40](672.931.40%20Decreto%20federale%20che%20completa%20la%20Convenzione%20con%20la%20Danimarca%20per%20evitare%20la%20doppia%20imposizione.md) | Decreto federale del 23 dicembre 2011 che completa la Convenzione tra la Svizzera e la Danimarca per evitare la doppia imposizione |  | 2010-11-22 | 2010-11-22 ([RU 2012 6529](https://fedlex.data.admin.ch/eli/oc/2012/779)) |
 | [672.931.41](672.931.41%20Ordinanza%20sulla%20convenzione%20di%20doppia%20imposizione%20con%E2%80%A6%20%28Imposta%20sul%20reddito%20e%20sulla%20sostanza%29.md) | Ordinanza del 18 dicembre 1974 sulla convenzione di doppia imposizione tra la Svizzera e la Danimarca (Imposta sul reddito e sulla sostanza) |  | 1975-01-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [672.933.21](672.933.21%20Ordinanza%20concernente%20la%20convenzione%20svizzero-spagnola%20di%20doppia%20imposizione.md) | Ordinanza del 6 settembre 2006 concernente la convenzione svizzero-spagnola di doppia imposizione |  | 2007-06-01 | 2007-06-01 ([RU 2007 2075](https://fedlex.data.admin.ch/eli/oc/2007/295)) |
+| [672.933.6](672.933.6%20Legge%20federale%20sull%27attuazione%20dell%27Accordo%20FATCA%20con%20gli%20Stati%20Uniti%20%28Legge%20FATCA%29.md) | Legge federale del 27 settembre 2013 sull'attuazione dell'Accordo FATCA tra la Svizzera e gli Stati Uniti (Legge FATCA) |  | 2014-06-30 | 2014-06-30 ([RU 2014 1575](https://fedlex.data.admin.ch/eli/oc/2014/314)) |
 | [672.933.61](672.933.61%20Ordinanza%20concernente%20la%20convenzione%20svizzero-americana%20di%20doppia%20imposizione.md) | Ordinanza del 15 giugno 1998 concernente la convenzione svizzero-americana di doppia imposizione |  | 1998-02-01 | 2011-11-30 ([RU 2011 5259](https://fedlex.data.admin.ch/eli/oc/2011/756)) |
 | [672.934.5](672.934.5%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20la%20Finlandia%20per%20evitare%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un Protocollo che modifica la Convenzione tra la Svizzera e la Finlandia per evitare le doppie imposizioni |  | 2010-12-19 | 2010-12-19 ([RU 2010 5949](https://fedlex.data.admin.ch/eli/oc/2010/852)) |
 | [672.934.50](672.934.50%20Decreto%20federale%20che%20completa%20la%20Convenzione%20con%20la%20Finlandia%20per%20evitare%20le%20doppie%20imposizioni.md) | Decreto federale del 23 dicembre 2011 che completa la Convenzione tra la Svizzera e la Finlandia per evitare le doppie imposizioni |  | 2013-02-03 | 2013-02-03 ([RU 2013 341](https://fedlex.data.admin.ch/eli/oc/2013/59)) |
