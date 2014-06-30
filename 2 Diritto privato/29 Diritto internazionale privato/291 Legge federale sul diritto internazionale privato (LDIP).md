@@ -3,8 +3,8 @@ sr: "291"
 title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20130701/it"
-version_date: "2013-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20140701/it"
+version_date: "2014-07-01"
 type: "Legge federale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LDIP)
 
-del 18 dicembre 1987 (Stato 1° luglio 2013)
+del 18 dicembre 1987 (Stato 1° luglio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -687,9 +687,11 @@ Se i coniugi non sono domiciliati in Svizzera ed uno di loro è cittadino svizze
 
 #### Art. 63 <a id="art-63"></a>
 
-<sup>1</sup> I tribunali svizzeri competenti per le azioni di divorzio o separazione sono competenti anche a regolare gli effetti accessori.
+<sup>1</sup> I tribunali svizzeri competenti per le azioni di divorzio o separazione sono competenti anche a regolare gli effetti accessori. Sono fatte salve le disposizioni della presente legge concernenti la protezione dei minori (art. 85).[^art_63-1]
 
 <sup>2</sup> Gli effetti accessori del divorzio o della separazione sono regolati dal diritto applicabile al divorzio o alla separazione. Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 37 a 40), l’obbligo di mantenimento dei coniugi (art. 49), il regime dei beni (art. 52 a 57), gli effetti della filiazione (art. 82 e 83) e la protezione dei minori (art. 85).
+
+[^art_63-1]: Nuovo testo giusta il n. 3 dell’all. alla LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025). 
 
 ### V. Completamento o modificazione di una decisione
 
@@ -711,9 +713,9 @@ Se i coniugi non sono domiciliati in Svizzera ed uno di loro è cittadino svizze
 - b. il coniuge convenuto ha accettato incondizionatamente la competenza del tribunale straniero o
 - c. il coniuge convenuto è d’accordo con il riconoscimento della decisione in Svizzera.
 
-## Capitolo 3a:[^capitolo_3a_28_unione_domestica_registra-1] Unione domestica registrata
+## Capitolo 3a:[^capitolo_3a_29_unione_domestica_registra-1] Unione domestica registrata
 
-[^capitolo_3a_28_unione_domestica_registra-1]: Introdotto dal n. 17 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165). 
+[^capitolo_3a_29_unione_domestica_registra-1]: Introdotto dal n. 17 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165). 
 
 ### I. Applicazione del capitolo 3
 
@@ -897,8 +899,6 @@ I tribunali svizzeri competenti giusta gli articoli 79 e 80 decidono parimente s
 
 <sup>3</sup> Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 33 e 37 a 40), la protezione dei minori (art. 85) e il diritto successorio (art. 90 a 95).
 
-#### 2. Obbligo di mantenimento
-
 ##### Art. 83 <a id="art-83"></a>
 
 <sup>1</sup> L’obbligo di mantenimento tra genitori e figlio è regolato dalla convenzione dell’Aia del 2 ottobre 1973[^art_83-1] sulla legge applicabile alle obbligazioni alimentari.
@@ -927,11 +927,12 @@ I tribunali svizzeri competenti giusta gli articoli 79 e 80 decidono parimente s
 
 <sup>3</sup> I tribunali o le autorità svizzeri sono inoltre competenti se lo esige la protezione di una persona o dei suoi beni.
 
-<sup>4</sup> I provvedimenti adottati in uno Stato che non è parte alle Convenzioni menzionate nei capoversi 1 e 2 sono riconosciuti se sono stati adottati o riconosciuti nello Stato di dimora abituale del minore o dell’adulto.
+<sup>4</sup> I provvedimenti adottati in uno Stato che non è parte alle Convenzioni menzionate nei capoversi 1 e 2 sono riconosciuti se sono stati adottati o sono riconosciuti nello Stato di dimora abituale del minore o dell’adulto.[^art_85-4]
 
 [^art_85-1]: Nuovo testo giusta l’art. 15 della LF del 21 dic. 2007 sul rapimento internazionale dei minori e sulle Conv. dell’Aia sulla protezione dei minori e degli adulti, in vigore dal 1° lug. 2009 (RU 2009 3078; FF 2007 2369). 
 [^art_85-2]: RS 0.211.231.011 
 [^art_85-3]: RS 0.211.232.1 
+[^art_85-4]: Nuovo testo giusta il n. 3 dell’all. alla LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025). 
 
 ## Capitolo 6: Diritto successorio
 
@@ -1147,17 +1148,16 @@ Sono fatte salve le disposizioni di altre leggi federali in materia di diritti r
 
 <sup>1</sup> Le decisioni straniere concernenti diritti reali su fondi sono riconosciute in Svizzera se sono state pronunciate o vengano riconosciute nello Stato di situazione dei fondi.
 
-<sup>2</sup> Le decisioni straniere concernenti diritti reali su cose mobili sono riconosciute in Svizzera se pronunciate:
+<sup>2</sup> Le decisioni straniere concernenti diritti reali su cose mobili sono riconosciute in Svizzera se pronunciate: a. nello Stato di domicilio del convenuto;
 
-- a. nello Stato di domicilio del convenuto;
 - b. nello Stato di situazione della cosa, sempreché il convenuto vi dimori abitualmente.
 - c.[^art_108-1] …
 
 [^art_108-1]: Abrogata dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario, con effetto dal 1° gen. 2010 (RU 2009 6579; FF 2006 8533). 
 
-## Capitolo 7a:[^capitolo_7a_40-1]
+## Capitolo 7a:[^capitolo_7a_42-1]
 
-[^capitolo_7a_40-1]: Introdotto dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario, in vigore dal 1° gen. 2010 (RU 2009 6579; FF 2006 8533). 
+[^capitolo_7a_42-1]: Introdotto dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario, in vigore dal 1° gen. 2010 (RU 2009 6579; FF 2006 8533). 
 
 ## Strumenti finanziari detenuti presso un intermediario
 
@@ -1225,8 +1225,7 @@ Le decisioni straniere in materia di strumenti finanziari detenuti presso un int
 
 <sup>1</sup> Le decisioni straniere in materia di diritti immateriali sono riconosciute in Svizzera se pronunciate:
 
-- a. nello Stato di domicilio del convenuto; o
-- b. nel luogo dell’atto o dell’evento, sempre che il convenuto non fosse domiciliato in Svizzera.[^art_111-1]
+- a. nello Stato di domicilio del convenuto; o b. nel luogo dell’atto o dell’evento, sempre che il convenuto non fosse domiciliato in Svizzera.[^art_111-1]
 
 <sup>2</sup> Le decisioni straniere concernenti la validità o l’iscrizione di diritti immateriali sono riconosciute soltanto se sono state pronunciate o vengano riconosciute nello Stato per il quale è chiesta la protezione.
 
@@ -1419,7 +1418,12 @@ Per le azioni derivanti da indebito arricchimento sono competenti i tribunali sv
 
 ### Art. 129 <a id="art-129"></a>
 
-nell’articolo 129 oppure i tribunali svizzeri del luogo nel quale la collezione di dati è gestita o utilizzata.[^art_129-1]
+<sup>2</sup> Se questo luogo non può essere determinato, sono competenti:
+
+- a. in caso di responsabilità dell’esercente dell’impianto nucleare, i tribunali svizzeri del luogo di situazione dell’impianto;
+- b. in caso di responsabilità del titolare del permesso di trasporto, i tribunali svizzeri del domicilio, anche elettivo, di costui.
+
+<sup>3</sup> Per le azioni intese a dare esecuzione al diritto d’accesso contro il titolare di una collezione di dati sono competenti i tribunali menzionati nell’articolo 129 oppure i tribunali svizzeri del luogo nel quale la collezione di dati è gestita o utilizzata.[^art_129-1]
 
 [^art_129-1]: Introdotto dal n. 3 dell’all. della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RU 1993 1945; FF 1988 II 353). 
 
@@ -1463,8 +1467,9 @@ Le pretese derivanti da incidenti della circolazione stradale sono regolate dall
 
 ###### Art. 135 <a id="art-135"></a>
 
-<sup>1</sup> Le pretese derivanti da vizi o da una descrizione viziata di un prodotto sono regolate, a scelta del danneggiato: a. dal diritto dello Stato della stabile organizzazione o, in mancanza di stabile organizzazione, della dimora abituale del danneggiatore o
+<sup>1</sup> Le pretese derivanti da vizi o da una descrizione viziata di un prodotto sono regolate, a scelta del danneggiato:
 
+- a. dal diritto dello Stato della stabile organizzazione o, in mancanza di stabile organizzazione, della dimora abituale del danneggiatore o
 - b. dal diritto dello Stato in cui il prodotto è stato acquistato, sempreché il danneggiatore non provi che il prodotto vi è stato messo in commercio senza il suo consenso.
 
 <sup>2</sup> Le pretese derivanti da vizi o da una descrizione viziata di un prodotto, se regolate da un diritto straniero, possono essere soddisfatte in Svizzera soltanto nella misura prevista in simili casi dal diritto svizzero.
@@ -1535,7 +1540,7 @@ Il danneggiato può far valere direttamente la sua pretesa contro l’assicurato
 
 ### I. Pluralità di debitori
 
-#### 1. Pretese contro
+#### 1. Pretese contro più debitori
 
 ##### Art. 143 <a id="art-143"></a>
 
@@ -1607,16 +1612,15 @@ Se il creditore ha pretese contro più debitori, le conseguenze giuridiche sotto
 
 - a.[^art_149-1] concerne una prestazione contrattuale, è stata pronunciata nello Stato di adempimento della prestazione caratteristica e il convenuto non era domiciliato in Svizzera;
 - b. concerne pretese derivanti da contratti con consumatori, è stata pronunciata nel domicilio o nella dimora abituale del consumatore e sono adempiute le condizioni di cui all’articolo 120 capoverso 1;
-- c. concerne pretese derivanti da un contratto di lavoro, è stata pronunciata nel luogo di lavoro o dell’azienda e il lavoratore non era domiciliato in Svizzera;
-- d. concerne pretese derivanti dall’esercizio di una stabile organizzazione ed è stata pronunciata nella sede della medesima;
+- c. concerne pretese derivanti da un contratto di lavoro, è stata pronunciata nel luogo di lavoro o dell’azienda e il lavoratore non era domiciliato in Svizzera; d. concerne pretese derivanti dall’esercizio di una stabile organizzazione ed è stata pronunciata nella sede della medesima;
 - e. concerne pretese derivanti da indebito arricchimento, è stata pronunciata nel luogo di commissione o di effetto dell’atto e il convenuto non era domiciliato in Svizzera o
 - f. concerne pretese derivanti da atto illecito, è stata pronunciata nel luogo di commissione o di effetto dell’atto e il convenuto non era domiciliato in Svizzera.
 
 [^art_149-1]: Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
 
-## Capitolo 9a:[^capitolo_9a_57_trust-1] Trust
+## Capitolo 9a:[^capitolo_9a_59_trust-1] Trust
 
-[^capitolo_9a_57_trust-1]: Introdotto dall’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore dal 1° lug. 2007 (RU 2007 2849; FF 2006 517). 
+[^capitolo_9a_59_trust-1]: Introdotto dall’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore dal 1° lug. 2007 (RU 2007 2849; FF 2006 517). 
 
 ### I. Definizione
 
@@ -1748,7 +1752,7 @@ Fatti salvi gli articoli 156 a 161, il diritto applicabile alla società determi
 
 ### IV. Collegamenti speciali
 
-#### 1. Pretese derivanti dall’emissione pubblica di titoli di partecipazione e di prestiti
+#### 1. Pretese derivanti dall’emissione
 
 ##### Art. 156 <a id="art-156"></a>
 
@@ -1829,7 +1833,7 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 #### 3. Fusione
 
-##### a. Fusione con una società svizzera
+##### a. Fusione con una società
 
 ###### Art. 163a[^art_163a-1] <a id="art-163a"></a>
 
@@ -1867,7 +1871,7 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 [^art_163c-1]: Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
 
-#### 4. Scissione e trasferimento di patrimonio
+#### 4. Scissione e trasferimento
 
 ##### Art. 163d[^art_163d-1] <a id="art-163d"></a>
 
@@ -2023,7 +2027,7 @@ L’azione revocatoria è regolata dagli articoli 285 a 292 della legge federale
 
 <sup>3</sup> Per il riconoscimento della graduatoria straniera è competente il tribunale svizzero che ha riconosciuto il decreto straniero di fallimento. Il tribunale esamina in particolare se tale graduatoria tenga adeguatamente conto dei crediti di persone domiciliate in Svizzera. Questi creditori devono essere sentiti.
 
-##### b. Negato riconoscimento della graduatoria straniera
+##### b. Negato riconoscimento della
 
 ###### Art. 174 <a id="art-174"></a>
 
@@ -2138,7 +2142,7 @@ Il procedimento arbitrale è pendente appena una parte adisca l’arbitro o gli 
 
 <sup>2</sup> Se per l’esecuzione della procedura probatoria è necessaria l’assistenza delle autorità giudiziarie dello Stato, il tribunale arbitrale o, con il suo consenso, una parte può chiedere la collaborazione del giudice del luogo di sede del tribunale arbitrale; questo giudice applica il suo proprio diritto.
 
-#### 4. Ulteriore collaborazione del giudice
+#### 4. Ulteriore collaborazione
 
 ##### Art. 185 <a id="art-185"></a>
 
@@ -2327,7 +2331,7 @@ riconoscendo che l’«approccio del paese dell’intermediario di pertinenza» 
 
 hanno deciso di stipulare una convenzione a tal fine e hanno convenuto le disposizioni seguenti:
 
-[^convenzione-1]: Art. 1 cpv. 1 del DF del 3 ott. 2008 (RU 2009 6579)
+[^convenzione-1]: Art. 1 cpv. 1 del DF del 3 ott. 2008 (RU 2009 6579).
 
 ## Capo I: Definizioni e campo di applicazione
 
@@ -2609,12 +2613,12 @@ Fatto all’Aia, il 5 luglio 2006, in francese e in inglese, entrambi i testi fa
 
 <sup>1</sup> Per i danni causati da un impianto nucleare o dal trasporto di materiale nucleare sono competenti i tribunali svizzeri del luogo in cui si è prodotto l’evento dannoso. 
 
-<sup>2</sup> Se questo luogo non può essere determinato, sono competenti: a. in caso di responsabilità dell’esercente dell’impianto nucleare, i tribunali svizzeri del luogo di situazione dell’impianto; b. in caso di responsabilità del titolare del permesso di trasporto, i tribunali svizzeri del domicilio, anche elettivo, di costui. 
+<sup>2</sup> …54 Art. 130 2. In particolare 
 
-<sup>3</sup> Per le azioni intese a dare esecuzione al diritto d’accesso contro il titolare di una collezione di dati sono competenti i tribunali menzionati 
+<sup>54</sup> Abrogato dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), con effetto dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
 
-Data dell’entrata in vigore: 1° gennaio 198998
+Data dell’entrata in vigore: 1° gennaio 1989100
 
-<sup>98</sup> DCF del 27 ott. 1988. 
+<sup>100</sup> DCF del 27 ott. 1988. 
 
-<sup>105</sup> Le mod. possono essere consultate alla RU 1988 1776.
+<sup>107</sup> Le mod. possono essere consultate alla RU 1988 1776.
