@@ -3,8 +3,8 @@ sr: "241"
 title: "Legge federale del 19 dicembre 1986 contro la concorrenza sleale (LCSl)"
 short: "LCSl"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20130101/it"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20140701/it"
+version_date: "2014-07-01"
 type: "Legge federale"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LCSl)
 
-del 19 dicembre 1986 (Stato 1° gennaio 2013)
+del 19 dicembre 1986 (Stato 1° luglio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -66,7 +66,9 @@ k.[^art_3-2] omette, in pubblici annunci concernenti il credito al consumo, di d
 
 l.[^art_3-3] omette, in pubblici annunci concernenti il credito al consumo volto a finanziare beni o servizi, di designare inequivocabilmente la propria ditta o di indicare chiaramente il prezzo in contanti, il prezzo previsto dal contratto di credito e il tasso annuo effettivo;
 
-m.[^art_3-4] offre o conclude, nell’ambito di un’attività d’affari, un contratto di credito al consumo o una vendita a rate anticipate, utilizzando moduli contrattuali che contengono indicazioni incomplete o inesatte sull’oggetto del contratto, il prezzo, le condizioni di pagamento, la durata del contratto, il diritto di revoca o di disdetta del cliente o sul diritto di costui al pagamento anticipato del debito residuo; n.[^art_3-5] omette, in pubblici annunci concernenti un credito al consumo (lett. k) o un credito al consumo volto a finanziare beni e servizi (lett. l), di segnalare che la concessione del credito al consumo è vietata se causa un eccessivo indebitamento del consumatore;
+m.[^art_3-4] offre o conclude, nell’ambito di un’attività d’affari, un contratto di credito al consumo utilizzando moduli contrattuali che contengono indicazioni incomplete o inesatte sull’oggetto del contratto, il prezzo, le condizioni di pagamento, la durata del contratto, il diritto di revoca o di disdetta del cliente o sul diritto di costui al pagamento anticipato del debito residuo;
+
+n.[^art_3-5] omette, in pubblici annunci concernenti un credito al consumo (lett. k) o un credito al consumo volto a finanziare beni e servizi (lett. l), di segnalare che la concessione del credito al consumo è vietata se causa un eccessivo indebitamento del consumatore;
 
 o.[^art_3-6] trasmette o fa trasmettere mediante telecomunicazione pubblicità di massa che non ha relazione diretta con un contenuto richiesto e omette di chiedere preliminarmente il consenso dei clienti, di menzionare correttamente il mittente o di indicare la possibilità di opporvisi in modo agevole e gratuito; chi, nell’ambito della vendita di merci, opere o prestazioni, ottiene le coordinate dei propri clienti indicando loro che hanno la possibilità di opporsi all’invio di pubblicità di massa mediante telecomunicazione non agisce in modo sleale se trasmette loro, senza il loro consenso, pubblicità di massa per merci, opere e prestazioni proprie analoghe;
 
@@ -95,7 +97,7 @@ s.[^art_3-10] offre merci, opere o prestazioni mediante commercio elettronico, o
 [^art_3-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° nov. 1995 (RU 1995 4086; FF 1994 III 403). 
 [^art_3-2]: Nuovo testo giusta il n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697). 
 [^art_3-3]: Nuovo testo giusta il n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697). 
-[^art_3-4]: Nuovo testo giusta il n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697). 
+[^art_3-4]: Nuovo testo giusta il n. II della LF del 13 dic. 2013 (Abrogazione delle disposizioni concernenti il contratto di vendita a rate anticipate), in vigore dal 1° lug. 2014 (RU 2014 869; FF 2013 3959 5017). 
 [^art_3-5]: Introdotta dal n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697). 
 [^art_3-6]: Introdotta dal n. 1 dell’all. alla LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883). 
 [^art_3-7]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
@@ -111,12 +113,12 @@ s.[^art_3-10] offre merci, opere o prestazioni mediante commercio elettronico, o
 Agisce in modo sleale, segnatamente, chiunque:
 
 - a. incita il cliente a rescindere un contratto per stipularne uno con lui;
-- b. …[^art_4-1]
+- b.[^art_4-1] …
 - c. induce lavoratori, mandatari o altri ausiliari a rivelare o a spiare segreti di fabbrica o d’affari del loro datore di lavoro o del loro mandante;
-- d.[^art_4-2] incita il compratore o creditato che ha concluso una vendita a rate anticipate o un contratto di credito al consumo, a revocare il contratto oppure il compratore che ha concluso una vendita a rate anticipate, a disdirla, per stipulare il contratto con lui.
+- d.[^art_4-2] incita il consumatore che ha concluso un contratto di credito al consumo a revocare il contratto, per stipularne uno con lui.
 
 [^art_4-1]: Abrogata dal n. 1 dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, con effetto dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189).  
-[^art_4-2]: Nuovo testo giusta il n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697). 
+[^art_4-2]: Nuovo testo giusta il n. II della LF del 13 dic. 2013 (Abrogazione delle disposizioni concernenti il contratto di vendita a rate anticipate), in vigore dal 1° lug. 2014 (RU 2014 869; FF 2013 3959 5017). 
 
 ### Art. 4a[^art_4a-1] <a id="art-4a"></a>
 
@@ -182,13 +184,13 @@ Legittimazione attiva di clienti e di organizzazioni, nonché della Confederazio
 
 <sup>2</sup> Le azioni previste nell’articolo 9 capoversi 1 e 2 possono inoltre essere proposte da:[^art_10-2]
 
-- a. associazioni professionali ed economiche autorizzate dai loro statuti a difendere gli interessi economici dei loro membri; b. organizzazioni d’importanza nazionale o regionale che per statuto si dedicano alla protezione dei consumatori.
-- c. …[^art_10-3]
+- a. associazioni professionali ed economiche autorizzate dai loro statuti a difendere gli interessi economici dei loro membri;
+- b. organizzazioni d’importanza nazionale o regionale che per statuto si dedicano alla protezione dei consumatori.
+- c.[^art_10-3] …
 
 <sup>3</sup> Le azioni previste nell’articolo 9 capoversi 1 e 2 possono essere proposte anche dalla Confederazione, se essa ritiene necessario tutelare l’interesse pubblico, segnatamente se:
 
-- a. è minacciata o lesa la reputazione della Svizzera all’estero e le persone colpite nei loro interessi economici risiedono all’estero; o
-- b. sono minacciati o lesi gli interessi di molte persone, di un gruppo di soggetti appartenenti a un determinato settore economico oppure altri interessi collettivi.[^art_10-4]
+- a. è minacciata o lesa la reputazione della Svizzera all’estero e le persone colpite nei loro interessi economici risiedono all’estero; o b. sono minacciati o lesi gli interessi di molte persone, di un gruppo di soggetti appartenenti a un determinato settore economico oppure altri interessi collettivi.[^art_10-4]
 
 <sup>4</sup> Qualora sia necessario per tutelare l’interesse pubblico, il Consiglio federale può informare l’opinione pubblica sui comportamenti sleali di determinate ditte citandole per nome. Quando l’interesse pubblico non sussiste più, le informazioni pubblicate sono cancellate.[^art_10-5]
 
@@ -259,15 +261,15 @@ Se nella pubblicità sono menzionati prezzi o riduzioni di prezzo, la loro indic
 È vietato, usando procedimenti che possono indurre in errore:
 
 - a. indicare prezzi;
-- b. annunciare riduzioni di prezzo; o c. menzionare altri prezzi oltre a quelli pagabili effettivamente.
+- b. annunciare riduzioni di prezzo; o
+- c. menzionare altri prezzi oltre a quelli pagabili effettivamente.
 
 ### Art. 19 Obbligo d’informare <a id="art-19"></a>
 
 <sup>1</sup> Gli organi competenti dei Cantoni possono chiedere informazioni e esigere documenti in quanto necessario per l’accertamento dei fatti.
 
-<sup>2</sup> Sottostanno all’obbligo d’informare:
+<sup>2</sup> Sottostanno all’obbligo d’informare: a.[^art_19-1] le persone e le ditte che offrono in vendita merci al consumatore o le producono, ne fanno commercio o le acquistano;
 
-- a.[^art_19-1] le persone e le ditte che offrono in vendita merci al consumatore o le producono, ne fanno commercio o le acquistano;
 - b. le persone e le ditte che offrono servizi, li forniscono, li procurano o ne fanno uso;
 - c. le organizzazioni dell’economia;
 - d. le organizzazioni d’importanza nazionale o regionale che per statuto si dedicano alla protezione dei consumatori.
@@ -335,8 +337,7 @@ Concorrenza sleale
 
 <sup>1</sup> Chiunque, intenzionalmente:[^art_24-1]
 
-- a.[^art_24-2] viola l’obbligo di indicare i prezzi (art. 16) o il prezzo unitario (art. 16a);
-- b. contravviene alle prescrizioni sull’indicazione dei prezzi nella pubblicità (art. 17);
+- a.[^art_24-2] viola l’obbligo di indicare i prezzi (art. 16) o il prezzo unitario (art. 16a); b. contravviene alle prescrizioni sull’indicazione dei prezzi nella pubblicità (art. 17);
 - c. indica prezzi in modo fallace (art. 18);
 - d. disattende l’obbligo di informare in materia d’indicazione dei prezzi (art. 19);
 - e.[^art_24-3] contravviene alle disposizioni esecutive del Consiglio federale in merito all’indicazione dei prezzi e all’indicazione del prezzo unitario (art. 16, 16a e 20),
