@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 117](https://img.shields.io/badge/Atti-117-A3261F)
+![Atti: 118](https://img.shields.io/badge/Atti-118-A3261F)
 
 ## Atti
 
@@ -40,6 +40,7 @@
 | [0.946.292.491](0.946.292.491%20Accordo%20commerciale%20con%20la%20Repubblica%20popolare%20di%20Cina%20%281974%29.md) | Accordo commerciale del 20 dicembre 1974 tra la Confederazione Svizzera e la Repubblica popolare di Cina |  | 1975-04-30 | 1975-04-30 ([RU 1975 1202](https://fedlex.data.admin.ch/eli/oc/1975/1202_1202_1202)) |
 | [0.946.292.492](0.946.292.492%20Accordo%20di%20libero%20scambio%20con%20la%20Repubblica%20popolare%20Cinese%20%28con%20all.%20e%20Prot.%20d%27intesa%29.md) | Accordo di libero scambio del 6 luglio 2013 tra la Confederazione Svizzera e la Repubblica popolare Cinese (con all. e Prot. d'intesa) |  | 2014-07-01 | 2014-07-01 ([RU 2014 1315](https://fedlex.data.admin.ch/eli/oc/2014/277)) |
 | [0.946.292.492.2](0.946.292.492.2%20Accordo%20sulla%20cooperazione%20in%20materia%20di%20misure%20sanitarie%20e%20fitosanitarie%20tra%20l%27Ufficio%20federale%E2%80%A6%20%282013%29.md) | Accordo del 5 luglio 2013 sulla cooperazione in materia di misure sanitarie e fitosanitarie tra l'Ufficio federale di veterinaria (UFV) della Confederazione Svizzera e l'Amministrazione generale per il controllo della qualità, le ispezioni e la quarantena (AQSIQ) della Repubblica popolare Cinese |  | 2014-07-01 | 2014-07-01 ([RU 2014 2023](https://fedlex.data.admin.ch/eli/oc/2014/348)) |
+| [0.946.292.492.3](0.946.292.492.3%20Accordo%20sul%20riconoscimento%20reciproco%20dei%20risultati%20delle%20prove%20di%20strumenti%20di%20misurazione%E2%80%A6%20%28con%20all.%29.md) | Accordo del 5 luglio 2013 sul riconoscimento reciproco dei risultati delle prove di strumenti di misurazione tra l'Istituto federale di metrologia (METAS) della Confederazione Svizzera e l'Amministrazione generale per il controllo della qualità, le ispezioni e la quarantena (AQSIQ) della Repubblica popolare Cinese (con all.) |  | 2014-07-01 | 2014-07-01 ([RU 2014 2027](https://fedlex.data.admin.ch/eli/oc/2014/349)) |
 | [0.946.292.721](0.946.292.721%20Accordo%20concernente%20il%20commercio%2C%20la%20protezione%20degli%20investimenti%20e%20la%20cooperazione%20tecnica%20con%E2%80%A6%20%281962%29.md) | Accordo del 18 ottobre 1962 concernente il commercio, la protezione degli investimenti e la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica del Congo-Brazzaville |  | 1964-07-11 | 1964-08-06 ([RU 1964 639](https://fedlex.data.admin.ch/eli/oc/1964/633_633_639)) |
 | [0.946.292.891](0.946.292.891%20Accordo%20concernente%20il%20commercio%2C%20la%20protezione%20degli%20investimenti%20e%20la%20cooperazione%20tecnica%20con%E2%80%A6%20%281962%29.md) | Accordo del 26 giugno 1962 concernente il commercio, la protezione degli investimenti e la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica di Costa d'Avorio |  | 1962-12-18 | 1962-12-18 ([RU 1963 280](https://fedlex.data.admin.ch/eli/oc/1963/270_266_280)) |
 | [0.946.292.941](0.946.292.941%20Accordo%20commerciale%20con%20la%20Repubblica%20di%20Cuba%20%281954%29.md) | Accordo commerciale del 30 marzo 1954 tra la Confederazione Svizzera e la Repubblica di Cuba |  | 1954-04-14 | 2014-01-01 ([RU 2014 4069](https://fedlex.data.admin.ch/eli/oc/2014/683)) |
