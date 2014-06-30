@@ -3,8 +3,8 @@ sr: "272"
 title: "Codice di diritto processuale civile svizzero del 19 dicembre 2008 (Codice di procedura civile, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20130501/it"
-version_date: "2013-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20140701/it"
+version_date: "2014-07-01"
 type: "Legge federale"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Codice di procedura civile, CPC)
 
-del 19 dicembre 2008 (Stato 1° maggio 2013)
+del 19 dicembre 2008 (Stato 1° luglio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -558,7 +558,7 @@ Ha capacità di essere parte chi gode dei diritti civili o è legittimato ad ess
 
 <sup>2</sup> Il giudice avvisa l’autorità di protezione degli adulti e quella di protezione dei minori se reputa che si debbano adottare misure protettive.[^art_69-1]
 
-[^art_69-1]: Nuovo testo giusta il n. 3 dell’all. 2 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
+[^art_69-1]: Nuovo testo giusta il n. 3 dell’all. 2 della LF del 19 dic. 2008, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
 
 ## Capitolo 3: Litisconsorzio
 
@@ -1325,7 +1325,7 @@ Se una parte si rifiuta indebitamente di cooperare, il giudice ne tiene conto ne
 
 <sup>3</sup> I fratellastri e sorellastre sono equiparati ai fratelli e sorelle.
 
-[^art_165-1]: Nuovo testo giusta il n. 3 dell’all. 2 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
+[^art_165-1]: Nuovo testo giusta il n. 3 dell’all. 2 della LF del 19 dic. 2008, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
 
 ### Art. 166 Diritto relativo di rifiuto <a id="art-166"></a>
 
@@ -2065,7 +2065,7 @@ La causa è parimenti stralciata dal ruolo se il procedimento termina per altri 
 
 La procedura sommaria è applicabile:
 
-- a. nei casi stabiliti dalle legge;
+- a. nei casi stabiliti dalla legge;
 - b. alla tutela giurisdizionale nei casi manifesti;
 - c. per i divieti giudiziali;
 - d. per i provvedimenti cautelari;
@@ -2094,8 +2094,8 @@ La procedura sommaria si applica segnatamente nelle seguenti questioni:
 - 10.[^art_249-4] annullamento di cartelle ipotecarie (art. 856 e 865 CC),
 - 11. annotazione di restrizioni della facoltà di disporre e iscrizioni provvisorie, se contenziose (art. 960 cpv. 1 n. 1, 961 cpv. 1 n. 1 e 966 cpv. 2 CC).
 
-[^art_249-1]: Nuovo testo giusta il n. 3 dell’all. 2 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
-[^art_249-2]: Abrogata dal n. 3 dell’all. 2 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
+[^art_249-1]: Nuovo testo giusta il n. 3 dell’all. 2 della LF del 19 dic. 2008, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
+[^art_249-2]: Abrogata dal n. 3 dell’all. 2 della LF del 19 dic. 2008, con effetto dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
 [^art_249-3]: Nuovo testo giusta il n. II 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845). 
 [^art_249-4]: Nuovo testo giusta il n. II 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845). 
 
@@ -2127,7 +2127,7 @@ c. diritto societario: 1. revoca provvisoria della facoltà di rappresentanza (a
 - 3. nomina, revoca e sostituzione di liquidatori (art. 583 cpv. 2, 619, 740, 741, 770, 826 cpv. 2 e 913 CO),
 - 4. vendita in blocco e modalità di vendita di immobili (art. 585 cpv. 3 e 619 CO),
 - 5. designazione di un perito per l’esame del conto dei profitti e delle perdite e del bilancio di una società in accomandita (art. 600 cpv. 3 CO),
-- 6. fissazione del termine in caso di numero insufficiente di membri o mancanza di organi (art. 731b, 819 e 908 CO), 7. fornitura di ragguagli ad azionisti e creditori di una società anonima, a soci di una società a garanzia limitata e a soci di una società cooperativa (art. 697 cpv. 4, 697h cpv. 2, 802 cpv. 4 e 857 cpv. 3 CO),
+- 6. fissazione del termine in caso di numero insufficiente di membri o mancanza di organi (art. 731b, 819 e 908 CO), 7. fornitura di ragguagli ad azionisti e creditori di una società anonima, a soci di una società a garanzia limitata e a soci di una società cooperativa (art. 697 cpv. 4, 697h cpv. 2[^art_250-3], 802 cpv. 4 e 857 cpv. 3 CO),
 - 8. verifica speciale della società anonima (art. 697a–697g CO),
 - 9. convocazione dell’assemblea generale di una società anonima o di una società cooperativa, iscrizione di un oggetto all’ordine del giorno e convocazione dell’assemblea dei soci di una società a garanzia limitata (art. 699 cpv. 4, 805 cpv. 5 n. 2 e 881 cpv. 3 CO),
 - 10. designazione di un rappresentante della società in caso di contestazione delle deliberazioni assembleari da parte dell’amministrazione (art. 706a cpv. 2, 808c e 891 cpv. 1 CO),
@@ -2141,6 +2141,7 @@ c. diritto societario: 1. revoca provvisoria della facoltà di rappresentanza (a
 
 [^art_250-1]: RS 220 
 [^art_250-2]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10). 
+[^art_250-3]: Questo art. è abrogato. Vedi ora: art. 958e cpv. 2 CO. 
 
 ### Art. 251 Legge federale dell’11 aprile 1889 sulla esecuzione e sul fallimento <a id="art-251"></a>
 
@@ -2551,21 +2552,25 @@ Principio inquisitorio e non vincolatività delle conclusioni delle parti
 
 <sup>2</sup> Il giudice esamina se occorra disporre una rappresentanza in particolare nei seguenti casi:
 
-- a. i genitori propongono conclusioni differenti in merito all’attribuzione della custodia o dell’autorità parentali o in merito a questioni importanti concernenti le relazioni personali; b.[^art_299-1] l’autorità di protezione dei minori o un genitore la chiede;
-- c. l’audizione dei genitori o del figlio oppure altri motivi: 1. fanno sorgere notevoli dubbi sull’adeguatezza delle conclusioni comuni dei genitori circa l’attribuzione della custodia o dell’autorità parentali o circa le relazioni personali, oppure
+- a.[^art_299-1] i genitori propongono conclusioni differenti in merito all’attribuzione della custodia o dell’autorità parentali o in merito a questioni importanti concernenti le relazioni personali; b.[^art_299-2] l’autorità di protezione dei minori o un genitore la chiede;
+- c. l’audizione dei genitori o del figlio oppure altri motivi: 1.[^art_299-3] fanno sorgere notevoli dubbi sull’adeguatezza delle conclusioni comuni dei genitori circa l’attribuzione della custodia o dell’autorità parentali o circa le relazioni personali, oppure
 - 2. inducono a prospettare misure di protezione del figlio.
 
 <sup>3</sup> La rappresentanza è ordinata in ogni caso se il figlio capace di discernimento la chiede. Il figlio può interporre reclamo contro il diniego di istituirla.
 
-[^art_299-1]: Nuovo testo giusta il n. 3 dell’all. 2 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
+[^art_299-1]: La modifica del 21 giu. 2013, in vigore dal 1° lug. 2014, concerne soltanto il testo francese (RU 2013 357). 
+[^art_299-2]: Nuovo testo giusta il n. 3 dell’all. 2 della LF del 19 dic. 2008, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
+[^art_299-3]: La modifica del 21 giu. 2013, in vigore dal 1° lug. 2014, concerne soltanto il testo francese (RU 2013 357). 
 
 ### Art. 300 Competenze del curatore <a id="art-300"></a>
 
 Il curatore del figlio può proporre conclusioni e presentare impugnazioni ove si tratti delle seguenti questioni:
 
-- a. attribuzione della custodia o dell’autorità parentali;
+- a.[^art_300-1] attribuzione della custodia o dell’autorità parentali;
 - b. questioni importanti inerenti alle relazioni personali;
 - c. misure di protezione del figlio.
+
+[^art_300-1]: La modifica del 21 giu. 2013, in vigore dal 1° lug. 2014, concerne soltanto il testo francese (RU 2013 357). 
 
 ### Art. 301 Comunicazione della decisione <a id="art-301"></a>
 
@@ -2573,7 +2578,9 @@ La decisione è comunicata:
 
 - a. ai genitori;
 - b. al figlio, se ha già compiuto i 14 anni;
-- c. all’eventuale curatore, per quanto si tratti dell’attribuzione della custodia o dell’autorità parentali, di questioni importanti inerenti alle relazioni personali o di misure di protezione del figlio.
+- c.[^art_301-1] all’eventuale curatore, per quanto si tratti dell’attribuzione della custodia o dell’autorità parentali, di questioni importanti inerenti alle relazioni personali o di misure di protezione del figlio.
+
+[^art_301-1]: La modifica del 21 giu. 2013, in vigore dal 1° lug. 2014, concerne soltanto il testo francese (RU 2013 357). 
 
 ## Capitolo 3: Pratiche della procedura sommaria
 
@@ -2613,7 +2620,8 @@ Il giudice competente per l’azione decide anche sul deposito, sul pagamento pr
 
 La procedura sommaria è applicabile per:
 
-- a. la determinazione dei contributi pecuniari per il mantenimento e l’ordine ai debitori di un partner di fare i loro pagamenti all’altro (art. 13 cpv. 2 e 3 della legge del 18 giu. 2004[^art_305-1] sull’unione domestica registrata, LUD); b. l’autorizzazione a un partner a disporre dell’abitazione comune (art. 14 cpv. 2 LUD);
+- a. la determinazione dei contributi pecuniari per il mantenimento e l’ordine ai debitori di un partner di fare i loro pagamenti all’altro (art. 13 cpv. 2 e 3 della legge del 18 giu. 2004[^art_305-1] sull’unione domestica registrata, LUD);
+- b. l’autorizzazione a un partner a disporre dell’abitazione comune (art. 14 cpv. 2 LUD);
 - c. l’estensione o la privazione del potere di un partner di rappresentare l’unione domestica (art. 15 cpv. 2 lett. a e 4 LUD);
 - d. l’obbligo d’informazione dei partner sui rispettivi redditi, sostanza e debiti (art. 16 cpv. 2 LUD);
 - e. la determinazione, l’adeguamento o la soppressione dei contributi pecuniari e le misure riguardanti l’abitazione e le suppellettili domestiche (art. 17 cpv. 2 e 4 LUD);
@@ -2755,8 +2763,7 @@ Con l’appello possono essere censurati:
 Sono impugnabili mediante reclamo:
 
 - a. le decisioni inappellabili di prima istanza finali, incidentali e in materia di provvedimenti cautelari;
-- b. altre decisioni e disposizioni ordinatorie processuali di prima istanza: 1. nei casi stabiliti dalla legge,
-- 2. quando vi è il rischio di un pregiudizio difficilmente riparabile;
+- b. altre decisioni e disposizioni ordinatorie processuali di prima istanza: 1. nei casi stabiliti dalla legge, 2. quando vi è il rischio di un pregiudizio difficilmente riparabile;
 - c. i casi di ritardata giustizia.
 
 ### Art. 320 Motivi di reclamo <a id="art-320"></a>
@@ -2835,16 +2842,16 @@ Dichiarazione di esecutività secondo la Convenzione di Lugano
 
 ### Art. 328 Motivi di revisione <a id="art-328"></a>
 
-<sup>1</sup> Una parte può chiedere al giudice che ha statuito sulla causa in ultima istanza la revisione della decisione passata in giudicato se:
+<sup>1</sup> Una parte può chiedere al giudice che ha statuito sulla causa in ultima istanza la revisione della decisione passata in giudicato se: a. ha successivamente appreso fatti rilevanti o trovato mezzi di prova decisivi che non ha potuto allegare nella precedente procedura, esclusi i fatti e mezzi di prova sorti dopo la decisione;
 
-- a. ha successivamente appreso fatti rilevanti o trovato mezzi di prova decisivi che non ha potuto allegare nella precedente procedura, esclusi i fatti e mezzi di prova sorti dopo la decisione;
 - b. da un procedimento penale risulta che la decisione a lei sfavorevole è stata influenzata da un crimine o da un delitto; non occorre che sia stata pronunciata una condanna dal giudice penale; se il procedimento penale non può essere esperito, la prova può essere addotta in altro modo;
 - c. fa valere che l’acquiescenza, la desistenza o la transazione giudiziaria è inefficace.
 
 <sup>2</sup> La revisione può essere chiesta per violazione della Convenzione europea del 4 novembre 1950[^art_328-1] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) se:
 
 - a. la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva che la CEDU o i suoi protocolli sono stati violati;
-- b. un indennizzo è inadatto a compensare le conseguenze della violazione; e c. la revisione è necessaria per rimuovere la violazione.
+- b. un indennizzo è inadatto a compensare le conseguenze della violazione; e
+- c. la revisione è necessaria per rimuovere la violazione.
 
 [^art_328-1]: RS 0.101 
 
@@ -2905,8 +2912,7 @@ La decisione sulla domanda di revisione è impugnabile mediante reclamo.
 
 <sup>1</sup> Una decisione è esecutiva se:
 
-- a. è passata in giudicato e il giudice non ha sospeso l’esecuzione (art. 325 cpv. 2 e 331 cpv. 2); oppure
-- b. pur non essendo ancora passata in giudicato, è stata dichiarata eseguibile anticipatamente.
+- a. è passata in giudicato e il giudice non ha sospeso l’esecuzione (art. 325 cpv. 2 e 331 cpv. 2); oppure b. pur non essendo ancora passata in giudicato, è stata dichiarata eseguibile anticipatamente.
 
 <sup>2</sup> A richiesta, il giudice che ha preso la decisione da eseguire ne attesta l’esecutività.
 
@@ -2968,7 +2974,7 @@ La decisione in merito a una prestazione condizionata o dipendente da una contro
 
 <sup>3</sup> La persona incaricata dell’esecuzione può far capo all’aiuto dell’autorità competente.
 
-[^art_343-1]: RS 311.0 
+[^art_343-1]: RS 311.0
 
 ### Art. 344 Rilascio di una dichiarazione di volontà <a id="art-344"></a>
 
@@ -3011,15 +3017,15 @@ Non sono direttamente esecutivi i documenti concernenti prestazioni:
 - d. inerenti a rapporti di lavoro e alla legge del 6 ottobre 1989[^art_348-3] sul collocamento;
 - e. inerenti a contratti conclusi con consumatori (art. 32).
 
-[^art_348-1]: RS 151.1 
-[^art_348-2]: RS 822.14 
-[^art_348-3]: RS 823.11 
+[^art_348-1]: RS 151.1
+[^art_348-2]: RS 822.14
+[^art_348-3]: RS 823.11
 
 ### Art. 349 Documenti concernenti prestazioni in denaro <a id="art-349"></a>
 
 I documenti esecutivi concernenti prestazioni in denaro sono considerati titoli definitivi di rigetto dell’opposizione secondo gli articoli 80 e 81 LEF[^art_349-1].
 
-[^art_349-1]: RS 281.1 
+[^art_349-1]: RS 281.1
 
 ### Art. 350 Documenti concernenti prestazioni non pecuniarie <a id="art-350"></a>
 
@@ -3215,7 +3221,8 @@ Il patto d’arbitrato dev’essere stipulato per scritto o in un’altra forma 
 <sup>1</sup> Le parti possono regolare la procedura arbitrale:
 
 - a. esse medesime;
-- b. mediante richiamo di un ordinamento procedurale arbitrale; c. dichiarando applicabile un diritto procedurale di loro scelta.
+- b. mediante richiamo di un ordinamento procedurale arbitrale;
+- c. dichiarando applicabile un diritto procedurale di loro scelta.
 
 <sup>2</sup> Se non è stata regolata dalle parti, la procedura è stabilita dal tribunale arbitrale.
 
@@ -3487,9 +3494,9 @@ La validità di una proroga di foro si determina in base al diritto in vigore al
 
 <sup>4</sup> Ai procedimenti davanti al tribunale statale competente ai sensi dell’articolo 356, se già pendenti al momento dell’entrata in vigore del presente Codice, continua ad applicarsi il diritto previgente.
 
-## Capitolo 2:[^capitolo_2_104-1]
+## Capitolo 2:[^capitolo_2_109-1]
 
-[^capitolo_2_104-1]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055). 
+[^capitolo_2_109-1]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055). 
 
 ## Disposizione transitoria della modifica del 28 settembre 2012
 
@@ -3552,7 +3559,7 @@ Indipendentemente dal fatto che entri prima in vigore la nuova LRCN[^2_coordinam
 Indipendentemente dal fatto che entri prima in vigore la modifica del CC del 19 dicembre 2008[^3_coordinamento_con_la_modifica_del_cc_d-1] (Protezione degli adulti, diritto delle persone e diritto della filiazione) o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue: ... [^3_coordinamento_con_la_modifica_del_cc_d-2]
 
 [^3_coordinamento_con_la_modifica_del_cc_d-1]: RS 210
-[^3_coordinamento_con_la_modifica_del_cc_d-2]: Le modifiche possono essere consultate alla RU 2010 1739.
+[^3_coordinamento_con_la_modifica_del_cc_d-2]: Le mod. possono essere consultate alla RU 2010 1739.
 
 ## Indice
 
@@ -4598,8 +4605,6 @@ Giurisdizione arbitrale ........................................................
 
 .................................................................................................... Art. 408
 
-Data dell'entrata in vigore: 1° gennaio 2011105
+Data dell'entrata in vigore: 1° gennaio 2011110
 
-<sup>105</sup> DCF del 31 mar. 2010
-
-<sup>107</sup> Le mod. possono essere consultate alla RU 2010 1739.
+<sup>110</sup> DCF del 31 mar. 2010
