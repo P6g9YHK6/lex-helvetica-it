@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -18,5 +18,4 @@
 | [5.2.2.6](5.2.2.6%20Convenzione%20tra%20la%20Repubblica%20e%20Cantone%20del%20Ticino%20e%20il%20Conservatorio%20della%20Svizzera%20italiana%E2%80%A6.md) | Convenzione tra la Repubblica e Cantone del Ticino e il Conservatorio della Svizzera italiana concernente il sussidio cantonale alla sezione professionale dell’Istituto |  | 2002-07-12 | 2002-07-12 |
 | [5.2.2.6.1](5.2.2.6.1%20Decreto%20legislativo%20concernente%20la%20modifica%20della%20convenzione%20di%20sussidio%20del%20Conservatorio%E2%80%A6.md) | Decreto legislativo concernente la modifica della convenzione di sussidio del Conservatorio della Svizzera italiana |  | 2002-07-12 | 2002-07-12 |
 | [5.2.2.9](5.2.2.9%20Regolamento%20del%20Centro%20scolastico%20per%20le%20industrie%20artistiche%20di%20Lugano.md) | Regolamento del Centro scolastico per le industrie artistiche di Lugano |  | 2003-11-25 | 2010-09-01 |
-| [5.2.3.1](5.2.3.1%20Regolamento%20delle%20scuole%20sociosanitarie%20cantonali.md) | Regolamento delle scuole sociosanitarie cantonali |  | 2003-11-25 | 2009-09-25 |
 | [5.2.3.1.1](5.2.3.1.1%20Decreto%20legislativo%20concernente%20la%20ratifica%20del%20nuovo%20Accordo%20intercantonale%20sui%20contributi%20alle%E2%80%A6.md) | Decreto legislativo concernente la ratifica del nuovo Accordo intercantonale sui contributi alle spese di formazione nelle scuole professionali di base (Accordo sulle scuole professionali di base, ASPr), del 22 giugno 2006 |  | 2007-03-23 | 2007-03-23 |
