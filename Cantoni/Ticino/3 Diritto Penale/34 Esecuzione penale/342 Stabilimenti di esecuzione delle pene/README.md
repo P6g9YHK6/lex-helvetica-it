@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [342.110](342.110%20Regolamento%20delle%20strutture%20carcerarie%20del%20Cantone%20Ticino.md) | Regolamento delle strutture carcerarie del Cantone Ticino |  | 2013-01-01 | 2013-01-01 |
+| [342.110](342.110%20Regolamento%20delle%20strutture%20carcerarie%20del%20Cantone%20Ticino.md) | Regolamento delle strutture carcerarie del Cantone Ticino |  | 2013-01-01 | 2014-07-11 |
