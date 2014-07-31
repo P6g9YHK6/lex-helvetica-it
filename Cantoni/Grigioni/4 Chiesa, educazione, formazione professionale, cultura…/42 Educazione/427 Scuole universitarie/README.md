@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [427.110](427.110%20Accordo%20intercantonale%20sulle%20universit%C3%A0.md) | Accordo intercantonale sulle università |  | 1998-05-05 | 2005-09-01 |
 | [427.200](427.200%20Legge%20sulle%20scuole%20universitarie%20e%20sulla%20ricerca%20%28LSUR%29.md) | Legge sulle scuole universitarie e sulla ricerca | LSUR | 2005-11-01 | 2014-08-01 ([GR 2014-011](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2878/pdf_file)) |
 | [427.205](427.205%20Ordinanza%20relativa%20alla%20legge%20sull%27Alta%20scuola%20pedagogica.md) | Ordinanza relativa alla legge sull'Alta scuola pedagogica |  | 2006-01-01 | 2012-12-01 |
+| [427.210](427.210%20Ordinanza%20sulle%20scuole%20universitarie%20con%20ente%20responsabile%20cantonale%20%28OSU%29.md) | Ordinanza sulle scuole universitarie con ente responsabile cantonale | OSU | 2014-08-01 | 2014-08-01 ([GR 2014-013](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2884/pdf_file)) |
 | [427.220](427.220%20Ordinanza%20sulle%20scuole%20universitarie%20senza%20ente%20responsabile%20cantonale%20e%20sulla%20ricerca%20%28OSUR%29.md) | Ordinanza sulle scuole universitarie senza ente responsabile cantonale e sulla ricerca | OSUR | 2014-08-01 | 2014-08-01 ([GR 2014-012](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2881/pdf_file)) |
 | [427.230](427.230%20Ordinanza%20sul%20Consiglio%20di%20scuola%20universitaria%20della%20Scuola%20universitaria%20pedagogica.md) | Ordinanza sul Consiglio di scuola universitaria della Scuola universitaria pedagogica |  | 2003-08-01 | 2014-01-01 |
 | [427.240](427.240%20Ordinanza%20sulle%20formazioni%20e%20sugli%20esami%20presso%20l%27Alta%20scuola%20pedagogica%20%28OFormazione%29.md) | Ordinanza sulle formazioni e sugli esami presso l'Alta scuola pedagogica | OFormazione | 2004-06-01 | 2007-09-01 |
