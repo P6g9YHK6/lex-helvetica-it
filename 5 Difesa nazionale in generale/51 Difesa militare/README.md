@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 92](https://img.shields.io/badge/Atti-92-A3261F)
+![Atti: 93](https://img.shields.io/badge/Atti-93-A3261F)
 
 ## Settori
 
@@ -16,3 +16,4 @@
 | [515](515%20Proibizione%20di%20alcune%20armi/) | Proibizione di alcune armi | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="515%20Proibizione%20di%20alcune%20armi/515.08%20Legge%20federale%20sul%20sostegno%20al%20disarmo%20e%20alla%20non%20proliferazione%20delle%20armi%20chimiche.md">515.08</a> Legge federale del 21 marzo 2003 sul sostegno al disarmo e alla non proliferazione delle armi chimiche</details> |
 | [517](517%20Protezione%20dei%20militari/) | Protezione dei militari | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="517%20Protezione%20dei%20militari/517.41%20Ordinanza%20concernente%20il%20Servizio%20psicopedagogico%20dell%27esercito%20%28OSPP%29.md">517.41</a> Ordinanza del 29 marzo 1995 concernente il Servizio psicopedagogico dell&#x27;esercito (OSPP)</details> |
 | [518](518%20Protezione%20delle%20vittime%20della%20guerra/) | Protezione delle vittime della guerra | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="518%20Protezione%20delle%20vittime%20della%20guerra/518.0%20Decreto%20del%20Consiglio%20federale%20concernente%20l%27applicazione%20nell%27esercito%20delle%20Convenzioni%20di%20Ginevra.md">518.0</a> Decreto del Consiglio federale del 29 agosto 1952 concernente l&#x27;applicazione nell&#x27;esercito delle Convenzioni di Ginevra<br>📄 <a href="518%20Protezione%20delle%20vittime%20della%20guerra/518.01%20Ordinanza%20del%20DDPS%20sull%27identificazione%20militare.md">518.01</a> Ordinanza del DDPS del 29 novembre 2013 sull&#x27;identificazione militare<br>📄 <a href="518%20Protezione%20delle%20vittime%20della%20guerra/518.52%20Decreto%20federale%20che%20approva%20i%20Protocolli%20aggiuntivi%20alle%20Convenzioni%20di%20Ginevra.md">518.52</a> Decreto federale del 9 ottobre 1981 che approva i Protocolli aggiuntivi alle Convenzioni di Ginevra</details> |
+| [519](519%20Impiego%20dell%27esercito/) | Impiego dell'esercito | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="519%20Impiego%20dell%27esercito/519.1%20Ordinanza%20sul%20personale%20per%20gli%20impieghi%20di%20truppe%20destinate%20a%20proteggere%20persone%20e%20oggetti%E2%80%A6%20%28OPers-POE%29.md">519.1</a> Ordinanza del 6 giugno 2014 sul personale per gli impieghi di truppe destinate a proteggere persone e oggetti all&#x27;estero (OPers-POE)</details> |
