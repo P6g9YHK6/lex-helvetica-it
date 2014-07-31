@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 56](https://img.shields.io/badge/Atti-56-A3261F)
+![Atti: 55](https://img.shields.io/badge/Atti-55-A3261F)
 
 ## Atti
 
@@ -19,7 +19,6 @@
 | [672.4](672.4%20Legge%20federale%20sull%27imposizione%20alla%20fonte%20in%20ambito%20internazionale%20%28LIFI%29.md) | Legge federale del 15 giugno 2012 sull'imposizione alla fonte in ambito internazionale (LIFI) | LIFI | 2012-12-20 | 2012-12-20 ([RU 2013 27](https://fedlex.data.admin.ch/eli/oc/2013/6)) |
 | [672.45](672.45%20Ordinanza%20del%20DFF%20concernente%20l%27interesse%20di%20mora%20nell%27imposizione%20alla%20fonte.md) | Ordinanza del DFF del 10 dicembre 2012 concernente l'interesse di mora nell'imposizione alla fonte |  | 2012-12-20 | 2012-12-20 ([RU 2013 45](https://fedlex.data.admin.ch/eli/oc/2013/7)) |
 | [672.473.67](672.473.67%20Ordinanza%20concernente%20la%20prestazione%20di%20un%20pagamento%20anticipato%20al%20Regno%20Unito%20tramite%20agenti%E2%80%A6.md) | Ordinanza del 30 novembre 2012 concernente la prestazione di un pagamento anticipato al Regno Unito tramite agenti pagatori svizzeri |  | 2012-12-20 | 2012-12-20 ([RU 2013 47](https://fedlex.data.admin.ch/eli/oc/2013/8)) |
-| [672.51](672.51%20Ordinanza%20sull%27assistenza%20amministrativa%20in%20caso%20di%20domande%20raggruppate%20secondo%20le%20convenzioni%E2%80%A6.md) | Ordinanza del 16 gennaio 2013 sull'assistenza amministrativa in caso di domande raggruppate secondo le convenzioni fiscali internazionali |  | 2013-02-01 | 2013-02-01 ([RU 2013 245](https://fedlex.data.admin.ch/eli/oc/2013/32)) |
 | [672.911.81](672.911.81%20Ordinanza%20concernente%20la%20convenzione%20svizzero-sudafricana%20di%20doppia%20imposizione.md) | Ordinanza del 14 novembre 2007 concernente la convenzione svizzero-sudafricana di doppia imposizione |  | 2009-01-27 | 2009-01-27 ([RU 2009 867](https://fedlex.data.admin.ch/eli/oc/2009/146)) |
 | [672.913.6](672.913.6%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20la%20Germania%20per%20evitare%E2%80%A6.md) | Decreto federale del 17 giugno 2011 che approva un Protocollo che modifica la Convenzione tra la Svizzera e la Germania per evitare la doppia imposizione in materia di imposte sul reddito e sulla sostanza |  | 2011-12-21 | 2011-12-21 ([RU 2012 823](https://fedlex.data.admin.ch/eli/oc/2012/128)) |
 | [672.913.610](672.913.610%20Ordinanza%20concernente%20la%20convenzione%20germano-svizzera%20di%20doppia%20imposizione.md) | Ordinanza del 30 aprile 2003 concernente la convenzione germano-svizzera di doppia imposizione |  | 2003-07-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
