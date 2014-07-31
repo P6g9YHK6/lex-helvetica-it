@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 101](https://img.shields.io/badge/Atti-101-A3261F)
+![Atti: 102](https://img.shields.io/badge/Atti-102-A3261F)
 
 ## Atti
 
@@ -48,6 +48,7 @@
 | [0.831.109.332.1](0.831.109.332.1%20Convenzione%20con%20la%20Spagna%20sulla%20sicurezza%20sociale%20%28con%20Protocollo%20finale%20e%20Scambio%20di%20lettere%29%20%281959%29.md) | Convenzione del 21 settembre 1959 tra la Confederazione Svizzera e la Spagna sulla sicurezza sociale (con Protocollo finale e Scambio di lettere) |  | 1960-07-01 | 1970-09-01 ([RU 1960 817](https://fedlex.data.admin.ch/eli/oc/1960/793_833_817)) |
 | [0.831.109.332.2](0.831.109.332.2%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Spagna%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 13 ottobre 1969 fra la Confederazione Svizzera e la Spagna (con Protocollo finale) |  | 1970-09-01 | 1983-11-01 ([RU 1970 951](https://fedlex.data.admin.ch/eli/oc/1970/951_951_951)) |
 | [0.831.109.332.21](0.831.109.332.21%20Accordo%20amministrativo%20sull%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Spagna%E2%80%A6%20%281990%29.md) | Accordo amministrativo del 19 aprile 1990 sull'applicazione della Convenzione di sicurezza sociale tra la Confederazione Svizzera e la Spagna del 13 ottobre 1969 nel tenore modificato dall'Accordo aggiuntivo dell'11 giugno 1982 |  | 1990-08-01 | 1990-08-01 ([RU 1990 1273](https://fedlex.data.admin.ch/eli/oc/1990/1273_1273_1273)) |
+| [0.831.109.336.1](0.831.109.336.1%20Convenzione%20di%20sicurezza%20sociale%20con%20gli%20Stati%20Uniti%20d%27America%20%282012%29.md) | Convenzione del 3 dicembre 2012 di sicurezza sociale tra la Confederazione Svizzera e gli Stati Uniti d'America |  | 2014-08-01 | 2014-08-01 ([RU 2014 2267](https://fedlex.data.admin.ch/eli/oc/2014/380)) |
 | [0.831.109.345.1](0.831.109.345.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20di%20Finlandia%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 28 giugno 1985 tra la Confederazione Svizzera e la Repubblica di Finlandia (con Protocollo finale) |  | 1986-10-01 | 1986-10-01 ([RU 1986 1537](https://fedlex.data.admin.ch/eli/oc/1986/1537_1537_1537)) |
 | [0.831.109.345.11](0.831.109.345.11%20Accordo%20amministrativo%20concernente%20l%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20con%E2%80%A6%20%281985%29.md) | Accordo amministrativo del 28 giugno 1985 concernente l'applicazione della Convenzione di sicurezza sociale del 28 giugno 1985 tra la Confederazione Svizzera e la Repubblica di Finlandia |  | 1986-10-01 | 1986-10-01 ([RU 1986 1556](https://fedlex.data.admin.ch/eli/oc/1986/1556_1556_1556)) |
 | [0.831.109.349.1](0.831.109.349.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20francese%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 3 luglio 1975 tra la Confederazione Svizzera e la Repubblica francese (con Protocollo finale) |  | 1976-11-01 | 1976-11-01 ([RU 1976 2060](https://fedlex.data.admin.ch/eli/oc/1976/2060_2060_2060)) |
