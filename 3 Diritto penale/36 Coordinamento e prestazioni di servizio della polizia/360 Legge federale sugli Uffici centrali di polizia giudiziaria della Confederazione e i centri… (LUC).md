@@ -3,38 +3,42 @@ sr: "360"
 title: "Legge federale del 7 ottobre 1994 sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati (LUC)"
 short: "LUC"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20110101/it"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20140801/it"
+version_date: "2014-08-01"
 type: "Legge federale"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
 source_format: "pdf-a"
 ---
 
-# Legge federale sugli Uffici centrali di polizia giudiziaria della Confederazione 
+# Legge federale sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati[^preamble-1] 
 
-## (LUC)[^luc_1-1]
+[^preamble-1]: Nuovo testo giusta l’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera, l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 (RU 2014 2297; FF 2013 663). 
 
-del 7 ottobre 1994 (Stato 1° gennaio 2011)
+## (LUC)[^luc_2-1]
+
+del 7 ottobre 1994 (Stato 1° agosto 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 64<sup>bis</sup> e 85 numero 7 della Costituzione federale[^luc_1-2];[^luc_1-3] visto il messaggio del Consiglio federale del 12 gennaio 1994[^luc_1-4],
+visti gli articoli 57 capoverso 2, 123 capoverso 1 e 173 capoverso 2 della Costituzione federale[^luc_2-2];[^luc_2-3] visto il messaggio del Consiglio federale del 12 gennaio 1994[^luc_2-4],
 
 decreta:
 
-[^luc_1-1]: Abbreviazione introdotta dal n. I della LF del 18 giu. 1999, in vigore dal 15 giu. 2000 (RU 2000 1367 1368; FF 1997 IV 1029). 
-[^luc_1-2]: [CS 1 3]. A queste disp. corrispondono ora gli art. 123 e 173 cpv. 1 lett. b della Cost. federale del 18 apr. 1999 (RS 101). 
-[^luc_1-3]: Nuovo testo giusta il n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071; FF 1998 1095). 
-[^luc_1-4]: FF 1994 I 953  
+[^luc_2-1]: Abbreviazione introdotta dal n. I della LF del 18 giu. 1999, in vigore dal 15 giu. 2000 (RU 2000 1367 1368; FF 1997 IV 1029). 
+[^luc_2-2]: RS 101 
+[^luc_2-3]: Nuovo testo giusta l’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera, l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 (RU 2014 2297; FF 2013 663). 
+[^luc_2-4]: FF 1994 I 953  
 
 ## Sezione 1: Disposizioni generali
 
-### Art. 1 Principio <a id="art-1"></a>
+### Art. 1 Uffici centrali[^art_1-1] <a id="art-1"></a>
 
 <sup>1</sup> La Confederazione gestisce uffici centrali per la lotta contro la criminalità organizzata e attiva sul piano internazionale.
 
 <sup>2</sup> Gli uffici centrali lavorano in collaborazione con le autorità preposte al procedimento penale e con i servizi di polizia cantonali ed esteri.
+
+[^art_1-1]: Nuovo testo giusta l’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera, l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 (RU 2014 2297; FF 2013 663). 
 
 ### Art. 2 Compiti <a id="art-2"></a>
 
@@ -88,6 +92,18 @@ Gli uffici centrali raccolgono le informazioni necessarie all’adempimento dei 
 
 <sup>2</sup> Il Consiglio federale può, per analogia, disciplinare mediante ordinanza le modalità d’applicazione della legge.
 
+### Art. 6a[^art_6a-1] <a id="art-6a"></a>
+
+Centri comuni di cooperazione di polizia e doganale con altri Stati
+
+<sup>1</sup> La Confederazione può partecipare all’istituzione di centri comuni di cooperazione di polizia e doganale situati sul territorio di una delle Parti contraenti in prossimità della frontiera comune.
+
+<sup>2</sup> Coordina la gestione e l’esercizio della parte svizzera di tali centri.
+
+<sup>3</sup> Il Consiglio federale può convenire con i Cantoni l’organizzazione comune dei centri, l’esecuzione dei compiti e le modalità di finanziamento.
+
+[^art_6a-1]: Introdotto dall’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera, l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 (RU 2014 2297; FF 2013 663). 
+
 ## Sezione 2: Ufficio centrale per la lotta contro la criminalità organizzata 
 
 ### Art. 7 Compiti <a id="art-7"></a>
@@ -100,8 +116,8 @@ Gli uffici centrali raccolgono le informazioni necessarie all’adempimento dei 
 
 [^art_7-1]: RS 311.0 
 [^art_7-2]: RS 312.0 
-[^art_7-3]: Introdotto dal n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica) (RU 2001 3071; FF 1998 1095). Nuovo testo giusta il n. II 15 dell'all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
-[^art_7-4]: Introdotto dal n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica (RU 2001 3071; FF 1998 1095). Nuovo testo giusta il n. II 15 dell'all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
+[^art_7-3]: Introdotto dal n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica) (RU 2001 3071; FF 1998 1095). Nuovo testo giusta il n. II 15 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
+[^art_7-4]: Introdotto dal n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica (RU 2001 3071; FF 1998 1095). Nuovo testo giusta il n. II 15 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
 
 ### Art. 8 Obblighi d’informazione <a id="art-8"></a>
 
@@ -111,8 +127,8 @@ Gli uffici centrali raccolgono le informazioni necessarie all’adempimento dei 
 
 [^art_8-1]: RS 311.0 
 [^art_8-2]: RS 312.0 
-[^art_8-3]: Nuovo testo giusta il n. II 15 dell'all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
-[^art_8-4]: Nuovo testo giusta il n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071; FF 1998 1095). 
+[^art_8-3]: Nuovo testo giusta il n. II 15 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
+[^art_8-4]: Nuovo testo giusta il n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071; FF 1998 1095). 
 
 ## Sezione 3: Ufficio centrale per la lotta contro il traffico illegale di stupefacenti 
 
@@ -125,8 +141,8 @@ Gli uffici centrali raccolgono le informazioni necessarie all’adempimento dei 
 <sup>3</sup> …[^art_9-3]
 
 [^art_9-1]: RS 312.0 
-[^art_9-2]: Nuovo testo giusta il n. II 15 dell'all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
-[^art_9-3]: Abrogato dal n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica) (RU 2001 3071; FF 1998 1095). 
+[^art_9-2]: Nuovo testo giusta il n. II 15 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
+[^art_9-3]: Abrogato dal n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), con effetto dal 1° gen. 2002  (RU 2001 3071; FF 1998 1095). 
 
 ### Art. 10 Obblighi d’informazione <a id="art-10"></a>
 
@@ -170,6 +186,6 @@ Il Consiglio federale disciplina mediante ordinanza:
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 15 marzo 199520
+Data dell’entrata in vigore: 15 marzo 199523
 
-<sup>20</sup> DCF del 22 feb. 1995 
+<sup>23</sup> DCF del 22 feb. 1995. 
