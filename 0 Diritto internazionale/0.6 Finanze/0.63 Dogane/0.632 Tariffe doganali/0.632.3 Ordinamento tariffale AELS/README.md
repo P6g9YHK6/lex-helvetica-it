@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 52](https://img.shields.io/badge/Atti-52-A3261F)
+![Atti: 53](https://img.shields.io/badge/Atti-53-A3261F)
 
 ## Atti
 
@@ -23,6 +23,7 @@
 | [0.632.312.631.1](0.632.312.631.1%20Accordo%20agricolo%20con%20la%20Repubblica%20di%20Colombia%20%28con%20all.%29.md) | Accordo del 25 novembre 2008 agricolo tra la Confederazione Svizzera e la Repubblica di Colombia (con all.) |  | 2011-07-01 | 2011-07-01 ([RU 2011 2743](https://fedlex.data.admin.ch/eli/oc/2011/373)) |
 | [0.632.312.811](0.632.312.811%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20la%20Repubblica%20di%20Corea%20%282005%29.md) | Accordo di libero scambio del 15 dicembre 2005 tra gli Stati dell'AELS e la Repubblica di Corea (con allegati e Prot. d'intesa) |  | 2006-09-01 | 2012-01-01 ([RU 2012 475](https://fedlex.data.admin.ch/eli/oc/2012/67)) |
 | [0.632.312.811.1](0.632.312.811.1%20Accordo%20agricolo%20con%20la%20Repubblica%20di%20Corea%20%28con%20all.%29.md) | Accordo agricolo del 15 dicembre 2005 tra la Confederazione Svizzera e la Repubblica di Corea (con all.) |  | 2006-09-01 | 2013-05-28 ([RU 2006 3729](https://fedlex.data.admin.ch/eli/oc/2006/570)) |
+| [0.632.312.851](0.632.312.851%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20gli%20Stati%20dell%27America%20centrale%20%28con%20all.%29.md) | Accordo di libero scambio del 24 giugno 2013 tra gli Stati dell'AELS e gli Stati dell'America centrale (con all.) |  | 2014-08-29 | 2014-08-29 ([RU 2014 2533](https://fedlex.data.admin.ch/eli/oc/2014/451)) |
 | [0.632.313.211](0.632.313.211%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20la%20Repubblica%20araba%20d%27Egitto%20%28con%20all.%20e%20prot.%29.md) | Accordo di libero scambio del 27 gennaio 2007 tra gli Stati dell'AELS e la Repubblica araba d'Egitto (con all. e prot.) |  | 2007-08-01 | 2014-08-01 ([RU 2008 5255](https://fedlex.data.admin.ch/eli/oc/2008/737)) |
 | [0.632.313.211.1](0.632.313.211.1%20Accordo%20con%20la%20Repubblica%20araba%20d%27Egitto%20relativo%20al%20commercio%20di%20prodotti%20agricoli%20%28con%20all.%29.md) | Accordo del 27 gennaio 2007 tra la Confederazione Svizzera e la Repubblica araba d'Egitto relativo al commercio di prodotti agricoli (con all.) |  | 2007-08-01 | 2007-08-01 ([RU 2007 4579](https://fedlex.data.admin.ch/eli/oc/2007/645)) |
 | [0.632.314.161](0.632.314.161%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20Hong%20Kong%2C%20Cina%20%28con%20all.%29.md) | Accordo del 21 giugno 2011 di libero scambio tra gli Stati dell'AELS e Hong Kong, Cina (con all.) |  | 2012-10-01 | 2012-10-01 ([RU 2012 5189](https://fedlex.data.admin.ch/eli/oc/2012/596)) |
