@@ -3,8 +3,8 @@ sr: "451"
 title: "Legge federale del 1<sup>o</sup> luglio 1966 sulla protezione della natura e del paesaggio (LPN)"
 short: "LPN"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20131001/it"
-version_date: "2013-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20140901/it"
+version_date: "2014-09-01"
 type: "Legge federale"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LPN)[^lpn_1-1]
 
-del 1° luglio 1966 (Stato 1° ottobre 2013)
+del 1° luglio 1966 (Stato 1° settembre 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -80,13 +80,10 @@ Scopo La presente legge è, nei limiti della competenza conferita alla Confedera
 
 <sup>3</sup> Questo dovere vige qualunque sia l’importanza dell’oggetto secondo l’articolo 4. Il provvedimento non deve eccedere quant’è necessario alla protezione dell’oggetto e delle sue adiacenze.
 
-<sup>4</sup> Le autorità federali sentono i Cantoni interessati prima di prendere una decisione. L’Ufficio federale dell’ambiente (UFAM)[^art_3-2], l’Ufficio federale della cultura (UFC), l’Ufficio federale delle strade (USTRA)[^art_3-3] nonché gli altri servizi federali interessati partecipano all’esecuzione della presente legge conformemente agli articoli 62a e 62b della legge federale sull’organizzazione del 21 marzo 1997[^art_3-4] del Governo e dell’Amministrazione.[^art_3-5]
+<sup>4</sup> …[^art_3-2]
 
 [^art_3-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
-[^art_3-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto conto in tutto il presente testo. 
-[^art_3-3]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto conto in tutto il presente testo. 
-[^art_3-4]: RS 172.010 
-[^art_3-5]: Introdotto dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). 
+[^art_3-2]: Introdotto dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). Abrogato dall’all. alla LF del 21 mar. 2014 (Protocollo di Nagoya), con effetto dal 1° set. 2014 (RU 2014 2629; FF 2013 2531). 
 
 ### Classificazione degli oggetti
 
@@ -130,11 +127,12 @@ Nel caso di paesaggi e abitati caratteristici, luoghi storici, rarità naturali 
 
 #### Art. 7[^art_7-1] <a id="art-7"></a>
 
-<sup>1</sup> Se l’adempimento del compito è di competenza della Confederazione, l’UFAM, l’UFC oppure, secondo competenza, l’USTRA decide se occorre la perizia della commissione secondo l’articolo 25 capoverso 1. Se è competente il Cantone, decide il servizio cantonale di cui all’articolo 25 capoverso 2.
+<sup>1</sup> Se l’adempimento di un compito della Confederazione è di competenza della Confederazione, l’Ufficio federale dell’ambiente (UFAM), l’Ufficio federale della cultura oppure l’Ufficio federale delle strade, secondo competenza, decide se occorre la perizia di una commissione di cui all’articolo 25 capoverso 1. Se è competente il Cantone, decide il servizio cantonale di cui all’articolo 25 capoverso 2.[^art_7-2]
 
 <sup>2</sup> Se nell’adempimento di un compito della Confederazione un oggetto iscritto in un inventario federale ai sensi dell’articolo 5 può subire un danno rilevante oppure se sorgono questioni d’importanza fondamentale al riguardo, la commissione redige una perizia a destinazione dell’autorità cui spetta la decisione. La perizia indica se l’oggetto deve essere conservato intatto oppure la maniera per salvaguardarlo.
 
 [^art_7-1]: Nuovo testo giusta il n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). 
+[^art_7-2]: Nuovo testo giusta l’all. alla LF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 1° set. 2014 (RU 2014 2629; FF 2013 2531). 
 
 ### Perizia facoltativa
 
@@ -420,8 +418,6 @@ Il Consiglio federale fissa i casi nei quali la commissione competente può effe
 [^art_18c-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254; FF 1985 II 1261). 
 [^art_18c-2]: RS 711 
 
-### Finanziamento
-
 #### Art. 18d[^art_18d-1] <a id="art-18d"></a>
 
 <sup>1</sup> Nei limiti dei crediti stanziati e sulla base di accordi di programma, la Confederazione accorda ai Cantoni indennità globali per la protezione e la manutenzione dei biotopi d’importanza nazionale, regionale e locale, nonché per la compensazione ecologica.
@@ -488,9 +484,9 @@ Per l’acclimazione di specie, sottospecie e razze animali e vegetali forestier
 
 [^art_23-1]: Nuovo testo giusta l’art. 27 n. 2 della LF del 20 giu. 1986 su la caccia e la protezione dei mammiferi e degli uccelli selvatici, in vigore dal 1° apr. 1988 (RU 1988 506; FF 1983 II 1169). 
 
-## Capo 3a:[^capo_3a_69-1]
+## Capo 3a:[^capo_3a_67-1]
 
-[^capo_3a_69-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
+[^capo_3a_67-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
 ## Paludi e zone palustri di particolare bellezza e d’importanza nazionale 
 
@@ -545,12 +541,13 @@ La protezione delle paludi di particolare bellezza e d’importanza nazionale è
 <sup>2</sup> Fermo restando il presupposto del capoverso 1, sono segnatamente ammissibili:
 
 - a. l’utilizzazione agricola e forestale;
-- b. la manutenzione e il rinnovo di costruzioni e impianti edificati lecitamente; c. misure per proteggere l’uomo da catastrofi naturali;
+- b. la manutenzione e il rinnovo di costruzioni e impianti edificati lecitamente;
+- c. misure per proteggere l’uomo da catastrofi naturali;
 - d. gli impianti infrastrutturali occorrenti per l’applicazione delle lettere a a c.
 
-## Capo 3b:[^capo_3b_74_parchi_d_importanza_nazionale-1] Parchi d’importanza nazionale
+## Capo 3b:[^capo_3b_72_parchi_d_importanza_nazionale-1] Parchi d’importanza nazionale
 
-[^capo_3b_74_parchi_d_importanza_nazionale-1]: Introdotto dal n. I della LF del 6 ott. 2006, in vigore dal 1° dic. 2007 (RU 2007 5237; FF 2005 1945). 
+[^capo_3b_72_parchi_d_importanza_nazionale-1]: Introdotto dal n. I della LF del 6 ott. 2006, in vigore dal 1° dic. 2007 (RU 2007 5237; FF 2005 1945). 
 
 ### Definizione e categorie
 
@@ -691,13 +688,14 @@ Il Consiglio federale emana prescrizioni per quanto concerne:
 
 È punito con la multa fino a 20 000 franchi chiunque:
 
-- a. disattende una condizione o un onere che, richiamata la presente disposizione penale, gli sono imposti nell’assegnazione di un sussidio federale; b.[^art_24a-2] contravviene a una disposizione esecutiva emanata in virtù degli articoli 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d e 25a e la cui violazione è stata dichiarata punibile.
+- a. disattende una condizione o un onere che, richiamata la presente disposizione penale, gli sono imposti nell’assegnazione di un sussidio federale;
+- b.[^art_24a-2] contravviene a una disposizione esecutiva emanata in virtù degli articoli 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d e 25a e la cui violazione è stata dichiarata punibile.
 - c. senza averne diritto compie un atto sottoposto all’obbligo di un permesso giusta gli articoli 19, 22 capoverso 1 o 23.
 
 [^art_24a-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254; FF 1985 II 1261). 
 [^art_24a-2]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 (RU 1997 1152; FF 1995 IV 589) 
 
-### Applicazione a persone giuridiche e a società commerciali
+### Applicazione a persone
 
 #### Art. 24b[^art_24b-1] <a id="art-24b"></a>
 
@@ -738,9 +736,43 @@ Indipendentemente da un procedimento penale, chiunque danneggia una rarità natu
 
 [^art_24e-1]: Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
-## Capo 5: Organizzazione e informazione[^capo_5_organizzazione_e_informazione93-1]
+## Capo 5: Esecuzione, organizzazione e informazione[^capo_5_esecuzione_organizzazione_e_infor-1]
 
-[^capo_5_organizzazione_e_informazione93-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213). 
+[^capo_5_esecuzione_organizzazione_e_infor-1]: Nuovo testo giusta l’all. alla LF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 1° set. 2014 (RU 2014 2629; FF 2013 2531). 
+
+### Competenze esecutive dei
+
+#### Art. 24f[^art_24f-1] <a id="art-24f"></a>
+
+I Cantoni eseguono la presente legge, per quanto questa non deleghi l’esecuzione alla Confederazione. Emanano le disposizioni necessarie.
+
+[^art_24f-1]: Introdotto dall’all. alla LF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 1° set. 2014 (RU 2014 2629; FF 2013 2531). 
+
+### Vigilanza e coordinamento da parte della Confederazione
+
+#### Art. 24g[^art_24g-1] <a id="art-24g"></a>
+
+<sup>1</sup> La Confederazione vigila sull’esecuzione della presente legge.
+
+<sup>2</sup> Coordina le misure esecutive dei Cantoni e dei servizi federali interessati.
+
+[^art_24g-1]: Introdotto dall’all. alla LF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 1° set. 2014 (RU 2014 2629; FF 2013 2531). 
+
+### Competenze esecutive della Confederazione
+
+#### Art. 24h[^art_24h-1] <a id="art-24h"></a>
+
+<sup>1</sup> L’autorità federale che esegue un’altra legge federale o un trattato internazionale è competente, nell’adempimento di tale compito, anche per l’esecuzione della presente legge. Prima di prendere una decisione consulta i Cantoni interessati. L’UFAM, l’Ufficio federale della cultura, l’Ufficio federale delle strade e gli altri servizi federali interessati collaborano all’esecuzione conformemente agli articoli 62a e 62b della legge del 21 marzo 1997[^art_24h-2] sull’organizzazione del Governo e dell’Amministrazione.
+
+<sup>2</sup> Se la procedura di cui al capoverso 1 è inadeguata per determinati compiti, il Consiglio federale ne disciplina l’esecuzione da parte dei servizi federali interessati.
+
+<sup>3</sup> …[^art_24h-3]
+
+<sup>4</sup> Le autorità esecutive federali tengono conto delle misure di protezione della natura e del paesaggio previste dai Cantoni.
+
+[^art_24h-1]: Introdotto dall’all. alla LF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 1° set. 2014 (RU 2014 2629; FF 2013 2531). 
+[^art_24h-2]: RS 172.010 
+[^art_24h-3]: In vigore dal 12 ott. 2014 (RU 2014 2629). 
 
 ### Organizzazione[^organizzazione-1]
 
@@ -792,6 +824,6 @@ Indipendentemente da un procedimento penale, chiunque danneggia una rarità natu
 
 Il Consiglio federale stabilisce il giorno dell’entrata in vigore della presente legge. Esso dà le disposizioni d’applicazione necessarie.
 
-Data dell’entrata in vigore: 1° gennaio 1967102
+Data dell’entrata in vigore: 1° gennaio 1967105
 
-<sup>102</sup> DCF del 27 dic. 1966. 
+<sup>105</sup> DCF del 27 dic. 1966. 
