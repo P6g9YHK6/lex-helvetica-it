@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [451](451%20Legge%20federale%20sulla%20protezione%20della%20natura%20e%20del%20paesaggio%20%28LPN%29.md) | Legge federale del 1<sup>o</sup> luglio 1966 sulla protezione della natura e del paesaggio (LPN) | LPN | 1967-01-01 | 2013-10-01 ([RU 2013 3095](https://fedlex.data.admin.ch/eli/oc/2013/600)) |
+| [451](451%20Legge%20federale%20sulla%20protezione%20della%20natura%20e%20del%20paesaggio%20%28LPN%29.md) | Legge federale del 1<sup>o</sup> luglio 1966 sulla protezione della natura e del paesaggio (LPN) | LPN | 1967-01-01 | 2014-09-01 ([RU 2014 2629](https://fedlex.data.admin.ch/eli/oc/2014/467)) |
 | [451.1](451.1%20Ordinanza%20sulla%20protezione%20della%20natura%20e%20del%20paesaggio%20%28OPN%29.md) | Ordinanza del 16 gennaio 1991 sulla protezione della natura e del paesaggio (OPN) | OPN | 1991-02-01 | 2014-05-01 ([RU 2014 909](https://fedlex.data.admin.ch/eli/oc/2014/199)) |
 | [451.11](451.11%20Ordinanza%20riguardante%20l%27inventario%20federale%20dei%20paesaggi%2C%20siti%20e%20monumenti%20naturali%20%28OIFP%29.md) | Ordinanza del 10 agosto 1977 riguardante l'inventario federale dei paesaggi, siti e monumenti naturali (OIFP) | OIFP | 1977-11-21 | 2010-07-01 ([RU 2010 1593](https://fedlex.data.admin.ch/eli/oc/2010/227)) |
 | [451.12](451.12%20Ordinanza%20riguardante%20l%27inventario%20degli%20insediamenti%20svizzeri%20da%20proteggere%20%28OISOS%29.md) | Ordinanza del 9 settembre 1981 riguardante l'inventario degli insediamenti svizzeri da proteggere (OISOS) | OISOS | 1981-10-01 | 2014-08-01 ([RU 2014 2301](https://fedlex.data.admin.ch/eli/oc/2014/387)) |
