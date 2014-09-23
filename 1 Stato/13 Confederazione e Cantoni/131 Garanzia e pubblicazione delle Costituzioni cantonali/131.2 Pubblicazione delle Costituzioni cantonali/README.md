@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
+![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [131.211](131.211%20Costituzione%20del%20Cantone%20di%20Zurigo.md) | Costituzione del Cantone di Zurigo, del 27 febbraio 2005 |  | 2006-01-01 | 2011-09-29 |
+| [131.212](131.212%20Costituzione%20del%20Cantone%20di%20Berna%20%28CostC%29.md) | Costituzione del Cantone di Berna, del 6 giugno 1993 (CostC) | CostC | 1995-01-01 | 2014-09-24 |
 | [131.213](131.213%20Costituzione%20del%20Cantone%20di%20Lucerna.md) | Costituzione del Cantone di Lucerna, del 17 giugno 2007 |  | 2008-01-01 | 2008-01-01 ([fga/2008/359](https://fedlex.data.admin.ch/eli/fga/2008/359)) |
 | [131.214](131.214%20Costituzione%20del%20Cantone%20di%20Uri.md) | Costituzione del Cantone di Uri, del 28 ottobre 1984 |  | 1985-01-01 | 2013-09-23 |
 | [131.215](131.215%20Costituzione%20del%20Cantone%20di%20Svitto.md) | Costituzione del Cantone di Svitto, del 24 novembre 2010 |  | 2013-01-01 | 2013-01-01 ([fga/2012/1262](https://fedlex.data.admin.ch/eli/fga/2012/1262)) |
