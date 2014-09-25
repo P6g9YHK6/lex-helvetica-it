@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 204](https://img.shields.io/badge/Atti-204-A3261F)
+![Atti: 205](https://img.shields.io/badge/Atti-205-A3261F)
 
 ## Settori
 
@@ -63,6 +63,7 @@
 | [0.142.112.147](0.142.112.147%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20di%20Bulgaria%E2%80%A6%20%281995%29.md) | Accordo del 5 aprile 1995 tra il Governo della Confederazione Svizzera e il Governo della Repubblica di Bulgaria relativo allo scambio di tirocinanti |  | 1995-07-10 | 2002-01-07 ([RU 2003 2500](https://fedlex.data.admin.ch/eli/oc/2003/376)) |
 | [0.142.112.149](0.142.112.149%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Bulgaria%20sulla%20riammissione%20di%20persone%20senza%E2%80%A6%20%28con%20prot.%29.md) | Accordo del 21 novembre 2008 tra il Consiglio federale svizzero e il Governo della Repubblica di Bulgaria sulla riammissione di persone senza soggiorno autorizzato (con prot.) |  | 2009-03-29 | 2009-03-29 ([RU 2009 2469](https://fedlex.data.admin.ch/eli/oc/2009/306)) |
 | [0.142.112.272](0.142.112.272%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Camerun%20relativo%20alla%20soppressione%20reciproca%E2%80%A6%20%282014%29.md) | Accordo del 26 settembre 2014 tra il Consiglio federale svizzero e il Governo della Repubblica del Camerun relativo alla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico o di servizio |  | 2014-09-26 | 2014-09-26 ([RU 2014 4065](https://fedlex.data.admin.ch/eli/oc/2014/682)) |
+| [0.142.112.279](0.142.112.279%20Accordo%20di%20cooperazione%20con%20il%20Governo%20della%20Repubblica%20del%20Camerun%20in%20materia%20di%20migrazione%20%282014%29.md) | Accordo del 26 settembre 2014 di cooperazione tra il Consiglio federale svizzero e il Governo della Repubblica del Camerun in materia di migrazione (con allegati) |  | 2014-09-26 | 2014-09-26 ([RU 2014 4313](https://fedlex.data.admin.ch/eli/oc/2014/709)) |
 | [0.142.112.327](0.142.112.327%20Protocollo%20d%27intesa%20tra%20il%20Consiglio%20federale%20svizzero%2C%20da%20un%20lato%2C%20e%20il%20Ministero%20degli%20Affari%E2%80%A6%20%282007%29.md) | Protocollo d'intesa del 6 febbraio 2007 tra il Consiglio federale svizzero, da un lato, e il Ministero degli Affari esteri e del Commercio internazionale, del Canada, dall'altro, relativo a un programma di mobilità dei giovani |  | 2007-02-06 | 2007-02-06 ([RU 2007 705](https://fedlex.data.admin.ch/eli/oc/2007/140)) |
 | [0.142.112.452](0.142.112.452%20Scambio%20di%20lettere%20con%20il%20Cile%20concernente%20la%20soppressione%20reciproca%20dei%20visti%20%281948%29.md) | Scambio di lettere del 17 novembre 1948 tra la Svizzera e il Cile concernente la soppressione reciproca dei visti |  | 1949-01-01 | 1990-07-01 ([RU 1990 903](https://fedlex.data.admin.ch/eli/oc/1990/903_903_903)) |
 | [0.142.112.457](0.142.112.457%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Cile%20relativo%20allo%20scambio%20di%20tirocinanti%20%282008%29.md) | Accordo del 22 dicembre 2008 tra il Consiglio federale svizzero e il Governo della Repubblica del Cile relativo allo scambio di tirocinanti |  | 2010-12-18 | 2010-12-18 ([RU 2010 5907](https://fedlex.data.admin.ch/eli/oc/2010/844)) |
