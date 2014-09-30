@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [572.100](572.100%20Legge%20di%20applicazione%20alla%20legge%20federale%20sugli%20esplosivi.md) | Legge di applicazione alla legge federale sugli esplosivi |  | 2004-11-12 | 2014-03-01 |
-| [572.110](572.110%20Regolamento%20della%20legge%20di%20applicazione%20della%20legge%20federale%2025%20marzo%201977%20sugli%20esplosivi%20%28RLCLEspl%29.md) | Regolamento della legge di applicazione della legge federale 25 marzo 1977 sugli esplosivi | RLCLEspl | 2004-04-23 | 2011-01-01 |
+| [572.110](572.110%20Regolamento%20della%20legge%20di%20applicazione%20della%20legge%20federale%2025%20marzo%201977%20sugli%20esplosivi%20%28RLCLEspl%29.md) | Regolamento della legge di applicazione della legge federale 25 marzo 1977 sugli esplosivi | RLCLEspl | 2004-04-23 | 2014-10-01 |
