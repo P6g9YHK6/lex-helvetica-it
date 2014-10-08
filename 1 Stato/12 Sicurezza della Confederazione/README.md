@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -26,5 +26,6 @@
 | [121.2](121.2%20Ordinanza%20sui%20sistemi%20d%27informazione%20del%20Servizio%20delle%20attivit%C3%A0%20informative%E2%80%A6%20%28OSI-SIC%29.md) | Ordinanza del 4 dicembre 2009 sui sistemi d'informazione del Servizio delle attività informative della Confederazione (OSI-SIC) | OSI-SIC | 2010-01-01 | 2014-01-01 ([RU 2013 4359](https://fedlex.data.admin.ch/eli/oc/2013/776)) |
 | [121.22](121.22%20Ordinanza%20del%20DDPS%20concernente%20i%20campi%20di%20dati%20e%20le%20autorizzazioni%20di%20consultazione%E2%80%A6%20%28allegati%29.md) | Ordinanza del DDPS del 27 settembre 2010 concernente i campi di dati e le autorizzazioni di consultazione dei sistemi d'informazione ISAS e ISIS (allegati) |  | 2010-11-01 | 2012-01-01 ([RU 2011 6085](https://fedlex.data.admin.ch/eli/oc/2011/840)) |
 | [122](122%20Ordinanza%20dell%27Assemblea%20federale%20che%20vieta%20il%20gruppo%20Al-Qa%C3%AFda%20e%20le%20organizzazioni%20associate.md) | Ordinanza dell'Assemblea federale del 23 dicembre 2011 che vieta il gruppo Al-Qaïda e le organizzazioni associate |  | 2012-01-01 | 2012-01-01 ([RU 2012 1](https://fedlex.data.admin.ch/eli/oc/2012/1)) |
+| [122.2](122.2%20Ordinanza%20che%20vieta%20il%20gruppo%20%C2%ABStato%20islamico%C2%BB%20e%20le%20organizzazioni%20associate.md) | Ordinanza dell' 8 ottobre 2014 che vieta il gruppo «Stato islamico» e le organizzazioni associate |  | 2014-10-09 | 2014-10-09 ([RU 2014 3255](https://fedlex.data.admin.ch/eli/oc/2014/555)) |
 | [124](124%20Ordinanza%20sull%27impiego%20di%20societ%C3%A0%20di%20sicurezza%20private%20da%20parte%20della%20Confederazione%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 31 ottobre 2007 sull'impiego di società di sicurezza private da parte della Confederazione (Ordinanza sull'impiego di società di sicurezza, OISS) | OISS | 2007-12-01 | 2007-12-01 ([RU 2007 5225](https://fedlex.data.admin.ch/eli/oc/2007/739)) |
 | [125](125%20Ordinanza%20concernente%20il%20porto%20di%20uniformi%20straniere%20in%20Svizzera%20e%20dell%27uniforme%20militare%20svizzera%E2%80%A6.md) | Ordinanza del 4 novembre 1970 concernente il porto di uniformi straniere in Svizzera e dell'uniforme militare svizzera all'estero |  | 1971-01-01 | 2001-10-01 ([RU 2001 2323](https://fedlex.data.admin.ch/eli/oc/2001/338)) |
