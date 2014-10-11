@@ -3,8 +3,8 @@ sr: "451"
 title: "Legge federale del 1<sup>o</sup> luglio 1966 sulla protezione della natura e del paesaggio (LPN)"
 short: "LPN"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20140901/it"
-version_date: "2014-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20141012/it"
+version_date: "2014-10-12"
 type: "Legge federale"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,33 +15,37 @@ source_format: "pdf-a"
 
 ## (LPN)[^lpn_1-1]
 
-del 1° luglio 1966 (Stato 1° settembre 2014)
+del 1° luglio 1966 (Stato 12  ottobre 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto l’articolo 24<sup>sexies</sup> della Costituzione federale[^lpn_1-2] (Cost.);[^lpn_1-3] visto il messaggio del Consiglio federale del 12 novembre 1965[^lpn_1-4],
+visto l’articolo 78 capoverso 4 della Costituzione federale[^lpn_1-2]; in esecuzione del Protocollo di Nagoya del 29 ottobre 2010[^lpn_1-3] sull’accesso alle risorse genetiche e la giusta ed equa condivisione dei benefici derivanti dalla loro utilizzazione, relativo alla Convenzione sulla diversità biologica (Protocollo di Nagoya); visto il messaggio del Consiglio federale del 12 novembre 1965[^lpn_1-4],[^lpn_1-5]
 
 decreta:
 
 [^lpn_1-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
-[^lpn_1-2]: [CS 1 3; RU 1962 803, 1988 352]. A questa disp. corrisponde ora l’art. 78 della Cost. del 18 apr. 1999 (RS 101). 
-[^lpn_1-3]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
+[^lpn_1-2]: RS 101 
+[^lpn_1-3]: RS 0.451.432 
 [^lpn_1-4]: FF 1965 III 77 
+[^lpn_1-5]: Nuovo testo giusta l’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 12 ott. 2014 (RU 2014 2629; FF 2013 2531). 
 
 ### Art. 1[^art_1-1] <a id="art-1"></a>
 
-Scopo La presente legge è, nei limiti della competenza conferita alla Confederazione dall’articolo 24<sup>sexies</sup> capoversi 2–5 della Costituzione federale[^art_1-2], intesa a:[^art_1-3]
+Scopo La presente legge è, nei limiti della competenza conferita alla Confederazione dall’articolo 78 capoversi 2‒5 della Costituzione federale, intesa a:[^art_1-2]
 
 - a. rispettare e proteggere le caratteristiche del paesaggio, l’aspetto degli abitati, i luoghi storici, le rarità naturali e i monumenti culturali del Paese e a promuoverne la conservazione e la tutela;
 - b. sostenere i Cantoni e assicurare la collaborazione con gli stessi nell’adempimento dei loro compiti di protezione della natura e del paesaggio e di conservazione dei monumenti storici;
 - c. sostenere gli sforzi delle associazioni che si occupano della protezione della natura, della protezione del paesaggio o della conservazione dei monumenti storici;
-- d.[^art_1-4] proteggere la fauna e la flora indigene, nonché la loro diversità biologica e il loro spazio vitale naturale;
+- d.[^art_1-3] proteggere la fauna e la flora indigene, nonché la loro diversità biologica e il loro spazio vitale naturale;
+
+d<sup>bis</sup>.[^art_1-4] promuovere la conservazione della diversità biologica e l’uso sostenibile dei suoi componenti mediante la giusta ed equa condivisione dei benefici derivanti dall’utilizzazione delle risorse genetiche;
+
 - e. promuovere l’insegnamento e la ricerca nell’ambito della pro-tezione della natura e del paesaggio e della conservazione dei monumenti storici, nonché la formazione e il perfezionamento di specialisti.
 
 [^art_1-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
-[^art_1-2]: [CS 1 3; RU 1962 803, 1988 352]. Questa disp. corrisponde all’art. 78 cpv. 2–5 della Cost. del 18 apr. 1999 (RS 101). 
-[^art_1-3]: Nuovo testo giusta il n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).  
-[^art_1-4]: Nuovo testo giusta il n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145). 
+[^art_1-2]: Nuovo testo giusta l’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 12 ott. 2014 (RU 2014 2629; FF 2013 2531). 
+[^art_1-3]: Nuovo testo giusta il n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145). 
+[^art_1-4]: Introdotta dall’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 12 ott. 2014 (RU 2014 2629; FF 2013 2531). 
 
 ## Capo 1: Protezione della natura, protezione del paesaggio e conservazione dei monumenti storici nell’adempimento dei compiti della Confederazione[^capo_1-1] 
 
@@ -57,12 +61,11 @@ Scopo La presente legge è, nei limiti della competenza conferita alla Confedera
 - b. il conferimento di concessioni e di permessi, ad esempio per la costruzione e l’esercizio d’impianti di trasporto e di comunicazione (compresa l’approvazione dei piani), di opere e impianti per il trasporto d’energie, liquidi, gas o per la trasmissione di notizie, come anche la concessione di permessi di dissodamento;
 - c. l’assegnazione di sussidi a piani di sistemazione, opere e impianti, come bonifiche fondiarie, risanamenti d’edifici agricoli, correzioni di corsi d’acqua, impianti idraulici di protezione e impianti di comunicazione.
 
-<sup>2</sup> Le decisioni delle autorità cantonali riguardo a progetti verosimilmente realizzabili solo con contributi di cui al capoverso 1 lettera c sono equiparate all’adempimento di compiti della Confederazione.[^art_2-4]
+<sup>2</sup> Le decisioni delle autorità cantonali riguardo a progetti verosimilmente realizzabili solo con contributi di cui al capoverso 1 lettera c sono equiparate all’adempimento di compiti della Confederazione.<sup>14</sup>
 
 [^art_2-1]: Questa disp. corrisponde all’art. 78 cpv. 2 della Cost. del 18 apr. 1999 (RS 101). 
 [^art_2-2]: Nuovo testo giusta il n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145). 
 [^art_2-3]: Nuovo testo giusta il n. 7 dell’all alla LF del 30 apr. 1997 sull’organizzazione dell’azienda delle telecomunicazioni della Confederazione, in vigore dal 1° gen. 1998 (RU 1997 2480; FF 1996 III 1201). 
-[^art_2-4]: Introdotto dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). 
 
 ### Obblighi della Confederazione e dei Cantoni[^obblighi_della_confederazione_e_dei_cant-1]
 
@@ -83,9 +86,11 @@ Scopo La presente legge è, nei limiti della competenza conferita alla Confedera
 <sup>4</sup> …[^art_3-2]
 
 [^art_3-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
-[^art_3-2]: Introdotto dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). Abrogato dall’all. alla LF del 21 mar. 2014 (Protocollo di Nagoya), con effetto dal 1° set. 2014 (RU 2014 2629; FF 2013 2531). 
+[^art_3-2]: Introdotto dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). Abrogato dall’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), con effetto dal 1° set. 2014 (RU 2014 2629; FF 2013 2531). 
 
 ### Classificazione degli oggetti
+
+### 14 Introdotto dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
 
 #### Art. 4 <a id="art-4"></a>
 
@@ -132,7 +137,7 @@ Nel caso di paesaggi e abitati caratteristici, luoghi storici, rarità naturali 
 <sup>2</sup> Se nell’adempimento di un compito della Confederazione un oggetto iscritto in un inventario federale ai sensi dell’articolo 5 può subire un danno rilevante oppure se sorgono questioni d’importanza fondamentale al riguardo, la commissione redige una perizia a destinazione dell’autorità cui spetta la decisione. La perizia indica se l’oggetto deve essere conservato intatto oppure la maniera per salvaguardarlo.
 
 [^art_7-1]: Nuovo testo giusta il n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). 
-[^art_7-2]: Nuovo testo giusta l’all. alla LF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 1° set. 2014 (RU 2014 2629; FF 2013 2531). 
+[^art_7-2]: Nuovo testo giusta l’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 1° set. 2014 (RU 2014 2629; FF 2013 2531). 
 
 ### Perizia facoltativa
 
@@ -418,6 +423,8 @@ Il Consiglio federale fissa i casi nei quali la commissione competente può effe
 [^art_18c-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254; FF 1985 II 1261). 
 [^art_18c-2]: RS 711 
 
+### Finanziamento
+
 #### Art. 18d[^art_18d-1] <a id="art-18d"></a>
 
 <sup>1</sup> Nei limiti dei crediti stanziati e sulla base di accordi di programma, la Confederazione accorda ai Cantoni indennità globali per la protezione e la manutenzione dei biotopi d’importanza nazionale, regionale e locale, nonché per la compensazione ecologica.
@@ -484,9 +491,9 @@ Per l’acclimazione di specie, sottospecie e razze animali e vegetali forestier
 
 [^art_23-1]: Nuovo testo giusta l’art. 27 n. 2 della LF del 20 giu. 1986 su la caccia e la protezione dei mammiferi e degli uccelli selvatici, in vigore dal 1° apr. 1988 (RU 1988 506; FF 1983 II 1169). 
 
-## Capo 3a:[^capo_3a_67-1]
+## Capo 3a:[^capo_3a_68-1]
 
-[^capo_3a_67-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
+[^capo_3a_68-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
 ## Paludi e zone palustri di particolare bellezza e d’importanza nazionale 
 
@@ -541,13 +548,12 @@ La protezione delle paludi di particolare bellezza e d’importanza nazionale è
 <sup>2</sup> Fermo restando il presupposto del capoverso 1, sono segnatamente ammissibili:
 
 - a. l’utilizzazione agricola e forestale;
-- b. la manutenzione e il rinnovo di costruzioni e impianti edificati lecitamente;
-- c. misure per proteggere l’uomo da catastrofi naturali;
+- b. la manutenzione e il rinnovo di costruzioni e impianti edificati lecitamente; c. misure per proteggere l’uomo da catastrofi naturali;
 - d. gli impianti infrastrutturali occorrenti per l’applicazione delle lettere a a c.
 
-## Capo 3b:[^capo_3b_72_parchi_d_importanza_nazionale-1] Parchi d’importanza nazionale
+## Capo 3b:[^capo_3b_73_parchi_d_importanza_nazionale-1] Parchi d’importanza nazionale
 
-[^capo_3b_72_parchi_d_importanza_nazionale-1]: Introdotto dal n. I della LF del 6 ott. 2006, in vigore dal 1° dic. 2007 (RU 2007 5237; FF 2005 1945). 
+[^capo_3b_73_parchi_d_importanza_nazionale-1]: Introdotto dal n. I della LF del 6 ott. 2006, in vigore dal 1° dic. 2007 (RU 2007 5237; FF 2005 1945). 
 
 ### Definizione e categorie
 
@@ -658,6 +664,64 @@ Il Consiglio federale emana prescrizioni per quanto concerne:
 
 [^art_23m-1]: RS 454 
 
+## Capo 3c:[^capo_3c_75_risorse_genetiche-1] Risorse genetiche
+
+[^capo_3c_75_risorse_genetiche-1]: Introdotto dall’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 12 ott. 2014 (RU 2014 2629; FF 2013 2531). 
+
+### Obbligo di diligenza
+
+#### Art. 23n[^art_23n-1] <a id="art-23n"></a>
+
+<sup>1</sup> Chi, conformemente al Protocollo di Nagoya, utilizza risorse genetiche o trae direttamente benefici dalla loro utilizzazione (utente) deve usare la diligenza richiesta dalle circostanze per garantire che:
+
+- a. l’accesso alle risorse genetiche sia avvenuto legalmente; e
+- b. siano state stabilite di comune accordo condizioni per la giusta ed equa condivisione di questi benefici.
+
+<sup>2</sup> Non sottostanno all’obbligo di diligenza le risorse genetiche:
+
+- a. che provengono da un Paese che non è Parte del Protocollo di Nagoya;
+- b. che provengono da un Paese che non prevede norme nazionali relative all’accesso e alla condivisione dei benefici;
+- c. che provengono da un territorio situato al di fuori dei limiti della giurisdizione nazionale di una Parte del Protocollo di Nagoya;
+- d. la cui utilizzazione specifica sottostà a uno strumento internazionale specifico secondo l’articolo 4 del Protocollo di Nagoya;
+- e. che sono risorse genetiche umane;
+- f. che in quanto merci o beni di consumo non sono utilizzate come risorse genetiche ai sensi del Protocollo di Nagoya.
+
+<sup>3</sup> Per utilizzazione delle risorse genetiche secondo il capoverso 1 s’intendono le attività di ricerca e sviluppo sulla composizione genetica o biochimica delle risorse genetiche, anche attraverso l’applicazione della biotecnologia.
+
+<sup>4</sup> L’accesso di cui al capoverso 1 lettera a è legale se, conformemente al Protocollo di Nagoya, è in accordo con le norme nazionali relative all’accesso e alla condivisione dei benefici della Parte del Protocollo di Nagoya che mette a disposizione la risorsa.
+
+<sup>5</sup> Se i requisiti di cui al capoverso 1 lettere a e b non sono soddisfatti, l’utente deve provvedere al loro adempimento a posteriori oppure rinunciare a utilizzare le risorse genetiche in questione o a trarre direttamente benefici dalla loro utilizzazione. Il Consiglio federale può prevedere che in situazioni d’emergenza i requisiti relativi alle risorse genetiche che sono agenti patogeni od organismi nocivi possono essere adempiuti in un secondo tempo.
+
+<sup>6</sup> Il Consiglio federale definisce le informazioni sulle risorse genetiche utilizzate che devono essere registrate e trasmesse agli utenti successivi.
+
+[^art_23n-1]: Vedi anche art. 25d. 
+
+### Obbligo di notifica
+
+#### Art. 23o[^art_23o-1] <a id="art-23o"></a>
+
+<sup>1</sup> Il rispetto dell’obbligo di diligenza deve essere notificato all’UFAM prima dell’ottenimento dell’autorizzazione di messa in commercio oppure, se non è necessaria un’autorizzazione, prima della commercializzazione di prodotti il cui sviluppo si basa sull’utilizzazione di risorse genetiche.
+
+<sup>2</sup> Le informazioni relative al rispetto dell’obbligo di diligenza possono essere trasmesse al Centro di scambio d’informazioni di cui all’articolo 14 del Protocollo di Nagoya e alle autorità nazionali competenti delle Parti del Protocollo di Nagoya. Il nome della persona notificante, il prodotto da commercializzare, la risorsa genetica utilizzata, il momento dell’accesso alla stessa, nonché la sua fonte sono consultabili pubblicamente.
+
+<sup>3</sup> Il Consiglio federale designa i servizi cui compete la verifica del rispetto dell’obbligo di notifica. Può prevedere deroghe all’obbligo di notifica se la verifica o il rispetto dell’obbligo di diligenza sono garantiti in altro modo.
+
+[^art_23o-1]: Vedi anche art. 25d. 
+
+### Conoscenze tradizionali
+
+#### Art. 23p <a id="art-23p"></a>
+
+Gli articoli 23n e 23o si applicano anche alle conoscenze tradizionali associate alle risorse genetiche e detenute dalle comunità indigene e locali, per quanto tali conoscenze non siano già di dominio pubblico.
+
+### Risorse genetiche in Svizzera
+
+#### Art. 23q <a id="art-23q"></a>
+
+<sup>1</sup> Il Consiglio federale può subordinare l’accesso alle risorse genetiche in Svizzera a una notifica o a un’autorizzazione nonché, a titolo complementare, a un accordo che disciplini la loro utilizzazione e la condivisione dei benefici derivanti da tale utilizzazione.
+
+<sup>2</sup> La Confederazione può sostenere la conservazione e l’uso sostenibile delle risorse genetiche.
+
 ## Capo 4: Disposizioni penali
 
 ### Delitti
@@ -686,16 +750,18 @@ Il Consiglio federale emana prescrizioni per quanto concerne:
 
 #### Art. 24a[^art_24a-1] <a id="art-24a"></a>
 
-È punito con la multa fino a 20 000 franchi chiunque:
+<sup>1</sup> È punito con la multa fino a 20 000 franchi chiunque:
 
-- a. disattende una condizione o un onere che, richiamata la presente disposizione penale, gli sono imposti nell’assegnazione di un sussidio federale;
-- b.[^art_24a-2] contravviene a una disposizione esecutiva emanata in virtù degli articoli 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d e 25a e la cui violazione è stata dichiarata punibile.
+- a. disattende una condizione o un onere che, richiamata la presente disposizione penale, gli sono imposti nell’assegnazione di un sussidio federale; b.[^art_24a-2] contravviene a una disposizione esecutiva emanata in virtù degli articoli 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d e 25a e la cui violazione è stata dichiarata punibile.
 - c. senza averne diritto compie un atto sottoposto all’obbligo di un permesso giusta gli articoli 19, 22 capoverso 1 o 23.
+
+<sup>2</sup> È punito con la multa fino a 100 000 franchi chiunque intenzionalmente non fornisce le indicazioni di cui all’articolo 23o o in merito fornisce indicazioni false; se l’autore ha agito per negligenza, la pena è della multa fino a 40 000 franchi. Il giudice può ordinare la pubblicazione della sentenza.[^art_24a-3]
 
 [^art_24a-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254; FF 1985 II 1261). 
 [^art_24a-2]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 (RU 1997 1152; FF 1995 IV 589) 
+[^art_24a-3]: Introdotto dall’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 12 ott. 2014 (RU 2014 2629; FF 2013 2531). 
 
-### Applicazione a persone
+### Applicazione a persone giuridiche e a società commerciali
 
 #### Art. 24b[^art_24b-1] <a id="art-24b"></a>
 
@@ -713,16 +779,11 @@ Sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974[^art_
 [^art_24c-1]: Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo testo giusta l’art. 334 del Codice penale (RU 54 799, 57 1408 e CS 3 187; FF 1918 II 1), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
 [^art_24c-2]: RS 311.0 
 
-### Azione penale
-
-#### Art. 24 d [^art_24d-1] <a id="art-24-2"></a>
+#### Art. 24d [^art_24d-1] <a id="art-24d"></a>
 
 <sup>1</sup> L’azione penale spetta ai Cantoni.
 
-<sup>2</sup> …[^art_24d-2]
-
 [^art_24d-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254; FF 1985 II 1261). 
-[^art_24d-2]: Introdotto dal n. I della LF del 21 giu. 1996 (RU 1997 1152; FF 1995 IV 589). Abrogato dal n. 1 dell’all. 1 alla LF del 16 mar. 2012 sulla circolazione delle specie di fauna e di flora protette, con effetto dal 1° ott. 2013 (RU 2013 3095; FF 2011 6219). 
 
 ### Ripristino
 
@@ -738,15 +799,15 @@ Indipendentemente da un procedimento penale, chiunque danneggia una rarità natu
 
 ## Capo 5: Esecuzione, organizzazione e informazione[^capo_5_esecuzione_organizzazione_e_infor-1]
 
-[^capo_5_esecuzione_organizzazione_e_infor-1]: Nuovo testo giusta l’all. alla LF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 1° set. 2014 (RU 2014 2629; FF 2013 2531). 
+[^capo_5_esecuzione_organizzazione_e_infor-1]: Nuovo testo giusta l’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 1° set. 2014 (RU 2014 2629; FF 2013 2531). 
 
-### Competenze esecutive dei
+### Competenze esecutive dei Cantoni
 
 #### Art. 24f[^art_24f-1] <a id="art-24f"></a>
 
 I Cantoni eseguono la presente legge, per quanto questa non deleghi l’esecuzione alla Confederazione. Emanano le disposizioni necessarie.
 
-[^art_24f-1]: Introdotto dall’all. alla LF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 1° set. 2014 (RU 2014 2629; FF 2013 2531). 
+[^art_24f-1]: Introdotto dall’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 1° set. 2014 (RU 2014 2629; FF 2013 2531). 
 
 ### Vigilanza e coordinamento da parte della Confederazione
 
@@ -756,7 +817,7 @@ I Cantoni eseguono la presente legge, per quanto questa non deleghi l’esecuzio
 
 <sup>2</sup> Coordina le misure esecutive dei Cantoni e dei servizi federali interessati.
 
-[^art_24g-1]: Introdotto dall’all. alla LF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 1° set. 2014 (RU 2014 2629; FF 2013 2531). 
+[^art_24g-1]: Introdotto dall’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 1° set. 2014 (RU 2014 2629; FF 2013 2531). 
 
 ### Competenze esecutive della Confederazione
 
@@ -766,13 +827,12 @@ I Cantoni eseguono la presente legge, per quanto questa non deleghi l’esecuzio
 
 <sup>2</sup> Se la procedura di cui al capoverso 1 è inadeguata per determinati compiti, il Consiglio federale ne disciplina l’esecuzione da parte dei servizi federali interessati.
 
-<sup>3</sup> …[^art_24h-3]
+<sup>3</sup> La Confederazione esegue le disposizioni concernenti le risorse genetiche (art. 23n−23q); per determinati compiti parziali può far capo ai Cantoni.
 
 <sup>4</sup> Le autorità esecutive federali tengono conto delle misure di protezione della natura e del paesaggio previste dai Cantoni.
 
-[^art_24h-1]: Introdotto dall’all. alla LF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 1° set. 2014 (RU 2014 2629; FF 2013 2531). 
-[^art_24h-2]: RS 172.010 
-[^art_24h-3]: In vigore dal 12 ott. 2014 (RU 2014 2629). 
+[^art_24h-1]: Introdotto dall’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 1° set. 2014, cpv. 3 in vigore dal 12 ott. 2014 (RU 2014 2629; FF 2013 2531). 
+[^art_24h-2]: RS 172.010
 
 ### Organizzazione[^organizzazione-1]
 
@@ -816,6 +876,14 @@ I Cantoni eseguono la presente legge, per quanto questa non deleghi l’esecuzio
 
 [^art_25c-1]: Introdotto dal n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica (RU 2003 4803; FF 2000 2145). Abrogato dal n. 43 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).  
 
+### Disposizione transitoria della modifica del 21 marzo 2014
+
+#### Art. 25d[^art_25d-1] <a id="art-25d"></a>
+
+Gli articoli 23n e 23o si applicano ai fatti in relazione a un accesso a risorse genetiche avvenuto dopo la loro entrata in vigore.
+
+[^art_25d-1]: Introdotto dall’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 12 ott. 2014 (RU 2014 2629; FF 2013 2531). 
+
 ### Entrata in vigore[^entrata_in_vigore-1]
 
 [^entrata_in_vigore-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
@@ -824,6 +892,8 @@ I Cantoni eseguono la presente legge, per quanto questa non deleghi l’esecuzio
 
 Il Consiglio federale stabilisce il giorno dell’entrata in vigore della presente legge. Esso dà le disposizioni d’applicazione necessarie.
 
-Data dell’entrata in vigore: 1° gennaio 1967105
+<sup>94</sup> Introdotto dal n. I della LF del 21 giu. 1996 (RU 1997 1152; FF 1995 IV 589). Abrogato dal n. 1 dell’all. 1 alla LF del 16 mar. 2012 sulla circolazione delle specie di fauna e di flora protette, con effetto dal 1° ott. 2013 (RU 2013 3095; FF 2011 6219). 
 
-<sup>105</sup> DCF del 27 dic. 1966. 
+Data dell’entrata in vigore: 1° gennaio 1967110
+
+<sup>110</sup> DCF del 27 dic. 1966. 
