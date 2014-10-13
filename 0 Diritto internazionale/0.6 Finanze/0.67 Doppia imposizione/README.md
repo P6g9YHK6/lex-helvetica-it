@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 119](https://img.shields.io/badge/Atti-119-A3261F)
+![Atti: 120](https://img.shields.io/badge/Atti-120-A3261F)
 
 ## Atti
 
@@ -16,6 +16,7 @@
 | [0.672.914.95](0.672.914.95%20Accordo%20con%20il%20Governo%20del%20Regno%20d%27Arabia%20Saudita%20per%20l%27esonero%20reciproco%20dalle%20imposte%20sulle%E2%80%A6%20%281999%29.md) | Accordo del 20 febbraio 1999 fra il Consiglio federale svizzero e il Governo del Regno d'Arabia Saudita per l'esonero reciproco dalle imposte sulle attività collegate al trasporto aereo internazionale |  | 2000-09-27 | 2000-09-27 ([RU 2001 2193](https://fedlex.data.admin.ch/eli/oc/2001/317)) |
 | [0.672.915.45](0.672.915.45%20Scambio%20di%20note%20con%20l%27Argentina%20concernente%20l%27imposizione%20delle%20imprese%20di%20navigazione%20marittima%E2%80%A6%20%281950%29.md) | Scambio di note del 13 gennaio 1950 tra la Svizzera e l'Argentina concernente l'imposizione delle imprese di navigazione marittima o aerea |  | 1946-01-01 | 2013-01-01 ([RU 1950 575](https://fedlex.data.admin.ch/eli/oc/1950/563_583_575)) |
 | [0.672.915.61](0.672.915.61%20Convenzione%20con%20la%20Repubblica%20di%20Armenia%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%E2%80%A6%20%28con%20Prot.%29.md) | Convenzione del 12 giugno 2006 tra la Confederazione Svizzera e la Repubblica di Armenia per evitare le doppie imposizioni in materia d'imposte sul reddito e sul patrimonio (con Prot.) |  | 2007-11-07 | 2007-11-07 ([RU 2008 165](https://fedlex.data.admin.ch/eli/oc/2008/55)) |
+| [0.672.915.81](0.672.915.81%20Convenzione%20con%20l%27Australia%20per%20evitare%20la%20doppia%20imposizione%20in%20materia%20di%20imposte%E2%80%A6%20%28con%20Prot.%29.md) | Convenzione del 30 luglio 2013 tra la Confederazione Svizzera e l'Australia per evitare la doppia imposizione in materia di imposte sul reddito (con Prot.) |  | 2014-10-14 | 2014-10-14 ([RU 2014 3507](https://fedlex.data.admin.ch/eli/oc/2014/610)) |
 | [0.672.916.31](0.672.916.31%20Convenzione%20con%20la%20Repubblica%20d%27Austria%20intesa%20ad%20evitare%E2%80%A6%20%28con%20Protocollo%20e%20scambio%20di%20lettere%29.md) | Convenzione del 30 gennaio 1974 tra la Confederazione Svizzera e la Repubblica d'Austria intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito e sulla sostanza (con Protocollo e scambio di lettere) |  | 1974-12-04 | 2012-11-14 ([RU 1974 2083](https://fedlex.data.admin.ch/eli/oc/1974/2083_2083_2083)) |
 | [0.672.916.311](0.672.916.311%20Accordo%20con%20l%27Austria%20circa%20le%20modalit%C3%A0%20di%20sgravio%20per%20dividendi%2C%20interessi%20e%20diritti%20di%20licenza%20%281974%29.md) | Accordo del 5/6 dicembre 1974 tra la Svizzera e l'Austria circa le modalità di sgravio per dividendi, interessi e diritti di licenza |  | 1975-02-03 | 1975-02-03 ([RU 1975 164](https://fedlex.data.admin.ch/eli/oc/1975/164_164_164)) |
 | [0.672.916.32](0.672.916.32%20Convenzione%20con%20la%20Repubblica%20d%27Austria%20intesa%20a%20evitare%20la%20doppia%20imposizione%20in%20materia%E2%80%A6%20%281974%29.md) | Convenzione del 30 gennaio 1974 tra la Confederazione Svizzera e la Repubblica d'Austria intesa a evitare la doppia imposizione in materia di imposte sulle successioni |  | 1974-12-04 | 1974-12-04 ([RU 1974 2083](https://fedlex.data.admin.ch/eli/oc/1974/2083_2083_2083)) |
