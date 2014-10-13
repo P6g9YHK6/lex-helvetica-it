@@ -2,11 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.651.367.31](0.651.367.31%20Accordo%20con%20Guernsey%20sullo%20scambio%20di%20informazioni%20in%20materia%20fiscale%20%282013%29.md) | Accordo dell' 11 settembre 2013 tra la Confederazione Svizzera e Guernsey sullo scambio di informazioni in materia fiscale |  | 2014-10-14 | 2014-10-14 ([RU 2014 3391](https://fedlex.data.admin.ch/eli/oc/2014/589)) |
+| [0.651.367.36](0.651.367.36%20Accordo%20con%20l%27Isola%20di%20Man%20sullo%20scambio%20di%20informazioni%20in%20materia%20fiscale%20%282013%29.md) | Accordo del 28 agosto 2013 tra la Confederazione Svizzera e l'Isola di Man sullo scambio di informazioni in materia fiscale |  | 2014-10-14 | 2014-10-14 ([RU 2014 3391](https://fedlex.data.admin.ch/eli/oc/2014/589)) |
 | [0.651.367.52](0.651.367.52%20Accordo%20con%20Jersey%20sullo%20scambio%20di%20informazioni%20in%20materia%20fiscale%20%282013%29.md) | Accordo del 16 settembre 2013 tra la Confederazione Svizzera e Jersey sullo scambio di informazioni in materia fiscale |  | 2014-10-14 | 2014-10-14 ([RU 2014 3391](https://fedlex.data.admin.ch/eli/oc/2014/589)) |
