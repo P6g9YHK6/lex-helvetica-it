@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -15,3 +15,4 @@
 | [142.205](142.205%20Ordinanza%20sull%27integrazione%20degli%20stranieri%20%28OIntS%29.md) | Ordinanza del 24 ottobre 2007 sull'integrazione degli stranieri (OIntS) | OIntS | 2008-01-01 | 2014-01-01 ([RU 2013 5351](https://fedlex.data.admin.ch/eli/oc/2013/854)) |
 | [142.209](142.209%20Ordinanza%20sugli%20emolumenti%20della%20legge%20federale%20sugli%20stranieri%20e%20la%20loro%20integrazione%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 24 ottobre 2007 sugli emolumenti della legge federale sugli stranieri e la loro integrazione (Ordinanza sugli emolumenti LStrI, OEmol-LStrI) | OEmol-LStrI | 2008-01-01 | 2013-12-01 ([RU 2013 3683](https://fedlex.data.admin.ch/eli/oc/2013/688)) |
 | [142.281](142.281%20Ordinanza%20concernente%20l%27esecuzione%20dell%27allontanamento%20e%20dell%27espulsione%20di%20stranieri%20%28OEAE%29.md) | Ordinanza dell' 11 agosto 1999 concernente l'esecuzione dell'allontanamento e dell'espulsione di stranieri (OEAE) | OEAE | 1999-10-01 | 2014-02-01 ([RU 2014 865](https://fedlex.data.admin.ch/eli/oc/2014/183)) |
+| [142.281.3](142.281.3%20Ordinanza%20del%20DFGP%20sui%20sussidi%20di%20costruzione%20della%20Confederazione%20agli%20istituti%20per%20l%27esecuzione%E2%80%A6.md) | Ordinanza del DFGP del 22 settembre 2014 sui sussidi di costruzione della Confederazione agli istituti per l'esecuzione delle misure coercitive di diritto degli stranieri |  | 2014-10-15 | 2014-10-15 ([RU 2014 3111](https://fedlex.data.admin.ch/eli/oc/2014/522)) |
