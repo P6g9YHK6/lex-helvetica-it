@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 42](https://img.shields.io/badge/Atti-42-A3261F)
+![Atti: 41](https://img.shields.io/badge/Atti-41-A3261F)
 
 ## Atti
 
@@ -25,7 +25,6 @@
 | [748.127.6](748.127.6%20Ordinanza%20del%20DATEC%20sull%27applicabilit%C3%A0%20delle%20prescrizioni%20CE%20nel%20settore%20della%20sicurezza%20aerea.md) | Ordinanza del DATEC del 20 novembre 2006 sull'applicabilità delle prescrizioni CE nel settore della sicurezza aerea |  | 2006-12-01 | 2006-12-01 ([RU 2006 4663](https://fedlex.data.admin.ch/eli/oc/2006/710)) |
 | [748.127.7](748.127.7%20Ordinanza%20del%20DATEC%20sull%27attuazione%20dei%20requisiti%20concernenti%20le%20operazioni%20di%20volo%20secondo%E2%80%A6.md) | Ordinanza del DATEC del 17 dicembre 2013 sull'attuazione dei requisiti concernenti le operazioni di volo secondo il regolamento (UE) n. 965/2012 |  | 2014-02-01 | 2014-02-01 ([RU 2014 181](https://fedlex.data.admin.ch/eli/oc/2014/25)) |
 | [748.127.8](748.127.8%20Ordinanza%20del%20DATEC%20relativa%20ai%20periodi%20di%20volo%20e%20di%20servizio%20e%20all%27organizzazione%20dell%27orario%E2%80%A6.md) | Ordinanza del DATEC del 26 settembre 2008 relativa ai periodi di volo e di servizio e all'organizzazione dell'orario di lavoro nel traffico aereo commerciale mediante velivoli (Ordinanza sui periodi di volo e di servizio) |  | 2008-10-01 | 2011-04-01 ([RU 2011 1155](https://fedlex.data.admin.ch/eli/oc/2011/168)) |
-| [748.127.9](748.127.9%20Ordinanza%20del%20DATEC%20concernente%20l%27esercizio%20di%20elicotteri%20per%20il%20trasporto%20commerciale%E2%80%A6%20%28OJAR-OPS%203%29.md) | Ordinanza del DATEC del 14 ottobre 2008 concernente l'esercizio di elicotteri per il trasporto commerciale di persone o merci (OJAR-OPS 3) | OJAR-OPS 3 | 2008-11-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [748.128](748.128%20Ordinanza%20concernente%20la%20delimitazione%20del%20traffico%20di%20linea%20dagli%20altri%20tipi%20di%20traffico%20aereo%E2%80%A6.md) | Ordinanza dell'11 agosto 1993 concernente la delimitazione del traffico di linea dagli altri tipi di traffico aereo commerciale |  | 1993-09-01 | 1993-09-01 ([RU 1993 2417](https://fedlex.data.admin.ch/eli/oc/1993/2417_2417_2417)) |
 | [748.131.1](748.131.1%20Ordinanza%20sull%27infrastruttura%20aeronautica%20%28OSIA%29.md) | Ordinanza del 23 novembre 1994 sull'infrastruttura aeronautica (OSIA) | OSIA | 1995-01-01 | 2014-09-01 ([RU 2014 1339](https://fedlex.data.admin.ch/eli/oc/2014/286)) |
 | [748.131.121.8](748.131.121.8%20Ordinanza%20del%20DATEC%20sul%20capo%20d%27aerodromo%20%28Ordinanza%20sul%20capo%20d%27aerodromo%29.md) | Ordinanza del DATEC del 13 febbraio 2008 sul capo d'aerodromo (Ordinanza sul capo d'aerodromo) |  | 2008-03-15 | 2011-04-01 ([RU 2011 1155](https://fedlex.data.admin.ch/eli/oc/2011/168)) |
