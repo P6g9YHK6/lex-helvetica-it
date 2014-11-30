@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 43](https://img.shields.io/badge/Atti-43-A3261F)
+![Atti: 44](https://img.shields.io/badge/Atti-44-A3261F)
 
 ## Atti
 
@@ -22,6 +22,7 @@
 | [172.220.111.343.3](172.220.111.343.3%20Ordinanza%20del%20DFAE%20concernente%20l%27ordinanza%20sul%20personale%20federale%20%28O-OPers-DFAE%29.md) | Ordinanza del DFAE del 20 settembre 2002 concernente l'ordinanza sul personale federale (O-OPers-DFAE) | O-OPers-DFAE | 2002-10-01 | 2014-04-01 ([RU 2014 691](https://fedlex.data.admin.ch/eli/oc/2014/144)) |
 | [172.220.111.35](172.220.111.35%20Ordinanza%20concernente%20il%20pensionamento%20in%20particolari%20categorie%20di%20personale%20%28OPPCPers%29.md) | Ordinanza del 20 febbraio 2013 concernente il pensionamento in particolari categorie di personale (OPPCPers) | OPPCPers | 2013-04-01 | 2013-07-01 ([RU 2013 771](https://fedlex.data.admin.ch/eli/oc/2013/154)) |
 | [172.220.111.4](172.220.111.4%20Ordinanza%20sulla%20protezione%20dei%20dati%20personali%20del%20personale%20federale%20%28OPDPers%29.md) | Ordinanza del 26 ottobre 2011 sulla protezione dei dati personali del personale federale (OPDPers) | OPDPers | 2012-01-01 | 2013-08-01 ([RU 2013 2209](https://fedlex.data.admin.ch/eli/oc/2013/467)) |
+| [172.220.111.42](172.220.111.42%20Ordinanza%20sull%27elaborazione%20di%20dati%20personali%20nell%27Intranet%20e%20nell%27Extranet%E2%80%A6%20%28Ordinanza%20Web%20DFAE%29.md) | Ordinanza del 5 novembre 2014 sull'elaborazione di dati personali nell'Intranet e nell'Extranet del DFAE (Ordinanza Web DFAE) |  | 2014-12-01 | 2014-12-01 ([RU 2014 3795](https://fedlex.data.admin.ch/eli/oc/2014/655)) |
 | [172.220.111.7](172.220.111.7%20Ordinanza%20sul%20personale%20addetto%20alle%20pulizie%20di%20manutenzione.md) | Ordinanza del 30 novembre 2001 sul personale addetto alle pulizie di manutenzione |  | 2002-01-01 | 2010-01-01 ([RU 2009 6423](https://fedlex.data.admin.ch/eli/oc/2009/786)) |
 | [172.220.111.71](172.220.111.71%20Ordinanza%20del%20DFF%20sul%20personale%20addetto%20alle%20pulizie%20di%20manutenzione.md) | Ordinanza del DFF del 22 maggio 2002 sul personale addetto alle pulizie di manutenzione |  | 2002-07-01 | 2010-01-01 ([RU 2009 6577](https://fedlex.data.admin.ch/eli/oc/2009/813)) |
 | [172.220.111.9](172.220.111.9%20Ordinanza%20sul%20personale%20impiegato%20per%20la%20promozione%20della%20pace%2C%20il%20rafforzamento%E2%80%A6%20%28OPers-PRA%29.md) | Ordinanza del 2 dicembre 2005 sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell'uomo e l'aiuto umanitario (OPers-PRA) | OPers-PRA | 2006-01-01 | 2013-07-01 ([RU 2013 1631](https://fedlex.data.admin.ch/eli/oc/2013/379)) |
