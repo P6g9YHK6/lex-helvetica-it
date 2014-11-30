@@ -3,43 +3,39 @@ sr: "251"
 title: "Legge federale del 6 ottobre 1995 sui cartelli e altre limitazioni della concorrenza (Legge sui cartelli, LCart)"
 short: "LCart"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20130501/it"
-version_date: "2013-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20141201/it"
+version_date: "2014-12-01"
 type: "Legge federale"
 adopted: "1995-10-06"
 in_force_since: "1996-02-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Legge federale sui cartelli e altre limitazioni della concorrenza 
+# Legge federale sui cartelli e altre limitazioni della concorrenza
 
-## (Legge sui cartelli, LCart)
+(Legge sui cartelli, LCart)
 
-del 6 ottobre 1995 (Stato 1° maggio 2013)
+del 6 ottobre 1995 (Stato 1° dicembre 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 27 capoverso 1, 96[^legge_sui_cartelli_lcart-1], 97 capoverso 2 e 122[^legge_sui_cartelli_lcart-2] della Costituzione federale[^legge_sui_cartelli_lcart-3];[^legge_sui_cartelli_lcart-4] viste le disposizioni in materia di concorrenza contemplate dagli accordi internazionali; visto il messaggio del Consiglio federale del 23 novembre 1994[^legge_sui_cartelli_lcart-5],
+visti gli articoli 27 capoverso 1, 96[^preamble-1], 97 capoverso 2 e 122[^preamble-2] della Costituzione <br>federale[^preamble-3];[^preamble-4]<br>viste le disposizioni in materia di concorrenza contemplate dagli accordi <br>internazionali;<br>visto il messaggio del Consiglio federale del 23 novembre 1994[^preamble-5],
 
 decreta:
 
-[^legge_sui_cartelli_lcart-1]: A questa disp. corrisponde l’art. 31bis della Cost. federale del 29 mag. 18 [CS 1 3]. 
-[^legge_sui_cartelli_lcart-2]: A questa disp. corrisponde l’art. 64 della Cost. federale del 29 mag. 1874 [CS 1 3]. 
-[^legge_sui_cartelli_lcart-3]: RS 101 
-[^legge_sui_cartelli_lcart-4]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
-[^legge_sui_cartelli_lcart-5]: FF 1995 I 389 
+[^preamble-1]: A questa disp. corrisponde l’art. 31<sup>bis</sup> della Cost. federale del 29 mag. 18 [CS **1** 3].
+[^preamble-2]: A questa disp. corrisponde l’art. 64 della Cost. federale del 29 mag. 1874 [CS **1** 3].
+[^preamble-3]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-4]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 ([RU **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [FF **2002** 1835](https://fedlex.data.admin.ch/eli/fga/2002/265)[4927](https://fedlex.data.admin.ch/eli/fga/2002/848)).
+[^preamble-5]: [FF **1995** I 389](https://fedlex.data.admin.ch/eli/fga/1995/1_468_472_389)
 
 ## Capitolo 1: Disposizioni generali
 
-### Art. 1 <a id="art-1"></a>
-
-Scopo
+### Art. 1 Scopo <a id="art-1"></a>
 
 La legge ha lo scopo di impedire gli effetti nocivi di ordine economico o sociale dovuti ai cartelli e alle altre limitazioni della concorrenza e di promuovere in tal modo la concorrenza nell’interesse di un’economia di mercato fondata su un ordine liberale.
 
-### Art. 2 <a id="art-2"></a>
-
-Campo d’applicazione
+### Art. 2 Campo d’applicazione <a id="art-2"></a>
 
 <sup>1</sup> La presente legge si applica alle imprese di diritto privato e di diritto pubblico che fanno parte di un cartello o di altri accordi in materia di concorrenza, dominano il mercato o partecipano a concentrazioni di imprese.
 
@@ -47,11 +43,9 @@ Campo d’applicazione
 
 <sup>2</sup> Essa è applicabile a fattispecie che esplicano i loro effetti in Svizzera, anche se si sono verificate all’estero.
 
-[^art_2-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
+[^art_2-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 ([RU **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [FF **2002** 1835](https://fedlex.data.admin.ch/eli/fga/2002/265)[4927](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
-### Art. 3 <a id="art-3"></a>
-
-Relazioni con altre prescrizioni legali
+### Art. 3 Relazioni con altre prescrizioni legali <a id="art-3"></a>
 
 <sup>1</sup> Sono fatte salve le prescrizioni che vietano la concorrenza per determinati beni o servizi su un mercato, in particolare:
 
@@ -62,12 +56,10 @@ Relazioni con altre prescrizioni legali
 
 <sup>3</sup> Le procedure previste dalla presente legge in vista della valutazione delle limitazioni della concorrenza hanno il primato su quelle previste dalla legge federale del 20 dicembre 1985[^art_3-2] sulla sorveglianza dei prezzi, salvo disposizione contraria pattuita tra la Commissione della concorrenza e il Sorvegliante dei prezzi.
 
-[^art_3-1]: Per. introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
-[^art_3-2]: RS 942.20 
+[^art_3-1]: Per. introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 ([RU **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [FF **2002** 1835](https://fedlex.data.admin.ch/eli/fga/2002/265)[4927](https://fedlex.data.admin.ch/eli/fga/2002/848)).
+[^art_3-2]: [RS **942.20**](https://fedlex.data.admin.ch/eli/cc/1986/895_895_895)
 
-### Art. 4 <a id="art-4"></a>
-
-Definizioni
+### Art. 4 Definizioni <a id="art-4"></a>
 
 <sup>1</sup> Per accordi in materia di concorrenza si intendono le convenzioni con o senza forza obbligatoria, nonché le pratiche concordate da imprese di livello economico identico o diverso, nella misura in cui si prefiggono o provocano una limitazione della concorrenza.
 
@@ -78,13 +70,13 @@ Definizioni
 - a. la fusione di due o più imprese fino allora indipendenti le une dalle altre;
 - b. ogni operazione mediante la quale una o più imprese assumono, in particolare con l’acquisto di una partecipazione al capitale o con la conclusione di un contratto, il controllo diretto o indiretto di una o più imprese fino allora indipendenti o di una parte di esse.
 
-[^art_4-1]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
+[^art_4-1]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 ([RU **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [FF **2002** 1835](https://fedlex.data.admin.ch/eli/fga/2002/265)[4927](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
-## Capitolo 2: Disposizioni di diritto materiale Sezione 1: Limitazioni illecite della concorrenza 
+## Capitolo 2: Disposizioni di diritto materiale
 
-### Art. 5 <a id="art-5"></a>
+### Sezione 1: Limitazioni illecite della concorrenza
 
-Accordi illeciti
+#### Art. 5 Accordi illeciti <a id="art-5"></a>
 
 <sup>1</sup> Sono illeciti gli accordi in materia di concorrenza che intralciano notevolmente la concorrenza sul mercato di determinati beni o servizi e che non sono giustificati da motivi di efficienza economica, nonché quelli che provocano la soppressione di una concorrenza efficace.
 
@@ -101,11 +93,9 @@ Accordi illeciti
 
 <sup>4</sup> La soppressione di una concorrenza efficace è pure presunta in caso di accordi mediante i quali imprese collocate ai diversi livelli di mercato convengono prezzi minimi o fissi, nonché in caso di accordi relativi all’assegnazione di zone nell’ambito di contratti di distribuzione, per quanto vi si escludano vendite da parte di distributori esterni.[^art_5-1]
 
-[^art_5-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
+[^art_5-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 ([RU **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [FF **2002** 1835](https://fedlex.data.admin.ch/eli/fga/2002/265)[4927](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
-### Art. 6 <a id="art-6"></a>
-
-Tipi di accordi giustificati
+#### Art. 6 Tipi di accordi giustificati <a id="art-6"></a>
 
 <sup>1</sup> Nelle ordinanze o nelle comunicazioni possono essere descritte le esigenze in virtù delle quali gli accordi in materia di concorrenza vengono di norma considerati giustificati da motivi di efficienza economica. A tale scopo vengono in particolare presi in considerazione:
 
@@ -119,11 +109,9 @@ Tipi di accordi giustificati
 
 <sup>3</sup> Le comunicazioni vengono pubblicate nel Foglio federale da parte della Commissione della concorrenza. Il Consiglio federale emana le ordinanze di cui ai capoversi 1 e 2.
 
-[^art_6-1]: Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
+[^art_6-1]: Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 ([RU **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [FF **2002** 1835](https://fedlex.data.admin.ch/eli/fga/2002/265)[4927](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
-### Art. 7 <a id="art-7"></a>
-
-Pratiche illecite di imprese che dominano il mercato
+#### Art. 7 Pratiche illecite di imprese che dominano il mercato <a id="art-7"></a>
 
 <sup>1</sup> Le pratiche di imprese che dominano il mercato sono considerate illecite se, abusando della loro posizione sul mercato, tali imprese ostacolano l’accesso o l’esercizio della concorrenza delle altre imprese o svantaggiano i partner commerciali.
 
@@ -136,17 +124,13 @@ Pratiche illecite di imprese che dominano il mercato
 - e. la limitazione della produzione, dello smercio o dello sviluppo tecnico;
 - f. la subordinazione della conclusione di contratti all’assunzione o alla fornitura di ulteriori prestazioni da parte del partner.
 
-### Art. 8 <a id="art-8"></a>
-
-Autorizzazione eccezionale per motivi preponderanti di interesse pubblico
+#### Art. 8 Autorizzazione eccezionale per motivi preponderanti di interesse pubblico <a id="art-8"></a>
 
 Gli accordi in materia di concorrenza e le pratiche delle imprese che dominano il mercato, dichiarati illeciti dall’autorità competente, possono essere autorizzati dal Consiglio federale su richiesta degli interessati, se sono eccezionalmente necessari alla realizzazione di interessi pubblici preponderanti.
 
-## Sezione 2: Concentrazioni di imprese
+### Sezione 2: Concentrazioni di imprese
 
-### Art. 9 <a id="art-9"></a>
-
-Annuncio di progetti di concentrazione
+#### Art. 9 Annuncio di progetti di concentrazione <a id="art-9"></a>
 
 <sup>1</sup> I progetti di concentrazioni di imprese devono essere annunciati alla Commissione della concorrenza prima della loro esecuzione, sempreché durante l’ultimo esercizio prima della concentrazione:
 
@@ -164,13 +148,11 @@ Annuncio di progetti di concentrazione
 - a. adeguare alle circostanze gli importi stabiliti dai capoversi 1–3;
 - b. vincolare a speciali esigenze l’obbligo dell’annuncio per le concentrazioni di imprese in determinati settori economici.
 
-[^art_9-1]: Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
-[^art_9-2]: RS 952.0 
-[^art_9-3]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
+[^art_9-1]: Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° apr. 2004 ([RU **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [FF **2002** 1835](https://fedlex.data.admin.ch/eli/fga/2002/265)[4927](https://fedlex.data.admin.ch/eli/fga/2002/848)).
+[^art_9-2]: [RS **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_9-3]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 ([RU **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [FF **2002** 1835](https://fedlex.data.admin.ch/eli/fga/2002/265)[4927](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
-### Art. 10 <a id="art-10"></a>
-
-Valutazione delle concentrazioni
+#### Art. 10 Valutazione delle concentrazioni <a id="art-10"></a>
 
 <sup>1</sup> Le concentrazioni sottoposte all’obbligo di annuncio sottostanno ad un esame da parte della Commissione della concorrenza sempreché da un esame preliminare (art. 32 cpv. 1) risulti l’indizio che esse creino o rafforzino una posizione dominante.
 
@@ -183,20 +165,16 @@ Valutazione delle concentrazioni
 
 <sup>4</sup> Nella valutazione delle ripercussioni di una concentrazione sull’efficacia della concorrenza, la Commissione della concorrenza tiene parimenti conto dell’evoluzione del mercato nonché della posizione dell’impresa nella concorrenza internazionale.
 
-[^art_10-1]: RS 952.0 
-[^art_10-2]: Nuovo testo giusta il n. 8 dell'all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).  
+[^art_10-1]: [RS **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_10-2]: Nuovo testo giusta il n. 8 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 ([RU **2008** 5207](https://fedlex.data.admin.ch/eli/oc/2008/736); [FF **2006** 2625](https://fedlex.data.admin.ch/eli/fga/2006/303)).
 
-### Art. 11 <a id="art-11"></a>
-
-Autorizzazione eccezionale per motivi preponderanti di interesse pubblico
+#### Art. 11 Autorizzazione eccezionale per motivi preponderanti di interesse pubblico <a id="art-11"></a>
 
 Le concentrazioni di imprese vietate ai sensi dell’articolo 10 possono essere autorizzate dal Consiglio federale su richiesta delle imprese partecipanti se sono eccezionalmente necessarie alla realizzazione di interessi pubblici preponderanti.
 
 ## Capitolo 3: Disposizioni di procedura civile
 
-### Art. 12 <a id="art-12"></a>
-
-Azioni per limitazioni della concorrenza
+### Art. 12 Azioni per limitazioni della concorrenza <a id="art-12"></a>
 
 <sup>1</sup> Chiunque è impedito nell’accesso o nell’esercizio della concorrenza da una limitazione illecita della stessa può chiedere:
 
@@ -208,11 +186,9 @@ Azioni per limitazioni della concorrenza
 
 <sup>3</sup> Le azioni di cui al capoverso 1 competono anche alla persona che per causa di una limitazione lecita della concorrenza subisce un impedimento più grave di quello che esige l’attuazione della limitazione medesima.
 
-[^art_12-1]: RS 220 
+[^art_12-1]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
-### Art. 13 <a id="art-13"></a>
-
-Esercizio dell’azione di soppressione e di cessazione
+### Art. 13 Esercizio dell’azione di soppressione e di cessazione <a id="art-13"></a>
 
 Per garantire il diritto alla soppressione o alla cessazione della limitazione della concorrenza, il giudice può, su richiesta dell’attore, ordinare in particolare che:
 
@@ -221,11 +197,9 @@ Per garantire il diritto alla soppressione o alla cessazione della limitazione d
 
 ### Art. 14[^art_14-1] <a id="art-14"></a>
 
-[^art_14-1]: Abrogato dal n. II 16 dell'all. 1 al codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_14-1]: Abrogato dal n. II 16 dell’all. 1 al codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
-### Art. 15 <a id="art-15"></a>
-
-Valutazione della liceità di una limitazione della concorrenza
+### Art. 15 Valutazione della liceità di una limitazione della concorrenza <a id="art-15"></a>
 
 <sup>1</sup> Se nel caso di una procedura civile sorge una contestazione in merito alla liceità di una limitazione della concorrenza, la causa è trasmessa per parere alla Commissione della concorrenza.
 
@@ -233,13 +207,13 @@ Valutazione della liceità di una limitazione della concorrenza
 
 ### Art. 16 e 17[^art_16-1] <a id="art-16"></a>
 
-[^art_16-1]: Abrogati dal n. II 16 dell'all. 1 al codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_16-1]: Abrogati dal n. II 16 dell’all. 1 al codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
-## Capitolo 4: Disposizioni di procedura amministrativa Sezione 1: Autorità in materia di concorrenza 
+## Capitolo 4: Disposizioni di procedura amministrativa
 
-### Art. 18 <a id="art-18"></a>
+### Sezione 1: Autorità in materia di concorrenza
 
-Commissione della concorrenza
+#### Art. 18 Commissione della concorrenza <a id="art-18"></a>
 
 <sup>1</sup> Il Consiglio federale istituisce la Commissione della concorrenza e designa i membri della presidenza.[^art_18-1]
 
@@ -249,38 +223,30 @@ Commissione della concorrenza
 
 <sup>3</sup> La Commissione prende tutte le decisioni che non sono espressamente riservate ad altre autorità. Emana raccomandazioni (art. 45 cpv. 2) e preavvisi (art. 46 cpv. 2) all’indirizzo delle autorità politiche e fornisce pareri (art. 47 cpv. 1).
 
-[^art_18-1]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
-[^art_18-2]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
+[^art_18-1]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 ([RU **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [FF **2002** 1835](https://fedlex.data.admin.ch/eli/fga/2002/265)[4927](https://fedlex.data.admin.ch/eli/fga/2002/848)).
+[^art_18-2]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 ([RU **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [FF **2002** 1835](https://fedlex.data.admin.ch/eli/fga/2002/265)[4927](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
-### Art. 19 <a id="art-19"></a>
-
-Organizzazione
+#### Art. 19 Organizzazione <a id="art-19"></a>
 
 <sup>1</sup> La Commissione è indipendente dalle autorità amministrative. Essa può strutturarsi in Camere dotate di competenze decisionali autonome. In singoli casi può autorizzare un membro della presidenza a sbrigare direttamente casi urgenti o di secondaria importanza.
 
 <sup>2</sup> La Commissione è aggregata amministrativamente al Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^art_19-1].
 
-[^art_19-1]: Nuova espr. giusta il n. I 6 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo. 
+[^art_19-1]: Nuova espr. giusta il n. I 6 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 ([RU **2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)). Di detta mod. è tenuto conto in tutto il presente testo.
 
-### Art. 20 <a id="art-20"></a>
-
-Regolamento interno
+#### Art. 20 Regolamento interno <a id="art-20"></a>
 
 <sup>1</sup> La Commissione emana un regolamento interno che disciplina in particolare i dettagli organizzativi, segnatamente le competenze della presidenza, delle singole camere e del plenum.
 
 <sup>2</sup> Il regolamento interno deve essere approvato dal Consiglio federale.
 
-### Art. 21 <a id="art-21"></a>
-
-Decisioni
+#### Art. 21 Decisioni <a id="art-21"></a>
 
 <sup>1</sup> La Commissione e le sue camere deliberano validamente se sono presenti almeno la metà dei membri, ma in ogni caso almeno tre membri.
 
 <sup>2</sup> Le decisioni sono prese alla maggioranza semplice dei membri presenti; a parità di voti prevale quello del presidente.
 
-### Art. 22 <a id="art-22"></a>
-
-Ricusazione di membri della Commissione
+#### Art. 22 Ricusazione di membri della Commissione <a id="art-22"></a>
 
 <sup>1</sup> I membri della Commissione devono ricusarsi qualora sussista un motivo di ricusazione secondo l’articolo 10 della legge federale del 20 dicembre 1968[^art_22-1] sulla procedura amministrativa.
 
@@ -288,27 +254,21 @@ Ricusazione di membri della Commissione
 
 <sup>3</sup> Se la ricusazione è contestata, la Commissione o la pertinente camera decidono in assenza del membro interessato.
 
-[^art_22-1]: RS 172.021 
+[^art_22-1]: [RS **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
 
-### Art. 23 <a id="art-23"></a>
-
-Compiti della segreteria
+#### Art. 23 Compiti della segreteria <a id="art-23"></a>
 
 <sup>1</sup> La segreteria prepara gli affari della Commissione, esegue le inchieste e emana unitamente a un membro della presidenza le necessarie decisioni di procedura. Essa presenta proposte alla Commissione e ne esegue le decisioni. Tratta direttamente con gli interessati, i terzi e le autorità.
 
 <sup>2</sup> La segreteria allestisce preavvisi (art. 46 cpv. 1) e consiglia i servizi e le imprese su questioni concernenti la presente legge.
 
-### Art. 24 <a id="art-24"></a>
-
-Personale della segreteria
+#### Art. 24 Personale della segreteria <a id="art-24"></a>
 
 <sup>1</sup> Il Consiglio federale nomina la direzione e la Commissione il rimanente personale della segreteria.
 
 <sup>2</sup> Il rapporto di servizio è disciplinato dalla legislazione sul personale della Confederazione.
 
-### Art. 25 <a id="art-25"></a>
-
-Segreto d’ufficio e d’affari
+#### Art. 25 Segreto d’ufficio e d’affari <a id="art-25"></a>
 
 <sup>1</sup> Le autorità in materia di concorrenza serbano il segreto d’ufficio.
 
@@ -318,11 +278,9 @@ Segreto d’ufficio e d’affari
 
 <sup>4</sup> Le pubblicazioni delle autorità della concorrenza non devono rivelare alcun segreto d’affari.
 
-## Sezione 2: Inchieste su limitazioni della concorrenza
+### Sezione 2: Inchieste su limitazioni della concorrenza
 
-### Art. 26 <a id="art-26"></a>
-
-Inchiesta preliminare
+#### Art. 26 Inchiesta preliminare <a id="art-26"></a>
 
 <sup>1</sup> La segreteria può effettuare inchieste preliminari d’ufficio, su richiesta degli interessati o su denuncia di terzi.
 
@@ -330,17 +288,13 @@ Inchiesta preliminare
 
 <sup>3</sup> La procedura di inchiesta preliminare non dà diritto alla consultazione degli atti.
 
-### Art. 27 <a id="art-27"></a>
-
-Apertura di un’inchiesta
+#### Art. 27 Apertura di un’inchiesta <a id="art-27"></a>
 
 <sup>1</sup> Se esistono indizi di una limitazione illecita della concorrenza, la segreteria apre un’inchiesta d’intesa con un membro della presidenza. L’inchiesta viene aperta in ogni caso se la segreteria vi è invitata dalla Commissione o dal DEFR.
 
 <sup>2</sup> La Commissione decide quali delle inchieste aperte devono essere trattate prioritariamente.
 
-### Art. 28 <a id="art-28"></a>
-
-Comunicazione
+#### Art. 28 Comunicazione <a id="art-28"></a>
 
 <sup>1</sup> La segreteria comunica l’apertura dell’inchiesta mediante pubblicazione ufficiale.
 
@@ -348,17 +302,13 @@ Comunicazione
 
 <sup>3</sup> L’omissione della pubblicazione non impedisce gli atti d’inchiesta.
 
-### Art. 29 <a id="art-29"></a>
-
-Conciliazione
+#### Art. 29 Conciliazione <a id="art-29"></a>
 
 <sup>1</sup> Qualora reputi illecita una limitazione della concorrenza, la segreteria della Commissione può proporre alle parti una conciliazione sulle modalità della sua soppressione.
 
 <sup>2</sup> La conciliazione va redatta per scritto e necessita dell’approvazione della Commissione.
 
-### Art. 30 <a id="art-30"></a>
-
-Decisione
+#### Art. 30 Decisione <a id="art-30"></a>
 
 <sup>1</sup> La Commissione decide su proposta della segreteria le misure da adottare o l’approvazione della conciliazione.
 
@@ -366,9 +316,7 @@ Decisione
 
 <sup>3</sup> Se le circostanze di fatto o giuridiche hanno subìto modificazioni essenziali, la Commissione può revocare o modificare la sua decisione su proposta della segreteria o degli interessati.
 
-### Art. 31 <a id="art-31"></a>
-
-Autorizzazione eccezionale
+#### Art. 31 Autorizzazione eccezionale <a id="art-31"></a>
 
 <sup>1</sup> Qualora la Commissione della concorrenza abbia deciso che una limitazione della concorrenza è illecita, le parti possono chiedere entro 30 giorni per il tramite del DEFR un’autorizzazione eccezionale del Consiglio federale per motivi preponderanti di interesse pubblico. In caso di presentazione di una simile richiesta, il termine per interporre ricorso al Tribunale amministrativo federale decorre soltanto dalla notificazione della decisione del Consiglio federale.[^art_31-1]
 
@@ -378,22 +326,18 @@ Autorizzazione eccezionale
 
 <sup>4</sup> Su richiesta degli interessati, il Consiglio federale può prorogare l’autorizzazione se i requisiti del suo rilascio permangono adempiti.
 
-[^art_31-1]: Nuovo testo del per. giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764). 
-[^art_31-2]: Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764). 
+[^art_31-1]: Nuovo testo del per. giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_31-2]: Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-## Sezione 3: Esame delle concentrazioni di imprese
+### Sezione 3: Esame delle concentrazioni di imprese
 
-### Art. 32 <a id="art-32"></a>
-
-Avvio della procedura di esame
+#### Art. 32 Avvio della procedura di esame <a id="art-32"></a>
 
 <sup>1</sup> Ricevuta la comunicazione di una concentrazione di imprese (art. 9), la Commissione della concorrenza decide in merito all’opportunità di un esame del progetto di concentrazione. Entro un mese dalla comunicazione del progetto di concentrazione la Commissione deve notificare alle imprese interessate l’avvio della procedura di esame. Se l’avvio della procedura di esame non viene notificato alle imprese interessate entro detto termine, la concentrazione può essere realizzata senza riserve.
 
 <sup>2</sup> Le imprese partecipanti non possono effettuare la concentrazione durante il mese seguente la comunicazione del progetto di concentrazione, a meno che la Commissione la autorizzi per motivi importanti su loro richiesta.
 
-### Art. 33 <a id="art-33"></a>
-
-Procedura di esame
+#### Art. 33 Procedura di esame <a id="art-33"></a>
 
 <sup>1</sup> Qualora la Commissione della concorrenza decida l’esecuzione di un esame, la segreteria pubblica il contenuto essenziale della comunicazione della concentrazione e rende noto il termine entro il quale i terzi possono prendere posizione in merito alla concentrazione.
 
@@ -401,21 +345,15 @@ Procedura di esame
 
 <sup>3</sup> La Commissione esegue l’esame entro quattro mesi sempreché non ne venga impedita da circostanze imputabili alle imprese partecipanti.
 
-### Art. 34 <a id="art-34"></a>
-
-Effetti giuridici
+#### Art. 34 Effetti giuridici <a id="art-34"></a>
 
 Fatti salvi il decorso del termine ai sensi dell’articolo 32 capoverso 1 e l’autorizzazione dell’esecuzione provvisoria, gli effetti di diritto civile di una concentrazione soggetta ad autorizzazione rimangono sospesi. La concentrazione è considerata autorizzata se la Commissione non decide in merito entro i termini stabiliti dall’articolo 33 capoverso 3, a meno che constati mediante decisione che è stata impedita ad effettuare l’esame da circostanze imputabili alle imprese partecipanti.
 
-### Art. 35 <a id="art-35"></a>
-
-Violazione dell’obbligo di autorizzazione
+#### Art. 35 Violazione dell’obbligo di autorizzazione <a id="art-35"></a>
 
 Se una concentrazione di imprese soggetta ad autorizzazione viene effettuata senza comunicazione, la procedura giusta gli articoli 32 a 38 è avviata d’ufficio. In questo caso il termine di cui all’articolo 32 capoverso 1 decorre dal momento in cui l’autorità è in possesso delle informazioni che devono essere contenute nella comunicazione.
 
-### Art. 36 <a id="art-36"></a>
-
-Procedura di autorizzazione eccezionale
+#### Art. 36 Procedura di autorizzazione eccezionale <a id="art-36"></a>
 
 <sup>1</sup> Qualora la Commissione della concorrenza abbia vietato la concentrazione, le imprese partecipanti possono chiedere entro 30 giorni per il tramite del DEFR un’autorizzazione eccezionale del Consiglio federale per motivi preponderanti di interesse pubblico. In caso di presentazione di una simile richiesta, il termine per interporre ricorso al Tribunale amministrativo federale decorre soltanto dalla notificazione della decisione del Consiglio federale.[^art_36-1]
 
@@ -423,12 +361,10 @@ Procedura di autorizzazione eccezionale
 
 <sup>3</sup> Il Consiglio federale decide in merito alla richiesta possibilmente entro quattro mesi dalla sua presentazione.
 
-[^art_36-1]: Nuovo testo del per. giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764). 
-[^art_36-2]: Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764). 
+[^art_36-1]: Nuovo testo del per. giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_36-2]: Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-### Art. 37 <a id="art-37"></a>
-
-Ripristino della concorrenza efficace
+#### Art. 37 Ripristino della concorrenza efficace <a id="art-37"></a>
 
 <sup>1</sup> Se viene effettuata una concentrazione di imprese vietata oppure viene vietata una concentrazione già effettuata e se ai fini della stessa non viene richiesta o rilasciata un’autorizzazione eccezionale, le imprese partecipanti hanno l’obbligo di prendere i provvedimenti necessari al ripristino della concorrenza efficace.
 
@@ -442,9 +378,7 @@ Ripristino della concorrenza efficace
 - b. la cessazione degli effetti di controllo;
 - c. ulteriori provvedimenti idonei al ripristino della concorrenza efficace.
 
-### Art. 38 <a id="art-38"></a>
-
-Revoca dell’autorizzazione
+#### Art. 38 Revoca dell’autorizzazione <a id="art-38"></a>
 
 <sup>1</sup> La Commissione della concorrenza può revocare un’autorizzazione o decidere l’esame di una concentrazione nonostante la scadenza del termine di cui all’articolo 32 capoverso 1 se:
 
@@ -454,57 +388,62 @@ Revoca dell’autorizzazione
 
 <sup>2</sup> Il Consiglio federale può revocare per i medesimi motivi un’autorizzazione eccezionale.
 
-## Sezione 4: Procedura e rimedi giuridici
+### Sezione 4: Procedura e rimedi giuridici
 
-### Art. 39 <a id="art-39"></a>
-
-Principio
+#### Art. 39 Principio <a id="art-39"></a>
 
 La legge federale del 20 dicembre 1968[^art_39-1] sulla procedura amministrativa è applicabile alle procedure nella misura in cui la presente legge non vi deroghi.
 
-[^art_39-1]: RS 172.021 
+[^art_39-1]: [RS **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
 
-### Art. 40 <a id="art-40"></a>
-
-Obbligo di fornire informazioni
+#### Art. 40 Obbligo di fornire informazioni <a id="art-40"></a>
 
 Le persone che partecipano a intese, le imprese che dominano il mercato, quelle che partecipano a concentrazioni di imprese nonché i terzi interessati devono fornire alla autorità in materia di concorrenza tutte le informazioni utili alle inchieste e presentare i documenti necessari. Il diritto di non fornire informazioni è disciplinato dagli articoli 16 e 17 della legge federale del 20 dicembre 1968[^art_40-1] sulla procedura amministrativa.[^art_40-2]
 
-[^art_40-1]: RS 172.021 
-[^art_40-2]: Nuovo testo del per. giusta il n. I 3 della LF del 28 set. 2012 che adegua disposizioni di diritto procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 (RU 2013 847; FF 2011 7255). 
+[^art_40-1]: [RS **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
+[^art_40-2]: Nuovo testo del per. giusta il n. I 3 della LF del 28 set. 2012 che adegua disposizioni di diritto procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 ([RU **2013** 847](https://fedlex.data.admin.ch/eli/oc/2013/177); [FF **2011** 7255](https://fedlex.data.admin.ch/eli/fga/2011/1435)).
 
-### Art. 41 <a id="art-41"></a>
-
-Assistenza amministrativa
+#### Art. 41 Assistenza amministrativa <a id="art-41"></a>
 
 I servizi della Confederazione e dei Cantoni hanno l’obbligo di collaborare alle inchieste delle autorità in materia di concorrenza e di mettere a disposizione i documenti necessari.
 
-### Art. 42[^art_42-1] <a id="art-42"></a>
-
-Misure di inchiesta
+#### Art. 42[^art_42-1] Misure di inchiesta <a id="art-42"></a>
 
 <sup>1</sup> Le autorità in materia di concorrenza possono procedere all’audizione di terzi come testimoni e costringere le parti all’inchiesta a deporre. L’articolo 64 della legge federale del 4 dicembre 1947[^art_42-2] di procedura civile è applicabile per analogia.
 
 <sup>2</sup> Le autorità in materia di concorrenza possono ordinare perquisizioni e sequestrare mezzi di prova. A questi provvedimenti coercitivi sono applicabili per analogia gli articoli 45–50 della legge federale del 22 marzo 1974[^art_42-3] sul diritto penale amministrativo. Le perquisizioni domiciliari e i sequestri sono ordinati, su domanda della segreteria, da un membro della presidenza.
 
-[^art_42-1]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
-[^art_42-2]: RS 273 
-[^art_42-3]: RS 313.0 
+[^art_42-1]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 ([RU **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [FF **2002** 1835](https://fedlex.data.admin.ch/eli/fga/2002/265)[4927](https://fedlex.data.admin.ch/eli/fga/2002/848)).
+[^art_42-2]: [RS **273**](https://fedlex.data.admin.ch/eli/cc/1948/485_473_421)
+[^art_42-3]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
 
-### Art. 42a[^art_42a-1] <a id="art-42a"></a>
-
-Inchieste nelle procedure secondo l’Accordo sul trasporto aereo tra la Svizzera e la CE
+#### Art. 42*a*[^art_42a-1] Inchieste nelle procedure secondo l’Accordo sul trasporto aereo tra la Svizzera e la CE <a id="art-42a"></a>
 
 <sup>1</sup> La Commissione della concorrenza è l’autorità svizzera competente per la cooperazione con gli organi della Comunità europea secondo l’articolo 11 dell’Accordo del 21 giugno 1999[^art_42a-2] tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo.
 
 <sup>2</sup> Un’impresa che si oppone alla verifica effettuata nell’ambito di una procedura basata sull’articolo 11 dell’Accordo può essere sottoposta, su richiesta della Commissione della Comunità europea, a misure di inchiesta secondo l’articolo 42; è applicabile l’articolo 44
 
-[^art_42a-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
-[^art_42a-2]: RS 0.748.127.192.68 
+[^art_42a-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 ([RU **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [FF **2002** 1835](https://fedlex.data.admin.ch/eli/fga/2002/265)[4927](https://fedlex.data.admin.ch/eli/fga/2002/848)).
+[^art_42a-2]: [RS **0.748.127.192.68**](https://fedlex.data.admin.ch/eli/cc/2002/258)
 
-### Art. 43 <a id="art-43"></a>
+#### Art. 42*b*[^art_42b-1] Comunicazione di dati a un’autorità estera in materia di concorrenza <a id="art-42b"></a>
 
-Partecipazione di terzi all’inchiesta
+<sup>1</sup> La comunicazione di dati a un’autorità estera in materia di concorrenza è ammessa soltanto se fondata su una legge o su un accordo internazionale o se le imprese interessate vi acconsentono.
+
+<sup>2</sup> In assenza del consenso delle imprese interessate, le autorità in materia di concorrenza possono comunicare a un’autorità estera in materia di concorrenza dati confidenziali, in particolare segreti d’affari, fondandosi su un accordo internazionale soltanto se:
+
+- a. le pratiche oggetto d’inchiesta nello Stato ricevente sono illecite anche secondo il diritto svizzero;
+- b. le due autorità in materia di concorrenza stanno svolgendo un’inchiesta sulle stesse pratiche o gli stessi negozi giuridici o su pratiche o negozi giuridici correlati;
+- c. i dati sono utilizzati dall’autorità estera soltanto ai fini dell’applicazione di disposizioni del diritto dei cartelli e come mezzi di prova riguardo all’oggetto dell’inchiesta al quale si riferisce la sua richiesta di informazioni;
+- d. i dati non sono utilizzati in una procedura penale o civile;
+- e. il diritto procedurale estero garantisce i diritti di parte e il segreto d’ufficio; e
+- f. i dati confidenziali non sono comunicati all’autorità estera nell’ambito di una conciliazione (art. 29) o della collaborazione alla rilevazione e all’eliminazione di una limitazione della concorrenza (art. 49*a* cpv. 2).
+
+<sup>3</sup> Prima di trasmettere i dati all’autorità estera, le autorità in materia di concorrenza informano le imprese interessate e le invitano a prendere posizione.
+
+[^art_42b-1]: Introdotto dall’all. al DF del 20 giu. 2014 (cooperazione in merito all’applicazione dei rispettivi diritti della concorrenza), in vigore dal 1° dic. 2014 ([RU **2014** 3711](https://fedlex.data.admin.ch/eli/oc/2014/645); [FF **2013** 3295](https://fedlex.data.admin.ch/eli/fga/2013/859)).
+
+#### Art. 43 Partecipazione di terzi all’inchiesta <a id="art-43"></a>
 
 <sup>1</sup> Possono annunciare la loro partecipazione all’inchiesta su una limitazione della concorrenza:
 
@@ -518,63 +457,51 @@ Partecipazione di terzi all’inchiesta
 
 <sup>4</sup> Nella procedura di esame delle concentrazioni di imprese la qualità di parte è riservata alle sole imprese partecipanti.
 
-[^art_43-1]: RS 172.021 
+[^art_43-1]: [RS **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
 
-### Art. 44[^art_44-1] <a id="art-44"></a>
+#### Art. 44[^art_44-1] <a id="art-44"></a>
 
-[^art_44-1]: Abrogato dal n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764). 
+[^art_44-1]: Abrogato dal n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-## Sezione 5: Altri compiti e competenze delle autorità in materia di concorrenza 
+### Sezione 5: Altri compiti e competenze delle autorità in materia di concorrenza
 
-### Art. 45 <a id="art-45"></a>
-
-Raccomandazioni alle autorità
+#### Art. 45 Raccomandazioni alle autorità <a id="art-45"></a>
 
 <sup>1</sup> La Commissione osserva continuamente le condizioni di concorrenza.
 
 <sup>2</sup> Può sottoporre alle autorità raccomandazioni per il promovimento di una concorrenza efficace, in particolare tramite l’elaborazione e l’applicazione di prescrizioni giuridico-economiche.
 
-### Art. 46 <a id="art-46"></a>
-
-Preavvisi
+#### Art. 46 Preavvisi <a id="art-46"></a>
 
 <sup>1</sup> I disegni di atti normativi della Confederazione in materia economica o di altri atti normativi federali che possono influenzare la concorrenza devono essere sottoposti alla segreteria. Questa li esamina dal profilo delle distorsioni e delle limitazioni eccessive della concorrenza.
 
 <sup>2</sup> Nelle procedure di consultazione la Commissione dà il suo preavviso sui disegni di atti normativi della Confederazione che limitano la concorrenza o la influenzano altrimenti. Può dare il suo preavviso sui disegni di atti normativi cantonali.
 
-### Art. 47 <a id="art-47"></a>
-
-Pareri
+#### Art. 47 Pareri <a id="art-47"></a>
 
 <sup>1</sup> La Commissione redige pareri per altre autorità su questioni di concorrenza di importanza sostanziale. Nelle questioni di importanza secondaria può incaricarne la segreteria.
 
 <sup>2</sup> …[^art_47-1]
 
-[^art_47-1]: Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
+[^art_47-1]: Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° apr. 2004 ([RU **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [FF **2002** 1835](https://fedlex.data.admin.ch/eli/fga/2002/265)[4927](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
-### Art. 48 <a id="art-48"></a>
-
-Pubblicazione delle decisioni e delle sentenze
+#### Art. 48 Pubblicazione delle decisioni e delle sentenze <a id="art-48"></a>
 
 <sup>1</sup> Le autorità in materia di concorrenza possono pubblicare le loro decisioni.
 
 <sup>2</sup> I tribunali trasmettono spontaneamente alla segreteria una copia completa delle sentenze emesse in virtù della presente legge. La segreteria raccoglie queste sentenze e può pubblicarle periodicamente.
 
-### Art. 49 <a id="art-49"></a>
-
-Obbligo di informare
+#### Art. 49 Obbligo di informare <a id="art-49"></a>
 
 <sup>1</sup> La segreteria e la Commissione informano il pubblico circa la loro attività.
 
 <sup>2</sup> La Commissione riferisce annualmente al Consiglio federale circa le sue attività.
 
-## Sezione 6: Sanzioni amministrative[^sezione_6_sanzioni_amministrative39-1]
+### Sezione 6: Sanzioni amministrative**[^sezione_6_sanzioni_amministrative-1]**
 
-[^sezione_6_sanzioni_amministrative39-1]: Originario avanti art. 50. 
+[^sezione_6_sanzioni_amministrative-1]: Originario avanti art. 50.
 
-### Art. 49a[^art_49a-1] <a id="art-49a"></a>
-
-Sanzione in caso di limitazioni illecite della concorrenza
+#### Art. 49*a*[^art_49a-1] Sanzione in caso di limitazioni illecite della concorrenza <a id="art-49a"></a>
 
 <sup>1</sup> All’impresa che partecipa a un accordo illecito secondo l’articolo 5 capoversi 3 e 4 o attua una pratica illecita secondo l’articolo 7 è addossato un importo sino al 10 per cento della cifra d’affari realizzata in Svizzera negli ultimi tre esercizi. L’articolo 9 capoverso 3 è applicabile per analogia. L’importo è calcolato in funzione della durata e della gravità delle pratiche illecite. Nella determinazione dell’importo è tenuto adeguatamente conto del presunto guadagno che l’impresa ha conseguito con le pratiche illecite.
 
@@ -586,46 +513,38 @@ Sanzione in caso di limitazioni illecite della concorrenza
 - b. la limitazione della concorrenza ha cessato di esplicare i suoi effetti da oltre cinque anni prima dell’apertura dell’inchiesta;
 - c. il Consiglio federale ha autorizzato una limitazione della concorrenza in virtù dell’articolo 8.
 
-[^art_49a-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). Vedi anche la disp. fin. di detta mod. alla fine del presente testo. 
+[^art_49a-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 ([RU **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [FF **2002** 1835](https://fedlex.data.admin.ch/eli/fga/2002/265)[4927](https://fedlex.data.admin.ch/eli/fga/2002/848)). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
 
-### Art. 50[^art_50-1] <a id="art-50"></a>
-
-Infrazioni in relazione con conciliazioni e decisioni dell’autorità
+#### Art. 50[^art_50-1] Infrazioni in relazione con conciliazioni e decisioni dell’autorità <a id="art-50"></a>
 
 All’impresa che a proprio vantaggio contravviene a una conciliazione, a una decisione passata in giudicato delle autorità in materia di concorrenza o a una decisione di un’autorità di ricorso è addossato un importo sino al 10 per cento della cifra d’affari realizzata in Svizzera nei tre ultimi esercizi. L’articolo 9 capoverso 3 è applicabile per analogia. Nella determinazione dell’importo è tenuto adeguatamente conto del presunto guadagno che l’impresa ha conseguito con le pratiche illecite.
 
-[^art_50-1]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
+[^art_50-1]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 ([RU **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [FF **2002** 1835](https://fedlex.data.admin.ch/eli/fga/2002/265)[4927](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
-### Art. 51 <a id="art-51"></a>
-
-Infrazioni in relazione con concentrazioni di imprese
+#### Art. 51 Infrazioni in relazione con concentrazioni di imprese <a id="art-51"></a>
 
 <sup>1</sup> All’impresa che effettua senza comunicazione una concentrazione soggetta a comunicazione, non osserva il divieto temporaneo di esecuzione, contravviene ad un onere vincolato all’autorizzazione, realizza una concentrazione vietata o non esegue un provvedimento per il ripristino di una concorrenza efficace è addossato un importo sino a un milione di franchi.
 
 <sup>2</sup> In caso di recidiva inerente a un onere connesso all’autorizzazione, l’importo addossato all’impresa ammonta sino al dieci per cento della cifra d’affari totale realizzata in Svizzera dall’insieme delle imprese partecipanti. L’articolo 9 capoverso 3 è applicabile per analogia.
 
-### Art. 52 <a id="art-52"></a>
-
-Altre infrazioni
+#### Art. 52 Altre infrazioni <a id="art-52"></a>
 
 All’impresa che non adempie o adempie solo in parte il suo obbligo di fornire informazioni o di presentare i documenti è addossato un importo sino a 100 000 franchi.
 
-### Art. 53 <a id="art-53"></a>
-
-Procedura[^art_53-1]
+#### Art. 53 Procedura[^art_53-1] <a id="art-53"></a>
 
 <sup>1</sup> Le infrazioni sono istruite dalla segreteria d’intesa con un membro della presidenza e giudicate dalla Commissione.
 
 <sup>2</sup> …[^art_53-2]
 
-[^art_53-1]: Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764). 
-[^art_53-2]: Abrogato dal n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764). 
+[^art_53-1]: Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_53-2]: Abrogato dal n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-## Sezione 7:[^sezione_7_44_emolumenti-1] Emolumenti
+### Sezione 7:**[^sezione_7_emolumenti-1]** Emolumenti
 
-[^sezione_7_44_emolumenti-1]: Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
+[^sezione_7_emolumenti-1]: Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 ([RU **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [FF **2002** 1835](https://fedlex.data.admin.ch/eli/fga/2002/265)[4927](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
-### Art. 53a <a id="art-53a"></a>
+#### Art. 53*a* <a id="art-53a"></a>
 
 <sup>1</sup> Le autorità in materia di concorrenza riscuotono emolumenti per:
 
@@ -639,59 +558,47 @@ Procedura[^art_53-1]
 
 ## Capitolo 5: Sanzioni penali
 
-### Art. 54 <a id="art-54"></a>
-
-Reati in materia di conciliazioni e decisioni amministrative
+### Art. 54 Reati in materia di conciliazioni e decisioni amministrative <a id="art-54"></a>
 
 Chiunque, intenzionalmente, contravviene a una conciliazione, a una decisione passata in giudicato delle autorità in materia di concorrenza o a una decisione di un’autorità di ricorso, è punito con la multa sino a 100 000 franchi.
 
-### Art. 55 <a id="art-55"></a>
-
-Altri reati
+### Art. 55 Altri reati <a id="art-55"></a>
 
 Chiunque, intenzionalmente, non esegue o esegue solo in parte una decisione dell’autorità in materia di concorrenza concernente l’obbligo di fornire informazioni (art. 40), esegue senza comunicazione una concentrazione soggetta a comunicazione oppure viola decisioni in relazione con le concentrazioni di imprese, è punito con la multa sino a 20 000 franchi.
 
-### Art. 56 <a id="art-56"></a>
-
-Prescrizione
+### Art. 56 Prescrizione <a id="art-56"></a>
 
 <sup>1</sup> Il perseguimento penale si prescrive in cinque anni nel caso di reati contro le conciliazioni e le decisioni amministrative (art. 54). In caso di interruzione, il termine di prescrizione non può essere prorogato di oltre la metà.
 
 <sup>2</sup> Il perseguimento penale nel caso degli altri reati (art. 55) si prescrive in due anni.
 
-### Art. 57 <a id="art-57"></a>
-
-Procedura e rimedi giuridici
+### Art. 57 Procedura e rimedi giuridici <a id="art-57"></a>
 
 <sup>1</sup> Il perseguimento e il giudizio dei reati sono disciplinati dalla legge federale del 22 marzo 1974[^art_57-1] sul diritto penale amministrativo.
 
 <sup>2</sup> Autorità di perseguimento penale è la segreteria, d’intesa con un membro della presidenza. Autorità di giudizio è la Commissione.
 
-[^art_57-1]: RS 313.0 
+[^art_57-1]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
 
 ## Capitolo 6: Esecuzione di accordi internazionali
 
-### Art. 58 <a id="art-58"></a>
-
-Accertamento dei fatti
+### Art. 58 Accertamento dei fatti <a id="art-58"></a>
 
 <sup>1</sup> Se una parte contraente di un accordo internazionale fa valere che determinate limitazioni della concorrenza sono incompatibili con l’accordo, il DEFR può incaricare la segreteria di avviare una corrispondente inchiesta preliminare.
 
 <sup>2</sup> Il DEFR decide su proposta della segreteria circa il seguito della procedura. Esso sente dapprima gli interessati.
 
-### Art. 59 <a id="art-59"></a>
-
-Soppressione delle incompatibilità
+### Art. 59 Soppressione delle incompatibilità <a id="art-59"></a>
 
 <sup>1</sup> Se nell’esecuzione di un accordo internazionale si constata che una limitazione della concorrenza è incompatibile con l’accordo, il DEFR può, d’intesa con il Dipartimento federale degli affari esteri, proporre alle parti interessate una conciliazione in vista della soppressione delle incompatibilità.
 
 <sup>2</sup> Se una conciliazione non può essere attuata tempestivamente e se la parte contraente dell’accordo minaccia di prendere misure nei confronti della Svizzera, il DEFR può prendere, d’intesa con il Dipartimento federale degli affari esteri, le misure necessarie per sopprimere la limitazione della concorrenza.
 
-## Capitolo 6a:[^capitolo_6a_46_valutazione-1] Valutazione
+## Capitolo 6*a*:**[^capitolo_6a_valutazione-1]** Valutazione
 
-[^capitolo_6a_46_valutazione-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). 
+[^capitolo_6a_valutazione-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 ([RU **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [FF **2002** 1835](https://fedlex.data.admin.ch/eli/fga/2002/265)[4927](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
-### Art. 59a <a id="art-59a"></a>
+### Art. 59*a* <a id="art-59a"></a>
 
 <sup>1</sup> Il Consiglio federale fa valutare l’efficacia delle misure e l’esecuzione della presente legge.
 
@@ -699,23 +606,17 @@ Soppressione delle incompatibilità
 
 ## Capitolo 7: Disposizioni finali
 
-### Art. 60 <a id="art-60"></a>
-
-Esecuzione
+### Art. 60 Esecuzione <a id="art-60"></a>
 
 Il Consiglio federale emana le disposizioni di esecuzione.
 
-### Art. 61 <a id="art-61"></a>
-
-Diritto previgente: abrogazione
+### Art. 61 Diritto previgente: abrogazione <a id="art-61"></a>
 
 La legge federale del 20 dicembre 1985[^art_61-1] sui cartelli e le organizzazioni analoghe è abrogata.
 
-[^art_61-1]: [RU 1986 874, 1992 288 all. n. 12] 
+[^art_61-1]: [[RU **1986** 874](https://fedlex.data.admin.ch/eli/oc/1986/874_874_874), [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)all. n. 12]
 
-### Art. 62 <a id="art-62"></a>
-
-Disposizioni transitorie
+### Art. 62 Disposizioni transitorie <a id="art-62"></a>
 
 <sup>1</sup> Le procedure pendenti davanti alla Commissione dei cartelli su accordi in materia di concorrenza sono sospese sino all’entrata in vigore della presente legge; se del caso esse saranno continuate dopo un termine di sei mesi applicando la nuova legislazione.
 
@@ -723,29 +624,29 @@ Disposizioni transitorie
 
 <sup>3</sup> Le decisioni passate in giudicato e le raccomandazioni accettate in virtù della legge federale del 20 dicembre 1985[^art_62-1] sui cartelli e le organizzazioni analoghe sono ulteriormente disciplinate dal diritto previgente per quanto concerne le sanzioni.
 
-[^art_62-1]: [RU 1986 874, 1992 288 all. n. 12] 
+[^art_62-1]: [[RU **1986** 874](https://fedlex.data.admin.ch/eli/oc/1986/874_874_874), [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)all. n. 12]
 
-### Art. 63 <a id="art-63"></a>
-
-Referendum ed entrata in vigore
+### Art. 63 Referendum ed entrata in vigore <a id="art-63"></a>
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: art. 18 a 25: 1° febbraio 1996[^art_63-1] le disposizioni rimanenti: 1° luglio 1996[^art_63-2]
+Data dell’entrata in vigore:<br>art. 18 a 25: 1° febbraio 1996[^art_63-1]<br>le disposizioni rimanenti: 1° luglio 1996[^art_63-2]
 
-[^art_63-1]: DCF del 26 gen. 1996 
-[^art_63-2]: O del 17 giu. 1996 (RU 1996 1805) 
+[^art_63-1]: DCF del 26 gen. 1996
+[^art_63-2]: O del 17 giu. 1996 ([RU **1996** 1805](https://fedlex.data.admin.ch/eli/oc/1996/1805_1805_1805))
 
-## Disposizione finale della modifica del 20 giugno 2003[^disposizione_finale_della_modifica_del_2-1]
+## Disposizione finale della modifica del 20 giugno 2003**[^disposizione_finale_della_modifica_del_2-1]**
 
-Se una limitazione attuale della concorrenza è annunciata o eliminata entro un anno dall’entrata in vigore dell’articolo 49a, non saranno prese sanzioni in virtù di tale disposizione. Allegato
+[^disposizione_finale_della_modifica_del_2-1]: [RU **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [FF **2002** 1835](https://fedlex.data.admin.ch/eli/fga/2002/265)[4927](https://fedlex.data.admin.ch/eli/fga/2002/848)
 
-[^disposizione_finale_della_modifica_del_2-1]: RU 2004 1385; FF 2002 1835 4927 
+Se una limitazione attuale della concorrenza è annunciata o eliminata entro un anno dall’entrata in vigore dell’articolo 49a, non saranno prese sanzioni in virtù di tale disposizione.
 
-## Modifica del diritto federale vigente
+## Allegato
 
-…<sup>52</sup>
+### Modifica del diritto federale vigente
 
-<sup>52</sup> Le mod. possono essere consultate alla RU 1996 546.
+…[^modifica_del_diritto_federale_vigente-1]
+
+[^modifica_del_diritto_federale_vigente-1]: Le mod. possono essere consultate alla [RU **1996** 546](https://fedlex.data.admin.ch/eli/oc/1996/546_546_546).
