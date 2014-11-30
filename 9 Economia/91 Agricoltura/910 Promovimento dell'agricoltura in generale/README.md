@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -14,7 +14,6 @@
 | [910.124](910.124%20Ordinanza%20del%20DEFR%20sulle%20esigenze%20minime%20relative%20al%20controllo%20delle%20denominazioni%20di%20origine%E2%80%A6.md) | Ordinanza del DEFR dell' 11 giugno 1999 sulle esigenze minime relative al controllo delle denominazioni di origine e delle indicazioni geografiche protette (Ordinanza sul controllo delle DOP e delle IGP |  | 1999-07-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [910.13](910.13%20Ordinanza%20concernente%20i%20pagamenti%20diretti%20all%27agricoltura%20%28Ordinanza%20sui%20pagamenti%20diretti%2C%20OPD%29.md) | Ordinanza del 23 ottobre 2013 concernente i pagamenti diretti all'agricoltura (Ordinanza sui pagamenti diretti, OPD) | OPD | 2014-01-01 | 2014-01-01 ([RU 2013 4145](https://fedlex.data.admin.ch/eli/oc/2013/765)) |
 | [910.132.81](910.132.81%20Ordinanza%20dell%27UFAG%20concernente%20il%20coefficiente%20per%20il%20calcolo%20del%20contributo%20di%20transizione.md) | Ordinanza dell'UFAG del 30 ottobre 2014 concernente il coefficiente per il calcolo del contributo di transizione |  | 2014-12-01 | 2014-12-01 ([RU 2014 3695](https://fedlex.data.admin.ch/eli/oc/2014/638)) |
-| [910.133.2](910.133.2%20Ordinanza%20dell%27UFAG%20concernente%20la%20gestione%20di%20aziende%20d%27estivazione.md) | Ordinanza dell'UFAG del 29 marzo 2000 concernente la gestione di aziende d'estivazione |  | 2000-05-01 | 2004-05-01 ([RU 2004 2087](https://fedlex.data.admin.ch/eli/oc/2004/240)) |
 | [910.15](910.15%20Ordinanza%20sul%20coordinamento%20dei%20controlli%20delle%20aziende%20agricole%20%28OCoC%29.md) | Ordinanza del 23 ottobre 2013 sul coordinamento dei controlli delle aziende agricole (OCoC) | OCoC | 2014-01-01 | 2014-04-23 ([RU 2014 951](https://fedlex.data.admin.ch/eli/oc/2014/209)) |
 | [910.16](910.16%20Ordinanza%20sulla%20promozione%20della%20qualit%C3%A0%20e%20della%20sostenibilit%C3%A0%20nell%27agricoltura%20e%20nella%20filiera%E2%80%A6%20%28OQuSo%29.md) | Ordinanza del 23 ottobre 2013 sulla promozione della qualità e della sostenibilità nell'agricoltura e nella filiera alimentare (OQuSo) | OQuSo | 2014-01-01 | 2014-01-01 ([RU 2013 3879](https://fedlex.data.admin.ch/eli/oc/2013/713)) |
 | [910.17](910.17%20Ordinanza%20concernente%20i%20contributi%20per%20singole%20colture%20nella%20produzione%20vegetale%20e%20il%20supplemento%E2%80%A6.md) | Ordinanza del 23 ottobre 2013 concernente i contributi per singole colture nella produzione vegetale e il supplemento per i cereali (Ordinanza sui contributi per singole colture, OCSC) | OCSC | 2014-01-01 | 2014-01-01 ([RU 2013 5477](https://fedlex.data.admin.ch/eli/oc/2013/873)) |
