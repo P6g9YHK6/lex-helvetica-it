@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -30,4 +30,5 @@
 | [946.231.175.8](946.231.175.8%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20di%20talune%20persone%20originarie%20della%20Tunisia.md) | Ordinanza del 19 gennaio 2011 che istituisce provvedimenti nei confronti di talune persone originarie della Tunisia |  | 2011-01-19 | 2014-01-19 ([RU 2013 5503](https://fedlex.data.admin.ch/eli/oc/2013/881)) |
 | [946.231.176.7](946.231.176.7%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20di%20talune%20persone%20originarie%20dell%27Ucraina.md) | Ordinanza del 26 febbraio 2014 che istituisce provvedimenti nei confronti di talune persone originarie dell'Ucraina |  | 2014-02-28 | 2014-03-10 ([RU 2014 635](https://fedlex.data.admin.ch/eli/oc/2014/138)) |
 | [946.231.176.72](946.231.176.72%20Ordinanza%20che%20istituisce%20provvedimenti%20per%20impedire%20l%E2%80%99aggiramento%20delle%20sanzioni%20internazionali%E2%80%A6.md) | Ordinanza che istituisce provvedimenti per impedire l’aggiramento delle sanzioni internazionali in relazione alla situazione in Ucraina |  | 2014-08-27 | 2014-11-12 ([RU 2014 4059](https://fedlex.data.admin.ch/eli/oc/2014/681)) |
+| [946.231.179.8](946.231.179.8%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20dello%20Yemen.md) | Ordinanza del 5 dicembre 2014 che istituisce provvedimenti nei confronti dello Yemen |  | 2014-12-05 | 2014-12-05 ([RU 2014 4555](https://fedlex.data.admin.ch/eli/oc/2014/761)) |
 | [946.231.18](946.231.18%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20del%20Sudan.md) | Ordinanza del 25 maggio 2005 che istituisce provvedimenti nei confronti del Sudan |  | 2005-05-26 | 2014-06-06 ([RU 2014 1409](https://fedlex.data.admin.ch/eli/oc/2014/300)) |
