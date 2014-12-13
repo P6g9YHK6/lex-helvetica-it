@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 206](https://img.shields.io/badge/Atti-206-A3261F)
+![Atti: 207](https://img.shields.io/badge/Atti-207-A3261F)
 
 ## Settori
 
@@ -179,6 +179,7 @@
 | [0.142.116.545](0.142.116.545%20Scambio%20di%20note%20con%20il%20Portogallo%20concernente%20la%20soppressione%20reciproca%20del%20visto%20%281975%29.md) | Scambio di note del 1<sup>o</sup> luglio 1975 tra la Svizzera e il Portogallo concernente la soppressione reciproca del visto |  | 1975-08-01 | 1986-02-01 ([RU 1986 449](https://fedlex.data.admin.ch/eli/oc/1986/449_449_449)) |
 | [0.142.116.546](0.142.116.546%20Scambio%20di%20lettere%20con%20il%20Portogallo%20concernente%20il%20trattamento%20amministrativo%20dei%20rispettivi%E2%80%A6%20%281990%29.md) | Scambio di lettere del 12 aprile 1990 tra la Svizzera e il Portogallo concernente il trattamento amministrativo dei rispettivi cittadini dopo una dimora regolare di cinque anni |  | 1990-07-01 | 1990-07-01 ([RU 1990 1297](https://fedlex.data.admin.ch/eli/oc/1990/1297_1297_1297)) |
 | [0.142.116.547](0.142.116.547%20Accordo%20con%20il%20Portogallo%20relativo%20allo%20scambio%20di%20tirocinanti%20%281993%29.md) | Accordo del 7 luglio 1993 fra la Svizzera e il Portogallo relativo allo scambio di tirocinanti |  | 1994-01-01 | 1994-01-01 ([RU 1993 3399](https://fedlex.data.admin.ch/eli/oc/1993/3399_3399_3399)) |
+| [0.142.116.562](0.142.116.562%20Accordo%20con%20il%20Governo%20dello%20Stato%20del%20Qatar%20sulla%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%E2%80%A6%20%282014%29.md) | Accordo del 29 maggio 2014 tra il Consiglio federale svizzero e il Governo dello Stato del Qatar sulla soppressione reciproca dell'obbligo del visto di entrata, soggiorno e uscita per i titolari di un passaporto diplomatico, di servizio o speciale |  | 2014-12-14 | 2014-12-14 ([RU 2014 4325](https://fedlex.data.admin.ch/eli/oc/2014/710)) |
 | [0.142.116.631](0.142.116.631%20Convenzione%20di%20domicilio%20con%20la%20Romania%20%28con%20Protocollo%20di%20firma%29.md) | Convenzione di domicilio del 19 luglio 1933 tra la Svizzera e la Romania (con Protocollo di firma) |  | 1934-08-25 | 1934-08-25 ([RU 50 698](https://fedlex.data.admin.ch/eli/oc/50/618_638_698)) |
 | [0.142.116.632](0.142.116.632%20Accordo%20con%20il%20Governo%20della%20Romania%20sulla%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%E2%80%A6%20%281996%29.md) | Accordo del 9 febbraio 1996 tra il Consiglio federale svizzero e il Governo della Romania sulla soppressione reciproca dell'obbligo del visto per titolari di un passaporto diplomatico, di servizio o speciale |  | 1996-07-13 | 2004-02-22 ([RU 2004 3653](https://fedlex.data.admin.ch/eli/oc/2004/498)) |
 | [0.142.116.632.1](0.142.116.632.1%20Accordo%20con%20il%20Governo%20della%20Romania%20concernente%20la%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%282003%29.md) | Accordo del 15 dicembre 2003 tra il Consiglio federale svizzero e il Governo della Romania concernente la soppressione reciproca dell'obbligo del visto (con allegato) |  | 2004-02-22 | 2004-02-22 ([RU 2004 3653](https://fedlex.data.admin.ch/eli/oc/2004/498)) |
