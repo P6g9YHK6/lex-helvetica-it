@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Atti
 
@@ -24,6 +24,7 @@
 | [916.443.102](916.443.102%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20l%27introduzione%20dell%27influenza%20aviaria%E2%80%A6.md) | Ordinanza dell'USAV dell' 11 novembre 2014 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria dalla Germania |  | 2014-11-12 | 2014-12-06 ([RU 2014 4513](https://fedlex.data.admin.ch/eli/oc/2014/753)) |
 | [916.443.102.2](916.443.102.2%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20l%27introduzione%20dell%27influenza%20aviaria%E2%80%A6.md) | Ordinanza dell'USAV del 21 novembre 2014 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria dal Regno Unito |  | 2014-11-22 | 2014-11-22 ([RU 2014 4223](https://fedlex.data.admin.ch/eli/oc/2014/704)) |
 | [916.443.102.3](916.443.102.3%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20l%27introduzione%20dell%27influenza%20aviaria%E2%80%A6.md) | Ordinanza dell'USAV del 1° dicembre 2014 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria dai Paesi Bassi |  | 2014-12-03 | 2014-12-03 ([RU 2014 4403](https://fedlex.data.admin.ch/eli/oc/2014/726)) |
+| [916.443.102.4](916.443.102.4%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20l%27introduzione%20dell%27influenza%20aviaria%E2%80%A6.md) | Ordinanza dell'USAV del 19 dicembre 2014 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria dall'Italia |  | 2014-12-20 | 2014-12-20 ([RU 2015 39](https://fedlex.data.admin.ch/eli/oc/2015/12)) |
 | [916.443.105](916.443.105%20Ordinanza%20dell%27USAV%20concernente%20i%20provvedimenti%20di%20lotta%20contro%20l%27anemia%20infettiva%20equina%20in%20equidi%E2%80%A6.md) | Ordinanza dell'USAV del 13 settembre 2010 concernente i provvedimenti di lotta contro l'anemia infettiva equina in equidi provenienti dalla Romania |  | 2010-10-01 | 2013-07-01 ([RU 2013 2127](https://fedlex.data.admin.ch/eli/oc/2013/452)) |
 | [916.443.106](916.443.106%20Ordinanza%20del%20DFI%20sul%20controllo%20dell%27importazione%20e%20del%20transito%E2%80%A6%20%28Ordinanza%20sui%20controlli%20OITE%29.md) | Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE) |  | 2007-07-01 | 2014-12-18 ([RU 2014 4683](https://fedlex.data.admin.ch/eli/oc/2014/783)) |
 | [916.443.107](916.443.107%20Ordinanza%20delll%27USAV%20che%20istituisce%20provvedimenti%20per%20prevenire%20l%27introduzione%20della%20peste%20suina%E2%80%A6.md) | Ordinanza delll'USAV del 21 ottobre 2014 che istituisce provvedimenti per prevenire l'introduzione della peste suina africana da taluni Stati membri dell'Unione europea |  | 2014-10-22 | 2014-10-22 ([RU 2014 3355](https://fedlex.data.admin.ch/eli/oc/2014/583)) |
