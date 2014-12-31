@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 219](https://img.shields.io/badge/Atti-219-A3261F)
+![Atti: 218](https://img.shields.io/badge/Atti-218-A3261F)
 
 ## Atti
 
@@ -57,7 +57,6 @@
 | [412.101.220.49](412.101.220.49%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Assistente%20di%20manutenzione%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 20 dicembre 2006 sulla formazione professionale di base Assistente di manutenzione per automobili con certificato federale di formazione pratica (CFP) |  | 2007-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.50](412.101.220.50%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Meccanica-Meccanico%20di%20manutenzione%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 20 dicembre 2006 sulla formazione professionale di base Meccanica/Meccanico di manutenzione per automobili con attestato federale di capacità (AFC) |  | 2007-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.51](412.101.220.51%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Meccatronica%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 20 dicembre 2006 sulla formazione professionale di base Meccatronica d'automobili/Meccatronico d'automobili con attestato federale di capacità (AFC) |  | 2007-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
-| [412.101.220.52](412.101.220.52%20Ordinanza%20della%20SEFRI%20d%27abrogazione%20del%20regolamento%20concernente%20il%20tirocinio%20e%20l%27esame%20finale%E2%80%A6.md) | Ordinanza della SEFRI del 15 giugno 2007 d'abrogazione del regolamento concernente il tirocinio e l'esame finale di tirocinio per dirigente d'esercizio ferroviario e del relativo programma d'insegnamento professionale |  | 2010-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.55](412.101.220.55%20Ordinanza%20della%20SEFRI%20d%27abrogazione%20del%20regolamento%20concernente%20il%20tirocinio%20e%20l%27esame%20finale%E2%80%A6.md) | Ordinanza della SEFRI del 15 giugno 2007 d'abrogazione del regolamento concernente il tirocinio e l'esame finale di tirocinio degli agenti scortatreno e del relativo programma d'insegnamento professionale |  | 2010-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.56](412.101.220.56%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Tecnologa%20d%27imballaggio-Tecnologo%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 12 luglio 2007 sulla formazione professionale di base Tecnologa d'imballaggio/Tecnologo d'imballaggio con attestato federale di capacità (AFC) |  | 2008-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.57](412.101.220.57%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alimentarista-Addetto%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 25 luglio 2007 sulla formazione professionale di base Addetta alimentarista/Addetto alimentarista con certificato federale di formazione pratica (CFP) |  | 2008-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
