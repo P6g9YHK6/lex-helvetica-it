@@ -2,13 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [414.20](414.20%20Legge%20federale%20sull%27aiuto%20alle%20universit%C3%A0%20e%20la%20cooperazione%20nel%E2%80%A6%20%28Legge%20sull%27aiuto%20alle%20universit%C3%A0%2C%20LAU%29%20%281999%29.md) | Legge federale dell' 8 ottobre 1999 sull'aiuto alle università e la cooperazione nel settore universitario (Legge sull'aiuto alle università, LAU) | LAU | 2000-04-01 | - |
 | [414.20](414.20%20Legge%20federale%20sulla%20promozione%20e%20sul%20coordinamento%20del%20settore%20universitario%20svizzero%20%28LPSU%29.md) | Legge federale del 30 settembre 2011 sulla promozione e sul coordinamento del settore universitario svizzero (LPSU) | LPSU | 2015-01-01 | 2015-01-01 ([RU 2013 4425](https://fedlex.data.admin.ch/eli/oc/2013/786)) |
 | [414.201](414.201%20Ordinanza%20relativa%20alla%20legge%20sull%27aiuto%20alle%20universit%C3%A0%20%28OAU%29.md) | Ordinanza del 13 marzo 2000 relativa alla legge sull'aiuto alle università (OAU) | OAU | 2000-04-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [414.205](414.205%20Convenzione%20tra%20la%20Confederazione%20e%20i%20Cantoni%20universitari%20sulla%20cooperazione%20nel%20settore%E2%80%A6.md) | Convenzione del 14 dicembre 2000 tra la Confederazione e i Cantoni universitari sulla cooperazione nel settore universitario |  | 2001-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
