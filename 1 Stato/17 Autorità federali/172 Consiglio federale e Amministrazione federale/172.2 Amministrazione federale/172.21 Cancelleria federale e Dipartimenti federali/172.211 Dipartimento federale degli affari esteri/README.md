@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.211.1](172.211.1%20Ordinanza%20sull%27organizzazione%20del%20Dipartimento%20federale%20degli%20affari%20esteri%20%28OOrg-DFAE%29.md) | Ordinanza del 20 aprile 2011 sull'organizzazione del Dipartimento federale degli affari esteri (OOrg-DFAE) | OOrg-DFAE | 2011-05-15 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
+| [172.211.1](172.211.1%20Ordinanza%20sull%27organizzazione%20del%20Dipartimento%20federale%20degli%20affari%20esteri%20%28OOrg-DFAE%29.md) | Ordinanza del 20 aprile 2011 sull'organizzazione del Dipartimento federale degli affari esteri (OOrg-DFAE) | OOrg-DFAE | 2011-05-15 | 2015-01-01 ([RU 2014 3789](https://fedlex.data.admin.ch/eli/oc/2014/654)) |
 | [172.211.31](172.211.31%20Ordinanza%20concernente%20il%20Corpo%20svizzero%20di%20aiuto%20umanitario.md) | Ordinanza dell'11 maggio 1988 concernente il Corpo svizzero di aiuto umanitario |  | 1988-07-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
