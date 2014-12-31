@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Atti
 
@@ -27,6 +27,7 @@
 | [121.1](121.1%20Ordinanza%20sul%20Servizio%20delle%20attivit%C3%A0%20informative%20della%20Confederazione%20%28O-SIC%29%20%282009%29.md) | Ordinanza del 4 dicembre 2009 sul Servizio delle attività informative della Confederazione (O-SIC) | O-SIC | 2010-01-01 | 2014-11-01 ([RU 2014 3231](https://fedlex.data.admin.ch/eli/oc/2014/554)) |
 | [121.2](121.2%20Ordinanza%20sui%20sistemi%20d%27informazione%20del%20Servizio%20delle%20attivit%C3%A0%20informative%E2%80%A6%20%28OSI-SIC%29%20%282014%29.md) | Ordinanza dell' 8 ottobre 2014 sui sistemi d'informazione del Servizio delle attività informative della Confederazione (OSI-SIC) | OSI-SIC | 2014-11-01 | 2014-11-01 ([RU 2014 3231](https://fedlex.data.admin.ch/eli/oc/2014/554)) |
 | [121.22](121.22%20Ordinanza%20del%20DDPS%20concernente%20i%20campi%20di%20dati%20e%20le%20autorizzazioni%20di%20consultazione%E2%80%A6%20%28allegati%29%20%282010%29.md) | Ordinanza del DDPS del 27 settembre 2010 concernente i campi di dati e le autorizzazioni di consultazione dei sistemi d'informazione ISAS e ISIS (allegati) |  | 2010-11-01 | 2012-01-01 ([RU 2011 6085](https://fedlex.data.admin.ch/eli/oc/2011/840)) |
+| [122](122%20Legge%20federale%20che%20vieta%20i%20gruppi%20%C2%ABAl-Qa%C3%AFda%C2%BB%20e%20%C2%ABStato%20islamico%C2%BB%20nonch%C3%A9%20le%20organizzazioni%20associate.md) | Legge federale del 12 dicembre 2014 che vieta i gruppi «Al-Qaïda» e «Stato islamico» nonché le organizzazioni associate |  | 2015-01-01 | 2015-01-01 ([RU 2014 4565](https://fedlex.data.admin.ch/eli/oc/2014/764)) |
 | [122](122%20Ordinanza%20che%20vieta%20il%20gruppo%20%C2%ABAl-Qa%C3%AFda%C2%BB%20e%20le%20organizzazioni%20associate%20%282001%29.md) | Ordinanza del 7 novembre 2001 che vieta il gruppo «Al-Qaïda» e le organizzazioni associate |  | 2001-11-08 | 2010-01-01 ([RU 2009 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)) |
 | [122](122%20Ordinanza%20dell%27Assemblea%20federale%20che%20vieta%20il%20gruppo%20Al-Qa%C3%AFda%20e%20le%20organizzazioni%20associate%20%282011%29.md) | Ordinanza dell'Assemblea federale del 23 dicembre 2011 che vieta il gruppo Al-Qaïda e le organizzazioni associate |  | 2012-01-01 | 2012-01-01 ([RU 2012 1](https://fedlex.data.admin.ch/eli/oc/2012/1)) |
 | [122.2](122.2%20Ordinanza%20che%20vieta%20il%20gruppo%20%C2%ABStato%20islamico%C2%BB%20e%20le%20organizzazioni%20associate.md) | Ordinanza dell' 8 ottobre 2014 che vieta il gruppo «Stato islamico» e le organizzazioni associate |  | 2014-10-09 | 2014-10-09 ([RU 2014 3255](https://fedlex.data.admin.ch/eli/oc/2014/555)) |
