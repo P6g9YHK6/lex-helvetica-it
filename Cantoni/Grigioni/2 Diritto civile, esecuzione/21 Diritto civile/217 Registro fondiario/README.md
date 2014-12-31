@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [217.100](217.100%20Ordinanza%20concernente%20il%20registro%20fondiario%20nel%20Cantone%20dei%20Grigioni%20%28OCRF%29.md) | Ordinanza concernente il registro fondiario nel Cantone dei Grigioni | OCRF | 2000-03-29 | 2009-01-01 |
+| [217.100](217.100%20Ordinanza%20concernente%20il%20registro%20fondiario%20nel%20Cantone%20dei%20Grigioni%20%28OCRF%29.md) | Ordinanza concernente il registro fondiario nel Cantone dei Grigioni | OCRF | 2000-03-29 | 2015-01-01 ([GR 2014-021](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2908/pdf_file)) |
 | [217.200](217.200%20Ordinanza%20sulle%20tasse%20degli%20uffici%20del%20registro%20fondiario.md) | Ordinanza sulle tasse degli uffici del registro fondiario |  | 2001-01-01 | 2007-01-01 ([GR 2006-068](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1387/pdf_file)) |
 | [217.300](217.300%20Legge%20cantonale%20sulla%20geoinformazione%20%28LCGI%29.md) | Legge cantonale sulla geoinformazione | LCGI | 2012-01-01 | 2012-01-01 ([GR 2011-051](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2500/pdf_file)) |
 | [217.310](217.310%20Ordinanza%20cantonale%20sulla%20geoinformazione%20%28OCGI%29.md) | Ordinanza cantonale sulla geoinformazione | OCGI | 2012-02-15 | 2012-02-15 ([GR 2012-004](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2524/pdf_file)) |
