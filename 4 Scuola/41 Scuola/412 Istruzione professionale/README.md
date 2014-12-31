@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 214](https://img.shields.io/badge/Atti-214-A3261F)
+![Atti: 215](https://img.shields.io/badge/Atti-215-A3261F)
 
 ## Atti
 
@@ -212,6 +212,7 @@
 | [412.101.222.08](412.101.222.08%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Aiuto%20pittrice-Aiuto%20pittore%20con%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 22 luglio 2014 sulla formazione professionale di base Aiuto pittrice/Aiuto pittore con certificato federale di formazione pratica (CFP) |  | 2015-01-01 | 2015-01-01 ([RU 2014 2621](https://fedlex.data.admin.ch/eli/oc/2014/463)) |
 | [412.101.222.09](412.101.222.09%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Gessatrice-costruttrice%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 22 luglio 2014 sulla formazione professionale di base Gessatrice-costruttrice a secco/Gessatore costruttore a secco con attestato federale di capacità (AFC) |  | 2015-01-01 | 2015-01-01 ([RU 2014 2623](https://fedlex.data.admin.ch/eli/oc/2014/464)) |
 | [412.101.222.10](412.101.222.10%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Aiuto%20gessatrice-Aiuto%20gessatore%20con%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 22 luglio 2014 sulla formazione professionale di base Aiuto gessatrice/Aiuto gessatore con certificato federale di formazione pratica (CFP) |  | 2015-01-01 | 2015-01-01 ([RU 2014 2625](https://fedlex.data.admin.ch/eli/oc/2014/465)) |
+| [412.101.222.11](412.101.222.11%20Ordinanza%20della%20SEFRI%20d%27abrogazione%20del%20regolamento%20concernente%20il%20tirocinio%20e%20l%27esame%20finale%E2%80%A6.md) | Ordinanza della SEFRI del 22 luglio 2014 d'abrogazione del regolamento concernente il tirocinio e l'esame finale di tirocinio nella professione di gessatore-pittore |  | 2015-01-01 | 2015-01-01 ([RU 2014 2627](https://fedlex.data.admin.ch/eli/oc/2014/466)) |
 | [412.101.241](412.101.241%20Ordinanza%20della%20SEFRI%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2014-03-04 ([RU 2014 557](https://fedlex.data.admin.ch/eli/oc/2014/115)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DEFR%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29.md) | Ordinanza del DEFR dell' 11 marzo 2005 concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2005-04-01 | 2014-02-01 ([RU 2014 59](https://fedlex.data.admin.ch/eli/oc/2014/3)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale%20federale%20%28Ordinanza%20sulla%20maturit%C3%A0%20professionale%2C%20OMPr%29.md) | Ordinanza del 24 giugno 2009 sulla maturità professionale federale (Ordinanza sulla maturità professionale, OMPr) | OMPr | 2009-08-01 | 2013-10-01 ([RU 2013 3093](https://fedlex.data.admin.ch/eli/oc/2013/599)) |
