@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
@@ -20,6 +20,7 @@
 | [832.105](832.105%20Ordinanza%20sulla%20tessera%20d%27assicurato%20per%20l%27assicurazione%20obbligatoria%20delle%20cure%E2%80%A6%20%28OTeA%29.md) | Ordinanza del 14 febbraio 2007 sulla tessera d'assicurato per l'assicurazione obbligatoria delle cure medico-sanitarie (OTeA) | OTeA | 2007-03-01 | 2009-01-01 ([RU 2007 497](https://fedlex.data.admin.ch/eli/oc/2007/101)) |
 | [832.105.1](832.105.1%20Ordinanza%20del%20DFI%20concernente%20i%20requisiti%20tecnici%20e%20grafici%20della%20tessera%20d%27assicurato%E2%80%A6%20%28OTeA-DFI%29.md) | Ordinanza del DFI del 20 marzo 2008 concernente i requisiti tecnici e grafici della tessera d'assicurato per l'assicurazione obbligatoria delle cure medico-sanitarie (OTeA-DFI) | OTeA-DFI | 2008-04-01 | 2008-04-01 ([RU 2008 1555](https://fedlex.data.admin.ch/eli/oc/2008/228)) |
 | [832.107.21](832.107.21%20Ordinanza%20sulla%20correzione%20dei%20premi.md) | Ordinanza del 12 settembre 2014 sulla correzione dei premi |  | 2015-01-01 | 2015-01-01 ([RU 2014 3183](https://fedlex.data.admin.ch/eli/oc/2014/538)) |
+| [832.107.22](832.107.22%20Ordinanza%20dell%27UFSP%20sull%27importo%20del%20supplemento%20di%20premio%20annuo%20per%20il%202015.md) | Ordinanza dell'UFSP del 12 settembre 2014 sull'importo del supplemento di premio annuo per il 2015 |  | 2015-01-01 | 2015-01-01 ([RU 2014 3187](https://fedlex.data.admin.ch/eli/oc/2014/539)) |
 | [832.112.1](832.112.1%20Ordinanza%20sulla%20compensazione%20dei%20rischi%20nell%27assicurazione%20malattie%20%28OCoR%29.md) | Ordinanza del 12 aprile 1995 sulla compensazione dei rischi nell'assicurazione malattie (OCoR) | OCoR | 1996-01-01 | 2014-01-01 ([RU 2013 789](https://fedlex.data.admin.ch/eli/oc/2013/158)) |
 | [832.112.31](832.112.31%20Ordinanza%20del%20DFI%20sulle%20prestazioni%20dell%27assicurazione%20obbligatoria%E2%80%A6%20%28Ordinanza%20sulle%20prestazioni%2C%20OPre%29.md) | Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre) | OPre | 1996-01-01 | 2014-07-01 ([RU 2014 1251](https://fedlex.data.admin.ch/eli/oc/2014/269)) |
 | [832.112.4](832.112.4%20Ordinanza%20concernente%20il%20sussidio%20della%20Confederazione%20per%20la%20riduzione%20dei%20premi%E2%80%A6%20%28ORPM%29.md) | Ordinanza del 7 novembre 2007 concernente il sussidio della Confederazione per la riduzione dei premi nell'assicurazione malattie (ORPM) | ORPM | 2008-01-01 | 2008-01-01 ([RU 2007 6071](https://fedlex.data.admin.ch/eli/oc/2007/805)) |
