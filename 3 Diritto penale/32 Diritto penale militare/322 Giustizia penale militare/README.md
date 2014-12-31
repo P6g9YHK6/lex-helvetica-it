@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [322.1](322.1%20Procedura%20penale%20militare%20%28PPM%29.md) | Procedura penale militare del 23 marzo 1979 (PPM) | PPM | 1980-01-01 | 2013-05-01 ([RU 2013 847](https://fedlex.data.admin.ch/eli/oc/2013/177)) |
+| [322.1](322.1%20Procedura%20penale%20militare%20%28PPM%29.md) | Procedura penale militare del 23 marzo 1979 (PPM) | PPM | 1980-01-01 | 2015-01-01 ([RU 2014 2055](https://fedlex.data.admin.ch/eli/oc/2014/355)) |
 | [322.2](322.2%20Ordinanza%20concernente%20la%20giustizia%20penale%20militare%20%28OGPM%29.md) | Ordinanza del 24 ottobre 1979 concernente la giustizia penale militare (OGPM) | OGPM | 1980-01-01 | 2009-01-01 ([RU 2008 1627](https://fedlex.data.admin.ch/eli/oc/2008/233)) |
