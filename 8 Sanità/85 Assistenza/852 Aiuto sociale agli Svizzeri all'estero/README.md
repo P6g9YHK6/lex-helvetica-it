@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [852.1](852.1%20Legge%20federale%20sull%27aiuto%20sociale%20e%20i%20prestiti%20ai%20cittadini%20svizzeri%20all%27estero%20%28LAPE%29.md) | Legge federale del 21 marzo 1973 sull'aiuto sociale e i prestiti ai cittadini svizzeri all'estero (LAPE) | LAPE | 1974-01-01 | 2013-01-01 ([RU 2011 725](https://fedlex.data.admin.ch/eli/oc/2011/114)) |
-| [852.11](852.11%20Ordinanza%20sull%27aiuto%20sociale%20e%20i%20prestiti%20ai%20cittadini%20svizzeri%20all%27estero%20%28OAPE%29.md) | Ordinanza del 4 novembre 2009 sull'aiuto sociale e i prestiti ai cittadini svizzeri all'estero (OAPE) | OAPE | 2010-01-01 | 2010-01-01 ([RU 2009 5861](https://fedlex.data.admin.ch/eli/oc/2009/715)) |
+| [852.1](852.1%20Legge%20federale%20sull%27aiuto%20sociale%20e%20i%20prestiti%20ai%20cittadini%20svizzeri%20all%27estero%20%28LAPE%29.md) | Legge federale del 21 marzo 1973 sull'aiuto sociale e i prestiti ai cittadini svizzeri all'estero (LAPE) | LAPE | 1974-01-01 | 2015-01-01 ([RU 2014 3789](https://fedlex.data.admin.ch/eli/oc/2014/654)) |
+| [852.11](852.11%20Ordinanza%20sull%27aiuto%20sociale%20e%20i%20prestiti%20ai%20cittadini%20svizzeri%20all%27estero%20%28OAPE%29.md) | Ordinanza del 4 novembre 2009 sull'aiuto sociale e i prestiti ai cittadini svizzeri all'estero (OAPE) | OAPE | 2010-01-01 | 2015-01-01 ([RU 2014 3789](https://fedlex.data.admin.ch/eli/oc/2014/654)) |
