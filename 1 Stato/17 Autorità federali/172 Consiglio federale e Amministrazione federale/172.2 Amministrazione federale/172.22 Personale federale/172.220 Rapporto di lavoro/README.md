@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 44](https://img.shields.io/badge/Atti-44-A3261F)
+![Atti: 45](https://img.shields.io/badge/Atti-45-A3261F)
 
 ## Atti
 
@@ -29,6 +29,7 @@
 | [172.220.111.9](172.220.111.9%20Ordinanza%20sul%20personale%20impiegato%20per%20la%20promozione%20della%20pace%2C%20il%20rafforzamento%E2%80%A6%20%28OPers-PRA%29.md) | Ordinanza del 2 dicembre 2005 sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell'uomo e l'aiuto umanitario (OPers-PRA) | OPers-PRA | 2006-01-01 | 2013-07-01 ([RU 2013 1631](https://fedlex.data.admin.ch/eli/oc/2013/379)) |
 | [172.220.111.91](172.220.111.91%20Ordinanza%20del%20DDPS%20sul%20personale%20impiegato%20per%20la%20promozione%20della%20pace%E2%80%A6%20%28OPers-PRA-DDPS%29.md) | Ordinanza del DDPS del 25 agosto 2009 sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell'uomo e l'aiuto umanitario (OPers-PRA-DDPS) | OPers-PRA-DDPS | 2009-10-01 | 2011-01-01 ([RU 2010 6099](https://fedlex.data.admin.ch/eli/oc/2010/871)) |
 | [172.220.113](172.220.113%20Ordinanza%20del%20Consiglio%20dei%20PF%20sul%20personale%20del%20settore%20dei%20politecnici%20federali%20%28Ordinanza%E2%80%A6.md) | Ordinanza del Consiglio dei PF del 15 marzo 2001 sul personale del settore dei politecnici federali (Ordinanza sul personale del settore dei PF, OPers PF) | OPers PF | 2002-01-01 | 2014-01-01 ([RU 2014 409](https://fedlex.data.admin.ch/eli/oc/2014/67)) |
+| [172.220.113.11](172.220.113.11%20Ordinanza%20sul%20personale%20scientifico%20del%20Politecnico%20federale%20di%20Zurigo.md) | Ordinanza del 16 settembre 2014 sul personale scientifico del Politecnico federale di Zurigo |  | 2015-01-01 | 2015-01-01 ([RU 2014 3803](https://fedlex.data.admin.ch/eli/oc/2014/656)) |
 | [172.220.113.40](172.220.113.40%20Ordinanza%20del%20Consiglio%20dei%20PF%20sul%20corpo%20professorale%E2%80%A6%20%28Ordinanza%20sul%20corpo%20professorale%20dei%20PF%29.md) | Ordinanza del Consiglio dei PF del 18 settembre 2003 sul corpo professorale dei politecnici federali (Ordinanza sul corpo professorale dei PF) |  | 2004-01-01 | 2014-01-01 ([RU 2014 409](https://fedlex.data.admin.ch/eli/oc/2014/67)) |
 | [172.220.113.41](172.220.113.41%20Ordinanza%20sulla%20commissione%20paritetica%20di%20riesame%20delle%20valutazioni%20delle%20funzioni%20nel%20settore%E2%80%A6.md) | Ordinanza dell' 11 aprile 2002 sulla commissione paritetica di riesame delle valutazioni delle funzioni nel settore dei PF |  | 2002-05-01 | 2002-05-01 ([RU 2002 1613](https://fedlex.data.admin.ch/eli/oc/2002/244)) |
 | [172.220.113.43](172.220.113.43%20Ordinanza%20del%20Consiglio%20dei%20PF%20sul%20rimborso%20delle%20spese%20nel%20settore%20dei%20PF.md) | Ordinanza del Consiglio dei PF dell' 11 aprile 2002 sul rimborso delle spese nel settore dei PF |  | 2002-05-01 | 2010-01-01 ([RU 2010 3623](https://fedlex.data.admin.ch/eli/oc/2010/526)) |
