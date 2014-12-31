@@ -2,8 +2,8 @@
 sr: "363"
 title: "Legge federale del 20 giugno 2003 sull'utilizzo di profili del DNA nel procedimento penale e per l'identificazione di persone sconosciute o scomparse (Legge sui profili del DNA)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2004/811/20110101/it"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2004/811/20150101/it"
+version_date: "2015-01-01"
 type: "Legge federale"
 adopted: "2003-06-20"
 in_force_since: "2005-01-01"
@@ -14,7 +14,7 @@ source_format: "pdf-a"
 
 ## (Legge sui profili del DNA)
 
-del 20 giugno 2003 (Stato 1° gennaio 2011)
+del 20 giugno 2003 (Stato 1° gennaio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -44,8 +44,8 @@ decreta:
 
 <sup>3</sup> …[^art_1-2]
 
-[^art_1-1]: Nuovo testo giusta il n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
-[^art_1-2]: Abrogato dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, con effetto dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_1-1]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_1-2]: Abrogato dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, con effetto dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
 
 ### Art. 1a[^art_1a-1] <a id="art-1a"></a>
 
@@ -53,8 +53,8 @@ Campo d’applicazione
 
 Le disposizioni della sezione 2 della presente legge concernenti il procedimento penale non sono applicabili laddove il perseguimento o il giudizio di un reato sia disciplinato dal Codice di procedura penale del 5 ottobre 2007[^art_1a-2].
 
-[^art_1a-1]: Introdotto dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
-[^art_1a-2]: RS 312.0; 
+[^art_1a-1]: Introdotto dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_1a-2]: RS 312.0 
 
 ### Art. 2 Profilo del DNA e uso previsto <a id="art-2"></a>
 
@@ -87,10 +87,10 @@ Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’all
 
 - a.[^art_5-1] che sono state condannate a una pena detentiva o a una privazione della libertà superiore a un anno per aver commesso intenzionalmente un crimine;
 - b. che sono state condannate per un crimine o delitto intenzionale contro la vita o l’integrità della persona o contro l’integrità sessuale; oppure
-- c.[^art_5-2] nei cui confronti sono stati ordinati una misura terapeutica (art. 59–63 CP[^art_5-3], l’internamento (art. 64 CP) o un collocamento (art. 15 della L del 20 giu. 2003[^art_5-4] sul diritto penale minorile, DPMin).
+- c.[^art_5-2] nei cui confronti sono stati ordinati una misura terapeutica (art. 59–63 del Codice penale, CP[^art_5-3], l’internamento (art. 64 CP) o un collocamento (art. 15 della L del 20 giu. 2003[^art_5-4] sul diritto penale minorile.
 
-[^art_5-1]: Nuovo testo giusta il n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
-[^art_5-2]: Nuovo testo giusta il n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_5-1]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_5-2]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
 [^art_5-3]: RS 311.0 
 [^art_5-4]: RS 311.1 
 
@@ -190,7 +190,7 @@ Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’all
 
 ### Art. 13 Collaborazione internazionale <a id="art-13"></a>
 
-<sup>1</sup> Nell’ambito della collaborazione con Interpol ai sensi degli articoli 351<sup>ter</sup> e 351<sup>quinquies</sup> del Codice penale (CP)[^art_13-1], l’Ufficio federale può trasmettere richieste estere di esame di profili del DNA e presentare richieste svizzere.
+<sup>1</sup> Nell’ambito della collaborazione con Interpol ai sensi degli articoli 351<sup>ter</sup> e 351<sup>quinquies</sup> CP[^art_13-1], l’Ufficio federale può trasmettere richieste estere di esame di profili del DNA e presentare richieste svizzere.
 
 <sup>2</sup> La collaborazione internazionale presuppone che siano soddisfatte le condizioni del prelievo dei campioni giusta la presente legge e che sia garantita la possibilità di confrontare i profili del DNA.
 
@@ -231,7 +231,8 @@ Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’all
 - h.[^art_16-5] cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale di una multa, di una prestazione personale o di una privazione della libertà ai sensi dell’articolo 35 DPMin;
 - i.[^art_16-6] cinque anni dopo l’esecuzione di una misura protettiva ai sensi degli articoli 12–14 DPMin;
 - j.[^art_16-7] dieci anni dopo l’esecuzione di una privazione della libertà ai sensi dell’articolo 25 DPMin;
-- k.[^art_16-8] dieci anni dopo la fine dell’esecuzione di un collocamento ai sensi dell’articolo 15 DPMin.
+- k.[^art_16-8] dieci anni dopo la fine dell’esecuzione di un collocamento ai sensi dell’articolo 15 DPMin;
+- l.[^art_16-9] dieci anni dopo la fine dellʼinterdizione di esercitare unʼattività o del divieto di avere contatti e di accedere ad aree determinate ai sensi degli articoli 67 e 67b CP[^art_16-10], 50 e 50b del Codice penale militare del 13 giugno 1927[^art_16-11] o 16a DPMin, fatta salva una cancellazione successiva secondo il capoverso 4.
 
 <sup>2</sup> Nei casi di cui al capoverso 1 lettere c e d, il profilo del DNA non viene cancellato se l’assoluzione o l’abbandono del procedimento sono avvenuti per non imputabilità dell’autore.
 
@@ -239,14 +240,17 @@ Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’all
 
 <sup>4</sup> In caso di esecuzione di una pena detentiva, di internamento o di misure terapeutiche, l’Ufficio federale cancella il profilo del DNA 20 anni dopo la liberazione dalla pena detentiva o dall’internamento o dopo l’esecuzione della misura.
 
-[^art_16-1]: Nuovo testo giusta il n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
-[^art_16-2]: Nuovo testo giusta il n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
-[^art_16-3]: Introdotta dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_16-1]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_16-2]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_16-3]: Introdotta dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
 [^art_16-4]: RS 311.1 
-[^art_16-5]: Introdotta dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
-[^art_16-6]: Introdotta dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
-[^art_16-7]: Introdotta dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
-[^art_16-8]: Introdotta dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_16-5]: Introdotta dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_16-6]: Introdotta dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_16-7]: Introdotta dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_16-8]: Introdotta dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_16-9]: Introdotta dal n. 4 dell’all. alla LF del 13 dic. 2013 sullʼinterdizione di esercitare unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015 (RU 2014 2055; FF 2012 7765). 
+[^art_16-10]: RS 311.0 
+[^art_16-11]: RS 321.0 
 
 ### Art. 17 Cancellazioni subordinate a consenso <a id="art-17"></a>
 
@@ -254,7 +258,7 @@ Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’all
 
 <sup>2</sup> Si può prescindere dal chiedere il consenso a un’autorità estera.
 
-[^art_17-1]: Nuovo testo giusta il n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_17-1]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
 
 ### Art. 18 <a id="art-18"></a>
 
@@ -304,7 +308,7 @@ Il Consiglio federale emana le disposizioni d’esecuzione; vi disciplina in par
 
 <sup>3</sup> Nei confronti di persone che, prima dell’entrata in vigore della presente legge, sono state condannate senza condizionale a una pena detentiva superiore a un anno o contro le quali è stata ordinata una misura privativa della libertà secondo gli articoli secondo gli articoli 59, 61 o 64 CP[^art_23-2], può essere prelevato un campione, nonché allestito e registrato nel sistema d’informazione un profilo del DNA, fintanto che dura la pena o la misura, ma comunque non oltre un anno dopo l’entrata in vigore della presente legge.
 
-[^art_23-1]: RS 361.1 
+[^art_23-1]: [RU 2000 1715, 2002 111 art. 19 n. 1] 
 [^art_23-2]: RS 311.0 
 
 ### Art. 24 Referendum ed entrata in vigore <a id="art-24"></a>
@@ -313,6 +317,6 @@ Il Consiglio federale emana le disposizioni d’esecuzione; vi disciplina in par
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200525
+Data dell’entrata in vigore: 1° gennaio 200528
 
-<sup>25</sup> DCF del 3 dic. 2004. 
+<sup>28</sup> DCF del 3 dic. 2004. 
