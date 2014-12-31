@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [181.100](181.100%20Legge%20organica%20comunale%20%28LOC%29.md) | Legge organica comunale | LOC | 2006-01-01 | 2014-09-01 |
+| [181.100](181.100%20Legge%20organica%20comunale%20%28LOC%29.md) | Legge organica comunale | LOC | 2006-01-01 | 2015-01-01 |
 | [181.110](181.110%20Regolamento%20di%20applicazione%20della%20Legge%20organica%20comunale%20%28RALOC%29.md) | Regolamento di applicazione della Legge organica comunale | RALOC | 2000-01-01 | 2014-09-01 |
 | [181.120](181.120%20Regolamento%20concernente%20la%20certificazione%20cantonale%20dei%20sistemi%20di%20gestione%20della%20qualit%C3%A0%20nei%20Comuni.md) | Regolamento concernente la certificazione cantonale dei sistemi di gestione della qualità nei Comuni |  | 2014-09-01 | 2014-09-01 |
 | [181.130](181.130%20Regolamento%20concernente%20la%20banca%20dati%20degli%20Enti%20locali.md) | Regolamento concernente la banca dati degli Enti locali |  | 2010-04-16 | 2010-04-16 |
