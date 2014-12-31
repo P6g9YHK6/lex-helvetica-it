@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [840.100](840.100%20Legge%20sulla%20protezione%20antincendio%20preventiva%20e%20sui%20pompieri%20del%20Cantone%20dei%20Grigioni.md) | Legge sulla protezione antincendio preventiva e sui pompieri del Cantone dei Grigioni | Legge sulla protezione antincendio | 2011-01-01 | 2011-01-01 ([GR 2010-022](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2200/pdf_file)) |
-| [840.110](840.110%20Ordinanza%20relativa%20alla%20legge%20sulla%20protezione%20antincendio.md) | Ordinanza relativa alla legge sulla protezione antincendio |  | 2011-01-01 | 2013-01-01 ([GR 2012-062](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2698/pdf_file)) |
+| [840.110](840.110%20Ordinanza%20relativa%20alla%20legge%20sulla%20protezione%20antincendio.md) | Ordinanza relativa alla legge sulla protezione antincendio |  | 2011-01-01 | 2015-01-01 ([GR 2014-040](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2965/pdf_file)) |
