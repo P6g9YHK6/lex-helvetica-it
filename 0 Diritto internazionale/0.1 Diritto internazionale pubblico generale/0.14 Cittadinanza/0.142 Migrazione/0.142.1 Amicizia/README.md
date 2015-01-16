@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 207](https://img.shields.io/badge/Atti-207-A3261F)
+![Atti: 208](https://img.shields.io/badge/Atti-208-A3261F)
 
 ## Settori
 
@@ -131,6 +131,7 @@
 | [0.142.114.582](0.142.114.582%20Accordo%20con%20il%20Governo%20della%20Giamaica%20sulla%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%E2%80%A6%20%282010%29.md) | Accordo del 3 novembre 2010 tra il Consiglio federale svizzero e il Governo della Giamaica sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico, ufficiale o di servizio |  | 2010-12-03 | 2010-12-03 ([RU 2010 5911](https://fedlex.data.admin.ch/eli/oc/2010/845)) |
 | [0.142.114.631](0.142.114.631%20Trattato%20di%20domicilio%20e%20di%20commercio%20con%20il%20Giappone%20%28con%20Protocollo%20verbale%20di%20firma%29.md) | Trattato di domicilio e di commercio del 21 giugno 1911 fra la Svizzera e il Giappone (con Protocollo verbale di firma) |  | 1911-12-21 | 1911-12-21 ([RU 28 63](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
 | [0.142.114.637](0.142.114.637%20Convenzione%20con%20il%20Governo%20del%20Giappone%20relativa%20allo%20scambio%20di%20giovani%20professionisti%20%282009%29.md) | Convenzione del 1° settembre 2009 tra il Consiglio federale svizzero e il Governo del Giappone relativa allo scambio di giovani professionisti |  | 2009-09-01 | 2009-09-01 ([RU 2021 123](https://fedlex.data.admin.ch/eli/oc/2021/123)) |
+| [0.142.114.702](0.142.114.702%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Kazakstan%20concernente%20la%20soppressione%20dell%27obbligo%E2%80%A6%20%282010%29.md) | Accordo del 4 marzo 2010 tra il Consiglio federale svizzero e il Governo della Repubblica del Kazakstan concernente la soppressione dell'obbligo del visto per i titolari di un passaporto diplomatico |  | 2015-01-17 | 2015-01-17 ([RU 2015 239](https://fedlex.data.admin.ch/eli/oc/2015/29)) |
 | [0.142.114.749](0.142.114.749%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Kirghizistan%20concernente%20la%20riammissione%20di%20persone%E2%80%A6%20%282002%29.md) | Accordo del 23 ottobre 2002 tra il Consiglio federale svizzero e il Governo della Repubblica del Kirghizistan concernente la riammissione di persone senza dimora autorizzata (con allegato) |  | 2003-08-15 | 2003-08-15 ([RU 2004 1117](https://fedlex.data.admin.ch/eli/oc/2004/127)) |
 | [0.142.114.759](0.142.114.759%20Accordo%20di%20riammissione%20delle%20persone%20in%20posizione%20irregolare%20con%20il%20Governo%E2%80%A6%20%28con%20prot.%20e%20all.%29.md) | Accordo del 3 febbraio 2010 di riammissione delle persone in posizione irregolare fra il Consiglio federale svizzero e il Governo della Repubblica del Kosovo (con prot. e all.) |  | 2010-06-01 | 2010-06-01 ([RU 2010 2107](https://fedlex.data.admin.ch/eli/oc/2010/280)) |
 | [0.142.114.872](0.142.114.872%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Lettonia%20concernente%20la%20soppressione%20reciproca%E2%80%A6%20%281997%29.md) | Accordo del 23 dicembre 1997 tra il Consiglio federale svizzero e il Governo della Repubblica di Lettonia concernente la soppressione reciproca dell'obbligo del visto |  | 1998-01-22 | 2002-07-01 ([RU 2003 2679](https://fedlex.data.admin.ch/eli/oc/2003/413)) |
