@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -16,3 +16,4 @@
 | [0.518.521](0.518.521%20Protocollo%20aggiuntivo%20alle%20Convenzioni%20di%20Ginevra%20relativo%20alla%20protezione%20delle%20vittime%E2%80%A6%20%28con%20All.%29.md) | Protocollo aggiuntivo dell'8 giugno 1977 alle Convenzioni di Ginevra del 12 agosto 1949 relativo alla protezione delle vittime dei conflitti armati internazionali (Protocollo I) (con All.) |  | 1982-08-17 | 2014-07-18 ([RU 2014 2411](https://fedlex.data.admin.ch/eli/oc/2014/423)) |
 | [0.518.522](0.518.522%20Protocollo%20aggiuntivo%20alle%20Convenzioni%20di%20Ginevra%20relativo%20alla%20protezione%20delle%20vittime%E2%80%A6%20%28con%20All.%29.md) | Protocollo aggiuntivo dell'8 giugno 1977 alle Convenzioni di Ginevra del 12 agosto 1949 relativo alla protezione delle vittime dei conflitti armati non internazionali (Protocollo II) (con All.) |  | 1982-08-17 | 2014-07-18 ([RU 2014 2413](https://fedlex.data.admin.ch/eli/oc/2014/424)) |
 | [0.518.523](0.518.523%20Protocollo%20aggiuntivo%20alle%20Convenzioni%20di%20Ginevra%20relativo%20all%27adozione%20di%20un%20segno%E2%80%A6%20%28Protocollo%20III%29.md) | Protocollo aggiuntivo dell' 8 dicembre 2005 alle Convenzioni di Ginevra del 12 agosto 1949 relativo all'adozione di un segno distintivo addizionale (Protocollo III) |  | 2007-01-14 | 2014-07-18 ([RU 2014 2415](https://fedlex.data.admin.ch/eli/oc/2014/425)) |
+| [0.518.61](0.518.61%20Trattato%20sul%20commercio%20delle%20armi%20%282013%29.md) | Trattato del 2 aprile 2013 sul commercio delle armi |  | 2015-01-30 | 2015-01-30 ([RU 2015 595](https://fedlex.data.admin.ch/eli/oc/2015/93)) |
