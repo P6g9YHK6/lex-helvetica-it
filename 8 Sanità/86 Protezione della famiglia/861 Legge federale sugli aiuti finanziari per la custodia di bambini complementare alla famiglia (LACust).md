@@ -2,8 +2,8 @@
 sr: "861"
 title: "Legge federale del 4 ottobre 2002 sugli aiuti finanziari per la custodia di bambini complementare alla famiglia (LACust)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20110201/it"
-version_date: "2011-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20150201/it"
+version_date: "2015-02-01"
 type: "Legge federale"
 adopted: "2002-10-04"
 in_force_since: "2003-02-01"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Legge federale sugli aiuti finanziari per la custodia di bambini complementare alla famiglia 
 
-del 4 ottobre 2002 (Stato 1° febbraio 2011)
+del 4 ottobre 2002 (Stato 1° febbraio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -65,7 +65,7 @@ decreta:
 - a. il progetto ha valore di modello per lo sviluppo della custodia di bambini in età prescolastica complementare alla famiglia e contribuisce all’istituzione di posti di custodia per l’infanzia;
 - b. il progetto beneficia di un sostegno finanziario erogato dai Cantoni o dai Comuni in cui viene realizzato; e
 - c. i Cantoni o i Comuni che presentano una domanda di aiuti finanziari o partecipano al finanziamento di un progetto a carattere innovativo realizzato da terzi continuano a sostenere finanziariamente la custodia di bambini in età prescolastica complementare alla famiglia con un importo complessivo almeno equivalente a quello dell’anno civile precedente l’inizio del proget-
-- to.[^art_3-2] Custodia di bambini complementare alla famiglia. Aiuti finanziari. LF
+- to.[^art_3-2]
 
 [^art_3-1]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 al 31 gen. 2015 (RU 2011 307; FF 2010 1445). 
 [^art_3-2]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 al 31 gen. 2015 (RU 2011 307; FF 2010 1445). 
@@ -74,7 +74,7 @@ decreta:
 
 <sup>1</sup> L’Assemblea federale vota sotto forma di un credito d’impegno pluriennale i mezzi necessari per gli aiuti finanziari.
 
-<sup>2</sup> Il personale e le spese necessarie all’attuazione della presente legge sono finanziati con i mezzi previsti nel capoverso 1.
+<sup>2</sup> Il personale e le spese necessarie all’attuazione della presente legge sono finanziati con i mezzi previsti nel capoverso 1. Aiuti finanziari per la custodia di bambini complementari alla famiglia LF
 
 <sup>2bis</sup> Per progetti a carattere innovativo può essere impiegato al massimo il 15 per cento dei mezzi messi a disposizione mediante il credito d’impegno.[^art_4-1]
 
@@ -146,8 +146,11 @@ Il Consiglio federale emana le disposizioni di esecuzione dopo aver sentito le o
 
 <sup>4</sup> La durata di validità della presente legge è prorogata per l’ultima volta sino al 31 gennaio 2015.[^art_10-1]
 
+<sup>5</sup> In deroga al capoverso 4, la durata di validità della presente legge è prorogata sino al 31 gennaio 2019.[^art_10-2]
+
 [^art_10-1]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 al 31 gen. 2015 (RU 2011 307; FF 2010 1445). 
+[^art_10-2]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° feb. 2015 al 31 gen. 2019 (RU 2015 513; FF 2014 5643 5667). 
 
-Data dell’entrata in vigore: 1° febbraio 200313
+Data dell’entrata in vigore: 1° febbraio 200314
 
-<sup>13</sup> DCF del 9 dic. 2002. 
+<sup>14</sup> DCF del 9 dic. 2002. 
