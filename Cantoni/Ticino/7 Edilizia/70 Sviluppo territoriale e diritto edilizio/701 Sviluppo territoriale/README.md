@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [701.100](701.100%20Legge%20sullo%20sviluppo%20territoriale%20%28Lst%29.md) | Legge sullo sviluppo territoriale | Lst | 2006-01-01 | 2014-03-01 |
+| [701.100](701.100%20Legge%20sullo%20sviluppo%20territoriale%20%28LST%29.md) | Legge sullo sviluppo territoriale | LST | 2006-01-01 | 2015-02-10 |
 | [701.110](701.110%20Regolamento%20della%20legge%20sullo%20sviluppo%20territoriale%20%28RLst%29.md) | Regolamento della legge sullo sviluppo territoriale | RLst | 1997-06-27 | 2014-12-18 |
 | [701.200](701.200%20Decreto%20legislativo%20concernente%20l%E2%80%99adozione%20degli%20Obiettivi%20pianificatori%20cantonali%20del%20Piano%E2%80%A6.md) | Decreto legislativo concernente l’adozione degli Obiettivi pianificatori cantonali del Piano direttore |  | 1991-01-25 | 2007-06-26 |
 | [701.300](701.300%20Legge%20sul%20coordinamento%20delle%20procedure%20%28Lcoord%29.md) | Legge sul coordinamento delle procedure | Lcoord | 2007-01-01 | 2007-01-01 |
