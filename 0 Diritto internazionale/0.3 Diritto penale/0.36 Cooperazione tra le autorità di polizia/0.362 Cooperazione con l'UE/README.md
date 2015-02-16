@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 69](https://img.shields.io/badge/Atti-69-A3261F)
+![Atti: 70](https://img.shields.io/badge/Atti-70-A3261F)
 
 ## Atti
 
@@ -77,3 +77,4 @@
 | [0.362.380.060](0.362.380.060%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 6 giugno 2014 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) n. 509/2014 che modifica il regolamento (CE) n. 539/2001 che adotta l'elenco dei paesi terzi i cui cittadini devono essere in possesso del visto all'atto dell'attraversamento delle frontiere esterne (Sviluppo dell'acquis di Schengen) |  | 2014-06-06 | 2014-06-06 ([RU 2014 1715](https://fedlex.data.admin.ch/eli/oc/2014/328)) |
 | [0.362.380.061](0.362.380.061%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 25 giugno 2014 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) n. 656/2014 recante norme per la sorveglianza delle frontiere marittime esterne nel contesto della cooperazione operativa coordinata da Frontex (Sviluppo dell'acquis di Schengen) |  | 2014-06-25 | 2014-06-25 ([RU 2014 2347](https://fedlex.data.admin.ch/eli/oc/2014/395)) |
 | [0.362.380.062](0.362.380.062%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 7 novembre 2013 tra la Svizzera e l'Unione europea concernente il recepimento del Regolamento (UE) n. 1053/2013 che istituisce un meccanismo di valutazione e di controllo per verificare l'applicazione dell'acquis di Schengen (Sviluppo dell'acquis di Schengen) |  | 2015-01-20 | 2015-01-20 ([RU 2015 339](https://fedlex.data.admin.ch/eli/oc/2015/42)) |
+| [0.362.380.063](0.362.380.063%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 21 novembre 2013 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) n. 1051/2013 che modifica il codice frontiere Schengen al fine di introdurre norme comuni sul ripristino temporaneo del controllo di frontiera alle frontiere interne (Sviluppo dell'acquis di Schengen) |  | 2015-02-17 | 2015-02-17 ([RU 2015 685](https://fedlex.data.admin.ch/eli/oc/2015/114)) |
