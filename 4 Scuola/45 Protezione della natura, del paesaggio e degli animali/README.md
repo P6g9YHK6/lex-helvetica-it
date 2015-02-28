@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
+![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
 
 ## Atti
 
@@ -33,5 +33,6 @@
 | [455.109.1](455.109.1%20Ordinanza%20del%20DFI%20concernente%20le%20formazioni%20per%20la%20detenzione%20e%20il%20trattamento%20degli%20animali%E2%80%A6.md) | Ordinanza del DFI del 5 settembre 2008 concernente le formazioni per la detenzione e il trattamento degli animali (Ordinanza sulla formazione in protezione degli animali, OFPAn) | OFPAn | 2008-10-01 | 2014-01-01 ([RU 2013 3781](https://fedlex.data.admin.ch/eli/oc/2013/698)) |
 | [455.110.1](455.110.1%20Ordinanza%20dell%27USAV%20sulla%20detenzione%20di%20animali%20da%20reddito%20e%20di%20animali%20domestici%20%28Ordinanza%20sugli%E2%80%A6.md) | Ordinanza dell'USAV del 27 agosto 2008 sulla detenzione di animali da reddito e di animali domestici (Ordinanza sugli animali da reddito e domestici) |  | 2008-10-01 | 2014-01-01 ([RU 2013 3787](https://fedlex.data.admin.ch/eli/oc/2013/699)) |
 | [455.110.2](455.110.2%20Ordinanza%20dell%27USAV%20concernente%20la%20protezione%20degli%20animali%20nella%20macellazione%20%28OPAnMac%29%20%282010%29.md) | Ordinanza dell'USAV del 12 agosto 2010 concernente la protezione degli animali nella macellazione (OPAnMac) | OPAnMac | 2010-12-01 | 2010-12-01 ([RU 2010 4245](https://fedlex.data.admin.ch/eli/oc/2010/615)) |
+| [455.110.3](455.110.3%20Ordinanza%20dell%27USAV%20sulla%20detenzione%20di%20animali%20selvatici%20%28Ordinanza%20dell%27USAV%20sugli%20animali%E2%80%A6.md) | Ordinanza dell'USAV del 2 febbraio 2015 sulla detenzione di animali selvatici (Ordinanza dell'USAV sugli animali selvatici) |  | 2015-03-01 | 2015-03-01 ([RU 2015 437](https://fedlex.data.admin.ch/eli/oc/2015/65)) |
 | [455.163](455.163%20Ordinanza%20dell%27USAV%20concernente%20la%20detenzione%20di%20animali%E2%80%A6%20%28Ordinanza%20sulla%20sperimentazione%20animale%29.md) | Ordinanza dell'USAV del 12 aprile 2010 concernente la detenzione di animali da laboratorio, la produzione di animali geneticamente modificati e i metodi utilizzati nella sperimentazione animale (Ordinanza sulla sperimentazione animale) |  | 2010-05-01 | 2010-05-01 ([RU 2010 1479](https://fedlex.data.admin.ch/eli/oc/2010/207)) |
 | [455.61](455.61%20Ordinanza%20concernente%20il%20sistema%20di%20informazione%20nell%E2%80%99ambito%E2%80%A6%20%28Ordinanza%20animex-ch%29.md) | Ordinanza del 1° settembre 2010 concernente il sistema di informazione nell’ambito della sperimentazione animale (Ordinanza animex-ch) |  | 2011-01-01 | 2014-05-01 ([RU 2013 3789](https://fedlex.data.admin.ch/eli/oc/2013/700)) |
