@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -16,6 +16,7 @@
 | [740.050](740.050%20Ordinanza%20sulla%20prevenzione%20e%20sul%20risarcimento%20dei%20danni%20causati%20dalla%20selvaggina%20al%20bosco.md) | Ordinanza sulla prevenzione e sul risarcimento dei danni causati dalla selvaggina al bosco |  | 1999-04-01 | 2010-01-01 ([GR 2009-065](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2086/pdf_file)) |
 | [740.060](740.060%20Ordinanza%20sulle%20tasse%20per%20le%20licenze%20di%20caccia%20%28OTLC%29.md) | Ordinanza sulle tasse per le licenze di caccia | OTLC | 2007-06-01 | 2011-06-01 ([GR 2011-022](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2413/pdf_file)) |
 | [740.100](740.100%20Ordinanza%20cantonale%20sull%27esame%20di%20caccia%20%28OCEC%29.md) | Ordinanza cantonale sull'esame di caccia | OCEC | 2005-02-01 | 2013-12-01 ([GR 2013-030](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2803/pdf_file)) |
+| [740.110](740.110%20Ordinanza%20sul%20tiro%20di%20caccia%20obbligatorio%20%28OTCO%29.md) | Ordinanza sul tiro di caccia obbligatorio | OTCO | 2015-03-01 | 2015-03-01 ([GR 2015-009](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3004/pdf_file)) |
 | [740.300](740.300%20Ordinanza%20cantonale%20sulla%20cura%20della%20selvaggina%20%28OCCS%29.md) | Ordinanza cantonale sulla cura della selvaggina | OCCS | 1998-10-27 | 2010-12-01 ([GR 2010-030](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2221/pdf_file)) |
 | [740.330](740.330%20Ordinanza%20cantonale%20sugli%20stambecchi%20%28OCStam%29.md) | Ordinanza cantonale sugli stambecchi | OCStam | 2005-01-01 | 2010-01-01 ([GR 2009-068](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2095/pdf_file)) |
 | [740.350](740.350%20Ordinanza%20cantonale%20sui%20cani%20da%20caccia%20%28OCCC%29.md) | Ordinanza cantonale sui cani da caccia | OCCC | 2004-02-15 | 2015-01-01 ([GR 2014-030](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2935/pdf_file)) |
