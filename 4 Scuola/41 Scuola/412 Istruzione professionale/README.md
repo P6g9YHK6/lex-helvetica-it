@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 218](https://img.shields.io/badge/Atti-218-A3261F)
+![Atti: 219](https://img.shields.io/badge/Atti-219-A3261F)
 
 ## Atti
 
@@ -216,6 +216,7 @@
 | [412.101.222.15](412.101.222.15%20Ordinanza%20della%20SEFRI%20che%20abroga%20il%20regolamento%20concernente%20il%20tirocinio%20e%20l%27esame%20finale%E2%80%A6.md) | Ordinanza della SEFRI dell' 11 novembre 2014 che abroga il regolamento concernente il tirocinio e l'esame finale di tirocinio nella professione di tornitore in lastre nonché il relativo programma d'insegnamento professionale |  | 2015-01-01 | 2015-01-01 ([RU 2014 4097](https://fedlex.data.admin.ch/eli/oc/2014/688)) |
 | [412.101.222.16](412.101.222.16%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Disegnatrice%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI dell' 8 dicembre 2014 sulla formazione professionale di base Disegnatrice in microtecnica/Disegnatore in microtecnica con attestato federale di capacità (AFC) |  | 2015-02-01 | 2015-02-01 ([RU 2015 185](https://fedlex.data.admin.ch/eli/oc/2015/23)) |
 | [412.101.222.17](412.101.222.17%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Orologiaia%20di%20produzione-Orologiaio%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 19 dicembre 2014 sulla formazione professionale di base Orologiaia di produzione/Orologiaio di produzione con attestato federale di capacità (AFC) |  | 2015-03-01 | 2015-03-01 ([RU 2015 555](https://fedlex.data.admin.ch/eli/oc/2015/83)) |
+| [412.101.222.18](412.101.222.18%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Orologiaia-Orologiaio%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 19 dicembre 2014 sulla formazione professionale di base Orologiaia/Orologiaio con attestato federale di capacità (AFC) |  | 2015-03-01 | 2015-03-01 ([RU 2015 557](https://fedlex.data.admin.ch/eli/oc/2015/84)) |
 | [412.101.241](412.101.241%20Ordinanza%20della%20SEFRI%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2014-03-04 ([RU 2014 557](https://fedlex.data.admin.ch/eli/oc/2014/115)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DEFR%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29.md) | Ordinanza del DEFR dell' 11 marzo 2005 concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2005-04-01 | 2015-01-01 ([RU 2014 4575](https://fedlex.data.admin.ch/eli/oc/2014/769)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale%20federale%20%28Ordinanza%20sulla%20maturit%C3%A0%20professionale%2C%20OMPr%29.md) | Ordinanza del 24 giugno 2009 sulla maturità professionale federale (Ordinanza sulla maturità professionale, OMPr) | OMPr | 2009-08-01 | 2013-10-01 ([RU 2013 3093](https://fedlex.data.admin.ch/eli/oc/2013/599)) |
