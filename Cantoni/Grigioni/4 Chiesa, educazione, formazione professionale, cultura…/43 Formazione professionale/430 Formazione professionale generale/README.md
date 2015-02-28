@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -16,6 +16,7 @@
 | [430.250](430.250%20Ordinanza%20sulla%20formazione%20professionale%20di%20base%20di%20impiegato%20d%27albergo%20e%20di%20ristorazione.md) | Ordinanza sulla formazione professionale di base di impiegato d'albergo e di ristorazione |  | 2008-08-01 | 2008-08-01 |
 | [430.300](430.300%20Ordinanza%20sul%20finanziamento%20del%20disavanzo%20delle%20istituzioni%20della%20formazione%E2%80%A6%20%28Ordinanza%20sul%20disavanzo%29.md) | Ordinanza sul finanziamento del disavanzo delle istituzioni della formazione professionale e delle offerte di formazione continua | Ordinanza sul disavanzo | 2008-01-01 | 2015-01-01 ([GR 2014-026](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2923/pdf_file)) |
 | [430.350](430.350%20Ordinanza%20sui%20sussidi%20a%20fornitori%20di%20prestazioni%20senza%20finanziamento%20del%20disavanzo%20nella%20formazione%E2%80%A6.md) | Ordinanza sui sussidi a fornitori di prestazioni senza finanziamento del disavanzo nella formazione professionale e nelle offerte di formazione continua | Ordinanza sui sussidi | 2008-01-01 | 2008-01-01 ([GR 2008-012](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1759/pdf_file)) |
+| [430.400](430.400%20Ordinanza%20cantonale%20sulla%20maturit%C3%A0%20professionale%20%28OCMPr%29.md) | Ordinanza cantonale sulla maturità professionale | OCMPr | 2015-03-01 | 2015-03-01 ([GR 2015-011](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3010/pdf_file)) |
 | [430.500](430.500%20Partecipazione%20del%20Cantone%20dei%20Grigioni%20alla%20Nuova%20Scuola%20Tecnica%20di%20Buchs.md) | Partecipazione del Cantone dei Grigioni alla Nuova Scuola Tecnica di Buchs |  | 2005-11-01 | 2005-11-01 |
 | [430.510](430.510%20Convenzione%20concernente%20la%20Nuova%20Scuola%20Tecnica%20di%20Buchs.md) | Convenzione concernente la Nuova Scuola Tecnica di Buchs |  | 2001-10-20 | 2001-10-20 |
 | [430.520](430.520%20Convenzione%20sulla%20partecipazione%20del%20Vorarlberg%20alla%20Nuova%20Scuola%20Tecnica%20di%20Buchs.md) | Convenzione sulla partecipazione del Vorarlberg alla Nuova Scuola Tecnica di Buchs |  | 1977-01-01 | 1977-01-01 |
