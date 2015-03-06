@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -21,7 +21,6 @@
 | [916.408](916.408%20Ordinanza%20concernente%20i%20sistemi%20d%CA%BCinformazione%20per%20il%20servizio%20veterinario%20pubblico%20%28O-SISVet%29.md) | Ordinanza del 6 giugno 2014 concernente i sistemi d&#700;informazione per il servizio veterinario pubblico (O-SISVet) | O-SISVet | 2014-07-01 | 2014-07-01 ([RU 2014 1691](https://fedlex.data.admin.ch/eli/oc/2014/325)) |
 | [916.441.22](916.441.22%20Ordinanza%20concernente%20l%E2%80%99eliminazione%20dei%20sottoprodotti%20di%20origine%20animale%20%28OESA%29.md) | Ordinanza concernente l’eliminazione dei sottoprodotti di origine animale (OESA) | OESA | 2011-07-01 | 2014-07-01 ([RU 2014 1691](https://fedlex.data.admin.ch/eli/oc/2014/325)) |
 | [916.443.10](916.443.10%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20e%20prodotti%20animali%20%28OITE%29.md) | Ordinanza del 18 aprile 2007 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali (OITE) | OITE | 2007-05-01 | 2014-08-01 ([RU 2014 2243](https://fedlex.data.admin.ch/eli/oc/2014/376)) |
-| [916.443.102](916.443.102%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20l%27introduzione%20dell%27influenza%20aviaria%E2%80%A6.md) | Ordinanza dell'USAV dell' 11 novembre 2014 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria dalla Germania |  | 2014-11-12 | 2014-12-31 ([RU 2015 29](https://fedlex.data.admin.ch/eli/oc/2015/9)) |
 | [916.443.102.5](916.443.102.5%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20l%27introduzione%20dell%27influenza%20aviaria%E2%80%A6.md) | Ordinanza dell'USAV del 16 febbraio 2015 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria dalla Bulgaria |  | 2015-02-18 | 2015-02-18 ([RU 2015 625](https://fedlex.data.admin.ch/eli/oc/2015/98)) |
 | [916.443.102.6](916.443.102.6%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20l%27introduzione%20dell%27influenza%20aviaria%E2%80%A6.md) | Ordinanza dell'USAV del 4 marzo 2015 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria dall'Ungheria |  | 2015-03-06 | 2015-03-06 ([RU 2015 789](https://fedlex.data.admin.ch/eli/oc/2015/146)) |
 | [916.443.105](916.443.105%20Ordinanza%20dell%27USAV%20concernente%20i%20provvedimenti%20di%20lotta%20contro%20l%27anemia%20infettiva%20equina%20in%20equidi%E2%80%A6.md) | Ordinanza dell'USAV del 13 settembre 2010 concernente i provvedimenti di lotta contro l'anemia infettiva equina in equidi provenienti dalla Romania |  | 2010-10-01 | 2013-07-01 ([RU 2013 2127](https://fedlex.data.admin.ch/eli/oc/2013/452)) |
