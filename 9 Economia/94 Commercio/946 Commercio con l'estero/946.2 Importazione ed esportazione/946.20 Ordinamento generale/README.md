@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -16,5 +16,4 @@
 | [946.202.8](946.202.8%20Ordinanza%20sull%27esecuzione%20di%20ispezioni%20pre-imbarco.md) | Ordinanza del 17 maggio 1995 sull'esecuzione di ispezioni pre-imbarco |  | 1995-07-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [946.203](946.203%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20delle%20persone%20e%20delle%20organizzazioni%20legate%E2%80%A6.md) | Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban |  | 2000-10-03 | 2015-03-25 ([RU 2015 983](https://fedlex.data.admin.ch/eli/oc/2015/181)) |
 | [946.206](946.206%20Ordinanza%20che%20istituisce%20misure%20economiche%20nei%20confronti%20della%20Repubblica%20dell%27Iraq.md) | Ordinanza del 7 agosto 1990 che istituisce misure economiche nei confronti della Repubblica dell'Iraq |  | 1990-08-07 | 2013-02-01 ([RU 2013 255](https://fedlex.data.admin.ch/eli/oc/2013/35)) |
-| [946.207](946.207%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20di%20determinate%20persone%20della%20ex%20Repubblica%E2%80%A6.md) | Ordinanza del 23 giugno 1999 che istituisce provvedimenti nei confronti di determinate persone della ex Repubblica federale di Jugoslavia |  | 1999-07-16 | 2013-02-01 ([RU 2013 255](https://fedlex.data.admin.ch/eli/oc/2013/35)) |
 | [946.209.2](946.209.2%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20dello%20Zimbabwe.md) | Ordinanza del 19 marzo 2002 che istituisce provvedimenti nei confronti dello Zimbabwe |  | 2002-03-20 | 2014-03-12 ([RU 2014 633](https://fedlex.data.admin.ch/eli/oc/2014/137)) |
