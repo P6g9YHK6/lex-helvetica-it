@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 104](https://img.shields.io/badge/Atti-104-A3261F)
+![Atti: 105](https://img.shields.io/badge/Atti-105-A3261F)
 
 ## Atti
 
@@ -110,5 +110,6 @@
 | [0.831.109.763.1](0.831.109.763.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20di%20Turchia%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 1<sup>o</sup> maggio 1969 fra la Svizzera e la Repubblica di Turchia (con Protocollo finale) |  | 1972-01-01 | 1981-06-01 ([RU 1970 951](https://fedlex.data.admin.ch/eli/oc/1970/951_951_951)) |
 | [0.831.109.763.11](0.831.109.763.11%20Accordo%20amministrativo%20sull%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%E2%80%A6%20%28con%20appendici%29.md) | Accordo amministrativo del 14 gennaio 1970 sull'applicazione della Convenzione di sicurezza sociale  conclusa tra la Svizzera e la Repubblica di Turchia il 1<sup>o</sup> maggio 1969 (con appendici) |  | 1972-01-01 | 1972-01-01 ([RU 1976 591](https://fedlex.data.admin.ch/eli/oc/1976/590_591_591)) |
 | [0.831.109.776.1](0.831.109.776.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20Orientale%20dell%27Uruguay%20%282013%29.md) | Convenzione dell' 11 aprile 2013 di sicurezza sociale tra la Confederazione Svizzera e la Repubblica Orientale dell'Uruguay |  | 2015-04-01 | 2015-04-01 ([RU 2015 943](https://fedlex.data.admin.ch/eli/oc/2015/173)) |
+| [0.831.109.776.11](0.831.109.776.11%20Accordo%20amministrativo%20concernente%20l%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20con%E2%80%A6%20%282015%29.md) | Accordo amministrativo del 19 febbraio 2015 concernente l'applicazione della Convenzione di sicurezza sociale tra la Confederazione Svizzera e la Repubblica Orientale dell'Uruguay |  | 2015-04-01 | 2015-04-01 ([RU 2015 961](https://fedlex.data.admin.ch/eli/oc/2015/175)) |
 | [0.831.109.818.1](0.831.109.818.1%20Convenzione%20con%20la%20Repubblica%20popolare%20federativa%20di%20Jugoslavia%20concernente%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Convenzione dell'8 giugno 1962 tra la Confederazione Svizzera e la Repubblica popolare federativa di Jugoslavia concernente le assicurazioni sociali (con Protocollo finale) |  | 1964-03-01 | 2010-04-01 ([RU 2010 1203](https://fedlex.data.admin.ch/eli/oc/2010/167)) |
 | [0.831.109.818.12](0.831.109.818.12%20Accordo%20amministrativo%20per%20l%27applicazione%20della%20convenzione%20con%20la%20Repubblica%20popolare%E2%80%A6%20%281963%29.md) | Accordo amministrativo del 5 luglio 1963 per l'applicazione della convenzione tra la Confederazione Svizzera e la Repubblica popolare federativa di Jugoslavia concernente le assicurazioni sociali (con allegato) |  | 1964-03-01 | 2010-04-01 ([RU 2010 1203](https://fedlex.data.admin.ch/eli/oc/2010/167)) |
