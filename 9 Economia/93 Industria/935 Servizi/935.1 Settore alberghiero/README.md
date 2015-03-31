@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [935.12](935.12%20Legge%20federale%20sulla%20promozione%20del%20settore%20alberghiero.md) | Legge federale del 20 giugno 2003 sulla promozione del settore alberghiero |  | 2003-12-15 | 2013-01-01 ([RU 2012 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)) |
-| [935.121](935.121%20Ordinanza%20della%20legge%20federale%20sulla%20promozione%20del%20settore%20alberghiero.md) | Ordinanza del 26 novembre 2003 della legge federale sulla promozione del settore alberghiero |  | 2003-12-15 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
+| [935.121](935.121%20Ordinanza%20sulla%20promozione%20del%20settore%20alberghiero.md) | Ordinanza del 18 febbraio 2015 sulla promozione del settore alberghiero |  | 2015-04-01 | 2015-04-01 ([RU 2015 727](https://fedlex.data.admin.ch/eli/oc/2015/125)) |
