@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 211](https://img.shields.io/badge/Atti-211-A3261F)
+![Atti: 212](https://img.shields.io/badge/Atti-212-A3261F)
 
 ## Settori
 
@@ -34,6 +34,7 @@
 | [0.142.111.368](0.142.111.368%20Accordo%20con%20il%20Governo%20della%20Repubblica%20federale%20di%20Germania%20concernente%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 20 dicembre 1993 tra il Consiglio federale svizzero e il Governo della Repubblica federale di Germania concernente la riaccettazione di persone senza dimora autorizzata (Accordo sulla riaccettazione) (con Protocollo) |  | 1994-02-01 | 1996-01-01 ([RU 1996 111](https://fedlex.data.admin.ch/eli/oc/1996/111_111_111)) |
 | [0.142.111.369](0.142.111.369%20Accordo%20con%20il%20Governo%20della%20Repubblica%20federale%20di%20Germania%20concernente%20la%20riaccettazione%E2%80%A6%20%281954%29.md) | Accordo del 25 ottobre 1954 tra il Consiglio federale svizzero e il Governo della Repubblica federale di Germania concernente la riaccettazione di persone al confine |  | 1955-01-01 | 1955-01-01 ([RU 1955 25](https://fedlex.data.admin.ch/eli/oc/1955/25_25_25)) |
 | [0.142.111.392](0.142.111.392%20Accordo%20con%20il%20Governo%20della%20Repubblica%20d%27Angola%20sulla%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%282013%29.md) | Accordo del 5 febbraio 2013 tra il Consiglio federale svizzero e il Governo della Repubblica d'Angola sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico o di servizio |  | 2015-04-09 | 2015-04-09 ([RU 2015 1049](https://fedlex.data.admin.ch/eli/oc/2015/206)) |
+| [0.142.111.399](0.142.111.399%20Accordo%20di%20cooperazione%20in%20materia%20di%20migrazione%20con%20il%20Governo%20della%20Repubblica%20d%27Angola%20%28con%20all.%29.md) | Accordo di cooperazione del 6 febbraio 2013 in materia di migrazione tra il Consiglio federale svizzero e il Governo della Repubblica d'Angola (con all.) |  | 2015-04-09 | 2015-04-09 ([RU 2015 1053](https://fedlex.data.admin.ch/eli/oc/2015/207)) |
 | [0.142.111.547](0.142.111.547%20Accordo%20con%20il%20Governo%20della%20Repubblica%20argentina%20relativo%20allo%20scambio%20di%20tirocinanti%20%281997%29.md) | Accordo del 26 novembre 1997 fra il Consiglio federale svizzero e il Governo della Repubblica argentina relativo allo scambio di tirocinanti |  | 1999-09-14 | 1999-09-14 ([RU 2000 2315](https://fedlex.data.admin.ch/eli/oc/2000/368)) |
 | [0.142.111.562](0.142.111.562%20Accordo%20con%20il%20Governo%20della%20Repubblica%20d%27Armenia%20sulla%20soppressione%20dell%27obbligo%20del%20visto%E2%80%A6%20%282009%29.md) | Accordo del 10 novembre 2009 tra il Consiglio federale svizzero e il Governo della Repubblica d'Armenia sulla soppressione dell'obbligo del visto per i titolari di un passaporto diplomatico |  | 2010-02-25 | 2010-02-25 ([RU 2010 593](https://fedlex.data.admin.ch/eli/oc/2010/90)) |
 | [0.142.111.569](0.142.111.569%20Accordo%20con%20il%20Governo%20della%20Repubblica%20d%27Armenia%20concernente%20la%20riammissione%20di%20persone%20senza%E2%80%A6%20%28all.%29.md) | Accordo del 30 ottobre 2003 tra il Consiglio federale svizzero e il Governo della Repubblica d'Armenia concernente la riammissione di persone senza dimora autorizzata (all.) |  | 2005-03-01 | 2005-03-01 ([RU 2005 1839](https://fedlex.data.admin.ch/eli/oc/2005/307)) |
