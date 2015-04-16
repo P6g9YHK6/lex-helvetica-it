@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [171.100](171.100%20Legge%20sul%20Gran%20Consiglio%20e%20sui%20rapporti%20con%20il%20Consiglio%20di%20Stato%20%28LGC%29.md) | Legge sul Gran Consiglio e sui rapporti con il Consiglio di Stato | LGC | 2006-02-10 | 2014-03-01 |
+| [171.100](171.100%20Legge%20sul%20Gran%20Consiglio%20e%20sui%20rapporti%20con%20il%20Consiglio%20di%20Stato%20%28LGC%29.md) | Legge sul Gran Consiglio e sui rapporti con il Consiglio di Stato | LGC | 2006-02-10 | 2015-04-17 |
