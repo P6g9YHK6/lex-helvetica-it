@@ -2,11 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [6.1.1.6](6.1.1.6%20Decreto%20esecutivo%20concernente%20l%E2%80%99autorizzazione%20per%20l%E2%80%99esumazione%20e%20il%20trasporto%20di%20salme.md) | Decreto esecutivo concernente l’autorizzazione per l’esumazione e il trasporto di salme |  | 2002-03-15 | 2009-01-01 |
 | [6.1.4.10.1](6.1.4.10.1%20Decreto%20legislativo%20concernente%20l%E2%80%99adesione%20del%20Cantone%20Ticino%20alla%20convenzione%20intercantonale%E2%80%A6.md) | Decreto legislativo concernente l’adesione del Cantone Ticino alla convenzione intercantonale relativa all’esercizio della professione di infermiere |  | 1950-08-04 | 1950-08-04 |
