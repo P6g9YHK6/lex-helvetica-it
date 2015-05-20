@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 213](https://img.shields.io/badge/Atti-213-A3261F)
+![Atti: 214](https://img.shields.io/badge/Atti-214-A3261F)
 
 ## Settori
 
@@ -62,6 +62,7 @@
 | [0.142.111.912](0.142.111.912%20Accordo%20con%20la%20Bosnia%20e%20Erzegovina%20sulla%20facilitazione%20del%20rilascio%20di%20visti%20%282008%29.md) | Accordo del 3 novembre 2008 tra la Svizzera e la Bosnia e Erzegovina sulla facilitazione del rilascio di visti |  | 2009-07-01 | 2009-07-01 ([RU 2009 3595](https://fedlex.data.admin.ch/eli/oc/2009/451)) |
 | [0.142.111.919](0.142.111.919%20Accordo%20con%20la%20Bosnia%20e%20Erzegovina%20sulla%20riammissione%20delle%E2%80%A6%20%28con%20Protocollo%20d%27applicazione%20e%20all.%29.md) | Accordo del 3 novembre 2008 tra la Svizzera e la Bosnia e Erzegovina sulla riammissione delle persone in posizione irregolare (con Protocollo d'applicazione e all.) |  | 2009-07-01 | 2009-07-01 ([RU 2009 3607](https://fedlex.data.admin.ch/eli/oc/2009/452)) |
 | [0.142.111.982.1](0.142.111.982.1%20Scambio%20di%20lettere%20con%20il%20Brasile%20concernente%20la%20soppressione%20reciproca%20dei%20visti%20per%20i%20titolari%E2%80%A6%20%282015%29.md) | Scambio di lettere del 21 aprile 2015 tra la Svizzera e il Brasile concernente la soppressione reciproca dei visti per i titolari di passaporti ordinari |  | 2015-05-21 | 2015-05-21 ([RU 2015 1593](https://fedlex.data.admin.ch/eli/oc/2015/314)) |
+| [0.142.111.982.2](0.142.111.982.2%20Accordo%20con%20la%20Repubblica%20federativa%20del%20Brasile%20in%20materia%20di%20esenzione%20dal%20visto%E2%80%A6%20%282015%29.md) | Accordo del 21 aprile 2015 tra la Confederazione Svizzera e la Repubblica federativa del Brasile in materia di esenzione dal visto per i titolari di passaporti diplomatici, ufficiali o di servizio |  | 2015-05-21 | 2015-05-21 ([RU 2015 1599](https://fedlex.data.admin.ch/eli/oc/2015/315)) |
 | [0.142.112.142](0.142.112.142%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Bulgaria%20concernente%20la%20soppressione%20reciproca%E2%80%A6%20%282003%29.md) | Accordo del 30 ottobre 2003 tra il Consiglio federale svizzero e il Governo della Repubblica di Bulgaria concernente la soppressione reciproca dell'obbligo del visto (con allegato) |  | 2003-11-29 | 2003-11-29 ([RU 2004 757](https://fedlex.data.admin.ch/eli/oc/2004/78)) |
 | [0.142.112.142.1](0.142.112.142.1%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20di%20Bulgaria%E2%80%A6%20%281994%29.md) | Accordo del 18 luglio 1994 tra il Governo della Confederazione Svizzera e il Governo della Repubblica di Bulgaria sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico, di servizio o speciale |  | 1994-09-01 | 2003-11-29 ([RU 2004 757](https://fedlex.data.admin.ch/eli/oc/2004/78)) |
 | [0.142.112.147](0.142.112.147%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%20di%20Bulgaria%E2%80%A6%20%281995%29.md) | Accordo del 5 aprile 1995 tra il Governo della Confederazione Svizzera e il Governo della Repubblica di Bulgaria relativo allo scambio di tirocinanti |  | 1995-07-10 | 2002-01-07 ([RU 2003 2500](https://fedlex.data.admin.ch/eli/oc/2003/376)) |
