@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [431.100](431.100%20Regolamento%20delle%20borse%20di%20studio%20%28LASt%29.md) | Regolamento delle borse di studio | LASt | 2005-05-06 | 2014-09-01 |
-| [431.110](431.110%20Decreto%20esecutivo%20concernente%20la%20percentuale%20da%20considerare%20quale%20importo%20a%20disposizione%E2%80%A6%20%28RLASt%29.md) | Decreto esecutivo concernente la percentuale da considerare quale importo a disposizione della famiglia per il finanziamento dell'istruzione dei figli | RLASt | 2012-05-01 | 2014-05-01 |
+| [431.100](431.100%20Legge%20sugli%20aiuti%20allo%20studio%20%28LASt%29.md) | Legge sugli aiuti allo studio | LASt | 2005-05-06 | 2015-06-01 |
+| [431.110](431.110%20Regolamento%20della%20legge%20sugli%20aiuti%20allo%20studio%20%28RLASt%29.md) | Regolamento della legge sugli aiuti allo studio | RLASt | 2012-05-01 | 2015-06-01 |
