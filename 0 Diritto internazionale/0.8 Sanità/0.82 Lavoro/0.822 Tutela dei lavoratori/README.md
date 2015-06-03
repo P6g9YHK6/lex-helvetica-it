@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 37](https://img.shields.io/badge/Atti-37-A3261F)
+![Atti: 38](https://img.shields.io/badge/Atti-38-A3261F)
 
 ## Atti
 
@@ -43,5 +43,6 @@
 | [0.822.727.2](0.822.727.2%20Convenzione%20n.%20172%20concernente%20le%20condizioni%20di%20lavoro%20negli%20alberghi%2C%20ristoranti%20e%20esercizi%E2%80%A6%20%281991%29.md) | Convenzione n. 172 del 25 giugno 1991 concernente le condizioni di lavoro negli alberghi, ristoranti e esercizi pubblici affini |  | 1995-02-15 | 2010-08-04 ([RU 2010 3819](https://fedlex.data.admin.ch/eli/oc/2010/541)) |
 | [0.822.727.3](0.822.727.3%20Convenzione%20n.%20173%20concernente%20la%20protezione%20dei%20crediti%20dei%20lavoratori%20in%20caso%20d%27insolvenza%E2%80%A6%20%281992%29.md) | Convenzione n. 173 del 25 giugno 1992 concernente la protezione dei crediti dei lavoratori in caso d'insolvenza del loro datore di lavoro |  | 1996-06-16 | 2012-10-24 ([RU 1996 2223](https://fedlex.data.admin.ch/eli/oc/1996/2223_2223_2223)) |
 | [0.822.728.2](0.822.728.2%20Convenzione%20n.%20182%20concernente%20il%20divieto%20delle%20forme%20pi%C3%B9%20manifeste%20di%20sfruttamento%E2%80%A6%20%281999%29.md) | Convenzione n. 182 del 17 giugno 1999 concernente il divieto delle forme più manifeste di sfruttamento del fanciullo sul lavoro e l'azione immediata volta alla loro abolizione |  | 2001-06-28 | 2013-01-10 ([RU 2013 413](https://fedlex.data.admin.ch/eli/oc/2013/77)) |
+| [0.822.728.3](0.822.728.3%20Convenzione%20n.%20183%20sulla%20protezione%20della%20maternit%C3%A0%2C%202000%20%282000%29.md) | Convenzione n. 183 del 15 giugno 2000 sulla protezione della maternità, 2000 |  | 2015-06-04 | 2015-06-04 ([RU 2015 1233](https://fedlex.data.admin.ch/eli/oc/2015/251)) |
 | [0.822.81](0.822.81%20Convenzione%20sul%20lavoro%20marittimo%2C%202006%20%28con%20norme%2C%20codice%20e%20allegati%29.md) | Convenzione sul lavoro marittimo, 2006 del 23 febbraio 2006 (con norme, codice e allegati) |  | 2013-08-20 | 2014-10-16 ([RU 2014 3539](https://fedlex.data.admin.ch/eli/oc/2014/612)) |
 | [0.822.924.9](0.822.924.9%20Accordo%20tra%20il%20Dipartimento%20federale%20dell%27economia%2C%20della%20formazione%20e%20della%20ricerca%E2%80%A6%20%282013%29.md) | Accordo del 6 luglio 2013 tra il Dipartimento federale dell'economia, della formazione e della ricerca della Confederazione Svizzera e il Ministero delle risorse umane e della sicurezza sociale della Repubblica popolare Cinese sulla cooperazione in materia di lavoro e di occupazione |  | 2014-06-09 | 2014-06-09 ([RU 2014 1315](https://fedlex.data.admin.ch/eli/oc/2014/277)) |
