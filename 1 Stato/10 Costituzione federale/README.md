@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [101](101%20Costituzione%20federale%20della%20Confederazione%20Svizzera%20%28Cost.%29.md) | Costituzione federale della Confederazione Svizzera del 18 aprile 1999 | Cost. | 2000-01-01 | 2014-05-18 ([RU 2014 2769](https://fedlex.data.admin.ch/eli/oc/2014/476)) |
+| [101](101%20Costituzione%20federale%20della%20Confederazione%20Svizzera%20%28Cost.%29.md) | Costituzione federale della Confederazione Svizzera del 18 aprile 1999 | Cost. | 2000-01-01 | 2015-06-14 ([RU 2015 2887](https://fedlex.data.admin.ch/eli/oc/2015/541)) |
