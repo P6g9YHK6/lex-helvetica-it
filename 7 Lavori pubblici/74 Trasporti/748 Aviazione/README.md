@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 41](https://img.shields.io/badge/Atti-41-A3261F)
+![Atti: 40](https://img.shields.io/badge/Atti-40-A3261F)
 
 ## Atti
 
@@ -13,7 +13,6 @@
 | [748.111.1](748.111.1%20Ordinanza%20concernente%20la%20salvaguardia%20della%20sovranit%C3%A0%20sullo%20spazio%20aereo%20%28OSS%29.md) | Ordinanza del 23 marzo 2005 concernente la salvaguardia della sovranità sullo spazio aereo (OSS) | OSS | 2005-05-01 | 2014-04-01 ([RU 2014 701](https://fedlex.data.admin.ch/eli/oc/2014/148)) |
 | [748.111.2](748.111.2%20Ordinanza%20sui%20voli%20di%20collaudo%20nell%27ambito%20del%20progetto%20%C2%ABSolar%20Impulse%C2%BB.md) | Ordinanza del 17 febbraio 2010 sui voli di collaudo nell'ambito del progetto «Solar Impulse» |  | 2010-04-01 | 2014-01-01 ([RU 2013 4513](https://fedlex.data.admin.ch/eli/oc/2013/796)) |
 | [748.112.11](748.112.11%20Ordinanza%20sugli%20emolumenti%20dell%27Ufficio%20federale%20dell%27aviazione%20civile%20%28OEm-UFAC%29.md) | Ordinanza del 28 settembre 2007 sugli emolumenti dell'Ufficio federale dell'aviazione civile (OEm-UFAC) | OEm-UFAC | 2008-01-01 | 2014-09-01 ([RU 2014 1339](https://fedlex.data.admin.ch/eli/oc/2014/286)) |
-| [748.121.11](748.121.11%20Ordinanza%20del%20DATEC%20concernente%20le%20norme%20di%20circolazione%20per%20aeromobili%20%28ONCA%29%20%281981%29.md) | Ordinanza del DATEC del 4 maggio 1981 concernente le norme di circolazione per aeromobili (ONCA) | ONCA | 1981-09-01 | - |
 | [748.121.11](748.121.11%20Ordinanza%20del%20DATEC%20concernente%20le%20norme%20di%20circolazione%20per%20aeromobili%20%28ONCA%29.md) | Ordinanza del DATEC del 20 maggio 2015 concernente le norme di circolazione per aeromobili (ONCA) | ONCA | 2015-06-15 | 2015-06-15 ([RU 2015 1643](https://fedlex.data.admin.ch/eli/oc/2015/326)) |
 | [748.122](748.122%20Ordinanza%20del%20DATEC%20sulle%20misure%20di%20sicurezza%20nell%27aviazione%20%28OMSA%29.md) | Ordinanza del DATEC del 20 luglio 2009 sulle misure di sicurezza nell'aviazione (OMSA) | OMSA | 2009-08-01 | 2012-11-01 ([RU 2012 5541](https://fedlex.data.admin.ch/eli/oc/2012/642)) |
 | [748.126.1](748.126.1%20Ordinanza%20concernente%20il%20servizio%20di%20ricerche%20e%20di%20salvataggio%20dell%27aviazione%20civile%20%28ORSA%29.md) | Ordinanza del 7 novembre 2001 concernente il servizio di ricerche e di salvataggio dell'aviazione civile (ORSA) | ORSA | 2002-01-01 | 2002-01-01 ([RU 2001 3092](https://fedlex.data.admin.ch/eli/oc/2001/465)) |
