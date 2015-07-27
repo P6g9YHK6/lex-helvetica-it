@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [783.0](783.0%20Legge%20sulle%20poste%20%28LPO%29.md) | Legge del 17 dicembre 2010 sulle poste (LPO) | LPO | 2012-10-01 | 2012-10-01 ([RU 2012 4993](https://fedlex.data.admin.ch/eli/oc/2012/585)) |
-| [783.01](783.01%20Ordinanza%20sulle%20poste%20%28OPO%29.md) | Ordinanza del 29 agosto 2012 sulle poste (OPO) | OPO | 2012-10-01 | 2012-10-01 ([RU 2012 5009](https://fedlex.data.admin.ch/eli/oc/2012/586)) |
+| [783.01](783.01%20Ordinanza%20sulle%20poste%20%28OPO%29.md) | Ordinanza del 29 agosto 2012 sulle poste (OPO) | OPO | 2012-10-01 | 2015-07-28 ([RU 2015 2521](https://fedlex.data.admin.ch/eli/oc/2015/474)) |
 | [783.018](783.018%20Regolamento%20sugli%20emolumenti%20della%20Commissione%20delle%20poste.md) | Regolamento sugli emolumenti del 26 agosto 2013 della Commissione delle poste |  | 2013-10-15 | 2013-10-15 ([RU 2013 3261](https://fedlex.data.admin.ch/eli/oc/2013/624)) |
 | [783.024](783.024%20Regolamento%20interno%20della%20Commissione%20delle%20poste.md) | Regolamento interno della Commissione delle poste dell' 11 ottobre 2012 |  | 2013-01-15 | 2013-01-15 ([RU 2012 7275](https://fedlex.data.admin.ch/eli/oc/2012/889)) |
 | [783.1](783.1%20Legge%20federale%20sull%27organizzazione%20della%20Posta%20Svizzera%20%28Legge%20sull%27organizzazione%20della%20Posta%2C%20LOP%29.md) | Legge federale del 17 dicembre 2010 sull'organizzazione della Posta Svizzera (Legge sull'organizzazione della Posta, LOP) | LOP | 2012-10-01 | 2012-10-01 ([RU 2012 5043](https://fedlex.data.admin.ch/eli/oc/2012/587)) |
