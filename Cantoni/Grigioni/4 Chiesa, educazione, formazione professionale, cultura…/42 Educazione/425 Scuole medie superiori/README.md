@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [425.040](425.040%20Ordinanza%20sulla%20Commissione%20di%20vigilanza%20per%20le%20scuole%20medie%20superiori.md) | Ordinanza sulla Commissione di vigilanza per le scuole medie superiori |  | 2005-03-01 | 2005-03-01 ([GR 2005-014](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1024/pdf_file)) |
 | [425.050](425.050%20Ordinanza%20sul%20liceo%20%28Olic%29.md) | Ordinanza sul liceo | Olic | 2005-03-01 | 2013-08-01 ([GR 2013-016](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2761/pdf_file)) |
 | [425.060](425.060%20Ordinanza%20sulla%20procedura%20d%27ammissione%20alle%20scuole%20medie%20%28Ordinanza%20sull%27ammissione%29.md) | Ordinanza sulla procedura d'ammissione alle scuole medie | Ordinanza sull'ammissione | 2006-03-01 | 2014-10-01 ([GR 2014-018](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2899/pdf_file)) |
+| [425.080](425.080%20Ordinanza%20concernente%20il%20versamento%20di%20sussidi%20e%20gli%20emolumenti%20nel%20settore%20delle%20scuole%20medie%E2%80%A6%20%28OSESM%29.md) | Ordinanza concernente il versamento di sussidi e gli emolumenti nel settore delle scuole medie del Cantone dei Grigioni | OSESM | 2015-08-01 | 2015-08-01 ([GR 2015-026](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3055/pdf_file)) |
 | [425.100](425.100%20Ordinanza%20concernente%20l%27organizzazione%20della%20Scuola%20cantonale.md) | Ordinanza concernente l'organizzazione della Scuola cantonale | Ordinanza sull'organizzazione delle scuole medie superiori, OOSMS | 2005-09-01 | 2013-01-01 ([GR 2012-050](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2662/pdf_file)) |
 | [425.110](425.110%20Regolamento%20per%20la%20Scuola%20cantonale%20grigione%20a%20Coira%20%28Regolamento%20SCG%29.md) | Regolamento per la Scuola cantonale grigione a Coira | Regolamento SCG | 2005-09-01 | 2013-01-01 ([GR 2012-050](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2662/pdf_file)) |
 | [425.120](425.120%20Ordinanza%20sulle%20tasse%20e%20i%20contributi%20dovuti%20dagli%20allievi%20della%20Scuola%20cantonale%20grigione.md) | Ordinanza sulle tasse e i contributi dovuti dagli allievi della Scuola cantonale grigione |  | 2004-08-01 | 2004-08-01 |
