@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -15,7 +15,6 @@
 | [425.080](425.080%20Ordinanza%20concernente%20il%20versamento%20di%20sussidi%20e%20gli%20emolumenti%20nel%20settore%20delle%20scuole%20medie%E2%80%A6%20%28OSESM%29.md) | Ordinanza concernente il versamento di sussidi e gli emolumenti nel settore delle scuole medie del Cantone dei Grigioni | OSESM | 2015-08-01 | 2015-08-01 ([GR 2015-026](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3055/pdf_file)) |
 | [425.100](425.100%20Ordinanza%20concernente%20l%27organizzazione%20della%20Scuola%20cantonale.md) | Ordinanza concernente l'organizzazione della Scuola cantonale | Ordinanza sull'organizzazione delle scuole medie superiori, OOSMS | 2005-09-01 | 2013-01-01 ([GR 2012-050](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2662/pdf_file)) |
 | [425.110](425.110%20Regolamento%20per%20la%20Scuola%20cantonale%20grigione%20a%20Coira%20%28Regolamento%20SCG%29.md) | Regolamento per la Scuola cantonale grigione a Coira | Regolamento SCG | 2005-09-01 | 2013-01-01 ([GR 2012-050](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2662/pdf_file)) |
-| [425.120](425.120%20Ordinanza%20sulle%20tasse%20e%20i%20contributi%20dovuti%20dagli%20allievi%20della%20Scuola%20cantonale%20grigione.md) | Ordinanza sulle tasse e i contributi dovuti dagli allievi della Scuola cantonale grigione |  | 2004-08-01 | 2004-08-01 |
 | [425.130](425.130%20Ordinanza%20concernente%20la%20scuola%20media%20di%20commercio%20%28OSMC%29.md) | Ordinanza concernente la scuola media di commercio | OSMC | 2004-08-15 | 2011-11-08 |
 | [425.135](425.135%20Gestione%20di%20una%20Scuola%20media%20di%20diploma%20presso%20la%20Scuola%20cantonale%20grigione.md) | Gestione di una Scuola media di diploma presso la Scuola cantonale grigione |  | 1997-08-01 | 1997-08-01 |
 | [425.140](425.140%20Ordinanza%20sulla%20scuola%20specializzata%20%28OSS%29.md) | Ordinanza sulla scuola specializzata | OSS | 2005-08-01 | 2015-08-01 ([GR 2015-030](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3067/pdf_file)) |
