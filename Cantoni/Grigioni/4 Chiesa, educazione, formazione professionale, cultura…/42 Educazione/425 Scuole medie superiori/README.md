@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -15,7 +15,6 @@
 | [425.080](425.080%20Ordinanza%20concernente%20il%20pagamento%20di%20contributi%20e%20gli%20emolumenti%20nel%20settore%20delle%20scuole%E2%80%A6%20%28OCESMS%29.md) | Ordinanza concernente il pagamento di contributi e gli emolumenti nel settore delle scuole medie superiori del Cantone dei Grigioni | OCESMS | 2015-08-01 | 2015-08-01 ([GR 2015-026](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3055/pdf_file)) |
 | [425.100](425.100%20Ordinanza%20concernente%E2%80%A6%20%28Ordinanza%20sull%27organizzazione%20delle%20scuole%20medie%20superiori%2C%20OOSMS%29.md) | Ordinanza concernente l'organizzazione delle scuole medie superiori con ente responsabile cantonale | Ordinanza sull'organizzazione delle scuole medie superiori, OOSMS | 2005-09-01 | 2007-01-01 |
 | [425.110](425.110%20Regolamento%20scolastico%20della%20Scuola%20cantonale%20grigione%20quale%20scuola%20media%20superiore%E2%80%A6%20%28Regolamento%20SCG%29.md) | Regolamento scolastico della Scuola cantonale grigione quale scuola media superiore cantonale con sede a Coira | Regolamento SCG | 2005-09-01 | 2007-01-01 ([GR 2006-068](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1387/pdf_file)) |
-| [425.120](425.120%20Ordinanza%20sulle%20tasse%20e%20i%20contributi%20dovuti%20dagli%20allievi%20della%20Scuola%20cantonale%20grigione.md) | Ordinanza sulle tasse e i contributi dovuti dagli allievi della Scuola cantonale grigione |  | 2004-08-01 | 2004-08-01 |
 | [425.130](425.130%20Ordinanza%20concernente%20la%20scuola%20media%20di%20commercio%20%28OSMC%29.md) | Ordinanza concernente la scuola media di commercio | OSMC | 2004-08-15 | 2011-11-08 |
 | [425.135](425.135%20Gestione%20di%20una%20Scuola%20media%20di%20diploma%20presso%20la%20Scuola%20cantonale%20grigione.md) | Gestione di una Scuola media di diploma presso la Scuola cantonale grigione |  | 1997-08-01 | 1997-08-01 |
 | [425.140](425.140%20Ordinanza%20sulla%20scuola%20specializzata%20%28OSS%29.md) | Ordinanza sulla scuola specializzata | OSS | 2005-08-01 | 2015-08-01 ([GR 2015-030](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3067/pdf_file)) |
