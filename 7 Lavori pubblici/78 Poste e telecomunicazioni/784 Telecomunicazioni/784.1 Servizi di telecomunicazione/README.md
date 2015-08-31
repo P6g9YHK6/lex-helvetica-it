@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -20,6 +20,7 @@
 | [784.102.11](784.102.11%20Ordinanza%20dell%E2%80%99Ufficio%20federale%20delle%20comunicazioni%20sulla%20gestione%20delle%20frequenze%20e%20sulle%E2%80%A6.md) | Ordinanza dell’Ufficio federale delle comunicazioni sulla gestione delle frequenze e sulle concessioni di radiocomunicazione |  | 2007-04-01 | 2015-09-01 ([RU 2015 2771](https://fedlex.data.admin.ch/eli/oc/2015/523)) |
 | [784.104](784.104%20Ordinanza%20concernente%20gli%20elementi%20d%27indirizzo%20nel%20settore%20delle%20telecomunicazioni%20%28ORAT%29.md) | Ordinanza del 6 ottobre 1997 concernente gli elementi d'indirizzo nel settore delle telecomunicazioni (ORAT) | ORAT | 1998-01-01 | 2015-07-01 ([RU 2014 4173](https://fedlex.data.admin.ch/eli/oc/2014/700)) |
 | [784.104.2](784.104.2%20Ordinanza%20sui%20domini%20Internet%20%28ODIn%29.md) | Ordinanza del 5 novembre 2014 sui domini Internet (ODIn) | ODIn | 2015-01-01 | 2015-01-01 ([RU 2014 4179](https://fedlex.data.admin.ch/eli/oc/2014/701)) |
+| [784.104.253](784.104.253%20Ordinanza%20del%20DATEC%20sul%20dominio%20Internet%20%C2%AB.swiss%C2%BB.md) | Ordinanza del DATEC dell' 11 agosto 2015 sul dominio Internet «.swiss» |  | 2015-09-01 | 2015-09-01 ([RU 2015 2797](https://fedlex.data.admin.ch/eli/oc/2015/525)) |
 | [784.106](784.106%20Ordinanza%20sulle%20tasse%20nel%20settore%20delle%20telecomunicazioni%20%28OTST%29.md) | Ordinanza del 7 dicembre 2007 sulle tasse nel settore delle telecomunicazioni (OTST) | OTST | 2008-01-01 | 2013-01-01 ([RU 2012 6583](https://fedlex.data.admin.ch/eli/oc/2012/793)) |
 | [784.106.12](784.106.12%20Ordinanza%20del%20DATEC%20sulle%20tariffe%20per%20le%20tasse%20amministrative%20nel%20settore%20delle%20telecomunicazioni.md) | Ordinanza del DATEC del 7 dicembre 2007 sulle tariffe per le tasse amministrative nel settore delle telecomunicazioni |  | 2008-01-01 | 2015-01-01 ([RU 2014 4379](https://fedlex.data.admin.ch/eli/oc/2014/720)) |
 | [784.11](784.11%20Legge%20federale%20sull%27organizzazione%20dell%27azienda%20delle%20telecomunicazioni%20della%20Confederazione%20%28Legge%E2%80%A6.md) | Legge federale del 30 aprile 1997 sull'organizzazione dell'azienda delle telecomunicazioni della Confederazione (Legge sull'azienda delle telecomunicazioni, LATC) | LATC | 1998-01-01 | 2001-01-01 ([RU 1997 2480](https://fedlex.data.admin.ch/eli/oc/1997/2480_2480_2480)) |
