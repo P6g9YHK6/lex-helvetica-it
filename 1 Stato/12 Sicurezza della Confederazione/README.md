@@ -2,14 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [120](120%20Legge%20federale%20sulle%20misure%20per%20la%20salvaguardia%20della%20sicurezza%20interna%20%28LMSI%29.md) | Legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna (LMSI) | LMSI | 1998-07-01 | 2012-07-16 ([RU 2012 3745](https://fedlex.data.admin.ch/eli/oc/2012/428)) |
-| [120.31](120.31%20Ordinanza%20del%20DFGP%20sui%20campi%20di%20dati%20e%20i%20diritti%20d%27accesso%20di%20ISIS.md) | Ordinanza del DFGP del 16 gennaio 2007 sui campi di dati e i diritti d'accesso di ISIS |  | 2007-02-15 | 2009-06-02 ([RU 2009 2433](https://fedlex.data.admin.ch/eli/oc/2009/298)) |
 | [120.4](120.4%20Ordinanza%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP%29.md) | Ordinanza del 4 marzo 2011 sui controlli di sicurezza relativi alle persone (OCSP) | OCSP | 2011-04-01 | 2015-01-01 ([RU 2014 4567](https://fedlex.data.admin.ch/eli/oc/2014/765)) |
 | [120.421](120.421%20Ordinanza%20della%20Cancelleria%20federale%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP-CaF%29.md) | Ordinanza della Cancelleria federale del 30 novembre 2011 sui controlli di sicurezza relativi alle persone (OCSP-CaF) | OCSP-CaF | 2012-01-01 | 2012-01-01 ([RU 2011 6077](https://fedlex.data.admin.ch/eli/oc/2011/838)) |
 | [120.422](120.422%20Ordinanza%20del%20DEFR%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP-DEFR%29.md) | Ordinanza del DEFR del 2 novembre 2011 sui controlli di sicurezza relativi alle persone (OCSP-DEFR) | OCSP-DEFR | 2012-01-01 | 2013-06-01 ([RU 2013 1335](https://fedlex.data.admin.ch/eli/oc/2013/311)) |
