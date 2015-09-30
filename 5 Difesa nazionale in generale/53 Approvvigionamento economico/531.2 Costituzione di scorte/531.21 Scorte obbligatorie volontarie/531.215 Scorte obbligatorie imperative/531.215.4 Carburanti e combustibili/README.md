@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [531.215.41](531.215.41%20Ordinanza%20concernente%20la%20costituzione%20di%20scorte%20obbligatorie%20di%20carburanti%20e%20combustibili%20liquidi.md) | Ordinanza del 6 luglio 1983 concernente la costituzione di scorte obbligatorie di carburanti e combustibili liquidi |  | 1983-09-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
-| [531.215.42](531.215.42%20Ordinanza%20concernente%20la%20costituzione%20di%20scorte%20obbligatorie%20di%20gas%20naturale.md) | Ordinanza del 9 maggio 2003 concernente la costituzione di scorte obbligatorie di gas naturale |  | 2003-07-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
+| [531.215.42](531.215.42%20Ordinanza%20concernente%20la%20costituzione%20di%20scorte%20obbligatorie%20di%20gas%20naturale.md) | Ordinanza del 20 maggio 2015 concernente la costituzione di scorte obbligatorie di gas naturale |  | 2015-10-01 | 2015-10-01 ([RU 2015 1635](https://fedlex.data.admin.ch/eli/oc/2015/324)) |
