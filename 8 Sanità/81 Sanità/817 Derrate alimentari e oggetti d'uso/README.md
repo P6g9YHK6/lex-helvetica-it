@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 37](https://img.shields.io/badge/Atti-37-A3261F)
+![Atti: 36](https://img.shields.io/badge/Atti-36-A3261F)
 
 ## Atti
 
@@ -34,7 +34,6 @@
 | [817.024.1](817.024.1%20Ordinanza%20del%20DFI%20sui%20requisiti%20igienici%20%28ORI%29.md) | Ordinanza del DFI del 23 novembre 2005 sui requisiti igienici (ORI) | ORI | 2006-01-01 | 2014-01-01 ([RU 2013 5307](https://fedlex.data.admin.ch/eli/oc/2013/846)) |
 | [817.024.2](817.024.2%20Ordinanza%20del%20DFI%20concernente%20la%20trasformazione%20igienica%20del%20latte%20nelle%20aziende%20di%20estivazione.md) | Ordinanza del DFI dell' 11 maggio 2009 concernente la trasformazione igienica del latte nelle aziende di estivazione |  | 2009-05-25 | 2009-05-25 ([RU 2009 2395](https://fedlex.data.admin.ch/eli/oc/2009/291)) |
 | [817.025.21](817.025.21%20Ordinanza%20del%20DFI%20concernente%20l%27esecuzione%20della%20legislazione%20sulle%20derrate%20alimentari.md) | Ordinanza del DFI del 23 novembre 2005 concernente l'esecuzione della legislazione sulle derrate alimentari |  | 2006-01-01 | 2014-07-01 ([RU 2014 1691](https://fedlex.data.admin.ch/eli/oc/2014/325)) |
-| [817.026.1](817.026.1%20Ordinanza%20dell%27UFSP%20sulla%20gomma%20di%20guar%20originaria%20o%20proveniente%20dall%27India%20%282010%29.md) | Ordinanza dell'UFSP del 12 maggio 2010 sulla gomma di guar originaria o proveniente dall'India |  | 2010-05-15 | - |
 | [817.026.1](817.026.1%20Ordinanza%20dell%27USAV%20sulla%20gomma%20di%20guar%20originaria%20o%20proveniente%20dall%27India.md) | Ordinanza dell'USAV del 14 settembre 2015 sulla gomma di guar originaria o proveniente dall'India |  | 2015-10-01 | 2015-10-01 ([RU 2015 3621](https://fedlex.data.admin.ch/eli/oc/2015/605)) |
 | [817.026.2](817.026.2%20Ordinanza%20dell%27USAV%20sull%27importazione%20di%20derrate%20alimentari%20originarie%20o%20provenienti%20dal%20Giappone.md) | Ordinanza dell'USAV del 30 marzo 2011 sull'importazione di derrate alimentari originarie o provenienti dal Giappone |  | 2011-03-31 | 2014-04-01 ([RU 2014 789](https://fedlex.data.admin.ch/eli/oc/2014/172)) |
 | [817.042](817.042%20Ordinanza%20concernente%20la%20formazione%20e%20l%27esame%20delle%20persone%20preposte%20all%27esecuzione%E2%80%A6%20%28OFEDerr%29.md) | Ordinanza del 9 novembre 2011 concernente la formazione e l'esame delle persone preposte all'esecuzione della legislazione sulle derrate alimentari (OFEDerr) | OFEDerr | 2012-01-01 | 2012-01-01 ([RU 2011 5273](https://fedlex.data.admin.ch/eli/oc/2011/761)) |
