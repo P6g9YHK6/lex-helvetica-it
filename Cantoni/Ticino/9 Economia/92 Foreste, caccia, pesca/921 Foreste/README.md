@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [921.100](921.100%20Legge%20cantonale%20sulle%20foreste%20%28LCFo%29.md) | Legge cantonale sulle foreste | LCFo | 2001-04-01 | 2014-02-01 |
-| [921.110](921.110%20Regolamento%20della%20Legge%20cantonale%20sulle%20foreste%20%28RLCFo%29.md) | Regolamento della Legge cantonale sulle foreste | RLCFo | 2003-01-01 | 2012-07-03 |
+| [921.110](921.110%20Regolamento%20della%20Legge%20cantonale%20sulle%20foreste%20%28RLCFo%29.md) | Regolamento della Legge cantonale sulle foreste | RLCFo | 2003-01-01 | 2015-10-09 |
