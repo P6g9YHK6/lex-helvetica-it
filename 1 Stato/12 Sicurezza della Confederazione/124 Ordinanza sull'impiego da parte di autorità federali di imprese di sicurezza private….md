@@ -3,19 +3,19 @@ sr: "124"
 title: "Ordinanza del 24 giugno 2015 sull'impiego da parte di autorità federali di imprese di sicurezza private per l'esecuzione di compiti di protezione (Ordinanza sull'impiego di imprese di sicurezza, OIIS)"
 short: "OIIS"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/435"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2015/435/20150901/it"
-version_date: "2015-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2015/435/20151020/it"
+version_date: "2015-10-20"
 type: "Ordinanza del Consiglio federale"
 adopted: "2015-06-24"
 in_force_since: "2015-09-01"
-source_format: "doc"
+source_format: "xml"
 ---
 
 # Ordinanza sull’impiego da parte di autorità federali di imprese di sicurezza private per l’esecuzione di compiti di protezione
 
 (Ordinanza sull’impiego di imprese di sicurezza, OIIS)
 
-del 24 giugno 2015 (Stato 1° settembre 2015)
+del 24 giugno 2015 (Stato 20 ottobre 2015)
 
 Il Consiglio federale svizzero,
 
@@ -23,7 +23,7 @@ visto l’articolo 182 capoverso 2 della Costituzione federale[^preamble-1],
 
 ordina:
 
-[^preamble-1]: RS 101
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)
 
 ## Sezione 1: Disposizioni generali
 
@@ -31,10 +31,10 @@ ordina:
 
 <sup>1</sup> La presente ordinanza si applica alle autorità federali (autorità committenti) che impiegano un’impresa di sicurezza privata (impresa) per l’esecuzione di compiti di protezione in Svizzera o all’estero.
 
-<sup>2</sup> Sono fatte salve le disposizioni della legge federale del 27 settembre 2013[^art_1campo-1] sulle prestazioni di sicurezza private fornite all’estero, se l’autorità committente impiega un’impresa per l’esecuzione di compiti di protezione in un ambiente complesso secondo l’articolo 1 capoverso 1 dell’ordinanza del 24 giugno 2015[^art_1campo-2] sulle prestazioni di sicurezza private fornite all’estero.
+<sup>2</sup> Sono fatte salve le disposizioni della legge federale del 27 settembre 2013[^art_1-1] sulle prestazioni di sicurezza private fornite all’estero, se l’autorità committente impiega un’impresa per l’esecuzione di compiti di protezione in un ambiente complesso secondo l’articolo 1 capoverso 1 dell’ordinanza del 24 giugno 2015[^art_1-2] sulle prestazioni di sicurezza private fornite all’estero.
 
-[^art_1campo-1]: RS 935.41
-[^art_1campo-2]: RS 935.411
+[^art_1-1]: [RS **935.41**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11102)
+[^art_1-2]: [RS **935.411**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11103)
 
 ### Art. 2 Base legale <a id="art-2"></a>
 
@@ -53,11 +53,12 @@ L’autorità committente può delegare a un’impresa l’esecuzione di un comp
 <sup>1</sup> Prima di impiegare un’impresa, l’autorità committente deve assicurarsi che questa:
 
 - a. offra le garanzie necessarie per quanto concerne il reclutamento, la formazione e il controllo del personale;
-- b. abbia una buona reputazione e una pratica d’affari ineccepibile, comprovate in particolare:
+  abbia una buona reputazione e una pratica d’affari ineccepibile, comprovate in particolare:
   - 1. dall’applicazione di un codice di condotta,
   - 2. dalle esperienze maturate sul campo,
   - 3. dalle referenze, o
   - 4. dall’affiliazione a un’associazione professionale;
+- b.
 - c. sia solvibile;
 - d. disponga di un meccanismo di controllo interno adeguato che garantisca il rispetto delle norme di comportamento da parte del personale e che preveda misure disciplinari in caso di violazione;
 - e. sia autorizzata a esercitare un’attività nel campo della sicurezza privata conformemente al diritto applicabile;
@@ -68,9 +69,9 @@ L’autorità committente può delegare a un’impresa l’esecuzione di un comp
 - a. la conclusione di una simile assicurazione causerebbe spese sproporzionate all’impresa; e
 - b. il rischio per la Confederazione di incorrere in una responsabilità e l’importo di eventuali risarcimenti dei danni sono considerati esigui.
 
-<sup>3</sup> Il capoverso 1 non si applica nel caso in cui la sorveglianza o la guardia delle opere militari è assicurata da persone assunte contrattualmente a tale scopo conformemente all’articolo 6 capoverso 2 lettera b dell’ordinanza del 2 maggio 1990[^art_4requisiti-1] concernente la protezione delle opere militari.
+<sup>3</sup> Il capoverso 1 non si applica nel caso in cui la sorveglianza o la guardia delle opere militari è assicurata da persone assunte contrattualmente a tale scopo conformemente all’articolo 6 capoverso 2 lettera b dell’ordinanza del 2 maggio 1990[^art_4-1] concernente la protezione delle opere militari.
 
-[^art_4requisiti-1]: RS 510.518.1
+[^art_4-1]: [RS **510.518.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7326)
 
 ### Art. 5 Formazione del personale <a id="art-5"></a>
 
@@ -113,23 +114,23 @@ L’autorità committente si assicura che il personale sia identificabile nell�
 
 ### Art. 9 Coercizione di polizia e misure di polizia in Svizzera <a id="art-9"></a>
 
-<sup>1</sup> L’autorità committente può prevedere nel contratto la possibilità per il personale incaricato del compito di protezione di impiegare la coercizione di polizia e le misure di polizia ai sensi della legge del 20 marzo 2008[^art_9coercizione-1] sulla coercizione (LCoe) se lo prevede una base legale.
+<sup>1</sup> L’autorità committente può prevedere nel contratto la possibilità per il personale incaricato del compito di protezione di impiegare la coercizione di polizia e le misure di polizia ai sensi della legge del 20 marzo 2008[^art_9-1] sulla coercizione (LCoe) se lo prevede una base legale.
 
 <sup>2</sup> L’autorità committente si assicura che il personale abbia ricevuto la formazione necessaria.
 
 <sup>3</sup> L’impiego della coercizione di polizia e delle misure di polizia è retto dalle disposizioni della LCoe.
 
-[^art_9coercizione-1]: RS 364
+[^art_9-1]: [RS **364**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6323)
 
 ### Art. 10 Coercizione di polizia e misure di polizia all’estero <a id="art-10"></a>
 
-<sup>1</sup> Se il compito di protezione non può essere eseguito altrimenti, il Consiglio federale può autorizzare l’impiego della coercizione di polizia e delle misure di polizia ai sensi della LCoe[^art_10coercizione-1] anche al di fuori di una situazione di legittima difesa o stato di necessità se lo prevede una base legale.
+<sup>1</sup> Se il compito di protezione non può essere eseguito altrimenti, il Consiglio federale può autorizzare l’impiego della coercizione di polizia e delle misure di polizia ai sensi della LCoe[^art_10-1] anche al di fuori di una situazione di legittima difesa o stato di necessità se lo prevede una base legale.
 
 <sup>2</sup> Il Consiglio federale si assicura che il personale abbia ricevuto la formazione necessaria.
 
 <sup>3</sup> È fatta salva la legislazione applicabile nel luogo di esecuzione del compito di protezione.
 
-[^art_10coercizione-1]: RS 364
+[^art_10-1]: [RS **364**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6323)
 
 ### Art. 11 Contenuto del contratto <a id="art-11"></a>
 
@@ -153,26 +154,28 @@ L’autorità committente si assicura che il personale sia identificabile nell�
 
 <sup>1</sup> Per i contratti da eseguire in Svizzera, il Dipartimento federale di giustizia e polizia allestisce un contratto tipo. Questo contratto è reperibile online.
 
-<sup>2</sup> Per i contratti da eseguire all’estero, il DFAE allestisce un contratto tipo secondo l’articolo 15 dell’ordinanza del 24 giugno 2015[^art_12contratto-1] sulle prestazioni di sicurezza private fornite all’estero.
+<sup>2</sup> Per i contratti da eseguire all’estero, il DFAE allestisce un contratto tipo secondo l’articolo 15 dell’ordinanza del 24 giugno 2015[^art_12-1] sulle prestazioni di sicurezza private fornite all’estero.
 
-[^art_12contratto-1]: RS 935.411
+[^art_12-1]: [RS **935.411**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11103)
 
-### Art. 13 Comunicazione <a id="art-13"></a>
+### Art. 13[^art_13-1] Comunicazione <a id="art-13"></a>
 
 <sup>1</sup> L’autorità committente trasmette all’incaricato della sicurezza del proprio dipartimento una copia del contratto concluso con l’impresa e lo informa su eventuali problemi in relazione all’esecuzione del contratto in Svizzera.
 
 <sup>2</sup> L’autorità committente trasmette al DFAE e all’incaricato della sicurezza del proprio dipartimento una copia del contratto concluso con l’impresa e li informa su eventuali problemi in relazione all’esecuzione del contratto all’estero.
 
+[^art_13-1]: La correzione del 20 ott. 2015 concerne solamente i testi tedesco e francese ([RU **2015** 3975](https://fedlex.data.admin.ch/eli/oc/2015/668)).
+
 ## Sezione 3: Disposizioni finali
 
 ### Art. 14 Abrogazione e modifica di altri atti normativi <a id="art-14"></a>
 
-<sup>1</sup> L’ordinanza del 31 ottobre 2007[^art_14abrogazione-1] sull’impiego di società di sicurezza è abrogata.
+<sup>1</sup> L’ordinanza del 31 ottobre 2007[^art_14-1] sull’impiego di società di sicurezza è abrogata.
 
-<sup>2</sup> …[^art_14abrogazione-2]
+<sup>2</sup> …[^art_14-2]
 
-[^art_14abrogazione-1]: [RU 2007 5225]
-[^art_14abrogazione-2]: La mod. può essere consultata alla RU 2015 2333.
+[^art_14-1]: [[RU **2007** 5225](https://fedlex.data.admin.ch/eli/oc/2007/739)]
+[^art_14-2]: La mod. può essere consultata alla [RU **2015** 2333](https://fedlex.data.admin.ch/eli/oc/2015/435).
 
 ### Art. 15 Disposizione transitoria <a id="art-15"></a>
 
