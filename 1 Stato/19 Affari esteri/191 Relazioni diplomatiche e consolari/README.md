@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [191.1](191.1%20Regolamento%20del%20servizio%20diplomatico%20e%20consolare%20svizzero.md) | Regolamento del servizio diplomatico e consolare svizzero, del 24 novembre 1967 |  | 1968-01-01 | 2015-03-01 ([RU 2015 357](https://fedlex.data.admin.ch/eli/oc/2015/47)) |
-| [191.11](191.11%20Ordinanza%20sulle%20tasse%20delle%20rappresentanze%20diplomatiche%20e%20consolari%20svizzere.md) | Ordinanza del 29 novembre 2006 sulle tasse delle rappresentanze diplomatiche e consolari svizzere |  | 2007-01-01 | 2007-01-01 ([RU 2006 5321](https://fedlex.data.admin.ch/eli/oc/2006/803)) |
+| [191.11](191.11%20Ordinanza%20sugli%20emolumenti%20del%20Dipartimento%20federale%20degli%20affari%20esteri%20%28Ordinanza%20sugli%20emolumenti%E2%80%A6.md) | Ordinanza del 7 ottobre 2015 sugli emolumenti del Dipartimento federale degli affari esteri (Ordinanza sugli emolumenti del DFAE, OEm-DFAE) | OEm-DFAE | 2015-11-01 | 2015-11-01 ([RU 2015 3849](https://fedlex.data.admin.ch/eli/oc/2015/652)) |
