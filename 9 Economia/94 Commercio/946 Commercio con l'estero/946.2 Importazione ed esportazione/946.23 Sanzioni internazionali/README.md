@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
+![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [946.231.11](946.231.11%20Ordinanza%20sul%20commercio%20internazionale%20di%20diamanti%20grezzi%20%28Ordinanza%20sui%20diamanti%29.md) | Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti) |  | 2003-01-01 | 2015-11-15 ([RU 2015 4063](https://fedlex.data.admin.ch/eli/oc/2015/681)) |
 | [946.231.116.9](946.231.116.9%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Bielorussia.md) | Ordinanza del 28 giugno 2006 che istituisce provvedimenti nei confronti della Bielorussia |  | 2006-06-29 | 2015-11-18 ([RU 2015 4817](https://fedlex.data.admin.ch/eli/oc/2015/790)) |
 | [946.231.12](946.231.12%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20democratica%20del%20Congo.md) | Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo |  | 2005-06-23 | 2015-03-11 ([RU 2015 803](https://fedlex.data.admin.ch/eli/oc/2015/151)) |
+| [946.231.121.8](946.231.121.8%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20del%20Burundi.md) | Ordinanza del 4 dicembre 2015 che istituisce provvedimenti nei confronti del Burundi |  | 2015-12-04 | 2015-12-04 ([RU 2015 5303](https://fedlex.data.admin.ch/eli/oc/2015/849)) |
 | [946.231.123.6](946.231.123.6%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20Centrafricana.md) | Ordinanza del 14 marzo 2014 che istituisce provvedimenti nei confronti della Repubblica Centrafricana |  | 2014-03-15 | 2015-10-29 ([RU 2015 4281](https://fedlex.data.admin.ch/eli/oc/2015/720)) |
 | [946.231.127.6](946.231.127.6%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20popolare%20democratica%20di%20Corea.md) | Ordinanza del 25 ottobre 2006 che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea |  | 2006-10-26 | 2015-10-01 ([RU 2015 3119](https://fedlex.data.admin.ch/eli/oc/2015/581)) |
 | [946.231.13](946.231.13%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Costa%20d%27Avorio.md) | Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Costa d'Avorio |  | 2005-01-20 | 2015-03-11 ([RU 2015 805](https://fedlex.data.admin.ch/eli/oc/2015/152)) |
