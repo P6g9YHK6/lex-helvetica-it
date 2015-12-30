@@ -3,8 +3,8 @@ sr: "241"
 title: "Legge federale del 19 dicembre 1986 contro la concorrenza sleale (LCSl)"
 short: "LCSl"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20140701/it"
-version_date: "2014-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20151231/it"
+version_date: "2015-12-31"
 type: "Legge federale"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LCSl)
 
-del 19 dicembre 1986 (Stato 1° luglio 2014)
+del 19 dicembre 1986 (Stato 31  dicembre 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -127,11 +127,12 @@ Corruzione attiva e passiva
 <sup>1</sup> Agisce in modo sleale chiunque:
 
 - a. offre, promette o procura un indebito vantaggio a un lavoratore, a un associato, a un mandatario o a un altro ausiliario di un terzo nel settore privato, a favore di lui o di terzi, per indurlo a commettere un atto o un’omissione in relazione con le sue attività di servizio o d’affari e contrastante coi doveri d’ufficio o sottostante al suo potere d’apprezzamento;
-- b. in qualità di lavoratore, associato, mandatario o altro ausiliario di un terzo nel settore privato si fa promettere o accetta, per sé o per terzi, un indebito vantaggio per commettere un atto o un’omissione in relazione con le sue attività di servizio o d’affari e contrastante coi doveri d’ufficio o sottostante al suo potere d’apprezzamento.
+- b.[^art_4a-2] in qualità di lavoratore, associato, mandatario o altro ausiliario di un terzo nel settore privato domanda, si fa promettere o accetta, per sé o per terzi, un indebito vantaggio per commettere un atto o un’omissione in relazione con le sue attività di servizio o d’affari e contrastante coi doveri d’ufficio o sottostante al suo potere d’apprezzamento.
 
 <sup>2</sup> Non sono indebiti i vantaggi accettati contrattualmente dal terzo né quelli di esigua entità usuali nelle relazioni sociali.
 
 [^art_4a-1]: Introdotto dal n. 1 dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189). 
+[^art_4a-2]: Correzione della CdR dell’AF del 10 dic. 2015, pubblicata il 31 dic. 2015 (RU 2015 5999). 
 
 ### Art. 5 Sfruttamento di una prestazione d’altri <a id="art-5"></a>
 
@@ -157,9 +158,9 @@ Agisce segnatamente in modo sleale chiunque utilizza condizioni commerciali gene
 
 [^art_8-1]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° lug. 2012 (RU 2011 4909; FF 2009 5337). 
 
-## Sezione 2: Disposizioni di procedura[^sezione_2_disposizioni_di_procedura21-1]
+## Sezione 2: Disposizioni di procedura[^sezione_2_disposizioni_di_procedura22-1]
 
-[^sezione_2_disposizioni_di_procedura21-1]: Nuovo testo giusta il n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^sezione_2_disposizioni_di_procedura22-1]: Nuovo testo giusta il n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 
 ### Art. 9 Legittimazione attiva[^art_9-1] <a id="art-9"></a>
 
@@ -384,6 +385,6 @@ La legge federale del 30 settembre 1943[^art_28-1] sulla concorrenza sleale è a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° marzo 198857
+Data dell’entrata in vigore: 1° marzo 198858
 
-<sup>57</sup> DCF del 14 dic. 1987 
+<sup>58</sup> DCF del 14 dic. 1987 
