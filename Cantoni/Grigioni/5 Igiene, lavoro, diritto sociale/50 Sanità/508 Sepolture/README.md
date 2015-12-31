@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [508.100](508.100%20Ordinanza%20sulle%20sepolture.md) | Ordinanza sulle sepolture |  | 1998-12-01 | 2007-01-01 |
+| [508.100](508.100%20Ordinanza%20sulle%20sepolture.md) | Ordinanza sulle sepolture |  | 1998-12-01 | 2016-01-01 |
