@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 224](https://img.shields.io/badge/Atti-224-A3261F)
+![Atti: 223](https://img.shields.io/badge/Atti-223-A3261F)
 
 ## Atti
 
@@ -153,7 +153,6 @@
 | [412.101.221.51](412.101.221.51%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 27 ottobre 2010 sulla formazione professionale di base Panettiera-pasticciera-confettiera/Panettiere-pasticciere-confettiere con certificato federale di formazione pratica (CFP) |  | 2011-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.52](412.101.221.52%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Imbottitrice%20di%20mobili-Imbottitore%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 2 novembre 2010 sulla formazione professionale di base Imbottitrice di mobili/Imbottitore di mobili con attestato federale di capacità (AFC) |  | 2011-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.53](412.101.221.53%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Incisore%20con%20attestato%20federale%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 22 ottobre 2010 sulla formazione professionale di base Incisore con attestato federale di capacità (AFC) |  | 2011-02-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
-| [412.101.221.54](412.101.221.54%20Ordinanza%20della%20SEFRI%20sull%27abrogazione%20del%20regolamento%20concernente%20il%20tirocinio%20e%20l%27esame%20finale%E2%80%A6.md) | Ordinanza della SEFRI del 27 dicembre 2010 sull'abrogazione del regolamento concernente il tirocinio e l'esame finale di tirocinio per conduttori di macchine per buste e del relativo programma d'insegnamento professionale |  | 2011-02-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.55](412.101.221.55%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Politrice-Politore%20con%20certificato%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 15 dicembre 2010 sulla formazione professionale di base Politrice/Politore con certificato federale di formazione pratica (CFP) |  | 2011-02-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.56](412.101.221.56%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Rifinitrice%20di%20prodotti%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 15 dicembre 2010 sulla formazione professionale di base Rifinitrice di prodotti d'orologeria/Rifinitore di prodotti d'orologeria con attestato federale di capacità (AFC) |  | 2011-02-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.57](412.101.221.57%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alle%20cure%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 20 dicembre 2010 sulla formazione professionale di base Addetta alle cure sociosanitarie/Addetto alle cure sociosanitarie con certificato federale di formazione pratica (CFP) |  | 2010-08-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
