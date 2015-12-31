@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [512.413](512.413%20Ordinanza%20del%20DDPS%20concernente%20la%20Scuola%20per%20sottufficiali%20di%20professione%20dell%27esercito.md) | Ordinanza del DDPS del 23 giugno 2005 concernente la Scuola per sottufficiali di professione dell'esercito |  | 2005-07-01 | 2005-07-01 ([RU 2005 2505](https://fedlex.data.admin.ch/eli/oc/2005/427)) |
+| [512.413](512.413%20Ordinanza%20del%20DDPS%20sulla%20formazione%20dei%20sottufficiali%20di%20professione%20dell%27esercito%20%28OFSPE%29.md) | Ordinanza del DDPS del 7 dicembre 2015 sulla formazione dei sottufficiali di professione dell'esercito (OFSPE) | OFSPE | 2016-01-01 | 2016-01-01 ([RU 2015 5075](https://fedlex.data.admin.ch/eli/oc/2015/831)) |
