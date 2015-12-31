@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [818.101](818.101%20Legge%20federale%20sulla%20lotta%20contro%20le%20malattie%20trasmissibili%20dell%27essere%E2%80%A6%20%28Legge%20sulle%20epidemie%2C%20LEp%29.md) | Legge federale del 28 settembre 2012 sulla lotta contro le malattie trasmissibili dell'essere umano (Legge sulle epidemie, LEp) | LEp | 2016-01-01 | 2016-01-01 ([RU 2015 1435](https://fedlex.data.admin.ch/eli/oc/2015/297)) |
 | [818.101.1](818.101.1%20Ordinanza%20concernente%20la%20lotta%20contro%20le%20malattie%20trasmissibili%E2%80%A6%20%28Ordinanza%20sulle%20epidemie%2C%20OEp%29.md) | Ordinanza del 29 aprile 2015 concernente la lotta contro le malattie trasmissibili dell'essere umano (Ordinanza sulle epidemie, OEp) | OEp | 2016-01-01 | 2016-01-01 ([RU 2015 1463](https://fedlex.data.admin.ch/eli/oc/2015/298)) |
+| [818.101.32](818.101.32%20Ordinanza%20concernente%20i%20laboratori%20di%20microbiologia.md) | Ordinanza del 29 aprile 2015 concernente i laboratori di microbiologia |  | 2016-01-01 | 2016-01-01 ([RU 2015 1497](https://fedlex.data.admin.ch/eli/oc/2015/299)) |
 | [818.141.11](818.141.11%20Ordinanza%20del%20DFI%20concernente%20le%20dichiarazioni%20di%20medici%20e%20laboratori.md) | Ordinanza del DFI del 13 gennaio 1999 concernente le dichiarazioni di medici e laboratori |  | 1999-03-01 | 2014-01-01 ([RU 2013 3847](https://fedlex.data.admin.ch/eli/oc/2013/707)) |
