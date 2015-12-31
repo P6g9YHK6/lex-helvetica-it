@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -26,5 +26,6 @@
 | [916.443.105.3](916.443.105.3%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20l%E2%80%99introduzione%20del%20piccolo%20scarabeo%E2%80%A6.md) | Ordinanza dell’USAV che istituisce provvedimenti per evitare l’introduzione del piccolo scarabeo dell’alveare dall’Italia |  | 2015-01-16 | 2015-01-16 ([RU 2015 329](https://fedlex.data.admin.ch/eli/oc/2015/40)) |
 | [916.443.107](916.443.107%20Ordinanza%20delll%27USAV%20che%20istituisce%20provvedimenti%20per%20prevenire%20l%27introduzione%20della%20peste%20suina%E2%80%A6.md) | Ordinanza delll'USAV del 21 ottobre 2014 che istituisce provvedimenti per prevenire l'introduzione della peste suina africana da taluni Stati membri dell'Unione europea |  | 2014-10-22 | 2015-10-14 ([RU 2015 3943](https://fedlex.data.admin.ch/eli/oc/2015/662)) |
 | [916.443.108](916.443.108%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20prevenire%20l%27introduzione%20della%20peste%20suina%E2%80%A6.md) | Ordinanza dell'USAV dell' 8 luglio 2014 che istituisce provvedimenti per prevenire l'introduzione della peste suina classica da taluni Stati membri dell'Unione europea |  | 2014-07-09 | 2014-07-09 ([RU 2014 2259](https://fedlex.data.admin.ch/eli/oc/2014/377)) |
+| [916.443.11](916.443.11%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20e%20prodotti%E2%80%A6%20%28OITE-UE%29.md) | Ordinanza del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Stati membri dell'UE, Islanda e Norvegia nonché Irlanda del Nord (OITE-UE) | OITE-UE | 2016-01-01 | 2016-01-01 ([RU 2015 5277](https://fedlex.data.admin.ch/eli/oc/2015/846)) |
 | [916.443.14](916.443.14%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20da%20compagnia%20%28OITEAc%29.md) | Ordinanza del 28 novembre 2014 concernente l'importazione, il transito e l'esportazione di animali da compagnia (OITEAc) | OITEAc | 2014-12-29 | 2016-01-01 ([RU 2015 5201](https://fedlex.data.admin.ch/eli/oc/2015/843)) |
 | [916.472](916.472%20Ordinanza%20sulle%20tasse%20dell%27Ufficio%20federale%20della%20sicurezza%E2%80%A6%20%28Ordinanza%20sulle%20tasse%20dell%27USAV%29.md) | Ordinanza del 30 ottobre 1985 sulle tasse dell'Ufficio federale della sicurezza alimentare e di veterinaria (Ordinanza sulle tasse dell'USAV) |  | 1986-01-01 | 2016-01-01 ([RU 2015 5201](https://fedlex.data.admin.ch/eli/oc/2015/843)) |
