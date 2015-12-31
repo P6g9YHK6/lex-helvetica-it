@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [742.140](742.140%20Legge%20federale%20concernente%20il%20Fondo%20per%20il%20finanziamento%20dell%27infrastruttura%20ferroviaria%20%28Legge%E2%80%A6.md) | Legge federale del 21 giugno 2013 concernente il Fondo per il finanziamento dell'infrastruttura ferroviaria (Legge sul Fondo per l'infrastruttura ferroviaria, LFIF) | LFIF | 2016-01-01 | 2016-01-01 ([RU 2015 661](https://fedlex.data.admin.ch/eli/oc/2015/107)) |
 | [742.140.1](742.140.1%20Decreto%20federale%20concernente%20la%20fase%20di%20ampliamento%202025%20dell%27infrastruttura%20ferroviaria.md) | Decreto federale del 21 giugno 2013 concernente la fase di ampliamento 2025 dell'infrastruttura ferroviaria |  | 2016-01-01 | 2016-01-01 ([RU 2015 665](https://fedlex.data.admin.ch/eli/oc/2015/108)) |
 | [742.140.2](742.140.2%20Legge%20federale%20sullo%20sviluppo%20futuro%20dell%27infrastruttura%20ferroviaria%20%28LSIF%29.md) | Legge federale del 20 marzo 2009 sullo sviluppo futuro dell'infrastruttura ferroviaria (LSIF) | LSIF | 2009-09-01 | 2016-01-01 ([RU 2015 651](https://fedlex.data.admin.ch/eli/oc/2015/106)) |
 | [742.140.3](742.140.3%20Legge%20federale%20sul%20raccordo%20della%20Svizzera%20orientale%20e%20della%20Svizzera%E2%80%A6%20%28Legge%20sul%20raccordo%20RAV%2C%20LRAV%29.md) | Legge federale del 18 marzo 2005 sul raccordo della Svizzera orientale e della Svizzera occidentale alla rete ferroviaria europea ad alta velocità (Legge sul raccordo RAV, LRAV) | LRAV | 2005-09-01 | 2010-01-01 ([RU 2009 5597](https://fedlex.data.admin.ch/eli/oc/2009/679)) |
