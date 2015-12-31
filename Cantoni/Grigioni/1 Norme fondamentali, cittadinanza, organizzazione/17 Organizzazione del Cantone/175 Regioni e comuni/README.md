@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [175.050](175.050%20Legge%20sui%20comuni%20del%20Cantone%20dei%20Grigioni%20%28LCom%29.md) | Legge sui comuni del Cantone dei Grigioni | LCom | 2006-07-01 | 2015-02-01 ([GR 2015-005](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2992/pdf_file)) |
+| [175.050](175.050%20Legge%20sui%20comuni%20del%20Cantone%20dei%20Grigioni%20%28LCom%29.md) | Legge sui comuni del Cantone dei Grigioni | LCom | 2006-07-01 | 2016-01-01 ([GR 2014-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2938/pdf_file)) |
 | [175.500](175.500%20Designazione%20ufficiale%20degli%20stemmi%20dei%20circoli%20e%20comuni%20grigioni.md) | Designazione ufficiale degli stemmi dei circoli e comuni grigioni |  | 1952-11-07 | 1952-11-07 |
