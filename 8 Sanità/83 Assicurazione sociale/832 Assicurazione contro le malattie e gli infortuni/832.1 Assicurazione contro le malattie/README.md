@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Atti
 
@@ -21,7 +21,6 @@
 | [832.105.1](832.105.1%20Ordinanza%20del%20DFI%20concernente%20i%20requisiti%20tecnici%20e%20grafici%20della%20tessera%20d%27assicurato%E2%80%A6%20%28OTeA-DFI%29.md) | Ordinanza del DFI del 20 marzo 2008 concernente i requisiti tecnici e grafici della tessera d'assicurato per l'assicurazione obbligatoria delle cure medico-sanitarie (OTeA-DFI) | OTeA-DFI | 2008-04-01 | 2008-04-01 ([RU 2008 1555](https://fedlex.data.admin.ch/eli/oc/2008/228)) |
 | [832.106](832.106%20Ordinanza%20del%20DFI%20sulle%20regioni%20di%20premio.md) | Ordinanza del DFI del 25 novembre 2015 sulle regioni di premio |  | 2016-01-01 | 2016-01-01 ([RU 2015 5099](https://fedlex.data.admin.ch/eli/oc/2015/836)) |
 | [832.107.21](832.107.21%20Ordinanza%20sulla%20correzione%20dei%20premi.md) | Ordinanza del 12 settembre 2014 sulla correzione dei premi |  | 2015-01-01 | 2016-01-01 ([RU 2015 5165](https://fedlex.data.admin.ch/eli/oc/2015/840)) |
-| [832.107.22](832.107.22%20Ordinanza%20dell%27UFSP%20sull%27importo%20del%20supplemento%20di%20premio%20annuo%20per%20il%202015%20%282014%29.md) | Ordinanza dell'UFSP del 12 settembre 2014 sull'importo del supplemento di premio annuo per il 2015 |  | 2015-01-01 | - |
 | [832.107.22](832.107.22%20Ordinanza%20dell%27UFSP%20sull%27importo%20del%20supplemento%20di%20premio%20per%20il%202016.md) | Ordinanza dell'UFSP del 25 agosto 2015 sull'importo del supplemento di premio per il 2016 |  | 2016-01-01 | 2016-01-01 ([RU 2015 2951](https://fedlex.data.admin.ch/eli/oc/2015/559)) |
 | [832.107.23](832.107.23%20Ordinanza%20dell%27UFSP%20sull%27importo%20della%20riduzione%20di%20premio%20annua%20per%20il%202015.md) | Ordinanza dell'UFSP del 26 febbraio 2015 sull'importo della riduzione di premio annua per il 2015 |  | 2015-02-26 | 2015-02-26 ([RU 2015 719](https://fedlex.data.admin.ch/eli/oc/2015/121)) |
 | [832.107.24](832.107.24%20Ordinanza%20dell%27UFSP%20sull%27importo%20del%20rimborso%20dei%20premi%20annuo%20per%20il%202015.md) | Ordinanza dell'UFSP del 26 febbraio 2015 sull'importo del rimborso dei premi annuo per il 2015 |  | 2015-02-26 | 2015-02-26 ([RU 2015 721](https://fedlex.data.admin.ch/eli/oc/2015/122)) |
