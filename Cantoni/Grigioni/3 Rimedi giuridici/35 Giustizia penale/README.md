@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [350.100](350.100%20Legge%20d%27applicazione%20del%20Codice%20di%20diritto%20processuale%20penale%20svizzero%20%28LACPP%29.md) | Legge d'applicazione del Codice di diritto processuale penale svizzero | LACPP | 2008-05-01 | 2008-05-01 |
+| [350.100](350.100%20Legge%20d%27applicazione%20del%20Codice%20di%20diritto%20processuale%20penale%20svizzero%20%28LACPP%29.md) | Legge d'applicazione del Codice di diritto processuale penale svizzero | LACPP | 2008-05-01 | 2016-01-01 ([GR 2015-005](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2992/pdf_file)) |
 | [350.140](350.140%20Ordinanza%20sui%20certificati%20di%20buona%20condotta.md) | Ordinanza sui certificati di buona condotta |  | 1992-09-01 | 2011-01-01 |
 | [350.150](350.150%20Ordinanza%20relativa%20alla%20legislazione%20federale%20sui%20profili%20del%20DNA.md) | Ordinanza relativa alla legislazione federale sui profili del DNA |  | 2008-01-01 | 2008-01-01 |
 | [350.320](350.320%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sugli%E2%80%A6%20%28OE%20del%20Gran%20Consiglio%20della%20legge%20sugli%20esplosivi%29.md) | Ordinanza d'esecuzione della legge federale sugli esplosivi del 25 marzo 1977 | OE del Gran Consiglio della legge sugli esplosivi | 1995-02-28 | 2011-01-01 |
