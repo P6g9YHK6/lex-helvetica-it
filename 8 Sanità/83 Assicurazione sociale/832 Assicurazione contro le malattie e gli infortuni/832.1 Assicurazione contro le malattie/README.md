@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -28,7 +28,6 @@
 | [832.112.31](832.112.31%20Ordinanza%20del%20DFI%20sulle%20prestazioni%20dell%27assicurazione%20obbligatoria%E2%80%A6%20%28Ordinanza%20sulle%20prestazioni%2C%20OPre%29.md) | Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre) | OPre | 1996-01-01 | 2016-01-01 ([RU 2015 5125](https://fedlex.data.admin.ch/eli/oc/2015/837)) |
 | [832.112.4](832.112.4%20Ordinanza%20concernente%20il%20sussidio%20della%20Confederazione%20per%20la%20riduzione%20dei%20premi%E2%80%A6%20%28ORPM%29.md) | Ordinanza del 7 novembre 2007 concernente il sussidio della Confederazione per la riduzione dei premi nell'assicurazione malattie (ORPM) | ORPM | 2008-01-01 | 2016-01-01 ([RU 2015 5165](https://fedlex.data.admin.ch/eli/oc/2015/840)) |
 | [832.112.5](832.112.5%20Ordinanza%20sulla%20riduzione%20dei%20premi%20nell%E2%80%99assicurazione%20malattie%20per%20beneficiari%20di%20rendite%E2%80%A6%20%28ORPMCE%29.md) | Ordinanza sulla riduzione dei premi nell’assicurazione malattie per beneficiari di rendite residenti in uno Stato membro della Comunità europea, in Islanda o in Norvegia (ORPMCE) | ORPMCE | 2002-06-01 | 2012-01-01 ([RU 2011 3527](https://fedlex.data.admin.ch/eli/oc/2011/477)) |
-| [832.112.51](832.112.51%20Ordinanza%20del%20DFI%20concernente%20gli%20indici%20del%20livello%20dei%20prezzi%20e%20i%20premi%20medi%202015%20per%20il%20diritto%E2%80%A6%20%282014%29.md) | Ordinanza del DFI del 27 novembre 2014 concernente gli indici del livello dei prezzi e i premi medi 2015 per il diritto alla riduzione dei premi nell'Unione europea, in Islanda e in Norvegia |  | 2015-01-01 | - |
 | [832.112.51](832.112.51%20Ordinanza%20del%20DFI%20concernente%20gli%20indici%20del%20livello%20dei%20prezzi%20ed%20i%20premi%20medi%202016%20per%20il%20diritto%E2%80%A6.md) | Ordinanza del DFI del 24 novembre 2015 concernente gli indici del livello dei prezzi ed i premi medi 2016 per il diritto alla riduzione dei premi nell'Unione europea, in Islanda e in Norvegia |  | 2016-01-01 | 2016-01-01 ([RU 2015 5133](https://fedlex.data.admin.ch/eli/oc/2015/838)) |
 | [832.12](832.12%20Legge%20federale%20concernente%20la%20vigilanza%20sull%27assicurazione%20sociale%20contro%20le%20malattie%20%28Legge%E2%80%A6.md) | Legge federale del 26 settembre 2014 concernente la vigilanza sull'assicurazione sociale contro le malattie (Legge sulla vigilanza sull'assicurazione malattie, LVAMal) | LVAMal | 2016-01-01 | 2016-01-01 ([RU 2015 5137](https://fedlex.data.admin.ch/eli/oc/2015/839)) |
 | [832.121](832.121%20Ordinanza%20concernente%20la%20vigilanza%20sull%27assicurazione%20sociale%20contro%20le%20malattie%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 18 novembre 2015 concernente la vigilanza sull'assicurazione sociale contro le malattie (Ordinanza sulla vigilanza sull'assicurazione malattie, OVAMal) | OVAMal | 2016-01-01 | 2016-01-01 ([RU 2015 5165](https://fedlex.data.admin.ch/eli/oc/2015/840)) |
