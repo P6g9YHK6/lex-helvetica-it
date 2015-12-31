@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20150701/it"
-version_date: "2015-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20160101/it"
+version_date: "2016-01-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,15 +15,13 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° luglio 2015)
+del 30 marzo 1911 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 
 visto i messaggi del Consiglio federale del 3 marzo 1905 e del 1° giugno 1909,
 
 decreta:
-
-## Codice delle obbligazioni
 
 ## Parte prima: Disposizioni generali
 
@@ -440,14 +438,17 @@ Rimangono ferme le disposizioni speciali per ciò che riguarda il mandato dei ra
 
 ###### Art. 40*b*[^art_40b-1] <a id="art-40b"></a>
 
-Il cliente può revocare la sua proposta di conclusione del contratto o la sua dichiarazione d’accettazione se l’offerta gli è stata fatta:
+Il cliente può revocare la sua proposta di conclusione del contratto o la sua dichiarazione di accettazione se l’offerta gli è stata fatta:[^art_40b-2]
 
-- a. [^art_40b-2] sul suo posto di lavoro, in locali d’abitazione o nelle immediate vicinanze;
+- a. [^art_40b-3] sul suo posto di lavoro, in locali d’abitazione o nelle immediate vicinanze;
 - b. in trasporti pubblici o su pubbliche vie e piazze;
-- c. nel corso di una manifestazione pubblicitaria collegata ad un’escursione o ad un’analoga occasione.
+- c. nel corso di una manifestazione pubblicitaria collegata ad un’escursione o ad un’analoga occasione;
+- d. [^art_40b-4] per telefono o con un mezzo analogo di telecomunicazione vocale istantanea.
 
 [^art_40b-1]: Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 1° lug. 1991 (RU 1991 846; FF 1986 II 231).
-[^art_40b-2]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994 (RU 1993 3120; FF 1993 I 609).
+[^art_40b-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 (RU 2015 4107; FF 2014 863 2677).
+[^art_40b-3]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994 (RU 1993 3120; FF 1993 I 609).
+[^art_40b-4]: Introdotta dal n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 (RU 2015 4107; FF 2014 863 2677).
 
 ###### III. Eccezioni
 
@@ -464,13 +465,15 @@ Il cliente non ha diritto di revoca se:
 
 ###### Art. 40*d*[^art_40d-1] <a id="art-40d"></a>
 
-<sup>1</sup> L’offerente deve informare per scritto il cliente sul diritto di revoca, come anche sulla forma e il termine per esercitarlo, e comunicargli il suo indirizzo.
+<sup>1</sup> L’offerente deve, per scritto o in un’altra forma che consenta la prova per testo, informare il cliente sul diritto di revoca e sulla forma e il termine per esercitarlo, nonché comunicargli il suo indirizzo.[^art_40d-2]
 
 <sup>2</sup> Queste informazioni devono recare una data e permettere di individuare il contratto.
 
-<sup>3</sup> Le informazioni devono essere consegnate al cliente in modo che questi ne abbia conoscenza al momento in cui propone il contratto o lo accetta.
+<sup>3</sup> Le informazioni devono essere fornite al cliente in modo che questi ne abbia conoscenza al momento in cui propone il contratto o lo accetta.[^art_40d-3]
 
 [^art_40d-1]: Introdotto dal n. I della LF del 5 ott. 1990 (RU 1991 846; FF 1986 II 231). Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994 (RU 1993 3120; FF 1993 I 609).
+[^art_40d-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 (RU 2015 4107; FF 2014 863 2677).
+[^art_40d-3]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 (RU 2015 4107; FF 2014 863 2677).
 
 ###### V. Revoca
 
@@ -478,18 +481,21 @@ Il cliente non ha diritto di revoca se:
 
 ###### Art. 40*e*[^art_40e-1] <a id="art-40e"></a>
 
-<sup>1</sup> Il cliente deve comunicare per scritto la revoca all’offerente.
+- 1 La revoca non è vincolata ad alcuna forma. La prova dell’osservanza del termine di revoca incombe al cliente.[^art_40e-2]
 
-<sup>2</sup> Il termine di revoca è di sette giorni e decorre dal momento in cui il cliente:
+<sup>2</sup> Il termine di revoca è di 14 giorni e decorre dal momento in cui il cliente:[^art_40e-3]
 
 - a. ha proposto o accettato il contratto e
 - b. ha ricevuto le informazioni di cui all’articolo 40*d*.
 
 <sup>3</sup> La prova del momento in cui il cliente ha avuto conoscenza delle informazioni di cui all’articolo 40*d* incombe all’offerente.
 
-<sup>4</sup> Il termine è osservato se la comunicazione della revoca è consegnata alla posta il settimo giorno.
+<sup>4</sup> Il termine è osservato se il cliente comunica la revoca all’offerente, o consegna la dichiarazione di revoca alla posta, entro l’ultimo giorno del termine.[^art_40e-4]
 
 [^art_40e-1]: Introdotto dal n. I della LF del 5 ott. 1990 (RU 1991 846; FF 1986 II 231). Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994 (RU 1993 3120; FF 1993 I 609).
+[^art_40e-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 (RU 2015 4107; FF 2014 863 2677).
+[^art_40e-3]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 (RU 2015 4107; FF 2014 863 2677).
+[^art_40e-4]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 (RU 2015 4107; FF 2014 863 2677).
 
 ###### 2. Conseguenze
 
@@ -5430,7 +5436,7 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 | articolo 326 | capoverso 2 (affidamento di lavoro); |
 | articolo 329*d* | capoversi 2 e 3 (salario relativo alle vacanze); |
 | articolo 331 | capoversi 1 e 2 (devoluzioni a scopo di previdenza a favore del personale); |
-| articolo 331*b* | (cessione e costituzione in pegno di crediti in <br>prestazioni di previdenza); |
+| articolo 331*b* | (cessione e costituzione in pegno di crediti in prestazioni di previdenza); |
 | …[^art_361-1] |  |
 | articolo 334 | capoverso 3 (disdetta del rapporto di lavoro dilunga durata); |
 | articolo 335 | (disdetta del rapporto di lavoro); |
@@ -5439,14 +5445,14 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 | articolo 336 | capoverso 1 (disdetta abusiva); |
 | articolo 336*a* | (indennità in caso di disdetta abusiva); |
 | articolo 336*b* | (indennità, procedura); |
-| articolo 336*d* | (disdetta in tempo inopportuno da parte del <br>lavoratore); |
+| articolo 336*d* | (disdetta in tempo inopportuno da parte del lavoratore); |
 | articolo 337 | capoversi 1 e 2 (risoluzione immediata per cause gravi); |
-| articolo 337*b* | capoverso 1 (conseguenze della risoluzione <br>giustificata); |
+| articolo 337*b* | capoverso 1 (conseguenze della risoluzione giustificata); |
 | articolo 337*d* | (conseguenze del mancato inizio o dell’abbandono ingiustificato dell’impiego); |
 | articolo 339 | capoverso 1 (esigibilità dei crediti); |
 | articolo 339*a* | (obbligo di restituzione); |
 | articolo 340*b* | capoversi 1 e 2 (effetti della contravvenzione al divieto di concorrenza); |
-| articolo 342 | capoverso 2 (effetti di diritto civile del diritto <br>pubblico); |
+| articolo 342 | capoverso 2 (effetti di diritto civile del diritto pubblico); |
 | …[^art_361-3] |  |
 | articolo 346 | (disdetta anticipata del rapporto di tirocinio); |
 | articolo 349*c* | capoverso 3 (impedimento di viaggiare); |
@@ -5471,7 +5477,7 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 | articolo 322*a* | capoversi 2 e 3 (partecipazione al risultato dell’esercizio); |
 | articolo 322*b* | capoversi 1 e 2 (inizio del diritto di provvigione); |
 | articolo 322*c* | (rendiconto della provvigione); |
-| articolo 323*b* | capoverso 1 secondo periodo (rendiconto del <br>salario); |
+| articolo 323*b* | capoverso 1 secondo periodo (rendiconto del salario); |
 | articolo 324 | (salario in caso di mora del datore di lavoro); |
 | articolo 324*a* | capoversi 1 e 3 (salario in caso di impedimento del lavoratore); |
 | articolo 324*b* | (salario in caso di assicurazione obbligatoria del lavoratore); |
@@ -5480,7 +5486,7 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 | articolo 327*a* | capoverso 1 (rimborso delle spese in generale); |
 | articolo 327*b* | capoverso 1 (rimborso delle spese per uso di veicoli a motore); |
 | articolo 327*c* | capoverso 2 (anticipazioni per spese); |
-| articolo 328 | (protezione della personalità del lavoratore in <br>generale); |
+| articolo 328 | (protezione della personalità del lavoratore in generale); |
 | articolo 328*a* | (protezione della personalità del lavoratore in caso di comunione domestica); |
 | articolo 328*b* | (protezione della personalità nel trattamento di dati personali)[^art_362-1] |
 | articolo 329 | capoversi 1, 2 e 3 (tempo libero); |
@@ -5502,7 +5508,7 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 | articolo 336 | capoverso 2 (disdetta abusiva da parte del datore di lavoro); |
 | articolo 336*c* | (disdetta in tempo inopportuno da parte del datore di lavoro); |
 | articolo 337*a* | (risoluzione immediata per insolvenza del datore di lavoro); |
-| articolo 337*c* | capoverso 1 (conseguenze del licenziamento <br>ingiustificato); |
+| articolo 337*c* | capoverso 1 (conseguenze del licenziamento ingiustificato); |
 | articolo 338 | (morte del lavoratore); |
 | articolo 338*a* | (morte del datore di lavoro); |
 | articolo 339*b* | (presupposti dell’indennità di partenza); |
@@ -6010,25 +6016,30 @@ Per la sua validità il contratto necessita della forma scritta e deve contenere
 - 2. il numero e la natura delle prestazioni che il mandatario si obbliga a fornire, nonché l’importo della retribuzione e delle spese risultanti da ogni prestazione, in particolare le spese d’iscrizione;
 - 3. l’importo massimo del risarcimento che il mandante deve al mandatario qualora quest’ultimo, nell’ambito di una mediazione di o per persone all’estero, ha sostenuto le spese per il viaggio di ritorno (art. 406*b*);
 - 4. le modalità di pagamento;
-- 5. il diritto del mandante di recedere dal contratto, per scritto e senza indennità, entro sette giorni dalla stipulazione;
-- 6. il divieto per il mandatario di accettare un pagamento prima della scadenza del termine di sette giorni;
+- 5. [^art_406d-1] il diritto del mandante di revocare entro 14 giorni, per scritto e senza indennità, la sua proposta di conclusione del contratto o la sua dichiarazione di accettazione;
+- 6. [^art_406d-2] il divieto per il mandatario di accettare un pagamento prima della scadenza del termine di 14 giorni;
 - 7. il diritto del mandante di disdire in ogni tempo e senza indennità il contratto, fatto salvo il risarcimento per disdetta in tempo inopportuno.
 
-##### D. Entrata in vigore, recesso
+[^art_406d-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 (RU 2015 4107; FF 2014 863 2677).
+[^art_406d-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 (RU 2015 4107; FF 2014 863 2677).
 
-###### Art. 406*e* <a id="art-406e"></a>
+##### D. Entrata in vigore, revoca, disdetta
 
-<sup>1</sup> Il contratto entra in vigore per il mandante soltanto sette giorni dopo il ricevimento di una copia firmata dalle parti. Entro questo termine il mandante può dichiarare per scritto al mandatario di recedere dal contratto. È nulla la rinuncia anticipata a questo diritto. Il termine è rispettato se la dichiarazione di recesso è consegnata alla posta il settimo giorno.
+###### Art. 406*e*[^art_406e-1] <a id="art-406e"></a>
 
-<sup>2</sup> Il mandatario non può accettare alcun pagamento dal mandante prima della scadenza del termine di sette giorni.
+<sup>1</sup> Il contratto entra in vigore per il mandante soltanto 14 giorni dopo il ricevimento di una copia firmata dalle parti. Il mandatario non può accettare alcun pagamento dal mandante prima della scadenza di questo termine.
 
-<sup>3</sup> Se il mandante recede dal contratto, non gli può essere chiesto alcun risarcimento.
+<sup>2</sup> Entro il termine di cui al capoverso 1 il mandante può revocare per scritto la sua proposta di conclusione del contratto o la sua dichiarazione di accettazione. La rinuncia anticipata a questo diritto è nulla. Per il rimanente si applicano per analogia le disposizioni sulle conseguenze della revoca (art. 40*f*).
 
-##### E. Dichiarazione di recesso e disdetta
+<sup>3</sup> La disdetta richiede la forma scritta.
 
-###### Art. 406*f* <a id="art-406f"></a>
+[^art_406e-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 (RU 2015 4107; FF 2014 863 2677).
 
-La dichiarazione di recesso e la disdetta del contratto devono avvenire in forma scritta.
+##### E. ...
+
+###### Art. 406*f*[^art_406f-1] <a id="art-406f"></a>
+
+[^art_406f-1]: Abrogato dal n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), con effetto dal 1° gen. 2016 (RU 2015 4107; FF 2014 863 2677).
 
 ##### F. Informazione e protezione dei dati
 
@@ -7031,7 +7042,7 @@ Se più persone, per tutelare i loro diritti, hanno depositato presso un terzo, 
 
 <sup>1</sup> La fideiussione richiede per la sua validità la dichiarazione scritta del fideiussore e l’indicazione numerica, nell’atto stesso, dell’importo massimo della somma garantita.
 
-<sup>2</sup> Quando il fideiussore è una persona fisica, la dichiarazione di fideiussione richiede inoltre l’atto pubblico secondo le norme stabilite nel luogo dove essa è fatta. Se tuttavia la somma garantita non supera i duemila franchi, basta che l’indicazione numerica dell’importo della fideiussione e, se è il caso, quella del suo carattere solidale siano, <br>nell’atto stesso, scritte di propria mano del fideiussore.
+<sup>2</sup> Quando il fideiussore è una persona fisica, la dichiarazione di fideiussione richiede inoltre l’atto pubblico secondo le norme stabilite nel luogo dove essa è fatta. Se tuttavia la somma garantita non supera i duemila franchi, basta che l’indicazione numerica dell’importo della fideiussione e, se è il caso, quella del suo carattere solidale siano, nell’atto stesso, scritte di propria mano del fideiussore.
 
 <sup>3</sup> Per la fideiussione, verso la Confederazione o i suoi istituti di diritto pubblico o verso un Cantone, di obbligazioni di diritto pubblico, come dazi, imposte e altre tasse, o di prezzi di trasporto, bastano in ogni caso la dichiarazione scritta del fideiussore e l’indicazione numerica, nell’atto stesso, dell’importo massimo della somma garantita.
 
