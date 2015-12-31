@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -28,6 +28,7 @@
 | [442.128](442.128%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%20in%20favore%20delle%20manifestazioni%20culturali%E2%80%A6.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 2016 in favore delle manifestazioni culturali e dei progetti destinati al grande pubblico |  | 2016-01-01 | 2016-01-01 ([RU 2015 5619](https://fedlex.data.admin.ch/eli/oc/2015/878)) |
 | [442.129](442.129%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%E2%80%932020%20in%20favore%20delle%20case%20editrici.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 20162020 in favore delle case editrici |  | 2016-01-01 | 2016-01-01 ([RU 2015 5623](https://fedlex.data.admin.ch/eli/oc/2015/879)) |
 | [442.130](442.130%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%202020%20sul%20rafforzamento%E2%80%A6.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 2016 2020 sul rafforzamento della partecipazione culturale |  | 2016-01-01 | 2016-01-01 ([RU 2015 5627](https://fedlex.data.admin.ch/eli/oc/2015/880)) |
+| [442.131](442.131%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%E2%80%932020%20in%20favore%20del%20programma%20Giovent%C3%B9%E2%80%A6.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 20162020 in favore del programma Gioventù e Musica |  | 2016-01-01 | 2016-01-01 ([RU 2015 5631](https://fedlex.data.admin.ch/eli/oc/2015/881)) |
 | [442.132.1](442.132.1%20Regolamento%20interno%20della%20Fondazione%20Pro%20Helvetia.md) | Regolamento interno del 23 novembre 2011 della Fondazione Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([RU 2011 5875](https://fedlex.data.admin.ch/eli/oc/2011/814)) |
 | [442.132.2](442.132.2%20Ordinanza%20sui%20sussidi%20della%20Fondazione%20Pro%20Helvetia.md) | Ordinanza del 23 novembre 2011 sui sussidi della Fondazione Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([RU 2011 5883](https://fedlex.data.admin.ch/eli/oc/2011/815)) |
 | [442.132.3](442.132.3%20Ordinanza%20sul%20personale%20della%20Fondazione%20Pro%20Helvetia%20%28Ordinanza%20sul%20personale%20di%20Pro%20Helvetia%29.md) | Ordinanza sul personale della Fondazione Pro Helvetia (Ordinanza sul personale di Pro Helvetia) |  | 2012-01-01 | 2012-01-01 ([RU 2011 5629](https://fedlex.data.admin.ch/eli/oc/2011/790)) |
