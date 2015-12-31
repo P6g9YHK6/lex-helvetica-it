@@ -2,16 +2,15 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [818.101](818.101%20Legge%20federale%20per%20la%20lotta%20contro%20le%20malattie%20trasmissibili%20dell%27uomo%20%28Legge%20sulle%20epidemie%2C%20LEp%29.md) | Legge federale del 18 dicembre 1970 per la lotta contro le malattie trasmissibili dell'uomo (Legge sulle epidemie) | LEp | 1974-07-01 | 2013-01-01 ([RU 2012 7281](https://fedlex.data.admin.ch/eli/oc/2012/890)) |
+| [818.101](818.101%20Legge%20federale%20sulla%20lotta%20contro%20le%20malattie%20trasmissibili%20dell%27essere%E2%80%A6%20%28Legge%20sulle%20epidemie%2C%20LEp%29.md) | Legge federale del 28 settembre 2012 sulla lotta contro le malattie trasmissibili dell'essere umano (Legge sulle epidemie, LEp) | LEp | 2016-01-01 | 2016-01-01 ([RU 2015 1435](https://fedlex.data.admin.ch/eli/oc/2015/297)) |
 | [818.101.21](818.101.21%20Ordinanza%20concernente%20la%20prevenzione%20della%20malattia%20di%20Creutzfeldt-Jakob%20negli%20interventi%20medici%E2%80%A6%20%28OMCJ%29.md) | Ordinanza del 20 novembre 2002 concernente la prevenzione della malattia di Creutzfeldt-Jakob negli interventi medici e chirurgici (OMCJ) | OMCJ | 2003-01-01 | 2007-01-01 ([RU 2006 3459](https://fedlex.data.admin.ch/eli/oc/2006/549)) |
 | [818.101.23](818.101.23%20Ordinanza%20sui%20provvedimenti%20per%20lottare%20contro%20una%20pandemia%20d%27influenza%20%28Ordinanza%20sulla%20pandemia%E2%80%A6.md) | Ordinanza del 27 aprile 2005 sui provvedimenti per lottare contro una pandemia d'influenza (Ordinanza sulla pandemia di influenza, OPI) | OPI | 2005-06-01 | 2012-01-01 ([RU 2011 5227](https://fedlex.data.admin.ch/eli/oc/2011/752)) |
-| [818.102](818.102%20Legge%20federale%20per%20la%20lotta%20contro%20la%20tubercolosi.md) | Legge federale del 13 giugno 1928 per la lotta contro la tubercolosi |  | 1929-01-01 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [818.123.1](818.123.1%20Ordinanza%20concernente%20i%20laboratori%20di%20microbiologia%20e%20sierologia.md) | Ordinanza del 26 giugno 1996 concernente i laboratori di microbiologia e sierologia |  | 1996-08-01 | 2004-09-01 ([RU 2004 4037](https://fedlex.data.admin.ch/eli/oc/2004/591)) |
 | [818.125.1](818.125.1%20Ordinanza%20concernente%20il%20Servizio%20sanitario%20di%20confine.md) | Ordinanza del 17 giugno 1974 concernente il Servizio sanitario di confine |  | 1974-07-01 | 2004-01-01 ([RU 2003 4837](https://fedlex.data.admin.ch/eli/oc/2003/707)) |
 | [818.125.11](818.125.11%20Ordinanza%20del%20DFI%20concernente%20i%20provvedimenti%20del%20Servizio%20sanitario%20di%20confine.md) | Ordinanza del DFI del 9 dicembre 2005 concernente i provvedimenti del Servizio sanitario di confine |  | 2006-01-01 | 2006-01-01 ([RU 2005 6643](https://fedlex.data.admin.ch/eli/oc/2005/818)) |
