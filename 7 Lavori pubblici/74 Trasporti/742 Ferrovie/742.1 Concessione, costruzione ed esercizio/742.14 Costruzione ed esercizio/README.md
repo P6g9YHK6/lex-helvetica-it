@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [742.140.1](742.140.1%20Decreto%20federale%20concernente%20la%20fase%20di%20ampliamento%202025%20dell%27infrastruttura%20ferroviaria.md) | Decreto federale del 21 giugno 2013 concernente la fase di ampliamento 2025 dell'infrastruttura ferroviaria |  | 2016-01-01 | 2016-01-01 ([RU 2015 665](https://fedlex.data.admin.ch/eli/oc/2015/108)) |
 | [742.140.2](742.140.2%20Legge%20federale%20sullo%20sviluppo%20futuro%20dell%27infrastruttura%20ferroviaria%20%28LSIF%29.md) | Legge federale del 20 marzo 2009 sullo sviluppo futuro dell'infrastruttura ferroviaria (LSIF) | LSIF | 2009-09-01 | 2016-01-01 ([RU 2015 651](https://fedlex.data.admin.ch/eli/oc/2015/106)) |
 | [742.140.3](742.140.3%20Legge%20federale%20sul%20raccordo%20della%20Svizzera%20orientale%20e%20della%20Svizzera%E2%80%A6%20%28Legge%20sul%20raccordo%20RAV%2C%20LRAV%29.md) | Legge federale del 18 marzo 2005 sul raccordo della Svizzera orientale e della Svizzera occidentale alla rete ferroviaria europea ad alta velocità (Legge sul raccordo RAV, LRAV) | LRAV | 2005-09-01 | 2010-01-01 ([RU 2009 5597](https://fedlex.data.admin.ch/eli/oc/2009/679)) |
 | [742.140.4](742.140.4%20Legge%20federale%20sulla%20realizzazione%20e%20il%20finanziamento%20di%20un%E2%80%A6%20%28Legge%20sul%20corridoio%20di%20quattro%20metri%29.md) | Legge federale del 13 dicembre 2013 sulla realizzazione e il finanziamento di un corridoio di quattro metri sulle tratte di accesso alla NFTA (Legge sul corridoio di quattro metri) |  | 2014-06-01 | 2014-06-01 ([RU 2014 1111](https://fedlex.data.admin.ch/eli/oc/2014/242)) |
