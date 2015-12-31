@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 41](https://img.shields.io/badge/Atti-41-A3261F)
+![Atti: 42](https://img.shields.io/badge/Atti-42-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [748.0](748.0%20Legge%20federale%20sulla%20navigazione%20aerea%20%28LNA%29.md) | Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA) | LNA | 1950-06-15 | 2014-09-01 ([RU 2014 1337](https://fedlex.data.admin.ch/eli/oc/2014/285)) |
 | [748.01](748.01%20Ordinanza%20sulla%20navigazione%20aerea%20%28ONA%29.md) | Ordinanza del 14 novembre 1973 sulla navigazione aerea (ONA) | ONA | 1974-01-01 | 2015-07-15 ([RU 2015 2175](https://fedlex.data.admin.ch/eli/oc/2015/399)) |
+| [748.03](748.03%20Ordinanza%20sugli%20aiuti%20finanziari%20all%27istruzione%20aeronautica%20%28OAFA%29%20%282015%29.md) | Ordinanza del 1° luglio 2015 sugli aiuti finanziari all'istruzione aeronautica (OAFA) | OAFA | 2016-01-01 | 2016-01-01 ([RU 2015 2479](https://fedlex.data.admin.ch/eli/oc/2015/464)) |
 | [748.111.1](748.111.1%20Ordinanza%20concernente%20la%20salvaguardia%20della%20sovranit%C3%A0%20sullo%20spazio%20aereo%20%28OSS%29.md) | Ordinanza del 23 marzo 2005 concernente la salvaguardia della sovranità sullo spazio aereo (OSS) | OSS | 2005-05-01 | 2014-04-01 ([RU 2014 701](https://fedlex.data.admin.ch/eli/oc/2014/148)) |
 | [748.111.2](748.111.2%20Ordinanza%20sui%20voli%20di%20collaudo%20nell%27ambito%20del%20progetto%20%C2%ABSolar%20Impulse%C2%BB.md) | Ordinanza del 17 febbraio 2010 sui voli di collaudo nell'ambito del progetto «Solar Impulse» |  | 2010-04-01 | 2014-01-01 ([RU 2013 4513](https://fedlex.data.admin.ch/eli/oc/2013/796)) |
 | [748.112.11](748.112.11%20Ordinanza%20sugli%20emolumenti%20dell%27Ufficio%20federale%20dell%27aviazione%20civile%20%28OEm-UFAC%29.md) | Ordinanza del 28 settembre 2007 sugli emolumenti dell'Ufficio federale dell'aviazione civile (OEm-UFAC) | OEm-UFAC | 2008-01-01 | 2014-09-01 ([RU 2014 1339](https://fedlex.data.admin.ch/eli/oc/2014/286)) |
