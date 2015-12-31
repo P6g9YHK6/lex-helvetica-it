@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -16,3 +16,4 @@
 | [350.345](350.345%20Disposizioni%20di%20attuazione%20della%20legge%20federale%20sulle%20armi%2C%20gli%20accessori%20di%20armi%E2%80%A6%20%28DA%20della%20Larm%29.md) | Disposizioni di attuazione della legge federale sulle armi, gli accessori di armi e le munizioni | DA della Larm | 1999-01-01 | 2007-01-01 |
 | [350.395](350.395%20Adesione%20del%20Cantone%20dei%20Grigioni%20al%20Concordato%20dei%20Cantoni%20della%20Svizzera%20orientale%20sull%27esecuzione%E2%80%A6.md) | Adesione del Cantone dei Grigioni al Concordato del 29 ottobre 2004 dei Cantoni della Svizzera orientale sull'esecuzione delle pene e delle misure |  | 2007-01-01 | 2007-01-01 ([GR 2006-072](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1399/pdf_file)) |
 | [350.400](350.400%20Concordato%20dei%20Cantoni%20della%20Svizzera%20orientale%20sull%27esecuzione%20delle%20pene%20e%20delle%20misure.md) | Concordato del 29 ottobre 2004 dei Cantoni della Svizzera orientale sull'esecuzione delle pene e delle misure |  | 1989-01-01 | 2007-01-01 ([GR 2006-072](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1399/pdf_file)) |
+| [350.500](350.500%20Legge%20sull%27esecuzione%20giudiziaria%20nel%20Cantone%20dei%20Grigioni.md) | Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni | LEG | 2010-01-01 | 2016-01-01 ([GR 2014-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2938/pdf_file)) |
