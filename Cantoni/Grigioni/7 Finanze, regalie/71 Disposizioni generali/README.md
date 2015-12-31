@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [710.100](710.100%20Legge%20sulla%20gestione%20finanziaria%20del%20Cantone%20dei%20Grigioni%20%28LGF%29.md) | Legge sulla gestione finanziaria del Cantone dei Grigioni | LGF | 2005-01-01 | 2015-12-31 ([GR 2015-049](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3124/pdf_file)) |
+| [710.100](710.100%20Legge%20sulla%20gestione%20finanziaria%20del%20Cantone%20dei%20Grigioni%20%28LGF%29.md) | Legge sulla gestione finanziaria del Cantone dei Grigioni | LGF | 2005-01-01 | 2016-01-01 ([GR 2015-005](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2992/pdf_file)) |
 | [710.110](710.110%20Ordinanza%20sulla%20gestione%20finanziaria%20cantonale%20%28OGFC%29.md) | Ordinanza sulla gestione finanziaria cantonale | OGFC | 2005-12-31 | 2015-12-31 ([GR 2015-050](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3127/pdf_file)) |
 | [710.200](710.200%20Ordinanza%20sulla%20gestione%20finanziaria%20per%20i%20comuni.md) | Ordinanza sulla gestione finanziaria per i comuni |  | 2012-12-01 | 2015-01-01 ([GR 2014-038](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2959/pdf_file)) |
 | [710.300](710.300%20Ordinanza%20sul%20Controllo%20delle%20finanze%20del%20Cantone%20dei%20Grigioni%20%281997%29.md) | Ordinanza sul Controllo delle finanze del Cantone dei Grigioni |  | 1997-01-01 | 2008-01-01 |
