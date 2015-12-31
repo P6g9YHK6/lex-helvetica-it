@@ -8,6 +8,6 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [171.100](171.100%20Legge%20cantonale%20sulla%20protezione%20dei%20dati%20%28LCPD%29.md) | Legge cantonale sulla protezione dei dati | LCPD | 2002-05-01 | 2008-10-01 ([GR 2008-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1819/pdf_file)) |
+| [171.100](171.100%20Legge%20cantonale%20sulla%20protezione%20dei%20dati%20%28LCPD%29.md) | Legge cantonale sulla protezione dei dati | LCPD | 2002-05-01 | 2016-01-01 ([GR 2015-005](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2992/pdf_file)) |
 | [171.200](171.200%20Legge%20sui%20registri%20degli%20abitanti%20e%20su%20altri%20registri%20delle%E2%80%A6%20%28legge%20sui%20registri%20degli%20abitanti%2C%20LRAb%29.md) | Legge sui registri degli abitanti e su altri registri delle persone e degli oggetti | legge sui registri degli abitanti, LRAb | 2010-12-01 | 2015-03-01 ([GR 2015-012](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3013/pdf_file)) |
 | [171.210](171.210%20Ordinanza%20relativa%20alla%20legge%20sui%20registri%20degli%20abitanti%20e%20su%20altri%20registri%20delle%20persone%E2%80%A6.md) | Ordinanza relativa alla legge sui registri degli abitanti e su altri registri delle persone e degli oggetti | ordinanza sui registri degli abitanti, ORAb | 2008-10-01 | 2015-03-01 ([GR 2015-013](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3016/pdf_file)) |
