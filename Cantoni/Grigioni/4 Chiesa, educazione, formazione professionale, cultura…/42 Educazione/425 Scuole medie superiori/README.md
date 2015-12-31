@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [425.000](425.000%20Legge%20concernente%20le%20scuole%20medie%20del%20Cantone%20dei%20Grigioni%20%28Legge%20sulle%20scuole%20medie%29.md) | Legge concernente le scuole medie del Cantone dei Grigioni | Legge sulle scuole medie | 2006-01-01 | 2015-08-01 ([GR 2015-023](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3046/pdf_file)) |
+| [425.000](425.000%20Legge%20concernente%20le%20scuole%20medie%20del%20Cantone%20dei%20Grigioni%20%28Legge%20sulle%20scuole%20medie%29.md) | Legge concernente le scuole medie del Cantone dei Grigioni | Legge sulle scuole medie | 2006-01-01 | 2016-01-01 ([GR 2014-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2938/pdf_file)) |
 | [425.040](425.040%20Ordinanza%20sulla%20Commissione%20di%20vigilanza%20per%20le%20scuole%20medie%20superiori.md) | Ordinanza sulla Commissione di vigilanza per le scuole medie superiori |  | 2005-03-01 | 2005-03-01 ([GR 2005-014](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1024/pdf_file)) |
 | [425.050](425.050%20Ordinanza%20sul%20liceo%20%28OLic%29.md) | Ordinanza sul liceo | OLic | 2005-03-01 | 2015-08-01 ([GR 2015-027](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3058/pdf_file)) |
 | [425.060](425.060%20Ordinanza%20sulla%20procedura%20d%27ammissione%20alle%20scuole%20medie%20%28Ordinanza%20sull%27ammissione%29.md) | Ordinanza sulla procedura d'ammissione alle scuole medie | Ordinanza sull'ammissione | 2006-03-01 | 2015-08-01 ([GR 2015-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3064/pdf_file)) |
