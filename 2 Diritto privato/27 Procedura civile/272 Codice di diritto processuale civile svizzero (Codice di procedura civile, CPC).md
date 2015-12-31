@@ -3,8 +3,8 @@ sr: "272"
 title: "Codice di diritto processuale civile svizzero del 19 dicembre 2008 (Codice di procedura civile, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20140701/it"
-version_date: "2014-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20160101/it"
+version_date: "2016-01-01"
 type: "Legge federale"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Codice di procedura civile, CPC)
 
-del 19 dicembre 2008 (Stato 1° luglio 2014)
+del 19 dicembre 2008 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -66,15 +66,17 @@ Salvo che la legge disponga altrimenti, l’organizzazione dei tribunali e delle
 - e. controversie secondo la legge del 18 marzo 1983[^art_5-2] sulla responsabilità civile in materia nucleare;
 - f. azioni giudiziali contro la Confederazione;
 - g. designazione di un controllore speciale secondo l’articolo 697b del Codice delle obbligazioni[^art_5-3] (CO);
-- h. controversie secondo la legge del 23 giugno 2006[^art_5-4] sugli investimenti collettivi e secondo la legge del 24 marzo 1995[^art_5-5] sulle borse.
+- h.[^art_5-4] controversie secondo la legge del 23 giugno 2006[^art_5-5] sugli investimenti collettivi, la legge del 24 marzo 1995[^art_5-6] sulle borse e la legge del 19 giugno 2015[^art_5-7] sull’infrastruttura finanziaria.
 
 <sup>2</sup> Questo tribunale è parimenti competente per l’emanazione di provvedimenti cautelari prima della pendenza della causa.
 
 [^art_5-1]: RS 241 
 [^art_5-2]: RS 732.44 
 [^art_5-3]: RS 220 
-[^art_5-4]: RS 951.31 
-[^art_5-5]: RS 954.1 
+[^art_5-4]: Nuovo testo giusta il n. 3 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445). 
+[^art_5-5]: RS 951.31 
+[^art_5-6]: RS 954.1 
+[^art_5-7]: RS 958.1 
 
 ### Art. 6 Tribunale commerciale <a id="art-6"></a>
 
@@ -2906,7 +2908,7 @@ La decisione sulla domanda di revisione è impugnabile mediante reclamo.
 <sup>3</sup> Il riconoscimento, la dichiarazione di esecutività e l’esecuzione di decisioni straniere sono regolati dal presente capitolo, eccetto che un trattato internazionale o la LDIP[^art_335-2] dispongano altrimenti.
 
 [^art_335-1]: RS 281.1 
-[^art_335-2]: RS 291 
+[^art_335-2]: RS 291
 
 ### Art. 336 Esecutività <a id="art-336"></a>
 
@@ -3494,9 +3496,9 @@ La validità di una proroga di foro si determina in base al diritto in vigore al
 
 <sup>4</sup> Ai procedimenti davanti al tribunale statale competente ai sensi dell’articolo 356, se già pendenti al momento dell’entrata in vigore del presente Codice, continua ad applicarsi il diritto previgente.
 
-## Capitolo 2:[^capitolo_2_109-1]
+## Capitolo 2:[^capitolo_2_111-1]
 
-[^capitolo_2_109-1]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055). 
+[^capitolo_2_111-1]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055). 
 
 ## Disposizione transitoria della modifica del 28 settembre 2012
 
@@ -3536,9 +3538,9 @@ Indipendentemente dal fatto che entri prima in vigore la legge federale del 13 g
 
 <sup>1</sup> Il diritto cantonale designa il tribunale competente a decidere, in istanza cantonale unica, nei seguenti ambiti:
 
-- e. controversie secondo la legge federale del 13 giugno 2008[^art_5-6] sulla responsabilità civile in materia nucleare;
+- e. controversie secondo la legge federale del 13 giugno 2008[^art_5-8] sulla responsabilità civile in materia nucleare;
 
-[^art_5-6]: RS 732.44; FF 2008 4673
+[^art_5-8]: RS 732.44; FF 2008 4673
 
 #### Art. 38a Danni nucleari <a id="art-38a"></a>
 
@@ -4557,9 +4559,7 @@ Lodi impugnabili ...............................................................
 
 Motivi di ricorso ........................................................................ Art. 393
 
-Rinvio per rettifica o completamento ........................................ Art. 394
-
-Decisione ................................................................................... Art. 395
+Rinvio per rettifica o completamento ........................................ Art. 394 Decisione .................................................................................... Art. 395
 
 ## Capitolo 2: Revisione
 
@@ -4605,6 +4605,6 @@ Giurisdizione arbitrale ........................................................
 
 .................................................................................................... Art. 408
 
-Data dell'entrata in vigore: 1° gennaio 2011110
+Data dell'entrata in vigore: 1° gennaio 2011112
 
-<sup>110</sup> DCF del 31 mar. 2010
+<sup>112</sup> DCF del 31 mar. 2010
