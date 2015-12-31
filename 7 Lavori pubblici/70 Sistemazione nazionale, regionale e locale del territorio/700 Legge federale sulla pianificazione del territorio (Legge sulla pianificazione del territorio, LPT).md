@@ -3,8 +3,8 @@ sr: "700"
 title: "Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT)"
 short: "LPT"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20140501/it"
-version_date: "2014-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20160101/it"
+version_date: "2016-01-01"
 type: "Legge federale"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sulla pianificazione del territorio, LPT)[^legge_sulla_pianificazione_del_territori-1]
 
-del 22 giugno 1979 (Stato 1° maggio 2014)
+del 22 giugno 1979 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -80,7 +80,8 @@ b<sup>bis</sup>.[^art_1-4] creare e conservare le premesse territoriali per le a
 a<sup>bis</sup>.[^art_3-3] adottare misure per migliorare l’uso di superfici inutilizzate o non sufficientemente utilizzate situate in zone edificabili e le possibilità di densificazione delle superfici insediative
 
 - b. preservare quanto possibile i luoghi destinati all’abitazione da immissioni nocive o moleste come l’inquinamento dell’aria, il rumore e gli scotimenti;
-- c. mantenere e costruire vie ciclabili e pedonali; d. assicurare condizioni favorevoli per l’approvvigionamento in beni e servizi;
+- c. mantenere e costruire vie ciclabili e pedonali;
+- d. assicurare condizioni favorevoli per l’approvvigionamento in beni e servizi;
 - e. inserire negli insediamenti molti spazi verdi e alberati.
 
 <sup>4</sup> Per gli edifici e gli impianti pubblici o di interesse pubblico deve essere determinata un’ubicazione appropriata. Occorre in particolare:
@@ -188,17 +189,7 @@ Contenuto del piano direttore nell’ambito degli insediamenti
 - d. le misure volte ad assicurare la conformità delle zone edificabili alle condizioni di cui all’articolo 15; e
 - e. le misure volte a rafforzare il rinnovamento degli insediamenti.
 
-<sup>2</sup> I piani direttori specificano i territori in cui occorre adottare misure particolari per garantire un rapporto equilibrato tra abitazioni primarie e secondarie.[^art_8a-2]
-
-<sup>3</sup> Le misure da adottare sono volte in particolare a:
-
-- a. limitare il numero di nuove abitazioni secondarie;
-- b. promuovere l’industria alberghiera e le abitazioni primarie a prezzi moderati;
-- c. migliorare il tasso di occupazione delle abitazioni secondarie.[^art_8a-3]
-
 [^art_8a-1]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
-[^art_8a-2]: Originario art. 8 cpv. 2. Introdotto dal n. I della LF del 17 dic. 2010, in vigore dal 1° lug. 2011 (RU 2011 2913; FF 2007 5293). 
-[^art_8a-3]: Originario art. 8 cpv. 3. Introdotto dal n. I della LF del 17 dic. 2010, in vigore dal 1° lug. 2011 (RU 2011 2913; FF 2007 5293). 
 
 ### Art. 9 Obbligatorietà e adattamento <a id="art-9"></a>
 
@@ -311,7 +302,7 @@ Edifici e impianti conformi alla zona agricola
 [^art_16a-2]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
 [^art_16a-3]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
 
-### Art. 16a<sup>bis35</sup> <a id="art-16abis"></a>
+### Art. 16a<sup>bis34</sup> <a id="art-16abis"></a>
 
 Edifici e impianti per la tenuta e l’utilizzazione di cavalli
 
@@ -723,6 +714,10 @@ Disposizioni transitorie della modifica del 15 giugno 2012
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 198085
+<sup>2</sup> e 3...24
 
-<sup>85</sup> DCF del 14 nov. 1979 
+<sup>24</sup> Originari art. 8 cpv. 2 e 3. Introdotti dal n. I della LF del 17 dic. 2010 (RU 2011 2913; FF 2007 5293). Abrogati dall’art. 24 n. 2 della LF del 20 mar. 2015 sulle abitazioni secondarie, con effetto dal 1° gen 2016 (RU 2015 5657; FF 2014 2065). 
+
+Data dell’entrata in vigore: 1° gennaio 198084
+
+<sup>84</sup> DCF del 14 nov. 1979 
