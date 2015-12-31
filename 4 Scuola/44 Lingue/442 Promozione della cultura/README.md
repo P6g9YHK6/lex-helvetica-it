@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -14,7 +14,8 @@
 | [442.121](442.121%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%E2%80%932017%20in%20favore%20dei%20musei%2C%20delle%E2%80%A6.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 20162017 in favore dei musei, delle collezioni e delle reti di terzi ai fini della salvaguardia del patrimonio culturale |  | 2016-01-01 | 2016-01-01 ([RU 2015 5591](https://fedlex.data.admin.ch/eli/oc/2015/871)) |
 | [442.122](442.122%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202012%E2%80%932015%20in%20favore%20della%20formazione%20musicale%20%282011%29.md) | Ordinanza del DFI del 29 novembre 2011 concernente il regime di promozione 20122015 in favore della formazione musicale |  | 2012-01-01 | - |
 | [442.122](442.122%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%20in%20favore%20della%20formazione%20musicale.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 2016 in favore della formazione musicale |  | 2016-01-01 | 2016-01-01 ([RU 2015 5597](https://fedlex.data.admin.ch/eli/oc/2015/872)) |
-| [442.123](442.123%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202012%E2%80%932015%20per%20i%20premi%2C%20i%20riconoscimenti%E2%80%A6.md) | Ordinanza del DFI del 29 novembre 2011 concernente il regime di promozione 20122015 per i premi, i riconoscimenti e gli acquisti |  | 2012-01-01 | 2012-01-01 ([RU 2011 6159](https://fedlex.data.admin.ch/eli/oc/2011/858)) |
+| [442.123](442.123%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202012%E2%80%932015%20per%20i%20premi%2C%20i%20riconoscimenti%E2%80%A6%20%282011%29.md) | Ordinanza del DFI del 29 novembre 2011 concernente il regime di promozione 20122015 per i premi, i riconoscimenti e gli acquisti |  | 2012-01-01 | - |
+| [442.123](442.123%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%20per%20i%20premi%2C%20i%20riconoscimenti%E2%80%A6.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 2016 per i premi, i riconoscimenti e gli acquisti |  | 2016-01-01 | 2016-01-01 ([RU 2015 5601](https://fedlex.data.admin.ch/eli/oc/2015/873)) |
 | [442.124](442.124%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202012%E2%80%932015%20in%20favore%20delle%20organizzazioni%E2%80%A6.md) | Ordinanza del DFI del 29 novembre 2011 concernente il regime di promozione 20122015 in favore delle organizzazioni di operatori culturali professionisti |  | 2012-01-01 | 2012-01-01 ([RU 2011 6163](https://fedlex.data.admin.ch/eli/oc/2011/859)) |
 | [442.125](442.125%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202012%E2%80%932015%20in%20favore%20delle%20organizzazioni%E2%80%A6.md) | Ordinanza del DFI del 29 novembre 2011 concernente il regime di promozione 20122015 in favore delle organizzazioni di operatori culturali non professionisti |  | 2012-01-01 | 2012-01-01 ([RU 2011 6167](https://fedlex.data.admin.ch/eli/oc/2011/860)) |
 | [442.126](442.126%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202012%E2%80%932015%20per%20la%20lotta%20contro%20l%27illetteratismo.md) | Ordinanza del DFI del 29 novembre 2011 concernente il regime di promozione 20122015 per la lotta contro l'illetteratismo |  | 2012-01-01 | 2012-01-01 ([RU 2011 6171](https://fedlex.data.admin.ch/eli/oc/2011/861)) |
