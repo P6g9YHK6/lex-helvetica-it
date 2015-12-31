@@ -3,8 +3,8 @@ sr: "272"
 title: "Codice di diritto processuale civile svizzero del 19 dicembre 2008 (Codice di procedura civile, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20140701/it"
-version_date: "2014-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20160101/it"
+version_date: "2016-01-01"
 type: "Legge federale"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Codice di procedura civile, CPC)
 
-del 19 dicembre 2008 (Stato 1° luglio 2014)
+del 19 dicembre 2008 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -66,15 +66,17 @@ Salvo che la legge disponga altrimenti, l’organizzazione dei tribunali e delle
 - e. controversie secondo la legge del 18 marzo 1983[^art_5-2] sulla responsabilità civile in materia nucleare;
 - f. azioni giudiziali contro la Confederazione;
 - g. designazione di un controllore speciale secondo l’articolo 697b del Codice delle obbligazioni[^art_5-3] (CO);
-- h. controversie secondo la legge del 23 giugno 2006[^art_5-4] sugli investimenti collettivi e secondo la legge del 24 marzo 1995[^art_5-5] sulle borse.
+- h.[^art_5-4] controversie secondo la legge del 23 giugno 2006[^art_5-5] sugli investimenti collettivi, la legge del 24 marzo 1995[^art_5-6] sulle borse e la legge del 19 giugno 2015[^art_5-7] sull’infrastruttura finanziaria.
 
 <sup>2</sup> Questo tribunale è parimenti competente per l’emanazione di provvedimenti cautelari prima della pendenza della causa.
 
 [^art_5-1]: RS 241 
 [^art_5-2]: RS 732.44 
 [^art_5-3]: RS 220 
-[^art_5-4]: RS 951.31 
-[^art_5-5]: RS 954.1 
+[^art_5-4]: Nuovo testo giusta il n. 3 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445). 
+[^art_5-5]: RS 951.31 
+[^art_5-6]: RS 954.1 
+[^art_5-7]: RS 958.1 
 
 ### Art. 6 Tribunale commerciale <a id="art-6"></a>
 
@@ -2588,8 +2590,8 @@ La decisione è comunicata:
 
 <sup>1</sup> La procedura sommaria è applicabile segnatamente per:
 
-- a. le decisioni previste dalla Convenzione dell’Aia del 25 ottobre 1980<sup>85</sup> sugli aspetti civili del rapimento internazionale dei minori e dalla Convenzione europea del 20 maggio 1980<sup>86</sup> sul riconoscimento e l’esecuzione delle decisioni in materia di affidamento di minori e sul ristabilimento dell’affidamento;
-- b. il versamento di un contributo speciale per bisogni straordinari e imprevisti del figlio (art. 286 cpv. 3 CC<sup>87</sup>);
+- a. le decisioni previste dalla Convenzione dell’Aia del 25 ottobre 1980<sup>87</sup> sugli aspetti civili del rapimento internazionale dei minori e dalla Convenzione europea del 20 maggio 1980<sup>88</sup> sul riconoscimento e l’esecuzione delle decisioni in materia di affidamento di minori e sul ristabilimento dell’affidamento;
+- b. il versamento di un contributo speciale per bisogni straordinari e imprevisti del figlio (art. 286 cpv. 3 CC<sup>89</sup>);
 - c. la diffida ai debitori e la prestazione di garanzie per il mantenimento del figlio, al di fuori di un processo concernente l’obbligo di mantenimento da parte dei genitori (art. 291 e 292 CC).
 
 <sup>2</sup> Sono fatte salve le disposizioni della legge federale del 21 dicembre 2007[^art_302-1] sul rapimento internazionale dei minori e sulle Convenzioni dell’Aia sulla protezione dei minori e degli adulti.
@@ -2611,11 +2613,11 @@ La decisione è comunicata:
 
 Il giudice competente per l’azione decide anche sul deposito, sul pagamento provvisorio, sul versamento dei contributi depositati e sulla restituzione dei pagamenti provvisori.
 
-<sup>85</sup> RS 0.211.230.02
+<sup>87</sup> RS 0.211.230.02
 
-<sup>86</sup> RS 0.211.230.01
+<sup>88</sup> RS 0.211.230.01
 
-<sup>87</sup> RS 210
+<sup>89</sup> RS 210
 
 ## Titolo ottavo: Procedura in materia di unione domestica registrata Capitolo 1: Pratiche della procedura sommaria 
 
@@ -2909,7 +2911,7 @@ La decisione sulla domanda di revisione è impugnabile mediante reclamo.
 <sup>3</sup> Il riconoscimento, la dichiarazione di esecutività e l’esecuzione di decisioni straniere sono regolati dal presente capitolo, eccetto che un trattato internazionale o la LDIP[^art_335-2] dispongano altrimenti.
 
 [^art_335-1]: RS 281.1 
-[^art_335-2]: RS 291 
+[^art_335-2]: RS 291
 
 ### Art. 336 Esecutività <a id="art-336"></a>
 
@@ -3497,9 +3499,9 @@ La validità di una proroga di foro si determina in base al diritto in vigore al
 
 <sup>4</sup> Ai procedimenti davanti al tribunale statale competente ai sensi dell’articolo 356, se già pendenti al momento dell’entrata in vigore del presente Codice, continua ad applicarsi il diritto previgente.
 
-## Capitolo 2:[^capitolo_2_109-1]
+## Capitolo 2:[^capitolo_2_111-1]
 
-[^capitolo_2_109-1]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055). 
+[^capitolo_2_111-1]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055). 
 
 ## Disposizione transitoria della modifica del 28 settembre 2012
 
@@ -4559,9 +4561,7 @@ Lodi impugnabili ...............................................................
 
 Motivi di ricorso ........................................................................ Art. 393
 
-Rinvio per rettifica o completamento ........................................ Art. 394
-
-Decisione ................................................................................... Art. 395
+Rinvio per rettifica o completamento ........................................ Art. 394 Decisione .................................................................................... Art. 395
 
 ## Capitolo 2: Revisione
 
