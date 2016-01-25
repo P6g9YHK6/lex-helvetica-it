@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.415.3](0.415.3%20Convenzione%20europea%20sulla%20violenza%20e%20i%20disordini%20degli%20spettatori%20durante%20le%20manifestazioni%E2%80%A6%20%281985%29.md) | Convenzione europea del 19 agosto 1985 sulla violenza e i disordini degli spettatori durante le manifestazioni sportive, segnatamente nelle partite di calcio |  | 1990-11-01 | 2012-01-25 ([RU 2012 625](https://fedlex.data.admin.ch/eli/oc/2012/95)) |
+| [0.415.3](0.415.3%20Convenzione%20europea%20sulla%20violenza%20e%20i%20disordini%20degli%20spettatori%20durante%20le%20manifestazioni%E2%80%A6%20%281985%29.md) | Convenzione europea del 19 agosto 1985 sulla violenza e i disordini degli spettatori durante le manifestazioni sportive, segnatamente nelle partite di calcio |  | 1990-11-01 | 2016-01-26 ([RU 2016 497](https://fedlex.data.admin.ch/eli/oc/2016/85)) |
 | [0.415.951.41](0.415.951.41%20Accordo%20con%20il%20Principato%20del%20Liechtenstein%20sulla%20collaborazione%20nel%20settore%20di%20Giovent%C3%B9%E2%80%A6%20%28con%20All.%29.md) | Accordo dell'8 aprile 1981 tra la Confederazione Svizzera e il Principato del Liechtenstein sulla collaborazione nel settore di Gioventù e Sport (con All.) |  | 1982-02-08 | 2015-02-13 ([RU 1982 442](https://fedlex.data.admin.ch/eli/oc/1982/442_442_442)) |
