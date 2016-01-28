@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 215](https://img.shields.io/badge/Atti-215-A3261F)
+![Atti: 216](https://img.shields.io/badge/Atti-216-A3261F)
 
 ## Settori
 
@@ -74,6 +74,7 @@
 | [0.142.112.457](0.142.112.457%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Cile%20relativo%20allo%20scambio%20di%20tirocinanti%20%282008%29.md) | Accordo del 22 dicembre 2008 tra il Consiglio federale svizzero e il Governo della Repubblica del Cile relativo allo scambio di tirocinanti |  | 2010-12-18 | 2010-12-18 ([RU 2010 5907](https://fedlex.data.admin.ch/eli/oc/2010/844)) |
 | [0.142.112.491](0.142.112.491%20Trattato%20di%20amicizia%20con%20la%20Repubblica%20della%20Cina%20%281918%29.md) | Trattato di amicizia del 13 giugno 1918 fra la Svizzera e la Repubblica della Cina |  | 1919-10-08 | 1919-10-08 ([RU 37 73](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
 | [0.142.112.491.1](0.142.112.491.1%20Scambio%20di%20note%20concernente%20la%20rinuncia%20ai%20diritti%20di%20extraterritorialit%C3%A0%20in%20Cina%20%281946%29.md) | Scambio di note del 13 marzo 1946 concernente la rinuncia ai diritti di extraterritorialità in Cina |  | 1946-03-13 | 1946-03-13 ([RU 62 445](https://fedlex.data.admin.ch/eli/oc/62/423_423_445)) |
+| [0.142.112.492](0.142.112.492%20Accordo%20con%20il%20Governo%20della%20Repubblica%20popolare%20cinese%20sulla%20soppressione%20reciproca%E2%80%A6%20%282015%29.md) | Accordo dell' 11 dicembre 2015 tra il Consiglio federale svizzero e il Governo della Repubblica popolare cinese sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico |  | 2016-01-29 | 2016-01-29 ([RU 2016 359](https://fedlex.data.admin.ch/eli/oc/2016/50)) |
 | [0.142.112.631](0.142.112.631%20Trattato%20d%27amicizia%2C%20di%20domicilio%20e%20di%20commercio%20con%20la%20Colombia%20%281908%29.md) | Trattato d'amicizia, di domicilio e di commercio del 14 marzo 1908 tra la Svizzera e la Colombia |  | 1909-10-02 | 1909-10-02 ([RU 25 563](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
 | [0.142.112.681](0.142.112.681%20Accordo%20tra%20la%20Confederazione%20Svizzera%2C%20da%20una%20parte%2C%20e%20la%20Comunit%C3%A0%20europea%20ed%20i%20suoi%20Stati%E2%80%A6%20%28ALC%29.md) | Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall'altra, sulla libera circolazione delle persone (con allegati, protocolli e atto finale) | ALC | 2002-06-01 | 2015-06-08 ([RU 2015 2497](https://fedlex.data.admin.ch/eli/oc/2015/469)) |
 | [0.142.112.681.1](0.142.112.681.1%20Protocollo%20all%27Accordo%20tra%20la%20Confederazione%20Svizzera%2C%20da%20una%20parte%E2%80%A6%20%28con%20all.%20e%20dichiarazioni%29.md) | Protocollo del 27 maggio 2008 all'Accordo tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall'altra, sulla libera circolazione delle persone, relativo alla partecipazione, in qualità di parti contraenti, della Repubblica di Bulgaria e della Romania, successivamente alla loro adesione all'Unione europea (con all. e dichiarazioni) |  | 2009-06-01 | 2012-08-21 ([RU 2012 4479](https://fedlex.data.admin.ch/eli/oc/2012/523)) |
