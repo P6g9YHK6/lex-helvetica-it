@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
+![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
 
 ## Atti
 
@@ -23,6 +23,7 @@
 | [451.41](451.41%20Decreto%20federale%20che%20approva%20due%20convenzioni%20dell%27UNESCO%20in%20materia%20di%20protezione%20del%20patrimonio%E2%80%A6.md) | Decreto federale del 19 giugno 1975 che approva due convenzioni dell'UNESCO in materia di protezione del patrimonio culturale e naturale e di conservazione delle zone umide |  | 1975-06-19 | 1975-06-19 ([RU 1975 2221](https://fedlex.data.admin.ch/eli/oc/1975/2221_2221_2221)) |
 | [451.46](451.46%20Decreto%20federale%20di%2014%20dicembre%201994%20relativo%20alla%20Convenzione%20sulla%20conservazione%20delle%20specie%E2%80%A6.md) | Decreto federale di 14 dicembre 1994 relativo alla Convenzione sulla conservazione delle specie migratrici della fauna selvatica |  | 1995-07-01 | 1995-07-01 ([RU 1996 2353](https://fedlex.data.admin.ch/eli/oc/1996/2353_2353_2353)) |
 | [451.51](451.51%20Decreto%20federale%20che%20accorda%20un%20aiuto%20finanziario%20per%20la%20conservazione%20e%20la%20tutela%20dei%20paesaggi%E2%80%A6.md) | Decreto federale che accorda un aiuto finanziario per la conservazione e la tutela dei paesaggi rurali tradizionali |  | 1991-08-01 | 2011-08-01 ([RU 2010 4999](https://fedlex.data.admin.ch/eli/oc/2010/706)) |
+| [451.61](451.61%20Ordinanza%20sull%27accesso%20alle%20risorse%20genetiche%20e%20la%20giusta%20ed%20equa%E2%80%A6%20%28Ordinanza%20di%20Nagoya%2C%20ONag%29.md) | Ordinanza dell' 11 dicembre 2015 sull'accesso alle risorse genetiche e la giusta ed equa condivisione dei benefici derivanti dalla loro utilizzazione (Ordinanza di Nagoya, ONag) | ONag | 2016-02-01 | 2016-02-01 ([RU 2016 277](https://fedlex.data.admin.ch/eli/oc/2016/39)) |
 | [453](453%20Legge%20federale%20sulla%20circolazione%20delle%20specie%20di%20fauna%20e%20di%20flora%20protette%20%28LF-CITES%29.md) | Legge federale del 16 marzo 2012 sulla circolazione delle specie di fauna e di flora protette (LF-CITES) | LF-CITES | 2013-10-01 | 2013-10-01 ([RU 2013 3095](https://fedlex.data.admin.ch/eli/oc/2013/600)) |
 | [453.0](453.0%20Ordinanza%20sulla%20circolazione%20delle%20specie%20di%20fauna%20e%20di%20flora%20protette%20%28O-CITES%29.md) | Ordinanza del 4 settembre 2013 sulla circolazione delle specie di fauna e di flora protette (O-CITES) | O-CITES | 2013-10-01 | 2013-10-01 ([RU 2013 3111](https://fedlex.data.admin.ch/eli/oc/2013/601)) |
 | [453.1](453.1%20Ordinanza%20del%20DFI%20sui%20controlli%20della%20circolazione%20delle%20specie%E2%80%A6%20%28Ordinanza%20sui%20controlli%20CITES%29.md) | Ordinanza del DFI del 4 settembre 2013 sui controlli della circolazione delle specie di fauna e di flora protette (Ordinanza sui controlli CITES) |  | 2013-10-01 | 2015-07-01 ([RU 2015 1891](https://fedlex.data.admin.ch/eli/oc/2015/363)) |
