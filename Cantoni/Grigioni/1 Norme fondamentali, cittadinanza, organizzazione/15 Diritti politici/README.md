@@ -8,6 +8,6 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [150.100](150.100%20Legge%20sui%20diritti%20politici%20nel%20Cantone%20dei%20Grigioni%20%28LDPC%29.md) | Legge sui diritti politici nel Cantone dei Grigioni | LDPC | 2006-01-01 | 2016-01-01 ([GR 2015-005](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2992/pdf_file)) |
+| [150.100](150.100%20Legge%20sui%20diritti%20politici%20nel%20Cantone%20dei%20Grigioni%20%28LDPC%29.md) | Legge sui diritti politici nel Cantone dei Grigioni | LDPC | 2006-01-01 | 2016-02-01 ([GR 2016-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3151/pdf_file)) |
 | [150.200](150.200%20Ordinanza%20sui%20diritti%20politici%20nel%20Cantone%20dei%20Grigioni%20%28ODPC%29.md) | Ordinanza sui diritti politici nel Cantone dei Grigioni | ODPC | 2006-01-01 | 2016-01-01 ([GR 2015-019](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3034/pdf_file)) |
 | [150.300](150.300%20Ordinanza%20sull%27elezione%20dei%20consiglieri%20nazionali.md) | Ordinanza sull'elezione dei consiglieri nazionali |  | 1994-11-15 | 2015-01-01 ([GR 2014-041](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2968/pdf_file)) |
