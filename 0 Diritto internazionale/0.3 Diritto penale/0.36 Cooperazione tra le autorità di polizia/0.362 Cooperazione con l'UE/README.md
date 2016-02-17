@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 71](https://img.shields.io/badge/Atti-71-A3261F)
+![Atti: 72](https://img.shields.io/badge/Atti-72-A3261F)
 
 ## Atti
 
@@ -79,3 +79,4 @@
 | [0.362.380.062](0.362.380.062%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 7 novembre 2013 tra la Svizzera e l'Unione europea concernente il recepimento del Regolamento (UE) n. 1053/2013 che istituisce un meccanismo di valutazione e di controllo per verificare l'applicazione dell'acquis di Schengen (Sviluppo dell'acquis di Schengen) |  | 2015-01-20 | 2015-01-20 ([RU 2015 339](https://fedlex.data.admin.ch/eli/oc/2015/42)) |
 | [0.362.380.063](0.362.380.063%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 21 novembre 2013 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) n. 1051/2013 che modifica il codice frontiere Schengen al fine di introdurre norme comuni sul ripristino temporaneo del controllo di frontiera alle frontiere interne (Sviluppo dell'acquis di Schengen) |  | 2015-02-17 | 2015-02-17 ([RU 2015 685](https://fedlex.data.admin.ch/eli/oc/2015/114)) |
 | [0.362.380.064](0.362.380.064%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note dell'11 dicembre 2013 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) n. 1052/2013 che istituisce il sistema europeo di sorveglianza delle frontiere (EUROSUR) (Sviluppo dell'acquis di Schengen) |  | 2015-07-23 | 2015-07-23 ([RU 2015 2639](https://fedlex.data.admin.ch/eli/oc/2015/499)) |
+| [0.362.380.065](0.362.380.065%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 18 febbraio 2016 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2016/93 relativo all'abrogazione di alcuni atti dell'acquis di Schengen (Sviluppo dell'acquis di Schengen) |  | 2016-02-18 | 2016-02-18 ([RU 2016 731](https://fedlex.data.admin.ch/eli/oc/2016/138)) |
