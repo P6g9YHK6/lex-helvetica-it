@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 41](https://img.shields.io/badge/Atti-41-A3261F)
+![Atti: 42](https://img.shields.io/badge/Atti-42-A3261F)
 
 ## Atti
 
@@ -25,6 +25,7 @@
 | [832.107.22](832.107.22%20Ordinanza%20dell%27UFSP%20sull%27importo%20del%20supplemento%20di%20premio%20annuo%20per%20il%202015%20%282014%29.md) | Ordinanza dell'UFSP del 12 settembre 2014 sull'importo del supplemento di premio annuo per il 2015 |  | 2015-01-01 | 2015-01-01 ([RU 2014 3187](https://fedlex.data.admin.ch/eli/oc/2014/539)) |
 | [832.107.22](832.107.22%20Ordinanza%20dell%27UFSP%20sull%27importo%20del%20supplemento%20di%20premio%20per%20il%202016.md) | Ordinanza dell'UFSP del 25 agosto 2015 sull'importo del supplemento di premio per il 2016 |  | 2016-01-01 | 2016-01-01 ([RU 2015 2951](https://fedlex.data.admin.ch/eli/oc/2015/559)) |
 | [832.107.23](832.107.23%20Ordinanza%20dell%27UFSP%20sull%27importo%20della%20riduzione%20di%20premio%20annua%20per%20il%202015.md) | Ordinanza dell'UFSP del 26 febbraio 2015 sull'importo della riduzione di premio annua per il 2015 |  | 2015-02-26 | 2015-02-26 ([RU 2015 719](https://fedlex.data.admin.ch/eli/oc/2015/121)) |
+| [832.107.23](832.107.23%20Ordinanza%20dell%27UFSP%20sull%27importo%20della%20riduzione%20di%20premio%20per%20il%202016.md) | Ordinanza dell'UFSP del 18 febbraio 2016 sull'importo della riduzione di premio per il 2016 |  | 2016-02-29 | 2016-02-29 ([RU 2016 607](https://fedlex.data.admin.ch/eli/oc/2016/113)) |
 | [832.107.24](832.107.24%20Ordinanza%20dell%27UFSP%20sull%27importo%20del%20rimborso%20dei%20premi%20annuo%20per%20il%202015.md) | Ordinanza dell'UFSP del 26 febbraio 2015 sull'importo del rimborso dei premi annuo per il 2015 |  | 2015-02-26 | 2015-02-26 ([RU 2015 721](https://fedlex.data.admin.ch/eli/oc/2015/122)) |
 | [832.112.1](832.112.1%20Ordinanza%20sulla%20compensazione%20dei%20rischi%20nell%27assicurazione%20malattie%20%28OCoR%29%20%281995%29.md) | Ordinanza del 12 aprile 1995 sulla compensazione dei rischi nell'assicurazione malattie (OCoR) | OCoR | 1996-01-01 | 2015-01-01 ([RU 2014 3481](https://fedlex.data.admin.ch/eli/oc/2014/606)) |
 | [832.112.31](832.112.31%20Ordinanza%20del%20DFI%20sulle%20prestazioni%20dell%27assicurazione%20obbligatoria%E2%80%A6%20%28Ordinanza%20sulle%20prestazioni%2C%20OPre%29.md) | Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre) | OPre | 1996-01-01 | 2016-01-01 ([RU 2015 5125](https://fedlex.data.admin.ch/eli/oc/2015/837)) |
