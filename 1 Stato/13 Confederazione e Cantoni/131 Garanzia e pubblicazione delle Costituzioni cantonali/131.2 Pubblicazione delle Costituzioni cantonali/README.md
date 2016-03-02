@@ -23,7 +23,7 @@
 | [131.222.2](131.222.2%20Costituzione%20del%20Cantone%20di%20Basilea%20Campagna.md) | Costituzione del Cantone di Basilea Campagna, del 17 maggio 1984 |  | 1987-01-01 | 2015-03-11 |
 | [131.223](131.223%20Costituzione%20del%20Cantone%20di%20Sciaffusa.md) | Costituzione del Cantone di Sciaffusa, del 17 giugno 2002 |  | 2003-01-01 | 2011-03-02 |
 | [131.224.1](131.224.1%20Costituzione%20del%20Cantone%20di%20Appenzello%20Esterno.md) | Costituzione del Cantone di Appenzello Esterno, del 30 aprile 1995 |  | 1996-05-01 | 2015-03-11 |
-| [131.224.2](131.224.2%20Costituzione%20del%20Cantone%20di%20Appenzello%20Interno.md) | Costituzione del Cantone di Appenzello Interno, del 24 novembre 1872 |  | 1873-04-27 | 2015-03-11 |
+| [131.224.2](131.224.2%20Costituzione%20del%20Cantone%20di%20Appenzello%20Interno.md) | Costituzione del Cantone di Appenzello Interno, del 24 novembre 1872 |  | 1873-04-27 | 2016-03-03 |
 | [131.225](131.225%20Costituzione%20del%20Cantone%20di%20San%20Gallo.md) | Costituzione del Cantone di San Gallo, del 10 giugno 2001 |  | 2003-01-01 | 2010-06-08 |
 | [131.226](131.226%20Costituzione%20del%20Cantone%20dei%20Grigioni.md) | Costituzione del Cantone dei Grigioni, del 14 settembre 2003 |  | 2004-01-01 | 2014-09-24 |
 | [131.227](131.227%20Costituzione%20del%20Cantone%20di%20Argovia.md) | Costituzione del Cantone di Argovia, del 25 giugno 1980 |  | 1982-01-01 | 2013-09-23 |
