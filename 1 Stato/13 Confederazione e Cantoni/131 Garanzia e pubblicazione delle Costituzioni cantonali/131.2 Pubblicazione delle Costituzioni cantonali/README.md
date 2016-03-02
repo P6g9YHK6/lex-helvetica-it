@@ -12,7 +12,7 @@
 | [131.212](131.212%20Costituzione%20del%20Cantone%20di%20Berna%20%28CostC%29.md) | Costituzione del Cantone di Berna, del 6 giugno 1993 (CostC) | CostC | 1995-01-01 | 2015-03-11 |
 | [131.213](131.213%20Costituzione%20del%20Cantone%20di%20Lucerna.md) | Costituzione del Cantone di Lucerna, del 17 giugno 2007 |  | 2008-01-01 | 2016-03-03 |
 | [131.214](131.214%20Costituzione%20del%20Cantone%20di%20Uri.md) | Costituzione del Cantone di Uri, del 28 ottobre 1984 |  | 1985-01-01 | 2015-03-11 |
-| [131.215](131.215%20Costituzione%20del%20Cantone%20di%20Svitto.md) | Costituzione del Cantone di Svitto, del 24 novembre 2010 |  | 2013-01-01 | 2013-01-01 ([fga/2012/1262](https://fedlex.data.admin.ch/eli/fga/2012/1262)) |
+| [131.215](131.215%20Costituzione%20del%20Cantone%20di%20Svitto.md) | Costituzione del Cantone di Svitto, del 24 novembre 2010 |  | 2013-01-01 | 2016-03-03 |
 | [131.216.1](131.216.1%20Costituzione%20del%20Cantone%20di%20Obvaldo.md) | Costituzione del Cantone di Obvaldo, del 19 maggio 1968 |  | 1969-04-27 | 2011-09-29 |
 | [131.216.2](131.216.2%20Costituzione%20del%20Cantone%20di%20Nidvaldo.md) | Costituzione del Cantone di Nidvaldo, del 10 ottobre 1965 |  | 1965-10-10 | 2011-03-02 |
 | [131.217](131.217%20Costituzione%20del%20Cantone%20di%20Glarona.md) | Costituzione del Cantone di Glarona, del 1<sup>o</sup> maggio 1988 |  | 1988-05-01 | 2016-03-03 |
