@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 216](https://img.shields.io/badge/Atti-216-A3261F)
+![Atti: 217](https://img.shields.io/badge/Atti-217-A3261F)
 
 ## Settori
 
@@ -179,6 +179,7 @@
 | [0.142.116.364](0.142.116.364%20Scambio%20di%20note%20con%20i%20Paesi%20Bassi%20relativo%20al%20permesso%20di%20domicilio%20accordato%20ai%20cittadini%E2%80%A6%20%281935%29.md) | Scambio di note del 16 febbraio 1935 tra la Svizzera e i Paesi Bassi relativo al permesso di domicilio accordato ai cittadini di due Stati con cinque anni di residenza regolare e ininterrotta sul territorio dell'altro Stato |  | 1935-02-16 | 1935-02-16 ([RU 1983 1086](https://fedlex.data.admin.ch/eli/oc/1983/1086_1086_1086)) |
 | [0.142.116.367](0.142.116.367%20Accordo%20con%20i%20Paesi%20Bassi%20sullo%20scambio%20di%20stagisti%20%281952%29.md) | Accordo del 20 novembre 1952 tra la Svizzera e i Paesi Bassi sullo scambio di stagisti |  | 1952-11-20 | 1952-11-20 ([RU 1985 1248](https://fedlex.data.admin.ch/eli/oc/1985/1248_1248_1248)) |
 | [0.142.116.369](0.142.116.369%20Convenzione%20con%20i%20Paesi%20Bassi%20concernente%20la%20riammissione%20reciproca%20dei%20cittadini%20dei%20due%20Stati%20%281910%29.md) | Convenzione del 7 maggio 1910 fra la Svizzera e i Paesi Bassi concernente la riammissione reciproca dei cittadini dei due Stati |  | 1912-01-03 | 1912-01-03 ([RU 28 35](https://fedlex.data.admin.ch/eli/oc/28/35_38_35)) |
+| [0.142.116.412](0.142.116.412%20Accordo%20con%20la%20Repubblica%20del%20Per%C3%B9%20sulla%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%E2%80%A6%20%282015%29.md) | Accordo del 14 dicembre 2015 tra la Confederazione Svizzera e la Repubblica del Perù sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico, speciale o di servizio |  | 2016-03-30 | 2016-03-30 ([RU 2016 983](https://fedlex.data.admin.ch/eli/oc/2016/174)) |
 | [0.142.116.451](0.142.116.451%20Trattato%20d%27amicizia%20con%20la%20Repubblica%20delle%20Filippine%20%28con%20Protocollo%20finale%29.md) | Trattato d'amicizia del 30 agosto 1956 tra la Confederazione Svizzera e la Repubblica delle Filippine (con Protocollo finale) |  | 1957-12-09 | 1957-12-09 ([RU 1958 37](https://fedlex.data.admin.ch/eli/oc/1958/33_33_37)) |
 | [0.142.116.457](0.142.116.457%20Accordo%20con%20il%20Governo%20della%20Repubblica%20delle%20Filippine%20relativo%20allo%20scambio%20di%20tirocinanti%20%282002%29.md) | Accordo del 9 luglio 2002 tra il Consiglio federale svizzero e il Governo della Repubblica delle Filippine relativo allo scambio di tirocinanti |  | 2003-06-10 | 2003-06-10 ([RU 2003 3775](https://fedlex.data.admin.ch/eli/oc/2003/541)) |
 | [0.142.116.459](0.142.116.459%20Accordo%20con%20la%20Repubblica%20delle%20Filippine%20sulla%20riammissione%20di%20persone%20senza%20dimora%20autorizzata%20%282002%29.md) | Accordo del 9 luglio 2002 tra la Confederazione Svizzera e la Repubblica delle Filippine sulla riammissione di persone senza dimora autorizzata |  | 2003-02-25 | 2003-02-25 ([RU 2003 1172](https://fedlex.data.admin.ch/eli/oc/2003/200)) |
