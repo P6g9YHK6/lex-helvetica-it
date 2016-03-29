@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 53](https://img.shields.io/badge/Atti-53-A3261F)
+![Atti: 54](https://img.shields.io/badge/Atti-54-A3261F)
 
 ## Atti
 
@@ -38,6 +38,7 @@
 | [672.934.50](672.934.50%20Decreto%20federale%20che%20completa%20la%20Convenzione%20con%20la%20Finlandia%20per%20evitare%20le%20doppie%20imposizioni.md) | Decreto federale del 23 dicembre 2011 che completa la Convenzione tra la Svizzera e la Finlandia per evitare le doppie imposizioni |  | 2013-02-03 | 2013-02-03 ([RU 2013 341](https://fedlex.data.admin.ch/eli/oc/2013/59)) |
 | [672.934.51](672.934.51%20Ordinanza%20concernente%20la%20convenzione%20svizzero-finlandese%20di%20doppia%20imposizione.md) | Ordinanza del 23 agosto 2006 concernente la convenzione svizzero-finlandese di doppia imposizione |  | 2007-01-01 | 2007-01-01 ([RU 2006 3931](https://fedlex.data.admin.ch/eli/oc/2006/590)) |
 | [672.934.9](672.934.9%20Decreto%20federale%20che%20approva%20un%20nuovo%20Accordo%20aggiuntivo%20alla%20Convenzione%20con%20la%20Francia%20per%20evitare%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un nuovo Accordo aggiuntivo alla Convenzione tra la Svizzera e la Francia per evitare la doppia imposizione |  | 2010-11-04 | 2010-11-04 ([RU 2010 5681](https://fedlex.data.admin.ch/eli/oc/2010/804)) |
+| [672.934.90](672.934.90%20Decreto%20federale%20che%20completa%20la%20Convenzione%20con%20la%20Francia%20per%20evitare%20la%20doppia%20imposizione.md) | Decreto federale del 23 dicembre 2011 che completa la Convenzione tra la Svizzera e la Francia per evitare la doppia imposizione |  | 2016-03-30 | 2016-03-30 ([RU 2016 1193](https://fedlex.data.admin.ch/eli/oc/2016/227)) |
 | [672.936.7](672.936.7%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20il%20Regno%20Unito%20della%20Gran%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un Protocollo che modifica la Convenzione tra la Svizzera e il Regno Unito della Gran Bretagna e dell'Irlanda del Nord per evitare le doppie imposizioni |  | 2010-12-15 | 2010-12-15 ([RU 2011 51](https://fedlex.data.admin.ch/eli/oc/2011/11)) |
 | [672.936.71](672.936.71%20Ordinanza%20concernente%20la%20Convenzione%20svizzero-britannica%20di%20doppia%20imposizione.md) | Ordinanza del 15 ottobre 2008 concernente la Convenzione svizzero-britannica di doppia imposizione |  | 2008-12-22 | 2008-12-22 ([RU 2009 831](https://fedlex.data.admin.ch/eli/oc/2009/137)) |
 | [672.937.2](672.937.2%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20la%20Grecia%20per%20evitare%E2%80%A6.md) | Decreto federale del 17 giugno 2011 che approva un Protocollo che modifica la Convenzione tra la Svizzera e la Grecia per evitare le doppie imposizioni |  | 2011-12-27 | 2011-12-27 ([RU 2012 635](https://fedlex.data.admin.ch/eli/oc/2012/97)) |
