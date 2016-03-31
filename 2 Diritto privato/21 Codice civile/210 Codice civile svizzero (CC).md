@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20160101/it"
-version_date: "2016-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20160401/it"
+version_date: "2016-04-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 1° gennaio 2016)
+del 10 dicembre 1907 (Stato 1° aprile 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -388,7 +388,7 @@ Il domicilio dei maggiorenni sotto curatela generale è nella sede dell’autori
 
 ###### Art. 28*h*[^art_28h-1] <a id="art-28h"></a>
 
-<sup>1</sup> Il testo della risposta deve limitarsi concisamente all’oggetto <br>dell’esposizione di fatti contestata.
+<sup>1</sup> Il testo della risposta deve limitarsi concisamente all’oggetto dell’esposizione di fatti contestata.
 
 <sup>2</sup> La risposta può essere rifiutata se è manifestamente inesatta o contraria alla legge o ai buoni costumi.
 
@@ -1266,24 +1266,24 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 
 <sup>5</sup> I beneficiari possono esigere giudizialmente prestazioni della fondazione, se hanno pagato contributi oppure se un tale diritto è loro conferito nell’ordinamento della medesima.
 
-<sup>6</sup> Per le fondazioni di previdenza a favore del personale che operano nel campo della previdenza professionale per la vecchiaia, i superstiti e l’invalidità vigono inoltre le seguenti disposizioni della legge federale del 25 giugno 1982[^art_89a-5] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità concernenti:
+<sup>6</sup> Per le fondazioni di previdenza a favore del personale che operano nel campo della previdenza professionale per la vecchiaia, i superstiti e l’invalidità e soggiacciono alla legge del 17 dicembre 1993[^art_89a-5] sul libero passaggio (LFLP) si applicano inoltre le seguenti disposizioni della legge federale del 25 giugno 1982[^art_89a-6] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP) concernenti:[^art_89a-7]
 
-- 1. [^art_89a-6] la definizione e i principi della previdenza professionale e del salario o reddito assicurabile (art. 1, 33*a* e 33*b*),
-- 2. gli acquisti supplementari per il prelievo anticipato della prestazione di vecchiaia (art. 13*a* cpv. 8[^art_89a-7]),
+- 1. [^art_89a-8] la definizione e i principi della previdenza professionale e del salario o reddito assicurabile (art. 1, 33*a* e 33*b*),
+- 2. [^art_89a-9] l’assoggettamento delle persone all’AVS (art. 5 cpv. 1);
 - 3. i beneficiari di prestazioni per i superstiti (art. 20*a*),
-- 3*a*. [^art_89a-8] la proroga provvisoria del rapporto di assicurazione e il mantenimento del diritto alle prestazioni in caso di riduzione o soppressione della rendita dell’assicurazione per l’invalidità (art. 26*a*),
-- 4. [^art_89a-9] l’adeguamento delle prestazioni regolamentari all’evoluzione dei prezzi (art. 36 cpv. 2–4),
+- 3*a*. [^art_89a-10] la proroga provvisoria del rapporto di assicurazione e il mantenimento del diritto alle prestazioni in caso di riduzione o soppressione della rendita dell’assicurazione per l’invalidità (art. 26*a*),
+- 4. [^art_89a-11] l’adeguamento delle prestazioni regolamentari all’evoluzione dei prezzi (art. 36 cpv. 2–4),
 - 5. la prescrizione dei diritti e la conservazione di documenti (art. 41),
-- 5*a*. [^art_89a-10] l’utilizzazione, il trattamento e la comunicazione del numero d’assicurato dell’assicurazione vecchiaia e superstiti (art. 48 cpv. 4, 85*a* lett. f e 86*a* cpv. 2 lett. bbis),
+- 5*a*. [^art_89a-12] l’utilizzazione, il trattamento e la comunicazione del numero d’assicurato dell’assicurazione vecchiaia e superstiti (art. 48 cpv. 4, 85*a* lett. f e 86*a* cpv. 2 lett. bbis),
 - 6. la responsabilità (art. 52),
-- 7. [^art_89a-11] l’abilitazione e i compiti degli organi di controllo (art. 52*a*–52*e*),
-- 8. [^art_89a-12] l’integrità e la lealtà dei responsabili, i negozi giuridici con persone vicine e i conflitti d’interesse (art. 51*b*, 51*c* e 53*a*),
+- 7. [^art_89a-13] l’abilitazione e i compiti degli organi di controllo (art. 52*a*–52*e*),
+- 8. [^art_89a-14] l’integrità e la lealtà dei responsabili, i negozi giuridici con persone vicine e i conflitti d’interesse (art. 51*b*, 51*c* e 53*a*),
 - 9. la liquidazione parziale o totale (art. 53*b*–53*d*),
-- 10. [^art_89a-13] lo scioglimento dei contratti (art. 53*e* e 53*f*),
+- 10. [^art_89a-15] lo scioglimento dei contratti (art. 53*e* e 53*f*),
 - 11. il fondo di garanzia (art. 56 cpv. 1 lett. c e cpv. 2–5, 56*a*, 57 e 59),
-- 12. [^art_89a-14] la vigilanza e l’alta vigilanza (art. 61–62*a* e 64–64*c*),
-- 13. [^art_89a-15] ...
-- 14. [^art_89a-16] la sicurezza finanziaria (art. 65 cpv. 1, 3 e 4, 66 cpv. 4, 67 e 72*a*–72*g*),
+- 12. [^art_89a-16] la vigilanza e l’alta vigilanza (art. 61–62*a* e 64–64*c*),
+- 13. [^art_89a-17] ...
+- 14. [^art_89a-18] la sicurezza finanziaria (art. 65 cpv. 1, 3 e 4, 66 cpv. 4, 67 e 72*a*–72*g*),
 - 15. la trasparenza (art. 65*a*),
 - 16. le riserve (art. 65*b*),
 - 17. i contratti assicurativi tra istituti di previdenza e istituti d’assicurazione (art. 68 cpv. 3 e 4),
@@ -1292,25 +1292,48 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 - 20. le disposizioni penali (art. 75–79),
 - 21. il riscatto (art. 79*b*),
 - 22. il salario assicurabile e il reddito assicurabile (art. 79*c*),
-- 23. l’informazione degli assicurati (art. 86*b*).[^art_89a-17]
+- 23. l’informazione degli assicurati (art. 86*b*).[^art_89a-19]
+
+<sup>7</sup> Per le fondazioni di previdenza a favore del personale che operano nel campo della previdenza professionale per la vecchiaia, i superstiti e l’invalidità, ma non soggiacciono alla LFLP, come i cosiddetti fondi padronali di previdenza con prestazioni discrezionali e le fondazioni di finanziamento, si applicano soltanto le seguenti disposizioni della LPP concernenti:
+
+- 1. l’assoggettamento delle persone all’AVS (art. 5 cpv. 1);
+- 2. l’utilizzazione, il trattamento e la comunicazione del numero d’assicurato dell’AVS (art. 48 cpv. 4, 85*a* lett. f e 86*a* cpv. 2 lett. bbis);
+- 3. la responsabilità (art. 52);
+- 4. l’abilitazione e i compiti dell’ufficio di revisione (art. 52*a*, 52*b* e 52*c* cpv. 1 lett. a–d e g, 2 e 3);
+- 5. l’integrità e le lealtà dei responsabili, i negozi giuridici con persone vicine e i conflitti d’interesse (art. 51*b*, 51*c* e 53*a*);
+- 6. la liquidazione totale (art. 53*c*);
+- 7. la vigilanza e l’alta vigilanza (art. 61–62*a* e 64–64*b*);
+- 8. il contenzioso (art. 73 e 74);
+- 9. le disposizioni penali (art. 75–79);
+- 10. il trattamento fiscale (art. 80, 81 cpv. 1 e 83).[^art_89a-20]
+
+<sup>8</sup> Per le fondazioni di previdenza a favore del personale di cui al capoverso 7 si applicano inoltre le disposizioni seguenti:
+
+- 1. esse amministrano il loro patrimonio in modo da garantire la sicurezza degli investimenti, la loro sufficiente redditività e le liquidità necessarie all’adempimento dei propri compiti;
+- 2. l’autorità di vigilanza decide, su richiesta del consiglio di fondazione, in merito a fatti concernenti la liquidazione parziale di fondi padronali di previdenza con prestazioni discrezionali;
+- 3. esse tengono conto, per analogia, dei principi della parità di trattamento e di adeguatezza.[^art_89a-21]
 
 [^art_89a-1]: Introdotto dal n. II della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393). Fino all’entrata della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione) il 1° gen. 2013 (RU 2011 725): art. 89<sup>bis</sup>.
 [^art_89a-2]: RS 220
 [^art_89a-3]: Nuovo testo giusta il n. II art. 2 n. 1 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
 [^art_89a-4]: Abrogato dal n. III della LF del 21 giu. 1996, con effetto dal 1° gen. 1997 (RU 1996 3067; FF 1996 I 493 509).
-[^art_89a-5]: RS 831.40
-[^art_89a-6]: Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Misure per agevolare la partecipazione al mercato del lavoro dei lavoratori anziani), in vigore dal 1° gen. 2011 (RU 2010 4427; FF 2007 5199).
-[^art_89a-7]: L’art. 13*a* è privo d’oggetto in seguito al rigetto dell’ 11a revisione dell’AVS del 3 ott. 2003 (FF 2004 3529).
-[^art_89a-8]: Introdotta dal n. 2 dell’all. alla LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^art_89a-9]: Nuovo testo giusta il n. 1 dell’all. alla LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
-[^art_89a-10]: Introdotto dal n.1 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^art_89a-11]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^art_89a-12]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^art_89a-13]: Nuovo testo giusta il n. II della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803; FF 2005 5283 5295).
+[^art_89a-5]: RS 831.42
+[^art_89a-6]: RS 831.40
+[^art_89a-7]: Nuovo testo giusta il n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
+[^art_89a-8]: Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Misure per agevolare la partecipazione al mercato del lavoro dei lavoratori anziani), in vigore dal 1° gen. 2011 (RU 2010 4427; FF 2007 5199).
+[^art_89a-9]: Nuovo testo giusta il n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
+[^art_89a-10]: Introdotta dal n. 2 dell’all. alla LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^art_89a-11]: Nuovo testo giusta il n. 1 dell’all. alla LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
+[^art_89a-12]: Introdotto dal n.1 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^art_89a-13]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
 [^art_89a-14]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^art_89a-15]: Abrogato dal n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^art_89a-16]: Nuovo testo giusta il n. II 1 della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
-[^art_89a-17]: Introdotto dal n. I dell’all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RU 1983 797; FF 1976 I 113). Nuovo testo giusta il n.1 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP); n. 6, 7, 10 a 12, 14 (ad eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13, 14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006 (RU 2004 1677; FF 2000 2431).
+[^art_89a-15]: Nuovo testo giusta il n. II della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803; FF 2005 5283 5295).
+[^art_89a-16]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^art_89a-17]: Abrogato dal n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^art_89a-18]: Nuovo testo giusta il n. II 1 della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
+[^art_89a-19]: Introdotto dal n. I dell’all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RU 1983 797; FF 1976 I 113). Nuovo testo giusta il n.1 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP); n. 6, 7, 10 a 12, 14 (ad eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13, 14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006 (RU 2004 1677; FF 2000 2431).
+[^art_89a-20]: Introdotto dal n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
+[^art_89a-21]: Introdotto dal n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
 
 ### Titolo secondobis:[^titolo_secondobis_delle_collette_pubblic-1] Delle collette pubbliche
 
@@ -2298,7 +2321,7 @@ Ciascun coniuge risponde per i propri debiti con tutta la sua sostanza.
 
 ###### Art. 205 <a id="art-205"></a>
 
-<sup>1</sup> Ciascun coniuge riprende i suoi beni che si trovano in possesso <br>dell’altro.
+<sup>1</sup> Ciascun coniuge riprende i suoi beni che si trovano in possesso dell’altro.
 
 <sup>2</sup> Se un bene è in comproprietà, il coniuge che provi d’avere un interesse preponderante può, oltre alle altre misure legali, chiedere che tale bene gli sia attribuito per intero contro compenso all’altro coniuge.
 
@@ -2870,7 +2893,7 @@ Se un bene è in comproprietà, il coniuge che provi d’avere un interesse prep
 
 <sup>2</sup> Se l’autore del riconoscimento è minorenne o sotto curatela generale o se l’autorità di protezione degli adulti l’ha ordinato, occorre il consenso del rappresentante legale.[^art_260-2]
 
-<sup>3</sup> Il riconoscimento avviene mediante dichiarazione davanti all’ufficiale di stato civile o per testamento o, se è pendente un’azione <br>d’accertamento della paternità, davanti al giudice.
+<sup>3</sup> Il riconoscimento avviene mediante dichiarazione davanti all’ufficiale di stato civile o per testamento o, se è pendente un’azione d’accertamento della paternità, davanti al giudice.
 
 [^art_260-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 [^art_260-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
@@ -2881,7 +2904,7 @@ Se un bene è in comproprietà, il coniuge che provi d’avere un interesse prep
 
 ###### Art. 260*a*[^art_260a-1] <a id="art-260a"></a>
 
-<sup>1</sup> Il riconoscimento può essere contestato davanti al giudice da ogni interessato, segnatamente dalla madre, dal figlio e, dopo la sua morte, dai suoi discendenti, nonché dal Comune di origine o di domicilio <br>dell’autore del riconoscimento.
+<sup>1</sup> Il riconoscimento può essere contestato davanti al giudice da ogni interessato, segnatamente dalla madre, dal figlio e, dopo la sua morte, dai suoi discendenti, nonché dal Comune di origine o di domicilio dell’autore del riconoscimento.
 
 <sup>2</sup> L’autore del riconoscimento può proporre l’azione soltanto se ha riconosciuto il figlio sotto l’influsso di una minaccia di grave ed imminente pericolo per la vita, la salute, l’onore o il patrimonio proprio o di una persona a lui intimamente legata ovvero trovandosi in errore circa la sua paternità.
 
@@ -3009,7 +3032,7 @@ Il minorenne può essere adottato quando i futuri genitori adottivi gli abbiano 
 
 ###### Art. 265*a*[^art_265a-1] <a id="art-265a"></a>
 
-<sup>1</sup> Per l’adozione è richiesto il consenso del padre e della madre <br>dell’adottando.
+<sup>1</sup> Per l’adozione è richiesto il consenso del padre e della madre dell’adottando.
 
 <sup>2</sup> Il consenso dev’essere dato, oralmente o per scritto, all’autorità di protezione dei minori del domicilio o della dimora dei genitori o dell’adottando e registrato a verbale.
 
@@ -3379,7 +3402,7 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 <sup>2</sup> Salvo diversa disposizione del giudice, gli assegni per i figli, le rendite d’assicurazione sociale e analoghe prestazioni per il mantenimento del figlio, spettanti alla persona tenuta al mantenimento, sono pagate in aggiunta al contributo.
 
-<sup>2bis</sup> L’obbligato al mantenimento che, per motivi d’età o invalidità, riceva successivamente rendite delle assicurazioni sociali o analoghe prestazioni destinate al mantenimento del figlio, che sostituiscono il reddito di un’attività lucrativa, deve pagare tali importi al figlio; il precedente contributo di mantenimento va diminuito per legge <br>dell’importo di tali nuove prestazioni.[^art_285-3]
+<sup>2bis</sup> L’obbligato al mantenimento che, per motivi d’età o invalidità, riceva successivamente rendite delle assicurazioni sociali o analoghe prestazioni destinate al mantenimento del figlio, che sostituiscono il reddito di un’attività lucrativa, deve pagare tali importi al figlio; il precedente contributo di mantenimento va diminuito per legge dell’importo di tali nuove prestazioni.[^art_285-3]
 
 <sup>3</sup> Il contributo è pagato anticipatamente, per le scadenze fissate dal giudice.
 
@@ -3391,7 +3414,7 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 ###### Art. 286[^art_286-1] <a id="art-286"></a>
 
-<sup>1</sup> Il giudice può ordinare che il contributo per il mantenimento sia <br>senz’altro aumentato o ridotto in caso di determinate modificazioni dei bisogni del figlio, delle possibilità dei genitori o del costo della vita.
+<sup>1</sup> Il giudice può ordinare che il contributo per il mantenimento sia senz’altro aumentato o ridotto in caso di determinate modificazioni dei bisogni del figlio, delle possibilità dei genitori o del costo della vita.
 
 <sup>2</sup> Se le circostanze siano notevolmente mutate, il giudice, ad istanza di un genitore o del figlio, modifica o toglie il contributo.
 
@@ -3606,7 +3629,7 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 ###### Art. 300[^art_300-1] <a id="art-300"></a>
 
-<sup>1</sup> I terzi cui è affidata la cura di un figlio rappresentano i genitori <br>nell’esercizio dell’autorità parentale, per quanto ciò sia indicato per il debito adempimento del loro compito e riservate misure diverse.
+<sup>1</sup> I terzi cui è affidata la cura di un figlio rappresentano i genitori nell’esercizio dell’autorità parentale, per quanto ciò sia indicato per il debito adempimento del loro compito e riservate misure diverse.
 
 <sup>2</sup> I genitori affilianti devono essere uditi prima di ogni decisione importante.
 
@@ -4021,7 +4044,7 @@ I Cantoni assicurano con appropriate prescrizioni l’acconcia cooperazione fra 
 
 [^art_325-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
-###### F. Fine dell’amministrazione
+###### F. Fine dell’am- ministrazione
 
 ###### I. Restituzione
 
@@ -4092,7 +4115,7 @@ Il minorenne sotto tutela ha lo stesso stato giuridico del minorenne sotto autor
 
 <sup>1</sup> L’azione di assistenza è proposta contro gli obbligati, secondo l’ordine dei loro diritti ereditari, ed ha per oggetto le prestazioni necessarie al mantenimento dell’istante, compatibilmente con le condizioni dell’obbligato.
 
-<sup>2</sup> Se, per circostanze speciali, appaia iniquo esigere le prestazioni <br>dall’obbligato, il giudice può limitare o togliere l’obbligo assistenziale.[^art_329-1]
+<sup>2</sup> Se, per circostanze speciali, appaia iniquo esigere le prestazioni dall’obbligato, il giudice può limitare o togliere l’obbligo assistenziale.[^art_329-1]
 
 <sup>3</sup> Le disposizioni sull’azione di mantenimento del figlio e sulla trasmissione del suo diritto all’ente pubblico si applicano per analogia.[^art_329-2]
 
@@ -6016,7 +6039,7 @@ Verificandosi pel disponente, dopo la disposizione a causa di morte, una causa d
 
 ###### Art. 517 <a id="art-517"></a>
 
-<sup>1</sup> Il testatore può, mediante disposizione testamentaria, incaricare <br>dell’esecuzione della sua ultima volontà una o più persone aventi l’esercizio dei diritti civili.
+<sup>1</sup> Il testatore può, mediante disposizione testamentaria, incaricare dell’esecuzione della sua ultima volontà una o più persone aventi l’esercizio dei diritti civili.
 
 <sup>2</sup> L’incarico dev’esser loro comunicato d’officio ed esse devono pronunciarsi sulla accettazione entro quattordici giorni. Il silenzio vale accettazione.
 
@@ -6100,7 +6123,7 @@ Se la disposizione a causa di morte contiene liberalità a favore di più eredi 
 
 ###### Art. 524 <a id="art-524"></a>
 
-<sup>1</sup> Quando il disponente abbia pregiudicato la porzione legittima di un erede, la massa del suo fallimento od i creditori che al momento <br>dell’aperta successione sono in possesso di certificati di carenza di beni, possono proporre l’azione di riduzione fino a concorrenza del loro avere, entro il termine concesso all’erede, se questi dietro loro invito non l’esercita direttamente.
+<sup>1</sup> Quando il disponente abbia pregiudicato la porzione legittima di un erede, la massa del suo fallimento od i creditori che al momento dell’aperta successione sono in possesso di certificati di carenza di beni, possono proporre l’azione di riduzione fino a concorrenza del loro avere, entro il termine concesso all’erede, se questi dietro loro invito non l’esercita direttamente.
 
 <sup>2</sup> Questo diritto è dato anche contro una diseredazione che il diseredato non contestasse.
 
@@ -6438,7 +6461,7 @@ L’apposizione dei sigilli può essere ordinata nei casi previsti dal diritto c
 
 <sup>1</sup> Il testamento dev’essere pubblicato dall’autorità competente entro il termine di un mese dall’avvenuta comunicazione.
 
-<sup>2</sup> Gli eredi sono invitati ad assistervi in quanto siano conosciuti <br>dall’autorità.
+<sup>2</sup> Gli eredi sono invitati ad assistervi in quanto siano conosciuti dall’autorità.
 
 <sup>3</sup> Ove il defunto abbia lasciato più di un testamento, tutti devono essere presentati all’autorità e dalla medesima pubblicati.
 
@@ -6672,7 +6695,7 @@ La rinuncia al legato fatta dal legatario profitta al debitore di esso, eccettoc
 
 ###### Art. 583 <a id="art-583"></a>
 
-<sup>1</sup> I crediti ed i debiti risultanti dai registri pubblici o dalle carte <br>dell’eredità devono essere inventariati d’officio.
+<sup>1</sup> I crediti ed i debiti risultanti dai registri pubblici o dalle carte dell’eredità devono essere inventariati d’officio.
 
 <sup>2</sup> L’iscrizione nell’inventario è comunicata ai rispettivi creditori e debitori.
 
@@ -6740,7 +6763,7 @@ La rinuncia al legato fatta dal legatario profitta al debitore di esso, eccettoc
 
 <sup>1</sup> I creditori del defunto i cui crediti non risultano dall’inventario, perché hanno omesso di notificarli, non hanno azione né contro l’erede personalmente, né contro l’eredità.
 
-<sup>2</sup> Tuttavia l’erede rimane responsabile, nella misura in cui si trova arricchito dall’eredità, verso quei creditori che avessero tralasciato la notificazione senza loro colpa, od il cui credito fosse stato omesso <br>nell’inventario benché notificato.
+<sup>2</sup> Tuttavia l’erede rimane responsabile, nella misura in cui si trova arricchito dall’eredità, verso quei creditori che avessero tralasciato la notificazione senza loro colpa, od il cui credito fosse stato omesso nell’inventario benché notificato.
 
 <sup>3</sup> In ogni caso i creditori possono far valere i loro diritti, in quanto sieno garantiti da pegno sopra beni ereditari.
 
@@ -7928,7 +7951,7 @@ Il diritto cantonale può prescrivere determinate distanze dal fondo del vicino 
 
 <sup>2</sup> Queste prestazioni non possono essere richieste in virtù dei rapporti di vicinato nei casi per i quali il diritto federale o cantonale concede l’espropriazione.
 
-<sup>3</sup> Su richiesta dell’avente diritto o del proprietario gravato, tali condotte sono iscritte come servitù nel registro fondiario a spese <br>dell’avente diritto. Il diritto di condotta è opponibile all’acquirente di buona fede anche senza iscrizione.[^art_691-2]
+<sup>3</sup> Su richiesta dell’avente diritto o del proprietario gravato, tali condotte sono iscritte come servitù nel registro fondiario a spese dell’avente diritto. Il diritto di condotta è opponibile all’acquirente di buona fede anche senza iscrizione.[^art_691-2]
 
 [^art_691-1]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 [^art_691-2]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
@@ -7947,7 +7970,7 @@ Il diritto cantonale può prescrivere determinate distanze dal fondo del vicino 
 
 <sup>1</sup> Modificandosi le circostanze, il gravato può pretendere uno spostamento della condotta conforme ai propri interessi.
 
-<sup>2</sup> Le spese dello spostamento devono, di regola, essere sopportate <br>dall’avente diritto.
+<sup>2</sup> Le spese dello spostamento devono, di regola, essere sopportate dall’avente diritto.
 
 <sup>3</sup> Dove ciò sia giustificato da speciali circostanze un’equa parte delle spese può però essere posta a carico del gravato.
 
@@ -8315,7 +8338,7 @@ Per i crediti da contributi decorsi negli ultimi tre anni, la comunione ha, come
 
 ###### Art. 712*q* <a id="art-712q"></a>
 
-<sup>1</sup> Se l’assemblea dei comproprietari non s’accorda sulla nomina <br>dell’amministratore, ciascuno di essi può chiedere al giudice di nominarlo.
+<sup>1</sup> Se l’assemblea dei comproprietari non s’accorda sulla nomina dell’amministratore, ciascuno di essi può chiedere al giudice di nominarlo.
 
 <sup>2</sup> Il medesimo diritto spetta a chiunque abbia un interesse legittimo, come il creditore pignoratizio e l’assicuratore.
 
@@ -8771,7 +8794,7 @@ Alla fine dell’usufrutto, il possessore ne deve restituire l’oggetto al prop
 
 <sup>2</sup> Egli deve sostituire le cose mancanti che in virtù dell’usufrutto non aveva diritto di consumare.
 
-<sup>3</sup> Non è tenuto a risarcire il minor valore degli oggetti deteriorati <br>dall’uso ordinario.
+<sup>3</sup> Non è tenuto a risarcire il minor valore degli oggetti deteriorati dall’uso ordinario.
 
 ###### c. Spese
 
@@ -9104,7 +9127,7 @@ Le disposizioni sull’esercizio del diritto di riversione sono applicabili a og
 
 ###### Art. 779*i*[^art_779i-1] <a id="art-779i"></a>
 
-<sup>1</sup> Il proprietario del fondo può domandare a qualunque superficiario di garantire il canone del diritto di superficie mediante una ipoteca <br>dell’importo massimo di tre prestazioni annue costituita sul diritto di superficie intavolato nel registro fondiario.
+<sup>1</sup> Il proprietario del fondo può domandare a qualunque superficiario di garantire il canone del diritto di superficie mediante una ipoteca dell’importo massimo di tre prestazioni annue costituita sul diritto di superficie intavolato nel registro fondiario.
 
 <sup>2</sup> Se il canone non consta di prestazioni annue uguali, l’ipoteca è iscritta per l’importo che, ripartendo uniformemente il canone, rappresenta tre prestazioni annue.
 
@@ -9496,7 +9519,7 @@ Qualora venga alienata una parte del fondo di un valore inferiore al ventesimo d
 
 ###### Art. 813 <a id="art-813"></a>
 
-<sup>1</sup> La garanzia del pegno immobiliare è limitata al posto risultante <br>dall’iscrizione.
+<sup>1</sup> La garanzia del pegno immobiliare è limitata al posto risultante dall’iscrizione.
 
 <sup>2</sup> Possono essere costituiti diritti di pegno immobiliare in secondo grado o in qualsiasi altro, purché nell’iscrizione sia riservata la precedenza per una determinata somma.
 
@@ -9650,7 +9673,7 @@ Se il credito è estinto, il proprietario del fondo ipotecato può esigere dal c
 
 ###### Art. 829 <a id="art-829"></a>
 
-<sup>1</sup> I creditori possono chiedere, entro un mese dalla notificazione <br>dell’acquirente ed anticipandone le spese, che il fondo gravato sia venduto agli incanti pubblici, i quali avranno luogo, previa pubblicazione, entro un altro mese dalla richiesta.
+<sup>1</sup> I creditori possono chiedere, entro un mese dalla notificazione dell’acquirente ed anticipandone le spese, che il fondo gravato sia venduto agli incanti pubblici, i quali avranno luogo, previa pubblicazione, entro un altro mese dalla richiesta.
 
 <sup>2</sup> Essendo raggiunto un prezzo maggiore di quello d’acquisto od offerto, la purgazione avviene in base a questo maggior prezzo.
 
@@ -10323,7 +10346,7 @@ La compera a patto di ricupera, professionalmente esercitata, è parificata al p
 
 [^art_915-1]: Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
 
-##### Capo quarto: Delle obbligazioni fondiarie
+##### Capo quarto: …
 
 ### Parte terza: Del possesso e del registro fondiario
 
@@ -11532,7 +11555,7 @@ Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7
 
 ###### Art. 13*d*[^art_13d-1] <a id="art-13d"></a>
 
-<sup>1</sup> Se dopo l’entrata in vigore della modifica del presente Codice del <br>30 settembre 2011 non portano più un cognome coniugale in virtù di una dichiarazione secondo l’articolo 8*a* del presente titolo, i genitori possono, entro un anno dall’entrata in vigore della legge nuova, dichiarare che il figlio assume il cognome da celibe o nubile del genitore che ha fatto la dichiarazione suddetta.
+<sup>1</sup> Se dopo l’entrata in vigore della modifica del presente Codice del 30 settembre 2011 non portano più un cognome coniugale in virtù di una dichiarazione secondo l’articolo 8*a* del presente titolo, i genitori possono, entro un anno dall’entrata in vigore della legge nuova, dichiarare che il figlio assume il cognome da celibe o nubile del genitore che ha fatto la dichiarazione suddetta.
 
 <sup>2</sup> Se l’autorità parentale su un figlio di genitori non uniti in matrimonio è stata attribuita in comune ai genitori o soltanto al padre prima dell’entrata in vigore della modifica del presente Codice del 30 settembre 2011, la dichiarazione di cui all’articolo 270*a* capoversi 2 e 3 può essere fatta entro un anno dall’entrata in vigore della legge nuova.
 
@@ -11919,7 +11942,7 @@ Le disposizioni di questo codice sui diritti reali sono applicabili in generale 
 
 ###### Art. 48 <a id="art-48-2"></a>
 
-<sup>1</sup> Coll’entrata in vigore delle disposizioni sui diritti reali e prima <br>dell’introduzione del registro fondiario, i Cantoni possono designare le forme, come l’omologazione, l’iscrizione nei catasti, nei registri delle ipoteche e delle servitù, alle quali sono attribuiti immediatamente gli effetti del registro stesso.
+<sup>1</sup> Coll’entrata in vigore delle disposizioni sui diritti reali e prima dell’introduzione del registro fondiario, i Cantoni possono designare le forme, come l’omologazione, l’iscrizione nei catasti, nei registri delle ipoteche e delle servitù, alle quali sono attribuiti immediatamente gli effetti del registro stesso.
 
 <sup>2</sup> I Cantoni possono prescrivete che queste forme, anche prima o senza l’introduzione del registro fondiario, abbiano gli effetti di questo per la nascita, la trasmissione, le modificazioni e l’estinzione dei diritti reali.
 
@@ -11984,7 +12007,7 @@ Con l’entrata in vigore di questo codice rimangono abrogate le disposizioni di
 
 <sup>2</sup> Se non parla espressamente del giudice o dell’autorità amministrativa, i Cantoni possono dichiarare competente una autorità dell’ordine amministrativo o giudiziario.
 
-<sup>3</sup> Per quanto non sia applicabile il Codice di procedura civile del <br>19 dicembre 2008[^art_54-1], la procedura è stabilita dai Cantoni.[^art_54-2]
+<sup>3</sup> Per quanto non sia applicabile il Codice di procedura civile del 19 dicembre 2008[^art_54-1], la procedura è stabilita dai Cantoni.[^art_54-2]
 
 [^art_54-1]: RS 272
 [^art_54-2]: Nuovo testo giusta il n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
@@ -12028,7 +12051,7 @@ Le concessioni di acque pubbliche, in quanto siano date per almeno trent’anni 
 
 ##### Art. 57[^art_57-3] <a id="art-57-2"></a>
 
-[^art_57-3]: Abrogato dall’art. 53 cpv. 1 lett. b della LF dell’8 nov. 1934 su le banche e le casse di risparmio, con effetto dal 1° mar. 1935 (RU 51 129 e CS 10 331).
+[^art_57-3]: Abrogato dall’art. 53 cpv. 1 lett. b della LF dell’8 nov. 1934 su le banche e le casse di risparmio, con effetto dal 1° mar. 1935 (RU 51 129 e CS 10 331; ediz. ted. BBl 1934 I 171, ediz. franc. FF 1934 I 172).
 
 #### J. Modificazioni della legge sull’esecuzione e sul fallimento
 
@@ -12038,7 +12061,7 @@ La legge federale dell’11 aprile 1889[^art_58-2] sulla esecuzione e sul fallim
 
 …[^art_58-3]
 
-[^art_58-1]: Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli articoli 58 e 59 originari, giusta il n. I delle disp. trans. CO, in vigore dal 1° gen. 1912 (RU 27 377 e CS 2 193).
+[^art_58-1]: Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli articoli 58 e 59 originari, giusta il n. I delle disp. trans. CO, in vigore dal 1° gen. 1912 (RU 27 377 e CS 2 193; ediz. ted. BBl 1905 II 1, 1909 III 725, 1911 I 845, ediz. franc. FF 1905 II 1, 1909 III 747, 1911 I 695).
 [^art_58-2]: RS 281.1
 [^art_58-3]: Testo inserito nella L menzionata. Per il testo degli art. 132bis, 141 cpv. 3 e 258 cpv. 4 vedi RU 24 233 tit. fin. art. 60.
 
@@ -12054,7 +12077,7 @@ La legge federale dell’11 aprile 1889[^art_58-2] sulla esecuzione e sul fallim
 
 …
 
-[^art_59-1]: Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli articoli 58 e 59 originari, giusta il n. I delle disp. trans. CO, in vigore dal 1° gen. 1912 (RU 27 377 e CS 2 193).
+[^art_59-1]: Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli articoli 58 e 59 originari, giusta il n. I delle disp. trans. CO, in vigore dal 1° gen. 1912 (RU 27 377 e CS 2 193; ediz. ted. BBl 1905 II 1, 1909 III 725, 1911 I 845, ediz. franc. FF 1905 II 1, 1909 III 747, 1911 I 695).
 [^art_59-2]: [CS 2 723; RU 1972 2653 n. II 1, 1977 237 n. II 1, 1986 122 n. II 1. RU 1988 1776 all. n. I lett. a]. Vedi ora la LF del 18 dic. 1987 sul diritto internazionale privato (RS 291).
 [^art_59-3]: Abrogato dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122; FF 1979 II 1119).
 
@@ -12074,7 +12097,7 @@ Il Codice federale delle obbligazioni del 14 giugno 1881[^art_60-4].
 
 <sup>3</sup> Rimangono in vigore le leggi speciali sul diritto delle strade ferrate, dei battelli a vapore, delle poste, dei telefoni e dei telegrafi, sulla costituzione d’ipoteca e la liquidazione forzata delle ferrovie, quelle relative al lavoro delle fabbriche e alla responsabilità civile dei padroni di fabbrica e di altre imprese, nonché tutte le leggi federali sopra materie del diritto delle obbligazioni, che furono emanate allato della legge federale sul diritto delle obbligazioni.
 
-[^art_60-1]: Nuovo testo giusta il n. I delle disp. trans. CO, in vigore dal 1° gen. 1912 (RS 220).
+[^art_60-1]: Nuovo testo giusta il n. I delle disp. trans. CO, in vigore dal 1° gen. 1912 (RU 27 377 e CS 2 193; ediz. ted. BBl 1905 II 1, 1909 III 725, 1911 I 845, ediz. franc. FF 1905 II 1, 1909 III 747, 1911 I 695).
 [^art_60-2]: [RU 1 508]
 [^art_60-3]: [RU 5 556]
 [^art_60-4]: [RU 5 577, 11 490; RS 221.229.1 art. 103 cpv. 1]
@@ -12087,7 +12110,7 @@ Il Codice federale delle obbligazioni del 14 giugno 1881[^art_60-4].
 
 <sup>2</sup> Il Consiglio federale potrà, con l’autorizzazione dell’Assemblea federale, anticipare l’entrata in vigore di singole disposizioni.
 
-[^art_61-2]: Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli articoli 58 e 59 originari, giusta il n. I delle disp. trans. del CO, in vigore dal 1° gen. 1912 (RU 27 377 e CS 2 193).
+[^art_61-2]: Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli articoli 58 e 59 originari, giusta il n. I delle disp. trans. del CO, in vigore dal 1° gen. 1912 (RU 27 377 e CS 2 193; ediz. ted. BBl 1905 II 1, 1909 III 725, 1911 I 845, ediz. franc. FF 1905 II 1, 1909 III 747, 1911 I 695).
 
 ## Testo delle disposizioni previgenti del titolo sesto[^testo_delle_disposizioni_previgenti_del_-1]
 
