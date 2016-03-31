@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [611.0](611.0%20Legge%20federale%20sulle%20finanze%20della%20Confederazione%20%28LFC%29.md) | Legge federale del 7 ottobre 2005 sulle finanze della Confederazione (LFC) | LFC | 2006-05-01 | 2016-01-01 ([RU 2015 1583](https://fedlex.data.admin.ch/eli/oc/2015/312)) |
 | [611.01](611.01%20Ordinanza%20sulle%20finanze%20della%20Confederazione%20%28OFC%29.md) | Ordinanza del 5 aprile 2006 sulle finanze della Confederazione (OFC) | OFC | 2006-05-01 | 2016-01-01 ([RU 2015 4019](https://fedlex.data.admin.ch/eli/oc/2015/673)) |
 | [611.010](611.010%20Legge%20federale%20a%20sostegno%20di%20provvedimenti%20per%20migliorare%20le%20finanze%20federali.md) | Legge federale del 4 ottobre 1974 a sostegno di provvedimenti per migliorare le finanze federali |  | 1975-01-01 | 2016-01-01 ([RU 2015 4747](https://fedlex.data.admin.ch/eli/oc/2015/779)) |
+| [611.015.3](611.015.3%20Ordinanza%20del%20DFF%20concernente%20la%20Cassa%20di%20risparmio%20del%20personale%20federale%20%28Ordinanza%20sulla%20CRPF%29.md) | Ordinanza del DFF del 18 dicembre 2015 concernente la Cassa di risparmio del personale federale (Ordinanza sulla CRPF) |  | 2016-04-01 | 2016-04-01 ([RU 2016 27](https://fedlex.data.admin.ch/eli/oc/2016/4)) |
 | [611.021](611.021%20Ordinanza%20sul%20Fondo%20sociale%20per%20la%20difesa%20e%20la%20protezione%20della%20popolazione.md) | Ordinanza del 5 maggio 1999 sul Fondo sociale per la difesa e la protezione della popolazione |  | 1999-06-01 | 1999-10-12 ([RU 1999 2514](https://fedlex.data.admin.ch/eli/oc/1999/396)) |
 | [611.031](611.031%20Ordinanza%20concernente%20la%20Fondazione%20Gottfried%20Keller.md) | Ordinanza del 23 novembre 2011 concernente la Fondazione Gottfried Keller |  | 2012-01-01 | 2012-01-01 ([RU 2011 6199](https://fedlex.data.admin.ch/eli/oc/2011/868)) |
 | [611.032](611.032%20Regolamento%20della%20Fondazione%20Gleyre%20%28Legato%20Strohl-Fern%29.md) | Regolamento della Fondazione Gleyre (Legato Strohl-Fern) del 25 gennaio 1949 |  | 1949-01-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
