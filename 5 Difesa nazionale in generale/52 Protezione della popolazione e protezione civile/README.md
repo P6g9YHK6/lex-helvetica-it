@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -19,6 +19,7 @@
 | [520.17](520.17%20Ordinanza%20sull%27organizzazione%20di%20interventi%20in%20caso%20di%20eventi%20NBC%E2%80%A6%20%28Ordinanza%20sugli%20interventi%20NBCN%29.md) | Ordinanza del 20 ottobre 2010 sull'organizzazione di interventi in caso di eventi NBC e di catastrofi naturali (Ordinanza sugli interventi NBCN) |  | 2011-01-01 | 2015-02-01 ([RU 2015 195](https://fedlex.data.admin.ch/eli/oc/2015/25)) |
 | [520.18](520.18%20Ordinanza%20sulla%20Centrale%20nazionale%20d%27allarme%20%28OCENAL%29.md) | Ordinanza del 17 ottobre 2007 sulla Centrale nazionale d'allarme (OCENAL) | OCENAL | 2007-11-01 | 2011-01-01 ([RU 2010 5395](https://fedlex.data.admin.ch/eli/oc/2010/765)) |
 | [520.19](520.19%20Ordinanza%20sul%20coordinamento%20della%20telematica%20delle%20autorit%C3%A0%20e%20delle%20organizzazioni%20attive%E2%80%A6%20%28OCT-AOSS%29.md) | Ordinanza del 9 novembre 2011 sul coordinamento della telematica delle autorità e delle organizzazioni attive nel campo del salvataggio e della sicurezza (OCT-AOSS) | OCT-AOSS | 2012-01-01 | 2012-01-01 ([RU 2011 5247](https://fedlex.data.admin.ch/eli/oc/2011/754)) |
+| [520.20](520.20%20Ordinanza%20sulla%20requisizione%20di%20impianti%20di%20protezione%20e%20letti%20per%20affrontare%20situazioni%E2%80%A6%20%28OReq%29.md) | Ordinanza dell' 11 marzo 2016 sulla requisizione di impianti di protezione e letti per affrontare situazioni d'emergenza nel settore dell'asilo (OReq) | OReq | 2016-04-01 | 2016-04-01 ([RU 2016 949](https://fedlex.data.admin.ch/eli/oc/2016/165)) |
 | [520.3](520.3%20Legge%20federale%20sulla%20protezione%20dei%20beni%20culturali%20in%20caso%20di%20conflitti%20armati%2C%20catastrofi%E2%80%A6%20%28LPBC%29.md) | Legge federale del 20 giugno 2014 sulla protezione dei beni culturali in caso di conflitti armati, catastrofi e situazioni d'emergenza (LPBC) | LPBC | 2015-01-01 | 2016-01-01 ([RU 2015 4747](https://fedlex.data.admin.ch/eli/oc/2015/779)) |
 | [520.31](520.31%20Ordinanza%20sulla%20protezione%20dei%20beni%20culturali%20in%20caso%20di%20conflitti%20armati%2C%20catastrofi%E2%80%A6%20%28OPBC%29.md) | Ordinanza del 29 ottobre 2014 sulla protezione dei beni culturali in caso di conflitti armati, catastrofi e situazioni d'emergenza (OPBC) | OPBC | 2015-01-01 | 2016-01-01 ([RU 2015 4751](https://fedlex.data.admin.ch/eli/oc/2015/780)) |
 | [523.51](523.51%20Ordinanza%20dell%27Ufficio%20federale%20della%20protezione%20della%20popolazione%20sull%27istruzione%20del%20personale%E2%80%A6.md) | Ordinanza dell'Ufficio federale della protezione della popolazione del 12 dicembre 2002 sull'istruzione del personale insegnante |  | 2003-01-01 | 2004-01-01 ([RU 2003 5187](https://fedlex.data.admin.ch/eli/oc/2003/763)) |
