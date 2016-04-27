@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 218](https://img.shields.io/badge/Atti-218-A3261F)
+![Atti: 219](https://img.shields.io/badge/Atti-219-A3261F)
 
 ## Settori
 
@@ -217,6 +217,7 @@
 | [0.142.117.439](0.142.117.439%20Accordo%20con%20la%20Repubblica%20Ceca%20concernente%20la%20riammissione%20delle%20persone%20in%20situazione%E2%80%A6%20%28con%20prot.%29.md) | Accordo del 17 settembre 2009 tra la Confederazione Svizzera e la Repubblica Ceca concernente la riammissione delle persone in situazione irregolare nel loro territorio (con prot.) |  | 2011-06-01 | 2011-06-01 ([RU 2011 2203](https://fedlex.data.admin.ch/eli/oc/2011/299)) |
 | [0.142.117.452](0.142.117.452%20Scambio%20di%20lettere%20con%20la%20Tailandia%20concernente%20la%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%E2%80%A6%20%281990%29.md) | Scambio di lettere del 30 luglio 1990 tra la Svizzera e la Tailandia concernente la soppressione reciproca dell'obbligo del visto per i titolari di passaporti diplomatici, di servizio o speciali |  | 1990-08-29 | 1990-08-29 ([RU 1991 1892](https://fedlex.data.admin.ch/eli/oc/1991/1892_1892_1892)) |
 | [0.142.117.542](0.142.117.542%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Trinidad%20e%20Tobago%20sulla%20soppressione%20reciproca%E2%80%A6%20%282011%29.md) | Accordo del 4 novembre 2011 tra il Consiglio federale svizzero e il Governo della Repubblica di Trinidad e Tobago sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico, ufficiale o di servizio |  | 2011-12-04 | 2011-12-04 ([RU 2011 6289](https://fedlex.data.admin.ch/eli/oc/2011/886)) |
+| [0.142.117.582](0.142.117.582%20Accordo%20con%20il%20Governo%20della%20Repubblica%20tunisina%20sulla%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%282016%29.md) | Accordo del 18 febbraio 2016 tra il Consiglio federale svizzero e il Governo della Repubblica tunisina sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico o di un passaporto speciale |  | 2016-04-28 | 2016-04-28 ([RU 2016 1185](https://fedlex.data.admin.ch/eli/oc/2016/224)) |
 | [0.142.117.587](0.142.117.587%20Accordo%20con%20la%20Repubblica%20tunisina%20relativo%20allo%20scambio%20di%20giovani%20professionisti%20%282012%29.md) | Accordo dell' 11 giugno 2012 tra la Confederazione Svizzera e la Repubblica tunisina relativo allo scambio di giovani professionisti |  | 2014-08-17 | 2014-08-17 ([RU 2014 3367](https://fedlex.data.admin.ch/eli/oc/2014/585)) |
 | [0.142.117.589](0.142.117.589%20Accordo%20di%20cooperazione%20in%20materia%20di%20migrazione%20con%20la%20Repubblica%20tunisina%20%28con.%20all%29.md) | Accordo dell'11 giugno 2012 di cooperazione in materia di migrazione tra la Confederazione Svizzera e la Repubblica tunisina (con. all) |  | 2014-08-16 | 2014-08-16 ([RU 2014 3371](https://fedlex.data.admin.ch/eli/oc/2014/586)) |
 | [0.142.117.631](0.142.117.631%20Trattato%20d%27amicizia%20con%20la%20Turchia%20%281925%29.md) | Trattato d'amicizia del 19 settembre 1925 tra la Svizzera e la Turchia |  | 1927-04-23 | 1927-04-23 ([RU 43 102](https://fedlex.data.admin.ch/eli/oc/43/98_106_102)) |
