@@ -2,7 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [653](653%20Scambio%20automatico%20di%20informazioni%20in%20materia%20fiscale/) | Scambio automatico di informazioni in materia fiscale | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="653%20Scambio%20automatico%20di%20informazioni%20in%20materia%20fiscale/653.1%20Legge%20federale%20sullo%20scambio%20automatico%20internazionale%20di%20informazioni%20a%20fini%20fiscali%20%28LSAI%29.md">653.1</a> Legge federale del 18 dicembre 2015 sullo scambio automatico internazionale di informazioni a fini fiscali (LSAI)</details> |
 
 ## Atti
 
