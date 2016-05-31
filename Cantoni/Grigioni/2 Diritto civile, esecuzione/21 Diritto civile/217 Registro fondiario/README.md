@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [217.100](217.100%20Ordinanza%20concernente%20il%20registro%20fondiario%20nel%20Cantone%20dei%20Grigioni%20%28OCRF%29.md) | Ordinanza concernente il registro fondiario nel Cantone dei Grigioni | OCRF | 2000-03-29 | 2009-01-01 |
 | [217.200](217.200%20Ordinanza%20sulle%20tasse%20degli%20uffici%20del%20registro%20fondiario.md) | Ordinanza sulle tasse degli uffici del registro fondiario |  | 2001-01-01 | 2007-01-01 ([GR 2006-068](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1387/pdf_file)) |
+| [217.300](217.300%20Legge%20cantonale%20sulla%20geoinformazione%20%28LCGI%29.md) | Legge cantonale sulla geoinformazione | LCGI | 2012-01-01 | 2016-06-01 ([GR 2016-007](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3172/pdf_file)) |
 | [217.600](217.600%20Legge%20d%27introduzione%20alla%20legge%20federale%20sull%27acquisto%20di%20fondi%20da%20parte%20di%20persone%20all%27estero%20%28LAFE%29.md) | Legge d'introduzione alla legge federale del 16 dicembre 1983 sull'acquisto di fondi da parte di persone all'estero (LAFE) |  | 2000-11-26 | 2007-01-01 |
