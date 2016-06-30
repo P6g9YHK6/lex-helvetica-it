@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -27,7 +27,6 @@
 | [946.231.169.4](946.231.169.4%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Somalia.md) | Ordinanza del 13 maggio 2009 che istituisce provvedimenti nei confronti della Somalia |  | 2009-05-25 | 2016-03-04 ([RU 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.169.9](946.231.169.9%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20del%20Sudan%20del%20Sud.md) | Ordinanza del 12 agosto 2015 che istituisce provvedimenti nei confronti della Repubblica del Sudan del Sud |  | 2015-08-12 | 2016-03-04 ([RU 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.172.7](946.231.172.7%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Siria.md) | Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria |  | 2012-06-09 | 2016-06-10 ([RU 2016 1779](https://fedlex.data.admin.ch/eli/oc/2016/318)) |
-| [946.231.176.7](946.231.176.7%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20di%20talune%20persone%20originarie%20dell%27Ucraina.md) | Ordinanza del 26 febbraio 2014 che istituisce provvedimenti nei confronti di talune persone originarie dell'Ucraina |  | 2014-02-28 | 2016-03-28 ([RU 2016 981](https://fedlex.data.admin.ch/eli/oc/2016/173)) |
 | [946.231.176.72](946.231.176.72%20Ordinanza%20che%20istituisce%20provvedimenti%20per%20impedire%20l%E2%80%99aggiramento%20delle%20sanzioni%20internazionali%E2%80%A6.md) | Ordinanza che istituisce provvedimenti per impedire l’aggiramento delle sanzioni internazionali in relazione alla situazione in Ucraina |  | 2014-08-27 | 2016-03-23 ([RU 2016 995](https://fedlex.data.admin.ch/eli/oc/2016/179)) |
 | [946.231.179.8](946.231.179.8%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20dello%20Yemen.md) | Ordinanza del 5 dicembre 2014 che istituisce provvedimenti nei confronti dello Yemen |  | 2014-12-05 | 2016-03-04 ([RU 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.18](946.231.18%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20del%20Sudan.md) | Ordinanza del 25 maggio 2005 che istituisce provvedimenti nei confronti del Sudan |  | 2005-05-26 | 2016-03-04 ([RU 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
