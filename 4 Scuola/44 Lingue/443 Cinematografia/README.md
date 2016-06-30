@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -13,4 +13,3 @@
 | [443.113](443.113%20Ordinanza%20del%20DFI%20sulla%20promozione%20cinematografica%20%28OPCin%29.md) | Ordinanza del DFI del 21 aprile 2016 sulla promozione cinematografica (OPCin) | OPCin | 2016-07-01 | 2016-07-01 ([RU 2016 1517](https://fedlex.data.admin.ch/eli/oc/2016/291)) |
 | [443.116](443.116%20Ordinanza%20del%20DFI%20concernente%20il%20Premio%20del%20cinema%20svizzero.md) | Ordinanza del DFI del 30 settembre 2004 concernente il Premio del cinema svizzero |  | 2004-10-01 | 2015-12-01 ([RU 2015 4141](https://fedlex.data.admin.ch/eli/oc/2015/695)) |
 | [443.122](443.122%20Ordinanza%20del%20DFI%20sulla%20promozione%20della%20presenza%20internazionale%20della%20cinematografia%20svizzera%E2%80%A6%20%28OPICin%29.md) | Ordinanza del DFI del 21 aprile 2016 sulla promozione della presenza internazionale della cinematografia svizzera e sulle misure compensative MEDIA (OPICin) | OPICin | 2016-07-01 | 2016-07-01 ([RU 2016 1571](https://fedlex.data.admin.ch/eli/oc/2016/292)) |
-| [443.122](443.122%20Ordinanza%20del%20DFI%20sulle%20misure%20compensative%20MEDIA%20%28Ordinanza%20sulle%20misure%20compensative%20MEDIA%29%20%282014%29.md) | Ordinanza del DFI del 16 giugno 2014 sulle misure compensative MEDIA (Ordinanza sulle misure compensative MEDIA) |  | 2014-01-01 | - |
