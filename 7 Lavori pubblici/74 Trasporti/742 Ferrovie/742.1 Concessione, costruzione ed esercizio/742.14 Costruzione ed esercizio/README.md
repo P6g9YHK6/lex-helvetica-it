@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
@@ -20,7 +20,6 @@
 | [742.141.21](742.141.21%20Ordinanza%20del%20DATEC%20concernente%20l%27abilitazione%20alla%20guida%20di%20veicoli%20motore%20delle%20ferrovie%20%28OVF%29.md) | Ordinanza del DATEC del 27 novembre 2009 concernente l'abilitazione alla guida di veicoli motore delle ferrovie (OVF) | OVF | 2010-01-01 | 2014-02-01 ([RU 2014 245](https://fedlex.data.admin.ch/eli/oc/2014/39)) |
 | [742.141.22](742.141.22%20Ordinanza%20del%20DATEC%20sull%27abilitazione%20a%20svolgere%20attivit%C3%A0%20rilevanti%20per%20la%20sicurezza%20nel%E2%80%A6%20%28OAASF%29.md) | Ordinanza del DATEC del 18 dicembre 2013 sull'abilitazione a svolgere attività rilevanti per la sicurezza nel settore ferroviario (OAASF) | OAASF | 2014-02-01 | 2014-02-01 ([RU 2014 77](https://fedlex.data.admin.ch/eli/oc/2014/6)) |
 | [742.141.3](742.141.3%20Ordinanza%20concernente%20l%27unit%C3%A0%20tecnica%20delle%20ferrovie.md) | Ordinanza del 16 dicembre 1938 concernente l'unità tecnica delle ferrovie |  | 1939-01-01 | 1956-07-01 ([RU 1956 799](https://fedlex.data.admin.ch/eli/oc/1956/735_791_799)) |
-| [742.141.51](742.141.51%20Ordinanza%20sui%20binari%20di%20raccordo%20%28OBR%29.md) | Ordinanza del 26 febbraio 1992 sui binari di raccordo (OBR) | OBR | 1992-03-15 | 2010-01-01 ([RU 2009 6013](https://fedlex.data.admin.ch/eli/oc/2009/735)) |
 | [742.142.1](742.142.1%20Ordinanza%20sulla%20procedura%20d%27approvazione%20dei%20piani%20di%20impianti%20ferroviari%20%28OPAPIF%29.md) | Ordinanza del 2 febbraio 2000 sulla procedura d'approvazione dei piani di impianti ferroviari (OPAPIF) | OPAPIF | 2000-03-01 | 2014-11-01 ([RU 2014 3169](https://fedlex.data.admin.ch/eli/oc/2014/534)) |
 | [742.143.6](742.143.6%20Ordinanza%20concernente%20il%20controllo%20delle%20caldaie%20per%20locomotive%20a%20vapore%20delle%20imprese%20ferroviarie%E2%80%A6.md) | Ordinanza del 7 agosto 1974 concernente il controllo delle caldaie per locomotive a vapore delle imprese ferroviarie in concessione |  | 1974-09-15 | 1974-09-15 ([RU 1974 1381](https://fedlex.data.admin.ch/eli/oc/1974/1381_1381_1381)) |
 | [742.144](742.144%20Legge%20federale%20concernente%20il%20risanamento%20fonico%20delle%20ferrovie%20%28LRFF%29.md) | Legge federale del 24 marzo 2000 concernente il risanamento fonico delle ferrovie (LRFF) | LRFF | 2000-10-01 | 2014-03-01 ([RU 2014 469](https://fedlex.data.admin.ch/eli/oc/2014/82)) |
