@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [196.1](196.1%20Legge%20federale%20sulla%20restituzione%20dei%20valori%20patrimoniali%20di%20provenienza%20illecita%20di%20persone%E2%80%A6.md) | Legge federale del 1° ottobre 2010 sulla restituzione dei valori patrimoniali di provenienza illecita di persone politicamente esposte (Legge sulla restituzione degli averi di provenienza illecita, LRAI) | LRAI | 2011-02-01 | 2011-02-01 ([RU 2011 275](https://fedlex.data.admin.ch/eli/oc/2011/38)) |
+| [196.1](196.1%20Legge%20federale%20concernente%20il%20blocco%20e%20la%20restituzione%20dei%20valori%20patrimoniali%20di%20provenienza%E2%80%A6%20%28LPV%29.md) | Legge federale del 18 dicembre 2015 concernente il blocco e la restituzione dei valori patrimoniali di provenienza illecita di persone politicamente esposte all'estero (Legge sui valori patrimoniali di provenienza illecita, LVP) | LPV | 2016-07-01 | 2016-07-01 ([RU 2016 1803](https://fedlex.data.admin.ch/eli/oc/2016/322)) |
