@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -16,7 +16,6 @@
 | [946.231.121.8](946.231.121.8%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20del%20Burundi.md) | Ordinanza del 4 dicembre 2015 che istituisce provvedimenti nei confronti del Burundi |  | 2015-12-04 | 2015-12-04 ([RU 2015 5303](https://fedlex.data.admin.ch/eli/oc/2015/849)) |
 | [946.231.123.6](946.231.123.6%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20Centrafricana.md) | Ordinanza del 14 marzo 2014 che istituisce provvedimenti nei confronti della Repubblica Centrafricana |  | 2014-03-15 | 2016-03-04 ([RU 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.127.6](946.231.127.6%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20popolare%20democratica%20di%20Corea.md) | Ordinanza del 18 maggio 2016 che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea |  | 2016-05-18 | 2016-05-18 ([RU 2016 1459](https://fedlex.data.admin.ch/eli/oc/2016/280)) |
-| [946.231.132.1](946.231.132.1%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20di%20talune%20persone%20originarie%20della%20Repubblica%E2%80%A6.md) | Ordinanza del 2 febbraio 2011 che istituisce provvedimenti nei confronti di talune persone originarie della Repubblica araba d'Egitto |  | 2011-02-11 | 2014-02-11 ([RU 2013 5497](https://fedlex.data.admin.ch/eli/oc/2013/878)) |
 | [946.231.132.9](946.231.132.9%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20dell%27Eritrea.md) | Ordinanza del 3 febbraio 2010 che istituisce provvedimenti nei confronti dell'Eritrea |  | 2010-02-04 | 2016-03-04 ([RU 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.138.1](946.231.138.1%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Guinea.md) | Ordinanza del 24 febbraio 2010 che istituisce provvedimenti nei confronti della Guinea |  | 2010-02-25 | 2014-12-01 ([RU 2014 3709](https://fedlex.data.admin.ch/eli/oc/2014/644)) |
 | [946.231.138.3](946.231.138.3%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Guinea-Bissau.md) | Ordinanza del 1° giugno 2012 che istituisce provvedimenti nei confronti della Guinea-Bissau |  | 2012-06-02 | 2016-03-04 ([RU 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
