@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [513.61](513.61%20Ordinanza%20sulla%20sicurezza%20militare%20%28OSM%29.md) | Ordinanza del 14 dicembre 1998 sulla sicurezza militare (OSM) | OSM | 1999-01-01 | 2009-01-01 ([RU 2008 6405](https://fedlex.data.admin.ch/eli/oc/2008/860)) |
+| [513.61](513.61%20Ordinanza%20sulla%20sicurezza%20militare%20%28OSM%29.md) | Ordinanza del 14 dicembre 1998 sulla sicurezza militare (OSM) | OSM | 1999-01-01 | 2016-07-01 ([RU 2016 1785](https://fedlex.data.admin.ch/eli/oc/2016/320)) |
