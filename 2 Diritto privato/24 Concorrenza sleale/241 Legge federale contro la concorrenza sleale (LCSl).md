@@ -3,8 +3,8 @@ sr: "241"
 title: "Legge federale del 19 dicembre 1986 contro la concorrenza sleale (LCSl)"
 short: "LCSl"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20151231/it"
-version_date: "2015-12-31"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20160701/it"
+version_date: "2016-07-01"
 type: "Legge federale"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LCSl)
 
-del 19 dicembre 1986 (Stato 31  dicembre 2015)
+del 19 dicembre 1986 (Stato 1° luglio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -324,14 +324,14 @@ Se nella pubblicità sono menzionati prezzi o riduzioni di prezzo, la loro indic
 
 Concorrenza sleale
 
-<sup>1</sup> Chiunque, intenzionalmente, si rende colpevole di concorrenza sleale ai sensi degli articoli 3, 4, 4a, 5 o 6 è punito, a querela di parte, con una pena detentiva sino a tre anni o con una pena pecuniaria.[^art_23-2]
+<sup>1</sup> Chiunque, intenzionalmente, si rende colpevole di concorrenza sleale ai sensi degli articoli 3, 4, 5 o 6 è punito, a querela di parte, con una pena detentiva sino a tre anni o con una pena pecuniaria.[^art_23-2]
 
 <sup>2</sup> Può sporgere querela chiunque è legittimato all’azione civile secondo gli articoli 9 e 10.
 
 <sup>3</sup> La Confederazione ha i diritti procedurali di un accusatore privato.[^art_23-3]
 
 [^art_23-1]: Nuovo testo giusta il n. 1 dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189). 
-[^art_23-2]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
+[^art_23-2]: Nuovo testo giusta il n. II 1 della LF del 25 set. 2015 (Disposizioni penali sulla corruzione), in vigore dal 1° lug. 2016 (RU 2016 1287; FF 2014 3099). 
 [^art_23-3]: Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
 
 ### Art. 24 Violazione dell’obbligo d’indicare i prezzi al consumatore <a id="art-24"></a>
