@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -23,7 +23,6 @@
 | [946.231.148.9](946.231.148.9%20Ordinanza%20che%20istituisce%20misure%20riguardanti%20il%20Libano.md) | Ordinanza del 1° novembre 2006 che istituisce misure riguardanti il Libano |  | 2006-11-02 | 2006-11-02 ([RU 2006 4299](https://fedlex.data.admin.ch/eli/oc/2006/659)) |
 | [946.231.149.82](946.231.149.82%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Libia.md) | Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia |  | 2011-03-31 | 2016-03-04 ([RU 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.157.5](946.231.157.5%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20del%20Myanmar.md) | Ordinanza del 28 giugno 2006 che istituisce provvedimenti nei confronti del Myanmar |  | 2006-06-29 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
-| [946.231.16](946.231.16%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Liberia.md) | Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Liberia |  | 2005-01-20 | 2016-03-04 ([RU 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.169.4](946.231.169.4%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Somalia.md) | Ordinanza del 13 maggio 2009 che istituisce provvedimenti nei confronti della Somalia |  | 2009-05-25 | 2016-03-04 ([RU 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.169.9](946.231.169.9%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20del%20Sudan%20del%20Sud.md) | Ordinanza del 12 agosto 2015 che istituisce provvedimenti nei confronti della Repubblica del Sudan del Sud |  | 2015-08-12 | 2016-03-04 ([RU 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.172.7](946.231.172.7%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Siria.md) | Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria |  | 2012-06-09 | 2016-06-10 ([RU 2016 1779](https://fedlex.data.admin.ch/eli/oc/2016/318)) |
