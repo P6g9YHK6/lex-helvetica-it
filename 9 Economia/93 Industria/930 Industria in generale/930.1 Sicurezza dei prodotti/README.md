@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [930.111.5](930.111.5%20Ordinanza%20del%20DEFR%20concernente%20l%27esecuzione%20della%20sorveglianza%20del%20mercato%20secondo%E2%80%A6%20%28OComp-OSPro%29.md) | Ordinanza del DEFR del 18 giugno 2010 concernente l'esecuzione della sorveglianza del mercato secondo la sezione 5 dell'ordinanza sulla sicurezza dei prodotti (OComp-OSPro) | OComp-OSPro | 2010-07-01 | 2016-04-20 ([RU 2016 215](https://fedlex.data.admin.ch/eli/oc/2016/25)) |
 | [930.112](930.112%20Ordinanza%20sulla%20sicurezza%20degli%20ascensori%20%28Ordinanza%20sugli%20ascensori%2C%20OAsc%29.md) | Ordinanza del 25 novembre 2015 sulla sicurezza degli ascensori (Ordinanza sugli ascensori, OAsc) | OAsc | 2016-04-20 | 2016-04-20 ([RU 2016 219](https://fedlex.data.admin.ch/eli/oc/2016/26)) |
 | [930.113](930.113%20Ordinanza%20sulla%20sicurezza%20dei%20recipienti%20semplici%20a%20pressione%20%28Ordinanza%20sui%20recipienti%20a%20pressione%E2%80%A6.md) | Ordinanza del 25 novembre 2015 sulla sicurezza dei recipienti semplici a pressione (Ordinanza sui recipienti a pressione, OSRP) | OSRP | 2016-04-20 | 2016-04-20 ([RU 2016 227](https://fedlex.data.admin.ch/eli/oc/2016/27)) |
+| [930.114](930.114%20Ordinanza%20sulla%20sicurezza%20delle%20attrezzature%20a%20pressione%20%28Ordinanza%20sulle%20attrezzature%20a%20pressione%E2%80%A6.md) | Ordinanza del 25 novembre 2015 sulla sicurezza delle attrezzature a pressione (Ordinanza sulle attrezzature a pressione, OSAP) | OSAP | 2016-07-19 | 2016-07-19 ([RU 2016 233](https://fedlex.data.admin.ch/eli/oc/2016/28)) |
