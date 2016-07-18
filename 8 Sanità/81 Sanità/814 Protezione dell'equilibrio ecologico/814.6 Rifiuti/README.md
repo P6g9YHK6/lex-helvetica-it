@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [814.600](814.600%20Ordinanza%20sulla%20prevenzione%20e%20lo%20smaltimento%20dei%20rifiuti%20%28Ordinanza%20sui%20rifiuti%2C%20OPSR%29.md) | Ordinanza del 4 dicembre 2015 sulla prevenzione e lo smaltimento dei rifiuti (Ordinanza sui rifiuti, OPSR) | OPSR | 2016-01-01 | 2016-01-01 ([RU 2015 5699](https://fedlex.data.admin.ch/eli/oc/2015/891)) |
+| [814.600](814.600%20Ordinanza%20sulla%20prevenzione%20e%20lo%20smaltimento%20dei%20rifiuti%20%28Ordinanza%20sui%20rifiuti%2C%20OPSR%29.md) | Ordinanza del 4 dicembre 2015 sulla prevenzione e lo smaltimento dei rifiuti (Ordinanza sui rifiuti, OPSR) | OPSR | 2016-01-01 | 2016-07-19 ([RU 2016 2629](https://fedlex.data.admin.ch/eli/oc/2016/417)) |
 | [814.610](814.610%20Ordinanza%20sul%20traffico%20di%20rifiuti%20%28OTRif%29.md) | Ordinanza del 22 giugno 2005 sul traffico di rifiuti (OTRif) | OTRif | 2006-01-01 | 2016-07-01 ([RU 2016 1117](https://fedlex.data.admin.ch/eli/oc/2016/207)) |
 | [814.610.1](814.610.1%20Ordinanza%20del%20DATEC%20sulle%20liste%20per%20il%20traffico%20di%20rifiuti.md) | Ordinanza del DATEC del 18 ottobre 2005 sulle liste per il traffico di rifiuti |  | 2006-01-01 | 2016-07-01 ([RU 2016 1125](https://fedlex.data.admin.ch/eli/oc/2016/208)) |
 | [814.620](814.620%20Ordinanza%20concernente%20la%20restituzione%2C%20la%20ripresa%20e%20lo%20smaltimento%20degli%20apparecchi%20elettrici%E2%80%A6%20%28ORSAE%29.md) | Ordinanza del 14 gennaio 1998 concernente la restituzione, la ripresa e lo smaltimento degli apparecchi elettrici ed elettronici (ORSAE) | ORSAE | 1998-07-01 | 2006-01-01 ([RU 1999 1408](https://fedlex.data.admin.ch/eli/oc/1999/207)) |
