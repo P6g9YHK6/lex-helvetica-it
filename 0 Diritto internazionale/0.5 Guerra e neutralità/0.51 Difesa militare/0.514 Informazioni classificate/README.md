@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -14,4 +14,5 @@
 | [0.514.134.51](0.514.134.51%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Finlandia%20sulla%20reciproca%20protezione%20delle%E2%80%A6%20%28con%20all.%29.md) | Accordo del 28 gennaio 2014 tra il Consiglio federale svizzero e il Governo della Repubblica di Finlandia sulla reciproca protezione delle informazioni classificate (con all.) |  | 2014-11-01 | 2014-11-01 ([RU 2014 3205](https://fedlex.data.admin.ch/eli/oc/2014/548)) |
 | [0.514.134.91](0.514.134.91%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Francese%20sullo%20scambio%20e%20la%20reciproca%20protezione%E2%80%A6%20%28con%20all.%29.md) | Accordo del 16 agosto 2006 fra il Consiglio federale svizzero e il Governo della Repubblica Francese sullo scambio e la reciproca protezione delle informazioni classificate (con all.) |  | 2007-02-01 | 2007-02-01 ([RU 2007 257](https://fedlex.data.admin.ch/eli/oc/2007/50)) |
 | [0.514.144.91](0.514.144.91%20Accordo%20tra%20il%20Consiglio%20federale%20svizzero%2C%20e%20il%20Governo%20dello%20Stato%20di%20Israele%20sulla%20protezione%E2%80%A6%20%282012%29.md) | Accordo del 2 febbraio 2012 tra il Consiglio federale svizzero, e il Governo dello Stato di Israele sulla protezione di informazioni classificate |  | 2012-02-02 | 2012-02-02 ([RU 2012 1497](https://fedlex.data.admin.ch/eli/oc/2012/206)) |
+| [0.514.168.91](0.514.168.91%20Accordo%20tra%20il%20Dipartimento%20federale%20della%20difesa%2C%20della%20protezione%20della%20popolazione%20e%20dello%E2%80%A6%20%282016%29.md) | Accordo del 19 maggio 2016 tra il Dipartimento federale della difesa, della protezione della popolazione e dello sport della Confederazione Svizzera e il Ministero della difesa della Repubblica di Singapore sulla protezione di informazioni classificate scambiate nell'ambito della difesa |  | 2016-07-25 | 2016-07-25 ([RU 2016 2895](https://fedlex.data.admin.ch/eli/oc/2016/480)) |
 | [0.514.174.31](0.514.174.31%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Ceca%20sullo%20scambio%20e%20la%20reciproca%20protezione%E2%80%A6%20%282011%29.md) | Accordo del 26 gennaio 2011 tra il Consiglio federale svizzero e il Governo della Repubblica Ceca sullo scambio e la reciproca protezione di informazioni classificate |  | 2011-09-01 | 2011-09-01 ([RU 2011 3813](https://fedlex.data.admin.ch/eli/oc/2011/542)) |
