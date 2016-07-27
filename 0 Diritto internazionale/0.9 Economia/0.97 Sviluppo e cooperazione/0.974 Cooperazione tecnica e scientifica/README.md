@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 56](https://img.shields.io/badge/Atti-56-A3261F)
+![Atti: 57](https://img.shields.io/badge/Atti-57-A3261F)
 
 ## Settori
 
@@ -39,6 +39,7 @@
 | [0.974.232.1](0.974.232.1%20Accordo%20quadro%20con%20il%20Governo%20della%20Repubblica%20araba%20d%27Egitto%20concernente%20la%20cooperazione%E2%80%A6%20%282013%29.md) | Accordo quadro del 20 gennaio 2013 tra il Consiglio federale svizzero e il Governo della Repubblica araba d'Egitto concernente la cooperazione tecnica e finanziaria e l'aiuto umanitario |  | 2013-11-26 | 2013-11-26 ([RU 2014 147](https://fedlex.data.admin.ch/eli/oc/2014/18)) |
 | [0.974.232.3](0.974.232.3%20Accordo%20quadro%20con%20il%20Governo%20della%20Repubblica%20di%20El%20Salvador%20%281999%29.md) | Accordo quadro del 23 luglio 1999 tra il Consiglio federale svizzero e il Governo della Repubblica di El Salvador |  | 1999-10-14 | 1999-10-14 ([RU 2001 60](https://fedlex.data.admin.ch/eli/oc/2001/12)) |
 | [0.974.232.7](0.974.232.7%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20dell%27Equatore%20%281969%29.md) | Accordo di cooperazione tecnica e scientifica del 4 luglio 1969 tra la Confederazione Svizzera e la Repubblica dell'Equatore |  | 1970-01-02 | 1977-11-25 ([RU 1978 497](https://fedlex.data.admin.ch/eli/oc/1978/497_497_497)) |
+| [0.974.234.1](0.974.234.1%20Accordo%20quadro%20con%20il%20Governo%20della%20Repubblica%20federale%20democratica%20d%E2%80%99Etiopia%20concernente%E2%80%A6%20%282015%29.md) | Accordo quadro tra il Consiglio federale svizzero e il Governo della Repubblica federale democratica d’Etiopia concernente l’aiuto umanitario e la cooperazione tecnica e finanziaria |  | 2016-07-28 | 2016-07-28 ([RU 2021 786](https://fedlex.data.admin.ch/eli/oc/2021/786)) |
 | [0.974.236.0](0.974.236.0%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Georgia%20concernente%E2%80%A6%20%282005%29.md) | Accordo del 17 gennaio 2005 tra il Governo della Confederazione Svizzera e il Governo della Georgia concernente la cooperazione tecnica, finanziaria e umanitaria |  | 2006-05-10 | 2006-05-10 ([RU 2006 3907](https://fedlex.data.admin.ch/eli/oc/2006/584)) |
 | [0.974.241.4](0.974.241.4%20Accordo%20di%20cooperazione%20tecnica%20con%20la%20Repubblica%20dell%27Honduras%20%281978%29.md) | Accordo di cooperazione tecnica del 7 dicembre 1978 tra la Confederazione Svizzera e la Repubblica dell'Honduras |  | 1978-12-07 | 1978-12-07 ([RU 1979 1312](https://fedlex.data.admin.ch/eli/oc/1979/1312_1312_1312)) |
 | [0.974.242.3](0.974.242.3%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20il%20Governo%20dell%27India%20%281966%29.md) | Accordo di cooperazione tecnica e scientifica del 27 settembre 1966 tra la Confederazione Svizzera e il Governo dell'India |  | 1966-09-27 | 1966-09-27 ([RU 1966 1555](https://fedlex.data.admin.ch/eli/oc/1966/1517_1567_1555)) |
