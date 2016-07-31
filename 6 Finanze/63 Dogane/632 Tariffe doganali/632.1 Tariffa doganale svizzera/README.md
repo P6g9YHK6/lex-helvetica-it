@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [632.10](632.10%20Legge%20sulla%20tariffa%20delle%20dogane%20%28LTD%29.md) | Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD) | LTD | 1988-01-01 | 2016-07-01 ([RU 2016 1401](https://fedlex.data.admin.ch/eli/oc/2016/273)) |
+| [632.10](632.10%20Legge%20sulla%20tariffa%20delle%20dogane%20%28LTD%29.md) | Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD) | LTD | 1988-01-01 | 2016-08-01 ([RU 2016 2429](https://fedlex.data.admin.ch/eli/oc/2016/391)) |
 | [632.102.1](632.102.1%20Ordinanza%20sulla%20riduzione%20temporanea%20delle%20aliquote%20di%20dazio%20per%20tessili%20%282015%29.md) | Ordinanza del 18 novembre 2015 sulla riduzione temporanea delle aliquote di dazio per tessili |  | 2016-01-01 | 2016-01-01 ([RU 2015 4935](https://fedlex.data.admin.ch/eli/oc/2015/807)) |
 | [632.104](632.104%20Ordinanza%20sull%27entrata%20in%20vigore%20delle%20aliquote%20di%20dazio%20della%20tariffa%20generale%20convenute%E2%80%A6.md) | Ordinanza del 7 dicembre 1998 sull'entrata in vigore delle aliquote di dazio della tariffa generale convenute nell'ambito dell'Accordo OMC |  | 1999-01-01 | 2002-01-01 ([RU 2001 2409](https://fedlex.data.admin.ch/eli/oc/2001/347)) |
 | [632.110.411](632.110.411%20Ordinanza%20concernente%20l%27importazione%20e%20l%27esportazione%20di%20formaggio%20con%20la%20Comunit%C3%A0%20europea%E2%80%A6.md) | Ordinanza dell' 8 marzo 2002 concernente l'importazione e l'esportazione di formaggio tra la Svizzera e la Comunità europea (Ordinanza sul commercio di formaggio con la CE) |  | 2002-06-01 | 2006-06-01 ([RU 2006 1131](https://fedlex.data.admin.ch/eli/oc/2006/198)) |
