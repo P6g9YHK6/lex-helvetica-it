@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [641.61](641.61%20Legge%20federale%20sull%27imposizione%20degli%20oli%20minerali%20%28LIOm%29.md) | Legge federale del 21 giugno 1996 sull'imposizione degli oli minerali (LIOm) | LIOm | 1997-01-01 | 2012-01-01 ([RU 2011 3331](https://fedlex.data.admin.ch/eli/oc/2011/451)) |
+| [641.61](641.61%20Legge%20federale%20sull%27imposizione%20degli%20oli%20minerali%20%28LIOm%29.md) | Legge federale del 21 giugno 1996 sull'imposizione degli oli minerali (LIOm) | LIOm | 1997-01-01 | 2016-08-01 ([RU 2016 2429](https://fedlex.data.admin.ch/eli/oc/2016/391)) |
 | [641.611](641.611%20Ordinanza%20sull%27imposizione%20degli%20oli%20minerali%20%28OIOm%29.md) | Ordinanza del 20 novembre 1996 sull'imposizione degli oli minerali (OIOm) | OIOm | 1997-01-01 | 2015-01-01 ([RU 2014 3133](https://fedlex.data.admin.ch/eli/oc/2014/528)) |
 | [641.611.21](641.611.21%20Ordinanza%20del%20DATEC%20concernente%20la%20prova%20del%20bilancio%20ecologico%20globale%20positivo%20dei%20carburanti%E2%80%A6.md) | Ordinanza del DATEC del 3 aprile 2009 concernente la prova del bilancio ecologico globale positivo dei carburanti ottenuti da materie prime rinnovabili (Ordinanza sull'ecobilancio dei carburanti, OECarb) | OECarb | 2009-04-15 | 2014-01-01 ([RU 2013 4145](https://fedlex.data.admin.ch/eli/oc/2013/765)) |
 | [641.612](641.612%20Ordinanza%20del%20DFF%20sulle%20agevolazioni%20fiscali%20per%20l%27imposta%20sugli%20oli%20minerali.md) | Ordinanza del DFF del 22 novembre 2013 sulle agevolazioni fiscali per l'imposta sugli oli minerali |  | 2014-01-01 | 2014-09-23 ([RU 2014 3041](https://fedlex.data.admin.ch/eli/oc/2014/513)) |
