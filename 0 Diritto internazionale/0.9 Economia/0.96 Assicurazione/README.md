@@ -2,10 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [0.961](0.961%20Assicurazione%20privata/) | Assicurazione privata | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="0.961%20Assicurazione%20privata/0.961.1%20Accordo%20con%20la%20CEE%20concernente%20l%27assicurazione%20diretta%20diversa%20dall%27assicurazione%20sulla%20vita%E2%80%A6%20%281989%29.md">0.961.1</a> Accordo del 10 ottobre 1989 tra la Confederazione Svizzera e la CEE concernente l&#x27;assicurazione diretta diversa dall&#x27;assicurazione sulla vita (con All., Protocollo, scambi di lettere, Dichiarazione e Atto finale)<br>📄 <a href="0.961%20Assicurazione%20privata/0.961.514%20Accordo%20con%20il%20Principato%20del%20Liechtenstein%20concernente%20l%27assicurazione%20diretta%E2%80%A6%20%28con%20all.%29.md">0.961.514</a> Accordo del 19 dicembre 1996 tra la Confederazione Svizzera e il Principato del Liechtenstein concernente l&#x27;assicurazione diretta e l&#x27;intermediazione assicurativa (con all.)</details> |
+| [0.961](0.961%20Assicurazione%20privata/) | Assicurazione privata | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="0.961%20Assicurazione%20privata/0.961.1%20Accordo%20con%20la%20CEE%20concernente%20l%27assicurazione%20diretta%20diversa%20dall%27assicurazione%20sulla%20vita%E2%80%A6%20%281989%29.md">0.961.1</a> Accordo del 10 ottobre 1989 tra la Confederazione Svizzera e la CEE concernente l&#x27;assicurazione diretta diversa dall&#x27;assicurazione sulla vita (con All., Protocollo, scambi di lettere, Dichiarazione e Atto finale)<br>📄 <a href="0.961%20Assicurazione%20privata/0.961.514%20Accordo%20con%20il%20Principato%20del%20Liechtenstein%20concernente%20l%27assicurazione%20diretta%E2%80%A6%20%28con%20all.%29.md">0.961.514</a> Accordo del 19 dicembre 1996 tra la Confederazione Svizzera e il Principato del Liechtenstein concernente l&#x27;assicurazione diretta e l&#x27;intermediazione assicurativa (con all.)<br>📄 <a href="0.961%20Assicurazione%20privata/0.961.514.1%20Accordo%20con%20il%20Principato%20del%20Liechtenstein%20concernente%20l%27assicurazione%20contro%20i%20danni%20causati%E2%80%A6%20%282015%29.md">0.961.514.1</a> Accordo del 10 luglio 2015 tra la Confederazione Svizzera e il Principato del Liechtenstein concernente l&#x27;assicurazione contro i danni causati dagli elementi naturali esercitata da imprese di assicurazione private</details> |
