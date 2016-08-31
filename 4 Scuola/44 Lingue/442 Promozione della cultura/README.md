@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
+![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
 
 ## Atti
 
@@ -26,6 +26,7 @@
 | [442.126](442.126%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%20per%20la%20lotta%20contro%20l%27illetteratismo.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 2016 per la lotta contro l'illetteratismo |  | 2016-01-01 | 2016-01-01 ([RU 2015 5613](https://fedlex.data.admin.ch/eli/oc/2015/876)) |
 | [442.127](442.127%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202012%C2%962015%20in%20favore%20della%20lettura%20%282011%29.md) | Ordinanza del DFI del 29 novembre 2011 concernente il regime di promozione 20122015 in favore della lettura |  | 2012-01-01 | 2012-01-01 ([RU 2011 6175](https://fedlex.data.admin.ch/eli/oc/2011/862)) |
 | [442.127](442.127%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%20in%20favore%20della%20lettura%20%282015%29.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 2016 in favore della lettura |  | 2016-01-01 | 2016-01-01 ([RU 2015 5615](https://fedlex.data.admin.ch/eli/oc/2015/877)) |
+| [442.127](442.127%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%20in%20favore%20della%20lettura.md) | Ordinanza del DFI del 5 luglio 2016 concernente il regime di promozione in favore della lettura |  | 2016-09-01 | 2016-09-01 ([RU 2016 2823](https://fedlex.data.admin.ch/eli/oc/2016/459)) |
 | [442.128](442.128%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202012%C2%962015%20in%20favore%20delle%20manifestazioni%E2%80%A6%20%282011%29.md) | Ordinanza del DFI del 29 novembre 2011 concernente il regime di promozione 20122015 in favore delle manifestazioni culturali e dei progetti destinati al grande pubblico |  | 2012-01-01 | 2012-01-01 ([RU 2011 6179](https://fedlex.data.admin.ch/eli/oc/2011/863)) |
 | [442.128](442.128%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%20in%20favore%20delle%20manifestazioni%20culturali%E2%80%A6%20%282015%29.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 2016 in favore delle manifestazioni culturali e dei progetti destinati al grande pubblico |  | 2016-01-01 | 2016-01-01 ([RU 2015 5619](https://fedlex.data.admin.ch/eli/oc/2015/878)) |
 | [442.129](442.129%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%C2%962020%20in%20favore%20delle%20case%20editrici%20%282015%29.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 20162020 in favore delle case editrici |  | 2016-01-01 | 2016-01-01 ([RU 2015 5623](https://fedlex.data.admin.ch/eli/oc/2015/879)) |
