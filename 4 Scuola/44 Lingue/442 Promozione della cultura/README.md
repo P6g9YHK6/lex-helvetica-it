@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -13,7 +13,8 @@
 | [442.121](442.121%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%E2%80%932017%20in%20favore%20dei%20musei%2C%20delle%E2%80%A6.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 20162017 in favore dei musei, delle collezioni e delle reti di terzi ai fini della salvaguardia del patrimonio culturale |  | 2016-01-01 | 2016-01-01 ([RU 2015 5591](https://fedlex.data.admin.ch/eli/oc/2015/871)) |
 | [442.122](442.122%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%20in%20favore%20della%20formazione%20musicale.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 2016 in favore della formazione musicale |  | 2016-01-01 | 2016-01-01 ([RU 2015 5597](https://fedlex.data.admin.ch/eli/oc/2015/872)) |
 | [442.123](442.123%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202017%E2%80%932020%20per%20i%20Premi%20svizzeri%2C%20i%20Gran%20Premi%E2%80%A6.md) | Ordinanza del DFI concernente il regime di promozione 2017–2020 per i Premi svizzeri, i Gran Premi svizzeri e gli acquisti |  | 2016-06-01 | 2016-06-01 ([RU 2016 1511](https://fedlex.data.admin.ch/eli/oc/2016/290)) |
-| [442.124](442.124%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%20in%20favore%20delle%20organizzazioni%E2%80%A6.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 2016 in favore delle organizzazioni di operatori culturali professionisti |  | 2016-01-01 | 2016-01-01 ([RU 2015 5605](https://fedlex.data.admin.ch/eli/oc/2015/874)) |
+| [442.124](442.124%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%20in%20favore%20delle%20organizzazioni%E2%80%A6%20%282015%29.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 2016 in favore delle organizzazioni di operatori culturali professionisti |  | 2016-01-01 | - |
+| [442.124](442.124%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%20in%20favore%20delle%20organizzazioni%20di%20operatori%E2%80%A6.md) | Ordinanza del DFI del 5 luglio 2016 concernente il regime di promozione in favore delle organizzazioni di operatori culturali professionisti |  | 2016-09-01 | 2016-09-01 ([RU 2016 2815](https://fedlex.data.admin.ch/eli/oc/2016/457)) |
 | [442.125](442.125%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%20in%20favore%20delle%20organizzazioni%E2%80%A6.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 2016 in favore delle organizzazioni di operatori culturali non professionisti |  | 2016-01-01 | 2016-01-01 ([RU 2015 5609](https://fedlex.data.admin.ch/eli/oc/2015/875)) |
 | [442.126](442.126%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%20per%20la%20lotta%20contro%20l%27illetteratismo.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 2016 per la lotta contro l'illetteratismo |  | 2016-01-01 | 2016-01-01 ([RU 2015 5613](https://fedlex.data.admin.ch/eli/oc/2015/876)) |
 | [442.127](442.127%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%20in%20favore%20della%20lettura.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 2016 in favore della lettura |  | 2016-01-01 | 2016-01-01 ([RU 2015 5615](https://fedlex.data.admin.ch/eli/oc/2015/877)) |
