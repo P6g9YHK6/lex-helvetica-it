@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Atti
 
@@ -31,4 +31,5 @@
 | [0.311.551](0.311.551%20Protocollo%20aggiuntivo%20alla%20Convenzione%20penale%20sulla%20corruzione%20%282003%29.md) | Protocollo aggiuntivo del 15 maggio 2003 alla Convenzione penale sulla corruzione |  | 2006-07-01 | 2015-11-12 ([RU 2015 5949](https://fedlex.data.admin.ch/eli/oc/2015/915)) |
 | [0.311.56](0.311.56%20Convenzione%20delle%20Nazioni%20Unite%20contro%20la%20corruzione%20%282003%29.md) | Convenzione del 31 ottobre 2003 delle Nazioni Unite contro la corruzione |  | 2009-10-24 | 2014-05-08 ([RU 2014 1193](https://fedlex.data.admin.ch/eli/oc/2014/250)) |
 | [0.312.1](0.312.1%20Statuto%20di%20Roma%20della%20Corte%20penale%20internazionale%20%281998%29.md) | Statuto di Roma della Corte penale internazionale del 17 luglio 1998 |  | 2002-07-01 | 2016-09-10 ([RU 2015 3825](https://fedlex.data.admin.ch/eli/oc/2015/644)) |
+| [0.312.12](0.312.12%20Emendamenti%20allo%20Statuto%20di%20Roma%20della%20Corte%20penale%20internazionale%20relativi%20ai%20crimini%20di%20guerra%20%282010%29.md) | Emendamenti allo Statuto di Roma del 10 giugno 2010 della Corte penale internazionale relativi ai crimini di guerra |  | 2016-09-10 | 2016-09-10 ([RU 2015 3833](https://fedlex.data.admin.ch/eli/oc/2015/645)) |
 | [0.312.5](0.312.5%20Convenzione%20europea%20relativa%20al%20risarcimento%20delle%20vittime%20di%20reati%20violenti%20%281983%29.md) | Convenzione europea del 24 novembre 1983 relativa al risarcimento delle vittime di reati violenti |  | 1993-01-01 | 2014-02-27 ([RU 2014 637](https://fedlex.data.admin.ch/eli/oc/2014/139)) |
