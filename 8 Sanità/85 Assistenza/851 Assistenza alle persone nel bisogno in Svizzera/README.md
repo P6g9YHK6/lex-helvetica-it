@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [851.1](851.1%20Legge%20federale%20sulla%20competenza%20ad%20assistere%20le%20persone%20nel%E2%80%A6%20%28Legge%20federale%20sull%27assistenza%2C%20LAS%29.md) | Legge federale del 24 giugno 1977 sulla competenza ad assistere le persone nel bisogno (Legge federale sull'assistenza, LAS) | LAS | 1979-01-01 | 2015-11-01 ([RU 2015 3857](https://fedlex.data.admin.ch/eli/oc/2015/653)) |
+| [851.1](851.1%20Legge%20federale%20sulla%20competenza%20ad%20assistere%20le%20persone%20nel%E2%80%A6%20%28Legge%20federale%20sull%27assistenza%2C%20LAS%29.md) | Legge federale del 24 giugno 1977 sulla competenza ad assistere le persone nel bisogno (Legge federale sull'assistenza, LAS) | LAS | 1979-01-01 | 2016-09-13 ([RU 2016 3171](https://fedlex.data.admin.ch/eli/oc/2016/532)) |
