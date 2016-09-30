@@ -2,28 +2,28 @@
 sr: "363"
 title: "Legge federale del 20 giugno 2003 sull'utilizzo di profili del DNA nel procedimento penale e per l'identificazione di persone sconosciute o scomparse (Legge sui profili del DNA)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2004/811/20150101/it"
-version_date: "2015-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2004/811/20161001/it"
+version_date: "2016-10-01"
 type: "Legge federale"
 adopted: "2003-06-20"
 in_force_since: "2005-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Legge federale sull’utilizzo di profili del DNA nel procedimento penale e per l’identificazione di persone sconosciute o scomparse 
+# Legge federale sull’utilizzo di profili del DNA nel procedimento penale e per l’identificazione di persone sconosciute o scomparse
 
-## (Legge sui profili del DNA)
+(Legge sui profili del DNA)
 
-del 20 giugno 2003 (Stato 1° gennaio 2015)
+del 20 giugno 2003 (Stato 1° ottobre 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 119 e 123 capoverso 1 della Costituzione federale[^legge_sui_profili_del_dna-1]; visto il messaggio del Consiglio federale dell’8 novembre 2000[^legge_sui_profili_del_dna-2],
+visti gli articoli 119 e 123 capoverso 1 della Costituzione federale[^preamble-1]; visto il messaggio del Consiglio federale dell’8 novembre 2000[^preamble-2],
 
 decreta:
 
-[^legge_sui_profili_del_dna-1]: RS 101 
-[^legge_sui_profili_del_dna-2]: FF 2001 11 
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [FF **2001** 11](https://fedlex.data.admin.ch/eli/fga/2001/29)
 
 ## Sezione 1: Disposizioni generali
 
@@ -37,24 +37,24 @@ decreta:
 
 <sup>2</sup> La presente legge ha in particolare lo scopo di accrescere l’efficacia del perseguimento penale; tale maggior efficacia va in particolare raggiunta facendo sì che:
 
-- a. mediante il confronto di profili del DNA: 1. si identifichino persone sospette o se ne scagionino altre,
-- 2. mediante l’analisi sistematica di materiale biologico si individuino più rapidamente nessi con reati e quindi, in particolare, gruppi di autori che operano in modo organizzato, autori di reati in serie o autori recidivi;
-- 3. si agevoli l’assunzione delle prove;
+  mediante il confronto di profili del DNA:
+  - 1. si identifichino persone sospette o se ne scagionino altre,
+  - 2. mediante l’analisi sistematica di materiale biologico si individuino più rapidamente nessi con reati e quindi, in particolare, gruppi di autori che operano in modo organizzato, autori di reati in serie o autori recidivi;
+  - 3. si agevoli l’assunzione delle prove;
+- a.
 - b. i profili del DNA possano essere confrontati nell’ambito dell’assistenza giudiziaria e dell’assistenza amministrativa in materia di polizia.
 
 <sup>3</sup> …[^art_1-2]
 
-[^art_1-1]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
-[^art_1-2]: Abrogato dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, con effetto dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_1-1]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_1-2]: Abrogato dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, con effetto dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
 
-### Art. 1a[^art_1a-1] <a id="art-1a"></a>
-
-Campo d’applicazione
+### Art. 1*a*[^art_1a-1] Campo d’applicazione <a id="art-1a"></a>
 
 Le disposizioni della sezione 2 della presente legge concernenti il procedimento penale non sono applicabili laddove il perseguimento o il giudizio di un reato sia disciplinato dal Codice di procedura penale del 5 ottobre 2007[^art_1a-2].
 
-[^art_1a-1]: Introdotto dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
-[^art_1a-2]: RS 312.0 
+[^art_1a-1]: Introdotto dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_1a-2]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
 
 ### Art. 2 Profilo del DNA e uso previsto <a id="art-2"></a>
 
@@ -75,7 +75,7 @@ Le disposizioni della sezione 2 della presente legge concernenti il procedimento
 
 <sup>2</sup> In caso di indagini a tappeto intraprese per far luce su un crimine, ai fini dell’analisi del DNA è possibile prelevare un campione, ad esempio uno striscio della mucosa orale, su persone che presentano determinate caratteristiche accertate in relazione alla commissione del fatto, al fine di identificarle quali possibili autori o scagionarle.
 
-<sup>3</sup> Tranne in caso di indagine a tappeto, si prescinde dall’analisi del campione fintanto che non sia certo che siano adempiute le condizioni di registrazione del profilo del DNA nel sistema d’informazione (art. 11).
+- <sup>3</sup> Tranne in caso di indagine a tappeto, si prescinde dall’analisi del campione fintanto che non sia certo che siano adempiute le condizioni di registrazione del profilo del DNA nel sistema d’informazione (art. 11).
 
 ### Art. 4 Rilevamento di tracce e prelievo di campioni su persone decedute <a id="art-4"></a>
 
@@ -87,12 +87,12 @@ Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’all
 
 - a.[^art_5-1] che sono state condannate a una pena detentiva o a una privazione della libertà superiore a un anno per aver commesso intenzionalmente un crimine;
 - b. che sono state condannate per un crimine o delitto intenzionale contro la vita o l’integrità della persona o contro l’integrità sessuale; oppure
-- c.[^art_5-2] nei cui confronti sono stati ordinati una misura terapeutica (art. 59–63 del Codice penale, CP[^art_5-3], l’internamento (art. 64 CP) o un collocamento (art. 15 della L del 20 giu. 2003[^art_5-4] sul diritto penale minorile.
+- c.[^art_5-2] nei cui confronti sono stati ordinati una misura terapeutica (art. 59–63 del Codice penale, CP[^art_5-3]), l’internamento (art. 64 CP) o un collocamento (art. 15 della L del 20 giu. 2003[^art_5-4] sul diritto penale minorile.
 
-[^art_5-1]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
-[^art_5-2]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
-[^art_5-3]: RS 311.0 
-[^art_5-4]: RS 311.1 
+[^art_5-1]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_5-2]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_5-3]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_5-4]: [RS **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
 
 ### Art. 6 Identificazione al di fuori del procedimento penale <a id="art-6"></a>
 
@@ -186,7 +186,7 @@ Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’all
 
 <sup>2</sup> I laboratori riconosciuti possono essere collegati online al sistema d’informazione. La decisione in merito al collegamento spetta al Dipartimento.
 
-[^art_12-1]: RS 235.1 
+[^art_12-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ### Art. 13 Collaborazione internazionale <a id="art-13"></a>
 
@@ -194,7 +194,7 @@ Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’all
 
 <sup>2</sup> La collaborazione internazionale presuppone che siano soddisfatte le condizioni del prelievo dei campioni giusta la presente legge e che sia garantita la possibilità di confrontare i profili del DNA.
 
-[^art_13-1]: RS 311.0 
+[^art_13-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ## Sezione 5: Trattamento di altri dati
 
@@ -216,14 +216,15 @@ Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’all
 
 <sup>3</sup> Il diritto all’informazione nonché il rifiuto, la limitazione o il differimento della stessa sono disciplinati dagli articoli 8 e 9 della legge federale del 19 giugno 1992[^art_15-1] sulla protezione dei dati.
 
-[^art_15-1]: RS 235.1 
+[^art_15-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ### Art. 16 Cancellazione dei profili del DNA di persone <a id="art-16"></a>
 
 <sup>1</sup> L’Ufficio federale cancella i profili del DNA di persone allestiti giusta gli articoli 3 e 5:
 
 - a. non appena, nel corso del procedimento, si è potuto scagionare la persona implicata;
-- b. dopo la morte della persona implicata; c. non appena il procedimento in corso si è concluso con una sentenza d’assoluzione passata in giudicato;
+- b. dopo la morte della persona implicata;
+- c. non appena il procedimento in corso si è concluso con una sentenza d’assoluzione passata in giudicato;
 - d. un anno dopo l’abbandono definitivo del procedimento;
 - e.[^art_16-1] cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale totale o parziale della pena;
 - f.[^art_16-2] cinque anni dopo il pagamento di una pena pecuniaria, dopo la fine di un lavoro di pubblica utilità o dopo l’esecuzione di una corrispondente pena da commutazione;
@@ -232,25 +233,26 @@ Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’all
 - i.[^art_16-6] cinque anni dopo l’esecuzione di una misura protettiva ai sensi degli articoli 12–14 DPMin;
 - j.[^art_16-7] dieci anni dopo l’esecuzione di una privazione della libertà ai sensi dell’articolo 25 DPMin;
 - k.[^art_16-8] dieci anni dopo la fine dell’esecuzione di un collocamento ai sensi dell’articolo 15 DPMin;
-- l.[^art_16-9] dieci anni dopo la fine dellʼinterdizione di esercitare unʼattività o del divieto di avere contatti e di accedere ad aree determinate ai sensi degli articoli 67 e 67b CP[^art_16-10], 50 e 50b del Codice penale militare del 13 giugno 1927[^art_16-11] o 16a DPMin, fatta salva una cancellazione successiva secondo il capoverso 4.
+- l.[^art_16-9] dieci anni dopo la fine dellʼinterdizione di esercitare unʼattività o del divieto di avere contatti e di accedere ad aree determinate ai sensi degli articoli 67 e 67*b* CP[^art_16-10], 50 e 50*b* del Codice penale militare del 13 giugno 1927[^art_16-11] o 16*a* DPMin, fatta salva una cancellazione successiva secondo il capoverso 4.
 
 <sup>2</sup> Nei casi di cui al capoverso 1 lettere c e d, il profilo del DNA non viene cancellato se l’assoluzione o l’abbandono del procedimento sono avvenuti per non imputabilità dell’autore.
 
 <sup>3</sup> Dopo 30 anni, l’Ufficio federale cancella tutti i profili del DNA che già non lo siano stati in virtù del capoverso 1. Rimane salva una cancellazione successiva secondo il capoverso 4.
 
-<sup>4</sup> In caso di esecuzione di una pena detentiva, di internamento o di misure terapeutiche, l’Ufficio federale cancella il profilo del DNA 20 anni dopo la liberazione dalla pena detentiva o dall’internamento o dopo l’esecuzione della misura.
+<sup>4</sup> In caso di esecuzione di una pena detentiva, di internamento, di misure terapeutiche o di espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927, l’Ufficio federale cancella il profilo del DNA 20 anni dopo la liberazione dalla pena detentiva o dall’internamento o dopo l’esecuzione della misura o dell’espulsione.[^art_16-12]
 
-[^art_16-1]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
-[^art_16-2]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
-[^art_16-3]: Introdotta dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
-[^art_16-4]: RS 311.1 
-[^art_16-5]: Introdotta dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
-[^art_16-6]: Introdotta dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
-[^art_16-7]: Introdotta dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
-[^art_16-8]: Introdotta dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
-[^art_16-9]: Introdotta dal n. 4 dell’all. alla LF del 13 dic. 2013 sullʼinterdizione di esercitare unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015 (RU 2014 2055; FF 2012 7765). 
-[^art_16-10]: RS 311.0 
-[^art_16-11]: RS 321.0 
+[^art_16-1]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_16-2]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_16-3]: Introdotta dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_16-4]: [RS **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
+[^art_16-5]: Introdotta dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_16-6]: Introdotta dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_16-7]: Introdotta dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_16-8]: Introdotta dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_16-9]: Introdotta dal n. 4 dell’all. alla LF del 13 dic. 2013 sullʼinterdizione di esercitare unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015 ([RU **2014** 2055](https://fedlex.data.admin.ch/eli/oc/2014/355); [FF **2012** 7765](https://fedlex.data.admin.ch/eli/fga/2012/1575)).
+[^art_16-10]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_16-11]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_16-12]: Nuovo testo giusta il n. 9 dell’all. alla LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 ([RU **2016** 2329](https://fedlex.data.admin.ch/eli/oc/2016/380); [FF **2013** 5163](https://fedlex.data.admin.ch/eli/fga/2013/1078)).
 
 ### Art. 17 Cancellazioni subordinate a consenso <a id="art-17"></a>
 
@@ -258,20 +260,16 @@ Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’all
 
 <sup>2</sup> Si può prescindere dal chiedere il consenso a un’autorità estera.
 
-[^art_17-1]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607). 
+[^art_17-1]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
 
-### Art. 18 <a id="art-18"></a>
-
-Cancellazione dei profili del DNA di tracce e di campioni di persone defunte
+### Art. 18 Cancellazione dei profili del DNA di tracce e di campioni di persone defunte <a id="art-18"></a>
 
 L’Ufficio federale cancella i profili del DNA ricavati secondo l’articolo 4 da tracce o da campioni di persone defunte:
 
 - a. su richiesta dell’autorità competente; questa chiede la cancellazione non appena la traccia può essere attribuita a una persona che non entra in linea di conto come autrice del reato;
 - b. d’ufficio dopo 30 anni, eccetto in caso di reati imprescrittibili.
 
-### Art. 19 <a id="art-19"></a>
-
-Cancellazione dei profili del DNA allestiti al di fuori di procedimenti penali
+### Art. 19 Cancellazione dei profili del DNA allestiti al di fuori di procedimenti penali <a id="art-19"></a>
 
 I profili del DNA allestiti al di fuori di procedimenti penali ai sensi dell’articolo 6 vengono cancellati non appena la persona in questione è identificata, in ogni caso però dopo 50 anni.
 
@@ -294,7 +292,7 @@ I Cantoni provvedono all’esecuzione della presente legge negli ambiti di loro 
 Il Consiglio federale emana le disposizioni d’esecuzione; vi disciplina in particolare:
 
 - a. il trattamento dei dati giusta la presente legge; in particolare l’inserimento di dati nel sistema d’informazione;
-- b. le modalità d’identificazione di persone sconosciute viventi o decedute non-ché di persone scomparse;
+- b. le modalità d’identificazione di persone sconosciute viventi o decedute nonché di persone scomparse;
 - c. l’organizzazione e le procedure di allestimento di profili del DNA;
 - d. le condizioni e la procedura di riconoscimento dei laboratori;
 - e. la comunicazione della conclusione del procedimento all’Ufficio federale;
@@ -308,8 +306,8 @@ Il Consiglio federale emana le disposizioni d’esecuzione; vi disciplina in par
 
 <sup>3</sup> Nei confronti di persone che, prima dell’entrata in vigore della presente legge, sono state condannate senza condizionale a una pena detentiva superiore a un anno o contro le quali è stata ordinata una misura privativa della libertà secondo gli articoli secondo gli articoli 59, 61 o 64 CP[^art_23-2], può essere prelevato un campione, nonché allestito e registrato nel sistema d’informazione un profilo del DNA, fintanto che dura la pena o la misura, ma comunque non oltre un anno dopo l’entrata in vigore della presente legge.
 
-[^art_23-1]: [RU 2000 1715, 2002 111 art. 19 n. 1] 
-[^art_23-2]: RS 311.0 
+[^art_23-1]: [[RU **2000** 1715](https://fedlex.data.admin.ch/eli/oc/2000/258), [**2002** 111](https://fedlex.data.admin.ch/eli/oc/2002/20)art. 19 n. 1]
+[^art_23-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ### Art. 24 Referendum ed entrata in vigore <a id="art-24"></a>
 
@@ -317,6 +315,6 @@ Il Consiglio federale emana le disposizioni d’esecuzione; vi disciplina in par
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200528
+Data dell’entrata in vigore: 1° gennaio 2005[^art_24-1]
 
-<sup>28</sup> DCF del 3 dic. 2004. 
+[^art_24-1]: DCF del 3 dic. 2004.
