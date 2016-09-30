@@ -3,8 +3,8 @@ sr: "361"
 title: "Legge federale del 13 giugno 2008 sui sistemi d'informazione di polizia della Confederazione (LSIP)"
 short: "LSIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20151001/it"
-version_date: "2015-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20161001/it"
+version_date: "2016-10-01"
 type: "Legge federale"
 adopted: "2008-06-13"
 in_force_since: "2008-12-05"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LSIP)
 
-del 13 giugno 2008 (Stato 1° ottobre 2015)
+del 13 giugno 2008 (Stato 1° ottobre 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -94,7 +94,7 @@ Durata di conservazione, cancellazione, archiviazione e distruzione dei dati
 <sup>4</sup> Il Ministero pubblico della Confederazione fornisce le informazioni concernenti i dati trattati nel sistema d’informazione di cui all’articolo 10. Le restrizioni sono rette dall’articolo 108 del Codice di procedura penale del 5 ottobre 2007[^art_7-5] (CPP).[^art_7-6]
 
 [^art_7-1]: RS 235.1 
-[^art_7-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo. 
+[^art_7-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo. 
 [^art_7-3]: RS 142.20 
 [^art_7-4]: Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195). 
 [^art_7-5]: RS 312.0 
@@ -274,16 +274,16 @@ Sistema d’informazione per l’identificazione di persone nell’ambito di pro
 - a. arrestare una persona o individuarne il luogo di dimora nell’ambito di un’inchiesta penale o dell’esecuzione di una pena o di una misura;
 - b.[^art_15-2] trattenere una persona per applicarle una misura di protezione dei minori o degli adulti o per ricoverarla a scopo di assistenza;
 - c. individuare il luogo di dimora di persone scomparse;
-- d.[^art_15-3] eseguire misure di allontanamento e misure coercitive nei confronti di stranieri secondo l’articolo 121 capoverso 2 della Costituzione federale, la LStr[^art_15-4] e la legge del 26 giugno 1998[^art_15-5] sull’asilo;
+- d.[^art_15-3] eseguire misure di allontanamento e misure coercitive nei confronti di stranieri secondo l’articolo 121 capoverso 2 della Costituzione federale, l’articolo 66a o 66a<sup>bis</sup> del Codice penale[^art_15-4] o l’articolo 49a o 49a<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^art_15-5], la legge federale del 16 dicembre 2005[^art_15-6] sugli stranieri e la legge del 26 giugno 1998[^art_15-7] sull’asilo;
 
-d<sup>bis</sup>.[^art_15-6] confrontare in modo sistematico i dati del sistema d’informazione sui passeggeri con il sistema di ricerca informatizzato di polizia, conformemente all’articolo 104a capoverso 4 LStr;
+d<sup>bis</sup>.[^art_15-8] confrontare in modo sistematico i dati del sistema d’informazione sui passeggeri con il sistema di ricerca informatizzato di polizia, conformemente all’articolo 104a capoverso 4 LStr;
 
 - e. comunicare disconoscimenti di licenze di condurre straniere non valide in Svizzera;
 - f. individuare il luogo di dimora di conducenti di veicoli a motore sprovvisti di un’assicurazione di responsabilità civile;
 - g. ricercare veicoli e oggetti smarriti o rubati;
-- h. segnalare le persone nei confronti delle quali è stato pronunciato un divieto di recarsi in un Paese determinato ai sensi dell’articolo 24c della legge federale del 21 marzo 1997[^art_15-7] sulle misure per la salvaguardia della sicurezza interna (LMSI); i.[^art_15-8] prevenire il rapimento internazionale di minori, previo ordine di un’autorità giudiziaria o dell’autorità di protezione dei minori;
+- h. segnalare le persone nei confronti delle quali è stato pronunciato un divieto di recarsi in un Paese determinato ai sensi dell’articolo 24c della legge federale del 21 marzo 1997[^art_15-9] sulle misure per la salvaguardia della sicurezza interna (LMSI); i.[^art_15-10] prevenire il rapimento internazionale di minori, previo ordine di un’autorità giudiziaria o dell’autorità di protezione dei minori;
 - j. procedere alla sorveglianza discreta o al controllo mirato di persone e veicoli per avviare un procedimento penale o prevenire minacce per la pubblica sicurezza.
-- k. controllare le persone in esecuzione di pena o di misura che hanno commesso uno dei reati di cui all’articolo 64 capoverso 1 del Codice penale[^art_15-9].
+- k. controllare le persone in esecuzione di pena o di misura che hanno commesso uno dei reati di cui all’articolo 64 capoverso 1 del Codice penale[^art_15-11].
 
 <sup>2</sup> Il sistema contiene i dati che permettono di identificare le persone e gli oggetti ricercati e i dati relativi alle circostanze della ricerca, alle misure da adottare in caso di ritrovamento, alle autorità competenti, a terzi implicati (testimoni, danneggiati, rappresentanti legali, detentori, inventori) e ai reati non chiariti.
 
@@ -292,9 +292,9 @@ d<sup>bis</sup>.[^art_15-6] confrontare in modo sistematico i dati del sistema d
 - a. fedpol, per l’adempimento dei compiti secondo il capoverso 1;
 - b. la Commissione federale delle case da gioco, per l’adempimento dei compiti secondo il capoverso 1 lettere a e g;
 - c. il Ministero pubblico della Confederazione, per l’adempimento dei compiti secondo il capoverso 1 lettera a;
-- d. l’Autorità centrale in materia di rapimento internazionale dei minori secondo la Convenzione del 25 ottobre 1980[^art_15-10] sugli aspetti civili del rapimento inter-nazionale dei minori, per l’adempimento dei compiti secondo il capoverso 1 lettere c ed i;
-- e. l’Ufficio federale di giustizia, nell’ambito dell’applicazione dalla legge federale del 20 marzo 1981[^art_15-11] sull’assistenza internazionale in materia penale, per l’adempimento dei compiti secondo il capoverso 1 lettere a e g;
-- f.[^art_15-12] la SEM, per l’adempimento dei compiti secondo il capoverso 1 lettere d e d<sup>bis</sup>;
+- d. l’Autorità centrale in materia di rapimento internazionale dei minori secondo la Convenzione del 25 ottobre 1980[^art_15-12] sugli aspetti civili del rapimento inter-nazionale dei minori, per l’adempimento dei compiti secondo il capoverso 1 lettere c ed i;
+- e. l’Ufficio federale di giustizia, nell’ambito dell’applicazione dalla legge federale del 20 marzo 1981[^art_15-13] sull’assistenza internazionale in materia penale, per l’adempimento dei compiti secondo il capoverso 1 lettere a e g;
+- f.[^art_15-14] la SEM, per l’adempimento dei compiti secondo il capoverso 1 lettere d e d<sup>bis</sup>;
 - g. la Direzione generale delle dogane, per l’adempimento dei compiti secondo il capoverso 1 lettere a e g;
 - h. le autorità della giustizia militare, per l’adempimento dei compiti secondo il capoverso 1 lettera a;
 - i. le autorità cantonali di polizia, per l’adempimento dei compiti secondo il capoverso 1;
@@ -309,26 +309,28 @@ d<sup>bis</sup>.[^art_15-6] confrontare in modo sistematico i dati del sistema d
 - e. gli uffici della circolazione stradale, per quanto concerne i veicoli;
 - f. l’autorità incaricata di effettuare i controlli di sicurezza conformemente all’articolo 21 capoverso 1 LMSI;
 - g. la Segreteria di Stato dell’economia e le autorità cantonali e comunali competenti nel settore della migrazione e del mercato del lavoro, per verificare se uno straniero è iscritto nel sistema d’informazione;
-- h. le autorità di rilascio di cui all’articolo 4 della legge del 22 giugno 2001[^art_15-13] sui documenti d’identità, per accertare se esistono eventuali motivi per rifiutare il rilascio di documenti d’identità;
-- i.[^art_15-14] il SIC, per la ricerca del luogo di dimora di persone e per la ricerca di veicoli conformemente alla LMSI;
+- h. le autorità di rilascio di cui all’articolo 4 della legge del 22 giugno 2001[^art_15-15] sui documenti d’identità, per accertare se esistono eventuali motivi per rifiutare il rilascio di documenti d’identità;
+- i.[^art_15-16] il SIC, per la ricerca del luogo di dimora di persone e per la ricerca di veicoli conformemente alla LMSI;
 - j. le altre autorità giudiziarie e amministrative designate mediante ordinanza dal Consiglio federale.
 
 <sup>5</sup> Il sistema di ricerca informatizzato di persone e oggetti può essere collegato con altri sistemi d’informazione per consentire agli utenti menzionati al capoverso 4 di consultare gli altri sistemi d’informazione con un’unica interrogazione, sempre che essi dispongano dei necessari diritti d’accesso.
 
 [^art_15-1]: Nuovo testo giusta il n. 16a dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725, 2012 7501; FF 2006 6391). 
 [^art_15-2]: Nuovo testo giusta il n. 16a dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725, 2012 7501; FF 2006 6391). 
-[^art_15-3]: Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195). 
-[^art_15-4]: RS 142.20 
-[^art_15-5]: RS 142.31 
-[^art_15-6]: Introdotta dal n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195). 
-[^art_15-7]: RS 120 
-[^art_15-8]: Nuovo testo giusta il n. 16a dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725, 2012 7501; FF 2006 6391). 
-[^art_15-9]: RS 311.0 
-[^art_15-10]: RS 0.211.230.02 
-[^art_15-11]: RS 351.1 
-[^art_15-12]: Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195). 
-[^art_15-13]: RS 143.1 
-[^art_15-14]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). 
+[^art_15-3]: Nuovo testo giusta il n. 8 dell’all. alla LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163). 
+[^art_15-4]: RS 311.0 
+[^art_15-5]: RS 321.0 
+[^art_15-6]: RS 142.20 
+[^art_15-7]: RS 142.31 
+[^art_15-8]: Introdotta dal n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195). 
+[^art_15-9]: RS 120 
+[^art_15-10]: Nuovo testo giusta il n. 16a dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725, 2012 7501; FF 2006 6391). 
+[^art_15-11]: RS 311.0 
+[^art_15-12]: RS 0.211.230.02 
+[^art_15-13]: RS 351.1 
+[^art_15-14]: Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195). 
+[^art_15-15]: RS 143.1 
+[^art_15-16]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). 
 
 ### Art. 16 Parte nazionale del Sistema d’informazione Schengen <a id="art-16"></a>
 
@@ -495,25 +497,12 @@ Il coordinamento tra la presente legge e le disposizioni di altri atti normativi
 
 Le leggi federali qui appresso sono modificate come segue: Allegato 2 (art. 21)
 
-## I. Coordinamento con il Codice di procedura penale
+…[^modifica_del_diritto_vigente-1]
 
-1\.  ...[^i_coordinamento_con_il_codice_di_procedu-1]
+[^modifica_del_diritto_vigente-1]: Le disp. di coordinamento possono essere consultate alla RU 2008 4989. 
 
-2\. All’entrata in vigore del CPP[^i_coordinamento_con_il_codice_di_procedu-2] gli articoli 7 capoverso 4 e 10 capoverso 3 LSIP ricevono il tenore seguente:
+Data dell’entrata in vigore: 5 dicembre 200855
 
-…
+<sup>55</sup> DCF del 15 ott. 2008. 
 
-[^i_coordinamento_con_il_codice_di_procedu-1]: Le disp. di coordinamento possono essere consultate alla RU 2008 4989. 
-[^i_coordinamento_con_il_codice_di_procedu-2]: Il CPP entra in vigore il 1° gen. 2011. 
-
-## II. ...
-
-…[^ii-1]
-
-[^ii-1]: Le disp. di coordinamento possono essere consultate alla RU 2008 4989. 
-
-Data dell’entrata in vigore: 5 dicembre 200853
-
-<sup>53</sup> DCF del 15 ott. 2008. 
-
-<sup>54</sup> Le mod. possono essere consultate alla RU 2008 4989. 
+<sup>56</sup> Le mod. possono essere consultate alla RU 2008 4989. 
