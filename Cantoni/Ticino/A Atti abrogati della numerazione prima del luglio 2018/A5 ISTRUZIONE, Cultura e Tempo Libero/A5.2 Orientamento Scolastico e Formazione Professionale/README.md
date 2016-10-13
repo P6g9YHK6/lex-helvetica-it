@@ -2,13 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [5.2.1.1.2](5.2.1.1.2%20Regolamento%20sulla%20formazione%20empirica%20e%20sul%20tirocinio%20pratico.md) | Regolamento sulla formazione empirica e sul tirocinio pratico |  | 2001-08-01 | 2001-08-01 |
 | [5.2.2.6](5.2.2.6%20Convenzione%20tra%20la%20Repubblica%20e%20Cantone%20del%20Ticino%20e%20il%20Conservatorio%20della%20Svizzera%20italiana%E2%80%A6.md) | Convenzione tra la Repubblica e Cantone del Ticino e il Conservatorio della Svizzera italiana concernente il sussidio cantonale alla sezione professionale dell’Istituto |  | 2002-07-12 | 2002-07-12 |
 | [5.2.2.6.1](5.2.2.6.1%20Decreto%20legislativo%20concernente%20la%20modifica%20della%20convenzione%20di%20sussidio%20del%20Conservatorio%E2%80%A6.md) | Decreto legislativo concernente la modifica della convenzione di sussidio del Conservatorio della Svizzera italiana |  | 2002-07-12 | 2002-07-12 |
 | [5.2.3.1.1](5.2.3.1.1%20Decreto%20legislativo%20concernente%20la%20ratifica%20del%20nuovo%20Accordo%20intercantonale%20sui%20contributi%20alle%E2%80%A6.md) | Decreto legislativo concernente la ratifica del nuovo Accordo intercantonale sui contributi alle spese di formazione nelle scuole professionali di base (Accordo sulle scuole professionali di base, ASPr), del 22 giugno 2006 |  | 2007-03-23 | 2007-03-23 |
