@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -15,3 +15,4 @@
 | [0.444.132.11](0.444.132.11%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Araba%20d%27Egitto%20sull%27importazione%20e%20il%20transito%E2%80%A6%20%28con%20all.%29.md) | Accordo del 14 aprile 2010 tra il Consiglio federale svizzero e il Governo della Repubblica Araba d'Egitto sull'importazione e il transito illeciti nonché il rimpatrio di antichità nel luogo di origine (con all.) |  | 2011-02-20 | 2011-02-20 ([RU 2011 1711](https://fedlex.data.admin.ch/eli/oc/2011/257)) |
 | [0.444.137.21](0.444.137.21%20Accordo%20tra%20il%20Consiglio%20federale%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%28con%20All.%29.md) | Accordo del 15 maggio 2007 tra il Consiglio federale della Confederazione Svizzera e il Governo della Repubblica Ellenica sull'importazione, il transito e il rimpatrio di beni culturali (con All.) |  | 2011-04-13 | 2011-04-13 ([RU 2011 1537](https://fedlex.data.admin.ch/eli/oc/2011/223)) |
 | [0.444.145.41](0.444.145.41%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Italiana%20sull%27importazione%20e%20il%20rimpatrio%20di%20beni%E2%80%A6%20%28con%20all.%29.md) | Accordo del 20 ottobre 2006 tra il Consiglio federale svizzero e il Governo della Repubblica Italiana sull'importazione e il rimpatrio di beni culturali (con all.) |  | 2008-04-27 | 2008-04-27 ([RU 2008 2023](https://fedlex.data.admin.ch/eli/oc/2008/287)) |
+| [0.444.164.11](0.444.164.11%20Accordo%20di%20cooperazione%20con%20il%20Governo%20della%20Repubblica%20del%20Per%C3%B9%20volto%20ad%20impedire%E2%80%A6%20%28con%20all.%29.md) | Accordo di cooperazione del 12 luglio 2016 tra il Consiglio federale svizzero e il Governo della Repubblica del Perù volto ad impedire il traffico illecito di beni culturali (con all.) |  | 2016-10-19 | 2016-10-19 ([RU 2016 3503](https://fedlex.data.admin.ch/eli/oc/2016/590)) |
