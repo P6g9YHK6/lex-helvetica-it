@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -30,6 +30,5 @@
 | [916.443.111](916.443.111%20Ordinanza%20del%20DFI%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%E2%80%A6%20%28OITE-UE-DFI%29.md) | Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Stati membri dell'UE, Islanda e Norvegia nonché Irlanda del Nord (OITE-UE-DFI) | OITE-UE-DFI | 2016-01-01 | 2016-08-27 ([RU 2016 2987](https://fedlex.data.admin.ch/eli/oc/2016/501)) |
 | [916.443.112](916.443.112%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20l%27introduzione%20della%20dermatosi%20nodulare%E2%80%A6.md) | Ordinanza dell'USAV del 20 luglio 2016 che istituisce provvedimenti per evitare l'introduzione della dermatosi nodulare (<i>Lumpy skin disease</i>) dalla Bulgaria e dalla Grecia |  | 2016-07-22 | 2016-08-09 ([RU 2016 2811](https://fedlex.data.admin.ch/eli/oc/2016/456)) |
 | [916.443.112.349](916.443.112.349%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20l%27introduzione%20dell%27influenza%20aviaria%E2%80%A6.md) | Ordinanza dell'USAV del 5 gennaio 2016 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria dalla Francia |  | 2016-01-07 | 2016-02-27 ([RU 2016 629](https://fedlex.data.admin.ch/eli/oc/2016/120)) |
-| [916.443.114.54](916.443.114.54%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20l%27introduzione%20dell%27influenza%20aviaria%E2%80%A6.md) | Ordinanza dell'USAV del 12 maggio 2016 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria dall'Italia |  | 2016-05-14 | 2016-05-14 ([RU 2016 1361](https://fedlex.data.admin.ch/eli/oc/2016/268)) |
 | [916.443.14](916.443.14%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20da%20compagnia%20%28OITEAc%29.md) | Ordinanza del 28 novembre 2014 concernente l'importazione, il transito e l'esportazione di animali da compagnia (OITEAc) | OITEAc | 2014-12-29 | 2016-09-01 ([RU 2016 2273](https://fedlex.data.admin.ch/eli/oc/2016/364)) |
 | [916.472](916.472%20Ordinanza%20sulle%20tasse%20dell%27Ufficio%20federale%20della%20sicurezza%E2%80%A6%20%28Ordinanza%20sulle%20tasse%20dell%27USAV%29.md) | Ordinanza del 30 ottobre 1985 sulle tasse dell'Ufficio federale della sicurezza alimentare e di veterinaria (Ordinanza sulle tasse dell'USAV) |  | 1986-01-01 | 2016-01-01 ([RU 2015 5201](https://fedlex.data.admin.ch/eli/oc/2015/843)) |
