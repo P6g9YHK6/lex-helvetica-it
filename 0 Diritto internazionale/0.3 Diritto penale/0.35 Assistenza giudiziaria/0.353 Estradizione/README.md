@@ -14,7 +14,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.353.1](0.353.1%20Convenzione%20europea%20di%20estradizione%20%281957%29.md) | Convenzione europea di estradizione del 13 dicembre 1957 |  | 1967-03-20 | 2013-05-13 ([RU 2013 1481](https://fedlex.data.admin.ch/eli/oc/2013/346)) |
+| [0.353.1](0.353.1%20Convenzione%20europea%20di%20estradizione%20%281957%29.md) | Convenzione europea di estradizione del 13 dicembre 1957 |  | 1967-03-20 | 2016-11-01 ([RU 1967 839](https://fedlex.data.admin.ch/eli/oc/1967/805_845_839)) |
 | [0.353.11](0.353.11%20Protocollo%20addizionale%20alla%20Convenzione%20europea%20di%20estradizione%20%281975%29.md) | Protocollo addizionale del 15 ottobre 1975 alla Convenzione europea di estradizione |  | 1985-06-09 | 2013-05-13 ([RU 2013 1551](https://fedlex.data.admin.ch/eli/oc/2013/360)) |
 | [0.353.12](0.353.12%20Secondo%20protocollo%20addizionale%20alla%20Convenzione%20europea%20di%20estradizione%20%281978%29.md) | Secondo protocollo addizionale del 17 marzo 1978 alla Convenzione europea di estradizione |  | 1985-06-09 | 2012-08-08 ([RU 2012 4499](https://fedlex.data.admin.ch/eli/oc/2012/531)) |
 | [0.353.21](0.353.21%20Convenzione%20internazionale%20per%20la%20repressione%20degli%20attentati%20terroristici%20con%20esplosivo%20%281997%29.md) | Convenzione internazionale del 15 dicembre 1997 per la repressione degli attentati terroristici con esplosivo |  | 2003-10-23 | 2016-07-01 ([RU 2016 2551](https://fedlex.data.admin.ch/eli/oc/2016/400)) |
