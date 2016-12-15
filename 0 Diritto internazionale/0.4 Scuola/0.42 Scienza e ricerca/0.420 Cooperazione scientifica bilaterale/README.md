@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
@@ -18,6 +18,7 @@
 | [0.420.513.11](0.420.513.11%20Accordo%20tra%20l%27Ufficio%20federale%20della%20formazione%20professionale%20e%20della%20tecnologia%20%28UFFT%29%20a%20nome%E2%80%A6%20%282010%29.md) | Accordo del 14 settembre 2010 tra l'Ufficio federale della formazione professionale e della tecnologia (UFFT) a nome del Consiglio federale svizzero e il Segretariato di Eureka |  | 2010-09-14 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [0.420.513.111](0.420.513.111%20Accordo%20di%20partenariato%20con%20il%20Segretariato%20di%20Eureka%20%282016%29.md) | Accordo di partenariato del 16 dicembre 2016 tra il Consiglio federale svizzero e il Segretariato di Eureka |  | 2016-12-16 | 2016-12-16 ([RU 2017 443](https://fedlex.data.admin.ch/eli/oc/2017/68)) |
 | [0.420.513.12](0.420.513.12%20Accordo%20tra%20l%27Ufficio%20federale%20della%20formazione%20professionale%20e%20della%20tecnologia%20%28UFFT%29%E2%80%A6%20%28con%20All.%29.md) | Accordo del 24 novembre 2010 tra l'Ufficio federale della formazione professionale e della tecnologia (UFFT) a nome del Consiglio federale svizzero e l'AAL International Association (Partecipazione della Svizzera al programma di ricerca e sviluppo AAL) (con All.) |  | 2010-11-24 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
+| [0.420.513.121](0.420.513.121%20Accordo%20di%20partenariato%20con%20l%27Associazione%20AAL%20%28AALA%29.md) | Accordo di partenariato del 16 dicembre 2016 tra il Consiglio federale svizzero e l'Associazione AAL (AALA) | AALA | 2016-12-16 | 2016-12-16 ([RU 2017 447](https://fedlex.data.admin.ch/eli/oc/2017/69)) |
 | [0.420.514.26](0.420.514.26%20Accordo%20di%20cooperazione%20in%20materia%20di%20terminologia%2C%20in%20forma%20di%20scambio%20di%20lettere%20con%E2%80%A6%20%28con%20All.%29.md) | Accordo del 13 novembre 1987 di cooperazione in materia di terminologia, in forma di scambio di lettere tra la Confederazione svizzera e la Comunità economica europea, la Comunità europea del carbone e dell'acciaio e la Comunità europea dell'energia atomica (con All.) |  | 1987-12-23 | 1987-12-23 ([RU 1988 914](https://fedlex.data.admin.ch/eli/oc/1988/914_914_914)) |
 | [0.420.518](0.420.518%20Accordo%20quadro%20di%20cooperazione%20scientifica%20e%20tecnica%20con%20le%20Comunit%C3%A0%20europee%20%281986%29.md) | Accordo quadro dell'8 gennaio 1986 di cooperazione scientifica e tecnica tra la Confederazione Svizzera e le Comunità europee |  | 1987-07-17 | 1987-07-17 ([RU 1986 183](https://fedlex.data.admin.ch/eli/oc/1986/183_183_183)) |
 | [0.420.518.03](0.420.518.03%20Accordo%20con%20la%20Comunit%C3%A0%20economica%20europea%20che%20stabilisce%20una%20cooperazione%20in%20materia%E2%80%A6%20%28con.%20All.%29.md) | Accordo del 19 dicembre 1989 tra la Confederazione Svizzera e la Comunità economica europea che stabilisce una cooperazione in materia di formazione nel quadro della realizzazione del Programma COMETT II (1990-1994) (con. All.) |  | 1990-04-01 | 1990-04-01 ([RU 1990 730](https://fedlex.data.admin.ch/eli/oc/1990/730_730_730)) |
