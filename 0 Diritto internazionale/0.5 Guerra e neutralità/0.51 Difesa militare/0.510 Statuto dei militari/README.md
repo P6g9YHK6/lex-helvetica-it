@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [0.510.136.1](0.510.136.1%20Accordo%20tra%20il%20Dipartimento%20federale%20della%20difesa%2C%20della%20protezione%20della%20popolazione%20e%20dello%E2%80%A6%20%28KFOR%29.md) | Accordo del 29 settembre 2003 tra il Dipartimento federale della difesa, della protezione della popolazione e dello sport, che agisce per conto del Consiglio federale svizzero, e il Ministero federale della difesa della Repubblica federale di Germania concernente la collaborazione e l'aiuto reciproco nella zona d'impiego in relazione con la presenza internazionale di sicurezza in Kosovo (KFOR) |  | 2003-09-29 | 2003-09-29 ([RU 2004 3665](https://fedlex.data.admin.ch/eli/oc/2004/502)) |
 | [0.510.163.1](0.510.163.1%20Accordo%20tra%20il%20capo%20del%20Dipartimento%20federale%20della%20difesa%2C%20della%20protezione%20della%20popolazione%E2%80%A6%20%28KFOR%29.md) | Accordo dell' 11 ottobre 2006 tra il capo del Dipartimento federale della difesa, della protezione della popolazione e dello sport, che agisce per conto del Consiglio federale svizzero, e il ministro federale della difesa della Repubblica d'Austria concernente la cooperazione e l'assistenza reciproca nel quadro della Kosovo Force (KFOR) |  | 2006-12-01 | 2006-12-01 ([RU 2007 3923](https://fedlex.data.admin.ch/eli/oc/2007/520)) |
 | [0.510.268.1](0.510.268.1%20Accordo%20con%20l%27Unione%20europea%20sulla%20partecipazione%20della%20Confederazione%20Svizzera%E2%80%A6%20%28con%20all.%29.md) | Accordo del 22 dicembre 2004 tra la Confederazione Svizzera e l'Unione europea sulla partecipazione della Confederazione Svizzera all'operazione dell'Unione europea di gestione militare della crisi in Bosnia e Erzegovina (operazione ALTHEA) (con all.) |  | 2005-02-01 | 2005-02-01 ([RU 2006 629](https://fedlex.data.admin.ch/eli/oc/2006/90)) |
+| [0.510.41](0.510.41%20Memorandum%20d%27intesa%20tra%20il%20Dipartimento%20federale%20della%20difesa%2C%20della%20protezione%E2%80%A6%20%28con%20all.%29.md) | Memorandum d'intesa del 19 dicembre 2016 tra il Dipartimento federale della difesa, della protezione della popolazione e dello sport e l'Organizzazione per la sicurezza e la cooperazione in Europa (OSCE) concernente il distacco di personale presso il Segretariato dell'OSCE a Vienna (con all.) |  | 2016-12-19 | 2016-12-19 ([RU 2017 549](https://fedlex.data.admin.ch/eli/oc/2017/97)) |
