@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -14,5 +14,6 @@
 | [0.651.367.31](0.651.367.31%20Accordo%20con%20Guernsey%20sullo%20scambio%20di%20informazioni%20in%20materia%20fiscale%20%282013%29.md) | Accordo dell' 11 settembre 2013 tra la Confederazione Svizzera e Guernsey sullo scambio di informazioni in materia fiscale |  | 2014-10-14 | 2014-10-14 ([RU 2014 3391](https://fedlex.data.admin.ch/eli/oc/2014/589)) |
 | [0.651.367.36](0.651.367.36%20Accordo%20con%20l%27Isola%20di%20Man%20sullo%20scambio%20di%20informazioni%20in%20materia%20fiscale%20%282013%29.md) | Accordo del 28 agosto 2013 tra la Confederazione Svizzera e l'Isola di Man sullo scambio di informazioni in materia fiscale |  | 2014-10-14 | 2014-10-14 ([RU 2014 3391](https://fedlex.data.admin.ch/eli/oc/2014/589)) |
 | [0.651.367.52](0.651.367.52%20Accordo%20con%20Jersey%20sullo%20scambio%20di%20informazioni%20in%20materia%20fiscale%20%282013%29.md) | Accordo del 16 settembre 2013 tra la Confederazione Svizzera e Jersey sullo scambio di informazioni in materia fiscale |  | 2014-10-14 | 2014-10-14 ([RU 2014 3391](https://fedlex.data.admin.ch/eli/oc/2014/589)) |
+| [0.651.374](0.651.374%20Accordo%20con%20Grenada%20sullo%20scambio%20di%20informazioni%20in%20materia%20fiscale%20%282015%29.md) | Accordo del 19 maggio 2015 tra la Confederazione Svizzera e Grenada sullo scambio di informazioni in materia fiscale |  | 2016-12-21 | 2016-12-21 ([RU 2017 47](https://fedlex.data.admin.ch/eli/oc/2017/18)) |
 | [0.651.672](0.651.672%20Accordo%20con%20la%20Repubblica%20di%20San%20Marino%20sullo%20scambio%20di%20informazioni%20in%20materia%20fiscale%20%282014%29.md) | Accordo del 16 maggio 2014 tra la Confederazione Svizzera e la Repubblica di San Marino sullo scambio di informazioni in materia fiscale |  | 2015-07-20 | 2015-07-20 ([RU 2015 2873](https://fedlex.data.admin.ch/eli/oc/2015/537)) |
 | [0.651.683](0.651.683%20Accordo%20con%20la%20Repubblica%20delle%20Seychelles%20sullo%20scambio%20di%20informazioni%20in%20materia%20fiscale%20%282014%29.md) | Accordo del 26 maggio 2014 tra la Confederazione Svizzera e la Repubblica delle Seychelles sullo scambio di informazioni in materia fiscale |  | 2015-08-10 | 2015-08-10 ([RU 2015 2973](https://fedlex.data.admin.ch/eli/oc/2015/564)) |
