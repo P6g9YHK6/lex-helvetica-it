@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [510.91](510.91%20Legge%20federale%20sui%20sistemi%20d%E2%80%99informazione%20militari%20e%20su%20altri%20sistemi%20d%E2%80%99informazione%20nel%20DDPS%20%28LSIM%29.md) | Legge federale del 3 ottobre 2008 sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS (LSIM) | LSIM | 2010-01-01 | 2016-07-01 ([RU 2016 1831](https://fedlex.data.admin.ch/eli/oc/2016/326)) |
+| [510.91](510.91%20Legge%20federale%20sui%20sistemi%20d%E2%80%99informazione%20militari%20e%20su%20altri%20sistemi%20d%E2%80%99informazione%20nel%20DDPS%20%28LSIM%29.md) | Legge federale del 3 ottobre 2008 sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS (LSIM) | LSIM | 2010-01-01 | 2017-01-01 ([RU 2016 689](https://fedlex.data.admin.ch/eli/oc/2016/132)) |
 | [510.911](510.911%20Ordinanza%20sui%20sistemi%20d%27informazione%20militari%20e%20su%20altri%20sistemi%20d%E2%80%99informazione%20nel%20DDPS%20%28OSIM%29.md) | Ordinanza del 16 dicembre 2009 sui sistemi d'informazione militari e su altri sistemi d’informazione nel DDPS (OSIM) | OSIM | 2010-01-01 | 2017-01-01 ([RU 2016 4331](https://fedlex.data.admin.ch/eli/oc/2016/716)) |
