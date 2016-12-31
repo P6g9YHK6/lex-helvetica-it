@@ -8,6 +8,6 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [510.710](510.710%20Ordinanza%20sulla%20circolazione%20stradale%20militare%20%28OCSM%29.md) | Ordinanza dell' 11 febbraio 2004 sulla circolazione stradale militare (OCSM) | OCSM | 2004-03-01 | 2016-10-01 ([RU 2015 2585](https://fedlex.data.admin.ch/eli/oc/2015/490)) |
+| [510.710](510.710%20Ordinanza%20sulla%20circolazione%20stradale%20militare%20%28OCSM%29.md) | Ordinanza dell' 11 febbraio 2004 sulla circolazione stradale militare (OCSM) | OCSM | 2004-03-01 | 2017-01-01 ([RU 2016 4423](https://fedlex.data.admin.ch/eli/oc/2016/728)) |
 | [510.725](510.725%20Ordinanza%20sulla%20manutenzione%20delle%20strade%20durante%20il%20servizio%20attivo.md) | Ordinanza del 16 ottobre 1986 sulla manutenzione delle strade durante il servizio attivo |  | 1987-01-01 | 2008-01-01 ([RU 2007 5957](https://fedlex.data.admin.ch/eli/oc/2007/796)) |
 | [510.755](510.755%20Ordinanza%20sulla%20navigazione%20militare%20%28ONM%29.md) | Ordinanza del 1° marzo 2006 sulla navigazione militare (ONM) | ONM | 2006-04-01 | 2016-02-15 ([RU 2016 393](https://fedlex.data.admin.ch/eli/oc/2016/59)) |
