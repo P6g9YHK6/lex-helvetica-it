@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20160701/it"
-version_date: "2016-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20170101/it"
+version_date: "2017-01-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° luglio 2016)
+del 30 marzo 1911 (Stato 1° gennaio 2017) (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -171,12 +171,12 @@ Quando la legge prescrive per un contratto la forma scritta, questa s’intende 
 
 <sup>2</sup> La riproduzione meccanica della firma autografa è riconosciuta sufficiente solo laddove sia ammesso dall’uso e specialmente quando si tratti della firma di cartevalori emesse in gran numero.
 
-<sup>2bis</sup> La firma elettronica qualificata fondata su un certificato qualificato di un prestatore riconosciuto di servizi di certificazione ai sensi della legge del 19 dicembre 2003[^art_14-1] sulla firma elettronica è equiparata alla firma autografa. Sono fatte salve le disposizioni legali o contrattuali contrarie.[^art_14-2]
+<sup>2bis</sup> La firma elettronica qualificata corredata di una marca temporale qualificata ai sensi della legge del 18 marzo 2016[^art_14-1] sulla firma elettronica è equiparata alla firma autografa. Sono fatte salve le disposizioni legali o contrattuali contrarie.[^art_14-2]
 
 <sup>3</sup> La firma apposta da un cieco è valida solo quando sia autenticata, o sia provato che al momento della sottoscrizione egli conosceva il tenore del documento.
 
 [^art_14-1]: RS 943.03
-[^art_14-2]: Introdotto dal n. 2 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
+[^art_14-2]: Introdotto dal n. 2 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica (RU 2004 5085; FF 2001 5109). Nuovo testo giusta il n. II 4 dell’all. alla L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
 
 ###### d. Sostitutivo della firma
 
@@ -591,7 +591,7 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 ###### Art. 48[^art_48-1] <a id="art-48"></a>
 
-[^art_48-1]: Abrogato dall’art. 21 cpv. 1 della LF del 30 set. 1943 sulla concorrenza sleale, con effetto dal 1° mar. 1945 (CS 2 935).
+[^art_48-1]: Abrogato dall’art. 21 cpv. 1 della LF del 30 set. 1943 sulla concorrenza sleale, con effetto dal 1° marzo 1945 (CS 2 935).
 
 ###### 3. Lesione alla personalità
 
@@ -699,17 +699,17 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 <sup>2</sup> Rimangono fermi i regolamenti di polizia concernenti la protezione delle persone e delle proprietà.
 
-##### F. Responsabilità per la chiave di creazione della firma
+##### F. Responsabilità per chiavi crittografiche
 
 ###### Art. 59*a*[^art_59a-1] <a id="art-59a"></a>
 
-<sup>1</sup> Il titolare di una chiave per la creazione della firma è responsabile verso terzi dei danni che questi ultimi subiscono essendosi fidati di un certificato qualificato valido rilasciato da un prestatore di servizi di certificazione riconosciuto ai sensi della legge del 19 dicembre 2003[^art_59a-2] sulla firma elettronica.
+<sup>1</sup> Il titolare di una chiave crittografica utilizzata per generare firme o sigilli elettronici è responsabile dei danni cagionati a terzi che si sono fidati di un certificato regolamentato valido rilasciato da un prestatore di servizi di certificazione riconosciuto ai sensi della legge del 18 marzo 2016[^art_59a-2] sulla firma elettronica.
 
-<sup>2</sup> La responsabilità decade se il titolare della chiave per la creazione della firma può rendere verosimile di aver adottato le misure di sicurezza necessarie secondo le circostanze e ragionevolmente esigibili per impedire un abuso della chiave per la creazione della firma.
+<sup>2</sup> La responsabilità decade se il titolare può rendere verosimile di aver adottato le misure di sicurezza necessarie secondo le circostanze e ragionevolmente esigibili per impedire un abuso della chiave crittografica.
 
 <sup>3</sup> Il Consiglio federale definisce le misure di sicurezza ai sensi del capoverso 2.
 
-[^art_59a-1]: Introdotto dal n. 2 dell’all. alla L del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
+[^art_59a-1]: Introdotto dal n. 2 dell’all. alla L del 19 dic. 2003 sulla firma elettronica (RU 2004 5085; FF 2001 5109). Nuovo testo giusta il n. II 4 dell’all. alla L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
 [^art_59a-2]: RS 943.03
 
 ##### G. Prescrizione
@@ -1413,7 +1413,7 @@ Prescritto il credito principale, sono insieme prescritti gli interessi e le alt
 
 <sup>1</sup> La prescrizione non comincia, o, se cominciata, resta sospesa:
 
-- 1. [^art_134-1] per i crediti dei figli contro i genitori durante l’esercizio dell’autorità parentale;
+- 1. [^art_134-1] per i crediti dei figli contro i genitori, fino al raggiungimento della maggiore età dei figli;
 - 2. [^art_134-2] per i crediti della persona incapace di discernimento contro il mandatario designato con mandato precauzionale, finché lo stesso è efficace;
 - 3. per i crediti dei coniugi fra loro durante il matrimonio;
 - 3bis. [^art_134-3] per i crediti fra i partner durante l’unione domestica registrata;
@@ -1425,7 +1425,7 @@ Prescritto il credito principale, sono insieme prescritti gli interessi e le alt
 
 <sup>3</sup> Sono riservate le disposizioni speciali delle leggi sull’esecuzione e sul fallimento.
 
-[^art_134-1]: Nuovo testo giusta il n. 2 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^art_134-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 [^art_134-2]: Nuovo testo giusta il n. 10 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 [^art_134-3]: Introdotto dal n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 [^art_134-4]: Nuovo testo giusta il n. II art. 1 n. 5 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
@@ -4269,7 +4269,7 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 
 ###### Art. 329*e*[^art_329e-1] <a id="art-329e"></a>
 
-<sup>1</sup> Ogni anno di servizio, il datore di lavoro deve concedere al lavoratore, sino ai 30 anni compiuti, un congedo giovanile della durata massima complessiva di una settimana di lavoro per consentirgli di svolgere un’attività giovanile extrascolastica non retribuita, direttiva, assistenziale o consultiva, in un’organizzazione culturale o sociale, nonché di formarsi e perfezionarsi in questo campo.
+<sup>1</sup> Ogni anno di servizio, il datore di lavoro deve concedere al lavoratore, sino ai 30 anni compiuti, un congedo giovanile della durata massima complessiva di una settimana di lavoro per consentirgli di svolgere un’attività giovanile extrascolastica non retribuita, direttiva, assistenziale o consultiva, in un’organizzazione culturale o sociale, nonché di seguire una formazione o una formazione continua in questo campo.[^art_329e-2]
 
 <sup>2</sup> Il lavoratore non ha diritto al salario durante il congedo giovanile. Una deroga a favore del lavoratore può venire stabilita per accordo, contratto normale o contratto collettivo di lavoro.
 
@@ -4278,6 +4278,7 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 <sup>4</sup> A richiesta del datore di lavoro, il lavoratore deve fornire la prova delle sue attività e funzioni giovanili extrascolastiche.
 
 [^art_329e-1]: Introdotto dall’art. 13 della L del 6 ott. 1989 sulle attività giovanili, in vigore dal 1° gen. 1991 (RU 1990 2007; FF 1988 I 641).
+[^art_329e-2]: Nuovo testo giusta il n. 9 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 
 ###### 4. Congedo di maternità
 
@@ -4386,18 +4387,20 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 
 <sup>4</sup> I lavoratori d’oltre 50 anni possono costituire in pegno al massimo la prestazione di libero passaggio a cui avevano diritto all’età di 50 anni, oppure la metà della prestazione di libero passaggio accumulata fino al momento della costituzione in pegno.
 
-<sup>5</sup> Per i lavoratori coniugati, la costituzione in pegno è ammessa solamente con il consenso scritto del coniuge. Se il consenso non può essere ottenuto oppure se è negato, il lavoratore può rivolgersi al giudice. La presente disposizione si applica anche ai partner registrati.[^art_331d-2]
+<sup>5</sup> Per i lavoratori coniugati, la costituzione in pegno è ammessa solamente con il consenso scritto del coniuge. Se il consenso non può essere ottenuto o è negato, il lavoratore può rivolgersi al giudice civile.[^art_331d-2] La presente disposizione si applica anche ai partner registrati.[^art_331d-3]
 
-<sup>6</sup> Se la costituzione in pegno avviene prima di un caso di previdenza o del pagamento in contanti, trovano applicazione gli articoli 30*d*–30*f* e 83*a* della legge federale del 25 giugno 1982[^art_331d-3] sulla previdenza professionale per la vecchiaia, l’invalidità e i superstiti.
+<sup>6</sup> Se la costituzione in pegno avviene prima del sopraggiungere di un caso di previdenza o del pagamento in contanti, trovano applicazione gli articoli 30*d,* 30*e,* 30*g* e 83*a* della legge federale del 25 giugno 1982[^art_331d-4] sulla previdenza professionale per la vecchiaia, l’invalidità e i superstiti.[^art_331d-5]
 
 <sup>7</sup> Il Consiglio federale determina:
 
 - a. gli scopi per i quali la costituzione in pegno è ammessa e il concetto di «proprietà di un’abitazione ad uso proprio»;
 - b. le condizioni da soddisfare per costituire in pegno quote di partecipazione a una cooperativa di costruzione di abitazioni o forme analoghe di partecipazione.
 
-[^art_331d-1]: Introdotto dal n. II della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 3272; FF 1992 VI 209).
-[^art_331d-2]: Nuovo testo giusta il n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^art_331d-3]: RS 831.40
+[^art_331d-1]: Introdotto dal n. II della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995(RU 1994 3272; FF 1992 VI 209).
+[^art_331d-2]: Nuovo testo del per. giusta il n. 1 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^art_331d-3]: Nuovo testo giusta il n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^art_331d-4]: RS 831.40
+[^art_331d-5]: Nuovo testo giusta il n. 1 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
 
 ###### 2. Prelievo anticipato
 
@@ -4411,21 +4414,22 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 
 <sup>4</sup> Il prelievo comporta in pari tempo una riduzione delle prestazioni di previdenza, calcolata in base ai rispettivi regolamenti di previdenza e alle basi tecniche degli istituti di previdenza. Per evitare le conseguenze di un’eventuale riduzione delle prestazioni in caso di decesso o d’invalidità, l’istituto di previdenza stesso offre un’assicurazione complementare o si presta quale intermediario per la stipulazione di un’assicurazione complementare.
 
-<sup>5</sup> Per i lavoratori coniugati il prelievo è ammesso solamente con il consenso scritto del coniuge. Se il consenso non può essere ottenuto o se viene negato, il lavoratore può rivolgersi al giudice. La presente disposizione si applica anche ai partner registrati.[^art_331e-2]
+<sup>5</sup> Per i lavoratori coniugati il prelievo e ciascuna successiva costituzione di un pegno immobiliare sono ammessi solamente con il consenso scritto del coniuge. Se il consenso non può essere ottenuto o è negato, il lavoratore può rivolgersi al giudice civile. La presente disposizione si applica anche ai partner registrati.[^art_331e-2]
 
-<sup>6</sup> Quando i coniugi divorziano prima del sopraggiungere di un caso di previdenza, il versamento anticipato è considerato una prestazione di libero passaggio ed è diviso secondo gli articoli 122 e 123 del Codice civile[^art_331e-3], l’articolo 280 CPC[^art_331e-4] e l’articolo 22 della legge del 17 dicembre 1993[^art_331e-5] sul libero passaggio. La presente disposizione si applica anche in caso di scioglimento giudiziale dell’unione domestica registrata.[^art_331e-6]
+<sup>6</sup> Quando i coniugi divorziano prima del sopraggiungere di un caso di previdenza, il prelievo anticipato è considerato una prestazione di libero passaggio ed è diviso secondo l’articolo 123 del Codice civile[^art_331e-3], gli articoli 280 e 281 CPC[^art_331e-4] e gli articoli 22−22*b* della legge del 17 dicembre 1993[^art_331e-5] sul libero passaggio. La presente disposizione si applica anche in caso di scioglimento giudiziale dell’unione domestica registrata.[^art_331e-6]
 
 <sup>7</sup> Se il prelievo anticipato o la costituzione in pegno pregiudicano le liquidità dell’istituto di previdenza, quest’ultimo può differire il disbrigo delle relative domande. L’istituto di previdenza fissa nel suo regolamento un ordine delle priorità per il differimento di questi prelievi anticipati o di queste costituzioni in pegno. Il Consiglio federale disciplina i particolari.
 
-<sup>8</sup> Sono inoltre applicabili gli articoli 30*d*–30*f* e 83*a* della legge federale del 25 giugno 1982[^art_331e-7] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
+<sup>8</sup> Sono inoltre applicabili gli articoli 30*d*, 30*e*, 30*g* e 83*a* della legge federale del 25 giugno 1982[^art_331e-7] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.[^art_331e-8]
 
 [^art_331e-1]: Introdotto dal n. II della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 3272 2378; FF 1992 VI 209).
-[^art_331e-2]: Nuovo testo giusta il n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^art_331e-2]: Nuovo testo giusta il n. 1 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
 [^art_331e-3]: RS 210
 [^art_331e-4]: RS 272
 [^art_331e-5]: RS 831.42
-[^art_331e-6]: Nuovo testo giusta il n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^art_331e-7]: RS 831.40. Vedi ora l’art. 30*d*, 30*e**,* 30*g* e 83*a*.
+[^art_331e-6]: Nuovo testo giusta il n. 1 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^art_331e-7]: RS 831.40
+[^art_331e-8]: Nuovo testo giusta il n. 1 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
 
 ###### 3. Restrizioni in caso di copertura insufficiente dell’istituto di previdenza
 
@@ -4467,9 +4471,7 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 
 <sup>2</sup> Nel caso di opposizione, il rapporto di lavoro è sciolto alla scadenza del termine legale di disdetta; sino a tale momento, l’acquirente dell’azienda e il lavoratore sono tenuti ad adempiere il contratto.
 
-<sup>3</sup> Il precedente datore di lavoro e l’acquirente dell’azienda rispondono solidalmente dei crediti del lavoratore divenuti esigibili prima del
-
-trasferimento e dopo sino al momento in cui il rapporto di lavoro possa essere sciolto normalmente od è sciolto per opposizione del lavoratore al trasferimento.
+<sup>3</sup> Il precedente datore di lavoro e l’acquirente dell’azienda rispondono solidalmente dei crediti del lavoratore divenuti esigibili prima del trasferimento e dopo sino al momento in cui il rapporto di lavoro possa essere sciolto normalmente od è sciolto per opposizione del lavoratore al trasferimento.
 
 <sup>4</sup> Per altro, il datore di lavoro non può trasferire a un terzo i diritti derivanti dal rapporto di lavoro, in quanto il contrario non risulti da un accordo o dalle circostanze.
 
@@ -4493,7 +4495,7 @@ trasferimento e dopo sino al momento in cui il rapporto di lavoro possa essere s
 
 ###### Art. 333*b*[^art_333b-1] <a id="art-333b"></a>
 
-Se l’azienda o una parte di essa è trasferita a un terzo nel corso di una moratoria concordataria a seguito di un fallimento o di un concordato con abbandono dell’attivo, il rapporto di lavoro passa con tutti i diritti e gli obblighi all’acquirente se tale trasferimento è stato concordato con l’acquirente e il lavoratore non vi si oppone. Per il resto si applicano per analogia gli articoli 333, eccettuato il capoverso 3, e 333*a*.
+Se l’azienda o una parte di essa è trasferita a un terzo nel corso di una moratoria concordataria a seguito di un fallimento o di un concordato con abbandono dell’attivo, il rapporto di lavoro passa con tutti i diritti e gli obblighi all’acquirente se tale trasferimento è stato concordato con l’acquirente e il lavoratore non vi si oppone. Per il resto si applicano per analogia gli articoli333, eccettuato il capoverso3, e 333*a*.
 
 [^art_333b-1]: Introdotto dall’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
 
@@ -4686,7 +4688,7 @@ Le disposizioni sul piano sociale (art. 335*h*–335*j*) non si applicano ai lic
 
 - a. per l’appartenenza o la non appartenenza del lavoratore a un’associazione di lavoratori o per il legittimo esercizio di un’attività sindacale da parte del lavoratore;
 - b. durante il periodo nel quale il lavoratore è nominato rappresentante dei salariati in una commissione aziendale o in un’istituzione legata all’impresa e il datore di lavoro non può provare che aveva un motivo giustificato di disdetta.
-- c. [^art_336-3] nel quadro di un licenziamento collettivo, qualora non siano stati consultati la rappresentanza dei lavoratori o, in mancanza, i lavoratori medesimi (art. 335*f*).
+- c. [^art_336-3] nel quadro di un licenziamento collettivo, qualora non siano stati consultati la rappresentanza dei lavoratori o, in mancanza, i lavo ratori medesimi (art. 335*f*).
 
 <sup>3</sup> Nei casi previsti dal capoverso 2 lettera b, la tutela dei rappresentanti dei lavoratori il cui mandato sia cessato in seguito al trasferimento del rapporto di lavoro (art. 333) continua fino al momento in cui il mandato sarebbe cessato se non fosse sopravvenuto il trasferimento del rapporto di lavoro.[^art_336-4]
 
@@ -7004,7 +7006,7 @@ Se più persone, per tutelare i loro diritti, hanno depositato presso un terzo, 
 
 #### C. Magazzini di deposito
 
-##### I. Diritto ad emettere carte-valori
+##### I. Diritto ad emettere cartevalori
 
 ###### Art. 482 <a id="art-482"></a>
 
@@ -9051,7 +9053,7 @@ Entro tre mesi dalla chiusura dell’esercizio, il consiglio d’amministrazione
 
 [^art_656c-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 
-###### 2. Comunicazione della convocazione e delle deliberazioni dell’assemblea generale
+###### 2. Comunicazione della convoczione e delle deliberazioni dell’assemblea generale
 
 ###### Art. 656*d*[^art_656d-1] <a id="art-656d"></a>
 
@@ -9870,27 +9872,26 @@ Il diritto di voto nasce non appena sia versato sull’azione l’importo determ
 
 [^art_697h-1]: Introdotto dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713). Abrogato dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 
-###### Art. 697*i*[^art_697i-1] <a id="art-697i"></a>
-
-K. Obbligo di annunciare dell’azionista
-
-[^art_697i-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+##### K. Obbligo di annunciare dell’azionista
 
 ###### I. Annuncio dell’acquisto di azioni al portatore
 
-1 Chi acquista azioni al portatore di una società le cui azioni non sono quotate in borsa deve annunciare entro un mese alla società tale acquisto, il proprio nome e cognome o la ditta, nonché il proprio indirizzo.
+###### Art. 697*i*[^art_697i-1] <a id="art-697i"></a>
 
-2 L’azionista deve provare di essere in possesso dell’azione al portatore e identificarsi come segue:
+<sup>1</sup> Chi acquista azioni al portatore di una società le cui azioni non sono quotate in borsa deve annunciare entro un mese alla società tale acquisto, il proprio nome e cognome o la ditta, nonché il proprio indirizzo.
+
+<sup>2</sup> L’azionista deve provare di essere in possesso dell’azione al portatore e identificarsi come segue:
 
 - a. se è una persona fisica: mediante un documento d’identità ufficiale provvisto di fotografia, segnatamente mediante l’originale o la copia del passaporto, della carta d’identità o della licenza di condurre;
 - b. se è una persona giuridica svizzera: mediante un estratto del registro di commercio;
 - c. se è una persona giuridica straniera: mediante un estratto attuale autenticato del registro di commercio estero o mediante un documento equivalente.
 
-3 L’azionista deve annunciare alla società ogni modifica del proprio nome e cognome o della ditta, nonché del proprio indirizzo.
+<sup>3</sup> L’azionista deve annunciare alla società ogni modifica del proprio nome e cognome o della ditta, nonché del proprio indirizzo.
 
-4 L’obbligo di annunciare non sussiste se le azioni al portatore rivestono la forma di azioni emesse quali titoli contabili ai sensi della legge del 3 ottobre 2008[^i_annuncio_dell_acquisto_di_azioni_al_po-1] sui titoli contabili. La società designa l’ente di custodia presso il quale le azioni al portatore sono depositate o nel cui registro principale sono iscritte; tale ente di custodia deve essere in Svizzera.
+<sup>4</sup> L’obbligo di annunciare non sussiste se le azioni al portatore rivestono la forma di azioni emesse quali titoli contabili ai sensi della legge del 3 ottobre 2008[^art_697i-2] sui titoli contabili. La società designa l’ente di custodia presso il quale le azioni al portatore sono depositate o nel cui registro principale sono iscritte; tale ente di custodia deve essere in Svizzera.
 
-[^i_annuncio_dell_acquisto_di_azioni_al_po-1]: RS 957.1
+[^art_697i-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+[^art_697i-2]: RS 957.1
 
 ###### II. Annuncio dell’avente economicamente diritto alle azioni
 
@@ -10684,7 +10685,7 @@ Se la società è manifestamente oberata di debiti, l’ufficio di revisione ne 
 
 ###### Art. 733 <a id="art-733"></a>
 
-Deliberata che sia dall’assemblea generale la riduzione del capitale azionario, il consiglio d’amministrazione pubblica la deliberazione tre volte nel *Foglio ufficiale svizzero di commercio* ed altresì nella forma prevista dallo statuto, informando i creditori che, nei due mesi successivi alla terza pubblicazione nel *Foglio ufficiale svizzero di com**mer**cio,* essi potranno produrre i loro crediti ed esigere d’essere soddisfatti o garantiti.
+Deliberata che sia dall’assemblea generale la riduzione del capitale azionario, il consiglio d’amministrazione pubblica la deliberazione tre volte nel *Foglio ufficiale svizzero di commercio* ed altresì nella forma prevista dallo statuto, informando i creditori che, nei due mesi successivi alla terza pubblicazione nel *Foglio ufficiale svizzero di commer**cio,* essi potranno produrre i loro crediti ed esigere d’essere soddisfatti o garantiti.
 
 ##### D. Attuazione della riduzione
 
@@ -11356,7 +11357,7 @@ Ogni deliberazione dell’assemblea dei soci che modifichi lo statuto deve risul
 
 <sup>5</sup> Lo statuto può rinunciare all’esigenza del riconoscimento.
 
-###### 3. Determina-zione del valore reale
+###### 3. Determinazione del valore reale
 
 ###### Art. 789 <a id="art-789"></a>
 
@@ -11656,7 +11657,7 @@ Le disposizioni del diritto della società anonima concernenti le riserve si app
 
 ###### III. Diritto di voto
 
-###### 1. Determina-zione
+###### 1. Determinazione
 
 ###### Art. 806 <a id="art-806"></a>
 
@@ -13005,9 +13006,9 @@ Il registro di commercio è pubblico; lo stesso dicasi delle notificazioni e dei
 
 ###### Art. 931 <a id="art-931"></a>
 
-<sup>1</sup> Le iscrizioni nel registro di commercio sono pubblicate nel *Foglio ufficiale svizze**ro di commercio* senza ritardo e per intiero, a meno che la legge o un’ordinanza ne prescriva la pubblicazione parziale o per estratto.
+<sup>1</sup> Le iscrizioni nel registro di commercio sono pubblicate nel *Foglio ufficiale svizzero di commercio* senza ritardo e per intiero, a meno che la legge o un’ordinanza ne prescriva la pubblicazione parziale o per estratto.
 
-<sup>2</sup> Parimente, tutte le pubblicazioni prescritte dalla legge sono fatte nel *Foglio uffi**ciale svizzero di commercio.*
+<sup>2</sup> Parimente, tutte le pubblicazioni prescritte dalla legge sono fatte nel *Foglio ufficiale svizzero di commercio.*
 
 <sup>2bis</sup> Il Consiglio federale può mettere a disposizione del pubblico anche sotto un’altra forma i dati pubblicati sul Foglio ufficiale svizzero di commercio.[^art_931-1]
 
@@ -13124,7 +13125,7 @@ Qualora un’impresa iscritta nel registro di commercio cessi di esistere o sia 
 
 [^art_938b-1]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
 
-##### VII. Fallimento di società com-merciali e di società cooperative
+##### VII. Fallimento di società commerciali e di società cooperative
 
 ###### Art. 939 <a id="art-939"></a>
 
@@ -13216,7 +13217,7 @@ Chiunque è tenuto a fare una notificazione per l’iscrizione nel registro di c
 
 ###### Art. 947 e 948[^art_947-1] <a id="art-947"></a> <a id="art-948"></a>
 
-[^art_947-1]: Abrogati dal n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), con effetto dal 1° lug. 2016 (RU 2016 1507; FF 2014 8039). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^art_947-1]: Abrogati dal n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), con effetto dal 1° lug. 2016 (RU 2016 1507; FF 2014 8039). Vedi anche le disp. trans. di detta mod. alla fine del presente testo
 
 ###### Art. 949[^art_949-1] <a id="art-949"></a>
 
@@ -13278,7 +13279,15 @@ La ditta precedente può essere conservata se il nome, in essa contenuto, del ti
 
 L’ufficiale del registro deve vegliare d’ufficio a che gli interessati osservino le disposizioni sulla formazione delle ditte.
 
-#### D. Protezione della ditta
+#### D. Riserva di altre disposizioni federali
+
+##### Art. 955*a*[^art_955a-1] <a id="art-955a"></a>
+
+L’iscrizione di una ditta nel registro di commercio non esenta l’avente diritto dall’obbligo di rispettare le altre disposizioni federali, in particolare quelle relative alla protezione dagli inganni nelle relazioni commerciali.
+
+[^art_955a-1]: Introdotto dal n. 2 dell’all. LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+
+#### E. Protezione della ditta
 
 ##### Art. 956 <a id="art-956"></a>
 
@@ -14009,7 +14018,7 @@ Qualora il giudice reputi che l’istante ha reso verosimili il possesso e la pe
 
 <sup>1</sup> Quando il titolo smarrito non sia prodotto entro il termine fissato, il giudice potrà dichiararlo annullato o, secondo le circostanze, ordinare ulteriori provvedimenti.
 
-<sup>2</sup> L’ammortamento d’un titolo al portatore sarà immediatamente pubblicato nel *Fo**glio ufficiale svizzero di commercio* e in ogni altro modo che il giudice reputerà opportuno.
+<sup>2</sup> L’ammortamento d’un titolo al portatore sarà immediatamente pubblicato nel *Foglio ufficiale svizzero di commercio* e in ogni altro modo che il giudice reputerà opportuno.
 
 <sup>3</sup> Pronunciato l’ammortamento, l’istante potrà chiedere a sue spese il rilascio d’un nuovo titolo oppure, se il credito è esigibile, il pagamento.
 
@@ -14454,7 +14463,11 @@ Se la cambiale non è presentata per il pagamento nel termine fissato dall’art
 
 ###### Art. 1033[^art_1033-1] <a id="art-1033"></a>
 
-Il portatore può esercitare il regresso contro i giranti, il traente e gli altri obbligati: alla scadenza, se il pagamento non ha avuto luogo; anche prima della scadenza:
+Il portatore può esercitare il regresso contro i giranti, il traente e gli altri obbligati:
+
+alla scadenza, se il pagamento non ha avuto luogo;
+
+anche prima della scadenza:
 
 - 1. se l’accettazione sia stata rifiutata in tutto o in parte;
 - 2. in caso di fallimento del trattario, abbia o non abbia accettato; di cessazione dei pagamenti, ancorché non constatata con sentenza; di esecuzione infruttuosa sui suoi beni;
@@ -14640,7 +14653,15 @@ In caso di regresso dopo un’accettazione parziale, chi paga la somma per la qu
 
 ###### Art. 1050 <a id="art-1050"></a>
 
-<sup>1</sup> Spirati i termini stabiliti: <br>per la presentazione di una cambiale a vista o a certo tempo vista; <br>per levare il protesto per mancata accettazione o mancato pagamento; <br>per la presentazione al pagamento se vi sia la clausola «senza spese»; <br>il portatore decade dai suoi diritti contro i giranti, contro il traente e contro gli altri obbligati, ad eccezione dell’accettante.
+<sup>1</sup> Spirati i termini stabiliti:
+
+per la presentazione di una cambiale a vista o a certo tempo vista;
+
+per levare il protesto per mancata accettazione o mancato pagamento;
+
+per la presentazione al pagamento se vi sia la clausola «senza spese»;
+
+il portatore decade dai suoi diritti contro i giranti, contro il traente e contro gli altri obbligati, ad eccezione dell’accettante.
 
 <sup>2</sup> Se la cambiale non è presentata per l’accettazione nel termine stabilito dal traente, il portatore decade dal diritto di esercitare il regresso sia per mancato pagamento sia per mancata accettazione, salvo che non risulti dal tenore del titolo che il traente abbia inteso di esonerarsi soltanto dalla garanzia per l’accettazione.
 
@@ -14821,13 +14842,13 @@ Il portatore che rifiuta il pagamento per intervento perde il regresso contro co
 
 <sup>3</sup> Se l’originale dopo l’ultima girata apposta prima che la copia sia stata fatta, porti la clausola «da qui la girata non vale che sulla copia» od ogni altra formula equivalente, la girata fatta ulteriormente sull’originale è nulla.
 
-XI. Delle alterazioni
+##### XI. Delle alterazioni
 
 ###### Art. 1068 <a id="art-1068"></a>
 
 In caso di alterazione del testo della cambiale chi ha firmato dopo l’alterazione risponde nei termini del testo alterato. Chi ha firmato prima risponde nei termini del testo originario.
 
-XII. Della prescrizione
+##### XII. Della prescrizione
 
 ###### 1. Termini
 
@@ -14905,7 +14926,7 @@ Qualora siano resi verosimili il possesso e lo smarrimento della cambiale, il gi
 
 ###### Art. 1077 <a id="art-1077"></a>
 
-<sup>1</sup> La diffida dev’essere pubblicata tre volte nel *Foglio ufficiale svizzero di commer**cio.*
+<sup>1</sup> La diffida dev’essere pubblicata tre volte nel *Foglio ufficiale svizzero di commercio.*
 
 <sup>2</sup> In casi speciali il giudice può provvedere anche in altro modo ad un’opportuna pubblicità.
 
@@ -15088,7 +15109,27 @@ Il vaglia cambiario o pagherò cambiario o cambiale propria contiene:
 
 ###### Art. 1098 <a id="art-1098"></a>
 
-<sup>1</sup> In quanto non siano incompatibili con la natura del vaglia cambiario, sono applicabili ad esso le disposizioni relative alla cambiale e concernenti: <br>la girata (art. 1001 a 1010); <br>la scadenza (art. 1023 a 1027); <br>il pagamento (art. 1028 a 1032); <br>il regresso per mancato pagamento (art. 1033 a 1047, 1049 a 1051); <br>il pagamento per intervento (art. 1054, 1058 a 1062); <br>le copie (art. 1066 e 1067); <br>le alterazioni (art. 1068); <br>la prescrizione (art. 1069 a 1071); <br>l’ammortamento (art. 1072 a 1080); <br>i giorni festivi, il computo dei termini, l’inammissibilità dei giorni di rispetto, il luogo in cui debbono eseguirsi gli atti relativi alla cambiale e la sottoscrizione (art. 1081 a 1085).
+<sup>1</sup> In quanto non siano incompatibili con la natura del vaglia cambiario, sono applicabili ad esso le disposizioni relative alla cambiale e concernenti:
+
+la girata (art. 1001 a 1010);
+
+la scadenza (art. 1023 a 1027);
+
+il pagamento (art. 1028 a 1032);
+
+il regresso per mancato pagamento (art. 1033 a 1047, 1049 a 1051);
+
+il pagamento per intervento (art. 1054, 1058 a 1062);
+
+le copie (art. 1066 e 1067);
+
+le alterazioni (art. 1068);
+
+la prescrizione (art. 1069 a 1071);
+
+l’ammortamento (art. 1072 a 1080);
+
+i giorni festivi, il computo dei termini, l’inammissibilità dei giorni di rispetto, il luogo in cui debbono eseguirsi gli atti relativi alla cambiale e la sottoscrizione (art. 1081 a 1085).
 
 <sup>2</sup> Sono egualmente applicabili al vaglia cambiario le disposizioni concernenti la cambiale pagabile presso un terzo o in luogo diverso da quello del domicilio del trattario (art. 994 e 1017), la promessa d’interessi (art. 995), le differenze nell’indicazione della somma (art. 996), gli effetti delle firme apposte nelle circostanze previste dall’articolo 997, quelli della firma di persona che agisce senza poteri o eccedendo i suoi poteri (art. 998) e la cambiale in bianco (art. 1000).
 
@@ -15159,7 +15200,13 @@ L’assegno bancario non può essere accettato. Ogni menzione di accettazione ap
 
 ###### Art. 1105 <a id="art-1105"></a>
 
-<sup>1</sup> L’assegno bancario può essere pagabile: <br>a una persona determinata con o senza l’espressa clausola «all’ordine»; <br>a una persona determinata con la clausola «non all’ordine» o altra equivalente; <br>al portatore.
+<sup>1</sup> L’assegno bancario può essere pagabile:
+
+a una persona determinata con o senza l’espressa clausola «all’ordine»;
+
+a una persona determinata con la clausola «non all’ordine» o altra equivalente;
+
+al portatore.
 
 <sup>2</sup> L’assegno bancario a favore di una persona determinata, con la clausola «o al portatore» ovvero con altra equivalente, vale come assegno bancario al portatore.
 
@@ -15888,7 +15935,7 @@ Il Consiglio federale emana norme su la convocazione dell’assemblea degli obbl
 
 ###### Art. 1175[^art_1175-1] <a id="art-1175"></a>
 
-Una proposta relativa ai provvedimenti previsti nell’articolo 1170 non può essere presentata dal debitore né formare argomento di deliberazione nell’assemblea degli obbligazionisti, se non sulla base d’un conto di situazione il giorno dell’assemblea o sulla base di un bilancio regolarmente allestito per una data non anteriore a sei mesi e, qualora esista un ufficio di revisione, accertato conforme dallo stesso.
+Una proposta relativa ai provvedimenti previsti nell’articolo1170 non può essere presentata dal debitore né formare argomento di deliberazione nell’assemblea degli obbligazionisti, se non sulla base d’un conto di situazione il giorno dell’assemblea o sulla base di un bilancio regolarmente allestito per una data non anteriore a sei mesi e, qualora esista un ufficio di revisione, accertato conforme dallo stesso.
 
 [^art_1175-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
 
@@ -16661,7 +16708,13 @@ Il Consiglio federale determina l’entrata in vigore.
 
 1\. e 2. …[^disposizioni_finali_del_capo_secondo_del-2]
 
-3\. Le decisioni della comunione votata durante il periodo di validità del precedente diritto rimangono valide con la introduzione delle nuove disposizioni legislative. Le decisioni votate dopo l’entrata in vigore della presente legge sono soggette alle prescrizioni del nuovo diritto. Tuttavia, allorché un debitore avrà già fruito, in virtù di decisioni della comunione prese durante il periodo di validità del precedente diritto, di agevolezze eguali o corrispondenti a quelle che prevede l’articolo 1170, ne sarà tenuto equamente conto nell’applicazione di questa disposizione. Inoltre, sono applicabili le disposizioni finali e transitorie della legge federale del 18 dicembre 1936 che riforma i titoli XXIV a XXXIII del Codice delle obbligazioni.
+3\. Le decisioni della comunione votata durante il periodo di validità del precedente diritto rimangono valide con la introduzione delle nuove disposizioni legislative.
+
+Le decisioni votate dopo l’entrata in vigore della presente legge sono soggette alle prescrizioni del nuovo diritto.
+
+Tuttavia, allorché un debitore avrà già fruito, in virtù di decisioni della comunione prese durante il periodo di validità del precedente diritto, di agevolezze eguali o corrispondenti a quelle che prevede l’articolo 1170, ne sarà tenuto equamente conto nell’applicazione di questa disposizione.
+
+Inoltre, sono applicabili le disposizioni finali e transitorie della legge federale del 18 dicembre 1936 che riforma i titoli XXIV a XXXIII del Codice delle obbligazioni.
 
 4\. La presente legge abroga tutte le disposizioni ad essa contrarie, in particolare l’ordinanza del Consiglio federale del 20 febbraio 1918[^disposizioni_finali_del_capo_secondo_del-3] sulla comunione dei creditori nei prestiti per obbligazioni.
 
