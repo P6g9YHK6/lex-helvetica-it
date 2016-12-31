@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -18,5 +18,6 @@
 | [0.740.724](0.740.724%20Decisione%20n.%201-2011%20del%20Comitato%20dei%20trasporti%20terrestri%20CE-Svizzera%20concernente%20la%20concessione%E2%80%A6%20%282011%29.md) | Decisione n. 1/2011 del Comitato dei trasporti terrestri CE/Svizzera del 10 giugno 2011 concernente la concessione di una riduzione della tassa sul traffico pesante commisurata alle prestazioni per i veicoli delle classi di emissione EURO II e III dotati di un sistema omologato di riduzione della massa di particolato |  | 2012-01-01 | 2012-01-01 ([RU 2011 4563](https://fedlex.data.admin.ch/eli/oc/2011/643)) |
 | [0.740.725](0.740.725%20Decisione%20n.%201-2012%20del%20Comitato%20dei%20trasporti%20terrestri%20CE-Svizzera%20concernente%20la%20concessione%E2%80%A6%20%282012%29.md) | Decisione n. 1/2012 del Comitato dei trasporti terrestri CE/Svizzera del 16 maggio 2012 concernente la concessione di una riduzione della tassa sul traffico pesante commisurata alle prestazioni per i veicoli della classa di emissione EURO VI |  | 2012-07-01 | 2012-07-01 ([RU 2012 3813](https://fedlex.data.admin.ch/eli/oc/2012/442)) |
 | [0.740.726](0.740.726%20Decisione%20n.%201-2013%20del%20Comitato%20dei%20trasporti%20terrestri%20Comunit%C3%A0-Svizzera%20che%20modifica%E2%80%A6%20%282013%29.md) | Decisione n. 1/2013 del Comitato dei trasporti terrestri Comunità/Svizzera del 6 dicembre 2013 che modifica l'allegato 1 |  | 2014-01-01 | 2014-01-01 ([RU 2014 225](https://fedlex.data.admin.ch/eli/oc/2014/35)) |
+| [0.740.727](0.740.727%20Decisione%20n.%201-2016%20del%20Comitato%20dei%20trasporti%20terrestri%20Comunit%C3%A0-Svizzera%20concernente%E2%80%A6%20%282016%29.md) | Decisione n. 1/2016 del 10 giugno 2016 del Comitato dei trasporti terrestri Comunità/Svizzera concernente il sistema di tariffazione applicabile ai veicoli in Svizzera a partire dal 1o gennaio 2017 |  | 2017-01-01 | 2017-01-01 ([RU 2016 2773](https://fedlex.data.admin.ch/eli/oc/2016/452)) |
 | [0.740.81](0.740.81%20Accordo%20europeo%20sulle%20grandi%20linee%20internazionali%20di%20trasporto%20combinato%20e%20sulle%E2%80%A6%20%28con%20All.%29.md) | Accordo europeo del 1<sup>o</sup> febbraio 1991 sulle grandi linee internazionali di trasporto combinato e sulle installazioni connesse (AGTC) (con All.) | AGTC | 1993-10-20 | 2016-12-29 ([RU 1993 2837](https://fedlex.data.admin.ch/eli/oc/1993/2837_2837_2837)) |
 | [0.740.811](0.740.811%20Protocollo%20aggiuntivo%20all%27accordo%20europeo%20del%201991%20sulle%20grandi%20linee%20internazionali%E2%80%A6%20%281997%29.md) | Protocollo del 17 gennaio 1997 aggiuntivo all'accordo europeo del 1991 sulle grandi linee internazionali di trasporto combinato e sulle installazioni connesse (AGTC) concernente il trasporto combinato per idrovia (con allegati) |  | 2009-10-29 | 2016-12-29 ([RU 2017 3899](https://fedlex.data.admin.ch/eli/oc/2017/465)) |
