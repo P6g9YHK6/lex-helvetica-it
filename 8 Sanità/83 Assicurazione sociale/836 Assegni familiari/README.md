@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [836.1](836.1%20Legge%20federale%20sugli%20assegni%20familiari%20nell%27agricoltura%20%28LAF%29.md) | Legge federale del 20 giugno 1952 sugli assegni familiari nell'agricoltura (LAF) | LAF | 1953-01-01 | 2009-06-01 ([RU 2009 2411](https://fedlex.data.admin.ch/eli/oc/2009/296)) |
+| [836.1](836.1%20Legge%20federale%20sugli%20assegni%20familiari%20nell%27agricoltura%20%28LAF%29.md) | Legge federale del 20 giugno 1952 sugli assegni familiari nell'agricoltura (LAF) | LAF | 1953-01-01 | 2017-01-01 ([RU 2016 5233](https://fedlex.data.admin.ch/eli/oc/2016/828)) |
 | [836.11](836.11%20Ordinanza%20sugli%20assegni%20familiari%20nell%27agricoltura%20%28OA%20Fam%29.md) | Ordinanza dell'11 novembre 1952 sugli assegni familiari nell'agricoltura (OA Fam) | OA Fam | 1953-01-01 | 2014-04-23 ([RU 2011 4951](https://fedlex.data.admin.ch/eli/oc/2011/719)) |
 | [836.2](836.2%20Legge%20federale%20sugli%20assegni%20familiari%20e%20sugli%20aiuti%20finanziari%E2%80%A6%20%28Legge%20sugli%20assegni%20familiari%2C%20LAFam%29.md) | Legge federale del 24 marzo 2006 sugli assegni familiari e sugli aiuti finanziari a organizzazioni familiari (Legge sugli assegni familiari, LAFam) | LAFam | 2009-01-01 | 2013-01-01 ([RU 2011 4949](https://fedlex.data.admin.ch/eli/oc/2011/718)) |
 | [836.21](836.21%20Ordinanza%20sugli%20assegni%20familiari%20%28OAFami%29.md) | Ordinanza del 31 ottobre 2007 sugli assegni familiari (OAFami) | OAFami | 2009-01-01 | 2013-01-01 ([RU 2011 4951](https://fedlex.data.admin.ch/eli/oc/2011/719)) |
