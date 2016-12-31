@@ -2,40 +2,41 @@
 sr: "454"
 title: "Legge federale del 19 dicembre 1980 sul Parco nazionale svizzero nel Cantone dei Grigioni (Legge sul parco nazionale)"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/236_236_236"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1981/236_236_236/20070101/it"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1981/236_236_236/20170101/it"
+version_date: "2017-01-01"
 type: "Legge federale"
 adopted: "1980-12-19"
 in_force_since: "1981-04-15"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Legge federale sul Parco nazionale svizzero nel Cantone dei Grigioni 
+# Legge federale sul Parco nazionale svizzero nel Cantone dei Grigioni
 
-## (Legge sul Parco nazionale)
+(Legge sul Parco nazionale)
 
-del 19 dicembre 1980 (Stato 13  giugno 2006)
+del 19 dicembre 1980 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto l’articolo 24<sup>sexies</sup> capoversi 3 e 4 della Costituzione federale[^legge_sul_parco_nazionale-1]; visto il messaggio del Consiglio federale del 12 settembre 1979[^legge_sul_parco_nazionale-2],
+visto l’articolo 78 capoversi 3 e 4 della Costituzione federale[^preamble-1];[^preamble-2] visto il messaggio del Consiglio federale del 12 settembre 1979[^preamble-3],
 
 decreta:
 
-[^legge_sul_parco_nazionale-1]: [CS 1 3; RU 1962 803] 
-[^legge_sul_parco_nazionale-2]: FF 1979 III 669 
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: Nuovo testo giusta il n. 1 dell’all. alla L del 18 mar. 2016, in vigore dal 1° gen. 2017 ([RU **2016** 3207](https://fedlex.data.admin.ch/eli/oc/2016/538); [FF **2014** 4237](https://fedlex.data.admin.ch/eli/fga/2014/1078)).
+[^preamble-3]: [FF **1979** III 669](https://fedlex.data.admin.ch/eli/fga/1979/3_705_701_669)
 
-### Art. 1 Natura e scopo <a id="art-1"></a>
+## Art. 1 Natura e scopo <a id="art-1"></a>
 
 <sup>1</sup> Il Parco nazionale svizzero, situato nel Cantone dei Grigioni, in Engadina e Val Müstair, è una riserva ove la natura è protetta da ogni influsso umano ed ove, in particolare, l’insieme della fauna e della flora è lasciato al suo autonomo sviluppo. Sono ammessi unicamente gli interventi direttamente volti a conservare il Parco.
 
 <sup>2</sup> Il Parco nazionale è accessibile al pubblico nel quadro del pertinente regolamento. Esso è oggetto di ricerche scientifiche continue.
 
-### Art. 2 Istituzione responsabile <a id="art-2"></a>
+## Art. 2 Istituzione responsabile <a id="art-2"></a>
 
 L’istituzione responsabile del Parco nazionale è la fondazione di diritto pubblico «Parco nazionale svizzero», con sede a Berna.
 
-### Art. 3 Finanziamento <a id="art-3"></a>
+## Art. 3 Finanziamento <a id="art-3"></a>
 
 <sup>1</sup> Il patrimonio iniziale della Fondazione consta del fondo del Parco nazionale, costituito dalla Lega svizzera per la protezione della natura.
 
@@ -47,7 +48,7 @@ L’istituzione responsabile del Parco nazionale è la fondazione di diritto pub
 
 <sup>5</sup> Il patrimonio della Fondazione può essere intaccato solo in casi straordinari. Non può comunque scendere sotto 1000 000 di franchi.
 
-### Art. 4 Commissione del Parco nazionale <a id="art-4"></a>
+## Art. 4 Commissione del Parco nazionale <a id="art-4"></a>
 
 <sup>1</sup> L’organo supremo della Fondazione è la Commissione del Parco nazionale. Essa si compone di nove membri nominati dal Consiglio federale.
 
@@ -55,7 +56,7 @@ L’istituzione responsabile del Parco nazionale è la fondazione di diritto pub
 
 <sup>3</sup> Il presidente della Commissione del Parco nazionale è designato dal Consiglio federale. Per il rimanente, la Commissione si costituisce da sé. Essa nomina il segretario, il contabile ed altri organi esecutivi.
 
-### Art. 5 Compiti <a id="art-5"></a>
+## Art. 5 Compiti <a id="art-5"></a>
 
 <sup>1</sup> La Commissione del Parco nazionale provvede per la conservazione e la valorizzazione del Parco. Le incombe in particolare:
 
@@ -68,21 +69,21 @@ L’istituzione responsabile del Parco nazionale è la fondazione di diritto pub
 
 <sup>3</sup> La Commissione del Parco nazionale, d’intesa con il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni[^art_5-1], emana i regolamenti sull’amministrazione e la sorveglianza del Parco.
 
-[^art_5-1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato tenuto conto in tutto il presente testo. 
+[^art_5-1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ([RU **2004** 4937](https://fedlex.data.admin.ch/eli/oc/2004/746)). Di detta mod. è stato tenuto conto in tutto il presente testo.
 
-### Art. 6 Successione giuridica <a id="art-6"></a>
+## Art. 6 Successione giuridica <a id="art-6"></a>
 
 <sup>1</sup> La Fondazione assume i diritti e i doveri, relativi al Parco nazionale, spettanti alla Confederazione prima dell’entrata in vigore della presente legge.
 
 <sup>2</sup> La Fondazione surroga in particolare la Confederazione nei contratti stipulati tra quest’ultima e gli aventi diritto ai beni fondiari.
 
-<sup>3</sup> La partecipazione della Società elvetica di scienze naturali e della Lega svizzera per la protezione della natura è disciplinata da un contratto stipulato con la Confederazione. Parco nazionale svizzero – LF
+<sup>3</sup> La partecipazione della Società elvetica di scienze naturali e della Lega svizzera per la protezione della natura è disciplinata da un contratto stipulato con la Confederazione.
 
-### Art. 7 Regolamento del Parco <a id="art-7"></a>
+## Art. 7 Regolamento del Parco <a id="art-7"></a>
 
 Il Cantone dei Grigioni, dopo aver sentito la Commissione del Parco nazionale, emana il regolamento del Parco, il quale sottostà all’approvazione del Consiglio federale.
 
-### Art. 8 Disposizioni penali <a id="art-8"></a>
+## Art. 8 Disposizioni penali <a id="art-8"></a>
 
 <sup>1</sup> Chiunque viola una prescrizione del regolamento del Parco, contenente la comminatoria penale del presente articolo, è punito con la multa.
 
@@ -90,7 +91,7 @@ Il Cantone dei Grigioni, dopo aver sentito la Commissione del Parco nazionale, e
 
 <sup>3</sup> Gli oggetti acquisiti violando il regolamento del Parco possono essere confiscati dagli organi del Parco.
 
-### Art. 9 Vigilanza e rimedi giuridici <a id="art-9"></a>
+## Art. 9 Vigilanza e rimedi giuridici <a id="art-9"></a>
 
 <sup>1</sup> Il Parco nazionale è posto sotto la vigilanza del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni. La Commissione del Parco nazionale sottopone annualmente un rapporto al Dipartimento, a destinazione del Consiglio federale e delle Camere federali.
 
@@ -98,9 +99,9 @@ Il Cantone dei Grigioni, dopo aver sentito la Commissione del Parco nazionale, e
 
 <sup>3</sup> Le decisioni della Commissione del Parco nazionale sono impugnabili con ricorso secondo le disposizioni generali sull’amministrazione della giustizia federale.[^art_9-1]
 
-[^art_9-1]: Nuovo testo giusta il n. 44 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32). 
+[^art_9-1]: Nuovo testo giusta il n. 44 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-### Art. 10 Disposizioni finali <a id="art-10"></a>
+## Art. 10 Disposizioni finali <a id="art-10"></a>
 
 <sup>1</sup> Il decreto federale del 7 ottobre 1959[^art_10-1] concernente il Parco nazionale svizzero nel Cantone dei Grigioni è abrogato.
 
@@ -108,8 +109,7 @@ Il Cantone dei Grigioni, dopo aver sentito la Commissione del Parco nazionale, e
 
 <sup>3</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-[^art_10-1]: [RU 1961 915] 
+Data dell’entrata in vigore: 15 aprile 1981[^art_10-2]
 
-Data dell’entrata in vigore: 15 aprile 19816
-
-<sup>6</sup> DCF del 28 gen. 1981 (RU 1981 238) 
+[^art_10-1]: [[RU **1961** 915](https://fedlex.data.admin.ch/eli/oc/1961/882_895_915)]
+[^art_10-2]: DCF del 28 gen. 1981.
