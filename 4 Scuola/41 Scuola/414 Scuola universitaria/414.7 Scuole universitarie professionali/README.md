@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [414.711.5](414.711.5%20Ordinanza%20del%20DEFR%20sull%27ottenimento%20retroattivo%20del%20titolo%20di%20una%20scuola%20universitaria%E2%80%A6%20%28OORT%29.md) | Ordinanza del DEFR del 4 luglio 2000 sull'ottenimento retroattivo del titolo di una scuola universitaria professionale (OORT) | OORT | 2000-10-01 | 2015-01-01 ([RU 2014 4155](https://fedlex.data.admin.ch/eli/oc/2014/694)) |
+| [414.711.5](414.711.5%20Ordinanza%20del%20DEFR%20sull%27ottenimento%20retroattivo%20del%20titolo%20di%20una%20scuola%20universitaria%E2%80%A6%20%28OORT%29.md) | Ordinanza del DEFR del 4 luglio 2000 sull'ottenimento retroattivo del titolo di una scuola universitaria professionale (OORT) | OORT | 2000-10-01 | 2017-01-01 ([RU 2016 4611](https://fedlex.data.admin.ch/eli/oc/2016/743)) |
 | [414.715](414.715%20Ordinanza%20del%20DEFR%20concernente%20l%27ammissione%20agli%20studi%20delle%20scuole%20universitarie%20professionali.md) | Ordinanza del DEFR del 2 settembre 2005 concernente l'ammissione agli studi delle scuole universitarie professionali |  | 2005-10-05 | 2015-01-01 ([RU 2014 4157](https://fedlex.data.admin.ch/eli/oc/2014/695)) |
