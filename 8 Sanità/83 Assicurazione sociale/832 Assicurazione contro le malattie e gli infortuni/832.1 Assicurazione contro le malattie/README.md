@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Atti
 
@@ -24,6 +24,7 @@
 | [832.107.22](832.107.22%20Ordinanza%20dell%27UFSP%20sull%27importo%20del%20supplemento%20di%20premio%20per%20il%202016.md) | Ordinanza dell'UFSP del 25 agosto 2015 sull'importo del supplemento di premio per il 2016 |  | 2016-01-01 | 2016-01-01 ([RU 2015 2951](https://fedlex.data.admin.ch/eli/oc/2015/559)) |
 | [832.107.23](832.107.23%20Ordinanza%20dell%27UFSP%20sull%27importo%20della%20riduzione%20di%20premio%20per%20il%202016.md) | Ordinanza dell'UFSP del 18 febbraio 2016 sull'importo della riduzione di premio per il 2016 |  | 2016-02-29 | 2016-02-29 ([RU 2016 607](https://fedlex.data.admin.ch/eli/oc/2016/113)) |
 | [832.107.24](832.107.24%20Ordinanza%20dell%27UFSP%20sull%27importo%20del%20rimborso%20dei%20premi%20per%20il%202016.md) | Ordinanza dell'UFSP del 18 febbraio 2016 sull'importo del rimborso dei premi per il 2016 |  | 2016-02-29 | 2016-02-29 ([RU 2016 609](https://fedlex.data.admin.ch/eli/oc/2016/114)) |
+| [832.108](832.108%20Ordinanza%20del%20DFI%20che%20stabilisce%20il%20contributo%20per%20la%20prevenzione%20generale%20delle%20malattie%20per%20l%27anno%E2%80%A6.md) | Ordinanza del DFI del 1° luglio 2016 che stabilisce il contributo per la prevenzione generale delle malattie per l'anno 2017 |  | 2017-01-01 | 2017-01-01 ([RU 2016 2695](https://fedlex.data.admin.ch/eli/oc/2016/430)) |
 | [832.112.1](832.112.1%20Ordinanza%20sulla%20compensazione%20dei%20rischi%20nell%27assicurazione%20malattie%20%28OCoR%29.md) | Ordinanza del 12 aprile 1995 sulla compensazione dei rischi nell'assicurazione malattie (OCoR) | OCoR | 1996-01-01 | 2017-01-01 ([RU 2014 3481](https://fedlex.data.admin.ch/eli/oc/2014/606)) |
 | [832.112.31](832.112.31%20Ordinanza%20del%20DFIsulle%20prestazioni%20dell%E2%80%99assicurazione%20obbligatoria%E2%80%A6%20%28Ordinanza%20sulle%20prestazioni%2C%20OPre%29.md) | Ordinanza del DFIsulle prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre) | OPre | 1996-01-01 | 2016-08-01 ([RU 2016 2537](https://fedlex.data.admin.ch/eli/oc/2016/396)) |
 | [832.112.4](832.112.4%20Ordinanza%20concernente%20il%20sussidio%20della%20Confederazione%20per%20la%20riduzione%20dei%20premi%E2%80%A6%20%28ORPM%29.md) | Ordinanza del 7 novembre 2007 concernente il sussidio della Confederazione per la riduzione dei premi nell'assicurazione malattie (ORPM) | ORPM | 2008-01-01 | 2016-01-01 ([RU 2015 5165](https://fedlex.data.admin.ch/eli/oc/2015/840)) |
