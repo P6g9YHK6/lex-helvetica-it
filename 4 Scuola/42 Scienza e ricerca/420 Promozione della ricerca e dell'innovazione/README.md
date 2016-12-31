@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -17,3 +17,4 @@
 | [420.142](420.142%20Regolamento%20del%20Fondo%20nazionale%20svizzero%20sulla%20concessione%20di%20sussidi.md) | Regolamento del Fondo nazionale svizzero del 27 marzo 2015 sulla concessione di sussidi |  | 2016-01-01 | 2016-01-01 ([RU 2023 535](https://fedlex.data.admin.ch/eli/oc/2023/535)) |
 | [420.171](420.171%20Ordinanza%20relativa%20al%20sistema%20d%27informazione%20ARAMIS%20sui%20progetti%20di%20ricerca%E2%80%A6%20%28Ordinanza%20ARAMIS%29.md) | Ordinanza del 29 novembre 2013 relativa al sistema d'informazione ARAMIS sui progetti di ricerca e innovazione della Confederazione (Ordinanza ARAMIS) |  | 2014-01-01 | 2014-01-01 ([RU 2013 4645](https://fedlex.data.admin.ch/eli/oc/2013/818)) |
 | [420.2](420.2%20Legge%20federale%20sull%27Agenzia%20svizzera%20per%20la%20promozione%20dell%27innovazione%20%28Legge%20su%20Innosuisse%2C%20LASPI%29.md) | Legge federale del 17 giugno 2016 sull'Agenzia svizzera per la promozione dell'innovazione (Legge su Innosuisse, LASPI) | LASPI | 2017-01-01 | 2017-01-01 ([RU 2016 4259](https://fedlex.data.admin.ch/eli/oc/2016/712)) |
+| [420.21](420.21%20Ordinanza%20sulla%20preparazione%20dell%27entrata%20in%20esercizio%20di%20Innosuisse.md) | Ordinanza del 16 novembre 2016 sulla preparazione dell'entrata in esercizio di Innosuisse |  | 2017-01-01 | 2017-01-01 ([RU 2016 4275](https://fedlex.data.admin.ch/eli/oc/2016/713)) |
