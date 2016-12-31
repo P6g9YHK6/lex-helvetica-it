@@ -3,8 +3,8 @@ sr: "291"
 title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20140701/it"
-version_date: "2014-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20170101/it"
+version_date: "2017-01-01"
 type: "Legge federale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LDIP)
 
-del 18 dicembre 1987 (Stato 1° luglio 2014)
+del 18 dicembre 1987 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -44,11 +44,9 @@ decreta:
 
 ## Sezione 2: Competenza
 
-### I. In genere
+### Art. 2 <a id="art-2"></a>
 
-#### Art. 2 <a id="art-2"></a>
-
-Se la presente legge non prevede un foro speciale, sono competenti i tribunali o le autorità svizzeri del domicilio del convenuto.
+I. In genere Se la presente legge non prevede un foro speciale, sono competenti i tribunali o le autorità svizzeri del domicilio del convenuto.
 
 ### II. Foro di necessità
 
@@ -88,8 +86,7 @@ Nelle controversie patrimoniali, l’incondizionata costituzione in giudizio del
 Se le parti hanno pattuito di sottoporre ad arbitrato una controversia compromettibile, il tribunale svizzero adito declina la propria competenza, eccetto che:
 
 - a. il convenuto si sia incondizionatamente costituito in giudizio;
-- b. il tribunale accerti la caducità, l’inefficacia o l’inadempibilità del patto d’arbitrato, ovvero
-- c. il tribunale arbitrale non possa essere costituito per motivi manifestamente imputabili al convenuto nel procedimento arbitrale.
+- b. il tribunale accerti la caducità, l’inefficacia o l’inadempibilità del patto d’arbitrato, ovvero c. il tribunale arbitrale non possa essere costituito per motivi manifestamente imputabili al convenuto nel procedimento arbitrale.
 
 ### VII. Domanda riconvenzionale
 
@@ -250,13 +247,14 @@ Sono fatte salve le disposizioni del diritto svizzero che, dato il loro scopo pa
 
 ## Sezione 4: Domicilio, sede e cittadinanza
 
-### I. Domicilio, dimora abituale e stabile organizzazione delle
+### I. Domicilio, dimora abituale e stabile organizzazione delle persone fisiche
 
 #### Art. 20 <a id="art-20"></a>
 
 <sup>1</sup> Giusta la presente legge, la persona fisica ha:
 
-- a. il domicilio nello Stato dove dimora con l’intenzione di stabilirvisi durevolmente; b. la dimora abituale nello Stato dove vive per una certa durata, anche se tale durata è limitata a priori;
+- a. il domicilio nello Stato dove dimora con l’intenzione di stabilirvisi durevolmente;
+- b. la dimora abituale nello Stato dove vive per una certa durata, anche se tale durata è limitata a priori;
 - c. la stabile organizzazione nello Stato dove si trova il centro della sua attività economica.
 
 <sup>2</sup> Nessuno può avere contemporaneamente il suo domicilio in più luoghi. In mancanza di domicilio, fa stato la dimora abituale. Le disposizioni del Codice civile svizzero[^art_20-1] concernenti il domicilio e la dimora non sono applicabili.
@@ -337,9 +335,8 @@ Una decisione straniera è riconosciuta in Svizzera se:
 
 <sup>1</sup> Non è riconosciuta in Svizzera la decisione straniera il cui riconoscimento sia manifestamente incompatibile con l’ordine pubblico svizzero.
 
-<sup>2</sup> La decisione straniera non è inoltre riconosciuta qualora una parte provi che:
+<sup>2</sup> La decisione straniera non è inoltre riconosciuta qualora una parte provi che: a. non è stata citata regolarmente, né secondo il diritto del suo domicilio né secondo il diritto della sua dimora abituale, eccetto che si sia incondizionatamente costituita in giudizio;
 
-- a. non è stata citata regolarmente, né secondo il diritto del suo domicilio né secondo il diritto della sua dimora abituale, eccetto che si sia incondizionatamente costituita in giudizio;
 - b. la decisione è stata presa in violazione di principi fondamentali del diritto procedurale svizzero, segnatamente in dispregio del proprio diritto d’essere sentita;
 - c. una causa tra le stesse parti e sullo stesso oggetto è già stata introdotta o decisa in Svizzera, ovvero precedentemente decisa in uno Stato terzo, sempreché per tale decisione siano adempiti i presupposti del riconoscimento.
 
@@ -407,7 +404,9 @@ Gli articoli 25 a 29 si applicano per analogia al riconoscimento e all’esecuzi
 
 ### III. Capacità di agire
 
-#### Art. 35 <a id="art-35"></a>
+#### 1. Principio
+
+##### Art. 35 <a id="art-35"></a>
 
 La capacità di agire è regolata dal diritto del domicilio. Il cambiamento di domicilio non tange, acquisita che sia, la capacità di agire.
 
@@ -663,15 +662,11 @@ Se i coniugi non sono domiciliati in Svizzera ed uno di loro è cittadino svizze
 
 ### II. Diritto applicabile
 
-#### Art. 61 <a id="art-61"></a>
+#### Art. 61[^art_61-1] <a id="art-61"></a>
 
-<sup>1</sup> Divorzio e separazione sono regolati dal diritto svizzero.
+Divorzio e separazione sono regolati dal diritto svizzero<sup>.</sup>
 
-<sup>2</sup> Se i coniugi hanno una cittadinanza straniera comune e solo uno di loro è domiciliato in Svizzera, si applica il loro diritto nazionale co-mune.
-
-<sup>3</sup> Ove il diritto nazionale straniero comune non ammetta il divorzio o lo ammetta soltanto a condizioni straordinariamente severe, si applica il diritto svizzero se uno dei coniugi è anche svizzero o dimora in Svizzera da almeno due anni.
-
-<sup>4</sup> Se competenti giusta l’articolo 60, i tribunali svizzeri del luogo di origine applicano il diritto svizzero.
+[^art_61-1]: Nuovo testo giusta il n. 3 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
 
 ### III. Provvedimenti cautelari
 
@@ -689,9 +684,13 @@ Se i coniugi non sono domiciliati in Svizzera ed uno di loro è cittadino svizze
 
 <sup>1</sup> I tribunali svizzeri competenti per le azioni di divorzio o separazione sono competenti anche a regolare gli effetti accessori. Sono fatte salve le disposizioni della presente legge concernenti la protezione dei minori (art. 85).[^art_63-1]
 
-<sup>2</sup> Gli effetti accessori del divorzio o della separazione sono regolati dal diritto applicabile al divorzio o alla separazione. Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 37 a 40), l’obbligo di mantenimento dei coniugi (art. 49), il regime dei beni (art. 52 a 57), gli effetti della filiazione (art. 82 e 83) e la protezione dei minori (art. 85).
+<sup>1bis</sup> Essi sono esclusivamente competenti per il conguaglio delle pretese di previdenza professionale nei confronti di un istituto svizzero di previdenza professionale.[^art_63-2]
+
+<sup>2</sup> Gli effetti accessori del divorzio o della separazione sono regolati dal diritto svizzero.[^art_63-3] Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 37 a 40), l’obbligo di mantenimento dei coniugi (art. 49), il regime dei beni (art. 52 a 57), gli effetti della filiazione (art. 82 e 83) e la protezione dei minori (art. 85).
 
 [^art_63-1]: Nuovo testo giusta il n. 3 dell’all. alla LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025). 
+[^art_63-2]: Introdotto dal n. 3 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_63-3]: Nuovo testo giusta il n. 3 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
 
 ### V. Completamento o modificazione di una decisione
 
@@ -699,7 +698,12 @@ Se i coniugi non sono domiciliati in Svizzera ed uno di loro è cittadino svizze
 
 <sup>1</sup> I tribunali svizzeri sono competenti per le azioni di completamento o modificazione di decisioni in materia di divorzio o separazione se hanno pronunciato essi stessi tali decisioni o se la loro competenza discende dagli articoli 59 o 60. Sono fatte salve le disposizioni della presente legge concernenti la protezione dei minori (art. 85).
 
-<sup>2</sup> Il completamento o la modificazione di una sentenza di divorzio o separazione è regolato dal diritto applicabile al divorzio o alla separazione. Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 37 a 40), l’obbligo di mantenimento dei coniugi (art. 49), il regime dei beni (art. 52 a 57), gli effetti della filiazione (art. 82 e 83) e la protezione dei minori (art. 85).
+<sup>1bis</sup> I tribunali svizzeri sono esclusivamente competenti per il conguaglio delle pretese di previdenza professionale nei confronti di un istituto svizzero di previdenza professionale. Se non vi è competenza ai sensi del capoverso 1, sono competenti i tribunali svizzeri della sede dell’istituto di previdenza.[^art_64-1]
+
+<sup>2</sup> Il completamento o la modificazione di una sentenza di divorzio o di separazione è regolato dal diritto svizzero.[^art_64-2] Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 37 a 40), l’obbligo di mantenimento dei coniugi (art. 49), il regime dei beni (art. 52 a 57), gli effetti della filiazione (art. 82 e 83) e la protezione dei minori (art. 85).
+
+[^art_64-1]: Introdotto dal n. 3 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_64-2]: Nuovo testo giusta il n. 3 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
 
 ### VI. Decisioni straniere
 
@@ -713,9 +717,9 @@ Se i coniugi non sono domiciliati in Svizzera ed uno di loro è cittadino svizze
 - b. il coniuge convenuto ha accettato incondizionatamente la competenza del tribunale straniero o
 - c. il coniuge convenuto è d’accordo con il riconoscimento della decisione in Svizzera.
 
-## Capitolo 3a:[^capitolo_3a_29_unione_domestica_registra-1] Unione domestica registrata
+## Capitolo 3a:[^capitolo_3a_34_unione_domestica_registra-1] Unione domestica registrata
 
-[^capitolo_3a_29_unione_domestica_registra-1]: Introdotto dal n. 17 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165). 
+[^capitolo_3a_34_unione_domestica_registra-1]: Introdotto dal n. 17 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165). 
 
 ### I. Applicazione del capitolo 3
 
@@ -766,9 +770,7 @@ Ove i genitori non siano domiciliati in Svizzera ed il figlio non vi dimori abit
 
 ### II. Diritto applicabile
 
-#### 1. Principio
-
-##### Art. 68 <a id="art-68"></a>
+#### Art. 68 <a id="art-68"></a>
 
 <sup>1</sup> Il sorgere, l’accertamento e la contestazione della filiazione sono regolati dal diritto della dimora abituale del figlio.
 
@@ -898,6 +900,8 @@ I tribunali svizzeri competenti giusta gli articoli 79 e 80 decidono parimente s
 <sup>2</sup> Tuttavia, se nessuno dei genitori è domiciliato nello Stato di dimora abituale del figlio, ma ambedue ed il figlio hanno la stessa cittadinanza, si applica il loro diritto nazionale comune.
 
 <sup>3</sup> Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 33 e 37 a 40), la protezione dei minori (art. 85) e il diritto successorio (art. 90 a 95).
+
+#### 2. Obbligo di mantenimento
 
 ##### Art. 83 <a id="art-83"></a>
 
@@ -1148,16 +1152,17 @@ Sono fatte salve le disposizioni di altre leggi federali in materia di diritti r
 
 <sup>1</sup> Le decisioni straniere concernenti diritti reali su fondi sono riconosciute in Svizzera se sono state pronunciate o vengano riconosciute nello Stato di situazione dei fondi.
 
-<sup>2</sup> Le decisioni straniere concernenti diritti reali su cose mobili sono riconosciute in Svizzera se pronunciate: a. nello Stato di domicilio del convenuto;
+<sup>2</sup> Le decisioni straniere concernenti diritti reali su cose mobili sono riconosciute in Svizzera se pronunciate:
 
+- a. nello Stato di domicilio del convenuto;
 - b. nello Stato di situazione della cosa, sempreché il convenuto vi dimori abitualmente.
 - c.[^art_108-1] …
 
 [^art_108-1]: Abrogata dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario, con effetto dal 1° gen. 2010 (RU 2009 6579; FF 2006 8533). 
 
-## Capitolo 7a:[^capitolo_7a_42-1]
+## Capitolo 7a:[^capitolo_7a_47-1]
 
-[^capitolo_7a_42-1]: Introdotto dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario, in vigore dal 1° gen. 2010 (RU 2009 6579; FF 2006 8533). 
+[^capitolo_7a_47-1]: Introdotto dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario, in vigore dal 1° gen. 2010 (RU 2009 6579; FF 2006 8533). 
 
 ## Strumenti finanziari detenuti presso un intermediario
 
@@ -1207,7 +1212,7 @@ Le decisioni straniere in materia di strumenti finanziari detenuti presso un int
 <sup>3</sup> …[^art_109-2]
 
 [^art_109-1]: Nuovo testo giusta il n. 5 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1). 
-[^art_109-2]: Abrogato dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
+[^art_109-2]: Abrogato dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), con effetto dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
 
 ### II. Diritto applicabile
 
@@ -1225,7 +1230,8 @@ Le decisioni straniere in materia di strumenti finanziari detenuti presso un int
 
 <sup>1</sup> Le decisioni straniere in materia di diritti immateriali sono riconosciute in Svizzera se pronunciate:
 
-- a. nello Stato di domicilio del convenuto; o b. nel luogo dell’atto o dell’evento, sempre che il convenuto non fosse domiciliato in Svizzera.[^art_111-1]
+- a. nello Stato di domicilio del convenuto; o
+- b. nel luogo dell’atto o dell’evento, sempre che il convenuto non fosse domiciliato in Svizzera.[^art_111-1]
 
 <sup>2</sup> Le decisioni straniere concernenti la validità o l’iscrizione di diritti immateriali sono riconosciute soltanto se sono state pronunciate o vengano riconosciute nello Stato per il quale è chiesta la protezione.
 
@@ -1301,8 +1307,7 @@ Se la prestazione caratteristica del contratto dev’essere eseguita in Svizzera
 <sup>3</sup> È segnatamente prestazione caratteristica:
 
 - a. nei contratti di alienazione, la prestazione dell’alienante;
-- b. nei contratti di cessione d’uso, la prestazione della parte che cede l’uso di una cosa o di un diritto;
-- c. nel mandato, nell’appalto o in analoghi contratti di prestazione di servizi, la prestazione del servizio;
+- b. nei contratti di cessione d’uso, la prestazione della parte che cede l’uso di una cosa o di un diritto; c. nel mandato, nell’appalto o in analoghi contratti di prestazione di servizi, la prestazione del servizio;
 - d. nei contratti di deposito, la prestazione del depositario;
 - e. nei contratti di garanzia o fideiussione, la prestazione del garante o fideiussore.
 
@@ -1418,14 +1423,24 @@ Per le azioni derivanti da indebito arricchimento sono competenti i tribunali sv
 
 ### Art. 129 <a id="art-129"></a>
 
+<sup>2</sup> …[^art_129-1]
+
+[^art_129-1]: Abrogato dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), con effetto dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
+
+### 2. In particolare
+
+#### Art. 130 <a id="art-130"></a>
+
+<sup>1</sup> Per i danni causati da un impianto nucleare o dal trasporto di materiale nucleare sono competenti i tribunali svizzeri del luogo in cui si è prodotto l’evento dannoso.
+
 <sup>2</sup> Se questo luogo non può essere determinato, sono competenti:
 
 - a. in caso di responsabilità dell’esercente dell’impianto nucleare, i tribunali svizzeri del luogo di situazione dell’impianto;
 - b. in caso di responsabilità del titolare del permesso di trasporto, i tribunali svizzeri del domicilio, anche elettivo, di costui.
 
-<sup>3</sup> Per le azioni intese a dare esecuzione al diritto d’accesso contro il titolare di una collezione di dati sono competenti i tribunali menzionati nell’articolo 129 oppure i tribunali svizzeri del luogo nel quale la collezione di dati è gestita o utilizzata.[^art_129-1]
+<sup>3</sup> Per le azioni intese a dare esecuzione al diritto d’accesso contro il titolare di una collezione di dati sono competenti i tribunali menzionati nell’articolo 129 oppure i tribunali svizzeri del luogo nel quale la collezione di dati è gestita o utilizzata.[^art_130-1]
 
-[^art_129-1]: Introdotto dal n. 3 dell’all. della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RU 1993 1945; FF 1988 II 353). 
+[^art_130-1]: Introdotto dal n. 3 dell’all. della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RU 1993 1945; FF 1988 II 353). 
 
 ### 3. Diritto di credito diretto
 
@@ -1610,17 +1625,17 @@ Se il creditore ha pretese contro più debitori, le conseguenze giuridiche sotto
 
 <sup>2</sup> La decisione straniera è inoltre riconosciuta se:
 
-- a.[^art_149-1] concerne una prestazione contrattuale, è stata pronunciata nello Stato di adempimento della prestazione caratteristica e il convenuto non era domiciliato in Svizzera;
-- b. concerne pretese derivanti da contratti con consumatori, è stata pronunciata nel domicilio o nella dimora abituale del consumatore e sono adempiute le condizioni di cui all’articolo 120 capoverso 1;
-- c. concerne pretese derivanti da un contratto di lavoro, è stata pronunciata nel luogo di lavoro o dell’azienda e il lavoratore non era domiciliato in Svizzera; d. concerne pretese derivanti dall’esercizio di una stabile organizzazione ed è stata pronunciata nella sede della medesima;
+- a.[^art_149-1] concerne una prestazione contrattuale, è stata pronunciata nello Stato di adempimento della prestazione caratteristica e il convenuto non era domiciliato in Svizzera; b. concerne pretese derivanti da contratti con consumatori, è stata pronunciata nel domicilio o nella dimora abituale del consumatore e sono adempiute le condizioni di cui all’articolo 120 capoverso 1;
+- c. concerne pretese derivanti da un contratto di lavoro, è stata pronunciata nel luogo di lavoro o dell’azienda e il lavoratore non era domiciliato in Svizzera;
+- d. concerne pretese derivanti dall’esercizio di una stabile organizzazione ed è stata pronunciata nella sede della medesima;
 - e. concerne pretese derivanti da indebito arricchimento, è stata pronunciata nel luogo di commissione o di effetto dell’atto e il convenuto non era domiciliato in Svizzera o
 - f. concerne pretese derivanti da atto illecito, è stata pronunciata nel luogo di commissione o di effetto dell’atto e il convenuto non era domiciliato in Svizzera.
 
 [^art_149-1]: Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
 
-## Capitolo 9a:[^capitolo_9a_59_trust-1] Trust
+## Capitolo 9a:[^capitolo_9a_64_trust-1] Trust
 
-[^capitolo_9a_59_trust-1]: Introdotto dall’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore dal 1° lug. 2007 (RU 2007 2849; FF 2006 517). 
+[^capitolo_9a_64_trust-1]: Introdotto dall’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore dal 1° lug. 2007 (RU 2007 2849; FF 2006 517). 
 
 ### I. Definizione
 
@@ -1677,8 +1692,7 @@ Per trust s’intendono i trust istituiti con atto giuridico ai sensi della Conv
 
 - a. sono state pronunciate da un tribunale validamente pattuito ai sensi dell’articolo 149b capoverso 1;
 - b. sono state pronunciate nello Stato di domicilio, di dimora abituale o della stabile organizzazione del convenuto;
-- c. sono state pronunciate nello Stato di sede del trust;
-- d. sono state pronunciate nello Stato al cui diritto è assoggettato il trust; o
+- c. sono state pronunciate nello Stato di sede del trust; d. sono state pronunciate nello Stato al cui diritto è assoggettato il trust; o
 - e. sono riconosciute nello Stato di sede del trust e il convenuto non era domiciliato in Svizzera.
 
 <sup>2</sup> L’articolo 165 capoverso 2 si applica per analogia alle decisioni straniere concernenti pretese derivanti dall’emissione pubblica di titoli di partecipazione e di prestiti per mezzo di prospetti, circolari o analoghe pubblicazioni.
@@ -2211,7 +2225,7 @@ Salvo diversa pattuizione delle parti, il tribunale arbitrale può emettere deci
 L’unica autorità di ricorso è il Tribunale federale. La procedura è retta dall’articolo 77 della legge del 17 giugno 2005[^art_191-2] sul Tribunale federale.
 
 [^art_191-1]: Nuovo testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764). 
-[^art_191-2]: RS 173.110 
+[^art_191-2]: RS 173.110
 
 ### X. Rinuncia all’impugnazione
 
@@ -2313,7 +2327,7 @@ Sono abrogati:
 Allegato 2[^ii_modifiche-1] (108a‒108d) Traduzione[^ii_modifiche-2]
 
 [^ii_modifiche-1]: RU 2011 1771; FF 2006 8655
-[^ii_modifiche-2]: Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta. 
+[^ii_modifiche-2]: Dal testo originale francese.
 
 ## Convenzione dell’Aia sulla legge applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario 
 
@@ -2321,11 +2335,11 @@ Conclusa all’Aia il 5 luglio 2006 Approvata dall’Assemblea federale il 3 ott
 
 Gli Stati firmatari della presente convenzione,
 
-coscienti della necessità urgente, in un mercato finanziario mondiale sempre più esteso, di garantire certezza e prevedibilità alla determinazione della legge applicabile agli strumenti finanziari che oggi sono detenuti comunemente tramite sistemi di compensazione e regolamento o altri intermediari,
+coscienti della necessità urgente, in un mercato finanziario mondiale sempre più esteso, di garantire certezza e prevedibilità alla determinazione della legge applicabile agli strumenti finanziari che oggi sono detenuti comunemente tramite sistemi di compensazione e regolamento o altri intermediari;
 
-consapevoli dell’importanza di ridurre il rischio giuridico, il rischio sistemico e i costi corrispondenti connessi alle operazioni transfrontaliere riguardanti strumenti finanziari detenuti presso un intermediario in modo da agevolare i flussi internazionali di capitali e l’accesso ai mercati dei capitali,
+consapevoli dell’importanza di ridurre il rischio giuridico, il rischio sistemico e i costi corrispondenti connessi alle operazioni transfrontaliere riguardanti strumenti finanziari detenuti presso un intermediario in modo da agevolare i flussi internazionali di capitali e l’accesso ai mercati dei capitali;
 
-desiderosi di adottare disposizioni comuni sulla legge applicabile agli strumenti finanziari detenuti presso un intermediario che siano vantaggiose per tutti gli Stati, indipendentemente dal loro livello di sviluppo economico,
+desiderosi di adottare disposizioni comuni sulla legge applicabile agli strumenti finanziari detenuti presso un intermediario che siano vantaggiose per tutti gli Stati, indipendentemente dal loro livello di sviluppo economico;
 
 riconoscendo che l’«approccio del paese dell’intermediario di pertinenza» (PRIMA) come determinato dagli accordi sui conti con gli intermediari assicura la necessaria certezza e prevedibilità del diritto,
 
@@ -2611,14 +2625,10 @@ In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presen
 
 Fatto all’Aia, il 5 luglio 2006, in francese e in inglese, entrambi i testi facenti ugualmente fede, in un solo esemplare che sarà depositato negli archivi del governo del Regno dei Paesi Bassi e di cui verrà inviata una copia certificata conforme, per via diplomatica, a ciascuno degli Stati membri della conferenza dell’Aia di diritto internazionale privato alla data della sua diciannovesima sessione e a ciascuno Stato che ha partecipato a tale sessione.
 
-<sup>1</sup> Per i danni causati da un impianto nucleare o dal trasporto di materiale nucleare sono competenti i tribunali svizzeri del luogo in cui si è prodotto l’evento dannoso. 
+<sup>1</sup> Per le azioni derivanti da atto illecito sono competenti i tribunali 1. Principio svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale del convenuto. Inoltre sono competenti i tribunali svizzeri del luogo dell’atto o dell’evento e, per le azioni concernenti l’attività di una stabile organizzazione in Svizzera, i tribunali della sede di tale organizzazione.58 
 
-<sup>2</sup> …54 Art. 130 2. In particolare 
+Data dell’entrata in vigore: 1° gennaio 1989105
 
-<sup>54</sup> Abrogato dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), con effetto dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
+<sup>105</sup> DCF del 27 ott. 1988. 
 
-Data dell’entrata in vigore: 1° gennaio 1989100
-
-<sup>100</sup> DCF del 27 ott. 1988. 
-
-<sup>107</sup> Le mod. possono essere consultate alla RU 1988 1776.
+<sup>112</sup> Le mod. possono essere consultate alla RU 1988 1776.
