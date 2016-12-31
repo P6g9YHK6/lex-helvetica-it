@@ -3,8 +3,8 @@ sr: "451"
 title: "Legge federale del 1<sup>o</sup> luglio 1966 sulla protezione della natura e del paesaggio (LPN)"
 short: "LPN"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20141012/it"
-version_date: "2014-10-12"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20170101/it"
+version_date: "2017-01-01"
 type: "Legge federale"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LPN)[^lpn_1-1]
 
-del 1° luglio 1966 (Stato 12  ottobre 2014)
+del 1° luglio 1966 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -31,7 +31,7 @@ decreta:
 
 ### Art. 1[^art_1-1] <a id="art-1"></a>
 
-Scopo La presente legge è, nei limiti della competenza conferita alla Confederazione dall’articolo 78 capoversi 2‒5 della Costituzione federale, intesa a:[^art_1-2]
+Scopo La presente legge è, nei limiti della competenza conferita alla Confederazione dall’articolo 78 capoversi 2–5 della Costituzione federale, intesa a:[^art_1-2]
 
 - a. rispettare e proteggere le caratteristiche del paesaggio, l’aspetto degli abitati, i luoghi storici, le rarità naturali e i monumenti culturali del Paese e a promuoverne la conservazione e la tutela;
 - b. sostenere i Cantoni e assicurare la collaborazione con gli stessi nell’adempimento dei loro compiti di protezione della natura e del paesaggio e di conservazione dei monumenti storici;
@@ -40,12 +40,13 @@ Scopo La presente legge è, nei limiti della competenza conferita alla Confedera
 
 d<sup>bis</sup>.[^art_1-4] promuovere la conservazione della diversità biologica e l’uso sostenibile dei suoi componenti mediante la giusta ed equa condivisione dei benefici derivanti dall’utilizzazione delle risorse genetiche;
 
-- e. promuovere l’insegnamento e la ricerca nell’ambito della pro-tezione della natura e del paesaggio e della conservazione dei monumenti storici, nonché la formazione e il perfezionamento di specialisti.
+- e.[^art_1-5] promuovere l’insegnamento e la ricerca nell’ambito della pro-tezione della natura e del paesaggio e della conservazione dei monumenti storici, nonché la formazione e la formazione continua di specialisti.
 
 [^art_1-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 [^art_1-2]: Nuovo testo giusta l’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 12 ott. 2014 (RU 2014 2629; FF 2013 2531). 
 [^art_1-3]: Nuovo testo giusta il n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145). 
 [^art_1-4]: Introdotta dall’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 12 ott. 2014 (RU 2014 2629; FF 2013 2531). 
+[^art_1-5]: Nuovo testo giusta il n. 19 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085). 
 
 ## Capo 1: Protezione della natura, protezione del paesaggio e conservazione dei monumenti storici nell’adempimento dei compiti della Confederazione[^capo_1-1] 
 
@@ -58,10 +59,9 @@ d<sup>bis</sup>.[^art_1-4] promuovere la conservazione della diversità biologic
 <sup>1</sup> Per adempimento di un compito della Confederazione ai sensi dell’articolo 24<sup>sexies</sup> capoverso 2 della Costituzione federale[^art_2-1] s’intendono in particolare:[^art_2-2]
 
 - a.[^art_2-3] l’elaborazione di progetti, la costruzione e la modificazione d’opere e d’impianti da parte della Confederazione, degli stabilimenti e delle aziende federali, come gli edifici e gli impianti dell’Amministrazione federale, le strade nazionali, gli edifici e gli impianti delle Ferrovie federali svizzere;
-- b. il conferimento di concessioni e di permessi, ad esempio per la costruzione e l’esercizio d’impianti di trasporto e di comunicazione (compresa l’approvazione dei piani), di opere e impianti per il trasporto d’energie, liquidi, gas o per la trasmissione di notizie, come anche la concessione di permessi di dissodamento;
-- c. l’assegnazione di sussidi a piani di sistemazione, opere e impianti, come bonifiche fondiarie, risanamenti d’edifici agricoli, correzioni di corsi d’acqua, impianti idraulici di protezione e impianti di comunicazione.
+- b. il conferimento di concessioni e di permessi, ad esempio per la costruzione e l’esercizio d’impianti di trasporto e di comunicazione (compresa l’approvazione dei piani), di opere e impianti per il trasporto d’energie, liquidi, gas o per la trasmissione di notizie, come anche la concessione di permessi di dissodamento; c. l’assegnazione di sussidi a piani di sistemazione, opere e impianti, come bonifiche fondiarie, risanamenti d’edifici agricoli, correzioni di corsi d’acqua, impianti idraulici di protezione e impianti di comunicazione.
 
-<sup>2</sup> Le decisioni delle autorità cantonali riguardo a progetti verosimilmente realizzabili solo con contributi di cui al capoverso 1 lettera c sono equiparate all’adempimento di compiti della Confederazione.<sup>14</sup>
+<sup>2</sup> Le decisioni delle autorità cantonali riguardo a progetti verosimilmente realizzabili solo con contributi di cui al capoverso 1 lettera c sono equiparate all’adempimento di compiti della Confederazione.<sup>15</sup>
 
 [^art_2-1]: Questa disp. corrisponde all’art. 78 cpv. 2 della Cost. del 18 apr. 1999 (RS 101). 
 [^art_2-2]: Nuovo testo giusta il n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145). 
@@ -90,7 +90,7 @@ d<sup>bis</sup>.[^art_1-4] promuovere la conservazione della diversità biologic
 
 ### Classificazione degli oggetti
 
-### 14 Introdotto dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+### 15 Introdotto dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
 
 #### Art. 4 <a id="art-4"></a>
 
@@ -309,12 +309,13 @@ La Confederazione può assegnare sussidi alle associazioni di protezione della n
 <sup>1</sup> La Confederazione può accordare sussidi per:
 
 - a. i progetti di ricerca;
-- b. la formazione e il perfezionamento di specialisti;
+- b.[^art_14a-2] la formazione e la formazione continua di specialisti;
 - c. le relazioni pubbliche.
 
 <sup>2</sup> La Confederazione può svolgere direttamente queste attività o farle eseguire a sue spese se l’interesse nazionale lo richiede.
 
 [^art_14a-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
+[^art_14a-2]: Nuovo testo giusta il n. 19 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085). 
 
 ### Acquisto e tutela d’oggetti meritevoli di protezione
 
@@ -334,7 +335,7 @@ La Confederazione può assegnare sussidi alle associazioni di protezione della n
 Allorché un pericolo imminente minacci un sito naturale secondo l’articolo 15, un luogo storico o un monumento culturale d’importanza nazionale, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni oppure il Dipartimento federale dell’interno[^art_16-1] possono, con provvedimenti temporanei, sottoporlo alla protezione della Confederazione e far prendere le disposizioni conservative necessarie.[^art_16-2]
 
 [^art_16-1]: Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254; FF 1985 II 1261). 
-[^art_16-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). 
+[^art_16-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). 
 
 ### Stanziamento dei sussidi
 
@@ -396,7 +397,7 @@ Il Consiglio federale fissa i casi nei quali la commissione competente può effe
 <sup>3</sup> Sentiti i Cantoni, il Consiglio federale può fissare termini per ordinare i provvedimenti protettivi. Se un Cantone, nonostante diffida, non ordina tempestivamente i provvedimenti di protezione richiesti, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni[^art_18a-2] può attuare direttamente i provvedimenti necessari e addossare al Cantone una parte adeguata dei costi.
 
 [^art_18a-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254; FF 1985 II 1261). 
-[^art_18a-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). 
+[^art_18a-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). 
 
 ### Biotopi d’importanza regionale e locale e compensazione ecologica
 
@@ -439,7 +440,7 @@ Il Consiglio federale fissa i casi nei quali la commissione competente può effe
 
 [^art_18d-1]: Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo testo giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). 
 
-### Raccolta di piante selvatiche e cattura d’animali; obbligo d’un permesso
+### Raccolta di piante selvatiche e cattura d’animali obbligo d’un permesso
 
 #### Art. 19 <a id="art-19"></a>
 
@@ -491,9 +492,9 @@ Per l’acclimazione di specie, sottospecie e razze animali e vegetali forestier
 
 [^art_23-1]: Nuovo testo giusta l’art. 27 n. 2 della LF del 20 giu. 1986 su la caccia e la protezione dei mammiferi e degli uccelli selvatici, in vigore dal 1° apr. 1988 (RU 1988 506; FF 1983 II 1169). 
 
-## Capo 3a:[^capo_3a_68-1]
+## Capo 3a:[^capo_3a_70-1]
 
-[^capo_3a_68-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
+[^capo_3a_70-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
 
 ## Paludi e zone palustri di particolare bellezza e d’importanza nazionale 
 
@@ -551,9 +552,9 @@ La protezione delle paludi di particolare bellezza e d’importanza nazionale è
 - b. la manutenzione e il rinnovo di costruzioni e impianti edificati lecitamente; c. misure per proteggere l’uomo da catastrofi naturali;
 - d. gli impianti infrastrutturali occorrenti per l’applicazione delle lettere a a c.
 
-## Capo 3b:[^capo_3b_73_parchi_d_importanza_nazionale-1] Parchi d’importanza nazionale
+## Capo 3b:[^capo_3b_75_parchi_d_importanza_nazionale-1] Parchi d’importanza nazionale
 
-[^capo_3b_73_parchi_d_importanza_nazionale-1]: Introdotto dal n. I della LF del 6 ott. 2006, in vigore dal 1° dic. 2007 (RU 2007 5237; FF 2005 1945). 
+[^capo_3b_75_parchi_d_importanza_nazionale-1]: Introdotto dal n. I della LF del 6 ott. 2006, in vigore dal 1° dic. 2007 (RU 2007 5237; FF 2005 1945). 
 
 ### Definizione e categorie
 
@@ -664,9 +665,9 @@ Il Consiglio federale emana prescrizioni per quanto concerne:
 
 [^art_23m-1]: RS 454 
 
-## Capo 3c:[^capo_3c_75_risorse_genetiche-1] Risorse genetiche
+## Capo 3c:[^capo_3c_77_risorse_genetiche-1] Risorse genetiche
 
-[^capo_3c_75_risorse_genetiche-1]: Introdotto dall’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 12 ott. 2014 (RU 2014 2629; FF 2013 2531). 
+[^capo_3c_77_risorse_genetiche-1]: Introdotto dall’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 12 ott. 2014 (RU 2014 2629; FF 2013 2531). 
 
 ### Obbligo di diligenza
 
@@ -884,16 +885,14 @@ Gli articoli 23n e 23o si applicano ai fatti in relazione a un accesso a risorse
 
 [^art_25d-1]: Introdotto dall’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 12 ott. 2014 (RU 2014 2629; FF 2013 2531). 
 
-### Entrata in vigore[^entrata_in_vigore-1]
-
-[^entrata_in_vigore-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224; FF 1991 III 897). 
+### Entrata in vigore111
 
 #### Art. 26 <a id="art-26"></a>
 
 Il Consiglio federale stabilisce il giorno dell’entrata in vigore della presente legge. Esso dà le disposizioni d’applicazione necessarie.
 
-<sup>94</sup> Introdotto dal n. I della LF del 21 giu. 1996 (RU 1997 1152; FF 1995 IV 589). Abrogato dal n. 1 dell’all. 1 alla LF del 16 mar. 2012 sulla circolazione delle specie di fauna e di flora protette, con effetto dal 1° ott. 2013 (RU 2013 3095; FF 2011 6219). 
+<sup>96</sup> Introdotto dal n. I della LF del 21 giu. 1996 (RU 1997 1152; FF 1995 IV 589). Abrogato dal n. 1 dell’all. 1 alla LF del 16 mar. 2012 sulla circolazione delle specie di fauna e di flora protette, con effetto dal 1° ott. 2013 (RU 2013 3095; FF 2011 6219). 
 
-Data dell’entrata in vigore: 1° gennaio 1967110
+Data dell’entrata in vigore: 1° gennaio 1967112
 
-<sup>110</sup> DCF del 27 dic. 1966. 
+<sup>112</sup> DCF del 27 dic. 1966. 
