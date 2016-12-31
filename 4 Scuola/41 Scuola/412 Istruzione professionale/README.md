@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 227](https://img.shields.io/badge/Atti-227-A3261F)
+![Atti: 228](https://img.shields.io/badge/Atti-228-A3261F)
 
 ## Atti
 
@@ -222,6 +222,7 @@
 | [412.101.222.24](412.101.222.24%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Liutaia-Liutaio%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 25 ottobre 2016 sulla formazione professionale di base Liutaia/Liutaio con attestato federale di capacità (AFC) |  | 2017-01-01 | 2017-01-01 ([RU 2016 3751](https://fedlex.data.admin.ch/eli/oc/2016/630)) |
 | [412.101.222.25](412.101.222.25%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20delle%20professioni%20nel%20campo%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 21 ottobre 2016 sulla formazione professionale di base delle professioni nel campo professionale dell'involucro edilizio con certificato federale di formazione pratica (CFP) |  | 2017-01-01 | 2017-01-01 ([RU 2016 3765](https://fedlex.data.admin.ch/eli/oc/2016/631)) |
 | [412.101.222.26](412.101.222.26%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20delle%20professioni%20nel%20campo%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 21 ottobre 2016 sulla formazione professionale di base delle professioni nel campo professionale dell'involucro edilizio con attestato federale di capacità (AFC) |  | 2017-01-01 | 2017-01-01 ([RU 2016 3781](https://fedlex.data.admin.ch/eli/oc/2016/632)) |
+| [412.101.222.28](412.101.222.28%20Ordinanza%20che%20abroga%20i%20regolamenti%20concernenti%20il%20tirocinio%20e%20i%20requisiti%20minimi%20per%20l%27esame%20finale%E2%80%A6.md) | Ordinanza del 12 dicembre 2016 che abroga i regolamenti concernenti il tirocinio e i requisiti minimi per l'esame finale di tirocinio degli archettai |  | 2017-01-01 | 2017-01-01 ([RU 2016 5123](https://fedlex.data.admin.ch/eli/oc/2016/814)) |
 | [412.101.222.29](412.101.222.29%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Costruttrice%20di%20plastici%20architettonici%E2%80%A6.md) | Ordinanza della SEFRI del 27 luglio 2016 sulla formazione professionale di base Costruttrice di plastici architettonici AFC/Costruttore di plastici architettonici AFC |  | 2017-01-01 | 2017-01-01 ([RU 2016 4241](https://fedlex.data.admin.ch/eli/oc/2016/710)) |
 | [412.101.241](412.101.241%20Ordinanza%20della%20SEFRI%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2014-03-04 ([RU 2014 557](https://fedlex.data.admin.ch/eli/oc/2014/115)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DEFR%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29.md) | Ordinanza del DEFR dell' 11 marzo 2005 concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2005-04-01 | 2015-01-01 ([RU 2014 4575](https://fedlex.data.admin.ch/eli/oc/2014/769)) |
