@@ -3,8 +3,8 @@ sr: "680"
 title: "Legge federale del 21 giugno 1932 sulle bevande distillate (Legge sull'alcool, LAlc)"
 short: "LAlc"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20110601/it"
-version_date: "2011-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20170101/it"
+version_date: "2017-01-01"
 type: "Legge federale"
 adopted: "1932-06-21"
 in_force_since: "1933-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sull’alcool)
 
-del 21 giugno 1932 (Stato 1° giugno 2011)
+del 21 giugno 1932 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -43,7 +43,7 @@ II. Definizione [^art_2-1] È bevanda distillata nel senso della presente legge 
 <sup>4</sup> Il Consiglio federale sottoporrà, mediante ordinanza, alla presente legge qualsiasi altra specie di alcool potabile e atto a sostituire l’alcool etilico.
 
 [^art_2-1]: [RS 1 3; RU 1985 1025, 1996 1490]. Questa disp. corrisponde agli art. 105 e 131 cpv. 1 lett. b e cpv. 3 della Costituzione federale del 18 apr. 1999 (RS 101). 
-[^art_2-2]: Nuovo testo giusta il n. 1 dell'all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385). 
+[^art_2-2]: Nuovo testo giusta il n. 1 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385). 
 
 ## Capo secondo: Produzione indigena
 
@@ -118,7 +118,7 @@ II. Definizione [^art_2-1] È bevanda distillata nel senso della presente legge 
 
 <sup>4</sup> …[^art_6-1]
 
-[^art_6-1]: Abrogato dal n. II cpv. 1 n. 8 della LF del 20 dic. 1968 che modifica quella sull’OG (RU 1969 755; FF 1965 II 901). 
+[^art_6-1]: Abrogato dal n. II cpv. 1 n. 8 della LF del 20 dic. 1968 che modifica quella sull’OG, con effetto dal 1° ott. 1969 (RU 1969 755; FF 1965 II 901). 
 
 #### 3. Controllo
 
@@ -137,7 +137,7 @@ II. Definizione [^art_2-1] È bevanda distillata nel senso della presente legge 
 
 ##### Art. 8[^art_8-1] <a id="art-8"></a>
 
-[^art_8-1]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
+[^art_8-1]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 
 
 #### 4. Concessioni che prevedono un diritto di presa in consegna
 
@@ -193,11 +193,15 @@ II. Definizione [^art_2-1] È bevanda distillata nel senso della presente legge 
 
 [^art_11-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
 [^art_11-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
-[^art_11-3]: Abrogati dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
+[^art_11-3]: Abrogati dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 
 
 #### 5. Concessioni che non prevedono il diritto di presa in consegna
 
-##### Art. 12 <a id="art-12"></a>
+##### a. Distilleria di specialità[^a_distilleria_di_specialità-1]
+
+[^a_distilleria_di_specialità-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
+
+###### Art. 12 <a id="art-12"></a>
 
 <sup>1</sup> Il diritto di distillare specialità non è limitato né quanto alla quantità della produzione, né quanto alla provenienza delle materie prime.
 
@@ -208,7 +212,7 @@ II. Definizione [^art_2-1] È bevanda distillata nel senso della presente legge 
 <sup>4</sup> e <sup>5</sup> …[^art_12-2]
 
 [^art_12-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
-[^art_12-2]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
+[^art_12-2]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 
 
 ##### b. Distillerie per conto di terzi
 
@@ -223,7 +227,7 @@ II. Definizione [^art_2-1] È bevanda distillata nel senso della presente legge 
 <sup>4</sup> …[^art_13-2]
 
 [^art_13-1]: Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950 (RU 1950 I 72; FF 1949 I 869). 
-[^art_13-2]: Abrogato dall’art. 1 della LF del 25 ott. 1949 (RU 1950 I 72; FF 1949 I 869). 
+[^art_13-2]: Abrogato dall’art. 1 della LF del 25 ott. 1949, con effetto dal 1° mar. 1950 (RU 1950 I 72; FF 1949 I 869). 
 
 ### III. Distillerie domestiche
 
@@ -235,14 +239,20 @@ II. Definizione [^art_2-1] È bevanda distillata nel senso della presente legge 
 
 <sup>2</sup> L’esercente d’una distilleria domestica, il cui raccolto sia stato decimato dalla grandine o da altre intemperie, può ottenere dalla Regìa federale degli alcool, per la durata di un anno, la concessione di distillare prodotti propri e materie prime fornite da terzi, senza perdere con ciò il diritto al fabbisogno esente da imposta, previsto nell’articolo 16.
 
+<sup>3</sup> …[^art_14-2]
+
+<sup>4</sup> …[^art_14-3]
+
 <sup>5</sup> Gli apparecchi e gli accessori suddetti non possono, di regola, essere trasferiti a terzi se non unitamente all’azienda agricola alla quale appartengono (dominio della distilleria). Se questo dominio viene ad essere frazionato, la distilleria non può più essere esercitata che sulla parcella sulla quale si trovava prima del frazionamento.
 
 <sup>6</sup> Senza l’autorizzazione della Regìa, gli apparecchi per distillare o i loro accessori non possono essere né sostituiti né trasformati a scopo di aumentarne la capacità di produzione, né trasferiti a terzi, se questo trasferimento non è in relazione con quello del dominio della distilleria. Nell’autorizzazione può essere prescritto il modo in cui la sostituzione o la trasformazione deve essere fatta.
 
-<sup>7</sup> …[^art_14-2]
+<sup>7</sup> …[^art_14-4]
 
 [^art_14-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
-[^art_14-2]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
+[^art_14-2]: Abrogato dall’art. 12 cpv. 3 della LF del 23 giu. 1944 su la concessione delle distillerie domestiche, con effetto dal 6 apr. 1945 (CS 6 946). 
+[^art_14-3]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 
+[^art_14-4]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 
 
 #### 2. Vigilanza
 
@@ -252,9 +262,10 @@ II. Definizione [^art_2-1] È bevanda distillata nel senso della presente legge 
 
 <sup>2</sup> Il distillatore non può fare alcuna trasformazione senza aver fornito all’ufficio locale di vigilanza tutte le indicazioni prescritte.
 
-<sup>3</sup> e <sup>4</sup> …[^art_15-1]
+<sup>3</sup> e [^art_15-1] …[^art_15-2]
 
-[^art_15-1]: Abrogati dall’art. 12 cpv. 3 della LF del 23 giu. 1944 su la concessione delle distillerie domestiche (CS 6 946). 
+[^art_15-1]: …80
+[^art_15-2]: Abrogati dall’art. 12 cpv. 3 della LF del 23 giu. 1944 su la concessione delle distillerie domestiche, con effetto dal 6 apr. 1945 (CS 6 946). 
 
 #### 3. Utilizzazione dell’acquavite
 
@@ -374,17 +385,17 @@ Per il fabbisogno della propria economia domestica e della propria azienda agric
 <sup>3</sup> Il Consiglio federale regola l’assoggettamento all’imposta come pure il rimborso o il computo dell’onere fiscale che conformemente alla presente legge è stato percepito sulle materie prime impiegate.
 
 [^art_23-1]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 (RU 1997 379, 
-[^art_23-2]: Nuovo testo giusta il n. 1 dell'all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385). 
-[^art_23-3]: Nuovo testo giusta il n. 1 dell'all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385). 
+[^art_23-2]: Nuovo testo giusta il n. 1 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385). 
+[^art_23-3]: Nuovo testo giusta il n. 1 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385). 
 [^art_23-4]: Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° feb. 2004 (RU 2004 455; FF 2003 1950). 
 
 ### VI. …
 
 #### Art. 24[^art_24-1] <a id="art-24"></a>
 
-[^art_24-1]: Abrogato dal n. 4 dell’all. della LF del 29 apr. 1998 sull’agricoltura (RU 1998 3033; FF 1996 IV 1).  
+[^art_24-1]: Abrogato dal n. 4 dell’all. della LF del 29 apr. 1998 sull’agricoltura, con effetto dal 1° gen. 1999 (RU 1998 3033; FF 1996 IV 1). 
 
-### VII. Apparecchi per distillare privi di concessione
+### VII. Apparecchi per distillare privi di
 
 #### Art. 25[^art_25-1] <a id="art-25"></a>
 
@@ -394,7 +405,7 @@ La Regìa federale degli alcool può ordinare che gli apparecchi per distillare 
 
 #### Art. 26[^art_26-1] <a id="art-26"></a>
 
-[^art_26-1]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
+[^art_26-1]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 
 
 ## Capo terzo: Importazione, esportazione e transito
 
@@ -428,11 +439,9 @@ I generi alimentari contenenti alcool sono imposti all’aliquota del pro-dotto 
 
 [^art_29-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 (RU 1997 379 1999 1730; FF 1996 I 329). 
 
-##### c. …
-
 ###### Art. 30[^art_30-1] <a id="art-30"></a>
 
-[^art_30-1]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
+[^art_30-1]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 
 
 ##### d. Prodotti alcoolici impropri al consumo come bevande o generi voluttuari
 
@@ -444,7 +453,7 @@ Gli alcool come pure i prodotti alcoolici impropri al consumo come bevande o gen
 
 ###### Art. 32 a 33[^art_32-1] <a id="art-32"></a> <a id="art-33"></a>
 
-[^art_32-1]: Abrogati dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
+[^art_32-1]: Abrogati dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 
 
 #### 2.[^2_riscossione_delle_tasse-1] Riscossione delle tasse
 
@@ -572,7 +581,7 @@ Gli alcool come pure i prodotti alcoolici impropri al consumo come bevande o gen
 
 [^art_40-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694; FF 1979 I 53). 
 [^art_40-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
-[^art_40-3]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
+[^art_40-3]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 
 [^art_40-4]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
 [^art_40-5]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
 [^art_40-6]: Nuovo testo giusta il n. I della LF del 18 giu. 2004, in vigore dal 1° mar. 2005 (RU 2005 945; FF 2004 1257 1267). 
@@ -610,13 +619,12 @@ Gli alcool come pure i prodotti alcoolici impropri al consumo come bevande o gen
 
 <sup>2</sup> L’autorità competente può tuttavia autorizzare deroghe per:
 
-- a. la mescita nelle vie e piazze accessibili a tutti in occasione di manifestazioni pubbliche;
-- b. la vendita a prezzi che non coprono i costi, in caso di cessazione dell’attività commerciale o per altri gravi motivi;
+- a. la mescita nelle vie e piazze accessibili a tutti in occasione di manifestazioni pubbliche; b. la vendita a prezzi che non coprono i costi, in caso di cessazione dell’attività commerciale o per altri gravi motivi;
 - c. la consegna gratuita, a scopi pubblicitari, ad una cerchia indeterminata di persone, in occasione di fiere ed esposizioni ospitanti il commercio degli alimentari.
 
 [^art_41-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694; FF 1979 I 53). 
 
-#### 2. Commercio al minuto entro
+#### 2. Commercio al minuto entro i confini cantonali
 
 ##### Art. 41a[^art_41a-1] <a id="art-41a"></a>
 
@@ -633,7 +641,7 @@ Gli alcool come pure i prodotti alcoolici impropri al consumo come bevande o gen
 <sup>6</sup> Per il rilascio della patente i Cantoni riscuotono una tassa il cui importo è fissato secondo il genere e l’importanza dell’azienda.
 
 [^art_41a-1]: Introdotto dal n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694; FF 1979 I 53). 
-[^art_41a-2]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
+[^art_41a-2]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 
 
 ##### Art. 42[^art_42-1] <a id="art-42"></a>
 
@@ -706,11 +714,8 @@ La Regìa federale degli alcool promuove il coordinamento fra i Cantoni nel disc
 
 <sup>3</sup> La parte spettante ai Cantoni è ripartita fra essi in ragione della loro popolazione residente, secondo i dati dell’ultimo censimento federale. Negli anni intermedi, ci si può fondare sui dati dell’estrapolazione demografica.
 
-<sup>4</sup> …[^art_44-3]
-
 [^art_44-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 (RU 1985 1965; FF 1981 III 677). 
 [^art_44-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
-[^art_44-3]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
 
 #### 2. Impiego
 
@@ -724,7 +729,9 @@ La Regìa federale degli alcool promuove il coordinamento fra i Cantoni nel disc
 
 [^art_45-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 (RU 1985 1965; FF 1981 III 677). 
 
-##### Art. 46[^art_46-1] <a id="art-46"></a>
+### II. …
+
+#### Art. 46[^art_46-1] <a id="art-46"></a>
 
 [^art_46-1]: Abrogato dal n. I 1 della LF del 21 dic. 2007 sulla soppressione e la semplificazione delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265; FF 2007 309). 
 
@@ -738,7 +745,7 @@ La Regìa federale degli alcool promuove il coordinamento fra i Cantoni nel disc
 
 #### Art. 48[^art_48-1] <a id="art-48"></a>
 
-[^art_48-1]: Abrogato dal n. II 4 della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391; FF 1976 III 1). 
+[^art_48-1]: Abrogato dal n. II 4 della LF del 24 giu. 1977, con effetto dal 1° mag. 1978 (9a revisione dell’AVS) (RU 1978 391; FF 1976 III 1). 
 
 ### II. Ricorso amministrativo
 
@@ -750,7 +757,7 @@ Contro le decisioni prese dagli organi doganali in applicazione della presente l
 
 #### Art. 50 a 51[^art_50-1] <a id="art-50"></a> <a id="art-51"></a>
 
-[^art_50-1]: Abrogati dal n. II 4 della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391; FF 1976 III 1). 
+[^art_50-1]: Abrogati dal n. II 4 della LF del 24 giu. 1977, con effetto dal 1° mag. 1978 (9a revisione dell’AVS) (RU 1978 391; FF 1976 III 1). 
 
 ## Capo ottavo:[^capo_ottavo_87_disposizioni_penali88-1] Disposizioni penali[^capo_ottavo_87_disposizioni_penali88-2]
 
@@ -815,7 +822,7 @@ Chiunque, intenzionalmente o per negligenza,
 
 ##### Art. 55[^art_55-1] <a id="art-55"></a>
 
-[^art_55-1]: Abrogato dal n. 13 dell’all. alla L del 5 ott. 1990 sui sussidi (RU 1991 857; FF 1987 I 297).  
+[^art_55-1]: Abrogato dal n. 13 dell’all. alla L del 5 ott. 1990 sui sussidi, con effetto dal 1° apr. 1991 (RU 1991 857; FF 1987 I 297). 
 
 #### IV. Ricettazione
 
@@ -824,9 +831,7 @@ Chiunque, intenzionalmente o per negligenza,
 Chiunque acquista, riceve in dono, in pegno o comunque in consegna, occulta, aiuta a spacciare o mette in circolazione bevande distillate di cui sa o deve presumere
 
 - a.[^art_56-2] che sono state illecitamente fabbricate, rettificate o importate, o
-- b.[^art_56-3] che la tassa dovuta è stata sottratta,
-
-è punito con la pena applicabile all’autore.
+- b.[^art_56-3] che la tassa dovuta è stata sottratta, è punito con la pena applicabile all’autore.
 
 [^art_56-1]: Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727). 
 [^art_56-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
@@ -845,7 +850,8 @@ Chiunque acquista, riceve in dono, in pegno o comunque in consegna, occulta, aiu
 
 <sup>2</sup> Chiunque, intenzionalmente o per negligenza,
 
-- a. contravviene alle prescrizioni concernenti la limitazione della pubblicità; b. disattende, nel commercio al minuto, i divieti di commercio previsti dall’articolo 41,
+- a. contravviene alle prescrizioni concernenti la limitazione della pubblicità;
+- b. disattende, nel commercio al minuto, i divieti di commercio previsti dall’articolo 41,
 
 è punito con la multa fino a 10 000 franchi.
 
@@ -881,7 +887,7 @@ Chiunque acquista, riceve in dono, in pegno o comunque in consegna, occulta, aiu
 [^art_59-2]: RS 313.0 
 [^art_59-3]: Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694; FF 1979 I 53). 
 
-#### II. Prescrizione della azione
+#### II. Prescrizione della azione penale
 
 ##### Art. 60[^art_60-1] <a id="art-60"></a>
 
@@ -892,7 +898,7 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 ##### Art. 61[^art_61-1] <a id="art-61"></a>
 
-[^art_61-1]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
+[^art_61-1]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 
 
 ### C. Perdita fiscale; esclusione dal diritto ai contributi
 
@@ -919,7 +925,7 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 #### Art. 64[^art_64-1] <a id="art-64"></a>
 
-[^art_64-1]: Abrogato dal n. 11 dell’all. al DPA (RU 1974 1857; FF 1971 I 727). 
+[^art_64-1]: Abrogato dal n. 11 dell’all. al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727). 
 
 ## Capo nono: Esazione
 
@@ -931,7 +937,7 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 <sup>2</sup> …[^art_65-1]
 
-[^art_65-1]: Abrogato dal n. 11 dell’all. al DPA (RU 1974 1857; FF 1971 I 727). 
+[^art_65-1]: Abrogato dal n. 11 dell’all. al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727). 
 
 ### II. Esecuzione per debiti
 
@@ -939,12 +945,12 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 <sup>1</sup> Per l’esazione dei crediti previsti nella presente legge, si può procedere in via di pignoramento anche in confronto dei debitori sottoposti alla procedura fallimentare, a meno che il fallimento non sia già stato pronunciato.
 
-<sup>2</sup> Divenuti che siano esecutivi, i provvedimenti e le decisioni delle autorità amministrative accertanti dei crediti sono equiparati alle sentenze esecutive giudiziarie, nel senso dell’articolo 80 della legge federale dell’11 aprile 1889[^art_66-1] sulla esecuzione e sul fallimento.
+<sup>2</sup> Divenuti che siano esecutivi, i provvedimenti e le decisioni delle autorità amministrative accertanti dei crediti sono equiparati alle sentenze esecutive giudiziarie, nel senso dell’articolo 80 della legge federale dell’11 aprile 1889[^art_66-1] sulla esecuzione e sul fallimento (LEF).
 
 <sup>3</sup> …[^art_66-2]
 
 [^art_66-1]: RS 281.1 
-[^art_66-2]: Abrogato dal n. 11 dell’all. al DPA (RU 1974 1857; FF 1971 I 727). 
+[^art_66-2]: Abrogato dal n. 11 dell’all. al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727). 
 
 ### III. Misure di garanzia
 
@@ -956,17 +962,17 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 <sup>3</sup> L’ordine di prestare garanzia è notificato alla persona interessata con lettera raccomandata; …[^art_67-2]
 
-<sup>4</sup> L’ordine della Regìa federale degli alcool di prestare garanzia è immediatamente esecutorio ed è equiparato a una sentenza giudiziaria nel senso dell’articolo 80 e a una causa di sequestro nel senso dell’articolo 271 della legge federale dell’11 aprile 1889[^art_67-3] sull’esecuzione e sul fallimento. L’azione per la rievocazione del sequestro, contemplata nell’articolo 279 della detta legge, non è ammessa.
+<sup>4</sup> L’ordine della Regìa federale degli alcool di prestare garanzia è immediatamente esecutorio ed è equiparato a una sentenza giudiziaria nel senso dell’articolo 80 e a una causa di sequestro nel senso dell’articolo 271 della LEF[^art_67-3] sull’esecuzione e sul fallimento. L’azione per la rievocazione del sequestro, contemplata nell’articolo 279 della detta legge, non è ammessa.
 
 [^art_67-1]: [CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1974 1857 all. n. 7, 1980 1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763 all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del 18 mar. 2005 sulle dogane (RS 631.0). 
-[^art_67-2]: Frase abrogata dal n. II cpv. 1 n. 8 della LF del 20 dic. 1968 che modifica quella sull’OG (RU 1969 755; FF 1965 II 901). 
+[^art_67-2]: Frase abrogata dal n. II cpv. 1 n. 8 della LF del 20 dic. 1968 che modifica quella sull’OG, con effetto dal 1° ott. 1969 (RU 1969 755; FF 1965 II 901). 
 [^art_67-3]: RS 281.1 
 
 ### IV. …
 
 #### Art. 68[^art_68-1] <a id="art-68"></a>
 
-[^art_68-1]: Abrogato dal n. 11 dell’all. al DPA (RU 1974 1857; FF 1971 I 727). 
+[^art_68-1]: Abrogato dal n. 11 dell’all. al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727). 
 
 ### V. Restituzione, riscossione posticipata; proroga e condono
 
@@ -1007,7 +1013,7 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 ##### Art. 71 <a id="art-71"></a>
 
-<sup>1</sup> La gestione degli affari attinenti all’esecuzione della legislazione sull’alcool è affidata alla Regìa federale degli alcool . Questa ha la personalità giuridica.
+<sup>1</sup> La gestione degli affari attinenti all’esecuzione della legislazione sull’alcool è affidata alla Regìa federale degli alcool. Questa ha la personalità giuridica.
 
 <sup>1bis</sup> La gestione degli affari attinenti alla valorizzazione analcolica delle materie prime distillabili è affidata all’Ufficio federale dell’agricoltura.[^art_71-1]
 
@@ -1027,16 +1033,16 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 [^art_71-2]: [CS 1 453; RU 1958 1489 art. 27 lett. c, 1997 2465 all. n. 4, 2000 411 n. II 1853, 2001 2197 art. 2 3292 art. 2. RU 2008 3437 n. I 1]. Vedi ora la L del 24 mar. 2000 sul personale federale (RS 172.220.1). 
 [^art_71-3]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
 [^art_71-4]: Nuovo testo giusta il n. II 8 dell’all. alla L sul Parlamento del 13 dic. 2002, in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).  
-[^art_71-5]: Abrogato dal n. III cpv. 2 lett. a della LF del 21 dic. 1966 che modifica quella sul servizio delle poste (RU 1967 1527; FF 1966 I 811). 
-[^art_71-6]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
+[^art_71-5]: Abrogato dal n. III cpv. 2 lett. a della LF del 21 dic. 1966 che modifica quella sul servizio delle poste, con effetto dal 1° nov. 1967 (RU 1967 1527; FF 1966 I 811). 
+[^art_71-6]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 
 
 #### 3. …
 
 ##### Art. 72[^art_72-1] <a id="art-72"></a>
 
-[^art_72-1]: Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). 
+[^art_72-1]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 
 
-#### 4. Coadiuvazione di altre autorità
+#### 4. Coadiuvazione di altre
 
 ##### Art. 73 <a id="art-73"></a>
 
@@ -1051,7 +1057,7 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 #### Art. 74[^art_74-1] <a id="art-74"></a>
 
-[^art_74-1]: Abrogato dal n. II 4 della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391; FF 1976 III 1). 
+[^art_74-1]: Abrogato dal n. II 4 della LF del 24 giu. 1977, con effetto dal 1° mag. 1978 (9a revisione dell’AVS) (RU 1978 391; FF 1976 III 1). 
 
 ### III. Segreto d’ufficio
 
@@ -1088,6 +1094,64 @@ I funzionari e impiegati federali nonché tutte le altre persone incaricate dell
 
 [^art_76a-1]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
 
+#### Ib. Disposizioni transitorie della modifica del 30 settembre 2016
+
+#### 1. ...
+
+##### Art. 76b[^art_76b-1] <a id="art-76b"></a>
+
+[^art_76b-1]: Entra in vigore in un secondo tempo. 
+
+#### 2. Privatizzazione del centro di profitto Alcosuisse della RFA
+
+##### Art. 76c[^art_76c-1] <a id="art-76c"></a>
+
+<sup>1</sup> Il Consiglio federale trasferisce in «alcosuisse SA» le parti della RFA aggregate al centro di profitto e vende la partecipazione della RFA in «alcosuisse SA» al più tardi 18 mesi dopo il trasferimento.
+
+<sup>2</sup> Il Consiglio federale disciplina i dettagli e adotta le decisioni necessarie per il trasferimento e l’alienazione, segnatamente:
+
+- a. determina il momento del trasferimento;
+- b. designa i fondi e i diritti reali limitati nonché le convenzioni obbligatorie, altri diritti, obblighi e valori che nell’ambito del trasferimento di cui al capoverso 1 sono apportati in «alcosuisse SA» conformemente ai principi di valutazione riconosciuti;
+- c. decide in merito al bilancio di trasferimento di «alcosuisse SA»;
+- d. approva, con l’entrata in vigore dell’articolo 76b, la chiusura dei conti e l’ultimo rapporto di gestione della RFA, disciplina il trasferimento alla Confederazione dei rimanenti diritti e obblighi e dei relativi contratti e adegua il consuntivo della Confederazione;
+- e. può trasferire direttamente a terzi i valori patrimoniali che non sono trasferiti in «alcosuisse SA».
+
+<sup>3</sup> Le disposizioni della legge del 3 ottobre 2003[^art_76c-2] sulla fusione non si applicano al trasferimento di cui al capoverso 1. I rapporti di diritto privato interessati dal trasferimento non sono modificati.
+
+<sup>4</sup> I negozi giuridici secondo i capoversi 1 e 2 lettera e nonché secondo l’articolo 76b capoverso 2 sono esentati da qualsiasi imposta diretta e indiretta della Confederazione, dei Cantoni e dei Comuni.
+
+<sup>5</sup> Le iscrizioni nel registro fondiario, nel registro di commercio e in altri registri pubblici in relazione all’attuazione del progetto di riorganizzazione secondo i capoversi 1 e 2 sono esenti da imposte ed emolumenti.
+
+<sup>6</sup> La RFA può costituire accantonamenti adeguati in vista delle uscite future legate alla cessazione di attività e allo smantellamento di elementi non venduti degli attivi.
+
+[^art_76c-1]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2017 (RU 2017 777; FF 2016 3217). 
+[^art_76c-2]: RS 221.301
+
+#### 3. Trasformazione dei rapporti di lavoro di diritto pubblico in rapporti di lavoro di dritto privato
+
+##### Art. 76d[^art_76d-1] <a id="art-76d"></a>
+
+<sup>1</sup> I rapporti di lavoro di diritto pubblico del personale del centro di profitto sono trasferiti in «alcosuisse SA» il giorno in cui l’azienda è rilevata, se in tale momento non risultano disdetti. Sono trasformati in rapporti di lavoro di diritto privato e sottostanno alle disposizioni sul personale applicabili al nuovo datore di lavoro.
+
+<sup>2</sup> Durante un anno dal rilevamento dell’azienda il diritto al salario precedente è garantito. Il nuovo datore di lavoro può risolvere i nuovi contratti di lavoro al più presto dopo un anno.
+
+<sup>3</sup> Gli anni di servizio prestati ininterrottamente presso la RFA e le unità amministrative secondo l’articolo 2 capoverso 1 lettera a della legge del 24 marzo 2000[^art_76d-2] sul personale federale prima del trasferimento del rapporto di lavoro sono computati.
+
+<sup>4</sup> Gli altri rapporti di lavoro di diritto pubblico non risolti al momento dell’estinzione della personalità giuridica della RFA sono trasferiti all’unità amministrativa della Confederazione che li rileva.
+
+<sup>5</sup> Gli impiegati il cui rapporto di lavoro è trasferito secondo i capoversi 1 e 4 non hanno diritto al mantenimento della funzione attuale e della classificazione organizzativa. Il loro nuovo contratto di lavoro non può prevedere un periodo di prova.
+
+[^art_76d-1]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2017 (RU 2017 777; FF 2016 3217). 
+[^art_76d-2]: RS 172.220.1
+
+#### 4. Beneficiari di rendite del centro di profitto Alcosuisse della RFA
+
+##### Art. 76e[^art_76e-1] <a id="art-76e"></a>
+
+Il Consiglio federale ha la facoltà di finanziare mediante il patrimonio della RFA gli obblighi del datore di lavoro nei confronti dei beneficiari di rendite del centro di profitto che hanno diritto a prestazioni della cassa di previdenza della Confederazione, se l’istituto di previdenza di «alcosuisse SA» non riprende i beneficiari di rendite o se la loro permanenza nella cassa di previdenza della Confederazione è nell’interesse finanziario della Confederazione.
+
+[^art_76e-1]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2017 (RU 2017 777; FF 2016 3217). 
+
 ### II. Abrogazione di disposizioni vigenti
 
 #### Art. 77 <a id="art-77"></a>
@@ -1102,10 +1166,8 @@ A contare dall’entrata in vigore della presente legge, è abrogata la legge fe
 
 Il Consiglio federale fissa il giorno dell’entrata in vigore della presente legge. Esso emana le disposizioni esecutive necessarie.
 
-<sup>25</sup> Abrogato dall’art. 12 cpv. 3 della LF del 23 giu. 1944 su la concessione delle distillerie domestiche (CS 6 946). 
-
 zione della legge
 
-Data dell’entrata in vigore: 1° gennaio 1933144
+Data dell’entrata in vigore: 1° gennaio 1933150
 
-<sup>144</sup> Art. 160 del RE del 19 dic. 1932 [CS 6 892] 
+<sup>150</sup> Art. 160 del RE del 19 dic. 1932 [CS 6 892] 
