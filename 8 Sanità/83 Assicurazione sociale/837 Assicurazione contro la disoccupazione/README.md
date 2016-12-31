@@ -2,14 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [837.0](837.0%20Legge%20federale%20sull%27assicurazione%20obbligatoria%20contro%20la%20disoccupazione%20e%20l%27indennit%C3%A0%20per%20insolvenza%E2%80%A6.md) | Legge federale del 25 giugno 1982 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Legge sull'assicurazione contro la disoccupazione, LADI) | LADI | 1983-01-01 | 2014-01-01 ([RU 2013 3519](https://fedlex.data.admin.ch/eli/oc/2013/654)) |
-| [837.02](837.02%20Ordinanza%20sull%27assicurazione%20obbligatoria%20contro%20la%20disoccupazione%20e%20l%27indennit%C3%A0%20per%20insolvenza%E2%80%A6.md) | Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI) | OADI | 1984-01-01 | 2016-02-01 ([RU 2016 351](https://fedlex.data.admin.ch/eli/oc/2016/47)) |
+| [837.02](837.02%20Ordinanza%20sull%27assicurazione%20obbligatoria%20contro%20la%20disoccupazione%20e%20l%27indennit%C3%A0%20per%20insolvenza%E2%80%A6.md) | Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI) | OADI | 1984-01-01 | 2017-01-01 ([RU 2016 4393](https://fedlex.data.admin.ch/eli/oc/2016/724)) |
 | [837.022.531](837.022.531%20Ordinanza%20del%20DEFR%20sul%20rimborso%20dei%20provvedimenti%20inerenti%20al%20mercato%20del%20lavoro.md) | Ordinanza del DEFR del 26 agosto 2008 sul rimborso dei provvedimenti inerenti al mercato del lavoro |  | 2009-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [837.023.211](837.023.211%20Ordinanza%20del%20DEFR%20sull%27indennit%C3%A0%20per%20il%20rischio%20di%20responsabilit%C3%A0%20ai%20titolari%20delle%20casse%E2%80%A6.md) | Ordinanza del DEFR del 26 novembre 2010 sull'indennità per il rischio di responsabilità ai titolari delle casse di disoccupazione |  | 2011-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [837.023.212](837.023.212%20Ordinanza%20del%20DEFR%20sull%27indennit%C3%A0%20per%20il%20rischio%20di%20responsabilit%C3%A0%20ai%20Cantoni.md) | Ordinanza del DEFR del 24 novembre 2010 sull'indennità per il rischio di responsabilità ai Cantoni |  | 2011-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
@@ -19,5 +19,4 @@
 | [837.063.2](837.063.2%20Ordinanza%20sul%20sistema%20d%27informazione%20della%20SECO%20per%20l%27analisi%20dei%20dati%20del%20mercato%E2%80%A6%20%28Ordinanza%20LAMDA%29.md) | Ordinanza del 7 giugno 2004 sul sistema d'informazione della SECO per l'analisi dei dati del mercato del lavoro (Ordinanza LAMDA) |  | 2004-07-01 | 2004-07-01 ([RU 2004 3051](https://fedlex.data.admin.ch/eli/oc/2004/394)) |
 | [837.12](837.12%20Ordinanza%20concernente%20il%20rimborso%20delle%20spese%20amministrative%20delle%20casse%20di%20disoccupazione.md) | Ordinanza del 12 febbraio 1986 concernente il rimborso delle spese amministrative delle casse di disoccupazione |  | 1986-04-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [837.141](837.141%20Ordinanza%20sul%20finanziamento%20dell%27assicurazione%20contro%20la%20disoccupazione%20%28OFAD%29.md) | Ordinanza del 19 novembre 2003 sul finanziamento dell'assicurazione contro la disoccupazione (OFAD) | OFAD | 2003-07-01 | 2008-01-01 ([RU 2007 5823](https://fedlex.data.admin.ch/eli/oc/2007/789)) |
-| [837.171](837.171%20Ordinanza%20sull%27assicurazione%20contro%20gli%20infortuni%20dei%20disoccupati.md) | Ordinanza del 24 gennaio 1996 sull'assicurazione contro gli infortuni dei disoccupati |  | 1996-01-01 | 2003-01-01 ([RU 1998 151](https://fedlex.data.admin.ch/eli/oc/1998/151_151_151)) |
 | [837.174](837.174%20Ordinanza%20sulla%20previdenza%20professionale%20obbligatoria%20dei%20disoccupati.md) | Ordinanza del 3 marzo 1997 sulla previdenza professionale obbligatoria dei disoccupati |  | 1997-07-01 | 2015-07-01 ([RU 2015 1663](https://fedlex.data.admin.ch/eli/oc/2015/328)) |
