@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [632.10](632.10%20Legge%20sulla%20tariffa%20delle%20dogane%20%28LTD%29.md) | Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD) | LTD | 1988-01-01 | 2016-08-01 ([RU 2016 2429](https://fedlex.data.admin.ch/eli/oc/2016/391)) |
+| [632.10](632.10%20Legge%20sulla%20tariffa%20delle%20dogane%20%28LTD%29.md) | Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD) | LTD | 1988-01-01 | 2017-01-01 ([RU 2016 2445](https://fedlex.data.admin.ch/eli/oc/2016/393)) |
 | [632.102.1](632.102.1%20Ordinanza%20sulla%20riduzione%20temporanea%20delle%20aliquote%20di%20dazio%20per%20tessili.md) | Ordinanza del 18 novembre 2015 sulla riduzione temporanea delle aliquote di dazio per tessili |  | 2016-01-01 | 2017-01-01 ([RU 2016 2445](https://fedlex.data.admin.ch/eli/oc/2016/393)) |
 | [632.104](632.104%20Ordinanza%20sull%27entrata%20in%20vigore%20delle%20aliquote%20di%20dazio%20della%20tariffa%20generale%20convenute%E2%80%A6.md) | Ordinanza del 7 dicembre 1998 sull'entrata in vigore delle aliquote di dazio della tariffa generale convenute nell'ambito dell'Accordo OMC |  | 1999-01-01 | 2002-01-01 ([RU 2001 2409](https://fedlex.data.admin.ch/eli/oc/2001/347)) |
 | [632.111.72](632.111.72%20Legge%20federale%20su%20l%27importazione%20e%20l%27esportazione%20dei%20prodotti%20agricoli%20trasformati.md) | Legge federale del 13 dicembre 1974 su l'importazione e l'esportazione dei prodotti agricoli trasformati |  | 1976-06-01 | 2007-01-01 ([RU 2006 4097](https://fedlex.data.admin.ch/eli/oc/2006/599)) |
