@@ -3,8 +3,8 @@ sr: "364"
 title: "Legge federale del 20 marzo 2008 sulla coercizione di polizia e le misure di polizia negli ambiti di competenza della Confederazione (Legge sulla coercizione, LCoe)"
 short: "LCoe"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20110101/it"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20170101/it"
+version_date: "2017-01-01"
 type: "Legge federale"
 adopted: "2008-03-20"
 in_force_since: "2009-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sulla coercizione, LCoe)
 
-del 20 marzo 2008 (Stato 1° gennaio 2011)
+del 20 marzo 2008 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -245,19 +245,24 @@ Una persona tenuta in stato di fermo o trasportata dev’essere sorvegliata da u
 
 <sup>2</sup> Durante il volo, le persone rinviate e la scorta soggiacciono all’autorità del comandante dell’aeromobile.
 
-## Sezione 7: Formazione e perfezionamento
+## Sezione 7: Formazione e formazione continua[^sezione_7_formazione_e_formazione_contin-1]
+
+[^sezione_7_formazione_e_formazione_contin-1]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085). 
 
 ### Art. 29 Programmi e coordinamento <a id="art-29"></a>
 
-<sup>1</sup> Il Consiglio federale disciplina i programmi di formazione e di perfezionamento delle persone alle quali sono conferiti compiti che possono includere la coercizione di polizia e misure di polizia nel campo d’applicazione della presente legge. Consulta in merito i Cantoni e provvede al coordinamento necessario tra i servizi federali interessati e le autorità cantonali.
+<sup>1</sup> Il Consiglio federale disciplina i programmi di formazione e di formazione continua delle persone alle quali sono conferiti compiti che possono includere la coercizione di polizia e misure di polizia nel campo d’applicazione della presente legge.[^art_29-1] Consulta in merito i Cantoni e provvede al coordinamento necessario tra i servizi federali interessati e le autorità cantonali.
 
 <sup>2</sup> Il Consiglio federale tiene conto dell’evoluzione della scienza e della tecnica.
 
-<sup>3</sup> La Confederazione sostiene i programmi specifici di formazione e di perfezionamento delle persone incaricate del rinvio coatto per via aerea.
+<sup>3</sup> La Confederazione sostiene i programmi specifici di formazione e di formazione continua delle persone incaricate del rinvio coatto per via aerea.[^art_29-2]
+
+[^art_29-1]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085). 
+[^art_29-2]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085). 
 
 ### Art. 30 Contenuto <a id="art-30"></a>
 
-La formazione e il perfezionamento devono in particolare trattare i temi seguenti:
+La formazione e la formazione continua devono in particolare trattare i temi seguenti:[^art_30-1]
 
 - a. comportamento con le persone che oppongono resistenza e tendono a far uso della violenza;
 - b. uso della forza fisica;
@@ -266,6 +271,8 @@ La formazione e il perfezionamento devono in particolare trattare i temi seguent
 - e. primi soccorsi;
 - f. diritti fondamentali, protezione della personalità e diritto procedurale;
 - g. comportamento con persone di diversa provenienza culturale.
+
+[^art_30-1]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085). 
 
 ## Sezione 8: Responsabilità per danni
 
@@ -300,8 +307,8 @@ Le leggi federali qui appresso sono modificate come segue:
 
 [^modifica_del_diritto_vigente-1]: 
 
-Data dell'entrata in vigore: 1° gennaio 20096
+Data dell’entrata in vigore: 1° gennaio 200910
 
-<sup>6</sup> DCF del 12 nov. 2008 
+<sup>10</sup> DCF del 12 nov. 2008. 
 
-Le modifiche possono essere consultate alla RU 2008 5463.
+Le mod. possono essere consultate alla RU 2008 5463.
