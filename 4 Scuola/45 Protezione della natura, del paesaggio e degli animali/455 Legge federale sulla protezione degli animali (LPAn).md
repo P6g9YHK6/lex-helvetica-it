@@ -3,8 +3,8 @@ sr: "455"
 title: "Legge federale del 16 dicembre 2005 sulla protezione degli animali (LPAn)"
 short: "LPAn"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20140501/it"
-version_date: "2014-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20170101/it"
+version_date: "2017-01-01"
 type: "Legge federale"
 adopted: "2005-12-16"
 in_force_since: "2008-09-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LPAn)
 
-del 16 dicembre 2005 (Stato 1° maggio 2014)
+del 16 dicembre 2005 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -59,7 +59,9 @@ Nella presente legge s’intende per:
 - 3. sperimentare una sostanza,
 - 4. prelevare o analizzare cellule, organi o liquidi organici, salvo nell’ambito della produzione agricola, dell’attività diagnostica o curativa sull’animale o per verificare lo stato di salute di popolazioni di animali,
 - 5. ottenere o riprodurre organismi estranei alla specie,
-- 6. fornire un supporto all’insegnamento, alla formazione e al perfezionamento professionali.
+- 6. fornire un supporto all’insegnamento, alla formazione e alla formazione continua[^art_3-1].
+
+[^art_3-1]: Nuova espr. giusta il n. 20 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085). Di detta mod. é tenuto conto in tutto il presente testo. 
 
 ### Art. 4 Principi <a id="art-4"></a>
 
@@ -74,9 +76,9 @@ Nella presente legge s’intende per:
 
 ### Art. 5 Formazione e informazione <a id="art-5"></a>
 
-<sup>1</sup> La Confederazione può promuovere la formazione e il perfezionamento professionali delle persone che si occupano degli animali.
+<sup>1</sup> La Confederazione può promuovere la formazione e la formazione continua delle persone che si occupano degli animali.
 
-<sup>1bis</sup> Il Consiglio federale può prevedere che determinati corsi di formazione e perfezionamento siano subordinati al riconoscimento da parte della Confederazione o dei Cantoni.[^art_5-1]
+<sup>1bis</sup> Il Consiglio federale può prevedere che determinati corsi di e di formazione continua siano subordinati al riconoscimento da parte della Confederazione o dei Cantoni.[^art_5-1]
 
 <sup>2</sup> La Confederazione provvede a informare il pubblico in materia di protezione degli animali.
 
@@ -90,7 +92,7 @@ Nella presente legge s’intende per:
 
 <sup>2</sup> Dopo aver consultato le cerchie interessate, il Consiglio federale emana prescrizioni sulla detenzione di animali, segnatamente sotto forma di requisiti minimi, tenendo conto delle conoscenze scientifiche, delle esperienze pratiche e dell’evoluzione delle tecniche. Esso vieta i metodi di detenzione contrari ai principi della protezione degli animali.
 
-<sup>3</sup> Il Consiglio federale può stabilire i requisiti in materia di formazione e perfezionamento professionali dei detentori di animali e delle persone che addestrano o curano animali.[^art_6-1]
+<sup>3</sup> Il Consiglio federale può stabilire i requisiti in materia di formazione e di formazione continua dei detentori di animali e delle persone che addestrano o curano animali.[^art_6-1]
 
 [^art_6-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). 
 
@@ -177,7 +179,7 @@ Obbligo di autorizzazione e annuncio
 
 <sup>1</sup> I trasporti di animali devono svolgersi con le debite cure e senza inutili ritardi. Il trasporto non deve durare più di sei ore a partire dal punto di carico. Il Consiglio federale disciplina le eccezioni.
 
-<sup>2</sup> Sentite le organizzazioni del settore, il Consiglio federale disciplina i requisiti in materia di formazione e perfezionamento del personale a cui è affidato il trasporto professionale di animali.
+<sup>2</sup> Sentite le organizzazioni del settore, il Consiglio federale disciplina i requisiti in materia di formazione e di formazione continua del personale a cui è affidato il trasporto professionale di animali.
 
 [^art_15-1]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). 
 
@@ -219,7 +221,7 @@ Gli esperimenti che provocano all’animale dolori, sofferenze o lesioni, lo pon
 
 ### Art. 19 Requisiti <a id="art-19"></a>
 
-<sup>1</sup> Il Consiglio federale stabilisce le condizioni che devono soddisfare gli istituti e i laboratori autorizzati a effettuare esperimenti sugli animali, come pure in materia di formazione e perfezionamento professionali del personale e di autorizzazione dei centri di custodia, allevamento e commercio di animali da laboratorio.
+<sup>1</sup> Il Consiglio federale stabilisce le condizioni che devono soddisfare gli istituti e i laboratori autorizzati a effettuare esperimenti sugli animali, come pure in materia di formazione e di formazione continua del personale e di autorizzazione dei centri di custodia, allevamento e commercio di animali da laboratorio.
 
 <sup>2</sup> Il Consiglio federale determina i criteri per valutare quali esperimenti sono indispensabili ai sensi dell’articolo 17.
 
@@ -251,11 +253,11 @@ Informazione del pubblico
 <sup>3</sup> Il Consiglio federale disciplina i particolari, segnatamente il grado di precisione dei dati che le persone responsabili di un esperimento sono tenute a fornire. Tiene conto di interessi pubblici o privati preponderanti degni di protezione.
 
 [^art_20a-1]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2012 6279, 2013 3707; FF 2011 6287). 
-[^art_20a-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo. 
+[^art_20a-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo. 
 
-## Sezione 6a:[^sezione_6a_25-1]
+## Sezione 6a:[^sezione_6a_26-1]
 
-[^sezione_6a_25-1]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). 
+[^sezione_6a_26-1]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). 
 
 ## Sistema d’informazione nell’ambito della sperimentazione animale
 
@@ -269,8 +271,11 @@ Informazione del pubblico
 - b. dati concernenti le autorizzazioni e la sorveglianza degli esperimenti su animali;
 - c. dati concernenti le autorizzazioni e la sorveglianza dei centri di custodia, allevamento e commercio di animali da laboratorio;
 - d. dati concernenti le notifiche di linee o ceppi animali con mutazioni patologiche;
-- e. dati concernenti la formazione, il perfezionamento e l’aggiornamento; f. dati necessari per la pubblicazione della statistica degli esperimenti sugli animali;
+- e.[^art_20b-1] dati concernenti la formazione e la formazione continua;
+- f. dati necessari per la pubblicazione della statistica degli esperimenti sugli animali;
 - g. dati necessari per la gestione degli utenti e del sistema.
+
+[^art_20b-1]: Nuovo testo giusta il n. 20 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085). 
 
 ### Art. 20c Diritti di accesso <a id="art-20c"></a>
 
@@ -309,7 +314,7 @@ Il Consiglio federale disciplina:
 
 <sup>3</sup> Il Consiglio federale determina i metodi di stordimento ammessi.
 
-<sup>4</sup> Sentite le organizzazioni del settore, il Consiglio federale stabilisce i requisiti in merito alla formazione e al perfezionamento professionali del personale dei macelli.
+<sup>4</sup> Sentite le organizzazioni del settore, il Consiglio federale stabilisce i requisiti in merito alla formazione e alla formazione continua del personale dei macelli.
 
 ## Capitolo 3: Ricerca
 
@@ -323,9 +328,8 @@ Il Consiglio federale disciplina:
 
 ### Art. 23 Divieto di tenere animali <a id="art-23"></a>
 
-<sup>1</sup> L’autorità competente può vietare, a tempo determinato o indeterminato, la detenzione, l’allevamento, la commercializzazione o l’impiego a titolo professionale di animali a chi:
+<sup>1</sup> L’autorità competente può vietare, a tempo determinato o indeterminato, la detenzione, l’allevamento, la commercializzazione o l’impiego a titolo professionale di animali a chi: a. è stato punito per ripetute o gravi infrazioni alle prescrizioni della presente legge, ai disposti esecutivi emanati in virtù della stessa o a decisioni dell’autorità;
 
-- a. è stato punito per ripetute o gravi infrazioni alle prescrizioni della presente legge, ai disposti esecutivi emanati in virtù della stessa o a decisioni dell’autorità;
 - b. per altri motivi è incapace di tenere o allevare animali.
 
 <sup>2</sup> Il divieto pronunciato da un Cantone vale in tutta la Svizzera.
@@ -394,8 +398,7 @@ Infrazioni in materia di circolazione di animali e prodotti animali
 
 - a. viola le prescrizioni sulla detenzione di animali;
 - b. viola le prescrizioni sull’allevamento o la produzione di animali;
-- c. viola le prescrizioni sulla produzione, l’allevamento, la detenzione, il commercio o l’utilizzazione di animali geneticamente modificati;
-- d. viola le prescrizioni sul trasporto di animali;
+- c. viola le prescrizioni sulla produzione, l’allevamento, la detenzione, il commercio o l’utilizzazione di animali geneticamente modificati; d. viola le prescrizioni sul trasporto di animali;
 - e. viola le prescrizioni concernenti gli interventi su animali o gli esperimenti sugli animali;
 - f. viola le prescrizioni sulla macellazione di animali;
 - g. intraprende con gli animali altre pratiche vietate dalla legge o dall’ordinanza;
@@ -455,7 +458,7 @@ Perseguimento penale
 
 <sup>3</sup> Il Consiglio federale determina in qual misura i centri di detenzione di animali devono essere controllati e secondo quali modalità dev’essere sorvegliato lo svolgimento degli esperimenti sugli animali.  Il controllo delle aziende di detenzione degli animali e i relativi rilevamenti di dati devono essere coordinati con i controlli richiesti dalla legislazione sull’agricoltura, sulle epizoozie e sulle derrate alimentari.
 
-<sup>4</sup> Il Consiglio federale disciplina la formazione e il perfezionamento delle persone che svolgono funzioni nell’ambito dell’esecuzione della presente legge.[^art_32-3]
+<sup>4</sup> Il Consiglio federale disciplina la formazione e la formazione continua delle persone che svolgono funzioni nell’ambito dell’esecuzione della presente legge.[^art_32-3]
 
 <sup>5</sup> L’esecuzione della procedura di autorizzazione secondo l’articolo 7 capoverso 2 e la sorveglianza dell’importazione, del transito e dell’esportazione di animali e di prodotti animali presso i posti d’ispezione frontalieri riconosciuti sono di competenza della Confederazione.[^art_32-4]
 
@@ -549,7 +552,8 @@ L’alta vigilanza della Confederazione sull’esecuzione della presente legge d
 <sup>2</sup> I Cantoni sono autorizzati a riscuotere emolumenti per:
 
 - a. le autorizzazioni e le decisioni;
-- b. i controlli che hanno dato luogo a contestazioni; c. le prestazioni speciali che hanno causato un onere superiore all’ordinaria attività ufficiale.
+- b. i controlli che hanno dato luogo a contestazioni;
+- c. le prestazioni speciali che hanno causato un onere superiore all’ordinaria attività ufficiale.
 
 <sup>3</sup> Il Consiglio federale fissa il quadro tariffale degli emolumenti cantonali.
 
@@ -601,6 +605,6 @@ Indipendentemente dal fatto che entri prima in vigore la legge federale del 16 m
 
 [^art_46-1]: L’iniziativa popolare è stata ritirata (vedi FF 2006 341). 
 
-Data dell’entrata in vigore: 1° settembre 200865
+Data dell’entrata in vigore: 1° settembre 200867
 
-<sup>65</sup> DCF del 23 apr. 2008 
+<sup>67</sup> DCF del 23 apr. 2008 
