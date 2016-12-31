@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 224](https://img.shields.io/badge/Atti-224-A3261F)
+![Atti: 225](https://img.shields.io/badge/Atti-225-A3261F)
 
 ## Atti
 
@@ -221,6 +221,7 @@
 | [412.101.222.21](412.101.222.21%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Manutentrice%20nautica-Manutentore%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 6 agosto 2015 sulla formazione professionale di base Manutentrice nautica/Manutentore nautico con attestato federale di capacità (AFC) |  | 2016-01-01 | 2016-01-01 ([RU 2015 3163](https://fedlex.data.admin.ch/eli/oc/2015/593)) |
 | [412.101.222.22](412.101.222.22%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Tecnologa%20per%20sistemi%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 7 settembre 2015 sulla formazione professionale di base Tecnologa per sistemi uditivi/Tecnologo per sistemi uditivi con attestato federale di capacità (AFC) |  | 2016-01-01 | 2016-01-01 ([RU 2015 3921](https://fedlex.data.admin.ch/eli/oc/2015/658)) |
 | [412.101.222.23](412.101.222.23%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Impiegata%20in%20comunicazione%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI dell' 11 ottobre 2016 sulla formazione professionale di base Impiegata in comunicazione alberghiera/Impiegato in comunicazione alberghiera (AFC) |  | 2017-01-01 | 2017-01-01 ([RU 2016 3667](https://fedlex.data.admin.ch/eli/oc/2016/615)) |
+| [412.101.222.24](412.101.222.24%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Liutaia-Liutaio%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 25 ottobre 2016 sulla formazione professionale di base Liutaia/Liutaio con attestato federale di capacità (AFC) |  | 2017-01-01 | 2017-01-01 ([RU 2016 3751](https://fedlex.data.admin.ch/eli/oc/2016/630)) |
 | [412.101.241](412.101.241%20Ordinanza%20della%20SEFRI%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2014-03-04 ([RU 2014 557](https://fedlex.data.admin.ch/eli/oc/2014/115)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DEFR%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29.md) | Ordinanza del DEFR dell' 11 marzo 2005 concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2005-04-01 | 2015-01-01 ([RU 2014 4575](https://fedlex.data.admin.ch/eli/oc/2014/769)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale%20federale%20%28Ordinanza%20sulla%20maturit%C3%A0%20professionale%2C%20OMPr%29.md) | Ordinanza del 24 giugno 2009 sulla maturità professionale federale (Ordinanza sulla maturità professionale, OMPr) | OMPr | 2009-08-01 | 2016-08-23 ([RU 2016 2965](https://fedlex.data.admin.ch/eli/oc/2016/497)) |
