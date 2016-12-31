@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [500.000](500.000%20Legge%20sull%27igiene%20pubblica%20del%20Cantone%20dei%20Grigioni.md) | Legge sull'igiene pubblica del Cantone dei Grigioni | Legge sull'igiene pubblica | 2006-07-01 | 2016-01-01 ([GR 2014-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2938/pdf_file)) |
+| [500.000](500.000%20Legge%20sull%27igiene%20pubblica%20del%20Cantone%20dei%20Grigioni.md) | Legge sull'igiene pubblica del Cantone dei Grigioni | Legge sull'igiene pubblica | 2006-07-01 | 2017-01-01 ([GR 2016-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3151/pdf_file)) |
 | [500.010](500.010%20Ordinanza%20relativa%20alla%20legge%20sull%27igiene%20pubblica%20%28OLSan%29.md) | Ordinanza relativa alla legge sull'igiene pubblica | OLSan | 2006-04-01 | 2016-06-01 ([GR 2016-009](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3178/pdf_file)) |
 | [500.100](500.100%20Ordinanza%20sulle%20tasse%20in%20campo%20sanitario.md) | Ordinanza sulle tasse in campo sanitario |  | 2004-01-01 | 2014-08-01 ([GR 2014-010](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2875/pdf_file)) |
 | [500.200](500.200%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20per%20la%20lotta%20contro%20le%20malattie%20trasmissibili%20dell%27uomo%E2%80%A6.md) | Ordinanza d'esecuzione della legge federale per la lotta contro le malattie trasmissibili dell'uomo (legge sulle epidemie) del 18 dicembre 1970 e delle relative ordinanze federali |  | 1995-02-28 | 2016-01-01 |
