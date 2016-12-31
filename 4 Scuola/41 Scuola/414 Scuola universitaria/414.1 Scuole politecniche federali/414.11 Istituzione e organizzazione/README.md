@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -16,6 +16,5 @@
 | [414.110.21](414.110.21%20Regolamento%20della%20Commissione%20di%20ricorso%20dei%20PF.md) | Regolamento del 18 settembre 2003 della Commissione di ricorso dei PF |  | 2004-01-01 | 2011-08-15 ([RU 2011 3563](https://fedlex.data.admin.ch/eli/oc/2011/490)) |
 | [414.110.3](414.110.3%20Ordinanza%20sul%20settore%20dei%20politecnici%20federali%20%28Ordinanza%20sul%20settore%20dei%20PF%29.md) | Ordinanza del 19 novembre 2003 sul settore dei politecnici federali (Ordinanza sul settore dei PF) |  | 2004-01-01 | 2015-01-01 ([RU 2014 4579](https://fedlex.data.admin.ch/eli/oc/2014/770)) |
 | [414.110.37](414.110.37%20Ordinanza%20del%20Consiglio%20dei%20PF%20sui%20Politecnici%20federali%20di%20Zurigo%20e%20Losanna%20%28Ordinanza%20PFZ-PFL%29.md) | Ordinanza del Consiglio dei PF del 13 novembre 2003 sui Politecnici federali di Zurigo e Losanna (Ordinanza PFZ-PFL) |  | 2004-01-01 | 2009-05-01 ([RU 2009 1145](https://fedlex.data.admin.ch/eli/oc/2009/186)) |
-| [414.110.372.1](414.110.372.1%20Ordinanza%20sull%27organizzazione%20del%20Politecnico%20federale%E2%80%A6%20%28Ordinanza%20sull%27organizzazione%20del%20PFL%29.md) | Ordinanza del 1° marzo 2004 sull'organizzazione del Politecnico federale di Losanna (Ordinanza sull'organizzazione del PFL) |  | 2004-10-01 | 2004-10-01 ([RU 2005 4723](https://fedlex.data.admin.ch/eli/oc/2005/624)) |
 | [414.110.373.1](414.110.373.1%20Ordinanza%20sull%27abilitazione%20al%20Politecnico%20federale%20di%20Zurigo%20%28Ordinanza%20sull%27abilitazione%20al%20PF%E2%80%A6.md) | Ordinanza del 2 giugno 2004 sull'abilitazione al Politecnico federale di Zurigo (Ordinanza sull'abilitazione al PF di Zurigo) |  | 2004-07-01 | 2008-08-01 ([RU 2008 4503](https://fedlex.data.admin.ch/eli/oc/2008/632)) |
 | [414.110.422.3](414.110.422.3%20Ordinanza%20sull%27ammissione%20al%20Politecnico%20federale%20di%20Losanna.md) | Ordinanza dell' 8 maggio 1995 sull'ammissione al Politecnico federale di Losanna |  | 1995-10-01 | 2015-12-01 ([RU 2015 4115](https://fedlex.data.admin.ch/eli/oc/2015/691)) |
