@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [819.14](819.14%20Ordinanza%20concernente%20la%20sicurezza%20delle%20macchine%20%28Ordinanza%20sulle%20macchine%2C%20OMacch%29.md) | Ordinanza del 2 aprile 2008 concernente la sicurezza delle macchine (Ordinanza sulle macchine, OMacch) | OMacch | 2009-12-29 | 2011-12-15 ([RU 2011 1755](https://fedlex.data.admin.ch/eli/oc/2011/268)) |
+| [819.14](819.14%20Ordinanza%20concernente%20la%20sicurezza%20delle%20macchine%20%28Ordinanza%20sulle%20macchine%2C%20OMacch%29.md) | Ordinanza del 2 aprile 2008 concernente la sicurezza delle macchine (Ordinanza sulle macchine, OMacch) | OMacch | 2009-12-29 | 2017-01-15 ([RU 2016 5197](https://fedlex.data.admin.ch/eli/oc/2016/821)) |
