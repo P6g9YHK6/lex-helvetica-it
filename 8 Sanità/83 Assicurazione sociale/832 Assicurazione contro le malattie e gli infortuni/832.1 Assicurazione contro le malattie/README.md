@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Atti
 
@@ -21,7 +21,6 @@
 | [832.105.1](832.105.1%20Ordinanza%20del%20DFI%20concernente%20i%20requisiti%20tecnici%20e%20grafici%20della%20tessera%20d%27assicurato%E2%80%A6%20%28OTeA-DFI%29.md) | Ordinanza del DFI del 20 marzo 2008 concernente i requisiti tecnici e grafici della tessera d'assicurato per l'assicurazione obbligatoria delle cure medico-sanitarie (OTeA-DFI) | OTeA-DFI | 2008-04-01 | 2008-04-01 ([RU 2008 1555](https://fedlex.data.admin.ch/eli/oc/2008/228)) |
 | [832.106](832.106%20Ordinanza%20del%20DFI%20sulle%20regioni%20di%20premio.md) | Ordinanza del DFI del 25 novembre 2015 sulle regioni di premio |  | 2016-01-01 | 2017-01-01 ([RU 2016 4349](https://fedlex.data.admin.ch/eli/oc/2016/722)) |
 | [832.107.21](832.107.21%20Ordinanza%20sulla%20correzione%20dei%20premi.md) | Ordinanza del 12 settembre 2014 sulla correzione dei premi |  | 2015-01-01 | 2016-01-01 ([RU 2015 5165](https://fedlex.data.admin.ch/eli/oc/2015/840)) |
-| [832.107.24](832.107.24%20Ordinanza%20dell%27UFSP%20sull%27importo%20del%20rimborso%20dei%20premi%20per%20il%202016.md) | Ordinanza dell'UFSP del 18 febbraio 2016 sull'importo del rimborso dei premi per il 2016 |  | 2016-02-29 | 2016-02-29 ([RU 2016 609](https://fedlex.data.admin.ch/eli/oc/2016/114)) |
 | [832.107.24](832.107.24%20Ordinanza%20dell%27UFSP%20sull%27importo%20del%20rimborso%20dei%20premi%20per%20il%202017.md) | Ordinanza dell'UFSP del 16 febbraio 2017 sull'importo del rimborso dei premi per il 2017 |  | 2017-02-27 | 2017-02-27 ([RU 2017 631](https://fedlex.data.admin.ch/eli/oc/2017/107)) |
 | [832.108](832.108%20Ordinanza%20del%20DFI%20che%20stabilisce%20il%20contributo%20per%20la%20prevenzione%20generale%20delle%20malattie%20per%20l%27anno%E2%80%A6.md) | Ordinanza del DFI del 1° luglio 2016 che stabilisce il contributo per la prevenzione generale delle malattie per l'anno 2017 |  | 2017-01-01 | 2017-01-01 ([RU 2016 2695](https://fedlex.data.admin.ch/eli/oc/2016/430)) |
 | [832.112.1](832.112.1%20Ordinanza%20sulla%20compensazione%20dei%20rischi%20nell%27assicurazione%20malattie%20%28OCoR%29.md) | Ordinanza del 12 aprile 1995 sulla compensazione dei rischi nell'assicurazione malattie (OCoR) | OCoR | 1996-01-01 | 2017-01-01 ([RU 2014 3481](https://fedlex.data.admin.ch/eli/oc/2014/606)) |
