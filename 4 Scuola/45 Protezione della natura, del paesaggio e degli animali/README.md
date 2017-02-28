@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
+![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
 
 ## Atti
 
@@ -27,6 +27,7 @@
 | [453](453%20Legge%20federale%20sulla%20circolazione%20delle%20specie%20di%20fauna%20e%20di%20flora%20protette%20%28LF-CITES%29.md) | Legge federale del 16 marzo 2012 sulla circolazione delle specie di fauna e di flora protette (LF-CITES) | LF-CITES | 2013-10-01 | 2013-10-01 ([RU 2013 3095](https://fedlex.data.admin.ch/eli/oc/2013/600)) |
 | [453.0](453.0%20Ordinanza%20sulla%20circolazione%20delle%20specie%20di%20fauna%20e%20di%20flora%20protette%20%28O-CITES%29.md) | Ordinanza del 4 settembre 2013 sulla circolazione delle specie di fauna e di flora protette (O-CITES) | O-CITES | 2013-10-01 | 2013-10-01 ([RU 2013 3111](https://fedlex.data.admin.ch/eli/oc/2013/601)) |
 | [453.1](453.1%20Ordinanza%20del%20DFI%20sui%20controlli%20della%20circolazione%20delle%20specie%E2%80%A6%20%28Ordinanza%20sui%20controlli%20CITES%29.md) | Ordinanza del DFI del 4 settembre 2013 sui controlli della circolazione delle specie di fauna e di flora protette (Ordinanza sui controlli CITES) |  | 2013-10-01 | 2015-07-01 ([RU 2015 1891](https://fedlex.data.admin.ch/eli/oc/2015/363)) |
+| [453.2](453.2%20Ordinanza%20concernente%20il%20controllo%20della%20provenienza%20legale%20dei%20prodotti%20della%20pesca%20marittima%E2%80%A6.md) | Ordinanza del 20 aprile 2016 concernente il controllo della provenienza legale dei prodotti della pesca marittima importati |  | 2017-03-01 | 2017-03-01 ([RU 2016 1379](https://fedlex.data.admin.ch/eli/oc/2016/272)) |
 | [454](454%20Legge%20federale%20sul%20Parco%20nazionale%20svizzero%20nel%20Cantone%20dei%20Grigioni%20%28Legge%20sul%20parco%20nazionale%29.md) | Legge federale del 19 dicembre 1980 sul Parco nazionale svizzero nel Cantone dei Grigioni (Legge sul parco nazionale) |  | 1981-04-15 | 2017-01-01 ([RU 2016 3207](https://fedlex.data.admin.ch/eli/oc/2016/538)) |
 | [455](455%20Legge%20federale%20sulla%20protezione%20degli%20animali%20%28LPAn%29.md) | Legge federale del 16 dicembre 2005 sulla protezione degli animali (LPAn) | LPAn | 2008-09-01 | 2017-01-01 ([RU 2016 689](https://fedlex.data.admin.ch/eli/oc/2016/132)) |
 | [455.1](455.1%20Ordinanza%20sulla%20protezione%20degli%20animali%20%28OPAn%29.md) | Ordinanza del 23 aprile 2008 sulla protezione degli animali (OPAn) | OPAn | 2008-09-01 | 2017-01-01 ([RU 2016 4871](https://fedlex.data.admin.ch/eli/oc/2016/782)) |
