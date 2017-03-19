@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Settori
 
@@ -15,3 +15,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [531.211](531.211%20Ordinanza%20sui%20principi%20generali%20della%20costituzione%20di%20scorte%20%28Ordinanza%20sulla%20costituzione%20di%20scorte%29.md) | Ordinanza del 6 luglio 1983 sui principi generali della costituzione di scorte (Ordinanza sulla costituzione di scorte) |  | 1983-09-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
+| [531.211.31](531.211.31%20Ordinanza%20del%20DEFR%20concernente%20la%20liberazione%20di%20scorte%20obbligatorie%20di%20antibiotici.md) | Ordinanza del DEFR del 1° marzo 2017 concernente la liberazione di scorte obbligatorie di antibiotici |  | 2017-03-20 | 2017-03-20 ([RU 2017 711](https://fedlex.data.admin.ch/eli/oc/2017/135)) |
