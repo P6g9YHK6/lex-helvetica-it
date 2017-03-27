@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 71](https://img.shields.io/badge/Atti-71-A3261F)
+![Atti: 72](https://img.shields.io/badge/Atti-72-A3261F)
 
 ## Atti
 
@@ -79,3 +79,4 @@
 | [0.362.380.066](0.362.380.066%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 18 febbraio 2016 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2016/94 relativo all'abrogazione di alcuni atti dell'acquis di Schengen nel settore della cooperazione di polizia e della cooperazione giudiziaria in materia penale (Sviluppo dell'acquis di Schengen) |  | 2016-02-18 | 2016-02-18 ([RU 2016 733](https://fedlex.data.admin.ch/eli/oc/2016/139)) |
 | [0.362.380.067](0.362.380.067%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 4 maggio 2016 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2016/399 che istituisce un codice unionale relativo al regime di attraversamento delle frontiere da parte delle persone (codice frontiere Schengen) (testo codificato) (Sviluppo dell'acquis di Schengen) |  | 2016-05-04 | 2016-05-04 ([RU 2016 1947](https://fedlex.data.admin.ch/eli/oc/2016/336)) |
 | [0.362.380.068](0.362.380.068%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 28 marzo 2017 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2017/372 che modifica il regolamento (CE) n. 539/2001 che adotta l'elenco dei paesi terzi i cui cittadini devono essere in possesso del visto all'atto dell'attraversamento delle frontiere esterne (Sviluppo dell'acquis di Schengen) |  | 2017-03-28 | 2017-03-28 ([RU 2017 2425](https://fedlex.data.admin.ch/eli/oc/2017/223)) |
+| [0.362.380.069](0.362.380.069%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 28 marzo 2017 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2017/371 che modifica il regolamento (CE) n. 539/2001 che adotta l'elenco dei paesi terzi i cui cittadini devono essere in possesso del visto all'atto dell'attraversamento delle frontiere esterne (Sviluppo dell'acquis di Schengen) |  | 2017-03-28 | 2017-03-28 ([RU 2017 2427](https://fedlex.data.admin.ch/eli/oc/2017/224)) |
