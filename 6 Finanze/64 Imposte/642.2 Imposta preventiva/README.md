@@ -9,5 +9,5 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [642.21](642.21%20Legge%20federale%20sull%27imposta%20preventiva%20%28LIP%29.md) | Legge federale del 13 ottobre 1965 sull'imposta preventiva (LIP) | LIP | 1967-01-01 | 2017-02-15 ([RU 2017 497](https://fedlex.data.admin.ch/eli/oc/2017/83)) |
-| [642.211](642.211%20Ordinanza%20sull%27imposta%20preventiva%20%28OIPrev%29.md) | Ordinanza del 19 dicembre 1966 sull'imposta preventiva (OIPrev) | OIPrev | 1967-01-01 | 2016-01-01 ([RU 2015 5413](https://fedlex.data.admin.ch/eli/oc/2015/854)) |
+| [642.211](642.211%20Ordinanza%20sull%27imposta%20preventiva%20%28OIPrev%29.md) | Ordinanza del 19 dicembre 1966 sull'imposta preventiva (OIPrev) | OIPrev | 1967-01-01 | 2017-04-01 ([RU 2017 775](https://fedlex.data.admin.ch/eli/oc/2017/148)) |
 | [642.212](642.212%20Ordinanza%20concernente%20l%27interesse%20di%20mora%20in%20materia%20d%27imposta%20preventiva.md) | Ordinanza del 29 novembre 1996 concernente l'interesse di mora in materia d'imposta preventiva |  | 1997-01-01 | 1997-01-01 ([RU 1996 3432](https://fedlex.data.admin.ch/eli/oc/1996/3432_3432_3432)) |
