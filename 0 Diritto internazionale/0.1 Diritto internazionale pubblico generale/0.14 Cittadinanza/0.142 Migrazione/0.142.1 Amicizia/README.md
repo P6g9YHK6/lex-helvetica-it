@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 225](https://img.shields.io/badge/Atti-225-A3261F)
+![Atti: 226](https://img.shields.io/badge/Atti-226-A3261F)
 
 ## Settori
 
@@ -51,6 +51,7 @@
 | [0.142.111.638.3](0.142.111.638.3%20Scambio%20di%20lettere%20con%20l%27Austria%20concernente%20la%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%281957%29.md) | Scambio di lettere del 1° giugno 1957 tra la Svizzera e l'Austria concernente la soppressione reciproca dell'obbligo del passaporto per il passaggio del confine |  | 1957-06-15 | 1957-06-15 ([RU 1995 5029](https://fedlex.data.admin.ch/eli/oc/1995/5029_5029_5029)) |
 | [0.142.111.638.31](0.142.111.638.31%20Scambio%20di%20lettere%20che%20completa%20l%27Accordo%20con%20l%27Austria%20concernente%20la%20soppressione%20reciproca%E2%80%A6%20%281959%29.md) | Scambio di lettere del 2/10 gennaio 1959 che completa  l'Accordo del 1° giugno 1957 tra la Svizzera e l'Austria concernente la soppressione reciproca dell'obbligo del passaporto per il passaggio del confine |  | 1959-06-01 | 1959-06-01 ([RU 1995 5033](https://fedlex.data.admin.ch/eli/oc/1995/5033_5033_5033)) |
 | [0.142.111.639](0.142.111.639%20Accordo%20tra%20il%20Consiglio%20federale%20svizzero%2C%20il%20Governo%20federale%20austriaco%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 3 luglio 2000 tra il Consiglio federale svizzero, il Governo federale austriaco e il Principato del Liechtenstein sull'ammissione di persone in situazione irregolare (Accordo sulla riammissione) (con Protocollo) |  | 2001-01-01 | 2001-01-01 ([RU 2003 2587](https://fedlex.data.admin.ch/eli/oc/2003/399)) |
+| [0.142.111.642](0.142.111.642%20Accordo%20con%20il%20Governo%20della%20Repubblica%20dell%27Azerbaigian%20sulla%20facilitazione%20del%20rilascio%E2%80%A6%20%282016%29.md) | Accordo del 10 ottobre 2016 tra il Consiglio federale svizzero e il Governo della Repubblica dell'Azerbaigian sulla facilitazione del rilascio dei visti |  | 2017-04-01 | 2017-04-01 ([RU 2017 2249](https://fedlex.data.admin.ch/eli/oc/2017/209)) |
 | [0.142.111.692](0.142.111.692%20Scambio%20di%20note%20con%20la%20Repubblica%20di%20Bielorussia%20sulle%20condizioni%20dei%20soggiorni%20di%20convalescenza%E2%80%A6%20%282010%29.md) | Scambio di note del 18 marzo 2010 tra la Svizzera e la Repubblica di Bielorussia sulle condizioni dei soggiorni di convalescenza per cittadini minorenni della Repubblica di Bielorussia nella Confederazione Svizzera |  | 2010-03-18 | 2010-03-18 ([RU 2010 1513](https://fedlex.data.admin.ch/eli/oc/2010/214)) |
 | [0.142.111.721](0.142.111.721%20Trattato%20di%20domicilio%20con%20il%20Belgio%20%281887%29.md) | Trattato di domicilio del 4 giugno 1887 tra la Svizzera e il Belgio |  | 1888-06-07 | 1888-06-07 ([RU 10 594](https://fedlex.data.admin.ch/eli/oc/10/594_540_594)) |
 | [0.142.111.722](0.142.111.722%20Convenzione%20conchiusa%20il%2016%20febbraio%201923%20con%20il%20Belgio%20per%20regolare%20la%20situazione%E2%80%A6%20%281923%29.md) | Convenzione conchiusa il 16 febbraio 1923 fra la Svizzera e il Belgio per regolare la situazione della Svizzera nel Congo belga |  | 1923-09-20 | 1923-09-20 ([RU 39 318](https://fedlex.data.admin.ch/eli/oc/39/308_316_318)) |
