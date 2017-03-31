@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -22,3 +22,4 @@
 | [0.221.555.2](0.221.555.2%20Convenzione%20per%20risolvere%20certi%20conflitti%20di%20leggi%20in%20materia%20di%20assegni%20bancari%E2%80%A6%20%28con%20Protocollo%29.md) | Convenzione del 19 marzo 1931 per risolvere certi conflitti di leggi in materia di assegni bancari (chèques) - (con Protocollo) |  | 1937-07-01 | 2005-12-12 ([RU 2006 755](https://fedlex.data.admin.ch/eli/oc/2006/105)) |
 | [0.221.555.3](0.221.555.3%20Convenzione%20concernente%20il%20diritto%20di%20bollo%20in%20materia%20di%20assegni%20bancari%20%28ch%C3%A8ques%29%20%28con%20Protocollo%29.md) | Convenzione del 19 marzo 1931 concernente il diritto di bollo in materia di assegni bancari (chèques) (con Protocollo) |  | 1937-07-01 | 2006-02-17 ([RU 2006 2023](https://fedlex.data.admin.ch/eli/oc/2006/318)) |
 | [0.221.555.4](0.221.555.4%20Atto%20finale%20della%20Conferenza%20di%20Ginevra%20per%20l%27unificazione%20del%20diritto%20in%20materia%20di%20assegni%E2%80%A6%20%28ch%C3%A8ques%29.md) | Atto finale della Conferenza di Ginevra per l'unificazione del diritto in materia di assegni bancari (chèques), del 19 marzo 1931 |  | 1931-03-19 | 1931-03-19 ([RU 53 443](https://fedlex.data.admin.ch/eli/oc/53/428_432_443)) |
+| [0.221.556.1](0.221.556.1%20Convenzione%20sulla%20legge%20applicabile%20ad%20alcuni%20diritti%20su%20strumenti%20finanziari%20detenuti%20presso%20un%E2%80%A6%20%282006%29.md) | Convenzione del 5 luglio 2006 sulla legge applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario |  | 2017-04-01 | 2017-04-01 ([RU 2017 2081](https://fedlex.data.admin.ch/eli/oc/2017/185)) |
