@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 73](https://img.shields.io/badge/Atti-73-A3261F)
+![Atti: 74](https://img.shields.io/badge/Atti-74-A3261F)
 
 ## Atti
 
@@ -81,3 +81,4 @@
 | [0.362.380.068](0.362.380.068%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 28 marzo 2017 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2017/372 che modifica il regolamento (CE) n. 539/2001 che adotta l'elenco dei paesi terzi i cui cittadini devono essere in possesso del visto all'atto dell'attraversamento delle frontiere esterne (Sviluppo dell'acquis di Schengen) |  | 2017-03-28 | 2017-03-28 ([RU 2017 2425](https://fedlex.data.admin.ch/eli/oc/2017/223)) |
 | [0.362.380.069](0.362.380.069%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 28 marzo 2017 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2017/371 che modifica il regolamento (CE) n. 539/2001 che adotta l'elenco dei paesi terzi i cui cittadini devono essere in possesso del visto all'atto dell'attraversamento delle frontiere esterne (Sviluppo dell'acquis di Schengen) |  | 2017-03-28 | 2017-03-28 ([RU 2017 2427](https://fedlex.data.admin.ch/eli/oc/2017/224)) |
 | [0.362.380.070](0.362.380.070%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 6 aprile 2017 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2017/458 che modifica il regolamento (UE) 2016/399 per quanto riguarda il rafforzamento delle verifiche nelle banche dati pertinenti alle frontiere esterne (Sviluppo dell'acquis di Schengen) |  | 2017-04-06 | 2017-04-06 ([RU 2017 2483](https://fedlex.data.admin.ch/eli/oc/2017/233)) |
+| [0.362.380.071](0.362.380.071%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%20del%20regolamento%20%28UE%29%20n.%E2%80%A6%20%282011%29.md) | Scambio di note del 24 novembre 2011 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) n. 1077/2011 che istituisce un'agenzia europea per la gestione operativa dei sistemi IT su larga scala (Sviluppo dell'acquis di Schengen e dell'acquis «Dublino/Eurodac») |  | 2017-04-11 | 2017-04-11 ([RU 2017 2633](https://fedlex.data.admin.ch/eli/oc/2017/254)) |
