@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [930.100](930.100%20Legge%20sulle%20imprese%20artigianali%20%28LIA%29.md) | Legge sulle imprese artigianali | LIA | 2016-02-01 | 2016-02-01 |
-| [930.110](930.110%20Regolamento%20della%20legge%20sulle%20imprese%20artigianali%20%28RLIA%29.md) | Regolamento della legge sulle imprese artigianali | RLIA | 2016-02-01 | 2016-08-19 |
+| [930.110](930.110%20Regolamento%20della%20legge%20sulle%20imprese%20artigianali%20%28RLIA%29.md) | Regolamento della legge sulle imprese artigianali | RLIA | 2016-02-01 | 2017-04-14 |
