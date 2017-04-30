@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 40](https://img.shields.io/badge/Atti-40-A3261F)
+![Atti: 41](https://img.shields.io/badge/Atti-41-A3261F)
 
 ## Atti
 
@@ -26,6 +26,7 @@
 | [817.022.13](817.022.13%20Ordinanza%20del%20DFI%20concernente%20i%20residui%20delle%20sostanze%20farmacologicamente%20attive%E2%80%A6%20%28ORDOA%29.md) | Ordinanza del DFI concernente i residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale (ORDOA) | ORDOA | 2017-05-01 | 2017-05-01 ([RU 2017 1049](https://fedlex.data.admin.ch/eli/oc/2017/154)) |
 | [817.022.14](817.022.14%20Ordinanza%20del%20DFI%20sugli%20integratori%20alimentari%20%28OIAl%29.md) | Ordinanza del DFI del 16 dicembre 2016 sugli integratori alimentari (OIAl) | OIAl | 2017-05-01 | 2017-05-01 ([RU 2017 1285](https://fedlex.data.admin.ch/eli/oc/2017/155)) |
 | [817.022.15](817.022.15%20Ordinanza%20del%20DFI%20sui%20tenori%20massimi%20di%20contaminanti%20%28Ordinanza%20sui%20contaminanti%2C%20OCont%29.md) | Ordinanza del DFI del 16 dicembre 2016 sui tenori massimi di contaminanti (Ordinanza sui contaminanti, OCont) | OCont | 2017-05-01 | 2017-05-01 ([RU 2017 1303](https://fedlex.data.admin.ch/eli/oc/2017/156)) |
+| [817.022.151](817.022.151%20Ordinanza%20dell%27USAV%20concernente%20l%27importazione%20e%20l%27immissione%20sul%20mercato%E2%80%A6%20%28Ordinanza%20Chernobyl%29.md) | Ordinanza dell'USAV del 16 dicembre 2016 concernente l'importazione e l'immissione sul mercato di derrate alimentari che sono contaminate da cesio a seguito dell'incidente verificatosi nella centrale nucleare di Chernobyl (Ordinanza Chernobyl) |  | 2017-05-01 | 2017-05-01 ([RU 2017 1349](https://fedlex.data.admin.ch/eli/oc/2017/157)) |
 | [817.022.21](817.022.21%20Ordinanza%20del%20DFI%20sulla%20caratterizzazione%20e%20la%20pubblicit%C3%A0%20delle%20derrate%20alimentari%20%28OCDerr%29.md) | Ordinanza del DFI del 23 novembre 2005 sulla caratterizzazione e la pubblicità delle derrate alimentari (OCDerr) | OCDerr | 2006-01-01 | 2014-03-25 ([RU 2014 719](https://fedlex.data.admin.ch/eli/oc/2014/154)) |
 | [817.022.31](817.022.31%20Ordinanza%20del%20DFI%20sugli%20additivi%20ammessi%20nelle%20derrate%20alimentari%20%28Ordinanza%20sugli%20additivi%2C%20OAdd%29.md) | Ordinanza del DFI del 25 novembre 2013 sugli additivi ammessi nelle derrate alimentari (Ordinanza sugli additivi, OAdd) | OAdd | 2014-01-01 | 2015-10-01 ([RU 2015 3409](https://fedlex.data.admin.ch/eli/oc/2015/602)) |
 | [817.022.32](817.022.32%20Ordinanza%20del%20DFI%20sull%27aggiunta%20di%20sostanze%20essenziali%20o%20fisiologicamente%20utili%20a%20derrate%20alimentari.md) | Ordinanza del DFI del 23 novembre 2005 sull'aggiunta di sostanze essenziali o fisiologicamente utili a derrate alimentari |  | 2006-01-01 | 2014-01-01 ([RU 2013 5285](https://fedlex.data.admin.ch/eli/oc/2013/843)) |
