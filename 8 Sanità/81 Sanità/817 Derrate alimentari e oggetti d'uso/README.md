@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 36](https://img.shields.io/badge/Atti-36-A3261F)
+![Atti: 37](https://img.shields.io/badge/Atti-37-A3261F)
 
 ## Atti
 
@@ -20,6 +20,7 @@
 | [817.022.107](817.022.107%20Ordinanza%20del%20DFI%20sulla%20frutta%2C%20la%20verdura%2C%20le%20confetture%20e%20i%20prodotti%20simili%20alle%20confetture.md) | Ordinanza del DFI del 23 novembre 2005 sulla frutta, la verdura, le confetture e i prodotti simili alle confetture |  | 2006-01-01 | 2012-11-01 ([RU 2012 5427](https://fedlex.data.admin.ch/eli/oc/2012/625)) |
 | [817.022.108](817.022.108%20Ordinanza%20del%20DFI%20sulle%20derrate%20alimentari%20di%20origine%20animale.md) | Ordinanza del DFI del 23 novembre 2005 sulle derrate alimentari di origine animale |  | 2006-01-01 | 2014-01-01 ([RU 2013 4969](https://fedlex.data.admin.ch/eli/oc/2013/837)) |
 | [817.022.109](817.022.109%20Ordinanza%20del%20DFI%20concernente%20i%20cereali%2C%20le%20leguminose%2C%20le%20proteine%20vegetali%20e%20i%20loro%20derivati.md) | Ordinanza del DFI del 23 novembre 2005 concernente i cereali, le leguminose, le proteine vegetali e i loro derivati |  | 2006-01-01 | 2014-01-01 ([RU 2013 4975](https://fedlex.data.admin.ch/eli/oc/2013/838)) |
+| [817.022.11](817.022.11%20Ordinanza%20del%20DFI%20sull%27acqua%20potabile%20e%20sull%27acqua%20per%20piscine%20e%20docce%20accessibili%20al%20pubblico%20%28OPPD%29.md) | Ordinanza del DFI del 16 dicembre 2016 sull'acqua potabile e sull'acqua per piscine e docce accessibili al pubblico (OPPD) | OPPD | 2017-05-01 | 2017-05-01 ([RU 2017 1023](https://fedlex.data.admin.ch/eli/oc/2017/153)) |
 | [817.022.110](817.022.110%20Ordinanza%20del%20DFI%20sulle%20bevande%20alcoliche.md) | Ordinanza del DFI del 29 novembre 2013 sulle bevande alcoliche |  | 2014-01-01 | 2014-01-01 ([RU 2013 4977](https://fedlex.data.admin.ch/eli/oc/2013/839)) |
 | [817.022.111](817.022.111%20Ordinanza%20del%20DFI%20sulle%20bevande%20analcoliche%20%28in%20particolare%20t%C3%A8%2C%20t%C3%A8%20di%20erbe%2C%20caff%C3%A8%2C%20succhi%2C%20sciroppi%E2%80%A6.md) | Ordinanza del DFI del 23 novembre 2005 sulle bevande analcoliche (in particolare tè, tè di erbe, caffè, succhi, sciroppi, gazose) |  | 2006-01-01 | 2014-01-01 ([RU 2013 5017](https://fedlex.data.admin.ch/eli/oc/2013/840)) |
 | [817.022.21](817.022.21%20Ordinanza%20del%20DFI%20sulla%20caratterizzazione%20e%20la%20pubblicit%C3%A0%20delle%20derrate%20alimentari%20%28OCDerr%29.md) | Ordinanza del DFI del 23 novembre 2005 sulla caratterizzazione e la pubblicità delle derrate alimentari (OCDerr) | OCDerr | 2006-01-01 | 2014-03-25 ([RU 2014 719](https://fedlex.data.admin.ch/eli/oc/2014/154)) |
