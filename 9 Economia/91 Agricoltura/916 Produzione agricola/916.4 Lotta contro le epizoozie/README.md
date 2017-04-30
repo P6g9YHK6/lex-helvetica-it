@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [916.40](916.40%20Legge%20sulle%20epizoozie%20%28LFE%29.md) | Legge del 1<sup>o</sup> luglio 1966 sulle epizoozie (LFE) | LFE | 1967-01-01 | 2017-01-01 ([RU 2016 689](https://fedlex.data.admin.ch/eli/oc/2016/132)) |
+| [916.40](916.40%20Legge%20sulle%20epizoozie%20%28LFE%29.md) | Legge del 1<sup>o</sup> luglio 1966 sulle epizoozie (LFE) | LFE | 1967-01-01 | 2017-05-01 ([RU 2017 249](https://fedlex.data.admin.ch/eli/oc/2017/62)) |
 | [916.401](916.401%20Ordinanza%20sulle%20epizoozie%20%28OFE%29.md) | Ordinanza del 27 giugno 1995 sulle epizoozie (OFE) | OFE | 1995-09-01 | 2016-06-13 ([RU 2016 179](https://fedlex.data.admin.ch/eli/oc/2016/24)) |
 | [916.401.348.2](916.401.348.2%20Ordinanza%20dell%27UFV%20concernente%20la%20vaccinazione%20contro%20la%20febbre%20catarrale%20ovina%20%28malattia%E2%80%A6.md) | Ordinanza dell'UFV del 13 gennaio 2010 concernente la vaccinazione contro la febbre catarrale ovina (malattia della lingua blu) nel 2010 |  | 2010-02-01 | 2010-02-01 ([RU 2010 397](https://fedlex.data.admin.ch/eli/oc/2010/46)) |
 | [916.402](916.402%20Ordinanza%20concernente%20la%20formazione%2C%20il%20perfezionamento%20e%20l%27aggiornamento%20delle%20persone%20impiegate%E2%80%A6.md) | Ordinanza del 16 novembre 2011 concernente la formazione, il perfezionamento e l'aggiornamento delle persone impiegate nel settore veterinario pubblico |  | 2012-01-01 | 2012-06-01 ([RU 2012 2853](https://fedlex.data.admin.ch/eli/oc/2012/333)) |
