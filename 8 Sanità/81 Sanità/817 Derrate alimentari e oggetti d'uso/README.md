@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 42](https://img.shields.io/badge/Atti-42-A3261F)
+![Atti: 43](https://img.shields.io/badge/Atti-43-A3261F)
 
 ## Atti
 
@@ -31,6 +31,7 @@
 | [817.022.2](817.022.2%20Ordinanza%20del%20DFI%20sui%20nuovi%20tipi%20di%20derrate%20alimentari.md) | Ordinanza del DFI del 16 dicembre 2016 sui nuovi tipi di derrate alimentari |  | 2017-05-01 | 2017-05-01 ([RU 2017 1457](https://fedlex.data.admin.ch/eli/oc/2017/159)) |
 | [817.022.31](817.022.31%20Ordinanza%20del%20DFI%20sugli%20additivi%20ammessi%20nelle%20derrate%20alimentari%20%28Ordinanza%20sugli%20additivi%2C%20OAdd%29.md) | Ordinanza del DFI del 25 novembre 2013 sugli additivi ammessi nelle derrate alimentari (Ordinanza sugli additivi, OAdd) | OAdd | 2014-01-01 | 2017-05-01 ([RU 2017 1465](https://fedlex.data.admin.ch/eli/oc/2017/160)) |
 | [817.022.32](817.022.32%20Ordinanza%20del%20DFI%20sull%27aggiunta%20di%20vitamine%2C%20sali%20minerali%20e%20altre%20sostanze%20alle%20derrate%E2%80%A6%20%28OAVM%29.md) | Ordinanza del DFI del 16 dicembre 2016 sull'aggiunta di vitamine, sali minerali e altre sostanze alle derrate alimentari (OAVM) | OAVM | 2017-05-01 | 2017-05-01 ([RU 2017 1495](https://fedlex.data.admin.ch/eli/oc/2017/161)) |
+| [817.022.42](817.022.42%20Ordinanza%20del%20DFI%20sui%20procedimenti%20tecnologici%20e%20sugli%20ausiliari%20tecnologici%20atti%20al%E2%80%A6%20%28OPrTec%29.md) | Ordinanza del DFI del 16 dicembre 2016 sui procedimenti tecnologici e sugli ausiliari tecnologici atti al trattamento di derrate alimentari (OPrTec) | OPrTec | 2017-05-01 | 2017-05-01 ([RU 2017 1511](https://fedlex.data.admin.ch/eli/oc/2017/162)) |
 | [817.022.51](817.022.51%20Ordinanza%20del%20DFI%20concernente%20le%20derrate%20alimentari%20geneticamente%20modificate%20%28ODerrGM%29.md) | Ordinanza del DFI del 23 novembre 2005 concernente le derrate alimentari geneticamente modificate (ODerrGM) | ODerrGM | 2006-01-01 | 2016-11-15 ([RU 2016 3685](https://fedlex.data.admin.ch/eli/oc/2016/618)) |
 | [817.023.11](817.023.11%20Ordinanza%20del%20DFI%20concernente%20la%20sicurezza%20dei%20giocattoli%20%28Ordinanza%20sui%20giocattoli%2C%20OSG%29.md) | Ordinanza del DFI del 15 agosto 2012 concernente la sicurezza dei giocattoli (Ordinanza sui giocattoli, OSG) | OSG | 2012-10-01 | 2015-12-22 ([RU 2015 5923](https://fedlex.data.admin.ch/eli/oc/2015/905)) |
 | [817.023.21](817.023.21%20Ordinanza%20del%20DFI%20sui%20materiali%20e%20gli%20oggetti.md) | Ordinanza del DFI del 23 novembre 2005 sui materiali e gli oggetti |  | 2006-01-01 | 2013-04-01 ([RU 2013 899](https://fedlex.data.admin.ch/eli/oc/2013/181)) |
