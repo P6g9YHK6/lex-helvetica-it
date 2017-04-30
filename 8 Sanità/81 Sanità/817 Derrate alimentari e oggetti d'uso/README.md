@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 38](https://img.shields.io/badge/Atti-38-A3261F)
+![Atti: 37](https://img.shields.io/badge/Atti-37-A3261F)
 
 ## Atti
 
@@ -34,8 +34,7 @@
 | [817.023.31](817.023.31%20Ordinanza%20del%20DFI%20sui%20cosmetici%20%28OCos%29.md) | Ordinanza del DFI del 16 dicembre 2016 sui cosmetici (OCos) | OCos | 2017-05-01 | 2017-05-01 ([RU 2017 1597](https://fedlex.data.admin.ch/eli/oc/2017/165)) |
 | [817.023.41](817.023.41%20Ordinanza%20del%20DFI%20sugli%20oggetti%20che%20vengono%20a%20contatto%20con%20le%20mucose%2C%20la%20pelle%20e%20i%20capelli%20nonch%C3%A9%E2%80%A6.md) | Ordinanza del DFI del 23 novembre 2005 sugli oggetti che vengono a contatto con le mucose, la pelle e i capelli nonché sulle candele, sui fiammiferi, sugli accendini e sugli articoli per scherzi (Ordinanza sugli oggetti che vengono a contatto con il corpo umano, OCCU) |  | 2006-01-01 | 2017-05-01 ([RU 2017 1619](https://fedlex.data.admin.ch/eli/oc/2017/166)) |
 | [817.023.61](817.023.61%20Ordinanza%20del%20DFI%20concernente%20i%20generatori%20aerosol.md) | Ordinanza del DFI del 23 novembre 2005 concernente i generatori aerosol |  | 2006-01-01 | 2010-12-01 ([RU 2010 5079](https://fedlex.data.admin.ch/eli/oc/2010/733)) |
-| [817.024.1](817.024.1%20Ordinanza%20del%20DFI%20sui%20requisiti%20igienici%20%28ORI%29.md) | Ordinanza del DFI del 23 novembre 2005 sui requisiti igienici (ORI) | ORI | 2006-01-01 | 2014-01-01 ([RU 2013 5307](https://fedlex.data.admin.ch/eli/oc/2013/846)) |
-| [817.024.2](817.024.2%20Ordinanza%20del%20DFI%20concernente%20la%20trasformazione%20igienica%20del%20latte%20nelle%20aziende%20di%20estivazione.md) | Ordinanza del DFI dell' 11 maggio 2009 concernente la trasformazione igienica del latte nelle aziende di estivazione |  | 2009-05-25 | 2009-05-25 ([RU 2009 2395](https://fedlex.data.admin.ch/eli/oc/2009/291)) |
+| [817.024.1](817.024.1%20Ordinanza%20del%20DFI%20sui%20requisiti%20igienici%20per%20il%20trattamento%20delle%20derrate%20alimentari%20%28Ordinanza%E2%80%A6.md) | Ordinanza del DFI del 16 dicembre 2016 sui requisiti igienici per il trattamento delle derrate alimentari (Ordinanza del DFI sui requisiti igienici, ORI) | ORI | 2017-05-01 | 2017-05-01 ([RU 2017 2009](https://fedlex.data.admin.ch/eli/oc/2017/183)) |
 | [817.026.1](817.026.1%20Ordinanza%20dell%27USAV%20sulla%20gomma%20di%20guar%20originaria%20o%20proveniente%20dall%27India.md) | Ordinanza dell'USAV del 14 settembre 2015 sulla gomma di guar originaria o proveniente dall'India |  | 2015-10-01 | 2015-10-01 ([RU 2015 3621](https://fedlex.data.admin.ch/eli/oc/2015/605)) |
 | [817.026.2](817.026.2%20Ordinanza%20dell%27USAV%20sull%27importazione%20di%20derrate%20alimentari%20originarie%20o%20provenienti%20dal%20Giappone.md) | Ordinanza dell'USAV del 28 gennaio 2016 sull'importazione di derrate alimentari originarie o provenienti dal Giappone |  | 2016-01-30 | 2016-01-30 ([RU 2016 385](https://fedlex.data.admin.ch/eli/oc/2016/58)) |
 | [817.032](817.032%20Ordinanza%20sul%20piano%20di%20controllo%20nazionale%20della%20catena%20alimentare%20e%20degli%20oggetti%20d%27uso%20%28OPCN%29.md) | Ordinanza del 16 dicembre 2016 sul piano di controllo nazionale della catena alimentare e degli oggetti d'uso (OPCN) | OPCN | 2017-05-01 | 2017-05-01 ([RU 2017 339](https://fedlex.data.admin.ch/eli/oc/2017/64)) |
