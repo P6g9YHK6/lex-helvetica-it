@@ -3,35 +3,34 @@ sr: "453"
 title: "Legge federale del 16 marzo 2012 sulla circolazione delle specie di fauna e di flora protette (LF-CITES)"
 short: "LF-CITES"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/600"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2013/600/20131001/it"
-version_date: "2013-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2013/600/20170501/it"
+version_date: "2017-05-01"
 type: "Legge federale"
 adopted: "2012-03-16"
 in_force_since: "2013-10-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Legge federale sulla circolazione delle specie di fauna e di flora protette 
+# Legge federale sulla circolazione delle specie di fauna e di flora protette
 
-## (LF-CITES)
+(LF-CITES)
 
-del 16 marzo 2012 (Stato 1° ottobre 2013)
+del 16 marzo 2012 (Stato 1° maggio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 78 capoverso 4 e 80 capoverso 2 lettere d ed e della Costituzione federale<sup>1</sup>; in esecuzione della Convenzione del 3 marzo 1973[^lf_cites-1] sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione (CITES); in esecuzione della Convenzione internazionale del 2 dicembre 1946[^lf_cites-2] che regola la caccia alla balena; visto il messaggio del Consiglio federale del 7 settembre 2011[^lf_cites-3],
+visti gli articoli 78 capoverso 4 e 80 capoverso 2 lettere d ed e della Costituzione federale[^preamble-1]; <br>in esecuzione della Convenzione del 3 marzo 1973[^preamble-2] sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione (CITES); <br>in esecuzione della Convenzione internazionale del 2 dicembre 1946[^preamble-3] che regola <br>la caccia alla balena; <br>visto il messaggio del Consiglio federale del 7 settembre 2011[^preamble-4],
 
 decreta:
 
-[^lf_cites-1]: RS 0.453 
-[^lf_cites-2]: RS 0.922.74 
-[^lf_cites-3]: FF 2011 6219 
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [RS **0.453**](https://fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136)
+[^preamble-3]: [RS **0.922.74**](https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072)
+[^preamble-4]: [FF **2011** 6219](https://fedlex.data.admin.ch/eli/fga/2011/1119)
 
 ## Sezione 1: Disposizioni generali
 
-### Art. 1 <a id="art-1"></a>
-
-Oggetto
+### Art. 1 Oggetto <a id="art-1"></a>
 
 <sup>1</sup> La presente legge disciplina il controllo della circolazione delle specie di fauna e di flora protette, di parti di tali animali o piante, nonché dei loro prodotti derivati.
 
@@ -41,29 +40,25 @@ Oggetto
 - b. le specie di fauna e di flora i cui esemplari sono prelevati dall’ambiente naturale o sono oggetto di commercio in una quantità tale da compromettere un utilizzo sostenibile degli effettivi naturali;
 - c. le specie di fauna e di flora i cui esemplari possono essere facilmente confusi con le specie di cui agli allegati I–III CITES.
 
-### Art. 2 <a id="art-2"></a>
-
-Elenco delle specie protette
+### Art. 2 Elenco delle specie protette <a id="art-2"></a>
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) determina in un’ordinanza quali specie, parti e prodotti sono sottoposti al controllo previsto dalla presente legge.
 
-### Art. 3 <a id="art-3"></a>
-
-Definizioni
+### Art. 3 Definizioni <a id="art-3"></a>
 
 Nella presente legge si intende per:
 
-- a. esemplari di specie protette: animali o piante vivi e morti di specie protette, parti degli stessi facilmente identificabili e loro prodotti derivati, nonché parti o prodotti dal cui giustificativo, imballaggio, marchio o dicitura risulti che si tratta di parti o prodotti di specie di fauna e di flora protette;
-- b. circolazione: l’alienazione e l’accettazione a titolo oneroso o gratuito, l’importazione, il transito e l’esportazione, l’offerta in vendita, l’esposizione e il possesso di esemplari;
-- c. persone responsabili: 1. le persone che all’atto dell’importazione, del transito e dell’esportazione di esemplari di specie protette sono soggette all’obbligo di dichiarazione e di autorizzazione, e
-- 2. i detentori, i possessori o i proprietari di esemplari di specie protette;
-- d. importazione: l’introduzione di esemplari nel territorio doganale e nelle enclavi doganali svizzeri;
-- e. transito: il trasporto di esemplari attraverso il territorio doganale e le enclavi doganali svizzeri;
-- f. esportazione: il trasporto di esemplari al di fuori del territorio doganale e delle enclavi doganali svizzeri.
+- a. *esemplari di specie protette*: animali o piante vivi e morti di specie protette, parti degli stessi facilmente identificabili e loro prodotti derivati, nonché parti o prodotti dal cui giustificativo, imballaggio, marchio o dicitura risulti che si tratta di parti o prodotti di specie di fauna e di flora protette;
+- b. *circolazione*: l’alienazione e l’accettazione a titolo oneroso o gratuito, l’importazione, il transito e l’esportazione, l’offerta in vendita, l’esposizione e il possesso di esemplari;
+  *persone responsabili*:
+  - 1. le persone che all’atto dell’importazione, del transito e dell’esportazione di esemplari di specie protette sono soggette all’obbligo di dichiarazione e di autorizzazione, e
+  - 2. i detentori, i possessori o i proprietari di esemplari di specie protette;
+- c.
+- d. *importazione*: l’introduzione di esemplari nel territorio doganale e nelle enclavi doganali svizzeri;
+- e. *transito*: il trasporto di esemplari attraverso il territorio doganale e le enclavi doganali svizzeri;
+- f. *esportazione*: il trasporto di esemplari al di fuori del territorio doganale e delle enclavi doganali svizzeri.
 
-### Art. 4 <a id="art-4"></a>
-
-Trattati internazionali
+### Art. 4 Trattati internazionali <a id="art-4"></a>
 
 <sup>1</sup> Il Consiglio federale può concludere trattati internazionali sul controllo della circolazione delle specie di fauna e di flora minacciate di estinzione.
 
@@ -71,27 +66,21 @@ Trattati internazionali
 
 <sup>3</sup> L'USAV può decidere sulle modifiche dell’allegato alla Convenzione internazionale del 2 dicembre 1946 che regola la caccia alla balena nonché sulla presentazione e sul ritiro di obiezioni alle modifiche.
 
-[^art_4-1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo. 
+[^art_4-1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali ([RU **2004** 4937](https://fedlex.data.admin.ch/eli/oc/2004/746)), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
 
-### Art. 5 <a id="art-5"></a>
-
-Informazione
+### Art. 5 Informazione <a id="art-5"></a>
 
 La Confederazione provvede a informare il pubblico circa l’attuazione della CITES.
 
 ## Sezione 2: Obblighi e divieti
 
-### Art. 6 <a id="art-6"></a>
-
-Obbligo di dichiarazione
+### Art. 6 Obbligo di dichiarazione <a id="art-6"></a>
 
 <sup>1</sup> Chiunque intenda importare, far transitare o esportare esemplari di specie protette è tenuto a dichiararli all’ufficio doganale o a un organo designato dall’USAV.
 
 <sup>2</sup> Il Consiglio federale disciplina le modalità di dichiarazione.
 
-### Art. 7 <a id="art-7"></a>
-
-Obbligo di autorizzazione
+### Art. 7 Obbligo di autorizzazione <a id="art-7"></a>
 
 <sup>1</sup> Necessita di un’autorizzazione dell’USAV chiunque intenda:
 
@@ -107,20 +96,16 @@ Obbligo di autorizzazione
 
 <sup>4</sup> Il Consiglio federale disciplina la procedura di rilascio e di revoca dell’autorizzazione. Può prevedere autorizzazioni permanenti e certificati particolari.
 
-### Art. 8 <a id="art-8"></a>
-
-Deroghe all’obbligo di dichiarazione e di autorizzazione
+### Art. 8 Deroghe all’obbligo di dichiarazione e di autorizzazione <a id="art-8"></a>
 
 <sup>1</sup> Il Consiglio federale può prevedere deroghe all’obbligo di dichiarazione e di autorizzazione per l’importazione, il transito e l’esportazione di:
 
 - a. esemplari morti di specie protette, nel caso si tratti di trasloco di masserizie o di oggetti adibiti a uso privato;
 - b. esemplari conservati di specie protette ed esemplari vivi di specie di flora protette, se la loro circolazione persegue uno scopo scientifico non commerciale.
 
-<sup>2</sup> Il Consiglio federale può prevedere deroghe all’obbligo di autorizzazione per l’importazione e il transito di esemplari di determinate specie di cui agli allegati II e III CITES. Non sono ammesse deroghe per le specie i cui esemplari sono prelevati dall’ambiente naturale o sono oggetto di commercio in una quantità tale da compromettere un utilizzo sostenibile degli effettivi naturali.
+<sup>2</sup> Il Consiglio federale può prevedere deroghe all’obbligo di autorizzazione per l’importazione e il transito di esemplari di determinate specie di cui agli allegati II <br>e III CITES. Non sono ammesse deroghe per le specie i cui esemplari sono prelevati dall’ambiente naturale o sono oggetto di commercio in una quantità tale da compromettere un utilizzo sostenibile degli effettivi naturali.
 
-### Art. 9 <a id="art-9"></a>
-
-Divieti d’importazione
+### Art. 9 Divieti d’importazione <a id="art-9"></a>
 
 <sup>1</sup> Il Consiglio federale può vietare l’importazione di esemplari di cui all’articolo 1 capoverso 2 lettera b se dispone di informazioni affidabili secondo cui essi:
 
@@ -133,9 +118,7 @@ Divieti d’importazione
 - b. esemplari di tutte le specie di cui agli allegati I–III CITES provenienti da determinati Paesi;
 - c. esemplari di determinate specie di cui agli allegati I–III CITES provenienti da qualsiasi Paese.
 
-### Art. 10 <a id="art-10"></a>
-
-Obbligo della prova
+### Art. 10 Obbligo della prova <a id="art-10"></a>
 
 <sup>1</sup> Chi possiede esemplari delle specie di cui agli allegati I–III CITES deve disporre dei documenti che consentano di verificarne la provenienza e l’origine, nonché la legalità della circolazione.
 
@@ -143,9 +126,7 @@ Obbligo della prova
 
 <sup>3</sup> Il DFI disciplina i dettagli. Può prevedere deroghe all’obbligo della prova per determinate specie di cui agli allegati II e III CITES, qualora gli esemplari siano stati acquistati in Svizzera. Non sono ammesse deroghe per le specie i cui esemplari sono prelevati dall’ambiente naturale o sono oggetto di commercio in una quantità tale da compromettere un utilizzo sostenibile degli effettivi naturali.
 
-### Art. 11 <a id="art-11"></a>
-
-Obblighi delle aziende commerciali
+### Art. 11 Obblighi delle aziende commerciali <a id="art-11"></a>
 
 <sup>1</sup> Chiunque commerci a titolo professionale esemplari delle specie di cui agli allegati I–III CITES deve tenere un registro di controllo degli effettivi.
 
@@ -155,9 +136,7 @@ Obblighi delle aziende commerciali
 
 ## Sezione 3: Esecuzione
 
-### Art. 12 <a id="art-12"></a>
-
-Controlli in Svizzera
+### Art. 12 Controlli in Svizzera <a id="art-12"></a>
 
 <sup>1</sup> Gli organi di controllo possono verificare la provenienza e l’origine di esemplari di specie protette e la legalità della circolazione degli stessi.
 
@@ -169,9 +148,7 @@ Controlli in Svizzera
 
 <sup>5</sup> Il Consiglio federale disciplina i dettagli della procedura di controllo.
 
-### Art. 13 <a id="art-13"></a>
-
-Controlli all’atto dell’importazione, del transito e dell’esportazione
+### Art. 13 Controlli all’atto dell’importazione, del transito e dell’esportazione <a id="art-13"></a>
 
 <sup>1</sup> Gli organi di controllo verificano gli esemplari delle specie protette all’atto dell’importazione, del transito e dell’esportazione.
 
@@ -179,9 +156,7 @@ Controlli all’atto dell’importazione, del transito e dell’esportazione
 
 <sup>3</sup> Il Consiglio federale disciplina i dettagli della procedura di controllo.
 
-### Art. 14 <a id="art-14"></a>
-
-Misure
+### Art. 14 Misure <a id="art-14"></a>
 
 Se riscontrano irregolarità, gli organi di controllo dispongono una delle seguenti misure:
 
@@ -190,9 +165,7 @@ Se riscontrano irregolarità, gli organi di controllo dispongono una delle segue
 - c. sequestro;
 - d. confisca.
 
-### Art. 15 <a id="art-15"></a>
-
-Sequestro
+### Art. 15 Sequestro <a id="art-15"></a>
 
 <sup>1</sup> Gli organi di controllo sequestrano gli esemplari di specie protette se:
 
@@ -205,9 +178,7 @@ Sequestro
 
 <sup>2</sup> Il Consiglio federale disciplina l’immagazzinamento di esemplari sequestrati nonché la custodia di piante e animali vivi sequestrati.
 
-### Art. 16 <a id="art-16"></a>
-
-Confisca
+### Art. 16 Confisca <a id="art-16"></a>
 
 <sup>1</sup> Gli organi di controllo confiscano gli esemplari sequestrati se:
 
@@ -218,9 +189,7 @@ Confisca
 
 <sup>2</sup> Gli esemplari confiscati sono rispediti al Paese d’esportazione oppure conservati, eliminati o alienati. Il Consiglio federale disciplina i dettagli.
 
-### Art. 17 <a id="art-17"></a>
-
-Organizzazione esecutiva
+### Art. 17 Organizzazione esecutiva <a id="art-17"></a>
 
 <sup>1</sup> L’esecuzione della presente legge è di competenza della Confederazione.
 
@@ -230,18 +199,14 @@ Organizzazione esecutiva
 
 <sup>4</sup> Il Consiglio federale può autorizzare i terzi incaricati a fatturare tasse per le attività da questi svolte nell’ambito della presente legge. Il Consiglio federale stabilisce l’importo delle tasse.
 
-### Art. 18 <a id="art-18"></a>
-
-Assistenza amministrativa
+### Art. 18 Assistenza amministrativa <a id="art-18"></a>
 
 Le autorità federali competenti in materia di esecuzione della legge e di perseguimento penale possono collaborare con le competenti autorità estere nonché con le organizzazioni e gli organismi internazionali e coordinare le indagini, se:
 
 - a. è necessario ai fini dell’esecuzione della presente legge e del diritto internazionale in materia; e
 - b. le autorità estere o le organizzazioni e gli organismi internazionali sono tenuti al segreto d’ufficio in misura equivalente a quanto previsto nel diritto svizzero.
 
-### Art. 19 <a id="art-19"></a>
-
-Commissione tecnica
+### Art. 19 Commissione tecnica <a id="art-19"></a>
 
 <sup>1</sup> Il Consiglio federale istituisce una commissione tecnica che fornisce consulenza all’USAV sulle questioni tecniche. Può affidare tale compito anche a un’organizzazione esterna all’Amministrazione federale.
 
@@ -261,9 +226,7 @@ Commissione tecnica
 
 ## Sezione 5: Trattamento dei dati
 
-### Art. 21 <a id="art-21"></a>
-
-Sistema d’informazione
+### Art. 21 Sistema d’informazione <a id="art-21"></a>
 
 <sup>1</sup> La Confederazione gestisce un sistema d’informazione per adempiere ai compiti stabiliti nella presente legge. Tale sistema può contenere dati personali degni di particolare protezione concernenti le sanzioni amministrative e penali necessarie per l’esecuzione della presente legge.
 
@@ -272,15 +235,11 @@ Sistema d’informazione
 - a. quali organi di controllo, nell’ambito dei loro compiti esecutivi, possono trattare dati personali, inclusi quelli degni di particolare protezione;
 - b. quali organi di controllo possono accedere mediante procedura di richiamo a tali dati.
 
-### Art. 22 <a id="art-22"></a>
-
-Comunicazione dei dati a organi di controllo
+### Art. 22 Comunicazione dei dati a organi di controllo <a id="art-22"></a>
 
 L’USAV e gli altri organi di controllo si trasmettono i dati necessari all’adempimento dei loro compiti.
 
-### Art. 23 <a id="art-23"></a>
-
-Comunicazione dei dati ad autorità estere
+### Art. 23 Comunicazione dei dati ad autorità estere <a id="art-23"></a>
 
 <sup>1</sup> L’USAV può comunicare i dati trattati in virtù della presente legge, in particolare i dati personali degni di particolare protezione concernenti le sanzioni amministrative e penali, alle autorità di altri Stati nonché alle organizzazioni sovranazionali e internazionali, per quanto siano necessari all’esecuzione della CITES.
 
@@ -288,9 +247,7 @@ Comunicazione dei dati ad autorità estere
 
 ## Sezione 6: Rimedi giuridici
 
-### Art. 24 <a id="art-24"></a>
-
-Opposizione
+### Art. 24 Opposizione <a id="art-24"></a>
 
 <sup>1</sup> Le decisioni dell’USAV possono essere impugnate con opposizione.
 
@@ -298,9 +255,7 @@ Opposizione
 
 <sup>3</sup> Il termine di opposizione è di dieci giorni.
 
-### Art. 25 <a id="art-25"></a>
-
-Ricorso
+### Art. 25 Ricorso <a id="art-25"></a>
 
 <sup>1</sup> Le decisioni di autorità federali diverse dall’USAV e le decisioni di terzi di cui all’articolo 17 capoverso 2 possono essere impugnate con ricorso all’USAV.
 
@@ -308,9 +263,7 @@ Ricorso
 
 ## Sezione 7: Disposizioni penali
 
-### Art. 26 <a id="art-26"></a>
-
-Contravvenzioni e delitti
+### Art. 26 Contravvenzioni e delitti <a id="art-26"></a>
 
 <sup>1</sup> È punito con la multa sino a 40 000 franchi chiunque intenzionalmente viola:
 
@@ -328,54 +281,65 @@ Contravvenzioni e delitti
 
 <sup>5</sup> È punito con la multa chiunque viola altre prescrizioni d’esecuzione del Consiglio federale o del DFI la cui inosservanza è stata dichiarata punibile.
 
-### Art. 27 <a id="art-27"></a>
-
-Azione penale
+### Art. 27 Azione penale <a id="art-27"></a>
 
 <sup>1</sup> L’USAV persegue e giudica le infrazioni di cui all’articolo 26. Se vi è simultaneamente un’infrazione alla legge del 18 marzo 2005[^art_27-1] sulle dogane o alla legge del 12 giugno 2009[^art_27-2] sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione federale delle dogane. La procedura è retta dalla legge federale del 22 marzo 1974[^art_27-3] sul diritto penale amministrativo.
 
-<sup>2</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 1 e un’infrazione alla legge federale del 16 dicembre 2005[^art_27-4] sulla protezione degli animali, alla legge del 18 marzo 2005 sulle dogane, alla legge del 12 giugno 2009 sull’IVA, alla legge del 9 ottobre 1992[^art_27-5] sulle derrate alimentari, alla legge del 29 aprile 1998[^art_27-6] sull’agricoltura, alla legge del 1° luglio 1966[^art_27-7] sulle epizoozie<sup>,</sup> alla legge del 20 giugno 1986[^art_27-8] sulla caccia o alla legge federale del 21 giugno 1991[^art_27-9] sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena comminata per l’infrazione più grave; tale pena può essere adeguatamente aumentata.
+<sup>2</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 1 e un’infrazione alla legge federale del 16 dicembre 2005[^art_27-4] sulla protezione degli animali, alla legge del 18 marzo 2005 sulle dogane, alla legge del 12 giugno 2009 sull’IVA, alla legge del 20 giugno 2014[^art_27-5] sulle derrate alimentari, alla legge del 29 aprile 1998[^art_27-6] sull’agricoltura, alla legge del 1° luglio 1966[^art_27-7] sulle epizoozie, alla legge del 20 giugno 1986[^art_27-8] sulla caccia o alla legge federale del 21 giugno 1991[^art_27-9] sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena comminata per l’infrazione più grave; tale pena può essere adeguatamente aumentata.[^art_27-10]
 
 <sup>3</sup> L’azione penale per le contravvenzioni si prescrive in cinque anni; la pena per una contravvenzione in quattro anni.
 
-[^art_27-1]: RS 631.0 
-[^art_27-2]: RS 641.20 
-[^art_27-3]: RS 313.0 
-[^art_27-4]: RS 455 
-[^art_27-5]: RS 817.0 
-[^art_27-6]: RS 910.1 
-[^art_27-7]: RS 916.40 
-[^art_27-8]: RS 922.0 
-[^art_27-9]: RS 923.0 
+[^art_27-1]: [RS **631.0**](https://fedlex.data.admin.ch/eli/cc/2007/249)
+[^art_27-2]: [RS **641.20**](https://fedlex.data.admin.ch/eli/cc/2009/615)
+[^art_27-3]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
+[^art_27-4]: [RS **455**](https://fedlex.data.admin.ch/eli/cc/2008/414)
+[^art_27-5]: [RS **817.0**](https://fedlex.data.admin.ch/eli/cc/2017/62)
+[^art_27-6]: [RS **910.1**](https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033)
+[^art_27-7]: [RS **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
+[^art_27-8]: [RS **922.0**](https://fedlex.data.admin.ch/eli/cc/1988/506_506_506)
+[^art_27-9]: [RS **923.0**](https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259)
+[^art_27-10]: Nuovo testo giusta il n. II 1 dell’all. alla L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 ([RU **2017** 249](https://fedlex.data.admin.ch/eli/oc/2017/62); [FF **2011** 5017](https://fedlex.data.admin.ch/eli/fga/2011/853)).
 
 ## Sezione 8: Disposizioni finali
 
-### Art. 28 <a id="art-28"></a>
-
-Modifica del diritto vigente
+### Art. 28 Modifica del diritto vigente <a id="art-28"></a>
 
 La modifica del diritto vigente è disciplinata nell’allegato 1.
 
-### Art. 29 <a id="art-29"></a>
-
-Disposizioni di coordinamento
+### Art. 29 Disposizioni di coordinamento <a id="art-29"></a>
 
 Il coordinamento di disposizioni di altri atti normativi con la presente legge è disciplinato nell’allegato 2.
 
-### Art. 30 <a id="art-30"></a>
-
-Referendum ed entrata in vigore
+### Art. 30 Referendum ed entrata in vigore <a id="art-30"></a>
 
 <sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore. Allegato 1 (art. 28)
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-## Modifica del diritto vigente
+Data dell’entrata in vigore:[^art_30-1] 1° ottobre 2013
 
-Le leggi federali qui appresso sono modificate come segue: Allegato 2 (art. 29)
+[^art_30-1]: DCF del 4 set. 2013
 
-## Coordinamento con la legge del 1° luglio 1966[^coordinamento_con_la_legge_del_1_luglio_-1] sulle epizoozie
+## Allegato 1
 
-[^coordinamento_con_la_legge_del_1_luglio_-1]: RS 916.40 
+(art. 28)
 
-## (LFE)
+### Modifica del diritto vigente
+
+Le leggi federali qui appresso sono modificate come segue:
+
+…[^modifica_del_diritto_vigente-1]
+
+[^modifica_del_diritto_vigente-1]: Le mod. possono essere consultate alla [RU **2013** 3095](https://fedlex.data.admin.ch/eli/oc/2013/600).
+
+## Allegato 2
+
+(art. 29)
+
+### Coordinamento con la legge del 1° luglio 1966**[^coordinamento_con_la_legge_del_1_luglio_-1]** sulle epizoozie (LFE)
+
+[^coordinamento_con_la_legge_del_1_luglio_-1]: [RS **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
+
+…[^coordinamento_con_la_legge_del_1_luglio_-2]
+
+[^coordinamento_con_la_legge_del_1_luglio_-2]: La mod. può essere consultata alla [RU **2013** 3095](https://fedlex.data.admin.ch/eli/oc/2013/600).
