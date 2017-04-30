@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 38](https://img.shields.io/badge/Atti-38-A3261F)
+![Atti: 39](https://img.shields.io/badge/Atti-39-A3261F)
 
 ## Atti
 
@@ -24,6 +24,7 @@
 | [817.022.110](817.022.110%20Ordinanza%20del%20DFI%20sulle%20bevande%20alcoliche.md) | Ordinanza del DFI del 29 novembre 2013 sulle bevande alcoliche |  | 2014-01-01 | 2014-01-01 ([RU 2013 4977](https://fedlex.data.admin.ch/eli/oc/2013/839)) |
 | [817.022.111](817.022.111%20Ordinanza%20del%20DFI%20sulle%20bevande%20analcoliche%20%28in%20particolare%20t%C3%A8%2C%20t%C3%A8%20di%20erbe%2C%20caff%C3%A8%2C%20succhi%2C%20sciroppi%E2%80%A6.md) | Ordinanza del DFI del 23 novembre 2005 sulle bevande analcoliche (in particolare tè, tè di erbe, caffè, succhi, sciroppi, gazose) |  | 2006-01-01 | 2014-01-01 ([RU 2013 5017](https://fedlex.data.admin.ch/eli/oc/2013/840)) |
 | [817.022.13](817.022.13%20Ordinanza%20del%20DFI%20concernente%20i%20residui%20delle%20sostanze%20farmacologicamente%20attive%E2%80%A6%20%28ORDOA%29.md) | Ordinanza del DFI concernente i residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale (ORDOA) | ORDOA | 2017-05-01 | 2017-05-01 ([RU 2017 1049](https://fedlex.data.admin.ch/eli/oc/2017/154)) |
+| [817.022.14](817.022.14%20Ordinanza%20del%20DFI%20sugli%20integratori%20alimentari%20%28OIAl%29.md) | Ordinanza del DFI del 16 dicembre 2016 sugli integratori alimentari (OIAl) | OIAl | 2017-05-01 | 2017-05-01 ([RU 2017 1285](https://fedlex.data.admin.ch/eli/oc/2017/155)) |
 | [817.022.21](817.022.21%20Ordinanza%20del%20DFI%20sulla%20caratterizzazione%20e%20la%20pubblicit%C3%A0%20delle%20derrate%20alimentari%20%28OCDerr%29.md) | Ordinanza del DFI del 23 novembre 2005 sulla caratterizzazione e la pubblicità delle derrate alimentari (OCDerr) | OCDerr | 2006-01-01 | 2014-03-25 ([RU 2014 719](https://fedlex.data.admin.ch/eli/oc/2014/154)) |
 | [817.022.31](817.022.31%20Ordinanza%20del%20DFI%20sugli%20additivi%20ammessi%20nelle%20derrate%20alimentari%20%28Ordinanza%20sugli%20additivi%2C%20OAdd%29.md) | Ordinanza del DFI del 25 novembre 2013 sugli additivi ammessi nelle derrate alimentari (Ordinanza sugli additivi, OAdd) | OAdd | 2014-01-01 | 2015-10-01 ([RU 2015 3409](https://fedlex.data.admin.ch/eli/oc/2015/602)) |
 | [817.022.32](817.022.32%20Ordinanza%20del%20DFI%20sull%27aggiunta%20di%20sostanze%20essenziali%20o%20fisiologicamente%20utili%20a%20derrate%20alimentari.md) | Ordinanza del DFI del 23 novembre 2005 sull'aggiunta di sostanze essenziali o fisiologicamente utili a derrate alimentari |  | 2006-01-01 | 2014-01-01 ([RU 2013 5285](https://fedlex.data.admin.ch/eli/oc/2013/843)) |
