@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 37](https://img.shields.io/badge/Atti-37-A3261F)
+![Atti: 36](https://img.shields.io/badge/Atti-36-A3261F)
 
 ## Atti
 
@@ -33,11 +33,10 @@
 | [817.023.61](817.023.61%20Ordinanza%20del%20DFI%20concernente%20i%20generatori%20aerosol.md) | Ordinanza del DFI del 23 novembre 2005 concernente i generatori aerosol |  | 2006-01-01 | 2010-12-01 ([RU 2010 5079](https://fedlex.data.admin.ch/eli/oc/2010/733)) |
 | [817.024.1](817.024.1%20Ordinanza%20del%20DFI%20sui%20requisiti%20igienici%20%28ORI%29.md) | Ordinanza del DFI del 23 novembre 2005 sui requisiti igienici (ORI) | ORI | 2006-01-01 | 2014-01-01 ([RU 2013 5307](https://fedlex.data.admin.ch/eli/oc/2013/846)) |
 | [817.024.2](817.024.2%20Ordinanza%20del%20DFI%20concernente%20la%20trasformazione%20igienica%20del%20latte%20nelle%20aziende%20di%20estivazione.md) | Ordinanza del DFI dell' 11 maggio 2009 concernente la trasformazione igienica del latte nelle aziende di estivazione |  | 2009-05-25 | 2009-05-25 ([RU 2009 2395](https://fedlex.data.admin.ch/eli/oc/2009/291)) |
-| [817.025.21](817.025.21%20Ordinanza%20del%20DFI%20concernente%20l%27esecuzione%20della%20legislazione%20sulle%20derrate%20alimentari.md) | Ordinanza del DFI del 23 novembre 2005 concernente l'esecuzione della legislazione sulle derrate alimentari |  | 2006-01-01 | 2014-07-01 ([RU 2014 1691](https://fedlex.data.admin.ch/eli/oc/2014/325)) |
 | [817.026.1](817.026.1%20Ordinanza%20dell%27USAV%20sulla%20gomma%20di%20guar%20originaria%20o%20proveniente%20dall%27India.md) | Ordinanza dell'USAV del 14 settembre 2015 sulla gomma di guar originaria o proveniente dall'India |  | 2015-10-01 | 2015-10-01 ([RU 2015 3621](https://fedlex.data.admin.ch/eli/oc/2015/605)) |
 | [817.026.2](817.026.2%20Ordinanza%20dell%27USAV%20sull%27importazione%20di%20derrate%20alimentari%20originarie%20o%20provenienti%20dal%20Giappone.md) | Ordinanza dell'USAV del 28 gennaio 2016 sull'importazione di derrate alimentari originarie o provenienti dal Giappone |  | 2016-01-30 | 2016-01-30 ([RU 2016 385](https://fedlex.data.admin.ch/eli/oc/2016/58)) |
 | [817.032](817.032%20Ordinanza%20sul%20piano%20di%20controllo%20nazionale%20della%20catena%20alimentare%20e%20degli%20oggetti%20d%27uso%20%28OPCN%29.md) | Ordinanza del 16 dicembre 2016 sul piano di controllo nazionale della catena alimentare e degli oggetti d'uso (OPCN) | OPCN | 2017-05-01 | 2017-05-01 ([RU 2017 339](https://fedlex.data.admin.ch/eli/oc/2017/64)) |
-| [817.042](817.042%20Ordinanza%20concernente%20la%20formazione%20e%20l%27esame%20delle%20persone%20preposte%20all%27esecuzione%E2%80%A6%20%28OFEDerr%29.md) | Ordinanza del 9 novembre 2011 concernente la formazione e l'esame delle persone preposte all'esecuzione della legislazione sulle derrate alimentari (OFEDerr) | OFEDerr | 2012-01-01 | 2015-12-01 ([RU 2015 4249](https://fedlex.data.admin.ch/eli/oc/2015/713)) |
+| [817.042](817.042%20Ordinanza%20sull%27esecuzione%20della%20legislazione%20sulle%20derrate%20alimentari%20%28OELDerr%29.md) | Ordinanza del 16 dicembre 2016 sull'esecuzione della legislazione sulle derrate alimentari (OELDerr) | OELDerr | 2017-05-01 | 2017-05-01 ([RU 2017 359](https://fedlex.data.admin.ch/eli/oc/2017/65)) |
 | [817.06](817.06%20Ordinanza%20sui%20prodotti%20del%20tabacco%20e%20gli%20articoli%20per%20fumatori%20con%E2%80%A6%20%28Ordinanza%20sul%20tabacco%2C%20OTab%29.md) | Ordinanza del 27 ottobre 2004 sui prodotti del tabacco e gli articoli per fumatori con succedanei del tabacco (Ordinanza sul tabacco, OTab) | OTab | 2004-11-01 | 2012-10-01 ([RU 2012 4857](https://fedlex.data.admin.ch/eli/oc/2012/576)) |
 | [817.064](817.064%20Ordinanza%20del%20DFI%20concernente%20le%20avvertenze%20combinate%20sui%20prodotti%20del%20tabacco.md) | Ordinanza del DFI del 10 dicembre 2007 concernente le avvertenze combinate sui prodotti del tabacco |  | 2008-01-01 | 2008-01-01 ([RU 2007 7111](https://fedlex.data.admin.ch/eli/oc/2007/930)) |
 | [817.190](817.190%20Ordinanza%20concernente%20la%20macellazione%20e%20il%20controllo%20delle%20carni%20%28OMCC%29.md) | Ordinanza del 23 novembre 2005 concernente la macellazione e il controllo delle carni (OMCC) | OMCC | 2006-01-01 | 2016-01-01 ([RU 2015 5201](https://fedlex.data.admin.ch/eli/oc/2015/843)) |
