@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 38](https://img.shields.io/badge/Atti-38-A3261F)
+![Atti: 39](https://img.shields.io/badge/Atti-39-A3261F)
 
 ## Atti
 
@@ -37,6 +37,7 @@
 | [817.026.1](817.026.1%20Ordinanza%20dell%27UFSP%20sulla%20gomma%20di%20guar%20originaria%20o%20proveniente%20dall%27India%20%282010%29.md) | Ordinanza dell'UFSP del 12 maggio 2010 sulla gomma di guar originaria o proveniente dall'India |  | 2010-05-15 | 2012-05-15 ([RU 2012 2819](https://fedlex.data.admin.ch/eli/oc/2012/330)) |
 | [817.026.1](817.026.1%20Ordinanza%20dell%27USAV%20sulla%20gomma%20di%20guar%20originaria%20o%20proveniente%20dall%27India.md) | Ordinanza dell'USAV del 14 settembre 2015 sulla gomma di guar originaria o proveniente dall'India |  | 2015-10-01 | 2015-10-01 ([RU 2015 3621](https://fedlex.data.admin.ch/eli/oc/2015/605)) |
 | [817.026.2](817.026.2%20Ordinanza%20dell%27USAV%20sull%27importazione%20di%20derrate%20alimentari%20originarie%20o%20provenienti%20dal%20Giappone.md) | Ordinanza dell'USAV del 28 gennaio 2016 sull'importazione di derrate alimentari originarie o provenienti dal Giappone |  | 2016-01-30 | 2016-01-30 ([RU 2016 385](https://fedlex.data.admin.ch/eli/oc/2016/58)) |
+| [817.032](817.032%20Ordinanza%20sul%20piano%20di%20controllo%20nazionale%20della%20catena%20alimentare%20e%20degli%20oggetti%20d%27uso%20%28OPCN%29%20%282016%29.md) | Ordinanza del 16 dicembre 2016 sul piano di controllo nazionale della catena alimentare e degli oggetti d'uso (OPCN) | OPCN | 2017-05-01 | 2017-05-01 ([RU 2017 339](https://fedlex.data.admin.ch/eli/oc/2017/64)) |
 | [817.041.1](817.041.1%20Ordinanza%20del%20DFI%20concernente%20il%20divieto%20d%27importare%20e%20d%27immettere%20sul%20mercato%20determinati%20germogli%E2%80%A6.md) | Ordinanza del DFI del 13 luglio 2011 concernente il divieto d'importare e d'immettere sul mercato determinati germogli, semi e legumi provenienti dall'Egitto |  | 2011-07-14 | 2012-01-30 ([RU 2012 457](https://fedlex.data.admin.ch/eli/oc/2012/60)) |
 | [817.042](817.042%20Ordinanza%20concernente%20la%20formazione%20e%20l%27esame%20delle%20persone%20preposte%20all%27esecuzione%E2%80%A6%20%28OFEDerr%29%20%282011%29.md) | Ordinanza del 9 novembre 2011 concernente la formazione e l'esame delle persone preposte all'esecuzione della legislazione sulle derrate alimentari (OFEDerr) | OFEDerr | 2012-01-01 | 2015-12-01 ([RU 2015 4249](https://fedlex.data.admin.ch/eli/oc/2015/713)) |
 | [817.06](817.06%20Ordinanza%20sui%20prodotti%20del%20tabacco%20e%20gli%20articoli%20per%20fumatori%20con%E2%80%A6%20%28Ordinanza%20sul%20tabacco%2C%20OTab%29.md) | Ordinanza del 27 ottobre 2004 sui prodotti del tabacco e gli articoli per fumatori con succedanei del tabacco (Ordinanza sul tabacco, OTab) | OTab | 2004-11-01 | 2012-10-01 ([RU 2012 4857](https://fedlex.data.admin.ch/eli/oc/2012/576)) |
