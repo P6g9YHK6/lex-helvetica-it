@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 55](https://img.shields.io/badge/Atti-55-A3261F)
+![Atti: 56](https://img.shields.io/badge/Atti-56-A3261F)
 
 ## Atti
 
@@ -49,6 +49,7 @@
 | [0.632.315.731](0.632.315.731%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20il%20Montenegro%20%282011%29.md) | Accordo di libero scambio del 14 novembre 2011 tra gli Stati dell'AELS e il Montenegro (con allegati) |  | 2012-09-01 | 2012-09-25 ([RU 2012 4389](https://fedlex.data.admin.ch/eli/oc/2012/518)) |
 | [0.632.315.731.1](0.632.315.731.1%20Accordo%20agricolo%20con%20il%20Montenegro%20%282011%29.md) | Accordo agricolo del 14 novembre 2011 tra la Confederazione Svizzera e il Montenegro (con allegati) |  | 2012-09-01 | 2012-09-01 ([RU 2012 4389](https://fedlex.data.admin.ch/eli/oc/2012/518)) |
 | [0.632.315.981](0.632.315.981%20Accordo%20in%20forma%20di%20scambio%20di%20lettere%20con%20la%20Norvegia%20nell%27ambito%20del%20Sistema%20di%20preferenze%E2%80%A6%20%282001%29.md) | Accordo del 19/23 gennaio 2001 in forma di scambio di lettere tra la Svizzera e la Norvegia nell'ambito del Sistema di preferenze generalizzate |  | 2002-07-12 | 2002-07-12 ([RU 2004 2553](https://fedlex.data.admin.ch/eli/oc/2004/304)) |
+| [0.632.315.982](0.632.315.982%20Accordo%20con%20il%20Regno%20di%20Norvegia%20riguardante%20le%20misure%20doganali%20di%20sicurezza%20%282015%29.md) | Accordo del 12 novembre 2015 tra la Confederazione Svizzera e il Regno di Norvegia riguardante le misure doganali di sicurezza |  | 2017-07-01 | 2017-07-01 ([RU 2017 3383](https://fedlex.data.admin.ch/eli/oc/2017/367)) |
 | [0.632.316.251](0.632.316.251%20Accordo%20interinale%20tra%20gli%20Stati%20dell%27AELS%20e%20l%27OLP%20per%20conto%E2%80%A6%20%28con%20prot.%2C%20prot.%20d%27intesa%20e%20all.%29.md) | Accordo interinale del 30 novembre 1998 tra gli Stati dell'AELS e l'OLP per conto dell'Autorità palestinese (con prot., prot. d'intesa e all.) |  | 1999-07-01 | 2016-05-01 ([RU 2004 3729](https://fedlex.data.admin.ch/eli/oc/2004/524)) |
 | [0.632.316.251.1](0.632.316.251.1%20Accordo%20in%20forma%20di%20scambio%20di%20lettere%20con%20l%27Autorit%C3%A0%20palestinese%20relativo%20al%20commercio%E2%80%A6%20%28con%20all.%29.md) | Accordo in forma di scambio di lettere del 30 novembre 1998 tra la Confederazione Svizzera e l'Autorità palestinese relativo al commercio dei prodotti agricoli (con all.) |  | 1999-07-01 | 1999-07-01 ([RU 2004 3729](https://fedlex.data.admin.ch/eli/oc/2004/524)) |
 | [0.632.316.411](0.632.316.411%20Accordo%20di%20libero%20scambio%20tra%20la%20Repubblica%20del%20Per%C3%B9%20e%20gli%20Stati%20dell%27AELS%20%28con%20all.%29.md) | Accordo di libero scambio del 14 luglio 2010 tra la Repubblica del Perù e gli Stati dell'AELS (con all.) |  | 2011-07-01 | 2014-11-01 ([RU 2020 829](https://fedlex.data.admin.ch/eli/oc/2020/153)) |
