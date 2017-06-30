@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Atti
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [0.360.123.1](0.360.123.1%20Accordo%20con%20il%20Consiglio%20dei%20Ministri%20della%20Repubblica%20di%20Albania%20sulla%20cooperazione%20di%20polizia%E2%80%A6%20%282005%29.md) | Accordo del 21 settembre 2005 tra il Consiglio federale svizzero e il Consiglio dei Ministri della Repubblica di Albania sulla cooperazione di polizia nella lotta contro la criminalità |  | 2007-07-18 | 2007-07-18 ([RU 2007 3911](https://fedlex.data.admin.ch/eli/oc/2007/518)) |
 | [0.360.136.1](0.360.136.1%20Accordo%20con%20la%20Repubblica%20federale%20di%20Germania%20sulla%20cooperazione%20transfrontaliera%20in%20materia%E2%80%A6%20%281999%29.md) | Accordo del 27 aprile 1999 tra la Confederazione Svizzera e la Repubblica federale di Germania sulla cooperazione transfrontaliera in materia di polizia e giudiziaria (Accordo di polizia tra Svizzera e Germania) |  | 2002-03-01 | 2002-03-01 ([RU 2002 2730](https://fedlex.data.admin.ch/eli/oc/2002/400)) |
-| [0.360.163.1](0.360.163.1%20Accordo%20tra%20la%20Confederazione%20Svizzera%2C%20la%20Repubblica%20d%27Austria%20e%20il%20Principato%E2%80%A6%20%281999%29.md) | Accordo del 27 aprile 1999 tra la Confederazione Svizzera, la Repubblica d'Austria e il Principato del Liechtenstein sulla cooperazione transfrontaliera delle autorità preposte alla sicurezza e alla dogana |  | 2001-07-01 | 2001-07-01 ([RU 2002 2730](https://fedlex.data.admin.ch/eli/oc/2002/400)) |
 | [0.360.163.1](0.360.163.1%20Accordo%20tra%20la%20Confederazione%20Svizzera%2C%20la%20Repubblica%20d%27Austria%20e%20il%20Principato%E2%80%A6%20%282012%29.md) | Accordo del 4 giugno 2012 tra la Confederazione Svizzera, la Repubblica d'Austria e il Principato del Liechtenstein sulla cooperazione transfrontaliera in materia di polizia |  | 2017-07-01 | 2017-07-01 ([RU 2014 2297](https://fedlex.data.admin.ch/eli/oc/2014/386)) |
 | [0.360.163.11](0.360.163.11%20Accordo%20tra%20il%20Consiglio%20federale%20svizzero%2C%20il%20Governo%20del%20Principato%20del%20Liechtenstein%E2%80%A6%20%282008%29.md) | Accordo del 21 aprile 2008 tra il Consiglio federale svizzero, il Governo del Principato del Liechtenstein e il Governo federale austriaco sulla cooperazione nell'ufficio di collegamento comune di polizia di frontiera a Mauren presso il valico di confine di Schaanwald/Feldkirch-Tisis |  | 2008-07-01 | 2008-07-01 ([RU 2008 3233](https://fedlex.data.admin.ch/eli/oc/2008/437)) |
 | [0.360.191.1](0.360.191.1%20Accordo%20con%20la%20Bosnia%20e%20Erzegovina%20sulla%20cooperazione%20di%20polizia%20nella%20lotta%20contro%E2%80%A6%20%282007%29.md) | Accordo del 24 aprile 2007 tra la Confederazione Svizzera e la Bosnia e Erzegovina sulla cooperazione di polizia nella lotta contro la criminalità |  | 2009-02-04 | 2009-02-04 ([RU 2009 1685](https://fedlex.data.admin.ch/eli/oc/2009/249)) |
