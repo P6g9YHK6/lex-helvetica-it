@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [874.100](874.100%20Legge%20sul%20sostegno%20alle%20attivit%C3%A0%20delle%20famiglie%20e%20di%20protezione%E2%80%A6%20%28legge%20per%20le%20famiglie%2C%20LFam%29.md) | Legge sul sostegno alle attività delle famiglie e di protezione dei minorenni | legge per le famiglie, LFam | 2004-12-01 | 2017-01-01 |
-| [874.110](874.110%20Regolamento%20della%20legge%20per%20le%20famiglie%20%28RLFam%29.md) | Regolamento della legge per le famiglie | RLFam | 2006-01-01 | 2013-10-15 |
+| [874.110](874.110%20Regolamento%20della%20legge%20per%20le%20famiglie%20%28RLFam%29.md) | Regolamento della legge per le famiglie | RLFam | 2006-01-01 | 2017-07-01 |
 | [874.120](874.120%20Decreto%20esecutivo%20concernente%20il%20rimborso%20della%20spesa%20di%20collocamento%20del%20figlio.md) | Decreto esecutivo concernente il rimborso della spesa di collocamento del figlio |  | 2017-01-01 | 2017-01-01 |
 | [874.152](874.152%20Direttive%20sull%E2%80%99aliquota%20di%20sussidiamento%2C%20sui%20costi%20riconosciuti%2C%20sul%20tasso%20di%20occupazione%20dei%20nidi%E2%80%A6.md) | Direttive sull’aliquota di sussidiamento, sui costi riconosciuti, sul tasso di occupazione dei nidi dell’infanzia e sul contributo alle famiglie |  | 2007-09-07 | 2014-01-01 |
 | [874.154](874.154%20Direttive%20concernenti%20l%E2%80%99ammontare%20della%20retta%20uniforme%20mensile%20dei%20centri%20educativi%20riconosciuti%20ai%E2%80%A6.md) | Direttive concernenti l’ammontare della retta uniforme mensile dei centri educativi riconosciuti ai fini del sussidiamento |  | 2010-01-01 | 2010-01-01 |
