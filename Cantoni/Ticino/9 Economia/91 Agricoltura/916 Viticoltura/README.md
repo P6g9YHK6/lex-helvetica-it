@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [916.150](916.150%20Regolamento%20sulla%20viticoltura%20%28RViti%29.md) | Regolamento sulla viticoltura | RViti | 2004-10-01 | 2015-07-10 |
+| [916.150](916.150%20Regolamento%20sulla%20viticoltura%20%28RViti%29.md) | Regolamento sulla viticoltura | RViti | 2004-10-01 | 2017-07-14 |
