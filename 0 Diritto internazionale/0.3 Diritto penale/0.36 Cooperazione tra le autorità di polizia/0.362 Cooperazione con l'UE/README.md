@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 76](https://img.shields.io/badge/Atti-76-A3261F)
+![Atti: 77](https://img.shields.io/badge/Atti-77-A3261F)
 
 ## Atti
 
@@ -84,3 +84,4 @@
 | [0.362.380.071](0.362.380.071%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%20del%20regolamento%20%28UE%29%20n.%E2%80%A6%20%282011%29.md) | Scambio di note del 24 novembre 2011 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) n. 1077/2011 che istituisce un'agenzia europea per la gestione operativa dei sistemi IT su larga scala (Sviluppo dell'acquis di Schengen e dell'acquis «Dublino/Eurodac») |  | 2017-04-11 | 2017-04-11 ([RU 2017 2633](https://fedlex.data.admin.ch/eli/oc/2017/254)) |
 | [0.362.380.072](0.362.380.072%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 6 giugno 2014 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) n. 515/2014 che istituisce, nell'ambito del Fondo sicurezza interna, lo strumento di sostegno finanziario per le frontiere esterne e i visti (Sviluppo dell'acquis di Schengen) |  | 2017-04-11 | 2017-04-11 ([RU 2017 2637](https://fedlex.data.admin.ch/eli/oc/2017/256)) |
 | [0.362.380.073](0.362.380.073%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 7 giugno 2017 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2017/850 che modifica il regolamento (CE) n. 539/2001 che adotta l'elenco dei paesi terzi i cui cittadini devono essere in possesso del visto all'atto dell'attraversamento delle frontiere esterne (Sviluppo dell'acquis di Schengen) |  | 2017-06-07 | 2017-06-07 ([RU 2017 3531](https://fedlex.data.admin.ch/eli/oc/2017/387)) |
+| [0.362.380.074](0.362.380.074%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 17 agosto 2017 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2017/1370 che modifica il regolamento (CE) n. 1683/95 che istituisce un modello uniforme per i visti (Sviluppo dell'acquis di Schengen) |  | 2017-08-17 | 2017-08-17 ([RU 2017 4851](https://fedlex.data.admin.ch/eli/oc/2017/523)) |
