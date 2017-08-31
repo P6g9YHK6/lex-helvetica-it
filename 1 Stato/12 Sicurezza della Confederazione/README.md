@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
@@ -18,10 +18,9 @@
 | [120.426](120.426%20Ordinanza%20del%20DFGP%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP-DFGP%29.md) | Ordinanza del DFGP del 26 giugno 2013 sui controlli di sicurezza relativi alle persone (OCSP-DFGP) | OCSP-DFGP | 2013-09-01 | 2013-09-01 ([RU 2013 2633](https://fedlex.data.admin.ch/eli/oc/2013/531)) |
 | [120.427](120.427%20Ordinanza%20del%20DFI%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP-DFI%29.md) | Ordinanza del DFI del 12 agosto 2013 sui controlli di sicurezza relativi alle persone (OCSP-DFI) | OCSP-DFI | 2013-09-01 | 2013-09-01 ([RU 2013 2675](https://fedlex.data.admin.ch/eli/oc/2013/545)) |
 | [120.52](120.52%20Ordinanza%20sulle%20misure%20di%20polizia%20amministrativa%20dell%27Ufficio%20federale%20di%20polizia%20e%20sul%20sistema%E2%80%A6%20%28OMPAH%29.md) | Ordinanza del 4 dicembre 2009 sulle misure di polizia amministrativa dell'Ufficio federale di polizia e sul sistema d'informazione HOOGAN (OMPAH) | OMPAH | 2010-01-01 | 2013-02-01 ([RU 2013 1](https://fedlex.data.admin.ch/eli/oc/2013/1)) |
-| [120.6](120.6%20Ordinanza%20sulle%20prestazioni%20finanziarie%20ai%20Cantoni%20per%20la%20salvaguardia%20della%20sicurezza%20interna%E2%80%A6.md) | Ordinanza del 1° dicembre 1999 sulle prestazioni finanziarie ai Cantoni per la salvaguardia della sicurezza interna (Ordinanza LMSI sulle prestazioni finanziarie) |  | 2000-01-01 | 2010-01-01 ([RU 2009 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)) |
-| [120.72](120.72%20Ordinanza%20sui%20Servizi%20di%20sicurezza%20di%20competenza%20federale%20%28OSF%29.md) | Ordinanza del 27 giugno 2001 sui Servizi di sicurezza di competenza federale (OSF) | OSF | 2001-08-01 | 2014-08-01 ([RU 2014 2291](https://fedlex.data.admin.ch/eli/oc/2014/384)) |
+| [120.72](120.72%20Ordinanza%20sui%20Servizi%20di%20sicurezza%20di%20competenza%20federale%20%28OSF%29.md) | Ordinanza del 27 giugno 2001 sui Servizi di sicurezza di competenza federale (OSF) | OSF | 2001-08-01 | 2017-09-01 ([RU 2017 4151](https://fedlex.data.admin.ch/eli/oc/2017/495)) |
 | [121](121%20Legge%20federale%20sulle%20attivit%C3%A0%20informative%20%28LAIn%29.md) | Legge federale del 25 settembre 2015 sulle attività informative (LAIn) | LAIn | 2017-09-01 | 2017-09-01 ([RU 2017 4095](https://fedlex.data.admin.ch/eli/oc/2017/494)) |
-| [121.1](121.1%20Ordinanza%20sul%20Servizio%20delle%20attivit%C3%A0%20informative%20della%20Confederazione%20%28O-SIC%29.md) | Ordinanza del 4 dicembre 2009 sul Servizio delle attività informative della Confederazione (O-SIC) | O-SIC | 2010-01-01 | 2017-04-01 ([RU 2017 707](https://fedlex.data.admin.ch/eli/oc/2017/133)) |
+| [121.1](121.1%20Ordinanza%20sulle%20attivit%C3%A0%20informative%20%28OAIn%29.md) | Ordinanza del 16 agosto 2017 sulle attività informative (OAIn) |  | 2017-09-01 | 2017-09-01 ([RU 2017 4151](https://fedlex.data.admin.ch/eli/oc/2017/495)) |
 | [121.2](121.2%20Ordinanza%20sui%20sistemi%20d%27informazione%20del%20Servizio%20delle%20attivit%C3%A0%20informative%E2%80%A6%20%28OSI-SIC%29.md) | Ordinanza dell' 8 ottobre 2014 sui sistemi d'informazione del Servizio delle attività informative della Confederazione (OSI-SIC) | OSI-SIC | 2014-11-01 | 2014-11-01 ([RU 2014 3231](https://fedlex.data.admin.ch/eli/oc/2014/554)) |
 | [121.22](121.22%20Ordinanza%20del%20DDPS%20concernente%20i%20campi%20di%20dati%20e%20i%20diritti%20d%27accesso%20dei%20sistemi%20d%27informazione%20ISAS%E2%80%A6.md) | Ordinanza del DDPS del 27 luglio 2015 concernente i campi di dati e i diritti d'accesso dei sistemi d'informazione ISAS e ISIS |  | 2015-09-01 | 2015-09-01 ([RU 2015 2685](https://fedlex.data.admin.ch/eli/oc/2015/504)) |
 | [122](122%20Legge%20federale%20che%20vieta%20i%20gruppi%20%C2%ABAl-Qa%C3%AFda%C2%BB%20e%20%C2%ABStato%20islamico%C2%BB%20nonch%C3%A9%20le%20organizzazioni%20associate.md) | Legge federale del 12 dicembre 2014 che vieta i gruppi «Al-Qaïda» e «Stato islamico» nonché le organizzazioni associate |  | 2015-01-01 | 2015-01-01 ([RU 2014 4565](https://fedlex.data.admin.ch/eli/oc/2014/764)) |
