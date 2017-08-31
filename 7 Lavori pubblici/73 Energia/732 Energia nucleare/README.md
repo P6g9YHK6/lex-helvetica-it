@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [732.1](732.1%20Legge%20federale%20sull%27energia%20nucleare%20%28LENu%29.md) | Legge federale del 21 marzo 2003 sull'energia nucleare (LENu) | LENu | 2005-01-01 | 2016-07-01 ([RU 2016 2129](https://fedlex.data.admin.ch/eli/oc/2016/344)) |
+| [732.1](732.1%20Legge%20federale%20sull%27energia%20nucleare%20%28LENu%29.md) | Legge federale del 21 marzo 2003 sull'energia nucleare (LENu) | LENu | 2005-01-01 | 2017-09-01 ([RU 2017 4095](https://fedlex.data.admin.ch/eli/oc/2017/494)) |
 | [732.11](732.11%20Ordinanza%20sull%27energia%20nucleare%20%28OENu%29.md) | Ordinanza del 10 dicembre 2004 sull'energia nucleare (OENu) | OENu | 2005-02-01 | 2017-06-01 ([RU 2017 2829](https://fedlex.data.admin.ch/eli/oc/2017/292)) |
 | [732.112.1](732.112.1%20Ordinanza%20del%20DATEC%20sulle%20ipotesi%20di%20pericolo%20e%20le%20misure%20di%20sicurezza%20per%20impianti%20nucleari%E2%80%A6.md) | Ordinanza del DATEC del 16 aprile 2008 sulle ipotesi di pericolo e le misure di sicurezza per impianti nucleari e materiali nucleari |  | 2008-05-01 | 2008-05-01 ([RU 2008 1813](https://fedlex.data.admin.ch/eli/oc/2008/268)) |
 | [732.112.2](732.112.2%20Ordinanza%20del%20DATEC%20sulle%20ipotesi%20di%20pericolo%20e%20la%20valutazione%20della%20protezione%20contro%20gli%20incidenti%E2%80%A6.md) | Ordinanza del DATEC del 17 giugno 2009 sulle ipotesi di pericolo e la valutazione della protezione contro gli incidenti negli impianti nucleari |  | 2009-08-01 | 2009-08-01 ([RU 2009 3551](https://fedlex.data.admin.ch/eli/oc/2009/444)) |
