@@ -2,8 +2,8 @@
 sr: "331"
 title: "Ordinanza del 29 settembre 2006 sul casellario giudiziale (Ordinanza VOSTRA)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20170301/it"
-version_date: "2017-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20170901/it"
+version_date: "2017-09-01"
 type: "Ordinanza del Consiglio federale"
 adopted: "2006-09-29"
 in_force_since: "2007-01-01"
@@ -14,7 +14,7 @@ source_format: "pdf-a"
 
 ## (Ordinanza VOSTRA)
 
-del 29 settembre 2006 (Stato 1° marzo 2017)
+del 29 settembre 2006 (Stato 1° settembre 2017)
 
 Il Consiglio federale svizzero,
 
@@ -404,16 +404,11 @@ Gli uffici di stato civile e del controllo degli abitanti sono tenuti a fornire 
 
 <sup>3</sup> Inoltre, per quanto necessario all’espletamento di procedure di naturalizzazione, le autorità cantonali competenti in materia di naturalizzazione possono consultare, mediante una procedura di richiamo, dati concernenti sentenze di cui all’articolo 366 capoversi 1, 2, 3 lettere a, b e d e 3<sup>bis</sup> CP nonché procedimenti penali pendenti (art. 367 cpv. 3 CP).[^art_21-9]
 
-<sup>4</sup> Il Servizio delle attività informative della Confederazione può inoltre accedere mediante procedura di richiamo ai dati concernenti sentenze di cui all’articolo 366 capoversi 1, 2, 3 lettere a, b e d e 3<sup>bis</sup> CP nonché procedimenti penali pendenti, se l’adempimento dei compiti seguenti lo richiede (art. 367 cpv. 3 CP):[^art_21-10]
+<sup>4</sup> …[^art_21-10]
 
-- a. prevenzione di reati secondo l’articolo 2 capoversi 1 e 2 LMSI, nella misura in cui rientra nel suo settore di competenza;
-- b. trasmissione di informazioni all’Ufficio europeo di polizia (Europol) ai sensi dell’articolo 355a CP, nella misura in cui Europol necessita di tali dati per gli scopi di cui alla lettera a;
-- c. esame delle misure di respingimento nei confronti di stranieri secondo la legge federale del 16 dicembre 2005 sugli stranieri nonché preparazione delle decisioni di espulsione ai sensi dell’articolo 121 capoverso 2 della Costituzione federale;
-- d. trasmissione di informazioni ad autorità estere di sicurezza nell’ambito di richieste di nullaosta (richieste clearing); i dati la cui trasmissione non rientra nell’interesse della persona in questione possono essere trasmessi unicamente con il suo consenso.[^art_21-11]
+<sup>5</sup> Le autorità cantonali di polizia degli stranieri possono accedere mediante procedura di richiamo ai dati concernenti sentenze di cui all’articolo 366 capoversi 1, 2 e 3 lettere a, b e d e 3<sup>bis</sup> CP nonché procedimenti penali pendenti, nella misura in ciò è necessario per le decisioni secondo la legge federale del 16 dicembre 2005[^art_21-11] sugli stranieri che devono essere prese in base a dati penali.[^art_21-12]
 
-<sup>5</sup> Le autorità cantonali di polizia degli stranieri possono accedere mediante procedura di richiamo ai dati concernenti sentenze di cui all’articolo 366 capoversi 1, 2 e 3 lettere a, b e d e 3<sup>bis</sup> CP nonché procedimenti penali pendenti, nella misura in ciò è necessario per le decisioni secondo la legge federale del 16 dicembre 2005[^art_21-12] sugli stranieri che devono essere prese in base a dati penali.[^art_21-13]
-
-<sup>6</sup> Le autorità di cui ai capoversi 2–5 possono consultare le sentenze che contengono un’espulsione dalla Svizzera finché l’interessato è soggetto a quest’ultima. Se è più lungo, il termine previsto nell’articolo 369 capoversi 1–5 CP determina la durata della possibilità di consultazione.[^art_21-14]
+<sup>6</sup> Le autorità di cui ai capoversi 2–5 possono consultare le sentenze che contengono un’espulsione dalla Svizzera finché l’interessato è soggetto a quest’ultima. Se è più lungo, il termine previsto nell’articolo 369 capoversi 1–5 CP determina la durata della possibilità di consultazione.[^art_21-13]
 
 [^art_21-1]: Nuovo testo giusta il n. I 10 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563). 
 [^art_21-2]: Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461). 
@@ -424,11 +419,10 @@ Gli uffici di stato civile e del controllo degli abitanti sono tenuti a fornire 
 [^art_21-7]: Abrogata dal n. 13 dell’all. all’O del 12 dic. 2008, con effetto dal 1° gen. 2009 (RU 2008 6305). 
 [^art_21-8]: Introdotta dal n. I 10 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563). 
 [^art_21-9]: Introdotto dal n. I dell’O del 14 dic. 2007 (RU 2008 51). Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461). 
-[^art_21-10]: Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461). 
-[^art_21-11]: Introdotto dal n. 13 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305). 
-[^art_21-12]: RS 142.20 
+[^art_21-10]: Introdotto dal n. 13 dell’all. all’O del 12 dic. 2008 (RU 2008 6305). Abrogato dal n. II 4 dell’all. 4 all’O del 16 ago. 2017 sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4151). 
+[^art_21-11]: RS 142.20 
+[^art_21-12]: Introdotto dal n. I 10 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563). 
 [^art_21-13]: Introdotto dal n. I 10 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563). 
-[^art_21-14]: Introdotto dal n. I 10 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563). 
 
 ### Art. 22 Estratti rilasciati ad autorità svizzere su richiesta scritta <a id="art-22"></a>
 
@@ -440,8 +434,9 @@ Gli uffici di stato civile e del controllo degli abitanti sono tenuti a fornire 
 
 verso 2 CP;
 
-- b. le autorità amministrative federali e  per l’espletamento di procedimenti cantonali che pronunciano decisioni  penali; penali basate sul diritto federale:
-- c. il servizio dell’UFG competente per  per procedure internazionali in materia l’assistenza giudiziaria inter- di assistenza giudiziaria e di estradinazionale: zione;
+b. le autorità amministrative federali e  per l’espletamento di procedimenti cantonali che pronunciano decisioni  penali; penali basate sul diritto federale:
+
+c. il servizio dell’UFG competente per  per procedure internazionali in materia l’assistenza giudiziaria inter- di assistenza giudiziaria e di estradinazionale: zione;
 
 | d. | le autorità tutorie cantonali e | per la pronuncia e la revoca di misure |
 |---|---|---|
@@ -457,7 +452,7 @@ la privazione della libertà personale  privazione della libertà a fini assiste
 | g. | le autorità federali e cantonali com- | per l’espletamento di procedure di |
 | petenti in materia di grazia: | grazia; |
 
-- h.[^art_22-6] …
+h.[^art_22-6] …
 
 | i. | il servizio federale competente per | per la valutazione dei rischi rappresen- |
 |---|---|---|
@@ -467,7 +462,7 @@ la privazione della libertà personale  privazione della libertà a fini assiste
 
 degne di protezione giusta l’articolo 22 capoverso 1 LMSI;
 
-- j.[^art_22-7] l’Autorità federale di sorveglianza per la concessione o la revoca delle dei revisori: abilitazioni di revisori e periti revisori nonché per l’irrogazione di misure nei confronti delle persone fisiche attive per conto di imprese di revisione sotto sorveglianza statale.
+j.[^art_22-7] l’Autorità federale di sorveglianza per la concessione o la revoca delle dei revisori: abilitazioni di revisori e periti revisori nonché per l’irrogazione di misure nei confronti delle persone fisiche attive per conto di imprese di revisione sotto sorveglianza statale.
 
 <sup>1bis</sup> L’autorità cantonale secondo l’articolo 316 capoverso 1<sup>bis</sup> del Codice civile[^art_22-8] può richiedere, sotto forma di un estratto di VOSTRA, i dati concernenti sentenze di cui all’articolo 366 capoversi 1, 2, 3 lettere a, b e d e 3<sup>bis</sup> CP e procedimenti penali pendenti ai fini della verifica dell’idoneità dei futuri genitori adottivi secondo l’articolo 5 capoverso 6 dell’ordinanza del 29 giugno 2011[^art_22-9] sull’adozione.[^art_22-10]
 
@@ -537,14 +532,10 @@ Per il trasferimento dei dati riguardanti le espulsioni nel sistema centrale d�
 - 4. fattispecie e forma di perpetrazione (n. 4.8);
 - 5. tipo e durata della pena principale nonché forma dell’esecuzione (senza condizionale, con la condizionale parziale, con la condizionale) (n. 4.11);
 - 6. in caso di pena pecuniaria: numero di aliquote giornaliere nonché ammontare e valuta della singola aliquota giornaliera (n. 4.12);
-
-<sup>7.</sup> in caso di pena con la sospensione condizionale parziale: durata complessiva nonché durata della parte della pena con la condizionale (n. 4.13);
-
-<sup>8.</sup> ammontare e valuta delle multe, pene detentive sostitutive (n. 4.14);
-
-<sup>9.</sup> durata del periodo di prova (n. 4.15);
-
-<sup>10.</sup> tipo di misura (n. 4.16);
+- 7. in caso di pena con la sospensione condizionale parziale: durata complessiva nonché durata della parte della pena con la condizionale (n. 4.13);
+- 8. ammontare e valuta delle multe, pene detentive sostitutive (n. 4.14);
+- 9. durata del periodo di prova (n. 4.15);
+- 10. tipo di misura (n. 4.16);
 
 11.[^art_25-3] in caso di interdizione di esercitare un’attività e di divieto di avere contatti e di accedere ad aree determinate: contenuto secondo il dispositivo della sentenza, senza menzione del nominativo della persona con cui è vietato il contatto, data d’inizio, durata secondo il dispositivo della sentenza, informazioni sulla sospensione dell’interdizione o del divieto (data di inizio e di fine dell’esecuzione), data di un eventuale nuovo inizio della decorrenza del termine e data prevista di fine dell’interdizione o del divieto (n. 4.17);
 
@@ -580,9 +571,9 @@ Per il trasferimento dei dati riguardanti le espulsioni nel sistema centrale d�
 
 <sup>26.</sup> esecuzione successiva della pena con la condizionale (n. 5.14);
 
-<sup>27.</sup> grazia e amnistia (n. 5.15); 28.[^art_25-5]  in caso di interdizione di esercitare un’attività e di divieto di avere contatti e di accedere ad aree determinate: dati di cui al numero 11, informazioni sull’interdizione o sul divieto cui si riferisce la decisione ulteriore, nuovo contenuto secondo il dispositivo della decisione, senza menzione del nominativo della persona con cui è vietato il contatto, informazioni sulla nuova durata, data di passaggio in giudicato della modifica, data di sospensione dell’interdizione o del divieto, informazioni sulle misure di accompagnamento (n. 5.16);
+<sup>27.</sup> grazia e amnistia (n. 5.15);
 
-- 29.[^art_25-6]  in caso di espulsione, i seguenti dati relativi all’esecuzione rilevati successivamente: la data di partenza effettiva o, se tale data non è conosciuta, la data di partenza stabilita dall’autorità d’esecuzione nonché il motivo della partenza: rinvio coatto, estradizione, trasferimento ai fini dell’esecuzione della sanzione all’estero, partenza volontaria (n. 5.17).
+28.[^art_25-5]  in caso di interdizione di esercitare un’attività e di divieto di avere contatti e di accedere ad aree determinate: dati di cui al numero 11, informazioni sull’interdizione o sul divieto cui si riferisce la decisione ulteriore, nuovo contenuto secondo il dispositivo della decisione, senza menzione del nominativo della persona con cui è vietato il contatto, informazioni sulla nuova durata, data di passaggio in giudicato della modifica, data di sospensione dell’interdizione o del divieto, informazioni sulle misure di accompagnamento (n. 5.16); 29.[^art_25-6]  in caso di espulsione, i seguenti dati relativi all’esecuzione rilevati successivamente: la data di partenza effettiva o, se tale data non è conosciuta, la data di partenza stabilita dall’autorità d’esecuzione nonché il motivo della partenza: rinvio coatto, estradizione, trasferimento ai fini dell’esecuzione della sanzione all’estero, partenza volontaria (n. 5.17).
 
 <sup>3</sup> Se il casellario giudiziale non contiene alcuna sentenza o nessuna sentenza che secondo l’articolo 371 CP andrebbe riportata nell’estratto rilasciato a privati, su quest’ultimo figura la menzione: non figura nel casellario giudiziale.
 
@@ -740,7 +731,7 @@ Emolumenti per estratti per privati ed estratti specifici per privati[^art_30-1]
 
 [^art_30-1]: Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461). 
 [^art_30-2]: Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461). 
-[^art_30-3]: RS 172.041.1
+[^art_30-3]: RS 172.041.1 
 
 ### Art. 31 Ripartizione dei costi tra Confederazione e Cantoni <a id="art-31"></a>
 
@@ -1057,7 +1048,7 @@ di dati
 | di | giustizia di polizia | esercito | della | attività | della | della | della | all’esecu- | strative | di | di sicu- | tente in | tente in |
 | giustizia  penale | (AFC 1) Confedera- informati- migrazio- | migrazio- migrazio- zione del | federali che giustizia rezza | materia di materia di |
 
-ne106
+ne105
 
 | zione | ve della | ne | ne | servizio | pronun- | (SFS) e | grazia | amnistia |
 |---|---|---|---|---|---|---|---|---|
@@ -1119,7 +1110,7 @@ di dati
 | di | giustizia di polizia | esercito | della | attività | della | della | della | all’esecu- | strative | di | di sicu- | tente in | tente in |
 | giustizia  penale | (AFC 1) Confedera- informati- migrazio- | migrazio- migrazio- zione del | federali che giustizia rezza | materia di materia di |
 
-ne106
+ne105
 
 | zione | ve della | ne | ne | servizio | pronun- | (SFS) e | grazia | amnistia |
 |---|---|---|---|---|---|---|---|---|
@@ -1165,7 +1156,7 @@ di dati
 | di | giustizia di polizia | esercito | della | attività | della | della | della | all’esecu- | strative | di | di sicu- | tente in | tente in |
 | giustizia  penale | (AFC 1) Confedera- informati- migrazio- | migrazio- migrazio- zione del | federali che giustizia rezza | materia di materia di |
 
-ne106
+ne105
 
 | zione | ve della | ne | ne | servizio | pronun- | (SFS) e | grazia | amnistia |
 |---|---|---|---|---|---|---|---|---|
@@ -1220,7 +1211,7 @@ di dati
 | di | giustizia di polizia | esercito | della | attività | della | della | della | all’esecu- | strative | di | di sicu- | tente in | tente in |
 | giustizia  penale | (AFC 1) Confedera- informati- migrazio- | migrazio- migrazio- zione del | federali che giustizia rezza | materia di materia di |
 
-ne106
+ne105
 
 | zione | ve della | ne | ne | servizio | pronun- | (SFS) e | grazia | amnistia |
 |---|---|---|---|---|---|---|---|---|
@@ -1271,7 +1262,7 @@ di dati
 | di | giustizia di polizia | esercito | della | attività | della | della | della | all’esecu- | strative | di | di sicu- | tente in | tente in |
 | giustizia  penale | (AFC 1) Confedera- informati- migrazio- | migrazio- migrazio- zione del | federali che giustizia rezza | materia di materia di |
 
-ne106
+ne105
 
 | zione | ve della | ne | ne | servizio | pronun- | (SFS) e | grazia | amnistia |
 |---|---|---|---|---|---|---|---|---|
@@ -1319,7 +1310,7 @@ di dati
 | di | giustizia di polizia | esercito | della | attività | della | della | della | all’esecu- | strative | di | di sicu- | tente in | tente in |
 | giustizia  penale | (AFC 1) Confedera- informati- migrazio- | migrazio- migrazio- zione del | federali che giustizia rezza | materia di materia di |
 
-ne106
+ne105
 
 | zione | ve della | ne | ne | servizio | pronun- | (SFS) e | grazia | amnistia |
 |---|---|---|---|---|---|---|---|---|
@@ -1370,7 +1361,7 @@ di dati
 | di | giustizia di polizia | esercito | della | attività | della | della | della | all’esecu- | strative | di | di sicu- | tente in | tente in |
 | giustizia  penale | (AFC 1) Confedera- informati- migrazio- | migrazio- migrazio- zione del | federali che giustizia rezza | materia di materia di |
 
-ne106
+ne105
 
 | zione | ve della | ne | ne | servizio | pronun- | (SFS) e | grazia | amnistia |
 |---|---|---|---|---|---|---|---|---|
@@ -1408,7 +1399,7 @@ di dati
 | di | giustizia di polizia | esercito | della | attività | della | della | della | all’esecu- | strative | di | di sicu- | tente in | tente in |
 | giustizia  penale | (AFC 1) Confedera- informati- migrazio- | migrazio- migrazio- zione del | federali che giustizia rezza | materia di materia di |
 
-ne106
+ne105
 
 | zione | ve della | ne | ne | servizio | pronun- | (SFS) e | grazia | amnistia |
 |---|---|---|---|---|---|---|---|---|
@@ -1450,7 +1441,7 @@ di dati
 | di | giustizia di polizia | esercito | della | attività | della | della | della | all’esecu- | strative | di | di sicu- | tente in | tente in |
 | giustizia  penale | (AFC 1) Confedera- informati- migrazio- | migrazio- migrazio- zione del | federali che giustizia rezza | materia di materia di |
 
-ne106
+ne105
 
 | zione | ve della | ne | ne | servizio | pronun- | (SFS) e | grazia | amnistia |
 |---|---|---|---|---|---|---|---|---|
@@ -1483,7 +1474,7 @@ di dati
 | di | giustizia di polizia | esercito | della | attività | della | della | della | all’esecu- | strative | di | di sicu- | tente in | tente in |
 | giustizia  penale | (AFC 1) Confedera- informati- migrazio- | migrazio- migrazio- zione del | federali che giustizia rezza | materia di materia di |
 
-ne106
+ne105
 
 | zione | ve della | ne | ne | servizio | pronun- | (SFS) e | grazia | amnistia |
 |---|---|---|---|---|---|---|---|---|
@@ -1522,7 +1513,7 @@ di dati
 | di | giustizia di polizia | esercito | della | attività | della | della | della | all’esecu- | strative | di | di sicu- | tente in | tente in |
 | giustizia  penale | (AFC 1) Confedera- informati- migrazio- | migrazio- migrazio- zione del | federali che giustizia rezza | materia di materia di |
 
-ne106
+ne105
 
 | zione | ve della | ne | ne | servizio | pronun- | (SFS) e | grazia | amnistia |
 |---|---|---|---|---|---|---|---|---|
@@ -1572,7 +1563,7 @@ di dati
 | di | giustizia di polizia | esercito | della | attività | della | della | della | all’esecu- | strative | di | di sicu- | tente in | tente in |
 | giustizia  penale | (AFC 1) Confedera- informati- migrazio- | migrazio- migrazio- zione del | federali che giustizia rezza | materia di materia di |
 
-ne106
+ne105
 
 | zione | ve della | ne | ne | servizio | pronun- | (SFS) e | grazia | amnistia |
 |---|---|---|---|---|---|---|---|---|
@@ -1635,7 +1626,7 @@ di dati
 | di | giustizia di polizia | esercito | della | attività | della | della | della | all’esecu- | strative | di | di sicu- | tente in | tente in |
 | giustizia  penale | (AFC 1) Confedera- informati- migrazio- | migrazio- migrazio- zione del | federali che giustizia rezza | materia di materia di |
 
-ne106
+ne105
 
 | zione | ve della | ne | ne | servizio | pronun- | (SFS) e | grazia | amnistia |
 |---|---|---|---|---|---|---|---|---|
@@ -1692,7 +1683,7 @@ di dati
 | di | giustizia di polizia | esercito | della | attività | della | della | della | all’esecu- | strative | di | di sicu- | tente in | tente in |
 | giustizia  penale | (AFC 1) Confedera- informati- migrazio- | migrazio- migrazio- zione del | federali che giustizia rezza | materia di materia di |
 
-ne106
+ne105
 
 | zione | ve della | ne | ne | servizio | pronun- | (SFS) e | grazia | amnistia |
 |---|---|---|---|---|---|---|---|---|
@@ -1720,7 +1711,7 @@ di dati
 | di | giustizia di polizia | esercito | della | attività | della | della | della | all’esecu- | strative | di | di sicu- | tente in | tente in |
 | giustizia  penale | (AFC 1) Confedera- informati- migrazio- | migrazio- migrazio- zione del | federali che giustizia rezza | materia di materia di |
 
-ne106
+ne105
 
 | zione | ve della | ne | ne | servizio | pronun- | (SFS) e | grazia | amnistia |
 |---|---|---|---|---|---|---|---|---|
@@ -1767,7 +1758,7 @@ di dati
 | di | giustizia di polizia | esercito | della | attività | della | della | della | all’esecu- | strative | di | di sicu- | tente in | tente in |
 | giustizia  penale | (AFC 1) Confedera- informati- migrazio- | migrazio- migrazio- zione del | federali che giustizia rezza | materia di materia di |
 
-ne106
+ne105
 
 | zione | ve della | ne | ne | servizio | pronun- | (SFS) e | grazia | amnistia |
 |---|---|---|---|---|---|---|---|---|
@@ -1795,7 +1786,7 @@ richiedente e data della richiesta
 | Autorità | E | E | – E | – – | E | E | – – | – – | – – | – |
 |---|---|---|---|---|---|---|---|---|---|---|
 
-straniera richiesta Allegato 3<sup>107</sup> (art. 8 cpv. 3 e 10 cpv. 2)
+straniera richiesta Allegato 3<sup>106</sup> (art. 8 cpv. 3 e 10 cpv. 2)
 
 ## Diritto di trattamento dei dati del casellario giudiziale da parte di autorità cantonali
 
@@ -1806,7 +1797,7 @@ Con accesso diretto (on line) <sup>Previa richiesta scritta</sup>
 | Nome del campo di dati | Servizi di | Autorità della Autorità | Polizia degli Autorità | Uffici della | Autorità | Autorità | Autorità |
 |---|---|---|---|---|---|---|---|
 
-tutorie<sup>108</sup><sup>e</sup>
+tutorie<sup>107</sup><sup>e</sup>
 
 | coordina- | giustizia | preposte | stranieri | competenti | circolazione | competenti | competenti in |
 |---|---|---|---|---|---|---|---|
@@ -1815,9 +1806,9 @@ tutorie<sup>108</sup><sup>e</sup>
 | livello | materia di | libertà per- | sicurezza |
 | cantonale | adozione | sonale a fini | relativi alle |
 | assistenzia- | persone |
-| li109 | secondo la |
+| li108 | secondo la |
 
-LMSI<sup>110</sup>
+LMSI<sup>109</sup>
 
 1\. Dati personali
 
@@ -1826,13 +1817,13 @@ LMSI<sup>110</sup>
 
 sistematico progressivo)
 
-<sup>107</sup> Nuovo testo giusta il n. II dell’O del 14 dic. 2007 (RU 2008 51). Aggiornato dal n. II 2 dell’all. all’O del 29 giu. 2011 sull’adozione (RU 2011 3637), dal n. II cpv. 3 dell’O del 19 nov. 2014 (RU 2014 4461) e dal n. I 10 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+<sup>106</sup> Nuovo testo giusta il n. II dell’O del 14 dic. 2007 (RU 2008 51). Aggiornato dal n. II 2 dell’all. all’O del 29 giu. 2011 sull’adozione (RU 2011 3637), dal n. II cpv. 3 dell’O del 19 nov. 2014 (RU 2014 4461) e dal n. I 10 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 
-<sup>108</sup> Dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013: autorità di protezione degli adulti e dei minori.
+<sup>107</sup> Dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013: autorità di protezione degli adulti e dei minori.
 
-<sup>109</sup> Colonna priva d’oggetto dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013.
+<sup>108</sup> Colonna priva d’oggetto dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013.
 
-<sup>110</sup> RS 120
+<sup>109</sup> RS 120
 
 48 VOSTRA. O
 
@@ -2198,4 +2189,4 @@ della richiesta
 | Autorità straniera richiesta E | E | E | E | – – | – – | – – | – |
 |---|---|---|---|---|---|---|---|
 
-<sup>106</sup> La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo. 
+<sup>105</sup> La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo. 
