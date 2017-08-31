@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -21,8 +21,7 @@
 | [120.72](120.72%20Ordinanza%20sui%20Servizi%20di%20sicurezza%20di%20competenza%20federale%20%28OSF%29.md) | Ordinanza del 27 giugno 2001 sui Servizi di sicurezza di competenza federale (OSF) | OSF | 2001-08-01 | 2017-09-01 ([RU 2017 4151](https://fedlex.data.admin.ch/eli/oc/2017/495)) |
 | [121](121%20Legge%20federale%20sulle%20attivit%C3%A0%20informative%20%28LAIn%29.md) | Legge federale del 25 settembre 2015 sulle attività informative (LAIn) | LAIn | 2017-09-01 | 2017-09-01 ([RU 2017 4095](https://fedlex.data.admin.ch/eli/oc/2017/494)) |
 | [121.1](121.1%20Ordinanza%20sulle%20attivit%C3%A0%20informative%20%28OAIn%29.md) | Ordinanza del 16 agosto 2017 sulle attività informative (OAIn) |  | 2017-09-01 | 2017-09-01 ([RU 2017 4151](https://fedlex.data.admin.ch/eli/oc/2017/495)) |
-| [121.2](121.2%20Ordinanza%20sui%20sistemi%20d%27informazione%20del%20Servizio%20delle%20attivit%C3%A0%20informative%E2%80%A6%20%28OSI-SIC%29.md) | Ordinanza dell' 8 ottobre 2014 sui sistemi d'informazione del Servizio delle attività informative della Confederazione (OSI-SIC) | OSI-SIC | 2014-11-01 | 2014-11-01 ([RU 2014 3231](https://fedlex.data.admin.ch/eli/oc/2014/554)) |
-| [121.22](121.22%20Ordinanza%20del%20DDPS%20concernente%20i%20campi%20di%20dati%20e%20i%20diritti%20d%27accesso%20dei%20sistemi%20d%27informazione%20ISAS%E2%80%A6.md) | Ordinanza del DDPS del 27 luglio 2015 concernente i campi di dati e i diritti d'accesso dei sistemi d'informazione ISAS e ISIS |  | 2015-09-01 | 2015-09-01 ([RU 2015 2685](https://fedlex.data.admin.ch/eli/oc/2015/504)) |
+| [121.2](121.2%20Ordinanza%20sui%20sistemi%20d%27informazione%20e%20di%20memorizzazione%20del%20Servizio%20delle%20attivit%C3%A0%E2%80%A6%20%28OSIME-SIC%29.md) | Ordinanza del 16 agosto 2017 sui sistemi d'informazione e di memorizzazione del Servizio delle attività informative della Confederazione (OSIME-SIC) | OSIME-SIC | 2017-09-01 | 2017-09-01 ([RU 2017 4193](https://fedlex.data.admin.ch/eli/oc/2017/496)) |
 | [122](122%20Legge%20federale%20che%20vieta%20i%20gruppi%20%C2%ABAl-Qa%C3%AFda%C2%BB%20e%20%C2%ABStato%20islamico%C2%BB%20nonch%C3%A9%20le%20organizzazioni%20associate.md) | Legge federale del 12 dicembre 2014 che vieta i gruppi «Al-Qaïda» e «Stato islamico» nonché le organizzazioni associate |  | 2015-01-01 | 2015-01-01 ([RU 2014 4565](https://fedlex.data.admin.ch/eli/oc/2014/764)) |
 | [124](124%20Ordinanza%20sull%27impiego%20da%20parte%20di%20autorit%C3%A0%20federali%20di%20imprese%20di%20sicurezza%20private%E2%80%A6.md) | Ordinanza del 24 giugno 2015 sull'impiego da parte di autorità federali di imprese di sicurezza private per l'esecuzione di compiti di protezione (Ordinanza sull'impiego di imprese di sicurezza, OIIS) | OIIS | 2015-09-01 | 2015-10-20 ([RU 2015 3975](https://fedlex.data.admin.ch/eli/oc/2015/668)) |
 | [125](125%20Ordinanza%20concernente%20il%20porto%20di%20uniformi%20straniere%20in%20Svizzera%20e%20dell%27uniforme%20militare%20svizzera%E2%80%A6.md) | Ordinanza del 4 novembre 1970 concernente il porto di uniformi straniere in Svizzera e dell'uniforme militare svizzera all'estero |  | 1971-01-01 | 2001-10-01 ([RU 2001 2323](https://fedlex.data.admin.ch/eli/oc/2001/338)) |
