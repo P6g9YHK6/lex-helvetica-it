@@ -3,8 +3,8 @@ sr: "361"
 title: "Legge federale del 13 giugno 2008 sui sistemi d'informazione di polizia della Confederazione (LSIP)"
 short: "LSIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20161001/it"
-version_date: "2016-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20170901/it"
+version_date: "2017-09-01"
 type: "Legge federale"
 adopted: "2008-06-13"
 in_force_since: "2008-12-05"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LSIP)
 
-del 13 giugno 2008 (Stato 1° ottobre 2016)
+del 13 giugno 2008 (Stato 1° settembre 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -298,7 +298,8 @@ d<sup>bis</sup>.[^art_15-8] confrontare in modo sistematico i dati del sistema d
 - g. la Direzione generale delle dogane, per l’adempimento dei compiti secondo il capoverso 1 lettere a e g;
 - h. le autorità della giustizia militare, per l’adempimento dei compiti secondo il capoverso 1 lettera a;
 - i. le autorità cantonali di polizia, per l’adempimento dei compiti secondo il capoverso 1;
-- j. le altre autorità civili cantonali designate mediante ordinanza dal Consiglio federale, per l’adempimento dei compiti secondo il capoverso 1 lettere b, c, e, f, g ed i.
+- j. le altre autorità civili cantonali designate mediante ordinanza dal Consiglio federale, per l’adempimento dei compiti secondo il capoverso 1 lettere b, c, e, f, g ed i;
+- k.[^art_15-15] il SIC, per l’adempimento dei compiti secondo il capoverso 1 lettera j.
 
 <sup>4</sup> Nell’adempimento dei loro compiti, le autorità seguenti possono consultare i dati del sistema informatizzato mediante procedura di richiamo:
 
@@ -309,8 +310,8 @@ d<sup>bis</sup>.[^art_15-8] confrontare in modo sistematico i dati del sistema d
 - e. gli uffici della circolazione stradale, per quanto concerne i veicoli;
 - f. l’autorità incaricata di effettuare i controlli di sicurezza conformemente all’articolo 21 capoverso 1 LMSI;
 - g. la Segreteria di Stato dell’economia e le autorità cantonali e comunali competenti nel settore della migrazione e del mercato del lavoro, per verificare se uno straniero è iscritto nel sistema d’informazione;
-- h. le autorità di rilascio di cui all’articolo 4 della legge del 22 giugno 2001[^art_15-15] sui documenti d’identità, per accertare se esistono eventuali motivi per rifiutare il rilascio di documenti d’identità;
-- i.[^art_15-16] il SIC, per la ricerca del luogo di dimora di persone e per la ricerca di veicoli conformemente alla LMSI;
+- h. le autorità di rilascio di cui all’articolo 4 della legge del 22 giugno 2001[^art_15-16] sui documenti d’identità, per accertare se esistono eventuali motivi per rifiutare il rilascio di documenti d’identità;
+- i.[^art_15-17] il SIC, per la ricerca del luogo di dimora di persone e per la ricerca di veicoli secondo la legge federale del 25 settembre 2015[^art_15-18] sulle attività informative (LAIn);
 - j. le altre autorità giudiziarie e amministrative designate mediante ordinanza dal Consiglio federale.
 
 <sup>5</sup> Il sistema di ricerca informatizzato di persone e oggetti può essere collegato con altri sistemi d’informazione per consentire agli utenti menzionati al capoverso 4 di consultare gli altri sistemi d’informazione con un’unica interrogazione, sempre che essi dispongano dei necessari diritti d’accesso.
@@ -329,15 +330,18 @@ d<sup>bis</sup>.[^art_15-8] confrontare in modo sistematico i dati del sistema d
 [^art_15-12]: RS 0.211.230.02 
 [^art_15-13]: RS 351.1 
 [^art_15-14]: Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195). 
-[^art_15-15]: RS 143.1 
-[^art_15-16]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). 
+[^art_15-15]: Introdotta dal n. II 7 dell’all. alla LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885). 
+[^art_15-16]: RS 143.1 
+[^art_15-17]: Nuovo testo giusta il n. II 7 dell’all. alla LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885). 
+[^art_15-18]: RS 121 
 
 ### Art. 16 Parte nazionale del Sistema d’informazione Schengen <a id="art-16"></a>
 
 <sup>1</sup> Fedpol gestisce la parte nazionale del Sistema d’informazione Schengen (N-SIS), avvalendosi della collaborazione di altre autorità federali e cantonali. Il N-SIS è un sistema informatizzato di elaborazione dei dati per memorizzare segnalazioni inter-nazionali.
 
-<sup>2</sup> Il N-SIS serve a sostenere gli uffici federali e cantonali nell’adempimento dei compiti seguenti: a. arrestare una persona o, se ciò non è possibile, individuarne il luogo di dimora per un’inchiesta penale, eseguire una pena oppure una misura o procedere all’estradizione;
+<sup>2</sup> Il N-SIS serve a sostenere gli uffici federali e cantonali nell’adempimento dei compiti seguenti:
 
+- a. arrestare una persona o, se ciò non è possibile, individuarne il luogo di dimora per un’inchiesta penale, eseguire una pena oppure una misura o procedere all’estradizione;
 - b.[^art_16-1] ordinare e controllare i divieti d’entrata nei confronti di persone che non sono cittadini di uno Stato vincolato da un accordo di associazione alla normativa di Schengen[^art_16-2];
 - c. individuare il luogo di dimora di persone scomparse;
 - d.[^art_16-3] trattenere e prendere in custodia una persona per garantirne l’incolumità, per applicarle una misura di protezione dei minori o degli adulti, per ricoverarla a scopo di assistenza o per prevenire minacce;
@@ -365,7 +369,7 @@ d<sup>bis</sup>.[^art_15-8] confrontare in modo sistematico i dati del sistema d
 <sup>5</sup> I seguenti uffici possono accedere, per mezzo di una procedura di richiamo, ai dati che figurano nel N-SIS per svolgere i compiti di cui al capoverso 2:
 
 - a.[^art_16-7] fedpol, il SIC, il Ministero pubblico della Confederazione, l’Ufficio federale di giustizia, le autorità di polizia e di perseguimento penale dei Cantoni non-ché le autorità doganali e di confine;
-- b. la SEM,  le rappresentanze diplomatiche svizzere all’estero nonché le autorità cantonali e comunali competenti nel settore della migrazione, nella misura in cui necessitano di tali dati per controllare le segnalazioni di cui al capoverso 2 lettera b;
+- b. la SEM, le rappresentanze diplomatiche svizzere all’estero nonché le autorità cantonali e comunali competenti nel settore della migrazione, nella misura in cui necessitano di tali dati per controllare le segnalazioni di cui al capoverso 2 lettera b;
 
 b<sup>bis</sup>.[^art_16-8] la SEM, in relazione all’adempimento dei compiti di cui al capoverso 2 lettera i;
 
@@ -388,7 +392,7 @@ b<sup>bis</sup>.[^art_16-8] la SEM, in relazione all’adempimento dei compiti d
 - 3. la comunicazione a posteriori non richiede mezzi sproporzionati;
 - g. la responsabilità degli organi federali e cantonali in materia di protezione dei dati.
 
-<sup>9</sup> Per quanto attiene ai diritti di cui al capoverso 8 lettere e ed f, sono fatti salvi l’articolo 18 LMSI[^art_16-10] e l’articolo 8 della presente legge.
+<sup>9</sup> Per quanto attiene ai diritti di cui al capoverso 8 lettere e ed f, sono fatti salvi l’articolo 8 della presente legge e gli articoli 63–66 LAIn[^art_16-10].[^art_16-11]
 
 [^art_16-1]: Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195). 
 [^art_16-2]: Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.362.31); Acc. del 28 apr. 2005 tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea (RS 0.362.33); Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.362.32); Prot. del 28 feb. 2008 tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.362.311). 
@@ -399,7 +403,8 @@ b<sup>bis</sup>.[^art_16-8] la SEM, in relazione all’adempimento dei compiti d
 [^art_16-7]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). 
 [^art_16-8]: Introdotta dal n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195). 
 [^art_16-9]: RS 142.51 
-[^art_16-10]: RS 120 
+[^art_16-10]: RS 121 
+[^art_16-11]: Nuovo testo giusta il n. II 7 dell’all. alla LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885). 
 
 ### Art. 17 Registro nazionale di polizia <a id="art-17"></a>
 
@@ -495,14 +500,14 @@ Il coordinamento tra la presente legge e le disposizioni di altri atti normativi
 
 ## Modifica del diritto vigente
 
-Le leggi federali qui appresso sono modificate come segue: Allegato 2 (art. 21)
+Allegato 2 (art. 21)
 
 …[^modifica_del_diritto_vigente-1]
 
 [^modifica_del_diritto_vigente-1]: Le disp. di coordinamento possono essere consultate alla RU 2008 4989. 
 
-Data dell’entrata in vigore: 5 dicembre 200855
+Data dell’entrata in vigore: 5 dicembre 200858
 
-<sup>55</sup> DCF del 15 ott. 2008. 
+<sup>58</sup> DCF del 15 ott. 2008. 
 
-<sup>56</sup> Le mod. possono essere consultate alla RU 2008 4989. 
+<sup>59</sup> Le mod. possono essere consultate alla RU 2008 4989. 
