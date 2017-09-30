@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Atti
 
@@ -26,7 +26,6 @@
 | [916.443.106](916.443.106%20Ordinanza%20del%20DFI%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%E2%80%A6%20%28OITE-PT-DFI%29.md) | Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI) | OITE-PT-DFI | 2016-01-01 | 2017-08-18 ([RU 2017 4039](https://fedlex.data.admin.ch/eli/oc/2017/477)) |
 | [916.443.107](916.443.107%20Ordinanza%20delll%27USAV%20che%20istituisce%20provvedimenti%20per%20prevenire%20l%27introduzione%20della%20peste%20suina%E2%80%A6.md) | Ordinanza delll'USAV del 21 ottobre 2014 che istituisce provvedimenti per prevenire l'introduzione della peste suina africana da taluni Stati membri dell'Unione europea |  | 2014-10-22 | 2017-09-08 ([RU 2017 4817](https://fedlex.data.admin.ch/eli/oc/2017/515)) |
 | [916.443.108](916.443.108%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20prevenire%20l%27introduzione%20della%20peste%20suina%E2%80%A6.md) | Ordinanza dell'USAV dell' 8 luglio 2014 che istituisce provvedimenti per prevenire l'introduzione della peste suina classica da taluni Stati membri dell'Unione europea |  | 2014-07-09 | 2014-07-09 ([RU 2014 2259](https://fedlex.data.admin.ch/eli/oc/2014/377)) |
-| [916.443.109](916.443.109%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20prevenire%20l%27introduzione%20della%20peste%20suina%E2%80%A6.md) | Ordinanza dell'USAV del 3 luglio 2017 che istituisce provvedimenti per prevenire l'introduzione della peste suina africana dalla Repubblica Ceca |  | 2017-07-05 | 2017-07-05 ([RU 2017 3673](https://fedlex.data.admin.ch/eli/oc/2017/416)) |
 | [916.443.11](916.443.11%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20e%20prodotti%E2%80%A6%20%28OITE-UE%29.md) | Ordinanza del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Stati membri dell'UE, Islanda e Norvegia nonché Irlanda del Nord (OITE-UE) | OITE-UE | 2016-01-01 | 2017-04-01 ([RU 2017 1671](https://fedlex.data.admin.ch/eli/oc/2017/173)) |
 | [916.443.111](916.443.111%20Ordinanza%20del%20DFI%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%E2%80%A6%20%28OITE-UE-DFI%29.md) | Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Stati membri dell'UE, Islanda e Norvegia nonché Irlanda del Nord (OITE-UE-DFI) | OITE-UE-DFI | 2016-01-01 | 2016-08-27 ([RU 2016 2987](https://fedlex.data.admin.ch/eli/oc/2016/501)) |
 | [916.443.112](916.443.112%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20l%27introduzione%20della%20dermatite%20nodulare%E2%80%A6.md) | Ordinanza dell'USAV del 10 aprile 2017 che istituisce provvedimenti per evitare l'introduzione della dermatite nodulare contagiosa (Lumpy skin disease) da taluni Stati membri dell'Unione europea |  | 2017-04-12 | 2017-07-07 ([RU 2017 3677](https://fedlex.data.admin.ch/eli/oc/2017/417)) |
