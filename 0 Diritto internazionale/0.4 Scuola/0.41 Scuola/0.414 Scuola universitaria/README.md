@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -18,6 +18,7 @@
 | [0.414.8](0.414.8%20Convenzione%20n.%20165%20sul%20riconoscimento%20delle%20qualifiche%20relative%20all%27insegnamento%20superiore%20nella%E2%80%A6%20%281997%29.md) | Convenzione n. 165 dell' 11 aprile 1997 sul riconoscimento delle qualifiche relative all'insegnamento superiore nella regione europea |  | 1999-02-01 | 2013-06-03 ([RU 2013 2081](https://fedlex.data.admin.ch/eli/oc/2013/436)) |
 | [0.414.91](0.414.91%20Accordo%20con%20la%20Comunit%C3%A0%20economica%20europea%20che%20stabilisce%20una%20cooperazione%20in%20materia%E2%80%A6%20%28con%20All.%29.md) | Accordo del 9 ottobre 1991 tra la Confederazione Svizzera e la Comunità economica europea che stabilisce una cooperazione in materia di educazione e formazione nell'ambito del programma ERASMUS (con All.) |  | 1991-11-01 | 1991-11-01 ([RU 1992 924](https://fedlex.data.admin.ch/eli/oc/1992/924_924_924)) |
 | [0.414.93](0.414.93%20Accordo%20di%20cooperazione%20con%20l%27Istituto%20universitario%20europeo%20%281991%29.md) | Accordo di cooperazione del 19 settembre 1991 tra la Confederazione Svizzera e l'Istituto universitario europeo |  | 1991-12-03 | 1991-12-03 ([RU 1992 1017](https://fedlex.data.admin.ch/eli/oc/1992/1017_1017_1017)) |
+| [0.414.931](0.414.931%20Accordo%20con%20l%27Istituto%20universitario%20europeo%20%28IUE%29%20relativo%20alla%20cattedra%20di%20studi%20svizzera%20%282017%29.md) | Accordo del 12 ottobre 2017 tra il Consiglio federale svizzero e l'Istituto universitario europeo (IUE) relativo alla cattedra di studi svizzera |  | 2017-10-12 | 2017-10-12 ([RU 2017 6005](https://fedlex.data.admin.ch/eli/oc/2017/658)) |
 | [0.414.991.361](0.414.991.361%20Accordo%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%28con%20Scambio%20di%20lettere%29.md) | Accordo del 20 giugno 1994 tra il Governo della Confederazione Svizzera e il Governo della Repubblica federale di Germania sul riconoscimento reciproco delle equivalenze nel settore universitario (con Scambio di lettere) |  | 1995-07-01 | 2005-01-14 ([RU 2005 1515](https://fedlex.data.admin.ch/eli/oc/2005/232)) |
 | [0.414.991.631](0.414.991.631%20Accordo%20con%20la%20Repubblica%20d%27Austria%20sul%20riconoscimento%20reciproco%20delle%E2%80%A6%20%28con%20Scambio%20di%20note%29.md) | Accordo del 10 novembre 1993 tra la Confederazione Svizzera e la Repubblica d'Austria sul riconoscimento reciproco delle equivalenze nel settore universitario (con Scambio di note) |  | 1994-10-01 | 1994-10-01 ([RU 1995 521](https://fedlex.data.admin.ch/eli/oc/1995/521_521_521)) |
 | [0.414.994.541](0.414.994.541%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Italiana%20sul%20reciproco%20riconoscimento%20delle%20equivalenze%E2%80%A6%20%282000%29.md) | Accordo del 7 dicembre 2000 tra il Consiglio Federale Svizzero ed il Governo della Repubblica Italiana sul reciproco riconoscimento delle equivalenze nel settore universitario (con allegati) |  | 2001-08-01 | 2017-04-11 ([RU 2017 3331](https://fedlex.data.admin.ch/eli/oc/2017/356)) |
