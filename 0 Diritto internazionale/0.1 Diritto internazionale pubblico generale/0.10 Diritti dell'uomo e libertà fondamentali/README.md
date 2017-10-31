@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
+![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
 
 ## Atti
 
@@ -18,6 +18,7 @@
 | [0.101.2](0.101.2%20Regolamento%20della%20Corte%20europea%20dei%20diritti%20dell%27uomo%20%281998%29.md) | Regolamento della Corte europea dei diritti dell'uomo del 4 novembre 1998 |  | 2006-07-01 | 2009-12-01 ([RU 2010 73](https://fedlex.data.admin.ch/eli/oc/2010/23)) |
 | [0.101.3](0.101.3%20Accordo%20europeo%20concernente%20le%20persone%20partecipanti%20alle%20procedure%20davanti%20alla%20Corte%20europea%E2%80%A6%20%281996%29.md) | Accordo europeo del 5 marzo 1996 concernente le persone partecipanti alle procedure davanti alla Corte europea dei diritti dell'uomo |  | 1999-01-01 | 2016-04-28 ([RU 2016 1319](https://fedlex.data.admin.ch/eli/oc/2016/261)) |
 | [0.102](0.102%20Carta%20europea%20dell%27autonomia%20locale%20%281985%29.md) | Carta europea dell'autonomia locale del 15 ottobre 1985 |  | 2005-06-01 | 2016-04-28 ([RU 2005 2391](https://fedlex.data.admin.ch/eli/oc/2005/411)) |
+| [0.102.1](0.102.1%20Protocollo%20addizionale%20alla%20Carta%20europea%20dell%27autonomia%20locale%20sul%20diritto%20di%20partecipare%20agli%E2%80%A6%20%282009%29.md) | Protocollo addizionale del 16 novembre 2009 alla Carta europea dell'autonomia locale sul diritto di partecipare agli affari delle collettività locali |  | 2017-11-01 | 2017-11-01 ([RU 2017 4843](https://fedlex.data.admin.ch/eli/oc/2017/521)) |
 | [0.103.1](0.103.1%20Patto%20internazionale%20relativo%20ai%20diritti%20economici%2C%20sociali%20e%20culturali%20%281966%29.md) | Patto internazionale del 16 dicembre 1966 relativo ai diritti economici, sociali e culturali |  | 1992-09-18 | 2015-03-13 ([RU 2015 989](https://fedlex.data.admin.ch/eli/oc/2015/184)) |
 | [0.103.2](0.103.2%20Patto%20internazionale%20relativo%20ai%20diritti%20civili%20e%20politici%20%281966%29.md) | Patto internazionale del 16 dicembre 1966 relativo ai diritti civili e politici |  | 1992-09-18 | 2017-03-27 ([RU 2017 2247](https://fedlex.data.admin.ch/eli/oc/2017/208)) |
 | [0.103.22](0.103.22%20Secondo%20protocollo%20facoltativo%20al%20Patto%20internazionale%20relativo%20ai%20diritti%20civili%20e%20politici%E2%80%A6%20%281989%29.md) | Secondo protocollo facoltativo al Patto internazionale relativo ai diritti civili e politici, volto ad abolire la pena di morte, del 15 dicembre 1989 |  | 1994-09-16 | 2016-12-30 ([RU 2017 109](https://fedlex.data.admin.ch/eli/oc/2017/30)) |
