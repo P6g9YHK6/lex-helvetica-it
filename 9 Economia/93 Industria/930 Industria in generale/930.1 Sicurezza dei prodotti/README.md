@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -16,3 +16,4 @@
 | [930.113](930.113%20Ordinanza%20sulla%20sicurezza%20dei%20recipienti%20semplici%20a%20pressione%20%28Ordinanza%20sui%20recipienti%20a%20pressione%E2%80%A6.md) | Ordinanza del 25 novembre 2015 sulla sicurezza dei recipienti semplici a pressione (Ordinanza sui recipienti a pressione, OSRP) | OSRP | 2016-04-20 | 2016-04-20 ([RU 2016 227](https://fedlex.data.admin.ch/eli/oc/2016/27)) |
 | [930.114](930.114%20Ordinanza%20sulla%20sicurezza%20delle%20attrezzature%20a%20pressione%20%28Ordinanza%20sulle%20attrezzature%20a%20pressione%E2%80%A6.md) | Ordinanza del 25 novembre 2015 sulla sicurezza delle attrezzature a pressione (Ordinanza sulle attrezzature a pressione, OSAP) | OSAP | 2016-07-19 | 2016-07-19 ([RU 2016 233](https://fedlex.data.admin.ch/eli/oc/2016/28)) |
 | [930.115](930.115%20Ordinanza%20sulla%20sicurezza%20dei%20dispositivi%20di%20protezione%20individuale%20%28Ordinanza%20sui%20DPI%2C%20ODPI%29.md) | Ordinanza del 25 ottobre 2017 sulla sicurezza dei dispositivi di protezione individuale (Ordinanza sui DPI, ODPI) | ODPI | 2017-11-06 | 2017-11-06 ([RU 2017 5859](https://fedlex.data.admin.ch/eli/oc/2017/635)) |
+| [930.116](930.116%20Ordinanza%20sulla%20sicurezza%20degli%20apparecchi%20a%20gas%20%28Ordinanza%20sugli%20apparecchi%20a%20gas%2C%20OAppG%29.md) | Ordinanza del 25 ottobre 2017 sulla sicurezza degli apparecchi a gas (Ordinanza sugli apparecchi a gas, OAppG) | OAppG | 2017-11-06 | 2017-11-06 ([RU 2017 5865](https://fedlex.data.admin.ch/eli/oc/2017/636)) |
