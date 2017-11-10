@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [916.40](916.40%20Legge%20sulle%20epizoozie%20%28LFE%29.md) | Legge del 1<sup>o</sup> luglio 1966 sulle epizoozie (LFE) | LFE | 1967-01-01 | 2017-05-01 ([RU 2017 249](https://fedlex.data.admin.ch/eli/oc/2017/62)) |
 | [916.401](916.401%20Ordinanza%20sulle%20epizoozie%20%28OFE%29.md) | Ordinanza del 27 giugno 1995 sulle epizoozie (OFE) | OFE | 1995-09-01 | 2017-05-01 ([RU 2017 339](https://fedlex.data.admin.ch/eli/oc/2017/64)) |
-| [916.401.348.2](916.401.348.2%20Ordinanza%20dell%27UFV%20concernente%20la%20vaccinazione%20contro%20la%20febbre%20catarrale%20ovina%20%28malattia%E2%80%A6%20%282010%29.md) | Ordinanza dell'UFV del 13 gennaio 2010 concernente la vaccinazione contro la febbre catarrale ovina (malattia della lingua blu) nel 2010 |  | 2010-02-01 | - |
 | [916.401.348.2](916.401.348.2%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20la%20diffusione%20della%20febbre%20catarrale%E2%80%A6.md) | Ordinanza dell'USAV del 10 novembre 2017 che istituisce provvedimenti per evitare la diffusione della febbre catarrale ovina |  | 2017-11-11 | 2017-11-11 ([RU 2017 5881](https://fedlex.data.admin.ch/eli/oc/2017/640)) |
 | [916.402](916.402%20Ordinanza%20concernente%20la%20formazione%2C%20il%20perfezionamento%20e%20l%27aggiornamento%20delle%20persone%20impiegate%E2%80%A6.md) | Ordinanza del 16 novembre 2011 concernente la formazione, il perfezionamento e l'aggiornamento delle persone impiegate nel settore veterinario pubblico |  | 2012-01-01 | 2012-06-01 ([RU 2012 2853](https://fedlex.data.admin.ch/eli/oc/2012/333)) |
 | [916.403.2](916.403.2%20Ordinanza%20sul%20sostegno%20al%20Servizio%20sanitario%20apicolo%20%28OSSA%29.md) | Ordinanza del 23 maggio 2012 sul sostegno al Servizio sanitario apicolo (OSSA) | OSSA | 2013-01-01 | 2013-01-01 ([RU 2012 3143](https://fedlex.data.admin.ch/eli/oc/2012/363)) |
