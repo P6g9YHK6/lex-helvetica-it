@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.814.01](0.814.01%20Convenzione%20quadro%20delle%20Nazioni%20Unite%20sui%20cambiamenti%20climatici%20%28con%20All.%29.md) | Convenzione quadro delle Nazioni Unite del 9 maggio 1992 sui cambiamenti climatici (con All.) |  | 1994-03-21 | 2017-07-19 ([RU 2017 3831](https://fedlex.data.admin.ch/eli/oc/2017/456)) |
 | [0.814.011](0.814.011%20Protocollo%20di%20Kyoto%20della%20Convenzione%20quadro%20delle%20Nazioni%20Unite%20sui%20cambiamenti%20climatici%20%28con%20all.%29.md) | Protocollo di Kyoto dell' 11 dicembre 1997 della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici (con all.) |  | 2005-02-16 | 2015-10-15 ([RU 2015 4293](https://fedlex.data.admin.ch/eli/oc/2015/725)) |
+| [0.814.011.268](0.814.011.268%20Accordo%20con%20l%27Unione%20europea%20sul%20collegamento%20dei%20rispettivi%20sistemi%20di%20scambio%20di%20quote%E2%80%A6%20%282017%29.md) | Accordo del 23 novembre 2017 tra la Confederazione Svizzera e l'Unione europea sul collegamento dei rispettivi sistemi di scambio di quote di emissioni di gas a effetto serra (con allegati) |  | 2017-11-23 | 2017-11-23 ([RU 2018 895](https://fedlex.data.admin.ch/eli/oc/2018/124)) |
 | [0.814.012](0.814.012%20Accordo%20di%20Parigi%20%28Accordo%20sul%20clima%29.md) | Accordo di Parigi del 12 dicembre 2015 (Accordo sul clima) |  | 2017-11-05 | 2017-11-05 ([RU 2017 5733](https://fedlex.data.admin.ch/eli/oc/2017/618)) |
 | [0.814.02](0.814.02%20Convenzione%20di%20Vienna%20per%20la%20protezione%20dello%20strato%20d%27ozono%20%28con%20All.%29.md) | Convenzione di Vienna del 22 marzo 1985 per la protezione dello strato d'ozono (con All.) |  | 1988-09-22 | 2012-02-29 ([RU 2012 1275](https://fedlex.data.admin.ch/eli/oc/2012/187)) |
 | [0.814.021](0.814.021%20Protocollo%20di%20Montreal%20sulle%20sostanze%20che%20impoveriscono%20lo%20strato%20di%20ozono%20%28con%20all.%29.md) | Protocollo di Montreal del 16 settembre 1987 sulle sostanze che impoveriscono lo strato di ozono (con all.) |  | 1989-01-01 | 2012-03-01 ([RU 2012 1277](https://fedlex.data.admin.ch/eli/oc/2012/188)) |
