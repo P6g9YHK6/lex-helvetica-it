@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -30,4 +30,5 @@
 | [0.142.393.141](0.142.393.141%20Protocollo%20tra%20la%20Confederazione%20Svizzera%2C%20la%20Comunit%C3%A0%20europea%20e%20il%20Principato%E2%80%A6%20%28con%20all.%29.md) | Protocollo del 28 febbraio 2008 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein dell'accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l'esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera (con all.) |  | 2008-12-01 | 2008-12-01 ([RU 2008 5621](https://fedlex.data.admin.ch/eli/oc/2008/777)) |
 | [0.142.395.141](0.142.395.141%20Protocollo%20tra%20la%20Confederazione%20Svizzera%2C%20la%20Comunit%C3%A0%20europea%20e%20il%20Principato%E2%80%A6%20%28con%20Atto%20finale%29.md) | Protocollo del 28 febbraio 2008 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull'adesione del Principato del Liechtenstein all'accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l'esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera (con Atto finale) |  | 2011-04-01 | 2011-04-01 ([RU 2011 1273](https://fedlex.data.admin.ch/eli/oc/2011/195)) |
 | [0.142.395.141.1](0.142.395.141.1%20Accordo%20con%20il%20Principato%20del%20Liechtenstein%20sulle%20modalit%C3%A0%20pratiche%20relative%20all%27applicazione%E2%80%A6%20%282012%29.md) | Accordo del 7 dicembre 2012 tra la Confederazione Svizzera e il Principato del Liechtenstein sulle modalità pratiche relative all'applicazione agevolata del regolamento Dublino |  | 2013-01-06 | 2013-01-06 ([RU 2013 59](https://fedlex.data.admin.ch/eli/oc/2013/13)) |
+| [0.142.395.142](0.142.395.142%20Convenzione%20con%20il%20Governo%20del%20Principato%20del%20Liechtenstein%20sul%20finanziamento%20congiunto%E2%80%A6%20%282017%29.md) | Convenzione del 27 novembre 2017 tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein sul finanziamento congiunto di progetti nel quadro dei partenariati in materia di migrazione con i Balcani occidentali |  | 2017-11-27 | 2017-11-27 ([RU 2018 15](https://fedlex.data.admin.ch/eli/oc/2018/7)) |
 | [0.142.395.941](0.142.395.941%20Memorandum%20of%20Understanding%20con%20il%20governo%20della%20repubblica%20federale%20della%20Nigeria%20che%E2%80%A6%20%282011%29.md) | Memorandum of Understanding del 14 febbraio 2011 tra il consiglio federale svizzero e il governo della repubblica federale della Nigeria che istituisce un partenariato sulla migrazione |  | 2011-02-14 | 2011-02-14 ([RU 2021 124](https://fedlex.data.admin.ch/eli/oc/2021/124)) |
