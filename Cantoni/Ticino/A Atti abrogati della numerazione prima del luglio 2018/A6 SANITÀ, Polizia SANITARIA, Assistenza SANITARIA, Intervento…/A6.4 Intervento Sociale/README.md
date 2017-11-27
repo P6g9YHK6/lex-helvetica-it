@@ -2,13 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [6.4.1.2.1.1](6.4.1.2.1.1%20Decreto%20esecutivo%20concernente%20la%20legge%20cantonale%20sull%E2%80%99armonizzazione%20e%20il%20coordinamento%20delle%E2%80%A6%20%28Laps%29.md) | Decreto esecutivo concernente la legge cantonale sull’armonizzazione e il coordinamento delle prestazioni sociali del 5 giugno 2000 (Laps) | Laps | 2015-01-01 | 2015-01-01 |
-| [6.4.6.1.4](6.4.6.1.4%20Decreti%20esecutivi%20in%20materia%20tariffale%20non%20inseriti%20nella%20Raccolta%20delle%20leggi.md) | Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi |  | 2005-12-20 | 2017-06-07 |
 | [6.4.6.1.7](6.4.6.1.7%20Decreto%20esecutivo%20concernente%20le%20basi%20di%20calcolo%20per%20l%E2%80%99applicazione%20delle%20riduzioni%20di%20premio%20LAMal%E2%80%A6.md) | Decreto esecutivo concernente le basi di calcolo per l’applicazione delle riduzioni di premio LAMal per l’anno 2016 |  | 2016-01-01 | 2016-01-01 |
-| [6.4.8.1.2](6.4.8.1.2%20Decreto%20legislativo%20sull%E2%80%99approvazione%20dell%E2%80%99accordo%20tra%20il%20Cantone%20Ticino%20e%20la%20Vigilanza%20sulle%E2%80%A6.md) | Decreto legislativo sull’approvazione dell’accordo tra il Cantone Ticino e la Vigilanza sulle fondazioni e LPP della Svizzera orientale (Ostschweizer BVG- und Stiftungsaufsicht) concernente la vigilanza sugli istituti di previdenza professionale e sulle fondazioni |  | 2012-01-20 | 2012-01-20 |
