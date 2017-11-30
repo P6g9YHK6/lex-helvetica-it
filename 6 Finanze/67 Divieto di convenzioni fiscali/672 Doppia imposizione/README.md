@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 54](https://img.shields.io/badge/Atti-54-A3261F)
+![Atti: 55](https://img.shields.io/badge/Atti-55-A3261F)
 
 ## Atti
 
@@ -45,6 +45,7 @@
 | [672.942.3](672.942.3%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20l%27India%20per%20evitare%E2%80%A6.md) | Decreto federale del 17 giugno 2011 che approva un Protocollo che modifica la Convenzione tra la Svizzera e l'India per evitare le doppie imposizioni |  | 2011-10-07 | 2011-10-07 ([RU 2011 4615](https://fedlex.data.admin.ch/eli/oc/2011/660)) |
 | [672.946.3](672.946.3%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20il%20Giappone%20per%20evitare%E2%80%A6.md) | Decreto federale del 17 giugno 2011 che approva un Protocollo che modifica la Convenzione tra la Svizzera e il Giappone per evitare la doppia imposizione |  | 2011-12-30 | 2011-12-30 ([RU 2011 6379](https://fedlex.data.admin.ch/eli/oc/2011/890)) |
 | [672.947.0](672.947.0%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20il%20Kazakistan%20per%20evitare%E2%80%A6.md) | Decreto federale del 17 giugno 2011 che approva un Protocollo che modifica la Convenzione tra la Svizzera e il Kazakistan per evitare le doppie imposizioni |  | 2014-02-26 | 2014-02-26 ([RU 2014 639](https://fedlex.data.admin.ch/eli/oc/2014/140)) |
+| [672.951.4](672.951.4%20Ordinanza%20del%20DFF%20concernente%20la%20compensazione%20secondo%20la%20Convenzione%20con%20il%20Liechtenstein%E2%80%A6.md) | Ordinanza del DFF del 26 settembre 2017 concernente la compensazione secondo la Convenzione tra la Svizzera e il Liechtenstein per evitare le doppie imposizioni |  | 2017-12-01 | 2017-12-01 ([RU 2017 5927](https://fedlex.data.admin.ch/eli/oc/2017/647)) |
 | [672.951.8](672.951.8%20Decreto%20federale%20che%20approva%20un%20Accordo%20aggiuntivo%20che%20modifica%20la%20Convenzione%20con%20il%20Lussemburgo%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un Accordo aggiuntivo che modifica la Convenzione tra la Svizzera e il Lussemburgo per evitare le doppie imposizioni |  | 2010-11-19 | 2010-11-19 ([RU 2010 5691](https://fedlex.data.admin.ch/eli/oc/2010/806)) |
 | [672.951.80](672.951.80%20Decreto%20federale%20che%20completa%20la%20Convenzione%20con%20il%20Lussemburgo%20per%20evitare%20le%20doppie%20imposizioni.md) | Decreto federale del 23 dicembre 2011 che completa la Convenzione tra la Svizzera e il Lussemburgo per evitare le doppie imposizioni |  | 2013-07-11 | 2013-07-11 ([RU 2013 2467](https://fedlex.data.admin.ch/eli/oc/2013/519)) |
 | [672.954.5](672.954.5%20Decreto%20federale%20che%20approva%20una%20Convenzione%20con%20Malta%20per%20evitare%20le%20doppie%20imposizioni.md) | Decreto federale del 16 marzo 2012 che approva una Convenzione tra la Svizzera e Malta per evitare le doppie imposizioni |  | 2012-07-06 | 2012-07-06 ([RU 2012 4107](https://fedlex.data.admin.ch/eli/oc/2012/480)) |
