@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 58](https://img.shields.io/badge/Atti-58-A3261F)
+![Atti: 59](https://img.shields.io/badge/Atti-59-A3261F)
 
 ## Settori
 
@@ -35,6 +35,7 @@
 | [0.974.224.5](0.974.224.5%20Accordo%20quadro%20di%20cooperazione%20scientifica%20e%20tecnica%20con%20la%20Repubblica%20del%20Cile%20%281968%29.md) | Accordo quadro di cooperazione scientifica e tecnica del 5 dicembre 1968 tra la Confederazione Svizzera e la Repubblica del Cile |  | 1969-10-02 | 1969-10-02 ([RU 1969 1109](https://fedlex.data.admin.ch/eli/oc/1969/1087_1111_1109)) |
 | [0.974.224.9](0.974.224.9%20Accordo%20di%20cooperazione%20scientifica%20e%20tecnica%20con%20la%20Repubblica%20popolare%20di%20Cina%20%281989%29.md) | Accordo di cooperazione scientifica e tecnica del 24 febbraio 1989 tra la Confederazione Svizzera e la Repubblica popolare di Cina |  | 1989-02-24 | 1989-02-24 ([RU 1989 637](https://fedlex.data.admin.ch/eli/oc/1989/637_637_637)) |
 | [0.974.226.3](0.974.226.3%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20della%20Colombia%20%281967%29.md) | Accordo di cooperazione tecnica e scientifica del 1<sup>o</sup> febbraio 1967 tra la Confederazione Svizzera e la Repubblica della Colombia |  | 1969-11-15 | 1969-11-15 ([RU 1970 242](https://fedlex.data.admin.ch/eli/oc/1970/238_242_242)) |
+| [0.974.227.3](0.974.227.3%20Accordo%20quadro%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%E2%80%A6%20%282017%29.md) | Accordo quadro del 24 ottobre 2017 tra il Governo della Confederazione Svizzera e il Governo della Repubblica democratica del Congo concernente la cooperazione internazionale |  | 2017-12-05 | 2017-12-05 ([RU 2018 37](https://fedlex.data.admin.ch/eli/oc/2018/17)) |
 | [0.974.228.5](0.974.228.5%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20di%20Costa%20Rica%20%281971%29.md) | Accordo di cooperazione tecnica e scientifica del 17 novembre 1971 tra la Confederazione Svizzera e la Repubblica di Costa Rica |  | 1972-09-04 | 1972-09-04 ([RU 1972 2937](https://fedlex.data.admin.ch/eli/oc/1972/3101_3155_2937)) |
 | [0.974.232.1](0.974.232.1%20Accordo%20quadro%20con%20il%20Governo%20della%20Repubblica%20araba%20d%27Egitto%20concernente%20la%20cooperazione%E2%80%A6%20%282013%29.md) | Accordo quadro del 20 gennaio 2013 tra il Consiglio federale svizzero e il Governo della Repubblica araba d'Egitto concernente la cooperazione tecnica e finanziaria e l'aiuto umanitario |  | 2013-11-26 | 2013-11-26 ([RU 2014 147](https://fedlex.data.admin.ch/eli/oc/2014/18)) |
 | [0.974.232.3](0.974.232.3%20Accordo%20quadro%20con%20il%20Governo%20della%20Repubblica%20di%20El%20Salvador%20%281999%29.md) | Accordo quadro del 23 luglio 1999 tra il Consiglio federale svizzero e il Governo della Repubblica di El Salvador |  | 1999-10-14 | 1999-10-14 ([RU 2001 60](https://fedlex.data.admin.ch/eli/oc/2001/12)) |
