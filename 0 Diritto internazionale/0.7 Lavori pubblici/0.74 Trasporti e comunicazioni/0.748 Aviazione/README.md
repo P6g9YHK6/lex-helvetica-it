@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 180](https://img.shields.io/badge/Atti-180-A3261F)
+![Atti: 181](https://img.shields.io/badge/Atti-181-A3261F)
 
 ## Atti
 
@@ -65,6 +65,7 @@
 | [0.748.127.193.18](0.748.127.193.18%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Dominicana%20%28Trasporto%20aereo%29%20%28con%20all.%29.md) | Accordo del 7 dicembre 2000 tra il Consiglio federale svizzero e il Governo della Repubblica Dominicana (Trasporto aereo) (con all.) |  | 2006-01-24 | 2006-01-24 ([RU 2006 657](https://fedlex.data.admin.ch/eli/oc/2006/94)) |
 | [0.748.127.193.21](0.748.127.193.21%20Accordo%20con%20la%20Repubblica%20Araba%20d%27Egitto%20concernente%20il%20traffico%20aereo%20di%20linea%20%281995%29.md) | Accordo del 30 luglio 1995 tra la Confederazione Svizzera e la Repubblica Araba d'Egitto concernente il traffico aereo di linea (con allegato) |  | 1997-12-23 | 1997-12-23 ([RU 2001 2495](https://fedlex.data.admin.ch/eli/oc/2001/369)) |
 | [0.748.127.193.25](0.748.127.193.25%20Accordo%20con%20gli%20Emirati%20Arabi%20Uniti%20concernente%20i%20servizi%20aerei%20regolari%20tra%20e%20oltre%20i%20loro%E2%80%A6%20%28con%20All.%29.md) | Accordo del 13 marzo 1989 tra la Confederazione Svizzera e gli  Emirati Arabi Uniti concernente i servizi aerei regolari tra e oltre i loro territori (con All.) |  | 1993-02-09 | 2017-12-07 ([RU 1993 1512](https://fedlex.data.admin.ch/eli/oc/1993/1512_1512_1512)) |
+| [0.748.127.193.251](0.748.127.193.251%20Accordo%20con%20gli%20Emirati%20Arabi%20Uniti%20concernente%20il%20traffico%20aereo%20di%20linea%20fra%20i%20rispettivi%E2%80%A6%20%28con%20all.%29.md) | Accordo del 7 dicembre 2017 tra la Confederazione Svizzera e gli Emirati Arabi Uniti concernente il traffico aereo di linea fra i rispettivi territori e oltre (con all.) |  | 2017-12-07 | 2017-12-07 ([RU 2018 2821](https://fedlex.data.admin.ch/eli/oc/2018/431)) |
 | [0.748.127.193.27](0.748.127.193.27%20Accordo%20con%20la%20Repubblica%20dell%27Ecuador%20concernente%20i%20trasporti%20aerei%20regolari%20%281974%29.md) | Accordo del 6 maggio 1974 tra la Confederazione Svizzera e la Repubblica dell'Ecuador concernente i trasporti aerei regolari |  | 1976-02-23 | 1976-02-23 ([RU 1976 757](https://fedlex.data.admin.ch/eli/oc/1976/757_757_757)) |
 | [0.748.127.193.29](0.748.127.193.29%20Accordo%20con%20lo%20Stato%20di%20Eritrea%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 2 aprile 1998 tra il Consiglio federale svizzero e lo Stato di Eritrea concernente il traffico aereo di linea (con all.) |  | 1999-06-08 | 1999-06-08 ([RU 2002 512](https://fedlex.data.admin.ch/eli/oc/2002/118)) |
 | [0.748.127.193.32](0.748.127.193.32%20Accordo%20concernente%20i%20servizi%20aerei%20con%20la%20Spagna%20%281950%29.md) | Accordo del 3 agosto 1950 concernente i servizi aerei tra la Svizzera e la Spagna |  | 1950-08-03 | 1990-01-17 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
