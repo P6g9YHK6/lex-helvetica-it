@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 182](https://img.shields.io/badge/Atti-182-A3261F)
+![Atti: 183](https://img.shields.io/badge/Atti-183-A3261F)
 
 ## Atti
 
@@ -185,7 +185,8 @@
 | [0.748.411](0.748.411%20Convenzione%20per%20l%27unificazione%20di%20alcune%20norme%20sul%20trasporto%20aereo%20internazionale%20%281999%29.md) | Convenzione del 28 maggio 1999 per l'unificazione di alcune norme sul trasporto aereo internazionale |  | 2005-09-05 | 2017-11-01 ([RU 2017 6009](https://fedlex.data.admin.ch/eli/oc/2017/659)) |
 | [0.748.671](0.748.671%20Convenzione%20per%20l%27unificazione%20di%20certe%20norme%20relative%20al%20sequestro%20conservativo%E2%80%A6%20%281933%29.md) | Convenzione del 29 maggio 1933 per l'unificazione di certe norme relative al sequestro conservativo degli aeromobili |  | 1950-02-27 | 2005-10-05 ([RU 1949 1685](https://fedlex.data.admin.ch/eli/oc/1949/1651_1755_1685)) |
 | [0.748.710.1](0.748.710.1%20Convenzione%20concernente%20le%20infrazioni%20e%20taluni%20altri%20atti%20commessi%20a%20bordo%20di%20aeromobili%20%281963%29.md) | Convenzione del 14 settembre 1963 concernente le infrazioni e taluni altri atti commessi a bordo di aeromobili |  | 1971-03-21 | 2013-08-07 ([RU 2013 2721](https://fedlex.data.admin.ch/eli/oc/2013/559)) |
-| [0.748.710.2](0.748.710.2%20Convenzione%20per%20la%20repressione%20della%20cattura%20illecita%20di%20aeromobili%20%281970%29.md) | Convenzione del 16 dicembre 1970 per la repressione della cattura illecita di aeromobili |  | 1971-10-14 | 2013-08-07 ([RU 2013 2723](https://fedlex.data.admin.ch/eli/oc/2013/560)) |
+| [0.748.710.2](0.748.710.2%20Convenzione%20per%20la%20repressione%20della%20cattura%20illecita%20di%20aeromobili%20%281970%29.md) | Convenzione del 16 dicembre 1970 per la repressione della cattura illecita di aeromobili |  | 1971-10-14 | 2018-01-01 ([RU 2018 259](https://fedlex.data.admin.ch/eli/oc/2018/42)) |
+| [0.748.710.21](0.748.710.21%20Protocollo%20addizionale%20alla%20Convenzione%20per%20la%20repressione%20della%20cattura%20illecita%20di%20aeromobili%20%282010%29.md) | Protocollo addizionale del 10 settembre 2010 alla Convenzione per la repressione della cattura illecita di aeromobili |  | 2018-01-01 | 2018-01-01 ([RU 2018 259](https://fedlex.data.admin.ch/eli/oc/2018/42)) |
 | [0.748.710.3](0.748.710.3%20Convenzione%20per%20la%20repressione%20di%20atti%20illeciti%20contro%20la%20sicurezza%20dell%27aviazione%20civile%20%281971%29.md) | Convenzione del 23 settembre 1971 per la repressione di atti illeciti contro la sicurezza dell'aviazione civile |  | 1978-02-16 | 2013-08-08 ([RU 2013 2725](https://fedlex.data.admin.ch/eli/oc/2013/561)) |
 | [0.748.710.31](0.748.710.31%20Protocollo%20per%20la%20repressione%20degli%20atti%20illeciti%20di%20violenza%20negli%20aeroporti%20adibiti%E2%80%A6%20%281988%29.md) | Protocollo del 24 febbraio 1988 per la repressione degli atti illeciti di violenza negli aeroporti adibiti all'aviazione civile internazionale, complementare alla Convenzione per la repressione di atti illeciti contro la sicurezza dell'aviazione civile, fatta a Montreal il 23 settembre 1971 |  | 1990-11-08 | 2016-03-08 ([RU 2016 989](https://fedlex.data.admin.ch/eli/oc/2016/176)) |
 | [0.748.710.4](0.748.710.4%20Convenzione%20sul%20contrassegno%20di%20esplosivi%20plastici%20ed%20in%20foglie%20ai%20fini%20del%20rilevamento%20%28con%20All.%29.md) | Convenzione del 1° marzo 1991 sul contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento (con All.) |  | 1998-06-21 | 2015-11-25 ([RU 2015 5995](https://fedlex.data.admin.ch/eli/oc/2015/931)) |
