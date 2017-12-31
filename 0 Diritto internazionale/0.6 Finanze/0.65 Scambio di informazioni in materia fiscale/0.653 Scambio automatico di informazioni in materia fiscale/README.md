@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -22,4 +22,5 @@
 | [0.653.246.3](0.653.246.3%20Scambio%20di%20lettere%20con%20il%20Giappone%20concernente%20l%27applicazione%20anticipata%20della%20Convenzione%E2%80%A6%20%282016%29.md) | Scambio di lettere dell' 8 dicembre 2016 tra la Svizzera e il Giappone concernente l'applicazione anticipata della Convenzione sull'assistenza amministrativa |  | 2017-01-01 | 2017-01-01 ([RU 2016 5289](https://fedlex.data.admin.ch/eli/oc/2016/834)) |
 | [0.653.255.4](0.653.255.4%20Scambio%20di%20lettere%20con%20Maurizio%20sull%27applicabilit%C3%A0%20della%20Convenzione%20sull%27assistenza%E2%80%A6%20%282017%29.md) | Scambio di lettere del 1°/28 dicembre 2017 tra la Svizzera e Maurizio sull'applicabilità della Convenzione sull'assistenza amministrativa a periodi fiscali antecedenti |  | 2018-01-01 | 2018-01-01 ([RU 2018 251](https://fedlex.data.admin.ch/eli/oc/2018/39)) |
 | [0.653.259.8](0.653.259.8%20Scambio%20di%20lettere%20con%20la%20Norvegia%20concernente%20l%27applicazione%20anticipata%20della%20Convenzione%E2%80%A6%20%282016%29.md) | Scambio di lettere del 26 ottobre/13 dicembre 2016 tra la Svizzera e la Norvegia concernente l'applicazione anticipata della Convenzione sull'assistenza amministrativa |  | 2017-01-01 | 2017-01-01 ([RU 2016 5291](https://fedlex.data.admin.ch/eli/oc/2016/835)) |
+| [0.653.261.4](0.653.261.4%20Scambio%20di%20lettere%20con%20la%20Nuova%20Zelanda%20sull%27applicabilit%C3%A0%20della%20Convenzione%20sull%27assistenza%E2%80%A6%20%282017%29.md) | Scambio di lettere del 13/15 dicembre 2017 tra la Svizzera e la Nuova Zelanda sull'applicabilità della Convenzione sull'assistenza amministrativa a periodi fiscali antecedenti |  | 2018-01-01 | 2018-01-01 ([RU 2018 255](https://fedlex.data.admin.ch/eli/oc/2018/40)) |
 | [0.653.268.9](0.653.268.9%20Accordo%20con%20la%20Repubblica%20di%20Singapore%20sullo%20scambio%20automatico%E2%80%A6%20%28con%20verbale%20concordato%20e%20all.%29.md) | Accordo del 17 luglio 2017 tra la Confederazione Svizzera e la Repubblica di Singapore sullo scambio automatico di informazioni relative a conti finanziari per migliorare l'adempimento fiscale internazionale (con verbale concordato e all.) |  | 2018-01-01 | 2018-01-01 ([RU 2017 7229](https://fedlex.data.admin.ch/eli/oc/2017/783)) |
