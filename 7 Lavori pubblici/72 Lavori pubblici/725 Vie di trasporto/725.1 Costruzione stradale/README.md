@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -16,6 +16,7 @@
 | [725.116.21](725.116.21%20Ordinanza%20concernente%20l%27utilizzazione%20dell%27imposta%20sugli%20oli%20minerali%20a%20destinazione%20vincolata%E2%80%A6%20%28OUMin%29.md) | Ordinanza del 7 novembre 2007 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale (OUMin) | OUMin | 2008-01-01 | 2016-01-01 ([RU 2015 2271](https://fedlex.data.admin.ch/eli/oc/2015/424)) |
 | [725.116.22](725.116.22%20Ordinanza%20concernente%20l%27utilizzazione%20dell%27imposta%20sugli%20oli%20minerali%20a%20destinazione%20vincolata%E2%80%A6%20%28OMinTA%29.md) | Ordinanza del 29 giugno 2011 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata per provvedimenti nel traffico aereo (OMinTA) | OMinTA | 2011-08-01 | 2016-01-01 ([RU 2015 4941](https://fedlex.data.admin.ch/eli/oc/2015/809)) |
 | [725.116.3](725.116.3%20Legge%20federale%20sui%20contributi%20della%20Confederazione%20per%20far%20fronte%20ai%20danni%20causati%20dal%20maltempo%E2%80%A6.md) | Legge federale del 19 dicembre 2008 sui contributi della Confederazione per far fronte ai danni causati dal maltempo del 2005 nel Cantone di Obvaldo |  | 2009-09-01 | 2009-09-01 ([RU 2009 4217](https://fedlex.data.admin.ch/eli/oc/2009/512)) |
+| [725.13](725.13%20Legge%20federale%20concernente%20il%20Fondo%20per%20le%20strade%20nazionali%20e%20il%20traffico%20d%27agglomerato%20%28LFOSTRA%29.md) | Legge federale del 30 settembre 2016 concernente il Fondo per le strade nazionali e il traffico d'agglomerato (LFOSTRA) | LFOSTRA | 2018-01-01 | 2018-01-01 ([RU 2017 5205](https://fedlex.data.admin.ch/eli/oc/2017/573)) |
 | [725.13](725.13%20Legge%20federale%20concernente%20il%20fondo%20infrastrutturale%E2%80%A6%20%28Legge%20sul%20fondo%20infrastrutturale%2C%20LFIT%29%20%282006%29.md) | Legge federale del 6 ottobre 2006 concernente il fondo infrastrutturale per il traffico d'agglomerato, la rete delle strade nazionali, nonché le strade principali nelle regioni di montagna e nelle regioni periferiche (Legge sul fondo infrastrutturale, LFIT) | LFIT | 2008-01-01 | 2016-01-01 ([RU 2015 4009](https://fedlex.data.admin.ch/eli/oc/2015/672)) |
 | [725.14](725.14%20Legge%20federale%20concernente%20il%20transito%20stradale%20nella%20regione%20alpina%20%28LTS%29.md) | Legge federale del 17 giugno 1994 concernente il transito stradale nella regione alpina (LTS) | LTS | 1995-01-01 | 2016-09-01 ([RU 2016 2997](https://fedlex.data.admin.ch/eli/oc/2016/505)) |
 | [725.151](725.151%20Decreto%20federale%20che%20approva%20la%20convenzione%20con%20la%20Repubblica%20Italiana%20su%20la%20costruzione%E2%80%A6.md) | Decreto federale del 17 dicembre 1958 che approva la convenzione tra la Confederazione Svizzera e la Repubblica Italiana su la costruzione e l'esercizio di una galleria stradale sotto il Gran San Bernardo |  | 1959-06-13 | 1959-06-13 ([RU 1959 1385](https://fedlex.data.admin.ch/eli/oc/1959/1331_1385_1385)) |
