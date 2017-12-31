@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [784.10](784.10%20Legge%20sulle%20telecomunicazioni%20%28LTC%29.md) | Legge del 30 aprile 1997 sulle telecomunicazioni (LTC) | LTC | 1997-10-20 | 2017-12-01 ([RU 2017 5929](https://fedlex.data.admin.ch/eli/oc/2017/648)) |
+| [784.10](784.10%20Legge%20sulle%20telecomunicazioni%20%28LTC%29.md) | Legge del 30 aprile 1997 sulle telecomunicazioni (LTC) | LTC | 1997-10-20 | 2018-01-01 ([RU 2017 5607](https://fedlex.data.admin.ch/eli/oc/2017/605)) |
 | [784.101.1](784.101.1%20Ordinanza%20sui%20servizi%20di%20telecomunicazione%20%28OST%29.md) | Ordinanza del 9 marzo 2007 sui servizi di telecomunicazione (OST) | OST | 2007-04-01 | 2018-01-01 ([RU 2017 13](https://fedlex.data.admin.ch/eli/oc/2017/4)) |
 | [784.101.112](784.101.112%20Ordinanza%20della%20Commissione%20federale%20delle%20comunicazioni%20concernente%20la%20legge%20sulle%E2%80%A6.md) | Ordinanza della Commissione federale delle comunicazioni del 17 novembre 1997 concernente la legge sulle telecomunicazioni |  | 1998-01-01 | 2015-11-01 ([RU 2015 1251](https://fedlex.data.admin.ch/eli/oc/2015/256)) |
 | [784.101.113](784.101.113%20Ordinanza%20dell%27UFCOM%20sui%20servizi%20di%20telecomunicazione%20e%20gli%20elementi%20d%27indirizzo.md) | Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo |  | 1998-01-01 | 2018-01-01 ([RU 2017 19](https://fedlex.data.admin.ch/eli/oc/2017/5)) |
