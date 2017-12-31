@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [494.300](494.300%20Legge%20sulla%20promozione%20della%20cultura%20%28LPCult%29.md) | Legge sulla promozione della cultura | LPCult | 1998-01-01 | 2012-12-01 ([GR 2012-032](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2608/pdf_file)) |
+| [494.300](494.300%20Legge%20sulla%20promozione%20della%20cultura%20%28LPCult%29.md) | Legge sulla promozione della cultura | LPCult | 1998-01-01 | 2018-01-01 ([GR 2017-041](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3379/pdf_file)) |
 | [494.310](494.310%20Ordinanza%20della%20legge%20sulla%20promozione%20della%20cultura%20%28OPCult%29.md) | Ordinanza della legge sulla promozione della cultura | OPCult | 1998-01-01 | 2012-12-01 ([GR 2012-033](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2611/pdf_file)) |
