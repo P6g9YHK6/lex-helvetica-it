@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -19,3 +19,4 @@
 | [420.21](420.21%20Ordinanza%20sulla%20preparazione%20dell%27entrata%20in%20esercizio%20di%20Innosuisse.md) | Ordinanza del 16 novembre 2016 sulla preparazione dell'entrata in esercizio di Innosuisse |  | 2017-01-01 | 2017-01-01 ([RU 2016 4275](https://fedlex.data.admin.ch/eli/oc/2016/713)) |
 | [420.231](420.231%20Ordinanza%20dell%27Agenzia%20svizzera%20per%20la%20promozione%E2%80%A6%20%28Ordinanza%20sui%20sussidi%20di%20Innosuisse%29.md) | Ordinanza del 20 settembre 2017 dell'Agenzia svizzera per la promozione dell'innovazione concernente i suoi sussidi e altri provvedimenti di sostegno (Ordinanza sui sussidi di Innosuisse) |  | 2018-01-01 | 2018-01-01 ([RU 2017 6615](https://fedlex.data.admin.ch/eli/oc/2017/734)) |
 | [420.232](420.232%20Ordinanza%20dell%27Agenzia%20svizzera%20per%20la%20promozione%E2%80%A6%20%28Ordinanza%20sul%20personale%20di%20Innosuisse%29.md) | Ordinanza del 20 settembre 2017 dell'Agenzia svizzera per la promozione dell'innovazione sul suo personale (Ordinanza sul personale di Innosuisse) |  | 2018-01-01 | 2018-01-01 ([RU 2017 6641](https://fedlex.data.admin.ch/eli/oc/2017/736)) |
+| [420.233](420.233%20Ordinanza%20dell%27Agenzia%20svizzera%20per%20la%20promozione%E2%80%A6%20%28Ordinanza%20sulle%20indennit%C3%A0%20di%20Innosuisse%29.md) | Ordinanza del 20 settembre 2017 dell'Agenzia svizzera per la promozione dell'innovazione sugli onorari e le altre condizioni contrattuali dei membri del Consiglio dell'innovazione nonché sulle indennità riconosciute agli esperti (Ordinanza sulle indennità di Innosuisse) |  | 2018-01-01 | 2018-01-01 ([RU 2017 6643](https://fedlex.data.admin.ch/eli/oc/2017/737)) |
