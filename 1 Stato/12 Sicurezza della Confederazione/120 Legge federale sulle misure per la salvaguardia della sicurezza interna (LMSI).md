@@ -3,8 +3,8 @@ sr: "120"
 title: "Legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna (LMSI)"
 short: "LMSI"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20170901/it"
-version_date: "2017-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20180101/it"
+version_date: "2018-01-01"
 type: "Legge federale"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LMSI)
 
-del 21 marzo 1997 (Stato 1° settembre 2017)
+del 21 marzo 1997 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -45,13 +45,12 @@ La presente legge ha lo scopo di garantire i fondamenti democratici e costituzio
 - d. il sequestro di oggetti pericolosi secondo l’articolo 13*f*, sempre che sia necessario per l’adempimento dei compiti secondo la presente legge;
 - e. le misure di cui alla sezione 5*a* atte a prevenire la violenza in occasione di manifestazioni sportive.
 
+Art. 3[^art_2compiti-2]
+
 [^art_2compiti-1]: Nuovo testo giusta il n. II 1 dell’all. alla LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^art_2compiti-2]: Abrogato dal n. II 1 dell’all. alla LF del 25 set. 2015 sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
 
 ## Sezione 2: Ripartizione dei compiti
-
-### Art. 3[^art_3-1] <a id="art-3"></a>
-
-[^art_3-1]: Abrogato dal n. II 1 dell’all. alla LF del 25 set. 2015 sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
 
 ### Art. 4 Principio <a id="art-4"></a>
 
@@ -178,14 +177,13 @@ Fedpol può sequestrare gli oggetti pericolosi di cui all’articolo 4 capoverso
 
 <sup>2</sup> I Cantoni possono ugualmente introdurre un controllo di sicurezza per i loro agenti che cooperano direttamente a compiti della Confederazione secondo la presente legge. Essi possono richiedere la collaborazione del SIC.
 
-<sup>3</sup> Il controllo di sicurezza è effettuato prima dell’elezione alla carica o funzione o dell’attribuzione del mandato; in caso di nomina da parte del Consiglio federale, prima che la persona sia proposta per la nomina o per l’elezione alla funzione. La persona sottoposta al controllo deve essere consenziente; è fatto salvo l’articolo 113 capoverso 1 lettera d della legge militare del 3 febbraio 1995[^art_19cerchia-3]. Il Consiglio federale può prevedere la ripetizione periodica del controllo.[^art_19cerchia-4]
+<sup>3</sup> Il controllo di sicurezza è effettuato prima dell’elezione alla carica o funzione o dell’attribuzione del mandato. Il controllo può essere effettuato unicamente previo consenso della persona interessata. I militari possono essere sottoposti al controllo anche senza il loro consenso, a condizione che il controllo sia necessario per l’esercizio della funzione militare attuale o prevista. Il Consiglio federale può prevedere la ripetizione periodica del controllo.[^art_19cerchia-3]
 
 <sup>4</sup> Il Consiglio federale emana una lista degli uffici dell’Amministrazione federale e delle funzioni dell’esercito per i quali è necessario il controllo di sicurezza. I capi dei Dipartimenti e il cancelliere della Confederazione possono in casi eccezionali fare controllare le persone il cui ufficio o la cui funzione non figurano ancora nella lista, ma che rispondono alle esigenze secondo il capoverso 1.
 
 [^art_19cerchia-1]: Nuovo testo giusta il n. II 1 della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891; FF 2010 5293).
 [^art_19cerchia-2]: Nuovo testo giusta il n. II 1 della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891; FF 2010 5293).
-[^art_19cerchia-3]: RS 510.10
-[^art_19cerchia-4]: Nuovo testo giusta il n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_19cerchia-3]: Nuovo testo giusta il n. 1 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2016 4277, 2017 2297; FF 2014 5939).
 
 ### Art. 20 Contenuto del controllo di sicurezza <a id="art-20"></a>
 
@@ -196,12 +194,12 @@ Fedpol può sequestrare gli oggetti pericolosi di cui all’articolo 4 capoverso
 - a. tramite il SIC, dai registri degli organi federali e cantonali preposti alla sicurezza e al perseguimento penale nonché dal casellario giudiziale;
 - b. dai registri degli uffici cantonali d’esecuzione e fallimento nonché dai controlli degli abitanti;
 - c. [^art_20contenuto-1] su incarico delle autorità di controllo (art. 21 cpv. 1), tramite inchieste condotte dalla polizia cantonale competente in merito alla persona soggetta al controllo;
-- d. [^art_20contenuto-2] tramite richiesta, ai competenti organi incaricati del perseguimento penale, di informazioni concernenti procedimenti penali in corso, conclusi o abbandonati nonché dei relativi atti giudiziari e istruttori;
+- d. [^art_20contenuto-2] tramite richiesta, alle competenti autorità di perseguimento penale, ai competenti tribunali e alle competenti autorità di esecuzione delle pene, di informazioni e atti concernenti procedimenti penali in corso, conclusi o abbandonati nonché esecuzioni di pene;
 - e. mediante interrogazione di terze persone, se l’interessato è consenziente;
 - f. mediante interrogazione personale dell’interessato.
 
 [^art_20contenuto-1]: Nuovo testo giusta il n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
-[^art_20contenuto-2]: Nuovo testo giusta il n. I della LF 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^art_20contenuto-2]: Nuovo testo giusta il n. 1 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2016 4277, 2017 2297; FF 2014 5939).
 
 ### Art. 21 Esecuzione del controllo di sicurezza <a id="art-21"></a>
 
