@@ -3,8 +3,8 @@ sr: "700"
 title: "Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT)"
 short: "LPT"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20160101/it"
-version_date: "2016-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20180101/it"
+version_date: "2018-01-01"
 type: "Legge federale"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Legge sulla pianificazione del territorio, LPT)[^legge_sulla_pianificazione_del_territori-1]
 
-del 22 giugno 1979 (Stato 1° gennaio 2016)
+del 22 giugno 1979 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -139,21 +139,31 @@ a<sup>bis</sup>.[^art_3-3] adottare misure per migliorare l’uso di superfici i
 
 - a. sono idonei all’agricoltura;
 - b. sono di particolare bellezza o valore, importanti ai fini della ricreazione o quali basi naturali della vita;
+
+b<sup>bis</sup>.[^art_6-3] sono idonei alla produzione di elettricità generata da energie rinnovabili;
+
 - c. sono minacciati in misura rilevante da pericoli naturali o da immissioni nocive.
 
-<sup>3</sup> Nei fondamenti i Cantoni descrivono anche lo stato e lo sviluppo avvenuto:[^art_6-3]
+<sup>3</sup> Nei fondamenti i Cantoni descrivono anche lo stato e lo sviluppo avvenuto:[^art_6-4]
 
-- a.[^art_6-4] del loro comprensorio insediativo;
-- b. del traffico e dell’approvvigionamento, degli edifici e impianti pubblici;
-- c.[^art_6-5] delle loro superfici coltive.
+- a.[^art_6-5] del loro comprensorio insediativo;
+- b.[^art_6-6] del traffico;
+
+b<sup>bis</sup>.[^art_6-7] dell’approvvigionamento, segnatamente di quello di elettricità generata a partire da energie rinnovabili; b<sup>ter</sup>.[^art_6-8] degli edifici e impianti pubblici;;
+
+- c.[^art_6-9] delle loro superfici coltive.
 
 <sup>4</sup> Essi tengono conto delle concezioni e dei piani settoriali della Confederazione, dei piani direttori dei Cantoni vicini come pure dei programmi di sviluppo e piani regionali.
 
 [^art_6-1]: Abrogato dal n. I della LF del 15 giu. 2012, con effetto dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
 [^art_6-2]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
-[^art_6-3]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
+[^art_6-3]: Introdotta dal n. II 5 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489). 
 [^art_6-4]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
-[^art_6-5]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
+[^art_6-5]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
+[^art_6-6]: Nuovo testo giusta il n. II 5 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489). 
+[^art_6-7]: Introdotta dal n. II 5 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489). 
+[^art_6-8]: Introdotta dal n. II 5 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489). 
+[^art_6-9]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
 
 ### Art. 7 Collaborazione tra autorità <a id="art-7"></a>
 
@@ -189,7 +199,18 @@ Contenuto del piano direttore nell’ambito degli insediamenti
 - d. le misure volte ad assicurare la conformità delle zone edificabili alle condizioni di cui all’articolo 15; e
 - e. le misure volte a rafforzare il rinnovamento degli insediamenti.
 
+<sup>2</sup> e<sup>3</sup>...[^art_8a-2]
+
 [^art_8a-1]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
+[^art_8a-2]: Originari art. 8 cpv. 2 e 3. Introdotti dal n. I della LF del 17 dic. 2010 (RU 2011 2913; FF 2007 5293). Abrogati dall’art. 24 n. 2 della LF del 20 mar. 2015 sulle abitazioni secondarie, con effetto dal 1° gen 2016 (RU 2015 5657; FF 2014 2065). 
+
+### Art. 8b[^art_8b-1] <a id="art-8b"></a>
+
+Contenuto del piano direttore nel settore dell’energia
+
+Il piano direttore specifica i territori e le sezioni di corsi d’acqua adeguati per l’impiego delle energie rinnovabili.
+
+[^art_8b-1]: Introdotto dal n. II 5 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489). 
 
 ### Art. 9 Obbligatorietà e adattamento <a id="art-9"></a>
 
@@ -302,7 +323,7 @@ Edifici e impianti conformi alla zona agricola
 [^art_16a-2]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
 [^art_16a-3]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
 
-### Art. 16a<sup>bis34</sup> <a id="art-16abis"></a>
+### Art. 16a<sup>bis39</sup> <a id="art-16abis"></a>
 
 Edifici e impianti per la tenuta e l’utilizzazione di cavalli
 
@@ -494,8 +515,7 @@ Utilizzazione a scopi abitativi extra-agricoli, edifici e impianti degni di prot
 - a. l’edificio o l’impianto non è più necessario all’utilizzazione anteriore, si presta all’utilizzazione prevista e non comporta un edificio sostitutivo che non sia necessario;
 - b. l’aspetto esterno e la struttura edilizia basilare restano sostanzialmente immutati;
 - c. è necessaria tutt’al più una leggera estensione dell’urbanizzazione esistente e il finanziamento di tutti i costi d’infrastruttura, causati dal cambiamento completo di destinazione dell’edificio o dell’impianto, sono ribaltati sul pro-prietario;
-- d. la coltivazione agricola dei terreni circostanti non è minacciata;
-- e. non vi si oppongono interessi preponderanti.
+- d. la coltivazione agricola dei terreni circostanti non è minacciata; e. non vi si oppongono interessi preponderanti.
 
 [^art_24d-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457). 
 [^art_24d-2]: Nuovo testo giusta il n. I della LF del 22 mar. 2013, in vigore dal 1° mag. 2014 (RU 2014 905; FF 2012 5875 5893). 
@@ -714,10 +734,6 @@ Disposizioni transitorie della modifica del 15 giugno 2012
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-<sup>2</sup> e 3...24
+Data dell’entrata in vigore: 1° gennaio 198089
 
-<sup>24</sup> Originari art. 8 cpv. 2 e 3. Introdotti dal n. I della LF del 17 dic. 2010 (RU 2011 2913; FF 2007 5293). Abrogati dall’art. 24 n. 2 della LF del 20 mar. 2015 sulle abitazioni secondarie, con effetto dal 1° gen 2016 (RU 2015 5657; FF 2014 2065). 
-
-Data dell’entrata in vigore: 1° gennaio 198084
-
-<sup>84</sup> DCF del 14 nov. 1979 
+<sup>89</sup> DCF del 14 nov. 1979 
