@@ -3,40 +3,36 @@ sr: "364"
 title: "Legge federale del 20 marzo 2008 sulla coercizione di polizia e le misure di polizia negli ambiti di competenza della Confederazione (Legge sulla coercizione, LCoe)"
 short: "LCoe"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20170101/it"
-version_date: "2017-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20180101/it"
+version_date: "2018-01-01"
 type: "Legge federale"
 adopted: "2008-03-20"
 in_force_since: "2009-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Legge federale sulla coercizione di polizia e le misure di polizia negli ambiti di competenza della Confederazione 
+# Legge federale sulla coercizione di polizia e le misure di polizia negli ambiti di competenza della Confederazione
 
-## (Legge sulla coercizione, LCoe)
+(Legge sulla coercizione, LCoe)
 
-del 20 marzo 2008 (Stato 1° gennaio 2017)
+del 20 marzo 2008 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 57 capoverso 2, 121 e 123 capoverso 1 della Costituzione federale[^legge_sulla_coercizione_lcoe-1]; visto il messaggio del Consiglio federale del 18 gennaio 2006[^legge_sulla_coercizione_lcoe-2],
+visti gli articoli 57 capoverso 2, 121 e 123 capoverso 1 della Costituzione federale[^preamble-1];<br>visto il messaggio del Consiglio federale del 18 gennaio 2006[^preamble-2],
 
 decreta:
 
-[^legge_sulla_coercizione_lcoe-1]: RS 101 
-[^legge_sulla_coercizione_lcoe-2]: FF 2006 2327 
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [FF **2006** 2327](https://fedlex.data.admin.ch/eli/fga/2006/250)
 
 ## Sezione 1: Oggetto e campo d’applicazione
 
-### Art. 1 <a id="art-1"></a>
-
-Oggetto
+### Art. 1 Oggetto <a id="art-1"></a>
 
 La presente legge disciplina i principi della coercizione di polizia e delle misure di polizia negli ambiti di competenza della Confederazione.
 
-### Art. 2 <a id="art-2"></a>
-
-Autorità e persone soggette alla presente legge
+### Art. 2 Autorità e persone soggette alla presente legge <a id="art-2"></a>
 
 <sup>1</sup> La presente legge si applica:
 
@@ -46,27 +42,22 @@ Autorità e persone soggette alla presente legge
 - d. a tutte le autorità cantonali che su mandato di un’autorità federale effettuano trasporti di persone sottoposte a restrizioni della libertà;
 - e. ai privati di cui queste autorità si avvalgono per l’adempimento dei loro compiti.
 
-<sup>2</sup> La presente legge si applica all’esercito solo per quanto presti servizio d’appoggio in Svizzera a favore delle autorità civili della Confederazione.
+<sup>2</sup> La presente legge si applica all’esercito solo per quanto presti servizio d’appoggio o aiuto spontaneo in Svizzera a favore di organi di polizia civili della Confederazione o dei Cantoni oppure a favore del Corpo delle guardie di confine.[^art_2-2]
 
-[^art_2-1]: Nuovo testo giusta il n. II 11 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093). 
+[^art_2-1]: Nuovo testo giusta il n. II 11 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 ([RU **2010** 3267](https://fedlex.data.admin.ch/eli/oc/2010/444);[FF **2008** 7093](https://fedlex.data.admin.ch/eli/fga/2008/1395)).
+[^art_2-2]: Nuovo testo giusta il n. 5 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018 ([RU **2016** 4277](https://fedlex.data.admin.ch/eli/oc/2016/714), [**2017** 2297](https://fedlex.data.admin.ch/eli/oc/2017/215); [FF **2014** 5939](https://fedlex.data.admin.ch/eli/fga/2014/1566)).
 
-### Art. 3 <a id="art-3"></a>
-
-Rapporto con il diritto procedurale federale
+### Art. 3 Rapporto con il diritto procedurale federale <a id="art-3"></a>
 
 La presente legge si applica alla coercizione di polizia e alle misure di polizia nell’ambito delle leggi di procedura federali, per quanto queste non contengano disciplinamenti speciali in proposito.
 
-### Art. 4 <a id="art-4"></a>
-
-Legittima difesa e stato di necessità
+### Art. 4 Legittima difesa e stato di necessità <a id="art-4"></a>
 
 La presente legge non si applica in caso di legittima difesa o stato di necessità.
 
 ## Sezione 2: Disposizioni generali
 
-### Art. 5 <a id="art-5"></a>
-
-Coercizione di polizia
+### Art. 5 Coercizione di polizia <a id="art-5"></a>
 
 Per coercizione di polizia s’intende l’uso nei confronti di persone:
 
@@ -74,9 +65,7 @@ Per coercizione di polizia s’intende l’uso nei confronti di persone:
 - b. di mezzi ausiliari;
 - c. di armi.
 
-### Art. 6 <a id="art-6"></a>
-
-Misure di polizia
+### Art. 6 Misure di polizia <a id="art-6"></a>
 
 Per misure di polizia s’intendono:
 
@@ -85,26 +74,21 @@ Per misure di polizia s’intendono:
 - c. la perquisizione di locali e veicoli;
 - d. il sequestro di oggetti.
 
-### Art. 7 <a id="art-7"></a>
-
-Autorità abilitate a far ricorso alla coercizione di polizia e alle misure di polizia
+### Art. 7 Autorità abilitate a far ricorso alla coercizione di polizia e alle misure di polizia <a id="art-7"></a>
 
 Le leggi speciali designano le autorità abilitate a far ricorso alla coercizione di polizia e alle misure di polizia.
 
-### Art. 8 <a id="art-8"></a>
-
-Formazione specifica
+### Art. 8 Formazione specifica <a id="art-8"></a>
 
 Le persone incaricate di applicare la coercizione di polizia e le misure di polizia devono essere istruite in modo specifico a tal fine.
 
-### Art. 9 <a id="art-9"></a>
-
-Principi
+### Art. 9 Principi <a id="art-9"></a>
 
 <sup>1</sup> Ci si può avvalere della coercizione di polizia e delle misure di polizia soltanto per mantenere o ripristinare una situazione legale, segnatamente per:
 
 - a. far fronte a un pericolo;
-- b. proteggere le autorità, gli edifici e le installazioni della Confederazione; c. eseguire il trasporto di persone sottoposte a restrizioni della libertà;
+- b. proteggere le autorità, gli edifici e le installazioni della Confederazione;
+- c. eseguire il trasporto di persone sottoposte a restrizioni della libertà;
 - d. impedire la fuga di persone sottoposte a restrizioni della libertà;
 - e. identificare persone;
 - f. sequestrare oggetti, se una legge lo prevede.
@@ -115,17 +99,13 @@ Principi
 
 <sup>4</sup> Trattamenti crudeli, degradanti o umilianti sono vietati.
 
-### Art. 10 <a id="art-10"></a>
-
-Avvertimento
+### Art. 10 Avvertimento <a id="art-10"></a>
 
 <sup>1</sup> Se le circostanze e lo scopo dell’intervento lo permettono, il ricorso alla coercizione di polizia e alle misure di polizia dev’essere preceduto da un avvertimento.
 
 <sup>2</sup> Per quanto possibile, l’avvertimento dev’essere dato in una lingua comprensibile per l’interessato.
 
-### Art. 11 <a id="art-11"></a>
-
-Uso di armi
+### Art. 11 Uso di armi <a id="art-11"></a>
 
 <sup>1</sup> L’uso di armi deve costituire il provvedimento estremo.
 
@@ -138,23 +118,17 @@ Uso di armi
 
 <sup>4</sup> L’uso di armi deve sempre essere oggetto di un rapporto all’autorità competente.
 
-### Art. 12 <a id="art-12"></a>
-
-Identificabilità
+### Art. 12 Identificabilità <a id="art-12"></a>
 
 Le persone incaricate di applicare la coercizione di polizia e le misure di polizia devono poter essere identificate.
 
 ## Sezione 3: Disposizioni speciali relative alla coercizione di polizia
 
-### Art. 13 <a id="art-13"></a>
-
-Forza fisica
+### Art. 13 Forza fisica <a id="art-13"></a>
 
 Sono vietate le tecniche d’uso della forza fisica che possono pregiudicare notevolmente la salute delle persone interessate, in particolare ostruendone le vie respiratorie.
 
-### Art. 14 <a id="art-14"></a>
-
-Mezzi ausiliari
+### Art. 14 Mezzi ausiliari <a id="art-14"></a>
 
 <sup>1</sup> Il Consiglio federale emana un elenco dei mezzi ausiliari ammessi.
 
@@ -165,9 +139,7 @@ Mezzi ausiliari
 
 <sup>3</sup> Non può ammettere l’uso di mezzi ausiliari che potrebbero ostruire le vie respiratorie; vi rientrano in particolare caschi integrali e bavagli.
 
-### Art. 15 <a id="art-15"></a>
-
-Armi
+### Art. 15 Armi <a id="art-15"></a>
 
 È ammesso l’uso delle seguenti armi:
 
@@ -176,23 +148,17 @@ Armi
 - c. armi da fuoco;
 - d. dispositivi inabilitanti non letali.
 
-### Art. 16 <a id="art-16"></a>
-
-Uso di mezzi ausiliari e di armi in funzione dei compiti
+### Art. 16 Uso di mezzi ausiliari e di armi in funzione dei compiti <a id="art-16"></a>
 
 Il Consiglio federale emana un elenco dei mezzi ausiliari e delle armi ammessi per i singoli compiti.
 
-### Art. 17 <a id="art-17"></a>
-
-Equipaggiamento
+### Art. 17 Equipaggiamento <a id="art-17"></a>
 
 <sup>1</sup> Il Consiglio federale può disciplinare le esigenze tecniche per i mezzi ausiliari e le armi (equipaggiamento) degli organi di polizia della Confederazione.
 
 <sup>2</sup> L’equipaggiamento degli organi di polizia cantonali è retto dal diritto cantonale.
 
-### Art. 18 <a id="art-18"></a>
-
-Consultazione dei Cantoni
+### Art. 18 Consultazione dei Cantoni <a id="art-18"></a>
 
 Il Consiglio federale consulta i Cantoni prima di emanare:
 
@@ -201,9 +167,7 @@ Il Consiglio federale consulta i Cantoni prima di emanare:
 
 ## Sezione 4: Disposizioni speciali relative alle misure di polizia
 
-### Art. 19 <a id="art-19"></a>
-
-Fermo di breve durata
+### Art. 19 Fermo di breve durata <a id="art-19"></a>
 
 <sup>1</sup> Una persona fermata per un breve periodo deve:
 
@@ -212,9 +176,7 @@ Fermo di breve durata
 
 <sup>2</sup> Il fermo può durare solo fintanto che le circostanze lo esigono, ma al massimo 24 ore.
 
-### Art. 20 <a id="art-20"></a>
-
-Perquisizione e tastamento di persone, visita delle zone intime
+### Art. 20 Perquisizione e tastamento di persone, visita delle zone intime <a id="art-20"></a>
 
 <sup>1</sup> Una perquisizione che implica un contatto fisico può essere effettuata soltanto da persone del medesimo sesso della persona perquisita.
 
@@ -224,40 +186,30 @@ Perquisizione e tastamento di persone, visita delle zone intime
 
 <sup>4</sup> La visita delle zone intime personali può essere effettuata soltanto da un medico.
 
-### Art. 21 <a id="art-21"></a>
-
-Sequestro di oggetti
+### Art. 21 Sequestro di oggetti <a id="art-21"></a>
 
 Qualora il sequestro di oggetti non sia retto da disposizioni di una legge speciale, si applica l’articolo 47 della legge federale del 22 marzo 1974[^art_21-1] sul diritto penale amministrativo.
 
-[^art_21-1]: RS 313.0 
+[^art_21-1]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
 
 ## Sezione 5: Assistenza medica e impiego di medicamenti
 
-### Art. 22 <a id="art-22"></a>
-
-Primi soccorsi
+### Art. 22 Primi soccorsi <a id="art-22"></a>
 
 Se la coercizione di polizia provoca un pregiudizio alla salute delle persone, chi l’ha applicata presta i primi soccorsi e, se necessario, ricorre a un’assistenza medica.
 
-### Art. 23 <a id="art-23"></a>
-
-Esame medico
+### Art. 23 Esame medico <a id="art-23"></a>
 
 La persona nei cui confronti è stata applicata la coercizione di polizia o che è tenuta in stato di fermo deve essere sottoposta a esame medico se non può essere escluso un grave pregiudizio alla sua salute.
 
-### Art. 24 <a id="art-24"></a>
-
-Sorveglianza medica
+### Art. 24 Sorveglianza medica <a id="art-24"></a>
 
 Una persona tenuta in stato di fermo o trasportata dev’essere sorvegliata da una persona con una formazione medica se:
 
 - a. per motivi medici è stata sedata mediante medicamenti; o
 - b. un parere medico giudica che siano verosimili complicazioni per la salute.
 
-### Art. 25 <a id="art-25"></a>
-
-Impiego di medicamenti
+### Art. 25 Impiego di medicamenti <a id="art-25"></a>
 
 <sup>1</sup> I medicamenti non possono essere impiegati in luogo e vece di mezzi ausiliari.
 
@@ -265,9 +217,7 @@ Impiego di medicamenti
 
 ## Sezione 6: Trasporto di persone sottoposte a restrizioni della libertà
 
-### Art. 26 <a id="art-26"></a>
-
-Prescrizioni del Consiglio federale
+### Art. 26 Prescrizioni del Consiglio federale <a id="art-26"></a>
 
 <sup>1</sup> Il Consiglio federale emana le prescrizioni necessarie relative al trasporto di persone sottoposte a restrizioni della libertà.
 
@@ -278,9 +228,7 @@ Prescrizioni del Consiglio federale
 - c. le esigenze relative ai mezzi di trasporto;
 - d. quali bisogni delle persone trasportate sono da tenere in considerazione nei trasporti di lunga durata.
 
-### Art. 27 <a id="art-27"></a>
-
-Preparazione del rinvio per via aerea
+### Art. 27 Preparazione del rinvio per via aerea <a id="art-27"></a>
 
 <sup>1</sup> Il rinvio coatto di una persona per via aerea deve essere preparato dalle autorità competenti in funzione delle circostanze concrete.
 
@@ -291,21 +239,17 @@ Preparazione del rinvio per via aerea
 - a. lo chiede;
 - b. vi sono indizi di problemi alla salute.
 
-### Art. 28 <a id="art-28"></a>
-
-Scorta
+### Art. 28 Scorta <a id="art-28"></a>
 
 <sup>1</sup> Le persone oggetto di un rinvio coatto per via aerea devono essere accompagnate da persone che dispongono di una formazione specifica. Durante il rinvio dev’essere data loro la possibilità di rivolgersi a una persona del loro stesso sesso.
 
 <sup>2</sup> Durante il volo, le persone rinviate e la scorta soggiacciono all’autorità del comandante dell’aeromobile.
 
-## Sezione 7: Formazione e formazione continua[^sezione_7_formazione_e_formazione_contin-1]
+## Sezione 7: Formazione e formazione continua**[^sezione_7_formazione_e_formazione_contin-1]**
 
-[^sezione_7_formazione_e_formazione_contin-1]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085). 
+[^sezione_7_formazione_e_formazione_contin-1]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 ([RU **2016** 689](https://fedlex.data.admin.ch/eli/oc/2016/132); [FF **2013** 3085](https://fedlex.data.admin.ch/eli/fga/2013/823)).
 
-### Art. 29 <a id="art-29"></a>
-
-Programmi e coordinamento
+### Art. 29 Programmi e coordinamento <a id="art-29"></a>
 
 <sup>1</sup> Il Consiglio federale disciplina i programmi di formazione e di formazione continua delle persone alle quali sono conferiti compiti che possono includere la coercizione di polizia e misure di polizia nel campo d’applicazione della presente legge.[^art_29-1] Consulta in merito i Cantoni e provvede al coordinamento necessario tra i servizi federali interessati e le autorità cantonali.
 
@@ -313,12 +257,10 @@ Programmi e coordinamento
 
 <sup>3</sup> La Confederazione sostiene i programmi specifici di formazione e di formazione continua delle persone incaricate del rinvio coatto per via aerea.[^art_29-2]
 
-[^art_29-1]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085). 
-[^art_29-2]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085). 
+[^art_29-1]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 ([RU **2016** 689](https://fedlex.data.admin.ch/eli/oc/2016/132); [FF **2013** 3085](https://fedlex.data.admin.ch/eli/fga/2013/823)).
+[^art_29-2]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 ([RU **2016** 689](https://fedlex.data.admin.ch/eli/oc/2016/132); [FF **2013** 3085](https://fedlex.data.admin.ch/eli/fga/2013/823)).
 
-### Art. 30 <a id="art-30"></a>
-
-Contenuto
+### Art. 30 Contenuto <a id="art-30"></a>
 
 La formazione e la formazione continua devono in particolare trattare i temi seguenti:[^art_30-1]
 
@@ -330,7 +272,7 @@ La formazione e la formazione continua devono in particolare trattare i temi seg
 - f. diritti fondamentali, protezione della personalità e diritto procedurale;
 - g. comportamento con persone di diversa provenienza culturale.
 
-[^art_30-1]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085). 
+[^art_30-1]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 ([RU **2016** 689](https://fedlex.data.admin.ch/eli/oc/2016/132); [FF **2013** 3085](https://fedlex.data.admin.ch/eli/fga/2013/823)).
 
 ## Sezione 8: Responsabilità per danni
 
@@ -343,28 +285,32 @@ La formazione e la formazione continua devono in particolare trattare i temi seg
 
 <sup>2</sup> Ove abbia risarcito il danno, la Confederazione ha diritto di regresso contro il Cantone al cui servizio si trova la persona che ha causato il danno. La procedura è retta dall’articolo 10 capoverso 1 della legge del 14 marzo 1958 sulla responsabilità.
 
-[^art_31-1]: RS 170.32 
+[^art_31-1]: [RS **170.32**](https://fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489)
 
 ## Sezione 9: Disposizioni finali
 
-### Art. 32 <a id="art-32"></a>
-
-Modifica del diritto vigente
+### Art. 32 Modifica del diritto vigente <a id="art-32"></a>
 
 La modifica del diritto vigente è disciplinata nell’allegato.
 
-### Art. 33 <a id="art-33"></a>
-
-Referendum ed entrata in vigore
+### Art. 33 Referendum ed entrata in vigore <a id="art-33"></a>
 
 <sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore. Allegato (art. 32)
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-## Modifica del diritto vigente
+Data dell’entrata in vigore: 1° gennaio 2009[^art_33-1]
+
+[^art_33-1]: DCF del 12 nov. 2008.
+
+## Allegato
+
+(art. 32)
+
+### Modifica del diritto vigente
 
 Le leggi federali qui appresso sono modificate come segue:
 
 …[^modifica_del_diritto_vigente-1]
 
-[^modifica_del_diritto_vigente-1]: 
+[^modifica_del_diritto_vigente-1]: Le mod. possono essere consultate alla [RU **2008** 5463](https://fedlex.data.admin.ch/eli/oc/2008/759).
