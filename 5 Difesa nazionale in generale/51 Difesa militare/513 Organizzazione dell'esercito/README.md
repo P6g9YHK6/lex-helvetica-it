@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Settori
 
@@ -18,6 +18,5 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [513.1](513.1%20Ordinanza%20dell%27Assemblea%20federale%20sull%27organizzazione%20dell%27esercito%20%28Organizzazione%20dell%27esercito%2C%20OEs%29.md) | Ordinanza dell'Assemblea federale del 18 marzo 2016 sull'organizzazione dell'esercito (Organizzazione dell'esercito, OEs) | OEs | 2018-01-01 | 2018-01-01 ([RU 2017 2303](https://fedlex.data.admin.ch/eli/oc/2017/217)) |
-| [513.11](513.11%20Ordinanza%20sull%27organizzazione%20dell%27esercito%20%28OOE%29.md) | Ordinanza del 26 novembre 2003 sull'organizzazione dell'esercito (OOE) | OOE | 2004-01-01 | 2015-01-01 ([RU 2013 4465](https://fedlex.data.admin.ch/eli/oc/2013/788)) |
 | [513.111](513.111%20Ordinanza%20del%20DDPS%20sull%27organizzazione%20dell%27esercito%20%28OOE-DDPS%29.md) | Ordinanza del DDPS del 28 novembre 2003 sull'organizzazione dell'esercito (OOE-DDPS) | OOE-DDPS | 2004-01-01 | 2016-01-01 ([RU 2015 4915](https://fedlex.data.admin.ch/eli/oc/2015/803)) |
 | [513.12](513.12%20Ordinanza%20sullo%20stato%20maggiore%20del%20Consiglio%20federale%20Centrale%20nazionale%20d%27allarme%20%28OSMCN%29.md) | Ordinanza del 21 maggio 2008 sullo stato maggiore del Consiglio federale Centrale nazionale d'allarme (OSMCN) | OSMCN | 2008-06-15 | 2016-07-01 ([RU 2016 2101](https://fedlex.data.admin.ch/eli/oc/2016/342)) |
