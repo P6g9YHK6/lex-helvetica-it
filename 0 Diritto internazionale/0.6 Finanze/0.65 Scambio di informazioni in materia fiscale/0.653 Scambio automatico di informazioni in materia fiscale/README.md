@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.653.1](0.653.1%20Accordo%20multilaterale%20tra%20autorit%C3%A0%20competenti%20concernente%20lo%20scambio%20automatico%E2%80%A6%20%28con%20all.%29.md) | Accordo multilaterale del 29 ottobre 2014 tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari (con all.) |  | 2017-01-01 | 2018-01-01 ([RU 2017 7673](https://fedlex.data.admin.ch/eli/oc/2017/840)) |
+| [0.653.211.8](0.653.211.8%20Scambio%20di%20lettere%20con%20il%20Sudafrica%20sull%27applicabilit%C3%A0%20della%20Convenzione%20sull%27assistenza%E2%80%A6%20%282017%29.md) | Scambio di lettere del 1/7 dicembre 2017 tra la Svizzera e il Sudafrica sull'applicabilità della Convenzione sull'assistenza amministrativa a periodi fiscali antecedenti |  | 2018-01-01 | 2018-01-01 ([RU 2018 1197](https://fedlex.data.admin.ch/eli/oc/2018/184)) |
 | [0.653.215.8](0.653.215.8%20Scambio%20di%20lettere%20con%20l%27Australia%20concernente%20l%27applicazione%20anticipata%20della%20Convenzione%E2%80%A6%20%282016%29.md) | Scambio di lettere dell'8/14 dicembre 2016 tra la Svizzera e l'Australia concernente l'applicazione anticipata della Convenzione sull'assistenza amministrativa |  | 2017-01-01 | 2017-01-01 ([RU 2016 5279](https://fedlex.data.admin.ch/eli/oc/2016/831)) |
 | [0.653.223.2](0.653.223.2%20Scambio%20di%20lettere%20con%20il%20Canada%20in%20merito%20all%27applicazione%20anticipata%20della%20Convenzione%E2%80%A6%20%282016%29.md) | Scambio di lettere del 9/22 dicembre 2016 tra la Svizzera e il Canada in merito all'applicazione anticipata della Convenzione sull'assistenza amministrativa |  | 2017-01-01 | 2017-10-17 ([RU 2017 5241](https://fedlex.data.admin.ch/eli/oc/2017/581)) |
 | [0.653.228.1](0.653.228.1%20Scambio%20di%20lettere%20con%20la%20Repubblica%20di%20Corea%20concernente%20l%27applicazione%20anticipata%E2%80%A6%20%282016%29.md) | Scambio di lettere del 26 ottobre/16 novembre 2016 tra la Svizzera e la Repubblica di Corea concernente l'applicazione anticipata della Convenzione sull'assistenza amministrativa |  | 2017-01-01 | 2017-01-01 ([RU 2016 5283](https://fedlex.data.admin.ch/eli/oc/2016/832)) |
