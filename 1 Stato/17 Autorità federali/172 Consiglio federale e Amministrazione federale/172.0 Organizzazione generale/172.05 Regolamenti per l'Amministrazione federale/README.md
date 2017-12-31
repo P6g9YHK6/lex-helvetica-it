@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.056.1](172.056.1%20Legge%20federale%20sugli%20acquisti%20pubblici%20%28LAPub%29.md) | Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub) | LAPub | 1996-01-01 | 2016-01-01 ([RU 2015 4743](https://fedlex.data.admin.ch/eli/oc/2015/777)) |
+| [172.056.1](172.056.1%20Legge%20federale%20sugli%20acquisti%20pubblici%20%28LAPub%29.md) | Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub) | LAPub | 1996-01-01 | 2018-01-01 ([RU 2017 7267](https://fedlex.data.admin.ch/eli/oc/2017/791)) |
 | [172.056.11](172.056.11%20Ordinanza%20sugli%20acquisti%20pubblici%20%28OAPub%29.md) | Ordinanza dell'11 dicembre 1995 sugli acquisti pubblici (OAPub) | OAPub | 1996-01-01 | 2018-01-01 ([RU 2017 5161](https://fedlex.data.admin.ch/eli/oc/2017/568)) |
 | [172.056.111](172.056.111%20Ordinanza%20del%20DATEC%20sull%27esenzione%20dall%27assoggettamento%20al%20diritto%20sugli%20acquisti%20pubblici.md) | Ordinanza del DATEC del 18 luglio 2002 sull'esenzione dall'assoggettamento al diritto sugli acquisti pubblici |  | 2002-09-01 | 2007-10-01 ([RU 2007 4519](https://fedlex.data.admin.ch/eli/oc/2007/634)) |
 | [172.056.12](172.056.12%20Ordinanza%20del%20DEFR%20sull%27adeguamento%20dei%20valori%20soglia%20degli%20acquisti%20pubblici%20per%20gli%20anni%202016%E2%80%A6.md) | Ordinanza del DEFR del 23 novembre 2015 sull'adeguamento dei valori soglia degli acquisti pubblici per gli anni 2016 e 2017 |  | 2016-01-01 | 2016-01-01 ([RU 2015 4743](https://fedlex.data.admin.ch/eli/oc/2015/777)) |
