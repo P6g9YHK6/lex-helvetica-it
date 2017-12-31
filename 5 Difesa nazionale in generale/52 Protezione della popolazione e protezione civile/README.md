@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
@@ -24,4 +24,5 @@
 | [520.3](520.3%20Legge%20federale%20sulla%20protezione%20dei%20beni%20culturali%20in%20caso%20di%20conflitti%20armati%2C%20catastrofi%E2%80%A6%20%28LPBC%29.md) | Legge federale del 20 giugno 2014 sulla protezione dei beni culturali in caso di conflitti armati, catastrofi e situazioni d'emergenza (LPBC) | LPBC | 2015-01-01 | 2016-01-01 ([RU 2015 4747](https://fedlex.data.admin.ch/eli/oc/2015/779)) |
 | [520.31](520.31%20Ordinanza%20sulla%20protezione%20dei%20beni%20culturali%20in%20caso%20di%20conflitti%20armati%2C%20catastrofi%E2%80%A6%20%28OPBC%29.md) | Ordinanza del 29 ottobre 2014 sulla protezione dei beni culturali in caso di conflitti armati, catastrofi e situazioni d'emergenza (OPBC) | OPBC | 2015-01-01 | 2016-01-01 ([RU 2015 4751](https://fedlex.data.admin.ch/eli/oc/2015/780)) |
 | [520.311](520.311%20Ordinanza%20del%20DDPS%20sulle%20documentazioni%20di%20sicurezza%20e%20le%20riproduzioni%20fotografiche%E2%80%A6%20%28ODSRS%29.md) | Ordinanza del DDPS del 5 aprile 2016 sulle documentazioni di sicurezza e le riproduzioni fotografiche di sicurezza (ODSRS) | ODSRS | 2016-05-01 | 2016-05-01 ([RU 2016 1153](https://fedlex.data.admin.ch/eli/oc/2016/215)) |
+| [520.312](520.312%20Ordinanza%20del%20DDPS%20sulla%20segnalazione%20dei%20beni%20culturali%20e%20del%20personale%20responsabile%E2%80%A6%20%28OSBC%29.md) | Ordinanza del DDPS del 14 novembre 2017 sulla segnalazione dei beni culturali e del personale responsabile della protezione dei beni culturali (OSBC) | OSBC | 2018-01-01 | 2018-01-01 ([RU 2017 6283](https://fedlex.data.admin.ch/eli/oc/2017/693)) |
 | [523.51](523.51%20Ordinanza%20dell%27Ufficio%20federale%20della%20protezione%20della%20popolazione%20sull%27istruzione%20del%20personale%E2%80%A6.md) | Ordinanza dell'Ufficio federale della protezione della popolazione del 12 dicembre 2002 sull'istruzione del personale insegnante |  | 2003-01-01 | 2004-01-01 ([RU 2003 5187](https://fedlex.data.admin.ch/eli/oc/2003/763)) |
