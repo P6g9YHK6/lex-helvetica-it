@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -11,7 +11,6 @@
 | [420.1](420.1%20Legge%20federale%20sulla%20promozione%20della%20ricerca%20e%20dell%27innovazione%20%28LPRI%29.md) | Legge federale del 14 dicembre 2012 sulla promozione della ricerca e dell'innovazione (LPRI) | LPRI | 2014-01-01 | 2018-01-01 ([RU 2017 131](https://fedlex.data.admin.ch/eli/oc/2017/39)) |
 | [420.11](420.11%20Ordinanza%20relativa%20alla%20legge%20federale%20sulla%20promozione%20della%20ricerca%20e%20dell%27innovazione%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 29 novembre 2013 relativa alla legge federale sulla promozione della ricerca e dell'innovazione (Ordinanza sulla promozione della ricerca e dell'innovazione, O-LPRI) | O-LPRI | 2014-01-01 | 2018-01-01 ([RU 2017 6607](https://fedlex.data.admin.ch/eli/oc/2017/733)) |
 | [420.111](420.111%20Ordinanza%20del%20DEFR%20concernente%20l%27ordinanza%20sulla%20promozione%20della%20ricerca%E2%80%A6%20%28O-LPRI-DEFR%29.md) | Ordinanza del DEFR del 9 dicembre 2013 concernente l'ordinanza sulla promozione della ricerca e dell'innovazione (O-LPRI-DEFR) | O-LPRI-DEFR | 2014-01-01 | 2016-11-01 ([RU 2016 3567](https://fedlex.data.admin.ch/eli/oc/2016/599)) |
-| [420.124.1](420.124.1%20Regolamento%20interno%20della%20Commissione%20per%20la%20tecnologia%20e%20l%27innovazione%20%28CTI%29.md) | Regolamento interno del 21 ottobre 2010 della Commissione per la tecnologia e l'innovazione (CTI) | CTI | 2011-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [420.126](420.126%20Ordinanza%20sulle%20misure%20per%20la%20partecipazione%20della%20Svizzera%20ai%20programmi%20quadro%20dell%27Unione%E2%80%A6%20%28OPQRI%29%20%282014%29.md) | Ordinanza del 12 settembre 2014 sulle misure per la partecipazione della Svizzera ai programmi quadro dell'Unione europea nel settore della ricerca e dell'innovazione (OPQRI) | OPQRI | 2014-10-01 | 2018-01-01 ([RU 2017 6607](https://fedlex.data.admin.ch/eli/oc/2017/733)) |
 | [420.130](420.130%20Decreto%20federale%20che%20approva%20l%27accordo%20di%20cooperazione%20scientifica%20e%20tecnologica%20con%E2%80%A6%20%282002%C2%962006%29.md) | Decreto federale del 18 giugno 2004 che approva l'accordo di cooperazione scientifica e tecnologica tra la Confederazione Svizzera e le Comunità Europee in vista della partecipazione della Svizzera al sesto programma quadro dell'UE (20022006) |  | 2004-01-01 | 2004-01-01 ([RU 2005 5055](https://fedlex.data.admin.ch/eli/oc/2005/705)) |
 | [420.142](420.142%20Regolamento%20del%20Fondo%20nazionale%20svizzero%20sulla%20concessione%20di%20sussidi.md) | Regolamento del Fondo nazionale svizzero del 27 marzo 2015 sulla concessione di sussidi |  | 2016-01-01 | 2016-01-01 ([RU 2023 535](https://fedlex.data.admin.ch/eli/oc/2023/535)) |
