@@ -3,28 +3,28 @@ sr: "364"
 title: "Legge federale del 20 marzo 2008 sulla coercizione di polizia e le misure di polizia negli ambiti di competenza della Confederazione (Legge sulla coercizione, LCoe)"
 short: "LCoe"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20170101/it"
-version_date: "2017-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20180101/it"
+version_date: "2018-01-01"
 type: "Legge federale"
 adopted: "2008-03-20"
 in_force_since: "2009-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Legge federale sulla coercizione di polizia e le misure di polizia negli ambiti di competenza della Confederazione 
+# Legge federale sulla coercizione di polizia e le misure di polizia negli ambiti di competenza della Confederazione
 
-## (Legge sulla coercizione, LCoe)
+(Legge sulla coercizione, LCoe)
 
-del 20 marzo 2008 (Stato 1° gennaio 2017)
+del 20 marzo 2008 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 57 capoverso 2, 121 e 123 capoverso 1 della Costituzione federale[^legge_sulla_coercizione_lcoe-1]; visto il messaggio del Consiglio federale del 18 gennaio 2006[^legge_sulla_coercizione_lcoe-2],
+visti gli articoli 57 capoverso 2, 121 e 123 capoverso 1 della Costituzione federale[^preamble-1]; visto il messaggio del Consiglio federale del 18 gennaio 2006[^preamble-2],
 
 decreta:
 
-[^legge_sulla_coercizione_lcoe-1]: RS 101 
-[^legge_sulla_coercizione_lcoe-2]: FF 2006 2327 
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [FF **2006** 2327](https://fedlex.data.admin.ch/eli/fga/2006/250)
 
 ## Sezione 1: Oggetto e campo d’applicazione
 
@@ -42,9 +42,10 @@ La presente legge disciplina i principi della coercizione di polizia e delle mis
 - d. a tutte le autorità cantonali che su mandato di un’autorità federale effettuano trasporti di persone sottoposte a restrizioni della libertà;
 - e. ai privati di cui queste autorità si avvalgono per l’adempimento dei loro compiti.
 
-<sup>2</sup> La presente legge si applica all’esercito solo per quanto presti servizio d’appoggio in Svizzera a favore delle autorità civili della Confederazione.
+<sup>2</sup> La presente legge si applica all’esercito solo per quanto presti servizio d’appoggio o aiuto spontaneo in Svizzera a favore di organi di polizia civili della Confederazione o dei Cantoni oppure a favore del Corpo delle guardie di confine.[^art_2-2]
 
-[^art_2-1]: Nuovo testo giusta il n. II 11 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093). 
+[^art_2-1]: Nuovo testo giusta il n. II 11 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 ([RU **2010** 3267](https://fedlex.data.admin.ch/eli/oc/2010/444);[FF **2008** 7093](https://fedlex.data.admin.ch/eli/fga/2008/1395)).
+[^art_2-2]: Nuovo testo giusta il n. 5 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018 ([RU **2016** 4277](https://fedlex.data.admin.ch/eli/oc/2016/714), [**2017** 2297](https://fedlex.data.admin.ch/eli/oc/2017/215); [FF **2014** 5939](https://fedlex.data.admin.ch/eli/fga/2014/1566)).
 
 ### Art. 3 Rapporto con il diritto procedurale federale <a id="art-3"></a>
 
@@ -73,9 +74,7 @@ Per misure di polizia s’intendono:
 - c. la perquisizione di locali e veicoli;
 - d. il sequestro di oggetti.
 
-### Art. 7 <a id="art-7"></a>
-
-Autorità abilitate a far ricorso alla coercizione di polizia e alle misure di polizia
+### Art. 7 Autorità abilitate a far ricorso alla coercizione di polizia e alle misure di polizia <a id="art-7"></a>
 
 Le leggi speciali designano le autorità abilitate a far ricorso alla coercizione di polizia e alle misure di polizia.
 
@@ -88,7 +87,8 @@ Le persone incaricate di applicare la coercizione di polizia e le misure di poli
 <sup>1</sup> Ci si può avvalere della coercizione di polizia e delle misure di polizia soltanto per mantenere o ripristinare una situazione legale, segnatamente per:
 
 - a. far fronte a un pericolo;
-- b. proteggere le autorità, gli edifici e le installazioni della Confederazione; c. eseguire il trasporto di persone sottoposte a restrizioni della libertà;
+- b. proteggere le autorità, gli edifici e le installazioni della Confederazione;
+- c. eseguire il trasporto di persone sottoposte a restrizioni della libertà;
 - d. impedire la fuga di persone sottoposte a restrizioni della libertà;
 - e. identificare persone;
 - f. sequestrare oggetti, se una legge lo prevede.
@@ -190,7 +190,7 @@ Il Consiglio federale consulta i Cantoni prima di emanare:
 
 Qualora il sequestro di oggetti non sia retto da disposizioni di una legge speciale, si applica l’articolo 47 della legge federale del 22 marzo 1974[^art_21-1] sul diritto penale amministrativo.
 
-[^art_21-1]: RS 313.0 
+[^art_21-1]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
 
 ## Sezione 5: Assistenza medica e impiego di medicamenti
 
@@ -245,9 +245,9 @@ Una persona tenuta in stato di fermo o trasportata dev’essere sorvegliata da u
 
 <sup>2</sup> Durante il volo, le persone rinviate e la scorta soggiacciono all’autorità del comandante dell’aeromobile.
 
-## Sezione 7: Formazione e formazione continua[^sezione_7_formazione_e_formazione_contin-1]
+## Sezione 7: Formazione e formazione continua**[^sezione_7_formazione_e_formazione_contin-1]**
 
-[^sezione_7_formazione_e_formazione_contin-1]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085). 
+[^sezione_7_formazione_e_formazione_contin-1]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 ([RU **2016** 689](https://fedlex.data.admin.ch/eli/oc/2016/132); [FF **2013** 3085](https://fedlex.data.admin.ch/eli/fga/2013/823)).
 
 ### Art. 29 Programmi e coordinamento <a id="art-29"></a>
 
@@ -257,8 +257,8 @@ Una persona tenuta in stato di fermo o trasportata dev’essere sorvegliata da u
 
 <sup>3</sup> La Confederazione sostiene i programmi specifici di formazione e di formazione continua delle persone incaricate del rinvio coatto per via aerea.[^art_29-2]
 
-[^art_29-1]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085). 
-[^art_29-2]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085). 
+[^art_29-1]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 ([RU **2016** 689](https://fedlex.data.admin.ch/eli/oc/2016/132); [FF **2013** 3085](https://fedlex.data.admin.ch/eli/fga/2013/823)).
+[^art_29-2]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 ([RU **2016** 689](https://fedlex.data.admin.ch/eli/oc/2016/132); [FF **2013** 3085](https://fedlex.data.admin.ch/eli/fga/2013/823)).
 
 ### Art. 30 Contenuto <a id="art-30"></a>
 
@@ -272,7 +272,7 @@ La formazione e la formazione continua devono in particolare trattare i temi seg
 - f. diritti fondamentali, protezione della personalità e diritto procedurale;
 - g. comportamento con persone di diversa provenienza culturale.
 
-[^art_30-1]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085). 
+[^art_30-1]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 ([RU **2016** 689](https://fedlex.data.admin.ch/eli/oc/2016/132); [FF **2013** 3085](https://fedlex.data.admin.ch/eli/fga/2013/823)).
 
 ## Sezione 8: Responsabilità per danni
 
@@ -285,7 +285,7 @@ La formazione e la formazione continua devono in particolare trattare i temi seg
 
 <sup>2</sup> Ove abbia risarcito il danno, la Confederazione ha diritto di regresso contro il Cantone al cui servizio si trova la persona che ha causato il danno. La procedura è retta dall’articolo 10 capoverso 1 della legge del 14 marzo 1958 sulla responsabilità.
 
-[^art_31-1]: RS 170.32 
+[^art_31-1]: [RS **170.32**](https://fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489)
 
 ## Sezione 9: Disposizioni finali
 
@@ -297,18 +297,20 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 <sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore. Allegato (art. 32)
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-## Modifica del diritto vigente
+Data dell’entrata in vigore: 1° gennaio 2009[^art_33-1]
+
+[^art_33-1]: DCF del 12 nov. 2008.
+
+## Allegato
+
+(art. 32)
+
+### Modifica del diritto vigente
 
 Le leggi federali qui appresso sono modificate come segue:
 
 …[^modifica_del_diritto_vigente-1]
 
-[^modifica_del_diritto_vigente-1]: 
-
-Data dell’entrata in vigore: 1° gennaio 200910
-
-<sup>10</sup> DCF del 12 nov. 2008. 
-
-Le mod. possono essere consultate alla RU 2008 5463.
+[^modifica_del_diritto_vigente-1]: Le mod. possono essere consultate alla [RU **2008** 5463](https://fedlex.data.admin.ch/eli/oc/2008/759).
