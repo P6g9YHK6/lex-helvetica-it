@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [510.30](510.30%20Ordinanza%20dell%27Assemblea%20federale%20sull%27amministrazione%20dell%27esercito%20%28OAE-AF%29.md) | Ordinanza dell'Assemblea federale del 30 marzo 1949 sull'amministrazione dell'esercito (OAE-AF) | OAE-AF | 1950-01-01 | 2007-01-01 ([RU 2006 5599](https://fedlex.data.admin.ch/eli/oc/2006/826)) |
+| [510.30](510.30%20Ordinanza%20dell%27Assemblea%20federale%20sull%27amministrazione%20dell%27esercito%20%28OAE-AF%29.md) | Ordinanza dell'Assemblea federale del 30 marzo 1949 sull'amministrazione dell'esercito (OAE-AF) | OAE-AF | 1950-01-01 | 2018-01-01 ([RU 1968 74](https://fedlex.data.admin.ch/eli/oc/1968/73_73_74)) |
 | [510.301](510.301%20Ordinanza%20concernente%20l%27amministrazione%20dell%27esercito%20%28OAE%29.md) | Ordinanza del 29 novembre 1995 concernente l'amministrazione dell'esercito (OAE) | OAE | 1996-01-01 | 2014-04-14 ([RU 2014 771](https://fedlex.data.admin.ch/eli/oc/2014/170)) |
 | [510.301.1](510.301.1%20Ordinanza%20del%20DDPS%20concernente%20l%27amministrazione%20dell%27esercito%20%28OAE-DDPS%29.md) | Ordinanza del DDPS del 12 dicembre 1995 concernente l'amministrazione dell'esercito (OAE-DDPS) | OAE-DDPS | 1996-01-01 | 2014-04-14 ([RU 2014 775](https://fedlex.data.admin.ch/eli/oc/2014/171)) |
 | [510.32](510.32%20Ordinanza%20concernente%20i%20poteri%20di%20polizia%20dell%27esercito%20%28OPPE%29.md) | Ordinanza del 26 ottobre 1994 concernente i poteri di polizia dell'esercito (OPPE) | OPPE | 1995-01-01 | 2009-01-01 ([RU 2008 5475](https://fedlex.data.admin.ch/eli/oc/2008/760)) |
