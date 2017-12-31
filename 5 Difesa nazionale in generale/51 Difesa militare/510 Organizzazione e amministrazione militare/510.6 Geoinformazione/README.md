@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -18,4 +18,3 @@
 | [510.625](510.625%20Ordinanza%20sui%20nomi%20geografici%20%28ONGeo%29.md) | Ordinanza del 21 maggio 2008 sui nomi geografici (ONGeo) | ONGeo | 2008-07-01 | 2017-07-01 ([RU 2017 3459](https://fedlex.data.admin.ch/eli/oc/2017/376)) |
 | [510.626](510.626%20Ordinanza%20sulla%20misurazione%20nazionale%20%28OMN%29.md) | Ordinanza del 21 maggio 2008 sulla misurazione nazionale (OMN) | OMN | 2008-07-01 | 2008-07-01 ([RU 2008 2871](https://fedlex.data.admin.ch/eli/oc/2008/394)) |
 | [510.626.1](510.626.1%20Ordinanza%20del%20DDPS%20sulla%20misurazione%20nazionale%20%28OMN-DDPS%29.md) | Ordinanza del DDPS del 5 giugno 2008 sulla misurazione nazionale (OMN-DDPS) | OMN-DDPS | 2008-07-01 | 2017-08-01 ([RU 2017 3685](https://fedlex.data.admin.ch/eli/oc/2017/419)) |
-| [510.661](510.661%20Ordinanza%20sull%27esecuzione%20di%20procedure%20di%20sicurezza%20relative%20alle%20aziende%20nel%20quadro%20dei%20programmi%E2%80%A6.md) | Ordinanza del 6 giugno 2014 sull'esecuzione di procedure di sicurezza relative alle aziende nel quadro dei programmi europei di navigazione satellitare Galileo ed EGNOS |  | 2014-07-01 | 2014-07-01 ([RU 2014 1457](https://fedlex.data.admin.ch/eli/oc/2014/310)) |
