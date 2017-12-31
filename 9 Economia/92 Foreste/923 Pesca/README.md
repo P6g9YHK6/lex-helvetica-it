@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [923.0](923.0%20Legge%20federale%20sulla%20pesca%20%28LFSP%29.md) | Legge federale del 21 giugno 1991 sulla pesca (LFSP) | LFSP | 1994-01-01 | 2017-05-01 ([RU 2017 249](https://fedlex.data.admin.ch/eli/oc/2017/62)) |
 | [923.01](923.01%20Ordinanza%20concernente%20la%20legge%20federale%20sulla%20pesca%20%28OLFP%29.md) | Ordinanza del 24 novembre 1993 concernente la legge federale sulla pesca (OLFP) | OLFP | 1994-01-01 | 2017-05-01 ([RU 2017 2613](https://fedlex.data.admin.ch/eli/oc/2017/249)) |
-| [923.31](923.31%20Ordinanza%20del%20DATEC%20concernente%20la%20pesca%20nel%20Lago%20Superiore%20di%20Costanza.md) | Ordinanza del DATEC del 9 ottobre 1997 concernente la pesca nel Lago Superiore di Costanza |  | 1997-11-15 | 2017-03-15 ([RU 2017 693](https://fedlex.data.admin.ch/eli/oc/2017/127)) |
+| [923.31](923.31%20Ordinanza%20del%20DATEC%20concernente%20la%20pesca%20nel%20Lago%20Superiore%20di%20Costanza.md) | Ordinanza del DATEC del 9 ottobre 1997 concernente la pesca nel Lago Superiore di Costanza |  | 1997-11-15 | 2018-01-01 ([RU 2017 7621](https://fedlex.data.admin.ch/eli/oc/2017/826)) |
