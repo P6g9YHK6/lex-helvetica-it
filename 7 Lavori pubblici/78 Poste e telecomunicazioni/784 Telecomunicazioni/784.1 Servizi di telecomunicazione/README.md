@@ -2,18 +2,17 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [784.10](784.10%20Legge%20sulle%20telecomunicazioni%20%28LTC%29.md) | Legge del 30 aprile 1997 sulle telecomunicazioni (LTC) | LTC | 1997-10-20 | 2017-12-01 ([RU 2017 5929](https://fedlex.data.admin.ch/eli/oc/2017/648)) |
-| [784.101.1](784.101.1%20Ordinanza%20sui%20servizi%20di%20telecomunicazione%20%28OST%29.md) | Ordinanza del 9 marzo 2007 sui servizi di telecomunicazione (OST) | OST | 2007-04-01 | 2016-06-13 ([RU 2016 179](https://fedlex.data.admin.ch/eli/oc/2016/24)) |
+| [784.101.1](784.101.1%20Ordinanza%20sui%20servizi%20di%20telecomunicazione%20%28OST%29.md) | Ordinanza del 9 marzo 2007 sui servizi di telecomunicazione (OST) | OST | 2007-04-01 | 2018-01-01 ([RU 2017 13](https://fedlex.data.admin.ch/eli/oc/2017/4)) |
 | [784.101.112](784.101.112%20Ordinanza%20della%20Commissione%20federale%20delle%20comunicazioni%20concernente%20la%20legge%20sulle%E2%80%A6.md) | Ordinanza della Commissione federale delle comunicazioni del 17 novembre 1997 concernente la legge sulle telecomunicazioni |  | 1998-01-01 | 2015-11-01 ([RU 2015 1251](https://fedlex.data.admin.ch/eli/oc/2015/256)) |
 | [784.101.113](784.101.113%20Ordinanza%20dell%27UFCOM%20sui%20servizi%20di%20telecomunicazione%20e%20gli%20elementi%20d%27indirizzo.md) | Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo |  | 1998-01-01 | 2017-11-01 ([RU 2017 5223](https://fedlex.data.admin.ch/eli/oc/2017/575)) |
 | [784.101.115](784.101.115%20Regolamento%20interno%20della%20Commissione%20federale%20delle%20comunicazioni.md) | Regolamento interno della Commissione federale delle comunicazioni |  | 1997-12-15 | 2010-01-01 ([RU 2009 5835](https://fedlex.data.admin.ch/eli/oc/2009/706)) |
-| [784.101.12](784.101.12%20Ordinanza%20del%20DATEC%20sui%20collegamenti%20di%20telecomunicazione%20al%20di%20fuori%20dei%20centri%20abitati.md) | Ordinanza del DATEC del 15 dicembre 1997 sui collegamenti di telecomunicazione al di fuori dei centri abitati |  | 1998-01-01 | 2014-01-01 ([RU 2013 4077](https://fedlex.data.admin.ch/eli/oc/2013/744)) |
 | [784.101.2](784.101.2%20Ordinanza%20sugli%20impianti%20di%20telecomunicazione%20%28OIT%29.md) | Ordinanza del 25 novembre 2015 sugli impianti di telecomunicazione (OIT) | OIT | 2016-06-13 | 2017-09-01 ([RU 2017 4151](https://fedlex.data.admin.ch/eli/oc/2017/495)) |
 | [784.101.21](784.101.21%20Ordinanza%20dell%27UFCOM%20sugli%20impianti%20di%20telecomunicazione%20%28OOIT%29.md) | Ordinanza dell'UFCOM sugli impianti di telecomunicazione (OOIT) | OOIT | 2016-06-13 | 2017-06-01 ([RU 2017 3201](https://fedlex.data.admin.ch/eli/oc/2017/318)) |
 | [784.102.1](784.102.1%20Ordinanza%20sulla%20gestione%20delle%20frequenze%20e%20sulle%20concessioni%20di%20radiocomunicazione%20%28OGC%29.md) | Ordinanza del 9 marzo 2007 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OGC) | OGC | 2007-04-01 | 2017-12-01 ([RU 2017 5931](https://fedlex.data.admin.ch/eli/oc/2017/649)) |
