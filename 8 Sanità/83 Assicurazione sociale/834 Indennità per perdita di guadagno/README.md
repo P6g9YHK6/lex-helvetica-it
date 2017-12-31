@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [834.1](834.1%20Legge%20federale%20sulle%20indennit%C3%A0%20di%20perdita%20di%20guadagno%20%28Legge%20sulle%20indennit%C3%A0%20di%20perdita%20di%20guadagno%E2%80%A6.md) | Legge federale del 25 settembre 1952 sulle indennità di perdita di guadagno (Legge sulle indennità di perdita di guadagno, LIPG) | LIPG | 1953-01-01 | 2017-01-01 ([RU 2016 4277](https://fedlex.data.admin.ch/eli/oc/2016/714)) |
+| [834.1](834.1%20Legge%20federale%20sulle%20indennit%C3%A0%20di%20perdita%20di%20guadagno%20%28Legge%20sulle%20indennit%C3%A0%20di%20perdita%20di%20guadagno%E2%80%A6.md) | Legge federale del 25 settembre 1952 sulle indennità di perdita di guadagno (Legge sulle indennità di perdita di guadagno, LIPG) | LIPG | 1953-01-01 | 2018-01-01 ([RU 2017 2297](https://fedlex.data.admin.ch/eli/oc/2017/215)) |
 | [834.11](834.11%20Ordinanza%20sulle%20indennit%C3%A0%20di%20perdita%20di%20guadagno%20%28OIPG%29.md) | Ordinanza del 24 novembre 2004 sulle indennità di perdita di guadagno (OIPG) | OIPG | 2005-07-01 | 2016-07-01 ([RU 2016 1897](https://fedlex.data.admin.ch/eli/oc/2016/331)) |
