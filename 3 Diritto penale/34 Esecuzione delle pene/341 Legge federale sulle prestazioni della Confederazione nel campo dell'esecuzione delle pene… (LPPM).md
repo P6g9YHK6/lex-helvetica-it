@@ -3,17 +3,17 @@ sr: "341"
 title: "Legge federale del 5 ottobre 1984 sulle prestazioni della Confederazione nel campo dell'esecuzione delle pene e delle misure"
 short: "LPPM"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/1934_1934_1934"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1986/1934_1934_1934/20080101/it"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1986/1934_1934_1934/20180101/it"
+version_date: "2018-01-01"
 type: "Legge federale"
 adopted: "1984-10-05"
 in_force_since: "1987-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Legge federale sulle prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle misure 
+# Legge federale sulle prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle misure
 
-del 5 ottobre 1984 (Stato 1° gennaio 2008)
+del 5 ottobre 1984 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -21,8 +21,8 @@ visto l’articolo 64<sup>bis</sup> della Costituzione federale[^preamble-1]; vi
 
 decreta:
 
-[^preamble-1]: [CS 1 3]. Alla disp. menzionata corrisponde ora l’art. 123 cpv. 2 della Cost. del 18 apr. 1999 (RS 101). 
-[^preamble-2]: FF 1981 III 677 
+[^preamble-1]: RU **1986** 1943 [CS **1** 3]. Alla disp. menzionata corrisponde ora l’art. 123 cpv. 2 della Cost. del 18 apr. 1999 (RS **101**).
+[^preamble-2]: [FF **1981** III 677](https://fedlex.data.admin.ch/eli/fga/1981/3_737_705_677)
 
 ## Sezione 1: Scopo
 
@@ -33,7 +33,7 @@ Le prestazioni previste nella presente legge devono contribuire:
 - a.[^art_1-1] a garantire l’applicazione uniforme delle prescrizioni e dei principi dell’esecuzione delle pene e delle misure;
 - b. ad approntare le basi necessarie per futuri sviluppi in questo settore.
 
-[^art_1-1]: Nuovo testo giusta il n. II 3 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). 
+[^art_1-1]: Nuovo testo giusta il n. II 3 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
 
 ## Sezione 2: Sussidi di costruzione
 
@@ -41,31 +41,29 @@ Le prestazioni previste nella presente legge devono contribuire:
 
 <sup>1</sup> La Confederazione sussidia la costruzione, nei limiti dei crediti stanziati, l’ampliamento e la trasformazione dei seguenti istituti, pubblici e privati:[^art_2-1]
 
-- a. stabilimenti per l’esecuzione di pene di reclusione e di detenzione (art. 37 Codice penale, CP[^art_2-2];
+- a. stabilimenti per l’esecuzione di pene di reclusione e di detenzione (art. 37 Codice penale, CP[^art_2-2]);
 - b. stabilimenti e sezioni di stabilimenti specializzate per l’esecuzione di pene privative della libertà di breve durata (art. 37<sup>bis</sup> e 39 CP);
 - c. stabilimenti per misure di sicurezza sottoposti ad una autorità competente per l’esecuzione delle pene e delle misure (art. 42 a 44 CP);
 - d. case d’educazione al lavoro per giovani adulti (art. 100<sup>bis</sup> CP);
-- e. sezioni specializzate per persone penalmente collocate in stabilimenti non sottoposti ad un’autorità competente per l’esecuzione delle pene e delle mi-sure (art. 40, 42 a 44 e 100<sup>bis</sup> CP);
+- e. sezioni specializzate per persone penalmente collocate in stabilimenti non sottoposti ad un’autorità competente per l’esecuzione delle pene e delle misure (art. 40, 42 a 44 e 100<sup>bis</sup> CP);
 - f. istituti specializzati per persone liberate condizionalmente o a titolo di prova o condannate con sospensione condizionale della pena (art. 38, 41 e 45 CP);
 - g. case per fanciulli e adolescenti, nelle quali almeno un terzo dei giorni di permanenza riguardi persone penalmente collocate oppure quando tali case siano indispensabili all’esecuzione di misure penali (art. 82 segg. e 89 segg. CP).
 
 <sup>2</sup> La Confederazione può sussidiare la costruzione, l’ampliamento e la trasformazione di istituti specializzati per fanciulli, adolescenti e giovani adulti fino a 22 anni, il cui comportamento sociale è particolarmente turbato, purché questi istituti accolgano anche persone penalmente collocate.[^art_2-3]
 
-<sup>3</sup> L’Assemblea federale stabilisce, con il bilancio di previsione, l’importo massimo dei sussidi che possono essere assegnati durante l’anno di preventivo.[^art_2-4]
+<sup>3</sup> Mediante decreto federale semplice, l’Assemblea federale accorda un credito d’impegno pluriennale per le assegnazioni di cui ai capoversi 1 e 2.[^art_2-4]
 
-[^art_2-1]: Nuovo testo giusta il n. 3 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RU 1991 857; FF 1987 I 297). 
-[^art_2-2]: RS 311.0 
-[^art_2-3]: Nuovo testo giusta il n. II 3 della LF del l7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126; FF 1993 I 921). 
-[^art_2-4]: Introdotto dal n. 3 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RU 1991 857; FF 1987 I 297). 
+[^art_2-1]: Nuovo testo giusta il n. 3 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 ([RU **1991** 857](https://fedlex.data.admin.ch/eli/oc/1991/857_857_857); [FF **1987** I 297](https://fedlex.data.admin.ch/eli/fga/1987/1_369_369_297)).
+[^art_2-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_2-3]: Nuovo testo giusta il n. II 3 della LF del l7 ott. 1994, in vigore dal 1° gen. 1996 ([RU **1995** 1126](https://fedlex.data.admin.ch/eli/oc/1995/1126_1126_1126); [FF **1993** I 921](https://fedlex.data.admin.ch/eli/fga/1993/1_1169_1093_921)).
+[^art_2-4]: Introdotto dal n. 3 dell’all. della L del 5 ott. 1990 sui sussidi ([RU **1991** 857](https://fedlex.data.admin.ch/eli/oc/1991/857_857_857); [FF **1987** I 297](https://fedlex.data.admin.ch/eli/fga/1987/1_369_369_297)). Nuovo testo giusta il n. I 3 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 ([RU **2017** 5205](https://fedlex.data.admin.ch/eli/oc/2017/573); [FF **2016** 4135](https://fedlex.data.admin.ch/eli/fga/2016/1047)).
 
 ### Art. 3 Condizioni <a id="art-3"></a>
 
 <sup>1</sup> I sussidi sono concessi alle seguenti condizioni:
 
 - a.[^art_3-1] una pianificazione cantonale o intercantonale dell’esecuzione delle pene e delle misure o dell’assistenza alla gioventù dimostra che l’istituto risponde a una necessità; il Consiglio federale fissa le esigenze in materia di prova della necessità;
-
-a<sup>bis</sup>.[^art_3-2] i progetti di costruzione di stabilimenti per l’esecuzione di sanzioni privative della libertà sono stati approvati dal pertinente concordato o dalla competente autorità cantonale;
-
+- a<sup>bis</sup>.[^art_3-2] i progetti di costruzione di stabilimenti per l’esecuzione di sanzioni privative della libertà sono stati approvati dal pertinente concordato o dalla competente autorità cantonale;
 - b. l’ampliamento o la trasformazione si inserisce nel piano generale di sviluppo dell’istituto;
 - c. l’istituto è aperto a collocandi provenienti da diversi Cantoni;
 - d. i progetti intendono realizzare miglioramenti nel senso dell’articolo 1 e non comportano spese sproporzionate;
@@ -80,13 +78,11 @@ a<sup>bis</sup>.[^art_3-2] i progetti di costruzione di stabilimenti per l’ese
 
 <sup>3</sup> Se nel Cantone in cui il progetto di costruzione è realizzato non è garantita un’esecuzione conforme al diritto federale, i sussidi possono essere ridotti o negati. I sussidi che servono a rimediare a un’irregolarità non possono essere ridotti o negati.[^art_3-3]
 
-[^art_3-1]: Nuovo testo giusta il n. II 3 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). 
-[^art_3-2]: Introdotta dal n. II 3 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). 
-[^art_3-3]: Introdotto dal n. II 3 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). 
+[^art_3-1]: Nuovo testo giusta il n. II 3 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
+[^art_3-2]: Introdotta dal n. II 3 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
+[^art_3-3]: Introdotto dal n. II 3 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
 
-### Art. 4[^art_4-1] <a id="art-4"></a>
-
-Ammontare dei sussidi
+### Art. 4[^art_4-1] Ammontare dei sussidi <a id="art-4"></a>
 
 <sup>1</sup> Il sussidio della Confederazione ammonta al 35 per cento dei costi di costruzione riconosciuti.
 
@@ -96,7 +92,7 @@ Ammontare dei sussidi
 
 <sup>4</sup> Non sono versati sussidi federali inferiori a 100 000 franchi.
 
-[^art_4-1]: Nuovo testo giusta il n. II 3 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). 
+[^art_4-1]: Nuovo testo giusta il n. II 3 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
 
 ## Sezione 3: Sussidi d’esercizio
 
@@ -104,19 +100,20 @@ Ammontare dei sussidi
 
 <sup>1</sup> La Confederazione concede sussidi d’esercizio per speciali misure educative prese da istituti pubblici e privati di utilità pubblica che:
 
-- a. accolgono giovani adulti per educarli al lavoro (art. 100<sup>bis</sup> CP[^art_5-1];
-- b.[^art_5-2] s’impegnano ad accogliere in totale almeno un terzo di persone delle categorie seguenti:[^art_5-3]
-- 1. fanciulli e adolescenti, giusta gli articoli 82 segg. e 89 segg. del Codice penale;
-- 2. fanciulli e adolescenti il cui comportamento sociale è particolarmente turbato; oppure
-- 3. giovani adulti fino a 22 anni, in applicazione dell’articolo 397a del Co-dice civile[^art_5-4].
+- a. accolgono giovani adulti per educarli al lavoro (art. 100<sup>bis</sup> CP[^art_5-1]);
+  s’impegnano ad accogliere in totale almeno un terzo di persone delle categorie seguenti:[^art_5-3]
+  - 1. fanciulli e adolescenti, giusta gli articoli 82 segg. e 89 segg. del Codice penale;
+  - 2. fanciulli e adolescenti il cui comportamento sociale è particolarmente turbato; oppure
+  - 3. giovani adulti fino a 22 anni, in applicazione dell’articolo 397*a* del Codice civile[^art_5-4].
+- b.[^art_5-2]
 
 <sup>2</sup> …[^art_5-5]
 
-[^art_5-1]: RS 311.0 
-[^art_5-2]: Nuovo testo giusta il n. II 3 della LF del l7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126; FF 1993 I 921). 
-[^art_5-3]: Nuovo testo giusta il n. I 5 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore dal 1° gen 2004 (RU 2004 1633; FF 2003 4857). 
-[^art_5-4]: RS 210 
-[^art_5-5]: Abrogato dal n. I 5 della LF del 19 dic. 2003 sul programma di sgravio 2003, con effetto dal 1° gen 2004 (RU 2004 1633; FF 2003 4857). 
+[^art_5-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_5-2]: Nuovo testo giusta il n. II 3 della LF del l7 ott. 1994, in vigore dal 1° gen. 1996 ([RU **1995** 1126](https://fedlex.data.admin.ch/eli/oc/1995/1126_1126_1126); [FF **1993** I 921](https://fedlex.data.admin.ch/eli/fga/1993/1_1169_1093_921)).
+[^art_5-3]: Nuovo testo giusta il n. I 5 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore dal 1° gen 2004 ([RU **2004** 1633](https://fedlex.data.admin.ch/eli/oc/2004/200); [FF **2003** 4857](https://fedlex.data.admin.ch/eli/fga/2003/887)).
+[^art_5-4]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_5-5]: Abrogato dal n. I 5 della LF del 19 dic. 2003 sul programma di sgravio 2003, con effetto dal 1° gen 2004 ([RU **2004** 1633](https://fedlex.data.admin.ch/eli/oc/2004/200); [FF **2003** 4857](https://fedlex.data.admin.ch/eli/fga/2003/887)).
 
 ### Art. 6 Condizioni <a id="art-6"></a>
 
@@ -132,22 +129,23 @@ Ammontare dei sussidi
 
 <sup>3</sup> Nell’ambito di un accordo di prestazioni concluso con la competente autorità cantonale può essere concordato un indennizzo forfettario a favore di case di educazione sussidiabili. Il Consiglio federale stabilisce le condizioni quadro e i criteri di calcolo.[^art_7-2]
 
-[^art_7-1]: Nuovo testo giusta il n. I 1 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° set. 1999 ( RU 1999 2374; FF 1999 3). 
-[^art_7-2]: Nuovo testo giusta il n. II 3 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). 
+[^art_7-1]: Nuovo testo giusta il n. I 1 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° set. 1999 ( [RU **1999** 2374](https://fedlex.data.admin.ch/eli/oc/1999/363); FF **1999** 3).
+[^art_7-2]: Nuovo testo giusta il n. II 3 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
 
 ## Sezione 4: Sussidi per progetti sperimentali
 
 ### Art. 8 Campo d’applicazione <a id="art-8"></a>
 
-<sup>1</sup> La Confederazione può sussidiare lo sviluppo e la sperimentazione di nuovi metodi e concezioni: a. nell’esecuzione delle pene e delle misure, compresa la sperimentazione di forme d’esecuzione non previste dal Codice penale svizzero[^art_8-1] (art. 397<sup>bis</sup> cpv. 4 CP);
+<sup>1</sup> La Confederazione può sussidiare lo sviluppo e la sperimentazione di nuovi metodi e concezioni:
 
+- a. nell’esecuzione delle pene e delle misure, compresa la sperimentazione di forme d’esecuzione non previste dal Codice penale svizzero[^art_8-1] (art. 397<sup>bis</sup> cpv. 4 CP);
 - b. per istituti specializzati e per provvedimenti destinati a fanciulli e adolescenti il cui comportamento sociale è particolarmente turbato.
 
 <sup>2</sup> I sussidi sono concessi per un periodo sperimentale di cinque anni al massimo.
 
 <sup>3</sup> Anche le spese per la valutazione di queste sperimentazioni possono essere sussidiate.
 
-[^art_8-1]: RS 311.0 
+[^art_8-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ### Art. 9 Condizioni <a id="art-9"></a>
 
@@ -162,15 +160,12 @@ Ammontare dei sussidi
 
 Il sussidio ammonta al massimo all’80 per cento dei costi riconosciuti del progetto; nel caso di istituti già esistenti, al massimo all’80 per cento dei costi supplementari occasionati dal progetto.
 
-## Sezione 4a:[^sezione_4a_20-1]
+## Sezione 4*a*:[^sezione_4a_sussidi_al_centro_svizzero_di-1] Sussidi al Centro svizzero di formazione per il personale penitenziario[^sezione_4a_sussidi_al_centro_svizzero_di-2]
 
-[^sezione_4a_20-1]: Introdotta dal n. II 3 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). 
+[^sezione_4a_sussidi_al_centro_svizzero_di-1]: Introdotta dal n. II 3 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
+[^sezione_4a_sussidi_al_centro_svizzero_di-2]: Dal 25 apr. 2017 «Centro svizzero di competenze in materia d'esecuzione di sanzioni penali (CSCSP)».
 
-## Sussidi al Centro svizzero di formazione per il personale penitenziario[^sussidi_al_centro_svizzero_di_formazione-1]
-
-[^sussidi_al_centro_svizzero_di_formazione-1]: Ora: dal 25 apr. 2017 «Centro svizzero di competenze in materia d'esecuzione di sanzioni penali (CSCSP)». 
-
-### Art. 10a <a id="art-10a"></a>
+### Art. 10*a* <a id="art-10a"></a>
 
 <sup>1</sup> La Confederazione può accordare sussidi al Centro svizzero di formazione per il personale penitenziario.
 
@@ -190,7 +185,7 @@ L’Ufficio federale di giustizia (Ufficio federale) esamina se le condizioni pe
 
 <sup>3</sup> …[^art_12-1]
 
-[^art_12-1]: Abrogato dal n. 3 dell’all. della L del 5 ott. 1990 sui sussidi, con effetto dal 1° apr. 1991 (RU 1991 857; FF 1987 I 297). 
+[^art_12-1]: Abrogato dal n. 3 dell’all. della L del 5 ott. 1990 sui sussidi, con effetto dal 1° apr. 1991 ([RU **1991** 857](https://fedlex.data.admin.ch/eli/oc/1991/857_857_857); [FF **1987** I 297](https://fedlex.data.admin.ch/eli/fga/1987/1_369_369_297)).
 
 ## Sezione 6: Organizzazione e procedura
 
@@ -219,11 +214,9 @@ Il Dipartimento federale di giustizia e polizia decide l’assegnazione, il vers
 
 <sup>2</sup> L’Ufficio federale può, a domanda, accordare anticipazioni fino all’80 per cento dei sussidi assegnati.
 
-[^art_16-1]: Nuovo testo giusta il n. I 1 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° set. 1999 (RU 1999 2374; FF 1999 3). 
+[^art_16-1]: Nuovo testo giusta il n. I 1 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° set. 1999 ([RU **1999** 2374](https://fedlex.data.admin.ch/eli/oc/1999/363); FF **1999** 3).
 
-### Art. 16a[^art_16a-1] <a id="art-16a"></a>
-
-Versamento dei sussidi forfetari; anticipazioni
+### Art. 16*a*[^art_16a-1] Versamento dei sussidi forfetari; anticipazioni <a id="art-16a"></a>
 
 <sup>1</sup> Il pagamento finale è effettuato nell’ambito dei crediti disponibili al collaudo, rispettivamente dopo la presentazione e approvazione dei piani di esecuzione.
 
@@ -231,7 +224,7 @@ Versamento dei sussidi forfetari; anticipazioni
 
 <sup>3</sup> I sussidi forfetari possono essere versati sotto forma di anticipazioni (art. 16 cpv. 2) e al più presto allorché esistano spese imminenti.
 
-[^art_16a-1]: Introdotto dal n. I 1 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° gen. 1999 (RU 1999 2374; FF 1999 3). 
+[^art_16a-1]: Introdotto dal n. I 1 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° gen. 1999 ([RU **1999** 2374](https://fedlex.data.admin.ch/eli/oc/1999/363); FF **1999** 3).
 
 ## Sezione 7: Informazione, documentazione e statistica
 
@@ -251,36 +244,33 @@ Per sostenere gli sforzi intrapresi dalla Confederazione e dai Cantoni conformem
 
 Il Consiglio federale provvede all’esecuzione della presente legge e emana le disposizioni necessarie.
 
-### Art. 19a[^art_19a-1] <a id="art-19a"></a>
-
-Moratoria in materia di riconoscimento secondo il programma di sgravio 2003
+### Art. 19*a*[^art_19a-1] Moratoria in materia di riconoscimento secondo il programma di sgravio 2003 <a id="art-19a"></a>
 
 Nel periodo dal 1° gennaio 2004 al 31 dicembre 2007 non possono essere presentate domande di sussidi d’esercizio ai sensi dell’articolo 5; sono eccettuate le domande per nuovi tipi di istituti da approntare secondo la legge federale del 20 giugno 2003[^art_19a-2] sul diritto penale minorile.
 
-[^art_19a-1]: Introdotto dal n. I 5 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore dal 1° gen 2004 (RU 2004 1633; FF 2003 4857). 
-[^art_19a-2]: RS 311.1 
+[^art_19a-1]: Introdotto dal n. I 5 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore dal 1° gen 2004 ([RU **2004** 1633](https://fedlex.data.admin.ch/eli/oc/2004/200); [FF **2003** 4857](https://fedlex.data.admin.ch/eli/fga/2003/887)).
+[^art_19a-2]: [RS **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
 
 ### Art. 20 Diritto previgente: abrogazione <a id="art-20"></a>
 
 La legge federale del 6 ottobre 1966[^art_20-1] sui sussidi federali agli stabilimenti penitenziari e alle case di educazione è abrogata.
 
-[^art_20-1]: [RU 1967 32, 1977 2249 n. I 111] 
+[^art_20-1]: [[RU **1967** 32](https://fedlex.data.admin.ch/eli/oc/1967/29_31_32), [**1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)n. I 111]
 
-### Art. 21[^art_21-1] <a id="art-21"></a>
-
-Disposizione transitoria concernente la modifica del 19 marzo 1999
+### Art. 21[^art_21-1] Disposizione transitoria concernente la modifica del 19 marzo 1999 <a id="art-21"></a>
 
 <sup>1</sup> I sussidi di costruzione sono assegnati in virtù del diritto anteriore, se:
 
-- a. al termine dell’anno che precede l’entrata in vigore del nuovo diritto, le seguenti condizioni sono state adempite:
-- 1. è stata presentata una richiesta di sussidio;
-- 2. le spese di costruzione sono attestate da un preventivo; e
-- 3. le autorità cantonali competenti hanno autorizzato il finanziamento del progetto di costruzione; e
+  al termine dell’anno che precede l’entrata in vigore del nuovo diritto, le seguenti condizioni sono state adempite:
+  - 1. è stata presentata una richiesta di sussidio;
+  - 2. le spese di costruzione sono attestate da un preventivo; e
+  - 3. le autorità cantonali competenti hanno autorizzato il finanziamento del progetto di costruzione; e
+- a.
 - b. i lavori sono iniziati o inizieranno al più tardi entro due anni dall’entrata in vigore della presente legge.
 
 <sup>2</sup> Per il calcolo dei sussidi d’esercizio il nuovo diritto si applica per la prima volta al periodo di sussidio dell’anno che segue l’entrata in vigore.
 
-[^art_21-1]: Nuovo testo giusta il n. I 1 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, il cpv. 1 entra in vigore il 1° gen. 1999 e il cpv. 2 il 1° set. 1999 (RU 1999 2374; FF 1999 3). 
+[^art_21-1]: Nuovo testo giusta il n. I 1 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, il cpv. 1 entra in vigore il 1° gen. 1999 e il cpv. 2 il 1° set. 1999 ([RU **1999** 2374](https://fedlex.data.admin.ch/eli/oc/1999/363); FF **1999** 3).
 
 ### Art. 22 Referendum ed entrata in vigore <a id="art-22"></a>
 
@@ -288,6 +278,6 @@ Disposizione transitoria concernente la modifica del 19 marzo 1999
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 198729
+Data dell’entrata in vigore: 1° gennaio 1987[^art_22-1]
 
-<sup>29</sup> DCF del 29 ott. 1986 
+[^art_22-1]: DCF del 29 ott. 1986
