@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.783.51](0.783.51%20Costituzione%20dell%27Unione%20postale%20universale%20%281964%29.md) | Costituzione dell'Unione postale universale del 10 luglio 1964 |  | 1966-01-01 | 2010-01-01 ([RU 2010 2191](https://fedlex.data.admin.ch/eli/oc/2010/305)) |
+| [0.783.51](0.783.51%20Costituzione%20dell%27Unione%20postale%20universale%20%281964%29.md) | Costituzione dell'Unione postale universale del 10 luglio 1964 |  | 1966-01-01 | 2018-01-01 ([RU 2018 5401](https://fedlex.data.admin.ch/eli/oc/2018/815)) |
 | [0.783.511](0.783.511%20Regolamento%20generale%20dell%27Unione%20postale%20universale%20%282004%29.md) | Regolamento generale dell'Unione postale universale del 5 ottobre 2004 |  | 2006-01-01 | 2010-01-01 ([RU 2010 2193](https://fedlex.data.admin.ch/eli/oc/2010/306)) |
 | [0.783.511](0.783.511%20Regolamento%20generale%20dell%27Unione%20postale%20universale%20%282012%29.md) | Regolamento generale dell' 11 ottobre 2012 dell'Unione postale universale |  | 2014-01-01 | 2014-01-01 ([RU 2019 2005](https://fedlex.data.admin.ch/eli/oc/2019/366)) |
 | [0.783.52](0.783.52%20Convenzione%20postale%20universale%20%282012%29.md) | Convenzione postale universale dell' 11 ottobre 2012 |  | 2014-01-01 | 2014-01-01 ([RU 2019 2007](https://fedlex.data.admin.ch/eli/oc/2019/367)) |
