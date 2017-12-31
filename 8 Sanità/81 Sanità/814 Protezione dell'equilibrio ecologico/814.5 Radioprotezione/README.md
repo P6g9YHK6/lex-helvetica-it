@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Settori
 
@@ -22,5 +22,6 @@
 | [814.501.512](814.501.512%20Ordinanza%20del%20DFI%20concernente%20la%20manipolazione%20di%20sorgenti%20radioattive%20sigillate%20in%20medicina%20%28OSRM%29.md) | Ordinanza del DFI del 26 aprile 2017 concernente la manipolazione di sorgenti radioattive sigillate in medicina (OSRM) | OSRM | 2018-01-01 | 2018-01-01 ([RU 2017 4655](https://fedlex.data.admin.ch/eli/oc/2017/506)) |
 | [814.501.513](814.501.513%20Ordinanza%20del%20DFI%20sulla%20radioprotezione%20per%20gli%20acceleratori%E2%80%A6%20%28Ordinanza%20sugli%20acceleratori%2C%20OrAc%29.md) | Ordinanza del DFI del 26 aprile 2017 sulla radioprotezione per gli acceleratori di particelle impiegati in medicina (Ordinanza sugli acceleratori, OrAc) | OrAc | 2018-01-01 | 2018-01-01 ([RU 2017 4687](https://fedlex.data.admin.ch/eli/oc/2017/507)) |
 | [814.52](814.52%20Ordinanza%20sulla%20distribuzione%20di%20compresse%20allo%20iodio%20alla%E2%80%A6%20%28Ordinanza%20sulle%20compresse%20allo%20iodio%29.md) | Ordinanza del 22 gennaio 2014 sulla distribuzione di compresse allo iodio alla popolazione (Ordinanza sulle compresse allo iodio) |  | 2014-03-01 | 2014-03-01 ([RU 2014 419](https://fedlex.data.admin.ch/eli/oc/2014/69)) |
+| [814.542.1](814.542.1%20Ordinanza%20del%20DFI%20concernente%20la%20radioprotezione%20nei%20sistemi%20a%20raggi%20X%E2%80%A6%20%28Ordinanza%20sui%20raggi%20X%2C%20OrX%29.md) | Ordinanza del DFI del 26 aprile 2017 concernente la radioprotezione nei sistemi a raggi X per uso medico (Ordinanza sui raggi X, OrX) | OrX | 2018-01-01 | 2018-01-01 ([RU 2017 4715](https://fedlex.data.admin.ch/eli/oc/2017/508)) |
 | [814.557](814.557%20Ordinanza%20sulle%20scorie%20radioattive%20che%20devono%20essere%20consegnate.md) | Ordinanza del 3 settembre 2002 sulle scorie radioattive che devono essere consegnate |  | 2003-01-01 | 2015-07-01 ([RU 2015 1903](https://fedlex.data.admin.ch/eli/oc/2015/366)) |
 | [814.56](814.56%20Ordinanza%20concernente%20gli%20emolumenti%20nel%20campo%20della%20radioprotezione%20%28OERaP%29.md) | Ordinanza del 5 luglio 2006 concernente gli emolumenti nel campo della radioprotezione (OERaP) | OERaP | 2007-01-01 | 2014-01-01 ([RU 2013 3407](https://fedlex.data.admin.ch/eli/oc/2013/643)) |
