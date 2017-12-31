@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 227](https://img.shields.io/badge/Atti-227-A3261F)
+![Atti: 228](https://img.shields.io/badge/Atti-228-A3261F)
 
 ## Atti
 
@@ -22,6 +22,7 @@
 | [412.101.220.10](412.101.220.10%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Informatica-Informatico%20con%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 1° novembre 2013 sulla formazione professionale di base Informatica/Informatico con attestato federale di capacità (AFC) |  | 2014-01-01 | 2014-01-01 ([RU 2013 5381](https://fedlex.data.admin.ch/eli/oc/2013/862)) |
 | [412.101.220.14](412.101.220.14%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Operatrice%20socioassistenziale-Operatore%E2%80%A6.md) | Ordinanza della SEFRI del 16 giugno 2005 sulla formazione professionale di base Operatrice socioassistenziale/Operatore socioassistenziale |  | 2005-07-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.15](412.101.220.15%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Podologa-Podologo%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 26 settembre 2012 sulla formazione professionale di base Podologa/Podologo con attestato federale di capacità (AFC) |  | 2013-01-01 | 2013-01-01 ([RU 2012 6475](https://fedlex.data.admin.ch/eli/oc/2012/774)) |
+| [412.101.220.16](412.101.220.16%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Carrozziera%20lattoniera-Carrozziere%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 15 maggio 2017 sulla formazione professionale di base Carrozziera lattoniera/Carrozziere lattoniere con attestato federale di capacità (AFC) |  | 2018-01-01 | 2018-01-01 ([RU 2017 3545](https://fedlex.data.admin.ch/eli/oc/2017/393)) |
 | [412.101.220.18](412.101.220.18%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Verniciatrice%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 10 settembre 2015 sulla formazione professionale di base Verniciatrice industriale/Verniciatore industriale con attestato federale di capacità (AFC) |  | 2016-01-01 | 2016-01-01 ([RU 2015 4745](https://fedlex.data.admin.ch/eli/oc/2015/778)) |
 | [412.101.220.19](412.101.220.19%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Falegname%20con%20certificato%20federale%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 1° dicembre 2005 sulla formazione professionale di base Falegname con certificato federale di formazione pratica (CFP) |  | 2006-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.20](412.101.220.20%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Parrucchiera-Parrucchiere%20con%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 1° novembre 2013 sulla formazione professionale di base Parrucchiera/Parrucchiere con attestato federale di capacità (AFC) |  | 2014-01-01 | 2014-01-01 ([RU 2013 5383](https://fedlex.data.admin.ch/eli/oc/2013/863)) |
