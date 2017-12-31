@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [404.150](404.150%20Regolamento%20dell%E2%80%99assicurazione%20scolastica.md) | Regolamento dell’assicurazione scolastica |  | 2002-07-12 | 2016-10-28 |
+| [404.150](404.150%20Regolamento%20dell%E2%80%99assicurazione%20scolastica.md) | Regolamento dell’assicurazione scolastica |  | 2002-07-12 | 2018-01-01 |
