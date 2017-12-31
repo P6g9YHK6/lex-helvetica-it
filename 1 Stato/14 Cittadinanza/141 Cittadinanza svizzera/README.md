@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [141.0](141.0%20Legge%20federale%20sulla%20cittadinanza%20svizzera%20%28Legge%20sulla%20cittadinanza%2C%20LCit%29.md) | Legge federale del 20 giugno 2014 sulla cittadinanza svizzera (Legge sulla cittadinanza, LCit) | LCit | 2018-01-01 | 2018-01-01 ([RU 2016 2561](https://fedlex.data.admin.ch/eli/oc/2016/404)) |
-| [141.21](141.21%20Ordinanza%20sulle%20tasse%20riscosse%20in%20applicazione%20della%20legge%E2%80%A6%20%28Ordinanza%20sulle%20tasse%20LCit%29.md) | Ordinanza del 23 novembre 2005 sulle tasse riscosse in applicazione della legge sulla cittadinanza (Ordinanza sulle tasse LCit) | LCit | 2006-01-01 | 2006-01-01 ([RU 2005 5239](https://fedlex.data.admin.ch/eli/oc/2005/724)) |
+| [141.01](141.01%20Ordinanza%20sulla%20cittadinanza%20svizzera%20%28Ordinanza%20sulla%20cittadinanza%2C%20OCit%29.md) | Ordinanza del 17 giugno 2016 sulla cittadinanza svizzera (Ordinanza sulla cittadinanza, OCit) | OCit | 2018-01-01 | 2018-01-01 ([RU 2016 2577](https://fedlex.data.admin.ch/eli/oc/2016/405)) |
