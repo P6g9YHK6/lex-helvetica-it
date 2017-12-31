@@ -3,8 +3,8 @@ sr: "272"
 title: "Codice di diritto processuale civile svizzero del 19 dicembre 2008 (Codice di procedura civile, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20170101/it"
-version_date: "2017-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20180101/it"
+version_date: "2018-01-01"
 type: "Legge federale"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Codice di procedura civile, CPC)
 
-del 19 dicembre 2008 (Stato 1° gennaio 2017)
+del 19 dicembre 2008 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1587,7 +1587,7 @@ Alla verbalizzazione dell’interrogatorio e delle deposizioni delle parti si ap
 
 <sup>2</sup> Essi comunicano direttamente tra loro[^art_194-1].
 
-[^art_194-1]: L’autorità giudiziaria svizzera territorialmente competente per le commissioni rogatorie può essere trovata in internet al seguente indirizzo: www.elorge.admin.ch 
+[^art_194-1]: L’autorità giudiziaria svizzera territorialmente competente per le commissioni rogatorie può essere trovata in internet al seguente indirizzo: www.elorge.admin.ch. 
 
 ### Art. 195 Atti processuali eseguiti direttamente in un altro Cantone <a id="art-195"></a>
 
@@ -1617,8 +1617,8 @@ La procedura di conciliazione non ha luogo:
 b<sup>bis</sup>.[^art_198-1] nelle cause sul mantenimento e sulle altre questioni riguardanti i figli, se uno dei genitori si è rivolto all’autorità di protezione dei minori prima che fosse promossa la causa (art. 298b e 298d CC[^art_198-2];
 
 - c. nelle cause di divorzio;
-- d. nelle cause di scioglimento dell’unione domestica registrata;
-- e. nelle seguenti cause rette dalla LEF[^art_198-3]: 1. azione di disconoscimento del debito (art. 83 cpv. 2 LEF),
+- d.[^art_198-3] nelle cause di scioglimento e di annullamento dell’unione domestica registrata;
+- e. nelle seguenti cause rette dalla LEF[^art_198-4]: 1. azione di disconoscimento del debito (art. 83 cpv. 2 LEF),
 - 2. azione d’accertamento (art. 85a LEF),
 - 3. azione di rivendicazione (art. 106–109 LEF),
 - 4. azione di partecipazione (art. 111 LEF),
@@ -1632,7 +1632,8 @@ b<sup>bis</sup>.[^art_198-1] nelle cause sul mantenimento e sulle altre question
 
 [^art_198-1]: Introdotta dal n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
 [^art_198-2]: RS 210 
-[^art_198-3]: RS 281.1 
+[^art_198-3]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505). 
+[^art_198-4]: RS 281.1 
 
 ### Art. 199 Rinuncia delle parti <a id="art-199"></a>
 
@@ -1917,21 +1918,25 @@ Se le circostanze lo richiedono, il giudice può ordinare un secondo scambio di 
 
 <sup>1</sup> Nel dibattimento nuovi fatti e nuovi mezzi di prova sono considerati soltanto se vengono immediatamente addotti e:
 
-- a. sono sorti o sono stati scoperti soltanto dopo la chiusura dello scambio di scritti o dopo l’ultima udienza di istruzione della causa; oppure
+- a.[^art_229-1] sono sorti soltanto dopo la chiusura dello scambio di scritti o dopo l’ultima udienza di istruzione della causa; oppure
 - b. sussistevano già prima della chiusura dello scambio di scritti o prima dell’ultima udienza di istruzione della causa, ma non era possibile addurli nemmeno con la diligenza ragionevolmente esigibile tenuto conto delle circostanze.
 
 <sup>2</sup> Se non vi sono stati né un secondo scambio di scritti né un’udienza di istruzione della causa, nuovi fatti e nuovi mezzi di prova possono essere addotti all’inizio del dibattimento, senza alcuna limitazione.
 
 <sup>3</sup> Quando deve chiarire d’ufficio i fatti, il giudice considera i nuovi fatti e i nuovi mezzi di prova fino alla deliberazione della sentenza.
 
+[^art_229-1]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505). 
+
 ### Art. 230 Mutazione dell’azione durante il dibattimento <a id="art-230"></a>
 
 <sup>1</sup> Durante il dibattimento, la mutazione dell’azione è ancora ammissibile se:
 
 - a. sono date le premesse di cui all’articolo 227 capoverso 1; e
-- b. la mutazione è inoltre fondata su nuovi fatti e su nuovi mezzi di prova.
+- b.[^art_230-1] la mutazione è fondata su nuovi fatti o su nuovi mezzi di prova.
 
 <sup>2</sup> L’articolo 227 capoversi 2 e 3 è applicabile.
+
+[^art_230-1]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505). 
 
 ### Art. 231 Assunzione delle prove <a id="art-231"></a>
 
@@ -2117,8 +2122,7 @@ La procedura sommaria si applica segnatamente nelle seguenti questioni:
 - c. diritto successorio: 1. ricezione di un testamento orale (art. 507 CC),
 - 2. richiesta di garanzie in caso di successione di una persona scomparsa (art. 546 CC),
 - 3. sospensione della divisione dell’eredità e provvedimenti conservativi a salvaguardia dei diritti dei coeredi di un erede insolvente (art. 604 cpv. 2 e 3 CC);
-- d. diritti reali:
-- 1. provvedimenti per il mantenimento del valore e dell’idoneità all’uso della cosa in comproprietà (art. 647 cpv. 2 n. 1 CC),
+- d. diritti reali: 1. provvedimenti per il mantenimento del valore e dell’idoneità all’uso della cosa in comproprietà (art. 647 cpv. 2 n. 1 CC),
 - 2. iscrizione di diritti reali su fondi in caso di prescrizione straordinaria (art. 662 CC),
 - 3. contestazione dell’opposizione ad atti di disposizione concernenti un piano o una porzione di un piano (art. 712c cpv. 3 CC),
 - 4. nomina e revoca dell’amministratore nella proprietà per piani (art. 712q e 712r CC),
@@ -2142,8 +2146,8 @@ La procedura sommaria si applica segnatamente nelle seguenti questioni:
 - a. parte generale: 1. deposito giudiziale, dopo la cessazione del mandato, di un titolo comprovante il mandato (art. 36 cpv. 1 CO[^art_250-1],
 - 2. assegnazione di un congruo termine per la prestazione della garanzia (art. 83 cpv. 2 CO),
 - 3. deposito e vendita della cosa dovuta in caso di mora del creditore (art. 92 cpv. 2 e 93 cpv. 2 CO),
-- 4. autorizzazione a eseguire la prestazione a spese del debitore (art. 98 CO),
-- 5. fissazione del termine per l’adempimento del contratto (art. 107 cpv. 1[^art_250-2] CO), 6. deposito dell’importo contestato in caso di cessione (art. 168 cpv. 1 CO);
+- 4. autorizzazione a eseguire la prestazione a spese del debitore (art. 98 CO), 5. fissazione del termine per l’adempimento del contratto (art. 107 cpv. 1[^art_250-2] CO),
+- 6. deposito dell’importo contestato in caso di cessione (art. 168 cpv. 1 CO);
 
 b. singoli contratti: 1. designazione di un perito per l’esame del risultato d’esercizio o del conteggio delle provvigioni (art. 322a cpv. 2 e 322c cpv. 2 CO),
 
@@ -2162,8 +2166,8 @@ c. diritto societario: 1. revoca provvisoria della facoltà di rappresentanza (a
 - 3. nomina, revoca e sostituzione di liquidatori (art. 583 cpv. 2, 619, 740, 741, 770, 826 cpv. 2 e 913 CO),
 - 4. vendita in blocco e modalità di vendita di immobili (art. 585 cpv. 3 e 619 CO),
 - 5. designazione di un perito per l’esame del conto dei profitti e delle perdite e del bilancio di una società in accomandita (art. 600 cpv. 3 CO),
-- 6. fissazione del termine in caso di numero insufficiente di membri o mancanza di organi (art. 731b, 819 e 908 CO),
-- 7. fornitura di ragguagli ad azionisti e creditori di una società anonima, a soci di una società a garanzia limitata e a soci di una società cooperativa (art. 697 cpv. 4, 697h cpv. 2[^art_250-3], 802 cpv. 4 e 857 cpv. 3 CO),
+- 6.[^art_250-3] fissazione del termine in caso di numero insufficiente di membri o mancanza di organi (art. 731b, 819, 908 e 941a CO),
+- 7.[^art_250-4] fornitura di ragguagli ad azionisti e creditori di una società anonima, a soci di una società a garanzia limitata e a soci di una società cooperativa (art. 697 cpv. 4, 802 cpv. 4, 857 cpv. 3 e 958e CO),
 - 8. verifica speciale della società anonima (art. 697a–697g CO),
 - 9. convocazione dell’assemblea generale di una società anonima o di una società cooperativa, iscrizione di un oggetto all’ordine del giorno e convocazione dell’assemblea dei soci di una società a garanzia limitata (art. 699 cpv. 4, 805 cpv. 5 n. 2 e 881 cpv. 3 CO),
 - 10. designazione di un rappresentante della società in caso di contestazione delle deliberazioni assembleari da parte dell’amministrazione (art. 706a cpv. 2, 808c e 891 cpv. 1 CO),
@@ -2177,7 +2181,8 @@ c. diritto societario: 1. revoca provvisoria della facoltà di rappresentanza (a
 
 [^art_250-1]: RS 220 
 [^art_250-2]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10). 
-[^art_250-3]: Questo art. è abrogato. Vedi ora: art. 958e cpv. 2 CO. 
+[^art_250-3]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505). 
+[^art_250-4]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505). 
 
 ### Art. 251 Legge federale dell’11 aprile 1889 sulla esecuzione e sul fallimento <a id="art-251"></a>
 
@@ -2475,7 +2480,7 @@ Modifica delle conseguenze del divorzio stabilite con decisione passata in giudi
 
 <sup>3</sup> Al contenzioso si applicano per analogia le disposizioni sull’azione di divorzio.
 
-[^art_284-1]: RS 210 
+[^art_284-1]: RS 210
 [^art_284-2]: Nuovo testo giusta il n. 2 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
 
 ## Sezione 2: Divorzio su richiesta comune
@@ -2661,16 +2666,16 @@ Il contratto di mantenimento o la decisione che fissa contributi di mantenimento
 
 [^art_301a-1]: Introdotto dal n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
 
-## Capitolo 2: Procedura sommaria: campo d’applicazione<sup>112</sup>
+## Capitolo 2: Procedura sommaria: campo d’applicazione<sup>116</sup>
 
 ### Art. 302 <a id="art-302"></a>
 
-…<sup>113</sup>
+…<sup>117</sup>
 
 <sup>1</sup> La procedura sommaria è applicabile segnatamente per:
 
-- a. le decisioni previste dalla Convenzione dell’Aia del 25 ottobre 1980<sup>114</sup> sugli aspetti civili del rapimento internazionale dei minori e dalla Convenzione europea del 20 maggio 1980<sup>115</sup> sul riconoscimento e l’esecuzione delle decisioni in materia di affidamento di minori e sul ristabilimento dell’affidamento;
-- b. il versamento di un contributo speciale per bisogni straordinari e imprevisti del figlio (art. 286 cpv. 3 CC<sup>116</sup>);
+- a. le decisioni previste dalla Convenzione dell’Aia del 25 ottobre 1980<sup>118</sup> sugli aspetti civili del rapimento internazionale dei minori e dalla Convenzione europea del 20 maggio 1980<sup>119</sup> sul riconoscimento e l’esecuzione delle decisioni in materia di affidamento di minori e sul ristabilimento dell’affidamento;
+- b. il versamento di un contributo speciale per bisogni straordinari e imprevisti del figlio (art. 286 cpv. 3 CC<sup>120</sup>);
 - c. la diffida ai debitori e la prestazione di garanzie per il mantenimento del figlio, al di fuori di un processo concernente l’obbligo di mantenimento da parte dei genitori (art. 291 e 292 CC).
 
 <sup>2</sup> Sono fatte salve le disposizioni della legge federale del 21 dicembre 2007[^art_302-1] sul rapimento internazionale dei minori e sulle Convenzioni dell’Aia sulla protezione dei minori e degli adulti.
@@ -2690,15 +2695,15 @@ Il contratto di mantenimento o la decisione che fissa contributi di mantenimento
 - a. deve depositare la somma per le spese del parto e adeguati contributi per il mantenimento della madre e del figlio qualora la paternità sia resa verosimile;
 - b. deve pagare adeguati contributi per il mantenimento del figlio qualora la paternità sia presunta e la presunzione non sia infirmata dai mezzi di prova immediatamente disponibili.
 
-<sup>112</sup> Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+<sup>116</sup> Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 
-<sup>113</sup> Abrogata dal n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), con effetto dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+<sup>117</sup> Abrogata dal n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), con effetto dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 
-<sup>114</sup> RS 0.211.230.02
+<sup>118</sup> RS 0.211.230.02
 
-<sup>115</sup> RS 0.211.230.01
+<sup>119</sup> RS 0.211.230.01
 
-<sup>116</sup> RS 210
+<sup>120</sup> RS 210
 
 ### Art. 304 Competenza <a id="art-304"></a>
 
@@ -2712,9 +2717,9 @@ Il contratto di mantenimento o la decisione che fissa contributi di mantenimento
 
 ### Art. 305 Campo d’applicazione <a id="art-305"></a>
 
-La procedura sommaria è applicabile per:
+La procedura sommaria è applicabile segnatamente per:[^art_305-1]
 
-- a. la determinazione dei contributi pecuniari per il mantenimento e l’ordine ai debitori di un partner di fare i loro pagamenti all’altro (art. 13 cpv. 2 e 3 della legge del 18 giu. 2004[^art_305-1] sull’unione domestica registrata, LUD);
+- a. la determinazione dei contributi pecuniari per il mantenimento e l’ordine ai debitori di un partner di fare i loro pagamenti all’altro (art. 13 cpv. 2 e 3 della legge del 18 giu. 2004[^art_305-2] sull’unione domestica registrata, LUD);
 - b. l’autorizzazione a un partner a disporre dell’abitazione comune (art. 14 cpv. 2 LUD);
 - c. l’estensione o la privazione del potere di un partner di rappresentare l’unione domestica (art. 15 cpv. 2 lett. a e 4 LUD);
 - d. l’obbligo d’informazione dei partner sui rispettivi redditi, sostanza e debiti (art. 16 cpv. 2 LUD);
@@ -2723,7 +2728,8 @@ La procedura sommaria è applicabile per:
 - g. la limitazione del potere di disporre di un partner relativamente a determinati beni (art. 22 cpv. 1 LUD);
 - h. l’assegnazione di termini per la compensazione di debiti tra i partner (art. 23 cpv. 1 LUD).
 
-[^art_305-1]: RS 211.231
+[^art_305-1]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505). 
+[^art_305-2]: RS 211.231
 
 ### Art. 306 Procedura <a id="art-306"></a>
 
@@ -2734,6 +2740,16 @@ Alla procedura si applicano per analogia gli articoli 272 e 273.
 ### Art. 307 <a id="art-307"></a>
 
 Alla procedura di scioglimento e di annullamento dell’unione domestica registrata si applicano per analogia le disposizioni sulla procedura di divorzio.
+
+## Capitolo 3:[^capitolo_3_126-1]
+
+[^capitolo_3_126-1]: Introdotto dal n. 2 dell’all. della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793). 
+
+## Interessi dei figli nella procedura in materia di unione domestica registrata 
+
+### Art. 307a <a id="art-307a"></a>
+
+Se una persona ha adottato il figlio minorenne del partner, si applicano per analogia gli articoli 295–302.
 
 ## Titolo nono: Mezzi di impugnazione Capitolo 1: Appello Sezione 1: Decisioni appellabili e motivi d’appello 
 
@@ -2754,8 +2770,7 @@ L’appello è improponibile:
 - b. nelle seguenti pratiche a tenore della LEF[^art_309-1]: 1. revoca della sospensione (art. 57d LEF),
 - 2. ammissione dell’opposizione tardiva (art. 77 LEF),
 - 3. rigetto dell’opposizione (art. 80–84 LEF),
-- 4. annullamento o sospensione dell’esecuzione (art. 85 LEF),
-- 5. ammissione dell’opposizione nell’esecuzione cambiaria (art. 185 LEF),
+- 4. annullamento o sospensione dell’esecuzione (art. 85 LEF), 5. ammissione dell’opposizione nell’esecuzione cambiaria (art. 185 LEF),
 - 6.[^art_309-2] sequestro (art. 272 e 278 LEF),
 - 7.[^art_309-3] decisioni che secondo la LEF sono di competenza del giudice del fallimento o del concordato.
 
@@ -2835,14 +2850,15 @@ Con l’appello possono essere censurati:
 <sup>2</sup> Una mutazione dell’azione è ammissibile soltanto se:
 
 - a. sono date le premesse di cui all’articolo 227 capoverso 1; e
-- b. la mutazione è inoltre fondata su nuovi fatti e nuovi mezzi di prova.
+- b.[^art_317-1] la mutazione è fondata su nuovi fatti o su nuovi mezzi di prova.
+
+[^art_317-1]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505). 
 
 ### Art. 318 Decisione <a id="art-318"></a>
 
 <sup>1</sup> L’autorità giudiziaria superiore può:
 
-- a. confermare il giudizio impugnato;
-- b. statuire essa stessa; oppure
+- a. confermare il giudizio impugnato; b. statuire essa stessa; oppure
 - c. rinviare la causa alla giurisdizione inferiore, se: 1. non è stata giudicata una parte essenziale dell’azione, oppure
 - 2. i fatti devono essere completati in punti essenziali.
 
@@ -3081,8 +3097,9 @@ La decisione in merito a una prestazione condizionata o dipendente da una contro
 
 ### Art. 345 Risarcimento dei danni e conversione in denaro <a id="art-345"></a>
 
-<sup>1</sup> La parte vincente può chiedere: a. il risarcimento dei danni se la parte soccombente non ottempera a quanto ordinatole dal giudice;
+<sup>1</sup> La parte vincente può chiedere:
 
+- a. il risarcimento dei danni se la parte soccombente non ottempera a quanto ordinatole dal giudice;
 - b. in luogo della prestazione dovuta, un equivalente in denaro.
 
 <sup>2</sup> Il giudice dell’esecuzione decide sull’ammontare di tali importi.
@@ -3352,9 +3369,8 @@ Il patto d’arbitrato dev’essere stipulato per scritto o in un’altra forma 
 
 ### Art. 376 Litisconsorzio, cumulo d’azioni e partecipazione di terzi <a id="art-376"></a>
 
-<sup>1</sup> Un procedimento arbitrale può essere condotto da o contro più litisconsorti se:
+<sup>1</sup> Un procedimento arbitrale può essere condotto da o contro più litisconsorti se: a. tutte le parti sono legate tra loro da uno o più patti d’arbitrato concordanti; e
 
-- a. tutte le parti sono legate tra loro da uno o più patti d’arbitrato concordanti; e
 - b. le pretese fatte valere sono identiche o materialmente connesse.
 
 <sup>2</sup> Le pretese materialmente connesse possono essere giudicate nello stesso procedimento arbitrale se sono oggetto di patti d’arbitrato concordanti.
@@ -3512,7 +3528,8 @@ L’autorità di ricorso, sentite le parti, può rinviare il lodo al tribunale a
 
 <sup>2</sup> La revisione può essere chiesta per violazione della CEDU[^art_396-1] se:
 
-- a. la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva che la CEDU o i suoi protocolli sono stati violati; b. un indennizzo è inadatto a compensare le conseguenze della violazione; e
+- a. la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva che la CEDU o i suoi protocolli sono stati violati;
+- b. un indennizzo è inadatto a compensare le conseguenze della violazione; e
 - c. la revisione è necessaria per rimuovere la violazione.
 
 [^art_396-1]: RS 0.101
@@ -3589,9 +3606,9 @@ La validità di una proroga di foro si determina in base al diritto in vigore al
 
 <sup>4</sup> Ai procedimenti davanti al tribunale statale competente ai sensi dell’articolo 356, se già pendenti al momento dell’entrata in vigore del presente Codice, continua ad applicarsi il diritto previgente.
 
-## Capitolo 2:[^capitolo_2_140-1]
+## Capitolo 2:[^capitolo_2_147-1]
 
-[^capitolo_2_140-1]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055). 
+[^capitolo_2_147-1]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055). 
 
 ## Disposizione transitoria della modifica del 28 settembre 2012
 
@@ -3599,9 +3616,9 @@ La validità di una proroga di foro si determina in base al diritto in vigore al
 
 Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del 28 settembre 2012 del presente Codice gli atti procedurali compiuti dall’entrata in vigore della stessa sono retti dal nuovo diritto.
 
-## Capitolo 3:[^capitolo_3_141_disposizione_transitoria_-1] Disposizione transitoria della modifica del 20 marzo 2015
+## Capitolo 3:[^capitolo_3_148_disposizione_transitoria_-1] Disposizione transitoria della modifica del 20 marzo 2015
 
-[^capitolo_3_141_disposizione_transitoria_-1]: Introdotto dal n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
+[^capitolo_3_148_disposizione_transitoria_-1]: Introdotto dal n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
 
 ### Art. 407b <a id="art-407b"></a>
 
@@ -3609,9 +3626,9 @@ Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
 
 <sup>2</sup> Le parti possono presentare nuove conclusioni sulle questioni toccate dal cambiamento del diritto applicabile; i punti della decisione che non sono stati impugnati rimangono vincolanti, a meno che siano così strettamente connessi con le conclusioni non ancora giudicate da giustificare una decisione complessiva.
 
-## Capitolo 4:[^capitolo_4_142-1]
+## Capitolo 4:[^capitolo_4_149-1]
 
-[^capitolo_4_142-1]: Introdotto dal n. 2 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).  
+[^capitolo_4_149-1]: Introdotto dal n. 2 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).  
 
 ## Disposizione transitoria della modifica del 19 giugno 2015
 
@@ -4453,6 +4470,10 @@ Procedura ......................................................................
 
 ................................................................................................... Art. 307
 
+## Capitolo 3: Interessi dei figli nella procedura in materia di unione domestica registrata 
+
+................................................................................................. Art. 307a
+
 ## Titolo nono: Mezzi di impugnazione
 
 ## Capitolo 1: Appello Sezione 1: Decisioni appellabili e motivi d’appello 
@@ -4489,13 +4510,13 @@ Ammissibilità del reclamo .....................................................
 
 Motivi di reclamo ...................................................................... Art. 320
 
-Proposizione del reclamo ........................................................... Art. 321
-
-Risposta al reclamo .................................................................... Art. 322
+Proposizione del reclamo ........................................................... Art. 321 Risposta al reclamo ..................................................................... Art. 322
 
 Reclamo incidentale ................................................................... Art. 323
 
-Osservazioni della giurisdizione inferiore ................................. Art. 324 Effetto sospensivo ...................................................................... Art. 325
+Osservazioni della giurisdizione inferiore .................................. Art. 324
+
+Effetto sospensivo ...................................................................... Art. 325
 
 Nuove conclusioni, nuovi fatti e nuovi mezzi di prova .............. Art. 326
 
@@ -4555,13 +4576,11 @@ Esecutività ...................................................................
 
 Eccezioni .................................................................................... Art. 348
 
-Documenti concernenti prestazioni in denaro ............................ Art. 349
+Documenti concernenti prestazioni in denaro ............................ Art. 349 Documenti concernenti prestazioni non pecuniarie ................... Art. 350
 
-Documenti concernenti prestazioni non pecuniarie .................... Art. 350
+Procedura davanti al giudice dell’esecuzione ............................ Art. 351
 
-Procedura davanti al giudice dell’esecuzione ............................. Art. 351
-
-Azione giudiziaria....................................................................... Art. 352
+Azione giudiziaria ...................................................................... Art. 352
 
 ## Parte terza: Arbitrato Titolo primo: Disposizioni generali 
 
@@ -4619,15 +4638,13 @@ Provvedimenti cautelari, garanzie e risarcimento dei danni ...... Art. 374
 
 Assunzione delle prove e collaborazione del tribunale statale ......................................................................................... Art. 375
 
-Litisconsorzio, cumulo d’azioni e partecipazione di terzi ......... Art. 376
+Litisconsorzio, cumulo d’azioni e partecipazione di terzi ......... Art. 376 Compensazione e domanda riconvenzionale .............................. Art. 377
 
-Compensazione e domanda riconvenzionale ............................. Art. 377
+Anticipazione delle spese ........................................................... Art. 378
 
-Anticipazione delle spese .......................................................... Art. 378
+Cauzione per le spese ripetibili ................................................... Art. 379
 
-Cauzione per le spese ripetibili .................................................. Art. 379
-
-Gratuito patrocinio ..................................................................... Art. 380
+Gratuito patrocinio ...................................................................... Art. 380
 
 ## Titolo sesto: Lodo
 
@@ -4689,7 +4706,9 @@ Disposizioni di coordinamento ..................................................
 
 ## Titolo terzo: Disposizioni transitorie Capitolo 1: Disposizioni transitorie del 19 dicembre 2008 
 
-Applicabilità del diritto previgente ............................................. Art. 404 Impugnazioni ............................................................................. Art. 405
+Applicabilità del diritto previgente ............................................ Art. 404
+
+Impugnazioni ............................................................................. Art. 405
 
 Proroga di foro ........................................................................... Art. 406
 
@@ -4713,10 +4732,10 @@ Giurisdizione arbitrale ........................................................
 
 ................................................................................................... Art. 408
 
-Data dell’entrata in vigore: 1° gennaio 2011143
+Data dell’entrata in vigore: 1° gennaio 2011150
 
-<sup>143</sup> DCF del 31 mar. 2010
+<sup>150</sup> DCF del 31 mar. 2010
 
-<sup>145</sup> Le mod. possono essere consultate alla RU 2010 1739.
+<sup>152</sup> Le mod. possono essere consultate alla RU 2010 1739.
 
-<sup>150</sup> Le mod. possono essere consultate alla RU 2010 1739.
+<sup>157</sup> Le mod. possono essere consultate alla RU 2010 1739.
