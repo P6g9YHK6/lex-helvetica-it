@@ -2,11 +2,10 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [A2.1](A2.1%20Comune/) | Comune | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="A2.1%20Comune/2.1.2.4.3%20Decreto%20legislativo%20concernente%20il%20credito%20quadro%20di%20fr.%2018%E2%80%99000%E2%80%99000.%20%E2%80%93%20per%20il%20periodo%202016%20-%202019%E2%80%A6.md">2.1.2.4.3</a> Decreto legislativo concernente il credito quadro di fr. 18’000’000. – per il periodo 2016 - 2019 destinato agli aiuti agli investimenti comunali ai sensi degli art. 14 e 14a della legge sulla perequa zione finanziaria intercomunale del 25 giugno 2002</details> |
 | [A2.5](A2.5%20Amministrazione%20Cantonale/) | Amministrazione Cantonale | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="A2.5%20Amministrazione%20Cantonale/2.5.1.1.3.1%20Decreto%20legislativo%20concernente%20la%20creazione%20di%20quattro%20Unit%C3%A0%20Amministrative%20Autonome%20pilota.md">2.5.1.1.3.1</a> Decreto legislativo concernente la creazione di quattro Unità Amministrative Autonome pilota<br>📄 <a href="A2.5%20Amministrazione%20Cantonale/2.5.1.1.3.2%20Decreto%20legislativo%20concernente%20la%20trasformazione%20della%20Scuola%20Superiore%20Alberghiera%20e%20del%20Turismo%E2%80%A6.md">2.5.1.1.3.2</a> Decreto legislativo concernente la trasformazione della Scuola Superiore Alberghiera e del Turismo di Bellinzona (SSAT) in Unità Amministrativa Autonoma pilota</details> |
