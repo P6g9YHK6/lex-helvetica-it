@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.921.11](0.921.11%20Accordo%20internazionale%20del%202006%20sui%20legni%20tropicali%20%28con%20all.%29.md) | Accordo internazionale del 2006 sui legni tropicali del 27 gennaio 2006 (con all.) |  | 2011-12-07 | 2014-11-11 ([RU 2014 4433](https://fedlex.data.admin.ch/eli/oc/2014/734)) |
+| [0.921.11](0.921.11%20Accordo%20internazionale%20del%202006%20sui%20legni%20tropicali%20%28con%20all.%29.md) | Accordo internazionale del 2006 sui legni tropicali del 27 gennaio 2006 (con all.) |  | 2011-12-07 | 2018-01-25 ([RU 2012 549](https://fedlex.data.admin.ch/eli/oc/2012/84)) |
 | [0.921.2](0.921.2%20Convenzione%20sull%27Istituto%20forestale%20europeo%20%282003%29.md) | Convenzione del 28 agosto 2003 sull'Istituto forestale europeo |  | 2011-05-07 | 2016-02-26 ([RU 2016 915](https://fedlex.data.admin.ch/eli/oc/2016/156)) |
