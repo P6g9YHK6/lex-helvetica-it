@@ -2,14 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [A10](A10%20Lavoro%20e%20Finanze/) | Lavoro e Finanze | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="A10%20Lavoro%20e%20Finanze/A10.2%20FINANZE%20-%20Pubblici%20TRIBUTI%2C%20Plus%20VALORE%2C%20SUCCESSIONI%E2%80%A6/">A10.2</a> FINANZE: Pubblici TRIBUTI, Plus VALORE, SUCCESSIONI, DONAZIONI, Sussidi (1)</details> |
-| [A11](A11%20COMMERCIO%2C%20INDUSTRIA%2C%20Arti%20e%20MESTIERI%2C%20Sviluppo%20Economico/) | COMMERCIO, INDUSTRIA, Arti e MESTIERI, Sviluppo Economico | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="A11%20COMMERCIO%2C%20INDUSTRIA%2C%20Arti%20e%20MESTIERI%2C%20Sviluppo%20Economico/A11.1%20Polizia%20del%20Commercio%20e%20DELL%27INDUSTRIA/">A11.1</a> Polizia del Commercio e DELL&#x27;INDUSTRIA (1)</details> |
 | [A2](A2%20Organizzazione%20del%20Cantone/) | Organizzazione del Cantone | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="A2%20Organizzazione%20del%20Cantone/A2.5%20Amministrazione%20Cantonale/">A2.5</a> Amministrazione Cantonale (2)</details> |
 | [A8](A8%20Economia%20Rurale%20e%20FORESTALE%2C%20Caccia%20e%20Pesca/) | Economia Rurale e FORESTALE, Caccia e Pesca | <details><summary>1 atti, mostra il contenuto</summary>📂 <a href="A8%20Economia%20Rurale%20e%20FORESTALE%2C%20Caccia%20e%20Pesca/A8.1%20Agricoltura/">A8.1</a> Agricoltura (1)</details> |
 | [A9](A9%20Ambiente/) | Ambiente | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="A9%20Ambiente/A9.1%20Igiene%20del%20Suolo%20e%20del%20Sottosuolo/">A9.1</a> Igiene del Suolo e del Sottosuolo (1)<br>📂 <a href="A9%20Ambiente/A9.2%20Protezione%20DELL%27AMBIENTE%20da%20Immissioni%20e%20dal%20Fuoco/">A9.2</a> Protezione DELL&#x27;AMBIENTE da Immissioni e dal Fuoco (1)</details> |
