@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [725.113.11](725.113.11%20Decreto%20federale%20concernente%20la%20rete%20delle%20strade%20nazionali.md) | Decreto federale del 21 giugno 1960 concernente la rete delle strade nazionali |  | 1960-06-21 | 2002-01-01 ([RU 2001 3090](https://fedlex.data.admin.ch/eli/oc/2001/464)) |
 | [725.116.2](725.116.2%20Legge%20federale%20concernente%20l%27utilizzazione%20dell%27imposta%20sugli%20oli%20minerali%20a%20destinazione%E2%80%A6%20%28LUMin%29.md) | Legge federale del 22 marzo 1985 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale e aereo (LUMin) | LUMin | 1985-01-01 | 2018-01-01 ([RU 2017 5607](https://fedlex.data.admin.ch/eli/oc/2017/605)) |
 | [725.116.21](725.116.21%20Ordinanza%20concernente%20l%27utilizzazione%20dell%27imposta%20sugli%20oli%20minerali%20a%20destinazione%20vincolata%E2%80%A6%20%28OUMin%29.md) | Ordinanza del 7 novembre 2007 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale (OUMin) | OUMin | 2008-01-01 | 2018-01-01 ([RU 2017 6801](https://fedlex.data.admin.ch/eli/oc/2017/760)) |
+| [725.116.214](725.116.214%20Ordinanza%20del%20DATEC%20concernente%20i%20termini%20e%20il%20calcolo%20dei%20contributi%20per%20i%20provvedimenti%E2%80%A6%20%28OCPTA%29%20%282017%29.md) | Ordinanza del DATEC del 20 dicembre 2017 concernente i termini e il calcolo dei contributi per i provvedimenti nell'ambito del programma Traffico d'agglomerato (OCPTA) | OCPTA | 2018-02-01 | 2018-02-01 ([RU 2018 73](https://fedlex.data.admin.ch/eli/oc/2018/23)) |
 | [725.116.22](725.116.22%20Ordinanza%20concernente%20l%27utilizzazione%20dell%27imposta%20sugli%20oli%20minerali%20a%20destinazione%20vincolata%E2%80%A6%20%28OMinTA%29.md) | Ordinanza del 29 giugno 2011 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata per provvedimenti nel traffico aereo (OMinTA) | OMinTA | 2011-08-01 | 2016-01-01 ([RU 2015 4941](https://fedlex.data.admin.ch/eli/oc/2015/809)) |
 | [725.116.3](725.116.3%20Legge%20federale%20sui%20contributi%20della%20Confederazione%20per%20far%20fronte%20ai%20danni%20causati%20dal%20maltempo%E2%80%A6.md) | Legge federale del 19 dicembre 2008 sui contributi della Confederazione per far fronte ai danni causati dal maltempo del 2005 nel Cantone di Obvaldo |  | 2009-09-01 | 2009-09-01 ([RU 2009 4217](https://fedlex.data.admin.ch/eli/oc/2009/512)) |
 | [725.13](725.13%20Legge%20federale%20concernente%20il%20Fondo%20per%20le%20strade%20nazionali%20e%20il%20traffico%20d%27agglomerato%20%28LFOSTRA%29.md) | Legge federale del 30 settembre 2016 concernente il Fondo per le strade nazionali e il traffico d'agglomerato (LFOSTRA) | LFOSTRA | 2018-01-01 | 2018-01-01 ([RU 2017 5205](https://fedlex.data.admin.ch/eli/oc/2017/573)) |
