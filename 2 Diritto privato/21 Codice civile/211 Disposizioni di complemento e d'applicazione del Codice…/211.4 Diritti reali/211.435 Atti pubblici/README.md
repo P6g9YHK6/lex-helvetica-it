@@ -1,0 +1,11 @@
+# 📂 RS 211.435: Atti pubblici
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [211.435.11](211.435.11%20Ordinanza%20del%20DFGP%20sulla%20realizzazione%20di%20atti%20pubblici%20e%20autenticazioni%20in%20forma%E2%80%A6%20%28OAPuE-DFGP%29.md) | Ordinanza del DFGP dell' 8 dicembre 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica (OAPuE-DFGP) | OAPuE-DFGP | 2018-02-01 | 2018-02-01 ([RU 2018 107](https://fedlex.data.admin.ch/eli/oc/2018/30)) |
