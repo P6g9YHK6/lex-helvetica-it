@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [561.100](561.100%20Legge%20sulla%20polizia%20%28LPol%29.md) | Legge sulla polizia | LPol | 2002-01-01 | 2016-04-15 |
+| [561.100](561.100%20Legge%20sulla%20polizia%20%28LPol%29.md) | Legge sulla polizia | LPol | 2002-01-01 | 2018-02-01 |
 | [561.110](561.110%20Regolamento%20sulla%20polizia%20%28RPol%29.md) | Regolamento sulla polizia | RPol | 1999-03-05 | 2018-01-01 |
 | [561.150](561.150%20Regolamento%20sulla%20Scuola%20di%20polizia%20del%20V%20Circondario%20d%E2%80%99esami.md) | Regolamento sulla Scuola di polizia del V Circondario d’esami |  | 2017-03-01 | 2017-03-01 |
 | [561.250](561.250%20Regolamento%20concernente%20le%20tasse%20per%20prestazioni%20della%20polizia%20cantonale.md) | Regolamento concernente le tasse per prestazioni della polizia cantonale |  | 2003-01-01 | 2016-10-01 |
