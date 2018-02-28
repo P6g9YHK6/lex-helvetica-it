@@ -3,8 +3,8 @@ sr: "121"
 title: "Legge federale del 25 settembre 2015 sulle attività informative (LAIn)"
 short: "LAIn"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20170901/it"
-version_date: "2017-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20180301/it"
+version_date: "2018-03-01"
 type: "Legge federale"
 adopted: "2015-09-25"
 in_force_since: "2017-09-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LAIn)
 
-del 25 settembre 2015*(Stato 1° settembre 2017)*
+del 25 settembre 2015 (Stato 1° marzo 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -348,9 +348,10 @@ Per le informazioni di cui agli articoli 19 e 20 il segreto professionale tutela
 - a. a persone fisiche o giuridiche che effettuano trasporti a titolo professionale o che mettono a disposizione o procurano mezzi di trasporto, informazioni su una prestazione da loro fornita;
 - b. a gestori privati di infrastrutture di sicurezza, in particolare di apparecchi per la registrazione e la trasmissione di immagini, registrazioni, comprese le registrazioni di fatti che si svolgono su suolo pubblico.
 
-<sup>2</sup> Il SIC può inoltre richiedere informazioni secondo l’articolo 14 della legge federale del 6 ottobre 2000[^art_25obbligo-1] sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (LSCPT).
+<sup>2</sup> Il SIC può inoltre richiedere informazioni secondo l’articolo 15 della legge federale del 18 marzo 2016[^art_25obbligo-1] sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (LSCPT).[^art_25obbligo-2]
 
 [^art_25obbligo-1]: RS 780.1
+[^art_25obbligo-2]: Nuovo testo giusta l’art. 46 n. 2 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
 
 ### Sezione 4: Misure di acquisizione soggette ad autorizzazione
 
@@ -358,7 +359,8 @@ Per le informazioni di cui agli articoli 19 e 20 il segreto professionale tutela
 
 <sup>1</sup> Le seguenti misure di acquisizione sono soggette ad autorizzazione:
 
-- a. la sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni secondo la LSCPT[^art_26generi-1];
+- a. [^art_26generi-1] la sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni nonché la richiesta di metadati postali e di metadati delle telecomunicazioni secondo la LSCPT[^art_26generi-2];
+- abis. [^art_26generi-3] l’impiego di apparecchi tecnici speciali di sorveglianza del traffico delle telecomunicazioni per registrare comunicazioni oppure identificare una persona o un oggetto o determinarne la posizione, se le misure di sorveglianza già attuate non hanno dato esito positivo oppure se altrimenti la sorveglianza risulterebbe vana o eccessivamente difficile e si dispone delle autorizzazioni necessarie per l’impiego di siffatti apparecchi conformemente al diritto delle telecomunicazioni;
 - b. l’impiego di apparecchi di localizzazione per determinare la posizione e i movimenti di persone o oggetti;
 - c. l’impiego di apparecchi di sorveglianza per intercettare o registrare comunicazioni o conversazioni private oppure per osservare o registrare fatti in luoghi privati o non accessibili al pubblico;
 - d. l’infiltrazione in sistemi e reti informatici per:
@@ -368,7 +370,9 @@ Per le informazioni di cui agli articoli 19 e 20 il segreto professionale tutela
 
 <sup>2</sup> Le misure sono eseguite in segreto; la persona interessata non viene informata.
 
-[^art_26generi-1]: RS 780.1
+[^art_26generi-1]: Nuovo testo giusta l’art. 46 n. 2 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
+[^art_26generi-2]: RS 780.1
+[^art_26generi-3]: Introdotta dall’art. 46 n. 2 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
 
 #### Art. 27 Principio <a id="art-27"></a>
 
