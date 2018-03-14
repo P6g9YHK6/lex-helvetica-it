@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -25,6 +25,7 @@
 | [121.1](121.1%20Ordinanza%20sulle%20attivit%C3%A0%20informative%20%28OAIn%29.md) | Ordinanza del 16 agosto 2017 sulle attività informative (OAIn) |  | 2017-09-01 | 2017-09-01 ([RU 2017 4151](https://fedlex.data.admin.ch/eli/oc/2017/495)) |
 | [121.2](121.2%20Ordinanza%20sui%20sistemi%20d%27informazione%20e%20di%20memorizzazione%20del%20Servizio%20delle%20attivit%C3%A0%E2%80%A6%20%28OSIME-SIC%29.md) | Ordinanza del 16 agosto 2017 sui sistemi d'informazione e di memorizzazione del Servizio delle attività informative della Confederazione (OSIME-SIC) | OSIME-SIC | 2017-09-01 | 2017-09-01 ([RU 2017 4193](https://fedlex.data.admin.ch/eli/oc/2017/496)) |
 | [121.3](121.3%20Ordinanza%20concernente%20la%20vigilanza%20sulle%20attivit%C3%A0%20informative%20%28OVAIn%29.md) | Ordinanza del 16 agosto 2017 concernente la vigilanza sulle attività informative (OVAIn) | OVAIn | 2017-09-01 | 2017-09-01 ([RU 2017 4231](https://fedlex.data.admin.ch/eli/oc/2017/497)) |
+| [121.31](121.31%20Regolamento%20interno%20dell%27Autorit%C3%A0%20di%20vigilanza%20indipendente%20sulle%20attivit%C3%A0%20informative.md) | Regolamento interno del 26 febbraio 2018 dell'Autorità di vigilanza indipendente sulle attività informative |  | 2018-03-15 | 2018-03-15 ([RU 2018 953](https://fedlex.data.admin.ch/eli/oc/2018/133)) |
 | [122](122%20Legge%20federale%20che%20vieta%20i%20gruppi%20%C2%ABAl-Qa%C3%AFda%C2%BB%20e%20%C2%ABStato%20islamico%C2%BB%20nonch%C3%A9%20le%20organizzazioni%20associate.md) | Legge federale del 12 dicembre 2014 che vieta i gruppi «Al-Qaïda» e «Stato islamico» nonché le organizzazioni associate |  | 2015-01-01 | 2015-01-01 ([RU 2014 4565](https://fedlex.data.admin.ch/eli/oc/2014/764)) |
 | [122](122%20Ordinanza%20che%20vieta%20il%20gruppo%20%C2%ABAl-Qa%C3%AFda%C2%BB%20e%20le%20organizzazioni%20associate%20%282001%29.md) | Ordinanza del 7 novembre 2001 che vieta il gruppo «Al-Qaïda» e le organizzazioni associate |  | 2001-11-08 | 2010-01-01 ([RU 2009 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)) |
 | [122](122%20Ordinanza%20dell%27Assemblea%20federale%20che%20vieta%20il%20gruppo%20Al-Qa%C3%AFda%20e%20le%20organizzazioni%20associate%20%282011%29.md) | Ordinanza dell'Assemblea federale del 23 dicembre 2011 che vieta il gruppo Al-Qaïda e le organizzazioni associate |  | 2012-01-01 | 2012-01-01 ([RU 2012 1](https://fedlex.data.admin.ch/eli/oc/2012/1)) |
