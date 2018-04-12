@@ -8,6 +8,6 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [941.100](941.100%20Legge%20sul%20turismo%20%28LTur%29.md) | Legge sul turismo | LTur | 2004-01-01 | 2015-01-01 |
+| [941.100](941.100%20Legge%20sul%20turismo%20%28LTur%29.md) | Legge sul turismo | LTur | 2004-01-01 | 2018-04-13 |
 | [941.110](941.110%20Regolamento%20della%20legge%20sul%20turismo%20%28RLTur%29.md) | Regolamento della legge sul turismo | RLTur | 2004-11-19 | 2018-01-01 |
 | [941.120](941.120%20Decreto%20esecutivo%20sulle%20tasse%20turistiche.md) | Decreto esecutivo sulle tasse turistiche |  | 2002-01-01 | 2018-01-01 |
