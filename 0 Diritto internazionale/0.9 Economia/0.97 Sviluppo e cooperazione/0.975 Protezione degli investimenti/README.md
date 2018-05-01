@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 101](https://img.shields.io/badge/Atti-101-A3261F)
+![Atti: 102](https://img.shields.io/badge/Atti-102-A3261F)
 
 ## Atti
 
@@ -43,6 +43,7 @@
 | [0.975.236.0](0.975.236.0%20Accordo%20con%20la%20Georgia%20concernente%20la%20promozione%20e%20la%20protezione%20reciproca%E2%80%A6%20%28con%20Prot.%29.md) | Accordo del 3 giugno 2014 tra la Confederazione Svizzera e la Georgia concernente la promozione e la protezione reciproca degli investimenti (con Prot.) |  | 2015-04-17 | 2015-04-17 ([RU 2015 1375](https://fedlex.data.admin.ch/eli/oc/2015/286)) |
 | [0.975.236.3](0.975.236.3%20Accordo%20con%20la%20Repubblica%20del%20Ghana%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281991%29.md) | Accordo dell' 8 ottobre 1991 tra la Confederazione Svizzera e la Repubblica del Ghana concernente la promozione e la protezione reciproche degli investimenti |  | 1993-06-16 | 1993-06-16 ([RU 1999 1640](https://fedlex.data.admin.ch/eli/oc/1999/249)) |
 | [0.975.237.6](0.975.237.6%20Accordo%20con%20la%20Repubblica%20del%20Guatemala%20concernente%20la%20promozione%20e%20la%20protezione%20reciproca%E2%80%A6%20%282002%29.md) | Accordo del 9 settembre 2002 tra la Confederazione Svizzera e la Repubblica del Guatemala concernente la promozione e la protezione reciproca degli investimenti |  | 2005-05-03 | 2005-05-03 ([RU 2006 2087](https://fedlex.data.admin.ch/eli/oc/2006/330)) |
+| [0.975.238.9](0.975.238.9%20Accordo%20con%20la%20Repubblica%20della%20Guyana%20concernente%20la%20promozione%20e%20la%20protezione%20reciproca%E2%80%A6%20%282005%29.md) | Accordo del 13 dicembre 2005 tra la Confederazione Svizzera e la Repubblica della Guyana concernente la promozione e la protezione reciproca degli investimenti |  | 2018-05-02 | 2018-05-02 ([RU 2018 2123](https://fedlex.data.admin.ch/eli/oc/2018/298)) |
 | [0.975.241.4](0.975.241.4%20Accordo%20con%20la%20Repubblica%20di%20Honduras%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281993%29.md) | Accordo del 14 ottobre 1993 tra la Confederazione Svizzera e la Repubblica di Honduras concernente la promozione e la protezione reciproche degli investimenti |  | 1998-08-31 | 1998-08-31 ([RU 2004 4117](https://fedlex.data.admin.ch/eli/oc/2004/605)) |
 | [0.975.241.6](0.975.241.6%20Accordo%20con%20il%20Governo%20di%20Hong%20Kong%20concernente%20la%20promozione%20e%20la%20protezione%20reciproche%E2%80%A6%20%281994%29.md) | Accordo del 22 settembre 1994 tra il Consiglio federale svizzero e il Governo di Hong Kong concernente la promozione e la protezione reciproche degli investimenti |  | 1994-10-22 | 1994-10-22 ([RU 1999 2104](https://fedlex.data.admin.ch/eli/oc/1999/328)) |
 | [0.975.241.8](0.975.241.8%20Accordo%20con%20la%20Repubblica%20Popolare%20Ungherese%20concernente%20la%20promozione%20e%20la%20reciproca%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 5 ottobre 1988 tra la Confederazione Svizzera e la Repubblica Popolare Ungherese concernente la promozione e la reciproca protezione degli investimenti (con Protocollo) |  | 1989-05-16 | 1989-05-16 ([RU 1989 1376](https://fedlex.data.admin.ch/eli/oc/1989/1376_1376_1376)) |
