@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 183](https://img.shields.io/badge/Atti-183-A3261F)
+![Atti: 184](https://img.shields.io/badge/Atti-184-A3261F)
 
 ## Atti
 
@@ -150,6 +150,7 @@
 | [0.748.127.197.58](0.748.127.197.58%20Accordo%20con%20la%20Tunisia%20concernente%20i%20trasporti%20aerei%20%281960%29.md) | Accordo del 21 maggio 1960 tra la Svizzera e la Tunisia concernente i trasporti aerei |  | 1962-11-22 | 1962-11-22 ([RU 1961 919](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
 | [0.748.127.197.63](0.748.127.197.63%20Accordo%20provvisorio%20concernente%20le%20aviolinee%20con%20la%20Turchia%20%28con%20all.%29.md) | Accordo provvisorio del 16 febbraio 1949 concernente le aviolinee tra la Svizzera e la Turchia (con all.) |  | 1949-06-16 | 1998-02-04 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.197.67](0.748.127.197.67%20Accordo%20con%20l%27Ucraina%20concernente%20il%20traffico%20aereo%20di%20linea%20%281993%29.md) | Accordo del 21 luglio 1993 tra la Confederazione Svizzera e l'Ucraina concernente il traffico aereo di linea (con allegato) |  | 1997-03-25 | 1997-03-25 ([RU 2001 2455](https://fedlex.data.admin.ch/eli/oc/2001/361)) |
+| [0.748.127.197.76](0.748.127.197.76%20Accordo%20con%20il%20Governo%20della%20Repubblica%20orientale%20dell%27Uruguay%20concernente%20il%20traffico%20aereo%E2%80%A6%20%282014%29.md) | Accordo del 6 giugno 2014 tra il Consiglio federale svizzero e il Governo della Repubblica orientale dell'Uruguay concernente il traffico aereo di linea (con allegato) |  | 2018-05-10 | 2018-05-10 ([RU 2018 2295](https://fedlex.data.admin.ch/eli/oc/2018/326)) |
 | [0.748.127.197.85](0.748.127.197.85%20Accordo%20con%20la%20Repubblica%20del%20Venezuela%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20All.%29.md) | Accordo del 9 agosto 1991 tra la Confederazione Svizzera e la Repubblica del Venezuela concernente il traffico aereo di linea (con All.) |  | 1993-03-10 | 1993-03-10 ([RU 1993 1512](https://fedlex.data.admin.ch/eli/oc/1993/1512_1512_1512)) |
 | [0.748.127.197.89](0.748.127.197.89%20Accordo%20con%20la%20Repubblica%20Socialista%20del%20Vi%C3%AAtnam%20concernente%20i%20trasporti%20aerei%20%28con%20All.%29.md) | Accordo del 6 dicembre 1979 tra la Confederazione Svizzera e la Repubblica Socialista del Viêtnam concernente i trasporti aerei (con All.) |  | 1981-11-20 | 1999-04-30 ([RU 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
 | [0.748.127.197.98](0.748.127.197.98%20Accordo%20con%20la%20Repubblica%20araba%20dello%20Yemen%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 19 dicembre 1991 tra la Confederazione Svizzera e la Repubblica araba dello Yemen concernente il traffico aereo di linea (con all.) |  | 2000-05-31 | 2000-05-31 ([RU 1993 1512](https://fedlex.data.admin.ch/eli/oc/1993/1512_1512_1512)) |
