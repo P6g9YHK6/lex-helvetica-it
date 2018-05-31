@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [814.318.142.1](814.318.142.1%20Ordinanza%20contro%20l%27inquinamento%20atmosferico%20%28OIAt%29.md) | Ordinanza del 16 dicembre 1985 contro l'inquinamento atmosferico (OIAt) | OIAt | 1986-03-01 | 2018-04-24 ([RU 2018 1651](https://fedlex.data.admin.ch/eli/oc/2018/242)) |
+| [814.318.142.1](814.318.142.1%20Ordinanza%20contro%20l%27inquinamento%20atmosferico%20%28OIAt%29.md) | Ordinanza del 16 dicembre 1985 contro l'inquinamento atmosferico (OIAt) | OIAt | 1986-03-01 | 2018-06-01 ([RU 2018 1687](https://fedlex.data.admin.ch/eli/oc/2018/252)) |
