@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 232](https://img.shields.io/badge/Atti-232-A3261F)
+![Atti: 233](https://img.shields.io/badge/Atti-233-A3261F)
 
 ## Settori
 
@@ -96,6 +96,7 @@
 | [0.142.113.182](0.142.113.182%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Dominicana%20sulla%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%282016%29.md) | Accordo del 14 gennaio 2016 tra il Consiglio federale svizzero e il Governo della Repubblica Dominicana sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico, ufficiale, speciale o di servizio |  | 2016-01-14 | 2018-04-08 ([RU 2018 1255](https://fedlex.data.admin.ch/eli/oc/2018/204)) |
 | [0.142.113.211](0.142.113.211%20Trattato%20d%27amicizia%20con%20l%27Egitto%20%281934%29.md) | Trattato d'amicizia del 7 giugno 1934 tra la Svizzera e l'Egitto |  | 1935-03-10 | 1935-03-10 ([RU 51 281](https://fedlex.data.admin.ch/eli/oc/51/243_250_281)) |
 | [0.142.113.252](0.142.113.252%20Memorandum%20d%27intesa%20con%20il%20Governo%20degli%20Emirati%20Arabi%20Uniti%20sull%27esenzione%20reciproca%E2%80%A6%20%282010%29.md) | Memorandum d'intesa del 6 giugno 2010 tra il Consiglio federale svizzero e il Governo degli Emirati Arabi Uniti sull'esenzione reciproca dall'obbligo del visto per i titolari di un passaporto diplomatico o speciale/di servizio |  | 2010-07-15 | 2010-07-15 ([RU 2010 3115](https://fedlex.data.admin.ch/eli/oc/2010/416)) |
+| [0.142.113.253](0.142.113.253%20Accordo%20con%20gli%20Emirati%20Arabi%20Uniti%20in%20materia%20di%20esenzione%20dal%20visto%20per%20soggiorni%20di%20breve%E2%80%A6%20%282017%29.md) | Accordo del 31 ottobre 2017 tra la Confederazione svizzera e gli Emirati Arabi Uniti in materia di esenzione dal visto per soggiorni di breve durata per i titolari di passaporti ordinari |  | 2018-06-03 | 2018-06-03 ([RU 2018 2119](https://fedlex.data.admin.ch/eli/oc/2018/297)) |
 | [0.142.113.271](0.142.113.271%20Trattato%20d%27amicizia%2C%20di%20domicilio%20e%20di%20commercio%20con%20la%20Repubblica%20dell%27Equatore%20%281888%29.md) | Trattato d'amicizia, di domicilio e di commercio del 22 giugno 1888 tra la Svizzera e la Repubblica dell'Equatore |  | 1889-10-21 | 1889-10-21 ([RU 11 210](https://fedlex.data.admin.ch/eli/oc/11/210_195_210)) |
 | [0.142.113.272](0.142.113.272%20Accordo%20con%20il%20Governo%20della%20Repubblica%20dell%27Ecuador%20sulla%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%282016%29.md) | Accordo del 1° aprile 2016 tra il Consiglio federale svizzero e il Governo della Repubblica dell'Ecuador sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico, ufficiale, speciale o di servizio |  | 2016-04-01 | 2018-01-17 ([RU 2018 285](https://fedlex.data.admin.ch/eli/oc/2018/47)) |
 | [0.142.113.321](0.142.113.321%20Trattato%20di%20domicilio%20con%20la%20Spagna%20%281879%29.md) | Trattato di domicilio del 14 novembre 1879 tra la Svizzera e la Spagna |  | 1880-05-25 | 1880-05-25 ([RU 5 97](https://fedlex.data.admin.ch/eli/oc/5/97_86_97)) |
