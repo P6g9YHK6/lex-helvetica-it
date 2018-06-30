@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -16,3 +16,4 @@
 | [414.205.3](414.205.3%20Ordinanza%20del%20Consiglio%20delle%20scuole%20universitarie%E2%80%A6%20%28Ordinanza%20per%20l%27accreditamento%20LPSU%29.md) | Ordinanza del Consiglio delle scuole universitarie del 28 maggio 2015 per l'accreditamento nel settore universitario svizzero (Ordinanza per l'accreditamento LPSU) |  | 2015-07-01 | 2018-01-01 ([RU 2017 7375](https://fedlex.data.admin.ch/eli/oc/2017/801)) |
 | [414.205.4](414.205.4%20Direttive%20del%20Consiglio%20delle%20scuole%20universitarie%20per%20l%27attuazione%E2%80%A6%20%28Direttive%20di%20Bologna%20SUP%20e%20ASP%29.md) | Direttive del Consiglio delle scuole universitarie del 28 maggio 2015 per l'attuazione della Dichiarazione di Bologna presso le scuole universitarie professionali e le alte scuole pedagogiche (Direttive di Bologna SUP e ASP) |  | 2015-01-01 | 2015-01-01 ([RU 2015 1631](https://fedlex.data.admin.ch/eli/oc/2015/323)) |
 | [414.205.5](414.205.5%20Ordinanza%20del%20Consiglio%20delle%20scuole%20universitarie%20sulla%20concessione%20di%20sussidi%20fissi%20a%20istituti%E2%80%A6.md) | Ordinanza del Consiglio delle scuole universitarie del 25 febbraio 2016 sulla concessione di sussidi fissi a istituti accademici |  | 2017-01-01 | 2017-01-01 ([RU 2016 4857](https://fedlex.data.admin.ch/eli/oc/2016/779)) |
+| [414.205.6](414.205.6%20Ordinanza%20del%20Consiglio%20svizzero%20di%20accreditamento%20sugli%E2%80%A6%20%28Ordinanza%20sugli%20emolumenti%20CSA%2C%20OEm-CSA%29.md) | Ordinanza del 23 marzo 2018 del Consiglio svizzero di accreditamento sugli emolumenti per le procedure di accreditamento e per prestazioni fornite per conto di terzi (Ordinanza sugli emolumenti CSA, OEm-CSA) | OEm-CSA | 2018-07-01 | 2018-07-01 ([RU 2018 2349](https://fedlex.data.admin.ch/eli/oc/2018/336)) |
