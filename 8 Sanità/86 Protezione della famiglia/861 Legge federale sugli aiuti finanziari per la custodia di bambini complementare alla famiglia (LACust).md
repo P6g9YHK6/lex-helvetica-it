@@ -2,8 +2,8 @@
 sr: "861"
 title: "Legge federale del 4 ottobre 2002 sugli aiuti finanziari per la custodia di bambini complementare alla famiglia (LACust)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20150201/it"
-version_date: "2015-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20180701/it"
+version_date: "2018-07-01"
 type: "Legge federale"
 adopted: "2002-10-04"
 in_force_since: "2003-02-01"
@@ -12,27 +12,38 @@ source_format: "pdf-a"
 
 # Legge federale sugli aiuti finanziari per la custodia di bambini complementare alla famiglia 
 
-del 4 ottobre 2002 (Stato 1° febbraio 2015)
+## (LACust)[^lacust_1-1]
+
+del 4 ottobre 2002 (Stato 1° luglio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto l’articolo 116 capoverso 1 della Costituzione federale[^preamble-1]; visto il rapporto del 22 febbraio 2002[^preamble-2] della Commissione della sicurezza sociale e della sanità del Consiglio nazionale; visto il parere del Consiglio federale del 27 marzo 2002[^preamble-3],
+visto l’articolo 116 capoverso 1 della Costituzione federale[^lacust_1-2]; visto il rapporto del 22 febbraio 2002[^lacust_1-3] della Commissione della sicurezza sociale e della sanità del Consiglio nazionale; visto il parere del Consiglio federale del 27 marzo 2002[^lacust_1-4],
 
 decreta:
 
-[^preamble-1]: RS 101 
-[^preamble-2]: FF 2002 3765 
-[^preamble-3]: FF 2002 3808 
+[^lacust_1-1]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753). 
+[^lacust_1-2]: RS 101 
+[^lacust_1-3]: FF 2002 3765 
+[^lacust_1-4]: FF 2002 3808 
 
-## Sezione 1: Principi
+## Sezione 1:[^sezione_1_5_scopo_e_misure-1] Scopo e misure
+
+[^sezione_1_5_scopo_e_misure-1]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753). 
 
 ### Art. 1 <a id="art-1"></a>
 
-<sup>1</sup> La Confederazione concede, nei limiti dei crediti stanziati, aiuti finanziari per l’istituzione di strutture di custodia per l’infanzia complementari alla famiglia allo scopo di aiutare i genitori a conciliare meglio famiglia e lavoro o formazione.
+<sup>1</sup> Con la presente legge la Confederazione intende migliorare la conciliabilità tra famiglia e lavoro o formazione.
 
-<sup>2</sup> Gli aiuti finanziari federali sono concessi solo se anche i Cantoni, le collettività locali di diritto pubblico, datori di lavoro o altri terzi forniscono una partecipazione finanziaria adeguata.
+<sup>2</sup> A tale scopo la Confederazione concede, nei limiti dei crediti stanziati, aiuti finanziari per:
 
-## Sezione 2: Aiuti finanziari
+- a. l’istituzione di posti per la custodia di bambini complementare alla famiglia;
+- b. l’aumento dei sussidi cantonali e comunali destinati alla custodia di bambini complementare alla famiglia, se in tal modo si possono ridurre i costi di custodia a carico dei genitori;
+- c. progetti volti ad adeguare maggiormente ai bisogni dei genitori l’offerta di servizi per la custodia di bambini complementare alla famiglia.
+
+## Sezione 2: Aiuti finanziari per l’istituzione di posti per la custodia di bambini complementare alla famiglia e per progetti a carattere innovativo[^sezione_2-1] 
+
+[^sezione_2-1]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753). 
 
 ### Art. 2 Beneficiari <a id="art-2"></a>
 
@@ -45,7 +56,7 @@ decreta:
 
 <sup>2</sup> Gli aiuti finanziari sono destinati prioritariamente alle nuove strutture. Possono essere concessi anche alle strutture esistenti che aumentano la loro offerta in misura significativa.
 
-[^art_2-1]: Introdotta dal n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 al 31 gen. 2015 (RU 2011 307; FF 2010 1445). 
+[^art_2-1]: Introdotta dal n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 (RU 2011 307; FF 2010 1445). 
 
 ### Art. 3 Condizioni <a id="art-3"></a>
 
@@ -62,25 +73,63 @@ decreta:
 
 <sup>3</sup> Gli aiuti finanziari per progetti a carattere innovativo possono essere concessi se:
 
-- a. il progetto ha valore di modello per lo sviluppo della custodia di bambini in età prescolastica complementare alla famiglia e contribuisce all’istituzione di posti di custodia per l’infanzia;
-- b. il progetto beneficia di un sostegno finanziario erogato dai Cantoni o dai Comuni in cui viene realizzato; e
+- a. il progetto ha valore di modello per lo sviluppo della custodia di bambini in età prescolastica complementare alla famiglia e contribuisce all’istituzione di posti di custodia per l’infanzia; b. il progetto beneficia di un sostegno finanziario erogato dai Cantoni o dai Comuni in cui viene realizzato; e
 - c. i Cantoni o i Comuni che presentano una domanda di aiuti finanziari o partecipano al finanziamento di un progetto a carattere innovativo realizzato da terzi continuano a sostenere finanziariamente la custodia di bambini in età prescolastica complementare alla famiglia con un importo complessivo almeno equivalente a quello dell’anno civile precedente l’inizio del proget-
 - to.[^art_3-2]
 
-[^art_3-1]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 al 31 gen. 2015 (RU 2011 307; FF 2010 1445). 
-[^art_3-2]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 al 31 gen. 2015 (RU 2011 307; FF 2010 1445). 
+<sup>4</sup> Gli aiuti finanziari sono concessi soltanto se anche i Cantoni, gli enti locali territoriali di diritto pubblico, i datori di lavoro o altri terzi forniscono una partecipazione finanziaria adeguata.[^art_3-3]
+
+[^art_3-1]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 (RU 2011 307; FF 2010 1445). 
+[^art_3-2]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 (RU 2011 307; FF 2010 1445). 
+[^art_3-3]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753). 
+
+## Sezione 2a:[^sezione_2a_11-1]
+
+[^sezione_2a_11-1]: Introdotta dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753). 
+
+## Aiuti finanziari per l’aumento dei sussidi e per progetti volti ad adeguare maggiormente ai bisogni dei genitori l’offerta di servizi per la custodia di bambini complementare alla famiglia 
+
+### Art. 3a <a id="art-3a"></a>
+
+Aiuti finanziari per l’aumento dei sussidi cantonali e comunali destinati alla custodia di bambini complementare alla famiglia
+
+<sup>1</sup> Gli aiuti finanziari per l’aumento dei sussidi cantonali e comunali destinati alla custodia di bambini complementare alla famiglia possono essere concessi ai Cantoni che provvedono ad aumentare l’importo complessivo dei sussidi cantonali e comunali destinati alla custodia di bambini complementare alla famiglia al fine di ridurre i costi di custodia a carico dei genitori. Quale riferimento per il confronto si considera l’anno civile precedente la concessione degli aiuti finanziari. Sono computati i contributi dei datori di lavoro per l’aumento dei sussidi prescritti per legge dai Cantoni o dai Comuni.
+
+<sup>2</sup> Gli aiuti finanziari possono essere concessi ai Cantoni se il finanziamento dell’au-mento dei sussidi sembra garantito a lungo termine, ma comunque per un periodo di almeno sei anni.
+
+<sup>3</sup> Possono essere concessi al medesimo Cantone una sola volta nel periodo di validità della presente legge.
+
+### Art. 3b <a id="art-3b"></a>
+
+Aiuti finanziari per progetti volti ad adeguare maggiormente ai bisogni dei genitori l’offerta di servizi per la custodia di bambini complementare alla famiglia
+
+<sup>1</sup> Gli aiuti finanziari per progetti volti ad adeguare maggiormente ai bisogni dei genitori l’offerta di servizi per la custodia di bambini complementare alla famiglia possono essere concessi ai Cantoni, ai Comuni, ad altre persone giuridiche e a persone fisiche.
+
+<sup>2</sup> Possono essere concessi per progetti che mirano ad adeguare maggiormente ai bisogni dei genitori l’offerta di servizi per la custodia di bambini complementare alla famiglia a livello cantonale, regionale o comunale. Ciò vale in particolare per i progetti che predispongono:
+
+- a. un’offerta globale di servizi per la custodia di bambini in età scolastica organizzata congiuntamente con la scuola;
+- b. un’offerta di servizi per la custodia destinata ai genitori con orari di lavoro irregolari o impegni professionali variabili; o
+- c. un’offerta di servizi per la custodia al di fuori degli orari di apertura usuali, segnatamente in orari marginali o durante le vacanze scolastiche.
+
+<sup>3</sup> I progetti devono soddisfare le esigenze qualitative cantonali.
+
+## Sezione 2b: Mezzi a disposizione, calcolo e durata degli aiuti finanziari[^sezione_2b-1] 
+
+[^sezione_2b-1]: Introdotta dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753). 
 
 ### Art. 4 Mezzi a disposizione <a id="art-4"></a>
 
-<sup>1</sup> L’Assemblea federale vota sotto forma di un credito d’impegno pluriennale i mezzi necessari per gli aiuti finanziari.
+<sup>1</sup> L’Assemblea federale vota un credito d’impegno pluriennale per ciascuno degli aiuti finanziari di cui alle sezioni 2 (art. 2 e 3) e 2a (art. 3a e 3b).[^art_4-1]
 
-<sup>2</sup> Il personale e le spese necessarie all’attuazione della presente legge sono finanziati con i mezzi previsti nel capoverso 1. Aiuti finanziari per la custodia di bambini complementari alla famiglia LF
+<sup>2</sup> …[^art_4-2]
 
-<sup>2bis</sup> Per progetti a carattere innovativo può essere impiegato al massimo il 15 per cento dei mezzi messi a disposizione mediante il credito d’impegno.[^art_4-1]
+<sup>2bis</sup> Per progetti a carattere innovativo di cui all’articolo 2 capoverso 1 lettera d può essere impiegato al massimo il 15 per cento dei mezzi messi a disposizione mediante il credito d’impegno per gli aiuti finanziari di cui alla sezione 2 (art. 2 e 3).[^art_4-3]
 
 <sup>3</sup> Se gli aiuti chiesti superano i mezzi a disposizione, il Dipartimento federale dell’interno stabilisce un ordine di priorità, cercando per quanto possibile di ripartirli equamente tra le regioni.
 
-[^art_4-1]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 al 31 gen. 2015 (RU 2011 307; FF 2010 1445). 
+[^art_4-1]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753). 
+[^art_4-2]: Abrogato dal n. I della LF del 16 giu. 2017, con effetto dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753). 
+[^art_4-3]: Introdotto dal n. I della LF del 1° ott. 2010 (RU 2011 307; FF 2010 1445). Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753). 
 
 ### Art. 5[^art_5-1] <a id="art-5"></a>
 
@@ -92,13 +141,19 @@ Calcolo e durata degli aiuti finanziari
 
 <sup>3</sup> Gli aiuti finanziari destinati a progetti a carattere innovativo coprono al massimo un terzo dei costi del progetto, valutazione compresa.
 
+<sup>3bis</sup> Gli aiuti finanziari di cui all’articolo 3a sono concessi per tre anni dall’aumento dei sussidi. Essi ammontano al 65 per cento dell’aumento dei sussidi il primo anno, al 35 per cento il secondo anno e al 10 per cento il terzo anno.[^art_5-2]
+
+<sup>3ter</sup> Gli aiuti finanziari di cui all’articolo 3b coprono al massimo la metà dei costi del progetto, valutazione compresa.[^art_5-3]
+
 <sup>4</sup> Gli aiuti finanziari sono concessi per tre anni al massimo.
 
 [^art_5-1]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 al 31 gen. 2015 (RU 2011 307; FF 2010 1445). 
+[^art_5-2]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753). 
+[^art_5-3]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753). 
 
-## Sezione 3: Procedura[^sezione_3_procedura9-1]
+## Sezione 3: Procedura[^sezione_3_procedura19-1]
 
-[^sezione_3_procedura9-1]: Nuovo testo giusta il n. 121 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+[^sezione_3_procedura19-1]: Nuovo testo giusta il n. 121 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
 
 ### Art. 6[^art_6-1] <a id="art-6"></a>
 
@@ -112,17 +167,27 @@ Domande di aiuti finanziari
 
 <sup>4</sup> Le persone fisiche, i Cantoni, i Comuni e le altre persone giuridiche devono presentare la loro domanda prima di avviare il progetto a carattere innovativo.
 
-[^art_6-1]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 al 31 gen. 2015 (RU 2011 307; FF 2010 1445). 
+<sup>5</sup> I Cantoni devono presentare la loro domanda di aiuti finanziari secondo l’articolo 3a prima dell’aumento dei sussidi cantonali e comunali destinati alla custodia di bambini complementare alla famiglia.[^art_6-2]
+
+<sup>6</sup> I Cantoni, i Comuni, le altre persone giuridiche e le persone fisiche devono presentare la loro domanda di aiuti finanziari secondo l’articolo 3b prima dell’avvio del progetto. Se non è presentata da un Cantone, la domanda deve essere corredata di un parere dei Cantoni interessati.[^art_6-3]
+
+[^art_6-1]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 (RU 2011 307; FF 2010 1445). 
+[^art_6-2]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753). 
+[^art_6-3]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753). 
 
 ### Art. 7[^art_7-1] <a id="art-7"></a>
 
-Concessione di aiuti finanziari
+Decisione e contratti di prestazione[^art_7-2]
 
 <sup>1</sup> L’UFAS statuisce, con decisione formale, sulle domande presentate dalle strutture di custodia collettiva diurna, dalle strutture di custodia parascolastica e dalle strutture che coordinano la custodia in famiglie diurne; consulta preliminarmente l’auto-rità cantonale competente.
 
 <sup>2</sup> L’UFAS concede aiuti finanziari per progetti a carattere innovativo sulla base di contratti di prestazioni. Per i progetti gestiti da una persona fisica, da un Comune o da un’altra persona giuridica, consulta preliminarmente l’autorità cantonale competente.
 
-[^art_7-1]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 al 31 gen. 2015 (RU 2011 307; FF 2010 1445). 
+<sup>3</sup> L’UFAS statuisce, con decisione formale, sulle domande di aiuti finanziari per l’aumento dei sussidi destinati alla custodia di bambini complementare alla famiglia e per progetti volti ad adeguare maggiormente ai bisogni dei genitori l’offerta di servizi per la custodia di bambini complementare alla famiglia.[^art_7-3]
+
+[^art_7-1]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 (RU 2011 307; FF 2010 1445). 
+[^art_7-2]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753). 
+[^art_7-3]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753). 
 
 ## Sezione 4: Valutazione
 
@@ -132,9 +197,21 @@ Le ripercussioni della presente legge sono valutate regolarmente.
 
 ## Sezione 5: Disposizioni finali
 
-### Art. 9 Esecuzione <a id="art-9"></a>
+### Art. 9[^art_9-1] <a id="art-9"></a>
 
-Il Consiglio federale emana le disposizioni di esecuzione dopo aver sentito le organizzazioni specializzate competenti.
+Disposizioni di esecuzione
+
+Il Consiglio federale emana le disposizioni di esecuzione.
+
+[^art_9-1]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753). 
+
+### Art. 9a[^art_9a-1] <a id="art-9a"></a>
+
+Disposizione transitoria della modifica del 16 giugno 2017
+
+L’UFAS concede gli aiuti finanziari di cui alla sezione 2 (art. 2 e 3) fino al 31 gennaio 2019.
+
+[^art_9a-1]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753). 
 
 ### Art. 10 Referendum, durata di validità ed entrata in vigore <a id="art-10"></a>
 
@@ -148,5 +225,8 @@ Il Consiglio federale emana le disposizioni di esecuzione dopo aver sentito le o
 
 <sup>5</sup> In deroga al capoverso 4, la durata di validità della presente legge è prorogata sino al 31 gennaio 2019.[^art_10-2]
 
-[^art_10-1]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 al 31 gen. 2015 (RU 2011 307; FF 2010 1445). 
-[^art_10-2]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° feb. 2015 al 31 gen. 2019 (RU 2015 513; FF 2014 5643 5667). 
+<sup>6</sup> La durata di validità della presente legge è prorogata di cinque anni dall’entrata in vigore della modifica del 16 giugno 2017.[^art_10-3]
+
+[^art_10-1]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 (RU 2011 307; FF 2010 1445). 
+[^art_10-2]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1°  feb. 2015 al 31 gen. 2019 (RU 2015 513; FF 2014 5643 5667). 
+[^art_10-3]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 (RU 2018 2247; FF 2016 5753). 
