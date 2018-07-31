@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [740.000](740.000%20Legge%20cantonale%20sulla%20caccia%20%28LCC%29.md) | Legge cantonale sulla caccia | LCC | 2006-06-01 | 2017-05-01 ([GR 2017-002](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3262/pdf_file)) |
 | [740.010](740.010%20Ordinanza%20cantonale%20sulla%20caccia%20%28OCC%29.md) | Ordinanza cantonale sulla caccia | OCC | 2003-12-01 | 2016-12-01 ([GR 2016-026](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3229/pdf_file)) |
 | [740.020](740.020%20Ordinanza%20governativa%20sulla%20caccia%20%28OGC%29.md) | Ordinanza governativa sulla caccia | OGC | 2005-01-01 | 2017-09-01 ([GR 2017-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3349/pdf_file)) |
+| [740.025](740.025%20Ordinanza%20relativa%20all%27esercizio%20della%20caccia.md) | Ordinanza relativa all'esercizio della caccia | Prescrizioni per l'esercizio della caccia; PEC | 2018-08-01 | 2018-08-01 ([GR 2018-011](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3442/pdf_file)) |
 | [740.030](740.030%20Ordinanza%20sulla%20riscossione%20di%20multe%20disciplinari%20per%20contravvenzioni%20alla%20legislazione%E2%80%A6%20%28OMDC%29.md) | Ordinanza sulla riscossione di multe disciplinari per contravvenzioni alla legislazione sulla caccia | OMDC | 2004-09-01 | 2011-01-01 ([GR 2010-054](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2299/pdf_file)) |
 | [740.040](740.040%20Ordinanza%20sulla%20prevenzione%20e%20sul%20risarcimento%20dei%20danni%20causati%20dalla%20selvaggina%20all%27agricoltura.md) | Ordinanza sulla prevenzione e sul risarcimento dei danni causati dalla selvaggina all'agricoltura |  | 1999-04-01 | 2018-03-01 ([GR 2018-004](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3421/pdf_file)) |
 | [740.050](740.050%20Ordinanza%20sulla%20prevenzione%20e%20sul%20risarcimento%20dei%20danni%20causati%20dalla%20selvaggina%20al%20bosco.md) | Ordinanza sulla prevenzione e sul risarcimento dei danni causati dalla selvaggina al bosco |  | 1999-04-01 | 2017-06-01 ([GR 2017-016](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3304/pdf_file)) |
