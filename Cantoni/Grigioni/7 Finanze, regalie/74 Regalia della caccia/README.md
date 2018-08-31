@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -18,6 +18,7 @@
 | [740.060](740.060%20Ordinanza%20sulle%20tasse%20per%20le%20licenze%20di%20caccia%20%28OTLC%29.md) | Ordinanza sulle tasse per le licenze di caccia | OTLC | 2007-06-01 | 2017-06-01 ([GR 2017-003](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3265/pdf_file)) |
 | [740.100](740.100%20Ordinanza%20cantonale%20sull%27esame%20di%20caccia%20%28OCEC%29.md) | Ordinanza cantonale sull'esame di caccia | OCEC | 2005-02-01 | 2017-06-01 ([GR 2017-004](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3268/pdf_file)) |
 | [740.110](740.110%20Ordinanza%20sul%20tiro%20di%20caccia%20obbligatorio%20%28OTCO%29.md) | Ordinanza sul tiro di caccia obbligatorio | OTCO | 2015-03-01 | 2017-06-01 ([GR 2017-005](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3271/pdf_file)) |
+| [740.200](740.200%20Ordinanza%20relativa%20alle%20zone%20di%20protezione%20della%20selvaggina%20%28OZPS%29.md) | Ordinanza relativa alle zone di protezione della selvaggina | OZPS | 2018-09-01 | 2018-09-01 ([GR 2018-014](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3451/pdf_file)) |
 | [740.300](740.300%20Ordinanza%20cantonale%20sulla%20cura%20della%20selvaggina%20%28OCCS%29.md) | Ordinanza cantonale sulla cura della selvaggina | OCCS | 1998-10-27 | 2017-06-15 ([GR 2017-017](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3307/pdf_file)) |
 | [740.330](740.330%20Ordinanza%20cantonale%20sugli%20stambecchi%20%28OCStam%29.md) | Ordinanza cantonale sugli stambecchi | OCStam | 2005-01-01 | 2017-06-01 ([GR 2017-006](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3274/pdf_file)) |
 | [740.350](740.350%20Ordinanza%20cantonale%20sui%20cani%20da%20caccia%20%28OCCC%29.md) | Ordinanza cantonale sui cani da caccia | OCCC | 2004-02-15 | 2017-06-01 ([GR 2017-007](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3277/pdf_file)) |
