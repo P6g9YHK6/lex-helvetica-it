@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 74](https://img.shields.io/badge/Atti-74-A3261F)
+![Atti: 75](https://img.shields.io/badge/Atti-75-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [90](90%20Sviluppo%20economico%20e%20sostegno%20all%E2%80%99economia/) | Sviluppo economico e sostegno all’economia | <details><summary>8 atti, mostra il contenuto</summary>📂 <a href="90%20Sviluppo%20economico%20e%20sostegno%20all%E2%80%99economia/900%20Sostegno%20all%27economia/">900</a> Sostegno all&#x27;economia (5)<br>📂 <a href="90%20Sviluppo%20economico%20e%20sostegno%20all%E2%80%99economia/901%20Politica%20regionale/">901</a> Politica regionale (3)</details> |
+| [90](90%20Sviluppo%20economico%20e%20sostegno%20all%E2%80%99economia/) | Sviluppo economico e sostegno all’economia | <details><summary>9 atti, mostra il contenuto</summary>📂 <a href="90%20Sviluppo%20economico%20e%20sostegno%20all%E2%80%99economia/900%20Sostegno%20all%27economia/">900</a> Sostegno all&#x27;economia (5)<br>📂 <a href="90%20Sviluppo%20economico%20e%20sostegno%20all%E2%80%99economia/901%20Politica%20regionale/">901</a> Politica regionale (4)</details> |
 | [91](91%20Agricoltura/) | Agricoltura | <details><summary>15 atti, mostra il contenuto</summary>📂 <a href="91%20Agricoltura/910%20Disposizioni%20generali/">910</a> Disposizioni generali (4)<br>📂 <a href="91%20Agricoltura/911%20Diritto%20fondiario%20rurale/">911</a> Diritto fondiario rurale (2)<br>📂 <a href="91%20Agricoltura/914%20Credito%20agricolo/">914</a> Credito agricolo (3)<br>📂 <a href="91%20Agricoltura/915%20Formazione%20e%20ricerca%20agricola/">915</a> Formazione e ricerca agricola (3)<br>📂 <a href="91%20Agricoltura/916%20Viticoltura/">916</a> Viticoltura (1)<br>📂 <a href="91%20Agricoltura/917%20Allevamento/">917</a> Allevamento (2)</details> |
 | [92](92%20Foreste%2C%20caccia%2C%20pesca/) | Foreste, caccia, pesca | <details><summary>10 atti, mostra il contenuto</summary>📂 <a href="92%20Foreste%2C%20caccia%2C%20pesca/921%20Foreste/">921</a> Foreste (2)<br>📂 <a href="92%20Foreste%2C%20caccia%2C%20pesca/922%20Caccia%2C%20protezione%20dei%20mammiferi%20e%20degli%20uccelli%20selvatici/">922</a> Caccia, protezione dei mammiferi e degli uccelli selvatici (4)<br>📂 <a href="92%20Foreste%2C%20caccia%2C%20pesca/923%20Pesca/">923</a> Pesca (4)</details> |
 | [93](93%20Imprese/) | Imprese | <details><summary>2 atti, mostra il contenuto</summary>📂 <a href="93%20Imprese/930%20Imprese%20artigianali/">930</a> Imprese artigianali (2)</details> |
