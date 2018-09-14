@@ -3,8 +3,8 @@ sr: "360"
 title: "Legge federale del 7 ottobre 1994 sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati (LUC)"
 short: "LUC"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20140801/it"
-version_date: "2014-08-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20180915/it"
+version_date: "2018-09-15"
 type: "Legge federale"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
@@ -17,7 +17,7 @@ source_format: "pdf-a"
 
 ## (LUC)[^luc_2-1]
 
-del 7 ottobre 1994 (Stato 1° agosto 2014)
+del 7 ottobre 1994 (Stato 15  settembre 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -80,11 +80,15 @@ Gli uffici centrali raccolgono le informazioni necessarie all’adempimento dei 
 
 <sup>1</sup> Gli agenti di collegamento distaccati presso determinate rappresentanze svizzere all’estero o presso organizzazioni internazionali appoggiano le autorità penali nel perseguimento dei reati penali che rientrano nelle competenze degli uffici centrali. Essi operano, nel quadro delle disposizioni che seguono, come addetti dell’ufficio centrale direttamente con le autorità competenti dello Stato ospitante e di determinati Stati terzi.
 
+<sup>1bis</sup> L’Ufficio federale di polizia (fedpol), d’intesa con l’Amministrazione federale delle dogane (AFD), può delegare compiti dei propri agenti di collegamento agli agenti di collegamento dell’AFD. Nel quadro dei compiti delegati da fedpol, gli agenti di collegamento dell’AFD sono equiparati a quelli di fedpol per quanto riguarda l’accesso ai sistemi d’informazione e il diritto di trattare i dati, purché ciò sia necessario per l’adempimento dei compiti.[^art_5-1]
+
 <sup>2</sup> Gli agenti di collegamento possono intervenire anche in caso di ricerche e indagini per il perseguimento di crimini e delitti per i quali la Svizzera può concedere assistenza giudiziaria.
 
 <sup>3</sup> Il Consiglio federale definisce con gli Stati ospitanti i dettagli dell’intervento.
 
 <sup>4</sup> Il Consiglio federale è autorizzato a convenire con le competenti autorità straniere lo stazionamento di agenti stranieri di collegamento in Svizzera.
+
+[^art_5-1]: Introdotto dal n. 2 dell’all. al DF del 15 dic. 2017 (recepimento del regolamento [UE] 2016/1624 relativo alla guardia di frontiera e costiera europea), in vigore dal 15 ago. 2018 (RU 2018 3161; FF 2017 3561). 
 
 ### Art. 6 Creazione di uffici centrali <a id="art-6"></a>
 
@@ -142,7 +146,7 @@ Centri comuni di cooperazione di polizia e doganale con altri Stati
 
 [^art_9-1]: RS 312.0 
 [^art_9-2]: Nuovo testo giusta il n. II 15 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
-[^art_9-3]: Abrogato dal n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), con effetto dal 1° gen. 2002  (RU 2001 3071; FF 1998 1095). 
+[^art_9-3]: Abrogato dal n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), con effetto dal 1° gen. 2002 (RU 2001 3071; FF 1998 1095). 
 
 ### Art. 10 Obblighi d’informazione <a id="art-10"></a>
 
