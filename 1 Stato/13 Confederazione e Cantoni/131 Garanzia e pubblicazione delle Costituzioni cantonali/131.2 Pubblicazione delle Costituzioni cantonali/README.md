@@ -32,5 +32,5 @@
 | [131.231](131.231%20Constitution%20du%20canton%20de%20Vaud.md) | Constitution du canton de Vaud |  | 2003-04-14 | 2015-03-11 |
 | [131.232](131.232%20Costituzione%20del%20Cantone%20del%20Vallese.md) | Costituzione del Cantone del Vallese, dell'8 marzo 1907 |  | 1907-06-02 | 2017-12-05 |
 | [131.233](131.233%20Costituzione%20della%20Repubblica%20e%20Cantone%20di%20Neuch%C3%A2tel.md) | Costituzione della Repubblica e Cantone di Neuchâtel, del 24 settembre 2000 |  | 2002-01-01 | 2018-09-17 |
-| [131.234](131.234%20Costituzione%20della%20Repubblica%20e%20Cantone%20di%20Ginevra%20%28Cost.-GE%29.md) | Costituzione della Repubblica e Cantone di Ginevra, del 14 ottobre 2012 (Cost.-GE) | Cost.-GE | 2013-06-01 | 2017-12-05 |
+| [131.234](131.234%20Costituzione%20della%20Repubblica%20e%20Cantone%20di%20Ginevra%20%28Cost.-GE%29.md) | Costituzione della Repubblica e Cantone di Ginevra, del 14 ottobre 2012 (Cost.-GE) | Cost.-GE | 2013-06-01 | 2018-09-17 |
 | [131.235](131.235%20Costituzione%20della%20Repubblica%20e%20Cantone%20del%20Giura.md) | Costituzione della Repubblica e Cantone del Giura, del 20 marzo 1977 |  | 1977-03-20 | 2017-06-12 |
