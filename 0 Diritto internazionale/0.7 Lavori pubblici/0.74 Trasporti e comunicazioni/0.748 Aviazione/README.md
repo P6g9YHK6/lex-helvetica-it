@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 187](https://img.shields.io/badge/Atti-187-A3261F)
+![Atti: 188](https://img.shields.io/badge/Atti-188-A3261F)
 
 ## Atti
 
@@ -130,6 +130,7 @@
 | [0.748.127.196.32](0.748.127.196.32%20Accordo%20con%20la%20Repubblica%20del%20Paraguay%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20All.%29.md) | Accordo del 5 giugno 1985 tra la Confederazione Svizzera e la Repubblica del Paraguay concernente il traffico aereo di linea (con All.) |  | 1987-11-06 | 1987-11-06 ([RU 1987 1626](https://fedlex.data.admin.ch/eli/oc/1987/1626_1626_1626)) |
 | [0.748.127.196.36](0.748.127.196.36%20Accordo%20provvisorio%20concernente%20le%20aviolinee%20con%20i%20Paesi%20Bassi%20%281949%29.md) | Accordo provvisorio del 7 marzo 1949 concernente le aviolinee tra la Svizzera e i Paesi Bassi |  | 1949-03-07 | 1962-11-01 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.196.41](0.748.127.196.41%20Accordo%20tra%20il%20Governo%20svizzero%20e%20il%20Governo%20della%20Repubblica%20del%20Per%C3%B9%20concernente%E2%80%A6%20%28con%20all.%29.md) | Accordo del 24 gennaio 2000 tra il Governo svizzero e il Governo della Repubblica del Perù concernente il traffico aereo di linea (con all.) |  | 2001-03-23 | 2001-03-23 ([RU 2003 2555](https://fedlex.data.admin.ch/eli/oc/2003/391)) |
+| [0.748.127.196.45](0.748.127.196.45%20Accordo%20con%20il%20Governo%20della%20Repubblica%20delle%20Filippine%20concernente%20il%20traffico%20aereo%20di%20linea%20%282018%29.md) | Accordo del 20 novembre 2018 tra il Consiglio federale svizzero e il Governo della Repubblica delle Filippine concernente il traffico aereo di linea |  | 2018-11-20 | 2018-11-20 ([RU 2019 479](https://fedlex.data.admin.ch/eli/oc/2019/86)) |
 | [0.748.127.196.49](0.748.127.196.49%20Accordo%20con%20il%20Governo%20della%20Repubblica%20popolare%20di%20Polonia%20concernente%20i%20trasporti%20aerei%20%281961%29.md) | Accordo del 18 maggio 1961 tra il Consiglio federale svizzero e il Governo della Repubblica popolare di Polonia concernente i trasporti aerei |  | 1963-05-13 | 1970-07-27 ([RU 1963 427](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.196.54](0.748.127.196.54%20Accordo%20provvisorio%20concernente%20i%20trasporti%20aerei%20con%20il%20Portogallo%20%28con%20Scambio%20di%20note%29.md) | Accordo provvisorio del 9 dicembre 1946 concernente i trasporti aerei fra la Svizzera e il Portogallo (con Scambio di note) |  | 1946-12-09 | 1975-08-30 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.196.56](0.748.127.196.56%20Accordo%20con%20lo%20Stato%20del%20Qatar%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo dell' 11 luglio 1995 tra la Confederazione Svizzera e lo Stato del Qatar concernente il traffico aereo di linea (con all.) |  | 2002-05-30 | 2006-11-01 ([RU 2012 4889](https://fedlex.data.admin.ch/eli/oc/2012/581)) |
