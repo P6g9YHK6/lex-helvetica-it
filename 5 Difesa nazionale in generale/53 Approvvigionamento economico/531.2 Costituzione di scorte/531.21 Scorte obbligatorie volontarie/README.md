@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Settori
 
@@ -15,3 +15,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [531.211.31](531.211.31%20Ordinanza%20del%20DEFR%20concernente%20la%20liberazione%20di%20scorte%20obbligatorie%20di%20antibiotici.md) | Ordinanza del DEFR del 1° marzo 2017 concernente la liberazione di scorte obbligatorie di antibiotici |  | 2017-03-20 | 2017-03-20 ([RU 2017 711](https://fedlex.data.admin.ch/eli/oc/2017/135)) |
+| [531.211.32](531.211.32%20Ordinanza%20del%20DEFR%20concernente%20la%20liberazione%20di%20scorte%20obbligatorie%20di%20concimi.md) | Ordinanza del DEFR del 26 novembre 2018 concernente la liberazione di scorte obbligatorie di concimi |  | 2018-12-10 | 2018-12-10 ([RU 2018 4325](https://fedlex.data.admin.ch/eli/oc/2018/697)) |
