@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [680](680%20Legge%20federale%20sulle%20bevande%20distillate%20%28Legge%20sull%27alcool%2C%20LAlc%29.md) | Legge federale del 21 giugno 1932 sulle bevande distillate (Legge sull'alcool, LAlc) | LAlc | 1933-01-01 | 2018-01-01 ([RU 2017 5159](https://fedlex.data.admin.ch/eli/oc/2017/567)) |
+| [680](680%20Legge%20federale%20sulle%20bevande%20distillate%20%28Legge%20sull%27alcool%2C%20LAlc%29.md) | Legge federale del 21 giugno 1932 sulle bevande distillate (Legge sull'alcool, LAlc) | LAlc | 1933-01-01 | 2019-01-01 ([RU 2018 3501](https://fedlex.data.admin.ch/eli/oc/2018/568)) |
 | [680.11](680.11%20Ordinanza%20sull%27alcol%20%28OAlc%29.md) | Ordinanza del 15 settembre 2017 sull'alcol (OAlc) | OAlc | 2018-01-01 | 2018-01-01 ([RU 2017 5161](https://fedlex.data.admin.ch/eli/oc/2017/568)) |
 | [680.114](680.114%20Ordinanza%20del%20DFF%20concernente%20gli%20ammanchi%20e%20le%20perdite%20di%20bevande%20distillate%20ammessi%20in%20franchigia%E2%80%A6.md) | Ordinanza del DFF del 15 settembre 2017 concernente gli ammanchi e le perdite di bevande distillate ammessi in franchigia d'imposta (Ordinanza concernente gli ammanchi di alcol) |  | 2018-01-01 | 2018-01-01 ([RU 2017 5191](https://fedlex.data.admin.ch/eli/oc/2017/569)) |
 | [681.41](681.41%20Ordinanza%20concernente%20la%20presa%20in%20consegna%20di%20bevande%20distillate%20da%20parte%20dell%E2%80%99Amministrazione%E2%80%A6.md) | Ordinanza concernente la presa in consegna di bevande distillate da parte dell’Amministrazione federale delle dogane |  | 1989-07-01 | 2018-01-01 ([RU 2017 5195](https://fedlex.data.admin.ch/eli/oc/2017/570)) |
