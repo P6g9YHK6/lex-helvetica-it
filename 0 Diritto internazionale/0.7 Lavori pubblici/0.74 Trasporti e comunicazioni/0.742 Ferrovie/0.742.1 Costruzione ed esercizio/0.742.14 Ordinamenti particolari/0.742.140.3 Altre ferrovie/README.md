@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
@@ -27,5 +27,4 @@
 | [0.742.140.345.41](0.742.140.345.41%20Convenzione%20con%20l%27Italia%20concernente%20una%20ferrovia%20elettrica%20a%20scartamento%20ridotto%20da%20Locarno%E2%80%A6%20%281918%29.md) | Convenzione del 12 novembre 1918 tra la Svizzera e l'Italia concernente una ferrovia elettrica a scartamento ridotto da Locarno a Domodossola |  | 1924-05-03 | 1924-05-03 ([RU 40 271](https://fedlex.data.admin.ch/eli/oc/40/277_267_271)) |
 | [0.742.140.345.42](0.742.140.345.42%20Accordo%20con%20la%20Repubblica%20Italiana%20concernente%20il%20finanziamento%20dei%20lavori%20di%20sviluppo%E2%80%A6%20%281955%29.md) | Accordo del 23 luglio 1955 tra la Confederazione Svizzera e la Repubblica Italiana concernente il finanziamento dei lavori di sviluppo e di elettrificazione di alcune linee di accesso alla Svizzera delle Ferrovie italiane dello Stato |  | 1957-03-05 | 1957-03-05 ([RU 1957 207](https://fedlex.data.admin.ch/eli/oc/1957/193_197_207)) |
 | [0.742.140.345.43](0.742.140.345.43%20Convenzione%20tra%20il%20Dipartimento%20federale%20dell%27ambiente%2C%20dei%20trasporti%E2%80%A6%20%28con%20all.%2C%20scambio%20di%20note%29.md) | Convenzione del 2 novembre 1999 tra il Dipartimento federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni e il Ministero dei trasporti e della navigazione della Repubblica Italiana concernente la garanzia della capacità delle principali linee che collegano la nuova ferrovia transalpina svizzera (NFTA) alla rete italiana ad alta capacità (RAC) (con all., scambio di note) |  | 2001-05-18 | 2017-01-16 ([RU 2003 1610](https://fedlex.data.admin.ch/eli/oc/2003/251)) |
-| [0.742.140.345.431](0.742.140.345.431%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Italiana%20per%20la%20realizzazione%20del%20nuovo%20collegamento%E2%80%A6%20%282008%29.md) | Accordo del 20 ottobre 2008 tra il Consiglio federale svizzero e il Governo della Repubblica Italiana per la realizzazione del nuovo collegamento ferroviario MendrisioVarese |  | 2011-01-01 | 2011-01-01 ([RU 2011 91](https://fedlex.data.admin.ch/eli/oc/2011/16)) |
 | [0.742.140.345.432](0.742.140.345.432%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Ita-liana%20per%20lo%20sviluppo%20delle%20infrastrutture%E2%80%A6%20%282014%29.md) | Accordo del 28 gennaio 2014 tra il Consiglio federale svizzero e il Governo della Repubblica Ita-liana per lo sviluppo delle infrastrutture della rete ferroviaria di collegamento tra la Svizzera e l'Italia |  | 2015-05-01 | 2015-05-01 ([RU 2015 1685](https://fedlex.data.admin.ch/eli/oc/2015/334)) |
