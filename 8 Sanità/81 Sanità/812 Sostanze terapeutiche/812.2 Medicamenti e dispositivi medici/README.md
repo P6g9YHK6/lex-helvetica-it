@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [812.212.1](812.212.1%20Ordinanza%20sulle%20autorizzazioni%20nel%20settore%20dei%20medicamenti%20%28Ordinanza%20sull%27autorizzazione%E2%80%A6.md) | Ordinanza del 17 ottobre 2001 sulle autorizzazioni nel settore dei medicamenti (Ordinanza sull'autorizzazione dei medicamenti, OAMed) | OAMed | 2002-01-01 | 2018-01-01 ([RU 2017 2785](https://fedlex.data.admin.ch/eli/oc/2017/281)) |
 | [812.212.22](812.212.22%20Ordinanza%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20concernente%20i%20requisiti%E2%80%A6.md) | Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente i requisiti per l'omologazione di medicamenti (Ordinanza per l'omologazione di medicamenti, OOMed) | OOMed | 2002-01-01 | 2013-01-01 ([RU 2012 5651](https://fedlex.data.admin.ch/eli/oc/2012/659)) |
 | [812.212.23](812.212.23%20Ordinanza%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20concernente%20l%27omologazione%E2%80%A6%20%28OOSM%29.md) | Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 22 giugno 2006 concernente l'omologazione semplificata di medicamenti e l'omologazione di medicamenti con procedura di notifica (OOSM) | OOSM | 2006-10-01 | 2013-01-01 ([RU 2012 5677](https://fedlex.data.admin.ch/eli/oc/2012/660)) |
+| [812.212.24](812.212.24%20Ordinanza%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20concernente%20l%27omologazione%20semplificata%E2%80%A6.md) | Ordinanza del 7 settembre 2018 dell'Istituto svizzero per gli agenti terapeutici concernente l'omologazione semplificata e la procedura di notifica dei medicamenti complementari e fitoterapeutici (Ordinanza sui medicamenti complementari e fitoterapeutici, OMCF) | OMCF | 2019-01-01 | 2019-01-01 ([RU 2018 3675](https://fedlex.data.admin.ch/eli/oc/2018/591)) |
 | [812.212.27](812.212.27%20Ordinanza%20sui%20medicamenti%20per%20uso%20veterinario%20%28Ordinanza%20sui%20medicamenti%20veterinari%2C%20OMVet%29.md) | Ordinanza del 18 agosto 2004 sui medicamenti per uso veterinario (Ordinanza sui medicamenti veterinari, OMVet) | OMvet | 2004-09-01 | 2017-05-01 ([RU 2017 283](https://fedlex.data.admin.ch/eli/oc/2017/63)) |
 | [812.212.5](812.212.5%20Ordinanza%20sulla%20pubblicit%C3%A0%20dei%20medicamenti%20%28OPuM%29.md) | Ordinanza del 17 ottobre 2001 sulla pubblicità dei medicamenti (OPuM) | OPuM | 2002-01-01 | 2019-01-01 ([RU 2018 3713](https://fedlex.data.admin.ch/eli/oc/2018/592)) |
 | [812.213](812.213%20Ordinanza%20relativa%20ai%20dispositivi%20medici%20%28ODmed%29.md) | Ordinanza del 17 ottobre 2001 relativa ai dispositivi medici (ODmed) | ODmed | 2002-01-01 | 2017-11-26 ([RU 2017 5935](https://fedlex.data.admin.ch/eli/oc/2017/650)) |
