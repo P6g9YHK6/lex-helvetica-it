@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [514.1](514.1%20Armamento/) | Armamento. Equipaggiamento personale. Ispezione | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="514.1%20Armamento/514.10%20Ordinanza%20sull%27equipaggiamento%20personale%20dei%20militari%20%28OEPM%29.md">514.10</a> Ordinanza del 5 dicembre 2003 sull&#x27;equipaggiamento personale dei militari (OEPM)<br>📄 <a href="514.1%20Armamento/514.101%20Ordinanza%20del%20DDPS%20sull%27equipaggiamento%20personale%20dei%20militari%20%28OEPM-DDPS%2C%20OEPer-DDPS%29.md">514.101</a> Ordinanza del DDPS del 9 dicembre 2003 sull&#x27;equipaggiamento personale dei militari(OEPM-DDPS)</details> |
+| [514.1](514.1%20Armamento/) | Armamento. Equipaggiamento personale. Ispezione | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="514.1%20Armamento/514.10%20Ordinanza%20sull%27equipaggiamento%20personale%20dei%20militari%20%28OEPM%29.md">514.10</a> Ordinanza del 21 novembre 2018 sull&#x27;equipaggiamento personale dei militari (OEPM)</details> |
 | [514.2](514.2%20Materiale%20dell%27esercito/) | Materiale dell'esercito | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="514.2%20Materiale%20dell%27esercito/514.20%20Ordinanza%20del%20DDPS%20sugli%20acquisti%2C%20l%27utilizzazione%20e%20la%20messa%20fuori%20servizio%20di%20materiale%20%28Ordinanza%E2%80%A6.md">514.20</a> Ordinanza del DDPS del 26 marzo 2018 sugli acquisti, l&#x27;utilizzazione e la messa fuori servizio di materiale (Ordinanza del DDPS sul materiale, OMAT-DDPS)<br>📄 <a href="514.2%20Materiale%20dell%27esercito/514.28%20Ordinanza%20concernente%20le%20bandiere%2C%20gli%20stendardi%20e%20le%20insegne%20dell%27esercito.md">514.28</a> Ordinanza del 10 settembre 2003 concernente le bandiere, gli stendardi e le insegne dell&#x27;esercito</details> |
 | [514.3](514.3%20Veicoli/) | Veicoli | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="514.3%20Veicoli/514.31%20Ordinanza%20concernente%20i%20veicoli%20della%20Confederazione%20e%20i%20loro%20conducenti%20%28OVCC%29.md">514.31</a> Ordinanza del 23 febbraio 2005 concernente i veicoli della Confederazione e i loro conducenti (OVCC)</details> |
 | [514.4](514.4%20Animali/) | Animali | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="514.4%20Animali/514.42%20Ordinanza%20concernente%20gli%20animali%20dell%27esercito.md">514.42</a> Ordinanza del 26 marzo 2014 concernente gli animali dell&#x27;esercito<br>📄 <a href="514.4%20Animali/514.421%20Ordinanza%20del%20DDPS%20concernenti%20gli%20animali%20dell%27esercito.md">514.421</a> Ordinanza del DDPS del 27 marzo 2014 concernenti gli animali dell&#x27;esercito</details> |
