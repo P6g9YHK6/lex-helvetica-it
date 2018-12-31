@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [512.21](512.21%20Ordinanza%20concernente%20l%27obbligo%20di%20prestare%20servizio%20militare%20%28OOPSM%29.md) | Ordinanza del 22 novembre 2017 concernente l'obbligo di prestare servizio militare (OOPSM) | OOPSM | 2018-01-01 | 2018-01-01 ([RU 2017 7405](https://fedlex.data.admin.ch/eli/oc/2017/810)) |
+| [512.21](512.21%20Ordinanza%20concernente%20l%27obbligo%20di%20prestare%20servizio%20militare%20%28OOPSM%29.md) | Ordinanza del 22 novembre 2017 concernente l'obbligo di prestare servizio militare (OOPSM) | OOPSM | 2018-01-01 | 2019-01-01 ([RU 2018 4925](https://fedlex.data.admin.ch/eli/oc/2018/773)) |
 | [512.26](512.26%20Ordinanza%20concernente%20l%E2%80%99istruzione%20della%20truppa%20in%20caso%20di%20impieghi%20di%20polizia%20%28OITIP%29.md) | Ordinanza del 14 aprile 1999 concernente l’istruzione della truppa in caso di impieghi di polizia (OITIP) | OITIP | 1999-05-01 | 1999-05-01 ([RU 1999 1511](https://fedlex.data.admin.ch/eli/oc/1999/225)) |
 | [512.271](512.271%20Ordinanza%20sul%20servizio%20di%20volo%20militare%20%28OSVM%29.md) | Ordinanza del 19 novembre 2003 sul servizio di volo militare (OSVM) | OSVM | 2004-01-01 | 2011-05-01 ([RU 2011 1385](https://fedlex.data.admin.ch/eli/oc/2011/211)) |
 | [512.271.1](512.271.1%20Ordinanza%20del%20DDPS%20concernente%20i%20membri%20del%20servizio%20di%20volo%20militare%20%28OMSVM%29.md) | Ordinanza del DDPS del 4 dicembre 2003 concernente i membri del servizio di volo militare (OMSVM) | OMSVM | 2004-01-01 | 2017-01-01 ([RU 2016 2835](https://fedlex.data.admin.ch/eli/oc/2016/461)) |
