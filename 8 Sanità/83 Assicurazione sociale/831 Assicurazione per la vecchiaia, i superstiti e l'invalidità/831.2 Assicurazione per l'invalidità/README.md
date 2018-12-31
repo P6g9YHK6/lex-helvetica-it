@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -18,4 +18,3 @@
 | [831.232.51](831.232.51%20Ordinanza%20del%20DFI%20sulla%20consegna%20di%20mezzi%20ausiliari%20da%20parte%20dell%27assicurazione%20per%20l%27invalidit%C3%A0%20%28OMAI%29.md) | Ordinanza del DFI del 29 novembre 1976 sulla consegna di mezzi ausiliari da parte dell'assicurazione per l'invalidità (OMAI) | OMAI | 1977-01-01 | 2017-01-01 ([RU 2016 4343](https://fedlex.data.admin.ch/eli/oc/2016/720)) |
 | [831.26](831.26%20Legge%20federale%20sulle%20istituzioni%20che%20promuovono%20l%27integrazione%20degli%20invalidi%20%28LIPIn%29.md) | Legge federale del 6 ottobre 2006 sulle istituzioni che promuovono l'integrazione degli invalidi (LIPIn) | LIPIn | 2008-01-01 | 2017-01-01 ([RU 2016 689](https://fedlex.data.admin.ch/eli/oc/2016/132)) |
 | [831.261](831.261%20Ordinanza%20sulle%20organizzazioni%20legittimate%20a%20ricorrere%20nell%27ambito%20delle%20istituzioni%20che%20promuovono%E2%80%A6.md) | Ordinanza del 7 novembre 2007 sulle organizzazioni legittimate a ricorrere nell'ambito delle istituzioni che promuovono l'integrazione degli invalidi |  | 2008-01-01 | 2008-01-01 ([RU 2007 6053](https://fedlex.data.admin.ch/eli/oc/2007/803)) |
-| [831.27](831.27%20Legge%20federale%20sul%20risanamento%20dell%27assicurazione%20invalidit%C3%A0.md) | Legge federale del 13 giugno 2008 sul risanamento dell'assicurazione invalidità |  | 2011-01-01 | 2011-01-01 ([RU 2010 3835](https://fedlex.data.admin.ch/eli/oc/2010/548)) |
