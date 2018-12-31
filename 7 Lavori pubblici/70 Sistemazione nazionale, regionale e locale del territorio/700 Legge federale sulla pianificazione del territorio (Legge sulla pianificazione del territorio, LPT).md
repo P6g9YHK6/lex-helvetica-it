@@ -3,30 +3,31 @@ sr: "700"
 title: "Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT)"
 short: "LPT"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20180101/it"
-version_date: "2018-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20190101/it"
+version_date: "2019-01-01"
 type: "Legge federale"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Legge federale sulla pianificazione del territorio 
+# Legge federale sulla pianificazione del territorio
 
-## (Legge sulla pianificazione del territorio, LPT)[^legge_sulla_pianificazione_del_territori-1]
+(Legge sulla pianificazione del territorio, LPT)[^preface-1]
 
-del 22 giugno 1979 (Stato 1° gennaio 2018)
+del 22 giugno 1979 (Stato 1° gennaio 2019)
+
+[^preface-1]: Nuovo testo giusta il n. I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997 ([RU **1996** 965](https://fedlex.data.admin.ch/eli/oc/1996/965_965_965); [FF **1994** III 971](https://fedlex.data.admin.ch/eli/fga/1994/3_1075_1059_971)).
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 22<sup>quater</sup> e 34<sup>sexies</sup> della Costituzione federale[^legge_sulla_pianificazione_del_territori-2] (Cost.);[^legge_sulla_pianificazione_del_territori-3] visto il messaggio del Consiglio federale del 27 febbraio 1978[^legge_sulla_pianificazione_del_territori-4],
+visti gli articoli 22<sup>quater</sup> e 34<sup>sexies</sup> della Costituzione federale[^preamble-1] (Cost.);[^preamble-2] visto il messaggio del Consiglio federale del 27 febbraio 1978[^preamble-3],
 
 decreta:
 
-[^legge_sulla_pianificazione_del_territori-1]: Nuovo testo giusta il n. I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997 (RU 1996 965; FF 1994 III 971). 
-[^legge_sulla_pianificazione_del_territori-2]: [CS 1 3; RU 1969 1265, 1972 1509]. A dette disp. corrispondono ora gli art. 41, 75, 108 e 147 della Cost. del 18 apr. 1999 (RS 101). 
-[^legge_sulla_pianificazione_del_territori-3]: Nuovo testo giusta il n. I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997 (RU 1996 965; FF 1994 III 971). 
-[^legge_sulla_pianificazione_del_territori-4]: FF 1978 I 959 
+[^preamble-1]: [CS **1** 3; RU **1969** 1265, **1972** 1509]. A dette disp. corrispondono ora gli art. 41, 75, 108 e 147 della Cost. del 18 apr. 1999 ([RS **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)).
+[^preamble-2]: Nuovo testo giusta il n. I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997 ([RU **1996** 965](https://fedlex.data.admin.ch/eli/oc/1996/965_965_965); [FF **1994** III 971](https://fedlex.data.admin.ch/eli/fga/1994/3_1075_1059_971)).
+[^preamble-3]: [FF **1978** I 959](https://fedlex.data.admin.ch/eli/fga/1978/1_1006_1007_959)
 
 ## Titolo primo: Introduzione
 
@@ -37,21 +38,19 @@ decreta:
 <sup>2</sup> Essi sostengono con misure pianificatorie in particolare gli sforzi intesi a:
 
 - a. proteggere le basi naturali della vita, come il suolo, l’aria, l’acqua, il bosco e il paesaggio;
-
-a<sup>bis</sup>.[^art_1-2] promuovere lo sviluppo centripeto degli insediamenti preservando una qualità abitativa adeguata;
-
+- a<sup>bis</sup>.[^art_1-2] promuovere lo sviluppo centripeto degli insediamenti preservando una qualità abitativa adeguata;
 - b.[^art_1-3] realizzare insediamenti compatti;
-
-b<sup>bis</sup>.[^art_1-4] creare e conservare le premesse territoriali per le attività economiche;
-
+- b<sup>bis</sup>.[^art_1-4] creare e conservare le premesse territoriali per le attività economiche;
 - c. promuovere la vita sociale, economica e culturale nelle singole parti del Paese e decentralizzare adeguatamente l’insediamento e l’economia;
 - d. garantire una sufficiente base di approvvigionamento del Paese;
-- e. garantire la difesa nazionale.
+- e. garantire la difesa nazionale;
+- f.[^art_1-5] promuovere l’integrazione degli stranieri e la coesione sociale.
 
-[^art_1-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
-[^art_1-2]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
-[^art_1-3]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
-[^art_1-4]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
+[^art_1-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_1-2]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_1-3]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_1-4]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_1-5]: Introdotta dal n. 3 dell’all. alla LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 ([RU **2017** 6521](https://fedlex.data.admin.ch/eli/oc/2017/718), [**2018** 3171](https://fedlex.data.admin.ch/eli/oc/2018/509); [FF **2013** 2045](https://fedlex.data.admin.ch/eli/fga/2013/416), [**2016** 2471](https://fedlex.data.admin.ch/eli/fga/2016/524)).
 
 ### Art. 2 Obbligo di pianificare <a id="art-2"></a>
 
@@ -61,9 +60,9 @@ b<sup>bis</sup>.[^art_1-4] creare e conservare le premesse territoriali per le a
 
 <sup>3</sup> Le autorità incaricate di compiti pianificatori badano di lasciare alle autorità loro subordinate il margine d’apprezzamento necessario per adempiere i loro compiti.
 
-### Art. 3 Principî pianificatori <a id="art-3"></a>
+### Art. 3 Principi pianificatori <a id="art-3"></a>
 
-<sup>1</sup> Le autorità incaricate di compiti pianificatori osservano i principî qui appresso.
+<sup>1</sup> Le autorità incaricate di compiti pianificatori osservano i principi qui appresso.
 
 <sup>2</sup> Il paesaggio deve essere rispettato. In particolare occorre:
 
@@ -76,9 +75,7 @@ b<sup>bis</sup>.[^art_1-4] creare e conservare le premesse territoriali per le a
 <sup>3</sup> Gli insediamenti devono essere strutturati secondo i bisogni della popolazione e limitati nella loro estensione. Occorre in particolare:
 
 - a.[^art_3-2] ripartire razionalmente i luoghi destinati all’abitazione e al lavoro e pianificarli prioritariamente in luoghi dotati di una rete adeguata di trasporti pubblici;
-
-a<sup>bis</sup>.[^art_3-3] adottare misure per migliorare l’uso di superfici inutilizzate o non sufficientemente utilizzate situate in zone edificabili e le possibilità di densificazione delle superfici insediative
-
+- a<sup>bis</sup>.[^art_3-3] adottare misure per migliorare l’uso di superfici inutilizzate o non sufficientemente utilizzate situate in zone edificabili e le possibilità di densificazione delle superfici insediative
 - b. preservare quanto possibile i luoghi destinati all’abitazione da immissioni nocive o moleste come l’inquinamento dell’aria, il rumore e gli scotimenti;
 - c. mantenere e costruire vie ciclabili e pedonali;
 - d. assicurare condizioni favorevoli per l’approvvigionamento in beni e servizi;
@@ -90,9 +87,9 @@ a<sup>bis</sup>.[^art_3-3] adottare misure per migliorare l’uso di superfici i
 - b. rendere convenientemente accessibili alla popolazione attrezzature come scuole, centri per il tempo libero e servizi pubblici;
 - c. evitare o ridurre generalmente al minimo le incidenze negative sulle basi naturali della vita, sulla popolazione e sull’economia.
 
-[^art_3-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
-[^art_3-2]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
-[^art_3-3]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
+[^art_3-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_3-2]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_3-3]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 
 ### Art. 4 Informazione e partecipazione <a id="art-4"></a>
 
@@ -123,15 +120,17 @@ a<sup>bis</sup>.[^art_3-3] adottare misure per migliorare l’uso di superfici i
 
 <sup>3</sup> I Cantoni possono prescrivere che il pagamento di indennità per restrizioni della proprietà sia menzionato nel registro fondiario.
 
-[^art_5-1]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
-[^art_5-2]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
-[^art_5-3]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
-[^art_5-4]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
-[^art_5-5]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
+[^art_5-1]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_5-2]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_5-3]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_5-4]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_5-5]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 
-## Titolo secondo: Misure pianificatorie Capitolo 1: Piani direttori dei Cantoni 
+## Titolo secondo: Misure pianificatorie
 
-### Art. 6 Fondamenti <a id="art-6"></a>
+### Capitolo 1: Piani direttori dei Cantoni
+
+#### Art. 6 Fondamenti <a id="art-6"></a>
 
 <sup>1</sup> …[^art_6-1]
 
@@ -139,33 +138,30 @@ a<sup>bis</sup>.[^art_3-3] adottare misure per migliorare l’uso di superfici i
 
 - a. sono idonei all’agricoltura;
 - b. sono di particolare bellezza o valore, importanti ai fini della ricreazione o quali basi naturali della vita;
-
-b<sup>bis</sup>.[^art_6-3] sono idonei alla produzione di elettricità generata da energie rinnovabili;
-
+- b<sup>bis</sup>.[^art_6-3] sono idonei alla produzione di elettricità generata da energie rinnovabili;
 - c. sono minacciati in misura rilevante da pericoli naturali o da immissioni nocive.
 
 <sup>3</sup> Nei fondamenti i Cantoni descrivono anche lo stato e lo sviluppo avvenuto:[^art_6-4]
 
 - a.[^art_6-5] del loro comprensorio insediativo;
 - b.[^art_6-6] del traffico;
-
-b<sup>bis</sup>.[^art_6-7] dell’approvvigionamento, segnatamente di quello di elettricità generata a partire da energie rinnovabili; b<sup>ter</sup>.[^art_6-8] degli edifici e impianti pubblici;;
-
+- b<sup>bis</sup>.[^art_6-7] dell’approvvigionamento, segnatamente di quello di elettricità generata a partire da energie rinnovabili;
+- b<sup>ter</sup>.[^art_6-8] degli edifici e impianti pubblici;;
 - c.[^art_6-9] delle loro superfici coltive.
 
 <sup>4</sup> Essi tengono conto delle concezioni e dei piani settoriali della Confederazione, dei piani direttori dei Cantoni vicini come pure dei programmi di sviluppo e piani regionali.
 
-[^art_6-1]: Abrogato dal n. I della LF del 15 giu. 2012, con effetto dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
-[^art_6-2]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
-[^art_6-3]: Introdotta dal n. II 5 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489). 
-[^art_6-4]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
-[^art_6-5]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
-[^art_6-6]: Nuovo testo giusta il n. II 5 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489). 
-[^art_6-7]: Introdotta dal n. II 5 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489). 
-[^art_6-8]: Introdotta dal n. II 5 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489). 
-[^art_6-9]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
+[^art_6-1]: Abrogato dal n. I della LF del 15 giu. 2012, con effetto dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_6-2]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_6-3]: Introdotta dal n. II 5 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 ([RU **2017** 6839](https://fedlex.data.admin.ch/eli/oc/2017/762); [FF **2013** 6489](https://fedlex.data.admin.ch/eli/fga/2013/1476)).
+[^art_6-4]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_6-5]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_6-6]: Nuovo testo giusta il n. II 5 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 ([RU **2017** 6839](https://fedlex.data.admin.ch/eli/oc/2017/762); [FF **2013** 6489](https://fedlex.data.admin.ch/eli/fga/2013/1476)).
+[^art_6-7]: Introdotta dal n. II 5 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 ([RU **2017** 6839](https://fedlex.data.admin.ch/eli/oc/2017/762); [FF **2013** 6489](https://fedlex.data.admin.ch/eli/fga/2013/1476)).
+[^art_6-8]: Introdotta dal n. II 5 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 ([RU **2017** 6839](https://fedlex.data.admin.ch/eli/oc/2017/762); [FF **2013** 6489](https://fedlex.data.admin.ch/eli/fga/2013/1476)).
+[^art_6-9]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 
-### Art. 7 Collaborazione tra autorità <a id="art-7"></a>
+#### Art. 7 Collaborazione tra autorità <a id="art-7"></a>
 
 <sup>1</sup> I Cantoni collaborano con le autorità federali e dei Cantoni vicini allorché i rispettivi compiti interferiscono.
 
@@ -173,9 +169,7 @@ b<sup>bis</sup>.[^art_6-7] dell’approvvigionamento, segnatamente di quello di 
 
 <sup>3</sup> I Cantoni di frontiera si adoperano per collaborare con le autorità regionali dei Paesi limitrofi in quanto i loro provvedimenti possano ripercuotersi oltre confine.
 
-### Art. 8[^art_8-1] <a id="art-8"></a>
-
-Contenuto minimo dei piani direttori
+#### Art. 8[^art_8-1] Contenuto minimo dei piani direttori <a id="art-8"></a>
 
 <sup>1</sup> Ogni Cantone elabora un piano direttore, nel quale definisce almeno:
 
@@ -185,11 +179,9 @@ Contenuto minimo dei piani direttori
 
 <sup>2</sup> I progetti con ripercussioni considerevoli sul territorio e sull’ambiente necessitano di una base nel piano direttore.
 
-[^art_8-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
+[^art_8-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 
-### Art. 8a[^art_8a-1] <a id="art-8a"></a>
-
-Contenuto del piano direttore nell’ambito degli insediamenti
+#### Art. 8*a*[^art_8a-1] Contenuto del piano direttore nell’ambito degli insediamenti <a id="art-8a"></a>
 
 <sup>1</sup> Nell’ambito degli insediamenti, il piano direttore indica in particolare:
 
@@ -199,20 +191,18 @@ Contenuto del piano direttore nell’ambito degli insediamenti
 - d. le misure volte ad assicurare la conformità delle zone edificabili alle condizioni di cui all’articolo 15; e
 - e. le misure volte a rafforzare il rinnovamento degli insediamenti.
 
-<sup>2</sup> e<sup>3</sup>...[^art_8a-2]
+<sup>2 e<sup> 3</sup></sup> …[^art_8a-2]
 
-[^art_8a-1]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
-[^art_8a-2]: Originari art. 8 cpv. 2 e 3. Introdotti dal n. I della LF del 17 dic. 2010 (RU 2011 2913; FF 2007 5293). Abrogati dall’art. 24 n. 2 della LF del 20 mar. 2015 sulle abitazioni secondarie, con effetto dal 1° gen 2016 (RU 2015 5657; FF 2014 2065). 
+[^art_8a-1]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_8a-2]: Originari art. 8 cpv. 2 e 3. Introdotti dal n. I della LF del 17 dic. 2010 ([RU **2011** 2913](https://fedlex.data.admin.ch/eli/oc/2011/377); [FF **2007** 5293](https://fedlex.data.admin.ch/eli/fga/2007/793)). Abrogati dall’art. 24 n. 2 della LF del 20 mar. 2015 sulle abitazioni secondarie, con effetto dal 1° gen 2016 ([RU **2015** 5657](https://fedlex.data.admin.ch/eli/oc/2015/886); [FF **2014** 2065](https://fedlex.data.admin.ch/eli/fga/2014/409)).
 
-### Art. 8b[^art_8b-1] <a id="art-8b"></a>
-
-Contenuto del piano direttore nel settore dell’energia
+#### Art. 8*b*[^art_8b-1] Contenuto del piano direttore nel settore dell’energia <a id="art-8b"></a>
 
 Il piano direttore specifica i territori e le sezioni di corsi d’acqua adeguati per l’impiego delle energie rinnovabili.
 
-[^art_8b-1]: Introdotto dal n. II 5 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489). 
+[^art_8b-1]: Introdotto dal n. II 5 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 ([RU **2017** 6839](https://fedlex.data.admin.ch/eli/oc/2017/762); [FF **2013** 6489](https://fedlex.data.admin.ch/eli/fga/2013/1476)).
 
-### Art. 9 Obbligatorietà e adattamento <a id="art-9"></a>
+#### Art. 9 Obbligatorietà e adattamento <a id="art-9"></a>
 
 <sup>1</sup> I piani direttori vincolano le autorità.
 
@@ -220,23 +210,23 @@ Il piano direttore specifica i territori e le sezioni di corsi d’acqua adeguat
 
 <sup>3</sup> Di regola, i piani direttori sono riesaminati globalmente ogni 10 anni e, se necessario, rielaborati.
 
-### Art. 10 Competenza e procedura <a id="art-10"></a>
+#### Art. 10 Competenza e procedura <a id="art-10"></a>
 
 <sup>1</sup> I Cantoni disciplinano competenza e procedura.
 
 <sup>2</sup> Essi regolano, per l’elaborazione dei piani direttori, il modo di collaborazione dei Comuni, degli altri enti ai quali incombono compiti d’incidenza territoriale, nonché delle organizzazioni di protezione dell’ambiente, della natura e del paesaggio legittimate a ricorrere conformemente all’articolo 55 della legge del 7 ottobre 1983[^art_10-1] sulla protezione dell’ambiente e all’articolo 12 della legge federale del 1° luglio 1966[^art_10-2] sulla protezione della natura e del paesaggio.[^art_10-3]
 
-[^art_10-1]: RS 814.01 
-[^art_10-2]: RS 451 
-[^art_10-3]: Nuovo testo giusta il n. II 2 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701; FF 2005 4777 4817). 
+[^art_10-1]: [RS **814.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9437)
+[^art_10-2]: [RS **451**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7166)
+[^art_10-3]: Nuovo testo giusta il n. II 2 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 ([RU **2007** 2701](https://fedlex.data.admin.ch/eli/oc/2007/357); [FF **2005** 4777](https://fedlex.data.admin.ch/eli/fga/2005/841)[4817](https://fedlex.data.admin.ch/eli/fga/2005/843)).
 
-### Art. 11 Approvazione del Consiglio federale <a id="art-11"></a>
+#### Art. 11 Approvazione del Consiglio federale <a id="art-11"></a>
 
 <sup>1</sup> Il Consiglio federale approva i piani direttori e le loro modificazioni, se gli stessi sono conformi alla presente legge, segnatamente se tengono conto in modo appropriato dei compiti d’incidenza territoriale della Confederazione e dei Cantoni vicini.
 
 <sup>2</sup> I piani direttori vincolano la Confederazione e i Cantoni vicini soltanto dopo la loro approvazione da parte del Consiglio federale.
 
-### Art. 12 Conciliazione <a id="art-12"></a>
+#### Art. 12 Conciliazione <a id="art-12"></a>
 
 <sup>1</sup> Se non può approvare i piani direttori o parti di questi, il Consiglio federale, sentiti gli interessati, ordina una procedura di conciliazione.
 
@@ -244,25 +234,25 @@ Il piano direttore specifica i territori e le sezioni di corsi d’acqua adeguat
 
 <sup>3</sup> Mancando ogni accordo, il Consiglio federale decide il più tardi entro tre anni dal momento in cui ha ordinato la procedura di conciliazione.
 
-## Capitolo 2: Misure particolari della Confederazione
+### Capitolo 2: Misure particolari della Confederazione
 
-### Art. 13 Concezioni e piani settoriali <a id="art-13"></a>
+#### Art. 13 Concezioni e piani settoriali <a id="art-13"></a>
 
 <sup>1</sup> La Confederazione elabora i fondamenti per poter adempiere i suoi compiti d’incidenza territoriale; essa definisce le concezioni e i piani settoriali necessari e li coordina tra di loro.
 
 <sup>2</sup> Essa collabora con i Cantoni e comunica loro per tempo le sue concezioni, i suoi piani settoriali e i suoi progetti edilizi.
 
-## Capitolo 3: Piani di utilizzazione Sezione 1: Scopo e contenuto 
+### Capitolo 3: Piani di utilizzazione
 
-### Art. 14 Definizione <a id="art-14"></a>
+#### Sezione 1: Scopo e contenuto
+
+##### Art. 14 Definizione <a id="art-14"></a>
 
 <sup>1</sup> I piani d’utilizzazione disciplinano l’uso ammissibile del suolo.
 
 <sup>2</sup> Essi delimitano in particolare le zone edificabili, agricole e protette.
 
-### Art. 15[^art_15-1] <a id="art-15"></a>
-
-Zone edificabili
+##### Art. 15[^art_15-1] Zone edificabili <a id="art-15"></a>
 
 <sup>1</sup> Le zone edificabili vanno definite in modo da soddisfare il fabbisogno prevedibile per 15 anni.
 
@@ -280,21 +270,17 @@ Zone edificabili
 
 <sup>5</sup> La Confederazione e i Cantoni elaborano congiuntamente direttive tecniche per l’assegnazione di terreni alle zone edificabili, segnatamente per il calcolo del fabbisogno di tali zone.
 
-[^art_15-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
+[^art_15-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 
-### Art. 15a[^art_15a-1] <a id="art-15a"></a>
-
-Promozione della disponibilità di zone edificabili
+##### Art. 15*a*[^art_15a-1] Promozione della disponibilità di zone edificabili <a id="art-15a"></a>
 
 <sup>1</sup> I Cantoni adottano in collaborazione con i Comuni le misure necessarie affinché le zone edificabili siano utilizzate conformemente alla loro destinazione, in particolare ordinano misure di diritto fondiario quali la ricomposizione particellare (art. 20).
 
 <sup>2</sup> Il diritto cantonale prevede che, qualora l’interesse pubblico lo giustifichi, l’autorità competente possa impartire un termine per l’edificazione di un terreno e, in caso di inadempimento, ordinare determinate misure.
 
-[^art_15a-1]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
+[^art_15a-1]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 
-### Art. 16[^art_16-1] <a id="art-16"></a>
-
-Zone agricole
+##### Art. 16[^art_16-1] Zone agricole <a id="art-16"></a>
 
 <sup>1</sup> Le zone agricole servono a garantire a lungo termine la base dell’approvvigionamento alimentare, a salvaguardare il paesaggio e lo spazio per lo svago o ad assicurare la compensazione ecologica; devono essere tenute per quanto possibile libere da costruzioni, in sintonia con le loro differenti funzioni e comprendono:
 
@@ -305,11 +291,9 @@ Zone agricole
 
 <sup>3</sup> Nelle loro pianificazioni, i Cantoni tengono conto in maniera adeguata delle diverse funzioni della zona agricola.
 
-[^art_16-1]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457). 
+[^art_16-1]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 ([RU **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [FF **1996** III 457](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
 
-### Art. 16a[^art_16a-1] <a id="art-16a"></a>
-
-Edifici e impianti conformi alla zona agricola
+##### Art. 16*a*[^art_16a-1] Edifici e impianti conformi alla zona agricola <a id="art-16a"></a>
 
 <sup>1</sup> Sono conformi alla zona agricola gli edifici e gli impianti che sono necessari alla coltivazione agricola o all’orticoltura. È fatta salva una descrizione più restrittiva della conformità alla zona ai sensi dell’articolo 16 capoverso 3.
 
@@ -319,15 +303,13 @@ Edifici e impianti conformi alla zona agricola
 
 <sup>3</sup> Edifici e impianti che vanno al di là di un ampliamento interno dell’azienda possono essere ammessi in quanto conformi alla zona se sono situati in un territorio che il Cantone ha destinato a tal fine nella zona agricola mediante una procedura di pianificazione.
 
-[^art_16a-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457). 
-[^art_16a-2]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
-[^art_16a-3]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
+[^art_16a-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 ([RU **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [FF **1996** III 457](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
+[^art_16a-2]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 ([RU **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [FF **2005** 6303](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
+[^art_16a-3]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 ([RU **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [FF **2005** 6303](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
 
-### Art. 16a<sup>bis39</sup> <a id="art-16abis"></a>
+##### Art. 16*a*<sup>bis</sup>[^art_16abis-1] Edifici e impianti per la tenuta e l’utilizzazione di cavalli <a id="art-16abis"></a>
 
-Edifici e impianti per la tenuta e l’utilizzazione di cavalli
-
-<sup>1</sup> Edifici e impianti necessari alla tenuta di cavalli sono autorizzati in quanto conformi alla zona di destinazione in un’azienda agricola esistente ai sensi della legge federale del 4 ottobre 1991[^art_16a-4] sul diritto fondiario rurale, se l’azienda dispone di una base foraggera prevalentemente propria e di pascoli per la tenuta di cavalli.
+<sup>1</sup> Edifici e impianti necessari alla tenuta di cavalli sono autorizzati in quanto conformi alla zona di destinazione in un’azienda agricola esistente ai sensi della legge federale del 4 ottobre 1991[^art_16abis-2] sul diritto fondiario rurale, se l’azienda dispone di una base foraggera prevalentemente propria e di pascoli per la tenuta di cavalli.
 
 <sup>2</sup> Per l’utilizzazione dei cavalli tenuti nell’azienda possono essere ammessi spiazzi con suolo compatto.
 
@@ -335,33 +317,32 @@ Edifici e impianti per la tenuta e l’utilizzazione di cavalli
 
 <sup>4</sup> Il Consiglio federale disciplina i particolari.
 
-[^art_16a-4]: RS 211.412.11 
+[^art_16abis-1]: Introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 1° mag. 2014 ([RU **2014** 905](https://fedlex.data.admin.ch/eli/oc/2014/198); [FF **2012** 5875](https://fedlex.data.admin.ch/eli/fga/2012/960)[5893](https://fedlex.data.admin.ch/eli/fga/2012/962)).
+[^art_16abis-2]: [RS **211.412.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5757)
 
-### Art. 16b[^art_16b-1] <a id="art-16b"></a>
+##### Art. 16*b*[^art_16b-1] Divieto d’utilizzazione e demolizione[^art_16b-2] <a id="art-16b"></a>
 
-Divieto d’utilizzazione e demolizione[^art_16b-2]
-
-<sup>1</sup> Edifici e impianti che non sono più utilizzati in conformità alla zona di destinazione e non possono essere destinati ad altro uso secondo gli articoli 24–24e non possono più essere utilizzati.[^art_16b-3] Il divieto d’utilizzazione decade non appena essi possono essere utilizzati in modo conforme alla zona.
+<sup>1</sup> Edifici e impianti che non sono più utilizzati in conformità alla zona di destinazione e non possono essere destinati ad altro uso secondo gli articoli 24–24*e* non possono più essere utilizzati.[^art_16b-3] Il divieto d’utilizzazione decade non appena essi possono essere utilizzati in modo conforme alla zona.
 
 <sup>2</sup> Se l’autorizzazione è stata limitata nel tempo o vincolata a una condizione risolutiva, al decadere dell’autorizzazione gli edifici e gli impianti devono essere demoliti e deve essere ripristinato lo stato anteriore.[^art_16b-4]
 
-[^art_16b-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457). 
-[^art_16b-2]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
-[^art_16b-3]: Nuovo testo giusta il n. I della LF del 22 mar. 2013, in vigore dal 1° mag. 2014 (RU 2014 905; FF 2012 5875 5893). 
-[^art_16b-4]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
+[^art_16b-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 ([RU **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [FF **1996** III 457](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
+[^art_16b-2]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 ([RU **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [FF **2005** 6303](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
+[^art_16b-3]: Nuovo testo giusta il n. I della LF del 22 mar. 2013, in vigore dal 1° mag. 2014 ([RU **2014** 905](https://fedlex.data.admin.ch/eli/oc/2014/198); [FF **2012** 5875](https://fedlex.data.admin.ch/eli/fga/2012/960)[5893](https://fedlex.data.admin.ch/eli/fga/2012/962)).
+[^art_16b-4]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 ([RU **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [FF **2005** 6303](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
 
-### Art. 17 Zone protette <a id="art-17"></a>
+##### Art. 17 Zone protette <a id="art-17"></a>
 
 <sup>1</sup> Le zone protette comprendono:
 
 - a. i ruscelli, i fiumi, i laghi e le loro rive;
-- b. i paesaggi particolarmente belli e quelli con valore naturalistico o storicoculturale;
+- b. i paesaggi particolarmente belli e quelli con valore naturalistico o storico-culturale;
 - c. i siti caratteristici, i luoghi storici e i monumenti naturali e culturali;
 - d. i biotopi per gli animali e vegetali degni di protezione.
 
 <sup>2</sup> Il diritto cantonale può prevedere, in vece delle zone protette, altre misure adatte.
 
-### Art. 18 Altre zone e comprensori <a id="art-18"></a>
+##### Art. 18 Altre zone e comprensori <a id="art-18"></a>
 
 <sup>1</sup> Il diritto cantonale può prevedere altre zone d’utilizzazione.
 
@@ -369,9 +350,7 @@ Divieto d’utilizzazione e demolizione[^art_16b-2]
 
 <sup>3</sup> L’area boschiva è definita e protetta dalla legislazione forestale.
 
-### Art 18a[^art_18a-1] <a id="art-18a"></a>
-
-Impianti solari
+##### Art 18*a*[^art_18a-1] Impianti solari <a id="art-18a"></a>
 
 <sup>1</sup> Nelle zone edificabili e nelle zone agricole gli impianti solari sufficientemente adattati ai tetti non necessitano dell’autorizzazione di cui all’articolo 22 capoverso 1. Simili progetti devono essere unicamente annunciati all’autorità competente.
 
@@ -384,9 +363,9 @@ Impianti solari
 
 <sup>4</sup> Per il rimanente, l’interesse a utilizzare l’energia solare negli edifici esistenti o nuovi prevale in linea di principio sugli aspetti estetici.
 
-[^art_18a-1]: Introdotto dal n. II della LF del 22 giu. 2007 (RU 2007 6095; FF 2006 5815). Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
+[^art_18a-1]: Introdotto dal n. II della LF del 22 giu. 2007 ([RU **2007** 6095](https://fedlex.data.admin.ch/eli/oc/2007/814); [FF **2006** 5815](https://fedlex.data.admin.ch/eli/fga/2006/775)). Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 
-### Art. 19 Urbanizzazione <a id="art-19"></a>
+##### Art. 19 Urbanizzazione <a id="art-19"></a>
 
 <sup>1</sup> Un fondo è urbanizzato se, ai fini della prevista utilizzazione, vi è accesso sufficiente e le necessarie condotte d’acqua, d’energia e d’evacuazione dei liquami arrivano così vicine da rendere possibile un raccordo senza dispendio rilevante.
 
@@ -394,22 +373,22 @@ Impianti solari
 
 <sup>3</sup> Se l’ente pubblico non urbanizza le zone edificabili nei termini previsti, deve permettere ai proprietari fondiari di provvedere da sé all’urbanizzazione dei fondi secondo i piani approvati dall’ente pubblico oppure di anticipare le spese d’urbanizzazione giusta il diritto cantonale.[^art_19-2]
 
-[^art_19-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
-[^art_19-2]: Nuovo testo giusta il n. I della LF del 6 ott. 1995, in vigore dal 1° apr. 1996 (RU 1996 965; FF 1994 III 971). 
+[^art_19-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_19-2]: Nuovo testo giusta il n. I della LF del 6 ott. 1995, in vigore dal 1° apr. 1996 ([RU **1996** 965](https://fedlex.data.admin.ch/eli/oc/1996/965_965_965); [FF **1994** III 971](https://fedlex.data.admin.ch/eli/fga/1994/3_1075_1059_971)).
 
-### Art. 20 Ricomposizione particellare <a id="art-20"></a>
+##### Art. 20 Ricomposizione particellare <a id="art-20"></a>
 
 La ricomposizione particellare può essere ordinata d’ufficio ed anche eseguita, se i piani d’utilizzazione lo esigono.
 
-## Sezione 2: Effetti
+#### Sezione 2: Effetti
 
-### Art. 21 Obbligatorietà e adattamento <a id="art-21"></a>
+##### Art. 21 Obbligatorietà e adattamento <a id="art-21"></a>
 
 <sup>1</sup> I piani d’utilizzazione vincolano ognuno.
 
 <sup>2</sup> In caso di notevole cambiamento delle circostanze, i piani d’utilizzazione sono riesaminati e, se necessario, adattati.
 
-### Art. 22 Autorizzazione edilizia <a id="art-22"></a>
+##### Art. 22 Autorizzazione edilizia <a id="art-22"></a>
 
 <sup>1</sup> Edifici o impianti possono essere costruiti o trasformati solo con l’autorizzazione dell’autorità.
 
@@ -420,24 +399,20 @@ La ricomposizione particellare può essere ordinata d’ufficio ed anche eseguit
 
 <sup>3</sup> Sono riservate le altre condizioni previste dal diritto federale e cantonale.
 
-### Art. 23 Eccezioni nelle zone edificabili <a id="art-23"></a>
+##### Art. 23 Eccezioni nelle zone edificabili <a id="art-23"></a>
 
 Il diritto cantonale disciplina le eccezioni nelle zone edificabili.
 
-### Art. 24[^art_24-1] <a id="art-24"></a>
-
-Eccezioni per edifici e impianti fuori delle zone edificabili
+##### Art. 24[^art_24-1] Eccezioni per edifici e impianti fuori delle zone edificabili <a id="art-24"></a>
 
 In deroga all’articolo 22 capoverso 2 lettera a, possono essere rilasciate autorizzazioni per la costruzione o il cambiamento di destinazione di edifici o impianti, se:
 
 - a. la loro destinazione esige un’ubicazione fuori della zona edificabile; e
 - b. non vi si oppongono interessi preponderanti.
 
-[^art_24-1]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457). 
+[^art_24-1]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 ([RU **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [FF **1996** III 457](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
 
-### Art. 24a[^art_24a-1] <a id="art-24a"></a>
-
-Cambiamenti di destinazione senza lavori di trasformazione fuori delle zone edificabili
+##### Art. 24*a*[^art_24a-1] Cambiamenti di destinazione senza lavori di trasformazione fuori delle zone edificabili <a id="art-24a"></a>
 
 <sup>1</sup> Quando il cambiamento di destinazione di un edificio o di un impianto fuori delle zone edificabili non necessita lavori di trasformazione ai sensi dell’articolo 22 capoverso 1, l’autorizzazione è rilasciata se:
 
@@ -446,13 +421,11 @@ Cambiamenti di destinazione senza lavori di trasformazione fuori delle zone edif
 
 <sup>2</sup> L’autorizzazione eccezionale è rilasciata con la riserva di una nuova decisione, presa d’ufficio, in caso di mutate condizioni.
 
-[^art_24a-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457). 
+[^art_24a-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 ([RU **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [FF **1996** III 457](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
 
-### Art. 24b[^art_24b-1] <a id="art-24b"></a>
+##### Art. 24*b*[^art_24b-1] Aziende accessorie non agricole fuori delle zone edificabili <a id="art-24b"></a>
 
-Aziende accessorie non agricole fuori delle zone edificabili
-
-<sup>1</sup> Se un’azienda agricola ai sensi della legge federale del 4 ottobre 1991[^art_24b-2] sul diritto fondiario rurale non può sussistere senza un reddito supplementare, è possibile auto-rizzare lavori di trasformazione degli edifici e degli impianti esistenti per installare un’azienda accessoria affine non agricola.[^art_24b-3] Il requisito giusta l’articolo 24 lettera a non dev’essere soddisfatto.
+<sup>1</sup> Se un’azienda agricola ai sensi della legge federale del 4 ottobre 1991[^art_24b-2] sul diritto fondiario rurale non può sussistere senza un reddito supplementare, è possibile autorizzare lavori di trasformazione degli edifici e degli impianti esistenti per installare un’azienda accessoria affine non agricola.[^art_24b-3] Il requisito giusta l’articolo 24 lettera a non dev’essere soddisfatto.
 
 <sup>1bis</sup> Indipendentemente dalla necessità di un reddito supplementare possono essere autorizzate aziende accessorie con uno stretto legame materiale con l’azienda agricola; in tal caso possono essere ammessi ampliamenti di modeste dimensioni, purché negli edifici e impianti esistenti non vi sia sufficiente spazio a disposizione.[^art_24b-4]
 
@@ -468,18 +441,16 @@ Aziende accessorie non agricole fuori delle zone edificabili
 
 <sup>5</sup> Le disposizioni della legge federale sul diritto fondiario rurale concernenti le aziende accessorie non agricole non sono applicabili alle aziende accessorie di cui al presente articolo.
 
-[^art_24b-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457). 
-[^art_24b-2]: RS 211.412.11 
-[^art_24b-3]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
-[^art_24b-4]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
-[^art_24b-5]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
-[^art_24b-6]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
-[^art_24b-7]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
-[^art_24b-8]: RS 211.412.11 
+[^art_24b-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 ([RU **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [FF **1996** III 457](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
+[^art_24b-2]: [RS **211.412.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5757)
+[^art_24b-3]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 ([RU **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [FF **2005** 6303](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
+[^art_24b-4]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 ([RU **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [FF **2005** 6303](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
+[^art_24b-5]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 ([RU **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [FF **2005** 6303](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
+[^art_24b-6]: Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 ([RU **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [FF **2005** 6303](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
+[^art_24b-7]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 ([RU **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [FF **2005** 6303](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
+[^art_24b-8]: [RS **211.412.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5757)
 
-### Art. 24c[^art_24c-1] <a id="art-24c"></a>
-
-Edifici e impianti esistenti fuori delle zone edificabili, non conformi alla destinazione della zona
+##### Art. 24*c*[^art_24c-1] Edifici e impianti esistenti fuori delle zone edificabili, non conformi alla destinazione della zona <a id="art-24c"></a>
 
 <sup>1</sup> Fuori delle zone edificabili, gli edifici e impianti utilizzabili in base alla loro destinazione ma non più conformi alla destinazione della zona, sono per principio protetti nella propria situazione di fatto.
 
@@ -491,15 +462,13 @@ Edifici e impianti esistenti fuori delle zone edificabili, non conformi alla des
 
 <sup>5</sup> In ogni caso è fatta salva la compatibilità con le importanti esigenze della pianificazione territoriale.[^art_24c-5]
 
-[^art_24c-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457). 
-[^art_24c-2]: Nuovo testo giusta il n. I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 5535; FF 2011 6315 6329). 
-[^art_24c-3]: Introdotto dal n. I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 5535; FF 2011 6315 6329). 
-[^art_24c-4]: Introdotto dal n. I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 5535; FF 2011 6315 6329). 
-[^art_24c-5]: Introdotto dal n. I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 5535; FF 2011 6315 6329). 
+[^art_24c-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 ([RU **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [FF **1996** III 457](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
+[^art_24c-2]: Nuovo testo giusta il n. I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 ([RU **2012** 5535](https://fedlex.data.admin.ch/eli/oc/2012/640); [FF **2011** 6315](https://fedlex.data.admin.ch/eli/fga/2011/1125)[6329](https://fedlex.data.admin.ch/eli/fga/2011/1127)).
+[^art_24c-3]: Introdotto dal n. I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 ([RU **2012** 5535](https://fedlex.data.admin.ch/eli/oc/2012/640); [FF **2011** 6315](https://fedlex.data.admin.ch/eli/fga/2011/1125)[6329](https://fedlex.data.admin.ch/eli/fga/2011/1127)).
+[^art_24c-4]: Introdotto dal n. I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 ([RU **2012** 5535](https://fedlex.data.admin.ch/eli/oc/2012/640); [FF **2011** 6315](https://fedlex.data.admin.ch/eli/fga/2011/1125)[6329](https://fedlex.data.admin.ch/eli/fga/2011/1127)).
+[^art_24c-5]: Introdotto dal n. I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 ([RU **2012** 5535](https://fedlex.data.admin.ch/eli/oc/2012/640); [FF **2011** 6315](https://fedlex.data.admin.ch/eli/fga/2011/1125)[6329](https://fedlex.data.admin.ch/eli/fga/2011/1127)).
 
-### Art. 24d[^art_24d-1] <a id="art-24d"></a>
-
-Utilizzazione a scopi abitativi extra-agricoli, edifici e impianti degni di protezione[^art_24d-2]
+##### Art. 24*d*[^art_24d-1] Utilizzazione a scopi abitativi extra-agricoli, edifici e impianti degni di protezione[^art_24d-2] <a id="art-24d"></a>
 
 <sup>1</sup> In edifici abitativi agricoli, conservati nella loro sostanza, può essere autorizzata un’utilizzazione a scopi abitativi extra-agricoli.[^art_24d-3]
 
@@ -514,19 +483,18 @@ Utilizzazione a scopi abitativi extra-agricoli, edifici e impianti degni di prot
 
 - a. l’edificio o l’impianto non è più necessario all’utilizzazione anteriore, si presta all’utilizzazione prevista e non comporta un edificio sostitutivo che non sia necessario;
 - b. l’aspetto esterno e la struttura edilizia basilare restano sostanzialmente immutati;
-- c. è necessaria tutt’al più una leggera estensione dell’urbanizzazione esistente e il finanziamento di tutti i costi d’infrastruttura, causati dal cambiamento completo di destinazione dell’edificio o dell’impianto, sono ribaltati sul pro-prietario;
-- d. la coltivazione agricola dei terreni circostanti non è minacciata; e. non vi si oppongono interessi preponderanti.
+- c. è necessaria tutt’al più una leggera estensione dell’urbanizzazione esistente e il finanziamento di tutti i costi d’infrastruttura, causati dal cambiamento completo di destinazione dell’edificio o dell’impianto, sono ribaltati sul proprietario;
+- d. la coltivazione agricola dei terreni circostanti non è minacciata;
+- e. non vi si oppongono interessi preponderanti.
 
-[^art_24d-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457). 
-[^art_24d-2]: Nuovo testo giusta il n. I della LF del 22 mar. 2013, in vigore dal 1° mag. 2014 (RU 2014 905; FF 2012 5875 5893). 
-[^art_24d-3]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
-[^art_24d-4]: Introdotto dal n. I della LF del 23 mar. 2007 (RU 2007 3637; FF 2005 6303). Abrogato dal n. I della LF del 22 mar. 2013, con effetto dal 1° mag. 2014 (RU 2014 905; FF 2012 5875 5893). 
-[^art_24d-5]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
-[^art_24d-6]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
+[^art_24d-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 ([RU **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [FF **1996** III 457](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
+[^art_24d-2]: Nuovo testo giusta il n. I della LF del 22 mar. 2013, in vigore dal 1° mag. 2014 ([RU **2014** 905](https://fedlex.data.admin.ch/eli/oc/2014/198); [FF **2012** 5875](https://fedlex.data.admin.ch/eli/fga/2012/960)[5893](https://fedlex.data.admin.ch/eli/fga/2012/962)).
+[^art_24d-3]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 ([RU **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [FF **2005** 6303](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
+[^art_24d-4]: Introdotto dal n. I della LF del 23 mar. 2007 ([RU **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [FF **2005** 6303](https://fedlex.data.admin.ch/eli/fga/2005/1151)). Abrogato dal n. I della LF del 22 mar. 2013, con effetto dal 1° mag. 2014 ([RU **2014** 905](https://fedlex.data.admin.ch/eli/oc/2014/198); [FF **2012** 5875](https://fedlex.data.admin.ch/eli/fga/2012/960)[5893](https://fedlex.data.admin.ch/eli/fga/2012/962)).
+[^art_24d-5]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 ([RU **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [FF **2005** 6303](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
+[^art_24d-6]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 ([RU **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [FF **2005** 6303](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
 
-### Art. 24e[^art_24e-1] <a id="art-24e"></a>
-
-Tenuta di animali a scopo di hobby
+##### Art. 24*e*[^art_24e-1] Tenuta di animali a scopo di hobby <a id="art-24e"></a>
 
 <sup>1</sup> Negli edifici non abitati o nelle parti non abitate di edifici, conservati nella loro sostanza, sono autorizzati provvedimenti edilizi se servono per la tenuta di animali a scopo di hobby agli abitanti di un edificio situato nelle vicinanze e garantiscono una tenuta rispettosa degli animali.
 
@@ -536,15 +504,15 @@ Tenuta di animali a scopo di hobby
 
 <sup>4</sup> Le recinzioni che servono al pascolo e che non hanno ripercussioni negative sul paesaggio sono autorizzate anche quando gli animali sono tenuti nella zona edificabile.
 
-<sup>5</sup> Le autorizzazioni secondo il presente articolo possono essere rilasciate soltanto se sono adempite le condizioni di cui all’articolo 24d capoverso 3.
+<sup>5</sup> Le autorizzazioni secondo il presente articolo possono essere rilasciate soltanto se sono adempite le condizioni di cui all’articolo 24*d* capoverso 3.
 
-<sup>6</sup> Il Consiglio federale disciplina i particolari. Definisce segnatamente il rapporto tra le possibilità di modifica secondo il presente articolo e quelle secondo gli articoli 24c e 24d capoverso 1.
+<sup>6</sup> Il Consiglio federale disciplina i particolari. Definisce segnatamente il rapporto tra le possibilità di modifica secondo il presente articolo e quelle secondo gli articoli 24*c* e 24*d* capoverso 1.
 
-[^art_24e-1]: Introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 1° mag. 2014 (RU 2014 905; FF 2012 5875 5893). 
+[^art_24e-1]: Introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 1° mag. 2014 ([RU **2014** 905](https://fedlex.data.admin.ch/eli/oc/2014/198); [FF **2012** 5875](https://fedlex.data.admin.ch/eli/fga/2012/960)[5893](https://fedlex.data.admin.ch/eli/fga/2012/962)).
 
-## Sezione 3: Competenza e procedura
+#### Sezione 3: Competenza e procedura
 
-### Art. 25 Competenze cantonali <a id="art-25"></a>
+##### Art. 25 Competenze cantonali <a id="art-25"></a>
 
 <sup>1</sup> I Cantoni disciplinano competenza e procedura.
 
@@ -552,12 +520,10 @@ Tenuta di animali a scopo di hobby
 
 <sup>2</sup> Per tutti i progetti edilizi fuori delle zone edificabili, l’autorità cantonale competente decide se siano conformi alla zona o se un’eccezione possa essere autorizzata.[^art_25-2]
 
-[^art_25-1]: Introdotto dal n. I della LF del 6 ott. 1995 (RU 1996 965; FF 1994 III 971). Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457). 
-[^art_25-2]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457). 
+[^art_25-1]: Introdotto dal n. I della LF del 6 ott. 1995 ([RU **1996** 965](https://fedlex.data.admin.ch/eli/oc/1996/965_965_965); [FF **1994** III 971](https://fedlex.data.admin.ch/eli/fga/1994/3_1075_1059_971)). Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 ([RU **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [FF **1996** III 457](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
+[^art_25-2]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 ([RU **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [FF **1996** III 457](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
 
-### Art. 25a[^art_25a-1] <a id="art-25a"></a>
-
-Principi della coordinazione
+##### Art. 25*a*[^art_25a-1] Principi della coordinazione <a id="art-25a"></a>
 
 <sup>1</sup> Qualora la costruzione o la trasformazione di un edificio o di un impianto necessiti decisioni di più autorità, occorre designare un’autorità responsabile di garantire una coordinazione sufficiente.
 
@@ -572,11 +538,9 @@ Principi della coordinazione
 
 <sup>4</sup> Questi principi sono applicabili per analogia alla procedura dei piani d’utilizzazione.
 
-[^art_25a-1]: Introdotto dal n. I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997 (RU 1996 965; FF 1994 III 971). 
+[^art_25a-1]: Introdotto dal n. I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997 ([RU **1996** 965](https://fedlex.data.admin.ch/eli/oc/1996/965_965_965); [FF **1994** III 971](https://fedlex.data.admin.ch/eli/fga/1994/3_1075_1059_971)).
 
-### Art. 26 <a id="art-26"></a>
-
-Approvazione dei piani d’utilizzazione da parte dell’autorità cantonale
+##### Art. 26 Approvazione dei piani d’utilizzazione da parte dell’autorità cantonale <a id="art-26"></a>
 
 <sup>1</sup> Un’autorità cantonale approva i piani d’utilizzazione e le loro modificazioni.
 
@@ -584,29 +548,35 @@ Approvazione dei piani d’utilizzazione da parte dell’autorità cantonale
 
 <sup>3</sup> I piani d’utilizzazione diventano vincolanti approvati che siano dall’autorità cantonale.
 
-### Art. 27 Zone di pianificazione <a id="art-27"></a>
+##### Art. 27 Zone di pianificazione <a id="art-27"></a>
 
 <sup>1</sup> Se i piani d’utilizzazione mancano o devono essere modificati, l’autorità competente può stabilire zone di pianificazione per comprensori esattamente delimitati. All’interno delle zone di pianificazione nulla può essere intrapreso che possa rendere più ardua la pianificazione dell’utilizzazione.
 
 <sup>2</sup> Le zone di pianificazione possono essere stabilite per cinque anni al massimo; il diritto cantonale può prevedere una proroga.
 
-### Art. 27a[^art_27a-1] <a id="art-27a"></a>
+##### Art. 27*a*[^art_27a-1] Restrizioni dei Cantoni per costruzioni fuori delle zone edificabili <a id="art-27a"></a>
 
-Restrizioni dei Cantoni per costruzioni fuori delle zone edificabili
+La legislazione cantonale può prevedere restrizioni alle disposizioni degli articoli 16*a* capoverso 2, 24*b*, 24*c* e 24*d*.
 
-La legislazione cantonale può prevedere restrizioni alle disposizioni degli articoli 16a capoverso 2, 24b, 24c e 24d.
-
-[^art_27a-1]: Introdotto dal n. I della LF del 23 mar. 2007 (RU 2007 3637; FF 2005 6303). Nuovo testo giusta il n. I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 5535; FF 2011 6315 6329). 
+[^art_27a-1]: Introdotto dal n. I della LF del 23 mar. 2007 ([RU **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [FF **2005** 6303](https://fedlex.data.admin.ch/eli/fga/2005/1151)). Nuovo testo giusta il n. I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 ([RU **2012** 5535](https://fedlex.data.admin.ch/eli/oc/2012/640); [FF **2011** 6315](https://fedlex.data.admin.ch/eli/fga/2011/1125)[6329](https://fedlex.data.admin.ch/eli/fga/2011/1127)).
 
 ## Titolo terzo: Sussidi federali
 
 ### Art. 28[^art_28-1] <a id="art-28"></a>
 
-[^art_28-1]: Abrogato dal n. I della LF del 13 dic. 2002, con effetto dal 1° giu. 2003 (RU 2003 1021; FF 2002 6208). 
+[^art_28-1]: Abrogato dal n. I della LF del 13 dic. 2002, con effetto dal 1° giu. 2003 ([RU **2003** 1021](https://fedlex.data.admin.ch/eli/oc/2003/181); [FF **2002** 6208](https://fedlex.data.admin.ch/eli/fga/2002/1110)).
 
 ### Art. 29 Sussidi per le indennità conseguenti a misure di protezione <a id="art-29"></a>
 
 La Confederazione può sussidiare le indennità conseguenti a misure di protezione particolarmente importanti giusta l’articolo 17.
+
+### Art. 29*a*[^art_29a-1] Sussidi per i progetti <a id="art-29a"></a>
+
+<sup>1</sup> In collaborazione con i Cantoni, le città e i Comuni, la Confederazione può promuovere progetti volti a migliorare, nell’interesse di uno sviluppo sostenibile, la qualità abitativa e la coesione sociale nei luoghi destinati all’abitazione.
+
+<sup>2</sup> L’Ufficio federale della pianificazione del territorio coordina tale promozione con i servizi federali interessati e garantisce una valutazione sistematica delle esperienze raccolte.
+
+[^art_29a-1]: Introdotto dal n. 3 dell’all. alla LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 ([RU **2017** 6521](https://fedlex.data.admin.ch/eli/oc/2017/718), [**2018** 3171](https://fedlex.data.admin.ch/eli/oc/2018/509); [FF **2013** 2045](https://fedlex.data.admin.ch/eli/fga/2013/416), [**2016** 2471](https://fedlex.data.admin.ch/eli/fga/2016/524)).
 
 ### Art. 30 Presupposto per altri sussidi <a id="art-30"></a>
 
@@ -622,7 +592,7 @@ I Cantoni istituiscono un ufficio per la pianificazione del territorio.
 
 L’Ufficio federale dello sviluppo territoriale è il servizio competente della Confederazione.
 
-[^art_32-1]: Nuova denominazione giusta il DCF non pubblicato del 17 mag. 2000. Di detta mod. è tenuto conto in tutto il presente testo. 
+[^art_32-1]: Nuova denominazione giusta il DCF non pubblicato del 17 mag. 2000. Di detta mod. è tenuto conto in tutto il presente testo.
 
 ## Titolo quinto: Protezione giuridica
 
@@ -637,14 +607,12 @@ L’Ufficio federale dello sviluppo territoriale è il servizio competente della
 - a.[^art_33-1] la legittimazione a ricorrere, per lo meno nella stessa misura di quella prevista per il ricorso al Tribunale federale in materia di diritto pubblico;
 - b. il riesame completo da parte di almeno una istanza.
 
-<sup>4</sup> Per l’impugnazione di decisioni pronunciate da autorità cantonali e alle quali è applicabile l’articolo 25a capoverso 1, occorre prevedere autorità di ricorso uniche.[^art_33-2]
+<sup>4</sup> Per l’impugnazione di decisioni pronunciate da autorità cantonali e alle quali è applicabile l’articolo 25*a* capoverso 1, occorre prevedere autorità di ricorso uniche.[^art_33-2]
 
-[^art_33-1]: Nuovo testo giusta il n. 64 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
-[^art_33-2]: Introdotto dal n. I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997 (RU 1996 965; FF 1994 III 971). 
+[^art_33-1]: Nuovo testo giusta il n. 64 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_33-2]: Introdotto dal n. I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997 ([RU **1996** 965](https://fedlex.data.admin.ch/eli/oc/1996/965_965_965); [FF **1994** III 971](https://fedlex.data.admin.ch/eli/fga/1994/3_1075_1059_971)).
 
-### Art. 34[^art_34-1] <a id="art-34"></a>
-
-Diritto federale
+### Art. 34[^art_34-1] Diritto federale <a id="art-34"></a>
 
 <sup>1</sup> I rimedi giuridici proponibili dinanzi alle autorità federali sono retti dalle disposizioni generali sull’amministrazione della giustizia federale.
 
@@ -652,13 +620,14 @@ Diritto federale
 
 - a. le indennità per restrizioni della proprietà (art. 5);
 - b. la conformità alla destinazione della zona di edifici o impianti fuori della zona edificabile;
-- c. le autorizzazioni ai sensi degli articoli 24–24d e 37a.[^art_34-2]
+- c. le autorizzazioni ai sensi degli articoli 24–24*d*[^art_34-2] e 37*a*.[^art_34-3]
 
-<sup>3</sup> L’Ufficio federale dell’agricoltura è legittimato a ricorrere contro le decisioni riguardanti progetti che richiedono superfici per l’avvicendamento delle colture.[^art_34-3]
+<sup>3</sup> L’Ufficio federale dell’agricoltura è legittimato a ricorrere contro le decisioni riguardanti progetti che richiedono superfici per l’avvicendamento delle colture.[^art_34-4]
 
-[^art_34-1]: Nuovo testo giusta il n. 64 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764). 
-[^art_34-2]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
-[^art_34-3]: Introdotto dal n. 5 dell’all. alla LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757). 
+[^art_34-1]: Nuovo testo giusta il n. 64 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_34-2]: Ora: art. 24–24*e*.
+[^art_34-3]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 ([RU **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [FF **2005** 6303](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
+[^art_34-4]: Introdotto dal n. 5 dell’all. alla LF del 22 mar. 2013, in vigore dal 1° gen. 2014 ([RU **2013** 3463](https://fedlex.data.admin.ch/eli/oc/2013/646)[3863](https://fedlex.data.admin.ch/eli/oc/2013/710); [FF **2012** 1757](https://fedlex.data.admin.ch/eli/fga/2012/356)).
 
 ## Titolo sesto: Disposizioni finali
 
@@ -673,20 +642,20 @@ Diritto federale
 
 <sup>3</sup> I piani d’utilizzazione vigenti al momento dell’entrata in vigore della presente legge rimangono validi secondo il diritto cantonale fintanto che non saranno approvati dall’autorità competente.[^art_35-4]
 
-[^art_35-1]: Nuovo testo giusta il n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575). 
-[^art_35-2]: Abrogata dal n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575). 
-[^art_35-3]: Abrogato dal n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575). 
-[^art_35-4]: Nuovo testo giusta il n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575). 
+[^art_35-1]: Nuovo testo giusta il n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 ([RU **2008** 3437](https://fedlex.data.admin.ch/eli/oc/2008/447); [FF **2007** 5575](https://fedlex.data.admin.ch/eli/fga/2007/885)).
+[^art_35-2]: Abrogata dal n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 ([RU **2008** 3437](https://fedlex.data.admin.ch/eli/oc/2008/447); [FF **2007** 5575](https://fedlex.data.admin.ch/eli/fga/2007/885)).
+[^art_35-3]: Abrogato dal n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 ([RU **2008** 3437](https://fedlex.data.admin.ch/eli/oc/2008/447); [FF **2007** 5575](https://fedlex.data.admin.ch/eli/fga/2007/885)).
+[^art_35-4]: Nuovo testo giusta il n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 ([RU **2008** 3437](https://fedlex.data.admin.ch/eli/oc/2008/447); [FF **2007** 5575](https://fedlex.data.admin.ch/eli/fga/2007/885)).
 
 ### Art. 36 Misure introduttive dei Cantoni <a id="art-36"></a>
 
 <sup>1</sup> I Cantoni emanano le disposizioni necessarie all’applicazione della legge.
 
-<sup>2</sup> Fintanto che il diritto cantonale non avrà designato altre autorità, i governi cantonali sono autorizzati ad emanare ordinamenti provvisori, in particolare a stabilire zone di pianificazione (art. 27) e ad emanare disposizioni restrittive per costruzioni fuori delle zone edificabili (art. 27a).[^art_36-1]
+<sup>2</sup> Fintanto che il diritto cantonale non avrà designato altre autorità, i governi cantonali sono autorizzati ad emanare ordinamenti provvisori, in particolare a stabilire zone di pianificazione (art. 27) e ad emanare disposizioni restrittive per costruzioni fuori delle zone edificabili (art. 27*a*).[^art_36-1]
 
 <sup>3</sup> In assenza di zone edificabili e salvo diversa disposizione del diritto cantonale, il comprensorio già largamente edificato vale quale zona edificabile provvisoria.
 
-[^art_36-1]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303). 
+[^art_36-1]: Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 ([RU **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [FF **2005** 6303](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
 
 ### Art. 37 Zone d’utilizzazione transitorie <a id="art-37"></a>
 
@@ -694,29 +663,23 @@ Diritto federale
 
 <sup>2</sup> Appena i piani d’utilizzazione sono presenti, il Consiglio federale abroga le zone di utilizzazione transitorie.
 
-### Art. 37a[^art_37a-1] <a id="art-37a"></a>
-
-Edifici e impianti utilizzati a scopi commerciali, esterni alla zona edificabile e non conformi alla destinazione della zona
+### Art. 37*a*[^art_37a-1] Edifici e impianti utilizzati a scopi commerciali, esterni alla zona edificabile e non conformi alla destinazione della zona <a id="art-37a"></a>
 
 Il Consiglio federale stabilisce a quali condizioni sono autorizzati i cambiamenti di destinazione degli edifici e impianti utilizzati a scopi commerciali eretti prima del 1° gennaio 1980 o non più conformi alla destinazione della zona in seguito a modifica dei piani d’utilizzazione.
 
-[^art_37a-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457). 
+[^art_37a-1]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 ([RU **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [FF **1996** III 457](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
 
-### Art. 38[^art_38-1] <a id="art-38"></a>
-
-Disposizioni transitorie della modifica del 17 dicembre 2010
+### Art. 38[^art_38-1] Disposizioni transitorie della modifica del 17 dicembre 2010 <a id="art-38"></a>
 
 <sup>1</sup> I Cantoni interessati adeguano i propri piani direttori alle esigenze della presente modifica entro un termine di tre anni dall’entrata in vigore della stessa e provvedono affinché i Comuni interessati adottino, entro lo stesso termine, misure adeguate, quali in particolare la determinazione di contingenti annuali o di quote di abitazioni primarie, la delimitazione di zone d’utilizzazione speciali o la riscossione di tasse d’incentivazione.
 
 <sup>2</sup> Scaduto questo termine non saranno autorizzate abitazioni secondarie fino a quando i Cantoni e i Comuni non avranno adottato i necessari provvedimenti.
 
-[^art_38-1]: RU 2011 2913; FF 2007 5293. Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
+[^art_38-1]: [RU **2011** 2913](https://fedlex.data.admin.ch/eli/oc/2011/377); [FF **2007** 5293](https://fedlex.data.admin.ch/eli/fga/2007/793). Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 
-### Art. 38a[^art_38a-1] <a id="art-38a"></a>
+### Art. 38*a*[^art_38a-1] Disposizioni transitorie della modifica del 15 giugno 2012 <a id="art-38a"></a>
 
-Disposizioni transitorie della modifica del 15 giugno 2012
-
-<sup>1</sup> I Cantoni adattano i propri piani direttori ai requisiti di cui agli articoli 8 e 8a capoverso 1 entro cinque anni dall’entrata in vigore della modifica del 15 giugno 2012.
+<sup>1</sup> I Cantoni adattano i propri piani direttori ai requisiti di cui agli articoli 8 e 8*a* capoverso 1 entro cinque anni dall’entrata in vigore della modifica del 15 giugno 2012.
 
 <sup>2</sup> Fino all’approvazione dell’adattamento del piano direttore da parte del Consiglio federale non è consentito al Cantone interessato di aumentare la superficie complessiva delle zone edificabili delimitate con decisione passata in giudicato.
 
@@ -726,7 +689,7 @@ Disposizioni transitorie della modifica del 15 giugno 2012
 
 <sup>5</sup> Scaduto il termine di cui al capoverso 4, non è ammessa la delimitazione di nuove zone edificabili finché il Cantone interessato non dispone di un’adeguata compensazione secondo i requisiti dell’articolo 5. Il Consiglio federale designa tali Cantoni dopo averli sentiti.
 
-[^art_38a-1]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931). 
+[^art_38a-1]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 ([RU **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [FF **2010** 931](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 
 ### Art. 39 Referendum e entrata in vigore <a id="art-39"></a>
 
@@ -734,6 +697,6 @@ Disposizioni transitorie della modifica del 15 giugno 2012
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 198089
+Data dell’entrata in vigore: 1° gennaio 1980[^art_39-1]
 
-<sup>89</sup> DCF del 14 nov. 1979 
+[^art_39-1]: DCF del 14 nov. 1979.
