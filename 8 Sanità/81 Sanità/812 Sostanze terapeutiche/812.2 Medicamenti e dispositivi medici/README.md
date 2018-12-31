@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -20,4 +20,5 @@
 | [812.214.11](812.214.11%20Ordinanza%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20concernente%20l%27emanazione%E2%80%A6.md) | Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee |  | 2002-01-01 | 2019-01-01 ([RU 2018 3233](https://fedlex.data.admin.ch/eli/oc/2018/519)) |
 | [812.214.5](812.214.5%20Ordinanza%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20sui%20suoi%20emolumenti%20%28OEm-Swissmedic%29.md) | Ordinanza del 14 settembre 2018 dell'Istituto svizzero per gli agenti terapeutici sui suoi emolumenti (OEm-Swissmedic) |  | 2019-01-01 | 2019-01-01 ([RU 2018 3719](https://fedlex.data.admin.ch/eli/oc/2018/593)) |
 | [812.214.6](812.214.6%20Ordinanza%20sulla%20tassa%20di%20sorveglianza%20all%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 21 settembre 2018 sulla tassa di sorveglianza all'Istituto svizzero per gli agenti terapeutici (Ordinanza sulla tassa di sorveglianza per gli agenti terapeutici) |  | 2019-01-01 | 2019-01-01 ([RU 2018 3729](https://fedlex.data.admin.ch/eli/oc/2018/594)) |
+| [812.215.4](812.215.4%20Ordinanza%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%E2%80%A6%20%28Ordinanza%20sul%20personale%20di%20Swissmedic%29.md) | Ordinanza del 4 maggio 2018 dell'Istituto svizzero per gli agenti terapeutici sul suo personale (Ordinanza sul personale di Swissmedic) |  | 2019-01-01 | 2019-01-01 ([RU 2018 3733](https://fedlex.data.admin.ch/eli/oc/2018/595)) |
 | [812.216.2](812.216.2%20Ordinanza%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%E2%80%A6%20%28Ordinanza%20sugli%20allergeni%2C%20OAllerg%29.md) | Ordinanza dell' 11 dicembre 2009 dell'Istituto svizzero per gli agenti terapeutici concernente l'omologazione semplificata di preparati di allergeni (Ordinanza sugli allergeni, OAllerg) | OAllerg | 2010-03-01 | 2019-01-01 ([RU 2018 3657](https://fedlex.data.admin.ch/eli/oc/2018/590)) |
