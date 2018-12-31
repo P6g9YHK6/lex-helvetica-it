@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 229](https://img.shields.io/badge/Atti-229-A3261F)
+![Atti: 228](https://img.shields.io/badge/Atti-228-A3261F)
 
 ## Atti
 
@@ -213,7 +213,6 @@
 | [412.101.222.16](412.101.222.16%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Disegnatrice%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI dell' 8 dicembre 2014 sulla formazione professionale di base Disegnatrice in microtecnica/Disegnatore in microtecnica con attestato federale di capacità (AFC) |  | 2015-02-01 | 2018-01-01 ([RU 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.222.17](412.101.222.17%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Orologiaia%20di%20produzione-Orologiaio%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 19 dicembre 2014 sulla formazione professionale di base Orologiaia di produzione/Orologiaio di produzione con attestato federale di capacità (AFC) |  | 2015-03-01 | 2018-01-01 ([RU 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.222.18](412.101.222.18%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Orologiaia-Orologiaio%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 19 dicembre 2014 sulla formazione professionale di base Orologiaia/Orologiaio con attestato federale di capacità (AFC) |  | 2015-03-01 | 2018-01-01 ([RU 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
-| [412.101.222.19](412.101.222.19%20Ordinanza%20della%20SEFRI%20che%20abroga%20il%20regolamento%20concernente%20il%20tirocinio%20e%20l%27esame%20finale%E2%80%A6.md) | Ordinanza della SEFRI del 5 dicembre 2014 che abroga il regolamento concernente il tirocinio e l'esame finale di tirocinio nella professione di laborista nonché il relativo programma d'insegnamento professionale |  | 2015-03-01 | 2015-03-01 ([RU 2015 619](https://fedlex.data.admin.ch/eli/oc/2015/96)) |
 | [412.101.222.20](412.101.222.20%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Costruttrice%20nautica-Costruttore%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 6 agosto 2015 sulla formazione professionale di base Costruttrice nautica/Costruttore nautico con attestato federale di capacità (AFC) |  | 2016-01-01 | 2018-01-01 ([RU 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.222.21](412.101.222.21%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Manutentrice%20nautica-Manutentore%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 6 agosto 2015 sulla formazione professionale di base Manutentrice nautica/Manutentore nautico con attestato federale di capacità (AFC) |  | 2016-01-01 | 2018-01-01 ([RU 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.222.22](412.101.222.22%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Tecnologa%20per%20sistemi%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 7 settembre 2015 sulla formazione professionale di base Tecnologa per sistemi uditivi/Tecnologo per sistemi uditivi con attestato federale di capacità (AFC) |  | 2016-01-01 | 2018-01-01 ([RU 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
