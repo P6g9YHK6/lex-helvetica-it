@@ -3,8 +3,8 @@ sr: "291"
 title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20170401/it"
-version_date: "2017-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20190101/it"
+version_date: "2019-01-01"
 type: "Legge federale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LDIP)
 
-del 18 dicembre 1987 (Stato 1° aprile 2017)
+del 18 dicembre 1987 (Stato 1° gennaio 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -933,7 +933,7 @@ I tribunali svizzeri competenti giusta gli articoli 79 e 80 decidono parimente s
 
 <sup>4</sup> I provvedimenti adottati in uno Stato che non è parte alle Convenzioni menzionate nei capoversi 1 e 2 sono riconosciuti se sono stati adottati o sono riconosciuti nello Stato di dimora abituale del minore o dell’adulto.[^art_85-4]
 
-[^art_85-1]: Nuovo testo giusta l’art. 15 della LF del 21 dic. 2007 sul rapimento internazionale dei minori e sulle Conv. dell’Aia sulla protezione dei minori e degli adulti, in vigore dal 1° lug. 2009 (RU 2009 3078; FF 2007 2369). 
+[^art_85-1]: Nuovo testo giusta l’art. 15 della LF del 21 dic. 2007 sul rapimento internazionale dei minori e sulle Conv. dell’Aia sulla protezione dei minori e degli adulti, in vigore dal 1° lug. 2009 (RU 2009 3077; FF 2007 2369). 
 [^art_85-2]: RS 0.211.231.011 
 [^art_85-3]: RS 0.211.232.1 
 [^art_85-4]: Nuovo testo giusta il n. 3 dell’all. alla LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025). 
@@ -1850,7 +1850,7 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 [^art_163-1]: Nuovo testo giusta il n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
 [^art_163-2]: RS 221.301 
-[^art_163-3]: RS 531 
+[^art_163-3]: [RU 1983 931, 1992 288 all. n. 24, 1995 1018 1794, 1996 3371 all. 2 n. 1, 2001 1439, 
 
 #### 3. Fusione
 
@@ -1958,17 +1958,21 @@ La validità dell’assoggettamento di una società svizzera a un altro ordiname
 
 ### I. Riconoscimento
 
-#### Art. 166 <a id="art-166"></a>
+#### Art. 166[^art_166-1] <a id="art-166"></a>
 
-<sup>1</sup> Il decreto straniero di fallimento pronunciato nello Stato di domicilio del debitore è riconosciuto in Svizzera ad istanza dell’amministrazione straniera del fallimento o di un creditore se:
+<sup>1</sup> Il decreto straniero di fallimento è riconosciuto ad istanza dell’amministrazione straniera del fallimento, del debitore o di un creditore se:
 
 - a. è esecutivo nello Stato in cui è stato pronunciato;
-- b. non sussiste alcun motivo di rifiuto giusta l’articolo 27 e
-- c. lo Stato in cui è stato pronunciato concede la reciprocità.
+- b. non sussiste alcun motivo di rifiuto giusta l’articolo 27; e
+- c. è stato pronunciato: 1. nello Stato di domicilio del debitore, o
+- 2. nello Stato nel quale era situato il centro degli interessi principali del debitore, a condizione che questi non fosse domiciliato in Svizzera nel momento dell’apertura della procedura straniera.
 
-<sup>2</sup> Se il debitore ha una succursale in Svizzera, sono ammissibili, fino all’efficacia giuridica della graduatoria di cui all’articolo 172, i procedimenti previsti dall’articolo 50 capoverso 1 della legge federale dell’11 aprile 1889[^art_166-1] sull’esecuzione e sul fallimento.
+<sup>2</sup> Se il debitore ha una succursale in Svizzera, i procedimenti previsti dall’articolo 50 capoverso 1 della legge federale dell’11 aprile 1889[^art_166-2] sulla esecuzione e sul fallimento (LEF) sono ammissibili fino alla pubblicazione del riconoscimento secondo l’articolo 169 della presente legge.
 
-[^art_166-1]: RS 281.1 
+<sup>3</sup> Se è già stato aperto un procedimento secondo l’articolo 50 capoverso 1 LEF e il termine secondo l’articolo 250 LEF non è ancora scaduto, il procedimento è sospeso dopo il riconoscimento del decreto straniero di fallimento. I crediti già insinuati sono menzionati nella graduatoria della procedura di fallimento ancillare conformemente all’articolo 172. Le spese procedurali accumulate sono riportate nella procedura di fallimento ancillare.
+
+[^art_166-1]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
+[^art_166-2]: RS 281.1 
 
 ### II. Procedura
 
@@ -1976,19 +1980,23 @@ La validità dell’assoggettamento di una società svizzera a un altro ordiname
 
 ##### Art. 167 <a id="art-167"></a>
 
-<sup>1</sup> L’istanza di riconoscimento del decreto straniero di fallimento dev’essere proposta al tribunale competente del luogo di situazione dei beni in Svizzera. L’articolo 29 è applicabile per analogia.
+<sup>1</sup> Se il debitore ha in Svizzera una succursale iscritta nel registro di commercio, l’istanza di riconoscimento del decreto straniero di fallimento dev’essere proposta al tribunale competente della sede della succursale. In tutti gli altri casi, l’istanza deve essere proposta al tribunale competente del luogo di situazione dei beni in Svizzera. L’articolo 29 è applicabile per analogia.[^art_167-1]
 
-<sup>2</sup> Se i beni si trovano in più luoghi, è competente il tribunale adito per primo.
+<sup>2</sup> Se il debitore ha più succursali o se i beni si trovano in più luoghi, è competente il tribunale adito per primo.[^art_167-2]
 
 <sup>3</sup> I crediti del fallito sono considerati situati nel luogo di domicilio del suo debitore.
+
+[^art_167-1]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
+[^art_167-2]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
 
 #### 2. Provvedimenti conservativi
 
 ##### Art. 168 <a id="art-168"></a>
 
-Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il tribunale può, su richiesta dell’instante, ordinare i provvedimenti conservativi di cui agli articoli 162 a 165 e 170 della legge federale dell’11 aprile 1889[^art_168-1] sull’esecuzione e sul fallimento.
+Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il tribunale può, su richiesta dell’instante, ordinare i provvedimenti conservativi di cui agli articoli 162 a 165 e 170 LEF[^art_168-1] [^art_168-2].
 
 [^art_168-1]: RS 281.1 
+[^art_168-2]: Nuova espr. giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). Di detta mod. é tenuto conto in tutto il presente testo. 
 
 #### 3. Pubblicazione
 
@@ -1996,9 +2004,10 @@ Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il t
 
 <sup>1</sup> La decisione di riconoscimento del decreto straniero di fallimento è pubblicata.
 
-<sup>2</sup> Essa è comunicata all’ufficio di esecuzione, all’ufficio dei fallimenti, all’ufficio del registro fondiario e al registro di commercio del luogo di situazione dei beni, come anche, se è il caso, all’Istituto federale della proprietà intellettuale[^art_169-1]. La stessa norma vale per la chiusura e la sospensione della procedura fallimentare e per la revoca del fallimento.
+<sup>2</sup> Essa è comunicata all’ufficio di esecuzione, all’ufficio dei fallimenti, all’ufficio del registro fondiario e al registro di commercio del luogo di situazione dei beni, come anche, se è il caso, all’Istituto federale della proprietà intellettuale[^art_169-1]. La stessa norma vale per la chiusura e la sospensione della procedura di fallimento ancillare, per la revoca del fallimento e per la rinuncia all’esecuzione di una procedura di fallimento ancillare.[^art_169-2]
 
 [^art_169-1]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. 
+[^art_169-2]: Nuovo testo del per. giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
 
 ### III. Conseguenze giuridiche
 
@@ -2010,15 +2019,20 @@ Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il t
 
 <sup>2</sup> I termini giusta il diritto svizzero decorrono dalla pubblicazione della decisione di riconoscimento.
 
-<sup>3</sup> Non vengono costituite né adunanze né delegazioni dei creditori.
+<sup>3</sup> La massa è liquidata con la procedura sommaria, sempreché né l’amministrazione straniera del fallimento né un creditore secondo l’articolo 172 capoverso 1 chiedano all’ufficio dei fallimenti, prima della ripartizione della somma ricavata, che si proceda secondo la procedura ordinaria di fallimento, fornendo una garanzia sufficiente per le spese presumibilmente non coperte.[^art_170-1]
+
+[^art_170-1]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
 
 #### 2. Azione revocatoria
 
 ##### Art. 171 <a id="art-171"></a>
 
-L’azione revocatoria è regolata dagli articoli 285 a 292 della legge federale dell’11 aprile 1889[^art_171-1] sull’esecuzione e sul fallimento. Può essere proposta anche dall’amministrazione straniera del fallimento o da un creditore del fallito legittimato a tal fine.
+<sup>1</sup> L’azione revocatoria è regolata dagli articoli 285 a 292 LEF[^art_171-1]. Può essere proposta anche dall’amministrazione straniera del fallimento o da un creditore del fallito legittimato a tal fine.
+
+<sup>2</sup> Per il computo dei termini di cui agli articoli 285–288a e 292 LEF è determinante il momento dell’apertura del fallimento all’estero.[^art_171-2]
 
 [^art_171-1]: RS 281.1 
+[^art_171-2]: Introdotto dal n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
 
 #### 3. Graduatoria
 
@@ -2026,15 +2040,17 @@ L’azione revocatoria è regolata dagli articoli 285 a 292 della legge federale
 
 <sup>1</sup> Nella graduatoria sono menzionati soltanto:
 
-- a. i crediti garantiti da pegno giusta l’articolo 219 della legge federale dell’11 aprile 1889[^art_172-1] sull’esecuzione e sul fallimento; e
-- b.[^art_172-2] i crediti non garantiti da pegno, ma privilegiati, di creditori domiciliati in Svizzera.
+- a. i crediti garantiti da pegno giusta l’articolo 219 LEF[^art_172-1];
+- b. i crediti non garantiti da pegno, ma privilegiati, di creditori domiciliati in Svizzera; e
+- c. i crediti connessi con obbligazioni assunte per conto di una succursale del debitore iscritta nel registro di commercio.[^art_172-2]
 
-<sup>2</sup> L’azione di impugnazione della graduatoria giusta l’articolo 250 della legge federale dell’11 aprile 1889 sull’esecuzione e sul fallimento può essere proposta soltanto dai creditori di cui al capoverso 1.
+<sup>2</sup> L’azione di impugnazione della graduatoria giusta l’articolo 250 LEF può essere proposta soltanto dai creditori di cui al capoverso 1 e dall’amministrazione straniera del fallimento.[^art_172-3]
 
-<sup>3</sup> Se un credito è già stato parzialmente tacitato in un procedimento estero connesso con il fallimento, tale parte, dedotte le spese, è imputata al dividendo che gli spetta nel procedimento svizzero.
+<sup>3</sup> Se un creditore è già stato parzialmente tacitato in un procedimento estero connesso con il fallimento, tale parte, dedotte le spese, è imputata al dividendo che gli spetta nel procedimento svizzero.
 
 [^art_172-1]: RS 281.1 
-[^art_172-2]: Nuovo testo giusta il n. 22 dall’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1). 
+[^art_172-2]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
+[^art_172-3]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
 
 #### 4. Ripartizione
 
@@ -2048,22 +2064,54 @@ L’azione revocatoria è regolata dagli articoli 285 a 292 della legge federale
 
 <sup>3</sup> Per il riconoscimento della graduatoria straniera è competente il tribunale svizzero che ha riconosciuto il decreto straniero di fallimento. Il tribunale esamina in particolare se tale graduatoria tenga adeguatamente conto dei crediti di persone domiciliate in Svizzera. Questi creditori devono essere sentiti.
 
-##### b. Negato riconoscimento della
+##### b. Negato riconoscimento della graduatoria straniera
 
 ###### Art. 174 <a id="art-174"></a>
 
-<sup>1</sup> Se la graduatoria straniera non viene riconosciuta, il saldo è ripartito fra i creditori della terza classe giusta l’articolo 219 capoverso 4 della legge federale dell’11 aprile 1889[^art_174-1] sull’esecuzione e sul fallimento, domiciliati in Svizzera.[^art_174-2]
+<sup>1</sup> Se la graduatoria straniera non viene riconosciuta, il saldo è ripartito fra i creditori della terza classe giusta l’articolo 219 capoverso 4 LEF[^art_174-1], domiciliati in Svizzera.[^art_174-2]
 
 <sup>2</sup> La stessa norma vale se la graduatoria non è esibita per la delibazione entro il termine fissato dal giudice.
 
 [^art_174-1]: RS 281.1 
 [^art_174-2]: Nuovo testo giusta il n. 22 dall’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1). 
 
+#### 5. Rinuncia all’esecuzione di una procedura di fallimento ancillare
+
+##### Art. 174a[^art_174a-1] <a id="art-174a"></a>
+
+<sup>1</sup> Ad istanza dell’amministrazione straniera del fallimento si può rinunciare a eseguire una procedura di fallimento ancillare se non sono stati insinuati crediti secondo l’articolo 172 capoverso 1.
+
+<sup>2</sup> Se vi sono creditori con domicilio in Svizzera che hanno insinuato crediti diversi da quelli menzionati nell’articolo 172 capoverso 1, il tribunale può rinunciare a eseguire una procedura di fallimento ancillare se la procedura straniera tiene adeguatamente conto di questi crediti. Questi creditori devono essere sentiti.
+
+<sup>3</sup> Il tribunale può vincolare la rinuncia a condizioni e oneri.
+
+<sup>4</sup> Se il tribunale ha rinunciato a eseguire una procedura di fallimento ancillare, l’amministrazione straniera del fallimento può, a condizione di rispettare il diritto svizzero, esercitare tutte le competenze che le spettano secondo il diritto dello Stato in cui il fallimento è stato aperto; può in particolare trasferire beni all’estero e stare in giudizio. Queste competenze non comprendono l’esercizio di attività sovrane, l’applicazione di mezzi coercitivi o il diritto di pronunciare sulle controversie.
+
+[^art_174a-1]: Introdotto dal n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
+
+### IIIbis. Coordinamento
+
+#### Art. 174b[^art_174b-1] <a id="art-174b"></a>
+
+Nelle procedure materialmente connesse, le autorità e gli organi interessati possono coordinare i loro atti tra loro nonché con le autorità e gli organi stranieri.
+
+[^art_174b-1]: Introdotto dal n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
+
+### IIIter. Riconoscimento di decisioni straniere su azioni revocatorie e di decisioni analoghe
+
+#### Art. 174c[^art_174c-1] <a id="art-174c"></a>
+
+Se sono strettamente connesse con un decreto di fallimento riconosciuto in Svizzera, le decisioni straniere sulle azioni revocatorie e su altri atti che danneggiano il creditore sono riconosciute secondo gli articoli 25–27, a condizione che siano state prese o riconosciute nello Stato da cui emana il decreto di fallimento e il convenuto non sia domiciliato in Svizzera.
+
+[^art_174c-1]: Introdotto dal n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
+
 ### IV. Riconoscimento di concordati e di analoghi procedimenti stranieri
 
 #### Art. 175 <a id="art-175"></a>
 
-Se pronunciato dall’autorità competente, il decreto straniero che omologa il concordato o un analogo procedimento è riconosciuto in Svizzera. Gli articoli 166 a 170 si applicano per analogia. I creditori domiciliati in Svizzera devono essere sentiti.
+Se pronunciato dall’autorità competente, il decreto straniero che omologa il concordato o un analogo procedimento è riconosciuto in Svizzera. Gli articoli 166–170 e 174a–174c si applicano per analogia.[^art_175-1] I creditori domiciliati in Svizzera devono essere sentiti.
+
+[^art_175-1]: Nuovo testo del per. giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
 
 ## Capitolo 12: Arbitrato internazionale
 
@@ -2077,7 +2125,7 @@ Se pronunciato dall’autorità competente, il decreto straniero che omologa il 
 
 <sup>3</sup> La sede del tribunale arbitrale è designata dalle parti o dall’istituzione arbitrale da loro indicata, altrimenti dagli arbitri medesimi.
 
-[^art_176-1]: RS 272 
+[^art_176-1]: RS 272
 [^art_176-2]: Nuovo testo giusta il n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 
 ### II. Compromettibilità
@@ -2110,7 +2158,7 @@ Se pronunciato dall’autorità competente, il decreto straniero che omologa il 
 
 <sup>3</sup> Il giudice cui è stata affidata la nomina di un arbitro soddisfa tale richiesta eccetto che, da un esame sommario, risulti che le parti non sono legate da un patto d’arbitrato.
 
-[^art_179-1]: RS 272 
+[^art_179-1]: RS 272
 [^art_179-2]: Nuovo testo giusta il n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 
 #### 2. Ricusa
@@ -2163,7 +2211,7 @@ Il procedimento arbitrale è pendente appena una parte adisca l’arbitro o gli 
 
 <sup>2</sup> Se per l’esecuzione della procedura probatoria è necessaria l’assistenza delle autorità giudiziarie dello Stato, il tribunale arbitrale o, con il suo consenso, una parte può chiedere la collaborazione del giudice del luogo di sede del tribunale arbitrale; questo giudice applica il suo proprio diritto.
 
-#### 4. Ulteriore collaborazione
+#### 4. Ulteriore collaborazione del giudice
 
 ##### Art. 185 <a id="art-185"></a>
 
@@ -2331,8 +2379,10 @@ Sono abrogati:
 
 ## II. Modifiche
 
-Data dell’entrata in vigore: 1° gennaio 1989105
+<sup>2006</sup> 2197 all. n. 48, 2010 1881 all. 1 n. II 18, 2012 3655 I 15. RU 2017 3097 all. 2 n. I]. Vedi ora la Legge del 17 giu. 2016 (RS 531). 
 
-<sup>105</sup> DCF del 27 ott. 1988. 
+Data dell’entrata in vigore: 1° gennaio 1989117
 
-<sup>112</sup> Le mod. possono essere consultate alla RU 1988 1776.
+<sup>117</sup> DCF del 27 ott. 1988. 
+
+<sup>124</sup> Le mod. possono essere consultate alla RU 1988 1776.
