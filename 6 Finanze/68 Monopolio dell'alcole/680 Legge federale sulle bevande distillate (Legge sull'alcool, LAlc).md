@@ -3,29 +3,30 @@ sr: "680"
 title: "Legge federale del 21 giugno 1932 sulle bevande distillate (Legge sull'alcool, LAlc)"
 short: "LAlc"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20180101/it"
-version_date: "2018-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20190101/it"
+version_date: "2019-01-01"
 type: "Legge federale"
 adopted: "1932-06-21"
 in_force_since: "1933-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Legge federale sulle bevande distillate 
+# Legge federale sulle bevande distillate
 
-## (Legge sull’alcool, LAlc)[^legge_sull_alcool_lalc_1-1]
+(Legge sull’alcool, LAlc)**[^preface-1]**
 
-del 21 giugno 1932 (Stato 1° gennaio 2018)
+del 21 giugno 1932 (Stato 1° gennaio 2019)
+
+[^preface-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 105 e 131 capoverso 1 lettera b della Costituzione federale[^legge_sull_alcool_lalc_1-2];[^legge_sull_alcool_lalc_1-3] visto il messaggio del Consiglio federale del 1° giugno 1931,
+visti gli articoli 105 e 131 capoverso 1 lettera b della Costituzione federale[^preamble-1];[^preamble-2] visto il messaggio del Consiglio federale del 1° giugno 1931,
 
 decreta:
 
-[^legge_sull_alcool_lalc_1-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
-[^legge_sull_alcool_lalc_1-2]: RS 101 
-[^legge_sull_alcool_lalc_1-3]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 ## Capo primo: Disposizioni generali
 
@@ -47,7 +48,7 @@ La fabbricazione, la rettificazione, l’importazione, l’esportazione, il tran
 
 <sup>4</sup> Il Consiglio federale sottoporrà, mediante ordinanza, alla presente legge qualsiasi altra specie di alcool potabile e atto a sostituire l’alcool etilico.
 
-[^art_2-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385). 
+[^art_2-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 ([RU **2010** 2617](https://fedlex.data.admin.ch/eli/oc/2010/349); [FF **2008** 6385](https://fedlex.data.admin.ch/eli/fga/2008/1231)).
 
 ## Capo secondo: Produzione indigena
 
@@ -65,8 +66,8 @@ La fabbricazione, la rettificazione, l’importazione, l’esportazione, il tran
 
 <sup>5</sup> Il Consiglio federale determinerà, mediante ordinanza, ciò che si deve intendere per produzione non industriale e designerà le materie prime che possono essere distillate dagli esercenti di distillerie domestiche.[^art_3-2]
 
-[^art_3-1]: Nuovo testo giusta l’art. 12 cpv. 2 della LF del 23 giu. 1944 su la concessione delle distillerie domestiche, in vigore dal 6 apr. 1945 (CS 6 946).  
-[^art_3-2]: Nuovo testo giusta l’art. 12 cpv. 2 della LF del 23 giu. 1944 su la concessione delle distillerie domestiche, in vigore dal 6 apr. 1945 (CS 6 946). 
+[^art_3-1]: Nuovo testo giusta l’art. 12 cpv. 2 della LF del 23 giu. 1944 su la concessione delle distillerie domestiche, in vigore dal 6 apr. 1945 (CS **6** 946).
+[^art_3-2]: Nuovo testo giusta l’art. 12 cpv. 2 della LF del 23 giu. 1944 su la concessione delle distillerie domestiche, in vigore dal 6 apr. 1945 (CS **6** 946).
 
 ### II. Distillerie professionali
 
@@ -91,10 +92,10 @@ La fabbricazione, la rettificazione, l’importazione, l’esportazione, il tran
 
 <sup>4</sup> Il Consiglio federale fissa le condizioni alle quali un’azienda può ottenere nello stesso tempo diverse concessioni.
 
-[^art_4-1]: Nuova espr. giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
-[^art_4-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
-[^art_4-3]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
-[^art_4-4]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
+[^art_4-1]: Nuova espr. giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
+[^art_4-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
+[^art_4-3]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
+[^art_4-4]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 #### 2. Rilascio delle concessioni
 
@@ -106,13 +107,13 @@ La fabbricazione, la rettificazione, l’importazione, l’esportazione, il tran
 
 <sup>2</sup> Esse devono rendere possibile d’utilizzare, a tempo debito, i cascami e i residui della frutticoltura, della viticoltura e della coltivazione delle barbabietole da zucchero, nonché le eccedenze di frutta e patate, in quanto queste materie prime non possano essere razionalmente adoperate altrimenti che nella distilleria.
 
-<sup>3</sup> Le concessioni per la distillazione delle materie prime indigene sono accordate di preferenza alle aziende situate nelle regioni in cui la pro-duzione supera in generale i bisogni dell’alimentazione e del foraggiamento.
+<sup>3</sup> Le concessioni per la distillazione delle materie prime indigene sono accordate di preferenza alle aziende situate nelle regioni in cui la produzione supera in generale i bisogni dell’alimentazione e del foraggiamento.
 
 <sup>4</sup> La concessione non può durare più di dieci anni. Essa non può essere accordata che se tanto la persona del concessionario quanto la costruzione e gl’impianti tecnici assicurano un esercizio razionale dell’azienda. Il Consiglio federale emana le norme a ciò occorrenti. Può, fra altro, dichiarare incompatibile l’esercizio d’una distilleria e l’esercizio simultaneo di un’altra professione che ostacolasse la vigilanza della distilleria o del commercio delle bevande distillate.
 
-<sup>5</sup> Il trasferimento di una concessione a un’altra persona o a un’altra distilleria è subordinato all’autorizzazione dell’AFD[^art_5-1]. Quest’auto-rizzazione dev’essere data se la distilleria è trasferita in via ereditaria e l’erede adempie le condizioni prescritte.
+<sup>5</sup> Il trasferimento di una concessione a un’altra persona o a un’altra distilleria è subordinato all’autorizzazione dell’AFD[^art_5-1]. Quest’autorizzazione dev’essere data se la distilleria è trasferita in via ereditaria e l’erede adempie le condizioni prescritte.
 
-[^art_5-1]: Nuova espr. giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). Di detta mod. è tenuto conto in tutto il presente testo. 
+[^art_5-1]: Nuova espr. giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)). Di detta mod. è tenuto conto in tutto il presente testo.
 
 ##### b. Modo di procedere
 
@@ -126,7 +127,7 @@ La fabbricazione, la rettificazione, l’importazione, l’esportazione, il tran
 
 <sup>4</sup> …[^art_6-1]
 
-[^art_6-1]: Abrogato dal n. II cpv. 1 n. 8 della LF del 20 dic. 1968 che modifica quella sull’OG, con effetto dal 1° ott. 1969 (RU 1969 755; FF 1965 II 901). 
+[^art_6-1]: Abrogato dal n. II cpv. 1 n. 8 della LF del 20 dic. 1968 che modifica quella sull’OG, con effetto dal 1° ott. 1969 ([RU **1969** 755](https://fedlex.data.admin.ch/eli/oc/1969/737_757_755); [FF **1965** II 901](https://fedlex.data.admin.ch/eli/fga/1965/2_1348_1383_901)).
 
 #### 3. Controllo
 
@@ -140,19 +141,19 @@ La fabbricazione, la rettificazione, l’importazione, l’esportazione, il tran
 
 <sup>4</sup> Il Consiglio federale è autorizzato a sottoporre al controllo dell’AFD anche gli impianti che possono servire alla produzione di bevande distillate e non sono oggetto di una concessione. Il capoverso 3 può essere dichiarato applicabile a questi impianti.[^art_7-3]
 
-[^art_7-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
-[^art_7-2]: Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950 (RU 1950 I 72; FF 1949 I 869). 
-[^art_7-3]: Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950 (RU 1950 I 72; FF 1949 I 869). 
+[^art_7-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
+[^art_7-2]: Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950 (RU **1950** I 72; [FF **1949** I 869](https://fedlex.data.admin.ch/eli/fga/1949/1___869)).
+[^art_7-3]: Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950 (RU **1950** I 72; [FF **1949** I 869](https://fedlex.data.admin.ch/eli/fga/1949/1___869)).
 
 ##### Art. 8[^art_8-1] <a id="art-8"></a>
 
-[^art_8-1]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 
+[^art_8-1]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 #### 4. Concessioni che prevedono un diritto di presa in consegna
 
 ##### a. Diritto di distillare[^a_diritto_di_distillare-1]
 
-[^a_diritto_di_distillare-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
+[^a_diritto_di_distillare-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 ###### Art. 9 <a id="art-9"></a>
 
@@ -178,11 +179,11 @@ La fabbricazione, la rettificazione, l’importazione, l’esportazione, il tran
 
 <sup>5</sup> Le bevande distillate fabbricate con materie prime a base di frutta a granelli sono assoggettate all’imposta conformemente agli articoli 20 a 23.
 
-[^art_10-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
+[^art_10-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 ###### bb. Prezzi di presa in consegna[^bb_prezzi_di_presa_in_consegna-1]
 
-[^bb_prezzi_di_presa_in_consegna-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
+[^bb_prezzi_di_presa_in_consegna-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 ###### Art. 11 <a id="art-11"></a>
 
@@ -200,16 +201,16 @@ La fabbricazione, la rettificazione, l’importazione, l’esportazione, il tran
 
 <sup>8</sup> Nel fissare i prezzi si potrà tener equo conto delle differenze di qualità.
 
-[^art_11-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
-[^art_11-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
-[^art_11-3]: Abrogati dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 
-[^art_11-4]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_11-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
+[^art_11-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
+[^art_11-3]: Abrogati dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
+[^art_11-4]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 #### 5. Concessioni che non prevedono il diritto di presa in consegna
 
 ##### a. Distilleria di specialità[^a_distilleria_di_specialità-1]
 
-[^a_distilleria_di_specialità-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
+[^a_distilleria_di_specialità-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 ###### Art. 12 <a id="art-12"></a>
 
@@ -219,10 +220,13 @@ La fabbricazione, la rettificazione, l’importazione, l’esportazione, il tran
 
 <sup>3</sup> Le specialità ricavate da materie prime indigene sono tassate in conformità degli articoli 20 a 23.
 
-<sup>4</sup> e <sup>5</sup> …[^art_12-2]
+<sup>4</sup> …[^art_12-2]
 
-[^art_12-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
-[^art_12-2]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
+<sup>5</sup> …[^art_12-3]
+
+[^art_12-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
+[^art_12-2]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
+[^art_12-3]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° lug. 1999 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379), [**1999** 1730](https://fedlex.data.admin.ch/eli/oc/1999/275); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 ##### b. Distillerie per conto di terzi
 
@@ -236,8 +240,8 @@ La fabbricazione, la rettificazione, l’importazione, l’esportazione, il tran
 
 <sup>4</sup> …[^art_13-2]
 
-[^art_13-1]: Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950 (RU 1950 I 72; FF 1949 I 869). 
-[^art_13-2]: Abrogato dall’art. 1 della LF del 25 ott. 1949, con effetto dal 1° mar. 1950 (RU 1950 I 72; FF 1949 I 869). 
+[^art_13-1]: Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950 (RU **1950** I 72; [FF **1949** I 869](https://fedlex.data.admin.ch/eli/fga/1949/1___869)).
+[^art_13-2]: Abrogato dall’art. 1 della LF del 25 ott. 1949, con effetto dal 1° mar. 1950 (RU **1950** I 72; [FF **1949** I 869](https://fedlex.data.admin.ch/eli/fga/1949/1___869)).
 
 ### III. Distillerie domestiche
 
@@ -259,10 +263,10 @@ La fabbricazione, la rettificazione, l’importazione, l’esportazione, il tran
 
 <sup>7</sup> …[^art_14-4]
 
-[^art_14-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
-[^art_14-2]: Abrogato dall’art. 12 cpv. 3 della LF del 23 giu. 1944 su la concessione delle distillerie domestiche, con effetto dal 6 apr. 1945 (CS 6 946). 
-[^art_14-3]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
-[^art_14-4]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
+[^art_14-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
+[^art_14-2]: Abrogato dall’art. 12 cpv. 3 della LF del 23 giu. 1944 su la concessione delle distillerie domestiche, con effetto dal 6 apr. 1945 (CS **6** 946).
+[^art_14-3]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
+[^art_14-4]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 #### 2. Vigilanza
 
@@ -272,7 +276,7 @@ La fabbricazione, la rettificazione, l’importazione, l’esportazione, il tran
 
 <sup>2</sup> Il distillatore non può fare alcuna trasformazione senza aver fornito all’AFD tutte le indicazioni prescritte.
 
-[^art_15-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_15-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 #### 3. Utilizzazione dell’acquavite
 
@@ -290,7 +294,7 @@ Per il fabbisogno della propria economia domestica e della propria azienda agric
 
 <sup>2</sup> L’acquavite di frutta a granelli ceduta a terzi gratuitamente o contro rimunerazione è assoggettata all’imposizione conformemente agli articoli 20 a 23.
 
-[^art_17-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
+[^art_17-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 ##### c. Acquavite di specialità
 
@@ -300,7 +304,7 @@ Per il fabbisogno della propria economia domestica e della propria azienda agric
 
 <sup>2</sup> Le acquaviti di specialità cedute a terzi gratuitamente o contro rimunerazione sono assoggettate all’imposizione conformemente agli articoli 20 a 23.
 
-[^art_18-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
+[^art_18-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 ### IV. Distillazione per conto di terzi
 
@@ -310,7 +314,7 @@ Per il fabbisogno della propria economia domestica e della propria azienda agric
 
 <sup>2</sup> I produttori che fanno distillare materie indigene provenienti esclusivamente dai loro poderi o raccolte, a loro cura, allo stato selvatico, sono riconosciuti committenti-esercenti di distillerie domestiche, se soddisfano alle condizioni fissate dal Consiglio federale conformemente all’articolo 3 capoverso 5 per la produzione non industriale di bevande distillate. Il Consiglio federale può tuttavia sottoporre il riconoscimento dei committenti-esercenti di distillerie domestiche a limitazioni, in quanto queste siano necessarie per evitare abusi.
 
-<sup>3</sup> Quando circostanze speciali impediscono l’utilizzazione di una distilleria che lavora per conto di terzi, l’AFD può autorizzare il pro-prietario di una distilleria domestica a eseguire la distillazione per conto di un committente-esercente di distilleria domestica o a dargli in locazione il suo impianto.
+<sup>3</sup> Quando circostanze speciali impediscono l’utilizzazione di una distilleria che lavora per conto di terzi, l’AFD può autorizzare il proprietario di una distilleria domestica a eseguire la distillazione per conto di un committente-esercente di distilleria domestica o a dargli in locazione il suo impianto.
 
 <sup>4</sup> Le prescrizioni concernenti la sorveglianza degli esercenti di distillerie domestiche, l’utilizzazione e l’imposizione dell’acquavite sono applicabili anche ai committenti-esercenti di distillerie domestiche.
 
@@ -318,7 +322,7 @@ Per il fabbisogno della propria economia domestica e della propria azienda agric
 
 <sup>6</sup> Se un committente è stato punito per contravvenzione grave alla legge sull’alcool o per recidiva nella contravvenzione, oppure è dedito al bere, l’AFD può vietargli di dare ordini di distillare conformemente al capoverso 5. Il Consiglio federale può inoltre dichiarare il diritto di far distillare incompatibile con l’esercizio di determinate professioni, se esso ha per effetto d’intralciare il controllo delle materie prime, della produzione e della utilizzazione dell’acquavite.
 
-[^art_19-1]: Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950 (RU 1950 I 72; FF 1949 I 869). 
+[^art_19-1]: Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950 (RU **1950** I 72; [FF **1949** I 869](https://fedlex.data.admin.ch/eli/fga/1949/1___869)).
 
 ### V. Imposta sulle specialità
 
@@ -335,7 +339,7 @@ Per il fabbisogno della propria economia domestica e della propria azienda agric
 
 <sup>3</sup> …[^art_20-1]
 
-[^art_20-1]: Introdotto dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_20-1]: Introdotto dal n. I della LF del 4 ott. 1996 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)). Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 #### 2. Base dell’imposizione
 
@@ -347,7 +351,7 @@ Per il fabbisogno della propria economia domestica e della propria azienda agric
 
 <sup>3</sup> L’acquavite ottenuta nelle distillerie domestiche o per conto di committenti è assoggettata all’imposta per la quantità venduta o consegnata a terzi. L’imposizione può essere fatta anche in blocco.
 
-[^art_21-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_21-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 #### 3. Aliquota dell’imposta
 
@@ -359,7 +363,7 @@ Per il fabbisogno della propria economia domestica e della propria azienda agric
 
 <sup>3</sup> L’imposta è fissata per ettolitro alla temperatura di 20° C.
 
-[^art_22-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 (RU 1997 379 1999 1730; FF 1996 I 329). 
+[^art_22-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379)[**1999** 1730](https://fedlex.data.admin.ch/eli/oc/1999/275); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 #### 4. Procedura di tassazione Esigibilità
 
@@ -375,64 +379,60 @@ Per il fabbisogno della propria economia domestica e della propria azienda agric
 
 <sup>4</sup> L’AFD fissa la data alla quale l’imposta è esigibile.
 
-[^art_23-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
-[^art_23-2]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
-[^art_23-3]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_23-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
+[^art_23-2]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
+[^art_23-3]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
-##### Va. Imposizione di prodotti alcoolici
+### V*a*. Imposizione di prodotti alcoolici destinati all’uso come bevande o generi voluttuari.
 
-###### Art. 23<sup>bis</sup> [^art_23-4] <a id="art-23bis"></a>
+#### Art. 23<sup>bis</sup>[^art_23bis-1] <a id="art-23bis"></a>
 
 <sup>1</sup> All’imposta sulle acquaviti sono assoggettati:
 
 - a. i prodotti a cui sono state addizionate bevande distillate;
-- b.[^art_23-5] i vini naturali di uve fresche con un tenore alcoolico superiore al 18 per cento del volume, come anche i vini di frutta, di bacche o di altre materie prime, con un tenore alcoolico superiore al 15 per cento del volume, le specialità di vino, i vini dolci e le mistelle;
+- b.[^art_23bis-2] i vini naturali di uve fresche con un tenore alcoolico superiore al 18 per cento del volume, come anche i vini di frutta, di bacche o di altre materie prime, con un tenore alcoolico superiore al 15 per cento del volume, le specialità di vino, i vini dolci e le mistelle;
 - c. i vermut e gli altri vini di uve fresche, aromatizzati con piante od altre sostanze.
 
 <sup>2</sup> L’imposta è ridotta del 50 per cento per:
 
-- a.[^art_23-6] i vini naturali di uve fresche con un tenore alcoolico superiore al 18 per cento fino ad un massimo del 22 per cento del volume, come anche i vini di frutta, di bacche o di altre materie prime, con un tenore alcoolico superiore al 15 per cento fino ad un massimo del 22 per cento del volume;
+- a.[^art_23bis-3] i vini naturali di uve fresche con un tenore alcoolico superiore al 18 per cento fino ad un massimo del 22 per cento del volume, come anche i vini di frutta, di bacche o di altre materie prime, con un tenore alcoolico superiore al 15 per cento fino ad un massimo del 22 per cento del volume;
 - b. le specialità di vino, i vini dolci e le mistelle, con un tenore alcoolico massimo del 22 per cento del volume;
 - c. i vermut e gli altri vini di uve fresche, aromatizzati con piante od altre sostanze, con un tenore alcoolico massimo del 22 per cento del volume.
 
-<sup>2bis</sup> L’imposta è aumentata del 300 per cento per le bevande distillate edulcorate, con un tenore alcolico inferiore a 15 per cento del volume, contenenti almeno 50 grammi di zucchero al litro, espresso in zucchero invertito, o un’edulcorazione corrispondente e messe in commercio mescolate e pronte al consumo in bottiglie o altri contenitori.[^art_23-7]
+<sup>2bis</sup> L’imposta è aumentata del 300 per cento per le bevande distillate edulcorate, con un tenore alcolico inferiore a 15 per cento del volume, contenenti almeno 50 grammi di zucchero al litro, espresso in zucchero invertito, o un’edulcorazione corrispondente e messe in commercio mescolate e pronte al consumo in bottiglie o altri contenitori.[^art_23bis-4]
 
 <sup>3</sup> Il Consiglio federale regola l’assoggettamento all’imposta come pure il rimborso o il computo dell’onere fiscale che conformemente alla presente legge è stato percepito sulle materie prime impiegate.
 
-[^art_23-4]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 (RU 1997 379, 
-[^art_23-5]: Nuovo testo giusta il n. 1 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385). 
-[^art_23-6]: Nuovo testo giusta il n. 1 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385). 
-[^art_23-7]: Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° feb. 2004 (RU 2004 455; FF 2003 1950). 
+[^art_23bis-1]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379), [**1999** 1730](https://fedlex.data.admin.ch/eli/oc/1999/275); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
+[^art_23bis-2]: Nuovo testo giusta il n. 1 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 ([RU **2010** 2617](https://fedlex.data.admin.ch/eli/oc/2010/349); [FF **2008** 6385](https://fedlex.data.admin.ch/eli/fga/2008/1231)).
+[^art_23bis-3]: Nuovo testo giusta il n. 1 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 ([RU **2010** 2617](https://fedlex.data.admin.ch/eli/oc/2010/349); [FF **2008** 6385](https://fedlex.data.admin.ch/eli/fga/2008/1231)).
+[^art_23bis-4]: Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° feb. 2004 ([RU **2004** 455](https://fedlex.data.admin.ch/eli/oc/2004/34); [FF **2003** 1950](https://fedlex.data.admin.ch/eli/fga/2003/271)).
 
 ### VI. …
 
 #### Art. 24[^art_24-1] <a id="art-24"></a>
 
-[^art_24-1]: Abrogato dal n. 4 dell’all. della LF del 29 apr. 1998 sull’agricoltura, con effetto dal 1° gen. 1999 (RU 1998 3033; FF 1996 IV 1). 
+[^art_24-1]: Abrogato dal n. 4 dell’all. della LF del 29 apr. 1998 sull’agricoltura, con effetto dal 1° gen. 1999 ([RU **1998** 3033](https://fedlex.data.admin.ch/eli/oc/1998/3033_3033_3033); [FF **1996** IV 1](https://fedlex.data.admin.ch/eli/fga/1996/4_1_1_1)).
 
-### VII. Apparecchi per distillare privi di
+### VII. Apparecchi per distillare privi di concessione
 
 #### Art. 25[^art_25-1] <a id="art-25"></a>
 
 L’AFD può ordinare che gli apparecchi per distillare non aventi più diritto ad una concessione siano modificati in modo da escluderne un’utilizzazione abusiva.
 
-[^art_25-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
+[^art_25-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 #### Art. 26[^art_26-1] <a id="art-26"></a>
 
-[^art_26-1]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
+[^art_26-1]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 ## Capo terzo: Importazione, esportazione e transito
 
-### I. Monopolio della Confederazione
+### I. ...
 
 #### Art. 27[^art_27-1] <a id="art-27"></a>
 
-<sup>1</sup> Il diritto d’importare bevande distillate con un tenore alcoolico superiore all’80 per cento del volume spetta esclusivamente alla Confederazione.
-
-<sup>2</sup> La Regìa federale degli alcool (RFA) può autorizzare terzi ad importare sorte di alcool che essa stessa non immette in commercio.
-
-[^art_27-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 (RU 1997 379 1999 1730; FF 1996 I 329). 
+[^art_27-1]: Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2019 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149), [**2018** 3501](https://fedlex.data.admin.ch/eli/oc/2018/568); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 ### II. Importazione
 
@@ -444,7 +444,7 @@ L’AFD può ordinare che gli apparecchi per distillare non aventi più diritto 
 
 Le bevande distillate possono essere importate dietro pagamento di un’imposta pari all’imposta sulle acquaviti di specialità.
 
-[^art_28-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_28-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 ##### b. Prodotti alcoolici
 
@@ -452,13 +452,13 @@ Le bevande distillate possono essere importate dietro pagamento di un’imposta 
 
 I generi alimentari contenenti alcool sono imposti all’aliquota del prodotto alcoolico in essi contenuto. Per il rimanente, le imposte gravanti l’importazione di prodotti alcoolici destinati all’uso come bevande o generi voluttuari sono disciplinate all’articolo 23<sup>bis</sup>.
 
-[^art_29-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_29-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 ##### c. …
 
 ###### Art. 30[^art_30-1] <a id="art-30"></a>
 
-[^art_30-1]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 
+[^art_30-1]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 ##### d. Prodotti alcoolici impropri al consumo come bevande o generi voluttuari
 
@@ -473,26 +473,26 @@ I generi alimentari contenenti alcool sono imposti all’aliquota del prodotto a
 
 <sup>3</sup> L’AFD disciplina la denaturazione.
 
-[^art_31-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_31-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 #### 2. Autorizzazione d’impiego
 
 ##### Art. 32[^art_32-1] <a id="art-32"></a>
 
-<sup>1</sup> Chiunque vuole impiegare etanolo non tassato e non denaturato per la fabbricazione di prodotti impropri al consumo come bevande o generi voluttuari oppure in processi commerciali non finalizzati alla pro-duzione di bevande o generi voluttuari deve ottenere un’autorizzazione d’impiego dall’AFD.
+<sup>1</sup> Chiunque vuole impiegare etanolo non tassato e non denaturato per la fabbricazione di prodotti impropri al consumo come bevande o generi voluttuari oppure in processi commerciali non finalizzati alla produzione di bevande o generi voluttuari deve ottenere un’autorizzazione d’impiego dall’AFD.
 
-<sup>2</sup> Il Consiglio federale definisce le condizioni per il rilascio dell’auto-rizzazione d’impiego. L’AFD stabilisce nell’autorizzazione i vincoli per i prodotti e i processi di cui al capoverso 1.
+<sup>2</sup> Il Consiglio federale definisce le condizioni per il rilascio dell’autorizzazione d’impiego. L’AFD stabilisce nell’autorizzazione i vincoli per i prodotti e i processi di cui al capoverso 1.
 
 <sup>3</sup> Il titolare dell’autorizzazione d’impiego può:
 
 - a. consegnare etanolo non tassato e non denaturato ad aziende che possiedono un’autorizzazione per gestire un deposito fiscale o un’autorizzazione d’impiego; e
 - b. senza la prestazione di una garanzia, impiegare per uno scopo imponibile, con una notifica per l’imposizione, etanolo non tassato e non denaturato fino a una quantità annua di 2000 litri di alcool puro oppure consegnarlo per un impiego assoggettato all’imposta.
 
-[^art_32-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_32-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 ##### Art. 33[^art_33-1] <a id="art-33"></a>
 
-[^art_33-1]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 
+[^art_33-1]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 #### 3. Riscossione dell’imposta; deposito fiscale
 
@@ -504,9 +504,9 @@ I generi alimentari contenenti alcool sono imposti all’aliquota del prodotto a
 
 <sup>3</sup> Esso disciplina le condizioni per l’autorizzazione di un deposito fiscale e per la sua gestione.¨
 
-[^art_34-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_34-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
-### III. ...
+### III. …
 
 #### 4. Controllo
 
@@ -516,13 +516,13 @@ I generi alimentari contenenti alcool sono imposti all’aliquota del prodotto a
 
 <sup>2</sup> Gli agenti di controllo competenti possono eseguire controlli in ogni momento e senza preavviso. A tal fine, il titolare di una distilleria deve accordare agli agenti di controllo il libero accesso ai locali di vendita e ai magazzini, fornire loro ogni informazione necessaria, mostrare loro le scorte e permettere loro di ispezionare i libri di commercio e i documenti giustificativi.
 
-[^art_35-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_35-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 ### IV. Esportazione e transito
 
 #### Art. 36 <a id="art-36"></a>
 
-<sup>1</sup> Chiunque esporta prodotti fabbricati con bevande distillate, per le quali sono state pagate le tasse fiscali, ha diritto ad un rimborso pro-porzionato alla quantità adoperata. È considerata esportazione anche l’introduzione in un negozio in Svizzera in zona franca di tasse secondo l’articolo 17 capoverso 1<sup>bis</sup> della legge del 18 marzo 2005[^art_36-1] sulle dogane.[^art_36-2]
+<sup>1</sup> Chiunque esporta prodotti fabbricati con bevande distillate, per le quali sono state pagate le tasse fiscali, ha diritto ad un rimborso proporzionato alla quantità adoperata. È considerata esportazione anche l’introduzione in un negozio in Svizzera in zona franca di tasse secondo l’articolo 17 capoverso 1<sup>bis</sup> della legge del 18 marzo 2005[^art_36-1] sulle dogane.[^art_36-2]
 
 <sup>2</sup> L’aliquota del rimborso è calcolata sulla base delle tasse fiscali previste nella presente legge e gravanti i prodotti esportati. Se non è possibile determinare l’importo esatto di queste tasse, il rimborso si farà secondo l’aliquota più bassa.
 
@@ -532,31 +532,23 @@ I generi alimentari contenenti alcool sono imposti all’aliquota del prodotto a
 
 <sup>5</sup> Il transito dell’alcool e dei prodotti contenenti alcool è esentato da qualsiasi onere fiscale previsto dalla presente legge. Per quanto concerne la garanzia delle tasse previste dalla presente legge, si applicano le disposizioni della legislazione doganale.[^art_36-3]
 
-[^art_36-1]: RS 631.0 
-[^art_36-2]: Per. introdotto dal n. I 4 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010 1921). 
-[^art_36-3]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 (RU 1997 379 1999 1730; FF 1996 I 329). 
+[^art_36-1]: [RS **631.0**](https://fedlex.data.admin.ch/eli/cc/2007/249)
+[^art_36-2]: Per. introdotto dal n. I 4 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 ([RU **2011** 1743](https://fedlex.data.admin.ch/eli/oc/2011/263); [FF **2010** 1921](https://fedlex.data.admin.ch/eli/fga/2010/380)).
+[^art_36-3]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379)[**1999** 1730](https://fedlex.data.admin.ch/eli/oc/1999/275); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
-## Capo quarto: ...
+## Capo quarto: …
 
 ### Art. 37[^art_37-1] <a id="art-37"></a>
 
-[^art_37-1]: Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_37-1]: Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
-### II. Prezzi e condizioni di vendita
+### Art. 38[^art_38-1] <a id="art-38"></a>
 
-#### Art. 38[^art_38-1] <a id="art-38"></a>
+[^art_38-1]: Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2019 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149), [**2018** 3501](https://fedlex.data.admin.ch/eli/oc/2018/568); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
-<sup>1</sup> I prezzi di costo e le altre condizioni di vendita della RFA sono fissati dal Dipartimento federale delle finanze. Le spese per l’approvvigionamento economico del Paese in alcool non possono essere incluse nel prezzo di vendita.
+## Capo quinto: Commercio delle bevande distillate**[^capo_quinto_commercio_delle_bevande_dist-1]**
 
-<sup>2</sup> L’onere fiscale gravante l’alcool potabile o destinato alla fabbricazione di generi voluttuari è pari all’imposta sulle acquaviti di specialità.
-
-<sup>3</sup> La RFA sorveglia l’utilizzazione delle bevande distillate che essa vende ai titolari di licenze. Il compratore deve accordare agli agenti di controllo competenti il libero accesso ai locali di vendita e ai magazzini, fornir loro ogni informazione necessaria e permettere loro di ispezionare i libri di commercio e i documenti giustificativi.
-
-[^art_38-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
-
-## Capo quinto: Commercio delle bevande distillate[^capo_quinto_commercio_delle_bevande_dist-1]
-
-[^capo_quinto_commercio_delle_bevande_dist-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694; FF 1979 I 53). 
+[^capo_quinto_commercio_delle_bevande_dist-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 ([RU **1982** 694](https://fedlex.data.admin.ch/eli/oc/1982/694_694_694); [FF **1979** I 53](https://fedlex.data.admin.ch/eli/fga/1979/1_53_57_53)).
 
 ### I. Definizioni
 
@@ -570,13 +562,15 @@ I generi alimentari contenenti alcool sono imposti all’aliquota del prodotto a
 
 <sup>4</sup> Ogni altra forma di commercio, compresa la mescita, è considerata commercio al minuto.
 
-[^art_39-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694; FF 1979 I 53). 
+[^art_39-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 ([RU **1982** 694](https://fedlex.data.admin.ch/eli/oc/1982/694_694_694); [FF **1979** I 53](https://fedlex.data.admin.ch/eli/fga/1979/1_53_57_53)).
 
-#### Art. 39a[^art_39a-1] <a id="art-39a"></a>
+### II. …
 
-[^art_39a-1]: Introdotto dal n. I della LF del 19 dic. 1980 (RU 1982 694; FF 1979 I 53). Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+#### Art. 39*a*[^art_39a-1] <a id="art-39a"></a>
 
-### III. ...
+[^art_39a-1]: Introdotto dal n. I della LF del 19 dic. 1980 ([RU **1982** 694](https://fedlex.data.admin.ch/eli/oc/1982/694_694_694); [FF **1979** I 53](https://fedlex.data.admin.ch/eli/fga/1979/1_53_57_53)). Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
+
+### III. …
 
 #### Art. 40[^art_40-1] <a id="art-40"></a>
 
@@ -588,18 +582,18 @@ I generi alimentari contenenti alcool sono imposti all’aliquota del prodotto a
 
 <sup>3bis</sup> …[^art_40-5]
 
-<sup>4</sup> e <sup>5</sup> ...[^art_40-6]
+<sup>4</sup> e <sup>5</sup> …[^art_40-6]
 
-[^art_40-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694; FF 1979 I 53). 
-[^art_40-2]: Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
-[^art_40-3]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
-[^art_40-4]: Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
-[^art_40-5]: Introdotto dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329). Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
-[^art_40-6]: Abrogati dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_40-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 ([RU **1982** 694](https://fedlex.data.admin.ch/eli/oc/1982/694_694_694); [FF **1979** I 53](https://fedlex.data.admin.ch/eli/fga/1979/1_53_57_53)).
+[^art_40-2]: Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
+[^art_40-3]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
+[^art_40-4]: Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
+[^art_40-5]: Introdotto dal n. I della LF del 4 ott. 1996 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)). Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
+[^art_40-6]: Abrogati dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
-#### Art. 40a[^art_40a-1] <a id="art-40a"></a>
+#### Art. 40*a*[^art_40a-1] <a id="art-40a"></a>
 
-[^art_40a-1]: Introdotto dal n. I della LF del 19 dic. 1980 (RU 1982 694; FF 1979 I 53). Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_40a-1]: Introdotto dal n. I della LF del 19 dic. 1980 ([RU **1982** 694](https://fedlex.data.admin.ch/eli/oc/1982/694_694_694); [FF **1979** I 53](https://fedlex.data.admin.ch/eli/fga/1979/1_53_57_53)). Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 ### IV. Commercio al minuto
 
@@ -626,11 +620,11 @@ I generi alimentari contenenti alcool sono imposti all’aliquota del prodotto a
 - b. la vendita a prezzi che non coprono i costi, in caso di cessazione dell’attività commerciale o per altri gravi motivi;
 - c. la consegna gratuita, a scopi pubblicitari, ad una cerchia indeterminata di persone, in occasione di fiere ed esposizioni ospitanti il commercio degli alimentari.
 
-[^art_41-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694; FF 1979 I 53). 
+[^art_41-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 ([RU **1982** 694](https://fedlex.data.admin.ch/eli/oc/1982/694_694_694); [FF **1979** I 53](https://fedlex.data.admin.ch/eli/fga/1979/1_53_57_53)).
 
 #### 2. Commercio al minuto entro i confini cantonali
 
-##### Art. 41a[^art_41a-1] <a id="art-41a"></a>
+##### Art. 41*a*[^art_41a-1] <a id="art-41a"></a>
 
 <sup>1</sup> Per l’esercizio del commercio al minuto entro i confini cantonali occorre una patente rilasciata dall’autorità cantonale.
 
@@ -644,24 +638,24 @@ I generi alimentari contenenti alcool sono imposti all’aliquota del prodotto a
 
 <sup>6</sup> Per il rilascio della patente i Cantoni riscuotono una tassa il cui importo è fissato secondo il genere e l’importanza dell’azienda.
 
-[^art_41a-1]: Introdotto dal n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694; FF 1979 I 53). 
-[^art_41a-2]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
+[^art_41a-1]: Introdotto dal n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 ([RU **1982** 694](https://fedlex.data.admin.ch/eli/oc/1982/694_694_694); [FF **1979** I 53](https://fedlex.data.admin.ch/eli/fga/1979/1_53_57_53)).
+[^art_41a-2]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 ##### Art. 42[^art_42-1] <a id="art-42"></a>
 
-[^art_42-1]: Abrogato dal n. I 1 della LF del 21 dic. 2007 sulla soppressione e la semplificazione delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265; FF 2007 309). Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694; FF 1979 I 53). 
+[^art_42-1]: Abrogato dal n. I 1 della LF del 21 dic. 2007 sulla soppressione e la semplificazione delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU **2008** 2265; FF **2007** 309). Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU **1982** 694; FF **1979** I 53).
 
 ### V. Prescrizioni di controllo
 
-#### Art. 42a[^art_42a-1] <a id="art-42a"></a>
+#### Art. 42*a*[^art_42a-1] <a id="art-42a"></a>
 
 Chiunque esercita il commercio di bevande distillate deve accordare agli agenti di controllo competenti libero accesso ai locali di vendita e ai magazzini, fornir loro ogni informazione necessaria, mostrare loro le riserve e permettere loro di ispezionare i libri di commercio e i documenti giustificativi.
 
-[^art_42a-1]: Introdotto dal n. I della LF del 19 dic. 1980 (RU 1982 694; FF 1979 I 53). Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
+[^art_42a-1]: Introdotto dal n. I della LF del 19 dic. 1980 ([RU **1982** 694](https://fedlex.data.admin.ch/eli/oc/1982/694_694_694); [FF **1979** I 53](https://fedlex.data.admin.ch/eli/fga/1979/1_53_57_53)). Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 ### VI. Limitazione della pubblicità
 
-#### Art. 42b[^art_42b-1] <a id="art-42b"></a>
+#### Art. 42*b*[^art_42b-1] <a id="art-42b"></a>
 
 <sup>1</sup> La pubblicità per le bevande distillate, con la parola, l’immagine o il suono, può contenere soltanto indicazioni o rappresentazioni che si riferiscono direttamente al prodotto e alle sue proprietà.
 
@@ -679,8 +673,8 @@ Chiunque esercita il commercio di bevande distillate deve accordare agli agenti 
 
 <sup>4</sup> È vietato organizzare concorsi che servono da pubblicità alle bevande distillate, ne presuppongono l’acquisto o ne prevedono la distribuzione a titolo di premi.
 
-[^art_42b-1]: Introdotto dal n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983, ad eccezione del cpv. 3 lett. b, c, d e g che avrà effetto dal 1° gen. 1985 (RU 1982 694; FF 1979 I 53). 
-[^art_42b-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
+[^art_42b-1]: Introdotto dal n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983, ad eccezione del cpv. 3 lett. b, c, d e g che avrà effetto dal 1° gen. 1985 ([RU **1982** 694](https://fedlex.data.admin.ch/eli/oc/1982/694_694_694); [FF **1979** I 53](https://fedlex.data.admin.ch/eli/fga/1979/1_53_57_53)).
+[^art_42b-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 ### VII. Coordinamento
 
@@ -688,21 +682,21 @@ Chiunque esercita il commercio di bevande distillate deve accordare agli agenti 
 
 L’AFD promuove il coordinamento fra i Cantoni nel disciplinamento del commercio al minuto.
 
-[^art_43-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694; FF 1979 I 53). 
+[^art_43-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 ([RU **1982** 694](https://fedlex.data.admin.ch/eli/oc/1982/694_694_694); [FF **1979** I 53](https://fedlex.data.admin.ch/eli/fga/1979/1_53_57_53)).
 
-## Capo quinto<sup>a</sup>: Altri provvedimenti per diminuire il consumo delle bevande distillate[^capo_quintoa-1] 
+## Capo quinto*a*: Altri provvedimenti per diminuire il consumo delle bevande distillate**[^capo_quintoa_altri_provvedimenti_per_dim-1]**
 
-[^capo_quintoa-1]: Introdotto dal n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 85; FF 1967 I 216). 
+[^capo_quintoa_altri_provvedimenti_per_dim-1]: Introdotto dal n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 ([RU **1968** 85](https://fedlex.data.admin.ch/eli/oc/1968/83_83_85); FF **1967** I 216).
 
-### Art. 43a[^art_43a-1] <a id="art-43a"></a>
+### Art. 43*a*[^art_43a-1] <a id="art-43a"></a>
 
-<sup>1</sup> Per diminuire il consumo di bevande distillate, la Confederazione sostiene, con sussidi, le organizzazioni e istituzioni, nazionali e inter-cantonali, che lottano mediante provvedimenti preventivi contro l’alcolismo. Detti sussidi possono essere concessi segnatamente per l’informazione e la ricerca.
+<sup>1</sup> Per diminuire il consumo di bevande distillate, la Confederazione sostiene, con sussidi, le organizzazioni e istituzioni, nazionali e intercantonali, che lottano mediante provvedimenti preventivi contro l’alcolismo. Detti sussidi possono essere concessi segnatamente per l’informazione e la ricerca.
 
 <sup>2</sup> I sussidi sono pagati dall’AFD; per tale scopo va registrata una somma globale adeguata nel suo bilancio di previsione. L’AFD può incaricare un organo competente di distribuire, parzialmente o totalmente, i sussidi.
 
 <sup>3</sup> È riservata l’assegnazione di sussidi cantonali, in virtù della decima dell’alcole, per combattere l’alcolismo.
 
-[^art_43a-1]: Introdotto dal n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 85; FF 1967 I 216). 
+[^art_43a-1]: Introdotto dal n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 ([RU **1968** 85](https://fedlex.data.admin.ch/eli/oc/1968/83_83_85); FF **1967** I 216).
 
 ## Capo sesto: Ripartizione dei proventi
 
@@ -718,7 +712,7 @@ L’AFD promuove il coordinamento fra i Cantoni nel disciplinamento del commerci
 
 <sup>3</sup> La ripartizione tra i Cantoni avviene sulla base della loro popolazione residente. Sono determinanti le cifre dell’ultimo rilevamento dell’Ufficio federale di statistica sulla popolazione residente media.
 
-[^art_44-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_44-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 #### 2. Impiego
 
@@ -730,11 +724,11 @@ L’AFD promuove il coordinamento fra i Cantoni nel disciplinamento del commerci
 
 <sup>3</sup> Il Consiglio federale sottopone ogni tre anni all’Assemblea federale un rapporto sull’impiego delle quote cantonali.
 
-[^art_45-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 (RU 1985 1965; FF 1981 III 677). 
+[^art_45-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 ([RU **1985** 1965](https://fedlex.data.admin.ch/eli/oc/1985/1965_1965_1965); [FF **1981** III 677](https://fedlex.data.admin.ch/eli/fga/1981/3_737_705_677)).
 
-## Capo sestoa: Pegno fiscale[^capo_sestoa_pegno_fiscale86-1]
+## Capo sesto*a*: Pegno fiscale**[^capo_sestoa_pegno_fiscale-1]**
 
-[^capo_sestoa_pegno_fiscale86-1]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^capo_sestoa_pegno_fiscale-1]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 ### I. Diritto di pegno fiscale
 
@@ -747,7 +741,7 @@ L’AFD promuove il coordinamento fra i Cantoni nel disciplinamento del commerci
 
 <sup>2</sup> Il diritto di pegno fiscale si applica anche ai prodotti assoggettati all’imposta secondo la presente legge per i quali non è ancora sorto il credito fiscale; esso ha la precedenza su tutti gli altri diritti reali sulla cosa.
 
-[^art_46-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_46-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 ### II. Sequestro
 
@@ -762,7 +756,7 @@ L’AFD promuove il coordinamento fra i Cantoni nel disciplinamento del commerci
 
 <sup>3</sup> Può liberare la merce sequestrata e consegnarla all’avente diritto contro la prestazione di una garanzia.
 
-[^art_47-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_47-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 ### III. Realizzazione del pegno fiscale
 
@@ -787,11 +781,11 @@ L’AFD promuove il coordinamento fra i Cantoni nel disciplinamento del commerci
 - a. le ulteriori condizioni alle quali l’AFD può realizzare il pegno a trattative private;
 - b. i casi nei quali l’AFD può rinunciare alla realizzazione del pegno.
 
-[^art_48-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_48-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
-## Capo settimo:[^capo_settimo_90_rimedi_giuridici-1] Rimedi giuridici
+## Capo settimo:**[^capo_settimo_rimedi_giuridici-1]** Rimedi giuridici
 
-[^capo_settimo_90_rimedi_giuridici-1]: Originario avanti art. 47. Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^capo_settimo_rimedi_giuridici-1]: Originario avanti art. 47. Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 ### I. Decisioni della Direzione generale delle dogane
 
@@ -813,20 +807,22 @@ L’AFD promuove il coordinamento fra i Cantoni nel disciplinamento del commerci
 
 ##### Art. 50 <a id="art-50"></a>
 
-Le decisioni emanate in virtù dell’articolo 42b possono essere impugnate entro 30 giorni, senza previo reclamo, dinanzi al Tribunale amministrativo federale.
+Le decisioni emanate in virtù dell’articolo 42*b* possono essere impugnate entro 30 giorni, senza previo reclamo, dinanzi al Tribunale amministrativo federale.
 
 ### II. Decisioni degli uffici doganali o delle direzioni di circondario
 
 #### Art. 51 <a id="art-51"></a>
 
-<sup>1</sup> I rimedi giuridici per le decisioni degli uffici doganali nell’ambito della procedura d’imposizione doganale sono rette dalla legge del 18 marzo 200591 sulle dogane.
+<sup>1</sup> I rimedi giuridici per le decisioni degli uffici doganali nell’ambito della procedura d’imposizione doganale sono rette dalla legge del 18 marzo 2005[^art_51-1] sulle dogane.
 
 <sup>2</sup> Le altre decisioni emanate dagli uffici doganali o dalle direzioni di circondario in virtù della presente legge possono essere impugnate entro 30 giorni presentando ricorso alla Direzione generale delle dogane.
 
-## Capo ottavo:[^capo_ottavo_92_disposizioni_penali93-1] Disposizioni penali[^capo_ottavo_92_disposizioni_penali93-2]
+[^art_51-1]: [RS **631.0**](https://fedlex.data.admin.ch/eli/cc/2007/249)
 
-[^capo_ottavo_92_disposizioni_penali93-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459). 
-[^capo_ottavo_92_disposizioni_penali93-2]: Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).  
+## Capo ottavo:**[^capo_ottavo_disposizioni_penali-1]** Disposizioni penali**[^capo_ottavo_disposizioni_penali-2]**
+
+[^capo_ottavo_disposizioni_penali-1]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale ([RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)), nel testo della LF del 13. dic. 2002 ([RU **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549)).
+[^capo_ottavo_disposizioni_penali-2]: Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 ([RU **1974** 1857](https://fedlex.data.admin.ch/eli/oc/1974/1857_1857_1857); [FF **1971** I 727](https://fedlex.data.admin.ch/eli/fga/1971/1_993_1017_727)).
 
 ### A. Infrazioni
 
@@ -836,19 +832,19 @@ Le decisioni emanate in virtù dell’articolo 42b possono essere impugnate entr
 
 ###### Art. 52[^art_52-1] <a id="art-52"></a>
 
-<sup>1</sup> Chiunque, senza averne il diritto,
+<sup>1</sup> È punito con la multa fino al quintuplo della perdita fiscale, in quanto non si applichi l’articolo 14 della legge federale del 22 marzo 1974[^art_52-2] sul diritto penale amministrativo (DPA), chiunque:
 
-- a. fabbrica, rettifica, importa o immette in commercio bevande distillate,
-- b. utilizza bevande distillate o prodotti di queste per usi contrari alle prescrizioni,
-- c. si procura illecitamente una concessione, una licenza, un permesso o un’autorizzazione di distillare,
-- d. viola in altro modo le prerogative della Confederazione è punito, in quanto non si applichi l’articolo 14 della legge federale del 22 marzo 1974[^art_52-2] sul diritto penale amministrativo, con la detenzione fino a sei mesi o con una multa fino a 20 000 franchi o fino al quintuplo della perdita fiscale subita, se tale quintuplo supera 20 000 franchi.
+- a. senza averne il diritto, fabbrica o rettifica bevande distillate;
+- b. utilizza bevande distillate o prodotti di queste per usi contrari alle prescrizioni;
+- c. si procura illecitamente una concessione, una licenza, un permesso di distillare o un’altra autorizzazione; o
+- d. viola in altro modo le prerogative della Confederazione secondo la presente legge.
 
-<sup>2</sup> Se l’infrazione è commessa per mestiere o per abitudine, il massimo della multa è aumentato della metà. Con la multa, può essere cumulata la detenzione.
+<sup>2</sup> Se l’infrazione è commessa per mestiere o per abitudine, il massimo della multa è aumentato della metà. Può inoltre essere pronunciata una pena detentiva fino a un anno.
 
-<sup>3</sup> Se il colpevole ha agito per negligenza, la pena è della multa fino a 10 000 franchi o fino al triplo della perdita fiscale subita se tale triplo supera i 10 000 franchi.
+<sup>3</sup> Se l’autore ha agito per negligenza, la pena è della multa fino al triplo della perdita fiscale
 
-[^art_52-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
-[^art_52-2]: RS 313.0 
+[^art_52-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2019 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149), [**2018** 3501](https://fedlex.data.admin.ch/eli/oc/2018/568); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
+[^art_52-2]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
 
 ##### 2. Messa in pericolo
 
@@ -862,7 +858,7 @@ Le decisioni emanate in virtù dell’articolo 42b possono essere impugnate entr
 
 <sup>2</sup> Se l’autore ha agito per negligenza, la pena è della multa.
 
-[^art_53-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_53-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 #### II. Sottrazione e messa in pericolo dell’imposta
 
@@ -880,14 +876,14 @@ Le decisioni emanate in virtù dell’articolo 42b possono essere impugnate entr
 
 <sup>6</sup> I capoversi 1–5 si applicano soltanto in quanto non si applichi l’articolo 14 DPA[^art_54-2].
 
-[^art_54-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
-[^art_54-2]: RS 313.0 
+[^art_54-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
+[^art_54-2]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
 
 #### III. …
 
 ##### Art. 55[^art_55-1] <a id="art-55"></a>
 
-[^art_55-1]: Abrogato dal n. 13 dell’all. alla L del 5 ott. 1990 sui sussidi, con effetto dal 1° apr. 1991 (RU 1991 857; FF 1987 I 297). 
+[^art_55-1]: Abrogato dal n. 13 dell’all. alla L del 5 ott. 1990 sui sussidi, con effetto dal 1° apr. 1991 ([RU **1991** 857](https://fedlex.data.admin.ch/eli/oc/1991/857_857_857); [FF **1987** I 297](https://fedlex.data.admin.ch/eli/fga/1987/1_369_369_297)).
 
 #### IV. Ricettazione
 
@@ -898,7 +894,7 @@ Chiunque acquista, riceve in dono, in pegno o comunque in consegna, occulta, aiu
 - a. sono state illecitamente fabbricate o rettificate; o
 - b. l’imposta cui sottostanno è stata sottratta.
 
-[^art_56-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_56-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 #### V. Inosservanza delle prescrizioni concernenti il commercio e la pubblicità
 
@@ -915,9 +911,9 @@ Chiunque acquista, riceve in dono, in pegno o comunque in consegna, occulta, aiu
 
 <sup>4</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 20 000 franchi.
 
-<sup>5</sup> L’emanazione di disposizioni penali per infrazioni ai disposti dell’articolo 41a capoversi 1 e 2, come anche il procedimento e il giudizio per siffatte infrazioni e per le violazioni, nel commercio al minuto cantonale, dei divieti di commercio previsti dall’articolo 41 incombono ai Cantoni.
+<sup>5</sup> L’emanazione di disposizioni penali per infrazioni ai disposti dell’articolo 41*a* capoversi 1 e 2, come anche il procedimento e il giudizio per siffatte infrazioni e per le violazioni, nel commercio al minuto cantonale, dei divieti di commercio previsti dall’articolo 41 incombono ai Cantoni.
 
-[^art_57-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_57-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 #### VI. Altre infrazioni
 
@@ -927,16 +923,16 @@ Chiunque acquista, riceve in dono, in pegno o comunque in consegna, occulta, aiu
 
 <sup>2</sup> È riservato il rinvio a giudizio in virtù degli articoli 285 o 286 del Codice penale svizzero[^art_58-2].
 
-[^art_58-1]: Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727). 
-[^art_58-2]: RS 311.0 
+[^art_58-1]: Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 ([RU **1974** 1857](https://fedlex.data.admin.ch/eli/oc/1974/1857_1857_1857); [FF **1971** I 727](https://fedlex.data.admin.ch/eli/fga/1971/1_993_1017_727)).
+[^art_58-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 #### VII. Distrazione del pegno fiscale
 
-##### Art. 58a[^art_58a-1] <a id="art-58a"></a>
+##### Art. 58*a*[^art_58a-1] <a id="art-58a"></a>
 
 È punito con la multa fino a 100 000 franchi chiunque, lasciato in possesso di bevande spiritose o di etanolo sequestrati dall’AFD a titolo di pegno fiscale, li distrugge o ne dispone senza il consenso dell’autorità. Se l’autore ha agito per negligenza, la pena è della multa fino a 30 000 franchi.
 
-[^art_58a-1]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_58a-1]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 ### B. Rapporto con la legge federale sul diritto penale amministrativo
 
@@ -944,29 +940,29 @@ Chiunque acquista, riceve in dono, in pegno o comunque in consegna, occulta, aiu
 
 ##### Art. 59[^art_59-1] <a id="art-59"></a>
 
-<sup>1</sup> La DPA[^art_59-2] è applicabile in quanto gli articoli 59a–63 non vi deroghino.
+<sup>1</sup> La DPA[^art_59-2] è applicabile in quanto gli articoli 59*a*–63 non vi deroghino.
 
 <sup>2</sup> Riservato l’articolo 57 capoverso 5, l’AFD è l’autorità amministrativa incaricata del perseguimento e del giudizio.
 
-[^art_59-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
-[^art_59-2]: RS 313.0 
+[^art_59-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
+[^art_59-2]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
 
 #### II. Infrazioni commesse nell’azienda
 
-##### Art. 59a[^art_59a-1] <a id="art-59a"></a>
+##### Art. 59*a*[^art_59a-1] <a id="art-59a"></a>
 
 Se la multa applicabile non supera i 50 000 franchi e se le persone punibili secondo l’articolo 6 DPA[^art_59a-2] non possono essere determinate o possono esserlo soltanto con provvedimenti d’inchiesta sproporzionati, l’AFD può prescindere dal procedere contro dette persone e, in loro vece, condannare l’azienda al pagamento della multa.
 
-[^art_59a-1]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
-[^art_59a-2]: RS 313.0 
+[^art_59a-1]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
+[^art_59a-2]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
 
 #### III. Concorso di infrazioni
 
-##### Art. 59b[^art_59b-1] <a id="art-59b"></a>
+##### Art. 59*b*[^art_59b-1] <a id="art-59b"></a>
 
 Se un atto costituisce contemporaneamente un’infrazione secondo la presente legge o secondo un’altra legge e tali infrazioni sono tutte perseguite e giudicate dall’AFD, si applica la pena prevista per l’infrazione più grave; tale pena può essere adeguatamente aumentata.
 
-[^art_59b-1]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_59b-1]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 #### IV. Prescrizione dell’azione penale
 
@@ -974,12 +970,12 @@ Se un atto costituisce contemporaneamente un’infrazione secondo la presente le
 
 La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2 DPA[^art_60-2] è parimente applicabile alle infrazioni previste negli articoli 52, 53 e 56.
 
-[^art_60-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
-[^art_60-2]: RS 313.0 
+[^art_60-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
+[^art_60-2]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
 
 ##### Art. 61[^art_61-1] <a id="art-61"></a>
 
-[^art_61-1]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 
+[^art_61-1]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 ### C. Perdita fiscale; esclusione dal diritto ai contributi
 
@@ -991,10 +987,10 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 <sup>3</sup> Chiunque ha ottenuto o tentato di ottenere indebitamente, per sé o per altri, un contributo (sussidio) previsto nella legislazione sull’alcool oppure qualsiasi altro vantaggio può, così come l’azienda che rappresenta, essere privato del diritto ai contributi per una durata massima di tre anni.[^art_62-4]
 
-[^art_62-1]: Nuovo testo giusta il n 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727). 
-[^art_62-2]: RS 313.0 
-[^art_62-3]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
-[^art_62-4]: Nuovo testo giusta il n. 13 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RU 1991 857; FF 1987 I 297). 
+[^art_62-1]: Nuovo testo giusta il n 11 dell’all. al DPA, in vigore dal 1° gen. 1975 ([RU **1974** 1857](https://fedlex.data.admin.ch/eli/oc/1974/1857_1857_1857); [FF **1971** I 727](https://fedlex.data.admin.ch/eli/fga/1971/1_993_1017_727)).
+[^art_62-2]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
+[^art_62-3]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
+[^art_62-4]: Nuovo testo giusta il n. 13 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 ([RU **1991** 857](https://fedlex.data.admin.ch/eli/oc/1991/857_857_857); [FF **1987** I 297](https://fedlex.data.admin.ch/eli/fga/1987/1_369_369_297)).
 
 ### D. Risarcimento
 
@@ -1002,11 +998,11 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 È tenuto a un equo risarcimento, indipendentemente dal procedimento penale, chiunque procura all’AFD un danno patrimoniale con un’infrazione, pur senza essersi sottratto al pagamento di una tassa dovuta, né aver causato una perdita fiscale o aver ottenuto un contributo indebito. L’ammontare del risarcimento è stabilito dall’AFD.
 
-[^art_63-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_63-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 #### Art. 64[^art_64-1] <a id="art-64"></a>
 
-[^art_64-1]: Abrogato dal n. 11 dell’all. al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727). 
+[^art_64-1]: Abrogato dal n. 11 dell’all. al DPA, con effetto dal 1° gen. 1975 ([RU **1974** 1857](https://fedlex.data.admin.ch/eli/oc/1974/1857_1857_1857); [FF **1971** I 727](https://fedlex.data.admin.ch/eli/fga/1971/1_993_1017_727)).
 
 ## Capo nono: Esazione
 
@@ -1018,7 +1014,7 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 <sup>2</sup> …[^art_65-1]
 
-[^art_65-1]: Abrogato dal n. 11 dell’all. al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727). 
+[^art_65-1]: Abrogato dal n. 11 dell’all. al DPA, con effetto dal 1° gen. 1975 ([RU **1974** 1857](https://fedlex.data.admin.ch/eli/oc/1974/1857_1857_1857); [FF **1971** I 727](https://fedlex.data.admin.ch/eli/fga/1971/1_993_1017_727)).
 
 ### II. Esecuzione per debiti
 
@@ -1028,7 +1024,10 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 <sup>2</sup> Divenuti che siano esecutivi, i provvedimenti e le decisioni delle autorità amministrative accertanti dei crediti sono equiparati alle sentenze esecutive giudiziarie, nel senso dell’articolo 80 della legge federale dell’11 aprile 1889[^art_66-1] sulla esecuzione e sul fallimento (LEF).
 
-[^art_66-1]: RS 281.1 
+<sup>3</sup> …[^art_66-2]
+
+[^art_66-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_66-2]: Abrogato dal n. 11 dell’all. al DPA, con effetto dal 1° gen. 1975 ([RU **1974** 1857](https://fedlex.data.admin.ch/eli/oc/1974/1857_1857_1857); [FF **1971** I 727](https://fedlex.data.admin.ch/eli/fga/1971/1_993_1017_727)).
 
 ### III. Ordine di prestare garanzia
 
@@ -1037,9 +1036,10 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 <sup>1</sup> LʼAFD può esigere garanzie per le imposte e altri crediti pecuniari, anche se non sono né accertati con decisione passata in giudicato né scaduti, quando:
 
 - a. i crediti non sono garantiti mediante un pegno fiscale sufficiente e realizzabile; e
-- b. il pagamento appare in pericolo, segnatamente quando il debitore:
-- 1. prende disposizioni per abbandonare il suo domicilio, la sua sede sociale o il suo stabilimento d’impresa in Svizzera o per farsi cancellare dal registro di commercio svizzero, o
-- 2. è in ritardo con il pagamento.
+  il pagamento appare in pericolo, segnatamente quando il debitore:
+  - 1. prende disposizioni per abbandonare il suo domicilio, la sua sede sociale o il suo stabilimento d’impresa in Svizzera o per farsi cancellare dal registro di commercio svizzero, o
+  - 2. è in ritardo con il pagamento.
+- b.
 
 <sup>2</sup> La garanzia può essere prestata sotto forma di deposito di contanti, di titoli, di una garanzia bancaria o di una fideiussione solidale.
 
@@ -1049,14 +1049,14 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 <sup>5</sup> Il ricorso contro l’ordine di prestare garanzia non ha effetto sospensivo.
 
-[^art_67-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
-[^art_67-2]: RS 281.1 
+[^art_67-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
+[^art_67-2]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ### IV. …
 
 #### Art. 68[^art_68-1] <a id="art-68"></a>
 
-[^art_68-1]: Abrogato dal n. 11 dell’all. al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727). 
+[^art_68-1]: Abrogato dal n. 11 dell’all. al DPA, con effetto dal 1° gen. 1975 ([RU **1974** 1857](https://fedlex.data.admin.ch/eli/oc/1974/1857_1857_1857); [FF **1971** I 727](https://fedlex.data.admin.ch/eli/fga/1971/1_993_1017_727)).
 
 ### V. Restituzione, riscossione posticipata; proroga e condono
 
@@ -1074,8 +1074,8 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 <sup>6</sup> La tassa è condonata o rimborsata al contribuente se la merce viene distrutta sotto il controllo dell’AFD, entro cinque anni a partire dal momento in cui è sorto l’onere fiscale.[^art_69-2]
 
-[^art_69-1]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
-[^art_69-2]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
+[^art_69-1]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
+[^art_69-2]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 ## Capo decimo: Organizzazione
 
@@ -1083,7 +1083,7 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 #### 1. Consiglio federale e Dipartimento delle finanze[^1_consiglio_federale_e_dipartimento_dell-1]
 
-[^1_consiglio_federale_e_dipartimento_dell-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
+[^1_consiglio_federale_e_dipartimento_dell-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 ##### Art. 70 <a id="art-70"></a>
 
@@ -1091,7 +1091,7 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 <sup>2</sup> A questo scopo, il Dipartimento federale delle finanze sottopone al Consiglio federale delle proposte ed esegue le risoluzioni prese.[^art_70-1] Esso invigila la gestione dell’AFD e prende i provvedimenti e le decisioni che gli sono riservati dalla presente legge.
 
-[^art_70-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
+[^art_70-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 #### 2. RFA
 
@@ -1113,12 +1113,12 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 <sup>7</sup> …[^art_71-6]
 
-[^art_71-1]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
-[^art_71-2]: [CS 1 453; RU 1958 1489 art. 27 lett. c, 1997 2465 all. n. 4, 2000 411 n. II 1853, 2001 2197 art. 2 3292 art. 2. RU 2008 3437 n. I 1]. Vedi ora la L del 24 mar. 2000 sul personale federale (RS 172.220.1). 
-[^art_71-3]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
-[^art_71-4]: Nuovo testo giusta il n. II 8 dell’all. alla L sul Parlamento del 13 dic. 2002, in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).  
-[^art_71-5]: Abrogato dal n. III cpv. 2 lett. a della LF del 21 dic. 1966 che modifica quella sul servizio delle poste, con effetto dal 1° nov. 1967 (RU 1967 1527; FF 1966 I 811). 
-[^art_71-6]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 
+[^art_71-1]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
+[^art_71-2]: [CS **1** 453; [RU **1958** 1489](https://fedlex.data.admin.ch/eli/oc/1958/1413_1483_1489)art. 27 lett. c, [**1997** 2465](https://fedlex.data.admin.ch/eli/oc/1997/2465_2465_2465)all. n. 4, [**2000** 411](https://fedlex.data.admin.ch/eli/oc/2000/90)n. II [1853](https://fedlex.data.admin.ch/eli/oc/2000/284), [**2001** 2197](https://fedlex.data.admin.ch/eli/oc/2001/318)art. 2 [3292](https://fedlex.data.admin.ch/eli/oc/2001/489)art. 2. [RU **2008** 3437](https://fedlex.data.admin.ch/eli/oc/2008/447)n. I 1]. Vedi ora la L del 24 mar. 2000 sul personale federale ([RS **172.220.1**](https://fedlex.data.admin.ch/eli/cc/2001/123)).
+[^art_71-3]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
+[^art_71-4]: Nuovo testo giusta il n. II 8 dell’all. alla L sul Parlamento del 13 dic. 2002, in vigore dal 1° dic. 2003 ([RU **2003** 3543](https://fedlex.data.admin.ch/eli/oc/2003/510); [FF **2001** 3097](https://fedlex.data.admin.ch/eli/fga/2001/639)4867).
+[^art_71-5]: Abrogato dal n. III cpv. 2 lett. a della LF del 21 dic. 1966 che modifica quella sul servizio delle poste, con effetto dal 1° nov. 1967 ([RU **1967** 1527](https://fedlex.data.admin.ch/eli/oc/1967/1485_1533_1527); [FF **1966** I 811](https://fedlex.data.admin.ch/eli/fga/1966/1_1047_1071_811)).
+[^art_71-6]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
 #### 3. Registro dellʼetanolo
 
@@ -1126,24 +1126,24 @@ La prescrizione dell’azione penale conformemente all’articolo 11 capoverso 2
 
 L’AFD tiene un registro pubblico dei titolari di un’autorizzazione ai sensi degli articoli 32 e 34.
 
-[^art_72-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_72-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 #### 4. Coadiuvazione di altre autorità
 
 ##### Art. 73 <a id="art-73"></a>
 
-<sup>1</sup> Il Consiglio federale può delegare l’esercizio di certe funzioni ad altri servizi dell’Amministrazione federale, nonché alle autorità cantonali e comunali. Esso stabilisce il contributo alle spese che deve essere versato dall’AFD. …[^art_73-1]. [^art_73-2]
+<sup>1</sup> Il Consiglio federale può delegare l’esercizio di certe funzioni ad altri servizi dell’Amministrazione federale, nonché alle autorità cantonali e comunali. Esso stabilisce il contributo alle spese che deve essere versato dall’AFD. …[^art_73-1].[^art_73-2]
 
 <sup>2</sup> Inoltre, gli uffici della Confederazione, dei Cantoni, dei distretti o circoli e dei Comuni, devono, nel limite delle loro attribuzioni, coadiuvare l’AFD. In particolare, essi devono denunciarle le contravvenzioni di cui avessero ufficialmente conoscenza e aiutarla ad accertare i fatti e a perseguire i colpevoli.
 
-[^art_73-1]: Per. abrogato dal n. II 13 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). 
-[^art_73-2]: Nuovo testo giusta il n. I della LF del 19 dic. 1969, in vigore dal 1° apr. 1970 (RU 1970 529; FF 1969 I 711). 
+[^art_73-1]: Per. abrogato dal n. II 13 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
+[^art_73-2]: Nuovo testo giusta il n. I della LF del 19 dic. 1969, in vigore dal 1° apr. 1970 ([RU **1970** 529](https://fedlex.data.admin.ch/eli/oc/1970/529_529_529); [FF **1969** I 711](https://fedlex.data.admin.ch/eli/fga/1969/1___711)).
 
-### II. ...
+### II. …
 
 #### Art. 74[^art_74-1] <a id="art-74"></a>
 
-[^art_74-1]: Abrogato dal n. II 4 della LF del 24 giu. 1977, con effetto dal 1° mag. 1978 (9a revisione dell’AVS) (RU 1978 391; FF 1976 III 1). 
+[^art_74-1]: Abrogato dal n. II 4 della LF del 24 giu. 1977, con effetto dal 1° mag. 1978 (9<sup>a</sup> revisione dell’AVS) ([RU **1978** 391](https://fedlex.data.admin.ch/eli/oc/1978/391_391_391); [FF **1976** III 1](https://fedlex.data.admin.ch/eli/fga/1976/3_1_1_1)).
 
 ### III. Segreto d’ufficio
 
@@ -1165,32 +1165,32 @@ I funzionari e impiegati federali nonché tutte le altre persone incaricate dell
 
 <sup>4</sup> Al momento dell’entrata in vigore della presente legge, le riserve disponibili della RFA, il cui ammontare sarà fissato mediante decreto federale, dovranno essere ripartite fra i Cantoni in conformità dell’articolo 22 della legge federale del 29 giugno 1900[^art_76-4] sulle bevande spiritose. La somma restante servirà come fondo d’esercizio della RFA.
 
-[^art_76-1]: Disp. trans. priva d’oggetto. 
-[^art_76-2]: [RU 10 60. RU 18 291 art. 31] 
-[^art_76-3]: Disp. trans. priva d’oggetto. 
-[^art_76-4]: [RU 18 291, 23 632. RS 680 art. 77] 
+[^art_76-1]: Disp. trans. priva d’oggetto.
+[^art_76-2]: [RU **10** 60. RU **18** 291 art. 31]
+[^art_76-3]: Disp. trans. priva d’oggetto.
+[^art_76-4]: [RU **18** 291, **23** 632. [RS **680**](https://fedlex.data.admin.ch/eli/cc/48/425_437_457)art. 77]
 
-#### Ia. Disposizioni transitorie della
+### I*a*. Disposizioni transitorie della revisione del 4 ottobre 1996
 
-##### Art. 76a[^art_76a-1] <a id="art-76a"></a>
+#### Art. 76*a*[^art_76a-1] <a id="art-76a"></a>
 
 <sup>1</sup> Fino all’entrata in vigore di un’aliquota d’imposta unica applicabile alle bevande distillate prodotte nel Paese, il Consiglio federale può fissare per l’acquavite di frutta a granelli un’aliquota d’imposta superiore a quella per l’acquavite di specialità.
 
 <sup>2</sup> Fino all’entrata in vigore di un’aliquota d’imposta unica applicabile alle bevande distillate indigene ed estere, il Consiglio federale può fissare per l’alcool venduto dalla RFA e destinato all’uso come bevanda o alla fabbricazione di generi voluttuari, un’aliquota d’imposta superiore a quella per l’acquavite di specialità.
 
-[^art_76a-1]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329). 
+[^art_76a-1]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 ([RU **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [FF **1996** I 329](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
-#### Ib. Disposizioni transitorie della modifica del 30 settembre 2016
+### I*b.* Disposizioni transitorie della modifica del 30 settembre 2016
 
-#### 1. ...
+#### 1. …
 
-##### Art. 76b[^art_76b-1] <a id="art-76b"></a>
+##### Art. 76*b*[^art_76b-1] <a id="art-76b"></a>
 
-[^art_76b-1]: Entra in vigore in un secondo tempo. 
+[^art_76b-1]: Entra in vigore in un secondo tempo.
 
 #### 2. Privatizzazione del centro di profitto Alcosuisse della RFA
 
-##### Art. 76c[^art_76c-1] <a id="art-76c"></a>
+##### Art. 76*c*[^art_76c-1] <a id="art-76c"></a>
 
 <sup>1</sup> Il Consiglio federale trasferisce in «alcosuisse SA» le parti della RFA aggregate al centro di profitto e vende la partecipazione della RFA in «alcosuisse SA» al più tardi 18 mesi dopo il trasferimento.
 
@@ -1199,23 +1199,23 @@ I funzionari e impiegati federali nonché tutte le altre persone incaricate dell
 - a. determina il momento del trasferimento;
 - b. designa i fondi e i diritti reali limitati nonché le convenzioni obbligatorie, altri diritti, obblighi e valori che nell’ambito del trasferimento di cui al capoverso 1 sono apportati in «alcosuisse SA» conformemente ai principi di valutazione riconosciuti;
 - c. decide in merito al bilancio di trasferimento di «alcosuisse SA»;
-- d. approva, con l’entrata in vigore dell’articolo 76b, la chiusura dei conti e l’ultimo rapporto di gestione della RFA, disciplina il trasferimento alla Confederazione dei rimanenti diritti e obblighi e dei relativi contratti e adegua il consuntivo della Confederazione;
+- d. approva, con l’entrata in vigore dell’articolo 76*b*, la chiusura dei conti e l’ultimo rapporto di gestione della RFA, disciplina il trasferimento alla Confederazione dei rimanenti diritti e obblighi e dei relativi contratti e adegua il consuntivo della Confederazione;
 - e. può trasferire direttamente a terzi i valori patrimoniali che non sono trasferiti in «alcosuisse SA».
 
 <sup>3</sup> Le disposizioni della legge del 3 ottobre 2003[^art_76c-2] sulla fusione non si applicano al trasferimento di cui al capoverso 1. I rapporti di diritto privato interessati dal trasferimento non sono modificati.
 
-<sup>4</sup> I negozi giuridici secondo i capoversi 1 e 2 lettera e nonché secondo l’articolo 76b capoverso 2 sono esentati da qualsiasi imposta diretta e indiretta della Confederazione, dei Cantoni e dei Comuni.
+<sup>4</sup> I negozi giuridici secondo i capoversi 1 e 2 lettera e nonché secondo l’articolo 76*b* capoverso 2 sono esentati da qualsiasi imposta diretta e indiretta della Confederazione, dei Cantoni e dei Comuni.
 
 <sup>5</sup> Le iscrizioni nel registro fondiario, nel registro di commercio e in altri registri pubblici in relazione all’attuazione del progetto di riorganizzazione secondo i capoversi 1 e 2 sono esenti da imposte ed emolumenti.
 
 <sup>6</sup> La RFA può costituire accantonamenti adeguati in vista delle uscite future legate alla cessazione di attività e allo smantellamento di elementi non venduti degli attivi.
 
-[^art_76c-1]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2017 (RU 2017 777; FF 2016 3217). 
-[^art_76c-2]: RS 221.301
+[^art_76c-1]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2017 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
+[^art_76c-2]: [RS **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
 
 #### 3. Trasformazione dei rapporti di lavoro di diritto pubblico in rapporti di lavoro di dritto privato
 
-##### Art. 76d[^art_76d-1] <a id="art-76d"></a>
+##### Art. 76*d*[^art_76d-1] <a id="art-76d"></a>
 
 <sup>1</sup> I rapporti di lavoro di diritto pubblico del personale del centro di profitto sono trasferiti in «alcosuisse SA» il giorno in cui l’azienda è rilevata, se in tale momento non risultano disdetti. Sono trasformati in rapporti di lavoro di diritto privato e sottostanno alle disposizioni sul personale applicabili al nuovo datore di lavoro.
 
@@ -1227,26 +1227,26 @@ I funzionari e impiegati federali nonché tutte le altre persone incaricate dell
 
 <sup>5</sup> Gli impiegati il cui rapporto di lavoro è trasferito secondo i capoversi 1 e 4 non hanno diritto al mantenimento della funzione attuale e della classificazione organizzativa. Il loro nuovo contratto di lavoro non può prevedere un periodo di prova.
 
-[^art_76d-1]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2017 (RU 2017 777; FF 2016 3217). 
-[^art_76d-2]: RS 172.220.1
+[^art_76d-1]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2017 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
+[^art_76d-2]: [RS **172.220.1**](https://fedlex.data.admin.ch/eli/cc/2001/123)
 
 #### 4. Beneficiari di rendite del centro di profitto Alcosuisse della RFA
 
-##### Art. 76e[^art_76e-1] <a id="art-76e"></a>
+##### Art. 76*e*[^art_76e-1] <a id="art-76e"></a>
 
 Il Consiglio federale ha la facoltà di finanziare mediante il patrimonio della RFA gli obblighi del datore di lavoro nei confronti dei beneficiari di rendite del centro di profitto che hanno diritto a prestazioni della cassa di previdenza della Confederazione, se l’istituto di previdenza di «alcosuisse SA» non riprende i beneficiari di rendite o se la loro permanenza nella cassa di previdenza della Confederazione è nell’interesse finanziario della Confederazione.
 
-[^art_76e-1]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2017 (RU 2017 777; FF 2016 3217). 
+[^art_76e-1]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2017 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 ### II. Adeguamento delle licenze per utilizzare etanolo esente dall’onere fiscale secondo il diritto anteriore
 
-#### Art. 76f[^art_76f-1] <a id="art-76f"></a>
+#### Art. 76*f*[^art_76f-1] <a id="art-76f"></a>
 
 <sup>1</sup> I titolari di una licenza per utilizzare etanolo esente dall’onere fiscale secondo il diritto anteriore devono richiedere all’AFD una nuova autorizzazione d’impiego al più tardi tre mesi dopo l’entrata in vigore della modifica del 30 settembre 2016.
 
 <sup>2</sup> Al momento del rilascio dell’autorizzazione d’impiego i titolari sono iscritti nel registro dell’etanolo di cui all’articolo 72.
 
-[^art_76f-1]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_76f-1]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 ### III. Diritto applicabile ai procedimenti in corso
 
@@ -1256,14 +1256,16 @@ Il Consiglio federale ha la facoltà di finanziare mediante il patrimonio della 
 
 <sup>2</sup> Alle altre procedure di ricorso si applica il nuovo diritto.
 
-[^art_77-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217). 
+[^art_77-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
-### IV. Entrata in vigore ed
+### IV. Entrata in vigore ed esecuzione[^iv_entrata_in_vigore_ed_esecuzione-1]
+
+[^iv_entrata_in_vigore_ed_esecuzione-1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 ([RU **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [FF **2016** 3217](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 #### Art. 78 <a id="art-78"></a>
 
 Il Consiglio federale fissa il giorno dell’entrata in vigore della presente legge. Esso emana le disposizioni esecutive necessarie.
 
-Data dell’entrata in vigore: 1° gennaio 1933153
+Data dell’entrata in vigore: 1° gennaio 1933[^art_78-1]
 
-<sup>153</sup> Art. 160 del RE del 19 dic. 1932 [CS 6 892] 
+[^art_78-1]: Art. 160 del RE del 19 dic. 1932 [CS **6** 892]
