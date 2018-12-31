@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -20,4 +20,3 @@
 | [831.143.32](831.143.32%20Ordinanza%20del%20DFF%20sull%27Ufficio%20centrale%20di%20compensazione%20%28Ordinanza%20UCC%29.md) | Ordinanza del DFF del 3 dicembre 2008 sull'Ufficio centrale di compensazione (Ordinanza UCC) |  | 2009-01-01 | 2017-04-01 ([RU 2017 1653](https://fedlex.data.admin.ch/eli/oc/2017/169)) |
 | [831.143.41](831.143.41%20Ordinanza%20del%20DFI%20sulle%20aliquote%20massime%20dei%20contributi%20alle%20spese%20di%20amministrazione%20nell%27AVS.md) | Ordinanza del DFI del 19 ottobre 2011 sulle aliquote massime dei contributi alle spese di amministrazione nell'AVS |  | 2012-01-01 | 2012-01-01 ([RU 2011 4765](https://fedlex.data.admin.ch/eli/oc/2011/675)) |
 | [831.143.42](831.143.42%20Ordinanza%20del%20DFI%20sui%20sussidi%20per%20le%20spese%20di%20amministrazione%20destinati%20alle%20casse%20cantonali%E2%80%A6.md) | Ordinanza del DFI del 21 ottobre 2009 sui sussidi per le spese di amministrazione destinati alle casse cantonali di compensazione dell'AVS |  | 2010-01-01 | 2010-01-01 ([RU 2009 5335](https://fedlex.data.admin.ch/eli/oc/2009/637)) |
-| [831.192.1](831.192.1%20Ordinanza%20concernente%20l%27amministrazione%20dei%20fondi%20di%20compensazione%20dell%27assicurazione%E2%80%A6.md) | Ordinanza del 2 dicembre 1996 concernente l'amministrazione dei fondi di compensazione dell'assicurazione per la vecchiaia e per i superstiti, dell'assicurazione per l'invalidità e dell'ordinamento delle indennità per perdita di guadagno (Ordinanza concernente l'amministrazione dei fondi di compensazione dell'AVS, dell'AI e delle IPG) |  | 1997-01-01 | 2012-10-01 ([RU 2012 5055](https://fedlex.data.admin.ch/eli/oc/2012/590)) |
