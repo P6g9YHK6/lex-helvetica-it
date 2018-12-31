@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -12,7 +12,6 @@
 | [0.423.12](0.423.12%20Accordo%20d%27esecuzione%20concernente%20un%20programma%20di%20ricerca%20e%20sviluppo%20in%20comune%20d%27una%20fonte%E2%80%A6%20%28con%20All.%29.md) | Accordo d'esecuzione del 20 maggio 1976 concernente un programma di ricerca e sviluppo in comune d'una fonte intensa di neutroni (con All.) |  | 1980-02-22 | 1980-02-22 ([RU 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
 | [0.423.131](0.423.131%20Statuto%20dell%27ERIC%20%C2%ABFonte%20di%20spallazione%20europea%C2%BB%20%28ESS%29%20%28con%20All.%29.md) | Statuto del 19 agosto 2015 dell'ERIC «Fonte di spallazione europea» (ESS) (con All.) |  | 2015-09-01 | 2015-09-01 ([RU 2016 1615](https://fedlex.data.admin.ch/eli/oc/2016/297)) |
 | [0.423.131.1](0.423.131.1%20Dichiarazione%20della%20Svizzera%20sulla%20sua%20partecipazione%20alla%20Fonte%20di%20spallazione%20europea%20%28ESS%29%E2%80%A6%20%28ERIC%29.md) | Dichiarazione della Svizzera del 13 luglio 2015 sulla sua partecipazione alla Fonte di spallazione europea (ESS), istituita sotto forma di consorzio per un'infrastruttura europea di ricerca (ERIC) |  | 2015-09-01 | 2015-09-01 ([RU 2016 1615](https://fedlex.data.admin.ch/eli/oc/2016/297)) |
-| [0.423.14](0.423.14%20Accordo%20con%20l%27Istituto%20Max%20von%20Laue-Paul%20Langevin%20sulla%20partecipazione%20scientifica%E2%80%A6%20%28con%20all.%29.md) | Accordo del 7 maggio 2014 tra il Consiglio federale svizzero e l'Istituto Max von Laue-Paul Langevin sulla partecipazione scientifica della Svizzera (20142018) (con all.) |  | 2014-01-01 | 2014-01-01 ([RU 2014 2155](https://fedlex.data.admin.ch/eli/oc/2014/362)) |
 | [0.423.31](0.423.31%20Accordo%20d%27esecuzione%20concernente%20un%20programma%20di%20sviluppo%20e%20messa%20a%20punto%20di%20sistemi%20solari%E2%80%A6%20%28con%20All.%29.md) | Accordo d'esecuzione del 20 dicembre 1976 concernente un programma di sviluppo e messa a punto di sistemi solari di riscaldamento e climatizzazione (con All.) |  | 1980-02-22 | 1980-02-22 ([RU 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
 | [0.423.32](0.423.32%20Accordo%20d%27esecuzione%20concernente%20l%27impostazione%20di%20un%20progetto%20di%20piccole%20centrali%E2%80%A6%20%28con%20All.%29.md) | Accordo d'esecuzione del 6 ottobre 1977 concernente l'impostazione di un progetto di piccole centrali eliotermiche (con All.) |  | 1980-02-22 | 1980-02-22 ([RU 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
 | [0.423.51](0.423.51%20Accordo%20d%27esecuzione%20concernente%20un%20programma%20di%20ricerca%20e%20sviluppo%20di%20sistemi%20artificiali%E2%80%A6%20%28con%20All.%29.md) | Accordo d'esecuzione del 6 ottobre 1977 concernente un programma di ricerca e sviluppo di sistemi artificiali di sfruttamento dell'energia geotermica (con All.) |  | 1980-02-22 | 1980-02-22 ([RU 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
