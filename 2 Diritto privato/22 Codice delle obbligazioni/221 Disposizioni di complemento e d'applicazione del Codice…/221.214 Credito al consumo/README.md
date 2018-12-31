@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [221.214.111](221.214.111%20Ordinanza%20del%20DFGP%20sul%20tasso%20d%27interesse%20massimo%20per%20i%20crediti%20al%20consumo%20%282016-340%29.md) | Ordinanza del DFGP del 17 giugno 2016 sul tasso d'interesse massimo per i crediti al consumo |  | 2016-07-01 | 2016-07-01 ([RU 2016 2083](https://fedlex.data.admin.ch/eli/oc/2016/340)) |
 | [221.214.111](221.214.111%20Ordinanza%20del%20DFGP%20sul%20tasso%20d%27interesse%20massimo%20per%20i%20crediti%20al%20consumo%20%282017%29.md) | Ordinanza del DFGP del 29 novembre 2017 sul tasso d'interesse massimo per i crediti al consumo |  | 2018-01-01 | 2018-01-01 ([RU 2017 7317](https://fedlex.data.admin.ch/eli/oc/2017/796)) |
 | [221.214.111](221.214.111%20Ordinanza%20del%20DFGP%20sul%20tasso%20d%27interesse%20massimo%20per%20i%20crediti%20al%20consumo%20%282017-79%29.md) | Ordinanza del DFGP del 22 dicembre 2016 sul tasso d'interesse massimo per i crediti al consumo |  | 2017-01-01 | 2017-01-01 ([RU 2017 477](https://fedlex.data.admin.ch/eli/oc/2017/79)) |
+| [221.214.111](221.214.111%20Ordinanza%20del%20DFGP%20sul%20tasso%20d%27interesse%20massimo%20per%20i%20crediti%20al%20consumo%20%282018%29.md) | Ordinanza del DFGP del 7 novembre 2018 sul tasso d'interesse massimo per i crediti al consumo |  | 2019-01-01 | 2019-01-01 ([RU 2018 4581](https://fedlex.data.admin.ch/eli/oc/2018/720)) |
