@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 107](https://img.shields.io/badge/Atti-107-A3261F)
+![Atti: 108](https://img.shields.io/badge/Atti-108-A3261F)
 
 ## Atti
 
@@ -87,6 +87,7 @@
 | [0.831.109.518.2](0.831.109.518.2%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Granducato%20del%20Lussemburgo%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 3 giugno 1967 fra la Confederazione Svizzera e il Granducato del Lussemburgo (con Protocollo finale) |  | 1969-05-01 | 1977-12-01 ([RU 1969 416](https://fedlex.data.admin.ch/eli/oc/1969/410_418_416)) |
 | [0.831.109.518.21](0.831.109.518.21%20Accordo%20amministrativo%20sull%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20conclusa%20con%E2%80%A6%20%28con%20All.%29.md) | Accordo amministrativo del 17 febbraio 1970 sull'applicazione della Convenzione di sicurezza sociale conclusa tra la Confederazione Svizzera e il Granducato del Lussemburgo il 3 giugno 1967 (con All.) |  | 1969-05-01 | 1969-05-01 ([RU 1979 651](https://fedlex.data.admin.ch/eli/oc/1979/651_651_651)) |
 | [0.831.109.520.1](0.831.109.520.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20di%20Macedonia%20%281999%29.md) | Convenzione del 9 dicembre 1999 di sicurezza sociale tra la Confederazione Svizzera e la Repubblica di Macedonia |  | 2002-01-01 | 2009-01-01 ([RU 2002 3685](https://fedlex.data.admin.ch/eli/oc/2002/567)) |
+| [0.831.109.573.1](0.831.109.573.1%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Montenegro%20%282010%29.md) | Convenzione del 7 ottobre 2010 di sicurezza sociale tra la Confederazione Svizzera e il Montenegro |  | 2019-01-01 | 2019-01-01 ([RU 2019 105](https://fedlex.data.admin.ch/eli/oc/2019/18)) |
 | [0.831.109.573.1](0.831.109.573.1%20Scambio%20di%20note%20che%20conferma%20la%20validit%C3%A0%20con%20il%20Montenegro%20della%20Convenzione%20con%20la%20Repubblica%E2%80%A6%20%282007%29.md) | Scambio di note del 29 giugno/10 luglio 2007 che conferma la validità tra la Svizzera e il Montenegro della Convenzione dell'8 giugno 1962 tra la Confederazione Svizzera e la Repubblica popolare federativa di Jugoslavia concernente le assicurazioni sociali |  | 2007-07-10 | 2007-07-10 ([RU 2008 1751](https://fedlex.data.admin.ch/eli/oc/2008/256)) |
 | [0.831.109.573.12](0.831.109.573.12%20Scambio%20di%20note%20che%20conferma%20la%20validit%C3%A0%20con%20il%20Montenegro%20dell%27Accordo%20amministrativo%E2%80%A6%20%282007%29.md) | Scambio di note del 29 giugno/10 luglio 2007 che conferma la validità tra la Svizzera e il Montenegro dell'Accordo amministrativo del 5 luglio 1963 per l'applicazione della convenzione tra la Confederazione Svizzera e la Repubblica popolare federativa di Jugoslavia concernente le assicurazioni sociali |  | 2007-07-10 | 2007-07-10 ([RU 2008 1753](https://fedlex.data.admin.ch/eli/oc/2008/257)) |
 | [0.831.109.598.1](0.831.109.598.1%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Regno%20di%20Norvegia%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 21 febbraio 1979 tra la Confederazione Svizzera e il Regno di Norvegia (con Protocollo finale) |  | 1980-11-01 | 1980-11-01 ([RU 1980 1840](https://fedlex.data.admin.ch/eli/oc/1980/1840_1840_1840)) |
