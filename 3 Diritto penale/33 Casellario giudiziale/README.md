@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [331](331%20Ordinanza%20sul%20casellario%20giudiziale%20%28Ordinanza%20VOSTRA%29.md) | Ordinanza del 29 settembre 2006 sul casellario giudiziale (Ordinanza VOSTRA) |  | 2007-01-01 | 2017-09-01 ([RU 2017 4151](https://fedlex.data.admin.ch/eli/oc/2017/495)) |
+| [331](331%20Ordinanza%20sul%20casellario%20giudiziale%20%28Ordinanza%20VOSTRA%29.md) | Ordinanza del 29 settembre 2006 sul casellario giudiziale (Ordinanza VOSTRA) |  | 2007-01-01 | 2019-01-01 ([RU 2018 4779](https://fedlex.data.admin.ch/eli/oc/2018/766)) |
