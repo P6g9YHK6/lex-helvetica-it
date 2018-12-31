@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 107](https://img.shields.io/badge/Atti-107-A3261F)
+![Atti: 108](https://img.shields.io/badge/Atti-108-A3261F)
 
 ## Atti
 
@@ -88,6 +88,7 @@
 | [0.831.109.518.21](0.831.109.518.21%20Accordo%20amministrativo%20sull%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20conclusa%20con%E2%80%A6%20%28con%20All.%29.md) | Accordo amministrativo del 17 febbraio 1970 sull'applicazione della Convenzione di sicurezza sociale conclusa tra la Confederazione Svizzera e il Granducato del Lussemburgo il 3 giugno 1967 (con All.) |  | 1969-05-01 | 1969-05-01 ([RU 1979 651](https://fedlex.data.admin.ch/eli/oc/1979/651_651_651)) |
 | [0.831.109.520.1](0.831.109.520.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20di%20Macedonia%20%281999%29.md) | Convenzione del 9 dicembre 1999 di sicurezza sociale tra la Confederazione Svizzera e la Repubblica di Macedonia |  | 2002-01-01 | 2009-01-01 ([RU 2002 3685](https://fedlex.data.admin.ch/eli/oc/2002/567)) |
 | [0.831.109.573.1](0.831.109.573.1%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Montenegro%20%282010%29.md) | Convenzione del 7 ottobre 2010 di sicurezza sociale tra la Confederazione Svizzera e il Montenegro |  | 2019-01-01 | 2019-01-01 ([RU 2019 105](https://fedlex.data.admin.ch/eli/oc/2019/18)) |
+| [0.831.109.573.11](0.831.109.573.11%20Accordo%20amministrativo%20concernente%20l%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20con%E2%80%A6%20%282010%29.md) | Accordo amministrativo del 7 ottobre 2010 concernente l'applicazione della Convenzione di sicurezza sociale tra la Confederazione Svizzera e il Montenegro |  | 2019-01-01 | 2019-01-01 ([RU 2019 125](https://fedlex.data.admin.ch/eli/oc/2019/20)) |
 | [0.831.109.598.1](0.831.109.598.1%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Regno%20di%20Norvegia%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 21 febbraio 1979 tra la Confederazione Svizzera e il Regno di Norvegia (con Protocollo finale) |  | 1980-11-01 | 1980-11-01 ([RU 1980 1840](https://fedlex.data.admin.ch/eli/oc/1980/1840_1840_1840)) |
 | [0.831.109.598.12](0.831.109.598.12%20Accordo%20amministrativo%20concernente%20l%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20con%E2%80%A6%20%28con%20All.%29.md) | Accordo amministrativo del 22 settembre 1980 concernente l'applicazione della Convenzione di sicurezza sociale del 21 febbraio 1979 tra la Confederazione Svizzera e il Regno di Norvegia (con All.) |  | 1980-11-01 | 1985-08-01 ([RU 1985 2227](https://fedlex.data.admin.ch/eli/oc/1985/2227_2227_2227)) |
 | [0.831.109.636.1](0.831.109.636.1%20Convenzione%20con%20il%20Regno%20dei%20Paesi%20Bassi%20concernente%20le%20assicurazioni%20sociali%20%28con%20Protocollo%20add.%29.md) | Convenzione del 28 marzo 1958 tra la Confederazione Svizzera e il Regno dei Paesi Bassi concernente le assicurazioni sociali (con Protocollo add.) |  | 1958-12-01 | 1971-07-01 ([RU 1958 1063](https://fedlex.data.admin.ch/eli/oc/1958/1017_1059_1063)) |
