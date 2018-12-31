@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 228](https://img.shields.io/badge/Atti-228-A3261F)
+![Atti: 227](https://img.shields.io/badge/Atti-227-A3261F)
 
 ## Atti
 
@@ -74,7 +74,6 @@
 | [412.101.220.72](412.101.220.72%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Lattoniera-lattoniere%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 12 dicembre 2007 sulla formazione professionale di base Lattoniera/lattoniere con attestato federale di capacità (AFC) |  | 2008-02-01 | 2018-01-01 ([RU 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.220.73](412.101.220.73%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Installatrice%20d%27impianti%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 12 dicembre 2007 sulla formazione professionale di base Installatrice d'impianti sanitari/installatore d'impianti sanitari con attestato federale di capacità (AFC) |  | 2008-02-01 | 2018-01-01 ([RU 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.220.74](412.101.220.74%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Installatrice%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 12 dicembre 2007 sulla formazione professionale di base Installatrice di riscaldamenti/installatore di riscaldamenti con attestato federale di capacità (AFC) |  | 2008-02-01 | 2018-01-01 ([RU 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
-| [412.101.220.75](412.101.220.75%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Costruttrice%20di%20impianti%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 12 dicembre 2007 sulla formazione professionale di base Costruttrice di impianti di ventilazione/costruttore di impianti di ventilazione con attestato federale di capacità (AFC) |  | 2008-02-01 | 2018-01-01 ([RU 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.220.76](412.101.220.76%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alla%20tecnica%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 12 dicembre 2007 sulla formazione professionale di base Addetta alla tecnica della costruzione/addetto alla tecnica della costruzione con certificato federale di formazione pratica (CFP) |  | 2008-02-01 | 2018-01-01 ([RU 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.220.77](412.101.220.77%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Professionista%20del%20cavallo%20con%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 4 novembre 2013 sulla formazione professionale di base Professionista del cavallo con attestato federale di capacità (AFC) |  | 2014-01-01 | 2018-01-01 ([RU 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.220.78](412.101.220.78%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Custode%20di%20cavalli%20con%20certificato%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 4 novembre 2013 sulla formazione professionale di base Custode di cavalli con certificato federale di formazione pratica (CFP) |  | 2014-01-01 | 2018-01-01 ([RU 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
