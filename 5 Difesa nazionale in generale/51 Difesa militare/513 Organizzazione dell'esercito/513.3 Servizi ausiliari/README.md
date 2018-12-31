@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [513.316](513.316%20Ordinanza%20concernente%20la%20posta%20da%20campo.md) | Ordinanza del 21 novembre 2018 concernente la posta da campo |  | 2019-01-01 | 2019-01-01 ([RU 2018 4625](https://fedlex.data.admin.ch/eli/oc/2018/729)) |
-| [513.316.2](513.316.2%20Ordinanza%20concernente%20la%20franchigia%20di%20porto%20militare.md) | Ordinanza del 26 novembre 1999 concernente la franchigia di porto militare |  | 2000-01-01 | 2000-01-01 ([RU 2000 94](https://fedlex.data.admin.ch/eli/oc/2000/23)) |
+| [513.316.2](513.316.2%20Ordinanza%20del%20DDPS%20concernente%20la%20franchigia%20di%20porto%20militare.md) | Ordinanza del DDPS del 21 novembre 2018 concernente la franchigia di porto militare |  | 2019-01-01 | 2019-01-01 ([RU 2018 4933](https://fedlex.data.admin.ch/eli/oc/2018/775)) |
