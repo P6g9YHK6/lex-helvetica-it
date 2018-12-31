@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [661](661%20Legge%20federale%20sulla%20tassa%20d%27esenzione%20dall%27obbligo%20militare%20%28LTEO%29.md) | Legge federale del 12 giugno 1959 sulla tassa d'esenzione dall'obbligo militare (LTEO) | LTEO | 1960-01-01 | 2011-01-01 ([RU 2010 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)) |
+| [661](661%20Legge%20federale%20sulla%20tassa%20d%27esenzione%20dall%27obbligo%20militare%20%28LTEO%29.md) | Legge federale del 12 giugno 1959 sulla tassa d'esenzione dall'obbligo militare (LTEO) | LTEO | 1960-01-01 | 2019-01-01 ([RU 2018 3269](https://fedlex.data.admin.ch/eli/oc/2018/528)) |
 | [661.1](661.1%20Ordinanza%20sulla%20tassa%20d%27esenzione%20dall%27obbligo%20militare%20%28OTEO%29.md) | Ordinanza del 30 agosto 1995 sulla tassa d'esenzione dall'obbligo militare (OTEO) | OTEO | 1996-01-01 | 2010-01-01 ([RU 2009 5259](https://fedlex.data.admin.ch/eli/oc/2009/616)) |
