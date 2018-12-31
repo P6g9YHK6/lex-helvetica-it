@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -20,3 +20,4 @@
 | [831.143.32](831.143.32%20Ordinanza%20del%20DFF%20sull%27Ufficio%20centrale%20di%20compensazione%20%28Ordinanza%20UCC%29.md) | Ordinanza del DFF del 3 dicembre 2008 sull'Ufficio centrale di compensazione (Ordinanza UCC) |  | 2009-01-01 | 2017-04-01 ([RU 2017 1653](https://fedlex.data.admin.ch/eli/oc/2017/169)) |
 | [831.143.41](831.143.41%20Ordinanza%20del%20DFI%20sulle%20aliquote%20massime%20dei%20contributi%20alle%20spese%20di%20amministrazione%20nell%27AVS.md) | Ordinanza del DFI del 19 ottobre 2011 sulle aliquote massime dei contributi alle spese di amministrazione nell'AVS |  | 2012-01-01 | 2012-01-01 ([RU 2011 4765](https://fedlex.data.admin.ch/eli/oc/2011/675)) |
 | [831.143.42](831.143.42%20Ordinanza%20del%20DFI%20sui%20sussidi%20per%20le%20spese%20di%20amministrazione%20destinati%20alle%20casse%20cantonali%E2%80%A6.md) | Ordinanza del DFI del 21 ottobre 2009 sui sussidi per le spese di amministrazione destinati alle casse cantonali di compensazione dell'AVS |  | 2010-01-01 | 2010-01-01 ([RU 2009 5335](https://fedlex.data.admin.ch/eli/oc/2009/637)) |
+| [831.192.11](831.192.11%20Ordinanza%20sul%20personale%20dell%27istituto%20amministratore%20dei%20fondi%20di%20compensazione%20AVS%2C%20AI%20e%20IPG%E2%80%A6.md) | Ordinanza sul personale del 15 novembre 2018 dell'istituto amministratore dei fondi di compensazione AVS, AI e IPG «compenswiss» |  | 2019-01-01 | 2019-01-01 ([RU 2018 5081](https://fedlex.data.admin.ch/eli/oc/2018/791)) |
