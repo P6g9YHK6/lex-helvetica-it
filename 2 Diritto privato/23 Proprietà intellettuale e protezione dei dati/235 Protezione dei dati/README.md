@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [235.1](235.1%20Legge%20federale%20sulla%20protezione%20dei%20dati%20%28LPD%29.md) | Legge federale del 19 giugno 1992 sulla protezione dei dati (LPD) | LPD | 1993-07-01 | 2014-01-01 ([RU 2013 3215](https://fedlex.data.admin.ch/eli/oc/2013/617)) |
+| [235.1](235.1%20Legge%20federale%20sulla%20protezione%20dei%20dati%20%28LPD%29.md) | Legge federale del 19 giugno 1992 sulla protezione dei dati (LPD) | LPD | 1993-07-01 | 2019-03-01 ([RU 1993 2022](https://fedlex.data.admin.ch/eli/oc/1993/2022_2022_2022)) |
 | [235.11](235.11%20Ordinanza%20relativa%20alla%20legge%20federale%20sulla%20protezione%20dei%20dati%20%28OLPD%29.md) | Ordinanza del 14 giugno 1993 relativa alla legge federale sulla protezione dei dati (OLPD) | OLPD | 1993-07-01 | 2012-10-16 ([RU 2012 5521](https://fedlex.data.admin.ch/eli/oc/2012/635)) |
 | [235.13](235.13%20Ordinanza%20sulle%20certificazioni%20in%20materia%20di%20protezione%20dei%20dati%20%28OCPD%29.md) | Ordinanza del 28 settembre 2007 sulle certificazioni in materia di protezione dei dati (OCPD) | OCPD | 2008-01-01 | 2016-11-01 ([RU 2016 3447](https://fedlex.data.admin.ch/eli/oc/2016/582)) |
 | [235.2](235.2%20Legge%20federale%20sul%20trattamento%20di%20dati%20personali%20in%20seno%20al%20Dipartimento%20federale%20degli%20affari%E2%80%A6.md) | Legge federale del 24 marzo 2000 sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri |  | 2000-09-01 | 2019-01-01 ([RU 2006 4165](https://fedlex.data.admin.ch/eli/oc/2006/619)) |
