@@ -3,32 +3,32 @@ sr: "360"
 title: "Legge federale del 7 ottobre 1994 sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati (LUC)"
 short: "LUC"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20180915/it"
-version_date: "2018-09-15"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20190301/it"
+version_date: "2019-03-01"
 type: "Legge federale"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Legge federale sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati[^preamble-1] 
+# Legge federale sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati**[^preface-1]**
 
-[^preamble-1]: Nuovo testo giusta l’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera, l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 (RU 2014 2297; FF 2013 663). 
+(LUC)**[^preface-2]**
 
-## (LUC)[^luc_2-1]
+del 7 ottobre 1994 (Stato 1° marzo 2019)
 
-del 7 ottobre 1994 (Stato 15  settembre 2018)
+[^preface-1]: Nuovo testo giusta l’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera, l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 ([RU **2014** 2297](https://fedlex.data.admin.ch/eli/oc/2014/386); [FF **2013** 663](https://fedlex.data.admin.ch/eli/fga/2013/129)).
+[^preface-2]: Abbreviazione introdotta dal n. I della LF del 18 giu. 1999, in vigore dal 15 giu. 2000 ([RU **2000** 1367](https://fedlex.data.admin.ch/eli/oc/2000/214)1368; [FF **1997** IV 1029](https://fedlex.data.admin.ch/eli/fga/1997/4_1293_1149_1029)).
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 57 capoverso 2, 123 capoverso 1 e 173 capoverso 2 della Costituzione federale[^luc_2-2];[^luc_2-3] visto il messaggio del Consiglio federale del 12 gennaio 1994[^luc_2-4],
+visti gli articoli 57 capoverso 2, 123 capoverso 1 e 173 capoverso 2 della Costituzione federale[^preamble-1];[^preamble-2] visto il messaggio del Consiglio federale del 12 gennaio 1994[^preamble-3],
 
 decreta:
 
-[^luc_2-1]: Abbreviazione introdotta dal n. I della LF del 18 giu. 1999, in vigore dal 15 giu. 2000 (RU 2000 1367 1368; FF 1997 IV 1029). 
-[^luc_2-2]: RS 101 
-[^luc_2-3]: Nuovo testo giusta l’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera, l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 (RU 2014 2297; FF 2013 663). 
-[^luc_2-4]: FF 1994 I 953  
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: Nuovo testo giusta l’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera, l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 ([RU **2014** 2297](https://fedlex.data.admin.ch/eli/oc/2014/386); [FF **2013** 663](https://fedlex.data.admin.ch/eli/fga/2013/129)).
+[^preamble-3]: [FF **1994** I 953](https://fedlex.data.admin.ch/eli/fga/1994/1_1145_1125_953)
 
 ## Sezione 1: Disposizioni generali
 
@@ -38,7 +38,7 @@ decreta:
 
 <sup>2</sup> Gli uffici centrali lavorano in collaborazione con le autorità preposte al procedimento penale e con i servizi di polizia cantonali ed esteri.
 
-[^art_1-1]: Nuovo testo giusta l’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera, l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 (RU 2014 2297; FF 2013 663). 
+[^art_1-1]: Nuovo testo giusta l’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera, l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 ([RU **2014** 2297](https://fedlex.data.admin.ch/eli/oc/2014/386); [FF **2013** 663](https://fedlex.data.admin.ch/eli/fga/2013/129)).
 
 ### Art. 2 Compiti <a id="art-2"></a>
 
@@ -72,9 +72,9 @@ Gli uffici centrali raccolgono le informazioni necessarie all’adempimento dei 
 - d. autorità competenti per le relazioni diplomatiche e consolari;
 - e. altre autorità competenti per il rilascio dei permessi nell’ambito della circolazione di determinati beni.
 
-<sup>2</sup> In merito alle controversie che sorgono nell’Amministrazione federale decide l’au-torità preposta; in merito alle controversie tra organi della Confederazione e organi dei Cantoni, la Corte dei reclami penali del Tribunale penale federale.[^art_4-1]
+<sup>2</sup> In merito alle controversie che sorgono nell’Amministrazione federale decide l’autorità preposta; in merito alle controversie tra organi della Confederazione e organi dei Cantoni, la Corte dei reclami penali del Tribunale penale federale.[^art_4-1]
 
-[^art_4-1]: Nuovo testo giusta il n. 16 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133; FF 2001 3764). 
+[^art_4-1]: Nuovo testo giusta il n. 16 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 ([RU **2003** 2133](https://fedlex.data.admin.ch/eli/oc/2003/314); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ### Art. 5 Agenti di collegamento <a id="art-5"></a>
 
@@ -88,7 +88,7 @@ Gli uffici centrali raccolgono le informazioni necessarie all’adempimento dei 
 
 <sup>4</sup> Il Consiglio federale è autorizzato a convenire con le competenti autorità straniere lo stazionamento di agenti stranieri di collegamento in Svizzera.
 
-[^art_5-1]: Introdotto dal n. 2 dell’all. al DF del 15 dic. 2017 (recepimento del regolamento [UE] 2016/1624 relativo alla guardia di frontiera e costiera europea), in vigore dal 15 ago. 2018 (RU 2018 3161; FF 2017 3561). 
+[^art_5-1]: Introdotto dal n. 2 dell’all. al DF del 15 dic. 2017 (recepimento del regolamento [UE] 2016/1624 relativo alla guardia di frontiera e costiera europea), in vigore dal 15 ago. 2018 ([RU **2018** 3161](https://fedlex.data.admin.ch/eli/oc/2018/507); [FF **2017** 3561](https://fedlex.data.admin.ch/eli/fga/2017/1056)).
 
 ### Art. 6 Creazione di uffici centrali <a id="art-6"></a>
 
@@ -96,9 +96,7 @@ Gli uffici centrali raccolgono le informazioni necessarie all’adempimento dei 
 
 <sup>2</sup> Il Consiglio federale può, per analogia, disciplinare mediante ordinanza le modalità d’applicazione della legge.
 
-### Art. 6a[^art_6a-1] <a id="art-6a"></a>
-
-Centri comuni di cooperazione di polizia e doganale con altri Stati
+### Art. 6*a*[^art_6a-1] Centri comuni di cooperazione di polizia e doganale con altri Stati <a id="art-6a"></a>
 
 <sup>1</sup> La Confederazione può partecipare all’istituzione di centri comuni di cooperazione di polizia e doganale situati sul territorio di una delle Parti contraenti in prossimità della frontiera comune.
 
@@ -106,9 +104,9 @@ Centri comuni di cooperazione di polizia e doganale con altri Stati
 
 <sup>3</sup> Il Consiglio federale può convenire con i Cantoni l’organizzazione comune dei centri, l’esecuzione dei compiti e le modalità di finanziamento.
 
-[^art_6a-1]: Introdotto dall’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera, l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 (RU 2014 2297; FF 2013 663). 
+[^art_6a-1]: Introdotto dall’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera, l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 ([RU **2014** 2297](https://fedlex.data.admin.ch/eli/oc/2014/386); [FF **2013** 663](https://fedlex.data.admin.ch/eli/fga/2013/129)).
 
-## Sezione 2: Ufficio centrale per la lotta contro la criminalità organizzata 
+## Sezione 2: Ufficio centrale per la lotta contro la criminalità organizzata
 
 ### Art. 7 Compiti <a id="art-7"></a>
 
@@ -118,10 +116,10 @@ Centri comuni di cooperazione di polizia e doganale con altri Stati
 
 <sup>3</sup> Può essere incaricato di raccogliere le prove nell’ambito dei procedimenti d’assistenza giudiziaria; tale raccolta di prove è svolta secondo le disposizioni del CPP.[^art_7-4]
 
-[^art_7-1]: RS 311.0 
-[^art_7-2]: RS 312.0 
-[^art_7-3]: Introdotto dal n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica) (RU 2001 3071; FF 1998 1095). Nuovo testo giusta il n. II 15 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
-[^art_7-4]: Introdotto dal n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica (RU 2001 3071; FF 1998 1095). Nuovo testo giusta il n. II 15 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
+[^art_7-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_7-2]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_7-3]: Introdotto dal n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica) ([RU **2001** 3071](https://fedlex.data.admin.ch/eli/oc/2001/459); FF **1998** 1095). Nuovo testo giusta il n. II 15 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 ([RU **2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124)).
+[^art_7-4]: Introdotto dal n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica ([RU **2001** 3071](https://fedlex.data.admin.ch/eli/oc/2001/459); FF **1998** 1095). Nuovo testo giusta il n. II 15 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 ([RU **2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124)).
 
 ### Art. 8 Obblighi d’informazione <a id="art-8"></a>
 
@@ -129,12 +127,12 @@ Centri comuni di cooperazione di polizia e doganale con altri Stati
 
 <sup>2</sup> L’Ufficio centrale informa le autorità della Confederazione e dei Cantoni preposte al perseguimento penale in merito a tutti i fatti che concernono le procedure annunciate.
 
-[^art_8-1]: RS 311.0 
-[^art_8-2]: RS 312.0 
-[^art_8-3]: Nuovo testo giusta il n. II 15 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
-[^art_8-4]: Nuovo testo giusta il n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071; FF 1998 1095). 
+[^art_8-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_8-2]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_8-3]: Nuovo testo giusta il n. II 15 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 ([RU **2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124)).
+[^art_8-4]: Nuovo testo giusta il n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), in vigore dal 1° gen. 2002 ([RU **2001** 3071](https://fedlex.data.admin.ch/eli/oc/2001/459); FF **1998** 1095).
 
-## Sezione 3: Ufficio centrale per la lotta contro il traffico illegale di stupefacenti 
+## Sezione 3: Ufficio centrale per la lotta contro il traffico illegale di stupefacenti
 
 ### Art. 9 Compiti <a id="art-9"></a>
 
@@ -144,35 +142,34 @@ Centri comuni di cooperazione di polizia e doganale con altri Stati
 
 <sup>3</sup> …[^art_9-3]
 
-[^art_9-1]: RS 312.0 
-[^art_9-2]: Nuovo testo giusta il n. II 15 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
-[^art_9-3]: Abrogato dal n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), con effetto dal 1° gen. 2002 (RU 2001 3071; FF 1998 1095). 
+[^art_9-1]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_9-2]: Nuovo testo giusta il n. II 15 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 ([RU **2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124)).
+[^art_9-3]: Abrogato dal n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), con effetto dal 1° gen. 2002 ([RU **2001** 3071](https://fedlex.data.admin.ch/eli/oc/2001/459); FF **1998** 1095).
 
 ### Art. 10 Obblighi d’informazione <a id="art-10"></a>
 
 I Cantoni devono comunicare tempestivamente all’Ufficio centrale tutti i procedimenti penali intentati per infrazioni alla legge federale del 3 ottobre 1951[^art_10-1] sugli stupefacenti.
 
-[^art_10-1]: RS 812.121 
+[^art_10-1]: [RS **812.121**](https://fedlex.data.admin.ch/eli/cc/1952/241_241_245)
 
 ## Sezione 4: Trattamento dei dati personali
 
 ### Art. 11 e 12[^art_11-1] <a id="art-11"></a> <a id="art-12"></a>
 
-[^art_11-1]: Abrogati dal n. 8 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631). 
+[^art_11-1]: Abrogati dal n. 8 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 ([RU **2008** 4989](https://fedlex.data.admin.ch/eli/oc/2008/698); [FF **2006** 4631](https://fedlex.data.admin.ch/eli/fga/2006/611)).
 
 ### Art. 13 Comunicazione di dati personali <a id="art-13"></a>
 
 <sup>1</sup> L’Ufficio centrale comunica dati personali alle autorità nell’ambito dell’obbligo di collaborazione. Il Consiglio federale disciplina mediante ordinanza a quali altri destinatari l’Ufficio centrale può trasmettere dati personali, nel caso particolare, ai fini di un procedimento.
 
-<sup>2</sup> L’Ufficio centrale può comunicare dati personali ad autorità straniere preposte al perseguimento penale ove lo preveda una legge o un trattato internazionale oppure se:
+<sup>2</sup> La comunicazione di dati personali nel quadro della cooperazione di polizia con le autorità straniere preposte al perseguimento penale è retta dagli articoli 349*a*–349*h* del Codice penale[^art_13-1].[^art_13-2]
 
-- a. l’informazione è necessaria per impedire o chiarire un reato che rientra nelle competenze dell’Ufficio centrale;
-- b. dev’essere motivata una domanda svizzera in vista d’ottenere un’informazione;
-- c. la comunicazione avviene nell’interesse della persona in causa e questa l’ha approvata o il suo consenso può, secondo le circostanze, essere presunto.
+[^art_13-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_13-2]: Nuovo testo dal n. II 7 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 ([RU **2019** 625](https://fedlex.data.admin.ch/eli/oc/2019/111); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ### Art. 14[^art_14-1] <a id="art-14"></a>
 
-[^art_14-1]: Abrogato dal n. 8 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631). 
+[^art_14-1]: Abrogato dal n. 8 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 ([RU **2008** 4989](https://fedlex.data.admin.ch/eli/oc/2008/698); [FF **2006** 4631](https://fedlex.data.admin.ch/eli/fga/2006/611)).
 
 ## Sezione 5: Disposizioni finali
 
@@ -190,6 +187,6 @@ Il Consiglio federale disciplina mediante ordinanza:
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 15 marzo 199524
+Data dell’entrata in vigore: 15 marzo 1995[^art_16-1]
 
-<sup>24</sup> DCF del 22 feb. 1995. 
+[^art_16-1]: DCF del 22 feb. 1995.
