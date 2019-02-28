@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -17,3 +17,4 @@
 | [235.23](235.23%20Ordinanza%20concernente%20il%20sistema%20d%27informazione%20CV%20DFAE%20%28Ordinanza%20CV%20DFAE%29.md) | Ordinanza del 26 aprile 2017 concernente il sistema d'informazione CV DFAE (Ordinanza CV DFAE) |  | 2017-06-01 | 2017-06-01 ([RU 2017 2809](https://fedlex.data.admin.ch/eli/oc/2017/289)) |
 | [235.24](235.24%20Ordinanza%20sul%20sistema%20d%27informazione%20EDAssist%2B.md) | Ordinanza del 9 dicembre 2011 sul sistema d'informazione EDAssist+ |  | 2012-02-01 | 2016-09-01 ([RU 2016 2933](https://fedlex.data.admin.ch/eli/oc/2016/487)) |
 | [235.25](235.25%20Ordinanza%20concernente%20il%20trattamento%20dei%20dati%20nel%20sistema%20%C2%ABe-vent%C2%BB%20del%20Servizio%E2%80%A6%20%28Ordinanza%20%C2%ABe-vent%C2%BB%29.md) | Ordinanza concernente il trattamento dei dati nel sistema «e-vent» del Servizio delle conferenze DFAE (Ordinanza «e-vent») |  | 2018-12-01 | 2018-12-01 ([RU 2018 4021](https://fedlex.data.admin.ch/eli/oc/2018/650)) |
+| [235.3](235.3%20Legge%20federale%20sulla%20protezione%20dei%20dati%20personali%20nell%27ambito%20dell%27applicazione%20dell%27acquis%E2%80%A6.md) | Legge federale del 28 settembre 2018 sulla protezione dei dati personali nell'ambito dell'applicazione dell'acquis di Schengen in materia penale (Legge sulla protezione dei dati in ambito Schengen, LPDS) | LPDS | 2019-03-01 | 2019-03-01 ([RU 2019 625](https://fedlex.data.admin.ch/eli/oc/2019/111)) |
