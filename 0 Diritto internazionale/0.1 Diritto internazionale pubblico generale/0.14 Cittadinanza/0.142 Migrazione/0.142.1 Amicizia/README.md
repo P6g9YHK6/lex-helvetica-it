@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 236](https://img.shields.io/badge/Atti-236-A3261F)
+![Atti: 237](https://img.shields.io/badge/Atti-237-A3261F)
 
 ## Settori
 
@@ -243,6 +243,7 @@
 | [0.142.117.673](0.142.117.673%20Accordo%20con%20il%20Gabinetto%20dei%20ministri%20dell%27Ucraina%20di%20facilitazione%20del%20rilascio%20dei%20visti%20%282017%29.md) | Accordo del 7 giugno 2017 tra il Consiglio federale svizzero e il Gabinetto dei ministri dell'Ucraina di facilitazione del rilascio dei visti |  | 2019-03-01 | 2019-03-01 ([RU 2019 721](https://fedlex.data.admin.ch/eli/oc/2019/126)) |
 | [0.142.117.677](0.142.117.677%20Accordo%20con%20il%20Gabinetto%20dei%20ministri%20dell%27Ucraina%20relativo%20allo%20scambio%20di%20tirocinanti%20%282003%29.md) | Accordo del 28 novembre 2003 fra il Consiglio federale svizzero e il Gabinetto dei ministri dell'Ucraina relativo allo scambio di tirocinanti |  | 2008-10-27 | 2008-10-27 ([RU 2009 189](https://fedlex.data.admin.ch/eli/oc/2009/30)) |
 | [0.142.117.679](0.142.117.679%20Accordo%20con%20il%20Gabinetto%20dei%20Ministeri%20di%20Ucraina%20concernente%20la%20riammissione%20di%20persone%E2%80%A6%20%28con%20all.%29.md) | Accordo dell' 11 luglio 2003 tra il Consiglio federale svizzero e il Gabinetto dei Ministeri di Ucraina concernente la riammissione di persone senza dimora autorizzata (con all.) |  | 2004-10-01 | 2004-10-01 ([RU 2005 93](https://fedlex.data.admin.ch/eli/oc/2005/20)) |
+| [0.142.117.679.1](0.142.117.679.1%20Accordo%20con%20l%27Ucraina%20sulla%20riammissione%20di%20persone%20%282017%29.md) | Accordo del 7 giugno 2017 tra la Confederazione Svizzera e l'Ucraina sulla riammissione di persone |  | 2019-03-01 | 2019-03-01 ([RU 2019 733](https://fedlex.data.admin.ch/eli/oc/2019/127)) |
 | [0.142.117.855](0.142.117.855%20Scambio%20di%20lettere%20con%20il%20Venezuela%20concernente%20la%20soppressione%20reciproca%20del%20visto%20per%20titolari%E2%80%A6%20%281988%29.md) | Scambio di lettere del 14 settembre 1988 tra la Svizzera e il Venezuela concernente la soppressione reciproca del visto per titolari di passaporti diplomatici, di servizio o speciali |  | 1988-10-14 | 1988-10-14 ([RU 1988 2241](https://fedlex.data.admin.ch/eli/oc/1988/2241_2241_2241)) |
 | [0.142.117.892](0.142.117.892%20Accordo%20con%20il%20Governo%20della%20Repubblica%20socialista%20del%20Vietnam%20sulla%20soppressione%20dell%27obbligo%E2%80%A6%20%282009%29.md) | Accordo del 22 maggio 2009 tra il Consiglio federale svizzero e il Governo della Repubblica socialista del Vietnam sulla soppressione dell'obbligo del visto per i titolari di un passaporto diplomatico |  | 2009-08-16 | 2009-08-16 ([RU 2009 3939](https://fedlex.data.admin.ch/eli/oc/2009/498)) |
 | [0.142.117.899](0.142.117.899%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Socialista%20del%20Vietnam%20sulla%20riammissione%20di%20cittadini%E2%80%A6%20%282006%29.md) | Accordo del 12 settembre 2006 tra il Consiglio federale svizzero e il Governo della Repubblica Socialista del Vietnam sulla riammissione di cittadini vietnamiti in situazione irregolare |  | 2006-11-11 | 2006-11-11 ([RU 2007 175](https://fedlex.data.admin.ch/eli/oc/2007/35)) |
