@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [514.31](514.31%20Ordinanza%20concernente%20i%20veicoli%20della%20Confederazione%20e%20i%20loro%20conducenti%20%28OVCC%29.md) | Ordinanza del 23 febbraio 2005 concernente i veicoli della Confederazione e i loro conducenti (OVCC) | OVCC | 2005-03-01 | 2018-01-01 ([RU 2017 6951](https://fedlex.data.admin.ch/eli/oc/2017/765)) |
+| [514.31](514.31%20Ordinanza%20concernente%20i%20veicoli%20della%20Confederazione%20e%20i%20loro%20conducenti%20%28OVCC%29.md) | Ordinanza del 23 febbraio 2005 concernente i veicoli della Confederazione e i loro conducenti (OVCC) | OVCC | 2005-03-01 | 2019-03-15 ([RU 2019 771](https://fedlex.data.admin.ch/eli/oc/2019/138)) |
