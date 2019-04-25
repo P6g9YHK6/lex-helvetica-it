@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 237](https://img.shields.io/badge/Atti-237-A3261F)
+![Atti: 238](https://img.shields.io/badge/Atti-238-A3261F)
 
 ## Settori
 
@@ -89,6 +89,7 @@
 | [0.142.112.912](0.142.112.912%20Scambio%20di%20note%20con%20la%20Croazia%20sulla%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%E2%80%A6%20%281993%29.md) | Scambio di note dell'8/9 febbraio 1993 fra la Svizzera e la Croazia sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico, di servizio o speciale |  | 1993-03-11 | 1993-03-11 ([RU 1993 1720](https://fedlex.data.admin.ch/eli/oc/1993/1720_1720_1720)) |
 | [0.142.112.912.1](0.142.112.912.1%20Protocollo%20sull%27esecuzione%20della%20riammissione%20di%20persone%20senza%20dimora%20autorizzata%20conformemente%E2%80%A6%20%281997%29.md) | Protocollo del 21 febbraio 1997 sull'esecuzione della riammissione di persone senza dimora autorizzata conformemente allo scambio di note dell'8/9 febbraio 1993 tra la Svizzera e la Croazia concernente la reciproca abolizione dell'obbligo del visto per titolari di un passaporto diplomatico, di servizio o speciale |  | 1997-09-01 | 1997-09-01 ([RU 2001 1620](https://fedlex.data.admin.ch/eli/oc/2001/239)) |
 | [0.142.112.913](0.142.112.913%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Croazia%20sul%20trasporto%E2%80%A6%20%28Accordo%20di%20trasporto%20in%20transito%29.md) | Accordo del 21 febbraio 1997 tra il Consiglio federale svizzero e il Governo della Repubblica di Croazia sul trasporto in transito di cittadini di Stati terzi (Accordo di trasporto in transito) |  | 1997-06-24 | 1997-06-24 ([RU 2001 1624](https://fedlex.data.admin.ch/eli/oc/2001/240)) |
+| [0.142.112.942](0.142.112.942%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Cuba%20sulla%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%282018%29.md) | Accordo tra il Consiglio federale svizzero e il Governo della Repubblica di Cuba sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico, speciale o di servizio |  | 2019-04-26 | 2019-04-26 ([RU 2019 1555](https://fedlex.data.admin.ch/eli/oc/2019/290)) |
 | [0.142.113.141](0.142.113.141%20Trattato%20d%27amicizia%2C%20di%20commercio%20e%20di%20domicilio%20con%20la%20Danimarca%20%28con%20Art.%20add.%29.md) | Trattato d'amicizia, di commercio e di domicilio del 10 febbraio 1875 tra la Svizzera e la Danimarca (con Art. add.) |  | 1875-07-10 | 1991-08-28 ([RU 1991 2224](https://fedlex.data.admin.ch/eli/oc/1991/2224_2224_2224)) |
 | [0.142.113.141.1](0.142.113.141.1%20Scambio%20di%20lettere%20con%20la%20Danimarca%20relativo%20al%20trattamento%20dei%20rispettivi%20cittadini%20in%20materia%E2%80%A6%20%281962%29.md) | Scambio di lettere del 6 settembre 1962 tra la Svizzera e la Danimarca relativo al trattamento dei rispettivi cittadini in materia di polizia degli stranieri |  | 1962-09-06 | 1962-09-06 ([RU 1983 1083](https://fedlex.data.admin.ch/eli/oc/1983/1083_1083_1083)) |
 | [0.142.113.147](0.142.113.147%20Accordo%20con%20la%20Danimarca%20sull%27ammissione%20di%20stagisti%20%281948%29.md) | Accordo del 21 febbraio 1948 tra la Svizzera e la Danimarca sull'ammissione di stagisti |  | 1948-02-21 | 1948-02-21 ([RU 1985 1233](https://fedlex.data.admin.ch/eli/oc/1985/1233_1233_1233)) |
