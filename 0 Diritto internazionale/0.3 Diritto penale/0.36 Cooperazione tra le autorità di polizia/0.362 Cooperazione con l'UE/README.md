@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 69](https://img.shields.io/badge/Atti-69-A3261F)
+![Atti: 70](https://img.shields.io/badge/Atti-70-A3261F)
 
 ## Atti
 
@@ -77,3 +77,4 @@
 | [0.362.380.078](0.362.380.078%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 14 dicembre 2018 tra la Svizzera e l'Unione europea concernente il recepimento del Regolamento (UE) 2018/1726 relativo all'Agenzia dell'Unione europea per la gestione operativa dei sistemi IT su larga scala (eu-LISA), che modifica il regolamento (CE) n. 1987/2006 e la decisione 2007/533/GAI e che abroga il regolamento (UE) n. 1077/2011 (Sviluppo dell'acquis di Schengen) |  | 2018-12-14 | 2018-12-14 ([RU 2018 5363](https://fedlex.data.admin.ch/eli/oc/2018/809)) |
 | [0.362.380.079](0.362.380.079%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 1<sup>o</sup> settembre 2016 tra la Svizzera e l'Unione europea concernente il recepimento della direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali (Sviluppo dell'acquis di Schengen) |  | 2019-01-18 | 2019-01-18 ([RU 2019 357](https://fedlex.data.admin.ch/eli/oc/2019/61)) |
 | [0.362.380.080](0.362.380.080%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 16 gennaio 2019 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2018/1806 che adotta l'elenco dei paesi terzi i cui cittadini devono essere in possesso del visto all'atto dell'attraversamento delle frontiere esterne (Sviluppo dell'acquis di Schengen) |  | 2019-01-16 | 2019-01-16 ([RU 2019 575](https://fedlex.data.admin.ch/eli/oc/2019/97)) |
+| [0.362.380.081](0.362.380.081%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 29 aprile 2019 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2019/592 che modifica il regolamento (UE) 2018/1806 che adotta l'elenco dei paesi terzi i cui cittadini devono essere in possesso del visto all'atto dell'attraversamento delle frontiere esterne (Sviluppo dell'acquis di Schengen) |  | 2019-04-29 | 2019-04-29 ([RU 2019 1403](https://fedlex.data.admin.ch/eli/oc/2019/274)) |
