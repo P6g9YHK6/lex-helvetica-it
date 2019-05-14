@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [613.000](613.000%20Legge%20sulla%20polizia%20del%20Cantone%20dei%20Grigioni%20%28LPol%29.md) | Legge sulla polizia del Cantone dei Grigioni | LPol | 2005-07-01 | 2019-01-01 ([GR 2018-023](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3496/pdf_file)) |
-| [613.100](613.100%20Ordinanza%20sulla%20polizia%20%28OPol%29.md) | Ordinanza sulla polizia | OPol | 2005-07-01 | 2019-01-01 ([GR 2018-024](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3499/pdf_file)) |
+| [613.100](613.100%20Ordinanza%20sulla%20polizia%20%28OPol%29.md) | Ordinanza sulla polizia | OPol | 2005-07-01 | 2019-05-15 ([GR 2019-003](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3517/pdf_file)) |
 | [613.140](613.140%20Ordinanza%20relativa%20alle%20spese%20per%20atti%20d%27ufficio%20e%20servizi%20della%20Polizia%20cantonale.md) | Ordinanza relativa alle spese per atti d'ufficio e servizi della Polizia cantonale | Ordinanza sulle spese di polizia, OSpePol | 2004-01-01 | 2019-01-01 ([GR 2018-025](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3502/pdf_file)) |
 | [613.150](613.150%20Adesione%20del%20Cantone%20dei%20Grigioni%20alla%20convenzione%20intercantonale%20sulla%20collaborazione%20di%20polizia.md) | Adesione del Cantone dei Grigioni alla convenzione intercantonale sulla collaborazione di polizia |  | 2005-11-01 | 2005-11-01 ([GR 2005-045](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1114/pdf_file)) |
 | [613.160](613.160%20Convenzione%20intercantonale%20sulla%20collaborazione%20di%20polizia.md) | Convenzione intercantonale sulla collaborazione di polizia |  | 1977-12-01 | 1977-12-01 |
