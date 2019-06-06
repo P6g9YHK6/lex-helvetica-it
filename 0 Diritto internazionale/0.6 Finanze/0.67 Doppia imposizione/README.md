@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 126](https://img.shields.io/badge/Atti-126-A3261F)
+![Atti: 127](https://img.shields.io/badge/Atti-127-A3261F)
 
 ## Atti
 
@@ -134,3 +134,4 @@
 | [0.672.978.51](0.672.978.51%20Convenzione%20con%20la%20Repubblica%20del%20Venezuela%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%E2%80%A6%20%28con%20prot.%29.md) | Convenzione del 20 dicembre 1996 tra la Confederazione Svizzera e la Repubblica del Venezuela per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (con prot.) |  | 1997-12-23 | 1997-12-23 ([RU 2000 2156](https://fedlex.data.admin.ch/eli/oc/2000/335)) |
 | [0.672.978.55](0.672.978.55%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Venezuelana%20per%20evitare%20la%20doppia%20imposizione%20in%20materia%E2%80%A6%20%281985%29.md) | Accordo del 7 novembre 1985 tra il Consiglio federale svizzero e il Governo della Repubblica Venezuelana per evitare la doppia imposizione in materia di trasporti aerei |  | 1986-03-17 | 1986-03-17 ([RU 1986 800](https://fedlex.data.admin.ch/eli/oc/1986/800_800_800)) |
 | [0.672.978.91](0.672.978.91%20Convenzione%20con%20il%20Governo%20della%20Repubblica%20socialista%20del%20Vietnam%20per%20evitare%20le%20doppie%E2%80%A6%20%28con%20prot.%29.md) | Convenzione del 6 maggio 1996 tra il Consiglio federale svizzero e il Governo della Repubblica socialista del Vietnam per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (con prot.) |  | 1997-10-12 | 1997-10-12 ([RU 2000 2121](https://fedlex.data.admin.ch/eli/oc/2000/324)) |
+| [0.672.982.31](0.672.982.31%20Convenzione%20con%20la%20Repubblica%20dello%20Zambia%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%E2%80%A6%20%282017%29.md) | Convenzione del 29 agosto 2017 tra la Confederazione Svizzera e la Repubblica dello Zambia per evitare le doppie imposizioni in materia di imposte sul reddito e per prevenire l'evasione e l'elusione fiscali |  | 2019-06-07 | 2019-06-07 ([RU 2019 2427](https://fedlex.data.admin.ch/eli/oc/2019/451)) |
