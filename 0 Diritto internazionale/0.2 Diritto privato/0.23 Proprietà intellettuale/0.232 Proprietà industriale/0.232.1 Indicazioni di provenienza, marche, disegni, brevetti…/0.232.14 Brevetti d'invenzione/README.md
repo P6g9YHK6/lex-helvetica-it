@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.232.141.1](0.232.141.1%20Trattato%20di%20cooperazione%20in%20materia%20di%20brevetti%20%28PCT%29.md) | Trattato di cooperazione del 19 giugno 1970 in materia di brevetti (PCT) | PCT | 1978-01-24 | 2014-04-07 ([RU 2014 967](https://fedlex.data.admin.ch/eli/oc/2014/216)) |
+| [0.232.141.1](0.232.141.1%20Trattato%20di%20cooperazione%20in%20materia%20di%20brevetti%20%28PCT%29.md) | Trattato di cooperazione del 19 giugno 1970 in materia di brevetti (PCT) | PCT | 1978-01-24 | 2019-06-28 ([RU 1977 1709](https://fedlex.data.admin.ch/eli/oc/1977/1709_1709_1709)) |
 | [0.232.141.11](0.232.141.11%20Regolamento%20d%27esecuzione%20del%20Trattato%20di%20cooperazione%20in%20materia%20di%20brevetti%20%281970%29.md) | Regolamento d'esecuzione del 19 giugno 1970 del Trattato di cooperazione in materia di brevetti |  | 1978-01-24 | 2018-07-01 ([RU 2018 3155](https://fedlex.data.admin.ch/eli/oc/2018/505)) |
 | [0.232.141.2](0.232.141.2%20Trattato%20sul%20diritto%20dei%20brevetti%20%282000%29.md) | Trattato del 1° giugno 2000 sul diritto dei brevetti |  | 2008-07-01 | 2019-04-05 ([RU 2019 1221](https://fedlex.data.admin.ch/eli/oc/2019/230)) |
 | [0.232.141.21](0.232.141.21%20Regolamento%20di%20esecuzione%20del%20trattato%20sul%20diritto%20dei%20brevetti%20%282000%29.md) | Regolamento di esecuzione del 1° giugno 2000 del trattato sul diritto dei brevetti |  | 2008-07-01 | 2008-07-01 ([RU 2008 2677](https://fedlex.data.admin.ch/eli/oc/2008/374)) |
