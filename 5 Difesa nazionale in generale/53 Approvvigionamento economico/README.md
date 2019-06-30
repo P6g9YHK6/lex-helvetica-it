@@ -2,14 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
 | [531.1](531.1%20Ordinamento%20generale/) | Ordinamento generale | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="531.1%20Ordinamento%20generale/531.11%20Ordinanza%20sull%27approvvigionamento%20economico%20del%20Paese%20%28OAEP%29.md">531.11</a> Ordinanza del 10 maggio 2017 sull&#x27;approvvigionamento economico del Paese (OAEP)</details> |
-| [531.2](531.2%20Costituzione%20di%20scorte/) | Costituzione di scorte | <details><summary>12 atti, mostra il contenuto</summary>📂 <a href="531.2%20Costituzione%20di%20scorte/531.21%20Scorte%20obbligatorie%20volontarie/">531.21</a> Scorte obbligatorie volontarie (12)</details> |
+| [531.2](531.2%20Costituzione%20di%20scorte/) | Costituzione di scorte | <details><summary>13 atti, mostra il contenuto</summary>📂 <a href="531.2%20Costituzione%20di%20scorte/531.21%20Scorte%20obbligatorie%20volontarie/">531.21</a> Scorte obbligatorie volontarie (13)</details> |
 | [531.3](531.3%20Sfruttamento%20delle%20risorse%20indigene/) | Sfruttamento delle risorse indigene | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="531.3%20Sfruttamento%20delle%20risorse%20indigene/531.32%20Ordinanza%20sulla%20garanzia%20dell%27approvvigionamento%20con%20acqua%20potabile%20in%20situazioni%20di%20emergenza%20%28OAAE%29.md">531.32</a> Ordinanza del 20 novembre 1991 sulla garanzia dell&#x27;approvvigionamento con acqua potabile in situazioni di emergenza (OAAE)<br>📄 <a href="531.3%20Sfruttamento%20delle%20risorse%20indigene/531.35%20Ordinanza%20sull%27organizzazione%20del%20settore%20dell%27energia%20elettrica%20per%20garantire%E2%80%A6%20%28OOSE%29.md">531.35</a> Ordinanza del 10 maggio 2017 sull&#x27;organizzazione del settore dell&#x27;energia elettrica per garantire l&#x27;approvvigionamento economico del Paese (OOSE)</details> |
 | [531.4](531.4%20Trasporto/) | Trasporto | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="531.4%20Trasporto/531.40%20Ordinanza%20sull%27impiego%20e%20i%20compiti%20delle%20imprese%20di%20trasporto%20concessionarie%20in%20situazioni%E2%80%A6.md">531.40</a> Ordinanza del 4 novembre 2009 sull&#x27;impiego e i compiti delle imprese di trasporto concessionarie in situazioni particolari e straordinarie<br>📄 <a href="531.4%20Trasporto/531.44%20Ordinanza%20concernente%20la%20fideiussione%20di%20mutui%20per%20il%20finanziamento%20di%20navi%20svizzere%20d%27alto%20mare.md">531.44</a> Ordinanza del 14 giugno 2002 concernente la fideiussione di mutui per il finanziamento di navi svizzere d&#x27;alto mare</details> |
 | [531.8](531.8%20Misure%20preparatorie/) | Misure preparatorie | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="531.8%20Misure%20preparatorie/531.215.32%20Ordinanza%20sul%20centro%20di%20notifica%20per%20i%20medicamenti%20a%20uso%20umano%20d%27importanza%20vitale.md">531.215.32</a> Ordinanza del 12 agosto 2015 sul centro di notifica per i medicamenti a uso umano d&#x27;importanza vitale</details> |
