@@ -9,5 +9,5 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [722.100](722.100%20Legge%20sull%E2%80%99approvvigionamento%20idrico.md) | Legge sull’approvvigionamento idrico |  | 1994-08-05 | 2014-02-01 |
-| [722.300](722.300%20Legge%20sulle%20acque%20sotterranee.md) | Legge sulle acque sotterranee |  | 1979-04-01 | 2014-03-01 |
+| [722.300](722.300%20Legge%20sulle%20acque%20sotterranee.md) | Legge sulle acque sotterranee |  | 1979-04-01 | 2019-07-01 |
 | [722.310](722.310%20Regolamento%20della%20legge%20sulle%20acque%20sotterranee.md) | Regolamento della legge sulle acque sotterranee |  | 2004-01-01 | 2004-01-01 |
