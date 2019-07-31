@@ -8,9 +8,9 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [400.100](400.100%20Legge%20della%20scuola%20%28LSc%29.md) | Legge della scuola | LSc | 2004-12-17 | 2018-09-01 |
+| [400.100](400.100%20Legge%20della%20scuola%20%28LSc%29.md) | Legge della scuola | LSc | 2004-12-17 | 2019-08-01 |
 | [400.110](400.110%20Regolamento%20della%20legge%20della%20scuola%20%28RLSc%29.md) | Regolamento della legge della scuola | RLSc | 2005-07-01 | 2019-06-28 |
-| [400.120](400.120%20Regolamento%20sull%E2%80%99entit%C3%A0%20e%20le%20modalit%C3%A0%20di%20assegnazione%20del%20monte%20ore.md) | Regolamento sull’entità e le modalità di assegnazione del monte ore |  | 2005-09-01 | 2018-08-24 |
+| [400.120](400.120%20Regolamento%20sul%20monte%20ore%20scolastico.md) | Regolamento sul monte ore scolastico |  | 2005-09-01 | 2019-08-01 |
 | [400.140](400.140%20Regolamento%20sui%20corsi%20di%20lingua%20italiana%20e%20le%20attivit%C3%A0%20di%20integrazione.md) | Regolamento sui corsi di lingua italiana e le attività di integrazione |  | 2004-07-01 | 2018-01-01 |
 | [400.160](400.160%20Regolamento%20del%20Centro%20di%20risorse%20didattiche%20e%20digitali.md) | Regolamento del Centro di risorse didattiche e digitali |  | 2015-01-01 | 2015-01-01 |
 | [400.250](400.250%20Convenzione%20sull%E2%80%99organizzazione%20dell%E2%80%99insegnamento%20religioso%20e%20sullo%20statuto%20dell%E2%80%99insegnante%E2%80%A6.md) | Convenzione sull’organizzazione dell’insegnamento religioso e sullo statuto dell’insegnante di religione |  | 2002-07-12 | 2017-04-25 |
