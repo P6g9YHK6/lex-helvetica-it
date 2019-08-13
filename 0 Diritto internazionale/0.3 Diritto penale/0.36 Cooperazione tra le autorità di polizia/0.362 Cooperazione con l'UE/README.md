@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 71](https://img.shields.io/badge/Atti-71-A3261F)
+![Atti: 72](https://img.shields.io/badge/Atti-72-A3261F)
 
 ## Atti
 
@@ -79,3 +79,4 @@
 | [0.362.380.081](0.362.380.081%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 29 aprile 2019 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2019/592 che modifica il regolamento (UE) 2018/1806 che adotta l'elenco dei paesi terzi i cui cittadini devono essere in possesso del visto all'atto dell'attraversamento delle frontiere esterne (Sviluppo dell'acquis di Schengen) |  | 2019-04-29 | 2019-04-29 ([RU 2019 1403](https://fedlex.data.admin.ch/eli/oc/2019/274)) |
 | [0.362.380.082](0.362.380.082%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 16 giugno 2017 tra la Svizzera e l'Unione europea concernente il recepimento della direttiva (UE) 2017/853 che modifica la direttiva 91/477/CEE relativa al controllo dell'acquisizione e della detenzione di armi (Sviluppo dell'acquis di Schengen) |  | 2019-05-23 | 2019-05-23 ([RU 2019 2415](https://fedlex.data.admin.ch/eli/oc/2019/449)) |
 | [0.362.380.083](0.362.380.083%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 10 luglio 2019 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2019/1240 relativo alla creazione di una rete europea di funzionari di collegamento incaricati dell'immigrazione (Sviluppo dell'acquis di Schengen) |  | 2019-07-10 | 2019-07-10 ([RU 2019 2541](https://fedlex.data.admin.ch/eli/oc/2019/468)) |
+| [0.362.380.084](0.362.380.084%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%20del%20regolamento%20%28UE%29%E2%80%A6%20%28codice%20dei%20visti%29.md) | Scambio di note del 14 agosto 2019 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2019/1155 modifica del regolamento (CE) n. 810/2009 che istituisce un codice comunitario dei visti (codice dei visti) |  | 2019-08-14 | 2019-08-14 ([RU 2019 2941](https://fedlex.data.admin.ch/eli/oc/2019/534)) |
