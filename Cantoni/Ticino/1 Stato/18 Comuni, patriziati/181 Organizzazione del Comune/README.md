@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [181.100](181.100%20Legge%20organica%20comunale%20%28LOC%29.md) | Legge organica comunale | LOC | 2006-01-01 | 2019-07-01 |
+| [181.100](181.100%20Legge%20organica%20comunale%20%28LOC%29.md) | Legge organica comunale | LOC | 2006-01-01 | 2019-09-01 |
 | [181.110](181.110%20Regolamento%20di%20applicazione%20della%20legge%20organica%20comunale%20%28RALOC%29.md) | Regolamento di applicazione della legge organica comunale | RALOC | 2000-01-01 | 2019-07-01 |
 | [181.120](181.120%20Regolamento%20concernente%20la%20certificazione%20cantonale%20dei%20sistemi%20di%20gestione%20della%20qualit%C3%A0%20nei%20Comuni.md) | Regolamento concernente la certificazione cantonale dei sistemi di gestione della qualità nei Comuni |  | 2014-09-01 | 2014-09-01 |
 | [181.210](181.210%20Regolamento%20per%20un%20modello%20unico%20di%20tariffa.md) | Regolamento per un modello unico di tariffa |  | 2003-12-30 | 2003-12-30 |
