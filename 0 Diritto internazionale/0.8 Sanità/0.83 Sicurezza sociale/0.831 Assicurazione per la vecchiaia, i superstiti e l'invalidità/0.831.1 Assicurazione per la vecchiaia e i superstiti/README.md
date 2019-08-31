@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 110](https://img.shields.io/badge/Atti-110-A3261F)
+![Atti: 111](https://img.shields.io/badge/Atti-111-A3261F)
 
 ## Atti
 
@@ -79,6 +79,7 @@
 | [0.831.109.463.1](0.831.109.463.1%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Giappone%20%282010%29.md) | Convenzione del 22 ottobre 2010 di sicurezza sociale tra la Confederazione Svizzera e il Giappone |  | 2012-03-01 | 2012-03-01 ([RU 2012 1577](https://fedlex.data.admin.ch/eli/oc/2012/227)) |
 | [0.831.109.463.11](0.831.109.463.11%20Accordo%20amministrativo%20per%20l%E2%80%99applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Giappone%20%282011%29.md) | Accordo amministrativo del 30 giugno 2011 per l’applicazione della Convenzione di sicurezza sociale tra la Confederazione Svizzera e il Giappone |  | 2012-03-01 | 2012-03-01 ([RU 2021 126](https://fedlex.data.admin.ch/eli/oc/2021/126)) |
 | [0.831.109.475.1](0.831.109.475.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20del%20Kosovo%20%282018%29.md) | Convenzione dell' 8 giugno 2018 di sicurezza sociale tra la Confederazione Svizzera e la Repubblica del Kosovo |  | 2019-09-01 | 2019-09-01 ([RU 2019 2597](https://fedlex.data.admin.ch/eli/oc/2019/484)) |
+| [0.831.109.475.11](0.831.109.475.11%20Accordo%20amministrativo%20concernente%20l%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20con%E2%80%A6%20%282018%29.md) | Accordo dell' 8 giugno 2018 amministrativo concernente l'applicazione della Convenzione di sicurezza sociale tra la Confederazione Svizzera e la Repubblica del Kosovo |  | 2019-09-01 | 2019-09-01 ([RU 2019 2617](https://fedlex.data.admin.ch/eli/oc/2019/486)) |
 | [0.831.109.514.1](0.831.109.514.1%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Principato%20del%20Liechtenstein%20%28con%20Protocollo%20finale%29.md) | Convenzione dell'8 marzo 1989 di sicurezza sociale tra la Confederazione Svizzera e il Principato del Liechtenstein (con Protocollo finale) |  | 1990-05-01 | 2002-08-14 ([RU 1990 637](https://fedlex.data.admin.ch/eli/oc/1990/637_637_637)) |
 | [0.831.109.514.11](0.831.109.514.11%20Primo%20Accordo%20aggiuntivo%20alla%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Principato%E2%80%A6%20%281996%29.md) | Primo Accordo aggiuntivo del 9 febbraio 1996 alla Convenzione di sicurezza sociale dell'8 marzo 1989 tra la Confederazione Svizzera e il Principato del Liechtenstein |  | 1996-11-01 | 2002-08-14 ([RU 1997 1569](https://fedlex.data.admin.ch/eli/oc/1997/1569_1569_1569)) |
 | [0.831.109.514.12](0.831.109.514.12%20Accordo%20amministrativo%20concernente%20le%20modalit%C3%A0%20di%20applicazione%20della%20Convenzione%20di%20sicurezza%E2%80%A6%20%281990%29.md) | Accordo amministrativo del 16 marzo 1990 concernente le modalità di applicazione della Convenzione di sicurezza sociale tra la Confederazione Svizzera e il Principato del Liechtenstein |  | 1990-05-01 | 1990-05-01 ([RU 1990 656](https://fedlex.data.admin.ch/eli/oc/1990/656_656_656)) |
