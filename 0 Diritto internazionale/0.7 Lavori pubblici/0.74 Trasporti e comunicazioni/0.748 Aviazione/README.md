@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 188](https://img.shields.io/badge/Atti-188-A3261F)
+![Atti: 189](https://img.shields.io/badge/Atti-189-A3261F)
 
 ## Atti
 
@@ -85,6 +85,7 @@
 | [0.748.127.194.16](0.748.127.194.16%20Accordo%20con%20il%20Governi%20di%20Hong%20Kong%20relativo%20ai%20servizi%20aerei%20%28con%20All.%29.md) | Accordo del 26 gennaio 1988 tra il Consiglio federale svizzero e il Governi di Hong Kong relativo ai servizi aerei (con  All.) |  | 1993-02-01 | 2007-03-26 ([RU 1993 1512](https://fedlex.data.admin.ch/eli/oc/1993/1512_1512_1512)) |
 | [0.748.127.194.18](0.748.127.194.18%20Accordo%20con%20la%20Repubblica%20popolare%20d%27Ungheria%20concernente%20i%20trasporti%20aerei%20regolari%20%281967%29.md) | Accordo del 19 luglio 1967 tra la Confederazione Svizzera e la Repubblica popolare d'Ungheria concernente i trasporti aerei regolari |  | 1968-07-22 | 2004-09-30 ([RU 1968 1053](https://fedlex.data.admin.ch/eli/oc/1968/1097_1137_1053)) |
 | [0.748.127.194.23](0.748.127.194.23%20Accordo%20con%20il%20Governo%20della%20Repubblica%20dell%27India%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 2 maggio 2001 tra il Consiglio federale svizzero e il Governo della Repubblica dell'India concernente il traffico aereo di linea (con all.) |  | 2002-01-11 | 2017-12-07 ([RU 2021 520](https://fedlex.data.admin.ch/eli/oc/2021/520)) |
+| [0.748.127.194.27](0.748.127.194.27%20Accordo%20con%20il%20Governo%20della%20Repubblica%20d%27Indonesia%20concernente%20il%20traffico%20aereo%20di%20linea%20%282016%29.md) | Accordo del 31 marzo 2016 tra il Consiglio Federale Svizzero e il Governo della Repubblica d'Indonesia concernente il traffico aereo di linea |  | 2019-09-09 | 2019-09-09 ([RU 2019 3015](https://fedlex.data.admin.ch/eli/oc/2019/549)) |
 | [0.748.127.194.32](0.748.127.194.32%20Accordo%20concernente%20i%20servizi%20aerei%20con%20il%20Regno%20dell%27Iraq%20%281952%29.md) | Accordo del 31 marzo 1952 concernente i servizi aerei tra la Svizzera e il Regno dell'Iraq |  | 1956-06-30 | 1962-04-01 ([RU 1953 1275](https://fedlex.data.admin.ch/eli/oc/1953/1207_1233_1275)) |
 | [0.748.127.194.36](0.748.127.194.36%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Islamica%20dell%27Iran%20concernente%20i%20trasporti%20aerei%20%28con%20all.%29.md) | Accordo del 24 maggio 2004 tra il Consiglio federale svizzero e il Governo della Repubblica Islamica dell'Iran concernente i trasporti aerei (con all.) |  | 2007-01-16 | 2007-01-16 ([RU 2007 443](https://fedlex.data.admin.ch/eli/oc/2007/92)) |
 | [0.748.127.194.41](0.748.127.194.41%20Accordo%20provvisorio%20concernente%20le%20aviolinee%20con%20l%27Irlanda%20%281948%29.md) | Accordo provvisorio del 6 maggio 1948 concernente le aviolinee tra la Svizzera e l'Irlanda |  | 1948-05-06 | 1957-11-07 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
