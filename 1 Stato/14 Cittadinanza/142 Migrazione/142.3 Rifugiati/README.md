@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -14,4 +14,3 @@
 | [142.312](142.312%20Ordinanza%202%20sull%27asilo%20relativa%20alle%20questioni%20finanziarie%20%28Ordinanza%202%20sull%27asilo%2C%20OAsi%202%29.md) | Ordinanza 2 dell' 11 agosto 1999 sull'asilo relativa alle questioni finanziarie (Ordinanza 2 sull'asilo, OAsi 2) | OAsi 2 | 1999-10-01 | 2019-05-01 ([RU 2019 1233](https://fedlex.data.admin.ch/eli/oc/2019/235)) |
 | [142.314](142.314%20Ordinanza%203%20sull%27asilo%20relativa%20al%20trattamento%20di%20dati%20personali%20%28Ordinanza%203%20sull%27asilo%2C%20OAsi%203%29.md) | Ordinanza 3 dell' 11 agosto 1999 sull'asilo relativa al trattamento di dati personali (Ordinanza 3 sull'asilo, OAsi 3) | OAsi 3 | 1999-10-01 | 2019-06-01 ([RU 2019 1437](https://fedlex.data.admin.ch/eli/oc/2019/281)) |
 | [142.316](142.316%20Ordinanza%20concernente%20la%20procedura%20d%27approvazione%20dei%20piani%20nel%20settore%20dell%27asilo%20%28OAPA%29.md) | Ordinanza del 25 ottobre 2017 concernente la procedura d'approvazione dei piani nel settore dell'asilo (OAPA) | OAPA | 2018-01-01 | 2018-01-01 ([RU 2017 6175](https://fedlex.data.admin.ch/eli/oc/2017/687)) |
-| [142.318.1](142.318.1%20Ordinanza%20sullo%20svolgimento%20di%20fasi%20di%20test%20relative%20alle%20misure%E2%80%A6%20%28Ordinanza%20sulle%20fasi%20di%20test%2C%20OTest%29.md) | Ordinanza del 4 settembre 2013 sullo svolgimento di fasi di test relative alle misure di accelerazione nel settore dell'asilo (Ordinanza sulle fasi di test, OTest) | OTest | 2013-10-01 | 2017-03-01 ([RU 2017 563](https://fedlex.data.admin.ch/eli/oc/2017/100)) |
