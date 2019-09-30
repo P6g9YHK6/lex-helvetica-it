@@ -2,14 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [507.100](507.100%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sulle%20derrate%E2%80%A6%20%28Ordinanza%20sulle%20derrate%20alimentari%29.md) | Ordinanza d'esecuzione della legge federale sulle derrate alimentari e gli oggetti d'uso | Ordinanza sulle derrate alimentari | 1996-07-01 | 2011-01-01 ([GR 2010-053](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2296/pdf_file)) |
-| [507.210](507.210%20Ordinanza%20sui%20bagni%20pubblici%20e%20whirlpool.md) | Ordinanza sui bagni pubblici e whirlpool |  | 1998-12-01 | 1998-12-01 |
 | [507.310](507.310%20Ordinanza%20sulle%20tasse%20nei%20settori%20delle%20derrate%20alimentari%2C%20dei%20prodotti%20chimici%E2%80%A6%20%28OTACEE%29.md) | Ordinanza sulle tasse nei settori delle derrate alimentari, dei prodotti chimici e dell'equilibrio ecologico | OTACEE | 2009-01-01 | 2019-10-01 ([GR 2019-019](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3574/pdf_file)) |
 | [507.400](507.400%20Ordinanza%20cantonale%20sull%27igiene%20delle%20carni.md) | Ordinanza cantonale sull'igiene delle carni |  | 2000-01-01 | 2011-01-01 ([GR 2010-053](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2296/pdf_file)) |
 | [507.410](507.410%20Tariffario%20delle%20indennit%C3%A0%20per%20controllori%20delle%20carni.md) | Tariffario delle indennità per controllori delle carni |  | 2000-01-01 | 2007-01-01 ([GR 2006-051](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1336/pdf_file)) |
