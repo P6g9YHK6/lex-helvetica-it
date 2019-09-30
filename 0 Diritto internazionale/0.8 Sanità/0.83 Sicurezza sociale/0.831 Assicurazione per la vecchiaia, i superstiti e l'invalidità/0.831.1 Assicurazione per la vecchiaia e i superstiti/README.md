@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 112](https://img.shields.io/badge/Atti-112-A3261F)
+![Atti: 113](https://img.shields.io/badge/Atti-113-A3261F)
 
 ## Atti
 
@@ -29,6 +29,7 @@
 | [0.831.109.172.1](0.831.109.172.1%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Regno%20del%20Belgio%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 24 settembre 1975 tra la Confederazione Svizzera e il Regno del Belgio (con Protocollo finale) |  | 1977-05-01 | 1977-05-01 ([RU 1977 709](https://fedlex.data.admin.ch/eli/oc/1977/709_709_709)) |
 | [0.831.109.172.12](0.831.109.172.12%20Accordo%20amministrativo%20sull%27applicazione%20della%20Convenzione%20di%20sicurezza%20socialeconclusa%20con%E2%80%A6%20%281978%29.md) | Accordo amministrativo del 30 novembre 1978 sull'applicazione della Convenzione di sicurezza sociale conclusa tra la Confederazione Svizzera e il Regno del Belgio il 24 settembre 1975 |  | 1977-05-01 | 1977-05-01 ([RU 1979 721](https://fedlex.data.admin.ch/eli/oc/1979/721_721_721)) |
 | [0.831.109.198.1](0.831.109.198.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20Federativa%20del%20Brasile%20%282014%29.md) | Convenzione del 3 aprile 2014 di sicurezza sociale tra la Confederazione Svizzera e la Repubblica Federativa del Brasile |  | 2019-10-01 | 2019-10-01 ([RU 2019 2863](https://fedlex.data.admin.ch/eli/oc/2019/522)) |
+| [0.831.109.198.11](0.831.109.198.11%20Accordo%20amministrativo%20concernente%20l%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20con%E2%80%A6%20%282018%29.md) | Accordo amministrativo del 25 luglio 2018 concernente l'applicazione della Convenzione di sicurezza sociale tra la Confederazione Svizzera e la Repubblica Federativa del Brasile |  | 2019-10-01 | 2019-10-01 ([RU 2019 2881](https://fedlex.data.admin.ch/eli/oc/2019/524)) |
 | [0.831.109.214.1](0.831.109.214.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20di%20Bulgaria%20%282006%29.md) | Convenzione di sicurezza sociale del 15 marzo 2006 fra la Confederazione Svizzera e la Repubblica di Bulgaria |  | 2007-12-01 | 2007-12-01 ([RU 2007 6967](https://fedlex.data.admin.ch/eli/oc/2007/903)) |
 | [0.831.109.232.1](0.831.109.232.1%20Convenzione%20di%20sicurezza%20sociale%20con%20il%20Canada%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 24 febbraio 1994 tra la Confederazione Svizzera e il Canada (con Protocollo finale) |  | 1995-10-01 | 1995-10-01 ([RU 1995 4282](https://fedlex.data.admin.ch/eli/oc/1995/4282_4282_4282)) |
 | [0.831.109.232.12](0.831.109.232.12%20Accordo%20amministrativo%20concernente%20le%20modalit%C3%A0%20di%20applicazione%20della%20Convenzione%20di%20sicurezza%E2%80%A6%20%281994%29.md) | Accordo amministrativo del 24 febbraio 1994 concernente le modalità di applicazione della Convenzione di sicurezza sociale tra la Confederazione Svizzera e il Canada, conclusa il 24 febbraio 1994 |  | 1995-10-01 | 1995-10-01 ([RU 1995 4296](https://fedlex.data.admin.ch/eli/oc/1995/4296_4296_4296)) |
