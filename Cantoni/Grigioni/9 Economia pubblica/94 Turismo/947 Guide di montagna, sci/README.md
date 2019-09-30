@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [947.100](947.100%20Legge%20sulle%20guide%20di%20montagna%20e%20sullo%20sci.md) | Legge sulle guide di montagna e sullo sci |  | 2000-12-11 | 2011-01-01 ([GR 2010-045](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2269/pdf_file)) |
-| [947.200](947.200%20Disposizioni%20esecutive%20della%20legge%20sulle%20guide%20di%20montagna%20e%20sullo%20sci.md) | Disposizioni esecutive della legge sulle guide di montagna e sullo sci |  | 2004-09-09 | 2014-01-01 ([GR 2013-023](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2782/pdf_file)) |
+| [947.200](947.200%20Disposizioni%20esecutive%20della%20legge%20sulle%20guide%20di%20montagna%20e%20sullo%20sci.md) | Disposizioni esecutive della legge sulle guide di montagna e sullo sci |  | 2004-09-09 | 2019-10-01 ([GR 2019-018](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3571/pdf_file)) |
