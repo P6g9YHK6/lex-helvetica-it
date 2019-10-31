@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -15,4 +15,5 @@
 | [311.039.3](311.039.3%20Ordinanza%20sulle%20misure%20di%20prevenzione%20dei%20reati%20in%20materia%20di%20tratta%20di%20esseri%20umani%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 23 ottobre 2013 sulle misure di prevenzione dei reati in materia di tratta di esseri umani (Ordinanza contro la tratta di esseri umani) |  | 2014-01-01 | 2014-01-01 ([RU 2013 3625](https://fedlex.data.admin.ch/eli/oc/2013/680)) |
 | [311.039.4](311.039.4%20Ordinanza%20sulle%20misure%20di%20prevenzione%20dei%20reati%20in%20materia%20di%20prostituzione.md) | Ordinanza del 18 novembre 2015 sulle misure di prevenzione dei reati in materia di prostituzione |  | 2016-01-01 | 2016-01-01 ([RU 2015 4905](https://fedlex.data.admin.ch/eli/oc/2015/800)) |
 | [311.039.5](311.039.5%20Ordinanza%20sulle%20misure%20volte%20a%20prevenire%20e%20combattere%20la%20radicalizzazione%20e%20l%27estremismo%20violento%E2%80%A6.md) | Ordinanza del 16 maggio 2018 sulle misure volte a prevenire e combattere la radicalizzazione e l'estremismo violento (Ordinanza contro la radicalizzazione e l'estremismo) |  | 2018-07-01 | 2018-07-01 ([RU 2018 2343](https://fedlex.data.admin.ch/eli/oc/2018/335)) |
+| [311.039.6](311.039.6%20Ordinanza%20sulle%20misure%20a%20sostegno%20della%20sicurezza%20delle%20minoranze%20bisognose%20di%20particolare%E2%80%A6%20%28OMSM%29.md) | Ordinanza del 9 ottobre 2019 sulle misure a sostegno della sicurezza delle minoranze bisognose di particolare protezione (OMSM) | OMSM | 2019-11-01 | 2019-11-01 ([RU 2019 3173](https://fedlex.data.admin.ch/eli/oc/2019/584)) |
 | [311.1](311.1%20Legge%20federale%20sul%20diritto%20penale%20minorile%20%28Diritto%20penale%20minorile%2C%20DPMin%29.md) | Legge federale del 20 giugno 2003 sul diritto penale minorile (Diritto penale minorile, DPMin) | DPMin | 2007-01-01 | 2019-07-01 ([RU 2019 1809](https://fedlex.data.admin.ch/eli/oc/2019/336)) |
