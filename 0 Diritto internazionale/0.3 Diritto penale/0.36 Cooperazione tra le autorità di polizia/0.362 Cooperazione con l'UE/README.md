@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 73](https://img.shields.io/badge/Atti-73-A3261F)
+![Atti: 74](https://img.shields.io/badge/Atti-74-A3261F)
 
 ## Atti
 
@@ -81,3 +81,4 @@
 | [0.362.380.083](0.362.380.083%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 10 luglio 2019 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2019/1240 relativo alla creazione di una rete europea di funzionari di collegamento incaricati dell'immigrazione (Sviluppo dell'acquis di Schengen) |  | 2019-07-10 | 2019-07-10 ([RU 2019 2541](https://fedlex.data.admin.ch/eli/oc/2019/468)) |
 | [0.362.380.084](0.362.380.084%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%20del%20regolamento%20%28UE%29%E2%80%A6%20%28codice%20dei%20visti%29.md) | Scambio di note del 14 agosto 2019 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2019/1155 modifica del regolamento (CE) n. 810/2009 che istituisce un codice comunitario dei visti (codice dei visti) |  | 2019-08-14 | 2019-08-14 ([RU 2019 2941](https://fedlex.data.admin.ch/eli/oc/2019/534)) |
 | [0.362.380.087](0.362.380.087%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 14 febbraio 2018 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2017/2225 che modifica il regolamento (UE) 2016/399 per quanto riguarda l'uso del sistema di ingressi/uscite (Sviluppo dell'acquis di Schengen) |  | 2019-11-07 | 2019-11-07 ([RU 2020 1377](https://fedlex.data.admin.ch/eli/oc/2020/265)) |
+| [0.362.380.088](0.362.380.088%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 14 febbraio 2018 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2017/2226 che istituisce un sistema di ingressi/uscite (EES) e che modifica la Convenzione di applicazione dell'Accordo di Schengen e i regolamenti (CE) n. 767/2008 e (UE) n. 1077/2011 (Sviluppo dell'acquis di Schengen) |  | 2019-11-07 | 2019-11-07 ([RU 2020 1379](https://fedlex.data.admin.ch/eli/oc/2020/266)) |
