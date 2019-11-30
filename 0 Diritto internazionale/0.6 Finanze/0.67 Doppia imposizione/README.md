@@ -2,12 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 127](https://img.shields.io/badge/Atti-127-A3261F)
+![Atti: 128](https://img.shields.io/badge/Atti-128-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
+| [0.671.1](0.671.1%20Convenzione%20multilaterale%20per%20l%27attuazione%20di%20misure%20relative%20alle%20convenzioni%20fiscali%E2%80%A6%20%282016%29.md) | Convenzione multilaterale per l'attuazione di misure relative alle convenzioni fiscali finalizzate a prevenire l'erosione della base imponibile e il trasferimento degli utili |  | 2019-12-01 | 2019-12-01 ([RU 2020 2625](https://fedlex.data.admin.ch/eli/oc/2020/485)) |
 | [0.672.911.82](0.672.911.82%20Convenzione%20con%20la%20Repubblica%20del%20Sudafrica%20intesa%20a%20evitare%20la%20doppia%20imposizione%E2%80%A6%20%28con%20prot.%29.md) | Convenzione dell' 8 maggio 2007 tra la Confederazione Svizzera e la Repubblica del Sudafrica intesa a evitare la doppia imposizione in materia di imposte sul reddito (con prot.) |  | 2009-01-27 | 2009-01-27 ([RU 2009 991](https://fedlex.data.admin.ch/eli/oc/2009/152)) |
 | [0.672.912.31](0.672.912.31%20Convenzione%20con%20la%20Repubblica%20di%20Albania%20per%20evitare%20le%20doppie%20imposizioni%20in%20materia%E2%80%A6%20%28con%20prot.%29.md) | Convenzione del 12 novembre 1999 tra la Confederazione Svizzera e la Repubblica di Albania per evitare le doppie imposizioni in materia d'imposte sul reddito e sul patrimonio (con prot.) |  | 2000-12-21 | 2016-12-01 ([RU 2001 2517](https://fedlex.data.admin.ch/eli/oc/2001/374)) |
 | [0.672.912.71](0.672.912.71%20Convenzione%20con%20la%20Repubblica%20Algerina%20Democratica%20e%20Popolare%20intesa%20a%20evitare%20la%20doppia%E2%80%A6%20%28con%20prot.%29.md) | Convenzione del 3 giugno 2006 tra la Confederazione Svizzera e la Repubblica Algerina Democratica e Popolare intesa a evitare la doppia imposizione in materia di imposte sul reddito e sul patrimonio (con prot.) |  | 2009-02-09 | 2009-02-09 ([RU 2009 1713](https://fedlex.data.admin.ch/eli/oc/2009/254)) |
