@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -28,4 +28,5 @@
 | [642.132](642.132%20Ordinanza%20sui%20provvedimenti%20speciali%20d%27inchiesta%20dell%27Amministrazione%20federale%20delle%20contribuzioni.md) | Ordinanza del 31 agosto 1992 sui provvedimenti speciali d'inchiesta dell'Amministrazione federale delle contribuzioni |  | 1995-01-01 | 1995-01-01 ([RU 1992 1799](https://fedlex.data.admin.ch/eli/oc/1992/1799_1799_1799)) |
 | [642.14](642.14%20Legge%20federale%20sull%27armonizzazione%20delle%20imposte%20dirette%20dei%20Cantoni%20e%20dei%20Comuni%20%28LAID%29.md) | Legge federale del 14 dicembre 1990 sull'armonizzazione delle imposte dirette dei Cantoni e dei Comuni (LAID) | LAID | 1993-01-01 | 2020-01-01 ([RU 2019 2413](https://fedlex.data.admin.ch/eli/oc/2019/448)) |
 | [642.141](642.141%20Ordinanza%20sull%27applicazione%20della%20legge%20federale%20sull%27armonizzazione%20delle%20imposte%20dirette%20nei%E2%80%A6.md) | Ordinanza del 9 marzo 2001 sull'applicazione della legge federale sull'armonizzazione delle imposte dirette nei rapporti intercantonali |  | 2001-01-01 | 2014-01-01 ([RU 2013 2773](https://fedlex.data.admin.ch/eli/oc/2013/569)) |
+| [642.142.1](642.142.1%20Ordinanza%20sull%27imposizione%20ad%20aliquota%20ridotta%20degli%20utili%E2%80%A6%20%28Ordinanza%20sul%20patent%20box%29.md) | Ordinanza del 13 novembre 2019 sull'imposizione ad aliquota ridotta degli utili da brevetti e diritti analoghi (Ordinanza sul <i>patent box</i>) |  | 2020-01-01 | 2020-01-01 ([RU 2019 3865](https://fedlex.data.admin.ch/eli/oc/2019/699)) |
 | [642.142.2](642.142.2%20Ordinanza%20concernente%20la%20deduzione%20fiscale%20sull%27autofinanziamento%20delle%20persone%20giuridiche.md) | Ordinanza del 13 novembre 2019 concernente la deduzione fiscale sull'autofinanziamento delle persone giuridiche |  | 2020-01-01 | 2020-01-01 ([RU 2019 3869](https://fedlex.data.admin.ch/eli/oc/2019/700)) |
