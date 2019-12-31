@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [920.100](920.100%20Legge%20cantonale%20sulle%20foreste%20%28LCFo%29.md) | Legge cantonale sulle foreste | LCFo | 2000-11-26 | 2013-01-01 ([GR 2012-045](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2647/pdf_file)) |
+| [920.100](920.100%20Legge%20cantonale%20sulle%20foreste%20%28LCFo%29.md) | Legge cantonale sulle foreste | LCFo | 2000-11-26 | 2020-01-01 ([GR 2019-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3625/pdf_file)) |
 | [920.110](920.110%20Ordinanza%20cantonale%20sulle%20foreste%20%28OCFo%29.md) | Ordinanza cantonale sulle foreste | OCFo | 2005-11-01 | 2017-07-01 ([GR 2017-018](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3310/pdf_file)) |
 | [920.600](920.600%20Ordinanza%20sulla%20pianificazione%20forestale%20%28OPiF%29.md) | Ordinanza sulla pianificazione forestale | OPiF | 1998-10-27 | 2014-09-01 ([GR 2014-015](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2890/pdf_file)) |
 | [920.750](920.750%20Accordo%20sullo%20sviluppo%20e%20sulla%20gestione%20della%20Scuola%20forestale%20intercantonale%20di%20Maienfeld%20%28SFIM%29.md) | Accordo sullo sviluppo e sulla gestione della Scuola forestale intercantonale di Maienfeld (SFIM) |  | 1993-01-01 | 1993-01-01 |
