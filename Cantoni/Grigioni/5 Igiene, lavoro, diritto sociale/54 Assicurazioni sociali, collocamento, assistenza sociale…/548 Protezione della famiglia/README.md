@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [548.100](548.100%20Legge%20sugli%20assegni%20familiari%20%28LAF%29.md) | Legge sugli assegni familiari | LAF | 2005-01-01 | 2013-01-01 ([GR 2012-065](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2707/pdf_file)) |
-| [548.120](548.120%20Disposizioni%20esecutive%20della%20legge%20sugli%20assegni%20familiari%20%28DE%20LAF%29.md) | Disposizioni esecutive della legge sugli assegni familiari | DE LAF | 2005-01-01 | 2018-01-01 ([GR 2017-036](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3364/pdf_file)) |
+| [548.120](548.120%20Disposizioni%20esecutive%20della%20legge%20sugli%20assegni%20familiari%20%28DE%20LAF%29.md) | Disposizioni esecutive della legge sugli assegni familiari | DE LAF | 2005-01-01 | 2020-01-01 ([GR 2019-023](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3607/pdf_file)) |
 | [548.130](548.130%20Convenzione%20intercantonale%20sulla%20competenza%20delle%20Casse%20per%20assegni%20familiari.md) | Convenzione intercantonale del 20 febbraio 1989 sulla competenza delle Casse per assegni familiari |  | 1989-02-20 | 1989-02-20 |
 | [548.200](548.200%20Legge%20sugli%20assegni%20maternit%C3%A0.md) | Legge sugli assegni maternità |  | 1996-01-01 | 2009-08-01 |
 | [548.210](548.210%20Disposizioni%20di%20attuazione%20della%20legge%20sugli%20assegni%20maternit%C3%A0.md) | Disposizioni di attuazione della legge sugli assegni maternità |  | 1998-12-01 | 1998-12-01 |
