@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [170.32](170.32%20Legge%20federale%20su%20la%20responsabilit%C3%A0%20della%20Confederazione%E2%80%A6%20%28Legge%20sulla%20responsabilit%C3%A0%2C%20LResp%29.md) | Legge federale del 14 marzo 1958 su la responsabilità della Confederazione, dei membri delle autorità federali e dei funzionari federali (Legge sulla responsabilità, LResp) | LResp | 1959-01-01 | 2011-12-05 ([RU 2011 4627](https://fedlex.data.admin.ch/eli/oc/2011/663)) |
+| [170.32](170.32%20Legge%20federale%20su%20la%20responsabilit%C3%A0%20della%20Confederazione%E2%80%A6%20%28Legge%20sulla%20responsabilit%C3%A0%2C%20LResp%29.md) | Legge federale del 14 marzo 1958 su la responsabilità della Confederazione, dei membri delle autorità federali e dei funzionari federali (Legge sulla responsabilità, LResp) | LResp | 1959-01-01 | 2020-01-01 ([RU 2008 447](https://fedlex.data.admin.ch/eli/oc/2008/112)) |
 | [170.321](170.321%20Ordinanza%20concernente%20la%20legge%20sulla%20responsabilit%C3%A0.md) | Ordinanza del 30 dicembre 1958 concernente la legge sulla responsabilità |  | 1959-01-01 | 2013-07-01 ([RU 2013 1515](https://fedlex.data.admin.ch/eli/oc/2013/354)) |
