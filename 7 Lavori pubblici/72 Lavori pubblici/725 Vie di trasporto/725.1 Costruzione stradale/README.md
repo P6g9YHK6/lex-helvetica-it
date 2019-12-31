@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -12,7 +12,6 @@
 | [725.111](725.111%20Ordinanza%20sulle%20strade%20nazionali%20%28OSN%29.md) | Ordinanza del 7 novembre 2007 sulle strade nazionali (OSN) | OSN | 2008-01-01 | 2020-01-01 ([RU 2019 3459](https://fedlex.data.admin.ch/eli/oc/2019/632)) |
 | [725.111.31](725.111.31%20Ordinanza%20del%20DATEC%20concernente%20l%27acquisto%20di%20terreni%20per%20il%20completamento%20della%20rete%20delle%20strade%E2%80%A6.md) | Ordinanza del DATEC del 4 dicembre 2007 concernente l'acquisto di terreni per il completamento della rete delle strade nazionali approvata |  | 2008-01-01 | 2008-01-01 ([RU 2007 7057](https://fedlex.data.admin.ch/eli/oc/2007/922)) |
 | [725.112.1](725.112.1%20Decreto%20federale%20sulla%20fase%20di%20potenziamento%202019%20delle%20strade%20nazionali.md) | Decreto federale del 21 giugno 2019 sulla fase di potenziamento 2019 delle strade nazionali |  | 2020-01-01 | 2020-01-01 ([RU 2019 4767](https://fedlex.data.admin.ch/eli/oc/2019/784)) |
-| [725.113.11](725.113.11%20Decreto%20federale%20concernente%20la%20rete%20delle%20strade%20nazionali.md) | Decreto federale del 21 giugno 1960 concernente la rete delle strade nazionali |  | 1960-06-21 | 2002-01-01 ([RU 2001 3090](https://fedlex.data.admin.ch/eli/oc/2001/464)) |
 | [725.116.2](725.116.2%20Legge%20federale%20concernente%20l%27utilizzazione%20dell%27imposta%20sugli%20oli%20minerali%20a%20destinazione%E2%80%A6%20%28LUMin%29.md) | Legge federale del 22 marzo 1985 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale e aereo (LUMin) | LUMin | 1985-01-01 | 2020-01-01 ([RU 1998 2308](https://fedlex.data.admin.ch/eli/oc/1998/2308_2308_2308)) |
 | [725.116.21](725.116.21%20Ordinanza%20concernente%20l%27utilizzazione%20dell%27imposta%20sugli%20oli%20minerali%20a%20destinazione%20vincolata%E2%80%A6%20%28OUMin%29.md) | Ordinanza del 7 novembre 2007 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale (OUMin) | OUMin | 2008-01-01 | 2020-01-01 ([RU 2017 6801](https://fedlex.data.admin.ch/eli/oc/2017/760)) |
 | [725.116.214](725.116.214%20Ordinanza%20del%20DATEC%20concernente%20i%20termini%20e%20il%20calcolo%20dei%20contributi%20per%20i%20provvedimenti%E2%80%A6%20%28OCPTA%29.md) | Ordinanza del DATEC del 20 dicembre 2017 concernente i termini e il calcolo dei contributi per i provvedimenti nell'ambito del programma Traffico d'agglomerato (OCPTA) | OCPTA | 2018-02-01 | 2018-02-01 ([RU 2018 73](https://fedlex.data.admin.ch/eli/oc/2018/23)) |
