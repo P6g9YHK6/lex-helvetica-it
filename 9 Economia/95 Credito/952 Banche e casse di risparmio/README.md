@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [952.0](952.0%20Legge%20federale%20sulle%20banche%20e%20le%20casse%20di%20risparmio%20%28Legge%20sulle%20banche%2C%20LBCR%29.md) | Legge federale dell'8 novembre 1934 sulle banche e le casse di risparmio (Legge sulle banche, LBCR) | LBCR | 1935-03-01 | 2019-01-01 ([RU 2018 3263](https://fedlex.data.admin.ch/eli/oc/2018/527)) |
 | [952.02](952.02%20Ordinanza%20sulle%20banche%20e%20le%20casse%20di%20risparmio%20%28Ordinanza%20sulle%20banche%2C%20OBCR%29.md) | Ordinanza del 30 aprile 2014 sulle banche e le casse di risparmio (Ordinanza sulle banche, OBCR) | OBCR | 2015-01-01 | 2020-01-01 ([RU 2019 4459](https://fedlex.data.admin.ch/eli/oc/2019/759)) |
+| [952.024.1](952.024.1%20Ordinanza%20dell%27Autorit%C3%A0%20federale%20di%20vigilanza%20sui%20mercati%E2%80%A6%20%28Ordinanza%20FINMA%20sui%20conti%2C%20OAPC-FINMA%29.md) | Ordinanza del 31 ottobre 2019 dell'Autorità federale di vigilanza sui mercati finanziari sull'allestimento e la presentazione dei conti (Ordinanza FINMA sui conti, OAPC-FINMA) | OAPC-FINMA | 2020-01-01 | 2020-01-01 ([RU 2019 4589](https://fedlex.data.admin.ch/eli/oc/2019/760)) |
 | [952.03](952.03%20Ordinanza%20sui%20fondi%20propri%20e%20sulla%20ripartizione%20dei%20rischi%20delle%E2%80%A6%20%28Ordinanza%20sui%20fondi%20propri%2C%20OFoP%29.md) | Ordinanza sui fondi propri e sulla ripartizione dei rischi delle banche e dei commercianti di valori mobiliari (Ordinanza sui fondi propri, OFoP) | OFoP | 2013-01-01 | 2019-04-09 ([RU 2019 1203](https://fedlex.data.admin.ch/eli/oc/2019/223)) |
 | [952.05](952.05%20Ordinanza%20dell%E2%80%99Autorit%C3%A0%20federale%20di%20vigilanza%20sui%20mercati%20finanziari%20sull%E2%80%99insolvenza%20di%20banche%E2%80%A6.md) | Ordinanza dell’Autorità federale di vigilanza sui mercati finanziari sull’insolvenza di banche e commercianti di valori mobiliari (Ordinanza FINMA sull’insolvenza bancaria, OIB-FINMA) | OIB-FINMA | 2012-11-01 | 2017-04-01 ([RU 2017 1675](https://fedlex.data.admin.ch/eli/oc/2017/174)) |
 | [952.06](952.06%20Ordinanza%20sulla%20liquidit%C3%A0%20delle%20banche%20e%20delle%20societ%C3%A0%E2%80%A6%20%28Ordinanza%20sulla%20liquidit%C3%A0%2C%20OLiq%29.md) | Ordinanza del 30 novembre 2012 sulla liquidità delle banche e delle società di intermediazione mobiliare (Ordinanza sulla liquidità, OLiq) | OLiq | 2013-01-01 | 2020-01-01 ([RU 2017 7635](https://fedlex.data.admin.ch/eli/oc/2017/828)) |
