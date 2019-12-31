@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [0.631.112.514](0.631.112.514%20Trattato%20di%20unione%20doganale%20conchiuso%20il%2029%20marzo%201923%20con%E2%80%A6%20%28con%20Protocollo%20finale%20e%20allegati%29.md) | Trattato di unione doganale conchiuso il 29 marzo 1923 tra la Confederazione Svizzera e il Principato del Liechtenstein (con Protocollo finale e allegati) |  | 1924-01-01 | 2010-12-10 ([RU 2010 6409](https://fedlex.data.admin.ch/eli/oc/2010/903)) |
 | [0.631.112.514.2](0.631.112.514.2%20Protocollo%20aggiuntivo%20con%20il%20Liechtenstein%20relativo%20al%20Trattato%20di%20unione%20doganale%20concluso%E2%80%A6%20%281994%29.md) | Protocollo aggiuntivo del 2 novembre 1994 tra la Svizzera e il Liechtenstein relativo al Trattato di unione doganale concluso il 29 marzo 1923 tra la Confederazione Svizzera e il Principato del Liechtenstein, riguardante la responsabilità per danno da prodotti |  | 1995-06-25 | 1995-06-25 ([RU 1995 3813](https://fedlex.data.admin.ch/eli/oc/1995/3813_3813_3813)) |
 | [0.631.112.514.6](0.631.112.514.6%20Accordo%20con%20il%20Liechtenstein%20relativo%20al%20Trattato%20di%20unione%20doganale%20concluso%20il%2029%20marzo%201923%E2%80%A6%20%281994%29.md) | Accordo del 2 novembre 1994 tra la Confederazione Svizzera e il Liechtenstein relativo al Trattato di unione doganale concluso il 29 marzo 1923 tra la Confederazione Svizzera e il Principato del Liechtenstein |  | 1995-05-01 | 2007-09-27 ([RU 1995 3813](https://fedlex.data.admin.ch/eli/oc/1995/3813_3813_3813)) |
+| [0.631.112.514.8](0.631.112.514.8%20Accordo%20con%20il%20Liechtenstein%20relativo%20al%20disciplinamento%20della%20partecipazione%20del%20Liechtenstein%E2%80%A6%20%282020%29.md) | Accordo del 28 settembre 2020 tra la Svizzera e il Liechtenstein relativo al disciplinamento della partecipazione del Liechtenstein ai proventi della vendita all'asta dei contingenti doganali |  | 2020-01-01 | 2020-01-01 ([RU 2020 4833](https://fedlex.data.admin.ch/eli/oc/2020/870)) |
 | [0.631.121.1](0.631.121.1%20Convenzione%20internazionale%20per%20la%20semplificazione%20delle%20formalit%C3%A0%20doganali%20%28con%20Protocollo%29.md) | Convenzione internazionale del 3 novembre 1923 per la semplificazione delle formalità doganali (con Protocollo) |  | 1927-04-03 | 1992-04-27 ([RU 2004 3721](https://fedlex.data.admin.ch/eli/oc/2004/520)) |
 | [0.631.121.2](0.631.121.2%20Convenzione%20che%20istituisce%20un%20consiglio%20di%20cooperazione%20doganale%20%28con%20All.%20e%20Protocollo%29.md) | Convenzione del 15 dicembre 1950 che istituisce un consiglio di cooperazione doganale (con All. e Protocollo) |  | 1952-12-19 | 2015-06-01 ([RU 2015 1839](https://fedlex.data.admin.ch/eli/oc/2015/356)) |
 | [0.631.121.3](0.631.121.3%20Scambio%20di%20lettere%20con%20la%20Commissione%20delle%20Comunit%C3%A0%20europee%20in%20materia%20d%27assistenza%E2%80%A6%20%281984%29.md) | Scambio di lettere dell'8 giugno 1984 tra la Svizzera e la Commissione delle Comunità europee in materia d'assistenza amministrativa reciproca nel campo dei certificati d'origine usati negli scambi non preferenziali |  | 1984-06-08 | 1984-06-08 ([RU 1984 905](https://fedlex.data.admin.ch/eli/oc/1984/905_905_905)) |
