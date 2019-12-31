@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [653.100](653.100%20Legge%20sull%E2%80%99imposta%20di%20bollo%20e%20sugli%20spettacoli%20cinematografici.md) | Legge sull’imposta di bollo e sugli spettacoli cinematografici |  | 2006-03-01 | 2016-01-01 |
+| [653.100](653.100%20Legge%20sull%E2%80%99imposta%20di%20bollo%20e%20sugli%20spettacoli%20cinematografici.md) | Legge sull’imposta di bollo e sugli spettacoli cinematografici |  | 2006-03-01 | 2020-01-01 |
