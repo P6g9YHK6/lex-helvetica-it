@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Atti
 
@@ -11,6 +11,7 @@
 | [0.916.026.81](0.916.026.81%20Accordo%20con%20la%20Comunit%C3%A0%20europea%20sul%20commercio%20di%20prodotti%20agricoli%20%281999%29.md) | Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (con allegati e atto finale) |  | 2002-06-01 | 2018-06-12 ([RU 2018 3013](https://fedlex.data.admin.ch/eli/oc/2018/468)) |
 | [0.916.026.811](0.916.026.811%20Decisione%20n.%203-2005%20del%20Comitato%20misto%20per%20l%27agricoltura%20istituito%20dall%27Accordo%20con%20la%20Comunit%C3%A0%E2%80%A6%20%282005%29.md) | Decisione n. 3/2005 del 19 dicembre 2005 del Comitato misto per l'agricoltura istituito dall'Accordo tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli, concernente l'adozione degli allegati 1 e 2 dell'Accordo |  | 2006-01-01 | 2006-01-01 ([RU 2006 1893](https://fedlex.data.admin.ch/eli/oc/2006/296)) |
 | [0.916.026.812](0.916.026.812%20Accordo%20aggiuntivo%20fra%20la%20Confederazione%20Svizzera%2C%20la%20Comunit%C3%A0%20europea%20e%20il%20Principato%E2%80%A6%20%28con.%20all.%29.md) | Accordo aggiuntivo del 27 settembre 2007 fra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein che estende a quest'ultimo l'Accordo fra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (con. all.) |  | 2007-09-27 | 2014-05-01 ([RU 2014 995](https://fedlex.data.admin.ch/eli/oc/2014/225)) |
+| [0.916.051.41](0.916.051.41%20Accordo%20con%20il%20Liechtenstein%20relativo%20al%20disciplinamento%20della%20partecipazione%E2%80%A6%20%28con%20all.%29.md) | Accordo del 28 settembre 2020 tra la Svizzera e il Liechtenstein relativo al disciplinamento della partecipazione del Liechtenstein alle misure di sostegno del mercato e dei prezzi della politica agricola svizzera (con all.) |  | 2020-01-01 | 2020-01-01 ([RU 2020 4907](https://fedlex.data.admin.ch/eli/oc/2020/874)) |
 | [0.916.111.311](0.916.111.311%20Accordo%20internazionale%20sui%20cereali%20del%201995%20%281994%29.md) | Accordo internazionale sui cereali del 1995 |  | 1995-07-01 | 2019-07-01 ([RU 1996 2641](https://fedlex.data.admin.ch/eli/oc/1996/2641_2641_2641)) |
 | [0.916.111.312](0.916.111.312%20Convenzione%20sull%27assistenza%20alimentare%20%282012%29.md) | Convenzione del 25 aprile 2012 sull'assistenza alimentare |  | 2013-01-01 | 2017-07-04 ([RU 2017 3733](https://fedlex.data.admin.ch/eli/oc/2017/435)) |
 | [0.916.113.1](0.916.113.1%20Accordo%20internazionale%20sullo%20zucchero%20del%201992%20%28con%20All.%29.md) | Accordo internazionale sullo zucchero del 1992, del 20 marzo 1992 (con All.) |  | 1993-01-20 | 2020-01-01 ([RU 1994 1803](https://fedlex.data.admin.ch/eli/oc/1994/1803_1803_1803)) |
