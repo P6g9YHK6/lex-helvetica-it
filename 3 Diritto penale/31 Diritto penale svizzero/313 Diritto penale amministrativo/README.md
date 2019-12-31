@@ -8,6 +8,6 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [313.0](313.0%20Legge%20federale%20sul%20diritto%20penale%20amministrativo%20%28DPA%29.md) | Legge federale del 22 marzo 1974 sul diritto penale amministrativo (DPA) | DPA | 1975-01-01 | 2019-01-01 ([RU 2018 4587](https://fedlex.data.admin.ch/eli/oc/2018/723)) |
+| [313.0](313.0%20Legge%20federale%20sul%20diritto%20penale%20amministrativo%20%28DPA%29.md) | Legge federale del 22 marzo 1974 sul diritto penale amministrativo (DPA) | DPA | 1975-01-01 | 2020-01-01 ([RU 2003 2133](https://fedlex.data.admin.ch/eli/oc/2003/314)) |
 | [313.041](313.041%20Ordinanza%20sul%20sistema%20d%E2%80%99informazione%20in%20materia%20penale%20dell%E2%80%99Amministrazione%20federale%20delle%E2%80%A6%20%28OSIP-AFD%29.md) | Ordinanza sul sistema d’informazione in materia penale dell’Amministrazione federale delle dogane (OSIP-AFD) | OSIP-AFD | 2013-11-01 | 2019-01-01 ([RU 2018 4671](https://fedlex.data.admin.ch/eli/oc/2018/735)) |
 | [313.32](313.32%20Ordinanza%20sulle%20tasse%20e%20spese%20nella%20procedura%20penale%20amministrativa.md) | Ordinanza del 25 novembre 1974 sulle tasse e spese nella procedura penale amministrativa |  | 1975-01-01 | 2004-04-01 ([RU 2003 3669](https://fedlex.data.admin.ch/eli/oc/2003/518)) |
