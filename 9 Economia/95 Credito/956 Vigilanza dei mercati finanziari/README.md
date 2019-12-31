@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -12,4 +12,5 @@
 | [956.121](956.121%20Ordinanza%20della%20FINMA%20sul%20suo%20personale%20%28Ordinanza%20sul%20personale%20FINMA%29.md) | Ordinanza della FINMA dell' 11 agosto 2008 sul suo personale (Ordinanza sul personale FINMA) |  | 2009-01-01 | 2015-07-01 ([RU 2015 2035](https://fedlex.data.admin.ch/eli/oc/2015/376)) |
 | [956.122](956.122%20Ordinanza%20sulla%20riscossione%20di%20emolumenti%20e%20tasse%20da%20parte%20dell%27Autorit%C3%A0%20federale%20di%20vigilanza%20sui%E2%80%A6.md) | Ordinanza del 15 ottobre 2008 sulla riscossione di emolumenti e tasse da parte dell'Autorità federale di vigilanza sui mercati finanziari (Ordinanza sugli emolumenti e sulle tasse della FINMA, Oem-FINMA) | Oem-FINMA | 2009-01-01 | 2020-01-01 ([RU 2014 4295](https://fedlex.data.admin.ch/eli/oc/2014/708)) |
 | [956.124](956.124%20Ordinanza%20dell%27Autorit%C3%A0%20federale%20di%20vigilanza%20sui%20mercati%20finanziari%E2%80%A6%20%28Ordinanza%20FINMA%20sui%20dati%29.md) | Ordinanza dell'Autorità federale di vigilanza dell' 8 settembre 2011 sui mercati finanziari relativa al trattamento dei dati (Ordinanza FINMA sui dati) |  | 2011-10-01 | 2019-12-01 ([RU 2019 3511](https://fedlex.data.admin.ch/eli/oc/2019/640)) |
+| [956.134](956.134%20Ordinanza%20sugli%20organismi%20di%20vigilanza%20nell%27ambito%20della%20vigilanza%20sui%20mercati%20finanziari%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 6 novembre 2019 sugli organismi di vigilanza nell'ambito della vigilanza sui mercati finanziari (Ordinanza sugli organismi di vigilanza, OOV) | OOV | 2020-01-01 | 2020-01-01 ([RU 2019 4715](https://fedlex.data.admin.ch/eli/oc/2019/765)) |
 | [956.161](956.161%20Ordinanza%20sugli%20audit%20dei%20mercati%20finanziari%20%28OA-FINMA%29.md) | Ordinanza del 5 novembre 2014 sugli audit dei mercati finanziari (OA-FINMA) | OA-FINMA | 2015-01-01 | 2015-01-01 ([RU 2014 4295](https://fedlex.data.admin.ch/eli/oc/2014/708)) |
