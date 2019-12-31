@@ -3,8 +3,8 @@ sr: "272"
 title: "Codice di diritto processuale civile svizzero del 19 dicembre 2008 (Codice di procedura civile, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20180101/it"
-version_date: "2018-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20200101/it"
+version_date: "2020-01-01"
 type: "Legge federale"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Codice di procedura civile, CPC)
 
-del 19 dicembre 2008 (Stato 1° gennaio 2018)
+del 19 dicembre 2008 (Stato 1° gennaio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -66,7 +66,7 @@ Salvo che la legge disponga altrimenti, l’organizzazione dei tribunali e delle
 - e. controversie secondo la legge del 18 marzo 1983[^art_5-2] sulla responsabilità civile in materia nucleare;
 - f. azioni giudiziali contro la Confederazione;
 - g. designazione di un controllore speciale secondo l’articolo 697b del Codice delle obbligazioni[^art_5-3] (CO);
-- h.[^art_5-4] controversie secondo la legge del 23 giugno 2006[^art_5-5] sugli investimenti collettivi, la legge del 24 marzo 1995[^art_5-6] sulle borse e la legge del 19 giugno 2015[^art_5-7] sull’infrastruttura finanziaria;
+- h.[^art_5-4] controversie secondo la legge del 23 giugno 2006[^art_5-5] sugli investimenti collettivi, la legge del 19 giugno 2015[^art_5-6] sull’infrastruttura finanziaria e la legge del 15 giugno 2018[^art_5-7] sugli istituti finanziari;
 - i.[^art_5-8] controversie secondo la legge del 21 giugno 2013[^art_5-9] sulla protezione degli stemmi, la legge federale del 25 marzo 1954[^art_5-10] concernente la protezione dell’emblema e del nome della Croce Rossa e la legge federale del 15 dicembre 1961[^art_5-11] concernente la protezione dei nomi e degli emblemi dell’Organizzazione delle Nazioni Unite e d’altre organizzazioni intergovernative.
 
 <sup>2</sup> Questo tribunale è parimenti competente per l’emanazione di provvedimenti cautelari prima della pendenza della causa.
@@ -74,11 +74,11 @@ Salvo che la legge disponga altrimenti, l’organizzazione dei tribunali e delle
 [^art_5-1]: RS 241 
 [^art_5-2]: RS 732.44 
 [^art_5-3]: RS 220 
-[^art_5-4]: Nuovo testo giusta il n. 3 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445). 
+[^art_5-4]: Nuovo testo giusta l’all. n. II 4 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293). 
 [^art_5-5]: RS 951.31 
-[^art_5-6]: RS 954.1 
-[^art_5-7]: RS 958.1 
-[^art_5-8]: Introdotta dal n. II 3 dell’all. 3 alla L del 21 giu. 2013 sulla protezione degli stemmi, in vigore dal 1° gen. 2017 (RU 2015 3679; FF 2009 7425). 
+[^art_5-6]: RS 958.1 
+[^art_5-7]: RS 954.1 
+[^art_5-8]: Introdotta dall’all. 3 n. II 3 della L del 21 giu. 2013 sulla protezione degli stemmi, in vigore dal 1° gen. 2017 (RU 2015 3679; FF 2009 7425). 
 [^art_5-9]: RS 232.21 
 [^art_5-10]: RS 232.22 
 [^art_5-11]: RS 232.23 
@@ -565,7 +565,7 @@ Ha capacità di essere parte chi gode dei diritti civili o è legittimato ad ess
 
 <sup>2</sup> Il giudice avvisa l’autorità di protezione degli adulti e quella di protezione dei minori se reputa che si debbano adottare misure protettive.[^art_69-1]
 
-[^art_69-1]: Nuovo testo giusta il n. 3 dell’all. 2 della LF del 19 dic. 2008, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
+[^art_69-1]: Nuovo testo giusta l’all. 2 n. 3 della LF del 19 dic. 2008, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
 
 ## Capitolo 3: Litisconsorzio
 
@@ -1062,7 +1062,7 @@ Forma
 - b. le modalità di trasmissione;
 - c. le condizioni alle quali può essere richiesta la trasmissione successiva di documenti cartacei in caso di problemi tecnici.
 
-[^art_130-1]: Nuovo testo giusta il n. II 5 dell’all. alla L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913). 
+[^art_130-1]: Nuovo testo giusta l’all. n. II 5 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913). 
 [^art_130-2]: RS 943.03 
 
 ### Art. 131 Numero delle copie <a id="art-131"></a>
@@ -1143,7 +1143,7 @@ Notificazione per via elettronica
 - c. le modalità di trasmissione;
 - d. il momento in cui la citazione, l’ordinanza o la decisione è considerata notificata.
 
-[^art_139-1]: Nuovo testo giusta il n. II 5 dell’all. alla L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913). 
+[^art_139-1]: Nuovo testo giusta l’all. n. II 5 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913). 
 [^art_139-2]: RS 943.03 
 
 ### Art. 140 Recapito <a id="art-140"></a>
@@ -1178,7 +1178,7 @@ Il giudice può invitare le parti con domicilio o sede all’estero a designare 
 
 <sup>3</sup> Il termine per un pagamento al tribunale è osservato se l’importo dovuto è versato alla posta svizzera, oppure addebitato a un conto postale o bancario in Svizzera, in favore del tribunale, il più tardi l’ultimo giorno del termine.
 
-[^art_143-1]: Nuovo testo giusta il n. II 5 dell’all. alla L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913). 
+[^art_143-1]: Nuovo testo giusta l’all. n. II 5 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913). 
 
 ### Art. 144 Proroga <a id="art-144"></a>
 
@@ -1348,7 +1348,7 @@ Se una parte si rifiuta indebitamente di cooperare, il giudice ne tiene conto ne
 
 <sup>3</sup> I fratellastri e sorellastre sono equiparati ai fratelli e sorelle.
 
-[^art_165-1]: Nuovo testo giusta il n. 3 dell’all. 2 della LF del 19 dic. 2008, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
+[^art_165-1]: Nuovo testo giusta l’all. 2 n. 3 della LF del 19 dic. 2008, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
 
 ### Art. 166 Diritto relativo di rifiuto <a id="art-166"></a>
 
@@ -1366,7 +1366,7 @@ Se una parte si rifiuta indebitamente di cooperare, il giudice ne tiene conto ne
 
 [^art_166-1]: RS 311.0 
 [^art_166-2]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10). 
-[^art_166-3]: Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
+[^art_166-3]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
 
 ### Art. 167 Rifiuto indebito <a id="art-167"></a>
 
@@ -1630,7 +1630,7 @@ b<sup>bis</sup>.[^art_198-1] nelle cause sul mantenimento e sulle altre question
 - g. in caso di intervento principale, di domanda riconvenzionale e di azione di chiamata in causa;
 - h. allorché il giudice ha impartito un termine per proporre azione.
 
-[^art_198-1]: Introdotta dal n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
+[^art_198-1]: Introdotta dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
 [^art_198-2]: RS 210 
 [^art_198-3]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505). 
 [^art_198-4]: RS 281.1 
@@ -1825,7 +1825,7 @@ Le parti possono congiuntamente chiedere al giudice di approvare l’accordo rag
 
 <sup>3</sup> Il diritto cantonale può prevedere altre agevolazioni in materia di spese.
 
-[^art_218-1]: Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
+[^art_218-1]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
 
 ## Titolo terzo: Procedura ordinaria Capitolo 1: Campo d’applicazione 
 
@@ -2114,11 +2114,11 @@ La procedura sommaria è applicabile:
 
 La procedura sommaria si applica segnatamente nelle seguenti questioni:
 
-- a. diritto delle persone: 1. fissazione di un termine per la ratifica di un negozio giuridico di un minorenne o di una persona sotto curatela generale (art. 19a CC),
+- a. diritto delle persone: 1. fissazione di un termine per la ratifica di un negozio giuridico di un mi-norenne o di una persona sotto curatela generale (art. 19a CC),
 - 2. diritto di risposta (art. 28l CC),
 - 3. dichiarazione di scomparsa (art. 35–38 CC),
 - 4. rettificazione di un’iscrizione nel registro dello stato civile (art. 42 CC);[^art_249-1]
-- b.[^art_249-2] …
+- b.[^art_249-2] ...
 - c. diritto successorio: 1. ricezione di un testamento orale (art. 507 CC),
 - 2. richiesta di garanzie in caso di successione di una persona scomparsa (art. 546 CC),
 - 3. sospensione della divisione dell’eredità e provvedimenti conservativi a salvaguardia dei diritti dei coeredi di un erede insolvente (art. 604 cpv. 2 e 3 CC);
@@ -2134,8 +2134,8 @@ La procedura sommaria si applica segnatamente nelle seguenti questioni:
 - 10.[^art_249-4] annullamento di cartelle ipotecarie (art. 856 e 865 CC),
 - 11. annotazione di restrizioni della facoltà di disporre e iscrizioni provvisorie, se contenziose (art. 960 cpv. 1 n. 1, 961 cpv. 1 n. 1 e 966 cpv. 2 CC).
 
-[^art_249-1]: Nuovo testo giusta il n. 3 dell’all. 2 della LF del 19 dic. 2008, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
-[^art_249-2]: Abrogata dal n. 3 dell’all. 2 della LF del 19 dic. 2008, con effetto dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
+[^art_249-1]: Nuovo testo giusta l’all. 2 n. 3 della LF del 19 dic. 2008, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
+[^art_249-2]: Abrogata dall’all. 2 n. 3 della LF del 19 dic. 2008, con effetto dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
 [^art_249-3]: Nuovo testo giusta il n. II 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845). 
 [^art_249-4]: Nuovo testo giusta il n. II 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845). 
 
@@ -2143,10 +2143,10 @@ La procedura sommaria si applica segnatamente nelle seguenti questioni:
 
 La procedura sommaria si applica segnatamente nelle seguenti questioni:
 
-- a. parte generale: 1. deposito giudiziale, dopo la cessazione del mandato, di un titolo comprovante il mandato (art. 36 cpv. 1 CO[^art_250-1],
-- 2. assegnazione di un congruo termine per la prestazione della garanzia (art. 83 cpv. 2 CO),
+- a. parte generale: 1. deposito giudiziale, dopo la cessazione del mandato, di un titolo comprovante il mandato (art. 36 cpv. 1 CO[^art_250-1], 2. assegnazione di un congruo termine per la prestazione della garanzia (art. 83 cpv. 2 CO),
 - 3. deposito e vendita della cosa dovuta in caso di mora del creditore (art. 92 cpv. 2 e 93 cpv. 2 CO),
-- 4. autorizzazione a eseguire la prestazione a spese del debitore (art. 98 CO), 5. fissazione del termine per l’adempimento del contratto (art. 107 cpv. 1[^art_250-2] CO),
+- 4. autorizzazione a eseguire la prestazione a spese del debitore (art. 98 CO),
+- 5. fissazione del termine per l’adempimento del contratto (art. 107 cpv. 1[^art_250-2] CO),
 - 6. deposito dell’importo contestato in caso di cessione (art. 168 cpv. 1 CO);
 
 b. singoli contratti: 1. designazione di un perito per l’esame del risultato d’esercizio o del conteggio delle provvigioni (art. 322a cpv. 2 e 322c cpv. 2 CO),
@@ -2191,8 +2191,7 @@ La procedura sommaria si applica segnatamente nelle seguenti questioni:
 - a. decisioni del giudice preposto al rigetto dell’opposizione, al fallimento, al sequestro e al concordato;
 - b. autorizzazione dell’opposizione tardiva (art. 77 cpv. 3 LEF[^art_251-1] e dell’opposizione nell’esecuzione cambiaria (art. 181 LEF);
 - c. annullamento o sospensione dell’esecuzione (art. 85 LEF);
-- d. decisione d’accertamento del ritorno a miglior fortuna (art. 265a cpv. 1–3 LEF);
-- e. pronuncia della separazione dei beni (art. 68b LEF).
+- d. decisione d’accertamento del ritorno a miglior fortuna (art. 265a cpv. 1–3 LEF); e. pronuncia della separazione dei beni (art. 68b LEF).
 
 [^art_251-1]: RS 281.1 
 
@@ -2280,7 +2279,8 @@ Il provvedimento cautelare può consistere in qualsivoglia disposizione giudizia
 - a. un divieto;
 - b. un ordine giudiziale di eliminare uno stato di fatto contrario al diritto;
 - c. un’istruzione all’autorità dei registri o a un terzo;
-- d. una prestazione in natura; e. un pagamento in denaro nei casi determinati dalla legge.
+- d. una prestazione in natura;
+- e. un pagamento in denaro nei casi determinati dalla legge.
 
 ### Art. 263 Provvedimenti cautelari prima della pendenza della causa <a id="art-263"></a>
 
@@ -2298,7 +2298,7 @@ Se la causa di merito non è ancora pendente, il giudice assegna all’instante 
 
 <sup>1</sup> In caso di particolare urgenza, segnatamente se il ritardo nel procedere rischia di render vano l’intervento, il giudice può ordinare il provvedimento cautelare immediatamente e senza sentire la controparte.
 
-<sup>2</sup> Nel contempo, il giudice convoca le parti a un’udienza che deve aver luogo quanto prima oppure assegna alla controparte un termine per presentare per scritto le proprie osservazioni. Sentita la controparte, il giudice pronuncia senza indugio sull’istanza.
+<sup>2</sup> Nel contempo, il giudice convoca le parti a un’udienza che deve aver luogo quanto prima oppure assegna alla controparte un termine per presentare per scritto le pro-prie osservazioni. Sentita la controparte, il giudice pronuncia senza indugio sull’istanza.
 
 <sup>3</sup> Il giudice può, d’ufficio, obbligare l’instante a prestare preventivamente garanzia.
 
@@ -2351,7 +2351,8 @@ Sono fatte salve le disposizioni:
 
 Fatti salvi gli articoli 272 e 273, la procedura sommaria è applicabile alle misure a tutela dell’unione coniugale, segnatamente a:
 
-- a. misure secondo gli articoli 172–179 CC[^art_271-1]; b. estensione a un coniuge della facoltà di rappresentanza dell’unione coniugale (art. 166 cpv. 2 n. 1 CC);
+- a. misure secondo gli articoli 172–179 CC[^art_271-1];
+- b. estensione a un coniuge della facoltà di rappresentanza dell’unione coniugale (art. 166 cpv. 2 n. 1 CC);
 - c. autorizzazione a un coniuge a disporre dell’abitazione familiare (art. 169 cpv. 2 CC);
 - d. obbligo d’informazione dei coniugi sui rispettivi redditi, sostanza e debiti (art. 170 cpv. 2 CC);
 - e. pronuncia della separazione dei beni e ripristino del precedente regime dei beni (art. 185, 187 cpv. 2, 189 e 191 CC);
@@ -2414,17 +2415,18 @@ Le parti devono comparire personalmente alle udienze, eccetto che il giudice le 
 
 <sup>1</sup> Il giudice omologa la convenzione sul conguaglio delle pretese di previdenza pro-fessionale se:[^art_280-1]
 
-- a.[^art_280-2] i coniugi si sono accordati sul conguaglio e sulle relative modalità d’esecuzione; b.[^art_280-3] i coniugi producono un attestato degli istituti di previdenza professionale interessati che confermi l’attuabilità di quanto convenuto e l’importo degli averi determinanti o delle rendite da dividere; e
+- a.[^art_280-2] i coniugi si sono accordati sul conguaglio e sulle relative modalità d’esecuzione;
+- b.[^art_280-3] i coniugi producono un attestato degli istituti di previdenza professionale interessati che confermi l’attuabilità di quanto convenuto e l’importo degli averi determinanti o delle rendite da dividere; e
 - c. il giudice si è convinto che la convenzione corrisponde alla legge.
 
 <sup>2</sup> Il giudice comunica agli istituti di previdenza le disposizioni che li concernono della decisione passata in giudicato, comprese le indicazioni necessarie al trasferimento della somma concordata. La decisione è vincolante anche per essi.
 
 <sup>3</sup> Qualora i coniugi decidano per convenzione di derogare alla divisione per metà o di rinunciare al conguaglio della previdenza professionale, il giudice verifica d’ufficio se rimane garantita un’adeguata previdenza per la vecchiaia e per l’invalidità.[^art_280-4]
 
-[^art_280-1]: Nuovo testo giusta il n. 2 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
-[^art_280-2]: Nuovo testo giusta il n. 2 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
-[^art_280-3]: Nuovo testo giusta il n. 2 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
-[^art_280-4]: Nuovo testo giusta il n. 2 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_280-1]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_280-2]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_280-3]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_280-4]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
 
 ### Art. 281 <a id="art-281"></a>
 
@@ -2441,13 +2443,13 @@ Mancata intesa sul conguaglio della previdenza professionale[^art_281-1]
 - c.[^art_281-6] gli istituti di previdenza professionale presso i quali i coniugi probabilmente detengono averi e l’importo di tali averi;
 - d.[^art_281-7] gli istituti di previdenza professionale che versano rendite ai coniugi, gli importi di queste ultime e le parti di rendita assegnate.
 
-[^art_281-1]: Nuovo testo giusta il n. 2 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_281-1]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
 [^art_281-2]: RS 210 
 [^art_281-3]: RS 831.42 
-[^art_281-4]: Nuovo testo giusta il n. 2 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
-[^art_281-5]: Nuovo testo giusta il n. 2 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
-[^art_281-6]: Nuovo testo giusta il n. 2 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
-[^art_281-7]: Nuovo testo giusta il n. 2 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_281-4]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_281-5]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_281-6]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_281-7]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
 
 ### Art. 282 Contributi di mantenimento <a id="art-282"></a>
 
@@ -2468,7 +2470,7 @@ Mancata intesa sul conguaglio della previdenza professionale[^art_281-1]
 
 <sup>3</sup> Il conguaglio delle pretese di previdenza professionale può essere complessivamente rinviato a un apposito procedimento, se all’estero sussistono pretese di previdenza ed è possibile ottenere una decisione sul loro conguaglio nello Stato interessato. Il giudice può sospendere l’apposito procedimento fino alla decisione straniera; può già stabilire il modo di ripartizione.[^art_283-1]
 
-[^art_283-1]: Introdotto dal n. 2 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_283-1]: Introdotto dall’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
 
 ### Art. 284 <a id="art-284"></a>
 
@@ -2481,7 +2483,7 @@ Modifica delle conseguenze del divorzio stabilite con decisione passata in giudi
 <sup>3</sup> Al contenzioso si applicano per analogia le disposizioni sull’azione di divorzio.
 
 [^art_284-1]: RS 210
-[^art_284-2]: Nuovo testo giusta il n. 2 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_284-2]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
 
 ## Sezione 2: Divorzio su richiesta comune
 
@@ -2619,9 +2621,9 @@ Principio inquisitorio e non vincolatività delle conclusioni delle parti
 
 <sup>3</sup> La rappresentanza è ordinata in ogni caso se il figlio capace di discernimento la chiede. Il figlio può interporre reclamo contro il diniego di istituirla.
 
-[^art_299-1]: Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
-[^art_299-2]: Nuovo testo giusta il n. 3 dell’all. 2 della LF del 19 dic. 2008, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
-[^art_299-3]: Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
+[^art_299-1]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
+[^art_299-2]: Nuovo testo giusta l’all. 2 n. 3 della LF del 19 dic. 2008, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391). 
+[^art_299-3]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
 
 ### Art. 300[^art_300-1] <a id="art-300"></a>
 
@@ -2636,7 +2638,7 @@ Il curatore del figlio può proporre conclusioni e presentare impugnazioni ove s
 - e. contributo di mantenimento;
 - f. misure di protezione del figlio.
 
-[^art_300-1]: Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
+[^art_300-1]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
 
 ### Art. 301 Comunicazione della decisione <a id="art-301"></a>
 
@@ -2651,7 +2653,7 @@ La decisione è comunicata:
 - 5. contributo di mantenimento,
 - 6. misure di protezione del figlio.
 
-[^art_301-1]: Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
+[^art_301-1]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
 
 ### Art. 301a[^art_301a-1] <a id="art-301a"></a>
 
@@ -2664,13 +2666,13 @@ Il contratto di mantenimento o la decisione che fissa contributi di mantenimento
 - c. quale importo manca per coprire il debito mantenimento di ciascun figlio;
 - d. se e in quale misura i contributi di mantenimento devono essere adattati alle variazioni del costo della vita.
 
-[^art_301a-1]: Introdotto dal n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
+[^art_301a-1]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
 
 ## Capitolo 2: Procedura sommaria: campo d’applicazione<sup>116</sup>
 
 ### Art. 302 <a id="art-302"></a>
 
-…<sup>117</sup>
+...<sup>117</sup>
 
 <sup>1</sup> La procedura sommaria è applicabile segnatamente per:
 
@@ -2684,7 +2686,7 @@ Il contratto di mantenimento o la decisione che fissa contributi di mantenimento
 
 ## Capitolo 3: Azione di mantenimento e di paternità[^capitolo_3_azione_di_mantenimento_e_di_p-1]
 
-[^capitolo_3_azione_di_mantenimento_e_di_p-1]: Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
+[^capitolo_3_azione_di_mantenimento_e_di_p-1]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
 
 ### Art. 303 Provvedimenti cautelari <a id="art-303"></a>
 
@@ -2693,17 +2695,16 @@ Il contratto di mantenimento o la decisione che fissa contributi di mantenimento
 <sup>2</sup> Se l’azione di mantenimento è stata promossa assieme a quella di paternità, il convenuto, ad istanza dell’attore:
 
 - a. deve depositare la somma per le spese del parto e adeguati contributi per il mantenimento della madre e del figlio qualora la paternità sia resa verosimile;
-- b. deve pagare adeguati contributi per il mantenimento del figlio qualora la paternità sia presunta e la presunzione non sia infirmata dai mezzi di prova immediatamente disponibili.
 
-<sup>116</sup> Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+<sup>116</sup> Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 
-<sup>117</sup> Abrogata dal n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), con effetto dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+<sup>117</sup> Abrogata dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), con effetto dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 
 <sup>118</sup> RS 0.211.230.02
 
 <sup>119</sup> RS 0.211.230.01
 
-<sup>120</sup> RS 210
+<sup>120</sup> RS 210 b. deve pagare adeguati contributi per il mantenimento del figlio qualora la paternità sia presunta e la presunzione non sia infirmata dai mezzi di prova immediatamente disponibili.
 
 ### Art. 304 Competenza <a id="art-304"></a>
 
@@ -2711,7 +2712,7 @@ Il contratto di mantenimento o la decisione che fissa contributi di mantenimento
 
 <sup>2</sup> Il giudice competente per l’azione di mantenimento decide anche sull’autorità parentale e sulle altre questioni riguardanti i figli.[^art_304-1]
 
-[^art_304-1]: Introdotto dal n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
+[^art_304-1]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
 
 ## Titolo ottavo: Procedura in materia di unione domestica registrata Capitolo 1: Pratiche della procedura sommaria 
 
@@ -2743,7 +2744,7 @@ Alla procedura di scioglimento e di annullamento dell’unione domestica registr
 
 ## Capitolo 3:[^capitolo_3_126-1]
 
-[^capitolo_3_126-1]: Introdotto dal n. 2 dell’all. della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793). 
+[^capitolo_3_126-1]: Introdotto dall’all. n. 2 della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793). 
 
 ## Interessi dei figli nella procedura in materia di unione domestica registrata 
 
@@ -2770,7 +2771,8 @@ L’appello è improponibile:
 - b. nelle seguenti pratiche a tenore della LEF[^art_309-1]: 1. revoca della sospensione (art. 57d LEF),
 - 2. ammissione dell’opposizione tardiva (art. 77 LEF),
 - 3. rigetto dell’opposizione (art. 80–84 LEF),
-- 4. annullamento o sospensione dell’esecuzione (art. 85 LEF), 5. ammissione dell’opposizione nell’esecuzione cambiaria (art. 185 LEF),
+- 4. annullamento o sospensione dell’esecuzione (art. 85 LEF),
+- 5. ammissione dell’opposizione nell’esecuzione cambiaria (art. 185 LEF),
 - 6.[^art_309-2] sequestro (art. 272 e 278 LEF),
 - 7.[^art_309-3] decisioni che secondo la LEF sono di competenza del giudice del fallimento o del concordato.
 
@@ -2858,7 +2860,8 @@ Con l’appello possono essere censurati:
 
 <sup>1</sup> L’autorità giudiziaria superiore può:
 
-- a. confermare il giudizio impugnato; b. statuire essa stessa; oppure
+- a. confermare il giudizio impugnato;
+- b. statuire essa stessa; oppure
 - c. rinviare la causa alla giurisdizione inferiore, se: 1. non è stata giudicata una parte essenziale dell’azione, oppure
 - 2. i fatti devono essere completati in punti essenziali.
 
@@ -3369,8 +3372,9 @@ Il patto d’arbitrato dev’essere stipulato per scritto o in un’altra forma 
 
 ### Art. 376 Litisconsorzio, cumulo d’azioni e partecipazione di terzi <a id="art-376"></a>
 
-<sup>1</sup> Un procedimento arbitrale può essere condotto da o contro più litisconsorti se: a. tutte le parti sono legate tra loro da uno o più patti d’arbitrato concordanti; e
+<sup>1</sup> Un procedimento arbitrale può essere condotto da o contro più litisconsorti se:
 
+- a. tutte le parti sono legate tra loro da uno o più patti d’arbitrato concordanti; e
 - b. le pretese fatte valere sono identiche o materialmente connesse.
 
 <sup>2</sup> Le pretese materialmente connesse possono essere giudicate nello stesso procedimento arbitrale se sono oggetto di patti d’arbitrato concordanti.
@@ -3618,7 +3622,7 @@ Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
 
 ## Capitolo 3:[^capitolo_3_148_disposizione_transitoria_-1] Disposizione transitoria della modifica del 20 marzo 2015
 
-[^capitolo_3_148_disposizione_transitoria_-1]: Introdotto dal n. 2 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
+[^capitolo_3_148_disposizione_transitoria_-1]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
 
 ### Art. 407b <a id="art-407b"></a>
 
@@ -3628,7 +3632,7 @@ Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
 
 ## Capitolo 4:[^capitolo_4_149-1]
 
-[^capitolo_4_149-1]: Introdotto dal n. 2 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).  
+[^capitolo_4_149-1]: Introdotto dall’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).  
 
 ## Disposizione transitoria della modifica del 19 giugno 2015
 
@@ -3656,7 +3660,11 @@ La legge del 24 marzo 2000[^i_abrogazione-1] sul foro è abrogata.
 
 ## II. Modifica
 
-Le leggi federali qui appresso sono modificate come segue: Allegato 2 (art. 403)
+Le leggi federali qui appresso sono modificate come segue:
+
+...[^ii_modifica-1] Allegato 2 (art. 403)
+
+[^ii_modifica-1]: Le mod. possono essere consultate alla RU 2010 1739.
 
 ## Disposizioni di coordinamento
 
@@ -3664,7 +3672,7 @@ Le leggi federali qui appresso sono modificate come segue: Allegato 2 (art. 403)
 
 Indipendentemente dal fatto che entri prima in vigore la legge federale del 13 giugno 2008[^1_coordinamento_del_codice_di_procedura_-1] sulla responsabilità civile in materia nucleare (nuova LRCN) o il Codice di procedura civile del 19 dicembre 2008 (CPC), alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue:
 
-[^1_coordinamento_del_codice_di_procedura_-1]: RS 732.44; FF 2008 4673
+[^1_coordinamento_del_codice_di_procedura_-1]: RS 732.44; FF 2008 4671
 
 #### Art. 5 cpv. 1 lett. e <a id="art-5-2"></a>
 
@@ -3672,7 +3680,7 @@ Indipendentemente dal fatto che entri prima in vigore la legge federale del 13 g
 
 - e. controversie secondo la legge federale del 13 giugno 2008[^art_5-12] sulla responsabilità civile in materia nucleare;
 
-[^art_5-12]: RS 732.44; FF 2008 4673
+[^art_5-12]: RS 732.44; FF 2008 4671
 
 #### Art. 38a Danni nucleari <a id="art-38a"></a>
 
@@ -3686,23 +3694,24 @@ Indipendentemente dal fatto che entri prima in vigore la legge federale del 13 g
 
 Indipendentemente dal fatto che entri prima in vigore la nuova LRCN[^2_coordinamento_del_numero_19_dell_alleg-1] o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il numero 19 dell’allegato 1 CPC diverrà privo d’oggetto e la nuova LRCN risulterà modificata conformemente al numero 20 dell’allegato 1 CPC.
 
-[^2_coordinamento_del_numero_19_dell_alleg-1]: RS 732.44; FF 2008 4673
+[^2_coordinamento_del_numero_19_dell_alleg-1]: RS 732.44; FF 2008 4671
 
 ### 3. Coordinamento con la modifica del CC del 19 dicembre 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione) 
 
-Indipendentemente dal fatto che entri prima in vigore la modifica del CC del 19 dicembre 2008[^3_coordinamento_con_la_modifica_del_cc_d-1] (Protezione degli adulti, diritto delle persone e diritto della filiazione) o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue:
+Indipendentemente dal fatto che entri prima in vigore la modifica del CC del 19 dicembre 2008[^3_coordinamento_con_la_modifica_del_cc_d-1] (Protezione degli adulti, diritto delle persone e diritto della filiazione) o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue: ... [^3_coordinamento_con_la_modifica_del_cc_d-2]
 
 [^3_coordinamento_con_la_modifica_del_cc_d-1]: RS 210
+[^3_coordinamento_con_la_modifica_del_cc_d-2]: Le mod. possono essere consultate alla RU 2010 1739.
 
 ## Indice
 
 ## Parte prima: Disposizioni generali Titolo primo: Oggetto e campo d’applicazione 
 
-Oggetto .......................................................................................... Art. 1
+Oggetto ........................................................................................... Art. 1
 
-Relazioni internazionali ................................................................. Art. 2
+Relazioni internazionali .................................................................. Art. 2
 
-Organizzazione dei tribunali e delle autorità di conciliazione .................................................................................. Art. 3
+Organizzazione dei tribunali e delle autorità di conciliazione ................................................................................... Art. 3
 
 ## Titolo secondo: Competenza dei tribunali e ricusazione 
 
@@ -3710,115 +3719,115 @@ Organizzazione dei tribunali e delle autorità di conciliazione ................
 
 Principi ........................................................................................... Art. 4
 
-Istanza cantonale unica .................................................................. Art. 5
+Istanza cantonale unica ................................................................... Art. 5
 
-Tribunale commerciale .................................................................. Art. 6
+Tribunale commerciale ................................................................... Art. 6
 
-Tribunale per le controversie derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie .......... Art. 7
+Tribunale per le controversie derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie ........... Art. 7
 
-Azione diretta davanti all’autorità giudiziaria superiore ............... Art. 8
+Azione diretta davanti all’autorità giudiziaria superiore ................ Art. 8
 
 ## Capitolo 2: Competenza per territorio Sezione 1: Norme generali 
 
-Foro imperativo ............................................................................. Art. 9
+Foro imperativo .............................................................................. Art. 9
 
-Domicilio e sede .......................................................................... Art. 10
+Domicilio e sede ........................................................................... Art. 10
 
-Luogo di dimora .......................................................................... Art. 11
+Luogo di dimora ........................................................................... Art. 11
 
-Stabile organizzazione ................................................................. Art. 12
+Stabile organizzazione .................................................................. Art. 12
 
-Provvedimenti cautelari ............................................................... Art. 13
+Provvedimenti cautelari ................................................................ Art. 13
 
-Domanda riconvenzionale ........................................................... Art. 14
+Domanda riconvenzionale ............................................................ Art. 14
 
-Litisconsorzio e cumulo di azioni ................................................ Art. 15
+Litisconsorzio e cumulo di azioni ................................................. Art. 15
 
-Azione di chiamata in causa ........................................................ Art. 16
+Azione di chiamata in causa ......................................................... Art. 16
 
-Proroga di foro ............................................................................. Art. 17
+Proroga di foro .............................................................................. Art. 17
 
-Costituzione in giudizio del convenuto ....................................... Art. 18
+Costituzione in giudizio del convenuto ........................................ Art. 18
 
-Volontaria giurisdizione .............................................................. Art. 19
+Volontaria giurisdizione ............................................................... Art. 19
 
 ## Sezione 2: Diritto delle persone
 
-Protezione della personalità e protezione dei dati ....................... Art. 20
+Protezione della personalità e protezione dei dati ........................ Art. 20
 
-Dichiarazione di morte e di scomparsa ........................................ Art. 21
+Dichiarazione di morte e di scomparsa......................................... Art. 21
 
-Rettificazione dei registri dello stato civile ................................. Art. 22
+Rettificazione dei registri dello stato civile .................................. Art. 22
 
 ## Sezione 3: Diritto di famiglia
 
-Istanze e azioni di diritto matrimoniale ....................................... Art. 23 Istanze e azioni nell’ambito dell’unione domestica registrata ....................................................................................... Art. 24
+Istanze e azioni di diritto matrimoniale ........................................ Art. 23 Istanze e azioni nell’ambito dell’unione domestica registrata ...................................................................................... Art. 24
 
-Accertamento e contestazione della filiazione ............................. Art. 25
+Accertamento e contestazione della filiazione ............................ Art. 25
 
 Azioni di mantenimento e di assistenza ....................................... Art. 26
 
-Pretese della madre nubile ............................................................ Art. 27
+Pretese della madre nubile ........................................................... Art. 27
 
 ## Sezione 4: Diritto successorio
 
-...................................................................................................... Art. 28
+..................................................................................................... Art. 28
 
 ## Sezione 5: Diritti reali
 
-Fondi ............................................................................................. Art. 29
+Fondi ............................................................................................ Art. 29
 
-Cose mobili ................................................................................... Art. 30
+Cose mobili .................................................................................. Art. 30
 
 ## Sezione 6: Azioni da contratto
 
 Principio ....................................................................................... Art. 31
 
-Contratti conclusi con consumatori .............................................. Art. 32
+Contratti conclusi con consumatori ............................................. Art. 32
 
-Locazione e affitto di beni immobili ............................................ Art. 33
+Locazione e affitto di beni immobili ........................................... Art. 33
 
 Diritto del lavoro .......................................................................... Art. 34
 
-Rinuncia ai fori legali ................................................................... Art. 35
+Rinuncia ai fori legali .................................................................. Art. 35
 
 ## Sezione 7: Azioni da atto illecito
 
 Principio ....................................................................................... Art. 36
 
-Risarcimento in caso di provvedimenti cautelari ingiustificati .................................................................................. Art. 37
+Risarcimento in caso di provvedimenti cautelari ingiustificati ................................................................................. Art. 37
 
-Incidenti di veicoli a motore e di cicli .......................................... Art. 38
+Incidenti di veicoli a motore e di cicli ......................................... Art. 38
 
-Azione in via adesiva nel processo penale ................................... Art. 39
+Azione in via adesiva nel processo penale .................................. Art. 39
 
 ## Sezione 8: Diritto commerciale
 
-Diritto societario ........................................................................... Art. 40
+Diritto societario .......................................................................... Art. 40
 
-...................................................................................................... Art. 41
+..................................................................................................... Art. 41
 
-Fusioni, scissioni, trasformazioni e trasferimenti di patrimonio ..................................................................................... Art. 42
+Fusioni, scissioni, trasformazioni e trasferimenti di patrimonio .................................................................................... Art. 42
 
 Ammortamento di titoli di credito e di polizze assicurative; divieto di pagamento ............................................... Art. 43
 
-Prestiti in obbligazioni .................................................................. Art. 44
+Prestiti in obbligazioni ................................................................. Art. 44
 
-Investimenti collettivi ................................................................... Art. 45
+Investimenti collettivi .................................................................. Art. 45
 
 ## Sezione 9: Esecuzione per debiti e fallimento
 
-...................................................................................................... Art. 46
+..................................................................................................... Art. 46
 
 ## Capitolo 3: Ricusazione
 
-Motivi ........................................................................................... Art. 47
+Motivi .......................................................................................... Art. 47
 
-Obbligo di comunicazione ............................................................ Art. 48
+Obbligo di comunicazione ........................................................... Art. 48
 
-Domanda di ricusazione ............................................................... Art. 49 Decisione ..................................................................................... Art. 50
+Domanda di ricusazione .............................................................. Art. 49 Decisione ...................................................................................... Art. 50
 
-Conseguenze della violazione delle norme sulla ricusazione ................................................................................... Art. 51
+Conseguenze della violazione delle norme sulla ricusazione .................................................................................... Art. 51
 
 ## Titolo terzo: Principi di procedura e presupposti processuali 
 
@@ -3826,67 +3835,67 @@ Conseguenze della violazione delle norme sulla ricusazione .....................
 
 Comportamento secondo buona fede ........................................... Art. 52
 
-Diritto di essere sentiti ................................................................. Art. 53
+Diritto di essere sentiti .................................................................. Art. 53
 
-Pubblicità del procedimento ........................................................ Art. 54
+Pubblicità del procedimento ......................................................... Art. 54
 
 Principio dispositivo e riserva del principio inquisitorio ............. Art. 55
 
-Interpello ...................................................................................... Art. 56
+Interpello ....................................................................................... Art. 56
 
-Applicazione d’ufficio del diritto ................................................ Art. 57
+Applicazione d’ufficio del diritto ................................................. Art. 57
 
-Corrispondenza tra il chiesto e il pronunciato e riserva della non vincolatività delle conclusioni delle parti .................... Art. 58
+Corrispondenza tra il chiesto e il pronunciato e riserva della non vincolatività delle conclusioni delle parti ..................... Art. 58
 
 ## Capitolo 2: Presupposti processuali
 
 Principio ....................................................................................... Art. 59
 
-Esame dei presupposti processuali .............................................. Art. 60
+Esame dei presupposti processuali ............................................... Art. 60
 
-Patto d’arbitrato ........................................................................... Art. 61
+Patto d’arbitrato ............................................................................ Art. 61
 
 ## Titolo quarto: Pendenza della causa ed effetti della desistenza 
 
-Inizio della pendenza della causa ................................................ Art. 62
+Inizio della pendenza della causa ................................................. Art. 62
 
-Pendenza della causa in caso di incompetenza e di errato tipo di procedura .......................................................................... Art. 63
+Pendenza della causa in caso di incompetenza e di errato tipo di procedura ........................................................................... Art. 63
 
 Effetti della pendenza della causa ................................................ Art. 64
 
-Effetti della desistenza ................................................................. Art. 65
+Effetti della desistenza .................................................................. Art. 65
 
 ## Titolo quinto: Parti e terzi partecipanti al processo
 
 ## Capitolo 1: Capacità di essere parte e capacità processuale 
 
-Capacità di essere parte ............................................................... Art. 66
+Capacità di essere parte ................................................................ Art. 66
 
-Capacità processuale .................................................................... Art. 67
+Capacità processuale..................................................................... Art. 67
 
 ## Capitolo 2: Rappresentanza delle parti
 
-Rappresentanza contrattuale ........................................................ Art. 68
+Rappresentanza contrattuale ......................................................... Art. 68
 
-Parte incapace di condurre la propria causa ................................ Art. 69
+Parte incapace di condurre la propria causa ................................. Art. 69
 
 ## Capitolo 3: Litisconsorzio
 
-Litisconsorzio necessario ............................................................. Art. 70
+Litisconsorzio necessario .............................................................. Art. 70
 
-Litisconsorzio facoltativo ............................................................ Art. 71 Rappresentante comune ................................................................ Art. 72
+Litisconsorzio facoltativo ............................................................. Art. 71 Rappresentante comune ............................................................... Art. 72
 
 ## Capitolo 4: Intervento Sezione 1: Intervento principale 
 
-...................................................................................................... Art. 73
+..................................................................................................... Art. 73
 
 ## Sezione 2: Intervento adesivo
 
 Principio ....................................................................................... Art. 74
 
-Istanza ........................................................................................... Art. 75
+Istanza .......................................................................................... Art. 75
 
-Diritti dell’interveniente ............................................................... Art. 76
+Diritti dell’interveniente .............................................................. Art. 76
 
 Effetti dell’intervento ................................................................... Art. 77
 
@@ -3894,33 +3903,33 @@ Effetti dell’intervento ......................................................
 
 Principi ......................................................................................... Art. 78
 
-Posizione del terzo denunciato ..................................................... Art. 79
+Posizione del terzo denunciato .................................................... Art. 79
 
-Effetti della denuncia della lite ..................................................... Art. 80
+Effetti della denuncia della lite .................................................... Art. 80
 
 ## Sezione 2: Azione di chiamata in causa
 
 Principi ......................................................................................... Art. 81
 
-Procedura ...................................................................................... Art. 82
+Procedura ..................................................................................... Art. 82
 
 ## Capitolo 6: Sostituzione di parte
 
-...................................................................................................... Art. 83
+..................................................................................................... Art. 83
 
 ## Titolo sesto: Azioni
 
 Azione di condanna a una prestazione ......................................... Art. 84
 
-Azione creditoria senza quantificazione del valore litigioso ........ Art. 85
+Azione creditoria senza quantificazione del valore litigioso ....... Art. 85
 
-Azione parziale ............................................................................. Art. 86
+Azione parziale ............................................................................ Art. 86
 
-Azione costitutiva ......................................................................... Art. 87
+Azione costitutiva ........................................................................ Art. 87
 
-Azione d’accertamento ................................................................. Art. 88
+Azione d’accertamento ................................................................ Art. 88
 
-Azione collettiva ........................................................................... Art. 89
+Azione collettiva .......................................................................... Art. 89
 
 Cumulo di azioni .......................................................................... Art. 90
 
@@ -3928,99 +3937,99 @@ Cumulo di azioni ...............................................................
 
 Principio ....................................................................................... Art. 91
 
-Rendite e prestazioni periodiche................................................... Art. 92
+Rendite e prestazioni periodiche .................................................. Art. 92
 
-Litisconsorzio facoltativo e cumulo di azioni............................... Art. 93
+Litisconsorzio facoltativo e cumulo di azioni .............................. Art. 93
 
-Domanda riconvenzionale ............................................................ Art. 94
+Domanda riconvenzionale ........................................................... Art. 94
 
 ## Titolo ottavo: Spese giudiziarie e gratuito patrocinio
 
 ## Capitolo 1: Spese giudiziarie
 
-Definizioni .................................................................................... Art. 95 Tariffe .......................................................................................... Art. 96
+Definizioni ................................................................................... Art. 95 Tariffe ........................................................................................... Art. 96
 
-Informazione circa le spese giudiziarie ....................................... Art. 97
+Informazione circa le spese giudiziarie ........................................ Art. 97
 
-Anticipazione delle spese ............................................................ Art. 98
+Anticipazione delle spese ............................................................. Art. 98
 
-Cauzione per le spese ripetibili .................................................... Art. 99
+Cauzione per le spese ripetibili ..................................................... Art. 99
 
-Genere e entità della cauzione ................................................... Art. 100
+Genere e entità della cauzione .................................................... Art. 100
 
-Prestazione dell’anticipo e della cauzione ................................. Art. 101
+Prestazione dell’anticipo e della cauzione .................................. Art. 101
 
-Anticipo per l’assunzione delle prove ....................................... Art. 102
+Anticipo per l’assunzione delle prove ........................................ Art. 102
 
-Impugnazione ............................................................................ Art. 103
+Impugnazione ............................................................................. Art. 103
 
 ## Capitolo 2: Ripartizione e liquidazione delle spese giudiziarie 
 
-Decisione sulle spese giudiziarie ............................................... Art. 104
+Decisione sulle spese giudiziarie ................................................ Art. 104
 
-Determinazione e ripartizione delle spese giudiziarie ............... Art. 105
+Determinazione e ripartizione delle spese giudiziarie ................ Art. 105
 
-Principi di ripartizione ............................................................... Art. 106
+Principi di ripartizione ................................................................ Art. 106
 
 Ripartizione secondo equità ....................................................... Art. 107
 
-Spese giudiziarie inutili ............................................................. Art. 108
+Spese giudiziarie inutili .............................................................. Art. 108
 
-Ripartizione in caso di transazione giudiziaria .......................... Art. 109
+Ripartizione in caso di transazione giudiziaria ........................... Art. 109
 
-Impugnazione ............................................................................ Art. 110
+Impugnazione ............................................................................. Art. 110
 
 Liquidazione delle spese giudiziarie .......................................... Art. 111
 
-Dilazione, condono, prescrizione e interessi delle spese processuali ................................................................................. Art. 112
+Dilazione, condono, prescrizione e interessi delle spese processuali .................................................................................. Art. 112
 
 ## Capitolo 3: Normative speciali in materia di spese
 
 Procedura di conciliazione ......................................................... Art. 113
 
-Procedura decisionale ................................................................ Art. 114
+Procedura decisionale ................................................................. Art. 114
 
 Condanna alle spese ................................................................... Art. 115
 
-Esenzione dalle spese secondo il diritto cantonale .................... Art. 116
+Esenzione dalle spese secondo il diritto cantonale ..................... Art. 116
 
 ## Capitolo 4: Gratuito patrocinio
 
 Diritto ......................................................................................... Art. 117
 
-Estensione .................................................................................. Art. 118
+Estensione ................................................................................... Art. 118
 
-Istanza e procedura .................................................................... Art. 119
+Istanza e procedura ..................................................................... Art. 119
 
-Revoca del gratuito patrocinio ................................................... Art. 120
+Revoca del gratuito patrocinio .................................................... Art. 120
 
-Impugnazione ............................................................................ Art. 121
+Impugnazione ............................................................................. Art. 121
 
 Liquidazione delle spese giudiziarie .......................................... Art. 122
 
-Rifusione .................................................................................... Art. 123
+Rifusione ..................................................................................... Art. 123
 
 ## Titolo nono: Direzione del processo, atti processuali e termini 
 
 ## Capitolo 1: Direzione del processo
 
-Principi ....................................................................................... Art. 124 Semplificazione del processo ..................................................... Art. 125
+Principi ....................................................................................... Art. 124 Semplificazione del processo .................................................... Art. 125
 
-Sospensione del procedimento ................................................... Art. 126
+Sospensione del procedimento .................................................. Art. 126
 
-Rimessione in caso di connessione di cause ............................... Art. 127
+Rimessione in caso di connessione di cause .............................. Art. 127
 
-Disciplina nel processo e malafede o temerarietà processuali .................................................................................. Art. 128
+Disciplina nel processo e malafede o temerarietà processuali ................................................................................. Art. 128
 
 ## Capitolo 2: Forma degli atti processuali Sezione 1: Lingua del procedimento 
 
-.................................................................................................... Art. 129
+................................................................................................... Art. 129
 
 ## Sezione 2: Atti scritti delle parti
 
-Forma .......................................................................................... Art. 130
+Forma ......................................................................................... Art. 130
 
-Numero delle copie ..................................................................... Art. 131
+Numero delle copie .................................................................... Art. 131
 
 Atti viziati da carenze formali o da condotta processuale querulomane o altrimenti abusiva .............................................. Art. 132
 
@@ -4028,43 +4037,43 @@ Atti viziati da carenze formali o da condotta processuale querulomane o altrimen
 
 Contenuto ................................................................................... Art. 133
 
-Termine ....................................................................................... Art. 134
+Termine ...................................................................................... Art. 134
 
-Rinvio della comparizione .......................................................... Art. 135
+Rinvio della comparizione ......................................................... Art. 135
 
 ## Sezione 4: Notificazioni giudiziarie
 
-Documenti soggetti a notificazione ............................................ Art. 136
+Documenti soggetti a notificazione ........................................... Art. 136
 
-In caso di rappresentanza ............................................................ Art. 137
+In caso di rappresentanza ........................................................... Art. 137
 
-Forma .......................................................................................... Art. 138
+Forma ......................................................................................... Art. 138
 
-Notificazione per via elettronica................................................. Art. 139
+Notificazione per via elettronica ................................................ Art. 139
 
-Recapito ...................................................................................... Art. 140
+Recapito ..................................................................................... Art. 140
 
-Notificazione per via edittale ...................................................... Art. 141
+Notificazione per via edittale ..................................................... Art. 141
 
 ## Capitolo 3: Termini, inosservanza e restituzione Sezione 1: Termini 
 
-Decorrenza e computo ................................................................ Art. 142
+Decorrenza e computo ............................................................... Art. 142
 
-Osservanza .................................................................................. Art. 143
+Osservanza ................................................................................. Art. 143
 
 Proroga ....................................................................................... Art. 144
 
-Sospensione dei termini .............................................................. Art. 145
+Sospensione dei termini ............................................................. Art. 145
 
 Effetti della sospensione dei termini .......................................... Art. 146
 
 ## Sezione 2: Inosservanza e restituzione
 
-Inosservanza e sue conseguenze ................................................. Art. 147
+Inosservanza e sue conseguenze ................................................ Art. 147
 
-Restituzione ................................................................................ Art. 148
+Restituzione ............................................................................... Art. 148
 
-Procedura di restituzione ............................................................ Art. 149
+Procedura di restituzione ........................................................... Art. 149
 
 ## Titolo decimo: Prova
 
@@ -4072,29 +4081,29 @@ Procedura di restituzione ......................................................
 
 Oggetto della prova .................................................................... Art. 150
 
-Fatti notori ................................................................................. Art. 151
+Fatti notori .................................................................................. Art. 151
 
-Diritto alla prova ........................................................................ Art. 152
+Diritto alla prova ......................................................................... Art. 152
 
-Prove raccolte d’ufficio ............................................................. Art. 153
+Prove raccolte d’ufficio .............................................................. Art. 153
 
-Ordinanze sulle prove ................................................................ Art. 154
+Ordinanze sulle prove ................................................................. Art. 154
 
-Assunzione delle prove .............................................................. Art. 155
+Assunzione delle prove ............................................................... Art. 155
 
-Tutela di interessi degni di protezione ....................................... Art. 156
+Tutela di interessi degni di protezione ........................................ Art. 156
 
 Libero apprezzamento delle prove ............................................. Art. 157
 
-Assunzione di prove a titolo cautelare ....................................... Art. 158
+Assunzione di prove a titolo cautelare ........................................ Art. 158
 
-Organi di persone giuridiche ..................................................... Art. 159
+Organi di persone giuridiche ...................................................... Art. 159
 
 ## Capitolo 2: Obbligo di cooperazione e diritto di rifiutarsi di cooperare Sezione 1: Disposizioni generali 
 
-Obbligo di cooperazione ............................................................ Art. 160
+Obbligo di cooperazione ............................................................. Art. 160
 
-Informazione .............................................................................. Art. 161
+Informazione ............................................................................... Art. 161
 
 Legittimo rifiuto di cooperare .................................................... Art. 162
 
@@ -4102,49 +4111,49 @@ Legittimo rifiuto di cooperare .................................................
 
 Diritto di rifiuto .......................................................................... Art. 163
 
-Rifiuto indebito .......................................................................... Art. 164
+Rifiuto indebito ........................................................................... Art. 164
 
 ## Sezione 3: Rifiuto di cooperare dei terzi
 
-Diritto assoluto di rifiuto ........................................................... Art. 165
+Diritto assoluto di rifiuto ............................................................ Art. 165
 
-Diritto relativo di rifiuto ............................................................ Art. 166
+Diritto relativo di rifiuto ............................................................. Art. 166
 
-Rifiuto indebito .......................................................................... Art. 167
+Rifiuto indebito ........................................................................... Art. 167
 
 ## Capitolo 3: Mezzi di prova Sezione 1: Mezzi di prova ammessi 
 
-................................................................................................... Art. 168
+.................................................................................................... Art. 168
 
 ## Sezione 2: Testimonianza
 
-Oggetto ...................................................................................... Art. 169
+Oggetto ....................................................................................... Art. 169
 
-Citazione .................................................................................... Art. 170
+Citazione ..................................................................................... Art. 170
 
-Forma dell’esame testimoniale .................................................. Art. 171
+Forma dell’esame testimoniale ................................................... Art. 171
 
-Contenuto dell’esame testimoniale ............................................ Art. 172
+Contenuto dell’esame testimoniale ............................................. Art. 172
 
-Domande completive ................................................................. Art. 173
+Domande completive .................................................................. Art. 173
 
-Confronto ................................................................................... Art. 174
+Confronto .................................................................................... Art. 174
 
-Testimonianza peritale ............................................................... Art. 175 Verbale ....................................................................................... Art. 176
+Testimonianza peritale ................................................................ Art. 175 Verbale ....................................................................................... Art. 176
 
 ## Sezione 3: Documenti
 
-Definizione ................................................................................. Art. 177
+Definizione ................................................................................ Art. 177
 
 Autenticità .................................................................................. Art. 178
 
-Forza probatoria dei registri e documenti pubblici ..................... Art. 179
+Forza probatoria dei registri e documenti pubblici .................... Art. 179
 
-Produzione .................................................................................. Art. 180
+Produzione ................................................................................. Art. 180
 
 ## Sezione 4: Ispezione oculare
 
-Modo di procedere ...................................................................... Art. 181
+Modo di procedere ..................................................................... Art. 181
 
 Verbale ....................................................................................... Art. 182
 
@@ -4152,27 +4161,27 @@ Verbale ........................................................................
 
 Principi ....................................................................................... Art. 183
 
-Diritti e doveri del perito ............................................................ Art. 184
+Diritti e doveri del perito ........................................................... Art. 184
 
-Mandato ...................................................................................... Art. 185
+Mandato ..................................................................................... Art. 185
 
 Accertamenti del perito .............................................................. Art. 186
 
-Presentazione della perizia ......................................................... Art. 187
+Presentazione della perizia ........................................................ Art. 187
 
-Ritardi e carenze ......................................................................... Art. 188
+Ritardi e carenze ........................................................................ Art. 188
 
-Perizia di un arbitratore .............................................................. Art. 189
+Perizia di un arbitratore ............................................................. Art. 189
 
 ## Sezione 6: Informazioni scritte
 
-.................................................................................................... Art. 190
+................................................................................................... Art. 190
 
 ## Sezione 7: Interrogatorio e deposizioni delle parti
 
-Interrogatorio delle parti ............................................................. Art. 191
+Interrogatorio delle parti ............................................................ Art. 191
 
-Deposizioni delle parti ................................................................ Art. 192
+Deposizioni delle parti ............................................................... Art. 192
 
 Verbale ....................................................................................... Art. 193
 
@@ -4180,9 +4189,9 @@ Verbale ........................................................................
 
 Principio ..................................................................................... Art. 194
 
-Atti processuali eseguiti direttamente in un altro Cantone ......... Art. 195
+Atti processuali eseguiti direttamente in un altro Cantone ........ Art. 195
 
-Assistenza giudiziaria ................................................................. Art. 196
+Assistenza giudiziaria ................................................................ Art. 196
 
 ## Parte seconda: Disposizioni speciali Titolo primo: Tentativo di conciliazione 
 
@@ -4192,119 +4201,119 @@ Principio ......................................................................
 
 Eccezioni .................................................................................... Art. 198
 
-Rinuncia delle parti ..................................................................... Art. 199 Autorità paritetiche di conciliazione .......................................... Art. 200
+Rinuncia delle parti .................................................................... Art. 199 Autorità paritetiche di conciliazione .......................................... Art. 200
 
-Compiti dell’autorità di conciliazione ....................................... Art. 201
+Compiti dell’autorità di conciliazione ........................................ Art. 201
 
 ## Capitolo 2: Procedura
 
-Promozione ................................................................................ Art. 202
+Promozione ................................................................................. Art. 202
 
-Udienza ...................................................................................... Art. 203
+Udienza ....................................................................................... Art. 203
 
-Comparizione personale ............................................................ Art. 204
+Comparizione personale ............................................................. Art. 204
 
-Natura confidenziale della procedura ........................................ Art. 205
+Natura confidenziale della procedura ......................................... Art. 205
 
 Mancata comparizione delle parti .............................................. Art. 206
 
-Spese della procedura di conciliazione ...................................... Art. 207
+Spese della procedura di conciliazione ....................................... Art. 207
 
 ## Capitolo 3: Intesa e autorizzazione ad agire
 
-Avvenuta conciliazione ............................................................. Art. 208
+Avvenuta conciliazione .............................................................. Art. 208
 
-Autorizzazione ad agire ............................................................. Art. 209
+Autorizzazione ad agire .............................................................. Art. 209
 
 ## Capitolo 4: Proposta di giudizio e decisione
 
-Proposta di giudizio ................................................................... Art. 210
+Proposta di giudizio .................................................................... Art. 210
 
-Effetti ......................................................................................... Art. 211
+Effetti .......................................................................................... Art. 211
 
-Decisione ................................................................................... Art. 212
+Decisione .................................................................................... Art. 212
 
 ## Titolo secondo: Mediazione
 
 Mediazione quale alternativa al tentativo di conciliazione ........ Art. 213
 
-Mediazione nella procedura decisionale .................................... Art. 214
+Mediazione nella procedura decisionale ..................................... Art. 214
 
-Organizzazione e attuazione della mediazione .......................... Art. 215
+Organizzazione e attuazione della mediazione ........................... Art. 215
 
 Relazione con il procedimento giudiziale .................................. Art. 216
 
 Approvazione dell’accordo delle parti ....................................... Art. 217
 
-Spese della mediazione .............................................................. Art. 218
+Spese della mediazione ............................................................... Art. 218
 
 ## Titolo terzo: Procedura ordinaria
 
 ## Capitolo 1: Campo d’applicazione
 
-................................................................................................... Art. 219
+.................................................................................................... Art. 219
 
 ## Capitolo 2: Scambio di scritti e preparazione del dibattimento 
 
-Apertura del procedimento ........................................................ Art. 220
+Apertura del procedimento ......................................................... Art. 220
 
-Petizione .................................................................................... Art. 221
+Petizione ..................................................................................... Art. 221
 
 Risposta ...................................................................................... Art. 222
 
-Mancata presentazione della risposta ........................................ Art. 223
+Mancata presentazione della risposta ......................................... Art. 223
 
-Domanda riconvenzionale ......................................................... Art. 224
+Domanda riconvenzionale .......................................................... Art. 224
 
-Secondo scambio di scritti ......................................................... Art. 225
+Secondo scambio di scritti .......................................................... Art. 225
 
-Udienza istruttoria ..................................................................... Art. 226
+Udienza istruttoria ...................................................................... Art. 226
 
 Mutazione dell’azione in corso di causa .................................... Art. 227
 
 ## Capitolo 3: Dibattimento
 
-Prime arringhe ............................................................................ Art. 228
+Prime arringhe ........................................................................... Art. 228
 
-Nuovi fatti e nuovi mezzi di prova ............................................. Art. 229
+Nuovi fatti e nuovi mezzi di prova ............................................ Art. 229
 
-Mutazione dell’azione durante il dibattimento ........................... Art. 230
+Mutazione dell’azione durante il dibattimento .......................... Art. 230
 
-Assunzione delle prove ............................................................... Art. 231
+Assunzione delle prove .............................................................. Art. 231
 
-Arringhe finali ............................................................................ Art. 232
+Arringhe finali ........................................................................... Art. 232
 
-Rinuncia al dibattimento ............................................................. Art. 233
+Rinuncia al dibattimento ............................................................ Art. 233
 
 Mancata comparizione al dibattimento ...................................... Art. 234
 
 ## Capitolo 4: Verbale
 
-.................................................................................................... Art. 235
+................................................................................................... Art. 235
 
 ## Capitolo 5: Decisione
 
-Decisione finale .......................................................................... Art. 236
+Decisione finale ......................................................................... Art. 236
 
-Decisione incidentale .................................................................. Art. 237
+Decisione incidentale ................................................................. Art. 237
 
 Contenuto ................................................................................... Art. 238
 
-Notificazione e motivazione ....................................................... Art. 239
+Notificazione e motivazione ...................................................... Art. 239
 
-Comunicazione e pubblicazione della decisione ........................ Art. 240
+Comunicazione e pubblicazione della decisione ....................... Art. 240
 
 ## Capitolo 6: Fine del procedimento senza decisione del giudice 
 
-Transazione, acquiescenza e desistenza ..................................... Art. 241
+Transazione, acquiescenza e desistenza .................................... Art. 241
 
-Causa divenuta priva d’oggetto per altri motivi ......................... Art. 242
+Causa divenuta priva d’oggetto per altri motivi ........................ Art. 242
 
 ## Titolo quarto: Procedura semplificata
 
-Campo d’applicazione ................................................................ Art. 243
+Campo d’applicazione ............................................................... Art. 243
 
-Azione semplificata .................................................................... Art. 244
+Azione semplificata ................................................................... Art. 244
 
 Citazione al dibattimento e osservazioni del convenuto ............ Art. 245
 
@@ -4316,27 +4325,27 @@ Accertamento dei fatti .........................................................
 
 ## Capitolo 1: Campo d’applicazione
 
-In generale .................................................................................. Art. 248
+In generale ................................................................................. Art. 248
 
-Codice civile ............................................................................... Art. 249
+Codice civile .............................................................................. Art. 249
 
-Codice delle obbligazioni ........................................................... Art. 250
+Codice delle obbligazioni .......................................................... Art. 250
 
-Legge federale dell’11 aprile 1889 sulla esecuzione e sul fallimento .................................................................................... Art. 251
+Legge federale dell’11 aprile 1889 sulla esecuzione e sul fallimento ................................................................................... Art. 251
 
 ## Capitolo 2: Procedura e decisione
 
-Istanza ......................................................................................... Art. 252
+Istanza ........................................................................................ Art. 252
 
-Osservazioni della controparte ................................................... Art. 253 Mezzi di prova ........................................................................... Art. 254
+Osservazioni della controparte .................................................. Art. 253 Mezzi di prova ............................................................................ Art. 254
 
-Principio inquisitorio ................................................................. Art. 255
+Principio inquisitorio .................................................................. Art. 255
 
-Decisione ................................................................................... Art. 256
+Decisione .................................................................................... Art. 256
 
 ## Capitolo 3: Tutela giurisdizionale nei casi manifesti
 
-................................................................................................... Art. 257
+.................................................................................................... Art. 257
 
 ## Capitolo 4: Divieto giudiziale
 
@@ -4344,7 +4353,7 @@ Principio ......................................................................
 
 Pubblicazione ............................................................................. Art. 259
 
-Opposizione ............................................................................... Art. 260
+Opposizione ................................................................................ Art. 260
 
 ## Capitolo 5: Provvedimenti cautelari e memoria difensiva Sezione 1: Provvedimenti cautelari 
 
@@ -4352,33 +4361,33 @@ Principio ......................................................................
 
 Contenuto ................................................................................... Art. 262
 
-Provvedimenti cautelari prima della pendenza della causa ....... Art. 263
+Provvedimenti cautelari prima della pendenza della causa ........ Art. 263
 
-Garanzia e risarcimento del danno ............................................ Art. 264
+Garanzia e risarcimento del danno ............................................. Art. 264
 
-Provvedimenti superprovvisionali ............................................. Art. 265
+Provvedimenti superprovvisionali .............................................. Art. 265
 
-Misure nei confronti dei mass media ......................................... Art. 266
+Misure nei confronti dei mass media .......................................... Art. 266
 
-Esecuzione ................................................................................. Art. 267
+Esecuzione .................................................................................. Art. 267
 
-Modifica e soppressione ............................................................ Art. 268
+Modifica e soppressione ............................................................. Art. 268
 
-Riserva ....................................................................................... Art. 269
+Riserva ........................................................................................ Art. 269
 
 ## Sezione 2: Memoria difensiva
 
-................................................................................................... Art. 270
+.................................................................................................... Art. 270
 
 ## Titolo sesto: Procedure speciali di diritto matrimoniale 
 
 ## Capitolo 1: Cause trattate in procedura sommaria
 
-Campo d’applicazione ............................................................... Art. 271
+Campo d’applicazione ................................................................ Art. 271
 
-Principio inquisitorio ................................................................. Art. 272
+Principio inquisitorio .................................................................. Art. 272
 
-Procedura ................................................................................... Art. 273
+Procedura .................................................................................... Art. 273
 
 ## Capitolo 2: Procedura di divorzio Sezione 1: Disposizioni generali 
 
@@ -4386,17 +4395,17 @@ Promovimento ...................................................................
 
 Sospensione della comunione domestica ................................... Art. 275
 
-Provvedimenti cautelari ............................................................. Art. 276
+Provvedimenti cautelari .............................................................. Art. 276
 
 Accertamento dei fatti ................................................................ Art. 277
 
-Comparizione personale ............................................................ Art. 278 Omologazione della convenzione ............................................... Art. 279
+Comparizione personale ............................................................. Art. 278 Omologazione della convenzione .............................................. Art. 279
 
 Convenzione relativa alla previdenza professionale .................. Art. 280
 
-Mancata intesa sul conguaglio della previdenza professionale ............................................................................... Art. 281
+Mancata intesa sul conguaglio della previdenza professionale .............................................................................. Art. 281
 
-Contributi di mantenimento ........................................................ Art. 282
+Contributi di mantenimento ....................................................... Art. 282
 
 Unità della decisione .................................................................. Art. 283
 
@@ -4404,15 +4413,15 @@ Modifica delle conseguenze del divorzio stabilite con decisione passata in giudi
 
 ## Sezione 2: Divorzio su richiesta comune
 
-Istanza in caso di intesa totale .................................................... Art. 285
+Istanza in caso di intesa totale ................................................... Art. 285
 
-Istanza in caso di intesa parziale................................................. Art. 286
+Istanza in caso di intesa parziale ................................................ Art. 286
 
 Audizione delle parti .................................................................. Art. 287
 
-Seguito della procedura e decisione ........................................... Art. 288
+Seguito della procedura e decisione .......................................... Art. 288
 
-Impugnazione ............................................................................. Art. 289
+Impugnazione ............................................................................ Art. 289
 
 ## Sezione 3: Divorzio su azione di un coniuge
 
@@ -4422,11 +4431,11 @@ Udienza di conciliazione .......................................................
 
 Passaggio alla procedura del divorzio su richiesta comune ....... Art. 292
 
-Mutazione dell’azione ................................................................ Art. 293
+Mutazione dell’azione ............................................................... Art. 293
 
 ## Sezione 4: Azione di nullità del matrimonio e azione di separazione 
 
-.................................................................................................... Art. 294
+................................................................................................... Art. 294
 
 ## Titolo settimo: Interessi dei figli nelle questioni inerenti al diritto di famiglia 
 
@@ -4434,95 +4443,95 @@ Mutazione dell’azione ........................................................
 
 Principio ..................................................................................... Art. 295
 
-Principio inquisitorio e non vincolatività delle conclusioni delle parti .................................................................................... Art. 296
+Principio inquisitorio e non vincolatività delle conclusioni delle parti ................................................................................... Art. 296
 
-Audizione dei genitori e mediazione .......................................... Art. 297
+Audizione dei genitori e mediazione ......................................... Art. 297
 
-Audizione dei figli ...................................................................... Art. 298
+Audizione dei figli ..................................................................... Art. 298
 
-Rappresentanza del figlio ........................................................... Art. 299
+Rappresentanza del figlio .......................................................... Art. 299
 
-Competenze del curatore ............................................................ Art. 300
+Competenze del curatore ........................................................... Art. 300
 
-Comunicazione della decisione .................................................. Art. 301
+Comunicazione della decisione ................................................. Art. 301
 
-Contributi di mantenimento ...................................................... Art. 301a
+Contributi di mantenimento ..................................................... Art. 301a
 
 ## Capitolo 2: Procedura sommaria: campo d’applicazione
 
-.................................................................................................... Art. 302
+................................................................................................... Art. 302
 
 ## Capitolo 3: Azione di mantenimento e di paternità
 
-Provvedimenti cautelari ............................................................. Art. 303
+Provvedimenti cautelari .............................................................. Art. 303
 
-Competenza ............................................................................... Art. 304
+Competenza ................................................................................ Art. 304
 
 ## Titolo ottavo: Procedura in materia di unione domestica registrata 
 
 ## Capitolo 1: Pratiche della procedura sommaria
 
-Campo d’applicazione ............................................................... Art. 305
+Campo d’applicazione ................................................................ Art. 305
 
-Procedura ................................................................................... Art. 306
+Procedura .................................................................................... Art. 306
 
 ## Capitolo 2: Scioglimento e annullamento dell’unione domestica registrata 
 
-................................................................................................... Art. 307
+.................................................................................................... Art. 307
 
 ## Capitolo 3: Interessi dei figli nella procedura in materia di unione domestica registrata 
 
-................................................................................................. Art. 307a
+.................................................................................................. Art. 307a
 
 ## Titolo nono: Mezzi di impugnazione
 
 ## Capitolo 1: Appello Sezione 1: Decisioni appellabili e motivi d’appello 
 
-Appellabilità .............................................................................. Art. 308
+Appellabilità ............................................................................... Art. 308
 
 Eccezioni .................................................................................... Art. 309
 
-Motivi d’appello ........................................................................ Art. 310
+Motivi d’appello ......................................................................... Art. 310
 
 ## Sezione 2: Appello, risposta all’appello e appello incidentale 
 
-Proposizione dell’appello .......................................................... Art. 311
+Proposizione dell’appello ........................................................... Art. 311
 
-Risposta all’appello ................................................................... Art. 312
+Risposta all’appello .................................................................... Art. 312
 
-Appello incidentale .................................................................... Art. 313
+Appello incidentale ..................................................................... Art. 313
 
-Procedura sommaria .................................................................. Art. 314
+Procedura sommaria ................................................................... Art. 314
 
 ## Sezione 3: Effetti e procedura dell’appello
 
 Effetto sospensivo ...................................................................... Art. 315
 
-Procedura davanti all’autorità giudiziaria superiore .................. Art. 316
+Procedura davanti all’autorità giudiziaria superiore ................... Art. 316
 
-Nuovi fatti, nuovi mezzi di prova e mutazione dell’azione ....... Art. 317
+Nuovi fatti, nuovi mezzi di prova e mutazione dell’azione ........ Art. 317
 
-Decisione ................................................................................... Art. 318
+Decisione .................................................................................... Art. 318
 
 ## Capitolo 2: Reclamo
 
-Ammissibilità del reclamo ......................................................... Art. 319
+Ammissibilità del reclamo .......................................................... Art. 319
 
-Motivi di reclamo ...................................................................... Art. 320
+Motivi di reclamo ....................................................................... Art. 320
 
-Proposizione del reclamo ........................................................... Art. 321 Risposta al reclamo ..................................................................... Art. 322
+Proposizione del reclamo ........................................................... Art. 321 Risposta al reclamo .................................................................... Art. 322
 
 Reclamo incidentale ................................................................... Art. 323
 
-Osservazioni della giurisdizione inferiore .................................. Art. 324
+Osservazioni della giurisdizione inferiore ................................. Art. 324
 
 Effetto sospensivo ...................................................................... Art. 325
 
-Nuove conclusioni, nuovi fatti e nuovi mezzi di prova .............. Art. 326
+Nuove conclusioni, nuovi fatti e nuovi mezzi di prova ............. Art. 326
 
-Procedura e decisione ................................................................. Art. 327
+Procedura e decisione ................................................................ Art. 327
 
-Dichiarazione di esecutività secondo la Convenzione di Lugano ...................................................................................... Art. 327a
+Dichiarazione di esecutività secondo la Convenzione di Lugano ..................................................................................... Art. 327a
 
 ## Capitolo 3: Revisione
 
@@ -4530,45 +4539,45 @@ Motivi di revisione ............................................................
 
 Domanda e termini di revisione ................................................. Art. 329
 
-Osservazioni della controparte ................................................... Art. 330
+Osservazioni della controparte .................................................. Art. 330
 
 Effetto sospensivo ...................................................................... Art. 331
 
-Decisione sulla domanda di revisione ........................................ Art. 332
+Decisione sulla domanda di revisione ....................................... Art. 332
 
-Nuova decisione nel merito ........................................................ Art. 333
+Nuova decisione nel merito ....................................................... Art. 333
 
 ## Capitolo 4: Interpretazione e rettifica
 
-.................................................................................................... Art. 334
+................................................................................................... Art. 334
 
 ## Titolo decimo: Esecuzione
 
 ## Capitolo 1: Esecuzione delle decisioni
 
-Campo d’applicazione ................................................................ Art. 335
+Campo d’applicazione ............................................................... Art. 335
 
 Esecutività .................................................................................. Art. 336
 
-Esecuzione diretta ....................................................................... Art. 337
+Esecuzione diretta ...................................................................... Art. 337
 
-Domanda di esecuzione .............................................................. Art. 338
+Domanda di esecuzione ............................................................. Art. 338
 
 Competenza e procedura ............................................................ Art. 339
 
-Provvedimenti conservativi ........................................................ Art. 340
+Provvedimenti conservativi ....................................................... Art. 340
 
-Esame dell’esecutività e osservazioni della parte soccombente ............................................................................... Art. 341
+Esame dell’esecutività e osservazioni della parte soccombente .............................................................................. Art. 341
 
-Esecuzione di una prestazione condizionata o dipendente da una controprestazione ............................................................ Art. 342
+Esecuzione di una prestazione condizionata o dipendente da una controprestazione ........................................................... Art. 342
 
 Obbligo di fare, omettere o tollerare .......................................... Art. 343
 
 Rilascio di una dichiarazione di volontà .................................... Art. 344
 
-Risarcimento dei danni e conversione in denaro ........................ Art. 345
+Risarcimento dei danni e conversione in denaro ....................... Art. 345
 
-Impugnazione da parte di terzi ................................................... Art. 346
+Impugnazione da parte di terzi .................................................. Art. 346
 
 ## Capitolo 2: Esecuzione di documenti pubblici
 
@@ -4576,93 +4585,93 @@ Esecutività ...................................................................
 
 Eccezioni .................................................................................... Art. 348
 
-Documenti concernenti prestazioni in denaro ............................ Art. 349 Documenti concernenti prestazioni non pecuniarie ................... Art. 350
+Documenti concernenti prestazioni in denaro ........................... Art. 349 Documenti concernenti prestazioni non pecuniarie .................... Art. 350
 
-Procedura davanti al giudice dell’esecuzione ............................ Art. 351
+Procedura davanti al giudice dell’esecuzione ............................. Art. 351
 
-Azione giudiziaria ...................................................................... Art. 352
+Azione giudiziaria....................................................................... Art. 352
 
 ## Parte terza: Arbitrato Titolo primo: Disposizioni generali 
 
-Campo d’applicazione ............................................................... Art. 353
+Campo d’applicazione ................................................................ Art. 353
 
 Arbitrabilità ................................................................................ Art. 354
 
-Sede del tribunale arbitrale ........................................................ Art. 355
+Sede del tribunale arbitrale ......................................................... Art. 355
 
-Tribunali statali competenti ....................................................... Art. 356
+Tribunali statali competenti ........................................................ Art. 356
 
 ## Titolo secondo: Patto d’arbitrato
 
-Oggetto ...................................................................................... Art. 357
+Oggetto ....................................................................................... Art. 357
 
-Forma ......................................................................................... Art. 358
+Forma .......................................................................................... Art. 358
 
-Contestata competenza del tribunale arbitrale ........................... Art. 359
+Contestata competenza del tribunale arbitrale ............................ Art. 359
 
 ## Titolo terzo: Costituzione del tribunale arbitrale
 
-Numero degli arbitri .................................................................. Art. 360
+Numero degli arbitri ................................................................... Art. 360
 
-Designazione ad opera delle parti .............................................. Art. 361
+Designazione ad opera delle parti ............................................... Art. 361
 
 Designazione ad opera del tribunale statale ............................... Art. 362
 
-Obbligo di trasparenza ............................................................... Art. 363
+Obbligo di trasparenza ................................................................ Art. 363
 
-Accettazione del mandato .......................................................... Art. 364
+Accettazione del mandato ........................................................... Art. 364
 
-Segretariato ................................................................................ Art. 365
+Segretariato ................................................................................. Art. 365
 
-Durata del mandato .................................................................... Art. 366
+Durata del mandato ..................................................................... Art. 366
 
 ## Titolo quarto: Ricusazione, destituzione e sostituzione dei membri del tribunale arbitrale 
 
-Ricusazione di un arbitro ........................................................... Art. 367
+Ricusazione di un arbitro ............................................................ Art. 367
 
-Ricusazione del tribunale arbitrale ............................................ Art. 368
+Ricusazione del tribunale arbitrale ............................................. Art. 368
 
-Procedura di ricusazione ............................................................ Art. 369
+Procedura di ricusazione ............................................................. Art. 369
 
-Destituzione ............................................................................... Art. 370
+Destituzione ................................................................................ Art. 370
 
-Sostituzione di un arbitro ........................................................... Art. 371
+Sostituzione di un arbitro ............................................................ Art. 371
 
 ## Titolo quinto: Procedimento arbitrale
 
-Pendenza .................................................................................... Art. 372
+Pendenza ..................................................................................... Art. 372
 
-Regole generali di procedura ..................................................... Art. 373
+Regole generali di procedura ...................................................... Art. 373
 
-Provvedimenti cautelari, garanzie e risarcimento dei danni ...... Art. 374
+Provvedimenti cautelari, garanzie e risarcimento dei danni ....... Art. 374
 
-Assunzione delle prove e collaborazione del tribunale statale ......................................................................................... Art. 375
+Assunzione delle prove e collaborazione del tribunale statale .......................................................................................... Art. 375
 
-Litisconsorzio, cumulo d’azioni e partecipazione di terzi ......... Art. 376 Compensazione e domanda riconvenzionale .............................. Art. 377
+Litisconsorzio, cumulo d’azioni e partecipazione di terzi .......... Art. 376 Compensazione e domanda riconvenzionale ............................. Art. 377
 
-Anticipazione delle spese ........................................................... Art. 378
+Anticipazione delle spese .......................................................... Art. 378
 
-Cauzione per le spese ripetibili ................................................... Art. 379
+Cauzione per le spese ripetibili .................................................. Art. 379
 
-Gratuito patrocinio ...................................................................... Art. 380
+Gratuito patrocinio ..................................................................... Art. 380
 
 ## Titolo sesto: Lodo
 
-Diritto applicabile ....................................................................... Art. 381
+Diritto applicabile ...................................................................... Art. 381
 
-Deliberazioni e votazioni ............................................................ Art. 382
+Deliberazioni e votazioni ........................................................... Art. 382
 
-Lodi incidentali e lodi parziali .................................................... Art. 383
+Lodi incidentali e lodi parziali ................................................... Art. 383
 
 Contenuto del lodo ..................................................................... Art. 384
 
-Intesa tra le parti ......................................................................... Art. 385
+Intesa tra le parti ........................................................................ Art. 385
 
-Notificazione e deposito ............................................................. Art. 386
+Notificazione e deposito ............................................................ Art. 386
 
-Effetti del lodo ............................................................................ Art. 387
+Effetti del lodo ........................................................................... Art. 387
 
-Rettifica, interpretazione e completamento del lodo .................. Art. 388
+Rettifica, interpretazione e completamento del lodo ................. Art. 388
 
 ## Titolo settimo: Mezzi d’impugnazione
 
@@ -4670,27 +4679,27 @@ Rettifica, interpretazione e completamento del lodo .................. Art. 388
 
 Ricorso al Tribunale federale ..................................................... Art. 389
 
-Ricorso al tribunale cantonale .................................................... Art. 390
+Ricorso al tribunale cantonale ................................................... Art. 390
 
-Sussidiarietà ................................................................................ Art. 391
+Sussidiarietà ............................................................................... Art. 391
 
-Lodi impugnabili ........................................................................ Art. 392
+Lodi impugnabili ....................................................................... Art. 392
 
-Motivi di ricorso ......................................................................... Art. 393
+Motivi di ricorso ........................................................................ Art. 393
 
-Rinvio per rettifica o completamento ......................................... Art. 394
+Rinvio per rettifica o completamento ........................................ Art. 394
 
-Decisione .................................................................................... Art. 395
+Decisione ................................................................................... Art. 395
 
 ## Capitolo 2: Revisione
 
 Motivi di revisione ..................................................................... Art. 396
 
-Termini ....................................................................................... Art. 397
+Termini ...................................................................................... Art. 397
 
-Procedura .................................................................................... Art. 398
+Procedura ................................................................................... Art. 398
 
-Rinvio al tribunale arbitrale ........................................................ Art. 399
+Rinvio al tribunale arbitrale ....................................................... Art. 399
 
 ## Parte quarta: Disposizioni finali Titolo primo: Esecuzione 
 
@@ -4700,29 +4709,29 @@ Progetti pilota ................................................................
 
 ## Titolo secondo: Adeguamento di leggi
 
-Abrogazione e modifica del diritto vigente ................................ Art. 402
+Abrogazione e modifica del diritto vigente ............................... Art. 402
 
-Disposizioni di coordinamento ................................................... Art. 403
+Disposizioni di coordinamento .................................................. Art. 403
 
 ## Titolo terzo: Disposizioni transitorie Capitolo 1: Disposizioni transitorie del 19 dicembre 2008 
 
-Applicabilità del diritto previgente ............................................ Art. 404
+Applicabilità del diritto previgente ............................................. Art. 404
 
-Impugnazioni ............................................................................. Art. 405
+Impugnazioni .............................................................................. Art. 405
 
-Proroga di foro ........................................................................... Art. 406
+Proroga di foro ............................................................................ Art. 406
 
-Giurisdizione arbitrale ............................................................... Art. 407
+Giurisdizione arbitrale ................................................................ Art. 407
 
 ## Capitolo 2: Disposizione transitoria della modifica del 28 settembre 2012 
 
-................................................................................................. Art. 407a
+.................................................................................................. Art. 407a
 
 ## Capitolo 3: Disposizione transitoria della modifica del
 
 ### 20 marzo 2015
 
-................................................................................................. Art. 407b
+.................................................................................................. Art. 407b
 
 ## Capitolo 4: Disposizione transitoria della modifica del 19 giugno 2015 
 
@@ -4730,12 +4739,8 @@ Giurisdizione arbitrale ........................................................
 
 ## Titolo quarto: Referendum ed entrata in vigore
 
-................................................................................................... Art. 408
+.................................................................................................... Art. 408
 
 Data dell’entrata in vigore: 1° gennaio 2011150
 
 <sup>150</sup> DCF del 31 mar. 2010
-
-<sup>152</sup> Le mod. possono essere consultate alla RU 2010 1739.
-
-<sup>157</sup> Le mod. possono essere consultate alla RU 2010 1739.
