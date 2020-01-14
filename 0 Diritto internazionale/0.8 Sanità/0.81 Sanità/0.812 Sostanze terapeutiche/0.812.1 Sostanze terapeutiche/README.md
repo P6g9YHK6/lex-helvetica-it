@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
+![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.812.101](0.812.101%20Convenzione%20per%20il%20riconoscimento%20reciproco%20delle%20ispezioni%20concernenti%20la%20fabbricazione%E2%80%A6%20%281970%29.md) | Convenzione dell'8 ottobre 1970 per il riconoscimento reciproco delle ispezioni concernenti la fabbricazione dei prodotti farmaceutici |  | 1973-02-28 | 2005-12-15 ([RU 1973 755](https://fedlex.data.admin.ch/eli/oc/1973/754_755_755)) |
 | [0.812.101.925.4](0.812.101.925.4%20Scambio%20di%20lettere%20tra%20il%20Bureau%20of%20Pharmaceutical%20Affairs%2C%20Department%20of%20Health%20%28BPA-DOH%29%E2%80%A6%20%282007%29.md) | Scambio di lettere dell'8 febbraio/4 luglio 2007 tra il Bureau of Pharmaceutical Affairs, Department of Health (BPA/DOH) a Taipei e Swissmedic, Istituto svizzero per gli agenti terapeutici, Dipartimento federale dell'Interno, in merito al mutuo scambio di informazioni sui dispositivi medici, in particolare sui requisiti dei sistemi qualità e le relative verifiche |  | 2007-07-04 | 2007-07-04 ([RU 2007 3951](https://fedlex.data.admin.ch/eli/oc/2007/527)) |
+| [0.812.101.928.1](0.812.101.928.1%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Corea%20di%20reciproca%E2%80%A6%20%28buona%20prassi%20di%20fabbricazione%20-%20GMP%29.md) | Accordo del 18 dicembre 2019 tra il Consiglio federale svizzero e il Governo della Repubblica di Corea di reciproca fiducia sui risultati delle ispezioni concernenti la buona prassi di fabbricazione dei medicamenti (buona prassi di fabbricazione - GMP) |  | 2020-01-15 | 2020-01-15 ([RU 2020 363](https://fedlex.data.admin.ch/eli/oc/2020/62)) |
 | [0.812.101.945.4](0.812.101.945.4%20Accordo%20con%20l%27Italia%20concernente%20il%20commercio%20dei%20medicinali%20%281936%29.md) | Accordo del 20 giugno 1936 tra la Svizzera e l'Italia concernente il commercio dei medicinali |  | 1939-05-01 | 1939-05-01 ([RU 55 464](https://fedlex.data.admin.ch/eli/oc/55/528_540_464)) |
 | [0.812.101.951.4](0.812.101.951.4%20Scambio%20di%20note%20con%20il%20Liechtenstein%20concernente%20la%20validit%C3%A0%20della%20legislazione%20svizzera%E2%80%A6%20%282001%29.md) | Scambio di note dell' 11 dicembre 2001 tra la Svizzera e il Liechtenstein concernente la validità della legislazione svizzera per gli agenti terapeutici nel Liechtenstein |  | 2002-01-01 | 2006-06-01 ([RU 2006 2729](https://fedlex.data.admin.ch/eli/oc/2006/421)) |
 | [0.812.101.951.41](0.812.101.951.41%20Accordo%20complementare%20allo%20scambio%20di%20note%20concernente%20la%20validit%C3%A0%20della%20legislazione%20svizzera%E2%80%A6%20%282015%29.md) | Accordo complementare del 6 maggio 2015 allo scambio di note dell'11 dicembre 2001 concernente la validità della legislazione svizzera per gli agenti terapeutici nel Liechtenstein, relativo all'omologazione di medicamenti contenenti nuove sostanze attive |  | 2015-06-01 | 2015-06-01 ([RU 2015 1565](https://fedlex.data.admin.ch/eli/oc/2015/307)) |
