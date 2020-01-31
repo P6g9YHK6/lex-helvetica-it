@@ -2,7 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [0.122](0.122%20Acc/) | Acc. bilaterali con l'UE | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="0.122%20Acc/0.122.1%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20la%20continuazione%20dell%27applicazione%E2%80%A6%20%282020%29.md">0.122.1</a> Scambio di note del 28/30 gennaio 2020 tra la Svizzera e l&#x27;Unione europea concernente la continuazione dell&#x27;applicazione degli accordi tra la Svizzera e l&#x27;Unione europea al Regno Unito durante il periodo di transizione dopo il suo recesso dall&#x27;Unione europea il 31 gennaio 2020</details> |
 
 ## Atti
 
