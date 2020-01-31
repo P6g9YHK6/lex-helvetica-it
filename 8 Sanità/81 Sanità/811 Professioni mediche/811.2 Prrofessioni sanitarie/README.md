@@ -1,0 +1,11 @@
+# 📂 RS 811.2: Prrofessioni sanitarie
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [811.214](811.214%20Ordinanza%20concernente%20il%20riconoscimento%20dei%20titoli%20di%20studio%20esteri%20e%20l%27equiparazione%20dei%20titoli%E2%80%A6.md) | Ordinanza del 13 dicembre 2019 concernente il riconoscimento dei titoli di studio esteri e l'equiparazione dei titoli di studio svizzeri conformi al diritto anteriore nelle professioni sanitarie secondo la LPSan (Ordinanza sul riconoscimento delle professioni sanitarie, ORPSan) | ORPSan | 2020-02-01 | 2020-02-01 ([RU 2020 105](https://fedlex.data.admin.ch/eli/oc/2020/19)) |
