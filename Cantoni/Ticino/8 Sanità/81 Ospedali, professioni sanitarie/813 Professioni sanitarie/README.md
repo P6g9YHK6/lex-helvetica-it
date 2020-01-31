@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [813.110](813.110%20Regolamento%20concernente%20l%E2%80%99esercizio%20delle%20professioni%20sanitarie%20con%20formazione%20accademica.md) | Regolamento concernente l’esercizio delle professioni sanitarie con formazione accademica |  | 2003-11-25 | 2003-11-25 |
-| [813.120](813.120%20Regolamento%20concernente%20l%E2%80%99esercizio%20di%20un%E2%80%99attivit%C3%A0%20sanitaria%20da%20parte%20degli%20operatori%20sanitari%20%28ROSan%29.md) | Regolamento concernente l’esercizio di un’attività sanitaria da parte degli operatori sanitari | ROSan | 2018-09-01 | 2019-02-22 |
+| [813.120](813.120%20Regolamento%20concernente%20l%E2%80%99esercizio%20di%20un%E2%80%99attivit%C3%A0%20sanitaria%20da%20parte%20degli%20operatori%20sanitari%20%28ROSan%29.md) | Regolamento concernente l’esercizio di un’attività sanitaria da parte degli operatori sanitari | ROSan | 2018-09-01 | 2020-02-01 |
 | [813.255](813.255%20Statuto%20dell%E2%80%99Ordine%20dei%20medici%20del%20Cantone%20Ticino.md) | Statuto dell’Ordine dei medici del Cantone Ticino |  | 2003-07-01 | 2019-06-05 |
 | [813.350](813.350%20Regolamento%20sui%20medici%20delegati.md) | Regolamento sui medici delegati |  | 2002-03-15 | 2002-03-15 |
 | [813.455](813.455%20Statuto%20dell%E2%80%99Ordine%20dei%20farmacisti.md) | Statuto dell’Ordine dei farmacisti |  | 2002-03-15 | 2002-03-15 |
