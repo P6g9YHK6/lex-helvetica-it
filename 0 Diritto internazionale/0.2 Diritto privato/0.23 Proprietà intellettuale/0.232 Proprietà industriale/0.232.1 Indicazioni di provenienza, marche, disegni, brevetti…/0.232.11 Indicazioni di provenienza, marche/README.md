@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Atti
 
@@ -24,7 +24,6 @@
 | [0.232.112.1](0.232.112.1%20Trattato%20sul%20diritto%20dei%20marchi%20%28con%20RE%29.md) | Trattato del 27 ottobre 1994 sul diritto dei marchi (con RE) |  | 1997-05-01 | 2019-04-04 ([RU 1997 2283](https://fedlex.data.admin.ch/eli/oc/1997/2283_2283_2283)) |
 | [0.232.112.11](0.232.112.11%20Trattato%20di%20Singapore%20sul%20diritto%20dei%20marchi%20%28con%20RE%29.md) | Trattato di Singapore sul diritto dei marchi del 27 marzo 2006 (con RE) |  | 2009-03-16 | 2019-04-04 ([RU 2019 1219](https://fedlex.data.admin.ch/eli/oc/2019/229)) |
 | [0.232.112.2](0.232.112.2%20Accordo%20di%20Madrid%20per%20la%20registrazione%20internazionale%20dei%20marchi%20di%20fabbrica%20o%20di%20commercio%E2%80%A6%20%281957%29.md) | Accordo di Madrid per la registrazione internazionale dei marchi di fabbrica o di commercio, riveduto a Nizza il 15 giugno 1957 |  | 1966-12-15 | 1988-04-01 ([RU 1962 1019](https://fedlex.data.admin.ch/eli/oc/1962/984_1018_1019)) |
-| [0.232.112.21](0.232.112.21%20Regolamento%20di%20esecuzione%20comune%20all%27Accordo%20di%20Madrid%20per%20la%20registrazione%E2%80%A6%20%28con%20Tabella%20e%20Istruzioni%29.md) | Regolamento di esecuzione comune del 18 gennaio 1996 all'Accordo di Madrid per la registrazione internazionale dei marchi ed al Protocollo relativo a tale Accordo (con Tabella e Istruzioni) |  | 1996-04-01 | 2019-02-01 ([RU 2019 829](https://fedlex.data.admin.ch/eli/oc/2019/140)) |
 | [0.232.112.3](0.232.112.3%20Accordo%20di%20Madrid%20per%20la%20registrazione%20internazionale%20dei%20marchi%20riveduto%20a%20Stoccolma%20il%2014%E2%80%A6%20%281967%29.md) | Accordo di Madrid per la registrazione internazionale dei marchi riveduto a Stoccolma il 14 luglio 1967 |  | 1970-09-19 | 2013-06-29 ([RU 1970 601](https://fedlex.data.admin.ch/eli/oc/1970/600_601_601)) |
 | [0.232.112.4](0.232.112.4%20Protocollo%20relativo%20all%27Accordo%20di%20Madrid%20per%20la%20registrazione%20internazionale%20dei%20marchi%20%281989%29.md) | Protocollo del 27 giugno 1989 relativo all'Accordo di Madrid per la registrazione internazionale dei marchi |  | 1997-05-01 | 2018-03-09 ([RU 2018 1191](https://fedlex.data.admin.ch/eli/oc/2018/182)) |
 | [0.232.112.7](0.232.112.7%20Accordo%20di%20Nizza%20sulla%20classificazione%20internazionale%20dei%20prodotti%20e%20dei%20servizi%20ai%20quali%20si%E2%80%A6%20%281957%29.md) | Accordo di Nizza del 15 giugno 1957 sulla classificazione internazionale dei prodotti e dei servizi ai quali si applicano i marchi di fabbrica o di commercio |  | 1962-08-20 | 1983-01-01 ([RU 1962 1019](https://fedlex.data.admin.ch/eli/oc/1962/984_1018_1019)) |
