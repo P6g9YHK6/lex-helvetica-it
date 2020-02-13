@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [171.100](171.100%20Legge%20sul%20Gran%20Consiglio%20e%20sui%20rapporti%20con%20il%20Consiglio%20di%20Stato%20%28LGC%29.md) | Legge sul Gran Consiglio e sui rapporti con il Consiglio di Stato | LGC | 2006-02-10 | 2019-12-20 |
+| [171.100](171.100%20Legge%20sul%20Gran%20Consiglio%20e%20sui%20rapporti%20con%20il%20Consiglio%20di%20Stato%20%28LGC%29.md) | Legge sul Gran Consiglio e sui rapporti con il Consiglio di Stato | LGC | 2006-02-10 | 2020-02-14 |
 | [171.110](171.110%20Regolamento%20sull%E2%80%99istituzione%20delle%20Commissioni%20tematiche.md) | Regolamento sull’istituzione delle Commissioni tematiche |  | 2019-05-01 | 2019-05-01 |
