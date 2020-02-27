@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -12,4 +12,5 @@
 | [818.101.1](818.101.1%20Ordinanza%20concernente%20la%20lotta%20contro%20le%20malattie%20trasmissibili%E2%80%A6%20%28Ordinanza%20sulle%20epidemie%2C%20OEp%29.md) | Ordinanza del 29 aprile 2015 concernente la lotta contro le malattie trasmissibili dell'essere umano (Ordinanza sulle epidemie, OEp) | OEp | 2016-01-01 | 2019-03-01 ([RU 2018 2857](https://fedlex.data.admin.ch/eli/oc/2018/439)) |
 | [818.101.126](818.101.126%20Ordinanza%20del%20DFI%20sulla%20dichiarazione%20di%20osservazioni%20relative%20alle%20malattie%20trasmissibili%E2%80%A6%20%28ODMT%29.md) | Ordinanza del DFI del 1° dicembre 2015 sulla dichiarazione di osservazioni relative alle malattie trasmissibili dell'essere umano (ODMT) |  | 2016-01-01 | 2020-02-01 ([RU 2020 359](https://fedlex.data.admin.ch/eli/oc/2020/61)) |
 | [818.101.22](818.101.22%20Ordinanza%20concernente%20i%20provvedimenti%20dell%27Ufficio%20federale%20della%20sanit%C3%A0%20pubblica%E2%80%A6%20%28Ordinanza%20SARS%29.md) | Ordinanza del 1° aprile 2003 concernente i provvedimenti dell'Ufficio federale della sanità pubblica per la prevenzione della Sindrome respiratoria acuta grave (SARS) (Ordinanza SARS) |  | 2003-04-01 | 2003-07-01 ([RU 2003 1882](https://fedlex.data.admin.ch/eli/oc/2003/281)) |
+| [818.101.24](818.101.24%20Ordinanza%20sui%20provvedimenti%20per%20combattere%20il%20coronavirus%20%28COVID%2019%29%20%282020-107%29.md) | Ordinanza del 28 febbraio 2020 sui provvedimenti per combattere il coronavirus (COVID 19) |  | 2020-02-28 | 2020-02-28 ([RU 2020 573](https://fedlex.data.admin.ch/eli/oc/2020/107)) |
 | [818.101.32](818.101.32%20Ordinanza%20concernente%20i%20laboratori%20di%20microbiologia.md) | Ordinanza del 29 aprile 2015 concernente i laboratori di microbiologia |  | 2016-01-01 | 2016-01-01 ([RU 2015 1497](https://fedlex.data.admin.ch/eli/oc/2015/299)) |
