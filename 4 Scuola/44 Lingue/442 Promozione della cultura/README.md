@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -23,3 +23,4 @@
 | [442.132.1](442.132.1%20Regolamento%20interno%20della%20Fondazione%20Pro%20Helvetia.md) | Regolamento interno del 23 novembre 2011 della Fondazione Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([RU 2011 5875](https://fedlex.data.admin.ch/eli/oc/2011/814)) |
 | [442.132.2](442.132.2%20Ordinanza%20sui%20sussidi%20della%20Fondazione%20Pro%20Helvetia.md) | Ordinanza del 23 novembre 2011 sui sussidi della Fondazione Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([RU 2011 5883](https://fedlex.data.admin.ch/eli/oc/2011/815)) |
 | [442.132.3](442.132.3%20Ordinanza%20sul%20personale%20della%20Fondazione%20Pro%20Helvetia%20%28Ordinanza%20sul%20personale%20di%20Pro%20Helvetia%29.md) | Ordinanza sul personale della Fondazione Pro Helvetia (Ordinanza sul personale di Pro Helvetia) |  | 2012-01-01 | 2012-01-01 ([RU 2011 5629](https://fedlex.data.admin.ch/eli/oc/2011/790)) |
+| [442.15](442.15%20Ordinanza%20per%20attenuare%20l%27impatto%20economico%20del%20coronavirus%20%28COVID-19%29%20nel%E2%80%A6%20%28Ordinanza%20COVID%20cultura%29.md) | Ordinanza del 20 marzo 2020 per attenuare l'impatto economico del coronavirus (COVID-19) nel settore della cultura (Ordinanza COVID cultura) |  | 2020-03-21 | 2020-03-21 ([RU 2020 855](https://fedlex.data.admin.ch/eli/oc/2020/162)) |
