@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -18,4 +18,5 @@
 | [173.110.210.3](173.110.210.3%20Regolamento%20sulle%20spese%20ripetibili%20accordate%20alla%20parte%20vincente%20e%20sull%27indennit%C3%A0%20per%20il%20patrocinio%E2%80%A6.md) | Regolamento del 31 marzo 2006 sulle spese ripetibili accordate alla parte vincente e sull'indennità per il patrocinio d'ufficio nelle procedure davanti al Tribunale federale |  | 2007-01-01 | 2007-01-01 ([RU 2006 5673](https://fedlex.data.admin.ch/eli/oc/2006/839)) |
 | [173.110.29](173.110.29%20Regolamento%20del%20Tribunale%20federale%20sulla%20comunicazione%20elettronica%20con%20le%20parti%20e%20le%20autorit%C3%A0%E2%80%A6%20%28RCETF%29.md) | Regolamento del Tribunale federale del 20 febbraio 2017 sulla comunicazione elettronica con le parti e le autorità inferiori (RCETF) | RCETF | 2017-04-01 | 2017-04-01 ([RU 2017 749](https://fedlex.data.admin.ch/eli/oc/2017/144)) |
 | [173.110.3](173.110.3%20Legge%20federale%20sulla%20decorrenza%20dei%20termini%20nei%20giorno%20di%20sabato.md) | Legge federale del 21 giugno 1963 sulla decorrenza dei termini nei giorno di sabato |  | 1963-10-03 | 1963-10-03 ([RU 1963 843](https://fedlex.data.admin.ch/eli/oc/1963/819_815_843)) |
+| [173.110.4](173.110.4%20Ordinanza%20sulla%20sospensione%20dei%20termini%20nei%20procedimenti%20civili%20e%20amministrativi%20ai%20fini%E2%80%A6%20%28COVID-19%29.md) | Ordinanza del 20 marzo 2020 sulla sospensione dei termini nei procedimenti civili e amministrativi ai fini del mantenimento della giustizia in relazione al coronavirus (COVID-19) |  | 2020-03-21 | 2020-03-21 ([RU 2020 849](https://fedlex.data.admin.ch/eli/oc/2020/160)) |
 | [173.110.47](173.110.47%20Ordinanza%20concernente%20la%20notifica%20delle%20decisioni%20cantonali%20di%20ultima%20istanza%20in%20materia%20di%20diritto%E2%80%A6.md) | Ordinanza dell' 8 novembre 2006 concernente la notifica delle decisioni cantonali di ultima istanza in materia di diritto pubblico |  | 2007-01-01 | 2016-01-01 ([RU 2015 5669](https://fedlex.data.admin.ch/eli/oc/2015/887)) |
