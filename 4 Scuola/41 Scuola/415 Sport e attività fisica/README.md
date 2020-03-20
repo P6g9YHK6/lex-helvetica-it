@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -15,5 +15,6 @@
 | [415.012](415.012%20Ordinanza%20del%20DDPS%20sulla%20Scuola%20universitaria%20federale%20dello%20sport%E2%80%A6%20%28Ordinanza%20SUFSM%2C%20O-SUFSM%29.md) | Ordinanza del DDPS del 3 agosto 2012 sulla Scuola universitaria federale dello sport di Macolin (Ordinanza SUFSM, O-SUFSM) | O-SUFSM | 2012-10-01 | 2018-04-01 ([RU 2018 1007](https://fedlex.data.admin.ch/eli/oc/2018/151)) |
 | [415.013](415.013%20Ordinanza%20sugli%20emolumenti%20dell%27Ufficio%20federale%20dello%20sport%20%28OEm%20UFSPO%29.md) | Ordinanza del 15 novembre 2017 sugli emolumenti dell'Ufficio federale dello sport (OEm UFSPO) | OEm UFSPO | 2018-01-01 | 2018-01-01 ([RU 2017 6601](https://fedlex.data.admin.ch/eli/oc/2017/732)) |
 | [415.014](415.014%20Ordinanza%20del%20DDPS%20sulla%20concessione%20di%20contributi%20a%20progetti%20di%20ricerca%20nelle%20scienze%20dello%20sport.md) | Ordinanza del DDPS del 2 dicembre 2013 sulla concessione di contributi a progetti di ricerca nelle scienze dello sport |  | 2014-01-01 | 2015-08-01 ([RU 2015 2253](https://fedlex.data.admin.ch/eli/oc/2015/419)) |
+| [415.021](415.021%20Ordinanza%20sulle%20misure%20di%20accompagnamento%20nel%20campo%20dello%20sport%E2%80%A6%20%28Ordinanza%20COVID-19%20sport%29.md) | Ordinanza del 20 marzo 2020 sulle misure di accompagnamento nel campo dello sport per l'attenuazione delle conseguenze delle misure prese dal Consiglio federale per combattere il Coronavirus (Ordinanza COVID-19 sport) |  | 2020-03-21 | 2020-03-21 ([RU 2020 851](https://fedlex.data.admin.ch/eli/oc/2020/161)) |
 | [415.1](415.1%20Legge%20federale%20sui%20sistemi%20d%27informazione%20della%20Confederazione%20nel%20campo%20dello%20sport%20%28LSISpo%29.md) | Legge federale del 19 giugno 2015 sui sistemi d'informazione della Confederazione nel campo dello sport (LSISpo) | LSISpo | 2016-11-01 | 2016-11-01 ([RU 2016 3541](https://fedlex.data.admin.ch/eli/oc/2016/596)) |
 | [415.11](415.11%20Ordinanza%20sui%20sistemi%20d%27informazione%20della%20Confederazione%20nel%20campo%20dello%20sport%20%28OSISpo%29.md) | Ordinanza del 12 ottobre 2016 sui sistemi d'informazione della Confederazione nel campo dello sport (OSISpo) | OSISpo | 2016-11-01 | 2016-11-01 ([RU 2016 3555](https://fedlex.data.admin.ch/eli/oc/2016/597)) |
