@@ -3,19 +3,19 @@ sr: "121"
 title: "Legge federale del 25 settembre 2015 sulle attività informative (LAIn)"
 short: "LAIn"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20180301/it"
-version_date: "2018-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20200324/it"
+version_date: "2020-03-24"
 type: "Legge federale"
 adopted: "2015-09-25"
 in_force_since: "2017-09-01"
-source_format: "doc"
+source_format: "xml"
 ---
 
 # Legge federale sulle attività informative
 
 (LAIn)
 
-del 25 settembre 2015 (Stato 1° marzo 2018)
+del 25 settembre 2015 (Stato 24 marzo 2020) (Stato 24 marzo 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -23,8 +23,8 @@ visti gli articoli 54 capoverso 1 e 173 capoverso 2 della Costituzione federale[
 
 decreta:
 
-[^preamble-1]: RS 101
-[^preamble-2]: FF 2014 1885
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [FF **2014** 1885](https://fedlex.data.admin.ch/eli/fga/2014/407)
 
 ## Capitolo 1: Disposizioni generali e principi dell’acquisizione di informazioni
 
@@ -90,12 +90,13 @@ La presente legge si applica alle autorità e alle persone seguenti:
 
 <sup>1</sup> Il SIC acquisisce e tratta informazioni al fine di:
 
-- a. individuare tempestivamente e sventare minacce per la sicurezza interna o esterna rappresentate:
+  individuare tempestivamente e sventare minacce per la sicurezza interna o esterna rappresentate:
   - 1. dal terrorismo,
   - 2. dallo spionaggio,
   - 3. dalla proliferazione di armi nucleari, biologiche o chimiche, compresi i loro sistemi vettori nonché tutti i beni e tutte le tecnologie a duplice impiego civile e militare necessari per la fabbricazione di tali armi (proliferazione NBC), o dal commercio illegale di sostanze radioattive, materiale bellico e altri beni d’armamento,
   - 4. da attacchi a infrastrutture nei settori dell’informazione, della comunicazione, dell’energia, dei trasporti e di altro genere, indispensabili per il funzionamento della società, dell’economia e dello Stato (infrastrutture critiche),
   - 5. dall’estremismo violento;
+- a.
 - b. accertare, osservare e valutare fatti rilevanti sotto il profilo della politica di sicurezza che avvengono all’estero;
 - c. salvaguardare la capacità d’azione della Svizzera;
 - d. tutelare altri interessi nazionali importanti secondo l’articolo 3, su mandato concreto del Consiglio federale.
@@ -116,17 +117,18 @@ La presente legge si applica alle autorità e alle persone seguenti:
 
 <sup>1</sup> Il SIC adotta misure per garantire la protezione e la sicurezza dei suoi collaboratori, delle sue installazioni e dei dati che tratta. A tal fine può:
 
-- a. controllare, nei propri locali, le persone elencate di seguito e i loro effetti personali:
+  controllare, nei propri locali, le persone elencate di seguito e i loro effetti personali:
   - 1. collaboratori del SIC,
   - 2. persone al servizio del SIC a tempo determinato,
   - 3. collaboratori di aziende che forniscono prestazioni al SIC nei suoi locali;
+- a.
 - b. eseguire controlli dei propri locali per verificare il rispetto delle prescrizioni sulla protezione di informazioni classificate;
 - c. provvedere alla videosorveglianza di archivi, camere blindate, magazzini e zone d’accesso ai locali del SIC;
-- d. esercitare, nei locali che utilizza, impianti di telecomunicazione che provocano interferenze ai sensi dell’articolo 34 capoverso 1ter della legge del 30 aprile 1997[^art_7misure-1] sulle telecomunicazioni.
+- d. esercitare, nei locali che utilizza, impianti di telecomunicazione che provocano interferenze ai sensi dell’articolo 34 capoverso 1<sup>ter</sup> della legge del 30 aprile 1997[^art_7-1] sulle telecomunicazioni.
 
 <sup>2</sup> Il SIC gestisce una rete informatica protetta per impedire a persone non autorizzate di accedere ai propri sistemi d’informazione che necessitano di una protezione particolare.
 
-[^art_7misure-1]: RS 784.10
+[^art_7-1]: [RS **784.10**](https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187)
 
 #### Art. 8 Dotazione di armi <a id="art-8"></a>
 
@@ -204,7 +206,7 @@ Sono fonti d’informazione pubbliche segnatamente:
 - b. forniscono al SIC prestazioni utili per l’adempimento dei compiti secondo la presente legge;
 - c. sostengono il SIC nell’acquisizione di informazioni.
 
-<sup>2</sup> Il SIC può indennizzare adeguatamente le fonti umane per la loro attività. Se è necessario per la protezione delle fonti o per l’acquisizione di ulteriori informazioni, tali indennità non sono considerate né reddito imponibile né reddito ai sensi della legge federale del 20 dicembre 1946[^art_15fonti-1] sull’assicurazione per la vecchiaia e per i superstiti.
+<sup>2</sup> Il SIC può indennizzare adeguatamente le fonti umane per la loro attività. Se è necessario per la protezione delle fonti o per l’acquisizione di ulteriori informazioni, tali indennità non sono considerate né reddito imponibile né reddito ai sensi della legge federale del 20 dicembre 1946[^art_15-1] sull’assicurazione per la vecchiaia e per i superstiti.
 
 <sup>3</sup> Il SIC adotta le misure necessarie per proteggere la vita e l’integrità fisica delle fonti umane. Tali misure possono essere adottate anche a favore di persone a loro vicine.
 
@@ -212,11 +214,11 @@ Sono fonti d’informazione pubbliche segnatamente:
 
 <sup>5</sup> Le misure di cui ai capoversi 3 e 4 sono limitate al periodo di tempo durante il quale sussiste un pericolo concreto. Eccezionalmente, è possibile rinunciare a una limitazione temporale o commutare una misura limitata nel tempo in una misura a tempo indeterminato se i rischi per gli interessati sono particolarmente elevati e si deve ritenere che perdureranno.
 
-[^art_15fonti-1]: RS 831.10
+[^art_15-1]: [RS **831.10**](https://fedlex.data.admin.ch/eli/cc/63/837_843_843)
 
 #### Art. 16 Segnalazioni per la ricerca di persone e oggetti <a id="art-16"></a>
 
-<sup>1</sup> Il SIC può disporre la segnalazione, a scopo di ricerca, di persone e veicoli nel sistema di ricerca informatizzato di polizia di cui all’articolo 15 capoverso 1 della legge federale del 13 giugno 2008[^art_16segnalazioni-1] sui sistemi d’informazione di polizia della Confederazione (LSIP) e nella parte nazionale del Sistema d’informazione Schengen di cui all’articolo 16 capoverso 2 LSIP.
+<sup>1</sup> Il SIC può disporre la segnalazione, a scopo di ricerca, di persone e veicoli nel sistema di ricerca informatizzato di polizia di cui all’articolo 15 capoverso 1 della legge federale del 13 giugno 2008[^art_16-1] sui sistemi d’informazione di polizia della Confederazione (LSIP) e nella parte nazionale del Sistema d’informazione Schengen di cui all’articolo 16 capoverso 2 LSIP.
 
 <sup>2</sup> La segnalazione di una persona o di un veicolo è ammessa unicamente se sussistono indizi fondati che:
 
@@ -225,10 +227,10 @@ Sono fonti d’informazione pubbliche segnatamente:
 - c. il veicolo è utilizzato per un’altra minaccia concreta per la sicurezza interna o esterna secondo l’articolo 6 capoverso 1 lettera a;
 - d. la determinazione del luogo in cui si trova una persona o un veicolo è necessaria per tutelare altri interessi nazionali importanti secondo l’articolo 3.
 
-<sup>3</sup> La segnalazione non è ammessa se è finalizzata a sorvegliare il veicolo di terzi appartenenti a uno dei gruppi professionali di cui agli articoli 171–173 del Codice di procedura penale (CPP)[^art_16segnalazioni-2].
+<sup>3</sup> La segnalazione non è ammessa se è finalizzata a sorvegliare il veicolo di terzi appartenenti a uno dei gruppi professionali di cui agli articoli 171–173 del Codice di procedura penale (CPP)[^art_16-2].
 
-[^art_16segnalazioni-1]: RS 361
-[^art_16segnalazioni-2]: RS 312.0
+[^art_16-1]: [RS **361**](https://fedlex.data.admin.ch/eli/cc/2008/698)
+[^art_16-2]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
 
 ### Sezione 2: Coperture e identità fittizie
 
@@ -275,7 +277,7 @@ Sono fonti d’informazione pubbliche segnatamente:
 <sup>2</sup> Una minaccia concreta per la sicurezza interna o esterna sussiste quando è a repentaglio un bene giuridico importante quale la vita, l’integrità fisica o la libertà delle persone oppure l’esistenza e il funzionamento dello Stato e la minaccia proviene:
 
 - a. da attività terroristiche, nel senso di azioni tendenti a influenzare o a modificare l’ordinamento dello Stato, che si intendono attuare o favorire commettendo o minacciando di commettere gravi reati o propagando paura e timore;
-- b. dallo spionaggio secondo gli articoli 272–274 e 301 del Codice penale (CP)[^art_19obbligo-1] e 86 e 93 del Codice penale militare del 13 giugno 1927[^art_19obbligo-2];
+- b. dallo spionaggio secondo gli articoli 272–274 e 301 del Codice penale (CP)[^art_19-1] e 86 e 93 del Codice penale militare del 13 giugno 1927[^art_19-2];
 - c. dalla proliferazione NBC o dal commercio illegale di sostanze radioattive, di materiale bellico e di altri beni d’armamento;
 - d. da un attacco a un’infrastruttura critica; oppure
 - e. da attività dell’estremismo violento nel senso di azioni di organizzazioni che negano i fondamenti della democrazia e dello Stato di diritto e che commettono, incoraggiano o approvano atti violenti allo scopo di raggiungere i loro obiettivi.
@@ -284,11 +286,11 @@ Sono fonti d’informazione pubbliche segnatamente:
 
 <sup>4</sup> Esse possono comunicare spontaneamente informazioni quando constatano una minaccia concreta per la sicurezza interna o esterna secondo il capoverso 2.
 
-<sup>5</sup> Il Consiglio federale designa mediante ordinanza le organizzazioni tenute a fornire informazioni, segnatamente le organizzazioni di diritto pubblico o privato esterne all’Amministrazione federale, in quanto emanino atti normativi o decisioni di prima istanza ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^art_19obbligo-3] sulla procedura amministrativa oppure svolgano compiti federali d’esecuzione loro attribuiti; sono eccettuati i Cantoni.
+<sup>5</sup> Il Consiglio federale designa mediante ordinanza le organizzazioni tenute a fornire informazioni, segnatamente le organizzazioni di diritto pubblico o privato esterne all’Amministrazione federale, in quanto emanino atti normativi o decisioni di prima istanza ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^art_19-3] sulla procedura amministrativa oppure svolgano compiti federali d’esecuzione loro attribuiti; sono eccettuati i Cantoni.
 
-[^art_19obbligo-1]: RS 311.0
-[^art_19obbligo-2]: RS 321.0
-[^art_19obbligo-3]: RS 172.021
+[^art_19-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_19-2]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_19-3]: [RS **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
 
 #### Art. 20 Obbligo speciale di informazione e di comunicazione <a id="art-20"></a>
 
@@ -303,15 +305,16 @@ Sono fonti d’informazione pubbliche segnatamente:
 - g. autorità competenti per le relazioni diplomatiche e consolari;
 - h. autorità competenti per il rilascio dei permessi di trasporto di determinati beni;
 - i. autorità competenti per l’esercizio di sistemi informatici;
-- j. autorità di vigilanza sul mercato finanziario e autorità che, conformemente alla legge del 10 ottobre 1997[^art_20obbligo-1] sul riciclaggio di denaro, ricevono comunicazioni concernenti il sospetto riciclaggio di denaro nei casi di finanziamento del terrorismo e di finanziamento di attività in materia di proliferazione NBC.
+- j. autorità di vigilanza sul mercato finanziario e autorità che, conformemente alla legge del 10 ottobre 1997[^art_20-1] sul riciclaggio di denaro, ricevono comunicazioni concernenti il sospetto riciclaggio di denaro nei casi di finanziamento del terrorismo e di finanziamento di attività in materia di proliferazione NBC.
 
 <sup>2</sup> Le autorità di cui al capoverso 1 sono tenute al segreto nei confronti di terzi in merito alle domande del SIC e alle informazioni eventualmente fornite. Sono invece autorizzate ad informare gli organi superiori e gli organi di vigilanza.
 
-<sup>3</sup> Le autorità di cui al capoverso 1 comunicano spontaneamente informazioni al SIC quando constatano una minaccia concreta e grave per la sicurezza interna o esterna.
+<sup>3</sup> Le autorità di cui al capoverso 1 comunicano spontaneamente informazioni al SIC quando constatano una minaccia concreta e grave per la sicurezza interna o esterna.[^art_20-2]
 
 <sup>4</sup> Il Consiglio federale stabilisce in un elenco non pubblico quali fatti e constatazioni devono essere comunicati spontaneamente al SIC. Definisce l’estensione dell’obbligo di comunicazione e la procedura per fornire le informazioni.
 
-[^art_20obbligo-1]: RS 955.0
+[^art_20-1]: [RS **955.0**](https://fedlex.data.admin.ch/eli/cc/1998/892_892_892)
+[^art_20-2]: La correzione della Commissione di redazione dell’AF del 12 mar. 2020, pubblicata il 24 mar. 2020, concerne solamente il testo francese ([RU **2020** 1057](https://fedlex.data.admin.ch/eli/oc/2020/187)).
 
 #### Art. 21 Segreto professionale <a id="art-21"></a>
 
@@ -321,9 +324,9 @@ Per le informazioni di cui agli articoli 19 e 20 il segreto professionale tutela
 
 <sup>1</sup> In caso di divergenze d’opinione tra il SIC e un’altra unità dell’Amministrazione federale riguardo all’obbligo di informazione secondo l’articolo 19 o 20 decide in via definitiva l’autorità di vigilanza comune.
 
-<sup>2</sup> In caso di divergenze d’opinione tra il SIC e un’organizzazione, un organo o un’autorità non appartenente all’Amministrazione federale riguardo all’obbligo di informazione secondo l’articolo 19 o 20 decide il Tribunale amministrativo federale (TAF) secondo l’articolo 36*a* della legge del 17 giugno 2005[^art_22procedura-1] sul Tribunale amministrativo federale.
+<sup>2</sup> In caso di divergenze d’opinione tra il SIC e un’organizzazione, un organo o un’autorità non appartenente all’Amministrazione federale riguardo all’obbligo di informazione secondo l’articolo 19 o 20 decide il Tribunale amministrativo federale (TAF) secondo l’articolo 36*a* della legge del 17 giugno 2005[^art_22-1] sul Tribunale amministrativo federale.
 
-[^art_22procedura-1]: RS 173.32
+[^art_22-1]: [RS **173.32**](https://fedlex.data.admin.ch/eli/cc/2006/352)
 
 #### Art. 23 Informazioni fornite o comunicate da terzi <a id="art-23"></a>
 
@@ -348,10 +351,10 @@ Per le informazioni di cui agli articoli 19 e 20 il segreto professionale tutela
 - a. a persone fisiche o giuridiche che effettuano trasporti a titolo professionale o che mettono a disposizione o procurano mezzi di trasporto, informazioni su una prestazione da loro fornita;
 - b. a gestori privati di infrastrutture di sicurezza, in particolare di apparecchi per la registrazione e la trasmissione di immagini, registrazioni, comprese le registrazioni di fatti che si svolgono su suolo pubblico.
 
-<sup>2</sup> Il SIC può inoltre richiedere informazioni secondo l’articolo 15 della legge federale del 18 marzo 2016[^art_25obbligo-1] sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (LSCPT).[^art_25obbligo-2]
+<sup>2</sup> Il SIC può inoltre richiedere informazioni secondo l’articolo 15 della legge federale del 18 marzo 2016[^art_25-1] sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (LSCPT).[^art_25-2]
 
-[^art_25obbligo-1]: RS 780.1
-[^art_25obbligo-2]: Nuovo testo giusta l’art. 46 n. 2 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
+[^art_25-1]: [RS **780.1**](https://fedlex.data.admin.ch/eli/cc/2018/31)
+[^art_25-2]: Nuovo testo giusta l’art. 46 n. 2 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 ([RU **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [FF **2013** 2283](https://fedlex.data.admin.ch/eli/fga/2013/512)).
 
 ### Sezione 4: Misure di acquisizione soggette ad autorizzazione
 
@@ -359,20 +362,21 @@ Per le informazioni di cui agli articoli 19 e 20 il segreto professionale tutela
 
 <sup>1</sup> Le seguenti misure di acquisizione sono soggette ad autorizzazione:
 
-- a. [^art_26generi-1] la sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni nonché la richiesta di metadati postali e di metadati delle telecomunicazioni secondo la LSCPT[^art_26generi-2];
-- abis. [^art_26generi-3] l’impiego di apparecchi tecnici speciali di sorveglianza del traffico delle telecomunicazioni per registrare comunicazioni oppure identificare una persona o un oggetto o determinarne la posizione, se le misure di sorveglianza già attuate non hanno dato esito positivo oppure se altrimenti la sorveglianza risulterebbe vana o eccessivamente difficile e si dispone delle autorizzazioni necessarie per l’impiego di siffatti apparecchi conformemente al diritto delle telecomunicazioni;
+- a.[^art_26-1] la sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni nonché la richiesta di metadati postali e di metadati delle telecomunicazioni secondo la LSCPT[^art_26-2];
+- a<sup>bis</sup>.[^art_26-3] l’impiego di apparecchi tecnici speciali di sorveglianza del traffico delle telecomunicazioni per registrare comunicazioni oppure identificare una persona o un oggetto o determinarne la posizione, se le misure di sorveglianza già attuate non hanno dato esito positivo oppure se altrimenti la sorveglianza risulterebbe vana o eccessivamente difficile e si dispone delle autorizzazioni necessarie per l’impiego di siffatti apparecchi conformemente al diritto delle telecomunicazioni;
 - b. l’impiego di apparecchi di localizzazione per determinare la posizione e i movimenti di persone o oggetti;
 - c. l’impiego di apparecchi di sorveglianza per intercettare o registrare comunicazioni o conversazioni private oppure per osservare o registrare fatti in luoghi privati o non accessibili al pubblico;
-- d. l’infiltrazione in sistemi e reti informatici per:
+  l’infiltrazione in sistemi e reti informatici per:
   - 1. acquisire informazioni ivi disponibili o trasmesse da questi sistemi e reti,
   - 2. perturbare, impedire o rallentare l’accesso a informazioni, se i sistemi e le reti informatici sono utilizzati per attacchi a infrastrutture critiche;
+- d.
 - e. le perquisizioni di locali, veicoli o contenitori per acquisire gli oggetti o le informazioni ivi disponibili oppure le informazioni trasmesse da tali locali, veicoli o contenitori.
 
 <sup>2</sup> Le misure sono eseguite in segreto; la persona interessata non viene informata.
 
-[^art_26generi-1]: Nuovo testo giusta l’art. 46 n. 2 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
-[^art_26generi-2]: RS 780.1
-[^art_26generi-3]: Introdotta dall’art. 46 n. 2 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
+[^art_26-1]: Nuovo testo giusta l’art. 46 n. 2 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 ([RU **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [FF **2013** 2283](https://fedlex.data.admin.ch/eli/fga/2013/512)).
+[^art_26-2]: [RS **780.1**](https://fedlex.data.admin.ch/eli/cc/2018/31)
+[^art_26-3]: Introdotta dall’art. 46 n. 2 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 ([RU **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [FF **2013** 2283](https://fedlex.data.admin.ch/eli/fga/2013/512)).
 
 #### Art. 27 Principio <a id="art-27"></a>
 
@@ -390,9 +394,9 @@ Per le informazioni di cui agli articoli 19 e 20 il segreto professionale tutela
 
 <sup>1</sup> Il SIC può ordinare una misura di acquisizione soggetta ad autorizzazione anche nei confronti di terzi se sussistono indizi fondati che la persona riguardo alla quale vengono acquisite informazioni utilizza locali, veicoli o contenitori oppure indirizzi postali, collegamenti di telecomunicazione, sistemi o reti informatici di terzi per trasmettere, ricevere o conservare informazioni.
 
-<sup>2</sup> La misura non può essere ordinata se i terzi appartengono a uno dei gruppi professionali menzionati negli articoli 171–173 CPP[^art_28misure-1].
+<sup>2</sup> La misura non può essere ordinata se i terzi appartengono a uno dei gruppi professionali menzionati negli articoli 171–173 CPP[^art_28-1].
 
-[^art_28misure-1]: RS 312.0
+[^art_28-1]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
 
 #### Art. 29 Procedura di autorizzazione <a id="art-29"></a>
 
@@ -501,11 +505,11 @@ Per le informazioni di cui agli articoli 19 e 20 il segreto professionale tutela
 
 <sup>5</sup> Il SIC può memorizzare separatamente dati provenienti da operazioni di acquisizione all’estero comparabili a misure di acquisizione soggette ad autorizzazione se il volume dei dati, la tutela del segreto o la sicurezza lo esige.
 
-<sup>6</sup> Durante il loro impiego all’estero, i collaboratori del SIC sono assicurati contro le malattie e gli infortuni secondo la legge federale del 19 giugno 1992[^art_36disposizioni-1] sull’assicurazione militare.
+<sup>6</sup> Durante il loro impiego all’estero, i collaboratori del SIC sono assicurati contro le malattie e gli infortuni secondo la legge federale del 19 giugno 1992[^art_36-1] sull’assicurazione militare.
 
 <sup>7</sup> Il SIC provvede alla protezione dei suoi collaboratori impiegati all’estero.
 
-[^art_36disposizioni-1]: RS 833.1
+[^art_36-1]: [RS **833.1**](https://fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043)
 
 #### Art. 37 Infiltrazione in sistemi e reti informatici <a id="art-37"></a>
 
@@ -619,7 +623,7 @@ Per le informazioni di cui agli articoli 19 e 20 il segreto professionale tutela
 
 <sup>5</sup> L’organo interno di controllo della qualità del SIC assume i compiti seguenti:
 
-- a. verifica la rilevanza e l’esattezza dei dati personali nel sistema IASAGEX SIC (art. 50);
+- a. verifica la rilevanza e l’esattezza dei dati personali nel sistema IASA‑GEX SIC (art. 50);
 - b. verifica periodicamente la rilevanza e l’esattezza dei rapporti delle autorità d’esecuzione cantonali registrati nel sistema INDEX SIC (art. 51);
 - c. controlla a campione in tutti i sistemi d’informazione del SIC la legalità, l’adeguatezza, l’efficacia e l’esattezza del trattamento dei dati;
 - d. cancella nel sistema INDEX SIC i dati risultanti da accertamenti preliminari dei Cantoni e la cui registrazione risale a oltre cinque anni prima, nonché i dati che il Cantone propone di cancellare;
@@ -792,8 +796,8 @@ Il SIC assegna i dati che riceve come segue:
 - c. la durata di conservazione dei dati e la procedura per la loro distruzione;
 - d. la sicurezza dei dati.
 
-[^art_58-1]: RS 312.0
-[^art_58-2]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10)
+[^art_58-1]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_58-2]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; [RS **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510))
 
 ### Sezione 4: Disposizioni particolari sulla protezione dei dati
 
@@ -809,16 +813,16 @@ Prima di ogni comunicazione di dati personali o di prodotti, il SIC si assicura 
 
 <sup>3</sup> Il SIC comunica a un’autorità di perseguimento penale dati provenienti da misure di acquisizione soggette ad autorizzazione ogniqualvolta contengano indizi concreti di un reato il cui perseguimento può dar luogo a una misura di sorveglianza comparabile in virtù del diritto processuale penale.
 
-<sup>4</sup> Il SIC indica alle autorità di perseguimento penale la provenienza dei dati. Il seguito della procedura è retto dalle disposizioni del CPP[^art_60comunicazione-1] o della Procedura penale militare del 23 marzo 1979[^art_60comunicazione-2].
+<sup>4</sup> Il SIC indica alle autorità di perseguimento penale la provenienza dei dati. Il seguito della procedura è retto dalle disposizioni del CPP[^art_60-1] o della Procedura penale militare del 23 marzo 1979[^art_60-2].
 
-[^art_60comunicazione-1]: RS 312.0
-[^art_60comunicazione-2]: RS 322.1
+[^art_60-1]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_60-2]: [RS **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
 
 #### Art. 61 Comunicazione di dati personali ad autorità estere <a id="art-61"></a>
 
 <sup>1</sup> Il SIC può comunicare dati personali o elenchi di dati personali all’estero. Prima di ogni comunicazione verifica che le condizioni legali siano soddisfatte.
 
-<sup>2</sup> Se la legislazione dello Stato destinatario non assicura una protezione adeguata dei dati, i dati personali possono essergli comunicati in deroga all’articolo 6 capoverso 2 della legge federale del 19 giugno 1992[^art_61comunicazione-1] sulla protezione dei dati (LPD) soltanto se la Svizzera intrattiene con detto Stato relazioni diplomatiche e se è soddisfatta una delle condizioni seguenti:
+<sup>2</sup> Se la legislazione dello Stato destinatario non assicura una protezione adeguata dei dati, i dati personali possono essergli comunicati in deroga all’articolo 6 capoverso 2 della legge federale del 19 giugno 1992[^art_61-1] sulla protezione dei dati (LPD) soltanto se la Svizzera intrattiene con detto Stato relazioni diplomatiche e se è soddisfatta una delle condizioni seguenti:
 
 - a. la Svizzera è tenuta a comunicargli i dati personali in virtù di una legge o di un trattato internazionale;
 - b. la comunicazione è necessaria per tutelare un interesse pubblico preponderante inerente alla sicurezza della Svizzera o dello Stato destinatario, quale prevenire o fare luce su un reato grave punibile anche in Svizzera;
@@ -830,12 +834,12 @@ Prima di ogni comunicazione di dati personali o di prodotti, il SIC si assicura 
 
 <sup>4</sup> Il SIC può comunicare dati personali, mediante procedura di richiamo, ad organi di sicurezza di Stati terzi se detti Stati assicurano una protezione adeguata dei dati e se con essi la Svizzera ha concluso un trattato secondo l’articolo 70 capoverso 3.
 
-<sup>5</sup> I dati personali non possono essere comunicati a un organo di sicurezza estero se ciò comporta per la persona interessata il pericolo di una doppia punizione o pregiudizi gravi per la vita, l’integrità fisica o la libertà ai sensi della Convenzione del 4 novembre 1950[^art_61comunicazione-2] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali o di altri trattati internazionali ratificati dalla Svizzera.
+<sup>5</sup> I dati personali non possono essere comunicati a un organo di sicurezza estero se ciò comporta per la persona interessata il pericolo di una doppia punizione o pregiudizi gravi per la vita, l’integrità fisica o la libertà ai sensi della Convenzione del 4 novembre 1950[^art_61-2] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali o di altri trattati internazionali ratificati dalla Svizzera.
 
 <sup>6</sup> Se i dati personali sono richiesti nel quadro di un procedimento legale, si applicano le disposizioni determinanti in materia di assistenza giudiziaria.
 
-[^art_61comunicazione-1]: RS 235.1
-[^art_61comunicazione-2]: RS 0.101
+[^art_61-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_61-2]: [RS **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
 
 #### Art. 62 Comunicazione di dati personali a terzi <a id="art-62"></a>
 
@@ -847,13 +851,14 @@ La comunicazione di dati personali a terzi è ammessa unicamente se:
 
 #### Art. 63 Diritto d’accesso <a id="art-63"></a>
 
-<sup>1</sup> Il diritto d’accesso ai sistemi d’informazione PES, Portale OSINT e Quattro P, ai dati amministrativi di GEVER SIC, nonché ai dati dei sistemi di memorizzazione di cui agli articoli 36 capoverso 5 e 58 è retto dalla LPD[^art_63diritto-1].
+<sup>1</sup> Il diritto d’accesso ai sistemi d’informazione PES, Portale OSINT e Quattro P, ai dati amministrativi di GEVER SIC, nonché ai dati dei sistemi di memorizzazione di cui agli articoli 36 capoverso 5 e 58 è retto dalla LPD[^art_63-1].
 
 <sup>2</sup> Qualora una persona domandi al SIC se stia trattando dati che la concernono nei sistemi d’informazione IASA SIC, IASA-GEX SIC, INDEX SIC, ISCO e Memoria dei dati residui o in GEVER SIC, il SIC differisce tale informazione:
 
-- a. se e nella misura in cui interessi preponderanti, debitamente motivati negli atti, esigano il mantenimento del segreto riguardo ai dati concernenti il richiedente per:
+  se e nella misura in cui interessi preponderanti, debitamente motivati negli atti, esigano il mantenimento del segreto riguardo ai dati concernenti il richiedente per:
   - 1. l’adempimento dei compiti di cui all’articolo 6, o
   - 2. il perseguimento penale o un altro procedimento istruttorio;
+- a.
 - b. se e nella misura in cui interessi preponderanti di terzi lo rendano necessario; oppure
 - c. se il SIC non tratta dati riguardanti il richiedente.
 
@@ -863,13 +868,13 @@ La comunicazione di dati personali a terzi è ammessa unicamente se:
 
 <sup>5</sup> Il SIC informa le persone di cui non ha trattato alcun dato entro tre anni dal ricevimento della loro domanda.
 
-[^art_63diritto-1]: RS 235.1
+[^art_63-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 #### Art. 64 Verifica da parte dell’IFPDT <a id="art-64"></a>
 
 <sup>1</sup> Su domanda del richiedente, l’IFPDT effettua la verifica di cui all’articolo 63 capoverso 3.
 
-- 2 L’IFPDT comunica al richiedente che nessun dato che lo concerne è trattato in modo illecito oppure che sono stati riscontrati errori nel trattamento dei dati o riguardanti il differimento dell’informazione e che ha inviato al SIC una raccomandazione ai sensi dell’articolo 27 LPD[^art_64verifica-1] affinché vengano corretti.
+- <sup>2</sup> L’IFPDT comunica al richiedente che nessun dato che lo concerne è trattato in modo illecito oppure che sono stati riscontrati errori nel trattamento dei dati o riguardanti il differimento dell’informazione e che ha inviato al SIC una raccomandazione ai sensi dell’articolo 27 LPD[^art_64-1] affinché vengano corretti.
 
 <sup>3</sup> L’IFPDT rende attento il richiedente al fatto che può domandare al TAF di verificare detta comunicazione o l’esecuzione della raccomandazione.
 
@@ -877,7 +882,7 @@ La comunicazione di dati personali a terzi è ammessa unicamente se:
 
 <sup>5</sup> Qualora il richiedente renda verosimile che il differimento dell’informazione gli arrecherebbe un danno rilevante e irreparabile, l’IFPDT può raccomandare al SIC di fornire immediatamente, a titolo eccezionale, le informazioni richieste, sempre che ciò non pregiudichi la sicurezza interna o esterna.
 
-[^art_64verifica-1]: RS 235.1
+[^art_64-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 #### Art. 65 Verifica da parte del TAF <a id="art-65"></a>
 
@@ -893,9 +898,9 @@ La comunicazione di dati personali a terzi è ammessa unicamente se:
 
 #### Art. 67 Deroga al principio di trasparenza <a id="art-67"></a>
 
-La legge del 17 dicembre 2004[^art_67deroga-1] sulla trasparenza non si applica all’accesso a documenti ufficiali riguardanti l’acquisizione di informazioni secondo la presente legge.
+La legge del 17 dicembre 2004[^art_67-1] sulla trasparenza non si applica all’accesso a documenti ufficiali riguardanti l’acquisizione di informazioni secondo la presente legge.
 
-[^art_67deroga-1]: RS 152.3
+[^art_67-1]: [RS **152.3**](https://fedlex.data.admin.ch/eli/cc/2006/355)
 
 ### Sezione 5: Archiviazione
 
@@ -909,7 +914,7 @@ La legge del 17 dicembre 2004[^art_67deroga-1] sulla trasparenza non si applica 
 
 <sup>4</sup> Il SIC distrugge i dati e i documenti che l’Archivio federale considera privi di valore archivistico.
 
-[^art_68-1]: RS 152.1
+[^art_68-1]: [RS **152.1**](https://fedlex.data.admin.ch/eli/cc/1999/354)
 
 ## Capitolo 5: Prestazioni
 
@@ -984,13 +989,13 @@ La legge del 17 dicembre 2004[^art_67deroga-1] sulla trasparenza non si applica 
 
 <sup>4</sup> Chiunque partecipa sul territorio svizzero a uno dei gruppi o a una delle organizzazioni vietati secondo il capoverso 1, mette a disposizione risorse umane o materiale, organizza azioni propagandistiche a sostegno dei suoi obiettivi, recluta adepti o promuove in altro modo le sue attività, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria, nella misura in cui non siano applicabili disposizioni penali più severe.
 
-<sup>5</sup> È punibile anche chi commette il reato all’estero, se è arrestato in Svizzera e non è estradato. È applicabile l’articolo 7 capoversi 4 e 5 CP[^art_74divieto-1].
+<sup>5</sup> È punibile anche chi commette il reato all’estero, se è arrestato in Svizzera e non è estradato. È applicabile l’articolo 7 capoversi 4 e 5 CP[^art_74-1].
 
 <sup>6</sup> Sono applicabili le disposizioni generali del CP relative alla confisca di valori patrimoniali, segnatamente gli articoli 70 capoverso 5 e 72.
 
 <sup>7</sup> Le autorità competenti comunicano senza indugio e gratuitamente al Ministero pubblico della Confederazione, al SIC e all’Ufficio federale di polizia tutte le sentenze, i decreti penali e le decisioni di abbandono nella loro versione integrale.
 
-[^art_74divieto-1]: RS 311.0
+[^art_74-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ### Sezione 2: Controllo e vigilanza del SIC
 
@@ -1021,9 +1026,10 @@ Mediante adeguate misure di assicurazione della qualità e di controllo il SIC g
 
 <sup>3</sup> Si costituisce da sé. Definisce la propria organizzazione e i propri metodi di lavoro in un regolamento interno.
 
-<sup>4</sup> I rapporti di lavoro del capo dell’autorità di vigilanza e del personale sono retti dalla legge del 24 marzo 2000[^art_77statuto-1] sul personale federale. Al capo dell’autorità di vigilanza non si applica il sistema di valutazione di cui all’articolo 4 capoverso 3 della legge sul personale federale.
+<sup>4</sup> I rapporti di lavoro del capo dell’autorità di vigilanza e del personale sono retti dalla legge del 24 marzo 2000[^art_77-1] sul personale federale. Al capo dell’autorità di vigilanza non si applica il sistema di valutazione di cui all’articolo 4 capoverso 3 della legge sul personale federale.[^art_77-2]
 
-[^art_77statuto-1]: RS 172.220.1
+[^art_77-1]: [RS **172.220.1**](https://fedlex.data.admin.ch/eli/cc/2001/123)
+[^art_77-2]: La correzione della Commissione di redazione dell’AF del 12 mar. 2020, pubblicata il 24 mar. 2020, concerne solamente il testo francese ([RU **2020** 1057](https://fedlex.data.admin.ch/eli/oc/2020/187)).
 
 #### Art. 78 Compiti, diritti d’informazione e raccomandazioni dell’autorità di vigilanza indipendente <a id="art-78"></a>
 
@@ -1068,11 +1074,11 @@ Mediante adeguate misure di assicurazione della qualità e di controllo il SIC g
 
 #### Art. 81 Alta vigilanza parlamentare <a id="art-81"></a>
 
-<sup>1</sup> L’alta vigilanza parlamentare sulle attività del SIC e sulle attività svolte dalle autorità d’esecuzione cantonali su mandato della Confederazione per l’esecuzione della presente legge incombe alla DelCG e alla Delegazione delle finanze nei rispettivi ambiti di competenza e conformemente alla legge del 13 dicembre 2002[^art_81alta-1] sul Parlamento.
+<sup>1</sup> L’alta vigilanza parlamentare sulle attività del SIC e sulle attività svolte dalle autorità d’esecuzione cantonali su mandato della Confederazione per l’esecuzione della presente legge incombe alla DelCG e alla Delegazione delle finanze nei rispettivi ambiti di competenza e conformemente alla legge del 13 dicembre 2002[^art_81-1] sul Parlamento.
 
 <sup>2</sup> Gli organi di vigilanza parlamentare cantonali verificano l’esecuzione di cui all’articolo 85 capoverso 1.
 
-[^art_81alta-1]: RS 171.10
+[^art_81-1]: [RS **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)
 
 #### Art. 82 Vigilanza cantonale <a id="art-82"></a>
 
@@ -1084,11 +1090,11 @@ Mediante adeguate misure di assicurazione della qualità e di controllo il SIC g
 
 <sup>4</sup> L’autorità di vigilanza cantonale può prendere visione dei dati trattati dal Cantone su mandato della Confederazione. La consultazione può essere negata ove lo richiedano interessi essenziali in materia di sicurezza.
 
-<sup>5</sup> Il Consiglio federale disciplina la procedura per prendere visione dei dati. In caso di controversie, è possibile promuovere un’azione davanti al Tribunale federale secondo l’articolo 120 capoverso 1 lettera b della legge del 17 giugno 2005[^art_82vigilanza-1] sul Tribunale federale.
+<sup>5</sup> Il Consiglio federale disciplina la procedura per prendere visione dei dati. In caso di controversie, è possibile promuovere un’azione davanti al Tribunale federale secondo l’articolo 120 capoverso 1 lettera b della legge del 17 giugno 2005[^art_82-1] sul Tribunale federale.
 
 <sup>6</sup> Il Consiglio federale disciplina l’assistenza all’autorità di vigilanza cantonale da parte di servizi della Confederazione.
 
-[^art_82vigilanza-1]: RS 173.110
+[^art_82-1]: [RS **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
 
 ### Sezione 3: Tutela giurisdizionale
 
@@ -1102,7 +1108,7 @@ Mediante adeguate misure di assicurazione della qualità e di controllo il SIC g
 
 <sup>4</sup> Le decisioni su ricorso del TAF sono impugnabili con ricorso al Tribunale federale. La procedura è retta dalla legge del 17 giugno 2005[^art_83-1] sul Tribunale federale.
 
-[^art_83-1]: RS 173.110
+[^art_83-1]: [RS **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
 
 ## Capitolo 7: Disposizioni finali
 
@@ -1132,9 +1138,9 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 ### Art. 87 Coordinamento con la modifica del 25 settembre 2015 della legge sul servizio civile <a id="art-87"></a>
 
-*...*[^art_87coordinamento-1]
+…[^art_87-1]
 
-[^art_87coordinamento-1]: La mod. può essere consultata alla RU 2017 4095
+[^art_87-1]: La mod. può essere consultata alla [RU **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494)
 
 ### Art. 88 Referendum ed entrata in vigore <a id="art-88"></a>
 
@@ -1142,24 +1148,26 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data data dell’entrata in vigore: 1° settembre 2017[^art_88referendum-1]
+Data data dell’entrata in vigore: 1° settembre 2017[^art_88-1]
 
-Allegato
+[^art_88-1]: DCF del 16 ago. 2017.
+
+## Allegato
 
 (art. 86)
 
-Abrogazione e modifica di altri atti normativi
+### Abrogazione e modifica di altri atti normativi
 
 I
 
-La legge federale del 3 ottobre 2008[^art_88referendum-2] sul servizio informazioni civile è abrogata.
+La legge federale del 3 ottobre 2008[^abrogazione_e_modifica_di_altri_atti_nor-1] sul servizio informazioni civile è abrogata.
+
+[^abrogazione_e_modifica_di_altri_atti_nor-1]: [[RU **2009** 6565](https://fedlex.data.admin.ch/eli/oc/2009/809), [**2012** 3745](https://fedlex.data.admin.ch/eli/oc/2012/428)all. n. 1 [5525](https://fedlex.data.admin.ch/eli/oc/2012/637), [**2014** 3223](https://fedlex.data.admin.ch/eli/oc/2014/553)]
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-…[^art_88referendum-3]
+…[^abrogazione_e_modifica_di_altri_atti_nor-2]
 
-[^art_88referendum-1]: DCF del 16 ago. 2017.
-[^art_88referendum-2]: [RU 2009 6565, 2012 3745 all. n. 1 5525, 2014 3223]
-[^art_88referendum-3]: Le mod. possono essere consultate alla RU 2017 4095.
+[^abrogazione_e_modifica_di_altri_atti_nor-2]: Le mod. possono essere consultate alla [RU **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494).
