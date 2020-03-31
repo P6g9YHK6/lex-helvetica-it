@@ -3,8 +3,8 @@ sr: "291"
 title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20190101/it"
-version_date: "2019-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20200401/it"
+version_date: "2020-04-01"
 type: "Legge federale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LDIP)
 
-del 18 dicembre 1987 (Stato 1° gennaio 2019)
+del 18 dicembre 1987 (Stato 1° aprile 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -26,7 +26,7 @@ decreta:
 [^ldip-1]: Questa definizione di competenza trova riscontro nell’art. 54 cpv. 1 della Cost. del 18 apr. 1999 (RS 101). 
 [^ldip-2]: [CS 1 3]. Questa disp. corrisponde all’art. 122 della Cost. del 18 apr. 1999 (RS 101). 
 [^ldip-3]: FF 1983 I 239 
-[^ldip-4]: Nuovo testo giusta il n. 1 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 (RU 2003 1370; FF 1999 5092). 
+[^ldip-4]: Nuovo testo giusta l’all. n. 1 della LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 (RU 2003 1370; FF 1999 5092). 
 
 ## Capitolo 1: Disposizioni comuni Sezione 1: Campo di applicazione 
 
@@ -143,7 +143,7 @@ Sono competenti a prendere provvedimenti cautelari:
 - a. i tribunali e le autorità svizzeri competenti nel merito; oppure
 - b. i tribunali e le autorità svizzeri del luogo in cui dev’essere eseguito il provvedimento.
 
-[^art_10-1]: Nuovo testo giusta il n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_10-1]: Nuovo testo giusta l’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 
 ### XIII. Assistenza giudiziaria
 
@@ -155,7 +155,7 @@ Sono competenti a prendere provvedimenti cautelari:
 
 L’assistenza giudiziaria da e verso la Svizzera avviene per il tramite dell’Ufficio federale di giustizia.
 
-[^art_11-1]: Nuovo testo giusta il n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_11-1]: Nuovo testo giusta l’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 
 #### 2. Diritto applicabile
 
@@ -169,7 +169,7 @@ L’assistenza giudiziaria da e verso la Svizzera avviene per il tramite dell’
 
 <sup>4</sup> Alle rogatorie di notifica o di assunzioni di prove in Svizzera e dalla Svizzera è applicabile la Convenzione dell’Aia del 1° marzo 1954[^art_11a-2] relativa alla procedura civile.
 
-[^art_11a-1]: Introdotto dal n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_11a-1]: Introdotto dall’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 [^art_11a-2]: RS 0.274.12 
 
 #### 3. Anticipazione delle spese e cauzione per le spese ripetibili
@@ -178,7 +178,7 @@ L’assistenza giudiziaria da e verso la Svizzera avviene per il tramite dell’
 
 L’anticipazione delle spese e la cauzione per le spese ripetibili sono regolate dal Codice di procedura civile del 19 dicembre 2008[^art_11b-2] (CPC).
 
-[^art_11b-1]: Introdotto dal n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_11b-1]: Introdotto dall’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 [^art_11b-2]: RS 272 
 
 #### 4. Gratuito patrocinio
@@ -187,11 +187,11 @@ L’anticipazione delle spese e la cauzione per le spese ripetibili sono regolat
 
 Alle persone con domicilio all’estero è concesso il gratuito patrocinio alle stesse condizioni delle persone domiciliate in Svizzera.
 
-[^art_11c-1]: Introdotto dal n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_11c-1]: Introdotto dall’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 
 ##### Art. 12[^art_12-1] <a id="art-12"></a>
 
-[^art_12-1]: Abrogato dal n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_12-1]: Abrogato dall’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 
 ## Sezione 3: Diritto applicabile
 
@@ -498,8 +498,8 @@ La celebrazione del matrimonio in Svizzera è regolata dal diritto svizzero.
 
 <sup>3</sup> Il matrimonio celebrato validamente all’estero tra persone dello stesso sesso è riconosciuto in Svizzera quale unione domestica registrata.[^art_45-2]
 
-[^art_45-1]: Nuovo testo giusta il n. 3 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1). 
-[^art_45-2]: Introdotto dal n. 17 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165). 
+[^art_45-1]: Nuovo testo giusta l’all. n. 3 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1). 
+[^art_45-2]: Introdotto dall’all. n. 17 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165). 
 
 ### IV. Nullità del matrimonio
 
@@ -666,7 +666,7 @@ Se i coniugi non sono domiciliati in Svizzera ed uno di loro è cittadino svizze
 
 Divorzio e separazione sono regolati dal diritto svizzero<sup>.</sup>
 
-[^art_61-1]: Nuovo testo giusta il n. 3 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_61-1]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
 
 ### III. Provvedimenti cautelari
 
@@ -688,9 +688,9 @@ Divorzio e separazione sono regolati dal diritto svizzero<sup>.</sup>
 
 <sup>2</sup> Gli effetti accessori del divorzio o della separazione sono regolati dal diritto svizzero.[^art_63-3] Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 37 a 40), l’obbligo di mantenimento dei coniugi (art. 49), il regime dei beni (art. 52 a 57), gli effetti della filiazione (art. 82 e 83) e la protezione dei minori (art. 85).
 
-[^art_63-1]: Nuovo testo giusta il n. 3 dell’all. alla LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025). 
-[^art_63-2]: Introdotto dal n. 3 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
-[^art_63-3]: Nuovo testo giusta il n. 3 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_63-1]: Nuovo testo giusta l’all. n. 3 della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025). 
+[^art_63-2]: Introdotto dall’all. n. 3 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_63-3]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
 
 ### V. Completamento o modificazione di una decisione
 
@@ -702,8 +702,8 @@ Divorzio e separazione sono regolati dal diritto svizzero<sup>.</sup>
 
 <sup>2</sup> Il completamento o la modificazione di una sentenza di divorzio o di separazione è regolato dal diritto svizzero.[^art_64-2] Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 37 a 40), l’obbligo di mantenimento dei coniugi (art. 49), il regime dei beni (art. 52 a 57), gli effetti della filiazione (art. 82 e 83) e la protezione dei minori (art. 85).
 
-[^art_64-1]: Introdotto dal n. 3 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
-[^art_64-2]: Nuovo testo giusta il n. 3 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_64-1]: Introdotto dall’all. n. 3 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_64-2]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
 
 ### VI. Decisioni straniere
 
@@ -719,7 +719,7 @@ Divorzio e separazione sono regolati dal diritto svizzero<sup>.</sup>
 
 ## Capitolo 3a:[^capitolo_3a_34_unione_domestica_registra-1] Unione domestica registrata
 
-[^capitolo_3a_34_unione_domestica_registra-1]: Introdotto dal n. 17 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165). 
+[^capitolo_3a_34_unione_domestica_registra-1]: Introdotto dall’all. n. 17 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165). 
 
 ### I. Applicazione del capitolo 3
 
@@ -921,7 +921,7 @@ I tribunali svizzeri competenti giusta gli articoli 79 e 80 decidono parimente s
 
 ## Capitolo 5: Tutela, protezione degli adulti e altri provvedimenti protettivi[^capitolo_5-1] 
 
-[^capitolo_5-1]: Nuovo testo giusta il n. 13 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391). 
+[^capitolo_5-1]: Nuovo testo giusta l’all. n. 13 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391). 
 
 ### Art. 85[^art_85-1] <a id="art-85"></a>
 
@@ -936,7 +936,7 @@ I tribunali svizzeri competenti giusta gli articoli 79 e 80 decidono parimente s
 [^art_85-1]: Nuovo testo giusta l’art. 15 della LF del 21 dic. 2007 sul rapimento internazionale dei minori e sulle Conv. dell’Aia sulla protezione dei minori e degli adulti, in vigore dal 1° lug. 2009 (RU 2009 3077; FF 2007 2369). 
 [^art_85-2]: RS 0.211.231.011 
 [^art_85-3]: RS 0.211.232.1 
-[^art_85-4]: Nuovo testo giusta il n. 3 dell’all. alla LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025). 
+[^art_85-4]: Nuovo testo giusta l’all. n. 3 della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025). 
 
 ## Capitolo 6: Diritto successorio
 
@@ -1156,7 +1156,7 @@ Sono fatte salve le disposizioni di altre leggi federali in materia di diritti r
 
 - a. nello Stato di domicilio del convenuto;
 - b. nello Stato di situazione della cosa, sempreché il convenuto vi dimori abitualmente.
-- c.[^art_108-1] …
+- c.[^art_108-1] ...
 
 [^art_108-1]: Abrogata dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario, con effetto dal 1° gen. 2010 (RU 2009 6579; FF 2006 8533). 
 
@@ -1209,10 +1209,13 @@ Le decisioni straniere in materia di strumenti finanziari detenuti presso un int
 
 <sup>2</sup> Per le azioni concernenti la violazione di diritti immateriali sono competenti i tribunali svizzeri del domicilio del convenuto o, in mancanza di domicilio, quelli del luogo di dimora abituale del convenuto. Inoltre sono competenti i tribunali svizzeri del luogo dell’atto o dell’evento e, per le azioni concernenti l’attività di una stabile organizzazione in Svizzera, i tribunali della sede di tale organizzazione.
 
-<sup>3</sup> …[^art_109-2]
+<sup>2bis</sup> Il capoverso 2 si applica per analogia alle azioni concernenti i diritti al compenso previsti dalla legge per l’utilizzazione lecita di un bene immateriale.[^art_109-2]
 
-[^art_109-1]: Nuovo testo giusta il n. 5 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1). 
-[^art_109-2]: Abrogato dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), con effetto dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
+<sup>3</sup> …[^art_109-3]
+
+[^art_109-1]: Nuovo testo giusta l’all. n. 5 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1). 
+[^art_109-2]: Introdotto dal n. 2 della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505). 
+[^art_109-3]: Abrogato dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), con effetto dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
 
 ### II. Diritto applicabile
 
@@ -1235,7 +1238,7 @@ Le decisioni straniere in materia di strumenti finanziari detenuti presso un int
 
 <sup>2</sup> Le decisioni straniere concernenti la validità o l’iscrizione di diritti immateriali sono riconosciute soltanto se sono state pronunciate o vengano riconosciute nello Stato per il quale è chiesta la protezione.
 
-[^art_111-1]: Nuovo testo giusta il n. 5 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1). 
+[^art_111-1]: Nuovo testo giusta l’all. n. 5 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1). 
 
 ## Capitolo 9: Diritto delle obbligazioni Sezione 1: Contratti 
 
@@ -1280,7 +1283,7 @@ Se la prestazione caratteristica del contratto dev’essere eseguita in Svizzera
 
 <sup>3</sup> Per le azioni concernenti le condizioni di lavoro e di salario applicabili alla prestazione lavorativa sono inoltre competenti i tribunali svizzeri del luogo in cui il lavoratore è stato distaccato per un periodo di tempo limitato e per svolgere tutta o una parte del suo lavoro all’estero.[^art_115-1]
 
-[^art_115-1]: Introdotto dal n. 1 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 (RU 2003 1370; FF 1999 5092). 
+[^art_115-1]: Introdotto dall’all. n. 1 della LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 (RU 2003 1370; FF 1999 5092). 
 
 ### II. Diritto applicabile
 
@@ -1307,7 +1310,8 @@ Se la prestazione caratteristica del contratto dev’essere eseguita in Svizzera
 <sup>3</sup> È segnatamente prestazione caratteristica:
 
 - a. nei contratti di alienazione, la prestazione dell’alienante;
-- b. nei contratti di cessione d’uso, la prestazione della parte che cede l’uso di una cosa o di un diritto; c. nel mandato, nell’appalto o in analoghi contratti di prestazione di servizi, la prestazione del servizio;
+- b. nei contratti di cessione d’uso, la prestazione della parte che cede l’uso di una cosa o di un diritto;
+- c. nel mandato, nell’appalto o in analoghi contratti di prestazione di servizi, la prestazione del servizio;
 - d. nei contratti di deposito, la prestazione del depositario;
 - e. nei contratti di garanzia o fideiussione, la prestazione del garante o fideiussore.
 
@@ -1409,7 +1413,7 @@ Le modalità di adempimento e di verifica sono regolate dal diritto dello Stato 
 
 Per le azioni derivanti da indebito arricchimento sono competenti i tribunali svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale del convenuto. Inoltre, per le azioni concernenti l’attività di una stabile organizzazione in Svizzera, sono competenti i tribunali della sede di tale organizzazione.
 
-[^art_127-1]: Nuovo testo giusta il n. 5 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1). 
+[^art_127-1]: Nuovo testo giusta l’all. n. 5 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1). 
 
 ### II. Diritto applicabile
 
@@ -1431,7 +1435,7 @@ Per le azioni derivanti da indebito arricchimento sono competenti i tribunali sv
 
 <sup>2</sup> …[^art_129-2]
 
-[^art_129-1]: Nuovo testo giusta il n. 5 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1). 
+[^art_129-1]: Nuovo testo giusta l’all. n. 5 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1). 
 [^art_129-2]: Abrogato dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), con effetto dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
 
 #### 2. In particolare
@@ -1447,7 +1451,7 @@ Per le azioni derivanti da indebito arricchimento sono competenti i tribunali sv
 
 <sup>3</sup> Per le azioni intese a dare esecuzione al diritto d’accesso contro il titolare di una collezione di dati sono competenti i tribunali menzionati nell’articolo 129 oppure i tribunali svizzeri del luogo nel quale la collezione di dati è gestita o utilizzata.[^art_130-1]
 
-[^art_130-1]: Introdotto dal n. 3 dell’all. della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RU 1993 1945; FF 1988 II 353). 
+[^art_130-1]: Introdotto dall’all. n. 3 della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RU 1993 1945; FF 1988 II 353). 
 
 #### 3. Diritto di credito diretto
 
@@ -1534,7 +1538,7 @@ Le pretese derivanti da immissioni nocive da un fondo sono regolate, a scelta de
 
 <sup>3</sup> Il capoverso 1 si applica anche alle pretese per lesione della personalità risultante da un trattamento di dati personali come pure per pregiudizio arrecato al diritto d’accesso ai dati personali.[^art_139-1]
 
-[^art_139-1]: Introdotto dal n. 3 dell’all. della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RU 1993 1945; FF 1988 II 353). 
+[^art_139-1]: Introdotto dall’all. n. 3 della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RU 1993 1945; FF 1988 II 353). 
 
 #### 3. Disposizioni speciali
 
@@ -1640,9 +1644,9 @@ Se il creditore ha pretese contro più debitori, le conseguenze giuridiche sotto
 
 [^art_149-1]: Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
 
-## Capitolo 9a:[^capitolo_9a_64_trust-1] Trust
+## Capitolo 9a:[^capitolo_9a_65_trust-1] Trust
 
-[^capitolo_9a_64_trust-1]: Introdotto dall’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore dal 1° lug. 2007 (RU 2007 2849; FF 2006 517). 
+[^capitolo_9a_65_trust-1]: Introdotto dall’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore dal 1° lug. 2007 (RU 2007 2849; FF 2006 517). 
 
 ### I. Definizione
 
@@ -1728,7 +1732,7 @@ Per trust s’intendono i trust istituiti con atto giuridico ai sensi della Conv
 
 <sup>4</sup> …[^art_151-1]
 
-[^art_151-1]: Introdotto dal n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008 (RU 2010 1739; FF 2006 6593). Abrogato dal n. II 2 della LF del 28 set. 2012, con effetto dal 1° mag. 2013 (RU 2013 1103; FF 2011 6109). 
+[^art_151-1]: Introdotto dall’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008 (RU 2010 1739; FF 2006 6593). Abrogato dal n. II 2 della LF del 28 set. 2012, con effetto dal 1° mag. 2013 (RU 2013 1103; FF 2011 6109). 
 
 #### 2. Responsabilità per società estere
 
@@ -1815,7 +1819,7 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 ##### a. Principio[^a_principio-1]
 
-[^a_principio-1]: Nuovo testo giusta il n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
+[^a_principio-1]: Nuovo testo giusta l’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
 
 ###### Art. 161 <a id="art-161"></a>
 
@@ -1825,7 +1829,7 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 ##### b. Momento determinante[^b_momento_determinante-1]
 
-[^b_momento_determinante-1]: Nuovo testo giusta il n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
+[^b_momento_determinante-1]: Nuovo testo giusta l’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
 
 ###### Art. 162 <a id="art-162"></a>
 
@@ -1836,7 +1840,7 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 <sup>3</sup> Prima di farsi iscrivere nel registro di commercio, la società di capitali deve provare, mediante una relazione di un perito revisore abilitato ai sensi della legge del 16 dicembre 2005[^art_162-1] sui revisori, che il capitale sociale è coperto secondo il diritto svizzero.[^art_162-2]
 
 [^art_162-1]: RS 221.302 
-[^art_162-2]: Nuovo testo giusta il n. 4 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545). 
+[^art_162-2]: Nuovo testo giusta l’all. n. 4 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545). 
 
 #### 2. Trasferimento della società dalla Svizzera all’estero
 
@@ -1848,7 +1852,7 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 <sup>3</sup> Sono fatte salve le disposizioni sulle misure preventive di protezione in caso di conflitti internazionali ai sensi dell’articolo 61 della legge federale dell’8 ottobre 1982[^art_163-3] sull’approvvigionamento economico del Paese.
 
-[^art_163-1]: Nuovo testo giusta il n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
+[^art_163-1]: Nuovo testo giusta l’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
 [^art_163-2]: RS 221.301 
 [^art_163-3]: [RU 1983 931, 1992 288 all. n. 24, 1995 1018 1794, 1996 3371 all. 2 n. 1, 2001 1439, 
 
@@ -1862,7 +1866,7 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 <sup>2</sup> Per il rimanente la fusione soggiace al diritto svizzero.
 
-[^art_163a-1]: Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
+[^art_163a-1]: Introdotto dall’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
 
 ##### b. Fusione con una società straniera
 
@@ -1879,7 +1883,7 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 <sup>4</sup> Per il rimanente la fusione soggiace al diritto della società assuntrice straniera.
 
-[^art_163b-1]: Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
+[^art_163b-1]: Introdotto dall’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
 [^art_163b-2]: RS 221.301 
 
 ##### c. Contratto di fusione
@@ -1890,7 +1894,7 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 <sup>2</sup> Per il rimanente, il contratto è disciplinato dal diritto scelto dalle parti. In caso di omessa scelta del diritto applicabile, il contratto di fusione è regolato dal diritto dello Stato con il quale è più strettamente connesso. Si presume che la connessione più stretta sia quella con lo Stato il cui ordinamento giuridico disciplina la società assuntrice.
 
-[^art_163c-1]: Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
+[^art_163c-1]: Introdotto dall’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
 
 #### 4. Scissione e trasferimento
 
@@ -1902,7 +1906,7 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 <sup>3</sup> Per quanto concerne il contratto di scissione, se le condizioni di cui all’articolo 163c capoverso 2 sono soddisfatte, si presume che esso sia disciplinato dal diritto applicabile alla società che opera la scissione. Tali norme si applicano per analogia al contratto di trasferimento.
 
-[^art_163d-1]: Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
+[^art_163d-1]: Introdotto dall’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
 
 #### 5. Disposizioni comuni
 
@@ -1917,10 +1921,10 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 - a. provare che la fusione o la scissione ha acquisito validità giuridica secondo il diritto applicabile alla società straniera; e
 - b.[^art_164-4] che un perito revisore abilitato attesti che la società straniera ha attribuito ai soci della società svizzera le quote sociali o i diritti societari cui hanno diritto oppure ha versato o garantito un conguaglio o un’indennità eventuali.
 
-[^art_164-1]: Nuovo testo giusta il n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
+[^art_164-1]: Nuovo testo giusta l’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
 [^art_164-2]: RS 221.301 
-[^art_164-3]: Nuovo testo giusta il n. 4 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545). 
-[^art_164-4]: Nuovo testo giusta il n. 4 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545). 
+[^art_164-3]: Nuovo testo giusta l’all. n. 4 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545). 
+[^art_164-4]: Nuovo testo giusta l’all. n. 4 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545). 
 
 ##### b. Luogo dell’esecuzione e foro
 
@@ -1930,7 +1934,7 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 <sup>2</sup> Il luogo dell’esecuzione e il foro svizzeri sussistono dopo la cancellazione fino a quando i creditori o i titolari di quote siano stati soddisfatti o i loro crediti garantiti.
 
-[^art_164a-1]: Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
+[^art_164a-1]: Introdotto dall’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
 [^art_164a-2]: RS 221.301 
 
 ##### c. Trasferimento, fusione, scissione e trasferimento di patrimonio all’estero
@@ -1939,11 +1943,11 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 La validità dell’assoggettamento di una società svizzera a un altro ordinamento giuridico straniero e della fusione, della scissione, della trasformazione e del trasferimento di patrimonio tra società straniere è riconosciuta in Svizzera se tali operazioni sono valide secondo i rispettivi ordinamenti giuridici.
 
-[^art_164b-1]: Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
+[^art_164b-1]: Introdotto dall’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
 
 ### VII. Decisioni straniere[^vii_decisioni_straniere-1]
 
-[^vii_decisioni_straniere-1]: Nuovo testo giusta il n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
+[^vii_decisioni_straniere-1]: Nuovo testo giusta l’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
 
 #### Art. 165 <a id="art-165"></a>
 
@@ -2048,7 +2052,7 @@ Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il t
 
 <sup>3</sup> Se un creditore è già stato parzialmente tacitato in un procedimento estero connesso con il fallimento, tale parte, dedotte le spese, è imputata al dividendo che gli spetta nel procedimento svizzero.
 
-[^art_172-1]: RS 281.1 
+[^art_172-1]: RS 281.1
 [^art_172-2]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
 [^art_172-3]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
 
@@ -2073,7 +2077,7 @@ Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il t
 <sup>2</sup> La stessa norma vale se la graduatoria non è esibita per la delibazione entro il termine fissato dal giudice.
 
 [^art_174-1]: RS 281.1 
-[^art_174-2]: Nuovo testo giusta il n. 22 dall’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1). 
+[^art_174-2]: Nuovo testo giusta l’all. n. 22 della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1). 
 
 #### 5. Rinuncia all’esecuzione di una procedura di fallimento ancillare
 
@@ -2126,7 +2130,7 @@ Se pronunciato dall’autorità competente, il decreto straniero che omologa il 
 <sup>3</sup> La sede del tribunale arbitrale è designata dalle parti o dall’istituzione arbitrale da loro indicata, altrimenti dagli arbitri medesimi.
 
 [^art_176-1]: RS 272
-[^art_176-2]: Nuovo testo giusta il n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_176-2]: Nuovo testo giusta l’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 
 ### II. Compromettibilità
 
@@ -2159,7 +2163,7 @@ Se pronunciato dall’autorità competente, il decreto straniero che omologa il 
 <sup>3</sup> Il giudice cui è stata affidata la nomina di un arbitro soddisfa tale richiesta eccetto che, da un esame sommario, risulti che le parti non sono legate da un patto d’arbitrato.
 
 [^art_179-1]: RS 272
-[^art_179-2]: Nuovo testo giusta il n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_179-2]: Nuovo testo giusta l’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
 
 #### 2. Ricusa
 
@@ -2279,7 +2283,7 @@ Salvo diversa pattuizione delle parti, il tribunale arbitrale può emettere deci
 
 L’unica autorità di ricorso è il Tribunale federale. La procedura è retta dall’articolo 77 della legge del 17 giugno 2005[^art_191-2] sul Tribunale federale.
 
-[^art_191-1]: Nuovo testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764). 
+[^art_191-1]: Nuovo testo giusta l’all. n. 8 della L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764). 
 [^art_191-2]: RS 173.110
 
 ### X. Rinuncia all’impugnazione
@@ -2379,10 +2383,12 @@ Sono abrogati:
 
 ## II. Modifiche
 
+…[^ii_modifiche-1]
+
+[^ii_modifiche-1]: Le mod. possono essere consultate alla RU 1988 1776.
+
 <sup>2006</sup> 2197 all. n. 48, 2010 1881 all. 1 n. II 18, 2012 3655 I 15. RU 2017 3097 all. 2 n. I]. Vedi ora la Legge del 17 giu. 2016 (RS 531). 
 
-Data dell’entrata in vigore: 1° gennaio 1989117
+Data dell’entrata in vigore: 1° gennaio 1989118
 
-<sup>117</sup> DCF del 27 ott. 1988. 
-
-<sup>124</sup> Le mod. possono essere consultate alla RU 1988 1776.
+<sup>118</sup> DCF del 27 ott. 1988. 

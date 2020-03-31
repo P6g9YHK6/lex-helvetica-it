@@ -14,4 +14,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [291](291%20Legge%20federale%20sul%20diritto%20internazionale%20privato%20%28LDIP%29.md) | Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP) | LDIP | 1989-01-01 | 2019-01-01 ([RU 2018 3263](https://fedlex.data.admin.ch/eli/oc/2018/527)) |
+| [291](291%20Legge%20federale%20sul%20diritto%20internazionale%20privato%20%28LDIP%29.md) | Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP) | LDIP | 1989-01-01 | 2020-04-01 ([RU 2020 1003](https://fedlex.data.admin.ch/eli/oc/2020/181)) |
