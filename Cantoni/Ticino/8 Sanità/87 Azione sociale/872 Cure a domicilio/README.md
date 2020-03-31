@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [872.100](872.100%20Legge%20sull%E2%80%99assistenza%20e%20cura%20a%20domicilio%20%28LACD%29.md) | Legge sull’assistenza e cura a domicilio | LACD | 2006-01-01 | 2019-01-01 |
+| [872.100](872.100%20Legge%20sull%E2%80%99assistenza%20e%20cura%20a%20domicilio%20%28LACD%29.md) | Legge sull’assistenza e cura a domicilio | LACD | 2006-01-01 | 2020-04-01 |
 | [872.110](872.110%20Regolamento%20d%E2%80%99applicazione%20della%20legge%20sull%E2%80%99assistenza%20e%20cura%20a%20domicilio.md) | Regolamento d’applicazione della legge sull’assistenza e cura a domicilio |  | 2002-03-15 | 2012-08-31 |
 | [872.120](872.120%20Regolamento%20sui%20requisiti%20essenziali%20di%20qualit%C3%A0%20per%20i%20servizi%20di%20assistenza%20e%20cura%20a%20domicilio%E2%80%A6.md) | Regolamento sui requisiti essenziali di qualità per i servizi di assistenza e cura a domicilio e per i centri terapeutici somatici diurni e notturni |  | 2007-05-25 | 2011-03-25 |
 | [872.125](872.125%20Direttiva%20sulle%20qualifiche%20minime%20del%20personale%20curante%20a%20dipendenza%20delle%20prestazioni%20erogate%20nei%E2%80%A6.md) | Direttiva sulle qualifiche minime del personale curante a dipendenza delle prestazioni erogate nei servizi di assistenza e cura a domicilio |  | 2011-05-13 | 2011-05-13 |
