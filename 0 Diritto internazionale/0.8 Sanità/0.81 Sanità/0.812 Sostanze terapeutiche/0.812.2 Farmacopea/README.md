@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.812.21](0.812.21%20Convenzione%20concernente%20l%27elaborazione%20d%27una%20Farmacopea%20europea%20%281964%29.md) | Convenzione del 22 luglio 1964 concernente l'elaborazione d'una Farmacopea europea |  | 1974-05-08 | 2016-01-20 ([RU 2016 465](https://fedlex.data.admin.ch/eli/oc/2016/74)) |
+| [0.812.21](0.812.21%20Convenzione%20concernente%20l%27elaborazione%20d%27una%20Farmacopea%20europea%20%281964%29.md) | Convenzione del 22 luglio 1964 concernente l'elaborazione d'una Farmacopea europea |  | 1974-05-08 | 2020-04-09 ([RU 1974 744](https://fedlex.data.admin.ch/eli/oc/1974/743_744_744)) |
 | [0.812.211](0.812.211%20Protocollo%20alla%20Convenzione%20concernente%20l%27elaborazione%20d%27una%20Farmacopea%20europea%20%281989%29.md) | Protocollo del 16 novembre 1989 alla Convenzione concernente l'elaborazione d'una Farmacopea europea |  | 1992-11-01 | 2016-01-20 ([RU 2016 467](https://fedlex.data.admin.ch/eli/oc/2016/75)) |
