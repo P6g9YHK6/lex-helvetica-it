@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [748.0](748.0%20Legge%20federale%20sulla%20navigazione%20aerea%20%28LNA%29.md) | Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA) | LNA | 1950-06-15 | 2020-01-01 ([RU 2018 5343](https://fedlex.data.admin.ch/eli/oc/2018/807)) |
+| [748.0](748.0%20Legge%20federale%20sulla%20navigazione%20aerea%20%28LNA%29.md) | Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA) | LNA | 1950-06-15 | 2020-05-07 ([RU 2020 1493](https://fedlex.data.admin.ch/eli/oc/2020/295)) |
 | [748.01](748.01%20Ordinanza%20sulla%20navigazione%20aerea%20%28ONA%29.md) | Ordinanza del 14 novembre 1973 sulla navigazione aerea (ONA) | ONA | 1974-01-01 | 2019-01-01 ([RU 2001 1067](https://fedlex.data.admin.ch/eli/oc/2001/161)) |
 | [748.03](748.03%20Ordinanza%20sugli%20aiuti%20finanziari%20all%27istruzione%20aeronautica%20%28OAFA%29.md) | Ordinanza del 31 ottobre 2018 sugli aiuti finanziari all'istruzione aeronautica (OAFA) | OAFA | 2019-01-01 | 2019-01-01 ([RU 2018 4057](https://fedlex.data.admin.ch/eli/oc/2018/656)) |
 | [748.111.1](748.111.1%20Ordinanza%20concernente%20la%20salvaguardia%20della%20sovranit%C3%A0%20sullo%20spazio%20aereo%20%28OSS%29.md) | Ordinanza del 23 marzo 2005 concernente la salvaguardia della sovranità sullo spazio aereo (OSS) | OSS | 2005-05-01 | 2018-01-01 ([RU 2017 7561](https://fedlex.data.admin.ch/eli/oc/2017/819)) |
