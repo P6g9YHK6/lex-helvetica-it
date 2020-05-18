@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.741.10](0.741.10%20Convenzione%20sulla%20circolazione%20stradale%20%28con%20All.%29.md) | Convenzione dell'8 novembre 1968 sulla circolazione stradale (con  All.) |  | 1992-12-11 | 2019-07-12 ([RU 2019 2251](https://fedlex.data.admin.ch/eli/oc/2019/423)) |
+| [0.741.10](0.741.10%20Convenzione%20sulla%20circolazione%20stradale%20%28con%20All.%29.md) | Convenzione dell'8 novembre 1968 sulla circolazione stradale (con  All.) |  | 1992-12-11 | 2020-05-19 ([RU 2016 2299](https://fedlex.data.admin.ch/eli/oc/2016/372)) |
 | [0.741.101](0.741.101%20Accordo%20europeo%20completante%20la%20Convenzione%20sulla%20circolazione%20stradale%20aperta%20alla%20firma%E2%80%A6%20%28con.%20All.%29.md) | Accordo europeo del 1<sup>o</sup> maggio 1971 completante la Convenzione sulla circolazione stradale aperta alla firma a Vienna l'8 novembre 1968 (con. All.) |  | 1992-12-11 | 2014-03-13 ([RU 2014 715](https://fedlex.data.admin.ch/eli/oc/2014/152)) |
 | [0.741.11](0.741.11%20Convenzione%20internazionale%20per%20la%20circolazione%20degli%20autoveicoli%20%28con%20All.%29.md) | Convenzione internazionale del 24 aprile 1926 per la circolazione degli autoveicoli (con All.) |  | 1931-10-21 | 1931-10-21 ([RU 46 752](https://fedlex.data.admin.ch/eli/oc/46/720_741_752)) |
 | [0.741.16](0.741.16%20Convenzione%20europea%20sugli%20effetti%20internazionali%20della%20decadenza%20del%20diritto%20di%20condurre%20un%E2%80%A6%20%28con%20All.%29.md) | Convenzione europea del 3 giugno 1976 sugli effetti internazionali della decadenza del diritto di condurre un veicolo a motore (con All.) |  | 1983-04-28 | 2010-09-27 ([RU 1978 1231](https://fedlex.data.admin.ch/eli/oc/1978/1231_1231_1231)) |
