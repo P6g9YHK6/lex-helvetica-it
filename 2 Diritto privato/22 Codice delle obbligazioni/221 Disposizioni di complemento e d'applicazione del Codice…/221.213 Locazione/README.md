@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -14,4 +14,3 @@
 | [221.213.151](221.213.151%20Ordinanza%20sui%20contratti-quadro%20di%20locazione%20e%20sul%20conferimento%20dell%27obbligatoriet%C3%A0%20generale%20%28OCQO%29.md) | Ordinanza del 31 gennaio 1996 sui contratti-quadro di locazione e sul conferimento dell'obbligatorietà generale (OCQO) | OCQO | 1996-03-01 | 1996-03-01 ([RU 1996 756](https://fedlex.data.admin.ch/eli/oc/1996/756_756_756)) |
 | [221.213.2](221.213.2%20Legge%20federale%20sull%27affitto%20agricolo%20%28LAAgr%29.md) | Legge federale del 4 ottobre 1985 sull'affitto agricolo (LAAgr) | LAAgr | 1986-10-20 | 2014-01-01 ([RU 2013 3463](https://fedlex.data.admin.ch/eli/oc/2013/646)) |
 | [221.213.221](221.213.221%20Ordinanza%20concernente%20la%20determinazione%20dei%20fitti%20agricoli%20%28Ordinanza%20sui%20fitti%20agricoli%2C%20OFAgr%29.md) | Ordinanza dell'11 febbraio 1987 concernente la determinazione dei fitti agricoli (Ordinanza sui fitti agricoli, OFAgr) |  | 1987-02-25 | 2018-04-01 ([RU 2018 1003](https://fedlex.data.admin.ch/eli/oc/2018/150)) |
-| [221.213.4](221.213.4%20Ordinanza%20sull%27attenuazione%20dell%27impatto%20del%20coronavirus%E2%80%A6%20%28Ordinanza%20COVID-19%20locazione%20e%20affitto%29.md) | Ordinanza del 27 marzo 2020 sull'attenuazione dell'impatto del coronavirus (COVID-19) in materia di locazione e affitto (Ordinanza COVID-19 locazione e affitto) |  | 2020-03-28 | 2020-03-28 ([RU 2020 1099](https://fedlex.data.admin.ch/eli/oc/2020/195)) |
