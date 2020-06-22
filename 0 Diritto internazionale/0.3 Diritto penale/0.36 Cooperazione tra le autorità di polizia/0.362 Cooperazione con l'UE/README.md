@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 77](https://img.shields.io/badge/Atti-77-A3261F)
+![Atti: 78](https://img.shields.io/badge/Atti-78-A3261F)
 
 ## Atti
 
@@ -85,3 +85,4 @@
 | [0.362.380.086](0.362.380.086%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 20 dicembre 2018 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2018/1862 sull'istituzione, l'esercizio e l'uso del SIS nel settore della cooperazione di polizia e della cooperazione giudiziaria in materia penale, che modifica e abroga la decisione 2007/533/GAI e abroga il regolamento (CE) n. 1986/2006 e la decisione 2010/261/UE (Sviluppo dell'acquis di Schengen) |  | 2019-12-28 | 2019-12-28 ([RU 2019 3289](https://fedlex.data.admin.ch/eli/oc/2019/602)) |
 | [0.362.380.087](0.362.380.087%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 14 febbraio 2018 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2017/2225 che modifica il regolamento (UE) 2016/399 per quanto riguarda l'uso del sistema di ingressi/uscite (Sviluppo dell'acquis di Schengen) |  | 2019-11-07 | 2019-11-07 ([RU 2020 1377](https://fedlex.data.admin.ch/eli/oc/2020/265)) |
 | [0.362.380.088](0.362.380.088%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 14 febbraio 2018 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2017/2226 che istituisce un sistema di ingressi/uscite (EES) e che modifica la Convenzione di applicazione dell'Accordo di Schengen e i regolamenti (CE) n. 767/2008 e (UE) n. 1077/2011 (Sviluppo dell'acquis di Schengen) |  | 2019-11-07 | 2019-11-07 ([RU 2020 1379](https://fedlex.data.admin.ch/eli/oc/2020/266)) |
+| [0.362.380.089](0.362.380.089%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 23 giugno 2020 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento delegato (UE) 2020/446 che modifica l'allegato II del regolamento (UE) n. 515/2014 che istituisce, nell'ambito del Fondo sicurezza interna, lo strumento di sostegno finanziario per le frontiere esterne e i visti (Sviluppo dell'acquis di Schengen) |  | 2020-06-23 | 2020-06-23 ([RU 2020 2879](https://fedlex.data.admin.ch/eli/oc/2020/526)) |
