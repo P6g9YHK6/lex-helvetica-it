@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 80](https://img.shields.io/badge/Atti-80-A3261F)
+![Atti: 81](https://img.shields.io/badge/Atti-81-A3261F)
 
 ## Atti
 
@@ -88,3 +88,4 @@
 | [0.362.380.089](0.362.380.089%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 23 giugno 2020 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento delegato (UE) 2020/446 che modifica l'allegato II del regolamento (UE) n. 515/2014 che istituisce, nell'ambito del Fondo sicurezza interna, lo strumento di sostegno finanziario per le frontiere esterne e i visti (Sviluppo dell'acquis di Schengen) |  | 2020-06-23 | 2020-06-23 ([RU 2020 2879](https://fedlex.data.admin.ch/eli/oc/2020/526)) |
 | [0.362.380.090](0.362.380.090%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 26 giugno 2020 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento di esecuzione (UE) 2015/2403 che definisce orientamenti comuni sulle norme e sulle tecniche di disattivazione (Sviluppo dell'acquis di Schengen) |  | 2020-06-26 | 2020-06-26 ([RU 2020 2881](https://fedlex.data.admin.ch/eli/oc/2020/527)) |
 | [0.362.380.091](0.362.380.091%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 26 giugno 2020 tra la Svizzera e l'Unione europea concernente il recepimento della direttiva di esecuzione (UE) 2019/68 che stabilisce le specifiche tecniche per la marcatura delle armi da fuoco e dei loro componenti essenziali (Sviluppo dell'acquis di Schengen) |  | 2020-06-26 | 2020-06-26 ([RU 2020 2883](https://fedlex.data.admin.ch/eli/oc/2020/528)) |
+| [0.362.380.092](0.362.380.092%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 26 giugno 2020 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento di esecuzione (UE) 2018/337 che modifica il regolamento di esecuzione (UE) 2015/2403 che definisce orientamenti comuni sulle norme e sulle tecniche di disattivazione (Sviluppo dell'acquis di Schengen) |  | 2020-06-26 | 2020-06-26 ([RU 2020 2885](https://fedlex.data.admin.ch/eli/oc/2020/529)) |
