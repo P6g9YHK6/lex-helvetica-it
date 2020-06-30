@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [747.201](747.201%20Legge%20federale%20sulla%20navigazione%20interna%20%28LNI%29.md) | Legge federale del 3 ottobre 1975 sulla navigazione interna (LNI) | LNI | 1976-04-01 | 2020-01-01 ([RU 2018 5343](https://fedlex.data.admin.ch/eli/oc/2018/807)) |
+| [747.201](747.201%20Legge%20federale%20sulla%20navigazione%20interna%20%28LNI%29.md) | Legge federale del 3 ottobre 1975 sulla navigazione interna (LNI) | LNI | 1976-04-01 | 2020-07-01 ([RU 2012 5619](https://fedlex.data.admin.ch/eli/oc/2012/656)) |
 | [747.201.1](747.201.1%20Ordinanza%20sulla%20navigazione%20nelle%20acque%20svizzere%20%28Ordinanza%20sulla%20navigazione%20interna%2C%20ONI%29.md) | Ordinanza dell'8 novembre 1978 sulla navigazione nelle acque svizzere (Ordinanza sulla navigazione interna, ONI) | ONI | 1979-04-01 | 2020-02-18 ([RU 2020 499](https://fedlex.data.admin.ch/eli/oc/2020/90)) |
 | [747.201.2](747.201.2%20Ordinanza%20sulla%20navigazione%20civile%20dell%27Amministrazione%20federale%20%28ONCAF%29.md) | Ordinanza del 1° marzo 2006 sulla navigazione civile dell'Amministrazione federale (ONCAF) | ONCAF | 2006-04-01 | 2016-02-15 ([RU 2016 409](https://fedlex.data.admin.ch/eli/oc/2016/63)) |
 | [747.201.3](747.201.3%20Ordinanza%20sui%20requisiti%20per%20i%20motori%20di%20battelli%20nelle%20acque%20svizzere%20%28OMBat%29.md) | Ordinanza del 14 ottobre 2015 sui requisiti per i motori di battelli nelle acque svizzere (OMBat) | OMBat | 2016-02-15 | 2020-04-01 ([RU 2020 715](https://fedlex.data.admin.ch/eli/oc/2020/132)) |
