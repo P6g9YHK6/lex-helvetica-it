@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [211.432.1](211.432.1%20Ordinanza%20sul%20registro%20fondiario%20%28ORF%29.md) | Ordinanza del 23 settembre 2011 sul registro fondiario (ORF) | ORF | 2012-01-01 | 2018-02-01 |
+| [211.432.1](211.432.1%20Ordinanza%20sul%20registro%20fondiario%20%28ORF%29.md) | Ordinanza del 23 settembre 2011 sul registro fondiario (ORF) | ORF | 2012-01-01 | 2020-07-01 ([RU 2019 3049](https://fedlex.data.admin.ch/eli/oc/2019/556)) |
 | [211.432.11](211.432.11%20Ordinanza%20tecnica%20del%20DFGP%20e%20del%20DDPS%20sul%20registro%20fondiario%20%28OTRF%29.md) | Ordinanza tecnica del DFGP e del DDPS del 28 dicembre 2012 sul registro fondiario (OTRF) | OTRF | 2013-02-01 | 2013-02-01 ([RU 2013 9](https://fedlex.data.admin.ch/eli/oc/2013/3)) |
 | [211.432.2](211.432.2%20Ordinanza%20concernente%20la%20misurazione%20ufficiale%20%28OMU%29.md) | Ordinanza del 18 novembre 1992 concernente la misurazione ufficiale (OMU) | OMU | 1993-01-01 | 2008-07-01 ([RU 2008 2745](https://fedlex.data.admin.ch/eli/oc/2008/385)) |
 | [211.432.21](211.432.21%20Ordinanza%20tecnica%20del%20DDPS%20sulla%20misurazione%20ufficiale%20%28OTEMU%29.md) | Ordinanza tecnica del DDPS del 10 giugno 1994 sulla misurazione ufficiale (OTEMU) | OTEMU | 1994-07-01 | 2008-07-01 ([RU 2008 2759](https://fedlex.data.admin.ch/eli/oc/2008/386)) |
