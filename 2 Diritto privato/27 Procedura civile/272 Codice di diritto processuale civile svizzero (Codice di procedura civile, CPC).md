@@ -3,8 +3,8 @@ sr: "272"
 title: "Codice di diritto processuale civile svizzero del 19 dicembre 2008 (Codice di procedura civile, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20200101/it"
-version_date: "2020-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20200701/it"
+version_date: "2020-07-01"
 type: "Legge federale"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Codice di procedura civile, CPC)
 
-del 19 dicembre 2008 (Stato 1° gennaio 2020)
+del 19 dicembre 2008 (Stato 1° luglio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -923,17 +923,25 @@ Nella procedura decisionale non sono addossate spese processuali per le controve
 - b. secondo la legge del 13 dicembre 2002[^art_114-2] sui disabili;
 - c. derivanti da un rapporto di lavoro come pure secondo la legge del 6 ottobre 1989[^art_114-3] sul collocamento, fino a un valore litigioso di 30 000 franchi;
 - d. secondo la legge del 17 dicembre 1993[^art_114-4] sulla partecipazione;
-- e. derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie secondo la legge federale del 18 marzo 1994[^art_114-5] sull’assicurazione malattie.
+- e. derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie secondo la legge federale del 18 marzo 1994[^art_114-5] sull’assicurazione malattie;
+- f.[^art_114-6] per violenze, minacce o insidie secondo l’articolo 28b CC[^art_114-7] o riguardanti la sorveglianza elettronica secondo l’articolo 28c CC.
 
 [^art_114-1]: RS 151.1 
 [^art_114-2]: RS 151.3 
 [^art_114-3]: RS 823.11 
 [^art_114-4]: RS 822.14 
 [^art_114-5]: RS 832.10 
+[^art_114-6]: Introdotta dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267). 
+[^art_114-7]: RS 210 
 
 ### Art. 115 Condanna alle spese <a id="art-115"></a>
 
-In caso di malafede o temerarietà processuali, le spese processuali possono essere addossate a una parte anche nelle procedure gratuite.
+<sup>1</sup> In caso di malafede o temerarietà processuali, le spese processuali possono essere addossate a una parte anche nelle procedure gratuite.
+
+<sup>2</sup> Per le controversie di cui all’articolo 114 lettera f le spese processuali possono essere addossate alla parte soccombente se contro di essa è stato ordinato un divieto secondo l’articolo 28b CC[^art_115-1] o una sorveglianza elettronica secondo l’articolo 28c CC.[^art_115-2]
+
+[^art_115-1]: RS 210 
+[^art_115-2]: Introdotto dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267). 
 
 ### Art. 116 Esenzione dalle spese secondo il diritto cantonale <a id="art-116"></a>
 
@@ -1126,7 +1134,8 @@ Se una parte è rappresentata, le notificazioni sono fatte al rappresentante.
 
 <sup>3</sup> La notificazione è pure considerata avvenuta:
 
-- a. in caso di invio postale raccomandato non ritirato, il settimo giorno dal tentativo di consegna infruttuoso, sempre che il destinatario dovesse aspettarsi una notificazione; b. in caso di notificazione in mani proprie, quando il destinatario rifiuta la consegna e il latore ne attesta il rifiuto, il giorno del rifiuto.
+- a. in caso di invio postale raccomandato non ritirato, il settimo giorno dal tentativo di consegna infruttuoso, sempre che il destinatario dovesse aspettarsi una notificazione;
+- b. in caso di notificazione in mani proprie, quando il destinatario rifiuta la consegna e il latore ne attesta il rifiuto, il giorno del rifiuto.
 
 <sup>4</sup> Se non si tratta di citazioni, ordinanze o decisioni, la notificazione può avvenire anche per invio postale ordinario.
 
@@ -1190,13 +1199,13 @@ Il giudice può invitare le parti con domicilio o sede all’estero a designare 
 
 <sup>1</sup> I termini stabiliti dalla legge o dal giudice sono sospesi:
 
-- a. dal settimo giorno precedente la Pasqua al settimo giorno successivo alla Pasqua incluso;
-- b. dal 15 luglio al 15 agosto incluso;
+- a. dal settimo giorno precedente la Pasqua al settimo giorno successivo alla Pasqua incluso; b. dal 15 luglio al 15 agosto incluso;
 - c. dal 18 dicembre al 2 gennaio incluso.
 
 <sup>2</sup> Questa sospensione dei termini non vale per:
 
-- a. la procedura di conciliazione; b. la procedura sommaria.
+- a. la procedura di conciliazione;
+- b. la procedura sommaria.
 
 <sup>3</sup> Le parti sono rese attente alle eccezioni di cui al capoverso 2.
 
@@ -1612,28 +1621,32 @@ La procedura decisionale è preceduta da un tentativo di conciliazione davanti a
 La procedura di conciliazione non ha luogo:
 
 - a. nella procedura sommaria;
+
+a<sup>bis</sup>.[^art_198-1] nelle azioni per violenze, minacce o insidie secondo l’articolo 28b CC[^art_198-2] o riguardanti una sorveglianza elettronica secondo l’articolo 28c CC;
+
 - b. nelle cause sullo stato delle persone;
 
-b<sup>bis</sup>.[^art_198-1] nelle cause sul mantenimento e sulle altre questioni riguardanti i figli, se uno dei genitori si è rivolto all’autorità di protezione dei minori prima che fosse promossa la causa (art. 298b e 298d CC[^art_198-2];
+b<sup>bis</sup>.[^art_198-3] nelle cause sul mantenimento e sulle altre questioni riguardanti i figli, se uno dei genitori si è rivolto all’autorità di protezione dei minori prima che fosse promossa la causa (art. 298b e 298d CC[^art_198-4];
 
 - c. nelle cause di divorzio;
-- d.[^art_198-3] nelle cause di scioglimento e di annullamento dell’unione domestica registrata;
-- e. nelle seguenti cause rette dalla LEF[^art_198-4]: 1. azione di disconoscimento del debito (art. 83 cpv. 2 LEF),
+- d.[^art_198-5] nelle cause di scioglimento e di annullamento dell’unione domestica registrata;
+- e. nelle seguenti cause rette dalla LEF[^art_198-6]: 1. azione di disconoscimento del debito (art. 83 cpv. 2 LEF),
 - 2. azione d’accertamento (art. 85a LEF),
 - 3. azione di rivendicazione (art. 106–109 LEF),
 - 4. azione di partecipazione (art. 111 LEF),
 - 5. azione di rivendicazione di terzi e di rivendicazione della massa (art. 242 LEF),
 - 6. azione di contestazione della graduatoria (art. 148 e 250 LEF),
 - 7. azione d’accertamento del ritorno a miglior fortuna (art. 265a LEF),
-- 8. azione di reintegrazione di oggetti vincolati al diritto di ritenzione (art. 284 LEF);
-- f. nelle controversie per cui gli articoli 5 e 6 del presente Codice prevedono il giudizio in istanza cantonale unica;
+- 8. azione di reintegrazione di oggetti vincolati al diritto di ritenzione (art. 284 LEF); f. nelle controversie per cui gli articoli 5 e 6 del presente Codice prevedono il giudizio in istanza cantonale unica;
 - g. in caso di intervento principale, di domanda riconvenzionale e di azione di chiamata in causa;
 - h. allorché il giudice ha impartito un termine per proporre azione.
 
-[^art_198-1]: Introdotta dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
+[^art_198-1]: Introdotta dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267). 
 [^art_198-2]: RS 210 
-[^art_198-3]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505). 
-[^art_198-4]: RS 281.1 
+[^art_198-3]: Introdotta dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
+[^art_198-4]: RS 210 
+[^art_198-5]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505). 
+[^art_198-6]: RS 281.1 
 
 ### Art. 199 Rinuncia delle parti <a id="art-199"></a>
 
@@ -2044,19 +2057,20 @@ La causa è parimenti stralciata dal ruolo se il procedimento termina per altri 
 <sup>2</sup> Senza riguardo al valore litigioso, la procedura semplificata si applica nelle controversie:
 
 - a. secondo la legge federale del 24 marzo 1995[^art_243-1] sulla parità dei sessi;
-- b. per violenze, minacce o insidie secondo l’articolo 28b CC[^art_243-2];
+- b.[^art_243-2] per violenze, minacce o insidie secondo l’articolo 28b CC[^art_243-3] o riguardanti una sorveglianza elettronica secondo l’articolo 28c CC;
 - c. in materia di locazione e affitto di abitazioni e di locali commerciali come pure di affitto agricolo, se vertenti sul deposito di pigioni o fitti, sulla protezione da pigioni o fitti abusivi, sulla protezione dalla disdetta o sulla protrazione del rapporto di locazione o d’affitto;
-- d. intese a dare esecuzione al diritto d’informazione secondo la legge federale del 19 giugno 1992[^art_243-3]sulla protezione dei dati;
-- e. secondo la legge del 17 dicembre 1993[^art_243-4] sulla partecipazione;
-- f. derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie secondo la legge federale del 18 marzo 1994[^art_243-5] sull’assicurazione malattie.
+- d. intese a dare esecuzione al diritto d’informazione secondo la legge federale del 19 giugno 1992[^art_243-4]sulla protezione dei dati;
+- e. secondo la legge del 17 dicembre 1993[^art_243-5] sulla partecipazione;
+- f. derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie secondo la legge federale del 18 marzo 1994[^art_243-6] sull’assicurazione malattie.
 
 <sup>3</sup> La procedura semplificata non si applica nelle controversie giudicate in istanza cantonale unica secondo gli articoli 5 e 8 o deferite al tribunale commerciale secondo l’articolo 6.
 
 [^art_243-1]: RS 151.1 
-[^art_243-2]: RS 210 
-[^art_243-3]: RS 235.1 
-[^art_243-4]: RS 822.14 
-[^art_243-5]: RS 832.10 
+[^art_243-2]: Nuovo testo giusta il n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267). 
+[^art_243-3]: RS 210 
+[^art_243-4]: RS 235.1 
+[^art_243-5]: RS 822.14 
+[^art_243-6]: RS 832.10 
 
 ### Art. 244 Azione semplificata <a id="art-244"></a>
 
@@ -2114,15 +2128,20 @@ La procedura sommaria è applicabile:
 
 La procedura sommaria si applica segnatamente nelle seguenti questioni:
 
-- a. diritto delle persone: 1. fissazione di un termine per la ratifica di un negozio giuridico di un mi-norenne o di una persona sotto curatela generale (art. 19a CC),
+- a. diritto delle persone: 1. fissazione di un termine per la ratifica di un negozio giuridico di un minorenne o di una persona sotto curatela generale (art. 19a CC),
 - 2. diritto di risposta (art. 28l CC),
 - 3. dichiarazione di scomparsa (art. 35–38 CC),
 - 4. rettificazione di un’iscrizione nel registro dello stato civile (art. 42 CC);[^art_249-1]
-- b.[^art_249-2] ...
-- c. diritto successorio: 1. ricezione di un testamento orale (art. 507 CC),
+
+b.[^art_249-2] …
+
+c. diritto successorio: 1. ricezione di un testamento orale (art. 507 CC),
+
 - 2. richiesta di garanzie in caso di successione di una persona scomparsa (art. 546 CC),
 - 3. sospensione della divisione dell’eredità e provvedimenti conservativi a salvaguardia dei diritti dei coeredi di un erede insolvente (art. 604 cpv. 2 e 3 CC);
-- d. diritti reali: 1. provvedimenti per il mantenimento del valore e dell’idoneità all’uso della cosa in comproprietà (art. 647 cpv. 2 n. 1 CC),
+
+d. diritti reali: 1. provvedimenti per il mantenimento del valore e dell’idoneità all’uso della cosa in comproprietà (art. 647 cpv. 2 n. 1 CC),
+
 - 2. iscrizione di diritti reali su fondi in caso di prescrizione straordinaria (art. 662 CC),
 - 3. contestazione dell’opposizione ad atti di disposizione concernenti un piano o una porzione di un piano (art. 712c cpv. 3 CC),
 - 4. nomina e revoca dell’amministratore nella proprietà per piani (art. 712q e 712r CC),
@@ -2143,14 +2162,13 @@ La procedura sommaria si applica segnatamente nelle seguenti questioni:
 
 La procedura sommaria si applica segnatamente nelle seguenti questioni:
 
-- a. parte generale: 1. deposito giudiziale, dopo la cessazione del mandato, di un titolo comprovante il mandato (art. 36 cpv. 1 CO[^art_250-1], 2. assegnazione di un congruo termine per la prestazione della garanzia (art. 83 cpv. 2 CO),
+- a. parte generale: 1. deposito giudiziale, dopo la cessazione del mandato, di un titolo comprovante il mandato (art. 36 cpv. 1 CO[^art_250-1],
+- 2. assegnazione di un congruo termine per la prestazione della garanzia (art. 83 cpv. 2 CO),
 - 3. deposito e vendita della cosa dovuta in caso di mora del creditore (art. 92 cpv. 2 e 93 cpv. 2 CO),
 - 4. autorizzazione a eseguire la prestazione a spese del debitore (art. 98 CO),
 - 5. fissazione del termine per l’adempimento del contratto (art. 107 cpv. 1[^art_250-2] CO),
 - 6. deposito dell’importo contestato in caso di cessione (art. 168 cpv. 1 CO);
-
-b. singoli contratti: 1. designazione di un perito per l’esame del risultato d’esercizio o del conteggio delle provvigioni (art. 322a cpv. 2 e 322c cpv. 2 CO),
-
+- b. singoli contratti: 1. designazione di un perito per l’esame del risultato d’esercizio o del conteggio delle provvigioni (art. 322a cpv. 2 e 322c cpv. 2 CO),
 - 2. fissazione del termine per prestare garanzia in caso di insolvenza del datore di lavoro (art. 337a CO),
 - 3. fissazione del termine in caso di esecuzione di un’opera non conforme al contratto (art. 366 cpv. 2 CO),
 - 4. designazione di un perito per la verificazione dell’opera (art. 367 CO),
@@ -2159,9 +2177,7 @@ b. singoli contratti: 1. designazione di un perito per l’esame del risultato d
 - 7. giudizio sulla copertura del debito oggetto di fideiussione solidale tramite i diritti di pegno (art. 496 cpv. 2 CO),
 - 8. sospensione degli atti esecutivi contro il fideiussore in caso di prestazione di garanzie reali (art. 501 cpv. 2 CO),
 - 9. garanzie del debitore principale e liberazione dalla fideiussione (art. 506 CO);
-
-c. diritto societario: 1. revoca provvisoria della facoltà di rappresentanza (art. 565 cpv. 2, 603 e 767 cpv. 1 CO),
-
+- c. diritto societario: 1. revoca provvisoria della facoltà di rappresentanza (art. 565 cpv. 2, 603 e 767 cpv. 1 CO),
 - 2. designazione di un rappresentante comune (art. 690 cpv. 1, 764 cpv. 2, 792 n. 1 e 847 cpv. 4 CO),
 - 3. nomina, revoca e sostituzione di liquidatori (art. 583 cpv. 2, 619, 740, 741, 770, 826 cpv. 2 e 913 CO),
 - 4. vendita in blocco e modalità di vendita di immobili (art. 585 cpv. 3 e 619 CO),
@@ -2189,9 +2205,9 @@ c. diritto societario: 1. revoca provvisoria della facoltà di rappresentanza (a
 La procedura sommaria si applica segnatamente nelle seguenti questioni:
 
 - a. decisioni del giudice preposto al rigetto dell’opposizione, al fallimento, al sequestro e al concordato;
-- b. autorizzazione dell’opposizione tardiva (art. 77 cpv. 3 LEF[^art_251-1] e dell’opposizione nell’esecuzione cambiaria (art. 181 LEF);
-- c. annullamento o sospensione dell’esecuzione (art. 85 LEF);
-- d. decisione d’accertamento del ritorno a miglior fortuna (art. 265a cpv. 1–3 LEF); e. pronuncia della separazione dei beni (art. 68b LEF).
+- b. autorizzazione dell’opposizione tardiva (art. 77 cpv. 3 LEF[^art_251-1] e dell’opposizione nell’esecuzione cambiaria (art. 181 LEF); c. annullamento o sospensione dell’esecuzione (art. 85 LEF);
+- d. decisione d’accertamento del ritorno a miglior fortuna (art. 265a cpv. 1–3 LEF);
+- e. pronuncia della separazione dei beni (art. 68b LEF).
 
 [^art_251-1]: RS 281.1 
 
@@ -2267,8 +2283,7 @@ Il divieto deve essere reso di pubblico dominio ed essere apposto sul fondo in u
 
 <sup>1</sup> Il giudice ordina i necessari provvedimenti cautelari quando l’instante rende verosimile che:
 
-- a. un suo diritto è leso o è minacciato di esserlo; e
-- b. la lesione è tale da arrecargli un pregiudizio difficilmente riparabile.
+- a. un suo diritto è leso o è minacciato di esserlo; e b. la lesione è tale da arrecargli un pregiudizio difficilmente riparabile.
 
 <sup>2</sup> Se la controparte presta adeguata garanzia, il giudice può prescindere dal prendere provvedimenti cautelari.
 
@@ -2298,7 +2313,7 @@ Se la causa di merito non è ancora pendente, il giudice assegna all’instante 
 
 <sup>1</sup> In caso di particolare urgenza, segnatamente se il ritardo nel procedere rischia di render vano l’intervento, il giudice può ordinare il provvedimento cautelare immediatamente e senza sentire la controparte.
 
-<sup>2</sup> Nel contempo, il giudice convoca le parti a un’udienza che deve aver luogo quanto prima oppure assegna alla controparte un termine per presentare per scritto le pro-prie osservazioni. Sentita la controparte, il giudice pronuncia senza indugio sull’istanza.
+<sup>2</sup> Nel contempo, il giudice convoca le parti a un’udienza che deve aver luogo quanto prima oppure assegna alla controparte un termine per presentare per scritto le proprie osservazioni. Sentita la controparte, il giudice pronuncia senza indugio sull’istanza.
 
 <sup>3</sup> Il giudice può, d’ufficio, obbligare l’instante a prestare preventivamente garanzia.
 
@@ -2444,8 +2459,8 @@ Mancata intesa sul conguaglio della previdenza professionale[^art_281-1]
 - d.[^art_281-7] gli istituti di previdenza professionale che versano rendite ai coniugi, gli importi di queste ultime e le parti di rendita assegnate.
 
 [^art_281-1]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
-[^art_281-2]: RS 210 
-[^art_281-3]: RS 831.42 
+[^art_281-2]: RS 210
+[^art_281-3]: RS 831.42
 [^art_281-4]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
 [^art_281-5]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
 [^art_281-6]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
@@ -2538,8 +2553,7 @@ L’azione di divorzio può essere proposta anche con petizione non corredata di
 
 - a. i nomi e gli indirizzi dei coniugi, nonché la designazione dei loro eventuali rappresentanti;
 - b. la richiesta di divorzio e il motivo (art. 114 o 115 CC[^art_290-1];
-- c. le conclusioni relative alle conseguenze patrimoniali del divorzio;
-- d. le conclusioni relative ai figli;
+- c. le conclusioni relative alle conseguenze patrimoniali del divorzio; d. le conclusioni relative ai figli;
 - e. i documenti giustificativi;
 - f. la data e le firme.
 
@@ -2613,8 +2627,7 @@ Principio inquisitorio e non vincolatività delle conclusioni delle parti
 - a.[^art_299-1] i genitori propongono conclusioni differenti in merito: 1. all’attribuzione dell’autorità parentale,
 - 2. all’attribuzione della custodia,
 - 3. a questioni importanti inerenti alle relazioni personali,
-- 4. alla partecipazione alla cura,
-- 5. al contributo di mantenimento;
+- 4. alla partecipazione alla cura, 5. al contributo di mantenimento;
 - b.[^art_299-2] l’autorità di protezione dei minori o un genitore la chiede;
 - c. l’audizione dei genitori o del figlio oppure altri motivi: 1.[^art_299-3] fanno sorgere notevoli dubbi sull’adeguatezza delle conclusioni comuni dei genitori circa le questioni di cui alla lettera a, oppure
 - 2. inducono a prospettare misure di protezione del figlio.
@@ -2655,7 +2668,7 @@ La decisione è comunicata:
 
 [^art_301-1]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
 
-### Art. 301a[^art_301a-1] <a id="art-301a"></a>
+### Art. 301a<sup>122</sup> <a id="art-301a"></a>
 
 Contributi di mantenimento
 
@@ -2666,21 +2679,31 @@ Il contratto di mantenimento o la decisione che fissa contributi di mantenimento
 - c. quale importo manca per coprire il debito mantenimento di ciascun figlio;
 - d. se e in quale misura i contributi di mantenimento devono essere adattati alle variazioni del costo della vita.
 
-[^art_301a-1]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
-
-## Capitolo 2: Procedura sommaria: campo d’applicazione<sup>116</sup>
+## Capitolo 2: Procedura sommaria: campo d’applicazione<sup>123</sup>
 
 ### Art. 302 <a id="art-302"></a>
 
-...<sup>117</sup>
+…<sup>124</sup>
 
 <sup>1</sup> La procedura sommaria è applicabile segnatamente per:
 
-- a. le decisioni previste dalla Convenzione dell’Aia del 25 ottobre 1980<sup>118</sup> sugli aspetti civili del rapimento internazionale dei minori e dalla Convenzione europea del 20 maggio 1980<sup>119</sup> sul riconoscimento e l’esecuzione delle decisioni in materia di affidamento di minori e sul ristabilimento dell’affidamento;
-- b. il versamento di un contributo speciale per bisogni straordinari e imprevisti del figlio (art. 286 cpv. 3 CC<sup>120</sup>);
+- a. le decisioni previste dalla Convenzione dell’Aia del 25 ottobre 1980<sup>125</sup> sugli aspetti civili del rapimento internazionale dei minori e dalla Convenzione europea del 20 maggio 1980<sup>126</sup> sul riconoscimento e l’esecuzione delle decisioni in materia di affidamento di minori e sul ristabilimento dell’affidamento;
+- b. il versamento di un contributo speciale per bisogni straordinari e imprevisti del figlio (art. 286 cpv. 3 CC<sup>127</sup>);
 - c. la diffida ai debitori e la prestazione di garanzie per il mantenimento del figlio, al di fuori di un processo concernente l’obbligo di mantenimento da parte dei genitori (art. 291 e 292 CC).
 
 <sup>2</sup> Sono fatte salve le disposizioni della legge federale del 21 dicembre 2007[^art_302-1] sul rapimento internazionale dei minori e sulle Convenzioni dell’Aia sulla protezione dei minori e degli adulti.
+
+<sup>122</sup> Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+
+<sup>123</sup> Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+
+<sup>124</sup> Abrogata dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), con effetto dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+
+<sup>125</sup> RS 0.211.230.02
+
+<sup>126</sup> RS 0.211.230.01
+
+<sup>127</sup> RS 210
 
 [^art_302-1]: RS 211.222.32
 
@@ -2695,16 +2718,7 @@ Il contratto di mantenimento o la decisione che fissa contributi di mantenimento
 <sup>2</sup> Se l’azione di mantenimento è stata promossa assieme a quella di paternità, il convenuto, ad istanza dell’attore:
 
 - a. deve depositare la somma per le spese del parto e adeguati contributi per il mantenimento della madre e del figlio qualora la paternità sia resa verosimile;
-
-<sup>116</sup> Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-
-<sup>117</sup> Abrogata dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), con effetto dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-
-<sup>118</sup> RS 0.211.230.02
-
-<sup>119</sup> RS 0.211.230.01
-
-<sup>120</sup> RS 210 b. deve pagare adeguati contributi per il mantenimento del figlio qualora la paternità sia presunta e la presunzione non sia infirmata dai mezzi di prova immediatamente disponibili.
+- b. deve pagare adeguati contributi per il mantenimento del figlio qualora la paternità sia presunta e la presunzione non sia infirmata dai mezzi di prova immediatamente disponibili.
 
 ### Art. 304 Competenza <a id="art-304"></a>
 
@@ -2742,9 +2756,9 @@ Alla procedura si applicano per analogia gli articoli 272 e 273.
 
 Alla procedura di scioglimento e di annullamento dell’unione domestica registrata si applicano per analogia le disposizioni sulla procedura di divorzio.
 
-## Capitolo 3:[^capitolo_3_126-1]
+## Capitolo 3:[^capitolo_3_133-1]
 
-[^capitolo_3_126-1]: Introdotto dall’all. n. 2 della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793). 
+[^capitolo_3_133-1]: Introdotto dall’all. n. 2 della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793). 
 
 ## Interessi dei figli nella procedura in materia di unione domestica registrata 
 
@@ -3086,11 +3100,15 @@ La decisione in merito a una prestazione condizionata o dipendente da una contro
 - d. misure coercitive come il ritiro di una cosa mobile o lo sgombero di un fondo; oppure
 - e. l’adempimento sostitutivo.
 
+<sup>1bis</sup> Se la decisione prevede un divieto secondo l’articolo 28b CC[^art_343-2], il giudice dell’esecuzione può, ad istanza dell’attore, ordinare una sorveglianza elettronica secondo l’articolo 28c CC.[^art_343-3]
+
 <sup>2</sup> La parte soccombente e i terzi devono fornire le necessarie informazioni e tollerare le necessarie ispezioni.
 
 <sup>3</sup> La persona incaricata dell’esecuzione può far capo all’aiuto dell’autorità competente.
 
 [^art_343-1]: RS 311.0
+[^art_343-2]: RS 210
+[^art_343-3]: Introdotto dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° gen. 2022 (RU 2019 2273; FF 2017 6267). 
 
 ### Art. 344 Rilascio di una dichiarazione di volontà <a id="art-344"></a>
 
@@ -3502,8 +3520,7 @@ Il lodo può essere impugnato unicamente se:
 - a. l’arbitro unico è stato designato irregolarmente oppure il tribunale arbitrale è stato costituito irregolarmente;
 - b. il tribunale arbitrale si è dichiarato, a torto, competente o incompetente;
 - c. il tribunale arbitrale ha deciso punti litigiosi che non gli erano stati sottoposti o ha omesso di giudicare determinate conclusioni;
-- d. è stato violato il principio della parità di trattamento delle parti o il loro diritto di essere sentite;
-- e. è arbitrario nel suo esito perché si fonda su accertamenti di fatto palesemente in contrasto con gli atti oppure su una manifesta violazione del diritto o dell’equità;
+- d. è stato violato il principio della parità di trattamento delle parti o il loro diritto di essere sentite; e. è arbitrario nel suo esito perché si fonda su accertamenti di fatto palesemente in contrasto con gli atti oppure su una manifesta violazione del diritto o dell’equità;
 - f. le indennità e le spese degli arbitri, fissate dal tribunale arbitrale, sono manifestamente eccessive.
 
 ### Art. 394 Rinvio per rettifica o completamento <a id="art-394"></a>
@@ -3610,9 +3627,9 @@ La validità di una proroga di foro si determina in base al diritto in vigore al
 
 <sup>4</sup> Ai procedimenti davanti al tribunale statale competente ai sensi dell’articolo 356, se già pendenti al momento dell’entrata in vigore del presente Codice, continua ad applicarsi il diritto previgente.
 
-## Capitolo 2:[^capitolo_2_147-1]
+## Capitolo 2:[^capitolo_2_156-1]
 
-[^capitolo_2_147-1]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055). 
+[^capitolo_2_156-1]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055). 
 
 ## Disposizione transitoria della modifica del 28 settembre 2012
 
@@ -3620,9 +3637,9 @@ La validità di una proroga di foro si determina in base al diritto in vigore al
 
 Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del 28 settembre 2012 del presente Codice gli atti procedurali compiuti dall’entrata in vigore della stessa sono retti dal nuovo diritto.
 
-## Capitolo 3:[^capitolo_3_148_disposizione_transitoria_-1] Disposizione transitoria della modifica del 20 marzo 2015
+## Capitolo 3:[^capitolo_3_157_disposizione_transitoria_-1] Disposizione transitoria della modifica del 20 marzo 2015
 
-[^capitolo_3_148_disposizione_transitoria_-1]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
+[^capitolo_3_157_disposizione_transitoria_-1]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489). 
 
 ### Art. 407b <a id="art-407b"></a>
 
@@ -3630,9 +3647,9 @@ Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
 
 <sup>2</sup> Le parti possono presentare nuove conclusioni sulle questioni toccate dal cambiamento del diritto applicabile; i punti della decisione che non sono stati impugnati rimangono vincolanti, a meno che siano così strettamente connessi con le conclusioni non ancora giudicate da giustificare una decisione complessiva.
 
-## Capitolo 4:[^capitolo_4_149-1]
+## Capitolo 4:[^capitolo_4_158-1]
 
-[^capitolo_4_149-1]: Introdotto dall’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).  
+[^capitolo_4_158-1]: Introdotto dall’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).  
 
 ## Disposizione transitoria della modifica del 19 giugno 2015
 
@@ -3641,6 +3658,16 @@ Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
 <sup>1</sup> Le procedure di divorzio pendenti al momento dell’entrata in vigore della modifica del 19 giugno 2015 sono rette dal nuovo diritto.
 
 <sup>2</sup> Le parti possono presentare nuove conclusioni sulle questioni toccate dal cambiamento del diritto applicabile; i punti della sentenza che non sono stati impugnati rimangono vincolanti, a meno che siano così strettamente connessi con le conclusioni non ancora giudicate da giustificare una decisione complessiva.
+
+## Capitolo 5:[^capitolo_5_159-1]
+
+[^capitolo_5_159-1]: Introdotto dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267). 
+
+## Disposizione transitoria della modifica del 14 dicembre 2018
+
+### Art. 407d <a id="art-407d"></a>
+
+I procedimenti pendenti al momento dell’entrata in vigore della modifica del 14 dicembre 2018 sono retti dal nuovo diritto.
 
 ## Titolo quarto: Referendum ed entrata in vigore
 
@@ -3660,11 +3687,7 @@ La legge del 24 marzo 2000[^i_abrogazione-1] sul foro è abrogata.
 
 ## II. Modifica
 
-Le leggi federali qui appresso sono modificate come segue:
-
-...[^ii_modifica-1] Allegato 2 (art. 403)
-
-[^ii_modifica-1]: Le mod. possono essere consultate alla RU 2010 1739.
+Le leggi federali qui appresso sono modificate come segue: Allegato 2 (art. 403)
 
 ## Disposizioni di coordinamento
 
@@ -3698,10 +3721,9 @@ Indipendentemente dal fatto che entri prima in vigore la nuova LRCN[^2_coordinam
 
 ### 3. Coordinamento con la modifica del CC del 19 dicembre 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione) 
 
-Indipendentemente dal fatto che entri prima in vigore la modifica del CC del 19 dicembre 2008[^3_coordinamento_con_la_modifica_del_cc_d-1] (Protezione degli adulti, diritto delle persone e diritto della filiazione) o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue: ... [^3_coordinamento_con_la_modifica_del_cc_d-2]
+Indipendentemente dal fatto che entri prima in vigore la modifica del CC del 19 dicembre 2008[^3_coordinamento_con_la_modifica_del_cc_d-1] (Protezione degli adulti, diritto delle persone e diritto della filiazione) o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue:
 
 [^3_coordinamento_con_la_modifica_del_cc_d-1]: RS 210
-[^3_coordinamento_con_la_modifica_del_cc_d-2]: Le mod. possono essere consultate alla RU 2010 1739.
 
 ## Indice
 
@@ -4727,9 +4749,7 @@ Giurisdizione arbitrale ........................................................
 
 .................................................................................................. Art. 407a
 
-## Capitolo 3: Disposizione transitoria della modifica del
-
-### 20 marzo 2015
+## Capitolo 3: Disposizione transitoria della modifica del 20 marzo 2015 
 
 .................................................................................................. Art. 407b
 
@@ -4737,10 +4757,18 @@ Giurisdizione arbitrale ........................................................
 
 .................................................................................................. Art. 407c
 
+## Capitolo 5: Disposizione transitoria della modifica del 14 dicembre 2018 
+
+.................................................................................................. Art. 407d
+
 ## Titolo quarto: Referendum ed entrata in vigore
 
 .................................................................................................... Art. 408
 
-Data dell’entrata in vigore: 1° gennaio 2011150
+Data dell’entrata in vigore: 1° gennaio 2011160
 
-<sup>150</sup> DCF del 31 mar. 2010
+<sup>160</sup> DCF del 31 mar. 2010
+
+<sup>162</sup> Le mod. possono essere consultate alla RU 2010 1739.
+
+<sup>167</sup> Le mod. possono essere consultate alla RU 2010 1739.
