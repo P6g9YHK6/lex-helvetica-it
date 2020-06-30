@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -19,6 +19,7 @@
 | [120.427](120.427%20Ordinanza%20del%20DFI%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP-DFI%29.md) | Ordinanza del DFI del 12 agosto 2013 sui controlli di sicurezza relativi alle persone (OCSP-DFI) | OCSP-DFI | 2013-09-01 | 2013-09-01 ([RU 2013 2675](https://fedlex.data.admin.ch/eli/oc/2013/545)) |
 | [120.52](120.52%20Ordinanza%20sulle%20misure%20di%20polizia%20amministrativa%20dell%27Ufficio%20federale%20di%20polizia%20e%20sul%20sistema%E2%80%A6%20%28OMPAH%29.md) | Ordinanza del 4 dicembre 2009 sulle misure di polizia amministrativa dell'Ufficio federale di polizia e sul sistema d'informazione HOOGAN (OMPAH) | OMPAH | 2010-01-01 | 2013-02-01 ([RU 2013 1](https://fedlex.data.admin.ch/eli/oc/2013/1)) |
 | [120.72](120.72%20Ordinanza%20sui%20Servizi%20di%20sicurezza%20di%20competenza%20federale%20%28OSF%29.md) | Ordinanza del 27 giugno 2001 sui Servizi di sicurezza di competenza federale (OSF) | OSF | 2001-08-01 | 2017-09-01 ([RU 2017 4151](https://fedlex.data.admin.ch/eli/oc/2017/495)) |
+| [120.73](120.73%20Ordinanza%20sulla%20protezione%20contro%20i%20ciber-rischi%E2%80%A6%20%28Ordinanza%20sui%20ciber-rischi%2C%20OCiber%29.md) | Ordinanza del 27 maggio 2020 sulla protezione contro i ciber-rischi nell'Amministrazione federale (Ordinanza sui ciber-rischi, OCiber) | OCiber | 2020-07-01 | 2020-07-01 ([RU 2020 2107](https://fedlex.data.admin.ch/eli/oc/2020/416)) |
 | [121](121%20Legge%20federale%20sulle%20attivit%C3%A0%20informative%20%28LAIn%29.md) | Legge federale del 25 settembre 2015 sulle attività informative (LAIn) | LAIn | 2017-09-01 | 2020-03-24 ([RU 2020 1057](https://fedlex.data.admin.ch/eli/oc/2020/187)) |
 | [121.1](121.1%20Ordinanza%20sulle%20attivit%C3%A0%20informative%20%28OAIn%29.md) | Ordinanza del 16 agosto 2017 sulle attività informative (OAIn) |  | 2017-09-01 | 2017-09-01 ([RU 2017 4151](https://fedlex.data.admin.ch/eli/oc/2017/495)) |
 | [121.2](121.2%20Ordinanza%20sui%20sistemi%20d%27informazione%20e%20di%20memorizzazione%20del%20Servizio%20delle%20attivit%C3%A0%E2%80%A6%20%28OSIME-SIC%29.md) | Ordinanza del 16 agosto 2017 sui sistemi d'informazione e di memorizzazione del Servizio delle attività informative della Confederazione (OSIME-SIC) | OSIME-SIC | 2017-09-01 | 2020-04-01 ([RU 2019 1311](https://fedlex.data.admin.ch/eli/oc/2019/253)) |
