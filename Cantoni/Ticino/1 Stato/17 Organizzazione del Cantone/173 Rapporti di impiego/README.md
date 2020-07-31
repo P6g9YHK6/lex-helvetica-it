@@ -8,8 +8,8 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [173.100](173.100%20Legge%20sull%E2%80%99ordinamento%20degli%20impiegati%20dello%20Stato%20e%20dei%20docenti%20%28LORD%29.md) | Legge sull’ordinamento degli impiegati dello Stato e dei docenti | LORD | 2006-02-01 | 2019-09-01 |
-| [173.110](173.110%20Regolamento%20dei%20dipendenti%20dello%20Stato%20%28RDSt%29.md) | Regolamento dei dipendenti dello Stato | RDSt | 2006-09-01 | 2020-06-16 |
+| [173.100](173.100%20Legge%20sull%E2%80%99ordinamento%20degli%20impiegati%20dello%20Stato%20e%20dei%20docenti%20%28LORD%29.md) | Legge sull’ordinamento degli impiegati dello Stato e dei docenti | LORD | 2006-02-01 | 2020-08-01 |
+| [173.110](173.110%20Regolamento%20dei%20dipendenti%20dello%20Stato%20%28RDSt%29.md) | Regolamento dei dipendenti dello Stato | RDSt | 2006-09-01 | 2020-08-01 |
 | [173.120](173.120%20Regolamento%20sul%20rapporto%20d%E2%80%99impiego%20dei%20collaboratori%20personali%20dei%20Consiglieri%20di%20Stato.md) | Regolamento sul rapporto d’impiego dei collaboratori personali dei Consiglieri di Stato |  | 1999-12-10 | 2013-01-01 |
 | [173.130](173.130%20Regolamento%20concernente%20i%20gradi%20e%20le%20promozioni%20presso%20la%20Polizia%20cantonale.md) | Regolamento concernente i gradi e le promozioni presso la Polizia cantonale |  | 2018-01-01 | 2018-01-01 |
 | [173.140](173.140%20Regolamento%20concernente%20le%20promozioni%20del%20personale%20uniformato%20delle%20Strutture%20carcerarie%20cantonali.md) | Regolamento concernente le promozioni del personale uniformato delle Strutture carcerarie cantonali |  | 2018-01-01 | 2018-01-01 |
@@ -19,7 +19,7 @@
 | [173.180](173.180%20Regolamento%20concernente%20la%20formazione%20continua%20degli%20impiegati.md) | Regolamento concernente la formazione continua degli impiegati |  | 2003-05-02 | 2016-03-25 |
 | [173.190](173.190%20Regolamento%20sul%20rapporto%20d%E2%80%99impiego%20dei%20dipendenti%20del%20Ristorante%20Castelgrande.md) | Regolamento sul rapporto d’impiego dei dipendenti del Ristorante Castelgrande |  | 2011-03-01 | 2014-01-24 |
 | [173.210](173.210%20Regolamento%20concernente%20l%E2%80%99assegnazione%20e%20l%E2%80%99uso%20di%20appartamenti%20di%20servizio%20nell%E2%80%99Amministrazione%E2%80%A6.md) | Regolamento concernente l’assegnazione e l’uso di appartamenti di servizio nell’Amministrazione cantonale |  | 2003-10-17 | 2014-03-01 |
-| [173.300](173.300%20Legge%20sugli%20stipendi%20degli%20impiegati%20dello%20Stato%20e%20dei%20docenti%20%28LStip%29.md) | Legge sugli stipendi degli impiegati dello Stato e dei docenti | LStip | 2005-02-11 | 2020-02-01 |
+| [173.300](173.300%20Legge%20sugli%20stipendi%20degli%20impiegati%20dello%20Stato%20e%20dei%20docenti%20%28LStip%29.md) | Legge sugli stipendi degli impiegati dello Stato e dei docenti | LStip | 2005-02-11 | 2020-08-01 |
 | [173.310](173.310%20Regolamento%20concernente%20le%20funzioni%20e%20le%20classificazioni%20dei%20dipendenti%20dello%20Stato.md) | Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato |  | 2006-02-24 | 2020-07-10 |
 | [173.320](173.320%20Decreto%20esecutivo%20sull%E2%80%99indennit%C3%A0%20di%20rincaro%202020.md) | Decreto esecutivo sull’indennità di rincaro 2020 |  | 2006-01-01 | 2020-01-01 |
 | [173.330](173.330%20Regolamento%20della%20commissione%20paritetica%20per%20la%20valutazione%20delle%20funzioni.md) | Regolamento della commissione paritetica per la valutazione delle funzioni |  | 2018-01-01 | 2018-01-01 |
