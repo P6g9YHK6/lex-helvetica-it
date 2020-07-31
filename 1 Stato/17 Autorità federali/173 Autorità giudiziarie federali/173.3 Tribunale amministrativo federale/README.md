@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -14,4 +14,5 @@
 | [173.320.2](173.320.2%20Regolamento%20sulle%20tasse%20e%20sulle%20spese%20ripetibili%20nelle%20cause%20dinanzi%20al%20Tribunale%E2%80%A6%20%28TS-TAF%29.md) | Regolamento del 21 febbraio 2008 sulle tasse e sulle spese ripetibili nelle cause dinanzi al Tribunale amministrativo federale (TS-TAF) | TS-TAF | 2008-06-01 | 2010-04-01 ([RU 2010 945](https://fedlex.data.admin.ch/eli/oc/2010/150)) |
 | [173.320.3](173.320.3%20Regolamento%20sulle%20tasse%20amministrative%20del%20Tribunale%20amministrativo%20federale%20%28TA-TAF%29.md) | Regolamento del 21 febbraio 2008 sulle tasse amministrative del Tribunale amministrativo federale (TA-TAF) | TA-TAF | 2008-06-01 | 2008-06-01 ([RU 2008 2217](https://fedlex.data.admin.ch/eli/oc/2008/322)) |
 | [173.320.4](173.320.4%20Regolamento%20del%20Tribunale%20amministrativo%20federale%20concernente%20l%27informazione.md) | Regolamento del 21 febbraio 2008 del Tribunale amministrativo federale concernente l'informazione |  | 2008-06-01 | 2017-09-01 ([RU 2017 3809](https://fedlex.data.admin.ch/eli/oc/2017/451)) |
+| [173.320.6](173.320.6%20Regolamento%20d%27esecuzione%20del%20Tribunale%20amministrativo%20federale%20sulla%20comunicazione%20elettronica%E2%80%A6%20%28CE-TAF%29.md) | Regolamento d'esecuzione del 16 giugno 2020 del Tribunale amministrativo federale sulla comunicazione elettronica con le parti (CE-TAF) | CE-TAF | 2020-08-01 | 2020-08-01 ([RU 2020 2947](https://fedlex.data.admin.ch/eli/oc/2020/547)) |
 | [173.321](173.321%20Ordinanza%20dell%27Assemblea%20federale%20sui%20posti%20di%20giudice%20presso%20il%20Tribunale%20amministrativo%20federale.md) | Ordinanza dell'Assemblea federale del 17 marzo 2017 sui posti di giudice presso il Tribunale amministrativo federale |  | 2017-04-01 | 2017-04-01 ([RU 2017 1685](https://fedlex.data.admin.ch/eli/oc/2017/178)) |
