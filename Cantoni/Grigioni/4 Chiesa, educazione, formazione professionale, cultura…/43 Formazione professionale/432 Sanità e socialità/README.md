@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [432.000](432.000%20Legge%20sugli%20istituti%20di%20formazione%20in%20ambito%20sanitario%20e%20sociale%20%28LISS%29.md) | Legge sugli istituti di formazione in ambito sanitario e sociale | LISS | 2005-09-01 | 2014-08-01 ([GR 2014-011](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2878/pdf_file)) |
-| [432.010](432.010%20Ordinanza%20relativa%20alla%20legge%20sugli%20istituti%20di%20formazione%20in%20ambito%20sanitario%20e%20sociale%20%28OLISS%29.md) | Ordinanza relativa alla legge sugli istituti di formazione in ambito sanitario e sociale | OLISS | 2004-12-01 | 2014-01-01 ([GR 2013-037](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2824/pdf_file)) |
+| [432.010](432.010%20Ordinanza%20relativa%20alla%20legge%20sugli%20istituti%20di%20formazione%20in%20ambito%20sanitario%20e%20sociale%20%28OLISS%29.md) | Ordinanza relativa alla legge sugli istituti di formazione in ambito sanitario e sociale | OLISS | 2004-12-01 | 2020-09-01 ([GR 2020-039](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36680/pdf_file)) |
