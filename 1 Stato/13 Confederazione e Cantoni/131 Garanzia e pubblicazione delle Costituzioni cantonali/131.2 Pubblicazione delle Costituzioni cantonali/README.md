@@ -15,7 +15,7 @@
 | [131.215](131.215%20Costituzione%20del%20Cantone%20di%20Svitto.md) | Costituzione del Cantone di Svitto, del 24 novembre 2010 |  | 2013-01-01 | 2019-03-22 |
 | [131.216.1](131.216.1%20Costituzione%20del%20Cantone%20di%20Obvaldo.md) | Costituzione del Cantone di Obvaldo, del 19 maggio 1968 |  | 1969-04-27 | 2018-09-17 |
 | [131.216.2](131.216.2%20Costituzione%20del%20Cantone%20di%20Nidvaldo.md) | Costituzione del Cantone di Nidvaldo, del 10 ottobre 1965 |  | 1965-10-10 | 2011-03-02 |
-| [131.217](131.217%20Costituzione%20del%20Cantone%20di%20Glarona.md) | Costituzione del Cantone di Glarona, del 1<sup>o</sup> maggio 1988 |  | 1988-05-01 | 2016-03-03 |
+| [131.217](131.217%20Costituzione%20del%20Cantone%20di%20Glarona.md) | Costituzione del Cantone di Glarona, del 1<sup>o</sup> maggio 1988 |  | 1988-05-01 | 2020-09-17 |
 | [131.218](131.218%20Costituzione%20del%20Cantone%20di%20Zugo.md) | Costituzione del Cantone di Zugo, del 31 gennaio 1894 |  | 1894-07-28 | 2019-03-22 |
 | [131.219](131.219%20Costituzione%20del%20Cantone%20di%20Friburgo.md) | Costituzione del Cantone di Friburgo, del 16 maggio 2004 |  | 2005-01-01 | 2019-03-22 |
 | [131.221](131.221%20Costituzione%20del%20Cantone%20di%20Soletta.md) | Costituzione del Cantone di Soletta, dell'8 giugno 1986 |  | 1988-01-01 | 2016-03-03 |
