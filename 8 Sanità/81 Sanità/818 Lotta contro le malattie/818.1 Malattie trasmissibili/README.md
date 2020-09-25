@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -16,3 +16,4 @@
 | [818.101.26](818.101.26%20Ordinanza%20sui%20provvedimenti%20per%20combattere%20l%27epidemia%20di%20COVID-19%20nella%20situazione%20particolare%E2%80%A6.md) | Ordinanza del 19 giugno 2020 sui provvedimenti per combattere l'epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare) |  | 2020-06-20 | 2020-08-15 ([RU 2020 3547](https://fedlex.data.admin.ch/eli/oc/2020/625)) |
 | [818.101.27](818.101.27%20Ordinanza%20sui%20provvedimenti%20per%20combattere%20il%20coronavirus%20%28COVID-19%29%20nel%20settore%20del%20traffico%E2%80%A6.md) | Ordinanza del 2 luglio 2020 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori) |  | 2020-07-06 | 2020-09-14 ([RU 2020 3699](https://fedlex.data.admin.ch/eli/oc/2020/672)) |
 | [818.101.32](818.101.32%20Ordinanza%20concernente%20i%20laboratori%20di%20microbiologia.md) | Ordinanza del 29 aprile 2015 concernente i laboratori di microbiologia |  | 2016-01-01 | 2016-01-01 ([RU 2015 1497](https://fedlex.data.admin.ch/eli/oc/2015/299)) |
+| [818.102](818.102%20Legge%20federale%20sulle%20basi%20legali%20delle%20ordinanze%20del%20Consiglio%20federale%20volte%20a%20far%E2%80%A6%20%28Legge%20COVID-19%29.md) | Legge federale del 25 settembre 2020 sulle basi legali delle ordinanze del Consiglio federale volte a far fronte all'epidemia di COVID-19 (Legge COVID-19) |  | 2020-09-26 | 2020-09-26 ([RU 2020 3835](https://fedlex.data.admin.ch/eli/oc/2020/711)) |
