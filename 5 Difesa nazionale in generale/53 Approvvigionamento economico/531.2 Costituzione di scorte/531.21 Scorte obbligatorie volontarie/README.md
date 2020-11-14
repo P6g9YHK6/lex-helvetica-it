@@ -14,5 +14,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [531.211.31](531.211.31%20Ordinanza%20del%20DEFR%20concernente%20la%20liberazione%20di%20scorte%20obbligatorie%20di%20antibiotici.md) | Ordinanza del DEFR concernente la liberazione di scorte obbligatorie di antibiotici |  | 2019-11-01 | 2019-11-01 ([RU 2019 3211](https://fedlex.data.admin.ch/eli/oc/2019/588)) |
+| [531.211.31](531.211.31%20Ordinanza%20del%20DEFR%20concernente%20la%20liberazione%20di%20scorte%20obbligatorie%20di%20antiinfettivi.md) | Ordinanza del DEFR del 7 ottobre 2019 concernente la liberazione di scorte obbligatorie di antiinfettivi |  | 2019-11-01 | 2020-11-15 ([RU 2020 4543](https://fedlex.data.admin.ch/eli/oc/2020/800)) |
 | [531.211.36](531.211.36%20Ordinanza%20del%20DEFR%20concernente%20la%20liberazione%20di%20scorte%20obbligatorie%20di%20vaccini%20antirabbici.md) | Ordinanza del DEFR del 3 settembre 2019 concernente la liberazione di scorte obbligatorie di vaccini antirabbici |  | 2019-09-25 | 2019-09-25 ([RU 2019 2913](https://fedlex.data.admin.ch/eli/oc/2019/529)) |
