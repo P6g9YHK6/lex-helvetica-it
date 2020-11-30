@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Atti
 
@@ -12,10 +12,9 @@
 | [916.401](916.401%20Ordinanza%20sulle%20epizoozie%20%28OFE%29.md) | Ordinanza del 27 giugno 1995 sulle epizoozie (OFE) | OFE | 1995-09-01 | 2020-07-28 ([RU 2020 3443](https://fedlex.data.admin.ch/eli/oc/2020/592)) |
 | [916.401.348.2](916.401.348.2%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20la%20diffusione%20della%20febbre%20catarrale%E2%80%A6.md) | Ordinanza dell'USAV del 10 novembre 2017 che istituisce provvedimenti per evitare la diffusione della febbre catarrale ovina |  | 2017-11-11 | 2017-11-11 ([RU 2017 5881](https://fedlex.data.admin.ch/eli/oc/2017/640)) |
 | [916.402](916.402%20Ordinanza%20concernente%20la%20formazione%2C%20il%20perfezionamento%20e%20l%27aggiornamento%20delle%20persone%20impiegate%E2%80%A6.md) | Ordinanza del 16 novembre 2011 concernente la formazione, il perfezionamento e l'aggiornamento delle persone impiegate nel settore veterinario pubblico |  | 2012-01-01 | 2012-06-01 ([RU 2012 2853](https://fedlex.data.admin.ch/eli/oc/2012/333)) |
-| [916.403.2](916.403.2%20Ordinanza%20sul%20sostegno%20al%20Servizio%20sanitario%20apicolo%20%28OSSA%29.md) | Ordinanza del 23 maggio 2012 sul sostegno al Servizio sanitario apicolo (OSSA) | OSSA | 2013-01-01 | 2013-01-01 ([RU 2012 3143](https://fedlex.data.admin.ch/eli/oc/2012/363)) |
+| [916.403](916.403%20Ordinanza%20sul%20sostegno%20ai%20servizi%20di%20sanit%C3%A0%20animale%20%28OSSAn%29.md) | Ordinanza del 7 ottobre 2020 sul sostegno ai servizi di sanità animale | OSSAn | 2020-12-01 | 2020-12-01 ([RU 2020 4547](https://fedlex.data.admin.ch/eli/oc/2020/802)) |
 | [916.404.1](916.404.1%20Ordinanza%20concernente%20la%20banca%20dati%20sul%20traffico%20di%20animali%20%28Ordinanza%20BDTA%29.md) | Ordinanza del 26 ottobre 2011 concernente la banca dati sul traffico di animali (Ordinanza BDTA) |  | 2012-01-01 | 2020-07-01 ([RU 2015 4255](https://fedlex.data.admin.ch/eli/oc/2015/716)) |
 | [916.404.2](916.404.2%20Ordinanza%20sugli%20emolumenti%20per%20il%20traffico%20di%20animali%20%28OEm-BDTA%29.md) | Ordinanza del 28 ottobre 2015 sugli emolumenti per il traffico di animali (OEm-BDTA) | OEm-BDTA | 2016-01-01 | 2020-01-01 ([RU 2018 2091](https://fedlex.data.admin.ch/eli/oc/2018/294)) |
-| [916.405.4](916.405.4%20Ordinanza%20sull%27aiuto%20al%20Servizio%20consultivo%20e%20sanitario%20in%20materia%20di%20allevamento%20di%20piccoli%E2%80%A6%20%28OSSPR%29.md) | Ordinanza del 13 gennaio 1999 sull'aiuto al Servizio consultivo e sanitario in materia di allevamento di piccoli ruminanti (OSSPR) | OSSPR | 1999-02-01 | 2008-01-01 ([RU 2007 4525](https://fedlex.data.admin.ch/eli/oc/2007/637)) |
 | [916.407](916.407%20Ordinanza%20concernente%20l%27assegnazione%20di%20contributi%20ai%20costi%20per%20l%27eliminazione%20dei%20sottoprodotti%E2%80%A6.md) | Ordinanza del 10 novembre 2004 concernente l'assegnazione di contributi ai costi per l'eliminazione dei sottoprodotti di origine animale |  | 2005-01-01 | 2020-01-01 ([RU 2018 2095](https://fedlex.data.admin.ch/eli/oc/2018/295)) |
 | [916.408](916.408%20Ordinanza%20concernente%20i%20sistemi%20d%CA%BCinformazione%20per%20il%20servizio%20veterinario%20pubblico%20%28O-SISVet%29.md) | Ordinanza del 6 giugno 2014 concernente i sistemi d&#700;informazione per il servizio veterinario pubblico (O-SISVet) | O-SISVet | 2014-07-01 | 2020-07-01 ([RU 2020 2521](https://fedlex.data.admin.ch/eli/oc/2020/461)) |
 | [916.441.22](916.441.22%20Ordinanza%20concernente%20i%20sottoprodotti%20di%20origine%20animale%20%28OSOAn%29.md) | Ordinanza del 25 maggio 2011 concernente i sottoprodotti di origine animale (OSOAn) | OSOAn | 2011-07-01 | 2018-06-01 ([RU 2018 2097](https://fedlex.data.admin.ch/eli/oc/2018/296)) |
