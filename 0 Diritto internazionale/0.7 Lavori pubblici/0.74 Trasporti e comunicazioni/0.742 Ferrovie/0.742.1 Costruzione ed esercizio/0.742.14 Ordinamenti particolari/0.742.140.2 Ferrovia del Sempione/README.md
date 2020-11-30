@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -16,3 +16,4 @@
 | [0.742.140.25](0.742.140.25%20Convenzione%20fra%20l%27Amministrazione%20delle%20Ferrovie%20italiane%20dello%20Stato%20e%20l%27Amministrazione%20delle%E2%80%A6%20%281906%29.md) | Convenzione del 19 febbraio 1906 fra l'Amministrazione delle Ferrovie italiane dello Stato e l'Amministrazione delle Strade ferrate federali svizzere per l'esercizio della stazione internazionale di Domodossola e per lo scambio del materiale rotabile |  | 1906-06-01 | 1906-06-01 ([RU 22 224](https://fedlex.data.admin.ch/eli/oc/22/246_232_224)) |
 | [0.742.140.26](0.742.140.26%20Convenzione%20con%20l%27Italia%20che%20regola%20il%20servizio%20di%20polizia%20nella%20stazione%20internazionale%E2%80%A6%20%281906%29.md) | Convenzione del 18 gennaio 1906 fra la Svizzera e l'Italia che regola il servizio di polizia nella stazione internazionale di Domodossola |  | 1906-05-25 | 1906-05-25 ([RU 22 209](https://fedlex.data.admin.ch/eli/oc/22/203_217_209)) |
 | [0.742.140.27](0.742.140.27%20Accordo%20con%20l%27Italia%20concernente%20i%20lavori%20militari%20nella%20galleria%20del%20Sempione%20%281908%29.md) | Accordo del 17 novembre/26 dicembre 1908 con l'Italia concernente i lavori militari nella galleria del Sempione |  | 1908-12-26 | 1908-12-26 ([RU 25 1](https://fedlex.data.admin.ch/eli/oc/25/1_1_1)) |
+| [0.742.140.28](0.742.140.28%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Italiana%20per%20lo%20sviluppo%20delle%20infrastrutture%20della%20rete%E2%80%A6%20%282020%29.md) | Accordo del 3 settembre 2020 tra il Consiglio federale svizzero e il Governo della Repubblica Italiana per lo sviluppo delle infrastrutture della rete ferroviaria di collegamento tra la Svizzera e l'Italia sull'asse del Lötschberg-Sempione |  | 2020-12-01 | 2020-12-01 ([RU 2020 6357](https://fedlex.data.admin.ch/eli/oc/2020/1041)) |
