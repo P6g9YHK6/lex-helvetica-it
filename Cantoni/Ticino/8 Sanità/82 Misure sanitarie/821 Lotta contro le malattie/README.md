@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [821.200](821.200%20Decreto%20legislativo%20concernente%20l%E2%80%99approvazione%20del%20Programma%20cantonale%20di%20vaccinazione%20contro%E2%80%A6%20%28HPV%29.md) | Decreto legislativo concernente l’approvazione del Programma cantonale di vaccinazione contro l’infezione da papilloma virus umano (HPV) |  | 2008-11-01 | 2008-11-01 |
 | [821.355](821.355%20Direttive%20per%20l%E2%80%99uso%20dei%20defibrillatori%20automatici%20da%20parte%20di%20personale%20non%20sanitario.md) | Direttive per l’uso dei defibrillatori automatici da parte di personale non sanitario |  | 2008-04-08 | 2008-04-08 |
 | [821.450](821.450%20Regolamento%20concernente%20il%20progetto%20pilota%20di%20Rete%20sanitaria%20di%20piattaforma%20informatica%E2%80%A6.md) | Regolamento concernente il progetto pilota di Rete sanitaria di piattaforma informatica per la condivisione delle informazioni riguardanti pazienti |  | 2012-09-25 | 2015-04-17 |
+| [821.550](821.550%20Decreto%20esecutivo%20concernente%20il%20sistema%20di%20tracciamento%20del%20COVID-19.md) | Decreto esecutivo concernente il sistema di tracciamento del COVID-19 |  | 2020-12-16 | 2020-12-16 |
