@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -22,7 +22,6 @@
 | [173.300](173.300%20Legge%20sugli%20stipendi%20degli%20impiegati%20dello%20Stato%20e%20dei%20docenti%20%28LStip%29.md) | Legge sugli stipendi degli impiegati dello Stato e dei docenti | LStip | 2005-02-11 | 2020-08-01 |
 | [173.310](173.310%20Regolamento%20concernente%20le%20funzioni%20e%20le%20classificazioni%20dei%20dipendenti%20dello%20Stato.md) | Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato |  | 2006-02-24 | 2020-12-04 |
 | [173.320](173.320%20Decreto%20esecutivo%20sull%E2%80%99indennit%C3%A0%20di%20rincaro%202020.md) | Decreto esecutivo sull’indennità di rincaro 2020 |  | 2006-01-01 | 2020-01-01 |
-| [173.330](173.330%20Regolamento%20della%20commissione%20paritetica%20per%20la%20valutazione%20delle%20funzioni.md) | Regolamento della commissione paritetica per la valutazione delle funzioni |  | 2018-01-01 | 2018-01-01 |
 | [173.450](173.450%20Regolamento%20concernente%20le%20indennit%C3%A0%20ai%20dipendenti%20dello%20Stato.md) | Regolamento concernente le indennità ai dipendenti dello Stato |  | 2006-01-01 | 2019-01-01 |
 | [173.550](173.550%20Regolamento%20sull%E2%80%99assicurazione%20del%20personale%20dello%20Stato%20e%20dei%20docenti%20contro%20gli%20infortuni.md) | Regolamento sull’assicurazione del personale dello Stato e dei docenti contro gli infortuni |  | 1996-01-01 | 1996-01-01 |
 | [173.600](173.600%20Legge%20sull%E2%80%99assegnazione%20e%20sull%E2%80%99uso%20di%20posteggi%20nell%E2%80%99Amministrazione%20cantonale.md) | Legge sull’assegnazione e sull’uso di posteggi nell’Amministrazione cantonale |  | 2006-02-01 | 2014-03-01 |
