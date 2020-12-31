@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [935.400](935.400%20Ordinanza%20sui%20film.md) | Ordinanza sui film |  | 2000-06-01 | 2000-06-01 |
 | [935.500](935.500%20Legge%20sui%20giochi%20in%20denaro%20del%20Cantone%20dei%20Grigioni%20%28LCGD%29.md) | Legge sui giochi in denaro del Cantone dei Grigioni | LCGD | 2021-01-01 | 2021-01-01 ([GR 2020-062](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36749/pdf_file)) |
 | [935.510](935.510%20Ordinanza%20relativa%20alla%20legge%20sui%20giochi%20in%20denaro%20del%20Cantone%20dei%20Grigioni%20%28OCGD%29.md) | Ordinanza relativa alla legge sui giochi in denaro del Cantone dei Grigioni | OCGD | 2021-01-01 | 2021-01-01 ([GR 2020-063](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36752/pdf_file)) |
+| [935.700](935.700%20Adesione%20del%20Cantone%20dei%20Grigioni%20alla%20Convenzione%20sui%20giochi%20in%20denaro%20sul%20piano%20nazionale.md) | Adesione del Cantone dei Grigioni alla Convenzione sui giochi in denaro sul piano nazionale del 20 maggio 2019 |  | 2021-01-01 | 2021-01-01 |
