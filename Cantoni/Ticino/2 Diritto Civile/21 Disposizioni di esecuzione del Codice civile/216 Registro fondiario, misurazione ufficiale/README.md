@@ -15,4 +15,4 @@
 | [216.300](216.300%20Legge%20sulla%20misurazione%20ufficiale%20%28LMU%29.md) | Legge sulla misurazione ufficiale | LMU | 2006-01-10 | 2014-03-01 |
 | [216.310](216.310%20Regolamento%20sulla%20misurazione%20ufficiale%20%28RMU%29.md) | Regolamento sulla misurazione ufficiale | RMU | 1998-06-05 | 2019-04-19 |
 | [216.320](216.320%20Regolamento%20sugli%20emolumenti%20per%20il%20rilascio%20di%20estratti%20ed%20elaborazioni%20della%20misurazione%20ufficiale.md) | Regolamento sugli emolumenti per il rilascio di estratti ed elaborazioni della misurazione ufficiale |  | 2007-03-16 | 2020-10-30 |
-| [216.330](216.330%20Tariffa%20per%20la%20tenuta%20a%20giorno%20della%20misurazione%20ufficiale%20nel%20Cantone%20Ticino.md) | Tariffa per la tenuta a giorno della misurazione ufficiale nel Cantone Ticino |  | 2003-01-01 | 2012-01-01 |
+| [216.330](216.330%20Tariffa%20per%20la%20tenuta%20a%20giorno%20della%20misurazione%20ufficiale%20nel%20Cantone%20Ticino.md) | Tariffa per la tenuta a giorno della misurazione ufficiale nel Cantone Ticino |  | 2003-01-01 | 2021-01-01 |
