@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -19,6 +19,7 @@
 | [784.102.11](784.102.11%20Ordinanza%20dell%27UFCOM%20sull%27utilizzazione%20dello%20spettro%20delle%20radiofrequenze%20%28OUUS%29.md) | Ordinanza dell'UFCOM del 18 novembre 2020 sull'utilizzazione dello spettro delle radiofrequenze (OUUS) | OUUS | 2021-01-01 | 2021-01-01 ([RU 2020 5283](https://fedlex.data.admin.ch/eli/oc/2020/914)) |
 | [784.104](784.104%20Ordinanza%20concernente%20gli%20elementi%20d%27indirizzo%20nel%20settore%20delle%20telecomunicazioni%20%28ORAT%29.md) | Ordinanza del 6 ottobre 1997 concernente gli elementi d'indirizzo nel settore delle telecomunicazioni (ORAT) | ORAT | 1998-01-01 | 2021-01-01 ([RU 2020 6243](https://fedlex.data.admin.ch/eli/oc/2020/1025)) |
 | [784.104.2](784.104.2%20Ordinanza%20sui%20domini%20Internet%20%28ODIn%29.md) | Ordinanza del 5 novembre 2014 sui domini Internet (ODIn) | ODIn | 2015-01-01 | 2021-01-01 ([RU 2020 6251](https://fedlex.data.admin.ch/eli/oc/2020/1026)) |
+| [784.105.11](784.105.11%20Ordinanza%20del%20DATEC%20concernente%20la%20delega%20della%20competenza%20di%20punire%20le%20infrazioni%20alla%20legge%20sulle%E2%80%A6.md) | Ordinanza del DATEC del 18 novembre 2020 concernente la delega della competenza di punire le infrazioni alla legge sulle telecomunicazioni |  | 2021-01-01 | 2021-01-01 ([RU 2020 6261](https://fedlex.data.admin.ch/eli/oc/2020/1027)) |
 | [784.106](784.106%20Ordinanza%20sulle%20tasse%20nel%20settore%20delle%20telecomunicazioni%20%28OTST%29.md) | Ordinanza del 7 dicembre 2007 sulle tasse nel settore delle telecomunicazioni (OTST) | OTST | 2008-01-01 | 2018-01-01 ([RU 2017 6333](https://fedlex.data.admin.ch/eli/oc/2017/700)) |
 | [784.106.12](784.106.12%20Ordinanza%20del%20DATEC%20sulle%20tariffe%20per%20le%20tasse%20amministrative%20nel%20settore%20delle%20telecomunicazioni.md) | Ordinanza del DATEC del 7 dicembre 2007 sulle tariffe per le tasse amministrative nel settore delle telecomunicazioni |  | 2008-01-01 | 2018-01-01 ([RU 2017 6335](https://fedlex.data.admin.ch/eli/oc/2017/701)) |
 | [784.11](784.11%20Legge%20federale%20sull%27organizzazione%20dell%27azienda%20delle%20telecomunicazioni%20della%20Confederazione%20%28Legge%E2%80%A6.md) | Legge federale del 30 aprile 1997 sull'organizzazione dell'azienda delle telecomunicazioni della Confederazione (Legge sull'azienda delle telecomunicazioni, LATC) | LATC | 1998-01-01 | 2021-01-01 ([RU 2020 6159](https://fedlex.data.admin.ch/eli/oc/2020/1019)) |
