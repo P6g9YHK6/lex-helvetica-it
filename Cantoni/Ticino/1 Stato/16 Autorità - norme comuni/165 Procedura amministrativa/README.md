@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [165.100](165.100%20Legge%20sulla%20procedura%20amministrativa%20%28LPAmm%29.md) | Legge sulla procedura amministrativa | LPAmm | 2004-02-13 | 2014-03-01 |
+| [165.100](165.100%20Legge%20sulla%20procedura%20amministrativa%20%28LPAmm%29.md) | Legge sulla procedura amministrativa | LPAmm | 2004-02-13 | 2021-01-01 |
