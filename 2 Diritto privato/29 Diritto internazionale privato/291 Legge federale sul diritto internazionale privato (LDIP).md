@@ -3,34 +3,36 @@ sr: "291"
 title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20200401/it"
-version_date: "2020-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20210101/it"
+version_date: "2021-01-01"
 type: "Legge federale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Legge federale sul diritto internazionale privato 
+# Legge federale sul diritto internazionale privato
 
-## (LDIP)
+(LDIP)
 
-del 18 dicembre 1987 (Stato 1° aprile 2020)
+del 18 dicembre 1987 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-data la competenza della Confederazione in materia di politica estera[^ldip-1], visto l’articolo 64 della Costituzione federale[^ldip-2] (Cost.), visto il messaggio del Consiglio federale del 10 novembre 1982[^ldip-3],[^ldip-4]
+data la competenza della Confederazione in materia di politica estera[^preamble-1], visto l’articolo 64 della Costituzione federale[^preamble-2] (Cost.), visto il messaggio del Consiglio federale del 10 novembre 1982[^preamble-3],[^preamble-4]
 
 decreta:
 
-[^ldip-1]: Questa definizione di competenza trova riscontro nell’art. 54 cpv. 1 della Cost. del 18 apr. 1999 (RS 101). 
-[^ldip-2]: [CS 1 3]. Questa disp. corrisponde all’art. 122 della Cost. del 18 apr. 1999 (RS 101). 
-[^ldip-3]: FF 1983 I 239 
-[^ldip-4]: Nuovo testo giusta l’all. n. 1 della LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 (RU 2003 1370; FF 1999 5092). 
+[^preamble-1]: RU **1988** 1776; FF **1983** I 239 Questa definizione di competenza trova riscontro nell’art. 54 cpv. 1 della Cost. del 18 apr. 1999 (RS **101**).
+[^preamble-2]: [CS **1** 3]. Questa disp. corrisponde all’art. 122 della Cost. del 18 apr. 1999 ([RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)).
+[^preamble-3]: [FF **1983** I 239](https://fedlex.data.admin.ch/eli/fga/1983/1_263_255_239)
+[^preamble-4]: Nuovo testo giusta l’all. n. 1 della LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 ([RU **2003** 1370](https://fedlex.data.admin.ch/eli/oc/2003/231); [FF **1999** 5092](https://fedlex.data.admin.ch/eli/fga/1999/1_6128_5440_5092)).
 
-## Capitolo 1: Disposizioni comuni Sezione 1: Campo di applicazione 
+## Capitolo 1: Disposizioni comuni
 
-### Art. 1 <a id="art-1"></a>
+### Sezione 1: Campo di applicazione
+
+#### Art. 1 <a id="art-1"></a>
 
 <sup>1</sup> La presente legge disciplina nell’ambito internazionale:
 
@@ -42,27 +44,29 @@ decreta:
 
 <sup>2</sup> Sono fatti salvi i trattati internazionali.
 
-## Sezione 2: Competenza
+### Sezione 2: Competenza
 
-### Art. 2 <a id="art-2"></a>
+#### I. In genere
 
-I. In genere Se la presente legge non prevede un foro speciale, sono competenti i tribunali o le autorità svizzeri del domicilio del convenuto.
+##### Art. 2 <a id="art-2"></a>
 
-### II. Foro di necessità
+Se la presente legge non prevede un foro speciale, sono competenti i tribunali o le autorità svizzeri del domicilio del convenuto.
 
-#### Art. 3 <a id="art-3"></a>
+#### II. Foro di necessità
+
+##### Art. 3 <a id="art-3"></a>
 
 Se la presente legge non prevede alcun foro in Svizzera e un procedimento all’estero non è possibile o non può essere ragionevolmente preteso, sono competenti i tribunali o le autorità svizzeri del luogo con cui la fattispecie denota sufficiente connessione.
 
-### III. Convalida del sequestro
+#### III. Convalida del sequestro
 
-#### Art. 4 <a id="art-4"></a>
+##### Art. 4 <a id="art-4"></a>
 
 Se la presente legge non prevede altro foro in Svizzera, l’azione di convalida del sequestro può essere promossa nel luogo svizzero del sequestro.
 
-### IV. Proroga di foro
+#### IV. Proroga di foro
 
-#### Art. 5 <a id="art-5"></a>
+##### Art. 5 <a id="art-5"></a>
 
 <sup>1</sup> Le parti possono pattuire il foro per una controversia esistente o futura in materia di pretese patrimoniali derivanti da un determinato rapporto giuridico. Il patto può essere stipulato per scritto, per telegramma, telex, facsimile o altro mezzo di trasmissione che ne consenta la prova per testo. Salvo diversa stipulazione, il foro prorogato è esclusivo.
 
@@ -73,58 +77,59 @@ Se la presente legge non prevede altro foro in Svizzera, l’azione di convalida
 - a. una parte ha il domicilio, la dimora abituale o una stabile organizzazione nel Cantone del tribunale pattuito o
 - b. giusta la presente legge, all’oggetto litigioso dev’essere applicato il diritto svizzero.
 
-### V. Costituzione in giudizio del convenuto
+#### V. Costituzione in giudizio del convenuto
 
-#### Art. 6 <a id="art-6"></a>
+##### Art. 6 <a id="art-6"></a>
 
 Nelle controversie patrimoniali, l’incondizionata costituzione in giudizio del convenuto comporta competenza del tribunale svizzero adito, sempreché quest’ultimo non possa declinare la propria competenza giusta l’articolo 5 capoverso 3.
 
-### VI. Patto d’arbitrato
+#### VI. Patto d’arbitrato
 
-#### Art. 7 <a id="art-7"></a>
+##### Art. 7 <a id="art-7"></a>
 
 Se le parti hanno pattuito di sottoporre ad arbitrato una controversia compromettibile, il tribunale svizzero adito declina la propria competenza, eccetto che:
 
 - a. il convenuto si sia incondizionatamente costituito in giudizio;
-- b. il tribunale accerti la caducità, l’inefficacia o l’inadempibilità del patto d’arbitrato, ovvero c. il tribunale arbitrale non possa essere costituito per motivi manifestamente imputabili al convenuto nel procedimento arbitrale.
+- b. il tribunale accerti la caducità, l’inefficacia o l’inadempibilità del patto d’arbitrato, ovvero
+- c. il tribunale arbitrale non possa essere costituito per motivi manifestamente imputabili al convenuto nel procedimento arbitrale.
 
-### VII. Domanda riconvenzionale
+#### VII. Domanda riconvenzionale
 
-#### Art. 8 <a id="art-8"></a>
+##### Art. 8 <a id="art-8"></a>
 
 Il tribunale presso cui è pendente la domanda principale giudica anche sulla domanda riconvenzionale se le due sono materialmente connesse.
 
-### VIII. Litisconsorzio e cumulo di azioni
+#### VIII. Litisconsorzio e cumulo di azioni
 
-#### Art. 8a[^art_8a-1] <a id="art-8a"></a>
+##### Art. 8*a*[^art_8a-1] <a id="art-8a"></a>
 
 <sup>1</sup> Se l’azione è diretta contro più litisconsorti che possono essere convenuti in giudizio in Svizzera in virtù della presente legge, il tribunale svizzero competente per un convenuto lo è anche per gli altri.
 
 <sup>2</sup> Se contro un convenuto sono fatte valere più pretese materialmente connesse che possono essere dedotte in giudizio in Svizzera in virtù della presente legge, il tribunale svizzero competente per una di esse lo è anche per le altre.
 
-[^art_8a-1]: Introdotto dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
+[^art_8a-1]: Introdotto dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 ([RU **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1435](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
-### IX. Azione di chiamata in causa
+#### IX. Azione di chiamata in causa
 
-#### Art. 8b[^art_8b-1] <a id="art-8b"></a>
+##### Art. 8*b*[^art_8b-1] <a id="art-8b"></a>
 
 Per l’azione di chiamata in causa è competente il tribunale svizzero del processo principale, sempreché nei confronti del terzo chiamato in causa sussista un foro in Svizzera in virtù della presente legge.
 
-[^art_8b-1]: Introdotto dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
+[^art_8b-1]: Introdotto dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 ([RU **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1435](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
-### X. Azione in via adesiva nel processo penale
+#### X. Azione in via adesiva nel processo penale
 
-#### Art. 8c[^art_8c-1] <a id="art-8c"></a>
+##### Art. 8*c*[^art_8c-1] <a id="art-8c"></a>
 
 Se pretese di diritto civile possono essere fatte valere in via adesiva in un procedimento penale, il tribunale svizzero investito del procedimento penale è competente anche per l’azione civile, sempreché per tale azione sussista un foro in Svizzera in virtù della presente legge.
 
-[^art_8c-1]: Introdotto dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
+[^art_8c-1]: Introdotto dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 ([RU **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1435](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
-### XI. Litispendenza[^xi_litispendenza-1]
+#### XI. Litispendenza[^xi_liti_spendenza-1]
 
-[^xi_litispendenza-1]: Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
+[^xi_liti_spendenza-1]: Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 ([RU **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1435](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
-#### Art. 9 <a id="art-9"></a>
+##### Art. 9 <a id="art-9"></a>
 
 <sup>1</sup> Se un’azione concernente lo stesso oggetto è già pendente all’estero tra le stesse parti, il tribunale svizzero sospende il procedimento laddove sia presumibile che il tribunale estero prenda, entro congruo termine, una decisione riconoscibile in Svizzera.
 
@@ -132,34 +137,34 @@ Se pretese di diritto civile possono essere fatte valere in via adesiva in un pr
 
 <sup>3</sup> Il tribunale svizzero stralcia la causa dal ruolo appena gli sia presentata una decisione straniera riconoscibile in Svizzera.
 
-### XII. Provvedimenti cautelari[^xii_provvedimenti_cautelari-1]
+#### XII. Provvedimenti cautelari[^xii_provvedimenti_cautelari-1]
 
-[^xii_provvedimenti_cautelari-1]: Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
+[^xii_provvedimenti_cautelari-1]: Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 ([RU **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1435](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
-#### Art. 10[^art_10-1] <a id="art-10"></a>
+##### Art. 10[^art_10-1] <a id="art-10"></a>
 
 Sono competenti a prendere provvedimenti cautelari:
 
 - a. i tribunali e le autorità svizzeri competenti nel merito; oppure
 - b. i tribunali e le autorità svizzeri del luogo in cui dev’essere eseguito il provvedimento.
 
-[^art_10-1]: Nuovo testo giusta l’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_10-1]: Nuovo testo giusta l’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
-### XIII. Assistenza giudiziaria
+#### XIII. Assistenza giudiziaria
 
-#### 1. Mediazione per l’assistenza giudiziaria[^1_mediazione_per_l_assistenza_giudiziari-1]
+##### 1. Mediazione per l’assistenza giudiziaria[^1_mediazione_per_l_assistenza_giudiziari-1]
 
-[^1_mediazione_per_l_assistenza_giudiziari-1]: Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
+[^1_mediazione_per_l_assistenza_giudiziari-1]: Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 ([RU **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1435](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
-##### Art. 11[^art_11-1] <a id="art-11"></a>
+###### Art. 11[^art_11-1] <a id="art-11"></a>
 
 L’assistenza giudiziaria da e verso la Svizzera avviene per il tramite dell’Ufficio federale di giustizia.
 
-[^art_11-1]: Nuovo testo giusta l’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_11-1]: Nuovo testo giusta l’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
-#### 2. Diritto applicabile
+##### 2. Diritto applicabile
 
-##### Art. 11a[^art_11a-1] <a id="art-11a"></a>
+###### Art. 11*a*[^art_11a-1] <a id="art-11a"></a>
 
 <sup>1</sup> Gli atti d’assistenza giudiziaria che devono essere compiuti in Svizzera sono eseguiti giusta il diritto svizzero.
 
@@ -169,87 +174,87 @@ L’assistenza giudiziaria da e verso la Svizzera avviene per il tramite dell’
 
 <sup>4</sup> Alle rogatorie di notifica o di assunzioni di prove in Svizzera e dalla Svizzera è applicabile la Convenzione dell’Aia del 1° marzo 1954[^art_11a-2] relativa alla procedura civile.
 
-[^art_11a-1]: Introdotto dall’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
-[^art_11a-2]: RS 0.274.12 
+[^art_11a-1]: Introdotto dall’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_11a-2]: [RS **0.274.12**](https://fedlex.data.admin.ch/eli/cc/1957/467_467_485)
 
-#### 3. Anticipazione delle spese e cauzione per le spese ripetibili
+##### 3. Anticipazione delle spese e cauzione per le spese ripetibili
 
-##### Art. 11b[^art_11b-1] <a id="art-11b"></a>
+###### Art. 11*b*[^art_11b-1] <a id="art-11b"></a>
 
 L’anticipazione delle spese e la cauzione per le spese ripetibili sono regolate dal Codice di procedura civile del 19 dicembre 2008[^art_11b-2] (CPC).
 
-[^art_11b-1]: Introdotto dall’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
-[^art_11b-2]: RS 272 
+[^art_11b-1]: Introdotto dall’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_11b-2]: [RS **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
 
-#### 4. Gratuito patrocinio
+##### 4. Gratuito patrocinio
 
-##### Art. 11c[^art_11c-1] <a id="art-11c"></a>
+###### Art. 11*c*[^art_11c-1] <a id="art-11c"></a>
 
 Alle persone con domicilio all’estero è concesso il gratuito patrocinio alle stesse condizioni delle persone domiciliate in Svizzera.
 
-[^art_11c-1]: Introdotto dall’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_11c-1]: Introdotto dall’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
-##### Art. 12[^art_12-1] <a id="art-12"></a>
+###### Art. 12[^art_12-1] <a id="art-12"></a>
 
-[^art_12-1]: Abrogato dall’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_12-1]: Abrogato dall’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
-## Sezione 3: Diritto applicabile
+### Sezione 3: Diritto applicabile
 
-### I. Estensione del rinvio
+#### I. Estensione del rinvio
 
-#### Art. 13 <a id="art-13"></a>
+##### Art. 13 <a id="art-13"></a>
 
 Laddove la presente legge richiami un diritto straniero, il rinvio si riferisce a tutte le disposizioni che, giusta tale diritto, si applicano alla fattispecie. Il carattere di diritto pubblico attribuito a una disposizione del diritto straniero non ne inficia l’applicabilità.
 
-### II. Rinvio di ritorno e rinvio altrove
+#### II. Rinvio di ritorno e rinvio altrove
 
-#### Art. 14 <a id="art-14"></a>
+##### Art. 14 <a id="art-14"></a>
 
 <sup>1</sup> Se il diritto applicabile richiama a sua volta il diritto svizzero o un altro diritto straniero, il rinvio dev’essere osservato qualora la presente legge lo preveda.
 
 <sup>2</sup> In questioni di statuto personale o familiare, il rinvio di ritorno al diritto svizzero dev’essere osservato.
 
-### III. Clausola d’eccezione
+#### III. Clausola d’eccezione
 
-#### Art. 15 <a id="art-15"></a>
+##### Art. 15 <a id="art-15"></a>
 
 <sup>1</sup> Il diritto richiamato dalla presente legge è, per eccezione, inapplicabile qualora dall’insieme delle circostanze risulti manifesto che la fattispecie gli è esiguamente connessa, ma più strettamente connessa con un altro.
 
 <sup>2</sup> La presente disposizione non si applica nel caso in cui il diritto applicabile sia stato scelto dalle parti.
 
-### IV. Accertamento del diritto straniero
+#### IV. Accertamento del diritto straniero
 
-#### Art. 16 <a id="art-16"></a>
+##### Art. 16 <a id="art-16"></a>
 
 <sup>1</sup> Il contenuto del diritto straniero applicabile è accertato d’ufficio. A tal fine può essere chiesta la collaborazione delle parti. In caso di pretese patrimoniali, la prova può essere accollata alle parti.
 
 <sup>2</sup> Se il contenuto del diritto straniero applicabile non può essere accertato, si applica il diritto svizzero.
 
-### V. Clausola di riserva
+#### V. Clausola di riserva
 
-#### Art. 17 <a id="art-17"></a>
+##### Art. 17 <a id="art-17"></a>
 
 L’applicazione di disposizioni del diritto straniero è esclusa se dovesse condurre a un esito incompatibile con l’ordine pubblico svizzero.
 
-### VI. Norme svizzere d’applicazione necessaria
+#### VI. Norme svizzere d’applicazione necessaria
 
-#### Art. 18 <a id="art-18"></a>
+##### Art. 18 <a id="art-18"></a>
 
 Sono fatte salve le disposizioni del diritto svizzero che, dato il loro scopo particolare, devono essere imperativamente applicate indipendentemente dal diritto richiamato dalla presente legge.
 
-### VII. Considerazione di norme straniere d’applicazione necessaria
+#### VII. Considerazione di norme straniere d’applicazione necessaria
 
-#### Art. 19 <a id="art-19"></a>
+##### Art. 19 <a id="art-19"></a>
 
 <sup>1</sup> Può essere tenuto conto di una norma di applicazione necessaria di un diritto diverso da quello richiamato dalla presente legge qualora, secondo la concezione giuridica svizzera, interessi degni di protezione e manifestamente preponderanti di una parte lo richiedano e la fattispecie sia strettamente connessa con tale diritto.
 
 <sup>2</sup> Per stabilire se si debba tener conto di tale norma, se ne esaminerà lo scopo e le conseguenze per una decisione equanime secondo la concezione giuridica svizzera.
 
-## Sezione 4: Domicilio, sede e cittadinanza
+### Sezione 4: Domicilio, sede e cittadinanza
 
-### I. Domicilio, dimora abituale e stabile organizzazione delle persone fisiche
+#### I. Domicilio, dimora abituale e stabile organizzazione delle persone fisiche
 
-#### Art. 20 <a id="art-20"></a>
+##### Art. 20 <a id="art-20"></a>
 
 <sup>1</sup> Giusta la presente legge, la persona fisica ha:
 
@@ -259,13 +264,13 @@ Sono fatte salve le disposizioni del diritto svizzero che, dato il loro scopo pa
 
 <sup>2</sup> Nessuno può avere contemporaneamente il suo domicilio in più luoghi. In mancanza di domicilio, fa stato la dimora abituale. Le disposizioni del Codice civile svizzero[^art_20-1] concernenti il domicilio e la dimora non sono applicabili.
 
-[^art_20-1]: RS 210 
+[^art_20-1]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
-### II. Sede e stabile organizzazione delle società e dei trust
+#### II. Sede e stabile organizzazione delle società e dei trust
 
-#### Art. 21[^art_21-1] <a id="art-21"></a>
+##### Art. 21[^art_21-1] <a id="art-21"></a>
 
-<sup>1</sup> Per le società e per i trust ai sensi dell’articolo 149a la sede vale domicilio.
+<sup>1</sup> Per le società e per i trust ai sensi dell’articolo 149*a* la sede vale domicilio.
 
 <sup>2</sup> È considerato sede di una società il luogo designato nello statuto o nel contratto di società. Se manca una tale designazione, è considerato sede il luogo in cui la società è amministrata effettivamente.
 
@@ -273,17 +278,17 @@ Sono fatte salve le disposizioni del diritto svizzero che, dato il loro scopo pa
 
 <sup>4</sup> La stabile organizzazione di una società o di un trust si trova nello Stato dove la società o il trust ha la sede o in uno degli Stati dove vi è una sua succursale.
 
-[^art_21-1]: Nuovo testo giusta l’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore dal 1° lug. 2007 (RU 2007 2849; FF 2006 517). 
+[^art_21-1]: Nuovo testo giusta l’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust edal loro riconoscimento, in vigore dal 1° lug. 2007 ([RU **2007** 2849](https://fedlex.data.admin.ch/eli/oc/2007/374); [FF **2006** 517](https://fedlex.data.admin.ch/eli/fga/2006/54)).
 
-### III. Cittadinanza
+#### III. Cittadinanza
 
-#### Art. 22 <a id="art-22"></a>
+##### Art. 22 <a id="art-22"></a>
 
 La cittadinanza di una persona rispetto a uno Stato è determinata secondo il diritto del medesimo.
 
-### IV. Pluricittadinanza
+#### IV. Pluricittadinanza
 
-#### Art. 23 <a id="art-23"></a>
+##### Art. 23 <a id="art-23"></a>
 
 <sup>1</sup> Se una persona, oltre alla cittadinanza svizzera, ha una o più cittadinanze straniere, solo la cittadinanza svizzera è determinante per stabilire la competenza del foro di origine.
 
@@ -291,9 +296,9 @@ La cittadinanza di una persona rispetto a uno Stato è determinata secondo il di
 
 <sup>3</sup> Se la cittadinanza di una persona è il presupposto per il riconoscimento di una decisione straniera in Svizzera, per il pluricittadino è sufficiente tener conto di una delle sue cittadinanze.
 
-### V. Apolidi e rifugiati
+#### V. Apolidi e rifugiati
 
-#### Art. 24 <a id="art-24"></a>
+##### Art. 24 <a id="art-24"></a>
 
 <sup>1</sup> Una persona è considerata apolide se tale qualità le spetta in virtù della convenzione di Nuova York del 28 settembre 1954[^art_24-1] sullo statuto degli apolidi o le cui relazioni con lo Stato di origine sono a tal punto allentate da poter essere equiparate all’apolidia.
 
@@ -301,16 +306,16 @@ La cittadinanza di una persona rispetto a uno Stato è determinata secondo il di
 
 <sup>3</sup> Laddove la presente legge parla di cittadinanza, per gli apolidi e i rifugiati fa stato il domicilio.
 
-[^art_24-1]: RS 0.142.40 
-[^art_24-2]: [RU 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 cpv. 1, 1994 1634 n. I 8.1 2876, 1995 146 n. II 1 4356, 1997 2372 2394, 1998 1582. RU 1999 2262 art. 120 lett. a]. Vedi ora la L del 26 giu. 1998 (RS 142.31). 
+[^art_24-1]: [RS **0.142.40**](https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150)
+[^art_24-2]: [[RU **1980** 1718](https://fedlex.data.admin.ch/eli/oc/1980/1718_1718_1718), [**1986** 2062](https://fedlex.data.admin.ch/eli/oc/1986/2062_2062_2062), [**1987** 1674](https://fedlex.data.admin.ch/eli/oc/1987/1674_1674_1674), [**1990** 938](https://fedlex.data.admin.ch/eli/oc/1990/938_938_938)[1587](https://fedlex.data.admin.ch/eli/oc/1990/1587_1587_1587)art. 3 cpv. 1, [**1994** 1634](https://fedlex.data.admin.ch/eli/oc/1994/1634_1634_1634)n. I 8.1 [2876](https://fedlex.data.admin.ch/eli/oc/1994/2876_2876_2876), [**1995** 146](https://fedlex.data.admin.ch/eli/oc/1995/146_146_146)n. II 1 [4356](https://fedlex.data.admin.ch/eli/oc/1995/4356_4356_4356), [**1997** 2372](https://fedlex.data.admin.ch/eli/oc/1997/2372_2372_2372)[2394](https://fedlex.data.admin.ch/eli/oc/1997/2394_2394_2394), [**1998** 1582](https://fedlex.data.admin.ch/eli/oc/1998/1582_1582_1582). [RU **1999** 2262](https://fedlex.data.admin.ch/eli/oc/1999/358)art. 120 lett. a]. Vedi ora la L del 26 giu. 1998 ([RS **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)).
 
-## Sezione 5: Riconoscimento e esecuzione di decisioni straniere 
+### Sezione 5: Riconoscimento e esecuzione di decisioni straniere
 
-### I. Riconoscimento
+#### I. Riconoscimento
 
-#### 1. Principio
+##### 1. Principio
 
-##### Art. 25 <a id="art-25"></a>
+###### Art. 25 <a id="art-25"></a>
 
 Una decisione straniera è riconosciuta in Svizzera se:
 
@@ -318,9 +323,9 @@ Una decisione straniera è riconosciuta in Svizzera se:
 - b. non può più essere impugnata con un rimedio giuridico ordinario o è definitiva e
 - c. non sussiste alcun motivo di rifiuto giusta l’articolo 27.
 
-#### 2. Competenza dell’autorità estera
+##### 2. Competenza dell’autorità estera
 
-##### Art. 26 <a id="art-26"></a>
+###### Art. 26 <a id="art-26"></a>
 
 È data la competenza dell’autorità estera se:
 
@@ -329,28 +334,29 @@ Una decisione straniera è riconosciuta in Svizzera se:
 - c. in caso di controversie patrimoniali, il convenuto si è costituito incondizionatamente in giudizio;
 - d. in caso di domanda riconvenzionale, l’autorità che ha pronunciato la decisione era competente a giudicare la domanda principale e le due domande sono materialmente connesse.
 
-#### 3. Motivi di rifiuto
+##### 3. Motivi di rifiuto
 
-##### Art. 27 <a id="art-27"></a>
+###### Art. 27 <a id="art-27"></a>
 
 <sup>1</sup> Non è riconosciuta in Svizzera la decisione straniera il cui riconoscimento sia manifestamente incompatibile con l’ordine pubblico svizzero.
 
-<sup>2</sup> La decisione straniera non è inoltre riconosciuta qualora una parte provi che: a. non è stata citata regolarmente, né secondo il diritto del suo domicilio né secondo il diritto della sua dimora abituale, eccetto che si sia incondizionatamente costituita in giudizio;
+<sup>2</sup> La decisione straniera non è inoltre riconosciuta qualora una parte provi che:
 
+- a. non è stata citata regolarmente, né secondo il diritto del suo domicilio né secondo il diritto della sua dimora abituale, eccetto che si sia incondizionatamente costituita in giudizio;
 - b. la decisione è stata presa in violazione di principi fondamentali del diritto procedurale svizzero, segnatamente in dispregio del proprio diritto d’essere sentita;
 - c. una causa tra le stesse parti e sullo stesso oggetto è già stata introdotta o decisa in Svizzera, ovvero precedentemente decisa in uno Stato terzo, sempreché per tale decisione siano adempiti i presupposti del riconoscimento.
 
 <sup>3</sup> Per altro, la decisione straniera non può essere riesaminata nel merito.
 
-### II. Esecuzione
+#### II. Esecuzione
 
-#### Art. 28 <a id="art-28"></a>
+##### Art. 28 <a id="art-28"></a>
 
 La decisione riconosciuta secondo gli articoli 25 a 27 è dichiarata esecutiva ad istanza della parte interessata.
 
-### III. Procedura
+#### III. Procedura
 
-#### Art. 29 <a id="art-29"></a>
+##### Art. 29 <a id="art-29"></a>
 
 <sup>1</sup> L’istanza di riconoscimento o di esecuzione dev’essere proposta all’autorità competente del Cantone in cui è fatta valere la decisione straniera. All’istanza vanno allegati:
 
@@ -362,21 +368,21 @@ La decisione riconosciuta secondo gli articoli 25 a 27 è dichiarata esecutiva a
 
 <sup>3</sup> Se una decisione è fatta valere in via pregiudiziale, l’autorità adita può procedere essa stessa al giudizio di delibazione.
 
-### IV. Transazione giudiziale
+#### IV. Transazione giudiziale
 
-#### Art. 30 <a id="art-30"></a>
+##### Art. 30 <a id="art-30"></a>
 
 Gli articoli 25 a 29 si applicano anche alla transazione giudiziale che, nello Stato in cui fu stipulata, sia equiparata a una decisione giudiziaria.
 
-### V. Giurisdizione volontaria
+#### V. Giurisdizione volontaria
 
-#### Art. 31 <a id="art-31"></a>
+##### Art. 31 <a id="art-31"></a>
 
 Gli articoli 25 a 29 si applicano per analogia al riconoscimento e all’esecuzione di decisioni o documenti della giurisdizione volontaria.
 
-### VI. Iscrizione nei registri dello stato civile
+#### VI. Iscrizione nei registri dello stato civile
 
-#### Art. 32 <a id="art-32"></a>
+##### Art. 32 <a id="art-32"></a>
 
 <sup>1</sup> La decisione o il documento stranieri concernenti lo stato civile sono iscritti nei registri dello stato civile se così dispone l’autorità cantonale di vigilanza.
 
@@ -468,11 +474,13 @@ Il nome è iscritto nei registri dello stato civile giusta i principi svizzeri s
 
 La dichiarazione estera di scomparsa o di morte è riconosciuta in Svizzera se pronunciata nello Stato dell’ultimo domicilio noto o nello Stato di origine dello scomparso.
 
-## Capitolo 3: Diritto matrimoniale Sezione 1: Celebrazione del matrimonio 
+## Capitolo 3: Diritto matrimoniale
 
-### I. Competenza
+### Sezione 1: Celebrazione del matrimonio
 
-#### Art. 43 <a id="art-43"></a>
+#### I. Competenza
+
+##### Art. 43 <a id="art-43"></a>
 
 <sup>1</sup> Le autorità svizzere sono competenti a celebrare il matrimonio se uno degli sposi è domiciliato in Svizzera o ne ha la cittadinanza.
 
@@ -480,17 +488,17 @@ La dichiarazione estera di scomparsa o di morte è riconosciuta in Svizzera se p
 
 <sup>3</sup> L’autorizzazione non può essere rifiutata per il solo motivo che un divorzio pronunciato o riconosciuto in Svizzera non sarebbe riconosciuto all’estero.
 
-### II. Diritto applicabile
+#### II. Diritto applicabile
 
-#### Art. 44[^art_44-1] <a id="art-44"></a>
+##### Art. 44[^art_44-1] <a id="art-44"></a>
 
 La celebrazione del matrimonio in Svizzera è regolata dal diritto svizzero.
 
-[^art_44-1]: Nuovo testo giusta il n. I 5 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987). 
+[^art_44-1]: Nuovo testo giusta il n. I 5 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 ([RU **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 1987](https://fedlex.data.admin.ch/eli/fga/2011/292)).
 
-### III. Matrimonio celebrato all’estero
+#### III. Matrimonio celebrato all’estero
 
-#### Art. 45 <a id="art-45"></a>
+##### Art. 45 <a id="art-45"></a>
 
 <sup>1</sup> Il matrimonio celebrato validamente all’estero è riconosciuto in Svizzera.
 
@@ -498,12 +506,12 @@ La celebrazione del matrimonio in Svizzera è regolata dal diritto svizzero.
 
 <sup>3</sup> Il matrimonio celebrato validamente all’estero tra persone dello stesso sesso è riconosciuto in Svizzera quale unione domestica registrata.[^art_45-2]
 
-[^art_45-1]: Nuovo testo giusta l’all. n. 3 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1). 
-[^art_45-2]: Introdotto dall’all. n. 17 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165). 
+[^art_45-1]: Nuovo testo giusta l’all. n. 3 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 ([RU **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
+[^art_45-2]: Introdotto dall’all. n. 17 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 ([RU **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1165](https://fedlex.data.admin.ch/eli/fga/2003/194)).
 
-### IV. Nullità del matrimonio
+#### IV. Nullità del matrimonio
 
-#### Art. 45a[^art_45a-1] <a id="art-45a"></a>
+##### Art. 45*a*[^art_45a-1] <a id="art-45a"></a>
 
 <sup>1</sup> Per le azioni di nullità del matrimonio sono competenti i tribunali svizzeri del domicilio di uno dei coniugi o, se non è dato un domicilio in Svizzera, quelli del luogo di celebrazione del matrimonio o del luogo d’origine di uno dei coniugi.
 
@@ -513,29 +521,29 @@ La celebrazione del matrimonio in Svizzera è regolata dal diritto svizzero.
 
 <sup>4</sup> Le decisioni straniere che constatano la nullità di un matrimonio sono riconosciute in Svizzera se sono state pronunciate nello Stato in cui è stato celebrato il matrimonio. L’articolo 65 si applica per analogia se l’azione è stata promossa da uno dei coniugi.
 
-[^art_45a-1]: Introdotto dal n. II 2 della LF del 7 ott. 1994 (RU 1995 1126; FF 1993 I 921). Nuovo testo giusta il n. I 5 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987). 
+[^art_45a-1]: Introdotto dal n. II 2 della LF del 7 ott. 1994 ([RU **1995** 1126](https://fedlex.data.admin.ch/eli/oc/1995/1126_1126_1126); [FF **1993** I 921](https://fedlex.data.admin.ch/eli/fga/1993/1_1169_1093_921)). Nuovo testo giusta il n. I 5 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 ([RU **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 1987](https://fedlex.data.admin.ch/eli/fga/2011/292)).
 
-## Sezione 2: Effetti del matrimonio in generale
+### Sezione 2: Effetti del matrimonio in generale
 
-### I. Competenza
+#### I. Competenza
 
-#### 1. Principio
+##### 1. Principio
 
-##### Art. 46 <a id="art-46"></a>
+###### Art. 46 <a id="art-46"></a>
 
 Per le azioni o i provvedimenti concernenti i diritti e i doveri coniugali sono competenti i tribunali o le autorità svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale di uno dei coniugi.
 
-#### 2. Foro di origine
+##### 2. Foro di origine
 
-##### Art. 47 <a id="art-47"></a>
+###### Art. 47 <a id="art-47"></a>
 
 Se i coniugi non hanno né domicilio né dimora abituale in Svizzera ed uno di loro è cittadino svizzero, per le azioni o i provvedimenti concernenti i diritti e i doveri coniugali sono competenti i tribunali o le autorità del luogo di origine, sempreché sia impossibile proporre l’azione o l’istanza nel luogo di domicilio o di dimora abituale di uno dei coniugi o non lo si possa ragionevolmente pretendere.
 
-### II. Diritto applicabile
+#### II. Diritto applicabile
 
-#### 1. Principio
+##### 1. Principio
 
-##### Art. 48 <a id="art-48"></a>
+###### Art. 48 <a id="art-48"></a>
 
 <sup>1</sup> I diritti e i doveri coniugali sono regolati dal diritto dello Stato di domicilio dei coniugi.
 
@@ -543,25 +551,25 @@ Se i coniugi non hanno né domicilio né dimora abituale in Svizzera ed uno di l
 
 <sup>3</sup> Se competenti giusta l’articolo 47, i tribunali o le autorità svizzeri del luogo di origine applicano il diritto svizzero.
 
-#### 2. Obbligo di mantenimento
+##### 2. Obbligo di mantenimento
 
-##### Art. 49 <a id="art-49"></a>
+###### Art. 49 <a id="art-49"></a>
 
 L’obbligo di mantenimento tra i coniugi è regolato dalla convenzione dell’Aia del 2 ottobre 1973[^art_49-1] sulla legge applicabile alle obbligazioni alimentari.
 
-[^art_49-1]: RS 0.211.213.01 
+[^art_49-1]: [RS **0.211.213.01**](https://fedlex.data.admin.ch/eli/cc/1977/1620_1620_1620)
 
-### III. Decisioni o provvedimenti stranieri
+#### III. Decisioni o provvedimenti stranieri
 
-#### Art. 50 <a id="art-50"></a>
+##### Art. 50 <a id="art-50"></a>
 
 Le decisioni o i provvedimenti stranieri concernenti i diritti e i doveri coniugali sono riconosciuti in Svizzera se pronunciati nello Stato di domicilio o di dimora abituale di uno dei coniugi.
 
-## Sezione 3: Regime dei beni fra i coniugi
+### Sezione 3: Regime dei beni fra i coniugi
 
-### I. Competenza
+#### I. Competenza
 
-#### Art. 51 <a id="art-51"></a>
+##### Art. 51 <a id="art-51"></a>
 
 Per le azioni o i provvedimenti concernenti i rapporti patrimoniali tra i coniugi sono competenti:
 
@@ -569,11 +577,11 @@ Per le azioni o i provvedimenti concernenti i rapporti patrimoniali tra i coniug
 - b. per la liquidazione del regime dei beni in caso di scioglimento giudiziale del matrimonio o di separazione, i tribunali svizzeri competenti in merito (art. 59, 60, 63 e 64);
 - c. negli altri casi, i tribunali o le autorità svizzeri competenti per le azioni o per i provvedimenti concernenti gli effetti del matrimonio (art. 46 e 47).
 
-### II. Diritto applicabile
+#### II. Diritto applicabile
 
-#### 1. Scelta del diritto applicabile
+##### 1. Scelta del diritto applicabile
 
-##### a. Principio
+###### a. Principio
 
 ###### Art. 52 <a id="art-52"></a>
 
@@ -581,7 +589,7 @@ Per le azioni o i provvedimenti concernenti i rapporti patrimoniali tra i coniug
 
 <sup>2</sup> I coniugi possono scegliere il diritto dello Stato in cui sono ambedue domiciliati, o lo saranno dopo la celebrazione del matrimonio, o il diritto di uno dei loro Stati di origine. L’articolo 23 capoverso 2 è inapplicabile.
 
-##### b. Modalità
+###### b. Modalità
 
 ###### Art. 53 <a id="art-53"></a>
 
@@ -591,9 +599,9 @@ Per le azioni o i provvedimenti concernenti i rapporti patrimoniali tra i coniug
 
 <sup>3</sup> Il diritto scelto rimane applicabile fintanto che i coniugi non ne scelgano un altro o non revochino la scelta medesima.
 
-#### 2. Omessa scelta del diritto applicabile
+##### 2. Omessa scelta del diritto applicabile
 
-##### a. Principio
+###### a. Principio
 
 ###### Art. 54 <a id="art-54"></a>
 
@@ -606,7 +614,7 @@ Per le azioni o i provvedimenti concernenti i rapporti patrimoniali tra i coniug
 
 <sup>3</sup> Se i coniugi non sono mai stati simultaneamente domiciliati nello stesso Stato né hanno cittadinanza comune, si applica il regime della separazione dei beni giusta il diritto svizzero.
 
-##### b. Mutabilità e retroattività in caso di cambiamento di domicilio
+###### b. Mutabilità e retroattività in caso di cambiamento di domicilio
 
 ###### Art. 55 <a id="art-55"></a>
 
@@ -614,23 +622,23 @@ Per le azioni o i provvedimenti concernenti i rapporti patrimoniali tra i coniug
 
 <sup>2</sup> Il cambiamento di domicilio non influisce sul diritto applicabile qualora le parti abbiano pattuito per scritto l’ulteriore vigenza del diritto precedente o siano legate da una convenzione matrimoniale.
 
-#### 3. Forma della convenzione matrimoniale
+##### 3. Forma della convenzione matrimoniale
 
-##### Art. 56 <a id="art-56"></a>
+###### Art. 56 <a id="art-56"></a>
 
 La convenzione matrimoniale è formalmente valida se conforme al diritto applicabile per materia o al diritto del luogo di stipulazione.
 
-#### 4. Rapporti giuridici con i terzi
+##### 4. Rapporti giuridici con i terzi
 
-##### Art. 57 <a id="art-57"></a>
+###### Art. 57 <a id="art-57"></a>
 
 <sup>1</sup> Gli effetti del regime dei beni sul rapporto giuridico tra un coniuge e un terzo sono regolati dal diritto dello Stato in cui questo coniuge era domiciliato al momento della nascita del rapporto giuridico.
 
 <sup>2</sup> Se, in tale momento, il terzo era o doveva essere a conoscenza del diritto regolatore dei rapporti patrimoniali tra i coniugi, si applica quest’ultimo diritto.
 
-### III. Decisioni straniere
+#### III. Decisioni straniere
 
-#### Art. 58 <a id="art-58"></a>
+##### Art. 58 <a id="art-58"></a>
 
 <sup>1</sup> Le decisioni straniere concernenti i rapporti patrimoniali tra i coniugi sono riconosciute in Svizzera se:
 
@@ -641,36 +649,36 @@ La convenzione matrimoniale è formalmente valida se conforme al diritto applica
 
 <sup>2</sup> Per le decisioni in materia di rapporti patrimoniali pronunciate in connessione con provvedimenti a tutela dell’unione coniugale od in seguito a morte, dichiarazione di nullità del matrimonio, divorzio o separazione, il riconoscimento è retto dalle disposizioni della presente legge concernenti gli effetti del matrimonio in generale, il divorzio o le successioni (art. 50, 65 e 96).
 
-## Sezione 4: Divorzio e separazione
+### Sezione 4: Divorzio e separazione
 
-### I. Competenza
+#### I. Competenza
 
-#### 1. Principio
+##### 1. Principio
 
-##### Art. 59 <a id="art-59"></a>
+###### Art. 59 <a id="art-59"></a>
 
 Per le azioni di divorzio o separazione sono competenti:
 
 - a. i tribunali svizzeri del domicilio del convenuto;
 - b. i tribunali svizzeri del domicilio dell’attore se questi dimora in Svizzera da almeno un anno od è cittadino svizzero.
 
-#### 2. Foro di origine
+##### 2. Foro di origine
 
-##### Art. 60 <a id="art-60"></a>
+###### Art. 60 <a id="art-60"></a>
 
 Se i coniugi non sono domiciliati in Svizzera ed uno di loro è cittadino svizzero, per le azioni di divorzio o separazione sono competenti i tribunali del luogo di origine sempreché sia impossibile proporre l’azione nel domicilio di uno dei coniugi o non lo si possa ragionevolmente pretendere.
 
-### II. Diritto applicabile
+#### II. Diritto applicabile
 
-#### Art. 61[^art_61-1] <a id="art-61"></a>
+##### Art. 61[^art_61-1] <a id="art-61"></a>
 
-Divorzio e separazione sono regolati dal diritto svizzero<sup>.</sup>
+Divorzio e separazione sono regolati dal diritto svizzero<sup> .</sup>
 
-[^art_61-1]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_61-1]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
-### III. Provvedimenti cautelari
+#### III. Provvedimenti cautelari
 
-#### Art. 62 <a id="art-62"></a>
+##### Art. 62 <a id="art-62"></a>
 
 <sup>1</sup> Il tribunale svizzero presso cui è pendente un’azione di divorzio o di separazione può prendere provvedimenti cautelari sempreché la sua incompetenza a giudicare l’azione non sia manifesta o non sia stata accertata con decisione cresciuta in giudicato.
 
@@ -678,9 +686,9 @@ Divorzio e separazione sono regolati dal diritto svizzero<sup>.</sup>
 
 <sup>3</sup> Sono fatte salve le disposizioni della presente legge concernenti l’obbligo di mantenimento dei coniugi (art. 49), gli effetti della filiazione (art. 82 e 83) e la protezione dei minori (art. 85).
 
-### IV. Effetti accessori
+#### IV. Effetti accessori
 
-#### Art. 63 <a id="art-63"></a>
+##### Art. 63 <a id="art-63"></a>
 
 <sup>1</sup> I tribunali svizzeri competenti per le azioni di divorzio o separazione sono competenti anche a regolare gli effetti accessori. Sono fatte salve le disposizioni della presente legge concernenti la protezione dei minori (art. 85).[^art_63-1]
 
@@ -688,13 +696,13 @@ Divorzio e separazione sono regolati dal diritto svizzero<sup>.</sup>
 
 <sup>2</sup> Gli effetti accessori del divorzio o della separazione sono regolati dal diritto svizzero.[^art_63-3] Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 37 a 40), l’obbligo di mantenimento dei coniugi (art. 49), il regime dei beni (art. 52 a 57), gli effetti della filiazione (art. 82 e 83) e la protezione dei minori (art. 85).
 
-[^art_63-1]: Nuovo testo giusta l’all. n. 3 della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025). 
-[^art_63-2]: Introdotto dall’all. n. 3 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
-[^art_63-3]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_63-1]: Nuovo testo giusta l’all. n. 3 della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 ([RU **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8025](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
+[^art_63-2]: Introdotto dall’all. n. 3 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_63-3]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
-### V. Completamento o modificazione di una decisione
+#### V. Completamento o modificazione di una decisione
 
-#### Art. 64 <a id="art-64"></a>
+##### Art. 64 <a id="art-64"></a>
 
 <sup>1</sup> I tribunali svizzeri sono competenti per le azioni di completamento o modificazione di decisioni in materia di divorzio o separazione se hanno pronunciato essi stessi tali decisioni o se la loro competenza discende dagli articoli 59 o 60. Sono fatte salve le disposizioni della presente legge concernenti la protezione dei minori (art. 85).
 
@@ -702,12 +710,12 @@ Divorzio e separazione sono regolati dal diritto svizzero<sup>.</sup>
 
 <sup>2</sup> Il completamento o la modificazione di una sentenza di divorzio o di separazione è regolato dal diritto svizzero.[^art_64-2] Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 37 a 40), l’obbligo di mantenimento dei coniugi (art. 49), il regime dei beni (art. 52 a 57), gli effetti della filiazione (art. 82 e 83) e la protezione dei minori (art. 85).
 
-[^art_64-1]: Introdotto dall’all. n. 3 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
-[^art_64-2]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151). 
+[^art_64-1]: Introdotto dall’all. n. 3 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_64-2]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
-### VI. Decisioni straniere
+#### VI. Decisioni straniere
 
-#### Art. 65 <a id="art-65"></a>
+##### Art. 65 <a id="art-65"></a>
 
 <sup>1</sup> Le decisioni straniere in materia di divorzio o separazione sono riconosciute in Svizzera se sono state pronunciate o vengano riconosciute nello Stato di domicilio, di dimora abituale o di origine di uno dei coniugi.
 
@@ -717,27 +725,27 @@ Divorzio e separazione sono regolati dal diritto svizzero<sup>.</sup>
 - b. il coniuge convenuto ha accettato incondizionatamente la competenza del tribunale straniero o
 - c. il coniuge convenuto è d’accordo con il riconoscimento della decisione in Svizzera.
 
-## Capitolo 3a:[^capitolo_3a_34_unione_domestica_registra-1] Unione domestica registrata
+## Capitolo 3*a*:**[^capitolo_3a_unione_domestica_registrata-1]** Unione domestica registrata
 
-[^capitolo_3a_34_unione_domestica_registra-1]: Introdotto dall’all. n. 17 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165). 
+[^capitolo_3a_unione_domestica_registrata-1]: Introdotto dall’all. n. 17 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 ([RU **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1165](https://fedlex.data.admin.ch/eli/fga/2003/194)).
 
 ### I. Applicazione del capitolo 3
 
-#### Art. 65a[^art_65a-1] <a id="art-65a"></a>
+#### Art. 65*a*[^art_65a-1] <a id="art-65a"></a>
 
 Le disposizioni del capitolo 3, eccettuato l’articolo 43 capoverso 2, si applicano per analogia all’unione domestica registrata.
 
-[^art_65a-1]: Nuovo testo giusta il n. I 5 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987). 
+[^art_65a-1]: Nuovo testo giusta il n. I 5 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 ([RU **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 1987](https://fedlex.data.admin.ch/eli/fga/2011/292)).
 
 ### II. Scioglimento; foro del luogo di registrazione
 
-#### Art. 65b <a id="art-65b"></a>
+#### Art. 65*b* <a id="art-65b"></a>
 
 Se i partner non sono domiciliati in Svizzera e nessuno di loro è cittadino svizzero, per le azioni o le istanze concernenti lo scioglimento dell’unione domestica registrata sono competenti i tribunali svizzeri del luogo di registrazione, sempreché sia impossibile proporre l’azione o l’istanza nel domicilio di uno dei partner o non lo si possa ragionevolmente pretendere.
 
 ### III. Diritto applicabile
 
-#### Art. 65c <a id="art-65c"></a>
+#### Art. 65*c* <a id="art-65c"></a>
 
 <sup>1</sup> Se il diritto applicabile in virtù delle disposizioni del capitolo 3 non prevede norme concernenti l’unione domestica registrata, si applica il diritto svizzero; è fatto salvo l’articolo 49.
 
@@ -745,56 +753,60 @@ Se i partner non sono domiciliati in Svizzera e nessuno di loro è cittadino svi
 
 ### IV. Decisioni o provvedimenti dello Stato in cui è stata registrata l’unione domestica
 
-#### Art. 65d <a id="art-65d"></a>
+#### Art. 65*d* <a id="art-65d"></a>
 
 Le decisioni straniere o i provvedimenti stranieri sono riconosciuti in Svizzera se:
 
 - a. pronunciati nello Stato in cui è stata registrata l’unione domestica; e
 - b. la proposizione dell’azione o dell’istanza in uno Stato la cui competenza è riconosciuta in Svizzera secondo le disposizioni del capitolo 3 non era possibile o ragionevolmente esigibile.
 
-## Capitolo 4: Filiazione Sezione 1: Filiazione per discendenza 
+## Capitolo 4: Filiazione
 
-### I. Competenza
+### Sezione 1: Filiazione per discendenza
 
-#### 1. Principio
+#### I. Competenza
 
-##### Art. 66 <a id="art-66"></a>
+##### 1. Principio
+
+###### Art. 66 <a id="art-66"></a>
 
 Per le azioni di accertamento o contestazione della filiazione sono competenti i tribunali svizzeri della dimora abituale del figlio o del domicilio di un genitore.
 
-#### 2. Foro di origine
+##### 2. Foro di origine
 
-##### Art. 67 <a id="art-67"></a>
+###### Art. 67 <a id="art-67"></a>
 
 Ove i genitori non siano domiciliati in Svizzera ed il figlio non vi dimori abitualmente, per le azioni di accertamento o contestazione della filiazione sono competenti i tribunali del luogo di origine svizzero di un genitore se è impossibile proporre l’azione nel domicilio di un genitore o nella dimora abituale del figlio ovvero non lo si possa ragionevolmente pretendere.
 
-### II. Diritto applicabile
+#### II. Diritto applicabile
 
-#### Art. 68 <a id="art-68"></a>
+##### 1. Principio
+
+###### Art. 68 <a id="art-68"></a>
 
 <sup>1</sup> Il sorgere, l’accertamento e la contestazione della filiazione sono regolati dal diritto della dimora abituale del figlio.
 
 <sup>2</sup> Tuttavia, se nessuno dei genitori è domiciliato nello Stato di dimora abituale del figlio, ma tutti e tre hanno la stessa cittadinanza, si applica il loro diritto nazionale comune.
 
-#### 2. Momento determinante
+##### 2. Momento determinante
 
-##### Art. 69 <a id="art-69"></a>
+###### Art. 69 <a id="art-69"></a>
 
 <sup>1</sup> Il momento della nascita del figlio determina il diritto applicabile al sorgere, all’accertamento e alla contestazione della filiazione.
 
 <sup>2</sup> Per l’accertamento o la contestazione giudiziale della filiazione, il momento determinante è tuttavia quello in cui l’azione è proposta, sempreché un interesse preponderante del figlio lo richieda.
 
-### III. Decisioni straniere
+#### III. Decisioni straniere
 
-#### Art. 70 <a id="art-70"></a>
+##### Art. 70 <a id="art-70"></a>
 
 Le decisioni straniere concernenti l’accertamento o la contestazione della filiazione sono riconosciute in Svizzera se pronunciate nello Stato di dimora abituale o di origine del figlio o nello Stato di domicilio o di origine di un genitore.
 
-## Sezione 2: Riconoscimento di figlio
+### Sezione 2: Riconoscimento di figlio
 
-### I. Competenza
+#### I. Competenza
 
-#### Art. 71 <a id="art-71"></a>
+##### Art. 71 <a id="art-71"></a>
 
 <sup>1</sup> Sono competenti a ricevere il riconoscimento le autorità svizzere del luogo di nascita o di dimora abituale del figlio, nonché quelle del domicilio o del luogo di origine di un genitore.
 
@@ -802,9 +814,9 @@ Le decisioni straniere concernenti l’accertamento o la contestazione della fil
 
 <sup>3</sup> I tribunali competenti in materia di accertamento o contestazione della filiazione (art. 66 e 67) lo sono anche per la contestazione del riconoscimento.
 
-### II. Diritto applicabile
+#### II. Diritto applicabile
 
-#### Art. 72 <a id="art-72"></a>
+##### Art. 72 <a id="art-72"></a>
 
 <sup>1</sup> Il riconoscimento in Svizzera può avvenire giusta il diritto della dimora abituale o il diritto nazionale del figlio o giusta il diritto del domicilio o il diritto nazionale di un genitore. Determinante è il momento del riconoscimento.
 
@@ -812,41 +824,41 @@ Le decisioni straniere concernenti l’accertamento o la contestazione della fil
 
 <sup>3</sup> La contestazione del riconoscimento è regolata dal diritto svizzero.
 
-### III. Riconoscimento all’estero e contestazione
+#### III. Riconoscimento all’estero e contestazione
 
-#### Art. 73 <a id="art-73"></a>
+##### Art. 73 <a id="art-73"></a>
 
 <sup>1</sup> Il riconoscimento all’estero è riconosciuto in Svizzera se valido giusta il diritto della dimora abituale o il diritto nazionale del figlio o giusta il diritto del domicilio o il diritto nazionale di un genitore.
 
 <sup>2</sup> Le decisioni straniere in materia di contestazione del riconoscimento sono riconosciute in Svizzera se pronunciate in uno Stato di cui al capoverso 1.
 
-### IV. Legittimazione
+#### IV. Legittimazione
 
-#### Art. 74 <a id="art-74"></a>
+##### Art. 74 <a id="art-74"></a>
 
 L’articolo 73 si applica per analogia al riconoscimento di una legittimazione avvenuta all’estero.
 
-## Sezione 3: Adozione
+### Sezione 3: Adozione
 
-### I. Competenza
+#### I. Competenza
 
-#### 1. Principio
+##### 1. Principio
 
-##### Art. 75 <a id="art-75"></a>
+###### Art. 75 <a id="art-75"></a>
 
 <sup>1</sup> Sono competenti a pronunciare l’adozione i tribunali o le autorità svizzeri del domicilio dell’adottante o dei coniugi adottanti.
 
 <sup>2</sup> I tribunali competenti in materia di accertamento o contestazione della filiazione (art. 66 e 67) lo sono anche per la contestazione dell’adozione.
 
-#### 2. Foro di origine
+##### 2. Foro di origine
 
-##### Art. 76 <a id="art-76"></a>
+###### Art. 76 <a id="art-76"></a>
 
 Ove l’adottante o i coniugi adottanti non siano domiciliati in Svizzera e uno di loro sia cittadino svizzero, per l’adozione sono competenti i tribunali o le autorità del luogo di origine se è impossibile attuare l’adozione nel loro domicilio o non lo si possa ragionevolmente pretendere.
 
-### II. Diritto applicabile
+#### II. Diritto applicabile
 
-#### Art. 77 <a id="art-77"></a>
+##### Art. 77 <a id="art-77"></a>
 
 <sup>1</sup> I presupposti dell’adozione in Svizzera sono regolati dal diritto svizzero.
 
@@ -854,46 +866,46 @@ Ove l’adottante o i coniugi adottanti non siano domiciliati in Svizzera e uno 
 
 <sup>3</sup> La contestazione di un’adozione pronunciata in Svizzera è regolata dal diritto svizzero. L’adozione pronunciata all’estero può essere contestata in Svizzera soltanto se ne sussista un motivo anche secondo il diritto svizzero.
 
-### III. Adozioni e atti analoghi stranieri
+#### III. Adozioni e atti analoghi stranieri
 
-#### Art. 78 <a id="art-78"></a>
+##### Art. 78 <a id="art-78"></a>
 
 <sup>1</sup> Le adozioni straniere sono riconosciute in Svizzera se pronunciate nello Stato di domicilio o di origine dell’adottante o dei coniugi adottanti.
 
 <sup>2</sup> Le adozioni straniere o atti analoghi esteri che hanno effetti essenzialmente divergenti dal rapporto di filiazione nel senso del diritto svizzero sono riconosciuti in Svizzera soltanto con gli effetti conferiti loro nello Stato in cui sono avvenuti.
 
-## Sezione 4: Effetti della filiazione
+### Sezione 4: Effetti della filiazione
 
-### I. Competenza
+#### I. Competenza
 
-#### 1. Principio
+##### 1. Principio
 
-##### Art. 79 <a id="art-79"></a>
+###### Art. 79 <a id="art-79"></a>
 
 <sup>1</sup> Per le azioni concernenti i rapporti tra genitori e figlio, segnatamente per l’azione di mantenimento del figlio, sono competenti i tribunali svizzeri della dimora abituale del figlio ovvero quelli del domicilio o, in mancanza di domicilio, della dimora abituale del genitore convenuto.
 
 <sup>2</sup> Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 33 e 37 a 40), la protezione dei minori (art. 85) e il diritto successorio (art. 86 a 89).
 
-#### 2. Foro di origine
+##### 2. Foro di origine
 
-##### Art. 80 <a id="art-80"></a>
+###### Art. 80 <a id="art-80"></a>
 
 Se né il figlio né il genitore convenuto hanno il domicilio o la dimora abituale in Svizzera ed uno di loro è cittadino svizzero, sono competenti i tribunali del luogo di origine.
 
-#### 3. Pretese di terzi
+##### 3. Pretese di terzi
 
-##### Art. 81 <a id="art-81"></a>
+###### Art. 81 <a id="art-81"></a>
 
 I tribunali svizzeri competenti giusta gli articoli 79 e 80 decidono parimente sulle pretese:
 
 - a. di autorità che hanno fatto anticipazioni per il mantenimento del figlio;
 - b. della madre per il mantenimento e per il rimborso delle spese insorte con il parto.
 
-### II. Diritto applicabile
+#### II. Diritto applicabile
 
-#### 1. Principio
+##### 1. Principio
 
-##### Art. 82 <a id="art-82"></a>
+###### Art. 82 <a id="art-82"></a>
 
 <sup>1</sup> I rapporti tra genitori e figlio sono regolati dal diritto della dimora abituale del figlio.
 
@@ -901,27 +913,27 @@ I tribunali svizzeri competenti giusta gli articoli 79 e 80 decidono parimente s
 
 <sup>3</sup> Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 33 e 37 a 40), la protezione dei minori (art. 85) e il diritto successorio (art. 90 a 95).
 
-#### 2. Obbligo di mantenimento
+##### 2. Obbligo di mantenimento
 
-##### Art. 83 <a id="art-83"></a>
+###### Art. 83 <a id="art-83"></a>
 
 <sup>1</sup> L’obbligo di mantenimento tra genitori e figlio è regolato dalla convenzione dell’Aia del 2 ottobre 1973[^art_83-1] sulla legge applicabile alle obbligazioni alimentari.
 
 <sup>2</sup> In quanto non disciplini le pretese della madre per il mantenimento e per il rimborso delle spese insorte con il parto, la convenzione si applica per analogia.
 
-[^art_83-1]: RS 0.211.213.01 
+[^art_83-1]: [RS **0.211.213.01**](https://fedlex.data.admin.ch/eli/cc/1977/1620_1620_1620)
 
-### III. Decisioni straniere
+#### III. Decisioni straniere
 
-#### Art. 84 <a id="art-84"></a>
+##### Art. 84 <a id="art-84"></a>
 
 <sup>1</sup> Le decisioni straniere concernenti i rapporti tra genitori e figlio sono riconosciute in Svizzera se pronunciate nello Stato di dimora abituale del figlio o in quello di domicilio o di dimora abituale del genitore convenuto.
 
 <sup>2</sup> Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 39), la protezione dei minori (art. 85) e il diritto successorio (art. 96).
 
-## Capitolo 5: Tutela, protezione degli adulti e altri provvedimenti protettivi[^capitolo_5-1] 
+## Capitolo 5: Tutela, protezione degli adulti e altri provvedimenti protettivi**[^capitolo_5_tutela_protezione_degli_adult-1]**
 
-[^capitolo_5-1]: Nuovo testo giusta l’all. n. 13 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391). 
+[^capitolo_5_tutela_protezione_degli_adult-1]: Nuovo testo giusta l’all. n. 13 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 ([RU **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ### Art. 85[^art_85-1] <a id="art-85"></a>
 
@@ -933,10 +945,10 @@ I tribunali svizzeri competenti giusta gli articoli 79 e 80 decidono parimente s
 
 <sup>4</sup> I provvedimenti adottati in uno Stato che non è parte alle Convenzioni menzionate nei capoversi 1 e 2 sono riconosciuti se sono stati adottati o sono riconosciuti nello Stato di dimora abituale del minore o dell’adulto.[^art_85-4]
 
-[^art_85-1]: Nuovo testo giusta l’art. 15 della LF del 21 dic. 2007 sul rapimento internazionale dei minori e sulle Conv. dell’Aia sulla protezione dei minori e degli adulti, in vigore dal 1° lug. 2009 (RU 2009 3077; FF 2007 2369). 
-[^art_85-2]: RS 0.211.231.011 
-[^art_85-3]: RS 0.211.232.1 
-[^art_85-4]: Nuovo testo giusta l’all. n. 3 della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025). 
+[^art_85-1]: Nuovo testo giusta l’art. 15 della LF del 21 dic. 2007 sul rapimento internazionale dei minori e sulle Conv. dell’Aia sulla protezione dei minori e degli adulti, in vigore dal 1° lug. 2009 ([RU **2009** 3077](https://fedlex.data.admin.ch/eli/oc/2009/379); [FF **2007** 2369](https://fedlex.data.admin.ch/eli/fga/2007/421)).
+[^art_85-2]: [RS **0.211.231.011**](https://fedlex.data.admin.ch/eli/cc/2009/380)
+[^art_85-3]: [RS **0.211.232.1**](https://fedlex.data.admin.ch/eli/cc/2009/381)
+[^art_85-4]: Nuovo testo giusta l’all. n. 3 della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 ([RU **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8025](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
 ## Capitolo 6: Diritto successorio
 
@@ -1006,7 +1018,7 @@ Se l’ereditando con ultimo domicilio all’estero lascia beni in Svizzera, le 
 
 <sup>2</sup> La convenzione si applica per analogia anche alla forma di altre disposizioni a causa di morte.
 
-[^art_93-1]: RS 0.211.312.1 
+[^art_93-1]: [RS **0.211.312.1**](https://fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366)
 
 #### 5. Capacità di disporre
 
@@ -1057,16 +1069,16 @@ Per le azioni concernenti diritti reali su fondi in Svizzera sono esclusivamente
 
 <sup>2</sup> Sono inoltre competenti i tribunali svizzeri del luogo di situazione della cosa.[^art_98-1]
 
-[^art_98-1]: Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
+[^art_98-1]: Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 ([RU **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1435](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
 #### 3. Beni culturali
 
-##### Art. 98a[^art_98a-1] <a id="art-98a"></a>
+##### Art. 98*a*[^art_98a-1] <a id="art-98a"></a>
 
 Per le azioni di rimpatrio di beni culturali secondo l’articolo 9 della legge del 20 giugno 2003[^art_98a-2] sul trasferimento dei beni culturali è competente il giudice del domicilio o della sede del convenuto o il giudice del luogo di situazione dei beni.
 
-[^art_98a-1]: Introdotto dall’art. 32 n. 3 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457). 
-[^art_98a-2]: RS 444.1 
+[^art_98a-1]: Introdotto dall’art. 32 n. 3 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 ([RU **2005** 1869](https://fedlex.data.admin.ch/eli/oc/2005/317); [FF **2002** 457](https://fedlex.data.admin.ch/eli/fga/2002/93)).
+[^art_98a-2]: [RS **444.1**](https://fedlex.data.admin.ch/eli/cc/2005/317)
 
 ### II. Diritto applicabile
 
@@ -1158,25 +1170,23 @@ Sono fatte salve le disposizioni di altre leggi federali in materia di diritti r
 - b. nello Stato di situazione della cosa, sempreché il convenuto vi dimori abitualmente.
 - c.[^art_108-1] ...
 
-[^art_108-1]: Abrogata dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario, con effetto dal 1° gen. 2010 (RU 2009 6579; FF 2006 8533). 
+[^art_108-1]: Abrogata dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario, con effetto dal 1° gen. 2010 ([RU **2009** 6579](https://fedlex.data.admin.ch/eli/oc/2009/814); [FF **2006** 8533](https://fedlex.data.admin.ch/eli/fga/2006/1228)).
 
-## Capitolo 7a:[^capitolo_7a_47-1]
+## Capitolo 7*a*:**[^capitolo_7a_strumenti_finanziari_detenut-1]** Strumenti finanziari detenuti presso un intermediario
 
-[^capitolo_7a_47-1]: Introdotto dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario, in vigore dal 1° gen. 2010 (RU 2009 6579; FF 2006 8533). 
-
-## Strumenti finanziari detenuti presso un intermediario
+[^capitolo_7a_strumenti_finanziari_detenut-1]: Introdotto dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario, in vigore dal 1° gen. 2010 ([RU **2009** 6579](https://fedlex.data.admin.ch/eli/oc/2009/814); [FF **2006** 8533](https://fedlex.data.admin.ch/eli/fga/2006/1228)).
 
 ### I. Definizione
 
-#### Art. 108a <a id="art-108a"></a>
+#### Art. 108*a* <a id="art-108a"></a>
 
 Per strumenti finanziari detenuti presso un intermediario finanziario si intendono quelli ai sensi della Convenzione dell’Aia del 5 luglio 2006[^art_108a-1] sulla legge applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario.
 
-[^art_108a-1]: RS 0.221.556.1 
+[^art_108a-1]: [RS **0.221.556.1**](https://fedlex.data.admin.ch/eli/cc/2017/185)
 
 ### II. Competenza
 
-#### Art. 108b <a id="art-108b"></a>
+#### Art. 108*b* <a id="art-108b"></a>
 
 <sup>1</sup> Per le azioni derivanti da strumenti finanziari detenuti presso un intermediario finanziario sono competenti i tribunali svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale del convenuto.
 
@@ -1184,15 +1194,15 @@ Per strumenti finanziari detenuti presso un intermediario finanziario si intendo
 
 ### III. Diritto applicabile
 
-#### Art. 108c <a id="art-108c"></a>
+#### Art. 108*c* <a id="art-108c"></a>
 
 Agli strumenti finanziari detenuti presso un intermediario finanziario si applica la Convenzione dell’Aia del 5 luglio 2006[^art_108c-1] sulla legge applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario.
 
-[^art_108c-1]: RS 0.221.556.1 
+[^art_108c-1]: [RS **0.221.556.1**](https://fedlex.data.admin.ch/eli/cc/2017/185)
 
 ### IV. Decisioni straniere
 
-#### Art. 108d <a id="art-108d"></a>
+#### Art. 108*d* <a id="art-108d"></a>
 
 Le decisioni straniere in materia di strumenti finanziari detenuti presso un intermediario finanziario sono riconosciute in Svizzera se pronunciate:
 
@@ -1213,9 +1223,9 @@ Le decisioni straniere in materia di strumenti finanziari detenuti presso un int
 
 <sup>3</sup> …[^art_109-3]
 
-[^art_109-1]: Nuovo testo giusta l’all. n. 5 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1). 
-[^art_109-2]: Introdotto dal n. 2 della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505). 
-[^art_109-3]: Abrogato dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), con effetto dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
+[^art_109-1]: Nuovo testo giusta l’all. n. 5 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 ([RU **2008** 2551](https://fedlex.data.admin.ch/eli/oc/2008/366); [FF **2006** 1](https://fedlex.data.admin.ch/eli/fga/2006/1)).
+[^art_109-2]: Introdotto dal n. 2 della LF del 27 set. 2019, in vigore il 1° apr. 2020 ([RU **2020** 1003](https://fedlex.data.admin.ch/eli/oc/2020/181); [FF **2018** 505](https://fedlex.data.admin.ch/eli/fga/2018/184)).
+[^art_109-3]: Abrogato dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), con effetto dal 1° gen. 2011 ([RU **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1435](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
 ### II. Diritto applicabile
 
@@ -1238,33 +1248,35 @@ Le decisioni straniere in materia di strumenti finanziari detenuti presso un int
 
 <sup>2</sup> Le decisioni straniere concernenti la validità o l’iscrizione di diritti immateriali sono riconosciute soltanto se sono state pronunciate o vengano riconosciute nello Stato per il quale è chiesta la protezione.
 
-[^art_111-1]: Nuovo testo giusta l’all. n. 5 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1). 
+[^art_111-1]: Nuovo testo giusta l’all. n. 5 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 ([RU **2008** 2551](https://fedlex.data.admin.ch/eli/oc/2008/366); [FF **2006** 1](https://fedlex.data.admin.ch/eli/fga/2006/1)).
 
-## Capitolo 9: Diritto delle obbligazioni Sezione 1: Contratti 
+## Capitolo 9: Diritto delle obbligazioni
 
-### I. Competenza
+### Sezione 1: Contratti
 
-#### 1. Domicilio e stabile organizzazione[^1_domicilio_e_stabile_organizzazione-1]
+#### I. Competenza
 
-[^1_domicilio_e_stabile_organizzazione-1]: Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
+##### 1. Domicilio e stabile organizzazione[^1_domicilio_e_stabile_organizzazione-1]
 
-##### Art. 112 <a id="art-112"></a>
+[^1_domicilio_e_stabile_organizzazione-1]: Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 ([RU **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1435](https://fedlex.data.admin.ch/eli/fga/2009/402)).
+
+###### Art. 112 <a id="art-112"></a>
 
 <sup>1</sup> Per le azioni derivanti da contratto sono competenti i tribunali svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale del convenuto.
 
 <sup>2</sup> Per le azioni fondate sull’attività di una stabile organizzazione in Svizzera sono inoltre competenti i tribunali del luogo dell’organizzazione medesima.
 
-#### 2. Luogo di adempimento
+##### 2. Luogo di adempimento
 
-##### Art. 113[^art_113-1] <a id="art-113"></a>
+###### Art. 113[^art_113-1] <a id="art-113"></a>
 
 Se la prestazione caratteristica del contratto dev’essere eseguita in Svizzera, l’azione può essere proposta anche al tribunale svizzero del luogo di adempimento di tale prestazione.
 
-[^art_113-1]: Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
+[^art_113-1]: Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 ([RU **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1435](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
-#### 3. Contratti con consumatori
+##### 3. Contratti con consumatori
 
-##### Art. 114 <a id="art-114"></a>
+###### Art. 114 <a id="art-114"></a>
 
 <sup>1</sup> Le azioni del consumatore derivanti da contratti per i quali sono adempiute le condizioni di cui all’articolo 120 capoverso 1 devono essere proposte, a scelta del consumatore, ai tribunali svizzeri:
 
@@ -1273,9 +1285,9 @@ Se la prestazione caratteristica del contratto dev’essere eseguita in Svizzera
 
 <sup>2</sup> Il consumatore non può rinunciare a priori al foro del suo domicilio o della sua dimora abituale.
 
-#### 4. Contratti di lavoro
+##### 4. Contratti di lavoro
 
-##### Art. 115 <a id="art-115"></a>
+###### Art. 115 <a id="art-115"></a>
 
 <sup>1</sup> Per le azioni derivanti dal contratto di lavoro sono competenti i tribunali svizzeri del domicilio del convenuto o del luogo in cui il lavoratore compie abitualmente il suo lavoro.
 
@@ -1283,13 +1295,13 @@ Se la prestazione caratteristica del contratto dev’essere eseguita in Svizzera
 
 <sup>3</sup> Per le azioni concernenti le condizioni di lavoro e di salario applicabili alla prestazione lavorativa sono inoltre competenti i tribunali svizzeri del luogo in cui il lavoratore è stato distaccato per un periodo di tempo limitato e per svolgere tutta o una parte del suo lavoro all’estero.[^art_115-1]
 
-[^art_115-1]: Introdotto dall’all. n. 1 della LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 (RU 2003 1370; FF 1999 5092). 
+[^art_115-1]: Introdotto dall’all. n. 1 della LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 ([RU **2003** 1370](https://fedlex.data.admin.ch/eli/oc/2003/231); [FF **1999** 5092](https://fedlex.data.admin.ch/eli/fga/1999/1_6128_5440_5092)).
 
-### II. Diritto applicabile
+#### II. Diritto applicabile
 
-#### 1. In genere
+##### 1. In genere
 
-##### a. Scelta del diritto applicabile
+###### a. Scelta del diritto applicabile
 
 ###### Art. 116 <a id="art-116"></a>
 
@@ -1299,7 +1311,7 @@ Se la prestazione caratteristica del contratto dev’essere eseguita in Svizzera
 
 <sup>3</sup> La scelta può avvenire o essere modificata in ogni tempo. Se fatta o modificata dopo la stipulazione del contratto, è retroattivamente efficace dal momento della stipulazione. Sono riservati i diritti dei terzi.
 
-##### b. Omessa scelta del diritto applicabile
+###### b. Omessa scelta del diritto applicabile
 
 ###### Art. 117 <a id="art-117"></a>
 
@@ -1315,9 +1327,9 @@ Se la prestazione caratteristica del contratto dev’essere eseguita in Svizzera
 - d. nei contratti di deposito, la prestazione del depositario;
 - e. nei contratti di garanzia o fideiussione, la prestazione del garante o fideiussore.
 
-#### 2. In particolare
+##### 2. In particolare
 
-##### a. Compravendita di cose mobili corporee
+###### a. Compravendita di cose mobili corporee
 
 ###### Art. 118 <a id="art-118"></a>
 
@@ -1325,9 +1337,9 @@ Se la prestazione caratteristica del contratto dev’essere eseguita in Svizzera
 
 <sup>2</sup> È fatto salvo l’articolo 120.
 
-[^art_118-1]: RS 0.221.211.4 
+[^art_118-1]: [RS **0.221.211.4**](https://fedlex.data.admin.ch/eli/cc/1972/1882_1906_2087)
 
-##### b. Fondi
+###### b. Fondi
 
 ###### Art. 119 <a id="art-119"></a>
 
@@ -1337,7 +1349,7 @@ Se la prestazione caratteristica del contratto dev’essere eseguita in Svizzera
 
 <sup>3</sup> La forma è regolata dal diritto dello Stato di situazione del fondo, eccetto ch’esso consenta l’applicazione di un altro diritto. Se il fondo è situato in Svizzera, la forma è regolata dal diritto svizzero.
 
-##### c. Contratti con consumatori
+###### c. Contratti con consumatori
 
 ###### Art. 120 <a id="art-120"></a>
 
@@ -1349,7 +1361,7 @@ Se la prestazione caratteristica del contratto dev’essere eseguita in Svizzera
 
 <sup>2</sup> Le parti non possono scegliere il diritto applicabile.
 
-##### d. Contratti di lavoro
+###### d. Contratti di lavoro
 
 ###### Art. 121 <a id="art-121"></a>
 
@@ -1359,7 +1371,7 @@ Se la prestazione caratteristica del contratto dev’essere eseguita in Svizzera
 
 <sup>3</sup> Le parti possono sottoporre il contratto di lavoro al diritto dello Stato di dimora abituale del lavoratore ovvero della stabile organizzazione, di domicilio o di dimora abituale del datore di lavoro.
 
-##### e. Contratti concernenti diritti immateriali
+###### e. Contratti concernenti diritti immateriali
 
 ###### Art. 122 <a id="art-122"></a>
 
@@ -1369,15 +1381,15 @@ Se la prestazione caratteristica del contratto dev’essere eseguita in Svizzera
 
 <sup>3</sup> I contratti tra datore di lavoro e lavoratore concernenti diritti su beni immateriali creati dal lavoratore nell’ambito stipulato nel contratto di lavoro sono regolati dal diritto applicabile al contratto di lavoro.
 
-#### 3. Disposizioni comuni
+##### 3. Disposizioni comuni
 
-##### a. Silenzio su una proposta
+###### a. Silenzio su una proposta
 
 ###### Art. 123 <a id="art-123"></a>
 
 La parte che non risponde a una proposta di concludere un contratto può, per gli effetti del suo silenzio, appellarsi al diritto dello Stato dove dimora abitualmente.
 
-##### b. Forma
+###### b. Forma
 
 ###### Art. 124 <a id="art-124"></a>
 
@@ -1387,13 +1399,13 @@ La parte che non risponde a una proposta di concludere un contratto può, per gl
 
 <sup>3</sup> Se il diritto applicabile al contratto prescrive l’osservanza di una forma a tutela di una parte, la validità formale è regolata esclusivamente da questo diritto, a meno ch’esso non ammetta l’applicazione di un altro diritto.
 
-##### c. Modalità di adempimento e di verifica
+###### c. Modalità di adempimento e di verifica
 
 ###### Art. 125 <a id="art-125"></a>
 
 Le modalità di adempimento e di verifica sono regolate dal diritto dello Stato in cui si svolgono effettivamente.
 
-##### d. Rappresentanza
+###### d. Rappresentanza
 
 ###### Art. 126 <a id="art-126"></a>
 
@@ -1405,42 +1417,42 @@ Le modalità di adempimento e di verifica sono regolate dal diritto dello Stato 
 
 <sup>4</sup> Il diritto applicabile secondo il capoverso 2 regola anche il rapporto tra il rappresentante non autorizzato ed il terzo.
 
-## Sezione 2: Indebito arricchimento
+### Sezione 2: Indebito arricchimento
 
-### I. Competenza
+#### I. Competenza
 
-#### Art. 127[^art_127-1] <a id="art-127"></a>
+##### Art. 127[^art_127-1] <a id="art-127"></a>
 
 Per le azioni derivanti da indebito arricchimento sono competenti i tribunali svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale del convenuto. Inoltre, per le azioni concernenti l’attività di una stabile organizzazione in Svizzera, sono competenti i tribunali della sede di tale organizzazione.
 
-[^art_127-1]: Nuovo testo giusta l’all. n. 5 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1). 
+[^art_127-1]: Nuovo testo giusta l’all. n. 5 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 ([RU **2008** 2551](https://fedlex.data.admin.ch/eli/oc/2008/366); [FF **2006** 1](https://fedlex.data.admin.ch/eli/fga/2006/1)).
 
-### II. Diritto applicabile
+#### II. Diritto applicabile
 
-#### Art. 128 <a id="art-128"></a>
+##### Art. 128 <a id="art-128"></a>
 
 <sup>1</sup> Le pretese derivanti da indebito arricchimento sottostanno al diritto regolatore del rapporto giuridico, esistente o presunto, in base al quale è avvenuto l’arricchimento.
 
 <sup>2</sup> In mancanza di tale rapporto, le pretese derivanti da indebito arricchimento sono regolate dal diritto dello Stato in cui si è prodotto l’arricchimento; le parti possono pattuire l’applicazione del diritto del foro.
 
-## Sezione 3: Atti illeciti
+### Sezione 3: Atti illeciti
 
-### I. Competenza
+#### I. Competenza
 
-#### 1. Principio
+##### 1. Principio
 
-##### Art. 129 <a id="art-129"></a>
+###### Art. 129 <a id="art-129"></a>
 
 <sup>1</sup> Per le azioni derivanti da atto illecito sono competenti i tribunali svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale del convenuto. Inoltre sono competenti i tribunali svizzeri del luogo dell’atto o dell’evento e, per le azioni concernenti l’attività di una stabile organizzazione in Svizzera, i tribunali della sede di tale organizzazione.[^art_129-1]
 
 <sup>2</sup> …[^art_129-2]
 
-[^art_129-1]: Nuovo testo giusta l’all. n. 5 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1). 
-[^art_129-2]: Abrogato dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), con effetto dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
+[^art_129-1]: Nuovo testo giusta l’all. n. 5 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 ([RU **2008** 2551](https://fedlex.data.admin.ch/eli/oc/2008/366); [FF **2006** 1](https://fedlex.data.admin.ch/eli/fga/2006/1)).
+[^art_129-2]: Abrogato dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), con effetto dal 1° gen. 2011 ([RU **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1435](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
-#### 2. In particolare
+##### 2. In particolare
 
-##### Art. 130 <a id="art-130"></a>
+###### Art. 130 <a id="art-130"></a>
 
 <sup>1</sup> Per i danni causati da un impianto nucleare o dal trasporto di materiale nucleare sono competenti i tribunali svizzeri del luogo in cui si è prodotto l’evento dannoso.
 
@@ -1451,25 +1463,25 @@ Per le azioni derivanti da indebito arricchimento sono competenti i tribunali sv
 
 <sup>3</sup> Per le azioni intese a dare esecuzione al diritto d’accesso contro il titolare di una collezione di dati sono competenti i tribunali menzionati nell’articolo 129 oppure i tribunali svizzeri del luogo nel quale la collezione di dati è gestita o utilizzata.[^art_130-1]
 
-[^art_130-1]: Introdotto dall’all. n. 3 della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RU 1993 1945; FF 1988 II 353). 
+[^art_130-1]: Introdotto dall’all. n. 3 della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 ([RU **1993** 1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945); [FF **1988** II 353](https://fedlex.data.admin.ch/eli/fga/1988/2_413_421_353)).
 
-#### 3. Diritto di credito diretto
+##### 3. Diritto di credito diretto
 
-##### Art. 131 <a id="art-131"></a>
+###### Art. 131 <a id="art-131"></a>
 
 Per le azioni fondate su un diritto di credito diretto nei confronti dell’assicuratore della responsabilità civile, sono competenti i tribunali svizzeri del luogo della stabile organizzazione dell’assicuratore o di quello dove l’atto è stato commesso o ha prodotto i suoi effetti.
 
-### II. Diritto applicabile
+#### II. Diritto applicabile
 
-#### 1. In genere
+##### 1. In genere
 
-##### a. Per scelta delle parti
+###### a. Per scelta delle parti
 
 ###### Art. 132 <a id="art-132"></a>
 
 Verificatosi l’evento dannoso, le parti possono sempre pattuire l’applicazione del diritto del foro.
 
-##### b. Senza scelta delle parti
+###### b. Senza scelta delle parti
 
 ###### Art. 133 <a id="art-133"></a>
 
@@ -1479,17 +1491,17 @@ Verificatosi l’evento dannoso, le parti possono sempre pattuire l’applicazio
 
 <sup>3</sup> Nonostante i capoversi 1 e 2, ove l’atto illecito sia lesivo di un rapporto giuridico esistente tra danneggiatore e danneggiato, le pretese che ne derivano sottostanno al diritto regolatore di tale rapporto.
 
-#### 2. In particolare
+##### 2. In particolare
 
-##### a. Incidenti della circolazione stradale
+###### a. Incidenti della circolazione stradale
 
 ###### Art. 134 <a id="art-134"></a>
 
 Le pretese derivanti da incidenti della circolazione stradale sono regolate dalla convenzione dell’Aia del 4 maggio 1971[^art_134-1] sulla legge applicabile in materia di incidenti della circolazione stradale.
 
-[^art_134-1]: RS 0.741.31 
+[^art_134-1]: [RS **0.741.31**](https://fedlex.data.admin.ch/eli/cc/1986/2253_2253_2253)
 
-##### b. Vizi di un prodotto
+###### b. Vizi di un prodotto
 
 ###### Art. 135 <a id="art-135"></a>
 
@@ -1500,7 +1512,7 @@ Le pretese derivanti da incidenti della circolazione stradale sono regolate dall
 
 <sup>2</sup> Le pretese derivanti da vizi o da una descrizione viziata di un prodotto, se regolate da un diritto straniero, possono essere soddisfatte in Svizzera soltanto nella misura prevista in simili casi dal diritto svizzero.
 
-##### c. Concorrenza sleale
+###### c. Concorrenza sleale
 
 ###### Art. 136 <a id="art-136"></a>
 
@@ -1510,7 +1522,7 @@ Le pretese derivanti da incidenti della circolazione stradale sono regolate dall
 
 <sup>3</sup> È fatto salvo l’articolo 133 capoverso 3.
 
-##### d. Ostacoli alla concorrenza
+###### d. Ostacoli alla concorrenza
 
 ###### Art. 137 <a id="art-137"></a>
 
@@ -1518,13 +1530,13 @@ Le pretese derivanti da incidenti della circolazione stradale sono regolate dall
 
 <sup>2</sup> Le pretese derivanti da ostacoli alla concorrenza, se regolate da un diritto straniero, possono essere soddisfatte in Svizzera soltanto nella misura prevista in simili casi dal diritto svizzero.
 
-##### e. Immissioni
+###### e. Immissioni
 
 ###### Art. 138 <a id="art-138"></a>
 
 Le pretese derivanti da immissioni nocive da un fondo sono regolate, a scelta del danneggiato, dal diritto dello Stato di situazione del fondo o dello Stato in cui si produce l’effetto.
 
-##### f. Lesione della personalità
+###### f. Lesione della personalità
 
 ###### Art. 139 <a id="art-139"></a>
 
@@ -1532,49 +1544,49 @@ Le pretese derivanti da immissioni nocive da un fondo sono regolate, a scelta de
 
 - a. dal diritto dello Stato di dimora abituale del danneggiato, sempreché l’autore della lesione dovesse presumere che l’effetto si sarebbe prodotto in questo Stato;
 - b. dal diritto dello Stato della stabile organizzazione o della dimora abituale dell’autore della lesione o
-- c. dal diritto dello Stato in cui l’atto lesivo esplica effetto, sempreché l’autore dovesse presumere che l’effetto si sarebbe pro-dotto in questo Stato.
+- c. dal diritto dello Stato in cui l’atto lesivo esplica effetto, sempreché l’autore dovesse presumere che l’effetto si sarebbe prodotto in questo Stato.
 
 <sup>2</sup> Il diritto di risposta nei confronti dei mezzi di comunicazione sociale periodici è regolato esclusivamente dal diritto dello Stato in cui è apparsa la pubblicazione o è stata diffusa l’emissione radiofonica o televisiva.
 
 <sup>3</sup> Il capoverso 1 si applica anche alle pretese per lesione della personalità risultante da un trattamento di dati personali come pure per pregiudizio arrecato al diritto d’accesso ai dati personali.[^art_139-1]
 
-[^art_139-1]: Introdotto dall’all. n. 3 della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RU 1993 1945; FF 1988 II 353). 
+[^art_139-1]: Introdotto dall’all. n. 3 della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 ([RU **1993** 1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945); [FF **1988** II 353](https://fedlex.data.admin.ch/eli/fga/1988/2_413_421_353)).
 
-#### 3. Disposizioni speciali
+##### 3. Disposizioni speciali
 
-##### a. Responsabilità di più persone
+###### a. Responsabilità di più persone
 
 ###### Art. 140 <a id="art-140"></a>
 
 Se più persone hanno partecipato all’atto illecito, il diritto applicabile a ciascuna di loro è determinato separatamente, indipendentemente dal genere della loro partecipazione.
 
-##### b. Diritto di credito diretto
+###### b. Diritto di credito diretto
 
 ###### Art. 141 <a id="art-141"></a>
 
 Il danneggiato può far valere direttamente la sua pretesa contro l’assicuratore della persona civilmente responsabile se il diritto applicabile all’atto illecito o al contratto di assicurazione lo prevede.
 
-#### 4. Campo di applicazione
+##### 4. Campo di applicazione
 
-##### Art. 142 <a id="art-142"></a>
+###### Art. 142 <a id="art-142"></a>
 
 <sup>1</sup> Il diritto applicabile all’atto illecito determina in particolare la capacità a delinquere, le condizioni e l’estensione della responsabilità, come anche la persona civilmente responsabile.
 
 <sup>2</sup> Va tenuto conto delle norme di sicurezza e di condotta nel luogo di commissione dell’atto.
 
-## Sezione 4: Disposizioni comuni
+### Sezione 4: Disposizioni comuni
 
-### I. Pluralità di debitori
+#### I. Pluralità di debitori
 
-#### 1. Pretese contro più debitori
+##### 1. Pretese contro più debitori
 
-##### Art. 143 <a id="art-143"></a>
+###### Art. 143 <a id="art-143"></a>
 
 Se il creditore ha pretese contro più debitori, le conseguenze giuridiche sottostanno al diritto regolatore del rapporto giuridico esistente tra il creditore e il debitore escusso.
 
-#### 2. Regresso tra debitori
+##### 2. Regresso tra debitori
 
-##### Art. 144 <a id="art-144"></a>
+###### Art. 144 <a id="art-144"></a>
 
 <sup>1</sup> Un debitore può esercitare il regresso verso un altro debitore, direttamente o subentrando nelle ragioni del creditore, in quanto i diritti regolatori di ambo i debiti lo consentano.
 
@@ -1582,11 +1594,11 @@ Se il creditore ha pretese contro più debitori, le conseguenze giuridiche sotto
 
 <sup>3</sup> La legittimazione al regresso di un’istituzione che adempie compiti pubblici è regolata dal diritto applicabile a questa istituzione. Per l’ammissibilità e l’esercizio del regresso si applicano i capoversi 1 e 2.
 
-### II. Trasmissione di crediti
+#### II. Trasmissione di crediti
 
-#### 1. Cessione per contratto
+##### 1. Cessione per contratto
 
-##### Art. 145 <a id="art-145"></a>
+###### Art. 145 <a id="art-145"></a>
 
 <sup>1</sup> La cessione contrattuale di un credito è regolata dal diritto scelto dalle parti o, in mancanza di scelta, da quello applicabile al credito. La scelta operata dalle parti è inefficace nei confronti del debitore che non vi acconsenta.
 
@@ -1596,17 +1608,17 @@ Se il creditore ha pretese contro più debitori, le conseguenze giuridiche sotto
 
 <sup>4</sup> Le questioni concernenti unicamente il rapporto tra cedente e cessionario sono regolate dal diritto applicabile al rapporto giuridico su cui si fonda la cessione.
 
-#### 2. Trasmissione per legge
+##### 2. Trasmissione per legge
 
-##### Art. 146 <a id="art-146"></a>
+###### Art. 146 <a id="art-146"></a>
 
 <sup>1</sup> La trasmissione di un credito per legge sottostà al diritto regolatore del rapporto giuridico di base esistente tra il vecchio e il nuovo creditore o, in mancanza di tale rapporto, al diritto regolatore del credito.
 
 <sup>2</sup> Sono fatte salve le disposizioni del diritto regolatore del credito a tutela del debitore.
 
-### III. Moneta
+#### III. Moneta
 
-#### Art. 147 <a id="art-147"></a>
+##### Art. 147 <a id="art-147"></a>
 
 <sup>1</sup> La moneta si definisce giusta il diritto dello Stato di emissione.
 
@@ -1614,9 +1626,9 @@ Se il creditore ha pretese contro più debitori, le conseguenze giuridiche sotto
 
 <sup>3</sup> Il pagamento è fatto nella moneta determinata dal diritto dello Stato in cui deve avvenire.
 
-### IV. Prescrizione e estinzione di un credito
+#### IV. Prescrizione e estinzione di un credito
 
-#### Art. 148 <a id="art-148"></a>
+##### Art. 148 <a id="art-148"></a>
 
 <sup>1</sup> La prescrizione e l’estinzione di un credito sono regolate dal diritto applicabile a quest’ultimo.
 
@@ -1624,41 +1636,41 @@ Se il creditore ha pretese contro più debitori, le conseguenze giuridiche sotto
 
 <sup>3</sup> La novazione, il contratto di remissione e quello di compensazione sono regolati dalle disposizioni della presente legge concernenti il diritto applicabile ai contratti (art. 116 segg.).
 
-## Sezione 5: Decisioni straniere
+### Sezione 5: Decisioni straniere
 
-### Art. 149 <a id="art-149"></a>
+#### Art. 149 <a id="art-149"></a>
 
 <sup>1</sup> Le decisioni straniere concernenti pretese in materia di obbligazioni sono riconosciute in Svizzera se sono state pronunciate:
 
 - a. nello Stato in cui il convenuto era domiciliato o
-- b. nello Stato in cui il convenuto dimorava abitualmente, sempreché le pretese siano connesse con un’attività svolta in tale Sta-
-- to.
+- b. nello Stato in cui il convenuto dimorava abitualmente, sempreché le pretese siano connesse con un’attività svolta in tale Stato.
 
 <sup>2</sup> La decisione straniera è inoltre riconosciuta se:
 
-- a.[^art_149-1] concerne una prestazione contrattuale, è stata pronunciata nello Stato di adempimento della prestazione caratteristica e il convenuto non era domiciliato in Svizzera; b. concerne pretese derivanti da contratti con consumatori, è stata pronunciata nel domicilio o nella dimora abituale del consumatore e sono adempiute le condizioni di cui all’articolo 120 capoverso 1;
+- a.[^art_149-1] concerne una prestazione contrattuale, è stata pronunciata nello Stato di adempimento della prestazione caratteristica e il convenuto non era domiciliato in Svizzera;
+- b. concerne pretese derivanti da contratti con consumatori, è stata pronunciata nel domicilio o nella dimora abituale del consumatore e sono adempiute le condizioni di cui all’articolo 120 capoverso 1;
 - c. concerne pretese derivanti da un contratto di lavoro, è stata pronunciata nel luogo di lavoro o dell’azienda e il lavoratore non era domiciliato in Svizzera;
 - d. concerne pretese derivanti dall’esercizio di una stabile organizzazione ed è stata pronunciata nella sede della medesima;
 - e. concerne pretese derivanti da indebito arricchimento, è stata pronunciata nel luogo di commissione o di effetto dell’atto e il convenuto non era domiciliato in Svizzera o
 - f. concerne pretese derivanti da atto illecito, è stata pronunciata nel luogo di commissione o di effetto dell’atto e il convenuto non era domiciliato in Svizzera.
 
-[^art_149-1]: Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435). 
+[^art_149-1]: Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 ([RU **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1435](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
-## Capitolo 9a:[^capitolo_9a_65_trust-1] Trust
+## Capitolo 9*a*:**[^capitolo_9a_trust-1]** Trust
 
-[^capitolo_9a_65_trust-1]: Introdotto dall’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore dal 1° lug. 2007 (RU 2007 2849; FF 2006 517). 
+[^capitolo_9a_trust-1]: Introdotto dall’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust edal loro riconoscimento, in vigore dal 1° lug. 2007 ([RU **2007** 2849](https://fedlex.data.admin.ch/eli/oc/2007/374); [FF **2006** 517](https://fedlex.data.admin.ch/eli/fga/2006/54)).
 
 ### I. Definizione
 
-#### Art. 149a <a id="art-149a"></a>
+#### Art. 149*a* <a id="art-149a"></a>
 
 Per trust s’intendono i trust istituiti con atto giuridico ai sensi della Convenzione dell’Aia del 1° luglio 1985[^art_149a-1] relativa alla legge applicabile ai trust e al loro riconoscimento, indipendentemente dal fatto che siano stati provati per scritto conformemente all’articolo 3 della Convenzione.
 
-[^art_149a-1]: RS 0.221.371 
+[^art_149a-1]: [RS **0.221.371**](https://fedlex.data.admin.ch/eli/cc/2007/375)
 
 ### II. Competenza
 
-#### Art. 149b <a id="art-149b"></a>
+#### Art. 149*b* <a id="art-149b"></a>
 
 <sup>1</sup> In materia di trust è determinante la proroga di foro conformemente alle disposizioni del trust. La scelta o una relativa abilitazione contenuta in tali disposizioni va osservata soltanto se effettuata in forma scritta o altra forma che ne consenta la prova per testo. Salvo diversa stipulazione, il foro prorogato è esclusivo. L’articolo 5 capoverso 2 si applica per analogia.
 
@@ -1677,17 +1689,17 @@ Per trust s’intendono i trust istituiti con atto giuridico ai sensi della Conv
 
 ### III. Diritto applicabile
 
-#### Art. 149c <a id="art-149c"></a>
+#### Art. 149*c* <a id="art-149c"></a>
 
 <sup>1</sup> Il diritto applicabile ai trust è regolato dalla Convenzione dell’Aia del 1° luglio 1985[^art_149c-1] relativa alla legge applicabile ai trust ed al loro riconoscimento.
 
 <sup>2</sup> Il diritto applicabile designato dalla Convenzione è determinante anche per i trust per i quali, in virtù dell’articolo 5 della Convenzione, la stessa non è applicabile o, in virtù dell’articolo 13 della Convenzione, non vi è obbligo di riconoscimento.
 
-[^art_149c-1]: RS 0.221.371 
+[^art_149c-1]: [RS **0.221.371**](https://fedlex.data.admin.ch/eli/cc/2007/375)
 
 ### IV. Disposizioni speciali concernenti la pubblicità
 
-#### Art. 149d <a id="art-149d"></a>
+#### Art. 149*d* <a id="art-149d"></a>
 
 <sup>1</sup> Se i beni in trust sono iscritti a nome dei trustee nel registro fondiario, nel registro del naviglio o nel registro aeronautico, l’esistenza di un rapporto di trust può essere oggetto di una menzione.
 
@@ -1697,13 +1709,14 @@ Per trust s’intendono i trust istituiti con atto giuridico ai sensi della Conv
 
 ### V. Decisioni straniere
 
-#### Art. 149e <a id="art-149e"></a>
+#### Art. 149*e* <a id="art-149e"></a>
 
 <sup>1</sup> Le decisioni straniere in materia di trust sono riconosciute in Svizzera se:
 
-- a. sono state pronunciate da un tribunale validamente pattuito ai sensi dell’articolo 149b capoverso 1;
+- a. sono state pronunciate da un tribunale validamente pattuito ai sensi dell’articolo 149*b* capoverso 1;
 - b. sono state pronunciate nello Stato di domicilio, di dimora abituale o della stabile organizzazione del convenuto;
-- c. sono state pronunciate nello Stato di sede del trust; d. sono state pronunciate nello Stato al cui diritto è assoggettato il trust; o
+- c. sono state pronunciate nello Stato di sede del trust;
+- d. sono state pronunciate nello Stato al cui diritto è assoggettato il trust; o
 - e. sono riconosciute nello Stato di sede del trust e il convenuto non era domiciliato in Svizzera.
 
 <sup>2</sup> L’articolo 165 capoverso 2 si applica per analogia alle decisioni straniere concernenti pretese derivanti dall’emissione pubblica di titoli di partecipazione e di prestiti per mezzo di prospetti, circolari o analoghe pubblicazioni.
@@ -1732,7 +1745,7 @@ Per trust s’intendono i trust istituiti con atto giuridico ai sensi della Conv
 
 <sup>4</sup> …[^art_151-1]
 
-[^art_151-1]: Introdotto dall’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008 (RU 2010 1739; FF 2006 6593). Abrogato dal n. II 2 della LF del 28 set. 2012, con effetto dal 1° mag. 2013 (RU 2013 1103; FF 2011 6109). 
+[^art_151-1]: Introdotto dall’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)). Abrogato dal n. II 2 della LF del 28 set. 2012, con effetto dal 1° mag. 2013 ([RU **2013** 1103](https://fedlex.data.admin.ch/eli/oc/2013/250); [FF **2011** 6109](https://fedlex.data.admin.ch/eli/fga/2011/1111)).
 
 #### 2. Responsabilità per società estere
 
@@ -1777,7 +1790,7 @@ Fatti salvi gli articoli 156 a 161, il diritto applicabile alla società determi
 
 ### IV. Collegamenti speciali
 
-#### 1. Pretese derivanti dall’emissione
+#### 1. Pretese derivanti dall’emissione pubblica di titoli di partecipazione e di prestiti
 
 ##### Art. 156 <a id="art-156"></a>
 
@@ -1819,7 +1832,7 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 ##### a. Principio[^a_principio-1]
 
-[^a_principio-1]: Nuovo testo giusta l’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
+[^a_principio-1]: Nuovo testo giusta l’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 ([RU **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3765](https://fedlex.data.admin.ch/eli/fga/2000/921)).
 
 ###### Art. 161 <a id="art-161"></a>
 
@@ -1829,7 +1842,7 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 ##### b. Momento determinante[^b_momento_determinante-1]
 
-[^b_momento_determinante-1]: Nuovo testo giusta l’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
+[^b_momento_determinante-1]: Nuovo testo giusta l’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 ([RU **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3765](https://fedlex.data.admin.ch/eli/fga/2000/921)).
 
 ###### Art. 162 <a id="art-162"></a>
 
@@ -1839,8 +1852,8 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 <sup>3</sup> Prima di farsi iscrivere nel registro di commercio, la società di capitali deve provare, mediante una relazione di un perito revisore abilitato ai sensi della legge del 16 dicembre 2005[^art_162-1] sui revisori, che il capitale sociale è coperto secondo il diritto svizzero.[^art_162-2]
 
-[^art_162-1]: RS 221.302 
-[^art_162-2]: Nuovo testo giusta l’all. n. 4 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545). 
+[^art_162-1]: [RS **221.302**](https://fedlex.data.admin.ch/eli/cc/2007/533)
+[^art_162-2]: Nuovo testo giusta l’all. n. 4 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 #### 2. Trasferimento della società dalla Svizzera all’estero
 
@@ -1852,25 +1865,25 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 <sup>3</sup> Sono fatte salve le disposizioni sulle misure preventive di protezione in caso di conflitti internazionali ai sensi dell’articolo 61 della legge federale dell’8 ottobre 1982[^art_163-3] sull’approvvigionamento economico del Paese.
 
-[^art_163-1]: Nuovo testo giusta l’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
-[^art_163-2]: RS 221.301 
-[^art_163-3]: [RU 1983 931, 1992 288 all. n. 24, 1995 1018 1794, 1996 3371 all. 2 n. 1, 2001 1439, 
+[^art_163-1]: Nuovo testo giusta l’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 ([RU **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3765](https://fedlex.data.admin.ch/eli/fga/2000/921)).
+[^art_163-2]: [RS **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
+[^art_163-3]: [[RU **1983** 931](https://fedlex.data.admin.ch/eli/oc/1983/931_931_931), [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)all. n. 24, [**1995** 1018](https://fedlex.data.admin.ch/eli/oc/1995/1018_1018_1018)[1794](https://fedlex.data.admin.ch/eli/oc/1995/1794_1794_1794), [**1996** 3371](https://fedlex.data.admin.ch/eli/oc/1996/3371_3371_3371)all. 2 n. 1, [**2001** 1439](https://fedlex.data.admin.ch/eli/oc/2001/205), [**2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)all. n. 48, [**2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)all. 1 n. II 18, [**2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)I 15. [RU **2017** 3097](https://fedlex.data.admin.ch/eli/oc/2017/308)all. 2 n. I]. Vedi ora la Legge del 17 giu. 2016 ([RS **531**](https://fedlex.data.admin.ch/eli/cc/2017/308)).
 
 #### 3. Fusione
 
-##### a. Fusione con una società
+##### a. Fusione con una società svizzera
 
-###### Art. 163a[^art_163a-1] <a id="art-163a"></a>
+###### Art. 163*a*[^art_163a-1] <a id="art-163a"></a>
 
 <sup>1</sup> Se il diritto applicabile alla società straniera lo permette e le condizioni poste da tale diritto sono adempiute, una società svizzera può assumere una società straniera (incorporazione mediante immigrazione) o unirsi a essa in una nuova società svizzera (combinazione mediante immigrazione).
 
 <sup>2</sup> Per il rimanente la fusione soggiace al diritto svizzero.
 
-[^art_163a-1]: Introdotto dall’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
+[^art_163a-1]: Introdotto dall’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 ([RU **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3765](https://fedlex.data.admin.ch/eli/fga/2000/921)).
 
 ##### b. Fusione con una società straniera
 
-###### Art. 163b[^art_163b-1] <a id="art-163b"></a>
+###### Art. 163*b*[^art_163b-1] <a id="art-163b"></a>
 
 <sup>1</sup> Una società straniera può assumere una società svizzera (incorporazione mediante emigrazione) o unirsi a essa in una nuova società straniera (combinazione mediante emigrazione) se la società svizzera prova che:
 
@@ -1883,30 +1896,30 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 <sup>4</sup> Per il rimanente la fusione soggiace al diritto della società assuntrice straniera.
 
-[^art_163b-1]: Introdotto dall’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
-[^art_163b-2]: RS 221.301 
+[^art_163b-1]: Introdotto dall’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 ([RU **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3765](https://fedlex.data.admin.ch/eli/fga/2000/921)).
+[^art_163b-2]: [RS **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
 
 ##### c. Contratto di fusione
 
-###### Art. 163c[^art_163c-1] <a id="art-163c"></a>
+###### Art. 163*c*[^art_163c-1] <a id="art-163c"></a>
 
 <sup>1</sup> Il contratto di fusione deve ottemperare alle disposizioni imperative degli ordinamenti giuridici applicabili alle società partecipanti alla fusione, incluse le prescrizioni di forma.
 
 <sup>2</sup> Per il rimanente, il contratto è disciplinato dal diritto scelto dalle parti. In caso di omessa scelta del diritto applicabile, il contratto di fusione è regolato dal diritto dello Stato con il quale è più strettamente connesso. Si presume che la connessione più stretta sia quella con lo Stato il cui ordinamento giuridico disciplina la società assuntrice.
 
-[^art_163c-1]: Introdotto dall’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
+[^art_163c-1]: Introdotto dall’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 ([RU **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3765](https://fedlex.data.admin.ch/eli/fga/2000/921)).
 
-#### 4. Scissione e trasferimento
+#### 4. Scissione e trasferimento di patrimonio
 
-##### Art. 163d[^art_163d-1] <a id="art-163d"></a>
+##### Art. 163*d*[^art_163d-1] <a id="art-163d"></a>
 
-<sup>1</sup> Le disposizioni della presente legge relative alla fusione si applicano per analogia alla scissione e al trasferimento di patrimonio a cui partecipano una società svizzera e una società straniera. L’articolo 163b capoverso 3 non si applica al trasferimento di patrimonio.
+<sup>1</sup> Le disposizioni della presente legge relative alla fusione si applicano per analogia alla scissione e al trasferimento di patrimonio a cui partecipano una società svizzera e una società straniera. L’articolo 163*b* capoverso 3 non si applica al trasferimento di patrimonio.
 
 <sup>2</sup> Per il rimanente, la scissione e il trasferimento di patrimonio sono regolati dal diritto applicabile alla società che opera la scissione o che trasferisce il suo patrimonio a un altro soggetto giuridico.
 
-<sup>3</sup> Per quanto concerne il contratto di scissione, se le condizioni di cui all’articolo 163c capoverso 2 sono soddisfatte, si presume che esso sia disciplinato dal diritto applicabile alla società che opera la scissione. Tali norme si applicano per analogia al contratto di trasferimento.
+<sup>3</sup> Per quanto concerne il contratto di scissione, se le condizioni di cui all’articolo 163*c* capoverso 2 sono soddisfatte, si presume che esso sia disciplinato dal diritto applicabile alla società che opera la scissione. Tali norme si applicano per analogia al contratto di trasferimento.
 
-[^art_163d-1]: Introdotto dall’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
+[^art_163d-1]: Introdotto dall’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 ([RU **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3765](https://fedlex.data.admin.ch/eli/fga/2000/921)).
 
 #### 5. Disposizioni comuni
 
@@ -1921,33 +1934,33 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 - a. provare che la fusione o la scissione ha acquisito validità giuridica secondo il diritto applicabile alla società straniera; e
 - b.[^art_164-4] che un perito revisore abilitato attesti che la società straniera ha attribuito ai soci della società svizzera le quote sociali o i diritti societari cui hanno diritto oppure ha versato o garantito un conguaglio o un’indennità eventuali.
 
-[^art_164-1]: Nuovo testo giusta l’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
-[^art_164-2]: RS 221.301 
-[^art_164-3]: Nuovo testo giusta l’all. n. 4 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545). 
-[^art_164-4]: Nuovo testo giusta l’all. n. 4 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545). 
+[^art_164-1]: Nuovo testo giusta l’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 ([RU **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3765](https://fedlex.data.admin.ch/eli/fga/2000/921)).
+[^art_164-2]: [RS **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
+[^art_164-3]: Nuovo testo giusta l’all. n. 4 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_164-4]: Nuovo testo giusta l’all. n. 4 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ##### b. Luogo dell’esecuzione e foro
 
-###### Art. 164a[^art_164a-1] <a id="art-164a"></a>
+###### Art. 164*a*[^art_164a-1] <a id="art-164a"></a>
 
 <sup>1</sup> Se una società straniera assume una società svizzera, se si unisce a quest’ultima in una nuova società straniera o se una società svizzera opera una scissione in società straniere, l’azione tendente al controllo delle quote sociali e dei diritti societari di cui all’articolo 105 della legge del 3 ottobre 2003[^art_164a-2] sulla fusione può essere promossa anche presso la sede svizzera del soggetto giuridico trasferente.
 
 <sup>2</sup> Il luogo dell’esecuzione e il foro svizzeri sussistono dopo la cancellazione fino a quando i creditori o i titolari di quote siano stati soddisfatti o i loro crediti garantiti.
 
-[^art_164a-1]: Introdotto dall’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
-[^art_164a-2]: RS 221.301 
+[^art_164a-1]: Introdotto dall’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 ([RU **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3765](https://fedlex.data.admin.ch/eli/fga/2000/921)).
+[^art_164a-2]: [RS **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
 
 ##### c. Trasferimento, fusione, scissione e trasferimento di patrimonio all’estero
 
-###### Art. 164b[^art_164b-1] <a id="art-164b"></a>
+###### Art. 164*b*[^art_164b-1] <a id="art-164b"></a>
 
 La validità dell’assoggettamento di una società svizzera a un altro ordinamento giuridico straniero e della fusione, della scissione, della trasformazione e del trasferimento di patrimonio tra società straniere è riconosciuta in Svizzera se tali operazioni sono valide secondo i rispettivi ordinamenti giuridici.
 
-[^art_164b-1]: Introdotto dall’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
+[^art_164b-1]: Introdotto dall’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 ([RU **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3765](https://fedlex.data.admin.ch/eli/fga/2000/921)).
 
 ### VII. Decisioni straniere[^vii_decisioni_straniere-1]
 
-[^vii_decisioni_straniere-1]: Nuovo testo giusta l’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765). 
+[^vii_decisioni_straniere-1]: Nuovo testo giusta l’all. n. 4 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 ([RU **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3765](https://fedlex.data.admin.ch/eli/fga/2000/921)).
 
 #### Art. 165 <a id="art-165"></a>
 
@@ -1964,19 +1977,20 @@ La validità dell’assoggettamento di una società svizzera a un altro ordiname
 
 #### Art. 166[^art_166-1] <a id="art-166"></a>
 
-<sup>1</sup> Il decreto straniero di fallimento è riconosciuto ad istanza dell’amministrazione straniera del fallimento, del debitore o di un creditore se:
-
+- <sup>1 </sup>Il decreto straniero di fallimento è riconosciuto ad istanza dell’amministrazione straniera del fallimento, del debitore o di un creditore se:
 - a. è esecutivo nello Stato in cui è stato pronunciato;
 - b. non sussiste alcun motivo di rifiuto giusta l’articolo 27; e
-- c. è stato pronunciato: 1. nello Stato di domicilio del debitore, o
-- 2. nello Stato nel quale era situato il centro degli interessi principali del debitore, a condizione che questi non fosse domiciliato in Svizzera nel momento dell’apertura della procedura straniera.
+  è stato pronunciato:
+  - 1. nello Stato di domicilio del debitore, o
+  - 2. nello Stato nel quale era situato il centro degli interessi principali del debitore, a condizione che questi non fosse domiciliato in Svizzera nel momento dell’apertura della procedura straniera.
+- c.
 
 <sup>2</sup> Se il debitore ha una succursale in Svizzera, i procedimenti previsti dall’articolo 50 capoverso 1 della legge federale dell’11 aprile 1889[^art_166-2] sulla esecuzione e sul fallimento (LEF) sono ammissibili fino alla pubblicazione del riconoscimento secondo l’articolo 169 della presente legge.
 
 <sup>3</sup> Se è già stato aperto un procedimento secondo l’articolo 50 capoverso 1 LEF e il termine secondo l’articolo 250 LEF non è ancora scaduto, il procedimento è sospeso dopo il riconoscimento del decreto straniero di fallimento. I crediti già insinuati sono menzionati nella graduatoria della procedura di fallimento ancillare conformemente all’articolo 172. Le spese procedurali accumulate sono riportate nella procedura di fallimento ancillare.
 
-[^art_166-1]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
-[^art_166-2]: RS 281.1 
+[^art_166-1]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 ([RU **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3531](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
+[^art_166-2]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ### II. Procedura
 
@@ -1990,17 +2004,17 @@ La validità dell’assoggettamento di una società svizzera a un altro ordiname
 
 <sup>3</sup> I crediti del fallito sono considerati situati nel luogo di domicilio del suo debitore.
 
-[^art_167-1]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
-[^art_167-2]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
+[^art_167-1]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 ([RU **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3531](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
+[^art_167-2]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 ([RU **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3531](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 
 #### 2. Provvedimenti conservativi
 
 ##### Art. 168 <a id="art-168"></a>
 
-Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il tribunale può, su richiesta dell’instante, ordinare i provvedimenti conservativi di cui agli articoli 162 a 165 e 170 LEF[^art_168-1] [^art_168-2].
+Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il tribunale può, su richiesta dell’instante, ordinare i provvedimenti conservativi di cui agli articoli 162 a 165 e 170 LEF[^art_168-1][^art_168-2].
 
-[^art_168-1]: RS 281.1 
-[^art_168-2]: Nuova espr. giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). Di detta mod. é tenuto conto in tutto il presente testo. 
+[^art_168-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_168-2]: Nuova espr. giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 ([RU **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3531](https://fedlex.data.admin.ch/eli/fga/2017/1054)). Di detta mod. é tenuto conto in tutto il presente testo.
 
 #### 3. Pubblicazione
 
@@ -2010,8 +2024,8 @@ Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il t
 
 <sup>2</sup> Essa è comunicata all’ufficio di esecuzione, all’ufficio dei fallimenti, all’ufficio del registro fondiario e al registro di commercio del luogo di situazione dei beni, come anche, se è il caso, all’Istituto federale della proprietà intellettuale[^art_169-1]. La stessa norma vale per la chiusura e la sospensione della procedura di fallimento ancillare, per la revoca del fallimento e per la rinuncia all’esecuzione di una procedura di fallimento ancillare.[^art_169-2]
 
-[^art_169-1]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. 
-[^art_169-2]: Nuovo testo del per. giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
+[^art_169-1]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+[^art_169-2]: Nuovo testo del per. giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 ([RU **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3531](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 
 ### III. Conseguenze giuridiche
 
@@ -2025,7 +2039,7 @@ Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il t
 
 <sup>3</sup> La massa è liquidata con la procedura sommaria, sempreché né l’amministrazione straniera del fallimento né un creditore secondo l’articolo 172 capoverso 1 chiedano all’ufficio dei fallimenti, prima della ripartizione della somma ricavata, che si proceda secondo la procedura ordinaria di fallimento, fornendo una garanzia sufficiente per le spese presumibilmente non coperte.[^art_170-1]
 
-[^art_170-1]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
+[^art_170-1]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 ([RU **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3531](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 
 #### 2. Azione revocatoria
 
@@ -2033,10 +2047,10 @@ Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il t
 
 <sup>1</sup> L’azione revocatoria è regolata dagli articoli 285 a 292 LEF[^art_171-1]. Può essere proposta anche dall’amministrazione straniera del fallimento o da un creditore del fallito legittimato a tal fine.
 
-<sup>2</sup> Per il computo dei termini di cui agli articoli 285–288a e 292 LEF è determinante il momento dell’apertura del fallimento all’estero.[^art_171-2]
+<sup>2</sup> Per il computo dei termini di cui agli articoli 285–288*a* e 292 LEF è determinante il momento dell’apertura del fallimento all’estero.[^art_171-2]
 
-[^art_171-1]: RS 281.1 
-[^art_171-2]: Introdotto dal n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
+[^art_171-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_171-2]: Introdotto dal n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 ([RU **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3531](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 
 #### 3. Graduatoria
 
@@ -2052,9 +2066,9 @@ Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il t
 
 <sup>3</sup> Se un creditore è già stato parzialmente tacitato in un procedimento estero connesso con il fallimento, tale parte, dedotte le spese, è imputata al dividendo che gli spetta nel procedimento svizzero.
 
-[^art_172-1]: RS 281.1
-[^art_172-2]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
-[^art_172-3]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
+[^art_172-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_172-2]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 ([RU **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3531](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
+[^art_172-3]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 ([RU **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3531](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 
 #### 4. Ripartizione
 
@@ -2076,12 +2090,12 @@ Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il t
 
 <sup>2</sup> La stessa norma vale se la graduatoria non è esibita per la delibazione entro il termine fissato dal giudice.
 
-[^art_174-1]: RS 281.1 
-[^art_174-2]: Nuovo testo giusta l’all. n. 22 della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1). 
+[^art_174-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_174-2]: Nuovo testo giusta l’all. n. 22 della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 ([RU **1995** 1227](https://fedlex.data.admin.ch/eli/oc/1995/1227_1227_1227); [FF **1991** III 1](https://fedlex.data.admin.ch/eli/fga/1991/3_1_1_1)).
 
 #### 5. Rinuncia all’esecuzione di una procedura di fallimento ancillare
 
-##### Art. 174a[^art_174a-1] <a id="art-174a"></a>
+##### Art. 174*a*[^art_174a-1] <a id="art-174a"></a>
 
 <sup>1</sup> Ad istanza dell’amministrazione straniera del fallimento si può rinunciare a eseguire una procedura di fallimento ancillare se non sono stati insinuati crediti secondo l’articolo 172 capoverso 1.
 
@@ -2091,31 +2105,31 @@ Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il t
 
 <sup>4</sup> Se il tribunale ha rinunciato a eseguire una procedura di fallimento ancillare, l’amministrazione straniera del fallimento può, a condizione di rispettare il diritto svizzero, esercitare tutte le competenze che le spettano secondo il diritto dello Stato in cui il fallimento è stato aperto; può in particolare trasferire beni all’estero e stare in giudizio. Queste competenze non comprendono l’esercizio di attività sovrane, l’applicazione di mezzi coercitivi o il diritto di pronunciare sulle controversie.
 
-[^art_174a-1]: Introdotto dal n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
+[^art_174a-1]: Introdotto dal n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 ([RU **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3531](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 
-### IIIbis. Coordinamento
+### III<sup>bis</sup>. Coordinamento
 
-#### Art. 174b[^art_174b-1] <a id="art-174b"></a>
+#### Art. 174*b*[^art_174b-1] <a id="art-174b"></a>
 
 Nelle procedure materialmente connesse, le autorità e gli organi interessati possono coordinare i loro atti tra loro nonché con le autorità e gli organi stranieri.
 
-[^art_174b-1]: Introdotto dal n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
+[^art_174b-1]: Introdotto dal n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 ([RU **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3531](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 
-### IIIter. Riconoscimento di decisioni straniere su azioni revocatorie e di decisioni analoghe
+### III<sup>ter</sup>. Riconoscimento di decisioni straniere su azioni revocatorie e di decisioni analoghe
 
-#### Art. 174c[^art_174c-1] <a id="art-174c"></a>
+#### Art. 174*c*[^art_174c-1] <a id="art-174c"></a>
 
 Se sono strettamente connesse con un decreto di fallimento riconosciuto in Svizzera, le decisioni straniere sulle azioni revocatorie e su altri atti che danneggiano il creditore sono riconosciute secondo gli articoli 25–27, a condizione che siano state prese o riconosciute nello Stato da cui emana il decreto di fallimento e il convenuto non sia domiciliato in Svizzera.
 
-[^art_174c-1]: Introdotto dal n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
+[^art_174c-1]: Introdotto dal n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 ([RU **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3531](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 
 ### IV. Riconoscimento di concordati e di analoghi procedimenti stranieri
 
 #### Art. 175 <a id="art-175"></a>
 
-Se pronunciato dall’autorità competente, il decreto straniero che omologa il concordato o un analogo procedimento è riconosciuto in Svizzera. Gli articoli 166–170 e 174a–174c si applicano per analogia.[^art_175-1] I creditori domiciliati in Svizzera devono essere sentiti.
+Se pronunciato dall’autorità competente, il decreto straniero che omologa il concordato o un analogo procedimento è riconosciuto in Svizzera. Gli articoli 166–170 e 174*a*–174*c* si applicano per analogia.[^art_175-1] I creditori domiciliati in Svizzera devono essere sentiti.
 
-[^art_175-1]: Nuovo testo del per. giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531). 
+[^art_175-1]: Nuovo testo del per. giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 ([RU **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3531](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 
 ## Capitolo 12: Arbitrato internazionale
 
@@ -2123,14 +2137,15 @@ Se pronunciato dall’autorità competente, il decreto straniero che omologa il 
 
 #### Art. 176 <a id="art-176"></a>
 
-<sup>1</sup> Le disposizioni del presente capitolo si applicano ai tribunali arbitrali con sede in Svizzera sempreché, al momento della stipulazione del patto di arbitrato, almeno una parte non fosse domiciliata né dimorasse abitualmente in Svizzera.
+<sup>1</sup> Le disposizioni del presente capitolo si applicano ai tribunali arbitrali con sede in Svizzera sempreché, al momento della stipulazione, almeno una parte al patto di arbitrato non avesse né domicilio, né dimora abituale, né sede in Svizzera.[^art_176-1]
 
-<sup>2</sup> Le parti possono escludere l’applicabilità del presente capitolo mediante una dichiarazione esplicita nel patto d’arbitrato o in un accordo successivo e convenire di applicare la parte terza del CPC[^art_176-1].[^art_176-2]
+<sup>2</sup> Le parti possono escludere l’applicabilità del presente capitolo mediante una dichiarazione nel patto di arbitrato o in un accordo successivo e convenire di applicare la parte terza del CPC[^art_176-2]. Tale dichiarazione richiede la forma prevista dall’articolo 178 capoverso 1.[^art_176-3]
 
 <sup>3</sup> La sede del tribunale arbitrale è designata dalle parti o dall’istituzione arbitrale da loro indicata, altrimenti dagli arbitri medesimi.
 
-[^art_176-1]: RS 272
-[^art_176-2]: Nuovo testo giusta l’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_176-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_176-2]: [RS **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_176-3]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 ### II. Compromettibilità
 
@@ -2140,44 +2155,85 @@ Se pronunciato dall’autorità competente, il decreto straniero che omologa il 
 
 <sup>2</sup> Uno Stato, un’impresa dominata da uno Stato o un’organizzazione controllata da uno Stato non può, in quanto parte, invocare il proprio diritto per contestare la compromettibilità della causa oggetto del patto di arbitrato o la propria capacità di essere parte nel procedimento arbitrale.
 
-### III. Patto di arbitrato
+### III. Patto e clausole di arbitrato[^iii_patto_e_clausole_di_arbitrato-1]
+
+[^iii_patto_e_clausole_di_arbitrato-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### Art. 178 <a id="art-178"></a>
 
-<sup>1</sup> Il patto di arbitrato dev’essere fatto per scritto, per telegramma, telex, facsimile o altro mezzo di trasmissione che ne consenta la prova per testo.
+<sup>1</sup> Il patto di arbitrato dev’essere fatto per scritto o in un’altra forma che consenta la prova per testo.[^art_178-1]
 
 <sup>2</sup> Il patto è materialmente valido se conforme al diritto scelto dalle parti, al diritto applicabile all’oggetto litigioso, segnatamente a quello applicabile al contratto principale, o al diritto svizzero.
 
 <sup>3</sup> Contro il patto di arbitrato non può essere eccepita la nullità del contratto principale od il fatto ch’esso si riferisca a una lite non ancora sorta.
 
+<sup>4</sup> Alle clausole di arbitrato previste in negozi giuridici unilaterali o in statuti si applicano per analogia le disposizioni del presente capitolo.[^art_178-2]
+
+[^art_178-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_178-2]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+
 ### IV. Arbitri
 
-#### 1. Costituzione del tribunale arbitrale
+#### 1. Nomina e sostituzione
 
-##### Art. 179 <a id="art-179"></a>
+##### Art. 179[^art_179-1] <a id="art-179"></a>
 
-<sup>1</sup> Gli arbitri sono nominati, revocati e sostituiti giusta quanto pattuito fra le parti.
+<sup>1</sup> Gli arbitri sono nominati o sostituiti giusta quanto pattuito fra le parti. Salvo diversa pattuizione delle parti, il tribunale arbitrale si compone di tre membri: ciascuna parte nomina un arbitro e questi, a voto unanime, eleggono il terzo quale presidente.
 
-<sup>2</sup> Se tale pattuizione manca, può essere adito il giudice del luogo di sede del tribunale arbitrale; questi applica per analogia le disposizioni del CPC[^art_179-1] concernenti la designazione, la destituzione o la sostituzione degli arbitri.[^art_179-2]
+<sup>2</sup> Se tale pattuizione manca o se gli arbitri non possono essere nominati o sostituiti per altri motivi, può essere adito il giudice del luogo di sede del tribunale arbitrale. Se le parti non hanno determinato la sede o hanno semplicemente convenuto che il tribunale arbitrale ha sede in Svizzera, è competente il giudice adito per primo.
 
-<sup>3</sup> Il giudice cui è stata affidata la nomina di un arbitro soddisfa tale richiesta eccetto che, da un esame sommario, risulti che le parti non sono legate da un patto d’arbitrato.
+<sup>3</sup> Il giudice cui è stata affidata la nomina o la sostituzione di un arbitro soddisfa tale richiesta eccetto che, da un esame sommario, risulti che le parti non sono legate da un patto di arbitrato.
 
-[^art_179-1]: RS 272
-[^art_179-2]: Nuovo testo giusta l’all. 1 n. II 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+<sup>4</sup> Ad istanza di parte, il giudice adotta i provvedimenti necessari alla costituzione del tribunale arbitrale se le parti o gli arbitri non adempiono i loro obblighi entro 30 giorni da quando ne sono stati richiesti.
+
+<sup>5</sup> In caso di arbitrato concernente più parti, il giudice può nominare tutti gli arbitri.
+
+<sup>6</sup> La persona proposta quale arbitro deve rivelare senza indugio l’esistenza di circostanze che potrebbero far dubitare legittimamente della sua indipendenza o imparzialità. Tale obbligo sussiste durante l’intero procedimento.
+
+[^art_179-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### 2. Ricusa
+
+#### a. Motivi[^a_motivi-1]
+
+[^a_motivi-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+
+##### b. Procedura
+
+#### 3. Destituzione
 
 ##### Art. 180 <a id="art-180"></a>
 
 <sup>1</sup> Un arbitro può essere ricusato se:
 
 - a. non soddisfa ai requisiti convenuti dalle parti;
-- b. vi è una causa di ricusa contemplata dall’ordinamento procedurale convenuto dalle parti o
-- c. vi sono circostanze tali da far dubitare legittimamente della sua indipendenza.
+- b.[^art_180-1] vi è un motivo di ricusa contemplato dall’ordinamento procedurale convenuto dalle parti; o
+- c.[^art_180-2] vi sono circostanze tali da far dubitare legittimamente della sua indipendenza o imparzialità.
 
-<sup>2</sup> Una parte può ricusare un arbitro da lei nominato, o alla cui nomina ha partecipato, soltanto per cause di cui è venuta a conoscenza dopo la nomina. La causa di ricusa dev’essere comunicata senza indugio al tribunale arbitrale e all’altra parte.
+<sup>2</sup> Una parte può ricusare un arbitro da lei nominato, o alla cui nomina ha partecipato, unicamente per motivi di cui, nonostante abbia usato la dovuta attenzione, è venuta a conoscenza soltanto dopo la nomina.[^art_180-3]
 
-<sup>3</sup> Ove le parti non abbiano disciplinato la procedura di ricusa, i casi controversi sono decisi definitivamente dal giudice del luogo di sede del tribunale arbitrale.
+<sup>3</sup> *...*[^art_180-4]
+
+**Art. 180**a*[^art_180-5]*
+
+<sup>1</sup> Salvo diversa pattuizione delle parti e purché il procedimento arbitrale non sia ancora concluso, l’istanza di ricusa, scritta e motivata, dev’essere proposta all’arbitro ricusato e comunicata agli altri arbitri entro 30 giorni dal momento in cui l’instante è venuto a conoscenza del motivo di ricusa o avrebbe potuto venirne a conoscenza usando la dovuta attenzione.
+
+<sup>2</sup> Entro 30 giorni dal deposito dell’istanza di ricusa, l’instante può chiedere la ricusa al giudice. Questi decide definitivamente.
+
+<sup>3</sup> Salvo diversa pattuizione delle parti, durante la procedura di ricusa il tribunale arbitrale può continuare il procedimento fino e compresa la pronuncia del lodo, senza escludere l’arbitro ricusato.
+
+**Art. 180**b*[^art_180-6]*
+
+<sup>1</sup> Ciascun arbitro può essere destituito per accordo tra le parti.
+
+<sup>2</sup> Se un arbitro non si dimostra in grado di adempiere i suoi compiti in un termine utile o di agire con la cura richiesta dalle circostanze, una parte può, salvo diversa pattuizione, chiederne la destituzione al giudice con istanza scritta e motivata. Il giudice decide definitivamente.
+
+[^art_180-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_180-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_180-3]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_180-4]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_180-5]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_180-6]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 ### V. Litispendenza
 
@@ -2197,15 +2253,21 @@ Il procedimento arbitrale è pendente appena una parte adisca l’arbitro o gli 
 
 <sup>3</sup> Indipendentemente dalla procedura scelta, il tribunale arbitrale deve garantire in ogni caso la parità di trattamento delle parti, nonché il loro diritto d’essere sentite in contraddittorio.
 
+<sup>4</sup> La parte che prosegue il procedimento arbitrale senza eccepire immediatamente una violazione di regole procedurali che ha constatato o che avrebbe potuto constatare usando la dovuta attenzione, non può più invocarla in un secondo tempo.[^art_182-1]
+
+[^art_182-1]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+
 #### 2. Provvedimenti cautelari e conservativi
 
 ##### Art. 183 <a id="art-183"></a>
 
 <sup>1</sup> Salvo diversa pattuizione delle parti, il tribunale arbitrale può, ad istanza di parte, ordinare provvedimenti cautelari o conservativi.
 
-<sup>2</sup> Se la parte contro cui è ordinato il provvedimento non vi si sottopone spontaneamente, il tribunale arbitrale può chiedere la collaborazione del giudice competente; questi applica il suo proprio diritto.
+<sup>2</sup> Se la parte contro cui è ordinato il provvedimento non vi si sottopone spontaneamente, il tribunale arbitrale o una parte può chiedere la collaborazione del giudice competente; questi applica il suo proprio diritto.[^art_183-1]
 
 <sup>3</sup> Il tribunale arbitrale o il giudice possono subordinare l’attuazione dei provvedimenti cautelari o conservativi alla prestazione di adeguate garanzie.
+
+[^art_183-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### 3. Assunzione delle prove
 
@@ -2213,13 +2275,28 @@ Il procedimento arbitrale è pendente appena una parte adisca l’arbitro o gli 
 
 <sup>1</sup> Il tribunale arbitrale procede lui stesso all’assunzione delle prove.
 
-<sup>2</sup> Se per l’esecuzione della procedura probatoria è necessaria l’assistenza delle autorità giudiziarie dello Stato, il tribunale arbitrale o, con il suo consenso, una parte può chiedere la collaborazione del giudice del luogo di sede del tribunale arbitrale; questo giudice applica il suo proprio diritto.
+<sup>2</sup> Se per l’esecuzione della procedura probatoria è necessaria l’assistenza delle autorità giudiziarie dello Stato, il tribunale arbitrale o, con il suo consenso, una parte può chiedere la collaborazione del giudice del luogo di sede del tribunale arbitrale.[^art_184-1]
+
+<sup>3</sup> Il giudice applica il suo proprio diritto. Ad istanza di parte può applicare o considerare altre forme procedurali.[^art_184-2]
+
+[^art_184-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_184-2]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### 4. Ulteriore collaborazione del giudice
+
+#### 5. Collaborazione del giudice in procedimenti arbitrali esteri
 
 ##### Art. 185 <a id="art-185"></a>
 
 Se è necessaria un’ulteriore collaborazione giudiziale, il giudice competente è quello del luogo di sede del tribunale arbitrale.
+
+**Art. 185**a*[^art_185-1]*
+
+<sup>1</sup> Un tribunale arbitrale con sede all’estero o una parte a un procedimento arbitrale estero può chiedere la collaborazione del giudice del luogo in cui deve essere eseguito un provvedimento cautelare o conservativo. L’articolo 183 capoversi 2 e 3 si applica per analogia.
+
+<sup>2</sup> Un tribunale arbitrale con sede all’estero o, con il suo consenso, una parte a un procedimento arbitrale estero può chiedere la collaborazione del giudice del luogo in cui si deve procedere all’assunzione delle prove. L’articolo 184 capoversi 2 e 3 si applica per analogia.
+
+[^art_185-1]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 ### VII. Competenza
 
@@ -2233,17 +2310,21 @@ Se è necessaria un’ulteriore collaborazione giudiziale, il giudice competente
 
 <sup>3</sup> Sulla propria competenza il tribunale arbitrale decide di regola in via pregiudiziale.
 
-[^art_186-1]: Introdotto dal n. I della LF del 6 ott. 2006 (Arbitrato. Competenza), in vigore dal 1° mar. 2007 (RU 2007 387; FF 2006 4295 4309). 
+[^art_186-1]: Introdotto dal n. I della LF del 6 ott. 2006 (Arbitrato. Competenza), in vigore dal 1° mar. 2007 ([RU **2007** 387](https://fedlex.data.admin.ch/eli/oc/2007/75); [FF **2006** 4295](https://fedlex.data.admin.ch/eli/fga/2006/551)[4309](https://fedlex.data.admin.ch/eli/fga/2006/553)).
 
-### VIII. Decisione nel merito
+### VIII. Lodo
 
-#### 1. Diritto applicabile
+#### 1. Diritto applicabile[^1_diritto_applicabile-1]
+
+[^1_diritto_applicabile-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 ##### Art. 187 <a id="art-187"></a>
 
-<sup>1</sup> Il tribunale arbitrale decide la controversia secondo il diritto scelto dalle parti o, in subordine, secondo il diritto con cui la fattispecie è più strettamente connessa.
+<sup>1</sup> Il tribunale arbitrale decide la controversia secondo le norme giuridiche scelte dalle parti o, in subordine, secondo le norme giuridiche con cui la fattispecie è più strettamente connessa.[^art_187-1]
 
 <sup>2</sup> Le parti possono autorizzare il tribunale arbitrale a decidere secondo equità.
+
+[^art_187-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### 2. Decisione parziale
 
@@ -2251,7 +2332,9 @@ Se è necessaria un’ulteriore collaborazione giudiziale, il giudice competente
 
 Salvo diversa pattuizione delle parti, il tribunale arbitrale può emettere decisioni parziali.
 
-#### 3. Lodo
+#### 3. Procedura e forma[^3_procedura_e_forma-1]
+
+[^3_procedura_e_forma-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 ##### Art. 189 <a id="art-189"></a>
 
@@ -2259,9 +2342,21 @@ Salvo diversa pattuizione delle parti, il tribunale arbitrale può emettere deci
 
 <sup>2</sup> In mancanza di un tale pattuizione, il lodo è emesso a maggioranza di voti o, in subordine, dal presidente del tribunale arbitrale. È steso per scritto, motivato, datato e firmato. La firma del presidente è sufficiente.
 
-### IX. Carattere definitivo. Impugnazione
+#### 4. Rettifica, interpretazione e completamento
 
-#### 1. Principio
+##### Art. 189*a*[^art_189a-1] <a id="art-189a"></a>
+
+<sup>1</sup> Salvo diversa pattuizione delle parti, ciascuna parte può chiedere al tribunale arbitrale, entro 30 giorni dalla notificazione del lodo, di rettificare errori di redazione e di calcolo nel lodo, interpretarne determinate parti o emanare un lodo complementare su pretese che, pur fatte valere nel procedimento arbitrale, non sono state oggetto di trattazione nel lodo. Entro lo stesso termine il tribunale arbitrale può procedere di sua iniziativa a rettifiche, interpretazioni o completamenti.
+
+<sup>2</sup> La richiesta non sospende i termini d’impugnazione. Per la parte del lodo rettificata, interpretata o completata decorre un nuovo termine d’impugnazione.
+
+[^art_189a-1]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+
+### IX. Carattere definitivo, impugnazione, revisione
+
+#### 1. Impugnazione[^1_impugnazione-1]
+
+[^1_impugnazione-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 ##### Art. 190 <a id="art-190"></a>
 
@@ -2277,34 +2372,56 @@ Salvo diversa pattuizione delle parti, il tribunale arbitrale può emettere deci
 
 <sup>3</sup> Le decisioni pregiudiziali possono essere impugnate soltanto in virtù del capoverso 2 lettere a e b; il termine di ricorso decorre dalla notificazione della decisione.
 
-#### 2. Autorità di ricorso
+<sup>4</sup> Il termine di ricorso è di 30 giorni dalla notificazione del lodo.[^art_190-1]
+
+[^art_190-1]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+
+#### 2. Revisione
+
+##### Art. 190*a*[^art_190a-1] <a id="art-190a"></a>
+
+<sup>1</sup> Una parte può chiedere la revisione di un lodo se:
+
+- a. ha successivamente appreso fatti rilevanti o trovato mezzi di prova decisivi che non ha potuto allegare nella procedura precedente nonostante abbia usato la dovuta attenzione, esclusi i fatti e mezzi di prova sorti dopo la pronuncia del lodo;
+- b. da un procedimento penale risulta che il lodo a lei sfavorevole è stato influenzato da un crimine o da un delitto; non occorre che sia stata pronunciata una condanna dal giudice penale; se il procedimento penale non può essere esperito, la prova può essere addotta in altro modo;
+- c. nonostante sia stata usata la dovuta attenzione, un motivo di ricusa ai sensi dell’articolo 180 capoverso 1 lettera c è stato scoperto soltanto dopo la chiusura del procedimento arbitrale e non si dispone di un altro rimedio giuridico.
+
+<sup>2</sup> La domanda di revisione dev’essere presentata entro 90 giorni dalla scoperta del motivo di revisione. Dopo dieci anni dal passaggio in giudicato del lodo, la revisione non può più essere chiesta, salvo nel caso di cui al capoverso 1 lettera b.
+
+[^art_190a-1]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+
+#### 3. Autorità di ricorso e di revisione
 
 ##### Art. 191[^art_191-1] <a id="art-191"></a>
 
-L’unica autorità di ricorso è il Tribunale federale. La procedura è retta dall’articolo 77 della legge del 17 giugno 2005[^art_191-2] sul Tribunale federale.
+L’unica autorità di ricorso e di revisione è il Tribunale federale. Le procedure sono rette dagli articoli 77 e 119*a* della legge del 17 giugno 2005[^art_191-2] sul Tribunale federale.
 
-[^art_191-1]: Nuovo testo giusta l’all. n. 8 della L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764). 
-[^art_191-2]: RS 173.110
+[^art_191-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_191-2]: [RS **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
 
 ### X. Rinuncia all’impugnazione
 
 #### Art. 192 <a id="art-192"></a>
 
-<sup>1</sup> Qualora non abbiano il domicilio, la dimora abituale o una stabile organizzazione in Svizzera, le parti possono, con dichiarazione espressa nel patto di arbitrato o in un successivo accordo scritto, escludere completamente l’impugnabilità delle decisioni arbitrali; possono anche escludere soltanto alcune delle impugnative previste nell’articolo 190 capoverso 2.
+<sup>1</sup> Qualora non abbiano il domicilio, la dimora abituale o la sede in Svizzera, mediante una dichiarazione nel patto di arbitrato o in un accordo successivo, le parti possono escludere parzialmente o completamente l’impugnazione delle decisioni arbitrali; non possono tuttavia escludere una revisione secondo l’articolo 190*a* capoverso 1 lettera b. L’accordo richiede la forma prevista dall’articolo 178 capoverso 1.[^art_192-1]
 
-<sup>2</sup> Se le parti hanno escluso completamente l’impugnabilità di una decisione e questa dev’essere eseguita in Svizzera, si applica per analogia la convenzione di Nuova York del 10 giugno 1958[^art_192-1] concernente il riconoscimento e l’esecuzione delle sentenze arbitrali estere.
+<sup>2</sup> Se le parti hanno escluso completamente l’impugnabilità di una decisione e questa dev’essere eseguita in Svizzera, si applica per analogia la convenzione di Nuova York del 10 giugno 1958[^art_192-2] concernente il riconoscimento e l’esecuzione delle sentenze arbitrali estere.
 
-[^art_192-1]: RS 0.277.12 
+[^art_192-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_192-2]: [RS **0.277.12**](https://fedlex.data.admin.ch/eli/cc/1965/795_799_793)
 
 ### XI. Deposito e attestazione dell’esecutività
 
 #### Art. 193 <a id="art-193"></a>
 
-<sup>1</sup> Ogni parte può, a sue spese, depositare un esemplare del lodo presso il tribunale svizzero del luogo di sede del tribunale arbitrale.
+<sup>1</sup> Ogni parte può, a sue spese, depositare un esemplare del lodo presso il giudice del luogo di sede del tribunale arbitrale.[^art_193-1]
 
-<sup>2</sup> Ad istanza di una parte, il tribunale attesta l’esecutività.
+<sup>2</sup> Ad istanza di una parte, il giudice del luogo di sede del tribunale arbitrale attesta l’esecutività.[^art_193-2]
 
 <sup>3</sup> Ad istanza di una parte, il tribunale arbitrale attesta che il lodo è stato pronunciato secondo le disposizioni della presente legge; siffatta attestazione equivale a deposito giudiziale.
+
+[^art_193-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_193-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 ### XII. Lodi stranieri
 
@@ -2312,83 +2429,85 @@ L’unica autorità di ricorso è il Tribunale federale. La procedura è retta d
 
 Il riconoscimento e l’esecuzione di lodi stranieri sono regolati dalla convenzione di Nuova York del 10 giugno 1958[^art_194-1] concernente il riconoscimento e l’esecuzione delle sentenze arbitrali estere.
 
-[^art_194-1]: RS 0.277.12 
+[^art_194-1]: [RS **0.277.12**](https://fedlex.data.admin.ch/eli/cc/1965/795_799_793)
 
-## Capitolo 13: Disposizioni finali Sezione 1: Abrogazioni e modificazioni 
+## Capitolo 13: Disposizioni finali
 
-### Art. 195 <a id="art-195"></a>
+### Sezione 1: Abrogazioni e modificazioni
+
+#### Art. 195 <a id="art-195"></a>
 
 Le abrogazioni e modificazioni del diritto federale vigente sono date nell’allegato, parte integrante della presente legge.
 
-## Sezione 2: Disposizioni transitorie
+### Sezione 2: Disposizioni transitorie
 
-### I. Irretroattività
+#### I. Irretroattività
 
-#### Art. 196 <a id="art-196"></a>
+##### Art. 196 <a id="art-196"></a>
 
 <sup>1</sup> Gli effetti giuridici di fatti o atti giuridici sorti e conclusi prima dell’entrata in vigore della presente legge sono regolati dal diritto previgente.
 
 <sup>2</sup> Gli effetti giuridici di fatti o atti giuridici sorti prima, ma che perdurano dopo l’entrata in vigore della presente legge, sono regolati, fino a detta entrata in vigore, dal diritto previgente. Dall’entrata in vigore della presente legge, sono regolati dal nuovo diritto.
 
-### II. Diritto transitorio
+#### II. Diritto transitorio
 
-#### 1. Competenza
+##### 1. Competenza
 
-##### Art. 197 <a id="art-197"></a>
+###### Art. 197 <a id="art-197"></a>
 
 <sup>1</sup> Per le azioni od istanze pendenti al momento dell’entrata in vigore della presente legge rimangono competenti i tribunali o le autorità svizzeri aditi, anche se non più competenti in virtù della presente legge.
 
 <sup>2</sup> Le azioni od istanze respinte, per difetto di competenza, da tribunali o autorità svizzeri prima dell’entrata in vigore della presente legge possono essere riproposte ove la presente legge preveda una tale competenza e la pretesa giuridica possa essere ancora fatta valere.
 
-#### 2. Diritto applicabile
+##### 2. Diritto applicabile
 
-##### Art. 198 <a id="art-198"></a>
+###### Art. 198 <a id="art-198"></a>
 
 Il diritto applicabile alle azioni od istanze pendenti in prima istanza al momento dell’entrata in vigore della presente legge è determinato da quest’ultima.
 
-#### 3. Riconoscimento e esecuzione di decisioni straniere
+##### 3. Riconoscimento e esecuzione di decisioni straniere
 
-##### Art. 199 <a id="art-199"></a>
+###### Art. 199 <a id="art-199"></a>
 
 Se l’istanza di riconoscimento o esecuzione di una decisione straniera è pendente al momento dell’entrata in vigore della presente legge, i presupposti per il riconoscimento o l’esecuzione sono regolati dalla presente legge.
 
-## Sezione 3: Referendum ed entrata in vigore
+### Sezione 3: Referendum ed entrata in vigore
 
-### Art. 200 <a id="art-200"></a>
+#### Art. 200 <a id="art-200"></a>
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore. Allegato
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-## Abrogazione e modifica di atti legislativi
+Data dell’entrata in vigore: 1° gennaio 1989[^art_200-1]
 
-## I. Abrogazioni
+[^art_200-1]: DCF del 27 ott. 1988.
+
+## Allegato
+
+### Abrogazione e modifica di atti legislativi
+
+#### I. Abrogazioni
 
 Sono abrogati:
 
 - a. la legge federale del 25 giugno 1891[^i_abrogazioni-1] sui rapporti di diritto civile dei domiciliati e dei dimoranti;
-- b. l’articolo 418b capoverso 2 del Codice delle obbligazioni[^i_abrogazioni-2];
+- b. l’articolo 418*b* capoverso 2 del Codice delle obbligazioni[^i_abrogazioni-2];
 - c. l’articolo 14 delle disposizioni finali e transitorie dei titoli XXIV a XXXIII del Codice delle obbligazioni;
 - d. l’articolo 85 della legge federale del 19 dicembre 1958[^i_abrogazioni-3] sulla circolazione stradale;
 - e. l’articolo 30 della legge federale 26 settembre 1890[^i_abrogazioni-4] sulla protezione delle marche di fabbrica e di commercio, delle indicazioni di provenienza di merci e delle distinzioni industriali;
 - f. l’articolo 14 capoverso 3 della legge federale del 30 marzo 1900[^i_abrogazioni-5] sui disegni e modelli industriali;
 - g. l’articolo 41 capoverso 2 della legge federale del 20 marzo 1975[^i_abrogazioni-6] sulla protezione delle nuove piante.
 
-[^i_abrogazioni-1]: [CS 2 723; RU 1972 2653 n. II 1, 1977 237 n. II 1, 1986 122 n. II 1] 
-[^i_abrogazioni-2]: RS 220 
-[^i_abrogazioni-3]: RS 741.01 
-[^i_abrogazioni-4]: [CS 2 829; RU 1951 931 art. 1, 1971 1617, 1992 288 all. n. 8. RS 232.11 art. 74] 
-[^i_abrogazioni-5]: [CS 2 857; RU 1962 479, 1988 1776 all. n. I lett. f, 1992 288 all. n. 9, 1995 1784 5050 all. n. 3. RU 2002 1456 all. n. 1]. 
-[^i_abrogazioni-6]: RS 232.16 
+[^i_abrogazioni-1]: [CS **2** 723; [RU **1972** 2653](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653)n. II 1, [**1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237)n. II 1, [**1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)n. II 1]
+[^i_abrogazioni-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^i_abrogazioni-3]: [RS **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
+[^i_abrogazioni-4]: [CS **2** 829; [RU **1951** 931](https://fedlex.data.admin.ch/eli/oc/1951/903_906_931)art. 1, [**1971** 1617](https://fedlex.data.admin.ch/eli/oc/1971/1617_1617_1617), [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)all. n. 8. [RS **232.11**](https://fedlex.data.admin.ch/eli/cc/1993/274_274_274)art. 74]
+[^i_abrogazioni-5]: [CS **2** 857; [RU **1962** 479](https://fedlex.data.admin.ch/eli/oc/1962/459_465_479), [**1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776)all. n. I lett. f, [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)all. n. 9, [**1995** 1784](https://fedlex.data.admin.ch/eli/oc/1995/1784_1784_1784)[5050](https://fedlex.data.admin.ch/eli/oc/1995/5050_5050_5050)all. n. 3. [RU **2002** 1456](https://fedlex.data.admin.ch/eli/oc/2002/226)all. n. 1].
+[^i_abrogazioni-6]: [RS **232.16**](https://fedlex.data.admin.ch/eli/cc/1977/862_862_862)
 
-## II. Modifiche
+#### II. Modifiche
 
 …[^ii_modifiche-1]
 
-[^ii_modifiche-1]: Le mod. possono essere consultate alla RU 1988 1776.
-
-<sup>2006</sup> 2197 all. n. 48, 2010 1881 all. 1 n. II 18, 2012 3655 I 15. RU 2017 3097 all. 2 n. I]. Vedi ora la Legge del 17 giu. 2016 (RS 531). 
-
-Data dell’entrata in vigore: 1° gennaio 1989118
-
-<sup>118</sup> DCF del 27 ott. 1988. 
+[^ii_modifiche-1]: Le mod. possono essere consultate alla [RU **1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776).
