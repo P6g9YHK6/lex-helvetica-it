@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 96](https://img.shields.io/badge/Atti-96-A3261F)
+![Atti: 97](https://img.shields.io/badge/Atti-97-A3261F)
 
 ## Atti
 
@@ -69,6 +69,7 @@
 | [0.741.619.349.6](0.741.619.349.6%20Scambio%20di%20lettere%20con%20la%20Francia%20concernente%20la%20sostituzione%20d%27un%27autolinea%20alla%20ferrovia%E2%80%A6%20%281965%29.md) | Scambio di lettere del 24 luglio 1965 tra la Svizzera e la Francia concernente la sostituzione d'un'autolinea alla ferrovia Nyon-Crassier-Divonne |  | 1965-07-24 | 1965-07-24 ([RU 1965 813](https://fedlex.data.admin.ch/eli/oc/1965/815_819_813)) |
 | [0.741.619.349.7](0.741.619.349.7%20Accordo%20con%20la%20Francia%20sul%20regime%20della%20strada%20internazionale%20da%20Grand%20Lucelle%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Accordo del 29 gennaio 1937 tra la Svizzera e la Francia sul regime della strada internazionale da Grand Lucelle a Klösterli (con Protocollo finale) |  | 1938-02-05 | 1938-02-05 ([RU 54 86](https://fedlex.data.admin.ch/eli/oc/54/82_82_86)) |
 | [0.741.619.360](0.741.619.360%20Accordo%20con%20il%20Governo%20della%20Georgia%20relativo%20ai%20trasporti%20internazionali%20su%20strada%20di%20persone%E2%80%A6%20%282001%29.md) | Accordo del 5 luglio 2001 tra il Consiglio federale svizzero e il Governo della Georgia relativo ai trasporti internazionali su strada di persone e merci |  | 2003-07-09 | 2003-07-09 ([RU 2004 1161](https://fedlex.data.admin.ch/eli/oc/2004/136)) |
+| [0.741.619.367](0.741.619.367%20Accordo%20con%20il%20Governo%20del%20Regno%20Unito%20di%20Gran%20Bretagna%20e%20d%27Irlanda%20del%20Nord%20relativo%20ai%E2%80%A6%20%282019%29.md) | Accordo del 25 gennaio 2019 tra il Consiglio federale svizzero e il Governo del Regno Unito di Gran Bretagna e d'Irlanda del Nord relativo ai trasporti internazionali su strada di persone e di merci |  | 2021-01-01 | 2021-01-01 ([RU 2020 6537](https://fedlex.data.admin.ch/eli/oc/2020/1064)) |
 | [0.741.619.372](0.741.619.372%20Accordo%20con%20il%20Regno%20di%20Grecia%20concernente%20i%20trasporti%20internazionali%20su%20strada%20%281970%29.md) | Accordo dell'8 agosto 1970 tra la Confederazione Svizzera e il Regno di Grecia concernente i trasporti internazionali su strada |  | 1971-09-06 | 1971-09-06 ([RU 1971 1628](https://fedlex.data.admin.ch/eli/oc/1971/1628_1628_1628)) |
 | [0.741.619.418](0.741.619.418%20Accordo%20con%20il%20Governo%20della%20Repubblica%20popolare%20d%27Ungheria%20concernente%20i%20trasporti%E2%80%A6%20%281980%29.md) | Accordo del 16 gennaio 1980 tra il Consiglio federale svizzero e il Governo della Repubblica popolare d'Ungheria concernente i trasporti internazionali su strada |  | 1980-08-24 | 1992-07-30 ([RU 1999 1865](https://fedlex.data.admin.ch/eli/oc/1999/307)) |
 | [0.741.619.467](0.741.619.467%20Accordo%20con%20il%20Governo%20ascemita%20di%20Giordania%20relativo%20ai%20trasporti%20internazionali%20stradali%E2%80%A6%20%281984%29.md) | Accordo del 3 settembre 1984 tra il Consiglio federale svizzero e il Governo ascemita di Giordania relativo ai trasporti internazionali stradali di viaggiatori e di merci |  | 1987-11-23 | 1987-11-23 ([RU 1988 279](https://fedlex.data.admin.ch/eli/oc/1988/279_279_279)) |
