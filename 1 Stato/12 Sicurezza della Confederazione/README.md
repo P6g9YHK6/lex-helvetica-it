@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [120](120%20Legge%20federale%20sulle%20misure%20per%20la%20salvaguardia%20della%20sicurezza%20interna%20%28LMSI%29.md) | Legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna (LMSI) | LMSI | 1998-07-01 | 2018-01-01 ([RU 2017 2297](https://fedlex.data.admin.ch/eli/oc/2017/215)) |
+| [120](120%20Legge%20federale%20sulle%20misure%20per%20la%20salvaguardia%20della%20sicurezza%20interna%20%28LMSI%29.md) | Legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna (LMSI) | LMSI | 1998-07-01 | 2021-01-01 ([RU 2016 4277](https://fedlex.data.admin.ch/eli/oc/2016/714)) |
 | [120.4](120.4%20Ordinanza%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP%29.md) | Ordinanza del 4 marzo 2011 sui controlli di sicurezza relativi alle persone (OCSP) | OCSP | 2011-04-01 | 2017-09-01 ([RU 2017 4151](https://fedlex.data.admin.ch/eli/oc/2017/495)) |
 | [120.421](120.421%20Ordinanza%20della%20Cancelleria%20federale%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP-CaF%29.md) | Ordinanza della Cancelleria federale del 30 novembre 2011 sui controlli di sicurezza relativi alle persone (OCSP-CaF) | OCSP-CaF | 2012-01-01 | 2016-06-01 ([RU 2016 1365](https://fedlex.data.admin.ch/eli/oc/2016/269)) |
 | [120.422](120.422%20Ordinanza%20del%20DEFR%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP-DEFR%29.md) | Ordinanza del DEFR del 2 novembre 2011 sui controlli di sicurezza relativi alle persone (OCSP-DEFR) | OCSP-DEFR | 2012-01-01 | 2013-06-01 ([RU 2013 1335](https://fedlex.data.admin.ch/eli/oc/2013/311)) |
