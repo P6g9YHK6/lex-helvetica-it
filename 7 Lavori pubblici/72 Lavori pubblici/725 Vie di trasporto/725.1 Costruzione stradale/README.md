@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [725.11](725.11%20Legge%20federale%20sulle%20strade%20nazionali%20%28LSN%29.md) | Legge federale dell'8 marzo 1960 sulle strade nazionali (LSN) | LSN | 1960-06-21 | 2018-01-01 ([RU 2017 6825](https://fedlex.data.admin.ch/eli/oc/2017/761)) |
+| [725.11](725.11%20Legge%20federale%20sulle%20strade%20nazionali%20%28LSN%29.md) | Legge federale dell'8 marzo 1960 sulle strade nazionali (LSN) | LSN | 1960-06-21 | 2021-01-01 ([RU 2020 4085](https://fedlex.data.admin.ch/eli/oc/2020/748)) |
 | [725.111](725.111%20Ordinanza%20sulle%20strade%20nazionali%20%28OSN%29.md) | Ordinanza del 7 novembre 2007 sulle strade nazionali (OSN) | OSN | 2008-01-01 | 2021-01-01 ([RU 2020 2137](https://fedlex.data.admin.ch/eli/oc/2020/422)) |
 | [725.111.31](725.111.31%20Ordinanza%20del%20DATEC%20concernente%20l%27acquisto%20di%20terreni%20per%20il%20completamento%20della%20rete%20delle%20strade%E2%80%A6.md) | Ordinanza del DATEC del 4 dicembre 2007 concernente l'acquisto di terreni per il completamento della rete delle strade nazionali approvata |  | 2008-01-01 | 2008-01-01 ([RU 2007 7057](https://fedlex.data.admin.ch/eli/oc/2007/922)) |
 | [725.112.1](725.112.1%20Decreto%20federale%20sulla%20fase%20di%20potenziamento%202019%20delle%20strade%20nazionali.md) | Decreto federale del 21 giugno 2019 sulla fase di potenziamento 2019 delle strade nazionali |  | 2020-01-01 | 2020-01-01 ([RU 2019 4767](https://fedlex.data.admin.ch/eli/oc/2019/784)) |
