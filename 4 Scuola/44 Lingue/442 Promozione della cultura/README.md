@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -18,7 +18,6 @@
 | [442.127](442.127%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%20in%20favore%20della%20lettura.md) | Ordinanza del DFI del 5 luglio 2016 concernente il regime di promozione in favore della lettura |  | 2016-09-01 | 2020-07-15 ([RU 2020 2599](https://fedlex.data.admin.ch/eli/oc/2020/477)) |
 | [442.128](442.128%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%20in%20favore%20di%20manifestazioni%20e%20progetti%E2%80%A6.md) | Ordinanza del DFI del 29 ottobre 2020 concernente il regime di promozione in favore di manifestazioni e progetti culturali |  | 2021-01-01 | 2021-01-01 ([RU 2020 5933](https://fedlex.data.admin.ch/eli/oc/2020/997)) |
 | [442.129](442.129%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%20in%20favore%20delle%20case%20editrici.md) | Ordinanza del DFI del 13 marzo 2020 concernente il regime di promozione in favore delle case editrici |  | 2020-04-15 | 2020-04-15 ([RU 2020 1171](https://fedlex.data.admin.ch/eli/oc/2020/215)) |
-| [442.130](442.130%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%202020%20sul%20rafforzamento%E2%80%A6%20%282015%29.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 2016 2020 sul rafforzamento della partecipazione culturale |  | 2016-01-01 | - |
 | [442.130](442.130%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%20sul%20rafforzamento%20della%20partecipazione%E2%80%A6.md) | Ordinanza del DFI del 29 ottobre 2020 concernente il regime di promozione sul rafforzamento della partecipazione culturale |  | 2021-01-01 | 2021-01-01 ([RU 2020 5937](https://fedlex.data.admin.ch/eli/oc/2020/998)) |
 | [442.131](442.131%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%E2%80%932020%20in%20favore%20del%20programma%20Giovent%C3%B9%E2%80%A6%20%282015%29.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 20162020 in favore del programma Gioventù e Musica |  | 2016-01-01 | - |
 | [442.131](442.131%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%20in%20favore%20del%20programma%20Giovent%C3%B9%20e%20Musica.md) | Ordinanza del DFI del 29 ottobre 2020 concernente il regime di promozione in favore del programma Gioventù e Musica |  | 2021-01-01 | 2021-01-01 ([RU 2020 5943](https://fedlex.data.admin.ch/eli/oc/2020/999)) |
