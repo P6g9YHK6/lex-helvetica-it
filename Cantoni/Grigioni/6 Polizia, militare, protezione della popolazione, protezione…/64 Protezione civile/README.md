@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [640.100](640.100%20Legge%20sulla%20protezione%20civile%20del%20Cantone%20dei%20Grigioni.md) | Legge sulla protezione civile del Cantone dei Grigioni | Legge sulla protezione civile | 2016-01-01 | 2016-01-01 ([GR 2015-039](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3094/pdf_file)) |
+| [640.100](640.100%20Legge%20sulla%20protezione%20civile%20del%20Cantone%20dei%20Grigioni.md) | Legge sulla protezione civile del Cantone dei Grigioni | Legge sulla protezione civile | 2016-01-01 | 2021-01-01 ([GR 2021-015](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36839/pdf_file)) |
 | [640.110](640.110%20Ordinanza%20relativa%20alla%20legge%20sulla%20protezione%20civile%20%28OLCPCi%29.md) | Ordinanza relativa alla legge sulla protezione civile | OLCPCi | 2016-01-01 | 2016-01-01 ([GR 2015-040](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3097/pdf_file)) |
