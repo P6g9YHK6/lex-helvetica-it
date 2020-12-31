@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [520.1](520.1%20Legge%20federale%20sulla%20protezione%20della%20popolazione%20e%20sulla%20protezione%20civile%20%28LPPC%29.md) | Legge federale del 20 dicembre 2019 sulla protezione della popolazione e sulla protezione civile (LPPC) | LPPC | 2021-01-01 | 2021-01-01 ([RU 2020 4995](https://fedlex.data.admin.ch/eli/oc/2020/887)) |
 | [520.11](520.11%20Ordinanza%20sulla%20protezione%20civile%20%28OPCi%29.md) | Ordinanza sulla protezione civile (OPCi) | OPCi | 2021-01-01 | 2021-01-01 ([RU 2020 5031](https://fedlex.data.admin.ch/eli/oc/2020/888)) |
-| [520.12](520.12%20Ordinanza%20sull%27allerta%2C%20l%27allarme%20e%20la%20rete%20radio%20nazionale%20di%20sicurezza%20%28Ordinanza%20sull%27allarme%E2%80%A6%20%282010%29.md) | Ordinanza del 18 agosto 2010 sull'allerta, l'allarme e la rete radio nazionale di sicurezza (Ordinanza sull'allarme e sulla rete radio di sicurezza, OARS) | OARS | 2011-01-01 | - |
 | [520.12](520.12%20Ordinanza%20sulla%20protezione%20della%20popolazione%20%28OPPop%29.md) | Ordinanza dell' 11 novembre 2020 sulla protezione della popolazione (OPPop) | OPPop | 2021-01-01 | 2021-01-01 ([RU 2020 5087](https://fedlex.data.admin.ch/eli/oc/2020/889)) |
 | [520.126](520.126%20Ordinanza%20del%20DDPS%20sullo%20svolgimento%20delle%20prove%20dei%20sistemi%20per%20dare%20l%27allarme%20alla%20popolazione%20%28OPSA%29.md) | Ordinanza del DDPS del 27 gennaio 2017 sullo svolgimento delle prove dei sistemi per dare l'allarme alla popolazione (OPSA) | OPSA | 2017-03-01 | 2017-03-01 ([RU 2017 609](https://fedlex.data.admin.ch/eli/oc/2017/104)) |
 | [520.13](520.13%20Ordinanza%20sul%20coordinamento%20del%20servizio%20meteorologico.md) | Ordinanza del 21 agosto 2013 sul coordinamento del servizio meteorologico |  | 2013-10-01 | 2013-10-01 ([RU 2013 3167](https://fedlex.data.admin.ch/eli/oc/2013/603)) |
