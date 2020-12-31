@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [932.100](932.100%20Legge%20sulla%20promozione%20dello%20sviluppo%20economico%20nei%20Grigioni%20%28LSE%3B%20Legge%20sullo%20sviluppo%20economico%29.md) | Legge sulla promozione dello sviluppo economico nei Grigioni | LSE; Legge sullo sviluppo economico | 2004-11-01 | 2016-01-01 ([GR 2015-056](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3145/pdf_file)) |
+| [932.100](932.100%20Legge%20sulla%20promozione%20dello%20sviluppo%20economico%20nei%20Grigioni%20%28LSE%3B%20Legge%20sullo%20sviluppo%20economico%29.md) | Legge sulla promozione dello sviluppo economico nei Grigioni | LSE; Legge sullo sviluppo economico | 2004-11-01 | 2021-01-01 ([GR 2020-064](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36755/pdf_file)) |
 | [932.160](932.160%20Ordinanza%20sulla%20promozione%20dello%20sviluppo%20economico%20nei%E2%80%A6%20%28OSE%2C%20Ordinanza%20sullo%20sviluppo%20economico%29.md) | Ordinanza sulla promozione dello sviluppo economico nei Grigioni | OSE, Ordinanza sullo sviluppo economico | 2004-11-01 | 2020-02-01 ([GR 2019-032](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3634/pdf_file)) |
