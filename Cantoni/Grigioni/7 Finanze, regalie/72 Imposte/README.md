@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [720.000](720.000%20Legge%20sulle%20imposte%20per%20il%20Cantone%20dei%20Grigioni.md) | Legge sulle imposte per il Cantone dei Grigioni |  | 2006-01-01 | 2020-12-01 ([GR 2021-007](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36815/pdf_file)) |
+| [720.000](720.000%20Legge%20sulle%20imposte%20per%20il%20Cantone%20dei%20Grigioni.md) | Legge sulle imposte per il Cantone dei Grigioni |  | 2006-01-01 | 2021-01-01 ([GR 2019-015](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3553/pdf_file)) |
 | [720.015](720.015%20Disposizioni%20esecutive%20della%20legislazione%20sulle%20imposte%20%28DELIG%29.md) | Disposizioni esecutive della legislazione sulle imposte | DELIG | 2006-01-01 | 2020-01-01 ([GR 2020-010](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36590/pdf_file)) |
 | [720.100](720.100%20Adesione%20del%20Cantone%20dei%20Grigioni%20al%20concordato%20fra%20i%20Cantoni%20della%20Confederazione%20Svizzera%E2%80%A6.md) | Adesione del Cantone dei Grigioni al concordato fra i Cantoni della Confederazione Svizzera sul divieto di convenzioni fiscali |  | 1963-05-28 | 1963-05-28 |
 | [720.110](720.110%20Concordato%20fra%20i%20Cantoni%20della%20Confederazione%20Svizzera%20sul%20divieto%20di%20convenzioni%20fiscali.md) | Concordato fra i Cantoni della Confederazione Svizzera sul divieto di convenzioni fiscali |  | 1963-05-28 | 1963-05-28 |
