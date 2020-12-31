@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
@@ -20,7 +20,8 @@
 | [442.129](442.129%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%20in%20favore%20delle%20case%20editrici.md) | Ordinanza del DFI del 13 marzo 2020 concernente il regime di promozione in favore delle case editrici |  | 2020-04-15 | 2020-04-15 ([RU 2020 1171](https://fedlex.data.admin.ch/eli/oc/2020/215)) |
 | [442.130](442.130%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%202020%20sul%20rafforzamento%E2%80%A6%20%282015%29.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 2016 2020 sul rafforzamento della partecipazione culturale |  | 2016-01-01 | - |
 | [442.130](442.130%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%20sul%20rafforzamento%20della%20partecipazione%E2%80%A6.md) | Ordinanza del DFI del 29 ottobre 2020 concernente il regime di promozione sul rafforzamento della partecipazione culturale |  | 2021-01-01 | 2021-01-01 ([RU 2020 5937](https://fedlex.data.admin.ch/eli/oc/2020/998)) |
-| [442.131](442.131%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%E2%80%932020%20in%20favore%20del%20programma%20Giovent%C3%B9%E2%80%A6.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 20162020 in favore del programma Gioventù e Musica |  | 2016-01-01 | 2016-01-01 ([RU 2015 5631](https://fedlex.data.admin.ch/eli/oc/2015/881)) |
+| [442.131](442.131%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%202016%E2%80%932020%20in%20favore%20del%20programma%20Giovent%C3%B9%E2%80%A6%20%282015%29.md) | Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 20162020 in favore del programma Gioventù e Musica |  | 2016-01-01 | - |
+| [442.131](442.131%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%20in%20favore%20del%20programma%20Giovent%C3%B9%20e%20Musica.md) | Ordinanza del DFI del 29 ottobre 2020 concernente il regime di promozione in favore del programma Gioventù e Musica |  | 2021-01-01 | 2021-01-01 ([RU 2020 5943](https://fedlex.data.admin.ch/eli/oc/2020/999)) |
 | [442.132.1](442.132.1%20Regolamento%20interno%20della%20Fondazione%20Pro%20Helvetia.md) | Regolamento interno della Fondazione Pro Helvetia del 22 ottobre 2020 |  | 2020-12-01 | 2020-12-01 ([RU 2020 4751](https://fedlex.data.admin.ch/eli/oc/2020/858)) |
 | [442.132.2](442.132.2%20Ordinanza%20del%20Consiglio%20di%20fondazione%20della%20Fondazione%20Pro%E2%80%A6%20%28Ordinanza%20sui%20sussidi%20di%20Pro%20Helvetia%29.md) | Ordinanza del Consiglio di fondazione della Fondazione Pro Helvetia del 22 ottobre 2020 sui sussidi (Ordinanza sui sussidi di Pro Helvetia) |  | 2020-12-01 | 2020-12-01 ([RU 2020 4759](https://fedlex.data.admin.ch/eli/oc/2020/859)) |
 | [442.132.3](442.132.3%20Ordinanza%20del%2027%20ottobre%20del%20Consiglio%20di%20fondazione%E2%80%A6%20%28Ordinanza%20sul%20personale%20di%20Pro%20Helvetia%29.md) | Ordinanza del 27 ottobre del Consiglio di fondazione sul personale della Fondazione Pro Helvetia (Ordinanza sul personale di Pro Helvetia) |  | 2012-01-01 | 2020-12-01 ([RU 2020 4585](https://fedlex.data.admin.ch/eli/oc/2020/815)) |
