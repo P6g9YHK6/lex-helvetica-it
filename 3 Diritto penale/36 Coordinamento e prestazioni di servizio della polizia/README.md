@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
@@ -27,3 +27,4 @@
 | [364](364%20Legge%20federale%20sulla%20coercizione%20di%20polizia%20e%20le%20misure%20di%20polizia%E2%80%A6%20%28Legge%20sulla%20coercizione%2C%20LCoe%29.md) | Legge federale del 20 marzo 2008 sulla coercizione di polizia e le misure di polizia negli ambiti di competenza della Confederazione (Legge sulla coercizione, LCoe) | LCoe | 2009-01-01 | 2018-01-01 ([RU 2017 2297](https://fedlex.data.admin.ch/eli/oc/2017/215)) |
 | [364.3](364.3%20Ordinanza%20sulla%20coercizione%20di%20polizia%20e%20le%20misure%20di%20polizia%20negli%E2%80%A6%20%28Ordinanza%20sulla%20coercizione%2C%20OCoe%29.md) | Ordinanza del 12 novembre 2008 sulla coercizione di polizia e le misure di polizia negli ambiti di competenza della Confederazione (Ordinanza sulla coercizione, OCoe) | OCoe | 2009-01-01 | 2017-03-01 ([RU 2017 563](https://fedlex.data.admin.ch/eli/oc/2017/100)) |
 | [366.1](366.1%20Ordinanza%20sull%27Ufficio%20centrale%20nazionale%20Interpol%20Berna%20%28Ordinanza%20Interpol%29.md) | Ordinanza del 21 giugno 2013 sull'Ufficio centrale nazionale Interpol Berna (Ordinanza Interpol) |  | 2013-08-01 | 2019-01-01 |
+| [367.1](367.1%20Convenzione%20tra%20la%20Confederazione%20e%20i%20Cantoni%20sull%27armonizzazione%20e%20la%20messa%E2%80%A6%20%28Convenzione%20TIP%29.md) | Convenzione del 2 settembre 2020 tra la Confederazione e i Cantoni sull'armonizzazione e la messa a disposizione congiunta della tecnica e dell'informatica di polizia in Svizzera (Convenzione TIP) |  | 2021-01-01 | 2021-01-01 ([RU 2020 6417](https://fedlex.data.admin.ch/eli/oc/2020/1053)) |
