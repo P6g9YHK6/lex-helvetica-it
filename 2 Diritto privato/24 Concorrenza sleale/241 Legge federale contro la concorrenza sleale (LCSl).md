@@ -3,29 +3,29 @@ sr: "241"
 title: "Legge federale del 19 dicembre 1986 contro la concorrenza sleale (LCSl)"
 short: "LCSl"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20160701/it"
-version_date: "2016-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20210101/it"
+version_date: "2021-01-01"
 type: "Legge federale"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Legge federale contro la concorrenza sleale 
+# Legge federale contro la concorrenza sleale
 
-## (LCSl)
+(LCSl)
 
-del 19 dicembre 1986 (Stato 1° luglio 2016)
+del 19 dicembre 1986 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 95 capoverso 1, 96, 97 capoversi 1 e 2 e 122 capoverso 1 della Costituzione federale[^lcsl-1];[^lcsl-2] visto il messaggio del Consiglio federale del 18 maggio 1983[^lcsl-3],
+visti gli articoli 95 capoverso 1, 96, 97 capoversi 1 e 2 e 122 capoverso 1 della Costituzione federale[^preamble-1];[^preamble-2] visto il messaggio del Consiglio federale del 18 maggio 1983[^preamble-3],
 
 decreta:
 
-[^lcsl-1]: RS 101 
-[^lcsl-2]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
-[^lcsl-3]: FF 1983 II 985 
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
+[^preamble-3]: [FF **1983** II 985](https://fedlex.data.admin.ch/eli/fga/1983/2_1009_1037_985)
 
 ## Capitolo 1: Scopo
 
@@ -33,96 +33,82 @@ decreta:
 
 La presente legge tende a garantire una concorrenza leale e inalterata nell’interesse di tutte le parti interessate.
 
-## Capitolo 2: Disposizioni di diritto civile e di procedura Sezione 1: Illiceità della concorrenza sleale 
+## Capitolo 2: Disposizioni di diritto civile e di procedura
 
-### Art. 2 Principio <a id="art-2"></a>
+### Sezione 1: Illiceità della concorrenza sleale
+
+#### Art. 2 Principio <a id="art-2"></a>
 
 È sleale e illecito qualsiasi comportamento o pratica d’affari ingannevole, o altrimenti lesivo delle norme della buona fede, che influisce sui rapporti tra concorrenti o tra fornitori e clienti.
 
-### Art. 3 <a id="art-3"></a>
-
-Metodi sleali di pubblicità e di vendita e altri comportamenti illeciti
+#### Art. 3 Metodi sleali di pubblicità e di vendita e altri comportamenti illeciti <a id="art-3"></a>
 
 <sup>1</sup> Agisce in modo sleale, segnatamente, chiunque:
 
 - a. denigra altri, le sue merci, le sue opere, le sue prestazioni, i suoi prezzi o le sue relazioni d’affari con affermazioni inesatte, fallaci o inutilmente lesive;
 - b.[^art_3-1] dà indicazioni inesatte o fallaci su se stesso, la propria ditta, la designazione della propria impresa, le proprie merci, opere, prestazioni o i loro prezzi, le proprie scorte, i propri metodi di vendita o le proprie relazioni d’affari oppure, con tali indicazioni, favorisce terzi nella concorrenza;
-
-c. si serve di titoli o denominazioni professionali non pertinenti, atti a far credere a distinzioni o capacità speciali;
-
-d. si avvale di misure atte a generare confusione con le merci, le opere, le prestazioni o gli affari d’altri;
-
-e. paragona in modo inesatto, fallace, inutilmente lesivo o plagiante la propria persona, le proprie merci, opere, prestazioni o i loro prezzi con quelli d’altri, oppure, con tali paragoni, favorisce terzi nella concorrenza;
-
-f. offre reiteratamente sottocosto una scelta di merci, di opere o di prestazioni ed evidenzia particolarmente quest’offerta nella pubblicità, ingannando così la clientela sulle proprie capacità o su quelle dei propri concorrenti; l’inganno è presunto quando il prezzo di vendita è inferiore al prezzo di costo di forniture paragonabili di merci, opere o prestazioni dello stesso genere; se il convenuto fornisce la prova del prezzo di costo effettivo, questo prezzo è determinante per il giudizio;
-
-g. inganna, con aggiunte in regalo, la clientela sul valore effettivo dell’offerta;
-
-h. pregiudica la libertà di decisione della clientela usando metodi di vendita particolarmente aggressivi;
-
-i. inganna la clientela dissimulando la qualità, la quantità, le possibilità d’utilizzazione, l’utilità o la pericolosità di merci, opere o prestazioni;
-
-k.[^art_3-2] omette, in pubblici annunci concernenti il credito al consumo, di designare inequivocabilmente la propria ditta o di indicare chiaramente l’ammontare netto del credito, il costo totale del credito e il tasso annuo effettivo;
-
-l.[^art_3-3] omette, in pubblici annunci concernenti il credito al consumo volto a finanziare beni o servizi, di designare inequivocabilmente la propria ditta o di indicare chiaramente il prezzo in contanti, il prezzo previsto dal contratto di credito e il tasso annuo effettivo;
-
-m.[^art_3-4] offre o conclude, nell’ambito di un’attività d’affari, un contratto di credito al consumo utilizzando moduli contrattuali che contengono indicazioni incomplete o inesatte sull’oggetto del contratto, il prezzo, le condizioni di pagamento, la durata del contratto, il diritto di revoca o di disdetta del cliente o sul diritto di costui al pagamento anticipato del debito residuo;
-
-n.[^art_3-5] omette, in pubblici annunci concernenti un credito al consumo (lett. k) o un credito al consumo volto a finanziare beni e servizi (lett. l), di segnalare che la concessione del credito al consumo è vietata se causa un eccessivo indebitamento del consumatore;
-
-o.[^art_3-6] trasmette o fa trasmettere mediante telecomunicazione pubblicità di massa che non ha relazione diretta con un contenuto richiesto e omette di chiedere preliminarmente il consenso dei clienti, di menzionare correttamente il mittente o di indicare la possibilità di opporvisi in modo agevole e gratuito; chi, nell’ambito della vendita di merci, opere o prestazioni, ottiene le coordinate dei propri clienti indicando loro che hanno la possibilità di opporsi all’invio di pubblicità di massa mediante telecomunicazione non agisce in modo sleale se trasmette loro, senza il loro consenso, pubblicità di massa per merci, opere e prestazioni proprie analoghe;
-
-p.[^art_3-7] pubblicizza l’iscrizione in elenchi di qualsiasi tipo o la pubblicazione di annunci mediante moduli di offerta, proposte di correzione o simili oppure propone direttamente tali iscrizioni o pubblicazioni di annunci senza indicare in caratteri grandi, in un punto ben visibile e in un linguaggio comprensibile:
-
-- 1. il carattere oneroso e privato dell’offerta,
-- 2. la durata del contratto,
-- 3. il prezzo totale per la durata del contratto, e
-- 4. la diffusione geografica, la forma, la tiratura minima e l’ultimo termine di pubblicazione;
-
-q.[^art_3-8] invia fatture per iscrizioni in elenchi di qualsiasi tipo o per pubblicazioni di annunci senza prima avere ricevuto una richiesta corrispondente;
-
-r.[^art_3-9] subordina la consegna di merci, la distribuzione di premi o altre prestazioni a condizioni che per l’acquirente costituiscono un vantaggio principalmente se quest’ultimo recluta altre persone, e non tanto se vende o utilizza merci o prestazioni (sistema piramidale, «boule de neige» o a valanga);
-
-s.[^art_3-10] offre merci, opere o prestazioni mediante commercio elettronico, omettendo di:
-
-- 1. indicare in modo chiaro e completo la sua identità e il suo indirizzo di contatto, incluso il suo indirizzo di posta elettronica,
-- 2. indicare le singole fasi tecniche della conclusione di un contratto,
-- 3. mettere a disposizione mezzi tecnici adeguati che permettono di individuare e correggere errori di immissione prima dell’invio dell’ordinazione,
-- 4. confermare immediatamente per via elettronica l’ordinazione del cliente;
+- c. si serve di titoli o denominazioni professionali non pertinenti, atti a far credere a distinzioni o capacità speciali;
+- d. si avvale di misure atte a generare confusione con le merci, le opere, le prestazioni o gli affari d’altri;
+- e. paragona in modo inesatto, fallace, inutilmente lesivo o plagiante la propria persona, le proprie merci, opere, prestazioni o i loro prezzi con quelli d’altri, oppure, con tali paragoni, favorisce terzi nella concorrenza;
+- f. offre reiteratamente sottocosto una scelta di merci, di opere o di prestazioni ed evidenzia particolarmente quest’offerta nella pubblicità, ingannando così la clientela sulle proprie capacità o su quelle dei propri concorrenti; l’inganno è presunto quando il prezzo di vendita è inferiore al prezzo di costo di forniture paragonabili di merci, opere o prestazioni dello stesso genere; se il convenuto fornisce la prova del prezzo di costo effettivo, questo prezzo è determinante per il giudizio;
+- g. inganna, con aggiunte in regalo, la clientela sul valore effettivo dell’offerta;
+- h. pregiudica la libertà di decisione della clientela usando metodi di vendita particolarmente aggressivi;
+- i. inganna la clientela dissimulando la qualità, la quantità, le possibilità d’utilizzazione, l’utilità o la pericolosità di merci, opere o prestazioni;
+- k.[^art_3-2] omette, in pubblici annunci concernenti il credito al consumo, di designare inequivocabilmente la propria ditta o di indicare chiaramente l’ammontare netto del credito, il costo totale del credito e il tasso annuo effettivo;
+- l.[^art_3-3] omette, in pubblici annunci concernenti il credito al consumo volto a finanziare beni o servizi, di designare inequivocabilmente la propria ditta o di indicare chiaramente il prezzo in contanti, il prezzo previsto dal contratto di credito e il tasso annuo effettivo;
+- m.[^art_3-4] offre o conclude, nell’ambito di un’attività d’affari, un contratto di credito al consumo utilizzando moduli contrattuali che contengono indicazioni incomplete o inesatte sull’oggetto del contratto, il prezzo, le condizioni di pagamento, la durata del contratto, il diritto di revoca o di disdetta del cliente o sul diritto di costui al pagamento anticipato del debito residuo;
+- n.[^art_3-5] omette, in pubblici annunci concernenti un credito al consumo (lett. k) o un credito al consumo volto a finanziare beni e servizi (lett. l), di segnalare che la concessione del credito al consumo è vietata se causa un eccessivo indebitamento del consumatore;
+- o.[^art_3-6] trasmette o fa trasmettere mediante telecomunicazione pubblicità di massa che non ha relazione diretta con un contenuto richiesto e omette di chiedere preliminarmente il consenso dei clienti, di menzionare correttamente il mittente o di indicare la possibilità di opporvisi in modo agevole e gratuito; chi, nell’ambito della vendita di merci, opere o prestazioni, ottiene le coordinate dei propri clienti indicando loro che hanno la possibilità di opporsi all’invio di pubblicità di massa mediante telecomunicazione non agisce in modo sleale se trasmette loro, senza il loro consenso, pubblicità di massa per merci, opere e prestazioni proprie analoghe;
+  pubblicizza l’iscrizione in elenchi di qualsiasi tipo o la pubblicazione di annunci mediante moduli di offerta, proposte di correzione o simili oppure propone direttamente tali iscrizioni o pubblicazioni di annunci senza indicare in caratteri grandi, in un punto ben visibile e in un linguaggio comprensibile:
+  - 1. il carattere oneroso e privato dell’offerta,
+  - 2. la durata del contratto,
+  - 3. il prezzo totale per la durata del contratto, e
+  - 4. la diffusione geografica, la forma, la tiratura minima e l’ultimo termine di pubblicazione;
+- p.[^art_3-7]
+- q.[^art_3-8] invia fatture per iscrizioni in elenchi di qualsiasi tipo o per pubblicazioni di annunci senza prima avere ricevuto una richiesta corrispondente;
+- r.[^art_3-9] subordina la consegna di merci, la distribuzione di premi o altre prestazioni a condizioni che per l’acquirente costituiscono un vantaggio principalmente se quest’ultimo recluta altre persone, e non tanto se vende o utilizza merci o prestazioni (sistema piramidale, «boule de neige» o a valanga);
+  offre merci, opere o prestazioni mediante commercio elettronico, omettendo di:
+  - 1. indicare in modo chiaro e completo la sua identità e il suo indirizzo di contatto, incluso il suo indirizzo di posta elettronica,
+  - 2. indicare le singole fasi tecniche della conclusione di un contratto,
+  - 3. mettere a disposizione mezzi tecnici adeguati che permettono di individuare e correggere errori di immissione prima dell’invio dell’ordinazione,
+  - 4. confermare immediatamente per via elettronica l’ordinazione del cliente;
+- s.[^art_3-10]
 - t.[^art_3-11] nell’ambito di un concorso o di un’estrazione a sorte promette una vincita la cui riscossione è legata alla composizione di un numero a pagamento di un servizio a valore aggiunto, al versamento di un’indennità per spese, all’acquisto di una merce o di un servizio, oppure alla partecipazione a una manifestazione, a un viaggio promozionale o a un’altra estrazione a sorte;
-- u.[^art_3-12] non rispetta l’annotazione contenuta nell’elenco telefonico con cui il cliente indica che non desidera ricevere messaggi pubblicitari da parte di terzi e che i dati che lo concernono non possono essere comunicati ai fini della pubblicità diretta.
+- u.[^art_3-12] non rispetta l’annotazione contenuta nell’elenco telefonico con cui il cliente indica che non desidera ricevere messaggi pubblicitari da parte di persone con le quali non intrattiene una relazione commerciale e che i dati che lo concernono non possono essere comunicati ai fini della pubblicità diretta; i clienti non iscritti nell’elenco telefonico sono equiparati a quelli che vi figurano con l’annotazione;
+- v.[^art_3-13] effettua chiamate pubblicitarie senza che venga visualizzato un numero chiamante iscritto nell’elenco telefonico e al cui utilizzo sia abilitato;
+- w.[^art_3-14] si basa su informazioni ottenute in seguito alla violazione delle lettere u o v.
 
-<sup>2</sup> Il capoverso 1 lettera s non si applica alla telefonia vocale e ai contratti che si concludono esclusivamente mediante lo scambio di messaggi elettronici o mediante mezzi di comunicazione individuale analoghi.[^art_3-13]
+<sup>2</sup> Il capoverso 1 lettera s non si applica alla telefonia vocale e ai contratti che si concludono esclusivamente mediante lo scambio di messaggi elettronici o mediante mezzi di comunicazione individuale analoghi.[^art_3-15]
 
-[^art_3-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° nov. 1995 (RU 1995 4086; FF 1994 III 403). 
-[^art_3-2]: Nuovo testo giusta il n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697). 
-[^art_3-3]: Nuovo testo giusta il n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697). 
-[^art_3-4]: Nuovo testo giusta il n. II della LF del 13 dic. 2013 (Abrogazione delle disposizioni concernenti il contratto di vendita a rate anticipate), in vigore dal 1° lug. 2014 (RU 2014 869; FF 2013 3959 5017). 
-[^art_3-5]: Introdotta dal n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697). 
-[^art_3-6]: Introdotta dal n. 1 dell’all. alla LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883). 
-[^art_3-7]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
-[^art_3-8]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
-[^art_3-9]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
-[^art_3-10]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
-[^art_3-11]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
-[^art_3-12]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
-[^art_3-13]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
+[^art_3-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° nov. 1995 ([RU **1995** 4086](https://fedlex.data.admin.ch/eli/oc/1995/4086_4086_4086); [FF **1994** III 403](https://fedlex.data.admin.ch/eli/fga/1994/3_442_449_403)).
+[^art_3-2]: Nuovo testo giusta l’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); FF **1999** 2697).
+[^art_3-3]: Nuovo testo giusta l’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); FF **1999** 2697).
+[^art_3-4]: Nuovo testo giusta il n. II della LF del 13 dic. 2013 (Abrogazione delle disposizioni concernenti il contratto di vendita a rate anticipate), in vigore dal 1° lug. 2014 ([RU **2014** 869](https://fedlex.data.admin.ch/eli/oc/2014/184); [FF **2013** 3959](https://fedlex.data.admin.ch/eli/fga/2013/864)[5017](https://fedlex.data.admin.ch/eli/fga/2013/1039)).
+[^art_3-5]: Introdotta dall’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); FF **1999** 2697).
+[^art_3-6]: Introdotta dall’all. n. 1 della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 ([RU **2007** 921](https://fedlex.data.admin.ch/eli/oc/2007/165); [FF **2003** 6883](https://fedlex.data.admin.ch/eli/fga/2003/1351)).
+[^art_3-7]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
+[^art_3-8]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
+[^art_3-9]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
+[^art_3-10]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
+[^art_3-11]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
+[^art_3-12]: Introdotta dal n. I della LF del 17 giu. 2011 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)). Nuovo testo giusta l’all. n. 2 LF del 22 mar. 2019, in vigore dal 1° gen. 2021 ([RU **2020** 6159](https://fedlex.data.admin.ch/eli/oc/2020/1019); [FF **2017** 5599](https://fedlex.data.admin.ch/eli/fga/2017/1933)).
+[^art_3-13]: Introdotta dall’all. n. 2 della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 ([RU **2020** 6159](https://fedlex.data.admin.ch/eli/oc/2020/1019); [FF **2017** 5599](https://fedlex.data.admin.ch/eli/fga/2017/1933)).
+[^art_3-14]: Introdotta dall’all. n. 2 della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 ([RU **2020** 6159](https://fedlex.data.admin.ch/eli/oc/2020/1019); [FF **2017** 5599](https://fedlex.data.admin.ch/eli/fga/2017/1933)).
+[^art_3-15]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
 
-### Art. 4 Incitamento a violare o a rescindere un contratto <a id="art-4"></a>
+#### Art. 4 Incitamento a violare o a rescindere un contratto <a id="art-4"></a>
 
 Agisce in modo sleale, segnatamente, chiunque:
 
 - a. incita il cliente a rescindere un contratto per stipularne uno con lui;
-- b.[^art_4-1] …
+- b.[^art_4-1] ...
 - c. induce lavoratori, mandatari o altri ausiliari a rivelare o a spiare segreti di fabbrica o d’affari del loro datore di lavoro o del loro mandante;
 - d.[^art_4-2] incita il consumatore che ha concluso un contratto di credito al consumo a revocare il contratto, per stipularne uno con lui.
 
-[^art_4-1]: Abrogata dal n. 1 dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, con effetto dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189).  
-[^art_4-2]: Nuovo testo giusta il n. II della LF del 13 dic. 2013 (Abrogazione delle disposizioni concernenti il contratto di vendita a rate anticipate), in vigore dal 1° lug. 2014 (RU 2014 869; FF 2013 3959 5017). 
+[^art_4-1]: Abrogata dal n. 1 dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, con effetto dal 1° lug. 2006 ([RU **2006** 2371](https://fedlex.data.admin.ch/eli/oc/2006/366); [FF **2004** 6189](https://fedlex.data.admin.ch/eli/fga/2004/1217)).
+[^art_4-2]: Nuovo testo giusta il n. II della LF del 13 dic. 2013 (Abrogazione delle disposizioni concernenti il contratto di vendita a rate anticipate), in vigore dal 1° lug. 2014 ([RU **2014** 869](https://fedlex.data.admin.ch/eli/oc/2014/184); [FF **2013** 3959](https://fedlex.data.admin.ch/eli/fga/2013/864)[5017](https://fedlex.data.admin.ch/eli/fga/2013/1039)).
 
-### Art. 4a[^art_4a-1] <a id="art-4a"></a>
-
-Corruzione attiva e passiva
+#### Art. 4*a*[^art_4a-1] Corruzione attiva e passiva <a id="art-4a"></a>
 
 <sup>1</sup> Agisce in modo sleale chiunque:
 
@@ -131,38 +117,36 @@ Corruzione attiva e passiva
 
 <sup>2</sup> Non sono indebiti i vantaggi accettati contrattualmente dal terzo né quelli di esigua entità usuali nelle relazioni sociali.
 
-[^art_4a-1]: Introdotto dal n. 1 dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189). 
-[^art_4a-2]: Correzione della CdR dell’AF del 10 dic. 2015, pubblicata il 31 dic. 2015 (RU 2015 5999). 
+[^art_4a-1]: Introdotto dall’art. 2 n. 1 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, in vigore dal 1° lug. 2006 ([RU **2006** 2371](https://fedlex.data.admin.ch/eli/oc/2006/366); [FF **2004** 6189](https://fedlex.data.admin.ch/eli/fga/2004/1217)).
+[^art_4a-2]: Correzione della CdR dell’AF del 10 dic. 2015, pubblicata il 31 dic. 2015 ([RU **2015** 5999](https://fedlex.data.admin.ch/eli/oc/2015/933)).
 
-### Art. 5 Sfruttamento di una prestazione d’altri <a id="art-5"></a>
+#### Art. 5 Sfruttamento di una prestazione d’altri <a id="art-5"></a>
 
 Agisce in modo sleale, segnatamente, chiunque:
 
 - a. sfrutta, senza esserne autorizzato, il risultato affidatogli di un lavoro, per esempio offerte, calcoli o piani;
-- b. sfrutta il risultato del lavoro di un terzo, per esempio offerte, calcoli o piani, benché sappia che gli è stato affidato o reso accessibile senza esserne auto-rizzati;
+- b. sfrutta il risultato del lavoro di un terzo, per esempio offerte, calcoli o piani, benché sappia che gli è stato affidato o reso accessibile senza esserne autorizzati;
 - c. riprende come tale, con mezzi tecnici di riproduzione, senza prestazione personale appropriata, e sfrutta il risultato del lavoro di un terzo, pronto a essere immesso sul mercato.
 
-### Art. 6 Violazione di segreti di fabbrica e di affari <a id="art-6"></a>
+#### Art. 6 Violazione di segreti di fabbrica e di affari <a id="art-6"></a>
 
 Agisce in modo sleale, segnatamente, chiunque sfrutta o comunica ad altri segreti di fabbrica o di affari che ha spiato o di cui è venuto a conoscenza in altro modo illecito.
 
-### Art. 7 Inosservanza di condizioni di lavoro <a id="art-7"></a>
+#### Art. 7 Inosservanza di condizioni di lavoro <a id="art-7"></a>
 
 Agisce in modo sleale, segnatamente, chiunque non rispetta condizioni di lavoro imposte anche al concorrente da norme giuridiche o per contratto o conformi agli usi professionali o locali.
 
-### Art. 8[^art_8-1] <a id="art-8"></a>
-
-Utilizzazione di condizioni commerciali abusive
+#### Art. 8[^art_8-1] Utilizzazione di condizioni commerciali abusive <a id="art-8"></a>
 
 Agisce segnatamente in modo sleale chiunque utilizza condizioni commerciali generali che, violando il principio della buona fede, comportano a detrimento dei consumatori un notevole e ingiustificato squilibrio tra i diritti e gli obblighi contrattuali.
 
-[^art_8-1]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° lug. 2012 (RU 2011 4909; FF 2009 5337). 
+[^art_8-1]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° lug. 2012 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
 
-## Sezione 2: Disposizioni di procedura[^sezione_2_disposizioni_di_procedura22-1]
+### Sezione 2: Disposizioni di procedura**[^sezione_2_disposizioni_di_procedura-1]**
 
-[^sezione_2_disposizioni_di_procedura22-1]: Nuovo testo giusta il n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^sezione_2_disposizioni_di_procedura-1]: Nuovo testo giusta l’all. 1 n. II 15 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
-### Art. 9 Legittimazione attiva[^art_9-1] <a id="art-9"></a>
+#### Art. 9 Legittimazione attiva[^art_9-1] <a id="art-9"></a>
 
 <sup>1</sup> Chi è leso o minacciato da concorrenza sleale nella clientela, nel credito, nella reputazione professionale, negli affari o in genere negli interessi economici può domandare al giudice:
 
@@ -174,12 +158,10 @@ Agisce segnatamente in modo sleale chiunque utilizza condizioni commerciali gene
 
 <sup>3</sup> Può inoltre, giusta il Codice delle obbligazioni[^art_9-2], proporre azioni di risarcimento del danno, di riparazione morale e di consegna dell’utile conformemente alle disposizioni sulla gestione d’affari senza mandato.
 
-[^art_9-1]: Nuovo testo giusta il n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
-[^art_9-2]: RS 220 
+[^art_9-1]: Nuovo testo giusta l’all. 1 n. II 15 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_9-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
-### Art. 10 <a id="art-10"></a>
-
-Legittimazione attiva di clienti e di organizzazioni, nonché della Confederazione[^art_10-1]
+#### Art. 10 Legittimazione attiva di clienti e di organizzazioni, nonché della Confederazione[^art_10-1] <a id="art-10"></a>
 
 <sup>1</sup> Le azioni previste nell’articolo 9 possono pure essere proposte da clienti minacciati o lesi da concorrenza sleale nei loro interessi economici.
 
@@ -187,50 +169,49 @@ Legittimazione attiva di clienti e di organizzazioni, nonché della Confederazio
 
 - a. associazioni professionali ed economiche autorizzate dai loro statuti a difendere gli interessi economici dei loro membri;
 - b. organizzazioni d’importanza nazionale o regionale che per statuto si dedicano alla protezione dei consumatori.
-- c.[^art_10-3] …
+- c.[^art_10-3] ...
 
 <sup>3</sup> Le azioni previste nell’articolo 9 capoversi 1 e 2 possono essere proposte anche dalla Confederazione, se essa ritiene necessario tutelare l’interesse pubblico, segnatamente se:
 
-- a. è minacciata o lesa la reputazione della Svizzera all’estero e le persone colpite nei loro interessi economici risiedono all’estero; o b. sono minacciati o lesi gli interessi di molte persone, di un gruppo di soggetti appartenenti a un determinato settore economico oppure altri interessi collettivi.[^art_10-4]
+- a. è minacciata o lesa la reputazione della Svizzera all’estero e le persone colpite nei loro interessi economici risiedono all’estero; o
+- b. sono minacciati o lesi gli interessi di molte persone, di un gruppo di soggetti appartenenti a un determinato settore economico oppure altri interessi collettivi.[^art_10-4]
 
 <sup>4</sup> Qualora sia necessario per tutelare l’interesse pubblico, il Consiglio federale può informare l’opinione pubblica sui comportamenti sleali di determinate ditte citandole per nome. Quando l’interesse pubblico non sussiste più, le informazioni pubblicate sono cancellate.[^art_10-5]
 
 <sup>5</sup> In caso di azioni proposte dalla Confederazione, la presente legge è imperativamente applicata ai sensi dell’articolo 18 della legge federale del 18 dicembre 1987[^art_10-6] sul diritto internazionale privato.[^art_10-7]
 
-[^art_10-1]: Nuovo testo giusta il n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
-[^art_10-2]: Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° ago. 1992 (RU 1992 1514; FF 1992 I 312). 
-[^art_10-3]: Introdotta dal n. I della LF del 20 mar. 1992 (RU 1992 1514; FF 1992 I 312). Abrogata dal n. I della LF del 17 giu. 2011, con effetto dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
-[^art_10-4]: Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
-[^art_10-5]: Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
-[^art_10-6]: RS 291 
-[^art_10-7]: Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
+[^art_10-1]: Nuovo testo giusta l’all. 1 n. II 15 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_10-2]: Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° ago. 1992 ([RU **1992** 1514](https://fedlex.data.admin.ch/eli/oc/1992/1514_1514_1514); FF **1992** I 312).
+[^art_10-3]: Introdotta dal n. I della LF del 20 mar. 1992 ([RU **1992** 1514](https://fedlex.data.admin.ch/eli/oc/1992/1514_1514_1514); FF **1992** I 312). Abrogata dal n. I della LF del 17 giu. 2011, con effetto dal 1° apr. 2012 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
+[^art_10-4]: Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
+[^art_10-5]: Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
+[^art_10-6]: [RS **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_10-7]: Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
 
-### Art. 11 Azioni contro il datore di lavoro <a id="art-11"></a>
+#### Art. 11 Azioni contro il datore di lavoro <a id="art-11"></a>
 
 Se la concorrenza sleale è stata fatta da un lavoratore o da un altro ausiliario nell’esercizio delle sue incombenze di servizio o d’affari, le azioni previste nell’articolo 9 capoversi 1 e 2 possono essere proposte anche contro il datore di lavoro.
 
-### Art. 12 e 13[^art_12-1] <a id="art-12"></a> <a id="art-13"></a>
+#### Art. 12 e 13[^art_12-1] <a id="art-12"></a> <a id="art-13"></a>
 
-[^art_12-1]: Abrogati dal n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_12-1]: Abrogati dall’all. 1 n. II 15 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
-### Art. 13a[^art_13a-1] <a id="art-13a"></a>
-
-Inversione dell’onere della prova
+#### Art. 13*a*[^art_13a-1] Inversione dell’onere della prova <a id="art-13a"></a>
 
 <sup>1</sup> Il giudice può esigere dall’inserzionista la prova dell’esattezza materiale delle allegazioni di fatto contenute nella pubblicità se, tenuto conto degli interessi legittimi dell’inserzionista e di ogni altra parte nel procedimento, tale esigenza sembra appropriata nel singolo caso.
 
 <sup>2</sup> …[^art_13a-2]
 
-[^art_13a-1]: Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994 (RU 1994 375; FF 1993 I 609). 
-[^art_13a-2]: Abrogato dal n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_13a-1]: Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994 ([RU **1994** 375](https://fedlex.data.admin.ch/eli/oc/1994/375_375_375); [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
+[^art_13a-2]: Abrogato dall’all. 1 n. II 15 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
-### Art. 14 e 15[^art_14-1] <a id="art-14"></a> <a id="art-15"></a>
+#### Art. 14 e 15[^art_14-1] <a id="art-14"></a> <a id="art-15"></a>
 
-[^art_14-1]: Abrogati dal n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593). 
+[^art_14-1]: Abrogati dall’all. 1 n. II 15 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
-## Capitolo 3: Disposizioni di diritto amministrativo[^capitolo_3_disposizioni_di_diritto_ammin-1]
+## Capitolo 3: Disposizioni di diritto amministrativo**[^capitolo_3_disposizioni_di_diritto_ammin-1]**
 
-[^capitolo_3_disposizioni_di_diritto_ammin-1]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
+[^capitolo_3_disposizioni_di_diritto_ammin-1]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
 
 ### Art. 16 Obbligo d’indicare i prezzi <a id="art-16"></a>
 
@@ -240,18 +221,16 @@ Inversione dell’onere della prova
 
 <sup>3</sup> …[^art_16-2]
 
-[^art_16-1]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073). 
-[^art_16-2]: Abrogato dall’art. 26 della LF del 17 giu. 2011 sulla metrologia, con effetto dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073). 
+[^art_16-1]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 ([RU **2012** 6235](https://fedlex.data.admin.ch/eli/oc/2012/734); [FF **2010** 7073](https://fedlex.data.admin.ch/eli/fga/2010/1470)).
+[^art_16-2]: Abrogato dall’art. 26 della LF del 17 giu. 2011 sulla metrologia, con effetto dal 1° gen. 2013 ([RU **2012** 6235](https://fedlex.data.admin.ch/eli/oc/2012/734); [FF **2010** 7073](https://fedlex.data.admin.ch/eli/fga/2010/1470)).
 
-### Art. 16a[^art_16a-1] <a id="art-16a"></a>
-
-Indicazione del prezzo unitario per merci e servizi misurabili
+### Art. 16*a*[^art_16a-1] Indicazione del prezzo unitario per merci e servizi misurabili <a id="art-16a"></a>
 
 <sup>1</sup> Per merci e servizi misurabili offerti in vendita ai consumatori devono essere indicati la quantità e il prezzo, nonché il prezzo unitario per permettere di fare confronti.
 
 <sup>2</sup> Il Consiglio federale può emanare disposizioni, la cui osservanza esonera dall’obbligo d’indicare il prezzo unitario.
 
-[^art_16a-1]: Introdotto dall’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073). 
+[^art_16a-1]: Introdotto dall’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 ([RU **2012** 6235](https://fedlex.data.admin.ch/eli/oc/2012/734); [FF **2010** 7073](https://fedlex.data.admin.ch/eli/fga/2010/1470)).
 
 ### Art. 17 Indicazione dei prezzi nella pubblicità <a id="art-17"></a>
 
@@ -269,8 +248,9 @@ Se nella pubblicità sono menzionati prezzi o riduzioni di prezzo, la loro indic
 
 <sup>1</sup> Gli organi competenti dei Cantoni possono chiedere informazioni e esigere documenti in quanto necessario per l’accertamento dei fatti.
 
-<sup>2</sup> Sottostanno all’obbligo d’informare: a.[^art_19-1] le persone e le ditte che offrono in vendita merci al consumatore o le producono, ne fanno commercio o le acquistano;
+<sup>2</sup> Sottostanno all’obbligo d’informare:
 
+- a.[^art_19-1] le persone e le ditte che offrono in vendita merci al consumatore o le producono, ne fanno commercio o le acquistano;
 - b. le persone e le ditte che offrono servizi, li forniscono, li procurano o ne fanno uso;
 - c. le organizzazioni dell’economia;
 - d. le organizzazioni d’importanza nazionale o regionale che per statuto si dedicano alla protezione dei consumatori.
@@ -279,10 +259,10 @@ Se nella pubblicità sono menzionati prezzi o riduzioni di prezzo, la loro indic
 
 <sup>4</sup> Rimangono salve le disposizioni del Codice di procedura penale del 5 ottobre 2007[^art_19-3] e le disposizioni cantonali di procedura amministrativa.[^art_19-4]
 
-[^art_19-1]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073). 
-[^art_19-2]: RS 273 
-[^art_19-3]: RS 312.0 
-[^art_19-4]: Nuovo testo giusta il n. II 7 dell’all. 1 al Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
+[^art_19-1]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 ([RU **2012** 6235](https://fedlex.data.admin.ch/eli/oc/2012/734); [FF **2010** 7073](https://fedlex.data.admin.ch/eli/fga/2010/1470)).
+[^art_19-2]: [RS **273**](https://fedlex.data.admin.ch/eli/cc/1948/485_473_421)
+[^art_19-3]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_19-4]: Nuovo testo giusta l’all. 1 n. II 7 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 ([RU **2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124)).
 
 ### Art. 20 Esecuzione <a id="art-20"></a>
 
@@ -290,9 +270,9 @@ Se nella pubblicità sono menzionati prezzi o riduzioni di prezzo, la loro indic
 
 <sup>2</sup> Il Consiglio federale emana le disposizioni esecutive.
 
-## Capitolo 3a: Collaborazione con le autorità estere di vigilanza[^capitolo_3a_collaborazione_con_le_autori-1]
+## Capitolo 3*a*: Collaborazione con le autorità estere di vigilanza**[^capitolo_3a_collaborazione_con_le_autori-1]**
 
-[^capitolo_3a_collaborazione_con_le_autori-1]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
+[^capitolo_3a_collaborazione_con_le_autori-1]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
 
 ### Art. 21 Collaborazione <a id="art-21"></a>
 
@@ -316,13 +296,11 @@ Se nella pubblicità sono menzionati prezzi o riduzioni di prezzo, la loro indic
 
 <sup>3</sup> Se il destinatario dei dati è un’organizzazione internazionale o un ente internazionale, i dati possono essere comunicati anche in assenza di reciprocità.
 
-[^art_22-1]: RS 235.1 
+[^art_22-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ## Capitolo 4: Disposizioni penali
 
-### Art. 23[^art_23-1] <a id="art-23"></a>
-
-Concorrenza sleale
+### Art. 23[^art_23-1] Concorrenza sleale <a id="art-23"></a>
 
 <sup>1</sup> Chiunque, intenzionalmente, si rende colpevole di concorrenza sleale ai sensi degli articoli 3, 4, 5 o 6 è punito, a querela di parte, con una pena detentiva sino a tre anni o con una pena pecuniaria.[^art_23-2]
 
@@ -330,37 +308,49 @@ Concorrenza sleale
 
 <sup>3</sup> La Confederazione ha i diritti procedurali di un accusatore privato.[^art_23-3]
 
-[^art_23-1]: Nuovo testo giusta il n. 1 dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189). 
-[^art_23-2]: Nuovo testo giusta il n. II 1 della LF del 25 set. 2015 (Disposizioni penali sulla corruzione), in vigore dal 1° lug. 2016 (RU 2016 1287; FF 2014 3099). 
-[^art_23-3]: Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
+[^art_23-1]: Nuovo testo giusta l’art. 2 n. 1 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, in vigore dal 1° lug. 2006 ([RU **2006** 2371](https://fedlex.data.admin.ch/eli/oc/2006/366); [FF **2004** 6189](https://fedlex.data.admin.ch/eli/fga/2004/1217)).
+[^art_23-2]: Nuovo testo giusta il n. II 1 della LF del 25 set. 2015 (Disposizioni penali sulla corruzione), in vigore dal 1° lug. 2016 ([RU **2016** 1287](https://fedlex.data.admin.ch/eli/oc/2016/257); [FF **2014** 3099](https://fedlex.data.admin.ch/eli/fga/2014/787)).
+[^art_23-3]: Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
 
 ### Art. 24 Violazione dell’obbligo d’indicare i prezzi al consumatore <a id="art-24"></a>
 
 <sup>1</sup> Chiunque, intenzionalmente:[^art_24-1]
 
-- a.[^art_24-2] viola l’obbligo di indicare i prezzi (art. 16) o il prezzo unitario (art. 16a); b. contravviene alle prescrizioni sull’indicazione dei prezzi nella pubblicità (art. 17);
+- a.[^art_24-2] viola l’obbligo di indicare i prezzi (art. 16) o il prezzo unitario (art. 16*a*);
+- b. contravviene alle prescrizioni sull’indicazione dei prezzi nella pubblicità (art. 17);
 - c. indica prezzi in modo fallace (art. 18);
 - d. disattende l’obbligo di informare in materia d’indicazione dei prezzi (art. 19);
-- e.[^art_24-3] contravviene alle disposizioni esecutive del Consiglio federale in merito all’indicazione dei prezzi e all’indicazione del prezzo unitario (art. 16, 16a e 20),
+- e.[^art_24-3] contravviene alle disposizioni esecutive del Consiglio federale in merito all’indicazione dei prezzi e all’indicazione del prezzo unitario (art. 16, 16*a* e 20),
 
 è punito con una multa sino a 20 000 franchi.[^art_24-4]
 
 <sup>2</sup> Se l’autore ha agito per negligenza, la pena è della multa.
 
-[^art_24-1]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073). 
-[^art_24-2]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073). 
-[^art_24-3]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073). 
-[^art_24-4]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
+[^art_24-1]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 ([RU **2012** 6235](https://fedlex.data.admin.ch/eli/oc/2012/734); [FF **2010** 7073](https://fedlex.data.admin.ch/eli/fga/2010/1470)).
+[^art_24-2]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 ([RU **2012** 6235](https://fedlex.data.admin.ch/eli/oc/2012/734); [FF **2010** 7073](https://fedlex.data.admin.ch/eli/fga/2010/1470)).
+[^art_24-3]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 ([RU **2012** 6235](https://fedlex.data.admin.ch/eli/oc/2012/734); [FF **2010** 7073](https://fedlex.data.admin.ch/eli/fga/2010/1470)).
+[^art_24-4]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 ([RU **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1669).
 
 ### Art. 25[^art_25-1] <a id="art-25"></a>
 
-[^art_25-1]: Abrogato dal n. I della LF del 24 mar. 1995, con effetto dal 1° nov. 1995 (RU 1995 4086; FF 1994 III 403). 
+[^art_25-1]: Abrogato dal n. I della LF del 24 mar. 1995, con effetto dal 1° nov. 1995 ([RU **1995** 4086](https://fedlex.data.admin.ch/eli/oc/1995/4086_4086_4086); [FF **1994** III 403](https://fedlex.data.admin.ch/eli/fga/1994/3_442_449_403)).
 
 ### Art. 26 Infrazioni commesse nell’azienda <a id="art-26"></a>
 
 Alle infrazioni commesse nell’azienda da mandatari e simili si applicano gli articoli 6 e 7 della legge federale del 22 marzo 1974[^art_26-1] sul diritto penale amministrativo.
 
-[^art_26-1]: RS 313.0 
+[^art_26-1]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
+
+### Art. 26*a*[^art_26a-1] Revoca e blocco di nomi di dominio e di numeri di telefono <a id="art-26a"></a>
+
+<sup>1</sup> Se un nome di dominio o un numero di telefono è stato utilizzato per commettere un atto punibile secondo l’articolo 23 in combinato disposto con l’articolo 3 o secondo l’articolo 24, e se è necessario per impedire nuove infrazioni, il pubblico ministero o il giudice può, indipendentemente dalla punibilità di una data persona, ordinare le misure seguenti:
+
+- a. la revoca del nome di dominio di secondo livello subordinato a un dominio Internet la cui gestione è di competenza della Svizzera;
+- b. la revoca o il blocco del numero di telefono di servizi su rete fissa o di servizi di telecomunicazione mobile.
+
+<sup>2</sup> L’autorità che dirige il procedimento può ordinare il blocco provvisorio del nome di dominio o del numero di telefono sino al termine del procedimento penale.
+
+[^art_26a-1]: Introdotto dall’all. n. 2 della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 ([RU **2020** 6159](https://fedlex.data.admin.ch/eli/oc/2020/1019); [FF **2017** 5599](https://fedlex.data.admin.ch/eli/fga/2017/1933)).
 
 ### Art. 27 Perseguimento penale <a id="art-27"></a>
 
@@ -368,8 +358,8 @@ Alle infrazioni commesse nell’azienda da mandatari e simili si applicano gli a
 
 <sup>2</sup> Le autorità cantonali comunicano al Ministero pubblico della Confederazione e al Dipartimento federale dell’economia, della formazione e della ricerca[^art_27-1], in copia integrale, immediatamente e gratuitamente, tutte le sentenze, tutti i decreti penali e tutte le decisioni di non doversi procedere.[^art_27-2]
 
-[^art_27-1]: Nuova espr. giusta il n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). 
-[^art_27-2]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337). 
+[^art_27-1]: Nuova espr. giusta il n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 ([RU **2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)).
+[^art_27-2]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
 
 ## Capitolo 5: Disposizioni finali
 
@@ -377,7 +367,7 @@ Alle infrazioni commesse nell’azienda da mandatari e simili si applicano gli a
 
 La legge federale del 30 settembre 1943[^art_28-1] sulla concorrenza sleale è abrogata.
 
-[^art_28-1]: [CS 2 935; RU 1962 1085 art. 2 , 1970 308, 1978 2057] 
+[^art_28-1]: [CS **2** 935; [RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085)art. 2 , [**1970** 308](https://fedlex.data.admin.ch/eli/oc/1970/_308_308), [**1978** 2057](https://fedlex.data.admin.ch/eli/oc/1978/2057_2057_2057)]
 
 ### Art. 29 Referendum ed entrata in vigore <a id="art-29"></a>
 
@@ -385,6 +375,6 @@ La legge federale del 30 settembre 1943[^art_28-1] sulla concorrenza sleale è a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° marzo 198858
+Data dell’entrata in vigore: 1° marzo 1988[^art_29-1]
 
-<sup>58</sup> DCF del 14 dic. 1987 
+[^art_29-1]: DCF del 14 dic. 1987.
