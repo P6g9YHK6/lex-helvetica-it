@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -15,3 +15,4 @@
 | [935.510](935.510%20Ordinanza%20relativa%20alla%20legge%20sui%20giochi%20in%20denaro%20del%20Cantone%20dei%20Grigioni%20%28OCGD%29.md) | Ordinanza relativa alla legge sui giochi in denaro del Cantone dei Grigioni | OCGD | 2021-01-01 | 2021-01-01 ([GR 2020-063](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36752/pdf_file)) |
 | [935.700](935.700%20Adesione%20del%20Cantone%20dei%20Grigioni%20alla%20Convenzione%20sui%20giochi%20in%20denaro%20sul%20piano%20nazionale.md) | Adesione del Cantone dei Grigioni alla Convenzione sui giochi in denaro sul piano nazionale del 20 maggio 2019 |  | 2021-01-01 | 2021-01-01 |
 | [935.710](935.710%20Convenzione%20sui%20giochi%20in%20denaro%20sul%20piano%20nazionale%20%28CGD%29.md) | Convenzione sui giochi in denaro sul piano nazionale | CGD | 2021-01-01 | 2021-01-01 |
+| [935.800](935.800%20Adesione%20del%20Cantone%20dei%20Grigioni%20all%27Accordo%20intercantonale%20concernente%20l%27organizzazione%20in%20comune%E2%80%A6.md) | Adesione del Cantone dei Grigioni all'Accordo intercantonale concernente l'organizzazione in comune di giochi in denaro |  | 2021-01-01 | 2021-01-01 |
