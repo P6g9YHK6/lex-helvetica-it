@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 122](https://img.shields.io/badge/Atti-122-A3261F)
+![Atti: 123](https://img.shields.io/badge/Atti-123-A3261F)
 
 ## Atti
 
@@ -59,6 +59,7 @@
 | [0.946.293.492](0.946.293.492%20Accordo%20commerciale%20con%20la%20Repubblica%20francese%20%281967%29.md) | Accordo commerciale del 28 novembre 1967 tra la Confederazione Svizzera e la Repubblica francese |  | 1968-01-01 | 1968-01-01 ([RU 1967 1707](https://fedlex.data.admin.ch/eli/oc/1967/1665_1713_1707)) |
 | [0.946.293.492.1](0.946.293.492.1%20Protocollo%20franco-svizzero%20concernente%20l%27amministrazione%20di%20vini%20francesi%20destinati%20alla%E2%80%A6%20%281965%29.md) | Protocollo franco-svizzero dell'11 giugno 1965 concernente l'amministrazione di vini francesi destinati alla clientela particolare svizzera |  | 1965-10-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [0.946.293.601](0.946.293.601%20Accordo%20di%20commercio%20e%20di%20cooperazione%20economica%20con%20la%20Georgia%20%281999%29.md) | Accordo di commercio dell' 11 marzo 1999 e di cooperazione economica tra la Confederazione Svizzera e la Georgia |  | 2001-01-01 | 2001-01-01 ([RU 2005 2681](https://fedlex.data.admin.ch/eli/oc/2005/461)) |
+| [0.946.293.671.1](0.946.293.671.1%20Accordo%20aggiuntivo%20tra%20la%20Confederazione%20Svizzera%2C%20il%20Regno%20Unito%20di%20Gran%20Bretagna%20e%20Irlanda%E2%80%A6%20%282019%29.md) | Accordo aggiuntivo dell' 11 febbraio 2019 tra la Confederazione Svizzera, il Regno Unito di Gran Bretagna e Irlanda del Nord e il Principato del Liechtenstein che estende a quest'ultimo alcune disposizioni dell'Accordo commerciale tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord (con allegato) |  | 2021-01-01 | 2021-01-01 ([RU 2020 6603](https://fedlex.data.admin.ch/eli/oc/2020/1070)) |
 | [0.946.293.721](0.946.293.721%20Convenzione%20provvisoria%20di%20commercio%20con%20la%20Grecia%20%28con%20Protocollo%20add.%29.md) | Convenzione provvisoria di commercio del 29 novembre 1926 tra la Svizzera e la Grecia (con Protocollo add.) |  | 1926-11-30 | 1960-01-01 ([RU 1961 15](https://fedlex.data.admin.ch/eli/oc/1961/15_15_15)) |
 | [0.946.293.721.1](0.946.293.721.1%20Scambio%20di%20note%20con%20la%20Grecia%20concernente%20la%20Convenzione%20provvisoria%20di%20commercio%20%281947%29.md) | Scambio di note del 1<sup>o</sup> aprile 1947 tra la Svizzera e la Grecia concernente la Convenzione provvisoria di commercio del 29 novembre 1926 |  | 1947-04-01 | 1947-04-01 ([RU 63 374](https://fedlex.data.admin.ch/eli/oc/63/367_371_374)) |
 | [0.946.293.761](0.946.293.761%20Accordo%20commerciale%20con%20la%20Repubblica%20di%20Guatemala%20%281955%29.md) | Accordo commerciale del 1<sup>o</sup> aprile 1955 tra la Confederazione Svizzera e la Repubblica di Guatemala |  | 1955-04-11 | 1955-04-11 ([RU 1955 415](https://fedlex.data.admin.ch/eli/oc/1955/393_407_415)) |
