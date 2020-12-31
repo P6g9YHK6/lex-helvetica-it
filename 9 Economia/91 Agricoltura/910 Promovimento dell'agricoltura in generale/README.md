@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -19,6 +19,7 @@
 | [910.17](910.17%20Ordinanza%20concernente%20i%20contributi%20per%20singole%20colture%20nella%20produzione%20vegetale%20e%20il%20supplemento%E2%80%A6.md) | Ordinanza del 23 ottobre 2013 concernente i contributi per singole colture nella produzione vegetale e il supplemento per i cereali (Ordinanza sui contributi per singole colture, OCSC) | OCSC | 2014-01-01 | 2020-01-01 ([RU 2014 3963](https://fedlex.data.admin.ch/eli/oc/2014/670)) |
 | [910.18](910.18%20Ordinanza%20sull%27agricoltura%20biologica%20e%20la%20designazione%E2%80%A6%20%28Ordinanza%20sull%27agricoltura%20biologica%29.md) | Ordinanza del 22 settembre 1997 sull'agricoltura biologica e la designazione dei prodotti e delle derrate alimentari ottenuti biologicamente (Ordinanza sull'agricoltura biologica) |  | 1998-01-01 | 2021-01-01 ([RU 2020 5459](https://fedlex.data.admin.ch/eli/oc/2020/952)) |
 | [910.181](910.181%20Ordinanza%20del%20DEFR%20sull%27agricoltura%20biologica.md) | Ordinanza del DEFR del 22 settembre 1997 sull'agricoltura biologica |  | 1998-01-01 | 2021-01-01 ([RU 2020 5461](https://fedlex.data.admin.ch/eli/oc/2020/953)) |
+| [910.184](910.184%20Ordinanza%20dell%27UFAG%20sull%27agricoltura%20biologica.md) | Ordinanza dell'UFAG dell' 11 novembre 2020 sull'agricoltura biologica |  | 2021-01-01 | 2021-01-01 ([RU 2020 5469](https://fedlex.data.admin.ch/eli/oc/2020/954)) |
 | [910.19](910.19%20Ordinanza%20concernente%20l%27impiego%20delle%20designazioni%20%C2%ABmontagna%C2%BB%20e%20%C2%ABalpe%C2%BB%20per%20i%20prodotti%20agricoli%E2%80%A6.md) | Ordinanza del 25 maggio 2011 concernente l'impiego delle designazioni «montagna» e «alpe» per i prodotti agricoli e le derrate alimentari da essi ottenute (Ordinanza sulle designazioni «montagna» e «alpe», ODMA) | ODMA | 2012-01-01 | 2018-01-01 ([RU 2017 6089](https://fedlex.data.admin.ch/eli/oc/2017/668)) |
 | [910.193](910.193%20Ordinanza%20del%20DEFR%20concernente%20i%20contrassegni%20ufficiali%20per%20i%20prodotti%20di%20montagna%20e%20dell%27alpe.md) | Ordinanza del DEFR del 21 maggio 2014 concernente i contrassegni ufficiali per i prodotti di montagna e dell'alpe |  | 2014-07-01 | 2014-07-01 ([RU 2014 1591](https://fedlex.data.admin.ch/eli/oc/2014/318)) |
 | [910.91](910.91%20Ordinanza%20sulla%20terminologia%20agricola%20e%20sul%20riconoscimento%20delle%20forme%20di%20azienda%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 7 dicembre 1998 sulla terminologia agricola e sul riconoscimento delle forme di azienda (Ordinanza sulla terminologia agricola, OTerm) | OTerm | 1999-01-01 | 2019-01-01 ([RU 2018 4183](https://fedlex.data.admin.ch/eli/oc/2018/675)) |
