@@ -3,58 +3,64 @@ sr: "711"
 title: "Legge federale del 20 giugno 1930 sull'espropriazione (LEspr)"
 short: "LEspr"
 eli: "https://fedlex.data.admin.ch/eli/cc/47/689_701_723"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/47/689_701_723/20120101/it"
-version_date: "2012-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/47/689_701_723/20210101/it"
+version_date: "2021-01-01"
 type: "Legge federale"
 adopted: "1930-06-20"
 in_force_since: "1932-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Legge federale sull’espropriazione 
+# Legge federale sull’espropriazione
 
-## (LEspr)[^lespr_1-1]
+(LEspr)[^preface-1]
 
-del 20 giugno 1930 (Stato 1° gennaio 2012)
+del 20 giugno 1930 (Stato 1° gennaio 2021)
+
+[^preface-1]: Introdotto dal n. I 5 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 ([RU **1999** 3071](https://fedlex.data.admin.ch/eli/oc/1999/472); FF **1998** 2029).
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 22<sup>ter</sup> e 23 della Costituzione federale[^lespr_1-2];[^lespr_1-3] visto il messaggio del Consiglio federale del 21 giugno 1926[^lespr_1-4],
+visti gli articoli 60 capoverso 1, 74, 75, 76–78, 81–83, 87, 89 capoverso 2, 90–92, 102 e 108 della Costituzione federale[^preamble-1];[^preamble-2] visto il messaggio del Consiglio federale del 21 giugno 1926[^preamble-3],
 
 decreta:
 
-[^lespr_1-1]: Introdotto dal n. I 5 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). 
-[^lespr_1-2]: [CS 1 3; RU 1969 1267]. Vedi ora gli art. 26, 36 e 81 della Cost. del 18 apr. 1999 (RS 101). 
-[^lespr_1-3]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
-[^lespr_1-4]: FF 1926 391 
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)
+[^preamble-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+[^preamble-3]: FF **1926** 391
 
 ## Capo I. Diritto d’espropriazione
 
-### Art. 1 <a id="art-1"></a>
+### I. Requisiti
 
-I. Requisiti [^art_1-1] Il diritto d’espropriazione può essere conferito per opere che tornano d’utilità alla Confederazione o a una parte considerevole del paese ovvero per altri scopi di utilità pubblica riconosciuti da una legge federale.
+#### Art. 1 <a id="art-1"></a>
+
+<sup>1</sup> Il diritto d’espropriazione può essere conferito per opere che tornano d’utilità alla Confederazione o a una parte considerevole del paese ovvero per altri scopi di utilità pubblica riconosciuti da una legge federale.
 
 <sup>2</sup> Esso non può essere esercitato che nella misura necessaria allo scopo prefisso.
 
-[^art_1-1]: Introdotto dal n. I 5 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). 
+### II. Esercizio
 
-### Art. 2 <a id="art-2"></a>
+#### 1. Massima
 
-II. Esercizio La Confederazione può esercitare essa medesima il diritto di espro- 1. Massima priazione o conferirlo a terzi.
+##### Art. 2 <a id="art-2"></a>
 
-### Art. 3 <a id="art-3"></a>
+La Confederazione può esercitare essa medesima il diritto di espropriazione o conferirlo a terzi.
 
-<sup>2.</sup> Modalità [^art_3-1] Il diritto d’espropriazione è esercitato dalla Confederazione in virtù di una risoluzione del Consiglio federale, salvo che la legislazione non attribuisca tale competenza ad un’altra autorità.
+#### 2. Modalità
+
+##### Art. 3 <a id="art-3"></a>
+
+<sup>1</sup> Il diritto d’espropriazione è esercitato dalla Confederazione in virtù di una risoluzione del Consiglio federale, salvo che la legislazione non attribuisca tale competenza ad un’altra autorità.
 
 <sup>2</sup> Il diritto d’espropriazione può essere conferito a terzi:
 
 - a. mediante un decreto federale, per opere di utilità pubblica della Confederazione o di una parte considerevole del paese;
 - b. mediante una legge federale, per altri scopi di utilità pubblica.
 
-<sup>3</sup> Se il diritto d’espropriazione, nel caso del capoverso 2, deve essere ancora espressamente conferito, la decisione spetta al Dipartimento competente. Qualora trattisi di concessioni, rimane riservato il conferimento del diritto d’espropriazione da parte dell’autorità concedente.[^art_3-2]
+<sup>3</sup> Se il diritto d’espropriazione, nel caso del capoverso 2, deve essere ancora espressamente conferito, la decisione spetta al Dipartimento competente. Qualora trattisi di concessioni, rimane riservato il conferimento del diritto d’espropriazione da parte dell’autorità concedente.[^art_3-1]
 
-[^art_3-1]: Introdotto dal n. I 5 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). 
-[^art_3-2]: Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_3-1]: Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)).
 
 ### III. Estensione
 
@@ -66,10 +72,11 @@ Il diritto d’espropriazione può essere esercitato:
 - b. per il trasporto ed il deposito del materiale da costruzione occorrente;
 - c. per l’acquisto di esso materiale qualora non sia possibile ottenerlo altrimenti che a condizioni molto onerose;
 - d.[^art_4-1] in rapporto con un’opera per i provvedimenti di protezione, ripristino e sostituzione secondo le prescrizioni del diritto federale sulla protezione dell’ambiente, della natura e del paesaggio;
-- e.[^art_4-2] per l’esecuzione dei provvedimenti necessari alla sostituzione di diritti espropriati con prestazioni reali o necessari alla tutela di interessi pubblici.
+- e.[^art_4-2] per l’esecuzione dei provvedimenti necessari alla sostituzione di diritti espropriati con prestazioni in natura[^art_4-3] o necessari alla tutela di interessi pubblici.
 
-[^art_4-1]: Nuovo testo giusta il n. I 5 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). 
-[^art_4-2]: Originaria lett. d. 
+[^art_4-1]: Nuovo testo giusta il n. I 5 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 ([RU **1999** 3071](https://fedlex.data.admin.ch/eli/oc/1999/472); FF **1998** 2029).
+[^art_4-2]: Originaria lett. d.
+[^art_4-3]: Nuova espr. giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
 ### IV. Oggetto
 
@@ -85,9 +92,11 @@ Il diritto d’espropriazione può essere esercitato:
 
 ##### Art. 6 <a id="art-6"></a>
 
-<sup>1</sup> L’espropriazione a titolo temporaneo è limitata nella sua durata a cinque anni al più, sempreché la legge, la risoluzione del Consiglio federale od una convenzione non disponga diversamente. Il termine decorre dalla immissione in possesso e scade in ogni caso tre mesi dopo il compimento dell’opera.
+<sup>1</sup> L’espropriazione a titolo temporaneo è limitata nella sua durata a dieci anni al massimo, sempreché la legge, la risoluzione del Consiglio federale o una convenzione non disponga altrimenti.[^art_6-1] Il termine decorre dalla immissione in possesso e scade in ogni caso tre mesi dopo il compimento dell’opera.
 
 <sup>2</sup> Se l’espropriazione a titolo temporaneo fa perdere ad un diritto il suo valore essenziale per l’espropriato, questi può pretendere l’espropriazione a titolo permanente.
+
+[^art_6-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
 #### 2. Di diritto pubblico e di diritto di vicinato
 
@@ -119,7 +128,7 @@ Ove l’esecuzione dell’opera abbia per effetto di far perdere grandi estensio
 
 I diritti sulle fontane, sorgenti e sui corsi d’acqua indispensabili ad un fondo, ad un servizio di fornitura d’acqua o ad un altro impianto idraulico d’utilità pubblica non possono essere espropriati se non quando l’espropriante fornisca un equivalente d’acqua bastevole.
 
-#### 6. Parti costitutive e
+#### 6. Parti costitutive e accessori
 
 ##### Art. 11 <a id="art-11"></a>
 
@@ -129,7 +138,7 @@ a richiesta dell’espropriante, se l’espropriato può usarne in modo profitte
 
 <sup>2</sup> Se la separazione mette in pericolo i diritti dei creditori pignoratizi, questi possono chiedere provvedimenti conservativi e garanzie in conformità degli articoli 808 e 809 del Codice civile svizzero[^art_11-1], ancorché il deprezzamento si verifichi senza colpa.
 
-[^art_11-1]: RS 210 
+[^art_11-1]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### VI. Ampliamento
 
@@ -151,28 +160,29 @@ a richiesta dell’espropriante, se l’espropriato può usarne in modo profitte
 
 <sup>2</sup> La richiesta d’ampliamento dev’essere presentata al momento della discussione sulla stima, esigendo una duplice stima (art. 71); in caso di ricorso al Tribunale amministrativo federale contro la decisione della commissione di stima relativa all’espropriazione parziale, la richiesta d’ampliamento può essere presentata insieme con detto ricorso. L’espropriante deve dichiarare entro il termine di 20 giorni dalla fissazione definitiva dell’indennità se egli opta per l’espropriazione parziale o per l’espropriazione totale.[^art_13-1]
 
-[^art_13-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+[^art_13-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352), [1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-### VII. Rinunzia all’espropria-
+### VII. Rinunzia all’espropriazione
 
 #### Art. 14 <a id="art-14"></a>
 
-<sup>1</sup> Entro il termine di venti giorni dalla data in cui la decisione sull’indennità è divenuta definitiva, l’espropriante può, quando non abbia chiesto l’anticipata immissione in possesso, rinunziare alla esecuzione dell’espropriazione mediante dichiarazione scritta diretta all’espropriato. A richiesta dell’espropriante, la commissione di stima può pro-rogare questo termine mediante avviso all’espropriato.
+<sup>1</sup> Entro il termine di venti giorni dalla data in cui la decisione sull’indennità è divenuta definitiva, l’espropriante può, quando non abbia chiesto l’anticipata immissione in possesso, rinunziare alla esecuzione dell’espropriazione mediante dichiarazione scritta diretta all’espropriato. A richiesta dell’espropriante, la commissione di stima può prorogare questo termine mediante avviso all’espropriato.
 
 <sup>2</sup> L’espropriante deve risarcire all’espropriato il danno che deriva dalla sua rinunzia. L’azione di risarcimento dev’essere promossa davanti alla commissione di stima e si prescrive entro il termine di sei mesi dalla dichiarazione di rinunzia.
 
 <sup>3</sup> Producendo la dichiarazione di rinunzia, l’espropriato può far cancellare dal registro fondiario la limitazione del diritto di disporre che vi fosse stata iscritta.
 
-### VIII. Atti preparatori
+#### VIII. Atti preparatori
 
-#### Art. 15 <a id="art-15"></a>
+##### Art. 15[^art_15-1] <a id="art-15"></a>
 
-<sup>1</sup> Gli atti preparatori indispensabili all’esercizio di un’impresa per la quale si possa pretendere l’espropriazione, quali i transiti, i rilievi planimetrici, i picchettamenti e le misurazioni, devono essere notificati per iscritto al proprietario almeno cinque giorni prima d’essere iniziati e non possono essere eseguiti contro la sua volontà senza l’autorizzazione del Dipartimento competente. Se si tratta del transito necessario per allestire il progetto dell’impresa, basta fare nei Comuni interessati una pubblicazione secondo l’uso locale.[^art_15-1]
+<sup>1</sup> Salvo che la legislazione speciale non disponga altrimenti, i transiti, rilievi planimetrici, picchettamenti e misurazioni indispensabili alla preparazione di un progetto per il quale si possa pretendere l’espropriazione devono essere oggetto di una pubblicazione, o notificati per iscritto al proprietario, almeno dieci giorni prima d’essere iniziati.
 
-<sup>2</sup> Il danno derivante da questi atti preparatori dà diritto ad un pieno risarcimento, il cui importo è fissato definitivamente, a spese dell’espropriante, dall’autorità designata dal Governo cantonale. Il Consiglio federale regola la procedura.[^art_15-2]
+<sup>2</sup> Se sono indispensabili atti preparatori più incisivi, quali analisi del suolo e degli edifici, questi devono essere notificati per iscritto al proprietario almeno trenta giorni prima d’essere iniziati. In caso di opposizione del proprietario, necessitano dell’autorizzazione dell’autorità competente secondo l’articolo 38. Il termine di opposizione è di dieci giorni. Il proprietario dev’essere reso attento a questo termine.
 
-[^art_15-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
-[^art_15-2]: Nuovo testo del per. giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+<sup>3</sup> Il danno derivante da atti preparatori dà diritto a un pieno risarcimento.
+
+[^art_15-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
 ## Capo II. Indennità
 
@@ -184,13 +194,15 @@ L’espropriazione non può aver luogo che verso piena indennità.
 
 ### II. Natura dell’indennità
 
-#### 1. Prestazione
+#### 1. Prestazione in denaro
 
 ##### Art. 17 <a id="art-17"></a>
 
 Salvo disposizione contraria di legge o di convenzione, l’indennità dev’essere corrisposta in denaro, sia mediante pagamento d’un capitale, sia mediante prestazioni periodiche.
 
-#### 2. Prestazione reale
+#### 2. Prestazione in natura[^2_prestazione_in_natura-1]
+
+[^2_prestazione_in_natura-1]: Nuova espr. giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
 ##### Art. 18 <a id="art-18"></a>
 
@@ -207,29 +219,26 @@ Salvo disposizione contraria di legge o di convenzione, l’indennità dev’ess
 Nel fissare l’indennità devono essere tenuti in conto tutti i pregiudizi subiti dall’espropriato per effetto dell’estinzione o della limitazione dei suoi diritti. L’indennità comprende quindi:
 
 - a. l’intero valore venale del diritto espropriato;
+- a<sup>bis</sup>.[^art_19-1] per i terreni coltivi che rientrano nel campo d’applicazione della legge federale del 4 ottobre 1991[^art_19-2] sul diritto fondiario rurale (LDFR), il triplo del prezzo massimo stabilito conformemente all’articolo 66 capoverso 1 LDFR;
 - b. inoltre, nel caso di espropriazione parziale di un fondo o di più fondi economicamente connessi, l’importo di cui il valore venale della frazione residua viene ad essere diminuito;
 - c. l’ammontare di tutti gli altri pregiudizi subiti dall’espropriato, in quanto essi possano essere previsti, nel corso ordinario delle cose, come una conseguenza dell’espropriazione.
 
+[^art_19-1]: Introdotta dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+[^art_19-2]: [RS **211.412.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5757)
+
 ### IV. Valore venale
 
-#### 1. Data determinante, procedura
+#### 1. Data determinante
 
-##### Art. 19<sup>bis</sup>[^art_19-1] <a id="art-19bis"></a>
+##### Art. 19<sup>bis</sup>[^art_19bis-1] <a id="art-19bis"></a>
 
-<sup>1</sup> È determinante il valore venale (art. 19 lett. a) alla data dell’udienza di conciliazione.
+È determinante il valore venale (art. 19 lett. a) alla data in cui il titolo di espropriazione diventa esecutivo.
 
-<sup>2</sup> Se le parti non possono giungere a un accordo e se nessuna opposizione o domanda fondata sugli articoli 7 a 10 è ancora pendente, la commissione di stima, a richiesta dell’espropriato, fissa immediatamente un pagamento pari all’importo presumibile dell’indennità per il valore venale. Contro questa decisione non è ammissibile il ricorso al Tribunale amministrativo federale.[^art_19-2]
+[^art_19bis-1]: Introdotto dal n. I della LF del 18 mar. 1971 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)). Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
-<sup>3</sup> Al pagamento dell’importo così stabilito sono applicabili per analogia, gli articoli 88 a 101. Scaduto il termine legale di pagamento, non è più ammissibile la rinuncia all’espropriazione (art. 14).
+#### 1<sup>bis</sup>.[^1bis_stima_in_generale-1] Stima in generale
 
-<sup>4</sup> Se l’indennità definitiva supera l’importo già pagato, l’eccedenza deve fruttare interesse, al saggio usuale, dal giorno del trasferimento della proprietà fino a quello del pagamento. Un importo ricevuto in più dev’essere restituito.
-
-[^art_19-1]: Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). Vedi anche il n. II di quest’ultima legge (RS 711 in fine, disp. fin. mod. 18 mar. 1971). 
-[^art_19-2]: Nuovo testo del per. giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
-
-#### 1bis.[^1bis_stima_in_generale-1] Stima in generale
-
-[^1bis_stima_in_generale-1]: Nuova numerazione giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^1bis_stima_in_generale-1]: Nuova numerazione giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)).
 
 ##### Art. 20 <a id="art-20"></a>
 
@@ -243,11 +252,13 @@ Nel fissare l’indennità devono essere tenuti in conto tutti i pregiudizi subi
 
 ##### Art. 21 <a id="art-21"></a>
 
-<sup>1</sup> Nella stima del valore venale di fondi devesi tener conto anche delle servitù che esistono al momento del deposito del piano di espropriazione, eccettuati gli usufrutti, nonché dei diritti annotati nel registro fondiario derivanti da contratti di pigione e di affitto.
+<sup>1</sup> Nella stima del valore venale di fondi devesi tener conto anche delle servitù che esistono al momento del deposito del piano di espropriazione, eccettuati gli usufrutti, nonché dei diritti annotati nel registro fondiario derivanti da contratti di locazione[^art_21-1] e di affitto.
 
 <sup>2</sup> Se nel registro fondiario sono annotati altri diritti personali, come diritti di prelazione, ricupera o compera, si dedurrà l’importo dell’indennità da corrispondere ai titolari di tali diritti in conformità dell’articolo 23.
 
 <sup>3</sup> I titolari di diritti di pegno immobiliare o d’oneri fondiari di grado anteriore, che subissero un danno per effetto dell’applicazione dei capoversi 1 e 2, possono pretendere che nella stima del valore venale del fondo non si tenga conto dei diritti iscritti o annotati senza il loro consenso nel registro fondiario.
+
+[^art_21-1]: Nuova espr. giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 
 #### 3. Espropriazione parziale
 
@@ -255,7 +266,7 @@ Nel fissare l’indennità devono essere tenuti in conto tutti i pregiudizi subi
 
 <sup>1</sup> Nel caso di espropriazione parziale non è dovuta alcuna indennità per il deprezzamento della frazione residua, in quanto il deprezzamento sia compensato da speciali vantaggi che derivano alla frazione stessa dall’impresa dell’espropriante.
 
-<sup>2</sup> Devesi invece tener conto del danno derivante dalla perdita o dalla diminuzione dei vantaggi influenti sul valore venale, che senza l’espropriazione la frazione residua avrebbe conservati secondo ogni pro-babilità.
+<sup>2</sup> Devesi invece tener conto del danno derivante dalla perdita o dalla diminuzione dei vantaggi influenti sul valore venale, che senza l’espropriazione la frazione residua avrebbe conservati secondo ogni probabilità.
 
 ### V. Indennità per diritti reali limitati
 
@@ -265,7 +276,9 @@ Nel fissare l’indennità devono essere tenuti in conto tutti i pregiudizi subi
 
 <sup>1</sup> I titolari delle servitù espropriate, eccettuati gli usufrutti, e dei diritti personali annotati nel registro fondiario vengono risarciti integralmente del danno derivante dalla limitazione o dall’estinzione dei loro diritti (art. 91), in quanto l’articolo 21 capoverso 3, permetta di tenerne conto.
 
-<sup>2</sup> I conduttori e gli affittuari possono, anche se i loro diritti non sono annotati nel registro fondiario, pretendere il risarcimento integrale del danno derivante per essi dall’estinzione anticipata dei contratti di pigione e d’affitto da loro conchiusi anteriormente all’inizio della pro-cedura d’espropriazione.
+<sup>2</sup> I conduttori e gli affittuari possono, anche se i loro diritti non sono annotati nel registro fondiario, pretendere il risarcimento integrale del danno derivante per essi dall’estinzione anticipata dei contratti di locazione e d’affitto da loro conchiusi anteriormente all’apertura[^art_23-1] della procedura d’espropriazione.
+
+[^art_23-1]: Nuova espr. giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 
 #### 2. Diritti di pegno immobiliare, oneri fondiari e usufrutti
 
@@ -275,7 +288,7 @@ Nel fissare l’indennità devono essere tenuti in conto tutti i pregiudizi subi
 
 <sup>2</sup> Gli usufruttuari possono inoltre pretendere di moto proprio il risarcimento del danno derivante ad essi dalla privazione dell’oggetto dell’usufrutto.
 
-[^art_24-1]: RS 210 
+[^art_24-1]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### VI. Esclusione dalla indennità
 
@@ -293,187 +306,209 @@ Non è dovuta alcuna indennità per diritti e pretese che derivino da atti illec
 
 <sup>3</sup> La commissione di stima decide sulle contestazioni che possono sorgere a questo proposito.
 
-## Capo III. Deposito dei piani
+## Capo III. Procedura d’espropriazione[^capo_iii_procedura_d_espropriazione-1]
 
-### I. Piani, tabella dei terreni e dei diritti da espropriare
+[^capo_iii_procedura_d_espropriazione-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
-#### Art. 27 <a id="art-27"></a>
+### I. Principio
 
-<sup>1</sup> L’espropriante deve allestire, per ogni Comune toccato dall’opera, un piano da cui risultino la natura, l’estensione e l’ubicazione dell’opera stessa, le zone di sicurezza necessarie, nonché i provvedimenti previsti a tutela dell’interesse pubblico.
+#### Art. 27[^art_27-1] <a id="art-27"></a>
 
-<sup>2</sup> Deve inoltre allestire, per ogni Comune, un piano d’espropriazione ed una tabella dei fondi di cui si chiede l’espropriazione, con indicazione dei proprietari dei fondi e delle superfici nonché dei diritti reali limitati da espropriare (tabella dei diritti da espropriare) risultanti dal registro fondiario o dagli altri registri pubblici.
+La procedura d’espropriazione dev’essere svolta in combinazione con la procedura di approvazione dei piani concernente l’opera per la quale s’intende procedere a espropriazioni. Se la legge non prevede una procedura di approvazione dei piani, la procedura d’espropriazione dev’essere svolta come procedura indipendente.
 
-<sup>3</sup> Nel caso d’espropriazione per futuri ampliamenti di opere pubbliche già esistenti, bastano il piano d’espropriazione e la tabella dei diritti da espropriare.
+[^art_27-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
-<sup>4</sup> Nel caso d’espropriazione a titolo temporaneo, devesi indicarne la durata.
+### II. Procedura combinata d’espropriazione
 
-### II. Picchettamento
+#### 1. Domanda di approvazione dei piani
 
-#### Art. 28 <a id="art-28"></a>
+##### Art. 28[^art_28-1] <a id="art-28"></a>
 
-Prima del deposito pubblico dei piani (art. 30), le modificazioni dello stato dei luoghi rese necessarie dall’opera da costruire devono essere tracciate sul terreno mediante picchettamenti. Si devono inoltre stabilire dei profili, quando non riesca altrimenti facile di rendersi conto delle conseguenze che derivano dall’opera alle particelle non espropriate e a fondi vicini, nonché alle strade e ad altre opere pubbliche.
+<sup>1</sup> Se per un’opera che richiede un’approvazione dei piani sono necessarie espropriazioni, la domanda di approvazione dei piani deve esprimersi in merito alla necessità e all’estensione delle espropriazioni.
 
-### III. Complementi
+<sup>2</sup> Alla domanda di approvazione dei piani devono essere allegati un piano d’espropriazione e una tabella dei diritti da espropriare indicante i fondi di cui si chiede l’espropriazione, i loro proprietari, le superfici nonché i diritti reali limitati e diritti personali annotati da espropriare risultanti dal registro fondiario o dagli altri registri pubblici.
 
-#### Art. 29 <a id="art-29"></a>
+<sup>3</sup> Nel caso di costituzione di servitù, devono essere esposte le grandi linee del loro contenuto.
 
-<sup>1</sup> I piani e le tabelle devono essere sottoposti al presidente della commissione di stima. Questi esamina se rispondono alle norme dell’articolo 27, dato il caso li fa completare e li trasmette poi all’ufficio municipale dei Comuni interessati perchè li esponga al pubblico.
+<sup>4</sup> Nel caso di espropriazione a titolo temporaneo, dev’esserne indicata la durata.
 
-<sup>2</sup> Ove le norme dell’articolo 28 non siano state osservate, il presidente della commissione di stima ordina pure le misure necessarie.
+[^art_28-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
-<sup>3</sup> In caso di modificazione di un’importanza essenziale per gli interessi degli espropriati, i piani devono essere completati o sostituiti da nuovi.
+##### Art. 29[^art_29-1] <a id="art-29"></a>
 
-<sup>4</sup> Un esemplare dei piani rimane depositato presso l’ufficio municipale fino a che sia compiuta l’opera.
+[^art_29-1]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
-<sup>5</sup> Quando si tratti d’impianti elettrici a corrente forte, il presidente della commissione di stima comunica all’Ispettorato federale degli impianti a corrente forte i piani destinati ad essere depositati nei Co-muni.
+#### 2. Pubblicazione
 
-### IV. Avvisi
+##### Art. 30[^art_30-1] <a id="art-30"></a>
 
-#### 1. Pubblici
+<sup>1</sup> Nel testo pubblicato della domanda di approvazione dei piani va indicato che le istanze di cui all’articolo 33 capoversi 1 e 2 devono essere presentate entro il termine di opposizione.
 
-##### Art. 30 <a id="art-30"></a>
+<sup>2</sup> Vi si deve richiamare espressamente l’attenzione:
 
-<sup>1</sup> L’ufficio municipale rende senza indugio pubblicamente noto che i piani e le tabelle rimangono esposti, per esame, durante trenta giorni, e che entro questo termine gli interessati devono notificare ad esso per iscritto:
+- a. sull’articolo 32, concernente l’informazione dei conduttori e degli affittuari;
+- b. sugli articoli 42–44, concernenti il bando di espropriazione.
 
-- a. le loro opposizioni all’espropriazione;
-- b. le loro domande intese a modificare il piano e
-- c. le loro pretese a un’indennità, con la comminatoria delle conseguenze giuridiche indicate negli articoli 38 a 41.
+[^art_30-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
-<sup>2</sup> Nell’avviso pubblico si chiamerà espressamente l’attenzione sulle norme degli articoli 32 e 42.
+#### 3. Avviso personale
 
-<sup>3</sup> Quando l’espropriazione s’estenda al territorio d’un gran numero di Comuni, il presidente della commissione di stima può prorogare fino a sessanta giorni al massimo il termine per le notificazioni, ove ciò sembri opportuno per render possibile agli espropriati di tutelare in comune i loro diritti ed interessi.
+##### Art. 31[^art_31-1] <a id="art-31"></a>
 
-<sup>4</sup> Ove i piani siano incompleti, si potrà chiedere al presidente della commissione di stima, entro il termine per le notificazioni, ch’essi siano completati. In caso di modificazioni d’importanza essenziale per gl’interessi di espropriati, i piani devono essere depositati di nuovo.
+<sup>1</sup> Prima della pubblicazione della domanda di approvazione dei piani, l’espropriante deve trasmettere una copia del testo da pubblicare a tutti gli espropriandi risultanti dal registro fondiario e dagli altri registri pubblici o a lui altrimenti noti. Deve indicare ciò che chiede da ciascuno di essi.
 
-#### 2. Personali
+<sup>2</sup> Per gli espropriandi che ricevono l’avviso personale dopo la pubblicazione della domanda di approvazione dei piani, il termine di opposizione decorre dal ricevimento di tale avviso.
 
-##### Art. 31 <a id="art-31"></a>
+<sup>3</sup> L’avviso personale deve enunciare:
 
-<sup>1</sup> Contemporaneamente alla pubblicazione dell’ufficio municipale, l’espropriante deve trasmettere un duplo dell’avviso a tutti gli aventi diritto ad un’indennità risultanti dal registro fondiario o dai registri pubblici od a lui altrimenti noti, indicando ciò che egli chiede da ciascuno d’essi.
+- a. lo scopo e l’estensione dell’espropriazione;
+- b. sommariamente, il genere e l’ubicazione dell’opera da costruire;
+- c. i diritti di cui si chiede la cessione o la costituzione;
+- d. il luogo dove la documentazione inerente alla domanda può essere esaminata durante il termine di opposizione;
+- e. la diffida a notificare le opposizioni e pretese conformemente all’articolo 33 capoverso 1;
+- f. l’ingiunzione di avvertire i conduttori e gli affittuari conformemente all’articolo 32;
+- g. il bando di espropriazione e le relative conseguenze secondo gli articoli 42–44.
 
-<sup>2</sup> Per gli interessati che ricevono un avviso personale dopo la pubblicazione, il termine per le notificazioni decorre dal giorno del ricevimento di esso avviso.
+[^art_31-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
-#### 3. Ai conduttori e affittuari
+#### 4. Comunicazione ai conduttori e affittuari
 
-##### Art. 32 <a id="art-32"></a>
+##### Art. 32[^art_32-1] <a id="art-32"></a>
 
-Se l’espropriazione lede dei contratti di pigione o d’affitto non annotati nel registro fondiario, i locatori devono darne comunicazione ai loro conduttori o affittuari immediatamente dopo ricevuto l’avviso.
+<sup>1</sup> Se l’espropriazione lede contratti di locazione o d’affitto non annotati nel registro fondiario, i locatori devono darne comunicazione ai loro conduttori o affittuari immediatamente dopo aver ricevuto l’avviso personale e informare l’espropriante di tali contratti.
 
-### V. Procedura abbreviata
+<sup>2</sup> Se i locatori ricevono l’avviso personale soltanto dopo la pubblicazione della domanda di approvazione dei piani, ai conduttori e agli affittuari si applicano gli stessi termini previsti per i locatori.
+
+[^art_32-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+
+#### 5. Opposizione
+
+##### Art. 33[^art_33-1] <a id="art-33"></a>
+
+<sup>1</sup> Le seguenti istanze devono essere fatte valere entro il termine di opposizione di trenta giorni:
+
+- a. le opposizioni all’espropriazione;
+- b. le domande fondate sugli articoli 7–10;
+- c. le richieste di prestazioni in natura (art. 18);
+- d. le richieste d’ampliamento dell’espropriazione (art. 12);
+- e. le domande d’indennità di espropriazione.
+
+<sup>2</sup> Hanno l’obbligo di notificare le loro pretese entro il termine di opposizione anche i conduttori e gli affittuari nonché i titolari di servitù e di diritti personali annotati (art. 23 e 24 cpv. 2). I diritti di pegno e gli oneri fondiari gravanti un fondo di cui è chiesta l’espropriazione non devono essere notificati; i diritti d’usufrutto lo devono essere soltanto in quanto si affermi che dalla privazione dell’oggetto dell’usufrutto derivi un danno (art. 24).
+
+<sup>3</sup> Le indennità di espropriazione pretese secondo i capoversi 1 lettera e e 2 devono essere strutturate conformemente alle disposizioni di cui all’articolo 19 e, nella misura del possibile, quantificate. Le domande d’indennità possono ancora essere precisate nella successiva procedura di conciliazione.
+
+<sup>4</sup> Qualora i diritti da espropriare siano constatati nella rispettiva tabella o siano notori, essi vengono stimati dalla commissione di stima anche se non sono stati notificati.
+
+[^art_33-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+
+#### 6. Approvazione dei piani
+
+##### Art. 34[^art_34-1] <a id="art-34"></a>
+
+<sup>1</sup> Con l’approvazione dei piani, l’autorità competente decide anche sulle opposizioni in materia di espropriazione ai sensi dell’articolo 33 capoverso 1 lettere a–c.
+
+<sup>2</sup> Qualora le istanze di cui all’articolo 33 capoverso 1 lettere d ed e rendano necessaria una procedura di conciliazione e, se del caso, una procedura di stima, dopo che l’approvazione dei piani è divenuta definitiva l’autorità competente per la stessa trasmette al presidente della commissione di stima competente segnatamente la decisione, i piani approvati, il piano d’espropriazione, la tabella dei diritti da espropriare e le pretese notificate.
+
+[^art_34-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+
+#### 7. Procedura semplificata di approvazione dei piani
+
+##### Art. 35[^art_35-1] <a id="art-35"></a>
+
+<sup>1</sup> Se è svolta una procedura semplificata di approvazione dei piani senza pubblicazione e s’intende autorizzare espropriazioni, si applicano per analogia gli articoli 28 e 31–34.
+
+<sup>2</sup> L’espropriante deve presentare gli avvisi personali di cui all’articolo 31 all’autorità competente per l’approvazione dei piani. Questa li inoltra, unitamente alla domanda di approvazione dei piani, agli espropriandi.
+
+[^art_35-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+
+### III. Procedura indipendente d’espropriazione
 
 #### 1. Condizioni
 
-##### Art. 33 <a id="art-33"></a>
+##### Art. 36[^art_36-1] <a id="art-36"></a>
 
-Se le persone colpite dall’espropriazione possono essere esattamente determinate, il deposito pubblico dei piani può, col permesso del presidente della commissione di stima, venir sostituito da un avviso personale:
+<sup>1</sup> Se sono espropriati diritti di cui all’articolo 5 senza dover prendere una decisione nell’ambito di una procedura combinata secondo gli articoli 28–35, dev’essere svolta una procedura indipendente d’espropriazione.
 
-- a. quando l’espropriazione sia solo temporanea o concerna un numero relativamente esiguo di espropriati;
-- b. quando essa sia cagionata da trasformazioni o ampliamenti di lieve importanza, oppure dalla manutenzione o dall’esercizio di un’opera pubblica esistente;
-- c. quando per effetto di successive modificazioni dei piani essa venga ampliata o assuma per alcuni degli interessati un aspetto nuovo;
-- d. quando si tratti della rinnovazione di diritti di durata limitata.
+<sup>2</sup> Se per l’opera è già stata svolta una procedura d’espropriazione, è ammessa una procedura indipendente d’espropriazione soltanto:
 
-#### 2. Contenuto dell’avviso
+- a. quando l’espropriante pretenda sopprimere o menomare un diritto contrariamente a quanto prevedono il piano d’espropriazione depositato e la tabella dei diritti da espropriare o l’avviso personale o in una misura che va oltre quanto previsto dagli stessi; oppure
+- b. quando per l’espropriato si riveli un danno che, al momento del deposito dei piani o della comunicazione dell’avviso personale, non era prevedibile o non lo era in tale misura.
 
-##### Art. 34 <a id="art-34"></a>
+[^art_36-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
-<sup>1</sup> L’avviso personale deve enunciare:
+#### 2. Diritti già esercitati
 
-- a. lo scopo e l’estensione dell’espropriazione;
-- b. il genere e l’ubicazione dell’opera da costruire;
-- c. il diritto di cui si chiede la cessione o la costituzione;
-- d. il luogo dove il piano dell’opera può essere esaminato durante il termine per le notificazioni, qualora non sia allegato all’avviso;
-- e. la diffida a notificare le opposizioni e pretese in conformità degli articoli 35 a 37;
-- f. le conseguenze giuridiche dell’omissione di tale notificazione, giusta gli articoli 39 a 41;
-- g. l’ingiunzione d’avvertire, in conformità dell’articolo 32, i conduttori e gli affittuari.
+##### Art. 37[^art_37-1] <a id="art-37"></a>
 
-<sup>2</sup> Una copia dell’avviso dev’essere mandata al presidente della competente commissione di stima e all’ufficio municipale del Comune sul cui territorio si chiede l’espropriazione secondo la procedura abbreviata. L’articolo 28 è applicabile. Il presidente della commissione di stima può anche far completare gli avvisi e i piani insufficienti.
+<sup>1</sup> In quanto il diritto da espropriare sia di fatto già esercitato, l’espropriante, dopo esserne venuto a conoscenza, deve chiedere all’autorità competente l’apertura di una procedura indipendente d’espropriazione.
 
-### VI. Opposizioni e pretese
+<sup>2</sup> In tali casi, anche l’espropriato può chiedere all’autorità competente l’apertura di una procedura indipendente d’espropriazione.
 
-#### 1. Opposizioni
+<sup>3</sup> Le istanze e pretese in materia di espropriazione si prescrivono in cinque anni da quando l’espropriato è venuto a conoscenza dell’esercizio del diritto in questione.
 
-##### Art. 35 <a id="art-35"></a>
+[^art_37-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
-Entro il termine per le notificazioni si devono presentare all’ufficio municipale, per iscritto e motivate:
+#### 3. Competenza
 
-- a. le opposizioni all’espropriazione;
-- b. le domande secondo gli articoli 7 a 10.
+##### Art. 38[^art_38-1] <a id="art-38"></a>
 
-#### 2. Pretese
+<sup>1</sup> La procedura indipendente d’espropriazione compete al Dipartimento competente in materia.
 
-##### a. Del proprietario
+<sup>2</sup> L’autorità competente per l’approvazione dei piani decide in luogo del Dipartimento se l’espropriazione è connessa con un’opera per la cui realizzazione la legislazione speciale prevede un’approvazione dei piani.
 
-###### Art. 36 <a id="art-36"></a>
+<sup>3</sup> Rimangono salve le norme di competenza speciali previste in altre leggi federali.
 
-Entro il termine per le notificazioni e nello stesso modo si devono pure presentare:
+[^art_38-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
-- a. le pretese d’indennità per l’estinzione, la costituzione o il deprezzamento di un diritto o per qualsiasi altro danno derivante dall’espropriazione, anche quando il diritto d’espropriare sia contestato. Si deve indicare in ciascun caso se l’indennità è pretesa in denaro e per quale importo;
-- b. le richieste d’ampliamento dell’espropriazione (art. 12);
-- c. le richieste di prestazione in natura (art. 18).
+#### 4. Apertura della procedura
 
-##### b. D’altri aventi diritto
+##### Art. 39[^art_39-1] <a id="art-39"></a>
 
-###### Art. 37 <a id="art-37"></a>
+<sup>1</sup> L’autorità competente esamina la domanda di apertura di una procedura indipendente d’espropriazione e chiede all’espropriante i documenti necessari.
 
-Hanno l’obbligo di notificare le loro pretese i conduttori e gli affittuari nonché i titolari di servitù e di diritti personali annotati (art. 23 e 24 cpv. 2). I diritti di pegno e gli oneri fondiari gravanti un fondo di cui è chiesta l’espropriazione non devono essere notificati; i diritti d’usufrutto lo devono essere solo in quanto si affermi che dalla privazione dell’oggetto dell’usufrutto derivi un danno (art. 24).
+<sup>2</sup> In particolare, l’autorità competente può chiedere i documenti di cui all’articolo 28 e gli avvisi personali di cui all’articolo 31.
 
-#### 3. Diritti notori
+[^art_39-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 
-##### Art. 38 <a id="art-38"></a>
+#### 5. Procedura
 
-Qualora i diritti da espropriare siano constatati nella rispettiva tabella o siano notori, essi vengono stimati dalla commissione di stima anche se non siano stati notificati.
+##### Art. 40[^art_40-1] <a id="art-40"></a>
 
-#### 4. Conseguenze dell’omessa notificazione
+<sup>1</sup> L’autorità competente decide se è necessaria una pubblicazione con deposito pubblico della domanda di espropriazione; gli articoli 30–33 si applicano per analogia.
 
-##### a. Quanto all’opposizione
+<sup>2</sup> Se non è necessaria una pubblicazione, l’autorità competente sottopone direttamente la domanda di espropriazione a chi vi è contrario e a eventuali altri interessati; gli articoli 31–33 e 35 capoverso 2 si applicano per analogia.
 
-###### Art. 39 <a id="art-39"></a>
+<sup>3</sup> L’autorità competente può inoltre ordinare il picchettamento e l’indicazione dei profili dell’opera prevista.
 
-<sup>1</sup> Trascorso il termine per le notificazioni, si può far opposizione all’espropriazione soltanto alla condizione che l’opera non sia stata ancora incominciata e che l’inosservanza del termine non sia imputabile a colpa dell’oppositore stesso.
+[^art_40-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 
-<sup>2</sup> In questo caso la notificazione può farsi presso il presidente della commissione di stima ancora entro il termine di trenta giorni dalla cessazione dell’impedimento.
+#### 6. Decisione
 
-##### b. Quanto ad altre domande
+##### Art. 41[^art_41-1] <a id="art-41"></a>
 
-###### Art. 40 <a id="art-40"></a>
+<sup>1</sup> L’autorità competente decide sulle opposizioni in materia di espropriazione ai sensi dell’articolo 33 capoverso 1 lettere a–c.
 
-Ove l’espropriato sia stato impedito, senza sua colpa, di presentare entro il termine fissato una domanda intesa a ristabilire vie di comunicazione e condotte private ostacolate dall’espropriazione, od a tutelare l’interesse pubblico, egli potrà ancora presentarla fino alla chiusura della procedura di conciliazione.
+<sup>2</sup> Qualora le istanze di cui all’articolo 33 capoverso 1 lettere d ed e rendano necessaria una procedura di conciliazione e, se del caso, una procedura di stima, dopo che la decisione di cui al capoverso 1 è divenuta definitiva l’autorità competente trasmette al presidente della commissione di stima competente segnatamente la decisione, i piani approvati, il piano d’espropriazione, la tabella dei diritti da espropriare e le pretese notificate.
 
-##### c. Quanto alle pretese di indennità
+[^art_41-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 
-###### Art. 41[^art_41-1] <a id="art-41"></a>
-
-<sup>1</sup> Le pretese d’indennità si possono far valere anche dopo trascorso il termine per le notificazioni e dopo la procedura di stima:
-
-- a. quando un interessato fornisca la prova che egli od il suo rappresentante sono stati, senza loro colpa, impediti di far valere la pretesa oppure che ha avuto solo più tardi contezza dell’esistenza di un tale diritto;
-- b. quando l’espropriante pretenda sopprimere o menomare un diritto, contrariamente a quanto prevedono i piani depositati e la tabella dei diritti da espropriare o l’avviso personale, oppure quando un danno dell’espropriato, che al momento del deposito dei piani o della comunicazione dell’avviso personale non era prevedibile o non lo era in quella misura, si riveli solo durante la costruzione dell’opera o dopo la sua esecuzione o co-me conseguenza dell’uso dell’opera stessa.
-
-<sup>2</sup> Sono da considerare come perente le pretese d’indennità che non vengono fatte valere davanti al presidente della commissione di stima:
-
-- a. nel caso del capoverso 1 lettera a, entro trenta giorni dalla cessazione dell’impedimento oppure dacché l’espropriato ha avuto contezza dell’esistenza del suo diritto, e
-- b. nel caso del capoverso 1 lettera b, entro sei mesi dacché l’espropriato ha avuto contezza della soppressione del diritto, della sua menomazione o del danno.
-
-[^art_41-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
-
-### VII. Bando di espropriazione
+### IV. Bando di espropriazione
 
 #### 1. Oggetto
 
-##### Art. 42 <a id="art-42"></a>
+##### Art. 42[^art_42-1] <a id="art-42"></a>
 
-Dal giorno in cui è stato reso pubblicamente noto il deposito dei piani e, nella procedura abbreviata, da quello in cui l’avviso è stato notificato all’espropriato, non è più lecito compiere senza il consenso dell’espropriante degli atti di disposizione, di diritto o di fatto, che rendano l’espropriazione più gravosa.
+Dalla notificazione dell’avviso personale o della domanda di espropriazione all’espropriando, non è più lecito compiere senza il consenso dell’espropriante atti di disposizione, di diritto o di fatto, che rendano l’espropriazione più gravosa.
 
-#### 2. Menzione nel registro fondiario[^2_menzione_nel_registro_fondiario-1]
+[^art_42-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
-[^2_menzione_nel_registro_fondiario-1]: Nuovo testo giusta il n. II 5 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845). 
+#### 2. Menzione nel registro fondiario
 
-##### Art. 43 <a id="art-43"></a>
+##### Art. 43[^art_43-1] <a id="art-43"></a>
 
-<sup>1</sup> Producendo un attestato dell’ufficio municipale da cui risulti che i piani sono stati depositati, l’espropriante può far menzionare nel registro fondiario una limitazione del diritto di disporre.[^art_43-1]
+Producendo un attestato dell’autorità competente per l’approvazione dei piani o dell’autorità competente in virtù dell’articolo 38, l’espropriante può far menzionare nel registro fondiario una limitazione del diritto di disporre.
 
-<sup>2</sup> Nella procedura abbreviata basta l’attestazione che l’espropriato è stato avvertito.
-
-[^art_43-1]: Nuovo testo giusta il n. II 5 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845). 
+[^art_43-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
 #### 3. Obbligo di risarcire il danno
 
@@ -483,46 +518,54 @@ Dal giorno in cui è stato reso pubblicamente noto il deposito dei piani e, nell
 
 <sup>2</sup> L’esistenza e l’importanza del danno vengono stabilite insieme coll’indennità d’espropriazione.
 
-<sup>3</sup> Quando siano trascorsi più di due anni dall’inizio della procedura d’espropriazione senza che siasi giunti ad un accordo fra le parti o ad una discussione sulla fissazione dell’indennità, l’espropriato può chiedere che il danno venga accertato già in precedenza con una procedura speciale.
+<sup>3</sup> Quando siano trascorsi più di due anni dall’apertura della procedura d’espropriazione senza che siasi giunti ad un accordo fra le parti o ad una discussione sulla fissazione dell’indennità, l’espropriato può chiedere che il danno venga accertato già in precedenza con una procedura speciale.
 
 ## Capo IV. Procedura di conciliazione
 
-### I. Citazione
+### I. Apertura della procedura
+
+#### Art. 45[^art_45-1] <a id="art-45"></a>
+
+Il presidente della commissione di stima competente apre la procedura di conciliazione su domanda scritta dell’espropriante, di un espropriato o di un cointeressato.
+
+[^art_45-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+
+### II. Citazione
 
 #### 1. Delle parti principali
 
-##### Art. 45 <a id="art-45"></a>
-
-<sup>1</sup> Trascorso il termine per le notificazioni, l’ufficio municipale trasmette immediatamente al presidente della commissione di stima i piani e le tabelle, unitamente agli allegati prodotti.
-
-<sup>2</sup> Il presidente informa l’espropriante del ricevimento degli atti e lo cita con gli espropriati, mediante pubblicazione e per quanto sia possibile mediante avvisi personali, a comparire a una udienza insieme o per gruppi. Di regola, questa udienza è tenuta sui luoghi stessi.
-
-<sup>3</sup> Se l’espropriante non ottempera alla citazione, il presidente fissa una nuova udienza. Se degli espropriati mancano, la procedura di conciliazione decade nei confronti degli espropriati mancanti, a meno che il presidente reputi necessaria una seconda udienza.[^art_45-1]
-
-<sup>4</sup> …[^art_45-2]
-
-[^art_45-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
-[^art_45-2]: Abrogato dal n. I della LF del 18 mar. 1971, con effetto dal 1° ago. 1972  (RU 1972 1076; FF 1970 I 774). 
-
-#### 2. …
-
 ##### Art. 46[^art_46-1] <a id="art-46"></a>
 
-[^art_46-1]: Abrogato dal n. I 5 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). 
+<sup>1</sup> Il presidente cita l’espropriante e gli espropriati, mediante comunicazione personale, a comparire a un’udienza di conciliazione, che si svolge di regola sui luoghi interessati.
 
-#### 3. Dei cointeressati
+<sup>2</sup> Se l’espropriante non ottempera alla citazione, il presidente fissa una nuova udienza. Se degli espropriati mancano, la procedura di conciliazione decade nei confronti degli espropriati mancanti, a meno che il presidente reputi necessaria un’udienza.
 
-##### Art. 47 <a id="art-47"></a>
+[^art_46-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
-La citazione per avviso pubblico all’udienza di conciliazione deve contenere altresì l’avvertenza che i titolari di diritti di pegno immobiliare, di oneri fondiari e d’usufrutti possono prendere parte alla discussione sulla fissazione dell’indennità e che in caso di non comparsa il proprietario avrà diritto di conchiudere accordi sull’indennità vincolativi anche per essi.
+#### 2. Dei cointeressati
 
-### II. Scopo dell’udienza
+##### Art. 47[^art_47-1] <a id="art-47"></a>
 
-#### Art. 48 <a id="art-48"></a>
+<sup>1</sup> Anche i titolari di diritti di pegno immobiliare, di oneri fondiari e di usufrutti sono citati a comparire mediante comunicazione personale. Se il loro nome non è noto, il presidente della commissione di stima fa compiere le ricerche necessarie o pubblicare la citazione.
 
-All’udienza si discuteranno le opposizioni all’espropriazione, le domande fondate sugli articoli 7 a 10, le domande di modificazione dei piani e le pretese d’indennità; si procederà inoltre alle constatazioni atte a chiarire i punti controversi o dubbi. Il presidente cercherà di mettere le parti d’accordo.
+<sup>2</sup> Nella citazione all’udienza di conciliazione i titolari di diritti di pegno immobiliare, di oneri fondiari e di usufrutti sono avvertiti che in caso di loro mancata comparsa:
 
-### III. Processo verbale
+- a. il proprietario ha diritto di concludere accordi sull’indennità vincolanti anche per loro; e
+- b. non saranno invitati alle fasi successive della procedura, a meno che ne facciano richiesta.
+
+[^art_47-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+
+### III. Scopo dell’udienza
+
+#### Art. 48[^art_48-1] <a id="art-48"></a>
+
+All’udienza sono discusse le pretese d’indennità e le questioni ad esse connesse; si procede inoltre alle constatazioni atte a chiarire i punti controversi o dubbi. Il presidente cerca di mettere le parti d’accordo.
+
+[^art_48-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+
+### IV. Processo verbale[^iv_processo_verbale-1]
+
+[^iv_processo_verbale-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
 #### Art. 49 <a id="art-49"></a>
 
@@ -530,35 +573,15 @@ All’udienza si discuteranno le opposizioni all’espropriazione, le domande fo
 
 - a. i nomi degli interessati che sono comparsi;
 - b. gli accordi, nonché le dichiarazioni delle parti circa riconoscimenti, rinunzie o riserve;
-- c. la firma del presidente della commissione di stima.
+- c. la firma del presidente della commissione di stima. Gli accordi e le dichiarazioni di cui alla lettera *b*, devono essere firmati dalle parti.
 
-Gli accordi e le dichiarazioni di cui alla lettera b, devono essere firmati dalle parti.
+#### Art. 50 a 52[^art_50-1] <a id="art-50"></a>
 
-### IV. Disbrigo delle pratiche
+[^art_50-1]: Abrogati dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
-#### 1. Opposizioni
+#### V. Accordo nell’ambito della procedura di conciliazione[^v_accordo_nell_ambito_della_procedura_di-1]
 
-##### Art. 50[^art_50-1] <a id="art-50"></a>
-
-Il presidente della commissione di stima trasmette al Dipartimento competente, dato il caso con il suo preavviso, le opposizioni all’espropriazione come anche le domande fondate sugli articoli 7 a 10, che fossero rimaste controverse.
-
-[^art_50-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
-
-#### 2. Modificazioni del piano
-
-##### Art. 51 <a id="art-51"></a>
-
-Quando sia da prevedere che certe opposizioni avranno per effetto notevoli modificazioni del piano che interessano anche altri espropriati, l’udienza di conciliazione può essere sospesa totalmente o parzialmente fino a che le opposizioni siano composte.
-
-#### 3. Pretese
-
-##### Art. 52[^art_52-1] <a id="art-52"></a>
-
-Qualora la procedura di conciliazione non conduca alla liquidazione bonale di un’opposizione all’espropriazione oppure di una domanda fondata sugli articoli 7 a 10, la commissione di stima continua, se possibile, la procedura sulle pretese d’indennità che vi si riferiscono.
-
-[^art_52-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
-
-#### 4. Effetti
+[^v_accordo_nell_ambito_della_procedura_di-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
 ##### Art. 53 <a id="art-53"></a>
 
@@ -566,44 +589,39 @@ Qualora la procedura di conciliazione non conduca alla liquidazione bonale di un
 
 <sup>2</sup> Ove l’indennità fissata cagioni una perdita al titolare d’un diritto di pegno immobiliare, di un onere fondiario o di un usufrutto, l’accordo non spiega i suoi effetti a suo riguardo se non quando egli lo abbia firmato o sia mancato all’udienza di conciliazione. Il processo verbale deve ragguagliare su questo punto.
 
-### V. Accordo diretto fra le parti
+### VI. Accordo diretto fra le parti[^vi_accordo_diretto_fra_le_parti-1]
+
+[^vi_accordo_diretto_fra_le_parti-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
 #### Art. 54 <a id="art-54"></a>
 
-<sup>1</sup> Un accordo sull’indennità intervenuto dopo l’inizio della procedura d’espropriazione, ma fuori dell’udienza di conciliazione, vincola le parti solo quando sia stato conchiuso in forma scritta. Esso dev’essere comunicato al presidente della commissione di stima.
+<sup>1</sup> Un accordo sull’indennità intervenuto dopo l’apertura della procedura d’espropriazione, ma al di fuori di una procedura davanti alla commissione di stima, vincola le parti soltanto quando sia stato concluso in forma scritta; esso dev’essere comunicato al presidente della commissione di stima.[^art_54-1]
 
 <sup>2</sup> Questo accordo vincola pure i titolari di diritti di pegno immobiliare, di oneri fondiari e d’usufrutti a cui esso cagiona una perdita, se ne sono stati informati personalmente mediante avviso del presidente della commissione di stima e se non chiedono a quest’ultimo, entro il termine di trenta giorni, che la procedura di stima segua il suo corso.
 
-## Capo V. Decisione sull’opposizione[^capo_v_decisione_sull_opposizione24-1]
+[^art_54-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
-[^capo_v_decisione_sull_opposizione24-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+## Capo V.[^capo_v_prova_a_futura_memoria-1] Prova a futura memoria
 
-### I. Decisione
+[^capo_v_prova_a_futura_memoria-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
-#### Art. 55[^art_55-1] <a id="art-55"></a>
+### Art. 54<sup>bis</sup> <a id="art-54bis"></a>
 
-<sup>1</sup> Il Dipartimento competente decide sulle opposizioni all’espropriazione rimaste controverse come anche sulle domande giusta gli articoli 7 a 10. Esso può ordinare i complementi degli atti necessari per la decisione.
+In quanto necessario, il presidente della commissione di stima ordina, d’ufficio o su domanda di una parte, le misure probatorie necessarie in vista di un’eventuale procedura. Può far capo a membri della commissione di stima.
 
-<sup>2</sup> Nel caso di espropriazione in favore d’impianti idraulici, decide l’autorità cantonale competente conformemente all’articolo 46 capoverso 2 della legge federale del 22 dicembre 1916[^art_55-2] sulla utilizzazione delle forze idrauliche oppure il Dipartimento federale competente.
+### Art. 55 e 56 <a id="art-55"></a>
 
-[^art_55-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
-[^art_55-2]: RS 721.80. Ora: LF sull’utilizzazione delle forze idriche. 
+*Abrogati*
 
-### II. Nuova presentazione dei piani
+## Capo VI. Organizzazione delle commissioni di stima[^capo_vi_organizzazione_delle_commissioni-1]
 
-#### Art. 56[^art_56-1] <a id="art-56"></a>
+[^capo_vi_organizzazione_delle_commissioni-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
-Se la liquidazione definitiva delle opposizioni ha reso necessaria una modificazione dei piani, l’espropriante deve depositare senza indugio i nuovi piani oppure darne avviso agli interessati conformemente all’articolo 34, purché non trattisi di modificazioni senza oneri nuovi per gli espropriati o i terzi.
+### I. …
 
-[^art_56-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+#### Art. 57[^art_57-1] <a id="art-57"></a>
 
-## Capo VI. Stima
-
-### I. Inizio della procedura
-
-#### Art. 57 <a id="art-57"></a>
-
-Ove non si raggiunga un accordo sulle indennità, dev’essere iniziata la procedura di stima. Col consenso delle parti, questa procedura può peraltro venir rimandata fin dopo il compimento dell’opera.
+[^art_57-1]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
 ### II. Circondari di stima
 
@@ -611,123 +629,219 @@ Ove non si raggiunga un accordo sulle indennità, dev’essere iniziata la proce
 
 Il Consiglio federale mediante ordinanza ripartisce il territorio della Confederazione in circondari di stima.
 
-[^art_58-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_58-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)).
 
 ### III. Commissioni di stima
 
-#### 1. Numero dei membri e modo di nomina
+#### 1. Composizione, nomina e relazioni d’interesse
 
 ##### Art. 59[^art_59-1] <a id="art-59"></a>
 
 <sup>1</sup> Per ciascun circondario è nominata una commissione di stima. Essa si compone:
 
-- a.[^art_59-2] del presidente e di due supplenti, nominati dal Tribunale amministrativo federale;
-- b. di 5 membri nominati dal Consiglio federale;
-- c.[^art_59-3] di tre a cinque membri nominati da ciascun Governo di quei Cantoni il cui territorio è compreso nel circondario di stima; su proposta del Tribunale amministrativo federale il Consiglio federale stabilisce il numero dei membri cantonali per i singoli circondari di stima.
+- a. del presidente e di due supplenti;
+- b. di quindici altri membri al massimo.
 
-<sup>2</sup> I membri nominati dal Consiglio federale e dai Governi cantonali devono appartenere a diversi gruppi professionali ed avere le conoscenze necessarie in materia di stima.
+<sup>2</sup> Il Tribunale federale nomina i membri delle commissioni di stima. Nell’ambito della preparazione della nomina dei membri di cui al capoverso 1 lettera b possono essere consultati i Cantoni.
 
-[^art_59-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
-[^art_59-2]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
-[^art_59-3]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+<sup>3</sup> I membri delle commissioni di stima sono nominati per un periodo di sei anni, che coincide con quello dei membri del Tribunale amministrativo federale. I membri che compiono 68 anni lasciano la carica alla fine dell’anno civile.
+
+<sup>4</sup> All’occorrenza, il Tribunale federale può far capo a membri della commissione di stima di un circondario affinché prestino temporaneamente il loro concorso in un altro circondario.
+
+<sup>5</sup> Il Tribunale federale può destituire un membro di una commissione di stima prima della scadenza del suo mandato se:
+
+- a. intenzionalmente o per negligenza grave, ha violato gravemente i suoi doveri d’ufficio; o
+- b. ha durevolmente perso la capacità di esercitare il suo ufficio.
+
+<sup>6</sup> I membri delle commissioni di stima devono appartenere a diversi gruppi professionali e possedere le conoscenze tecniche, linguistiche e locali necessarie in materia di stima.
+
+<sup>7</sup> I candidati alla nomina nelle commissioni di stima devono dichiarare al Tribunale federale le loro relazioni d’interesse. I membri delle commissioni di stima comunicano senza indugio al Tribunale federale eventuali cambiamenti nelle loro relazioni d’interesse.
+
+<sup>8</sup> I membri delle commissioni di stima adempiono coscienziosamente i loro doveri d’ufficio. Nella loro attività giurisdizionale sono indipendenti e sottostanno al solo diritto.
+
+<sup>9</sup> Sono tenuti al segreto d’ufficio durante il loro mandato in seno alla commissione e dopo la cessazione dello stesso.
+
+[^art_59-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+
+#### 1<sup>bis</sup>. Statuto giuridico dei membri
+
+##### Art. 59<sup>bis</sup>[^art_59bis-1] <a id="art-59bis"></a>
+
+<sup>1</sup> I membri delle commissioni di stima esercitano la loro attività a titolo accessorio.
+
+<sup>2</sup> Se il carico durevole di lavoro di una commissione di stima lo esige, il Tribunale federale può nominare, su richiesta del Tribunale amministrativo federale, alcuni o tutti i membri della commissione a titolo principale.
+
+<sup>3</sup> I membri della commissione che esercitano la loro attività a titolo principale sottostanno alla legge del 24 marzo 2000[^art_59bis-2] sul personale federale (LPers). Il Tribunale federale può emanare per loro disposizioni d’esecuzione completive o divergenti secondo l’articolo 37 capoverso 2 LPers.
+
+[^art_59bis-1]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+[^art_59bis-2]: [RS **172.220.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5345)
+
+#### 1<sup>ter</sup>. Segreteria
+
+##### Art. 59<sup>ter</sup>[^art_59ter-1] <a id="art-59ter"></a>
+
+<sup>1</sup> Un segretario e, se necessario, altro personale ausiliario sono a disposizione delle commissioni di stima a titolo accessorio. Sono assunti dal presidente della commissione di stima.
+
+<sup>2</sup> Il personale della segreteria svolge i propri compiti con la massima diligenza. Nello svolgimento dei suoi compiti è vincolato alle istruzioni della sua commissione.
+
+<sup>3</sup> È tenuto al segreto d’ufficio durante la sua attività per le commissioni di stima e dopo la cessazione della stessa.
+
+<sup>4</sup> Se il carico durevole di lavoro di una o più commissioni di stima lo esige, il Tribunale amministrativo federale mette a disposizione una segreteria permanente per ciascuna commissione o una segreteria permanente comune.
+
+<sup>5</sup> Il Tribunale amministrativo federale mette a disposizione del presidente della commissione di stima i mezzi necessari per il finanziamento della segreteria permanente. Il presidente sottopone ogni anno al Tribunale amministrativo federale il progetto di preventivo.
+
+<sup>6</sup> Il personale della segreteria permanente sottostà alla LPers[^art_59ter-2], al disciplinamento delle indennità emanato dal Consiglio federale in virtù dell’articolo 113 capoverso 1 e al diritto d’esecuzione determinante per i rapporti di lavoro del personale del Tribunale amministrativo federale.
+
+[^art_59ter-1]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+[^art_59ter-2]: [RS **172.220.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5345)
+
+#### 1<sup>quater</sup>. Statuto di datore di lavoro e previdenza
+
+##### Art. 59<sup>quater</sup>[^art_59quater-1] <a id="art-59quater"></a>
+
+<sup>1</sup> Se sono costituiti rapporti di lavoro nell’ambito delle disposizioni di cui agli articoli 59<sup>bis</sup> e 59<sup>ter</sup>, la loro costituzione, modifica e risoluzione competono:
+
+- a. al Tribunale federale, per i membri di una commissione di stima;
+- b. al Tribunale amministrativo federale, su richiesta del presidente della commissione di stima competente, per il personale di una segreteria permanente.
+
+<sup>2</sup> I membri delle commissioni di stima e le segreterie sono aggregati amministrativamente al Tribunale amministrativo federale.
+
+<sup>3</sup> Se sono adempiute le condizioni cui è subordinato l’obbligo di assicurazione secondo la legge federale del 25 giugno 1982[^art_59quater-2] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, i membri delle commissioni di stima e il personale delle loro segreterie devono essere assicurati presso PUBLICA.
+
+<sup>4</sup> Il Tribunale amministrativo federale versa periodicamente i contributi alle assicurazioni sociali dovuti dal lavoratore e dal datore di lavoro. Può far capo a terzi per l’esecuzione dei versamenti.
+
+<sup>5</sup> Il Consiglio federale emana le disposizioni d’esecuzione necessarie.
+
+[^art_59quater-1]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+[^art_59quater-2]: [RS **831.40**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10094)
 
 #### 2. Composizione
 
 ##### Art. 60[^art_60-1] <a id="art-60"></a>
 
-<sup>1</sup> La commissione di stima delibera in composizione trimembre; ne fa parte, oltre il presidente o il supplente da lui designato, e sempre su designazione del presidente, un membro scelto fra quelli nominati dal Consiglio federale e un membro scelto fra quelli nominati dal Governo del Cantone sul cui territorio è situato l’oggetto dell’espropriazione.
+<sup>1</sup> La commissione di stima delibera in composizione trimembre; ne fanno parte:
+
+- a. il presidente o il suo supplente; e
+- b. due altri membri.[^art_60-2]
+
+<sup>1bis</sup> Il presidente designa il suo supplente e gli altri membri.[^art_60-3]
+
+<sup>1ter</sup> Il segretario partecipa alle sedute con voto consultivo.[^art_60-4]
 
 <sup>2</sup> Il presidente delega una parte dei lavori al supplente se egli è impedito per lungo tempo o se l’afflusso delle pratiche è considerevole.
 
 <sup>3</sup> Nei circondari plurilingui, il presidente o il suo supplente deve possibilmente essere della lingua dell’espropriato.
 
-<sup>4</sup> Se le parti si dichiarano d’accordo, il presidente o il supplente da lui designato decide al termine della procedura di conciliazione, senza la partecipazione degli altri membri. Rimane salvo il ricorso (art. 77 segg.).[^art_60-2]
+<sup>4</sup> Se le parti si dichiarano d’accordo, il presidente o il supplente decide al termine della procedura di conciliazione, senza la partecipazione degli altri membri.[^art_60-5] Rimane salvo il ricorso (art. 77 segg.).[^art_60-6]
 
-[^art_60-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
-[^art_60-2]: Nuovo testo del per. giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+[^art_60-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)).
+[^art_60-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+[^art_60-3]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+[^art_60-4]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+[^art_60-5]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+[^art_60-6]: Nuovo testo del per. giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-#### 3. Durata in carica; responsabilità
+#### 3. Responsabilità
 
 ##### Art. 61[^art_61-1] <a id="art-61"></a>
 
-I presidenti, i loro supplenti e i membri delle commissioni di stima sono nominati per un periodo di sei anni, che coincide con quello dei membri del Tribunale amministrativo federale.[^art_61-2] Le disposizioni della legislazione federale sulla responsabilità civile e penale delle autorità e dei funzionari della Confederazione sono loro applicabili come anche al segretario cui fa capo la commissione.
+La responsabilità dei membri delle commissioni di stima, delle persone incaricate dalle commissioni e del personale delle segreterie è retta dalla legge del 14 marzo 1958[^art_61-2] sulla responsabilità.
 
-[^art_61-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
-[^art_61-2]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+[^art_61-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+[^art_61-2]: [RS **170.32**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4971)
 
-#### 4. Ricusa
+#### 4. Ricusazione[^4_ricusazione-1]
+
+[^4_ricusazione-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
 ##### Art. 62[^art_62-1] <a id="art-62"></a>
 
-Per ciò che concerne la ricusa, i presidenti, i loro supplenti e i membri delle commissioni di stima sono sottoposti alle stesse condizioni come i membri del Tribunale federale. Le contestazioni a ciò relative sono decise in prima istanza dalla commissione stessa, senza il concorso dei membri in questione.
+La ricusazione dei membri delle commissioni di stima è retta dalle stesse regole cui soggiacciono i membri del Tribunale amministrativo federale.[^art_62-2] Le contestazioni a ciò relative sono decise in prima istanza dalla commissione stessa, senza il concorso dei membri in questione.
 
-[^art_62-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_62-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)).
+[^art_62-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
-#### 5. Sorveglianza
+#### 5. Compiti del Tribunale amministrativo federale
 
 ##### Art. 63[^art_63-1] <a id="art-63"></a>
 
-<sup>1</sup> La gestione della commissione di stima e del suo presidente è sottoposta alla sorveglianza del Tribunale amministrativo federale. Questo può impartire istruzioni generali alla commissione e al suo presidente e chiedere loro rapporti occasionali o periodici.
+Il Tribunale amministrativo federale ha i compiti e le competenze seguenti:
 
-<sup>2</sup> Il Consiglio federale emana le disposizioni esecutive occorrenti in merito alla procedura da seguire.
+- a. esercita la vigilanza sulla gestione amministrativa delle commissioni di stima e dei loro presidenti;
+- b. può chiedere rapporti occasionali o periodici alle commissioni e ai loro presidenti;
+- c. svolge i compiti di cui agli articoli 59<sup>ter</sup> e 59<sup>quater</sup>;
+- d. provvede al versamento delle indennità o retribuzioni ai membri delle commissioni di stima e al personale delle loro segreterie.
 
-[^art_63-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+[^art_63-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
-#### 6. Competenza
+## Capo VI*a*.[^capo_via_procedura_di_stima-1] Procedura di stima
 
-##### a. Per materia
+[^capo_via_procedura_di_stima-1]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
-###### Art. 64 <a id="art-64"></a>
+### I. Competenza
+
+#### a. Per materia[^a_per_materia-1]
+
+[^a_per_materia-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+
+##### Art. 64 <a id="art-64"></a>
 
 <sup>1</sup> La commissione di stima decide segnatamente:[^art_64-1]
 
-- a. sulla natura e sull’importo dell’indennità (art. 16 a 18);
+- a.[^art_64-2] sull’importo dell’indennità (art. 16 e 17);
 - b. sulle domande intese a far eccettuare le parti costitutive e gli accessori dall’espropriazione (art. 11) e sulle domande per l’ampliamento dell’espropriazione (art. 12 e 13);
+- b<sup>bis</sup>.[^art_64-3] sulle pretese d’indennità per i danni derivanti da atti preparatori (art. 15 cpv. 3);
 - c. sulle domande d’indennità derivanti dall’obbligo di tutelare l’interesse pubblico e quello dei fondi vicini (art. 7);
 - d. sui nuovi rapporti di proprietà e sulle maggiori spese cagionate dalla manutenzione dei nuovi impianti (art. 26);
 - e. sulle domande d’indennità derivanti dalla rinunzia all’espropriazione (art. 14);
 - f. sulle domande d’indennità derivanti dal bando d’espropriazione (art. 44);
-- g.[^art_64-2] sulle domande concernenti l’anticipata immissione in possesso e le prestazioni da fornire a questo proposito, sempreché per la decisione non sia competente il presidente conformemente all’articolo 76 capoverso 2;
+- g.[^art_64-4] sulle domande concernenti l’anticipata immissione in possesso e le prestazioni da fornire a questo proposito, sempreché per la decisione non sia competente il presidente conformemente all’articolo 76 capoverso 2;
 - h. sulle conseguenze della mora per il pagamento dell’indennità di espropriazione (art. 88);
-- i. sul diritto dell’espropriato di ottenere la retrocessione e sulle pretese che vi si connettono (art. 108);
-- k. sulle domande concernenti la rinnovazione di diritti di durata limitata concessi per il trasporto d’energia elettrica (art. 121 lett. e).
+- i. sul diritto dell’espropriato di ottenere la retrocessione e sulle pretese che vi si connettoano (art. 108);
+- k.[^art_64-5] …
 
-<sup>2</sup> La commissione di stima decide sulla propria competenza.[^art_64-3]
+<sup>2</sup> La commissione di stima decide sulla propria competenza.[^art_64-6]
 
-[^art_64-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
-[^art_64-2]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
-[^art_64-3]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+[^art_64-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)).
+[^art_64-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+[^art_64-3]: Introdotta dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+[^art_64-4]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)).
+[^art_64-5]: Abrogata dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+[^art_64-6]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352), [1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-##### b. Per territorio
+#### b. Per territorio
 
-###### Art. 65 <a id="art-65"></a>
+##### Art. 65 <a id="art-65"></a>
 
 <sup>1</sup> È competente, di regola, la commissione di stima del circondario dove si trova l’oggetto dell’espropriazione.
 
 <sup>2</sup> A richiesta d’una delle parti o del presidente d’una commissione di stima, il Tribunale amministrativo federale può eccezionalmente dichiarare competente una commissione di stima anche per decidere su casi d’espropriazione fuori del proprio circondario, quando ciò consenta di conseguire una stima uniforme o di risparmiare spese.[^art_65-1]
 
-[^art_65-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+[^art_65-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-### IV. Procedura
+### II. Procedura
 
 #### 1. Convocazione
 
-##### Art. 66 <a id="art-66"></a>
+##### Art. 66[^art_66-1] <a id="art-66"></a>
 
-La commissione di stima è convocata dal suo presidente:
+<sup>1</sup> Se non è raggiunto un accordo nella procedura di conciliazione, il presidente della commissione di stima apre d’ufficio la procedura di stima.
 
-- a. d’ufficio, dopo terminata la procedura di conciliazione, quando si tratti di fissare l’indennità e di regolare tutte le questioni di stima connesse (art. 64) o quando il presidente lo reputi necessario per altra ragione;
-- b. a richiesta dell’espropriante, d’un espropriato o d’un altro avente diritto, per le pretese e domande che non sono regolate nella procedura principale di stima (lett. a).
+<sup>2</sup> Col consenso delle parti, la procedura di stima può però essere rimandata fino a dopo il compimento dell’opera.
+
+[^art_66-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
 #### 2. Citazione; discussione
 
 ##### Art. 67 <a id="art-67"></a>
 
-<sup>1</sup> La commissione di stima decide sulla base della discussione orale delle parti e, di regola, di un’ispezione oculare. Il presidente cita le parti almeno dieci giorni in precedenza, avvertendole che si procederà alla discussione e all’ispezione oculare anche in loro assenza.
+<sup>1</sup> La commissione di stima decide sulla base della discussione orale delle parti e, di regola, di un’ispezione oculare. Il presidente cita le parti almeno trenta giorni prima, avvertendole che si procederà alla discussione e all’ispezione oculare anche in loro assenza.[^art_67-1]
 
 <sup>2</sup> Sono inoltre citate alla discussione sulla fissazione dell’indennità le persone toccate dall’espropriazione i cui diritti non sono stati notificati ma sono constatati nella tabella dei diritti da espropriare (art. 27) o notoriamente in qualche altro modo.
 
 <sup>3</sup> I titolari di diritti di pegno immobiliari, di oneri fondiari e di usufrutti sono citati soltanto se hanno chiesto che la procedura di stima segua il suo corso (art. 54 cpv. 2). Essi possono però prender parte alla discussione e anche presentare delle conclusioni, purché provino di avere un interesse alla fissazione della indennità (art. 24).
+
+[^art_67-1]: Nuovo testo del per. giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
 #### 3. Scambio di allegati
 
@@ -737,7 +851,7 @@ La commissione di stima è convocata dal suo presidente:
 
 <sup>2</sup> Prima di decisioni particolarmente difficili, il presidente può ordinare un altro scambio di allegati.[^art_68-1]
 
-[^art_68-1]: Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_68-1]: Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)).
 
 #### 4. Diritti contestati
 
@@ -747,7 +861,7 @@ La commissione di stima è convocata dal suo presidente:
 
 <sup>2</sup> Le parti possono però, con esplicita dichiarazione, deferire alla commissione di stima la decisione sull’esistenza del diritto; rimane salvo, anche su questo punto, il ricorso (art. 77 segg.).[^art_69-1]
 
-[^art_69-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+[^art_69-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352), [1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 #### 5. Duplice stima
 
@@ -806,32 +920,39 @@ Ove l’espropriato domandi che l’espropriazione venga ampliata la commissione
 
 In quanto non venga impugnata mediante ricorso, la decisione della commissione di stima ha l’efficacia di una sentenza passata in giudicato del Tribunale amministrativo federale; essa può essere impugnata con gli stessi rimedi giuridici.
 
-[^art_75-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+[^art_75-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352), [1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-## Capo VI.<sup>bis</sup> Anticipata immissione in possesso[^capo_vi_bis_anticipata_immissione_in_pos-1]
+## Capo VI. <sup>bis</sup> Anticipata immissione in possesso[^capo_vi_bis_anticipata_immissione_in_pos-1]
 
-[^capo_vi_bis_anticipata_immissione_in_pos-1]: Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^capo_vi_bis_anticipata_immissione_in_pos-1]: Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)).
 
 ### Presupposti, competenza, procedura
 
 #### Art. 76[^art_76-1] <a id="art-76"></a>
 
-<sup>1</sup> L’espropriante può chiedere, in ogni momento, d’essere autorizzato a prendere possesso del diritto o ad esercitarlo già innanzi il pagamento dell’indennità, purché provi che senza di ciò l’impresa sarebbe esposta a notevoli pregiudizi.
+<sup>1</sup> L’espropriante può chiedere, in ogni momento, d’essere autorizzato a prendere possesso del diritto o ad esercitarlo già innanzi il pagamento dell’indennità, purché provi che senza di ciò l’impresa sarebbe esposta a notevoli pregiudizi. Se il diritto da espropriare è di fatto già esercitato su un’opera esistente, l’anticipata presa di possesso è autorizzata per legge.[^art_76-2]
 
-<sup>2</sup> Il presidente della commissione di stima decide sulla domanda nella procedura di conciliazione al più presto, ma comunque previa audizione dell’espropriato e, ove occorra, dopo una particolare ispezione locale. Egli fa intervenire i membri della commissione di stima se lo giudica necessario o se tale intervento è chiesto da una parte.
+<sup>2</sup> Il presidente della commissione di stima decide sulla domanda al più presto al momento in cui il titolo di espropriazione diventa esecutivo, ma comunque previa audizione dell’espropriato e, ove occorra, dopo una particolare ispezione locale.[^art_76-3] Egli fa intervenire i membri della commissione di stima se lo giudica necessario o se tale intervento è chiesto da una parte.
 
-<sup>3</sup> Nella procedura davanti al Tribunale amministrativo federale e al Tribunale federale, spetta al giudice dell’istruzione decidere su tali domande.[^art_76-2]
+<sup>3</sup> Nella procedura davanti al Tribunale amministrativo federale e al Tribunale federale, spetta al giudice dell’istruzione decidere su tali domande.[^art_76-4]
 
-<sup>4</sup> L’autorizzazione dev’essere data, sempre che la presa di possesso non impedisca di esaminare la domanda d’indennità oppure che questo esame possa essere reso possibile da taluni provvedimenti, come fotografie, schizzi, ecc. Nondimeno, fintanto che su le opposizioni all’espropriazione e le domande secondo gli articoli 7 a 10 non sia stata presa alcuna decisione definitiva, l’autorizzazione dev’essere data soltanto nella misura in cui non abbiano a sorgere danni irreparabili qualora esse venissero successivamente ammesse.
+<sup>4</sup> L’autorizzazione dev’essere data, sempre che la presa di possesso non impedisca di esaminare la domanda d’indennità oppure che questo esame possa essere reso possibile da taluni provvedimenti, come fotografie, schizzi, ecc. …[^art_76-5]
 
-<sup>5</sup> A richiesta dell’espropriato, l’espropriante può venir costretto a fornire anticipatamente delle garanzie per una congrua somma od a pagare degli acconti, o all’una e all’altra prestazione. Per la ripartizione degli acconti si procede secondo l’articolo 94. In tutti i casi l’indennità definitiva frutta interesse al saggio usuale dal giorno dell’immissione in possesso, e l’espropriato dev’essere indennizzato di ogni altro danno che gli è cagionato dall’anticipata immissione in possesso.
+<sup>5</sup> A richiesta dell’espropriato, l’espropriante può venir costretto a fornire anticipatamente delle garanzie per una congrua somma od a pagare degli acconti, o all’una e all’altra prestazione. Su tali domande decide il presidente della commissione di stima, se del caso con la partecipazione dei membri della stessa. Per la ripartizione degli acconti si procede secondo l’articolo 94. In tutti i casi l’indennità definitiva frutta interesse dal giorno della presa di possesso al saggio fissato dal Tribunale amministrativo federale, e l’espropriato dev’essere indennizzato di ogni altro danno che gli è cagionato dall’anticipata presa di possesso.[^art_76-6]
 
-[^art_76-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
-[^art_76-2]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+<sup>6</sup> …[^art_76-7]
 
-## Capo VII. Ricorso[^capo_vii_ricorso49-1]
+[^art_76-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)).
+[^art_76-2]: Per. introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+[^art_76-3]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+[^art_76-4]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_76-5]: Per. abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+[^art_76-6]: Nuovo testo del secondo e terzo per. giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)). Quarto per. introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+[^art_76-7]: Abrogato dall’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352), [1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-[^capo_vii_ricorso49-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+## Capo VII. Ricorso[^capo_vii_ricorso-1]
+
+[^capo_vii_ricorso-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352), [1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ### I. Principio
 
@@ -841,10 +962,10 @@ In quanto non venga impugnata mediante ricorso, la decisione della commissione d
 
 <sup>2</sup> In quanto la presente legge non stabilisca altrimenti, la procedura di ricorso è retta dalle legge del 17 giugno 2005[^art_77-2] sul Tribunale amministrativo federale.
 
-<sup>3</sup> Nella procedura di ricorso davanti al Tribunale amministrativo fedeale contro decisioni sulla determinazione dell’indennità sono ammesse nuove conclusioni, se è provato che esse non potevano essere presentate già davanti alla commissione di stima.
+<sup>3</sup> Nella procedura di ricorso davanti al Tribunale amministrativo federale contro decisioni sulla determinazione dell’indennità sono ammesse nuove conclusioni, se è provato che esse non potevano essere presentate già davanti alla commissione di stima.
 
-[^art_77-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
-[^art_77-2]: RS 173.32 
+[^art_77-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352), [1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_77-2]: [RS **173.32**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5621)
 
 ### II. Facoltà di ricorrere; ricorso adesivo
 
@@ -854,51 +975,26 @@ In quanto non venga impugnata mediante ricorso, la decisione della commissione d
 
 <sup>2</sup> La controparte può, entro il termine di dieci giorni dal ricevimento della dichiarazione di ricorso, dichiarare al Tribunale amministrativo federale di aderire a quest’ultimo e presentare conclusioni indipendenti.[^art_78-1] Nello stesso tempo, essa deve motivarle. L’adesione al ricorso cade se il medesimo è ritirato o dichiarato inammissibile.[^art_78-2]
 
-[^art_78-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
-[^art_78-2]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_78-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352), [1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_78-2]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)).
 
 ### III. …
 
 #### Art. 79[^art_79-1] <a id="art-79"></a>
 
-[^art_79-1]: Abrogato dall’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+[^art_79-1]: Abrogato dall’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352), [1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-### IV. Commissione superiore di stima
+### IV. …
 
-#### 1. Nomina; ordinamento
+#### Art. 80 a 82[^art_80-1] <a id="art-80"></a>
 
-##### Art. 80 <a id="art-80"></a>
-
-<sup>1</sup> Per pronunciare su questioni che richiedono cognizioni speciali, è istituita una commissione superiore di stima composta di 30 membri, 15 dei quali nominati dal Consiglio federale e 15 dal Tribunale amministrativo federale.[^art_80-1]
-
-<sup>2</sup> Sono applicabili ai membri della commissione superiore di stima gli articoli 61 e 62. In caso di contestazione, spetta al Tribunale amministrativo federale di decidere sulla ricusa o, in caso di ricorso al Tribunale federale, a quest’ultimo.[^art_80-2]
-
-[^art_80-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
-[^art_80-2]: Nuovo testo del per. giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
-
-#### 2. Sedute plenarie
-
-##### Art. 81[^art_81-1] <a id="art-81"></a>
-
-Il Tribunale amministrativo federale può convocare la commissione superiore di stima in seduta plenaria, sotto la presidenza di uno dei suoi giudici, per discutere sui criteri generali applicabili alle stime.
-
-[^art_81-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
-
-#### 3. Cooperazione in caso di ricorso
-
-##### Art. 82 <a id="art-82"></a>
-
-<sup>1</sup> Per ogni singolo caso, il giudice inquirente designa da uno a tre membri della commissione superiore di stima per funzionare da periti e dirige le loro deliberazioni.
-
-<sup>2</sup> In via eccezionale, il giudice inquirente può aggregarsi ancora altri periti qualora il caso richieda delle cognizioni di carattere speciale.
-
-<sup>3</sup> Di regola, quando la stessa opera dia luogo a parecchi ricorsi, il giudice inquirente designa i medesimi membri della commissione superiore di stima e i medesimi periti.
+[^art_80-1]: Abrogati dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
 ### V. a VII. …
 
 #### Art. 83 a 85[^art_83-1] <a id="art-83"></a>
 
-[^art_83-1]: Abrogati dal n. I della LF del 18 mar. 1971, con effetto dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_83-1]: Abrogati dal n. I della LF del 18 mar. 1971, con effetto dal 1° ago. 1972 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)).
 
 ### VIII. Esecuzione provvisoria
 
@@ -916,8 +1012,8 @@ Il Tribunale amministrativo federale può convocare la commissione superiore di 
 
 <sup>2</sup> Il diritto di ricorrere è retto dall’articolo 78 capoverso 1. Per il rimanente, la procedura di ricorso è retta della legge del 17 giugno 2005 sul Tribunale federale.
 
-[^art_87-1]: Abrogato dal n. I della LF del 18 mar. 1971 (RU 1972 1076; FF 1970 I 774). Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
-[^art_87-2]: RS 173.110 
+[^art_87-1]: Abrogato dal n. I della LF del 18 mar. 1971 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)). Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_87-2]: [RS **173.110**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5575)
 
 ## Capo VIII. Esecuzione
 
@@ -925,11 +1021,13 @@ Il Tribunale amministrativo federale può convocare la commissione superiore di 
 
 #### Art. 88 <a id="art-88"></a>
 
-<sup>1</sup> L’indennità per l’espropriazione dev’essere pagata entro venti giorni dalla sua fissazione definitiva e, ove consista in una somma di denaro, fruttare interesse al saggio usuale dalla scadenza di questo termine. Se a tale momento la misurazione definitiva della superficie pretesa dall’espropriante non è ancora possibile, sarà pagato intanto il novanta per cento dell’indennità calcolata sulla base delle misure risultanti dal piano depositato, con riserva di un pagamento suppletivo o di restituzione parziale.
+<sup>1</sup> L’indennità per l’espropriazione dev’essere pagata entro trenta giorni dalla sua fissazione definitiva e, ove consista in una somma di denaro, fruttare interesse dalla scadenza di questo termine al saggio fissato dal Tribunale amministrativo federale. Se a tale momento la misurazione definitiva della superficie pretesa dall’espropriante non è ancora possibile, è pagato intanto il novanta per cento dell’indennità calcolata sulla base delle misure risultanti dal piano depositato; rimangono salvi un pagamento suppletivo o una restituzione parziale.[^art_88-1]
 
 <sup>2</sup> In caso di mora dell’espropriante ad adempire delle prestazioni non consistenti in denaro, il presidente della commissione di stima gli fissa, a richiesta dell’avente diritto, un congruo termine per l’adempimento, con la comminatoria che altrimenti i lavori potranno essere eseguiti dall’avente diritto stesso a spese dell’espropriante. In questo caso, l’avente diritto può richiedere dall’espropriante una congrua anticipazione, la quale, in caso di contestazione, viene fissata dal presidente stesso.
 
 <sup>3</sup> In caso di contestazione, la commissione di stima fissa l’importo dovuto all’avente diritto per i lavori che ha egli stesso eseguiti e per i danni derivanti dalla mora.
+
+[^art_88-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
 ### II. Pagamento
 
@@ -945,19 +1043,21 @@ Il Tribunale amministrativo federale può convocare la commissione superiore di 
 
 ##### Art. 90 <a id="art-90"></a>
 
-<sup>1</sup> L’ufficio del registro fondiario informa l’espropriato dell’avvenuto pagamento, avvertendolo che, ove non ne contesti l’esattezza entro il termine di dieci giorni, s’inizierà la procedura di ripartizione.
+<sup>1</sup> L’ufficio del registro fondiario informa l’espropriato dell’avvenuto pagamento, avvertendolo che, ove non ne contesti l’esattezza entro il termine di dieci giorni, si aprirà[^art_90-1] la procedura di ripartizione.
 
 <sup>2</sup> In caso di contestazione, l’ufficio ne deferisce la decisione al presidente della commissione di stima. Fino a che essa sia stata emanata, la ripartizione rimane sospesa.
+
+[^art_90-1]: Nuova espr. giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
 #### 3. Effetti
 
 ##### Art. 91 <a id="art-91"></a>
 
-<sup>1</sup> Per effetto del pagamento delle indennità o dell’importo fissato secondo l’articolo 19<sup>bis</sup> capoverso 2, l’espropriante acquista la proprietà del fondo espropriato o il diritto che la espropriazione costituisce sul fondo in suo favore. In mancanza d’intesa contraria delle parti, i diritti reali limitati nonché i diritti personali annotati nel registro fondiario che gravano il fondo espropriato si estinguono anche se, nonostante l’avvenuta diffida, essi non sono stati notificati e stimati dalla commissione di stima. Rimane riservato il diritto di far valere posticipatamente una pretesa d’indennità in conformità dell’articolo 41.[^art_91-1]
+<sup>1</sup> Per effetto del pagamento dell’indennità, l’espropriante acquista la proprietà del fondo espropriato o il diritto che l’espropriazione costituisce sul fondo in suo favore. In mancanza d’intesa contraria delle parti o di rinunzia alla cancellazione da parte dell’espropriante, i diritti reali limitati, diritti personali annotati nel registro fondiario e altri diritti obbligatori che gravano il fondo espropriato si estinguono anche se, nonostante l’avvenuta diffida, essi non sono stati notificati e stimati dalla commissione di stima.[^art_91-1]
 
-<sup>2</sup> Il pagamento produce i medesimi effetti nel caso in cui la indennità sia stata fissata dopo l’inizio della procedura d’espropriazione mediante un accordo fra le parti.
+<sup>2</sup> Il pagamento produce i medesimi effetti nel caso in cui la indennità sia stata fissata dopo l’apertura della procedura d’espropriazione mediante un accordo fra le parti.
 
-[^art_91-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_91-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
 ### III. Tasse
 
@@ -975,7 +1075,7 @@ Non possono essere richieste tasse di mutazione per il trasferimento della propr
 
 <sup>3</sup> A richiesta dell’espropriante, la commissione di stima ordina che l’avvenuto pagamento di un’indennità per l’espropriazione di diritti di vicinato sia menzionato nel registro fondiario.[^art_93-1]
 
-[^art_93-1]: Introdotto dal n. II 5 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845). 
+[^art_93-1]: Introdotto dal n. II 5 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 ([RU **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 4845](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ### V. Ripartizione
 
@@ -1001,7 +1101,7 @@ Non possono essere richieste tasse di mutazione per il trasferimento della propr
 
 <sup>4</sup> I Cantoni rispondono verso le persone lese, secondo l’articolo 955 del Codice civile svizzero[^art_95-1], dei danni cagionati dalla violazione delle norme legali.
 
-[^art_95-1]: RS 210 
+[^art_95-1]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ##### b. Diffida a notificare le pretese
 
@@ -1019,7 +1119,7 @@ Non possono essere richieste tasse di mutazione per il trasferimento della propr
 
 <sup>2</sup> Nei limiti in cui i pagamenti abbiano per effetto l’estinzione di diritti di pegno, i diritti dei titolari di grado posteriore avanzano nei posti divenuti liberi.
 
-[^art_97-1]: RS 210 
+[^art_97-1]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ##### d. Indennità per servitù
 
@@ -1035,7 +1135,7 @@ Le indennità pagate per l’estinzione di servitù sono devolute ai titolari di
 
 <sup>2</sup> Allorché l’azione di modificazione dello stato di ripartizione è diretta contro l’ammissione ed il collocamento d’un altro interessato, essa dev’essere intentata contro quest’ultimo. Se l’azione ha per oggetto il proprio collocamento dell’attore, essa dev’essere promossa contro tutti gl’interessati il collocamento dei quali verrebbe mutato qualora l’azione fosse ammessa o, se essa non è tale da produrre siffatto mutamento, contro il solo espropriato.
 
-<sup>3</sup> Il Tribunale deve informare l’ufficio di ripartizione sia dell’inizio sia dell’esito della causa.
+<sup>3</sup> Il Tribunale deve informare l’ufficio di ripartizione sia dell’apertura sia dell’esito della causa.
 
 ##### f. Pagamento
 
@@ -1047,7 +1147,7 @@ Le indennità pagate per l’estinzione di servitù sono devolute ai titolari di
 
 <sup>3</sup> Le somme spettanti ai titoli di pegno non prodotti vengono consegnate all’istituto cantonale dei depositi, avvertendone gli aventi diritto. L’eccedenza è versata all’espropriato.
 
-### VI. Aggiornamento del registro fondiario e dei titoli
+### VI. Aggiorna-mento del registro fondiario e dei titoli
 
 #### Art. 101 <a id="art-101"></a>
 
@@ -1063,12 +1163,13 @@ Le indennità pagate per l’estinzione di servitù sono devolute ai titolari di
 
 <sup>1</sup> L’espropriato, che non vi abbia rinunziato espressamente per iscritto, può pretendere la retrocessione di un diritto espropriato, verso rimborso del prezzo che gli è stato pagato e, dato il caso, dell’indennità di deprezzamento:
 
-- a.[^art_102-1] quando, entro il termine di cinque anni dal suo acquisto da parte dell’espropriante, il diritto in questione non sia stato utilizzato allo scopo per il quale l’espropriazione ha avuto luogo. Il Dipartimento competente può prorogare questo termine se l’espropriante è stato senza sua colpa nell’impossibilità di eseguire i lavori; b. quando, entro il termine di venticinque anni, il diritto espropriato in vista di un futuro ampliamento di un’opera esistente non sia stato utilizzato a questo scopo;
+- a.[^art_102-1] quando, entro il termine di cinque anni dal suo acquisto da parte dell’espropriante, il diritto in questione non sia stato utilizzato allo scopo per il quale l’espropriazione ha avuto luogo. Il Dipartimento competente può prorogare questo termine se l’espropriante è stato senza sua colpa nell’impossibilità di eseguire i lavori;
+- b. quando, entro il termine di venticinque anni, il diritto espropriato in vista di un futuro ampliamento di un’opera esistente non sia stato utilizzato a questo scopo;
 - c. quando, senza che tale diritto sia stato utilizzato ad uno scopo di utilità pubblica, s’intenda alienarlo o adibirlo ad un uso per il quale l’espropriazione non è stata concessa.
 
 <sup>2</sup> Nel caso d’ampliamento dell’espropriazione giusta gli articoli 12 e 13, il diritto di ottenere la retrocessione esiste solo quando i requisiti per esercitarlo ricorrano in confronto dell’intiero oggetto espropriato, e non può essere fatto valere che per la totalità.
 
-[^art_102-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_102-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)).
 
 ### II. Aventi diritto
 
@@ -1090,7 +1191,7 @@ Il diritto di ottenere la retrocessione può essere esercitato dal precedente pr
 
 <sup>1</sup> Il diritto di ottenere la retrocessione per causa d’inutilizzazione del diritto espropriato può essere esercitato solo durante un anno dopo trascorsi i termini previsti nell’articolo 102 capoverso 1 lettere a e b.
 
-<sup>2</sup> Il diritto di ottenere la retrocessione secondo l’articolo 102 capoverso 1 lettera c si prescrive in un anno a contare dal giorno in cui l’avente diritto ha ricevuto l’avviso o, se questo avviso sia stato omesso, dal giorno nel quale egli ha avuto notizia dell’alienazione o della diversa destinazione; in tutti i casi però in cinque anni dal compimento di uno di questi fatti.
+<sup>2</sup> Il diritto di ottenere la retrocessione secondo l’articolo 102 capoverso 1 lettera *c* si prescrive in un anno a contare dal giorno in cui l’avente diritto ha ricevuto l’avviso o, se questo avviso sia stato omesso, dal giorno nel quale egli ha avuto notizia dell’alienazione o della diversa destinazione; in tutti i casi però in cinque anni dal compimento di uno di questi fatti.
 
 ### V. Conguaglio
 
@@ -1112,31 +1213,27 @@ Chi pretende la retrocessione è tenuto a pagare il controvalore entro il termin
 
 Qualora il diritto di ottenere la retrocessione sia contestato o le parti non possono intendersi sull’importo della controprestazione, spetta alla commissione di stima decidere. …[^art_108-2]
 
-[^art_108-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
-[^art_108-2]: Per. abrogato dall’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+[^art_108-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)).
+[^art_108-2]: Per. abrogato dall’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352), [1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ## Capo X. Disposizioni diverse
 
-### I. Notificazioni e pubblicazioni
+### I. Pubblicazioni
 
-#### Art. 109 <a id="art-109"></a>
+#### Art. 109[^art_109-1] <a id="art-109"></a>
 
-<sup>1</sup> Le notificazioni e comunicazioni ufficiali prescritte dalla presente legge si fanno o per lettera raccomandata o per mezzo dell’autorità competente. Se il destinatario non è domiciliato nella Svizzera e se, diffidato a designarvi un rappresentante, non l’ha fatto, o se la sua dimora è ignota, l’atto da notificare viene depositato presso l’ufficio municipale del Comune in cui si trova l’oggetto dell’espropriazione. Questo deposito è reso pubblicamente noto.
+Le pubblicazioni sono effettuate negli organi di pubblicazione ufficiali dei Cantoni e dei Comuni il cui territorio è interessato. Per il computo dei termini è determinante la pubblicazione nell’organo ufficiale del Cantone.
 
-<sup>2</sup> Le pubblicazioni sono inserite nel foglio officiale cantonale o, se ne esistono, nei fogli officiali d’annunci del Comune, nonché in almeno due altri giornali diffusi. Per il computo dei termini fa norma la prima pubblicazione nei fogli officiali.
+[^art_109-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
-<sup>3</sup> Se esse concernono organizzazioni legittimate a ricorrere secondo la legislazione sulla protezione della natura e del paesaggio, sui percorsi pedonali e i sentieri o sulla protezione dell’ambiente, le pubblicazioni avvengono nel Foglio federale o nel foglio officiale cantonale.[^art_109-1]
-
-[^art_109-1]: Introdotto dal n. II 3 della LF del 24 mar. 1995, in vigore dal 1° gen. 1996 (RU 1996 214; FF 1991 897). 
-
-### II. Termini
+### II. Diritto procedurale
 
 #### Art. 110[^art_110-1] <a id="art-110"></a>
 
-Nella procedura davanti alla commissione di stima, i termini sono stabiliti secondo gli articoli 20 a 24 della legge federale del 20 dicembre 1968[^art_110-2] sulla procedura amministrativa.
+Sempreché la presente legge non disponga altrimenti, la procedura è retta dalla legge federale del 20 dicembre 1968[^art_110-2] sulla procedura amministrativa.
 
-[^art_110-1]: Abrogato dal n. II cpv. 1 n. 10 della LF del 20 dic. 1968 che modifica l’OG (RU 2006 1205; FF 2001 3764 in fine, disp. fin. mod. 20 dic. 1968). Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
-[^art_110-2]: RS 172.021 
+[^art_110-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+[^art_110-2]: [RS **172.021**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5059)
 
 ### III. Allegati delle parti
 
@@ -1144,7 +1241,7 @@ Nella procedura davanti alla commissione di stima, i termini sono stabiliti seco
 
 Gli allegati prescritti dalla presente legge per la commissione di stima devono essere presentati almeno con i duplicati necessari per la trasmissione alle controparti.
 
-[^art_111-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_111-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)).
 
 ### IV. Dispensa dal bollo
 
@@ -1152,19 +1249,21 @@ Gli allegati prescritti dalla presente legge per la commissione di stima devono 
 
 Gli atti prodotti dalle parti e quelli emanati dalla commissione di stima e dal suo presidente sono dispensati dal bollo.[^art_112-1]
 
-[^art_112-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_112-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)).
 
-### V. Spese 1.[^v_spese_1_ordinanza_del_consiglio_federa-1] Ordinanza del Consiglio federale
+### V. Spese
 
-[^v_spese_1_ordinanza_del_consiglio_federa-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+#### 1.[^1_ordinanza_del_consiglio_federale-1] Ordinanza del Consiglio federale
 
-#### Art. 113 <a id="art-113"></a>
+[^1_ordinanza_del_consiglio_federale-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352), [1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+
+##### Art. 113 <a id="art-113"></a>
 
 <sup>1</sup> Il Consiglio federale fisserà mediante ordinanza le tasse da riscuotere per le operazioni eseguite in virtù della presente legge, come pure le indennità delle commissioni di stima e dei loro presidenti.
 
 <sup>2</sup> …[^art_113-1]
 
-[^art_113-1]: Abrogato dall’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+[^art_113-1]: Abrogato dall’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352), [1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 #### 2. Ripartizione, competenza
 
@@ -1174,19 +1273,20 @@ Gli atti prodotti dalle parti e quelli emanati dalla commissione di stima e dal 
 
 <sup>2</sup> Nei casi di richieste manifestamente abusive o di pretese palesemente esagerate, le spese possono essere addossate, tutte o in parte, all’espropriato.
 
-<sup>3</sup> Alla procedura di retrocessione (art. 102 e segg.) come anche alle pretese tardive d’indennità (art. 41) sono applicabili i principi generali sulle spese della legge di procedura civile federale, del 4 dicembre 1947[^art_114-2], ove manchino i presupposti per l’esercizio posticipato del diritto.
+<sup>3</sup> Alla procedura di retrocessione (art. 102 e 103) e, ove non siano soddisfatte le condizioni menzionate nell’articolo 36 capoverso 2, alla procedura indipendente d’espropriazione sono applicabili i principi generali sulle spese della legge del 4 dicembre 1947[^art_114-2] di procedura civile federale.[^art_114-3]
 
-<sup>4</sup> Nella procedura d’opposizione (art. 55) decide, circa le spese, il Dipartimento competente oppure l’autorità cantonale competente giusta l’articolo 46 capoverso 2 della legge federale del 22 dicembre 1916[^art_114-3] sull’utilizzazione delle forze idrauliche. Se la procedura si chiude con l’udienza di conciliazione oppure se la decisione è presa dal solo presidente, questi decide sulle spese; negli altri casi, la decisione spetta alla commissione di stima.
+<sup>4</sup> Ciascuna autorità stabilisce autonomamente le spese procedurali per la propria fase della procedura; rimangono salve le decisioni delle autorità di ricorso.[^art_114-4]
 
-[^art_114-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
-[^art_114-2]: RS 273 
-[^art_114-3]: RS 721.80. Ora: LF sull’utilizzazione delle forze idriche. 
+[^art_114-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)).
+[^art_114-2]: [RS **273**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6141)
+[^art_114-3]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+[^art_114-4]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
 #### 3. Spese ripetibili
 
 ##### Art. 115[^art_115-1] <a id="art-115"></a>
 
-<sup>1</sup> L’espropriante deve pagare all’espropriato una congrua indennità per le spese ripetibili necessarie, cagionate a questo ultimo dalle procedure di opposizione, di conciliazione e di stima.
+<sup>1</sup> L’espropriante deve pagare all’espropriato una congrua indennità per le spese ripetibili necessarie, cagionate a quest’ultimo dalle procedure di espropriazione, di conciliazione e di stima. Nella procedura combinata, tale pretesa sussiste per ciascuna parte alla procedura di approvazione dei piani minacciata di espropriazione.[^art_115-2]
 
 <sup>2</sup> Se le conclusioni dell’espropriato vengono respinte totalmente o preponderantemente, si può rinunciare, in tutto o in parte, all’aggiudicazione delle spese ripetibili.
 
@@ -1194,11 +1294,12 @@ Gli atti prodotti dalle parti e quelli emanati dalla commissione di stima e dal 
 
 <sup>4</sup> L’articolo 114 capoversi 3 e 4 è applicabile per analogia.
 
-[^art_115-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
+[^art_115-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)).
+[^art_115-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
 
 #### 4.[^4_nella_procedura_davanti_al_tribunale_a-1] Nella procedura davanti al Tribunale amministrativo federale e al Tribunale federale
 
-[^4_nella_procedura_davanti_al_tribunale_a-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+[^4_nella_procedura_davanti_al_tribunale_a-1]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352), [1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ##### Art. 116[^art_116-1] <a id="art-116"></a>
 
@@ -1208,11 +1309,11 @@ Gli atti prodotti dalle parti e quelli emanati dalla commissione di stima e dal 
 
 <sup>3</sup> Nella procedura davanti al Tribunale federale, la ripartizione delle spese è retta della legge del 17 giugno 2005[^art_116-4] sul Tribunale federale.[^art_116-5]
 
-[^art_116-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
-[^art_116-2]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
-[^art_116-3]: RS 273 
-[^art_116-4]: RS 173.110 
-[^art_116-5]: Introdotto dall’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764). 
+[^art_116-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)).
+[^art_116-2]: Nuovo testo giusta l’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352), [1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_116-3]: [RS **273**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6141)
+[^art_116-4]: [RS **173.110**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5575)
+[^art_116-5]: Introdotto dall’all. n. 65 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352), [1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ### VI. Garanzie
 
@@ -1226,8 +1327,8 @@ Quando il diritto d’espropriazione sia esercitato dalla Confederazione, dai Ca
 
 Chiunque tolga, danneggi o sposti i segnali, i paletti o altri segni adoperati per una misurazione, un picchettamento o un profilo eseguiti in vista di un’espropriazione da fare secondo la presente legge, è punito con la multa fino a 300 franchi, salvo che non sia comminata una pena più grave giusta il Codice penale svizzero[^art_118-2].
 
-[^art_118-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774). 
-[^art_118-2]: RS 311.0 
+[^art_118-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 ([RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)).
+[^art_118-2]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 ## Capo XI. Disposizioni transitorie e finali
 
@@ -1245,15 +1346,14 @@ Chiunque tolga, danneggi o sposti i segnali, i paletti o altri segni adoperati p
 
 A contare dall’attuazione della presente legge sono abrogati:
 
-1 la legge federale del 1° maggio 1850[^art_120-1] sull’espropriazione per causa d’utilità pubblica;
-
+- 1 la legge federale del 1° maggio 1850[^art_120-1] sull’espropriazione per causa d’utilità pubblica;
 - 2. l’ordinanza del 25 ottobre 1902[^art_120-2] del Consiglio federale concernente l’organizzazione delle commissioni federali di stima;
-- 3. il regolamento riveduto del 5 dicembre 1902[^art_120-3] del Tribunale federale per le Commissioni federali di stima istituite in conformità della legge federale 1° maggio 1850 sulla espropriazione per causa di utilità pubblica;
+- 3. il regolamento riveduto del 5 dicembre 1902[^art_120-3] del Tribunale federale per le Commissioni federali di stima istituite in con-formità della legge federale 1° maggio 1850 sulla espropriazione per causa di utilità pubblica;
 - 4. tutte le altre disposizioni di leggi, regolamenti od ordinanze contrarie alla presente legge.
 
-[^art_120-1]: [RU I 227] 
-[^art_120-2]: [RU 19 320] 
-[^art_120-3]: [RU 19 354] 
+[^art_120-1]: [RU **I** 227]
+[^art_120-2]: [RU **19** 320]
+[^art_120-3]: [RU **19** 354]
 
 ### III. Modifica della legge sugli impianti elettrici
 
@@ -1261,37 +1361,52 @@ A contare dall’attuazione della presente legge sono abrogati:
 
 …[^art_121-1]
 
-[^art_121-1]: Le mod. possono essere consultate alla RU 47 723. 
+[^art_121-1]: Le mod. possono essere consultate alla [RU **47** 723](https://fedlex.data.admin.ch/eli/oc/47/689_701_723).
 
 ### IV. Attuazione
 
 #### Art. 122 <a id="art-122"></a>
 
-<sup>1</sup> Il Consiglio federale è incaricato di fissare il giorno dell’attuazione della presente legge. A contare da quel giorno, essa si applicherà a tutte le espropriazioni per le quali non si sia ancora iniziata la procedura di stima in conformità della legge anteriore. Le attuali commissioni di stima rimangono in funzione per regolare le espropriazioni che devono ancora essere eseguite secondo la procedura anteriore.
+<sup>1</sup> Il Consiglio federale è incaricato di fissare il giorno dell’attuazione della presente legge. A contare da quel giorno, essa si applicherà a tutte le espropriazioni per le quali non si sia ancora aperta[^art_122-1] la procedura di stima in conformità della legge anteriore. Le attuali commissioni di stima rimangono in funzione per regolare le espropriazioni che devono ancora essere eseguite secondo la procedura anteriore.
 
 <sup>2</sup> Le nuove disposizioni concernenti la notificazione tardiva di pretese, l’esecuzione e la retrocessione si applicano, nel limite del possibile, anche alle espropriazioni regolate secondo la legge anteriore.
 
 <sup>3</sup> Esse determinano pure le condizioni e i termini da osservare per ottenere la retrocessione, nei casi di espropriazione già regolati al momento dell’attuazione della presente legge.
 
-Data dell’entrata in vigore: 1° gennaio 1932[^art_122-1]
+Data dell’entrata in vigore: 1° gennaio 1932[^art_122-2]
 
-[^art_122-1]: DCF del 3 nov. 1931 (RU 47 757). 
+[^art_122-1]: Nuova espr. giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)).
+[^art_122-2]: DCF del 3 nov. 1931 (RU **47** 757).
 
 ## Disposizioni finali della modifica del 18 marzo 1971[^disposizioni_finali_della_modifica_del_1-1]
 
+[^disposizioni_finali_della_modifica_del_1-1]: [RU **1972** 1076](https://fedlex.data.admin.ch/eli/oc/1972/904_916_1076); [FF **1970** I 774](https://fedlex.data.admin.ch/eli/fga/1970/1_1010_1022_774)
+
 II
 
-L’articolo 19<sup>bis</sup> è applicabile a tutte le procedure d’espropriazione, per le quali il termine d’opposizione secondo gli articoli 30 e 31 non è ancora scaduto al momento dell’entrata in vigore di detta disposizione. III
+L’articolo 19<sup>bis</sup> è applicabile a tutte le procedure d’espropriazione, per le quali il termine d’opposizione secondo gli articoli 30 e 31 non è ancora scaduto al momento dell’entrata in vigore di detta disposizione.
+
+III
 
 Il Consiglio federale stabilisce la data dell’entrata in vigore della presente legge[^disposizioni_finali_della_modifica_del_1-2].
 
-[^disposizioni_finali_della_modifica_del_1-1]: RU 1972 1076; FF 1970 I 774 
-[^disposizioni_finali_della_modifica_del_1-2]: Questa L è entrata in vigore il 1° ago. 1972 (RU 1972 1086). 
-
 ## Disposizioni finali della modifica del 17 giugno 2005[^disposizioni_finali_della_modifica_del_1-3]
+
+[^disposizioni_finali_della_modifica_del_1-2]: Questa L è entrata in vigore il 1° ago. 1972 (RU **1972** 1086).
+[^disposizioni_finali_della_modifica_del_1-3]: [RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)all. n. 65; [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)
 
 <sup>1</sup> Le ordinanze d’esecuzione del Tribunale federale che non derogano materialmente al nuovo diritto rimangono in vigore sino a quando il Consiglio federale non disponga altrimenti.
 
 <sup>2</sup> Dopo l’entrata in vigore della presente modifica, i membri delle commissioni di stima portano a termine il loro mandato di sei anni. La durata del mandato dei membri nominati in seguito dal Tribunale amministrativo federale coincide con quella dei membri del Tribunale medesimo.
 
-[^disposizioni_finali_della_modifica_del_1-3]: RU 2006 2197 all. n. 65; FF 2001 3764 
+## Disposizioni transitorie della modifica del 19 giugno 2020[^disposizioni_transitorie_della_modifica_-1]
+
+[^disposizioni_transitorie_della_modifica_-1]: [RU **2020** 4085](https://fedlex.data.admin.ch/eli/oc/2020/748); [FF **2018** 4031](https://fedlex.data.admin.ch/eli/fga/2018/1660)
+
+<sup>1</sup> Le procedure d’espropriazione aperte prima dell’entrata in vigore della presente modifica sono concluse secondo il diritto anteriore; rimangono salve eventuali modifiche della disciplina delle tasse per il periodo dall’entrata in vigore della presente modifica.
+
+<sup>2</sup> Le opposizioni, domande e pretese tardive ai sensi degli ex articoli 39–41 concernenti una procedura conclusa sotto il diritto anteriore sono giudicate secondo tale diritto.
+
+<sup>3</sup> Il Tribunale federale procede al rinnovo integrale delle commissioni di stima entro due anni dall’entrata in vigore della presente modifica.
+
+<sup>4</sup> Se il mandato di un membro di una commissione di stima scade dopo l’entrata in vigore della presente modifica e prima del rinnovo integrale della commissione, il Tribunale federale proroga il suo mandato fino al rinnovo integrale della commissione; se un membro cessa la propria attività per altri motivi, la sua sostituzione è differita fino al rinnovo integrale.
