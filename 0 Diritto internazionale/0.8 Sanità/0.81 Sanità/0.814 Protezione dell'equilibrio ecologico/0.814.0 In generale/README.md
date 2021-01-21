@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [0.814.011](0.814.011%20Protocollo%20di%20Kyoto%20della%20Convenzione%20quadro%20delle%20Nazioni%20Unite%20sui%20cambiamenti%20climatici%20%28con%20all.%29.md) | Protocollo di Kyoto dell' 11 dicembre 1997 della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici (con all.) |  | 2005-02-16 | 2020-12-31 ([RU 2004 5203](https://fedlex.data.admin.ch/eli/oc/2004/801)) |
 | [0.814.011.268](0.814.011.268%20Accordo%20con%20l%27Unione%20europea%20sul%20collegamento%20dei%20rispettivi%20sistemi%20di%20scambio%20di%20quote%E2%80%A6%20%282017%29.md) | Accordo del 23 novembre 2017 tra la Confederazione Svizzera e l'Unione europea sul collegamento dei rispettivi sistemi di scambio di quote di emissioni di gas a effetto serra (con allegati) |  | 2017-11-23 | 2020-11-05 ([RU 2020 6365](https://fedlex.data.admin.ch/eli/oc/2020/1043)) |
 | [0.814.012](0.814.012%20Accordo%20di%20Parigi%20%28Accordo%20sul%20clima%29.md) | Accordo di Parigi del 12 dicembre 2015 (Accordo sul clima) |  | 2017-11-05 | 2020-12-08 ([RU 2020 5373](https://fedlex.data.admin.ch/eli/oc/2020/929)) |
+| [0.814.012.136.3](0.814.012.136.3%20Accordo%20di%20cooperazione%20con%20la%20Repubblica%20del%20Ghana%20in%20vista%20dell%27attuazione%20dell%27Accordo%E2%80%A6%20%282020%29.md) | Accordo di cooperazione del 23 novembre 2020 tra la Confederazione Svizzera e la Repubblica del Ghana in vista dell'attuazione dell'Accordo di Parigi sul clima |  | 2021-01-22 | 2021-01-22 ([RU 2020 6589](https://fedlex.data.admin.ch/eli/oc/2020/1068)) |
 | [0.814.02](0.814.02%20Convenzione%20di%20Vienna%20per%20la%20protezione%20dello%20strato%20d%27ozono%20%28con%20All.%29.md) | Convenzione di Vienna del 22 marzo 1985 per la protezione dello strato d'ozono (con All.) |  | 1988-09-22 | 2019-12-18 ([RU 1988 1751](https://fedlex.data.admin.ch/eli/oc/1988/1751_1751_1751)) |
 | [0.814.021](0.814.021%20Protocollo%20di%20Montreal%20sulle%20sostanze%20che%20impoveriscono%20lo%20strato%20di%20ozono%20%28con%20all.%29.md) | Protocollo di Montreal del 16 settembre 1987 sulle sostanze che impoveriscono lo strato di ozono (con all.) |  | 1989-01-01 | 2020-05-27 ([RU 1989 476](https://fedlex.data.admin.ch/eli/oc/1989/476_476_476)) |
 | [0.814.021.1](0.814.021.1%20Emendamento%20al%20Protocollo%20di%20Montreal%20sulle%20sostanze%20che%20impoveriscono%20lo%20strato%20di%20ozono%20%281990%29.md) | Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 29 giugno 1990 |  | 1992-12-15 | 2016-06-07 ([RU 1992 2227](https://fedlex.data.admin.ch/eli/oc/1992/2227_2227_2227)) |
