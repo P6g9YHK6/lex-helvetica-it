@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [916.40](916.40%20Legge%20sulle%20epizoozie%20%28LFE%29.md) | Legge del 1<sup>o</sup> luglio 1966 sulle epizoozie (LFE) | LFE | 1967-01-01 | 2021-01-01 ([RU 1966 1621](https://fedlex.data.admin.ch/eli/oc/1966/1582_1638_1621)) |
 | [916.401](916.401%20Ordinanza%20sulle%20epizoozie%20%28OFE%29.md) | Ordinanza del 27 giugno 1995 sulle epizoozie (OFE) | OFE | 1995-09-01 | 2021-01-01 ([RU 2007 1847](https://fedlex.data.admin.ch/eli/oc/2007/269)) |
+| [916.401.327.1](916.401.327.1%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20impedire%20l%E2%80%99introduzione%20dell%CA%BCinfluenza%20aviaria%E2%80%A6.md) | Ordinanza dell’USAV del 22 gennaio 2021 che istituisce misure destinate a impedire l’introduzione dellʼinfluenza aviaria nella popolazione svizzera di pollame da cortile |  | 2021-01-25 | 2021-01-25 ([RU 2021 31](https://fedlex.data.admin.ch/eli/oc/2021/31)) |
 | [916.401.348.2](916.401.348.2%20Ordinanza%20dell%27UFV%20concernente%20la%20vaccinazione%20contro%20la%20febbre%20catarrale%20ovina%20%28malattia%E2%80%A6%20%282008%29.md) | Ordinanza dell'UFV del 23 maggio 2008 concernente la vaccinazione contro la febbre catarrale ovina (malattia della lingua blu) nel 2008 |  | 2008-06-01 | 2008-06-01 ([RU 2008 2303](https://fedlex.data.admin.ch/eli/oc/2008/335)) |
 | [916.401.348.2](916.401.348.2%20Ordinanza%20dell%27UFV%20concernente%20la%20vaccinazione%20contro%20la%20febbre%20catarrale%20ovina%20%28malattia%E2%80%A6%20%282009%29.md) | Ordinanza dell'UFV del 14 gennaio 2009 concernente la vaccinazione contro la febbre catarrale ovina (malattia della lingua blu) nel 2009 |  | 2009-02-01 | 2009-02-01 ([RU 2009 3543](https://fedlex.data.admin.ch/eli/oc/2009/440)) |
 | [916.401.348.2](916.401.348.2%20Ordinanza%20dell%27UFV%20concernente%20la%20vaccinazione%20contro%20la%20febbre%20catarrale%20ovina%20%28malattia%E2%80%A6%20%282010%29.md) | Ordinanza dell'UFV del 13 gennaio 2010 concernente la vaccinazione contro la febbre catarrale ovina (malattia della lingua blu) nel 2010 |  | 2010-02-01 | 2010-02-01 ([RU 2010 397](https://fedlex.data.admin.ch/eli/oc/2010/46)) |
