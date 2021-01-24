@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [916.40](916.40%20Legge%20sulle%20epizoozie%20%28LFE%29.md) | Legge del 1<sup>o</sup> luglio 1966 sulle epizoozie (LFE) | LFE | 1967-01-01 | 2021-01-01 ([RU 1966 1621](https://fedlex.data.admin.ch/eli/oc/1966/1582_1638_1621)) |
 | [916.401](916.401%20Ordinanza%20sulle%20epizoozie%20%28OFE%29.md) | Ordinanza del 27 giugno 1995 sulle epizoozie (OFE) | OFE | 1995-09-01 | 2021-01-01 ([RU 2007 1847](https://fedlex.data.admin.ch/eli/oc/2007/269)) |
+| [916.401.327.1](916.401.327.1%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20impedire%20l%E2%80%99introduzione%20dell%CA%BCinfluenza%20aviaria%E2%80%A6.md) | Ordinanza dell’USAV del 22 gennaio 2021 che istituisce misure destinate a impedire l’introduzione dellʼinfluenza aviaria nella popolazione svizzera di pollame da cortile |  | 2021-01-25 | 2021-01-25 ([RU 2021 31](https://fedlex.data.admin.ch/eli/oc/2021/31)) |
 | [916.401.348.2](916.401.348.2%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20la%20diffusione%20della%20febbre%20catarrale%E2%80%A6.md) | Ordinanza dell'USAV del 10 novembre 2017 che istituisce provvedimenti per evitare la diffusione della febbre catarrale ovina |  | 2017-11-11 | 2017-11-11 ([RU 2017 5881](https://fedlex.data.admin.ch/eli/oc/2017/640)) |
 | [916.402](916.402%20Ordinanza%20concernente%20la%20formazione%2C%20il%20perfezionamento%20e%20l%27aggiornamento%20delle%20persone%20impiegate%E2%80%A6.md) | Ordinanza del 16 novembre 2011 concernente la formazione, il perfezionamento e l'aggiornamento delle persone impiegate nel settore veterinario pubblico |  | 2012-01-01 | 2012-06-01 ([RU 2012 2853](https://fedlex.data.admin.ch/eli/oc/2012/333)) |
 | [916.403](916.403%20Ordinanza%20sul%20sostegno%20ai%20servizi%20di%20sanit%C3%A0%20animale%20%28OSSAn%29.md) | Ordinanza del 7 ottobre 2020 sul sostegno ai servizi di sanità animale | OSSAn | 2020-12-01 | 2020-12-01 ([RU 2020 4547](https://fedlex.data.admin.ch/eli/oc/2020/802)) |
