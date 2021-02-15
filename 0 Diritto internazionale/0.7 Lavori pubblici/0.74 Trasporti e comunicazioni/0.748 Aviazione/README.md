@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 191](https://img.shields.io/badge/Atti-191-A3261F)
+![Atti: 192](https://img.shields.io/badge/Atti-192-A3261F)
 
 ## Atti
 
@@ -161,6 +161,7 @@
 | [0.748.127.197.89](0.748.127.197.89%20Accordo%20con%20la%20Repubblica%20Socialista%20del%20Vi%C3%AAtnam%20concernente%20i%20trasporti%20aerei%20%28con%20All.%29.md) | Accordo del 6 dicembre 1979 tra la Confederazione Svizzera e la Repubblica Socialista del Viêtnam concernente i trasporti aerei (con All.) |  | 1981-11-20 | 1999-04-30 ([RU 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
 | [0.748.127.197.98](0.748.127.197.98%20Accordo%20con%20la%20Repubblica%20araba%20dello%20Yemen%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 19 dicembre 1991 tra la Confederazione Svizzera e la Repubblica araba dello Yemen concernente il traffico aereo di linea (con all.) |  | 2000-05-31 | 2000-05-31 ([RU 1993 1512](https://fedlex.data.admin.ch/eli/oc/1993/1512_1512_1512)) |
 | [0.748.127.198.18](0.748.127.198.18%20Accordo%20con%20il%20Governo%20federale%20della%20Repubblica%20di%20Serbia%20concernente%20i%20trasporti%20aerei%20%282002%29.md) | Accordo del 31 maggio 2002 tra il Consiglio federale svizzero e il Governo federale della Repubblica di Serbia concernente i trasporti aerei (con allegato) |  | 2003-08-28 | 2015-12-08 ([RU 2015 5991](https://fedlex.data.admin.ch/eli/oc/2015/929)) |
+| [0.748.127.198.23](0.748.127.198.23%20Accordo%20dell%E2%80%998%20gennaio%202019%20con%20il%20Governo%20della%20Repubblica%20dello%20Zambia%20concernente%20il%20traffico%E2%80%A6%20%282019%29.md) | Accordo dell’8 gennaio 2019 tra il Consiglio federale svizzero e il Governo della Repubblica dello Zambia concernente il traffico aereo di linea |  | 2021-02-16 | 2021-02-16 ([RU 2021 198](https://fedlex.data.admin.ch/eli/oc/2021/198)) |
 | [0.748.127.198.27](0.748.127.198.27%20Accordo%20con%20la%20Repubblica%20dello%20Zimbabwe%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20All.%29.md) | Accordo del 22 febbraio 1990 tra la Confederazione Svizzera e la Repubblica dello Zimbabwe concernente il traffico aereo di linea (con All.) |  | 1993-09-03 | 1993-09-03 ([RU 1993 1512](https://fedlex.data.admin.ch/eli/oc/1993/1512_1512_1512)) |
 | [0.748.127.2](0.748.127.2%20Accordo%20multilaterale%20concernente%20i%20diritti%20commerciali%20per%20i%20trasporti%20aerei%20non%20regolari%E2%80%A6%20%281956%29.md) | Accordo multilaterale del 30 aprile 1956 concernente i diritti commerciali per i trasporti aerei non regolari in Europa |  | 1957-08-21 | 2019-11-14 ([RU 1957 443](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.131.916.31](0.748.131.916.31%20Accordo%20con%20la%20Repubblica%20d%27Austria%20concernente%20gli%20effetti%20dell%27esercizio%20degli%20aerodromi%E2%80%A6%20%281991%29.md) | Accordo del 23 luglio 1991 tra la Confederazione Svizzera e la Repubblica d'Austria concernente gli effetti dell'esercizio degli aerodromi situati in prossimità del confine sul territorio nazionale dell'altra Parte contraente |  | 1992-02-01 | 1992-02-01 ([RU 1992 979](https://fedlex.data.admin.ch/eli/oc/1992/979_979_979)) |
