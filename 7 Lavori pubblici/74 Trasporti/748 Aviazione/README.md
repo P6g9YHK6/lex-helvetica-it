@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 40](https://img.shields.io/badge/Atti-40-A3261F)
+![Atti: 39](https://img.shields.io/badge/Atti-39-A3261F)
 
 ## Atti
 
@@ -40,8 +40,7 @@
 | [748.217.1](748.217.1%20Legge%20federale%20sul%20registro%20aeronautico%20%28LRA%29.md) | Legge federale del 7 ottobre 1959 sul registro aeronautico | LRA | 1961-01-01 | 2017-06-01 ([RU 2017 3097](https://fedlex.data.admin.ch/eli/oc/2017/308)) |
 | [748.217.11](748.217.11%20Ordinanza%20di%20esecuzione%20della%20legge%20federale%20sul%20registro%20aeronautico.md) | Ordinanza di esecuzione del 2 settembre 1960 della legge federale sul registro aeronautico |  | 1961-01-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [748.222.0](748.222.0%20Ordinanza%20del%20DATEC%20concernente%20le%20licenze%20e%20le%20abilitazioni%20del%20personale%20aeronavigante%E2%80%A6%20%28OLAE%29.md) | Ordinanza del DATEC del 18 dicembre 2020 concernente le licenze e le abilitazioni del personale aeronavigante regolamentate a livello europeo (OLAE) | OLAE | 2021-02-01 | 2021-02-01 ([RU 2021 23](https://fedlex.data.admin.ch/eli/oc/2021/23)) |
-| [748.222.1](748.222.1%20Ordinanza%20del%20DATEC%20concernente%20le%20licenze%20del%20personale%20aeronavigante%20che%20non%20sono%20disciplinate%E2%80%A6.md) | Ordinanza del DATEC del 25 marzo 1975 concernente le licenze del personale aeronavigante che non sono disciplinate o armonizzate a livello europeo |  | 1975-05-01 | 2012-05-15 ([RU 2005 2523](https://fedlex.data.admin.ch/eli/oc/2005/432)) |
-| [748.222.2](748.222.2%20Ordinanza%20del%20DATEC%20concernente%20le%20licenze%20JAR-FCL%20per%20piloti%20d%27aeroplano%20e%20d%27elicottero%20%28OJAR-FCL%29.md) | Ordinanza del DATEC del 14 aprile 1999 concernente le licenze JAR-FCL per piloti d'aeroplano e d'elicottero (OJAR-FCL) | OJAR-FCL | 1999-05-01 | 2012-05-15 ([RU 2012 2397](https://fedlex.data.admin.ch/eli/oc/2012/291)) |
+| [748.222.1](748.222.1%20Ordinanza%20del%20DATEC%20concernente%20le%20licenze%20e%20le%20abilitazioni%20del%20personale%20aeronautico%20non%E2%80%A6%20%28OLPA%29.md) | Ordinanza del DATEC del 14 gennaio 2021 concernente le licenze e le abilitazioni del personale aeronautico non disciplinate a livello europeo (OLPA) | OLPA | 2021-03-01 | 2021-03-01 ([RU 2021 63](https://fedlex.data.admin.ch/eli/oc/2021/63)) |
 | [748.222.3](748.222.3%20Ordinanza%20del%20DATEC%20sulle%20licenze%20di%20determinate%20categorie%20di%20personale%20dei%20servizi%E2%80%A6%20%28OLPS%29.md) | Ordinanza del DATEC del 2 novembre 2016 sulle licenze di determinate categorie di personale dei servizi della sicurezza aerea (OLPS) | OLPS | 2017-01-01 | 2017-01-01 ([RU 2016 4171](https://fedlex.data.admin.ch/eli/oc/2016/696)) |
 | [748.222.4](748.222.4%20Ordinanza%20del%20DATEC%20sulla%20certificazione%20di%20simulatori%20di%20volo%20che%20non%20sono%20disciplinati%E2%80%A6%20%28OJAR-FSTD%29.md) | Ordinanza del DATEC del 30 aprile 2003 sulla certificazione di simulatori di volo che non sono disciplinati dal regolamento (UE) n. 1178/2011 (OJAR-FSTD) | OJAR-FSTD | 2003-05-15 | 2012-05-15 ([RU 2012 2397](https://fedlex.data.admin.ch/eli/oc/2012/291)) |
 | [748.222.5](748.222.5%20Ordinanza%20del%20DATEC%20sul%20servizio%20medico%20aeronautico%20dell%27aviazione%20civile%20%28OMA%29.md) | Ordinanza del DATEC del 18 dicembre 1975 sul servizio medico aeronautico dell'aviazione civile (OMA) | OMA | 1976-02-01 | 2012-05-15 ([RU 2012 2397](https://fedlex.data.admin.ch/eli/oc/2012/291)) |
