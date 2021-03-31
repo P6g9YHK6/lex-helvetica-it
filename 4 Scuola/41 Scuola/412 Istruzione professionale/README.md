@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 231](https://img.shields.io/badge/Atti-231-A3261F)
+![Atti: 230](https://img.shields.io/badge/Atti-230-A3261F)
 
 ## Atti
 
@@ -230,7 +230,6 @@
 | [412.103.12](412.103.12%20Ordinanza%20della%20SEFRI%20sullo%20svolgimento%20dell%27esame%20federale%20di%20maturit%C3%A0%20professionale%202020%E2%80%A6.md) | Ordinanza della SEFRI del 3 giugno 2020 sullo svolgimento dell'esame federale di maturità professionale 2020 in considerazione della pandemia di coronavirus (Ordinanza COVID-19 esame federale di maturità professionale) |  | 2020-06-05 | 2020-06-05 ([RU 2020 1885](https://fedlex.data.admin.ch/eli/oc/2020/391)) |
 | [412.103.12](412.103.12%20Ordinanza%20sull%E2%80%99esame%20federale%20di%20maturit%C3%A0%20professionale%202021%20in%20relazione%20all%E2%80%99epidemia%20di%20COVID-19%E2%80%A6.md) | Ordinanza del 12 marzo 2021 sull’esame federale di maturità professionale 2021 in relazione all’epidemia di COVID-19 (Ordinanza COVID-19 esame federale di maturità professionale 2021) |  | 2021-04-01 | 2021-04-01 ([RU 2021 173](https://fedlex.data.admin.ch/eli/oc/2021/173)) |
 | [412.103.2](412.103.2%20Ordinanza%20sugli%20esami%20cantonali%202021%20di%20maturit%C3%A0%20professionale%20federale%20e%20sulla%20promozione%E2%80%A6.md) | Ordinanza del 12 marzo 2021 sugli esami cantonali 2021 di maturità professionale federale e sulla promozione in relazione all’epidemia di COVID-19 (Ordinanza COVID-19 esami cantonali di maturità professionale 2021) |  | 2021-04-01 | 2021-04-01 ([RU 2021 162](https://fedlex.data.admin.ch/eli/oc/2021/162)) |
-| [412.103.2](412.103.2%20Ordinanza%20sullo%20svolgimento%20degli%20esami%20cantonali%202020%20di%20maturit%C3%A0%20professionale%20federale%E2%80%A6.md) | Ordinanza del 29 aprile 2020 sullo svolgimento degli esami cantonali 2020 di maturità professionale federale e sulla promozione in considerazione della pandemia di coronavirus (Ordinanza COVID-19 esami cantonali di maturità professionale) |  | 2020-04-30 | 2020-04-30 ([RU 2020 1395](https://fedlex.data.admin.ch/eli/oc/2020/273)) |
 | [412.105.1](412.105.1%20Ordinanza%20relativa%20al%20Quadro%20nazionale%20delle%20qualifiche%20per%20i%20titoli%20della%20formazione%E2%80%A6%20%28O%20QNQ%20FP%29.md) | Ordinanza del 27 agosto 2014 relativa al Quadro nazionale delle qualifiche per i titoli della formazione professionale (O QNQ FP) | O QNQ FP | 2014-10-01 | 2014-10-01 ([RU 2014 2819](https://fedlex.data.admin.ch/eli/oc/2014/488)) |
 | [412.105.12](412.105.12%20Ordinanza%20della%20SEFRI%20relativa%20all%27elenco%20dei%20titoli%20della%20formazione%20professionale%20classificati%20nel%E2%80%A6.md) | Ordinanza della SEFRI dell' 11 maggio 2015 relativa all'elenco dei titoli della formazione professionale classificati nel Quadro nazionale delle qualifiche per i titoli della formazione professionale |  | 2015-06-01 | 2021-02-01 ([RU 2021 20](https://fedlex.data.admin.ch/eli/oc/2021/20)) |
 | [412.106.1](412.106.1%20Ordinanza%20sull%27Istituto%20universitario%20federale%20per%20la%20formazione%20professionale%20%28Ordinanza%20IUFFP%29.md) | Ordinanza del 14 settembre 2005 sull'Istituto universitario federale per la formazione professionale (Ordinanza IUFFP) |  | 2005-09-30 | 2017-06-20 ([RU 2017 3539](https://fedlex.data.admin.ch/eli/oc/2017/390)) |
