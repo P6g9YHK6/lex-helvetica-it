@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [832.10](832.10%20Legge%20federale%20sull%27assicurazione%20malattie%20%28LAMal%29.md) | Legge federale del 18 marzo 1994 sull'assicurazione malattie (LAMal) | LAMal | 1996-01-01 | 2021-01-01 ([RU 1995 1367](https://fedlex.data.admin.ch/eli/oc/1995/1367_1367_1367)) |
+| [832.10](832.10%20Legge%20federale%20sull%27assicurazione%20malattie%20%28LAMal%29.md) | Legge federale del 18 marzo 1994 sull'assicurazione malattie (LAMal) | LAMal | 1996-01-01 | 2021-04-01 ([RU 2021 151](https://fedlex.data.admin.ch/eli/oc/2021/151)) |
 | [832.102](832.102%20Ordinanza%20sull%27assicurazione%20malattie%20%28OAMal%29.md) | Ordinanza del 27 giugno 1995 sull'assicurazione malattie (OAMal) | OAMal | 1996-01-01 | 2021-01-01 ([RU 2012 459](https://fedlex.data.admin.ch/eli/oc/2012/61)) |
 | [832.102.14](832.102.14%20Ordinanza%20del%20DFI%20sugli%20insiemi%20di%20dati%20per%20la%20trasmissione%20dei%20dati%20tra%20fornitori%20di%20prestazioni%E2%80%A6.md) | Ordinanza del DFI del 20 novembre 2012 sugli insiemi di dati per la trasmissione dei dati tra fornitori di prestazioni e assicuratori |  | 2013-01-01 | 2020-01-01 ([RU 2019 4381](https://fedlex.data.admin.ch/eli/oc/2019/755)) |
 | [832.102.15](832.102.15%20Ordinanza%20del%20DFI%20concernente%20le%20riserve%20nell%27assicurazione%20sociale%20malattie%20%28ORAMal-DFI%29.md) | Ordinanza del DFI del 18 ottobre 2011 concernente le riserve nell'assicurazione sociale malattie (ORAMal-DFI) | ORAMal-DFI | 2012-01-01 | 2021-01-01 ([RU 2020 5161](https://fedlex.data.admin.ch/eli/oc/2020/894)) |
