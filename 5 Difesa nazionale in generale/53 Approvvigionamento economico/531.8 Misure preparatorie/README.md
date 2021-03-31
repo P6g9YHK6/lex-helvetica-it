@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [531.215.32](531.215.32%20Ordinanza%20sul%20centro%20di%20notifica%20per%20i%20medicamenti%20a%20uso%20umano%20d%27importanza%20vitale.md) | Ordinanza del 12 agosto 2015 sul centro di notifica per i medicamenti a uso umano d'importanza vitale |  | 2015-10-01 | 2020-01-15 ([RU 2019 4763](https://fedlex.data.admin.ch/eli/oc/2019/783)) |
+| [531.215.32](531.215.32%20Ordinanza%20sul%20centro%20di%20notifica%20per%20i%20medicamenti%20a%20uso%20umano%20d%27importanza%20vitale.md) | Ordinanza del 12 agosto 2015 sul centro di notifica per i medicamenti a uso umano d'importanza vitale |  | 2015-10-01 | 2021-04-01 ([RU 2021 132](https://fedlex.data.admin.ch/eli/oc/2021/132)) |
