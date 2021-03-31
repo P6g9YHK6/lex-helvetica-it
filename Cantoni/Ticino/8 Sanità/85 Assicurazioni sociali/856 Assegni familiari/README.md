@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [856.100](856.100%20Legge%20sugli%20assegni%20di%20famiglia.md) | Legge sugli assegni di famiglia |  | 2006-01-01 | 2021-01-01 |
+| [856.100](856.100%20Legge%20sugli%20assegni%20di%20famiglia.md) | Legge sugli assegni di famiglia |  | 2006-01-01 | 2021-04-01 |
 | [856.110](856.110%20Regolamento%20sugli%20assegni%20di%20famiglia%20%28Reg.%20Laf%29.md) | Regolamento sugli assegni di famiglia | Reg. Laf | 2006-01-01 | 2021-01-01 |
 | [856.130](856.130%20Decreto%20esecutivo%20sull%E2%80%99importo%20massimo%20dell%E2%80%99assegno%20integrativo%20per%20gli%20anni%202021-2022.md) | Decreto esecutivo sull’importo massimo dell’assegno integrativo per gli anni 2021-2022 |  | 2019-01-01 | 2021-01-01 |
 | [856.310](856.310%20Decreto%20esecutivo%20concernente%20la%20determinazione%20dell%E2%80%99aliquota%20contributiva%20a%20carico%20dei%20lavoratori%E2%80%A6.md) | Decreto esecutivo concernente la determinazione dell’aliquota contributiva a carico dei lavoratori indipendenti affiliati alla Cassa cantonale per gli assegni familiari per l’anno 2021 |  | 2009-01-01 | 2021-01-01 |
