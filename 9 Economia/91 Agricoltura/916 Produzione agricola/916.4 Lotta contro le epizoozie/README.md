@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
 
 ## Atti
 
@@ -26,6 +26,7 @@
 | [916.443.107](916.443.107%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20contro%20la%20propagazione%20della%20peste%20suina%20africana%E2%80%A6.md) | Ordinanza dell'USAV del 18 dicembre 2017 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell'Unione europea, Islanda et Norvegia |  | 2017-12-20 | 2021-04-08 ([RU 2021 200](https://fedlex.data.admin.ch/eli/oc/2021/200)) |
 | [916.443.108](916.443.108%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20prevenire%20l%27introduzione%20della%20peste%20suina%E2%80%A6.md) | Ordinanza dell'USAV dell' 8 luglio 2014 che istituisce provvedimenti per prevenire l'introduzione della peste suina classica da taluni Stati membri dell'Unione europea |  | 2014-07-09 | 2014-07-09 ([RU 2014 2259](https://fedlex.data.admin.ch/eli/oc/2014/377)) |
 | [916.443.11](916.443.11%20Ordinanza%20concernente%20l%E2%80%99importazione%2C%20il%20transito%20e%20l%E2%80%99esportazione%20di%20animali%20e%20prodotti%E2%80%A6%20%28OITE-UE%29.md) | Ordinanza concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Stati membri dell’UE, Islanda e Norvegia (OITE-UE) | OITE-UE | 2016-01-01 | 2020-03-01 ([RU 2020 423](https://fedlex.data.admin.ch/eli/oc/2020/71)) |
+| [916.443.110](916.443.110%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20proteggere%20le%20popolazioni%20di%20pollame%E2%80%A6.md) | Ordinanza dell’USAV del 9 aprile 2021 che istituisce misure destinate a proteggere le popolazioni di pollame da cortile dallʼinfluenza aviaria e a impedire la diffusione di tale epizoozia |  | 2021-04-10 | 2021-04-10 ([RU 2021 203](https://fedlex.data.admin.ch/eli/oc/2021/203)) |
 | [916.443.111](916.443.111%20Ordinanza%20del%20DFI%20concernente%20l%E2%80%99importazione%2C%20il%20transito%20e%20l%E2%80%99esportazione%20di%20animali%E2%80%A6%20%28OITE-UE-DFI%29.md) | Ordinanza del DFI concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Stati membri dell’UE, Islanda e Norvegia (OITE-UE-DFI) | OITE-UE-DFI | 2016-01-01 | 2021-03-01 ([RU 2021 65](https://fedlex.data.admin.ch/eli/oc/2021/65)) |
 | [916.443.112](916.443.112%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20l%27introduzione%20della%20dermatite%20nodulare%E2%80%A6.md) | Ordinanza dell'USAV del 10 aprile 2017 che istituisce provvedimenti per evitare l'introduzione della dermatite nodulare contagiosa (Lumpy skin disease) da taluni Stati membri dell'Unione europea |  | 2017-04-12 | 2019-04-03 ([RU 2019 1083](https://fedlex.data.admin.ch/eli/oc/2019/206)) |
 | [916.443.113](916.443.113%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20prevenire%20l%27introduzione%20della%20malattia%E2%80%A6.md) | Ordinanza dell'USAV del 4 novembre 2016 che istituisce provvedimenti per prevenire l'introduzione della malattia del dimagrimento cronico (Chronic wasting disease) da Norvegia, Svezia e Finlandia |  | 2016-11-05 | 2017-12-02 ([RU 2017 6519](https://fedlex.data.admin.ch/eli/oc/2017/717)) |
