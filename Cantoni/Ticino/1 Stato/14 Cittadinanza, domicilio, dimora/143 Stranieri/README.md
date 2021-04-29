@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [143.100](143.100%20Legge%20di%20applicazione%20alla%20legislazione%20federale%20sugli%20stranieri%20e%20la%20loro%20integrazione%20%28LALSI%29.md) | Legge di applicazione alla legislazione federale sugli stranieri e la loro integrazione | LALSI | 2004-12-31 | 2019-11-08 |
+| [143.100](143.100%20Legge%20di%20applicazione%20alla%20legislazione%20federale%20sugli%20stranieri%20e%20la%20loro%20integrazione%20%28LALSI%29.md) | Legge di applicazione alla legislazione federale sugli stranieri e la loro integrazione | LALSI | 2004-12-31 | 2021-04-30 |
 | [143.110](143.110%20Regolamento%20della%20legge%20di%20applicazione%20della%20legislazione%20federale%20sugli%20stranieri%20e%20la%20loro%E2%80%A6%20%28RLALSI%29.md) | Regolamento della legge di applicazione della legislazione federale sugli stranieri e la loro integrazione | RLALSI | 2006-04-01 | 2019-11-08 |
 | [143.200](143.200%20Legge%20cantonale%20di%20applicazione%20delle%20norme%20federali%20concernenti%20le%20misure%20coercitive%20in%20materia%E2%80%A6%20%28Lamc%29.md) | Legge cantonale di applicazione delle norme federali concernenti le misure coercitive in materia di diritto degli stranieri | Lamc | 2002-07-30 | 2011-01-01 |
 | [143.210](143.210%20Regolamento%20della%20legge%20cantonale%20di%20applicazione%20delle%20norme%20federali%20concernenti%20le%20misure%E2%80%A6%20%28RLAMC%29.md) | Regolamento della legge cantonale di applicazione delle norme federali concernenti le misure coercitive in materia di diritto degli stranieri | RLAMC | 2004-05-07 | 2015-07-01 |
