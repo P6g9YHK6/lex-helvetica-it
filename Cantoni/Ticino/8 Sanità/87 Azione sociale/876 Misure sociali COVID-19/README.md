@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [876.100](876.100%20Decreto%20legislativo%20urgente%20concernente%20la%20prestazione%20ponte%20COVID.md) | Decreto legislativo urgente concernente la prestazione ponte COVID |  | 2021-03-01 | 2021-03-01 |
+| [876.100](876.100%20Decreto%20legislativo%20urgente%20concernente%20la%20prestazione%20ponte%20COVID.md) | Decreto legislativo urgente concernente la prestazione ponte COVID |  | 2021-03-01 | 2021-05-01 |
