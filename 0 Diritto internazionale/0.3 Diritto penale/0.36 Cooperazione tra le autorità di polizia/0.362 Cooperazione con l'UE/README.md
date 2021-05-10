@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 83](https://img.shields.io/badge/Atti-83-A3261F)
+![Atti: 84](https://img.shields.io/badge/Atti-84-A3261F)
 
 ## Atti
 
@@ -91,3 +91,4 @@
 | [0.362.380.094](0.362.380.094%20Scambio%20di%20note%20con%20l%27Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%27acquis%20di%20Schengen%29.md) | Scambio di note del 19 novembre 2020 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) 2020/1543 che modifica il regolamento (UE) n. 514/2014 per quanto riguarda la procedura di disimpegno (Sviluppo dell'acquis di Schengen) |  | 2020-11-19 | 2020-11-19 ([RU 2020 5177](https://fedlex.data.admin.ch/eli/oc/2020/898)) |
 | [0.362.380.095](0.362.380.095%20Scambio%20di%20note%20con%20l%E2%80%99Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%E2%80%99acquis%20di%20Schengen%29.md) | Scambio di note del 15 aprile 2021 tra la Svizzera e l’Unione europea concernente il recepimento della direttiva (UE) 2021/555 relativa al controllo dell’acquisizione e della detenzione di armi (codificazione) (Sviluppo dell’acquis di Schengen) |  | 2021-04-15 | 2021-04-15 ([RU 2021 257](https://fedlex.data.admin.ch/eli/oc/2021/257)) |
 | [0.362.380.096](0.362.380.096%20Scambio%20di%20note%20dell%E2%80%9911%20ottobre%202018%20con%20l%E2%80%99Unione%20europea%E2%80%A6%20%28Sviluppo%20dell%E2%80%99acquis%20di%20Schengen%29.md) | Scambio di note dell’11 ottobre 2018 tra la Svizzera e l’Unione europea concernente il recepimento del Regolamento (UE) 2018/1240 che istituisce un sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) e che modifica i regolamenti (UE) n. 1077/2011, (UE) n. 515/2014, (UE) 2016/399, (UE) 2016/1624 e (UE) 2017/2226 (Sviluppo dell’acquis di Schengen) |  | 2021-01-15 | 2021-01-15 ([RU 2023 497](https://fedlex.data.admin.ch/eli/oc/2023/497)) |
+| [0.362.380.097](0.362.380.097%20Scambio%20di%20note%20con%20l%E2%80%99Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%E2%80%99acquis%20di%20Schengen%29.md) | Scambio di note del 20 dicembre 2018 tra la Svizzera e l’Unione europea concernente il recepimento del regolamento (UE) 2018/1860 relativo all’uso del sistema d’informazione Schengen per il rimpatrio di cittadini di paesi terzi il cui soggiorno è irregolare (Sviluppo dell’acquis di Schengen) |  | 2021-05-11 | 2021-05-11 ([RU 2021 366](https://fedlex.data.admin.ch/eli/oc/2021/366)) |
