@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
@@ -17,7 +17,6 @@
 | [812.212.24](812.212.24%20Ordinanza%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20concernente%20l%27omologazione%20semplificata%E2%80%A6.md) | Ordinanza del 7 settembre 2018 dell'Istituto svizzero per gli agenti terapeutici concernente l'omologazione semplificata e la procedura di notifica dei medicamenti complementari e fitoterapeutici (Ordinanza sui medicamenti complementari e fitoterapeutici, OMCF) | OMCF | 2019-01-01 | 2019-01-01 ([RU 2018 3675](https://fedlex.data.admin.ch/eli/oc/2018/591)) |
 | [812.212.27](812.212.27%20Ordinanza%20sui%20medicamenti%20per%20uso%20veterinario%20%28Ordinanza%20sui%20medicamenti%20veterinari%2C%20OMVet%29.md) | Ordinanza del 18 agosto 2004 sui medicamenti per uso veterinario (Ordinanza sui medicamenti veterinari, OMVet) | OMvet | 2004-09-01 | 2020-07-01 ([RU 2020 2441](https://fedlex.data.admin.ch/eli/oc/2020/459)) |
 | [812.212.5](812.212.5%20Ordinanza%20sulla%20pubblicit%C3%A0%20dei%20medicamenti%20%28OPuM%29.md) | Ordinanza del 17 ottobre 2001 sulla pubblicità dei medicamenti (OPuM) | OPuM | 2002-01-01 | 2020-01-01 ([RU 2019 1395](https://fedlex.data.admin.ch/eli/oc/2019/273)) |
-| [812.213](812.213%20Ordinanza%20relativa%20ai%20dispositivi%20medici%20%28ODmed%29%20%282001%29.md) | Ordinanza del 17 ottobre 2001 relativa ai dispositivi medici (ODmed) | ODmed | 2002-01-01 | - |
 | [812.213](812.213%20Ordinanza%20relativa%20ai%20dispositivi%20medici%20%28ODmed%29.md) | Ordinanza del 1° luglio 2020 relativa ai dispositivi medici (ODmed) | ODmed | 2021-05-26 | 2021-05-26 ([RU 2021 260](https://fedlex.data.admin.ch/eli/oc/2021/260)) |
 | [812.213.6](812.213.6%20Ordinanza%20concernente%20la%20lista%20dei%20dispositivi%20medici%20soggetti%20a%20prescrizione%20medica%20%28OLDp%29.md) | Ordinanza del 22 giugno 2006 concernente la lista dei dispositivi medici soggetti a prescrizione medica (OLDp) | OLDp | 2006-10-01 | 2006-10-01 ([RU 2006 3679](https://fedlex.data.admin.ch/eli/oc/2006/560)) |
 | [812.214.11](812.214.11%20Ordinanza%20dell%27Istituto%20svizzero%20per%20gli%20agenti%20terapeutici%20concernente%20l%27emanazione%E2%80%A6.md) | Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee |  | 2002-01-01 | 2021-04-01 ([RU 2020 6447](https://fedlex.data.admin.ch/eli/oc/2020/1057)) |
