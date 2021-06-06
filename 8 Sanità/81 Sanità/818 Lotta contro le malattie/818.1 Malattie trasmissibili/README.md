@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -18,3 +18,4 @@
 | [818.101.28](818.101.28%20Ordinanza%20sui%20provvedimenti%20concernenti%20eventi%20pubblici%E2%80%A6%20%28Ordinanza%20COVID-19%20eventi%20pubblici%29.md) | Ordinanza del 26 maggio 2021 sui provvedimenti concernenti eventi pubblici di importanza sovracantonale in relazione all’epidemia di COVID-19 (Ordinanza COVID-19 eventi pubblici) |  | 2021-05-27 | 2021-05-27 ([RU 2021 299](https://fedlex.data.admin.ch/eli/oc/2021/299)) |
 | [818.101.32](818.101.32%20Ordinanza%20concernente%20i%20laboratori%20di%20microbiologia.md) | Ordinanza del 29 aprile 2015 concernente i laboratori di microbiologia |  | 2016-01-01 | 2016-01-01 ([RU 2015 1497](https://fedlex.data.admin.ch/eli/oc/2015/299)) |
 | [818.102](818.102%20Legge%20federale%20sulle%20basi%20legali%20delle%20ordinanze%20del%20Consiglio%20federale%20volte%20a%20far%E2%80%A6%20%28Legge%20COVID-19%29.md) | Legge federale del 25 settembre 2020 sulle basi legali delle ordinanze del Consiglio federale volte a far fronte all'epidemia di COVID-19 (Legge COVID-19) |  | 2020-09-26 | 2021-04-01 ([RU 2020 5821](https://fedlex.data.admin.ch/eli/oc/2020/980)) |
+| [818.102.2](818.102.2%20Ordinanza%20concernente%20i%20certificati%20attestanti%20l%E2%80%99avvenuta%E2%80%A6%20%28Ordinanza%20sui%20certificati%20COVID-19%29.md) | Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19) |  | 2021-06-07 | 2021-06-07 ([RU 2021 325](https://fedlex.data.admin.ch/eli/oc/2021/325)) |
