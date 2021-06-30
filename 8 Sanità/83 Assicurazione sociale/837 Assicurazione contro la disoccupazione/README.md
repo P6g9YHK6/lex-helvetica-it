@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -21,3 +21,4 @@
 | [837.141](837.141%20Ordinanza%20sul%20finanziamento%20dell%27assicurazione%20contro%20la%20disoccupazione%20%28OFAD%29.md) | Ordinanza del 19 novembre 2003 sul finanziamento dell'assicurazione contro la disoccupazione (OFAD) | OFAD | 2003-07-01 | 2008-01-01 ([RU 2007 5823](https://fedlex.data.admin.ch/eli/oc/2007/789)) |
 | [837.174](837.174%20Ordinanza%20sulla%20previdenza%20professionale%20obbligatoria%20dei%20disoccupati.md) | Ordinanza del 3 marzo 1997 sulla previdenza professionale obbligatoria dei disoccupati |  | 1997-07-01 | 2021-01-01 ([RU 2002 202](https://fedlex.data.admin.ch/eli/oc/2002/36)) |
 | [837.2](837.2%20Legge%20federale%20sulle%20prestazioni%20transitorie%20per%20i%20disoccupati%20anziani%20%28LPTD%29.md) | Legge federale del 19 giugno 2020 sulle prestazioni transitorie per i disoccupati anziani (LPTD) | LPTD | 2021-07-01 | 2021-07-01 ([RU 2021 373](https://fedlex.data.admin.ch/eli/oc/2021/373)) |
+| [837.21](837.21%20Ordinanza%20sulle%20prestazioni%20transitorie%20per%20i%20disoccupati%20anziani%20%28OPTD%29.md) | Ordinanza dell'11 giugno 2021 sulle prestazioni transitorie per i disoccupati anziani (OPTD) | OPTD | 2021-07-01 | 2021-07-01 ([RU 2021 376](https://fedlex.data.admin.ch/eli/oc/2021/376)) |
