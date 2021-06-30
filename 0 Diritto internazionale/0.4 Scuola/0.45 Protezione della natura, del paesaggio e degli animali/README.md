@@ -2,14 +2,15 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.451.1](0.451.1%20Convenzione%20delle%20Nazioni%20Unite%20sulla%20lotta%20contro%20la%20desertificazione%20nei%20Paesi%20gravemente%E2%80%A6%20%281994%29.md) | Convenzione delle Nazioni Unite del 17 giugno 1994 sulla lotta contro la desertificazione nei Paesi gravemente colpiti dalla siccità e/o dalla desertificazione, in particolare in Africa (con Allegati) |  | 1996-12-26 | 2019-03-05 ([RU 2003 787](https://fedlex.data.admin.ch/eli/oc/2003/152)) |
-| [0.451.3](0.451.3%20Convenzione%20del%20Consiglio%20d%E2%80%99Europa%20sul%20paesaggio%20%282000%29.md) | Convenzione del Consiglio d’Europa del 20 ottobre 2000 sul paesaggio |  | 2013-06-01 | 2013-06-01 ([RU 2013 1377](https://fedlex.data.admin.ch/eli/oc/2013/328)) |
+| [0.451.3](0.451.3%20Convenzione%20del%20Consiglio%20d%E2%80%99Europa%20sul%20paesaggio%20%282000%29.md) | Convenzione del Consiglio d’Europa del 20 ottobre 2000 sul paesaggio |  | 2013-06-01 | 2021-07-01 ([RU 2021 403](https://fedlex.data.admin.ch/eli/oc/2021/403)) |
+| [0.451.31](0.451.31%20Protocollo%20che%20modifica%20la%20Convenzione%20europea%20del%20paesaggio%20%282016%29.md) | Protocollo del 15 giugno 2016 che modifica la Convenzione europea del paesaggio |  | 2021-07-01 | 2021-07-01 ([RU 2021 403](https://fedlex.data.admin.ch/eli/oc/2021/403)) |
 | [0.451.41](0.451.41%20Convenzione%20per%20la%20protezione%20del%20patrimonio%20mondiale%20culturale%20e%20naturale%20%281972%29.md) | Convenzione del 23 novembre 1972 per la protezione del patrimonio mondiale culturale e naturale |  | 1975-12-17 | 2020-04-07 ([RU 1975 2221](https://fedlex.data.admin.ch/eli/oc/1975/2221_2221_2221)) |
 | [0.451.43](0.451.43%20Convenzione%20sulla%20diversit%C3%A0%20biologica%20%28con%20All.%29.md) | Convenzione del 5 giugno 1992 sulla diversità biologica (con All.) |  | 1995-02-19 | 2017-01-04 ([RU 1995 1407](https://fedlex.data.admin.ch/eli/oc/1995/1407_1407_1407)) |
 | [0.451.431](0.451.431%20Protocollo%20di%20Cartagena%20sulla%20biosicurezza%20relativo%20alla%20Convenzione%20sulla%20diversit%C3%A0%E2%80%A6%20%28con%20all.%29.md) | Protocollo di Cartagena del 29 gennaio 2000 sulla biosicurezza relativo alla Convenzione sulla diversità biologica (con all.) |  | 2003-09-11 | 2021-02-23 ([RU 2021 117](https://fedlex.data.admin.ch/eli/oc/2021/117)) |
