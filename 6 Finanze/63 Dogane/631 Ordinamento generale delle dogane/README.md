@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [631.012](631.012%20Ordinanza%20del%20DFF%20sulle%20agevolazioni%20doganali%20per%20le%20merci%20in%20base%20allo%20scopo%20d%27impiego%20%28Ordinanza%E2%80%A6.md) | Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo) | OADo | 2007-05-01 | 2021-06-01 ([RU 2021 286](https://fedlex.data.admin.ch/eli/oc/2021/286)) |
 | [631.013](631.013%20Ordinanza%20dell%E2%80%99AFD%20sulle%20dogane%20%28OD-AFD%29.md) | Ordinanza dell’AFD sulle dogane (OD-AFD) | OD-AFD | 2007-05-01 | 2018-12-01 ([RU 2018 4045](https://fedlex.data.admin.ch/eli/oc/2018/653)) |
 | [631.016](631.016%20Ordinanza%20del%20DFF%20concernente%20il%20traffico%20di%20perfezionamento.md) | Ordinanza del DFF del 4 aprile 2007 concernente il traffico di perfezionamento |  | 2007-05-01 | 2012-03-01 ([RU 2012 787](https://fedlex.data.admin.ch/eli/oc/2012/117)) |
+| [631.031](631.031%20Ordinanza%20sull%E2%80%99esonero%20dalla%20responsabilit%C3%A0%20dei%20debitori%20doganali%20in%20relazione%20al%20coronavirus.md) | Ordinanza del 26 maggio 2021 sull’esonero dalla responsabilità dei debitori doganali in relazione al coronavirus |  | 2021-07-01 | 2021-07-01 ([RU 2021 317](https://fedlex.data.admin.ch/eli/oc/2021/317)) |
 | [631.035](631.035%20Ordinanza%20sugli%20emolumenti%20dell%E2%80%99Amministrazione%20federale%20delle%20dogane.md) | Ordinanza sugli emolumenti dell’Amministrazione federale delle dogane |  | 2007-05-01 | 2018-05-01 ([RU 2018 1521](https://fedlex.data.admin.ch/eli/oc/2018/230)) |
 | [631.051](631.051%20Ordinanza%20sulla%20Cassa%20di%20previdenza%20del%20personale%20delle%20dogane.md) | Ordinanza del 18 ottobre 2006 sulla Cassa di previdenza del personale delle dogane |  | 2007-05-01 | 2018-01-01 ([RU 2017 7531](https://fedlex.data.admin.ch/eli/oc/2017/816)) |
 | [631.052](631.052%20Ordinanza%20concernente%20il%20controllo%20dei%20movimenti%20transfrontalieri%20di%20liquidit%C3%A0.md) | Ordinanza dell' 11 febbraio 2009 concernente il controllo dei movimenti transfrontalieri di liquidità |  | 2009-03-01 | 2009-03-01 ([RU 2009 709](https://fedlex.data.admin.ch/eli/oc/2009/118)) |
