@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 61](https://img.shields.io/badge/Atti-61-A3261F)
+![Atti: 62](https://img.shields.io/badge/Atti-62-A3261F)
 
 ## Settori
 
@@ -33,6 +33,7 @@
 | [0.974.219.8](0.974.219.8%20Accordo%20di%20cooperazione%20tecnica%20e%20scientifica%20con%20la%20Repubblica%20Federativa%20del%20Brasile%20%281968%29.md) | Accordo di cooperazione tecnica e scientifica del 26 aprile 1968 tra la Confederazione svizzera e la Repubblica Federativa del Brasile |  | 1969-08-26 | 1969-08-26 ([RU 1969 1099](https://fedlex.data.admin.ch/eli/oc/1969/1077_1101_1099)) |
 | [0.974.221.61](0.974.221.61%20Accordo%20di%20cooperazione%20tecnica%20con%20la%20Repubblica%20dell%27Alto%20Volta%20%281978%29.md) | Accordo di cooperazione tecnica del 20 giugno/22 settembre 1978 tra la Confederazione Svizzera e la Repubblica dell'Alto Volta |  | 1981-02-25 | 1981-02-25 ([RU 1981 440](https://fedlex.data.admin.ch/eli/oc/1981/440_440_440)) |
 | [0.974.221.8](0.974.221.8%20Accordo%20quadro%20tra%20il%20Governo%20della%20Confederazione%20Svizzera%20e%20il%20Governo%20della%20Repubblica%E2%80%A6%20%282012%29.md) | Accordo quadro del 20 aprile 2012 tra il Governo della Confederazione Svizzera e il Governo della Repubblica del Burundi concernente la cooperazione allo sviluppo e l'aiuto umanitario |  | 2013-01-17 | 2013-01-17 ([RU 2013 417](https://fedlex.data.admin.ch/eli/oc/2013/79)) |
+| [0.974.222.3](0.974.222.3%20Accordo%20quadro%20con%20il%20Governo%20del%20Regno%20di%20Cambogia%20concernente%20la%20cooperazione%20tecnica%E2%80%A6%20%282016%29.md) | Accordo quadro del 15 marzo 2016 tra il Consiglio federale svizzero e il Governo del Regno di Cambogia concernente la cooperazione tecnica, finanziaria ed economica e l’aiuto umanitario |  | 2021-07-01 | 2021-07-01 ([RU 2021 450](https://fedlex.data.admin.ch/eli/oc/2021/450)) |
 | [0.974.223.4](0.974.223.4%20Accordo%20di%20cooperazione%20tecnica%20con%20la%20Repubblica%20di%20Capo%20Verde%20%281987%29.md) | Accordo di cooperazione tecnica del 24 febbraio 1987 tra la Confederazione Svizzera e la Repubblica di Capo Verde |  | 1987-02-24 | 1987-02-24 ([RU 1988 786](https://fedlex.data.admin.ch/eli/oc/1988/786_786_786)) |
 | [0.974.224.5](0.974.224.5%20Accordo%20quadro%20di%20cooperazione%20scientifica%20e%20tecnica%20con%20la%20Repubblica%20del%20Cile%20%281968%29.md) | Accordo quadro di cooperazione scientifica e tecnica del 5 dicembre 1968 tra la Confederazione Svizzera e la Repubblica del Cile |  | 1969-10-02 | 1969-10-02 ([RU 1969 1109](https://fedlex.data.admin.ch/eli/oc/1969/1087_1111_1109)) |
 | [0.974.224.9](0.974.224.9%20Accordo%20di%20cooperazione%20scientifica%20e%20tecnica%20con%20la%20Repubblica%20popolare%20di%20Cina%20%281989%29.md) | Accordo di cooperazione scientifica e tecnica del 24 febbraio 1989 tra la Confederazione Svizzera e la Repubblica popolare di Cina |  | 1989-02-24 | 1989-02-24 ([RU 1989 637](https://fedlex.data.admin.ch/eli/oc/1989/637_637_637)) |
