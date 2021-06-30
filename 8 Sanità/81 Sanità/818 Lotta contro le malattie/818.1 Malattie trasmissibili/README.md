@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -21,3 +21,4 @@
 | [818.102](818.102%20Legge%20federale%20sulle%20basi%20legali%20delle%20ordinanze%20del%20Consiglio%20federale%20volte%20a%20far%E2%80%A6%20%28Legge%20COVID-19%29.md) | Legge federale del 25 settembre 2020 sulle basi legali delle ordinanze del Consiglio federale volte a far fronte all'epidemia di COVID-19 (Legge COVID-19) |  | 2020-09-26 | 2021-07-01 ([RU 2020 3835](https://fedlex.data.admin.ch/eli/oc/2020/711)) |
 | [818.102.2](818.102.2%20Ordinanza%20concernente%20i%20certificati%20attestanti%20l%E2%80%99avvenuta%E2%80%A6%20%28Ordinanza%20sui%20certificati%20COVID-19%29.md) | Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19) |  | 2021-06-07 | 2021-06-26 ([RU 2021 379](https://fedlex.data.admin.ch/eli/oc/2021/379)) |
 | [818.102.3](818.102.3%20Ordinanza%20sugli%20aiuti%20finanziari%20ai%20Cantoni%20per%20provvedimenti%20a%20favore%20di%20strutture%20per%20la%20custodia%E2%80%A6.md) | Ordinanza del 18 giugno 2021 sugli aiuti finanziari ai Cantoni per provvedimenti a favore di strutture per la custodia di bambini complementare alla famiglia gestite dagli enti pubblici in relazione con l’epidemia di COVID-19 |  | 2021-07-01 | 2021-07-01 ([RU 2021 364](https://fedlex.data.admin.ch/eli/oc/2021/364)) |
+| [818.102.4](818.102.4%20Ordinanza%20su%20un%20sistema%20di%20segnalazione%20di%20un%20possibile%20di%20contagio%20da%20coronavirus%20SARS-CoV-2%E2%80%A6%20%28OSSM%29.md) | Ordinanza del 30 giugno 2021 su un sistema di segnalazione di un possibile di contagio da coronavirus SARS-CoV-2 durante una manifestazione () | OSSM | 2021-07-01 | 2021-07-01 ([RU 2021 411](https://fedlex.data.admin.ch/eli/oc/2021/411)) |
