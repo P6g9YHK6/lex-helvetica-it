@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -15,7 +15,6 @@
 | [832.102.2](832.102.2%20Ordinanza%20del%20DFI%20sullo%20scambio%20di%20dati%20relativi%20alla%20riduzione%20dei%20premi%20%28OSDRP-DFI%29.md) | Ordinanza del DFI del 13 novembre 2012 sullo scambio di dati relativi alla riduzione dei premi (OSDRP-DFI) | OSDRP-DFI | 2013-01-01 | 2020-07-01 ([RU 2020 2537](https://fedlex.data.admin.ch/eli/oc/2020/463)) |
 | [832.102.4](832.102.4%20Ordinanza%20sulla%20garanzia%20della%20qualit%C3%A0%20dei%20programmi%20di%20diagnosi%20precoce%20del%20cancro%20del%20seno%E2%80%A6.md) | Ordinanza del 23 giugno 1999 sulla garanzia della qualità dei programmi di diagnosi precoce del cancro del seno mediante mammografia |  | 1999-07-01 | 1999-07-01 ([RU 1999 2168](https://fedlex.data.admin.ch/eli/oc/1999/341)) |
 | [832.102.5](832.102.5%20Ordinanza%20sulla%20definizione%20e%20l%27adeguamento%20delle%20strutture%20tariffali%20nell%27assicurazione%20malattie.md) | Ordinanza del 20 giugno 2014 sulla definizione e l'adeguamento delle strutture tariffali nell'assicurazione malattie |  | 2014-10-01 | 2018-05-08 ([RU 2018 1783](https://fedlex.data.admin.ch/eli/oc/2018/266)) |
-| [832.103](832.103%20Ordinanza%20che%20limita%20il%20numero%20di%20fornitori%20di%20prestazioni%20autorizzati%20a%20esercitare%20a%20carico%E2%80%A6%20%28OLNF%29.md) | Ordinanza del 3 luglio 2013 che limita il numero di fornitori di prestazioni autorizzati a esercitare a carico dell'assicurazione obbligatoria delle cure medico-sanitarie (OLNF) | OLNF | 2013-07-05 | 2019-07-01 ([RU 2019 1623](https://fedlex.data.admin.ch/eli/oc/2019/313)) |
 | [832.104](832.104%20Ordinanza%20sul%20calcolo%20dei%20costi%20e%20la%20registrazione%20delle%20prestazioni%20da%20parte%20degli%20ospedali%E2%80%A6%20%28OCPre%29.md) | Ordinanza sul calcolo dei costi e la registrazione delle prestazioni da parte degli ospedali e delle case di cura nell’assicurazione malattie (OCPre) | OCPre | 2003-01-01 | 2009-01-01 ([RU 2008 5105](https://fedlex.data.admin.ch/eli/oc/2008/709)) |
 | [832.105](832.105%20Ordinanza%20sulla%20tessera%20d%27assicurato%20per%20l%27assicurazione%20obbligatoria%20delle%20cure%E2%80%A6%20%28OTeA%29.md) | Ordinanza del 14 febbraio 2007 sulla tessera d'assicurato per l'assicurazione obbligatoria delle cure medico-sanitarie (OTeA) | OTeA | 2007-03-01 | 2009-01-01 ([RU 2007 497](https://fedlex.data.admin.ch/eli/oc/2007/101)) |
 | [832.105.1](832.105.1%20Ordinanza%20del%20DFI%20concernente%20i%20requisiti%20tecnici%20e%20grafici%20della%20tessera%20d%27assicurato%E2%80%A6%20%28OTeA-DFI%29.md) | Ordinanza del DFI del 20 marzo 2008 concernente i requisiti tecnici e grafici della tessera d'assicurato per l'assicurazione obbligatoria delle cure medico-sanitarie (OTeA-DFI) | OTeA-DFI | 2008-04-01 | 2008-04-01 ([RU 2008 1555](https://fedlex.data.admin.ch/eli/oc/2008/228)) |
