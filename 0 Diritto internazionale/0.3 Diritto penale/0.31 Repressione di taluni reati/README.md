@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
+![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
 
 ## Atti
 
@@ -31,6 +31,7 @@
 | [0.311.55](0.311.55%20Convenzione%20penale%20sulla%20corruzione%20%281999%29.md) | Convenzione penale del 27 gennaio 1999 sulla corruzione |  | 2006-07-01 | 2018-07-04 ([RU 2018 2699](https://fedlex.data.admin.ch/eli/oc/2018/396)) |
 | [0.311.551](0.311.551%20Protocollo%20aggiuntivo%20alla%20Convenzione%20penale%20sulla%20corruzione%20%282003%29.md) | Protocollo aggiuntivo del 15 maggio 2003 alla Convenzione penale sulla corruzione |  | 2006-07-01 | 2020-07-06 ([RU 2020 3385](https://fedlex.data.admin.ch/eli/oc/2020/579)) |
 | [0.311.56](0.311.56%20Convenzione%20delle%20Nazioni%20Unite%20contro%20la%20corruzione%20%282003%29.md) | Convenzione del 31 ottobre 2003 delle Nazioni Unite contro la corruzione |  | 2009-10-24 | 2018-08-03 ([RU 2009 5465](https://fedlex.data.admin.ch/eli/oc/2009/665)) |
+| [0.311.61](0.311.61%20Convenzione%20del%20Consiglio%20d%E2%80%99Europa%20per%20la%20prevenzione%20del%20terrorismo%20%282005%29.md) | Convenzione del Consiglio d’Europa del 16 maggio 2005 per la prevenzione del terrorismo |  | 2021-07-01 | 2021-07-01 ([RU 2021 360](https://fedlex.data.admin.ch/eli/oc/2021/360)) |
 | [0.312.1](0.312.1%20Statuto%20di%20Roma%20della%20Corte%20penale%20internazionale%20%281998%29.md) | Statuto di Roma della Corte penale internazionale del 17 luglio 1998 |  | 2002-07-01 | 2018-08-02 ([RU 2002 3741](https://fedlex.data.admin.ch/eli/oc/2002/585)) |
 | [0.312.11](0.312.11%20Emendamenti%20allo%20Statuto%20di%20Roma%20della%20Corte%20penale%20internazionale%20relativi%20al%20crimine%E2%80%A6%20%282010%29.md) | Emendamenti allo Statuto di Roma dell' 11 giugno 2010 della Corte penale internazionale relativi al crimine di aggressione |  | 2016-09-10 | 2020-04-14 ([RU 2015 3823](https://fedlex.data.admin.ch/eli/oc/2015/643)) |
 | [0.312.12](0.312.12%20Emendamenti%20allo%20Statuto%20di%20Roma%20della%20Corte%20penale%20internazionale%20relativi%20ai%20crimini%20di%20guerra%20%282010%29.md) | Emendamenti allo Statuto di Roma del 10 giugno 2010 della Corte penale internazionale relativi ai crimini di guerra |  | 2016-09-10 | 2020-06-30 ([RU 2015 3823](https://fedlex.data.admin.ch/eli/oc/2015/643)) |
