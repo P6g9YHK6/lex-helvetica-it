@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Atti
 
@@ -20,6 +20,7 @@
 | [832.105](832.105%20Ordinanza%20sulla%20tessera%20d%27assicurato%20per%20l%27assicurazione%20obbligatoria%20delle%20cure%E2%80%A6%20%28OTeA%29.md) | Ordinanza del 14 febbraio 2007 sulla tessera d'assicurato per l'assicurazione obbligatoria delle cure medico-sanitarie (OTeA) | OTeA | 2007-03-01 | 2009-01-01 ([RU 2007 497](https://fedlex.data.admin.ch/eli/oc/2007/101)) |
 | [832.105.1](832.105.1%20Ordinanza%20del%20DFI%20concernente%20i%20requisiti%20tecnici%20e%20grafici%20della%20tessera%20d%27assicurato%E2%80%A6%20%28OTeA-DFI%29.md) | Ordinanza del DFI del 20 marzo 2008 concernente i requisiti tecnici e grafici della tessera d'assicurato per l'assicurazione obbligatoria delle cure medico-sanitarie (OTeA-DFI) | OTeA-DFI | 2008-04-01 | 2008-04-01 ([RU 2008 1555](https://fedlex.data.admin.ch/eli/oc/2008/228)) |
 | [832.106](832.106%20Ordinanza%20del%20DFI%20sulle%20regioni%20di%20premio.md) | Ordinanza del DFI del 25 novembre 2015 sulle regioni di premio |  | 2016-01-01 | 2021-01-01 ([RU 2020 4365](https://fedlex.data.admin.ch/eli/oc/2020/780)) |
+| [832.107](832.107%20Ordinanza%20sulla%20determinazione%20di%20numeri%20massimi%20di%20medici%20nel%20settore%20ambulatoriale.md) | Ordinanza del 23 giugno 2021 sulla determinazione di numeri massimi di medici nel settore ambulatoriale |  | 2021-07-01 | 2021-07-01 ([RU 2021 391](https://fedlex.data.admin.ch/eli/oc/2021/391)) |
 | [832.108](832.108%20Ordinanza%20del%20DFI%20che%20stabilisce%20il%20contributo%20per%20la%20prevenzione%20generale%20delle%20malattie.md) | Ordinanza del DFI del 1° luglio 2016 che stabilisce il contributo per la prevenzione generale delle malattie |  | 2018-01-01 | 2018-01-01 ([RU 2016 2697](https://fedlex.data.admin.ch/eli/oc/2016/431)) |
 | [832.112.1](832.112.1%20Ordinanza%20sulla%20compensazione%20dei%20rischi%20nell%27assicurazione%20malattie%20%28OCoR%29.md) | Ordinanza del 19 ottobre 2016 sulla compensazione dei rischi nell'assicurazione malattie (OCoR) | OCoR | 2020-01-01 | 2021-01-01 ([RU 2020 3917](https://fedlex.data.admin.ch/eli/oc/2020/729)) |
 | [832.112.11](832.112.11%20Ordinanza%20del%20DFI%20sull%27attuazione%20della%20compensazione%20dei%20rischi%20nell%27assicurazione%20malattie%20%28OCoR-DFI%29.md) | Ordinanza del DFI del 14 ottobre 2019 sull'attuazione della compensazione dei rischi nell'assicurazione malattie (OCoR-DFI) | OCoR-DFI | 2020-01-01 | 2021-05-15 ([RU 2021 230](https://fedlex.data.admin.ch/eli/oc/2021/230)) |
