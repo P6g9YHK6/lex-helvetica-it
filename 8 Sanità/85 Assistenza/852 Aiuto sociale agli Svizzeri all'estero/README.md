@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [852.12](852.12%20Ordinanza%20sul%20sistema%20di%20gestione%20delle%20persone%2C%20dei%20dossier%20e%20delle%20pratiche%E2%80%A6%20%28Ordinanza%20SAS-DFAE%29.md) | Ordinanza del 5 novembre 2014 sul sistema di gestione delle persone, dei dossier e delle pratiche della Direzione consolare (Ordinanza SAS-DFAE) |  | 2015-01-01 | 2021-04-01 ([RU 2021 132](https://fedlex.data.admin.ch/eli/oc/2021/132)) |
+| [852.12](852.12%20Ordinanza%20sui%20sistemi%20d%E2%80%99informazione%20consolare%20del%20Dipartimento%20federale%20degli%20affari%20esteri.md) | Ordinanza del 18 giugno 2021 sui sistemi d’informazione consolare del Dipartimento federale degli affari esteri |  | 2021-08-01 | 2021-08-01 ([RU 2021 396](https://fedlex.data.admin.ch/eli/oc/2021/396)) |
