@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 60](https://img.shields.io/badge/Atti-60-A3261F)
+![Atti: 59](https://img.shields.io/badge/Atti-59-A3261F)
 
 ## Atti
 
@@ -37,7 +37,6 @@
 | [0.632.314.452](0.632.314.452%20Accordo%20con%20l%27Islanda%20sullo%20scambio%20di%20prodotti%20agricoli%2C%20pesci%20e%20altri%20prodotti%20del%20mare%20%281981%29.md) | Accordo del 26 novembre 1981 tra la Svizzera e l'Islanda sullo scambio di prodotti agricoli, pesci e altri prodotti del mare |  | 1982-07-21 | 1982-07-21 ([RU 1982 1490](https://fedlex.data.admin.ch/eli/oc/1982/1490_1490_1490)) |
 | [0.632.314.491](0.632.314.491%20Accordo%20tra%20gli%20Stati%20dell%27AELS%20e%20Israele%20%28con%20Protocollo%2C%20Conclusioni%20e%20all.%29.md) | Accordo del 17 settembre 1992 tra gli Stati dell'AELS e Israele (con Protocollo, Conclusioni e all.) |  | 1993-07-01 | 2021-08-01 ([RU 2021 434](https://fedlex.data.admin.ch/eli/oc/2021/434)) |
 | [0.632.314.491.1](0.632.314.491.1%20Accordo%20agricolo%20con%20Israele%20%282018%29.md) | Accordo agricolo del 22 novembre 2018 tra la Svizzera e Israele |  | 2021-08-01 | 2021-08-01 ([RU 2021 434](https://fedlex.data.admin.ch/eli/oc/2021/434)) |
-| [0.632.314.491.1](0.632.314.491.1%20Accordo%20in%20forma%20di%20scambio%20di%20lettere%20con%20Israele%20relativo%20al%20commercio%20di%20prodotti%E2%80%A6%20%28con%20all.%29%20%281992%29.md) | Accordo in forma di scambio di lettere del 17 settembre 1992 tra la Confederazione Svizzera e Israele relativo al commercio di prodotti agricoli (con all.) |  | 1993-07-01 | - |
 | [0.632.314.671](0.632.314.671%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20il%20Regno%E2%80%A6%20%28con%20prot.%2C%20prot.%20d%27intesa%20e%20all.%29.md) | Accordo di libero scambio del 21 giugno 2001 tra gli Stati dell'AELS e il Regno ascemita di Giordania (con prot., prot. d'intesa e all.) |  | 2002-09-01 | 2013-10-01 ([RU 2003 3891](https://fedlex.data.admin.ch/eli/oc/2003/568)) |
 | [0.632.314.671.1](0.632.314.671.1%20Accordo%20in%20forma%20di%20scambio%20di%20lettere%20con%20il%20Regno%20ascemita%20di%20Giordania%20relativo%20al%E2%80%A6%20%28con%20all.%29.md) | Accordo del 21 giugno 2001 in forma di scambio di lettere tra la Confederazione Svizzera e il Regno ascemita di Giordania relativo al commercio di prodotti agricoli (con all.) |  | 2002-09-01 | 2002-09-01 ([RU 2003 3891](https://fedlex.data.admin.ch/eli/oc/2003/568)) |
 | [0.632.314.891](0.632.314.891%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20la%20Repubblica%20del%20Libano%20%28con%20all.%20e%20prot.%29.md) | Accordo di libero scambio del 24 giugno 2004 tra gli Stati dell'AELS e la Repubblica del Libano (con all. e prot.) |  | 2007-01-01 | 2013-05-01 ([RU 2007 1193](https://fedlex.data.admin.ch/eli/oc/2007/198)) |
