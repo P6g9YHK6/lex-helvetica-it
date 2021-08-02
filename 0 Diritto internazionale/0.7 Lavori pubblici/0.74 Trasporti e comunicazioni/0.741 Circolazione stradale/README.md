@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 99](https://img.shields.io/badge/Atti-99-A3261F)
+![Atti: 100](https://img.shields.io/badge/Atti-100-A3261F)
 
 ## Atti
 
@@ -72,6 +72,7 @@
 | [0.741.619.367](0.741.619.367%20Accordo%20con%20il%20Governo%20del%20Regno%20Unito%20di%20Gran%20Bretagna%20e%20d%27Irlanda%20del%20Nord%20relativo%20ai%E2%80%A6%20%282019%29.md) | Accordo del 25 gennaio 2019 tra il Consiglio federale svizzero e il Governo del Regno Unito di Gran Bretagna e d'Irlanda del Nord relativo ai trasporti internazionali su strada di persone e di merci |  | 2021-01-01 | 2021-01-01 ([RU 2020 6537](https://fedlex.data.admin.ch/eli/oc/2020/1064)) |
 | [0.741.619.372](0.741.619.372%20Accordo%20con%20il%20Regno%20di%20Grecia%20concernente%20i%20trasporti%20internazionali%20su%20strada%20%281970%29.md) | Accordo dell'8 agosto 1970 tra la Confederazione Svizzera e il Regno di Grecia concernente i trasporti internazionali su strada |  | 1971-09-06 | 1971-09-06 ([RU 1971 1628](https://fedlex.data.admin.ch/eli/oc/1971/1628_1628_1628)) |
 | [0.741.619.418](0.741.619.418%20Accordo%20con%20il%20Governo%20della%20Repubblica%20popolare%20d%27Ungheria%20concernente%20i%20trasporti%E2%80%A6%20%281980%29.md) | Accordo del 16 gennaio 1980 tra il Consiglio federale svizzero e il Governo della Repubblica popolare d'Ungheria concernente i trasporti internazionali su strada |  | 1980-08-24 | 1992-07-30 ([RU 1999 1865](https://fedlex.data.admin.ch/eli/oc/1999/307)) |
+| [0.741.619.436](0.741.619.436%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Islamica%20dell%E2%80%99Iran%20relativo%20ai%20trasporti%20internazionali%E2%80%A6%20%282018%29.md) | Accordo del 3 luglio 2018 tra il Consiglio federale svizzero e il Governo della Repubblica Islamica dell’Iran relativo ai trasporti internazionali su strada di persone e merci |  | 2021-08-03 | 2021-08-03 ([RU 2021 514](https://fedlex.data.admin.ch/eli/oc/2021/514)) |
 | [0.741.619.467](0.741.619.467%20Accordo%20con%20il%20Governo%20ascemita%20di%20Giordania%20relativo%20ai%20trasporti%20internazionali%20stradali%E2%80%A6%20%281984%29.md) | Accordo del 3 settembre 1984 tra il Consiglio federale svizzero e il Governo ascemita di Giordania relativo ai trasporti internazionali stradali di viaggiatori e di merci |  | 1987-11-23 | 1987-11-23 ([RU 1988 279](https://fedlex.data.admin.ch/eli/oc/1988/279_279_279)) |
 | [0.741.619.470](0.741.619.470%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Kazakistan%20relativo%20ai%20trasporti%20internazionali%20su%E2%80%A6%20%282003%29.md) | Accordo del 20 gennaio 2003 tra il Consiglio federale svizzero e il Governo della Repubblica del Kazakistan relativo ai trasporti internazionali su strada di persone e merci |  | 2003-11-28 | 2003-11-28 ([RU 2004 801](https://fedlex.data.admin.ch/eli/oc/2004/86)) |
 | [0.741.619.475](0.741.619.475%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Kosovo%20relativo%20ai%20trasporti%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo dell' 11 novembre 2011 tra il Consiglio federale svizzero e il Governo della Repubblica del Kosovo relativo ai trasporti internazionali su strada di persone e di merci (con Protocollo) |  | 2012-02-19 | 2012-02-19 ([RU 2012 755](https://fedlex.data.admin.ch/eli/oc/2012/112)) |
