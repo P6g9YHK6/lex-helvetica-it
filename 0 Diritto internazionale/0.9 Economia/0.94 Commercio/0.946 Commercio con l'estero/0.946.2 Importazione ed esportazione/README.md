@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 125](https://img.shields.io/badge/Atti-125-A3261F)
+![Atti: 126](https://img.shields.io/badge/Atti-126-A3261F)
 
 ## Atti
 
@@ -62,6 +62,7 @@
 | [0.946.293.671](0.946.293.671%20Accordo%20commerciale%20con%20il%20Regno%20Unito%20di%20Gran%20Bretagna%20e%20Irlanda%20del%20Nord%20zioni%29%20%282019%29.md) | Accordo commerciale dell' 11 febbraio 2019 tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord (con Allegati et Dichiarazioni) |  | 2021-01-01 | 2021-01-01 ([RU 2020 6603](https://fedlex.data.admin.ch/eli/oc/2020/1070)) |
 | [0.946.293.671.1](0.946.293.671.1%20Accordo%20aggiuntivo%20tra%20la%20Confederazione%20Svizzera%2C%20il%20Regno%20Unito%20di%20Gran%20Bretagna%20e%20Irlanda%E2%80%A6%20%282019%29.md) | Accordo aggiuntivo dell' 11 febbraio 2019 tra la Confederazione Svizzera, il Regno Unito di Gran Bretagna e Irlanda del Nord e il Principato del Liechtenstein che estende a quest'ultimo alcune disposizioni dell'Accordo commerciale tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord (con allegato) |  | 2021-01-01 | 2021-01-01 ([RU 2020 6603](https://fedlex.data.admin.ch/eli/oc/2020/1070)) |
 | [0.946.293.671.2](0.946.293.671.2%20Accordo%20temporaneo%20con%20il%20Regno%20Unito%20di%20Gran%20Bretagna%20e%20Irlanda%20del%20nord%20sulla%20mobilit%C3%A0%E2%80%A6%20%28AMPS%29.md) | Accordo temporaneo del 14 dicembre 2020 tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del nord sulla mobilità dei prestatori di servizi (con allegati e scambio de lettere) | AMPS | 2021-01-01 | 2021-01-01 ([RU 2020 6675](https://fedlex.data.admin.ch/eli/oc/2020/1073)) |
+| [0.946.293.671.3](0.946.293.671.3%20Accordo%20con%20il%20Regno%20Unito%20di%20Gran%20Bretagna%20e%20Irlanda%20del%20Nord%20sul%20reciproco%20riconoscimento%E2%80%A6%20%282021%29.md) | Accordo del 1° giugno 2021 tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord sul reciproco riconoscimento dei loro programmi per operatori economici autorizzati |  | 2021-09-01 | 2021-09-01 ([RU 2021 541](https://fedlex.data.admin.ch/eli/oc/2021/541)) |
 | [0.946.293.721](0.946.293.721%20Convenzione%20provvisoria%20di%20commercio%20con%20la%20Grecia%20%28con%20Protocollo%20add.%29.md) | Convenzione provvisoria di commercio del 29 novembre 1926 tra la Svizzera e la Grecia (con Protocollo add.) |  | 1926-11-30 | 1960-01-01 ([RU 1961 15](https://fedlex.data.admin.ch/eli/oc/1961/15_15_15)) |
 | [0.946.293.721.1](0.946.293.721.1%20Scambio%20di%20note%20con%20la%20Grecia%20concernente%20la%20Convenzione%20provvisoria%20di%20commercio%20%281947%29.md) | Scambio di note del 1<sup>o</sup> aprile 1947 tra la Svizzera e la Grecia concernente la Convenzione provvisoria di commercio del 29 novembre 1926 |  | 1947-04-01 | 1947-04-01 ([RU 63 374](https://fedlex.data.admin.ch/eli/oc/63/367_371_374)) |
 | [0.946.293.761](0.946.293.761%20Accordo%20commerciale%20con%20la%20Repubblica%20di%20Guatemala%20%281955%29.md) | Accordo commerciale del 1<sup>o</sup> aprile 1955 tra la Confederazione Svizzera e la Repubblica di Guatemala |  | 1955-04-11 | 1955-04-11 ([RU 1955 415](https://fedlex.data.admin.ch/eli/oc/1955/393_407_415)) |
