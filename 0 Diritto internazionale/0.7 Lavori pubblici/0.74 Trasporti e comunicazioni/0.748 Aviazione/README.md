@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 193](https://img.shields.io/badge/Atti-193-A3261F)
+![Atti: 194](https://img.shields.io/badge/Atti-194-A3261F)
 
 ## Atti
 
@@ -119,6 +119,7 @@
 | [0.748.127.195.54](0.748.127.195.54%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Mauritius%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 5 maggio 2015 tra il Consiglio federale svizzero e il Governo della Repubblica di Mauritius concernente il traffico aereo di linea (con all.) |  | 2015-08-12 | 2015-08-12 ([RU 2015 3127](https://fedlex.data.admin.ch/eli/oc/2015/585)) |
 | [0.748.127.195.58](0.748.127.195.58%20Accordo%20con%20la%20Repubblica%20Islamica%20di%20Mauritania%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20All.%29.md) | Accordo del 13 marzo 1979 tra la Confederazione Svizzera e la Repubblica Islamica di Mauritania concernente il traffico aereo di linea (con All.) |  | 1980-04-10 | 1980-04-10 ([RU 1980 613](https://fedlex.data.admin.ch/eli/oc/1980/613_613_613)) |
 | [0.748.127.195.63](0.748.127.195.63%20Accordo%20con%20gli%20Stati%20Uniti%20del%20Messico%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 4 novembre 2016 tra la Confederazione Svizzera e gli Stati Uniti del Messico concernente il traffico aereo di linea (con all.) |  | 2018-07-22 | 2018-07-22 ([RU 2018 2927](https://fedlex.data.admin.ch/eli/oc/2018/447)) |
+| [0.748.127.195.65](0.748.127.195.65%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Moldova%20concernente%20il%20traffico%20aereo%20di%20linea%20%282019%29.md) | Accordo del 4 aprile 2019 tra il Consiglio federale svizzero e il Governo della Repubblica di Moldova concernente il traffico aereo di linea |  | 2021-09-09 | 2021-09-09 ([RU 2021 566](https://fedlex.data.admin.ch/eli/oc/2021/566)) |
 | [0.748.127.195.72](0.748.127.195.72%20Accordo%20con%20il%20Governo%20della%20Mongolia%20concernente%20il%20traffico%20aereo%20%28con%20all.%29.md) | Accordo del 3 marzo 2000 tra il Consiglio federale svizzero e il Governo della Mongolia concernente il traffico aereo (con all.) |  | 2000-03-03 | 2000-03-03 ([RU 2006 2715](https://fedlex.data.admin.ch/eli/oc/2006/420)) |
 | [0.748.127.195.73](0.748.127.195.73%20Scambio%20di%20note%20che%20conferma%20la%20validit%C3%A0%20con%20il%20Montenegro%20dell%27Accordo%20con%20il%20Governo%20federale%E2%80%A6%20%282007%29.md) | Scambio di note del 29 giugno/10 luglio 2007 che conferma la validità tra la Svizzera e il Montenegro dell'Accordo del 31 maggio 2002 tra il Consiglio federale svizzero e il Governo federale della Repubblica federale di Jugoslavia concernente i trasporti aerei |  | 2007-07-10 | 2007-07-10 ([RU 2008 1749](https://fedlex.data.admin.ch/eli/oc/2008/255)) |
 | [0.748.127.195.75](0.748.127.195.75%20Accordo%20con%20il%20Governo%20dell%27Unione%20Birmana%20concernente%20i%20trasporti%20aerei%20%281960%29.md) | Accordo del 31 ottobre 1960 tra il Consiglio federale Svizzero e il Governo dell'Unione Birmana concernente i trasporti aerei (con allegato) |  | 1962-08-20 | 1998-06-05 ([RU 1961 919](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
