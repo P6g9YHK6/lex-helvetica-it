@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 244](https://img.shields.io/badge/Atti-244-A3261F)
+![Atti: 243](https://img.shields.io/badge/Atti-243-A3261F)
 
 ## Settori
 
@@ -139,7 +139,6 @@
 | [0.142.114.189](0.142.114.189%20Convenzione%20tra%20il%20Governo%20federale%20svizzero%20e%20il%20Governo%20della%20Repubblica%20di%20Ungheria%E2%80%A6%20%28con%20Acc.%29.md) | Convenzione del 4 febbraio 1994 tra il Governo federale svizzero e il Governo della Repubblica di Ungheria concernente la riaccettazione e la consegna di persone al confine nazionale  (con Acc.) |  | 1995-06-08 | 1995-06-08 ([RU 1995 3958](https://fedlex.data.admin.ch/eli/oc/1995/3958_3958_3958)) |
 | [0.142.114.231](0.142.114.231%20Trattato%20di%20amicizia%20e%20di%20domicilio%20con%20Sua%20Maest%C3%A0%20il%20Re%20del%20Regno%20Unito%E2%80%A6%20%28con%20Protocollo%20finale%29.md) | Trattato di amicizia e di domicilio del 14 agosto 1948 tra la Confederazione Svizzera e Sua Maestà il Re del Regno Unito di Gran Bretagna, dell'Irlanda e dei Dominî Britannici d'oltre mare, in nome del dominio dell'India (con Protocollo finale) |  | 1949-05-05 | 1949-05-05 ([RU 1949 433](https://fedlex.data.admin.ch/eli/oc/1949/429_429_433)) |
 | [0.142.114.232](0.142.114.232%20Accordo%20con%20il%20Governo%20dell%27India%20sulla%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%E2%80%A6%20%282016%29.md) | Accordo del 6 ottobre 2016 tra il Consiglio federale svizzero e il Governo dell'India sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico |  | 2016-12-07 | 2016-12-07 ([RU 2016 4185](https://fedlex.data.admin.ch/eli/oc/2016/700)) |
-| [0.142.114.239](0.142.114.239%20Accordo%20tecnico%20tra%20il%20Dipartimento%20federale%20di%20giustizia%20e%20polizia%20della%20Svizzera%E2%80%A6%20%28con%20all%29.md) | Accordo tecnico del 6 ottobre 2016 tra il Dipartimento federale di giustizia e polizia della Svizzera e il Ministero degli Affari esteri dell'India concernente l'identificazione e il ritorno di cittadini indiani e svizzeri (con all) |  | 2016-10-06 | 2016-10-06 ([RU 2016 4093](https://fedlex.data.admin.ch/eli/oc/2016/678)) |
 | [0.142.114.272](0.142.114.272%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Indonesia%20sulla%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%282010%29.md) | Accordo del 7 luglio 2010 tra il Consiglio federale svizzero e il Governo della Repubblica di Indonesia sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico o di servizio |  | 2011-04-22 | 2011-04-22 ([RU 2011 1329](https://fedlex.data.admin.ch/eli/oc/2011/204)) |
 | [0.142.114.361](0.142.114.361%20Trattato%20di%20amicizia%20con%20l%27Impero%20di%20Persia%20%28Iran%29%20%28con%20Protocollo%20finale%29.md) | Trattato di amicizia del 25 aprile 1934 tra la Confederazione Svizzera e l'Impero di Persia (Iran) (con Protocollo finale) |  | 1935-06-01 | 1935-06-01 ([RU 51 506](https://fedlex.data.admin.ch/eli/oc/51/410_422_506)) |
 | [0.142.114.362](0.142.114.362%20Convenzione%20di%20domicilio%20con%20l%27Impero%20di%20Persia%20%28Iran%29%20%28con%20All.%29.md) | Convenzione di domicilio del 25 aprile 1934 tra la Confederazione Svizzera e l'Impero di Persia (Iran) (con All.) |  | 1935-07-02 | 1935-07-02 ([RU 51 511](https://fedlex.data.admin.ch/eli/oc/51/415_427_511)) |
