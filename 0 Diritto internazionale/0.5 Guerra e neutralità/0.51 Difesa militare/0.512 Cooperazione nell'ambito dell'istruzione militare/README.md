@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -28,3 +28,4 @@
 | [0.512.171.41](0.512.171.41%20Accordo%20con%20il%20Governo%20del%20Regno%20di%20Svezia%20sulla%20cooperazione%20bilaterale%20nell%27ambito%E2%80%A6%20%282014%29.md) | Accordo del 14 marzo 2014 tra il Consiglio federale svizzero e il Governo del Regno di Svezia sulla cooperazione bilaterale nell'ambito dell'istruzione militare |  | 2014-03-14 | 2014-03-14 ([RU 2014 941](https://fedlex.data.admin.ch/eli/oc/2014/207)) |
 | [0.512.176.71](0.512.176.71%20Accordo%20di%20cooperazione%20tra%20il%20Dipartimento%20federale%20della%20difesa%2C%20della%20protezione%E2%80%A6%20%282002%29.md) | Accordo di cooperazione del 2 settembre 2002 tra il Dipartimento federale della difesa, della protezione della popolazione e dello sport della Confederazione Svizzera e il Ministero della difesa dell'Ucraina |  | 2002-09-02 | 2002-09-02 ([RU 2003 2681](https://fedlex.data.admin.ch/eli/oc/2003/414)) |
 | [0.512.21](0.512.21%20Accordo%20con%20l%27Organizzazione%20delle%20Nazioni%20Unite%20sulla%20cooperazione%20ai%20fini%20dell%27organizzazione%E2%80%A6%20%282019%29.md) | Accordo del 3 dicembre 2019 tra il Consiglio federale svizzero e l'Organizzazione delle Nazioni Unite sulla cooperazione ai fini dell'organizzazione di attività di formazione alle operazioni di pace internazionali e sulle pertinenti intese riguardanti i privilegi e le immunità da accordare in vista di tali attività (con allegato) |  | 2019-12-03 | 2019-12-03 ([RU 2019 5049](https://fedlex.data.admin.ch/eli/oc/2019/798)) |
+| [0.512.247.2](0.512.247.2%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Kenya%20concernente%20la%20cooperazione%20bilaterale%E2%80%A6%20%282021%29.md) | Accordo del 13 ottobre 2021 tra il Consiglio federale svizzero e il Governo della Repubblica del Kenya concernente la cooperazione bilaterale in materia d’istruzione per le operazioni di pace internazionali |  | 2021-10-13 | 2021-10-13 ([RU 2021 725](https://fedlex.data.admin.ch/eli/oc/2021/725)) |
