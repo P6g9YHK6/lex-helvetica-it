@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -20,5 +20,4 @@
 | [414.134.2](414.134.2%20Ordinanza%20della%20direzione%20del%20PFL%20sulla%20formazione%20continua%20e%20sulla%20formazione%20approfondita%20al%E2%80%A6%20%282005%29.md) | Ordinanza della direzione del PFL del 27 giugno 2005 sulla formazione continua e sulla formazione approfondita al Politecnico federale di Losanna (Ordinanza sulla formazione continua al PFL) |  | 2005-09-01 | 2017-03-01 ([RU 2017 483](https://fedlex.data.admin.ch/eli/oc/2017/81)) |
 | [414.135.1](414.135.1%20Ordinanza%20del%20PF%20di%20Zurigo%20sulle%20unit%C3%A0%20d%27insegnamento%20e%20sulle%20verifiche%20delle%20prestazioni%20al%20PF%E2%80%A6.md) | Ordinanza del PF di Zurigo del 22 maggio 2012 sulle unità d'insegnamento e sulle verifiche delle prestazioni al PF di Zurigo (Ordinanza sulle verifiche delle prestazioni al PF di Zurigo) |  | 2012-08-01 | 2012-08-01 ([RU 2012 3821](https://fedlex.data.admin.ch/eli/oc/2012/446)) |
 | [414.138.1](414.138.1%20Ordinanza%20disciplinare%20del%20Politecnico%20federale%20di%20Zurigo%20%28Ordinanza%20disciplinare%20del%20PF%20di%20Zurigo%29.md) | Ordinanza disciplinare del Politecnico federale di Zurigo del 10 novembre 2020(Ordinanza disciplinare del PF di Zurigo) |  | 2021-11-01 | 2021-11-01 ([RU 2020 5217](https://fedlex.data.admin.ch/eli/oc/2020/906)) |
-| [414.138.1](414.138.1%20Regolamento%20disciplinare%20del%20Politecnico%20federale%20di%20Zurigo%20%28Regolamento%20disciplinare%20del%20PF%E2%80%A6%20%282004%29.md) | Regolamento disciplinare del 2 novembre 2004 del Politecnico federale di Zurigo (Regolamento disciplinare del PF di Zurigo) |  | 2005-01-01 | 2005-01-01 ([RU 2004 5287](https://fedlex.data.admin.ch/eli/oc/2004/813)) |
 | [414.138.2](414.138.2%20Regolamento%20disciplinare%20concernente%20gli%20studenti%20del%20Politecnico%20federale%20di%20Losanna%20%282008%29.md) | Regolamento disciplinare del 15 dicembre 2008 concernente gli studenti del Politecnico federale di Losanna |  | 2009-01-01 | 2009-01-01 ([RU 2009 825](https://fedlex.data.admin.ch/eli/oc/2009/136)) |
