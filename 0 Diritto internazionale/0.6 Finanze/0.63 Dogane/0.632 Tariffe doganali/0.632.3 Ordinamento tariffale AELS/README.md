@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 59](https://img.shields.io/badge/Atti-59-A3261F)
+![Atti: 60](https://img.shields.io/badge/Atti-60-A3261F)
 
 ## Atti
 
@@ -33,6 +33,7 @@
 | [0.632.314.161](0.632.314.161%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20Hong%20Kong%2C%20Cina%20%28con%20all.%29.md) | Accordo del 21 giugno 2011 di libero scambio tra gli Stati dell'AELS e Hong Kong, Cina (con all.) |  | 2012-10-01 | 2021-05-07 ([RU 2021 447](https://fedlex.data.admin.ch/eli/oc/2021/447)) |
 | [0.632.314.161.1](0.632.314.161.1%20Accordo%20agricolo%20con%20Hong%20Kong%2C%20Cina%20%28con%20all.%29.md) | Accordo agricolo del 21 giugno 2011 tra la Confederazione Svizzera e Hong Kong, Cina (con all.) |  | 2012-10-01 | 2012-10-01 ([RU 2012 5189](https://fedlex.data.admin.ch/eli/oc/2012/596)) |
 | [0.632.314.161.2](0.632.314.161.2%20Accordo%20tra%20gli%20Stati%20dell%27AELS%20e%20Hong%20Kong%2C%20Cina%20sugli%20standard%20di%20lavoro%20%282011%29.md) | Accordo del 21 giugno 2011 tra gli Stati dell'AELS e Hong Kong, Cina sugli standard di lavoro |  | 2012-10-01 | 2012-10-01 ([RU 2012 5189](https://fedlex.data.admin.ch/eli/oc/2012/596)) |
+| [0.632.314.271](0.632.314.271%20Accordo%20di%20partenariato%20economico%20globale%20tra%20gli%20Stati%20dell%E2%80%99AELS%20e%20l%E2%80%99Indonesia%20%282018%29.md) | Accordo di partenariato economico globale del 16 dicembre 2018 tra gli Stati dell’AELS e l’Indonesia |  | 2021-11-01 | 2021-11-01 ([RU 2021 714](https://fedlex.data.admin.ch/eli/oc/2021/714)) |
 | [0.632.314.451](0.632.314.451%20Adesione%20dell%27Islanda%20alla%20Convenzione%20istitutiva%20dell%27Associazione%20europea%20di%20libero%20scambio%20%281969%29.md) | Adesione dell'Islanda del 4 dicembre 1969 alla Convenzione istitutiva dell'Associazione europea di libero scambio |  | 1970-03-01 | 1970-03-01 ([RU 1970 251](https://fedlex.data.admin.ch/eli/oc/1970/243_247_251)) |
 | [0.632.314.452](0.632.314.452%20Accordo%20con%20l%27Islanda%20sullo%20scambio%20di%20prodotti%20agricoli%2C%20pesci%20e%20altri%20prodotti%20del%20mare%20%281981%29.md) | Accordo del 26 novembre 1981 tra la Svizzera e l'Islanda sullo scambio di prodotti agricoli, pesci e altri prodotti del mare |  | 1982-07-21 | 1982-07-21 ([RU 1982 1490](https://fedlex.data.admin.ch/eli/oc/1982/1490_1490_1490)) |
 | [0.632.314.491](0.632.314.491%20Accordo%20tra%20gli%20Stati%20dell%27AELS%20e%20Israele%20%28con%20Protocollo%2C%20Conclusioni%20e%20all.%29.md) | Accordo del 17 settembre 1992 tra gli Stati dell'AELS e Israele (con Protocollo, Conclusioni e all.) |  | 1993-07-01 | 2021-08-01 ([RU 2021 434](https://fedlex.data.admin.ch/eli/oc/2021/434)) |
