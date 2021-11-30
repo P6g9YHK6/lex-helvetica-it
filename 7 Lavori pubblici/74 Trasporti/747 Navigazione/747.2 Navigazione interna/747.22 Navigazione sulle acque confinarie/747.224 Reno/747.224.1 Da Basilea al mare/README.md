@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [747.224.111](747.224.111%20Regolamento%20di%20polizia%20per%20la%20navigazione%20sul%20Reno.md) | Regolamento di polizia per la navigazione sul Reno del 1<sup>o</sup> dicembre 1993 |  | 1995-01-01 | 2021-01-01 ([RU 2020 6157](https://fedlex.data.admin.ch/eli/oc/2020/1018)) |
+| [747.224.111](747.224.111%20Regolamento%20di%20polizia%20per%20la%20navigazione%20sul%20Reno.md) | Regolamento di polizia per la navigazione sul Reno del 1<sup>o</sup> dicembre 1993 |  | 1995-01-01 | 2021-12-01 ([RU 2021 730](https://fedlex.data.admin.ch/eli/oc/2021/730)) |
 | [747.224.111.1](747.224.111.1%20Ordinanza%20sulla%20messa%20in%20vigore%20del%20regolamento%20di%20polizia%20per%20la%20navigazione%20sul%20Reno.md) | Ordinanza del 10 giugno 1994 sulla messa in vigore del regolamento di polizia per la navigazione sul Reno |  | 1995-01-01 | 2008-01-01 ([RU 2007 7069](https://fedlex.data.admin.ch/eli/oc/2007/924)) |
 | [747.224.111.2](747.224.111.2%20Regolamento%20di%20polizia%20per%20la%20navigazione%20sul%20Reno.md) | Regolamento di polizia per la navigazione sul Reno |  | 1995-10-01 | 2007-01-01 ([RU 2006 3043](https://fedlex.data.admin.ch/eli/oc/2006/472)) |
 | [747.224.121](747.224.121%20Ordinanza%20del%20DATEC%20sulla%20messa%20in%20vigore%20del%20regolamento%20concernente%20il%20personale%20di%20navigazione%E2%80%A6%20%282010%29.md) | Ordinanza del DATEC dell' 11 giugno 2010 sulla messa in vigore del regolamento concernente il personale di navigazione sul Reno |  | 2011-07-01 | 2020-01-01 ([RU 2019 2677](https://fedlex.data.admin.ch/eli/oc/2019/504)) |
