@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [783.0](783.0%20Legge%20sulle%20poste%20%28LPO%29.md) | Legge del 17 dicembre 2010 sulle poste (LPO) | LPO | 2012-10-01 | 2012-10-01 ([RU 2012 4993](https://fedlex.data.admin.ch/eli/oc/2012/585)) |
-| [783.01](783.01%20Ordinanza%20sulle%20poste%20%28OPO%29.md) | Ordinanza del 29 agosto 2012 sulle poste (OPO) | OPO | 2012-10-01 | 2021-01-01 ([RU 2020 4125](https://fedlex.data.admin.ch/eli/oc/2020/752)) |
+| [783.01](783.01%20Ordinanza%20sulle%20poste%20%28OPO%29.md) | Ordinanza del 29 agosto 2012 sulle poste (OPO) | OPO | 2012-10-01 | 2021-12-01 ([RU 2021 620](https://fedlex.data.admin.ch/eli/oc/2021/620)) |
 | [783.016.2](783.016.2%20Ordinanza%20della%20Commissione%20delle%20poste%20sugli%20standard%20minimi%20delle%20condizioni%20di%20lavoro%20nel%E2%80%A6%20%28OSMLP%29.md) | Ordinanza della Commissione delle poste del 30 agosto 2018 sugli standard minimi delle condizioni di lavoro nel settore dei servizi postali (OSMLP) | OSMLP | 2019-01-01 | 2019-01-01 ([RU 2018 3883](https://fedlex.data.admin.ch/eli/oc/2018/614)) |
 | [783.018](783.018%20Regolamento%20sugli%20emolumenti%20della%20Commissione%20delle%20poste.md) | Regolamento sugli emolumenti del 26 agosto 2013 della Commissione delle poste |  | 2013-10-15 | 2013-10-15 ([RU 2013 3261](https://fedlex.data.admin.ch/eli/oc/2013/624)) |
 | [783.024](783.024%20Regolamento%20interno%20della%20Commissione%20delle%20poste.md) | Regolamento interno della Commissione delle poste dell' 11 ottobre 2012 |  | 2013-01-15 | 2013-01-15 ([RU 2012 7275](https://fedlex.data.admin.ch/eli/oc/2012/889)) |
