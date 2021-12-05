@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [314.1](314.1%20Legge%20sulle%20multe%20disciplinari%20%28LMD%29.md) | Legge del 18 marzo 2016 sulle multe disciplinari (LMD) | LMD | 2018-01-01 | 2020-12-19 ([RU 2020 5821](https://fedlex.data.admin.ch/eli/oc/2020/980)) |
-| [314.11](314.11%20Ordinanza%20concernente%20le%20multe%20disciplinari%20%28OMD%29.md) | Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD) | OMD | 2020-01-01 | 2021-09-20 ([RU 2021 563](https://fedlex.data.admin.ch/eli/oc/2021/563)) |
+| [314.11](314.11%20Ordinanza%20concernente%20le%20multe%20disciplinari%20%28OMD%29.md) | Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD) | OMD | 2020-01-01 | 2021-12-06 ([RU 2021 813](https://fedlex.data.admin.ch/eli/oc/2021/813)) |
