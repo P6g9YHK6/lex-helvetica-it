@@ -3,8 +3,8 @@ sr: "360"
 title: "Legge federale del 7 ottobre 1994 sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati (LUC)"
 short: "LUC"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20211001/it"
-version_date: "2021-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20220101/it"
+version_date: "2022-01-01"
 type: "Legge federale"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (LUC)**[^preface-2]**
 
-del 7 ottobre 1994 (Stato 1° ottobre 2021) (Stato 1° ottobre 2021)
+del 7 ottobre 1994 (Stato 1° gennaio 2022)
 
 [^preface-1]: Nuovo testo giusta l’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera, l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 ([RU **2014** 2297](https://fedlex.data.admin.ch/eli/oc/2014/386); [FF **2013** 663](https://fedlex.data.admin.ch/eli/fga/2013/129)).
 [^preface-2]: Abbreviazione introdotta dal n. I della LF del 18 giu. 1999, in vigore dal 15 giu. 2000 ([RU **2000** 1367](https://fedlex.data.admin.ch/eli/oc/2000/214)1368; [FF **1997** IV 1029](https://fedlex.data.admin.ch/eli/fga/1997/4_1293_1149_1029)).
@@ -128,7 +128,7 @@ Gli uffici centrali raccolgono le informazioni necessarie all’adempimento dei 
 
 <sup>1</sup> Gli agenti di collegamento distaccati presso determinate rappresentanze svizzere all’estero o presso organizzazioni internazionali appoggiano le autorità penali nel perseguimento dei reati penali che rientrano nelle competenze degli uffici centrali. Essi operano, nel quadro delle disposizioni che seguono, come addetti dell’ufficio centrale direttamente con le autorità competenti dello Stato ospitante e di determinati Stati terzi.
 
-<sup>1bis</sup> L’Ufficio federale di polizia (fedpol), d’intesa con l’Amministrazione federale delle dogane (AFD), può delegare compiti dei propri agenti di collegamento agli agenti di collegamento dell’AFD. Nel quadro dei compiti delegati da fedpol, gli agenti di collegamento dell’AFD sono equiparati a quelli di fedpol per quanto riguarda l’accesso ai sistemi d’informazione e il diritto di trattare i dati, purché ciò sia necessario per l’adempimento dei compiti.[^art_5-1]
+<sup>1bis</sup> L’Ufficio federale di polizia (fedpol), d’intesa con l’Ufficio federale della dogana e della sicurezza dei confini (UDSC), può delegare compiti dei propri agenti di collegamento agli agenti di collegamento dell’UDSC. Nel quadro dei compiti delegati da fedpol, gli agenti di collegamento dell’UDSC sono equiparati a quelli di fedpol per quanto riguarda l’accesso ai sistemi d’informazione e il diritto di trattare i dati, purché ciò sia necessario per l’adempimento dei compiti.[^art_5-1]
 
 <sup>2</sup> Gli agenti di collegamento possono intervenire anche in caso di ricerche e indagini per il perseguimento di crimini e delitti per i quali la Svizzera può concedere assistenza giudiziaria.
 
@@ -136,7 +136,7 @@ Gli uffici centrali raccolgono le informazioni necessarie all’adempimento dei 
 
 <sup>4</sup> Il Consiglio federale è autorizzato a convenire con le competenti autorità straniere lo stazionamento di agenti stranieri di collegamento in Svizzera.
 
-[^art_5-1]: Introdotto dall’all. n. 2 del DF del 15 dic. 2017 (recepimento del regolamento [UE] 2016/1624 relativo alla guardia di frontiera e costiera europea), in vigore dal 15 ago. 2018 ([RU **2018** 3161](https://fedlex.data.admin.ch/eli/oc/2018/507); [FF **2017** 3561](https://fedlex.data.admin.ch/eli/fga/2017/1056)).
+[^art_5-1]: Introdotto dall’all. n. 2 del DF del 15 dic. 2017 (recepimento del regolamento [UE] 2016/1624 relativo alla guardia di frontiera e costiera europea) ([RU **2018** 3161](https://fedlex.data.admin.ch/eli/oc/2018/507); [FF **2017** 3561](https://fedlex.data.admin.ch/eli/fga/2017/1056)). Nuovo testo giusta il n. I 8 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 ([RU **2020** 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)).
 
 ### Art. 6 Creazione di uffici centrali <a id="art-6"></a>
 
