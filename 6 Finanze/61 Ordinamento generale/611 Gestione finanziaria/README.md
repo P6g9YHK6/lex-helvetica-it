@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [611.0](611.0%20Legge%20federale%20sulle%20finanze%20della%20Confederazione%20%28LFC%29.md) | Legge federale del 7 ottobre 2005 sulle finanze della Confederazione (LFC) | LFC | 2006-05-01 | 2016-01-01 ([RU 2015 1583](https://fedlex.data.admin.ch/eli/oc/2015/312)) |
+| [611.0](611.0%20Legge%20federale%20sulle%20finanze%20della%20Confederazione%20%28LFC%29.md) | Legge federale del 7 ottobre 2005 sulle finanze della Confederazione (LFC) | LFC | 2006-05-01 | 2022-01-01 ([RU 2021 662](https://fedlex.data.admin.ch/eli/oc/2021/662)) |
 | [611.01](611.01%20Ordinanza%20sulle%20finanze%20della%20Confederazione%20%28OFC%29.md) | Ordinanza del 5 aprile 2006 sulle finanze della Confederazione (OFC) | OFC | 2006-05-01 | 2021-01-01 ([RU 2017 7271](https://fedlex.data.admin.ch/eli/oc/2017/793)) |
 | [611.010](611.010%20Legge%20federale%20a%20sostegno%20di%20provvedimenti%20per%20migliorare%20le%20finanze%20federali.md) | Legge federale del 4 ottobre 1974 a sostegno di provvedimenti per migliorare le finanze federali |  | 1975-01-01 | 2018-01-01 ([RU 2017 5205](https://fedlex.data.admin.ch/eli/oc/2017/573)) |
 | [611.015.3](611.015.3%20Ordinanza%20del%20DFF%20concernente%20la%20Cassa%20di%20risparmio%20del%20personale%20federale%20%28Ordinanza%20sulla%20CRPF%29.md) | Ordinanza del DFF del 18 dicembre 2015 concernente la Cassa di risparmio del personale federale (Ordinanza sulla CRPF) |  | 2016-04-01 | 2016-04-01 ([RU 2016 27](https://fedlex.data.admin.ch/eli/oc/2016/4)) |
