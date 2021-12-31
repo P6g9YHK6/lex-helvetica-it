@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.091](172.091%20Ordinanza%20sul%20coordinamento%20della%20politica%20della%20Confederazione%20in%20favore%20delle%20piccole%E2%80%A6%20%28OCPPMI%29.md) | Ordinanza dell' 8 dicembre 2006 sul coordinamento della politica della Confederazione in favore delle piccole e medie imprese (OCPPMI) | OCPPMI | 2007-02-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
+| [172.091](172.091%20Ordinanza%20sul%20coordinamento%20della%20politica%20della%20Confederazione%20in%20favore%20delle%20piccole%E2%80%A6%20%28OCPPMI%29.md) | Ordinanza dell' 8 dicembre 2006 sul coordinamento della politica della Confederazione in favore delle piccole e medie imprese (OCPPMI) | OCPPMI | 2007-02-01 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
