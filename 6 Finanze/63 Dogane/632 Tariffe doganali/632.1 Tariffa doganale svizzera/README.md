@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [632.10](632.10%20Legge%20sulla%20tariffa%20delle%20dogane%20%28LTD%29.md) | Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD) | LTD | 1988-01-01 | 2021-01-01 ([RU 2013 3463](https://fedlex.data.admin.ch/eli/oc/2013/646)) |
+| [632.10](632.10%20Legge%20sulla%20tariffa%20delle%20dogane%20%28LTD%29.md) | Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD) | LTD | 1988-01-01 | 2022-01-01 ([RU 2020 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)) |
 | [632.102.1](632.102.1%20Ordinanza%20sulla%20sospensione%20temporanea%20delle%20aliquote%20di%20dazio%20per%20materiali%20tessili%20e%20materiali%E2%80%A6.md) | Ordinanza del 1° maggio 2019 sulla sospensione temporanea delle aliquote di dazio per materiali tessili e materiali tessili intermedi |  | 2019-07-01 | 2019-07-01 ([RU 2019 1611](https://fedlex.data.admin.ch/eli/oc/2019/311)) |
 | [632.103.1](632.103.1%20Ordinanza%20sulla%20sospensione%20temporanea%20delle%20aliquote%20di%20dazio%20per%20materiale%20medico.md) | Ordinanza sulla sospensione temporanea delle aliquote di dazio per materiale medico |  | 2020-04-10 | 2020-04-10 ([RU 2020 1197](https://fedlex.data.admin.ch/eli/oc/2020/224)) |
 | [632.104](632.104%20Ordinanza%20sull%27entrata%20in%20vigore%20delle%20aliquote%20di%20dazio%20della%20tariffa%20generale%20convenute%E2%80%A6.md) | Ordinanza del 7 dicembre 1998 sull'entrata in vigore delle aliquote di dazio della tariffa generale convenute nell'ambito dell'Accordo OMC |  | 1999-01-01 | 2002-01-01 ([RU 2001 2409](https://fedlex.data.admin.ch/eli/oc/2001/347)) |
