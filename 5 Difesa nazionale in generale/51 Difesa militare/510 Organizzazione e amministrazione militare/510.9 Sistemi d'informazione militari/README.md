@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
 
 ## Atti
 
@@ -11,4 +11,3 @@
 | [510.91](510.91%20Legge%20federale%20sui%20sistemi%20d%E2%80%99informazione%20militari%20%28LSIM%29.md) | Legge federale sui sistemi d’informazione militari (LSIM) | LSIM | 2010-01-01 | 2022-01-01 ([RU 2020 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)) |
 | [510.911](510.911%20Ordinanza%20sui%20sistemi%20d%E2%80%99informazione%20militari%20%28OSIM%29.md) | Ordinanza sui sistemi d’informazione militari (OSIM) | OSIM | 2010-01-01 | 2022-01-01 ([RU 2021 800](https://fedlex.data.admin.ch/eli/oc/2021/800)) |
 | [510.921](510.921%20Ordinanza%20sulla%20ciberdifesa%20militare%20%28OCDM%29.md) | Ordinanza del 30 gennaio 2019 sulla ciberdifesa militare (OCDM) | OCDM | 2019-03-01 | 2019-03-01 ([RU 2019 565](https://fedlex.data.admin.ch/eli/oc/2019/94)) |
-| [510.93](510.93%20Ordinanza%20sull%27esecuzione%20di%20procedure%20di%20sicurezza%20relative%20alle%20aziende%20nel%20quadro%20dei%20programmi%E2%80%A6.md) | Ordinanza del 27 febbraio 2019 sull'esecuzione di procedure di sicurezza relative alle aziende nel quadro dei programmi europei di navigazione satellitare Galileo ed EGNOS |  | 2019-04-01 | 2019-04-01 ([RU 2019 881](https://fedlex.data.admin.ch/eli/oc/2019/153)) |
