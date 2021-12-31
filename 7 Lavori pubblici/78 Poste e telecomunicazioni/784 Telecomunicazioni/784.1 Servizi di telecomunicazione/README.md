@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [784.10](784.10%20Legge%20sulle%20telecomunicazioni%20%28LTC%29.md) | Legge del 30 aprile 1997 sulle telecomunicazioni (LTC) | LTC | 1997-10-20 | 2021-07-01 ([RU 2020 6159](https://fedlex.data.admin.ch/eli/oc/2020/1019)) |
-| [784.101.1](784.101.1%20Ordinanza%20sui%20servizi%20di%20telecomunicazione%20%28OST%29.md) | Ordinanza del 9 marzo 2007 sui servizi di telecomunicazione (OST) | OST | 2007-04-01 | 2021-09-01 ([RU 2020 6183](https://fedlex.data.admin.ch/eli/oc/2020/1020)) |
+| [784.101.1](784.101.1%20Ordinanza%20sui%20servizi%20di%20telecomunicazione%20%28OST%29.md) | Ordinanza del 9 marzo 2007 sui servizi di telecomunicazione (OST) | OST | 2007-04-01 | 2022-01-01 ([RU 2020 6183](https://fedlex.data.admin.ch/eli/oc/2020/1020)) |
 | [784.101.112](784.101.112%20Ordinanza%20della%20ComCom%20concernente%20la%20legge%20sulle%20telecomunicazioni.md) | Ordinanza della ComCom del 23 ottobre 2020 concernente la legge sulle telecomunicazioni |  | 2021-01-01 | 2021-01-01 ([RU 2020 6205](https://fedlex.data.admin.ch/eli/oc/2020/1021)) |
 | [784.101.113](784.101.113%20Ordinanza%20dell%27UFCOM%20sui%20servizi%20di%20telecomunicazione%20e%20gli%20elementi%20d%27indirizzo.md) | Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo |  | 1998-01-01 | 2021-01-01 ([RU 2005 2327](https://fedlex.data.admin.ch/eli/oc/2005/394)) |
 | [784.101.115](784.101.115%20Regolamento%20interno%20della%20ComComi.md) | Regolamento interno del 6 novembre 1997 della ComComi |  | 1997-12-15 | 2021-01-01 ([RU 2020 6209](https://fedlex.data.admin.ch/eli/oc/2020/1022)) |
