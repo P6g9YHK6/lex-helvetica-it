@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 232](https://img.shields.io/badge/Atti-232-A3261F)
+![Atti: 233](https://img.shields.io/badge/Atti-233-A3261F)
 
 ## Atti
 
@@ -224,6 +224,7 @@
 | [412.101.222.34](412.101.222.34%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Carrozziera%20riparatrice-Carrozziere%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 22 marzo 2021 sulla formazione professionale di base Carrozziera riparatrice / Carrozziere riparatore con attestato federale di capacità (AFC) |  | 2022-01-01 | 2022-01-01 ([RU 2021 215](https://fedlex.data.admin.ch/eli/oc/2021/215)) |
 | [412.101.222.35](412.101.222.35%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Informatica%20aziendale-Informatico%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 14 maggio 2021 sulla formazione professionale di base Informatica aziendale / Informatico aziendale con attestato federale di capacità (AFC) |  | 2021-07-01 | 2021-07-01 ([RU 2021 302](https://fedlex.data.admin.ch/eli/oc/2021/302)) |
 | [412.101.222.36](412.101.222.36%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Allestitrice%20di%20prodotti%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 14 luglio 2021 sulla formazione professionale di base Allestitrice di prodotti stampati / Allestitore di prodotti stampati con attestato federale di capacità (AFC) |  | 2022-01-01 | 2022-01-01 ([RU 2021 456](https://fedlex.data.admin.ch/eli/oc/2021/456)) |
+| [412.101.222.37](412.101.222.37%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Tecnologa%20di%20rilegatura-Tecnologo%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 14 luglio 2021 sulla formazione professionale di base Tecnologa di rilegatura / Tecnologo di rilegatura con attestato federale di capacità (AFC) |  | 2022-01-01 | 2022-01-01 ([RU 2021 457](https://fedlex.data.admin.ch/eli/oc/2021/457)) |
 | [412.101.241](412.101.241%20Ordinanza%20della%20SEFRI%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2006-05-01 | 2014-03-04 ([RU 2014 557](https://fedlex.data.admin.ch/eli/oc/2014/115)) |
 | [412.101.243](412.101.243%20Ordinanza%20sulle%20procedure%20di%20qualificazione%20per%20la%20formazione%20professionale%20di%20base%20nel%202021%E2%80%A6.md) | Ordinanza del 12 marzo 2021 sulle procedure di qualificazione per la formazione professionale di base nel 2021 in relazione all’epidemia di COVID-19 (Ordinanza COVID-19 procedure di qualificazione per la formazione professionale di base 2021) |  | 2021-04-01 | 2021-04-19 ([RU 2021 221](https://fedlex.data.admin.ch/eli/oc/2021/221)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DEFR%20concernente%20le%20esigenze%20minime%20per%20il%20riconoscimento%20dei%20cicli%E2%80%A6%20%28OERic-SSS%29.md) | Ordinanza del DEFR concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS) | OERic-SSS | 2017-11-01 | 2021-12-01 ([RU 2021 678](https://fedlex.data.admin.ch/eli/oc/2021/678)) |
