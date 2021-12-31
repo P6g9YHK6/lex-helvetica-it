@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 137](https://img.shields.io/badge/Atti-137-A3261F)
+![Atti: 138](https://img.shields.io/badge/Atti-138-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [21](21%20Codice%20civile/) | Codice civile | <details><summary>29 atti, mostra il contenuto</summary>📂 <a href="21%20Codice%20civile/211%20Disposizioni%20di%20complemento%20e%20d%27applicazione%20del%20Codice%E2%80%A6/">211</a> Disposizioni di complemento e d&#x27;applicazione del Codice civile (28)<br>📄 <a href="21%20Codice%20civile/210%20Codice%20civile%20svizzero%20%28CC%29.md">210</a> Codice civile svizzero del 10 dicembre 1907</details> |
+| [21](21%20Codice%20civile/) | Codice civile | <details><summary>30 atti, mostra il contenuto</summary>📂 <a href="21%20Codice%20civile/211%20Disposizioni%20di%20complemento%20e%20d%27applicazione%20del%20Codice%E2%80%A6/">211</a> Disposizioni di complemento e d&#x27;applicazione del Codice civile (29)<br>📄 <a href="21%20Codice%20civile/210%20Codice%20civile%20svizzero%20%28CC%29.md">210</a> Codice civile svizzero del 10 dicembre 1907</details> |
 | [22](22%20Codice%20delle%20obbligazioni/) | Codice delle obbligazioni | <details><summary>42 atti, mostra il contenuto</summary>📂 <a href="22%20Codice%20delle%20obbligazioni/221%20Disposizioni%20di%20complemento%20e%20d%27applicazione%20del%20Codice%E2%80%A6/">221</a> Disposizioni di complemento e d&#x27;applicazione del Codice delle obbligazioni (41)<br>📄 <a href="22%20Codice%20delle%20obbligazioni/220%20Legge%20federale%20di%20complemento%20del%20Codice%20civile%20svizzero%20%28Libro%20quinto%20-%20Diritto%20delle%20obbligazioni%29.md">220</a> Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)</details> |
 | [23](23%20Propriet%C3%A0%20intellettuale%20e%20protezione%20dei%20dati/) | Proprietà intellettuale e protezione dei dati | <details><summary>35 atti, mostra il contenuto</summary>📂 <a href="23%20Propriet%C3%A0%20intellettuale%20e%20protezione%20dei%20dati/231%20Diritto%20d%27autore/">231</a> Diritto d&#x27;autore (5)<br>📂 <a href="23%20Propriet%C3%A0%20intellettuale%20e%20protezione%20dei%20dati/232%20Propriet%C3%A0%20industriale/">232</a> Proprietà industriale (20)<br>📂 <a href="23%20Propriet%C3%A0%20intellettuale%20e%20protezione%20dei%20dati/235%20Protezione%20dei%20dati/">235</a> Protezione dei dati (10)</details> |
 | [24](24%20Concorrenza%20sleale/) | Concorrenza sleale | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="24%20Concorrenza%20sleale/241%20Legge%20federale%20contro%20la%20concorrenza%20sleale%20%28LCSl%29.md">241</a> Legge federale del 19 dicembre 1986 contro la concorrenza sleale (LCSl)<br>📄 <a href="24%20Concorrenza%20sleale/241.3%20Ordinanza%20concernente%20il%20diritto%20di%20azione%20della%20Confederazione%20nel%20quadro%20della%20legge%20contro%E2%80%A6.md">241.3</a> Ordinanza del 12 ottobre 2011 concernente il diritto di azione della Confederazione nel quadro della legge contro la concorrenza sleale</details> |
