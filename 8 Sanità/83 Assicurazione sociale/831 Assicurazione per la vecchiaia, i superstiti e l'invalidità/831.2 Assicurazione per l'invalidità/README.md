@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [831.20](831.20%20Legge%20federale%20sull%E2%80%99assicurazione%20per%20l%E2%80%99invalidit%C3%A0%20%28LAI%29.md) | Legge federale del 19 giugno 1959 sull’assicurazione per l’invalidità (LAI) | LAI | 1959-10-15 | 2021-07-01 ([RU 2021 338](https://fedlex.data.admin.ch/eli/oc/2021/338)) |
 | [831.201](831.201%20Ordinanza%20sull%27assicurazione%20per%20l%27invalidit%C3%A0%20%28OAI%29.md) | Ordinanza del 17 gennaio 1961 sull'assicurazione per l'invalidità (OAI) | OAI | 1961-01-01 | 2022-01-01 ([RU 2021 706](https://fedlex.data.admin.ch/eli/oc/2021/706)) |
+| [831.201.21](831.201.21%20Ordinanza%20del%20DFI%20sulle%20prestazioni%20di%20cura%20mediche%20ambulatoriali.md) | Ordinanza del DFI del 3 novembre 2021 sulle prestazioni di cura mediche ambulatoriali |  | 2022-01-01 | 2022-01-01 ([RU 2021 707](https://fedlex.data.admin.ch/eli/oc/2021/707)) |
 | [831.201.26](831.201.26%20Ordinanza%20del%20DFI%20sull%27abilitazione%20degli%20audioprotesisti%20specializzati%20in%20acustica%20pediatrica.md) | Ordinanza del DFI del 25 maggio 2011 sull'abilitazione degli audioprotesisti specializzati in acustica pediatrica |  | 2011-07-01 | 2011-07-01 ([RU 2011 2661](https://fedlex.data.admin.ch/eli/oc/2011/368)) |
 | [831.201.7](831.201.7%20Ordinanza%20dell%27UFAS%20concernente%20i%20progetti%20pilota%20secondo%20la%20legge%20federale%20su%20l%27assicurazione%E2%80%A6.md) | Ordinanza dell'UFAS del 9 giugno 2008 concernente i progetti pilota secondo la legge federale su l'assicurazione per l'invalidità |  | 2008-07-01 | 2008-07-01 ([RU 2008 2905](https://fedlex.data.admin.ch/eli/oc/2008/399)) |
 | [831.201.72](831.201.72%20Ordinanza%20dell%27UFAS%20concernente%20il%20progetto%20pilota%20%C2%ABSportello%20unico%20per%20il%20mercato%20del%20lavoro%C2%BB.md) | Ordinanza dell'UFAS del 9 febbraio 2012 concernente il progetto pilota «Sportello unico per il mercato del lavoro» |  | 2012-04-01 | 2015-04-01 ([RU 2015 785](https://fedlex.data.admin.ch/eli/oc/2015/144)) |
