@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
+![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
 
 ## Atti
 
@@ -25,6 +25,7 @@
 | [831.309.1](831.309.1%20Ordinanza%20del%20DFI%20sui%20premi%20medi%202019%20dell%27assicurazione%20delle%20cure%20medico-sanitarie%20per%20il%20calcolo%E2%80%A6%20%282018%29.md) | Ordinanza del DFI del 18 ottobre 2018 sui premi medi 2019 dell'assicurazione delle cure medico-sanitarie per il calcolo delle prestazioni complementari |  | 2019-01-01 | 2019-01-01 ([RU 2018 4141](https://fedlex.data.admin.ch/eli/oc/2018/668)) |
 | [831.309.1](831.309.1%20Ordinanza%20del%20DFI%20sui%20premi%20medi%202020%20dell%27assicurazione%20delle%20cure%20medico-sanitarie%20per%20il%20calcolo%E2%80%A6%20%282019%29.md) | Ordinanza del DFI del 30 ottobre 2019 sui premi medi 2020 dell'assicurazione delle cure medico-sanitarie per il calcolo delle prestazioni complementari |  | 2020-01-01 | 2020-01-01 ([RU 2019 3489](https://fedlex.data.admin.ch/eli/oc/2019/637)) |
 | [831.309.1](831.309.1%20Ordinanza%20del%20DFI%20sui%20premi%20medi%202021%20dell%E2%80%99assicurazione%20delle%20cure%20medico-sanitarie%20per%20il%20calcolo%E2%80%A6%20%282021-374%29.md) | Ordinanza del DFI del 14 giugno 2021 sui premi medi 2021 dell’assicurazione delle cure medico-sanitarie per il calcolo delle prestazioni complementari e delle prestazioni transitorie per i disoccupati anziani |  | 2021-07-01 | 2021-07-01 ([RU 2021 374](https://fedlex.data.admin.ch/eli/oc/2021/374)) |
+| [831.309.1](831.309.1%20Ordinanza%20del%20DFI%20sui%20premi%20medi%202022%20dell%E2%80%99assicurazione%20delle%20cure%20medico-sanitarie%20per%20il%20calcolo%E2%80%A6%20%282021-643%29.md) | Ordinanza del DFI  del 22 ottobre 2021 sui premi medi 2022 dell’assicurazione delle cure medico-sanitarie per il calcolo delle prestazioni complementari e delle prestazioni transitorie per i disoccupati anziani |  | 2022-01-01 | 2022-01-01 ([RU 2021 643](https://fedlex.data.admin.ch/eli/oc/2021/643)) |
 | [831.309.1](831.309.1%20Ordinanza%20del%20DFI%20sui%20premi%20medi%20cantonali%202003%20dell%27assicurazione%20delle%20cure%20medico-sanitarie%E2%80%A6%20%282002%29.md) | Ordinanza del DFI del 25 ottobre 2002 sui premi medi cantonali 2003 dell'assicurazione delle cure medico-sanitarie per il calcolo delle prestazioni complementari |  | 2003-01-01 | 2003-01-01 ([RU 2002 3668](https://fedlex.data.admin.ch/eli/oc/2002/561)) |
 | [831.309.1](831.309.1%20Ordinanza%20del%20DFI%20sui%20premi%20medi%20cantonali%202004%20dell%27assicurazione%20delle%20cure%20medico-sanitarie%E2%80%A6%20%282003%29.md) | Ordinanza del DFI del 17 novembre 2003 sui premi medi cantonali 2004 dell'assicurazione delle cure medico-sanitarie per il calcolo delle prestazioni complementari |  | 2004-01-01 | 2004-01-01 ([RU 2003 4303](https://fedlex.data.admin.ch/eli/oc/2003/640)) |
 | [831.309.1](831.309.1%20Ordinanza%20del%20DFI%20sui%20premi%20medi%20cantonali%202005%20dell%27assicurazione%20delle%20cure%20medico-sanitarie%E2%80%A6%20%282004%29.md) | Ordinanza del DFI del 20 ottobre 2004 sui premi medi cantonali 2005 dell'assicurazione delle cure medico-sanitarie per il calcolo delle prestazioni complementari |  | 2005-01-01 | 2005-01-01 ([RU 2004 4569](https://fedlex.data.admin.ch/eli/oc/2004/698)) |
