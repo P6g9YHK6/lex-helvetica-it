@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -26,7 +26,6 @@
 | [732.221](732.221%20Regolamento%20del%20personale%20dell%27Ispettorato%20federale%E2%80%A6%20%28Regolamento%20del%20personale%20dell%27IFSN%29.md) | Regolamento del personale del 17 ottobre 2008 dell'Ispettorato federale della sicurezza nucleare (Regolamento del personale dell'IFSN) |  | 2009-01-01 | 2016-01-01 ([RU 2015 5079](https://fedlex.data.admin.ch/eli/oc/2015/832)) |
 | [732.222](732.222%20Ordinanza%20sugli%20emolumenti%20dell%27Ispettorato%20federale%20della%20sicurezza%E2%80%A6%20%28Ordinanza%20sugli%20emolumenti%20IFSN%29.md) | Ordinanza del 9 settembre 2008 sugli emolumenti dell'Ispettorato federale della sicurezza nucleare (Ordinanza sugli emolumenti IFSN) |  | 2009-01-01 | 2009-01-01 ([RU 2008 5797](https://fedlex.data.admin.ch/eli/oc/2008/796)) |
 | [732.33](732.33%20Ordinanza%20sulla%20protezione%20d%27emergenza%20in%20prossimit%C3%A0%20degli%20impianti%20nucleari%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 14 novembre 2018 sulla protezione d'emergenza in prossimità degli impianti nucleari (Ordinanza sulla protezione d'emergenza, OPE) | OPE | 2019-01-01 | 2022-01-01 ([RU 2021 723](https://fedlex.data.admin.ch/eli/oc/2021/723)) |
-| [732.44](732.44%20Legge%20federale%20sulla%20responsabilit%C3%A0%20civile%20in%20materia%20nucleare%20%28LRCN%29%20%281983%29.md) | Legge federale del 18 marzo 1983 sulla responsabilità civile in materia nucleare (LRCN) | LRCN | 1984-01-01 | - |
 | [732.44](732.44%20Legge%20federale%20sulla%20responsabilit%C3%A0%20civile%20in%20materia%20nucleare%20%28LRCN%29.md) | Legge federale del 13 giugno 2008 sulla responsabilità civile in materia nucleare (LRCN) | LRCN | 2022-01-01 | 2022-01-01 ([RU 2010 1739](https://fedlex.data.admin.ch/eli/oc/2010/262)) |
 | [732.441](732.441%20Ordinanza%20sulla%20responsabilit%C3%A0%20civile%20in%20materia%20nucleare%20%28ORCN%29.md) | Ordinanza del 25 marzo 2015 sulla responsabilità civile in materia nucleare (ORCN) | ORCN | 2022-01-01 | 2022-01-01 ([RU 2021 861](https://fedlex.data.admin.ch/eli/oc/2021/861)) |
 | [732.91](732.91%20Ordinanza%20sulle%20convenzioni%20aggiuntive%20all%27Accordo%20di%20garanzia%20conchiuso%20conformemente%20al%20Trattato%E2%80%A6.md) | Ordinanza del 23 agosto 1978 sulle convenzioni aggiuntive all'Accordo di garanzia conchiuso conformemente al Trattato di non proliferazione |  | 1978-10-01 | 1978-10-01 ([RU 1978 1698](https://fedlex.data.admin.ch/eli/oc/1978/1698_1698_1698)) |
