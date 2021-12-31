@@ -18,5 +18,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [531](531%20Legge%20federale%20sull%27approvvigionamento%20economico%20del%20Paese%20%28Legge%20sull%27approvvigionamento%20del%20Paese%E2%80%A6.md) | Legge federale del 17 giugno 2016 sull'approvvigionamento economico del Paese (Legge sull'approvvigionamento del Paese, LAP) | LAP | 2017-06-01 | 2020-01-01 ([RU 2018 5343](https://fedlex.data.admin.ch/eli/oc/2018/807)) |
+| [531](531%20Legge%20federale%20sull%27approvvigionamento%20economico%20del%20Paese%20%28Legge%20sull%27approvvigionamento%20del%20Paese%E2%80%A6.md) | Legge federale del 17 giugno 2016 sull'approvvigionamento economico del Paese (Legge sull'approvvigionamento del Paese, LAP) | LAP | 2017-06-01 | 2022-01-01 ([RU 2020 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)) |
 | [531.711](531.711%20Ordinanza%20sull%27assicurazione%20federale%20dei%20trasporti%20contro%20i%20rischi%20di%20guerra%20%28OARG%29.md) | Ordinanza del 7 maggio 1986 sull'assicurazione federale dei trasporti contro i rischi di guerra (OARG) | OARG | 1986-06-01 | 2021-08-01 ([RU 2021 349](https://fedlex.data.admin.ch/eli/oc/2021/349)) |
