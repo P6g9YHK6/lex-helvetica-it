@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [451](451%20Legge%20federale%20sulla%20protezione%20della%20natura%20e%20del%20paesaggio%20%28LPN%29.md) | Legge federale del 1<sup>o</sup> luglio 1966 sulla protezione della natura e del paesaggio (LPN) | LPN | 1967-01-01 | 2020-04-01 ([RU 2020 1217](https://fedlex.data.admin.ch/eli/oc/2020/229)) |
+| [451](451%20Legge%20federale%20sulla%20protezione%20della%20natura%20e%20del%20paesaggio%20%28LPN%29.md) | Legge federale del 1<sup>o</sup> luglio 1966 sulla protezione della natura e del paesaggio (LPN) | LPN | 1967-01-01 | 2022-01-01 ([RU 2021 662](https://fedlex.data.admin.ch/eli/oc/2021/662)) |
 | [451.1](451.1%20Ordinanza%20sulla%20protezione%20della%20natura%20e%20del%20paesaggio%20%28OPN%29.md) | Ordinanza del 16 gennaio 1991 sulla protezione della natura e del paesaggio (OPN) | OPN | 1991-02-01 | 2017-06-01 ([RU 2017 2815](https://fedlex.data.admin.ch/eli/oc/2017/290)) |
 | [451.11](451.11%20Ordinanza%20riguardante%20l%27inventario%20federale%20dei%20paesaggi%2C%20siti%20e%20monumenti%20naturali%20%28OIFP%29.md) | Ordinanza del 29 marzo 2017 riguardante l'inventario federale dei paesaggi, siti e monumenti naturali (OIFP) | OIFP | 2017-06-01 | 2017-06-01 ([RU 2017 2815](https://fedlex.data.admin.ch/eli/oc/2017/290)) |
 | [451.12](451.12%20Ordinanza%20riguardante%20l%27inventario%20federale%20degli%20insediamenti%20svizzeri%20da%20proteggere%20%28OISOS%29.md) | Ordinanza del 13 novembre 2019 riguardante l'inventario federale degli insediamenti svizzeri da proteggere (OISOS) | OISOS | 2020-01-01 | 2021-05-01 ([RU 2021 195](https://fedlex.data.admin.ch/eli/oc/2021/195)) |
