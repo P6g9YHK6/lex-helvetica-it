@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [747.223.1](747.223.1%20Ordinanza%20concernente%20la%20navigazione%20sul%20lago%20di%20Costanza%20%28Regolamento%20della%20Navigazione%20sul%20lago%E2%80%A6.md) | Ordinanza del 17 marzo 1976 concernente la navigazione sul lago di Costanza (Regolamento della Navigazione sul lago di Costanza, RNC) | RNC | 1976-04-01 | 2014-01-01 ([RU 2013 3659](https://fedlex.data.admin.ch/eli/oc/2013/683)) |
+| [747.223.1](747.223.1%20Ordinanza%20concernente%20la%20navigazione%20sul%20lago%20di%20Costanza%20%28Regolamento%20della%20Navigazione%20sul%20lago%E2%80%A6.md) | Ordinanza del 17 marzo 1976 concernente la navigazione sul lago di Costanza (Regolamento della Navigazione sul lago di Costanza, RNC) | RNC | 1976-04-01 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
