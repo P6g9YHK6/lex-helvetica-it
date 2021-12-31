@@ -8,6 +8,6 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [641.10](641.10%20Legge%20federale%20sulle%20tasse%20di%20bollo%20%28LTB%29.md) | Legge federale del 27 giugno 1973 sulle tasse di bollo (LTB) | LTB | 1974-07-01 | 2020-01-01 ([RU 2019 4631](https://fedlex.data.admin.ch/eli/oc/2019/762)) |
+| [641.10](641.10%20Legge%20federale%20sulle%20tasse%20di%20bollo%20%28LTB%29.md) | Legge federale del 27 giugno 1973 sulle tasse di bollo (LTB) | LTB | 1974-07-01 | 2022-01-01 ([RU 2021 673](https://fedlex.data.admin.ch/eli/oc/2021/673)) |
 | [641.101](641.101%20Ordinanza%20concernente%20le%20tasse%20di%20bollo%20%28OTB%29.md) | Ordinanza del 3 dicembre 1973 concernente le tasse di bollo (OTB) | OTB | 1974-07-01 | 2020-01-01 ([RU 2019 4633](https://fedlex.data.admin.ch/eli/oc/2019/763)) |
 | [641.131](641.131%20Ordinanza%20concernente%20la%20soppressione%20della%20tassa%20di%20negoziazione%20sull%27emissione%20di%20prestiti%E2%80%A6.md) | Ordinanza del 15 marzo 1993 concernente la soppressione della tassa di negoziazione sull'emissione di prestiti in franchi svizzeri ai debitori esteri |  | 1993-04-01 | 1993-04-01 ([RU 1993 1493](https://fedlex.data.admin.ch/eli/oc/1993/1493_1493_1493)) |
