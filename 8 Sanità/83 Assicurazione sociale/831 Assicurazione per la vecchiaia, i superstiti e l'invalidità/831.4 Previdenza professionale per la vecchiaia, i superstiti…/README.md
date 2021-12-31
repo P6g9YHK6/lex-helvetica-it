@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -22,4 +22,3 @@
 | [831.435.1](831.435.1%20Ordinanza%20concernente%20la%20vigilanza%20nella%20previdenza%20professionale%20%28OPP%201%29.md) | Ordinanza del 22 giugno 2011 concernente la vigilanza nella previdenza professionale (OPP 1) | OPP 1 | 2012-01-01 | 2015-01-01 ([RU 2014 2317](https://fedlex.data.admin.ch/eli/oc/2014/393)) |
 | [831.441.1](831.441.1%20Ordinanza%20sulla%20previdenza%20professionale%20per%20la%20vecchiaia%2C%20i%20superstiti%20e%20l%27invalidit%C3%A0%20%28OPP%202%29.md) | Ordinanza del 18 aprile 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (OPP 2) | OPP 2 | 1985-01-01 | 2022-01-01 ([RU 2021 706](https://fedlex.data.admin.ch/eli/oc/2021/706)) |
 | [831.461.3](831.461.3%20Ordinanza%20sulla%20legittimazione%20alle%20deduzioni%20fiscali%20per%20i%20contributi%20a%20forme%20di%20previdenza%E2%80%A6%20%28OPP%203%29.md) | Ordinanza del 13 novembre 1985 sulla legittimazione alle deduzioni fiscali per i contributi a forme di previdenza riconosciute (OPP 3) | OPP 3 | 1987-01-01 | 2021-01-01 ([RU 2020 3755](https://fedlex.data.admin.ch/eli/oc/2020/681)) |
-| [831.471](831.471%20Ordinanza%20sull%27utilizzo%20della%20riserva%20dei%20contributi%20del%20datore%20di%20lavoro%20quale%20provvedimento%20nel%E2%80%A6.md) | Ordinanza dell' 11 novembre 2020 sull'utilizzo della riserva dei contributi del datore di lavoro quale provvedimento nel settore della previdenza professionale per far fronte all'epidemia di COVID-19 (Ordinanza COVID-19 previdenza professionale) |  | 2020-11-12 | 2020-11-12 ([RU 2020 4659](https://fedlex.data.admin.ch/eli/oc/2020/835)) |
