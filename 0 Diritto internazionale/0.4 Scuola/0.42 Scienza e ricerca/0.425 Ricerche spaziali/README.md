@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -16,6 +16,7 @@
 | [0.425.42](0.425.42%20Protocollo%20emendato%20a%20Parigi%20il%2024%20ottobre%201980%20concernente%20l%27esercizio%20di%20un%E2%80%A6%20%28con%20All.%20A%20e%20B%29.md) | Protocollo del 17 dicembre 1975 emendato a Parigi il 24 ottobre 1980 concernente l'esercizio di un satellite meteorologico preoperativo (con All. A e B) |  | 1982-03-16 | 1985-11-01 ([RU 1982 643](https://fedlex.data.admin.ch/eli/oc/1982/643_643_643)) |
 | [0.425.43](0.425.43%20Convenzione%20relativa%20alla%20creazione%20di%20un%27organizzazione%20europea%20per%20l%27esercizio%E2%80%A6%20%28con%20All.%29.md) | Convenzione del 24 maggio 1983 relativa alla creazione di un'organizzazione europea per l'esercizio di satelliti meteorologici (Eumetsat) (con All.) |  | 1986-06-19 | 2016-04-13 ([RU 1986 1371](https://fedlex.data.admin.ch/eli/oc/1986/1371_1371_1371)) |
 | [0.425.44](0.425.44%20Accordo%20che%20istituisce%20il%20Gruppo%20d%27interesse%20economico%20EUMETNET%20%28con%20all.%29.md) | Accordo del 9 aprile 2010 che istituisce il Gruppo d'interesse economico EUMETNET (con all.) |  | 2010-04-09 | 2018-11-21 ([RU 2023 170](https://fedlex.data.admin.ch/eli/oc/2023/170)) |
+| [0.425.511](0.425.511%20Accordo%20con%20l%E2%80%99Osservatorio%20Square%20Kilometre%20Array%20concernente%20l%E2%80%99adesione%20della%20Svizzera%E2%80%A6%20%282021%29.md) | Accordo del 17 dicembre 2021 tra la Svizzera e l’Osservatorio Square Kilometre Array concernente l’adesione della Svizzera all’Osservatorio Square Kilometre Array |  | 2022-01-19 | 2022-01-19 ([RU 2022 50](https://fedlex.data.admin.ch/eli/oc/2022/50)) |
 | [0.425.71](0.425.71%20Accordo%20tra%20taluni%20Stati%20membri%20del%20l%27Organizzazione%20europea%20di%20ricerche%20spaziali%E2%80%A6%20%28con%20All.%20A%20e%20B%29.md) | Accordo del 12 aprile 1973 tra taluni Stati membri del l'Organizzazione europea di ricerche spaziali e l'ente medesimo, concernente l'esecuzione d'un programma di satelliti telecomunicazionali (con All. A e B) |  | 1975-04-29 | 1980-10-15 ([RU 1975 2077](https://fedlex.data.admin.ch/eli/oc/1975/2078_2077_2077)) |
 | [0.425.81](0.425.81%20Accordo%20tra%20taluni%20Stati%20membri%20dell%27Organizzazione%20europea%20di%20ricerche%20spaziali%E2%80%A6%20%28con%20All.%20A%20e%20B%29.md) | Accordo del 15 febbraio 1973 tra taluni Stati membri dell'Organizzazione europea di ricerche spaziali e l'ente medesimo, concernente l'esecuzione del programma SPACELAB (con All. A e B) |  | 1975-04-29 | 1980-10-15 ([RU 1975 2095](https://fedlex.data.admin.ch/eli/oc/1975/2095_2095_2095)) |
 | [0.425.82](0.425.82%20Accordo%20tra%20il%20Governo%20statunitense%20e%20taluni%20Governi%20partecipi%20dell%27Organizzazione%20europea%E2%80%A6%20%281973%29.md) | Accordo del 14 agosto 1973 tra il Governo statunitense e taluni Governi partecipi dell'Organizzazione europea di ricerche spaziali, concernente un programma di cooperazione nello sviluppo, nell'acquisto e nell'impiego di un laboratorio spaziale connesso con il sistema di traghetto spaziale |  | 1975-04-29 | 1984-02-01 ([RU 1975 2111](https://fedlex.data.admin.ch/eli/oc/1975/2111_2111_2111)) |
