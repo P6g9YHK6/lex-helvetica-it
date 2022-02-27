@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.142.30](0.142.30%20Convenzione%20sullo%20statuto%20dei%20rifugiati%20%28con.%20All.%29.md) | Convenzione del 28 luglio 1951 sullo statuto dei rifugiati (con. All.) |  | 1955-04-21 | 2012-06-14 ([RU 1955 467](https://fedlex.data.admin.ch/eli/oc/1955/441_459_467)) |
-| [0.142.301](0.142.301%20Protocollo%20sullo%20statuto%20dei%20rifugiati%20%281967%29.md) | Protocollo del 31 gennaio 1967 sullo statuto dei rifugiati |  | 1968-05-20 | 2012-09-28 ([RU 1968 1147](https://fedlex.data.admin.ch/eli/oc/1968/1188_1232_1147)) |
+| [0.142.301](0.142.301%20Protocollo%20sullo%20statuto%20dei%20rifugiati%20%281967%29.md) | Protocollo del 31 gennaio 1967 sullo statuto dei rifugiati |  | 1968-05-20 | 2022-02-28 ([RU 2022 147](https://fedlex.data.admin.ch/eli/oc/2022/147)) |
 | [0.142.305](0.142.305%20Accordo%20europeo%20sul%20trasferimento%20della%20responsabilit%C3%A0%20relativa%20ai%20rifugiati%20%28con.%20All.%29.md) | Accordo europeo del 16 ottobre 1980 sul trasferimento della responsabilità relativa ai rifugiati (con. All.) |  | 1986-03-01 | 2017-01-27 ([RU 1986 463](https://fedlex.data.admin.ch/eli/oc/1986/463_463_463)) |
 | [0.142.311](0.142.311%20Accordo%20concernente%20i%20marinai%20rifugiati%20%281957%29.md) | Accordo del 23 novembre 1957 concernente i marinai rifugiati |  | 1963-03-12 | 2014-07-22 ([RU 1964 141](https://fedlex.data.admin.ch/eli/oc/1964/145_141_141)) |
 | [0.142.311.1](0.142.311.1%20Protocollo%20concernente%20i%20marinari%20rifugiati%20%281973%29.md) | Protocollo del 12 giugno 1973 concernente i marinari rifugiati |  | 1975-03-30 | 2014-07-22 ([RU 2014 2401](https://fedlex.data.admin.ch/eli/oc/2014/418)) |
