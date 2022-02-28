@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 254](https://img.shields.io/badge/Atti-254-A3261F)
+![Atti: 255](https://img.shields.io/badge/Atti-255-A3261F)
 
 ## Atti
 
@@ -258,6 +258,7 @@
 | [412.106.12](412.106.12%20Ordinanza%20del%20Consiglio%20della%20SUFFP%20sulle%20offerte%20di%20formazione%E2%80%A6%20%28Ordinanza%20sugli%20studi%20SUFFP%29.md) | Ordinanza del Consiglio della SUFFP del 22 giugno 2010 sulle offerte di formazione e i titoli della SUFFP e sull’ammissione alle offerte di formazione (Ordinanza sugli studi SUFFP) |  | 2010-08-01 | 2022-03-01 ([RU 2022 82](https://fedlex.data.admin.ch/eli/oc/2022/82)) |
 | [412.106.141](412.106.141%20Ordinanza%20del%20Consiglio%20della%20SUFFP%20concernente%20il%20personale%E2%80%A6%20%28Ordinanza%20sul%20personale%20della%20SUFFP%29.md) | Ordinanza del Consiglio della SUFFP del 29 aprile 2021 concernente il personale della Scuola universitaria federale per la formazione professionale (Ordinanza sul personale della SUFFP) |  | 2022-01-01 | 2022-01-01 ([RU 2021 561](https://fedlex.data.admin.ch/eli/oc/2021/561)) |
 | [412.106.16](412.106.16%20Ordinanza%20del%20Consiglio%20della%20SUFFP%20concernente%20gli%20emolumenti%E2%80%A6%20%28Ordinanza%20degli%20emolumenti%20SUFFP%29.md) | Ordinanza del Consiglio della SUFFP del 17 febbraio 2011 concernente gli emolumenti della Scuola universitaria federale per la formazione professionale (Ordinanza degli emolumenti SUFFP) |  | 2011-08-01 | 2021-08-01 ([RU 2021 406](https://fedlex.data.admin.ch/eli/oc/2021/406)) |
+| [412.106.81](412.106.81%20Ordinanza%20del%20Consiglio%20della%20SUFFP%20sulle%20infrazioni%20e%20sui%E2%80%A6%20%28Ordinanza%20disciplinare%20della%20SUFFP%29.md) | Ordinanza del Consiglio della SUFFP del 18 novembre 2021 sulle infrazioni e sui provvedimenti disciplinari alla SUFFP (Ordinanza disciplinare della SUFFP) |  | 2022-03-01 | 2022-03-01 ([RU 2022 83](https://fedlex.data.admin.ch/eli/oc/2022/83)) |
 | [412.108.1](412.108.1%20Ordinanza%20concernente%20i%20sistemi%20d%27informazione%20nella%20formazione%20professionale%20e%20nel%20settore%E2%80%A6%20%28O-SIFPU%29.md) | Ordinanza del 15 settembre 2017 concernente i sistemi d'informazione nella formazione professionale e nel settore universitario (O-SIFPU) | O-SIFPU | 2018-01-01 | 2021-04-01 ([RU 2021 132](https://fedlex.data.admin.ch/eli/oc/2021/132)) |
 | [412.109.3](412.109.3%20Ordinanza%20sugli%20emolumenti%20riguardanti%20il%20campo%20d%27attivit%C3%A0%20della%20Segreteria%20di%20Stato%E2%80%A6.md) | Ordinanza del 16 giugno 2006 sugli emolumenti riguardanti il campo d'attività della Segreteria di Stato per la formazione, la ricerca e l'innovazione (Ordinanza sugli emolumenti SEFRI, OEm-SEFRI) | OEm-SEFRI | 2006-08-01 | 2017-01-01 ([RU 2016 4569](https://fedlex.data.admin.ch/eli/oc/2016/741)) |
 | [412.11](412.11%20Legge%20federale%20sul%20sostegno%20alle%20associazioni%20mantello%20della%20formazione%20continua%20%282012-195%29.md) | Legge federale del 16 marzo 2012 sul sostegno alle associazioni mantello della formazione continua |  | 2012-03-17 | 2012-03-17 ([RU 2012 1469](https://fedlex.data.admin.ch/eli/oc/2012/195)) |
