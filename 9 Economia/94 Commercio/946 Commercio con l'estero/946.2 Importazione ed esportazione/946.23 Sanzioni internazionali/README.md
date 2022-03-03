@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Atti
 
@@ -27,7 +27,6 @@
 | [946.231.169.4](946.231.169.4%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Somalia.md) | Ordinanza del 13 maggio 2009 che istituisce provvedimenti nei confronti della Somalia |  | 2009-05-25 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [946.231.169.9](946.231.169.9%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20del%20Sudan%20del%20Sud.md) | Ordinanza del 12 agosto 2015 che istituisce provvedimenti nei confronti della Repubblica del Sudan del Sud |  | 2015-08-12 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [946.231.172.7](946.231.172.7%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Siria.md) | Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria |  | 2012-06-09 | 2022-01-14 ([RU 2022 7](https://fedlex.data.admin.ch/eli/oc/2022/7)) |
-| [946.231.176.72](946.231.176.72%20Ordinanza%20che%20istituisce%20provvedimenti%20in%20relazione%20alla%20situazione%20in%20Ucraina%20%282014-486%29.md) | Ordinanza del 27 agosto 2014 che istituisce provvedimenti in relazione alla situazione in Ucraina |  | 2014-08-27 | - |
 | [946.231.176.72](946.231.176.72%20Ordinanza%20che%20istituisce%20provvedimenti%20in%20relazione%20alla%20situazione%20in%20Ucraina.md) | Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina |  | 2022-03-04 | 2022-03-04 ([RU 2022 151](https://fedlex.data.admin.ch/eli/oc/2022/151)) |
 | [946.231.178.5](946.231.178.5%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20del%20Venezuela.md) | Ordinanza del 28 marzo 2018 che istituisce provvedimenti nei confronti del Venezuela |  | 2018-03-28 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [946.231.179.8](946.231.179.8%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20dello%20Yemen.md) | Ordinanza del 5 dicembre 2014 che istituisce provvedimenti nei confronti dello Yemen |  | 2014-12-05 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
