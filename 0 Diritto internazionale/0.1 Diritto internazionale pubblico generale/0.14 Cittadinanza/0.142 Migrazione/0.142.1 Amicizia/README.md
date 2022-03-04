@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 245](https://img.shields.io/badge/Atti-245-A3261F)
+![Atti: 246](https://img.shields.io/badge/Atti-246-A3261F)
 
 ## Settori
 
@@ -142,6 +142,7 @@
 | [0.142.114.232](0.142.114.232%20Accordo%20con%20il%20Governo%20dell%27India%20sulla%20soppressione%20reciproca%20dell%27obbligo%20del%20visto%E2%80%A6%20%282016%29.md) | Accordo del 6 ottobre 2016 tra il Consiglio federale svizzero e il Governo dell'India sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico |  | 2016-12-07 | 2016-12-07 ([RU 2016 4185](https://fedlex.data.admin.ch/eli/oc/2016/700)) |
 | [0.142.114.239](0.142.114.239%20Accordo%20tecnico%20tra%20il%20Dipartimento%20federale%20di%20giustizia%20e%20polizia%20della%20Svizzera%E2%80%A6%20%28con%20all%29.md) | Accordo tecnico del 6 ottobre 2016 tra il Dipartimento federale di giustizia e polizia della Svizzera e il Ministero degli Affari esteri dell'India concernente l'identificazione e il ritorno di cittadini indiani e svizzeri (con all) |  | 2016-10-06 | 2016-10-06 ([RU 2016 4093](https://fedlex.data.admin.ch/eli/oc/2016/678)) |
 | [0.142.114.272](0.142.114.272%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Indonesia%20sulla%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%282010%29.md) | Accordo del 7 luglio 2010 tra il Consiglio federale svizzero e il Governo della Repubblica di Indonesia sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico o di servizio |  | 2011-04-22 | 2011-04-22 ([RU 2011 1329](https://fedlex.data.admin.ch/eli/oc/2011/204)) |
+| [0.142.114.277](0.142.114.277%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Indonesia%20relativo%20allo%20scambio%20di%20giovani%E2%80%A6%20%282021%29.md) | Accordo del 30 novembre 2021 tra il Consiglio federale svizzero e il Governo della Repubblica di Indonesia relativo allo scambio di giovani professionisti |  | 2022-03-05 | 2022-03-05 ([RU 2022 94](https://fedlex.data.admin.ch/eli/oc/2022/94)) |
 | [0.142.114.361](0.142.114.361%20Trattato%20di%20amicizia%20con%20l%27Impero%20di%20Persia%20%28Iran%29%20%28con%20Protocollo%20finale%29.md) | Trattato di amicizia del 25 aprile 1934 tra la Confederazione Svizzera e l'Impero di Persia (Iran) (con Protocollo finale) |  | 1935-06-01 | 1935-06-01 ([RU 51 506](https://fedlex.data.admin.ch/eli/oc/51/410_422_506)) |
 | [0.142.114.362](0.142.114.362%20Convenzione%20di%20domicilio%20con%20l%27Impero%20di%20Persia%20%28Iran%29%20%28con%20All.%29.md) | Convenzione di domicilio del 25 aprile 1934 tra la Confederazione Svizzera e l'Impero di Persia (Iran) (con All.) |  | 1935-07-02 | 1935-07-02 ([RU 51 511](https://fedlex.data.admin.ch/eli/oc/51/415_427_511)) |
 | [0.142.114.417](0.142.114.417%20Accordo%20con%20l%27Irlanda%20sullo%20scambio%20di%20stagisti%20%281949%29.md) | Accordo del 14 marzo 1949 tra la Svizzera e l'Irlanda sullo scambio di stagisti |  | 1949-03-14 | 1949-03-14 ([RU 1985 1242](https://fedlex.data.admin.ch/eli/oc/1985/1242_1242_1242)) |
