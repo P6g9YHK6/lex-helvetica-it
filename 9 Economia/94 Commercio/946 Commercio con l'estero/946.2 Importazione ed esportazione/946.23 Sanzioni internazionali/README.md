@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Atti
 
@@ -12,7 +12,6 @@
 | [946.231.10](946.231.10%20Ordinanza%20concernente%20le%20misure%20contro%20determinate%20persone%20in%20relazione%20all%27attentato%20a%20Rafik%20Hariri.md) | Ordinanza del 21 dicembre 2005 concernente le misure contro determinate persone in relazione all'attentato a Rafik Hariri |  | 2006-01-10 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [946.231.11](946.231.11%20Ordinanza%20sul%20commercio%20internazionale%20di%20diamanti%20grezzi%20%28Ordinanza%20sui%20diamanti%29.md) | Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti) |  | 2003-01-01 | 2022-01-19 ([RU 2022 18](https://fedlex.data.admin.ch/eli/oc/2022/18)) |
 | [946.231.116.9](946.231.116.9%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Bielorussia.md) | Ordinanza del 16 marzo 2022 che istituisce provvedimenti nei confronti della Bielorussia |  | 2022-03-16 | 2022-03-16 ([RU 2022 172](https://fedlex.data.admin.ch/eli/oc/2022/172)) |
-| [946.231.116.9](946.231.116.9%20Ordinanza%20dell%E2%80%9911%20agosto%202021%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Bielorussia%20%282018%29.md) | Ordinanza dell’11 agosto 2021 che istituisce provvedimenti nei confronti della Bielorussia |  | 2021-08-11 | - |
 | [946.231.12](946.231.12%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20democratica%20del%20Congo.md) | Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo |  | 2005-06-23 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [946.231.121.8](946.231.121.8%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20del%20Burundi.md) | Ordinanza del 4 dicembre 2015 che istituisce provvedimenti nei confronti del Burundi |  | 2015-12-04 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [946.231.123.6](946.231.123.6%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20Centrafricana.md) | Ordinanza del 14 marzo 2014 che istituisce provvedimenti nei confronti della Repubblica Centrafricana |  | 2014-03-15 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
