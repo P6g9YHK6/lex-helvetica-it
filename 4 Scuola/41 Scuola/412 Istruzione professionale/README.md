@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 234](https://img.shields.io/badge/Atti-234-A3261F)
+![Atti: 233](https://img.shields.io/badge/Atti-233-A3261F)
 
 ## Atti
 
@@ -230,7 +230,6 @@
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale%20federale%20%28Ordinanza%20sulla%20maturit%C3%A0%20professionale%2C%20OMPr%29.md) | Ordinanza del 24 giugno 2009 sulla maturità professionale federale (Ordinanza sulla maturità professionale, OMPr) | OMPr | 2009-08-01 | 2016-08-23 ([RU 2016 2965](https://fedlex.data.admin.ch/eli/oc/2016/497)) |
 | [412.103.11](412.103.11%20Ordinanza%20della%20SEFRI%20sull%27esame%20federale%20di%20maturit%C3%A0%20professionale%20%28OEFMP%29.md) | Ordinanza della SEFRI del 16 novembre 2016 sull'esame federale di maturità professionale | OEFMP | 2017-01-01 | 2017-01-01 ([RU 2016 4529](https://fedlex.data.admin.ch/eli/oc/2016/739)) |
 | [412.103.12](412.103.12%20Ordinanza%20della%20SEFRI%20sull%E2%80%99esame%20federale%20di%20maturit%C3%A0%20professionale%202022%20in%20relazione%20all%E2%80%99epidemia%E2%80%A6.md) | Ordinanza della SEFRI del 18 marzo 2022 sull’esame federale di maturità professionale 2022 in relazione all’epidemia di COVID-19 (Ordinanza COVID-19 esame federale di maturità professionale 2022) |  | 2022-04-01 | 2022-04-01 ([RU 2022 192](https://fedlex.data.admin.ch/eli/oc/2022/192)) |
-| [412.103.12](412.103.12%20Ordinanza%20sull%E2%80%99esame%20federale%20di%20maturit%C3%A0%20professionale%202021%20in%20relazione%20all%E2%80%99epidemia%20di%20COVID-19%E2%80%A6.md) | Ordinanza del 12 marzo 2021 sull’esame federale di maturità professionale 2021 in relazione all’epidemia di COVID-19 (Ordinanza COVID-19 esame federale di maturità professionale 2021) |  | 2021-04-01 | 2021-04-01 ([RU 2021 173](https://fedlex.data.admin.ch/eli/oc/2021/173)) |
 | [412.103.2](412.103.2%20Ordinanza%20sugli%20esami%20cantonali%202022%20di%20maturit%C3%A0%20professionale%20federale%20e%20sulla%20promozione%E2%80%A6.md) | Ordinanza del 18 marzo 2022 sugli esami cantonali 2022 di maturità professionale federale e sulla promozione in relazione all’epidemia di COVID-19 (Ordinanza COVID-19 esami cantonali di maturità professionale 2022) |  | 2022-04-01 | 2022-04-01 ([RU 2022 193](https://fedlex.data.admin.ch/eli/oc/2022/193)) |
 | [412.105.1](412.105.1%20Ordinanza%20relativa%20al%20Quadro%20nazionale%20delle%20qualifiche%20per%20i%20titoli%20della%20formazione%E2%80%A6%20%28O%20QNQ%20FP%29.md) | Ordinanza del 27 agosto 2014 relativa al Quadro nazionale delle qualifiche per i titoli della formazione professionale (O QNQ FP) | O QNQ FP | 2014-10-01 | 2014-10-01 ([RU 2014 2819](https://fedlex.data.admin.ch/eli/oc/2014/488)) |
 | [412.105.12](412.105.12%20Ordinanza%20della%20SEFRI%20relativa%20all%27elenco%20dei%20titoli%20della%20formazione%20professionale%20classificati%20nel%E2%80%A6.md) | Ordinanza della SEFRI dell' 11 maggio 2015 relativa all'elenco dei titoli della formazione professionale classificati nel Quadro nazionale delle qualifiche per i titoli della formazione professionale |  | 2015-06-01 | 2022-02-01 ([RU 2021 869](https://fedlex.data.admin.ch/eli/oc/2021/869)) |
