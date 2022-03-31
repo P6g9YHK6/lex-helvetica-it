@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -16,3 +16,4 @@
 | [413.16](413.16%20Ordinanza%20sugli%20esami%20cantonali%20di%20maturit%C3%A0%20liceale%202021%20in%20relazione%20all%E2%80%99epidemia%20di%20COVID-19%E2%80%A6.md) | Ordinanza del 12 marzo 2021 sugli esami cantonali di maturità liceale 2021 in relazione all’epidemia di COVID-19 (Ordinanza COVID-19 esami di maturità liceale 2021) |  | 2021-04-01 | 2021-04-01 ([RU 2021 159](https://fedlex.data.admin.ch/eli/oc/2021/159)) |
 | [413.16](413.16%20Ordinanza%20sugli%20esami%20cantonali%20di%20maturit%C3%A0%20liceale%202022%20in%20relazione%20all%E2%80%99epidemia%20di%20COVID-19%E2%80%A6.md) | Ordinanza del 18 marzo 2022 sugli esami cantonali di maturità liceale 2022 in relazione all’epidemia di COVID-19 (Ordinanza COVID-19 esami di maturità liceale 2022) |  | 2022-04-01 | 2022-04-01 ([RU 2022 195](https://fedlex.data.admin.ch/eli/oc/2022/195)) |
 | [413.17](413.17%20Ordinanza%20sull%E2%80%99esame%20svizzero%20di%20maturit%C3%A0%202021%20in%20relazione%20all%E2%80%99epidemia%20di%20COVID-19%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 12 marzo 2021 sull’esame svizzero di maturità 2021 in relazione all’epidemia di COVID-19 (Ordinanza COVID-19 esame svizzero di maturità 2021) |  | 2021-04-01 | 2021-04-01 ([RU 2021 160](https://fedlex.data.admin.ch/eli/oc/2021/160)) |
+| [413.17](413.17%20Ordinanza%20sull%E2%80%99esame%20svizzero%20di%20maturit%C3%A0%202022%20in%20relazione%20all%E2%80%99epidemia%20di%20COVID-19%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 18 marzo 2022 sull’esame svizzero di maturità 2022 in relazione all’epidemia di COVID-19 (Ordinanza COVID-19 esame svizzero di maturità 2022) |  | 2022-04-01 | 2022-04-01 ([RU 2022 196](https://fedlex.data.admin.ch/eli/oc/2022/196)) |
