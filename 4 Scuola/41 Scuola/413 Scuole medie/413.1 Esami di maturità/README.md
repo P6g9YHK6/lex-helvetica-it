@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -12,5 +12,6 @@
 | [413.12](413.12%20Ordinanza%20sull%27esame%20svizzero%20di%20maturit%C3%A0.md) | Ordinanza del 7 dicembre 1998 sull'esame svizzero di maturità |  | 2003-01-01 | 2013-01-01 ([RU 2011 6125](https://fedlex.data.admin.ch/eli/oc/2011/853)) |
 | [413.14](413.14%20Ordinanza%20concernente%20l%27esame%20complementare%20per%20l%27ammissione%20dei%20titolari%20di%20un%20attestato%E2%80%A6.md) | Ordinanza del 2 febbraio 2011 concernente l'esame complementare per l'ammissione dei titolari di un attestato di maturità professionale federale o di un attestato di maturità specializzata riconosciuto a livello nazionale alle università cantonali e ai politecnici federali |  | 2012-04-01 | 2017-01-01 ([RU 2016 4153](https://fedlex.data.admin.ch/eli/oc/2016/689)) |
 | [413.141](413.141%20Ordinanza%20concernente%20l%E2%80%99esame%20complementare%202021%20per%20l%E2%80%99ammissione%20dei%20titolari%20di%20un%20attestato%E2%80%A6.md) | Ordinanza del 12 marzo 2021 concernente l’esame complementare 2021 per l’ammissione dei titolari di un attestato di maturità professionale federale o di un attestato di maturità specializzata riconosciuto a livello nazionale alle università cantonali e ai politecnici federali in relazione all’epidemia di COVID-19 (Ordinanza COVID-19 esame complementare passerella 2021) |  | 2021-04-01 | 2021-04-01 ([RU 2021 163](https://fedlex.data.admin.ch/eli/oc/2021/163)) |
+| [413.141](413.141%20Ordinanza%20concernente%20l%E2%80%99esame%20complementare%202022%20per%20l%E2%80%99ammissione%20dei%20titolari%20di%20un%20attestato%E2%80%A6.md) | Ordinanza del 18 marzo 2022 concernente l’esame complementare 2022 per l’ammissione dei titolari di un attestato di maturità professionale federale o di un attestato di maturità specializzata riconosciuto a livello nazionale alle università cantonali e ai politecnici federali in relazione all’epidemia di COVID-19 (Ordinanza COVID-19 esame complementare passerella 2022) |  | 2022-04-01 | 2022-04-01 ([RU 2022 194](https://fedlex.data.admin.ch/eli/oc/2022/194)) |
 | [413.16](413.16%20Ordinanza%20sugli%20esami%20cantonali%20di%20maturit%C3%A0%20liceale%202021%20in%20relazione%20all%E2%80%99epidemia%20di%20COVID-19%E2%80%A6.md) | Ordinanza del 12 marzo 2021 sugli esami cantonali di maturità liceale 2021 in relazione all’epidemia di COVID-19 (Ordinanza COVID-19 esami di maturità liceale 2021) |  | 2021-04-01 | 2021-04-01 ([RU 2021 159](https://fedlex.data.admin.ch/eli/oc/2021/159)) |
 | [413.17](413.17%20Ordinanza%20sull%E2%80%99esame%20svizzero%20di%20maturit%C3%A0%202021%20in%20relazione%20all%E2%80%99epidemia%20di%20COVID-19%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 12 marzo 2021 sull’esame svizzero di maturità 2021 in relazione all’epidemia di COVID-19 (Ordinanza COVID-19 esame svizzero di maturità 2021) |  | 2021-04-01 | 2021-04-01 ([RU 2021 160](https://fedlex.data.admin.ch/eli/oc/2021/160)) |
