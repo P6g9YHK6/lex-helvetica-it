@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Atti
 
@@ -32,3 +32,4 @@
 | [122.2](122.2%20Ordinanza%20che%20vieta%20il%20gruppo%20%C2%ABStato%20islamico%C2%BB%20e%20le%20organizzazioni%20associate.md) | Ordinanza dell' 8 ottobre 2014 che vieta il gruppo «Stato islamico» e le organizzazioni associate |  | 2014-10-09 | 2014-10-09 ([RU 2014 3255](https://fedlex.data.admin.ch/eli/oc/2014/555)) |
 | [124](124%20Ordinanza%20sull%27impiego%20da%20parte%20di%20autorit%C3%A0%20federali%20di%20imprese%20di%20sicurezza%20private%E2%80%A6.md) | Ordinanza del 24 giugno 2015 sull'impiego da parte di autorità federali di imprese di sicurezza private per l'esecuzione di compiti di protezione (Ordinanza sull'impiego di imprese di sicurezza, OIIS) | OIIS | 2015-09-01 | 2015-10-20 ([RU 2015 3975](https://fedlex.data.admin.ch/eli/oc/2015/668)) |
 | [125](125%20Ordinanza%20concernente%20il%20porto%20di%20uniformi%20straniere%20in%20Svizzera%20e%20dell%27uniforme%20militare%20svizzera%E2%80%A6.md) | Ordinanza del 4 novembre 1970 concernente il porto di uniformi straniere in Svizzera e dell'uniforme militare svizzera all'estero |  | 1971-01-01 | 2001-10-01 ([RU 2001 2323](https://fedlex.data.admin.ch/eli/oc/2001/338)) |
+| [128](128%20Legge%20federale%20sulla%20sicurezza%20delle%20informazioni%20%28LSIn%29.md) | Legge federale del 18 dicembre 2020 sulla sicurezza delle informazioni (LSIn) | LSIn | 2022-05-01 | 2022-05-01 ([RU 2022 232](https://fedlex.data.admin.ch/eli/oc/2022/232)) |
