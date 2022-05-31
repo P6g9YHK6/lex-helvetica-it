@@ -3,8 +3,8 @@ sr: "364"
 title: "Legge federale del 20 marzo 2008 sulla coercizione di polizia e le misure di polizia negli ambiti di competenza della Confederazione (Legge sulla coercizione, LCoe)"
 short: "LCoe"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20180101/it"
-version_date: "2018-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20220601/it"
+version_date: "2022-06-01"
 type: "Legge federale"
 adopted: "2008-03-20"
 in_force_since: "2009-01-01"
@@ -15,11 +15,11 @@ source_format: "xml"
 
 (Legge sulla coercizione, LCoe)
 
-del 20 marzo 2008 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
+del 20 marzo 2008 (Stato 1° giugno 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 57 capoverso 2, 121 e 123 capoverso 1 della Costituzione federale[^preamble-1];<br>visto il messaggio del Consiglio federale del 18 gennaio 2006[^preamble-2],
+visti gli articoli 57 capoverso 2, 121 e 123 capoverso 1 della Costituzione federale[^preamble-1]; <br>visto il messaggio del Consiglio federale del 18 gennaio 2006[^preamble-2],
 
 decreta:
 
@@ -70,9 +70,13 @@ Per coercizione di polizia s’intende l’uso nei confronti di persone:
 Per misure di polizia s’intendono:
 
 - a. il fermo di breve durata di persone;
+- a<sup>bis</sup>.[^art_6-1] l’allontanamento e la tenuta a distanza di persone;
 - b. la perquisizione di persone e dei loro effetti personali;
-- c. la perquisizione di locali e veicoli;
+- c.[^art_6-2] la perquisizione di locali, oggetti e veicoli;
 - d. il sequestro di oggetti.
+
+[^art_6-1]: Introdotta dal n. I 10 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 ([RU **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [FF **2019** 3935](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
+[^art_6-2]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 ([RU **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [FF **2019** 3935](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
 
 ### Art. 7 Autorità abilitate a far ricorso alla coercizione di polizia e alle misure di polizia <a id="art-7"></a>
 
@@ -176,6 +180,12 @@ Il Consiglio federale consulta i Cantoni prima di emanare:
 
 <sup>2</sup> Il fermo può durare solo fintanto che le circostanze lo esigono, ma al massimo 24 ore.
 
+### Art. 19*a*[^art_19a-1] Allontanamento e tenuta a distanza <a id="art-19a"></a>
+
+Le persone possono essere temporaneamente allontanate o tenute a distanza da un luogo se ciò è necessario per l’esecuzione di una misura di polizia.
+
+[^art_19a-1]: Introdotto dal n. I 10 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 ([RU **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [FF **2019** 3935](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
+
 ### Art. 20 Perquisizione e tastamento di persone, visita delle zone intime <a id="art-20"></a>
 
 <sup>1</sup> Una perquisizione che implica un contatto fisico può essere effettuata soltanto da persone del medesimo sesso della persona perquisita.
@@ -185,6 +195,16 @@ Il Consiglio federale consulta i Cantoni prima di emanare:
 <sup>3</sup> I capoversi 1 e 2 non si applicano al tastamento di persone sospettate di portare seco armi od oggetti pericolosi.
 
 <sup>4</sup> La visita delle zone intime personali può essere effettuata soltanto da un medico.
+
+### Art. 20*a*[^art_20a-1] Perquisizione di locali, oggetti e veicoli <a id="art-20a"></a>
+
+<sup>1</sup> I locali, gli oggetti e i veicoli possono essere perquisiti se sono utilizzati da una persona che adempie i presupposti per una perquisizione.
+
+<sup>2</sup> Per quanto possibile, la perquisizione è eseguita in presenza del possessore della cosa.
+
+<sup>3</sup> Se è eseguita in assenza di tale persona, la perquisizione è documentata.
+
+[^art_20a-1]: Introdotto dal n. I 10 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 ([RU **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [FF **2019** 3935](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
 
 ### Art. 21 Sequestro di oggetti <a id="art-21"></a>
 
@@ -245,7 +265,7 @@ Una persona tenuta in stato di fermo o trasportata dev’essere sorvegliata da u
 
 <sup>2</sup> Durante il volo, le persone rinviate e la scorta soggiacciono all’autorità del comandante dell’aeromobile.
 
-## Sezione 7: Formazione e formazione continua**[^sezione_7_formazione_e_formazione_contin-1]**
+## Sezione 7: Formazione e formazione continua[^sezione_7_formazione_e_formazione_contin-1]
 
 [^sezione_7_formazione_e_formazione_contin-1]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 ([RU **2016** 689](https://fedlex.data.admin.ch/eli/oc/2016/132); [FF **2013** 3085](https://fedlex.data.admin.ch/eli/fga/2013/823)).
 
