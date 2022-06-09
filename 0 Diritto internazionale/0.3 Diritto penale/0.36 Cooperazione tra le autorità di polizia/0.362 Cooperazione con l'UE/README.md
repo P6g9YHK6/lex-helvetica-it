@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 87](https://img.shields.io/badge/Atti-87-A3261F)
+![Atti: 88](https://img.shields.io/badge/Atti-88-A3261F)
 
 ## Atti
 
@@ -95,3 +95,4 @@
 | [0.362.381.004](0.362.381.004%20Scambio%20di%20note%20con%20l%E2%80%99Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%E2%80%99acquis%20di%20Schengen%29.md) | Scambio di note del 24 agosto 2021 tra la Svizzera e l’Unione europea concernente il recepimento del regolamento di esecuzione (UE) 2021/1224 relativo alle norme dettagliate concernenti le condizioni per il funzionamento del servizio web e alle norme per la protezione dei dati e la sicurezza applicabili al servizio web, nonché alle misure per lo sviluppo e la realizzazione tecnica del servizio web di cui al regolamento (UE) 2017/2226, e che abroga la decisione di esecuzione C(2019)1230 (Sviluppo dell’acquis di Schengen) |  | 2021-08-24 | 2021-08-24 ([RU 2021 518](https://fedlex.data.admin.ch/eli/oc/2021/518)) |
 | [0.362.381.005](0.362.381.005%20Scambio%20di%20note%20con%20l%E2%80%99Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%E2%80%99acquis%20di%20Schengen%29.md) | Scambio di note del 13 dicembre 2019 tra la Svizzera e l’Unione europea concernente il recepimento del regolamento (UE) 2019/1896 relativo alla guardia di frontiera e costiera europea e che abroga i regolamenti (UE) n. 1052/2013 e (UE) 2016/1624 (Sviluppo dell’acquis di Schengen) |  | 2022-05-25 | 2022-05-25 ([RU 2022 462](https://fedlex.data.admin.ch/eli/oc/2022/462)) |
 | [0.362.381.006](0.362.381.006%20Scambio%20di%20note%20con%20l%E2%80%99Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%E2%80%99acquis%20di%20Schengen%29.md) | Scambio di note del 19 maggio 2022 tra la Svizzera e l’Unione europea concernente il recepimento del regolamento (UE) 2022/585 che modifica il regolamento (UE) n. 514/2014 (Sviluppo dell’acquis di Schengen) |  | 2022-05-19 | 2022-05-19 ([RU 2022 375](https://fedlex.data.admin.ch/eli/oc/2022/375)) |
+| [0.362.381.007](0.362.381.007%20Scambio%20di%20note%20con%20l%E2%80%99Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%E2%80%99acquis%20di%20Schengen%29.md) | Scambio di note del 10 giugno 2022 tra la Svizzera e l’Unione europea concernente il recepimento del regolamento di esecuzione (UE) 2022/693 sulla sospensione temporanea dell’esenzione dall’obbligo del visto per i cittadini di Vanuatu (Sviluppo dell’acquis di Schengen) |  | 2022-06-10 | 2022-06-10 ([RU 2022 376](https://fedlex.data.admin.ch/eli/oc/2022/376)) |
