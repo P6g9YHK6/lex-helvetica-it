@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 35](https://img.shields.io/badge/Atti-35-A3261F)
+![Atti: 36](https://img.shields.io/badge/Atti-36-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.211.112.112](0.211.112.112%20Convenzione%20relativa%20al%20rilascio%20di%20estratti%20plurilingue%20di%20atti%20di%20stato%20civile%20%281976%29.md) | Convenzione dell'8 settembre 1976 relativa al rilascio di estratti plurilingue di atti di stato civile |  | 1990-04-18 | 2016-02-23 ([RU 2016 729](https://fedlex.data.admin.ch/eli/oc/2016/137)) |
+| [0.211.112.113](0.211.112.113%20Convenzione%20relativa%20al%20rilascio%20di%20estratti%20e%20certificati%20plurilingue%E2%80%A6%20%28Convenzione%20n.%2034%20CIEC%29.md) | Convenzione del 14 marzo 2014 relativa al rilascio di estratti e certificati plurilingue e codificati di atti di stato civile (Convenzione n. 34 CIEC) |  | 2022-07-01 | 2022-07-01 ([RU 2022 354](https://fedlex.data.admin.ch/eli/oc/2022/354)) |
 | [0.211.112.12](0.211.112.12%20Convenzione%20concernente%20il%20rilascio%20gratuito%20e%20la%20dispensa%20di%20legalizzazione%20degli%20atti%E2%80%A6%20%28con%20All.%29.md) | Convenzione del 26 settembre 1957 concernente il rilascio gratuito e la dispensa di legalizzazione degli atti di stato civile (con All.) |  | 1960-12-01 | 2013-04-04 ([RU 2013 1073](https://fedlex.data.admin.ch/eli/oc/2013/236)) |
 | [0.211.112.13](0.211.112.13%20Convenzione%20che%20estende%20la%20competenza%20delle%20autorit%C3%A0%20qualificate%20a%20ricevere%20i%20riconoscimenti%E2%80%A6%20%281961%29.md) | Convenzione del 14 settembre 1961 che estende la competenza delle autorità qualificate a ricevere i riconoscimenti di figli naturali |  | 1964-05-29 | 1990-04-01 ([RU 1990 603](https://fedlex.data.admin.ch/eli/oc/1990/603_603_603)) |
 | [0.211.112.14](0.211.112.14%20Convenzione%20concernente%20le%20decisioni%20di%20rettificazione%20degli%20atti%20dello%20stato%20civile%20%28con%20All.%29.md) | Convenzione del 10 settembre 1964 concernente le decisioni di rettificazione degli atti dello stato civile (con All.) |  | 1966-04-06 | 2013-04-05 ([RU 2013 1075](https://fedlex.data.admin.ch/eli/oc/2013/237)) |
