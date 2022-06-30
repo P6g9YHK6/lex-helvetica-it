@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [850.100](850.100%20Legge%20sulle%20valutazioni%20immobiliari%20ufficiali%20%28LVI%29.md) | Legge sulle valutazioni immobiliari ufficiali | LVI | 2004-01-01 | 2018-01-01 ([GR 2017-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3358/pdf_file)) |
-| [850.110](850.110%20Ordinanza%20sulle%20valutazioni%20immobiliari%20ufficiali%20%28OVI%29.md) | Ordinanza sulle valutazioni immobiliari ufficiali | OVI | 2004-07-01 | 2021-01-01 ([GR 2020-052](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36719/pdf_file)) |
+| [850.110](850.110%20Ordinanza%20sulle%20valutazioni%20immobiliari%20ufficiali%20%28OVI%29.md) | Ordinanza sulle valutazioni immobiliari ufficiali | OVI | 2004-07-01 | 2022-07-01 ([GR 2022-022](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37022/pdf_file)) |
