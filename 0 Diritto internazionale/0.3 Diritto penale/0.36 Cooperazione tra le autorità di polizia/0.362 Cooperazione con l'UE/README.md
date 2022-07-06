@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 88](https://img.shields.io/badge/Atti-88-A3261F)
+![Atti: 89](https://img.shields.io/badge/Atti-89-A3261F)
 
 ## Atti
 
@@ -96,3 +96,4 @@
 | [0.362.381.005](0.362.381.005%20Scambio%20di%20note%20con%20l%E2%80%99Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%E2%80%99acquis%20di%20Schengen%29.md) | Scambio di note del 13 dicembre 2019 tra la Svizzera e l’Unione europea concernente il recepimento del regolamento (UE) 2019/1896 relativo alla guardia di frontiera e costiera europea e che abroga i regolamenti (UE) n. 1052/2013 e (UE) 2016/1624 (Sviluppo dell’acquis di Schengen) |  | 2022-05-25 | 2022-05-25 ([RU 2022 462](https://fedlex.data.admin.ch/eli/oc/2022/462)) |
 | [0.362.381.006](0.362.381.006%20Scambio%20di%20note%20con%20l%E2%80%99Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%E2%80%99acquis%20di%20Schengen%29.md) | Scambio di note del 19 maggio 2022 tra la Svizzera e l’Unione europea concernente il recepimento del regolamento (UE) 2022/585 che modifica il regolamento (UE) n. 514/2014 (Sviluppo dell’acquis di Schengen) |  | 2022-05-19 | 2022-05-19 ([RU 2022 375](https://fedlex.data.admin.ch/eli/oc/2022/375)) |
 | [0.362.381.007](0.362.381.007%20Scambio%20di%20note%20con%20l%E2%80%99Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%E2%80%99acquis%20di%20Schengen%29.md) | Scambio di note del 10 giugno 2022 tra la Svizzera e l’Unione europea concernente il recepimento del regolamento di esecuzione (UE) 2022/693 sulla sospensione temporanea dell’esenzione dall’obbligo del visto per i cittadini di Vanuatu (Sviluppo dell’acquis di Schengen) |  | 2022-06-10 | 2022-06-10 ([RU 2022 376](https://fedlex.data.admin.ch/eli/oc/2022/376)) |
+| [0.362.381.008](0.362.381.008%20Scambio%20di%20note%20con%20l%E2%80%99Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%E2%80%99acquis%20di%20Schengen%29.md) | Scambio di note del 7 luglio 2022 tra la Svizzera e l’Unione europea concernente il recepimento del regolamento (UE) 2022/1034 che modifica il regolamento (UE) 2021/953 su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili di vaccinazione, di test e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per agevolare la libera circolazione delle persone durante la pandemia di COVID-19 (Sviluppo dell’acquis di Schengen) |  | 2022-07-07 | 2022-07-07 ([RU 2022 409](https://fedlex.data.admin.ch/eli/oc/2022/409)) |
