@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 36](https://img.shields.io/badge/Atti-36-A3261F)
+![Atti: 37](https://img.shields.io/badge/Atti-37-A3261F)
 
 ## Atti
 
@@ -21,6 +21,7 @@
 | [817.022.151](817.022.151%20Ordinanza%20dell%E2%80%99USAV%20concernente%20l%E2%80%99importazione%20e%20l%E2%80%99immissione%20sul%20mercato%E2%80%A6%20%28Ordinanza%20Chernobyl%29.md) | Ordinanza dell’USAV del 21 dicembre 2020 concernente l’importazione e l’immissione sul mercato di derrate alimentari che sono contaminate da cesio 137 a seguito dell’incidente verificatosi nella centrale nucleare di Chernobyl (Ordinanza Chernobyl) |  | 2021-02-01 | 2021-02-01 ([RU 2021 41](https://fedlex.data.admin.ch/eli/oc/2021/41)) |
 | [817.022.16](817.022.16%20Ordinanza%20del%20DFI%20concernente%20le%20informazioni%20sulle%20derrate%20alimentari%20%28OID%29.md) | Ordinanza del DFI del 16 dicembre 2016 concernente le informazioni sulle derrate alimentari (OID) | OID | 2017-05-01 | 2020-07-01 ([RU 2020 2337](https://fedlex.data.admin.ch/eli/oc/2020/450)) |
 | [817.022.17](817.022.17%20Ordinanza%20del%20DFI%20sulle%20derrate%20alimentari%20di%20origine%20vegetale%2C%20i%20funghi%20e%20il%20sale%20commestibile%20%28ODOV%29.md) | Ordinanza del DFI del 16 dicembre 2016 sulle derrate alimentari di origine vegetale, i funghi e il sale commestibile (ODOV) | ODOV | 2017-05-01 | 2020-07-01 ([RU 2020 2353](https://fedlex.data.admin.ch/eli/oc/2020/451)) |
+| [817.022.18](817.022.18%20Ordinanza%20del%20DFI%20concernente%20le%20deroghe%20ai%20requisiti%20in%20materia%20di%20informazione%20sulle%20derrate%E2%80%A6.md) | Ordinanza del DFI del 29 giugno 2022 concernente le deroghe ai requisiti in materia di informazione sulle derrate alimentari in seguito alla situazione in Ucrain |  | 2022-07-15 | 2022-07-15 ([RU 2022 397](https://fedlex.data.admin.ch/eli/oc/2022/397)) |
 | [817.022.2](817.022.2%20Ordinanza%20del%20DFI%20sui%20nuovi%20tipi%20di%20derrate%20alimentari.md) | Ordinanza del DFI del 16 dicembre 2016 sui nuovi tipi di derrate alimentari |  | 2017-05-01 | 2020-07-01 ([RU 2020 2361](https://fedlex.data.admin.ch/eli/oc/2020/452)) |
 | [817.022.31](817.022.31%20Ordinanza%20del%20DFI%20sugli%20additivi%20ammessi%20nelle%20derrate%20alimentari%20%28Ordinanza%20sugli%20additivi%2C%20OAdd%29.md) | Ordinanza del DFI del 25 novembre 2013 sugli additivi ammessi nelle derrate alimentari (Ordinanza sugli additivi, OAdd) | OAdd | 2014-01-01 | 2022-03-15 ([RU 2022 124](https://fedlex.data.admin.ch/eli/oc/2022/124)) |
 | [817.022.32](817.022.32%20Ordinanza%20del%20DFI%20sull%27aggiunta%20di%20vitamine%2C%20sali%20minerali%20e%20altre%20sostanze%20alle%20derrate%E2%80%A6%20%28OAVM%29.md) | Ordinanza del DFI del 16 dicembre 2016 sull'aggiunta di vitamine, sali minerali e altre sostanze alle derrate alimentari (OAVM) | OAVM | 2017-05-01 | 2022-07-01 ([RU 2022 337](https://fedlex.data.admin.ch/eli/oc/2022/337)) |
