@@ -2,13 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Settori
 
 | RS | Settore | Atti |
 |---|---|---|
-| [411](411%20Scuole%20comunali/) | Scuole comunali | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="411%20Scuole%20comunali/411.100%20Legge%20sulla%20scuola%20dell%E2%80%99infanzia%20e%20sulla%20scuola%20elementare%20%28LSISE%29.md">411.100</a> Legge sulla scuola dell’infanzia e sulla scuola elementare<br>📄 <a href="411%20Scuole%20comunali/411.110%20Regolamento%20delle%20scuole%20comunali.md">411.110</a> Regolamento delle scuole comunali</details> |
+| [411](411%20Scuole%20comunali/) | Scuole comunali | <details><summary>3 atti, mostra il contenuto</summary>📄 <a href="411%20Scuole%20comunali/411.100%20Legge%20sulla%20scuola%20dell%E2%80%99infanzia%20e%20sulla%20scuola%20elementare%20%28LSISE%29.md">411.100</a> Legge sulla scuola dell’infanzia e sulla scuola elementare<br>📄 <a href="411%20Scuole%20comunali/411.110%20Regolamento%20delle%20scuole%20comunali.md">411.110</a> Regolamento delle scuole comunali<br>📄 <a href="411%20Scuole%20comunali/411.120%20Decreto%20esecutivo%20sui%20docenti%20di%20appoggio%20obbligatori%20per%20l%E2%80%99anno%20scolastico%202022-2023%20nelle%20scuole%E2%80%A6.md">411.120</a> Decreto esecutivo sui docenti di appoggio obbligatori per l’anno scolastico 2022/2023 nelle scuole comunali</details> |
 | [412](412%20Scuola%20media/) | Scuola media | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="412%20Scuola%20media/412.100%20Legge%20sulla%20scuola%20media.md">412.100</a> Legge sulla scuola media<br>📄 <a href="412%20Scuola%20media/412.110%20Regolamento%20della%20scuola%20media.md">412.110</a> Regolamento della scuola media</details> |
 | [413](413%20Scuole%20speciali/) | Scuole speciali | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="413%20Scuole%20speciali/413.100%20Legge%20sulla%20pedagogia%20speciale.md">413.100</a> Legge sulla pedagogia speciale<br>📄 <a href="413%20Scuole%20speciali/413.110%20Regolamento%20della%20pedagogia%20speciale.md">413.110</a> Regolamento della pedagogia speciale</details> |
 | [414](414%20Scuola%20media%20superiore/) | Scuola media superiore | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="414%20Scuola%20media%20superiore/414.100%20Legge%20sulle%20scuole%20medie%20superiori.md">414.100</a> Legge sulle scuole medie superiori<br>📄 <a href="414%20Scuola%20media%20superiore/414.110%20Regolamento%20delle%20scuole%20medie%20superiori.md">414.110</a> Regolamento delle scuole medie superiori</details> |
