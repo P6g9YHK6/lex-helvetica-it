@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 126](https://img.shields.io/badge/Atti-126-A3261F)
+![Atti: 127](https://img.shields.io/badge/Atti-127-A3261F)
 
 ## Atti
 
@@ -91,6 +91,7 @@
 | [0.946.294.632.1](0.946.294.632.1%20Scambio%20di%20lettere%20con%20il%20Giappone%20relativo%20alla%20dichiarazione%20unilaterale%20della%20Svizzera%E2%80%A6%20%282010%29.md) | Scambio di lettere del 22 e 26 aprile 2010 tra la Svizzera e il Giappone relativo alla dichiarazione unilaterale della Svizzera concernente l'importazione in franchigia doganale di vino giapponese destinato a manifestazioni pubbliche |  | 2010-05-01 | 2010-05-01 ([RU 2010 3173](https://fedlex.data.admin.ch/eli/oc/2010/426)) |
 | [0.946.294.671](0.946.294.671%20Accordo%20di%20commercio%20e%20cooperazione%20economica%20con%20il%20Regno%20Hascemita%20di%20Giordania%20%281976%29.md) | Accordo di commercio e cooperazione economica dell'11 novembre 1976 tra la Confederazione Svizzera e il Regno Hascemita di Giordania |  | 1977-04-28 | 1977-04-28 ([RU 1977 804](https://fedlex.data.admin.ch/eli/oc/1977/804_804_804)) |
 | [0.946.294.701](0.946.294.701%20Accordo%20di%20commercio%20e%20di%20cooperazione%20economica%20con%20il%20Governo%20della%20Repubblica%20del%20Kazakistan%20%281994%29.md) | Accordo di commercio e di cooperazione economica del 12 maggio 1994 tra il Consiglio federale svizzero e il Governo della Repubblica del Kazakistan |  | 1997-07-01 | 1997-07-01 ([RU 1995 3973](https://fedlex.data.admin.ch/eli/oc/1995/3973_3973_3973)) |
+| [0.946.294.701.1](0.946.294.701.1%20Protocollo%20dell%E2%80%99Accordo%20di%20commercio%20e%20di%20cooperazione%20economica%20con%20il%20Governo%20della%20Repubblica%E2%80%A6%20%282021%29.md) | Protocollo dell’Accordo di commercio e di cooperazione economica tra il Consiglio federale svizzero e il Governo della Repubblica del Kazakistan, concluso il 12 maggio 1994 ad Almaty (Disposizioni sulla regolamentazione interna relativa agli scambi di servizi) |  | 2022-08-01 | 2022-08-01 ([RU 2024 251](https://fedlex.data.admin.ch/eli/oc/2024/251)) |
 | [0.946.294.741](0.946.294.741%20Accordo%20di%20commercio%20e%20di%20cooperazione%20economica%20con%20la%20Repubblica%20del%20Kirghizistan%20%281997%29.md) | Accordo del 10 maggio 1997 di commercio e di cooperazione economica tra la Confederazione Svizzera e la Repubblica del Kirghizistan |  | 1998-05-01 | 1998-05-01 ([RU 2001 2544](https://fedlex.data.admin.ch/eli/oc/2001/377)) |
 | [0.946.295.201](0.946.295.201%20Accordo%20di%20commercio%20e%20di%20cooperazione%20economica%20con%20il%20Governo%20macedone%20%28con%20All.%29.md) | Accordo di commercio e di cooperazione economica dell'8 gennaio 1996 tra il Consiglio federale svizzero e il Governo macedone (con All.) |  | 1996-09-01 | 1996-09-01 ([RU 1996 2538](https://fedlex.data.admin.ch/eli/oc/1996/2538_2538_2538)) |
 | [0.946.295.231](0.946.295.231%20Accordo%20concernente%20il%20commercio%2C%20la%20protezione%20degli%20investimenti%E2%80%A6%20%28con%20Scambio%20di%20lettere%29.md) | Accordo del 17 marzo 1964 concernente il commercio, la protezione degli investimenti e la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica Malgascia (con Scambio di lettere) |  | 1966-03-31 | 1966-03-31 ([RU 1966 1443](https://fedlex.data.admin.ch/eli/oc/1966/1405_1455_1443)) |
