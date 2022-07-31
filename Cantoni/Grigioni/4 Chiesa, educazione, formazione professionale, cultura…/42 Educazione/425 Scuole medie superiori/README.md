@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -19,7 +19,4 @@
 | [425.140](425.140%20Ordinanza%20sulla%20scuola%20specializzata%20%28OSS%29.md) | Ordinanza sulla scuola specializzata | OSS | 2005-08-01 | 2021-09-01 ([GR 2021-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36884/pdf_file)) |
 | [425.170](425.170%20Ordinanza%20concernente%20i%20pensionati%20nel%20settore%20delle%20scuole%20medie%20superiori%20%28OPSMS%29.md) | Ordinanza concernente i pensionati nel settore delle scuole medie superiori | OPSMS | 2019-08-01 | 2019-08-01 ([GR 2019-014](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3550/pdf_file)) |
 | [425.185](425.185%20Riconoscimento%20degli%20esami%20di%20abilitazione%20per%20maestri%20di%20scuola%20secondaria%20e%20maestri%20specializzati%E2%80%A6.md) | Riconoscimento degli esami di abilitazione per maestri di scuola secondaria e maestri specializzati a livello di scuola secondaria all'università di Zurigo |  | 1983-02-07 | 1983-02-07 |
-| [425.400](425.400%20Corsi%20di%20romancio%20per%20allievi%20di%20altra%20lingua%20alla%20Scuola%20cantonale.md) | Corsi di romancio per allievi di altra lingua alla Scuola cantonale |  | 1947-09-01 | 1947-09-01 |
-| [425.450](425.450%20Regolamento%20della%20musica%20dei%20cadetti%20della%20Scuola%20cantonale.md) | Regolamento della musica dei cadetti della Scuola cantonale |  | 2005-09-01 | 2005-09-01 |
 | [425.500](425.500%20Ordinanza%20sull%27utilizzazione%20e%20sulle%20tariffe%20per%20le%20scuole%20medie%E2%80%A6%20%28OUT%20scuole%20medie%20superiori%20cantonali%29.md) | Ordinanza sull'utilizzazione e sulle tariffe per le scuole medie superiori con ente responsabile cantonale | OUT scuole medie superiori cantonali | 1998-08-01 | 2022-08-01 ([GR 2022-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36980/pdf_file)) |
-| [425.550](425.550%20Regolamento%20concernente%20le%20raccolte%20didattiche%20e%20le%20biblioteche%20scolastiche%20della%20Scuola%20cantonale.md) | Regolamento concernente le raccolte didattiche e le biblioteche scolastiche della Scuola cantonale |  | 2005-09-01 | 2012-12-01 |
