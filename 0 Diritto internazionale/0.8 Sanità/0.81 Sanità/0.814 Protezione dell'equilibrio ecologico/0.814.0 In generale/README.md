@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
+![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
 
 ## Atti
 
@@ -17,6 +17,7 @@
 | [0.814.012.136.3](0.814.012.136.3%20Accordo%20di%20cooperazione%20con%20la%20Repubblica%20del%20Ghana%20in%20vista%20dell%27attuazione%20dell%27Accordo%E2%80%A6%20%282020%29.md) | Accordo di cooperazione del 23 novembre 2020 tra la Confederazione Svizzera e la Repubblica del Ghana in vista dell'attuazione dell'Accordo di Parigi sul clima |  | 2021-01-22 | 2021-01-22 ([RU 2020 6589](https://fedlex.data.admin.ch/eli/oc/2020/1068)) |
 | [0.814.012.164.1](0.814.012.164.1%20Accordo%20di%20esecuzione%20relativo%20all%E2%80%99Accordo%20di%20Parigi%20con%20la%20Repubblica%20del%20Per%C3%B9%20%282020%29.md) | Accordo di esecuzione del 20 ottobre 2020 relativo all’Accordo di Parigi tra la Confederazione Svizzera e la Repubblica del Perù |  | 2021-08-01 | 2021-08-01 ([RU 2021 389](https://fedlex.data.admin.ch/eli/oc/2021/389)) |
 | [0.814.012.168.1](0.814.012.168.1%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Senegal%20in%20vista%20dell%E2%80%99attuazione%20dell%E2%80%99Accordo%E2%80%A6%20%282021%29.md) | Accordo del 6 luglio 2021 tra il Consiglio federale svizzero e il Governo della Repubblica del Senegal in vista dell’attuazione dell’Accordo di Parigi adottato nell’ambito della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici |  | 2021-09-04 | 2021-09-04 ([RU 2021 526](https://fedlex.data.admin.ch/eli/oc/2021/526)) |
+| [0.814.012.174.5](0.814.012.174.5%20Accordo%20relativo%20all%E2%80%99attuazione%20dell%E2%80%99Accordo%20di%20Parigi%20sul%20clima%20con%20il%20Regno%20di%20Thailandia%20%282022%29.md) | Accordo del 24 giugno 2022 relativo all’attuazione dell’Accordo di Parigi sul clima tra la Confederazione svizzera e il Regno di Thailandia |  | 2022-08-23 | 2022-08-23 ([RU 2022 433](https://fedlex.data.admin.ch/eli/oc/2022/433)) |
 | [0.814.012.177.9](0.814.012.177.9%20Accordo%20relativo%20all%E2%80%99attuazione%20dell%E2%80%9911%20novembre%202021%20dell%E2%80%99Accordo%20di%20Parigi%20sul%20clima%20con%E2%80%A6%20%282021%29.md) | Accordo relativo all’attuazione dell’11 novembre 2021 dell’Accordo di Parigi sul clima tra la Confederazione Svizzera e la Repubblica di Vanuatu |  | 2022-01-10 | 2022-01-10 ([RU 2021 925](https://fedlex.data.admin.ch/eli/oc/2021/925)) |
 | [0.814.02](0.814.02%20Convenzione%20di%20Vienna%20per%20la%20protezione%20dello%20strato%20d%27ozono%20%28con%20All.%29.md) | Convenzione di Vienna del 22 marzo 1985 per la protezione dello strato d'ozono (con All.) |  | 1988-09-22 | 2019-12-18 ([RU 1988 1751](https://fedlex.data.admin.ch/eli/oc/1988/1751_1751_1751)) |
 | [0.814.021](0.814.021%20Protocollo%20di%20Montreal%20sulle%20sostanze%20che%20impoveriscono%20lo%20strato%20di%20ozono%20%28con%20all.%29.md) | Protocollo di Montreal del 16 settembre 1987 sulle sostanze che impoveriscono lo strato di ozono (con all.) |  | 1989-01-01 | 2020-05-27 ([RU 1989 476](https://fedlex.data.admin.ch/eli/oc/1989/476_476_476)) |
