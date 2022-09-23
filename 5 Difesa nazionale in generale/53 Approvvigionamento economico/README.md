@@ -18,4 +18,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [531](531%20Legge%20federale%20sull%27approvvigionamento%20economico%20del%20Paese%20%28Legge%20sull%27approvvigionamento%20del%20Paese%E2%80%A6.md) | Legge federale del 17 giugno 2016 sull'approvvigionamento economico del Paese (Legge sull'approvvigionamento del Paese, LAP) | LAP | 2017-06-01 | 2022-01-01 ([RU 2020 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)) |
+| [531](531%20Legge%20federale%20sull%27approvvigionamento%20economico%20del%20Paese%20%28Legge%20sull%27approvvigionamento%20del%20Paese%E2%80%A6.md) | Legge federale del 17 giugno 2016 sull'approvvigionamento economico del Paese (Legge sull'approvvigionamento del Paese, LAP) | LAP | 2017-06-01 | 2022-09-24 ([RU 2022 528](https://fedlex.data.admin.ch/eli/oc/2022/528)) |
