@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [748.0](748.0%20Legge%20federale%20sulla%20navigazione%20aerea%20%28LNA%29.md) | Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA) | LNA | 1950-06-15 | 2022-05-01 ([RU 2022 229](https://fedlex.data.admin.ch/eli/oc/2022/229)) |
-| [748.01](748.01%20Ordinanza%20sulla%20navigazione%20aerea%20%28ONA%29.md) | Ordinanza del 14 novembre 1973 sulla navigazione aerea (ONA) | ONA | 1974-01-01 | 2022-05-01 ([RU 2022 230](https://fedlex.data.admin.ch/eli/oc/2022/230)) |
+| [748.01](748.01%20Ordinanza%20sulla%20navigazione%20aerea%20%28ONA%29.md) | Ordinanza del 14 novembre 1973 sulla navigazione aerea (ONA) | ONA | 1974-01-01 | 2022-10-01 ([RU 2022 485](https://fedlex.data.admin.ch/eli/oc/2022/485)) |
 | [748.03](748.03%20Ordinanza%20sugli%20aiuti%20finanziari%20all%27istruzione%20aeronautica%20%28OAFA%29.md) | Ordinanza del 31 ottobre 2018 sugli aiuti finanziari all'istruzione aeronautica (OAFA) | OAFA | 2019-01-01 | 2019-01-01 ([RU 2018 4057](https://fedlex.data.admin.ch/eli/oc/2018/656)) |
 | [748.111.1](748.111.1%20Ordinanza%20concernente%20la%20salvaguardia%20della%20sovranit%C3%A0%20sullo%20spazio%20aereo%20%28OSS%29.md) | Ordinanza del 23 marzo 2005 concernente la salvaguardia della sovranità sullo spazio aereo (OSS) | OSS | 2005-05-01 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [748.111.2](748.111.2%20Ordinanza%20sui%20voli%20di%20collaudo%20nell%27ambito%20del%20progetto%20%C2%ABSolar%20Impulse%C2%BB.md) | Ordinanza del 17 febbraio 2010 sui voli di collaudo nell'ambito del progetto «Solar Impulse» |  | 2010-04-01 | 2014-01-01 ([RU 2013 4513](https://fedlex.data.admin.ch/eli/oc/2013/796)) |
