@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 114](https://img.shields.io/badge/Atti-114-A3261F)
+![Atti: 115](https://img.shields.io/badge/Atti-115-A3261F)
 
 ## Atti
 
@@ -118,6 +118,7 @@
 | [0.831.109.714.12](0.831.109.714.12%20Accordo%20amministrativo%20concernente%20le%20modalit%C3%A0%20di%20applicazione%20della%20Convenzione%20di%20sicurezza%E2%80%A6%20%281978%29.md) | Accordo amministrativo del 20 ottobre 1978 concernente le modalità di applicazione della Convenzione di sicurezza sociale del 20 ottobre 1978 tra la Confederazione Svizzera e il Regno di Svezia |  | 1980-03-01 | 1986-06-01 ([RU 1986 1390](https://fedlex.data.admin.ch/eli/oc/1986/1390_1390_1390)) |
 | [0.831.109.743.1](0.831.109.743.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20Ceca%20%281996%29.md) | Convenzione del 10 giugno 1996 di sicurezza sociale tra la Confederazione Svizzera e la Repubblica Ceca |  | 1997-11-01 | 1997-11-01 ([RU 1998 2201](https://fedlex.data.admin.ch/eli/oc/1998/2201_2201_2201)) |
 | [0.831.109.743.12](0.831.109.743.12%20Accordo%20amministrativo%20concernente%20l%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%E2%80%A6%20%281997%29.md) | Accordo amministrativo del 20 ottobre 1997 concernente l'applicazione della Convenzione di sicurezza sociale del 10 giugno 1996 tra la Confederazione svizzera a la Repubblica ceca |  | 1997-11-01 | 1997-11-01 ([RU 1998 2214](https://fedlex.data.admin.ch/eli/oc/1998/2215_2214_2214)) |
+| [0.831.109.758.1](0.831.109.758.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20Tunisina%20%282019%29.md) | Convenzione di sicurezza sociale del 25 marzo 2019 tra la Confederazione Svizzera e la Repubblica Tunisina |  | 2022-10-01 | 2022-10-01 ([RU 2022 521](https://fedlex.data.admin.ch/eli/oc/2022/521)) |
 | [0.831.109.763.1](0.831.109.763.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20di%20Turchia%20%28con%20Protocollo%20finale%29.md) | Convenzione di sicurezza sociale del 1<sup>o</sup> maggio 1969 fra la Svizzera e la Repubblica di Turchia (con Protocollo finale) |  | 1972-01-01 | 1981-06-01 ([RU 1970 951](https://fedlex.data.admin.ch/eli/oc/1970/951_951_951)) |
 | [0.831.109.763.11](0.831.109.763.11%20Accordo%20amministrativo%20sull%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%E2%80%A6%20%28con%20appendici%29.md) | Accordo amministrativo del 14 gennaio 1970 sull'applicazione della Convenzione di sicurezza sociale  conclusa tra la Svizzera e la Repubblica di Turchia il 1<sup>o</sup> maggio 1969 (con appendici) |  | 1972-01-01 | 1972-01-01 ([RU 1976 591](https://fedlex.data.admin.ch/eli/oc/1976/590_591_591)) |
 | [0.831.109.776.1](0.831.109.776.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20Orientale%20dell%27Uruguay%20%282013%29.md) | Convenzione dell' 11 aprile 2013 di sicurezza sociale tra la Confederazione Svizzera e la Repubblica Orientale dell'Uruguay |  | 2015-04-01 | 2015-04-01 ([RU 2015 943](https://fedlex.data.admin.ch/eli/oc/2015/173)) |
