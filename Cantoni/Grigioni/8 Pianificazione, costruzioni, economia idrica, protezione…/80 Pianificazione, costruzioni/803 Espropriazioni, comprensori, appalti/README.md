@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -17,3 +17,4 @@
 | [803.500](803.500%20Adesione%20del%20Cantone%20dei%20Grigioni%20al%20Concordato%20intercantonale%20sugli%20appalti%20pubblici.md) | Adesione del Cantone dei Grigioni al Concordato intercantonale sugli appalti pubblici del 15 marzo 2001 |  | 2004-05-25 | 2004-05-25 ([GR 2004-020](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/979/pdf_file)) |
 | [803.510](803.510%20Concordato%20intercantonale%20sugli%20appalti%20pubblici%20%28CIAP%29.md) | Concordato intercantonale sugli appalti pubblici | CIAP | 2004-05-25 | 2004-05-25 |
 | [803.600](803.600%20Legge%20d%27applicazione%20del%20Concordato%20intercantonale%20sugli%20appalti%20pubblici%20%28LAdCIAP%29.md) | Legge d'applicazione del Concordato intercantonale sugli appalti pubblici | LAdCIAP | 2022-10-01 | 2022-10-01 ([GR 2022-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37043/pdf_file)) |
+| [803.610](803.610%20Ordinanza%20relativa%20alla%20legge%20d%27applicazione%20del%20Concordato%20intercantonale%20sugli%20appalti%E2%80%A6%20%28OLAdCIAP%29.md) | Ordinanza relativa alla legge d'applicazione del Concordato intercantonale sugli appalti pubblici | OLAdCIAP | 2022-10-01 | 2022-10-01 ([GR 2022-030](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37046/pdf_file)) |
