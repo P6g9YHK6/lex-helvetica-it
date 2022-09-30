@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [830.100](830.100%20Legge%20concernente%20l%27Assicurazione%20fabbricati%20nel%20Cantone%20dei%20Grigioni.md) | Legge concernente l'Assicurazione fabbricati nel Cantone dei Grigioni | Legge sull'Assicurazione fabbricati, LAFab | 2000-11-26 | 2019-04-01 ([GR 2020-022](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36626/pdf_file)) |
+| [830.100](830.100%20Legge%20concernente%20l%27Assicurazione%20fabbricati%20nel%20Cantone%20dei%20Grigioni.md) | Legge concernente l'Assicurazione fabbricati nel Cantone dei Grigioni | Legge sull'Assicurazione fabbricati, LAFab | 2000-11-26 | 2022-10-01 ([GR 2022-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37043/pdf_file)) |
 | [830.110](830.110%20Ordinanza%20relativa%20alla%20legge%20concernente%20l%27Assicurazione%20fabbricati%20nel%20Cantone%20dei%20Grigioni.md) | Ordinanza relativa alla legge concernente l'Assicurazione fabbricati nel Cantone dei Grigioni | O relativa alla legge sull'Assicurazione fabbricati; OLAFab | 2011-01-01 | 2022-01-01 ([GR 2021-022](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36863/pdf_file)) |
