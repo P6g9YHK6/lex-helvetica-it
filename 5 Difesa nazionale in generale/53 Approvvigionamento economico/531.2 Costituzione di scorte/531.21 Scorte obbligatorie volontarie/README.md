@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Settori
 
@@ -17,3 +17,4 @@
 | [531.211.31](531.211.31%20Ordinanza%20del%20DEFR%20concernente%20la%20liberazione%20di%20scorte%20obbligatorie%20di%20antiinfettivi.md) | Ordinanza del DEFR del 7 ottobre 2019 concernente la liberazione di scorte obbligatorie di antiinfettivi |  | 2019-11-01 | 2020-11-15 ([RU 2020 4543](https://fedlex.data.admin.ch/eli/oc/2020/800)) |
 | [531.211.32](531.211.32%20Ordinanza%20del%20DEFR%20concernente%20la%20liberazione%20di%20scorte%20obbligatorie%20di%20concimi.md) | Ordinanza del DEFR del 20 dicembre 2021 concernente la liberazione di scorte obbligatorie di concimi |  | 2022-01-15 | 2022-01-15 ([RU 2021 920](https://fedlex.data.admin.ch/eli/oc/2021/920)) |
 | [531.211.37](531.211.37%20Ordinanza%20del%20DEFR%20concernente%20la%20liberazione%20di%20scorte%20obbligatorie%20di%20oppioidi.md) | Ordinanza del DEFR del 14 febbraio 2022 concernente la liberazione di scorte obbligatorie di oppioidi |  | 2022-03-15 | 2022-03-15 ([RU 2022 146](https://fedlex.data.admin.ch/eli/oc/2022/146)) |
+| [531.211.38](531.211.38%20Ordinanza%20del%20DEFR%20concernente%20la%20liberazione%20di%20scorte%20obbligatorie%20di%20carburanti%20e%20combustibili%E2%80%A6.md) | Ordinanza del DEFR del 12 settembre 2022 concernente la liberazione di scorte obbligatorie di carburanti e combustibili liquidi |  | 2022-10-03 | 2022-10-03 ([RU 2022 504](https://fedlex.data.admin.ch/eli/oc/2022/504)) |
