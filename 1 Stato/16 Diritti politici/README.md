@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [161.12](161.12%20Ordinanza%20sulla%20ripartizione%20dei%20seggi%20per%20il%20rinnovo%20integrale%20del%20Consiglio%20nazionale.md) | Ordinanza del 30 agosto 2017 sulla ripartizione dei seggi per il rinnovo integrale del Consiglio nazionale |  | 2018-01-01 | 2018-01-01 ([RU 2017 4259](https://fedlex.data.admin.ch/eli/oc/2017/501)) |
 | [161.13](161.13%20Ordinanza%20sulla%20ripartizione%20dei%20seggi%20per%20il%20rinnovo%20integrale%20del%20Consiglio%20nazionale.md) | Ordinanza del 1° settembre 2021 sulla ripartizione dei seggi per il rinnovo integrale del Consiglio nazionale |  | 2022-01-01 | 2022-01-01 ([RU 2021 533](https://fedlex.data.admin.ch/eli/oc/2021/533)) |
 | [161.15](161.15%20Ordinanza%20dell%27Assemblea%20federale%20sul%20registro%20dei%20partiti.md) | Ordinanza dell'Assemblea federale del 13 dicembre 2002 sul registro dei partiti |  | 2003-01-01 | 2003-01-01 ([RU 2002 4143](https://fedlex.data.admin.ch/eli/oc/2002/665)) |
+| [161.18](161.18%20Ordinanza%20sulla%20trasparenza%20nel%20finanziamento%20della%20politica%20%28OFiPo%29.md) | Ordinanza del 24 agosto 2022 sulla trasparenza nel finanziamento della politica (OFiPo) | OFiPo | 2022-10-23 | 2022-10-23 ([RU 2022 490](https://fedlex.data.admin.ch/eli/oc/2022/490)) |
