@@ -2,13 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [971.119](971.119%20Decreto%20federale%20che%20approva%20l%27adesione%20della%20Svizzera%20al%20Comitato%20consultivo%20internazionale%E2%80%A6.md) | Decreto federale del 26 aprile 1951 che approva l'adesione della Svizzera al Comitato consultivo internazionale del cotone |  | 1951-04-26 | 1951-04-26 ([RU 1952 210](https://fedlex.data.admin.ch/eli/oc/1952/204_205_210)) |
 | [974.0](974.0%20Legge%20federale%20su%20la%20cooperazione%20allo%20sviluppo%20e%20l%27aiuto%20umanitario%20internazionali.md) | Legge federale del 19 marzo 1976 su la cooperazione allo sviluppo e l'aiuto umanitario internazionali |  | 1977-07-01 | 2022-01-01 ([RU 2021 662](https://fedlex.data.admin.ch/eli/oc/2021/662)) |
 | [974.01](974.01%20Ordinanza%20su%20la%20cooperazione%20allo%20sviluppo%20e%20l%27aiuto%20umanitario%20internazionali.md) | Ordinanza del 12 dicembre 1977 su la cooperazione allo sviluppo e l'aiuto umanitario internazionali |  | 1978-01-01 | 2022-01-01 ([RU 2021 807](https://fedlex.data.admin.ch/eli/oc/2021/807)) |
 | [974.03](974.03%20Ordinanza%20sull%27aiuto%20in%20caso%20di%20catastrofe%20all%27estero%20%28OACata%29.md) | Ordinanza del 24 ottobre 2001 sull'aiuto in caso di catastrofe all'estero (OACata) | OACata | 2001-11-01 | 2018-11-01 ([RU 2018 3379](https://fedlex.data.admin.ch/eli/oc/2018/549)) |
