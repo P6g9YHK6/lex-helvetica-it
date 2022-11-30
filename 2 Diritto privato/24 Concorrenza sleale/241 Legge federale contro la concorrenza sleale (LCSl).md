@@ -3,8 +3,8 @@ sr: "241"
 title: "Legge federale del 19 dicembre 1986 contro la concorrenza sleale (LCSl)"
 short: "LCSl"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20220101/it"
-version_date: "2022-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20221201/it"
+version_date: "2022-12-01"
 type: "Legge federale"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (LCSl)
 
-del 19 dicembre 1986 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 19 dicembre 1986 (Stato 1° dicembre 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -81,10 +81,10 @@ La presente legge tende a garantire una concorrenza leale e inalterata nell’in
 <sup>2</sup> Il capoverso 1 lettera s non si applica alla telefonia vocale e ai contratti che si concludono esclusivamente mediante lo scambio di messaggi elettronici o mediante mezzi di comunicazione individuale analoghi.[^art_3-15]
 
 [^art_3-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° nov. 1995 ([RU **1995** 4086](https://fedlex.data.admin.ch/eli/oc/1995/4086_4086_4086); [FF **1994** III 403](https://fedlex.data.admin.ch/eli/fga/1994/3_442_449_403)).
-[^art_3-2]: Nuovo testo giusta l’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); FF **1999** 2697).
-[^art_3-3]: Nuovo testo giusta l’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); FF **1999** 2697).
+[^art_3-2]: Nuovo testo giusta l’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [FF **1999** III 2697](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
+[^art_3-3]: Nuovo testo giusta l’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [FF **1999** III 2697](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 [^art_3-4]: Nuovo testo giusta il n. II della LF del 13 dic. 2013 (Abrogazione delle disposizioni concernenti il contratto di vendita a rate anticipate), in vigore dal 1° lug. 2014 ([RU **2014** 869](https://fedlex.data.admin.ch/eli/oc/2014/184); [FF **2013** 3959](https://fedlex.data.admin.ch/eli/fga/2013/864)[5017](https://fedlex.data.admin.ch/eli/fga/2013/1039)).
-[^art_3-5]: Introdotta dall’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); FF **1999** 2697).
+[^art_3-5]: Introdotta dall’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [FF **1999** III 2697](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 [^art_3-6]: Introdotta dall’all. n. 1 della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 ([RU **2007** 921](https://fedlex.data.admin.ch/eli/oc/2007/165); [FF **2003** 6883](https://fedlex.data.admin.ch/eli/fga/2003/1351)).
 [^art_3-7]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
 [^art_3-8]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
@@ -154,7 +154,13 @@ Agisce segnatamente in modo sleale chiunque utilizza condizioni commerciali gene
 
 [^art_8-1]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° lug. 2012 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
 
-### Sezione 2: Disposizioni di procedura**[^sezione_2_disposizioni_di_procedura-1]**
+#### Art. 8*a*[^art_8a-1] Utilizzo di clausole di parità nei confronti delle aziende alberghiere <a id="art-8a"></a>
+
+Agisce in modo sleale, segnatamente, chiunque, in quanto gestore di una piattaforma in linea per la prenotazione di servizi di alloggio, utilizza condizioni commerciali generali che limitano direttamente o indirettamente la fissazione dei prezzi e dell’offerta da parte delle aziende alberghiere mediante clausole di parità, in particolare mediante clausole di parità di tariffe, disponibilità e condizioni.
+
+[^art_8a-1]: Introdotto dal n. I della LF del 17 giu. 2022, in vigore dal 1° dic. 2022 ([RU **2022** 690](https://fedlex.data.admin.ch/eli/oc/2022/690); [FF **2021** 2858](https://fedlex.data.admin.ch/eli/fga/2021/2858)).
+
+### Sezione 2: Disposizioni di procedura[^sezione_2_disposizioni_di_procedura-1]
 
 [^sezione_2_disposizioni_di_procedura-1]: Nuovo testo giusta l’all. 1 n. II 15 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
@@ -221,7 +227,7 @@ Se la concorrenza sleale è stata fatta da un lavoratore o da un altro ausiliari
 
 [^art_14-1]: Abrogati dall’all. 1 n. II 15 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
-## Capitolo 3: Disposizioni di diritto amministrativo**[^capitolo_3_disposizioni_di_diritto_ammin-1]**
+## Capitolo 3: Disposizioni di diritto amministrativo[^capitolo_3_disposizioni_di_diritto_ammin-1]
 
 [^capitolo_3_disposizioni_di_diritto_ammin-1]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 ([RU **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5337](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
 
@@ -341,7 +347,7 @@ Se nella pubblicità sono menzionati prezzi o riduzioni di prezzo, la loro indic
 [^art_24-1]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 ([RU **2012** 6235](https://fedlex.data.admin.ch/eli/oc/2012/734); [FF **2010** 7073](https://fedlex.data.admin.ch/eli/fga/2010/1470)).
 [^art_24-2]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 ([RU **2012** 6235](https://fedlex.data.admin.ch/eli/oc/2012/734); [FF **2010** 7073](https://fedlex.data.admin.ch/eli/fga/2010/1470)).
 [^art_24-3]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 ([RU **2012** 6235](https://fedlex.data.admin.ch/eli/oc/2012/734); [FF **2010** 7073](https://fedlex.data.admin.ch/eli/fga/2010/1470)).
-[^art_24-4]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 ([RU **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1669).
+[^art_24-4]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 ([RU **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); [FF **1999** II 1669](https://fedlex.data.admin.ch/eli/fga/1999/1_1979_1787_1669)).
 
 ### Art. 25[^art_25-1] <a id="art-25"></a>
 
