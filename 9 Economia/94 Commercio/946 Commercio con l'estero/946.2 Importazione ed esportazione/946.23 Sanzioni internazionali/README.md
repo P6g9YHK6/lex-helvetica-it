@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Atti
 
@@ -19,6 +19,7 @@
 | [946.231.128.9](946.231.128.9%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20di%20talune%20persone%20originarie%20della%20Costa%E2%80%A6.md) | Ordinanza del 19 gennaio 2011 che istituisce provvedimenti nei confronti di talune persone originarie della Costa d'Avorio |  | 2011-01-19 | 2013-01-22 ([RU 2013 331](https://fedlex.data.admin.ch/eli/oc/2013/56)) |
 | [946.231.138.1](946.231.138.1%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Guinea.md) | Ordinanza del 24 febbraio 2010 che istituisce provvedimenti nei confronti della Guinea |  | 2010-02-25 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [946.231.138.3](946.231.138.3%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Guinea-Bissau.md) | Ordinanza del 1° giugno 2012 che istituisce provvedimenti nei confronti della Guinea-Bissau |  | 2012-06-02 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
+| [946.231.139.4](946.231.139.4%20Ordinanza%20che%20istituisce%20provvedimenti%20concernenti%20Haiti.md) | Ordinanza del 16 dicembre 2022 che istituisce provvedimenti concernenti Haiti |  | 2022-12-16 | 2022-12-16 ([RU 2022 823](https://fedlex.data.admin.ch/eli/oc/2022/823)) |
 | [946.231.143.6](946.231.143.6%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20Islamica%20dell%27Iran%20%282015%29.md) | Ordinanza dell' 11 novembre 2015 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran |  | 2016-01-17 | 2022-08-03 ([RU 2022 435](https://fedlex.data.admin.ch/eli/oc/2022/435)) |
 | [946.231.148.9](946.231.148.9%20Ordinanza%20che%20istituisce%20misure%20riguardanti%20il%20Libano.md) | Ordinanza del 1° novembre 2006 che istituisce misure riguardanti il Libano |  | 2006-11-02 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [946.231.149.82](946.231.149.82%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Libia.md) | Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia |  | 2011-03-31 | 2022-01-14 ([RU 2022 6](https://fedlex.data.admin.ch/eli/oc/2022/6)) |
