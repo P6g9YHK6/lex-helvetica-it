@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [193.9](193.9%20Legge%20federale%20su%20misure%20di%20promozione%20civile%20della%20pace%20e%20di%20rafforzamento%20dei%20diritti%20dell%27uomo.md) | Legge federale del 19 dicembre 2003 su misure di promozione civile della pace e di rafforzamento dei diritti dell'uomo |  | 2004-05-01 | 2022-01-01 ([RU 2021 662](https://fedlex.data.admin.ch/eli/oc/2021/662)) |
+| [193.9](193.9%20Legge%20federale%20su%20misure%20di%20promozione%20civile%20della%20pace%20e%20di%20rafforzamento%20dei%20diritti%20dell%27uomo.md) | Legge federale del 19 dicembre 2003 su misure di promozione civile della pace e di rafforzamento dei diritti dell'uomo |  | 2004-05-01 | 2023-01-01 ([RU 2022 317](https://fedlex.data.admin.ch/eli/oc/2022/317)) |
