@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.212.1](172.212.1%20Ordinanza%20sull%27organizzazione%20del%20Dipartimento%20federale%20dell%27interno%20%28OOrg-DFI%29.md) | Ordinanza del 28 giugno 2000 sull'organizzazione del Dipartimento federale dell'interno (OOrg-DFI) | OOrg-DFI | 2000-08-01 | 2022-01-01 ([RU 2021 751](https://fedlex.data.admin.ch/eli/oc/2021/751)) |
+| [172.212.1](172.212.1%20Ordinanza%20sull%27organizzazione%20del%20Dipartimento%20federale%20dell%27interno%20%28OOrg-DFI%29.md) | Ordinanza del 28 giugno 2000 sull'organizzazione del Dipartimento federale dell'interno (OOrg-DFI) | OOrg-DFI | 2000-08-01 | 2023-01-01 ([RU 2022 723](https://fedlex.data.admin.ch/eli/oc/2022/723)) |
