@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 127](https://img.shields.io/badge/Atti-127-A3261F)
+![Atti: 126](https://img.shields.io/badge/Atti-126-A3261F)
 
 ## Atti
 
@@ -46,7 +46,6 @@
 | [0.946.292.492.6](0.946.292.492.6%20Accordo%20con%20il%20Governo%20della%20Repubblica%20popolare%20Cinese%20sul%20reciproco%20riconoscimento%E2%80%A6%20%282017%29.md) | Accordo del 16 gennaio 2017 tra il Consiglio federale svizzero e il Governo della Repubblica popolare Cinese sul reciproco riconoscimento del programma per operatori economici autorizzati in Svizzera e del programma «Enterprise Credit Management» in Cina |  | 2017-09-01 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [0.946.292.721](0.946.292.721%20Accordo%20concernente%20il%20commercio%2C%20la%20protezione%20degli%20investimenti%20e%20la%20cooperazione%20tecnica%20con%E2%80%A6%20%281962%29.md) | Accordo del 18 ottobre 1962 concernente il commercio, la protezione degli investimenti e la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica del Congo-Brazzaville |  | 1964-07-11 | 1964-08-06 ([RU 1964 639](https://fedlex.data.admin.ch/eli/oc/1964/633_633_639)) |
 | [0.946.292.891](0.946.292.891%20Accordo%20concernente%20il%20commercio%2C%20la%20protezione%20degli%20investimenti%20e%20la%20cooperazione%20tecnica%20con%E2%80%A6%20%281962%29.md) | Accordo del 26 giugno 1962 concernente il commercio, la protezione degli investimenti e la cooperazione tecnica tra la Confederazione Svizzera e la Repubblica di Costa d'Avorio |  | 1962-12-18 | 1962-12-18 ([RU 1963 280](https://fedlex.data.admin.ch/eli/oc/1963/270_266_280)) |
-| [0.946.292.941](0.946.292.941%20Accordo%20commerciale%20con%20la%20Repubblica%20di%20Cuba%20%281954%29.md) | Accordo commerciale del 30 marzo 1954 tra la Confederazione Svizzera e la Repubblica di Cuba |  | 1954-04-14 | 2020-01-01 ([RU 2020 621](https://fedlex.data.admin.ch/eli/oc/2020/117)) |
 | [0.946.293.141](0.946.293.141%20Protocollo%20aggiuntivo%20al%20Trattato%20d%27amicizia%2C%20di%20commercio%20e%20di%20domicilio%20tra%20la%20Danimarca%E2%80%A6%20%281991%29.md) | Protocollo aggiuntivo del 28 agosto 1991 al Trattato d'amicizia, di commercio e di domicilio tra la Danimarca e la Svizzera del 10 febbraio 1875 |  | 1991-08-28 | 1991-08-28 ([RU 1991 2224](https://fedlex.data.admin.ch/eli/oc/1991/2224_2224_2224)) |
 | [0.946.293.142](0.946.293.142%20Accordo%20tra%20il%20Governo%20Svizzero%20da%20una%20parte%2C%20il%20Governo%20della%20Danimarca%E2%80%A6%20%28con%20Protocollo%20e%20All.%29.md) | Accordo del 12 gennaio 1994 tra il Governo Svizzero da una parte, il Governo della Danimarca ed il Governo autonomo delle Isole Färöer dall'altra, sul libero scambio tra la Svizzera e le Isole Färöer (con Protocollo e All.) |  | 1995-03-01 | 1995-03-01 ([RU 1995 3924](https://fedlex.data.admin.ch/eli/oc/1995/3924_3924_3924)) |
 | [0.946.293.211](0.946.293.211%20Accordo%20commerciale%20provvisorio%20con%20l%27Egitto%20%281930%29.md) | Accordo commerciale provvisorio del 19 aprile 1930 tra la Svizzera e l'Egitto |  | 1930-04-19 | 1930-04-19 ([RU 46 327](https://fedlex.data.admin.ch/eli/oc/46/317_321_327)) |
