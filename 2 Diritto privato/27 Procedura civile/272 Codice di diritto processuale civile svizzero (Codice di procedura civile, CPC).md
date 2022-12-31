@@ -3,8 +3,8 @@ sr: "272"
 title: "Codice di diritto processuale civile svizzero del 19 dicembre 2008 (Codice di procedura civile, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20220701/it"
-version_date: "2022-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20230101/it"
+version_date: "2023-01-01"
 type: "Legge federale"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Codice di procedura civile, CPC)
 
-del 19 dicembre 2008 (Stato 1° luglio 2022) (Stato 1° luglio 2022)
+del 19 dicembre 2008 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -69,24 +69,25 @@ Salvo che la legge disponga altrimenti, l’organizzazione dei tribunali e delle
 - d. controversie secondo la legge federale del 19 dicembre 1986[^art_5-1] contro la concorrenza sleale, in quanto il valore litigioso ecceda 30 000 franchi o in quanto la Confederazione eserciti il suo diritto d’azione;
 - e.[^art_5-2] controversie secondo la legge federale del 13 giugno 2008[^art_5-3] sulla responsabilità civile in materia nucleare;
 - f. azioni giudiziali contro la Confederazione;
-- g. designazione di un controllore speciale secondo l’articolo 697*b* del Codice delle obbligazioni[^art_5-4] (CO);
-- h.[^art_5-5] controversie secondo la legge del 23 giugno 2006[^art_5-6] sugli investimenti collettivi, la legge del 19 giugno 2015[^art_5-7] sull’infrastruttura finanziaria e la legge del 15 giugno 2018[^art_5-8] sugli istituti finanziari;
-- i.[^art_5-9] controversie secondo la legge del 21 giugno 2013[^art_5-10] sulla protezione degli stemmi, la legge federale del 25 marzo 1954[^art_5-11] concernente la protezione dell’emblema e del nome della Croce Rossa e la legge federale del 15 dicembre 1961[^art_5-12] concernente la protezione dei nomi e degli emblemi dell’Organizzazione delle Nazioni Unite e d’altre organizzazioni intergovernative.
+- g.[^art_5-4] controversie riguardo all’istituzione e all’esecuzione di una verifica speciale secondo gli articoli 697*c–*697*h*<sup>bis</sup> del Codice delle obbligazioni (CO)[^art_5-5];
+- h.[^art_5-6] controversie secondo la legge del 23 giugno 2006[^art_5-7] sugli investimenti collettivi, la legge del 19 giugno 2015[^art_5-8] sull’infrastruttura finanziaria e la legge del 15 giugno 2018[^art_5-9] sugli istituti finanziari;
+- i.[^art_5-10] controversie secondo la legge del 21 giugno 2013[^art_5-11] sulla protezione degli stemmi, la legge federale del 25 marzo 1954[^art_5-12] concernente la protezione dell’emblema e del nome della Croce Rossa e la legge federale del 15 dicembre 1961[^art_5-13] concernente la protezione dei nomi e degli emblemi dell’Organizzazione delle Nazioni Unite e d’altre organizzazioni intergovernative.
 
 <sup>2</sup> Questo tribunale è parimenti competente per l’emanazione di provvedimenti cautelari prima della pendenza della causa.
 
 [^art_5-1]: [RS **241**](https://fedlex.data.admin.ch/eli/cc/1988/223_223_223)
 [^art_5-2]: Nuovo testo giusta l’all. 2 n. 1, in vigore dal 1° gen. 2022 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914); [RU **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); FF **2007** 5397).
 [^art_5-3]: [RS **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); FF **2008** 4673
-[^art_5-4]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
-[^art_5-5]: Nuovo testo giusta l’all. n. II 4 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 ([RU **2018** 5247](https://fedlex.data.admin.ch/eli/oc/2018/801), [**2019** 4631](https://fedlex.data.admin.ch/eli/oc/2019/762); [FF **2015** 7293](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
-[^art_5-6]: [RS **951.31**](https://fedlex.data.admin.ch/eli/cc/2006/822)
-[^art_5-7]: [RS **958.1**](https://fedlex.data.admin.ch/eli/cc/2015/853)
-[^art_5-8]: [RS **954.1**](https://fedlex.data.admin.ch/eli/cc/2018/801)
-[^art_5-9]: Introdotta dall’all. 3 n. II 3 della L del 21 giu. 2013 sulla protezione degli stemmi, in vigore dal 1° gen. 2017 ([RU **2015** 3679](https://fedlex.data.admin.ch/eli/oc/2015/613); [FF **2009** 7425](https://fedlex.data.admin.ch/eli/fga/2009/1471)).
-[^art_5-10]: [RS **232.21**](https://fedlex.data.admin.ch/eli/cc/2015/613)
-[^art_5-11]: [RS **232.22**](https://fedlex.data.admin.ch/eli/cc/1954/1297_1327_1355)
-[^art_5-12]: [RS **232.23**](https://fedlex.data.admin.ch/eli/cc/1962/455_461_475)
+[^art_5-4]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_5-5]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_5-6]: Nuovo testo giusta l’all. n. II 4 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 ([RU **2018** 5247](https://fedlex.data.admin.ch/eli/oc/2018/801), [**2019** 4631](https://fedlex.data.admin.ch/eli/oc/2019/762); [FF **2015** 7293](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
+[^art_5-7]: [RS **951.31**](https://fedlex.data.admin.ch/eli/cc/2006/822)
+[^art_5-8]: [RS **958.1**](https://fedlex.data.admin.ch/eli/cc/2015/853)
+[^art_5-9]: [RS **954.1**](https://fedlex.data.admin.ch/eli/cc/2018/801)
+[^art_5-10]: Introdotta dall’all. 3 n. II 3 della L del 21 giu. 2013 sulla protezione degli stemmi, in vigore dal 1° gen. 2017 ([RU **2015** 3679](https://fedlex.data.admin.ch/eli/oc/2015/613); [FF **2009** 7425](https://fedlex.data.admin.ch/eli/fga/2009/1471)).
+[^art_5-11]: [RS **232.21**](https://fedlex.data.admin.ch/eli/cc/2015/613)
+[^art_5-12]: [RS **232.22**](https://fedlex.data.admin.ch/eli/cc/1954/1297_1327_1355)
+[^art_5-13]: [RS **232.23**](https://fedlex.data.admin.ch/eli/cc/1962/455_461_475)
 
 ##### Art. 6 Tribunale commerciale <a id="art-6"></a>
 
@@ -883,7 +884,7 @@ Le decisioni in materia di anticipazione delle spese e di prestazione della cauz
 - e. la causa è stralciata dal ruolo in quanto priva di oggetto e la legge non prevede altrimenti;
 - f. altre circostanze speciali fanno apparire iniqua una ripartizione secondo l’esito della procedura.
 
-<sup>1</sup> <sup>bis</sup> In caso di reiezione di un’azione in materia di diritto societario volta a ottenere una prestazione a favore della società, il giudice può ripartire le spese giudiziarie secondo equità tra la società e l’attore.[^art_107-1]
+<sup>1bis</sup> In caso di reiezione di un’azione in materia di diritto societario volta a ottenere una prestazione a favore della società, il giudice può ripartire le spese giudiziarie secondo equità tra la società e l’attore.[^art_107-1]
 
 <sup>2</sup> Per motivi d’equità, le spese processuali non causate né da una parte né da terzi possono essere poste a carico del Cantone.
 
@@ -1399,7 +1400,7 @@ Se una parte si rifiuta indebitamente di cooperare, il giudice ne tiene conto ne
 
 - a. all’accertamento di fatti che potessero esporre lui stesso oppure una persona a lui vicina ai sensi dell’articolo 165 al rischio di essere sottoposto a un procedimento penale o di dover rispondere civilmente;
 - b. nella misura in cui si rendesse colpevole della violazione di un segreto secondo l’articolo 321 CP[^art_166-1]; sono eccettuati i revisori; tranne gli avvocati e gli ecclesiastici, è tuttavia tenuto a cooperare il terzo che sottostà a un obbligo di denuncia o è stato liberato dal segreto, salvo che renda verosimile che l’interesse al mantenimento del segreto prevale su quello all’accertamento della verità;
-- c. all’accertamento di fatti confidatigli nella sua qualità ufficiale o di cui è venuto a conoscenza nell’esercizio della sua funzione, se è un funzionario ai sensi dell’articolo 110 capoverso 3[^art_166-2] CP o membro di un’autorità; egli è però tenuto a deporre se sottostà a un obbligo di denuncia o è stato autorizzato a deporre dall’autorità a lui preposta;
+- c.[^art_166-2] all’accertamento di fatti confidatigli nella sua qualità ufficiale o di cui è venuto a conoscenza nell’esercizio della sua funzione, se è un funzionario ai sensi dell’articolo 110 capoverso 3 CP o membro di un’autorità, oppure di cui è venuto a conoscenza nell’esercizio della sua attività ausiliaria per un funzionario o un’autorità; egli è però tenuto a deporre se sottostà a un obbligo di denuncia o è stato autorizzato a deporre dall’autorità a lui preposta;
 - d.[^art_166-3] quando fosse chiamato a deporre in merito a fatti di cui è venuto a conoscenza nell’ambito della sua attività di difensore civico, di consulente matrimoniale o familiare, oppure di mediatore;
 - e. all’accertamento dell’identità dell’autore o all’accertamento del contenuto e delle fonti delle sue proprie informazioni, se è una persona che si occupa professionalmente della pubblicazione di informazioni nella parte redazionale di un periodico oppure un suo ausiliare.
 
@@ -1408,7 +1409,7 @@ Se una parte si rifiuta indebitamente di cooperare, il giudice ne tiene conto ne
 <sup>3</sup> Sono fatte salve le disposizioni speciali concernenti la comunicazione di dati previste dalla legislazione in materia di assicurazioni sociali.
 
 [^art_166-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_166-2]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; [RS **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
+[^art_166-2]: Nuovo testo giusta l’all. 1 n. 5 della L del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2023 ([RU **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232), [750](https://fedlex.data.admin.ch/eli/oc/2022/750); [FF **2017** 2563](https://fedlex.data.admin.ch/eli/fga/2017/647)).
 [^art_166-3]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 ([RU **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 489](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### Art. 167 Rifiuto indebito <a id="art-167"></a>
@@ -2234,14 +2235,15 @@ La procedura sommaria si applica segnatamente nelle seguenti questioni:
   - 4. vendita in blocco e modalità di vendita di immobili (art. 585 cpv. 3 e 619 CO),
   - 5. designazione di un perito per l’esame del conto dei profitti e delle perdite e del bilancio di una società in accomandita (art. 600 cpv. 3 CO),
   - 6.[^art_250-4] fissazione del termine in caso di numero insufficiente di membri o mancanza di organi (art. 731*b*, 819, 908 e 941*a* CO),
-  - 7.[^art_250-5] fornitura di ragguagli ad azionisti e creditori di una società anonima, a soci di una società a garanzia limitata e a soci di una società cooperativa (art. 697 cpv. 4, 802 cpv. 4, 857 cpv. 3 e 958*e* CO),
-  - 8. verifica speciale della società anonima (art. 697*a*–697*g* CO),
-  - 9. convocazione dell’assemblea generale di una società anonima o di una società cooperativa, iscrizione di un oggetto all’ordine del giorno e convocazione dell’assemblea dei soci di una società a garanzia limitata (art. 699 cpv. 4, 805 cpv. 5 n. 2 e 881 cpv. 3 CO),
-  - 10. designazione di un rappresentante della società in caso di contestazione delle deliberazioni assembleari da parte dell’amministrazione (art. 706*a* cpv. 2, 808*c* e 891 cpv. 1 CO),
-  - 11. nomina e revoca dell’ufficio di revisione (art. 731*b* CO),
+  - 7.[^art_250-5] ordine di fornire ragguagli a creditori e azionisti, a soci di una società a garanzia limitata e a soci di una società cooperativa (art. 697*b*, 802 cpv. 4, 857 cpv. 3 e 958*e* CO),
+  - 8.[^art_250-6] verifica speciale (art. 697*c–*697*h*<sup>bis</sup> CO),
+  - 9.[^art_250-7] convocazione dell’assemblea generale, iscrizione di un oggetto all’ordine del giorno e iscrizione di proposte e delle relative motivazioni nella convocazione dell’assemblea generale (art. 699 cpv. 5, 699*b* cpv. 4, 805 cpv. 5 n. 2 e 3 e 881 cpv. 3 CO),
+  - 10.[^art_250-8] designazione di un rappresentante della società o della società cooperativa in caso di contestazione delle deliberazioni assembleari da parte dell’amministrazione (art. 706*a* cpv. 2, 808*c* e 891 cpv. 1 CO),
+  - 11.[^art_250-9] nomina e revoca dell’ufficio di revisione (art. 731*b*, 819 e 908 CO),
   - 12. deposito degli importi dovuti in caso di liquidazione (art. 744, 770, 826 cpv. 2 e 913 CO),
   - 13. revoca dell’amministrazione e dell’ufficio di revisione di una società cooperativa (art. 890 cpv. 2 CO),
-  - 14.[^art_250-6] la reiscrizione nel registro di commercio di un ente giuridico cancellato (art. 935 CO);
+  - 14.[^art_250-10] la reiscrizione nel registro di commercio di un ente giuridico cancellato (art. 935 CO),
+  - 15.[^art_250-11] pronuncia dello scioglimento della società e della sua liquidazione secondo le prescrizioni applicabili al fallimento (art. 731*b*, 819 e 908 CO);
 - c.
   titoli di credito:
   - 1. ammortamento di titoli (art. 981 CO),
@@ -2254,8 +2256,13 @@ La procedura sommaria si applica segnatamente nelle seguenti questioni:
 [^art_250-2]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; [RS **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
 [^art_250-3]: Nuovo testo giusta l’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 [^art_250-4]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 ([RU **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [FF **2014** 7505](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
-[^art_250-5]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 ([RU **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [FF **2014** 7505](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
-[^art_250-6]: Introdotto dall’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_250-5]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_250-6]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_250-7]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_250-8]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_250-9]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_250-10]: Introdotto dall’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_250-11]: Introdotto dall’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109), [110](https://fedlex.data.admin.ch/eli/oc/2022/110); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### Art. 251 Legge federale dell’11 aprile 1889 sulla esecuzione e sul fallimento <a id="art-251"></a>
 
@@ -2759,7 +2766,7 @@ Il contratto di mantenimento o la decisione che fissa contributi di mantenimento
 
 [^art_301a-1]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 ([RU **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 489](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-#### Capitolo 2: Procedura sommaria: campo d’applicazione**[^capitolo_2_procedura_sommaria_campo_d_ap-1]**
+#### Capitolo 2: Procedura sommaria: campo d’applicazione[^capitolo_2_procedura_sommaria_campo_d_ap-1]
 
 [^capitolo_2_procedura_sommaria_campo_d_ap-1]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 ([RU **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 489](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
@@ -2779,7 +2786,7 @@ Il contratto di mantenimento o la decisione che fissa contributi di mantenimento
 [^art_302-4]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 [^art_302-5]: [RS **211.222.32**](https://fedlex.data.admin.ch/eli/cc/2009/379)
 
-#### Capitolo 3: Azione di mantenimento e di paternità**[^capitolo_3_azione_di_mantenimento_e_di_p-1]**
+#### Capitolo 3: Azione di mantenimento e di paternità[^capitolo_3_azione_di_mantenimento_e_di_p-1]
 
 [^capitolo_3_azione_di_mantenimento_e_di_p-1]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 ([RU **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 489](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
@@ -2830,7 +2837,7 @@ Alla procedura si applicano per analogia gli articoli 272 e 273.
 
 Alla procedura di scioglimento e di annullamento dell’unione domestica registrata si applicano per analogia le disposizioni sulla procedura di divorzio.
 
-#### Capitolo 3:**[^capitolo_3_interessi_dei_figli_nella_pro-1]** Interessi dei figli nella procedura in materia di unione domestica registrata
+#### Capitolo 3:[^capitolo_3_interessi_dei_figli_nella_pro-1] Interessi dei figli nella procedura in materia di unione domestica registrata
 
 [^capitolo_3_interessi_dei_figli_nella_pro-1]: Introdotto dall’all. n. 2 della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 ([RU **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 793](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
@@ -3302,7 +3309,7 @@ L’arbitrato può vertere su qualsiasi pretesa su cui le parti possono disporre
 
 [^art_356-1]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
-### Titolo secondo: Patto e clausole d’arbitrato**[^titolo_secondo_patto_e_clausole_d_arbitr-1]**
+### Titolo secondo: Patto e clausole d’arbitrato[^titolo_secondo_patto_e_clausole_d_arbitr-1]
 
 [^titolo_secondo_patto_e_clausole_d_arbitr-1]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
@@ -3714,7 +3721,7 @@ Il coordinamento di disposizioni di altri nuovi atti normativi con il presente C
 
 ### Titolo terzo: Disposizioni transitorie
 
-#### Capitolo 1: Disposizioni transitorie del 19 dicembre 2008**[^capitolo_1_disposizioni_transitorie_del_-1]**
+#### Capitolo 1: Disposizioni transitorie del 19 dicembre 2008[^capitolo_1_disposizioni_transitorie_del_-1]
 
 [^capitolo_1_disposizioni_transitorie_del_-1]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 ([RU **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [FF **2012** 5043](https://fedlex.data.admin.ch/eli/fga/2012/860)[5055](https://fedlex.data.admin.ch/eli/fga/2012/862)).
 
@@ -3744,7 +3751,7 @@ La validità di una proroga di foro si determina in base al diritto in vigore al
 
 <sup>4</sup> Ai procedimenti davanti al tribunale statale competente ai sensi dell’articolo 356, se già pendenti al momento dell’entrata in vigore del presente Codice, continua ad applicarsi il diritto previgente.
 
-#### Capitolo 2:**[^capitolo_2_disposizione_transitoria_dell-1]** Disposizione transitoria della modifica del 28 settembre 2012
+#### Capitolo 2:[^capitolo_2_disposizione_transitoria_dell-1] Disposizione transitoria della modifica del 28 settembre 2012
 
 [^capitolo_2_disposizione_transitoria_dell-1]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 ([RU **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [FF **2012** 5043](https://fedlex.data.admin.ch/eli/fga/2012/860)[5055](https://fedlex.data.admin.ch/eli/fga/2012/862)).
 
@@ -3752,7 +3759,7 @@ La validità di una proroga di foro si determina in base al diritto in vigore al
 
 Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del 28 settembre 2012 del presente Codice gli atti procedurali compiuti dall’entrata in vigore della stessa sono retti dal nuovo diritto.
 
-#### Capitolo 3:**[^capitolo_3_disposizione_transitoria_dell-1]** Disposizione transitoria della modifica del 20 marzo 2015
+#### Capitolo 3:[^capitolo_3_disposizione_transitoria_dell-1] Disposizione transitoria della modifica del 20 marzo 2015
 
 [^capitolo_3_disposizione_transitoria_dell-1]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 ([RU **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 489](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
@@ -3762,7 +3769,7 @@ Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
 
 <sup>2</sup> Le parti possono presentare nuove conclusioni sulle questioni toccate dal cambiamento del diritto applicabile; i punti della decisione che non sono stati impugnati rimangono vincolanti, a meno che siano così strettamente connessi con le conclusioni non ancora giudicate da giustificare una decisione complessiva.
 
-#### Capitolo 4:**[^capitolo_4_disposizione_transitoria_dell-1]** Disposizione transitoria della modifica del 19 giugno 2015
+#### Capitolo 4:[^capitolo_4_disposizione_transitoria_dell-1] Disposizione transitoria della modifica del 19 giugno 2015
 
 [^capitolo_4_disposizione_transitoria_dell-1]: Introdotto dall’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
@@ -3772,7 +3779,7 @@ Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
 
 <sup>2</sup> Le parti possono presentare nuove conclusioni sulle questioni toccate dal cambiamento del diritto applicabile; i punti della sentenza che non sono stati impugnati rimangono vincolanti, a meno che siano così strettamente connessi con le conclusioni non ancora giudicate da giustificare una decisione complessiva.
 
-#### Capitolo 5:**[^capitolo_5_disposizione_transitoria_dell-1]** Disposizione transitoria della modifica del 14 dicembre 2018
+#### Capitolo 5:[^capitolo_5_disposizione_transitoria_dell-1] Disposizione transitoria della modifica del 14 dicembre 2018
 
 [^capitolo_5_disposizione_transitoria_dell-1]: Introdotto dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 ([RU **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6267](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
@@ -3820,7 +3827,7 @@ Le leggi federali qui appresso sono modificate come segue:
 
 #### 1. Coordinamento del Codice di procedura civile con la nuova legge federale sulla responsabilità civile in materia nucleare
 
-*Indipendentemente dal fatto che entri prima in vigore la legge federale del 13 gi**u**gno 2008*[^1_coordinamento_del_codice_di_procedura_-1] *sulla responsabilità civile in materia nucleare (nuova LRCN) o il Codice di procedura civile del 19 dicembre 2008* *(CPC), alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modif**i**cato come segue:*
+*Indipendentemente dal fatto che entri prima in vigore la legge federale del 13 giugno 2008*[^1_coordinamento_del_codice_di_procedura_-1] *sulla responsabilità civile in materia nucleare (nuova LRCN) o il Codice di procedura civile del 19 dicembre 2008* *(CPC), alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue:*
 
 [^1_coordinamento_del_codice_di_procedura_-1]: [RS **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43). In vigore dal 1° gen. 2022; [RU **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43), pubblicata il 27 gen. 2022.
 
@@ -3836,7 +3843,7 @@ Le leggi federali qui appresso sono modificate come segue:
 
 #### 3. Coordinamento con la modifica del CC del 19 dicembre 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione)
 
-*Indipendentemente dal fatto che entri prima in vigore la modifica del CC del 19 dicembre 2008*[^3_coordinamento_con_la_modifica_del_cc_d-1] *(Protezione degli adulti, diritto delle persone e diritto della filiazi**o**ne) o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue:*
+*Indipendentemente dal fatto che entri prima in vigore la modifica del CC del 19 dicembre 2008*[^3_coordinamento_con_la_modifica_del_cc_d-1] *(Protezione degli adulti, diritto delle persone e diritto della filiazione) o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue:*
 
 [^3_coordinamento_con_la_modifica_del_cc_d-1]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
