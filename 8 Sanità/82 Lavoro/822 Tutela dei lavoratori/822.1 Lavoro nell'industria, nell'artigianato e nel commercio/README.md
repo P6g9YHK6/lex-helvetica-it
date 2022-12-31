@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -17,7 +17,6 @@
 | [822.113](822.113%20Ordinanza%203%20concernente%20la%20legge%20sul%20lavoro%20%28OLL%203%29%20%28Tutela%20della%20salute%29.md) | Ordinanza 3 del 18 agosto 1993 concernente la legge sul lavoro (OLL 3) (Tutela della salute) | OLL 3 | 1993-10-01 | 2015-10-01 ([RU 2015 1079](https://fedlex.data.admin.ch/eli/oc/2015/214)) |
 | [822.114](822.114%20Ordinanza%204%20concernente%20la%20legge%20sul%20lavoro%20%28OLL%204%29%20%28Aziende%20industriali%2C%20approvazione%20dei%20piani%E2%80%A6.md) | Ordinanza 4 del 18 agosto 1993 concernente la legge sul lavoro (OLL 4) (Aziende industriali, approvazione dei piani e permesso d'esercizio) | OLL 4 | 1993-10-01 | 2015-05-01 ([RU 2015 1085](https://fedlex.data.admin.ch/eli/oc/2015/215)) |
 | [822.115](822.115%20Ordinanza%205%20concernente%20la%20legge%20sul%20lavoro%20%28Ordinanza%20sulla%20protezione%20dei%20giovani%20lavoratori%2C%20OLL%E2%80%A6.md) | Ordinanza 5 del 28 settembre 2007 concernente la legge sul lavoro (Ordinanza sulla protezione dei giovani lavoratori, OLL 5) | OLL 5 | 2008-01-01 | 2018-07-01 ([RU 2018 1841](https://fedlex.data.admin.ch/eli/oc/2018/275)) |
-| [822.115.2](822.115.2%20Ordinanza%20del%20DEFR%20sui%20lavori%20pericolosi%20per%20i%20giovani%20%282007%29.md) | Ordinanza del DEFR del 4 dicembre 2007 sui lavori pericolosi per i giovani |  | 2008-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [822.115.4](822.115.4%20Ordinanza%20del%20DEFR%20sulle%20deroghe%20al%20divieto%20del%20lavoro%20notturno%20e%20domenicale%20durante%20la%20formazione%E2%80%A6.md) | Ordinanza del DEFR del 21 aprile 2011 sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base |  | 2011-05-15 | 2022-08-01 ([RU 2022 308](https://fedlex.data.admin.ch/eli/oc/2022/308)) |
 | [822.116](822.116%20Ordinanza%20sulla%20qualifica%20degli%20specialisti%20della%20sicurezza%20sul%20lavoro.md) | Ordinanza del 25 novembre 1996 sulla qualifica degli specialisti della sicurezza sul lavoro |  | 1997-01-01 | 2007-01-01 ([RU 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [822.117](822.117%20Ordinanza%20sugli%20emolumenti%20per%20il%20rilascio%20di%20permessi%20concernenti%20la%20durata%20del%20lavoro%E2%80%A6%20%28OEm-LL%29.md) | Ordinanza sugli emolumenti per il rilascio di permessi concernenti la durata del lavoro conformemente alla legge sul lavoro (OEm-LL) | OEm-LL | 2006-08-01 | 2018-01-01 ([RU 2017 3345](https://fedlex.data.admin.ch/eli/oc/2017/362)) |
