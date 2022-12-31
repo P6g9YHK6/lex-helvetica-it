@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [510.62](510.62%20Legge%20federale%20sulla%20geoinformazione%20%28Legge%20sulla%20geoinformazione%2C%20LGI%29.md) | Legge federale del 5 ottobre 2007 sulla geoinformazione (Legge sulla geoinformazione, LGI) | LGI | 2008-07-01 | 2009-10-01 ([RU 2009 4721](https://fedlex.data.admin.ch/eli/oc/2009/552)) |
+| [510.62](510.62%20Legge%20federale%20sulla%20geoinformazione%20%28Legge%20sulla%20geoinformazione%2C%20LGI%29.md) | Legge federale del 5 ottobre 2007 sulla geoinformazione (Legge sulla geoinformazione, LGI) | LGI | 2008-07-01 | 2023-01-01 ([RU 2021 654](https://fedlex.data.admin.ch/eli/oc/2021/654)) |
 | [510.620](510.620%20Ordinanza%20sulla%20geoinformazione%20%28OGI%29.md) | Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI) | OGI | 2008-07-01 | 2022-11-01 ([RU 2022 487](https://fedlex.data.admin.ch/eli/oc/2022/487)) |
 | [510.620.1](510.620.1%20Ordinanza%20dell%27Ufficio%20federale%20di%20topografia%20sulla%20geoinformazione%20%28OGI-swisstopo%29.md) | Ordinanza dell'Ufficio federale di topografia del 26 maggio 2008 sulla geoinformazione (OGI-swisstopo) | OGI-swisstopo | 2008-07-01 | 2017-07-01 ([RU 2017 3341](https://fedlex.data.admin.ch/eli/oc/2017/360)) |
 | [510.620.2](510.620.2%20Ordinanza%20del%20DDPS%20sugli%20emolumenti%20dell%E2%80%99Ufficio%20federale%20di%20topografia%20%28OEm-swisstopo%29.md) | Ordinanza del DDPS del 3 aprile 2020 sugli emolumenti dell’Ufficio federale di topografia (OEm-swisstopo) |  | 2021-03-01 | 2021-03-01 ([RU 2021 38](https://fedlex.data.admin.ch/eli/oc/2021/38)) |
