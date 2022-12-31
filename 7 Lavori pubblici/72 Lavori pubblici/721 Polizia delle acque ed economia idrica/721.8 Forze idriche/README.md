@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [721.80](721.80%20Legge%20federale%20sull%27utilizzazione%20delle%20forze%20idriche%20%28Legge%20sulle%20forze%20idriche%2C%20LUFI%29.md) | Legge federale del 22 dicembre 1916 sull'utilizzazione delle forze idriche (Legge sulle forze idriche, LUFI) | LUFI | 1918-01-01 | 2021-01-01 ([RU 1993 877](https://fedlex.data.admin.ch/eli/oc/1993/877_877_877)) |
+| [721.80](721.80%20Legge%20federale%20sull%27utilizzazione%20delle%20forze%20idriche%20%28Legge%20sulle%20forze%20idriche%2C%20LUFI%29.md) | Legge federale del 22 dicembre 1916 sull'utilizzazione delle forze idriche (Legge sulle forze idriche, LUFI) | LUFI | 1918-01-01 | 2023-01-01 ([RU 2022 729](https://fedlex.data.admin.ch/eli/oc/2022/729)) |
 | [721.801](721.801%20Ordinanza%20sull%27utilizzazione%20delle%20forze%20idriche%20%28OUFI%29.md) | Ordinanza del 2 febbraio 2000 sull'utilizzazione delle forze idriche (OUFI) | OUFI | 2000-03-01 | 2020-01-01 ([RU 2019 3103](https://fedlex.data.admin.ch/eli/oc/2019/570)) |
 | [721.821](721.821%20Ordinanza%20sull%27indennizzo%20delle%20perdite%20subite%20nell%27utilizzazione%20delle%20forze%20idriche%20%28OIFI%29.md) | Ordinanza del 25 ottobre 1995 sull'indennizzo delle perdite subite nell'utilizzazione delle forze idriche (OIFI) | OIFI | 1995-11-15 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [721.831](721.831%20Ordinanza%20sul%20calcolo%20del%20canone%20per%20i%20diritti%20d%27acqua%20%28ODA%29.md) | Ordinanza del 12 febbraio 1918 sul calcolo del canone per i diritti d'acqua (ODA) | ODA | 1918-01-01 | 1986-01-01 ([RU 1986 1789](https://fedlex.data.admin.ch/eli/oc/1986/1789_1789_1789)) |
