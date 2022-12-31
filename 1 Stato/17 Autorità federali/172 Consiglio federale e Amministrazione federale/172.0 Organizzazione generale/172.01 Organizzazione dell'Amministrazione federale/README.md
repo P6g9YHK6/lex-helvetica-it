@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -16,6 +16,7 @@
 | [172.010.311](172.010.311%20Ordinanza%20sull%27organizzazione%20dell%27Istituto%20federale%20della%20propriet%C3%A0%20intellettuale%20%28OIPI%29.md) | Ordinanza del 25 ottobre 1995 sull'organizzazione dell'Istituto  federale della proprietà intellettuale (OIPI) | OIPI | 1996-01-01 | 2010-10-01 ([RU 2010 3867](https://fedlex.data.admin.ch/eli/oc/2010/559)) |
 | [172.010.321](172.010.321%20Ordinanza%20sullo%20statuto%20del%20personale%20dell%27Istituto%20federale%20della%20propriet%C3%A0%20intellettuale%20%28OPer-IPI%29.md) | Ordinanza del 30 settembre 1996 sullo statuto del personale  dell'Istituto federale della proprietà intellettuale (OPer-IPI) | OPer-IPI | 1997-01-01 | 2010-10-01 ([RU 2010 3867](https://fedlex.data.admin.ch/eli/oc/2010/559)) |
 | [172.010.331](172.010.331%20Ordinanza%20sul%20Servizio%20di%20trasporto%20aereo%20della%20Confederazione%20%28O-STAC%29.md) | Ordinanza del 24 giugno 2009 sul Servizio di trasporto aereo della Confederazione (O-STAC) | O-STAC | 2010-01-01 | 2019-01-01 ([RU 2018 3351](https://fedlex.data.admin.ch/eli/oc/2018/544)) |
+| [172.010.422](172.010.422%20Ordinanza%20sul%20Comitato%20nazionale%20contro%20il%20terrorismo%20%28OCNAT%29.md) | Ordinanza del 23 novembre 2022 sul Comitato nazionale contro il terrorismo (OCNAT) | OCNAT | 2023-01-01 | 2023-01-01 ([RU 2022 765](https://fedlex.data.admin.ch/eli/oc/2022/765)) |
 | [172.010.441](172.010.441%20Ordinanza%20sulla%20gestione%20elettronica%20degli%20affari%20nell%27Amministrazione%20federale%20%28Ordinanza%20GEVER%29.md) | Ordinanza del 3 aprile 2019 sulla gestione elettronica degli affari nell'Amministrazione federale (Ordinanza GEVER) |  | 2020-04-01 | 2021-01-01 ([RU 2020 5871](https://fedlex.data.admin.ch/eli/oc/2020/988)) |
 | [172.010.442](172.010.442%20Ordinanza%20sul%20trattamento%20di%20dati%20personali%20derivanti%20dall%E2%80%99utilizzazione%20dell%E2%80%99infrastruttura%E2%80%A6.md) | Ordinanza sul trattamento di dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica della Confederazione |  | 2012-04-01 | 2021-01-01 ([RU 2020 5871](https://fedlex.data.admin.ch/eli/oc/2020/988)) |
 | [172.010.58](172.010.58%20Ordinanza%20sul%20coordinamento%20della%20trasformazione%20digitale%20e%20la%20governance%20delle%20TIC%20in%20seno%E2%80%A6.md) | Ordinanza del 25 novembre 2020 sul coordinamento della trasformazione digitale e la governance delle TIC in seno all'Amministrazione federale (Ordinanza sulla trasformazione digitale e l'informatica, OTDI) | OTDI | 2021-01-01 | 2022-01-01 ([RU 2021 800](https://fedlex.data.admin.ch/eli/oc/2021/800)) |
