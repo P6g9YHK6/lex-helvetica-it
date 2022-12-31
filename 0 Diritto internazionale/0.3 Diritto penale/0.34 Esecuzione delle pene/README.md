@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [0.343.1](0.343.1%20Protocollo%20addizionale%20alla%20Convenzione%20sul%20trasferimento%20dei%20condannati%20%281997%29.md) | Protocollo addizionale del 18 dicembre 1997 alla Convenzione sul trasferimento dei condannati |  | 2004-10-01 | 2020-05-05 ([RU 2020 1567](https://fedlex.data.admin.ch/eli/oc/2020/314)) |
 | [0.343.11](0.343.11%20Protocollo%20di%20emendamento%20del%20Protocollo%20addizionale%20alla%20Convenzione%20sul%20trasferimento%E2%80%A6%20%282017%29.md) | Protocollo del 22 novembre 2017 di emendamento del Protocollo addizionale alla Convenzione sul trasferimento dei condannati |  | 2020-01-01 | 2020-01-01 ([RU 2019 5023](https://fedlex.data.admin.ch/eli/oc/2019/794)) |
 | [0.344.168](0.344.168%20Accordo%20di%20reciprocit%C3%A0%20con%20le%20Barbados%20concernente%20la%20cooperazione%E2%80%A6%20%28sotto%20forma%20di%20uno%20scambio%20di%20note%29.md) | Accordo di reciprocità del 23 febbraio 2004 tra la Svizzera e le Barbados concernente la cooperazione nell'ambito del trasferimento dei condannati (sotto forma di uno scambio di note) |  | 2004-02-23 | 2004-02-23 ([RU 2004 3893](https://fedlex.data.admin.ch/eli/oc/2004/544)) |
+| [0.344.198](0.344.198%20Trattato%20con%20la%20Repubblica%20federativa%20del%20Brasile%20sul%20trasferimento%20dei%20condannati%20%282015%29.md) | Trattato del 23 novembre 2015tra la Confederazione Svizzera e la Repubblica federativa del Brasile sul trasferimento dei condannati |  | 2023-01-01 | 2023-01-01 ([RU 2022 716](https://fedlex.data.admin.ch/eli/oc/2022/716)) |
 | [0.344.294](0.344.294%20Convenzione%20con%20la%20Repubblica%20di%20Cuba%20sul%20trasferimento%20dei%20condannati%20%282006%29.md) | Convenzione del 27 luglio 2006 tra la Confederazione svizzera e la Repubblica di Cuba sul trasferimento dei condannati |  | 2011-07-01 | 2011-07-01 ([RU 2008 2531](https://fedlex.data.admin.ch/eli/oc/2008/360)) |
 | [0.344.318](0.344.318%20Convenzione%20sul%20trasferimento%20dei%20condannati%20con%20la%20Repubblica%20dominicana%20%282013%29.md) | Convenzione del 16 gennaio 2013 sul trasferimento dei condannati tra la Svizzera e la Repubblica dominicana |  | 2014-10-01 | 2014-10-01 ([RU 2014 3057](https://fedlex.data.admin.ch/eli/oc/2014/520)) |
 | [0.344.475](0.344.475%20Convenzione%20con%20la%20Repubblica%20del%20Kosovo%20sul%20trasferimento%20dei%20condannati%20%282012%29.md) | Convenzione del 14 maggio 2012 tra la Confederazione Svizzera e la Repubblica del Kosovo sul trasferimento dei condannati |  | 2014-05-11 | 2014-05-11 ([RU 2014 1005](https://fedlex.data.admin.ch/eli/oc/2014/230)) |
