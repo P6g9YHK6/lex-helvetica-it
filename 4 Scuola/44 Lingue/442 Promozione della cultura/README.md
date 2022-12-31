@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -24,4 +24,3 @@
 | [442.132.2](442.132.2%20Ordinanza%20del%20Consiglio%20di%20fondazione%20della%20Fondazione%20Pro%E2%80%A6%20%28Ordinanza%20sui%20sussidi%20di%20Pro%20Helvetia%29.md) | Ordinanza del Consiglio di fondazione della Fondazione Pro Helvetia del 22 ottobre 2020 sui sussidi (Ordinanza sui sussidi di Pro Helvetia) |  | 2020-12-01 | 2020-12-01 ([RU 2020 4759](https://fedlex.data.admin.ch/eli/oc/2020/859)) |
 | [442.132.3](442.132.3%20Ordinanza%20del%2027%20ottobre%20del%20Consiglio%20di%20fondazione%E2%80%A6%20%28Ordinanza%20sul%20personale%20di%20Pro%20Helvetia%29.md) | Ordinanza del 27 ottobre del Consiglio di fondazione sul personale della Fondazione Pro Helvetia (Ordinanza sul personale di Pro Helvetia) |  | 2012-01-01 | 2020-12-01 ([RU 2020 4585](https://fedlex.data.admin.ch/eli/oc/2020/815)) |
 | [442.133](442.133%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%20in%20favore%20del%20programma%20%C2%ABGiovani%20Talenti%E2%80%A6.md) | Ordinanza del DFI del 15 giugno 2022 concernente il regime di promozione in favore del programma «Giovani Talenti Musica» |  | 2022-08-01 | 2022-08-01 ([RU 2022 411](https://fedlex.data.admin.ch/eli/oc/2022/411)) |
-| [442.15](442.15%20Ordinanza%20sui%20provvedimenti%20nel%20settore%20della%20cultura%20secondo%20la%20legge%E2%80%A6%20%28Ordinanza%20COVID-19%20cultura%29.md) | Ordinanza del 14 ottobre 2020 sui provvedimenti nel settore della cultura secondo la legge COVID-19 (Ordinanza COVID-19 cultura) |  | 2020-09-26 | 2022-05-01 ([RU 2022 245](https://fedlex.data.admin.ch/eli/oc/2022/245)) |
