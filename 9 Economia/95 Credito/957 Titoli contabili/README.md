@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [957.1](957.1%20Legge%20federale%20sui%20titoli%20contabili%20%28Legge%20sui%20titoli%20contabili%2C%20LTCo%29.md) | Legge federale del 3 ottobre 2008 sui titoli contabili (Legge sui titoli contabili, LTCo) | LTCo | 2009-10-01 | 2021-02-01 ([RU 2021 33](https://fedlex.data.admin.ch/eli/oc/2021/33)) |
+| [957.1](957.1%20Legge%20federale%20sui%20titoli%20contabili%20%28Legge%20sui%20titoli%20contabili%2C%20LTCo%29.md) | Legge federale del 3 ottobre 2008 sui titoli contabili (Legge sui titoli contabili, LTCo) | LTCo | 2009-10-01 | 2023-01-01 ([RU 2022 732](https://fedlex.data.admin.ch/eli/oc/2022/732)) |
