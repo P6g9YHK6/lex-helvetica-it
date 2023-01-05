@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
+![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [0.814.012.131.9](0.814.012.131.9%20Accordo%20relativo%20all%E2%80%99attuazione%20dell%E2%80%99Accordo%20di%20Parigi%20sul%20clima%20con%20il%20Commonwealth%E2%80%A6%20%282021%29.md) | Accordo relativo all’attuazione del 11 novembre 2021 dell’Accordo di Parigi sul clima tra la Confederazione Svizzera e il Commonwealth della Dominica |  | 2022-01-10 | 2022-01-10 ([RU 2022 3](https://fedlex.data.admin.ch/eli/oc/2022/3)) |
 | [0.814.012.136.0](0.814.012.136.0%20Accordo%20relativo%20all%E2%80%99attuazione%20relativo%20all%E2%80%99attuazione%20dell%E2%80%99Accordo%20di%20Parigi%20con%20la%20Georgia%20%282021%29.md) | Accordo relativo all’attuazione del 18 ottobre 2021 relativo all’attuazione dell’Accordo di Parigi tra la Confederazione Svizzera e la Georgia |  | 2021-12-17 | 2022-08-16 ([RU 2022 449](https://fedlex.data.admin.ch/eli/oc/2022/449)) |
 | [0.814.012.136.3](0.814.012.136.3%20Accordo%20di%20cooperazione%20con%20la%20Repubblica%20del%20Ghana%20in%20vista%20dell%27attuazione%20dell%27Accordo%E2%80%A6%20%282020%29.md) | Accordo di cooperazione del 23 novembre 2020 tra la Confederazione Svizzera e la Repubblica del Ghana in vista dell'attuazione dell'Accordo di Parigi sul clima |  | 2021-01-22 | 2021-01-22 ([RU 2020 6589](https://fedlex.data.admin.ch/eli/oc/2020/1068)) |
+| [0.814.012.154.9](0.814.012.154.9%20Accordo%20con%20il%20Regno%20del%20Marocco%20in%20vista%20dell%E2%80%99attuazione%20dell%E2%80%99Accordo%20di%20Parigi%20sul%20clima%20%282022%29.md) | Accordo del 7 novembre 2022 tra la Confederazione Svizzera e il Regno del Marocco in vista dell’attuazione dell’Accordo di Parigi sul clima |  | 2023-01-06 | 2023-01-06 ([RU 2022 850](https://fedlex.data.admin.ch/eli/oc/2022/850)) |
 | [0.814.012.164.1](0.814.012.164.1%20Accordo%20di%20esecuzione%20relativo%20all%E2%80%99Accordo%20di%20Parigi%20con%20la%20Repubblica%20del%20Per%C3%B9%20%282020%29.md) | Accordo di esecuzione del 20 ottobre 2020 relativo all’Accordo di Parigi tra la Confederazione Svizzera e la Repubblica del Perù |  | 2021-08-01 | 2021-08-01 ([RU 2021 389](https://fedlex.data.admin.ch/eli/oc/2021/389)) |
 | [0.814.012.168.1](0.814.012.168.1%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Senegal%20in%20vista%20dell%E2%80%99attuazione%20dell%E2%80%99Accordo%E2%80%A6%20%282021%29.md) | Accordo del 6 luglio 2021 tra il Consiglio federale svizzero e il Governo della Repubblica del Senegal in vista dell’attuazione dell’Accordo di Parigi adottato nell’ambito della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici |  | 2021-09-04 | 2021-09-04 ([RU 2021 526](https://fedlex.data.admin.ch/eli/oc/2021/526)) |
 | [0.814.012.174.5](0.814.012.174.5%20Accordo%20relativo%20all%E2%80%99attuazione%20dell%E2%80%99Accordo%20di%20Parigi%20sul%20clima%20con%20il%20Regno%20di%20Thailandia%20%282022%29.md) | Accordo del 24 giugno 2022 relativo all’attuazione dell’Accordo di Parigi sul clima tra la Confederazione svizzera e il Regno di Thailandia |  | 2022-08-23 | 2022-08-23 ([RU 2022 433](https://fedlex.data.admin.ch/eli/oc/2022/433)) |
