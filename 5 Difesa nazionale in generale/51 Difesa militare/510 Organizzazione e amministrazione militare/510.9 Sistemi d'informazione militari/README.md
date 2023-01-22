@@ -8,6 +8,6 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [510.91](510.91%20Legge%20federale%20sui%20sistemi%20d%E2%80%99informazione%20militari%20%28LSIM%29.md) | Legge federale sui sistemi d’informazione militari (LSIM) | LSIM | 2010-01-01 | 2023-01-01 ([RU 2022 725](https://fedlex.data.admin.ch/eli/oc/2022/725)) |
+| [510.91](510.91%20Legge%20federale%20sui%20sistemi%20d%E2%80%99informazione%20militari%20%28LSIM%29.md) | Legge federale sui sistemi d’informazione militari (LSIM) | LSIM | 2010-01-01 | 2023-01-23 ([RU 2022 600](https://fedlex.data.admin.ch/eli/oc/2022/600)) |
 | [510.911](510.911%20Ordinanza%20sui%20sistemi%20d%E2%80%99informazione%20militari%20%28OSIM%29.md) | Ordinanza sui sistemi d’informazione militari (OSIM) | OSIM | 2010-01-01 | 2022-01-01 ([RU 2021 800](https://fedlex.data.admin.ch/eli/oc/2021/800)) |
 | [510.921](510.921%20Ordinanza%20sulla%20ciberdifesa%20militare%20%28OCDM%29.md) | Ordinanza del 30 gennaio 2019 sulla ciberdifesa militare (OCDM) | OCDM | 2019-03-01 | 2019-03-01 ([RU 2019 565](https://fedlex.data.admin.ch/eli/oc/2019/94)) |
