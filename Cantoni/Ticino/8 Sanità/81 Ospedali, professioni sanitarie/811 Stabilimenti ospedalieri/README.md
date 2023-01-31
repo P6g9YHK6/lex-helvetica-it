@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -15,3 +15,4 @@
 | [811.550](811.550%20Regolamento%20concernente%20i%20servizi%20di%20urgenza%20medica%20negli%20ospedali%20e%20nelle%20cliniche.md) | Regolamento concernente i servizi di urgenza medica negli ospedali e nelle cliniche |  | 2005-05-03 | 2005-05-03 |
 | [811.715](811.715%20Direttiva%20del%20Dipartimento%20della%20sanit%C3%A0%20e%20della%20socialit%C3%A0%20sui%20servizi%20di%20Emergenza%E2%80%A6%20%28categoria%20A%29.md) | Direttiva del Dipartimento della sanità e della socialità sui servizi di Emergenza e Pronto Soccorso (categoria A) |  | 2007-06-22 | 2007-06-22 |
 | [811.716](811.716%20Direttiva%20del%20Dipartimento%20della%20sanit%C3%A0%20e%20della%20socialit%C3%A0%20sui%20servizi%20di%20Pronto%20Soccorso%20%28categoria%20B%29.md) | Direttiva del Dipartimento della sanità e della socialità sui servizi di Pronto Soccorso (categoria B) |  | 2007-06-22 | 2007-06-22 |
+| [811.850](811.850%20Regolamento%20sulla%20qualit%C3%A0%20e%20la%20sicurezza%20delle%20strutture%20ospedaliere.md) | Regolamento sulla qualità e la sicurezza delle strutture ospedaliere |  | 2023-02-01 | 2023-02-01 |
