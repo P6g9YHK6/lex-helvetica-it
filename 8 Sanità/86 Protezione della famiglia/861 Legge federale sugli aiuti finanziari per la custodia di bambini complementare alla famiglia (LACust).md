@@ -2,8 +2,8 @@
 sr: "861"
 title: "Legge federale del 4 ottobre 2002 sugli aiuti finanziari per la custodia di bambini complementare alla famiglia (LACust)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20190201/it"
-version_date: "2019-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20230201/it"
+version_date: "2023-02-01"
 type: "Legge federale"
 adopted: "2002-10-04"
 in_force_since: "2003-02-01"
@@ -12,9 +12,9 @@ source_format: "xml"
 
 # Legge federale sugli aiuti finanziari per la custodia di bambini complementare alla famiglia
 
-(LACust)**[^preface-1]**
+(LACust)[^preface-1]
 
-del 4 ottobre 2002 (Stato 1° febbraio 2019)
+del 4 ottobre 2002 (Stato 1° febbraio 2023)
 
 [^preface-1]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 ([RU **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 5753](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
@@ -28,7 +28,7 @@ decreta:
 [^preamble-2]: [FF **2002** 3765](https://fedlex.data.admin.ch/eli/fga/2002/624)
 [^preamble-3]: [FF **2002** 3808](https://fedlex.data.admin.ch/eli/fga/2002/627)
 
-## Sezione 1:**[^sezione_1_scopo_e_misure-1]** Scopo e misure
+## Sezione 1:[^sezione_1_scopo_e_misure-1] Scopo e misure
 
 [^sezione_1_scopo_e_misure-1]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 ([RU **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 5753](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
@@ -42,7 +42,7 @@ decreta:
 - b. l’aumento dei sussidi cantonali e comunali destinati alla custodia di bambini complementare alla famiglia, se in tal modo si possono ridurre i costi di custodia a carico dei genitori;
 - c. progetti volti ad adeguare maggiormente ai bisogni dei genitori l’offerta di servizi per la custodia di bambini complementare alla famiglia.
 
-## Sezione 2: Aiuti finanziari per l’istituzione di posti per la custodia di bambini complementare alla famiglia e per progetti a carattere innovativo**[^sezione_2_aiuti_finanziari_per_l_istituz-1]**
+## Sezione 2: Aiuti finanziari per l’istituzione di posti per la custodia di bambini complementare alla famiglia e per progetti a carattere innovativo[^sezione_2_aiuti_finanziari_per_l_istituz-1]
 
 [^sezione_2_aiuti_finanziari_per_l_istituz-1]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 ([RU **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 5753](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
@@ -84,7 +84,7 @@ decreta:
 [^art_3-2]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 ([RU **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [FF **2010** 1445](https://fedlex.data.admin.ch/eli/fga/2010/288)).
 [^art_3-3]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 ([RU **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 5753](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
-## Sezione 2*a*:**[^sezione_2a_aiuti_finanziari_per_l_aument-1]** Aiuti finanziari per l’aumento dei sussidi e per progetti volti ad adeguare maggiormente ai bisogni dei genitori l’offerta di servizi per la custodia di bambini complementare alla famiglia
+## Sezione 2*a*:[^sezione_2a_aiuti_finanziari_per_l_aument-1] Aiuti finanziari per l’aumento dei sussidi e per progetti volti ad adeguare maggiormente ai bisogni dei genitori l’offerta di servizi per la custodia di bambini complementare alla famiglia
 
 [^sezione_2a_aiuti_finanziari_per_l_aument-1]: Introdotta dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 ([RU **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 5753](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
@@ -108,7 +108,7 @@ decreta:
 
 <sup>3</sup> I progetti devono soddisfare le esigenze qualitative cantonali.
 
-## Sezione 2*b*: Mezzi a disposizione, calcolo e durata degli aiuti finanziari**[^sezione_2b_mezzi_a_disposizione_calcolo_-1]**
+## Sezione 2*b*: Mezzi a disposizione, calcolo e durata degli aiuti finanziari[^sezione_2b_mezzi_a_disposizione_calcolo_-1]
 
 [^sezione_2b_mezzi_a_disposizione_calcolo_-1]: Introdotta dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 ([RU **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 5753](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
@@ -144,9 +144,9 @@ decreta:
 [^art_5-2]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 ([RU **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 5753](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 [^art_5-3]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 ([RU **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 5753](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
-## Sezione 3: Procedura**[^sezione_3_procedura-1]**
+## Sezione 3: Procedura[^sezione_3_procedura-1]
 
-[^sezione_3_procedura-1]: Nuovo testo giusta il n. 121 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^sezione_3_procedura-1]: Nuovo testo giusta l’all. n. 121 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 ([RU **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ### Art. 6[^art_6-1] Domande di aiuti finanziari <a id="art-6"></a>
 
@@ -200,9 +200,12 @@ L’UFAS concede gli aiuti finanziari di cui alla sezione 2 (art. 2 e 3) fino al
 
 ### Art. 9*b*[^art_9b-1] Proroga del termine di cui all’articolo 9*a* <a id="art-9b"></a>
 
-Il termine di cui all’articolo 9*a* è prorogato fino al 31 gennaio 2023.
+<sup>1</sup> Il termine di cui all’articolo 9*a* è prorogato fino al 31 gennaio 2023.
+
+<sup>2</sup> Il termine di cui all’articolo 9*a* è prorogato fino al 31 dicembre 2024.[^art_9b-2]
 
 [^art_9b-1]: Introdotto dal n. I della LF del 28 set. 2018, in vigore dal 1° feb. 2019 ([RU **2019** 349](https://fedlex.data.admin.ch/eli/oc/2019/58); [FF **2018** 2815](https://fedlex.data.admin.ch/eli/fga/2018/1271)[2843](https://fedlex.data.admin.ch/eli/fga/2018/1274)).
+[^art_9b-2]: Introdotto dal n. I della LF del 30 set. 2022, in vigore dal 1° feb. 2023 ([RU **2023** 35](https://fedlex.data.admin.ch/eli/oc/2023/35); [FF **2022** 1056](https://fedlex.data.admin.ch/eli/fga/2022/1056), [1254](https://fedlex.data.admin.ch/eli/fga/2022/1254)).
 
 ### Art. 10 Referendum, durata di validità ed entrata in vigore <a id="art-10"></a>
 
@@ -218,9 +221,12 @@ Il termine di cui all’articolo 9*a* è prorogato fino al 31 gennaio 2023.
 
 <sup>6</sup> La durata di validità della presente legge è prorogata di cinque anni dall’entrata in vigore della modifica del 16 giugno 2017.[^art_10-3]
 
-Data dell’entrata in vigore: 1° febbraio 2003[^art_10-4]
+<sup>7</sup> La durata di validità della presente legge è prorogata sino al 31 dicembre 2024.[^art_10-4]
+
+Data dell’entrata in vigore: 1° febbraio 2003[^art_10-5]
 
 [^art_10-1]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° feb. 2011 ([RU **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [FF **2010** 1445](https://fedlex.data.admin.ch/eli/fga/2010/288)).
 [^art_10-2]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° feb. 2015 al 31 gen. 2019 ([RU **2015** 513](https://fedlex.data.admin.ch/eli/oc/2015/70); [FF **2014** 5643](https://fedlex.data.admin.ch/eli/fga/2014/1496)[5667](https://fedlex.data.admin.ch/eli/fga/2014/1499)).
 [^art_10-3]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° lug. 2018 ([RU **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 5753](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
-[^art_10-4]: DCF del 9 dic. 2002.
+[^art_10-4]: Introdotto dal n. I della LF del 30 set. 2022, in vigore dal 1° feb. 2023 ([RU **2023** 35](https://fedlex.data.admin.ch/eli/oc/2023/35); [FF **2022** 1056](https://fedlex.data.admin.ch/eli/fga/2022/1056), [1254](https://fedlex.data.admin.ch/eli/fga/2022/1254)).
+[^art_10-5]: DCF del 9 dic. 2002.
