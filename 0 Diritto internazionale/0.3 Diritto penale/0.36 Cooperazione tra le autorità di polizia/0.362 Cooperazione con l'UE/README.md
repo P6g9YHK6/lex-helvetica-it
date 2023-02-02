@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 95](https://img.shields.io/badge/Atti-95-A3261F)
+![Atti: 96](https://img.shields.io/badge/Atti-96-A3261F)
 
 ## Atti
 
@@ -102,4 +102,5 @@
 | [0.362.381.012](0.362.381.012%20Scambio%20di%20note%20dell%E2%80%9911%20gennaio%202023%20con%20l%E2%80%99Unione%20europea%E2%80%A6%20%28Sviluppo%20dell%E2%80%99acquis%20di%20Schengen%29.md) | Scambio di note dell’11 gennaio 2023 tra la Svizzera e l’Unione europea concernente il recepimento della decisione di esecuzione (UE) 2022/2459 relativa all’applicazione di un aumento dei diritti per i visti nei confronti della Gambia (Sviluppo dell’acquis di Schengen) |  | 2023-01-11 | 2023-01-11 ([RU 2023 49](https://fedlex.data.admin.ch/eli/oc/2023/49)) |
 | [0.362.381.013](0.362.381.013%20Scambio%20di%20note%20con%20l%E2%80%99Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%E2%80%99acquis%20di%20Schengen%29.md) | Scambio di note del 21 dicembre 2022 tra la Svizzera e l’Unione europea concernente il recepimento della decisione (UE) 2022/2451 sulla piena applicazione delle disposizioni dell’acquis di Schengen nella Repubblica di Croazia (Sviluppo dell’acquis di Schengen) |  | 2022-12-21 | 2022-12-21 ([RU 2023 9](https://fedlex.data.admin.ch/eli/oc/2023/9)) |
 | [0.362.381.014](0.362.381.014%20Scambio%20di%20note%20dell%E2%80%9911%20gennaio%202023%20con%20l%E2%80%99Unione%20europea%E2%80%A6%20%28Sviluppo%20dell%E2%80%99acquis%20di%20Schengen%29.md) | Scambio di note dell’11 gennaio 2023 tra la Svizzera e l’Unione europea concernente il recepimento della decisione (UE) 2022/2512 relativa alla non accettazione dei documenti di viaggio della Federazione russa rilasciati in Ucraina e Georgia (Sviluppo dell’acquis di Schengen) |  | 2023-01-11 | 2023-01-11 ([RU 2023 50](https://fedlex.data.admin.ch/eli/oc/2023/50)) |
+| [0.362.381.015](0.362.381.015%20Scambio%20di%20note%20con%20l%E2%80%99Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%E2%80%99acquis%20di%20Schengen%29.md) | Scambio di note del 3 febbraio 2023 tra la Svizzera e l’Unione europea concernente il recepimento del regolamento delegato (UE) 2023/222 sulla sospensione temporanea dell’esenzione dall’obbligo del visto per tutti i cittadini di Vanuatu (Sviluppo dell’acquis di Schengen) |  | 2023-02-03 | 2023-02-03 ([RU 2023 69](https://fedlex.data.admin.ch/eli/oc/2023/69)) |
 | [0.362.381.022](0.362.381.022%20Scambio%20di%20note%20con%20l%E2%80%99Unione%20europea%20concernente%20il%20recepimento%E2%80%A6%20%28Sviluppo%20dell%E2%80%99acquis%20di%20Schengen%29.md) | Scambio di note del 24 aprile 2020 tra la Svizzera e l’Unione europea concernente il recepimento del regolamento (UE) 2020/493 sul sistema relativo ai documenti falsi e autentici online (FADO) e che abroga l’azione comune 98/700/GAI (Sviluppo dell’acquis di Schengen) |  | 2022-07-19 | 2022-07-19 ([RU 2023 498](https://fedlex.data.admin.ch/eli/oc/2023/498)) |
