@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 38](https://img.shields.io/badge/Atti-38-A3261F)
+![Atti: 37](https://img.shields.io/badge/Atti-37-A3261F)
 
 ## Atti
 
@@ -38,7 +38,6 @@
 | [916.443.110](916.443.110%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20proteggere%20le%20popolazioni%20di%20pollame%E2%80%A6.md) | Ordinanza dell’USAV del 9 aprile 2021 che istituisce misure destinate a proteggere le popolazioni di pollame da cortile dallʼinfluenza aviaria e a impedire la diffusione di tale epizoozia |  | 2021-04-10 | 2021-04-19 ([RU 2021 203](https://fedlex.data.admin.ch/eli/oc/2021/203)) |
 | [916.443.111](916.443.111%20Ordinanza%20del%20DFI%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%E2%80%A6%20%28OITE-UE-DFI%29.md) | Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Stati membri dell'UE, Islanda e Norvegia nonché Irlanda del Nord (OITE-UE-DFI) | OITE-UE-DFI | 2016-01-01 | 2021-04-21 ([RU 2021 206](https://fedlex.data.admin.ch/eli/oc/2021/206)) |
 | [916.443.112](916.443.112%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20l%27introduzione%20della%20dermatite%20nodulare%E2%80%A6%20%282017%29.md) | Ordinanza dell'USAV del 10 aprile 2017 che istituisce provvedimenti per evitare l'introduzione della dermatite nodulare contagiosa (Lumpy skin disease) da taluni Stati membri dell'Unione europea |  | 2017-04-12 | 2019-04-03 ([RU 2019 1083](https://fedlex.data.admin.ch/eli/oc/2019/206)) |
-| [916.443.113](916.443.113%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20prevenire%20l%27introduzione%20della%20malattia%E2%80%A6.md) | Ordinanza dell'USAV del 4 novembre 2016 che istituisce provvedimenti per prevenire l'introduzione della malattia del dimagrimento cronico (Chronic wasting disease) da Norvegia, Svezia e Finlandia |  | 2016-11-05 | 2017-12-02 ([RU 2017 6519](https://fedlex.data.admin.ch/eli/oc/2017/717)) |
 | [916.443.114](916.443.114%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20prevenire%20l%27introduzione%20della%20peste%20suina%E2%80%A6.md) | Ordinanza dell'USAV dell' 8 agosto 2017 che istituisce provvedimenti per prevenire l'introduzione della peste suina africana dalla Romania |  | 2017-08-10 | 2017-08-10 ([RU 2017 3971](https://fedlex.data.admin.ch/eli/oc/2017/471)) |
 | [916.443.116](916.443.116%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20evitare%20l%CA%BCulteriore%20diffusione%20dell%E2%80%99influenza%E2%80%A6%20%282021-804%29.md) | Ordinanza dell’USAV del 3 dicembre 2021 che istituisce misure destinate a evitare lʼulteriore diffusione dell’influenza aviaria |  | 2021-12-04 | 2022-03-16 ([RU 2022 170](https://fedlex.data.admin.ch/eli/oc/2022/170)) |
 | [916.443.116](916.443.116%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20evitare%20l%E2%80%99ulteriore%20diffusione%20dell%E2%80%99influenza%E2%80%A6%20%282022%29.md) | Ordinanza dell’USAV del 24 novembre 2022 che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria |  | 2022-11-25 | 2023-02-07 ([RU 2023 48](https://fedlex.data.admin.ch/eli/oc/2023/48)) |
