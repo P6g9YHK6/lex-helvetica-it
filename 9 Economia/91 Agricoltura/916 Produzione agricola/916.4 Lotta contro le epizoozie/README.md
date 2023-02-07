@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -26,7 +26,6 @@
 | [916.443.11](916.443.11%20Ordinanza%20concernente%20l%E2%80%99importazione%2C%20il%20transito%20e%20l%E2%80%99esportazione%20di%20animali%20e%20prodotti%E2%80%A6%20%28OITE-UE%29.md) | Ordinanza concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Stati membri dell’UE, Islanda e Norvegia (OITE-UE) | OITE-UE | 2016-01-01 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [916.443.111](916.443.111%20Ordinanza%20del%20DFI%20concernente%20l%E2%80%99importazione%2C%20il%20transito%20e%20l%E2%80%99esportazione%20di%20animali%E2%80%A6%20%28OITE-UE-DFI%29.md) | Ordinanza del DFI concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Stati membri dell’UE, Islanda e Norvegia (OITE-UE-DFI) | OITE-UE-DFI | 2016-01-01 | 2021-04-21 ([RU 2021 206](https://fedlex.data.admin.ch/eli/oc/2021/206)) |
 | [916.443.112](916.443.112%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20l%27introduzione%20della%20dermatite%20nodulare%E2%80%A6.md) | Ordinanza dell'USAV del 10 aprile 2017 che istituisce provvedimenti per evitare l'introduzione della dermatite nodulare contagiosa (Lumpy skin disease) da taluni Stati membri dell'Unione europea |  | 2017-04-12 | 2019-04-03 ([RU 2019 1083](https://fedlex.data.admin.ch/eli/oc/2019/206)) |
-| [916.443.113](916.443.113%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20prevenire%20l%27introduzione%20della%20malattia%E2%80%A6.md) | Ordinanza dell'USAV del 4 novembre 2016 che istituisce provvedimenti per prevenire l'introduzione della malattia del dimagrimento cronico (Chronic wasting disease) da Norvegia, Svezia e Finlandia |  | 2016-11-05 | 2017-12-02 ([RU 2017 6519](https://fedlex.data.admin.ch/eli/oc/2017/717)) |
 | [916.443.116](916.443.116%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20evitare%20l%E2%80%99ulteriore%20diffusione%20dell%E2%80%99influenza%E2%80%A6.md) | Ordinanza dell’USAV del 24 novembre 2022 che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria |  | 2022-11-25 | 2023-02-07 ([RU 2023 48](https://fedlex.data.admin.ch/eli/oc/2023/48)) |
 | [916.443.14](916.443.14%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20da%20compagnia%20%28OITEAc%29.md) | Ordinanza del 28 novembre 2014 concernente l'importazione, il transito e l'esportazione di animali da compagnia (OITEAc) | OITEAc | 2014-12-29 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [916.472](916.472%20Ordinanza%20sulle%20tasse%20dell%27Ufficio%20federale%20della%20sicurezza%E2%80%A6%20%28Ordinanza%20sulle%20tasse%20dell%27USAV%29.md) | Ordinanza del 30 ottobre 1985 sulle tasse dell'Ufficio federale della sicurezza alimentare e di veterinaria (Ordinanza sulle tasse dell'USAV) |  | 1986-01-01 | 2023-01-01 ([RU 2022 723](https://fedlex.data.admin.ch/eli/oc/2022/723)) |
