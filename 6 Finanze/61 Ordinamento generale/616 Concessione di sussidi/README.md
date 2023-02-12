@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [616.1](616.1%20Legge%20federale%20sugli%20aiuti%20finanziari%20e%20le%20indennit%C3%A0%20%28Legge%20sui%20sussidi%2C%20LSu%29.md) | Legge federale del 5 ottobre 1990 sugli aiuti finanziari e le indennità (Legge sui sussidi, LSu) | LSu | 1991-04-01 | 2022-01-01 ([RU 2021 654](https://fedlex.data.admin.ch/eli/oc/2021/654)) |
+| [616.1](616.1%20Legge%20federale%20sugli%20aiuti%20finanziari%20e%20le%20indennit%C3%A0%20%28Legge%20sui%20sussidi%2C%20LSu%29.md) | Legge federale del 5 ottobre 1990 sugli aiuti finanziari e le indennità (Legge sui sussidi, LSu) | LSu | 1991-04-01 | 2023-02-13 ([RU 2023 64](https://fedlex.data.admin.ch/eli/oc/2023/64)) |
