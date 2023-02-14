@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -21,8 +21,9 @@
 | [734.5](734.5%20Ordinanza%20sulla%20compatibilit%C3%A0%20elettromagnetica%20%28OCEM%29.md) | Ordinanza del 25 novembre 2015 sulla compatibilità elettromagnetica (OCEM) | OCEM | 2016-04-20 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [734.6](734.6%20Ordinanza%20sugli%20apparecchi%20e%20i%20sistemi%20di%20protezione%20destinati%20a%20essere%20utilizzati%20in%20atmosfera%E2%80%A6%20%28OASAE%29.md) | Ordinanza del 25 novembre 2015 sugli apparecchi e i sistemi di protezione destinati a essere utilizzati in atmosfera potenzialmente esplosiva (OASAE) | OASAE | 2016-04-20 | 2023-01-01 ([RU 2022 813](https://fedlex.data.admin.ch/eli/oc/2022/813)) |
 | [734.7](734.7%20Legge%20sull%27approvvigionamento%20elettrico%20%28LAEl%29.md) | Legge del 23 marzo 2007 sull'approvvigionamento elettrico (LAEl) | LAEl | 2007-07-15 | 2023-01-01 ([RU 2022 729](https://fedlex.data.admin.ch/eli/oc/2022/729)) |
-| [734.71](734.71%20Ordinanza%20sull%27approvvigionamento%20elettrico%20%28OAEl%29.md) | Ordinanza del 14 marzo 2008 sull'approvvigionamento elettrico (OAEl) | OAEl | 2008-04-01 | 2023-01-01 ([RU 2019 1381](https://fedlex.data.admin.ch/eli/oc/2019/270)) |
+| [734.71](734.71%20Ordinanza%20sull%27approvvigionamento%20elettrico%20%28OAEl%29.md) | Ordinanza del 14 marzo 2008 sull'approvvigionamento elettrico (OAEl) | OAEl | 2008-04-01 | 2023-02-15 ([RU 2023 43](https://fedlex.data.admin.ch/eli/oc/2023/43)) |
 | [734.713.3](734.713.3%20Ordinanza%20del%20DATEC%20concernente%20le%20eccezioni%20all%27accesso%20alla%20rete%20e%20nel%20calcolo%20dei%20costi%E2%80%A6%20%28OEAC%29.md) | Ordinanza del DATEC del 3 dicembre 2008 concernente le eccezioni all'accesso alla rete e nel calcolo dei costi di rete computabili nella rete di trasporto transfrontaliera (OEAC) | OEAC | 2008-12-15 | 2019-06-01 ([RU 2019 1391](https://fedlex.data.admin.ch/eli/oc/2019/271)) |
-| [734.722](734.722%20Ordinanza%20sulla%20costituzione%20di%20una%20riserva%20di%20energia%20idroelettrica%20%28OREI%29.md) | Ordinanza del 7 settembre 2022 sulla costituzione di una riserva di energia idroelettrica (OREI) | OREI | 2022-10-01 | 2022-10-01 ([RU 2022 514](https://fedlex.data.admin.ch/eli/oc/2022/514)) |
+| [734.722](734.722%20Ordinanza%20sulla%20costituzione%20di%20una%20riserva%20di%20energia%20idroelettrica%20%28OREI%29%20%282022%29.md) | Ordinanza del 7 settembre 2022 sulla costituzione di una riserva di energia idroelettrica (OREI) | OREI | 2022-10-01 | - |
+| [734.722](734.722%20Ordinanza%20sulla%20costituzione%20di%20una%20riserva%20di%20energia%E2%80%A6%20%28Ordinanza%20sulla%20riserva%20invernale%2C%20OREI%29.md) | Ordinanza del 25 gennaio 2023 sulla costituzione di una riserva di energia elettrica per l’inverno (Ordinanza sulla riserva invernale, OREI) | OREI | 2023-02-15 | 2023-02-15 ([RU 2023 43](https://fedlex.data.admin.ch/eli/oc/2023/43)) |
 | [734.74](734.74%20Regolamento%20interno%20della%20Commissione%20dell%27energia%20elettrica.md) | Regolamento interno del 12 settembre 2007 della Commissione dell'energia elettrica |  | 2008-01-01 | 2012-01-01 ([RU 2011 6227](https://fedlex.data.admin.ch/eli/oc/2011/872)) |
 | [734.91](734.91%20Legge%20federale%20sugli%20aiuti%20finanziari%20concessi%20a%20titolo%20sussidiario%20per%20salvare%20le%20imprese%E2%80%A6%20%28LAiSE%29.md) | Legge federale del 30 settembre 2022sugli aiuti finanziari concessi a titolo sussidiario per salvare le imprese di rilevanza sistemica del settore dell’energia elettrica (LAiSE) | LAiSE | 2022-10-01 | 2022-10-01 ([RU 2022 544](https://fedlex.data.admin.ch/eli/oc/2022/544)) |
