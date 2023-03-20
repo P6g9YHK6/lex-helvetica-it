@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.652.1](0.652.1%20Convenzione%20sulla%20reciproca%20assistenza%20amministrativa%20in%20materia%20fiscale%2C%20emendata%20dal%20suo%E2%80%A6%20%281988%29.md) | Convenzione del 25 gennaio 1988 sulla reciproca assistenza amministrativa in materia fiscale, emendata dal suo protocollo |  | 2017-01-01 | 2021-02-17 ([RU 2021 105](https://fedlex.data.admin.ch/eli/oc/2021/105)) |
+| [0.652.1](0.652.1%20Convenzione%20sulla%20reciproca%20assistenza%20amministrativa%20in%20materia%20fiscale%2C%20emendata%20dal%20suo%E2%80%A6%20%281988%29.md) | Convenzione del 25 gennaio 1988 sulla reciproca assistenza amministrativa in materia fiscale, emendata dal suo protocollo |  | 2017-01-01 | 2023-03-21 ([RU 2023 154](https://fedlex.data.admin.ch/eli/oc/2023/154)) |
