@@ -3,8 +3,8 @@ sr: "361"
 title: "Legge federale del 13 giugno 2008 sui sistemi d'informazione di polizia della Confederazione (LSIP)"
 short: "LSIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20230101/it"
-version_date: "2023-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20230401/it"
+version_date: "2023-04-01"
 type: "Legge federale"
 adopted: "2008-06-13"
 in_force_since: "2008-12-05"
@@ -15,11 +15,11 @@ source_format: "xml"
 
 (LSIP)
 
-del 13 giugno 2008 (Stato 1° gennaio 2023)
+del 13 giugno 2008 (Stato 1° aprile 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 57 capoverso 2 e 173 capoverso 2 della Costituzione federale[^preamble-1];<br>visto il messaggio del Consiglio federale del 24 maggio 2006[^preamble-2],
+visti gli articoli 57 capoverso 2 e 173 capoverso 2 della Costituzione federale[^preamble-1]; <br>visto il messaggio del Consiglio federale del 24 maggio 2006[^preamble-2],
 
 decreta:
 
