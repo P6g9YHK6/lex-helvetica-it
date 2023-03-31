@@ -9,5 +9,5 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [741.01](741.01%20Legge%20federale%20sulla%20circolazione%20stradale%20%28LCStr%29.md) | Legge federale del 19 dicembre 1958 sulla circolazione stradale (LCStr) | LCStr | 1959-10-01 | 2020-01-01 ([RU 1959 685](https://fedlex.data.admin.ch/eli/oc/1959/679_705_685)) |
-| [741.013](741.013%20Ordinanza%20sul%20controllo%20della%20circolazione%20stradale%20%28OCCS%29.md) | Ordinanza del 28 marzo 2007 sul controllo della circolazione stradale (OCCS) | OCCS | 2008-01-01 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
+| [741.013](741.013%20Ordinanza%20sul%20controllo%20della%20circolazione%20stradale%20%28OCCS%29.md) | Ordinanza del 28 marzo 2007 sul controllo della circolazione stradale (OCCS) | OCCS | 2008-01-01 | 2023-04-01 ([RU 2022 406](https://fedlex.data.admin.ch/eli/oc/2022/406)) |
 | [741.013.1](741.013.1%20Ordinanza%20dell%27USTRA%20concernente%20l%27ordinanza%20sul%20controllo%20della%20circolazione%20stradale%20%28OOCCS-USTRA%29.md) | Ordinanza dell'USTRA del 22 maggio 2008 concernente l'ordinanza sul controllo della circolazione stradale (OOCCS-USTRA) | OOCCS-USTR | 2008-10-01 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
