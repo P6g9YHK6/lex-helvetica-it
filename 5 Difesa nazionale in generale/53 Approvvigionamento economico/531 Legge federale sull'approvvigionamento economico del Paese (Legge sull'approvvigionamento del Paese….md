@@ -3,8 +3,8 @@ sr: "531"
 title: "Legge federale del 17 giugno 2016 sull'approvvigionamento economico del Paese (Legge sull'approvvigionamento del Paese, LAP)"
 short: "LAP"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20221001/it"
-version_date: "2022-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20230401/it"
+version_date: "2023-04-01"
 type: "Legge federale"
 adopted: "2016-06-17"
 in_force_since: "2017-06-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Legge sull’approvvigionamento del Paese, LAP)
 
-del 17 giugno 2016 (Stato 1° ottobre 2022)
+del 17 giugno 2016 (Stato 1° aprile 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -633,12 +633,12 @@ Il Consiglio federale può dichiarare temporaneamente inapplicabili le seguenti 
 - 1. l’articolo 2 capoverso 2 della legge federale del 19 dicembre 1958[^sospensione_di_disposizioni_di_altri_att-1] sulla circolazione stradale;
 - 2.[^sospensione_di_disposizioni_di_altri_att-2] gli articoli 2, 8 capoverso 2 e 22 della legge del 22 giugno 1979[^sospensione_di_disposizioni_di_altri_att-3] sulla pianificazione del territorio;
 - 3.[^sospensione_di_disposizioni_di_altri_att-4] l’articolo 10*a* della legge del 7 ottobre 1983[^sospensione_di_disposizioni_di_altri_att-5] sulla protezione dell’ambiente;
-- 3<sup>bis</sup>.[^sospensione_di_disposizioni_di_altri_att-6] l’articolo 15*e* della legge del 24 giugno 1902[^sospensione_di_disposizioni_di_altri_att-7] sugli impianti elettrici;
-- 4.[^sospensione_di_disposizioni_di_altri_att-8] l’articolo 16 capoverso 1 della legge del 24 giugno 1902[^sospensione_di_disposizioni_di_altri_att-9] sugli impianti elettrici;
-- 5.[^sospensione_di_disposizioni_di_altri_att-10] gli articoli 7 e 8 della legge del 13 marzo 1964[^sospensione_di_disposizioni_di_altri_att-11] sul lavoro;
-- 6.[^sospensione_di_disposizioni_di_altri_att-12] l’articolo 2 capoverso 1 della legge del 4 ottobre 1963[^sospensione_di_disposizioni_di_altri_att-13] sugli impianti di trasporto in condotta;
-- 7.[^sospensione_di_disposizioni_di_altri_att-14] gli articoli 31 capoverso 2 e 33 della legge federale del 24 gennaio 1991[^sospensione_di_disposizioni_di_altri_att-15] sulla protezione delle acque;
-- 8.[^sospensione_di_disposizioni_di_altri_att-16] l’articolo 9 capoverso 1 lettere a e b della legge federale del 21 giugno 1991[^sospensione_di_disposizioni_di_altri_att-17] sulla pesca.
+- 3<sup>bis</sup>.[^sospensione_di_disposizioni_di_altri_att-6] l’articolo 15e della legge del 24 giugno 1902[2](https://www.fedlex.admin.ch/eli/oc/2022/545/it) sugli impianti elettrici;
+- 4.[^sospensione_di_disposizioni_di_altri_att-7] l’articolo 16 capoverso 1 della legge del 24 giugno 1902[^sospensione_di_disposizioni_di_altri_att-8] sugli impianti elettrici;
+- 5.[^sospensione_di_disposizioni_di_altri_att-9] gli articoli 7 e 8 della legge del 13 marzo 1964[^sospensione_di_disposizioni_di_altri_att-10] sul lavoro;
+- 6.[^sospensione_di_disposizioni_di_altri_att-11] l’articolo 2 capoverso 1 della legge del 4 ottobre 1963[^sospensione_di_disposizioni_di_altri_att-12] sugli impianti di trasporto in condotta;
+- 7.[^sospensione_di_disposizioni_di_altri_att-13] ...
+- 8.[^sospensione_di_disposizioni_di_altri_att-14] ...
 
 [^sospensione_di_disposizioni_di_altri_att-1]: [RS **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
 [^sospensione_di_disposizioni_di_altri_att-2]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 ([RU **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528))
@@ -646,17 +646,14 @@ Il Consiglio federale può dichiarare temporaneamente inapplicabili le seguenti 
 [^sospensione_di_disposizioni_di_altri_att-4]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 ([RU **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528))
 [^sospensione_di_disposizioni_di_altri_att-5]: [RS **814.01**](https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122)
 [^sospensione_di_disposizioni_di_altri_att-6]: Introdotto dal n. I dell’O del 30 set. 2022, in vigore dal 1° ott. 2022 al 30 apr. 2023 ([RU **2022** 545](https://fedlex.data.admin.ch/eli/oc/2022/545)).
-[^sospensione_di_disposizioni_di_altri_att-7]: [RS **734.0**](https://fedlex.data.admin.ch/eli/cc/19/259_252_257)
-[^sospensione_di_disposizioni_di_altri_att-8]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 ([RU **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528))
-[^sospensione_di_disposizioni_di_altri_att-9]: [RS **734.0**](https://fedlex.data.admin.ch/eli/cc/19/259_252_257)
-[^sospensione_di_disposizioni_di_altri_att-10]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 ([RU **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528))
-[^sospensione_di_disposizioni_di_altri_att-11]: [RS **822.11**](https://fedlex.data.admin.ch/eli/cc/1966/57_57_57)
-[^sospensione_di_disposizioni_di_altri_att-12]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 ([RU **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528))
-[^sospensione_di_disposizioni_di_altri_att-13]: [RS **746.1**](https://fedlex.data.admin.ch/eli/cc/1964/99_95_95)
-[^sospensione_di_disposizioni_di_altri_att-14]: Introdotto dal n. I dell’O del 30 set. 2022, in vigore dal 1° ott. 2022 al 30 apr. 2023 ([RU **2022** 546](https://fedlex.data.admin.ch/eli/oc/2022/546)).
-[^sospensione_di_disposizioni_di_altri_att-15]: [RS **814.20**](https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860)
-[^sospensione_di_disposizioni_di_altri_att-16]: Introdotto dal n. I dell’O del 30 set. 2022, in vigore dal 1° ott. 2022 al 30 apr. 2023 ([RU **2022** 546](https://fedlex.data.admin.ch/eli/oc/2022/546)).
-[^sospensione_di_disposizioni_di_altri_att-17]: [RS **923.0**](https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259)
+[^sospensione_di_disposizioni_di_altri_att-7]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 ([RU **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528))
+[^sospensione_di_disposizioni_di_altri_att-8]: [RS **734.0**](https://fedlex.data.admin.ch/eli/cc/19/259_252_257)
+[^sospensione_di_disposizioni_di_altri_att-9]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 ([RU **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528))
+[^sospensione_di_disposizioni_di_altri_att-10]: [RS **822.11**](https://fedlex.data.admin.ch/eli/cc/1966/57_57_57)
+[^sospensione_di_disposizioni_di_altri_att-11]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 ([RU **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528))
+[^sospensione_di_disposizioni_di_altri_att-12]: [RS **746.1**](https://fedlex.data.admin.ch/eli/cc/1964/99_95_95)
+[^sospensione_di_disposizioni_di_altri_att-13]: Introdotto dal n. I dell’O del 30 set. 2022 ([RU **2022** 546](https://fedlex.data.admin.ch/eli/oc/2022/546)). Abrogato dal n. I dell’O del 17 mar. 2023, con effetto dal 1° apr. 2023 ([RU **2023** 151](https://fedlex.data.admin.ch/eli/oc/2023/151)).
+[^sospensione_di_disposizioni_di_altri_att-14]: Introdotto dal n. I dell’O del 30 set. 2022 ([RU **2022** 546](https://fedlex.data.admin.ch/eli/oc/2022/546)). Abrogato dal n. I dell’O del 17 mar. 2023, con effetto dal 1° apr. 2023 ([RU **2023** 151](https://fedlex.data.admin.ch/eli/oc/2023/151)).
 
 ## Allegato 2
 
@@ -668,7 +665,7 @@ I
 
 La legge dell’8 ottobre 1982[^abrogazione_e_modifica_di_altri_atti_nor-1] sull’approvvigionamento del Paese è abrogata.
 
-[^abrogazione_e_modifica_di_altri_atti_nor-1]: [[RU **1983** 931](https://fedlex.data.admin.ch/eli/oc/1983/931_931_931), [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)all. n. 24, [**1995** 1018](https://fedlex.data.admin.ch/eli/oc/1995/1018_1018_1018)[1794](https://fedlex.data.admin.ch/eli/oc/1995/1794_1794_1794), [**1996** 3371](https://fedlex.data.admin.ch/eli/oc/1996/3371_3371_3371)all. 2 n. 1, [**2001** 1439](https://fedlex.data.admin.ch/eli/oc/2001/205), [**2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)all. n. 48, [**2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)all. 1 n. II 18, [**2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)I 15]
+[^abrogazione_e_modifica_di_altri_atti_nor-1]: [[RU **1983** 931](https://fedlex.data.admin.ch/eli/oc/1983/931_931_931); [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)all. n. 24; [**1995** 1018](https://fedlex.data.admin.ch/eli/oc/1995/1018_1018_1018), [1794](https://fedlex.data.admin.ch/eli/oc/1995/1794_1794_1794); [**1996** 3371](https://fedlex.data.admin.ch/eli/oc/1996/3371_3371_3371)all. 2 n. 1; [**2001** 1439](https://fedlex.data.admin.ch/eli/oc/2001/205); [**2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)all. n. 48; [**2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)all. 1 n. II 18; [**2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)I 15]
 
 II
 
