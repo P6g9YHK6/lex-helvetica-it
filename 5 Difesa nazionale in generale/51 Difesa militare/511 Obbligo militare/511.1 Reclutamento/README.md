@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [511.12](511.12%20Ordinanza%20concernente%20l%27apprezzamento%20medico%20dell%27idoneit%C3%A0%20al%20servizio%20militare%20e%20dell%27idoneit%C3%A0%E2%80%A6%20%28OAMM%29.md) | Ordinanza del 24 novembre 2004 concernente l'apprezzamento medico dell'idoneità al servizio militare e dell'idoneità a prestare servizio militare (OAMM) | OAMM | 2005-01-01 | 2023-01-01 ([RU 2022 820](https://fedlex.data.admin.ch/eli/oc/2022/820)) |
+| [511.12](511.12%20Ordinanza%20concernente%20l%27apprezzamento%20medico%20dell%27idoneit%C3%A0%20al%20servizio%20militare%20e%20dell%27idoneit%C3%A0%E2%80%A6%20%28OAMM%29.md) | Ordinanza del 24 novembre 2004 concernente l'apprezzamento medico dell'idoneità al servizio militare e dell'idoneità a prestare servizio militare (OAMM) | OAMM | 2005-01-01 | 2023-04-01 ([RU 2023 133](https://fedlex.data.admin.ch/eli/oc/2023/133)) |
