@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -17,4 +17,5 @@
 | [0.444.145.41](0.444.145.41%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Italiana%20sull%27importazione%20e%20il%20rimpatrio%20di%20beni%E2%80%A6%20%28con%20all.%29.md) | Accordo del 20 ottobre 2006 tra il Consiglio federale svizzero e il Governo della Repubblica Italiana sull'importazione e il rimpatrio di beni culturali (con all.) |  | 2008-04-27 | 2008-04-27 ([RU 2008 2023](https://fedlex.data.admin.ch/eli/oc/2008/287)) |
 | [0.444.156.31](0.444.156.31%20Accordo%20con%20il%20Governo%20degli%20Stati%20Uniti%20Messicani%20sull%27importazione%20e%20il%20rimpatrio%20di%20beni%E2%80%A6%20%28con%20all.%29.md) | Accordo del 24 agosto 2017 fra il Consiglio federale svizzero e il Governo degli Stati Uniti Messicani sull'importazione e il rimpatrio di beni culturali (con all.) |  | 2018-07-25 | 2018-07-25 ([RU 2018 2713](https://fedlex.data.admin.ch/eli/oc/2018/399)) |
 | [0.444.164.11](0.444.164.11%20Accordo%20di%20cooperazione%20con%20il%20Governo%20della%20Repubblica%20del%20Per%C3%B9%20volto%20ad%20impedire%E2%80%A6%20%28con%20all.%29.md) | Accordo di cooperazione del 12 luglio 2016 tra il Consiglio federale svizzero e il Governo della Repubblica del Perù volto ad impedire il traffico illecito di beni culturali (con all.) |  | 2016-10-19 | 2016-10-19 ([RU 2016 3503](https://fedlex.data.admin.ch/eli/oc/2016/590)) |
+| [0.444.176.31](0.444.176.31%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Turchia%20volto%20a%20impedire%20l%E2%80%99importazione%E2%80%A6%20%28con%20all.%29.md) | Accordo del 15 novembre 2022 tra il Consiglio federale svizzero e il Governo della Repubblica di Turchia volto a impedire l’importazione e il transito illeciti nonché sul rimpatrio di beni culturali archeologici (con all.) |  | 2023-05-04 | 2023-05-04 ([RU 2023 237](https://fedlex.data.admin.ch/eli/oc/2023/237)) |
 | [0.444.2](0.444.2%20Convenzione%20sulla%20protezione%20del%20patrimonio%20culturale%20subacqueo%20%282001%29.md) | Convenzione del 2 novembre 2001 sulla protezione del patrimonio culturale subacqueo |  | 2020-01-25 | 2023-02-15 ([RU 2023 73](https://fedlex.data.admin.ch/eli/oc/2023/73)) |
