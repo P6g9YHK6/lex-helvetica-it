@@ -3,8 +3,8 @@ sr: "531"
 title: "Legge federale del 17 giugno 2016 sull'approvvigionamento economico del Paese (Legge sull'approvvigionamento del Paese, LAP)"
 short: "LAP"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20230501/it"
-version_date: "2023-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20230601/it"
+version_date: "2023-06-01"
 type: "Legge federale"
 adopted: "2016-06-17"
 in_force_since: "2017-06-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Legge sull’approvvigionamento del Paese, LAP)
 
-del 17 giugno 2016 (Stato 1° maggio 2023)
+del 17 giugno 2016 (Stato 1° giugno 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -631,29 +631,24 @@ Data dell’entrata in vigore: 1° giugno 2017[^art_66-1]
 Il Consiglio federale può dichiarare temporaneamente inapplicabili le seguenti disposizioni:
 
 - 1. l’articolo 2 capoverso 2 della legge federale del 19 dicembre 1958[^sospensione_di_disposizioni_di_altri_att-1] sulla circolazione stradale;
-- 2.[^sospensione_di_disposizioni_di_altri_att-2] gli articoli 2, 8 capoverso 2 e 22 della legge del 22 giugno 1979[^sospensione_di_disposizioni_di_altri_att-3] sulla pianificazione del territorio;
-- 3.[^sospensione_di_disposizioni_di_altri_att-4] l’articolo 10*a* della legge del 7 ottobre 1983[^sospensione_di_disposizioni_di_altri_att-5] sulla protezione dell’ambiente;
-- 3<sup>bis</sup>.[^sospensione_di_disposizioni_di_altri_att-6] ...
-- 4.[^sospensione_di_disposizioni_di_altri_att-7] l’articolo 16 capoverso 1 della legge del 24 giugno 1902[^sospensione_di_disposizioni_di_altri_att-8] sugli impianti elettrici;
-- 5.[^sospensione_di_disposizioni_di_altri_att-9] gli articoli 7 e 8 della legge del 13 marzo 1964[^sospensione_di_disposizioni_di_altri_att-10] sul lavoro;
-- 6.[^sospensione_di_disposizioni_di_altri_att-11] l’articolo 2 capoverso 1 della legge del 4 ottobre 1963[^sospensione_di_disposizioni_di_altri_att-12] sugli impianti di trasporto in condotta;
-- 7.[^sospensione_di_disposizioni_di_altri_att-13] ...
-- 8.[^sospensione_di_disposizioni_di_altri_att-14] ...
+- 2.[^sospensione_di_disposizioni_di_altri_att-2] ...
+- 3.[^sospensione_di_disposizioni_di_altri_att-3] ...
+- 3<sup>bis</sup>.[^sospensione_di_disposizioni_di_altri_att-4] ...
+- 4.[^sospensione_di_disposizioni_di_altri_att-5] ...
+- 5.[^sospensione_di_disposizioni_di_altri_att-6] ...
+- 6.[^sospensione_di_disposizioni_di_altri_att-7] ...
+- 7.[^sospensione_di_disposizioni_di_altri_att-8] ...
+- 8.[^sospensione_di_disposizioni_di_altri_att-9] ...
 
 [^sospensione_di_disposizioni_di_altri_att-1]: [RS **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
 [^sospensione_di_disposizioni_di_altri_att-2]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 ([RU **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528))
-[^sospensione_di_disposizioni_di_altri_att-3]: [RS **700**](https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573)
-[^sospensione_di_disposizioni_di_altri_att-4]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 ([RU **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528))
-[^sospensione_di_disposizioni_di_altri_att-5]: [RS **814.01**](https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122)
-[^sospensione_di_disposizioni_di_altri_att-6]: Introdotto dal n. I dell’O del 30 set. 2022, in vigore dal 1° ott. 2022 al 30 apr. 2023 ([RU **2022** 545](https://fedlex.data.admin.ch/eli/oc/2022/545)).
+[^sospensione_di_disposizioni_di_altri_att-3]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 ([RU **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528))
+[^sospensione_di_disposizioni_di_altri_att-4]: Introdotto dal n. I dell’O del 30 set. 2022, in vigore dal 1° ott. 2022 al 30 apr. 2023 ([RU **2022** 545](https://fedlex.data.admin.ch/eli/oc/2022/545)).
+[^sospensione_di_disposizioni_di_altri_att-5]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 ([RU **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528))
+[^sospensione_di_disposizioni_di_altri_att-6]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 ([RU **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528))
 [^sospensione_di_disposizioni_di_altri_att-7]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 ([RU **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528))
-[^sospensione_di_disposizioni_di_altri_att-8]: [RS **734.0**](https://fedlex.data.admin.ch/eli/cc/19/259_252_257)
-[^sospensione_di_disposizioni_di_altri_att-9]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 ([RU **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528))
-[^sospensione_di_disposizioni_di_altri_att-10]: [RS **822.11**](https://fedlex.data.admin.ch/eli/cc/1966/57_57_57)
-[^sospensione_di_disposizioni_di_altri_att-11]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 ([RU **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528))
-[^sospensione_di_disposizioni_di_altri_att-12]: [RS **746.1**](https://fedlex.data.admin.ch/eli/cc/1964/99_95_95)
-[^sospensione_di_disposizioni_di_altri_att-13]: Introdotto dal n. I dell’O del 30 set. 2022 ([RU **2022** 546](https://fedlex.data.admin.ch/eli/oc/2022/546)). Abrogato dal n. I dell’O del 17 mar. 2023, con effetto dal 1° apr. 2023 ([RU **2023** 151](https://fedlex.data.admin.ch/eli/oc/2023/151)).
-[^sospensione_di_disposizioni_di_altri_att-14]: Introdotto dal n. I dell’O del 30 set. 2022 ([RU **2022** 546](https://fedlex.data.admin.ch/eli/oc/2022/546)). Abrogato dal n. I dell’O del 17 mar. 2023, con effetto dal 1° apr. 2023 ([RU **2023** 151](https://fedlex.data.admin.ch/eli/oc/2023/151)).
+[^sospensione_di_disposizioni_di_altri_att-8]: Introdotto dal n. I dell’O del 30 set. 2022 ([RU **2022** 546](https://fedlex.data.admin.ch/eli/oc/2022/546)). Abrogato dal n. I dell’O del 17 mar. 2023, con effetto dal 1° apr. 2023 ([RU **2023** 151](https://fedlex.data.admin.ch/eli/oc/2023/151)).
+[^sospensione_di_disposizioni_di_altri_att-9]: Introdotto dal n. I dell’O del 30 set. 2022 ([RU **2022** 546](https://fedlex.data.admin.ch/eli/oc/2022/546)). Abrogato dal n. I dell’O del 17 mar. 2023, con effetto dal 1° apr. 2023 ([RU **2023** 151](https://fedlex.data.admin.ch/eli/oc/2023/151)).
 
 ## Allegato 2
 
