@@ -9,5 +9,5 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [807.100](807.100%20Legge%20stradale%20del%20Cantone%20dei%20Grigioni%20%28LStra%29.md) | Legge stradale del Cantone dei Grigioni | LStra | 2006-01-01 | 2016-01-01 ([GR 2014-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2938/pdf_file)) |
-| [807.110](807.110%20Ordinanza%20stradale%20del%20Cantone%20dei%20Grigioni%20%28OStra%29.md) | Ordinanza stradale del Cantone dei Grigioni | OStra | 2006-01-01 | 2016-01-01 ([GR 2015-047](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3118/pdf_file)) |
+| [807.110](807.110%20Ordinanza%20stradale%20del%20Cantone%20dei%20Grigioni%20%28OStra%29.md) | Ordinanza stradale del Cantone dei Grigioni | OStra | 2006-01-01 | 2023-06-01 ([GR 2023-015](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37163/pdf_file)) |
 | [807.700](807.700%20Legge%20sulla%20sistemazione%20dei%20corsi%20d%27acqua%20del%20Cantone%20dei%20Grigioni%20%28LCSCA%29.md) | Legge sulla sistemazione dei corsi d'acqua del Cantone dei Grigioni | LCSCA | 1995-06-25 | 2009-01-01 |
