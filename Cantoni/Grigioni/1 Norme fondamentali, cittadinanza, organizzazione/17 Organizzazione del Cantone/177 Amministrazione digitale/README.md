@@ -1,0 +1,11 @@
+# 📂 GR 177: Amministrazione digitale
+
+[⬆️ Cartella superiore](../README.md)
+
+![Atti: 1](https://img.shields.io/badge/Atti-1-A3261F)
+
+## Atti
+
+| RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
+|---|---|---|---|---|
+| [177.110](177.110%20Ordinanza%20sull%27eConto%20%28OeC%29.md) | Ordinanza sull'eConto | OeC | 2023-06-01 | 2023-06-01 ([GR 2023-013](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37157/pdf_file)) |
