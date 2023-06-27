@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [0.423.12](0.423.12%20Accordo%20d%27esecuzione%20concernente%20un%20programma%20di%20ricerca%20e%20sviluppo%20in%20comune%20d%27una%20fonte%E2%80%A6%20%28con%20All.%29.md) | Accordo d'esecuzione del 20 maggio 1976 concernente un programma di ricerca e sviluppo in comune d'una fonte intensa di neutroni (con All.) |  | 1980-02-22 | 1980-02-22 ([RU 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
 | [0.423.131](0.423.131%20Statuto%20dell%27ERIC%20%C2%ABFonte%20di%20spallazione%20europea%C2%BB%20%28ESS%29%20%28con%20All.%29.md) | Statuto del 19 agosto 2015 dell'ERIC «Fonte di spallazione europea» (ESS) (con All.) |  | 2015-09-01 | 2015-09-01 ([RU 2016 1615](https://fedlex.data.admin.ch/eli/oc/2016/297)) |
 | [0.423.131.1](0.423.131.1%20Dichiarazione%20della%20Svizzera%20sulla%20sua%20partecipazione%20alla%20Fonte%20di%20spallazione%20europea%20%28ESS%29%E2%80%A6%20%28ERIC%29.md) | Dichiarazione della Svizzera del 13 luglio 2015 sulla sua partecipazione alla Fonte di spallazione europea (ESS), istituita sotto forma di consorzio per un'infrastruttura europea di ricerca (ERIC) |  | 2015-09-01 | 2015-09-01 ([RU 2016 1615](https://fedlex.data.admin.ch/eli/oc/2016/297)) |
+| [0.423.136](0.423.136%20Statuto%20del%20Sistema%20di%20osservazione%20della%20placca%20tettonica%20europea%20%E2%80%93%20Consorzio%E2%80%A6%20%28ERIC%20EPOS%29.md) | Statuto del Sistema di osservazione della placca tettonica europea – Consorzio per un’infrastruttura europea di ricerca del 23 novembre 2018 (ERIC EPOS) |  | 2023-06-28 | 2023-06-28 ([RU 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.136.1](0.423.136.1%20Dichiarazione%20della%20Svizzera%20dell%E2%80%9911aprile%202023%20sull%E2%80%99adesione%20a%20EPOS%20ERIC%20%282023%29.md) | Dichiarazione della Svizzera dell’11aprile 2023 sull’adesione a EPOS ERIC |  | 2023-06-28 | 2023-06-28 ([RU 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.14](0.423.14%20Accordo%20con%20l%27Istituto%20Max%20von%20Laue-Paul%20Langevin%20%28ILL%29%20relativo%20alla%20partecipazione%E2%80%A6%20%282019%E2%80%932023%29.md) | Accordo del 15 luglio 2019 tra la Confederazione Svizzera e l'Istituto Max von Laue-Paul Langevin (ILL) relativo alla partecipazione scientifica della Svizzera (20192023) |  | 2019-01-01 | 2019-01-01 ([RU 2019 2581](https://fedlex.data.admin.ch/eli/oc/2019/480)) |
 | [0.423.31](0.423.31%20Accordo%20d%27esecuzione%20concernente%20un%20programma%20di%20sviluppo%20e%20messa%20a%20punto%20di%20sistemi%20solari%E2%80%A6%20%28con%20All.%29.md) | Accordo d'esecuzione del 20 dicembre 1976 concernente un programma di sviluppo e messa a punto di sistemi solari di riscaldamento e climatizzazione (con All.) |  | 1980-02-22 | 1980-02-22 ([RU 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
