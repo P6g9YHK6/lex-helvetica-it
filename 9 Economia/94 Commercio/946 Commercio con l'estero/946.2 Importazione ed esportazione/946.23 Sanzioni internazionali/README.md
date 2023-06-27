@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Atti
 
@@ -23,6 +23,7 @@
 | [946.231.148.9](946.231.148.9%20Ordinanza%20che%20istituisce%20misure%20riguardanti%20il%20Libano.md) | Ordinanza del 1° novembre 2006 che istituisce misure riguardanti il Libano |  | 2006-11-02 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [946.231.149.82](946.231.149.82%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Libia.md) | Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia |  | 2011-03-31 | 2023-06-01 ([RU 2023 236](https://fedlex.data.admin.ch/eli/oc/2023/236)) |
 | [946.231.154.1](946.231.154.1%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20del%20Mali.md) | Ordinanza del 22 novembre 2017 che istituisce provvedimenti nei confronti della Repubblica del Mali |  | 2017-11-22 | 2023-06-01 ([RU 2023 236](https://fedlex.data.admin.ch/eli/oc/2023/236)) |
+| [946.231.156.5](946.231.156.5%20Ordinanza%20che%20istituisce%20provvedimenti%20concernenti%20la%20Moldova.md) | Ordinanza del 28 giugno 2023 che istituisce provvedimenti concernenti la Moldova |  | 2023-06-28 | 2023-06-28 ([RU 2023 335](https://fedlex.data.admin.ch/eli/oc/2023/335)) |
 | [946.231.157.5](946.231.157.5%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20del%20Myanmar.md) | Ordinanza del 17 ottobre 2018 che istituisce provvedimenti nei confronti del Myanmar |  | 2018-10-17 | 2023-05-10 ([RU 2023 225](https://fedlex.data.admin.ch/eli/oc/2023/225)) |
 | [946.231.158.5](946.231.158.5%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20del%20Nicaragua.md) | Ordinanza del 24 giugno 2020 che istituisce provvedimenti nei confronti del Nicaragua |  | 2020-06-24 | 2023-01-24 ([RU 2023 25](https://fedlex.data.admin.ch/eli/oc/2023/25)) |
 | [946.231.169.4](946.231.169.4%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Somalia.md) | Ordinanza del 13 maggio 2009 che istituisce provvedimenti nei confronti della Somalia |  | 2009-05-25 | 2023-06-01 ([RU 2023 236](https://fedlex.data.admin.ch/eli/oc/2023/236)) |
