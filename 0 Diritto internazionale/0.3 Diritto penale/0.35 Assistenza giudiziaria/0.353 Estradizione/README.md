@@ -14,7 +14,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.353.1](0.353.1%20Convenzione%20europea%20di%20estradizione%20%281957%29.md) | Convenzione europea di estradizione del 13 dicembre 1957 |  | 1967-03-20 | 2016-11-01 ([RU 1967 839](https://fedlex.data.admin.ch/eli/oc/1967/805_845_839)) |
+| [0.353.1](0.353.1%20Convenzione%20europea%20di%20estradizione%20%281957%29.md) | Convenzione europea di estradizione del 13 dicembre 1957 |  | 1967-03-20 | 2023-06-28 ([RU 2023 348](https://fedlex.data.admin.ch/eli/oc/2023/348)) |
 | [0.353.11](0.353.11%20Protocollo%20addizionale%20alla%20Convenzione%20europea%20di%20estradizione%20%281975%29.md) | Protocollo addizionale del 15 ottobre 1975 alla Convenzione europea di estradizione |  | 1985-06-09 | 2018-01-26 ([RU 1985 712](https://fedlex.data.admin.ch/eli/oc/1985/712_712_712)) |
 | [0.353.12](0.353.12%20Secondo%20protocollo%20addizionale%20alla%20Convenzione%20europea%20di%20estradizione%20%281978%29.md) | Secondo protocollo addizionale del 17 marzo 1978 alla Convenzione europea di estradizione |  | 1985-06-09 | 2020-09-15 ([RU 1985 712](https://fedlex.data.admin.ch/eli/oc/1985/712_712_712)) |
 | [0.353.13](0.353.13%20Terzo%20Protocollo%20addizionale%20alla%20Convenzione%20europea%20di%20estradizione%20%282010%29.md) | Terzo Protocollo del 10 novembre 2010 addizionale alla Convenzione europea di estradizione |  | 2016-11-01 | 2019-05-17 ([RU 2016 3581](https://fedlex.data.admin.ch/eli/oc/2016/605)) |
