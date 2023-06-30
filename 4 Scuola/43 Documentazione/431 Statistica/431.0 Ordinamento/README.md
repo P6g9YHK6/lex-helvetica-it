@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [431.01](431.01%20Legge%20sulla%20statistica%20federale%20%28LStat%29.md) | Legge del 9 ottobre 1992 sulla statistica federale (LStat) | LStat | 1993-08-01 | 2016-01-01 ([RU 1995 872](https://fedlex.data.admin.ch/eli/oc/1995/__872)) |
+| [431.01](431.01%20Legge%20sulla%20statistica%20federale%20%28LStat%29.md) | Legge del 9 ottobre 1992 sulla statistica federale (LStat) | LStat | 1993-08-01 | 2023-07-01 ([RU 2023 254](https://fedlex.data.admin.ch/eli/oc/2023/254)) |
 | [431.011](431.011%20Ordinanza%20sull%27organizzazione%20della%20statistica%20federale%20%281993%29.md) | Ordinanza del 30 giugno 1993 sull'organizzazione della statistica federale |  | 1993-08-01 | 2021-04-01 ([RU 2021 132](https://fedlex.data.admin.ch/eli/oc/2021/132)) |
 | [431.012.1](431.012.1%20Ordinanza%20sull%27esecuzione%20di%20rilevazioni%20statistiche%20federali%20%28Ordinanza%20sulle%20rilevazioni%20statistiche%29.md) | Ordinanza del 30 giugno 1993 sull'esecuzione di rilevazioni statistiche federali (Ordinanza sulle rilevazioni statistiche) |  | 1993-08-01 | 2023-01-23 ([RU 2022 698](https://fedlex.data.admin.ch/eli/oc/2022/698)) |
 | [431.012.13](431.012.13%20Ordinanza%20del%20DFI%20sul%20collegamento%20di%20dati%20statistici%20%28Ordinanza%20sul%20collegamento%20di%20dati%29%20%282013%29.md) | Ordinanza del DFI del 17 dicembre 2013 sul collegamento di dati statistici (Ordinanza sul collegamento di dati) |  | 2014-01-15 | 2014-01-15 ([RU 2013 5475](https://fedlex.data.admin.ch/eli/oc/2013/872)) |
