@@ -3,8 +3,8 @@ sr: "531"
 title: "Legge federale del 17 giugno 2016 sull'approvvigionamento economico del Paese (Legge sull'approvvigionamento del Paese, LAP)"
 short: "LAP"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20230601/it"
-version_date: "2023-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20230701/it"
+version_date: "2023-07-01"
 type: "Legge federale"
 adopted: "2016-06-17"
 in_force_since: "2017-06-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Legge sull’approvvigionamento del Paese, LAP)
 
-del 17 giugno 2016 (Stato 1° giugno 2023)
+del 17 giugno 2016 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -508,13 +508,16 @@ Gli articoli 14–16 della legge federale del 22 marzo 1974[^art_51-1] sul dirit
 
 <sup>2</sup> Il ricettatore è punito con la pena comminata al reato preliminare, se questa è più mite.
 
-### Art. 53 Favoreggiamento <a id="art-53"></a>
+### Art. 53[^art_53-1] Favoreggiamento <a id="art-53"></a>
 
-<sup>1</sup> Chiunque, nel corso di un procedimento penale per violazione degli articoli 49–52, sottrae una persona ad atti di procedimento penale o all’esecuzione di una pena o contribuisce ad assicurare all’autore o a un compartecipe i profitti derivanti da tale violazione, è punito con la pena applicabile all’autore.
+<sup>1</sup> È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque:
 
-<sup>2</sup> Chiunque contribuisce a impedire l’esecuzione di una misura adottata in virtù della presente legge o delle sue disposizioni d’esecuzione, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.
+- a. nel corso di un procedimento penale per violazione degli articoli 49–52 sottrae una persona ad atti di procedimento penale o all’esecuzione di una pena; o
+- b. contribuisce a impedire illecitamente l’esecuzione di una misura adottata in virtù della presente legge o delle sue disposizioni d’esecuzione.
 
-<sup>3</sup> Se fra il colpevole e la persona favoreggiata esistono relazioni così strette da rendere scusabile la sua condotta, il giudice può attenuare la pena o prescindere da essa.
+<sup>2</sup> Se l’autore favorisce un congiunto o un’altra persona con cui esistono relazioni personali così strette da rendere scusabile la sua condotta, il giudice prescinde da ogni pena.
+
+[^art_53-1]: Nuovo testo giusta il n. I 19 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 ([RU **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 
 ### Art. 54 Diffusione di voci infondate <a id="art-54"></a>
 
@@ -666,6 +669,6 @@ II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-#### ...[^x-1]
+…[^abrogazione_e_modifica_di_altri_atti_nor-2]
 
-[^x-1]: Le mod. possono essere consultate alla [RU **2017** 3097](https://fedlex.data.admin.ch/eli/oc/2017/308).
+[^abrogazione_e_modifica_di_altri_atti_nor-2]: Le mod. possono essere consultate alla [RU **2017** 3097](https://fedlex.data.admin.ch/eli/oc/2017/308).
