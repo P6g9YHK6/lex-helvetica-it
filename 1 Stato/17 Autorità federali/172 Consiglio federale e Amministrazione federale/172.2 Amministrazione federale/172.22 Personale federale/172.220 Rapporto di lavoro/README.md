@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 45](https://img.shields.io/badge/Atti-45-A3261F)
+![Atti: 46](https://img.shields.io/badge/Atti-46-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [172.220.111.31](172.220.111.31%20Ordinanza%20del%20DFF%20concernente%20l%27ordinanza%20sul%20personale%20federale%20%28O-OPers%29.md) | Ordinanza del DFF del 6 dicembre 2001 concernente l'ordinanza sul personale federale (O-OPers) | O-OPers | 2002-01-01 | 2023-01-01 ([RU 2022 618](https://fedlex.data.admin.ch/eli/oc/2022/618)) |
 | [172.220.111.310.1](172.220.111.310.1%20Ordinanza%20del%20DFAE%20sulle%20prestazioni%20accordate%20agli%20impiegati%20dell%27Amministrazione%20federale%20in%20vista%E2%80%A6.md) | Ordinanza del DFAE dell' 8 marzo 2002 sulle prestazioni accordate agli impiegati dell'Amministrazione federale in vista della loro assunzione da parte di organizzazioni internazionali |  | 2002-01-01 | 2002-01-01 ([RU 2002 1890](https://fedlex.data.admin.ch/eli/oc/2002/278)) |
 | [172.220.111.310.2](172.220.111.310.2%20Ordinanza%20del%20DDPS%20concernente%20il%20personale%20militare%20%28OPers%20mil%29.md) | Ordinanza del DDPS del 9 dicembre 2003 concernente il personale militare (OPers mil) | OPers mil | 2004-01-01 | 2021-01-01 ([RU 2020 4167](https://fedlex.data.admin.ch/eli/oc/2020/764)) |
+| [172.220.111.323.1](172.220.111.323.1%20Ordinanza%20del%20DFF%20concernente%20un%20progetto%20pilota%20del%20DFGP%20volto%20a%20esaminare%20e%20valutare%E2%80%A6.md) | Ordinanza del DFF del 23 maggio 2023 concernente un progetto pilota del DFGP volto a esaminare e valutare gli interventi al di fuori degli orari d’esercizio e l’indennità per tali interventi |  | 2023-07-01 | 2023-07-01 ([RU 2023 261](https://fedlex.data.admin.ch/eli/oc/2023/261)) |
 | [172.220.111.331](172.220.111.331%20Ordinanza%20del%20DDPS%20sulla%20riduzione%20della%20continuazione%20del%20pagamento%20dello%20stipendio%20durante%E2%80%A6.md) | Ordinanza del DDPS del 25 aprile 2013 sulla riduzione della continuazione del pagamento dello stipendio durante il congedo di prepensionamento |  | 2013-05-15 | 2013-05-15 ([RU 2013 1249](https://fedlex.data.admin.ch/eli/oc/2013/278)) |
 | [172.220.111.332](172.220.111.332%20Ordinanza%20del%20DFF%20sulla%20diminuzione%20della%20continuazione%20del%20pagamento%20dello%20stipendio%20durante%E2%80%A6.md) | Ordinanza del DFF del 24 novembre 2014 sulla diminuzione della continuazione del pagamento dello stipendio durante il congedo di prepensionamento |  | 2015-01-01 | 2015-01-01 ([RU 2014 4337](https://fedlex.data.admin.ch/eli/oc/2014/712)) |
 | [172.220.111.342.1](172.220.111.342.1%20Ordinanza%20del%20DDPS%20sulle%20indennit%C3%A0%20per%20il%20servizio%20di%20volo%20e%20il%20servizio%20di%20lancio%20con%20il%20paracadute%E2%80%A6.md) | Ordinanza del DDPS del 15 febbraio 2019 sulle indennità per il servizio di volo e il servizio di lancio con il paracadute del DDPS (Ordinanza sulle indennità di volo del DDPS) |  | 2019-04-01 | 2022-07-01 ([RU 2022 214](https://fedlex.data.admin.ch/eli/oc/2022/214)) |
