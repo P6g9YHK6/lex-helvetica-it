@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [822.100](822.100%20Legge%20cantonale%20sugli%20stupefacenti%20%28LCStup%29.md) | Legge cantonale sugli stupefacenti | LCStup | 2006-01-01 | 2020-07-01 |
-| [822.110](822.110%20Regolamento%20cantonale%20sugli%20stupefacenti%20%28RCStup%29.md) | Regolamento cantonale sugli stupefacenti | RCStup | 2004-01-01 | 2011-09-01 |
+| [822.110](822.110%20Regolamento%20cantonale%20sugli%20stupefacenti%20%28RCStup%29.md) | Regolamento cantonale sugli stupefacenti | RCStup | 2004-01-01 | 2023-07-27 |
 | [822.150](822.150%20Decreto%20esecutivo%20sulle%20tasse%20per%20il%20rilascio%20delle%20autorizzazioni%20e%20l%E2%80%99esecuzione%20di%20controlli%E2%80%A6.md) | Decreto esecutivo sulle tasse per il rilascio delle autorizzazioni e l’esecuzione di controlli in materia di stupefacenti |  | 2002-03-15 | 2009-01-01 |
 | [822.200](822.200%20Legge%20sulla%20coltivazione%20della%20canapa%20e%20sulla%20vendita%20al%20dettaglio%20dei%20suoi%20prodotti%20%28Lcan%29.md) | Legge sulla coltivazione della canapa e sulla vendita al dettaglio dei suoi prodotti | Lcan | 2004-02-01 | 2014-03-01 |
 | [822.210](822.210%20Regolamento%20sulla%20coltivazione%20della%20canapa%20e%20sulla%20vendita%20al%20dettaglio%20dei%20suoi%20prodotti%20%28Rcan%29.md) | Regolamento sulla coltivazione della canapa e sulla vendita al dettaglio dei suoi prodotti | Rcan | 2004-02-20 | 2018-01-01 |
