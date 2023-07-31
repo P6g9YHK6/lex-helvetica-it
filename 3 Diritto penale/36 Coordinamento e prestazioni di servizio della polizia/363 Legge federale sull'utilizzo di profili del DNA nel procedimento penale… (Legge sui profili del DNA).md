@@ -2,8 +2,8 @@
 sr: "363"
 title: "Legge federale del 20 giugno 2003 sull'utilizzo di profili del DNA nel procedimento penale e per l'identificazione di persone sconosciute o scomparse (Legge sui profili del DNA)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2004/811/20230123/it"
-version_date: "2023-01-23"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2004/811/20230801/it"
+version_date: "2023-08-01"
 type: "Legge federale"
 adopted: "2003-06-20"
 in_force_since: "2005-01-01"
@@ -14,7 +14,7 @@ source_format: "xml"
 
 (Legge sui profili del DNA)
 
-del 20 giugno 2003 (Stato 23 gennaio 2023) (Stato 23 gennaio 2023)
+del 20 giugno 2003 (Stato 1° agosto 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -27,105 +27,96 @@ decreta:
 
 ## Sezione 1: Disposizioni generali
 
-### Art. 1 Oggetto e scopo <a id="art-1"></a>
+### Art. 1[^art_1-1] Oggetto e scopo <a id="art-1"></a>
 
-<sup>1</sup> La presente legge disciplina:
+La presente legge disciplina:
 
-- a. l’utilizzazione di profili del DNA nel procedimento penale;
-- b. il trattamento di profili del DNA in un sistema d’informazione della Confederazione;
-- c. l’identificazione al di fuori del procedimento penale, mediante il confronto di profili del DNA, di persone sconosciute, scomparse o decedute.[^art_1-1]
-
-<sup>2</sup> La presente legge ha in particolare lo scopo di accrescere l’efficacia del perseguimento penale; tale maggior efficacia va in particolare raggiunta facendo sì che:
-
-  mediante il confronto di profili del DNA:
-  - 1. si identifichino persone sospette o se ne scagionino altre,
-  - 2. mediante l’analisi sistematica di materiale biologico si individuino più rapidamente nessi con reati e quindi, in particolare, gruppi di autori che operano in modo organizzato, autori di reati in serie o autori recidivi;
-  - 3. si agevoli l’assunzione delle prove;
+  ai fini dell’utilizzo nel procedimento penale:
+  - 1. l’allestimento del profilo del DNA a partire da campioni prelevati su persone o a partire da materiale biologico pertinente al reato (traccia),
+  - 2. la ricerca di legami di parentela,
+  - 3. la fenotipizzazione;
 - a.
-- b. i profili del DNA possano essere confrontati nell’ambito dell’assistenza giudiziaria e dell’assistenza amministrativa in materia di polizia.
+- b. l’identificazione al di fuori del procedimento penale, mediante il confronto di profili del DNA, di persone sconosciute, scomparse o decedute;
+- c. l’identificazione al di fuori del procedimento penale, mediante la fenotipizzazione, di persone decedute;
+- d. il trattamento di profili del DNA in un sistema d’informazione della Confederazione.
 
-<sup>3</sup> …[^art_1-2]
+[^art_1-1]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
-[^art_1-1]: Nuovo testo giusta l’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
-[^art_1-2]: Abrogato dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, con effetto dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+### Art. 1*a*[^art_1a-1] <a id="art-1a"></a>
 
-### Art. 1*a*[^art_1a-1] Campo d’applicazione <a id="art-1a"></a>
-
-Le disposizioni della sezione 2 della presente legge concernenti il procedimento penale non sono applicabili laddove il perseguimento o il giudizio di un reato sia disciplinato dal Codice di procedura penale del 5 ottobre 2007[^art_1a-2].
-
-[^art_1a-1]: Introdotto dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
-[^art_1a-2]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_1a-1]: Introdotto dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)). Abrogato dal n. I della LF del 17 dic. 2021, con effetto dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
 ### Art. 2 Profilo del DNA e uso previsto <a id="art-2"></a>
 
-<sup>1</sup> Il profilo del DNA contiene informazioni su caratteristiche del patrimonio genetico specifiche di una persona, determinate mediante un esame genetico e utilizzate per identificare tale persona.[^art_2-1]
+<sup>1</sup> Il profilo del DNA è il codice alfanumerico specifico di un individuo, allestito mediante tecniche di biologia molecolare a partire dal patrimonio genetico DNA al fine di identificare una persona.[^art_2-1]
 
 <sup>2</sup> L’analisi del DNA non può essere utilizzata per accertare né lo stato di salute, né altre caratteristiche individuali della persona implicata, ad eccezione del sesso.
 
-<sup>3</sup> Il profilo del DNA e il relativo materiale d’analisi possono essere utilizzati soltanto per gli scopi previsti dalla presente legge (art. 1).
+<sup>3</sup> Il profilo del DNA e il relativo materiale d’analisi possono essere utilizzati soltanto per gli scopi previsti dal diritto processuale penale nonché per l’identificazione al di fuori del procedimento penale.[^art_2-2]
 
-[^art_2-1]: Nuovo testo giusta l’all. n. II 1 della LF del 15 giu. 2018 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 ([RU **2022** 537](https://fedlex.data.admin.ch/eli/oc/2022/537); [FF **2017** 4807](https://fedlex.data.admin.ch/eli/fga/2017/1501)).
+[^art_2-1]: Nuovo testo giusta l’all. 2 n. 3 della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_2-2]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
-## Sezione 2: Prelievo di campioni e analisi del DNA
+### Art. 2*a*[^art_2a-1] Ricerca di legami di parentela <a id="art-2a"></a>
 
-### Art. 3 Prelievo di campioni e analisi del DNA nel procedimento penale <a id="art-3"></a>
+Per ricerca di legami di parentela s’intende una ricerca effettuata, per far luce su un crimine, nel sistema d’informazione di cui all’articolo 10 al fine di reperire persone che, in virtù della somiglianza del loro profilo del DNA con quello del donatore della traccia, potrebbero essere imparentate con quest’ultimo.
 
-<sup>1</sup> Per far luce su un crimine o un delitto, ai fini dell’analisi del DNA è possibile prelevare un campione, ad esempio uno striscio della mucosa orale, sulle persone seguenti (persone implicate):
+[^art_2a-1]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
-- a. persone sospette;
-- b. altre persone, in particolare vittime e persone autorizzate ad accedere al luogo del reato, se il prelievo è necessario per distinguere le loro tracce da quelle delle persone sospettate.
+### Art. 2*b*[^art_2b-1] Fenotipizzazione <a id="art-2b"></a>
 
-<sup>2</sup> In caso di indagini a tappeto intraprese per far luce su un crimine, ai fini dell’analisi del DNA è possibile prelevare un campione, ad esempio uno striscio della mucosa orale, su persone che presentano determinate caratteristiche accertate in relazione alla commissione del fatto, al fine di identificarle quali possibili autori o scagionarle.
+<sup>1</sup> La fenotipizzazione è l’analisi di marcatori del DNA specifici che permettono di ottenere, a partire da una traccia, informazioni sulle caratteristiche fisiche esteriori del donatore della traccia.
 
-- <sup>3</sup> Tranne in caso di indagine a tappeto, si prescinde dall’analisi del campione fintanto che non sia certo che siano adempiute le condizioni di registrazione del profilo del DNA nel sistema d’informazione (art. 11).
+<sup>2</sup> La fenotipizzazione può essere utilizzata soltanto per determinare:
 
-### Art. 4 Rilevamento di tracce e prelievo di campioni su persone decedute <a id="art-4"></a>
+- a. il colore degli occhi, dei capelli e della pelle;
+- b. l’origine biogeografica;
+- c. l’età.
 
-Un profilo del DNA può essere allestito a partire da materiale biologico pertinente al reato (tracce) e da campioni prelevati su persone decedute se indizi concreti fanno supporre che in tal modo si possa far luce su un crimine o su un delitto.
+<sup>3</sup> Non possono essere analizzate caratteristiche legate alla salute o personali, quali il carattere, il comportamento o l’intelligenza.
 
-### Art. 5 Prelievo di campioni e analisi del DNA in caso di condannati <a id="art-5"></a>
+<sup>4</sup> Il Consiglio federale può definire caratteristiche fisiche esteriori supplementari in funzione del progresso tecnico e purché sia assicurata l’affidabilità pratica dei nuovi metodi di determinazione di tali caratteristiche.
 
-Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’allestimento di un profilo del DNA si può prelevare un campione su persone:
+[^art_2b-1]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
-- a.[^art_5-1] che sono state condannate a una pena detentiva o a una privazione della libertà superiore a un anno per aver commesso intenzionalmente un crimine;
-- b. che sono state condannate per un crimine o delitto intenzionale contro la vita o l’integrità della persona o contro l’integrità sessuale; oppure
-- c.[^art_5-2] nei cui confronti sono stati ordinati una misura terapeutica (art. 59–63 del Codice penale, CP[^art_5-3]), l’internamento (art. 64 CP) o un collocamento (art. 15 della L del 20 giu. 2003[^art_5-4] sul diritto penale minorile.
+### Art. 3[^art_3-1] Informazioni eccedenti <a id="art-3"></a>
 
-[^art_5-1]: Nuovo testo giusta l’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
-[^art_5-2]: Nuovo testo giusta l’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
-[^art_5-3]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_5-4]: [RS **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
+<sup>1</sup> Nell’analizzare il DNA ai fini dell’allestimento di un profilo del DNA o della fenotipizzazione va evitata, per quanto possibile, la produzione di risultati che non sono necessari o non rientrano nelle caratteristiche personali consentite dall’articolo 2*b*.
 
-### Art. 6 Identificazione al di fuori del procedimento penale <a id="art-6"></a>
+<sup>2</sup> Se tali informazioni sono tuttavia generate, devono essere conservate presso il laboratorio e non possono essere fornite all’autorità richiedente o ad altri terzi.
 
-<sup>1</sup> Al di fuori del procedimento penale, se l’identificazione non è altrimenti possibile, può essere allestito il profilo del DNA di persone:
+[^art_3-1]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+
+### Art. 4 e 5[^art_4-1] <a id="art-4"></a>
+
+[^art_4-1]: Abrogati dal n. I della LF del 17 dic. 2021, con effetto dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+
+## Sezione 2: Prelievo di campioni e analisi del DNA[^sezione_2_prelievo_di_campioni_e_analisi-1]
+
+[^sezione_2_prelievo_di_campioni_e_analisi-1]: Originario prima dell’art. 3. Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+
+### Art. 6 ...[^art_6-1] <a id="art-6"></a>
+
+<sup>1</sup> Al di fuori del procedimento penale, se l’identificazione non è altrimenti possibile, l’autorità cantonale o federale responsabile può ordinare l’allestimento del profilo del DNA di persone:[^art_6-2]
 
 - a. decedute:
 - b. che non possono fornire informazioni sulla propria identità causa la loro età, un infortunio, una malattia permanente, un’invalidità, una turba psichica o una turba della coscienza.
 
 <sup>2</sup> Per identificare tali persone può essere analizzato anche loro materiale biologico.
 
+<sup>2bis</sup> La fenotipizzazione di cui all’articolo 2*b* può essere ordinata per una persona deceduta se non è possibile identificarla in altro modo.[^art_6-3]
+
 <sup>3</sup> Ai fini di un’identificazione a posteriori può essere analizzato materiale biologico di persone scomparse.
 
 <sup>4</sup> Il profilo del DNA di presunti parenti della persona da identificare può essere allestito a fini di confronto se essi vi acconsentono per scritto.
 
-### Art. 7 Autorità competenti <a id="art-7"></a>
+[^art_6-1]: Abrogata dal n. I della LF del 17 dic. 2021, con effetto dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_6-2]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_6-3]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
-<sup>1</sup> La polizia, le autorità d’istruzione penale e i tribunali penali (autorità competenti) possono ordinare:
+### Art. 7[^art_7-1] <a id="art-7"></a>
 
-- a. il prelievo non invasivo di campioni su persone (art. 3 cpv. 1), nonché l’analisi ai fini dell’allestimento di un profilo del DNA;
-- b. l’analisi di tracce e di campioni di persone decedute, ai fini dell’allestimento di un profilo del DNA (art. 4).
-
-<sup>2</sup> Se ordina un prelievo di campione, la polizia informa la persona interessata del suo diritto di impugnare questa decisione presso l’autorità d’istruzione penale. In caso di impugnazione, si procede al prelievo soltanto se l’autorità d’istruzione conferma la decisione.
-
-<sup>3</sup> Le autorità giudiziarie decidono in merito a:
-
-- a. l’effettuazione di indagini a tappeto (art. 3 cpv. 2);
-- b. il prelievo invasivo di un campione e la relativa analisi ai fini dell’allestimento di un profilo del DNA.
-
-<sup>4</sup> L’autorità giudicante decide sui prelievi di campioni e sulle analisi ai fini dell’allestimento dei profili del DNA di persone condannate (art. 5).
-
-<sup>5</sup> Se l’identificazione di cui all’articolo 6 compete a un’altra autorità d’istruzione, anche questa autorità può ordinare il prelievo del campione e l’analisi ai fini dell’allestimento di un profilo del DNA.
+[^art_7-1]: Abrogato dal n. I della LF del 17 dic. 2021, con effetto dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
 ## Sezione 3: Organizzazione dell’analisi del DNA
 
@@ -137,18 +128,37 @@ Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’all
 
 <sup>3</sup> Il campione è reso anonimo mediante un numero di controllo che designa anche le generalità e gli altri dati segnaletici (foto, impronte digitali).
 
-<sup>4</sup> Insieme al campione, al laboratorio sono comunicati soltanto i dati necessari all’allestimento del profilo del DNA e alla valutazione del suo valore probatorio, in particolare quelli concernenti l’appartenenza razziale della persona implicata, il luogo del reato e il luogo di ritrovamento di tracce.
+<sup>4</sup> Insieme al campione, al laboratorio sono comunicati soltanto i dati necessari all’allestimento del profilo del DNA e alla valutazione del suo valore probatorio, segnatamente quelli concernenti il luogo del reato e il luogo di ritrovamento di tracce.[^art_8-1]
 
-### Art. 9 Distruzione dei campioni <a id="art-9"></a>
+[^art_8-1]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+
+### Art. 9[^art_9-1] Distruzione dei campioni <a id="art-9"></a>
 
 <sup>1</sup> L’autorità competente dispone la distruzione del campione prelevato su una persona:
 
-- a. se è già stato allestito un profilo del DNA della persona implicata;
-- b. tre mesi dopo il prelievo, se essa non ha disposto l’analisi del campione;
+- a. se è già stato allestito un profilo del DNA della persona implicata, salvo se tale profilo è stato allestito prima dell’entrata in vigore della modifica del 17 dicembre 2021 della presente legge e il relativo campione è già stato distrutto;
+- b. sei mesi dopo il prelievo, se essa non ha disposto l’analisi del campione;
 - c. se la persona implicata può essere scagionata;
 - d. se la persona è stata identificata ai sensi dell’articolo 6.
 
-<sup>2</sup> Il laboratorio distrugge il campione prelevato su una persona non appena il profilo del DNA che ne è stato ricavato soddisfa alle esigenze qualitative per essere registrato nel sistema d’informazione dei profili DNA (art. 10–13), il più tardi però dopo tre mesi dopo averlo ricevuto.
+<sup>2</sup> Il laboratorio distrugge il campione prelevato su una persona 15 anni dopo averlo ricevuto.
+
+<sup>3</sup> Dopo la chiusura dell’istruzione, il laboratorio distrugge su ordine di chi dirige il procedimento i campioni prelevati nell’ambito di un’indagine a tappeto di cui all’articolo 256 del Codice di procedura penale (CPP)[^art_9-2] o all’articolo 73*t* della Procedura penale militare del 23 marzo 1979[^art_9-3] (PPM).
+
+[^art_9-1]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_9-2]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_9-3]: [RS **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
+
+### Art. 9*a*[^art_9a-1] Nuova tipizzazione <a id="art-9a"></a>
+
+Durante la sua conservazione, il campione può essere utilizzato unicamente per effettuare nuove tipizzazioni, nella misura in cui siano necessarie:
+
+- a. per rafforzare il valore informativo di un profilo del DNA esistente, laddove la sua interpretazione o l’attuazione di nuovi requisiti in materia di analisi lo richiedano;
+- b. per restringere ulteriormente la cerchia di persone il cui DNA deve essere analizzato nell’ambito di una ricerca di legami di parentela di cui all’articolo 258*a* CPP[^art_9a-2] o all’articolo 73*w* PPM[^art_9a-3].
+
+[^art_9a-1]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_9a-2]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_9a-3]: [RS **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
 
 ## Sezione 4: Sistema d’informazione basato sui profili del DNA
 
@@ -179,39 +189,49 @@ Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’all
 
 <sup>3</sup> Se risulta adempiuta una delle condizioni di cui ai capoversi 1 e 2, nel sistema d’informazione sono registrati i profili del DNA trasmessi dall’estero nell’ambito della collaborazione internazionale e necessari in procedimenti svizzeri (art. 13).
 
+<sup>3bis</sup> Nel sistema d’informazione possono essere registrati i profili del DNA del cromosoma Y allestiti giusta l’articolo 255 capoverso 3 CPP[^art_11-1].[^art_11-2]
+
 <sup>4</sup> Non sono registrati nel sistema d’informazione i profili del DNA concernenti:
 
 - a. vittime identificate (art. 3 cpv. 1 lett. b);
 - b. persone autorizzate ad accedere al luogo del reato e le cui tracce vanno distinte da quelle dell’autore del reato (art. 3 cpv. 1 lett. b);
-- c. persone scagionate nell’ambito di un’indagine a tappeto (art. 3 cpv. 2);
+- c.[^art_11-3] persone scagionate nell’ambito di un’indagine a tappeto di cui all’articolo 256 CPP o 73*t* PPM[^art_11-4];
 - d. persone scagionate dal sospetto di aver commesso il crimine o il delitto in questione;
 - e. persone che erano implicate in un procedimento che è stato abbandonato.
 
+[^art_11-1]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_11-2]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_11-3]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_11-4]: [RS **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
+
 ### Art. 12 Autorità federale responsabile <a id="art-12"></a>
 
-<sup>1</sup> Il Consiglio federale designa l’ufficio federale responsabile del sistema d’informazione (Ufficio federale) ai sensi della legge federale del 19 giugno 1992[^art_12-1] sulla protezione dei dati.
+<sup>1</sup> L’Ufficio federale di polizia (fedpol) è responsabile del sistema d’informazione di cui all’articolo 10.[^art_12-1]
 
 <sup>2</sup> I laboratori riconosciuti possono essere collegati online al sistema d’informazione. La decisione in merito al collegamento spetta al Dipartimento.
 
-[^art_12-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_12-1]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
 ### Art. 13 Collaborazione internazionale <a id="art-13"></a>
 
-<sup>1</sup> Nell’ambito della collaborazione con Interpol ai sensi degli articoli 351<sup>ter</sup> e 351<sup>quinquies</sup> CP[^art_13-1], l’Ufficio federale può trasmettere richieste estere di esame di profili del DNA e presentare richieste svizzere.
+<sup>1</sup> Nell’ambito della collaborazione con Interpol e con Europol ai sensi, rispettivamente, degli articoli 350 e 352 nonché 355*a* del Codice penale (CP)[^art_13-1], fedpol può trasmettere richieste estere di esame di profili del DNA e presentare richieste svizzere ad autorità estere.[^art_13-2]
 
 <sup>2</sup> La collaborazione internazionale presuppone che siano soddisfatte le condizioni del prelievo dei campioni giusta la presente legge e che sia garantita la possibilità di confrontare i profili del DNA.
 
 [^art_13-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_13-2]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
 ## Sezione 5: Trattamento di altri dati
 
 ### Art. 14 <a id="art-14"></a>
 
-<sup>1</sup> L’autorità competente comunica all’Ufficio federale le generalità note e informazioni sul luogo del reato e del ritrovamento di tracce (altri dati).
+<sup>1</sup> L’autorità competente comunica a fedpol[^art_14-1] le generalità note e informazioni sul luogo del reato e del ritrovamento di tracce (altri dati).
 
-<sup>2</sup> L’Ufficio federale tratta tali altri dati in un sistema d’informazione separato dal sistema d’informazione basato sui profili del DNA.
+<sup>2</sup> Fedpol tratta tali altri dati in un sistema d’informazione separato dal sistema d’informazione basato sui profili del DNA.
 
-<sup>3</sup> I profili del DNA sono associati agli altri dati mediante un numero di controllo. Tale operazione può essere compiuta soltanto dall’Ufficio federale.
+<sup>3</sup> I profili del DNA sono associati agli altri dati mediante un numero di controllo. Tale operazione può essere compiuta soltanto da fedpol.
+
+[^art_14-1]: Nuova espressione giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)). Di detta mod. è tenuto conto in tutto il testo.
 
 ## Sezione 6: Protezione dei dati
 
@@ -219,64 +239,74 @@ Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’all
 
 <sup>1</sup> Prima del prelievo dei campioni, l’autorità competente informa la persona implicata della registrazione del profilo del DNA nel sistema d’informazione, del suo diritto all’informazione e delle condizioni di cancellazione.
 
-<sup>2</sup> Ognuno ha il diritto di informarsi presso l’Ufficio federale se nel sistema d’informazione è registrato sotto il suo nome un profilo del DNA.
+<sup>2</sup> Ognuno ha il diritto di informarsi presso fedpol se nel sistema d’informazione è registrato sotto il suo nome un profilo del DNA.
 
 <sup>3</sup> Il diritto all’informazione nonché il rifiuto, la limitazione o il differimento della stessa sono disciplinati dagli articoli 8 e 9 della legge federale del 19 giugno 1992[^art_15-1] sulla protezione dei dati.
 
 [^art_15-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
-### Art. 16 Cancellazione dei profili del DNA di persone <a id="art-16"></a>
+### Art. 16[^art_16-1] Cancellazione dei profili del DNA <a id="art-16"></a>
 
-<sup>1</sup> L’Ufficio federale cancella i profili del DNA di persone allestiti giusta gli articoli 3 e 5:
+<sup>1</sup> Fedpol cancella i profili del DNA allestiti giusta gli articoli 255 e 257 CPP[^art_16-2] o 73*s* e 73*u* PPM[^art_16-3]:
 
 - a. non appena, nel corso del procedimento, si è potuto scagionare la persona implicata;
-- b. dopo la morte della persona implicata;
+- b. dieci anni dopo la morte della persona implicata;
 - c. non appena il procedimento in corso si è concluso con una sentenza d’assoluzione passata in giudicato;
-- d.[^art_16-1] un anno dopo il passaggio in giudicato di un decreto di abbandono o di non luogo a procedere;
-- e.[^art_16-2] cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale totale o parziale della pena;
-- f.[^art_16-3] cinque anni dopo il pagamento di una pena pecuniaria, dopo la fine di un lavoro di pubblica utilità o dopo l’esecuzione di una corrispondente pena detentiva sostitutiva;
-- g.[^art_16-4] cinque anni dopo un’ammonizione, dopo il pagamento di una multa o dopo la fine di una prestazione personale ai sensi degli articoli 22–24 DPMin[^art_16-5];
-- h.[^art_16-6] cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale di una multa, di una prestazione personale o di una privazione della libertà ai sensi dell’articolo 35 DPMin;
-- i.[^art_16-7] cinque anni dopo l’esecuzione di una misura protettiva ai sensi degli articoli 12–14 DPMin;
-- j.[^art_16-8] dieci anni dopo l’esecuzione di una privazione della libertà ai sensi dell’articolo 25 DPMin;
-- k.[^art_16-9] dieci anni dopo la fine dell’esecuzione di un collocamento ai sensi dell’articolo 15 DPMin;
-- l.[^art_16-10] dieci anni dopo la fine dellʼinterdizione di esercitare unʼattività o del divieto di avere contatti e di accedere ad aree determinate ai sensi degli articoli 67 e 67*b* CP[^art_16-11], 50 e 50*b* del Codice penale militare del 13 giugno 1927[^art_16-12] o 16*a* DPMin, fatta salva una cancellazione successiva secondo il capoverso 4.
+- d. un anno dopo il passaggio in giudicato di un decreto di abbandono o di non luogo a procedere.
 
-<sup>2</sup> Se in uno dei casi di cui al capoverso 1 lettera c o d determinati fatti inducono a supporre che il profilo del DNA dell’imputato potrebbe servire a far luce su reati futuri, con il consenso di chi dirige il procedimento tale profilo può essere conservato e utilizzato al massimo per dieci anni dal passaggio in giudicato della decisione. Il profilo del DNA non viene cancellato secondo il capoverso 1 lettera c o d se l’assoluzione o l’abbandono del procedimento sono avvenuti per non imputabilità dell’autore.[^art_16-13]
+<sup>2</sup> Fedpol cancella il profilo del DNA allestito giusta gli articoli 255 e 257 CPP o 73*s* e 73*u* PPM:
 
-<sup>3</sup> Dopo 30 anni, l’Ufficio federale cancella tutti i profili del DNA che già non lo siano stati in virtù del capoverso 1. Rimane salva una cancellazione successiva secondo il capoverso 4.
+- a. in caso di condanna a una pena detentiva con la condizionale, a una pena pecuniaria con la condizionale o a un lavoro di pubblica utilità, dopo dieci anni;
+- b. in caso di condanna a una pena detentiva sino a tre anni senza condizionale, a una pena detentiva sostitutiva o a una pena pecuniaria senza condizionale, dopo 20 anni;
+- c. in caso di condanna a una pena detentiva superiore a tre anni ma non eccedente dieci anni, dopo 30 anni;
+- d. in caso di condanna a una pena detentiva superiore a dieci anni, dopo 40 anni;
+- e. in caso di misura protettiva ai sensi degli articoli 12–14 del diritto penale minorile del 20 giugno 2003[^art_16-4] (DPMin), di ammonizione oppure di condanna a una prestazione personale o a una multa ai sensi degli articoli 22–24 DPMin, dopo cinque anni;
+- f. in caso di privazione della libertà ai sensi dell’articolo 25 DPMin o di collocamento ai sensi dell’articolo 15 DPMin, dopo dieci anni;
+- g. in caso di interdizione di esercitare un’attività o di divieto di avere contatti e di accedere ad aree determinate ai sensi degli articoli 67 o 67*b* CP[^art_16-5], 50 o 50*b* del Codice penale militare del 13 giugno 1927[^art_16-6] (CPM) oppure 16*a* DPMin, se non sono state inflitte altre sanzioni, dopo cinque anni;
+- h. in caso di espulsione ai sensi degli articoli 66*a* o 66*a*<sup>bis</sup> CP oppure 49*a* o 49*a*<sup>bis</sup> CPM, dopo 30 anni; se la misura è stata pronunciata a vita, dopo la morte della persona implicata.
 
-<sup>4</sup> In caso di esecuzione di una pena detentiva, di internamento, di misure terapeutiche o di espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927, l’Ufficio federale cancella il profilo del DNA 20 anni dopo la liberazione dalla pena detentiva o dall’internamento o dopo l’esecuzione della misura o dell’espulsione.[^art_16-14]
+<sup>3</sup> I termini di cancellazione di cui al capoverso 2 decorrono dalla data della sentenza, sempre che quest’ultima sia passata in giudicato.
 
-[^art_16-1]: Nuovo testo giusta l’all. 1 n. 8 della L del 17 giu. 2016 sul casellario giudiziale, in vigore dal 23 gen. 2023 ([RU **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600); [FF **2014** 4929](https://fedlex.data.admin.ch/eli/fga/2014/1229)).
-[^art_16-2]: Nuovo testo giusta l’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
-[^art_16-3]: Nuovo testo giusta l’all. 1 n. 8 della L del 17 giu. 2016 sul casellario giudiziale, in vigore dal 23 gen. 2023 ([RU **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600); [FF **2014** 4929](https://fedlex.data.admin.ch/eli/fga/2014/1229)).
-[^art_16-4]: Introdotto dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
-[^art_16-5]: [RS **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
-[^art_16-6]: Introdotta dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
-[^art_16-7]: Introdotta dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
-[^art_16-8]: Introdotta dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
-[^art_16-9]: Introdotta dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
-[^art_16-10]: Introdotta dall’all. n. 4 della LF del 13 dic. 2013 sullʼinterdizione di esercitare unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015 ([RU **2014** 2055](https://fedlex.data.admin.ch/eli/oc/2014/355); [FF **2012** 7765](https://fedlex.data.admin.ch/eli/fga/2012/1575)).
-[^art_16-11]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_16-12]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
-[^art_16-13]: Nuovo testo giusta l’all. 1 n. 8 della L del 17 giu. 2016 sul casellario giudiziale, in vigore dal 23 gen. 2023 ([RU **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600); [FF **2014** 4929](https://fedlex.data.admin.ch/eli/fga/2014/1229)).
-[^art_16-14]: Nuovo testo giusta l’all. n. 9 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 ([RU **2016** 2329](https://fedlex.data.admin.ch/eli/oc/2016/380); [FF **2013** 5163](https://fedlex.data.admin.ch/eli/fga/2013/1078)).
+<sup>4</sup> Se in uno dei casi di cui al capoverso 1 lettera c o d determinati fatti inducono a supporre che il profilo del DNA dell’imputato potrebbe servire a far luce su reati futuri, con il consenso di chi dirige il procedimento tale profilo può essere conservato e utilizzato al massimo per dieci anni dal passaggio in giudicato della decisione di assoluzione, di abbandono o di non luogo a procedere.
 
-### Art. 17 Cancellazioni subordinate a consenso <a id="art-17"></a>
+<sup>5</sup> Se le decisioni di cui al capoverso 1 lettere c e d derivano dalla non imputabilità dell’autore, il profilo del DNA viene cancellato 20 anni dopo la decisione.
 
-<sup>1</sup> Nei casi di cui all’articolo 16 capoversi 1 lettere e–k e 4, l’Ufficio federale chiede il consenso dell’autorità giudiziaria competente.[^art_17-1] Questa può negare il consenso se sussiste il sospetto concreto di un crimine o delitto non caduto in prescrizione o si teme una recidiva.
+<sup>6</sup> In caso di internamento o di misure terapeutiche, il profilo del DNA allestito giusta gli articoli 255 e 257 CPP o 73*s* e 73*u* PPM è cancellato 20 anni dopo la liberazione definitiva dall’internamento o dopo che si sia conclusa l’esecuzione della misura terapeutica.
+
+<sup>7</sup> In tutti i casi non contemplati dai capoversi 2–6, il profilo del DNA è cancellato dopo dieci anni a partire dalla data in cui la sentenza è passata in giudicato.
+
+[^art_16-1]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_16-2]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_16-3]: [RS **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
+[^art_16-4]: [RS **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
+[^art_16-5]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_16-6]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+
+### Art. 17 Proroga della durata di conservazione da parte dell’autorità giudicante[^art_17-1] <a id="art-17"></a>
+
+<sup>1</sup> Nei casi di cui all’articolo 16 capoverso 2 lettere a–f e h e capoverso 6, il profilo del DNA può essere conservato, con il consenso della competente autorità giudicante, per una durata massima di dieci anni oltre la scadenza del termine di cancellazione se sussiste il sospetto concreto di un crimine o delitto non caduto in prescrizione o si teme una recidiva.[^art_17-2]
 
 <sup>2</sup> Si può prescindere dal chiedere il consenso a un’autorità estera.
 
-[^art_17-1]: Nuovo testo giusta l’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 ([RU **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2607](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_17-1]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_17-2]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+
+### Art. 17*a*[^art_17a-1] Cancellazione del profilo del DNA del cromosoma Y <a id="art-17a"></a>
+
+Se, oltre al profilo del DNA, in virtù dell’articolo 11 capoverso 3<sup>bis</sup> è stato registrato nel sistema d’informazione anche il profilo del DNA del cromosoma Y allestito a partire dalla traccia o dal campione di una persona, tale profilo è cancellato contemporaneamente al profilo del DNA.
+
+[^art_17a-1]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
 ### Art. 18 Cancellazione dei profili del DNA di tracce e di campioni di persone defunte <a id="art-18"></a>
 
-L’Ufficio federale cancella i profili del DNA ricavati secondo l’articolo 4 da tracce o da campioni di persone defunte:
+Fedpol cancella i profili del DNA ricavati secondo l’articolo 255 capoverso 1 lettere c e d CPP[^art_18-1] o 73*s* capoverso 1 lettere c e d PPM[^art_18-2] da campioni di persone defunte o da tracce:[^art_18-3]
 
 - a. su richiesta dell’autorità competente; questa chiede la cancellazione non appena la traccia può essere attribuita a una persona che non entra in linea di conto come autrice del reato;
 - b. d’ufficio dopo 30 anni, eccetto in caso di reati imprescrittibili.
+
+[^art_18-1]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_18-2]: [RS **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
+[^art_18-3]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
 ### Art. 19 Cancellazione dei profili del DNA allestiti al di fuori di procedimenti penali <a id="art-19"></a>
 
@@ -289,6 +319,14 @@ I profili del DNA allestiti al di fuori di procedimenti penali ai sensi dell’a
 <sup>1</sup> La Confederazione sopperisce alle spese d’allestimento e di gestione del sistema d’informazione.
 
 <sup>2</sup> L’autorità competente sopperisce alle spese relative al rilevamento e alla trasmissione dei campioni nonché a quelle di analisi e di valutazione.
+
+### Art. 20*a*[^art_20a-1] Valutazione <a id="art-20a"></a>
+
+<sup>1</sup> Con il concorso di scienziati e ricercatori, fedpol valuta all’attenzione del Consiglio federale l’adeguatezza e l’efficacia della presente legge cinque anni dopo l’entrata in vigore della modifica del 17 dicembre 2021 della presente legge.
+
+<sup>2</sup> Entro sei anni dall’entrata in vigore della modifica del 17 dicembre 2021 della presente legge, il Consiglio federale presenta al Parlamento un rapporto concernente in particolare l’attuazione dell’articolo 2*b*.
+
+[^art_20a-1]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
 ## Sezione 8: Disposizioni finali
 
@@ -304,8 +342,13 @@ Il Consiglio federale emana le disposizioni d’esecuzione; vi disciplina in par
 - b. le modalità d’identificazione di persone sconosciute viventi o decedute nonché di persone scomparse;
 - c. l’organizzazione e le procedure di allestimento di profili del DNA;
 - d. le condizioni e la procedura di riconoscimento dei laboratori;
-- e. la comunicazione della conclusione del procedimento all’Ufficio federale;
-- f. la registrazione dei profili del DNA allestiti all’estero.
+- e. la comunicazione della conclusione del procedimento a fedpol;
+- f. la registrazione dei profili del DNA allestiti all’estero;
+- g.[^art_22-1] la ricerca di legami di parentela di cui all’articolo 2*a*;
+- h.[^art_22-2] la fenotipizzazione di cui all’articolo 2*b*.
+
+[^art_22-1]: Introdotta dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_22-2]: Introdotta dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
 ### Art. 23 Disposizioni transitorie <a id="art-23"></a>
 
@@ -317,6 +360,16 @@ Il Consiglio federale emana le disposizioni d’esecuzione; vi disciplina in par
 
 [^art_23-1]: [[RU **2000** 1715](https://fedlex.data.admin.ch/eli/oc/2000/258), [**2002** 111](https://fedlex.data.admin.ch/eli/oc/2002/20)art. 19 n. 1]
 [^art_23-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+
+### Art. 23*a*[^art_23a-1] Disposizioni transitorie della modifica del 17 dicembre 2021 <a id="art-23a"></a>
+
+<sup>1</sup> Le disposizioni concernenti la cancellazione di cui agli articoli 16 e 17 si applicano anche ai profili del DNA allestiti prima dell’entrata in vigore della modifica del 17 dicembre 2021 della presente legge e la cui cancellazione non abbia a tale data ottenuto il consenso dell’autorità giudiziaria necessario secondo il diritto anteriore.
+
+<sup>2</sup> Per ogni profilo del DNA di una persona, i Cantoni e le autorità della Confederazione che fanno allestire profili del DNA giusta gli articoli 255 e 257 CPP[^art_23a-2] o 73*s* e 73*u* PPM[^art_23a-3] comunicano a fedpol entro cinque anni dall’entrata in vigore della modifica del 17 dicembre 2021 della presente legge il nuovo termine di cancellazione risultante da tale modifica. In casi eccezionali debitamente motivati, il Dipartimento può concedere una proroga del termine.
+
+[^art_23a-1]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 ([RU **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [FF **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_23a-2]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_23a-3]: [RS **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
 
 ### Art. 24 Referendum ed entrata in vigore <a id="art-24"></a>
 
