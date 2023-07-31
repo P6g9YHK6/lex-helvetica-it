@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [414.100](414.100%20Legge%20sulle%20scuole%20medie%20superiori.md) | Legge sulle scuole medie superiori |  | 2004-12-17 | 2023-04-01 |
-| [414.110](414.110%20Regolamento%20delle%20scuole%20medie%20superiori.md) | Regolamento delle scuole medie superiori |  | 2003-11-25 | 2023-06-01 |
+| [414.110](414.110%20Regolamento%20delle%20scuole%20medie%20superiori.md) | Regolamento delle scuole medie superiori |  | 2003-11-25 | 2023-08-01 |
