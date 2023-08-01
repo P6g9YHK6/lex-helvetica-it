@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
 
 ## Atti
 
@@ -18,6 +18,7 @@
 | [0.423.135.1](0.423.135.1%20Dichiarazione%20della%20Svizzera%20dell%E2%80%9911%20aprile%202023%20sull%E2%80%99adesione%20a%20ECRIN%20ERIC%20%282023%29.md) | Dichiarazione della Svizzera dell’11 aprile 2023 sull’adesione a ECRIN ERIC |  | 2023-08-01 | 2023-08-01 ([RU 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.136](0.423.136%20Statuto%20del%20Sistema%20di%20osservazione%20della%20placca%20tettonica%20europea%20%E2%80%93%20Consorzio%E2%80%A6%20%28ERIC%20EPOS%29.md) | Statuto del Sistema di osservazione della placca tettonica europea – Consorzio per un’infrastruttura europea di ricerca del 23 novembre 2018 (ERIC EPOS) |  | 2023-06-28 | 2023-06-28 ([RU 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.136.1](0.423.136.1%20Dichiarazione%20della%20Svizzera%20dell%E2%80%9911aprile%202023%20sull%E2%80%99adesione%20a%20EPOS%20ERIC%20%282023%29.md) | Dichiarazione della Svizzera dell’11aprile 2023 sull’adesione a EPOS ERIC |  | 2023-06-28 | 2023-06-28 ([RU 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
+| [0.423.137](0.423.137%20Statuto%20del%20consorzio%20dell%E2%80%99infrastruttura%20di%20ricerca%20europea%20%C2%ABSistema%20integrato%E2%80%A6%20%28ERIC%20ICOS%29.md) | Statuto del consorzio dell’infrastruttura di ricerca europea «Sistema integrato di osservazione del carbonio» del 20 novembre 2015 (ERIC ICOS) |  | 2023-08-02 | 2023-08-02 ([RU 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.137.1](0.423.137.1%20Dichiarazione%20della%20Svizzera%20dell%E2%80%9911%20aprile%202023%20sull%E2%80%99adesione%20a%20ICOS%20ERIC%20%282023%29.md) | Dichiarazione della Svizzera dell’11 aprile 2023 sull’adesione a ICOS ERIC |  | 2023-08-02 | 2023-08-02 ([RU 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.14](0.423.14%20Accordo%20con%20l%27Istituto%20Max%20von%20Laue-Paul%20Langevin%20%28ILL%29%20relativo%20alla%20partecipazione%E2%80%A6%20%282019%C2%962023%29.md) | Accordo del 15 luglio 2019 tra la Confederazione Svizzera e l'Istituto Max von Laue-Paul Langevin (ILL) relativo alla partecipazione scientifica della Svizzera (20192023) |  | 2019-01-01 | 2019-01-01 ([RU 2019 2581](https://fedlex.data.admin.ch/eli/oc/2019/480)) |
 | [0.423.14](0.423.14%20Accordo%20con%20l%27Istituto%20Max%20von%20Laue-Paul%20Langevin%20sulla%20partecipazione%20scientifica%E2%80%A6%20%28con%20all.%29%20%282014%29.md) | Accordo del 7 maggio 2014 tra il Consiglio federale svizzero e l'Istituto Max von Laue-Paul Langevin sulla partecipazione scientifica della Svizzera (20142018) (con all.) |  | 2014-01-01 | 2014-01-01 ([RU 2014 2155](https://fedlex.data.admin.ch/eli/oc/2014/362)) |
