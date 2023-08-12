@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
+![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
 
 ## Settori
 
@@ -41,6 +41,7 @@
 | [0.351.942.7](0.351.942.7%20Trattato%20di%20assistenza%20giudiziaria%20in%20materia%20penale%20con%20la%20Repubblica%20di%20Indonesia%20%282019%29.md) | Trattato di assistenza giudiziaria in materia penale del 4 febbraio 2019  tra la Confederazione Svizzera e la Repubblica di Indonesia |  | 2021-09-14 | 2021-09-14 ([RU 2021 489](https://fedlex.data.admin.ch/eli/oc/2021/489)) |
 | [0.351.945.41](0.351.945.41%20Accordo%20con%20l%27Italia%20che%20completa%20la%20Convenzione%20europea%20di%20assistenza%20giudiziaria%20in%20materia%E2%80%A6%20%281998%29.md) | Accordo del 10 settembre 1998 tra la Svizzera e l'Italia che completa la Convenzione europea di assistenza giudiziaria in materia penale del 20 aprile 1959 e ne agevola l'applicazione |  | 2003-06-01 | 2003-06-01 ([RU 2001 1524](https://fedlex.data.admin.ch/eli/oc/2001/224)) |
 | [0.351.946.3](0.351.946.3%20Dichiarazione%20di%20reciprocit%C3%A0%20con%20il%20Giappone%20per%20l%27assistenza%20giudiziaria%20in%20materia%20penale%20%281937%29.md) | Dichiarazione di reciprocità del 16 aprile/12 maggio 1937 tra la Svizzera e il Giappone per l'assistenza giudiziaria in materia penale |  | 1937-05-12 | 1937-05-12 ([RU 53 651](https://fedlex.data.admin.ch/eli/oc/53/639_635_651)) |
+| [0.351.947.5](0.351.947.5%20Trattato%20di%20assistenza%20giudiziaria%20in%20materia%20penale%20con%20la%20Repubblica%20del%20Kosovo%20%282022%29.md) | Trattato di assistenza giudiziaria in materia penale del 5 aprile 2022 tra la Confederazione Svizzera e la Repubblica del Kosovo |  | 2023-08-13 | 2023-08-13 ([RU 2023 396](https://fedlex.data.admin.ch/eli/oc/2023/396)) |
 | [0.351.956.3](0.351.956.3%20Trattato%20di%20assistenza%20giudiziaria%20in%20materia%20penale%20con%20gli%20Stati%20Uniti%20messicani%20%282005%29.md) | Trattato di assistenza giudiziaria in materia penale dell' 11 novembre 2005 tra la Confederazione Svizzera e gli Stati Uniti messicani |  | 2008-09-15 | 2008-09-15 ([RU 2008 4103](https://fedlex.data.admin.ch/eli/oc/2008/575)) |
 | [0.351.964.1](0.351.964.1%20Trattato%20di%20assistenza%20giudiziaria%20in%20materia%20penale%20con%20la%20Repubblica%20del%20Per%C3%B9%20%281997%29.md) | Trattato di assistenza giudiziaria in materia penale del 21 aprile 1997 tra la Confederazione Svizzera e la Repubblica del Perù |  | 1998-12-02 | 1998-12-02 ([RU 2000 817](https://fedlex.data.admin.ch/eli/oc/2000/131)) |
 | [0.351.964.5](0.351.964.5%20Trattato%20di%20assistenza%20giudiziaria%20in%20materia%20penale%20con%20la%20Repubblica%20delle%20Filippine%20%282002%29.md) | Trattato di assistenza giudiziaria in materia penale del 9 luglio 2002 tra la Confederazione Svizzera e la Repubblica delle Filippine |  | 2005-12-01 | 2005-12-01 ([RU 2006 765](https://fedlex.data.admin.ch/eli/oc/2006/110)) |
