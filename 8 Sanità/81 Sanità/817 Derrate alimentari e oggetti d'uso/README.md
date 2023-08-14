@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 39](https://img.shields.io/badge/Atti-39-A3261F)
+![Atti: 38](https://img.shields.io/badge/Atti-38-A3261F)
 
 ## Atti
 
@@ -36,7 +36,6 @@
 | [817.024.1](817.024.1%20Ordinanza%20del%20DFI%20sui%20requisiti%20igienici%20per%20il%20trattamento%20delle%20derrate%20alimentari%20%28Ordinanza%E2%80%A6.md) | Ordinanza del DFI del 16 dicembre 2016 sui requisiti igienici per il trattamento delle derrate alimentari (Ordinanza del DFI sui requisiti igienici, ORI) | ORI | 2017-05-01 | 2020-07-01 ([RU 2020 2429](https://fedlex.data.admin.ch/eli/oc/2020/458)) |
 | [817.026.1](817.026.1%20Ordinanza%20dell%27UFSP%20sulla%20gomma%20di%20guar%20originaria%20o%20proveniente%20dall%27India%20%282010%29.md) | Ordinanza dell'UFSP del 12 maggio 2010 sulla gomma di guar originaria o proveniente dall'India |  | 2010-05-15 | 2012-05-15 ([RU 2012 2819](https://fedlex.data.admin.ch/eli/oc/2012/330)) |
 | [817.026.1](817.026.1%20Ordinanza%20dell%27USAV%20sulla%20gomma%20di%20guar%20originaria%20o%20proveniente%20dall%27India.md) | Ordinanza dell'USAV del 14 settembre 2015 sulla gomma di guar originaria o proveniente dall'India |  | 2015-10-01 | 2021-02-01 ([RU 2021 42](https://fedlex.data.admin.ch/eli/oc/2021/42)) |
-| [817.026.2](817.026.2%20Ordinanza%20dell%27USAV%20sull%27importazione%20di%20derrate%20alimentari%20originarie%20o%20provenienti%20dal%20Giappone.md) | Ordinanza dell'USAV del 28 gennaio 2016 sull'importazione di derrate alimentari originarie o provenienti dal Giappone |  | 2016-01-30 | 2022-03-15 ([RU 2022 126](https://fedlex.data.admin.ch/eli/oc/2022/126)) |
 | [817.032](817.032%20Ordinanza%20sul%20piano%20di%20controllo%20nazionale%20pluriennale%20della%20filiera%20agroalimentare%E2%80%A6%20%28OPCNP%29.md) | Ordinanza del 27 maggio 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d'uso (OPCNP) | OPCNP | 2020-07-01 | 2022-06-01 ([RU 2022 272](https://fedlex.data.admin.ch/eli/oc/2022/272)) |
 | [817.041](817.041%20Ordinanza%20dell%27USAV%20concernente%20restrizioni%20all%27importazione%20per%20determinate%20derrate%20alimentari%20non%E2%80%A6.md) | Ordinanza dell'USAV del 25 agosto 2020 concernente restrizioni all'importazione per determinate derrate alimentari non sicure |  | 2020-10-01 | 2021-08-01 ([RU 2021 426](https://fedlex.data.admin.ch/eli/oc/2021/426)) |
 | [817.041.1](817.041.1%20Ordinanza%20del%20DFI%20concernente%20il%20divieto%20d%27importare%20e%20d%27immettere%20sul%20mercato%20determinati%20germogli%E2%80%A6.md) | Ordinanza del DFI del 13 luglio 2011 concernente il divieto d'importare e d'immettere sul mercato determinati germogli, semi e legumi provenienti dall'Egitto |  | 2011-07-14 | 2012-01-30 ([RU 2012 457](https://fedlex.data.admin.ch/eli/oc/2012/60)) |
