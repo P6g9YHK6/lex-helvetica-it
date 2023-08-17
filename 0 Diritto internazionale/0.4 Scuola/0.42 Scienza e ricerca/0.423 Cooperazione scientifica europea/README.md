@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
+![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [0.423.131.1](0.423.131.1%20Dichiarazione%20della%20Svizzera%20sulla%20sua%20partecipazione%20alla%20Fonte%20di%20spallazione%20europea%20%28ESS%29%E2%80%A6%20%28ERIC%29.md) | Dichiarazione della Svizzera del 13 luglio 2015 sulla sua partecipazione alla Fonte di spallazione europea (ESS), istituita sotto forma di consorzio per un'infrastruttura europea di ricerca (ERIC) |  | 2015-09-01 | 2015-09-01 ([RU 2016 1615](https://fedlex.data.admin.ch/eli/oc/2016/297)) |
 | [0.423.132](0.423.132%20Statuto%20del%20consorzio%20per%20un%E2%80%99infrastruttura%20europea%20di%20ricerca%20per%20le%20biobanche%E2%80%A6%20%28ERIC%20BBMRI%29.md) | Statuto del consorzio per un’infrastruttura europea di ricerca per le biobanche e le risorse biomolecolari del 30 novembre 2013 (ERIC BBMRI) |  | 2023-08-16 | 2023-08-16 ([RU 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.132.1](0.423.132.1%20Dichiarazione%20della%20Svizzera%20sull%E2%80%99adesione%20a%20BBMRI%20ERIC%20%282023%29.md) | Dichiarazione della Svizzera del 21 aprile 2023 sull’adesione a BBMRI ERIC |  | 2023-08-16 | 2023-08-16 ([RU 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
+| [0.423.133](0.423.133%20Statuto%20del%20CESSDA%20ERIC%20%282017%29.md) | Statuto del CESSDA ERIC |  | 2023-08-18 | 2023-08-18 ([RU 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.133.1](0.423.133.1%20Dichiarazione%20della%20Svizzera%20dell%E2%80%9911%20aprile%202023%20sull%E2%80%99adesione%20a%20CESSDA%20ERIC%20%282023%29.md) | Dichiarazione della Svizzera dell’11 aprile 2023 sull’adesione a CESSDA ERIC |  | 2023-08-18 | 2023-08-18 ([RU 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.134](0.423.134%20Statuto%20di%20ERIC%20DARIAH%20%282014%29.md) | Statuto di ERIC DARIAH del 12 agosto 2014 |  | 2023-07-20 | 2023-07-20 ([RU 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.134.1](0.423.134.1%20Dichiarazione%20della%20Svizzera%20dell%E2%80%9911%20aprile%202023%20sull%E2%80%99adesione%20a%20DARIAH%20ERIC%20%282023%29.md) | Dichiarazione della Svizzera dell’11 aprile 2023 sull’adesione a DARIAH ERIC |  | 2023-07-20 | 2023-07-20 ([RU 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
