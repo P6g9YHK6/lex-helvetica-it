@@ -3,8 +3,8 @@ sr: "361"
 title: "Legge federale del 13 giugno 2008 sui sistemi d'informazione di polizia della Confederazione (LSIP)"
 short: "LSIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20230401/it"
-version_date: "2023-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20230901/it"
+version_date: "2023-09-01"
 type: "Legge federale"
 adopted: "2008-06-13"
 in_force_since: "2008-12-05"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (LSIP)
 
-del 13 giugno 2008 (Stato 1° aprile 2023)
+del 13 giugno 2008 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -46,7 +46,9 @@ La presente legge si applica al trattamento dei dati da parte delle autorità fe
 
 <sup>1</sup> I sistemi d’informazione di polizia sono usati per permettere alle autorità aventi funzioni di perseguimento penale, di polizia e di tutela della sicurezza interna, di adempiere i loro compiti.
 
-<sup>2</sup> Nell’ambito della presente legge, le autorità di polizia della Confederazione sono autorizzate a trattare dati degni di particolare protezione e profili della personalità e a comunicarli alle autorità di polizia e di perseguimento penale dei Cantoni nonché ad altre autorità svizzere e straniere. I dati personali possono essere trattati nella misura in cui e fintantoché l’adempimento dei compiti legali lo richiede.
+<sup>2</sup> Nell’ambito della presente legge, le autorità di polizia della Confederazione sono autorizzate a trattare dati personali, compresi dati personali degni di particolare protezione, e a comunicarli alle autorità di polizia e di perseguimento penale dei Cantoni e ad altre autorità svizzere o straniere.[^art_3-1] I dati personali possono essere trattati nella misura in cui e fintantoché l’adempimento dei compiti legali lo richiede.
+
+[^art_3-1]: Nuovo testo giusta l’all. 1 n. II 30 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ### Art. 4 Trattamento di dati nell’ambito della cooperazione internazionale di polizia <a id="art-4"></a>
 
@@ -54,14 +56,14 @@ La presente legge si applica al trattamento dei dati da parte delle autorità fe
 
 <sup>2</sup> Le autorità estere e le organizzazioni internazionali hanno accesso ai dati dei sistemi d’informazione di polizia mediante procedura di richiamo informatizzata soltanto se lo prevede una legge in senso formale o un trattato internazionale approvato dall’Assemblea federale.
 
-### Art. 5 Trattamento di dati per il controllo interno e la manutenzione informatica <a id="art-5"></a>
+### Art. 5 Trattamento di dati per il controllo interno[^art_5-1] <a id="art-5"></a>
 
 <sup>1</sup> I servizi di controllo interni all’Amministrazione e gli organi o le persone interni all’Amministrazione incaricati di verificare l’osservanza delle disposizioni sulla protezione dei dati possono trattare dati personali in tutti i sistemi d’informazione di polizia contemplati dalla presente legge, se necessario per adempiere i loro compiti di controllo.
 
-<sup>2</sup> Le persone incaricate della manutenzione informatica e della programmazione possono trattare dati nei sistemi d’informazione di polizia contemplati dalla presente legge unicamente per quanto:
+<sup>2</sup> …[^art_5-2]
 
-- a. sia assolutamente necessario allo svolgimento dei lavori di manutenzione e di programmazione; e
-- b. sia garantita la sicurezza dei dati.
+[^art_5-1]: Nuovo testo giusta l’all. 1 n. II 30 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_5-2]: Abrogato dall’all. 1 n. II 30 della LF del 25 set. 2020 sulla protezione dei dati, con effetto dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ### Art. 5*a*[^art_5a-1] Trattamento indebito di dati del N-SIS <a id="art-5a"></a>
 
@@ -92,22 +94,23 @@ Il perseguimento e il giudizio delle infrazioni di cui all’articolo 5*a* spett
 
 ### Art. 7 Diritto d’accesso <a id="art-7"></a>
 
-<sup>1</sup> Il diritto d’accesso è retto dagli articoli 8 e 9 della legge federale del 19 giugno 1992[^art_7-1] sulla protezione dei dati (LPD).
+<sup>1</sup> Il diritto d’accesso è retto dagli articoli 25 e 26 della legge federale del 25 settembre 2020[^art_7-1] sulla protezione dei dati (LPD).[^art_7-2]
 
-<sup>2</sup> Fedpol fornisce le informazioni richieste dopo aver consultato l’autorità che ha iscritto o fatto iscrivere i dati nel sistema d’informazione; sono fatti salvi gli articoli 8 e 8*a*.[^art_7-2]
+<sup>2</sup> Fedpol fornisce le informazioni richieste dopo aver consultato l’autorità che ha iscritto o fatto iscrivere i dati nel sistema d’informazione; sono fatti salvi gli articoli 8 e 8*a*.[^art_7-3]
 
-<sup>3</sup> La Segreteria di Stato della migrazione (SEM)[^art_7-3] fornisce le informazioni concernenti i dati trattati nel sistema d’informazione di cui all’articolo 16 relativi ai divieti d’entrata di sua competenza in virtù dell’articolo 67 capoversi 1 e 2 della legge federale del 16 dicembre 2005[^art_7-4] sugli stranieri e la loro integrazione (LStrI)[^art_7-5].[^art_7-6]
+<sup>3</sup> La Segreteria di Stato della migrazione (SEM)[^art_7-4] fornisce le informazioni concernenti i dati trattati nel sistema d’informazione di cui all’articolo 16 relativi ai divieti d’entrata di sua competenza in virtù dell’articolo 67 capoversi 1 e 2 della legge federale del 16 dicembre 2005[^art_7-5] sugli stranieri e la loro integrazione (LStrI)[^art_7-6].[^art_7-7]
 
-- <sup>4</sup> Il Ministero pubblico della Confederazione fornisce le informazioni concernenti i dati trattati nel sistema d’informazione di cui all’articolo 10. Le restrizioni sono rette dall’articolo 108 del Codice di procedura penale del 5 ottobre 2007[^art_7-7] (CPP).[^art_7-8]
+- <sup>4</sup> Il Ministero pubblico della Confederazione fornisce le informazioni concernenti i dati trattati nel sistema d’informazione di cui all’articolo 10. Le restrizioni sono rette dall’articolo 108 del Codice di procedura penale del 5 ottobre 2007[^art_7-8] (CPP).[^art_7-9]
 
 [^art_7-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
-[^art_7-2]: Nuovo testo giusta il n. II 8 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 ([RU **2019** 625](https://fedlex.data.admin.ch/eli/oc/2019/111); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_7-3]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali ([RU **2004** 4937](https://fedlex.data.admin.ch/eli/oc/2004/746)), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
-[^art_7-4]: [RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
-[^art_7-5]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali ([RS **170.512**](https://fedlex.data.admin.ch/eli/cc/2004/745)), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
-[^art_7-6]: Nuovo testo giusta l’all. n. 3 della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 ([RU **2015** 3023](https://fedlex.data.admin.ch/eli/oc/2015/570); [FF **2013** 2195](https://fedlex.data.admin.ch/eli/fga/2013/451)).
-[^art_7-7]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
-[^art_7-8]: Vedi l’all. 2 n. I 2, qui appresso.
+[^art_7-2]: Nuovo testo giusta l’all. 1 n. II 30 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_7-3]: Nuovo testo giusta il n. II 8 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 ([RU **2019** 625](https://fedlex.data.admin.ch/eli/oc/2019/111); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_7-4]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali ([RU **2004** 4937](https://fedlex.data.admin.ch/eli/oc/2004/746)), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
+[^art_7-5]: [RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
+[^art_7-6]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali ([RS **170.512**](https://fedlex.data.admin.ch/eli/cc/2004/745)), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
+[^art_7-7]: Nuovo testo giusta l’all. n. 3 della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 ([RU **2015** 3023](https://fedlex.data.admin.ch/eli/oc/2015/570); [FF **2013** 2195](https://fedlex.data.admin.ch/eli/fga/2013/451)).
+[^art_7-8]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_7-9]: Vedi l’all. 2 n. I 2, qui appresso.
 
 ### Art. 8[^art_8-1] Restrizione del diritto d’accesso concernente il sistema di trattamento dei dati relativi ai reati federali <a id="art-8"></a>
 
@@ -116,35 +119,39 @@ Il perseguimento e il giudizio delle infrazioni di cui all’articolo 5*a* spett
 - a. se e nella misura in cui interessi preponderanti inerenti al procedimento penale, debitamente motivati negli atti, esigono il mantenimento del segreto riguardo ai dati concernenti il richiedente; o
 - b. se non sono trattati dati concernenti il richiedente.
 
-<sup>2</sup> Fedpol comunica al richiedente il differimento dell’informazione rendendolo attento al fatto che può chiedere all’Incaricato federale della protezione dei dati e della trasparenza (Incaricato) di verificare se dati che lo concernono sono trattati in modo lecito e se interessi preponderanti al mantenimento del segreto giustificano il differimento.
+<sup>2</sup> Fedpol comunica al richiedente il differimento dell’informazione rendendolo attento al fatto che può chiedere all’Incaricato federale della protezione dei dati e della trasparenza (IFPDT) di verificare se dati che lo concernono sono trattati in modo lecito e se interessi preponderanti al mantenimento del segreto giustificano il differimento.[^art_8-2]
 
-<sup>3</sup> L’Incaricato effettua la verifica; comunica all’interessato che nessun dato che lo concerne è trattato in modo illecito oppure, se ha riscontrato errori nel trattamento dei dati personali o relativi al differimento dell’informazione, che ha aperto un’inchiesta conformemente all’articolo 22 della legge del 28 settembre 2018[^art_8-2] sulla protezione dei dati in ambito Schengen (LPDS).
+<sup>3</sup> L’IFPDT effettua la verifica; comunica all’interessato che nessun dato che lo concerne è trattato in modo illecito oppure, se ha riscontrato errori nel trattamento dei dati personali o relativi al differimento dell’informazione, che ha aperto un’inchiesta conformemente all’articolo 49 LPD[^art_8-3].[^art_8-4]
 
-<sup>4</sup> Se riscontra errori nel trattamento dei dati o relativi al differimento dell’informazione, l’Incaricato ordina a fedpol di porvi rimedio.
+<sup>4</sup> Se riscontra errori nel trattamento dei dati o relativi al differimento dell’informazione, l’IFPDT[^art_8-5] ordina a fedpol di porvi rimedio.
 
 <sup>5</sup> Le comunicazioni di cui ai capoversi 2 e 3 hanno sempre lo stesso tenore e non vengono motivate. La comunicazione di cui al capoverso 3 non è impugnabile.
 
 <sup>6</sup> Fedpol fornisce le informazioni al richiedente appena viene meno l’interesse al mantenimento del segreto, ma al più tardi allo scadere della durata di conservazione dei dati, purché ciò non comporti un onere di lavoro eccessivo. Le persone di cui non sono stati trattati dati ne sono informate da fedpol tre anni dopo il ricevimento della loro domanda.
 
-<sup>7</sup> Qualora l’interessato renda verosimile che il differimento dell’informazione gli arrecherebbe un danno rilevante e irreparabile, l’Incaricato può ordinare che, a titolo eccezionale, fedpol fornisca immediatamente le informazioni richieste, se e nella misura in cui ciò non pregiudichi la sicurezza interna o esterna.
+<sup>7</sup> Qualora l’interessato renda verosimile che il differimento dell’informazione gli arrecherebbe un danno rilevante e irreparabile, l’IFPDT può ordinare che, a titolo eccezionale, fedpol fornisca immediatamente le informazioni richieste, se e nella misura in cui ciò non pregiudichi la sicurezza interna o esterna.
 
 [^art_8-1]: Nuovo testo dal n. II 8 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 ([RU **2019** 625](https://fedlex.data.admin.ch/eli/oc/2019/111); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_8-2]: [RS **235.3**](https://fedlex.data.admin.ch/eli/cc/2019/112)
+[^art_8-2]: Nuovo testo giusta l’all. 1 n. II 30 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_8-3]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_8-4]: Nuovo testo giusta l’all. 1 n. II 30 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_8-5]: Nuova espr. giusta l’all. 1 n. II 30 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 
 ### Art. 8*a*[^art_8a-1] Restrizione del diritto d’accesso in caso di segnalazioni per l’arresto a scopo di estradizione <a id="art-8a"></a>
 
-<sup>1</sup> Qualora una persona domandi a fedpol se è segnalata in un sistema d’informazione di polizia per l’arresto a scopo di estradizione, fedpol le comunica che nessun dato che la concerne è trattato in modo illecito e che può chiedere all’Incaricato di verificare se gli eventuali dati che la concernono sono trattati in modo lecito.
+<sup>1</sup> Qualora una persona domandi a fedpol se è segnalata in un sistema d’informazione di polizia per l’arresto a scopo di estradizione, fedpol le comunica che nessun dato che la concerne è trattato in modo illecito e che può chiedere all’IFPDT di verificare se gli eventuali dati che la concernono sono trattati in modo lecito.
 
-<sup>2</sup> L’Incaricato effettua la verifica; comunica all’interessato che nessun dato che lo concerne è trattato in modo illecito oppure, se ha riscontrato errori nel trattamento dei dati personali, che ha aperto un’inchiesta conformemente all’articolo 22 LPDS[^art_8a-2].
+<sup>2</sup> L’IFPDT effettua la verifica; comunica all’interessato che nessun dato che lo concerne è trattato in modo illecito oppure, se ha riscontrato errori nel trattamento dei dati personali, che ha aperto un’inchiesta conformemente all’articolo 49 LPD[^art_8a-2].[^art_8a-3]
 
-<sup>3</sup> Se riscontra errori nel trattamento dei dati, l’Incaricato ordina a fedpol di porvi rimedio.
+<sup>3</sup> Se riscontra errori nel trattamento dei dati, l’IFPDT ordina a fedpol di porvi rimedio.
 
 <sup>4</sup> Le comunicazioni di cui ai capoversi 1 e 2 hanno sempre lo stesso tenore e non vengono motivate.
 
 <sup>5</sup> La comunicazione di cui al capoverso 2 non è impugnabile.
 
 [^art_8a-1]: Introdotto dal n. II 8 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 ([RU **2019** 625](https://fedlex.data.admin.ch/eli/oc/2019/111); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_8a-2]: [RS **235.3**](https://fedlex.data.admin.ch/eli/cc/2019/112)
+[^art_8a-2]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_8a-3]: Nuovo testo giusta l’all. 1 n. II 30 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ### Art. 8*b*[^art_8b-1] Vigilanza sul trattamento dei dati nell’ambito della cooperazione Schengen <a id="art-8b"></a>
 
@@ -293,7 +300,7 @@ Il perseguimento e il giudizio delle infrazioni di cui all’articolo 5*a* spett
 
 <sup>1</sup> Fedpol gestisce il sistema d’informazione per l’identificazione di persone nell’ambito di procedimenti penali e di ricerche di persone scomparse. Il sistema contiene dati relativi alle persone oggetto di una segnalazione (identità, motivo della segnalazione, informazioni concernenti il reato) e i dati relativi alle tracce rilevate sul luogo di un reato.
 
-<sup>2</sup> I profili del DNA e gli altri dati segnaletici (impronte digitali e palmari, tracce rilevate sui luoghi dei reati, fotografie e connotati) sono trattati in sistemi separati, disciplinati rispettivamente dalla legge del 20 giugno 2003[^art_14-1] sui profili del DNA e dall’articolo 354 del Codice penale (CP)[^art_14-2].[^art_14-3]I profili del DNA e i dati segnaletici sono collegati agli altri dati di cui al capoverso 1 mediante un numero di controllo. Soltanto fedpol è autorizzato a effettuare il collegamento fra il numero di controllo e gli altri dati.
+<sup>2</sup> I profili del DNA e gli altri dati segnaletici (impronte digitali e palmari, tracce rilevate sui luoghi dei reati, fotografie e connotati) sono trattati in sistemi separati, disciplinati rispettivamente dalla legge del 20 giugno 2003[^art_14-1] sui profili del DNA e dall’articolo 354 del Codice penale (CP)[^art_14-2].[^art_14-3] I profili del DNA e i dati segnaletici sono collegati agli altri dati di cui al capoverso 1 mediante un numero di controllo. Soltanto fedpol è autorizzato a effettuare il collegamento fra il numero di controllo e gli altri dati.
 
 <sup>3</sup> Il trattamento dei dati nel sistema d’informazione è riservato al personale di fedpol specializzato in materia d’identificazione. Hanno accesso a questi dati mediante procedura di richiamo:
 
@@ -489,7 +496,7 @@ Il perseguimento e il giudizio delle infrazioni di cui all’articolo 5*a* spett
 [^art_16-10]: Regolamento (UE) 2016/399 del Parlamento europeo e del Consiglio, del 9 marzo 2016, che istituisce un codice unionale relativo al regime di attraversamento delle frontiere da parte delle persone (codice frontiere Schengen), GU L 77 del 23.3.2016, pag. 1; modificato da ultimo dal regolamento (UE) 2018/1240, GU L 236 del 19.9.2018, pag. 1.
 [^art_16-11]: Regolamento (CE) n. 810/2009 del Parlamento europeo e del Consiglio, del 13 luglio 2009, che istituisce un codice comunitario dei visti (codice dei visti), GU L 243 del 15.9.2009, pag. 1; modificato da ultimo dal regolamento (UE) 2019/1155, GU L 77 del 12.7.2019, pag. 25.
 [^art_16-12]: [RS **141.0**](https://fedlex.data.admin.ch/eli/cc/2016/404)
-[^art_16-13]: [RS **235.3**](https://fedlex.data.admin.ch/eli/cc/2019/112)
+[^art_16-13]: [[RU **2019** 639](https://fedlex.data.admin.ch/eli/oc/2019/112). [RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491)all. 1 n. I 2]. Questa legge è stata abrogata dalla LF del 25 sett. 2020 sulla protezione dei dati ([RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)) con effetto dal 1° sett. 2023.
 [^art_16-14]: [RS **142.51**](https://fedlex.data.admin.ch/eli/cc/2006/301)
 [^art_16-15]: [RS **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
 
@@ -587,9 +594,9 @@ Il perseguimento e il giudizio delle infrazioni di cui all’articolo 5*a* spett
 
 ### Art. 18[^art_18-1] Sistemi di gestione delle pratiche e degli atti di fedpol <a id="art-18"></a>
 
-<sup>1</sup> Fedpol gestisce sistemi informatizzati per la gestione interna delle pratiche e degli atti.
+<sup>1</sup> Fedpol gestisce il sistema informatizzato per la gestione interna delle pratiche e degli atti, che può contenere dati personali degni di particolare protezione.[^art_18-2]
 
-<sup>2</sup> Possono esservi registrate tutte le comunicazioni indirizzate a fedpol o provenienti da quest’ultimo, in particolare trascrizioni o registrazioni di telefonate, messaggi di posta elettronica, lettere, messaggi fax. I sistemi possono contenere dati personali degni di particolare protezione e profili della personalità.
+<sup>2</sup> Possono esservi registrate tutte le comunicazioni indirizzate a fedpol o provenienti da quest’ultimo, in particolare trascrizioni o registrazioni di telefonate, messaggi di posta elettronica, lettere, messaggi fax. I sistemi possono contenere dati personali degni di particolare protezione.[^art_18-3]
 
 <sup>3</sup> I dati possono essere catalogati per persona, per oggetto o per evento e collegati ad altri sistemi d’informazione di polizia o ad altri sistemi d’informazione di fedpol. I dati collegati a un altro sistema d’informazione sottostanno alle medesime disposizioni di trattamento dei dati e alle medesime restrizioni circa l’accesso al sistema d’informazione principale.
 
@@ -598,17 +605,19 @@ Il perseguimento e il giudizio delle infrazioni di cui all’articolo 5*a* spett
 <sup>5</sup> I sistemi contengono inoltre, separatamente dagli altri dati:
 
 - a. i dati concernenti pratiche dei servizi competenti in materia di documenti d’identità e di ricerca di persone scomparse;
-- b. le informazioni necessarie per ordinare misure atte a prevenire attività terroristiche ai sensi della sezione 5 LMSI[^art_18-2];
-- c. le decisioni di fedpol ai sensi degli articoli 67 capoverso 4 e 68 LStrI[^art_18-3].
+- b. le informazioni necessarie per ordinare misure atte a prevenire attività terroristiche ai sensi della sezione 5 LMSI[^art_18-4];
+- c. le decisioni di fedpol ai sensi degli articoli 67 capoverso 4 e 68 LStrI[^art_18-5].
 
 <sup>6</sup> I dati di cui al capoverso 5 lettere b e c sono conservati per una durata massima di 15 anni.
 
-<sup>7</sup> L’accesso a questi sistemi mediante procedura di richiamo informatizzata è riservato al personale di fedpol e all’UFG, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^art_18-4] sull’assistenza internazionale in materia penale. Hanno accesso ai sistemi allo scopo di trattare i dati di cui al capoverso 5 lettere b e c i collaboratori di fedpol responsabili del trattamento delle rispettive decisioni.
+<sup>7</sup> L’accesso a questi sistemi mediante procedura di richiamo informatizzata è riservato al personale di fedpol e all’UFG, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^art_18-6] sull’assistenza internazionale in materia penale. Hanno accesso ai sistemi allo scopo di trattare i dati di cui al capoverso 5 lettere b e c i collaboratori di fedpol responsabili del trattamento delle rispettive decisioni.
 
 [^art_18-1]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 ([RU **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [FF **2019** 3935](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
-[^art_18-2]: [RS **120**](https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546)
-[^art_18-3]: [RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
-[^art_18-4]: [RS **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
+[^art_18-2]: Nuovo testo giusta l’all. 1 n. II 30 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_18-3]: Nuovo testo giusta l’all. n. 2 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° set. 2023 ([RU **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [**2021** 491](https://fedlex.data.admin.ch/eli/oc/2021/491); [FF **2019** 3935](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
+[^art_18-4]: [RS **120**](https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546)
+[^art_18-5]: [RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
+[^art_18-6]: [RS **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
 
 ## Sezione 4: Disposizioni finali
 
@@ -656,15 +665,15 @@ Data dell’entrata in vigore: 5 dicembre 2008[^art_22-1]
 
 (art. 21)
 
-…[^annex-192-1]
+…[^annex-193-1]
 
-[^annex-192-1]: Le disp. di coordinamento possono essere consultate alla [RU **2008** 4989](https://fedlex.data.admin.ch/eli/oc/2008/698).
+[^annex-193-1]: Le disp. di coordinamento possono essere consultate alla [RU **2008** 4989](https://fedlex.data.admin.ch/eli/oc/2008/698).
 
 ## Allegato 3
 
-[^annex-196-1]
+[^annex-197-1]
 
-[^annex-196-1]: Introdotto dall’all. 1 n. 5 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 ([RU **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 637](https://fedlex.data.admin.ch/eli/oc/2022/637); [FF **2020** 3117](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+[^annex-197-1]: Introdotto dall’all. 1 n. 5 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 ([RU **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 637](https://fedlex.data.admin.ch/eli/oc/2022/637); [FF **2020** 3117](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 
 (art. 16 cpv. 2 lett. c)
 
