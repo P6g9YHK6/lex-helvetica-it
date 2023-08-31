@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [831.10](831.10%20Legge%20federale%20su%20l%E2%80%99assicurazione%20per%20la%20vecchiaia%20e%20per%20i%20superstiti%20%28LAVS%29.md) | Legge federale su l’assicurazione per la vecchiaia e per i superstiti (LAVS) | LAVS | 1948-01-01 | 2023-01-01 ([RU 2022 604](https://fedlex.data.admin.ch/eli/oc/2022/604)) |
+| [831.10](831.10%20Legge%20federale%20su%20l%E2%80%99assicurazione%20per%20la%20vecchiaia%20e%20per%20i%20superstiti%20%28LAVS%29.md) | Legge federale su l’assicurazione per la vecchiaia e per i superstiti (LAVS) | LAVS | 1948-01-01 | 2023-09-01 ([RU 2021 758](https://fedlex.data.admin.ch/eli/oc/2021/758)) |
 | [831.101](831.101%20Ordinanza%20sull%27assicurazione%20per%20la%20vecchiaia%20e%20per%20i%20superstiti%20%28OAVS%29.md) | Ordinanza del 31 ottobre 1947 sull'assicurazione per la vecchiaia e per i superstiti (OAVS) | OAVS | 1947-11-01 | 2023-01-01 ([RU 2022 603](https://fedlex.data.admin.ch/eli/oc/2022/603)) |
 | [831.108](831.108%20Ordinanza%2023%20sugli%20adeguamenti%20all%E2%80%99evoluzione%20dei%20prezzi%20e%20dei%20salari%20nell%E2%80%99AVS-AI-IPG.md) | Ordinanza 23 del 12 ottobre 2022 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG |  | 2023-01-01 | 2023-01-01 ([RU 2022 604](https://fedlex.data.admin.ch/eli/oc/2022/604)) |
 | [831.111](831.111%20Ordinanza%20concernente%20l%27assicurazione%20facoltativa%20per%20la%20vecchiaia%2C%20i%20superstiti%20e%20l%27invalidit%C3%A0%20%28OAF%29.md) | Ordinanza del 26 maggio 1961 concernente l'assicurazione facoltativa per la vecchiaia, i superstiti e l'invalidità (OAF) | OAF | 1961-06-01 | 2023-01-01 ([RU 2022 605](https://fedlex.data.admin.ch/eli/oc/2022/605)) |
