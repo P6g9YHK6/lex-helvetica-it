@@ -2,7 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [235.171](235.171%20Dati%20raccolti%20dal%20servizio%20di%20sicurezza%20del%20Parlamento/) | Dati raccolti dal servizio di sicurezza del Parlamento | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="235.171%20Dati%20raccolti%20dal%20servizio%20di%20sicurezza%20del%20Parlamento/235.171.1%20Ordinanza%20dell%E2%80%99Assemblea%20federale%20concernente%20il%20rapporto%20di%20lavoro%20del%20capo%20dell%E2%80%99Incaricato%E2%80%A6.md">235.171.1</a> Ordinanza dell’Assemblea federale del 17 giugno 2022 concernente il rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza</details> |
 
 ## Atti
 
