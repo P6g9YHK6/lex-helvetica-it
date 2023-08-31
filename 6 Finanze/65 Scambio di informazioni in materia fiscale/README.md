@@ -15,5 +15,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [651.1](651.1%20Legge%20federale%20sull%27assistenza%20amministrativa%20internazionale%20in%20materia%20fiscale%20%28Legge%E2%80%A6.md) | Legge federale del 28 settembre 2012 sull'assistenza amministrativa internazionale in materia fiscale (Legge sull'assistenza amministrativa fiscale, LAAF) | LAAF | 2013-02-01 | 2022-01-01 ([RU 2021 673](https://fedlex.data.admin.ch/eli/oc/2021/673)) |
+| [651.1](651.1%20Legge%20federale%20sull%27assistenza%20amministrativa%20internazionale%20in%20materia%20fiscale%20%28Legge%E2%80%A6.md) | Legge federale del 28 settembre 2012 sull'assistenza amministrativa internazionale in materia fiscale (Legge sull'assistenza amministrativa fiscale, LAAF) | LAAF | 2013-02-01 | 2023-09-01 ([RU 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
 | [651.11](651.11%20Ordinanza%20sull%27assistenza%20amministrativa%20internazionale%20in%20materia%20fiscale%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 23 novembre 2016 sull'assistenza amministrativa internazionale in materia fiscale (Ordinanza sull'assistenza amministrativa fiscale, OAAF) | OAAF | 2017-01-01 | 2017-01-01 ([RU 2016 4877](https://fedlex.data.admin.ch/eli/oc/2016/785)) |
