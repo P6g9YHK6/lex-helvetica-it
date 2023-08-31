@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [170.512](170.512%20Legge%20federale%20sulle%20raccolte%20del%20diritto%20federale%20e%20sul%20Foglio%20federale%20%28Legge%20sulle%20pubblicazioni%E2%80%A6.md) | Legge federale del 18 giugno 2004 sulle raccolte del diritto federale e sul Foglio federale (Legge sulle pubblicazioni ufficiali, LPubb) | LPubb | 2005-01-01 | 2022-07-01 ([RU 2015 3977](https://fedlex.data.admin.ch/eli/oc/2015/669)) |
+| [170.512](170.512%20Legge%20federale%20sulle%20raccolte%20del%20diritto%20federale%20e%20sul%20Foglio%20federale%20%28Legge%20sulle%20pubblicazioni%E2%80%A6.md) | Legge federale del 18 giugno 2004 sulle raccolte del diritto federale e sul Foglio federale (Legge sulle pubblicazioni ufficiali, LPubb) | LPubb | 2005-01-01 | 2023-09-01 ([RU 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
 | [170.512.1](170.512.1%20Ordinanza%20sulle%20raccolte%20del%20diritto%20federale%20e%20sul%20Foglio%20federale%20%28Ordinanza%20sulle%20pubblicazioni%E2%80%A6.md) | Ordinanza del 7 ottobre 2015 sulle raccolte del diritto federale e sul Foglio federale (Ordinanza sulle pubblicazioni ufficiali, OPubb) | OPubb | 2016-01-01 | 2022-07-01 ([RU 2021 692](https://fedlex.data.admin.ch/eli/oc/2021/692)) |
