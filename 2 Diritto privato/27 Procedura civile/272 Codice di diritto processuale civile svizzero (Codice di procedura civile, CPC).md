@@ -3,8 +3,8 @@ sr: "272"
 title: "Codice di diritto processuale civile svizzero del 19 dicembre 2008 (Codice di procedura civile, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20230101/it"
-version_date: "2023-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20230901/it"
+version_date: "2023-09-01"
 type: "Legge federale"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Codice di procedura civile, CPC)
 
-del 19 dicembre 2008 (Stato 1° gennaio 2023)
+del 19 dicembre 2008 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -201,9 +201,10 @@ Per le seguenti azioni e istanze è competente il giudice del domicilio o della 
 - a. azioni per lesione della personalità;
 - b. istanze nell’ambito del diritto di risposta;
 - c. azioni di protezione del nome e di contestazione del cambiamento di nome;
-- d. azioni e istanze secondo l’articolo 15 della legge federale del 19 giugno 1992[^art_20-1] sulla protezione dei dati.
+- d.[^art_20-1] azioni e istanze secondo la legge federale del 25 settembre 2020[^art_20-2] sulla protezione dei dati (LPD).
 
-[^art_20-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_20-1]: Nuovo testo giusta l’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_20-2]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ###### Art. 21 Dichiarazione di morte e di scomparsa <a id="art-21"></a>
 
@@ -819,7 +820,11 @@ Il giudice può esigere che l’attore anticipi un importo a copertura parziale 
 
 - a. nella procedura semplificata, tranne nelle controversie patrimoniali secondo l’articolo 243 capoverso 1;
 - b. nella procedura di divorzio;
-- c. nella procedura sommaria, eccettuata la tutela giurisdizionale nei casi manifesti (art. 257).
+- c. nella procedura sommaria, eccettuata la tutela giurisdizionale nei casi manifesti (art. 257);
+- d.[^art_99-1] nella procedura relativa a una controversia secondo la LPD[^art_99-2].
+
+[^art_99-1]: Introdotta dall’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_99-2]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ##### Art. 100 Genere e entità della cauzione <a id="art-100"></a>
 
@@ -936,13 +941,16 @@ La decisione in materia di spese è impugnabile a titolo indipendente soltanto m
 - c. in materia di locazione e affitto di abitazioni e di locali commerciali come pure di affitto agricolo;
 - d. derivanti da un rapporto di lavoro come pure secondo la legge del 6 ottobre 1989[^art_113-3] sul collocamento, fino a un valore litigioso di 30 000 franchi;
 - e. secondo la legge del 17 dicembre 1993[^art_113-4] sulla partecipazione;
-- f. derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie secondo la legge federale del 18 marzo 1994[^art_113-5] sull’assicurazione malattie.
+- f. derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie secondo la legge federale del 18 marzo 1994[^art_113-5] sull’assicurazione malattie;
+- g.[^art_113-6] secondo la LPD[^art_113-7].
 
 [^art_113-1]: [RS **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 [^art_113-2]: [RS **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
 [^art_113-3]: [RS **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
 [^art_113-4]: [RS **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
 [^art_113-5]: [RS **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_113-6]: Introdotta dall’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_113-7]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ##### Art. 114 Procedura decisionale <a id="art-114"></a>
 
@@ -953,7 +961,8 @@ Nella procedura decisionale non sono addossate spese processuali per le controve
 - c. derivanti da un rapporto di lavoro come pure secondo la legge del 6 ottobre 1989[^art_114-3] sul collocamento, fino a un valore litigioso di 30 000 franchi;
 - d. secondo la legge del 17 dicembre 1993[^art_114-4] sulla partecipazione;
 - e. derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie secondo la legge federale del 18 marzo 1994[^art_114-5] sull’assicurazione malattie;
-- f.[^art_114-6] per violenze, minacce o insidie secondo l’articolo 28*b* CC[^art_114-7] o riguardanti la sorveglianza elettronica secondo l’articolo 28*c* CC.
+- f.[^art_114-6] per violenze, minacce o insidie secondo l’articolo 28*b* CC[^art_114-7] o riguardanti la sorveglianza elettronica secondo l’articolo 28*c* CC;
+- g.[^art_114-8] secondo la LPD[^art_114-9].
 
 [^art_114-1]: [RS **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 [^art_114-2]: [RS **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
@@ -962,6 +971,8 @@ Nella procedura decisionale non sono addossate spese processuali per le controve
 [^art_114-5]: [RS **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
 [^art_114-6]: Introdotta dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 ([RU **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6267](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 [^art_114-7]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_114-8]: Introdotta dall’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_114-9]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ##### Art. 115 Condanna alle spese <a id="art-115"></a>
 
@@ -2101,18 +2112,19 @@ La causa è parimenti stralciata dal ruolo se il procedimento termina per altri 
 - a. secondo la legge federale del 24 marzo 1995[^art_243-1] sulla parità dei sessi;
 - b.[^art_243-2] per violenze, minacce o insidie secondo l’articolo 28*b* CC[^art_243-3] o riguardanti una sorveglianza elettronica secondo l’articolo 28*c* CC;
 - c. in materia di locazione e affitto di abitazioni e di locali commerciali come pure di affitto agricolo, se vertenti sul deposito di pigioni o fitti, sulla protezione da pigioni o fitti abusivi, sulla protezione dalla disdetta o sulla protrazione del rapporto di locazione o d’affitto;
-- d. intese a dare esecuzione al diritto d’informazione secondo la legge federale del 19 giugno 1992[^art_243-4] sulla protezione dei dati;
-- e. secondo la legge del 17 dicembre 1993[^art_243-5] sulla partecipazione;
-- f. derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie secondo la legge federale del 18 marzo 1994[^art_243-6] sull’assicurazione malattie.
+- d.[^art_243-4] intese a dare esecuzione al diritto d’accesso secondo l’articolo 25 LPD[^art_243-5];
+- e. secondo la legge del 17 dicembre 1993[^art_243-6] sulla partecipazione;
+- f. derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie secondo la legge federale del 18 marzo 1994[^art_243-7] sull’assicurazione malattie.
 
 <sup>3</sup> La procedura semplificata non si applica nelle controversie giudicate in istanza cantonale unica secondo gli articoli 5 e 8 o deferite al tribunale commerciale secondo l’articolo 6.
 
 [^art_243-1]: [RS **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 [^art_243-2]: Nuovo testo giusta il n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 ([RU **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6267](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 [^art_243-3]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_243-4]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
-[^art_243-5]: [RS **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
-[^art_243-6]: [RS **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_243-4]: Nuovo testo giusta l’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_243-5]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_243-6]: [RS **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
+[^art_243-7]: [RS **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
 
 #### Art. 244 Azione semplificata <a id="art-244"></a>
 
@@ -3786,6 +3798,14 @@ Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
 ##### Art. 407*d* <a id="art-407d"></a>
 
 I procedimenti pendenti al momento dell’entrata in vigore della modifica del 14 dicembre 2018 sono retti dal nuovo diritto.
+
+#### Capitolo 6:[^capitolo_6_disposizione_transitoria_dell-1] Disposizione transitoria della modifica del 25 settembre 2020
+
+[^capitolo_6_disposizione_transitoria_dell-1]: Introdotto dall’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+
+##### Art. 407*e* <a id="art-407e"></a>
+
+Le procedure pendenti al momento dell’entrata in vigore della modifica del 25 settembre 2020 sono rette dal nuovo diritto.
 
 ### Titolo quarto: Referendum ed entrata in vigore
 

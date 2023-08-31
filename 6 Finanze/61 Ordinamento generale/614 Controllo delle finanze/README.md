@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [614.0](614.0%20Legge%20federale%20sul%20controllo%20federale%20delle%20finanze%20%28Legge%20sul%20Controllo%20delle%20finanze%2C%20LCF%29.md) | Legge federale del 28 giugno 1967 sul controllo federale delle finanze (Legge sul Controllo delle finanze, LCF) | LCF | 1968-01-01 | 2021-01-01 ([RU 2020 6077](https://fedlex.data.admin.ch/eli/oc/2020/1007)) |
+| [614.0](614.0%20Legge%20federale%20sul%20controllo%20federale%20delle%20finanze%20%28Legge%20sul%20Controllo%20delle%20finanze%2C%20LCF%29.md) | Legge federale del 28 giugno 1967 sul controllo federale delle finanze (Legge sul Controllo delle finanze, LCF) | LCF | 1968-01-01 | 2023-09-01 ([RU 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
