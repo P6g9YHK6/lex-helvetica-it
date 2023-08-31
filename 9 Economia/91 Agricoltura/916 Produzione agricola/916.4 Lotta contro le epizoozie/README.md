@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [916.40](916.40%20Legge%20sulle%20epizoozie%20%28LFE%29.md) | Legge del 1<sup>o</sup> luglio 1966 sulle epizoozie (LFE) | LFE | 1967-01-01 | 2022-11-01 ([RU 2022 486](https://fedlex.data.admin.ch/eli/oc/2022/486)) |
+| [916.40](916.40%20Legge%20sulle%20epizoozie%20%28LFE%29.md) | Legge del 1<sup>o</sup> luglio 1966 sulle epizoozie (LFE) | LFE | 1967-01-01 | 2023-09-01 ([RU 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
 | [916.401](916.401%20Ordinanza%20sulle%20epizoozie%20%28OFE%29.md) | Ordinanza del 27 giugno 1995 sulle epizoozie (OFE) | OFE | 1995-09-01 | 2023-08-03 ([RU 2023 442](https://fedlex.data.admin.ch/eli/oc/2023/442)) |
 | [916.401.327.1](916.401.327.1%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20impedire%20l%E2%80%99introduzione%20dell%CA%BCinfluenza%20aviaria%E2%80%A6.md) | Ordinanza dell’USAV del 22 gennaio 2021 che istituisce misure destinate a impedire l’introduzione dellʼinfluenza aviaria nella popolazione svizzera di pollame da cortile |  | 2021-01-25 | 2021-01-29 ([RU 2021 58](https://fedlex.data.admin.ch/eli/oc/2021/58)) |
 | [916.401.347](916.401.347%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20impedire%20l%E2%80%99introduzione%20dell%CA%BCinfluenza%20aviaria%E2%80%A6.md) | Ordinanza dell’USAV del 15 aprile 2021 che istituisce misure destinate a impedire l’introduzione dellʼinfluenza aviaria nella popolazione svizzera di pollame da cortile sulle rive del Lago Lemano |  | 2021-04-16 | 2021-04-16 ([RU 2021 214](https://fedlex.data.admin.ch/eli/oc/2021/214)) |

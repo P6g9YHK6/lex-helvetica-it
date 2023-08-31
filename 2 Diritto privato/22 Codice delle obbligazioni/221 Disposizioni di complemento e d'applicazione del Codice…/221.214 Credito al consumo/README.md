@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [221.214.1](221.214.1%20Legge%20federale%20sul%20credito%20al%20consumo%20%28LCC%29.md) | Legge federale del 23 marzo 2001 sul credito al consumo (LCC) | LCC | 2003-01-01 | 2019-04-01 ([RU 2017 7317](https://fedlex.data.admin.ch/eli/oc/2017/796)) |
+| [221.214.1](221.214.1%20Legge%20federale%20sul%20credito%20al%20consumo%20%28LCC%29.md) | Legge federale del 23 marzo 2001 sul credito al consumo (LCC) | LCC | 2003-01-01 | 2023-09-01 ([RU 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
 | [221.214.11](221.214.11%20Ordinanza%20concernente%20la%20legge%20sul%20credito%20al%20consumo%20%28OLCC%29.md) | Ordinanza del 6 novembre 2002 concernente la legge sul credito al consumo (OLCC) | OLCC | 2003-01-01 | 2021-07-01 ([RU 2021 319](https://fedlex.data.admin.ch/eli/oc/2021/319)) |
 | [221.214.111](221.214.111%20Ordinanza%20del%20DFGP%20sul%20tasso%20d%27interesse%20massimo%20per%20i%20crediti%20al%20consumo%20%282016-340%29.md) | Ordinanza del DFGP del 17 giugno 2016 sul tasso d'interesse massimo per i crediti al consumo |  | 2016-07-01 | 2016-07-01 ([RU 2016 2083](https://fedlex.data.admin.ch/eli/oc/2016/340)) |
 | [221.214.111](221.214.111%20Ordinanza%20del%20DFGP%20sul%20tasso%20d%27interesse%20massimo%20per%20i%20crediti%20al%20consumo%20%282017%29.md) | Ordinanza del DFGP del 29 novembre 2017 sul tasso d'interesse massimo per i crediti al consumo |  | 2018-01-01 | 2018-01-01 ([RU 2017 7317](https://fedlex.data.admin.ch/eli/oc/2017/796)) |

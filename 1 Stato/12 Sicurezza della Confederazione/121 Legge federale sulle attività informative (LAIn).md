@@ -3,8 +3,8 @@ sr: "121"
 title: "Legge federale del 25 settembre 2015 sulle attività informative (LAIn)"
 short: "LAIn"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20210701/it"
-version_date: "2021-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20230901/it"
+version_date: "2023-09-01"
 type: "Legge federale"
 adopted: "2015-09-25"
 in_force_since: "2017-09-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (LAIn)
 
-del 25 settembre 2015 (Stato 1° luglio 2021) (Stato 1° luglio 2021)
+del 25 settembre 2015 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -42,7 +42,7 @@ La presente legge disciplina:
 La presente legge ha lo scopo di tutelare interessi nazionali importanti; intende:
 
 - a. contribuire a garantire i fondamenti della democrazia e dello Stato di diritto della Svizzera e a proteggere i diritti di libertà della sua popolazione;
-- b. accrescere la sicurezza della popolazione della Svizzera e degli Svizzeri all’estero; (Stato 1° luglio 2021)
+- b. accrescere la sicurezza della popolazione della Svizzera e degli Svizzeri all’estero; (Stato 1° settembre 2023)
 - c. sostenere la capacità d’azione della Svizzera;
 - d. contribuire a tutelare gli interessi internazionali in materia di sicurezza.
 
@@ -190,8 +190,10 @@ Sono fonti d’informazione pubbliche segnatamente:
 
 - a. i media accessibili al pubblico;
 - b. i registri accessibili al pubblico di autorità della Confederazione e dei Cantoni;
-- c. le collezioni di dati che privati rendono accessibili al pubblico;
+- c.[^art_13-1] i dati personali che privati rendono accessibili al pubblico;
 - d. le dichiarazioni rese in pubblico.
+
+[^art_13-1]: Nuovo testo giusta l’all. 1 n. II 2 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 #### Art. 14 Osservazioni in luoghi pubblici e liberamente accessibili <a id="art-14"></a>
 
@@ -604,13 +606,15 @@ Per le informazioni di cui agli articoli 19 e 20 il segreto professionale tutela
 
 #### Art. 44 Principi <a id="art-44"></a>
 
-<sup>1</sup> Il SIC e le autorità d’esecuzione cantonali possono trattare dati personali, compresi dati personali degni di particolare protezione e profili della personalità.
+<sup>1</sup> Il SIC e le autorità d’esecuzione cantonali sono autorizzati a trattare dati personali, compresi quelli necessari per valutare il grado di pericolosità di una persona, a prescindere dal fatto che si tratti o meno di dati personali degni di particolare protezione.[^art_44-1]
 
 <sup>2</sup> Il SIC può continuare a trattare informazioni che si rivelano essere disinformazione o false informazioni, se ciò è necessario per la valutazione della situazione o di una fonte. Contrassegna i dati in questione come inesatti.
 
 <sup>3</sup> Il SIC può riversare i medesimi dati in più sistemi d’informazione. Si applicano le disposizioni specifiche di ogni sistema d’informazione.
 
 <sup>4</sup> Il SIC può correlare i dati all’interno di un sistema d’informazione e analizzarli in modo automatizzato.
+
+[^art_44-1]: Nuovo testo giusta l’all. 1 n. II 2 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 #### Art. 45 Controllo della qualità <a id="art-45"></a>
 
@@ -632,11 +636,13 @@ Per le informazioni di cui agli articoli 19 e 20 il segreto professionale tutela
 
 #### Art. 46 Trattamento dei dati nei Cantoni <a id="art-46"></a>
 
-<sup>1</sup> Le autorità d’esecuzione cantonali non gestiscono alcuna collezione di dati propria in applicazione della presente legge.
+<sup>1</sup> Le autorità d’esecuzione cantonali non gestiscono alcuna banca dati propria in applicazione della presente legge.[^art_46-1]
 
 <sup>2</sup> Se trattano dati entro le proprie competenze, i Cantoni provvedono affinché i dati cantonali non contengano indicazioni riguardo all’esistenza e al contenuto dei dati della Confederazione.
 
 <sup>3</sup> Le autorità d’esecuzione cantonali possono trasmettere valutazioni della situazione e dati ricevuti dal SIC se ciò è necessario alla valutazione di misure per la salvaguardia della sicurezza o per sventare una minaccia considerevole. Il Consiglio federale stabilisce a quali servizi possono essere trasmessi questi dati e in quale misura.
+
+[^art_46-1]: Nuovo testo giusta l’all. 1 n. II 2 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ### Sezione 2: Sistemi d’informazione per le attività informative
 
@@ -823,7 +829,7 @@ Prima di ogni comunicazione di dati personali o di prodotti, il SIC si assicura 
 
 <sup>1</sup> Il SIC può comunicare dati personali o elenchi di dati personali all’estero. Prima di ogni comunicazione verifica che le condizioni legali siano soddisfatte.
 
-<sup>2</sup> Se la legislazione dello Stato destinatario non assicura una protezione adeguata dei dati, i dati personali possono essergli comunicati in deroga all’articolo 6 capoverso 2 della legge federale del 19 giugno 1992[^art_61-1] sulla protezione dei dati (LPD) soltanto se la Svizzera intrattiene con detto Stato relazioni diplomatiche e se è soddisfatta una delle condizioni seguenti:
+<sup>2</sup> Se la legislazione dello Stato destinatario non assicura una protezione adeguata dei dati, i dati personali possono essergli comunicati in deroga all’articolo 16 capoverso 1 della legge federale del 25 settembre 2020[^art_61-1] sulla protezione dei dati (LPD) soltanto se la Svizzera intrattiene con detto Stato relazioni diplomatiche e se è soddisfatta una delle condizioni seguenti:[^art_61-2]
 
 - a. la Svizzera è tenuta a comunicargli i dati personali in virtù di una legge o di un trattato internazionale;
 - b. la comunicazione è necessaria per tutelare un interesse pubblico preponderante inerente alla sicurezza della Svizzera o dello Stato destinatario, quale prevenire o fare luce su un reato grave punibile anche in Svizzera;
@@ -835,12 +841,13 @@ Prima di ogni comunicazione di dati personali o di prodotti, il SIC si assicura 
 
 <sup>4</sup> Il SIC può comunicare dati personali, mediante procedura di richiamo, ad organi di sicurezza di Stati terzi se detti Stati assicurano una protezione adeguata dei dati e se con essi la Svizzera ha concluso un trattato secondo l’articolo 70 capoverso 3.
 
-<sup>5</sup> I dati personali non possono essere comunicati a un organo di sicurezza estero se ciò comporta per la persona interessata il pericolo di una doppia punizione o pregiudizi gravi per la vita, l’integrità fisica o la libertà ai sensi della Convenzione del 4 novembre 1950[^art_61-2] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali o di altri trattati internazionali ratificati dalla Svizzera.
+<sup>5</sup> I dati personali non possono essere comunicati a un organo di sicurezza estero se ciò comporta per la persona interessata il pericolo di una doppia punizione o pregiudizi gravi per la vita, l’integrità fisica o la libertà ai sensi della Convenzione del 4 novembre 1950[^art_61-3] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali o di altri trattati internazionali ratificati dalla Svizzera.
 
 <sup>6</sup> Se i dati personali sono richiesti nel quadro di un procedimento legale, si applicano le disposizioni determinanti in materia di assistenza giudiziaria.
 
 [^art_61-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
-[^art_61-2]: [RS **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
+[^art_61-2]: Nuovo testo giusta l’all. 1 n. II 2 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_61-3]: [RS **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
 
 #### Art. 62 Comunicazione di dati personali a terzi <a id="art-62"></a>
 
@@ -875,27 +882,31 @@ La comunicazione di dati personali a terzi è ammessa unicamente se:
 
 <sup>1</sup> Su domanda del richiedente, l’IFPDT effettua la verifica di cui all’articolo 63 capoverso 3.
 
-- <sup>2</sup> L’IFPDT comunica al richiedente che nessun dato che lo concerne è trattato in modo illecito oppure che sono stati riscontrati errori nel trattamento dei dati o riguardanti il differimento dell’informazione e che ha inviato al SIC una raccomandazione ai sensi dell’articolo 27 LPD[^art_64-1] affinché vengano corretti.
+<sup>2</sup> L’IFPDT comunica al richiedente che nessun dato che lo concerne è trattato in modo illecito oppure che sono stati riscontrati errori nel trattamento dei dati o riguardanti il differimento dell’informazione e che ha aperto un’inchiesta ai sensi dell’articolo 49 LPD[^art_64-1].[^art_64-2]
 
-<sup>3</sup> L’IFPDT rende attento il richiedente al fatto che può domandare al TAF di verificare detta comunicazione o l’esecuzione della raccomandazione.
+<sup>3</sup> *...*[^art_64-3]
 
-<sup>4</sup> L’articolo 27 capoversi 4–6 LPD si applica per analogia alla raccomandazione di cui al capoverso 2.
+<sup>4</sup> Se riscontra errori nel trattamento dei dati o riguardanti il differimento dell’informazione, l’IFPDT ordina al SIC di correggere tali errori.[^art_64-4]
 
-<sup>5</sup> Qualora il richiedente renda verosimile che il differimento dell’informazione gli arrecherebbe un danno rilevante e irreparabile, l’IFPDT può raccomandare al SIC di fornire immediatamente, a titolo eccezionale, le informazioni richieste, sempre che ciò non pregiudichi la sicurezza interna o esterna.
+<sup>5</sup> Qualora il richiedente renda verosimile che il differimento dell’informazione gli arrecherebbe un danno rilevante e irreparabile, l’IFPDT può ordinare al SIC di fornire immediatamente, a titolo eccezionale, le informazioni richieste, sempre che ciò non pregiudichi la sicurezza interna o esterna.[^art_64-5]
 
 [^art_64-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_64-2]: Nuovo testo giusta l’all. 1 n. II 2 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_64-3]: Abrogato dall’all. 1 n. II 2 della LF del 25 set. 2020 sulla protezione dei dati, con effetto dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_64-4]: Nuovo testo giusta l’all. 1 n. II 2 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_64-5]: Nuovo testo giusta l’all. 1 n. II 2 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
-#### Art. 65 Verifica da parte del TAF <a id="art-65"></a>
+#### Art. 65[^art_65-1] <a id="art-65"></a>
 
-<sup>1</sup> Su domanda del richiedente, il TAF effettua la verifica di cui all’articolo 64 capoverso 3 e gli comunica che la stessa ha avuto luogo.
-
-<sup>2</sup> Se riscontra errori nel trattamento dei dati o riguardanti il differimento dell’informazione, il TAF invia al SIC una decisione in cui dispone che tali errori vengano corretti. La medesima procedura si applica in caso di inosservanza della raccomandazione dell’IFPDT. Il SIC può impugnare la decisione con ricorso al Tribunale federale.
+[^art_65-1]: Abrogato dall’all. 1 n. II 2 della LF del 25 set. 2020 sulla protezione dei dati, con effetto dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 #### Art. 66 Forma della comunicazione ed esclusione dei rimedi giuridici <a id="art-66"></a>
 
-<sup>1</sup> Le comunicazioni di cui agli articoli 63 capoverso 3, 64 capoverso 2 e 65 capoverso 1 hanno sempre lo stesso tenore e non vengono motivate.
+<sup>1</sup> Le comunicazioni di cui agli articoli 63 capoverso 3 e 64 capoverso 2 hanno sempre lo stesso tenore e non vengono motivate.[^art_66-1]
 
 <sup>2</sup> Non sono impugnabili.
+
+[^art_66-1]: Nuovo testo giusta l’all. 1 n. II 2 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 #### Art. 67 Deroga al principio di trasparenza <a id="art-67"></a>
 
@@ -1050,11 +1061,13 @@ Mediante adeguate misure di assicurazione della qualità e di controllo il SIC g
 
 <sup>4</sup> L’autorità di vigilanza indipendente ha accesso a tutte le informazioni e a tutti i documenti utili nonché a tutti i locali dei servizi sottoposti a vigilanza. Può esigere fotocopie dei documenti consultati. Nel quadro della propria attività di vigilanza può chiedere ad altri servizi della Confederazione e dei Cantoni di fornirle informazioni nonché l’accesso a documenti, sempreché vi sia un nesso tra tali informazioni e la collaborazione tra questi servizi e i servizi sottoposti a vigilanza.
 
-<sup>5</sup> Per adempiere la propria attività, l’autorità di vigilanza può accedere a tutti i sistemi di informazione e a tutte le collezioni di dati dei servizi sottoposti a vigilanza; può altresì accedere a dati personali degni di particolare protezione. I dati rilevati possono essere memorizzati solo fino al termine della verifica. I detentori delle varie collezioni di dati verbalizzano gli accessi alle collezioni.
+<sup>5</sup> Per adempiere la propria attività, l’autorità di vigilanza indipendente può accedere a tutti i sistemi di informazione e a tutte le banche dati dei servizi sottoposti a vigilanza; può altresì accedere a dati personali degni di particolare protezione. I dati rilevati possono essere memorizzati soltanto fino al termine della verifica. Il titolare del trattamento verbalizza gli accessi ai sistemi di informazione e alle banche dati.[^art_78-1]
 
 <sup>6</sup> L’autorità di vigilanza indipendente comunica per scritto al DDPS il risultato delle proprie verifiche. Può formulare raccomandazioni.
 
 <sup>7</sup> Il DDPS provvede all’attuazione delle raccomandazioni. Se rifiuta una raccomandazione, il DDPS la sottopone al Consiglio federale per decisione.
+
+[^art_78-1]: Nuovo testo giusta l’all. 1 n. II 2 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 #### Art. 79 Autorità di controllo indipendente per l’esplorazione radio e dei segnali via cavo <a id="art-79"></a>
 
@@ -1171,7 +1184,7 @@ I
 
 La legge federale del 3 ottobre 2008[^abrogazione_e_modifica_di_altri_atti_nor-1] sul servizio informazioni civile è abrogata.
 
-[^abrogazione_e_modifica_di_altri_atti_nor-1]: [[RU **2009** 6565](https://fedlex.data.admin.ch/eli/oc/2009/809), [**2012** 3745](https://fedlex.data.admin.ch/eli/oc/2012/428)all. n. 1 [5525](https://fedlex.data.admin.ch/eli/oc/2012/637), [**2014** 3223](https://fedlex.data.admin.ch/eli/oc/2014/553)]
+[^abrogazione_e_modifica_di_altri_atti_nor-1]: [[RU **2009** 6565](https://fedlex.data.admin.ch/eli/oc/2009/809); [**2012** 3745](https://fedlex.data.admin.ch/eli/oc/2012/428)all. n. 1, [5525](https://fedlex.data.admin.ch/eli/oc/2012/637); [**2014** 3223](https://fedlex.data.admin.ch/eli/oc/2014/553)]
 
 II
 
