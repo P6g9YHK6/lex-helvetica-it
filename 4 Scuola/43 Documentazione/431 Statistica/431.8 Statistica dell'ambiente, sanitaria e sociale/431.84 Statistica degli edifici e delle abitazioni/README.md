@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [431.841](431.841%20Ordinanza%20sul%20Registro%20federale%20degli%20edifici%20e%20delle%20abitazioni%20%28OREA%29.md) | Ordinanza del 9 giugno 2017 sul Registro federale degli edifici e delle abitazioni (OREA) | OREA | 2017-07-01 | 2022-04-01 ([RU 2022 175](https://fedlex.data.admin.ch/eli/oc/2022/175)) |
+| [431.841](431.841%20Ordinanza%20sul%20Registro%20federale%20degli%20edifici%20e%20delle%20abitazioni%20%28OREA%29.md) | Ordinanza del 9 giugno 2017 sul Registro federale degli edifici e delle abitazioni (OREA) | OREA | 2017-07-01 | 2023-09-01 ([RU 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
