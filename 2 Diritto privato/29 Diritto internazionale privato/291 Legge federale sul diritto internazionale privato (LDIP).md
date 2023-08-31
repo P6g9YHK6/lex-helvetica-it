@@ -3,8 +3,8 @@ sr: "291"
 title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20220701/it"
-version_date: "2022-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20230901/it"
+version_date: "2023-09-01"
 type: "Legge federale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (LDIP)
 
-del 18 dicembre 1987 (Stato 1° luglio 2022)
+del 18 dicembre 1987 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -121,7 +121,7 @@ Per l’azione di chiamata in causa è competente il tribunale svizzero del proc
 
 ##### Art. 8*c*[^art_8c-1] <a id="art-8c"></a>
 
-Se pretese di diritto civile possono essere fatte valere in via adesiva in un procedimento penale, il tribunale svizzero investito del procedimento penale è competente anche per l’azione civile, sempreché per tale azione sussista un foro in Svizzera in virtù della presente legge.
+Se pretese di diritto civile possono essere fatte valere in via adesiva in un procedimento penale, il tribunale svizzero investito del procedimento penale è competente anche per l’azione civile, sempreché per tale azione sussista un foro in Svizzera in virtù della presente legge.<br>
 
 [^art_8c-1]: Introdotto dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 ([RU **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1435](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
@@ -764,7 +764,7 @@ Divorzio e separazione sono regolati dal diritto svizzero<sup> .</sup>
 
 [^art_65-1]: Nuovo testo giusta l’all. n. 2 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 ([RU **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 7151](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1135](https://fedlex.data.admin.ch/eli/fga/2020/273)).
 
-## Capitolo 3*a*:**[^capitolo_3a_unione_domestica_registrata-1]** Unione domestica registrata
+## Capitolo 3*a*:[^capitolo_3a_unione_domestica_registrata-1] Unione domestica registrata
 
 [^capitolo_3a_unione_domestica_registrata-1]: Introdotto dall’all. n. 17 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 ([RU **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1165](https://fedlex.data.admin.ch/eli/fga/2003/194)).
 
@@ -963,7 +963,7 @@ I tribunali svizzeri competenti giusta gli articoli 79 e 80 decidono parimente s
 
 <sup>2</sup> Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 39), la protezione dei minori (art. 85) e il diritto successorio (art. 96).
 
-## Capitolo 5: Tutela, protezione degli adulti e altri provvedimenti protettivi**[^capitolo_5_tutela_protezione_degli_adult-1]**
+## Capitolo 5: Tutela, protezione degli adulti e altri provvedimenti protettivi[^capitolo_5_tutela_protezione_degli_adult-1]
 
 [^capitolo_5_tutela_protezione_degli_adult-1]: Nuovo testo giusta l’all. n. 13 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 ([RU **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
@@ -1208,7 +1208,7 @@ Sono fatte salve le disposizioni di altre leggi federali in materia di diritti r
 
 [^art_108-1]: Abrogata dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario, con effetto dal 1° gen. 2010 ([RU **2009** 6579](https://fedlex.data.admin.ch/eli/oc/2009/814); [FF **2006** 8533](https://fedlex.data.admin.ch/eli/fga/2006/1228)).
 
-## Capitolo 7*a*:**[^capitolo_7a_strumenti_finanziari_detenut-1]** Strumenti finanziari detenuti presso un intermediario
+## Capitolo 7*a*:[^capitolo_7a_strumenti_finanziari_detenut-1] Strumenti finanziari detenuti presso un intermediario
 
 [^capitolo_7a_strumenti_finanziari_detenut-1]: Introdotto dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso un intermediario, in vigore dal 1° gen. 2010 ([RU **2009** 6579](https://fedlex.data.admin.ch/eli/oc/2009/814); [FF **2006** 8533](https://fedlex.data.admin.ch/eli/fga/2006/1228)).
 
@@ -1496,18 +1496,19 @@ Per le azioni derivanti da indebito arricchimento sono competenti i tribunali sv
 
 <sup>2</sup> Se secondo la Convenzione di Parigi sono competenti i tribunali svizzeri, l’azione deve essere promossa nel Cantone in cui si è prodotto l’incidente oppure, se il luogo dell’incidente si trova fuori dal territorio delle Parti contraenti o non può essere determinato con certezza, nel Cantone in cui è situato l’impianto nucleare dell’esercente civilmente responsabile. Se risultano competenti più fori, l’azione deve essere promossa nel Cantone che presenta il legame più stretto con l’incidente e ne subisce maggiormente le conseguenze ai sensi dell’articolo 13 paragrafo (f) capoverso (ii) della Convenzione di Parigi.
 
-<sup>3</sup> L’ordinamento delle competenze di cui al capoverso 2 si applica per analogia anche alle azioni in materia di incidenti nucleari alle quali non è applicabile la Convenzione di Parigi. Se, in un siffatto caso, né il luogo del sinistro nucleare né l’impianto nucleare si trovano in Svizzera, l’azione può essere proposta nel Cantone in cui si è prodotto il danno. Se si sono prodotti danni in più di un Cantone, è competente il Cantone che subisce maggiormente le conseguenze dell’incidente.
+<sup>3</sup> L’ordinamento delle competenze di cui al capoverso 2 si applica per analogia anche alle azioni in materia di incidenti nucleari alle quali non è applicabile la Convenzione di Parigi. Se, in un siffatto caso, né il luogo del sinistro nucleare né l’impianto nucleare si trovano in Svizzera, l’azione può essere proposta nel Cantone in cui si è prodotto il danno. Se si sono prodotti danni in più di un Cantone, è competente il Cantone che subisce maggiormente le conseguenze dell’incidente.[^art_130-3]
 
 [^art_130-1]: Nuovo testo giusta l’all. n. II 3 della LF del 13 giu. 2008 sulla responsabilità civile in materia nucleare, in vigore dal 1° gen. 2022, pubblicato il 27 gen. 2022 ([RU **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [FF **2007** 4957](https://fedlex.data.admin.ch/eli/fga/2007/761)).
 [^art_130-2]: [RS **0.732.44**](https://fedlex.data.admin.ch/eli/cc/2022/44)
+[^art_130-3]: Nuovo testo giusta l’all. 2 n. 1 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
-###### b. Diritto d’accesso in relazione a collezioni di dati
+###### b. Diritto d’accesso e di consultazione in relazione al trattamento di dati personali
 
 ###### Art. 130*a*[^art_130a-1] <a id="art-130a"></a>
 
-Per le azioni intese a dare esecuzione al diritto d’accesso nei confronti del titolare di una collezione di dati sono competenti i tribunali menzionati nell’articolo 129 oppure i tribunali svizzeri del luogo nel quale la collezione di dati è gestita o utilizzata.
+Per le azioni intese a dare esecuzione al diritto d’accesso o di consultazione in relazione al trattamento di dati personali sono competenti i tribunali menzionati nell’articolo 129.
 
-[^art_130a-1]: Introdotto dall’all. n. II 3 della LF del 13 giu. 2008 sulla responsabilità civile in materia nucleare, in vigore dal 1° gen. 2022, pubblicato il 27 gen. 2022 ([RU **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [FF **2007** 4957](https://fedlex.data.admin.ch/eli/fga/2007/761)).
+[^art_130a-1]: Introdotto dall’all. n. II 3 della LF del 13 giu. 2008 sulla responsabilità civile in materia nucleare ([RU **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [FF **2007** 4957](https://fedlex.data.admin.ch/eli/fga/2007/761)). Nuovo testo giusta l’all. 2 n. 1 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ##### 3. Diritto di credito diretto
 
@@ -1727,7 +1728,7 @@ Se il creditore ha pretese contro più debitori, le conseguenze giuridiche sotto
 [^art_149-1]: Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 ([RU **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1435](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 [^art_149-2]: Nuovo testo giusta l’all. n. II 3 della LF del 13 giu. 2008 sulla responsabilità civile in materia nucleare, in vigore dal 1° gen. 2022, pubblicato il 27 gen. 2022 ([RU **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [FF **2007** 4957](https://fedlex.data.admin.ch/eli/fga/2007/761)).
 
-## Capitolo 9*a*:**[^capitolo_9a_trust-1]** Trust
+## Capitolo 9*a*:[^capitolo_9a_trust-1] Trust
 
 [^capitolo_9a_trust-1]: Introdotto dall’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero la Conv. dell’Aia relativa alla L applicabile ai trust edal loro riconoscimento, in vigore dal 1° lug. 2007 ([RU **2007** 2849](https://fedlex.data.admin.ch/eli/oc/2007/374); [FF **2006** 517](https://fedlex.data.admin.ch/eli/fga/2006/54)).
 
@@ -1984,7 +1985,7 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 ##### Art. 163*d*[^art_163d-1] <a id="art-163d"></a>
 
-<sup>1</sup> Le disposizioni della presente legge relative alla fusione si applicano per analogia alla scissione e al trasferimento di patrimonio a cui partecipano una società svizzera e una società straniera. L’articolo 163*b* capoverso 3 non si applica al trasferimento di patrimonio.
+<sup>1</sup> Le disposizioni della presente legge relative alla fusione si applicano per analogia alla scissione e al trasferimento di patrimonio a cui partecipano una società svizzera e una società straniera. L’articolo 163*b* capoverso 3 non si applica al trasferimento di patrimonio.<br>
 
 <sup>2</sup> Per il rimanente, la scissione e il trasferimento di patrimonio sono regolati dal diritto applicabile alla società che opera la scissione o che trasferisce il suo patrimonio a un altro soggetto giuridico.
 
@@ -2118,7 +2119,7 @@ Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il t
 
 <sup>1</sup> L’azione revocatoria è regolata dagli articoli 285 a 292 LEF[^art_171-1]. Può essere proposta anche dall’amministrazione straniera del fallimento o da un creditore del fallito legittimato a tal fine.
 
-<sup>2</sup> Per il computo dei termini di cui agli articoli 285–288*a* e 292 LEF è determinante il momento dell’apertura del fallimento all’estero.[^art_171-2]
+<sup>2</sup> Per il computo dei termini di cui agli articoli 285–288*a* e 292 LEF è determinante il momento dell’apertura del fallimento all’estero.[^art_171-2]<br>
 
 [^art_171-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 [^art_171-2]: Introdotto dal n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 ([RU **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3531](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
@@ -2269,10 +2270,6 @@ Se pronunciato dall’autorità competente, il decreto straniero che omologa il 
 
 [^a_motivi-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
-##### b. Procedura
-
-#### 3. Destituzione
-
 ##### Art. 180 <a id="art-180"></a>
 
 <sup>1</sup> Un arbitro può essere ricusato se:
@@ -2285,7 +2282,16 @@ Se pronunciato dall’autorità competente, il decreto straniero che omologa il 
 
 <sup>3</sup> *...*[^art_180-4]
 
-**Art. 180**a*[^art_180-5]*
+[^art_180-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_180-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_180-3]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_180-4]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+
+##### b. Procedura
+
+#### 3. Destituzione
+
+##### Art. 180*a*[^art_180a-1] <a id="art-180a"></a>
 
 <sup>1</sup> Salvo diversa pattuizione delle parti e purché il procedimento arbitrale non sia ancora concluso, l’istanza di ricusa, scritta e motivata, dev’essere proposta all’arbitro ricusato e comunicata agli altri arbitri entro 30 giorni dal momento in cui l’instante è venuto a conoscenza del motivo di ricusa o avrebbe potuto venirne a conoscenza usando la dovuta attenzione.
 
@@ -2293,18 +2299,14 @@ Se pronunciato dall’autorità competente, il decreto straniero che omologa il 
 
 <sup>3</sup> Salvo diversa pattuizione delle parti, durante la procedura di ricusa il tribunale arbitrale può continuare il procedimento fino e compresa la pronuncia del lodo, senza escludere l’arbitro ricusato.
 
-**Art. 180**b*[^art_180-6]*
+**Art. 180**b[^art_180a-2]
 
 <sup>1</sup> Ciascun arbitro può essere destituito per accordo tra le parti.
 
 <sup>2</sup> Se un arbitro non si dimostra in grado di adempiere i suoi compiti in un termine utile o di agire con la cura richiesta dalle circostanze, una parte può, salvo diversa pattuizione, chiederne la destituzione al giudice con istanza scritta e motivata. Il giudice decide definitivamente.
 
-[^art_180-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
-[^art_180-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
-[^art_180-3]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
-[^art_180-4]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
-[^art_180-5]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
-[^art_180-6]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_180a-1]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_180a-2]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 ### V. Litispendenza
 
@@ -2361,7 +2363,7 @@ Il procedimento arbitrale è pendente appena una parte adisca l’arbitro o gli 
 
 Se è necessaria un’ulteriore collaborazione giudiziale, il giudice competente è quello del luogo di sede del tribunale arbitrale.
 
-**Art. 185**a*[^art_185-1]*
+**Art. 185**a[^art_185-1]
 
 <sup>1</sup> Un tribunale arbitrale con sede all’estero o una parte a un procedimento arbitrale estero può chiedere la collaborazione del giudice del luogo in cui deve essere eseguito un provvedimento cautelare o conservativo. L’articolo 183 capoversi 2 e 3 si applica per analogia.
 
