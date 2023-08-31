@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [744.10](744.10%20Legge%20federale%20concernente%20i%20trasportatori%20su%20strada%20%28LTrS%29.md) | Legge federale del 20 marzo 2009 concernente i trasportatori su strada (LTrS) | LTrS | 2010-01-01 | 2016-01-01 ([RU 2015 3191](https://fedlex.data.admin.ch/eli/oc/2015/596)) |
-| [744.103](744.103%20Ordinanza%20concernente%20i%20trasportatori%20su%20strada%20%28OTStr%29.md) | Ordinanza del 2 settembre 2015 concernente i trasportatori su strada (OTStr) | OTStr | 2016-01-01 | 2023-01-23 ([RU 2022 698](https://fedlex.data.admin.ch/eli/oc/2022/698)) |
+| [744.103](744.103%20Ordinanza%20concernente%20i%20trasportatori%20su%20strada%20%28OTStr%29.md) | Ordinanza del 2 settembre 2015 concernente i trasportatori su strada (OTStr) | OTStr | 2016-01-01 | 2023-09-01 ([RU 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
