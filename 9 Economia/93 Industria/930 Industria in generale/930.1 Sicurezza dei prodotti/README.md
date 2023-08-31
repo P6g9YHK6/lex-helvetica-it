@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [930.11](930.11%20Legge%20federale%20sulla%20sicurezza%20dei%20prodotti%20%28LSPro%29.md) | Legge federale del 12 giugno 2009 sulla sicurezza dei prodotti (LSPro) | LSPro | 2010-07-01 | 2010-07-01 ([RU 2010 2573](https://fedlex.data.admin.ch/eli/oc/2010/347)) |
+| [930.11](930.11%20Legge%20federale%20sulla%20sicurezza%20dei%20prodotti%20%28LSPro%29.md) | Legge federale del 12 giugno 2009 sulla sicurezza dei prodotti (LSPro) | LSPro | 2010-07-01 | 2023-09-01 ([RU 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
 | [930.111](930.111%20Ordinanza%20sulla%20sicurezza%20dei%20prodotti%20%28OSPro%29.md) | Ordinanza del 19 maggio 2010 sulla sicurezza dei prodotti (OSPro) | OSPro | 2010-07-01 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [930.111.4](930.111.4%20Ordinanza%20concernente%20l%27immissione%20in%20commercio%20e%20la%20sorveglianza%20sul%20mercato%20di%20mezzi%E2%80%A6.md) | Ordinanza del 31 ottobre 2012 concernente l'immissione in commercio e la sorveglianza sul mercato di mezzi di contenimento per merci pericolose (Ordinanza sui mezzi di contenimento per merci pericolose, OMCont) | OMCont | 2013-01-01 | 2016-07-01 ([RU 2016 1859](https://fedlex.data.admin.ch/eli/oc/2016/329)) |
 | [930.111.5](930.111.5%20Ordinanza%20del%20DEFR%20concernente%20l%27esecuzione%20della%20sorveglianza%20del%20mercato%20secondo%E2%80%A6%20%28OComp-OSPro%29.md) | Ordinanza del DEFR del 18 giugno 2010 concernente l'esecuzione della sorveglianza del mercato secondo la sezione 5 dell'ordinanza sulla sicurezza dei prodotti (OComp-OSPro) | OComp-OSPro | 2010-07-01 | 2019-01-01 ([RU 2018 5101](https://fedlex.data.admin.ch/eli/oc/2018/794)) |

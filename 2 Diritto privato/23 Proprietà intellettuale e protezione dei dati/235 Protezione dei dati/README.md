@@ -2,13 +2,12 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [235.1](235.1%20Legge%20federale%20sulla%20protezione%20dei%20dati%20%28LPD%29.md) | Legge federale del 19 giugno 1992 sulla protezione dei dati (LPD) | LPD | 1993-07-01 | 2019-03-01 ([RU 1993 2022](https://fedlex.data.admin.ch/eli/oc/1993/2022_2022_2022)) |
 | [235.11](235.11%20Ordinanza%20relativa%20alla%20legge%20federale%20sulla%20protezione%20dei%20dati%20%28OLPD%29.md) | Ordinanza del 14 giugno 1993 relativa alla legge federale sulla protezione dei dati (OLPD) | OLPD | 1993-07-01 | 2012-10-16 ([RU 2012 5521](https://fedlex.data.admin.ch/eli/oc/2012/635)) |
 | [235.13](235.13%20Ordinanza%20sulle%20certificazioni%20in%20materia%20di%20protezione%20dei%20dati%20%28OCPD%29.md) | Ordinanza del 28 settembre 2007 sulle certificazioni in materia di protezione dei dati (OCPD) | OCPD | 2008-01-01 | 2016-11-01 ([RU 2016 3447](https://fedlex.data.admin.ch/eli/oc/2016/582)) |
 | [235.2](235.2%20Legge%20federale%20del%E2%80%9918%20dicembre%202020%20sul%20trattamento%20dei%20dati%20personali%20da%20parte%20del%20Dipartimento%E2%80%A6.md) | Legge federale del’18 dicembre 2020 sul trattamento dei dati personali da parte del Dipartimento federale degli affari esteri |  | 2021-12-01 | 2022-01-01 ([RU 2021 758](https://fedlex.data.admin.ch/eli/oc/2021/758)) |
@@ -17,4 +16,3 @@
 | [235.23](235.23%20Ordinanza%20concernente%20il%20sistema%20d%27informazione%20CV%20DFAE%20%28Ordinanza%20CV%20DFAE%29.md) | Ordinanza del 26 aprile 2017 concernente il sistema d'informazione CV DFAE (Ordinanza CV DFAE) |  | 2017-06-01 | 2017-06-01 ([RU 2017 2809](https://fedlex.data.admin.ch/eli/oc/2017/289)) |
 | [235.25](235.25%20Ordinanza%20concernente%20il%20trattamento%20dei%20dati%20nel%20sistema%20%C2%ABe-vent%C2%BB%20del%20Servizio%E2%80%A6%20%28Ordinanza%20%C2%ABe-vent%C2%BB%29.md) | Ordinanza concernente il trattamento dei dati nel sistema «e-vent» del Servizio delle conferenze DFAE (Ordinanza «e-vent») |  | 2018-12-01 | 2018-12-01 ([RU 2018 4021](https://fedlex.data.admin.ch/eli/oc/2018/650)) |
 | [235.26](235.26%20Ordinanza%20concernente%20il%20sistema%20d%27informazione%20Plato%20%28Ordinanza%20Plato%29.md) | Ordinanza del 25 settembre 2020 concernente il sistema d'informazione Plato (Ordinanza Plato) |  | 2020-11-01 | 2022-01-01 ([RU 2021 800](https://fedlex.data.admin.ch/eli/oc/2021/800)) |
-| [235.3](235.3%20Legge%20federale%20sulla%20protezione%20dei%20dati%20personali%20nell%27ambito%20dell%27applicazione%20dell%27acquis%E2%80%A6.md) | Legge federale del 28 settembre 2018 sulla protezione dei dati personali nell'ambito dell'applicazione dell'acquis di Schengen in materia penale (Legge sulla protezione dei dati in ambito Schengen, LPDS) | LPDS | 2019-03-01 | 2019-03-01 ([RU 2019 625](https://fedlex.data.admin.ch/eli/oc/2019/111)) |
