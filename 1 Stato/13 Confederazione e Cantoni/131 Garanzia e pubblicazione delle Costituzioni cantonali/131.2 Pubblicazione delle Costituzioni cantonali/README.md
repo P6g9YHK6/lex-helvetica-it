@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [131.211](131.211%20Costituzione%20del%20Cantone%20di%20Zurigo.md) | Costituzione del Cantone di Zurigo, del 27 febbraio 2005 |  | 2006-01-01 | 2023-03-06 |
-| [131.212](131.212%20Costituzione%20del%20Cantone%20di%20Berna%20%28CostC%29.md) | Costituzione del Cantone di Berna, del 6 giugno 1993 (CostC) | CostC | 1995-01-01 | 2022-09-22 |
+| [131.212](131.212%20Costituzione%20del%20Cantone%20di%20Berna%20%28CostC%29.md) | Costituzione del Cantone di Berna, del 6 giugno 1993 (CostC) | CostC | 1995-01-01 | 2023-09-20 |
 | [131.213](131.213%20Costituzione%20del%20Cantone%20di%20Lucerna.md) | Costituzione del Cantone di Lucerna, del 17 giugno 2007 |  | 2008-01-01 | 2016-03-03 |
 | [131.214](131.214%20Costituzione%20del%20Cantone%20di%20Uri.md) | Costituzione del Cantone di Uri, del 28 ottobre 1984 |  | 1985-01-01 | 2021-09-21 |
 | [131.215](131.215%20Costituzione%20del%20Cantone%20di%20Svitto.md) | Costituzione del Cantone di Svitto, del 24 novembre 2010 |  | 2013-01-01 | 2019-03-22 |
