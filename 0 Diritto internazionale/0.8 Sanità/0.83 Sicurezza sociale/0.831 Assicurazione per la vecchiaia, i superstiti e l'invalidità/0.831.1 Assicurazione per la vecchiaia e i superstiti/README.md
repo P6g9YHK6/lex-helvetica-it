@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 116](https://img.shields.io/badge/Atti-116-A3261F)
+![Atti: 117](https://img.shields.io/badge/Atti-117-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [0.831.107](0.831.107%20Accordo%20relativo%20alla%20sicurezza%20sociale%20dei%20battellieri%20del%20Reno%20adottato%20dalla%20Conferenza%E2%80%A6%20%28con%20All.%29.md) | Accordo del 30 novembre 1979 relativo alla sicurezza sociale dei battellieri del Reno adottato dalla Conferenza governativa incaricata della revisione dell'Accordo del 13 febbraio 1961 relativo alla sicurezza sociale dei battellieri del Reno (riveduto) (con All.) |  | 1987-12-01 | 1993-04-14 ([RU 1988 419](https://fedlex.data.admin.ch/eli/oc/1988/419_419_419)) |
 | [0.831.107.1](0.831.107.1%20Accordo%20amministrativo%20sulle%20modalit%C3%A0%20applicative%20dell%27Accordo%20relativo%20alla%20sicurezza%20sociale%E2%80%A6%20%281987%29.md) | Accordo amministrativo del 26 novembre 1987 sulle modalità applicative dell'Accordo del 30 novembre 1979 relativo alla sicurezza sociale dei battellieri del Reno (con allegati) |  | 1987-12-01 | 1987-12-01 ([RU 1991 534](https://fedlex.data.admin.ch/eli/oc/1991/534_534_534)) |
 | [0.831.108](0.831.108%20Convenzione%20europea%20concernente%20la%20protezione%20sociale%20degli%20agricoltori%20%28con%20All.%29.md) | Convenzione europea del 6 maggio 1974 concernente la protezione sociale degli agricoltori (con All.) |  | 1977-06-17 | 1989-07-01 ([RU 1975 2239](https://fedlex.data.admin.ch/eli/oc/1975/2240_2239_2239)) |
+| [0.831.109.123.1](0.831.109.123.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20di%20Albania%20%282022%29.md) | Convenzione di sicurezza sociale del 18 febbraio 2022 tra la Confederazione Svizzera e la Repubblica di Albania |  | 2023-10-01 | 2023-10-01 ([RU 2023 553](https://fedlex.data.admin.ch/eli/oc/2023/553)) |
 | [0.831.109.136.1](0.831.109.136.1%20Convenzione%20con%20la%20Repubblica%20federale%20di%20Germania%20sulla%20sicurezza%20sociale%20%28con%20Protocollo%20finale%29.md) | Convenzione del 25 febbraio 1964 tra la Confederazione Svizzera e la Repubblica federale di Germania sulla sicurezza sociale (con Protocollo finale) |  | 1966-05-01 | 1990-04-01 ([RU 1966 617](https://fedlex.data.admin.ch/eli/oc/1966/601_621_617)) |
 | [0.831.109.136.11](0.831.109.136.11%20Convenzione%20completiva%20sulle%20assicurazioni%20sociali%20con%20la%20Repubblica%20federale%20di%20Germania%20%281962%29.md) | Convenzione completiva del 24 dicembre 1962 sulle assicurazioni sociali tra la Confederazione Svizzera e la Repubblica federale di Germania |  | 1963-11-17 | 1963-11-17 ([RU 1963 975](https://fedlex.data.admin.ch/eli/oc/1963/947_939_975)) |
 | [0.831.109.136.121](0.831.109.136.121%20Primo%20accordo%20completivo%20della%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20federale%E2%80%A6%20%281975%29.md) | Primo accordo completivo  del 9 settembre 1975 della Convenzione di sicurezza sociale del 25 febbraio 1964 tra la Confederazione Svizzera e la Repubblica federale di Germania |  | 1976-11-01 | 1990-04-01 ([RU 1976 2047](https://fedlex.data.admin.ch/eli/oc/1976/2047_2047_2047)) |
