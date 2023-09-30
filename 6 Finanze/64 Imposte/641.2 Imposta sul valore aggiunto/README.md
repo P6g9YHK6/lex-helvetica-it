@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -19,3 +19,4 @@
 | [641.204](641.204%20Ordinanza%20dell%27Assemblea%20federale%20concernente%20la%20destinazione%20del%20prodotto%20dell%27imposta%20sul%20valore%E2%80%A6%20%282004%29.md) | Ordinanza dell'Assemblea federale del 4 giugno 2004 concernente la destinazione del prodotto dell'imposta sul valore aggiunto a partire dal 1<sup>o</sup> gennaio 2004 |  | 2004-01-01 | 2004-01-01 ([RU 2004 3009](https://fedlex.data.admin.ch/eli/oc/2004/384)) |
 | [641.207.1](641.207.1%20Ordinanza%20del%20DFF%20concernente%20l%27interesse%20moratorio%20e%20rimuneratorio.md) | Ordinanza del DFF dell' 11 dicembre 2009 concernente l'interesse moratorio e rimuneratorio |  | 2010-01-01 | 2022-01-01 ([RU 2021 432](https://fedlex.data.admin.ch/eli/oc/2021/432)) |
 | [641.207.2](641.207.2%20Ordinanza%20concernente%20la%20rinuncia%20temporanea%20agli%20interessi%20di%20mora%20in%20caso%20di%20pagamento%20tardivo%E2%80%A6.md) | Ordinanza del 20 marzo 2020 concernente la rinuncia temporanea agli interessi di mora in caso di pagamento tardivo di imposte, tasse d'incentivazione e tributi doganali nonché la rinuncia alla restituzione del mutuo da parte della Società svizzera di credito alberghiero |  | 2020-03-21 | 2020-06-09 ([RU 2020 2093](https://fedlex.data.admin.ch/eli/oc/2020/411)) |
+| [641.225.14](641.225.14%20Ordinanza%20sulla%20competenza%20di%20modificare%20gli%20Allegati%20dell%E2%80%99Accordo%20con%20il%20Liechtenstein%20concernente%E2%80%A6.md) | Ordinanza del 16 giugno 2023 sulla competenza di modificare gli Allegati dell’Accordo tra la Svizzera e il Liechtenstein concernente l’imposta sul valore aggiunto |  | 2023-10-01 | 2023-10-01 ([RU 2023 354](https://fedlex.data.admin.ch/eli/oc/2023/354)) |
