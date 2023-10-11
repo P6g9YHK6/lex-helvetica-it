@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 194](https://img.shields.io/badge/Atti-194-A3261F)
+![Atti: 195](https://img.shields.io/badge/Atti-195-A3261F)
 
 ## Atti
 
@@ -25,6 +25,7 @@
 | [0.748.127.191.23](0.748.127.191.23%20Accordo%20con%20il%20Consiglio%20dei%20ministri%20della%20Repubblica%20d%27Albania%20concernente%20il%20traffico%E2%80%A6%20%28con%20all.%29.md) | Accordo del 9 maggio 2007 tra il Consiglio federale svizzero e il Consiglio dei ministri della Repubblica d'Albania concernente il traffico aereo di linea (con all.) |  | 2007-11-02 | 2014-01-21 ([RU 2014 249](https://fedlex.data.admin.ch/eli/oc/2014/41)) |
 | [0.748.127.191.27](0.748.127.191.27%20Accordo%20con%20l%27Algeria%20concernente%20i%20trasporti%20aerei%20regolari%20%281963%29.md) | Accordo del 18 giugno 1963 tra la Svizzera e l'Algeria concernente i trasporti aerei regolari |  | 1967-06-13 | 1967-06-13 ([RU 1967 1095](https://fedlex.data.admin.ch/eli/oc/1967/1061_1101_1095)) |
 | [0.748.127.191.36](0.748.127.191.36%20Accordo%20con%20la%20Repubblica%20federale%20di%20Germania%20concernente%20i%20servizi%20aerei%20%28con%20Scambio%20di%20note%29.md) | Accordo del 2 maggio 1956 tra la Confederazione Svizzera e la Repubblica federale di Germania concernente i servizi aerei (con Scambio di note) |  | 1957-06-02 | 1991-07-18 ([RU 1957 443](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
+| [0.748.127.191.39](0.748.127.191.39%20Accordo%20con%20il%20Governo%20della%20Repubblica%20d%E2%80%99Angola%20concernente%20il%20traffico%20aereo%20di%20linea%20%282018%29.md) | Accordo del 27 novembre 2018 tra il Consiglio federale svizzero e il Governo della Repubblica d’Angola concernente il traffico aereo di linea |  | 2023-10-12 | 2023-10-12 ([RU 2023 672](https://fedlex.data.admin.ch/eli/oc/2023/672)) |
 | [0.748.127.191.49](0.748.127.191.49%20Accordo%20con%20il%20Regno%20dell%27Arabia%20Saudita%20concernente%20il%20traffico%20aereo%20di%20linea%20%282009%29.md) | Accordo del 4 luglio 2009 tra il Consiglio federale svizzero e il Regno dell'Arabia Saudita concernente il traffico aereo di linea (con allegato) |  | 2015-02-05 | 2015-02-05 ([RU 2015 699](https://fedlex.data.admin.ch/eli/oc/2015/118)) |
 | [0.748.127.191.54](0.748.127.191.54%20Accordo%20concernente%20i%20trasporti%20aerei%20regolari%20con%20la%20Repubblica%20Argentina%20%281956%29.md) | Accordo del 25 gennaio 1956 concernente i trasporti aerei regolari tra la Svizzera e la Repubblica Argentina |  | 1963-02-07 | 1987-12-03 ([RU 1957 443](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.127.191.56](0.748.127.191.56%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Armenia%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 10 novembre 2009 tra il Consiglio federale svizzero e il Governo della Repubblica di Armenia concernente il traffico aereo di linea (con all.) |  | 2009-11-10 | 2011-06-01 ([RU 2011 3311](https://fedlex.data.admin.ch/eli/oc/2011/443)) |
