@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -17,3 +17,4 @@
 | [853.400](853.400%20Decreto%20legislativo%20che%20disciplina%20le%20conseguenze%20del%20mancato%20pagamento%20dei%20premi%20e%20delle%E2%80%A6.md) | Decreto legislativo che disciplina le conseguenze del mancato pagamento dei premi e delle partecipazioni ai costi nell’assicurazione obbligatoria contro le malattie |  | 2009-01-01 | 2010-01-01 |
 | [853.500](853.500%20Decreto%20legislativo%20concernente%20l%E2%80%99elenco%20degli%20istituti%20autorizzati%20a%20esercitare%20a%20carico%E2%80%A6.md) | Decreto legislativo concernente l’elenco degli istituti autorizzati a esercitare a carico dell’assicurazione obbligatoria contro le malattie |  | 2002-03-15 | 2023-01-01 |
 | [853.600](853.600%20Decreto%20legislativo%20sulla%20determinazione%20di%20numeri%20massimi%20di%20medici%20nel%20settore%20ambulatoriale.md) | Decreto legislativo sulla determinazione di numeri massimi di medici nel settore ambulatoriale |  | 2023-06-23 | 2023-08-25 |
+| [853.610](853.610%20Regolamento%20sulla%20determinazione%20di%20numeri%20massimi%20di%20medici%20nel%20settore%20ambulatoriale.md) | Regolamento sulla determinazione di numeri massimi di medici nel settore ambulatoriale |  | 2023-11-01 | 2023-11-01 |
