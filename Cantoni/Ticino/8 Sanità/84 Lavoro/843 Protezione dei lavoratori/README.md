@@ -16,4 +16,4 @@
 | [843.400](843.400%20Legge%20concernente%20il%20rafforzamento%20della%20sorveglianza%20del%20mercato%20del%20lavoro.md) | Legge concernente il rafforzamento della sorveglianza del mercato del lavoro |  | 2017-01-01 | 2017-01-01 |
 | [843.600](843.600%20Legge%20sul%20salario%20minimo%20%28LSM%29.md) | Legge sul salario minimo | LSM | 2021-01-01 | 2023-04-21 |
 | [843.610](843.610%20Regolamento%20della%20legge%20cantonale%20sul%20salario%20minimo%20%28RLSM%29.md) | Regolamento della legge cantonale sul salario minimo | RLSM | 2021-01-01 | 2021-01-01 |
-| [843.620](843.620%20Decreto%20esecutivo%20concernente%20il%20salario%20minimo%20orario%20per%20settore%20economico.md) | Decreto esecutivo concernente il salario minimo orario per settore economico |  | 2021-01-01 | 2022-12-01 |
+| [843.620](843.620%20Decreto%20esecutivo%20concernente%20il%20salario%20minimo%20orario%20per%20settore%20economico.md) | Decreto esecutivo concernente il salario minimo orario per settore economico |  | 2021-01-01 | 2023-12-01 |
