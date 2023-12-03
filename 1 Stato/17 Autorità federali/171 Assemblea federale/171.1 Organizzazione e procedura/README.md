@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [171.10](171.10%20Legge%20federale%20sull%27Assemblea%20federale%20%28Legge%20sul%20Parlamento%2C%20LParl%29.md) | Legge federale del 13 dicembre 2002 sull'Assemblea federale (Legge sul Parlamento, LParl) | LParl | 2003-12-01 | 2023-09-01 ([RU 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
+| [171.10](171.10%20Legge%20federale%20sull%27Assemblea%20federale%20%28Legge%20sul%20Parlamento%2C%20LParl%29.md) | Legge federale del 13 dicembre 2002 sull'Assemblea federale (Legge sul Parlamento, LParl) | LParl | 2003-12-01 | 2023-12-04 ([RU 2023 483](https://fedlex.data.admin.ch/eli/oc/2023/483)) |
 | [171.105](171.105%20Ordinanza%20dell%27Assemblea%20federale%20sulla%20Commissione%20di%20redazione.md) | Ordinanza dell'Assemblea federale del 3 ottobre 2003 sulla Commissione di redazione |  | 2003-12-01 | 2003-12-01 ([RU 2003 3601](https://fedlex.data.admin.ch/eli/oc/2003/511)) |
 | [171.115](171.115%20Ordinanza%20dell%27Assemblea%20federale%20relativa%20alla%20legge%20sul%20Parlamento%20e%20all%27amministrazione%E2%80%A6.md) | Ordinanza dell'Assemblea federale del 3 ottobre 2003 relativa alla legge sul Parlamento e all'amministrazione parlamentare (Ordinanza sull'amministrazione parlamentare, Oparl) | Oparl | 2003-12-01 | 2022-07-01 ([RU 2022 140](https://fedlex.data.admin.ch/eli/oc/2022/140)) |
 | [171.117](171.117%20Ordinanza%20dell%27Assemblea%20federale%20sulle%20relazioni%20internazionali%20del%20Parlamento%20%28ORInt%29.md) | Ordinanza dell'Assemblea federale del 28 settembre 2012 sulle relazioni internazionali del Parlamento (ORInt) | ORInt | 2012-10-01 | 2021-11-01 ([RU 2021 613](https://fedlex.data.admin.ch/eli/oc/2021/613)) |
