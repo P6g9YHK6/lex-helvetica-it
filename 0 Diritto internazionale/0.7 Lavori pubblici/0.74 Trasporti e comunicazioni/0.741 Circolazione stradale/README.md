@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 99](https://img.shields.io/badge/Atti-99-A3261F)
+![Atti: 100](https://img.shields.io/badge/Atti-100-A3261F)
 
 ## Atti
 
@@ -88,6 +88,7 @@
 | [0.741.619.520](0.741.619.520%20Accordo%20con%20il%20Governo%20macedone%20relativo%20ai%20trasporti%20internazionali%20su%20strada%20di%20persone%E2%80%A6%20%281997%29.md) | Accordo del 22 aprile 1997 tra il Consiglio federale svizzero e il Governo macedone relativo ai trasporti internazionali su strada di persone e di merci |  | 1997-08-06 | 1997-08-06 ([RU 2003 2654](https://fedlex.data.admin.ch/eli/oc/2003/405)) |
 | [0.741.619.549](0.741.619.549%20Accordo%20con%20il%20Governo%20del%20Regno%20del%20Marocco%20relativo%20ai%20trasporti%20internazionali%20su%20strada%20%281986%29.md) | Accordo del 24 ottobre 1986 tra il Consiglio federale svizzero e il Governo del Regno del Marocco relativo ai trasporti internazionali su strada |  | 1993-09-28 | 1993-09-28 ([RU 1993 2870](https://fedlex.data.admin.ch/eli/oc/1993/2870_2870_2870)) |
 | [0.741.619.565](0.741.619.565%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Moldavia%20relativo%20ai%20trasporti%E2%80%A6%20%28con%20Protocollo%29.md) | Accordo del 26 maggio 1998 tra il Consiglio federale svizzero e il Governo della Repubblica di Moldavia relativo ai trasporti transfrontalieri su strada di persone e merci (con Protocollo) |  | 1998-10-21 | 2016-09-06 ([RU 2016 3235](https://fedlex.data.admin.ch/eli/oc/2016/543)) |
+| [0.741.619.573](0.741.619.573%20Accordo%20con%20il%20Governo%20del%20Montenegro%20relativo%20ai%20trasporti%20internazionali%20su%20strada%20di%20persone%E2%80%A6%20%282023%29.md) | Accordo del 20 maggio 2023 tra il Consiglio federale svizzero e il Governo del Montenegro relativo ai trasporti internazionali su strada di persone e di merci |  | 2023-12-09 | 2023-12-09 ([RU 2023 717](https://fedlex.data.admin.ch/eli/oc/2023/717)) |
 | [0.741.619.598](0.741.619.598%20Accordo%20con%20il%20Governo%20del%20Regno%20di%20Norvegia%20concernente%20il%20traffico%20transfrontaliero%20di%20persone%E2%80%A6%20%281998%29.md) | Accordo del 26 maggio 1998 tra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e di merci su strada |  | 1998-07-29 | 1998-07-29 ([RU 2001 2490](https://fedlex.data.admin.ch/eli/oc/2001/368)) |
 | [0.741.619.621](0.741.619.621%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Uzbekistan%20relativo%20ai%20trasporti%20internazionali%E2%80%A6%20%28con%20prot.%29.md) | Accordo del 3 aprile 2002 tra il Consiglio federale svizzero e il Governo della Repubblica di Uzbekistan relativo ai trasporti internazionali su strada di persone e merci (con prot.) |  | 2002-08-15 | 2002-08-15 ([RU 2004 619](https://fedlex.data.admin.ch/eli/oc/2004/48)) |
 | [0.741.619.636](0.741.619.636%20Accordo%20con%20il%20Governo%20dei%20Paesi%20Bassi%20concernente%20il%20trasporto%20professionale%20di%20persone%20con%E2%80%A6%20%281952%29.md) | Accordo del 20 maggio 1952 tra il Consiglio federale svizzero e il Governo dei Paesi Bassi concernente il trasporto professionale di persone con autoveicoli nel traffico internazionale |  | 1952-06-15 | 1952-06-15 ([RU 1952 607](https://fedlex.data.admin.ch/eli/oc/1952/583_603_607)) |
