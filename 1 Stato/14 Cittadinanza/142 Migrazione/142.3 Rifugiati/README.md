@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -15,5 +15,4 @@
 | [142.314](142.314%20Ordinanza%203%20sull%27asilo%20relativa%20al%20trattamento%20di%20dati%20personali%20%28Ordinanza%203%20sull%27asilo%2C%20OAsi%203%29.md) | Ordinanza 3 dell' 11 agosto 1999 sull'asilo relativa al trattamento di dati personali (Ordinanza 3 sull'asilo, OAsi 3) | OAsi 3 | 1999-10-01 | 2023-09-01 ([RU 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
 | [142.315](142.315%20Ordinanza%20concernente%20il%20sistema%20AUPER%20automatizzato%20di%20registrazione%20delle%20persone%20%28Ordinanza%20AUPER%29.md) | Ordinanza del 18 novembre 1992 concernente il sistema AUPER automatizzato di registrazione delle persone (Ordinanza AUPER) |  | 1993-01-01 | 2006-05-29 ([RU 2006 1945](https://fedlex.data.admin.ch/eli/oc/2006/303)) |
 | [142.316](142.316%20Ordinanza%20concernente%20la%20procedura%20d%27approvazione%20dei%20piani%20nel%20settore%20dell%27asilo%20%28OAPA%29.md) | Ordinanza del 25 ottobre 2017 concernente la procedura d'approvazione dei piani nel settore dell'asilo (OAPA) | OAPA | 2018-01-01 | 2021-01-01 ([RU 2020 3995](https://fedlex.data.admin.ch/eli/oc/2020/744)) |
-| [142.318](142.318%20Ordinanza%20sui%20provvedimenti%20nel%20settore%20dell%27asilo%20in%20relazione%20al%E2%80%A6%20%28Ordinanza%20COVID-19%20asilo%29.md) | Ordinanza del 1° aprile 2020 sui provvedimenti nel settore dell'asilo in relazione al coronavirus (Ordinanza COVID-19 asilo) |  | 2020-04-02 | 2023-01-01 ([RU 2022 830](https://fedlex.data.admin.ch/eli/oc/2022/830)) |
 | [142.318.1](142.318.1%20Ordinanza%20sullo%20svolgimento%20di%20fasi%20di%20test%20relative%20alle%20misure%E2%80%A6%20%28Ordinanza%20sulle%20fasi%20di%20test%2C%20OTest%29.md) | Ordinanza del 4 settembre 2013 sullo svolgimento di fasi di test relative alle misure di accelerazione nel settore dell'asilo (Ordinanza sulle fasi di test, OTest) | OTest | 2013-10-01 | 2017-03-01 ([RU 2017 563](https://fedlex.data.admin.ch/eli/oc/2017/100)) |
