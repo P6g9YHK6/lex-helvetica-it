@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [916.310](916.310%20Ordinanza%20sull%27allevamento%20di%20animali%20%28OAlle%29%20%282012%29.md) | Ordinanza del 31 ottobre 2012 sull'allevamento di animali (OAlle) | OAlle | 2013-01-01 | 2023-01-01 ([RU 2022 758](https://fedlex.data.admin.ch/eli/oc/2022/758)) |
+| [916.310](916.310%20Ordinanza%20sull%27allevamento%20di%20animali%20%28OAlle%29%20%282012%29.md) | Ordinanza del 31 ottobre 2012 sull'allevamento di animali (OAlle) | OAlle | 2013-01-01 | 2024-01-01 ([RU 2023 702](https://fedlex.data.admin.ch/eli/oc/2023/702)) |
