@@ -3,8 +3,8 @@ sr: "661"
 title: "Legge federale del 12 giugno 1959 sulla tassa d'esenzione dall'obbligo militare (LTEO)"
 short: "LTEO"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20220101/it"
-version_date: "2022-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20240101/it"
+version_date: "2024-01-01"
 type: "Legge federale"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
@@ -13,9 +13,9 @@ source_format: "xml"
 
 # Legge federale sulla tassa d’esenzione dall’obbligo militare
 
-(LTEO)**[^preface-1]**
+(LTEO)[^preface-1]
 
-del 12 giugno 1959 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 12 giugno 1959 (Stato 1° gennaio 2024)
 
 [^preface-1]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 ([RU **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1445](https://fedlex.data.admin.ch/eli/fga/1994/3_1609_1579_1445)).
 
@@ -28,7 +28,7 @@ decreta:
 [^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
 [^preamble-2]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 ([RU **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5277](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
 
-## Capitolo primo:**[^capitolo_primo_assoggettamento_alla_tass-1]** Assoggettamento**[^capitolo_primo_assoggettamento_alla_tass-2]** alla tassa
+## Capitolo primo:[^capitolo_primo_assoggettamento_alla_tass-1] Assoggettamento[^capitolo_primo_assoggettamento_alla_tass-2] alla tassa
 
 [^capitolo_primo_assoggettamento_alla_tass-1]: Nuova espr. giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 ([RU **2003** 3707](https://fedlex.data.admin.ch/eli/oc/2003/527); [FF **2002** 768](https://fedlex.data.admin.ch/eli/fga/2002/118)). Di detta mod. é tenuto conto in tutto il presente testo.
 [^capitolo_primo_assoggettamento_alla_tass-2]: Nuova espr. giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 ([RU **2003** 3707](https://fedlex.data.admin.ch/eli/oc/2003/527); [FF **2002** 768](https://fedlex.data.admin.ch/eli/fga/2002/118)). Di detta mod. é tenuto conto in tutto il presente testo.
@@ -197,7 +197,7 @@ I cittadini svizzeri che non adempiono i loro obblighi militari prestando serviz
 
 [^art_9a-1]: Introdotto dal n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 ([RU **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5277](https://fedlex.data.admin.ch/eli/fga/2017/1770)). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 
-## Capitolo secondo: Reddito imponibile**[^capitolo_secondo_reddito_imponibile-1]**
+## Capitolo secondo: Reddito imponibile[^capitolo_secondo_reddito_imponibile-1]
 
 [^capitolo_secondo_reddito_imponibile-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 ([RU **1994** 2777](https://fedlex.data.admin.ch/eli/oc/1994/2777_2777_2777)[2784](https://fedlex.data.admin.ch/eli/oc/1994/2784_2784_2784)art. 1; [FF **1993** II 639](https://fedlex.data.admin.ch/eli/fga/1993/2_730_708_639)).
 
@@ -441,6 +441,16 @@ La tassa è riscossa, giusta la legislazione sull’imposta federale diretta, su
 [^art_30-1]: Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980 ([RU **1979** 1733](https://fedlex.data.admin.ch/eli/oc/1979/1733_1733_1733); [FF **1978** II 913](https://fedlex.data.admin.ch/eli/fga/1978/2_913_933_913)).
 [^art_30-2]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 ([RU **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5277](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
 
+### Art. 30*a*[^art_30a-1] Procedure elettroniche <a id="art-30a"></a>
+
+<sup>1</sup> I Cantoni prevedono la possibilità di svolgere procedure per via elettronica. Garantiscono conformemente al diritto cantonale l’autenticità e l’integrità dei dati trasmessi.
+
+<sup>2</sup> In caso di presentazione per via elettronica di atti scritti per i quali la legge prescrive la firma, i Cantoni prevedono, invece della firma, la possibilità per l’assoggettato di confermare i dati per via elettronica.
+
+<sup>3</sup> I Cantoni prevedono che l’autorità competente per la tassa notifichi all’assoggettato, previo suo assenso, documenti in formato elettronico.
+
+[^art_30a-1]: Introdotto dal n. I 9 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2024 ([RU **2021** 673](https://fedlex.data.admin.ch/eli/oc/2021/673); [FF **2020** 4215](https://fedlex.data.admin.ch/eli/fga/2020/1111)).
+
 ### Art. 31 Ricorso <a id="art-31"></a>
 
 <sup>1</sup> La decisione su reclamo può essere impugnata per iscritto, nel termine di 30 giorni dalla notificazione, mediante ricorso alla commissione cantonale di ricorso. È applicabile, per analogia, l’articolo 30 capoversi 2, 3 e 4.
@@ -600,7 +610,7 @@ In ogni caso d’interruzione, incomincia a decorrere una nuova prescrizione.
 [^art_38-2]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 ([RU **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5277](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
 [^art_38-3]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 ([RU **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1445](https://fedlex.data.admin.ch/eli/fga/1994/3_1609_1579_1445)).
 
-## Capitolo settimo:**[^capitolo_settimo_rimborso_della_tassa-1]** Rimborso della tassa
+## Capitolo settimo:[^capitolo_settimo_rimborso_della_tassa-1] Rimborso della tassa
 
 [^capitolo_settimo_rimborso_della_tassa-1]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 ([RU **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5277](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
 
@@ -716,7 +726,7 @@ L’uso di documenti nella procedura d’applicazione della presente legge non c
 [^art_48-1]: [CS **5** 151]
 [^art_48-2]: [CS **5** 155]
 [^art_48-3]: [CS **5** 184]
-[^art_48-4]: [CS **5** 3; [RU **1948** 365](https://fedlex.data.admin.ch/eli/oc/1948/425_417_365), [**1949** 1525](https://fedlex.data.admin.ch/eli/oc/1949/1491_1595_1525)art. 1 a 3, 5 lett. a – d, **1952** 339 346 art. 2, **1959** 2125 art. 48 cpv. 2 lett. d, **1961** 241, **1968** 74 n. I, III, **1970** 46, **1972** 1069 art. 15 n. 3, **1975** 11, **1984** 1324, **1990** 1882, **1991** 857 all. n. 10 1412, **1992** 288 all. n. 20 2521 art. 55 n. 3 2392 n. I 2, **1993** 901 all. n. 5 3043 all. n. 2, **1994** 1622 art. 22 cpv. 2, **1997** 2022 art. 72 lett. e. [RU **1995** 4093](https://fedlex.data.admin.ch/eli/oc/1995/4093_4093_4093)all. n. 7]
+[^art_48-4]: [CS **5** 3; [RU **1948** 365](https://fedlex.data.admin.ch/eli/oc/1948/425_417_365); [**1949** 1525](https://fedlex.data.admin.ch/eli/oc/1949/1491_1595_1525)art. 1 a 3, 5 lett. a – d; **1952** 339, 346 art. 2; **1959** 2125 art. 48 cpv. 2 lett. d; **1961** 241; **1968** 74 n. I, III; **1970** 46; **1972** 1069 art. 15 n. 3; **1975** 11; **1984** 1324; **1990** 1882; **1991** 857 all. n. 10, 1412; **1992** 288 all. n. 20, 2521 art. 55 n. 3, 2392 n. I 2; **1993** 901 all. n. 5, 3043 all. n. 2; **1994** 1622 art. 22 cpv. 2; **1997** 2022 art. 72 lett. e. [RU **1995** 4093](https://fedlex.data.admin.ch/eli/oc/1995/4093_4093_4093)all. n. 7]
 
 ### Art. 49 Entrata in vigore[^art_49-1] <a id="art-49"></a>
 
@@ -730,7 +740,7 @@ Data dell’entrata in vigore: 1° gennaio 1960[^art_49-3]
 [^art_49-2]: Abrogati dal n. I della LF del 16 mar. 2018, con effetto dal 1° gen. 2019 ([RU **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5277](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
 [^art_49-3]: DCF del 14 dic. 1959
 
-## Disposizioni finali della modifica del 22 giugno 1979**[^disposizioni_finali_della_modifica_del_2-1]**
+## Disposizioni finali della modifica del 22 giugno 1979[^disposizioni_finali_della_modifica_del_2-1]
 
 [^disposizioni_finali_della_modifica_del_2-1]: [RU **1979** 1733](https://fedlex.data.admin.ch/eli/oc/1979/1733_1733_1733); [FF **1978** II 913](https://fedlex.data.admin.ch/eli/fga/1978/2_913_933_913).
 
@@ -746,7 +756,7 @@ III
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore e l’anno di assoggettamento a cui essa è applicabile per la prima volta.[^disposizioni_finali_della_modifica_del_2-4]
 
-## Disposizioni finali della modifica del 17 giugno 1994**[^disposizioni_finali_della_modifica_del_1-1]**
+## Disposizioni finali della modifica del 17 giugno 1994[^disposizioni_finali_della_modifica_del_1-1]
 
 [^disposizioni_finali_della_modifica_del_2-2]: [[RU **1964** 914](https://fedlex.data.admin.ch/eli/oc/1964/898_894_914)]
 [^disposizioni_finali_della_modifica_del_2-3]: Abrogato dal n. 8 dell’all. alla LF del 22 giu. 1990, con effetto dal 1° gen. 1991 ([RU **1990** 1882](https://fedlex.data.admin.ch/eli/oc/1990/1882_1882_1882); [FF **1989** II 942](https://fedlex.data.admin.ch/eli/fga/1989/2_1194_1078_942)).
@@ -765,7 +775,7 @@ IV
 
 <sup>2</sup> Il Consiglio federale determina l’entrata in vigore della presente legge e l’anno di assoggettamento cui essa si applica per la prima volta.[^disposizioni_finali_della_modifica_del_1-2]
 
-## Disposizioni transitorie della modifica del 16 marzo 2018**[^disposizioni_transitorie_della_modifica_-1]**
+## Disposizioni transitorie della modifica del 16 marzo 2018[^disposizioni_transitorie_della_modifica_-1]
 
 [^disposizioni_finali_della_modifica_del_1-2]: Essa si applica per la prima volta per l’anno 1995 (art. 1 dell’O del 9 nov. 1994 – RU **1994** 2874).
 [^disposizioni_transitorie_della_modifica_-1]: [RU **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5277](https://fedlex.data.admin.ch/eli/fga/2017/1770)
