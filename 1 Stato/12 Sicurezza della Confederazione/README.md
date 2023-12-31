@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
+![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
 
 ## Atti
 
@@ -25,3 +25,4 @@
 | [128](128%20Legge%20federale%20sulla%20sicurezza%20delle%20informazioni%20%28LSIn%29.md) | Legge federale del 18 dicembre 2020 sulla sicurezza delle informazioni (LSIn) | LSIn | 2022-05-01 | 2024-01-01 ([RU 2021 758](https://fedlex.data.admin.ch/eli/oc/2021/758)) |
 | [128.1](128.1%20Ordinanza%20dell%E2%80%998%20novembre%202023%20sulla%20sicurezza%20delle%20informazioni%20in%20seno%20all%E2%80%99Amministrazione%E2%80%A6.md) | Ordinanza dell’8 novembre 2023 sulla sicurezza delle informazioni in seno all’Amministrazione federale e all’esercito (Ordinanza sulla sicurezza delle informazioni, OSIn) | OSIn | 2024-01-01 | 2024-01-01 ([RU 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
 | [128.31](128.31%20Ordinanza%20dell%E2%80%998%20novembre%202023%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP%29.md) | Ordinanza dell’8 novembre 2023 sui controlli di sicurezza relativi alle persone (OCSP) | OCSP | 2024-01-01 | 2024-01-01 ([RU 2023 736](https://fedlex.data.admin.ch/eli/oc/2023/736)) |
+| [128.41](128.41%20Ordinanza%20dell%E2%80%998%20novembre%202023%20sulla%20procedura%20di%20sicurezza%20relativa%20alle%20aziende%20%28OPSAz%29.md) | Ordinanza dell’8 novembre 2023 sulla procedura di sicurezza relativa alle aziende (OPSAz) | OPSAz | 2024-01-01 | 2024-01-01 ([RU 2023 737](https://fedlex.data.admin.ch/eli/oc/2023/737)) |
