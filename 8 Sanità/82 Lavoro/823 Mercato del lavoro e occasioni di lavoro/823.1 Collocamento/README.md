@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -10,6 +10,5 @@
 |---|---|---|---|---|
 | [823.11](823.11%20Legge%20federale%20sul%20collocamento%20e%20il%20personale%20a%20prestito%20%28Legge%20sul%20collocamento%2C%20LC%29.md) | Legge federale del 6 ottobre 1989 sul collocamento e il personale a prestito (Legge sul collocamento, LC) | LC | 1991-07-01 | 2024-01-01 ([RU 2020 811](https://fedlex.data.admin.ch/eli/oc/2020/149)) |
 | [823.111](823.111%20Ordinanza%20sul%20collocamento%20e%20il%20personale%20a%20prestito%20%28Ordinanza%20sul%20collocamento%2C%20OC%29.md) | Ordinanza del 16 gennaio 1991 sul collocamento e il personale a prestito (Ordinanza sul collocamento, OC) | OC | 1991-07-01 | 2023-09-01 ([RU 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
-| [823.111.3](823.111.3%20Ordinanza%20del%20DEFR%20concernente%20l%E2%80%99assoggettamento%20di%20generi%20di%20professioni%20all%E2%80%99obbligo%20di%20annunciare%E2%80%A6%20%282022%29.md) | Ordinanza del DEFR del 30 novembre 2022 concernente l’assoggettamento di generi di professioni all’obbligo di annunciare i posti vacanti nel 2023 |  | 2023-01-01 | - |
 | [823.111.3](823.111.3%20Ordinanza%20del%20DEFR%20concernente%20l%E2%80%99assoggettamento%20di%20generi%20di%20professioni%20all%E2%80%99obbligo%20di%20annunciare%E2%80%A6.md) | Ordinanza del DEFR del 24 novembre 2023 concernente l’assoggettamento di generi di professioni all’obbligo di annunciare i posti vacanti nel 2024 |  | 2024-01-01 | 2024-01-01 ([RU 2023 714](https://fedlex.data.admin.ch/eli/oc/2023/714)) |
 | [823.113](823.113%20Ordinanza%20concernente%20gli%20emolumenti%2C%20le%20provvigioni%E2%80%A6%20%28Ordinanza%20sugli%20emolumenti%20LC%2C%20OEm-LC%29.md) | Ordinanza del 16 gennaio 1991 concernente gli emolumenti, le provvigioni e le cauzioni nell'ambito della legge sul collocamento (Ordinanza sugli emolumenti LC, OEm-LC) | OEm-LC | 1991-07-01 | 2014-01-01 ([RU 2013 5325](https://fedlex.data.admin.ch/eli/oc/2013/848)) |
