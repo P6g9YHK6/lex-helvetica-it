@@ -3,8 +3,8 @@ sr: "361"
 title: "Legge federale del 13 giugno 2008 sui sistemi d'informazione di polizia della Confederazione (LSIP)"
 short: "LSIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20230901/it"
-version_date: "2023-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20240101/it"
+version_date: "2024-01-01"
 type: "Legge federale"
 adopted: "2008-06-13"
 in_force_since: "2008-12-05"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (LSIP)
 
-del 13 giugno 2008 (Stato 1° settembre 2023)
+del 13 giugno 2008 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -100,7 +100,7 @@ Il perseguimento e il giudizio delle infrazioni di cui all’articolo 5*a* spett
 
 <sup>3</sup> La Segreteria di Stato della migrazione (SEM)[^art_7-4] fornisce le informazioni concernenti i dati trattati nel sistema d’informazione di cui all’articolo 16 relativi ai divieti d’entrata di sua competenza in virtù dell’articolo 67 capoversi 1 e 2 della legge federale del 16 dicembre 2005[^art_7-5] sugli stranieri e la loro integrazione (LStrI)[^art_7-6].[^art_7-7]
 
-- <sup>4</sup> Il Ministero pubblico della Confederazione fornisce le informazioni concernenti i dati trattati nel sistema d’informazione di cui all’articolo 10. Le restrizioni sono rette dall’articolo 108 del Codice di procedura penale del 5 ottobre 2007[^art_7-8] (CPP).[^art_7-9]
+<sup>4</sup> Il Ministero pubblico della Confederazione fornisce le informazioni concernenti i dati trattati nel sistema d’informazione di cui all’articolo 10. Le restrizioni sono rette dall’articolo 108 del Codice di procedura penale del 5 ottobre 2007[^art_7-8] (CPP).[^art_7-9]
 
 [^art_7-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 [^art_7-2]: Nuovo testo giusta l’all. 1 n. II 30 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
@@ -365,18 +365,18 @@ Il perseguimento e il giudizio delle infrazioni di cui all’articolo 5*a* spett
 - c. le rappresentanze svizzere all’estero e la sezione Protezione consolare del Dipartimento federale degli affari esteri (DFAE);
 - d. la Segreteria generale di Interpol e gli Uffici centrali nazionali di Interpol di altri Stati, per quanto concerne la ricerca di veicoli e di oggetti, esclusi i dati relativi alle persone;
 - e. gli uffici della circolazione stradale e della navigazione, per quanto concerne i veicoli, i natanti nonché i relativi documenti e le targhe di immatricolazione;
-- f. l’autorità incaricata di effettuare i controlli di sicurezza relativi alle persone conformemente all’articolo 21 capoverso 1 LMSI;
+- f.[^art_15-13] ...
 - g. la Segreteria di Stato dell’economia e le autorità cantonali e comunali competenti in materia di migrazione e di mercato del lavoro, per verificare se uno straniero è iscritto nel sistema informatizzato;
-- h. le autorità di rilascio di cui all’articolo 4 della legge del 22 giugno 2001[^art_15-13] sui documenti d’identità, per accertare se esistono eventuali motivi per rifiutare il rilascio di documenti d’identità;
-- i. il SIC, per la ricerca del luogo di dimora di persone e per la ricerca di veicoli secondo la legge federale del 25 settembre 2015[^art_15-14] sulle attività informative (LAIn);
+- h. le autorità di rilascio di cui all’articolo 4 della legge del 22 giugno 2001[^art_15-14] sui documenti d’identità, per accertare se esistono eventuali motivi per rifiutare il rilascio di documenti d’identità;
+- i. il SIC, per la ricerca del luogo di dimora di persone e per la ricerca di veicoli secondo la legge federale del 25 settembre 2015[^art_15-15] sulle attività informative (LAIn);
 - j. l’Ufficio federale dell’aviazione civile, per quanto concerne gli aeromobili, inclusi i relativi documenti, motori e altre parti identificabili;
-- k.[^art_15-15] fedpol, per trattare domande di autorizzazione, per verificare autorizzazioni e per trattare segnalazioni di eventi sospetti secondo la LPre[^art_15-16];
+- k.[^art_15-16] fedpol, per trattare domande di autorizzazione, per verificare autorizzazioni e per trattare segnalazioni di eventi sospetti secondo la LPre[^art_15-17];
   la SEM nonché le autorità cantonali e comunali di migrazione:
   - 1. per la verifica delle condizioni per l’entrata e il soggiorno in Svizzera,
-  - 2. per le procedure concernenti l’acquisizione o la perdita della cittadinanza nel quadro della legge del 20 giugno 2014[^art_15-18] sulla cittadinanza (LCit);
-- k<sup>bis</sup>.[^art_15-17]
-- l.[^art_15-19] la polizia dei trasporti;
-- m.[^art_15-20] le altre autorità giudiziarie e amministrative designate dal Consiglio federale mediante ordinanza.
+  - 2. per le procedure concernenti l’acquisizione o la perdita della cittadinanza nel quadro della legge del 20 giugno 2014[^art_15-19] sulla cittadinanza (LCit);
+- k<sup>bis</sup>.[^art_15-18]
+- l.[^art_15-20] la polizia dei trasporti;
+- m.[^art_15-21] le altre autorità giudiziarie e amministrative designate dal Consiglio federale mediante ordinanza.
 
 <sup>5</sup> Il sistema di ricerca informatizzato di persone e oggetti può essere collegato con altri sistemi d’informazione per consentire agli utenti menzionati nel capoverso 4 di consultare gli altri sistemi d’informazione con un’unica interrogazione, sempre che essi dispongano dei necessari diritti d’accesso.
 
@@ -392,14 +392,15 @@ Il perseguimento e il giudizio delle infrazioni di cui all’articolo 5*a* spett
 [^art_15-10]: [RS **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
 [^art_15-11]: Introdotta dall’all. n. 3 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 ([RU **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352); [FF **2020** 151](https://fedlex.data.admin.ch/eli/fga/2020/14)).
 [^art_15-12]: Originaria lett. l.
-[^art_15-13]: [RS **143.1**](https://fedlex.data.admin.ch/eli/cc/2002/441)
-[^art_15-14]: [RS **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
-[^art_15-15]: Introdotta dall’all. n. 3 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 ([RU **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352); [FF **2020** 151](https://fedlex.data.admin.ch/eli/fga/2020/14)).
-[^art_15-16]: [RS **941.42**](https://fedlex.data.admin.ch/eli/cc/2022/352)
-[^art_15-17]: Originaria lett. k.
-[^art_15-18]: [RS **141.0**](https://fedlex.data.admin.ch/eli/cc/2016/404)
-[^art_15-19]: Originaria lett. k. Introdotta dal n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 ([RU **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [FF **2019** 3935](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
-[^art_15-20]: Originaria lett. l
+[^art_15-13]: Abrogata dall’all. 2 n. 6 della L del 18 dic. 2020 sulla sicurezza delle informazioni, con effetto dal 1° gen. 2024 ([RU **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); [FF **2017** 2563](https://fedlex.data.admin.ch/eli/fga/2017/647)).
+[^art_15-14]: [RS **143.1**](https://fedlex.data.admin.ch/eli/cc/2002/441)
+[^art_15-15]: [RS **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
+[^art_15-16]: Introdotta dall’all. n. 3 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 ([RU **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352); [FF **2020** 151](https://fedlex.data.admin.ch/eli/fga/2020/14)).
+[^art_15-17]: [RS **941.42**](https://fedlex.data.admin.ch/eli/cc/2022/352)
+[^art_15-18]: Originaria lett. k.
+[^art_15-19]: [RS **141.0**](https://fedlex.data.admin.ch/eli/cc/2016/404)
+[^art_15-20]: Originaria lett. k. Introdotta dal n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 ([RU **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [FF **2019** 3935](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
+[^art_15-21]: Originaria lett. l
 
 ### Art. 16[^art_16-1] Parte nazionale del Sistema d’informazione Schengen <a id="art-16"></a>
 
@@ -519,7 +520,7 @@ Il perseguimento e il giudizio delle infrazioni di cui all’articolo 5*a* spett
 - d. l’indicazione dell’autorità alla quale richiedere ulteriori informazioni in applicazione dei principi sull’assistenza giudiziaria e amministrativa;
 - e. la designazione del sistema d’informazione o del tipo di sistema da cui provengono i dati.
 
-<sup>4</sup> Hanno accesso a questi dati mediante procedura di richiamo informatizzata:
+<sup>4</sup> Hanno accesso a questi dati mediante procedura di richiamo:[^art_17-1]
 
 - a. la PGF;
 - b. il Ministero pubblico della Confederazione e le autorità cantonali di perseguimento penale;
@@ -528,13 +529,13 @@ Il perseguimento e il giudizio delle infrazioni di cui all’articolo 5*a* spett
 - e. l’Ufficio di comunicazione in materia di riciclaggio di denaro;
 - f. le autorità cantonali di polizia;
 - g. il servizio incaricato della gestione del sistema di ricerca informatizzato di polizia;
-- h. l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^art_17-1] sull’assistenza internazionale in materia penale;
+- h. l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^art_17-2] sull’assistenza internazionale in materia penale;
 - i. il Corpo delle guardie di confine e i servizi antifrode doganale;
 - j. la sicurezza militare;
 - k. le autorità della giustizia militare;
-- l. l’autorità incaricata di effettuare i controlli di sicurezza conformemente all’articolo 21 capoverso 1 LMSI[^art_17-2];
-- m.[^art_17-3] fedpol, per trattare domande di autorizzazione, per verificare autorizzazioni e per trattare segnalazioni di eventi sospetti secondo la LPre[^art_17-4];
-- n.[^art_17-5] la SEM per l’adempimento dei compiti conferitile dagli articoli 5 capoverso 1 lettera c, 98*c* e 99 LStrI[^art_17-6] nonché dagli articoli 5*a*, 26 capoverso 2 e 53 lettera b della legge del 26 giugno 1998[^art_17-7] sull’asilo.
+- l.[^art_17-3] i servizi specializzati competenti per l’esecuzione dei controlli di sicurezza rela-tivi alle persone secondo l’articolo 31 capoverso 2 della legge del 18 dicembre 2020 sulla sicurezza delle informazioni, ai fini della valutazione del rischio per la sicurezza nel quadro di un controllo di sicurezza relativo alle persone, di una verifica dell’affidabilità o di una valutazione del potenziale di violenza;
+- m.[^art_17-4] fedpol, per trattare domande di autorizzazione, per verificare autorizzazioni e per trattare segnalazioni di eventi sospetti secondo la LPre[^art_17-5];
+- n.[^art_17-6] la SEM per l’adempimento dei compiti conferitile dagli articoli 5 capoverso 1 lettera c, 98*c* e 99 LStrI[^art_17-7] nonché dagli articoli 5*a*, 26 capoverso 2 e 53 lettera b della legge del 26 giugno 1998[^art_17-8] sull’asilo.
 
 <sup>5</sup> Il Consiglio federale può limitare l’accesso al registro da parte degli utenti menzionati nel capoverso 4. La limitazione può concernere sia la quantità dei dati di cui al capoverso 3, sia i sistemi di cui al capoverso 1.
 
@@ -547,13 +548,14 @@ Il perseguimento e il giudizio delle infrazioni di cui all’articolo 5*a* spett
 - a. i criteri stabiliti dalla Confederazione per il genere di reati da inserire nel registro; e
 - b. gli standard tecnici stabiliti dalla Confederazione per facilitare lo scambio di dati.
 
-[^art_17-1]: [RS **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
-[^art_17-2]: [RS **120**](https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546)
-[^art_17-3]: Introdotta dall’all. n. 3 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 ([RU **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352); [FF **2020** 151](https://fedlex.data.admin.ch/eli/fga/2020/14)).
-[^art_17-4]: [RS **941.42**](https://fedlex.data.admin.ch/eli/cc/2022/352)
-[^art_17-5]: Originaria lett. m. Introdotta dal n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 ([RU **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [FF **2019** 3935](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
-[^art_17-6]: [RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
-[^art_17-7]: [RS **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
+[^art_17-1]: Nuovo testo giusta l’all. 1 n. 11 della LF del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 ([RU **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232), [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); [FF **2017** 2563](https://fedlex.data.admin.ch/eli/fga/2017/647)).
+[^art_17-2]: [RS **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
+[^art_17-3]: Nuovo testo giusta l’all. 1 n. 11 della L del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 ([RU **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); [FF **2017** 2563](https://fedlex.data.admin.ch/eli/fga/2017/647)).
+[^art_17-4]: Introdotta dall’all. n. 3 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 ([RU **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352); [FF **2020** 151](https://fedlex.data.admin.ch/eli/fga/2020/14)).
+[^art_17-5]: [RS **941.42**](https://fedlex.data.admin.ch/eli/cc/2022/352)
+[^art_17-6]: Originaria lett. m. Introdotta dal n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 ([RU **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [FF **2019** 3935](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
+[^art_17-7]: [RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
+[^art_17-8]: [RS **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
 
 ### Art. 17*a*[^art_17a-1] Registro dei dati sul terrorismo <a id="art-17a"></a>
 
