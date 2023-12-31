@@ -3,8 +3,8 @@ sr: "331"
 title: "Ordinanza del 19 ottobre 2022 sul casellario giudiziale informatizzato VOSTRA (Ordinanza sul casellario giudiziale, OCaGi)"
 short: "OCaGi"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/698"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/698/20230123/it"
-version_date: "2023-01-23"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/698/20240101/it"
+version_date: "2024-01-01"
 type: "Ordinanza del Consiglio federale"
 adopted: "2022-10-19"
 in_force_since: "2023-01-23"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Ordinanza sul casellario giudiziale, OCaGi)
 
-del 19 ottobre 2022 (Stato 23 gennaio 2023)
+del 19 ottobre 2022 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -158,14 +158,15 @@ Il diritto di modificare o eliminare i dati identificativi della persona è disc
 <sup>1</sup> Per garantire la sicurezza dei dati si applicano in particolare:
 
 - a. l’ordinanza del 31 agosto 2022[^art_11-1] sulla protezione dei dati (OPDa);
-- b. l’ordinanza del 27 maggio 2020[^art_11-2] sui ciber-rischi.
+- b.[^art_11-2] l’ordinanza dell’8 novembre 2023[^art_11-3] sulla sicurezza delle informazioni.
 
 <sup>2</sup> Le autorità collegate prendono, nel proprio settore, provvedimenti adeguati di ordine organizzativo e tecnico a garanzia della sicurezza dei dati. Segnatamente, le autorità cantonali collegate provvedono affinché nel loro settore di competenza siano attuati requisiti minimi per la sicurezza delle informazioni (protezione di base delle TIC) equivalenti a quelli dell’Amministrazione federale.
 
 <sup>3</sup> Il Servizio del casellario giudiziale provvede affinché i requisiti per la sicurezza dei dati siano rispettati.
 
 [^art_11-1]: [RS **235.11**](https://fedlex.data.admin.ch/eli/cc/2022/568). Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali ([RS **170.512**](https://fedlex.data.admin.ch/eli/cc/2004/745)), con effetto dal 1° set. 2023.
-[^art_11-2]: [RS **120.73**](https://fedlex.data.admin.ch/eli/cc/2020/416)
+[^art_11-2]: Nuovo testo giusta l’all. 2 n. II 15 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 ([RU **2023** 735](https://fedlex.data.admin.ch/eli/oc/2023/735)).
+[^art_11-3]: [RS **128.1**](https://fedlex.data.admin.ch/eli/cc/2023/735)
 
 ### Art. 12 Requisiti tecnici (art. 14 LCaGi) <a id="art-12"></a>
 
