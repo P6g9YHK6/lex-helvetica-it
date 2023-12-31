@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -23,3 +23,4 @@
 | [172.010.59](172.010.59%20Ordinanza%20sui%20sistemi%20di%20gestione%20delle%20identit%C3%A0%20e%20sui%20servizi%20di%20elenchi%20della%20Confederazione%20%28OIAM%29.md) | Ordinanza del 19 ottobre 2016 sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione (OIAM) | OIAM | 2017-01-01 | 2023-09-01 ([RU 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
 | [172.010.60](172.010.60%20Ordinanza%20concernente%20il%20trattamento%20dei%20dati%20nel%20sistema%20di%20gestione%20dei%20mandati%20del%20Servizio%E2%80%A6.md) | Ordinanza del 20 giugno 2018 concernente il trattamento dei dati nel sistema di gestione dei mandati del Servizio linguistico DFAE |  | 2018-08-01 | 2023-09-01 ([RU 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
 | [172.018](172.018%20Ordinanza%20sull%27attuazione%20di%20programmi%20e%20progetti%20ecologici%20d%27importanza%20globale%20nei%20Paesi%E2%80%A6.md) | Ordinanza del 14 agosto 1991 sull'attuazione di programmi e progetti ecologici d'importanza globale nei Paesi in sviluppo |  | 1991-08-15 | 2022-01-01 ([RU 2021 807](https://fedlex.data.admin.ch/eli/oc/2021/807)) |
+| [172.019](172.019%20Legge%20federale%20concernente%20l%E2%80%99impiego%20di%20mezzi%20elettronici%20per%20l%E2%80%99adempimento%20dei%20compiti%20delle%E2%80%A6%20%28LMeCA%29.md) | Legge federale del 17 marzo 2023 concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità (LMeCA) | LMeCA | 2024-01-01 | 2024-01-01 ([RU 2023 682](https://fedlex.data.admin.ch/eli/oc/2023/682)) |
