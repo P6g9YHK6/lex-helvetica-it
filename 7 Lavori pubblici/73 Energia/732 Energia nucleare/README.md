@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
@@ -17,7 +17,6 @@
 | [732.13](732.13%20Ordinanza%20concernente%20i%20recipienti%20e%20le%20tubazioni%2C%20negli%20impianti%20nucleari%2C%20classificati%20ai%20fini%E2%80%A6%20%28ORTN%29.md) | Ordinanza del 9 giugno 2006 concernente i recipienti e le tubazioni, negli impianti nucleari, classificati ai fini della sicurezza (ORTN) | ORTN | 2006-07-01 | 2009-01-01 ([RU 2008 5747](https://fedlex.data.admin.ch/eli/oc/2008/794)) |
 | [732.143.1](732.143.1%20Ordinanza%20sulle%20esigenze%20per%20il%20personale%20degli%20impianti%20nucleari%20%28OEPIN%29.md) | Ordinanza del 9 giugno 2006 sulle esigenze per il personale degli impianti nucleari (OEPIN) | OEPIN | 2006-07-01 | 2023-09-01 ([RU 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
 | [732.143.2](732.143.2%20Ordinanza%20concernente%20i%20corpi%20di%20guardia%20degli%20impianti%20nucleari%20%28OCGIN%29.md) | Ordinanza del 9 giugno 2006 concernente i corpi di guardia degli impianti nucleari (OCGIN) | OCGIN | 2006-07-01 | 2023-09-01 ([RU 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
-| [732.143.3](732.143.3%20Ordinanza%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20nell%27ambito%20degli%20impianti%20nucleari%20%28OCSPN%29.md) | Ordinanza del 9 giugno 2006 sui controlli di sicurezza relativi alle persone nell'ambito degli impianti nucleari (OCSPN) | OCSPN | 2006-07-01 | 2011-04-01 ([RU 2011 1031](https://fedlex.data.admin.ch/eli/oc/2011/155)) |
 | [732.16](732.16%20Ordinanza%20sulla%20Commissione%20federale%20per%20la%20sicurezza%20nucleare%20%28OCSN%29.md) | Ordinanza del 12 novembre 2008 sulla Commissione federale per la sicurezza nucleare (OCSN) | OCSN | 2009-01-01 | 2014-01-01 ([RU 2013 4511](https://fedlex.data.admin.ch/eli/oc/2013/795)) |
 | [732.17](732.17%20Ordinanza%20sul%20Fondo%20di%20disattivazione%20e%20sul%20Fondo%20di%20smaltimento%20per%20gli%20impianti%20nucleari%E2%80%A6.md) | Ordinanza del 7 dicembre 2007 sul Fondo di disattivazione e sul Fondo di smaltimento per gli impianti nucleari (Ordinanza sul Fondo di disattivazione e sul Fondo di smaltimento, OFDS) | OFDS | 2008-02-01 | 2022-01-01 ([RU 2021 821](https://fedlex.data.admin.ch/eli/oc/2021/821)) |
 | [732.179](732.179%20Regolamento%20del%20DATEC%20sull%27organizzazione%2C%20i%20principi%20e%20gli%20obiettivi%20degli%20investimenti%E2%80%A6.md) | Regolamento del DATEC del 27 gennaio 2016 sull'organizzazione, i principi e gli obiettivi degli investimenti patrimoniali, nonché le relative condizioni, del Fondo di disattivazione e del Fondo di smaltimento per gli impianti nucleari |  | 2016-02-15 | 2022-01-01 ([RU 2021 830](https://fedlex.data.admin.ch/eli/oc/2021/830)) |
