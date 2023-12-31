@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -14,7 +14,6 @@
 | [837.023.211](837.023.211%20Ordinanza%20del%20DEFR%20sull%27indennit%C3%A0%20per%20il%20rischio%20di%20responsabilit%C3%A0%20ai%20titolari%20delle%20casse%E2%80%A6.md) | Ordinanza del DEFR del 26 novembre 2010 sull'indennità per il rischio di responsabilità ai titolari delle casse di disoccupazione |  | 2011-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [837.023.212](837.023.212%20Ordinanza%20del%20DEFR%20sull%27indennit%C3%A0%20per%20il%20rischio%20di%20responsabilit%C3%A0%20ai%20Cantoni.md) | Ordinanza del DEFR del 24 novembre 2010 sull'indennità per il rischio di responsabilità ai Cantoni |  | 2011-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [837.023.3](837.023.3%20Ordinanza%20concernente%20l%27indennizzo%20dei%20Cantoni%20per%20l%27esecuzione%20della%20legge%20sull%27assicurazione%E2%80%A6.md) | Ordinanza del 29 giugno 2001 concernente l'indennizzo dei Cantoni per l'esecuzione della legge sull'assicurazione contro la disoccupazione (Ordinanza sull'indennizzo delle spese d'esecuzione della LADI) |  | 2002-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
-| [837.033](837.033%20Ordinanza%20sulle%20misure%20nel%20settore%20dell%27assicurazione%20contro%20la%20disoccupazione%20riguardo%20al%E2%80%A6.md) | Ordinanza del 20 marzo 2020 sulle misure nel settore dell'assicurazione contro la disoccupazione riguardo al coronavirus (COVID-19) (Ordinanza COVID-19 assicurazione contro la disoccupazione) |  | 2020-03-17 | 2022-07-01 ([RU 2022 39](https://fedlex.data.admin.ch/eli/oc/2022/39)) |
 | [837.056.2](837.056.2%20Ordinanza%20del%20DEFR%20concernente%20le%20tariffe%20di%20rimborso%20delle%20spese%20causate%20dalla%20frequentazione%E2%80%A6.md) | Ordinanza del DEFR del 18 giugno 2003 concernente le tariffe di rimborso delle spese causate dalla frequentazione di corsi organizzati nell'ambito dell'assicurazione contro la disoccupazione |  | 2003-07-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [837.063.1](837.063.1%20Ordinanza%20sui%20sistemi%20d%E2%80%99informazione%20gestiti%20dall%E2%80%99ufficio%20di%20compensazione%20dell%E2%80%99assicurazione%20contro%E2%80%A6.md) | Ordinanza del 26 maggio 2021 sui sistemi d’informazione gestiti dall’ufficio di compensazione dell’assicurazione contro la disoccupazione (Ordinanza sui sistemi d’informazione AD, OSI-AC) | OSI-AC | 2021-07-01 | 2023-09-01 ([RU 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
 | [837.12](837.12%20Ordinanza%20concernente%20il%20rimborso%20delle%20spese%20amministrative%20delle%20casse%20di%20disoccupazione.md) | Ordinanza del 12 febbraio 1986 concernente il rimborso delle spese amministrative delle casse di disoccupazione |  | 1986-04-01 | 2008-01-01 ([RU 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
