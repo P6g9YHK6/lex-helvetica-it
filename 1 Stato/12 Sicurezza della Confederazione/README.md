@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [120](120%20Legge%20federale%20sulle%20misure%20per%20la%20salvaguardia%20della%20sicurezza%20interna%20%28LMSI%29.md) | Legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna (LMSI) | LMSI | 1998-07-01 | 2023-09-01 ([RU 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
+| [120](120%20Legge%20federale%20sulle%20misure%20per%20la%20salvaguardia%20della%20sicurezza%20interna%20%28LMSI%29.md) | Legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna (LMSI) | LMSI | 1998-07-01 | 2024-01-01 ([RU 2022 232](https://fedlex.data.admin.ch/eli/oc/2022/232)) |
 | [120.1](120.1%20Ordinanza%20concernente%20l%27estensione%20degli%20obblighi%20di%20informazione%20e%20del%20diritto%20di%20comunicazione%E2%80%A6.md) | Ordinanza del 7 novembre 2001 concernente l'estensione degli obblighi di informazione e del diritto di comunicazione di autorità, servizi e organizzazioni a tutela della sicurezza interna ed esterna |  | 2001-11-08 | 2010-01-01 ([RU 2009 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)) |
 | [120.2](120.2%20Ordinanza%20sulle%20misure%20per%20la%20salvaguardia%20della%20sicurezza%20interna%20%28OMSI%29.md) | Ordinanza del 27 giugno 2001 sulle misure per la salvaguardia della sicurezza interna (OMSI) | OMSI | 2001-08-01 | 2010-01-01 ([RU 2009 5093](https://fedlex.data.admin.ch/eli/oc/2009/593)) |
 | [120.4](120.4%20Ordinanza%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP%29.md) | Ordinanza del 4 marzo 2011 sui controlli di sicurezza relativi alle persone (OCSP) | OCSP | 2011-04-01 | 2023-09-01 ([RU 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
