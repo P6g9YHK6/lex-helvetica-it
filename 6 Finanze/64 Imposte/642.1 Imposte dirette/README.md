@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Atti
 
@@ -30,3 +30,4 @@
 | [642.141](642.141%20Ordinanza%20sull%27applicazione%20della%20legge%20federale%20sull%27armonizzazione%20delle%20imposte%20dirette%20nei%E2%80%A6.md) | Ordinanza del 9 marzo 2001 sull'applicazione della legge federale sull'armonizzazione delle imposte dirette nei rapporti intercantonali |  | 2001-01-01 | 2021-01-01 ([RU 2018 1827](https://fedlex.data.admin.ch/eli/oc/2018/273)) |
 | [642.142.1](642.142.1%20Ordinanza%20sull%27imposizione%20ad%20aliquota%20ridotta%20degli%20utili%E2%80%A6%20%28Ordinanza%20sul%20patent%20box%29.md) | Ordinanza del 13 novembre 2019 sull'imposizione ad aliquota ridotta degli utili da brevetti e diritti analoghi (Ordinanza sul <i>patent box</i>) |  | 2020-01-01 | 2020-01-01 ([RU 2019 3865](https://fedlex.data.admin.ch/eli/oc/2019/699)) |
 | [642.142.2](642.142.2%20Ordinanza%20concernente%20la%20deduzione%20fiscale%20sull%27autofinanziamento%20delle%20persone%20giuridiche.md) | Ordinanza del 13 novembre 2019 concernente la deduzione fiscale sull'autofinanziamento delle persone giuridiche |  | 2020-01-01 | 2020-01-01 ([RU 2019 3869](https://fedlex.data.admin.ch/eli/oc/2019/700)) |
+| [642.161](642.161%20Ordinanza%20concernente%20l%E2%80%99imposizione%20minima%20dei%20grandi%20gruppi%E2%80%A6%20%28Ordinanza%20sull%E2%80%99imposizione%20minima%2C%20OImM%29.md) | Ordinanza del 22 dicembre 2023 concernente l’imposizione minima dei grandi gruppi di imprese (Ordinanza sull’imposizione minima, OImM) | OImM | 2024-01-01 | 2024-01-01 ([RU 2023 841](https://fedlex.data.admin.ch/eli/oc/2023/841)) |
