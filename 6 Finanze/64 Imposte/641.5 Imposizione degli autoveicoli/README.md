@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [641.51](641.51%20Legge%20federale%20sull%27imposizione%20degli%20autoveicoli%20%28LIAut%29.md) | Legge federale del 21 giugno 1996 sull'imposizione degli autoveicoli (LIAut) | LIAut | 1997-01-01 | 2023-07-01 ([RU 2023 254](https://fedlex.data.admin.ch/eli/oc/2023/254)) |
-| [641.511](641.511%20Ordinanza%20sull%27imposizione%20degli%20autoveicoli%20%28OIAut%29.md) | Ordinanza del 20 novembre 1996 sull'imposizione degli autoveicoli (OIAut) | OIAut | 1997-01-01 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
+| [641.511](641.511%20Ordinanza%20sull%27imposizione%20degli%20autoveicoli%20%28OIAut%29.md) | Ordinanza del 20 novembre 1996 sull'imposizione degli autoveicoli (OIAut) | OIAut | 1997-01-01 | 2024-01-01 ([RU 2023 651](https://fedlex.data.admin.ch/eli/oc/2023/651)) |
