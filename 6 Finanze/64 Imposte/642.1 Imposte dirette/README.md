@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 24](https://img.shields.io/badge/Atti-24-A3261F)
+![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
 
 ## Atti
 
@@ -32,3 +32,4 @@
 | [642.142.2](642.142.2%20Ordinanza%20concernente%20la%20deduzione%20fiscale%20sull%27autofinanziamento%20delle%20persone%20giuridiche.md) | Ordinanza del 13 novembre 2019 concernente la deduzione fiscale sull'autofinanziamento delle persone giuridiche |  | 2020-01-01 | 2020-01-01 ([RU 2019 3869](https://fedlex.data.admin.ch/eli/oc/2019/700)) |
 | [642.15](642.15%20Legge%20federale%20sulle%20societ%C3%A0%20d%27investimento%20in%20capitale%20di%20rischio.md) | Legge federale dell' 8 ottobre 1999 sulle società d'investimento in capitale di rischio |  | 2000-05-01 | 2007-01-01 ([RU 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [642.151](642.151%20Ordinanza%20sulle%20societ%C3%A0%20d%27investimento%20in%20capitale%20di%20rischio%20%28OSCR%29.md) | Ordinanza del 5 aprile 2000 sulle società d'investimento in capitale di rischio (OSCR) | OSCR | 2000-05-01 | 2000-05-01 ([RU 2000 1023](https://fedlex.data.admin.ch/eli/oc/2000/158)) |
+| [642.161](642.161%20Ordinanza%20concernente%20l%E2%80%99imposizione%20minima%20dei%20grandi%20gruppi%E2%80%A6%20%28Ordinanza%20sull%E2%80%99imposizione%20minima%2C%20OImM%29.md) | Ordinanza del 22 dicembre 2023 concernente l’imposizione minima dei grandi gruppi di imprese (Ordinanza sull’imposizione minima, OImM) | OImM | 2024-01-01 | 2024-01-01 ([RU 2023 841](https://fedlex.data.admin.ch/eli/oc/2023/841)) |
