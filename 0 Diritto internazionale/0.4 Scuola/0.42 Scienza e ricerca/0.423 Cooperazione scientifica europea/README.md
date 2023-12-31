@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
+![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
 
 ## Atti
 
@@ -26,6 +26,7 @@
 | [0.423.137.1](0.423.137.1%20Dichiarazione%20della%20Svizzera%20dell%E2%80%9911%20aprile%202023%20sull%E2%80%99adesione%20a%20ICOS%20ERIC%20%282023%29.md) | Dichiarazione della Svizzera dell’11 aprile 2023 sull’adesione a ICOS ERIC |  | 2023-08-02 | 2023-08-02 ([RU 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.14](0.423.14%20Accordo%20con%20l%27Istituto%20Max%20von%20Laue-Paul%20Langevin%20%28ILL%29%20relativo%20alla%20partecipazione%E2%80%A6%20%282019%C2%962023%29.md) | Accordo del 15 luglio 2019 tra la Confederazione Svizzera e l'Istituto Max von Laue-Paul Langevin (ILL) relativo alla partecipazione scientifica della Svizzera (20192023) |  | 2019-01-01 | 2019-01-01 ([RU 2019 2581](https://fedlex.data.admin.ch/eli/oc/2019/480)) |
 | [0.423.14](0.423.14%20Accordo%20con%20l%27Istituto%20Max%20von%20Laue-Paul%20Langevin%20sulla%20partecipazione%20scientifica%E2%80%A6%20%28con%20all.%29%20%282014%29.md) | Accordo del 7 maggio 2014 tra il Consiglio federale svizzero e l'Istituto Max von Laue-Paul Langevin sulla partecipazione scientifica della Svizzera (20142018) (con all.) |  | 2014-01-01 | 2014-01-01 ([RU 2014 2155](https://fedlex.data.admin.ch/eli/oc/2014/362)) |
+| [0.423.14](0.423.14%20Accordo%20con%20l%E2%80%99Istituto%20Max%20von%20Laue-Paul%20Langevin%20%28ILL%29%20relativo%20alla%20partecipazione%20scientifica%E2%80%A6%20%282024%29.md) | Accordo del 6 giugno 2024 tra la Confederazione Svizzera e l’Istituto Max von Laue-Paul Langevin (ILL) relativo alla partecipazione scientifica della Svizzera dopo il 2024 |  | 2024-01-01 | 2024-01-01 ([RU 2024 510](https://fedlex.data.admin.ch/eli/oc/2024/510)) |
 | [0.423.31](0.423.31%20Accordo%20d%27esecuzione%20concernente%20un%20programma%20di%20sviluppo%20e%20messa%20a%20punto%20di%20sistemi%20solari%E2%80%A6%20%28con%20All.%29.md) | Accordo d'esecuzione del 20 dicembre 1976 concernente un programma di sviluppo e messa a punto di sistemi solari di riscaldamento e climatizzazione (con All.) |  | 1980-02-22 | 1980-02-22 ([RU 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
 | [0.423.32](0.423.32%20Accordo%20d%27esecuzione%20concernente%20l%27impostazione%20di%20un%20progetto%20di%20piccole%20centrali%E2%80%A6%20%28con%20All.%29.md) | Accordo d'esecuzione del 6 ottobre 1977 concernente l'impostazione di un progetto di piccole centrali eliotermiche (con All.) |  | 1980-02-22 | 1980-02-22 ([RU 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
 | [0.423.51](0.423.51%20Accordo%20d%27esecuzione%20concernente%20un%20programma%20di%20ricerca%20e%20sviluppo%20di%20sistemi%20artificiali%E2%80%A6%20%28con%20All.%29.md) | Accordo d'esecuzione del 6 ottobre 1977 concernente un programma di ricerca e sviluppo di sistemi artificiali di sfruttamento dell'energia geotermica (con All.) |  | 1980-02-22 | 1980-02-22 ([RU 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
