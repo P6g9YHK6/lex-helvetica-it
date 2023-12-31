@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [370.100](370.100%20Legge%20sulla%20giustizia%20amministrativa%20%28LGA%29.md) | Legge sulla giustizia amministrativa | LGA | 2007-01-01 | 2019-01-01 ([GR 2018-023](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3496/pdf_file)) |
+| [370.100](370.100%20Legge%20sulla%20giustizia%20amministrativa%20%28LGA%29.md) | Legge sulla giustizia amministrativa | LGA | 2007-01-01 | 2024-01-01 ([GR 2023-035](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37223/pdf_file)) |
 | [370.110](370.110%20Ordinanza%20sulle%20tasse%20e%20sulle%20spese%20in%20contanti%20del%20Tribunale%20amministrativo%20%28OTDP%29.md) | Ordinanza sulle tasse e sulle spese in contanti del Tribunale amministrativo | OTDP | 2007-01-01 | 2007-01-01 ([GR 2006-046](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1321/pdf_file)) |
 | [370.120](370.120%20Ordinanza%20sulle%20spese%20nelle%20procedure%20amministrative%20%28OSPA%29.md) | Ordinanza sulle spese nelle procedure amministrative | OSPA | 2007-01-01 | 2010-01-01 |
 | [370.300](370.300%20Legge%20d%27applicazione%20relativa%20alla%20procedura%20di%20conciliazione%20e%20di%20arbitrato%20secondo%20il%20diritto%E2%80%A6%20%28LAPCA%29.md) | Legge d'applicazione relativa alla procedura di conciliazione e di arbitrato secondo il diritto federale in materia di assicurazioni sociali | LAPCA | 2007-01-01 | 2011-01-01 ([GR 2010-047](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2275/pdf_file)) |
