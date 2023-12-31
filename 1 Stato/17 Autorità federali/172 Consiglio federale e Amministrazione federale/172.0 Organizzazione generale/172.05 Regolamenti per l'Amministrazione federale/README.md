@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.056.1](172.056.1%20Legge%20federale%20sugli%20appalti%20pubblici%20%28LAPub%29.md) | Legge federale del 21 giugno 2019 sugli appalti pubblici (LAPub) | LAPub | 2021-01-01 | 2022-01-01 ([RU 2021 899](https://fedlex.data.admin.ch/eli/oc/2021/899)) |
+| [172.056.1](172.056.1%20Legge%20federale%20sugli%20appalti%20pubblici%20%28LAPub%29.md) | Legge federale del 21 giugno 2019 sugli appalti pubblici (LAPub) | LAPub | 2021-01-01 | 2024-01-01 ([RU 2023 786](https://fedlex.data.admin.ch/eli/oc/2023/786)) |
 | [172.056.11](172.056.11%20Ordinanza%20sugli%20appalti%20pubblici%20%28OAPub%29.md) | Ordinanza del 12 febbraio 2020 sugli appalti pubblici (OAPub) | OAPub | 2021-01-01 | 2023-09-01 ([RU 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
 | [172.056.12](172.056.12%20Ordinanza%20del%20DEFR%20sull%27adeguamento%20dei%20valori%20soglia%20degli%20acquisti%20pubblici%20per%20gli%20anni%202014%E2%80%A6%20%282013%29.md) | Ordinanza del DEFR del 2 dicembre 2013 sull'adeguamento dei valori soglia degli acquisti pubblici per gli anni 2014 e 2015 |  | 2014-01-01 | 2014-01-01 ([RU 2013 4395](https://fedlex.data.admin.ch/eli/oc/2013/779)) |
 | [172.056.12](172.056.12%20Ordinanza%20del%20DEFR%20sull%27adeguamento%20dei%20valori%20soglia%20degli%20acquisti%20pubblici%20per%20gli%20anni%202016%E2%80%A6%20%282015%29.md) | Ordinanza del DEFR del 23 novembre 2015 sull'adeguamento dei valori soglia degli acquisti pubblici per gli anni 2016 e 2017 |  | 2016-01-01 | 2016-01-01 ([RU 2015 4743](https://fedlex.data.admin.ch/eli/oc/2015/777)) |
