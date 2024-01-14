@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -12,4 +12,3 @@
 | [784.401](784.401%20Ordinanza%20sulla%20radiotelevisione%20%28ORTV%29.md) | Ordinanza del 9 marzo 2007 sulla radiotelevisione (ORTV) | ORTV | 2007-04-01 | 2024-01-01 ([RU 2023 533](https://fedlex.data.admin.ch/eli/oc/2023/533)) |
 | [784.401.11](784.401.11%20Ordinanza%20del%20DATEC%20sulla%20radiotelevisione.md) | Ordinanza del DATEC del 5 ottobre 2007 sulla radiotelevisione |  | 2007-11-01 | 2016-07-01 ([RU 2016 2169](https://fedlex.data.admin.ch/eli/oc/2016/347)) |
 | [784.409](784.409%20Regolamento%20dell%27autorit%C3%A0%20indipendente%20di%20ricorso%20in%20materia%20radiotelevisiva%20%28Regolamento%20AIRR%29.md) | Regolamento del 1° marzo 2007 dell'autorità indipendente di ricorso in materia radiotelevisiva (Regolamento AIRR) |  | 2007-04-01 | 2012-01-01 ([RU 2011 6249](https://fedlex.data.admin.ch/eli/oc/2011/875)) |
-| [784.41](784.41%20Legge%20federale%20concernente%20il%20rimborso%20forfettario%20dell%27imposta%20sul%20valore%20aggiunto%20sul%20canone%E2%80%A6.md) | Legge federale dal 25 settembre 2020 concernente il rimborso forfettario dell'imposta sul valore aggiunto sul canone di ricezione radiotelevisivo |  | 2021-01-15 | 2021-01-15 ([RU 2021 9](https://fedlex.data.admin.ch/eli/oc/2021/9)) |
