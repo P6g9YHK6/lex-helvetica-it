@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 100](https://img.shields.io/badge/Atti-100-A3261F)
+![Atti: 101](https://img.shields.io/badge/Atti-101-A3261F)
 
 ## Atti
 
@@ -106,5 +106,6 @@
 | [0.192.122.972.0](0.192.122.972.0%20Scambio%20di%20lettere%20tra%20il%20Dipartimento%20federale%20degli%20affari%20esteri%20e%20il%20Fondo%20internazionale%E2%80%A6%20%281979%29.md) | Scambio di lettere del 13/26 luglio 1979 tra il Dipartimento federale degli affari esteri e il Fondo internazionale di sviluppo agricolo su i privilegi e le immunità del Fondo in Svizzera |  | 1977-11-30 | 2012-05-01 ([RU 2012 2025](https://fedlex.data.admin.ch/eli/oc/2012/270)) |
 | [0.192.122.972.11](0.192.122.972.11%20Accordo%20con%20il%20Centro%20Sud%20inteso%20a%20determinare%20lo%20statuto%20giuridico%20del%20Centro%20in%20Svizzera%20%281997%29.md) | Accordo del 20 marzo 1997 fra il Consiglio federale svizzero e il Centro Sud inteso a determinare lo statuto giuridico del Centro in Svizzera |  | 1997-03-20 | 1997-03-20 ([RU 2001 2594](https://fedlex.data.admin.ch/eli/oc/2001/390)) |
 | [0.192.122.972.111](0.192.122.972.111%20Scambio%20di%20lettere%20con%20il%20Centro%20Sud%20concernente%20lo%20statuto%20dei%20funzionari%E2%80%A6%20%28AVS-AI-IPG%20e%20AD%29.md) | Scambio di lettere del 20 marzo 1997 tra il Consiglio federale svizzero e il Centro Sud concernente lo statuto dei funzionari internazionali di cittadinanza svizzera riguardo alle assicurazioni sociali svizzere (AVS/AI/IPG e AD) |  | 1997-03-20 | 1997-03-20 ([RU 2001 2606](https://fedlex.data.admin.ch/eli/oc/2001/391)) |
+| [0.192.122.973.1](0.192.122.973.1%20Accordo%20con%20il%20%C2%ABFund%20for%20the%20Afghan%20People%C2%BB%20concernente%20i%20privilegi%20e%20le%20immunit%C3%A0%20del%20%C2%ABFund%E2%80%A6%20%282024%29.md) | Accordo del 1° febbraio 2024 tra il Consiglio federale svizzero e il «Fund for the Afghan People» concernente i privilegi e le immunità del «Fund for the Afghan People» in Svizzera |  | 2024-02-01 | 2024-02-01 ([RU 2024 64](https://fedlex.data.admin.ch/eli/oc/2024/64)) |
 | [0.192.122.974](0.192.122.974%20Accordo%20sullo%20statuto%20giuridico%20in%20Svizzera%20della%20Banca%20europea%20d%27investimento%20%281972%29.md) | Accordo del 24 marzo 1972 sullo statuto giuridico in Svizzera della Banca europea d'investimento |  | 1971-08-01 | 1974-07-01 ([RU 1972 2600](https://fedlex.data.admin.ch/eli/oc/1972/2764_2820_2600)) |
 | [0.192.122.975](0.192.122.975%20Scambio%20di%20lettere%20tra%20il%20Dipartimento%20politico%20federale%20e%20la%20Banca%20asiatica%20per%20lo%20sviluppo%E2%80%A6%20%281971%29.md) | Scambio di lettere del 23 luglio/11 agosto 1971 tra il Dipartimento politico federale e la Banca asiatica per lo sviluppo, concernente l'ufficio della Banca di Zurigo e il personale che esso occupa |  | 1971-08-11 | 1971-08-11 ([RU 1971 1355](https://fedlex.data.admin.ch/eli/oc/1971/1360_1355_1355)) |
