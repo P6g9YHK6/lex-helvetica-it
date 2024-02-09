@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -21,4 +21,3 @@
 | [813.650](813.650%20Regolamento%20concernente%20l%E2%80%99esercizio%20della%20professione%20di%20estetista.md) | Regolamento concernente l’esercizio della professione di estetista |  | 1995-07-11 | 2018-11-16 |
 | [813.660](813.660%20Decreto%20esecutivo%20concernente%20le%20tariffe%20applicate%20dall%E2%80%99Ufficio%20del%20veterinario%20cantonale%20--%20813.720%20%282003%29.md) | Decreto esecutivo concernente le tariffe applicate dall’Ufficio del veterinario cantonale --> 813.720 |  | 2003-01-01 | 2015-10-16 |
 | [813.720](813.720%20Decreto%20esecutivo%20concernente%20le%20tariffe%20applicate%20dall%E2%80%99Ufficio%20del%20veterinario%20cantonale.md) | Decreto esecutivo concernente le tariffe applicate dall’Ufficio del veterinario cantonale |  | 2015-10-16 | 2015-10-16 |
-| [813.800](813.800%20Convenzione%20intercantonale%20concernente%20gli%20infermieri%20e%20le%20infermiere.md) | Convenzione intercantonale concernente gli infermieri e le infermiere |  | 1950-08-04 | 1950-08-04 |
