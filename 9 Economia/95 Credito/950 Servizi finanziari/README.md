@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [950.1](950.1%20Legge%20federale%20sui%20servizi%20finanziari%20%28Legge%20sui%20servizi%20finanziari%2C%20LSerFi%29.md) | Legge federale del 15 giugno 2018 sui servizi finanziari (Legge sui servizi finanziari, LSerFi) | LSerFi | 2020-01-01 | 2021-08-01 ([RU 2021 33](https://fedlex.data.admin.ch/eli/oc/2021/33)) |
+| [950.1](950.1%20Legge%20federale%20sui%20servizi%20finanziari%20%28Legge%20sui%20servizi%20finanziari%2C%20LSerFi%29.md) | Legge federale del 15 giugno 2018 sui servizi finanziari (Legge sui servizi finanziari, LSerFi) | LSerFi | 2020-01-01 | 2024-03-01 ([RU 2024 53](https://fedlex.data.admin.ch/eli/oc/2024/53)) |
 | [950.11](950.11%20Ordinanza%20sui%20servizi%20finanziari%20%28OSerFi%29.md) | Ordinanza del 6 novembre 2019 sui servizi finanziari (OSerFi) | OSerFi | 2020-01-01 | 2022-01-01 ([RU 2021 835](https://fedlex.data.admin.ch/eli/oc/2021/835)) |
