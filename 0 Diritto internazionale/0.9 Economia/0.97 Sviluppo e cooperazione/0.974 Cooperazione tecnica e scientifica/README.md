@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 63](https://img.shields.io/badge/Atti-63-A3261F)
+![Atti: 64](https://img.shields.io/badge/Atti-64-A3261F)
 
 ## Settori
 
@@ -75,4 +75,5 @@
 | [0.974.279.8](0.974.279.8%20Accordo%20quadro%20con%20il%20Governo%20della%20Repubblica%20dello%20Yemen%20concernente%20la%20cooperazione%20tecnica%E2%80%A6%20%282012%29.md) | Accordo quadro del 28 aprile 2012 tra il Consiglio federale svizzero e il Governo della Repubblica dello Yemen concernente la cooperazione tecnica e finanziaria |  | 2012-04-28 | 2012-04-28 ([RU 2012 3929](https://fedlex.data.admin.ch/eli/oc/2012/455)) |
 | [0.974.281.81](0.974.281.81%20Accordo%20di%20cooperazione%20tecnica%20con%20la%20Repubblica%20socialista%20federale%20di%20Jugoslavia%20%281966%29.md) | Accordo di cooperazione tecnica del 1<sup>o</sup> dicembre 1966 tra la Confederazione Svizzera e la Repubblica socialista federale di Jugoslavia |  | 1966-12-01 | 2003-08-15 ([RU 2004 2599](https://fedlex.data.admin.ch/eli/oc/2004/315)) |
 | [0.974.281.82](0.974.281.82%20Accordo%20con%20la%20Repubblica%20federale%20di%20Iugoslavia%20concernente%20la%20cooperazione%20tecnica%E2%80%A6%20%282003%29.md) | Accordo del 21 febbraio 2003 tra la Confederazione svizzera e la Repubblica federale di Iugoslavia concernente la cooperazione tecnica e finanziaria |  | 2003-08-15 | 2003-08-15 ([RU 2004 2599](https://fedlex.data.admin.ch/eli/oc/2004/315)) |
+| [0.974.282.31](0.974.282.31%20Accordo%20con%20la%20Repubblica%20dello%20Zambia%20concernente%20la%20cooperazione%20tecnica%2C%20culturale%E2%80%A6%20%282023%29.md) | Accordo del 12 dicembre 2023 tra la Confederazione Svizzera e la Repubblica dello Zambia concernente la cooperazione tecnica, culturale, finanziaria ed economica e l’assistenza umanitaria |  | 2024-03-01 | 2024-03-01 ([RU 2024 85](https://fedlex.data.admin.ch/eli/oc/2024/85)) |
 | [0.974.282.71](0.974.282.71%20Accordo%20con%20il%20Governo%20della%20Repubblica%20dello%20Zimbabwe%20concernente%20la%20cooperazione%E2%80%A6%20%282017%29.md) | Accordo del 9 febbraio 2017 tra il Consiglio federale svizzero e il Governo della Repubblica dello Zimbabwe concernente la cooperazione internazionale |  | 2017-02-09 | 2017-02-09 ([RU 2017 2157](https://fedlex.data.admin.ch/eli/oc/2017/194)) |
