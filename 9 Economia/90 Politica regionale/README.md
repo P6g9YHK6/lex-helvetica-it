@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [901.0](901.0%20Legge%20federale%20sulla%20politica%20regionale.md) | Legge federale del 6 ottobre 2006 sulla politica regionale |  | 2007-03-15 | 2013-01-01 ([RU 2012 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)) |
+| [901.0](901.0%20Legge%20federale%20sulla%20politica%20regionale.md) | Legge federale del 6 ottobre 2006 sulla politica regionale |  | 2007-03-15 | 2024-04-01 ([RU 2024 86](https://fedlex.data.admin.ch/eli/oc/2024/86)) |
 | [901.021](901.021%20Ordinanza%20sulla%20politica%20regionale%20%28OPR%29.md) | Ordinanza del 28 novembre 2007 sulla politica regionale (OPR) | OPR | 2008-01-01 | 2008-01-01 ([RU 2007 6863](https://fedlex.data.admin.ch/eli/oc/2007/885)) |
 | [901.022](901.022%20Ordinanza%20concernente%20la%20concessione%20di%20agevolazioni%20fiscali%20in%20applicazione%20della%20politica%E2%80%A6.md) | Ordinanza del 3 giugno 2016 concernente la concessione di agevolazioni fiscali in applicazione della politica regionale |  | 2016-07-01 | 2016-07-01 ([RU 2016 2173](https://fedlex.data.admin.ch/eli/oc/2016/348)) |
 | [901.022.1](901.022.1%20Ordinanza%20del%20DEFR%20sulla%20determinazione%20dei%20Comuni%20appartenenti%20alle%20zone%20di%20applicazione%20in%20materia%E2%80%A6.md) | Ordinanza del DEFR del 10 ottobre 2022 sulla determinazione dei Comuni appartenenti alle zone di applicazione in materia di agevolazioni fiscali |  | 2023-01-01 | 2023-01-01 ([RU 2022 592](https://fedlex.data.admin.ch/eli/oc/2022/592)) |
