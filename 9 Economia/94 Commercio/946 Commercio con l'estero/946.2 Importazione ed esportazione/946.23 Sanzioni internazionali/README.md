@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
+![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
 
 ## Atti
 
@@ -18,6 +18,7 @@
 | [946.231.123.6](946.231.123.6%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20Centrafricana.md) | Ordinanza del 14 marzo 2014 che istituisce provvedimenti nei confronti della Repubblica Centrafricana |  | 2014-03-15 | 2024-03-15 ([RU 2024 107](https://fedlex.data.admin.ch/eli/oc/2024/107)) |
 | [946.231.127.6](946.231.127.6%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20popolare%20democratica%20di%20Corea.md) | Ordinanza del 18 maggio 2016 che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea |  | 2016-05-18 | 2023-06-01 ([RU 2023 236](https://fedlex.data.admin.ch/eli/oc/2023/236)) |
 | [946.231.128.9](946.231.128.9%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20di%20talune%20persone%20originarie%20della%20Costa%E2%80%A6.md) | Ordinanza del 19 gennaio 2011 che istituisce provvedimenti nei confronti di talune persone originarie della Costa d'Avorio |  | 2011-01-19 | 2013-01-22 ([RU 2013 331](https://fedlex.data.admin.ch/eli/oc/2013/56)) |
+| [946.231.137.6](946.231.137.6%20Ordinanza%20che%20istituisce%20provvedimenti%20concernenti%20il%20Guatemala.md) | Ordinanza del 10 aprile 2024 che istituisce provvedimenti concernenti il Guatemala |  | 2024-04-10 | 2024-04-10 ([RU 2024 148](https://fedlex.data.admin.ch/eli/oc/2024/148)) |
 | [946.231.138.1](946.231.138.1%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Guinea.md) | Ordinanza del 24 febbraio 2010 che istituisce provvedimenti nei confronti della Guinea |  | 2010-02-25 | 2024-03-15 ([RU 2024 107](https://fedlex.data.admin.ch/eli/oc/2024/107)) |
 | [946.231.138.3](946.231.138.3%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Guinea-Bissau.md) | Ordinanza del 1° giugno 2012 che istituisce provvedimenti nei confronti della Guinea-Bissau |  | 2012-06-02 | 2024-03-15 ([RU 2024 107](https://fedlex.data.admin.ch/eli/oc/2024/107)) |
 | [946.231.139.4](946.231.139.4%20Ordinanza%20che%20istituisce%20provvedimenti%20concernenti%20Haiti.md) | Ordinanza del 16 dicembre 2022 che istituisce provvedimenti concernenti Haiti |  | 2022-12-16 | 2023-06-01 ([RU 2023 236](https://fedlex.data.admin.ch/eli/oc/2023/236)) |
