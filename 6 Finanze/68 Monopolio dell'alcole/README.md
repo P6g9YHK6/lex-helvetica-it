@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -12,5 +12,4 @@
 | [680.11](680.11%20Ordinanza%20sull%27alcol%20%28OAlc%29.md) | Ordinanza del 15 settembre 2017 sull'alcol (OAlc) | OAlc | 2018-01-01 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [680.114](680.114%20Ordinanza%20del%20DFF%20concernente%20gli%20ammanchi%20e%20le%20perdite%20di%20bevande%20distillate%20ammessi%20in%20franchigia%E2%80%A6.md) | Ordinanza del DFF del 15 settembre 2017 concernente gli ammanchi e le perdite di bevande distillate ammessi in franchigia d'imposta (Ordinanza concernente gli ammanchi di alcol) |  | 2018-01-01 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [681.41](681.41%20Ordinanza%20concernente%20la%20presa%20in%20consegna%20di%20bevande%20distillate%20da%20parte%20dell%E2%80%99Ufficio%20federale%E2%80%A6.md) | Ordinanza del 5 giugno 1989 concernente la presa in consegna di bevande distillate da parte dell’Ufficio federale della dogana e della sicurezza dei confini |  | 1989-07-01 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
-| [689.3](689.3%20Ordinanza%20concernente%20la%20ripartizione%20del%20capitale%20della%20Reg%C3%ACa%20federale%20degli%20alcool%20in%20favore%E2%80%A6.md) | Ordinanza del 28 settembre 2018 concernente la ripartizione del capitale della Regìa federale degli alcool in favore della Confederazione |  | 2018-11-01 | 2018-11-01 ([RU 2018 3503](https://fedlex.data.admin.ch/eli/oc/2018/569)) |
-| [689.7](689.7%20Ordinanza%20sulle%20finanze%20e%20la%20contabilit%C3%A0%20della%20Reg%C3%ACa%20federale%20degli%20alcool.md) | Ordinanza del 9 settembre 1998 sulle finanze e la contabilità della Regìa federale degli alcool |  | 1998-06-30 | 2018-01-01 ([RU 2017 5161](https://fedlex.data.admin.ch/eli/oc/2017/568)) |
+| [689.3](689.3%20Ordinanza%20concernente%20la%20ripartizione%20del%20capitale%20della%20Reg%C3%ACa%20federale%20degli%20alcool%20in%20favore%E2%80%A6.md) | Ordinanza del 27 marzo 2024 concernente la ripartizione del capitale della Regìa federale degli alcool in favore della Confederazione |  | 2024-05-01 | 2024-05-01 ([RU 2024 129](https://fedlex.data.admin.ch/eli/oc/2024/129)) |
