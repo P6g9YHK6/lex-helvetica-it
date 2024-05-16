@@ -11,7 +11,7 @@
 | [216.100](216.100%20Legge%20sul%20registro%20fondiario.md) | Legge sul registro fondiario |  | 2004-11-12 | 2014-03-01 |
 | [216.110](216.110%20Regolamento%20concernente%20la%20legge%20sul%20registro%20fondiario%20%28RLRF%29.md) | Regolamento concernente la legge sul registro fondiario | RLRF | 2006-01-01 | 2024-03-15 |
 | [216.120](216.120%20Regolamento%20per%20la%20tenuta%20dei%20catastrini%20censuari%20ufficiali%20dei%20comuni%20con%20il%20regime%20del%20registro%E2%80%A6.md) | Regolamento per la tenuta dei catastrini censuari ufficiali dei comuni con il regime del registro fondiario provvisorio |  | 2006-01-01 | 2006-01-01 |
-| [216.200](216.200%20Legge%20sulle%20tariffe%20per%20le%20operazioni%20nel%20Registro%20fondiario%20%28LTORF%29.md) | Legge sulle tariffe per le operazioni nel Registro fondiario | LTORF | 2007-01-01 | 2024-04-10 |
+| [216.200](216.200%20Legge%20sulle%20tariffe%20per%20le%20operazioni%20nel%20Registro%20fondiario%20%28LTORF%29.md) | Legge sulle tariffe per le operazioni nel Registro fondiario | LTORF | 2007-01-01 | 2024-05-17 |
 | [216.300](216.300%20Legge%20sulla%20misurazione%20ufficiale%20%28LMU%29.md) | Legge sulla misurazione ufficiale | LMU | 2006-01-10 | 2021-12-24 |
 | [216.310](216.310%20Regolamento%20sulla%20misurazione%20ufficiale%20%28RMU%29.md) | Regolamento sulla misurazione ufficiale | RMU | 1998-06-05 | 2019-04-19 |
 | [216.330](216.330%20Decreto%20esecutivo%20concernente%20la%20tariffa%20per%20la%20tenuta%20a%20giorno%20della%20misurazione%20ufficiale.md) | Decreto esecutivo concernente la tariffa per la tenuta a giorno della misurazione ufficiale |  | 2003-01-01 | 2023-01-01 |
