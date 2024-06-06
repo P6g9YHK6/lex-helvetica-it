@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -20,5 +20,6 @@
 | [813.640](813.640%20Regolamento%20concernente%20l%E2%80%99esercizio%20della%20podologia.md) | Regolamento concernente l’esercizio della podologia |  | 2003-11-25 | 2003-11-25 |
 | [813.650](813.650%20Regolamento%20concernente%20l%E2%80%99esercizio%20della%20professione%20di%20estetista.md) | Regolamento concernente l’esercizio della professione di estetista |  | 1995-07-11 | 2018-11-16 |
 | [813.660](813.660%20Decreto%20esecutivo%20concernente%20le%20tariffe%20applicate%20dall%E2%80%99Ufficio%20del%20veterinario%20cantonale%20--%20813.720%20%282003%29.md) | Decreto esecutivo concernente le tariffe applicate dall’Ufficio del veterinario cantonale --> 813.720 |  | 2003-01-01 | 2015-10-16 |
+| [813.660](813.660%20Regolamento%20di%20applicazione%20della%20legislazione%20federale%20sulla%20protezione%20dai%20pericoli%20delle%E2%80%A6%20%28RLRNIS%29.md) | Regolamento di applicazione della legislazione federale sulla protezione dai pericoli delle radiazioni non ionizzanti e degli stimoli sonori nell’ambito dell’utilizzo dei solarium e dei prodotti per scopi estetici | RLRNIS | 2024-06-07 | 2024-06-07 |
 | [813.720](813.720%20Decreto%20esecutivo%20concernente%20le%20tariffe%20applicate%20dall%E2%80%99Ufficio%20del%20veterinario%20cantonale.md) | Decreto esecutivo concernente le tariffe applicate dall’Ufficio del veterinario cantonale |  | 2015-10-16 | 2015-10-16 |
 | [813.755](813.755%20Statuti%20dell%E2%80%99Ordine%20dei%20veterinari%20del%20Cantone%20Ticino.md) | Statuti dell’Ordine dei veterinari del Cantone Ticino |  | 2024-05-11 | 2024-05-11 |
