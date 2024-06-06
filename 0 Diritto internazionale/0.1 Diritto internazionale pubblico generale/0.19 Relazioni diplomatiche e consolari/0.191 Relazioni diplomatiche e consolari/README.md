@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.191.01](0.191.01%20Convenzione%20di%20Vienna%20sulle%20relazioni%20diplomatiche%20%281961%29.md) | Convenzione di Vienna del 18 aprile 1961 sulle relazioni diplomatiche |  | 1964-04-24 | 2020-05-07 ([RU 1964 429](https://fedlex.data.admin.ch/eli/oc/1964/433_429_429)) |
+| [0.191.01](0.191.01%20Convenzione%20di%20Vienna%20sulle%20relazioni%20diplomatiche%20%281961%29.md) | Convenzione di Vienna del 18 aprile 1961 sulle relazioni diplomatiche |  | 1964-04-24 | 2024-06-07 ([RU 2024 261](https://fedlex.data.admin.ch/eli/oc/2024/261)) |
 | [0.191.011](0.191.011%20Protocollo%20di%20firma%20facoltativa%20alla%20Convenzione%20di%20Vienna%20sulle%20relazioni%20diplomatiche%E2%80%A6%20%281961%29.md) | Protocollo di firma facoltativa del 18 aprile 1961 alla Convenzione di Vienna sulle relazioni diplomatiche, concernente il regolamento obbligatorio delle controversie |  | 1964-04-24 | 2021-09-22 ([RU 2021 572](https://fedlex.data.admin.ch/eli/oc/2021/572)) |
 | [0.191.012](0.191.012%20Protocollo%20di%20firma%20facoltativa%20alla%20Convenzione%20di%20Vienna%20sulle%20relazioni%20diplomatiche%E2%80%A6%20%281961%29.md) | Protocollo di firma facoltativa del 18 aprile 1961 alla Convenzione di Vienna sulle relazioni diplomatiche concernenti l'acquisto della cittadinanza |  | 1992-07-12 | 2016-09-21 ([RU 1992 2056](https://fedlex.data.admin.ch/eli/oc/1992/2056_2056_2056)) |
 | [0.191.02](0.191.02%20Convenzione%20di%20Vienna%20sulle%20relazioni%20consolari%20%281963%29.md) | Convenzione di Vienna del 24 aprile 1963 sulle relazioni consolari |  | 1967-03-19 | 2022-02-08 ([RU 2022 88](https://fedlex.data.admin.ch/eli/oc/2022/88)) |
