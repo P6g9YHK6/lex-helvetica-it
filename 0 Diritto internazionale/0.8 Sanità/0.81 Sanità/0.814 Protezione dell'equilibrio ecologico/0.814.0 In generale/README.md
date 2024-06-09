@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
+![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [0.814.011](0.814.011%20Protocollo%20di%20Kyoto%20della%20Convenzione%20quadro%20delle%20Nazioni%20Unite%20sui%20cambiamenti%20climatici%20%28con%20all.%29.md) | Protocollo di Kyoto dell' 11 dicembre 1997 della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici (con all.) |  | 2005-02-16 | 2020-12-31 ([RU 2004 5203](https://fedlex.data.admin.ch/eli/oc/2004/801)) |
 | [0.814.011.268](0.814.011.268%20Accordo%20con%20l%27Unione%20europea%20sul%20collegamento%20dei%20rispettivi%20sistemi%20di%20scambio%20di%20quote%E2%80%A6%20%282017%29.md) | Accordo del 23 novembre 2017 tra la Confederazione Svizzera e l'Unione europea sul collegamento dei rispettivi sistemi di scambio di quote di emissioni di gas a effetto serra (con allegati) |  | 2017-11-23 | 2024-04-04 ([RU 2024 137](https://fedlex.data.admin.ch/eli/oc/2024/137)) |
 | [0.814.012](0.814.012%20Accordo%20di%20Parigi%20%28Accordo%20sul%20clima%29.md) | Accordo di Parigi del 12 dicembre 2015 (Accordo sul clima) |  | 2017-11-05 | 2022-09-16 ([RU 2022 520](https://fedlex.data.admin.ch/eli/oc/2022/520)) |
+| [0.814.012.124.5](0.814.012.124.5%20Accordo%20relativo%20all%E2%80%99attuazione%20dell%E2%80%99Accordo%20di%20Parigi%20sul%20clima%20con%20il%20Governo%20della%20Repubblica%E2%80%A6%20%282023%29.md) | Accordo del 9 dicembre 2023 relativo all’attuazione dell’Accordo di Parigi sul clima tra il Consiglio federale svizzero e il Governo della Repubblica del Cile |  | 2024-06-10 | 2024-06-10 ([RU 2024 203](https://fedlex.data.admin.ch/eli/oc/2024/203)) |
 | [0.814.012.131.9](0.814.012.131.9%20Accordo%20relativo%20all%E2%80%99attuazione%20dell%E2%80%99Accordo%20di%20Parigi%20sul%20clima%20con%20il%20Commonwealth%E2%80%A6%20%282021%29.md) | Accordo relativo all’attuazione del 11 novembre 2021 dell’Accordo di Parigi sul clima tra la Confederazione Svizzera e il Commonwealth della Dominica |  | 2022-01-10 | 2022-01-10 ([RU 2022 3](https://fedlex.data.admin.ch/eli/oc/2022/3)) |
 | [0.814.012.136.0](0.814.012.136.0%20Accordo%20relativo%20all%E2%80%99attuazione%20relativo%20all%E2%80%99attuazione%20dell%E2%80%99Accordo%20di%20Parigi%20con%20la%20Georgia%20%282021%29.md) | Accordo relativo all’attuazione del 18 ottobre 2021 relativo all’attuazione dell’Accordo di Parigi tra la Confederazione Svizzera e la Georgia |  | 2021-12-17 | 2022-08-16 ([RU 2022 449](https://fedlex.data.admin.ch/eli/oc/2022/449)) |
 | [0.814.012.136.3](0.814.012.136.3%20Accordo%20di%20cooperazione%20con%20la%20Repubblica%20del%20Ghana%20in%20vista%20dell%27attuazione%20dell%27Accordo%E2%80%A6%20%282020%29.md) | Accordo di cooperazione del 23 novembre 2020 tra la Confederazione Svizzera e la Repubblica del Ghana in vista dell'attuazione dell'Accordo di Parigi sul clima |  | 2021-01-22 | 2021-01-22 ([RU 2020 6589](https://fedlex.data.admin.ch/eli/oc/2020/1068)) |
