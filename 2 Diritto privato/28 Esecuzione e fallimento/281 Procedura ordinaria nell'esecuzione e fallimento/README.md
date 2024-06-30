@@ -14,7 +14,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [281.1](281.1%20Legge%20federale%20sulla%20esecuzione%20e%20sul%20fallimento%20%28LEF%29.md) | Legge federale dell'11 aprile 1889 sulla esecuzione e sul fallimento (LEF) | LEF | 1892-01-01 | 2023-01-01 ([RU 2020 4005](https://fedlex.data.admin.ch/eli/oc/2020/746)) |
+| [281.1](281.1%20Legge%20federale%20sulla%20esecuzione%20e%20sul%20fallimento%20%28LEF%29.md) | Legge federale dell'11 aprile 1889 sulla esecuzione e sul fallimento (LEF) | LEF | 1892-01-01 | 2024-07-01 ([RU 2023 678](https://fedlex.data.admin.ch/eli/oc/2023/678)) |
 | [281.11](281.11%20Ordinanza%20concernente%20l%27alta%20vigilanza%20sulla%20esecuzione%20e%20sul%20fallimento%20%28OAV-LEF%29.md) | Ordinanza del 22 novembre 2006 concernente l'alta vigilanza sulla esecuzione e sul fallimento (OAV-LEF) | OAV-LEF | 2007-01-01 | 2023-01-01 ([RU 2022 662](https://fedlex.data.admin.ch/eli/oc/2022/662)) |
 | [281.112.1](281.112.1%20Ordinanza%20del%20DFGP%20sulla%20comunicazione%20per%20via%20elettronica%20nel%20settore%20esecuzione.md) | Ordinanza del DFGP del 9 febbraio 2011 sulla comunicazione per via elettronica nel settore esecuzione |  | 2011-03-01 | 2022-10-01 ([RU 2022 473](https://fedlex.data.admin.ch/eli/oc/2022/473)) |
 | [281.31](281.31%20Regolamento%20sui%20formulari%20e%20registri%20da%20impiegare%20in%20tema%20d%27esecuzione%20e%20di%20fallimento%E2%80%A6%20%28Rform%29.md) | Regolamento del 5 giugno 1996 sui formulari e registri da impiegare in tema d'esecuzione e di fallimento e sulla contabilità (Rform) | Rform | 1997-01-01 | 2016-01-01 ([RU 2015 4007](https://fedlex.data.admin.ch/eli/oc/2015/671)) |
