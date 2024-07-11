@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
+![Atti: 32](https://img.shields.io/badge/Atti-32-A3261F)
 
 ## Atti
 
@@ -15,7 +15,6 @@
 | [916.401.348.2](916.401.348.2%20Ordinanza%20dell%27UFV%20concernente%20la%20vaccinazione%20contro%20la%20febbre%20catarrale%20ovina%20%28malattia%E2%80%A6%20%282008%29.md) | Ordinanza dell'UFV del 23 maggio 2008 concernente la vaccinazione contro la febbre catarrale ovina (malattia della lingua blu) nel 2008 |  | 2008-06-01 | 2008-06-01 ([RU 2008 2303](https://fedlex.data.admin.ch/eli/oc/2008/335)) |
 | [916.401.348.2](916.401.348.2%20Ordinanza%20dell%27UFV%20concernente%20la%20vaccinazione%20contro%20la%20febbre%20catarrale%20ovina%20%28malattia%E2%80%A6%20%282009%29.md) | Ordinanza dell'UFV del 14 gennaio 2009 concernente la vaccinazione contro la febbre catarrale ovina (malattia della lingua blu) nel 2009 |  | 2009-02-01 | 2009-02-01 ([RU 2009 3543](https://fedlex.data.admin.ch/eli/oc/2009/440)) |
 | [916.401.348.2](916.401.348.2%20Ordinanza%20dell%27UFV%20concernente%20la%20vaccinazione%20contro%20la%20febbre%20catarrale%20ovina%20%28malattia%E2%80%A6%20%282010%29.md) | Ordinanza dell'UFV del 13 gennaio 2010 concernente la vaccinazione contro la febbre catarrale ovina (malattia della lingua blu) nel 2010 |  | 2010-02-01 | 2010-02-01 ([RU 2010 397](https://fedlex.data.admin.ch/eli/oc/2010/46)) |
-| [916.401.348.2](916.401.348.2%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20la%20diffusione%20della%20febbre%20catarrale%E2%80%A6%20%282017%29.md) | Ordinanza dell'USAV del 10 novembre 2017 che istituisce provvedimenti per evitare la diffusione della febbre catarrale ovina |  | 2017-11-11 | 2017-11-11 ([RU 2017 5881](https://fedlex.data.admin.ch/eli/oc/2017/640)) |
 | [916.402](916.402%20Ordinanza%20concernente%20la%20formazione%2C%20il%20perfezionamento%20e%20l%27aggiornamento%20delle%20persone%20impiegate%E2%80%A6.md) | Ordinanza del 16 novembre 2011 concernente la formazione, il perfezionamento e l'aggiornamento delle persone impiegate nel settore veterinario pubblico |  | 2012-01-01 | 2024-02-01 ([RU 2024 8](https://fedlex.data.admin.ch/eli/oc/2024/8)) |
 | [916.403](916.403%20Ordinanza%20sul%20sostegno%20ai%20servizi%20di%20sanit%C3%A0%20animale%20%28OSSAn%29.md) | Ordinanza del 7 ottobre 2020 sul sostegno ai servizi di sanità animale | OSSAn | 2020-12-01 | 2020-12-01 ([RU 2020 4547](https://fedlex.data.admin.ch/eli/oc/2020/802)) |
 | [916.403.1](916.403.1%20Ordinanza%20che%20istituisce%20misure%20preventive%20destinate%20a%20impedire%20l%27introduzione%20della%20peste%20aviaria%E2%80%A6%20%282006-601%29.md) | Ordinanza del 29 settembre 2006 che istituisce misure preventive destinate a impedire l'introduzione della peste aviaria in Svizzera |  | 2006-10-15 | 2006-10-15 ([RU 2006 4101](https://fedlex.data.admin.ch/eli/oc/2006/601)) |
