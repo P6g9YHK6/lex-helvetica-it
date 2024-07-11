@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [916.40](916.40%20Legge%20sulle%20epizoozie%20%28LFE%29.md) | Legge del 1<sup>o</sup> luglio 1966 sulle epizoozie (LFE) | LFE | 1967-01-01 | 2023-09-01 ([RU 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
 | [916.401](916.401%20Ordinanza%20sulle%20epizoozie%20%28OFE%29.md) | Ordinanza del 27 giugno 1995 sulle epizoozie (OFE) | OFE | 1995-09-01 | 2024-07-05 ([RU 2024 340](https://fedlex.data.admin.ch/eli/oc/2024/340)) |
-| [916.401.348.2](916.401.348.2%20Ordinanza%20dell%27USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20la%20diffusione%20della%20febbre%20catarrale%E2%80%A6.md) | Ordinanza dell'USAV del 10 novembre 2017 che istituisce provvedimenti per evitare la diffusione della febbre catarrale ovina |  | 2017-11-11 | 2017-11-11 ([RU 2017 5881](https://fedlex.data.admin.ch/eli/oc/2017/640)) |
 | [916.402](916.402%20Ordinanza%20concernente%20la%20formazione%2C%20il%20perfezionamento%20e%20l%27aggiornamento%20delle%20persone%20impiegate%E2%80%A6.md) | Ordinanza del 16 novembre 2011 concernente la formazione, il perfezionamento e l'aggiornamento delle persone impiegate nel settore veterinario pubblico |  | 2012-01-01 | 2024-02-01 ([RU 2024 8](https://fedlex.data.admin.ch/eli/oc/2024/8)) |
 | [916.403](916.403%20Ordinanza%20sul%20sostegno%20ai%20servizi%20di%20sanit%C3%A0%20animale%20%28OSSAn%29.md) | Ordinanza del 7 ottobre 2020 sul sostegno ai servizi di sanità animale | OSSAn | 2020-12-01 | 2020-12-01 ([RU 2020 4547](https://fedlex.data.admin.ch/eli/oc/2020/802)) |
 | [916.404.1](916.404.1%20Ordinanza%20concernente%20Identitas%20AG%20e%20la%20banca%20dati%20sul%20traffico%20di%20animali%20%28OIBDTA%29.md) | Ordinanza del 3 novembre 2021 concernente Identitas AG e la banca dati sul traffico di animali (OIBDTA) | OIBDTA | 2022-01-01 | 2024-01-01 ([RU 2021 751](https://fedlex.data.admin.ch/eli/oc/2021/751)) |
