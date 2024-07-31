@@ -2,12 +2,11 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 2](https://img.shields.io/badge/Atti-2-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [413.11](413.11%20Ordinanza%20concernente%20il%20riconoscimento%20degli%20attestati%20liceali%E2%80%A6%20%28Ordinanza%20sulla%20maturit%C3%A0%2C%20ORM%29.md) | Ordinanza del 15 febbraio 1995 concernente il riconoscimento degli attestati liceali di maturità (Ordinanza sulla maturità, ORM) | ORM | 1995-08-01 | 2018-08-01 ([RU 2018 2669](https://fedlex.data.admin.ch/eli/oc/2018/387)) |
 | [413.12](413.12%20Ordinanza%20sull%27esame%20svizzero%20di%20maturit%C3%A0.md) | Ordinanza del 7 dicembre 1998 sull'esame svizzero di maturità |  | 2003-01-01 | 2013-01-01 ([RU 2011 6125](https://fedlex.data.admin.ch/eli/oc/2011/853)) |
 | [413.14](413.14%20Ordinanza%20concernente%20l%27esame%20complementare%20per%20l%27ammissione%20dei%20titolari%20di%20un%20attestato%E2%80%A6.md) | Ordinanza del 2 febbraio 2011 concernente l'esame complementare per l'ammissione dei titolari di un attestato di maturità professionale federale o di un attestato di maturità specializzata riconosciuto a livello nazionale alle università cantonali e ai politecnici federali |  | 2012-04-01 | 2017-01-01 ([RU 2016 4153](https://fedlex.data.admin.ch/eli/oc/2016/689)) |
