@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
+![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
 
 ## Atti
 
@@ -17,3 +17,4 @@
 | [641.811.911](641.811.911%20Ordinanza%20del%20DFF%20concernente%20il%20compenso%20alle%20autorit%C3%A0%20cantonali%20per%20l%27esecuzione%20della%20tassa%E2%80%A6.md) | Ordinanza del DFF del 5 maggio 2000 concernente il compenso alle autorità cantonali per l'esecuzione della tassa sul traffico pesante |  | 2001-01-01 | 2001-01-01 ([RU 2000 2535](https://fedlex.data.admin.ch/eli/oc/2000/403)) |
 | [641.811.912](641.811.912%20Ordinanza%20del%20DFF%20concernente%20il%20compenso%20all%E2%80%99Ufficio%20federale%20della%20dogana%20e%20della%20sicurezza%E2%80%A6%20%282000%29.md) | Ordinanza del DFF del 5 maggio 2000 concernente il compenso all’Ufficio federale della dogana e della sicurezza dei confini per l’esecuzione della legislazione sulla tassa sul traffico pesante |  | 2001-01-01 | - |
 | [641.811.912](641.811.912%20Ordinanza%20del%20DFF%20concernente%20il%20compenso%20all%E2%80%99Ufficio%20federale%20della%20dogana%20e%20della%20sicurezza%E2%80%A6.md) | Ordinanza del DFF del 12 marzo 2024 concernente il compenso all’Ufficio federale della dogana e della sicurezza dei confini per l’esecuzione della legislazione sulla tassa sul traffico pesante |  | 2024-01-01 | 2024-05-01 ([RU 2024 592](https://fedlex.data.admin.ch/eli/oc/2024/592)) |
+| [641.814.2](641.814.2%20Ordinanza%20del%20DFF%20concernente%20l%E2%80%99importo%20della%20controprestazione%20per%20i%20servizi%20prestati%20dai%20fornitori%E2%80%A6.md) | Ordinanza del DFF del 7 agosto 2024 concernente l’importo della controprestazione per i servizi prestati dai fornitori del SET e del NETS in relazione con la riscossione della tassa sul traffico pesante commisurata alle prestazioni |  | 2024-10-01 | 2024-10-01 ([RU 2024 455](https://fedlex.data.admin.ch/eli/oc/2024/455)) |
