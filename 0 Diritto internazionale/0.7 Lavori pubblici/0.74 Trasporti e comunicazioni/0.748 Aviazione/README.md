@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 196](https://img.shields.io/badge/Atti-196-A3261F)
+![Atti: 197](https://img.shields.io/badge/Atti-197-A3261F)
 
 ## Atti
 
@@ -66,7 +66,8 @@
 | [0.748.127.192.94](0.748.127.192.94%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Cuba%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 19 ottobre 2000 tra il Consiglio federale svizzero e il Governo della Repubblica di Cuba concernente il traffico aereo di linea (con all.) |  | 2005-11-14 | 2005-11-14 ([RU 2006 2139](https://fedlex.data.admin.ch/eli/oc/2006/346)) |
 | [0.748.127.193.14](0.748.127.193.14%20Accordo%20concernente%20i%20servizi%20aerei%20con%20la%20Danimarca%20%281950%29.md) | Accordo del 22 giugno 1950 concernente i servizi aerei tra la Svizzera e la Danimarca |  | 1951-05-11 | 1997-02-12 ([RU 1951 585](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.193.16](0.748.127.193.16%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Gibuti%20concernente%20il%20traffico%20aereo%20di%20linea%20%281999%29.md) | Accordo del 25 marzo 1999 tra il Consiglio federale svizzero e il Governo della Repubblica di Gibuti concernente il traffico aereo di linea (con allegato) |  | 2000-07-08 | 2000-07-08 ([RU 2002 2698](https://fedlex.data.admin.ch/eli/oc/2002/388)) |
-| [0.748.127.193.18](0.748.127.193.18%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Dominicana%20%28Trasporto%20aereo%29%20%28con%20all.%29.md) | Accordo del 7 dicembre 2000 tra il Consiglio federale svizzero e il Governo della Repubblica Dominicana (Trasporto aereo) (con all.) |  | 2006-01-24 | 2006-01-24 ([RU 2006 657](https://fedlex.data.admin.ch/eli/oc/2006/94)) |
+| [0.748.127.193.18](0.748.127.193.18%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Dominicana%20%28Trasporto%20aereo%29%20%28con%20all.%29%20%282000%29.md) | Accordo del 7 dicembre 2000 tra il Consiglio federale svizzero e il Governo della Repubblica Dominicana (Trasporto aereo) (con all.) |  | 2006-01-24 | - |
+| [0.748.127.193.18](0.748.127.193.18%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Dominicana%20concernente%20il%20traffico%20aereo%20di%20linea%20%282024%29.md) | Accordo del 21 ottobre 2024 tra il Consiglio federale svizzero e il Governo della Repubblica Dominicana concernente il traffico aereo di linea |  | 2024-10-21 | 2024-10-21 ([RU 2025 81](https://fedlex.data.admin.ch/eli/oc/2025/81)) |
 | [0.748.127.193.21](0.748.127.193.21%20Accordo%20con%20la%20Repubblica%20Araba%20d%27Egitto%20concernente%20il%20traffico%20aereo%20di%20linea%20%281995%29.md) | Accordo del 30 luglio 1995 tra la Confederazione Svizzera e la Repubblica Araba d'Egitto concernente il traffico aereo di linea (con allegato) |  | 1997-12-23 | 1997-12-23 ([RU 2001 2495](https://fedlex.data.admin.ch/eli/oc/2001/369)) |
 | [0.748.127.193.251](0.748.127.193.251%20Accordo%20con%20gli%20Emirati%20Arabi%20Uniti%20concernente%20il%20traffico%20aereo%20di%20linea%20fra%20i%20rispettivi%E2%80%A6%20%28con%20all.%29.md) | Accordo del 7 dicembre 2017 tra la Confederazione Svizzera e gli Emirati Arabi Uniti concernente il traffico aereo di linea fra i rispettivi territori e oltre (con all.) |  | 2017-12-07 | 2023-12-05 ([RU 2025 241](https://fedlex.data.admin.ch/eli/oc/2025/241)) |
 | [0.748.127.193.27](0.748.127.193.27%20Accordo%20con%20la%20Repubblica%20dell%27Ecuador%20concernente%20i%20trasporti%20aerei%20regolari%20%281974%29.md) | Accordo del 6 maggio 1974 tra la Confederazione Svizzera e la Repubblica dell'Ecuador concernente i trasporti aerei regolari |  | 1976-02-23 | 1976-02-23 ([RU 1976 757](https://fedlex.data.admin.ch/eli/oc/1976/757_757_757)) |
