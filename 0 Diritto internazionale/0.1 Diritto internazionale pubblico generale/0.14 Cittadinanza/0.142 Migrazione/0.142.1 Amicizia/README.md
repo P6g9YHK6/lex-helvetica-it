@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 247](https://img.shields.io/badge/Atti-247-A3261F)
+![Atti: 248](https://img.shields.io/badge/Atti-248-A3261F)
 
 ## Settori
 
@@ -112,6 +112,7 @@
 | [0.142.113.329](0.142.113.329%20Accordo%20con%20il%20Regno%20di%20Spagna%20sulla%20riammissione%20delle%20persone%20senza%20dimora%E2%80%A6%20%28con%20prot.%20e%20all.%29.md) | Accordo del 17 novembre 2003 tra la Confederazione svizzera e il Regno di Spagna sulla riammissione delle persone senza dimora autorizzata (con prot. e all.) |  | 2005-01-12 | 2005-01-12 ([RU 2005 737](https://fedlex.data.admin.ch/eli/oc/2005/91)) |
 | [0.142.113.342](0.142.113.342%20Accordo%20con%20il%20Governo%20della%20Repubblica%20d%27Estonia%20concernente%20la%20soppressione%20reciproca%E2%80%A6%20%281998%29.md) | Accordo del 29 gennaio 1998 tra il Consiglio federale svizzero e il Governo della Repubblica d'Estonia concernente la soppressione reciproca dell'obbligo del visto |  | 1998-02-28 | 1998-02-28 ([RU 2000 1921](https://fedlex.data.admin.ch/eli/oc/2000/295)) |
 | [0.142.113.349](0.142.113.349%20Accordo%20con%20il%20Governo%20della%20Repubblica%20d%27Estonia%20concernente%20la%20riammissione%20di%20persone%20senza%E2%80%A6%20%28Prot.%29.md) | Accordo del 29 gennaio 1998 tra il Consiglio federale svizzero e il Governo della Repubblica d'Estonia concernente la riammissione di persone senza dimora autorizzata (Accordo sulla riammissione) (Prot.) |  | 1998-03-01 | 1998-03-01 ([RU 2000 1924](https://fedlex.data.admin.ch/eli/oc/2000/296)) |
+| [0.142.113.367](0.142.113.367%20Accordo%20con%20il%20Governo%20degli%20Stati%20Uniti%20d%E2%80%99America%20sullo%20scambio%20di%20stagisti%20e%20giovani%E2%80%A6%20%282024%29.md) | Accordo dell'11 ottobre 2024 tra il Consiglio federale svizzero e il Governo degli Stati Uniti d’America sullo scambio di stagisti e giovani professionisti |  | 2024-11-30 | 2024-11-30 ([RU 2024 613](https://fedlex.data.admin.ch/eli/oc/2024/613)) |
 | [0.142.113.411](0.142.113.411%20Trattato%20d%27amicizia%20e%20di%20commercio%20con%20l%27Etiopia%20%28con%20Protocollo%20finale%29.md) | Trattato d'amicizia e di commercio del 24 maggio 1933 tra la Svizzera e l'Etiopia (con Protocollo finale) |  | 1934-09-21 | 1934-09-21 ([RU 50 704](https://fedlex.data.admin.ch/eli/oc/50/624_644_704)) |
 | [0.142.113.451](0.142.113.451%20Trattato%20con%20la%20Finlandia%20concernente%20il%20trattamento%20reciproco%20dei%20cittadini%E2%80%A6%20%28con%20Protocollo%20add.%29.md) | Trattato del 7 maggio 1935 fra la Svizzera e la Finlandia concernente il trattamento reciproco dei cittadini e delle società, cooperative e associazioni (con Protocollo add.) |  | 1936-01-28 | 1936-01-28 ([RU 52 54](https://fedlex.data.admin.ch/eli/oc/52/54_54_54)) |
 | [0.142.113.457](0.142.113.457%20Accordo%20con%20la%20Finlandia%20sullo%20scambio%20di%20stagisti%20%281951%29.md) | Accordo del 7 dicembre 1951 tra la Svizzera e la Finlandia sullo scambio di stagisti |  | 1951-12-07 | 1951-12-07 ([RU 1985 1239](https://fedlex.data.admin.ch/eli/oc/1985/1239_1239_1239)) |
