@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.654.1](0.654.1%20Accordo%20multilaterale%20tra%20autorit%C3%A0%20competenti%20concernente%20lo%20scambio%20di%20rendicontazioni%20Paese%E2%80%A6%20%282016%29.md) | Accordo multilaterale del 27 gennaio 2016 tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese |  | 2017-12-01 | 2024-09-01 ([RU 2024 502](https://fedlex.data.admin.ch/eli/oc/2024/502)) |
+| [0.654.1](0.654.1%20Accordo%20multilaterale%20tra%20autorit%C3%A0%20competenti%20concernente%20lo%20scambio%20di%20rendicontazioni%20Paese%E2%80%A6%20%282016%29.md) | Accordo multilaterale del 27 gennaio 2016 tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese |  | 2017-12-01 | 2024-12-01 ([RU 2024 738](https://fedlex.data.admin.ch/eli/oc/2024/738)) |
