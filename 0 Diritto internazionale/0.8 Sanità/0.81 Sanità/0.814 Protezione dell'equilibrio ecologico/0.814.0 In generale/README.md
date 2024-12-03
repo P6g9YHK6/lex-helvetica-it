@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 33](https://img.shields.io/badge/Atti-33-A3261F)
+![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
 
 ## Atti
 
@@ -10,7 +10,8 @@
 |---|---|---|---|---|
 | [0.814.01](0.814.01%20Convenzione%20quadro%20delle%20Nazioni%20Unite%20sui%20cambiamenti%20climatici%20%28con%20All.%29.md) | Convenzione quadro delle Nazioni Unite del 9 maggio 1992 sui cambiamenti climatici (con All.) |  | 1994-03-21 | 2020-05-01 ([RU 1994 1051](https://fedlex.data.admin.ch/eli/oc/1994/1051_1051_1051)) |
 | [0.814.011](0.814.011%20Protocollo%20di%20Kyoto%20della%20Convenzione%20quadro%20delle%20Nazioni%20Unite%20sui%20cambiamenti%20climatici%20%28con%20all.%29.md) | Protocollo di Kyoto dell' 11 dicembre 1997 della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici (con all.) |  | 2005-02-16 | 2020-12-31 ([RU 2004 5203](https://fedlex.data.admin.ch/eli/oc/2004/801)) |
-| [0.814.011.268](0.814.011.268%20Accordo%20con%20l%27Unione%20europea%20sul%20collegamento%20dei%20rispettivi%20sistemi%20di%20scambio%20di%20quote%E2%80%A6%20%282017%29.md) | Accordo del 23 novembre 2017 tra la Confederazione Svizzera e l'Unione europea sul collegamento dei rispettivi sistemi di scambio di quote di emissioni di gas a effetto serra (con allegati) |  | 2017-11-23 | 2024-04-04 ([RU 2024 137](https://fedlex.data.admin.ch/eli/oc/2024/137)) |
+| [0.814.011.268](0.814.011.268%20Accordo%20con%20l%27Unione%20europea%20sul%20collegamento%20dei%20rispettivi%20sistemi%20di%20scambio%20di%20quote%E2%80%A6%20%282017%29.md) | Accordo del 23 novembre 2017 tra la Confederazione Svizzera e l'Unione europea sul collegamento dei rispettivi sistemi di scambio di quote di emissioni di gas a effetto serra (con allegati) |  | 2017-11-23 | 2024-12-04 ([RU 2025 362](https://fedlex.data.admin.ch/eli/oc/2025/362)) |
+| [0.814.011.268.1](0.814.011.268.1%20Decisione%20n.%201-2024%20del%20comitato%20misto%20istituito%20dall%E2%80%99Accordo%20relativa%20alla%20modifica%E2%80%A6%20%282024%29.md) | Decisione n. 1/2024 del comitato misto istituito dall’Accordo del 4 dicembre 2024 relativa alla modifica dell’allegato II dell’Accordo, delle procedure operative comuni e delle norme tecniche di collegamento |  | 2024-12-04 | 2024-12-04 ([RU 2025 362](https://fedlex.data.admin.ch/eli/oc/2025/362)) |
 | [0.814.012](0.814.012%20Accordo%20di%20Parigi%20%28Accordo%20sul%20clima%29.md) | Accordo di Parigi del 12 dicembre 2015 (Accordo sul clima) |  | 2017-11-05 | 2024-07-23 ([RU 2024 391](https://fedlex.data.admin.ch/eli/oc/2024/391)) |
 | [0.814.012.124.5](0.814.012.124.5%20Accordo%20relativo%20all%E2%80%99attuazione%20dell%E2%80%99Accordo%20di%20Parigi%20sul%20clima%20con%20il%20Governo%20della%20Repubblica%E2%80%A6%20%282023%29.md) | Accordo del 9 dicembre 2023 relativo all’attuazione dell’Accordo di Parigi sul clima tra il Consiglio federale svizzero e il Governo della Repubblica del Cile |  | 2024-06-10 | 2024-06-10 ([RU 2024 203](https://fedlex.data.admin.ch/eli/oc/2024/203)) |
 | [0.814.012.131.9](0.814.012.131.9%20Accordo%20relativo%20all%E2%80%99attuazione%20dell%E2%80%99Accordo%20di%20Parigi%20sul%20clima%20con%20il%20Commonwealth%E2%80%A6%20%282021%29.md) | Accordo relativo all’attuazione del 11 novembre 2021 dell’Accordo di Parigi sul clima tra la Confederazione Svizzera e il Commonwealth della Dominica |  | 2022-01-10 | 2022-01-10 ([RU 2022 3](https://fedlex.data.admin.ch/eli/oc/2022/3)) |
