@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -21,6 +21,7 @@
 | [916.443.106](916.443.106%20Ordinanza%20del%20DFI%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%E2%80%A6%20%28OITE-PT-DFI%29.md) | Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI) | OITE-PT-DFI | 2016-01-01 | 2024-11-15 ([RU 2024 644](https://fedlex.data.admin.ch/eli/oc/2024/644)) |
 | [916.443.11](916.443.11%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20e%20prodotti%E2%80%A6%20%28OITE-UE%29.md) | Ordinanza del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Stati membri dell'UE, Islanda e Norvegia nonché Irlanda del Nord (OITE-UE) | OITE-UE | 2016-01-01 | 2024-07-01 ([RU 2024 269](https://fedlex.data.admin.ch/eli/oc/2024/269)) |
 | [916.443.111](916.443.111%20Ordinanza%20del%20DFI%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%E2%80%A6%20%28OITE-UE-DFI%29.md) | Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Stati membri dell'UE, Islanda e Norvegia nonché Irlanda del Nord (OITE-UE-DFI) | OITE-UE-DFI | 2016-01-01 | 2024-07-01 ([RU 2024 270](https://fedlex.data.admin.ch/eli/oc/2024/270)) |
-| [916.443.116](916.443.116%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20evitare%20l%E2%80%99ulteriore%20diffusione%20dell%E2%80%99influenza%E2%80%A6.md) | Ordinanza dell’USAV del 25 maggio 2023 che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria |  | 2023-05-27 | 2023-08-01 ([RU 2023 416](https://fedlex.data.admin.ch/eli/oc/2023/416)) |
+| [916.443.116](916.443.116%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20evitare%20l%CA%BCulteriore%20diffusione%20dell%E2%80%99influenza%E2%80%A6.md) | Ordinanza dell’USAV del 13 dicembre 2024 che istituisce misure destinate a evitare lʼulteriore diffusione dell’influenza aviaria |  | 2024-12-14 | 2024-12-14 ([RU 2024 774](https://fedlex.data.admin.ch/eli/oc/2024/774)) |
+| [916.443.116](916.443.116%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20evitare%20l%E2%80%99ulteriore%20diffusione%20dell%E2%80%99influenza%E2%80%A6%20%282023%29.md) | Ordinanza dell’USAV del 25 maggio 2023 che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria |  | 2023-05-27 | - |
 | [916.443.14](916.443.14%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20da%20compagnia%20%28OITEAc%29.md) | Ordinanza del 28 novembre 2014 concernente l'importazione, il transito e l'esportazione di animali da compagnia (OITEAc) | OITEAc | 2014-12-29 | 2024-09-16 ([RU 2024 271](https://fedlex.data.admin.ch/eli/oc/2024/271)) |
 | [916.472](916.472%20Ordinanza%20sulle%20tasse%20dell%27Ufficio%20federale%20della%20sicurezza%E2%80%A6%20%28Ordinanza%20sulle%20tasse%20dell%27USAV%29.md) | Ordinanza del 30 ottobre 1985 sulle tasse dell'Ufficio federale della sicurezza alimentare e di veterinaria (Ordinanza sulle tasse dell'USAV) |  | 1986-01-01 | 2024-07-01 ([RU 2024 267](https://fedlex.data.admin.ch/eli/oc/2024/267)) |
