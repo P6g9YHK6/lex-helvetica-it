@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [173.100](173.100%20Legge%20sull%E2%80%99ordinamento%20degli%20impiegati%20dello%20Stato%20e%20dei%20docenti%20%28LORD%29.md) | Legge sull’ordinamento degli impiegati dello Stato e dei docenti | LORD | 2006-02-01 | 2022-04-08 |
-| [173.110](173.110%20Regolamento%20dei%20dipendenti%20dello%20Stato%20%28RDSt%29.md) | Regolamento dei dipendenti dello Stato | RDSt | 2006-09-01 | 2024-06-01 |
+| [173.110](173.110%20Regolamento%20dei%20dipendenti%20dello%20Stato%20%28RDSt%29.md) | Regolamento dei dipendenti dello Stato | RDSt | 2006-09-01 | 2024-12-20 |
 | [173.120](173.120%20Regolamento%20sul%20rapporto%20d%E2%80%99impiego%20dei%20collaboratori%20personali%20dei%20Consiglieri%20di%20Stato.md) | Regolamento sul rapporto d’impiego dei collaboratori personali dei Consiglieri di Stato |  | 1999-12-10 | 2023-02-01 |
 | [173.130](173.130%20Regolamento%20concernente%20i%20gradi%20e%20le%20promozioni%20presso%20la%20Polizia%20cantonale.md) | Regolamento concernente i gradi e le promozioni presso la Polizia cantonale |  | 2018-01-01 | 2023-03-24 |
 | [173.140](173.140%20Regolamento%20concernente%20le%20promozioni%20del%20personale%20uniformato%20delle%20Strutture%20carcerarie%20cantonali.md) | Regolamento concernente le promozioni del personale uniformato delle Strutture carcerarie cantonali |  | 2018-01-01 | 2018-01-01 |
