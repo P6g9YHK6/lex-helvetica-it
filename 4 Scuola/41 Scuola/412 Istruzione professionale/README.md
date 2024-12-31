@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 260](https://img.shields.io/badge/Atti-260-A3261F)
+![Atti: 259](https://img.shields.io/badge/Atti-259-A3261F)
 
 ## Atti
 
@@ -35,7 +35,6 @@
 | [412.101.220.29](412.101.220.29%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Stampatrice%20di%20imballaggi-Stampatore%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI dell'11 settembre 2020 sulla formazione professionale di base Stampatrice di imballaggi / Stampatore di imballaggi con attestato federale di capacità (AFC) |  | 2021-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.30](412.101.220.30%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alla%20logistica%20CFP-Addetto%20alla%E2%80%A6.md) | Ordinanza della SEFRI del 15 settembre 2023 sulla formazione professionale di base Addetta alla logistica CFP / Addetto alla logistica CFP |  | 2024-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.31](412.101.220.31%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20delle%20professioni%20con%20AFC%20nel%20campo%E2%80%A6.md) | Ordinanza della SEFRI del 15 settembre 2023 sulla formazione professionale di base delle professioni con AFC nel campo professionale «Logistica» |  | 2024-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
-| [412.101.220.32](412.101.220.32%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Cuoca%20in%20dietetica-Cuoco%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 9 ottobre 2006 sulla formazione professionale di base Cuoca in dietetica/Cuoco in dietetica con attestato federale di capacità (AFC) |  | 2007-01-01 | 2022-01-01 ([RU 2021 362](https://fedlex.data.admin.ch/eli/oc/2021/362)) |
 | [412.101.220.33](412.101.220.33%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Meccanica%20d%27apparecchi%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 25 ottobre 2006 sulla formazione professionale di base Meccanica d'apparecchi a motore/Meccanico d'apparecchi a motore con attestato federale di capacità (AFC) |  | 2007-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.34](412.101.220.34%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Meccanica%20di%20macchine%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 25 ottobre 2006 sulla formazione professionale di base Meccanica di macchine agricole/Meccanico di macchine agricole con attestato federale di capacità (AFC) |  | 2007-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.35](412.101.220.35%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Meccanica%20di%20macchine%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 25 ottobre 2006 sulla formazione professionale di base Meccanica di macchine edili/Meccanico di macchine edili con attestato federale di capacità (AFC) |  | 2007-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
