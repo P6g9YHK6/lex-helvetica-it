@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [952.024.1](952.024.1%20Ordinanza%20dell%27Autorit%C3%A0%20federale%20di%20vigilanza%20sui%20mercati%E2%80%A6%20%28Ordinanza%20FINMA%20sui%20conti%2C%20OAPC-FINMA%29.md) | Ordinanza del 31 ottobre 2019 dell'Autorità federale di vigilanza sui mercati finanziari sull'allestimento e la presentazione dei conti (Ordinanza FINMA sui conti, OAPC-FINMA) | OAPC-FINMA | 2020-01-01 | 2020-01-01 ([RU 2019 4589](https://fedlex.data.admin.ch/eli/oc/2019/760)) |
 | [952.03](952.03%20Ordinanza%20sui%20fondi%20propri%20e%20sulla%20ripartizione%20dei%20rischi%20delle%E2%80%A6%20%28Ordinanza%20sui%20fondi%20propri%2C%20OFoP%29.md) | Ordinanza del 1° giugno 2012 sui fondi propri e sulla ripartizione dei rischi delle banche e delle società di intermediazione mobiliare (Ordinanza sui fondi propri, OFoP) | OFoP | 2013-01-01 | 2025-01-01 ([RU 2024 13](https://fedlex.data.admin.ch/eli/oc/2024/13)) |
 | [952.031.11](952.031.11%20Ordinanza%20della%20FINMA%20sul%20portafoglio%20di%20negoziazione%20e%20sul%20portafoglio%20della%20banca%20nonch%C3%A9%E2%80%A6%20%28OPFP-FINMA%29.md) | Ordinanza della FINMA sul portafoglio di negoziazione e sul portafoglio della banca nonché sui fondi propri computabili delle banche e delle società di intermediazione mobiliare (OPFP-FINMA) | OPFP-FINMA | 2025-01-01 | 2025-01-01 ([RU 2024 139](https://fedlex.data.admin.ch/eli/oc/2024/139)) |
+| [952.033.11](952.033.11%20Ordinanza%20della%20FINMA%20sul%20%C2%ABleverage%20ratio%C2%BB%20e%20i%20rischi%20operativi%20delle%20banche%20e%20delle%E2%80%A6%20%28OLRO-FINMA%29.md) | Ordinanza della FINMA del 6 marzo 2024 sul «leverage ratio» e i rischi operativi delle banche e delle società di intermediazione mobiliare (OLRO-FINMA) | OLRO-FINMA | 2025-01-01 | 2025-01-01 ([RU 2024 140](https://fedlex.data.admin.ch/eli/oc/2024/140)) |
 | [952.033.21](952.033.21%20Ordinanza%20della%20FINMA%20sui%20rischi%20di%20credito%20delle%20banche%20e%20delle%20societ%C3%A0%E2%80%A6%20%28OCre-FINMA%29.md) | Ordinanza della FINMA del 6 marzo 2024 sui rischi di credito delle banche e delle società di intermediazione mobiliare (OCre-FINMA) | OCre-FINMA | 2025-01-01 | 2025-01-01 ([RU 2024 141](https://fedlex.data.admin.ch/eli/oc/2024/141)) |
 | [952.033.41](952.033.41%20Ordinanza%20della%20FINMA%20sui%20rischi%20di%20mercato%20delle%20banche%20e%20delle%20societ%C3%A0%E2%80%A6%20%28OMer-FINMA%29.md) | Ordinanza della FINMA del 6 marzo 2024 sui rischi di mercato delle banche e delle società di intermediazione mobiliare (OMer-FINMA) | OMer-FINMA | 2025-01-01 | 2025-01-01 ([RU 2024 142](https://fedlex.data.admin.ch/eli/oc/2024/142)) |
 | [952.05](952.05%20Ordinanza%20dell%27Autorit%C3%A0%20federale%20di%20vigilanza%20sui%20mercati%20finanziari%20sull%27insolvenza%20di%20banche%E2%80%A6%20%282012%29.md) | Ordinanza dell'Autorità federale di vigilanza sui mercati finanziari del 30 agosto 2012 sull'insolvenza di banche e società di intermediazione mobiliare (Ordinanza FINMA sull'insolvenza bancaria, OIB-FINMA) | OIB-FINMA | 2012-11-01 | 2021-01-01 ([RU 2020 5327](https://fedlex.data.admin.ch/eli/oc/2020/922)) |
