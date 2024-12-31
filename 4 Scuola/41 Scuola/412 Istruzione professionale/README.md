@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 259](https://img.shields.io/badge/Atti-259-A3261F)
+![Atti: 258](https://img.shields.io/badge/Atti-258-A3261F)
 
 ## Atti
 
@@ -134,7 +134,6 @@
 | [412.101.221.31](412.101.221.31%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Cucitrice%20d%27interni-Cucitore%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 31 maggio 2010 sulla formazione professionale di base Cucitrice d'interni/Cucitore d'interni con certificato federale di formazione pratica (CFP) |  | 2011-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.32](412.101.221.32%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Decoratrice%20tessile-Decoratore%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 31 maggio 2010 sulla formazione professionale di base Decoratrice tessile/Decoratore tessile con attestato federale di capacità (AFC) |  | 2011-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.33](412.101.221.33%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alla%20lavorazione%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 23 agosto 2010 sulla formazione professionale di base Addetta alla lavorazione del legno/Addetto alla lavorazione del legno con certificato federale di formazione pratica (CFP) |  | 2011-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
-| [412.101.221.34](412.101.221.34%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Muratrice-Muratore%20con%20attestato%E2%80%A6%20%28AFC%29%20%282010%29.md) | Ordinanza della SEFRI del 14 settembre 2010 sulla formazione professionale di base Muratrice/Muratore con attestato federale di capacità (AFC) |  | 2011-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.221.35](412.101.221.35%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Spazzacamino%20con%20attestato%20federale%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 16 marzo 2022 sulla formazione professionale di base Spazzacamino con attestato federale di capacità (AFC) |  | 2023-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.221.36](412.101.221.36%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Droghiera-Droghiere%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 20 settembre 2010 sulla formazione professionale di base Droghiera/Droghiere con attestato federale di capacità (AFC) |  | 2011-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.221.37](412.101.221.37%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Aiuto%20muratrice-Aiuto%20muratore%20con%E2%80%A6%20%28CFP%29%20%282010%29.md) | Ordinanza della SEFRI del 14 settembre 2010 sulla formazione professionale di base Aiuto muratrice/Aiuto muratore con certificato federale di formazione pratica (CFP) |  | 2011-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
