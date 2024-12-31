@@ -10,5 +10,5 @@
 |---|---|---|---|---|
 | [721.100](721.100%20Legge%20sulla%20gestione%20delle%20acque%20%28LGA%29.md) | Legge sulla gestione delle acque | LGA | 2002-11-29 | 2011-01-01 |
 | [721.110](721.110%20Regolamento%20sulla%20gestione%20delle%20acque%20%28RGA%29.md) | Regolamento sulla gestione delle acque | RGA | 2003-05-02 | 2003-05-02 |
-| [721.150](721.150%20Decreto%20esecutivo%20concernente%20il%20canone%20d%E2%80%99acqua.md) | Decreto esecutivo concernente il canone d’acqua |  | 1997-06-01 | 2020-01-01 |
+| [721.150](721.150%20Decreto%20esecutivo%20concernente%20il%20canone%20d%E2%80%99acqua.md) | Decreto esecutivo concernente il canone d’acqua |  | 1997-06-01 | 2025-01-01 |
 | [721.200](721.200%20Decreto%20legislativo%20che%20designa%20l%E2%80%99autorit%C3%A0%20competente%20ad%20esercitare%20la%20sorveglianza%20sugli%20impianti%E2%80%A6.md) | Decreto legislativo che designa l’autorità competente ad esercitare la sorveglianza sugli impianti di accumulazione |  | 2005-06-10 | 2014-03-01 |

@@ -11,7 +11,7 @@
 | [705.100](705.100%20Legge%20edilizia%20cantonale.md) | Legge edilizia cantonale |  | 2005-02-01 | 2024-01-01 |
 | [705.110](705.110%20Regolamento%20di%20applicazione%20della%20legge%20edilizia%20%28RLE%29.md) | Regolamento di applicazione della legge edilizia | RLE | 2006-03-31 | 2024-03-22 |
 | [705.150](705.150%20Decreto%20esecutivo%20che%20designa%20le%20organizzazioni%20legittimate%20a%20fare%20opposizione%20ai%20sensi%20dell%E2%80%99art.%208%E2%80%A6.md) | Decreto esecutivo che designa le organizzazioni legittimate a fare opposizione ai sensi dell’art. 8 LE |  | 1995-03-01 | 2008-11-28 |
-| [705.200](705.200%20Legge%20sulla%20protezione%20antincendio%20%28LPA%29.md) | Legge sulla protezione antincendio | LPA | 2024-01-01 | 2024-01-01 |
+| [705.200](705.200%20Legge%20sulla%20protezione%20antincendio%20%28LPA%29.md) | Legge sulla protezione antincendio | LPA | 2024-01-01 | 2025-01-01 |
 | [705.210](705.210%20Regolamento%20sulla%20protezione%20antincendio%20%28RPA%29.md) | Regolamento sulla protezione antincendio | RPA | 2024-01-01 | 2024-01-01 |
 | [705.400](705.400%20Legge%20cantonale%20sull%E2%80%99esercizio%20delle%20professioni%20di%20ingegnere%20e%20di%20architetto.md) | Legge cantonale sull’esercizio delle professioni di ingegnere e di architetto |  | 2004-06-01 | 2014-03-01 |
 | [705.410](705.410%20Regolamento%20della%20legge%20cantonale%20sull%E2%80%99esercizio%20delle%20professioni%20di%20ingegnere%E2%80%A6%20%28RLEPIA%29.md) | Regolamento della legge cantonale sull’esercizio delle professioni di ingegnere e di architetto | RLEPIA | 2005-07-08 | 2022-12-02 |

@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [872.100](872.100%20Legge%20sull%E2%80%99assistenza%20e%20cura%20a%20domicilio%20%28LACD%29.md) | Legge sull’assistenza e cura a domicilio | LACD | 2006-01-01 | 2020-07-01 |
+| [872.100](872.100%20Legge%20sull%E2%80%99assistenza%20e%20cura%20a%20domicilio%20%28LACD%29.md) | Legge sull’assistenza e cura a domicilio | LACD | 2006-01-01 | 2025-01-01 |
 | [872.110](872.110%20Regolamento%20d%E2%80%99applicazione%20della%20legge%20sull%E2%80%99assistenza%20e%20cura%20a%20domicilio.md) | Regolamento d’applicazione della legge sull’assistenza e cura a domicilio |  | 2002-03-15 | 2020-05-26 |
 | [872.120](872.120%20Regolamento%20sui%20requisiti%20essenziali%20di%20qualit%C3%A0%20per%20i%20servizi%20di%20assistenza%20e%20cura%20a%20domicilio%E2%80%A6.md) | Regolamento sui requisiti essenziali di qualità per i servizi di assistenza e cura a domicilio e per i centri terapeutici diurni e notturni |  | 2007-05-25 | 2023-05-01 |
 | [872.130](872.130%20Decreto%20esecutivo%20concernente%20la%20definizione%20dei%20comprensori%20di%20attivit%C3%A0%20dei%20servizi%E2%80%A6%20%28SACD%29.md) | Decreto esecutivo concernente la definizione dei comprensori di attività dei servizi di assistenza e cura a domicilio (SACD) |  | 2004-04-05 | 2004-04-05 |
