@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Settori
 
@@ -14,3 +14,4 @@
 | [443](443%20Cinema/) | Cinema | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="443%20Cinema/443.100%20Legge%20sul%20cinema.md">443.100</a> Legge sul cinema<br>📄 <a href="443%20Cinema/443.110%20Regolamento%20della%20legge%20sul%20cinema.md">443.110</a> Regolamento della legge sul cinema</details> |
 | [444](444%20Musica/) | Musica | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="444%20Musica/444.100%20Decreto%20legislativo%20sulla%20costituzione%20della%20Fondazione%20per%20l%E2%80%99Orchestra%20della%20Svizzera%20italiana.md">444.100</a> Decreto legislativo sulla costituzione della Fondazione per l’Orchestra della Svizzera italiana</details> |
 | [445](445%20Beni%20culturali/) | Beni culturali | <details><summary>4 atti, mostra il contenuto</summary>📄 <a href="445%20Beni%20culturali/445.100%20Legge%20sulla%20protezione%20dei%20beni%20culturali.md">445.100</a> Legge sulla protezione dei beni culturali<br>📄 <a href="445%20Beni%20culturali/445.110%20Regolamento%20sulla%20protezione%20dei%20beni%20culturali.md">445.110</a> Regolamento sulla protezione dei beni culturali<br>📄 <a href="445%20Beni%20culturali/445.150%20Decreto%20esecutivo%20circa%20zona%20di%20protezione%20dei%20castelli%20e%20delle%20mura%20di%20Bellinzona.md">445.150</a> Decreto esecutivo circa zona di protezione dei castelli e delle mura di Bellinzona<br>📄 <a href="445%20Beni%20culturali/445.160%20Decreto%20esecutivo%20circa%20la%20zona%20di%20protezione%20dei%20castelli%20e%20delle%20mura%20di%20Bellinzona.md">445.160</a> Decreto esecutivo circa la zona di protezione dei castelli e delle mura di Bellinzona</details> |
+| [446](446%20Lingua%20e%20cultura%20popolare/) | Lingua e cultura popolare | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="446%20Lingua%20e%20cultura%20popolare/446.110%20Regolamento%20del%20Centro%20di%20dialettologia%20e%20di%20etnografia.md">446.110</a> Regolamento del Centro di dialettologia e di etnografia</details> |
