@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [742.161](742.161%20Ordinanza%20concernente%20le%20inchieste%20sulla%20sicurezza%20in%20caso%20di%20eventi%20imprevisti%20nei%20trasporti%20%28OIET%29.md) | Ordinanza del 17 dicembre 2014 concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti (OIET) | OIET | 2015-02-01 | 2024-07-01 ([RU 2024 182](https://fedlex.data.admin.ch/eli/oc/2024/182)) |
+| [742.161](742.161%20Ordinanza%20concernente%20le%20inchieste%20sulla%20sicurezza%20in%20caso%20di%20eventi%20imprevisti%20nei%20trasporti%20%28OIET%29.md) | Ordinanza del 17 dicembre 2014 concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti (OIET) | OIET | 2015-02-01 | 2025-01-01 ([RU 2024 511](https://fedlex.data.admin.ch/eli/oc/2024/511)) |
 | [742.162](742.162%20Ordinanza%20del%20DATEC%20sulla%20partecipazione%20dei%20gestori%20dell%27infrastruttura%20ai%20costi%E2%80%A6%20%28OCMSD%29.md) | Ordinanza del DATEC del 20 agosto 2013 sulla partecipazione dei gestori dell'infrastruttura ai costi di mantenimento dei servizi di difesa per gli interventi sugli impianti ferroviari (OCMSD) | OCMSD | 2014-01-01 | 2024-05-10 ([RU 2024 204](https://fedlex.data.admin.ch/eli/oc/2024/204)) |
