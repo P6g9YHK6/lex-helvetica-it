@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [320.100](320.100%20Legge%20d%27applicazione%20del%20Codice%20di%20diritto%20processuale%20civile%20svizzero%20%28LACPC%29.md) | Legge d'applicazione del Codice di diritto processuale civile svizzero | LACPC | 2008-01-01 | 2025-01-01 ([GR 2023-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37148/pdf_file)) |
-| [320.210](320.210%20Ordinanza%20concernente%20le%20tasse%20di%20giustizia%20in%20procedimenti%20civili%20%28OTGPC%29.md) | Ordinanza concernente le tasse di giustizia in procedimenti civili | OTGPC | 2011-01-01 | 2017-01-01 ([GR 2016-033](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3250/pdf_file)) |
+| [320.210](320.210%20Ordinanza%20concernente%20le%20tasse%20di%20giustizia%20in%20procedimenti%20civili%20%28OTGPC%29.md) | Ordinanza concernente le tasse di giustizia in procedimenti civili | OTGPC | 2011-01-01 | 2025-01-01 ([GR 2025-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37394/pdf_file)) |
