@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -15,4 +15,5 @@
 | [974.1](974.1%20Legge%20federale%20sulla%20cooperazione%20con%20gli%20Stati%20dell%27Europa%20dell%27Est%20%282006%29.md) | Legge federale del 24 marzo 2006 sulla cooperazione con gli Stati dell'Europa dell'Est |  | 2007-06-01 | 2007-06-01 ([RU 2007 2387](https://fedlex.data.admin.ch/eli/oc/2007/332)) |
 | [974.1](974.1%20Legge%20federale%20sulla%20cooperazione%20con%20gli%20Stati%20dell%27Europa%20dell%27Est.md) | Legge federale del 30 settembre 2016 sulla cooperazione con gli Stati dell'Europa dell'Est |  | 2017-06-01 | 2022-01-01 ([RU 2021 662](https://fedlex.data.admin.ch/eli/oc/2021/662)) |
 | [974.11](974.11%20Ordinanza%20concernente%20la%20cooperazione%20con%20gli%20Stati%20dell%27Europa%20dell%27Est.md) | Ordinanza del 19 dicembre 2018 concernente la cooperazione con gli Stati dell'Europa dell'Est |  | 2019-02-01 | 2019-02-01 ([RU 2019 453](https://fedlex.data.admin.ch/eli/oc/2019/80)) |
+| [974.4](974.4%20Legge%20federale%20sulla%20societ%C3%A0%20finanziaria%20di%20sviluppo%20SIFEM%20%28Legge%20SIFEM%29.md) | Legge federale del 14 giugno 2024 sulla società finanziaria di sviluppo SIFEM (Legge SIFEM) |  | 2025-01-01 | 2025-01-01 ([RU 2024 711](https://fedlex.data.admin.ch/eli/oc/2024/711)) |
 | [979.1](979.1%20Legge%20federale%20concernente%20la%20partecipazione%20della%20Svizzera%20alle%20istituzioni%20di%20Bretton%20Woods.md) | Legge federale del 4 ottobre 1991 concernente la partecipazione della Svizzera alle istituzioni di Bretton Woods |  | 1992-05-29 | 2002-12-01 ([RU 2002 3680](https://fedlex.data.admin.ch/eli/oc/2002/565)) |
