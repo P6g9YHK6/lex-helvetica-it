@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -16,3 +16,4 @@
 | [956.126](956.126%20Ordinanza%20della%20FINMA%20sulla%20protezione%20dei%20dati%20personali%E2%80%A6%20%28Ordinanza%20FINMA%20sui%20dati%20del%20personale%29.md) | Ordinanza della FINMA del 25 agosto 2021 sulla protezione dei dati personali del suo personale (Ordinanza FINMA sui dati del personale) |  | 2021-10-01 | 2021-10-01 ([RU 2021 552](https://fedlex.data.admin.ch/eli/oc/2021/552)) |
 | [956.134](956.134%20Ordinanza%20sugli%20organismi%20di%20vigilanza%20nell%27ambito%20della%20vigilanza%20sui%20mercati%20finanziari%20%28Ordinanza%E2%80%A6.md) | Ordinanza del 6 novembre 2019 sugli organismi di vigilanza nell'ambito della vigilanza sui mercati finanziari (Ordinanza sugli organismi di vigilanza, OOV) | OOV | 2020-01-01 | 2020-01-01 ([RU 2019 4715](https://fedlex.data.admin.ch/eli/oc/2019/765)) |
 | [956.161](956.161%20Ordinanza%20sugli%20audit%20dei%20mercati%20finanziari%20%28OA-FINMA%29.md) | Ordinanza del 5 novembre 2014 sugli audit dei mercati finanziari (OA-FINMA) | OA-FINMA | 2015-01-01 | 2015-01-01 ([RU 2014 4295](https://fedlex.data.admin.ch/eli/oc/2014/708)) |
+| [956.161.1](956.161.1%20Ordinanza%20della%20FINMA%20sull%E2%80%99audit%20prudenziale%20%28Ordinanza%20FINMA%20sull%E2%80%99audit%20prudenziale%29.md) | Ordinanza della FINMA del 31 ottobre 2024 sull’audit prudenziale (Ordinanza FINMA sull’audit prudenziale) |  | 2025-01-01 | 2025-01-01 ([RU 2024 643](https://fedlex.data.admin.ch/eli/oc/2024/643)) |
