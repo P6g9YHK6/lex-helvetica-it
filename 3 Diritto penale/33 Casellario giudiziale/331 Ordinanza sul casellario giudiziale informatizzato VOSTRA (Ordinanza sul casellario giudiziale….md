@@ -3,8 +3,8 @@ sr: "331"
 title: "Ordinanza del 19 ottobre 2022 sul casellario giudiziale informatizzato VOSTRA (Ordinanza sul casellario giudiziale, OCaGi)"
 short: "OCaGi"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/698"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/698/20240101/it"
-version_date: "2024-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/698/20250101/it"
+version_date: "2025-01-01"
 type: "Ordinanza del Consiglio federale"
 adopted: "2022-10-19"
 in_force_since: "2023-01-23"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Ordinanza sul casellario giudiziale, OCaGi)
 
-del 19 ottobre 2022 (Stato 1° gennaio 2024)
+del 19 ottobre 2022 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -440,9 +440,9 @@ I dati e i relativi campi di dati dei procedimenti penali pendenti soggetti all�
 
 <sup>2</sup> L’autorità che rimette il procedimento informa la nuova autorità competente della rimessione. Quest’ultima aggiorna immediatamente le altre informazioni relative al procedimento penale pendente.
 
-#### Sezione 2: Dati iscritti al di fuori del sistema di gestione dei dati penali
+### Sezione 2: Dati iscritti al di fuori del sistema di gestione dei dati penali
 
-##### Art. 28 Dati verbalizzati automaticamente all’atto delle consultazioni effettuate delle autorità (art. 25 cpv. 3 LCaGi) <a id="art-28"></a>
+#### Art. 28 Dati verbalizzati automaticamente all’atto delle consultazioni effettuate delle autorità (art. 25 cpv. 3 LCaGi) <a id="art-28"></a>
 
 <sup>1</sup> L’allegato 6 disciplina i dati e i relativi campi di dati delle consultazioni in linea automaticamente verbalizzate ai sensi dell’articolo 25 LCaGi.
 
@@ -450,17 +450,17 @@ I dati e i relativi campi di dati dei procedimenti penali pendenti soggetti all�
 
 <sup>3</sup> La persona interessata può visualizzare soltanto i dati adeguatamente contrassegnati elencati nell’allegato 6, a condizione che la consultazione verbalizzata la riguardi e che ne debba essere informata conformemente all’articolo 57 LCaGi.
 
-##### Art. 29 Dati relativi alle richieste in linea di estratti di un casellario giudiziale estero (art. 26 cpv. 2 LCaGi) <a id="art-29"></a>
+#### Art. 29 Dati relativi alle richieste in linea di estratti di un casellario giudiziale estero (art. 26 cpv. 2 LCaGi) <a id="art-29"></a>
 
 L’allegato 7 disciplina i dati e i relativi campi di dati delle richieste in linea di estratti di un casellario giudiziale estero.
 
-##### Art. 30 Dati relativi alle richieste di estratti per privati ed estratti specifici per privati (art. 27 cpv. 2 terzo per. e cpv. 3 LCaGi) <a id="art-30"></a>
+#### Art. 30 Dati relativi alle richieste di estratti per privati ed estratti specifici per privati (art. 27 cpv. 2 terzo per. e cpv. 3 LCaGi) <a id="art-30"></a>
 
 <sup>1</sup> L’allegato 8 disciplina i dati e i relativi campi di dati della banca dati ausiliaria per le richieste di estratti per privati ed estratti specifici per privati.
 
 <sup>2</sup> Nell’ambito dell’elaborazione dell’estratto, devono essere trasferiti in VOSTRA i dati della banca dati ausiliaria che sono necessari per generare gli estratti per privati e gli estratti specifici per privati. Durante l’elaborazione, in VOSTRA possono essere generati ulteriori dati. L’allegato 8 disciplina tutti i dati delle richieste salvati in VOSTRA.
 
-##### Art. 31 Ricerche del Servizio del casellario giudiziale per elaborare valutazioni <a id="art-31"></a>
+#### Art. 31 Ricerche del Servizio del casellario giudiziale per elaborare valutazioni <a id="art-31"></a>
 
 <sup>1</sup> Il Servizio del casellario giudiziale è autorizzato a valutare i dati di VOSTRA mediante ricerche specifiche, se ciò è necessario per l’adempimento dei suoi compiti.
 
@@ -531,9 +531,9 @@ I seguenti dati relativi alle richieste in linea di estratti di un casellario gi
 
 I dati relativi alle richieste di estratti per privati e di estratti specifici per privati sono iscritti nella banca dati ausiliaria o in VOSTRA immediatamente al termine della rispettiva fase di trattamento.
 
-#### Sezione 4: Eliminazione dei dati da VOSTRA e termini alla cui scadenza cessano di figurare sull’estratto
+### Sezione 4: Eliminazione dei dati da VOSTRA e termini alla cui scadenza cessano di figurare sull’estratto
 
-##### Art. 38 Eliminazione delle sentenze originarie recanti «nessuna pena complementare» come unica conseguenza giuridica (art. 30 LCaGi) <a id="art-38"></a>
+#### Art. 38 Eliminazione delle sentenze originarie recanti «nessuna pena complementare» come unica conseguenza giuridica (art. 30 LCaGi) <a id="art-38"></a>
 
 <sup>1</sup> Se l’unica conseguenza giuridica è «nessuna pena complementare», le seguenti sentenze originarie devono essere eliminate da VOSTRA alla scadenza dei seguenti termini:
 
@@ -544,7 +544,7 @@ I dati relativi alle richieste di estratti per privati e di estratti specifici p
 
 <sup>2</sup> È fatto salvo il diritto a una proroga del termine secondo l’articolo 30 capoverso 1 LCaGi per mezzo di altre sentenze originarie il cui termine di eliminazione non è ancora scaduto.
 
-##### Art. 39 Termine alla cui scadenza le sentenze originarie recanti «nessuna pena complementare» come unica conseguenza giuridica cessano di figurare sugli estratti 2 e 3 per autorità (art. 38 cpv. 3–5 LCaGi) <a id="art-39ter"></a>
+#### Art. 39 Termine alla cui scadenza le sentenze originarie recanti «nessuna pena complementare» come unica conseguenza giuridica cessano di figurare sugli estratti 2 e 3 per autorità (art. 38 cpv. 3–5 LCaGi) <a id="art-39ter"></a>
 
 Se l’unica conseguenza giuridica è «nessuna pena complementare», le seguenti sentenze originarie cessano di figurare sugli estratti 2 e 3 per autorità alla scadenza dei seguenti termini:
 
@@ -553,15 +553,15 @@ Se l’unica conseguenza giuridica è «nessuna pena complementare», le seguent
 | - b. le sentenze originarie straniere contro adulti adeguate con una decisione svizzera di exequatur: | 10 anni dalla data di passaggio in giudicato; |
 | - c. le sentenze originarie straniere contro minori adeguate con una decisione svizzera di exequatur: | cinque anni dalla data di passaggio in giudicato. |
 
-##### Art. 40 Computo dei termini delle sentenze che prevedono una pena complementare, una pena parzialmente complementare o una pena unica (art. 30, 38 cpv. 3–5, 40 cpv. 3 e 42 cpv. 3 LCaGi) <a id="art-40"></a>
+#### Art. 40 Computo dei termini delle sentenze che prevedono una pena complementare, una pena parzialmente complementare o una pena unica (art. 30, 38 cpv. 3–5, 40 cpv. 3 e 42 cpv. 3 LCaGi) <a id="art-40"></a>
 
 Per il computo dei termini di eliminazione di sentenze che prevedono una pena complementare, una pena parzialmente complementare o una pena unica e dei termini alla cui scadenza tali sentenze cessano di figurare sugli estratti sono determinanti soltanto i reati e le sanzioni indicati nelle sentenze summenzionate.
 
-##### Art. 41 Eliminazione dei dati al compimento dei 100 anni d’età (art. 29 cpv. 1 LCaGi) <a id="art-41"></a>
+#### Art. 41 Eliminazione dei dati al compimento dei 100 anni d’età (art. 29 cpv. 1 LCaGi) <a id="art-41"></a>
 
 Nel caso in cui una persona iscritta in VOSTRA raggiunga l’età di 100 anni, se ne presume il decesso ai fini di VOSTRA e tutti i suoi dati sono automaticamente eliminati.
 
-##### Art. 42 Eliminazione di avvisi di sistema, ricerche e altre comunicazioni <a id="art-42"></a>
+#### Art. 42 Eliminazione di avvisi di sistema, ricerche e altre comunicazioni <a id="art-42"></a>
 
 <sup>1</sup> I seguenti dati sono automaticamente eliminati da VOSTRA due settimane dopo che l’autorità competente li ha contrassegnati come evasi:
 
@@ -571,7 +571,7 @@ Nel caso in cui una persona iscritta in VOSTRA raggiunga l’età di 100 anni, s
 
 <sup>2</sup> Questi dati vengono automaticamente eliminati da VOSTRA al più tardi un anno dopo la loro creazione.
 
-##### Art. 43 Richieste per il computo speciale del termine di eliminazione (art. 30 cpv. 2 lett. n seconda frase LCaGi) <a id="art-43"></a>
+#### Art. 43 Richieste per il computo speciale del termine di eliminazione (art. 30 cpv. 2 lett. n seconda frase LCaGi) <a id="art-43"></a>
 
 <sup>1</sup> Per il computo del termine di eliminazione della sentenza originaria di cui all’articolo 30 capoverso 2 lettera n seconda frase LCaGi la persona interessata deve presentare la seguente documentazione:
 
@@ -582,7 +582,7 @@ Nel caso in cui una persona iscritta in VOSTRA raggiunga l’età di 100 anni, s
 
 <sup>3</sup> Il Servizio del casellario giudiziale conserva la documentazione della richiesta in una banca dati separata. Se la persona interessata viene eliminata da VOSTRA, il Servizio del casellario giudiziale distrugge anche la documentazione della richiesta conservata.
 
-##### Art. 44 Determinazione di una data fittizia di fine dell’esecuzione <a id="art-44"></a>
+#### Art. 44 Determinazione di una data fittizia di fine dell’esecuzione <a id="art-44"></a>
 
 <sup>1</sup> Il Servizio del casellario giudiziale può, d’ufficio o su richiesta della persona interessata, fissare una data fittizia appropriata di fine dell’esecuzione invece della data effettiva di fine dell’esecuzione e registrarla in VOSTRA se:
 
@@ -770,7 +770,8 @@ Il richiedente può chiedere che, invece di un estratto per privati o un estratt
 - a. per le sentenze originarie, i dati che figurano in linea nell’estratto 2 per autorità secondo l’allegato 2, ad eccezione dei dati salvati nella sezione «Informazioni complementari» (allegato 2 n. 1.9) e delle copie elettroniche dei moduli di comunicazione esteri (allegato 2 n. 4.2);
 - b. per le decisioni successive, i dati che figurano in linea nell’estratto 2 per autorità secondo l’allegato 3, ad eccezione dei dati salvati nella sezione «Informazioni complementari» (allegato 3 n. 1.6) e delle copie elettroniche dei moduli di comunicazione esteri (allegato 3 n. 1.7.2);
 - c. per i procedimenti penali pendenti, i dati che figurano in linea nell’estratto 2 per autorità secondo l’allegato 4, ad eccezione dei dati salvati nella sezione «Informazioni complementari» (allegato 4 n. 1.4) e delle note per la direzione del procedimento (allegato 4 n. 3).
-- <sup>3</sup> La persona interessata è identificata nella comunicazione a PISA soltanto con il suo numero AVS.
+
+<sup>3</sup> La persona interessata è identificata nella comunicazione a PISA soltanto con il suo numero AVS.
 
 #### Art. 56 Comunicazione alle autorità competenti in materia di circolazione stradale (art. 60 LCaGi) <a id="art-56"></a>
 
@@ -864,6 +865,38 @@ VOSTRA comunica quotidianamente alla SEM, tramite un’interfaccia elettronica c
 <sup>4</sup> L’autorità competente dello Stato d’origine può indicare se la comunicazione deve essere redatta in tedesco, francese o italiano.
 
 <sup>5</sup> Il Servizio del casellario giudiziale trasmette manualmente la comunicazione all’autorità competente dello Stato d’origine almeno una volta al mese.
+
+#### Art. 61*a*[^art_61a-1] Comunicazione all’autorità federale di alta vigilanza sul registro di commercio (art. 64*a* LCaGi) <a id="art-61a"></a>
+
+<sup>1</sup> La banca dati centrale delle persone di cui all’articolo 928*b* del Codice delle obbligazioni[^art_61a-2] comunica trimestralmente a VOSTRA, mediante un’interfaccia elettronica, un elenco aggiornato dei numeri AVS delle persone ivi registrate con il loro numero AVS.
+
+<sup>2</sup> Sulla base di tale elenco, il giorno successivo VOSTRA comunica all’autorità federale di alta vigilanza sul registro di commercio, mediante la stessa interfaccia, i dati seguenti in forma strutturata:
+
+  indicazioni generali concernenti la comunicazione:
+  - 1. il titolo dell’avviso (all. 5 n. 1.2),
+  - 2. la descrizione del mandato (all. 5 n. 1.3),
+  - 3. la data di creazione dell’avviso (all. 5 n. 1.4),
+  - 4. il destinatario dell’avviso (all. 5 n. 1.5.1);
+- a.
+  indicazioni concernenti una vigente interdizione di esercitare un’attività disposta nei confronti delle persone interessate:
+    indicazioni personali:
+    - – il numero AVS (all. 1 n. 1.1.1),
+    - – l’ID incarto (all. 1 n. 1.4.1),
+  - 1.
+    indicazioni concernenti la sentenza originaria o la decisione successiva, in cui è stata disposta l’interdizione:
+    - – la data della sentenza (all. 2 n. 1.1) e il numero dell’incarto (all. 2 n. 1.3), oppure
+    - – la data della decisione (all. 3 n. 1.1) e il numero dell’incarto (all. 3 n. 1.3),
+  - 2.
+    indicazioni concernenti l’interdizione di esercitare un’attività:
+    - – la designazione dell’interdizione (all. 2 n. 3.1 o all. 3 n. 9.1),
+    - – il contenuto attualmente in vigore dell’interdizione come da dispositivo della decisione (all. 2 n. 3.4.4.1.2 o all. 3 n. 9.2, 24.2 e 25.2),
+    - – la data prevista per la fine dell’interdizione (all. 2 n. 3.4.4.2.5 o all. 3 n. 9.2),
+    - – data e ora dell’iscrizione dell’interdizione (all. 2 n. 1.9.1.1 o all. 3 n. 1.6.1.1).
+  - 3.
+- b.
+
+[^art_61a-1]: Introdotto dall’all. dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 ([RU **2023** 634](https://fedlex.data.admin.ch/eli/oc/2023/634)).
+[^art_61a-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ## Capitolo 7: Comunicazione di decesso a VOSTRA (art. 66 LCaGi)
 
