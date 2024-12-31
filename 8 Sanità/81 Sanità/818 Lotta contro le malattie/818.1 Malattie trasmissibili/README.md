@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -15,7 +15,6 @@
 | [818.101.24](818.101.24%20Ordinanza%203%20sui%20provvedimenti%20per%20combattere%20il%20coronavirus%20%28COVID-19%29%20%28Ordinanza%203%20COVID-19%29.md) | Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19) |  | 2020-06-22 | 2023-02-01 ([RU 2022 838](https://fedlex.data.admin.ch/eli/oc/2022/838)) |
 | [818.101.25](818.101.25%20Ordinanza%20sulla%20sospensione%20del%20sistema%20di%20tracciamento%20della%20prossimit%C3%A0%20per%20il%20coronavirus%E2%80%A6.md) | Ordinanza del 30 marzo 2022 sulla sospensione del sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2 e del sistema di segnalazione di un possibile contagio da coronavirus SARS CoV-2 durante una manifestazione |  | 2022-04-01 | 2023-01-01 ([RU 2022 839](https://fedlex.data.admin.ch/eli/oc/2022/839)) |
 | [818.101.26](818.101.26%20Ordinanza%20sui%20provvedimenti%20per%20combattere%20l%E2%80%99epidemia%20di%20COVID-19%20nella%20situazione%20particolare%E2%80%A6.md) | Ordinanza del 16 febbraio 2022 sui provvedimenti per combattere l’epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare) |  | 2022-02-17 | 2022-02-17 ([RU 2022 97](https://fedlex.data.admin.ch/eli/oc/2022/97)) |
-| [818.101.27](818.101.27%20Ordinanza%20sui%20provvedimenti%20per%20combattere%20l%27epidemia%20di%20COVID-19%20nel%20settore%20del%20traffico%E2%80%A6.md) | Ordinanza del 23 giugno 2021 sui provvedimenti per combattere l'epidemia di COVID-19 nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 traffico internazionale viaggiatori) |  | 2021-06-26 | 2022-03-21 ([RU 2022 182](https://fedlex.data.admin.ch/eli/oc/2022/182)) |
 | [818.101.28](818.101.28%20Ordinanza%20sui%20provvedimenti%20concernenti%20eventi%20pubblici%E2%80%A6%20%28Ordinanza%20COVID-19%20eventi%20pubblici%29.md) | Ordinanza del 26 maggio 2021 sui provvedimenti concernenti eventi pubblici di importanza sovracantonale in relazione all’epidemia di COVID-19 (Ordinanza COVID-19 eventi pubblici) |  | 2021-05-27 | 2022-05-01 ([RU 2022 246](https://fedlex.data.admin.ch/eli/oc/2022/246)) |
 | [818.101.32](818.101.32%20Ordinanza%20concernente%20i%20laboratori%20di%20microbiologia.md) | Ordinanza del 29 aprile 2015 concernente i laboratori di microbiologia |  | 2016-01-01 | 2023-09-01 ([RU 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
 | [818.102](818.102%20Legge%20federale%20sulle%20basi%20legali%20delle%20ordinanze%20del%20Consiglio%20federale%20volte%20a%20far%E2%80%A6%20%28Legge%20COVID-19%29.md) | Legge federale del 25 settembre 2020 sulle basi legali delle ordinanze del Consiglio federale volte a far fronte all'epidemia di COVID-19 (Legge COVID-19) |  | 2020-09-26 | 2024-07-01 ([RU 2022 817](https://fedlex.data.admin.ch/eli/oc/2022/817)) |
