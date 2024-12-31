@@ -2,7 +2,13 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+
+## Settori
+
+| RS | Settore | Atti |
+|---|---|---|
+| [734.73](734.73%20Controlli%20di%20sicurezza%20relativi%20alle%20persone/) | Controlli di sicurezza relativi alle persone | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="734.73%20Controlli%20di%20sicurezza%20relativi%20alle%20persone/734.732.1%20Ordinanza%20sugli%20aiuti%20transitori%20in%20favore%20dei%20produttori%20di%20importanza%20strategica%20di%20ferro%2C%20acciaio%E2%80%A6.md">734.732.1</a> Ordinanza del 7 marzo 2025 sugli aiuti transitori in favore dei produttori di importanza strategica di ferro, acciaio e alluminio</details> |
 
 ## Atti
 
