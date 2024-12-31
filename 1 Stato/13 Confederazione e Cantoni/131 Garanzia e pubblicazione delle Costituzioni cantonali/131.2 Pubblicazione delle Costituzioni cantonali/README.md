@@ -18,7 +18,7 @@
 | [131.217](131.217%20Costituzione%20del%20Cantone%20di%20Glarona.md) | Costituzione del Cantone di Glarona, del 1<sup>o</sup> maggio 1988 |  | 1988-05-01 | 2023-03-06 |
 | [131.218](131.218%20Costituzione%20del%20Cantone%20di%20Zugo.md) | Costituzione del Cantone di Zugo, del 31 gennaio 1894 |  | 1894-07-28 | 2024-09-27 |
 | [131.219](131.219%20Costituzione%20del%20Cantone%20di%20Friburgo.md) | Costituzione del Cantone di Friburgo, del 16 maggio 2004 |  | 2005-01-01 | 2019-03-22 |
-| [131.221](131.221%20Costituzione%20del%20Cantone%20di%20Soletta.md) | Costituzione del Cantone di Soletta, dell'8 giugno 1986 |  | 1988-01-01 | 2023-03-06 |
+| [131.221](131.221%20Costituzione%20del%20Cantone%20di%20Soletta.md) | Costituzione del Cantone di Soletta, dell'8 giugno 1986 |  | 1988-01-01 | 2025-01-01 |
 | [131.222.1](131.222.1%20Costituzione%20del%20Cantone%20di%20Basilea%20Citt%C3%A0.md) | Costituzione del Cantone di Basilea Città, del 23 marzo 2005 |  | 2006-07-13 | 2023-01-19 |
 | [131.222.2](131.222.2%20Costituzione%20del%20Cantone%20di%20Basilea%20Campagna.md) | Costituzione del Cantone di Basilea Campagna, del 17 maggio 1984 |  | 1987-01-01 | 2023-11-20 |
 | [131.223](131.223%20Costituzione%20del%20Cantone%20di%20Sciaffusa.md) | Costituzione del Cantone di Sciaffusa, del 17 giugno 2002 |  | 2003-01-01 | 2024-11-24 |
