@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -13,6 +13,7 @@
 | [173.020](173.020%20Regolamento%20interno%20del%20Tribunale%20della%20magistratura.md) | Regolamento interno del Tribunale della magistratura |  | 2025-01-01 | 2025-01-01 ([GR 2024-032](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37334/pdf_file)) |
 | [173.050](173.050%20Legge%20sugli%20stipendi%20e%20la%20previdenza%20professionale%20dei%20membri%20del%20Tribunale%20cantonale%E2%80%A6%20%28LSPT%29.md) | Legge sugli stipendi e la previdenza professionale dei membri del Tribunale cantonale e del Tribunale amministrativo | LSPT | 2007-01-01 | 2021-07-01 |
 | [173.100](173.100%20Ordinanza%20sull%27organizzazione%20del%20Tribunale%20cantonale%20%28Ordinanza%20sul%20Tribunale%20cantonale%2C%20OOTC%29.md) | Ordinanza sull'organizzazione del Tribunale cantonale | Ordinanza sul Tribunale cantonale, OOTC | 2009-01-01 | 2017-01-01 |
+| [173.180](173.180%20Regolamento%20concernente%20l%27organizzazione%20dell%27ufficio%20di%20coordinamento%20dei%20tribunali%E2%80%A6%20%28ROUCTReg%29.md) | Regolamento concernente l'organizzazione dell'ufficio di coordinamento dei tribunali regionali | ROUCTReg | 2025-01-01 | 2025-01-01 ([GR 2024-049](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37433/pdf_file)) |
 | [173.190](173.190%20Ordinanza%20concernente%20l%27organizzazione%E2%80%A6%20%28Ordinanza%20sulle%20autorit%C3%A0%20di%20conciliazione%2C%20OAConc%29.md) | Ordinanza concernente l'organizzazione e la gestione delle autorità di conciliazione | Ordinanza sulle autorità di conciliazione, OAConc | 2025-01-01 | 2025-01-01 ([GR 2024-033](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37337/pdf_file)) |
 | [173.200](173.200%20Ordinanza%20concernente%20la%20vigilanza%20sulla%20giustizia%20%28OVG%29.md) | Ordinanza concernente la vigilanza sulla giustizia | OVG | 2025-01-01 | 2025-01-01 ([GR 2024-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37340/pdf_file)) |
 | [173.210](173.210%20Ordinanza%20concernente%20le%20finanze%20e%20la%20contabilit%C3%A0%20nel%20settore%20della%20giustizia%20%28OFCG%29.md) | Ordinanza concernente le finanze e la contabilità nel settore della giustizia | OFCG | 2025-01-01 | 2025-01-01 ([GR 2024-035](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37343/pdf_file)) |
