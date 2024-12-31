@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -13,5 +13,3 @@
 | [427.200](427.200%20Legge%20sulle%20scuole%20universitarie%20e%20sulla%20ricerca%20%28LSUR%29.md) | Legge sulle scuole universitarie e sulla ricerca | LSUR | 2005-11-01 | 2025-01-01 ([GR 2023-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37148/pdf_file)) |
 | [427.210](427.210%20Ordinanza%20sulle%20scuole%20universitarie%20con%20ente%20responsabile%20cantonale%20%28OSU%29.md) | Ordinanza sulle scuole universitarie con ente responsabile cantonale | OSU | 2014-08-01 | 2018-01-01 ([GR 2017-043](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3385/pdf_file)) |
 | [427.220](427.220%20Ordinanza%20sulle%20scuole%20universitarie%20senza%20ente%20responsabile%20cantonale%20e%20sulla%20ricerca%20%28OSUR%29.md) | Ordinanza sulle scuole universitarie senza ente responsabile cantonale e sulla ricerca | OSUR | 2014-08-01 | 2025-01-01 ([GR 2024-044](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37367/pdf_file)) |
-| [427.700](427.700%20Ordinanza%20sul%20riconoscimento%20statale%20dei%20titoli%20di%20studio%20universitari%20e%20sul%20versamento%20di%20sussidi%E2%80%A6.md) | Ordinanza sul riconoscimento statale dei titoli di studio universitari e sul versamento di sussidi alla Facoltà di teologia di Coira |  | 2003-01-01 | 2003-01-01 |
-| [427.710](427.710%20Ordinanza%20d%27esecuzione%20per%20il%20riconoscimento%20statale%20dei%20titoli%20di%20studio%20della%20Facolt%C3%A0%20di%20teologia%E2%80%A6.md) | Ordinanza d'esecuzione per il riconoscimento statale dei titoli di studio della Facoltà di teologia di Coira |  | 1976-03-01 | 2009-01-01 |
