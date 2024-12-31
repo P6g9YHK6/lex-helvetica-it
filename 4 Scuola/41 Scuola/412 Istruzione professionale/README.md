@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 259](https://img.shields.io/badge/Atti-259-A3261F)
+![Atti: 260](https://img.shields.io/badge/Atti-260-A3261F)
 
 ## Atti
 
@@ -121,6 +121,7 @@
 | [412.101.221.18](412.101.221.18%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Produttrice-Produttore%20di%20elementi%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 16 ottobre 2009 sulla formazione professionale di base Produttrice/Produttore di elementi prefabbricati con attestato federale di capacità (AFC) |  | 2010-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.221.19](412.101.221.19%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Galvanostegista%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 16 ottobre 2009 sulla formazione professionale di base Galvanostegista con attestato federale di capacità (AFC) |  | 2010-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.221.20](412.101.221.20%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Assistente%20in%20trattamenti%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 16 ottobre 2009 sulla formazione professionale di base Assistente in trattamenti di superficie con certificato federale di formazione pratica (CFP) |  | 2010-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
+| [412.101.221.21](412.101.221.21%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20delle%20professioni%20con%20AFC%20nel%20campo%E2%80%A6.md) | Ordinanza della SEFRI sulla formazione professionale di base delle professioni con AFC nel campo professionale «Progettazione nella tecnica della costruzione» |  | 2025-01-01 | 2025-01-01 ([RU 2024 441](https://fedlex.data.admin.ch/eli/oc/2024/441)) |
 | [412.101.221.22](412.101.221.22%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Scalpellina-Scalpellino%20con%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 5 giugno 2020 sulla formazione professionale di base Scalpellina/Scalpellino con attestato federale di capacità (AFC) |  | 2021-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.221.23](412.101.221.23%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Costruttrice%20di%20modelli%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 30 ottobre 2009 sulla formazione professionale di base Costruttrice di modelli e stampi/Costruttore di modelli e stampi con attestato federale di capacità (AFC) |  | 2010-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.221.24](412.101.221.24%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Aiuto%20costruttrice%20di%20modelli%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 30 ottobre 2009 sulla formazione professionale di base Aiuto costruttrice di modelli e stampi/Aiuto costruttore di modelli e stampi con certificato federale di formazione pratica (CFP) |  | 2010-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
