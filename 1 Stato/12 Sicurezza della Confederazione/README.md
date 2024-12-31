@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -21,7 +21,6 @@
 | [122](122%20Ordinanza%20dell%27Assemblea%20federale%20che%20vieta%20il%20gruppo%20Al-Qa%C3%AFda%20e%20le%20organizzazioni%20associate%20%282011%29.md) | Ordinanza dell'Assemblea federale del 23 dicembre 2011 che vieta il gruppo Al-Qaïda e le organizzazioni associate |  | 2012-01-01 | 2012-01-01 ([RU 2012 1](https://fedlex.data.admin.ch/eli/oc/2012/1)) |
 | [122.2](122.2%20Ordinanza%20che%20vieta%20il%20gruppo%20%C2%ABStato%20islamico%C2%BB%20e%20le%20organizzazioni%20associate.md) | Ordinanza dell' 8 ottobre 2014 che vieta il gruppo «Stato islamico» e le organizzazioni associate |  | 2014-10-09 | 2014-10-09 ([RU 2014 3255](https://fedlex.data.admin.ch/eli/oc/2014/555)) |
 | [124](124%20Ordinanza%20sull%27impiego%20da%20parte%20di%20autorit%C3%A0%20federali%20di%20imprese%20di%20sicurezza%20private%E2%80%A6.md) | Ordinanza del 24 giugno 2015 sull'impiego da parte di autorità federali di imprese di sicurezza private per l'esecuzione di compiti di protezione (Ordinanza sull'impiego di imprese di sicurezza, OIIS) | OIIS | 2015-09-01 | 2015-10-20 ([RU 2015 3975](https://fedlex.data.admin.ch/eli/oc/2015/668)) |
-| [125](125%20Ordinanza%20concernente%20il%20porto%20di%20uniformi%20straniere%20in%20Svizzera%20e%20dell%27uniforme%20militare%20svizzera%E2%80%A6.md) | Ordinanza del 4 novembre 1970 concernente il porto di uniformi straniere in Svizzera e dell'uniforme militare svizzera all'estero |  | 1971-01-01 | 2001-10-01 ([RU 2001 2323](https://fedlex.data.admin.ch/eli/oc/2001/338)) |
 | [128](128%20Legge%20federale%20sulla%20sicurezza%20delle%20informazioni%20%28LSIn%29.md) | Legge federale del 18 dicembre 2020 sulla sicurezza delle informazioni (LSIn) | LSIn | 2022-05-01 | 2024-01-01 ([RU 2021 758](https://fedlex.data.admin.ch/eli/oc/2021/758)) |
 | [128.1](128.1%20Ordinanza%20dell%E2%80%998%20novembre%202023%20sulla%20sicurezza%20delle%20informazioni%20in%20seno%20all%E2%80%99Amministrazione%E2%80%A6.md) | Ordinanza dell’8 novembre 2023 sulla sicurezza delle informazioni in seno all’Amministrazione federale e all’esercito (Ordinanza sulla sicurezza delle informazioni, OSIn) | OSIn | 2024-01-01 | 2024-07-01 ([RU 2024 224](https://fedlex.data.admin.ch/eli/oc/2024/224)) |
 | [128.31](128.31%20Ordinanza%20dell%E2%80%998%20novembre%202023%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP%29.md) | Ordinanza dell’8 novembre 2023 sui controlli di sicurezza relativi alle persone (OCSP) | OCSP | 2024-01-01 | 2024-01-01 ([RU 2023 736](https://fedlex.data.admin.ch/eli/oc/2023/736)) |
