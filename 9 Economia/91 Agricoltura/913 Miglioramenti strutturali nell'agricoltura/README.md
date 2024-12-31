@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [913.1](913.1%20Ordinanza%20sui%20miglioramenti%20strutturali%20nell%E2%80%99agricoltura%20%28Ordinanza%20sui%20miglioramenti%20strutturali%E2%80%A6.md) | Ordinanza del 2 novembre 2022 sui miglioramenti strutturali nell’agricoltura (Ordinanza sui miglioramenti strutturali, OMSt) | OMSt | 2023-01-01 | 2023-01-30 ([RU 2023 36](https://fedlex.data.admin.ch/eli/oc/2023/36)) |
+| [913.1](913.1%20Ordinanza%20sui%20miglioramenti%20strutturali%20nell%E2%80%99agricoltura%20%28Ordinanza%20sui%20miglioramenti%20strutturali%E2%80%A6.md) | Ordinanza del 2 novembre 2022 sui miglioramenti strutturali nell’agricoltura (Ordinanza sui miglioramenti strutturali, OMSt) | OMSt | 2023-01-01 | 2025-01-01 ([RU 2024 672](https://fedlex.data.admin.ch/eli/oc/2024/672)) |
