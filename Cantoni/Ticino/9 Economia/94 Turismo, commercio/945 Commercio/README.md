@@ -10,5 +10,5 @@
 |---|---|---|---|---|
 | [945.200](945.200%20Legge%20sull%E2%80%99apertura%20dei%20negozi.md) | Legge sull’apertura dei negozi |  | 2020-01-01 | 2023-06-23 |
 | [945.210](945.210%20Regolamento%20della%20legge%20sull%E2%80%99apertura%20dei%20negozi%20%28RLAN%29.md) | Regolamento della legge sull’apertura dei negozi | RLAN | 2020-01-01 | 2020-01-01 |
-| [945.220](945.220%20Decreto%20esecutivo%20concernente%20la%20designazione%20delle%20localit%C3%A0%20turistiche%20e%20di%20confine%2C%20i%20comuni%E2%80%A6.md) | Decreto esecutivo concernente la designazione delle località turistiche e di confine, i comuni di frontiera e le strade principali con traffico intenso di viaggiatori |  | 2020-01-01 | 2022-03-01 |
+| [945.220](945.220%20Decreto%20esecutivo%20concernente%20la%20designazione%20delle%20localit%C3%A0%20turistiche%20e%20di%20confine%2C%20i%20comuni%E2%80%A6.md) | Decreto esecutivo concernente la designazione delle località turistiche e di confine, i comuni di frontiera e le strade principali con traffico intenso di viaggiatori |  | 2020-01-01 | 2025-01-01 |
 | [945.300](945.300%20Legge%20di%20applicazione%20della%20legge%20federale%20sul%20commercio%20ambulante.md) | Legge di applicazione della legge federale sul commercio ambulante |  | 2024-01-01 | 2024-01-01 |
