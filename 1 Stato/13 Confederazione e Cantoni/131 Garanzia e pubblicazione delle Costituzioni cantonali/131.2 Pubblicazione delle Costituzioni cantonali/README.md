@@ -34,4 +34,4 @@
 | [131.233](131.233%20Costituzione%20della%20Repubblica%20e%20Cantone%20di%20Neuch%C3%A2tel.md) | Costituzione della Repubblica e Cantone di Neuchâtel, del 24 settembre 2000 |  | 2002-01-01 | 2024-11-24 |
 | [131.234](131.234%20Costituzione%20della%20Repubblica%20e%20Cantone%20di%20Ginevra%20%281847%29.md) | Costituzione della Repubblica e Cantone di Ginevra, del 24 maggio 1847 |  | 1847-05-25 | 2013-09-23 |
 | [131.234](131.234%20Costituzione%20della%20Repubblica%20e%20Cantone%20di%20Ginevra%20%28Cost.-GE%29.md) | Costituzione della Repubblica e Cantone di Ginevra, del 14 ottobre 2012 (Cost.-GE) | Cost.-GE | 2013-06-01 | 2024-07-06 |
-| [131.235](131.235%20Costituzione%20della%20Repubblica%20e%20Cantone%20del%20Giura.md) | Costituzione della Repubblica e Cantone del Giura, del 20 marzo 1977 |  | 1977-03-20 | 2023-06-18 |
+| [131.235](131.235%20Costituzione%20della%20Repubblica%20e%20Cantone%20del%20Giura.md) | Costituzione della Repubblica e Cantone del Giura, del 20 marzo 1977 |  | 1977-03-20 | 2025-01-01 |
