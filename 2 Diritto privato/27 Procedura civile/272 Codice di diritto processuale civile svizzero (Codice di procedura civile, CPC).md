@@ -3,8 +3,8 @@ sr: "272"
 title: "Codice di diritto processuale civile svizzero del 19 dicembre 2008 (Codice di procedura civile, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20230901/it"
-version_date: "2023-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20250101/it"
+version_date: "2025-01-01"
 type: "Legge federale"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Codice di procedura civile, CPC)
 
-del 19 dicembre 2008 (Stato 1° settembre 2023)
+del 19 dicembre 2008 (Stato 1° gennaio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -23,7 +23,7 @@ visto l’articolo 122 capoverso 1 della Costituzione federale[^preamble-1];<br>
 
 decreta:
 
-[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)
 [^preamble-2]: [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)
 
 ## Parte prima: Disposizioni generali
@@ -43,7 +43,7 @@ Il presente Codice disciplina la procedura dinanzi alle giurisdizioni cantonali 
 
 Sono fatte salve le disposizioni dei trattati internazionali e della legge federale del 18 dicembre 1987[^art_2-1] sul diritto internazionale privato (LDIP).
 
-[^art_2-1]: [RS **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_2-1]: [RS **291**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6186)
 
 #### Art. 3 Organizzazione dei tribunali e delle autorità di conciliazione <a id="art-3"></a>
 
@@ -68,26 +68,27 @@ Salvo che la legge disponga altrimenti, l’organizzazione dei tribunali e delle
 - c. controversie vertenti sull’uso di una ditta commerciale;
 - d. controversie secondo la legge federale del 19 dicembre 1986[^art_5-1] contro la concorrenza sleale, in quanto il valore litigioso ecceda 30 000 franchi o in quanto la Confederazione eserciti il suo diritto d’azione;
 - e.[^art_5-2] controversie secondo la legge federale del 13 giugno 2008[^art_5-3] sulla responsabilità civile in materia nucleare;
-- f. azioni giudiziali contro la Confederazione;
-- g.[^art_5-4] controversie riguardo all’istituzione e all’esecuzione di una verifica speciale secondo gli articoli 697*c–*697*h*<sup>bis</sup> del Codice delle obbligazioni (CO)[^art_5-5];
-- h.[^art_5-6] controversie secondo la legge del 23 giugno 2006[^art_5-7] sugli investimenti collettivi, la legge del 19 giugno 2015[^art_5-8] sull’infrastruttura finanziaria e la legge del 15 giugno 2018[^art_5-9] sugli istituti finanziari;
-- i.[^art_5-10] controversie secondo la legge del 21 giugno 2013[^art_5-11] sulla protezione degli stemmi, la legge federale del 25 marzo 1954[^art_5-12] concernente la protezione dell’emblema e del nome della Croce Rossa e la legge federale del 15 dicembre 1961[^art_5-13] concernente la protezione dei nomi e degli emblemi dell’Organizzazione delle Nazioni Unite e d’altre organizzazioni intergovernative.
+- f.[^art_5-4] azioni giudiziali contro la Confederazione, in quanto il valore litigioso ecceda 30 000 franchi;
+- g.[^art_5-5] controversie riguardo all’istituzione e all’esecuzione di una verifica speciale secondo gli articoli 697*c–*697*h*<sup>bis</sup> del Codice delle obbligazioni (CO)[^art_5-6];
+- h.[^art_5-7] controversie secondo la legge del 23 giugno 2006[^art_5-8] sugli investimenti collettivi, la legge del 19 giugno 2015[^art_5-9] sull’infrastruttura finanziaria e la legge del 15 giugno 2018[^art_5-10] sugli istituti finanziari;
+- i.[^art_5-11] controversie secondo la legge del 21 giugno 2013[^art_5-12] sulla protezione degli stemmi, la legge federale del 25 marzo 1954[^art_5-13] concernente la protezione dell’emblema e del nome della Croce Rossa e la legge federale del 15 dicembre 1961[^art_5-14] concernente la protezione dei nomi e degli emblemi dell’Organizzazione delle Nazioni Unite e d’altre organizzazioni intergovernative.
 
 <sup>2</sup> Questo tribunale è parimenti competente per l’emanazione di provvedimenti cautelari prima della pendenza della causa.
 
-[^art_5-1]: [RS **241**](https://fedlex.data.admin.ch/eli/cc/1988/223_223_223)
+[^art_5-1]: [RS **241**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6122)
 [^art_5-2]: Nuovo testo giusta l’all. 2 n. 1, in vigore dal 1° gen. 2022 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914); [RU **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); FF **2007** 5397).
-[^art_5-3]: [RS **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); FF **2008** 4673
-[^art_5-4]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_5-5]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
-[^art_5-6]: Nuovo testo giusta l’all. n. II 4 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 ([RU **2018** 5247](https://fedlex.data.admin.ch/eli/oc/2018/801), [**2019** 4631](https://fedlex.data.admin.ch/eli/oc/2019/762); [FF **2015** 7293](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
-[^art_5-7]: [RS **951.31**](https://fedlex.data.admin.ch/eli/cc/2006/822)
-[^art_5-8]: [RS **958.1**](https://fedlex.data.admin.ch/eli/cc/2015/853)
-[^art_5-9]: [RS **954.1**](https://fedlex.data.admin.ch/eli/cc/2018/801)
-[^art_5-10]: Introdotta dall’all. 3 n. II 3 della L del 21 giu. 2013 sulla protezione degli stemmi, in vigore dal 1° gen. 2017 ([RU **2015** 3679](https://fedlex.data.admin.ch/eli/oc/2015/613); [FF **2009** 7425](https://fedlex.data.admin.ch/eli/fga/2009/1471)).
-[^art_5-11]: [RS **232.21**](https://fedlex.data.admin.ch/eli/cc/2015/613)
-[^art_5-12]: [RS **232.22**](https://fedlex.data.admin.ch/eli/cc/1954/1297_1327_1355)
-[^art_5-13]: [RS **232.23**](https://fedlex.data.admin.ch/eli/cc/1962/455_461_475)
+[^art_5-3]: [RS **732.44**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8560)
+[^art_5-4]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_5-5]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_5-6]: [RS **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
+[^art_5-7]: Nuovo testo giusta l’all. n. II 4 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 ([RU **2018** 5247](https://fedlex.data.admin.ch/eli/oc/2018/801), [**2019** 4631](https://fedlex.data.admin.ch/eli/oc/2019/762); [FF **2015** 7293](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
+[^art_5-8]: [RS **951.31**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11533)
+[^art_5-9]: [RS **958.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11626)
+[^art_5-10]: [RS **954.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11589)
+[^art_5-11]: Introdotta dall’all. 3 n. II 3 della L del 21 giu. 2013 sulla protezione degli stemmi, in vigore dal 1° gen. 2017 ([RU **2015** 3679](https://fedlex.data.admin.ch/eli/oc/2015/613); [FF **2009** 7425](https://fedlex.data.admin.ch/eli/fga/2009/1471)).
+[^art_5-12]: [RS **232.21**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5987)
+[^art_5-13]: [RS **232.22**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5989)
+[^art_5-14]: [RS **232.23**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5991)
 
 ##### Art. 6 Tribunale commerciale <a id="art-6"></a>
 
@@ -96,29 +97,49 @@ Salvo che la legge disponga altrimenti, l’organizzazione dei tribunali e delle
 <sup>2</sup> Vi è contenzioso commerciale se:
 
 - a. la controversia si riferisce all’attività commerciale di una parte almeno;
-- b. la decisione del tribunale è impugnabile con ricorso in materia civile al Tribunale federale; e
-- c. le parti risultano iscritte nel registro svizzero di commercio o in un analogo registro estero.
+- b.[^art_6-1] il valore litigioso eccede 30 000 franchi o si tratta di una controversia non patrimoniale;
+- c.[^art_6-2] le parti risultano iscritte come enti giuridici nel registro svizzero di commercio o in un analogo registro estero; e
+- d.[^art_6-3] non si tratta di una controversia derivante da un rapporto di lavoro, di una controversia secondo la legge del 6 ottobre 1989[^art_6-4] sul collocamento o la legge del 24 marzo 1995[^art_6-5] sulla parità dei sessi, né di una controversia in materia di locazione e affitto di abitazioni e locali commerciali o di affitto agricolo.
 
-<sup>3</sup> Se soltanto il convenuto è iscritto nel registro svizzero di commercio o in un analogo registro estero, ma le altre condizioni risultano adempiute, l’attore può scegliere tra il tribunale commerciale e il giudice ordinario.
+<sup>3</sup> Se soltanto il convenuto è iscritto come ente giuridico nel registro svizzero di commercio o in un analogo registro estero, ma le altre condizioni risultano adempiute, l’attore può scegliere tra il tribunale commerciale e il giudice ordinario.[^art_6-6]
 
 <sup>4</sup> I Cantoni possono altresì attribuire al tribunale commerciale il giudizio su:
 
 - a. le controversie di cui all’articolo 5 capoverso 1;
-- b. le controversie in materia di società commerciali e cooperative.
+- b. le controversie in materia di società commerciali e cooperative;
+  le controversie che adempiono le seguenti condizioni:
+  - 1. la controversia si riferisce all’attività commerciale di una parte almeno,
+  - 2. il valore litigioso raggiunge almeno 100 000 franchi,
+  - 3. le parti acconsentono all’attribuzione del giudizio della controversia al tribunale commerciale, e
+  - 4. al momento del consenso almeno una parte ha domicilio, dimora abituale o sede all’estero.
+- c.[^art_6-7]
 
 <sup>5</sup> Il tribunale commerciale è parimenti competente per l’emanazione di provvedimenti cautelari prima della pendenza della causa.
+
+<sup>6</sup> Qualora, in caso di litisconsorzio, non tutti i litisconsorti siano iscritti come enti giuridici nel registro svizzero di commercio o in un analogo registro estero, il tribunale commerciale è competente soltanto se lo è per tutte le azioni.[^art_6-8]
+
+[^art_6-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_6-2]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_6-3]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_6-4]: [RS **823.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9938)
+[^art_6-5]: [RS **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
+[^art_6-6]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_6-7]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_6-8]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 7 Tribunale per le controversie derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie <a id="art-7"></a>
 
 I Cantoni possono designare un tribunale competente a decidere, in istanza cantonale unica, le controversie derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie secondo la legge federale del 18 marzo 1994[^art_7-1] sull’assicurazione malattie.
 
-[^art_7-1]: [RS **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_7-1]: [RS **832.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10133)
 
 ##### Art. 8 Azione diretta davanti all’autorità giudiziaria superiore <a id="art-8"></a>
 
 <sup>1</sup> Nelle controversie patrimoniali in cui il valore litigioso raggiunga almeno 100 000 franchi l’attore, con l’accordo del convenuto, può deferire la causa direttamente all’autorità giudiziaria superiore.
 
-<sup>2</sup> L’autorità giudiziaria superiore giudica in istanza cantonale unica.
+<sup>2</sup> L’autorità giudiziaria superiore giudica in istanza cantonale unica. È parimenti competente per l’emanazione di provvedimenti cautelari prima della pendenza della causa.[^art_8-1]
+
+[^art_8-1]: Per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### Capitolo 2: Competenza per territorio
 
@@ -136,12 +157,13 @@ I Cantoni possono designare un tribunale competente a decidere, in istanza canto
 
 - a. contro una persona fisica, al giudice del suo domicilio;
 - b. contro una persona giuridica, enti o istituti di diritto pubblico oppure società in nome collettivo o in accomandita, al giudice della loro sede;
-- c. contro la Confederazione, alla Corte suprema del Cantone di Berna o al tribunale cantonale del Cantone di domicilio, sede o dimora abituale dell’attore;
+- c.[^art_10-1] contro la Confederazione, al giudice della città di Berna o al giudice del domicilio, della sede o della dimora abituale dell’attore;
 - d. contro un Cantone, a un tribunale del capoluogo cantonale.
 
-<sup>2</sup> Il domicilio si determina secondo il Codice civile[^art_10-1] (CC). L’articolo 24 CC non è tuttavia applicabile.
+<sup>2</sup> Il domicilio si determina secondo il Codice civile[^art_10-2] (CC). L’articolo 24 CC non è tuttavia applicabile.
 
-[^art_10-1]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_10-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_10-2]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ###### Art. 11 Luogo di dimora <a id="art-11"></a>
 
@@ -204,13 +226,13 @@ Per le seguenti azioni e istanze è competente il giudice del domicilio o della 
 - d.[^art_20-1] azioni e istanze secondo la legge federale del 25 settembre 2020[^art_20-2] sulla protezione dei dati (LPD).
 
 [^art_20-1]: Nuovo testo giusta l’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_20-2]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_20-2]: [RS **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 
 ###### Art. 21 Dichiarazione di morte e di scomparsa <a id="art-21"></a>
 
 Per le istanze di dichiarazione di morte o di scomparsa (art. 34–38 CC[^art_21-1]) è imperativo il foro dell’ultimo domicilio conosciuto della persona scomparsa.
 
-[^art_21-1]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_21-1]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ###### Art. 22 Rettificazione dei registri dello stato civile <a id="art-22"></a>
 
@@ -297,7 +319,7 @@ Per le azioni in materia di locazione e di affitto di beni immobili è competent
 
 <sup>2</sup> Per le azioni fondate sulla legge del 6 ottobre 1989[^art_34-1] sul collocamento, proposte da una persona in cerca di impiego o da un lavoratore, oltre al giudice di cui al capoverso 1 è competente anche il giudice del luogo del domicilio d’affari del collocatore o del prestatore con cui è stato concluso il contratto.
 
-[^art_34-1]: [RS **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
+[^art_34-1]: [RS **823.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9938)
 
 ###### Art. 35 Rinuncia ai fori legali <a id="art-35"></a>
 
@@ -326,7 +348,7 @@ Per le azioni di risarcimento del danno in caso di provvedimenti cautelari ingiu
 
 <sup>2</sup> Se l’azione è diretta contro l’Ufficio nazionale di assicurazione (art. 74 della LF del 19 dic. 1958[^art_38-1] sulla circolazione stradale, LCStr) o contro il Fondo nazionale di garanzia (art. 76 LCStr), oltre al giudice di cui al capoverso 1 è competente anche il giudice del luogo di una delle loro succursali.
 
-[^art_38-1]: [RS **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
+[^art_38-1]: [RS **741.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8613)
 
 ###### Art. 38*a*[^art_38a-1] Danni nucleari <a id="art-38a"></a>
 
@@ -361,7 +383,7 @@ Per le azioni di risarcimento del danno in caso di provvedimenti cautelari ingiu
 
 Per le azioni fondate sulla legge del 3 ottobre 2003[^art_42-1] sulla fusione è competente il giudice della sede di uno dei soggetti giuridici coinvolti.
 
-[^art_42-1]: [RS **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
+[^art_42-1]: [RS **221.301**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5917)
 
 ###### Art. 43 Ammortamento di titoli di credito e di polizze assicurative; divieto di pagamento <a id="art-43"></a>
 
@@ -377,7 +399,7 @@ Per le azioni fondate sulla legge del 3 ottobre 2003[^art_42-1] sulla fusione è
 
 Per l’autorizzazione a convocare l’assemblea degli obbligazionisti la competenza per territorio è retta dall’articolo 1165 CO[^art_44-1].
 
-[^art_44-1]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_44-1]: [RS **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 
 ###### Art. 45 Investimenti collettivi <a id="art-45"></a>
 
@@ -389,7 +411,7 @@ Per le azioni degli investitori e del rappresentante della comunità degli inves
 
 Per le azioni fondate sulla legge federale dell’11 aprile 1889[^art_46-1] sulla esecuzione e sul fallimento (LEF) la competenza per territorio è determinata dal presente capitolo, in quanto la LEF non preveda un altro foro.
 
-[^art_46-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_46-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 #### Capitolo 3: Ricusazione
 
@@ -412,7 +434,7 @@ Per le azioni fondate sulla legge federale dell’11 aprile 1889[^art_46-1] sull
 - d. all’emanazione di provvedimenti cautelari;
 - e. alla procedura a tutela dell’unione coniugale.
 
-[^art_47-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_47-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### Art. 48 Obbligo di comunicazione <a id="art-48"></a>
 
@@ -436,7 +458,9 @@ Chi opera in seno a un’autorità giudiziaria e si trova in un caso di possibil
 
 <sup>2</sup> Le prove già esperite ma non più ripetibili possono essere nondimeno prese in considerazione.
 
-<sup>3</sup> Se il motivo di ricusazione è scoperto soltanto dopo la chiusura del procedimento, si applicano le disposizioni sulla revisione.
+<sup>3</sup> Se il motivo di ricusazione è scoperto soltanto dopo la chiusura del procedimento e non è più disponibile alcun altro mezzo d’impugnazione, si applicano le disposizioni sulla revisione.[^art_51-1]
+
+[^art_51-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### Titolo terzo: Principi di procedura e presupposti processuali
 
@@ -444,13 +468,21 @@ Chi opera in seno a un’autorità giudiziaria e si trova in un caso di possibil
 
 ##### Art. 52 Comportamento secondo buona fede <a id="art-52"></a>
 
-Tutte le persone che partecipano al procedimento devono comportarsi secondo buona fede.
+<sup>1</sup> Tutte le persone che partecipano al procedimento devono comportarsi secondo buona fede.
+
+<sup>2</sup> Le indicazioni errate riguardo ai mezzi di impugnazione possono essere fatte valere nei confronti di qualsiasi giudice in quanto comportino un vantaggio per la parte che se ne prevale.[^art_52-1]
+
+[^art_52-1]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 53 Diritto di essere sentiti <a id="art-53"></a>
 
 <sup>1</sup> Le parti hanno il diritto di essere sentite.
 
 <sup>2</sup> Le parti hanno segnatamente il diritto di consultare gli atti e di farsene rilasciare copia, sempre che preponderanti interessi pubblici o privati non vi si oppongano.
+
+<sup>3</sup> Hanno il diritto di esprimersi su tutti gli atti di causa della controparte. A tal fine il giudice impartisce loro un termine di almeno dieci giorni. Decorso infruttuosamente tale termine, si considera che vi abbiano rinunciato.[^art_53-1]
+
+[^art_53-1]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 54 Pubblicità del procedimento <a id="art-54"></a>
 
@@ -519,13 +551,14 @@ Se le parti hanno pattuito di sottoporre ad arbitrato una controversia compromet
 
 #### Art. 63 Pendenza della causa in caso di incompetenza e di errato tipo di procedura <a id="art-63"></a>
 
-<sup>1</sup> Se l’atto ritirato o respinto per incompetenza del giudice o dell’autorità di conciliazione aditi è riproposto entro un mese davanti al giudice o all’autorità competenti, la causa si considera pendente dal giorno in cui l’atto fu proposto la prima volta.
+<sup>1</sup> Se l’atto ritirato o respinto per incompetenza del giudice o dell’autorità di conciliazione aditi è riproposto entro un mese davanti al giudice o all’autorità competenti, o inoltrato conformemente all’articolo 143 capoverso 1<sup>bis</sup>, la causa si considera pendente dal giorno in cui l’atto fu proposto la prima volta.[^art_63-1]
 
 <sup>2</sup> Lo stesso vale se l’azione fu promossa in errato tipo di procedura.
 
-<sup>3</sup> Sono fatti salvi gli speciali termini legali d’azione previsti dalla LEF[^art_63-1].
+<sup>3</sup> Sono fatti salvi gli speciali termini legali d’azione previsti dalla LEF[^art_63-2].
 
-[^art_63-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_63-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_63-2]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 #### Art. 64 Effetti della pendenza della causa <a id="art-64"></a>
 
@@ -576,8 +609,8 @@ Ha capacità di essere parte chi gode dei diritti civili o è legittimato ad ess
 
 <sup>4</sup> Il giudice può ordinare la comparizione personale delle parti rappresentate.
 
-[^art_68-1]: [RS **935.61**](https://fedlex.data.admin.ch/eli/cc/2002/153)
-[^art_68-2]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_68-1]: [RS **935.61**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11119)
+[^art_68-2]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### Art. 69 Parte incapace di condurre la propria causa <a id="art-69"></a>
 
@@ -595,13 +628,17 @@ Ha capacità di essere parte chi gode dei diritti civili o è legittimato ad ess
 
 <sup>2</sup> Gli atti processuali tempestivi di un litisconsorte vincolano anche i litisconsorti rimasti silenti; sono eccettuate le impugnazioni.
 
-##### Art. 71 Litisconsorzio facoltativo <a id="art-71"></a>
+##### Art. 71[^art_71-1] Litisconsorzio facoltativo <a id="art-71"></a>
 
-<sup>1</sup> Più persone possono agire o essere convenute congiuntamente se si tratta di statuire su diritti o obblighi che si fondano su fatti o titoli giuridici simili.
+<sup>1</sup> Più persone possono agire o essere convenute congiuntamente se:
 
-<sup>2</sup> Il litisconsorzio facoltativo è escluso se alle singole azioni non è applicabile lo stesso tipo di procedura.
+- a. si tratta di statuire su diritti o obblighi che si fondano su fatti o titoli giuridici simili;
+- b. alle singole azioni è applicabile lo stesso tipo di procedura; e
+- c. il giudice adito è competente per materia per ciascuna pretesa.
 
-<sup>3</sup> Ciascun litisconsorte può condurre la propria causa indipendentemente dagli altri.
+<sup>2</sup> Ciascun litisconsorte può condurre la propria causa indipendentemente dagli altri.
+
+[^art_71-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 72 Rappresentante comune <a id="art-72"></a>
 
@@ -669,21 +706,30 @@ Si applica per analogia l’articolo 77.
 
 ###### Art. 81 Principi <a id="art-81"></a>
 
-<sup>1</sup> La parte che denuncia la lite può far valere davanti al giudice adito con l’azione principale le pretese che in caso di soccombenza ritiene di avere contro il terzo chiamato in causa.
+<sup>1</sup> La parte che denuncia la lite può chiedere al giudice adito con l’azione principale di statuire sulle pretese che, in caso di soccombenza, ritiene di avere contro il terzo chiamato in causa, o teme che questi faccia valere nei suoi confronti, se:
+
+- a. le pretese sono materialmente connesse con l’azione principale;
+- b. il giudice adito è competente per materia per tali pretese; e
+- c. l’azione principale e le pretese vanno giudicate in procedura ordinaria.[^art_81-1]
 
 <sup>2</sup> Il terzo non può a sua volta chiamare altri in causa.
 
-<sup>3</sup> L’azione di chiamata in causa è improponibile in procedura semplificata o sommaria.
+<sup>3</sup> …[^art_81-2]
+
+[^art_81-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_81-2]: Abrogato dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), con effetto dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 82 Procedura <a id="art-82"></a>
 
-<sup>1</sup> La parte che intende proporre azione di chiamata in causa deve farne istanza nell’ambito della risposta alla petizione o nell’ambito della replica nel processo principale. Le conclusioni ch’essa si propone di opporre al terzo denunciato devono essere indicate e succintamente motivate.
+<sup>1</sup> La parte che intende proporre azione di chiamata in causa deve farne istanza nell’ambito della risposta alla petizione o nell’ambito della replica nel processo principale. Le conclusioni ch’essa si propone di opporre al terzo denunciato devono essere indicate e succintamente motivate. Non devono essere quantificate se riguardano la prestazione ch’essa sarebbe condannata a fornire nel processo principale.[^art_82-1]
 
 <sup>2</sup> Il giudice dà alla controparte e al terzo denunciato l’opportunità di presentare le proprie osservazioni.
 
 <sup>3</sup> Se l’azione di chiamata in causa è ammessa, il giudice determina il momento e l’estensione del pertinente scambio di scritti; è fatto salvo l’articolo 125.
 
 <sup>4</sup> La decisione circa l’ammissibilità dell’azione è impugnabile mediante reclamo.
+
+[^art_82-1]: Terzo per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### Capitolo 6: Sostituzione di parte
 
@@ -709,7 +755,9 @@ Si applica per analogia l’articolo 77.
 
 <sup>1</sup> Se non è possibile o non si può ragionevolmente esigere che l’entità della pretesa sia precisata già all’inizio del processo, l’attore può promuovere un’azione creditoria senza quantificare il valore litigioso. Deve tuttavia indicare un valore minimo quale valore litigioso provvisorio.
 
-<sup>2</sup> L’attore deve precisare l’entità della pretesa appena sia in grado di farlo dopo l’assunzione delle prove o dopo che il convenuto ha fornito informazioni in merito. Il giudice adito rimane competente anche se il valore litigioso eccede la sua competenza per materia.
+<sup>2</sup> Dopo l’assunzione delle prove o dopo che le parti o terzi hanno fornito informazioni in merito, il giudice impartisce alle parti un termine per precisare l’entità della pretesa.[^art_85-1] Il giudice adito rimane competente anche se il valore litigioso eccede la sua competenza per materia.
+
+[^art_85-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### Art. 86 Azione parziale <a id="art-86"></a>
 
@@ -737,10 +785,14 @@ Con l’azione d’accertamento l’attore chiede che sia accertata giudizialmen
 
 #### Art. 90 Cumulo di azioni <a id="art-90"></a>
 
-L’attore può riunire in un’unica azione più pretese contro una medesima parte se:
+<sup>1</sup> L’attore può riunire in un’unica azione più pretese contro una medesima parte se:
 
 - a. per ciascuna di esse è competente per materia il giudice adito; e
 - b. risulta applicabile la stessa procedura.
+
+<sup>2</sup> Il cumulo di azioni è pure ammesso quando la competenza per materia o il tipo di procedura differiscono soltanto a causa del valore litigioso. Se risultano applicabili procedure diverse, le pretese sono giudicate in procedura ordinaria.[^art_90-1]
+
+[^art_90-1]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### Titolo settimo: Valore litigioso
 
@@ -768,6 +820,16 @@ L’attore può riunire in un’unica azione più pretese contro una medesima pa
 
 <sup>2</sup> Per la determinazione delle spese giudiziarie, i valori litigiosi vengono sommati, eccetto che azione e domanda riconvenzionale si escludano vicendevolmente.
 
+<sup>3</sup> Se l’azione principale è un’azione parziale, le spese giudiziarie sono determinate esclusivamente in base al valore litigioso dell’azione principale.[^art_94-1]
+
+[^art_94-1]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
+#### Art. 94*a*[^art_94a-1] Azione collettiva <a id="art-94a"></a>
+
+In caso di azione collettiva, se le parti non si accordano in merito al valore litigioso oppure le loro indicazioni in proposito sono manifestamente errate, il giudice determina il valore litigioso secondo il proprio apprezzamento, in funzione degli interessi dei singoli membri del gruppo di persone in questione e dell’importanza della causa.
+
+[^art_94a-1]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
 ### Titolo ottavo: Spese giudiziarie e gratuito patrocinio
 
 #### Capitolo 1: Spese giudiziarie
@@ -793,17 +855,31 @@ L’attore può riunire in un’unica azione più pretese contro una medesima pa
 - b. le spese per la rappresentanza professionale in giudizio;
 - c. in casi motivati, un’adeguata indennità d’inconvenienza qualora una parte non sia rappresentata professionalmente in giudizio.
 
-##### Art. 96 Tariffe <a id="art-96"></a>
+##### Art. 96[^art_96-1] Tariffe e distrazione delle spese ripetibili <a id="art-96"></a>
 
-I Cantoni stabiliscono le tariffe per le spese giudiziarie.
+<sup>1</sup> I Cantoni stabiliscono le tariffe per le spese giudiziarie. È fatta salva la normativa in materia di tasse ai sensi dell’articolo 16 capoverso 1 LEF[^art_96-2].
+
+<sup>2</sup> I Cantoni possono prevedere che l’avvocato ha un diritto esclusivo agli onorari e spese assegnati a titolo di spese ripetibili.
+
+[^art_96-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_96-2]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### Art. 97 Informazione circa le spese giudiziarie <a id="art-97"></a>
 
 Il giudice informa la parte non patrocinata da un avvocato sull’importo presumibile delle spese giudiziarie, nonché sul gratuito patrocinio.
 
-##### Art. 98 Anticipazione delle spese <a id="art-98"></a>
+##### Art. 98[^art_98-1] Anticipazione delle spese <a id="art-98"></a>
 
-Il giudice può esigere che l’attore anticipi un importo a copertura parziale o totale delle spese processuali presumibili.
+<sup>1</sup> Il giudice e l’autorità di conciliazione possono esigere che l’attore anticipi un importo a copertura della metà al massimo delle spese processuali presumibili.
+
+<sup>2</sup> Possono esigere l’anticipazione di un importo a copertura della totalità delle spese processuali presumibili:
+
+- a. nei procedimenti di cui all’articolo 6 capoverso 4 lettera c e all’articolo 8;
+- b. nella procedura di conciliazione;
+- c. nella procedura sommaria, eccettuati i provvedimenti cautelari di cui all’articolo 248 lettera d e le cause del diritto di famiglia di cui agli articoli 271, 276, 302 e 305;
+- d. nella procedura di ricorso.
+
+[^art_98-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 99 Cauzione per le spese ripetibili <a id="art-99"></a>
 
@@ -824,7 +900,7 @@ Il giudice può esigere che l’attore anticipi un importo a copertura parziale 
 - d.[^art_99-1] nella procedura relativa a una controversia secondo la LPD[^art_99-2].
 
 [^art_99-1]: Introdotta dall’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_99-2]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_99-2]: [RS **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 
 ##### Art. 100 Genere e entità della cauzione <a id="art-100"></a>
 
@@ -876,7 +952,9 @@ Le decisioni in materia di anticipazione delle spese e di prestazione della cauz
 
 <sup>2</sup> In caso di soccombenza parziale reciproca, le spese giudiziarie sono ripartite secondo l’esito della procedura.
 
-<sup>3</sup> Se al processo partecipano più persone come parti principali o parti accessorie, il giudice ne determina la rispettiva quota di spese giudiziarie. Può anche decidere che tutte rispondano solidalmente.
+<sup>3</sup> Se al processo partecipano più persone come parti principali o parti accessorie, il giudice ne determina la rispettiva quota di spese giudiziarie in ragione della loro partecipazione. In caso di litisconsorzio necessario, può anche decidere che tutte rispondano solidalmente.[^art_106-1]
+
+[^art_106-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 107 Ripartizione secondo equità <a id="art-107"></a>
 
@@ -914,11 +992,14 @@ La decisione in materia di spese è impugnabile a titolo indipendente soltanto m
 
 ##### Art. 111 Liquidazione delle spese giudiziarie <a id="art-111"></a>
 
-<sup>1</sup> Le spese processuali sono compensate con gli anticipi prestati dalle parti. L’eventuale scoperto è a carico di chi è condannato a pagare le spese.
+<sup>1</sup> Le spese processuali sono compensate con gli anticipi prestati dalle parti nei casi in cui la parte che ha prestato un anticipo è condannata a pagare le spese. Negli altri casi, l’anticipo è rimborsato. L’importo che non fosse coperto dagli anticipi è a carico della parte condannata a pagare le spese.[^art_111-1]
 
-<sup>2</sup> La parte condannata a pagare le spese deve rimborsare all’altra gli anticipi prestati e pagarle le ripetibili assegnate dal giudice.
+<sup>2</sup> La parte condannata a pagare le spese deve pagare all’altra le ripetibili assegnate dal giudice.[^art_111-2]
 
 <sup>3</sup> Sono fatte salve le disposizioni sul gratuito patrocinio.
+
+[^art_111-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_111-2]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 112 Dilazione, condono, prescrizione e interessi delle spese processuali <a id="art-112"></a>
 
@@ -944,13 +1025,13 @@ La decisione in materia di spese è impugnabile a titolo indipendente soltanto m
 - f. derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie secondo la legge federale del 18 marzo 1994[^art_113-5] sull’assicurazione malattie;
 - g.[^art_113-6] secondo la LPD[^art_113-7].
 
-[^art_113-1]: [RS **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
-[^art_113-2]: [RS **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
-[^art_113-3]: [RS **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
-[^art_113-4]: [RS **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
-[^art_113-5]: [RS **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_113-1]: [RS **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
+[^art_113-2]: [RS **151.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4926)
+[^art_113-3]: [RS **823.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9938)
+[^art_113-4]: [RS **822.14**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9904)
+[^art_113-5]: [RS **832.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10133)
 [^art_113-6]: Introdotta dall’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_113-7]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_113-7]: [RS **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 
 ##### Art. 114 Procedura decisionale <a id="art-114"></a>
 
@@ -964,15 +1045,15 @@ Nella procedura decisionale non sono addossate spese processuali per le controve
 - f.[^art_114-6] per violenze, minacce o insidie secondo l’articolo 28*b* CC[^art_114-7] o riguardanti la sorveglianza elettronica secondo l’articolo 28*c* CC;
 - g.[^art_114-8] secondo la LPD[^art_114-9].
 
-[^art_114-1]: [RS **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
-[^art_114-2]: [RS **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
-[^art_114-3]: [RS **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
-[^art_114-4]: [RS **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
-[^art_114-5]: [RS **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_114-1]: [RS **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
+[^art_114-2]: [RS **151.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4926)
+[^art_114-3]: [RS **823.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9938)
+[^art_114-4]: [RS **822.14**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9904)
+[^art_114-5]: [RS **832.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10133)
 [^art_114-6]: Introdotta dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 ([RU **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6267](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
-[^art_114-7]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_114-7]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 [^art_114-8]: Introdotta dall’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_114-9]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_114-9]: [RS **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 
 ##### Art. 115 Condanna alle spese <a id="art-115"></a>
 
@@ -980,7 +1061,7 @@ Nella procedura decisionale non sono addossate spese processuali per le controve
 
 <sup>2</sup> Per le controversie di cui all’articolo 114 lettera f le spese processuali possono essere addossate alla parte soccombente se contro di essa è stato ordinato un divieto secondo l’articolo 28*b* CC[^art_115-1] o una sorveglianza elettronica secondo l’articolo 28*c* CC.[^art_115-2]
 
-[^art_115-1]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_115-1]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 [^art_115-2]: Introdotto dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 ([RU **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6267](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
 ##### Art. 116 Esenzione dalle spese secondo il diritto cantonale <a id="art-116"></a>
@@ -1006,9 +1087,11 @@ Ha diritto al gratuito patrocinio chiunque:
 - b. l’esenzione dalle spese processuali;
 - c. la designazione di un patrocinatore d’ufficio, se necessario per tutelare i diritti dell’interessato, segnatamente se la controparte è patrocinata da un avvocato; il patrocinatore può essere designato già per la preparazione del processo.
 
-<sup>2</sup> Il gratuito patrocinio può essere concesso integralmente o in parte.
+<sup>2</sup> Il gratuito patrocinio può essere concesso integralmente o in parte. Può essere concesso anche per l’assunzione di prove a titolo cautelare.[^art_118-1]
 
 <sup>3</sup> Il gratuito patrocinio non esenta dal pagamento delle ripetibili alla controparte.
+
+[^art_118-1]: Per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 119 Istanza e procedura <a id="art-119"></a>
 
@@ -1098,7 +1181,14 @@ Per semplificare il processo il giudice può segnatamente:
 
 ###### Art. 129 <a id="art-129"></a>
 
-Il procedimento si svolge nella lingua ufficiale del Cantone. In presenza di più lingue ufficiali i Cantoni emanano le necessarie disposizioni.
+<sup>1</sup> Il procedimento si svolge nella lingua ufficiale del Cantone. In presenza di più lingue ufficiali i Cantoni emanano le necessarie disposizioni.
+
+<sup>2</sup> Il diritto cantonale può prevedere che, su richiesta di tutte le parti, siano utilizzate le seguenti lingue:
+
+- a. un’altra lingua nazionale, fermo restando che nessuna parte può rinunciare a priori alla lingua del procedimento ai sensi del capoverso 1;
+- b. l’inglese davanti al tribunale commerciale, o davanti al giudice ordinario, nel contenzioso commerciale internazionale ai sensi dell’articolo 6 capoverso 4 lettera c.[^art_129-1]
+
+[^art_129-1]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Sezione 2: Atti scritti delle parti
 
@@ -1113,7 +1203,7 @@ Il procedimento si svolge nella lingua ufficiale del Cantone. In presenza di pi�
 - c. le condizioni alle quali può essere richiesta la trasmissione successiva di documenti cartacei in caso di problemi tecnici.
 
 [^art_130-1]: Nuovo testo giusta l’all. n. II 5 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 ([RU **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [FF **2014** 913](https://fedlex.data.admin.ch/eli/fga/2014/171)).
-[^art_130-2]: [RS **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
+[^art_130-2]: [RS **943.03**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11301)
 
 ###### Art. 131 Numero delle copie <a id="art-131"></a>
 
@@ -1136,10 +1226,12 @@ La citazione contiene:
 - a. il nome e l’indirizzo della persona citata;
 - b. l’oggetto della causa e le parti;
 - c. la qualità nella quale la persona è citata;
-- d. il luogo, la data e l’ora della prevista comparizione;
+- d.[^art_133-1] il luogo, la data e l’ora in cui la persona citata deve comparire, o essere dispo-nibile in caso d’impiego di strumenti elettronici di trasmissione audiovisiva;
 - e. l’atto processuale per il quale la persona è citata;
 - f. le conseguenze in caso di mancata comparizione;
 - g. la data della citazione medesima e la firma dell’autorità citante.
+
+[^art_133-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 134 Termine <a id="art-134ter"></a>
 
@@ -1191,7 +1283,7 @@ Se una parte è rappresentata, le notificazioni sono fatte al rappresentante.
 - d. il momento in cui la citazione, l’ordinanza o la decisione è considerata notificata.
 
 [^art_139-1]: Nuovo testo giusta l’all. n. II 5 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 ([RU **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [FF **2014** 913](https://fedlex.data.admin.ch/eli/fga/2014/171)).
-[^art_139-2]: [RS **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
+[^art_139-2]: [RS **943.03**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11301)
 
 ###### Art. 140 Recapito <a id="art-140"></a>
 
@@ -1207,6 +1299,30 @@ Il giudice può invitare le parti con domicilio o sede all’estero a designare 
 
 <sup>2</sup> La notificazione è considerata avvenuta il giorno della pubblicazione.
 
+##### Sezione 5:[^sezione_5_impiego_di_strumenti_elettroni-1] Impiego di strumenti elettronici di trasmissione audiovisiva
+
+[^sezione_5_impiego_di_strumenti_elettroni-1]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
+###### Art. 141*a* Principi <a id="art-141a"></a>
+
+<sup>1</sup> Il giudice può, su richiesta o d’ufficio, compiere atti processuali orali mediante strumenti elettronici di trasmissione audiovisiva, segnatamente mediante videoconferenza, o permettere alle persone che partecipano al procedimento di farlo mediante tali strumenti, sempre che la legge non disponga altrimenti e che tutte le parti vi acconsentano.
+
+<sup>2</sup> In quanto il presente Codice esiga la comparizione personale delle parti, l’impiego degli strumenti elettronici è ammesso soltanto se queste vi acconsentono e preponderanti interessi pubblici o privati non vi si oppongono.
+
+<sup>3</sup> In quanto il presente Codice preveda che un’udienza è pubblica, il giudice deve consentire a chi ne fa richiesta di seguirla in loco. Può anche consentire di seguirla mediante strumenti elettronici senza previa richiesta.
+
+###### Art. 141*b* Condizioni <a id="art-141b"></a>
+
+<sup>1</sup> L’impiego degli strumenti elettronici di trasmissione audiovisiva è ammesso soltanto se:
+
+- a. il suono e l’immagine pervengono simultaneamente a tutti i partecipanti all’atto processuale;
+- b. gli esami testimoniali, l’interrogatorio e le deposizioni delle parti e l’audizione di altre persone sono registrati, fermo restando che negli altri casi l’udienza può eccezionalmente essere registrata su richiesta o d’ufficio in quanto non serva esclusivamente a esporre liberamente l’oggetto litigioso o a tentare un’intesa tra le parti; e
+- c. sono garantite la protezione e la sicurezza dei dati.
+
+<sup>2</sup> Con il consenso dei diretti interessati, si può eccezionalmente rinunciare alla trasmissione dell’immagine se un’urgenza particolare o altre circostanze speciali del caso specifico lo esigono.
+
+<sup>3</sup> Il Consiglio federale disciplina le condizioni tecniche e i requisiti in materia di protezione e sicurezza dei dati.
+
 #### Capitolo 3: Termini, inosservanza e restituzione
 
 ##### Sezione 1: Termini
@@ -1215,19 +1331,26 @@ Il giudice può invitare le parti con domicilio o sede all’estero a designare 
 
 <sup>1</sup> I termini la cui decorrenza dipende da una comunicazione o dal verificarsi di un evento decorrono a partire dal giorno successivo.
 
+<sup>1bis</sup> Se una notificazione avviene per invio postale ordinario ai sensi dell’articolo 138 capoverso 4 un sabato, una domenica o un giorno che nel luogo del tribunale è riconosciuto festivo dal diritto federale o cantonale, la comunicazione secondo il capoverso 1 è considerata avvenuta il primo giorno feriale seguente.[^art_142-1]
+
 <sup>2</sup> Il termine fissato in mesi scade, nell’ultimo mese, il giorno corrispondente per numero a quello della decorrenza. Mancando tale giorno nell’ultimo mese, il termine scade l’ultimo giorno di detto mese.
 
 <sup>3</sup> Se l’ultimo giorno del termine è un sabato, una domenica o un giorno che nel luogo del tribunale è riconosciuto festivo dal diritto federale o cantonale, il termine scade il primo giorno feriale seguente.
+
+[^art_142-1]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 143 Osservanza <a id="art-143"></a>
 
 <sup>1</sup> Gli atti scritti devono essere consegnati al tribunale oppure, all’indirizzo di questo, alla posta svizzera o a una rappresentanza diplomatica o consolare svizzera il più tardi l’ultimo giorno del termine.
 
-<sup>2</sup> In caso di trasmissione per via elettronica, per l’osservanza di un termine fa stato il momento in cui è rilasciata la ricevuta attestante che la parte ha eseguito tutte le operazioni necessarie per la trasmissione.[^art_143-1]
+<sup>1bis</sup> Gli atti scritti consegnati entro il termine ma indirizzati per errore a un tribunale svizzero incompetente sono considerati consegnati tempestivamente. Se è competente un altro tribunale svizzero, il tribunale incompetente gli inoltra d’ufficio gli atti scritti.[^art_143-1]
+
+<sup>2</sup> In caso di trasmissione per via elettronica, per l’osservanza di un termine fa stato il momento in cui è rilasciata la ricevuta attestante che la parte ha eseguito tutte le operazioni necessarie per la trasmissione.[^art_143-2]
 
 <sup>3</sup> Il termine per un pagamento al tribunale è osservato se l’importo dovuto è versato alla posta svizzera, oppure addebitato a un conto postale o bancario in Svizzera, in favore del tribunale, il più tardi l’ultimo giorno del termine.
 
-[^art_143-1]: Nuovo testo giusta l’all. n. II 5 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 ([RU **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [FF **2014** 913](https://fedlex.data.admin.ch/eli/fga/2014/171)).
+[^art_143-1]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_143-2]: Nuovo testo giusta l’all. n. II 5 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 ([RU **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [FF **2014** 913](https://fedlex.data.admin.ch/eli/fga/2014/171)).
 
 ###### Art. 144 Proroga <a id="art-144"></a>
 
@@ -1250,9 +1373,10 @@ Il giudice può invitare le parti con domicilio o sede all’estero a designare 
 
 <sup>3</sup> Le parti sono rese attente alle eccezioni di cui al capoverso 2.
 
-<sup>4</sup> Sono fatte salve le disposizioni della LEF[^art_145-1] sulle ferie e sospensioni.
+<sup>4</sup> Le disposizioni del presente Codice sulla sospensione dei termini si applicano alle azioni fondate sulla LEF[^art_145-1] che devono essere proposte al giudice. Non si applicano al ricorso all’autorità di vigilanza.[^art_145-2]
 
-[^art_145-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_145-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
+[^art_145-2]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 146 Effetti della sospensione dei termini <a id="art-146"></a>
 
@@ -1278,9 +1402,11 @@ Il giudice può invitare le parti con domicilio o sede all’estero a designare 
 
 <sup>3</sup> Se vi è è già stata pronuncia del giudice, la restituzione del termine non può più essere domandata trascorsi sei mesi dal passaggio in giudicato.
 
-###### Art. 149 Procedura di restituzione <a id="art-149"></a>
+###### Art. 149[^art_149-1] Procedura di restituzione <a id="art-149"></a>
 
-Il giudice dà alla controparte l’opportunità di presentare le proprie osservazioni e decide definitivamente.
+Il giudice dà alla controparte l’opportunità di presentare le proprie osservazioni e decide definitivamente, eccetto che il rifiuto della restituzione comporti la perdita definitiva del diritto in questione.
+
+[^art_149-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### Titolo decimo: Prova
 
@@ -1358,7 +1484,7 @@ Se una persona giuridica è parte, nella procedura probatoria i suoi organi sono
 <sup>3</sup> I terzi tenuti a cooperare hanno diritto a un adeguato indennizzo.
 
 [^art_160-1]: Nuovo testo giusta n. I 4 della LF del 28 set. 2012 che adegua disposizioni di diritto procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 ([RU **2013** 847](https://fedlex.data.admin.ch/eli/oc/2013/177); [FF **2011** 7255](https://fedlex.data.admin.ch/eli/fga/2011/1435)).
-[^art_160-2]: [RS **935.62**](https://fedlex.data.admin.ch/eli/cc/2011/312)
+[^art_160-2]: [RS **935.62**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11120)
 
 ###### Art. 161 Informazione <a id="art-161"></a>
 
@@ -1381,7 +1507,7 @@ Dal legittimo rifiuto di cooperare di una parte o di un terzo il giudice non pu�
 
 <sup>2</sup> I depositari di altri segreti legalmente protetti possono rifiutarsi di cooperare qualora rendano verosimile che l’interesse al mantenimento del segreto prevale su quello all’accertamento della verità.
 
-[^art_163-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_163-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 ###### Art. 164 Rifiuto indebito <a id="art-164"></a>
 
@@ -1419,7 +1545,7 @@ Se una parte si rifiuta indebitamente di cooperare, il giudice ne tiene conto ne
 
 <sup>3</sup> Sono fatte salve le disposizioni speciali concernenti la comunicazione di dati previste dalla legislazione in materia di assicurazioni sociali.
 
-[^art_166-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_166-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 [^art_166-2]: Nuovo testo giusta l’all. 1 n. 5 della L del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2023 ([RU **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232), [750](https://fedlex.data.admin.ch/eli/oc/2022/750); [FF **2017** 2563](https://fedlex.data.admin.ch/eli/fga/2017/647)).
 [^art_166-3]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 ([RU **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 489](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
@@ -1436,7 +1562,25 @@ Se una parte si rifiuta indebitamente di cooperare, il giudice ne tiene conto ne
 
 <sup>3</sup> Il terzo può impugnare la decisione del giudice mediante reclamo.
 
-[^art_167-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_167-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+
+##### Sezione 4:[^sezione_4_rifiuto_di_cooperare_riguardo_-1] Rifiuto di cooperare riguardo all’attività del servizio giuridico interno di un’impresa
+
+[^sezione_4_rifiuto_di_cooperare_riguardo_-1]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
+###### Art. 167*a* <a id="art-167a"></a>
+
+<sup>1</sup> Una parte può rifiutarsi di cooperare e di produrre documenti riguardo all’attività del proprio servizio giuridico interno se:
+
+- a. è iscritta quale ente giuridico nel registro svizzero di commercio o in un analogo registro estero;
+- b. il servizio giuridico è diretto da una persona titolare di una patente cantonale di avvocato o che soddisfa nel proprio Stato di provenienza i requisiti professionali richiesti per l’esercizio dell’avvocatura; e
+- c. l’attività in questione, qualora fosse svolta da un avvocato, sarebbe considerata come specifica dell’esercizio della sua professione.
+
+<sup>2</sup> Un terzo può rifiutarsi di cooperare e di produrre documenti riguardo alla propria attività in seno al servizio giuridico interno di un’impresa alle condizioni di cui al capoverso 1.
+
+<sup>3</sup> Le parti e i terzi possono impugnare le decisioni sul rifiuto di cooperare di cui ai capoversi 1 e 2 mediante reclamo.
+
+<sup>4</sup> Le spese per le controversie concernenti il diritto di rifiutarsi di cooperare di cui ai capoversi 1 e 2 sono addossate alla parte o al terzo che si prevale di tale diritto.
 
 #### Capitolo 3: Mezzi di prova
 
@@ -1469,6 +1613,12 @@ Chi non è parte può testimoniare sui fatti che ha percepito in modo diretto.
 
 <sup>3</sup> La testimonianza può essere assunta nel luogo di dimora del testimone. Le parti ne sono tempestivamente informate.
 
+###### Art. 170*a*[^art_170a-1] Esame testimoniale mediante videoconferenza <a id="art-170a"></a>
+
+Il giudice può procedere a un esame testimoniale mediante videoconferenza o altri strumenti elettronici di trasmissione audiovisiva se preponderanti interessi pubblici o privati, segnatamente la sicurezza del testimone, non vi si oppongono; il giudice e gli altri partecipanti al procedimento possono sia essere fisicamente presenti alla relativa udienza sia collegarsi singolarmente anch’essi mediante tali strumenti elettronici di trasmissione.
+
+[^art_170a-1]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
 ###### Art. 171 Forma dell’esame testimoniale <a id="art-171"></a>
 
 <sup>1</sup> Prima dell’audizione il testimone è esortato a dire la verità; se ha già compiuto i 14 anni, è inoltre reso attento alle conseguenze penali della falsa testimonianza (art. 307 CP[^art_171-1]).
@@ -1479,7 +1629,7 @@ Chi non è parte può testimoniare sui fatti che ha percepito in modo diretto.
 
 <sup>4</sup> Il giudice non consente al testimone di presenziare ad altre udienze fintanto che non lo ritenga pienamente escusso.
 
-[^art_171-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_171-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 ###### Art. 172 Contenuto dell’esame testimoniale <a id="art-172"></a>
 
@@ -1507,16 +1657,28 @@ A un testimone con conoscenze peritali il giudice può altresì porre domande at
 
 <sup>2</sup> Le deposizioni possono inoltre essere registrate anche su supporto sonoro o video oppure mediante altri strumenti tecnici appropriati.
 
-<sup>3</sup> Se durante un’udienza le deposizioni sono registrate mediante strumenti tecnici secondo il capoverso 2, il giudice unico, il collegio giudicante o il membro dello stesso che procede all’esame testimoniale può rinunciare a leggere o a dare da leggere il verbale al testimone e a farglielo firmare. Le registrazioni sono acquisite agli atti e conservate assieme al verbale.[^art_176-2]
+<sup>3</sup> …[^art_176-2]
 
 [^art_176-1]: Nuovo testo giusta il n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 ([RU **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [FF **2012** 5043](https://fedlex.data.admin.ch/eli/fga/2012/860)[5055](https://fedlex.data.admin.ch/eli/fga/2012/862)).
-[^art_176-2]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 ([RU **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [FF **2012** 5043](https://fedlex.data.admin.ch/eli/fga/2012/860)[5055](https://fedlex.data.admin.ch/eli/fga/2012/862)).
+[^art_176-2]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione) ([RU **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [FF **2012** 5043](https://fedlex.data.admin.ch/eli/fga/2012/860)[5055](https://fedlex.data.admin.ch/eli/fga/2012/862)). Abrogato dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), con effetto dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
+###### Art. 176*a*[^art_176a-1] Verbalizzazione in caso di registrazione <a id="art-176a"></a>
+
+Se durante un’udienza le deposizioni sono registrate mediante strumenti tecnici, alla verbalizzazione si applicano le seguenti deroghe:
+
+- a. il verbale può essere redatto successivamente, in base alle registrazioni;
+- b. il giudice unico, il collegio giudicante o il membro dello stesso che procede all’esame testimoniale può rinunciare a leggere o a dare da leggere il verbale al testimone e a farglielo firmare;
+- c. le registrazioni sono acquisite agli atti.
+
+[^art_176a-1]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Sezione 3: Documenti
 
-###### Art. 177 Definizione <a id="art-177"></a>
+###### Art. 177[^art_177-1] Definizione <a id="art-177"></a>
 
-Sono documenti gli atti come scritti, disegni, piani, fotografie, film, registrazioni sonore, archivi elettronici e simili, idonei a provare fatti giuridicamente rilevanti.
+Sono documenti gli atti idonei a provare fatti giuridicamente rilevanti, come scritti, disegni, piani, fotografie, film, registrazioni sonore, archivi elettronici e simili, nonché le perizie private delle parti.
+
+[^art_177-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 178 Autenticità <a id="art-178"></a>
 
@@ -1564,7 +1726,7 @@ L’ispezione è verbalizzata. Se del caso il verbale è completato con piani, d
 
 <sup>3</sup> Il perito ha diritto d’essere remunerato. La decisione del giudice sulla remunerazione del perito è impugnabile mediante reclamo.
 
-[^art_184-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_184-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 ###### Art. 185 Mandato <a id="art-185"></a>
 
@@ -1582,13 +1744,16 @@ L’ispezione è verbalizzata. Se del caso il verbale è completato con piani, d
 
 ###### Art. 187 Presentazione della perizia <a id="art-187"></a>
 
-<sup>1</sup> Il giudice può ordinare la presentazione di una perizia orale o scritta. Può inoltre far obbligo al perito di illustrare nel corso di un’udienza la perizia scritta.
+<sup>1</sup> Il giudice può ordinare la presentazione di una perizia orale o scritta. Può inoltre far obbligo al perito di illustrare nel corso di un’udienza la perizia scritta. L’articolo 170*a* si applica per analogia.[^art_187-1]
 
-<sup>2</sup> La perizia orale è verbalizzata in applicazione analogica dell’articolo 176.
+<sup>2</sup> La perizia orale è verbalizzata in applicazione analogica degli articoli 176 e 176*a*.[^art_187-2]
 
 <sup>3</sup> Se sono stati nominati più periti, ciascuno di essi presenta una propria perizia, salvo che il giudice disponga altrimenti.
 
 <sup>4</sup> Il giudice dà modo alle parti di chiedere la delucidazione o un completamento della perizia.
+
+[^art_187-1]: Terzo per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_187-2]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 188 Ritardi e carenze <a id="art-188"></a>
 
@@ -1604,7 +1769,7 @@ L’ispezione è verbalizzata. Se del caso il verbale è completato con piani, d
 
 <sup>3</sup> La perizia dell’arbitratore vincola il giudice riguardo ai fatti ivi accertati se:
 
-- a. le parti possono disporre liberamente circa il rapporto giuridico;
+- a. le parti possono disporre liberamente circa il rapporto giuridico;<br>
 - b. nei confronti dell’arbitratore non erano dati motivi di ricusazione; e
 - c. la perizia è stata allestita in modo imparziale e non è manifestamente errata.
 
@@ -1630,11 +1795,13 @@ L’ispezione è verbalizzata. Se del caso il verbale è completato con piani, d
 
 <sup>2</sup> Prima della deposizione, la parte è esortata a dire la verità e resa attenta alle conseguenze penali di una falsa dichiarazione in giudizio (art. 306 CP[^art_192-1]).
 
-[^art_192-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_192-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
-###### Art. 193 Verbale <a id="art-193"></a>
+###### Art. 193[^art_193-1] Verbale e videoconferenza <a id="art-193"></a>
 
-Alla verbalizzazione dell’interrogatorio e delle deposizioni delle parti si applica per analogia l’articolo 176.
+All’interrogatorio e alle deposizioni delle parti si applicano per analogia gli articoli 170*a*, 176 e 176*a*.
+
+[^art_193-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### Titolo undicesimo: Assistenza giudiziaria tra tribunali svizzeri
 
@@ -1673,12 +1840,12 @@ La procedura decisionale è preceduta da un tentativo di conciliazione davanti a
 La procedura di conciliazione non ha luogo:
 
 - a. nella procedura sommaria;
-- a<sup>bis</sup>.[^art_198-1] nelle azioni per violenze, minacce o insidie secondo l’articolo 28*b* CC[^art_198-2] o riguardanti una sorveglianza elettronica secondo l’articolo 28*c* CC;
+- a<sup>bis</sup>.[^art_198-1] in caso di azioni per violenze, minacce o insidie secondo l’articolo 28*b* CC[^art_198-2] o riguardanti una sorveglianza elettronica secondo l’articolo 28*c* CC;
 - b. nelle cause sullo stato delle persone;
-- b<sup>bis</sup>.[^art_198-3] nelle cause sul mantenimento e sulle altre questioni riguardanti i figli, se uno dei genitori si è rivolto all’autorità di protezione dei minori prima che fosse promossa la causa (art. 298*b* e 298*d* CC[^art_198-4]);
+- b<sup>bis</sup>.[^art_198-3] nelle cause sul mantenimento dei figli minorenni e maggiorenni e sugli altri interessi dei figli;
 - c. nelle cause di divorzio;
-- d.[^art_198-5] nelle cause di scioglimento e di annullamento dell’unione domestica registrata;
-  nelle seguenti cause rette dalla LEF[^art_198-6]:
+- d.[^art_198-4] nelle cause di scioglimento e di annullamento dell’unione domestica registrata;
+  nelle seguenti cause rette dalla LEF[^art_198-5]:
   - 1. azione di disconoscimento del debito (art. 83 cpv. 2 LEF),
   - 2. azione d’accertamento (art. 85*a* LEF),
   - 3. azione di rivendicazione (art. 106–109 LEF),
@@ -1688,16 +1855,19 @@ La procedura di conciliazione non ha luogo:
   - 7. azione d’accertamento del ritorno a miglior fortuna (art. 265*a* LEF),
   - 8. azione di reintegrazione di oggetti vincolati al diritto di ritenzione (art. 284 LEF);
 - e.
-- f. nelle controversie per cui gli articoli 5 e 6 del presente Codice prevedono il giudizio in istanza cantonale unica;
+- f.[^art_198-6] nelle controversie per cui l’articolo 7 del presente Codice prevede il giudizio in istanza cantonale unica;
 - g. in caso di intervento principale, di domanda riconvenzionale e di azione di chiamata in causa;
-- h. allorché il giudice ha impartito un termine per proporre azione.
+- h.[^art_198-7] in caso di azione da proporre entro un termine impartito dal giudice, né di azioni riunite e materialmente connesse con la stessa;
+- i.[^art_198-8] in caso di azioni davanti al Tribunale federale dei brevetti.
 
-[^art_198-1]: Introdotta dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 ([RU **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6267](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
-[^art_198-2]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_198-3]: Introdotta dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 ([RU **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 489](https://fedlex.data.admin.ch/eli/fga/2014/98)).
-[^art_198-4]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_198-5]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 ([RU **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [FF **2014** 7505](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
-[^art_198-6]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_198-1]: Introdotta dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza ([RU **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6267](https://fedlex.data.admin.ch/eli/fga/2017/2095)). Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_198-2]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
+[^art_198-3]: Introdotta dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio) ([RU **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 489](https://fedlex.data.admin.ch/eli/fga/2014/98)). Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_198-4]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 ([RU **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [FF **2014** 7505](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_198-5]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
+[^art_198-6]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_198-7]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_198-8]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 199 Rinuncia delle parti <a id="art-199"></a>
 
@@ -1709,7 +1879,10 @@ La procedura di conciliazione non ha luogo:
 - b. quando il convenuto è di ignota dimora;
 - c. nelle controversie secondo la legge federale del 24 marzo 1995[^art_199-1] sulla parità dei sessi.
 
-[^art_199-1]: [RS **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
+<sup>3</sup> Nelle controversie per cui gli articoli 5, 6 e 8 prevedono il giudizio in istanza cantonale unica l’attore può proporre direttamente azione al giudice.[^art_199-2]
+
+[^art_199-1]: [RS **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
+[^art_199-2]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 200 Autorità paritetiche di conciliazione <a id="art-200"></a>
 
@@ -1717,7 +1890,7 @@ La procedura di conciliazione non ha luogo:
 
 <sup>2</sup> Nelle controversie secondo la legge federale del 24 marzo 1995[^art_200-1] sulla parità dei sessi l’autorità di conciliazione è composta di un presidente e di una rappresentanza paritetica di datori di lavoro e lavoratori, del settore pubblico e privato; ambo i sessi vi devono essere pariteticamente rappresentati.
 
-[^art_200-1]: [RS **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
+[^art_200-1]: [RS **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
 
 ##### Art. 201 Compiti dell’autorità di conciliazione <a id="art-201"></a>
 
@@ -1735,13 +1908,15 @@ La procedura di conciliazione non ha luogo:
 
 <sup>3</sup> L’autorità di conciliazione notifica senza indugio l’istanza alla controparte e nel contempo cita le parti all’udienza di conciliazione.
 
-<sup>4</sup> Nelle controversie di cui all’articolo 200, qualora entri in linea di conto una proposta di giudizio ai sensi dell’articolo 210 o una sua decisione nel merito secondo l’articolo 212, l’autorità di conciliazione può eccezionalmente disporre che si proceda a uno scambio di scritti.
+<sup>4</sup> Nelle controversie di cui all’articolo 200, qualora entri in linea di conto una proposta di decisione[^art_202-1] ai sensi dell’articolo 210 o una sua decisione nel merito secondo l’articolo 212, l’autorità di conciliazione può eccezionalmente disporre che si proceda a uno scambio di scritti.
+
+[^art_202-1]: Nuova espr. giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)). Di detta mod. é tenuto conto in tutto il presente testo.
 
 ##### Art. 203 Udienza <a id="art-203"></a>
 
 <sup>1</sup> L’udienza di conciliazione ha luogo entro due mesi dal ricevimento dell’istanza o dalla chiusura dello scambio di scritti.
 
-<sup>2</sup> L’autorità di conciliazione prende visione degli eventuali documenti e può procedere a un’ispezione oculare. Se entra in linea di conto una proposta di giudizio ai sensi dell’articolo 210 o una sua decisione nel merito secondo l’articolo 212, può avvalersi anche degli altri mezzi di prova, sempre che il procedimento non ne risulti eccessivamente ritardato.
+<sup>2</sup> L’autorità di conciliazione prende visione degli eventuali documenti e può procedere a un’ispezione oculare. Se entra in linea di conto una proposta di decisione ai sensi dell’articolo 210 o una sua decisione nel merito secondo l’articolo 212, può avvalersi anche degli altri mezzi di prova, sempre che il procedimento non ne risulti eccessivamente ritardato.
 
 <sup>3</sup> L’udienza non è pubblica. Se sussiste un interesse pubblico, nelle controversie secondo l’articolo 200 l’autorità di conciliazione può tuttavia, in tutto o in parte, disporre altrimenti.
 
@@ -1749,23 +1924,32 @@ La procedura di conciliazione non ha luogo:
 
 ##### Art. 204 Comparizione personale <a id="art-204"></a>
 
-<sup>1</sup> Le parti devono comparire personalmente all’udienza di conciliazione.
+<sup>1</sup> Le parti devono comparire personalmente all’udienza di conciliazione. Se una persona giuridica è parte, devono comparire per lei un organo oppure una persona con mandato commerciale, autorizzata a condurre la causa e a concludere transazioni e con una buona conoscenza dell’oggetto litigioso.[^art_204-1]
 
-<sup>2</sup> Possono farsi assistere da patrocinatori o da persone di fiducia.
+<sup>2</sup> Le parti possono farsi assistere da patrocinatori o da persone di fiducia.[^art_204-2]
 
-<sup>3</sup> Non è tenuto a comparire personalmente e può farsi rappresentare:
+<sup>3</sup> Non sono tenuti a comparire personalmente e possono farsi rappresentare:[^art_204-3]
 
-- a. chi è domiciliato fuori Cantone o all’estero;
+- a.[^art_204-4] chi ha domicilio o sede fuori Cantone o all’estero;
 - b. chi è impedito a seguito di malattia, età avanzata o per altri motivi gravi;
-- c. nelle controversie secondo l’articolo 243, il datore di lavoro o assicuratore che delega un suo dipendente oppure il locatore che delega l’amministratore dell’immobile, a condizione che tali delegati siano stati autorizzati per scritto a concludere una transazione.
+- c. nelle controversie secondo l’articolo 243, il datore di lavoro o assicuratore che delega un suo dipendente oppure il locatore che delega l’amministratore dell’immobile, a condizione che tali delegati siano stati autorizzati per scritto a concludere una transazione;
+- d.[^art_204-5] in caso di pluralità di attori o convenuti, se uno di essi compare ed è autorizzato a rappresentare gli altri e a concludere una transazione in loro nome, gli altri attori o convenuti..
 
 <sup>4</sup> La controparte dev’essere previamente informata della rappresentanza.
+
+[^art_204-1]: Per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_204-2]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_204-3]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_204-4]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_204-5]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 205 Natura confidenziale della procedura <a id="art-205"></a>
 
 <sup>1</sup> Le dichiarazioni delle parti non possono essere verbalizzate, né utilizzate nella susseguente procedura decisionale.
 
-<sup>2</sup> È eccettuato il caso di proposta di giudizio o di decisione nel merito dell’autorità di conciliazione.
+<sup>2</sup> È eccettuato il caso di proposta di decisione (art. 210) o di decisione nel merito (art. 212) dell’autorità di conciliazione.[^art_205-1]
+
+[^art_205-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 206 Mancata comparizione delle parti <a id="art-206"></a>
 
@@ -1774,6 +1958,10 @@ La procedura di conciliazione non ha luogo:
 <sup>2</sup> Se il convenuto ingiustificatamente non compare, l’autorità di conciliazione procede come in caso di mancata conciliazione (art. 209–212).
 
 <sup>3</sup> Se entrambe le parti ingiustificatamente non compaiono, la causa è stralciata dal ruolo in quanto priva d’oggetto.
+
+<sup>4</sup> La parte che ingiustificatamente non compare può essere punita con la multa disciplinare fino a 1000 franchi.[^art_206-1]
+
+[^art_206-1]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 207 Spese della procedura di conciliazione <a id="art-207"></a>
 
@@ -1811,40 +1999,48 @@ La procedura di conciliazione non ha luogo:
 
 <sup>3</sup> L’autorizzazione ad agire permette di inoltrare la causa al tribunale entro tre mesi dalla notificazione.
 
-<sup>4</sup> Nelle controversie in materia di locazione e affitto di abitazioni e di locali commerciali come pure di affitto agricolo il termine di inoltro della causa è di 30 giorni. Sono fatti salvi gli altri termini speciali d’azione previsti dalla legge o dal giudice.
+<sup>4</sup> Nelle controversie in materia di locazione e affitto di abitazioni e di locali commerciali come pure di affitto agricolo il termine di inoltro della causa è di 30 giorni.[^art_209-1]
 
-#### Capitolo 4: Proposta di giudizio e decisione
+[^art_209-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
-##### Art. 210 Proposta di giudizio <a id="art-210"></a>
+#### Capitolo 4: Proposta di decisione e decisione
 
-<sup>1</sup> L’autorità di conciliazione può sottoporre alle parti una proposta di giudizio:
+##### Art. 210 Proposta di decisione <a id="art-210"></a>
 
-- a. nelle controversie secondo la legge federale del 24 marzo 1995[^art_210-1] sulla parità dei sessi;
+<sup>1</sup> L’autorità di conciliazione può sottoporre alle parti una proposta di decisione:[^art_210-1]
+
+- a. nelle controversie secondo la legge federale del 24 marzo 1995[^art_210-2] sulla parità dei sessi;
 - b. nelle controversie in materia di locazione e affitto di abitazioni e di locali commerciali come pure di affitto agricolo, se vertenti sul deposito di pigioni o fitti, sulla protezione da pigioni o fitti abusivi, sulla protezione dalla disdetta o sulla protrazione del rapporto di locazione o d’affitto;
-- c. nelle altre controversie patrimoniali fino a un valore litigioso di 5000 franchi.
+- c.[^art_210-3] nelle altre controversie patrimoniali fino a un valore litigioso di 10 000 franchi.
 
-<sup>2</sup> La proposta di giudizio può contenere una breve motivazione; per il resto si applica per analogia l’articolo 238.
+<sup>2</sup> La proposta di decisione può contenere una breve motivazione; per il resto si applica per analogia l’articolo 238.
 
-[^art_210-1]: [RS **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
+[^art_210-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_210-2]: [RS **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
+[^art_210-3]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 211 Effetti <a id="art-211"></a>
 
-<sup>1</sup> Se nessuna delle parti la rifiuta entro 20 giorni dalla comunicazione scritta, la proposta di giudizio è considerata accettata e ha l’effetto di una decisione passata in giudicato. Il rifiuto non abbisogna d’essere motivato.
+<sup>1</sup> Se nessuna delle parti la rifiuta entro 20 giorni dalla comunicazione scritta, la proposta di decisione è considerata accettata e ha l’effetto di una decisione passata in giudicato. Il rifiuto non abbisogna d’essere motivato.
 
 <sup>2</sup> Preso atto del rifiuto, l’autorità di conciliazione rilascia l’autorizzazione ad agire:
 
-- a. nelle controversie di cui all’articolo 210 capoverso 1 lettera b, alla parte che ha rifiutato la proposta di giudizio;
+- a. nelle controversie di cui all’articolo 210 capoverso 1 lettera b, alla parte che ha rifiutato la proposta di decisione;
 - b. negli altri casi, all’attore.
 
-<sup>3</sup> Nelle controversie di cui all’articolo 210 capoverso 1 lettera b, se l’azione non è promossa tempestivamente la proposta di giudizio è considerata accettata e ha l’effetto di una decisione passata in giudicato.
+<sup>3</sup> Nelle controversie di cui all’articolo 210 capoverso 1 lettera b, se l’azione non è promossa tempestivamente la proposta di decisione è considerata accettata e ha l’effetto di una decisione passata in giudicato.
 
-<sup>4</sup> Nella proposta di giudizio le parti sono rese attente alle conseguenze di cui ai capoversi 1–3.
+<sup>4</sup> Nella proposta di decisione le parti sono rese attente alle conseguenze di cui ai capoversi 1–3.
 
 ##### Art. 212 Decisione <a id="art-212"></a>
 
 <sup>1</sup> Se l’attore ne fa richiesta, l’autorità di conciliazione può giudicare essa stessa le controversie patrimoniali con un valore litigioso fino a 2000 franchi.
 
 <sup>2</sup> La procedura è orale.
+
+<sup>3</sup> In caso di decisione ai sensi del capoverso 1, l’autorità di conciliazione statuisce sulle spese processuali e assegna le ripetibili.[^art_212-1]
+
+[^art_212-1]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### Titolo secondo: Mediazione
 
@@ -1945,9 +2141,16 @@ La procedura ordinaria si apre con il deposito della petizione.
 
 <sup>1</sup> Nella risposta, il convenuto può proporre una domanda riconvenzionale se la pretesa addotta è giudicabile secondo la procedura applicabile all’azione principale.
 
+<sup>1bis</sup> La domanda riconvenzionale è pure ammissibile e dev’essere giudicata in procedura ordinaria assieme all’azione principale se:
+
+- a. la pretesa addotta dev’essere giudicata in procedura semplificata soltanto a causa del valore litigioso, mentre l’azione principale è giudicata in procedura ordinaria; o
+- b. con la domanda riconvenzionale si chiede che sia accertata l’inesistenza di un diritto o di un rapporto giuridico determinato, mentre l’azione principale verte unicamente su una parte della pretesa derivante da tale diritto o rapporto giuridico e deve quindi essere giudicata in procedura semplificata soltanto a causa del valore litigioso.[^art_224-1]
+
 <sup>2</sup> Se il valore litigioso della domanda riconvenzionale eccede la competenza per materia del giudice adito, questi rimette l’azione principale e la domanda riconvenzionale al giudice competente per il maggior valore.
 
 <sup>3</sup> Se il convenuto propone domanda riconvenzionale, il giudice assegna all’attore un termine per presentare una risposta scritta. L’attore non può però rispondere con una sua propria domanda riconvenzionale.
+
+[^art_224-1]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 225 Secondo scambio di scritti <a id="art-225"></a>
 
@@ -1982,16 +2185,20 @@ Se le circostanze lo richiedono, il giudice può ordinare un secondo scambio di 
 
 ##### Art. 229 Nuovi fatti e nuovi mezzi di prova <a id="art-229"></a>
 
-<sup>1</sup> Nel dibattimento nuovi fatti e nuovi mezzi di prova sono considerati soltanto se vengono immediatamente addotti e:
+<sup>1</sup> Se non vi sono stati né un secondo scambio di scritti né un’udienza di istruzione della causa, nuovi fatti e nuovi mezzi di prova possono essere addotti nel dibattimento, senza alcuna limitazione, durante le prime arringhe ai sensi dell’articolo 228 capoverso 1.[^art_229-1]
 
-- a.[^art_229-1] sono sorti soltanto dopo la chiusura dello scambio di scritti o dopo l’ultima udienza di istruzione della causa; oppure
-- b. sussistevano già prima della chiusura dello scambio di scritti o prima dell’ultima udienza di istruzione della causa, ma non era possibile addurli nemmeno con la diligenza ragionevolmente esigibile tenuto conto delle circostanze.
+<sup>2</sup> Negli altri casi, nuovi fatti e nuovi mezzi di prova possono essere addotti entro un termine impartito dal giudice o, in mancanza di tale termine, il più tardi durante le prime arringhe ai sensi dell’articolo 228 capoverso 1, se:
 
-<sup>2</sup> Se non vi sono stati né un secondo scambio di scritti né un’udienza di istruzione della causa, nuovi fatti e nuovi mezzi di prova possono essere addotti all’inizio del dibattimento, senza alcuna limitazione.
+- a. sono sorti soltanto dopo la chiusura dello scambio di scritti o dopo l’ultima udienza di istruzione della causa; oppure
+- b. sussistevano già prima della chiusura dello scambio di scritti o prima dell’ultima udienza di istruzione della causa, ma non era possibile addurli nemmeno con la diligenza ragionevolmente esigibile tenuto conto delle circostanze.[^art_229-2]
+
+<sup>2bis</sup> Dopo le prime arringhe, nuovi fatti e nuovi mezzi di prova secondo il capoverso 2 lettere a e b sono considerati soltanto se vengono addotti entro un termine impartito dal giudice o, in mancanza di tale termine, se vengono addotti il più tardi nell’udienza successiva.[^art_229-3]
 
 <sup>3</sup> Quando deve chiarire d’ufficio i fatti, il giudice considera i nuovi fatti e i nuovi mezzi di prova fino alla deliberazione della sentenza.
 
-[^art_229-1]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 ([RU **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [FF **2014** 7505](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_229-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_229-2]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_229-3]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 230 Mutazione dell’azione durante il dibattimento <a id="art-230"></a>
 
@@ -2067,27 +2274,33 @@ La decisione contiene:
 - d. il dispositivo;
 - e. l’indicazione delle persone e autorità cui la decisione deve essere comunicata;
 - f. l’indicazione dei mezzi di impugnazione, se le parti non hanno rinunciato all’impugnazione medesima;
-- g. se del caso, i motivi su cui si fonda;
+- g.[^art_238-1] se del caso, i motivi essenziali di fatto e di diritto su cui si fonda;
 - h. la firma del tribunale.
+
+[^art_238-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 239 Notificazione e motivazione <a id="art-239"></a>
 
-<sup>1</sup> Il giudice può notificare la sua decisione senza motivazione scritta:
+<sup>1</sup> Il giudice notifica di regola la sua decisione senza motivazione scritta:[^art_239-1]
 
 - a. al dibattimento, consegnando alle parti il dispositivo scritto, con una breve motivazione orale;
-- b. recapitando il dispositivo alle parti.
+- b.[^art_239-2] recapitando rapidamente il dispositivo alle parti.
 
 <sup>2</sup> La motivazione scritta è fatta pervenire in un secondo tempo se una parte lo chiede entro dieci giorni dalla comunicazione della decisione. L’omessa richiesta di motivazione si ha per rinuncia all’impugnazione della decisione mediante appello o reclamo.
 
-<sup>3</sup> Sono fatte salve le disposizioni della legge del 17 giugno 2005[^art_239-1] sul Tribunale federale concernenti la notificazione di decisioni che possono essere impugnate davanti al Tribunale federale.
+<sup>3</sup> Sono fatte salve le disposizioni della legge del 17 giugno 2005[^art_239-3] sul Tribunale federale concernenti la notificazione di decisioni che possono essere impugnate davanti al Tribunale federale.
 
-[^art_239-1]: [RS **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_239-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_239-2]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_239-3]: [RS **173.110**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5575)
 
 ##### Art. 240 Comunicazione e pubblicazione della decisione <a id="art-240"></a>
 
 Se la legge lo prevede o ai fini dell’esecuzione, la decisione è comunicata ad autorità e terzi interessati oppure pubblicata.
 
-#### Capitolo 6: Fine del procedimento senza decisione del giudice
+#### Capitolo 6: Fine del procedimento senza decisione di merito[^capitolo_6_fine_del_procedimento_senza_d-1]
+
+[^capitolo_6_fine_del_procedimento_senza_d-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 241 Transazione, acquiescenza e desistenza <a id="art-241"></a>
 
@@ -2097,9 +2310,11 @@ Se la legge lo prevede o ai fini dell’esecuzione, la decisione è comunicata a
 
 <sup>3</sup> Il giudice stralcia la causa dal ruolo.
 
-##### Art. 242 Causa divenuta priva d’oggetto per altri motivi <a id="art-242"></a>
+##### Art. 242[^art_242-1] Causa divenuta priva d’oggetto per altri motivi <a id="art-242"></a>
 
-La causa è parimenti stralciata dal ruolo se il procedimento termina per altri motivi senza decisione del giudice.
+Il giudice pronuncia parimenti lo stralcio della causa dal ruolo se il procedimento termina senza decisione di merito per altri motivi.
+
+[^art_242-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### Titolo quarto: Procedura semplificata
 
@@ -2118,13 +2333,13 @@ La causa è parimenti stralciata dal ruolo se il procedimento termina per altri 
 
 <sup>3</sup> La procedura semplificata non si applica nelle controversie giudicate in istanza cantonale unica secondo gli articoli 5 e 8 o deferite al tribunale commerciale secondo l’articolo 6.
 
-[^art_243-1]: [RS **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
+[^art_243-1]: [RS **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
 [^art_243-2]: Nuovo testo giusta il n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 ([RU **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6267](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
-[^art_243-3]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_243-3]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 [^art_243-4]: Nuovo testo giusta l’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_243-5]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
-[^art_243-6]: [RS **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
-[^art_243-7]: [RS **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_243-5]: [RS **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
+[^art_243-6]: [RS **822.14**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9904)
+[^art_243-7]: [RS **832.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10133)
 
 #### Art. 244 Azione semplificata <a id="art-244"></a>
 
@@ -2146,9 +2361,12 @@ La causa è parimenti stralciata dal ruolo se il procedimento termina per altri 
 
 #### Art. 245 Citazione al dibattimento e osservazioni del convenuto <a id="art-245"></a>
 
-<sup>1</sup> Se la petizione non contiene una motivazione, il giudice la notifica al convenuto e nel contempo cita le parti al dibattimento.
+<sup>1</sup> Se la petizione non contiene una motivazione, il giudice la notifica al convenuto e nel contempo cita le parti al dibattimento. Se una parte ingiustificatamente non compare, il giudice cita senza indugio ancora un’unica volta le parti al dibattimento rendendole attente alle conseguenze di un’eventuale loro nuova mancata comparizione. La nuova udienza si svolge entro 30 giorni dalla prima.[^art_245-1]
 
-<sup>2</sup> Se la petizione contiene una motivazione, il giudice assegna dapprima al convenuto un termine per presentare per scritto le proprie osservazioni.
+<sup>2</sup> Se la petizione contiene una motivazione, il giudice assegna dapprima al convenuto un termine per presentare per scritto le proprie osservazioni. Se il giudice cita le parti al dibattimento, l’articolo 234 si applica per analogia in caso di mancata comparizione.[^art_245-2]
+
+[^art_245-1]: Secondo e terzo per. introdotti dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_245-2]: Per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### Art. 246 Disposizioni ordinatorie processuali <a id="art-246"></a>
 
@@ -2184,15 +2402,16 @@ La procedura sommaria è applicabile:
 
 ##### Art. 249 Codice civile <a id="art-249"></a>
 
-La procedura sommaria si applica segnatamente nelle seguenti questioni:
+La procedura sommaria si applica nelle seguenti questioni:[^art_249-1]
 
   diritto delle persone:
   - 1. fissazione di un termine per la ratifica di un negozio giuridico di un minorenne o di una persona sotto curatela generale (art. 19*a* CC),
   - 2. diritto di risposta (art. 28*l* CC),
   - 3. dichiarazione di scomparsa (art. 35–38 CC),
-  - 4. rettificazione di un’iscrizione nel registro dello stato civile (art. 42 CC);[^art_249-1]
+  - 4. rettificazione di un’iscrizione nel registro dello stato civile (art. 42 CC),
+  - 5.[^art_249-2] misure in caso di lacune nell’organizzazione di un’associazione (art. 69*c* CC);[^art_249-3]
 - a.
-- b.[^art_249-2] …
+- b.[^art_249-4] …
   diritto successorio:
   - 1. ricezione di un testamento orale (art. 507 CC),
   - 2. richiesta di garanzie in caso di successione di una persona scomparsa (art. 546 CC),
@@ -2207,26 +2426,28 @@ La procedura sommaria si applica segnatamente nelle seguenti questioni:
   - 6. fissazione del termine per la prestazione di garanzie in caso di usufrutto e revoca del possesso (art. 760 e 762 CC),
   - 7. domanda di liquidazione della sostanza oggetto di usufrutto (art. 766 CC),
   - 8. provvedimenti a garanzia dei creditori garantiti da pegno immobiliare (art. 808 cpv. 1 e 2 come pure 809–811 CC),
-  - 9.[^art_249-3] designazione del rappresentante di cartelle ipotecarie (art. 850 cpv. 3 CC),
-  - 10.[^art_249-4] annullamento di cartelle ipotecarie (art. 856 e 865 CC),
+  - 9.[^art_249-5] designazione del rappresentante di cartelle ipotecarie (art. 850 cpv. 3 CC),
+  - 10.[^art_249-6] annullamento di cartelle ipotecarie (art. 856 e 865 CC),
   - 11. annotazione di restrizioni della facoltà di disporre e iscrizioni provvisorie, se contenziose (art. 960 cpv. 1 n. 1, 961 cpv. 1 n. 1 e 966 cpv. 2 CC).
 - d.
 
-[^art_249-1]: Nuovo testo giusta l’all. 2 n. 3, in vigore dal 1° gen. 2013 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914); [RU **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/899)).
-[^art_249-2]: Abrogata dall’all. 2 n. 3, con effetto dal 1° gen. 2013 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914); [RU **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/899)).
-[^art_249-3]: Nuovo testo giusta il n. II 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 ([RU **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 4845](https://fedlex.data.admin.ch/eli/fga/2007/756)).
-[^art_249-4]: Nuovo testo giusta il n. II 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 ([RU **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 4845](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_249-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_249-2]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_249-3]: Nuovo testo giusta l’all. 2 n. 3, in vigore dal 1° gen. 2013 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914); [RU **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_249-4]: Abrogata dall’all. 2 n. 3, con effetto dal 1° gen. 2013 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914); [RU **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_249-5]: Nuovo testo giusta il n. II 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 ([RU **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 4845](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_249-6]: Nuovo testo giusta il n. II 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 ([RU **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 4845](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ##### Art. 250 Codice delle obbligazioni <a id="art-250"></a>
 
-La procedura sommaria si applica segnatamente nelle seguenti questioni:
+La procedura sommaria si applica nelle seguenti questioni:[^art_250-1]
 
   parte generale:
-  - 1. deposito giudiziale, dopo la cessazione del mandato, di un titolo comprovante il mandato (art. 36 cpv. 1 CO[^art_250-1]),
+  - 1. deposito giudiziale, dopo la cessazione del mandato, di un titolo comprovante il mandato (art. 36 cpv. 1 CO[^art_250-2]),
   - 2. assegnazione di un congruo termine per la prestazione della garanzia (art. 83 cpv. 2 CO),
   - 3. deposito e vendita della cosa dovuta in caso di mora del creditore (art. 92 cpv. 2 e 93 cpv. 2 CO),
   - 4. autorizzazione a eseguire la prestazione a spese del debitore (art. 98 CO),
-  - 5. fissazione del termine per l’adempimento del contratto (art. 107 cpv. 1[^art_250-2] CO),
+  - 5. fissazione del termine per l’adempimento del contratto (art. 107 cpv. 1[^art_250-3] CO),
   - 6. deposito dell’importo contestato in caso di cessione (art. 168 cpv. 1 CO);
 - a.
   singoli contratti:
@@ -2240,22 +2461,23 @@ La procedura sommaria si applica segnatamente nelle seguenti questioni:
   - 8. sospensione degli atti esecutivi contro il fideiussore in caso di prestazione di garanzie reali (art. 501 cpv. 2 CO),
   - 9. garanzie del debitore principale e liberazione dalla fideiussione (art. 506 CO);
 - b.
-  diritto societario e registro di commercio:[^art_250-3]
+  diritto societario e registro di commercio:[^art_250-4]
   - 1. revoca provvisoria della facoltà di rappresentanza (art. 565 cpv. 2, 603 e 767 cpv. 1 CO),
   - 2. designazione di un rappresentante comune (art. 690 cpv. 1, 764 cpv. 2, 792 n. 1 e 847 cpv. 4 CO),
   - 3. nomina, revoca e sostituzione di liquidatori (art. 583 cpv. 2, 619, 740, 741, 770, 826 cpv. 2 e 913 CO),
   - 4. vendita in blocco e modalità di vendita di immobili (art. 585 cpv. 3 e 619 CO),
   - 5. designazione di un perito per l’esame del conto dei profitti e delle perdite e del bilancio di una società in accomandita (art. 600 cpv. 3 CO),
-  - 6.[^art_250-4] fissazione del termine in caso di numero insufficiente di membri o mancanza di organi (art. 731*b*, 819, 908 e 941*a* CO),
-  - 7.[^art_250-5] ordine di fornire ragguagli a creditori e azionisti, a soci di una società a garanzia limitata e a soci di una società cooperativa (art. 697*b*, 802 cpv. 4, 857 cpv. 3 e 958*e* CO),
-  - 8.[^art_250-6] verifica speciale (art. 697*c–*697*h*<sup>bis</sup> CO),
-  - 9.[^art_250-7] convocazione dell’assemblea generale, iscrizione di un oggetto all’ordine del giorno e iscrizione di proposte e delle relative motivazioni nella convocazione dell’assemblea generale (art. 699 cpv. 5, 699*b* cpv. 4, 805 cpv. 5 n. 2 e 3 e 881 cpv. 3 CO),
-  - 10.[^art_250-8] designazione di un rappresentante della società o della società cooperativa in caso di contestazione delle deliberazioni assembleari da parte dell’amministrazione (art. 706*a* cpv. 2, 808*c* e 891 cpv. 1 CO),
-  - 11.[^art_250-9] nomina e revoca dell’ufficio di revisione (art. 731*b*, 819 e 908 CO),
+  - 6.[^art_250-5] misure in caso di lacune nell’organizzazione di una società (art. 731*b*, 819 e 908 CO),
+  - 7.[^art_250-6] ordine di fornire ragguagli a creditori e azionisti, a soci di una società a garanzia limitata e a soci di una società cooperativa (art. 697*b*, 802 cpv. 4, 857 cpv. 3 e 958*e* CO),
+  - 8.[^art_250-7] verifica speciale (art. 697*c–*697*h*<sup>bis</sup> CO),
+  - 9.[^art_250-8] convocazione dell’assemblea generale, iscrizione di un oggetto all’ordine del giorno e iscrizione di proposte e delle relative motivazioni nella convocazione dell’assemblea generale (art. 699 cpv. 5, 699*b* cpv. 4, 805 cpv. 5 n. 2 e 3 e 881 cpv. 3 CO),
+  - 10.[^art_250-9] designazione di un rappresentante della società o della società cooperativa in caso di contestazione delle deliberazioni assembleari da parte dell’amministrazione (art. 706*a* cpv. 2, 808*c* e 891 cpv. 1 CO),
+  - 11.[^art_250-10] ...
   - 12. deposito degli importi dovuti in caso di liquidazione (art. 744, 770, 826 cpv. 2 e 913 CO),
   - 13. revoca dell’amministrazione e dell’ufficio di revisione di una società cooperativa (art. 890 cpv. 2 CO),
-  - 14.[^art_250-10] la reiscrizione nel registro di commercio di un ente giuridico cancellato (art. 935 CO),
-  - 15.[^art_250-11] pronuncia dello scioglimento della società e della sua liquidazione secondo le prescrizioni applicabili al fallimento (art. 731*b*, 819 e 908 CO);
+  - 14.[^art_250-11] la reiscrizione nel registro di commercio di un ente giuridico cancellato (art. 935 CO),
+  - 15.[^art_250-12] pronuncia dello scioglimento della società e della sua liquidazione secondo le prescrizioni applicabili al fallimento (art. 731*b*, 819 e 908 CO),
+  - 16.[^art_250-13] cancellazione di un ente giuridico dal registro di commercio (art. 934 cpv. 3 CO);
 - c.
   titoli di credito:
   - 1. ammortamento di titoli (art. 981 CO),
@@ -2264,35 +2486,38 @@ La procedura sommaria si applica segnatamente nelle seguenti questioni:
   - 4. convocazione dell’assemblea degli obbligazionisti su istanza degli obbligazionisti medesimi (art. 1165 cpv. 3 e 4 CO).
 - d.
 
-[^art_250-1]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
-[^art_250-2]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; [RS **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
-[^art_250-3]: Nuovo testo giusta l’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
-[^art_250-4]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 ([RU **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [FF **2014** 7505](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
-[^art_250-5]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_250-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_250-2]: [RS **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
+[^art_250-3]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; [RS **171.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4991)).
+[^art_250-4]: Nuovo testo giusta l’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_250-5]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 [^art_250-6]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 [^art_250-7]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 [^art_250-8]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 [^art_250-9]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_250-10]: Introdotto dall’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
-[^art_250-11]: Introdotto dall’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109), [110](https://fedlex.data.admin.ch/eli/oc/2022/110); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_250-10]: Abrogato dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), con effetto dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_250-11]: Introdotto dall’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_250-12]: Introdotto dall’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109), [110](https://fedlex.data.admin.ch/eli/oc/2022/110); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_250-13]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [**2024** 235](https://fedlex.data.admin.ch/eli/oc/2024/235); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 251 Legge federale dell’11 aprile 1889 sulla esecuzione e sul fallimento <a id="art-251"></a>
 
-La procedura sommaria si applica segnatamente nelle seguenti questioni:
+La procedura sommaria si applica nelle seguenti questioni:[^art_251-1]
 
 - a. decisioni del giudice preposto al rigetto dell’opposizione, al fallimento, al sequestro e al concordato;
-- b. autorizzazione dell’opposizione tardiva (art. 77 cpv. 3 LEF[^art_251-1]) e dell’opposizione nell’esecuzione cambiaria (art. 181 LEF);
+- b. autorizzazione dell’opposizione tardiva (art. 77 cpv. 3 LEF[^art_251-2]) e dell’opposizione nell’esecuzione cambiaria (art. 181 LEF);
 - c. annullamento o sospensione dell’esecuzione (art. 85 LEF);
 - d. decisione d’accertamento del ritorno a miglior fortuna (art. 265*a* cpv. 1–3 LEF);
 - e. pronuncia della separazione dei beni (art. 68*b* LEF).
 
-[^art_251-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_251-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_251-2]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### Art. 251*a*[^art_251a-1] Legge federale del 18 dicembre 1987 sul diritto internazionale privato <a id="art-251a"></a>
 
-La procedura sommaria si applica segnatamente nelle seguenti questioni:
+<sup>1</sup> La procedura sommaria si applica nelle seguenti questioni:[^art_251a-2]
 
-- a. nomina e sostituzione degli arbitri (art. 179 cpv. 2–5 LDIP[^art_251a-2]);
+- a. nomina e sostituzione degli arbitri (art. 179 cpv. 2–5 LDIP[^art_251a-3]);
 - b. ricusazione e destituzione di un arbitro (art. 180*a* cpv. 2 e 180*b* cpv. 2 LDIP);
 - c. collaborazione del giudice all’attuazione di provvedimenti cautelari (art. 183 cpv. 2 LDIP) e all’assunzione di prove (art. 184 cpv. 2 LDIP);
 - d. ulteriore collaborazione del giudice nel procedimento arbitrale (art. 185 LDIP);
@@ -2300,8 +2525,12 @@ La procedura sommaria si applica segnatamente nelle seguenti questioni:
 - f. deposito del lodo ed emissione dell’attestazione dell’esecutività (art. 193 LDIP);
 - g. riconoscimento ed esecuzione di lodi stranieri (art. 194 LDIP).
 
+<sup>2</sup> Il diritto cantonale può prevedere che, su richiesta di tutte le parti, l’inglese sia utilizzato come lingua della procedura se la lingua inglese è impiegata nel patto di arbitrato, nella clausola di arbitrato o quale lingua del procedimento arbitrale.[^art_251a-4]
+
 [^art_251a-1]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
-[^art_251a-2]: [RS **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_251a-2]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_251a-3]: [RS **291**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6186)
+[^art_251a-4]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### Capitolo 2: Procedura e decisione
 
@@ -2416,9 +2645,11 @@ Se la causa di merito non è ancora pendente, il giudice assegna all’instante 
 
 Nei confronti dei mass media periodici il giudice può ordinare un provvedimento cautelare soltanto se:
 
-- a. l’incombente lesione dei diritti dell’instante è tale da potergli causare un pregiudizio particolarmente grave;
+- a.[^art_266-1] l’attuale o incombente lesione dei diritti dell’instante è tale da causargli o da potergli causare un pregiudizio grave;
 - b. manifestamente non vi è alcun motivo che giustifichi la lesione; e
 - c. il provvedimento non appare sproporzionato.
+
+[^art_266-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 267 Esecuzione <a id="art-267"></a>
 
@@ -2438,9 +2669,9 @@ Sono fatte salve le disposizioni:
 - b. del CC[^art_269-2], sulle misure a tutela della successione;
 - c. della legge del 25 giugno 1954[^art_269-3] sui brevetti, in caso di azione per la concessione di una licenza.
 
-[^art_269-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
-[^art_269-2]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_269-3]: [RS **232.14**](https://fedlex.data.admin.ch/eli/cc/1955/871_893_899)
+[^art_269-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
+[^art_269-2]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
+[^art_269-3]: [RS **232.14**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5975)
 
 ##### Sezione 2: Memoria difensiva
 
@@ -2452,7 +2683,7 @@ Sono fatte salve le disposizioni:
 
 <sup>3</sup> La memoria difensiva diviene caduca dopo sei mesi.
 
-[^art_270-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_270-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 [^art_270-2]: Nuovo testo giusta l’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 ([RU **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1435](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
 ### Titolo sesto: Procedure speciali di diritto matrimoniale
@@ -2473,7 +2704,7 @@ Fatti salvi gli articoli 272 e 273, la procedura sommaria è applicabile alle mi
 - h. consenso di un coniuge alla rinuncia o all’accettazione di un’eredità (art. 230 cpv. 2 CC);
 - i. avviso ai debitori e garanzia dell’obbligo di mantenimento dopo il divorzio, al di fuori di un processo sull’obbligo di mantenimento dopo il divorzio (art. 132 CC).
 
-[^art_271-1]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_271-1]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ##### Art. 272 Principio inquisitorio <a id="art-272"></a>
 
@@ -2556,8 +2787,8 @@ Le parti devono comparire personalmente alle udienze, eccetto che il giudice le 
 - d.[^art_281-7] gli istituti di previdenza professionale che versano rendite ai coniugi, gli importi di queste ultime e le parti di rendita assegnate.
 
 [^art_281-1]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
-[^art_281-2]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_281-3]: [RS **831.42**](https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386)
+[^art_281-2]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
+[^art_281-3]: [RS **831.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10100)
 [^art_281-4]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 [^art_281-5]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 [^art_281-6]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
@@ -2592,7 +2823,7 @@ Le parti devono comparire personalmente alle udienze, eccetto che il giudice le 
 
 <sup>3</sup> Al contenzioso si applicano per analogia le disposizioni sull’azione di divorzio.
 
-[^art_284-1]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_284-1]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 [^art_284-2]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 ##### Sezione 2: Divorzio su richiesta comune
@@ -2621,18 +2852,19 @@ In caso d’intesa totale, l’istanza congiunta dei coniugi contiene:
 Se l’istanza è completa, il giudice convoca le parti. L’audizione è retta dalle disposizioni del CC[^art_287-2].
 
 [^art_287-1]: Nuovo testo giusta il n. II della LF del 25 set. 2009 (Periodo di riflessione nella procedura di divorzio su richiesta comune), in vigore dal 1° gen. 2011 ([RU **2010** 281](https://fedlex.data.admin.ch/eli/oc/2010/37)[1861](https://fedlex.data.admin.ch/eli/oc/2010/263); [FF **2008** 1667](https://fedlex.data.admin.ch/eli/fga/2008/445)[1683](https://fedlex.data.admin.ch/eli/fga/2008/447)).
-[^art_287-2]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_287-2]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ###### Art. 288 Seguito della procedura e decisione <a id="art-288"></a>
 
 <sup>1</sup> Se le condizioni del divorzio su richiesta comune sono soddisfatte, il giudice pronuncia il divorzio e omologa la convenzione.
 
-<sup>2</sup> Se le conseguenze del divorzio permangono controverse, la procedura prosegue in contraddittorio relativamente alle stesse.[^art_288-1] Il giudice può ripartire i ruoli di parte.
+<sup>2</sup> Se le conseguenze del divorzio permangono controverse, la procedura prosegue in contraddittorio relativamente alle stesse.[^art_288-1] Si applica la procedura semplificata.[^art_288-2] Il giudice può ripartire i ruoli di parte.
 
-<sup>3</sup> Se le condizioni del divorzio su richiesta comune non sono soddisfatte, il giudice respinge la richiesta comune di divorzio e nel contempo impartisce un termine a ogni coniuge per proporre azione di divorzio.[^art_288-2] Durante tale termine, la causa rimane pendente e i provvedimenti cautelari eventualmente disposti permangono validi.
+<sup>3</sup> Se le condizioni del divorzio su richiesta comune non sono soddisfatte, il giudice respinge la richiesta comune di divorzio e nel contempo impartisce un termine a ogni coniuge per proporre azione di divorzio.[^art_288-3] Durante tale termine, la causa rimane pendente e i provvedimenti cautelari eventualmente disposti permangono validi.
 
 [^art_288-1]: Nuovo testo giusta il n. II della LF del 25 set. 2009 (Periodo di riflessione nella procedura di divorzio su richiesta comune), in vigore dal 1° gen. 2011 ([RU **2010** 281](https://fedlex.data.admin.ch/eli/oc/2010/37)[1861](https://fedlex.data.admin.ch/eli/oc/2010/263); [FF **2008** 1667](https://fedlex.data.admin.ch/eli/fga/2008/445)[1683](https://fedlex.data.admin.ch/eli/fga/2008/447)).
-[^art_288-2]: Nuovo testo giusta il n. II della LF del 25 set. 2009 (Periodo di riflessione nella procedura di divorzio su richiesta comune), in vigore dal 1° gen. 2011 ([RU **2010** 281](https://fedlex.data.admin.ch/eli/oc/2010/37)[1861](https://fedlex.data.admin.ch/eli/oc/2010/263); [FF **2008** 1667](https://fedlex.data.admin.ch/eli/fga/2008/445)[1683](https://fedlex.data.admin.ch/eli/fga/2008/447)).
+[^art_288-2]: Secondo per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_288-3]: Nuovo testo giusta il n. II della LF del 25 set. 2009 (Periodo di riflessione nella procedura di divorzio su richiesta comune), in vigore dal 1° gen. 2011 ([RU **2010** 281](https://fedlex.data.admin.ch/eli/oc/2010/37)[1861](https://fedlex.data.admin.ch/eli/oc/2010/263); [FF **2008** 1667](https://fedlex.data.admin.ch/eli/fga/2008/445)[1683](https://fedlex.data.admin.ch/eli/fga/2008/447)).
 
 ###### Art. 289 Impugnazione <a id="art-289"></a>
 
@@ -2651,7 +2883,7 @@ L’azione di divorzio può essere proposta anche con petizione non corredata di
 - e. i documenti giustificativi;
 - f. la data e le firme.
 
-[^art_290-1]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_290-1]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ###### Art. 291 Udienza di conciliazione <a id="art-291"></a>
 
@@ -2659,7 +2891,9 @@ L’azione di divorzio può essere proposta anche con petizione non corredata di
 
 <sup>2</sup> Se sussiste il motivo di divorzio, il giudice cerca di conseguire un’intesa fra i coniugi in merito alle conseguenze del divorzio.
 
-<sup>3</sup> Se non sussiste il motivo di divorzio o se l’intesa non è raggiunta, il giudice impartisce all’attore un termine per motivare per scritto l’azione. In caso di inosservanza del termine, la causa è stralciata dal ruolo in quanto priva di oggetto.
+<sup>3</sup> Se non sussiste il motivo di divorzio o se l’intesa non è raggiunta, il giudice dà all’attore l’opportunità di motivare l’azione o di completare la motivazione. La procedura prosegue in contraddittorio. Si applica la procedura semplificata.[^art_291-1]
+
+[^art_291-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 292 Passaggio alla procedura del divorzio su richiesta comune <a id="art-292"></a>
 
@@ -2686,9 +2920,11 @@ L’azione di divorzio può essere mutata in azione di separazione fintanto che 
 
 #### Capitolo 1: Disposizioni generali
 
-##### Art. 295 Principio <a id="art-295"></a>
+##### Art. 295[^art_295-1] Principio <a id="art-295"></a>
 
-Le azioni indipendenti si svolgono in procedura semplificata.
+Le azioni indipendenti riguardanti il mantenimento dei figli minorenni e maggiorenni e gli altri interessi dei figli si svolgono in procedura semplificata.
+
+[^art_295-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 296 Principio inquisitorio e non vincolatività delle conclusioni delle parti <a id="art-296"></a>
 
@@ -2708,9 +2944,13 @@ Le azioni indipendenti si svolgono in procedura semplificata.
 
 <sup>1</sup> I figli sono personalmente e appropriatamente sentiti dal giudice o da un terzo incaricato, eccetto che la loro età o altri motivi gravi vi si oppongano.
 
+<sup>1bis</sup> Non è ammesso l’impiego di strumenti elettronici di trasmissione audiovisiva.[^art_298-1]
+
 <sup>2</sup> Nel verbale dell’audizione sono registrate soltanto le risultanze essenziali per la decisione. I genitori e il curatore vengono informati su tali risultanze.
 
 <sup>3</sup> Il figlio capace di discernimento può interporre reclamo contro la negata audizione.
+
+[^art_298-1]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 299 Rappresentanza del figlio <a id="art-299"></a>
 
@@ -2793,10 +3033,10 @@ Il contratto di mantenimento o la decisione che fissa contributi di mantenimento
 <sup>2</sup> Sono fatte salve le disposizioni della legge federale del 21 dicembre 2007[^art_302-5] sul rapimento internazionale dei minori e sulle Convenzioni dell’Aia sulla protezione dei minori e degli adulti.
 
 [^art_302-1]: Abrogata dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), con effetto dal 1° gen. 2017 ([RU **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 489](https://fedlex.data.admin.ch/eli/fga/2014/98)).
-[^art_302-2]: [RS **0.211.230.02**](https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694)
-[^art_302-3]: [RS **0.211.230.01**](https://fedlex.data.admin.ch/eli/cc/1983/1681_1681_1681)
-[^art_302-4]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_302-5]: [RS **211.222.32**](https://fedlex.data.admin.ch/eli/cc/2009/379)
+[^art_302-2]: [RS **0.211.230.02**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/856)
+[^art_302-3]: [RS **0.211.230.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/855)
+[^art_302-4]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
+[^art_302-5]: [RS **211.222.32**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5742)
 
 #### Capitolo 3: Azione di mantenimento e di paternità[^capitolo_3_azione_di_mantenimento_e_di_p-1]
 
@@ -2815,9 +3055,9 @@ Il contratto di mantenimento o la decisione che fissa contributi di mantenimento
 
 <sup>1</sup> Il giudice competente per l’azione decide anche sul deposito, sul pagamento provvisorio, sul versamento dei contributi depositati e sulla restituzione dei pagamenti provvisori.
 
-<sup>2</sup> Il giudice competente per l’azione di mantenimento decide anche sull’autorità parentale e sulle altre questioni riguardanti i figli.[^art_304-1]
+<sup>2</sup> Il giudice competente per l’azione di mantenimento decide anche sull’autorità parentale e sugli altri interessi dei figli. Se il rapporto di filiazione è accertato, i genitori hanno qualità di parte. Il giudice può ripartire i ruoli di parte.[^art_304-1]
 
-[^art_304-1]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 ([RU **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 489](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^art_304-1]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio ([RU **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 489](https://fedlex.data.admin.ch/eli/fga/2014/98)). Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### Titolo ottavo: Procedura in materia di unione domestica registrata
 
@@ -2825,7 +3065,7 @@ Il contratto di mantenimento o la decisione che fissa contributi di mantenimento
 
 ##### Art. 305 Campo d’applicazione <a id="art-305"></a>
 
-La procedura sommaria è applicabile segnatamente per:[^art_305-1]
+La procedura sommaria è applicabile per:[^art_305-1]
 
 - a. la determinazione dei contributi pecuniari per il mantenimento e l’ordine ai debitori di un partner di fare i loro pagamenti all’altro (art. 13 cpv. 2 e 3 della legge del 18 giu. 2004[^art_305-2] sull’unione domestica registrata, LUD);
 - b. l’autorizzazione a un partner a disporre dell’abitazione comune (art. 14 cpv. 2 LUD);
@@ -2836,8 +3076,8 @@ La procedura sommaria è applicabile segnatamente per:[^art_305-1]
 - g. la limitazione del potere di disporre di un partner relativamente a determinati beni (art. 22 cpv. 1 LUD);
 - h. l’assegnazione di termini per la compensazione di debiti tra i partner (art. 23 cpv. 1 LUD).
 
-[^art_305-1]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 ([RU **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [FF **2014** 7505](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
-[^art_305-2]: [RS **211.231**](https://fedlex.data.admin.ch/eli/cc/2005/782)
+[^art_305-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_305-2]: [RS **211.231**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5750)
 
 ##### Art. 306 Procedura <a id="art-306"></a>
 
@@ -2887,7 +3127,7 @@ L’appello è improponibile:
   - 7.[^art_309-3] decisioni che secondo la LEF sono di competenza del giudice del fallimento o del concordato.
 - b.
 
-[^art_309-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_309-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 [^art_309-2]: Nuovo testo giusta l’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 ([RU **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1435](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 [^art_309-3]: Introdotto dall’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 ([RU **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1435](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
@@ -2919,14 +3159,19 @@ Con l’appello possono essere censurati:
 <sup>2</sup> L’appello incidentale decade se:
 
 - a. l’autorità giudiziaria superiore non entra nel merito dell’appello principale;
-- b. l’appello principale è respinto in quanto manifestamente infondato;
+- b.[^art_313-1] ...
 - c. l’appello principale è ritirato prima che il giudice inizi a deliberare.
+
+[^art_313-1]: Abrogata dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), con effetto dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 314 Procedura sommaria <a id="art-314"></a>
 
-<sup>1</sup> Se è appellata una decisione pronunciata in procedura sommaria, il termine di appello e il termine di risposta sono entrambi di dieci giorni.
+<sup>1</sup> Se è appellata una decisione pronunciata in procedura sommaria, il termine di appello e il termine di risposta sono entrambi di dieci giorni. L’appello incidentale è improponibile.[^art_314-1]
 
-<sup>2</sup> L’appello incidentale è improponibile.
+<sup>2</sup> Nelle cause del diritto di famiglia di cui agli articoli 271, 276, 302 e 305 il termine di appello e il termine di risposta sono entrambi di 30 giorni. L’appello incidentale è proponibile.[^art_314-2]
+
+[^art_314-1]: Per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_314-2]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Sezione 3: Effetti e procedura dell’appello
 
@@ -2934,16 +3179,26 @@ Con l’appello possono essere censurati:
 
 <sup>1</sup> L’appello preclude, limitatamente alle conclusioni, l’efficacia e l’esecutività della decisione impugnata.
 
-<sup>2</sup> L’autorità giudiziaria superiore può autorizzare l’esecuzione anticipata della decisione impugnata. Se del caso, ordina provvedimenti conservativi o la prestazione di garanzie.
-
-<sup>3</sup> L’effetto sospensivo non può essere tolto se è appellata una decisione costitutiva.
-
-<sup>4</sup> L’appello non ha effetto sospensivo se è appellata una decisione in materia di:
+<sup>2</sup> L’appello non ha effetto sospensivo se è appellata una decisione in materia di:
 
 - a. diritto di risposta;
-- b. provvedimenti cautelari.
+- b. provvedimenti cautelari;
+- c. diffida ai debitori;
+- d. prestazione di garanzie per i contributi di mantenimento.[^art_315-1]
 
-<sup>5</sup> L’esecuzione di provvedimenti cautelari può essere eccezionalmente sospesa se la parte interessata rischia di subire un pregiudizio difficilmente riparabile.
+<sup>3</sup> L’appello ha sempre effetto sospensivo se è appellata una decisione costitutiva.[^art_315-2]
+
+<sup>4</sup> Se la parte interessata rischia di subire un pregiudizio difficilmente riparabile, l’autorità giudiziaria superiore può, su richiesta:
+
+- a. dichiarare la decisione impugnata eseguibile anticipatamente e, se del caso, ordinare provvedimenti conservativi o la prestazione di garanzie; oppure
+- b. nei casi di cui al capoverso 2, sospendere eccezionalmente l’esecutività della decisione impugnata.[^art_315-3]
+
+<sup>5</sup> L’autorità giudiziaria superiore può pronunciarsi già prima della proposizione dell’appello. La sua decisione decade se non è chiesta la motivazione della decisione di prima istanza o se il termine d’impugnazione decorre infruttuosamente.[^art_315-4]
+
+[^art_315-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_315-2]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_315-3]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_315-4]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 316 Procedura davanti all’autorità giudiziaria superiore <a id="art-316"></a>
 
@@ -2960,12 +3215,15 @@ Con l’appello possono essere censurati:
 - a. vengono immediatamente addotti; e
 - b. dinanzi alla giurisdizione inferiore non era possibile addurli nemmeno con la diligenza ragionevolmente esigibile tenuto conto delle circostanze.
 
+<sup>1bis</sup> Se deve esaminare i fatti d’ufficio, l’autorità giudiziaria superiore considera i nuovi fatti e i nuovi mezzi di prova fino alla deliberazione della sentenza.[^art_317-1]
+
 <sup>2</sup> Una mutazione dell’azione è ammissibile soltanto se:
 
 - a. sono date le premesse di cui all’articolo 227 capoverso 1; e
-- b.[^art_317-1] la mutazione è fondata su nuovi fatti o su nuovi mezzi di prova.
+- b.[^art_317-2] la mutazione è fondata su nuovi fatti o su nuovi mezzi di prova.
 
-[^art_317-1]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 ([RU **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [FF **2014** 7505](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_317-1]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_317-2]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 ([RU **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [FF **2014** 7505](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
 
 ###### Art. 318 Decisione <a id="art-318"></a>
 
@@ -2978,9 +3236,11 @@ Con l’appello possono essere censurati:
   - 2. i fatti devono essere completati in punti essenziali.
 - c.
 
-<sup>2</sup> L’autorità giudiziaria superiore notifica la sua decisione con motivazione scritta.
+<sup>2</sup> L’autorità giudiziaria superiore notifica e motiva la sua decisione in applicazione analogica dell’articolo 239.[^art_318-1]
 
 <sup>3</sup> Se statuisce essa stessa, l’autorità giudiziaria superiore pronuncia anche sulle spese giudiziarie della procedura di prima istanza.
+
+[^art_318-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### Capitolo 2: Reclamo
 
@@ -3006,11 +3266,13 @@ Con il reclamo possono essere censurati:
 
 <sup>1</sup> Il reclamo, scritto e motivato, dev’essere proposto all’autorità giudiziaria superiore entro 30 giorni dalla notificazione della decisione impugnata motivata o dalla notificazione a posteriori della motivazione (art. 239).
 
-<sup>2</sup> Se è impugnata una decisione pronunciata in procedura sommaria o una disposizione ordinatoria processuale, il termine di reclamo è di dieci giorni, salvo che la legge disponga altrimenti.
+<sup>2</sup> Se è impugnata una decisione pronunciata in procedura sommaria o un’altra decisione o disposizione ordinatoria processuale di prima istanza, il termine di reclamo è di dieci giorni, salvo che la legge disponga altrimenti.[^art_321-1]
 
 <sup>3</sup> Se è in possesso della parte, la decisione o disposizione impugnata dev’essere allegata.
 
 <sup>4</sup> Il reclamo per ritardata giustizia è possibile in ogni tempo.
+
+[^art_321-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 322 Risposta al reclamo <a id="art-322"></a>
 
@@ -3030,7 +3292,9 @@ L’autorità giudiziaria superiore può chiedere alla giurisdizione inferiore d
 
 <sup>1</sup> Il reclamo non preclude l’efficacia e l’esecutività della decisione impugnata.
 
-<sup>2</sup> L’autorità giudiziaria superiore può rinviare l’esecuzione della decisione impugnata. Se del caso, ordina provvedimenti conservativi o la prestazione di garanzie.
+<sup>2</sup> L’autorità giudiziaria superiore può, su richiesta, sospendere l’esecutività della decisione impugnata se la parte interessata rischia di subire un pregiudizio difficilmente riparabile. L’autorità giudiziaria superiore può pronunciarsi già prima della proposizione del reclamo. Se del caso, ordina provvedimenti conservativi o la prestazione di garanzie. La sua decisione decade se non è chiesta la motivazione della decisione di prima istanza o se il termine d’impugnazione decorre infruttuosamente.[^art_325-1]
+
+[^art_325-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 326 Nuove conclusioni, nuovi fatti e nuovi mezzi di prova <a id="art-326"></a>
 
@@ -3051,7 +3315,9 @@ L’autorità giudiziaria superiore può chiedere alla giurisdizione inferiore d
 
 <sup>4</sup> Se il reclamo è accolto per ritardata giustizia, l’autorità giudiziaria superiore può impartire alla giurisdizione inferiore un termine per la trattazione della causa.
 
-<sup>5</sup> L’autorità giudiziaria superiore notifica la sua decisione con motivazione scritta.
+<sup>5</sup> L’autorità giudiziaria superiore notifica e motiva la sua decisione in applicazione analogica dell’articolo 239.[^art_327-1]
+
+[^art_327-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 327*a*[^art_327a-1] Dichiarazione di esecutività secondo la Convenzione di Lugano <a id="art-327a"></a>
 
@@ -3062,8 +3328,8 @@ L’autorità giudiziaria superiore può chiedere alla giurisdizione inferiore d
 <sup>3</sup> Il termine per la proposizione del reclamo contro la dichiarazione di esecutività è retto dall’articolo 43 paragrafo 5 della Convenzione di Lugano.
 
 [^art_327a-1]: Introdotto dall’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 ([RU **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1435](https://fedlex.data.admin.ch/eli/fga/2009/402)).
-[^art_327a-2]: [RS **0.275.12**](https://fedlex.data.admin.ch/eli/cc/2010/801)
-[^art_327a-3]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_327a-2]: [RS **0.275.12**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1256)
+[^art_327a-3]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 #### Capitolo 3: Revisione
 
@@ -3071,18 +3337,22 @@ L’autorità giudiziaria superiore può chiedere alla giurisdizione inferiore d
 
 <sup>1</sup> Una parte può chiedere al giudice che ha statuito sulla causa in ultima istanza la revisione della decisione passata in giudicato se:
 
-- a. ha successivamente appreso fatti rilevanti o trovato mezzi di prova decisivi che non ha potuto allegare nella precedente procedura, esclusi i fatti e mezzi di prova sorti dopo la decisione;
+- a.[^art_328-1] ha successivamente appreso fatti rilevanti o trovato mezzi di prova decisivi che non ha potuto allegare nella precedente procedura nonostante abbia usato la dovuta attenzione, esclusi i fatti e mezzi di prova sorti dopo la decisione;
 - b. da un procedimento penale risulta che la decisione a lei sfavorevole è stata influenzata da un crimine o da un delitto; non occorre che sia stata pronunciata una condanna dal giudice penale; se il procedimento penale non può essere esperito, la prova può essere addotta in altro modo;
-- c. fa valere che l’acquiescenza, la desistenza o la transazione giudiziaria è inefficace.
+- c.[^art_328-2] fa valere che l’acquiescenza, la desistenza o la transazione giudiziaria è inefficace per vizi formali o materiali;
+- d.[^art_328-3] ha scoperto un motivo di ricusazione soltanto dopo la chiusura del procedi-mento e non dispone di nessun altro mezzo di impugnazione.
 
-<sup>2</sup> La revisione può essere chiesta per violazione della Convenzione europea del 4 novembre 1950[^art_328-1] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) se:
+<sup>2</sup> La revisione può essere chiesta per violazione della Convenzione europea del 4 novembre 1950[^art_328-4] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) se:
 
-- a.[^art_328-2] la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva (art. 44 CEDU) che la CEDU o i suoi protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU);
+- a.[^art_328-5] la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva (art. 44 CEDU) che la CEDU o i suoi protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU);
 - b. un indennizzo è inadatto a compensare le conseguenze della violazione; e
 - c. la revisione è necessaria per rimuovere la violazione.
 
-[^art_328-1]: [RS **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
-[^art_328-2]: Nuovo testo giusta l’all. n. 2 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 ([RU **2022** 289](https://fedlex.data.admin.ch/eli/oc/2022/289); [FF **2021** 300](https://fedlex.data.admin.ch/eli/fga/2021/300), [889](https://fedlex.data.admin.ch/eli/fga/2021/889)).
+[^art_328-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_328-2]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_328-3]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_328-4]: [RS **0.101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/3)
+[^art_328-5]: Nuovo testo giusta l’all. n. 2 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 ([RU **2022** 289](https://fedlex.data.admin.ch/eli/oc/2022/289); [FF **2021** 300](https://fedlex.data.admin.ch/eli/fga/2021/300), [889](https://fedlex.data.admin.ch/eli/fga/2021/889)).
 
 ##### Art. 329 Domanda e termini di revisione <a id="art-329"></a>
 
@@ -3098,7 +3368,9 @@ Se la domanda di revisione non risulta manifestamente inammissibile o manifestam
 
 <sup>1</sup> La domanda di revisione non preclude l’efficacia e l’esecutività della decisione impugnata.
 
-<sup>2</sup> Il giudice può differire l’esecuzione della decisione impugnata. Se del caso ordina provvedimenti conservativi o la prestazione di garanzie.
+<sup>2</sup> Il giudice può sospendere l’esecutività della decisione impugnata.[^art_331-1] Se del caso ordina provvedimenti conservativi o la prestazione di garanzie.
+
+[^art_331-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 332 Decisione sulla domanda di revisione <a id="art-332"></a>
 
@@ -3136,17 +3408,22 @@ La decisione sulla domanda di revisione è impugnabile mediante reclamo.
 
 <sup>3</sup> Il riconoscimento, la dichiarazione di esecutività e l’esecuzione di decisioni straniere sono regolati dal presente capitolo, eccetto che un trattato internazionale o la LDIP[^art_335-2] dispongano altrimenti.
 
-[^art_335-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
-[^art_335-2]: [RS **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_335-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
+[^art_335-2]: [RS **291**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6186)
 
 ##### Art. 336 Esecutività <a id="art-336"></a>
 
 <sup>1</sup> Una decisione è esecutiva se:
 
-- a. è passata in giudicato e il giudice non ha sospeso l’esecuzione (art. 325 cpv. 2 e 331 cpv. 2); oppure
+- a.[^art_336-1] è passata in giudicato e il giudice non ne ha sospeso l’esecutività (art. 315 cpv. 4, 325 cpv. 2 e 331 cpv. 2); oppure
 - b. pur non essendo ancora passata in giudicato, è stata dichiarata eseguibile anticipatamente.
 
 <sup>2</sup> A richiesta, il giudice che ha preso la decisione da eseguire ne attesta l’esecutività.
+
+<sup>3</sup> Una decisione notificata senza motivazione scritta (art. 239) è esecutiva alle condizioni di cui al capoverso 1.[^art_336-2]
+
+[^art_336-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_336-2]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 337 Esecuzione diretta <a id="art-337"></a>
 
@@ -3204,8 +3481,8 @@ La decisione in merito a una prestazione condizionata o dipendente da una contro
 
 <sup>3</sup> La persona incaricata dell’esecuzione può far capo all’aiuto dell’autorità competente.
 
-[^art_343-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_343-2]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_343-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_343-2]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 [^art_343-3]: Introdotto dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° gen. 2022 ([RU **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6267](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
 ##### Art. 344 Rilascio di una dichiarazione di volontà <a id="art-344"></a>
@@ -3251,15 +3528,15 @@ Non sono direttamente esecutivi i documenti concernenti prestazioni:
 - d. inerenti a rapporti di lavoro e alla legge del 6 ottobre 1989[^art_348-3] sul collocamento;
 - e. inerenti a contratti conclusi con consumatori (art. 32).
 
-[^art_348-1]: [RS **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
-[^art_348-2]: [RS **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
-[^art_348-3]: [RS **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
+[^art_348-1]: [RS **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
+[^art_348-2]: [RS **822.14**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9904)
+[^art_348-3]: [RS **823.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9938)
 
 ##### Art. 349 Documenti concernenti prestazioni in denaro <a id="art-349"></a>
 
 I documenti esecutivi concernenti prestazioni in denaro sono considerati titoli definitivi di rigetto dell’opposizione secondo gli articoli 80 e 81 LEF[^art_349-1].
 
-[^art_349-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_349-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### Art. 350 Documenti concernenti prestazioni non pecuniarie <a id="art-350"></a>
 
@@ -3287,7 +3564,7 @@ I documenti esecutivi concernenti prestazioni in denaro sono considerati titoli 
 
 <sup>2</sup> Le parti possono escludere l’applicabilità delle presenti disposizioni sull’arbitrato mediante una dichiarazione nel patto d’arbitrato o in un accordo successivo e convenire di applicare le disposizioni del capitolo 12 LDIP. Tale dichiarazione richiede la forma di cui all’articolo 358.[^art_353-2]
 
-[^art_353-1]: [RS **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_353-1]: [RS **291**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6186)
 [^art_353-2]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### Art. 354 Arbitrabilità <a id="art-354"></a>
@@ -3317,9 +3594,10 @@ L’arbitrato può vertere su qualsiasi pretesa su cui le parti possono disporre
 - b. prorogare il mandato del tribunale arbitrale;
 - c. prestare concorso al tribunale arbitrale per procedere ad atti procedurali.
 
-<sup>3</sup> Il tribunale statale competente decide in procedura sommaria, salvo nei casi di cui al capoverso 1 lettera a.[^art_356-1]
+<sup>3</sup> Il tribunale statale competente decide in procedura sommaria, salvo nei casi di cui al capoverso 1 lettera a.[^art_356-1] L’articolo 251*a* capoverso 2 è applicabile.[^art_356-2]
 
 [^art_356-1]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_356-2]: Per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### Titolo secondo: Patto e clausole d’arbitrato[^titolo_secondo_patto_e_clausole_d_arbitr-1]
 
@@ -3441,13 +3719,14 @@ L’arbitrato può vertere su qualsiasi pretesa su cui le parti possono disporre
 
 #### Art. 370 Destituzione <a id="art-370"></a>
 
-<sup>1</sup> Ciascun arbitro può essere destituito per accordo scritto tra le parti.
+<sup>1</sup> Ciascun arbitro può essere destituito per accordo tra le parti. L’accordo soggiace alla forma richiesta per il patto d’arbitrato.[^art_370-1]
 
-<sup>2</sup> Salvo diversa pattuizione delle parti, se un arbitro non si dimostra in grado di adempiere i suoi compiti in un termine utile o di agire con la cura richiesta dalle circostanze, su richiesta di una parte questi può essere destituito dall’ente designato dalle parti oppure, se un tale ente non è stato previsto, dal tribunale statale competente ai sensi dell’articolo 356 capoverso 2.[^art_370-1]
+<sup>2</sup> Salvo diversa pattuizione delle parti, se un arbitro non si dimostra in grado di adempiere i suoi compiti in un termine utile o di agire con la cura richiesta dalle circostanze, su richiesta di una parte questi può essere destituito dall’ente designato dalle parti oppure, se un tale ente non è stato previsto, dal tribunale statale competente ai sensi dell’articolo 356 capoverso 2.[^art_370-2]
 
 <sup>3</sup> All’impugnazione di una tale decisione si applica l’articolo 369 capoverso 5.
 
-[^art_370-1]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_370-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_370-2]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### Art. 371 Sostituzione di un arbitro <a id="art-371"></a>
 
@@ -3468,7 +3747,9 @@ L’arbitrato può vertere su qualsiasi pretesa su cui le parti possono disporre
 - a. appena una parte adisce il tribunale arbitrale designato nel patto d’arbitrato; oppure
 - b. in mancanza di tale designazione, appena una parte avvia la procedura di costituzione del tribunale arbitrale oppure la preventiva procedura di conciliazione pattuita dalle parti.
 
-<sup>2</sup> Se davanti a un tribunale statale e a un tribunale arbitrale sono pendenti, tra le medesime parti, cause concernenti il medesimo oggetto litigioso, il tribunale successivamente adito sospende la procedura finché il tribunale preventivamente adito abbia deciso sulla sua competenza.
+<sup>2</sup> …[^art_372-1]
+
+[^art_372-1]: Abrogato dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), con effetto dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### Art. 373 Regole generali di procedura <a id="art-373"></a>
 
@@ -3494,13 +3775,15 @@ L’arbitrato può vertere su qualsiasi pretesa su cui le parti possono disporre
 
 <sup>1</sup> Il tribunale statale o, salvo diversa pattuizione delle parti, il tribunale arbitrale può, ad istanza di parte, ordinare provvedimenti cautelari, compresi quelli per assicurare i mezzi di prova.
 
-<sup>2</sup> Se la persona contro cui è ordinato il provvedimento del tribunale arbitrale non vi si sottopone spontaneamente, il tribunale statale, su richiesta del tribunale arbitrale o ad istanza di parte, prende le necessarie disposizioni; l’istanza di parte richiede il consenso del tribunale arbitrale.
+<sup>2</sup> Se la parte contro cui è ordinato il provvedimento del tribunale arbitrale non vi si sottopone spontaneamente, il tribunale statale, su richiesta del tribunale arbitrale o ad istanza di parte, prende le necessarie disposizioni.[^art_374-1]
 
 <sup>3</sup> Se vi è da temere un danno per l’altra parte, il tribunale arbitrale o statale può subordinare i provvedimenti cautelari alla prestazione di garanzie.
 
 <sup>4</sup> La parte instante risponde del danno causato da un provvedimento cautelare ingiustificato. Tuttavia, se essa prova di aver presentato l’istanza in buona fede, il tribunale arbitrale o statale può ridurre o escludere il risarcimento. La parte lesa può far valere la sua pretesa nel procedimento arbitrale pendente.
 
 <sup>5</sup> La garanzia è liberata se è certo che non è promossa alcuna azione di risarcimento del danno; se vi è incertezza in proposito, il tribunale arbitrale assegna un termine per proporre l’azione.
+
+[^art_374-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### Art. 375 Assunzione delle prove e collaborazione del tribunale statale <a id="art-375"></a>
 
@@ -3620,7 +3903,7 @@ Una volta comunicato alle parti, il lodo ha gli stessi effetti di una decisione 
 
 <sup>2</sup> La procedura è retta dalle disposizioni della legge del 17 giugno 2005[^art_389-1] sul Tribunale federale, salvo che il presente capitolo disponga altrimenti.
 
-[^art_389-1]: [RS **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_389-1]: [RS **173.110**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5575)
 
 ##### Art. 390 Ricorso al tribunale cantonale <a id="art-390"></a>
 
@@ -3672,20 +3955,21 @@ L’autorità di ricorso, sentite le parti, può rinviare il lodo al tribunale a
 
 <sup>1</sup> Una parte può chiedere la revisione del lodo al tribunale statale competente secondo l’articolo 356 capoverso 1 se:
 
-- a. ha successivamente appreso fatti rilevanti o trovato mezzi di prova decisivi che non ha potuto allegare nella precedente procedura, esclusi i fatti e mezzi di prova sorti dopo la pronuncia del lodo;
+- a.[^art_396-1] ha successivamente appreso fatti rilevanti o trovato mezzi di prova decisivi che non ha potuto allegare nella precedente procedura nonostante abbia usato la dovuta attenzione, esclusi i fatti e mezzi di prova sorti dopo la pronuncia del lodo;
 - b. da un procedimento penale risulta che il lodo a lei sfavorevole è stato influenzato da un crimine o da un delitto; non occorre che sia stata pronunciata una condanna dal giudice penale; se il procedimento penale non può essere esperito, la prova può essere addotta in altro modo;
 - c. fa valere che l’acquiescenza, la desistenza o la transazione arbitrale è inefficace;
-- d.[^art_396-1] un motivo di ricusazione ai sensi dell’articolo 367 capoverso 1 lettera c è stato scoperto, nonostante sia stata usata la dovuta attenzione, soltanto dopo la chiusura del procedimento arbitrale, sempre che non si disponga di un altro mezzo d’impugnazione.
+- d.[^art_396-2] un motivo di ricusazione ai sensi dell’articolo 367 capoverso 1 lettera c è stato scoperto, nonostante sia stata usata la dovuta attenzione, soltanto dopo la chiusura del procedimento arbitrale, sempre che non si disponga di un altro mezzo d’impugnazione.
 
-<sup>2</sup> La revisione può essere chiesta per violazione della CEDU[^art_396-2] se:
+<sup>2</sup> La revisione può essere chiesta per violazione della CEDU[^art_396-3] se:
 
-- a.[^art_396-3] la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva (art. 44 CEDU) che la CEDU o i suoi protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU);
+- a.[^art_396-4] la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva (art. 44 CEDU) che la CEDU o i suoi protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU);
 - b. un indennizzo è inadatto a compensare le conseguenze della violazione; e
 - c. la revisione è necessaria per rimuovere la violazione.
 
-[^art_396-1]: Introdotta dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
-[^art_396-2]: [RS **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
-[^art_396-3]: Nuovo testo giusta l’all. n. 2 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 ([RU **2022** 289](https://fedlex.data.admin.ch/eli/oc/2022/289); [FF **2021** 300](https://fedlex.data.admin.ch/eli/fga/2021/300), [889](https://fedlex.data.admin.ch/eli/fga/2021/889)).
+[^art_396-1]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_396-2]: Introdotta dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 ([RU **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 6019](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_396-3]: [RS **0.101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/3)
+[^art_396-4]: Nuovo testo giusta l’all. n. 2 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 ([RU **2022** 289](https://fedlex.data.admin.ch/eli/oc/2022/289); [FF **2021** 300](https://fedlex.data.admin.ch/eli/fga/2021/300), [889](https://fedlex.data.admin.ch/eli/fga/2021/889)).
 
 ##### Art. 397 Termini <a id="art-397ter"></a>
 
@@ -3713,13 +3997,24 @@ Alla procedura si applicano gli articoli 330 e 331.
 
 <sup>2</sup> Esso mette a disposizione i moduli per i documenti giudiziari e per gli atti scritti delle parti. I moduli per gli atti scritti delle parti devono essere concepiti in modo da poter essere compilati anche da una parte non esperta in fatto di diritto.
 
-<sup>3</sup> Il Consiglio federale può delegare all’Ufficio federale di giustizia l’emanazione di norme amministrative e tecniche.
+<sup>2bis</sup> Mette a disposizione del pubblico informazioni sulle spese giudiziarie, nonché sulle possibilità di gratuito patrocinio e di finanziamento del processo.[^art_400-1]
+
+<sup>3</sup> Il Consiglio federale può delegare all’Ufficio federale di giustizia la competenza di emanare norme amministrative e tecniche, nonché quella di informare il pubblico e di mettere moduli a sua disposizione.[^art_400-2]
+
+[^art_400-1]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_400-2]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### Art. 401 Progetti pilota <a id="art-401"></a>
 
 <sup>1</sup> Con il benestare del Consiglio federale i Cantoni possono attuare progetti pilota nel settore del diritto processuale civile.
 
 <sup>2</sup> Il Consiglio federale può delegare la competenza di concedere il benestare all’Ufficio federale di giustizia.
+
+#### Art. 401*a*[^art_401a-1] Statistiche e numero di casi <a id="art-401a"></a>
+
+La Confederazione e i Cantoni provvedono assieme ai tribunali all’allestimento di statistiche sufficienti sul numero di casi e sugli indicatori relativi all’applicazione della presente legge, segnatamente sul numero, la natura, la materia, la durata e i costi dei procedimenti.
+
+[^art_401a-1]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### Titolo secondo: Adeguamento di leggi
 
@@ -3807,6 +4102,14 @@ I procedimenti pendenti al momento dell’entrata in vigore della modifica del 1
 
 Le procedure pendenti al momento dell’entrata in vigore della modifica del 25 settembre 2020 sono rette dal nuovo diritto.
 
+#### Capitolo 7:[^capitolo_7_disposizione_transitoria_dell-1] Disposizione transitoria della modifica del 17 marzo 2023
+
+[^capitolo_7_disposizione_transitoria_dell-1]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 ([RU **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2407](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
+##### Art. 407*f* <a id="art-407f"></a>
+
+Gli articoli 8 capoverso 2 secondo periodo, 63 capoverso 1, 118 capoverso 2 secondo periodo, 141*a*, 141*b*, 143 capoverso 1<sup>bis</sup>, 149, 167*a*, 170*a*, 176 capoverso 3, 176*a*, 177, 187 capoversi 1 terzo periodo e 2, 193, 198 lettere b<sup>bis</sup>, f, h e i, 199 capoverso 3, 206 capoverso 4, 210 capoverso 1, frase introduttiva e lettera c, 239 capoverso 1, 298 capoverso 1<sup>bis</sup>, 315 capoversi 2–5, 317 capoverso 1<sup>bis</sup>, 318 capoverso 2, 325 capoverso 2, 327 capoverso 5 e 336 capoversi 1 e 3 si applicano anche ai procedimenti pendenti al momento dell’entrata in vigore della modifica del 17 marzo 2023.
+
 ### Titolo quarto: Referendum ed entrata in vigore
 
 #### Art. 408 <a id="art-408"></a>
@@ -3849,7 +4152,7 @@ Le leggi federali qui appresso sono modificate come segue:
 
 *Indipendentemente dal fatto che entri prima in vigore la legge federale del 13 giugno 2008*[^1_coordinamento_del_codice_di_procedura_-1] *sulla responsabilità civile in materia nucleare (nuova LRCN) o il Codice di procedura civile del 19 dicembre 2008* *(CPC), alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue:*
 
-[^1_coordinamento_del_codice_di_procedura_-1]: [RS **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43). In vigore dal 1° gen. 2022; [RU **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43), pubblicata il 27 gen. 2022.
+[^1_coordinamento_del_codice_di_procedura_-1]: [RS **732.44**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8560). In vigore dal 1° gen. 2022; [RU **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43), pubblicata il 27 gen. 2022.
 
 …[^1_coordinamento_del_codice_di_procedura_-2]
 
@@ -3859,13 +4162,13 @@ Le leggi federali qui appresso sono modificate come segue:
 
 *Indipendentemente dal fatto che entri prima in vigore la nuova LRCN*[^2_coordinamento_del_numero_19_dell_alleg-1] *o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il numero 19 dell’allegato 1 CPC diverrà privo d’oggetto e la nuova LRCN risulterà modificata conformemente al numero 20 dell’allegato 1 CPC.*
 
-[^2_coordinamento_del_numero_19_dell_alleg-1]: [RS **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43). In vigore dal 1° gen. 2022; [RU **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43), pubblicata il 27 gen. 2022.
+[^2_coordinamento_del_numero_19_dell_alleg-1]: [RS **732.44**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8560). In vigore dal 1° gen. 2022; [RU **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43), pubblicata il 27 gen. 2022.
 
 #### 3. Coordinamento con la modifica del CC del 19 dicembre 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione)
 
 *Indipendentemente dal fatto che entri prima in vigore la modifica del CC del 19 dicembre 2008*[^3_coordinamento_con_la_modifica_del_cc_d-1] *(Protezione degli adulti, diritto delle persone e diritto della filiazione) o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue:*
 
-[^3_coordinamento_con_la_modifica_del_cc_d-1]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^3_coordinamento_con_la_modifica_del_cc_d-1]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 …[^3_coordinamento_con_la_modifica_del_cc_d-2]
 
