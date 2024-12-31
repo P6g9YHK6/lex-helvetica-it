@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [642.21](642.21%20Legge%20federale%20sull%27imposta%20preventiva%20%28LIP%29.md) | Legge federale del 13 ottobre 1965 sull'imposta preventiva (LIP) | LIP | 1967-01-01 | 2025-01-01 ([RU 2023 38](https://fedlex.data.admin.ch/eli/oc/2023/38)) |
-| [642.211](642.211%20Ordinanza%20sull%27imposta%20preventiva%20%28OIPrev%29.md) | Ordinanza del 19 dicembre 1966 sull'imposta preventiva (OIPrev) | OIPrev | 1967-01-01 | 2024-06-01 ([RU 2024 161](https://fedlex.data.admin.ch/eli/oc/2024/161)) |
+| [642.211](642.211%20Ordinanza%20sull%27imposta%20preventiva%20%28OIPrev%29.md) | Ordinanza del 19 dicembre 1966 sull'imposta preventiva (OIPrev) | OIPrev | 1967-01-01 | 2025-01-01 ([RU 2023 305](https://fedlex.data.admin.ch/eli/oc/2023/305)) |
