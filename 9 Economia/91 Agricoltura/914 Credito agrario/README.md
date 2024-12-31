@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [914.11](914.11%20Ordinanza%20concernente%20le%20misure%20sociali%20collaterali%20nell%27agricoltura%20%28OMSC%29.md) | Ordinanza del 26 novembre 2003 concernente le misure sociali collaterali nell'agricoltura (OMSC) | OMSC | 2004-01-01 | 2023-01-01 ([RU 2022 735](https://fedlex.data.admin.ch/eli/oc/2022/735)) |
+| [914.11](914.11%20Ordinanza%20concernente%20le%20misure%20sociali%20collaterali%20nell%27agricoltura%20%28OMSC%29.md) | Ordinanza del 26 novembre 2003 concernente le misure sociali collaterali nell'agricoltura (OMSC) | OMSC | 2004-01-01 | 2025-01-01 ([RU 2024 682](https://fedlex.data.admin.ch/eli/oc/2024/682)) |
