@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -15,6 +15,7 @@
 | [442.123](442.123%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%20per%20i%20Premi%20svizzeri%2C%20i%20Gran%20Premi%20svizzeri%E2%80%A6.md) | Ordinanza del DFI del 6 maggio 2016 concernente il regime di promozione per i Premi svizzeri, i Gran Premi svizzeri e gli acquisti |  | 2016-06-01 | 2021-01-01 ([RU 2020 5225](https://fedlex.data.admin.ch/eli/oc/2020/907)) |
 | [442.124](442.124%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%20in%20favore%20delle%20organizzazioni%20di%20operatori%E2%80%A6.md) | Ordinanza del DFI del 5 luglio 2016 concernente il regime di promozione in favore delle organizzazioni di operatori culturali professionisti |  | 2016-09-01 | 2020-04-15 ([RU 2020 1169](https://fedlex.data.admin.ch/eli/oc/2020/214)) |
 | [442.125](442.125%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%20in%20favore%20delle%20organizzazioni%20di%20operatori%E2%80%A6.md) | Ordinanza del DFI del 5 luglio 2016 concernente il regime di promozione in favore delle organizzazioni di operatori culturali non professionisti |  | 2016-09-01 | 2020-07-15 ([RU 2020 2597](https://fedlex.data.admin.ch/eli/oc/2020/476)) |
+| [442.125.2](442.125.2%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%20per%20la%20salvaguardia%20del%20patrimonio%20culturale%E2%80%A6.md) | Ordinanza del DFI del 23 dicembre 2024 concernente il regime di promozione per la salvaguardia del patrimonio culturale immateriale |  | 2025-02-01 | 2025-02-01 ([RU 2025 14](https://fedlex.data.admin.ch/eli/oc/2025/14)) |
 | [442.127](442.127%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%20in%20favore%20della%20lettura.md) | Ordinanza del DFI del 5 luglio 2016 concernente il regime di promozione in favore della lettura |  | 2016-09-01 | 2020-07-15 ([RU 2020 2599](https://fedlex.data.admin.ch/eli/oc/2020/477)) |
 | [442.128](442.128%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%20in%20favore%20di%20manifestazioni%20e%20progetti%E2%80%A6.md) | Ordinanza del DFI del 29 ottobre 2020 concernente il regime di promozione in favore di manifestazioni e progetti culturali |  | 2021-01-01 | 2021-01-01 ([RU 2020 5933](https://fedlex.data.admin.ch/eli/oc/2020/997)) |
 | [442.129](442.129%20Ordinanza%20del%20DFI%20concernente%20il%20regime%20di%20promozione%20in%20favore%20delle%20case%20editrici.md) | Ordinanza del DFI del 13 marzo 2020 concernente il regime di promozione in favore delle case editrici |  | 2020-04-15 | 2020-04-15 ([RU 2020 1171](https://fedlex.data.admin.ch/eli/oc/2020/215)) |
