@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
+![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
 
 ## Atti
 
@@ -25,7 +25,6 @@
 | [946.231.143.6](946.231.143.6%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20Islamica%20dell%27Iran%20%282015%29.md) | Ordinanza dell' 11 novembre 2015 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran |  | 2016-01-17 | 2025-01-18 ([RU 2025 41](https://fedlex.data.admin.ch/eli/oc/2025/41)) |
 | [946.231.148.9](946.231.148.9%20Ordinanza%20che%20istituisce%20misure%20riguardanti%20il%20Libano.md) | Ordinanza del 1° novembre 2006 che istituisce misure riguardanti il Libano |  | 2006-11-02 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [946.231.149.82](946.231.149.82%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Libia.md) | Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia |  | 2011-03-31 | 2024-08-16 ([RU 2024 423](https://fedlex.data.admin.ch/eli/oc/2024/423)) |
-| [946.231.154.1](946.231.154.1%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20della%20Repubblica%20del%20Mali.md) | Ordinanza del 22 novembre 2017 che istituisce provvedimenti nei confronti della Repubblica del Mali |  | 2017-11-22 | 2023-06-01 ([RU 2023 236](https://fedlex.data.admin.ch/eli/oc/2023/236)) |
 | [946.231.156.5](946.231.156.5%20Ordinanza%20che%20istituisce%20provvedimenti%20concernenti%20la%20Moldova.md) | Ordinanza del 28 giugno 2023 che istituisce provvedimenti concernenti la Moldova |  | 2023-06-28 | 2024-11-08 ([RU 2024 619](https://fedlex.data.admin.ch/eli/oc/2024/619)) |
 | [946.231.157.5](946.231.157.5%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20del%20Myanmar.md) | Ordinanza del 17 ottobre 2018 che istituisce provvedimenti nei confronti del Myanmar |  | 2018-10-17 | 2024-11-12 ([RU 2024 629](https://fedlex.data.admin.ch/eli/oc/2024/629)) |
 | [946.231.158.5](946.231.158.5%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20del%20Nicaragua.md) | Ordinanza del 24 giugno 2020 che istituisce provvedimenti nei confronti del Nicaragua |  | 2020-06-24 | 2024-10-23 ([RU 2024 589](https://fedlex.data.admin.ch/eli/oc/2024/589)) |
