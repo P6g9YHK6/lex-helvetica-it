@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [741.522](741.522%20Ordinanza%20che%20disciplina%20l%27esercizio%20della%20professione%E2%80%A6%20%28Ordinanza%20sui%20maestri%20conducenti%2C%20OMaeC%29.md) | Ordinanza del 28 settembre 2007 che disciplina l'esercizio della professione di maestro conducente (Ordinanza sui maestri conducenti, OMaeC) | OMaeC | 2008-01-01 | 2023-04-01 ([RU 2022 408](https://fedlex.data.admin.ch/eli/oc/2022/408)) |
 | [741.57](741.57%20Ordinanza%20concernente%20il%20sistema%20d%27informazione%20sugli%20incidenti%20stradali%20%28OSIStr%29.md) | Ordinanza del 30 novembre 2018 concernente il sistema d'informazione sugli incidenti stradali (OSIStr) | OSIStr | 2019-01-01 | 2023-09-01 ([RU 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
 | [741.58](741.58%20Ordinanza%20concernente%20il%20sistema%20d%27informazione%20sull%27ammissione%20alla%20circolazione%20%28OSIAC%29.md) | Ordinanza del 30 novembre 2018 concernente il sistema d'informazione sull'ammissione alla circolazione (OSIAC) | OSIAC | 2019-01-01 | 2023-10-01 ([RU 2023 474](https://fedlex.data.admin.ch/eli/oc/2023/474)) |
+| [741.59](741.59%20Ordinanza%20sulla%20guida%20automatizzata%20%28OGA%29.md) | Ordinanza del 13 dicembre 2024 sulla guida automatizzata (OGA) | OGA | 2025-03-01 | 2025-03-01 ([RU 2025 127](https://fedlex.data.admin.ch/eli/oc/2025/127)) |
