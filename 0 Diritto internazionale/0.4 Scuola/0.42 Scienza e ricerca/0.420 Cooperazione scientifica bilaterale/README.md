@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 25](https://img.shields.io/badge/Atti-25-A3261F)
+![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
 
 ## Atti
 
@@ -22,6 +22,7 @@
 | [0.420.513.12](0.420.513.12%20Accordo%20tra%20l%27Ufficio%20federale%20della%20formazione%20professionale%20e%20della%20tecnologia%20%28UFFT%29%E2%80%A6%20%28con%20All.%29.md) | Accordo del 24 novembre 2010 tra l'Ufficio federale della formazione professionale e della tecnologia (UFFT) a nome del Consiglio federale svizzero e l'AAL International Association (Partecipazione della Svizzera al programma di ricerca e sviluppo AAL) (con All.) |  | 2010-11-24 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [0.420.513.121](0.420.513.121%20Accordo%20con%20l%27Associazione%20internazionale%20AAL%20%28con%20all.%29.md) | Accordo del 7 settembre 2017 tra il Consiglio federale svizzero e l'Associazione internazionale AAL (con all.) |  | 2017-09-07 | 2019-01-01 ([RU 2019 459](https://fedlex.data.admin.ch/eli/oc/2019/82)) |
 | [0.420.514.1](0.420.514.1%20Accordo%20con%20il%20Governo%20del%20Principato%20del%20Liechtenstein%20sulla%20promozione%20dell%E2%80%99innovazione%E2%80%A6%20%282021%29.md) | Accordo del 26 gennaio 2021 tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein sulla promozione dell’innovazione fondata sulla scienza |  | 2021-03-01 | 2021-03-01 ([RU 2021 107](https://fedlex.data.admin.ch/eli/oc/2021/107)) |
+| [0.420.514.1](0.420.514.1%20Accordo%20con%20il%20Governo%20del%20Principato%20del%20Liechtenstein%20sulla%20promozione%20dell%E2%80%99innovazione%E2%80%A6%20%282025%29.md) | Accordo del 18 febbraio 2025 tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein sulla promozione dell’innovazione fondata sulla scienza |  | 2025-03-01 | 2025-03-01 ([RU 2025 161](https://fedlex.data.admin.ch/eli/oc/2025/161)) |
 | [0.420.514.26](0.420.514.26%20Accordo%20di%20cooperazione%20in%20materia%20di%20terminologia%2C%20in%20forma%20di%20scambio%20di%20lettere%20con%E2%80%A6%20%28con%20All.%29.md) | Accordo del 13 novembre 1987 di cooperazione in materia di terminologia, in forma di scambio di lettere tra la Confederazione svizzera e la Comunità economica europea, la Comunità europea del carbone e dell'acciaio e la Comunità europea dell'energia atomica (con All.) |  | 1987-12-23 | 1987-12-23 ([RU 1988 914](https://fedlex.data.admin.ch/eli/oc/1988/914_914_914)) |
 | [0.420.518](0.420.518%20Accordo%20quadro%20di%20cooperazione%20scientifica%20e%20tecnica%20con%20le%20Comunit%C3%A0%20europee%20%281986%29.md) | Accordo quadro dell'8 gennaio 1986 di cooperazione scientifica e tecnica tra la Confederazione Svizzera e le Comunità europee |  | 1987-07-17 | 1987-07-17 ([RU 1986 183](https://fedlex.data.admin.ch/eli/oc/1986/183_183_183)) |
 | [0.420.518.0](0.420.518.0%20Accordo%20tra%20la%20Confederazione%20Svizzera%2C%20da%20una%20parte%2C%20e%20l%E2%80%99Unione%20europea%20e%20la%20Comunit%C3%A0%20europea%E2%80%A6%20%282025%29.md) | Accordo del 10 novembre 2025 tra la Confederazione Svizzera, da una parte, e l’Unione europea e la Comunità europea dell’energia atomica, dall’altra, sulla partecipazione della Confederazione Svizzera ai programmi dell’Unione |  | 2025-01-01 | 2025-01-01 ([RU 2025 873](https://fedlex.data.admin.ch/eli/oc/2025/873)) |
