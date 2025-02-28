@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -21,5 +21,6 @@
 | [0.424.13](0.424.13%20Accordo%20inteso%20a%20promuovere%20la%20mobilit%C3%A0%20del%20personale%20nel%20campo%20della%20fusione%20termonucleare%E2%80%A6%20%282005%29.md) | Accordo dell' 11 ottobre 2005 inteso a promuovere la mobilità del personale nel campo della fusione termonucleare controllata tra la Comunità europea dell'energia atomica e i suoi associati |  | 2005-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [0.424.14](0.424.14%20Scambio%20di%20lettere%20con%20la%20Comunit%C3%A0%20europea%20dell%27energia%20atomica%20per%20l%27associazione%20elvetica%E2%80%A6%20%281986%29.md) | Scambio di lettere del 6 novembre 1986 tra la Svizzera e la Comunità europea dell'energia atomica per l'associazione elvetica all'accordo di cooperazione tra EURATOM e gli Stati Uniti d'America |  | 1986-11-06 | 1986-11-06 ([RU 1987 885](https://fedlex.data.admin.ch/eli/oc/1987/885_885_885)) |
 | [0.424.17](0.424.17%20Accordo%20di%20cooperazione%20fra%20la%20Comunit%C3%A0%20europea%20dell%27energia%20atomica%20e%20la%20Confederazione%E2%80%A6%20%281994%29.md) | Accordo di cooperazione del 31 maggio 1994 fra la Comunità europea dell'energia atomica e la Confederazione Svizzera in materia di radioprotezione (con Allegati) |  | 1994-07-29 | 1994-07-29 ([RU 1995 4836](https://fedlex.data.admin.ch/eli/oc/1995/4827_4827_4836)) |
+| [0.424.21](0.424.21%20Accordo%20quadro%20concernente%20la%20collaborazione%20internazionale%20nella%20ricerca%20e%20nello%20sviluppo%E2%80%A6%20%282025%29.md) | Accordo quadro del 29 gennaio 2025 concernente la collaborazione internazionale nella ricerca e nello sviluppo di sistemi per la produzione di energia nucleare di generazione IV |  | 2025-03-01 | 2025-03-01 ([RU 2025 162](https://fedlex.data.admin.ch/eli/oc/2025/162)) |
 | [0.424.21](0.424.21%20Accordo%20quadro%20concernente%20la%20collaborazione%20internazionale%20nella%20ricerca%20e%20nello%20sviluppo%E2%80%A6%20%28con%20All.%29.md) | Accordo quadro del 28 febbraio 2005 concernente la collaborazione internazionale nella ricerca e nello sviluppo di sistemi per la produzione di energia nucleare di generazione IV (con All.) |  | 2005-08-24 | 2015-08-27 ([RU 2017 641](https://fedlex.data.admin.ch/eli/oc/2017/110)) |
 | [0.424.22](0.424.22%20Accordo%20con%20l%27Istituto%20Max%20von%20Laue%20%C2%96%20Paul%20Langevin%20sulla%20partecipazione%20scientifica%E2%80%A6%20%282008%29.md) | Accordo del 13 novembre 2008 tra il Consiglio federale svizzero e l'Istituto Max von Laue  Paul Langevin sulla partecipazione scientifica della Svizzera (con allegato) |  | 2009-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
