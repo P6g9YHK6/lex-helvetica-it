@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 248](https://img.shields.io/badge/Atti-248-A3261F)
+![Atti: 249](https://img.shields.io/badge/Atti-249-A3261F)
 
 ## Settori
 
@@ -247,6 +247,7 @@
 | [0.142.117.582](0.142.117.582%20Accordo%20con%20il%20Governo%20della%20Repubblica%20tunisina%20sulla%20soppressione%20reciproca%20dell%27obbligo%E2%80%A6%20%282016%29.md) | Accordo del 18 febbraio 2016 tra il Consiglio federale svizzero e il Governo della Repubblica tunisina sulla soppressione reciproca dell'obbligo del visto per i titolari di un passaporto diplomatico o di un passaporto speciale |  | 2016-04-28 | 2016-04-28 ([RU 2016 1185](https://fedlex.data.admin.ch/eli/oc/2016/224)) |
 | [0.142.117.587](0.142.117.587%20Accordo%20con%20la%20Repubblica%20tunisina%20relativo%20allo%20scambio%20di%20giovani%20professionisti%20%282012%29.md) | Accordo dell' 11 giugno 2012 tra la Confederazione Svizzera e la Repubblica tunisina relativo allo scambio di giovani professionisti |  | 2014-08-17 | 2014-08-17 ([RU 2014 3367](https://fedlex.data.admin.ch/eli/oc/2014/585)) |
 | [0.142.117.589](0.142.117.589%20Accordo%20di%20cooperazione%20in%20materia%20di%20migrazione%20con%20la%20Repubblica%20tunisina%20%28con.%20all%29.md) | Accordo dell'11 giugno 2012 di cooperazione in materia di migrazione tra la Confederazione Svizzera e la Repubblica tunisina (con. all) |  | 2014-08-16 | 2014-08-16 ([RU 2014 3371](https://fedlex.data.admin.ch/eli/oc/2014/586)) |
+| [0.142.117.602](0.142.117.602%20Accordo%20con%20il%20Governo%20del%20Turkmenistan%20sulla%20soppressione%20reciproca%20dell%E2%80%99obbligo%20del%20visto%E2%80%A6%20%282024%29.md) | Accordo del 12 dicembre 2024 tra il Consiglio federale svizzero e il Governo del Turkmenistan sulla soppressione reciproca dell’obbligo del visto per i titolari di un passaporto diplomatico o di un passaporto di servizio |  | 2025-03-31 | 2025-03-31 ([RU 2025 257](https://fedlex.data.admin.ch/eli/oc/2025/257)) |
 | [0.142.117.631](0.142.117.631%20Trattato%20d%27amicizia%20con%20la%20Turchia%20%281925%29.md) | Trattato d'amicizia del 19 settembre 1925 tra la Svizzera e la Turchia |  | 1927-04-23 | 1927-04-23 ([RU 43 102](https://fedlex.data.admin.ch/eli/oc/43/98_106_102)) |
 | [0.142.117.632](0.142.117.632%20Convenzione%20di%20domicilio%20con%20la%20Turchia%20%28con%20protocollo%20di%20firma%29.md) | Convenzione di domicilio del 13 dicembre 1930 tra la Svizzera e la Turchia (con protocollo di firma) |  | 1932-04-16 | 1932-04-16 ([RU 48 236](https://fedlex.data.admin.ch/eli/oc/48/216_216_236)) |
 | [0.142.117.635](0.142.117.635%20Scambio%20di%20lettere%20con%20la%20Turchia%20concernente%20la%20soppressione%20reciproca%20del%20visto%20%281954%29.md) | Scambio di lettere dell'11 giugno 1954 tra la Svizzera e la Turchia concernente la soppressione reciproca del visto |  | 1954-07-11 | 1992-04-21 ([RU 1992 918](https://fedlex.data.admin.ch/eli/oc/1992/918_918_918)) |
