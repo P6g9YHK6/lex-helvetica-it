@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -11,6 +11,5 @@
 | [822.21](822.21%20Legge%20federale%20sul%20lavoro%20nelle%20imprese%20di%20trasporti%20pubblici%20%28Legge%20sulla%20durata%20del%20lavoro%2C%20LDL%29.md) | Legge federale dell'8 ottobre 1971 sul lavoro nelle imprese di trasporti pubblici (Legge sulla durata del lavoro, LDL) | LDL | 1972-05-28 | 2018-12-09 ([RU 2018 3285](https://fedlex.data.admin.ch/eli/oc/2018/531)) |
 | [822.211](822.211%20Ordinanza%20sul%20lavoro%20nelle%20imprese%20di%20trasporti%20pubblici%20%28Ordinanza%20concernente%20la%20legge%E2%80%A6.md) | Ordinanza del 29 agosto 2018 sul lavoro nelle imprese di trasporti pubblici (Ordinanza concernente la legge sulla durata del lavoro, OLDL) | OLDL | 2018-12-09 | 2019-03-12 ([RU 2019 903](https://fedlex.data.admin.ch/eli/oc/2019/159)) |
 | [822.22](822.22%20Legge%20federale%20che%20autorizza%20il%20Consiglio%20federale%20ad%20accettare%20emendamenti%20all%27Accordo%20europeo%E2%80%A6%20%281999%29.md) | Legge federale dell' 8 ottobre 1999 che autorizza il Consiglio federale ad accettare emendamenti all'Accordo europeo del 1° luglio 1970 relativo alle prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti internazionali su strada (AETR) e al suo allegato |  | 2001-02-01 | 2001-02-01 ([RU 2001 136](https://fedlex.data.admin.ch/eli/oc/2001/30)) |
-| [822.22](822.22%20Legge%20federale%20che%20autorizza%20il%20Consiglio%20federale%20ad%20approvare%20emendamenti%20all%27Accordo%20europeo%E2%80%A6%20%28AETR%29.md) | Legge federale del 18 marzo 2016 che autorizza il Consiglio federale ad approvare emendamenti all'Accordo europeo del 1<sup>o</sup> luglio 1970 relativo alle prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti internazionali su strada (AETR) |  | 2016-10-01 | 2016-10-01 ([RU 2016 3237](https://fedlex.data.admin.ch/eli/oc/2016/544)) |
 | [822.221](822.221%20Ordinanza%20sulla%20durata%20del%20lavoro%20e%20del%20riposo%20dei%20conducenti%E2%80%A6%20%28Ordinanza%20per%20gli%20autisti%2C%20OLR%201%29.md) | Ordinanza del 19 giugno 1995 sulla durata del lavoro e del riposo dei conducenti professionali di veicoli a motore (Ordinanza per gli autisti, OLR 1) | OLR 1 | 1995-10-01 | 2025-03-01 ([RU 2025 50](https://fedlex.data.admin.ch/eli/oc/2025/50)) |
 | [822.222](822.222%20Ordinanza%20sulla%20durata%20del%20lavoro%20e%20del%20riposo%20dei%20conducenti%20professionali%20di%20veicoli%20leggeri%E2%80%A6%20%28OLR%202%29.md) | Ordinanza del 6 maggio 1981 sulla durata del lavoro e del riposo dei conducenti professionali di veicoli leggeri per il trasporto di persone e di automobili pesanti (OLR 2) | OLR 2 | 1981-09-01 | 2025-03-01 ([RU 2025 50](https://fedlex.data.admin.ch/eli/oc/2025/50)) |
