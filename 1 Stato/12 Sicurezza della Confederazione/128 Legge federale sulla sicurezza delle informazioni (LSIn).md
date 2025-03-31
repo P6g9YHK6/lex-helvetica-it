@@ -3,19 +3,21 @@ sr: "128"
 title: "Legge federale del 18 dicembre 2020 sulla sicurezza delle informazioni (LSIn)"
 short: "LSIn"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/232"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/232/20240101/it"
-version_date: "2024-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/232/20250401/it"
+version_date: "2025-04-01"
 type: "Legge federale"
 adopted: "2020-12-18"
 in_force_since: "2022-05-01"
 source_format: "xml"
 ---
 
-# Legge federale sulla sicurezza delle informazioni in seno alla Confederazione
+# Legge federale sulla sicurezza delle informazioni
 
-(Legge sulla sicurezza delle informazioni, LSIn)
+(LSIn)[^preface-1]
 
-del 18 dicembre 2020 (Stato 1° gennaio 2024)
+del 18 dicembre 2020 (Stato 1° aprile 2025)
+
+[^preface-1]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -30,7 +32,10 @@ decreta:
 
 ### Art. 1 Scopo <a id="art-1"></a>
 
-<sup>1</sup> La presente legge ha lo scopo di garantire il trattamento sicuro delle informazioni di competenza della Confederazione nonché l’impiego sicuro dei mezzi informatici della Confederazione.
+<sup>1</sup> La presente legge ha lo scopo di:
+
+- a. garantire il trattamento sicuro delle informazioni di competenza della Confederazione nonché l’impiego sicuro dei mezzi informatici della Confederazione;
+- b. aumentare la capacità della Svizzera di fronteggiare le ciberminacce.[^art_1-1]
 
 <sup>2</sup> Mira in tal modo a tutelare gli interessi pubblici seguenti:
 
@@ -39,6 +44,8 @@ decreta:
 - c. gli interessi della politica estera della Svizzera;
 - d. gli interessi della politica economica, finanziaria e monetaria della Svizzera;
 - e. l’adempimento degli obblighi legali e contrattuali delle autorità e organizzazioni della Confederazione in materia di protezione delle informazioni.
+
+[^art_1-1]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
 
 ### Art. 2 Autorità e organizzazioni assoggettate <a id="art-2"></a>
 
@@ -65,9 +72,10 @@ decreta:
 
 <sup>4</sup> Può limitare a talune disposizioni della presente legge il campo d’applicazione secondo il capoverso 3. Al riguardo, tiene conto dell’autonomia esecutiva delle organizzazioni interessate in virtù delle rispettive disposizioni organizzative.
 
-<sup>5</sup> Alle organizzazioni di diritto pubblico o privato che gestiscono infrastrutture critiche ma che non sono contemplate ai capoversi 1‒3 si applicano gli articoli 74–80. La legislazione speciale può dichiarare applicabili altre disposizioni della presente legge.
+<sup>5</sup> Alle organizzazioni di diritto pubblico o privato che gestiscono infrastrutture critiche ma che non sono contemplate ai capoversi 1‒3 si applicano gli articoli 73*a*–79.[^art_2-2] La legislazione speciale può dichiarare applicabili altre disposizioni della presente legge.
 
 [^art_2-1]: [RS **172.010**](https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022)
+[^art_2-2]: Nuovo testo del per. giusta la cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
 
 ### Art. 3 Applicabilità ai Cantoni <a id="art-3"></a>
 
@@ -80,11 +88,15 @@ decreta:
 
 ### Art. 4 Rapporto con altre leggi federali <a id="art-4"></a>
 
-<sup>1</sup> La legge del 17 dicembre 2004[^art_4-1] sulla trasparenza prevale sulla presente legge.
+<sup>1</sup> La legge del 17 dicembre 2004[^art_4-1] sulla trasparenza (LTras) prevale sulla presente legge.[^art_4-2]
+
+<sup>1bis</sup> Le informazioni provenienti da terzi di cui l’Ufficio federale della cibersicurezza (UFCS) viene a conoscenza nella sua attività di ricezione e analisi di segnalazioni secondo il capitolo 5 non possono essere rese accessibili secondo la LTras. Non sono considerati terzi le autorità, le organizzazioni e le persone menzionate all’articolo 2 capoverso 1 LTras.[^art_4-3]
 
 <sup>2</sup> Nel caso di informazioni la cui protezione è disciplinata anche in altre leggi federali, le disposizioni della presente legge si applicano a titolo completivo.
 
 [^art_4-1]: [RS **152.3**](https://fedlex.data.admin.ch/eli/cc/2006/355)
+[^art_4-2]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
+[^art_4-3]: Introdotto dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 168](https://fedlex.data.admin.ch/eli/oc/2025/168); [173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
 
 ### Art. 5 Definizioni <a id="art-5"></a>
 
@@ -96,7 +108,16 @@ Ai sensi della presente legge s’intende per:
   - 2. l’amministrazione, l’esercizio, la manutenzione e la verifica di mezzi informatici del livello di sicurezza «protezione elevata» o «protezione molto elevata»,
   - 3. l’accesso a zone di sicurezza, in particolare alle zone di protezione 2 o 3 di un’opera secondo la legislazione sulla protezione delle opere militari;
 - b.
-- c. *infrastrutture critiche:* le infrastrutture per l’approvvigionamento di acqua potabile e di energia, le infrastrutture nei settori dell’informazione, della comunicazione e dei trasporti nonché altri processi, sistemi e installazioni essenziali per il funzionamento dell’economia e per il benessere della popolazione.
+- c. *infrastrutture critiche:* le infrastrutture per l’approvvigionamento di acqua potabile e di energia, le infrastrutture nei settori dell’informazione, della comunicazione e dei trasporti nonché altri processi, sistemi e installazioni essenziali per il funzionamento dell’economia e per il benessere della popolazione;
+- d.[^art_5-1] *ciberincidente:* un evento che si verifica nell’utilizzo di mezzi informatici e che compromette la confidenzialità, la disponibilità o l’integrità delle informazioni o la tracciabilità del loro trattamento;
+- e.[^art_5-2] *ciberattacco:* un ciberincidente provocato intenzionalmente;
+- f.[^art_5-3] *ciberminaccia**:* qualsiasi circostanza o evento che ha il potenziale di provocare un ciberincidente;
+- g.[^art_5-4] *vulnerabilità**:* una ciberminaccia riconducibile a punti deboli o errori nei mezzi informatici.
+
+[^art_5-1]: Introdotta dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
+[^art_5-2]: Introdotta dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
+[^art_5-3]: Introdotta dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
+[^art_5-4]: Introdotta dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84); [RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173)).
 
 ## Capitolo 2: Misure generali
 
@@ -146,6 +167,36 @@ Ai sensi della presente legge s’intende per:
 <sup>1</sup> Le autorità e organizzazioni assoggettate provvedono affinché le violazioni della sicurezza delle informazioni siano individuate tempestivamente, le loro cause accertate e le eventuali ripercussioni ridotte al minimo.
 
 <sup>2</sup> Le autorità assoggettate provvedono affinché in vista di eventuali violazioni gravi della sicurezza delle informazioni, tali da compromettere l’adempimento di compiti indispensabili della Confederazione, siano stabilite pianificazioni preventive e svolte corrispondenti esercitazioni.
+
+#### Art. 10*a*[^art_10a-1] Trattamento di dati personali <a id="art-10a"></a>
+
+<sup>1</sup> Le autorità e organizzazioni assoggettate possono trattare i dati personali utili a garantire la sicurezza delle informazioni, in particolare nei sistemi d’informazione previsti a tale scopo (applicazioni ISMS).
+
+<sup>2</sup> Possono scambiarsi i dati personali di cui al capoverso 1 reciprocamente nonché con organizzazioni di diritto pubblico svizzere, internazionali ed estere, sempre che:
+
+- a. ciò sia utile al fine di garantire la sicurezza delle informazioni;
+- b. non sia violato alcun obbligo legale o contrattuale di serbare il segreto;
+- c. siano rispettate le disposizioni della legislazione federale sulla protezione dei dati; e
+- d. queste organizzazioni assumano compiti legali nell’ambito della sicurezza delle informazioni corrispondenti a quelli dell’autorità o dell’organizzazione che ha trasmesso la comunicazione.
+
+<sup>3</sup> Le autorità e organizzazioni assoggettate possono collegare tra loro i propri sistemi d’informazione, in particolare le applicazioni ISMS, e scambiarsi dati automaticamente o su richiesta tramite interfacce.
+
+<sup>4</sup> Possono gestire moduli digitali finalizzati alla presentazione e al trattamento di richieste e segnalazioni nell’ambito della sicurezza delle informazioni e collegarli alle proprie applicazioni ISMS o ad altri sistemi d’informazione.
+
+<sup>5</sup> Se necessario per far fronte a violazioni della sicurezza delle informazioni o per eliminare vulnerabilità, le autorità e organizzazioni assoggettate possono eseguire con i dati personali degni di particolare protezione ai sensi dell’articolo 5 lettera c della legge federale del 25 settembre 2020[^art_10a-2] sulla protezione dei dati (LPD) di persone che sono o potrebbero essere coinvolte in tali violazioni o vulnerabilità o che sono o potrebbero esserne interessate le operazioni seguenti:
+
+- a. trattarli;
+- b. scambiarseli reciprocamente o scambiarli con organizzazioni di diritto pubblico svizzere, internazionali ed estere, sempre che la condizione di cui al capoverso 2 lettera b sia soddisfatta.
+
+<sup>6</sup> Le autorità e organizzazioni assoggettate possono conservare i dati personali degni di particolare protezione fino a due anni dopo aver affrontato la violazione della sicurezza delle informazioni o dopo che è stata eliminata la vulnerabilità, ma al massimo per dieci anni.
+
+<sup>7</sup> L’archiviazione dei dati è retta dalle disposizioni della legislazione in materia di archiviazione.
+
+<sup>8</sup> Il trattamento dei dati personali da parte del UFCS[^art_10a-3] nel quadro dell’adempimento dei suoi compiti è retto dagli articoli 75–79.
+
+[^art_10a-1]: Introdotto dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
+[^art_10a-2]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_10a-3]: Nuova espressione giusta la cifra I dell’O del 7 mar. 2025, in vigore dal 1° apr. 2025 ([RU **2024** 168](https://fedlex.data.admin.ch/eli/oc/2024/168)). Di detta mod. è tenuto conto in tutto il presente testo.
 
 ### Sezione 2: Classificazione delle informazioni
 
@@ -511,7 +562,7 @@ Le autorità assoggettate attribuiscono alle attività sensibili sotto il profil
 - b. esigere la rettifica dei dati errati o la distruzione dei dati non più attuali;
 - c. far apporre una menzione che rileva il carattere contestato dei dati.
 
-<sup>2</sup> La restrizione del diritto d’accesso è retta dall’articolo 26 della legge federale del 25 settembre 2020[^art_44-1] sulla protezione dei dati (LPD).[^art_44-2]
+<sup>2</sup> La restrizione del diritto d’accesso è retta dall’articolo 26 LPD[^art_44-1].[^art_44-2]
 
 <sup>3</sup> La dichiarazione costituisce un atto materiale secondo l’articolo 25*a* della legge federale del 20 dicembre 1968[^art_44-3] sulla procedura amministrativa. La persona controllata può interporre ricorso contro una dichiarazione secondo l’articolo 39 capoverso 1 lettere b−d presso il Tribunale amministrativo federale entro 30 giorni dalla sua ricezione.
 
@@ -520,7 +571,7 @@ Le autorità assoggettate attribuiscono alle attività sensibili sotto il profil
 <sup>5</sup> Del rimanente, la procedura di ricorso è retta dalle disposizioni generali sull’amministrazione della giustizia federale.
 
 [^art_44-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
-[^art_44-2]: Nuovo testo giusta l’all. 2 n. 5, in vigore dal 1° gen. 2024 ([RU **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); [FF **2017** 2563](https://fedlex.data.admin.ch/eli/fga/2017/647)).
+[^art_44-2]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
 [^art_44-3]: [RS **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
 [^art_44-4]: [RS **172.220.1**](https://fedlex.data.admin.ch/eli/cc/2001/123)
 
@@ -560,18 +611,20 @@ Le autorità assoggettate attribuiscono alle attività sensibili sotto il profil
 
 - a.[^art_45-6] casellario giudiziale informatizzato VOSTRA conformemente alla legge del 17 giugno 2016[^art_45-7] sul casellario giudiziale;
 - b. registro nazionale di polizia di cui all’articolo 17 della legge federale del 13 giugno 2008[^art_45-8] sui sistemi d’informazione di polizia della Confederazione;
-- d.[^art_45-9] le banche dati dell’Ufficio centrale Armi secondo l’articolo 32*a* capoverso 1 della legge del 20 giugno 1997[^art_45-10] sulle armi.
+- c. INDEX SIC di cui all’articolo 51 della legge federale del 25 settembre 2015[^art_45-9] sulle attività informative;
+- d.[^art_45-10] le banche dati dell’Ufficio centrale Armi secondo l’articolo 32*a* capoverso 1 della legge del 20 giugno 1997[^art_45-11] sulle armi.
 
 [^art_45-1]: Nuovo testo giusta la cifra II n. 2 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 ([RU **2023** 117](https://fedlex.data.admin.ch/eli/oc/2023/117), [650](https://fedlex.data.admin.ch/eli/oc/2023/650); [FF **2021** 3046](https://fedlex.data.admin.ch/eli/fga/2021/3046)).
 [^art_45-2]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 [^art_45-3]: Nuovo testo giusta l’all. 2 n. 5, in vigore dal 1° gen. 2024 ([RU **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); [FF **2017** 2563](https://fedlex.data.admin.ch/eli/fga/2017/647)).
 [^art_45-4]: Introdotto dalla cifra II n. 2 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 ([RU **2023** 117](https://fedlex.data.admin.ch/eli/oc/2023/117), [650](https://fedlex.data.admin.ch/eli/oc/2023/650); [FF **2021** 3046](https://fedlex.data.admin.ch/eli/fga/2021/3046)).
 [^art_45-5]: Nuovo testo giusta l’all. n. 40 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2024 ([RU **2021** 758](https://fedlex.data.admin.ch/eli/oc/2021/758); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); [FF **2019** 6043](https://fedlex.data.admin.ch/eli/fga/2019/2681)).
-[^art_45-6]: Nuovo testo giusta l’all. 2 n. 4, in vigore dal 1° gen. 2024 ([RU **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650): [FF **2017** 2563](https://fedlex.data.admin.ch/eli/fga/2017/647)).
+[^art_45-6]: Nuovo testo giusta l’all. 2 n. 4, in vigore dal 1° gen. 2024 ([RU **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); [FF **2017** 2563](https://fedlex.data.admin.ch/eli/fga/2017/647)).
 [^art_45-7]: [RS **330**](https://fedlex.data.admin.ch/eli/cc/2022/600)
 [^art_45-8]: [RS **361**](https://fedlex.data.admin.ch/eli/cc/2008/698)
-[^art_45-9]: Introdotta dalla cifra II n. 2 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 ([RU **2023** 117](https://fedlex.data.admin.ch/eli/oc/2023/117), [650](https://fedlex.data.admin.ch/eli/oc/2023/650); [FF **2021** 3046](https://fedlex.data.admin.ch/eli/fga/2021/3046)).
-[^art_45-10]: [RS **514.54**](https://fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535)
+[^art_45-9]: [RS **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
+[^art_45-10]: Introdotta dalla cifra II n. 2 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 ([RU **2023** 117](https://fedlex.data.admin.ch/eli/oc/2023/117), [650](https://fedlex.data.admin.ch/eli/oc/2023/650); [FF **2021** 3046](https://fedlex.data.admin.ch/eli/fga/2021/3046)).
+[^art_45-11]: [RS **514.54**](https://fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535)
 
 #### Art. 46 Diritti d’accesso e comunicazione dei dati <a id="art-46"></a>
 
@@ -853,86 +906,234 @@ Il Consiglio federale disciplina:
 - d. la sicurezza dei dati nel sistema d’informazione secondo l’articolo 70;
 - e. il controllo periodico del trattamento dei dati personali da parte di un organo esterno.
 
-## Capitolo 5: Infrastrutture critiche
+## Capitolo 5: Misure della Confederazione per la protezione della Svizzera dalle ciberminacce[^capitolo_5_misure_della_confederazione_p-1]
 
-### Art. 74 Compiti della Confederazione <a id="art-74"></a>
+[^capitolo_5_misure_della_confederazione_p-1]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
 
-<sup>1</sup> La Confederazione sostiene i gestori di infrastrutture critiche per garantire che le interruzioni delle reti e dei sistemi nonché gli abusi siano rari, di breve durata, gestibili e che il danno sia limitato.
+### Sezione 1: Disposizioni generali[^sezione_1_disposizioni_generali-1]
 
-<sup>2</sup> Il sostegno nell’ambito della sicurezza delle informazioni comprende:
+[^sezione_1_disposizioni_generali-1]: Introdotta dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
 
-- a. l’identificazione e la valutazione tempestive di minacce, pericoli, vulnerabilità e lacune nella sicurezza;
-- b. l’individuazione di incidenti;
-- c. la tutela e il ripristino della sicurezza delle informazioni dopo un incidente;
-- d. il seguito del trattamento degli incidenti.
+#### Art. 73*a*[^art_73a-1] Principio <a id="art-73a"></a>
 
-<sup>3</sup> La Confederazione gestisce un servizio nazionale di preallerta e un punto di contatto per misure preventive e reattive nell’ambito della sicurezza tecnica delle informazioni.
+<sup>1</sup> Per proteggere la Svizzera dalle ciberminacce, il UFCS effettua analisi tecniche al fine di valutare e contrastare ciberincidenti e ciberminacce, nonché di indentificare ed eliminare vulnerabilità.
 
-<sup>4</sup> Provvede affinché i gestori di infrastrutture critiche possano scambiare informazioni in modo sicuro tra di loro e con i servizi competenti della Confederazione.
+<sup>2</sup> Sulla base delle analisi, il UFCS svolge in particolare i seguenti compiti:
 
-<sup>5</sup> Il Consiglio federale designa i servizi della Confederazione competenti per tali compiti.
+- a. sensibilizzare e avvisare il pubblico riguardo alle ciberminacce;
+- b. avvisare le autorità, le organizzazioni e le persone interessate in caso di ciberminacce imminenti o di ciberattacchi in corso;
+- c. pubblicare informazioni sulla cibersicurezza e raccomandazioni per l’adozione di misure preventive e reattive contro i ciberincidenti;
+- d. ricevere e trattare le segnalazioni riguardanti ciberincidenti e ciberminacce;
+- e. sostenere i gestori di infrastrutture critiche.
 
-### Art. 75 Trattamento di dati personali <a id="art-75"></a>
+[^art_73a-1]: Introdotto dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
 
-<sup>1</sup> Per l’adempimento dei propri compiti, i servizi di cui all’articolo 74 capoverso 5 possono trattare elementi di indirizzo di cui all’articolo 3 lettera f LTC[^art_75-1] e i relativi dati personali.
+#### Art. 73*b*[^art_73b-1] Segnalazioni <a id="art-73b"></a>
 
-<sup>2</sup> Possono trattare i dati di cui al capoverso 1 anche se questi contengono informazioni concernenti:
+<sup>1</sup> Il UFCS è il destinatario delle segnalazioni riguardanti ciberincidenti e ciberminacce. Le segnalazioni possono essere anonime.
 
-- a. opinioni religiose, filosofiche o politiche; il trattamento è ammesso unicamente qualora sia necessario per la valutazione di minacce e pericoli concreti nell’ambito della sicurezza delle informazioni;
-- b. procedimenti e sanzioni di carattere amministrativo o penale.
+<sup>2</sup> Il UFCS analizza le segnalazioni in relazione alla loro rilevanza per la protezione della Svizzera dalle ciberminacce. Su richiesta, il UFCS emana una raccomandazione su come procedere, sempre che non siano necessari ulteriori analisi e chiarimenti.
 
-<sup>3</sup> I dati personali possono essere trattati all’insaputa delle persone interessate.
+<sup>3</sup> Se viene a conoscenza di vulnerabilità, il UFCS informa immediatamente il produttore dell’hardware o del software interessato e gli fissa un congruo termine per eliminarle. Gli indica che un’inosservanza può essere sanzionata secondo il diritto in materia di appalti pubblici (art. 44 cpv. 1 lett. f<sup>bis</sup> della legge federale del 21 giugno 2019[^art_73b-2] sugli appalti pubblici) e che il UFCS, allo scadere del termine, può rendere pubblica la vulnerabilità ai sensi dell’articolo 73*c* capoverso 2.
 
-<sup>4</sup> In caso di indizi concreti di usurpazione d’identità o di utilizzazione non autorizzata di elementi di indirizzo, le persone interessate devono essere informate. È fatto salvo l’articolo 20 LPD[^art_75-2].[^art_75-3]
+[^art_73b-1]: Introdotto dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
+[^art_73b-2]: [RS **172.056.1**](https://fedlex.data.admin.ch/eli/cc/2020/126)
 
-[^art_75-1]: [RS **784.10**](https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187)
-[^art_75-2]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
-[^art_75-3]: Nuovo testo del per. giusta l’all. 2 n. 5, in vigore dal 1° gen. 2024 ([RU **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); [FF **2017** 2563](https://fedlex.data.admin.ch/eli/fga/2017/647)).
+#### Art. 73*c*[^art_73c-1] Pubblicazione di informazioni provenienti da segnalazioni <a id="art-73c"></a>
 
-### Art. 76 Cooperazione a livello nazionale <a id="art-76"></a>
+<sup>1</sup> Il UFCS può pubblicare informazioni relative a ciberincidenti, sempre che ciò serva alla protezione contro le ciberminacce. Queste informazioni possono contenere dati relativi alla persona fisica o giuridica interessata soltanto se quest’ultima vi acconsente e se i dati concernono le caratteristiche d’identificazione e gli elementi d’indirizzo che sono stati utilizzati in modo abusivo.
 
-<sup>1</sup> I servizi di cui all’articolo 74 capoverso 5 possono comunicare ai gestori di infrastrutture critiche dati personali di cui all’articolo 75, sempre che sia appropriato per garantire la sicurezza delle informazioni.
+<sup>2</sup> Il UFCS può pubblicare informazioni relative a vulnerabilità indicando l’hardware o il software interessato, sempre che il produttore vi acconsenta o non abbia eliminato la vulnerabilità entro il termine di cui all’articolo 73*b* capoverso 3.
 
-<sup>2</sup> Possono comunicare ai fornitori e ai gestori di servizi informatici e di comunicazione dati personali di cui all’articolo 75, sempre che sia necessario per garantire la sicurezza delle informazioni di infrastrutture critiche.
+[^art_73c-1]: Introdotto dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
 
-<sup>3</sup> I gestori di infrastrutture critiche nonché i fornitori e i gestori di servizi informatici e di comunicazione possono comunicare ai servizi di cui all’articolo 74 capoverso 5 dati, inclusi dati personali, inerenti a un incidente determinato. I servizi di cui all’articolo 74 capoverso 5 possono trasmettere tali dati ai fini del perseguimento penale unicamente previo consenso esplicito del fornitore dei dati.
+#### Art. 73*d*[^art_73d-1] Inoltro di informazioni <a id="art-73d"></a>
 
-### Art. 77 Cooperazione a livello internazionale <a id="art-77"></a>
+<sup>1</sup> Il UFCS può inoltrare informazioni provenienti da segnalazioni ad autorità e organizzazioni attive nel settore della cibersicurezza. Queste informazioni possono contenere dati personali soltanto se la persona interessata vi acconsente.
 
-<sup>1</sup> I servizi di cui all’articolo 74 capoverso 5 possono scambiare dati di cui all’articolo 75 con servizi esteri e internazionali competenti per la protezione di infrastrutture critiche se tali dati sono necessari per l’adempimento di compiti corrispondenti a quelli secondo l’articolo 74.
+<sup>2</sup> Se dalla segnalazione di un ciberincidente o dalla sua analisi emergono informazioni necessarie a individuare tempestivamente e sventare minacce per la sicurezza interna o esterna, a valutare la situazione di minaccia o ad assicurare un servizio di preallerta informativa per la protezione di infrastrutture critiche secondo l’articolo 6 capoversi 1 lettera a, 2 e 5 della legge federale del 25 settembre 2015[^art_73d-2] sulle attività informative (LAIn), il UFCS inoltra queste informazioni al SIC.
 
-<sup>2</sup> Lo scambio di dati secondo il capoverso 1 è ammesso soltanto se i servizi esteri e internazionali garantiscono che i dati sono trattati esclusivamente per i fini previsti da tale disposizione.
+<sup>3</sup> I collaboratori del UFCS che nell’ambito di una segnalazione o della sua analisi constatano indizi di un possibile reato lo denunciano unicamente al direttore del UFCS, in deroga all’articolo 22*a* capoverso 1 della legge del 24 marzo 2000[^art_73d-3] sul personale federale. Se la gravità del possibile reato lo esige, il direttore del UFCS può sporgere denuncia presso le autorità di perseguimento penale.
 
-<sup>3</sup> Se i dati sono necessari per un procedimento legale all’estero, si applicano le disposizioni in materia di assistenza amministrativa e di assistenza giudiziaria.
+<sup>4</sup> Il UFCS può inoltrare informazioni che rivelano segreti protetti dal diritto penale unicamente secondo quanto disposto dall’articolo 320 del Codice penale[^art_73d-4].
 
-### Art. 78 Sistema d’informazione per il sostegno alle infrastrutture critiche <a id="art-78"></a>
+[^art_73d-1]: Introdotto dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
+[^art_73d-2]: [RS **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
+[^art_73d-3]: [RS **172.220.1**](https://fedlex.data.admin.ch/eli/cc/2001/123)
+[^art_73d-4]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
-<sup>1</sup> I servizi di cui all’articolo 74 capoverso 5 gestiscono un sistema d’informazione per garantire lo scambio sicuro di informazioni con i gestori di infrastrutture critiche.
+#### Art. 74[^art_74-1] Sostegno ai gestori di infrastrutture critiche <a id="art-74"></a>
 
-<sup>2</sup> Il sistema d’informazione contiene le informazioni seguenti:
+<sup>1</sup> Il UFCS sostiene i gestori di infrastrutture critiche nella protezione contro le ciberminacce.
 
-- a. descrizioni e valutazioni di minacce e pericoli;
-- b. istruzioni per individuare e risolvere tecnicamente gli incidenti;
-- c. analisi di incidenti e raccomandazioni in materia di sicurezza;
-- d. analisi delle vulnerabilità dei mezzi informatici;
-- e. corrispondenza.
+<sup>2</sup> Mette loro a disposizione gratuitamente per l’utilizzo su base volontaria in particolare i seguenti strumenti:
 
-<sup>3</sup> Le informazioni di cui al capoverso 2 possono contenere anche dati personali secondo l’articolo 75.
+- a. un sistema di comunicazione per lo scambio sicuro delle informazioni;
+- b. informazioni tecniche sulle ciberminacce attuali e raccomandazioni per l’adozione di misure preventive e reattive contro i ciberincidenti;
+- c. strumenti tecnici e istruzioni per l’individuazione di ciberincidenti che rispondono alle elevate esigenze di protezione delle infrastrutture critiche.
 
-### Art. 79 Conservazione e archiviazione dei dati <a id="art-79"></a>
+<sup>3</sup> Il UFCS può fornire loro consulenza e sostegno nel far fronte a ciberincidenti ed eliminare vulnerabilità se il funzionamento dell’infrastruttura critica interessata rischia di essere compromesso e, nel caso si tratti di gestori privati, se non è possibile procurarsi per tempo un sostegno equivalente sul mercato.
 
-<sup>1</sup> I servizi di cui all’articolo 74 capoverso 5 conservano i dati personali soltanto fino a che sono utili per prevenire minacce o individuare incidenti, ma al massimo per cinque anni.
+<sup>4</sup> Previo consenso del gestore interessato, il UFCS può accedere alle informazioni e ai mezzi informatici di quest’ultimo per analizzare un ciberincidente.
+
+[^art_74-1]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
+
+### Sezione 2:[^sezione_2_obbligo_di_segnalare_ciberatta-1] Obbligo di segnalare ciberattacchi
+
+[^sezione_2_obbligo_di_segnalare_ciberatta-1]: Introdotta dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
+
+#### Art. 74*a* Principi <a id="art-74a"></a>
+
+<sup>1</sup> Le autorità e le organizzazioni di cui all’articolo 74*b* provvedono affinché i ciberattacchi verso i loro mezzi informatici siano segnalati all’UFCS.
+
+<sup>2</sup> Il UFCS informa le autorità e organizzazioni interessate sul loro eventuale assoggettamento all’obbligo di segnalazione; su richiesta, pronuncia una decisione sull’assoggettamento a tale obbligo.
+
+<sup>3</sup> La segnalazione di un ciberattacco conferisce alle autorità e organizzazioni assoggettate all’obbligo di segnalazione il diritto a ottenere sostegno dall’UFCS nel far fronte all’incidente secondo l’articolo 74 capoverso 3.
+
+<sup>4</sup> L’obbligo di segnalazione è finalizzato soltanto a consentire all’UFCS di individuare tempestivamente il modo operativo utilizzato negli attacchi contro infrastrutture critiche, così da avvisare possibili interessati e raccomandare loro misure di prevenzione e di difesa adeguate.
+
+#### Art. 74*b* Autorità e organizzazioni assoggettate all’obbligo di segnalazione <a id="art-74b"></a>
+
+<sup>1</sup> L’obbligo di segnalazione si applica:
+
+- a. alle scuole universitarie secondo l’articolo 2 capoverso 2 della legge federale del 30 settembre 2011[^art_74b-1] sulla promozione e sul coordinamento del settore universitario svizzero;
+- b. alle autorità federali, cantonali e comunali nonché alle organizzazioni intercantonali, cantonali e intercomunali; è eccettuato l’Aggruppamento Difesa, laddove l’esercito presti servizio d’appoggio secondo articolo 67 o servizio attivo secondo l’articolo 76 della legge militare del 3 febbraio 1995[^art_74b-2];
+- c. alle organizzazioni cui sono affidati compiti di diritto pubblico nei settori della sicurezza e del salvataggio, dell’approvvigionamento di acqua potabile, del trattamento delle acque di scarico e dello smaltimento dei rifiuti;
+- d. alle imprese attive nel settore dell’approvvigionamento energetico secondo l’articolo 6 capoverso 1 della legge federale del 30 settembre 2016[^art_74b-3] sull’energia, nonché nel commercio, nella misurazione e nella gestione dell’energia; sono esentati i titolari di licenze conformemente alla legge federale del 21 marzo 2003[^art_74b-4] sull’energia nucleare, per quanto riguarda i ciberattacchi effettuati contro un impianto nucleare;
+- e. alle imprese che sottostanno alla legge dell’8 novembre 1934[^art_74b-5] sulle banche, alla legge del 17 dicembre 2004[^art_74b-6] sulla sorveglianza degli assicuratori o alla legge del 19 giugno 2015[^art_74b-7] sull’infrastruttura finanziaria;
+- f. agli stabilimenti che figurano nell’elenco cantonale di cui all’articolo 39 capoverso 1 lettera e della legge federale del 18 marzo 1994[^art_74b-8] sull’assicurazione malattie;
+- g. ai laboratori medici che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 della legge del 28 settembre 2012[^art_74b-9] sulle epidemie;
+- h. alle imprese che dispongono di un’omologazione secondo la legge del 15 dicembre 2000[^art_74b-10] sugli agenti terapeutici per la fabbricazione, l’immissione in commercio e l’importazione di medicamenti;
+- i. alle organizzazioni che forniscono prestazioni volte a coprire le conseguenze di malattie, infortuni, incapacità al lavoro e al guadagno, vecchiaia, invalidità e grande invalidità;
+- j. alla Società svizzera di radiotelevisione;
+- k. alle agenzie di stampa d’importanza nazionale;
+- l. ai fornitori di servizi postali registrati presso la Commissione delle poste secondo l’articolo 4 capoverso 1 della legge del 17 dicembre 2010[^art_74b-11] sulle poste;
+- m. alle imprese ferroviarie secondo gli articoli 5 o 8*c* della legge federale del 20 dicembre 1957[^art_74b-12] sulle ferrovie e alle imprese che gestiscono impianti di trasporto a fune, linee filoviarie, autobus e battelli e sono titolari di una concessione secondo l’articolo 6 della legge del 20 marzo 2009[^art_74b-13] sul trasporto di viaggiatori;
+- n. alle imprese dell’aviazione civile che dispongono di un’autorizzazione dell’Ufficio federale dell’aviazione civile e agli aeroporti nazionali conformemente al Piano settoriale dei trasporti, Parte Infrastruttura aeronautica;
+- o. alle imprese che trasportano merci sul Reno secondo la legge federale del 23 settembre 1953[^art_74b-14] sulla navigazione marittima sotto bandiera svizzera e alle imprese che gestiscono l’iscrizione, il carico o lo scarico nei porti di Basilea;
+- p. alle imprese che riforniscono la popolazione di beni indispensabili di uso quotidiano e il cui dissesto totale o parziale comporterebbe considerevoli difficoltà di approvvigionamento;
+- q. ai fornitori di servizi di telecomunicazione registrati presso l’Ufficio federale delle comunicazioni secondo l’articolo 4 capoverso 1 LTC[^art_74b-15];
+- r. ai gestori di registri e ai centri di registrazione di domini Internet secondo l’articolo 28*b* LTC;
+- s. ai fornitori e ai gestori di servizi e infrastrutture che servono all’esercizio dei diritti politici;
+- t. ai fornitori e ai gestori di servizi di nuvole informatiche, motori di ricerca o servizi di sicurezza e fiduciari digitali nonché ai centri di calcolo, sempre che abbiano una sede in Svizzera;
+  ai produttori di hardware o software i cui prodotti sono utilizzati da infrastrutture critiche, sempre che tali hardware o software abbiano un accesso remoto per la manutenzione o siano impiegati per uno dei seguenti scopi:
+  - 1. la gestione e il monitoraggio di sistemi e processi tecnici,
+  - 2. la garanzia della sicurezza pubblica.
+- u.
+
+<sup>2</sup> Le autorità e organizzazioni che esercitano anche attività non rientranti nel campo di applicazione del capoverso 1 non hanno l’obbligo di segnalare i ciberattacchi che hanno ripercussioni unicamente su queste attività.
+
+<sup>3</sup> L’obbligo di segnalazione di cui al capoverso 1 si applica a ciberattacchi che hanno ripercussioni in Svizzera anche se i mezzi informatici interessati si trovano all’estero.
+
+[^art_74b-1]: [RS **414.20**](https://fedlex.data.admin.ch/eli/cc/2014/691)
+[^art_74b-2]: [RS **510.10**](https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093)
+[^art_74b-3]: [RS **730.0**](https://fedlex.data.admin.ch/eli/cc/2017/762)
+[^art_74b-4]: [RS **732.1**](https://fedlex.data.admin.ch/eli/cc/2004/723)
+[^art_74b-5]: [RS **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_74b-6]: [[RS **961.01**](https://www.fedlex.admin.ch/eli/cc/2005/734/de)](https://fedlex.data.admin.ch/eli/cc/2005/734)
+[^art_74b-7]: [RS **958.1**](https://fedlex.data.admin.ch/eli/cc/2015/853)
+[^art_74b-8]: [RS **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_74b-9]: [RS **818.101**](https://fedlex.data.admin.ch/eli/cc/2015/297)
+[^art_74b-10]: [RS **812.21**](https://fedlex.data.admin.ch/eli/cc/2001/422)
+[^art_74b-11]: [RS **783.0**](https://fedlex.data.admin.ch/eli/cc/2012/585)
+[^art_74b-12]: [RS **742.101**](https://fedlex.data.admin.ch/eli/cc/1958/335_341_347)
+[^art_74b-13]: [RS **745.1**](https://fedlex.data.admin.ch/eli/cc/2009/680)
+[^art_74b-14]: [RS **747.30**](https://fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407)
+[^art_74b-15]: [RS **784.10**](https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187)
+
+#### Art. 74*c* Eccezioni all’obbligo di segnalazione <a id="art-74c"></a>
+
+Il Consiglio federale esenta le autorità e organizzazioni dall’obbligo di segnalazione di cui all’articolo 74*b* per quanto riguarda i ciberattacchi che causano guasti funzionali con ripercussioni minime sul funzionamento dell’economia o sul benessere della popolazione.
+
+#### Art. 74*d* Ciberattacchi da segnalare <a id="art-74d"></a>
+
+Un ciberattacco deve essere segnalato se:
+
+- a. compromette il funzionamento dell’infrastruttura critica interessata;
+- b. ha comportato una manipolazione o una fuga di informazioni;
+- c. non è stato identificato per un periodo prolungato, in particolare se vi sono indizi secondo cui potrebbe essere stato effettuato per preparare altri ciberattacchi; o
+- d. è connesso al reato di estorsione, minaccia o coazione.
+
+#### Art. 74*e* Termine e contenuto della segnalazione <a id="art-74eter"></a>
+
+<sup>1</sup> La segnalazione deve avvenire entro le 24 ore successive all’individuazione del ciberattacco.
+
+<sup>2</sup> Contiene informazioni sull’autorità o sull’organizzazione assoggettata all’obbligo di segnalazione, sul tipo di ciberattacco e sulla sua esecuzione, sulle sue ripercussioni, sulle misure adottate e, se note, sulle misure previste.
+
+<sup>3</sup> Se al momento della segnalazione non sono ancora note tutte le informazioni necessarie, l’autorità o l’organizzazione assoggettata all’obbligo di segnalazione completa la stessa non appena dispone di nuove informazioni.
+
+<sup>4</sup> Chi deve adempiere l’obbligo di segnalazione per conto di un’autorità o di un’organizzazione non è tenuto, nel quadro della segnalazione, a fornire indicazioni che lo rendono penalmente perseguibile.
+
+<sup>5</sup> Il UFCS informa l’autorità o l’organizzazione assoggettata all’obbligo di segnalazione non appena ha ricevuto tutte le informazioni che consentono di adempiere tale obbligo.
+
+#### Art. 74*f* Trasmissione della segnalazione <a id="art-74f"></a>
+
+<sup>1</sup> L’UFCS mette a disposizione un sistema sicuro con cui trasmettergli per via elettronica le segnalazioni di ciberattacchi.
+
+<sup>2</sup> Il sistema deve permettere alle autorità e organizzazioni assoggettate all’obbligo di segnalazione di trasmettere anche ad altre autorità la segnalazione del ciberattacco o delle sue ripercussioni, sia nella sua totalità sia in parte.
+
+<sup>3</sup> Se per adempiere un obbligo di segnalazione nei confronti di altre autorità sono necessarie informazioni che vanno oltre quelle menzionate all’articolo 74*e*, il sistema deve permettere alle autorità e organizzazioni assoggettate a tale obbligo di trasmettere queste informazioni direttamente alle autorità interessate, senza che il UFCS vi acceda.
+
+### Sezione 3: Protezione dei dati e scambio di informazioni[^sezione_3_protezione_dei_dati_e_scambio_-1]
+
+[^sezione_3_protezione_dei_dati_e_scambio_-1]: Introdotta dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
+
+#### Art. 75[^art_75-1] Trattamento di dati personali <a id="art-75"></a>
+
+<sup>1</sup> Per l’adempimento dei propri compiti, il UFCS può trattare dati personali, compresi elementi di indirizzo di cui all’articolo 3 lettera f LTC[^art_75-2] e i relativi dati personali degni di particolare protezione, che contengono informazioni su:
+
+- a. opinioni religiose, filosofiche o politiche; il trattamento è ammesso unicamente qualora sia necessario per la valutazione di minacce e pericoli concreti nell’ambito della cibersicurezza;
+- b. perseguimenti o sanzioni di carattere amministrativo o penale.
+
+<sup>2</sup> In caso di trattamento di dati personali o di indizi concreti di usurpazione d’identità o di utilizzazione non autorizzata di elementi di indirizzo, il UFCS informa le persone interessate, sempre che ciò non comporti un onere sproporzionato e nessun interesse pubblico preponderante vi si opponga.
+
+[^art_75-1]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
+[^art_75-2]: [RS **784.10**](https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187)
+
+#### Art. 76[^art_76-1] Cooperazione a livello nazionale <a id="art-76"></a>
+
+<sup>1</sup> Il UFCS e i gestori di infrastrutture critiche possono comunicarsi reciprocamente dati personali, sempre che ciò sia necessario alla protezione contro le ciberminacce.
+
+<sup>2</sup> Il UFCS e i fornitori di servizi di telecomunicazione possono comunicarsi reciprocamente elementi di indirizzo e i relativi dati personali, sempre che ciò sia necessario alla protezione contro le ciberminacce.
+
+[^art_76-1]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
+
+#### Art. 76*a*[^art_76a-1] Sostegno alle autorità <a id="art-76a"></a>
+
+<sup>1</sup> Il UFCS sostiene il SIC con valutazioni periodiche sul numero, sul tipo e sulla portata dei ciberattacchi e, su richiesta, con analisi tecniche delle ciberminacce.
+
+<sup>2</sup> Concede al SIC l’accesso a informazioni che riguardano l’identità e il modo di operare degli autori di ciberattacchi al fine di individuare tempestivamente e sventare minacce alla sicurezza interna o esterna, valutare la situazione di minaccia e assicurare un servizio di preallerta informativa per la protezione di infrastrutture critiche secondo l’articolo 6 capoversi 1 lettera a, 2 e 5 LAIn[^art_76a-2].
+
+<sup>3</sup> Il UFCS concede alle autorità di perseguimento penale l’accesso a informazioni che riguardano l’identità e il modo di operare degli autori di ciberattacchi.
+
+<sup>4</sup> Concede ai servizi cantonali competenti per la cibersicurezza l’accesso alle informazioni necessarie alla protezione contro le ciberminacce.
+
+[^art_76a-1]: Introdotto dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
+[^art_76a-2]: [RS **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
+
+#### Art. 77 Cooperazione a livello internazionale <a id="art-77"></a>
+
+<sup>1</sup> Il UFCS può scambiare con servizi esteri e internazionali competenti per la cibersicurezza informazioni che permettono di stabilire l’identità e il modo di operare degli autori di ciberattacchi, se detti servizi necessitano di tali informazioni per l’adempimento di compiti che corrispondono a quelli del UFCS. Se lo scambio di informazioni concerne anche dati personali, vanno osservati gli articoli 16 e 17 LPD[^art_77-1].
+
+<sup>2</sup> Lo scambio di informazioni di cui al capoverso 1 è ammesso soltanto se i servizi esteri e internazionali garantiscono che i dati sono trattati per i fini previsti.
+
+[^art_77-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+
+#### Art. 78[^art_78-1] <a id="art-78"></a>
+
+[^art_78-1]: Abrogato dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), con effetto dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
+
+#### Art. 79 Conservazione e archiviazione dei dati <a id="art-79"></a>
+
+<sup>1</sup> Il UFCS conserva i dati personali soltanto fino a che sono utili per individuare ciberminacce o far fronte a ciberincidenti, ma al massimo per cinque anni dall’ultimo utilizzo a tale scopo. Per i dati personali degni di particolare protezione il termine è di due anni.[^art_79-1]
 
 <sup>2</sup> L’archiviazione dei dati è retta dalle disposizioni della legislazione in materia di archiviazione.
 
-### Art. 80 Disposizioni del Consiglio federale <a id="art-80"></a>
+[^art_79-1]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
 
-Il Consiglio federale disciplina:
+#### Art. 80[^art_80-1] <a id="art-80"></a>
 
-- a. la ripartizione dei compiti, la collaborazione e lo scambio di informazioni tra i servizi di cui all’articolo 74 capoverso 5 e il SIC;
-- b. la comunicazione di informazioni a gestori di infrastrutture critiche, a terzi nonché a servizi esteri e internazionali;
-- c. la responsabilità in materia di protezione dei dati in relazione con il sistema d’informazione di cui all’articolo 78 e la sicurezza dei dati;
-- d. il controllo periodico del trattamento dei dati personali nel sistema d’informazione di cui all’articolo 78 da parte di un organo esterno.
+[^art_80-1]: Abrogato dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), con effetto dal 1° apr. 2025 ([RU **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
 
 ## Capitolo 6: Organizzazione ed esecuzione
 
