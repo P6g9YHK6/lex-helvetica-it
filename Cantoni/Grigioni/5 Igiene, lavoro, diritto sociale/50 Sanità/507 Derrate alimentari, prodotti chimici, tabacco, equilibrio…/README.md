@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
+![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
 
 ## Atti
 
@@ -13,3 +13,4 @@
 | [507.400](507.400%20Ordinanza%20cantonale%20sull%27igiene%20delle%20carni.md) | Ordinanza cantonale sull'igiene delle carni |  | 2000-01-01 | 2009-01-01 |
 | [507.410](507.410%20Tariffario%20delle%20indennit%C3%A0%20per%20il%20controllo%20degli%20animali%20da%20macello%20e%20delle%20carni.md) | Tariffario delle indennità per il controllo degli animali da macello e delle carni |  | 2000-01-01 | 2007-01-01 ([GR 2006-051](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1336/pdf_file)) |
 | [507.420](507.420%20Tariffario%20per%20il%20controllo%20degli%20animali%20da%20macello%20e%20delle%20carni%20nonch%C3%A9%20per%20l%27autorizzazione%E2%80%A6.md) | Tariffario per il controllo degli animali da macello e delle carni nonché per l'autorizzazione d'esercizio per macelli e aziende di sezionamento |  | 2000-01-01 | 2007-01-01 ([GR 2006-052](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1339/pdf_file)) |
+| [507.500](507.500%20Ordinanza%20d%27esecuzione%20della%20legge%20federale%20sui%20prodotti%20del%20tabacco%20e%20sulle%20sigarette%E2%80%A6%20%28OEdLPTab%29.md) | Ordinanza d'esecuzione della legge federale sui prodotti del tabacco e sulle sigarette elettroniche | OEdLPTab | 2025-04-01 | 2025-04-01 ([GR 2025-022](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37463/pdf_file)) |
