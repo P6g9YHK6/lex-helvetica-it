@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [814.01](814.01%20Legge%20federale%20sulla%20protezione%20dell%27ambiente%20%28Legge%20sulla%20protezione%20dell%27ambiente%2C%20LPAmb%29.md) | Legge federale del 7 ottobre 1983 sulla protezione dell'ambiente (Legge sulla protezione dell'ambiente, LPAmb) | LPAmb | 1985-01-01 | 2025-01-01 ([RU 2022 262](https://fedlex.data.admin.ch/eli/oc/2022/262)) |
+| [814.01](814.01%20Legge%20federale%20sulla%20protezione%20dell%27ambiente%20%28Legge%20sulla%20protezione%20dell%27ambiente%2C%20LPAmb%29.md) | Legge federale del 7 ottobre 1983 sulla protezione dell'ambiente (Legge sulla protezione dell'ambiente, LPAmb) | LPAmb | 1985-01-01 | 2025-04-01 ([RU 2025 178](https://fedlex.data.admin.ch/eli/oc/2025/178)) |
 | [814.011](814.011%20Ordinanza%20concernente%20l%27esame%20dell%27impatto%20sull%27ambiente%20%28OEIA%29.md) | Ordinanza del 19 ottobre 1988 concernente l'esame dell'impatto sull'ambiente (OEIA) | OEIA | 1989-01-01 | 2025-01-01 ([RU 2024 702](https://fedlex.data.admin.ch/eli/oc/2024/702)) |
 | [814.012](814.012%20Ordinanza%20sulla%20protezione%20contro%20gli%20incidenti%20rilevanti%20%28OPIR%29.md) | Ordinanza del 27 febbraio 1991 sulla protezione contro gli incidenti rilevanti (OPIR) | OPIR | 1991-04-01 | 2024-07-01 ([RU 2024 227](https://fedlex.data.admin.ch/eli/oc/2024/227)) |
 | [814.014](814.014%20Ordinanza%20sugli%20emolumenti%20dell%27Ufficio%20federale%20dell%27ambiente%20%28Ordinanza%20sugli%20emolumenti%E2%80%A6.md) | Ordinanza del 3 giugno 2005 sugli emolumenti dell'Ufficio federale dell'ambiente (Ordinanza sugli emolumenti dell'UFAM, OE-UFAM) | OE-UFAM | 2005-08-01 | 2022-01-01 ([RU 2021 306](https://fedlex.data.admin.ch/eli/oc/2021/306)) |
