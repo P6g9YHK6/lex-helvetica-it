@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
 
 ## Atti
 
@@ -15,7 +15,6 @@
 | [814.017](814.017%20Ordinanza%20concernente%20il%20registro%20delle%20emissioni%20di%20sostanze%20inquinanti%20e%20dei%20trasferimenti%E2%80%A6%20%28OPRTR%29.md) | Ordinanza del 15 dicembre 2006 concernente il registro delle emissioni di sostanze inquinanti e dei trasferimenti di rifiuti e di sostanze inquinanti nelle acque di scarico (OPRTR) | OPRTR | 2007-03-01 | 2007-03-01 ([RU 2007 141](https://fedlex.data.admin.ch/eli/oc/2007/33)) |
 | [814.018](814.018%20Ordinanza%20relativa%20alla%20tassa%20d%27incentivazione%20sui%20composti%20organici%20volatili%20%28OCOV%29.md) | Ordinanza del 12 novembre 1997 relativa alla tassa d'incentivazione sui composti organici volatili (OCOV) | OCOV | 1998-01-01 | 2024-01-01 ([RU 2023 86](https://fedlex.data.admin.ch/eli/oc/2023/86)) |
 | [814.018.21](814.018.21%20Ordinanza%20del%20DATEC%20sull%27indennit%C3%A0%20versata%20ai%20Cantoni%20per%20il%20loro%20sostegno%20nell%27esecuzione%E2%80%A6.md) | Ordinanza del DATEC del 15 febbraio 2000 sull'indennità versata ai Cantoni per il loro sostegno nell'esecuzione dell'ordinanza relativa alla tassa d'incentivazione sui composti organici volatili |  | 2000-03-01 | 2023-01-01 ([RU 2022 727](https://fedlex.data.admin.ch/eli/oc/2022/727)) |
-| [814.019](814.019%20Ordinanza%20relativa%20alla%20tassa%20d%27incentivazione%20sull%27olio%20da%20riscaldamento%20%C2%ABextra%20leggero%C2%BB%20con%20un%E2%80%A6%20%28OHEL%29.md) | Ordinanza del 12 novembre 1997 relativa alla tassa d'incentivazione sull'olio da riscaldamento «extra leggero» con un tenore di zolfo superiore allo 0,1 per cento (OHEL) | OHEL | 1998-01-01 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [814.020](814.020%20Ordinanza%20concernente%20la%20tassa%20d%27incentivazione%20sulla%20benzina%20e%20sull%27olio%20diesel%20con%20un%E2%80%A6%20%28OBDZ%2C%20OBGZ%29.md) | Ordinanza del 15 ottobre 2003 concernente la tassa d'incentivazione sulla benzina e sull'olio diesel con un tenore di zolfo superiore allo 0,001 per cento (OBDZ) | OBGZ | 2004-01-01 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [814.021](814.021%20Ordinanza%20sulla%20messa%20in%20commercio%20del%20legno%20e%20dei%20prodotti%E2%80%A6%20%28Ordinanza%20sul%20commercio%20di%20legno%2C%20OCoL%29.md) | Ordinanza del 12 maggio 2021 sulla messa in commercio del legno e dei prodotti da esso derivati (Ordinanza sul commercio di legno, OCoL) | OCoL | 2022-01-01 | 2022-01-01 ([RU 2021 306](https://fedlex.data.admin.ch/eli/oc/2021/306)) |
 | [814.031](814.031%20Decreto%20federale%20che%20approva%20l%27Accordo%20bilaterale%20con%20la%20CE%20sulla%20partecipazione%20della%20Svizzera%E2%80%A6.md) | Decreto federale del 17 dicembre 2004 che approva l'Accordo bilaterale con la CE sulla partecipazione della Svizzera all'Agenzia europea dell'ambiente e alla rete EIONET |  | 2006-04-01 | 2006-04-01 ([RU 2006 1109](https://fedlex.data.admin.ch/eli/oc/2006/196)) |
