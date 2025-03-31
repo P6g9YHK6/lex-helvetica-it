@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 63](https://img.shields.io/badge/Atti-63-A3261F)
+![Atti: 64](https://img.shields.io/badge/Atti-64-A3261F)
 
 ## Atti
 
@@ -52,6 +52,7 @@
 | [0.632.315.491.1](0.632.315.491.1%20Accordo%20in%20forma%20di%20scambio%20di%20lettere%20con%20il%20Regno%20del%20Marocco%20relativo%20al%20commercio%E2%80%A6%20%28con%20all.%29.md) | Accordo in forma di scambio di lettere del 19 giugno 1997 tra la Confederazione Svizzera e il Regno del Marocco relativo al commercio dei prodotti agricoli (con all.) |  | 1999-12-01 | 1999-12-01 ([RU 2003 3152](https://fedlex.data.admin.ch/eli/oc/2003/432)) |
 | [0.632.315.631.1](0.632.315.631.1%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20gli%20Stati%E2%80%A6%20%28con%20atto%20finale%2C%20prot.%20d%27intesa%20e%20all.%29.md) | Accordo di libero scambio del 27 novembre 2000 tra gli Stati dell'AELS e gli Stati Uniti del Messico (con atto finale, prot. d'intesa e all.) |  | 2001-07-01 | 2012-05-01 ([RU 2003 2230](https://fedlex.data.admin.ch/eli/oc/2003/332)) |
 | [0.632.315.631.11](0.632.315.631.11%20Accordo%20agricolo%20con%20gli%20Stati%20Uniti%20del%20Messico%20%28con%20all.%2C%20appendice%20e%20dichiarazione%20comune%29%20%282000%29.md) | Accordo agricolo del 27 novembre 2000 tra la Confederazione Svizzera e gli Stati Uniti del Messico (con all., appendice e dichiarazione comune) |  | 2001-07-01 | 2012-09-01 ([RU 2003 2230](https://fedlex.data.admin.ch/eli/oc/2003/332)) |
+| [0.632.315.651](0.632.315.651%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%E2%80%99AELS%20e%20la%20Repubblica%20di%20Moldova%20%282023%29.md) | Accordo di libero scambio del 27 giugno 2023 tra gli Stati dell’AELS e la Repubblica di Moldova |  | 2025-04-01 | 2025-04-01 ([RU 2025 219](https://fedlex.data.admin.ch/eli/oc/2025/219)) |
 | [0.632.315.731](0.632.315.731%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20il%20Montenegro%20%282011%29.md) | Accordo di libero scambio del 14 novembre 2011 tra gli Stati dell'AELS e il Montenegro (con allegati) |  | 2012-09-01 | 2022-04-01 ([RU 2021 644](https://fedlex.data.admin.ch/eli/oc/2021/644)) |
 | [0.632.315.731.1](0.632.315.731.1%20Accordo%20agricolo%20con%20il%20Montenegro%20%282011%29.md) | Accordo agricolo del 14 novembre 2011 tra la Confederazione Svizzera e il Montenegro (con allegati) |  | 2012-09-01 | 2022-04-01 ([RU 2021 644](https://fedlex.data.admin.ch/eli/oc/2021/644)) |
 | [0.632.315.981](0.632.315.981%20Accordo%20in%20forma%20di%20scambio%20di%20lettere%20con%20il%20Regno%20di%20Norvegia%20sul%20cumulo%20dell%27origine%E2%80%A6%20%282017%29.md) | Accordo del 21 giugno 2017 in forma di scambio di lettere tra la Confederazione Svizzera e il Regno di Norvegia sul cumulo dell'origine tra l'Unione europea, la Confederazione Svizzera, il Regno di Norvegia e la Turchia nel quadro del Sistema generalizzato di preferenze |  | 2019-02-01 | 2019-02-01 ([RU 2019 461](https://fedlex.data.admin.ch/eli/oc/2019/83)) |
