@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [312.0](312.0%20Codice%20di%20diritto%20processuale%20penale%20svizzero%20%28Codice%20di%20procedura%20penale%2C%20CPP%29.md) | Codice di diritto processuale penale svizzero del 5 ottobre 2007 (Codice di procedura penale, CPP) | CPP | 2011-01-01 | 2024-07-01 ([RU 2024 212](https://fedlex.data.admin.ch/eli/oc/2024/212)) |
+| [312.0](312.0%20Codice%20di%20diritto%20processuale%20penale%20svizzero%20%28Codice%20di%20procedura%20penale%2C%20CPP%29.md) | Codice di diritto processuale penale svizzero del 5 ottobre 2007 (Codice di procedura penale, CPP) | CPP | 2011-01-01 | 2025-04-01 ([RU 2025 178](https://fedlex.data.admin.ch/eli/oc/2025/178)) |
 | [312.057](312.057%20Ordinanza%20sul%20collocamento%20di%20valori%20patrimoniali%20sequestrati.md) | Ordinanza del 3 dicembre 2010 sul collocamento di valori patrimoniali sequestrati |  | 2011-01-01 | 2013-02-01 ([RU 2012 7269](https://fedlex.data.admin.ch/eli/oc/2012/887)) |
 | [312.1](312.1%20Legge%20federale%20di%20diritto%20processuale%20penale%20minorile%20%28Procedura%20penale%20minorile%2C%20PPMin%29.md) | Legge federale del 20 marzo 2009 di diritto processuale penale minorile (Procedura penale minorile, PPMin) | PPMin | 2011-01-01 | 2024-01-01 ([RU 2023 468](https://fedlex.data.admin.ch/eli/oc/2023/468)) |
 | [312.2](312.2%20Legge%20federale%20sulla%20protezione%20extraprocessuale%20dei%20testimoni%20%28LPTes%29.md) | Legge federale del 23 dicembre 2011 sulla protezione extraprocessuale dei testimoni (LPTes) | LPTes | 2013-01-01 | 2022-06-01 ([RU 2021 565](https://fedlex.data.admin.ch/eli/oc/2021/565)) |
