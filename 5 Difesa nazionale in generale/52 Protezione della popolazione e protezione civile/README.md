@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [520.11](520.11%20Ordinanza%20sulla%20protezione%20civile%20%28OPCi%29.md) | Ordinanza sulla protezione civile (OPCi) | OPCi | 2021-01-01 | 2024-01-01 ([RU 2023 647](https://fedlex.data.admin.ch/eli/oc/2023/647)) |
 | [520.12](520.12%20Ordinanza%20sulla%20protezione%20della%20popolazione%20%28OPPop%29.md) | Ordinanza dell' 11 novembre 2020 sulla protezione della popolazione (OPPop) | OPPop | 2021-01-01 | 2025-01-01 ([RU 2024 775](https://fedlex.data.admin.ch/eli/oc/2024/775)) |
 | [520.13](520.13%20Ordinanza%20sul%20coordinamento%20del%20servizio%20meteorologico.md) | Ordinanza del 21 agosto 2013 sul coordinamento del servizio meteorologico |  | 2013-10-01 | 2013-10-01 ([RU 2013 3167](https://fedlex.data.admin.ch/eli/oc/2013/603)) |
+| [520.151](520.151%20Ordinanza%20sul%20coordinamento%20nell%E2%80%99ambito%20del%20servizio%20sanitario%20%28OCSS%29.md) | Ordinanza del 21 marzo 2025 sul coordinamento nell’ambito del servizio sanitario (OCSS) | OCSS | 2025-05-01 | 2025-05-01 ([RU 2025 201](https://fedlex.data.admin.ch/eli/oc/2025/201)) |
 | [520.16](520.16%20Ordinanza%20concernente%20il%20coordinamento%20dei%20trasporti%20in%20situazioni%20eccezionali%20%28OCTSE%29.md) | Ordinanza del 19 giugno 2024 concernente il coordinamento dei trasporti in situazioni eccezionali (OCTSE) | OCTSE | 2024-08-01 | 2024-08-01 ([RU 2024 342](https://fedlex.data.admin.ch/eli/oc/2024/342)) |
 | [520.17](520.17%20Ordinanza%20sullo%20Stato%20maggiore%20federale%20Protezione%20della%20popolazione%20%28OSMFP%29.md) | Ordinanza del 2 marzo 2018 sullo Stato maggiore federale Protezione della popolazione (OSMFP) | OSMFP | 2018-04-01 | 2023-01-01 ([RU 2022 570](https://fedlex.data.admin.ch/eli/oc/2022/570)) |
 | [520.20](520.20%20Ordinanza%20sulla%20requisizione%20di%20impianti%20di%20protezione%20e%20letti%20per%20affrontare%20situazioni%E2%80%A6%20%28OReq%29.md) | Ordinanza dell' 11 marzo 2016 sulla requisizione di impianti di protezione e letti per affrontare situazioni d'emergenza nel settore dell'asilo (OReq) | OReq | 2016-04-01 | 2024-01-01 ([RU 2023 541](https://fedlex.data.admin.ch/eli/oc/2023/541)) |
