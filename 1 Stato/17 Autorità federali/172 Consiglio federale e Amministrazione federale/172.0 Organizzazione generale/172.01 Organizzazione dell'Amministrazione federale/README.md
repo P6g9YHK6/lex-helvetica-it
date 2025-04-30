@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.010](172.010%20Legge%20sull%27organizzazione%20del%20Governo%20e%20dell%27Amministrazione%20%28LOGA%29.md) | Legge del 21 marzo 1997 sull'organizzazione del Governo e dell'Amministrazione (LOGA) | LOGA | 1997-10-01 | 2023-09-01 ([RU 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
+| [172.010](172.010%20Legge%20sull%27organizzazione%20del%20Governo%20e%20dell%27Amministrazione%20%28LOGA%29.md) | Legge del 21 marzo 1997 sull'organizzazione del Governo e dell'Amministrazione (LOGA) | LOGA | 1997-10-01 | 2025-05-01 ([RU 2025 196](https://fedlex.data.admin.ch/eli/oc/2025/196)) |
 | [172.010.1](172.010.1%20Ordinanza%20sull%27organizzazione%20del%20Governo%20e%20dell%27Amministrazione%20%28OLOGA%29.md) | Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA) | OLOGA | 1999-01-01 | 2024-08-01 ([RU 2024 313](https://fedlex.data.admin.ch/eli/oc/2024/313)) |
 | [172.010.14](172.010.14%20Ordinanza%20concernente%20i%20principi%20e%20i%20termini%20ordinatori%20delle%E2%80%A6%20%28Ordinanza%20sui%20termini%20ordinatori%2C%20OTOr%29.md) | Ordinanza del 25 maggio 2011 concernente i principi e i termini ordinatori delle procedure di autorizzazione (Ordinanza sui termini ordinatori, OTOr) | OTOr | 2011-09-01 | 2011-09-01 ([RU 2011 2909](https://fedlex.data.admin.ch/eli/oc/2011/376)) |
 | [172.010.21](172.010.21%20Ordinanza%20sulla%20gestione%20immobiliare%20e%20la%20logistica%20della%20Confederazione%20%28OILC%29.md) | Ordinanza del 5 dicembre 2008 sulla gestione immobiliare e la logistica della Confederazione (OILC) | OILC | 2009-01-01 | 2024-01-01 ([RU 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
