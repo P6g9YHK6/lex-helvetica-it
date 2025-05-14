@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -19,6 +19,7 @@
 | [121.3](121.3%20Ordinanza%20concernente%20la%20vigilanza%20sulle%20attivit%C3%A0%20informative%20%28OVAIn%29.md) | Ordinanza del 16 agosto 2017 concernente la vigilanza sulle attività informative (OVAIn) | OVAIn | 2017-09-01 | 2024-01-01 ([RU 2023 746](https://fedlex.data.admin.ch/eli/oc/2023/746)) |
 | [122](122%20Ordinanza%20che%20vieta%20il%20gruppo%20%C2%ABAl-Qa%C3%AFda%C2%BB%20e%20le%20organizzazioni%20associate%20%282001%29.md) | Ordinanza del 7 novembre 2001 che vieta il gruppo «Al-Qaïda» e le organizzazioni associate |  | 2001-11-08 | 2010-01-01 ([RU 2009 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)) |
 | [122](122%20Ordinanza%20dell%27Assemblea%20federale%20che%20vieta%20il%20gruppo%20Al-Qa%C3%AFda%20e%20le%20organizzazioni%20associate%20%282011%29.md) | Ordinanza dell'Assemblea federale del 23 dicembre 2011 che vieta il gruppo Al-Qaïda e le organizzazioni associate |  | 2012-01-01 | 2012-01-01 ([RU 2012 1](https://fedlex.data.admin.ch/eli/oc/2012/1)) |
+| [122.1](122.1%20Legge%20federale%20che%20vieta%20Hamas%20e%20le%20organizzazioni%20associate.md) | Legge federale del 20 dicembre 2024 che vieta Hamas e le organizzazioni associate |  | 2025-05-15 | 2025-05-15 ([RU 2025 269](https://fedlex.data.admin.ch/eli/oc/2025/269)) |
 | [122.2](122.2%20Ordinanza%20che%20vieta%20il%20gruppo%20%C2%ABStato%20islamico%C2%BB%20e%20le%20organizzazioni%20associate.md) | Ordinanza dell' 8 ottobre 2014 che vieta il gruppo «Stato islamico» e le organizzazioni associate |  | 2014-10-09 | 2014-10-09 ([RU 2014 3255](https://fedlex.data.admin.ch/eli/oc/2014/555)) |
 | [124](124%20Ordinanza%20sull%27impiego%20da%20parte%20di%20autorit%C3%A0%20federali%20di%20imprese%20di%20sicurezza%20private%E2%80%A6.md) | Ordinanza del 24 giugno 2015 sull'impiego da parte di autorità federali di imprese di sicurezza private per l'esecuzione di compiti di protezione (Ordinanza sull'impiego di imprese di sicurezza, OIIS) | OIIS | 2015-09-01 | 2015-10-20 ([RU 2015 3975](https://fedlex.data.admin.ch/eli/oc/2015/668)) |
 | [128](128%20Legge%20federale%20sulla%20sicurezza%20delle%20informazioni%20%28LSIn%29.md) | Legge federale del 18 dicembre 2020 sulla sicurezza delle informazioni (LSIn) | LSIn | 2022-05-01 | 2025-04-01 ([RU 2024 257](https://fedlex.data.admin.ch/eli/oc/2024/257)) |
