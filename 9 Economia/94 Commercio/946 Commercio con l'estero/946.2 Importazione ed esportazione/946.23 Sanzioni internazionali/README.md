@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
+![Atti: 28](https://img.shields.io/badge/Atti-28-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [946.231](946.231%20Legge%20federale%20sull%27applicazione%20di%20sanzioni%20internazionali%20%28Legge%20sugli%20embarghi%2C%20LEmb%29.md) | Legge federale del 22 marzo 2002 sull'applicazione di sanzioni internazionali (Legge sugli embarghi, LEmb) | LEmb | 2003-01-01 | 2023-07-01 ([RU 2023 259](https://fedlex.data.admin.ch/eli/oc/2023/259)) |
+| [946.231.07](946.231.07%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20delle%20persone%20e%20dei%20gruppi%20legati%20ai%20Talebani.md) | Ordinanza del 21 marzo 2025 che istituisce provvedimenti nei confronti delle persone e dei gruppi legati ai Talebani |  | 2025-05-15 | 2025-05-15 ([RU 2025 193](https://fedlex.data.admin.ch/eli/oc/2025/193)) |
 | [946.231.09](946.231.09%20Ordinanza%20che%20istituisce%20provvedimenti%20nei%20confronti%20delle%20persone%20e%20delle%20organizzazioni%20che%E2%80%A6.md) | Ordinanza del 10 aprile 2024 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni che sostengono Hamas o la Jihad islamica palestinese |  | 2024-04-10 | 2024-07-09 ([RU 2024 346](https://fedlex.data.admin.ch/eli/oc/2024/346)) |
 | [946.231.10](946.231.10%20Ordinanza%20concernente%20le%20misure%20contro%20determinate%20persone%20in%20relazione%20all%27attentato%20a%20Rafik%20Hariri.md) | Ordinanza del 21 dicembre 2005 concernente le misure contro determinate persone in relazione all'attentato a Rafik Hariri |  | 2006-01-10 | 2024-03-15 ([RU 2024 107](https://fedlex.data.admin.ch/eli/oc/2024/107)) |
 | [946.231.11](946.231.11%20Ordinanza%20sul%20commercio%20internazionale%20di%20diamanti%20grezzi%20%28Ordinanza%20sui%20diamanti%29.md) | Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti) |  | 2003-01-01 | 2025-01-21 ([RU 2025 33](https://fedlex.data.admin.ch/eli/oc/2025/33)) |
