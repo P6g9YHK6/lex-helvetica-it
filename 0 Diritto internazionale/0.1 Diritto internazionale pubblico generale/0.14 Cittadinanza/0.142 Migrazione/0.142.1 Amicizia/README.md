@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 250](https://img.shields.io/badge/Atti-250-A3261F)
+![Atti: 251](https://img.shields.io/badge/Atti-251-A3261F)
 
 ## Settori
 
@@ -77,6 +77,7 @@
 | [0.142.112.279](0.142.112.279%20Accordo%20di%20cooperazione%20con%20il%20Governo%20della%20Repubblica%20del%20Camerun%20in%20materia%20di%20migrazione%20%282014%29.md) | Accordo del 26 settembre 2014 di cooperazione tra il Consiglio federale svizzero e il Governo della Repubblica del Camerun in materia di migrazione (con allegati) |  | 2014-09-26 | 2021-04-02 ([RU 2021 241](https://fedlex.data.admin.ch/eli/oc/2021/241)) |
 | [0.142.112.327](0.142.112.327%20Protocollo%20d%27intesa%20tra%20il%20Consiglio%20federale%20svizzero%2C%20da%20un%20lato%2C%20e%20il%20Ministero%20degli%20Affari%E2%80%A6%20%282007%29.md) | Protocollo d'intesa del 6 febbraio 2007 tra il Consiglio federale svizzero, da un lato, e il Ministero degli Affari esteri e del Commercio internazionale, del Canada, dall'altro, relativo a un programma di mobilità dei giovani |  | 2007-02-06 | 2007-02-06 ([RU 2007 705](https://fedlex.data.admin.ch/eli/oc/2007/140)) |
 | [0.142.112.452](0.142.112.452%20Scambio%20di%20lettere%20con%20il%20Cile%20concernente%20la%20soppressione%20reciproca%20dei%20visti%20%281948%29.md) | Scambio di lettere del 17 novembre 1948 tra la Svizzera e il Cile concernente la soppressione reciproca dei visti |  | 1949-01-01 | 1990-07-01 ([RU 1990 903](https://fedlex.data.admin.ch/eli/oc/1990/903_903_903)) |
+| [0.142.112.453](0.142.112.453%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Cile%20sull%E2%80%99esenzione%20reciproca%20dal%20visto%20per%20titolari%E2%80%A6%20%282024%29.md) | Accordo del 19 gennaio 2024 tra il Consiglio federale svizzero e il Governo della Repubblica del Cile sull’esenzione reciproca dal visto per titolari di passaporti diplomatici, ufficiali e di servizio |  | 2025-05-30 | 2025-05-30 ([RU 2025 339](https://fedlex.data.admin.ch/eli/oc/2025/339)) |
 | [0.142.112.457](0.142.112.457%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Cile%20relativo%20allo%20scambio%20di%20tirocinanti%20%282008%29.md) | Accordo del 22 dicembre 2008 tra il Consiglio federale svizzero e il Governo della Repubblica del Cile relativo allo scambio di tirocinanti |  | 2010-12-18 | 2010-12-18 ([RU 2010 5907](https://fedlex.data.admin.ch/eli/oc/2010/844)) |
 | [0.142.112.459](0.142.112.459%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Cile%20sulla%20riammissione%20di%20persone%E2%80%A6%20%28con%20Prot.%29.md) | Accordo del 23 novembre 2006 tra il Consiglio federale svizzero e il Governo della Repubblica del Cile sulla riammissione di persone in situazione irregolare (Accordo di riammissione) (con Prot.) |  | 2016-06-30 | 2016-06-30 ([RU 2016 2277](https://fedlex.data.admin.ch/eli/oc/2016/366)) |
 | [0.142.112.491](0.142.112.491%20Trattato%20di%20amicizia%20con%20la%20Repubblica%20della%20Cina%20%281918%29.md) | Trattato di amicizia del 13 giugno 1918 fra la Svizzera e la Repubblica della Cina |  | 1919-10-08 | 1919-10-08 ([RU 37 73](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
