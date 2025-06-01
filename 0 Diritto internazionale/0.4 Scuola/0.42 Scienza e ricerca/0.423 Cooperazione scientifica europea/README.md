@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 29](https://img.shields.io/badge/Atti-29-A3261F)
+![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
 
 ## Atti
 
@@ -26,6 +26,7 @@
 | [0.423.137.1](0.423.137.1%20Dichiarazione%20della%20Svizzera%20dell%E2%80%9911%20aprile%202023%20sull%E2%80%99adesione%20a%20ICOS%20ERIC%20%282023%29.md) | Dichiarazione della Svizzera dell’11 aprile 2023 sull’adesione a ICOS ERIC |  | 2023-08-02 | 2023-08-02 ([RU 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.138](0.423.138%20Statuto%20del%20consorzio%20per%20un%E2%80%99infrastruttura%20europea%20di%20ricerca%20%C2%ABIndagine%20sociale%20europea%C2%BB%20%28%C2%ABERIC%20ESS%C2%BB%29.md) | Statuto del consorzio per un’infrastruttura europea di ricerca «Indagine sociale europea» dell'11 giugno 2025 («ERIC ESS») |  | 2025-05-05 | 2025-05-05 ([RU 2025 456](https://fedlex.data.admin.ch/eli/oc/2025/456)) |
 | [0.423.138.1](0.423.138.1%20Dichiarazione%20della%20Svizzera%20sull%E2%80%99adesione%20a%20ERIC%20ESS%20%282025%29.md) | Dichiarazione della Svizzera del 16 aprile 2025 sull’adesione a ERIC ESS |  | 2025-05-05 | 2025-05-05 ([RU 2025 423](https://fedlex.data.admin.ch/eli/oc/2025/423)) |
+| [0.423.139.2](0.423.139.2%20Statuto%20di%20ERIC%20ACTRIS%20%282025%29.md) | Statuto di ERIC ACTRIS del 12 giugno 2025 |  | 2025-06-02 | 2025-06-02 ([RU 2025 629](https://fedlex.data.admin.ch/eli/oc/2025/629)) |
 | [0.423.139.3](0.423.139.3%20Statuto%20di%20ERIC%20CLARIN%20%282025%29.md) | Statuto di ERIC CLARIN del 1° giugno 2025 |  | 2025-05-01 | 2025-05-01 ([RU 2025 457](https://fedlex.data.admin.ch/eli/oc/2025/457)) |
 | [0.423.139.31](0.423.139.31%20Dichiarazione%20della%20Svizzera%20sull%E2%80%99adesione%20a%20CLARIN%20ERIC%20%282025%29.md) | Dichiarazione della Svizzera del 16 aprile 2025 sull’adesione a CLARIN ERIC |  | 2025-05-01 | 2025-05-01 ([RU 2025 436](https://fedlex.data.admin.ch/eli/oc/2025/436)) |
 | [0.423.14](0.423.14%20Accordo%20con%20l%E2%80%99Istituto%20Max%20von%20Laue-Paul%20Langevin%20%28ILL%29%20relativo%20alla%20partecipazione%20scientifica%E2%80%A6%20%282024%29.md) | Accordo del 6 giugno 2024 tra la Confederazione Svizzera e l’Istituto Max von Laue-Paul Langevin (ILL) relativo alla partecipazione scientifica della Svizzera dopo il 2024 |  | 2024-01-01 | 2024-11-27 ([RU 2024 766](https://fedlex.data.admin.ch/eli/oc/2024/766)) |
