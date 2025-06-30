@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 36](https://img.shields.io/badge/Atti-36-A3261F)
+![Atti: 37](https://img.shields.io/badge/Atti-37-A3261F)
 
 ## Atti
 
@@ -28,6 +28,7 @@
 | [817.022.41](817.022.41%20Ordinanza%20del%20DFI%20sugli%20aromi%20e%20gli%20ingredienti%20alimentari%20con%20propriet%C3%A0%E2%80%A6%20%28Ordinanza%20sugli%20aromi%29.md) | Ordinanza del DFI del 16 dicembre 2016 sugli aromi e gli ingredienti alimentari con proprietà aromatizzanti nelle e sulle derrate alimentari (Ordinanza sugli aromi) |  | 2017-05-01 | 2024-02-01 ([RU 2023 828](https://fedlex.data.admin.ch/eli/oc/2023/828)) |
 | [817.022.42](817.022.42%20Ordinanza%20del%20DFI%20sui%20procedimenti%20tecnologici%20e%20sugli%20ausiliari%20tecnologici%20atti%20al%E2%80%A6%20%28OPrTec%29.md) | Ordinanza del DFI del 16 dicembre 2016 sui procedimenti tecnologici e sugli ausiliari tecnologici atti al trattamento di derrate alimentari (OPrTec) | OPrTec | 2017-05-01 | 2017-06-27 ([RU 2017 3631](https://fedlex.data.admin.ch/eli/oc/2017/406)) |
 | [817.022.51](817.022.51%20Ordinanza%20del%20DFI%20concernente%20le%20derrate%20alimentari%20geneticamente%20modificate%20%28ODerrGM%29.md) | Ordinanza del DFI del 27 maggio 2020 concernente le derrate alimentari geneticamente modificate (ODerrGM) | ODerrGM | 2020-07-01 | 2024-02-01 ([RU 2023 844](https://fedlex.data.admin.ch/eli/oc/2023/844)) |
+| [817.022.81](817.022.81%20Ordinanza%20del%20DFI%20concernente%20gli%20elenchi%20dei%20Paesi%20secondo%20l%E2%80%99ordinanza%20sulle%20derrate%20alimentari%E2%80%A6.md) | Ordinanza del DFI del 28 maggio 2025 concernente gli elenchi dei Paesi secondo l’ordinanza sulle derrate alimentari e gli oggetti d’uso (Ordinanza sugli elenchi dei Paesi per le derrate alimentari) |  | 2025-07-01 | 2025-07-01 ([RU 2025 372](https://fedlex.data.admin.ch/eli/oc/2025/372)) |
 | [817.023.11](817.023.11%20Ordinanza%20del%20DFI%20concernente%20la%20sicurezza%20dei%20giocattoli%20%28Ordinanza%20sui%20giocattoli%2C%20OSG%29.md) | Ordinanza del DFI del 15 agosto 2012 concernente la sicurezza dei giocattoli (Ordinanza sui giocattoli, OSG) | OSG | 2012-10-01 | 2024-07-01 ([RU 2024 249](https://fedlex.data.admin.ch/eli/oc/2024/249)) |
 | [817.023.21](817.023.21%20Ordinanza%20del%20DFI%20sui%20materiali%20e%20gli%20oggetti%20destinati%E2%80%A6%20%28Ordinanza%20sui%20materiali%20e%20gli%20oggetti%29.md) | Ordinanza del DFI del 16 dicembre 2016 sui materiali e gli oggetti destinati a entrare in contatto con le derrate alimentari (Ordinanza sui materiali e gli oggetti) |  | 2017-05-01 | 2025-01-01 ([RU 2024 755](https://fedlex.data.admin.ch/eli/oc/2024/755)) |
 | [817.023.31](817.023.31%20Ordinanza%20del%20DFI%20sui%20cosmetici%20%28OCos%29.md) | Ordinanza del DFI del 16 dicembre 2016 sui cosmetici (OCos) | OCos | 2017-05-01 | 2022-11-01 ([RU 2022 588](https://fedlex.data.admin.ch/eli/oc/2022/588)) |
