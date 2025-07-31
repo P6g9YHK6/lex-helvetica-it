@@ -3,8 +3,8 @@ sr: "451"
 title: "Legge federale del 1<sup>o</sup> luglio 1966 sulla protezione della natura e del paesaggio (LPN)"
 short: "LPN"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20220101/it"
-version_date: "2022-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20250801/it"
+version_date: "2025-08-01"
 type: "Legge federale"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,9 +15,9 @@ source_format: "xml"
 
 (LPN)[^preface-1]
 
-del 1° luglio 1966 (Stato 1° gennaio 2022)
+del 1° luglio 1966 (Stato 1° agosto 2025)
 
-[^preface-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
+[^preface-1]: Nuovo testo giusta la cifra I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -25,8 +25,8 @@ visto l’articolo 78 capoverso 4 della Costituzione federale[^preamble-1]; in e
 
 decreta:
 
-[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
-[^preamble-2]: [RS **0.451.432**](https://fedlex.data.admin.ch/eli/cc/2014/532)
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)
+[^preamble-2]: [RS **0.451.432**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1843)
 [^preamble-3]: [FF **1965** III 77](https://fedlex.data.admin.ch/eli/fga/1965/3_89_93_77)
 [^preamble-4]: Nuovo testo giusta l’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 12 ott. 2014 ([RU **2014** 2629](https://fedlex.data.admin.ch/eli/oc/2014/467); [FF **2013** 2531](https://fedlex.data.admin.ch/eli/fga/2013/611)).
 
@@ -43,7 +43,7 @@ La presente legge è, nei limiti della competenza conferita alla Confederazione 
 - d<sup>bis</sup>.[^art_1-4] promuovere la conservazione della diversità biologica e l’uso sostenibile dei suoi componenti mediante la giusta ed equa condivisione dei benefici derivanti dall’utilizzazione delle risorse genetiche;
 - e.[^art_1-5] promuovere l’insegnamento e la ricerca nell’ambito della protezione della natura e del paesaggio e della conservazione dei monumenti storici, nonché la formazione e la formazione continua di specialisti.
 
-[^art_1-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
+[^art_1-1]: Nuovo testo giusta la cifra I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 [^art_1-2]: Nuovo testo giusta l’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 12 ott. 2014 ([RU **2014** 2629](https://fedlex.data.admin.ch/eli/oc/2014/467); [FF **2013** 2531](https://fedlex.data.admin.ch/eli/fga/2013/611)).
 [^art_1-3]: Nuovo testo giusta l’all. n. 2 della L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 ([RU **2003** 4803](https://fedlex.data.admin.ch/eli/oc/2003/705); [FF **2000** 2145](https://fedlex.data.admin.ch/eli/fga/2000/484)).
 [^art_1-4]: Introdotta dall’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 12 ott. 2014 ([RU **2014** 2629](https://fedlex.data.admin.ch/eli/oc/2014/467); [FF **2013** 2531](https://fedlex.data.admin.ch/eli/fga/2013/611)).
@@ -51,7 +51,7 @@ La presente legge è, nei limiti della competenza conferita alla Confederazione 
 
 ### Capo 1: Protezione della natura, protezione del paesaggio e conservazione dei monumenti storici nell’adempimento dei compiti della Confederazione[^capo_1_protezione_della_natura_protezion-1]
 
-[^capo_1_protezione_della_natura_protezion-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
+[^capo_1_protezione_della_natura_protezion-1]: Nuovo testo giusta la cifra I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 
 #### Adempimento dei compiti della Confederazione
 
@@ -60,19 +60,19 @@ La presente legge è, nei limiti della competenza conferita alla Confederazione 
 <sup>1</sup> Per adempimento di un compito della Confederazione ai sensi dell’articolo 24<sup>sexies</sup> capoverso 2 della Costituzione federale[^art_2-1] s’intendono in particolare:[^art_2-2]
 
 - a.[^art_2-3] l’elaborazione di progetti, la costruzione e la modificazione d’opere e d’impianti da parte della Confederazione, degli stabilimenti e delle aziende federali, come gli edifici e gli impianti dell’Amministrazione federale, le strade nazionali, gli edifici e gli impianti delle Ferrovie federali svizzere;
-- b. il conferimento di concessioni e di permessi, ad esempio per la costruzione e l’esercizio d’impianti di trasporto e di comunicazione (compresa l’approvazione dei piani), di opere e impianti per il trasporto d’energie, liquidi, gas o per la trasmissione di notizie, come anche la concessione di permessi di dissodamento;
+- b. il conferimento di concessioni e di permessi, ad esempio per la costruzione e l’esercizio d’impianti di trasporto e di comunicazione (compresa l’approvazione dei piani), di opere e impianti per il trasporto d’energie, liquidi, gas o per la trasmissione di notizie, come anche la concessione di permessi di dissodamento; 
 - c. l’assegnazione di sussidi a piani di sistemazione, opere e impianti, come bonifiche fondiarie, risanamenti d’edifici agricoli, correzioni di corsi d’acqua, impianti idraulici di protezione e impianti di comunicazione.
 
 <sup>2</sup> Le decisioni delle autorità cantonali riguardo a progetti verosimilmente realizzabili solo con contributi di cui al capoverso 1 lettera c sono equiparate all’adempimento di compiti della Confederazione.[^art_2-4]
 
-[^art_2-1]: Questa disp. corrisponde all’art. 78 cpv. 2 della Cost. del 18 apr. 1999 ([RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)).
+[^art_2-1]: Questa disp. corrisponde all’art. 78 cpv. 2 della Cost. del 18 apr. 1999 ([RS **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)).
 [^art_2-2]: Nuovo testo giusta l’all. n. 2 della L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 ([RU **2003** 4803](https://fedlex.data.admin.ch/eli/oc/2003/705); [FF **2000** 2145](https://fedlex.data.admin.ch/eli/fga/2000/484)).
 [^art_2-3]: Nuovo testo giusta l’all. n. 7 della LF del 30 apr. 1997 sull’organizzazione dell’azienda delle telecomunicazioni della Confederazione, in vigore dal 1° gen. 1998 ([RU **1997** 2480](https://fedlex.data.admin.ch/eli/oc/1997/2480_2480_2480); [FF **1996** III 1201](https://fedlex.data.admin.ch/eli/fga/1996/3_1306_1260_1201)).
-[^art_2-4]: Introdotto dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 ([RU **1999** 3071](https://fedlex.data.admin.ch/eli/oc/1999/472); FF **1998** 2029).
+[^art_2-4]: Introdotto dalla cifra I n. 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 ([RU **1999** 3071](https://fedlex.data.admin.ch/eli/oc/1999/472); FF **1998** 2029).
 
 #### Obblighi della Confederazione e dei Cantoni[^obblighi_della_confederazione_e_dei_cant-1]
 
-[^obblighi_della_confederazione_e_dei_cant-1]: Nuovo testo giusta il n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 ([RU **1999** 3071](https://fedlex.data.admin.ch/eli/oc/1999/472); FF **1998** 2029).
+[^obblighi_della_confederazione_e_dei_cant-1]: Nuovo testo giusta la cifra I n. 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 ([RU **1999** 3071](https://fedlex.data.admin.ch/eli/oc/1999/472); FF **1998** 2029).
 
 ##### Art. 3 <a id="art-3"></a>
 
@@ -88,8 +88,8 @@ La presente legge è, nei limiti della competenza conferita alla Confederazione 
 
 <sup>4</sup> …[^art_3-2]
 
-[^art_3-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
-[^art_3-2]: Introdotto dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani ([RU **1999** 3071](https://fedlex.data.admin.ch/eli/oc/1999/472); FF **1998** 2029). Abrogato dall’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), con effetto dal 1° set. 2014 ([RU **2014** 2629](https://fedlex.data.admin.ch/eli/oc/2014/467); [FF **2013** 2531](https://fedlex.data.admin.ch/eli/fga/2013/611)).
+[^art_3-1]: Nuovo testo giusta la cifra I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
+[^art_3-2]: Introdotto dalla cifra I n. 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani ([RU **1999** 3071](https://fedlex.data.admin.ch/eli/oc/1999/472); FF **1998** 2029). Abrogato dall’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), con effetto dal 1° set. 2014 ([RU **2014** 2629](https://fedlex.data.admin.ch/eli/oc/2014/467); [FF **2013** 2531](https://fedlex.data.admin.ch/eli/fga/2013/611)).
 
 #### Classificazione degli oggetti
 
@@ -100,7 +100,7 @@ Nel caso di paesaggi e abitati caratteristici, luoghi storici, rarità naturali 
 - a. gli oggetti d’importanza nazionale;
 - b. gli oggetti d’importanza regionale e locale.
 
-[^art_4-1]: [CS **1** 3; [RU **1962** 803](https://fedlex.data.admin.ch/eli/oc/1962/749_783_803)]. Vedi ora l’art. 78 cpv. 2 della Cost. del 18 apr. 1999 ([RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)).
+[^art_4-1]: [CS **1** 3; [RU **1962** 803](https://fedlex.data.admin.ch/eli/oc/1962/749_783_803)]. Vedi ora l’art. 78 cpv. 2 della Cost. del 18 apr. 1999 ([RS **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)).
 
 #### Inventari federali degli oggetti d’importanza nazionale
 
@@ -117,7 +117,7 @@ Nel caso di paesaggi e abitati caratteristici, luoghi storici, rarità naturali 
 
 <sup>2</sup> Gl’inventari non sono definitivi. Essi devono essere esaminati e aggiornati regolarmente; circa l’iscrizione, la modificazione o la cancellazione d’oggetti risolve il Consiglio federale dopo aver sentito i Cantoni. Questi possono proporre di moto proprio un riesame.
 
-[^art_5-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
+[^art_5-1]: Nuovo testo giusta la cifra I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 
 #### Importanza dell’inventario
 
@@ -127,7 +127,7 @@ Nel caso di paesaggi e abitati caratteristici, luoghi storici, rarità naturali 
 
 <sup>2</sup> Il principio secondo il quale un oggetto dev’essere conservato intatto nelle condizioni stabilite nell’inventario non soffre deroghe nell’adempimento dei compiti della Confederazione, sempreché non s’opponga un interesse equivalente o maggiore, parimente d’importanza nazionale.
 
-[^art_6-1]: Nuovo testo giusta il n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 ([RU **1999** 3071](https://fedlex.data.admin.ch/eli/oc/1999/472); FF **1998** 2029).
+[^art_6-1]: Nuovo testo giusta la cifra I n. 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 ([RU **1999** 3071](https://fedlex.data.admin.ch/eli/oc/1999/472); FF **1998** 2029).
 
 #### Perizia della commissione
 
@@ -139,9 +139,9 @@ Nel caso di paesaggi e abitati caratteristici, luoghi storici, rarità naturali 
 
 <sup>3</sup> La perizia costituisce uno degli elementi su cui l’autorità decisionale si basa per la ponderazione di tutti gli interessi.[^art_7-3]
 
-[^art_7-1]: Nuovo testo giusta il n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 ([RU **1999** 3071](https://fedlex.data.admin.ch/eli/oc/1999/472); FF **1998** 2029).
+[^art_7-1]: Nuovo testo giusta la cifra I n. 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 ([RU **1999** 3071](https://fedlex.data.admin.ch/eli/oc/1999/472); FF **1998** 2029).
 [^art_7-2]: Nuovo testo giusta l’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 1° set. 2014 ([RU **2014** 2629](https://fedlex.data.admin.ch/eli/oc/2014/467); [FF **2013** 2531](https://fedlex.data.admin.ch/eli/fga/2013/611)).
-[^art_7-3]: Introdotto dal n. I della LF del 27 set. 2019, in vigore dal 1° apr. 2020 ([RU **2020** 1217](https://fedlex.data.admin.ch/eli/oc/2020/229); [FF **2019** 345](https://fedlex.data.admin.ch/eli/fga/2019/20)[1201](https://fedlex.data.admin.ch/eli/fga/2019/318)).
+[^art_7-3]: Introdotto dalla cifra I della LF del 27 set. 2019, in vigore dal 1° apr. 2020 ([RU **2020** 1217](https://fedlex.data.admin.ch/eli/oc/2020/229); [FF **2019** 345](https://fedlex.data.admin.ch/eli/fga/2019/20)[1201](https://fedlex.data.admin.ch/eli/fga/2019/318)).
 
 #### Perizia facoltativa
 
@@ -149,7 +149,7 @@ Nel caso di paesaggi e abitati caratteristici, luoghi storici, rarità naturali 
 
 La commissione competente può, in casi gravi, dare di moto proprio e in qualsiasi fase della procedura un parere sulla maniera di rispettare o conservare intatto un oggetto. Il parere deve nondimeno essere dato il più presto possibile. A richiesta, le saranno forniti tutti i documenti necessari.
 
-[^art_8-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
+[^art_8-1]: Nuovo testo giusta la cifra I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 
 #### Altre perizie
 
@@ -157,7 +157,7 @@ La commissione competente può, in casi gravi, dare di moto proprio e in qualsia
 
 L’ufficio federale competente può chiedere una perizia anche al servizio tecnico cantonale (art. 25 cpv. 2), alla commissione cantonale di protezione della natura e del paesaggio o di conservazione dei monumenti storici o ad altro organismo designato dal Cantone oppure chiedere il parere di associazioni che si occupano della protezione della natura e del paesaggio o della conservazione dei monumenti storici.
 
-[^art_9-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
+[^art_9-1]: Nuovo testo giusta la cifra I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 
 #### Parere dei Cantoni
 
@@ -165,7 +165,7 @@ L’ufficio federale competente può chiedere una perizia anche al servizio tecn
 
 Nei casi di cui agli articoli 7, 8 e 9 deve sempre essere chiesto il parere dei governi cantonali. Questi invitano i Comuni interessati a presentare le loro osservazioni.
 
-[^art_10-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
+[^art_10-1]: Nuovo testo giusta la cifra I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 
 #### Riserva delle opere militari
 
@@ -173,7 +173,7 @@ Nei casi di cui agli articoli 7, 8 e 9 deve sempre essere chiesto il parere dei 
 
 Per le costruzioni e gli impianti militari esentati dall’obbligo d’autorizzazione giusta l’articolo 126 capoverso 4 della legge militare del 3 febbraio 1995[^art_11-1], l’autorità federale competente non è tenuta a chiedere una perizia.[^art_11-2] Nemmeno è tenuto a fornire documenti per le perizie facoltative.
 
-[^art_11-1]: [RS **510.10**](https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093)
+[^art_11-1]: [RS **510.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7242)
 [^art_11-2]: Nuovo testo giusta l’all. n. 6 della L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 ([RU **1995** 4093](https://fedlex.data.admin.ch/eli/oc/1995/4093_4093_4093); [FF **1993** IV 1](https://fedlex.data.admin.ch/eli/fga/1993/4_1_1_1)).
 
 #### Diritto di ricorso dei Comuni e delle organizzazioni
@@ -190,6 +190,11 @@ Per le costruzioni e gli impianti militari esentati dall’obbligo d’autorizza
   - 2. perseguono scopi meramente ideali; eventuali attività economiche devono servire a conseguire gli scopi ideali.
 - b.
 
+<sup>1bis</sup> Le organizzazioni non sono legittimate a ricorrere contro decisioni concernenti edifici abitativi con una superficie di piano inferiore a 400 m<sup>2</sup> situati all’interno di zone edificabili; restano legittimate a ricorrere contro decisioni concernenti edifici abitativi:
+
+- a. situati all’interno di un sito caratteristico d’importanza nazionale o se i progetti concernono direttamente luoghi storici o monumenti culturali oppure se s’intende realizzarli nelle loro immediate vicinanze; o
+- b. situati all’interno di un biotopo d’importanza nazionale, regionale o locale.[^art_12-2]
+
 <sup>2</sup> Le organizzazioni sono legittimate a ricorrere soltanto per censure in ambiti giuridici che rientrano da almeno dieci anni negli scopi previsti nel loro statuto.
 
 <sup>3</sup> Il Consiglio federale designa le organizzazioni legittimate a ricorrere.
@@ -200,7 +205,8 @@ premo dell’organizzazione.
 
 <sup>5</sup> Le organizzazioni possono abilitare le loro sottoorganizzazioni cantonali e sovracantonali giuridicamente autonome a fare opposizione in generale e a presentare ricorso in singoli casi nell’ambito locale d’attività.
 
-[^art_12-1]: Nuovo testo giusta il n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 e dal 1° lug. 2010 per le attività economiche di cui alla lett. b n. 2 ([RU **2007** 2701](https://fedlex.data.admin.ch/eli/oc/2007/357); [FF **2005** 4777](https://fedlex.data.admin.ch/eli/fga/2005/841)[4817](https://fedlex.data.admin.ch/eli/fga/2005/843)).
+[^art_12-1]: Nuovo testo giusta la cifra II n. 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 e dal 1° lug. 2010 per le attività economiche di cui alla lett. b n. 2 ([RU **2007** 2701](https://fedlex.data.admin.ch/eli/oc/2007/357); [FF **2005** 4777](https://fedlex.data.admin.ch/eli/fga/2005/841)[4817](https://fedlex.data.admin.ch/eli/fga/2005/843)).
+[^art_12-2]: Introdotto dalla cifra I della LF del 27 set. 2024, in vigore dal 1° ago. 2025 ([RU **2025** 429](https://fedlex.data.admin.ch/eli/oc/2025/429); [FF **2024** 408](https://fedlex.data.admin.ch/eli/fga/2024/408), [788](https://fedlex.data.admin.ch/eli/fga/2024/788)).
 
 ##### 2. Inammissibilità del ricorso contro decisioni concernenti la concessione di sussidi federali
 
@@ -208,7 +214,7 @@ premo dell’organizzazione.
 
 Il ricorso contro una decisione concernente la concessione di un sussidio federale non è ammissibile qualora la progettazione, le opere o gli impianti siano già stati altrimenti oggetto, nell’adempimento di compiti della Confederazione, di una decisione ai sensi dell’articolo 12 capoverso 1.
 
-[^art_12a-1]: Introdotto dal n. I della LF del 24 mar. 1995 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)). Nuovo testo giusta il n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007([RU **2007** 2701](https://fedlex.data.admin.ch/eli/oc/2007/357); [FF **2005** 4777](https://fedlex.data.admin.ch/eli/fga/2005/841)[4817](https://fedlex.data.admin.ch/eli/fga/2005/843)).
+[^art_12a-1]: Introdotto dalla cifra I della LF del 24 mar. 1995 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)). Nuovo testo giusta la cifra II n. 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 ([RU **2007** 2701](https://fedlex.data.admin.ch/eli/oc/2007/357); [FF **2005** 4777](https://fedlex.data.admin.ch/eli/fga/2005/841)[4817](https://fedlex.data.admin.ch/eli/fga/2005/843)).
 
 ##### 3. Comunicazione della decisione
 
@@ -218,7 +224,7 @@ Il ricorso contro una decisione concernente la concessione di un sussidio federa
 
 <sup>2</sup> Nelle procedure di opposizione previste dal diritto federale o cantonale, anche le domande devono essere pubblicate secondo il capoverso 1.
 
-[^art_12b-1]: Introdotto dal n. I della LF del 24 mar. 1995 ([RU **1996** 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214); [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)). Nuovo testo giusta il n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 ([RU **2007** 2701](https://fedlex.data.admin.ch/eli/oc/2007/357); [FF **2005** 4777](https://fedlex.data.admin.ch/eli/fga/2005/841)[4817](https://fedlex.data.admin.ch/eli/fga/2005/843)).
+[^art_12b-1]: Introdotto dalla cifra I della LF del 24 mar. 1995 ([RU **1996** 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214); [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)). Nuovo testo giusta la cifra II n. 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 ([RU **2007** 2701](https://fedlex.data.admin.ch/eli/oc/2007/357); [FF **2005** 4777](https://fedlex.data.admin.ch/eli/fga/2005/841)[4817](https://fedlex.data.admin.ch/eli/fga/2005/843)).
 
 ##### 4. Perdita della legittimazione a ricorrere
 
@@ -232,8 +238,8 @@ Il ricorso contro una decisione concernente la concessione di un sussidio federa
 
 <sup>4</sup> In materia di piani di utilizzazione i capoversi 2 e 3 si applicano anche alle opposizioni e ai ricorsi interposti secondo il diritto cantonale.
 
-[^art_12c-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 ([RU **2007** 2701](https://fedlex.data.admin.ch/eli/oc/2007/357); [FF **2005** 4777](https://fedlex.data.admin.ch/eli/fga/2005/841)[4817](https://fedlex.data.admin.ch/eli/fga/2005/843)).
-[^art_12c-2]: [RS **711**](https://fedlex.data.admin.ch/eli/cc/47/689_701_723)
+[^art_12c-1]: Introdotto dalla cifra II n. 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 ([RU **2007** 2701](https://fedlex.data.admin.ch/eli/oc/2007/357); [FF **2005** 4777](https://fedlex.data.admin.ch/eli/fga/2005/841)[4817](https://fedlex.data.admin.ch/eli/fga/2005/843)).
+[^art_12c-2]: [RS **711**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8369)
 
 ##### 5. Accordi fra richiedenti e organizzazioni
 
@@ -249,8 +255,8 @@ Il ricorso contro una decisione concernente la concessione di un sussidio federa
 
 <sup>3</sup> L’autorità di ricorso non entra nel merito dei ricorsi che configurano un abuso di diritto o qualora l’organizzazione abbia chiesto prestazioni illecite ai sensi del capoverso 2.
 
-[^art_12d-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 ([RU **2007** 2701](https://fedlex.data.admin.ch/eli/oc/2007/357); [FF **2005** 4777](https://fedlex.data.admin.ch/eli/fga/2005/841)[4817](https://fedlex.data.admin.ch/eli/fga/2005/843)).
-[^art_12d-2]: [RS **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
+[^art_12d-1]: Introdotto dalla cifra II n. 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 ([RU **2007** 2701](https://fedlex.data.admin.ch/eli/oc/2007/357); [FF **2005** 4777](https://fedlex.data.admin.ch/eli/fga/2005/841)[4817](https://fedlex.data.admin.ch/eli/fga/2005/843)).
+[^art_12d-2]: [RS **172.021**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5059)
 
 ##### 6. Inizio anticipato dei lavori
 
@@ -258,7 +264,7 @@ Il ricorso contro una decisione concernente la concessione di un sussidio federa
 
 I lavori di costruzione possono essere cominciati prima della fine della procedura, a condizione che il suo esito non possa influire su di essi.
 
-[^art_12e-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 ([RU **2007** 2701](https://fedlex.data.admin.ch/eli/oc/2007/357); [FF **2005** 4777](https://fedlex.data.admin.ch/eli/fga/2005/841)[4817](https://fedlex.data.admin.ch/eli/fga/2005/843)).
+[^art_12e-1]: Introdotto dalla cifra II n. 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 ([RU **2007** 2701](https://fedlex.data.admin.ch/eli/oc/2007/357); [FF **2005** 4777](https://fedlex.data.admin.ch/eli/fga/2005/841)[4817](https://fedlex.data.admin.ch/eli/fga/2005/843)).
 
 ##### 7. Spese procedurali
 
@@ -266,7 +272,7 @@ I lavori di costruzione possono essere cominciati prima della fine della procedu
 
 Le spese della procedura di ricorso dinnanzi alle autorità federali sono a carico dell’organizzazione soccombente.
 
-[^art_12f-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 ([RU **2007** 2701](https://fedlex.data.admin.ch/eli/oc/2007/357); [FF **2005** 4777](https://fedlex.data.admin.ch/eli/fga/2005/841)[4817](https://fedlex.data.admin.ch/eli/fga/2005/843)).
+[^art_12f-1]: Introdotto dalla cifra II n. 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 ([RU **2007** 2701](https://fedlex.data.admin.ch/eli/oc/2007/357); [FF **2005** 4777](https://fedlex.data.admin.ch/eli/fga/2005/841)[4817](https://fedlex.data.admin.ch/eli/fga/2005/843)).
 
 #### Diritto di ricorso dei Cantoni e dell’ufficio federale competente
 
@@ -276,11 +282,11 @@ Le spese della procedura di ricorso dinnanzi alle autorità federali sono a cari
 
 <sup>2</sup> L’Ufficio federale competente è legittimato a ricorrere contro le decisioni cantonali conformemente all’articolo 12 capoverso 1; può avvalersi dei rimedi giuridici del diritto federale e cantonale.
 
-[^art_12g-1]: Introdotto dal n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 ([RU **2007** 2701](https://fedlex.data.admin.ch/eli/oc/2007/357); [FF **2005** 4777](https://fedlex.data.admin.ch/eli/fga/2005/841)[4817](https://fedlex.data.admin.ch/eli/fga/2005/843)).
+[^art_12g-1]: Introdotto dalla cifra II n. 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 ([RU **2007** 2701](https://fedlex.data.admin.ch/eli/oc/2007/357); [FF **2005** 4777](https://fedlex.data.admin.ch/eli/fga/2005/841)[4817](https://fedlex.data.admin.ch/eli/fga/2005/843)).
 
 ### Capo 2: Promovimento della protezione della natura, della protezione del paesaggio e della conservazione dei monumenti storici da parte della Confederazione e provvedimenti federali[^capo_2_promovimento_della_protezione_del-1]
 
-[^capo_2_promovimento_della_protezione_del-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
+[^capo_2_promovimento_della_protezione_del-1]: Nuovo testo giusta la cifra I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 
 #### Aiuti finanziari per la conserva-zione d’oggetti meritevoli di protezione
 
@@ -296,8 +302,8 @@ Le spese della procedura di ricorso dinnanzi alle autorità federali sono a cari
 
 <sup>5</sup> I provvedimenti di protezione e di manutenzione prescritti costituiscono restrizioni di diritto pubblico della proprietà (art. 702 CC[^art_13-2]). Essi vincolano i proprietari fondiari interessati e devono essere menzionati nel registro fondiario su notificazione del Cantone. Il Consiglio federale disciplina le deroghe all’obbligo della menzione.
 
-[^art_13-1]: Nuovo testo giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
-[^art_13-2]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_13-1]: Nuovo testo giusta la cifra II n. 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
+[^art_13-2]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 #### Sussidi alle associazioni
 
@@ -305,7 +311,7 @@ Le spese della procedura di ricorso dinnanzi alle autorità federali sono a cari
 
 La Confederazione può assegnare sussidi alle associazioni di protezione della natura, di protezione del paesaggio o di conservazione dei monumenti storici aventi un’importanza nazionale, per le spese cagionate dalla loro opera nell’interesse pubblico.
 
-[^art_14-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
+[^art_14-1]: Nuovo testo giusta la cifra I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 
 #### Ricerca, formazione, relazioni pubbliche
 
@@ -319,7 +325,7 @@ La Confederazione può assegnare sussidi alle associazioni di protezione della n
 
 <sup>2</sup> La Confederazione può svolgere direttamente queste attività o farle eseguire a sue spese se l’interesse nazionale lo richiede.
 
-[^art_14a-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
+[^art_14a-1]: Introdotto dalla cifra I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 [^art_14a-2]: Nuovo testo giusta l’all. n. 19 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 ([RU **2016** 689](https://fedlex.data.admin.ch/eli/oc/2016/132); [FF **2013** 3085](https://fedlex.data.admin.ch/eli/fga/2013/823)).
 
 #### Acquisto e tutela d’oggetti meritevoli di protezione
@@ -330,8 +336,8 @@ La Confederazione può assegnare sussidi alle associazioni di protezione della n
 
 <sup>2</sup> Per l’espropriazione è applicabile la legge federale del 20 giugno 1930[^art_15-2] sull’espropriazione.
 
-[^art_15-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
-[^art_15-2]: [RS **711**](https://fedlex.data.admin.ch/eli/cc/47/689_701_723)
+[^art_15-1]: Nuovo testo giusta la cifra I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
+[^art_15-2]: [RS **711**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8369)
 
 #### Provvedimenti conservativi
 
@@ -339,7 +345,7 @@ La Confederazione può assegnare sussidi alle associazioni di protezione della n
 
 Allorché un pericolo imminente minacci un sito naturale secondo l’articolo 15, un luogo storico o un monumento culturale d’importanza nazionale, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni oppure il Dipartimento federale dell’interno[^art_16-1] possono, con provvedimenti temporanei, sottoporlo alla protezione della Confederazione e far prendere le disposizioni conservative necessarie.[^art_16-2]
 
-[^art_16-1]: Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)).
+[^art_16-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)).
 [^art_16-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ([RU **2004** 4937](https://fedlex.data.admin.ch/eli/oc/2004/746)).
 
 #### Stanziamento dei sussidi
@@ -350,10 +356,10 @@ Allorché un pericolo imminente minacci un sito naturale secondo l’articolo 15
 
 <sup>2</sup> Il finanziamento dei settori della protezione del paesaggio e della conservazione dei monumenti storici è retto dall’articolo 27 della legge dell’11 dicembre 2009[^art_16a-3] sulla promozione della cultura.[^art_16a-4]
 
-[^art_16a-1]: Introdotto dall’all. n. 9 della LF del 5 ott. 1990 sui sussidi ([RU **1991** 857](https://fedlex.data.admin.ch/eli/oc/1991/857_857_857); [FF **1987** I 297](https://fedlex.data.admin.ch/eli/fga/1987/1_369_369_297)). Nuovo testo giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
+[^art_16a-1]: Introdotto dall’all. n. 9 della LF del 5 ott. 1990 sui sussidi ([RU **1991** 857](https://fedlex.data.admin.ch/eli/oc/1991/857_857_857); [FF **1987** I 297](https://fedlex.data.admin.ch/eli/fga/1987/1_369_369_297)). Nuovo testo giusta la cifra II n. 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
 [^art_16a-2]: Nuova espr. giusta l’all. n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 ([RU **2021** 662](https://fedlex.data.admin.ch/eli/oc/2021/662); [FF **2020** 333](https://fedlex.data.admin.ch/eli/fga/2020/18)).
-[^art_16a-3]: [RS **442.1**](https://fedlex.data.admin.ch/eli/cc/2011/854)
-[^art_16a-4]: Introdotto dall’all. n. II 5 della LF dell’11 dic. 2009 sulla promozione della cultura, in vigore dal 1° gen. 2012 ([RU **2011** 6127](https://fedlex.data.admin.ch/eli/oc/2011/854); [FF **2007** 4421](https://fedlex.data.admin.ch/eli/fga/2007/681)[4459](https://fedlex.data.admin.ch/eli/fga/2007/683)).
+[^art_16a-3]: [RS **442.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7110)
+[^art_16a-4]: Introdotto dall’all. cifra II n. 5 della LF dell’11 dic. 2009 sulla promozione della cultura, in vigore dal 1° gen. 2012 ([RU **2011** 6127](https://fedlex.data.admin.ch/eli/oc/2011/854); [FF **2007** 4421](https://fedlex.data.admin.ch/eli/fga/2007/681)[4459](https://fedlex.data.admin.ch/eli/fga/2007/683)).
 
 #### Restituzione di sussidi
 
@@ -369,7 +375,7 @@ Se un oggetto non è più meritevole di protezione, può essere chiesta la resti
 
 Il Consiglio federale fissa i casi nei quali la commissione competente può effettuare una perizia di propria iniziativa o a richiesta di terzi, previo consenso dell’autorità cantonale competente.
 
-[^art_17a-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
+[^art_17a-1]: Introdotto dalla cifra I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 
 ### Capo 3: Protezione della fauna e della flora indigene
 
@@ -402,7 +408,7 @@ Il Consiglio federale fissa i casi nei quali la commissione competente può effe
 
 <sup>3</sup> Sentiti i Cantoni, il Consiglio federale può fissare termini per ordinare i provvedimenti protettivi. Se un Cantone, nonostante diffida, non ordina tempestivamente i provvedimenti di protezione richiesti, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni[^art_18a-2] può attuare direttamente i provvedimenti necessari e addossare al Cantone una parte adeguata dei costi.
 
-[^art_18a-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)).
+[^art_18a-1]: Introdotto dalla cifra I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)).
 [^art_18a-2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ([RU **2004** 4937](https://fedlex.data.admin.ch/eli/oc/2004/746)).
 
 #### Biotopi d’importanza regionale e locale e compensazione ecologica
@@ -413,7 +419,7 @@ Il Consiglio federale fissa i casi nei quali la commissione competente può effe
 
 <sup>2</sup> Nelle regioni sfruttate intensivamente all’interno e all’esterno degli insediamenti, i Cantoni provvedono a una compensazione ecologica con boschetti campestri, siepi, cespugli ripuali o altra vegetazione conforme alla natura e al sito. Deve essere tenuto conto degli interessi dell’utilizzazione agricola.
 
-[^art_18b-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)).
+[^art_18b-1]: Introdotto dalla cifra I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)).
 
 #### Situazione dei proprietari fondiari e dei gestori
 
@@ -427,8 +433,8 @@ Il Consiglio federale fissa i casi nei quali la commissione competente può effe
 
 <sup>4</sup> Se per conseguire la protezione perseguita è necessario acquistare terreni, i Cantoni hanno la facoltà d’espropriare. Nelle loro disposizioni d’esecuzione, possono dichiarare applicabile la legge federale del 20 giugno 1930[^art_18c-2] sull’espropriazione, fermo stante che le opposizioni rimaste controverse sono decise dal governo cantonale. Se l’oggetto da proteggere si estende sul territorio di più Cantoni, è applicabile la legge federale sull’espropriazione.
 
-[^art_18c-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)).
-[^art_18c-2]: [RS **711**](https://fedlex.data.admin.ch/eli/cc/47/689_701_723)
+[^art_18c-1]: Introdotto dalla cifra I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)).
+[^art_18c-2]: [RS **711**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8369)
 
 #### Finanziamento
 
@@ -444,7 +450,7 @@ Il Consiglio federale fissa i casi nei quali la commissione competente può effe
 
 <sup>5</sup> La Confederazione assume le spese per la designazione dei biotopi d’importanza nazionale.
 
-[^art_18d-1]: Introdotto dal n. I della LF del 19 giu. 1987 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)). Nuovo testo giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
+[^art_18d-1]: Introdotto dalla cifra I della LF del 19 giu. 1987 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)). Nuovo testo giusta la cifra II n. 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
 
 #### Raccolta di piante selvatiche e cattura d’animali obbligo d’un permesso
 
@@ -463,7 +469,7 @@ La raccolta, a scopo di lucro, di piante selvatiche e la cattura d’animali viv
 <sup>3</sup> Per motivi di protezione delle specie, il Consiglio federale può inoltre vincolare a condizioni, limitare o vietare la produzione, la messa in commercio, l’importazione, l’esportazione e il transito di piante o prodotti vegetali.[^art_20-2]
 
 [^art_20-1]: Nuovo testo del per. giusta l’all. n. 2 della L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 ([RU **2003** 4803](https://fedlex.data.admin.ch/eli/oc/2003/705); [FF **2000** 2145](https://fedlex.data.admin.ch/eli/fga/2000/484)).
-[^art_20-2]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 ([RU **1997** 1152](https://fedlex.data.admin.ch/eli/oc/1997/1152_1152_1152); [FF **1995** IV 589](https://fedlex.data.admin.ch/eli/fga/1995/4_629_621_589)).
+[^art_20-2]: Introdotto dalla cifra I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 ([RU **1997** 1152](https://fedlex.data.admin.ch/eli/oc/1997/1152_1152_1152); [FF **1995** IV 589](https://fedlex.data.admin.ch/eli/fga/1995/4_629_621_589)).
 
 #### Vegetazione ripuale
 
@@ -474,7 +480,7 @@ La raccolta, a scopo di lucro, di piante selvatiche e la cattura d’animali viv
 <sup>2</sup> Nella misura consentita dalle circostanze, i Cantoni provvedono alla messa a dimora di vegetazione ripuale sulle rive che ne sono sprovviste o, per lo meno, alla realizzazione delle condizioni necessarie alla sua crescita.[^art_21-2]
 
 [^art_21-1]: Nuovo testo giusta l’art. 66 n. 1 della L del 7 ott. 1983 sulla protezione dell’ambiente, in vigore dal 1° gen. 1985 ([RU **1984** 1122](https://fedlex.data.admin.ch/eli/oc/1984/1122_1122_1122); [FF **1979** III 713](https://fedlex.data.admin.ch/eli/fga/1979/3_749_741_713)).
-[^art_21-2]: Introdotto dall’art 75 n. 2 della LF del 24 gen. 1991 sulla protezione delle acque ([RU **1992** 1860](https://fedlex.data.admin.ch/eli/oc/1992/1860_1860_1860); [FF **1987** II 905](https://fedlex.data.admin.ch/eli/fga/1987/2_1061_1081_905)). Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
+[^art_21-2]: Introdotto dall’art 75 n. 2 della LF del 24 gen. 1991 sulla protezione delle acque ([RU **1992** 1860](https://fedlex.data.admin.ch/eli/oc/1992/1860_1860_1860); [FF **1987** II 905](https://fedlex.data.admin.ch/eli/fga/1987/2_1061_1081_905)). Nuovo testo giusta la cifra I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 
 #### Permessi straordinari
 
@@ -482,13 +488,15 @@ La raccolta, a scopo di lucro, di piante selvatiche e la cattura d’animali viv
 
 <sup>1</sup> L’autorità cantonale competente può, in determinati territori, permettere eccezioni per la raccolta e il dissotterramento di piante protette e la cattura d’animali a scopo scientifico, didattico o terapeutico.
 
-<sup>2</sup> Essa può autorizzare, per progetti che non possono essere realizzati altrove, la rimozione della vegetazione ripuale nei casi ammessi dalla legislazione sulla polizia delle opere idrauliche o da quella sulla protezione delle acque.[^art_22-1]
+<sup>2</sup> Essa può autorizzare, per progetti che non possono essere realizzati altrove, la rimozione della vegetazione ripuale nei casi ammessi dalla legge federale del 21 giugno 1991[^art_22-1] sulla sistemazione dei corsi d’acqua o dalla legge federale del 24 gennaio 1991[^art_22-2] sulla protezione delle acque.[^art_22-3]
 
-<sup>3</sup> Qualora un altro atto normativo federale fondi la competenza di un’autorità federale di decidere circa un progetto, l’autorizzazione è rilasciata da questa autorità....[^art_22-2].[^art_22-3]
+<sup>3</sup> Qualora un altro atto normativo federale fondi la competenza di un’autorità federale di decidere circa un progetto, l’autorizzazione è rilasciata da questa autorità. ...[^art_22-4].[^art_22-5]
 
-[^art_22-1]: Nuovo testo giusta l’art. 75 n. 2 della LF del 24 gen. 1991 sulla protezione delle acque, in vigore dal 1° nov. 1992 ([RU **1992** 1860](https://fedlex.data.admin.ch/eli/oc/1992/1860_1860_1860); [FF **1987** II 905](https://fedlex.data.admin.ch/eli/fga/1987/2_1061_1081_905)).
-[^art_22-2]: Per. abrogato dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 ([RU **1999** 3071](https://fedlex.data.admin.ch/eli/oc/1999/472); FF **1998** 2029).
-[^art_22-3]: Nuovo testo giusta l’all. n. 6 della L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 ([RU **1995** 4093](https://fedlex.data.admin.ch/eli/oc/1995/4093_4093_4093); [FF **1993** IV 1](https://fedlex.data.admin.ch/eli/fga/1993/4_1_1_1)).
+[^art_22-1]: [RS **721.100**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8402)
+[^art_22-2]: [RS **814.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9477)
+[^art_22-3]: Nuovo testo giusta l’all. n. 1 della LF del 15 mar. 2024, in vigore dal 1° ago. 2025 ([RU **2025** 430](https://fedlex.data.admin.ch/eli/oc/2025/430); [FF **2023** 858](https://fedlex.data.admin.ch/eli/fga/2023/858)).
+[^art_22-4]: Per. abrogato dalla cifra I n. 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 ([RU **1999** 3071](https://fedlex.data.admin.ch/eli/oc/1999/472); FF **1998** 2029).
+[^art_22-5]: Nuovo testo giusta l’all. n. 6 della L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 ([RU **1995** 4093](https://fedlex.data.admin.ch/eli/oc/1995/4093_4093_4093); [FF **1993** IV 1](https://fedlex.data.admin.ch/eli/fga/1993/4_1_1_1)).
 
 #### Specie animali e vegetali estranee: autorizzazione obbligatoria
 
@@ -500,7 +508,7 @@ Per l’acclimazione di specie, sottospecie e razze animali e vegetali forestier
 
 ### Capo 3*a*:[^capo_3a_paludi_e_zone_palustri_di_partic-1] Paludi e zone palustri di particolare bellezza e d’importanza nazionale
 
-[^capo_3a_paludi_e_zone_palustri_di_partic-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
+[^capo_3a_paludi_e_zone_palustri_di_partic-1]: Introdotto dalla cifra I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 
 #### Protezione delle paludi
 
@@ -539,10 +547,10 @@ La protezione delle paludi di particolare bellezza e d’importanza nazionale è
 
 <sup>6</sup> Le indennità sono accordate soltanto se i provvedimenti sono attuati in modo economico e competente.[^art_23c-4]
 
-[^art_23c-1]: Nuovo testo giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
-[^art_23c-2]: Introdotto dal n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
-[^art_23c-3]: Introdotto dal n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
-[^art_23c-4]: Introdotto dal n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
+[^art_23c-1]: Nuovo testo giusta la cifra II n. 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
+[^art_23c-2]: Introdotto dalla cifra II n. 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
+[^art_23c-3]: Introdotto dalla cifra II n. 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
+[^art_23c-4]: Introdotto dalla cifra II n. 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 ([RU **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [FF **2005** 5349](https://fedlex.data.admin.ch/eli/fga/2005/976)).
 
 #### Interventi di configurazione e utilizzazione delle zone palustri
 
@@ -559,7 +567,7 @@ La protezione delle paludi di particolare bellezza e d’importanza nazionale è
 
 ### Capo 3*b*:[^capo_3b_parchi_d_importanza_nazionale-1] Parchi d’importanza nazionale
 
-[^capo_3b_parchi_d_importanza_nazionale-1]: Introdotto dal n. I della LF del 6 ott. 2006, in vigore dal 1° dic. 2007 ([RU **2007** 5237](https://fedlex.data.admin.ch/eli/oc/2007/742); [FF **2005** 1945](https://fedlex.data.admin.ch/eli/fga/2005/263)).
+[^capo_3b_parchi_d_importanza_nazionale-1]: Introdotto dalla cifra I della LF del 6 ott. 2006, in vigore dal 1° dic. 2007 ([RU **2007** 5237](https://fedlex.data.admin.ch/eli/oc/2007/742); [FF **2005** 1945](https://fedlex.data.admin.ch/eli/fga/2005/263)).
 
 #### Definizione e categorie
 
@@ -668,7 +676,7 @@ Il Consiglio federale emana prescrizioni per quanto concerne:
 
 <sup>3</sup> L’eventuale ampliamento del parco con una zona periferica è incentivato sulla base dell’articolo 23*k*.
 
-[^art_23m-1]: [RS **454**](https://fedlex.data.admin.ch/eli/cc/1981/236_236_236)
+[^art_23m-1]: [RS **454**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7195)
 
 ### Capo 3*c*:[^capo_3c_risorse_genetiche-1] Risorse genetiche
 
@@ -743,13 +751,13 @@ Gli articoli 23*n* e 23*o* si applicano anche alle conoscenze tradizionali assoc
 
 <sup>2</sup> Se l’autore ha agito per negligenza, la pena è della multa sino a 40 000 franchi.[^art_24-8]
 
-[^art_24-1]: Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)).
+[^art_24-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)).
 [^art_24-2]: Nuovo testo giusta l’art. 333 del Codice penale ([RU **54** 799](https://fedlex.data.admin.ch/eli/oc/54/757_781_799), [**57** 1408](https://fedlex.data.admin.ch/eli/oc/57/1328_1364_1408)e CS **3** 187; FF **1918** II 1), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 ([RU **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1669).
-[^art_24-3]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
-[^art_24-4]: Introdotta dal n. I della LF del 24 mar. 1995 ([RU **1996** 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214); [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)). Nuovo testo giusta l’art. 32 n. 4 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 ([RU **2005** 1869](https://fedlex.data.admin.ch/eli/oc/2005/317); [FF **2002** 457](https://fedlex.data.admin.ch/eli/fga/2002/93)).
-[^art_24-5]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; [RS **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
-[^art_24-6]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_24-7]: Introdotta dal n. I della LF del 21 giu. 1996 ([RU **1997** 1152](https://fedlex.data.admin.ch/eli/oc/1997/1152_1152_1152); [FF **1995** IV 589](https://fedlex.data.admin.ch/eli/fga/1995/4_629_621_589)). Abrogata dall’all. 1 n. 1 della LF del 16 mar. 2012 sulla circolazione delle specie di fauna e di flora protette, con effetto dal 1° ott. 2013 ([RU **2013** 3095](https://fedlex.data.admin.ch/eli/oc/2013/600); [FF **2011** 6219](https://fedlex.data.admin.ch/eli/fga/2011/1119)).
+[^art_24-3]: Nuovo testo giusta la cifra I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
+[^art_24-4]: Introdotta dalla cifra I della LF del 24 mar. 1995 ([RU **1996** 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214); [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)). Nuovo testo giusta l’art. 32 n. 4 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 ([RU **2005** 1869](https://fedlex.data.admin.ch/eli/oc/2005/317); [FF **2002** 457](https://fedlex.data.admin.ch/eli/fga/2002/93)).
+[^art_24-5]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; [RS **171.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4991)).
+[^art_24-6]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
+[^art_24-7]: Introdotta dalla cifra I della LF del 21 giu. 1996 ([RU **1997** 1152](https://fedlex.data.admin.ch/eli/oc/1997/1152_1152_1152); [FF **1995** IV 589](https://fedlex.data.admin.ch/eli/fga/1995/4_629_621_589)). Abrogata dall’all. 1 n. 1 della LF del 16 mar. 2012 sulla circolazione delle specie di fauna e di flora protette, con effetto dal 1° ott. 2013 ([RU **2013** 3095](https://fedlex.data.admin.ch/eli/oc/2013/600); [FF **2011** 6219](https://fedlex.data.admin.ch/eli/fga/2011/1119)).
 [^art_24-8]: Nuovo testo giusta l’art. 333 del Codice penale ([RU **54** 799](https://fedlex.data.admin.ch/eli/oc/54/757_781_799), [**57** 1408](https://fedlex.data.admin.ch/eli/oc/57/1328_1364_1408)e CS **3** 187; FF **1918** II 1), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 ([RU **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1669).
 
 #### Contravvenzioni
@@ -764,8 +772,8 @@ Gli articoli 23*n* e 23*o* si applicano anche alle conoscenze tradizionali assoc
 
 <sup>2</sup> È punito con la multa fino a 100 000 franchi chiunque intenzionalmente non fornisce le indicazioni di cui all’articolo 23*o* o in merito fornisce indicazioni false; se l’autore ha agito per negligenza, la pena è della multa fino a 40 000 franchi. Il giudice può ordinare la pubblicazione della sentenza.[^art_24a-3]
 
-[^art_24a-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)).
-[^art_24a-2]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 ([RU **1997** 1152](https://fedlex.data.admin.ch/eli/oc/1997/1152_1152_1152); [FF **1995** IV 589](https://fedlex.data.admin.ch/eli/fga/1995/4_629_621_589))
+[^art_24a-1]: Introdotto dalla cifra I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)).
+[^art_24a-2]: Nuovo testo giusta la cifra I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 ([RU **1997** 1152](https://fedlex.data.admin.ch/eli/oc/1997/1152_1152_1152); [FF **1995** IV 589](https://fedlex.data.admin.ch/eli/fga/1995/4_629_621_589))
 [^art_24a-3]: Introdotto dall’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 12 ott. 2014 ([RU **2014** 2629](https://fedlex.data.admin.ch/eli/oc/2014/467); [FF **2013** 2531](https://fedlex.data.admin.ch/eli/fga/2013/611)).
 
 #### Applicazione a persone giuridiche e a società commerciali
@@ -774,8 +782,8 @@ Gli articoli 23*n* e 23*o* si applicano anche alle conoscenze tradizionali assoc
 
 Sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974[^art_24b-2] sul diritto penale amministrativo.
 
-[^art_24b-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)).
-[^art_24b-2]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
+[^art_24b-1]: Introdotto dalla cifra I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)).
+[^art_24b-2]: [RS **313.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6234)
 
 #### Confisca
 
@@ -783,8 +791,8 @@ Sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974[^art_
 
 È applicabile l’articolo 69 del Codice penale svizzero[^art_24c-2] sulla confisca degli oggetti e dei vantaggi pecuniari illecitamente ottenuti.
 
-[^art_24c-1]: Introdotto dal n. I della LF del 19 giu. 1987 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)). Nuovo testo giusta l’art. 334 del Codice penale ([RU **54** 799](https://fedlex.data.admin.ch/eli/oc/54/757_781_799), [**57** 1408](https://fedlex.data.admin.ch/eli/oc/57/1328_1364_1408)e CS **3** 187; FF **1918** II 1), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 ([RU **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1669).
-[^art_24c-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_24c-1]: Introdotto dalla cifra I della LF del 19 giu. 1987 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)). Nuovo testo giusta l’art. 334 del Codice penale ([RU **54** 799](https://fedlex.data.admin.ch/eli/oc/54/757_781_799), [**57** 1408](https://fedlex.data.admin.ch/eli/oc/57/1328_1364_1408)e CS **3** 187; FF **1918** II 1), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 ([RU **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1669).
+[^art_24c-2]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 #### Azione penale
 
@@ -794,8 +802,8 @@ Sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974[^art_
 
 <sup>2</sup> …[^art_24d-2]
 
-[^art_24d-1]: Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)).
-[^art_24d-2]: Introdotto dal n. I della LF del 21 giu. 1996 ([RU **1997** 1152](https://fedlex.data.admin.ch/eli/oc/1997/1152_1152_1152); [FF **1995** IV 589](https://fedlex.data.admin.ch/eli/fga/1995/4_629_621_589)). Abrogato dall’all. 1 n. 1 della LF del 16 mar. 2012 sulla circolazione delle specie di fauna e di flora protette, con effetto dal 1° ott. 2013 ([RU **2013** 3095](https://fedlex.data.admin.ch/eli/oc/2013/600); [FF **2011** 6219](https://fedlex.data.admin.ch/eli/fga/2011/1119)).
+[^art_24d-1]: Introdotto dalla cifra I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)).
+[^art_24d-2]: Introdotto dalla cifra I della LF del 21 giu. 1996 ([RU **1997** 1152](https://fedlex.data.admin.ch/eli/oc/1997/1152_1152_1152); [FF **1995** IV 589](https://fedlex.data.admin.ch/eli/fga/1995/4_629_621_589)). Abrogato dall’all. 1 n. 1 della LF del 16 mar. 2012 sulla circolazione delle specie di fauna e di flora protette, con effetto dal 1° ott. 2013 ([RU **2013** 3095](https://fedlex.data.admin.ch/eli/oc/2013/600); [FF **2011** 6219](https://fedlex.data.admin.ch/eli/fga/2011/1119)).
 
 #### Ripristino
 
@@ -807,7 +815,7 @@ Indipendentemente da un procedimento penale, chiunque danneggia una rarità natu
 - b. assumersi i costi per la riparazione dei danni;
 - c. fornire un adeguato risarcimento se i danni non possono essere riparati.
 
-[^art_24e-1]: Introdotto dal n. I della LF del 19 giu. 1987 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)). Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
+[^art_24e-1]: Introdotto dalla cifra I della LF del 19 giu. 1987 ([RU **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [FF **1985** II 1261](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)). Nuovo testo giusta la cifra I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 
 ### Capo 5: Esecuzione, organizzazione e informazione[^capo_5_esecuzione_organizzazione_e_infor-1]
 
@@ -844,7 +852,7 @@ I Cantoni eseguono la presente legge, per quanto questa non deleghi l’esecuzio
 <sup>4</sup> Le autorità esecutive federali tengono conto delle misure di protezione della natura e del paesaggio previste dai Cantoni.
 
 [^art_24h-1]: Introdotto dall’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 1° set. 2014, cpv. 3 in vigore dal 12 ott. 2014 ([RU **2014** 2629](https://fedlex.data.admin.ch/eli/oc/2014/467); [FF **2013** 2531](https://fedlex.data.admin.ch/eli/fga/2013/611)).
-[^art_24h-2]: [RS **172.010**](https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022)
+[^art_24h-2]: [RS **172.010**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5015)
 
 #### Organizzazione[^organizzazione-1]
 
@@ -856,7 +864,7 @@ I Cantoni eseguono la presente legge, per quanto questa non deleghi l’esecuzio
 
 <sup>2</sup> I Cantoni designano i servizi incaricati della protezione della natura e del paesaggio e della conservazione dei monumenti storici.
 
-[^art_25-1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
+[^art_25-1]: Nuovo testo giusta la cifra I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 
 #### Informazione e consulenza
 
@@ -880,9 +888,9 @@ I Cantoni eseguono la presente legge, per quanto questa non deleghi l’esecuzio
 
 <sup>3</sup> Il ripristino dello stato originario è disposto dall’autorità cantonale o federale che sarebbe competente per decidere circa l’autorizzazione o l’esecuzione di corrispondenti progetti. In caso di ripristino dello stato originario dev’essere osservato il principio della proporzionalità.
 
-[^art_25b-1]: Originario art. 25*a*. Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
-[^art_25b-2]: [RS **700**](https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573)
-[^art_25b-3]: [CS **1** 3; [RU **1962** 803](https://fedlex.data.admin.ch/eli/oc/1962/749_783_803), [**1988** 352](https://fedlex.data.admin.ch/eli/oc/1988/352_352_352)]. Vedi ora l’art. 78 cpv. 5 della Cost. del 18 apr. 1999 ([RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)).
+[^art_25b-1]: Originario art. 25*a*. Introdotto dalla cifra I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
+[^art_25b-2]: [RS **700**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8351)
+[^art_25b-3]: [CS **1** 3; [RU **1962** 803](https://fedlex.data.admin.ch/eli/oc/1962/749_783_803), [**1988** 352](https://fedlex.data.admin.ch/eli/oc/1988/352_352_352)]. Vedi ora l’art. 78 cpv. 5 della Cost. del 18 apr. 1999 ([RS **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)).
 
 ##### Art. 25*c*[^art_25c-1] <a id="art-25c"></a>
 
@@ -896,9 +904,17 @@ Gli articoli 23*n* e 23*o* si applicano ai fatti in relazione a un accesso a ris
 
 [^art_25d-1]: Introdotto dall’all. del DF del 21 mar. 2014 (Protocollo di Nagoya), in vigore dal 12 ott. 2014 ([RU **2014** 2629](https://fedlex.data.admin.ch/eli/oc/2014/467); [FF **2013** 2531](https://fedlex.data.admin.ch/eli/fga/2013/611)).
 
+#### Disposizione transitoria della modifica del 27 settembre 2024
+
+##### Art. 25*e*[^art_25e-1] <a id="art-25e"></a>
+
+Le procedure in cui l’autorità preposta al rilascio dell’autorizzazione ha deciso sulla domanda di costruzione prima dell’entrata in vigore della modifica del 27 settembre 2024 sono portate a termine secondo il diritto anteriore.
+
+[^art_25e-1]: Introdotto dalla cifra I della LF del 27 set. 2024, in vigore dal 1° ago. 2025 ([RU **2025** 429](https://fedlex.data.admin.ch/eli/oc/2025/429); [FF **2024** 408](https://fedlex.data.admin.ch/eli/fga/2024/408), [788](https://fedlex.data.admin.ch/eli/fga/2024/788)).
+
 #### Entrata in vigore[^entrata_in_vigore-1]
 
-[^entrata_in_vigore-1]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
+[^entrata_in_vigore-1]: Introdotto dalla cifra I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU **1996** 224; [FF **1991** III 897](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 
 ##### Art. 26 <a id="art-26"></a>
 
