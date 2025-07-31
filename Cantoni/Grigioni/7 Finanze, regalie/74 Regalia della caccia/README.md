@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [740.000](740.000%20Legge%20cantonale%20sulla%20caccia%20%28LCC%29.md) | Legge cantonale sulla caccia | LCC | 2006-06-01 | 2019-07-01 ([GR 2019-006](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3526/pdf_file)) |
+| [740.000](740.000%20Legge%20cantonale%20sulla%20caccia%20%28LCC%29.md) | Legge cantonale sulla caccia | LCC | 2006-06-01 | 2025-08-01 ([GR 2025-039](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37514/pdf_file)) |
 | [740.010](740.010%20Ordinanza%20cantonale%20sulla%20caccia%20%28OCC%29.md) | Ordinanza cantonale sulla caccia | OCC | 2003-12-01 | 2016-12-01 ([GR 2016-026](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3229/pdf_file)) |
 | [740.020](740.020%20Ordinanza%20governativa%20sulla%20caccia%20%28OGC%29.md) | Ordinanza governativa sulla caccia | OGC | 2005-01-01 | 2025-05-01 ([GR 2025-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37481/pdf_file)) |
 | [740.025](740.025%20Ordinanza%20relativa%20all%27esercizio%20della%20caccia%20%28Prescrizioni%20per%20l%27esercizio%20della%20caccia%3B%20PEC%29.md) | Ordinanza relativa all'esercizio della caccia | Prescrizioni per l'esercizio della caccia; PEC | 2018-08-01 | 2024-08-01 ([GR 2024-021](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37301/pdf_file)) |
