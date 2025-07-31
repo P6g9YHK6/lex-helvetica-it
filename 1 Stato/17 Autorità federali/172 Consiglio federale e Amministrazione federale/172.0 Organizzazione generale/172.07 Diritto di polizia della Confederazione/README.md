@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.071](172.071%20Ordinanza%20sull%27accreditamento%20dei%20giornalisti%20presso%20il%20Centro%20media%20di%20Palazzo%20federale%E2%80%A6%20%28OAGio%29.md) | Ordinanza del 30 novembre 2012 sull'accreditamento dei giornalisti presso il Centro media di Palazzo federale e sull'autorizzazione d'accesso al Centro media (OAGio) | OAGio | 2013-01-01 | 2013-01-01 ([RU 2012 6967](https://fedlex.data.admin.ch/eli/oc/2012/846)) |
+| [172.071](172.071%20Ordinanza%20sull%E2%80%99accreditamento%20dei%20giornalisti%20e%20l%E2%80%99autorizzazione%20d%E2%80%99accesso%20al%20Centro%20media%E2%80%A6%20%28OAGio%29.md) | Ordinanza del 20 giugno 2025 sull’accreditamento dei giornalisti e l’autorizzazione d’accesso al Centro media di Palazzo federale (OAGio) | OAGio | 2025-08-01 | 2025-08-01 ([RU 2025 432](https://fedlex.data.admin.ch/eli/oc/2025/432)) |
