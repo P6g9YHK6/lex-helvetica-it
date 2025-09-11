@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [143.100](143.100%20Legge%20di%20applicazione%20alla%20legislazione%20federale%20sugli%20stranieri%20e%20la%20loro%20integrazione%20%28LALSI%29.md) | Legge di applicazione alla legislazione federale sugli stranieri e la loro integrazione | LALSI | 2004-12-31 | 2021-04-30 |
 | [143.110](143.110%20Regolamento%20della%20legge%20di%20applicazione%20della%20legislazione%20federale%20sugli%20stranieri%20e%20la%20loro%E2%80%A6%20%28RLALSI%29.md) | Regolamento della legge di applicazione della legislazione federale sugli stranieri e la loro integrazione | RLALSI | 2006-04-01 | 2021-05-21 |
+| [143.130](143.130%20Regolamento%20del%20Centro%20cantonale%20polivalente%20di%20Camorino%20%28RCCP%29.md) | Regolamento del Centro cantonale polivalente di Camorino | RCCP | 2025-09-12 | 2025-09-12 |
 | [143.200](143.200%20Legge%20cantonale%20di%20applicazione%20delle%20norme%20federali%20concernenti%20le%20misure%20coercitive%20in%20materia%E2%80%A6%20%28Lamc%29.md) | Legge cantonale di applicazione delle norme federali concernenti le misure coercitive in materia di diritto degli stranieri | Lamc | 2002-07-30 | 2011-01-01 |
 | [143.210](143.210%20Regolamento%20della%20legge%20cantonale%20di%20applicazione%20delle%20norme%20federali%20concernenti%20le%20misure%E2%80%A6%20%28RLamc%29.md) | Regolamento della legge cantonale di applicazione delle norme federali concernenti le misure coercitive in materia di diritto degli stranieri | RLamc | 2004-05-07 | 2015-07-01 |
 | [143.250](143.250%20Regolamento%20della%20Commissione%20cantonale%20per%20l%E2%80%99integrazione%20degli%20stranieri.md) | Regolamento della Commissione cantonale per l’integrazione degli stranieri |  | 2004-05-14 | 2021-05-21 |
