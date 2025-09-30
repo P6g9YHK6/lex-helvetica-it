@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 64](https://img.shields.io/badge/Atti-64-A3261F)
+![Atti: 65](https://img.shields.io/badge/Atti-65-A3261F)
 
 ## Atti
 
@@ -33,6 +33,7 @@
 | [0.632.314.161](0.632.314.161%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20Hong%20Kong%2C%20Cina%20%28con%20all.%29.md) | Accordo del 21 giugno 2011 di libero scambio tra gli Stati dell'AELS e Hong Kong, Cina (con all.) |  | 2012-10-01 | 2021-05-07 ([RU 2021 447](https://fedlex.data.admin.ch/eli/oc/2021/447)) |
 | [0.632.314.161.1](0.632.314.161.1%20Accordo%20agricolo%20con%20Hong%20Kong%2C%20Cina%20%28con%20all.%29.md) | Accordo agricolo del 21 giugno 2011 tra la Confederazione Svizzera e Hong Kong, Cina (con all.) |  | 2012-10-01 | 2012-10-01 ([RU 2012 5189](https://fedlex.data.admin.ch/eli/oc/2012/596)) |
 | [0.632.314.161.2](0.632.314.161.2%20Accordo%20tra%20gli%20Stati%20dell%27AELS%20e%20Hong%20Kong%2C%20Cina%20sugli%20standard%20di%20lavoro%20%282011%29.md) | Accordo del 21 giugno 2011 tra gli Stati dell'AELS e Hong Kong, Cina sugli standard di lavoro |  | 2012-10-01 | 2012-10-01 ([RU 2012 5189](https://fedlex.data.admin.ch/eli/oc/2012/596)) |
+| [0.632.314.231](0.632.314.231%20Accordo%20di%20partenariato%20commerciale%20ed%20economico%2010%20marzo%202024%20tra%20gli%20Stati%20dell%E2%80%99AELS%20e%20l%E2%80%99India%20%282024%29.md) | Accordo di partenariato commerciale ed economico 10 marzo 2024 tra gli Stati dell’AELS e l’India |  | 2025-10-01 | 2025-10-01 ([RU 2025 558](https://fedlex.data.admin.ch/eli/oc/2025/558)) |
 | [0.632.314.271](0.632.314.271%20Accordo%20di%20partenariato%20economico%20globale%20tra%20gli%20Stati%20dell%E2%80%99AELS%20e%20l%E2%80%99Indonesia%20%282018%29.md) | Accordo di partenariato economico globale del 16 dicembre 2018 tra gli Stati dell’AELS e l’Indonesia |  | 2021-11-01 | 2021-11-01 ([RU 2021 714](https://fedlex.data.admin.ch/eli/oc/2021/714)) |
 | [0.632.314.271.1](0.632.314.271.1%20Protocollo%20d%E2%80%99intesa%20concernente%20l%E2%80%99articolo%205%20%28Brevetti%29%20dell%E2%80%99allegato%20XVII%20dell%E2%80%99Accordo%E2%80%A6%20%282018%29.md) | Protocollo d’intesa del 16 dicembre 2018 concernente l’articolo 5 (Brevetti) dell’allegato XVII dell’Accordo di partenariato economico globale tra gli Stati dell’AELS e l’Indonesia |  | 2021-11-01 | 2021-11-01 ([RU 2021 716](https://fedlex.data.admin.ch/eli/oc/2021/716)) |
 | [0.632.314.271.2](0.632.314.271.2%20Protocollo%20d%E2%80%99intesa%20concernente%20l%E2%80%99allegato%20XIV%20dell%E2%80%99Accordo%20di%20partenariato%20economico%20globale%E2%80%A6%20%282018%29.md) | Protocollo d’intesa del 16 dicembre 2018 concernente l’allegato XIV dell’Accordo di partenariato economico globale tra gli Stati dell’AELS e l’Indonesia |  | 2021-11-01 | 2021-11-01 ([RU 2021 717](https://fedlex.data.admin.ch/eli/oc/2021/717)) |
