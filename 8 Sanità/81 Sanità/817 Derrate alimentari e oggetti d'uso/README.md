@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 35](https://img.shields.io/badge/Atti-35-A3261F)
+![Atti: 34](https://img.shields.io/badge/Atti-34-A3261F)
 
 ## Atti
 
@@ -35,7 +35,6 @@
 | [817.023.41](817.023.41%20Ordinanza%20del%20DFI%20sugli%20oggetti%20che%20vengono%20a%20contatto%20con%20le%20mucose%2C%20la%20pelle%20e%20i%20capelli%20nonch%C3%A9%E2%80%A6.md) | Ordinanza del DFI del 23 novembre 2005 sugli oggetti che vengono a contatto con le mucose, la pelle e i capelli nonché sulle candele, sui fiammiferi, sugli accendini e sugli articoli per scherzi (Ordinanza sugli oggetti che vengono a contatto con il corpo umano, OCCU) |  | 2006-01-01 | 2025-09-15 ([RU 2025 563](https://fedlex.data.admin.ch/eli/oc/2025/563)) |
 | [817.023.61](817.023.61%20Ordinanza%20del%20DFI%20concernente%20i%20generatori%20aerosol.md) | Ordinanza del DFI del 23 novembre 2005 concernente i generatori aerosol |  | 2006-01-01 | 2019-12-01 ([RU 2019 3411](https://fedlex.data.admin.ch/eli/oc/2019/617)) |
 | [817.024.1](817.024.1%20Ordinanza%20del%20DFI%20sui%20requisiti%20igienici%20per%20il%20trattamento%20delle%20derrate%20alimentari%20%28Ordinanza%E2%80%A6.md) | Ordinanza del DFI del 16 dicembre 2016 sui requisiti igienici per il trattamento delle derrate alimentari (Ordinanza del DFI sui requisiti igienici, ORI) | ORI | 2017-05-01 | 2025-07-01 ([RU 2025 396](https://fedlex.data.admin.ch/eli/oc/2025/396)) |
-| [817.026.1](817.026.1%20Ordinanza%20dell%27USAV%20sulla%20gomma%20di%20guar%20originaria%20o%20proveniente%20dall%27India.md) | Ordinanza dell'USAV del 14 settembre 2015 sulla gomma di guar originaria o proveniente dall'India |  | 2015-10-01 | 2021-02-01 ([RU 2021 42](https://fedlex.data.admin.ch/eli/oc/2021/42)) |
 | [817.032](817.032%20Ordinanza%20sul%20piano%20di%20controllo%20nazionale%20pluriennale%20della%20filiera%20agroalimentare%E2%80%A6%20%28OPCNP%29.md) | Ordinanza del 27 maggio 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d'uso (OPCNP) | OPCNP | 2020-07-01 | 2025-02-01 ([RU 2024 790](https://fedlex.data.admin.ch/eli/oc/2024/790)) |
 | [817.041](817.041%20Ordinanza%20dell%27USAV%20concernente%20restrizioni%20all%27importazione%20per%20determinate%20derrate%20alimentari%20non%E2%80%A6.md) | Ordinanza dell'USAV del 25 agosto 2020 concernente restrizioni all'importazione per determinate derrate alimentari non sicure |  | 2020-10-01 | 2021-08-01 ([RU 2021 426](https://fedlex.data.admin.ch/eli/oc/2021/426)) |
 | [817.042](817.042%20Ordinanza%20sull%27esecuzione%20della%20legislazione%20sulle%20derrate%20alimentari%20%28OELDerr%29.md) | Ordinanza del 27 maggio 2020 sull'esecuzione della legislazione sulle derrate alimentari (OELDerr) | OELDerr | 2020-07-01 | 2025-09-15 ([RU 2025 539](https://fedlex.data.admin.ch/eli/oc/2025/539)) |
