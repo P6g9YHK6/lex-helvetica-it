@@ -9,4 +9,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [531.215.25](531.215.25%20Ordinanza%20concernente%20la%20costituzione%20di%20scorte%20obbligatorie%20di%20concimi.md) | Ordinanza del 10 maggio 2017 concernente la costituzione di scorte obbligatorie di concimi |  | 2017-06-01 | 2024-01-01 ([RU 2023 86](https://fedlex.data.admin.ch/eli/oc/2023/86)) |
-| [531.215.251](531.215.251%20Ordinanza%20del%20DEFR%20concernente%20la%20costituzione%20di%20scorte%20obbligatorie%20di%20concimi.md) | Ordinanza del DEFR del 20 maggio 2019 concernente la costituzione di scorte obbligatorie di concimi |  | 2019-07-01 | 2019-07-01 ([RU 2019 1907](https://fedlex.data.admin.ch/eli/oc/2019/350)) |
+| [531.215.251](531.215.251%20Ordinanza%20del%20DEFR%20concernente%20la%20costituzione%20di%20scorte%20obbligatorie%20di%20concimi.md) | Ordinanza del DEFR del 20 maggio 2019 concernente la costituzione di scorte obbligatorie di concimi |  | 2019-07-01 | 2025-10-01 ([RU 2025 562](https://fedlex.data.admin.ch/eli/oc/2025/562)) |
