@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [531.11](531.11%20Ordinanza%20sull%27approvvigionamento%20economico%20del%20Paese%20%28OAEP%29.md) | Ordinanza del 10 maggio 2017 sull'approvvigionamento economico del Paese (OAEP) | OAEP | 2017-06-01 | 2022-01-01 ([RU 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
+| [531.11](531.11%20Ordinanza%20sull%27approvvigionamento%20economico%20del%20Paese%20%28OAEP%29.md) | Ordinanza del 10 maggio 2017 sull'approvvigionamento economico del Paese (OAEP) | OAEP | 2017-06-01 | 2025-11-01 ([RU 2025 624](https://fedlex.data.admin.ch/eli/oc/2025/624)) |
