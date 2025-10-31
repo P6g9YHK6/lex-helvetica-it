@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Settori
 
@@ -21,3 +21,4 @@
 | [513.11](513.11%20Ordinanza%20sulle%20strutture%20dell%27esercito%20%28OStrE%29.md) | Ordinanza del 29 marzo 2017 sulle strutture dell'esercito (OStrE) | OStrE | 2018-01-01 | 2024-01-01 ([RU 2023 746](https://fedlex.data.admin.ch/eli/oc/2023/746)) |
 | [513.111](513.111%20Ordinanza%20del%20DDPS%20sull%27organizzazione%20di%20dettaglio%20dell%27esercito%20%28OODE%29.md) | Ordinanza del DDPS del 29 marzo 2017 sull'organizzazione di dettaglio dell'esercito (OODE) | OODE | 2018-01-01 | 2023-01-01 ([RU 2022 796](https://fedlex.data.admin.ch/eli/oc/2022/796)) |
 | [513.12](513.12%20Ordinanza%20sullo%20stato%20maggiore%20del%20Consiglio%20federale%20Centrale%20nazionale%20d%27allarme%20%28OSMCN%29.md) | Ordinanza del 21 maggio 2008 sullo stato maggiore del Consiglio federale Centrale nazionale d'allarme (OSMCN) | OSMCN | 2008-06-15 | 2023-04-01 ([RU 2023 133](https://fedlex.data.admin.ch/eli/oc/2023/133)) |
+| [513.13](513.13%20Ordinanza%20sullo%20Stato%20maggiore%20d%E2%80%99appoggio%20all%E2%80%99impiego%20Governo%20federale%20%28OSMAI%29.md) | Ordinanza del 26 settembre 2025 sullo Stato maggiore d’appoggio all’impiego Governo federale (OSMAI) | OSMAI | 2025-11-01 | 2025-11-01 ([RU 2025 610](https://fedlex.data.admin.ch/eli/oc/2025/610)) |
