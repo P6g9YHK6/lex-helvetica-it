@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 35](https://img.shields.io/badge/Atti-35-A3261F)
+![Atti: 36](https://img.shields.io/badge/Atti-36-A3261F)
 
 ## Atti
 
@@ -39,6 +39,7 @@
 | [916.443.116](916.443.116%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20evitare%20l%CA%BCulteriore%20diffusione%20dell%E2%80%99influenza%E2%80%A6%20%282024%29.md) | Ordinanza dell’USAV del 13 dicembre 2024 che istituisce misure destinate a evitare lʼulteriore diffusione dell’influenza aviaria |  | 2024-12-14 | 2025-01-16 ([RU 2025 32](https://fedlex.data.admin.ch/eli/oc/2025/32)) |
 | [916.443.116](916.443.116%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20evitare%20l%E2%80%99ulteriore%20diffusione%20dell%E2%80%99influenza%E2%80%A6%20%282022%29.md) | Ordinanza dell’USAV del 24 novembre 2022 che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria |  | 2022-11-25 | 2023-04-20 ([RU 2023 153](https://fedlex.data.admin.ch/eli/oc/2023/153)) |
 | [916.443.116](916.443.116%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20evitare%20l%E2%80%99ulteriore%20diffusione%20dell%E2%80%99influenza%E2%80%A6%20%282023%29.md) | Ordinanza dell’USAV del 25 maggio 2023 che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria |  | 2023-05-27 | 2023-08-01 ([RU 2023 416](https://fedlex.data.admin.ch/eli/oc/2023/416)) |
+| [916.443.116](916.443.116%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20evitare%20l%E2%80%99ulteriore%20diffusione%20dell%E2%80%99influenza%E2%80%A6%20%282025%29.md) | Ordinanza dell’USAV del 6 novembre 2025 che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria |  | 2025-11-06 | 2025-11-06 ([RU 2025 683](https://fedlex.data.admin.ch/eli/oc/2025/683)) |
 | [916.443.117](916.443.117%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20evitare%20l%E2%80%99ulteriore%20diffusione%20della%20malattia%E2%80%A6.md) | Ordinanza dell’USAV del 16 marzo 2022 che istituisce misure destinate a evitare l’ulteriore diffusione della malattia di Newcastle |  | 2022-03-18 | 2022-03-18 ([RU 2022 177](https://fedlex.data.admin.ch/eli/oc/2022/177)) |
 | [916.443.118](916.443.118%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20provvedimenti%20per%20evitare%20l%E2%80%99introduzione%20del%20vaiolo%20degli%20ovini%E2%80%A6.md) | Ordinanza dell’USAV del 12 ottobre 2022 che istituisce provvedimenti per evitare l’introduzione del vaiolo degli ovini e dei caprini dalla Spagna |  | 2022-10-14 | 2022-12-13 ([RU 2022 794](https://fedlex.data.admin.ch/eli/oc/2022/794)) |
 | [916.443.14](916.443.14%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20da%20compagnia%20%28OITEAc%29.md) | Ordinanza del 28 novembre 2014 concernente l'importazione, il transito e l'esportazione di animali da compagnia (OITEAc) | OITEAc | 2014-12-29 | 2024-09-16 ([RU 2024 271](https://fedlex.data.admin.ch/eli/oc/2024/271)) |
