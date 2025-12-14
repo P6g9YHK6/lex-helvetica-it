@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [173.100](173.100%20Legge%20sull%E2%80%99ordinamento%20degli%20impiegati%20dello%20Stato%20e%20dei%20docenti%20%28LORD%29.md) | Legge sull’ordinamento degli impiegati dello Stato e dei docenti | LORD | 2006-02-01 | 2022-04-08 |
+| [173.100](173.100%20Legge%20sull%E2%80%99ordinamento%20degli%20impiegati%20dello%20Stato%20e%20dei%20docenti%20%28LORD%29.md) | Legge sull’ordinamento degli impiegati dello Stato e dei docenti | LORD | 2006-02-01 | 2025-12-15 |
 | [173.110](173.110%20Regolamento%20dei%20dipendenti%20dello%20Stato%20%28RDSt%29.md) | Regolamento dei dipendenti dello Stato | RDSt | 2006-09-01 | 2025-09-26 |
 | [173.120](173.120%20Regolamento%20sul%20rapporto%20d%E2%80%99impiego%20dei%20collaboratori%20personali%20dei%20Consiglieri%20di%20Stato.md) | Regolamento sul rapporto d’impiego dei collaboratori personali dei Consiglieri di Stato |  | 1999-12-10 | 2023-02-01 |
 | [173.130](173.130%20Regolamento%20concernente%20i%20gradi%20e%20le%20promozioni%20presso%20la%20Polizia%20cantonale.md) | Regolamento concernente i gradi e le promozioni presso la Polizia cantonale |  | 2018-01-01 | 2023-03-24 |
@@ -19,7 +19,7 @@
 | [173.180](173.180%20Regolamento%20concernente%20la%20formazione%20continua%20degli%20impiegati.md) | Regolamento concernente la formazione continua degli impiegati |  | 2003-05-02 | 2016-03-25 |
 | [173.190](173.190%20Regolamento%20sul%20rapporto%20d%E2%80%99impiego%20dei%20dipendenti%20del%20Ristorante%20Castelgrande.md) | Regolamento sul rapporto d’impiego dei dipendenti del Ristorante Castelgrande |  | 2011-03-01 | 2014-01-24 |
 | [173.210](173.210%20Regolamento%20concernente%20l%E2%80%99assegnazione%20e%20l%E2%80%99uso%20di%20appartamenti%20di%20servizio%20nell%E2%80%99Amministrazione%E2%80%A6.md) | Regolamento concernente l’assegnazione e l’uso di appartamenti di servizio nell’Amministrazione cantonale |  | 2003-10-17 | 2014-03-01 |
-| [173.300](173.300%20Legge%20sugli%20stipendi%20degli%20impiegati%20dello%20Stato%20e%20dei%20docenti%20%28LStip%29.md) | Legge sugli stipendi degli impiegati dello Stato e dei docenti | LStip | 2005-02-11 | 2024-04-12 |
+| [173.300](173.300%20Legge%20sugli%20stipendi%20degli%20impiegati%20dello%20Stato%20e%20dei%20docenti%20%28LStip%29.md) | Legge sugli stipendi degli impiegati dello Stato e dei docenti | LStip | 2005-02-11 | 2025-12-15 |
 | [173.310](173.310%20Regolamento%20concernente%20le%20funzioni%20e%20le%20classificazioni%20dei%20dipendenti%20dello%20Stato.md) | Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato |  | 2006-02-24 | 2025-12-01 |
 | [173.320](173.320%20Decreto%20esecutivo%20sull%E2%80%99adeguamento%20degli%20stipendi%20al%20rincaro%202026.md) | Decreto esecutivo sull’adeguamento degli stipendi al rincaro 2026 |  | 2006-01-01 | 2025-01-01 |
 | [173.450](173.450%20Regolamento%20concernente%20le%20indennit%C3%A0%20ai%20dipendenti%20dello%20Stato.md) | Regolamento concernente le indennità ai dipendenti dello Stato |  | 2006-01-01 | 2023-09-01 |
