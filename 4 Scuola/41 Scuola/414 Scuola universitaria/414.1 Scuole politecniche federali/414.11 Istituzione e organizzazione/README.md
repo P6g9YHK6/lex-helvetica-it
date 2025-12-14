@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 10](https://img.shields.io/badge/Atti-10-A3261F)
+![Atti: 9](https://img.shields.io/badge/Atti-9-A3261F)
 
 ## Atti
 
@@ -17,4 +17,3 @@
 | [414.110.3](414.110.3%20Ordinanza%20sul%20settore%20dei%20politecnici%20federali%20%28Ordinanza%20sul%20settore%20dei%20PF%29.md) | Ordinanza del 19 novembre 2003 sul settore dei politecnici federali (Ordinanza sul settore dei PF) |  | 2004-01-01 | 2025-05-01 ([RU 2025 237](https://fedlex.data.admin.ch/eli/oc/2025/237)) |
 | [414.110.37](414.110.37%20Ordinanza%20del%20Consiglio%20dei%20PF%20sui%20Politecnici%20federali%20di%20Zurigo%20e%20Losanna%20%28Ordinanza%20PFZ-PFL%29.md) | Ordinanza del Consiglio dei PF del 13 novembre 2003 sui Politecnici federali di Zurigo e Losanna (Ordinanza PFZ-PFL) |  | 2004-01-01 | 2022-09-01 ([RU 2022 419](https://fedlex.data.admin.ch/eli/oc/2022/419)) |
 | [414.110.373.1](414.110.373.1%20Ordinanza%20sull%27abilitazione%20al%20Politecnico%20federale%20di%20Zurigo%20%28Ordinanza%20sull%27abilitazione%20al%20PF%E2%80%A6.md) | Ordinanza del 2 giugno 2004 sull'abilitazione al Politecnico federale di Zurigo (Ordinanza sull'abilitazione al PF di Zurigo) |  | 2004-07-01 | 2008-08-01 ([RU 2008 4503](https://fedlex.data.admin.ch/eli/oc/2008/632)) |
-| [414.110.422.3](414.110.422.3%20Ordinanza%20sull%27ammissione%20al%20Politecnico%20federale%20di%20Losanna.md) | Ordinanza dell' 8 maggio 1995 sull'ammissione al Politecnico federale di Losanna |  | 1995-10-01 | 2024-09-01 ([RU 2024 395](https://fedlex.data.admin.ch/eli/oc/2024/395)) |
