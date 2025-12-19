@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 35](https://img.shields.io/badge/Atti-35-A3261F)
+![Atti: 36](https://img.shields.io/badge/Atti-36-A3261F)
 
 ## Atti
 
@@ -27,6 +27,7 @@
 | [0.814.012.176.7](0.814.012.176.7%20Accordo%20relativo%20all%E2%80%99attuazione%20dell%E2%80%99Accordo%20di%20Parigi%20con%20il%20Governo%20ucraino%20%282022%29.md) | Accordo del 4 luglio 2022 relativo all’attuazione dell’Accordo di Parigi tra il Consiglio federale svizzero e il Governo ucraino |  | 2022-09-02 | 2022-09-02 ([RU 2022 457](https://fedlex.data.admin.ch/eli/oc/2022/457)) |
 | [0.814.012.177.6](0.814.012.177.6%20Accordo%20relativo%20all%E2%80%99attuazione%20dell%E2%80%99Accordo%20di%20Parigi%20con%20la%20Repubblica%20Orientale%20dell%E2%80%99Uruguay%20%282022%29.md) | Accordo del 12 dicembre 2022 relativo all’attuazione dell’Accordo di Parigi tra la Confederazione Svizzera e la Repubblica Orientale dell’Uruguay |  | 2023-11-01 | 2023-11-01 ([RU 2023 608](https://fedlex.data.admin.ch/eli/oc/2023/608)) |
 | [0.814.012.177.9](0.814.012.177.9%20Accordo%20relativo%20all%E2%80%99attuazione%20dell%E2%80%9911%20novembre%202021%20dell%E2%80%99Accordo%20di%20Parigi%20sul%20clima%20con%E2%80%A6%20%282021%29.md) | Accordo relativo all’attuazione dell’11 novembre 2021 dell’Accordo di Parigi sul clima tra la Confederazione Svizzera e la Repubblica di Vanuatu |  | 2022-01-10 | 2022-01-10 ([RU 2021 925](https://fedlex.data.admin.ch/eli/oc/2021/925)) |
+| [0.814.012.182.3](0.814.012.182.3%20Accordo%20relativo%20all%E2%80%99attuazione%20dell%E2%80%99Accordo%20di%20Parigi%20sul%20clima%20con%20il%20Governo%20della%20Repubblica%E2%80%A6%20%282025%29.md) | Accordo del 20 novembre 2025 relativo all’attuazione dell’Accordo di Parigi sul clima tra il Consiglio federale svizzero e il Governo della Repubblica dello Zambia |  | 2025-12-20 | 2025-12-20 ([RU 2026 31](https://fedlex.data.admin.ch/eli/oc/2026/31)) |
 | [0.814.02](0.814.02%20Convenzione%20di%20Vienna%20per%20la%20protezione%20dello%20strato%20d%27ozono%20%28con%20All.%29.md) | Convenzione di Vienna del 22 marzo 1985 per la protezione dello strato d'ozono (con All.) |  | 1988-09-22 | 2023-07-06 ([RU 2023 376](https://fedlex.data.admin.ch/eli/oc/2023/376)) |
 | [0.814.021](0.814.021%20Protocollo%20di%20Montreal%20sulle%20sostanze%20che%20impoveriscono%20lo%20strato%20di%20ozono%20%28con%20all.%29.md) | Protocollo di Montreal del 16 settembre 1987 sulle sostanze che impoveriscono lo strato di ozono (con all.) |  | 1989-01-01 | 2020-05-27 ([RU 1989 476](https://fedlex.data.admin.ch/eli/oc/1989/476_476_476)) |
 | [0.814.021.1](0.814.021.1%20Emendamento%20al%20Protocollo%20di%20Montreal%20sulle%20sostanze%20che%20impoveriscono%20lo%20strato%20di%20ozono%20%281990%29.md) | Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 29 giugno 1990 |  | 1992-12-15 | 2021-11-19 ([RU 2021 756](https://fedlex.data.admin.ch/eli/oc/2021/756)) |
