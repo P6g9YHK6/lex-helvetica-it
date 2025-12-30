@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 6](https://img.shields.io/badge/Atti-6-A3261F)
+![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
 
 ## Atti
 
@@ -14,3 +14,4 @@
 | [820.200](820.200%20Legge%20sull%27energia%20del%20Cantone%20dei%20Grigioni%20%28LGE%29.md) | Legge sull'energia del Cantone dei Grigioni | LGE | 2000-09-24 | 2025-12-31 ([GR 2025-056](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37568/pdf_file)) |
 | [820.210](820.210%20Ordinanza%20sull%27energia%20del%20Cantone%20dei%20Grigioni%20%28OGE%29.md) | Ordinanza sull'energia del Cantone dei Grigioni | OGE | 2001-03-30 | 2025-01-01 ([GR 2024-048](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37382/pdf_file)) |
 | [820.400](820.400%20Legge%20concernente%20la%20promozione%20e%20il%20finanziamento%20di%20misure%20per%20la%20protezione%20del%20clima%E2%80%A6.md) | Legge concernente la promozione e il finanziamento di misure per la protezione del clima e l'innovazione nei Grigioni | Legge grigionese sul clima e sull'innovazione, LGCI | 2025-12-31 | 2025-12-31 ([GR 2025-056](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37568/pdf_file)) |
+| [820.410](820.410%20Ordinanza%20concernente%20la%20promozione%20e%20il%20finanziamento%20di%20misure%20per%20la%20protezione%20del%20clima%E2%80%A6.md) | Ordinanza concernente la promozione e il finanziamento di misure per la protezione del clima e l'innovazione nei Grigioni | Ordinanza grigionese sul clima e sull'innovazione, OGCI | 2025-12-31 | 2025-12-31 ([GR 2025-057](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37574/pdf_file)) |
