@@ -8,9 +8,9 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [874.100](874.100%20Legge%20sul%20sostegno%20alle%20attivit%C3%A0%20delle%20famiglie%20e%20di%20protezione%20dei%20minorenni%20%28Legge%20per%20le%20famiglie%29.md) | Legge sul sostegno alle attività delle famiglie e di protezione dei minorenni | Legge per le famiglie | 2004-12-01 | 2025-01-24 |
-| [874.110](874.110%20Regolamento%20della%20legge%20per%20le%20famiglie%20%28RLFam%29.md) | Regolamento della legge per le famiglie | RLFam | 2006-01-01 | 2025-09-05 |
-| [874.200](874.200%20Legge%20sul%20sostegno%20e%20il%20coordinamento%20delle%20attivit%C3%A0%20giovanili%20%28legge%20giovani%29.md) | Legge sul sostegno e il coordinamento delle attività giovanili | legge giovani | 2006-01-01 | 2014-03-01 |
+| [874.100](874.100%20Legge%20sul%20sostegno%20alle%20attivit%C3%A0%20delle%20famiglie%20e%20di%20protezione%E2%80%A6%20%28legge%20per%20le%20famiglie%2C%20LFam%29.md) | Legge sul sostegno alle attività delle famiglie e di protezione dei minorenni | legge per le famiglie, LFam | 2004-12-01 | 2026-01-01 |
+| [874.110](874.110%20Regolamento%20della%20legge%20per%20le%20famiglie%20%28RLFam%29.md) | Regolamento della legge per le famiglie | RLFam | 2006-01-01 | 2026-01-01 |
+| [874.200](874.200%20Legge%20sulla%20promozione%20delle%20attivit%C3%A0%20dell%E2%80%99infanzia%20e%20della%20giovent%C3%B9.md) | Legge sulla promozione delle attività dell’infanzia e della gioventù | legge per i giovani e per le colonie, LGioCo | 2006-01-01 | 2026-01-01 |
 | [874.210](874.210%20Regolamento%20d%27applicazione%20della%20legge%20sul%20sostegno%20e%20il%20coordinamento%20delle%E2%80%A6%20%28legge%20giovani%2C%20RLGioCo%29.md) | Regolamento d'applicazione della legge sul sostegno e il coordinamento delle attività giovanili (legge giovani) | RLGioCo | 2005-11-01 | 2005-11-01 |
 | [874.350](874.350%20Regolamento%20concernente%20l%E2%80%99anticipo%20e%20l%E2%80%99incasso%20degli%20alimenti%20per%20i%20figli%20minorenni.md) | Regolamento concernente l’anticipo e l’incasso degli alimenti per i figli minorenni |  | 2005-01-01 | 2023-03-03 |
 | [874.500](874.500%20Legge%20sulle%20misure%20restrittive%20della%20libert%C3%A0%20dei%20minorenni%20nei%20centri%20educativi.md) | Legge sulle misure restrittive della libertà dei minorenni nei centri educativi |  | 2018-01-01 | 2018-01-01 |
