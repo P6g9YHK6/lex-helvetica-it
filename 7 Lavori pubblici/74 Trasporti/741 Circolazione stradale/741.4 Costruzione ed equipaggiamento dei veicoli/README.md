@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [741.41](741.41%20Ordinanza%20concernente%20le%20esigenze%20tecniche%20per%20i%20veicoli%20stradali%20%28OETV%29.md) | Ordinanza del 19 giugno 1995 concernente le esigenze tecniche per i veicoli stradali (OETV) | OETV | 1995-10-01 | 2026-01-01 ([RU 2025 646](https://fedlex.data.admin.ch/eli/oc/2025/646)) |
+| [741.411.1](741.411.1%20Ordinanza%20del%20DFF%20sull%E2%80%99installazione%2C%20sull%E2%80%99esame%20successivo%20e%20sulla%20riparazione%20di%20dispositivi%E2%80%A6.md) | Ordinanza del DFF del 3 novembre 2025 sull’installazione, sull’esame successivo e sulla riparazione di dispositivi di limitazione della velocità e tachigrafi (Ordinanza del DFF sulle officine per tachigrafi) |  | 2026-01-01 | 2026-01-01 ([RU 2025 725](https://fedlex.data.admin.ch/eli/oc/2025/725)) |
 | [741.412](741.412%20Ordinanza%20concernente%20le%20esigenze%20tecniche%20per%20gli%20autoveicoli%20di%20trasporto%20e%20i%20loro%20rimorchi%20%28OETV%201%29.md) | Ordinanza del 19 giugno 1995 concernente le esigenze tecniche per gli autoveicoli di trasporto e i loro rimorchi (OETV 1) | OETV 1 | 1995-10-01 | 2026-01-01 ([RU 2025 647](https://fedlex.data.admin.ch/eli/oc/2025/647)) |
 | [741.413](741.413%20Ordinanza%20concernente%20le%20esigenze%20tecniche%20per%20i%20trattori%20e%20i%20loro%20rimorchi%20%28OETV%202%29.md) | Ordinanza del 16 novembre 2016 concernente le esigenze tecniche per i trattori e i loro rimorchi (OETV 2) | OETV 2 | 2017-01-15 | 2026-01-01 ([RU 2025 648](https://fedlex.data.admin.ch/eli/oc/2025/648)) |
 | [741.414](741.414%20Ordinanza%20concernente%20il%20riconoscimento%20delle%20omologazioni%20UE%20e%20le%20esigenze%20tecniche%E2%80%A6%20%28OETV%203%29.md) | Ordinanza del 16 novembre 2016 concernente il riconoscimento delle omologazioni UE e le esigenze tecniche per motoveicoli, quadricicli leggeri a motore, quadricicli a motore, tricicli a motore e ciclomotori (OETV 3) | OETV 3 | 2017-01-15 | 2026-01-01 ([RU 2025 649](https://fedlex.data.admin.ch/eli/oc/2025/649)) |
