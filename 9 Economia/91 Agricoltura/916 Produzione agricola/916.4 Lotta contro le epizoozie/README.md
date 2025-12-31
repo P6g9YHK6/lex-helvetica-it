@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 36](https://img.shields.io/badge/Atti-36-A3261F)
+![Atti: 37](https://img.shields.io/badge/Atti-37-A3261F)
 
 ## Atti
 
@@ -26,6 +26,7 @@
 | [916.407](916.407%20Ordinanza%20concernente%20l%27assegnazione%20di%20contributi%20ai%20costi%20per%20l%27eliminazione%20dei%20sottoprodotti%E2%80%A6.md) | Ordinanza del 10 novembre 2004 concernente l'assegnazione di contributi ai costi per l'eliminazione dei sottoprodotti di origine animale |  | 2005-01-01 | 2022-01-01 ([RU 2021 751](https://fedlex.data.admin.ch/eli/oc/2021/751)) |
 | [916.408](916.408%20Ordinanza%20concernente%20i%20sistemi%20d%E2%80%99informazione%20dell%E2%80%99USAV%20per%20la%20filiera%20agroalimentare%20%28O-SIFA%29.md) | Ordinanza del 27 aprile 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare (O-SIFA) | O-SIFA | 2022-06-01 | 2026-01-01 ([RU 2025 724](https://fedlex.data.admin.ch/eli/oc/2025/724)) |
 | [916.441.22](916.441.22%20Ordinanza%20concernente%20i%20sottoprodotti%20di%20origine%20animale%20%28OSOAn%29.md) | Ordinanza del 25 maggio 2011 concernente i sottoprodotti di origine animale (OSOAn) | OSOAn | 2011-07-01 | 2026-01-01 ([RU 2025 785](https://fedlex.data.admin.ch/eli/oc/2025/785)) |
+| [916.441.224.1](916.441.224.1%20Ordinanza%20del%20DFI%20concernente%20il%20riciclaggio%20di%20sottoprodotti%20di%20origine%20animale%20come%20alimenti%E2%80%A6%20%28ORSOAn%29.md) | Ordinanza del DFI del 26 novembre 2025 concernente il riciclaggio di sottoprodotti di origine animale come alimenti per animali e come concime (ORSOAn) | ORSOAn | 2026-01-01 | 2026-01-01 ([RU 2025 786](https://fedlex.data.admin.ch/eli/oc/2025/786)) |
 | [916.443.10](916.443.10%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20e%20prodotti%E2%80%A6%20%28OITE-PT%29.md) | Ordinanza del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT) | OITE-PT | 2016-01-01 | 2026-01-01 ([RU 2025 723](https://fedlex.data.admin.ch/eli/oc/2025/723)) |
 | [916.443.104](916.443.104%20Ordinanza%20dell%27UFV%20concernente%20i%20provvedimenti%20di%20lotta%20contro%20la%20sindrome%20riproduttiva%E2%80%A6.md) | Ordinanza dell'UFV del 5 dicembre 2012 concernente i provvedimenti di lotta contro la sindrome riproduttiva e respiratoria dei suini |  | 2012-12-05 | 2012-12-05 ([RU 2012 7177](https://fedlex.data.admin.ch/eli/oc/2012/872)) |
 | [916.443.106](916.443.106%20Ordinanza%20del%20DFI%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%E2%80%A6%20%28OITE-PT-DFI%29.md) | Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI) | OITE-PT-DFI | 2016-01-01 | 2025-11-21 ([RU 2025 730](https://fedlex.data.admin.ch/eli/oc/2025/730)) |
