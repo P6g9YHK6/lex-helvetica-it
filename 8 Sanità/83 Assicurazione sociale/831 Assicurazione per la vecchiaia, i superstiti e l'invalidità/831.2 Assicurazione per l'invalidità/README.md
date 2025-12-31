@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [831.20](831.20%20Legge%20federale%20sull%E2%80%99assicurazione%20per%20l%E2%80%99invalidit%C3%A0%20%28LAI%29.md) | Legge federale del 19 giugno 1959 sull’assicurazione per l’invalidità (LAI) | LAI | 1959-10-15 | 2025-01-01 ([RU 2024 463](https://fedlex.data.admin.ch/eli/oc/2024/463)) |
+| [831.20](831.20%20Legge%20federale%20sull%E2%80%99assicurazione%20per%20l%E2%80%99invalidit%C3%A0%20%28LAI%29.md) | Legge federale del 19 giugno 1959 sull’assicurazione per l’invalidità (LAI) | LAI | 1959-10-15 | 2026-01-01 ([RU 2025 704](https://fedlex.data.admin.ch/eli/oc/2025/704)) |
 | [831.201](831.201%20Ordinanza%20sull%27assicurazione%20per%20l%27invalidit%C3%A0%20%28OAI%29.md) | Ordinanza del 17 gennaio 1961 sull'assicurazione per l'invalidità (OAI) | OAI | 1961-01-01 | 2025-06-01 ([RU 2025 318](https://fedlex.data.admin.ch/eli/oc/2025/318)) |
 | [831.201.21](831.201.21%20Ordinanza%20del%20DFI%20sulle%20prestazioni%20di%20cura%20mediche%20ambulatoriali.md) | Ordinanza del DFI del 3 novembre 2021 sulle prestazioni di cura mediche ambulatoriali |  | 2022-01-01 | 2022-01-01 ([RU 2021 707](https://fedlex.data.admin.ch/eli/oc/2021/707)) |
 | [831.201.26](831.201.26%20Ordinanza%20del%20DFI%20sull%27abilitazione%20degli%20audioprotesisti%20specializzati%20in%20acustica%20pediatrica.md) | Ordinanza del DFI del 25 maggio 2011 sull'abilitazione degli audioprotesisti specializzati in acustica pediatrica |  | 2011-07-01 | 2011-07-01 ([RU 2011 2661](https://fedlex.data.admin.ch/eli/oc/2011/368)) |
