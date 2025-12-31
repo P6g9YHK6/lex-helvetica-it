@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [500.000](500.000%20Legge%20sulla%20tutela%20della%20salute%20nel%20Cantone%20dei%20Grigioni%20%28Legge%20sanitaria%29.md) | Legge sulla tutela della salute nel Cantone dei Grigioni | Legge sanitaria | 2006-07-01 | 2020-01-01 ([GR 2019-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3625/pdf_file)) |
+| [500.000](500.000%20Legge%20sulla%20tutela%20della%20salute%20nel%20Cantone%20dei%20Grigioni%20%28Legge%20sanitaria%29.md) | Legge sulla tutela della salute nel Cantone dei Grigioni | Legge sanitaria | 2006-07-01 | 2026-01-01 ([GR 2025-071](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37613/pdf_file)) |
 | [500.010](500.010%20Ordinanza%20relativa%20alla%20legge%20sanitaria%20%28OLSan%29.md) | Ordinanza relativa alla legge sanitaria | OLSan | 2006-04-01 | 2025-01-01 ([GR 2025-024](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37469/pdf_file)) |
 | [500.100](500.100%20Ordinanza%20sulle%20tasse%20in%20campo%20sanitario.md) | Ordinanza sulle tasse in campo sanitario |  | 2004-01-01 | 2023-11-01 ([GR 2023-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37217/pdf_file)) |
 | [500.500](500.500%20Legge%20d%27applicazione%20della%20legge%20federale%20sui%20medicamenti%20e%20i%20dispositivi%20medici.md) | Legge d'applicazione della legge federale sui medicamenti e i dispositivi medici | Legge d'applicazione della legge sugli agenti terapeutici; LAdLATer | 2011-01-01 | 2025-01-01 ([GR 2023-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37148/pdf_file)) |
