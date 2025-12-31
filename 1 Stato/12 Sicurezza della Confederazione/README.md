@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
@@ -27,3 +27,4 @@
 | [128.31](128.31%20Ordinanza%20dell%E2%80%998%20novembre%202023%20sui%20controlli%20di%20sicurezza%20relativi%20alle%20persone%20%28OCSP%29.md) | Ordinanza dell’8 novembre 2023 sui controlli di sicurezza relativi alle persone (OCSP) | OCSP | 2024-01-01 | 2025-11-01 ([RU 2025 601](https://fedlex.data.admin.ch/eli/oc/2025/601)) |
 | [128.41](128.41%20Ordinanza%20dell%E2%80%998%20novembre%202023%20sulla%20procedura%20di%20sicurezza%20relativa%20alle%20aziende%20%28OPSAz%29.md) | Ordinanza dell’8 novembre 2023 sulla procedura di sicurezza relativa alle aziende (OPSAz) | OPSAz | 2024-01-01 | 2024-01-01 ([RU 2023 737](https://fedlex.data.admin.ch/eli/oc/2023/737)) |
 | [128.51](128.51%20Ordinanza%20sulla%20cibersicurezza%20%28OCS%29.md) | Ordinanza del 7 marzo 2025 sulla cibersicurezza (OCS) | OCS | 2025-04-01 | 2025-04-01 ([RU 2025 169](https://fedlex.data.admin.ch/eli/oc/2025/169)) |
+| [129](129%20Legge%20federale%20sul%20trattamento%20dei%20dati%20dei%20passeggeri%20aerei%20per%20la%20lotta%20ai%20reati%20terroristici%20e%20ad%E2%80%A6.md) | Legge federale del 21 marzo 2025 sul trattamento dei dati dei passeggeri aerei per la lotta ai reati terroristici e ad altri reati gravi (Legge sui dati dei passeggeri aerei, LDPA) | LDPA | 2026-01-01 | 2026-01-01 ([RU 2025 739](https://fedlex.data.admin.ch/eli/oc/2025/739)) |
