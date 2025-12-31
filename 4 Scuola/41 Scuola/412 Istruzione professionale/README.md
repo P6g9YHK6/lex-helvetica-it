@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 259](https://img.shields.io/badge/Atti-259-A3261F)
+![Atti: 260](https://img.shields.io/badge/Atti-260-A3261F)
 
 ## Atti
 
@@ -91,6 +91,7 @@
 | [412.101.220.88](412.101.220.88%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Polimeccanica%20AFC-Polimeccanico%20AFC.md) | Ordinanza della SEFRI del 29 agosto 2025 sulla formazione professionale di base Polimeccanica AFC / Polimeccanico AFC |  | 2026-01-01 | 2026-01-01 ([RU 2025 572](https://fedlex.data.admin.ch/eli/oc/2025/572)) |
 | [412.101.220.89](412.101.220.89%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Meccanica%20di%20produzione%20AFC-Meccanico%E2%80%A6.md) | Ordinanza della SEFRI del 29 agosto 2025 sulla formazione professionale di base Meccanica di produzione AFC / Meccanico di produzione AFC |  | 2026-01-01 | 2026-01-01 ([RU 2025 573](https://fedlex.data.admin.ch/eli/oc/2025/573)) |
 | [412.101.220.90](412.101.220.90%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Elettronica%20AFC-Elettronico%20AFC.md) | Ordinanza della SEFRI del 29 agosto 2025 sulla formazione professionale di base Elettronica AFC / Elettronico AFC |  | 2026-01-01 | 2026-01-01 ([RU 2025 574](https://fedlex.data.admin.ch/eli/oc/2025/574)) |
+| [412.101.220.91](412.101.220.91%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Operatrice%20in%20automazione%20AFC-Operatore%E2%80%A6.md) | Ordinanza della SEFRI del 29 agosto 2025 sulla formazione professionale di base Operatrice in automazione AFC / Operatore in automazione AFC |  | 2026-01-01 | 2026-01-01 ([RU 2025 575](https://fedlex.data.admin.ch/eli/oc/2025/575)) |
 | [412.101.220.92](412.101.220.92%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Montatrice%20in%20automazione%20AFC-Montatore%E2%80%A6.md) | Ordinanza della SEFRI del 29 agosto 2025 sulla formazione professionale di base Montatrice in automazione AFC / Montatore in automazione AFC |  | 2026-01-01 | 2026-01-01 ([RU 2025 576](https://fedlex.data.admin.ch/eli/oc/2025/576)) |
 | [412.101.220.93](412.101.220.93%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Fabbro%20maniscalco%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI dell' 11 novembre 2008 sulla formazione professionale di base Fabbro maniscalco con attestato federale di capacità (AFC) |  | 2009-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.220.94](412.101.220.94%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Libraia-Libraio%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 14 novembre 2008 sulla formazione professionale di base Libraia/Libraio con attestato federale di capacità (AFC) |  | 2009-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
