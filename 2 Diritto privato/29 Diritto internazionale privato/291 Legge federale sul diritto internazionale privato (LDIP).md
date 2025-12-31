@@ -3,8 +3,8 @@ sr: "291"
 title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20250101/it"
-version_date: "2025-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20260101/it"
+version_date: "2026-01-01"
 type: "Legge federale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (LDIP)
 
-del 18 dicembre 1987 (Stato 1° gennaio 2025)
+del 18 dicembre 1987 (Stato 1° gennaio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -126,7 +126,7 @@ Per l’azione di chiamata in causa è competente il tribunale svizzero del proc
 
 ##### Art. 8*c*[^art_8c-1] <a id="art-8c"></a>
 
-Se pretese di diritto civile possono essere fatte valere in via adesiva in un procedimento penale, il tribunale svizzero investito del procedimento penale è competente anche per l’azione civile, sempreché per tale azione sussista un foro in Svizzera in virtù della presente legge.<br>
+Se pretese di diritto civile possono essere fatte valere in via adesiva in un procedimento penale, il tribunale svizzero investito del procedimento penale è competente anche per l’azione civile, sempreché per tale azione sussista un foro in Svizzera in virtù della presente legge.
 
 [^art_8c-1]: Introdotto dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 ([RU **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1435](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
@@ -155,19 +155,27 @@ Sono competenti a prendere provvedimenti cautelari:
 
 [^art_10-1]: Nuovo testo giusta l’all. 1 cifra II n. 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
-#### XIII. Assistenza giudiziaria
-
-##### 1. Mediazione per l’assistenza giudiziaria[^1_mediazione_per_l_assistenza_giudiziari-1]
-
-[^1_mediazione_per_l_assistenza_giudiziari-1]: Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 ([RU **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1435](https://fedlex.data.admin.ch/eli/fga/2009/402)).
+##### 1. Principio
 
 ###### Art. 11[^art_11-1] <a id="art-11"></a>
 
-L’assistenza giudiziaria da e verso la Svizzera avviene per il tramite dell’Ufficio federale di giustizia.
+XIII. Assistenza giudiziaria
 
-[^art_11-1]: Nuovo testo giusta l’all. 1 cifra II n. 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+<sup>1</sup> Le attività sovrane esercitate in Svizzera nell’ambito di un procedimento civile estero, segnatamente la notificazione di atti giudiziali ed extragiudiziali e l’assunzione di prove, sono svolte mediante assistenza giudiziaria. Si applicano i capitoli I e II della Convenzione dell’Aia del 1° marzo 1954[^art_11-2] relativa alla procedura civile.
 
-##### 2. Diritto applicabile
+<sup>2</sup> La parte processuale che soggiorna in Svizzera può tuttavia essere invitata direttamente a trasmettere suoi atti scritti o mezzi di prova, sempreché tale invito avvenga senza comminatoria di pena e sia notificato mediante assistenza giudiziaria.
+
+<sup>3</sup> Le persone che soggiornano in Svizzera possono inoltre partecipare a un’udienza all’estero mediante conferenza telefonica o videoconferenza o mediante un altro strumento elettronico di trasmissione audiovisiva oppure essere interrogate secondo le stesse modalità da una persona autorizzata da un’autorità estera. Il capitolo II della Convenzione dell’Aia del 18 marzo 1970[^art_11-3] sull’assunzione all’estero delle prove in materia civile o commerciale si applica per analogia.
+
+<sup>4</sup> Salvo che il diritto federale disponga altrimenti, l’assistenza giudiziaria da e verso la Svizzera avviene per il tramite dell’Ufficio federale di giustizia.
+
+[^art_11-1]: Nuovo testo giusta l’all. del DF del 20 dic. 2024 concernente l’impiego dei mezzi di comunicazione elettronici nei procedimenti civili internazionali, in vigore dal 1° gen. 2026 ([RU **2025** 684](https://fedlex.data.admin.ch/eli/oc/2025/684); [FF **2024** 792](https://fedlex.data.admin.ch/eli/fga/2024/792)).
+[^art_11-2]: [RS **0.274.12**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1199)
+[^art_11-3]: [RS **0.274.132**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1201)
+
+##### 2. Esecuzione[^2_esecuzione-1]
+
+[^2_esecuzione-1]: Nuovo testo giusta l’all. del DF del 20 dic. 2024 concernente l’impiego dei mezzi di comunicazione elettronici nei procedimenti civili internazionali, in vigore dal 1° gen. 2026 ([RU **2025** 684](https://fedlex.data.admin.ch/eli/oc/2025/684); [FF **2024** 792](https://fedlex.data.admin.ch/eli/fga/2024/792)).
 
 ###### Art. 11*a*[^art_11a-1] <a id="art-11a"></a>
 
@@ -177,10 +185,10 @@ L’assistenza giudiziaria da e verso la Svizzera avviene per il tramite dell’
 
 <sup>3</sup> I tribunali e le autorità svizzeri possono stilare documenti secondo le forme del diritto straniero o ricevere la dichiarazione giurata di un richiedente qualora una forma prevista dal diritto svizzero non sia riconosciuta all’estero e quivi non si possa pertanto attuare una pretesa degna di protezione.
 
-<sup>4</sup> Alle rogatorie di notifica o di assunzioni di prove in Svizzera e dalla Svizzera è applicabile la Convenzione dell’Aia del 1° marzo 1954[^art_11a-2] relativa alla procedura civile.
+<sup>4</sup> …[^art_11a-2]
 
 [^art_11a-1]: Introdotto dall’all. 1 cifra II n. 18 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
-[^art_11a-2]: [RS **0.274.12**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1199)
+[^art_11a-2]: Abrogato dall’all. del DF del 20 dic. 2024 concernente l’impiego dei mezzi di comunicazione elettronici nei procedimenti civili internazionali, con effetto dal 1° gen. 2026 ([RU **2025** 684](https://fedlex.data.admin.ch/eli/oc/2025/684); [FF **2024** 792](https://fedlex.data.admin.ch/eli/fga/2024/792)).
 
 ##### 3. Anticipazione delle spese e cauzione per le spese ripetibili
 
@@ -2074,7 +2082,7 @@ Se gli affari di una società costituita giusta il diritto straniero sono gestit
 
 ##### Art. 163*d*[^art_163d-1] <a id="art-163d"></a>
 
-<sup>1</sup> Le disposizioni della presente legge relative alla fusione si applicano per analogia alla scissione e al trasferimento di patrimonio a cui partecipano una società svizzera e una società straniera. L’articolo 163*b* capoverso 3 non si applica al trasferimento di patrimonio.<br>
+<sup>1</sup> Le disposizioni della presente legge relative alla fusione si applicano per analogia alla scissione e al trasferimento di patrimonio a cui partecipano una società svizzera e una società straniera. L’articolo 163*b* capoverso 3 non si applica al trasferimento di patrimonio.
 
 <sup>2</sup> Per il rimanente, la scissione e il trasferimento di patrimonio sono regolati dal diritto applicabile alla società che opera la scissione o che trasferisce il suo patrimonio a un altro soggetto giuridico.
 
@@ -2208,7 +2216,7 @@ Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il t
 
 <sup>1</sup> L’azione revocatoria è regolata dagli articoli 285 a 292 LEF[^art_171-1]. Può essere proposta anche dall’amministrazione straniera del fallimento o da un creditore del fallito legittimato a tal fine.
 
-<sup>2</sup> Per il computo dei termini di cui agli articoli 285–288*a* e 292 LEF è determinante il momento dell’apertura del fallimento all’estero.[^art_171-2]<br>
+<sup>2</sup> Per il computo dei termini di cui agli articoli 285–288*a* e 292 LEF è determinante il momento dell’apertura del fallimento all’estero.[^art_171-2]
 
 [^art_171-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 [^art_171-2]: Introdotto dalla cifra I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 ([RU **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3531](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
