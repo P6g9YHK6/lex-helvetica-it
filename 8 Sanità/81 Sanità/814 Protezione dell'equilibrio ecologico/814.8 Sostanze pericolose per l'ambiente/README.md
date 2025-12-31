@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [814.81](814.81%20Ordinanza%20concernente%20la%20riduzione%20dei%20rischi%20nell%27utilizzazione%20di%20determinate%20sostanze%2C%20preparati%E2%80%A6.md) | Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim) | ORRPChim | 2005-08-01 | 2026-01-01 ([RU 2022 788](https://fedlex.data.admin.ch/eli/oc/2022/788)) |
 | [814.812.31](814.812.31%20Ordinanza%20del%20DFI%20concernente%20l%E2%80%99autorizzazione%20speciale%20per%20la%20disinfezione%20dell%E2%80%99acqua%20nelle%E2%80%A6%20%28OADAP%29.md) | Ordinanza del DFI del 28 novembre 2025 concernente l’autorizzazione speciale per la disinfezione dell’acqua nelle piscine collettive (OADAP) | OADAP | 2026-01-01 | 2026-01-01 ([RU 2025 793](https://fedlex.data.admin.ch/eli/oc/2025/793)) |
-| [814.812.32](814.812.32%20Ordinanza%20del%20DFI%20concernente%20l%27autorizzazione%20speciale%20per%20la%20lotta%20antiparassitaria%E2%80%A6%20%28OALPar%29%20%282005%29.md) | Ordinanza del DFI del 28 giugno 2005 concernente l'autorizzazione speciale per la lotta antiparassitaria in generale (OALPar) | OALPar | 2005-08-01 | - |
 | [814.812.32](814.812.32%20Ordinanza%20del%20DFI%20concernente%20l%E2%80%99autorizzazione%20speciale%20per%20la%20lotta%20antiparassitaria%E2%80%A6%20%28OALPar%29.md) | Ordinanza del DFI del 28 novembre 2025 concernente l’autorizzazione speciale per la lotta antiparassitaria in generale (OALPar) | OALPar | 2026-01-01 | 2026-01-01 ([RU 2025 794](https://fedlex.data.admin.ch/eli/oc/2025/794)) |
 | [814.812.33](814.812.33%20Ordinanza%20del%20DFI%20concernente%20l%E2%80%99autorizzazione%20speciale%20per%20la%20lotta%20antiparassitaria%20con%E2%80%A6%20%28OLAFum%29.md) | Ordinanza del DFI del 28 novembre 2025 concernente l’autorizzazione speciale per la lotta antiparassitaria con fumiganti (OLAFum) | OLAFum | 2026-01-01 | 2026-01-01 ([RU 2025 795](https://fedlex.data.admin.ch/eli/oc/2025/795)) |
 | [814.812.34](814.812.34%20Ordinanza%20del%20DATEC%20concernente%20l%E2%80%99autorizzazione%20speciale%20per%20l%E2%80%99impiego%20di%20prodotti%E2%80%A6%20%28OAS-A%29.md) | Ordinanza del DATEC del 24 novembre 2022 concernente l’autorizzazione speciale per l’impiego di prodotti fitosanitari nell’agricoltura (OAS-A) | OAS-A | 2026-01-01 | 2026-01-01 ([RU 2022 864](https://fedlex.data.admin.ch/eli/oc/2022/864)) |
