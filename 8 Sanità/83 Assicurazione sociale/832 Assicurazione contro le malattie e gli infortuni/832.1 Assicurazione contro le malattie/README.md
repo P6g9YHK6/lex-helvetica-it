@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 22](https://img.shields.io/badge/Atti-22-A3261F)
+![Atti: 23](https://img.shields.io/badge/Atti-23-A3261F)
 
 ## Atti
 
@@ -14,6 +14,7 @@
 | [832.102.15](832.102.15%20Ordinanza%20del%20DFI%20concernente%20le%20riserve%20nell%27assicurazione%20sociale%20malattie%20%28ORAMal-DFI%29.md) | Ordinanza del DFI del 18 ottobre 2011 concernente le riserve nell'assicurazione sociale malattie (ORAMal-DFI) | ORAMal-DFI | 2012-01-01 | 2025-01-01 ([RU 2024 593](https://fedlex.data.admin.ch/eli/oc/2024/593)) |
 | [832.102.2](832.102.2%20Ordinanza%20del%20DFI%20sullo%20scambio%20di%20dati%20relativi%20al%20mancato%20pagamento%20dei%20premi%20e%20delle%E2%80%A6.md) | Ordinanza del DFI del 7 marzo 2025 sullo scambio di dati relativi al mancato pagamento dei premi e delle partecipazioni ai costi nonché relativi alla riduzione dei premi |  | 2025-07-01 | 2025-07-01 ([RU 2025 172](https://fedlex.data.admin.ch/eli/oc/2025/172)) |
 | [832.102.4](832.102.4%20Ordinanza%20sulla%20garanzia%20della%20qualit%C3%A0%20dei%20programmi%20di%20diagnosi%20precoce%20del%20cancro%20del%20seno%E2%80%A6.md) | Ordinanza del 23 giugno 1999 sulla garanzia della qualità dei programmi di diagnosi precoce del cancro del seno mediante mammografia |  | 1999-07-01 | 1999-07-01 ([RU 1999 2168](https://fedlex.data.admin.ch/eli/oc/1999/341)) |
+| [832.102.5](832.102.5%20Ordinanza%20sulla%20definizione%20delle%20strutture%20tariffali%20nell%E2%80%99assicurazione%20malattie.md) | Ordinanza del 30 aprile 2025 sulla definizione delle strutture tariffali nell’assicurazione malattie |  | 2026-01-01 | 2026-01-01 ([RU 2025 315](https://fedlex.data.admin.ch/eli/oc/2025/315)) |
 | [832.104](832.104%20Ordinanza%20sul%20calcolo%20dei%20costi%20e%20la%20registrazione%20delle%20prestazioni%20da%20parte%20degli%20ospedali%E2%80%A6%20%28OCPre%29.md) | Ordinanza sul calcolo dei costi e la registrazione delle prestazioni da parte degli ospedali e delle case di cura nell’assicurazione malattie (OCPre) | OCPre | 2003-01-01 | 2025-06-01 ([RU 2025 318](https://fedlex.data.admin.ch/eli/oc/2025/318)) |
 | [832.105](832.105%20Ordinanza%20sulla%20tessera%20d%27assicurato%20per%20l%27assicurazione%20obbligatoria%20delle%20cure%E2%80%A6%20%28OTeA%29.md) | Ordinanza del 14 febbraio 2007 sulla tessera d'assicurato per l'assicurazione obbligatoria delle cure medico-sanitarie (OTeA) | OTeA | 2007-03-01 | 2023-01-01 ([RU 2022 658](https://fedlex.data.admin.ch/eli/oc/2022/658)) |
 | [832.105.1](832.105.1%20Ordinanza%20del%20DFI%20concernente%20i%20requisiti%20tecnici%20e%20grafici%20della%20tessera%20d%27assicurato%E2%80%A6%20%28OTeA-DFI%29.md) | Ordinanza del DFI del 20 marzo 2008 concernente i requisiti tecnici e grafici della tessera d'assicurato per l'assicurazione obbligatoria delle cure medico-sanitarie (OTeA-DFI) | OTeA-DFI | 2008-04-01 | 2022-01-01 ([RU 2021 800](https://fedlex.data.admin.ch/eli/oc/2021/800)) |
