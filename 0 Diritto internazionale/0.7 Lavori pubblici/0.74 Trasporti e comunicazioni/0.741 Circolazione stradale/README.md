@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 103](https://img.shields.io/badge/Atti-103-A3261F)
+![Atti: 104](https://img.shields.io/badge/Atti-104-A3261F)
 
 ## Atti
 
@@ -111,3 +111,4 @@
 | [0.741.621](0.741.621%20Accordo%20relativo%20al%20trasporto%20internazionale%20su%20strada%20delle%20merci%20pericolose%20%28ADR%29.md) | Accordo del 30 settembre 1957 relativo al trasporto internazionale su strada delle merci pericolose (ADR) | ADR | 1972-07-20 | 2025-03-20 ([RU 2025 200](https://fedlex.data.admin.ch/eli/oc/2025/200)) |
 | [0.741.751.4](0.741.751.4%20Scambio%20di%20note-19%20febbraio%201996%20con%20il%20Liechtenstein%20concernente%20la%20riscossione%20di%20una%E2%80%A6%20%28con%20Lettera%29.md) | Scambio di note del 22 dicembre 1995/19 febbraio 1996 tra la Svizzera e il Liechtenstein concernente la riscossione di una tassa sul traffico pesante e di una tassa per l'utilizzazione delle strade nazionali (con Lettera) |  | 1996-02-19 | 2019-10-01 ([RU 2020 143](https://fedlex.data.admin.ch/eli/oc/2020/24)) |
 | [0.741.826.8](0.741.826.8%20Accordo%20di%20cooperazione%20tra%20la%20Confederazione%20svizzera%2C%20da%20una%20parte%2C%20e%20l%27Unione%20europea%E2%80%A6%20%282013%29.md) | Accordo di cooperazione del 18 dicembre 2013 tra la Confederazione svizzera, da una parte, e l'Unione europea e i suoi Stati membri, dall'altra, sui programmi europei di navigazione satellitare (con allegati) |  | 2014-01-01 | 2025-12-01 ([RU 2025 757](https://fedlex.data.admin.ch/eli/oc/2025/757)) |
+| [0.741.826.81](0.741.826.81%20Accordo%20con%20l%E2%80%99Unione%20europea%20sulle%20modalit%C3%A0%20e%20le%20condizioni%20di%20partecipazione%E2%80%A6%20%282026%29.md) | Accordo del 2 marzo 2026 tra la Confederazione Svizzera e l’Unione europea sulle modalità e le condizioni di partecipazione della Confederazione Svizzera all’Agenzia dell’Unione europea per il programma spaziale |  | 2026-01-01 | 2026-01-01 ([RU 2026 123](https://fedlex.data.admin.ch/eli/oc/2026/123)) |
