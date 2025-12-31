@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 17](https://img.shields.io/badge/Atti-17-A3261F)
 
 ## Atti
 
@@ -24,3 +24,4 @@
 | [0.653.255.4](0.653.255.4%20Scambio%20di%20lettere%20con%20Maurizio%20sull%27applicabilit%C3%A0%20della%20Convenzione%20sull%27assistenza%E2%80%A6%20%282017%29.md) | Scambio di lettere del 1°/28 dicembre 2017 tra la Svizzera e Maurizio sull'applicabilità della Convenzione sull'assistenza amministrativa a periodi fiscali antecedenti |  | 2018-01-01 | 2018-01-01 ([RU 2018 251](https://fedlex.data.admin.ch/eli/oc/2018/39)) |
 | [0.653.259.8](0.653.259.8%20Scambio%20di%20lettere%20con%20la%20Norvegia%20concernente%20l%27applicazione%20anticipata%20della%20Convenzione%E2%80%A6%20%282016%29.md) | Scambio di lettere del 26 ottobre/13 dicembre 2016 tra la Svizzera e la Norvegia concernente l'applicazione anticipata della Convenzione sull'assistenza amministrativa |  | 2017-01-01 | 2017-01-01 ([RU 2016 5291](https://fedlex.data.admin.ch/eli/oc/2016/835)) |
 | [0.653.261.4](0.653.261.4%20Scambio%20di%20lettere%20con%20la%20Nuova%20Zelanda%20sull%27applicabilit%C3%A0%20della%20Convenzione%20sull%27assistenza%E2%80%A6%20%282017%29.md) | Scambio di lettere del 13/15 dicembre 2017 tra la Svizzera e la Nuova Zelanda sull'applicabilità della Convenzione sull'assistenza amministrativa a periodi fiscali antecedenti |  | 2018-01-01 | 2018-01-01 ([RU 2018 255](https://fedlex.data.admin.ch/eli/oc/2018/40)) |
+| [0.653.3](0.653.3%20Accordo%20multilaterale%20tra%20Autorit%C3%A0%20competenti%20concernente%20lo%20scambio%20di%20Dichiarazioni%E2%80%A6%20%282025%29.md) | Accordo multilaterale del 28 agosto 2025 tra Autorità competenti concernente lo scambio di Dichiarazioni di informazioni Global Anti-Base Erosion |  | 2026-01-01 | 2026-01-01 ([RU 2025 872](https://fedlex.data.admin.ch/eli/oc/2025/872)) |
