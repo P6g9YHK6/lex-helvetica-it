@@ -3,8 +3,8 @@ sr: "331"
 title: "Ordinanza del 19 ottobre 2022 sul casellario giudiziale informatizzato VOSTRA (Ordinanza sul casellario giudiziale, OCaGi)"
 short: "OCaGi"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/698"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/698/20250101/it"
-version_date: "2025-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/698/20260101/it"
+version_date: "2026-01-01"
 type: "Ordinanza del Consiglio federale"
 adopted: "2022-10-19"
 in_force_since: "2023-01-23"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Ordinanza sul casellario giudiziale, OCaGi)
 
-del 19 ottobre 2022 (Stato 1° gennaio 2025)
+del 19 ottobre 2022 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -23,7 +23,7 @@ vista la legge del 17 giugno 2016[^preamble-1] sul casellario giudiziale (LCaGi)
 
 ordina:
 
-[^preamble-1]: [RS **330**](https://fedlex.data.admin.ch/eli/cc/2022/600)
+[^preamble-1]: [RS **330**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6257)
 
 ## Capitolo 1: Oggetto e definizioni
 
@@ -63,9 +63,9 @@ Se, nell’ambito dell’iscrizione di sentenze in VOSTRA, un’autorità consta
 - a. pene sospese condizionalmente che sono state revocate senza che sia stata pronunciata una pena unica conformemente all’articolo 46 capoverso 1 del Codice penale (CP)[^art_4-1], all’articolo 31 capoverso 2 della legge federale del 20 giugno 2003[^art_4-2] sul diritto penale minorile (DPMin) o all’articolo 40 capoverso 1 del Codice penale militare del 13 giugno 1927[^art_4-3] (CPM): all’autorità competente per l’esecuzione della sentenza revocata;
 - b. liberazioni condizionali dall’esecuzione di pene o misure che sono state revocate senza che sia stata pronunciata una pena unica conformemente agli articoli 62*a* capoverso 2, 89 capoverso 6 CP o all’articolo 31 capoverso 2 DPMin: all’autorità competente per l’esecuzione della pena residua divenuta esecutiva per effetto della revoca.
 
-[^art_4-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_4-2]: [RS **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
-[^art_4-3]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_4-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_4-2]: [RS **311.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6207)
+[^art_4-3]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
 
 ## Capitolo 3: Diritti di accedere in linea ai dati
 
@@ -164,9 +164,9 @@ Il diritto di modificare o eliminare i dati identificativi della persona è disc
 
 <sup>3</sup> Il Servizio del casellario giudiziale provvede affinché i requisiti per la sicurezza dei dati siano rispettati.
 
-[^art_11-1]: [RS **235.11**](https://fedlex.data.admin.ch/eli/cc/2022/568). Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali ([RS **170.512**](https://fedlex.data.admin.ch/eli/cc/2004/745)), con effetto dal 1° set. 2023.
-[^art_11-2]: Nuovo testo giusta l’all. 2 n. II 15 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 ([RU **2023** 735](https://fedlex.data.admin.ch/eli/oc/2023/735)).
-[^art_11-3]: [RS **128.1**](https://fedlex.data.admin.ch/eli/cc/2023/735)
+[^art_11-1]: [RS **235.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5994). Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali ([RS **170.512**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4975)), con effetto dal 1° set. 2023.
+[^art_11-2]: Nuovo testo giusta l’all. 2 cifra II n. 15 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 ([RU **2023** 735](https://fedlex.data.admin.ch/eli/oc/2023/735)).
+[^art_11-3]: [RS **128.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/40166)
 
 ### Art. 12 Requisiti tecnici (art. 14 LCaGi) <a id="art-12"></a>
 
@@ -180,8 +180,8 @@ Il diritto di modificare o eliminare i dati identificativi della persona è disc
 
 <sup>2</sup> La verbalizzazione secondo l’articolo 25 LCaGi si aggiunge a quella secondo l’articolo 4 OPDa[^art_13-2].
 
-[^art_13-1]: [RS **235.11**](https://fedlex.data.admin.ch/eli/cc/2022/568). Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali ([RS **170.512**](https://fedlex.data.admin.ch/eli/cc/2004/745)), con effetto dal 1° set. 2023.
-[^art_13-2]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali ([RS **170.512**](https://fedlex.data.admin.ch/eli/cc/2004/745)), con effetto dal 1° set. 2023.
+[^art_13-1]: [RS **235.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5994). Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali ([RS **170.512**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4975)), con effetto dal 1° set. 2023.
+[^art_13-2]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali ([RS **170.512**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4975)), con effetto dal 1° set. 2023.
 
 ### Art. 14 Comunicazione di dati anonimizzati (art. 15 LCaGi) <a id="art-14"></a>
 
@@ -191,7 +191,7 @@ Il diritto di modificare o eliminare i dati identificativi della persona è disc
 
 <sup>3</sup> Il Servizio del casellario giudiziale precisa contrattualmente nei confronti del destinatario le condizioni del trattamento dei dati anonimizzati, nella misura in cui ciò è necessario per garantire un uso sicuro e non personalizzato dei dati di VOSTRA.
 
-[^art_14-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491).Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali ([RS **170.512**](https://fedlex.data.admin.ch/eli/cc/2004/745)), con effetto dal 1° set. 2023.
+[^art_14-1]: [RS **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993).Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali ([RS **170.512**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4975)), con effetto dal 1° set. 2023.
 
 ## Capitolo 5: Contenuto di VOSTRA
 
@@ -207,7 +207,7 @@ L’allegato 1 disciplina i dati e i relativi campi di dati riguardanti i dati i
 
 <sup>2</sup> Se una contravvenzione viene sanzionata da una condanna con rinuncia alla pena poiché la colpa e le conseguenze del fatto sono di lieve entità, non vengono iscritti in VOSTRA né il reato né le conseguenze giuridiche, anche se la contravvenzione è oggetto di una sentenza originaria concernente altri reati che devono essere iscritti.
 
-[^art_16-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_16-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 #### Art. 17 Condizioni per l’iscrizione di sentenze originarie che riguardano reati commessi in parte prima e in parte dopo il compimento dei 18 anni d’età (art. 18 e 19 LCaGi) <a id="art-17"></a>
 
@@ -240,8 +240,8 @@ Nel caso di sentenze che prevedono una pena complementare, una pena parzialmente
 
 <sup>5</sup> Per le sentenze originarie straniere iscritte in VOSTRA prima dell’entrata in vigore della LCaGi non è indicata alcuna categoria di riferimento.
 
-[^art_19-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_19-2]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_19-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_19-2]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
 
 #### Art. 20 Iscrizione delle sanzioni (art. 20 cpv. 1 lett. f LCaGi) <a id="art-20"></a>
 
@@ -261,9 +261,9 @@ Nel caso di sentenze che prevedono una pena complementare, una pena parzialmente
 
 <sup>4</sup> Se una sentenza originaria soddisfa le condizioni per l’iscrizione, è soggetta all’obbligo di iscrizione anche la condanna con rinuncia alla pena o senza pena complementare; sono fatte salve le sentenze di colpevolezza secondo l’articolo 16.
 
-[^art_20-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_20-2]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
-[^art_20-3]: [RS **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
+[^art_20-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_20-2]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
+[^art_20-3]: [RS **311.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6207)
 
 #### Art. 21 Struttura dettagliata dei dati per le sentenze originarie (art. 20 cpv. 5 LCaGi) <a id="art-21"></a>
 
@@ -323,9 +323,9 @@ L’allegato 2 disciplina i dati e i relativi campi di dati delle sentenze origi
   - 10. la revoca di una norma di condotta (art. 46 cpv. 4 CP in combinato disposto con l’art. 95 cpv. 4 lett. c CP, art. 95 cpv. 4 lett. c CP, art. 54 CPM),
   - 11. la modifica di una norma di condotta (art. 46 cpv. 4 CP in combinato disposto con l’art. 95 cpv. 4 lett. c CP, art. 95 cpv. 4 lett. c CP, art. 54 CPM);
 - f.
-- g. la revoca di una misura terapeutica, un internamento o una misura protettiva soggetta all’obbligo d’iscrizione secondo il DPMin (art. 56 cpv. 6 CP, art. 61 cpv. 4 terzo per. CP, art. 62*a* cpv. 1 lett. b CP, art. 62*a* cpv. 1 lett. c CP, art. 62*c* cpv. 1 lett. a‒c CP, art. 63*a* cpv. 2 lett. a‒c CP, art. 63*a* cpv. 3 CP, art. 64 cpv. 3 CP, art. 64*c* cpv. 6 CP, art. 47 cpv. 1 CPM, art. 19 cpv. 1 secondo per. DPMin, art. 19 cpv. 2 DPMin);
-- h. la modifica di una misura terapeutica, un internamento o una misura protettiva soggetta all’obbligo d’iscrizione secondo il DPMin (art. 62*a* cpv. 1 lett. b CP, art. 62*c* cpv. 3 CP, art. 62*c* cpv. 4 CP, art. 62*c* cpv. 6 CP, art. 63*b* cpv. 5 CP, art. 64*c* cpv. 3 CP, art. 65 cpv. 1 primo per. CP, art. 47 cpv. 1 CPM, art. 18 cpv. 1 primo per. DPMin);
-- i. la pronuncia a posteriori di una misura terapeutica o un internamento (art. 65 cpv. 1 primo e secondo per. CP, art. 65 cpv. 2 CP, art. 47 cpv. 1 CPM);
+- g.[^art_22-4] la revoca di una misura terapeutica, un internamento o una misura protettiva soggetta all’obbligo d’iscrizione secondo il DPMin (art. 56 cpv. 6 CP, art. 61 cpv. 4 terzo per. CP, art. 62*a* cpv. 1 lett. b CP, art. 62*a* cpv. 1 lett. c CP, art. 62*c* cpv. 1 lett. a‒c CP, art. 63*a* cpv. 2 lett. a‒c CP, art. 63*a* cpv. 3 CP, art. 64 cpv. 3 CP, art. 64*c* cpv. 6 CP, art. 47 cpv. 1 CPM, art. 19 cpv. 1 secondo per. DPMin, art. 19 cpv. 2 DPMin, art. 19*c* cpv. 3 DPMin);
+- h.[^art_22-5] la modifica di una misura terapeutica, un internamento o una misura protettiva soggetta all’obbligo d’iscrizione secondo il DPMin (art. 62*a* cpv. 1 lett. b CP, art. 62*c* cpv. 3 CP, art. 62*c* cpv. 4 CP, art. 62*c* cpv. 6 CP, art. 63*b* cpv. 5 CP, art. 64*c* cpv. 3 CP, art. 65 cpv. 1 primo per. CP, art. 47 cpv. 1 CPM, art. 15 cpv. 5 DPMin, art. 18 cpv. 1 primo per. DPMin, art. 19*c* cpv. 1 e 3 DPMin);
+- i.[^art_22-6] la pronuncia a posteriori di una misura terapeutica o un internamento (art. 65 cpv. 1 primo e secondo per. CP, art. 65 cpv. 2 CP, art. 47 cpv. 1 CPM, art. 19*c* cpv. 1 DPMin, art. 27*a* cpv. 1 DPMin);
   le seguenti disposizioni di accompagnamento durante un trattamento ambulatoriale in corso:
   - 1. la disposizione dell’assistenza riabilitativa (art. 63*a* cpv. 4 CP in combinato disposto con l’art. 95 cpv. 4 lett. b CP),
   - 2. la revoca dell’assistenza riabilitativa (art. 63*a* cpv. 4 CP in combinato disposto con l’art. 95 cpv. 4 lett. b CP),
@@ -343,9 +343,9 @@ L’allegato 2 disciplina i dati e i relativi campi di dati delle sentenze origi
   - 1. la revoca dell’interdizione o del divieto (art. 67*c* cpv. 4–6 CP, art. 50*c* cpv. 4–6 CPM, art. 19 cpv. 1 secondo per. DPMin, art. 19 cpv. 2 DPMin),
   - 2. l’attenuazione del contenuto dell’interdizione o del divieto (art. 67*c* cpv. 4 e 5 CP, art. 50*c* cpv. 4 e 5 CPM, art. 18 cpv. 1 primo per. DPMin),
   - 3. l’attenuazione della durata dell’interdizione o del divieto (art. 67*c* cpv. 4 e 5 CP, art. 50*c* cpv. 4 e 5 CPM, art. 18 cpv. 1 primo per. DPMin),
-  - 4. l’estensione del contenuto dell’interdizione o del divieto (art. 67*d* cpv. 1 CP, art. 50*d* cpv. 1 CPM, art. 18 cpv. 1 primo per. DPMin),
-  - 5. la proroga dell’interdizione o del divieto (art. 67 cpv. 2<sup>bis</sup> e art. 67*b* cpv. 5 CP, art. 50 cpv. 2<sup>bis</sup> e art. 50*b* cpv. 5 CPM, art. 18 cpv. 1 primo per. DPMin),
-  - 6. la pronuncia di una nuova interdizione o di un nuovo divieto (art. 67*d* cpv. 1 e 2 CP, art. 50*d* cpv. 1 e 2 CPM, art. 18 cpv. 1 primo per. DPMin, art. 19 cpv. 4 DPMin),
+  - 4.[^art_22-7] l’estensione del contenuto dell’interdizione o del divieto (art. 67*d* cpv. 1 CP, art. 50*d* cpv. 1 CPM, art. 18 cpv. 1 primo per. DPMin, art. 19*b* cpv. 3 DPMin),
+  - 5.[^art_22-8] la proroga dell’interdizione o del divieto (art. 67 cpv. 2<sup>bis</sup> e art. 67*b* cpv. 5 CP, art. 50 cpv. 2<sup>bis</sup> e art. 50*b* cpv. 5 CPM, art. 18 cpv. 1 primo per. DPMin, art. 19*b* cpv. 2 DPMin),
+  - 6.[^art_22-9] la pronuncia di una nuova interdizione o di un nuovo divieto (art. 67*d* cpv. 1 e 2 CP, art. 50*d* cpv. 1 e 2 CPM, art. 18 cpv. 1 primo per. DPMin, art. 19*b* cpv. 1 e 3 DPMin),
   - 7. la revoca della sospensione condizionale o della sospensione condizionale parziale dell’esecuzione della sanzione o di una liberazione condizionale (art. 67*c* cpv. 8 CP in combinato disposto con l’art. 95 cpv. 5 CP, art. 50*c* cpv. 8 CPM in combinato disposto con l’art. 95 cpv. 5 CP),
   - 8. la proroga del periodo di prova della sospensione condizionale o della sospensione condizionale parziale dell’esecuzione della sanzione o di una liberazione condizionale (art. 67*c* cpv. 8 CP in combinato disposto con l’art. 95 cpv. 4 lett. a CP, art. 50*c* cpv. 8 CPM in combinato disposto con l’art. 95 cpv. 4 lett. a CP),
   - 9. la disposizione dell’assistenza riabilitativa (art. 67*c* cpv. 7 e 7<sup>bis</sup> CP, art. 50*c* cpv. 7 e 7<sup>bis</sup> CPM),
@@ -355,12 +355,13 @@ L’allegato 2 disciplina i dati e i relativi campi di dati delle sentenze origi
   - 13. la modifica di una norma di condotta (art. 67*c* cpv. 8 CP in combinato disposto con l’art. 95 cpv. 4 lett. c CP, art. 50*c* cpv. 8 CPM in combinato disposto con l’art. 95 cpv. 4 lett. c CP);
 - l.
 - m. la grazia (art. 383 CP, art. 232*a* CPM) e l’amnistia (art. 384 CP, art. 232*e* CPM);
-- n. la dichiarazione di esecutività in Svizzera della sentenza originaria (art. 106 della legge federale del 20 marzo 1981[^art_22-4] sull’assistenza internazionale in materia penale);
+- n. la dichiarazione di esecutività in Svizzera della sentenza originaria (art. 106 della legge federale del 20 marzo 1981[^art_22-10] sull’assistenza internazionale in materia penale);
   le seguenti decisioni relative all’espulsione:
   - 1. la sospensione dell’esecuzione dell’espulsione (art. 66*d* CP),
   - 2. la revoca della sospensione dell’esecuzione dell’espulsione (art. 66*d* CP);
 - o.
-- p. la pronuncia a posteriori di una pena secondo l’articolo 100<sup>ter</sup> numero 4 CP nella versione del 18 marzo 1971[^art_22-5].
+- p. la pronuncia a posteriori di una pena secondo l’articolo 100<sup>ter</sup> numero 4 CP nella versione del 18 marzo 1971[^art_22-11];
+- q.[^art_22-12] la revoca della riserva dell’internamento (art. 25*a* cpv. 4 DPMin).
 
 <sup>2</sup> L’allegato 3 disciplina i dati e i relativi campi di dati riguardanti le decisioni successive soggette all’obbligo d’iscrizione e visibili in un profilo di consultazione.
 
@@ -368,11 +369,18 @@ L’allegato 2 disciplina i dati e i relativi campi di dati delle sentenze origi
 
 <sup>4</sup> Per le decisioni successive è iscritta anche la determinazione di una data fittizia di fine dell’esecuzione secondo l’articolo 44, nella misura in cui la fine effettiva dell’esecuzione non può essere comprovata da una decisione successiva reale.
 
-[^art_22-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_22-2]: [RS **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
-[^art_22-3]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
-[^art_22-4]: [RS **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
-[^art_22-5]: [RU **1971** 777](https://fedlex.data.admin.ch/eli/oc/1971/777_777_777)
+[^art_22-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_22-2]: [RS **311.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6207)
+[^art_22-3]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
+[^art_22-4]: Nuovo testo giusta la cifra I dell’O del 12 nov. 2025, in vigore dal 1° gen. 2026 ([RU **2025** 775](https://fedlex.data.admin.ch/eli/oc/2025/775)).
+[^art_22-5]: Nuovo testo giusta la cifra I dell’O del 12 nov. 2025, in vigore dal 1° gen. 2026 ([RU **2025** 775](https://fedlex.data.admin.ch/eli/oc/2025/775)).
+[^art_22-6]: Nuovo testo giusta la cifra I dell’O del 12 nov. 2025, in vigore dal 1° gen. 2026 ([RU **2025** 775](https://fedlex.data.admin.ch/eli/oc/2025/775)).
+[^art_22-7]: Nuovo testo giusta la cifra I dell’O del 12 nov. 2025, in vigore dal 1° gen. 2026 ([RU **2025** 775](https://fedlex.data.admin.ch/eli/oc/2025/775)).
+[^art_22-8]: Nuovo testo giusta la cifra I dell’O del 12 nov. 2025, in vigore dal 1° gen. 2026 ([RU **2025** 775](https://fedlex.data.admin.ch/eli/oc/2025/775)).
+[^art_22-9]: Nuovo testo giusta la cifra I dell’O del 12 nov. 2025, in vigore dal 1° gen. 2026 ([RU **2025** 775](https://fedlex.data.admin.ch/eli/oc/2025/775)).
+[^art_22-10]: [RS **351.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6277)
+[^art_22-11]: [RU **1971** 777](https://fedlex.data.admin.ch/eli/oc/1971/777_777_777)
+[^art_22-12]: Introdotta dalla cifra I dell’O del 12 nov. 2025, in vigore dal 1° gen. 2026 ([RU **2025** 775](https://fedlex.data.admin.ch/eli/oc/2025/775)).
 
 #### Art. 23 Salvataggio delle copie elettroniche delle sentenze originarie e delle decisioni successive (art. 22 cpv. 1 LCaGi) <a id="art-23"></a>
 
@@ -427,8 +435,8 @@ I dati di sistema e i relativi campi di dati che risultano visibili in un profil
 
 <sup>4</sup> Gli avvisi di sistema elaborati sono inviati dalle autorità che gestiscono VOSTRA ai destinatari nel loro ambito di competenza.
 
-[^art_25-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_25-2]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_25-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_25-2]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
 
 #### Art. 26 Dati da iscrivere per i procedimenti penali pendenti (art. 24 cpv. 3 LCaGi) <a id="art-26"></a>
 
@@ -494,8 +502,8 @@ Le seguenti sentenze originarie e decisioni successive e i seguenti dati d’ese
 | - h. i dati di esecuzione secondo l’articolo 20 capoverso 3 lettera a LCaGi necessari per il calcolo della durata di un’espulsione svizzera: | entro dieci giorni lavorativi dopo che l’autorità competente ha preso conoscenza del motivo della partenza; |
 | - i. l’approvazione della richiesta per il computo del termine per l’eliminazione della sentenza originaria secondo l’articolo 30 capoverso 2 lettera n seconda frase LCaGi: | immediatamente. |
 
-[^art_33ter-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_33ter-2]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_33ter-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_33ter-2]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
 
 #### Art. 34 Termini per l’iscrizione di procedimenti penali pendenti <a id="art-34ter"></a>
 
@@ -662,7 +670,7 @@ Gli allegati 1‒4 disciplinano quali dati di sistema generati automaticamente d
 
 Il richiedente può chiedere che, invece di un estratto per privati o un estratto specifico per privati stampato, gli sia inviato un estratto corredato di una firma elettronica regolamentata o di un sigillo elettronico regolamentato secondo la legge del 18 marzo 2016[^art_48-1] sulla firma elettronica.
 
-[^art_48-1]: [RS **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
+[^art_48-1]: [RS **943.03**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11301)
 
 #### Art. 49 Convalida degli estratti per privati e degli estratti specifici per privati che non contengono sentenze originarie <a id="art-49"></a>
 
@@ -693,10 +701,10 @@ Il richiedente può chiedere che, invece di un estratto per privati o un estratt
 
 <sup>3</sup> Gli scopi menzionati ai capoversi 1 e 2 si applicano anche al trattamento delle comunicazioni secondo l’articolo 62 capoverso 2 LCaGi.
 
-[^art_50-1]: [RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
-[^art_50-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_50-3]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
-[^art_50-4]: [RS **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
+[^art_50-1]: [RS **142.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4851)
+[^art_50-2]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_50-3]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
+[^art_50-4]: [RS **142.31**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4878)
 
 #### Art. 51 Verifica della disponibilità di estratti di un casellario giudiziale estero (art. 49 cpv. 2 LCaGi) <a id="art-51"></a>
 
@@ -756,8 +764,8 @@ Il richiedente può chiedere che, invece di un estratto per privati o un estratt
 
 <sup>6</sup> Per il resto è applicabile l’ordinanza generale dell’8 settembre 2004[^art_54-2] sugli emolumenti.
 
-[^art_54-1]: [RS **172.041.0**](https://fedlex.data.admin.ch/eli/cc/1969/760_780_777)
-[^art_54-2]: [RS **172.041.1**](https://fedlex.data.admin.ch/eli/cc/2004/677)
+[^art_54-1]: [RS **172.041.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5066)
+[^art_54-2]: [RS **172.041.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5068)
 
 ### Sezione 4: Comunicazione automatica dei dati di VOSTRA alle autorità
 
@@ -791,8 +799,8 @@ Il richiedente può chiedere che, invece di un estratto per privati o un estratt
 - a. per le sentenze originarie di autorità penali civili: alle autorità competenti in materia di circolazione stradale del Cantone in cui ha sede l’autorità giudicante;
 - b. per le sentenze originarie di autorità penali militari: alle autorità competenti in materia di circolazione stradale del Cantone in cui ha sede il SERCO della giustizia militare.
 
-[^art_56-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_56-2]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_56-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_56-2]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
 
 #### Art. 57 Comunicazione riguardante decisioni di confisca (art. 61 LCaGi) <a id="art-57"></a>
 
@@ -844,7 +852,7 @@ VOSTRA comunica quotidianamente alla SEM, tramite un’interfaccia elettronica c
   - 2. in formato PDF, i dati che figurano nella vista PDF dell’estratto 1 per autorità secondo l’allegato 1, ad eccezione delle note ad uso interno (allegato 1 n. 2), ma includendo il numero AVS (allegato 1 n. 1.1.1).
 - c.
 
-[^art_60-1]: [RS **514.54**](https://fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535)
+[^art_60-1]: [RS **514.54**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7530)
 
 #### Art. 61 Comunicazione allo Stato di origine (art. 64 LCaGi) <a id="art-61"></a>
 
@@ -896,7 +904,7 @@ VOSTRA comunica quotidianamente alla SEM, tramite un’interfaccia elettronica c
 - b.
 
 [^art_61a-1]: Introdotto dall’all. dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 ([RU **2023** 634](https://fedlex.data.admin.ch/eli/oc/2023/634)).
-[^art_61a-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_61a-2]: [RS **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 
 ## Capitolo 7: Comunicazione di decesso a VOSTRA (art. 66 LCaGi)
 
@@ -1084,6 +1092,14 @@ La presente ordinanza entra in vigore il 23 gennaio 2023.
 
 (art. 21, 24 lett. b, 45 cpv. 1 e 47)
 
+## Allegato 3
+
+[^annex-319-1]
+
+[^annex-319-1]: Aggiornato dalla cifra II dell’O del 12 nov. 2025, in vigore dal 1° gen. 2026 ([RU **2025** 775](https://fedlex.data.admin.ch/eli/oc/2025/775)).
+
+(art. 22, 24 lett. c, 45 cpv. 1 e 47)
+
 ### Dati e relativi campi di dati riguardanti le sentenze originarie soggette all’obbligo d’iscrizione e visibili in un profilo di consultazione (senza dati identificativi della persona)
 
 **A1**= i dati figurano nell’estratto 1 per autorità
@@ -1215,14 +1231,10 @@ La presente ordinanza entra in vigore il 23 gennaio 2023.
 | - 5.5 Probabile data alla quale la sentenza cessa di figurare su P | X | — | P |
 | - 5.6 Probabile data alla quale la sentenza cessa di figurare su SP | X | — | SP |
 
-[^dati_e_relativi_campi_di_dati_riguardant-1]: [RS **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
+[^dati_e_relativi_campi_di_dati_riguardant-1]: [RS **311.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6207)
 [^dati_e_relativi_campi_di_dati_riguardant-2]: [RU **1951** 1](https://fedlex.data.admin.ch/eli/oc/1951/1_1_1)
 [^dati_e_relativi_campi_di_dati_riguardant-3]: [RU **1971** 777](https://fedlex.data.admin.ch/eli/oc/1971/777_777_777)
-[^dati_e_relativi_campi_di_dati_riguardant-4]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
-
-## Allegato 3
-
-(art. 22, 24 lett. c, 45 cpv. 1 e 47)
+[^dati_e_relativi_campi_di_dati_riguardant-4]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
 
 ### Dati e relativi campi di dati riguardanti le decisioni successive soggette all’obbligo d’iscrizione e visibili in un profilo di consultazione (senza dati identificativi della persona)
 
@@ -1286,8 +1298,9 @@ La presente ordinanza entra in vigore il 23 gennaio 2023.
 | - 8.1 Se applicabile, indicazione che la DS non è stata pronunciata in seguito all’insuccesso del periodo di prova | — | A1–A4 | Tutti |
 | - 9. **Per DS «Nuovo divieto»:****<br>** <br>   (si riferisce a un’interdizione di esercitare un’attività o un divieto di avere contatti e di accedere ad aree determinate) |  |  |  |
 | - 9.1 Designazione del nuovo divieto disposto | — | A1–A4 | Tutti |
-| - 9.2 Tutti i campi secondo l’allegato 2 n. 3.4.4 | (Cfr. allegato 2<br>N. 3.4.4) | (Cfr. allegato 2<br>N. 3.4.4) | (Cfr. allegato 2<br>N. 3.4.4) |
-| - 10. **Per DS «Revoca dell’accompagnatore»:****<br>** <br>   (non vi sono campi aggiuntivi) |  |  |  |
+| - 9.2 Tutti i campi secondo l’allegato 2 n. 3.4.4 | (cfr. allegato 2 <br>n. 3.4.4) | (cfr. allegato 2 <br>n. 3.4.4) | (cfr. allegato 2 <br>n. 3.4.4) |
+| - 9<sup>bis</sup>. **Per DS «Revoca della riserva dell’internamento»:**<br>(non vi sono campi aggiuntivi) |  |  |  |
+| - 10. **Per DS «Revoca dell’assegnazione di un accompagnatore»:**<br> <br>   (non vi sono campi aggiuntivi) |  |  |  |
 | - 11. **Per DS «Revoca dell’assistenza riabilitativa»:** |  |  |  |
 | - 11.1 Se applicabile, indicazione che la DS non è stata pronunciata in seguito all’insuccesso del periodo di prova | — | A1–A4 | Tutti |
 | - 12. **Per DS «Revoca della misura»:**<br> <br>   (non adatta a un’interdizione di esercitare un’attività o a un divieto di avere contatti e di accedere ad aree determinate) |  |  |  |
@@ -1401,7 +1414,7 @@ La presente ordinanza entra in vigore il 23 gennaio 2023.
 | - 36.2 Durata dell’estensione:<br> <br>   durata (con indicazione di anni, mesi, settimane, giorni),<br> <br>   con nota durata indeterminata oppure a vita | — | A1–A4 | Tutti |
 | - 36.3 Data del passaggio in giudicato della DS<br> <br>   (data a partire dalla quale la proroga ha effetto nella misura in cui l’interdizione/il divieto è già scaduto prima del passaggio in giudicato) | — | A1–A4 | Tutti |
 
-[^dati_e_relativi_campi_di_dati_riguardant-5]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^dati_e_relativi_campi_di_dati_riguardant-5]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 [^dati_e_relativi_campi_di_dati_riguardant-6]: [RU **1971** 777](https://fedlex.data.admin.ch/eli/oc/1971/777_777_777)
 
 ## Allegato 4
@@ -1778,7 +1791,7 @@ I
 
 L’ordinanza del 29 settembre 2006[^abrogazione_e_modifica_di_altri_atti_nor-1] sul casellario giudiziale è abrogata.
 
-[^abrogazione_e_modifica_di_altri_atti_nor-1]: [[RU **2006** 4503](https://fedlex.data.admin.ch/eli/oc/2006/694); [**2008** 51](https://fedlex.data.admin.ch/eli/oc/2008/23), [6305](https://fedlex.data.admin.ch/eli/oc/2008/858)all. n. 13; [**2009** 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)all. 4 n. II 13; [**2010** 5971](https://fedlex.data.admin.ch/eli/oc/2010/858)n. I 2; [**2011** 1031](https://fedlex.data.admin.ch/eli/oc/2011/155)all. 3 n. 3, [3637](https://fedlex.data.admin.ch/eli/oc/2011/505)all. n. II 2; [**2012** 6071](https://fedlex.data.admin.ch/eli/oc/2012/715)II; [**2014** 4461](https://fedlex.data.admin.ch/eli/oc/2014/744); [**2017** 563](https://fedlex.data.admin.ch/eli/oc/2017/100)n. I 10, [4151](https://fedlex.data.admin.ch/eli/oc/2017/495)all. 4 n. II 4; [**2018** 4779](https://fedlex.data.admin.ch/eli/oc/2018/766); [**2020** 2929](https://fedlex.data.admin.ch/eli/oc/2020/546)art. 55; [**2021** 132](https://fedlex.data.admin.ch/eli/oc/2021/132)all. n 15]
+[^abrogazione_e_modifica_di_altri_atti_nor-1]: [[RU **2006** 4503](https://fedlex.data.admin.ch/eli/oc/2006/694); [**2008** 51](https://fedlex.data.admin.ch/eli/oc/2008/23), [6305](https://fedlex.data.admin.ch/eli/oc/2008/858)all. n. 13; [**2009** 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)all. 4 cifra II n. 13; [**2010** 5971](https://fedlex.data.admin.ch/eli/oc/2010/858)cifra I n. 2; [**2011** 1031](https://fedlex.data.admin.ch/eli/oc/2011/155)all. 3 n. 3, [3637](https://fedlex.data.admin.ch/eli/oc/2011/505)all. cifra II n. 2; [**2012** 6071](https://fedlex.data.admin.ch/eli/oc/2012/715)II; [**2014** 4461](https://fedlex.data.admin.ch/eli/oc/2014/744); [**2017** 563](https://fedlex.data.admin.ch/eli/oc/2017/100)cifra I n. 10, [4151](https://fedlex.data.admin.ch/eli/oc/2017/495)all. 4 cuifra II n. 4; **2018** 4779; **2020** 2929 art. 55; **2021** 132 all. n 15]
 
 II
 
