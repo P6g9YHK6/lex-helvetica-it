@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -11,7 +11,5 @@
 | [856.100](856.100%20Legge%20sugli%20assegni%20di%20famiglia.md) | Legge sugli assegni di famiglia |  | 2006-01-01 | 2021-04-01 |
 | [856.110](856.110%20Regolamento%20sugli%20assegni%20di%20famiglia%20%28Reg.%20Laf%29.md) | Regolamento sugli assegni di famiglia | Reg. Laf | 2006-01-01 | 2021-01-01 |
 | [856.130](856.130%20Decreto%20esecutivo%20sugli%20assegni%20di%20famiglia.md) | Decreto esecutivo sugli assegni di famiglia |  | 2019-01-01 | 2025-01-01 |
-| [856.310](856.310%20Decreto%20esecutivo%20concernente%20la%20determinazione%20dell%E2%80%99aliquota%20contributiva%20a%20carico%20dei%20datori%E2%80%A6.md) | Decreto esecutivo concernente la determinazione dell’aliquota contributiva a carico dei datori di lavoro, dei lavoratori indipendenti e dei salariati il cui datore di lavoro non sottostà all’obbligo contributivo affiliati alla Cassa cantonale di compensazione per gli assegni familiari per l’anno 2026 |  | 2009-01-01 | 2025-01-01 |
-| [856.330](856.330%20Decreto%20esecutivo%20concernente%20la%20determinazione%20dell%E2%80%99aliquota%20contributiva%20a%20carico%20dei%20salariati%E2%80%A6.md) | Decreto esecutivo concernente la determinazione dell’aliquota contributiva a carico dei salariati il cui datore di lavoro non sottostà all’obbligo contributivo affiliati alla Cassa cantonale per gli assegni familiari per l’anno 2025 |  | 2006-01-01 | 2025-01-01 |
-| [856.340](856.340%20Decreto%20esecutivo%20concernente%20la%20determinazione%20dell%E2%80%99aliquota%20contributiva%20a%20carico%20dei%20datori%E2%80%A6.md) | Decreto esecutivo concernente la determinazione dell’aliquota contributiva a carico dei datori di lavoro affiliati alla Cassa cantonale per gli assegni familiari per l’anno 2025 |  | 2006-01-01 | 2025-01-01 |
+| [856.310](856.310%20Decreto%20esecutivo%20concernente%20la%20determinazione%20dell%E2%80%99aliquota%20contributiva%20a%20carico%20dei%20datori%E2%80%A6.md) | Decreto esecutivo concernente la determinazione dell’aliquota contributiva a carico dei datori di lavoro, dei lavoratori indipendenti e dei salariati il cui datore di lavoro non sottostà all’obbligo contributivo affiliati alla Cassa cantonale di compensazione per gli assegni familiari per l’anno 2026 |  | 2009-01-01 | 2026-01-01 |
 | [856.455](856.455%20Decreto%20del%20Dipartimento%20della%20sanit%C3%A0%20e%20della%20socialit%C3%A0%20riguardante%20l%E2%80%99ammontare%20della%20spesa%E2%80%A6.md) | Decreto del Dipartimento della sanità e della socialità riguardante l’ammontare della spesa di collocamento rimborsata ai sensi degli art. 55 segg. della legge sugli assegni di famiglia per la cura del figlio durante l’esercizio di un’attività lucrativa |  | 2006-01-01 | 2011-12-23 |
