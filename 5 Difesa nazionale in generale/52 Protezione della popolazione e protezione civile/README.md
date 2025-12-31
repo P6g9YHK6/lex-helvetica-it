@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [520.1](520.1%20Legge%20federale%20sulla%20protezione%20della%20popolazione%20e%20sulla%20protezione%20civile%20%28LPPC%29.md) | Legge federale del 20 dicembre 2019 sulla protezione della popolazione e sulla protezione civile (LPPC) | LPPC | 2021-01-01 | 2025-01-01 ([RU 2024 786](https://fedlex.data.admin.ch/eli/oc/2024/786)) |
-| [520.11](520.11%20Ordinanza%20sulla%20protezione%20civile%20%28OPCi%29.md) | Ordinanza sulla protezione civile (OPCi) | OPCi | 2021-01-01 | 2024-01-01 ([RU 2023 647](https://fedlex.data.admin.ch/eli/oc/2023/647)) |
+| [520.11](520.11%20Ordinanza%20sulla%20protezione%20civile%20%28OPCi%29.md) | Ordinanza sulla protezione civile (OPCi) | OPCi | 2021-01-01 | 2026-01-01 ([RU 2025 657](https://fedlex.data.admin.ch/eli/oc/2025/657)) |
 | [520.12](520.12%20Ordinanza%20sulla%20protezione%20della%20popolazione%20%28OPPop%29.md) | Ordinanza dell' 11 novembre 2020 sulla protezione della popolazione (OPPop) | OPPop | 2021-01-01 | 2025-01-01 ([RU 2024 775](https://fedlex.data.admin.ch/eli/oc/2024/775)) |
 | [520.13](520.13%20Ordinanza%20sul%20coordinamento%20del%20servizio%20meteorologico.md) | Ordinanza del 21 agosto 2013 sul coordinamento del servizio meteorologico |  | 2013-10-01 | 2013-10-01 ([RU 2013 3167](https://fedlex.data.admin.ch/eli/oc/2013/603)) |
 | [520.151](520.151%20Ordinanza%20sul%20coordinamento%20nell%E2%80%99ambito%20del%20servizio%20sanitario%20%28OCSS%29.md) | Ordinanza del 21 marzo 2025 sul coordinamento nell’ambito del servizio sanitario (OCSS) | OCSS | 2025-05-01 | 2025-05-01 ([RU 2025 201](https://fedlex.data.admin.ch/eli/oc/2025/201)) |
