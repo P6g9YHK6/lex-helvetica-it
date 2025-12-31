@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 259](https://img.shields.io/badge/Atti-259-A3261F)
+![Atti: 258](https://img.shields.io/badge/Atti-258-A3261F)
 
 ## Atti
 
@@ -90,7 +90,6 @@
 | [412.101.220.87](412.101.220.87%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Aiuto%20meccanica%20CFP-Aiuto%20meccanico%20CFP.md) | Ordinanza della SEFRI del 29 agosto 2025 sulla formazione professionale di base Aiuto meccanica CFP / Aiuto meccanico CFP |  | 2026-01-01 | 2026-01-01 ([RU 2025 571](https://fedlex.data.admin.ch/eli/oc/2025/571)) |
 | [412.101.220.88](412.101.220.88%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Polimeccanica%20AFC-Polimeccanico%20AFC.md) | Ordinanza della SEFRI del 29 agosto 2025 sulla formazione professionale di base Polimeccanica AFC / Polimeccanico AFC |  | 2026-01-01 | 2026-01-01 ([RU 2025 572](https://fedlex.data.admin.ch/eli/oc/2025/572)) |
 | [412.101.220.90](412.101.220.90%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Elettronica%20AFC-Elettronico%20AFC.md) | Ordinanza della SEFRI del 29 agosto 2025 sulla formazione professionale di base Elettronica AFC / Elettronico AFC |  | 2026-01-01 | 2026-01-01 ([RU 2025 574](https://fedlex.data.admin.ch/eli/oc/2025/574)) |
-| [412.101.220.91](412.101.220.91%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Operatrice%20in%20automazione-Operatore%E2%80%A6%20%28AFC%29%20%282008%29.md) | Ordinanza della SEFRI del 3 novembre 2008 sulla formazione professionale di base Operatrice in automazione/Operatore in automazione con attestato federale di capacità (AFC) |  | 2009-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.92](412.101.220.92%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Montatrice%20in%20automazione-Montatore%E2%80%A6%20%28AFC%29%20%282008%29.md) | Ordinanza della SEFRI del 3 novembre 2008 sulla formazione professionale di base Montatrice in automazione/Montatore in automazione con attestato federale di capacità (AFC) |  | 2009-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.93](412.101.220.93%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Fabbro%20maniscalco%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI dell' 11 novembre 2008 sulla formazione professionale di base Fabbro maniscalco con attestato federale di capacità (AFC) |  | 2009-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.94](412.101.220.94%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Libraia-Libraio%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 14 novembre 2008 sulla formazione professionale di base Libraia/Libraio con attestato federale di capacità (AFC) |  | 2009-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
