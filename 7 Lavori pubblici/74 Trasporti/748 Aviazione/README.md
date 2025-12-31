@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [748.0](748.0%20Legge%20federale%20sulla%20navigazione%20aerea%20%28LNA%29.md) | Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA) | LNA | 1950-06-15 | 2025-01-01 ([RU 2024 376](https://fedlex.data.admin.ch/eli/oc/2024/376)) |
+| [748.0](748.0%20Legge%20federale%20sulla%20navigazione%20aerea%20%28LNA%29.md) | Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA) | LNA | 1950-06-15 | 2026-01-01 ([RU 2020 1493](https://fedlex.data.admin.ch/eli/oc/2020/295)) |
 | [748.01](748.01%20Ordinanza%20sulla%20navigazione%20aerea%20%28ONA%29.md) | Ordinanza del 14 novembre 1973 sulla navigazione aerea (ONA) | ONA | 1974-01-01 | 2023-01-01 ([RU 2022 622](https://fedlex.data.admin.ch/eli/oc/2022/622)) |
 | [748.02](748.02%20Ordinanza%20sull%E2%80%99aviazione%20militare%20%28OAMil%29.md) | Ordinanza del 22 settembre 2023 sull’aviazione militare (OAMil) | OAMil | 2023-11-01 | 2025-01-01 ([RU 2024 511](https://fedlex.data.admin.ch/eli/oc/2024/511)) |
 | [748.03](748.03%20Ordinanza%20sugli%20aiuti%20finanziari%20all%27istruzione%20aeronautica%20%28OAFA%29.md) | Ordinanza del 31 ottobre 2018 sugli aiuti finanziari all'istruzione aeronautica (OAFA) | OAFA | 2019-01-01 | 2019-01-01 ([RU 2018 4057](https://fedlex.data.admin.ch/eli/oc/2018/656)) |
