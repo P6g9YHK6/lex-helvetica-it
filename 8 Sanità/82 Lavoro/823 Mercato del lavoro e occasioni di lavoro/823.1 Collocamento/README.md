@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -17,6 +17,7 @@
 | [823.111.3](823.111.3%20Ordinanza%20del%20DEFR%20concernente%20l%E2%80%99assoggettamento%20di%20generi%20di%20professioni%20all%E2%80%99obbligo%20di%20annunciare%E2%80%A6%20%282022%29.md) | Ordinanza del DEFR del 30 novembre 2022 concernente l’assoggettamento di generi di professioni all’obbligo di annunciare i posti vacanti nel 2023 |  | 2023-01-01 | 2023-01-01 ([RU 2022 766](https://fedlex.data.admin.ch/eli/oc/2022/766)) |
 | [823.111.3](823.111.3%20Ordinanza%20del%20DEFR%20concernente%20l%E2%80%99assoggettamento%20di%20generi%20di%20professioni%20all%E2%80%99obbligo%20di%20annunciare%E2%80%A6%20%282023%29.md) | Ordinanza del DEFR del 24 novembre 2023 concernente l’assoggettamento di generi di professioni all’obbligo di annunciare i posti vacanti nel 2024 |  | 2024-01-01 | 2024-01-01 ([RU 2023 714](https://fedlex.data.admin.ch/eli/oc/2023/714)) |
 | [823.111.3](823.111.3%20Ordinanza%20del%20DEFR%20concernente%20l%E2%80%99assoggettamento%20di%20generi%20di%20professioni%20all%E2%80%99obbligo%20di%20annunciare%E2%80%A6%20%282024%29.md) | Ordinanza del DEFR del 22 novembre 2024 concernente l’assoggettamento di generi di professioni all’obbligo di annunciare i posti vacanti nel 2025 |  | 2025-01-01 | 2025-01-01 ([RU 2024 696](https://fedlex.data.admin.ch/eli/oc/2024/696)) |
+| [823.111.3](823.111.3%20Ordinanza%20del%20DEFR%20concernente%20l%E2%80%99assoggettamento%20di%20generi%20di%20professioni%20all%E2%80%99obbligo%20di%20annunciare%E2%80%A6%20%282025%29.md) | Ordinanza del DEFR del 27 novembre 2025 concernente l’assoggettamento di generi di professioni all’obbligo di annunciare i posti vacanti nel 2026 |  | 2026-01-01 | 2026-01-01 ([RU 2025 800](https://fedlex.data.admin.ch/eli/oc/2025/800)) |
 | [823.113](823.113%20Ordinanza%20concernente%20gli%20emolumenti%2C%20le%20provvigioni%E2%80%A6%20%28Ordinanza%20sugli%20emolumenti%20LC%2C%20OEm-LC%29.md) | Ordinanza del 16 gennaio 1991 concernente gli emolumenti, le provvigioni e le cauzioni nell'ambito della legge sul collocamento (Ordinanza sugli emolumenti LC, OEm-LC) | OEm-LC | 1991-07-01 | 2014-01-01 ([RU 2013 5325](https://fedlex.data.admin.ch/eli/oc/2013/848)) |
 | [823.12](823.12%20Legge%20federale%20sulla%20partecipazione%20ai%20costi%20dei%20Cantoni%20per%20i%20controlli%20concernenti%20l%27obbligo%E2%80%A6%20%28LPCA%29.md) | Legge federale del 27 settembre 2019 sulla partecipazione ai costi dei Cantoni per i controlli concernenti l'obbligo di annunciare i posti vacanti (LPCA) | LPCA | 2020-01-01 | 2020-01-01 ([RU 2020 811](https://fedlex.data.admin.ch/eli/oc/2020/149)) |
 | [823.121](823.121%20Ordinanza%20sulla%20partecipazione%20ai%20costi%20dei%20Cantoni%20per%20i%20controlli%20concernenti%20l%27obbligo%E2%80%A6%20%28OPCA%29.md) | Ordinanza del 26 febbraio 2020 sulla partecipazione ai costi dei Cantoni per i controlli concernenti l'obbligo di annunciare i posti vacanti (OPCA) | OPCA | 2020-01-01 | 2020-01-01 ([RU 2020 815](https://fedlex.data.admin.ch/eli/oc/2020/150)) |
