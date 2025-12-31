@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 54](https://img.shields.io/badge/Atti-54-A3261F)
+![Atti: 55](https://img.shields.io/badge/Atti-55-A3261F)
 
 ## Atti
 
@@ -39,6 +39,7 @@
 | [672.934.9](672.934.9%20Decreto%20federale%20che%20approva%20un%20nuovo%20Accordo%20aggiuntivo%20alla%20Convenzione%20con%20la%20Francia%20per%20evitare%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un nuovo Accordo aggiuntivo alla Convenzione tra la Svizzera e la Francia per evitare la doppia imposizione |  | 2010-11-04 | 2010-11-04 ([RU 2010 5681](https://fedlex.data.admin.ch/eli/oc/2010/804)) |
 | [672.934.90](672.934.90%20Decreto%20federale%20che%20completa%20la%20Convenzione%20con%20la%20Francia%20per%20evitare%20la%20doppia%20imposizione.md) | Decreto federale del 23 dicembre 2011 che completa la Convenzione tra la Svizzera e la Francia per evitare la doppia imposizione |  | 2016-03-30 | 2016-03-30 ([RU 2016 1193](https://fedlex.data.admin.ch/eli/oc/2016/227)) |
 | [672.934.91](672.934.91%20Decreto%20federale%20che%20approva%20e%20traspone%20nel%20diritto%20svizzero%20un%20Accordo%20aggiuntivo%20alla%20Convenzione%E2%80%A6.md) | Decreto federale del 14 giugno 2024 che approva e traspone nel diritto svizzero un Accordo aggiuntivo alla Convenzione tra la Svizzera e la Francia per evitare le doppie imposizioni |  | 2026-01-01 | 2026-01-01 ([RU 2025 504](https://fedlex.data.admin.ch/eli/oc/2025/504)) |
+| [672.934.911](672.934.911%20Ordinanza%20concernente%20le%20compensazioni%20per%20il%20telelavoro%20secondo%20la%20Convenzione%20con%20la%20Francia%E2%80%A6.md) | Ordinanza del 13 agosto 2025 concernente le compensazioni per il telelavoro secondo la Convenzione tra la Svizzera e la Francia per evitare le doppie imposizioni |  | 2026-01-01 | 2026-01-01 ([RU 2025 524](https://fedlex.data.admin.ch/eli/oc/2025/524)) |
 | [672.936.7](672.936.7%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20il%20Regno%20Unito%20della%20Gran%E2%80%A6.md) | Decreto federale del 18 giugno 2010 che approva un Protocollo che modifica la Convenzione tra la Svizzera e il Regno Unito della Gran Bretagna e dell'Irlanda del Nord per evitare le doppie imposizioni |  | 2010-12-15 | 2010-12-15 ([RU 2011 51](https://fedlex.data.admin.ch/eli/oc/2011/11)) |
 | [672.936.71](672.936.71%20Ordinanza%20concernente%20la%20Convenzione%20svizzero-britannica%20di%20doppia%20imposizione.md) | Ordinanza del 15 ottobre 2008 concernente la Convenzione svizzero-britannica di doppia imposizione |  | 2008-12-22 | 2022-01-01 ([RU 2021 704](https://fedlex.data.admin.ch/eli/oc/2021/704)) |
 | [672.937.2](672.937.2%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20la%20Grecia%20per%20evitare%E2%80%A6.md) | Decreto federale del 17 giugno 2011 che approva un Protocollo che modifica la Convenzione tra la Svizzera e la Grecia per evitare le doppie imposizioni |  | 2011-12-27 | 2011-12-27 ([RU 2012 635](https://fedlex.data.admin.ch/eli/oc/2012/97)) |
