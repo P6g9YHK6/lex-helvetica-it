@@ -9,5 +9,5 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [630.000](630.000%20Legge%20sulla%20protezione%20della%20popolazione%20del%20Cantone%20dei%20Grigioni.md) | Legge sulla protezione della popolazione del Cantone dei Grigioni | Legge sulla protezione della popolazione, LCPP | 2016-01-01 | 2026-01-01 ([GR 2025-067](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37601/pdf_file)) |
-| [630.010](630.010%20Ordinanza%20relativa%20alla%20legge%20sulla%20protezione%20della%20popolazione%20%28OLCPP%29.md) | Ordinanza relativa alla legge sulla protezione della popolazione | OLCPP | 2016-01-01 | 2016-01-01 ([GR 2015-037](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3088/pdf_file)) |
+| [630.010](630.010%20Ordinanza%20relativa%20alla%20legge%20sulla%20protezione%20della%20popolazione%20%28OLCPP%29.md) | Ordinanza relativa alla legge sulla protezione della popolazione | OLCPP | 2016-01-01 | 2026-01-01 ([GR 2025-068](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37604/pdf_file)) |
 | [630.200](630.200%20Legge%20cantonale%20d%27applicazione%20sull%27approvvigionamento%20economico%20del%20Paese.md) | Legge cantonale d'applicazione sull'approvvigionamento economico del Paese |  | 2006-02-01 | 2006-02-01 |
