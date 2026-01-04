@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
+![Atti: 5](https://img.shields.io/badge/Atti-5-A3261F)
 
 ## Atti
 
@@ -12,3 +12,4 @@
 | [196.127.27](196.127.27%20Ordinanza%20di%20blocco%20di%20valori%20patrimoniali%20nel%20contesto%20della%20Siria%20%28O-Siria%29.md) | Ordinanza del 7 marzo 2025 di blocco di valori patrimoniali nel contesto della Siria (O-Siria) |  | 2025-03-07 | 2025-07-31 ([RU 2025 487](https://fedlex.data.admin.ch/eli/oc/2025/487)) |
 | [196.127.58](196.127.58%20Ordinanza%20di%20blocco%20di%20valori%20patrimoniali%20nel%20contesto%20della%20Tunisia%20%28O-Tunisia%29.md) | Ordinanza del 25 maggio 2016 di blocco di valori patrimoniali nel contesto della Tunisia (O-Tunisia) |  | 2016-07-01 | 2020-03-16 ([RU 2020 707](https://fedlex.data.admin.ch/eli/oc/2020/128)) |
 | [196.127.67](196.127.67%20Ordinanza%20di%20blocco%20di%20valori%20patrimoniali%20nel%20contesto%20dell%27Ucraina%20%28O-Ucraina%29.md) | Ordinanza del 25 maggio 2016 di blocco di valori patrimoniali nel contesto dell'Ucraina (O-Ucraina) |  | 2016-07-01 | 2022-11-30 ([RU 2022 709](https://fedlex.data.admin.ch/eli/oc/2022/709)) |
+| [196.127.85](196.127.85%20Ordinanza%20di%20blocco%20di%20valori%20patrimoniali%20in%20relazione%20al%20Venezuela%20%28O-Venezuela%29.md) | Ordinanza del 5 gennaio 2026 di blocco di valori patrimoniali in relazione al Venezuela (O-Venezuela) |  | 2026-01-05 | 2026-01-05 ([RU 2026 1](https://fedlex.data.admin.ch/eli/oc/2026/1)) |
