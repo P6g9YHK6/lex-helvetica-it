@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.444.1](0.444.1%20Convenzione%20concernente%20le%20misure%20da%20adottare%20per%20interdire%20e%20impedire%20l%27illecita%20importazione%E2%80%A6%20%281970%29.md) | Convenzione del 14 novembre 1970 concernente le misure da adottare per interdire e impedire l'illecita importazione, esportazione e trasferimento di proprietà dei beni culturali |  | 2004-01-03 | 2025-09-01 ([RU 2025 546](https://fedlex.data.admin.ch/eli/oc/2025/546)) |
+| [0.444.118.91](0.444.118.91%20Accordo%20con%20il%20Governo%20dello%20Stato%20Plurinazionale%20di%20Bolivia%20sull%E2%80%99importazione%2C%20l%E2%80%99esportazione%E2%80%A6%20%282025%29.md) | Accordo del 30 settembre 2025 tra il Consiglio federale svizzero e il Governo dello Stato Plurinazionale di Bolivia sull’importazione, l’esportazione e il rimpatrio di beni culturali |  | 2026-01-11 | 2026-01-11 ([RU 2026 18](https://fedlex.data.admin.ch/eli/oc/2026/18)) |
 | [0.444.124.91](0.444.124.91%20Accordo%20tra%20il%20Consiglio%20federale%20della%20Confederazione%20Svizzera%20e%20il%20Governo%E2%80%A6%20%28con%20all.%29.md) | Accordo del 16 agosto 2013 tra il Consiglio federale della Confederazione Svizzera e il Governo della Repubblica popolare Cinese sull'importazione e l'esportazione illecite e sul rimpatrio di beni culturali (con all.) |  | 2014-01-08 | 2014-01-08 ([RU 2014 211](https://fedlex.data.admin.ch/eli/oc/2014/34)) |
 | [0.444.125.81](0.444.125.81%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Cipro%20sull%27importazione%20e%20il%20rimpatrio%20di%20beni%E2%80%A6%20%28con%20all.%29.md) | Accordo dell' 11 gennaio 2013 tra il Consiglio federale svizzero e il Governo della Repubblica di Cipro sull'importazione e il rimpatrio di beni culturali (con all.) |  | 2014-02-15 | 2014-02-15 ([RU 2014 519](https://fedlex.data.admin.ch/eli/oc/2014/102)) |
 | [0.444.126.31](0.444.126.31%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Colombia%20sull%27importazione%20e%20il%20rimpatrio%20di%20beni%E2%80%A6%20%28con%20all.%29.md) | Accordo del 1° febbraio 2010 tra il Consiglio federale svizzero e il Governo della Repubblica di Colombia sull'importazione e il rimpatrio di beni culturali (con all.) |  | 2011-08-04 | 2011-08-04 ([RU 2011 3579](https://fedlex.data.admin.ch/eli/oc/2011/496)) |
