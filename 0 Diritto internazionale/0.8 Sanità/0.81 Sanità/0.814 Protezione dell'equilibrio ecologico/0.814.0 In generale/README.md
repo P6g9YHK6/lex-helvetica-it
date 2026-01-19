@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 36](https://img.shields.io/badge/Atti-36-A3261F)
+![Atti: 37](https://img.shields.io/badge/Atti-37-A3261F)
 
 ## Atti
 
@@ -19,6 +19,7 @@
 | [0.814.012.136.3](0.814.012.136.3%20Accordo%20di%20cooperazione%20con%20la%20Repubblica%20del%20Ghana%20in%20vista%20dell%27attuazione%20dell%27Accordo%E2%80%A6%20%282020%29.md) | Accordo di cooperazione del 23 novembre 2020 tra la Confederazione Svizzera e la Repubblica del Ghana in vista dell'attuazione dell'Accordo di Parigi sul clima |  | 2021-01-22 | 2021-01-22 ([RU 2020 6589](https://fedlex.data.admin.ch/eli/oc/2020/1068)) |
 | [0.814.012.153.2](0.814.012.153.2%20Accordo%20relativo%20all%E2%80%99attuazione%20dell%E2%80%99Accordo%20di%20Parigi%20con%20il%20Governo%20della%20Repubblica%E2%80%A6%20%282022%29.md) | Accordo del 16 novembre 2022 relativo all’attuazione dell’Accordo di Parigi tra il Consiglio federale svizzero e il Governo della Repubblica del Malawi |  | 2023-01-15 | 2023-01-15 ([RU 2022 860](https://fedlex.data.admin.ch/eli/oc/2022/860)) |
 | [0.814.012.154.9](0.814.012.154.9%20Accordo%20con%20il%20Regno%20del%20Marocco%20in%20vista%20dell%E2%80%99attuazione%20dell%E2%80%99Accordo%20di%20Parigi%20sul%20clima%20%282022%29.md) | Accordo del 7 novembre 2022 tra la Confederazione Svizzera e il Regno del Marocco in vista dell’attuazione dell’Accordo di Parigi sul clima |  | 2023-01-06 | 2023-01-06 ([RU 2022 850](https://fedlex.data.admin.ch/eli/oc/2022/850)) |
+| [0.814.012.157.2](0.814.012.157.2%20Accordo%20relativo%20all%E2%80%99attuazione%20dell%E2%80%99Accordo%20di%20Parigi%20con%20il%20Governo%20della%20Mongolia%20%282025%29.md) | Accordo del 21 novembre 2025 relativo all’attuazione dell’Accordo di Parigi tra il Consiglio federale svizzero e il Governo della Mongolia |  | 2026-01-20 | 2026-01-20 ([RU 2026 58](https://fedlex.data.admin.ch/eli/oc/2026/58)) |
 | [0.814.012.159.8](0.814.012.159.8%20Accordo%20con%20il%20Regno%20di%20Norvegia%20concernente%20la%20cooperazione%20transfrontaliera%20in%20materia%E2%80%A6%20%282025%29.md) | Accordo del 17 giugno 2025 tra la Confederazione Svizzera e il Regno di Norvegia concernente la cooperazione transfrontaliera in materia di cattura, utilizzo e stoccaggio del carbonio e di rimozione del CO2 |  | 2025-08-16 | 2025-08-16 ([RU 2025 527](https://fedlex.data.admin.ch/eli/oc/2025/527)) |
 | [0.814.012.164.1](0.814.012.164.1%20Accordo%20di%20esecuzione%20relativo%20all%E2%80%99Accordo%20di%20Parigi%20con%20la%20Repubblica%20del%20Per%C3%B9%20%282020%29.md) | Accordo di esecuzione del 20 ottobre 2020 relativo all’Accordo di Parigi tra la Confederazione Svizzera e la Repubblica del Perù |  | 2021-08-01 | 2021-08-01 ([RU 2021 389](https://fedlex.data.admin.ch/eli/oc/2021/389)) |
 | [0.814.012.168.1](0.814.012.168.1%20Accordo%20con%20il%20Governo%20della%20Repubblica%20del%20Senegal%20in%20vista%20dell%E2%80%99attuazione%20dell%E2%80%99Accordo%E2%80%A6%20%282021%29.md) | Accordo del 6 luglio 2021 tra il Consiglio federale svizzero e il Governo della Repubblica del Senegal in vista dell’attuazione dell’Accordo di Parigi adottato nell’ambito della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici |  | 2021-09-04 | 2021-09-04 ([RU 2021 526](https://fedlex.data.admin.ch/eli/oc/2021/526)) |
