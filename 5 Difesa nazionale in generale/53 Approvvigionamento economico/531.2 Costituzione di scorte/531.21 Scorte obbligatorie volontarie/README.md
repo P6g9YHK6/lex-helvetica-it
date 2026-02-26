@@ -15,4 +15,4 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [531.211.31](531.211.31%20Ordinanza%20del%20DEFR%20concernente%20la%20liberazione%20di%20scorte%20obbligatorie%20di%20antiinfettivi.md) | Ordinanza del DEFR del 7 ottobre 2019 concernente la liberazione di scorte obbligatorie di antiinfettivi |  | 2019-11-01 | 2023-03-01 ([RU 2023 81](https://fedlex.data.admin.ch/eli/oc/2023/81)) |
-| [531.211.39](531.211.39%20Ordinanza%20del%20DEFR%20concernente%20la%20liberazione%20di%20scorte%20obbligatorie%20di%20vaccini%20della%20medicina%20umana.md) | Ordinanza del DEFR del 10 luglio 2023 concernente la liberazione di scorte obbligatorie di vaccini della medicina umana |  | 2023-07-15 | 2024-02-26 ([RU 2024 71](https://fedlex.data.admin.ch/eli/oc/2024/71)) |
+| [531.211.39](531.211.39%20Ordinanza%20del%20DEFR%20concernente%20la%20liberazione%20di%20scorte%20obbligatorie%20di%20vaccini%20della%20medicina%20umana.md) | Ordinanza del DEFR del 10 luglio 2023 concernente la liberazione di scorte obbligatorie di vaccini della medicina umana |  | 2023-07-15 | 2026-02-27 ([RU 2024 71](https://fedlex.data.admin.ch/eli/oc/2024/71)) |
