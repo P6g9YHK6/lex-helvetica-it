@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [620.100](620.100%20Legge%20sui%20sussidi%20cantonali.md) | Legge sui sussidi cantonali |  | 2004-11-12 | 2014-03-01 |
+| [620.100](620.100%20Legge%20sui%20sussidi%20cantonali.md) | Legge sui sussidi cantonali |  | 2004-11-12 | 2026-03-15 |
