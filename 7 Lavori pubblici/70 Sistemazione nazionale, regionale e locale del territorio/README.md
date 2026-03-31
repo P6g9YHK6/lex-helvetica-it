@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [700](700%20Legge%20federale%20sulla%20pianificazione%20del%20territorio%20%28Legge%20sulla%20pianificazione%20del%20territorio%2C%20LPT%29.md) | Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT) | LPT | 1980-01-01 | 2026-01-01 ([RU 2024 679](https://fedlex.data.admin.ch/eli/oc/2024/679)) |
+| [700](700%20Legge%20federale%20sulla%20pianificazione%20del%20territorio%20%28Legge%20sulla%20pianificazione%20del%20territorio%2C%20LPT%29.md) | Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT) | LPT | 1980-01-01 | 2026-04-01 ([RU 2026 99](https://fedlex.data.admin.ch/eli/oc/2026/99)) |
 | [700.1](700.1%20Ordinanza%20sulla%20pianificazione%20del%20territorio%20%28OPT%29.md) | Ordinanza del 28 giugno 2000 sulla pianificazione del territorio (OPT) | OPT | 2000-09-01 | 2026-01-01 ([RU 2025 659](https://fedlex.data.admin.ch/eli/oc/2025/659)) |
 | [701](701%20Convenzione%20tra%20Confederazione%2C%20Cantoni%2C%20citt%C3%A0%20e%20Comuni%20sulla%20Conferenza%20tripartita%20%28CT%29.md) | Convenzione del 28 ottobre 2020 tra Confederazione, Cantoni, città e Comuni sulla Conferenza tripartita (CT) |  | 2020-12-30 | 2020-12-30 ([RU 2020 6441](https://fedlex.data.admin.ch/eli/oc/2020/1056)) |
 | [702](702%20Legge%20federale%20sulle%20abitazioni%20secondarie%20%28Legge%20sulle%20abitazioni%20secondarie%2C%20LASec%29.md) | Legge federale del 20 marzo 2015 sulle abitazioni secondarie (Legge sulle abitazioni secondarie, LASec) | LASec | 2016-01-01 | 2024-10-01 ([RU 2024 501](https://fedlex.data.admin.ch/eli/oc/2024/501)) |
