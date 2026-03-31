@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [730.0](730.0%20Legge%20federale%20sull%27energia%20%28LEne%29.md) | Legge federale sull'energia del 30 settembre 2016 (LEne) | LEne | 2018-01-01 | 2026-01-01 ([RU 2022 543](https://fedlex.data.admin.ch/eli/oc/2022/543)) |
+| [730.0](730.0%20Legge%20federale%20sull%27energia%20%28LEne%29.md) | Legge federale sull'energia del 30 settembre 2016 (LEne) | LEne | 2018-01-01 | 2026-04-01 ([RU 2026 99](https://fedlex.data.admin.ch/eli/oc/2026/99)) |
 | [730.01](730.01%20Ordinanza%20sull%27energia%20%28OEn%29.md) | Ordinanza sull'energia del 1° novembre 2017 (OEn) | OEn | 2018-01-01 | 2026-01-01 ([RU 2025 138](https://fedlex.data.admin.ch/eli/oc/2025/138)) |
 | [730.010.1](730.010.1%20Ordinanza%20del%20DATEC%20sulla%20garanzia%20di%20origine%20e%20l%27etichettatura%20dell%27elettricit%C3%A0%20%28OGOE%29.md) | Ordinanza del DATEC del 1° novembre 2017 sulla garanzia di origine e l'etichettatura dell'elettricità (OGOE) | OGOE | 2018-01-01 | 2025-01-01 ([RU 2024 702](https://fedlex.data.admin.ch/eli/oc/2024/702)) |
 | [730.010.2](730.010.2%20Ordinanza%20del%20DATEC%2020%20novembre%202024%20sulla%20garanzia%20di%20origine%20per%20combustibili%20e%20carburanti%20%28OGOCC%29.md) | Ordinanza del DATEC 20 novembre 2024 sulla garanzia di origine per combustibili e carburanti (OGOCC) | OGOCC | 2025-01-01 | 2025-06-01 ([RU 2025 249](https://fedlex.data.admin.ch/eli/oc/2025/249)) |
