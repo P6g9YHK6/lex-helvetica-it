@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 201](https://img.shields.io/badge/Atti-201-A3261F)
+![Atti: 202](https://img.shields.io/badge/Atti-202-A3261F)
 
 ## Atti
 
@@ -32,6 +32,7 @@
 | [0.748.127.191.58](0.748.127.191.58%20Accordo%20con%20il%20Governo%20australiano%20concernente%20il%20traffico%20aereo%20%28con%20all.%29.md) | Accordo del 28 novembre 2008 tra il Consiglio federale svizzero e il Governo australiano concernente il traffico aereo (con all.) |  | 2011-05-10 | 2011-05-10 ([RU 2012 531](https://fedlex.data.admin.ch/eli/oc/2012/83)) |
 | [0.748.127.191.63](0.748.127.191.63%20Accordo%20concernente%20le%20aviolinee%20con%20l%27Austria%20%281949%29.md) | Accordo del 19 dicembre 1949 concernente le aviolinee tra la Svizzera e l'Austria |  | 1949-12-19 | 1949-12-19 ([RU 1950 40](https://fedlex.data.admin.ch/eli/oc/1950/40_40_40)) |
 | [0.748.127.191.64](0.748.127.191.64%20Accordo%20con%20il%20Governo%20della%20Repubblica%20dell%27Azerbaigian%20concernente%20i%20trasporti%20aerei%20regolari%20%282007%29.md) | Accordo del 9 ottobre 2007 tra il Consiglio federale svizzero e il Governo della Repubblica dell'Azerbaigian concernente i trasporti aerei regolari (con allegato) |  | 2010-11-30 | 2010-11-30 ([RU 2011 1223](https://fedlex.data.admin.ch/eli/oc/2011/182)) |
+| [0.748.127.191.65](0.748.127.191.65%20Accordo%20con%20il%20Governo%20del%20Commonwealth%20delle%20Bahamas%20concernente%20il%20traffico%20aereo%20di%20linea%20%282018%29.md) | Accordo del 13 dicembre 2018 tra il Consiglio federale svizzero e il Governo del Commonwealth delle Bahamas concernente il traffico aereo di linea |  | 2026-04-17 | 2026-04-17 ([RU 2026 259](https://fedlex.data.admin.ch/eli/oc/2026/259)) |
 | [0.748.127.191.66](0.748.127.191.66%20Accordo%20con%20lo%20Stato%20del%20Bahrein%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 4 febbraio 1986 tra la Confederazione Svizzera e lo Stato del Bahrein concernente il traffico aereo di linea (con all.) |  | 1993-12-25 | 2011-07-07 ([RU 1987 1626](https://fedlex.data.admin.ch/eli/oc/1987/1626_1626_1626)) |
 | [0.748.127.191.67](0.748.127.191.67%20Accordo%20con%20il%20Governo%20della%20Repubblica%20Popolare%20del%20Bangladesh%20concernente%20il%20traffico%20aereo%E2%80%A6%20%282024%29.md) | Accordo del 4 giugno 2024 tra il Consiglio federale svizzero e il Governo della Repubblica Popolare del Bangladesh concernente il traffico aereo di linea |  | 2024-06-04 | 2024-06-04 ([RU 2025 190](https://fedlex.data.admin.ch/eli/oc/2025/190)) |
 | [0.748.127.191.68](0.748.127.191.68%20Accordo%20con%20il%20Governo%20delle%20Barbados%20concernente%20il%20traffico%20aereo%20di%20linea%20%28con%20all.%29.md) | Accordo del 27 ottobre 2009 tra il Consiglio federale svizzero e il Governo delle Barbados concernente il traffico aereo di linea (con all.) |  | 2011-06-29 | 2011-06-29 ([RU 2011 3761](https://fedlex.data.admin.ch/eli/oc/2011/529)) |
