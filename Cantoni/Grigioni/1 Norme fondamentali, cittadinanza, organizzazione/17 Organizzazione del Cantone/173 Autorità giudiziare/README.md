@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [173.000](173.000%20Legge%20sull%27organizzazione%20giudiziaria%20%28LOG%29.md) | Legge sull'organizzazione giudiziaria | LOG | 2007-01-01 | 2025-01-01 ([GR 2023-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37148/pdf_file)) |
+| [173.000](173.000%20Legge%20sull%27organizzazione%20giudiziaria%20%28LOG%29.md) | Legge sull'organizzazione giudiziaria | LOG | 2007-01-01 | 2026-05-01 ([GR 2026-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37655/pdf_file)) |
 | [173.010](173.010%20Ordinanza%20concernente%20l%27organizzazione%20e%20la%20gestione%20del%20Tribunale%20d%27appello%20%28OOGTA%29.md) | Ordinanza concernente l'organizzazione e la gestione del Tribunale d'appello | OOGTA | 2024-02-15 | 2025-01-01 ([GR 2024-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37331/pdf_file)) |
 | [173.020](173.020%20Regolamento%20interno%20del%20Tribunale%20della%20magistratura.md) | Regolamento interno del Tribunale della magistratura |  | 2025-01-01 | 2025-01-01 ([GR 2024-032](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37334/pdf_file)) |
 | [173.120](173.120%20Regolamento%20interno%20del%20Tribunale%20regionale%20Albula.md) | Regolamento interno del Tribunale regionale Albula |  | 2025-01-01 | 2025-01-01 ([GR 2025-006](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37388/pdf_file)) |
