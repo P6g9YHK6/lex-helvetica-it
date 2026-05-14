@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 3](https://img.shields.io/badge/Atti-3-A3261F)
+![Atti: 4](https://img.shields.io/badge/Atti-4-A3261F)
 
 ## Atti
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [923.100](923.100%20Legge%20cantonale%20sulla%20pesca%20e%20sulla%20protezione%20dei%20pesci%20e%20gamberi%20indigeni%20%28LCSP%29.md) | Legge cantonale sulla pesca e sulla protezione dei pesci e gamberi indigeni | LCSP | 2009-01-01 | 2024-12-01 |
 | [923.110](923.110%20Regolamento%20di%20applicazione%20della%20legge%20cantonale%20sulla%20pesca%20e%20sulla%20protezione%20dei%20pesci%E2%80%A6%20%28RALCSP%29.md) | Regolamento di applicazione della legge cantonale sulla pesca e sulla protezione dei pesci e dei gamberi indigeni | RALCSP | 2006-01-01 | 2026-02-06 |
+| [923.120](923.120%20Decreto%20esecutivo%20concernente%20la%20pesca%20nel%20bacino%20di%20Carassina.md) | Decreto esecutivo concernente la pesca nel bacino di Carassina |  | 2026-05-15 | 2026-05-15 |
 | [923.250](923.250%20Decreto%20esecutivo%20concernente%20le%20zone%20di%20protezione%20pesca%202025-2030.md) | Decreto esecutivo concernente le zone di protezione pesca 2025-2030 |  | 2005-01-01 | 2025-01-01 |
