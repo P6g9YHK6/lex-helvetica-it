@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.343](0.343%20Convenzione%20sul%20trasferimento%20dei%20condannati%20%281983%29.md) | Convenzione del 21 marzo 1983 sul trasferimento dei condannati |  | 1988-05-01 | 2020-05-05 ([RU 1988 759](https://fedlex.data.admin.ch/eli/oc/1988/759_759_759)) |
+| [0.343](0.343%20Convenzione%20sul%20trasferimento%20dei%20condannati%20%281983%29.md) | Convenzione del 21 marzo 1983 sul trasferimento dei condannati |  | 1988-05-01 | 2026-05-20 ([RU 2026 245](https://fedlex.data.admin.ch/eli/oc/2026/245)) |
 | [0.343.1](0.343.1%20Protocollo%20addizionale%20alla%20Convenzione%20sul%20trasferimento%20dei%20condannati%20%281997%29.md) | Protocollo addizionale del 18 dicembre 1997 alla Convenzione sul trasferimento dei condannati |  | 2004-10-01 | 2024-09-24 ([RU 2024 524](https://fedlex.data.admin.ch/eli/oc/2024/524)) |
 | [0.343.11](0.343.11%20Protocollo%20di%20emendamento%20del%20Protocollo%20addizionale%20alla%20Convenzione%20sul%20trasferimento%E2%80%A6%20%282017%29.md) | Protocollo del 22 novembre 2017 di emendamento del Protocollo addizionale alla Convenzione sul trasferimento dei condannati |  | 2020-01-01 | 2025-08-11 ([RU 2025 518](https://fedlex.data.admin.ch/eli/oc/2025/518)) |
 | [0.344.168](0.344.168%20Accordo%20di%20reciprocit%C3%A0%20con%20le%20Barbados%20concernente%20la%20cooperazione%E2%80%A6%20%28sotto%20forma%20di%20uno%20scambio%20di%20note%29.md) | Accordo di reciprocità del 23 febbraio 2004 tra la Svizzera e le Barbados concernente la cooperazione nell'ambito del trasferimento dei condannati (sotto forma di uno scambio di note) |  | 2004-02-23 | 2004-02-23 ([RU 2004 3893](https://fedlex.data.admin.ch/eli/oc/2004/544)) |
