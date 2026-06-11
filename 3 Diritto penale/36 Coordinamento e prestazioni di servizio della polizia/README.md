@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
+![Atti: 21](https://img.shields.io/badge/Atti-21-A3261F)
 
 ## Atti
 
@@ -17,6 +17,7 @@
 | [361.2](361.2%20Ordinanza%20sul%20sistema%20informatizzato%20di%20gestione%20e%20indice%20informatizzato%20delle%20persone%E2%80%A6%20%28Ordinanza%20IPAS%29.md) | Ordinanza del 15 ottobre 2008 sul sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli dell'Ufficio federale di polizia (Ordinanza IPAS) |  | 2008-12-05 | 2024-01-01 ([RU 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
 | [361.3](361.3%20Ordinanza%20sul%20trattamento%20dei%20dati%20segnaletici%20di%20natura%20biometrica.md) | Ordinanza del 6 dicembre 2013 sul trattamento dei dati segnaletici di natura biometrica |  | 2014-09-01 | 2024-01-01 ([RU 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
 | [361.4](361.4%20Ordinanza%20sul%20Registro%20nazionale%20di%20polizia.md) | Ordinanza del 15 ottobre 2008 sul Registro nazionale di polizia |  | 2008-12-05 | 2024-01-01 ([RU 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
+| [361.5](361.5%20Ordinanza%20sull%E2%80%99interoperabilit%C3%A0%20tra%20i%20sistemi%20d%E2%80%99informazione%20Schengen-Dublino%20%28O-IOSD%29.md) | Ordinanza del 6 maggio 2026 sull’interoperabilità tra i sistemi d’informazione Schengen/Dublino (O-IOSD) | O-IOSD | 2026-06-12 | 2026-06-12 ([RU 2026 222](https://fedlex.data.admin.ch/eli/oc/2026/222)) |
 | [362](362%20Decreto%20federale%20che%20approva%20e%20traspone%20nel%20diritto%20svizzero%20gli%20accordi%20bilaterali%20con%20l%27UE%E2%80%A6.md) | Decreto federale del 17 dicembre 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l'UE per l'associazione della Svizzera alla normativa di Schengen e Dublino |  | 2008-03-01 | 2022-09-01 ([RU 2022 462](https://fedlex.data.admin.ch/eli/oc/2022/462)) |
 | [362.0](362.0%20Ordinanza%20sulla%20parte%20nazionale%20del%20Sistema%20d%27informazione%20di%20Schengen%20%28N-SIS%29%E2%80%A6%20%28Ordinanza%20N-SIS%29.md) | Ordinanza dell' 8 marzo 2013 sulla parte nazionale del Sistema d'informazione di Schengen (N-SIS) e sull'ufficio SIRENE (Ordinanza N-SIS) |  | 2013-04-09 | 2024-01-01 ([RU 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
 | [362.1](362.1%20Convenzione%20tra%20la%20Confederazione%20e%20i%20Cantoni%20concernente%20la%20trasposizione%2C%20l%27applicazione%E2%80%A6.md) | Convenzione del 20 marzo 2009 tra la Confederazione e i Cantoni concernente la trasposizione, l'applicazione e lo sviluppo dell'acquis di Schengen e Dublino |  | 2009-04-01 | 2009-04-01 ([RU 2009 1139](https://fedlex.data.admin.ch/eli/oc/2009/185)) |
