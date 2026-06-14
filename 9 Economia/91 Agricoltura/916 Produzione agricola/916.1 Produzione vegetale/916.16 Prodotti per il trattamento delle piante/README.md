@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [916.161](916.161%20Ordinanza%20sui%20prodotti%20fitosanitari%20%28OPF%29.md) | Ordinanza del 20 agosto 2025 sui prodotti fitosanitari (OPF) | OPF | 2025-12-01 | 2025-12-01 ([RU 2025 565](https://fedlex.data.admin.ch/eli/oc/2025/565)) |
+| [916.161](916.161%20Ordinanza%20sui%20prodotti%20fitosanitari%20%28OPF%29.md) | Ordinanza del 20 agosto 2025 sui prodotti fitosanitari (OPF) | OPF | 2025-12-01 | 2026-06-15 ([RU 2026 205](https://fedlex.data.admin.ch/eli/oc/2026/205)) |
