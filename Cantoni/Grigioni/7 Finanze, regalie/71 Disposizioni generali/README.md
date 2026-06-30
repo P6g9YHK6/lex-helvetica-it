@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [710.100](710.100%20Legge%20sulla%20gestione%20finanziaria%20del%20Cantone%20dei%20Grigioni%20%28LGF%29.md) | Legge sulla gestione finanziaria del Cantone dei Grigioni | LGF | 2005-01-01 | 2025-01-01 ([GR 2023-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37148/pdf_file)) |
+| [710.100](710.100%20Legge%20sulla%20gestione%20finanziaria%20del%20Cantone%20dei%20Grigioni%20%28LGF%29.md) | Legge sulla gestione finanziaria del Cantone dei Grigioni | LGF | 2005-01-01 | 2026-07-01 ([GR 2026-017](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37682/pdf_file)) |
 | [710.110](710.110%20Ordinanza%20sulla%20gestione%20finanziaria%20cantonale%20%28OGFC%29.md) | Ordinanza sulla gestione finanziaria cantonale | OGFC | 2005-12-31 | 2025-01-01 ([GR 2023-009](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37136/pdf_file)) |
 | [710.150](710.150%20Regolamento%20sulla%20tesoreria%20del%20Cantone%20dei%20Grigioni.md) | Regolamento sulla tesoreria del Cantone dei Grigioni |  | 2013-04-01 | 2020-09-01 ([GR 2020-038](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36677/pdf_file)) |
 | [710.200](710.200%20Ordinanza%20sulla%20gestione%20finanziaria%20per%20i%20comuni.md) | Ordinanza sulla gestione finanziaria per i comuni |  | 2012-12-01 | 2024-01-01 ([GR 2023-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37205/pdf_file)) |
