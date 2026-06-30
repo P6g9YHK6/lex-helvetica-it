@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 54](https://img.shields.io/badge/Atti-54-A3261F)
+![Atti: 53](https://img.shields.io/badge/Atti-53-A3261F)
 
 ## Atti
 
@@ -15,7 +15,6 @@
 | [672.201.3](672.201.3%20Ordinanza%202%20concernente%20il%20computo%20globale%20d%27imposta.md) | Ordinanza 2 del 12 febbraio 1973 concernente il computo globale d'imposta |  | 1973-03-01 | 1982-01-01 ([RU 1981 1999](https://fedlex.data.admin.ch/eli/oc/1981/1999_1999_1999)) |
 | [672.203](672.203%20Ordinanza%20concernente%20lo%20sgravio%20fiscale%20dei%20dividendi%20svizzeri%20da%20partecipazioni%20determinanti%E2%80%A6.md) | Ordinanza del 22 dicembre 2004 concernente lo sgravio fiscale dei dividendi svizzeri da partecipazioni determinanti di società straniere |  | 2005-01-01 | 2023-01-01 ([RU 2022 307](https://fedlex.data.admin.ch/eli/oc/2022/307)) |
 | [672.3](672.3%20Legge%20federale%20sul%20riconoscimento%20di%20convenzioni%20private%20per%20evitare%20le%20doppie%20imposizioni%E2%80%A6.md) | Legge federale del 17 giugno 2011 sul riconoscimento di convenzioni private per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio |  | 2011-11-15 | 2011-11-15 ([RU 2011 4797](https://fedlex.data.admin.ch/eli/oc/2011/685)) |
-| [672.4](672.4%20Legge%20federale%20sull%27imposizione%20alla%20fonte%20in%20ambito%20internazionale%20%28LIFI%29.md) | Legge federale del 15 giugno 2012 sull'imposizione alla fonte in ambito internazionale (LIFI) | LIFI | 2012-12-20 | 2016-01-01 ([RU 2015 4009](https://fedlex.data.admin.ch/eli/oc/2015/672)) |
 | [672.45](672.45%20Ordinanza%20del%20DFF%20concernente%20l%27interesse%20di%20mora%20nell%27imposizione%20alla%20fonte.md) | Ordinanza del DFF del 10 dicembre 2012 concernente l'interesse di mora nell'imposizione alla fonte |  | 2012-12-20 | 2012-12-20 ([RU 2013 45](https://fedlex.data.admin.ch/eli/oc/2013/7)) |
 | [672.911.81](672.911.81%20Ordinanza%20concernente%20la%20convenzione%20svizzero-sudafricana%20di%20doppia%20imposizione.md) | Ordinanza del 14 novembre 2007 concernente la convenzione svizzero-sudafricana di doppia imposizione |  | 2009-01-27 | 2022-01-01 ([RU 2021 704](https://fedlex.data.admin.ch/eli/oc/2021/704)) |
 | [672.913.6](672.913.6%20Decreto%20federale%20che%20approva%20un%20Protocollo%20che%20modifica%20la%20Convenzione%20con%20la%20Germania%20per%20evitare%E2%80%A6.md) | Decreto federale del 17 giugno 2011 che approva un Protocollo che modifica la Convenzione tra la Svizzera e la Germania per evitare la doppia imposizione in materia di imposte sul reddito e sulla sostanza |  | 2011-12-21 | 2011-12-21 ([RU 2012 823](https://fedlex.data.admin.ch/eli/oc/2012/128)) |
