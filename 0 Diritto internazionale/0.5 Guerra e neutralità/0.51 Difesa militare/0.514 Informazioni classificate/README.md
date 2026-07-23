@@ -2,13 +2,14 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [0.514.116.31](0.514.116.31%20Accordo%20tra%20il%20Dipartimento%20federale%20della%20difesa%2C%20della%20protezione%20della%20popolazione%20e%20dello%E2%80%A6%20%282006%29.md) | Accordo del 10 novembre 2006 tra il Dipartimento federale della difesa, della protezione della popolazione e dello sport, in nome del Consiglio federale svizzero e il Ministro federale della difesa della Repubblica d'Austria concernente la protezione delle informazioni militari classificate |  | 2007-01-01 | 2007-01-01 ([RU 2007 859](https://fedlex.data.admin.ch/eli/oc/2007/155)) |
+| [0.514.121.41](0.514.121.41%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Bulgaria%20sulla%20reciproca%20protezione%20e%20sullo%20scambio%E2%80%A6%20%282026%29.md) | Accordo del 20 gennaio 2026 tra il Consiglio federale svizzero e il Governo della Repubblica di Bulgaria sulla reciproca protezione e sullo scambio di informazioni classificate |  | 2026-07-24 | 2026-07-24 ([RU 2026 419](https://fedlex.data.admin.ch/eli/oc/2026/419)) |
 | [0.514.126.81](0.514.126.81%20Accordo%20con%20l%27Unione%20europea%20sulle%20procedure%20di%20sicurezza%20per%20lo%20scambio%20di%20informazioni%E2%80%A6%20%282008%29.md) | Accordo del 28 aprile 2008 tra la Confederazione Svizzera e l'Unione europea sulle procedure di sicurezza per lo scambio di informazioni classificate |  | 2008-06-01 | 2008-06-01 ([RU 2008 4065](https://fedlex.data.admin.ch/eli/oc/2008/563)) |
 | [0.514.126.812.1](0.514.126.812.1%20Accordo%20di%20attuazione%20tra%20il%20Dipartimento%20federale%20della%20difesa%2C%20della%20protezione%E2%80%A6%20%282022%29.md) | Accordo di attuazione del 23 giugno 2022 tra il Dipartimento federale della difesa, della protezione della popolazione e dello sport della Confederazione svizzera e l’Agenzia europea per la difesa concernente la protezione delle informazioni classificate |  | 2022-06-23 | 2022-06-23 ([RU 2022 402](https://fedlex.data.admin.ch/eli/oc/2022/402)) |
 | [0.514.128.11](0.514.128.11%20Accordo%20con%20il%20Governo%20della%20Repubblica%20di%20Corea%20sulla%20reciproca%20protezione%20di%20informazioni%E2%80%A6%20%282022%29.md) | Accordo del 16 dicembre 2022tra il Consiglio federale svizzero e il Governo della Repubblica di Corea sulla reciproca protezione di informazioni militari classificate |  | 2023-02-02 | 2023-02-02 ([RU 2023 79](https://fedlex.data.admin.ch/eli/oc/2023/79)) |
