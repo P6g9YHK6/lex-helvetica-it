@@ -15,4 +15,4 @@
 | [421.150](421.150%20Adesione%20del%20Cantone%20dei%20Grigioni%20al%20concordato%20sulla%20coordinazione%20scolastica.md) | Adesione del Cantone dei Grigioni al concordato sulla coordinazione scolastica |  | 1972-10-02 | 1972-10-02 |
 | [421.160](421.160%20Concordato%20sulla%20coordinazione%20scolastica.md) | Concordato sulla coordinazione scolastica |  | 1971-06-09 | 1971-06-09 |
 | [421.800](421.800%20Ordinanza%20sul%20servizio%20medico%20scolastico.md) | Ordinanza sul servizio medico scolastico |  | 2005-08-01 | 2016-01-01 ([GR 2015-019](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3034/pdf_file)) |
-| [421.850](421.850%20Ordinanza%20sul%20servizio%20dentistico%20scolastico.md) | Ordinanza sul servizio dentistico scolastico |  | 2002-05-21 | 2012-08-01 ([GR 2012-013](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2551/pdf_file)) |
+| [421.850](421.850%20Ordinanza%20sul%20servizio%20dentistico%20scolastico.md) | Ordinanza sul servizio dentistico scolastico |  | 2002-05-21 | 2026-08-01 ([GR 2026-007](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37652/pdf_file)) |
