@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 7](https://img.shields.io/badge/Atti-7-A3261F)
+![Atti: 8](https://img.shields.io/badge/Atti-8-A3261F)
 
 ## Atti
 
@@ -15,3 +15,4 @@
 | [955.023](955.023%20Ordinanza%20dell%E2%80%99UDSC%20relativa%20alla%20lotta%20contro%20il%20riciclaggio%20di%20denaro%20e%20il%20finanziamento%E2%80%A6.md) | Ordinanza dell’UDSC dell'11 ottobre 2022 relativa alla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo nel commercio di metalli preziosi bancari (Ordinanza UDSC sul riciclaggio di denaro, ORD-UDSC) | ORD-UDSC | 2023-01-01 | 2023-01-01 ([RU 2022 597](https://fedlex.data.admin.ch/eli/oc/2022/597)) |
 | [955.033.0](955.033.0%20Ordinanza%20dell%27Autorit%C3%A0%20federale%20di%20vigilanza%20sui%20mercati%20finanziari%20sulla%20lotta%20contro%E2%80%A6.md) | Ordinanza del 3 giugno 2015 dell'Autorità federale di vigilanza sui mercati finanziari sulla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo nel settore finanziario (Ordinanza FINMA sul riciclaggio di denaro, ORD-FINMA) | ORD-FINMA | 2016-01-01 | 2023-01-01 ([RU 2022 703](https://fedlex.data.admin.ch/eli/oc/2022/703)) |
 | [955.23](955.23%20Ordinanza%20sull%27Ufficio%20di%20comunicazione%20in%20materia%20di%20riciclaggio%20di%20denaro%20%28OURD%29.md) | Ordinanza del 25 agosto 2004 sull'Ufficio di comunicazione in materia di riciclaggio di denaro (OURD) | OURD | 2004-10-01 | 2024-01-01 ([RU 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
+| [955.3](955.3%20Legge%20federale%20sulla%20trasparenza%20delle%20persone%20giuridiche%20e%20sull%E2%80%99identificazione%20degli%20aventi%E2%80%A6.md) | Legge federale del 26 settembre 2025 sulla trasparenza delle persone giuridiche e sull’identificazione degli aventi economicamente diritto (Legge sulla trasparenza delle persone giuridiche, LTPG) | LTPG | 2026-10-01 | 2026-10-01 ([RU 2026 322](https://fedlex.data.admin.ch/eli/oc/2026/322)) |
