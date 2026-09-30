@@ -3,8 +3,8 @@ sr: "330"
 title: "Legge federale del 17 giugno 2016 sul casellario giudiziale informatizzato VOSTRA (Legge sul casellario giudiziale, LCaGi)"
 short: "LCaGi"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/600"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/600/20250615/it"
-version_date: "2025-06-15"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/600/20261001/it"
+version_date: "2026-10-01"
 type: "Legge federale"
 adopted: "2016-06-17"
 in_force_since: "2023-01-23"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Legge sul casellario giudiziale, LCaGi)
 
-del 17 giugno 2016 (Stato 15 giugno 2025)
+del 17 giugno 2016 (Stato 1° ottobre 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -721,7 +721,8 @@ Le seguenti autorità collegate possono consultare mediante procedura di richiam
 | - l. l’autorità federale competente per l’esecuzione della legge federale del 27 settembre 2013[^art_46-26] sulle prestazioni di sicurezza private fornite all’estero (LPSP): |  | per effettuare controlli riguardo alle persone responsabili di un’impresa ai sensi dell’art. 2 LPSP o alle persone che forniscono prestazioni di sicurezza private all’estero; |
 | - m. l’Ufficio federale di statistica: |  | per trattare i dati conformemente alla legge del 9 ottobre 1992[^art_46-27] sulla statistica federale (LStat), in particolare per: <br> - – completare i dati concernenti una persona <br> - – garantire la qualità qualora sentenze siano comunicate più volte; |
 | - n. i servizi centrali cantonali cui competono le comunicazioni per la cancellazione dei profili del DNA e di altri dati segnaletici: |  | per esaminare se sono adempiute le condizioni per la cancellazione di profili del DNA secondo gli art. 16–19 della legge del 20 giugno 2003 sui profili del DNA e di dati segnaletici secondo l’art. 354 CP; |
-| - o. l’organo d’esecuzione del servizio civile[^art_46-28]: |  | 1\. per pronunciare l’esclusione dal servizio civile o da prestazioni di servizio civile secondo la legge del 6 ottobre 1995[^art_46-29] sul servizio civile (LSC), <br> 2\. per verificare la reputazione di una persona in vista di determinati impieghi secondo la LSC. |
+| - o. l’organo d’esecuzione del servizio civile[^art_46-28]: |  | 1\. per pronunciare l’esclusione dal servizio civile o da prestazioni di servizio civile secondo la legge del 6 ottobre 1995[^art_46-29] sul servizio civile (LSC), <br> 2\. per verificare la reputazione di una persona in vista di determinati impieghi secondo la LSC; |
+| - p.[^art_46-30] l’autorità di controllo aggregata al Dipartimento federale delle finanze secondo l’art. 39 cpv. 1 della legge del 26 settembre 2025[^art_46-31] sulla trasparenza delle persone giuridiche (LTPG): |  | per identificare le violazioni dell’obbligo di annuncio e svolgere procedure di controllo secondo l’art. 36 cpv. 1 lett. c LTPG. |
 
 [^art_46-1]: [RS **360**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6300)
 [^art_46-2]: [RS **955.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11599)
@@ -752,6 +753,8 @@ Le seguenti autorità collegate possono consultare mediante procedura di richiam
 [^art_46-27]: [RS **431.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6946)
 [^art_46-28]: Dal 1° gen. 2019: Ufficio federale del servizio civile.
 [^art_46-29]: [RS **824.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9978)
+[^art_46-30]: Introdotta dall’all. n. 4 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 ([RU **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [FF **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
+[^art_46-31]: [RS **955.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/40441)
 
 #### Art. 47 Autorità con diritto di consultare in linea l’estratto 3 per autorità <a id="art-47"></a>
 
