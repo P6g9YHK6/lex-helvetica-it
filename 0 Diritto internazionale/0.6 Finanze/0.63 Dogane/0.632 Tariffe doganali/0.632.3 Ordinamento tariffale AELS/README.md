@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 65](https://img.shields.io/badge/Atti-65-A3261F)
+![Atti: 66](https://img.shields.io/badge/Atti-66-A3261F)
 
 ## Atti
 
@@ -44,6 +44,7 @@
 | [0.632.314.491.1](0.632.314.491.1%20Accordo%20agricolo%20con%20Israele%20%282018%29.md) | Accordo agricolo del 22 novembre 2018 tra la Svizzera e Israele |  | 2021-08-01 | 2021-08-01 ([RU 2021 434](https://fedlex.data.admin.ch/eli/oc/2021/434)) |
 | [0.632.314.671](0.632.314.671%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20il%20Regno%E2%80%A6%20%28con%20prot.%2C%20prot.%20d%27intesa%20e%20all.%29.md) | Accordo di libero scambio del 21 giugno 2001 tra gli Stati dell'AELS e il Regno ascemita di Giordania (con prot., prot. d'intesa e all.) |  | 2002-09-01 | 2026-02-01 ([RU 2025 849](https://fedlex.data.admin.ch/eli/oc/2025/849)) |
 | [0.632.314.671.1](0.632.314.671.1%20Accordo%20in%20forma%20di%20scambio%20di%20lettere%20con%20il%20Regno%20ascemita%20di%20Giordania%20relativo%20al%E2%80%A6%20%28con%20all.%29.md) | Accordo del 21 giugno 2001 in forma di scambio di lettere tra la Confederazione Svizzera e il Regno ascemita di Giordania relativo al commercio di prodotti agricoli (con all.) |  | 2002-09-01 | 2026-02-01 ([RU 2026 2](https://fedlex.data.admin.ch/eli/oc/2026/2)) |
+| [0.632.314.751](0.632.314.751%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%E2%80%99AELS%20e%20la%20Repubblica%20del%20Kosovo%20%282025%29.md) | Accordo di libero scambio del 22 gennaio 2025 tra gli Stati dell’AELS e la Repubblica del Kosovo |  | 2026-10-01 | 2026-10-01 ([RU 2026 414](https://fedlex.data.admin.ch/eli/oc/2026/414)) |
 | [0.632.314.891](0.632.314.891%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20la%20Repubblica%20del%20Libano%20%28con%20all.%20e%20prot.%29.md) | Accordo di libero scambio del 24 giugno 2004 tra gli Stati dell'AELS e la Repubblica del Libano (con all. e prot.) |  | 2007-01-01 | 2013-05-01 ([RU 2007 1193](https://fedlex.data.admin.ch/eli/oc/2007/198)) |
 | [0.632.314.891.1](0.632.314.891.1%20Accordo%20agricolo%20con%20il%20Libano%20%28all.%29.md) | Accordo agricolo del 24 giugno 2004 tra la Svizzera e il Libano (all.) |  | 2007-01-01 | 2007-01-01 ([RU 2007 1193](https://fedlex.data.admin.ch/eli/oc/2007/198)) |
 | [0.632.315.14](0.632.315.14%20Protocollo%20concernente%20l%27applicazione%20al%20principato%20del%20Liechtenstein%20della%20Convenzione%E2%80%A6%20%281960%29.md) | Protocollo del 4 gennaio 1960 concernente l'applicazione al principato del Liechtenstein della Convenzione istitutiva dell'Associazione europea di libero scambio |  | 1960-05-03 | 1960-05-03 ([RU 1960 665](https://fedlex.data.admin.ch/eli/oc/1960/634_678_665)) |
