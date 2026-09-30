@@ -8,5 +8,5 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [172.213.1](172.213.1%20Ordinanza%20sull%27organizzazione%20del%20Dipartimento%20federale%20di%20giustizia%20e%20polizia%20%28Org-DFGP%29.md) | Ordinanza del 17 novembre 1999 sull'organizzazione del Dipartimento federale di giustizia e polizia (Org-DFGP) | Org-DFGP | 2000-01-01 | 2025-01-01 ([RU 2024 133](https://fedlex.data.admin.ch/eli/oc/2024/133)) |
+| [172.213.1](172.213.1%20Ordinanza%20sull%27organizzazione%20del%20Dipartimento%20federale%20di%20giustizia%20e%20polizia%20%28Org-DFGP%29.md) | Ordinanza del 17 novembre 1999 sull'organizzazione del Dipartimento federale di giustizia e polizia (Org-DFGP) | Org-DFGP | 2000-01-01 | 2026-10-01 ([RU 2026 364](https://fedlex.data.admin.ch/eli/oc/2026/364)) |
 | [172.213.80](172.213.80%20Ordinanza%20concernente%20lo%20Stato%20maggiore%20Presa%20d%27ostaggi%20e%20ricatto.md) | Ordinanza del 25 novembre 1998 concernente lo Stato maggiore Presa d'ostaggi e ricatto |  | 1999-01-01 | 2023-09-01 ([RU 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
