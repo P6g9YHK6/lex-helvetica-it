@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [403.150](403.150%20Regolamento%20per%20l%E2%80%99uso%20degli%20spazi%20scolastici%20e%20degli%20impianti%20sportivi%20dello%20Stato.md) | Regolamento per l’uso degli spazi scolastici e degli impianti sportivi dello Stato |  | 2014-04-01 | 2023-03-31 |
+| [403.150](403.150%20Regolamento%20per%20l%E2%80%99uso%20degli%20spazi%20scolastici%20e%20degli%20impianti%20sportivi%20dello%20Stato.md) | Regolamento per l’uso degli spazi scolastici e degli impianti sportivi dello Stato |  | 2014-04-01 | 2026-10-02 |
