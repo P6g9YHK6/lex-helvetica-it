@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 67](https://img.shields.io/badge/Atti-67-A3261F)
+![Atti: 68](https://img.shields.io/badge/Atti-68-A3261F)
 
 ## Atti
 
@@ -75,3 +75,4 @@
 | [0.973.276.323](0.973.276.323%20Accordo%20con%20la%20Repubblica%20di%20Turchia%20sulla%20concessione%20di%20un%20credito%20di%207%20milioni%20di%20franchi%E2%80%A6%20%281965%29.md) | Accordo del 3 dicembre 1965 tra la Confederazione Svizzera e la Repubblica di Turchia sulla concessione di un credito di 7 milioni di franchi svizzeri alla Turchia |  | 1966-01-29 | 1966-01-29 ([RU 1966 421](https://fedlex.data.admin.ch/eli/oc/1966/405_421_421)) |
 | [0.973.276.338](0.973.276.338%20Accordo%20con%20la%20Repubblica%20di%20Turchia%20concernente%20un%20credito%20di%2035%20milioni%20di%20franchi%20d%27aiuto%E2%80%A6%20%281980%29.md) | Accordo del 17 ottobre 1980 tra la Confederazione Svizzera e la Repubblica di Turchia concernente un credito di 35 milioni di franchi d'aiuto economico alla Turchia |  | 1981-09-23 | 1981-09-23 ([RU 1981 1597](https://fedlex.data.admin.ch/eli/oc/1981/1597_1597_1597)) |
 | [0.973.276.338.1](0.973.276.338.1%20Scambio%20di%20lettere%20relativo%20all%27Accordo%20con%20la%20Repubblica%20di%20Turchia%20concernente%20un%20credito%E2%80%A6%20%281982%29.md) | Scambio di lettere del 10 maggio/28 giugno 1982 relativo all'Accordo tra la Confederazione Svizzera e la Repubblica di Turchia concernente un credito di 35 milioni di franchi per l'aiuto economico alla Turchia |  | 1982-06-28 | 1982-06-28 ([RU 1982 1296](https://fedlex.data.admin.ch/eli/oc/1982/1296_1296_1296)) |
+| [0.973.276.71](0.973.276.71%20Accordo%20con%20il%20Gabinetto%20dei%20ministri%20dell%E2%80%99Ucraina%20sulla%20cooperazione%20nel%20processo%E2%80%A6%20%282025%29.md) | Accordo del 10 luglio 2025 tra il Consiglio federale svizzero e il Gabinetto dei ministri dell’Ucraina sulla cooperazione nel processo di ricostruzione dell’Ucraina |  | 2026-10-15 | 2026-10-15 ([RU 2026 579](https://fedlex.data.admin.ch/eli/oc/2026/579)) |
