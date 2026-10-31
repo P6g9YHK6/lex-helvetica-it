@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [173.32](173.32%20Legge%20sul%20Tribunale%20amministrativo%20federale%20%28LTAF%29.md) | Legge del 17 giugno 2005 sul Tribunale amministrativo federale (LTAF) | LTAF | 2007-01-01 | 2026-06-12 ([RU 2026 229](https://fedlex.data.admin.ch/eli/oc/2026/229)) |
+| [173.32](173.32%20Legge%20sul%20Tribunale%20amministrativo%20federale%20%28LTAF%29.md) | Legge del 17 giugno 2005 sul Tribunale amministrativo federale (LTAF) | LTAF | 2007-01-01 | 2026-11-01 ([RU 2025 739](https://fedlex.data.admin.ch/eli/oc/2025/739)) |
 | [173.320.1](173.320.1%20Regolamento%20del%20Tribunale%20amministrativo%20federale%20%28RTAF%29.md) | Regolamento del 17 aprile 2008 del Tribunale amministrativo federale (RTAF) | RTAF | 2008-06-01 | 2023-06-01 ([RU 2023 238](https://fedlex.data.admin.ch/eli/oc/2023/238)) |
 | [173.320.11](173.320.11%20Regolamento%20concernente%20l%27organo%20di%20conciliazione%20del%20Tribunale%20amministrativo%20federale.md) | Regolamento del 6 agosto 2007 concernente l'organo di conciliazione del Tribunale amministrativo federale |  | 2007-01-01 | 2013-01-01 ([RU 2012 5799](https://fedlex.data.admin.ch/eli/oc/2012/675)) |
 | [173.320.2](173.320.2%20Regolamento%20sulle%20tasse%20e%20sulle%20spese%20ripetibili%20nelle%20cause%20dinanzi%20al%20Tribunale%E2%80%A6%20%28TS-TAF%29.md) | Regolamento del 21 febbraio 2008 sulle tasse e sulle spese ripetibili nelle cause dinanzi al Tribunale amministrativo federale (TS-TAF) | TS-TAF | 2008-06-01 | 2010-04-01 ([RU 2010 945](https://fedlex.data.admin.ch/eli/oc/2010/150)) |
