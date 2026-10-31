@@ -3,8 +3,8 @@ sr: "121"
 title: "Legge federale del 25 settembre 2015 sulle attività informative (LAIn)"
 short: "LAIn"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20240101/it"
-version_date: "2024-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20261101/it"
+version_date: "2026-11-01"
 type: "Legge federale"
 adopted: "2015-09-25"
 in_force_since: "2017-09-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (LAIn)
 
-del 25 settembre 2015 (Stato 1° gennaio 2024)
+del 25 settembre 2015 (Stato 1° novembre 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -236,6 +236,17 @@ Sono fonti d’informazione pubbliche segnatamente:
 
 [^art_16-1]: [RS **361**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6307)
 [^art_16-2]: [RS **312.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6214)
+
+#### Art. 16*a*[^art_16a-1] Dati dei passeggeri aerei <a id="art-16a"></a>
+
+<sup>1</sup> Il SIC tratta i dati dei passeggeri aerei conformemente all’articolo 11 della legge del 21 marzo 2025[^art_16a-2] sui dati dei passeggeri aerei.
+
+<sup>2</sup> Il Consiglio federale stabilisce, in un elenco non pubblico, i collegamenti aerei; al riguardo, si fonda sulla situazione di minaccia del momento.
+
+<sup>3</sup> I dati dei passeggeri aerei sono cancellati automaticamente al più tardi dopo un mese dal momento in cui pervengono al SIC, a meno che il confronto con i sistemi d’informazione IASA SIC (art. 49) e IASA‑GEX SIC (art. 50) abbia prodotto una corrispondenza.
+
+[^art_16a-1]: Introdotto dall’all. 3 n. 1 della LF del 21 mar. 2025 sui dati dei passeggeri aerei, in vigore dal 1° nov. 2026 ([RU **2025** 739](https://fedlex.data.admin.ch/eli/oc/2025/739); [**2026** 510](https://fedlex.data.admin.ch/eli/oc/2026/510); [FF **2024** 1485](https://fedlex.data.admin.ch/eli/fga/2024/1485)).
+[^art_16a-2]: [RS **129**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/40121)
 
 ### Sezione 2: Coperture e identità fittizie
 
@@ -889,7 +900,7 @@ La comunicazione di dati personali a terzi è ammessa unicamente se:
 
 <sup>2</sup> L’IFPDT comunica al richiedente che nessun dato che lo concerne è trattato in modo illecito oppure che sono stati riscontrati errori nel trattamento dei dati o riguardanti il differimento dell’informazione e che ha aperto un’inchiesta ai sensi dell’articolo 49 LPD[^art_64-1].[^art_64-2]
 
-<sup>3</sup> *...*[^art_64-3]
+<sup>3</sup> …[^art_64-3]
 
 <sup>4</sup> Se riscontra errori nel trattamento dei dati o riguardanti il differimento dell’informazione, l’IFPDT ordina al SIC di correggere tali errori.[^art_64-4]
 
