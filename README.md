@@ -101,7 +101,7 @@ Gli atti pubblicati ma non ancora in vigore attendono come pull request in [lex-
 
 | Atti | Cronologia dal | Atti modificatori |
 |---|---|---|
-| 6300+ | 1875 | 26600+ |
+| 6400+ | 1875 | 26600+ |
 
 ## Licenza e responsabilità
 
@@ -124,3 +124,4 @@ Fa parte di [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), che cont
 | [8](8%20Sanit%C3%A0/) | Sanità - Lavoro - Sicurezza sociale | <details><summary>350+ atti, mostra il contenuto</summary>📂 <a href="8%20Sanit%C3%A0/81%20Sanit%C3%A0/">81</a> Sanità (180+)<br>📂 <a href="8%20Sanit%C3%A0/82%20Lavoro/">82</a> Lavoro (38)<br>📂 <a href="8%20Sanit%C3%A0/83%20Assicurazione%20sociale/">83</a> Assicurazione sociale (110+)<br>📂 <a href="8%20Sanit%C3%A0/84%20Condizioni%20d%27abitazione/">84</a> Condizioni d&#x27;abitazione (13)<br>📂 <a href="8%20Sanit%C3%A0/85%20Assistenza/">85</a> Assistenza (5)<br>📂 <a href="8%20Sanit%C3%A0/86%20Protezione%20della%20famiglia/">86</a> Protezione della famiglia (2)</details> |
 | [9](9%20Economia/) | Economia - Cooperazione tecnica | <details><summary>330+ atti, mostra il contenuto</summary>📂 <a href="9%20Economia/90%20Politica%20regionale/">90</a> Politica regionale (7)<br>📂 <a href="9%20Economia/91%20Agricoltura/">91</a> Agricoltura (89)<br>📂 <a href="9%20Economia/92%20Foreste/">92</a> Foreste. Caccia. Pesca (10)<br>📂 <a href="9%20Economia/93%20Industria/">93</a> Industria (43)<br>📂 <a href="9%20Economia/94%20Commercio/">94</a> Commercio (110+)<br>📂 <a href="9%20Economia/95%20Credito/">95</a> Credito (59)<br>📂 <a href="9%20Economia/96%20Assicurazione/">96</a> Assicurazione (3)<br>📂 <a href="9%20Economia/97%20Cooperazione%20economica%20e%20tecnica%20internazionale/">97</a> Cooperazione economica e tecnica internazionale (5)<br>📂 <a href="9%20Economia/98%20Risarcimento%20d%27interessi%20svizzeri/">98</a> Risarcimento d&#x27;interessi svizzeri (2)</details> |
 | [Cantoni](Cantoni/) | Cantoni | <details><summary>1000+ atti, mostra il contenuto</summary>📂 <a href="Cantoni/Grigioni/">Grigioni</a>  (420+)<br>📂 <a href="Cantoni/Ticino/">Ticino</a>  (620+)</details> |
+| [Senza numero RS](Senza%20numero%20RS/) | Atti senza numero RS | <details><summary>1 atti, mostra il contenuto</summary>📄 <a href="Senza%20numero%20RS/Accordo%20con%20l%E2%80%99Unione%20europea%20sul%20trasferimento%20dei%20dati%20del%20codice%20di%20prenotazione%20%28PNR%29%20a%20fini%E2%80%A6%20%282026-793%29.md">-</a> Accordo del 5 maggio 2026 tra la Confederazione Svizzera e l’Unione europea sul trasferimento dei dati del codice di prenotazione (PNR) a fini di prevenzione, accertamento, indagine e azione penale nei confronti dei reati di terrorismo e dei reati gravi</details> |
