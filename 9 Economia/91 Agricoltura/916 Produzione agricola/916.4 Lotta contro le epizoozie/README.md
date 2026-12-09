@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
+![Atti: 20](https://img.shields.io/badge/Atti-20-A3261F)
 
 ## Atti
 
@@ -24,6 +24,7 @@
 | [916.443.111](916.443.111%20Ordinanza%20del%20DFI%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%E2%80%A6%20%28OITE-UE-DFI%29.md) | Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Stati membri dell'UE, Islanda e Norvegia nonché Irlanda del Nord (OITE-UE-DFI) | OITE-UE-DFI | 2016-01-01 | 2026-11-15 ([RU 2026 587](https://fedlex.data.admin.ch/eli/oc/2026/587)) |
 | [916.443.112](916.443.112%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20in%20relazione%20alla%20dermatite%20nodulare%E2%80%A6%20%28Lumpy%20skin%20disease%29.md) | Ordinanza dell’USAV del 17 luglio 2025 che istituisce misure in relazione alla dermatite nodulare contagiosa (Lumpy skin disease) |  | 2025-07-18 | 2026-12-01 ([RU 2026 116](https://fedlex.data.admin.ch/eli/oc/2026/116)) |
 | [916.443.116](916.443.116%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20evitare%20l%CA%BCulteriore%20diffusione%20dell%E2%80%99influenza%E2%80%A6%20%282024%29.md) | Ordinanza dell’USAV del 13 dicembre 2024 che istituisce misure destinate a evitare lʼulteriore diffusione dell’influenza aviaria |  | 2024-12-14 | - |
-| [916.443.116](916.443.116%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20evitare%20l%E2%80%99ulteriore%20diffusione%20dell%E2%80%99influenza%E2%80%A6.md) | Ordinanza dell’USAV del 6 novembre 2025 che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria |  | 2025-11-06 | 2026-02-11 ([RU 2026 63](https://fedlex.data.admin.ch/eli/oc/2026/63)) |
+| [916.443.116](916.443.116%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20evitare%20l%E2%80%99ulteriore%20diffusione%20dell%E2%80%99influenza%E2%80%A6%20%282025%29.md) | Ordinanza dell’USAV del 6 novembre 2025 che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria |  | 2025-11-06 | - |
+| [916.443.116](916.443.116%20Ordinanza%20dell%E2%80%99USAV%20che%20istituisce%20misure%20destinate%20a%20evitare%20l%E2%80%99ulteriore%20diffusione%20dell%E2%80%99influenza%E2%80%A6.md) | Ordinanza dell’USAV che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria |  | 2026-12-10 | 2026-12-10 ([RU 2026 732](https://fedlex.data.admin.ch/eli/oc/2026/732)) |
 | [916.443.14](916.443.14%20Ordinanza%20concernente%20l%27importazione%2C%20il%20transito%20e%20l%27esportazione%20di%20animali%20da%20compagnia%20%28OITEAc%29.md) | Ordinanza del 28 novembre 2014 concernente l'importazione, il transito e l'esportazione di animali da compagnia (OITEAc) | OITEAc | 2014-12-29 | 2026-11-15 ([RU 2026 588](https://fedlex.data.admin.ch/eli/oc/2026/588)) |
 | [916.472](916.472%20Ordinanza%20sulle%20tasse%20dell%27Ufficio%20federale%20della%20sicurezza%E2%80%A6%20%28Ordinanza%20sulle%20tasse%20dell%27USAV%29.md) | Ordinanza del 30 ottobre 1985 sulle tasse dell'Ufficio federale della sicurezza alimentare e di veterinaria (Ordinanza sulle tasse dell'USAV) |  | 1986-01-01 | 2025-12-01 ([RU 2025 551](https://fedlex.data.admin.ch/eli/oc/2025/551)) |
