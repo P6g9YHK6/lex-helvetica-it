@@ -9,7 +9,7 @@
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
 | [874.100](874.100%20Legge%20sul%20sostegno%20alle%20attivit%C3%A0%20delle%20famiglie%20e%20di%20protezione%E2%80%A6%20%28legge%20per%20le%20famiglie%2C%20LFam%29.md) | Legge sul sostegno alle attività delle famiglie e di protezione dei minorenni | legge per le famiglie, LFam | 2004-12-01 | 2026-01-01 |
-| [874.110](874.110%20Regolamento%20della%20legge%20per%20le%20famiglie%20%28RLFam%29.md) | Regolamento della legge per le famiglie | RLFam | 2006-01-01 | 2026-01-01 |
+| [874.110](874.110%20Regolamento%20della%20legge%20per%20le%20famiglie%20%28RLFam%29.md) | Regolamento della legge per le famiglie | RLFam | 2006-01-01 | 2026-12-11 |
 | [874.200](874.200%20Legge%20sulla%20promozione%20delle%20attivit%C3%A0%20dell%E2%80%99infanzia%20e%20della%20giovent%C3%B9.md) | Legge sulla promozione delle attività dell’infanzia e della gioventù | legge per i giovani e per le colonie, LGioCo | 2006-01-01 | 2026-01-01 |
 | [874.210](874.210%20Regolamento%20della%20legge%20sulla%20promozione%20delle%20attivit%C3%A0%20dell%E2%80%99infanzia%20e%20della%20giovent%C3%B9%20%28RLGioCo%29.md) | Regolamento della legge sulla promozione delle attività dell’infanzia e della gioventù | RLGioCo | 2005-11-01 | 2026-03-01 |
 | [874.350](874.350%20Regolamento%20concernente%20l%E2%80%99anticipo%20e%20l%E2%80%99incasso%20degli%20alimenti%20per%20i%20figli%20minorenni.md) | Regolamento concernente l’anticipo e l’incasso degli alimenti per i figli minorenni |  | 2005-01-01 | 2023-03-03 |
