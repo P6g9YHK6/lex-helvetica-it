@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -23,4 +23,3 @@
 | [952.061](952.061%20Ordinanza%20della%20FINMA%20sulla%20liquidit%C3%A0%20delle%20banche%20e%20delle%20societ%C3%A0%20di%20intermediazione%E2%80%A6%20%28OLiq-FINMA%29.md) | Ordinanza della FINMA del 24 giugno 2026 sulla liquidità delle banche e delle società di intermediazione mobiliare (OLiq-FINMA) | OLiq-FINMA | 2027-01-01 | 2027-01-01 ([RU 2026 383](https://fedlex.data.admin.ch/eli/oc/2026/383)) |
 | [952.111](952.111%20Ordinanza%20dell%27Autorit%C3%A0%20federale%20di%20vigilanza%20sui%20mercati%20finanziari%20sulle%20banche%20estere%20in%20Svizzera%E2%80%A6.md) | Ordinanza dell'Autorità federale di vigilanza sui mercati finanziari del 21 ottobre 1996 sulle banche estere in Svizzera (Ordinanza FINMA sulle banche estere, OBE-FINMA) | OBE-FINMA | 1997-01-01 | 2015-01-01 ([RU 2014 4561](https://fedlex.data.admin.ch/eli/oc/2014/762)) |
 | [952.2](952.2%20Decreto%20federale%20che%20addossa%20a%20UBS%20SA%20le%20spese%20per%20il%20trattamento%20di%20due%20domande%20di%20assistenza%E2%80%A6.md) | Decreto federale del 17 dicembre 2010 che addossa a UBS SA le spese per il trattamento di due domande di assistenza amministrativa dell'Internal Revenue Service degli Stati Uniti d'America |  | 2011-05-15 | 2011-05-15 ([RU 2011 1707](https://fedlex.data.admin.ch/eli/oc/2011/255)) |
-| [952.3](952.3%20Ordinanza%20concernente%20mutui%20supplementari%20a%20sostegno%20della%20liquidit%C3%A0%20e%20la%20concessione%20da%20parte%E2%80%A6.md) | Ordinanza del 16 marzo 2023 concernente mutui supplementari a sostegno della liquidità e la concessione da parte della Confederazione di garanzie in caso di dissesto per mutui a sostegno della liquidità erogati dalla Banca nazionale svizzera a banche di rilevanza sistemica |  | 2023-03-16 | 2023-09-15 ([RU 2023 495](https://fedlex.data.admin.ch/eli/oc/2023/495)) |
