@@ -8,4 +8,4 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [211.231](211.231%20Legge%20federale%20sull%27unione%20domestica%20registrata%20di%20coppie%20omosessuali%20%28Legge%20sull%27unione%20domestica%E2%80%A6.md) | Legge federale del 18 giugno 2004 sull'unione domestica registrata di coppie omosessuali (Legge sull'unione domestica registrata, LUD) | LUD | 2007-01-01 | 2025-01-01 ([RU 2024 590](https://fedlex.data.admin.ch/eli/oc/2024/590)) |
+| [211.231](211.231%20Legge%20federale%20sull%27unione%20domestica%20registrata%20di%20coppie%20omosessuali%20%28Legge%20sull%27unione%20domestica%E2%80%A6.md) | Legge federale del 18 giugno 2004 sull'unione domestica registrata di coppie omosessuali (Legge sull'unione domestica registrata, LUD) | LUD | 2007-01-01 | 2027-01-01 ([RU 2026 561](https://fedlex.data.admin.ch/eli/oc/2026/561)) |
