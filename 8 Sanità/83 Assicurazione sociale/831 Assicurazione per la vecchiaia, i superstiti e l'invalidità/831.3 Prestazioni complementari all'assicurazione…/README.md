@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 30](https://img.shields.io/badge/Atti-30-A3261F)
+![Atti: 31](https://img.shields.io/badge/Atti-31-A3261F)
 
 ## Atti
 
@@ -12,6 +12,7 @@
 | [831.301](831.301%20Ordinanza%20sulle%20prestazioni%20complementari%20all%27assicurazione%20per%20la%20vecchiaia%2C%20i%20superstiti%E2%80%A6%20%28OPC-AVS-AI%29.md) | Ordinanza del 15 gennaio 1971 sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (OPC-AVS/AI) | OPC-AVS/AI | 1971-01-01 | 2027-01-01 ([RU 2026 545](https://fedlex.data.admin.ch/eli/oc/2026/545)) |
 | [831.301.114](831.301.114%20Ordinanza%20del%20DFI%20sulla%20ripartizione%20dei%20Comuni%20nelle%20tre%20regioni%20di%20pigione%20secondo%20la%20legge%E2%80%A6.md) | Ordinanza del DFI del 14 giugno 2021 sulla ripartizione dei Comuni nelle tre regioni di pigione secondo la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità e la legge federale sulle prestazioni transitorie per i disoccupati anziani |  | 2021-07-01 | 2026-01-01 ([RU 2025 710](https://fedlex.data.admin.ch/eli/oc/2025/710)) |
 | [831.304](831.304%20Ordinanza%20sull%E2%80%99adeguamento%20delle%20prestazioni%20complementari%20all%E2%80%99AVS-AI%20e%20delle%20prestazioni%E2%80%A6%20%282024%29.md) | Ordinanza del 28 agosto 2024 sull’adeguamento delle prestazioni complementari all’AVS/AI e delle prestazioni transitorie per i disoccupati anziani dal 2025 |  | 2025-01-01 | 2025-01-01 ([RU 2024 468](https://fedlex.data.admin.ch/eli/oc/2024/468)) |
+| [831.304](831.304%20Ordinanza%20sull%E2%80%99adeguamento%20delle%20prestazioni%20complementari%20all%E2%80%99AVS-AI%20e%20delle%20prestazioni%E2%80%A6.md) | Ordinanza del 2 ottobre 2026 sull’adeguamento delle prestazioni complementari all’AVS/AI e delle prestazioni transitorie per i disoccupati anziani dal 2027 |  | 2027-01-01 | 2027-01-01 ([RU 2026 546](https://fedlex.data.admin.ch/eli/oc/2026/546)) |
 | [831.309.1](831.309.1%20Ordinanza%20del%20DFI%20sui%20premi%20medi%202008%20dell%27assicurazione%20delle%20cure%20medico-sanitarie%20per%20il%20calcolo%E2%80%A6%20%282007%29.md) | Ordinanza del DFI del 24 ottobre 2007 sui premi medi 2008 dell'assicurazione delle cure medico-sanitarie per il calcolo delle prestazioni complementari |  | 2008-01-01 | 2008-01-01 ([RU 2007 5173](https://fedlex.data.admin.ch/eli/oc/2007/724)) |
 | [831.309.1](831.309.1%20Ordinanza%20del%20DFI%20sui%20premi%20medi%202009%20dell%27assicurazione%20delle%20cure%20medico-sanitarie%20per%20il%20calcolo%E2%80%A6%20%282008%29.md) | Ordinanza del DFI del 31 ottobre 2008 sui premi medi 2009 dell'assicurazione delle cure medico-sanitarie per il calcolo delle prestazioni complementari |  | 2009-01-01 | 2009-01-01 ([RU 2008 5185](https://fedlex.data.admin.ch/eli/oc/2008/727)) |
 | [831.309.1](831.309.1%20Ordinanza%20del%20DFI%20sui%20premi%20medi%202010%20dell%27assicurazione%20delle%20cure%20medico-sanitarie%20per%20il%20calcolo%E2%80%A6%20%282009%29.md) | Ordinanza del DFI del 28 ottobre 2009 sui premi medi 2010 dell'assicurazione delle cure medico-sanitarie per il calcolo delle prestazioni complementari |  | 2010-01-01 | 2010-01-01 ([RU 2009 6079](https://fedlex.data.admin.ch/eli/oc/2009/743)) |
