@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 11](https://img.shields.io/badge/Atti-11-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -19,3 +19,4 @@
 | [730.022.2](730.022.2%20Ordinanza%20del%20DATEC%20concernente%20le%20specifiche%20relative%20all%E2%80%99indicazione%20del%20consumo%20di%20energia%E2%80%A6%20%28OEE-AAT%29.md) | Ordinanza del DATEC del 30 guigno 2026 concernente le specifiche relative all’indicazione del consumo di energia e di altre caratteristiche di automobili, autofurgoni e trattori a sella leggeri (OEE-AAT) | OEE-AAT | 2027-01-01 | 2027-01-01 ([RU 2026 379](https://fedlex.data.admin.ch/eli/oc/2026/379)) |
 | [730.03](730.03%20Ordinanza%20sulla%20promozione%20della%20produzione%20di%20elettricit%C3%A0%20generata%20a%20partire%20da%20energie%20rinnovabili%E2%80%A6.md) | Ordinanza del 1° novembre 2017 sulla promozione della produzione di elettricità generata a partire da energie rinnovabili (Ordinanza sulla promozione dell'energia, OPEn) | OPEn | 2018-01-01 | 2026-07-01 ([RU 2026 281](https://fedlex.data.admin.ch/eli/oc/2026/281)) |
 | [730.05](730.05%20Ordinanza%20sugli%20emolumenti%20e%20sulle%20tasse%20di%20vigilanza%20nel%20settore%20dell%27energia%20%28OE-En%29.md) | Ordinanza del 22 novembre 2006 sugli emolumenti e sulle tasse di vigilanza nel settore dell'energia (OE-En) | OE-En | 2007-01-01 | 2025-01-01 ([RU 2024 702](https://fedlex.data.admin.ch/eli/oc/2024/702)) |
+| [730.2](730.2%20Legge%20federale%20sulla%20vigilanza%20e%20la%20trasparenza%20nei%20mercati%20dell%E2%80%99energia%20all%E2%80%99ingrosso%20%28LVTE%29.md) | Legge federale del 21 marzo 2025 sulla vigilanza e la trasparenza nei mercati dell’energia all’ingrosso (LVTE) | LVTE | 2027-01-01 | 2027-01-01 ([RU 2026 509](https://fedlex.data.admin.ch/eli/oc/2026/509)) |
