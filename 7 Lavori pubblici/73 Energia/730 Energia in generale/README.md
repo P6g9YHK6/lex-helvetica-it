@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -20,3 +20,4 @@
 | [730.03](730.03%20Ordinanza%20sulla%20promozione%20della%20produzione%20di%20elettricit%C3%A0%20generata%20a%20partire%20da%20energie%20rinnovabili%E2%80%A6.md) | Ordinanza del 1° novembre 2017 sulla promozione della produzione di elettricità generata a partire da energie rinnovabili (Ordinanza sulla promozione dell'energia, OPEn) | OPEn | 2018-01-01 | 2026-07-01 ([RU 2026 281](https://fedlex.data.admin.ch/eli/oc/2026/281)) |
 | [730.05](730.05%20Ordinanza%20sugli%20emolumenti%20e%20sulle%20tasse%20di%20vigilanza%20nel%20settore%20dell%27energia%20%28OE-En%29.md) | Ordinanza del 22 novembre 2006 sugli emolumenti e sulle tasse di vigilanza nel settore dell'energia (OE-En) | OE-En | 2007-01-01 | 2025-01-01 ([RU 2024 702](https://fedlex.data.admin.ch/eli/oc/2024/702)) |
 | [730.2](730.2%20Legge%20federale%20sulla%20vigilanza%20e%20la%20trasparenza%20nei%20mercati%20dell%E2%80%99energia%20all%E2%80%99ingrosso%20%28LVTE%29.md) | Legge federale del 21 marzo 2025 sulla vigilanza e la trasparenza nei mercati dell’energia all’ingrosso (LVTE) | LVTE | 2027-01-01 | 2027-01-01 ([RU 2026 509](https://fedlex.data.admin.ch/eli/oc/2026/509)) |
+| [730.21](730.21%20Ordinanza%20sulla%20vigilanza%20e%20la%20trasparenza%20nei%20mercati%20dell%E2%80%99energia%20all%E2%80%99ingrosso%20%28OVTE%29.md) | Ordinanza del 2 ottobre 2026 sulla vigilanza e la trasparenza nei mercati dell’energia all’ingrosso (OVTE) | OVTE | 2027-01-01 | 2027-01-01 ([RU 2026 551](https://fedlex.data.admin.ch/eli/oc/2026/551)) |
