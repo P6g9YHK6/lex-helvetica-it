@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 18](https://img.shields.io/badge/Atti-18-A3261F)
+![Atti: 19](https://img.shields.io/badge/Atti-19-A3261F)
 
 ## Atti
 
@@ -26,3 +26,4 @@
 | [172.019](172.019%20Legge%20federale%20concernente%20l%E2%80%99impiego%20di%20mezzi%20elettronici%20per%20l%E2%80%99adempimento%20dei%20compiti%20delle%E2%80%A6%20%28LMeCA%29.md) | Legge federale del 17 marzo 2023 concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità (LMeCA) | LMeCA | 2024-01-01 | 2027-01-01 ([RU 2026 393](https://fedlex.data.admin.ch/eli/oc/2026/393)) |
 | [172.019.1](172.019.1%20Ordinanza%20sui%20servizi%20digitali%20e%20la%20trasformazione%20digitale%E2%80%A6%20%28Ordinanza%20sulla%20digitalizzazione%2C%20ODigi%29.md) | Ordinanza del 2 aprile 2025 sui servizi digitali e la trasformazione digitale nell’Amministrazione federale (Ordinanza sulla digitalizzazione, ODigi) | ODigi | 2025-05-01 | 2026-02-01 ([RU 2025 869](https://fedlex.data.admin.ch/eli/oc/2025/869)) |
 | [172.019.2](172.019.2%20Convenzione%20tra%20i%20Cantoni%20e%20la%20Confederazione%20sull%E2%80%99armonizzazione%20dell%E2%80%99informatica%20nella%E2%80%A6%20%28CAIGP%29.md) | Convenzione del 13 dicembre 2024 tra i Cantoni e la Confederazione sull’armonizzazione dell’informatica nella giustizia penale (CAIGP) | CAIGP | 2025-07-01 | 2025-07-01 ([RU 2025 511](https://fedlex.data.admin.ch/eli/oc/2025/511)) |
+| [172.019.4](172.019.4%20Ordinanza%20del%20DEFR%20concernente%20un%20progetto%20pilota%20per%20l%E2%80%99ampliamento%20della%20piattaforma%20per%20lo%20scambio%E2%80%A6.md) | Ordinanza del DEFR del 24 novembre 2026 concernente un progetto pilota per l’ampliamento della piattaforma per lo scambio di dati nella filiera agroalimentare |  | 2027-01-01 | 2027-01-01 ([RU 2026 733](https://fedlex.data.admin.ch/eli/oc/2026/733)) |
