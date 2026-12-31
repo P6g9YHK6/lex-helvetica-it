@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 61](https://img.shields.io/badge/Atti-61-A3261F)
+![Atti: 60](https://img.shields.io/badge/Atti-60-A3261F)
 
 ## Settori
 
@@ -14,4 +14,4 @@
 | [83](83%20Assicurazione%20fabbricati%20e%20dei%20danni%20causati%20dalla%20natura/) | Assicurazione fabbricati e dei danni causati dalla natura | <details><summary>4 atti, mostra il contenuto</summary>📂 <a href="83%20Assicurazione%20fabbricati%20e%20dei%20danni%20causati%20dalla%20natura/830%20Assicurazione%20fabbricati/">830</a> Assicurazione fabbricati (2)<br>📂 <a href="83%20Assicurazione%20fabbricati%20e%20dei%20danni%20causati%20dalla%20natura/835%20Danni%20causati%20dalla%20natura%20non%20assicurabili/">835</a> Danni causati dalla natura non assicurabili (2)</details> |
 | [84](84%20Protezione%20antincendio/) | Protezione antincendio | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="84%20Protezione%20antincendio/840.100%20Legge%20sulla%20protezione%20antincendio%20preventiva%20e%20sui%20pompieri%20del%20Cantone%20dei%20Grigioni.md">840.100</a> Legge sulla protezione antincendio preventiva e sui pompieri del Cantone dei Grigioni<br>📄 <a href="84%20Protezione%20antincendio/840.110%20Ordinanza%20relativa%20alla%20legge%20sulla%20protezione%20antincendio.md">840.110</a> Ordinanza relativa alla legge sulla protezione antincendio</details> |
 | [85](85%20Immobiliari%20ufficiali/) | Immobiliari ufficiali | <details><summary>2 atti, mostra il contenuto</summary>📄 <a href="85%20Immobiliari%20ufficiali/850.100%20Legge%20sulle%20valutazioni%20immobiliari%20ufficiali%20%28LVI%29.md">850.100</a> Legge sulle valutazioni immobiliari ufficiali<br>📄 <a href="85%20Immobiliari%20ufficiali/850.110%20Ordinanza%20sulle%20valutazioni%20immobiliari%20ufficiali%20%28OVI%29.md">850.110</a> Ordinanza sulle valutazioni immobiliari ufficiali</details> |
-| [87](87%20Trasporti/) | Trasporti | <details><summary>15 atti, mostra il contenuto</summary>📂 <a href="87%20Trasporti/870%20Circolazione%20stradale/">870</a> Circolazione stradale (5)<br>📂 <a href="87%20Trasporti/872%20Trasporti%20pubblici/">872</a> Trasporti pubblici (2)<br>📂 <a href="87%20Trasporti/873%20Ferrovie/">873</a> Ferrovie (4)<br>📂 <a href="87%20Trasporti/875%20Aviazione/">875</a> Aviazione (1)<br>📂 <a href="87%20Trasporti/877%20Navigazione/">877</a> Navigazione (3)</details> |
+| [87](87%20Trasporti/) | Trasporti | <details><summary>14 atti, mostra il contenuto</summary>📂 <a href="87%20Trasporti/870%20Circolazione%20stradale/">870</a> Circolazione stradale (4)<br>📂 <a href="87%20Trasporti/872%20Trasporti%20pubblici/">872</a> Trasporti pubblici (2)<br>📂 <a href="87%20Trasporti/873%20Ferrovie/">873</a> Ferrovie (4)<br>📂 <a href="87%20Trasporti/875%20Aviazione/">875</a> Aviazione (1)<br>📂 <a href="87%20Trasporti/877%20Navigazione/">877</a> Navigazione (3)</details> |
