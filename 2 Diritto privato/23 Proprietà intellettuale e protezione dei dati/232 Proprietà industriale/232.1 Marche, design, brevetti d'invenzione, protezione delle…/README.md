@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
+![Atti: 16](https://img.shields.io/badge/Atti-16-A3261F)
 
 ## Atti
 
@@ -18,7 +18,8 @@
 | [232.12](232.12%20Legge%20federale%20sulla%20protezione%20del%20design%20%28Legge%20sul%20design%2C%20LDes%29.md) | Legge federale del 5 ottobre 2001 sulla protezione del design (Legge sul design, LDes) | LDes | 2002-07-01 | 2025-07-01 ([RU 2025 313](https://fedlex.data.admin.ch/eli/oc/2025/313)) |
 | [232.121](232.121%20Ordinanza%20sulla%20protezione%20del%20design%20%28Ordinanza%20sul%20design%2C%20ODes%29.md) | Ordinanza dell' 8 marzo 2002 sulla protezione del design (Ordinanza sul design, ODes) | ODes | 2002-07-01 | 2027-01-01 ([RU 2026 290](https://fedlex.data.admin.ch/eli/oc/2026/290)) |
 | [232.14](232.14%20Legge%20federale%20sui%20brevetti%20d%27invenzione%20%28Legge%20sui%20brevetti%2C%20LBI%29.md) | Legge federale del 25 giugno 1954 sui brevetti d'invenzione (Legge sui brevetti, LBI) | LBI | 1956-01-01 | 2027-01-01 ([RU 2026 232](https://fedlex.data.admin.ch/eli/oc/2026/232)) |
-| [232.141](232.141%20Ordinanza%20relativa%20ai%20brevetti%20d%27invenzione%20%28Ordinanza%20sui%20brevetti%2C%20OBI%29.md) | Ordinanza del 19 ottobre 1977 relativa ai brevetti d'invenzione (Ordinanza sui brevetti, OBI) | OBI | 1978-01-01 | 2025-07-01 ([RU 2025 376](https://fedlex.data.admin.ch/eli/oc/2025/376)) |
+| [232.141](232.141%20Ordinanza%20relativa%20ai%20brevetti%20d%27invenzione%20%28Ordinanza%20sui%20brevetti%2C%20OBI%29%20%281977%29.md) | Ordinanza del 19 ottobre 1977 relativa ai brevetti d'invenzione (Ordinanza sui brevetti, OBI) | OBI | 1978-01-01 | - |
+| [232.141](232.141%20Ordinanza%20relativa%20ai%20brevetti%20e%20ai%20certificati%20protettivi%20complementari%20%28Ordinanza%20sui%20brevetti%2C%20OBI%29.md) | Ordinanza del 20 maggio 2026 relativa ai brevetti e ai certificati protettivi complementari (Ordinanza sui brevetti, OBI) | OBI | 2027-01-01 | 2027-01-01 ([RU 2026 291](https://fedlex.data.admin.ch/eli/oc/2026/291)) |
 | [232.148](232.148%20Ordinanza%20dell%27IPI%20sulle%20tasse%20%28OTa-IPI%29.md) | Ordinanza dell'IPI del 14 giugno 2016 sulle tasse (OTa-IPI) | OTa-IPI | 2017-01-01 | 2025-07-01 ([RU 2025 377](https://fedlex.data.admin.ch/eli/oc/2025/377)) |
 | [232.149.336](232.149.336%20Decreto%20del%20Consiglio%20federale%20concernente%20l%27applicazione%20dell%27art.%2018%20della%20legge%20federale%20sui%E2%80%A6.md) | Decreto del Consiglio federale del 28 gennaio 1908 concernente l'applicazione dell'art. 18 della legge federale sui brevetti d'invenzione (Reciprocità verso gli Stati Uniti d'America per l'annullamento dei brevetti) |  | 1908-02-17 | 1908-02-17 ([RU 24 33](https://fedlex.data.admin.ch/eli/oc/24/35_33_33)) |
 | [232.16](232.16%20Legge%20federale%20sulla%20protezione%20delle%20novit%C3%A0%20vegetali.md) | Legge federale del 20 marzo 1975 sulla protezione delle novità vegetali |  | 1977-06-01 | 2011-01-01 ([RU 2010 1739](https://fedlex.data.admin.ch/eli/oc/2010/262)) |
