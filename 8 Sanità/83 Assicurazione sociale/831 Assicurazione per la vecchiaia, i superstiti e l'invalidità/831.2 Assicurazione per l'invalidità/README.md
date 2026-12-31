@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
+![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
 
 ## Atti
 
@@ -16,7 +16,6 @@
 | [831.201.332.15](831.201.332.15%20Ordinanza%20del%20DFI%20sull%E2%80%99intervento%20precoce%20intensivo%20in%20caso%20di%20disturbi%20dello%20spettro%E2%80%A6%20%28OIPIA-DFI%29.md) | Ordinanza del DFI del 13 ottobre 2026 sull’intervento precoce intensivo in caso di disturbi dello spettro autistico (OIPIA-DFI) | OIPIA-DFI | 2027-01-01 | 2027-01-01 ([RU 2026 572](https://fedlex.data.admin.ch/eli/oc/2026/572)) |
 | [831.201.7](831.201.7%20Ordinanza%20dell%27UFAS%20concernente%20i%20progetti%20pilota%20secondo%20la%20legge%20federale%20su%20l%27assicurazione%E2%80%A6.md) | Ordinanza dell'UFAS del 9 giugno 2008 concernente i progetti pilota secondo la legge federale su l'assicurazione per l'invalidità |  | 2008-07-01 | 2008-07-01 ([RU 2008 2905](https://fedlex.data.admin.ch/eli/oc/2008/399)) |
 | [831.201.72](831.201.72%20Ordinanza%20dell%27UFAS%20concernente%20il%20progetto%20pilota%20%C2%ABSportello%20unico%20per%20il%20mercato%20del%20lavoro%C2%BB.md) | Ordinanza dell'UFAS del 9 febbraio 2012 concernente il progetto pilota «Sportello unico per il mercato del lavoro» |  | 2012-04-01 | 2015-04-01 ([RU 2015 785](https://fedlex.data.admin.ch/eli/oc/2015/144)) |
-| [831.201.74](831.201.74%20Ordinanza%20dell%27UFAS%20concernente%20il%20progetto%20pilota%20%C2%ABIntervento%20precoce%20intensivo%20per%20i%20bambini%E2%80%A6.md) | Ordinanza dell'UFAS del 17 ottobre 2018 concernente il progetto pilota «Intervento precoce intensivo per i bambini affetti da autismo infantile» |  | 2019-01-01 | 2023-01-01 ([RU 2022 623](https://fedlex.data.admin.ch/eli/oc/2022/623)) |
 | [831.232.211](831.232.211%20Ordinanza%20del%20DFI%20sulle%20infermit%C3%A0%20congenite%20%28OIC-DFI%29.md) | Ordinanza del DFI del 3 novembre 2021 sulle infermità congenite (OIC-DFI) | OIC-DFI | 2022-01-01 | 2027-01-01 ([RU 2026 573](https://fedlex.data.admin.ch/eli/oc/2026/573)) |
 | [831.232.51](831.232.51%20Ordinanza%20del%20DFI%20sulla%20consegna%20di%20mezzi%20ausiliari%20da%20parte%20dell%27assicurazione%20per%20l%27invalidit%C3%A0%20%28OMAI%29.md) | Ordinanza del DFI del 29 novembre 1976 sulla consegna di mezzi ausiliari da parte dell'assicurazione per l'invalidità (OMAI) | OMAI | 1977-01-01 | 2027-01-01 ([RU 2026 674](https://fedlex.data.admin.ch/eli/oc/2026/674)) |
 | [831.26](831.26%20Legge%20federale%20sulle%20istituzioni%20che%20promuovono%20l%27integrazione%20degli%20invalidi%20%28LIPIn%29.md) | Legge federale del 6 ottobre 2006 sulle istituzioni che promuovono l'integrazione degli invalidi (LIPIn) | LIPIn | 2008-01-01 | 2017-01-01 ([RU 2016 689](https://fedlex.data.admin.ch/eli/oc/2016/132)) |
