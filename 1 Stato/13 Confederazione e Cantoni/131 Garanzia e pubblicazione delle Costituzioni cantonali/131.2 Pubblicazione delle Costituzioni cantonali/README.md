@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
+![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
 
 ## Atti
 
@@ -22,7 +22,8 @@
 | [131.222.1](131.222.1%20Costituzione%20del%20Cantone%20di%20Basilea%20Citt%C3%A0.md) | Costituzione del Cantone di Basilea Città, del 23 marzo 2005 |  | 2006-07-13 | 2023-01-19 |
 | [131.222.2](131.222.2%20Costituzione%20del%20Cantone%20di%20Basilea%20Campagna.md) | Costituzione del Cantone di Basilea Campagna, del 17 maggio 1984 |  | 1987-01-01 | 2023-11-20 |
 | [131.223](131.223%20Costituzione%20del%20Cantone%20di%20Sciaffusa.md) | Costituzione del Cantone di Sciaffusa, del 17 giugno 2002 |  | 2003-01-01 | 2024-11-24 |
-| [131.224.1](131.224.1%20Costituzione%20del%20Cantone%20di%20Appenzello%20Esterno.md) | Costituzione del Cantone di Appenzello Esterno, del 30 aprile 1995 |  | 1996-05-01 | 2023-11-26 |
+| [131.224.1](131.224.1%20Costituzione%20del%20Cantone%20di%20Appenzello%20Esterno%20%281995%29.md) | Costituzione del Cantone di Appenzello Esterno, del 30 aprile 1995 |  | 1996-05-01 | - |
+| [131.224.1](131.224.1%20Costituzione%20del%20Cantone%20di%20Appenzello%20Esterno%20%28Costituzione%20cantonale%2C%20CostC%29.md) | Costituzione del Cantone di Appenzello Esterno (Costituzione cantonale, CostC), del 30 novembre 2025 | CostC | 2027-01-01 | 2027-01-01 ([fga/2026/1445](https://fedlex.data.admin.ch/eli/fga/2026/1445)) |
 | [131.224.2](131.224.2%20Costituzione%20del%20Cantone%20di%20Appenzello%20Interno.md) | Costituzione del Cantone di Appenzello Interno, del 24 novembre 1872 |  | 1873-04-27 | 2023-09-20 |
 | [131.225](131.225%20Costituzione%20del%20Cantone%20di%20San%20Gallo.md) | Costituzione del Cantone di San Gallo, del 10 giugno 2001 |  | 2003-01-01 | 2010-06-08 |
 | [131.226](131.226%20Costituzione%20del%20Cantone%20dei%20Grigioni.md) | Costituzione del Cantone dei Grigioni, del 14 settembre 2003 |  | 2004-01-01 | 2023-09-20 |
