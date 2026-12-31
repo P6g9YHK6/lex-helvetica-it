@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 66](https://img.shields.io/badge/Atti-66-A3261F)
+![Atti: 67](https://img.shields.io/badge/Atti-67-A3261F)
 
 ## Atti
 
@@ -68,6 +68,7 @@
 | [0.632.316.821.1](0.632.316.821.1%20Accordo%20agricolo%20con%20la%20Repubblica%20di%20Serbia%20%282009%29.md) | Accordo agricolo del 17 dicembre 2009 tra la Confederazione Svizzera e la Repubblica di Serbia (con allegati) |  | 2010-10-01 | 2022-01-01 ([RU 2022 25](https://fedlex.data.admin.ch/eli/oc/2022/25)) |
 | [0.632.316.891.1](0.632.316.891.1%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20la%20Repubblica%20di%20Singapore%20%28con%20Prot.%20e%20all.%29.md) | Accordo di libero scambio del 26 giugno 2002 tra gli Stati dell'AELS e la Repubblica di Singapore (con Prot. e all.) |  | 2003-01-01 | 2021-09-01 ([RU 2021 470](https://fedlex.data.admin.ch/eli/oc/2021/470)) |
 | [0.632.316.891.11](0.632.316.891.11%20Accordo%20agricolo%20con%20la%20Repubblica%20di%20Singapore%20%28con%20All.%29.md) | Accordo agricolo del 26 giugno 2002 fra la Confederazione Svizzera e la Repubblica di Singapore (con All.) |  | 2003-01-01 | 2003-01-01 ([RU 2003 2018](https://fedlex.data.admin.ch/eli/oc/2003/307)) |
+| [0.632.317.451](0.632.317.451%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%E2%80%99AELS%20e%20il%20Regno%20di%20Thailandia%20%282025%29.md) | Accordo di libero scambio del 23 gennaio 2025 tra gli Stati dell’AELS e il Regno di Thailandia |  | 2027-01-01 | 2027-01-01 ([RU 2026 716](https://fedlex.data.admin.ch/eli/oc/2026/716)) |
 | [0.632.317.581](0.632.317.581%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%27AELS%20e%20la%20Repubblica%20Tunisina%20%28con%20prot.%20e%20all.%29.md) | Accordo di libero scambio del 17 dicembre 2004 tra gli Stati dell'AELS e la Repubblica Tunisina (con prot. e all.) |  | 2005-06-01 | 2026-03-01 ([RU 2026 85](https://fedlex.data.admin.ch/eli/oc/2026/85)) |
 | [0.632.317.581.1](0.632.317.581.1%20Accordo%20in%20forma%20di%20scambio%20di%20lettere%20con%20la%20Repubblica%20Tunisina%20relativo%20al%20commercio%E2%80%A6%20%28con%20all.%29.md) | Accordo in forma di scambio di lettere del 17 dicembre 2004 tra la Confederazione Svizzera e la Repubblica Tunisina relativo al commercio di prodotti agricoli (con all.) |  | 2005-06-01 | 2026-03-01 ([RU 2026 79](https://fedlex.data.admin.ch/eli/oc/2026/79)) |
 | [0.632.317.631](0.632.317.631%20Accordo%20di%20libero%20scambio%20tra%20gli%20Stati%20dell%E2%80%99AELS%20e%20la%20Turchia%20%282018%29.md) | Accordo di libero scambio del 25 giugno 2018 tra gli Stati dell’AELS e la Turchia |  | 2021-10-01 | 2021-10-01 ([RU 2021 558](https://fedlex.data.admin.ch/eli/oc/2021/558)) |
