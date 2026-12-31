@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 261](https://img.shields.io/badge/Atti-261-A3261F)
+![Atti: 262](https://img.shields.io/badge/Atti-262-A3261F)
 
 ## Atti
 
@@ -140,6 +140,7 @@
 | [412.101.221.36](412.101.221.36%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Droghiera-Droghiere%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 20 settembre 2010 sulla formazione professionale di base Droghiera/Droghiere con attestato federale di capacità (AFC) |  | 2011-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.37](412.101.221.37%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Muratrice%20CFP-Muratore%20CFP.md) | Ordinanza della SEFRI del 5 giugno 2024 sulla formazione professionale di base Muratrice CFP / Muratore CFP |  | 2025-01-01 | 2026-01-16 ([RU 2026 17](https://fedlex.data.admin.ch/eli/oc/2026/17)) |
 | [412.101.221.38](412.101.221.38%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Fumista%20AFC.md) | Ordinanza della SEFRI del 7 agosto 2023 sulla formazione professionale di base Fumista AFC |  | 2024-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.221.39](412.101.221.39%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Aiuto%20piastrellista%20CFP%20%282026%29.md) | Ordinanza della SEFRI del 4 giugno 2026 sulla formazione professionale di base Aiuto piastrellista CFP |  | 2027-01-01 | 2027-01-01 ([RU 2026 317](https://fedlex.data.admin.ch/eli/oc/2026/317)) |
 | [412.101.221.39](412.101.221.39%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Aiuto%20piastrellista%20con%20certificato%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 28 settembre 2010 sulla formazione professionale di base Aiuto piastrellista con certificato federale di formazione pratica (CFP) |  | 2011-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.40](412.101.221.40%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Operatrice%20informatica%20AFC-Operatore%E2%80%A6.md) | Ordinanza della SEFRI del 3 luglio 2025 sulla formazione professionale di base Operatrice informatica AFC / Operatore informatico AFC |  | 2026-01-01 | 2026-01-01 ([RU 2025 469](https://fedlex.data.admin.ch/eli/oc/2025/469)) |
 | [412.101.221.41](412.101.221.41%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20tecnica%20di%20pulizia%20CFP-Addetto%E2%80%A6.md) | Ordinanza della SEFRI del 3 novembre 2023 sulla formazione professionale di base Addetta tecnica di pulizia CFP / Addetto tecnico di pulizia CFP |  | 2024-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
