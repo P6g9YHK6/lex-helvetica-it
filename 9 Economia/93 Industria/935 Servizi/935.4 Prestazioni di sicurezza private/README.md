@@ -8,6 +8,6 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [935.41](935.41%20Legge%20federale%20sulle%20prestazioni%20di%20sicurezza%20private%20fornite%20all%27estero%20%28LPSP%29.md) | Legge federale del 27 settembre 2013 sulle prestazioni di sicurezza private fornite all'estero (LPSP) | LPSP | 2015-09-01 | 2021-12-01 ([RU 2021 650](https://fedlex.data.admin.ch/eli/oc/2021/650)) |
+| [935.41](935.41%20Legge%20federale%20sulle%20prestazioni%20di%20sicurezza%20private%20fornite%20all%27estero%20%28LPSP%29.md) | Legge federale del 27 settembre 2013 sulle prestazioni di sicurezza private fornite all'estero (LPSP) | LPSP | 2015-09-01 | 2027-01-01 ([RU 2026 605](https://fedlex.data.admin.ch/eli/oc/2026/605)) |
 | [935.411](935.411%20Ordinanza%20sulle%20prestazioni%20di%20sicurezza%20private%20fornite%20all%27estero%20%28OPSP%29.md) | Ordinanza del 24 giugno 2015 sulle prestazioni di sicurezza private fornite all'estero (OPSP) | OPSP | 2015-09-01 | 2023-09-01 ([RU 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
 | [935.412](935.412%20Ordinanza%20sul%20sistema%20di%20trattamento%20dei%20dati%20concernenti%20le%20prestazioni%20di%20sicurezza%20private%20%28ODPSP%29.md) | Ordinanza del 12 agosto 2015 sul sistema di trattamento dei dati concernenti le prestazioni di sicurezza private (ODPSP) | ODPSP | 2015-09-01 | 2024-01-01 ([RU 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
