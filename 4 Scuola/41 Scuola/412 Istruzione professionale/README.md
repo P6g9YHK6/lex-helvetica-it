@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 237](https://img.shields.io/badge/Atti-237-A3261F)
+![Atti: 238](https://img.shields.io/badge/Atti-238-A3261F)
 
 ## Atti
 
@@ -234,6 +234,7 @@
 | [412.101.61](412.101.61%20Ordinanza%20del%20DEFR%20concernente%20le%20esigenze%20minime%20per%20le%20scuole%20specializzate%20superiori%20%28OEM-SSS%29.md) | Ordinanza del DEFR dell' 11 settembre 2017 concernente le esigenze minime per le scuole specializzate superiori (OEM-SSS) | OEM-SSS | 2017-11-01 | 2026-10-01 ([RU 2026 360](https://fedlex.data.admin.ch/eli/oc/2026/360)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale%20federale%20%28Ordinanza%20sulla%20maturit%C3%A0%20professionale%2C%20OMPr%29.md) | Ordinanza del 13 giugno 2025 sulla maturità professionale federale (Ordinanza sulla maturità professionale, OMPr) | OMPr | 2026-03-01 | 2026-03-01 ([RU 2025 408](https://fedlex.data.admin.ch/eli/oc/2025/408)) |
 | [412.103.11](412.103.11%20Ordinanza%20della%20SEFRI%20sull%E2%80%99esame%20federale%20di%20maturit%C3%A0%20professionale%20%28OEFMP%29.md) | Ordinanza della SEFRI del 5 maggio 2022 sull’esame federale di maturità professionale (OEFMP) | OEFMP | 2022-10-01 | 2026-10-01 ([RU 2026 367](https://fedlex.data.admin.ch/eli/oc/2026/367)) |
+| [412.103.17](412.103.17%20Ordinanza%20della%20SEFRI%20sulla%20procedura%20per%20l%E2%80%99autorizzazione%20di%20esperimenti%20pilota%20e%20deroghe%20cantonali%E2%80%A6.md) | Ordinanza della SEFRI del 7 settembre 2026 sulla procedura per l’autorizzazione di esperimenti pilota e deroghe cantonali nel quadro del riconoscimento dei cicli di formazione per la maturità professionale federale |  | 2027-01-01 | 2027-01-01 ([RU 2026 487](https://fedlex.data.admin.ch/eli/oc/2026/487)) |
 | [412.105.1](412.105.1%20Ordinanza%20relativa%20al%20Quadro%20nazionale%20delle%20qualifiche%20per%20i%20titoli%20della%20formazione%E2%80%A6%20%28O%20QNQ%20FP%29.md) | Ordinanza del 27 agosto 2014 relativa al Quadro nazionale delle qualifiche per i titoli della formazione professionale (O QNQ FP) | O QNQ FP | 2014-10-01 | 2014-10-01 ([RU 2014 2819](https://fedlex.data.admin.ch/eli/oc/2014/488)) |
 | [412.105.12](412.105.12%20Ordinanza%20della%20SEFRI%20relativa%20all%27elenco%20dei%20titoli%20della%20formazione%20professionale%20classificati%20nel%E2%80%A6.md) | Ordinanza della SEFRI dell' 11 maggio 2015 relativa all'elenco dei titoli della formazione professionale classificati nel Quadro nazionale delle qualifiche per i titoli della formazione professionale |  | 2015-06-01 | 2026-08-01 ([RU 2026 346](https://fedlex.data.admin.ch/eli/oc/2026/346)) |
 | [412.106](412.106%20Legge%20federale%20sulla%20Scuola%20universitaria%20federale%20per%20la%20formazione%20professionale%20%28Legge%20sulla%20SUFFP%29.md) | Legge federale del 25 settembre 2020 sulla Scuola universitaria federale per la formazione professionale (Legge sulla SUFFP) |  | 2021-08-01 | 2023-09-01 ([RU 2021 414](https://fedlex.data.admin.ch/eli/oc/2021/414)) |
