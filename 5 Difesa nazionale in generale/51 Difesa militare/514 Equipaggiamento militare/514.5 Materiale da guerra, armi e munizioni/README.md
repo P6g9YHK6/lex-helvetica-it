@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [514.51](514.51%20Legge%20federale%20sul%20materiale%20bellico%20%28LMB%29.md) | Legge federale del 13 dicembre 1996 sul materiale bellico (LMB) | LMB | 1998-04-01 | 2023-09-01 ([RU 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
+| [514.51](514.51%20Legge%20federale%20sul%20materiale%20bellico%20%28LMB%29.md) | Legge federale del 13 dicembre 1996 sul materiale bellico (LMB) | LMB | 1998-04-01 | 2027-01-01 ([RU 2026 605](https://fedlex.data.admin.ch/eli/oc/2026/605)) |
 | [514.511](514.511%20Ordinanza%20concernente%20il%20materiale%20bellico%20%28Ordinanza%20sul%20materiale%20bellico%2C%20OMB%29.md) | Ordinanza del 25 febbraio 1998 concernente il materiale bellico (Ordinanza sul materiale bellico, OMB) | OMB | 1998-04-01 | 2026-07-01 ([RU 2026 310](https://fedlex.data.admin.ch/eli/oc/2026/310)) |
 | [514.52](514.52%20Decreto%20federale%20concernente%20l%E2%80%99acquisto%20di%20nuovi%20aerei%20da%20combattimento.md) | Decreto federale del 20 dicembre 2019 concernente l’acquisto di nuovi aerei da combattimento |  | 2020-09-27 | 2020-09-27 ([RU 2022 332](https://fedlex.data.admin.ch/eli/oc/2022/332)) |
 | [514.54](514.54%20Legge%20federale%20sulle%20armi%2C%20gli%20accessori%20di%20armi%20e%20le%20munizioni%20%28Legge%20sulle%20armi%2C%20LArm%29.md) | Legge federale del 20 giugno 1997 sulle armi, gli accessori di armi e le munizioni (Legge sulle armi, LArm) | LArm | 1999-01-01 | 2023-09-01 ([RU 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
