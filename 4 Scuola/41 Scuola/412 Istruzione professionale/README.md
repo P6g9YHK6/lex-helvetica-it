@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 262](https://img.shields.io/badge/Atti-262-A3261F)
+![Atti: 263](https://img.shields.io/badge/Atti-263-A3261F)
 
 ## Atti
 
@@ -167,6 +167,7 @@
 | [412.101.221.62](412.101.221.62%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Artigiana%20del%20cuoio%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 5 maggio 2011 sulla formazione professionale di base Artigiana del cuoio e dei tessili/Artigiano del cuoio e dei tessili con attestato federale di capacità (AFC) |  | 2012-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.63](412.101.221.63%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Tecnologa%20del%20latte-Tecnologo%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI dell' 11 ottobre 2019 sulla formazione professionale di base Tecnologa del latte/Tecnologo del latte con attestato federale di capacità (AFC) |  | 2020-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.64](412.101.221.64%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Cartaia-Cartaio%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 17 agosto 2011 sulla formazione professionale di base Cartaia/Cartaio con attestato federale di capacità (AFC) |  | 2012-01-01 | 2024-10-01 ([RU 2024 448](https://fedlex.data.admin.ch/eli/oc/2024/448)) |
+| [412.101.221.65](412.101.221.65%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Vetraia%20AFC-Vetraio%20AFC%20%282026%29.md) | Ordinanza della SEFRI del 20 giugno 2026 sulla formazione professionale di base Vetraia AFC / Vetraio AFC |  | 2027-01-01 | 2027-01-01 ([RU 2026 365](https://fedlex.data.admin.ch/eli/oc/2026/365)) |
 | [412.101.221.65](412.101.221.65%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Vetraia-Vetraio%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 18 agosto 2011 sulla formazione professionale di base Vetraia/Vetraio con attestato federale di capacità (AFC) |  | 2012-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.66](412.101.221.66%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Ottico%20per%20strumenti%20di%20precisione%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 16 agosto 2011 sulla formazione professionale di base Ottico per strumenti di precisione con attestato federale di capacità (AFC) |  | 2012-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.67](412.101.221.67%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Operatrice-Operatore%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 16 agosto 2011 sulla formazione professionale di base Operatrice/Operatore per la promozione dell'attività fisica e della salute AFC con attestato federale di capacità (AFC) |  | 2012-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
