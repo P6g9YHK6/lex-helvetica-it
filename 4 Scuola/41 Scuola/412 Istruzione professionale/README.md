@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 264](https://img.shields.io/badge/Atti-264-A3261F)
+![Atti: 265](https://img.shields.io/badge/Atti-265-A3261F)
 
 ## Atti
 
@@ -85,6 +85,7 @@
 | [412.101.220.82](412.101.220.82%20Ordinanza%20della%20SEFRI%20d%27abrogazione%20del%20regolamento%20concernente%20il%20tirocinio%20e%20l%27esame%20finale%E2%80%A6.md) | Ordinanza della SEFRI del 23 aprile 2008 d'abrogazione del regolamento concernente il tirocinio e l'esame finale di tirocinio degli impiegati di aerotrasporti e del relativo programma d'insegnamento professionale |  | 2009-01-01 | 2013-01-01 ([RU 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.83](412.101.220.83%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20delle%20professioni%20con%20AFC%20nel%20campo%E2%80%A6.md) | Ordinanza della SEFRI del 23 maggio 2025 sulla formazione professionale di base delle professioni con AFC nel campo professionale «agricoltura» |  | 2026-01-01 | 2026-01-01 ([RU 2025 367](https://fedlex.data.admin.ch/eli/oc/2025/367)) |
 | [412.101.220.84](412.101.220.84%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Ortopedica-Ortopedico%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 12 giugno 2008 sulla formazione professionale di base Ortopedica/Ortopedico con attestato federale di capacità (AFC) |  | 2009-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.220.84](412.101.220.84%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Tecnica%20ortopedica%20AFC-Tecnico%E2%80%A6%20%282026%29.md) | Ordinanza della SEFRI del 13 agosto 2026 sulla formazione professionale di base Tecnica ortopedica AFC / Tecnico ortopedico AFC |  | 2027-01-01 | 2027-01-01 ([RU 2026 445](https://fedlex.data.admin.ch/eli/oc/2026/445)) |
 | [412.101.220.85](412.101.220.85%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Gestrice-Gestore%20dell%E2%80%99informazione%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 5 luglio 2021 sulla formazione professionale di base Gestrice/Gestore dell’informazione e della documentazione con attestato federale di capacità (AFC) |  | 2022-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.220.86](412.101.220.86%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Progettista%20meccanica%20AFC-Progettista%E2%80%A6.md) | Ordinanza della SEFRI del 29 agosto 2025 sulla formazione professionale di base Progettista meccanica AFC / Progettista meccanico AFC |  | 2026-01-01 | 2026-01-01 ([RU 2025 570](https://fedlex.data.admin.ch/eli/oc/2025/570)) |
 | [412.101.220.87](412.101.220.87%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Aiuto%20meccanica%20CFP-Aiuto%20meccanico%20CFP.md) | Ordinanza della SEFRI del 29 agosto 2025 sulla formazione professionale di base Aiuto meccanica CFP / Aiuto meccanico CFP |  | 2026-01-01 | 2026-01-01 ([RU 2025 571](https://fedlex.data.admin.ch/eli/oc/2025/571)) |
