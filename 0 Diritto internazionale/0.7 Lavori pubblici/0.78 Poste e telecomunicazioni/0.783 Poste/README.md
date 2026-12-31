@@ -8,7 +8,7 @@
 
 | RS | Titolo | Abbreviazione | In vigore dal | Ultima modifica |
 |---|---|---|---|---|
-| [0.783.51](0.783.51%20Costituzione%20dell%27Unione%20postale%20universale%20%281964%29.md) | Costituzione dell'Unione postale universale del 10 luglio 1964 |  | 1966-01-01 | 2024-07-16 ([RU 2024 364](https://fedlex.data.admin.ch/eli/oc/2024/364)) |
+| [0.783.51](0.783.51%20Costituzione%20dell%27Unione%20postale%20universale%20%281964%29.md) | Costituzione dell'Unione postale universale del 10 luglio 1964 |  | 1966-01-01 | 2027-01-01 ([RU 2026 335](https://fedlex.data.admin.ch/eli/oc/2026/335)) |
 | [0.783.511](0.783.511%20Regolamento%20generale%20dell%27Unione%20postale%20universale%20%282012%29.md) | Regolamento generale dell' 11 ottobre 2012 dell'Unione postale universale |  | 2014-01-01 | 2027-01-01 ([RU 2026 211](https://fedlex.data.admin.ch/eli/oc/2026/211)) |
 | [0.783.52](0.783.52%20Convenzione%20postale%20universale%20%282021%29.md) | Convenzione postale universale del 26 agosto 2021 |  | 2022-10-07 | 2027-01-01 ([RU 2026 219](https://fedlex.data.admin.ch/eli/oc/2026/219)) |
 | [0.783.523](0.783.523%20Accordo%20concernente%20il%20servizio%20di%20pagamento%20postale%20%282021%29.md) | Accordo del 26 agosto 2021 concernente il servizio di pagamento postale |  | 2022-10-07 | 2024-04-29 ([RU 2024 301](https://fedlex.data.admin.ch/eli/oc/2024/301)) |
