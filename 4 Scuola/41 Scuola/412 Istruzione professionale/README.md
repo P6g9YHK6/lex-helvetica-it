@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 239](https://img.shields.io/badge/Atti-239-A3261F)
+![Atti: 240](https://img.shields.io/badge/Atti-240-A3261F)
 
 ## Atti
 
@@ -86,7 +86,8 @@
 | [412.101.220.91](412.101.220.91%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Operatrice%20in%20automazione%20AFC-Operatore%E2%80%A6.md) | Ordinanza della SEFRI del 29 agosto 2025 sulla formazione professionale di base Operatrice in automazione AFC / Operatore in automazione AFC |  | 2026-01-01 | 2026-01-01 ([RU 2025 575](https://fedlex.data.admin.ch/eli/oc/2025/575)) |
 | [412.101.220.92](412.101.220.92%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Montatrice%20in%20automazione%20AFC-Montatore%E2%80%A6.md) | Ordinanza della SEFRI del 29 agosto 2025 sulla formazione professionale di base Montatrice in automazione AFC / Montatore in automazione AFC |  | 2026-01-01 | 2026-01-01 ([RU 2025 576](https://fedlex.data.admin.ch/eli/oc/2025/576)) |
 | [412.101.220.93](412.101.220.93%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Fabbro%20maniscalco%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI dell' 11 novembre 2008 sulla formazione professionale di base Fabbro maniscalco con attestato federale di capacità (AFC) |  | 2009-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
-| [412.101.220.94](412.101.220.94%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Libraia-Libraio%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 14 novembre 2008 sulla formazione professionale di base Libraia/Libraio con attestato federale di capacità (AFC) |  | 2009-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.220.94](412.101.220.94%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Libraia%20AFC-Libraio%20AFC.md) | Ordinanza della SEFRI del 1° ottobre 2026 sulla formazione professionale di base Libraia AFC / Libraio AFC |  | 2027-01-01 | 2027-01-01 ([RU 2026 523](https://fedlex.data.admin.ch/eli/oc/2026/523)) |
+| [412.101.220.94](412.101.220.94%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Libraia-Libraio%20con%20attestato%E2%80%A6%20%28AFC%29%20%282008%29.md) | Ordinanza della SEFRI del 14 novembre 2008 sulla formazione professionale di base Libraia/Libraio con attestato federale di capacità (AFC) |  | 2009-01-01 | - |
 | [412.101.220.95](412.101.220.95%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alle%20attivit%C3%A0%20agricole%E2%80%A6.md) | Ordinanza della SEFRI del 22 maggio 2026 sulla formazione professionale di base Addetta alle attività agricole CFP / Addetto alle attività agricole CFP |  | 2027-01-01 | 2027-01-01 ([RU 2026 293](https://fedlex.data.admin.ch/eli/oc/2026/293)) |
 | [412.101.220.95](412.101.220.95%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alle%20attivit%C3%A0%E2%80%A6%20%28CFP%29%20%282008%29.md) | Ordinanza della SEFRI del 14 novembre 2008 sulla formazione professionale di base Addetta alle attività agricole/Addetto alle attività agricole con certificato federale di formazione pratica (CFP) |  | 2009-01-01 | - |
 | [412.101.220.96](412.101.220.96%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Operatrice%20sociosanitaria%20AFC-Operatore%E2%80%A6.md) | Ordinanza della SEFRI del 13 agosto 2026 sulla formazione professionale di base Operatrice sociosanitaria AFC / Operatore sociosanitario AFC |  | 2027-01-01 | 2027-01-01 ([RU 2026 446](https://fedlex.data.admin.ch/eli/oc/2026/446)) |
