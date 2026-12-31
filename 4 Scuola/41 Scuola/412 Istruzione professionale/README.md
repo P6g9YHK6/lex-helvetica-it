@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 273](https://img.shields.io/badge/Atti-273-A3261F)
+![Atti: 274](https://img.shields.io/badge/Atti-274-A3261F)
 
 ## Atti
 
@@ -221,6 +221,7 @@
 | [412.101.222.08](412.101.222.08%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Aiuto%20pittrice-Aiuto%20pittore%20con%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 22 luglio 2014 sulla formazione professionale di base Aiuto pittrice/Aiuto pittore con certificato federale di formazione pratica (CFP) |  | 2015-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.09](412.101.222.09%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Gessatrice%20AFC-Gessatore%20AFC%20%282026%29.md) | Ordinanza della SEFRI del 1° ottobre 2026 sulla formazione professionale di base Gessatrice AFC / Gessatore AFC |  | 2027-01-01 | 2027-01-01 ([RU 2026 565](https://fedlex.data.admin.ch/eli/oc/2026/565)) |
 | [412.101.222.09](412.101.222.09%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Gessatrice-costruttrice%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 22 luglio 2014 sulla formazione professionale di base Gessatrice-costruttrice a secco/Gessatore costruttore a secco con attestato federale di capacità (AFC) |  | 2015-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.222.10](412.101.222.10%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Aiuto%20gessatrice%20CFP-Aiuto%20gessatore%E2%80%A6%20%282026%29.md) | Ordinanza della SEFRI del 1° ottobre 2026 sulla formazione professionale di base Aiuto gessatrice CFP / Aiuto gessatore CFP |  | 2027-01-01 | 2027-01-01 ([RU 2026 566](https://fedlex.data.admin.ch/eli/oc/2026/566)) |
 | [412.101.222.10](412.101.222.10%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Aiuto%20gessatrice-Aiuto%20gessatore%20con%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 22 luglio 2014 sulla formazione professionale di base Aiuto gessatrice/Aiuto gessatore con certificato federale di formazione pratica (CFP) |  | 2015-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.11](412.101.222.11%20Ordinanza%20della%20SEFRI%20d%27abrogazione%20del%20regolamento%20concernente%20il%20tirocinio%20e%20l%27esame%20finale%E2%80%A6.md) | Ordinanza della SEFRI del 22 luglio 2014 d'abrogazione del regolamento concernente il tirocinio e l'esame finale di tirocinio nella professione di gessatore-pittore |  | 2015-01-01 | 2015-01-01 ([RU 2014 2627](https://fedlex.data.admin.ch/eli/oc/2014/466)) |
 | [412.101.222.12](412.101.222.12%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20operatrice%20di%20edifici%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 15 marzo 2022 sulla formazione professionale di base Addetta operatrice di edifici e infrastrutture / Addetto operatore di edifici e infrastrutture con certificato federale di formazione pratica (CFP) |  | 2023-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
