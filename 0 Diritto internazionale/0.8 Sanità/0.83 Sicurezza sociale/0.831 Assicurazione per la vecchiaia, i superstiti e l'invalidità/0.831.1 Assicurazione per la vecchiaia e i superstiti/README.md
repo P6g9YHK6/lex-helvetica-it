@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 118](https://img.shields.io/badge/Atti-118-A3261F)
+![Atti: 119](https://img.shields.io/badge/Atti-119-A3261F)
 
 ## Atti
 
@@ -24,6 +24,7 @@
 | [0.831.109.136.2](0.831.109.136.2%20Convenzione%20tra%20la%20Confederazione%20Svizzera%2C%20la%20Repubblica%20federale%E2%80%A6%20%28con%20All.%20e%20Protocollo%20finale%29.md) | Convenzione del 9 dicembre 1977 tra la Confederazione Svizzera, la Repubblica federale di Germania, il Principato del Liechtenstein e la Repubblica d'Austria sulla sicurezza sociale (con All. e Protocollo finale) |  | 1980-11-01 | 1983-12-12 ([RU 1980 1606](https://fedlex.data.admin.ch/eli/oc/1980/1606_1606_1606)) |
 | [0.831.109.136.21](0.831.109.136.21%20Convenzione%20completiva%20della%20Convenzione%20tra%20la%20Repubblica%20di%20Germania%2C%20il%20Principato%E2%80%A6%20%281982%29.md) | Convenzione completiva dell'8 ottobre 1982 della Convenzione del 9 dicembre 1977 tra la Repubblica di Germania, il Principato del Liechtenstein, la Repubblica d'Austria e la Confederazione Svizzera nell'ambito della sicurezza sociale |  | 1983-12-12 | 1983-12-12 ([RU 1984 20](https://fedlex.data.admin.ch/eli/oc/1984/20_20_20)) |
 | [0.831.109.136.22](0.831.109.136.22%20Accordo%20amministrativo%20sull%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%E2%80%A6%20%281979%29.md) | Accordo amministrativo del 28 marzo 1979 sull'applicazione della Convenzione di sicurezza sociale del 9 dicembre 1977 tra la Repubblica federale di Germania, il Principato del Liechtenstein, la Repubblica d'Austria e la Confederazione Svizzera |  | 1980-11-01 | 1980-11-01 ([RU 1980 1625](https://fedlex.data.admin.ch/eli/oc/1980/1625_1625_1625)) |
+| [0.831.109.154.1](0.831.109.154.1%20Convenzione%20di%20sicurezza%20sociale%20con%20la%20Repubblica%20Argentina%20%282024%29.md) | Convenzione di sicurezza sociale del 27 maggio 2024 tra la Confederazione Svizzera e la Repubblica Argentina |  | 2027-01-01 | 2027-01-01 ([RU 2026 554](https://fedlex.data.admin.ch/eli/oc/2026/554)) |
 | [0.831.109.158.1](0.831.109.158.1%20Convenzione%20di%20sicurezza%20sociale%20con%20l%27Australia%20%282006%29.md) | Convenzione di sicurezza sociale del 9 ottobre 2006 tra la Confederazione svizzera e l'Australia |  | 2008-01-01 | 2008-01-01 ([RU 2007 7181](https://fedlex.data.admin.ch/eli/oc/2007/940)) |
 | [0.831.109.158.11](0.831.109.158.11%20Accordo%20amministrativo%20concernente%20l%27applicazione%20della%20Convenzione%20di%20sicurezza%20sociale%20con%E2%80%A6%20%282007%29.md) | Accordo amministrativo del 7 dicembre 2007 concernente l'applicazione della Convenzione di sicurezza sociale tra la Confederazione svizzera e l'Australia |  | 2008-01-01 | 2008-01-01 ([RU 2009 329](https://fedlex.data.admin.ch/eli/oc/2009/55)) |
 | [0.831.109.163.1](0.831.109.163.1%20Convenzione%20con%20la%20Repubblica%20d%27Austria%20sulla%20sicurezza%20sociale%20%28con%20Protocollo%20finale%29.md) | Convenzione del 15 novembre 1967 tra la Confederazione Svizzera e la Repubblica d'Austria sulla sicurezza sociale (con Protocollo finale) |  | 1969-01-01 | 1998-07-01 ([RU 1969 11](https://fedlex.data.admin.ch/eli/oc/1969/10_11_11)) |
