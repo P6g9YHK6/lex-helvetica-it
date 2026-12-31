@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 26](https://img.shields.io/badge/Atti-26-A3261F)
+![Atti: 27](https://img.shields.io/badge/Atti-27-A3261F)
 
 ## Atti
 
@@ -23,6 +23,7 @@
 | [642.118.3](642.118.3%20Ordinanza%20del%20DFF%20sulla%20deduzione%20di%20spese%20professionali%20particolari%20di%20espatriati%20ai%20fini%E2%80%A6.md) | Ordinanza del DFF del 3 ottobre 2000 sulla deduzione di spese professionali particolari di espatriati ai fini dell'imposta federale diretta (Ordinanza concernente gli espatriati, Oespa) | Oespa | 2001-01-01 | 2021-01-01 ([RU 2018 1829](https://fedlex.data.admin.ch/eli/oc/2018/274)) |
 | [642.119.2](642.119.2%20Ordinanza%20del%20DFF%20sulla%20compensazione%20degli%20effetti%20della%20progressione%20a%20freddo%20per%20le%20persone%E2%80%A6%20%282024%29.md) | Ordinanza del DFF del 22 agosto 2024 sulla compensazione degli effetti della progressione a freddo per le persone fisiche in materia di imposta federale diretta (Ordinanza sulla progressione a freddo, OPFr) | OPFr | 2025-01-01 | 2025-01-01 ([RU 2024 479](https://fedlex.data.admin.ch/eli/oc/2024/479)) |
 | [642.119.2](642.119.2%20Ordinanza%20del%20DFF%20sulla%20compensazione%20degli%20effetti%20della%20progressione%20a%20freddo%20per%20le%20persone%E2%80%A6%20%282025%29.md) | Ordinanza del DFF del 10 settembre 2025 sulla compensazione degli effetti della progressione a freddo per le persone fisiche in materia di imposta federale diretta (Ordinanza sulla progressione a freddo, OPFr) | OPFr | 2026-01-01 | 2026-01-01 ([RU 2025 579](https://fedlex.data.admin.ch/eli/oc/2025/579)) |
+| [642.119.2](642.119.2%20Ordinanza%20del%20DFF%20sulla%20compensazione%20degli%20effetti%20della%20progressione%20a%20freddo%20per%20le%20persone%E2%80%A6.md) | Ordinanza del DFF dell'11 settembre 2026 sulla compensazione degli effetti della progressione a freddo per le persone fisiche in materia di imposta federale diretta (Ordinanza sulla progressione a freddo, OPFr) | OPFr | 2027-01-01 | 2027-01-01 ([RU 2026 486](https://fedlex.data.admin.ch/eli/oc/2026/486)) |
 | [642.121](642.121%20Ordinanza%20del%20DFF%20concernente%20l%27esame%20delle%20domande%20di%20condono%E2%80%A6%20%28Ordinanza%20sul%20condono%20dell%27imposta%29.md) | Ordinanza del DFF del 12 giugno 2015 concernente l'esame delle domande di condono dell'imposta federale diretta (Ordinanza sul condono dell'imposta) |  | 2016-01-01 | 2016-01-01 ([RU 2015 1895](https://fedlex.data.admin.ch/eli/oc/2015/364)) |
 | [642.123](642.123%20Ordinanza%20sull%27imposizione%20secondo%20il%20dispendio%20nell%27imposta%20federale%20diretta.md) | Ordinanza del 20 febbraio 2013 sull'imposizione secondo il dispendio nell'imposta federale diretta |  | 2016-01-01 | 2016-01-01 ([RU 2013 787](https://fedlex.data.admin.ch/eli/oc/2013/157)) |
 | [642.124](642.124%20Ordinanza%20del%20DFF%20sulla%20scadenza%20e%20gli%20interessi%20nell%27imposta%20federale%20diretta.md) | Ordinanza del DFF del 10 dicembre 1992 sulla scadenza e gli interessi nell'imposta federale diretta |  | 1995-01-01 | 2022-01-01 ([RU 2021 432](https://fedlex.data.admin.ch/eli/oc/2021/432)) |
