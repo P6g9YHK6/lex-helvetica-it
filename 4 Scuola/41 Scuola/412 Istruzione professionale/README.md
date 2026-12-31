@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 234](https://img.shields.io/badge/Atti-234-A3261F)
+![Atti: 235](https://img.shields.io/badge/Atti-235-A3261F)
 
 ## Atti
 
@@ -227,6 +227,7 @@
 | [412.101.222.41](412.101.222.41%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Impiegata%20del%20settore%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 6 luglio 2023 sulla formazione professionale di base Impiegata del settore alberghiero-economia domestica / Impiegato del settore alberghiero-economia domestica con attestato federale di capacità (AFC) |  | 2023-10-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.42](412.101.222.42%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Assistente%20di%20manutenzione%20per%20veicoli%E2%80%A6.md) | Ordinanza della SEFRI del 13 agosto 2024 sulla formazione professionale di base Assistente di manutenzione per veicoli a due ruote CFP |  | 2024-10-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.43](412.101.222.43%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20di%20gastronomia%20standardizzata%E2%80%A6.md) | Ordinanza della SEFRI del 4 ottobre 2024 sulla formazione professionale di base Addetta di gastronomia standardizzata CFP / Addetto di gastronomia standardizzata CFP |  | 2025-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.222.44](412.101.222.44%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Aiuto%20vetraia%20CFP-Aiuto%20vetraio%20CFP.md) | Ordinanza della SEFRI del 20 giugno 2026 sulla formazione professionale di base Aiuto vetraia CFP / Aiuto vetraio CFP |  | 2027-01-01 | 2027-01-01 ([RU 2026 366](https://fedlex.data.admin.ch/eli/oc/2026/366)) |
 | [412.101.241](412.101.241%20Ordinanza%20della%20SEFRI%20sulle%20prescrizioni%20minime%20in%20materia%20di%20cultura%20generale%20nella%20formazione%E2%80%A6.md) | Ordinanza della SEFRI del 9 aprile 2025 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base |  | 2026-01-01 | 2026-01-01 ([RU 2025 263](https://fedlex.data.admin.ch/eli/oc/2025/263)) |
 | [412.101.61](412.101.61%20Ordinanza%20del%20DEFR%20concernente%20le%20esigenze%20minime%20per%20le%20scuole%20specializzate%20superiori%20%28OEM-SSS%29.md) | Ordinanza del DEFR dell' 11 settembre 2017 concernente le esigenze minime per le scuole specializzate superiori (OEM-SSS) | OEM-SSS | 2017-11-01 | 2026-10-01 ([RU 2026 360](https://fedlex.data.admin.ch/eli/oc/2026/360)) |
 | [412.103.1](412.103.1%20Ordinanza%20sulla%20maturit%C3%A0%20professionale%20federale%20%28Ordinanza%20sulla%20maturit%C3%A0%20professionale%2C%20OMPr%29.md) | Ordinanza del 13 giugno 2025 sulla maturità professionale federale (Ordinanza sulla maturità professionale, OMPr) | OMPr | 2026-03-01 | 2026-03-01 ([RU 2025 408](https://fedlex.data.admin.ch/eli/oc/2025/408)) |
