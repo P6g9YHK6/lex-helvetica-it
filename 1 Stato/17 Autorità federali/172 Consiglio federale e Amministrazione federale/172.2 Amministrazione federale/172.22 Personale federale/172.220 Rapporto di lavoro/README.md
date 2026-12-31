@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 44](https://img.shields.io/badge/Atti-44-A3261F)
+![Atti: 45](https://img.shields.io/badge/Atti-45-A3261F)
 
 ## Atti
 
@@ -22,7 +22,8 @@
 | [172.220.111.343.2](172.220.111.343.2%20Ordinanza%20del%20DFI%20sulla%20valutazione%20delle%20funzioni%20speciali%20nel%20DFI%20%28Ordinanza%20del%20DFI%E2%80%A6.md) | Ordinanza del DFI del 28 marzo 2002 sulla valutazione delle funzioni speciali nel DFI (Ordinanza del DFI sulla valutazione delle funzioni) |  | 2002-04-01 | 2003-07-01 ([RU 2003 2128](https://fedlex.data.admin.ch/eli/oc/2003/312)) |
 | [172.220.111.343.3](172.220.111.343.3%20Ordinanza%20del%20DFAE%20concernente%20l%27ordinanza%20sul%20personale%20federale%20%28O-OPers-DFAE%29.md) | Ordinanza del DFAE del 20 settembre 2002 concernente l'ordinanza sul personale federale (O-OPers-DFAE) | O-OPers-DFAE | 2002-10-01 | 2027-01-01 ([RU 2026 593](https://fedlex.data.admin.ch/eli/oc/2026/593)) |
 | [172.220.111.35](172.220.111.35%20Ordinanza%20concernente%20il%20pensionamento%20in%20particolari%20categorie%20di%20personale%20%28OPPCPers%29.md) | Ordinanza del 20 febbraio 2013 concernente il pensionamento in particolari categorie di personale (OPPCPers) | OPPCPers | 2013-04-01 | 2027-01-01 ([RU 2026 309](https://fedlex.data.admin.ch/eli/oc/2026/309)) |
-| [172.220.111.4](172.220.111.4%20Ordinanza%20sulla%20protezione%20dei%20dati%20personali%20del%20personale%20federale%20%28OPDPers%29.md) | Ordinanza del 22 novembre 2017 sulla protezione dei dati personali del personale federale (OPDPers) | OPDPers | 2018-01-01 | 2025-02-01 ([RU 2025 6](https://fedlex.data.admin.ch/eli/oc/2025/6)) |
+| [172.220.111.4](172.220.111.4%20Ordinanza%20sulla%20protezione%20dei%20dati%20personali%20del%20personale%20federale%20%28OPDPers%29%20%282017%29.md) | Ordinanza del 22 novembre 2017 sulla protezione dei dati personali del personale federale (OPDPers) | OPDPers | 2018-01-01 | - |
+| [172.220.111.4](172.220.111.4%20Ordinanza%20sulla%20protezione%20dei%20dati%20personali%20del%20personale%20federale%20%28OPDPers%29.md) | Ordinanza dell'11 novembre 2026 sulla protezione dei dati personali del personale federale (OPDPers) | OPDPers | 2027-01-01 | 2027-01-01 ([RU 2026 677](https://fedlex.data.admin.ch/eli/oc/2026/677)) |
 | [172.220.111.42](172.220.111.42%20Ordinanza%20sull%27elaborazione%20di%20dati%20personali%20nell%27Intranet%20e%20nell%27Extranet%E2%80%A6%20%28Ordinanza%20Web%20DFAE%29.md) | Ordinanza del 5 novembre 2014 sull'elaborazione di dati personali nell'Intranet e nell'Extranet del DFAE (Ordinanza Web DFAE) |  | 2014-12-01 | 2024-01-01 ([RU 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
 | [172.220.111.9](172.220.111.9%20Ordinanza%20sul%20personale%20impiegato%20per%20la%20promozione%20della%20pace%2C%20il%20rafforzamento%E2%80%A6%20%28OPers-PRA%29.md) | Ordinanza del 2 dicembre 2005 sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell'uomo e l'aiuto umanitario (OPers-PRA) | OPers-PRA | 2006-01-01 | 2026-01-01 ([RU 2025 569](https://fedlex.data.admin.ch/eli/oc/2025/569)) |
 | [172.220.111.91](172.220.111.91%20Ordinanza%20del%20DDPS%20sul%20personale%20impiegato%20per%20la%20promozione%20della%20pace%E2%80%A6%20%28OPers-PRA-DDPS%29.md) | Ordinanza del DDPS del 30 novembre 2017 sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell'uomo e l'aiuto umanitario (OPers-PRA-DDPS) | OPers-PRA-DDPS | 2018-01-01 | 2023-01-01 ([RU 2022 795](https://fedlex.data.admin.ch/eli/oc/2022/795)) |
