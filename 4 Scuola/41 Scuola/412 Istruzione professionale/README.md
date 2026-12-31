@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 267](https://img.shields.io/badge/Atti-267-A3261F)
+![Atti: 268](https://img.shields.io/badge/Atti-268-A3261F)
 
 ## Atti
 
@@ -112,6 +112,7 @@
 | [412.101.221.06](412.101.221.06%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Cuoca-Cuoco%20con%20attestato%20federale%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 20 giugno 2023 sulla formazione professionale di base Cuoca/Cuoco con attestato federale di capacità (AFC) |  | 2024-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.07](412.101.221.07%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Assistente%20di%20studio%20medico%20con%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 15 marzo 2018 sulla formazione professionale di base Assistente di studio medico con attestato federale di capacità (AFC) |  | 2019-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.08](412.101.221.08%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Campo%20professionale%20%C2%ABcreazione%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 9 luglio 2021 sulla formazione professionale di base Campo professionale «creazione di gioielli e oggetti» con attestato federale di capacità (AFC) |  | 2022-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.221.09](412.101.221.09%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Guardiana%20di%20animali%20AFC-Guardiano%E2%80%A6%20%282026%29.md) | Ordinanza della SEFRI del 18 settembre 2026 sulla formazione professionale di base Guardiana di animali AFC / Guardiano di animali AFC |  | 2027-01-01 | 2027-01-01 ([RU 2026 506](https://fedlex.data.admin.ch/eli/oc/2026/506)) |
 | [412.101.221.09](412.101.221.09%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Guardiana%20di%20animali-Guardiano%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI dell' 8 luglio 2009 sulla formazione professionale di base Guardiana di animali/Guardiano di animali con attestato federale di capacità (AFC) |  | 2010-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.10](412.101.221.10%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Grafica-Grafico%20con%20attestato%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 16 agosto 2022 sulla formazione professionale di base Grafica/Grafico con attestato federale di capacità (AFC) |  | 2023-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.11](412.101.221.11%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Polydesigner%203D%20AFC.md) | Ordinanza della SEFRI del 30 maggio 2024 sulla formazione professionale di base Polydesigner 3D AFC |  | 2025-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
