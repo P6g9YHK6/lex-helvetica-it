@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 14](https://img.shields.io/badge/Atti-14-A3261F)
+![Atti: 15](https://img.shields.io/badge/Atti-15-A3261F)
 
 ## Atti
 
@@ -17,6 +17,7 @@
 | [952.033.11](952.033.11%20Ordinanza%20della%20FINMA%20sul%20%C2%ABleverage%20ratio%C2%BB%20e%20i%20rischi%20operativi%20delle%20banche%20e%20delle%E2%80%A6%20%28OLRO-FINMA%29.md) | Ordinanza della FINMA del 6 marzo 2024 sul «leverage ratio» e i rischi operativi delle banche e delle società di intermediazione mobiliare (OLRO-FINMA) | OLRO-FINMA | 2025-01-01 | 2025-01-01 ([RU 2024 140](https://fedlex.data.admin.ch/eli/oc/2024/140)) |
 | [952.033.21](952.033.21%20Ordinanza%20della%20FINMA%20sui%20rischi%20di%20credito%20delle%20banche%20e%20delle%20societ%C3%A0%E2%80%A6%20%28OCre-FINMA%29.md) | Ordinanza della FINMA del 6 marzo 2024 sui rischi di credito delle banche e delle società di intermediazione mobiliare (OCre-FINMA) | OCre-FINMA | 2025-01-01 | 2026-10-05 ([RU 2026 508](https://fedlex.data.admin.ch/eli/oc/2026/508)) |
 | [952.033.41](952.033.41%20Ordinanza%20della%20FINMA%20sui%20rischi%20di%20mercato%20delle%20banche%20e%20delle%20societ%C3%A0%E2%80%A6%20%28OMer-FINMA%29.md) | Ordinanza della FINMA del 6 marzo 2024 sui rischi di mercato delle banche e delle società di intermediazione mobiliare (OMer-FINMA) | OMer-FINMA | 2025-01-01 | 2025-01-01 ([RU 2024 142](https://fedlex.data.admin.ch/eli/oc/2024/142)) |
+| [952.034.1](952.034.1%20Ordinanza%20della%20FINMA%20dell%E2%80%998%20maggio%202026%20sulla%20ripartizione%20dei%20rischi%20delle%20banche%20e%20delle%E2%80%A6%20%28ORR-FINMA%29.md) | Ordinanza della FINMA dell’8 maggio 2026 sulla ripartizione dei rischi delle banche e delle società di intermediazione mobiliare (ORR-FINMA) | ORR-FINMA | 2027-01-01 | 2027-01-01 ([RU 2026 247](https://fedlex.data.admin.ch/eli/oc/2026/247)) |
 | [952.05](952.05%20Ordinanza%20della%20FINMA%20sulla%20procedura%20di%20insolvenza%20degli%20istituti%20del%20mercato%20finanziario%E2%80%A6.md) | Ordinanza della FINMA del 20 agosto 2025 sulla procedura di insolvenza degli istituti del mercato finanziario (Ordinanza FINMA sull’insolvenza, OIns–FINMA) | OIns–FINMA | 2025-10-01 | 2025-10-01 ([RU 2025 557](https://fedlex.data.admin.ch/eli/oc/2025/557)) |
 | [952.06](952.06%20Ordinanza%20sulla%20liquidit%C3%A0%20delle%20banche%20e%20delle%20societ%C3%A0%E2%80%A6%20%28Ordinanza%20sulla%20liquidit%C3%A0%2C%20OLiq%29.md) | Ordinanza del 30 novembre 2012 sulla liquidità delle banche e delle società di intermediazione mobiliare (Ordinanza sulla liquidità, OLiq) | OLiq | 2013-01-01 | 2027-01-01 ([RU 2026 207](https://fedlex.data.admin.ch/eli/oc/2026/207)) |
 | [952.111](952.111%20Ordinanza%20dell%27Autorit%C3%A0%20federale%20di%20vigilanza%20sui%20mercati%20finanziari%20sulle%20banche%20estere%20in%20Svizzera%E2%80%A6.md) | Ordinanza dell'Autorità federale di vigilanza sui mercati finanziari del 21 ottobre 1996 sulle banche estere in Svizzera (Ordinanza FINMA sulle banche estere, OBE-FINMA) | OBE-FINMA | 1997-01-01 | 2015-01-01 ([RU 2014 4561](https://fedlex.data.admin.ch/eli/oc/2014/762)) |
