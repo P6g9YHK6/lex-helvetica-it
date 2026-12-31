@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 274](https://img.shields.io/badge/Atti-274-A3261F)
+![Atti: 275](https://img.shields.io/badge/Atti-275-A3261F)
 
 ## Atti
 
@@ -27,6 +27,7 @@
 | [412.101.220.18](412.101.220.18%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Verniciatrice%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 10 settembre 2015 sulla formazione professionale di base Verniciatrice industriale/Verniciatore industriale con attestato federale di capacità (AFC) |  | 2016-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.220.19](412.101.220.19%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Falegname%20con%20certificato%20federale%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 1° dicembre 2005 sulla formazione professionale di base Falegname con certificato federale di formazione pratica (CFP) |  | 2006-01-01 | 2024-04-01 ([RU 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.20](412.101.220.20%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Parrucchiera-Parrucchiere%20con%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 6 luglio 2023 sulla formazione professionale di base Parrucchiera/Parrucchiere con attestato federale di capacità (AFC) |  | 2024-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.220.21](412.101.220.21%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Tecnologa-Tecnologo%20di%20chimica%E2%80%A6%20%282026%29.md) | Ordinanza della SEFRI del 3 giugno 2026 sulla formazione professionale di base Tecnologa/Tecnologo di chimica e chimica farmaceutica AFC |  | 2027-01-01 | 2027-01-01 ([RU 2026 308](https://fedlex.data.admin.ch/eli/oc/2026/308)) |
 | [412.101.220.21](412.101.220.21%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Tecnologa-Tecnologo%20di%20chimica%E2%80%A6%20%28AFC%29.md) | Ordinanza della SEFRI del 19 agosto 2014 sulla formazione professionale di base Tecnologa/Tecnologo di chimica e chimica farmaceutica con attestato federale di capacità (AFC) |  | 2015-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.220.22](412.101.220.22%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base%20Addetta%20alla%20trasformazione%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI dell' 11 ottobre 2019 sulla formazione professionale di base Addetta alla trasformazione lattiero-casearia/Addetto alla trasformazione lattiero-casearia con certificato federale di formazione pratica (CFP) |  | 2020-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.220.23](412.101.220.23%20Ordinanza%20della%20SEFRI%20sulla%20formazione%20professionale%20di%20base.%20Addetta%20agli%20impianti%20di%20trasporto%E2%80%A6%20%28CFP%29.md) | Ordinanza della SEFRI del 25 giugno 2019 sulla formazione professionale di base. Addetta agli impianti di trasporto a fune/ Addetto agli impianti di trasporto a fune con certificato federale di formazione pratica (CFP) |  | 2020-01-01 | 2026-01-01 ([RU 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
