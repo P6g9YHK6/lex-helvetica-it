@@ -2,7 +2,7 @@
 
 [⬆️ Cartella superiore](../README.md)
 
-![Atti: 12](https://img.shields.io/badge/Atti-12-A3261F)
+![Atti: 13](https://img.shields.io/badge/Atti-13-A3261F)
 
 ## Atti
 
@@ -10,7 +10,8 @@
 |---|---|---|---|---|
 | [831.10](831.10%20Legge%20federale%20sull%27assicurazione%20per%20la%20vecchiaia%20e%20per%20i%20superstiti%20%28LAVS%29.md) | Legge federale del 20 dicembre 1946 sull'assicurazione per la vecchiaia e per i superstiti (LAVS) | LAVS | 1948-01-01 | 2027-01-01 ([RU 2026 434](https://fedlex.data.admin.ch/eli/oc/2026/434)) |
 | [831.101](831.101%20Ordinanza%20sull%27assicurazione%20per%20la%20vecchiaia%20e%20per%20i%20superstiti%20%28OAVS%29.md) | Ordinanza del 31 ottobre 1947 sull'assicurazione per la vecchiaia e per i superstiti (OAVS) | OAVS | 1947-11-01 | 2027-01-01 ([RU 2026 541](https://fedlex.data.admin.ch/eli/oc/2026/541)) |
-| [831.108](831.108%20Ordinanza%20sugli%20adeguamenti%20all%E2%80%99evoluzione%20dei%20prezzi%20e%20dei%20salari%20nell%E2%80%99AVS-AI-IPG%20dal%202025.md) | Ordinanza del 28 agosto 2024 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG dal 2025 |  | 2025-01-01 | 2025-01-01 ([RU 2024 463](https://fedlex.data.admin.ch/eli/oc/2024/463)) |
+| [831.108](831.108%20Ordinanza%20sugli%20adeguamenti%20all%E2%80%99evoluzione%20dei%20prezzi%20e%20dei%20salari%20nell%E2%80%99AVS-AI-IPG%20dal%202025%20%282024%29.md) | Ordinanza del 28 agosto 2024 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG dal 2025 |  | 2025-01-01 | - |
+| [831.108](831.108%20Ordinanza%20sugli%20adeguamenti%20all%E2%80%99evoluzione%20dei%20prezzi%20e%20dei%20salari%20nell%E2%80%99AVS-AI-IPG%20dal%202027.md) | Ordinanza del 2 ottobre 2026 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG dal 2027 |  | 2027-01-01 | 2027-01-01 ([RU 2026 542](https://fedlex.data.admin.ch/eli/oc/2026/542)) |
 | [831.111](831.111%20Ordinanza%20concernente%20l%27assicurazione%20facoltativa%20per%20la%20vecchiaia%2C%20i%20superstiti%20e%20l%27invalidit%C3%A0%20%28OAF%29.md) | Ordinanza del 26 maggio 1961 concernente l'assicurazione facoltativa per la vecchiaia, i superstiti e l'invalidità (OAF) | OAF | 1961-06-01 | 2025-01-01 ([RU 2024 464](https://fedlex.data.admin.ch/eli/oc/2024/464)) |
 | [831.131.11](831.131.11%20Decreto%20federale%20sullo%20statuto%20dei%20rifugiati%20e%20degli%20apolidi%20nelle%20assicurazioni%20per%20la%20vecchiaia%E2%80%A6.md) | Decreto federale del 4 ottobre 1962 sullo statuto dei rifugiati e degli apolidi nelle assicurazioni per la vecchiaia, i superstiti e per l'invalidità |  | 1963-01-01 | 1997-01-01 ([RU 1996 2466](https://fedlex.data.admin.ch/eli/oc/1996/2466_2466_2466)) |
 | [831.131.12](831.131.12%20Ordinanza%20sul%20rimborso%20dei%20contributi%20pagati%20da%20stranieri%20all%27assicurazione%20per%20la%20vecchiaia%E2%80%A6%20%28OR-AVS%29.md) | Ordinanza del 29 novembre 1995 sul rimborso dei contributi pagati da stranieri all'assicurazione per la vecchiaia e i superstiti (OR-AVS) | OR-AVS | 1997-01-01 | 2025-01-01 ([RU 2024 465](https://fedlex.data.admin.ch/eli/oc/2024/465)) |
